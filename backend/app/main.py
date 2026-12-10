@@ -296,7 +296,11 @@ class _UploadBodyLimit:
             await self.app(scope, receive, send)
             return
         headers = Headers(scope=scope)
-        if self.refuse_encoded and headers.get("content-encoding", "identity").strip().lower() != "identity":
+        # Every coding the request names, in every Content-Encoding line of it: a second line, or a
+        # list in one, must not slip a "gzip" past an "identity" read first.
+        codings = {coding.strip().lower() for line in headers.getlist("content-encoding")
+                   for coding in line.split(",")}
+        if self.refuse_encoded and codings - {"identity", ""}:
             await JSONResponse({"detail": {"code": "encoded_upload",
                                            "message": MESSAGES["encoded_upload"]}},
                                status_code=415)(scope, receive, send)

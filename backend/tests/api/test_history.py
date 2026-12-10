@@ -264,3 +264,26 @@ def test_local_and_hosted_read_an_upload_and_name_a_copy_through_one_set_of_rule
     upload(c, GOODREADS)
     entry = c.get("/api/history").json()["entries"][0]["id"]
     assert c.put(f"/api/history/{entry}/book", json={"book_id": "x", "more": 1}).status_code == 422
+
+
+def test_an_upload_naming_any_coding_in_any_content_encoding_line_is_refused(c):
+    """Security nit: only the first Content-Encoding line was read, so "identity" then "gzip"
+    passed."""
+    body = {"file": ("x.csv", b"Title,Author\nX,Y\n", "text/csv")}
+    for codings in ([("Content-Encoding", "identity"), ("Content-Encoding", "gzip")],
+                    [("Content-Encoding", "identity, gzip")]):
+        answer = c.post("/api/history/upload", files=body, headers=codings)
+        assert answer.status_code == 415 and answer.json()["detail"]["code"] == "encoded_upload"
+    assert c.post("/api/history/upload", files=body,
+                  headers=[("Content-Encoding", "identity")]).status_code == 200
+
+
+def test_with_no_entries_the_shelf_is_not_read():
+    """Performance nit: with hosted history off, every home reply still listed the shelf."""
+    from app.history_web import with_shelf
+
+    class Unread:
+        def list_books(self):
+            raise AssertionError("the shelf was read for no entries")
+
+    assert with_shelf([], Unread(), None) == []

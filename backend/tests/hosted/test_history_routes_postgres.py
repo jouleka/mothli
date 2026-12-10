@@ -361,3 +361,22 @@ def test_the_worker_keeps_the_uploads_deadline(monkeypatch):
                                                 deadline=time.monotonic() - 1))
     assert late.value.code == "too_slow"
     history_parsing.shut_down()
+
+
+def test_a_review_left_out_for_room_is_counted_and_lists_skip_counting_marks(
+        history_app, readers, tenant_dsn, monkeypatch):
+    """Code review nits: a review dropped because the reader's 64 MiB was full was not counted in
+    ``skipped``; ``list()`` (home chat, profile) counted every entry's marks, which neither reads;
+    a page counted the marks of every entry it skipped. Counts on a page stay right."""
+    monkeypatch.setattr(companion_history, "MAX_STORED_BYTES", 10)
+    answer = upload(history_app, "a", "Title,Author,My Review\nWalden,Thoreau,Far too long a review\n")
+    assert (answer.json()["books_added"], answer.json()["skipped"]) == (1, 1)
+    monkeypatch.undo()
+    fresh_limits_now()
+    assert upload(history_app, "a", CLIPPINGS).json()["highlights_added"] == 1
+    store = companion_history.HostedHistory(tenant_dsn, OwnerId(readers["a"]))
+    assert {entry["highlights"] for entry in store.list()[1]} == {None}
+    whole = store.page(limit=100)["entries"]
+    assert sorted(entry["highlights"] for entry in whole) == [0, 1]
+    assert [entry["id"] for entry in store.page(offset=1, limit=1)["entries"]] == [whole[1]["id"]]
+    assert store.page(offset=1, limit=1)["entries"][0]["highlights"] == whole[1]["highlights"]

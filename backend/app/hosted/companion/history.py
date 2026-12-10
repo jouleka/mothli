@@ -40,12 +40,15 @@ FIT_BYTES = 4_096
 FIT_TITLE = 120
 FIT_AUTHOR = 80
 
-_ENTRY_COLUMNS = """
+# What the home chat and the profile read of an entry; the page and the detail add its count of marks.
+_LIST_COLUMNS = """
     entry.public_id, entry.title, entry.author, entry.status, entry.rating,
     to_char(entry.finished_on, 'YYYY-MM-DD') AS finished_on,
     to_char(entry.added_on, 'YYYY-MM-DD') AS added_on,
     entry.classic_id, entry.isbn, entry.sources, entry.shelf_book_id,
-    entry.review IS NOT NULL AS has_review,
+    entry.review IS NOT NULL AS has_review
+"""
+_ENTRY_COLUMNS = _LIST_COLUMNS + """,
     (SELECT count(*) FROM public.history_marks AS mark
      WHERE mark.owner_id = entry.owner_id AND mark.entry_id = entry.entry_id) AS highlight_count
 """
@@ -124,7 +127,7 @@ def _entry(row) -> dict:
             "added_on": row["added_on"], "classic_id": row["classic_id"], "isbn": row["isbn"],
             "sources": list(row["sources"]),
             "own_book_id": str(row["shelf_book_id"]) if row["shelf_book_id"] else None,
-            "highlights": row["highlight_count"], "has_review": row["has_review"]}
+            "highlights": row.get("highlight_count"), "has_review": row["has_review"]}
 
 
 def _octets(*values) -> int:
@@ -188,9 +191,15 @@ class HostedHistory(OwnerBoundAdapter):
                                 (owner,)).fetchone()["n"]
             matches = conn.execute(f"SELECT count(*) AS n FROM public.history_entries AS entry"
                                    f" WHERE {clause}", values).fetchone()["n"]
+            # The page's entries are found first and their marks counted after, so a deep page
+            # does not count the marks of every entry it skips.
             rows = conn.execute(
-                f"SELECT {_ENTRY_COLUMNS} FROM public.history_entries AS entry WHERE {clause}"
-                f" {_NEWEST} OFFSET %s LIMIT %s", (*values, offset, limit)).fetchall()
+                f"SELECT {_ENTRY_COLUMNS} FROM (SELECT entry.entry_id"
+                f"   FROM public.history_entries AS entry WHERE {clause}"
+                f"   {_NEWEST} OFFSET %s LIMIT %s) AS page"
+                f" JOIN public.history_entries AS entry"
+                f"   ON entry.owner_id = %s AND entry.entry_id = page.entry_id {_NEWEST}",
+                (*values, offset, limit, owner)).fetchall()
         by_status = {row["status"]: row["n"] for row in counted}
         return {"books": sum(by_status.values()), "highlights": marks["highlights"],
                 "with_highlights": marks["with_highlights"], "free": free,
@@ -199,10 +208,11 @@ class HostedHistory(OwnerBoundAdapter):
 
     def list(self, limit=500):
         """Local's contract for the home chat and the profile: the newest ``min(limit, 500)``
-        entries, as ``(how many, entries)``."""
+        entries, as ``(how many, entries)``, without each one's count of marks, which neither
+        reads (``highlights`` is None)."""
         with self._transaction() as conn:
             rows = conn.execute(
-                f"SELECT {_ENTRY_COLUMNS} FROM public.history_entries AS entry"
+                f"SELECT {_LIST_COLUMNS} FROM public.history_entries AS entry"
                 f" WHERE entry.owner_id = %s {_NEWEST} LIMIT %s",
                 (self._owner.value, min(limit, 500))).fetchall()
         return len(rows), [_entry(row) for row in rows]
@@ -378,7 +388,9 @@ class HostedHistory(OwnerBoundAdapter):
                 review = book["review"]
                 if review and keys is not None and keys not in reviewed:
                     if _octets(review) > room["bytes"]:
+                        # What does not fit is skipped and counted, as a book or a mark is.
                         review = None
+                        counts["skipped"] += 1
                     else:
                         room["bytes"] -= _octets(review)
                         reviewed.add(keys)

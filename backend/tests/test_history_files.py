@@ -317,7 +317,7 @@ def test_any_spreadsheet_with_a_title_and_an_author_is_read_whatever_it_calls_it
 def test_a_kobo_or_apple_books_database_is_recognised_by_how_the_file_begins():
     assert refused(b"SQLite format 3\x00 and then pages") == "database"
     assert parse(b"Title,Author\nEmma,Austen").books[0]["title"] == "Emma"
-    assert refused(bytes(4)) != "database"
+    assert refused(bytes(4)) == "unknown_encoding"
 
 
 # ---- beyond the port: what part 3 adds ---------------------------------------------------------

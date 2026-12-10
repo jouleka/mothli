@@ -79,7 +79,10 @@ def _own_copy(entry, by_title):
 
 
 def with_shelf(entries, catalog, settings):
-    """Says, for each title, whether it is on the shelf already or free to add from the library."""
+    """Says, for each title, whether it is on the shelf already or free to add from the library.
+    With no entries, as while hosted history is off, the shelf is not read."""
+    if not entries:
+        return entries
     books = catalog.list_books()
     shelved = {book["source"]: book["book_id"] for book in books if book.get("source")}
     on_shelf = {book["book_id"] for book in books}
