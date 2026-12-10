@@ -926,9 +926,8 @@ def test_removing_a_shelf_book_keeps_the_entry_and_clears_the_link(site, readers
     book = site.shelf_book("a")
     linked = site.call("a", "PUT", f"/api/history/{entry}/book", json={"book_id": book})
     assert linked.status_code == 200 and linked.json()["book_id"] == book
-    # Part 6's table says Entry; local's set_own_copy answers the detail (Entry + review, marks)
-    # and part 6 keeps local's shapes, so either is the contract until the lead says which.
-    assert set(linked.json()) in (ENTRY_KEYS, ENTRY_KEYS | {"review", "marks"})
+    # Part 6 (the lead's decision): the detail, as local's set_own_copy answers it.
+    assert set(linked.json()) == ENTRY_KEYS | {"review", "marks"}
     assert str(entries_of(database, a)[0]["shelf_book_id"]) == book
     assert site.call("a", "DELETE", f"/api/books/{book}").status_code == 204
     [kept] = entries_of(database, a)

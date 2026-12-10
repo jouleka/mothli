@@ -96,7 +96,7 @@ class HistoryFileError(ValueError):
 
 HOSTED_MAX_UPLOAD_BYTES = 8 * 1024 * 1024
 LOCAL_MAX_UPLOAD_BYTES = 64 * 1024 * 1024
-HOSTED_MAX_ROWS = 50_000
+HOSTED_MAX_ROWS = 25_000
 LOCAL_MAX_ROWS = 300_000
 
 def parse_history_file(blob: bytes, *, max_rows: int, deadline: float) -> ParsedHistory: ...
@@ -125,7 +125,8 @@ In this order; the first refusal wins.
 4. **Format by content**, never by name or MIME type:
    1. first non-space character `{` or `[`: JSON (Libby timeline, Libby Reading Journey, KOReader);
    2. any line that is exactly `==========`: `My Clippings.txt`;
-   3. `class="bookTitle"` or `class="noteHeading"` within the first 64 KiB: Kindle notebook HTML;
+   3. `class="bookTitle"` or `class="noteHeading"` within the first 64 KiB, quoted with `"`, `'` or
+      not at all (as `parsers.ts`'s pattern): Kindle notebook HTML;
    4. otherwise delimited text: the header is the first of the first 10 non-empty lines that names a
       known column set (this skips the Kindle e-reader CSV's 7-line preamble); then Goodreads
       (`exclusive shelf`), StoryGraph (`read status`), Kindle e-reader (`annotation type` +
@@ -140,10 +141,15 @@ In this order; the first refusal wins.
    `,` `;` TAB that splits the header line into the most known columns (ties go to `,`).
    `strict=True`: a stray or unclosed quote is `damaged` (no invented giant title). More than 200
    columns: `too_many_columns`. More than `max_rows` data rows: `too_many_rows` (refused, not
-   truncated: a partial import would look complete). Short rows are padded.
+   truncated: a partial import would look complete). Short rows are padded. Rows are read one at a
+   time from 1 MiB pieces of the text; a header candidate is split only in its first 64 KiB (a longer
+   one naming known columns is `too_many_columns`, any other `unknown_format`), and a line over
+   2 MiB with more than 100,000 separators is `too_many_columns` before `csv` builds its fields.
 6. **JSON:** parsed only after the byte cap; `parse_constant` refuses `NaN`/`Infinity`;
-   `ValueError` and `RecursionError` (raised at 10,000 levels on 3.12) are `damaged`; arrays over
-   `max_rows` are `too_many_rows` before any entry is read; every field is type-checked
+   `ValueError` and `RecursionError` (raised at 10,000 levels on 3.12) are `damaged`; a document
+   with more than 8 `{` or 32 `,` per allowed row is `too_many_rows` before `json.loads` builds it;
+   arrays over `max_rows`, and KOReader highlights across all its books over `max_rows`, are
+   `too_many_rows` before any entry is read; every field is type-checked
    (a non-string title, a `null` entry or a non-numeric timestamp skips that entry). Duplicate keys:
    the last wins, as in JS.
 7. **HTML (Kindle notebook):** the stdlib `html.parser.HTMLParser` with `convert_charrefs=True`,
@@ -154,7 +160,11 @@ In this order; the first refusal wins.
    with a colour span (`highlight_*` or `annotation_*`) is a highlight, one without is a note, an
    empty one a bookmark (dropped). Locations take thousands separators (`1,783`, `1.045`) and both
    `Location` and `Position`/`Page`/`Seite`. The same tokenizer strips HTML from Goodreads and
-   generic reviews (`<br>` becomes a newline, every other tag goes).
+   generic reviews (`<br>` becomes a newline, every other tag goes). Markup is fed in 64 KiB pieces;
+   a tag, comment or declaration still unfinished after 64 KiB more (`rawdata`, which html.parser
+   rereads) is `damaged`; what is left unfinished at the end is kept as words (a review's
+   `a<b and more`). A notebook, or a Goodreads or generic table, with more than 20,000 + 16 per
+   allowed row of `<` and `&` is `too_many_rows` before it is tokenized.
 8. **Kindle `My Clippings.txt`:** meta lines may start with `-` or an en dash; kind words in EN, DE,
    FR, ES, IT, NL, PT, PL, RU, JA, ZH (R2 §3b); locations `a-b`, `a–b`, `a t/m b` and the
    abbreviated `143-46` (= 146); dates by month-name tables for those languages plus `年月日`,
@@ -172,8 +182,9 @@ In this order; the first refusal wins.
    side is above 12, otherwise null. A decimal comma is accepted in ratings; above 5 is halved (as
    today). ISBNs: the first 10- or 13-digit run with a valid checksum (`[0140434089]`, `="..."`).
 10. **Text hygiene** on every string, in this order: remove C0 controls (long text keeps `\n`; tab
-    becomes a space), DEL, C1, `U+200B`, `U+2060`, `U+FEFF`, bidi controls (`U+061C`, `U+200E-200F`,
-    `U+202A-202E`, `U+2066-2069`), tag characters (`U+E0000-E007F`) and noncharacters; `U+2028`,
+    becomes a space), DEL, C1, every format character (Unicode's `Cf`: soft hyphen, `U+200B`,
+    `U+2060-2064`, `U+FEFF`, bidi controls, `U+206A-206F`, `U+FFF9-FFFB`, tag characters, …) but
+    ZWJ/ZWNJ, the Hangul fillers (`U+115F`, `U+1160`, `U+3164`, `U+FFA0`) and noncharacters; `U+2028`,
     `U+2029` and `U+0085` become `\n` in long text; **titles and authors become one line** (every
     run of whitespace, newlines included, is one space): an imported title cannot open a new line
     in a prompt. Then NFC; then clip to the local caps (title 500, author 300, review 20,000, text
@@ -183,7 +194,8 @@ In this order; the first refusal wins.
 11. **Dedupe in the parser:** books by (`title_key`, `author_key`) (`app/classics.py:317-331`), first
     wins; highlights by (title, author, fingerprint). The store dedupes again against what is kept.
 12. **Deadline:** the parser checks `time.monotonic()` against `deadline` every 1,000 rows:
-    `too_slow`. Hosted: 10 s. Local: 120 s. With part 4's caps it is a backstop, never the limit.
+    `too_slow`. Hosted: 10 s, for the parse and the store together (part 5). Local: 120 s. With
+    part 4's caps it is a backstop, never the limit.
 13. `found` = the parsed counts; nothing found at all is `nothing_found`.
 
 **R2 §0 and §9, item by item.** Fixed: Libby CSV (§0.1), non-English Kindle (§0.2), locations over
@@ -229,7 +241,7 @@ commit fsync and no client-to-server transfer of the rows; the staging `COPY` is
 
 Decision:
 
-- **Hosted cap: 8 MiB per file, 50,000 rows, 10 s deadline, all synchronous.** It holds every
+- **Hosted cap: 8 MiB per file, 25,000 rows, 10 s deadline, all synchronous.** It holds every
   ordinary export (Goodreads to about 25,000 books, Readwise to about 22,000 highlights, years of
   clippings). Larger files are refused with a line that says so. **No background job:** the worker
   is off by default in production (`deploy/compose.yaml:127-129`), object storage takes EPUBs only
@@ -240,9 +252,10 @@ Decision:
   stack (Postgres 16, the 2-CPU web container). Over 2.5 s, `HOSTED_MAX_UPLOAD_BYTES` drops to
   6 MiB; nothing else changes.
 - **Local: 64 MiB, 300,000 rows, 120 s**, synchronous (one reader, no edge in front).
-- Parse and store run in one thread-pool thread (`run_in_threadpool`); the event loop only reads the
-  body. At most **2 imports at once per web process** (about 120 MB of parsing memory against the
-  container's 1.5 GB).
+- Hosted: the parse runs in a one-worker process pool (`app/hosted/tenant/history_parsing.py`;
+  the lead's review item 2), the store in a thread-pool thread; local keeps one thread for both. The
+  event loop only reads the body. At most **2 imports at once per web process**; the worker peaks
+  at 125 MB RSS or less for any file, interpreter included (measured on hostile files, part 12).
 
 ### 5. Storage: migration 0055
 
@@ -319,6 +332,9 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
   exists for this reader with a surname at `SequenceMatcher` ≥ 0.84 takes that entry's keys, as
   locally (`history.py:83-91`). That match runs in Python over the reader's keys for the incoming
   title keys only (`WHERE owner_id=%s AND title_key = ANY(%s)`), never a byte-order range scan.
+  Bounded, here and locally: a record meets at most the first 8 authors of its title
+  (`NEAR_AUTHORS`), one import makes at most 20,000 comparisons (`NEAR_TRIES`) and 8 library
+  lookups a title, and each key is placed once (2,000 rows of "Poems" by 2,000 poets took 18 s).
 - **The same highlight** is the same (`owner_id`, `entry_id`, `fingerprint`), with
   `fingerprint = sha256(casefold(ws(text)) + "\0" + casefold(ws(note or "")))[:32]`, `ws` collapsing
   whitespace (part 4: five times cheaper than `fold`; the text is already NFC). Local's SQLite store
@@ -331,7 +347,9 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
   The tenant role has no `TEMPORARY` privilege (`scripts/hosted_roles.py:269` revokes everything on
   the database from `PUBLIC`), so no staging table.
 - **One transaction per file**, under `pg_advisory_xact_lock(hashtextextended(owner_id::text ||
-  ':history', 59))`, so two imports or an import and a forget of one reader never interleave.
+  ':history', 59))`, so two imports or an import and a forget of one reader never interleave. It
+  sets `statement_timeout` 15 s and `lock_timeout` 5 s, and keeps the upload's deadline: past it,
+  `too_slow` and nothing is kept.
   New entries are matched to the free library once (`match_title`, 0.11 s for 16,180) and updated in
   one `UPDATE … FROM unnest`. No per-row `SELECT` or `COUNT` (the local N+1, R1 A3).
 - **Search** (`q`, up to 6 words): `search_text` holds `fold(title + " " + author)`; each word is
@@ -376,7 +394,7 @@ Local keeps `app/api/history.py` with the same paths and shapes.
 | `GET /api/history/glimpse` | `_owner` | open | — | `{mark: {text, entry_id, title, author} \| null}` |
 | `GET /api/history/{entry_id}` | `_owner` | open | — | `Entry + {review, marks:[{id, text, note, location, made_at, source}]}` |
 | `POST /api/history/upload` | `_probation_open_writer_owner` | **open** (added to `PROBATION_OPEN`) | multipart, exactly one part `file` | `200 {source, found:{books, highlights}, books_added, books_updated, highlights_added, skipped}` |
-| `PUT /api/history/{entry_id}/book` | `_probation_open_writer_owner` | **open** | `{book_id}` (`extra="forbid"`) | `Entry` |
+| `PUT /api/history/{entry_id}/book` | `_probation_open_writer_owner` | **open** | `{book_id}` (`extra="forbid"`) | the entry as `GET /api/history/{entry_id}` gives it (local's shape) |
 | `DELETE /api/history/{entry_id}` | `_writer_owner` | refused | — | 204 |
 | `DELETE /api/history` | `_writer_owner` | refused | — | 204 |
 
@@ -437,7 +455,8 @@ Plus the existing refusals from the dependencies: 401; 403 `pending_deletion_det
    `UploadFile` parameter, so nothing is parsed before the dependencies); exactly one `file`, else
    422 `bad_upload`. The part's filename and content type are ignored and never stored or logged.
 4. `blob = await file.read(cap + 1)`, over the cap 413; **`await form.close()` in `finally`**.
-5. `run_in_threadpool`: parse (part 3), then `HostedHistory.import_parsed` (part 5), one transaction.
+5. Parse (part 3) in the worker process, then `HostedHistory.import_parsed` (part 5) in a thread,
+   one transaction, both by the upload's deadline.
 6. Answer the counts. The blob is dropped with the request.
 
 **Bounded ingress.** `_EpubUploadBodyLimit` (`main.py:271-338`) covers only `POST /api/books`
@@ -743,6 +762,24 @@ bind the builders as the parts above do.
 4. **Counts in responses are not echoed input.** Refusal messages are the fixed lines of part 6;
    the `limit` field on 413 is the constant; nothing in any response or audit row carries a file name,
    a content type or a byte of the file.
+
+## The build (2026-12-10)
+
+Where the build differs from the parts above, by the lead's decision or the reviews of the build,
+the parts above now say so; in short:
+
+- `PUT …/book` answers the whole entry, review and marks included, as local's route always has
+  (the lead's decision; part 6).
+- The lead's review item 2 fired: two 8 MiB imports raised another reader's p95 by about 710 ms on
+  the stack (790 ms in the test harness). The parse runs in a one-worker pool: spawned on first use,
+  replaced every 50 files, killed past the deadline (`too_slow`), a dead child is `unreadable`, shut
+  down with the app; the file goes over the pool's pipe, never to disk. In the harness the p95 grew
+  by 112 ms (from 63 to 175 ms) with the pool.
+- `HOSTED_MAX_ROWS` is 25,000, not 50,000: rows, not bytes, set the time (31,000 took 3.0 s).
+- The import's transaction has `statement_timeout` 15 s and `lock_timeout` 5 s, and the deadline
+  covers the store; same-title matching is bounded (part 5).
+- Markup still pending after 64 KiB is refused (part 3.7), with the tag, JSON, line and header
+  bounds that keep the worker's memory and time small (parts 3.5-3.7).
 
 ## Open questions
 

@@ -48,7 +48,7 @@ from app.history_web import (
 
 router = APIRouter(prefix="/api/history", tags=["hosted-library"])
 
-MAX_IMPORTS = 2           # about 60 MB of parsing each, against the web container's 1.5 GB
+MAX_IMPORTS = 2           # one parsing in the worker process, one waiting or storing
 HOURLY_IMPORTS = 30       # a Kindle notebook is one file per book
 _HOUR = 3600.0
 _MAX_READERS_COUNTED = 10_000
