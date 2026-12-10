@@ -59,7 +59,10 @@ router = APIRouter(prefix="/api/classics", tags=["hosted-library"])
 
 # The whole add must answer before the proxies in front give up on it: Cloudflare answers 524 to a
 # request with no reply after 100 s, Caddy 504 after 2 minutes (deploy/Caddyfile), and either way
-# the reader would see a gateway error, not this module's line. Storing the book comes after.
+# the reader would see a gateway error, not this module's line. Storing the book comes after:
+# 0.5-0.9 s for Little Women's 16.9 MB on this stack's filesystem storage (measured 10 Dec 2026),
+# so 80 s of fetching leaves more than 15 s to spare. No wait on the network runs past it
+# (``_Deadline``).
 FETCH_SECONDS = 80.0
 # The mirror's share of it, after which the rest goes to the main site. Measured on 10 Dec 2026:
 # the mirror sent Little Women (37106, 16.9 MB with its pictures) at 43-71 KB/s, about 5 minutes,
@@ -268,24 +271,39 @@ def _transport() -> httpx.BaseTransport:
 
 
 class _Deadline(httpx.BaseTransport):
-    """One whole fetch, every hop and every chunk, must finish within ``seconds``. A request to the
-    mirror must also finish within ``mirror_seconds`` of its start: a mirror that sends slowly
-    would otherwise spend the whole deadline, and ``fetch_classic`` would never try the main site.
-    Running out of either is a timeout, which sends ``fetch_classic`` on to its next address."""
+    """One whole fetch, every hop and every chunk, must finish within ``seconds``. The mirror's
+    requests must also finish within ``mirror_seconds`` of the first of them, redirects included:
+    a mirror that sends slowly would otherwise spend the whole deadline, and ``fetch_classic``
+    would never try the main site. Running out of either is a timeout, which sends
+    ``fetch_classic`` on to its next address.
+
+    The clock is not only read between steps: before each one, every step's own timeout
+    (connect, read, write, pool) is cut to the time left, so no single wait, a stalled read or a
+    slow connect, can carry the fetch past its deadline."""
 
     def __init__(self, inner: httpx.BaseTransport, seconds: float,
                  mirror_seconds: float | None = None) -> None:
         self._inner, self._until = inner, time.monotonic() + seconds
-        self._mirror_seconds = mirror_seconds
+        self._mirror_seconds, self._mirror_until = mirror_seconds, None
 
     def handle_request(self, request: httpx.Request) -> httpx.Response:
         until = self._until
         if self._mirror_seconds is not None and request.url.host == _MIRROR:
-            until = min(until, time.monotonic() + self._mirror_seconds)
+            if self._mirror_until is None:
+                self._mirror_until = time.monotonic() + self._mirror_seconds
+            until = min(until, self._mirror_until)
+        own = request.extensions.get("timeout") or {}
+        steps = {step: own.get(step) for step in ("connect", "read", "write", "pool")}
+        # The transport reads this dict before each wait on the network, so updating it in place
+        # keeps every wait within the time left.
+        timeout = request.extensions["timeout"] = dict(steps)
 
         def check() -> None:
-            if time.monotonic() > until:
+            left = until - time.monotonic()
+            if left <= 0:
                 raise httpx.ReadTimeout("the fetch took too long")
+            for step, seconds in steps.items():
+                timeout[step] = left if seconds is None else min(seconds, left)
         check()
         response = self._inner.handle_request(request)
         return httpx.Response(response.status_code, headers=response.headers,
@@ -297,12 +315,19 @@ class _Deadline(httpx.BaseTransport):
 
 
 class _Timed(httpx.SyncByteStream):
+    """The body, with the deadline checked, and the waits cut to it, before each read."""
+
     def __init__(self, inner, check) -> None:
         self._inner, self._check = inner, check
 
     def __iter__(self):
-        for chunk in self._inner:
+        chunks = iter(self._inner)
+        while True:
             self._check()
+            try:
+                chunk = next(chunks)
+            except StopIteration:
+                return
             yield chunk
 
     def close(self) -> None:

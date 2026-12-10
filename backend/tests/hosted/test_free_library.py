@@ -4,7 +4,9 @@ goes to an in-memory transport, and a test that forgot to give one fails instead
 
 from __future__ import annotations
 
+import threading
 import time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import httpx
 import pytest
@@ -158,5 +160,83 @@ def test_a_mirror_that_sends_slowly_leaves_the_rest_of_the_deadline_to_the_main_
     assert hosted_classics._download(ENTRY, 1000) == b"the book"
     assert time.monotonic() - started < 0.5
     assert seen == [MIRROR, "https://www.gutenberg.org/ebooks/158.epub3.images"]
-    # The whole add answers before Cloudflare (100 s) or Caddy (2 minutes) would.
-    assert hosted_classics.MIRROR_SECONDS < hosted_classics.FETCH_SECONDS < 100
+
+
+class _Source(BaseHTTPRequestHandler):
+    """A source on this machine that answers as ``server.ways`` says for the host the request was
+    meant for: "stall" sends its headers and a first chunk, then nothing until the test ends;
+    "hop" waits 0.3 s, then sends the reader back to the mirror; "book" sends the book."""
+
+    def do_GET(self):
+        way = self.server.ways[self.headers["x-meant-for"]]
+        if way == "hop":
+            time.sleep(0.3)
+            self.send_response(302)
+            self.send_header("Location", MIRROR)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
+        self.send_response(200)
+        self.send_header("Content-Length", "1000" if way == "stall" else "8")
+        self.end_headers()
+        if way == "book":
+            self.wfile.write(b"the book")
+            return
+        self.wfile.write(b"x" * 10)
+        self.wfile.flush()
+        self.server.ended.wait(10)
+
+    def log_message(self, *args):
+        pass
+
+
+class _ToSource(httpx.HTTPTransport):
+    """The real network stack, sent to ``_Source`` on this machine instead of the source."""
+
+    def __init__(self, port):
+        super().__init__()
+        self._port = port
+
+    def handle_request(self, request):
+        request.headers["x-meant-for"] = request.url.host
+        request.url = request.url.copy_with(scheme="http", host="127.0.0.1", port=self._port)
+        return super().handle_request(request)
+
+
+@pytest.fixture()
+def source(monkeypatch):
+    server = ThreadingHTTPServer(("127.0.0.1", 0), _Source)
+    server.daemon_threads, server.ended = True, threading.Event()
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    monkeypatch.setattr(hosted_classics, "_transport", lambda: _ToSource(server.server_port))
+    yield server
+    server.ended.set()
+    server.shutdown()
+    server.server_close()
+
+
+@pytest.mark.parametrize(("ways", "mirror", "whole", "fetched", "within"), [
+    # A read that stalls past the whole deadline: it ends at the deadline, not at the read's own
+    # 30 s timeout, and the main site has no time left.
+    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "stall"}, 10.0, 1.0, None, 1.4),
+    # The mirror stalls: it is cut off at its share, and the main site sends the book.
+    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "book"}, 0.5, 5.0, b"the book", 0.9),
+    # The mirror sends the reader back to itself, 0.3 s a hop: its share counts from the first
+    # hop, not each, so the main site is asked at 0.5 s, not after every hop is spent.
+    ({"gutenberg.pglaf.org": "hop", "www.gutenberg.org": "book"}, 0.5, 5.0, b"the book", 0.9),
+])
+def test_no_wait_on_the_network_carries_the_fetch_past_its_deadlines(
+        monkeypatch, source, ways, mirror, whole, fetched, within):
+    """Code review R2-S1 and security R2W-3: the deadlines were read only between steps, so one
+    stalled read could take its whole 30 s timeout, and a connect 10 s, past them (a 1 s deadline
+    ran 2.58 s), and each redirect on the mirror started its share again."""
+    source.ways = ways
+    monkeypatch.setattr(hosted_classics, "MIRROR_SECONDS", mirror)
+    monkeypatch.setattr(hosted_classics, "FETCH_SECONDS", whole)
+    started = time.monotonic()
+    if fetched is None:
+        with pytest.raises(classics.ClassicUnavailable):
+            hosted_classics._download(ENTRY, 1000)
+    else:
+        assert hosted_classics._download(ENTRY, 1000) == fetched
+    assert time.monotonic() - started < within
