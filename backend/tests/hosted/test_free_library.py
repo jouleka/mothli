@@ -165,8 +165,9 @@ def test_a_mirror_that_sends_slowly_leaves_the_rest_of_the_deadline_to_the_main_
 class _Source(BaseHTTPRequestHandler):
     """A source on this machine that answers as ``server.ways`` says for the host the request was
     meant for: "stall" sends its headers and a first chunk, then nothing until the test ends;
-    "flow" sends a chunk every 0.1 s for ``server.flowing`` seconds, then stalls; "hop" waits
-    0.3 s, then sends the reader back to the mirror; "book" sends the book."""
+    "flow" sends a chunk every 0.1 s for ``server.flowing`` seconds, then stalls, and "flow to
+    close" does the same with no length, so the body ends where the connection closes; "hop"
+    waits 0.3 s, then sends the reader back to the mirror; "book" sends the book."""
 
     def do_GET(self):
         way = self.server.ways[self.headers["x-meant-for"]]
@@ -178,12 +179,13 @@ class _Source(BaseHTTPRequestHandler):
             self.end_headers()
             return
         self.send_response(200)
-        self.send_header("Content-Length", "8" if way == "book" else "100000")
+        if way != "flow to close":
+            self.send_header("Content-Length", "8" if way == "book" else "100000")
         self.end_headers()
         if way == "book":
             self.wfile.write(b"the book")
             return
-        flowing = time.monotonic() + (self.server.flowing if way == "flow" else 0)
+        flowing = time.monotonic() + (self.server.flowing if way.startswith("flow") else 0)
         while True:
             self.wfile.write(b"x" * 10)
             self.wfile.flush()
@@ -240,6 +242,10 @@ def source(monkeypatch):
      2.3),
     # The same on the mirror: it hands over at its share, 1 s, not at 0.5 + 0.8 s.
     ({"gutenberg.pglaf.org": "flow", "www.gutenberg.org": "book"}, 0.5, 0.8, 1.0, 5.0,
+     b"the book", 1.2),
+    # And with no length: the shutdown ends the body as a close would, and the part that came
+    # is not taken for the book (performance R2-N3).
+    ({"gutenberg.pglaf.org": "flow to close", "www.gutenberg.org": "book"}, 0.5, 0.8, 1.0, 5.0,
      b"the book", 1.2),
 ])
 def test_no_wait_on_the_network_carries_the_fetch_past_its_deadlines(

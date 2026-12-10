@@ -372,6 +372,10 @@ class _Timed(httpx.SyncByteStream):
                 if fired.is_set():
                     raise httpx.ReadTimeout("the fetch took too long")
                 yield chunk
+            # A body that ends when the connection closes ends normally at the shutdown too: it
+            # is cut short all the same.
+            if fired.is_set():
+                raise httpx.ReadTimeout("the fetch took too long")
         except Exception as exc:
             if fired.is_set() and not isinstance(exc, httpx.ReadTimeout):
                 raise httpx.ReadTimeout("the fetch took too long") from exc
