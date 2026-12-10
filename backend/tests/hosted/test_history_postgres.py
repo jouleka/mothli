@@ -412,7 +412,7 @@ def test_one_file_at_a_time(site):
 
 def test_rows_and_columns_over_the_caps_are_refused_and_store_nothing(site, readers, database):
     a = readers["a"]
-    assert refusal(site.upload("a", many(50_001))) == (422, "too_many_rows")
+    assert refusal(site.upload("a", many(25_001))) == (422, "too_many_rows")
     def wide(columns: int) -> bytes:
         return (",".join(["Title", "Author", *(f"c{i}" for i in range(columns - 2))])
                 + "\nWide Book,Wide Author\n").encode()

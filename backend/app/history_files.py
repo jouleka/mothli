@@ -85,7 +85,9 @@ class ParsedHistory:
 
 HOSTED_MAX_UPLOAD_BYTES = 8 * 1024 * 1024
 LOCAL_MAX_UPLOAD_BYTES = 64 * 1024 * 1024
-HOSTED_MAX_ROWS = 50_000
+# Rows, not bytes, set how long an import takes (31,000 rows took 3 s on the stack): 25,000 keeps a
+# full file well inside the deadline.
+HOSTED_MAX_ROWS = 25_000
 LOCAL_MAX_ROWS = 300_000
 HOSTED_SECONDS = 10.0
 LOCAL_SECONDS = 120.0

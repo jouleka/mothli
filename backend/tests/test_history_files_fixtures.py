@@ -736,7 +736,7 @@ def test_max_rows_are_read_and_one_more_is_refused_not_truncated(hf) -> None:
 
 def test_the_record_s_constants(hf) -> None:
     assert (hf.HOSTED_MAX_UPLOAD_BYTES, hf.LOCAL_MAX_UPLOAD_BYTES) == (8 * MIB, 64 * MIB)
-    assert (hf.HOSTED_MAX_ROWS, hf.LOCAL_MAX_ROWS) == (50_000, 300_000)
+    assert (hf.HOSTED_MAX_ROWS, hf.LOCAL_MAX_ROWS) == (25_000, 300_000)
     import csv
 
     assert csv.field_size_limit() >= hf.LOCAL_MAX_UPLOAD_BYTES       # set once at import (3.5)
