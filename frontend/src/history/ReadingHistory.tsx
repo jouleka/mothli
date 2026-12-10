@@ -610,6 +610,12 @@ function EntrySheet({
     ((mark as HTMLElement | undefined) ?? list.current ?? ref.current)?.focus();
   }, [next, marks]);
 
+  // the title went (or the history switched off) while focus was on "Add…" or "Remove…", which
+  // are gone with it: focus goes to the highlights, or the sheet, never out of the dialog
+  useEffect(() => {
+    if (gone && !ref.current?.contains(document.activeElement)) (list.current ?? ref.current)?.focus();
+  }, [gone]);
+
   // as the reader nears the end of the highlights, the next page comes without a press; "Show
   // more" stays for keyboards and browsers without IntersectionObserver
   useEffect(() => {

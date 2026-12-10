@@ -935,6 +935,32 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
   });
 
+  // Catches (R2F-N3): the focused "Add…" or "Remove…" going with the title, and focus with it.
+  test("focus on an action that goes with the title stays in the sheet", async () => {
+    const user = userEvent.setup();
+    let refuse!: (error: unknown) => void;
+    mocks.historyEntry.mockImplementationOnce(() => new Promise((_, reject) => { refuse = reject; }));
+    const sheet = await openAusten(user);
+    within(sheet).getByRole("button", { name: "Add it free" }).focus();
+    await act(async () => refuse(new ApiError("unknown title", 404)));
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(document.activeElement).toBe(sheet);
+    await user.click(within(sheet).getByRole("button", { name: "Close" }));
+
+    // and with highlights shown, on them
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockRejectedValueOnce(new ApiError("unknown title", 404));
+    await user.click(screen.getByRole("button", { name: AUSTEN_CARD }));
+    const again = screen.getByRole("dialog");
+    const more = await within(again).findByRole("button", { name: "Show more" });
+    const remove = within(again).getByRole("button", { name: "Remove from my history" });
+    act(() => more.click());
+    remove.focus();
+    await within(again).findByRole("alert");
+    expect(within(again).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    expect(document.activeElement).toBe(again.querySelector(".rh-marks"));
+  });
+
   test("a title gone from the history still opens the copy on your shelf", async () => {
     const user = userEvent.setup();
     mocks.history.mockResolvedValue({ ...full, entries: [{ ...austen, book_id: "bk1" }, hugo] });
