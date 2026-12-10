@@ -11,6 +11,7 @@ Importing is repeatable: the same file brought in twice adds nothing, and a seco
 book already listed fills in what is missing rather than making a second row."""
 import hashlib
 import os
+import re
 import sqlite3
 import threading
 from collections import Counter
@@ -30,6 +31,23 @@ NEAR_AUTHORS = 8
 NEAR_TRIES = 20_000
 _SAME_AUTHOR = 0.84
 MAX_HIGHLIGHTS = 300_000
+# A page of a title's marks (ADR 0059 addendum, 2026-12-10) ends with a cursor: "1.", which versions
+# it, and the id of the page's last mark, its fingerprint. Clients treat it as opaque. Both modes
+# check it with this pattern before any query.
+MARKS_CURSOR = r"^1\.[0-9a-f]{32}$"
+MARKS_PAGE, MAX_MARKS_PAGE = 50, 100
+
+
+def marks_next(marks, more) -> str | None:
+    """The cursor after a page of marks, or None when no mark follows it."""
+    return f"1.{marks[-1]['id']}" if more else None
+
+
+def cursor_mark(after) -> str | None:
+    """The fingerprint a cursor names, or None for one that is not a cursor."""
+    return after[2:] if isinstance(after, str) and re.fullmatch(MARKS_CURSOR, after) else None
+
+
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS entries (
     id INTEGER PRIMARY KEY,
@@ -247,18 +265,67 @@ class ReadingHistory:
             rows = [row for row in rows if all(word in fold(f"{row['title']} {row['author']}") for word in words)]
         return len(rows), [self._public(row) for row in rows[offset:offset + limit]]
 
-    def detail(self, entry_id):
+    def _found(self, entry_id):
+        return self._conn.execute(
+            "SELECT e.*, (SELECT COUNT(*) FROM highlights h WHERE h.entry_id = e.id) AS highlight_count"
+            " FROM entries e WHERE e.id = ?", (entry_id,)).fetchone()
+
+    def entry(self, entry_id):
+        """One entry as the list gives it, or None."""
         with self._lock:
-            row = self._conn.execute(
-                "SELECT e.*, (SELECT COUNT(*) FROM highlights h WHERE h.entry_id = e.id) AS highlight_count"
-                " FROM entries e WHERE e.id = ?", (entry_id,)).fetchone()
+            row = self._found(entry_id)
+        return None if row is None else self._public(row)
+
+    def detail(self, entry_id, marks_limit=None):
+        """One entry with its review and every mark; with ``marks_limit``, its first page of marks
+        and ``marks_next`` instead, the marks' ids their fingerprints."""
+        with self._lock:
+            row = self._found(entry_id)
             if row is None:
                 return None
+            if marks_limit is not None:
+                marks, more = self._marks_after(entry_id, None, marks_limit)
+                return {**self._public(row), "review": row["review"], "marks": marks,
+                        "marks_next": marks_next(marks, more)}
             marks = self._conn.execute(
                 "SELECT id, text, note, location, made_at, source FROM highlights WHERE entry_id = ?"
                 " ORDER BY position IS NULL, position, id", (entry_id,)).fetchall()
         return {**self._public(row), "review": row["review"],
                 "marks": [dict(mark) for mark in marks]}
+
+    def marks(self, entry_id, after, limit):
+        """The page of a title's marks after the cursor ``after``, as ``{marks, next}``, or None when
+        the title is gone or the cursor names no mark of it."""
+        fingerprint = cursor_mark(after)
+        with self._lock:
+            anchor = fingerprint and self._conn.execute(
+                "SELECT position, id FROM highlights WHERE entry_id = ? AND fingerprint = ?",
+                (entry_id, fingerprint)).fetchone()
+            if not anchor:
+                return None
+            marks, more = self._marks_after(entry_id, anchor, limit)
+        return {"marks": marks, "next": marks_next(marks, more)}
+
+    def _marks_after(self, entry_id, anchor, limit):
+        """At most ``limit`` marks after ``anchor`` (``(position, id)``, None for the start) in the
+        detail's order, and whether more follow. Keyset, never OFFSET, over ``highlights_by_entry``:
+        the placed marks, then, when they run short, the unplaced ones; at most limit + 1 rows."""
+        # Named through ``h``: a bare ``id`` in ORDER BY would be the fingerprint the page calls id.
+        columns = "SELECT h.fingerprint AS id, h.text, h.note, h.location, h.made_at, h.source FROM highlights h"
+        rows = []
+        if anchor is None or anchor["position"] is not None:
+            after, values = ("", ()) if anchor is None else (
+                " AND (h.position, h.id) > (?, ?)", (anchor["position"], anchor["id"]))
+            rows = self._conn.execute(
+                f"{columns} WHERE h.entry_id = ? AND h.position IS NOT NULL{after}"
+                " ORDER BY h.position, h.id LIMIT ?", (entry_id, *values, limit + 1)).fetchall()
+        if len(rows) <= limit:
+            after, values = ("", ()) if anchor is None or anchor["position"] is not None else (
+                " AND h.id > ?", (anchor["id"],))
+            rows += self._conn.execute(
+                f"{columns} WHERE h.entry_id = ? AND h.position IS NULL{after} ORDER BY h.id LIMIT ?",
+                (entry_id, *values, limit + 1 - len(rows))).fetchall()
+        return [dict(row) for row in rows[:limit]], len(rows) > limit
 
     def glimpse(self):
         """One passage the reader once marked, picked at random: something of theirs to greet them with."""

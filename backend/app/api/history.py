@@ -21,7 +21,7 @@ from fastapi.concurrency import run_in_threadpool
 from pydantic import BaseModel, Field
 
 from app.deps import get_catalog, get_settings
-from app.history import STATUSES, ReadingHistory, Spending
+from app.history import MARKS_CURSOR, MARKS_PAGE, MAX_MARKS_PAGE, STATUSES, ReadingHistory, Spending
 from app.history_files import (
     LOCAL_MAX_ROWS,
     LOCAL_MAX_UPLOAD_BYTES,
@@ -66,9 +66,10 @@ def _entry_number(entry_id: str) -> int | None:
 
 
 def _public(entry):
-    """An entry as the API gives it: its id a string, and its marks numbered in order."""
+    """An entry as the API gives it: its id a string, and its marks numbered in order, unless they
+    came in a page, where each mark's id is already its fingerprint."""
     entry["id"] = str(entry["id"])
-    if "marks" in entry:
+    if "marks" in entry and "marks_next" not in entry:
         entry["marks"] = [{**mark, "id": str(number)} for number, mark in enumerate(entry["marks"])]
     return entry
 
@@ -218,12 +219,27 @@ def history_glimpse(settings=Depends(get_settings)):
 
 
 @router.get("/{entry_id}")
-def history_entry(entry_id: str, catalog=Depends(get_catalog), settings=Depends(get_settings)):
+def history_entry(entry_id: str, marks_limit: int | None = Query(None, ge=1, le=MAX_MARKS_PAGE),
+                  catalog=Depends(get_catalog), settings=Depends(get_settings)):
+    """The title with its review and marks: every mark, numbered, for clients that predate pages;
+    with ``marks_limit``, the first page and ``marks_next`` (ADR 0059 addendum, 2026-12-10)."""
     number = _entry_number(entry_id)
-    entry = None if number is None else _history(settings).detail(number)
+    entry = None if number is None else _history(settings).detail(number, marks_limit)
     if entry is None:
         raise HTTPException(404, "unknown title")
     return _public(with_shelf([entry], catalog, settings)[0])
+
+
+@router.get("/{entry_id}/marks")
+def history_marks(entry_id: str, after: str = Query(..., pattern=MARKS_CURSOR),
+                  limit: int = Query(MARKS_PAGE, ge=1, le=MAX_MARKS_PAGE),
+                  settings=Depends(get_settings)):
+    """The page of a title's marks after the cursor ``after``, a previous page's ``next``."""
+    number = _entry_number(entry_id)
+    found = None if number is None else _history(settings).marks(number, after, limit)
+    if found is None:
+        raise HTTPException(404, "unknown title")
+    return found
 
 
 @router.put("/{entry_id}/book")
@@ -235,7 +251,7 @@ def set_own_copy(entry_id: str, copy: OwnCopy, catalog=Depends(get_catalog), set
     store, number = _history(settings), _entry_number(entry_id)
     if number is None or not store.set_own_copy(number, copy.book_id):
         raise HTTPException(404, "unknown title")
-    return _public(with_shelf([store.detail(number)], catalog, settings)[0])
+    return _public(with_shelf([store.entry(number)], catalog, settings)[0])
 
 
 @router.delete("/{entry_id}", status_code=204)

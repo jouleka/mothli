@@ -15,6 +15,7 @@ from app.api import classics as classics_api
 from app.config import Settings
 from app.history import match_key
 from app.main import create_app
+from tests import history_paging
 
 
 @pytest.fixture
@@ -329,3 +330,47 @@ def test_with_no_entries_the_shelf_is_not_read():
             raise AssertionError("the shelf was read for no entries")
 
     assert with_shelf([], Unread(), None) == []
+
+
+# ---- a title's highlights in pages (ADR 0059 addendum, 2026-12-10): the contract in
+# tests/history_paging.py, which the hosted routes pass too ------------------------------------------
+
+def test_without_marks_limit_a_title_is_answered_byte_for_byte_as_before_pages(c):
+    entry_id, body = history_paging.old_form(c.get, lambda text: upload(c, text))
+    assert body.decode() == (
+        f'{{"id":"{entry_id}","title":"A Book Of Many Passages","author":"Ann Writer","status":null,'
+        '"rating":null,"finished_on":null,"added_on":null,"classic_id":null,"isbn":null,'
+        '"sources":["readwise"],"highlights":3,"has_review":false,"review":null,"marks":['
+        '{"id":"0","text":"The first","note":"a note","location":"Location 2",'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
+        '{"id":"1","text":"The second, placed first","note":null,"location":"Location 9",'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
+        '{"id":"2","text":"Unplaced","note":"its note","location":null,'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"}],"book_id":null}')
+
+
+def test_following_next_walks_a_titles_marks_in_the_old_lists_order(c):
+    history_paging.the_walk_returns_the_full_list(c.get, lambda text: upload(c, text))
+
+
+def test_a_title_with_no_marks_opens_with_no_next(c):
+    history_paging.a_title_with_no_marks_has_no_next(c.get, lambda text: upload(c, text))
+
+
+def test_a_malformed_cursor_is_refused_and_one_from_elsewhere_is_unknown(c):
+    history_paging.refusals(c.get, lambda text: upload(c, text))
+
+
+def test_an_import_or_a_forget_between_pages(c):
+    history_paging.changes_during_a_walk(c.get, lambda text: upload(c, text),
+                                         lambda entry_id: c.delete(f"/api/history/{entry_id}"))
+
+
+def test_naming_the_readers_copy_answers_the_lists_entry(c):
+    def link(entry_id):
+        own = epub_ncx([("c1.xhtml", "One", "One", "Passages of my own. " * 30)],
+                       title="Mine", author="unknown")
+        book_id = c.post("/api/books", files={"file": ("mine.epub", own, "application/epub+zip")}
+                         ).json()["book_id"]
+        return c.put(f"/api/history/{entry_id}/book", json={"book_id": book_id})
+    history_paging.linking_answers_the_lists_entry(c.get, lambda text: upload(c, text), link)
