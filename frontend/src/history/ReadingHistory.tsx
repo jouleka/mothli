@@ -485,9 +485,6 @@ function EntrySheet({
   const list = useRef<HTMLOListElement>(null);
   // where focus goes when "Show more" leaves with focus on it: a mark's id, or null for the list
   const landing = useRef<string | null | undefined>(undefined);
-  // the title on show; a page asked for another one is dropped (the sheet is keyed by title too)
-  const showing = useRef(entry.id);
-  showing.current = entry.id;
   const [adding, setAdding] = useState(false);
   const [sure, setSure] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
@@ -551,8 +548,6 @@ function EntrySheet({
   // arrives after the sheet closed is dropped
   const loadMore = useCallback(() => {
     if (!next || asking.current) return;
-    const title = entry.id;
-    const current = () => alive.current && showing.current === title;
     asking.current = true;
     setPaging(true);
     setProblem((said) => (said === MORE_MARKS_FAILED_LINE ? null : said));
@@ -561,9 +556,9 @@ function EntrySheet({
       if (document.activeElement === more.current) landing.current = null;
     };
     api
-      .historyMarks(title, next, MARKS_PAGE)
+      .historyMarks(entry.id, next, MARKS_PAGE)
       .then((page) => {
-        if (!current()) return;
+        if (!alive.current) return;
         failed.current = false;
         const seen = new Set(marks.map((mark) => mark.id));
         if (!page.next) {
@@ -577,7 +572,7 @@ function EntrySheet({
         setNext(page.next);
       })
       .catch((error: unknown) => {
-        if (!current()) return;
+        if (!alive.current) return;
         failed.current = true;
         if (error instanceof ApiError && error.status === 404) {
           leaving();
@@ -585,8 +580,8 @@ function EntrySheet({
         } else setProblem(MORE_MARKS_FAILED_LINE);
       })
       .finally(() => {
-        if (showing.current === title) asking.current = false;
-        if (current()) setPaging(false);
+        asking.current = false;
+        if (alive.current) setPaging(false);
       });
   }, [entry.id, next, marks]);
 
