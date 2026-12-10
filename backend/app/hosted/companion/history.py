@@ -6,8 +6,9 @@ home chat and the reader's profile. Bound to one owner at construction like ever
 adapter: each call is one short transaction with ``app.owner_id`` set, and every statement names
 the owner as well. Logs nothing.
 
-An entry leaves as ``{"id": public_id, ...}``: the internal ``entry_id`` and ``mark_id`` never do,
-and a mark's id is its place in the entry's list.
+An entry leaves as ``{"id": public_id, ...}``: the internal ``entry_id`` and ``mark_id`` never do.
+A mark's id is its place in the entry's list in the detail's old form, and its fingerprint in a
+page of marks (ADR 0059 addendum, 2026-12-10).
 """
 
 from __future__ import annotations
@@ -17,7 +18,7 @@ import uuid
 from datetime import date
 
 from app.classics import author_key, fold, title_key
-from app.history import NEAR_AUTHORS, STATUSES, Spending, near_author
+from app.history import NEAR_AUTHORS, STATUSES, Spending, cursor_mark, marks_next, near_author
 from app.history_files import HistoryFileError, ParsedHistory, fingerprint
 from app.hosted.audit import record_event
 from app.hosted.companion import OwnerBoundAdapter
@@ -228,25 +229,88 @@ class HostedHistory(OwnerBoundAdapter):
                 (self._owner.value, min(limit, 500))).fetchall()
         return len(rows), [_entry(row) for row in rows]
 
-    def detail(self, entry_id):
-        """One entry with its review and marks, or None for an id that is not this reader's."""
+    def _found(self, conn, public):
+        return conn.execute(
+            f"SELECT {_ENTRY_COLUMNS}, entry.entry_id, entry.review"
+            f" FROM public.history_entries AS entry"
+            f" WHERE entry.owner_id = %s AND entry.public_id = %s",
+            (self._owner.value, public)).fetchone()
+
+    def entry(self, entry_id):
+        """One entry as the page lists it, or None for an id that is not this reader's."""
         public = _public_id(entry_id)
         if public is None:
             return None
         with self._transaction() as conn:
-            row = conn.execute(
-                f"SELECT {_ENTRY_COLUMNS}, entry.entry_id, entry.review"
-                f" FROM public.history_entries AS entry"
-                f" WHERE entry.owner_id = %s AND entry.public_id = %s",
-                (self._owner.value, public)).fetchone()
+            row = self._found(conn, public)
+        return None if row is None else _entry(row)
+
+    def detail(self, entry_id, marks_limit=None):
+        """One entry with its review and every mark, or None for an id that is not this reader's.
+        With ``marks_limit``, its first page of marks and ``marks_next`` instead, read in the same
+        transaction as the entry and its count."""
+        public = _public_id(entry_id)
+        if public is None:
+            return None
+        with self._transaction() as conn:
+            row = self._found(conn, public)
             if row is None:
                 return None
+            if marks_limit is not None:
+                marks, more = self._marks_after(conn, row["entry_id"], None, marks_limit)
+                return {**_entry(row), "review": row["review"], "marks": marks,
+                        "marks_next": marks_next(marks, more)}
             marks = conn.execute(
                 "SELECT text, note, location, made_at, source FROM public.history_marks"
                 " WHERE owner_id = %s AND entry_id = %s ORDER BY position NULLS LAST, mark_id",
                 (self._owner.value, row["entry_id"])).fetchall()
         return {**_entry(row), "review": row["review"],
                 "marks": [{"id": str(number), **mark} for number, mark in enumerate(marks)]}
+
+    def marks(self, entry_id, after, limit):
+        """The page of a title's marks after the cursor ``after``, as ``{marks, next}``, or None for
+        a title that is not this reader's or a cursor that names no mark of it. One transaction, so
+        a page sees an import whole or not at all."""
+        public, fingerprint = _public_id(entry_id), cursor_mark(after)
+        if public is None or fingerprint is None:
+            return None
+        owner = self._owner.value
+        with self._transaction() as conn:
+            anchor = conn.execute(
+                "SELECT mark.entry_id, mark.position, mark.mark_id"
+                " FROM public.history_entries AS entry JOIN public.history_marks AS mark"
+                "   ON (mark.owner_id, mark.entry_id) = (entry.owner_id, entry.entry_id)"
+                " WHERE entry.owner_id = %s AND entry.public_id = %s AND mark.owner_id = %s"
+                "   AND mark.fingerprint = %s",
+                (owner, public, owner, fingerprint)).fetchone()
+            if anchor is None:
+                return None
+            marks, more = self._marks_after(conn, anchor["entry_id"], anchor, limit)
+        return {"marks": marks, "next": marks_next(marks, more)}
+
+    def _marks_after(self, conn, entry_id, anchor, limit):
+        """At most ``limit`` marks after ``anchor`` (its ``position`` and ``mark_id``; None for the
+        start) in the detail's order, and whether more follow. Keyset, never OFFSET: at most
+        limit + 1 rows in two steps, each an ordered scan of ``ix_history_marks_owner_entry`` — the
+        placed marks, then, when they run short, the unplaced ones."""
+        owner, rows = self._owner.value, []
+        columns = ("SELECT fingerprint AS id, text, note, location, made_at, source"
+                   " FROM public.history_marks WHERE owner_id = %s AND entry_id = %s")
+        if anchor is None or anchor["position"] is not None:
+            after, values = ("", ()) if anchor is None else (
+                " AND (position, mark_id) > (%s, %s)", (anchor["position"], anchor["mark_id"]))
+            rows = conn.execute(
+                f"{columns} AND position IS NOT NULL{after} ORDER BY position, mark_id LIMIT %s",
+                (owner, entry_id, *values, limit + 1)).fetchall()
+        if len(rows) <= limit:
+            after, values = ("", ()) if anchor is None or anchor["position"] is not None else (
+                " AND mark_id > %s", (anchor["mark_id"],))
+            # Ordered by position too, though it is null throughout: that is the index's order, so
+            # the planner reads it with no Sort.
+            rows += conn.execute(
+                f"{columns} AND position IS NULL{after} ORDER BY position, mark_id LIMIT %s",
+                (owner, entry_id, *values, limit + 1 - len(rows))).fetchall()
+        return rows[:limit], len(rows) > limit
 
     def glimpse(self):
         """One passage the reader once marked, picked at random, without sorting them all: a

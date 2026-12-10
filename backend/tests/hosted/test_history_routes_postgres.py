@@ -29,6 +29,7 @@ from app.hosted.tenant import history as hosted_history
 from app.hosted.tenant import history_parsing
 from app.hosted.tenant.models import OwnerId
 from app.main import create_app
+from tests import history_paging
 from tests.hosted import history_children
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted.test_free_library_postgres import made_up_book, rows
@@ -50,7 +51,8 @@ PASSAGE = "The Beauty of the House is immeasurable; its Kindness infinite."
 CLIPPINGS = ("Piranesi (Clarke, Susanna)\r\n- Your Highlight on Location 62-63 | Added on Friday, "
              f"March 1, 2024 9:13:02 PM\r\n\r\n{PASSAGE}\r\n==========\r\n")
 ROUTES = [("GET", "/api/history"), ("GET", "/api/history/glimpse"),
-          ("GET", "/api/history/{id}"), ("POST", "/api/history/upload"),
+          ("GET", "/api/history/{id}"), ("GET", "/api/history/{id}/marks?after=1." + "0" * 32),
+          ("POST", "/api/history/upload"),
           ("PUT", "/api/history/{id}/book"), ("DELETE", "/api/history/{id}"),
           ("DELETE", "/api/history")]
 
@@ -514,3 +516,61 @@ def test_a_review_left_out_for_room_is_counted_and_lists_skip_counting_marks(
     assert sorted(entry["highlights"] for entry in whole) == [0, 1]
     assert [entry["id"] for entry in store.page(offset=1, limit=1)["entries"]] == [whole[1]["id"]]
     assert store.page(offset=1, limit=1)["entries"][0]["highlights"] == whole[1]["highlights"]
+
+
+# ---- a title's highlights in pages (ADR 0059 addendum, 2026-12-10): the contract in
+# tests/history_paging.py, which local mode passes too ---------------------------------------------
+
+def reader_a(history_app):
+    def get(path):
+        return call(history_app, "a", "GET", path)
+
+    def sent(text):
+        return upload(history_app, "a", text)
+    return get, sent
+
+
+def test_without_marks_limit_a_title_is_answered_byte_for_byte_as_before_pages(history_app):
+    entry_id, body = history_paging.old_form(*reader_a(history_app))
+    assert body.decode() == (
+        f'{{"id":"{entry_id}","title":"A Book Of Many Passages","author":"Ann Writer","status":null,'
+        '"rating":null,"finished_on":null,"added_on":null,"classic_id":null,"isbn":null,'
+        '"sources":["readwise"],"highlights":3,"has_review":false,"review":null,"marks":['
+        '{"id":"0","text":"The first","note":"a note","location":"Location 2",'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
+        '{"id":"1","text":"The second, placed first","note":null,"location":"Location 9",'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
+        '{"id":"2","text":"Unplaced","note":"its note","location":null,'
+        '"made_at":"2024-03-04T07:30:00","source":"readwise"}],"book_id":null}')
+
+
+def test_following_next_walks_a_titles_marks_in_the_old_lists_order(history_app):
+    get, sent = reader_a(history_app)
+    history_paging.the_walk_returns_the_full_list(get, sent)
+    entry = history_paging.entry_titled(get)["id"]
+    following = get(f"/api/history/{entry}?marks_limit=1").json()["marks_next"]
+    assert get(f"/api/history/{entry}/marks?after={following}").headers["cache-control"] == (
+        "private, no-store")
+
+
+def test_a_title_with_no_marks_opens_with_no_next(history_app):
+    history_paging.a_title_with_no_marks_has_no_next(*reader_a(history_app))
+
+
+def test_a_malformed_cursor_is_refused_and_one_from_elsewhere_is_unknown(history_app):
+    history_paging.refusals(*reader_a(history_app))
+
+
+def test_an_import_or_a_forget_between_pages(history_app):
+    history_paging.changes_during_a_walk(
+        *reader_a(history_app),
+        lambda entry_id: call(history_app, "a", "DELETE", f"/api/history/{entry_id}"))
+
+
+def test_naming_the_readers_copy_answers_the_lists_entry(history_app):
+    def link(entry_id):
+        book = call(history_app, "a", "POST", "/api/books",
+                    files={"file": ("mine.epub", made_up_book(), EPUB_MEDIA_TYPE)}).json()["id"]
+        return call(history_app, "a", "PUT", f"/api/history/{entry_id}/book",
+                    json={"book_id": book})
+    history_paging.linking_answers_the_lists_entry(*reader_a(history_app), link)

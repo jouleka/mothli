@@ -5799,6 +5799,24 @@
               "title": "Entry Id",
               "type": "string"
             }
+          },
+          {
+            "in": "query",
+            "name": "marks_limit",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "maximum": 100,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Marks Limit"
+            }
           }
         ],
         "responses": {
@@ -5872,6 +5890,68 @@
           }
         },
         "summary": "Set Own Copy",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/history/{entry_id}/marks": {
+      "get": {
+        "operationId": "history_marks_api_history__entry_id__marks_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "entry_id",
+            "required": true,
+            "schema": {
+              "title": "Entry Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "after",
+            "required": true,
+            "schema": {
+              "pattern": "^1\\.[0-9a-f]{32}$",
+              "title": "After",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 100,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "History Marks",
         "tags": [
           "hosted-library"
         ]

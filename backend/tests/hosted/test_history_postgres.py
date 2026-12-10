@@ -658,8 +658,8 @@ def test_no_temporary_file_is_left_after_any_upload(site, readers, database, mon
 def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, readers, database,
                                                                          tenant_dsn, hosted_history):
     """The break it catches: reader B reading, linking, forgetting or exporting anything of reader
-    A's history (by A's public id, a random UUID, ``1`` or a 300-character id, all answered with
-    the same 404), through the routes on the RLS-enforced role, through that role alone with
+    A's history, or paging A's marks with a cursor naming one of them (by A's public id, a random
+    UUID, ``1`` or a 300-character id, all answered with the same 404), through the routes on the RLS-enforced role, through that role alone with
     ``app.owner_id`` = B, and through the adapter bound to B on a superuser connection, where only
     its own owner predicates keep readers apart (``test_companion_recollections_postgres.py``)."""
     a, b = readers["a"], readers["b"]
@@ -669,6 +669,9 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
     a_rows = held(database, a)
     public = [str(row["public_id"]) for row in a_rows[0]]
     a_page = site.listed("a")
+    # A page's cursor names a mark by its fingerprint: here one of A's, with A's title among public.
+    a_cursor = f"1.{a_rows[1][0]['fingerprint']}"
+    assert a_rows[1][0]["entry_id"] in {row["entry_id"] for row in a_rows[0]}
 
     b_book = site.shelf_book("b")
     site.imported("b", table(("B's Own Canary Book", "B Writer", "Read")))
@@ -681,11 +684,15 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
 
     for target in (*public[:4], str(uuid.uuid4()), "1", "x" * 300):
         for method, path, body in (("GET", f"/api/history/{target}", None),
+                                   ("GET", f"/api/history/{target}?marks_limit=50", None),
+                                   ("GET", f"/api/history/{target}/marks?after={a_cursor}", None),
                                    ("PUT", f"/api/history/{target}/book", {"book_id": b_book}),
                                    ("DELETE", f"/api/history/{target}", None)):
             response = site.call("b", method, path, json=body)
             assert (response.status_code, response.json()) == UNKNOWN_TITLE, (method, target)
     b_entry = b_page["entries"][0]["id"]
+    response = site.call("b", "GET", f"/api/history/{b_entry}/marks?after={a_cursor}")
+    assert (response.status_code, response.json()) == UNKNOWN_TITLE
     for book in (a_book, str(uuid.uuid4()), "1", "x" * 300):
         response = site.call("b", "PUT", f"/api/history/{b_entry}/book", json={"book_id": book})
         assert (response.status_code, response.json()) == UNKNOWN_BOOK, book
@@ -730,6 +737,8 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
     # nothing changed (0 / False) from ``forget`` and ``set_own_copy``.
     for target in public:
         assert not bound.detail(target)
+        assert not bound.detail(target, 50)
+        assert bound.marks(target, a_cursor, 50) is None
         assert not bound.forget(target)
         assert not bound.set_own_copy(target, b_book)
     bound.forget()
@@ -927,8 +936,8 @@ def test_removing_a_shelf_book_keeps_the_entry_and_clears_the_link(site, readers
     book = site.shelf_book("a")
     linked = site.call("a", "PUT", f"/api/history/{entry}/book", json={"book_id": book})
     assert linked.status_code == 200 and linked.json()["book_id"] == book
-    # Part 6 (the lead's decision): the detail, as local's set_own_copy answers it.
-    assert set(linked.json()) == ENTRY_KEYS | {"review", "marks"}
+    # The ADR 0059 addendum (2026-12-10) supersedes part 6 here: the list's entry, in both modes.
+    assert set(linked.json()) == ENTRY_KEYS
     assert str(entries_of(database, a)[0]["shelf_book_id"]) == book
     assert site.call("a", "DELETE", f"/api/books/{book}").status_code == 204
     [kept] = entries_of(database, a)

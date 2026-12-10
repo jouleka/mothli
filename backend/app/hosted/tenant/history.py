@@ -23,7 +23,7 @@ import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
 
-from app.history import STATUSES
+from app.history import MARKS_CURSOR, MARKS_PAGE, MAX_MARKS_PAGE, STATUSES
 from app.history_files import (
     HOSTED_MAX_ROWS,
     HOSTED_MAX_UPLOAD_BYTES,
@@ -158,14 +158,17 @@ async def history_glimpse(request: Request, response: Response,
 
 @router.get("/{entry_id}")
 async def history_entry(entry_id: str, request: Request, response: Response,
+                        marks_limit: int | None = Query(None, ge=1, le=MAX_MARKS_PAGE),
                         owner_id: OwnerId = Depends(_owner)):
+    """The title with its review and marks: every mark, numbered, for app builds that predate
+    pages; with ``marks_limit``, the first page and ``marks_next`` (ADR 0059 addendum)."""
     _private(response)
     _on(request)
     store, catalog = _bound(request, owner_id)
     settings = request.app.state.settings
 
     def detail():
-        entry = store.detail(entry_id)
+        entry = store.detail(entry_id, marks_limit)
         return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(detail)
@@ -174,6 +177,24 @@ async def history_entry(entry_id: str, request: Request, response: Response,
     if entry is None:
         raise HTTPException(404, UNKNOWN_TITLE)
     return entry
+
+
+@router.get("/{entry_id}/marks")
+async def history_marks(entry_id: str, request: Request, response: Response,
+                        after: str = Query(..., pattern=MARKS_CURSOR),
+                        limit: int = Query(MARKS_PAGE, ge=1, le=MAX_MARKS_PAGE),
+                        owner_id: OwnerId = Depends(_owner)):
+    """The page of a title's marks after the cursor ``after``, a previous page's ``next``."""
+    _private(response)
+    _on(request)
+    store, _catalog = _bound(request, owner_id)
+    try:
+        found = await run_in_threadpool(store.marks, entry_id, after, limit)
+    except CompanionDatabaseBusy:
+        raise _reading_busy() from None
+    if found is None:
+        raise HTTPException(404, UNKNOWN_TITLE)
+    return found
 
 
 async def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
@@ -223,7 +244,7 @@ async def set_own_copy(entry_id: str, copy: OwnCopy, request: Request, response:
             raise HTTPException(404, UNKNOWN_BOOK)
         if not store.set_own_copy(entry_id, copy.book_id):
             return None
-        entry = store.detail(entry_id)
+        entry = store.entry(entry_id)
         return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(link)

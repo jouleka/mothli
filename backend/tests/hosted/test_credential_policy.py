@@ -160,6 +160,7 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/history"): READ,
     ("GET", "/api/history/glimpse"): READ,
     ("GET", "/api/history/{entry_id}"): READ,
+    ("GET", "/api/history/{entry_id}/marks"): READ,
     ("POST", "/api/history/upload"): WRITE,
     ("PUT", "/api/history/{entry_id}/book"): WRITE,
     ("DELETE", "/api/history/{entry_id}"): WRITE,
