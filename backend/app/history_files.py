@@ -45,7 +45,7 @@ from datetime import UTC, date, datetime
 from html.parser import HTMLParser
 from typing import Literal, TypedDict
 
-from app.classics import author_key, title_key
+from app.match_keys import author_key, title_key
 
 Source = Literal["goodreads", "storygraph", "kindle", "libby", "readwise", "koreader", "calibre", "other"]
 Status = Literal["read", "reading", "want", "abandoned"]
@@ -161,6 +161,22 @@ _PENDING = _PIECE
 # as NUL, which no file read this far holds (_text refuses one), and handle_data turns it back.
 _NOT_A_TAG = re.compile(r"<(?![A-Za-z/!?])")
 _LESS_THAN = "\x00"
+# Tags read in one file: a notebook writes about ten a passage and a review a few a paragraph.
+# html.parser takes about 1.5 µs a tag, so 8 MiB of "<b>" took 4 s here and 10 s on the server.
+_TAGS_A_ROW = 16
+_TAGS_ANYWAY = 20_000
+# Objects and values (about one a comma) in one JSON file: a Libby timeline item has 4 and 16,
+# a KOReader highlight 1 and 7. json.loads builds them all before a row is counted.
+_OBJECTS_A_ROW = 8
+_VALUES_A_ROW = 32
+# A header and the lines before it are short; a line this long is no export's, and splitting it
+# into columns three ways took 400 MB.
+_HEADER_LINE = 64 * 1024
+# Lines of a table are read a piece of this size at a time. A line longer than two pieces may
+# hold a long review, but not this many separators: csv would make each field a Python object
+# (8 MiB of commas took 170 MB) before the row could be counted too wide.
+_LINES_PIECE = 1024 * 1024
+_LONG_LINE_SEPARATORS = 100_000
 # The longest Kindle meta line read: a real one is under 200 characters.
 _META = 500
 # Python's default (131,072 characters) raises on a long field; the field is read, then clipped.
@@ -251,9 +267,11 @@ class _Text(HTMLParser):
 
 
 def _feed(parser: HTMLParser, markup: str, clock: _Clock) -> None:
-    markup = _NOT_A_TAG.sub(_LESS_THAN, markup)
     for at in range(0, len(markup), _PIECE):
-        parser.feed(markup[at:at + _PIECE])
+        # A piece at a time: over the whole markup the substitution held each run between two
+        # "<" as a string of its own (240 MB for 8 MiB of "<Ā"). One character more is looked at,
+        # for a "<" ending the piece, and dropped: the substitution keeps every length.
+        parser.feed(_NOT_A_TAG.sub(_LESS_THAN, markup[at:at + _PIECE + 1])[:_PIECE])
         clock.check()
         # html.parser holds what it cannot finish yet in ``rawdata`` and reads it again from its
         # start with each piece fed after, so one endless tag would take time growing with the
@@ -477,15 +495,34 @@ def _split(line: str, delimiter: str) -> list[str]:
         return []
 
 
-def _header(stream: io.StringIO) -> tuple[str, list[str], str, list[str]]:
+def _lines(text: str):
+    """The text's lines with their endings, as ``io.StringIO(text, newline="")`` gives them, read
+    a piece at a time: one StringIO of the whole holds it at four bytes a character. A piece ends
+    after a line end, so no line is cut."""
+    at = 0
+    while at < len(text):
+        end = _LINE_END.search(text, min(at + _LINES_PIECE, len(text)))
+        piece = text[at:end.end() if end else len(text)]
+        if len(piece) > 2 * _LINES_PIECE and \
+                sum(piece.count(separator) for separator in _DELIMITERS) > _LONG_LINE_SEPARATORS:
+            raise HistoryFileError("too_many_columns")
+        yield from io.StringIO(piece, newline="")
+        at += len(piece)
+
+
+def _header(lines) -> tuple[str, list[str], str, list[str]]:
     """(kind, columns, delimiter, the non-empty lines before the header): the header is the first
     of the first 10 non-empty lines that names a known set of columns, split by whichever of
     comma, semicolon and tab finds the most known columns in it (ties go to the comma)."""
     before = []
     while len(before) < 10:
-        line = stream.readline()
+        line = next(lines, "")
         if not line:
             break
+        # No export's header or preamble is this long: only its start is split. A header naming
+        # known columns there has too many of them; any other such line is no export's.
+        long = len(line) > _HEADER_LINE
+        line = line[:_HEADER_LINE]
         if not line.strip():
             continue
         best, columns = ",", []
@@ -495,30 +532,32 @@ def _header(stream: io.StringIO) -> tuple[str, list[str], str, list[str]]:
                 best, columns = delimiter, names
         kind = _kind(set(columns))
         if kind is not None:
-            if len(columns) > _MAX_COLUMNS:
+            if long or len(columns) > _MAX_COLUMNS:
                 raise HistoryFileError("too_many_columns")
             return kind, columns, best, before
+        if long:
+            raise HistoryFileError("unknown_format")
         before.append(line)
     raise HistoryFileError("unknown_format")
 
 
-def _rows(stream: io.StringIO, columns: list[str], delimiter: str, max_rows: int, clock: _Clock):
-    """Every data row as {column: value}, short rows padded. Refused, not cut short: a damaged
-    quote, a row wider than any app writes, or more rows than ``max_rows``."""
-    rows = []
+def _rows(lines, columns: list[str], delimiter: str, max_rows: int, clock: _Clock):
+    """Each data row as {column: value}, short rows padded, one at a time. Refused, not cut short:
+    a damaged quote, a row wider than any app writes, or more rows than ``max_rows``."""
+    count = 0
     try:
-        for fields in csv.reader(stream, delimiter=delimiter, strict=True):
+        for fields in csv.reader(lines, delimiter=delimiter, strict=True):
             clock.tick()
             if not any(field.strip() for field in fields):
                 continue
             if len(fields) > _MAX_COLUMNS:
                 raise HistoryFileError("too_many_columns")
-            if len(rows) >= max_rows:
+            if count >= max_rows:
                 raise HistoryFileError("too_many_rows")
-            rows.append(dict(zip(columns, fields + [""] * (len(columns) - len(fields)))))
+            count += 1
+            yield dict(zip(columns, fields + [""] * (len(columns) - len(fields))))
     except csv.Error as exc:
         raise HistoryFileError("damaged") from exc
-    return rows
 
 
 def _first(row: dict, names) -> str:
@@ -652,9 +691,11 @@ def _kindle_notes(rows, clock, before, delimiter):
 
 
 def _delimited(text: str, max_rows: int, clock: _Clock):
-    stream = io.StringIO(text, newline="")
-    kind, columns, delimiter, before = _header(stream)
-    rows = _rows(stream, columns, delimiter, max_rows, clock)
+    lines = _lines(text)
+    kind, columns, delimiter, before = _header(lines)
+    if kind in ("goodreads", "calibre", "other"):
+        _few_tags(text, max_rows)
+    rows = _rows(lines, columns, delimiter, max_rows, clock)
     if kind == "goodreads":
         return _goodreads(rows, clock)
     if kind == "storygraph":
@@ -919,7 +960,13 @@ class _Notebook(HTMLParser):
         self._close()
 
 
+def _few_tags(text: str, max_rows: int) -> None:
+    if text.count("<") > _TAGS_ANYWAY + _TAGS_A_ROW * max_rows:
+        raise HistoryFileError("too_many_rows")
+
+
 def _notebook(text: str, max_rows: int, clock: _Clock):
+    _few_tags(text, max_rows)
     reader = _Notebook()
     _feed(reader, text, clock)
     title = next((words for kind, words, _ in reader.parts if kind == "bookTitle"), "")
@@ -1048,6 +1095,9 @@ def _timeline(items, max_rows, clock):
 
 
 def _json(text: str, max_rows: int, clock: _Clock):
+    if (text.count("{") > _OBJECTS_A_ROW * max_rows + 1000
+            or text.count(",") > _VALUES_A_ROW * max_rows + 1000):
+        raise HistoryFileError("too_many_rows")
     try:
         data = json.loads(text, parse_constant=_refuse_constant)
     except (ValueError, RecursionError) as exc:
@@ -1117,7 +1167,8 @@ def _text(blob: bytes) -> str:
     if "\x00" in text or len(_CONTROLS.findall(head)) > 0.01 * len(head):
         raise HistoryFileError("not_text")
     # Kindle's clippings carry byte-order marks in the middle of the file too.
-    text = text.replace("\ufeff", "")
+    if "\ufeff" in text:
+        text = text.replace("\ufeff", "")
     if not text.strip():
         raise HistoryFileError("empty_file")
     return text

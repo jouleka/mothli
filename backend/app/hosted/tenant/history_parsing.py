@@ -32,9 +32,9 @@ _pool: ProcessPoolExecutor | None = None
 _guard = threading.Lock()
 
 
-def _parse(blob: bytes, max_rows: int, deadline: float) -> ParsedHistory:
-    """What the child runs: the parser, with nothing of the web process's state."""
-    return parse_history_file(blob, max_rows=max_rows, deadline=deadline)
+# What the child runs, named by its module: the child imports ``app.history_files`` and what it
+# needs, nothing of the web app.
+_parse = parse_history_file
 
 
 def _the_pool() -> ProcessPoolExecutor:
@@ -68,7 +68,7 @@ async def parse_apart(blob: bytes, *, max_rows: int, deadline: float) -> ParsedH
     ``unreadable`` for one that died; anything else the parse raised comes through as it is."""
     pool = _the_pool()
     try:
-        future = pool.submit(_parse, blob, max_rows, deadline)
+        future = pool.submit(_parse, blob, max_rows=max_rows, deadline=deadline)
     except (BrokenProcessPool, RuntimeError):
         _discard(pool, kill=True)
         raise HistoryFileError("unreadable") from None

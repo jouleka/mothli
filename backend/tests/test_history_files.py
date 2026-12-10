@@ -198,7 +198,7 @@ def test_files_we_do_not_read_are_refused_with_a_plain_explanation(content, code
 
 def test_csv_fields_may_hold_commas_doubled_quotes_and_line_breaks():
     stream = io.StringIO('a,"b, c","d ""e""\nf"\r\n1,,3\n', newline="")
-    rows = history_files._rows(stream, ["a", "b", "c"], ",", 10, history_files._Clock(1e18))
+    rows = list(history_files._rows(stream, ["a", "b", "c"], ",", 10, history_files._Clock(1e18)))
     assert rows == [{"a": "a", "b": "b, c", "c": 'd "e"\nf'}, {"a": "1", "b": "", "c": "3"}]
 
 
@@ -475,3 +475,76 @@ def test_a_less_than_sign_that_opens_no_tag_is_kept_as_text():
     review = parse('Title,Author,My Review\nEmma,Jane Austen,"a <3 b < c <b>bold</b> 1<2"\n'
                    ).books[0]["review"]
     assert review == "a <3 b < c bold 1<2"
+
+
+MIB = 1024 * 1024
+NOTEBOOK_HEAD = '<div class="bookTitle">B</div><div class="authors">A</div>'
+
+
+def filled(head: bytes, unit: bytes, tail: bytes = b"", size: int = 8 * MIB) -> bytes:
+    return head + unit * ((size - len(head) - len(tail)) // len(unit)) + tail
+
+
+# Hostile files, each 8 MiB unless cut by a bound, and as much as each bound lets through.
+ROWS = HOSTED_MAX_ROWS
+HOSTILE = {   # built when a test asks: about 100 MB in all
+    "one header line": lambda: filled(b"", b"x,"),
+    "one cp1252 line": lambda: filled(b"", b"\xe9,"),
+    "one wide row": lambda: filled(b"Title,Author\n", b","),
+    "a row just under the line bound": lambda: b"Title,Author\n" + b"," * (2 * MIB - 100) + b"\n",
+    "a long line of short fields": lambda: (b"Title,Author\n" + b"ab," * (2 * MIB // 3)
+                                            + b"," * 99_000 + b"\n"),
+    "a review of <": lambda: filled(b'Title,Author,Exclusive Shelf,My Review\nA,B,read,"', b"<",
+                                   b'"\n'),
+    "a review of <b> over lines": lambda: (b'Title,Author,Exclusive Shelf,My Review\nA,B,read,"'
+                                           + b"<b>\n" * 400_000 + b'"\n'),
+    "JSON of empty objects": lambda: filled(b'{"timeline":[', b"{},", b"{}]}"),
+    "JSON objects at the bound": lambda: (
+        b'{"timeline":[' + b'{"a":"bc","d":"ef","g":"hi","j":"kl"},' * (8 * ROWS - 10) + b"{}]}"),
+    "JSON values at the bound": lambda: b'{"timeline":[' + b'"ab",' * (32 * ROWS) + b'"ab"]}',
+    "a notebook of <\u0100": lambda: filled(NOTEBOOK_HEAD.encode(), "<\u0100".encode()),
+    "a notebook of <": lambda: filled(NOTEBOOK_HEAD.encode(), b"<"),
+    "an ordinary Goodreads file": lambda: ("Title,Author,Exclusive Shelf,My Review\n" + "".join(
+        f"Book {n},Ann Author{n},read,{'words and more words ' * 15}\n"
+        for n in range(ROWS))).encode(),
+}
+_MEASURE = r'''
+import resource, sys, time
+import app.history_files as hf
+blob = open(sys.argv[1], "rb").read()
+try:
+    hf.parse_history_file(blob, max_rows=hf.HOSTED_MAX_ROWS, deadline=time.monotonic() + 60)
+except hf.HistoryFileError:
+    pass
+peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+print(peak / (2**20 if sys.platform == "darwin" else 2**10))
+'''
+
+
+@pytest.mark.parametrize("name", HOSTILE)
+def test_no_file_takes_the_hosted_worker_past_150_mb(name, tmp_path):
+    """Security S1: one 8 MiB header line took 303 MB of heap, a JSON array of "{}" 212 MB, a
+    notebook of "<Ā" 240 MB. Measured as the worker's whole peak RSS, interpreter included, in a
+    fresh process as the pool starts one."""
+    import subprocess
+    import sys
+
+    path = tmp_path / "upload"
+    path.write_bytes(HOSTILE[name]())
+    peak = float(subprocess.run([sys.executable, "-c", _MEASURE, str(path)], check=True,
+                                capture_output=True, text=True,
+                                cwd=Path(__file__).parents[1]).stdout)
+    assert peak < 150, (name, peak)
+
+
+@pytest.mark.parametrize("unit", [b"<b>", b"<!x>", b"<?x>", "<Ā".encode()])
+def test_a_notebook_of_endless_tags_ends_quickly(unit):
+    """Security S2: 8 MiB of "<b>", "<!x>" or "<?x>" ran to the 10 s deadline on the server
+    (4 s here); the bar is 3 s. Refused by its count of tags, and as many as that lets through
+    are read in well under 3 s on the server (about 2.4 times as slow as here)."""
+    started = time.monotonic()
+    assert refused(filled(NOTEBOOK_HEAD.encode(), unit)) == "too_many_rows"
+    assert time.monotonic() - started < 0.5
+    started = time.monotonic()
+    parse(NOTEBOOK_HEAD.encode() + unit * (20_000 + 16 * ROWS - 10))
+    assert time.monotonic() - started < 1.5

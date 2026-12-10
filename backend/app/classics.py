@@ -19,7 +19,6 @@ set ``CLASSICS_MIN_YEARS_SINCE_DEATH``; books with an unrecorded death year are 
 import gzip
 import re
 import threading
-import unicodedata
 from collections import Counter
 from datetime import UTC, datetime
 from difflib import SequenceMatcher
@@ -31,6 +30,7 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 
 from app.ingest.cover import image_type
+from app.match_keys import NOT_WORD, author_key, fold, title_key
 
 CATALOG_PATH = Path(__file__).with_name("classics_catalog.tsv.gz")
 SOURCE_NAME = "Project Gutenberg"
@@ -128,18 +128,6 @@ class _Row(NamedTuple):
     blurb: str
     title_key: str  # the title, folded for matching
     hay: str  # title and author, folded
-
-
-def fold(text):
-    """Case- and accent-insensitive form used for matching: ``Brontë`` finds ``bronte``."""
-    if not text:
-        return ""
-    # Most titles and names are plain ASCII, which decomposes to itself with no marks to drop:
-    # the same answer without a Python step per letter (the catalogue, and an import's every row).
-    if text.isascii():
-        return text.casefold()
-    plain = unicodedata.normalize("NFKD", text)
-    return "".join(ch for ch in plain if not unicodedata.combining(ch)).casefold()
 
 
 @lru_cache(maxsize=1)
@@ -316,27 +304,6 @@ def search(query="", *, language=None, genre=None, mood=None, offset=0, limit=40
     return len(found), [_entry(row) for row in found[offset:offset + limit]]
 
 
-_NOT_WORD = re.compile(r"[^\w]+", re.UNICODE)
-_ASIDE = re.compile(r"\([^)]*\)|\[[^\]]*\]")
-
-
-def title_key(title):
-    """A title reduced to what two editions of a book share: no series note, subtitle or article."""
-    text = fold(_ASIDE.sub(" ", title or ""))
-    text = re.split(r"\s*[:;]\s+|\s+[-–—]\s+", text, maxsplit=1)[0]
-    text = _NOT_WORD.sub(" ", text).strip()
-    return re.sub(r"^(the|a|an) ", "", text)
-
-
-def author_key(author):
-    """The surname of the first author, which survives "Austen, Jane" as well as "Jane Austen"."""
-    first = re.split(r"\s*(?:;|&| and |\|)\s*", author or "", maxsplit=1)[0]
-    if "," in first:
-        first = first.split(",", 1)[0]
-    words = _NOT_WORD.sub(" ", fold(_ASIDE.sub(" ", first))).split()
-    return words[-1] if words else ""
-
-
 @lru_cache(maxsize=8)
 def _by_title(min_years_since_death, year):
     found = {}
@@ -356,7 +323,7 @@ def match_title(title, author, *, min_years_since_death=0, today=None):
     year = (today or datetime.now(UTC)).year
     best = None
     for row in _by_title(max(int(min_years_since_death), 0), year).get(key, ()):
-        names = _NOT_WORD.sub(" ", row.hay[len(row.title_key) + 1:]).split()
+        names = NOT_WORD.sub(" ", row.hay[len(row.title_key) + 1:]).split()
         if surname in names or any(SequenceMatcher(None, surname, name).ratio() >= 0.84 for name in names):
             if row.language == "en":
                 return str(row.pg)
