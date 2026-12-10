@@ -504,8 +504,12 @@ function EntrySheet({
   useEffect(() => {
     ref.current?.focus();
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
-      else keepTabFocusInside(ref.current, event);
+      if (event.key === "Escape") return onClose();
+      // a highlight or the list holds focus after "Show more" went: Tab goes on from there, and
+      // nothing focusable follows the list but "Remove from my history"
+      const at = document.activeElement;
+      if (at instanceof HTMLElement && at !== ref.current && ref.current?.contains(at) && at.tabIndex < 0) return;
+      keepTabFocusInside(ref.current, event);
     };
     document.addEventListener("keydown", onKey);
     const scroll = document.body.style.overflow;

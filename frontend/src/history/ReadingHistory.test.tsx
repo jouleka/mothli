@@ -794,6 +794,9 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     await user.keyboard("{Enter}");
     await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
     expect(document.activeElement).toBe(within(sheet).getByText("Passage b").closest("li"));
+    // and Tab goes on from there, not back to the top of the sheet
+    await user.tab();
+    expect(document.activeElement).toBe(within(sheet).getByRole("button", { name: "Remove from my history" }));
   });
 
   // Catches: a page that comes after the sheet closed acting on the screen behind it.
