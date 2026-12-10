@@ -29,8 +29,8 @@ MAX_MARKS = 100_000
 MAX_STORED_BYTES = 64 * 1024 * 1024
 _CHUNK = 2_000
 _EXPORT_PAGE = 1_000
-# What one import may hold the database for, whatever the deadline left: a statement, and a wait
-# for a lock (the reader's history lock, or a row another transaction holds).
+# What one import or forget may hold the database for, whatever the deadline left: a statement,
+# and a wait for a lock (the reader's history lock, or a row another transaction holds).
 _STATEMENT_TIMEOUT = "15s"
 _LOCK_TIMEOUT = "5s"
 
@@ -155,6 +155,12 @@ def fit_history(elsewhere: list[dict]) -> list[dict]:
 
 class HostedHistory(OwnerBoundAdapter):
     __slots__ = ()
+
+    def _bound(self, conn) -> None:
+        """What an import or a forget may hold the database for, however long the reader's
+        history: a statement, and a wait for a lock."""
+        conn.execute("SELECT set_config('statement_timeout', %s, true),"
+                     " set_config('lock_timeout', %s, true)", (_STATEMENT_TIMEOUT, _LOCK_TIMEOUT))
 
     def _lock(self, conn) -> None:
         """Two imports, or an import and a forget, of one reader never interleave."""
@@ -284,6 +290,7 @@ class HostedHistory(OwnerBoundAdapter):
             if public is None:
                 return 0
         with self._transaction() as conn:
+            self._bound(conn)
             self._lock(conn)
             if entry_id is None:
                 conn.execute("DELETE FROM public.history_marks WHERE owner_id = %s", (owner,))
@@ -318,9 +325,7 @@ class HostedHistory(OwnerBoundAdapter):
         marks = [(_keys(mark["title"], mark["author"]), mark) for mark in parsed.highlights]
         wanted = sorted({keys[0] for keys, _ in books + marks if keys[0]})
         with self._transaction() as conn:
-            conn.execute("SELECT set_config('statement_timeout', %s, true),"
-                         " set_config('lock_timeout', %s, true)",
-                         (_STATEMENT_TIMEOUT, _LOCK_TIMEOUT))
+            self._bound(conn)
             self._lock(conn)
             known = conn.execute(
                 "SELECT entry_id, title_key, author_key, review IS NOT NULL AS reviewed"
@@ -454,6 +459,9 @@ class HostedHistory(OwnerBoundAdapter):
                     elif keys in from_books:
                         counts["books_updated"] += 1
 
+            # Before the marks' foreign-key checks and the library match's join: numbers that
+            # predate this reader's history make each of them read all of it (migration 0055).
+            conn.execute("SELECT public.history_statistics_refresh()")
             new_marks, seen = [], set()
             if placed:
                 existing = {(row["entry_id"], row["fingerprint"]) for row in conn.execute(

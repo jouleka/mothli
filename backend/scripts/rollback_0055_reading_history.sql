@@ -16,6 +16,7 @@
 -- -t history_marks) if they must be kept.
 SET LOCAL lock_timeout = '5s';
 
+DROP FUNCTION history_statistics_refresh();
 DROP TABLE history_marks;
 DROP TABLE history_entries;
 

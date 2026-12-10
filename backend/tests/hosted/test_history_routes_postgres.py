@@ -21,7 +21,7 @@ import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-from app.history_files import HistoryFileError, ParsedHistory
+from app.history_files import HOSTED_SECONDS, HistoryFileError, ParsedHistory
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
@@ -279,9 +279,9 @@ def test_one_title_by_thousands_of_authors_is_brought_in_in_bounded_time(history
 
 def test_storing_a_file_keeps_the_deadline_and_a_bound_on_the_database(readers, tenant_dsn,
                                                                      database, monkeypatch):
-    """The import has the upload's deadline (nothing kept past it), and its transaction a
-    statement and a lock timeout: a wait on the reader's history lock ends, and so would a slow
-    statement."""
+    """The import has the upload's deadline (nothing kept past it), and its transaction, as a
+    forget's, a statement and a lock timeout: a wait on the reader's history lock ends, and so
+    would a slow statement."""
     a = OwnerId(readers["a"])
     store = companion_history.HostedHistory(tenant_dsn, a)
     with pytest.raises(HistoryFileError) as late:
@@ -297,10 +297,65 @@ def test_storing_a_file_keeps_the_deadline_and_a_bound_on_the_database(readers, 
         with pytest.raises(psycopg.errors.LockNotAvailable):
             store.import_parsed(poems(1))
         assert time.monotonic() - started < 2
+        # Forgetting waits no longer (performance NEW-1).
+        for entry in (None, str(uuid.uuid4())):
+            with pytest.raises(psycopg.errors.LockNotAvailable):
+                store.forget(entry)
+        assert time.monotonic() - started < 4
     monkeypatch.setattr(companion_history, "_STATEMENT_TIMEOUT", "1ms")
     with pytest.raises(psycopg.errors.QueryCanceled):
         store.import_parsed(poems(20_000))
     assert rows(database, "SELECT 1 FROM history_entries WHERE owner_id=%s", a.value) == []
+
+
+def library(count: int) -> ParsedHistory:
+    return ParsedHistory("goodreads", tuple(
+        {"title": f"Book {n}", "author": f"Ann Writer{n}", "isbn": None, "status": "read",
+         "rating": None, "finished_on": None, "added_on": None, "review": None}
+        for n in range(count)), ())
+
+
+def passages(books: int, count: int) -> ParsedHistory:
+    """``count`` highlights spread over the books of ``library(books)``."""
+    return ParsedHistory("readwise", (), tuple(
+        {"title": f"Book {n % books}", "author": f"Ann Writer{n % books}",
+         "text": f"Passage {n} of a book.", "note": None, "location": None, "position": None,
+         "made_at": None} for n in range(count)))
+
+
+def test_a_second_large_file_is_stored_in_time_while_the_statistics_say_the_tables_are_empty(
+        readers, tenant_dsn, database):
+    """Performance NEW-1: with the planner's statistics taken while the tables were empty (a
+    fresh deployment, or histories forgotten since), each new mark's foreign-key check read the
+    reader's whole history, so a second large file (a library, then its highlights) was refused
+    ``too_slow``, and forgetting everything was as slow. Autovacuum is held off so nothing
+    freshens the statistics behind the test's back."""
+    with psycopg.connect(database, autocommit=True) as admin:
+        for table in ("history_entries", "history_marks"):
+            admin.execute(f"ALTER TABLE {table} SET (autovacuum_enabled = false)")
+        # Another reader's large history, forgotten: the tables are empty, their pages are not.
+        admin.execute("INSERT INTO history_entries (owner_id, title_key, author_key, title,"
+                      " search_text, sources, status) SELECT %s, 'gone ' || n, 'ann', 'Gone',"
+                      " 'gone', ARRAY['goodreads'], 'read' FROM generate_series(1, 17000) AS n",
+                      (readers["a"],))
+        admin.execute("INSERT INTO history_marks (owner_id, entry_id, fingerprint, text, source)"
+                      " SELECT owner_id, entry_id, md5(entry_id::text), 'Gone.', 'readwise'"
+                      " FROM history_entries")
+        admin.execute("DELETE FROM history_entries")
+        admin.execute("ANALYZE history_entries")
+        admin.execute("ANALYZE history_marks")
+    store = companion_history.HostedHistory(tenant_dsn, OwnerId(readers["b"]))
+    took = {}
+    for name, parsed, counted, expected in (
+            ("library", library(17_000), "books_added", 17_000),
+            ("highlights", passages(17_000, 20_000), "highlights_added", 20_000)):
+        started = time.monotonic()
+        assert store.import_parsed(parsed, deadline=started + HOSTED_SECONDS)[counted] == expected
+        took[name] = time.monotonic() - started
+    started = time.monotonic()
+    assert store.forget() == 17_000
+    took["forget"] = time.monotonic() - started
+    assert max(took.values()) < HOSTED_SECONDS / 2, took
 
 
 def test_the_file_is_read_in_a_worker_process_that_is_recycled_killed_and_shut_down(

@@ -161,6 +161,10 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     # Where a reader stands (migration 0042, ADR 0046), which runs as its caller, so row-level
     # security shows the reader only their own row and spend.
     "reader_plan_state(uuid)": frozenset({"EXECUTE"}),
+    # ADR 0059 (migration 0055): an import brings the planner's numbers for history_entries up to
+    # date when they cannot have seen the reader's own history; it answers only whether it did.
+    # The worker holds nothing on it.
+    "history_statistics_refresh()": frozenset({"EXECUTE"}),
 }
 
 # ADR 0045 sections 1 and 7, step 3 (migration 0039): the billing role, used only by Paddle's

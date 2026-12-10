@@ -50,6 +50,9 @@ def _shape(conn) -> dict:
             "SELECT indexname FROM pg_indexes WHERE schemaname = 'public' ORDER BY 1").fetchall(),
         "history": conn.execute(
             "SELECT version, name FROM app_schema_migrations ORDER BY 1").fetchall(),
+        "functions": conn.execute(
+            "SELECT p.oid::regprocedure::text FROM pg_proc AS p JOIN pg_namespace AS n"
+            " ON n.oid = p.pronamespace WHERE n.nspname = 'public' ORDER BY 1").fetchall(),
     }
 
 
@@ -107,6 +110,40 @@ def test_only_plain_reading_records_fit_and_marks_go_with_their_entry(database: 
             conn.execute(MARK, (other, entry, "1" * 32, "z", "kindle"))
         conn.execute("DELETE FROM history_entries WHERE owner_id = %s", (owner,))
         assert conn.execute("SELECT count(*) FROM history_marks").fetchone()[0] == 0
+
+
+def test_the_statistics_refresh_runs_as_its_owner_and_only_when_the_numbers_miss_the_reader(
+        database: str) -> None:
+    """Performance NEW-1: an import refreshes the planner's numbers for history_entries through
+    a security definer that PUBLIC cannot call, with a pinned search path and a short lock wait,
+    and that analyzes only when the numbers hold fewer rows than the calling reader has."""
+    apply_migrations(database)
+    with psycopg.connect(database) as conn:
+        assert conn.execute(
+            "SELECT prosecdef, proconfig, pg_get_function_identity_arguments(oid),"
+            " pg_get_function_result(oid), has_function_privilege('public', oid, 'EXECUTE')"
+            " FROM pg_proc WHERE oid = 'history_statistics_refresh()'::regprocedure").fetchone() == (
+            True, ["search_path=pg_catalog, public, pg_temp", "lock_timeout=2s"], "", "boolean",
+            False)
+        # No role but its owner holds it: the tenant role's EXECUTE comes from its grant list
+        # (app.hosted.tenant.grants), and the worker's list does not name it.
+        assert conn.execute(
+            "SELECT count(*) FROM pg_proc, aclexplode(proacl) AS held WHERE pg_proc.oid ="
+            " 'history_statistics_refresh()'::regprocedure AND held.grantee <> proowner"
+            ).fetchone() == (0,)
+        # Its marks' key starts with the columns the cascade from an entry deletes by.
+        assert conn.execute("SELECT pg_get_indexdef('history_marks_pkey'::regclass)").fetchone()[
+            0].endswith("(owner_id, entry_id, mark_id)")
+        owner = _reader(conn)
+        conn.execute("ANALYZE history_entries")
+        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
+        for title in ("emma", "persuasion", "sanditon"):
+            conn.execute(ENTRY, (owner, title))
+        refresh = "SELECT history_statistics_refresh()"
+        assert conn.execute(refresh).fetchone() == (True,)
+        assert conn.execute("SELECT reltuples FROM pg_class WHERE oid = 'history_entries'::regclass"
+                            ).fetchone() == (3,)
+        assert conn.execute(refresh).fetchone() == (False,)
 
 
 def test_the_rollback_script_restores_the_schema_before_0055(database: str, monkeypatch) -> None:

@@ -53,7 +53,12 @@ CREATE TABLE history_marks (
                  ('goodreads','storygraph','kindle','libby','readwise','koreader','calibre','other')),
   -- A passage short enough to greet the reader with on the history page.
   glimpse      BOOLEAN GENERATED ALWAYS AS (char_length(text) BETWEEN 40 AND 360) STORED,
-  PRIMARY KEY (owner_id, mark_id),
+  -- ADR 0059 deviation: keyed (owner_id, entry_id, mark_id), not (owner_id, mark_id). Forgetting
+  -- an entry deletes its marks by (owner_id, entry_id) through the cascade, once per entry; with
+  -- an index on (owner_id, mark_id) the planner could pick it under stale statistics and read the
+  -- reader's every mark for each entry (23 s to forget 17k books). Now every index that can serve
+  -- that delete starts with both columns, whatever the statistics say.
+  PRIMARY KEY (owner_id, entry_id, mark_id),
   UNIQUE (owner_id, entry_id, fingerprint),
   FOREIGN KEY (owner_id, entry_id) REFERENCES history_entries (owner_id, entry_id) ON DELETE CASCADE,
   CHECK (text <> '' OR note IS NOT NULL)
@@ -72,3 +77,42 @@ ALTER TABLE history_marks FORCE ROW LEVEL SECURITY;
 CREATE POLICY history_marks_owner_isolation ON history_marks
   USING (owner_id = app_current_owner_id())
   WITH CHECK (owner_id = app_current_owner_id());
+
+-- ADR 0059 deviation: the import brings the planner's statistics of history_entries up to date
+-- when they cannot have seen the reader's own history. Each new mark's foreign-key check finds
+-- its entry by (owner_id, entry_id). While the statistics still say the table is (nearly) empty
+-- (a fresh deployment, histories forgotten since, or before autovacuum's next look after a large
+-- import), every owner-first index looks as cheap as the primary key, and the planner
+-- may take one that reads the reader's whole history for every mark: 20,000 highlights after a
+-- 17,000-book library took 12 s and were refused. No index shape avoids that tie while the
+-- table needs its other owner-first indexes, so the import refreshes the numbers instead.
+--
+-- ANALYZE needs the table's owner (PostgreSQL 16 has no MAINTAIN privilege), hence a security
+-- definer, which only the tenant role may call. It takes nothing and answers whether it ran: it
+-- counts the calling reader's entries itself (app.owner_id, as row-level security does) and
+-- analyzes history_entries only when the statistics hold fewer rows than that reader alone, so
+-- a call is cheap whenever the numbers are fine and a caller cannot make it run at will. It
+-- waits at most 2 s for the table's maintenance lock (another import's refresh, held until that
+-- import ends, or autovacuum, which gives way) and otherwise leaves the numbers as they are.
+-- (The body's opening is on one line, as 0054's block's: the migration loader refuses a file in
+-- which a line starts a transaction, and reads the body's first word as that.)
+CREATE FUNCTION history_statistics_refresh()
+RETURNS BOOLEAN
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = pg_catalog, public, pg_temp
+SET lock_timeout = '2s'
+AS $$ BEGIN
+  IF (SELECT reltuples FROM pg_catalog.pg_class WHERE oid = 'public.history_entries'::regclass)
+     >= (SELECT count(*) FROM public.history_entries
+         WHERE owner_id = public.app_current_owner_id()) THEN
+    RETURN false;
+  END IF;
+  ANALYZE public.history_entries;
+  RETURN true;
+EXCEPTION WHEN lock_not_available THEN
+  RETURN false;
+END;
+$$;
+
+REVOKE ALL ON FUNCTION history_statistics_refresh() FROM PUBLIC;
