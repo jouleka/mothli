@@ -42,6 +42,7 @@ import time
 import unicodedata
 from dataclasses import dataclass
 from datetime import UTC, date, datetime
+from html import unescape
 from html.parser import HTMLParser
 from typing import Literal, TypedDict
 
@@ -161,8 +162,9 @@ _PENDING = _PIECE
 # as NUL, which no file read this far holds (_text refuses one), and handle_data turns it back.
 _NOT_A_TAG = re.compile(r"<(?![A-Za-z/!?])")
 _LESS_THAN = "\x00"
-# Tags read in one file: a notebook writes about ten a passage and a review a few a paragraph.
-# html.parser takes about 1.5 µs a tag, so 8 MiB of "<b>" took 4 s here and 10 s on the server.
+# Tags and character references read in one file: a notebook writes about ten a passage and a
+# review a few a paragraph. html.parser takes about 1.5 µs a tag, so 8 MiB of "<b>" took 4 s here
+# and 10 s on the server, and a reference costs about as much.
 _TAGS_A_ROW = 16
 _TAGS_ANYWAY = 20_000
 # Objects and values (about one a comma) in one JSON file: a Libby timeline item has 4 and 16,
@@ -206,12 +208,15 @@ class _Clock:
 
 _NONCHARACTERS = "\ufdd0-\ufdef" + "".join(
     f"{chr(plane * 0x10000 + 0xFFFE)}{chr(plane * 0x10000 + 0xFFFF)}" for plane in range(17))
-# C0 but newline, DEL, C1, zero-width space, word joiner, BOM, bidi marks, embeddings, overrides
-# and isolates, tag characters and noncharacters. ZWJ and ZWNJ stay: emoji, Persian and Indic
-# scripts need them.
+# C0 but newline, DEL, C1, every invisible format character (Unicode's Cf: soft hyphen, zero-width
+# space, word joiner, invisible operators, BOM, bidi marks, embeddings, overrides and isolates,
+# interlinear annotation, tag characters, ...), the Hangul fillers that draw as blanks, and
+# noncharacters. ZWJ and ZWNJ (U+200C, U+200D) stay: emoji, Persian and Indic scripts need them.
 _UNWANTED = re.compile(
-    "[\x00-\x09\x0b-\x1f\x7f-\x9f\u200b\u2060\ufeff\u061c\u200e\u200f\u202a-\u202e"
-    "\u2066-\u2069\U000e0000-\U000e007f" + _NONCHARACTERS + "]")
+    "[\x00-\x09\x0b-\x1f\x7f-\x9f\xad\u0600-\u0605\u061c\u06dd\u070f\u0890\u0891\u08e2"
+    "\u115f\u1160\u180e\u200b\u200e\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\u3164"
+    "\ufeff\uffa0\ufff9-\ufffb\U000110bd\U000110cd\U00013430-\U0001343f\U0001bca0-\U0001bca3"
+    "\U0001d173-\U0001d17a\U000e0000-\U000e007f" + _NONCHARACTERS + "]")
 _LINE_BREAKS = str.maketrans({"\t": " ", "\r": "\n", "\u2028": "\n", "\u2029": "\n",
                               "\x85": "\n"})
 
@@ -278,6 +283,11 @@ def _feed(parser: HTMLParser, markup: str, clock: _Clock) -> None:
         # square of its length.
         if len(parser.rawdata) > _PENDING:
             raise HistoryFileError("damaged")
+    # What html.parser still holds at the end is words, or a "<" + letter or "<!--" that never
+    # closed; close() would drop the second with everything after it ("a<b and more" -> "a").
+    rest, parser.rawdata = parser.rawdata, ""
+    if rest:
+        parser.handle_data(unescape(rest))
     parser.close()
 
 
@@ -426,10 +436,12 @@ def _highlight(title, author, text, note, location, position, made_at) -> Highli
 _GOODREADS_SHELVES = {"read": "read", "currently-reading": "reading", "to-read": "want"}
 _STORYGRAPH_STATUS = {"read": "read", "currently-reading": "reading", "to-read": "want",
                       "did-not-finish": "abandoned", "paused": "reading"}
-_WANT = re.compile(r"to[- ]?read|want|wish|tbr|plan")
+# "to-be-read", "unread", "owned-unread" and "not read" are shelves of books not read yet, so
+# they are tried first; "read", "finished" and "done" count only as whole words.
+_WANT = re.compile(r"to[- ]?(?:be[- ]?)?read|\bunread\b|\bnot[- ]?(?:yet[- ]?)?read\b|want|wish|tbr|plan")
 _ABANDONED = re.compile(r"dnf|did[- ]not[- ]finish|abandon|dropped|gave up")
 _READING = re.compile(r"current|reading|progress|started|paused")
-_READ = re.compile(r"read|finish|complete|done")
+_READ = re.compile(r"\b(?:re-?)?read\b|\bfinish(?:ed)?\b|\bcompleted?\b|\bdone\b")
 
 
 def _status_word(text) -> Status | None:
@@ -583,7 +595,7 @@ def _goodreads(rows, clock):
     return "goodreads", books, []
 
 
-def _storygraph(rows, clock):
+def _storygraph(rows):
     books = []
     for row in rows:
         books.append(_book(
@@ -613,7 +625,7 @@ def _table(rows, clock, source):
     return source, books, []
 
 
-def _readwise(rows, clock):
+def _readwise(rows):
     highlights = []
     for row in rows:
         kind = row.get("location type", "").strip().lower()
@@ -630,7 +642,7 @@ def _readwise(rows, clock):
     return "readwise", [], highlights
 
 
-def _libby_rows(rows, clock):
+def _libby_rows(rows):
     """Libby's timeline spreadsheet: one row per loan, return, hold or renewal. Each book once,
     with no status (a loan is not proof it was finished), added on its earliest event."""
     found: dict[tuple, dict] = {}
@@ -662,7 +674,7 @@ def _libby_day(text: str) -> str | None:
     return at[:10] if at else _day(text)
 
 
-def _kindle_notes(rows, clock, before, delimiter):
+def _kindle_notes(rows, before, delimiter):
     """The e-ink Kindle's emailed CSV: the book's title on the preamble's second line and its
     authors on the line starting "by", then one row per highlight or note."""
     said = [cells[0].strip() for cells in (_split(line, delimiter) for line in before)
@@ -699,13 +711,13 @@ def _delimited(text: str, max_rows: int, clock: _Clock):
     if kind == "goodreads":
         return _goodreads(rows, clock)
     if kind == "storygraph":
-        return _storygraph(rows, clock)
+        return _storygraph(rows)
     if kind == "kindle_notes":
-        return _kindle_notes(rows, clock, before, delimiter)
+        return _kindle_notes(rows, before, delimiter)
     if kind == "readwise":
-        return _readwise(rows, clock)
+        return _readwise(rows)
     if kind == "libby":
-        return _libby_rows(rows, clock)
+        return _libby_rows(rows)
     return _table(rows, clock, kind)
 
 
@@ -721,6 +733,9 @@ _RANGE = re.compile(r"(\d{1,9})(?:\s*(?:-|–|t/m)\s*(\d{1,9}))?")
 _CLIPPING_LIMIT = "<you have reached the clipping limit for this item>"
 _TIME = re.compile(r"(\d{1,2}):(\d{2})(?::(\d{2}))?(?:\s*([AaPp])\.?\s*[Mm]\b)?")
 _CJK_DAY = re.compile(r"(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日")
+# Chinese and Japanese write the half of the day before the time: 下午9:25:22, 午前0:05.
+_CJK_PM = ("下午", "午後")
+_CJK_AM = ("上午", "午前")
 _WORD = re.compile(r"\d+|[^\W\d_]+")
 _MONTH_NAMES = (
     # English, German, French, Spanish, Italian, Dutch, Portuguese, Polish and Russian (the last
@@ -758,8 +773,13 @@ def _clipping_time(stamp: str) -> str | None:
     if not clock:
         return None
     hour, minute, second = int(clock[1]), int(clock[2]), int(clock[3] or 0)
+    said = stamp[:clock.start()].rstrip()
     if clock[4]:
         hour = hour % 12 + (12 if clock[4] in "Pp" else 0)
+    elif said.endswith(_CJK_PM):
+        hour = hour % 12 + 12
+    elif said.endswith(_CJK_AM):
+        hour %= 12
     rest = stamp[:clock.start()] + " " + stamp[clock.end():]
     if found := _CJK_DAY.search(rest):
         year, month, day = int(found[1]), int(found[2]), int(found[3])
@@ -902,6 +922,8 @@ def _joined(kept: list[dict], clock: _Clock) -> list[Highlight]:
 # ---- the Kindle app's notebook (part 3.7) ----------------------------------------------------
 
 _NOTEBOOK_CLASSES = ("bookTitle", "authors", "sectionHeading", "noteHeading", "noteText")
+# How the notebook is known, as parsers.ts knew it: older Kindle apps quote with ' or not at all.
+_NOTEBOOK_MARK = re.compile(r"class\s*=\s*[\"']?(?:noteHeading|bookTitle)\b")
 # "Location 1,783", "Position 1.045", "Page 40", "Seite 61": a location wins over a page.
 _NOTEBOOK_PLACES = tuple(
     (label, re.compile(rf"(?:{words})\s+(\d{{1,3}}(?:[.,]\d{{3}})+|\d{{1,9}})", re.IGNORECASE))
@@ -961,7 +983,7 @@ class _Notebook(HTMLParser):
 
 
 def _few_tags(text: str, max_rows: int) -> None:
-    if text.count("<") > _TAGS_ANYWAY + _TAGS_A_ROW * max_rows:
+    if text.count("<") + text.count("&") > _TAGS_ANYWAY + _TAGS_A_ROW * max_rows:
         raise HistoryFileError("too_many_rows")
 
 
@@ -1033,6 +1055,14 @@ def _number_or_none(value):
     return value if isinstance(value, int | float) and not isinstance(value, bool) else None
 
 
+def _page(page) -> str | None:
+    """"Page 40", and a whole page in a float as a whole number (``:g`` wrote 1234567 as
+    1.23457e+06)."""
+    if page is None:
+        return None
+    return f"Page {int(page) if isinstance(page, float) and page.is_integer() else page}"
+
+
 def _koreader(documents, max_rows, clock):
     books, highlights = [], []
     for document in _entries(documents, max_rows):
@@ -1043,15 +1073,18 @@ def _koreader(documents, max_rows, clock):
         if book is None:
             continue
         books.append(book)
-        for entry in _entries(document.get("entries"), max_rows):
+        entries = _entries(document.get("entries"), max_rows)
+        # The cap is on the file's highlights, not each book's.
+        if len(highlights) + len(entries) > max_rows:
+            raise HistoryFileError("too_many_rows")
+        for entry in entries:
             clock.tick()
             if not isinstance(entry, dict):
                 continue
             page, seconds = _number_or_none(entry.get("page")), _number_or_none(entry.get("time"))
             highlights.append(_highlight(
                 book["title"], book["author"], _words(entry.get("text")), _words(entry.get("note")),
-                _clean(_words(entry.get("chapter")), LOCATION) or (
-                    f"Page {page:g}" if page is not None else None),
+                _clean(_words(entry.get("chapter")), LOCATION) or _page(page),
                 page, _stamp(seconds * 1000) if seconds is not None else None))
     return "koreader", books, highlights
 
@@ -1193,7 +1226,7 @@ def parse_history_file(blob: bytes, *, max_rows: int, deadline: float) -> Parsed
         source, books, highlights = _json(text, max_rows, clock)
     elif _SEPARATOR.search(text):
         source, books, highlights = _clippings(text, max_rows, clock)
-    elif 'class="bookTitle"' in text[:_PIECE] or 'class="noteHeading"' in text[:_PIECE]:
+    elif _NOTEBOOK_MARK.search(text, 0, _PIECE):
         source, books, highlights = _notebook(text, max_rows, clock)
     else:
         source, books, highlights = _delimited(text, max_rows, clock)

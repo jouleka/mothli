@@ -8,6 +8,7 @@ changed on purpose (only ADR 0059 part 3's fixes), the test says so and names th
 
 import ast
 import io
+import json
 import time
 from pathlib import Path
 
@@ -537,6 +538,14 @@ def test_no_file_takes_the_hosted_worker_past_150_mb(name, tmp_path):
     assert peak < 150, (name, peak)
 
 
+def test_reviews_full_of_references_end_quickly():
+    """Each review goes through html.parser: 25,000 reviews of 150 "&a" took 1.5 s here."""
+    started = time.monotonic()
+    assert refused(b"Title,Author,Exclusive Shelf,My Review\n" + b"".join(
+        b"B%d,A%d,read,%s\n" % (n, n, b"&a" * 150) for n in range(ROWS))) == "too_many_rows"
+    assert time.monotonic() - started < 0.5
+
+
 @pytest.mark.parametrize("unit", [b"<b>", b"<!x>", b"<?x>", "<Ā".encode()])
 def test_a_notebook_of_endless_tags_ends_quickly(unit):
     """Security S2: 8 MiB of "<b>", "<!x>" or "<?x>" ran to the 10 s deadline on the server
@@ -548,3 +557,85 @@ def test_a_notebook_of_endless_tags_ends_quickly(unit):
     started = time.monotonic()
     parse(NOTEBOOK_HEAD.encode() + unit * (20_000 + 16 * ROWS - 10))
     assert time.monotonic() - started < 1.5
+
+
+@pytest.mark.parametrize(("shelf", "status"), [
+    ("to-be-read", "want"), ("unread", "want"), ("owned-unread", "want"), ("not-read", "want"),
+    ("Not yet read", "want"), ("to-read", "want"), ("did-not-finish", "abandoned"),
+    ("read", "read"), ("re-read", "read"), ("Finished", "read"), ("read-2021", "read"),
+    ("unfinished", None), ("owned", None), ("favourites", None)])
+def test_a_custom_shelf_is_read_by_its_whole_words(shelf, status):
+    """Code review S1: "to-be-read" or "unread" held "read" and became a finished book."""
+    assert parse(f"Title,Author,Exclusive Shelf\nWalden,Henry Thoreau,{shelf}\n").books[0][
+        "status"] == status
+
+
+def test_a_notebook_is_known_by_its_classes_however_they_are_quoted():
+    """Code review S2: parsers.ts knew class='bookTitle' and class=bookTitle too."""
+    for quote in ("'", ""):
+        notebook = (f"<div class={quote}bookTitle{quote}>Walden</div>"
+                    f"<div class={quote}authors{quote}>Thoreau, Henry David</div>"
+                    f"<div class={quote}noteHeading{quote}>Highlight (<span class={quote}"
+                    f"highlight_yellow{quote}>yellow</span>) - Page 4</div>"
+                    f"<div class={quote}noteText{quote}>Hello there</div>")
+        parsed = parse(notebook)
+        assert (parsed.source, parsed.books[0]["title"], parsed.highlights[0]["text"]) == (
+            "kindle", "Walden", "Hello there"), quote
+
+
+@pytest.mark.parametrize(("review", "kept"), [
+    ("I rated it a<b and more words after", "I rated it a<b and more words after"),
+    ("x<y then nothing", "x<y then nothing"),
+    ("<!-- secret", "<!-- secret"),
+    ("Good<br/>and &amp; <i>more</i>", "Good\nand & more")])
+def test_a_review_keeps_its_words_after_markup_that_never_closes(review, kept):
+    """Code review S3: html.parser dropped an unfinished "<letter" or comment and all after it."""
+    csv_review = review.replace('"', '""')
+    assert parse(f'Title,Author,My Review\nWalden,Thoreau,"{csv_review}"\n').books[0][
+        "review"] == kept
+
+
+@pytest.mark.parametrize(("stamp", "at"), [
+    (" 添加于 2017年11月9日星期四 下午9:25:22", "2017-11-09T21:25:22"),
+    (" 添加于 2017年11月9日星期四 上午12:05:00", "2017-11-09T00:05:00"),
+    (" 2020年7月3日 金曜日 午後3:04:05 に追加", "2020-07-03T15:04:05"),
+    (" 2020年7月3日 金曜日 午前12:04:05 に追加", "2020-07-03T00:04:05"),
+    (" 2020年7月3日金曜日 15:04:05", "2020-07-03T15:04:05")])
+def test_a_clipping_time_in_chinese_or_japanese_keeps_its_half_of_the_day(stamp, at):
+    """Code review S4: 下午 / 午後 (afternoon) were ignored, so 9:25 PM read as 9:25 AM."""
+    assert history_files._clipping_time(stamp) == at
+
+
+def test_koreader_counts_highlights_across_its_books():
+    """Code review S7: the row cap held per book, so ten books of 40,000 passed."""
+    def library(books, each):
+        return json.dumps({"documents": [
+            {"title": f"Book {n}", "author": "A", "entries": [
+                {"text": f"line {n} {m}", "page": m} for m in range(each)]}
+            for n in range(books)]})
+
+    assert len(parse(library(3, 4), max_rows=12).highlights) == 12
+    with pytest.raises(HistoryFileError) as caught:
+        parse(library(3, 4), max_rows=11)
+    assert caught.value.code == "too_many_rows"
+
+
+def test_a_koreader_page_is_a_whole_number():
+    """Code review nit: ``:g`` wrote page 1234567 as "Page 1.23457e+06"."""
+    data = {"title": "Walden", "author": "Thoreau", "entries": [
+        {"text": "a", "page": 1234567}, {"text": "b", "page": 40.0}, {"text": "c", "page": 2.5}]}
+    assert [mark["location"] for mark in parse(json.dumps(data)).highlights] == [
+        "Page 1234567", "Page 40", "Page 2.5"]
+
+
+def test_every_invisible_format_character_goes_but_the_joiners():
+    """Security nit: soft hyphen, invisible operators, interlinear annotation, Mongolian vowel
+    separator and the Hangul fillers stayed in titles and passages."""
+    import sys
+    import unicodedata
+
+    formats = [chr(code) for code in range(sys.maxunicode + 1)
+               if unicodedata.category(chr(code)) == "Cf" and code not in (0x200C, 0x200D)]
+    hidden = "".join(formats) + "ᅟᅠㅤﾠ"
+    assert history_files._clean(f"Wal{hidden}den", 500) == "Walden"
+    assert history_files._clean("a‌b‍c", 500) == "a‌b‍c"
