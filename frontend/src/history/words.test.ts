@@ -7,7 +7,7 @@ import { join } from "node:path";
 import ts from "typescript";
 import { describe, expect, test } from "vitest";
 import {
-  DATABASE_LINE, foundLine, HOSTED_PRIVACY_LINE, importLabel, outcomeSentence, sourceName, sourcesFor, tooLargeLine,
+  DATABASE_LINE, ENTRY_LABEL, foundLine, HOSTED_PRIVACY_LINE, importLabel, outcomeSentence, sourceName, sourcesFor, tooLargeLine,
 } from "./words";
 
 const FILE = join(__dirname, "words.ts");
@@ -61,6 +61,22 @@ describe("the words", () => {
     }
   });
 
+  test("the entry's label, as the web's shelf writes it", () => {
+    expect(ENTRY_LABEL).toBe("Reading history");
+  });
+
+  // Catches: the client's copies of the server's lines drifting from history_files.MESSAGES.
+  test("the too-large and database lines are the server's", () => {
+    const python = readFileSync(join(__dirname, "..", "..", "..", "backend", "app", "history_files.py"), "utf8");
+    const message = (code: string) => {
+      const entry = new RegExp(`^    "${code}": ([\\s\\S]*?),\\n    "`, "m").exec(python)?.[1] ?? "";
+      return [...entry.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((part) => part[1]).join("");
+    };
+    expect(message("database")).toBe(DATABASE_LINE);
+    expect(message("file_too_large").replace("{megabytes}", "8")).toBe(tooLargeLine(8 * 1024 * 1024));
+    expect(message("file_too_large").replace("{megabytes}", "64")).toBe(tooLargeLine(64 * 1024 * 1024));
+  });
+
   test("lines the import shows", () => {
     expect(foundLine("goodreads", { books: 2, highlights: 1 })).toBe("Goodreads: 2 books and 1 highlight");
     expect(foundLine("kindle", { books: 0, highlights: 1200 })).toBe("Kindle: 1,200 highlights");
@@ -70,6 +86,10 @@ describe("the words", () => {
     expect(tooLargeLine(8 * 1024 * 1024)).toBe("This file is larger than Mothli can read at once (8 MB), so nothing was brought in.");
     expect(DATABASE_LINE).toContain("Kobo and Apple Books databases can’t be brought in here.");
     expect(HOSTED_PRIVACY_LINE).toContain("doesn’t keep the file");
+    // the privacy page's wording for what the home chat sees, status included
+    expect(HOSTED_PRIVACY_LINE).toContain(
+      "When you talk with Mothli on your home page, it sees each book’s title and author, whether and when you finished it, and your rating; never your reviews, highlights or notes.",
+    );
     expect(importLabel(2, 0, 1)).toBe("2 files and 1 book for your shelf");
     expect(importLabel(1, 1, 0)).toBe("1 file and 1 reader database");
   });

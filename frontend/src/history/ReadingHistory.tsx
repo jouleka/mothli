@@ -64,9 +64,10 @@ function isDatabase(head: Uint8Array): boolean {
 }
 
 /** A refusal about the file itself (too large, compressed on the way, or not an export Mothli
- * reads): the next file can still go. Anything else stops the import. */
+ * reads): the next file can still go. Anything else stops the import. Any 413 is about the file,
+ * even one from in front of the server that carries no code. */
 const refusedFile = (error: unknown): error is ApiError =>
-  error instanceof ApiError && error.code !== null && [413, 415, 422].includes(error.status);
+  error instanceof ApiError && (error.status === 413 || (error.code !== null && [415, 422].includes(error.status)));
 
 function Stars({ rating }: { rating: number }) {
   const whole = Math.round(rating);
@@ -184,7 +185,9 @@ function Importer({
           brought = true;
         } catch (error) {
           if (!refusedFile(error)) throw error;
-          after[index] = { name: item.name, problem: error.message };
+          // a 413 with no code of Mothli's came from in front of the server: its body is no line for a reader
+          const line = error.status === 413 && error.code === null ? tooLargeLine(maxUploadBytes) : error.message;
+          after[index] = { name: item.name, problem: line };
         }
         done += 1;
         setChosen([...after]);

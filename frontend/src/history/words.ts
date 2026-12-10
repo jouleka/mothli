@@ -199,16 +199,20 @@ export function sourcesFor(hosted: boolean): Source[] {
 
 /** Hosted: what Mothli does with what a reader brings, beneath the import (R3 §5.3). */
 export const HOSTED_PRIVACY_LINE =
-  "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title, author, your rating and when you finished it; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
+  "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title and author, whether and when you finished it, and your rating; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
 /** Local: the reader's own server reads the files. */
 export const LOCAL_PRIVACY_LINE = "Your files are read by your own Mothli and go nowhere else.";
 
-/** A file larger than the server reads at once (ADR 0059 part 6, `file_too_large`). */
-export function tooLargeLine(maxBytes: number): string {
-  const megabytes = Math.max(1, Math.round(maxBytes / (1024 * 1024)));
+/** A file larger than the server reads at once (ADR 0059 part 6, `file_too_large`), as
+ * `MESSAGES` in backend/app/history_files.py words it (words.test.ts compares the two). Without a
+ * limit (a refusal from in front of the server, which names none) it says no number. */
+export function tooLargeLine(maxBytes?: number): string {
+  if (!maxBytes) return "This file is larger than Mothli can read at once, so nothing was brought in.";
+  const megabytes = Math.max(1, Math.floor(maxBytes / (1024 * 1024)));
   return `This file is larger than Mothli can read at once (${megabytes} MB), so nothing was brought in.`;
 }
-/** A Kobo or Apple Books database brought where only exports are read (`database`). */
+/** A Kobo or Apple Books database brought where only exports are read (`database`), as
+ * backend/app/history_files.py's `MESSAGES` words it. */
 export const DATABASE_LINE =
   "Kobo and Apple Books databases can’t be brought in here. Readwise can bring your Apple Books highlights: export them from Readwise as CSV and bring that file.";
 /** An export waiting for the import: nothing is read before it. */
@@ -229,11 +233,12 @@ function listed(items: string[]): string {
   return items.length > 1 ? `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}` : (items[0] ?? "");
 }
 
-/** One uploaded file's line: the app it came from and what it held, e.g. "Goodreads: 2 books". */
+/** One uploaded file's line: the app it came from and what it held, e.g. "Goodreads: 2 books".
+ * A file that held nothing never gets here: the server refuses it (`nothing_found`). */
 export function foundLine(source: string, found: { books: number; highlights: number }): string {
   const held = [found.books ? plural(found.books, "book") : null, found.highlights ? plural(found.highlights, "highlight") : null]
     .filter((part): part is string => part !== null);
-  return `${sourceName(source)}: ${held.length ? held.join(" and ") : "nothing new"}`;
+  return `${sourceName(source)}: ${held.join(" and ")}`;
 }
 
 export type Outcome = { books: number; updated: number; highlights: number; skipped: number; shelved?: number; free: number };
