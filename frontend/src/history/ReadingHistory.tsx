@@ -69,14 +69,31 @@ function isDatabase(head: Uint8Array): boolean {
 const refusedFile = (error: unknown): error is ApiError =>
   error instanceof ApiError && (error.status === 413 || (error.code !== null && [415, 422].includes(error.status)));
 
+const starsLabel = (rating: number) => `${rating} out of 5 stars`;
+
 function Stars({ rating }: { rating: number }) {
   const whole = Math.round(rating);
   return (
-    <span className="rh-stars" role="img" aria-label={`${rating} out of 5 stars`}>
+    <span className="rh-stars" role="img" aria-label={starsLabel(rating)}>
       {"★".repeat(whole)}
       <i aria-hidden="true">{"★".repeat(5 - whole)}</i>
     </span>
   );
+}
+
+/** What a card shows, as one sentence for a screen reader: the visible parts with commas between,
+ * which reading the card's text straight through would run together. The cover stays hidden. */
+function cardLabel(entry: HistoryEntry): string {
+  return [
+    entry.title,
+    entry.author,
+    entry.status ? `${STATUS_NAMES[entry.status]}${entry.finished_on ? ` ${longDate(entry.finished_on) ?? ""}` : ""}`.trim() : null,
+    entry.rating ? starsLabel(entry.rating) : null,
+    entry.highlights > 0 ? plural(entry.highlights, "highlight") : null,
+    entry.book_id ? "On your shelf" : entry.classic_id ? "Free to read here" : null,
+  ]
+    .filter(Boolean)
+    .join(", ");
 }
 
 const LookupEditions = createContext(false);
@@ -934,7 +951,7 @@ export function ReadingHistory({
                         type="button"
                         className="fl-card rh-card"
                         onClick={() => pick(entry)}
-                        aria-label={`${entry.title}${entry.author ? `, ${entry.author}` : ""}`}
+                        aria-label={cardLabel(entry)}
                       >
                         <Thumb entry={entry} />
                         <span className="fl-card-title">{entry.title}</span>

@@ -107,6 +107,34 @@ def test_importing_twice_adds_nothing_and_a_second_source_fills_gaps(c):
     assert entries["Pride and Prejudice"]["status"] == "read" and entries["Pride and Prejudice"]["rating"] == 5
 
 
+# Read books finished in 2024 and 2022, and others with only the day they were added (2025,
+# 2023) or no day at all; one wanted book added after all of them.
+READ_YEARS = GOODREADS_HEADER + (
+    "Finished In March,Ann Writer,,0,2024/03/01,2020/01/01,read,\n"
+    "Finished Long Ago,Ann Writer,,0,2022/05/01,2020/01/01,read,\n"
+    "Added Lately,Ann Writer,,0,,2025/01/01,read,\n"
+    "Finished In January,Ann Writer,,0,2024/01/01,2019/01/01,read,\n"
+    "Added Between,Ann Writer,,0,,2023/06/01,read,\n"
+    "Never Dated,Ann Writer,,0,,,read,\n"
+    "Wanted Lately,Ann Writer,,0,,2026/01/01,to-read,\n")
+# Each finished year one run, newest first, then the undated ("Sometime before"), newest added.
+READ_ORDER = ["Finished In March", "Finished In January", "Finished Long Ago", "Added Lately",
+              "Added Between", "Never Dated"]
+
+
+def test_the_read_view_keeps_each_finished_year_together_and_the_undated_last(c):
+    """Mobile release test P1: the read view heads a year where finished_on's year changes, but
+    the page was ordered by finished_on or else added_on, so a book with only an added day fell
+    between finished years and "2024" and "Sometime before" were headed again, page after page.
+    The other views keep their order, newest of either day first."""
+    upload(c, READ_YEARS)
+    pages = [c.get("/api/history", params={"status": "read", "offset": offset, "limit": 2}).json()
+             for offset in (0, 2, 4)]
+    assert [entry["title"] for page in pages for entry in page["entries"]] == READ_ORDER
+    assert [entry["title"] for entry in c.get("/api/history").json()["entries"]][:3] == [
+        "Wanted Lately", "Added Lately", "Finished In March"]
+
+
 def test_filtering_searching_and_forgetting(c):
     upload(c, GOODREADS)
     upload(c, KINDLE)

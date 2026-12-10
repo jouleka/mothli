@@ -56,6 +56,9 @@ const hugo = {
   highlights: 0,
   has_review: false,
 };
+// A card's accessible name: everything it shows, in order, with commas (the cover is hidden).
+const AUSTEN_CARD = "Pride and Prejudice, Jane Austen, Read May 3, 2021, 5 out of 5 stars, 1 highlight, Free to read here";
+const HUGO_CARD = "The Seven Husbands of Evelyn Hugo, Taylor Jenkins Reid, Want to read";
 const full = {
   books: 2,
   highlights: 1,
@@ -177,7 +180,7 @@ describe("Your reading history", () => {
     expect(lines.getByText("Goodreads: 2 books").closest("li")!.getAttribute("data-bad")).toBe("false");
     // nothing is left to import; the list appears beneath, and the outcome stays on screen
     expect(screen.queryByRole("button", { name: /^Import / })).toBeNull();
-    expect(await screen.findByRole("button", { name: "Pride and Prejudice, Jane Austen" })).toBeTruthy();
+    expect(await screen.findByRole("button", { name: AUSTEN_CARD })).toBeTruthy();
     expect(screen.getByRole("status")).toBeTruthy();
   });
 
@@ -215,7 +218,7 @@ describe("Your reading history", () => {
       search.only === "free" ? { ...full, matches: 1, entries: [austen] } : full,
     );
     const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
-    const row = await screen.findByRole("button", { name: "Pride and Prejudice, Jane Austen" });
+    const row = await screen.findByRole("button", { name: AUSTEN_CARD });
     expect(within(row).getByText("Free to read here")).toBeTruthy();
     expect(within(row).getByText("Read May 3, 2021")).toBeTruthy();
     expect(within(row).getByText("1 highlight")).toBeTruthy();
@@ -242,13 +245,35 @@ describe("Your reading history", () => {
     await waitFor(() => expect(mocks.history).toHaveBeenLastCalledWith({ status: "want", only: "", q: "", offset: 0, limit: 60 }));
   });
 
+  // Catches: a card whose name is only its title and author, so a screen reader never hears its
+  // status, date, stars, highlights or whether it is on the shelf.
+  test("each card's name says everything the card shows, and its cover stays hidden", async () => {
+    const shelved = { ...hugo, id: "7", title: "Circe", author: "", status: "reading" as const, rating: 4.5, highlights: 3, book_id: "bkcirce" };
+    mocks.history.mockResolvedValue({ ...full, entries: [austen, hugo, shelved] });
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    const grid = within(await screen.findByRole("list", { name: "Books in your history" }));
+    expect(grid.getAllByRole("button").map((button) => button.getAttribute("aria-label"))).toEqual([
+      AUSTEN_CARD,
+      HUGO_CARD,
+      "Circe, Reading, 4.5 out of 5 stars, 3 highlights, On your shelf",
+    ]);
+    // every word a card shows is in its name: nothing visible is left out
+    for (const card of grid.getAllByRole("button")) {
+      const name = card.getAttribute("aria-label")!;
+      for (const part of card.querySelectorAll(".fl-card-title, .fl-card-author, .rh-card-facts > span:not(.rh-stars), .rh-tag")) {
+        expect(name).toContain(part.textContent!.trim());
+      }
+      expect(card.querySelector(".fl-cover > .book-cover")!.getAttribute("aria-hidden")).toBe("true");
+    }
+  });
+
   test("a title opens with its review and highlights, and a free book can be added and read", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     mocks.history.mockResolvedValue(full);
     mocks.addClassic.mockResolvedValue({ book_id: "bkpride" });
     render(<ReadingHistory onBack={() => {}} onOpen={onOpen} />);
-    await user.click(await screen.findByRole("button", { name: "Pride and Prejudice, Jane Austen" }));
+    await user.click(await screen.findByRole("button", { name: AUSTEN_CARD }));
     const sheet = screen.getByRole("dialog", { name: "Pride and Prejudice" });
     expect(await within(sheet).findByText("Still the best.")).toBeTruthy();
     expect(within(sheet).getByText("It is a truth universally acknowledged")).toBeTruthy();
@@ -268,7 +293,7 @@ describe("Your reading history", () => {
     mocks.historyEntry.mockResolvedValue({ ...hugo, review: null, isbn: null, marks: [] });
     mocks.importBook.mockResolvedValue({ book_id: "bkhugo" });
     render(<ReadingHistory onBack={() => {}} onOpen={onOpen} />);
-    await user.click(await screen.findByRole("button", { name: "The Seven Husbands of Evelyn Hugo, Taylor Jenkins Reid" }));
+    await user.click(await screen.findByRole("button", { name: HUGO_CARD }));
     const sheet = screen.getByRole("dialog");
     expect(within(sheet).getByText(/you can read your own/)).toBeTruthy();
     expect(within(sheet).getByText(/Only copy-protected files can’t be opened/)).toBeTruthy();
@@ -442,7 +467,7 @@ describe("Your reading history", () => {
       search.status === "read" ? { ...full, matches: 3, entries: [austen, older, undated] } : full,
     );
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
-    await screen.findByRole("button", { name: "Pride and Prejudice, Jane Austen" });
+    await screen.findByRole("button", { name: AUSTEN_CARD });
     expect(screen.queryByRole("heading", { level: 3, name: "2021" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "1 book read" }));
     expect(await screen.findByRole("heading", { level: 3, name: "2021" })).toBeTruthy();
@@ -596,8 +621,7 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     });
     mocks.historyGlimpse.mockResolvedValue({ mark: { text: "<em>glimpse</em>", entry_id: hostile.id, title: hostile.title, author: hostile.author } });
     const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);
-    const named = await screen.findAllByRole("button", { name: `${hostile.title}, ${hostile.author}` });
-    await user.click(named.find((button) => button.classList.contains("rh-card"))!);
+    await user.click(await screen.findByRole("button", { name: `${hostile.title}, ${hostile.author}, Want to read` }));
     const sheet = screen.getByRole("dialog");
     expect(await within(sheet).findByText("<script>alert(2)</script>")).toBeTruthy();
     expect(within(sheet).getByText("<b>bold</b>")).toBeTruthy();

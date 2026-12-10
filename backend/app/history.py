@@ -235,8 +235,12 @@ class ReadingHistory:
             where.append("e.classic_id IS NOT NULL")
         words = fold(query).split()[:6]
         clause = f"WHERE {' AND '.join(where)}" if where else ""
+        # The read view heads each year a book was finished in, so those years must each be one
+        # run and the undated ones come last together; elsewhere, the newest of either day first.
+        order = ("e.finished_on DESC NULLS LAST, e.added_on DESC NULLS LAST, e.id DESC"
+                 if status == "read" else "COALESCE(e.finished_on, e.added_on, '') DESC, e.id DESC")
         sql = (f"SELECT e.*, (SELECT COUNT(*) FROM highlights h WHERE h.entry_id = e.id) AS highlight_count "
-               f"FROM entries e {clause} ORDER BY COALESCE(e.finished_on, e.added_on, '') DESC, e.id DESC")
+               f"FROM entries e {clause} ORDER BY {order}")
         with self._lock:
             rows = self._conn.execute(sql, values).fetchall()
         if words:

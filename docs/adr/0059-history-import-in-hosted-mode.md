@@ -814,6 +814,13 @@ the parts above now say so; in short:
 - The web container runs with `MALLOC_ARENA_MAX=2` (`deploy/compose.yaml`): glibc gave each thread
   that allocated at once its own heap, up to eight per CPU the container sees (twelve, the host's),
   and the web kept about 400 MB after concurrent imports. To be watched in production.
+- The read view (`status=read`) is ordered by `finished_on DESC NULLS LAST, added_on DESC NULLS
+  LAST`, then the id, in local and hosted (follow-up to #219, found in the apps' Release testing).
+  The web and the apps put a year header wherever `finished_on`'s year changes, and the old order
+  (`COALESCE(finished_on, added_on)`) mixed dated and undated books, so years repeated. No index
+  serves this order: for a reader with 35,000 read books the first page sorts in about 8 ms and the
+  deepest in about 15 ms. If a later migration touches `history_entries`, add
+  `(owner_id, status, finished_on DESC NULLS LAST, added_on DESC NULLS LAST, entry_id DESC)`.
 
 ## Open questions
 

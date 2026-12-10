@@ -53,6 +53,10 @@ _ENTRY_COLUMNS = _LIST_COLUMNS + """,
      WHERE mark.owner_id = entry.owner_id AND mark.entry_id = entry.entry_id) AS highlight_count
 """
 _NEWEST = "ORDER BY COALESCE(entry.finished_on, entry.added_on) DESC NULLS LAST, entry.entry_id DESC"
+# The read view heads each year a book was finished in, so those years must each be one run, and
+# the undated ones ("Sometime before") come last, together (local's ``list`` orders them alike).
+_FINISHED = ("ORDER BY entry.finished_on DESC NULLS LAST, entry.added_on DESC NULLS LAST,"
+             " entry.entry_id DESC")
 
 _UPSERT = """
 INSERT INTO public.history_entries AS entry
@@ -185,6 +189,7 @@ class HostedHistory(OwnerBoundAdapter):
             where.append("position(%s IN entry.search_text) > 0")
             values.append(word)
         clause = " AND ".join(where)
+        order = _FINISHED if status == "read" else _NEWEST
         with self._transaction() as conn:
             counted = conn.execute(
                 "SELECT COALESCE(status, '') AS status, count(*) AS n FROM public.history_entries"
@@ -202,9 +207,9 @@ class HostedHistory(OwnerBoundAdapter):
             rows = conn.execute(
                 f"SELECT {_ENTRY_COLUMNS} FROM (SELECT entry.entry_id"
                 f"   FROM public.history_entries AS entry WHERE {clause}"
-                f"   {_NEWEST} OFFSET %s LIMIT %s) AS page"
+                f"   {order} OFFSET %s LIMIT %s) AS page"
                 f" JOIN public.history_entries AS entry"
-                f"   ON entry.owner_id = %s AND entry.entry_id = page.entry_id {_NEWEST}",
+                f"   ON entry.owner_id = %s AND entry.entry_id = page.entry_id {order}",
                 (*values, offset, limit, owner)).fetchall()
         by_status = {row["status"]: row["n"] for row in counted}
         return {"books": sum(by_status.values()), "highlights": marks["highlights"],
