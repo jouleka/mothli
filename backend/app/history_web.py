@@ -18,9 +18,10 @@ from app.history_files import MESSAGES, HistoryFileError, ParsedHistory, too_lar
 from app.match_keys import author_key, title_key
 
 
-class UploadTooLarge(Exception):
+class UploadTooLarge(OSError):
     """A body counted past its route's limit while the route read it (``_UploadBodyLimit`` in
-    ``app.main``, streaming): the reading stops there."""
+    ``app.main``, streaming): the reading stops there. An ``OSError``, because that is what
+    Starlette's form parser closes its spooled parts on before passing the error up."""
 
 
 def refusal(status: int, code: str) -> HTTPException:
