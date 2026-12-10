@@ -194,8 +194,13 @@ def test_the_process_reads_at_most_max_book_reads_books_at_once(history_app, rea
     first, answers = in_background(lambda: epub_in_chunks(history_app, "a", made_up_book("A")))
     once(lambda: tenant_api._reading_books)
     status, said, _pulled = epub_in_chunks(history_app, "b", made_up_book("B"))
-    assert (status, said, len(reads)) == (503, BUSY, 1)
+    assert (status, said, len(reads)) == (429, BUSY, 1)
     assert len(tenant_api._uploading) == 1                    # b's own place went with it
+    # A 429, never a 503: the apps already released take a 503 here for a server out of reach.
+    answer = call(history_app, "b", "POST", "/api/books",
+                  files={"file": ("mine.epub", made_up_book("B"), EPUB_MEDIA_TYPE)})
+    assert (answer.status_code, answer.json(), answer.headers["retry-after"], len(reads)) == (
+        429, BUSY, "60", 1)
     storing.set()
     first.join(10)
     assert answers[0][0] == 201 and released()

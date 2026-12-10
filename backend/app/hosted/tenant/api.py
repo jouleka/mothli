@@ -550,9 +550,10 @@ async def _upload_book(request: Request, owner_id: OwnerId) -> dict:
         if file.content_type != EPUB_MEDIA_TYPE:
             raise HTTPException(415, "EPUB upload must use application/epub+zip")
         # Others' files may have arrived first while this one did. Refused here, the file stays
-        # on disk, unread.
+        # on disk, unread. A 429, not the history upload's 503: released app builds take a 503
+        # from this route for a server they cannot reach, and stop opening books.
         if len(_reading_books) >= MAX_BOOK_READS:
-            raise _upload_refused(503, "uploads_busy")
+            raise _upload_refused(429, "uploads_busy", {"Retry-After": "60"})
         _reading_books.add(owner_id)
         limit = request.app.state.settings.epub_max_upload_bytes
         blob = await file.read(limit + 1)
