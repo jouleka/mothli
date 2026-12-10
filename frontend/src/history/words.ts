@@ -5,6 +5,17 @@
 
 export type ReadStatus = "read" | "reading" | "want" | "abandoned";
 
+/** How many highlights a title's sheet asks for at a time, on the web and in the apps (ADR 0059
+ * addendum). */
+export const MARKS_PAGE = 50;
+
+/** A 404 while the history is open: the server has switched reading history off (W4). */
+export const SWITCHED_OFF_LINE = "Reading history is switched off for now.";
+/** A title forgotten (here or elsewhere) while its sheet was open. */
+export const TITLE_GONE_LINE = "This title is no longer in your reading history.";
+/** The next page of a title's highlights did not come. */
+export const MORE_MARKS_FAILED_LINE = "Couldn’t load more highlights. Try again.";
+
 /** The entry's label, on the shelf and in the apps. */
 export const ENTRY_LABEL = "Reading history";
 

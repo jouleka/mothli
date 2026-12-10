@@ -566,8 +566,16 @@ export const api = {
     fetch("/api/history/glimpse", { cache: "no-store" }).then((r) =>
       j<{ mark: { text: string; entry_id: string; title: string; author: string } | null }>(r),
     ),
-  historyEntry: (id: string) =>
-    fetch(`/api/history/${encodeURIComponent(id)}`, { cache: "no-store" }).then((r) => j<HistoryDetail>(r)),
+  /** A title with its first page of marks (ADR 0059 addendum); `marks_next` leads to the rest. */
+  historyEntry: (id: string, marksLimit = 50) =>
+    fetch(`/api/history/${encodeURIComponent(id)}?marks_limit=${marksLimit}`, { cache: "no-store" }).then((r) =>
+      j<HistoryDetail>(r),
+    ),
+  /** The marks after cursor `after` (opaque, from `marks_next` or a page's `next`). */
+  historyMarks: (id: string, after: string, limit = 50) =>
+    fetch(`/api/history/${encodeURIComponent(id)}/marks?after=${encodeURIComponent(after)}&limit=${limit}`, {
+      cache: "no-store",
+    }).then((r) => j<HistoryMarksPage>(r)),
   /** One export file, read on the server (ADR 0059): what it held and what of it was new. A refusal
    * carries the server's own line for the reader. The file's name stays on this device. */
   uploadHistory: (file: File) => {
