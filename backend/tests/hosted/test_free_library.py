@@ -136,3 +136,27 @@ def test_the_hosted_fetch_is_bounded_in_size_and_in_time(monkeypatch):
         hosted_classics._download(ENTRY, 1000)
     assert time.monotonic() - started < 1.0
     assert seen == [MIRROR]           # the deadline also stops the fallback address
+
+
+def test_a_mirror_that_sends_slowly_leaves_the_rest_of_the_deadline_to_the_main_site(monkeypatch):
+    """Round 2 M9: the mirror sent a 16.9 MB book at about 50 KB/s, a steady trickle no per-step
+    timeout notices, so the whole deadline went on it and the main site, which sends the same
+    file in seconds, was never asked; the reader got the proxy's 504 after 2 minutes."""
+    def slow_mirror(request):
+        if request.url.host != "gutenberg.pglaf.org":
+            return httpx.Response(200, content=b"the book")
+
+        def chunks():
+            for _ in range(50):
+                time.sleep(0.02)
+                yield b"x"
+        return httpx.Response(200, content=chunks())
+
+    seen = network(monkeypatch, slow_mirror)
+    monkeypatch.setattr(hosted_classics, "MIRROR_SECONDS", 0.1)
+    started = time.monotonic()
+    assert hosted_classics._download(ENTRY, 1000) == b"the book"
+    assert time.monotonic() - started < 0.5
+    assert seen == [MIRROR, "https://www.gutenberg.org/ebooks/158.epub3.images"]
+    # The whole add answers before Cloudflare (100 s) or Caddy (2 minutes) would.
+    assert hosted_classics.MIRROR_SECONDS < hosted_classics.FETCH_SECONDS < 100
