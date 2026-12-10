@@ -2,7 +2,7 @@
  * brought in from the files those apps let them export. A title here is a record, not a book; when
  * the free library has the book, it can be added from here. */
 import { createContext, useContext, Fragment, useCallback, useEffect, useRef, useState } from "react";
-import { api, ApiError, type Book, type HistoryDetail, type HistoryEntry, type HistoryPage } from "../api";
+import { api, ApiError, type Book, type HistoryDetail, type HistoryEntry, type HistoryMark, type HistoryPage } from "../api";
 import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupportedBookMessage } from "../import/bookFiles";
 import { classicArt, ownedArt } from "../library/coverArt";
 import { BookCover } from "../shelf/Shelf";
@@ -20,12 +20,16 @@ import {
   HOSTED_PRIVACY_LINE,
   importLabel,
   LOCAL_PRIVACY_LINE,
+  MARKS_PAGE,
+  MORE_MARKS_FAILED_LINE,
   outcomeSentence,
   plural,
   sourceName,
   sourcesFor,
   STATUS_NAMES,
   STOPPED_LINE,
+  SWITCHED_OFF_LINE,
+  TITLE_GONE_LINE,
   tooLargeLine,
   type Outcome,
   type ReadStatus,
@@ -444,24 +448,69 @@ function Importer({
   );
 }
 
+/** A 404 from a history route. Hosted answers "Not Found" for every one of them once reading
+ * history is switched off (ADR 0059 part 7); "unknown title" means this title is gone. */
+const switchedOff = (error: unknown) => error instanceof ApiError && error.status === 404 && error.message !== "unknown title";
+const titleGone = (error: unknown) => error instanceof ApiError && error.status === 404 && error.message === "unknown title";
+
+/** Only the list's fields of a title: the `PUT …/book` answer updates the list's entry and never
+ * stands in for the sheet's detail (an older server answered with the whole detail). */
+function asEntry(answer: HistoryEntry, fallback: HistoryEntry, bookId: string): HistoryEntry {
+  return {
+    ...fallback,
+    title: answer.title ?? fallback.title,
+    author: answer.author ?? fallback.author,
+    status: answer.status ?? fallback.status,
+    rating: answer.rating ?? fallback.rating,
+    finished_on: answer.finished_on ?? fallback.finished_on,
+    added_on: answer.added_on ?? fallback.added_on,
+    classic_id: answer.classic_id ?? fallback.classic_id,
+    isbn: answer.isbn ?? fallback.isbn,
+    sources: answer.sources ?? fallback.sources,
+    highlights: answer.highlights ?? fallback.highlights,
+    has_review: answer.has_review ?? fallback.has_review,
+    book_id: answer.book_id ?? bookId,
+  };
+}
+
 function EntrySheet({
   entry,
+  hosted,
   onOpen,
   onAdded,
   onRemoved,
+  onSwitchedOff,
   onClose,
 }: {
   entry: HistoryEntry;
+  hosted: boolean;
   onOpen: (bookId: string) => void;
-  onAdded: (entry: HistoryEntry, bookId: string) => void;
+  onAdded: (entry: HistoryEntry) => void;
   onRemoved: (entry: HistoryEntry) => void;
+  onSwitchedOff: () => void;
   onClose: () => void;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [detail, setDetail] = useState<HistoryDetail | null>(null);
+  // the title's highlights, a page at a time (ADR 0059 addendum): what came so far, and the cursor
+  // to the next page (null: no more)
+  const [marks, setMarks] = useState<HistoryMark[]>([]);
+  const [next, setNext] = useState<string | null>(null);
+  const [paging, setPaging] = useState(false);
+  const asking = useRef(false);
+  const more = useRef<HTMLButtonElement>(null);
   const [adding, setAdding] = useState(false);
   const [sure, setSure] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
+
+  // a 404 says why, in one line, instead of closing on the reader without a word (W4)
+  const refused = (error: unknown, otherwise: string) => {
+    setNext(null);
+    if (hosted && switchedOff(error)) {
+      setProblem(SWITCHED_OFF_LINE);
+      onSwitchedOff();
+    } else setProblem(titleGone(error) ? TITLE_GONE_LINE : otherwise);
+  };
 
   useEffect(() => {
     ref.current?.focus();
@@ -477,20 +526,72 @@ function EntrySheet({
     };
   }, [onClose]);
 
+  const alive = useRef(true);
+  useEffect(() => {
+    alive.current = true;
+    return () => {
+      alive.current = false;
+    };
+  }, []);
+
   useEffect(() => {
     let stale = false;
     api
-      .historyEntry(entry.id)
+      .historyEntry(entry.id, MARKS_PAGE)
       .then((found) => {
-        if (!stale) setDetail(found);
+        if (stale) return;
+        setDetail(found);
+        setMarks(found.marks);
+        // an older server answers every mark and no cursor: nothing more to ask for
+        setNext(found.marks_next ?? null);
       })
-      .catch(() => {
-        if (!stale) setProblem("Couldn’t load this book’s details.");
+      .catch((error: unknown) => {
+        if (!stale) refused(error, "Couldn’t load this book’s details.");
       });
     return () => {
       stale = true;
     };
   }, [entry.id]);
+
+  // the next page: one request at a time, appended by id so a mark never shows twice; a page that
+  // arrives after the sheet closed is dropped
+  const loadMore = useCallback(() => {
+    if (!next || asking.current) return;
+    asking.current = true;
+    setPaging(true);
+    setProblem((said) => (said === MORE_MARKS_FAILED_LINE ? null : said));
+    api
+      .historyMarks(entry.id, next, MARKS_PAGE)
+      .then((page) => {
+        if (!alive.current) return;
+        setMarks((shown) => {
+          const seen = new Set(shown.map((mark) => mark.id));
+          return [...shown, ...page.marks.filter((mark) => !seen.has(mark.id))];
+        });
+        setNext(page.next);
+      })
+      .catch((error: unknown) => {
+        if (!alive.current) return;
+        if (error instanceof ApiError && error.status === 404) refused(error, MORE_MARKS_FAILED_LINE);
+        else setProblem(MORE_MARKS_FAILED_LINE);
+      })
+      .finally(() => {
+        asking.current = false;
+        if (alive.current) setPaging(false);
+      });
+  }, [entry.id, next]);
+
+  // as the reader nears the end of the highlights, the next page comes without a press; "Show
+  // more" stays for keyboards and browsers without IntersectionObserver
+  useEffect(() => {
+    const button = more.current;
+    if (!button || !next || paging || typeof IntersectionObserver === "undefined") return;
+    const watch = new IntersectionObserver((seen) => {
+      if (seen.some((item) => item.isIntersecting)) loadMore();
+    }, { root: ref.current, rootMargin: "0px 0px 600px 0px" });
+    watch.observe(button);
+    return () => watch.disconnect();
+  }, [next, paging, loadMore]);
 
   const add = async () => {
     if (!entry.classic_id) return;
@@ -498,7 +599,7 @@ function EntrySheet({
     setProblem(null);
     try {
       const added = await api.addClassic(entry.classic_id);
-      onAdded(entry, added.book_id);
+      onAdded({ ...entry, book_id: added.book_id });
     } catch (error) {
       setProblem(error instanceof Error && error.message ? error.message : "Couldn’t add this book. Try again.");
     } finally {
@@ -526,8 +627,8 @@ function EntrySheet({
         if (!already) throw error;
         bookId = already[1];
       }
-      await api.setHistoryBook(entry.id, bookId).catch(() => undefined);
-      onAdded(entry, bookId);
+      const answer = await api.setHistoryBook(entry.id, bookId).catch(() => null);
+      onAdded(answer ? asEntry(answer, entry, bookId) : { ...entry, book_id: bookId });
     } catch (error) {
       setProblem(error instanceof Error && error.message ? error.message : "Couldn’t add this book. Try again.");
     } finally {
@@ -602,11 +703,12 @@ function EntrySheet({
               <p className="rh-review">{detail.review}</p>
             </section>
           )}
-          {detail && detail.marks.length > 0 && (
+          {detail && marks.length > 0 && (
             <section className="rh-part" aria-label="Your highlights and notes">
-              <h3>Your highlights and notes · {count(detail.marks.length)}</h3>
+              {/* the count from when the title opened; pages carry none (ADR 0059 addendum) */}
+              <h3>Your highlights and notes · {count(detail.marks_next !== undefined ? detail.highlights : detail.marks.length)}</h3>
               <ol className="rh-marks">
-                {detail.marks.map((mark) => (
+                {marks.map((mark) => (
                   <li key={mark.id}>
                     {mark.text && <blockquote>{mark.text}</blockquote>}
                     {mark.note && <p className="m-hand rh-note">{mark.note}</p>}
@@ -618,6 +720,13 @@ function EntrySheet({
                   </li>
                 ))}
               </ol>
+              {next && (
+                <div className="fl-more">
+                  <Button ref={more} aria-busy={paging} disabled={paging} onClick={loadMore}>
+                    Show more
+                  </Button>
+                </div>
+              )}
             </section>
           )}
           <div className="rh-remove">
@@ -674,6 +783,8 @@ export function ReadingHistory({
   const [turn, setTurn] = useState(0);
   const [desk, setDesk] = useState(false);
   const [glimpse, setGlimpse] = useState<{ text: string; entry_id: string; title: string; author: string } | null>(null);
+  // hosted: the server switched reading history off while this screen was open (W4)
+  const [off, setOff] = useState(false);
 
   // something of the reader's own to greet them with; asked for once, and again after an import
   useEffect(() => {
@@ -690,9 +801,6 @@ export function ReadingHistory({
   }, [turn]);
 
   const needle = query.trim();
-  // Hosted: the history answers 404 once it is switched off (ADR 0059 part 7); back to the shelf.
-  const leave = useRef(onBack);
-  leave.current = onBack;
   const search = useCallback(
     (offset = 0) =>
       api
@@ -704,7 +812,8 @@ export function ReadingHistory({
           limit: PAGE,
         })
         .catch((error: unknown) => {
-          if (hosted && error instanceof ApiError && error.status === 404) leave.current();
+          // Hosted: every history route answers 404 once it is switched off (ADR 0059 part 7)
+          if (hosted && switchedOff(error)) setOff(true);
           throw error;
         }),
     [view, needle, hosted],
@@ -788,9 +897,11 @@ export function ReadingHistory({
     if (!glimpse) return;
     pickedFrom.current = document.activeElement as HTMLElement | null;
     void api
-      .historyEntry(glimpse.entry_id)
+      .historyEntry(glimpse.entry_id, MARKS_PAGE)
       .then(setPicked)
-      .catch(() => {});
+      .catch((error: unknown) => {
+        if (hosted && switchedOff(error)) setOff(true);
+      });
   };
 
   return (
@@ -821,6 +932,17 @@ export function ReadingHistory({
 
       <LookupEditions.Provider value={lookupEditions}>
       <main id="rh-main">
+        {off ? (
+          // W4: said in one line, with the way back, rather than leaving without a word
+          <>
+            <h1 className="sr-only">Your reading history</h1>
+            <div className="fl-error fl-error--page" role="alert">
+              <span>{SWITCHED_OFF_LINE}</span>
+              <Button onClick={onBack}>Back to your books</Button>
+            </div>
+          </>
+        ) : (
+          <>
         <section className="ml-spread rh-spread" aria-label="Your reading history at a glance">
           <div className="ml-page ml-page--left">
             <p className="m-kicker">From your other reading apps</p>
@@ -1017,16 +1139,19 @@ export function ReadingHistory({
             </div>
           </section>
         )}
+          </>
+        )}
       </main>
 
       {picked && (
         <EntrySheet
           entry={picked}
           onOpen={onOpen}
-          onAdded={(entry, bookId) => {
-            const shelved = { ...entry, book_id: bookId };
+          hosted={hosted}
+          onSwitchedOff={() => setOff(true)}
+          onAdded={(shelved) => {
             setPicked(shelved);
-            setPage((prev) => (prev ? { ...prev, entries: prev.entries.map((item) => (item.id === entry.id ? shelved : item)) } : prev));
+            setPage((prev) => (prev ? { ...prev, entries: prev.entries.map((item) => (item.id === shelved.id ? shelved : item)) } : prev));
           }}
           onRemoved={() => {
             closeSheet();
