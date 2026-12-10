@@ -374,6 +374,12 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
     nothing), and the rollback script drops it. In that state the import now takes 0.6 s for the
     library and 0.9 s for the highlights, and forgetting everything 0.06 s
     (`test_a_second_large_file_is_stored_in_time_while_the_statistics_say_the_tables_are_empty`).
+    Migration 0056 (performance review R2-N1) extends it to `history_marks`: it also runs
+    `ANALYZE history_marks` when that table's statistics hold fewer rows than the calling reader's
+    marks, and the import calls it a second time once its marks are stored. Without that, a
+    page's cursor right after a reader's first large import read the title's marks with the
+    fingerprint as a filter instead of probing the unique index. Its rollback script restores
+    0055's function.
   New entries are matched to the free library once (`match_title`, 0.11 s for 16,180) and updated in
   one `UPDATE … FROM unnest`. No per-row `SELECT` or `COUNT` (the local N+1, R1 A3).
 - **Search** (`q`, up to 6 words): `search_text` holds `fold(title + " " + author)`; each word is
@@ -917,7 +923,8 @@ ordinals" and part 6's `PUT …/book` row for clients that ask for pages.
 
 **W5: no schema change.** Every page is served by 0055's unique index and
 `ix_history_marks_owner_entry`, so W1 needs no migration. The read-view index stays deferred, as
-"The build" says, and the number 0056 stays free.
+"The build" says. Migration 0056 went to the marks statistics refresh (part 5), so W5, if built,
+will be 0057.
 
 **What each role proves:**
 
