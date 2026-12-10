@@ -90,6 +90,10 @@ services:
       HOSTED_BILLING_DSN: postgresql://${MOTHLI_DB_ROLE_PREFIX:-mothli}_billing:${MOTHLI_DB_BILLING_PASSWORD:?set MOTHLI_DB_BILLING_PASSWORD in deploy/.env}@db:5432/${MOTHLI_DB_NAME:-mothli}
       HOSTED_STORAGE_BACKEND: filesystem
       HOSTED_STORAGE_FILESYSTEM_ROOT: /var/lib/mothli/books
+      # glibc gives each thread that allocates at once its own heap, up to 8 per CPU the process
+      # sees (the host's, not the container's two), and keeps their freed pages: after concurrent
+      # history imports the web's memory stayed about 400 MB. Two heaps hold it near one import's.
+      MALLOC_ARENA_MAX: "2"
     volumes:
       - books:/var/lib/mothli/books
       # The app stores' two key files (ADR 0058; runbook step 4m): Apple's In-App Purchase key
