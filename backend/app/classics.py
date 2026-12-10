@@ -132,7 +132,13 @@ class _Row(NamedTuple):
 
 def fold(text):
     """Case- and accent-insensitive form used for matching: ``Brontë`` finds ``bronte``."""
-    plain = unicodedata.normalize("NFKD", text or "")
+    if not text:
+        return ""
+    # Most titles and names are plain ASCII, which decomposes to itself with no marks to drop:
+    # the same answer without a Python step per letter (the catalogue, and an import's every row).
+    if text.isascii():
+        return text.casefold()
+    plain = unicodedata.normalize("NFKD", text)
     return "".join(ch for ch in plain if not unicodedata.combining(ch)).casefold()
 
 

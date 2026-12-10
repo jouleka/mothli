@@ -139,3 +139,14 @@ def test_search_in_text_without_accents_is_unchanged(monkeypatch, question, pool
     monkeypatch.setattr(ask_module, "fold_accents", lambda text: text)
     assert folded == search(question, chapters, texts, pool=pool)
     assert folded
+
+
+def test_folding_plain_ascii_takes_the_short_way_to_the_same_answer():
+    """``fold`` skips decomposition for ASCII (the import's and the catalogue's hot path); every
+    ASCII character must fold as the long way folds it."""
+    from app.classics import fold
+
+    every = "".join(chr(code) for code in range(128))
+    assert fold(every) == "".join(
+        ch for ch in unicodedata.normalize("NFKD", every) if not unicodedata.combining(ch)).casefold()
+    assert (fold("Brontë"), fold("Straße"), fold(None), fold("")) == ("bronte", "strasse", "", "")
