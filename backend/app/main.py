@@ -29,6 +29,7 @@ from app.history_files import (
     MESSAGES,
     too_large_detail,
 )
+from app.history_web import UploadTooLarge
 from app.ingest.worker import IngestWorker
 from app.hosted.auth import account as account_api
 from app.hosted.auth import api as auth_api
@@ -281,14 +282,20 @@ class _UploadBodyLimit:
     """Bound one upload route's multipart ingress before Starlette can spool an arbitrarily large
     upload to disk: ``POST path`` over ``max_file_bytes`` (plus the multipart framing) is answered
     413 with ``detail``. With ``refuse_encoded``, a body sent with any ``Content-Encoding`` but
-    ``identity`` is answered 415 before it is read (ADR 0059 part 6): nothing is ever inflated."""
+    ``identity`` is answered 415 before it is read (ADR 0059 part 6): nothing is ever inflated.
 
-    def __init__(self, app, *, path, max_file_bytes, detail, refuse_encoded=False):
+    With ``streamed``, the body is not read here at all: the route reads it, after its session and
+    its limits are checked, and the count stops it at the limit with ``UploadTooLarge``, which the
+    route answers 413 (``read_upload``). Otherwise anyone could make the process spool a body
+    before the route could refuse them (security review S3)."""
+
+    def __init__(self, app, *, path, max_file_bytes, detail, refuse_encoded=False, streamed=False):
         self.app = app
         self.path = path
         self.max_body_bytes = max_file_bytes + _MULTIPART_OVERHEAD_BYTES
         self.detail = detail
         self.refuse_encoded = refuse_encoded
+        self.streamed = streamed
 
     async def __call__(self, scope, receive, send):
         if (scope["type"] != "http" or scope.get("method") != "POST"
@@ -311,6 +318,9 @@ class _UploadBodyLimit:
                 return
         except ValueError:
             pass
+        if self.streamed:
+            await self.app(scope, self._counted(receive), send)
+            return
         # Buffer at most the policy limit before invoking Starlette's multipart parser. Most requests
         # stay in a small memory spool; large valid requests spill to a bounded temporary file. This
         # handles chunked bodies without relying on Content-Length or leaking parser-owned temp files.
@@ -353,6 +363,19 @@ class _UploadBodyLimit:
 
     async def _reject(self, scope, receive, send):
         await JSONResponse({"detail": self.detail}, status_code=413)(scope, receive, send)
+
+    def _counted(self, receive):
+        received = 0
+
+        async def counted():
+            nonlocal received
+            message = await receive()
+            if message["type"] == "http.request":
+                received += len(message.get("body", b""))
+                if received > self.max_body_bytes:
+                    raise UploadTooLarge
+            return message
+        return counted
 
 
 class _HostedNoStore:
@@ -723,7 +746,8 @@ def create_app(
                            max_file_bytes=settings.epub_max_upload_bytes, detail=_EPUB_TOO_LARGE)
         app.add_middleware(_UploadBodyLimit, path="/api/history/upload",
                            max_file_bytes=HOSTED_MAX_UPLOAD_BYTES,
-                           detail=too_large_detail(HOSTED_MAX_UPLOAD_BYTES), refuse_encoded=True)
+                           detail=too_large_detail(HOSTED_MAX_UPLOAD_BYTES), refuse_encoded=True,
+                           streamed=True)
         app.add_middleware(
             _ClientVersionGate,
             min_builds={"ios": settings.mobile_min_build_ios,

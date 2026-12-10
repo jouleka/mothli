@@ -6,9 +6,10 @@ kept: its name, type and bytes are never stored, logged or echoed. The routes ar
 (the inventory holds no route that hangs on a switch) and answer 404 inside, after their
 dependency, while ``HOSTED_HISTORY_IMPORT`` is off.
 
-Fenced in beyond local: one upload in flight per reader and ``MAX_IMPORTS`` in this process, at
-most ``HOURLY_IMPORTS`` a reader in a rolling hour, ``HOSTED_MAX_UPLOAD_BYTES`` a file (the body is
-bounded before this by ``_UploadBodyLimit`` in ``app.main``), ``HOSTED_MAX_ROWS`` records and a
+Fenced in beyond local: one upload in flight per reader and ``MAX_IMPORTS`` files read or stored
+in this process, at most ``HOURLY_IMPORTS`` a reader in a rolling hour, ``HOSTED_MAX_UPLOAD_BYTES``
+a file (the body is read only after the session and these limits are checked, and counted as it
+is read by ``_UploadBodyLimit`` in ``app.main``), ``HOSTED_MAX_ROWS`` records and a
 ``HOSTED_SECONDS`` deadline for reading and storing it; it is read in a process of its own
 (``history_parsing``). Refusals are fixed lines (``app.history_files.MESSAGES``).
 """
@@ -56,9 +57,12 @@ UNKNOWN_TITLE = "unknown title"
 UNKNOWN_BOOK = "unknown book"
 
 # Module state, touched only on the event loop (never in a thread), so each check and the change
-# after it are one step: readers with an upload in flight here, and when each reader's uploads of
-# the last hour began (pruned on each look; readers with none are dropped, and the map is bounded).
+# after it are one step: readers with an upload in flight here; of those, the ones whose file has
+# arrived and is being read or stored; and when each reader's uploads of the last hour began
+# (pruned on each look; readers with none are dropped, and the map is bounded). A file still
+# arriving holds no place among ``MAX_IMPORTS``: a slow connection would otherwise keep others out.
 _importing: set = set()
+_reading: set = set()
 _started: dict = {}
 
 
@@ -79,7 +83,8 @@ def _reading_busy() -> HTTPException:
 
 
 def _admit(owner_id: OwnerId) -> None:
-    """Step 2 of the upload: one at a time per reader, 30 an hour, 2 in this process."""
+    """Step 2 of the upload, before its body is read: one at a time per reader, 30 an hour, and
+    none while this process already reads or stores ``MAX_IMPORTS`` files."""
     if owner_id in _importing:
         raise _refused(429, "already_importing", retry_after=5)
     now = time.monotonic()
@@ -90,7 +95,7 @@ def _admit(owner_id: OwnerId) -> None:
         if len(started) >= HOURLY_IMPORTS:
             raise _refused(429, "too_many_imports",
                            retry_after=max(1, math.ceil(started[0] + _HOUR - now)))
-    if len(_importing) >= MAX_IMPORTS:
+    if len(_reading) >= MAX_IMPORTS:
         raise refusal(503, "history_busy")
     if started is None:
         if len(_started) >= _MAX_READERS_COUNTED:
@@ -224,9 +229,14 @@ async def upload_history(request: Request, response: Response,
     _admit(owner_id)
     try:
         blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES)
+        # Others' files may have arrived first while this one did.
+        if len(_reading) >= MAX_IMPORTS:
+            raise refusal(503, "history_busy")
+        _reading.add(owner_id)
         store, _catalog = _bound(request, owner_id)
         return await _bring_in(blob, store, request.app.state.settings)
     finally:
+        _reading.discard(owner_id)
         _importing.discard(owner_id)
 
 

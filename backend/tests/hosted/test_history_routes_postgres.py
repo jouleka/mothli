@@ -10,18 +10,27 @@ from __future__ import annotations
 
 import asyncio
 import gzip
+import json
 import os
 import random
 import string
 import time
 import uuid
+from collections import deque
 from datetime import UTC, datetime
 
 import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-from app.history_files import HOSTED_SECONDS, MESSAGES, HistoryFileError, ParsedHistory
+from app.history_files import (
+    HOSTED_MAX_UPLOAD_BYTES,
+    HOSTED_SECONDS,
+    MESSAGES,
+    HistoryFileError,
+    ParsedHistory,
+    too_large_detail,
+)
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
@@ -70,11 +79,9 @@ def history_app(tenant_dsn: str, readers: dict, tmp_path):
 
 @pytest.fixture(autouse=True)
 def fresh_limits():
-    hosted_history._importing.clear()
-    hosted_history._started.clear()
+    fresh_limits_now()
     yield
-    hosted_history._importing.clear()
-    hosted_history._started.clear()
+    fresh_limits_now()
 
 
 def signed(history_app, label: str) -> dict:
@@ -291,9 +298,92 @@ def test_one_upload_at_a_time_thirty_an_hour_and_two_in_the_process(history_app,
     assert (late.status_code, late.json()["detail"]["code"]) == (429, "too_many_imports")
     assert 1 <= int(late.headers["retry-after"]) <= 3600
 
-    hosted_history._importing.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
+    hosted_history._reading.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
     busy = upload(history_app, "b", GOODREADS)
     assert (busy.status_code, busy.json()["detail"]["code"]) == (503, "history_busy")
+
+
+BOUNDARY = "mothli-upload-boundary"
+
+
+def sent_in_chunks(history_app, label, content: bytes) -> tuple[int, dict, int]:
+    """``POST /api/history/upload`` straight to the ASGI app, its body in 64 KiB chunks with no
+    Content-Length, as a chunked upload arrives: the answer, and how many chunks the app read.
+    ``label`` None sends no session."""
+    _client, _tokens, app = history_app
+    body = (f'--{BOUNDARY}\r\nContent-Disposition: form-data; name="file"; filename="export"\r\n'
+            f"Content-Type: text/csv\r\n\r\n").encode() + content + f"\r\n--{BOUNDARY}--\r\n".encode()
+    chunks = [body[at:at + 65_536] for at in range(0, len(body), 65_536)]
+    headers = {"host": "reader.example",
+               "content-type": f"multipart/form-data; boundary={BOUNDARY}",
+               **(signed(history_app, label) if label else {})}
+    pulled, answer = 0, []
+
+    async def receive():
+        nonlocal pulled
+        if pulled == len(chunks):
+            return {"type": "http.disconnect"}
+        pulled += 1
+        return {"type": "http.request", "body": chunks[pulled - 1],
+                "more_body": pulled < len(chunks)}
+
+    async def send(message):
+        answer.append(message)
+
+    scope = {"type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1", "method": "POST",
+             "scheme": "https", "path": "/api/history/upload", "raw_path": b"/api/history/upload",
+             "query_string": b"", "root_path": "", "client": ("127.0.0.1", 50_000),
+             "server": ("reader.example", 443),
+             "headers": [(name.lower().encode(), value.encode()) for name, value in headers.items()]}
+    history_app[0].portal.call(app, scope, receive, send)
+    status = next(message["status"] for message in answer if message["type"] == "http.response.start")
+    said = b"".join(message.get("body", b"") for message in answer
+                    if message["type"] == "http.response.body")
+    return status, json.loads(said), pulled
+
+
+def test_an_upload_is_refused_before_its_body_is_read(history_app, readers, monkeypatch):
+    """Security S3: the body was spooled whole, 8 MiB of it, before the session or any limit was
+    looked at, so anyone could make the process hold files. Now a refusal reads none of it, a
+    body past the limit is read only up to it, and a file still arriving holds no place among
+    the process's ``MAX_IMPORTS``."""
+    big = b"Title,Author\n" + b"x" * (2 * 1024 * 1024)
+    assert sent_in_chunks(history_app, None, big)[::2] == (401, 0)
+
+    a = OwnerId(readers["a"])
+    hosted_history._importing.add(a)
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (429, "already_importing", 0)
+    fresh_limits_now()
+    hosted_history._started[a] = deque([time.monotonic()] * hosted_history.HOURLY_IMPORTS)
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (429, "too_many_imports", 0)
+    fresh_limits_now()
+    hosted_history._reading.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (503, "history_busy", 0)
+    fresh_limits_now()
+    monkeypatch.setattr(history_app[2].state.settings, "hosted_history_import", False)
+    assert sent_in_chunks(history_app, "a", big)[::2] == (404, 0)
+    monkeypatch.setattr(history_app[2].state.settings, "hosted_history_import", True)
+
+    # No Content-Length to go by: the count stops it at the limit, short of the rest.
+    status, said, pulled = sent_in_chunks(history_app, "a", b"Title,Author\n" + b"x" * (
+        HOSTED_MAX_UPLOAD_BYTES + 1024 * 1024))
+    assert (status, said) == (413, {"detail": too_large_detail(HOSTED_MAX_UPLOAD_BYTES)})
+    assert pulled == (HOSTED_MAX_UPLOAD_BYTES + 64 * 1024) // 65_536 + 1
+
+    # While it arrives the reader is in flight, so a second is refused, but holds no place yet.
+    seen = []
+    original = hosted_history.read_upload
+
+    async def watched(request, cap):
+        seen.append((a in hosted_history._importing, set(hosted_history._reading)))
+        return await original(request, cap)
+    monkeypatch.setattr(hosted_history, "read_upload", watched)
+    status, said, pulled = sent_in_chunks(history_app, "a", GOODREADS.encode())
+    assert (status, said["books_added"], pulled, seen) == (200, 2, 1, [(True, set())])
+    assert not hosted_history._importing and not hosted_history._reading
 
 
 def test_what_does_not_fit_the_readers_room_is_skipped_and_counted(history_app, monkeypatch):
@@ -461,6 +551,7 @@ def refusal_of(response) -> tuple[int, str]:
 
 def fresh_limits_now() -> None:
     hosted_history._importing.clear()
+    hosted_history._reading.clear()
     hosted_history._started.clear()
 
 

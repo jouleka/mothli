@@ -18,6 +18,11 @@ from app.history_files import MESSAGES, HistoryFileError, ParsedHistory, too_lar
 from app.match_keys import author_key, title_key
 
 
+class UploadTooLarge(Exception):
+    """A body counted past its route's limit while the route read it (``_UploadBodyLimit`` in
+    ``app.main``, streaming): the reading stops there."""
+
+
 def refusal(status: int, code: str) -> HTTPException:
     """A refusal the web shows as it is: ``{"detail": {"code", "message"}}``, the message fixed."""
     return HTTPException(status, {"code": code, "message": MESSAGES[code]})
@@ -28,6 +33,8 @@ async def read_upload(request: Request, cap: int) -> bytes:
     bytes. Its name and type are not looked at: what is in it says which app wrote it."""
     try:
         form = await request.form(max_files=1, max_fields=1)
+    except UploadTooLarge:
+        raise HTTPException(413, too_large_detail(cap)) from None
     except Exception:  # noqa: BLE001 - any malformed upload is the sender's mistake, not ours
         raise refusal(422, "bad_upload") from None
     try:
