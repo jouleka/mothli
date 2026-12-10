@@ -21,7 +21,7 @@ import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-from app.history_files import HOSTED_SECONDS, HistoryFileError, ParsedHistory
+from app.history_files import HOSTED_SECONDS, MESSAGES, HistoryFileError, ParsedHistory
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
@@ -168,6 +168,32 @@ def test_a_reader_brings_in_files_and_reads_links_and_forgets_them(history_app, 
         {"reason_code": "goodreads"}, {"reason_code": "storygraph"}, {"reason_code": "kindle"}]
     assert str(events[3]["target_id"]) == piranesi["id"]
     assert "Piranesi" not in repr(events) and "export.csv" not in repr(events)
+
+
+def test_forgetting_while_an_import_stores_is_busy_not_a_server_error(
+        history_app, readers, database, monkeypatch):
+    """Code review S-R2-1: forget has the import's lock and statement timeouts, and a forget that
+    ran out of either was a 500. Waiting for the reader's history lock (an import storing) or
+    for a row (a statement past its timeout) is the busy answer, and nothing is forgotten."""
+    upload(history_app, "a", GOODREADS)
+    entry = call(history_app, "a", "GET", "/api/history").json()["entries"][0]["id"]
+    busy = (503, {"code": "not_saved", "message": MESSAGES["not_saved"]})
+    monkeypatch.setattr(companion_history, "_LOCK_TIMEOUT", "100ms")
+    with psycopg.connect(database) as holder, holder.transaction():
+        holder.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s::text || ':history', 59))",
+                       (readers["a"],))
+        for path in (f"/api/history/{entry}", "/api/history"):
+            answer = call(history_app, "a", "DELETE", path)
+            assert (answer.status_code, answer.json()["detail"]) == busy, path
+    monkeypatch.setattr(companion_history, "_LOCK_TIMEOUT", "10s")
+    monkeypatch.setattr(companion_history, "_STATEMENT_TIMEOUT", "200ms")
+    with psycopg.connect(database) as holder, holder.transaction():
+        holder.execute("SELECT 1 FROM history_entries WHERE owner_id = %s FOR UPDATE",
+                       (readers["a"],))
+        for path in (f"/api/history/{entry}", "/api/history"):
+            answer = call(history_app, "a", "DELETE", path)
+            assert (answer.status_code, answer.json()["detail"]) == busy, path
+    assert call(history_app, "a", "GET", "/api/history").json()["books"] == 2
 
 
 def test_an_id_that_is_not_the_readers_is_the_same_404_whatever_it_is(history_app):

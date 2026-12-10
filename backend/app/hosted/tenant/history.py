@@ -241,7 +241,8 @@ async def forget_entry(entry_id: str, request: Request,
     store, _catalog = _bound(request, owner_id)
     try:
         gone = await run_in_threadpool(store.forget, entry_id)
-    except CompanionDatabaseBusy:
+    except (CompanionDatabaseBusy, psycopg.OperationalError):
+        # Its lock or statement timeout (an import of the reader's is storing): nothing changed.
         raise _busy() from None
     if not gone:
         raise HTTPException(404, UNKNOWN_TITLE)
@@ -256,6 +257,6 @@ async def forget_history(request: Request, owner_id: OwnerId = Depends(_writer_o
     store, _catalog = _bound(request, owner_id)
     try:
         await run_in_threadpool(store.forget)
-    except CompanionDatabaseBusy:
+    except (CompanionDatabaseBusy, psycopg.OperationalError):
         raise _busy() from None
     return Response(status_code=204, headers={"Cache-Control": "private, no-store"})
