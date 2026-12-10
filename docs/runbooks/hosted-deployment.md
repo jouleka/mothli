@@ -1478,6 +1478,23 @@ with the query above and give each a gift until their period ends. Then put `#` 
 every store line in `deploy/app.env`, run the script as the 0045 script above shows, and run
 `deploy/setup.sh cron` from the older checkout so the store check's line goes.
 
+## 4n. Reading history from other apps: going back (ADR 0059)
+
+To stop the feature, set `HOSTED_HISTORY_IMPORT=false` in `deploy/app.env` and run
+`docker compose -f deploy/compose.yaml up -d web`: the history routes answer 404 and every
+reader's history is kept as it was. Undo its migrations only to go back to code from before them,
+newest first, each as the 0045 script above shows (web and worker stopped, one transaction, then
+the older code):
+
+- **Code from before migration 0056:** run
+  `backend/scripts/rollback_0056_history_statistics_marks.sql`. It puts back 0055's statistics
+  refresh, which looks at `history_entries` only. Nothing a reader made changes.
+- **Code from before migration 0055:** run the 0056 script, then
+  `backend/scripts/rollback_0055_reading_history.sql`. It drops `history_entries` and
+  `history_marks`, so every reader's imported history, ratings, reviews, highlights and notes
+  are gone. Run it only with the owner's yes, and take a copy first if they must be kept
+  (`pg_dump -t history_entries -t history_marks`).
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
