@@ -327,13 +327,13 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
         for role in callers:
             assert asks(role, readers["new"]) == [("paying", "apple")]
         # The deployment's own grants, applied afterwards, are taken and say the same (but for
-        # those naming what a later migration makes: 0055's history tables).
+        # those naming what a later migration makes: 0055's history tables and function).
         with psycopg.connect(database, autocommit=True) as conn:
             for role in callers:
                 for statement in roles.grant_statements(prefix, role):
                     try:
                         conn.execute(statement)
-                    except psycopg.errors.UndefinedTable:
+                    except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction):
                         assert "history_" in statement.as_string(None)
         for role in callers:
             assert asks(role, readers["new"]) == [("paying", "apple")]
