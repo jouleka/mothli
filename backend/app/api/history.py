@@ -23,7 +23,7 @@ from pydantic import BaseModel, Field
 
 from app.classics import author_key, find_classic, match_title, source_tag, title_key
 from app.deps import get_catalog, get_settings
-from app.history import STATUSES, ReadingHistory
+from app.history import STATUSES, ReadingHistory, Spending
 from app.history_files import (
     LOCAL_MAX_ROWS,
     LOCAL_MAX_UPLOAD_BYTES,
@@ -117,12 +117,14 @@ def _matcher(settings):
 def _merge(store, source, books, highlights, settings):
     """Imports a source read on the server, in batches, and adds up what changed."""
     total = {"books_added": 0, "books_updated": 0, "highlights_added": 0, "skipped": 0}
-    match = _matcher(settings)
+    match, spending = _matcher(settings), Spending()
     for at in range(0, max(len(books), 1), MAX_BATCH_BOOKS):
-        counts = store.import_batch(source, books[at:at + MAX_BATCH_BOOKS], [], match=match)
+        counts = store.import_batch(source, books[at:at + MAX_BATCH_BOOKS], [], match=match,
+                                    spending=spending)
         total = {key: total[key] + counts[key] for key in total}
     for at in range(0, len(highlights), MAX_BATCH_HIGHLIGHTS):
-        counts = store.import_batch(source, [], highlights[at:at + MAX_BATCH_HIGHLIGHTS], match=match)
+        counts = store.import_batch(source, [], highlights[at:at + MAX_BATCH_HIGHLIGHTS], match=match,
+                                    spending=spending)
         total = {key: total[key] + counts[key] for key in total}
     return total
 

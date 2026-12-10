@@ -1,5 +1,8 @@
 """Reading history imported from other reading apps: each exported file read on this server and
 not kept, merged idempotently, matched to the free library, with string ids."""
+import random
+import string
+import time
 from contextlib import contextmanager
 
 import httpx
@@ -226,3 +229,22 @@ def test_optional_history_cover_uses_only_the_isbn_and_rejects_missing_art(c, mo
     assert c.get(url).status_code == 404
     assert c.get("/api/history/covers/isbn/bogus").status_code == 404
     assert requests == ["https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg?default=false"] * 2
+
+
+def poems(count):
+    """A Goodreads export of ``count`` books all called "Poems", each by a different made-up poet:
+    the file that compared every author with every one before it."""
+    letters = random.Random(59)
+    return GOODREADS_HEADER + "".join(
+        f"Poems,Ann {''.join(letters.choices(string.ascii_lowercase, k=9))},,,,,read,\n"
+        for _ in range(count))
+
+
+@pytest.mark.parametrize("count", [2_000, 49_000])
+def test_one_title_by_thousands_of_authors_is_read_in_bounded_time(c, count):
+    started = time.monotonic()
+    answer = upload(c, poems(count))
+    took = time.monotonic() - started
+    assert answer.status_code == 200, answer.text
+    assert answer.json()["books_added"] == count
+    assert took < 3, took

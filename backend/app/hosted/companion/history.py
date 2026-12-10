@@ -12,13 +12,13 @@ and a mark's id is its place in the entry's list.
 
 from __future__ import annotations
 
+import time
 import uuid
 from datetime import date
-from difflib import SequenceMatcher
 
 from app.classics import author_key, fold, title_key
-from app.history import STATUSES
-from app.history_files import ParsedHistory, fingerprint
+from app.history import NEAR_AUTHORS, STATUSES, Spending, near_author
+from app.history_files import HistoryFileError, ParsedHistory, fingerprint
 from app.hosted.audit import record_event
 from app.hosted.companion import OwnerBoundAdapter
 from app.home_conversation import shelf_lines
@@ -29,7 +29,10 @@ MAX_MARKS = 100_000
 MAX_STORED_BYTES = 64 * 1024 * 1024
 _CHUNK = 2_000
 _EXPORT_PAGE = 1_000
-_SAME_AUTHOR = 0.84
+# What one import may hold the database for, whatever the deadline left: a statement, and a wait
+# for a lock (the reader's history lock, or a row another transaction holds).
+_STATEMENT_TIMEOUT = "15s"
+_LOCK_TIMEOUT = "5s"
 
 # The home chat's share of imported books (part 8): at most this many lines and bytes of them.
 FIT_LINES = 40
@@ -286,20 +289,33 @@ class HostedHistory(OwnerBoundAdapter):
                              target_kind="history_entry", target_id=public, result="succeeded")
             return gone
 
-    def import_parsed(self, parsed: ParsedHistory, *, match=None) -> dict:
+    def import_parsed(self, parsed: ParsedHistory, *, match=None,
+                      deadline: float | None = None) -> dict:
         """Merge one parsed file in one transaction, as local's ``import_batch`` merges: the same
         book or highlight again adds nothing, and another app's record of a book fills what is
-        empty. ``match(title, author)`` names the free-library book for a new entry."""
+        empty. ``match(title, author)`` names the free-library book for a new entry. Past
+        ``deadline`` (a ``time.monotonic()`` value) nothing is kept: ``HistoryFileError("too_slow")``."""
         owner, source = self._owner.value, parsed.source
+        steps = 0
+
+        def on_time(every: int = 500) -> None:
+            nonlocal steps
+            steps += 1
+            if deadline is not None and steps % every == 0 and time.monotonic() > deadline:
+                raise HistoryFileError("too_slow")
         counts = {"books_added": 0, "books_updated": 0, "highlights_added": 0, "skipped": 0}
         books = [(_keys(book["title"], book["author"]), book) for book in parsed.books]
         marks = [(_keys(mark["title"], mark["author"]), mark) for mark in parsed.highlights]
         wanted = sorted({keys[0] for keys, _ in books + marks if keys[0]})
         with self._transaction() as conn:
+            conn.execute("SELECT set_config('statement_timeout', %s, true),"
+                         " set_config('lock_timeout', %s, true)",
+                         (_STATEMENT_TIMEOUT, _LOCK_TIMEOUT))
             self._lock(conn)
             known = conn.execute(
                 "SELECT entry_id, title_key, author_key, review IS NOT NULL AS reviewed"
-                " FROM public.history_entries WHERE owner_id = %s AND title_key = ANY(%s)",
+                " FROM public.history_entries WHERE owner_id = %s AND title_key = ANY(%s)"
+                " ORDER BY title_key, author_key",
                 (owner, wanted)).fetchall()
             held = conn.execute(
                 "SELECT (SELECT count(*) FROM public.history_entries WHERE owner_id = %s) AS entries,"
@@ -311,31 +327,47 @@ class HostedHistory(OwnerBoundAdapter):
                 (owner, owner, owner, owner)).fetchone()
             ids = {(row["title_key"], row["author_key"]): row["entry_id"] for row in known}
             reviewed = {(row["title_key"], row["author_key"]) for row in known if row["reviewed"]}
+            # Each title's first few authors, the spellings a record of it is compared with.
             authors: dict[str, list[str]] = {}
             for title_part, author_part in ids:
-                authors.setdefault(title_part, []).append(author_part)
+                near = authors.setdefault(title_part, [])
+                if len(near) < NEAR_AUTHORS:
+                    near.append(author_part)
             room = {"entries": MAX_ENTRIES - held["entries"], "marks": MAX_MARKS - held["marks"],
                     "bytes": MAX_STORED_BYTES - held["stored"]}
             # New keys of this file; once inserted, (entry_id, title, author) for the library match.
             fresh: dict[tuple[str, str], tuple | None] = {}
 
+            placed_as: dict[tuple[str, str], tuple[str, str] | None] = {}
+            spending = Spending()
+
             def place(keys):
                 """The entry key a record belongs to, as local's ``_entry_for`` finds it: the same
                 keys, or the same title with the surname spelt a little differently; a new key
-                while the reader has room for it. None when it is left out."""
+                while the reader has room for it. None when it is left out. Asked once per key."""
+                on_time()
+                if keys in placed_as:
+                    return placed_as[keys]
+                placed_as[keys] = found = _place(keys)
+                return found
+
+            def _place(keys):
                 title_part, author_part = keys
                 if not title_part:
                     return None
                 if keys in ids or keys in fresh:
                     return keys
-                for other in authors.get(title_part, ()):
-                    if author_part and other and \
-                            SequenceMatcher(None, author_part, other).ratio() >= _SAME_AUTHOR:
+                near = authors.setdefault(title_part, [])
+                for other in near:
+                    if not spending.try_once():
+                        break
+                    if author_part and other and near_author(author_part, other):
                         return title_part, other
                 if room["entries"] <= 0:
                     return None
                 room["entries"] -= 1
-                authors.setdefault(title_part, []).append(author_part)
+                if len(near) < NEAR_AUTHORS:
+                    near.append(author_part)
                 fresh[keys] = None
                 return keys
 
@@ -388,6 +420,7 @@ class HostedHistory(OwnerBoundAdapter):
             wrote = False
             ordered = list(rows.items())
             for at in range(0, len(ordered), _CHUNK):
+                on_time(every=1)
                 chunk = ordered[at:at + _CHUNK]
                 for found in conn.execute(_UPSERT, {
                         "owner": owner, "source": source,
@@ -416,6 +449,7 @@ class HostedHistory(OwnerBoundAdapter):
                     " WHERE owner_id = %s AND entry_id = ANY(%s)",
                     (owner, sorted({ids[keys] for keys, _ in placed}))).fetchall()}
                 for keys, mark in placed:
+                    on_time()
                     key = (ids[keys], fingerprint(mark["text"], mark["note"]))
                     if key in existing or key in seen:
                         continue
@@ -428,6 +462,7 @@ class HostedHistory(OwnerBoundAdapter):
                     seen.add(key)
                     new_marks.append((key, mark))
             for at in range(0, len(new_marks), _CHUNK):
+                on_time(every=1)
                 chunk = new_marks[at:at + _CHUNK]
                 added = len(conn.execute(_ADD_MARKS, {
                     "owner": owner, "source": source,
@@ -442,8 +477,13 @@ class HostedHistory(OwnerBoundAdapter):
                 wrote = wrote or added > 0
 
             if match is not None:
-                matched = [(found[0], classic) for found in fresh.values() if found
-                           for classic in [match(found[1], found[2])] if classic]
+                matched = []
+                for keys, found in fresh.items():
+                    if found is None or not spending.ask(keys[0]):
+                        continue
+                    on_time()
+                    if classic := match(found[1], found[2]):
+                        matched.append((found[0], classic))
                 if matched:
                     conn.execute(
                         "UPDATE public.history_entries AS entry SET classic_id = found.classic_id"
@@ -451,6 +491,8 @@ class HostedHistory(OwnerBoundAdapter):
                         " WHERE entry.owner_id = %s AND entry.entry_id = found.entry_id",
                         ([entry for entry, _ in matched], [classic for _, classic in matched],
                          owner))
+            if deadline is not None and time.monotonic() > deadline:
+                raise HistoryFileError("too_slow")
             if wrote:
                 record_event(conn, owner_id=owner, actor_kind="owner", action="history.import",
                              target_kind="history", target_id=None, result="succeeded",

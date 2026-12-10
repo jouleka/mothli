@@ -9,12 +9,17 @@ further; these are the builder's.
 from __future__ import annotations
 
 import gzip
+import random
+import string
+import time
 import uuid
 from datetime import UTC, datetime
 
+import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
+from app.history_files import HistoryFileError, ParsedHistory
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
@@ -238,3 +243,57 @@ def test_what_does_not_fit_the_readers_room_is_skipped_and_counted(history_app, 
     # A highlight of a book with no entry and no room for one is skipped too.
     assert upload(history_app, "a", CLIPPINGS.replace("Piranesi", "Babel")).json()[
         "skipped"] == 1
+
+
+def poems(count: int) -> ParsedHistory:
+    """``count`` books all called "Poems", each by a different made-up poet: the file that
+    compared every author with every one before it."""
+    letters = random.Random(59)
+    return ParsedHistory("goodreads", tuple(
+        {"title": "Poems", "author": "Ann " + "".join(letters.choices(string.ascii_lowercase, k=9)),
+         "isbn": None, "status": "read", "rating": None, "finished_on": None, "added_on": None,
+         "review": None} for _ in range(count)), ())
+
+
+def test_one_title_by_thousands_of_authors_is_brought_in_in_bounded_time(history_app, readers,
+                                                                        tenant_dsn):
+    """Security M1 / performance 3: same-title matching was quadratic, after the deadline."""
+    csv = "Title,Author,Exclusive Shelf\n" + "".join(
+        f"Poems,{book['author']},read\n" for book in poems(2_000).books)
+    started = time.monotonic()
+    answer = upload(history_app, "a", csv)
+    assert answer.status_code == 200, answer.text
+    assert answer.json()["books_added"] == 2_000
+    assert time.monotonic() - started < 3
+    # Past the row cap of a file, as the store meets it: the store's own bound, not the parser's.
+    store = companion_history.HostedHistory(tenant_dsn, OwnerId(readers["b"]))
+    started = time.monotonic()
+    assert store.import_parsed(poems(49_000), match=lambda title, author: None)[
+        "books_added"] == 49_000
+    assert time.monotonic() - started < 3
+
+
+def test_storing_a_file_keeps_the_deadline_and_a_bound_on_the_database(readers, tenant_dsn,
+                                                                     database, monkeypatch):
+    """The import has the upload's deadline (nothing kept past it), and its transaction a
+    statement and a lock timeout: a wait on the reader's history lock ends, and so would a slow
+    statement."""
+    a = OwnerId(readers["a"])
+    store = companion_history.HostedHistory(tenant_dsn, a)
+    with pytest.raises(HistoryFileError) as late:
+        store.import_parsed(poems(1_000), deadline=time.monotonic() - 1)
+    assert late.value.code == "too_slow"
+    assert rows(database, "SELECT 1 FROM history_entries WHERE owner_id=%s", a.value) == []
+
+    monkeypatch.setattr(companion_history, "_LOCK_TIMEOUT", "100ms")
+    with psycopg.connect(database) as holder, holder.transaction():
+        holder.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s::text || ':history', 59))",
+                       (a.value,))
+        started = time.monotonic()
+        with pytest.raises(psycopg.errors.LockNotAvailable):
+            store.import_parsed(poems(1))
+        assert time.monotonic() - started < 2
+    monkeypatch.setattr(companion_history, "_STATEMENT_TIMEOUT", "1ms")
+    with pytest.raises(psycopg.errors.QueryCanceled):
+        store.import_parsed(poems(20_000))
+    assert rows(database, "SELECT 1 FROM history_entries WHERE owner_id=%s", a.value) == []

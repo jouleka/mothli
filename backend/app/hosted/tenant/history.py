@@ -171,15 +171,17 @@ async def history_entry(entry_id: str, request: Request, response: Response,
 
 def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
     """Parse and store, in one thread-pool thread: the event loop only read the body."""
+    deadline = time.monotonic() + HOSTED_SECONDS
     try:
-        parsed = parse_history_file(blob, max_rows=HOSTED_MAX_ROWS,
-                                    deadline=time.monotonic() + HOSTED_SECONDS)
+        parsed = parse_history_file(blob, max_rows=HOSTED_MAX_ROWS, deadline=deadline)
     except HistoryFileError as exc:
         raise refusal(422, exc.code) from None
     except Exception:  # noqa: BLE001 - any other failure to read a file is the file's, told plainly
         raise refusal(422, "unreadable") from None
     try:
-        counts = store.import_parsed(parsed, match=_matcher(settings))
+        counts = store.import_parsed(parsed, match=_matcher(settings), deadline=deadline)
+    except HistoryFileError as exc:
+        raise refusal(422, exc.code) from None
     except (CompanionDatabaseBusy, psycopg.Error):
         raise _busy() from None
     return {"source": parsed.source,
