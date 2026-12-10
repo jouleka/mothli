@@ -547,8 +547,13 @@ try:
     hf.parse_history_file(blob, max_rows=hf.HOSTED_MAX_ROWS, deadline=time.monotonic() + 60)
 except hf.HistoryFileError:
     pass
-peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
-print(peak / (2**20 if sys.platform == "darwin" else 2**10))
+if sys.platform == "darwin":
+    print(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20)
+else:
+    # Linux keeps ru_maxrss across fork and exec, so here it would be the test runner's peak
+    # (over 600 MB in a whole run); VmHWM starts again at exec.
+    hwm = next(line for line in open("/proc/self/status") if line.startswith("VmHWM:"))
+    print(int(hwm.split()[1]) / 2**10)
 '''
 
 
