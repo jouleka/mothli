@@ -307,7 +307,7 @@ CREATE TABLE history_marks (
   source       TEXT NOT NULL CHECK (source IN
                  ('goodreads','storygraph','kindle','libby','readwise','koreader','calibre','other')),
   glimpse      BOOLEAN GENERATED ALWAYS AS (char_length(text) BETWEEN 40 AND 360) STORED,
-  PRIMARY KEY (owner_id, mark_id),
+  PRIMARY KEY (owner_id, entry_id, mark_id),
   UNIQUE (owner_id, entry_id, fingerprint),
   FOREIGN KEY (owner_id, entry_id) REFERENCES history_entries (owner_id, entry_id) ON DELETE CASCADE,
   CHECK (text <> '' OR note IS NOT NULL)
@@ -318,6 +318,10 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
 --   ENABLE ROW LEVEL SECURITY; FORCE ROW LEVEL SECURITY;
 --   CREATE POLICY <table>_owner_isolation ... USING (owner_id = app_current_owner_id())
 --     WITH CHECK (owner_id = app_current_owner_id());
+-- and the import's refresh of the planner's numbers (below):
+--   CREATE FUNCTION history_statistics_refresh() RETURNS BOOLEAN LANGUAGE plpgsql
+--     SECURITY DEFINER SET search_path = pg_catalog, public, pg_temp SET lock_timeout = '2s' ...;
+--   REVOKE ALL ON FUNCTION history_statistics_refresh() FROM PUBLIC;
 ```
 
 - **Types.** `rating` is `DOUBLE PRECISION`, never `NUMERIC`: a `Decimal` prints `rated 4.50` instead
@@ -349,7 +353,27 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
 - **One transaction per file**, under `pg_advisory_xact_lock(hashtextextended(owner_id::text ||
   ':history', 59))`, so two imports or an import and a forget of one reader never interleave. It
   sets `statement_timeout` 15 s and `lock_timeout` 5 s, and keeps the upload's deadline: past it,
-  `too_slow` and nothing is kept.
+  `too_slow` and nothing is kept. A forget's transaction sets the same two timeouts.
+- **Stale planner statistics** (the build, performance NEW-1). Each new mark's foreign-key check
+  finds its entry by (`owner_id`, `entry_id`). While the statistics say `history_entries` is
+  (nearly) empty (a fresh deployment, histories forgotten since, or before autovacuum's next look
+  after a large import), every owner-first index looks as cheap as the primary key, and the
+  planner took `ix_history_entries_owner_status` with `entry_id` as a filter: the reader's whole
+  history read per mark, so 20,000 highlights after a 17,000-book library took 12 s on the stack
+  and were refused `too_slow`. Two changes, both marked `ADR 0059 deviation:` in 0055:
+  - marks are keyed (`owner_id`, `entry_id`, `mark_id`), so every index that can serve the
+    cascade's `DELETE … WHERE owner_id = $1 AND entry_id = $2` starts with both columns, whatever
+    the statistics say (the reviewer saw "forget everything" take 23 s on the old
+    (`owner_id`, `mark_id`) key);
+  - the entries side has no shape that cannot tie (an (`owner_id`, `status`, `entry_id`) index
+    still lost, 3 s), so after its upserts the import calls `history_statistics_refresh()`: a
+    security definer (PostgreSQL 16 has no `MAINTAIN`) that counts the calling reader's entries
+    and runs `ANALYZE history_entries` only when the statistics hold fewer rows than that reader
+    alone; it waits at most 2 s for the table's maintenance lock and otherwise leaves the numbers.
+    It takes no argument, PUBLIC cannot call it, only the tenant role holds `EXECUTE` (the worker
+    nothing), and the rollback script drops it. In that state the import now takes 0.6 s for the
+    library and 0.9 s for the highlights, and forgetting everything 0.06 s
+    (`test_a_second_large_file_is_stored_in_time_while_the_statistics_say_the_tables_are_empty`).
   New entries are matched to the free library once (`match_title`, 0.11 s for 16,180) and updated in
   one `UPDATE … FROM unnest`. No per-row `SELECT` or `COUNT` (the local N+1, R1 A3).
 - **Search** (`q`, up to 6 words): `search_text` holds `fold(title + " " + author)`; each word is
@@ -369,7 +393,8 @@ CREATE INDEX ix_history_marks_owner_glimpse ON history_marks (owner_id, mark_id)
   to a book no longer on the shelf (`api/history.py:98-101`).
 - **Grants** (`app/hosted/tenant/grants.py:11`, with a comment naming this ADR and 0055):
   `history_entries`: `SELECT, INSERT, UPDATE, DELETE`; `history_marks`: `SELECT, INSERT, DELETE`
-  (marks are never updated). **Worker: nothing.** Operator and audit roles: nothing. The purge role
+  (marks are never updated); `EXECUTE` on `history_statistics_refresh()` (above).
+  **Worker: nothing.** Operator and audit roles: nothing. The purge role
   needs no edit: its owner tables come from the catalogue (`grants.py:207, 243-248`;
   `purge.py:99-113`), and the deploy's `migrate` step resets every role's grants
   (`docs/runbooks/hosted-deployment.md:176-177`). Identity columns need no sequence grant (as
@@ -448,9 +473,10 @@ Plus the existing refusals from the dependencies: 401; 403 `pending_deletion_det
 1. Dependency (session, pending refusal, owner-input guard, CSRF or bearer, request limit).
 2. Flag off: 404. Reader already importing in this process: 429 `already_importing`. More than
    **30 imports in the reader's last rolling hour** (Kindle notebooks come one file per book):
-   429 `too_many_imports`. Process at 2 imports: 503 `history_busy`. Held in module state touched
-   only on the event loop, as `classics.py:58-61`; the hour's timestamps per reader are pruned on
-   each look and the map is bounded (D38).
+   429 `too_many_imports`. Process at 2 imports: 503 `history_busy`; so is a file whose place in
+   the parse's worker was lost to another reader's file that overran and was killed. Held in
+   module state touched only on the event loop, as `classics.py:58-61`; the hour's timestamps per
+   reader are pruned on each look and the map is bounded (D38).
 3. `form = await request.form(max_files=1, max_fields=1)` read inside the handler (not an
    `UploadFile` parameter, so nothing is parsed before the dependencies); exactly one `file`, else
    422 `bad_upload`. The part's filename and content type are ignored and never stored or logged.
@@ -591,7 +617,7 @@ nothing.
   - **720 px and narrower:** `.ml-guide-toggle` is `display: none` there
     (`frontend/src/shelf/shelf-redesign.css:480`), so that button is invisible on phones today (in
     local mode too). The phone entry is one ghost `Button` "Reading history" inside the existing
-    settings popover "Your reading space" (`ml-utilities`, `Shelf.tsx:580-584`), after `InstallApp`,
+    settings popover "Your reading space" (`ml-utilities`, `Shelf.tsx:580-584`), last, after "Your account",
     shown only at ≤720 px by one rule beside `:480`. The popover is already the place for options
     behind one control.
   - Checked in a browser in light, dark and at 375 px before the PR, with screenshots in it.
@@ -781,6 +807,13 @@ the parts above now say so; in short:
   covers the store; same-title matching is bounded (part 5).
 - Markup still pending after 64 KiB is refused (part 3.7), with the tag, JSON, line and header
   bounds that keep the worker's memory and time small (parts 3.5-3.7).
+- The re-checks (performance NEW-1): marks are keyed (`owner_id`, `entry_id`, `mark_id`), and the
+  import refreshes the planner's numbers for `history_entries` through a security definer when
+  they cannot have seen the reader's history; forget has the import's timeouts (part 5). A file
+  that loses its place in the worker to another file's overrun is `history_busy` (part 6).
+- The web container runs with `MALLOC_ARENA_MAX=2` (`deploy/compose.yaml`): glibc gave each thread
+  that allocated at once its own heap, up to eight per CPU the container sees (twelve, the host's),
+  and the web kept about 400 MB after concurrent imports. To be watched in production.
 
 ## Open questions
 
