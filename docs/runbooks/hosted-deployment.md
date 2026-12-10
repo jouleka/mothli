@@ -1492,8 +1492,10 @@ the older code):
 - **Code from before migration 0055:** run the 0056 script, then
   `backend/scripts/rollback_0055_reading_history.sql`. It drops `history_entries` and
   `history_marks`, so every reader's imported history, ratings, reviews, highlights and notes
-  are gone. Run it only with the owner's yes, and take a copy first if they must be kept
-  (`pg_dump -t history_entries -t history_marks`).
+  are gone. Run it only with the owner's yes, and always run `deploy/backup.sh` first and wait
+  for its last line, `backup ok: ...` (section 4.1): that backup is encrypted and kept off the
+  server, and it is the only copy. Make no other dump of these tables: a plain `pg_dump` would
+  write every reader's highlights unencrypted wherever it runs.
 
 ## 5. Restoring
 

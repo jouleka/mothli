@@ -12,8 +12,9 @@
 --
 -- What is lost: every reader's history brought in from other reading apps, their books, ratings,
 -- reviews, highlights and notes. Turning HOSTED_HISTORY_IMPORT off hides them and keeps them;
--- run this only with the owner's yes, and take a copy first (pg_dump -t history_entries
--- -t history_marks) if they must be kept.
+-- run this only with the owner's yes, and always run deploy/backup.sh first and see its last line
+-- say "backup ok": that backup is encrypted and kept off the server. Make no other dump of these
+-- tables; a plain pg_dump writes every reader's highlights unencrypted wherever it runs.
 SET LOCAL lock_timeout = '5s';
 
 DROP FUNCTION history_statistics_refresh();
