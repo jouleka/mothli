@@ -543,6 +543,21 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     expect(screen.queryByRole("status")).toBeNull();
   });
 
+  // Catches: an edge's HTML 413 stopping the run, or its body shown to the reader.
+  test("a 413 from in front of the server is that file's too-large line, and the next file still goes", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    mocks.uploadHistory
+      .mockRejectedValueOnce(new ApiError("<html><body>413 Request Entity Too Large</body></html>", 413))
+      .mockResolvedValueOnce(counted("goodreads", 2, 0));
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted maxUploadBytes={8 * 1024 * 1024} />);
+    await user.upload(await screen.findByLabelText("Choose export files"), [new File(["x"], "a.csv"), new File(["y"], "b.csv")]);
+    await user.click(await screen.findByRole("button", { name: "Import 2 files" }));
+    expect(await screen.findByText("This file is larger than Mothli can read at once (8 MB), so nothing was brought in.")).toBeTruthy();
+    expect(await screen.findByText("Goodreads: 2 books")).toBeTruthy();
+    expect(screen.queryByText(/Request Entity Too Large/)).toBeNull();
+    expect(screen.queryByRole("alert")).toBeNull();
+  });
+
   test("no Open Library checkbox and no ISBN cover address, even with ISBNs", async () => {
     mocks.history.mockResolvedValue({ ...full, entries: [{ ...hugo, isbn: "9781501161933" }] });
     const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);

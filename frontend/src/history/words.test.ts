@@ -7,7 +7,7 @@ import { join } from "node:path";
 import ts from "typescript";
 import { describe, expect, test } from "vitest";
 import {
-  DATABASE_LINE, foundLine, HOSTED_PRIVACY_LINE, importLabel, outcomeSentence, sourceName, sourcesFor, tooLargeLine,
+  DATABASE_LINE, ENTRY_LABEL, foundLine, HOSTED_PRIVACY_LINE, importLabel, outcomeSentence, sourceName, sourcesFor, tooLargeLine,
 } from "./words";
 
 const FILE = join(__dirname, "words.ts");
@@ -59,6 +59,22 @@ describe("the words", () => {
       const libby = sourcesFor(hosted).find((source) => source.id === "libby")!;
       expect(libby.ways[0].steps.join(" ")).toContain("“Spreadsheet”");
     }
+  });
+
+  test("the entry's label, as the web's shelf writes it", () => {
+    expect(ENTRY_LABEL).toBe("Reading history");
+  });
+
+  // Catches: the client's copies of the server's lines drifting from history_files.MESSAGES.
+  test("the too-large and database lines are the server's", () => {
+    const python = readFileSync(join(__dirname, "..", "..", "..", "backend", "app", "history_files.py"), "utf8");
+    const message = (code: string) => {
+      const entry = new RegExp(`^    "${code}": ([\\s\\S]*?),\\n    "`, "m").exec(python)?.[1] ?? "";
+      return [...entry.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((part) => part[1]).join("");
+    };
+    expect(message("database")).toBe(DATABASE_LINE);
+    expect(message("file_too_large").replace("{megabytes}", "8")).toBe(tooLargeLine(8 * 1024 * 1024));
+    expect(message("file_too_large").replace("{megabytes}", "64")).toBe(tooLargeLine(64 * 1024 * 1024));
   });
 
   test("lines the import shows", () => {
