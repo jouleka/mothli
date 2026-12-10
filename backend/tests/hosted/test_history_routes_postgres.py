@@ -8,7 +8,9 @@ further; these are the builder's.
 
 from __future__ import annotations
 
+import asyncio
 import gzip
+import os
 import random
 import string
 import time
@@ -24,8 +26,10 @@ from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
 from app.hosted.tenant import history as hosted_history
+from app.hosted.tenant import history_parsing
 from app.hosted.tenant.models import OwnerId
 from app.main import create_app
+from tests.hosted import history_children
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted.test_free_library_postgres import made_up_book, rows
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
@@ -297,3 +301,63 @@ def test_storing_a_file_keeps_the_deadline_and_a_bound_on_the_database(readers, 
     with pytest.raises(psycopg.errors.QueryCanceled):
         store.import_parsed(poems(20_000))
     assert rows(database, "SELECT 1 FROM history_entries WHERE owner_id=%s", a.value) == []
+
+
+def test_the_file_is_read_in_a_worker_process_that_is_recycled_killed_and_shut_down(
+        history_app, readers, database, monkeypatch):
+    """Lead's review item 2 / performance M1: the parse holds no GIL of the web process. A child
+    that dies is ``unreadable`` and one that overruns is killed and ``too_slow``, never a 500, and
+    the next file gets a fresh worker; the app's shutdown ends it."""
+    monkeypatch.setattr(history_parsing, "_parse", history_children.whose)
+    assert asyncio.run(_parsed_by(history_parsing)) != os.getpid()
+    pool = history_parsing._pool
+    assert (pool._max_workers, pool._mp_context.get_start_method(), pool._max_tasks_per_child) == (
+        1, "spawn", history_parsing._TASKS_PER_WORKER)
+
+    monkeypatch.setattr(history_parsing, "_parse", history_children.crash)
+    assert refusal_of(upload(history_app, "a", GOODREADS)) == (422, "unreadable")
+    monkeypatch.setattr(history_parsing, "_GRACE_SECONDS", 0.2)
+    monkeypatch.setattr(hosted_history, "HOSTED_SECONDS", 0.5)
+    monkeypatch.setattr(history_parsing, "_parse", history_children.hang)
+    started = time.monotonic()
+    assert refusal_of(upload(history_app, "a", GOODREADS)) == (422, "too_slow")
+    assert time.monotonic() - started < 5
+    hung = history_parsing._pool
+    assert hung is None
+    monkeypatch.undo()
+    fresh_limits_now()
+    assert upload(history_app, "a", GOODREADS).json()["books_added"] == 2
+    assert rows(database, "SELECT count(*) AS n FROM history_entries WHERE owner_id=%s",
+                readers["a"])[0]["n"] == 2
+    child = next(iter(history_parsing._pool._processes.values()))
+    history_app[0].__exit__(None, None, None)            # the app shuts down
+    assert history_parsing._pool is None
+    child.join(5)
+    assert not child.is_alive()
+
+
+async def _parsed_by(parsing) -> int:
+    try:
+        return int((await parsing.parse_apart(b"x", max_rows=1,
+                                              deadline=time.monotonic() + 30)).source)
+    except HistoryFileError:
+        raise AssertionError("the stand-in's answer did not come back") from None
+
+
+def refusal_of(response) -> tuple[int, str]:
+    return response.status_code, response.json()["detail"]["code"]
+
+
+def fresh_limits_now() -> None:
+    hosted_history._importing.clear()
+    hosted_history._started.clear()
+
+
+def test_the_worker_keeps_the_uploads_deadline(monkeypatch):
+    """The child reads the clock the web process set the deadline by."""
+    many = ("Title,Author\n" + "".join(f"Book {n},Author {n}\n" for n in range(20_000))).encode()
+    with pytest.raises(HistoryFileError) as late:
+        asyncio.run(history_parsing.parse_apart(many, max_rows=25_000,
+                                                deadline=time.monotonic() - 1))
+    assert late.value.code == "too_slow"
+    history_parsing.shut_down()

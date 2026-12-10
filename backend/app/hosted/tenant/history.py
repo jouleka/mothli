@@ -9,7 +9,8 @@ dependency, while ``HOSTED_HISTORY_IMPORT`` is off.
 Fenced in beyond local: one upload in flight per reader and ``MAX_IMPORTS`` in this process, at
 most ``HOURLY_IMPORTS`` a reader in a rolling hour, ``HOSTED_MAX_UPLOAD_BYTES`` a file (the body is
 bounded before this by ``_UploadBodyLimit`` in ``app.main``), ``HOSTED_MAX_ROWS`` records and a
-``HOSTED_SECONDS`` deadline. Refusals are fixed lines (``app.history_files.MESSAGES``).
+``HOSTED_SECONDS`` deadline for reading and storing it; it is read in a process of its own
+(``history_parsing``). Refusals are fixed lines (``app.history_files.MESSAGES``).
 """
 
 from __future__ import annotations
@@ -30,12 +31,12 @@ from app.history_files import (
     HOSTED_MAX_UPLOAD_BYTES,
     HOSTED_SECONDS,
     HistoryFileError,
-    parse_history_file,
     too_large_detail,
 )
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
+from app.hosted.tenant import history_parsing
 from app.hosted.tenant.api import _owner, _private, _probation_open_writer_owner, _writer_owner
 from app.hosted.tenant.models import OwnerId
 
@@ -169,17 +170,20 @@ async def history_entry(entry_id: str, request: Request, response: Response,
     return entry
 
 
-def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
-    """Parse and store, in one thread-pool thread: the event loop only read the body."""
+async def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
+    """Parse in the worker process, then store in a thread-pool thread, both by one deadline:
+    the event loop only read the body."""
     deadline = time.monotonic() + HOSTED_SECONDS
     try:
-        parsed = parse_history_file(blob, max_rows=HOSTED_MAX_ROWS, deadline=deadline)
+        parsed = await history_parsing.parse_apart(blob, max_rows=HOSTED_MAX_ROWS,
+                                                   deadline=deadline)
     except HistoryFileError as exc:
         raise refusal(422, exc.code) from None
     except Exception:  # noqa: BLE001 - any other failure to read a file is the file's, told plainly
         raise refusal(422, "unreadable") from None
     try:
-        counts = store.import_parsed(parsed, match=_matcher(settings), deadline=deadline)
+        counts = await run_in_threadpool(store.import_parsed, parsed, match=_matcher(settings),
+                                         deadline=deadline)
     except HistoryFileError as exc:
         raise refusal(422, exc.code) from None
     except (CompanionDatabaseBusy, psycopg.Error):
@@ -211,7 +215,7 @@ async def upload_history(request: Request, response: Response,
         finally:
             await form.close()
         store, _catalog = _bound(request, owner_id)
-        return await run_in_threadpool(_bring_in, blob, store, request.app.state.settings)
+        return await _bring_in(blob, store, request.app.state.settings)
     finally:
         _importing.discard(owner_id)
 

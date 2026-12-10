@@ -143,6 +143,10 @@ class HistoryFileError(ValueError):
         super().__init__(MESSAGES[code])
         self.code = code
 
+    def __reduce__(self):
+        # Rebuilt from its code when it crosses from the hosted parse's process.
+        return HistoryFileError, (self.code,)
+
 
 # The local caps on each field (app/api/history.py's request models).
 TITLE, AUTHOR, REVIEW, TEXT, LOCATION = 500, 300, 20_000, 8_000, 80

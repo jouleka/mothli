@@ -53,6 +53,7 @@ from app.hosted.storage import build_object_storage
 from app.hosted.tenant import api as tenant_api
 from app.hosted.tenant import classics as hosted_classics
 from app.hosted.tenant import history as hosted_history
+from app.hosted.tenant import history_parsing
 from app.hosted.tenant.repository import PostgresTenantRepository
 from app.lifecycle.archive import DataDirLock
 from app.lifecycle_cache import RecapRegistry
@@ -558,6 +559,7 @@ def create_app(
                     await client.close()
                 if getattr(platform, "jev", None) is not None:
                     platform.jev.close()
+                history_parsing.shut_down()
                 if store_clients is None:
                     for made in (getattr(app.state, "store_clients", None) or {}).values():
                         made.close()

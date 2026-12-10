@@ -447,6 +447,7 @@ def test_the_deadline_fires_on_a_patched_clock_and_nothing_is_kept(site, hf, mon
     as ``time.monotonic()`` (or a ``monotonic`` imported from ``time``) in ``app.history_files``;
     the first reading is left true, in case the deadline is taken from it."""
     clock = _ClockAfterFirst()
+    parse_here(monkeypatch, hf)
     if hasattr(hf, "monotonic"):
         monkeypatch.setattr(hf, "monotonic", clock)
     if getattr(hf, "time", None) is time:
@@ -586,6 +587,21 @@ def patch_parser(monkeypatch, hf, replacement) -> None:
         if (getattr(module, "__name__", "").startswith("app")
                 and getattr(module, "parse_history_file", None) is original):
             monkeypatch.setattr(module, "parse_history_file", replacement)
+    parse_here(monkeypatch, hf)
+
+
+def parse_here(monkeypatch, hf) -> None:
+    """Hosted mode parses in a worker process (``history_parsing``), which a patch made in this
+    process does not reach: run that step here instead, through ``hf`` as patched."""
+    from fastapi.concurrency import run_in_threadpool
+
+    from app.hosted.tenant import history_parsing
+
+    async def here(blob, *, max_rows, deadline):
+        return await run_in_threadpool(hf.parse_history_file, blob, max_rows=max_rows,
+                                       deadline=deadline)
+
+    monkeypatch.setattr(history_parsing, "parse_apart", here)
 
 
 # ---- no temporary file left behind ---------------------------------------------------------------------
