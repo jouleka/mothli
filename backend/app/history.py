@@ -64,7 +64,6 @@ def match_key(title, author):
     return f"{title_key(title)}|{author_key(author)}"
 
 
-
 class Spending:
     """What one import may spend on near spellings, across all its batches: comparisons of an
     author with the other spellings of its title (``NEAR_TRIES``), and free-library lookups for
@@ -89,6 +88,7 @@ def near_author(surname: str, other: str) -> bool:
     if 2 * min(len(surname), len(other)) < _SAME_AUTHOR * (len(surname) + len(other)):
         return False
     return SequenceMatcher(None, surname, other).ratio() >= _SAME_AUTHOR
+
 
 class ReadingHistory:
     def __init__(self, path):
@@ -193,10 +193,10 @@ class ReadingHistory:
                     self._conn.execute("UPDATE entries SET sources = ? WHERE id = ?", (",".join([*sources, source]), row["id"]))
             if match is not None:
                 for key in sorted(counts["fresh"]):
-                    row = self._conn.execute(
-                        "SELECT id, title, author FROM entries WHERE match_key = ?", (key,)).fetchone()
                     if not counts["spending"].ask(key.partition("|")[0]):
                         continue
+                    row = self._conn.execute(
+                        "SELECT id, title, author FROM entries WHERE match_key = ?", (key,)).fetchone()
                     found = match(row["title"], row["author"])
                     if found:
                         self._conn.execute("UPDATE entries SET classic_id = ? WHERE id = ?", (found, row["id"]))
