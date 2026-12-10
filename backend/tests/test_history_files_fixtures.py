@@ -103,6 +103,7 @@ VALID = {
     "generic.csv": ("other", 6, 0),
     "generic.tsv": ("other", 3, 0),
     "generic-semicolon.csv": ("other", 2, 0),
+    "generic-slashed-days.csv": ("other", 4, 0),
     "generic-semicolon-de.csv": ("other", 2, 0),
     "librarything.tsv": ("other", 2, 0),
 }
@@ -521,6 +522,11 @@ def test_generic_tables_in_commas_tabs_semicolons_and_other_languages(hf) -> Non
     emma = one(books, "Emma")
     # 03/05/2024: both sides 12 or under, so no rule can say which is the month (part 3.9).
     assert (emma["rating"], emma["finished_on"], emma["status"]) == (4.5, None, "read")
+
+    books = parsed_ok(hf, (FIXTURES / "valid" / "generic-slashed-days.csv").read_bytes()).books
+    # Round 2 (W3): read when the order of day and month cannot matter, as 05/05 or a side over 12.
+    assert [book["finished_on"] for book in books] == [
+        "2024-05-05", "2024-03-14", "2024-03-14", None]
 
     books = parsed_ok(hf, (FIXTURES / "valid" / "generic-semicolon-de.csv").read_bytes()).books
     assert all(book["status"] is None for book in books)            # German status words: v2

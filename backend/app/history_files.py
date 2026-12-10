@@ -320,8 +320,8 @@ def _date(year: int, month: int, day: int) -> str | None:
 
 def _day(text) -> str | None:
     """A day as YYYY-MM-DD. ISO and yyyy/mm/dd (the last one counts, so "2021/05/01-2021/05/03"
-    is the 3rd); dd.mm.yyyy; a/b/yyyy only when one side is above 12, as which is the month
-    cannot be told otherwise."""
+    is the 3rd); dd.mm.yyyy; a/b/yyyy only when the order of day and month cannot matter: both
+    sides the same, or one above 12. 3/5/2024 is March or May, so it is no day."""
     if not isinstance(text, str) or not text:
         return None
     found = None
@@ -333,7 +333,7 @@ def _day(text) -> str | None:
         return _date(int(found[3]), int(found[2]), int(found[1]))
     if found := _SLASHED_DAY.search(text):
         first, second, year = int(found[1]), int(found[2]), int(found[3])
-        if first > 12:
+        if first > 12 or first == second:
             return _date(year, second, first)
         if second > 12:
             return _date(year, first, second)

@@ -409,6 +409,15 @@ semicolon_en = [
     "Persuasion;Jane Austen;currently-reading;;",
 ]
 put(VALID, "generic-semicolon.csv", BOM + "\r\n".join(semicolon_en) + "\r\n")
+# Round 2 (W3): slashed days whose order of day and month cannot matter, and one where it does.
+slashed_days = [
+    "Title;Author;Status;Rating;Date Read",
+    "Emma;Jane Austen;read;;05/05/2024",
+    "Persuasion;Jane Austen;read;;14/03/2024",
+    "Mansfield Park;Jane Austen;read;;03/14/2024",
+    "Sanditon;Jane Austen;read;;03/05/2024",
+]
+put(VALID, "generic-slashed-days.csv", BOM + "\r\n".join(slashed_days) + "\r\n")
 put(VALID, "generic-semicolon-de.csv", BOM + "\r\n".join(generic_semicolon) + "\r\n")
 
 # LibraryThing "Tab-delimited text" export (subset of its ~50 columns; see README for the header caveat)
