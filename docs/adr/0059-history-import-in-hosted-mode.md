@@ -612,9 +612,10 @@ nothing.
   - **The privacy line.** Hosted replaces "Your files are read by your own Mothli and go nowhere
     else." (`ReadingHistory.tsx:554-558`, false in hosted) with R3 §5.3's import-screen text:
     "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t
-    keep the file. When you talk with Mothli on your home page, it sees each book’s title, author,
-    your rating and when you finished it; never your reviews, highlights or notes. A reading list can
-    say a lot about you: only you see yours, and you can forget any of it here." Local keeps its
+    keep the file. When you talk with Mothli on your home page, it sees each book’s title and author,
+    whether and when you finished it, and your rating; never your reviews, highlights or notes. A
+    reading list can say a lot about you: only you see yours, and you can forget any of it here."
+    (`frontend/src/history/words.ts`, worded as the privacy page is.) Local keeps its
     sentence (its server is the reader's own). **Pending owner confirmation (option A, Q1).**
   - A 404 from `GET /api/history` in hosted (the flag turned off meanwhile) returns to the shelf.
   - "Forget everything" and forgetting one title say that past conversations are not changed.
