@@ -657,6 +657,14 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     await user.click(await screen.findByRole("button", { name: AUSTEN_CARD }));
     return screen.getByRole("dialog", { name: "Pride and Prejudice" });
   }
+  // the one problem line sits under the highlights, after the last one, where the reader is
+  const saidUnderTheList = (sheet: HTMLElement) => {
+    const lines = within(sheet).getAllByRole("alert");
+    expect(lines).toHaveLength(1);
+    const highlights = within(sheet).getByRole("region", { name: "Your highlights and notes" });
+    expect(highlights.contains(lines[0])).toBe(true);
+    expect(highlights.querySelector(".rh-marks")!.compareDocumentPosition(lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  };
   const shown = (sheet: HTMLElement) => Array.from(sheet.querySelectorAll(".rh-marks blockquote")).map((quote) => quote.textContent);
 
   test("the first page, then the next ones by cursor, one at a time and never a mark twice", async () => {
@@ -871,6 +879,8 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     const sheet = await openAusten(user);
     await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
     expect((await within(sheet).findByRole("alert")).textContent).toBe("Couldn’t load more highlights. Try again.");
+    // said where the reader is, under the highlights and above the button, and said once
+    saidUnderTheList(sheet);
     await user.click(within(sheet).getByRole("button", { name: "Show more" }));
     expect(await within(sheet).findByText("Passage b")).toBeTruthy();
     expect(within(sheet).queryByRole("alert")).toBeNull();
@@ -884,6 +894,7 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     const sheet = await openAusten(user);
     await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
     expect((await within(sheet).findByRole("alert")).textContent).toBe("This title is no longer in your reading history.");
+    saidUnderTheList(sheet);
     expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
     expect(within(sheet).getByText("Passage a")).toBeTruthy();
     // the pressed button went; focus stays in the dialog, on the list
@@ -898,6 +909,9 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     const sheet = await openAusten(user, { hosted: true });
     await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
     expect((await within(sheet).findByRole("alert")).textContent).toBe("Reading history is switched off for now.");
+    saidUnderTheList(sheet);
+    // said once: the screen behind holds its line until the sheet closes
+    expect(screen.getAllByRole("alert")).toHaveLength(1);
     await user.click(within(sheet).getByRole("button", { name: "Close" }));
     expect((await screen.findByRole("alert")).textContent).toContain("Reading history is switched off for now.");
     // the card that opened the sheet is gone; focus lands on the way back, not on the page

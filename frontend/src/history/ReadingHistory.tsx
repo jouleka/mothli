@@ -488,14 +488,16 @@ function EntrySheet({
   const [adding, setAdding] = useState(false);
   const [sure, setSure] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
+  // a page's problem is said under the list, where the reader pressed or scrolled, not at the top
+  const [pageProblem, setPageProblem] = useState<string | null>(null);
 
   // a 404 says why, in one line, instead of closing on the reader without a word (W4)
-  const refused = (error: unknown, otherwise: string) => {
+  const refused = (error: unknown, otherwise: string, say: (line: string) => void = setProblem) => {
     setNext(null);
     if (hosted && switchedOff(error)) {
-      setProblem(SWITCHED_OFF_LINE);
+      say(SWITCHED_OFF_LINE);
       onSwitchedOff();
-    } else setProblem(titleGone(error) ? TITLE_GONE_LINE : otherwise);
+    } else say(titleGone(error) ? TITLE_GONE_LINE : otherwise);
   };
 
   useEffect(() => {
@@ -550,7 +552,7 @@ function EntrySheet({
     if (!next || asking.current) return;
     asking.current = true;
     setPaging(true);
-    setProblem((said) => (said === MORE_MARKS_FAILED_LINE ? null : said));
+    setPageProblem(null);
     // the button goes once nothing is left to ask for; focus must not fall out of the dialog with it
     const leaving = () => {
       if (document.activeElement === more.current) landing.current = null;
@@ -576,8 +578,8 @@ function EntrySheet({
         failed.current = true;
         if (error instanceof ApiError && error.status === 404) {
           leaving();
-          refused(error, MORE_MARKS_FAILED_LINE);
-        } else setProblem(MORE_MARKS_FAILED_LINE);
+          refused(error, MORE_MARKS_FAILED_LINE, setPageProblem);
+        } else setPageProblem(MORE_MARKS_FAILED_LINE);
       })
       .finally(() => {
         asking.current = false;
@@ -734,6 +736,11 @@ function EntrySheet({
                   </li>
                 ))}
               </ol>
+              {pageProblem && (
+                <p className="fl-error" role="alert">
+                  {pageProblem}
+                </p>
+              )}
               {next && (
                 <div className="fl-more">
                   {/* aria-disabled, not disabled: a disabled button drops focus out of the dialog */}
@@ -965,9 +972,11 @@ export function ReadingHistory({
           // W4: said in one line, with the way back, rather than leaving without a word
           <>
             <h1 className="sr-only">Your reading history</h1>
-            <div className="fl-error fl-error--page" role="alert">
-              <span>{SWITCHED_OFF_LINE}</span>
-              <Button ref={back} onClick={onBack}>
+            {/* while a sheet is open it says the line itself; the screen says it once the sheet closes,
+                and the way back, which takes focus then, is described by it */}
+            <div className="fl-error fl-error--page" role={sheetOpen ? undefined : "alert"}>
+              <span id="rh-off-line">{SWITCHED_OFF_LINE}</span>
+              <Button ref={back} aria-describedby="rh-off-line" onClick={onBack}>
                 Back to your books
               </Button>
             </div>
