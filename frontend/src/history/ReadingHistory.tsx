@@ -490,25 +490,40 @@ function EntrySheet({
   const [problem, setProblem] = useState<string | null>(null);
   // a page's problem is said under the list, where the reader pressed or scrolled, not at the top
   const [pageProblem, setPageProblem] = useState<string | null>(null);
+  // the title is gone or the history switched off: nothing is left to add or remove
+  const [gone, setGone] = useState(false);
 
   // a 404 says why, in one line, instead of closing on the reader without a word (W4)
   const refused = (error: unknown, otherwise: string, say: (line: string) => void = setProblem) => {
     setNext(null);
     if (hosted && switchedOff(error)) {
       say(SWITCHED_OFF_LINE);
+      setGone(true);
       onSwitchedOff();
-    } else say(titleGone(error) ? TITLE_GONE_LINE : otherwise);
+    } else if (titleGone(error)) {
+      say(TITLE_GONE_LINE);
+      setGone(true);
+    } else say(otherwise);
   };
 
   useEffect(() => {
     ref.current?.focus();
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") return onClose();
-      // a highlight or the list holds focus after "Show more" went: Tab goes on from there, and
-      // nothing focusable follows the list but "Remove from my history"
+      // a highlight or the list holds focus after "Show more" went: Tab goes on from there while
+      // the sheet has a stop that way, and wraps inside it otherwise
       const at = document.activeElement;
-      if (at instanceof HTMLElement && at !== ref.current && ref.current?.contains(at) && at.tabIndex < 0) return;
-      keepTabFocusInside(ref.current, event);
+      const way = event.shiftKey ? Node.DOCUMENT_POSITION_PRECEDING : Node.DOCUMENT_POSITION_FOLLOWING;
+      const onward =
+        event.key === "Tab" &&
+        at instanceof HTMLElement &&
+        at !== ref.current &&
+        ref.current?.contains(at) &&
+        at.tabIndex < 0 &&
+        Array.from(ref.current.querySelectorAll<HTMLElement>("button, input, a[href]")).some(
+          (stop) => stop.tabIndex >= 0 && !stop.matches(":disabled") && Boolean(at.compareDocumentPosition(stop) & way),
+        );
+      if (!onward) keepTabFocusInside(ref.current, event);
     };
     document.addEventListener("keydown", onKey);
     const scroll = document.body.style.overflow;
@@ -676,6 +691,7 @@ function EntrySheet({
               <Stars rating={entry.rating} />
             </p>
           )}
+          {(entry.book_id || !gone) && (
           <div className="fl-sheet-actions rh-sheet-actions">
             {entry.book_id ? (
               <Button variant="primary" onClick={() => onOpen(entry.book_id!)}>
@@ -708,6 +724,7 @@ function EntrySheet({
               </>
             )}
           </div>
+          )}
           {problem && (
             <p className="fl-error" role="alert">
               {problem}
@@ -759,6 +776,7 @@ function EntrySheet({
               )}
             </section>
           )}
+          {!gone && (
           <div className="rh-remove">
             {sure ? (
               <>
@@ -782,6 +800,7 @@ function EntrySheet({
               </button>
             )}
           </div>
+          )}
         </div>
       </div>
     </div>

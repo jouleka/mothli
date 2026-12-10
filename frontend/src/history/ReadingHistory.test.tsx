@@ -897,8 +897,14 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     saidUnderTheList(sheet);
     expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
     expect(within(sheet).getByText("Passage a")).toBeTruthy();
+    // nothing is left to add or remove
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
     // the pressed button went; focus stays in the dialog, on the list
     expect(document.activeElement).toBe(sheet.querySelector(".rh-marks"));
+    // and with no stop after the list, Tab wraps inside the sheet
+    await user.tab();
+    expect(document.activeElement).toBe(within(sheet).getByRole("button", { name: "Close" }));
   });
 
   // W4, in the sheet: the history switched off while a title is open.
@@ -912,6 +918,8 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     saidUnderTheList(sheet);
     // said once: the screen behind holds its line until the sheet closes
     expect(screen.getAllByRole("alert")).toHaveLength(1);
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
     await user.click(within(sheet).getByRole("button", { name: "Close" }));
     expect((await screen.findByRole("alert")).textContent).toContain("Reading history is switched off for now.");
     // the card that opened the sheet is gone; focus lands on the way back, not on the page
@@ -923,6 +931,22 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     mocks.historyEntry.mockRejectedValue(new ApiError("Not Found", 404));
     const sheet = await openAusten(user, { hosted: true });
     expect((await within(sheet).findByRole("alert")).textContent).toBe("Reading history is switched off for now.");
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+  });
+
+  test("a title gone from the history still opens the copy on your shelf", async () => {
+    const user = userEvent.setup();
+    mocks.history.mockResolvedValue({ ...full, entries: [{ ...austen, book_id: "bk1" }, hugo] });
+    mocks.historyEntry.mockRejectedValue(new ApiError("unknown title", 404));
+    const onOpen = vi.fn();
+    render(<ReadingHistory onBack={() => {}} onOpen={onOpen} />);
+    await user.click(await screen.findByRole("button", { name: /^Pride and Prejudice/ }));
+    const sheet = screen.getByRole("dialog");
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("This title is no longer in your reading history.");
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    await user.click(within(sheet).getByRole("button", { name: "Read it again" }));
+    expect(onOpen).toHaveBeenCalledWith("bk1");
   });
 
   // Catches: the PUT answer (the list's entry, no marks) wiping the sheet's highlights.
