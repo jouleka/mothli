@@ -56,7 +56,8 @@ ADR_MESSAGES = (
     "Bring one file at a time.",
     "This file is empty, so there was nothing to bring in.",
     "There is nothing in this file to bring in.",
-    "This is a zip file. Open it on your device, then bring the file inside it.",
+    "This is a compressed file (a zip or similar). Open it on your device, then bring the file "
+    "inside it.",
     "This is a book, not a reading history. Add it to your shelf instead.",
     "Kobo and Apple Books databases can’t be brought in here. Readwise can bring your Apple Books "
     "highlights: export them from Readwise as CSV and bring that file.",

@@ -423,7 +423,7 @@ the apps show `message`.
 | 422 | `bad_upload` | Bring one file at a time. |
 | 422 | `empty_file` | This file is empty, so there was nothing to bring in. |
 | 422 | `nothing_found` | There is nothing in this file to bring in. |
-| 422 | `archive` | This is a zip file. Open it on your device, then bring the file inside it. |
+| 422 | `archive` | This is a compressed file (a zip or similar). Open it on your device, then bring the file inside it. |
 | 422 | `book_file` | This is a book, not a reading history. Add it to your shelf instead. |
 | 422 | `database` | Kobo and Apple Books databases can’t be brought in here. Readwise can bring your Apple Books highlights: export them from Readwise as CSV and bring that file. |
 | 422 | `pdf` | This is a PDF. Bring the CSV, HTML, TXT or JSON file your reading app exports. |

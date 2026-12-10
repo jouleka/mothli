@@ -103,7 +103,9 @@ MESSAGES = {
     "bad_upload": "Bring one file at a time.",
     "empty_file": "This file is empty, so there was nothing to bring in.",
     "nothing_found": "There is nothing in this file to bring in.",
-    "archive": "This is a zip file. Open it on your device, then bring the file inside it.",
+    # Zip, gzip, bzip2, xz, 7z and RAR alike (``_refuse_by_magic``).
+    "archive": ("This is a compressed file (a zip or similar). Open it on your device, then "
+                "bring the file inside it."),
     "book_file": "This is a book, not a reading history. Add it to your shelf instead.",
     "database": ("Kobo and Apple Books databases can’t be brought in here. Readwise can bring "
                  "your Apple Books highlights: export them from Readwise as CSV and bring that "
