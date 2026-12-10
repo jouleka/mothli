@@ -262,10 +262,12 @@ def moment_passages(remembered, read):
     return found
 
 
-def stream_home(body, catalog, store, settings, client, worker, elsewhere, recollector=None):
+def stream_home(body, catalog, store, settings, client, worker, elsewhere, recollector=None, known=None):
     """An iterator of event dicts for one home reply: checked sentences, then ``done`` or ``error``.
 
     ``recollector`` is started on the home conversation after the reply, as a book's is after its own.
+    ``known``, when given, is every book read elsewhere that suggestions must not offer, where
+    ``elsewhere`` is only what the prompt is shown of them (hosted mode's cap, ADR 0059 part 8).
     """
     started = perf_counter()
     request_id = uuid4().hex[:12]
@@ -330,7 +332,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                 # treats a name in them like any other name the reader has not met. A book the
                 # reader names, in this message or in a plan they told Mothli, comes first when it
                 # passes every rule.
-                new[:] = suggestions(books, elsewhere, settings, named=[
+                new[:] = suggestions(books, elsewhere if known is None else known, settings, named=[
                     body.question, *(r["text"] for r, _ in notes if r["kind"] == "plan")])
                 return ["Where the reader is: " + " ".join(lines), "How this app works: " + APP_HELP,
                         *(SUGGESTABLE + suggestion_line(candidate) for candidate in new),

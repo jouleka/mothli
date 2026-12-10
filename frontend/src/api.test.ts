@@ -572,6 +572,51 @@ describe("Removing a book", () => {
   });
 });
 
+describe("Reading history (ADR 0059)", () => {
+  // Catches: an upload without the CSRF header, to the wrong route, in another part, or with the
+  // reader's own file name on it.
+  test("an export goes up as one multipart file with CSRF, and the counts come back", async () => {
+    vi.spyOn(document, "cookie", "get").mockReturnValue("__Host-litlet-csrf=csrf-token");
+    const answer = { source: "goodreads", found: { books: 2, highlights: 0 }, books_added: 2, books_updated: 0, highlights_added: 0, skipped: 0 };
+    const fetch = vi.spyOn(globalThis, "fetch").mockResolvedValue(
+      new Response(JSON.stringify(answer), { status: 200, headers: { "content-type": "application/json" } }));
+    const file = new File(["Title,Author\n"], "my private list.csv", { type: "text/csv" });
+    await expect(api.uploadHistory(file)).resolves.toEqual(answer);
+    const [url, init] = fetch.mock.calls[0] as [string, RequestInit];
+    expect(url).toBe("/api/history/upload");
+    expect(init.method).toBe("POST");
+    expect(init.headers).toEqual({ "X-CSRF-Token": "csrf-token" });
+    const form = init.body as FormData;
+    expect([...form.keys()]).toEqual(["file"]);
+    const sent = form.get("file") as File;
+    expect(sent.name).toBe("export");
+    expect(sent.size).toBe(file.size);
+  });
+
+  test("a refusal carries the server's own line and code", async () => {
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(JSON.stringify({
+      detail: { code: "unknown_format", message: "Mothli couldn’t tell which app this file came from." },
+    }), { status: 422 }));
+    await expect(api.uploadHistory(new File(["x"], "x.csv"))).rejects.toMatchObject({
+      status: 422, code: "unknown_format", message: "Mothli couldn’t tell which app this file came from.",
+    });
+  });
+
+  // Catches: a string id put into a path unescaped.
+  test("string ids are escaped into every path", async () => {
+    vi.spyOn(document, "cookie", "get").mockReturnValue("__Host-litlet-csrf=csrf-token");
+    const fetch = vi.spyOn(globalThis, "fetch").mockImplementation(async () =>
+      new Response(JSON.stringify({}), { status: 200, headers: { "content-type": "application/json" } }));
+    await api.historyEntry("a/b?c");
+    await api.setHistoryBook("a/b?c", "bk1");
+    fetch.mockResolvedValueOnce(new Response(null, { status: 204 }));
+    await api.forgetHistory("a/b?c");
+    expect(fetch.mock.calls.map((call) => call[0])).toEqual([
+      "/api/history/a%2Fb%3Fc", "/api/history/a%2Fb%3Fc/book", "/api/history/a%2Fb%3Fc",
+    ]);
+  });
+});
+
 describe("Routes this server does not have", () => {
   afterEach(() => forgetMissingRoutes());
   const notFound = () => new Response(JSON.stringify({ detail: "Not Found" }), { status: 404 });

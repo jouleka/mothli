@@ -111,10 +111,11 @@ def get_read_offer(book_id: str, catalog=Depends(get_catalog), settings=Depends(
                    worker=Depends(get_worker)):
     """What another reading app recorded about this book, for the reader to accept or not."""
     _map_enabled(settings)
-    from app.api.history import _history, _with_shelf
+    from app.api.history import _history
+    from app.history_web import with_shelf
     history = _history(settings)
     _total, entries = history.list(limit=500)
-    mine = [history.detail(entry["id"]) for entry in _with_shelf(entries, catalog, settings)
+    mine = [history.detail(entry["id"]) for entry in with_shelf(entries, catalog, settings)
             if entry["book_id"] == book_id]
     try:
         return {"offer": import_offer(book_id, mine, catalog, settings, worker)}

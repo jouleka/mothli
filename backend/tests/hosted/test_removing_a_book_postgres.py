@@ -24,6 +24,8 @@ from fastapi.testclient import TestClient
 from psycopg import sql
 
 from app.chapter_notes import VERSION, text_hash
+from app.history_files import Book, ParsedHistory
+from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant.grants import TENANT_TABLE_PRIVILEGES
 from app.hosted.tenant.models import OwnerId
@@ -259,6 +261,13 @@ def test_removing_a_book_erases_its_reading_keeps_the_money_and_never_brings_it_
     empty = {table for table, found in held.items() if not found}
     assert empty <= {"cost_reservations", *NOT_A_READERS}, sorted(empty)
     costs = held["cost_ledger"]
+    # A title brought in from another app, linked to this book as the reader's copy (ADR 0059).
+    history = HostedHistory(app.state.companion_dsn, OwnerId(a.owner))
+    history.import_parsed(ParsedHistory(source="goodreads", highlights=(), books=(Book(
+        title="The Lamp Book", author="Ada Writer", isbn=None, status="read", rating=None,
+        finished_on=None, added_on=None, review=None),)))
+    entry_id = history.page()["entries"][0]["id"]
+    assert history.set_own_copy(entry_id, lamps)
 
     assert a.call("DELETE", f"/api/books/{lamps}").status_code == 204
 
@@ -294,6 +303,9 @@ def test_removing_a_book_erases_its_reading_keeps_the_money_and_never_brings_it_
         assert notes[LEANT] == ("", None) and notes[UNTIED][0] == UNTIED
         assert not conn.execute("SELECT 1 FROM recollection_cursors WHERE owner_id=%s "
                                 "AND conversation=%s", (a.owner, lamps)).fetchall()
+        # The title from another app stays in the reader's history; only its link goes.
+        assert conn.execute("SELECT title, shelf_book_id FROM history_entries WHERE owner_id=%s",
+                            (a.owner,)).fetchall() == [("The Lamp Book", None)]
     assert lamps not in [book["book_id"] for book in a.call("GET", "/api/books").json()]
     for path in ("", "/epub", "/manifest", "/position", "/marks", "/read-map", "/conversation"):
         assert a.call("GET", f"/api/books/{lamps}{path}").status_code == 404, path

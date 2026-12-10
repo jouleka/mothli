@@ -337,6 +337,10 @@ class Settings(BaseSettings):
     # story_memory jobs for every reader's book, one chapter ahead of their reading, once per book
     # file. HOSTED_STORY_MEMORY turns the feature on at all.
     hosted_story_memory: bool = False
+    # ADR 0059: reading history brought in from other reading apps. Off, the /api/history routes
+    # answer 404 and the home chat is given no imported books (``history_import``). Local mode
+    # ignores it: its history is always there.
+    hosted_history_import: bool = False
     # ADR 0044 section 5: Mothli pays for story memory, recorded against the notes account and
     # never against a reader. Its day ceiling, for everyone (used where the notes account's
     # owner_limits row leaves its own day cap NULL, so a fresh deployment needs no step), and the
@@ -889,6 +893,11 @@ class Settings(BaseSettings):
         the app at sign-in (``GET /api/auth/session``), so it shows no chat where there is none."""
         return bool(self.reader_conversation_stream and self.reader_page_context
                     and self.reader_read_map)
+
+    def history_import(self) -> bool:
+        """Whether a hosted reader may bring in, see and forget a history from other reading apps
+        (ADR 0059 part 7). Hosted mode tells the clients at sign-in (``GET /api/auth/session``)."""
+        return self.deployment_mode == "hosted" and self.hosted_history_import
 
     def paddle_prices(self) -> frozenset[str]:
         """Mothli's own Paddle price ids, monthly and yearly, old and current: a message about

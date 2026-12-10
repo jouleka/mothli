@@ -43,17 +43,18 @@ def database(admin_dsn: str):
 
 
 def _outside_blocks(text: str) -> str:
-    """A migration without the bodies of its DO blocks: PL/pgSQL opens a block with the word
-    that elsewhere starts a transaction, and inside a block it starts none (0054 grants in
-    one, to whoever may run reader_plan_state)."""
-    return re.sub(r"(?s)\bDO \$(\w*)\$.*?\$\1\$", "", text)
+    """A migration without the bodies of its DO blocks and functions: PL/pgSQL opens a block
+    with the word that elsewhere starts a transaction, and inside a block it starts none (0054
+    grants in one, to whoever may run reader_plan_state; 0055's statistics refresh is one)."""
+    return re.sub(r"(?s)\b(?:DO|AS) \$(\w*)\$.*?\$\1\$", "", text)
 
 
 def test_migrations_are_contiguous_forward_only_files() -> None:
     migrations = discover_migrations()
     assert [migration.version for migration in migrations] == list(range(1, len(migrations) + 1))
     assert "BEGIN" in _outside_blocks("BEGIN; DO $a$ BEGIN END $a$;") \
-        and "END" not in _outside_blocks("DO $a$ BEGIN END $a$;")
+        and "END" not in _outside_blocks("DO $a$ BEGIN END $a$;") \
+        and "END" not in _outside_blocks("CREATE FUNCTION f() AS $$ BEGIN END $$;")
     assert all("BEGIN" not in _outside_blocks(migration.sql).upper()
                for migration in migrations)
     assert all("COMMIT" not in migration.sql.upper() for migration in migrations)
@@ -144,6 +145,8 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "ai_consents",
         "account_challenges",
         "plan_subscriptions",
+        "history_entries",
+        "history_marks",
     }
 
     with psycopg.connect(database) as conn:
@@ -1406,8 +1409,10 @@ _PLANS_TO_CHECK = "paddle_plans_to_check(integer)"
 # and the list of store subscriptions the regular check asks the stores about.
 _STORE_HOLDERS = "store_purchase_holders(text,text,uuid)"
 _STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
+# 0055 (ADR 0059): the import's refresh of the planner's numbers for history_entries.
+_HISTORY_REFRESH = "history_statistics_refresh()"
 _LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
-                   _STORE_HOLDERS, _STORES_TO_CHECK}
+                   _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}
 # As a database made up to each of 0037 to 0041 had them, for those migrations' own tests.
 _DEFINERS_THROUGH = {
     37: {_LATER_NAMES, _BACKGROUND_OPEN, _START_FREE},

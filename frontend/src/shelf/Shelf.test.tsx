@@ -11,6 +11,8 @@ import {
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 const mocks = vi.hoisted(() => ({
   books: vi.fn(),
@@ -40,6 +42,7 @@ vi.mock("../api", () => ({
 import { api } from "../api";
 import { streakName } from "../journey/journey";
 import { setMothliStanding } from "../ui/mothliStanding";
+import { ENTRY_LABEL } from "../history/words";
 import { Shelf } from "./Shelf";
 import { keptWithoutPlan } from "./SignIn";
 import { planDay } from "./YourPlan";
@@ -411,17 +414,69 @@ describe("Library interactions", () => {
     await waitFor(() => expect(document.activeElement).toBe(toggle));
   });
 
-  test("reading history from other apps is offered locally, never to a hosted reader", async () => {
+  // ADR 0059: absent means off (today's production sends no field), unlike `chat`.
+  test.each([
+    ["local mode", undefined, true],
+    ["a hosted session that says history_import: true", { history_import: true }, true],
+    ["a hosted session that says nothing", {}, false],
+    ["a hosted session that says history_import: false", { history_import: false }, false],
+  ])("reading history from other apps: %s", async (_name, said, offered) => {
+    const user = userEvent.setup();
+    const session = said && {
+      user: { id: "05dbebd1-e9e8-4be8-8172-eb65ca8d2a67", display_name: "Wren Example" },
+      expires_at: "2099-01-01T00:00:00+00:00",
+      ...said,
+    };
+    render(<Shelf onOpen={() => {}} onHistory={() => {}} session={session} />);
+    await user.click(await screen.findByRole("button", { name: "Library settings and account" }));
+    const menu = document.getElementById("library-utilities")!;
+    const header = Array.from(document.querySelectorAll(".ml-top-tools > button")).filter((button) => button.textContent === ENTRY_LABEL);
+    expect(header).toHaveLength(offered ? 1 : 0);
+    expect(within(menu).queryAllByRole("button", { name: ENTRY_LABEL })).toHaveLength(offered ? 1 : 0);
+  });
+
+  test("on a phone the way into the reading history is in the settings popover", async () => {
+    const user = userEvent.setup();
+    const onHistory = vi.fn();
+    render(<Shelf onOpen={() => {}} onHistory={onHistory} />);
+    const toggle = screen.getByRole("button", { name: "Library settings and account" });
+    await user.click(toggle);
+    const menu = document.getElementById("library-utilities")!;
+    const entry = within(menu).getByRole("button", { name: ENTRY_LABEL });
+    expect(entry.className).toContain("ui-button--ghost");
+    expect(entry.className).toContain("ml-history-entry");
+    await user.click(entry);
+    expect(onHistory).toHaveBeenCalledTimes(1);
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+  });
+
+  // Catches: the entry splitting the reader's name from "Your account", which belong together.
+  test("the popover's reading history comes after the reader's name and Your account", async () => {
+    const user = userEvent.setup();
     const session = {
       user: { id: "05dbebd1-e9e8-4be8-8172-eb65ca8d2a67", display_name: "Wren Example" },
       expires_at: "2099-01-01T00:00:00+00:00",
+      history_import: true,
     };
-    const local = render(<Shelf onOpen={() => {}} onHistory={() => {}} />);
-    expect(screen.getByRole("button", { name: "Reading history" })).toBeTruthy();
-    local.unmount();
     render(<Shelf onOpen={() => {}} onHistory={() => {}} session={session} />);
-    await screen.findByRole("button", { name: "Library settings and account" });
-    expect(screen.queryByRole("button", { name: "Reading history" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Library settings and account" }));
+    const menu = document.getElementById("library-utilities")!;
+    expect(Array.from(menu.children).map((child) => child.textContent)).toEqual([
+      "Your reading space", expect.stringMatching(/online/), "Wren Example", "Your account", ENTRY_LABEL,
+    ]);
+  });
+
+  // Catches: the popover's entry showing beside the header's on a wide screen, or not on a phone.
+  test("the popover's entry is hidden wider than 720 px, where the header has its own", () => {
+    // The source, whitespace folded: jsdom applies no media query, so the lead's browser walk is
+    // what shows the rule at work; this keeps it from being dropped or turned around.
+    const css = readFileSync(join(__dirname, "shelf-redesign.css"), "utf8").replace(/\s+/g, " ");
+    expect(css).toContain("@media not all and (max-width: 720px) { .ml-utilities .ml-history-entry { display: none; } }");
+    // beside the rule that hides the header's button at that width
+    const apart = css.indexOf("@media not all and (max-width: 720px)") - css.indexOf(".ml-guide-toggle { display: none; }");
+    expect(apart).toBeGreaterThan(0);
+    expect(apart).toBeLessThan(800);
+    expect(css.match(/ml-history-entry/g)).toHaveLength(1);
   });
 
   test("shows loading before books arrive and offers a working retry after an error", async () => {
@@ -732,7 +787,7 @@ test("the shelf links to the reading history brought in from other apps", async 
   const user = userEvent.setup();
   const onHistory = vi.fn();
   render(<Shelf onOpen={() => {}} onHistory={onHistory} />);
-  await user.click(await screen.findByRole("button", { name: "Reading history" }));
+  await user.click(await screen.findByRole("button", { name: ENTRY_LABEL }));
   expect(onHistory).toHaveBeenCalled();
 });
 

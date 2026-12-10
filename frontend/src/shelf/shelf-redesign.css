@@ -488,6 +488,9 @@
   .mothli-library .book-cover .cover-title { font-size: 20px; }
   .ml-row-state { display: none; }
 }
+/* ADR 0059: the settings popover's "Reading history" is for 720 px and narrower, where the
+   header's own button (.ml-guide-toggle, above) is hidden. */
+@media not all and (max-width: 720px) { .ml-utilities .ml-history-entry { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   .ml-book-open,

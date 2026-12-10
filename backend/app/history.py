@@ -2,9 +2,9 @@
 highlights and notes they made there.
 
 It is brought in from files the reader exported themselves (a Goodreads or StoryGraph library, a
-Kindle clippings file, a Libby export) and parsed in their browser. Nothing here is a book: a title
-in this list is a record that the reader knows the book, with an offer to add it when the free
-library has it. Imported highlights are kept beside the title rather than among Mothli's own marks,
+Kindle clippings file, a Libby export) and read on this server (``app.history_files``), which
+keeps what it found and not the file. Nothing here is a book: a title in this list is a record
+that the reader knows the book, with an offer to add it when the free library has it. Imported highlights are kept beside the title rather than among Mothli's own marks,
 because those are pinned to a place in a book's text and these are not.
 
 Importing is repeatable: the same file brought in twice adds nothing, and a second source for a
@@ -13,6 +13,7 @@ import hashlib
 import os
 import sqlite3
 import threading
+from collections import Counter
 from datetime import UTC, datetime
 from difflib import SequenceMatcher
 
@@ -20,6 +21,14 @@ from app.classics import author_key, fold, title_key
 
 STATUSES = ("read", "reading", "want", "abandoned")
 MAX_ENTRIES = 50_000
+# The other spellings of one title's author a record is compared with, and the free-library lookups
+# made for one title, in one import: a file of one title by thousands of authors ("Poems") would
+# otherwise compare each with all before it.
+NEAR_AUTHORS = 8
+# Comparisons of spellings in one import: past them, a record names its entry by the same keys
+# only. A reader's own files come nowhere near; one made to compare is cut short.
+NEAR_TRIES = 20_000
+_SAME_AUTHOR = 0.84
 MAX_HIGHLIGHTS = 300_000
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS entries (
@@ -55,6 +64,32 @@ def match_key(title, author):
     return f"{title_key(title)}|{author_key(author)}"
 
 
+class Spending:
+    """What one import may spend on near spellings, across all its batches: comparisons of an
+    author with the other spellings of its title (``NEAR_TRIES``), and free-library lookups for
+    one title (``NEAR_AUTHORS``)."""
+
+    def __init__(self) -> None:
+        self.tries = NEAR_TRIES
+        self.asked: Counter = Counter()
+
+    def try_once(self) -> bool:
+        self.tries -= 1
+        return self.tries >= 0
+
+    def ask(self, title_part: str) -> bool:
+        self.asked[title_part] += 1
+        return self.asked[title_part] <= NEAR_AUTHORS
+
+
+def near_author(surname: str, other: str) -> bool:
+    """The same surname spelt a little differently (Dostoevsky, Dostoyevsky). Lengths alone rule
+    most pairs out, as ``SequenceMatcher.real_quick_ratio`` would, before the full comparison."""
+    if 2 * min(len(surname), len(other)) < _SAME_AUTHOR * (len(surname) + len(other)):
+        return False
+    return SequenceMatcher(None, surname, other).ratio() >= _SAME_AUTHOR
+
+
 class ReadingHistory:
     def __init__(self, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -82,16 +117,23 @@ class ReadingHistory:
             return row
         # the same book with the author spelt a little differently (Dostoevsky, Dostoyevsky)
         book, _, surname = key.partition("|")
-        # every key for this title: "title|" up to, not including, "title}" (the character after "|")
+        # the first few keys for this title: "title|" up to, not including, "title}" (the character
+        # after "|"). All of them would compare each record of a one-title file ("Poems") with
+        # every one before it.
+        spending = counts["spending"]
         same_title = self._conn.execute(
-            "SELECT * FROM entries WHERE match_key >= ? AND match_key < ?", (f"{book}|", f"{book}}}")).fetchall()
+            "SELECT * FROM entries WHERE match_key >= ? AND match_key < ? LIMIT ?",
+            (f"{book}|", f"{book}}}", NEAR_AUTHORS)).fetchall() if surname and spending.tries > 0 else ()
         for near in same_title:
             other = near["match_key"].rpartition("|")[2]
-            if surname and other and SequenceMatcher(None, surname, other).ratio() >= 0.84:
+            if not spending.try_once():
+                break
+            if other and near_author(surname, other):
                 return near
-        if self._conn.execute("SELECT COUNT(*) FROM entries").fetchone()[0] >= MAX_ENTRIES:
+        if counts["held"] >= MAX_ENTRIES:
             counts["skipped"] += 1
             return None
+        counts["held"] += 1
         self._conn.execute(
             "INSERT INTO entries (match_key, title, author, sources, created_at) VALUES (?, ?, ?, ?, ?)",
             (key, title.strip(), (author or "").strip(), source, now))
@@ -99,11 +141,15 @@ class ReadingHistory:
         counts["fresh"].add(key)
         return self._conn.execute("SELECT * FROM entries WHERE match_key = ?", (key,)).fetchone()
 
-    def import_batch(self, source, books, highlights, *, match=None):
-        """Merge one batch. ``match(title, author)`` names the free-library book for a new title."""
+    def import_batch(self, source, books, highlights, *, match=None, spending=None):
+        """Merge one batch. ``match(title, author)`` names the free-library book for a new title;
+        one ``Spending`` passed to each batch of an import bounds its near spellings."""
         now = datetime.now(UTC).isoformat(timespec="seconds")
         counts = {"books_added": 0, "books_updated": 0, "highlights_added": 0, "skipped": 0, "fresh": set()}
         with self._lock, self._conn:
+            # Counted once, then kept up as entries are added: a count per new entry grows with them.
+            counts["held"] = self._conn.execute("SELECT COUNT(*) FROM entries").fetchone()[0]
+            counts["spending"] = spending or Spending()
             for book in books:
                 row = self._entry_for(book["title"], book.get("author"), source, now, counts)
                 if row is None:
@@ -146,11 +192,15 @@ class ReadingHistory:
                 if source not in sources:
                     self._conn.execute("UPDATE entries SET sources = ? WHERE id = ?", (",".join([*sources, source]), row["id"]))
             if match is not None:
-                for row in self._conn.execute("SELECT id, title, author FROM entries WHERE classic_id IS NULL AND created_at = ?", (now,)).fetchall():
+                for key in sorted(counts["fresh"]):
+                    if not counts["spending"].ask(key.partition("|")[0]):
+                        continue
+                    row = self._conn.execute(
+                        "SELECT id, title, author FROM entries WHERE match_key = ?", (key,)).fetchone()
                     found = match(row["title"], row["author"])
                     if found:
                         self._conn.execute("UPDATE entries SET classic_id = ? WHERE id = ?", (found, row["id"]))
-        del counts["fresh"]
+        del counts["fresh"], counts["held"], counts["spending"]
         return counts
 
     # ---- reading it back ----------------------------------------------------------------------

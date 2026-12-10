@@ -7,7 +7,7 @@ import { createContext, type ReactNode, useContext } from "react";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "5 December 2026";
+export const UPDATED = "9 December 2026";
 
 export const PADDLE_LINKS = {
   buyerTerms: "https://www.paddle.com/legal/checkout-buyer-terms",
@@ -285,8 +285,8 @@ export function Privacy({ operator, writer = null }: PageProps) {
             <strong>Keeping your sign-in safe.</strong> When you signed in, and a scrambled
             fingerprint of your browser and of the network you connect from, which can’t be turned
             back into either. We also keep a short record of what happened in your account and when
-            (signing in and out, adding or removing a book, taking a copy of your data, asking to
-            delete it), with nothing you wrote in it.
+            (signing in and out, adding or removing a book, bringing in or forgetting your reading
+            history, taking a copy of your data, asking to delete it), with nothing you wrote in it.
           </li>
           <li>
             <strong>Your books.</strong> The files you upload, stored encrypted, and the free
@@ -295,6 +295,16 @@ export function Privacy({ operator, writer = null }: PageProps) {
           <li>
             <strong>What you make while reading.</strong> Your highlights, notes and bookmarks, and
             how you like the page to look.
+          </li>
+          <li>
+            <strong>Your reading history from other apps</strong>, if you bring it in from a file
+            you exported (from Goodreads, StoryGraph, Kindle, Readwise, Libby or a list of your
+            own): each book’s title, author and ISBN; whether you have read it, are reading it, want
+            to read it or set it aside; your rating; when you added it and finished it; your review;
+            your highlights and notes, with where they are and when you made them; and which app
+            each came from. We keep only these. The file itself isn’t kept: we read it once, keep
+            what’s listed here, and let it go. A reading list can say a lot about you, such as your
+            beliefs or your health, so we use yours only to give you Mothli, and nobody else sees it.
           </li>
           <li>
             <strong>Your conversations with Mothli</strong>, in your books and on your home page.
@@ -353,9 +363,13 @@ export function Privacy({ operator, writer = null }: PageProps) {
               <strong>TypeSafe</strong>, which checks every sentence Mothli writes against what you
               have read before you see it. To answer you, both receive passages from pages you have
               read, your question, recent messages of your conversation, Mothli’s notes on the book
-              up to where you are, and, on your home page, what Mothli remembers about you. To make
-              notes on a book, they receive the text of its chapters as readers reach them. They
-              never receive your name, your email address or your book files.
+              up to where you are, and, on your home page, the books on your shelf and where you are
+              in each, what Mothli remembers about you, and the books you’ve brought in from other
+              apps that aren’t on your shelf: each one’s title and author, whether and when you
+              finished it, and your rating. To make notes on a book, they receive the text of its
+              chapters as readers reach them. They never receive your name, your email address, your
+              book files or the files you bring in, or the reviews, highlights and notes from your
+              other apps.
             </li>
           ) : (
             <li>{CHAT_NOT_OPEN}</li>
@@ -393,8 +407,8 @@ export function Privacy({ operator, writer = null }: PageProps) {
       </Section>
       <Section title="What other readers can see">
         <p>
-          Nothing of yours. Other readers never see your books, your place, your questions or your
-          conversations. {SHARED_NOTES}
+          Nothing of yours. Other readers never see your books, your place, your reading history,
+          your questions or your conversations. {SHARED_NOTES}
         </p>
       </Section>
       <Section title="How long we keep it">
@@ -430,15 +444,18 @@ export function Privacy({ operator, writer = null }: PageProps) {
           <li>
             <strong>Take a copy of your data</strong> in Your account: one file with your name,
             email address and when you joined; the books on your shelf and where you are in each;
-            your highlights, notes and bookmarks; your conversations with Mothli; Mothli’s notes on
+            your highlights, notes and bookmarks; your reading history from other apps, with its
+            reviews, highlights and notes; your conversations with Mothli; Mothli’s notes on
             the chapters you finished, and who you have met and the story so far, up to where you
             are; how you like the page to look; what Mothli remembers about you; and your plan (any
             gift, and your plan’s status and dates). The books themselves
             aren’t in it: open a book, press Notebook, and choose “Download the book”.
           </li>
           <li>
-            <strong>Forget things</strong>: clear a conversation, or forget anything Mothli
-            remembers, whenever you like.
+            <strong>Forget things</strong>: clear a conversation, forget anything Mothli remembers,
+            or forget your reading history from other apps, one book or all of it, whenever you
+            like. Forgetting your history doesn’t change conversations you’ve already had; clear
+            those too if you want them gone.
           </li>
           <li>
             <strong>Delete your account</strong> in Your account, as above.

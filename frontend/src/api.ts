@@ -48,9 +48,10 @@ export type ClassicsCatalog = {
   books: Classic[];
   covers?: boolean;
 };
-/** A title in the reader's history from other reading apps. */
+/** A title in the reader's history from other reading apps. Its id is a string in both modes
+ * (hosted: a public UUID; local: a number written as a string), ADR 0059 part 6. */
 export type HistoryEntry = {
-  id: number;
+  id: string;
   title: string;
   author: string;
   status: "read" | "reading" | "want" | "abandoned" | null;
@@ -77,11 +78,13 @@ export type HistoryPage = {
 export type HistoryDetail = HistoryEntry & {
   review: string | null;
   isbn: string | null;
-  marks: { id: number; text: string; note: string | null; location: string | null; made_at: string | null; source: string }[];
+  /** Mark ids are ordinals ("0", "1", …), only to tell the marks apart. */
+  marks: { id: string; text: string; note: string | null; location: string | null; made_at: string | null; source: string }[];
 };
-export type HistoryBatch = { source: string; books: object[]; highlights: object[] };
 export type HistoryImported = { books_added: number; books_updated: number; highlights_added: number; skipped: number };
-/** What a source read on the server (a Kobo or Apple Books database, Readwise) held. */
+/** What one uploaded export held (`found`) and what of it was new, ADR 0059 part 6. */
+export type HistoryUploaded = HistoryImported & { source: string; found: { books: number; highlights: number } };
+/** Local only: what a source read on the server (a Kobo or Apple Books database, Readwise) held. */
 export type HistorySources = HistoryImported & { sources: { source: string; books: number; highlights: number }[] };
 export type ClassicsSearch = {
   q?: string;
@@ -552,16 +555,20 @@ export const api = {
   /** A passage the reader once marked, picked at random, to greet them with. */
   historyGlimpse: () =>
     fetch("/api/history/glimpse", { cache: "no-store" }).then((r) =>
-      j<{ mark: { text: string; entry_id: number; title: string; author: string } | null }>(r),
+      j<{ mark: { text: string; entry_id: string; title: string; author: string } | null }>(r),
     ),
-  historyEntry: (id: number) => fetch(`/api/history/${id}`, { cache: "no-store" }).then((r) => j<HistoryDetail>(r)),
-  importHistory: (batch: HistoryBatch) =>
-    fetch("/api/history/import", {
-      method: "POST",
-      headers: { "content-type": "application/json", ...csrfHeaders() },
-      body: JSON.stringify(batch),
-    }).then((r) => j<HistoryImported>(r)),
-  /** Kobo's KoboReader.sqlite, or the two Apple Books database files from a Mac. */
+  historyEntry: (id: string) =>
+    fetch(`/api/history/${encodeURIComponent(id)}`, { cache: "no-store" }).then((r) => j<HistoryDetail>(r)),
+  /** One export file, read on the server (ADR 0059): what it held and what of it was new. A refusal
+   * carries the server's own line for the reader. The file's name stays on this device. */
+  uploadHistory: (file: File) => {
+    const form = new FormData();
+    form.append("file", file, "export");
+    return fetch("/api/history/upload", { method: "POST", headers: csrfHeaders(), body: form }).then((r) =>
+      j<HistoryUploaded>(r),
+    );
+  },
+  /** Local only: Kobo's KoboReader.sqlite, or the two Apple Books database files from a Mac. */
   importHistoryDatabases: (files: File[]) => {
     const form = new FormData();
     for (const file of files) form.append("files", file, file.name);
@@ -569,7 +576,8 @@ export const api = {
       j<HistorySources>(r),
     );
   },
-  /** Brings a reader's Readwise highlights with the access token they paste; the token is not kept. */
+  /** Local only: brings a reader's Readwise highlights with the access token they paste; the token
+   * is not kept. */
   importReadwise: (token: string) =>
     fetch("/api/history/readwise", {
       method: "POST",
@@ -577,14 +585,14 @@ export const api = {
       body: JSON.stringify({ token }),
     }).then((r) => j<HistorySources>(r)),
   /** Records that a book on the shelf is the reader's own copy of a title in their history. */
-  setHistoryBook: (id: number, bookId: string) =>
-    fetch(`/api/history/${id}/book`, {
+  setHistoryBook: (id: string, bookId: string) =>
+    fetch(`/api/history/${encodeURIComponent(id)}/book`, {
       method: "PUT",
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ book_id: bookId }),
     }).then((r) => j<HistoryDetail>(r)),
-  forgetHistory: (id?: number) =>
-    fetch(id === undefined ? "/api/history" : `/api/history/${id}`, { method: "DELETE", headers: csrfHeaders() }).then((r) => {
+  forgetHistory: (id?: string) =>
+    fetch(id === undefined ? "/api/history" : `/api/history/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() }).then((r) => {
       if (!r.ok) throw new Error("Couldn’t remove it.");
     }),
   /** Says which covers the page is about to show, so the server starts fetching them. */

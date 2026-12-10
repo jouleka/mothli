@@ -43,7 +43,7 @@ const hrefs = (element: Element) => Array.from(element.querySelectorAll("a")).ma
 
 describe("the words about buying in the apps", () => {
   test("the pages are dated today", () => {
-    expect(UPDATED).toBe("5 December 2026");
+    expect(UPDATED).toBe("9 December 2026");
   });
 
   test("the terms: three places to buy, one plan, renewal, where to cancel, and Apple's licence", async () => {
@@ -181,6 +181,11 @@ describe("as the apps open them (?app=1)", () => {
       "Your plan. Any gift of Mothli. If you buy the plan in the Mothli app, your purchase and your plan’s status as Apple or Google reports them: the ids of the purchase and of the plan bought, its dates, and whether it will renew. We keep the store’s reference for your purchase to confirm your plan and its renewals. We never see or keep your card details.",
       "Apple or Google, when you buy the plan in the Mothli app.",
       "OpenAI, whose AI model writes Mothli’s replies and notes",
+      // ADR 0059: what the AI companies are given of a reader's history from other apps.
+      "the books you’ve brought in from other apps that aren’t on your shelf: each one’s title and author, whether and when you finished it, and your rating.",
+      "They never receive your name, your email address, your book files or the files you bring in, or the reviews, highlights and notes from your other apps.",
+      "Your reading history from other apps, if you bring it in from a file you exported",
+      "Forgetting your history doesn’t change conversations you’ve already had; clear those too if you want them gone.",
       "If you bought the plan in the Mothli app, deleting your account doesn’t stop it from renewing. A plan from Apple or Google keeps renewing until you cancel it in your App Store or Google Play subscriptions. After the 30 days we erase your plan’s details with everything else. Apple and Google keep their own records of your purchases.",
     ]) expect(said).toContain(line);
     expect(said).not.toContain("deleting your account stops it from renewing");

@@ -8,6 +8,7 @@ import {
   cacheBookForOffline,
   isBookSavedOffline,
   offersChat,
+  offersHistory,
   type OfflineSession,
 } from "../pwa/offline";
 import { AiStatus } from "../ui/AiStatus";
@@ -509,8 +510,10 @@ export function Shelf({
         </a>
         <h1 className="sr-only">Your library</h1>
         <div className="ml-top-tools">
-          {/* Hosted mode (any session) has no reading history from other apps yet. */}
-          {onHistory && session === undefined && (
+          {/* Local always; hosted only when the server says so (ADR 0059). The label is
+              history/words.ts's ENTRY_LABEL, written out here: importing that module would bring
+              all of it into the shelf's chunk. Shelf.test.tsx checks the two agree. */}
+          {onHistory && offersHistory(session) && (
             <button className="ml-guide-toggle" onClick={onHistory}>
               Reading history
             </button>
@@ -582,6 +585,14 @@ export function Shelf({
           <InstallApp />
           {session?.user && <span className="account-name">{session.user.display_name}</span>}
           {session?.user && <Button variant="ghost" icon="people" onClick={() => { utilitiesToggle.current?.focus(); setShowUtilities(false); setShowAccount(true); }}>Your account</Button>}
+          {/* ADR 0059: the phone's way in, where the header's "Reading history" is hidden;
+              shelf-redesign.css shows it only at 720 px and narrower. Last, so the reader's
+              name stays with "Your account". */}
+          {onHistory && offersHistory(session) && (
+            <Button variant="ghost" icon="book" className="ml-history-entry" onClick={() => { setShowUtilities(false); onHistory(); }}>
+              Reading history
+            </Button>
+          )}
         </div>
       </header>
 

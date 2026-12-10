@@ -40,9 +40,9 @@ def test_reactions_are_the_readers_own_words_and_only_up_to_the_current_position
 
 def test_books_read_elsewhere_are_listed_with_what_the_reader_recorded(page_env):
     api, bid, _, _ = page_env
-    api.post("/api/history/import", json={"source": "goodreads", "books": [
-        {"title": "Middlemarch", "author": "George Eliot", "status": "read", "rating": 5, "finished_on": "2021-05-03"},
-        {"title": "Deep Work", "author": "Cal Newport", "status": "want"}]})
+    api.post("/api/history/upload", files={"file": ("export.csv", b"Title,Author,My Rating,Date Read,Exclusive Shelf\n"
+                                                           b"Middlemarch,George Eliot,5,2021/05/03,read\n"
+                                                           b"Deep Work,Cal Newport,0,,to-read\n")})
     elsewhere = profile(api)["elsewhere"]
     assert [(e["title"], e["author"], e["status"], e["rating"], e["finished_on"]) for e in elsewhere] == [
         ("Middlemarch", "George Eliot", "read", 5.0, "2021-05-03"), ("Deep Work", "Cal Newport", "want", None, None)]

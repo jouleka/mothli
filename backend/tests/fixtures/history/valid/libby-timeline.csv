@@ -1,0 +1,7 @@
+cover,title,author,publisher,isbn,timestamp,activity,details,library
+https://img.example/1001.jpg,Little Women,Louisa May Alcott,Invented Audio,9780000000017,2024-10-27T03:33:20Z,Borrowed,21 days,Invented County Library
+https://img.example/1001.jpg,Little Women,Louisa May Alcott,Invented Audio,9780000000017,2024-11-13T12:13:20Z,Returned,,Invented County Library
+https://img.example/1002.jpg,Emma,Jane Austen,Invented House,,2024-07-03T09:46:40Z,Placed on hold,,Invented County Library
+https://img.example/1002.jpg,Emma,Jane Austen,Invented House,,2024-07-26T13:20:00Z,Borrowed,14 days,Invented County Library
+https://img.example/1002.jpg,Emma,Jane Austen,Invented House,,2024-08-09T10:40:00Z,Renewed,14 days,Invented County Library
+https://img.example/1003.jpg,Persuasion,Jane Austen,Invented House,9780000000024,2023-11-14T22:13:20Z,Borrowed,21 days,Invented County Library
