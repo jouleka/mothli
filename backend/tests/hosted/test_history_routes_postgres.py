@@ -19,6 +19,7 @@ import uuid
 from collections import deque
 from datetime import UTC, datetime
 
+import anyio
 import psycopg
 import pytest
 from fastapi.testclient import TestClient
@@ -308,11 +309,13 @@ BOUNDARY = "mothli-upload-boundary"
 
 
 def sent_in_chunks(history_app, label, content: bytes, last=None, *,
-                   path="/api/history/upload", media_type="text/csv") -> tuple[int, dict, int]:
+                   path="/api/history/upload", media_type="text/csv",
+                   hold=None) -> tuple[int, dict, int]:
     """``POST path`` (the history upload) straight to the ASGI app, one file part of
     ``media_type`` in 64 KiB chunks with no Content-Length, as a chunked upload arrives: the
     answer, and how many chunks the app read. ``label`` None sends no session; ``last`` runs as
-    the last chunk is handed over."""
+    the last chunk is handed over; with ``hold`` (a ``threading.Event``), the last chunk waits
+    until it is set (10 s at most), so the upload is still arriving meanwhile."""
     _client, _tokens, app = history_app
     body = (f'--{BOUNDARY}\r\nContent-Disposition: form-data; name="file"; filename="export"\r\n'
             f"Content-Type: {media_type}\r\n\r\n").encode() + content + (
@@ -328,6 +331,8 @@ def sent_in_chunks(history_app, label, content: bytes, last=None, *,
         if pulled == len(chunks):
             return {"type": "http.disconnect"}
         pulled += 1
+        if pulled == len(chunks) and hold is not None:
+            await anyio.to_thread.run_sync(hold.wait, 10)
         if pulled == len(chunks) and last is not None:
             last()
         return {"type": "http.request", "body": chunks[pulled - 1],
