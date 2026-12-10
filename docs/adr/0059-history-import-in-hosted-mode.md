@@ -2,7 +2,7 @@
 
 **Status:** Proposed (2026-12-09). Accepted when merged. Builds the history import that ADR 0041
 part 11 deferred (its "migrations 0025 and 0026" were never used; this is migration 0055). Local
-mode changes only where part 2 says. One wording choice waits for the owner (part 11, Q1).
+mode changes only where part 2 says. The consent wording (Q1) is decided: option A.
 
 File and line references are to `main` at 0358090 (PR #217). The timings in part 4 were measured
 on this record's own throwaway scripts (not committed); nothing else here was run.
@@ -19,7 +19,7 @@ history (`backend/app/hosted/companion/routes.py:523-530, 561-562, 601`).
 Settled before this record (the lead's decisions): one parser, on the server, for every client;
 Readwise by CSV only in hosted (local keeps its token route); no Open Library covers in hosted;
 Apple Books and Kobo databases stay out of hosted; the companion gets the same five fields as local,
-in fewer lines; consent wording option A until the owner says otherwise.
+in fewer lines; consent wording option A (the owner's decision, 2026-12-10).
 
 The research behind this record: `personal-work/mothli-fixes-report/import/research/R1-R4` and the
 fixture set in `.../import/fixtures/` (15 valid, 37 hostile files).
@@ -642,13 +642,13 @@ nothing.
     whether and when you finished it, and your rating; never your reviews, highlights or notes. A
     reading list can say a lot about you: only you see yours, and you can forget any of it here."
     (`frontend/src/history/words.ts`, worded as the privacy page is.) Local keeps its
-    sentence (its server is the reader's own). **Pending owner confirmation (option A, Q1).**
+    sentence (its server is the reader's own). **Option A, confirmed by the owner (Q1).**
   - A 404 from `GET /api/history` in hosted (the flag turned off meanwhile) returns to the shelf.
   - "Forget everything" and forgetting one title say that past conversations are not changed.
 - **Privacy page** (`frontend/src/public/legal.tsx`): R3 §5.1, 5.2, 5.3, 5.4 and 5.5 as drafted
   there (the Readwise-token sentence is not added), `UPDATED` (`:10`) set to the merge date and
   `AppPages.test.tsx:46` with it, and an assertion for "the books you’ve brought in from other
-  apps". **Pending owner confirmation (option A, Q1);** `AI_CONSENT_VERSION` stays 1.
+  apps". **Option A, confirmed by the owner (Q1):** `AI_CONSENT_VERSION` stays 1.
 - **API client** (`frontend/src/api.ts:51-85, 542-590`): `HistoryEntry.id`, marks' `id` and the
   glimpse's `entry_id` become `string`; `importHistory`/`HistoryBatch` go; `uploadHistory` and
   `HistoryUploaded = HistoryImported & {source: string; found: {books: number; highlights: number}}`
@@ -824,9 +824,11 @@ the parts above now say so; in short:
 
 ## Open questions
 
-- **Q1 (owner): consent wording.** Option A (keep `AI_CONSENT_VERSION` 1; the import-screen line and
-  the privacy-page paragraph) is built. Option B adds a line to both consent lists and raises the
-  version, which asks every reader again. Recommended: A.
+- **Q1 (decided by the owner, 2026-12-10): consent wording, option A.** `AI_CONSENT_VERSION`
+  stays 1; the import-screen line and the privacy-page paragraph say what the home chat sees of
+  imported books.
+  Option B (a line in both consent lists and a raised version, which would ask every reader again)
+  was not taken.
 - **Q2 (decided by the lead, above): the 8 MiB cap.** Readers with more than about 22,000 Readwise highlights or 25,000
   Goodreads books are refused in v1. Recommended: ship, and build the staging-table job only if
   someone hits it.
