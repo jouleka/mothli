@@ -634,12 +634,14 @@ def test_a_koreader_page_is_a_whole_number():
 
 def test_every_invisible_format_character_goes_but_the_joiners():
     """Security nit: soft hyphen, invisible operators, interlinear annotation, Mongolian vowel
-    separator and the Hangul fillers stayed in titles and passages."""
+    separator, the Hangul fillers and the Braille blank stayed in titles and passages, so a
+    title could look empty."""
     import sys
     import unicodedata
 
     formats = [chr(code) for code in range(sys.maxunicode + 1)
                if unicodedata.category(chr(code)) == "Cf" and code not in (0x200C, 0x200D)]
-    hidden = "".join(formats) + "ᅟᅠㅤﾠ"
+    hidden = "".join(formats) + "ᅟᅠㅤﾠ\u2800"
     assert history_files._clean(f"Wal{hidden}den", 500) == "Walden"
+    assert history_files._clean("\u2800 \u3164", 500) == ""
     assert history_files._clean("a‌b‍c", 500) == "a‌b‍c"
