@@ -809,6 +809,12 @@ export function ReadingHistory({
   const [glimpse, setGlimpse] = useState<{ text: string; entry_id: string; title: string; author: string } | null>(null);
   // hosted: the server switched reading history off while this screen was open (W4)
   const [off, setOff] = useState(false);
+  const back = useRef<HTMLButtonElement>(null);
+  // what had focus went with the screen's content: start again from the way back (F-N3)
+  const sheetOpen = picked !== null;
+  useEffect(() => {
+    if (off && !sheetOpen) back.current?.focus();
+  }, [off, sheetOpen]);
 
   // something of the reader's own to greet them with; asked for once, and again after an import
   useEffect(() => {
@@ -962,7 +968,9 @@ export function ReadingHistory({
             <h1 className="sr-only">Your reading history</h1>
             <div className="fl-error fl-error--page" role="alert">
               <span>{SWITCHED_OFF_LINE}</span>
-              <Button onClick={onBack}>Back to your books</Button>
+              <Button ref={back} onClick={onBack}>
+                Back to your books
+              </Button>
             </div>
           </>
         ) : (

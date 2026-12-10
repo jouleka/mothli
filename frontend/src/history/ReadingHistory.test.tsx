@@ -604,6 +604,8 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     expect(screen.queryByText("Couldn’t reach your reading history just now.")).toBeNull();
     expect(screen.queryByRole("heading", { name: "Where have you been reading?" })).toBeNull();
     expect(onBack).not.toHaveBeenCalled();
+    // what had focus went with the screen: the way back takes it
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole("button", { name: "Back to your books" })));
     await user.click(screen.getByRole("button", { name: "Back to your books" }));
     expect(onBack).toHaveBeenCalledTimes(1);
     hosted.unmount();
@@ -895,7 +897,8 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     expect((await within(sheet).findByRole("alert")).textContent).toBe("Reading history is switched off for now.");
     await user.click(within(sheet).getByRole("button", { name: "Close" }));
     expect((await screen.findByRole("alert")).textContent).toContain("Reading history is switched off for now.");
-    expect(screen.getByRole("button", { name: "Back to your books" })).toBeTruthy();
+    // the card that opened the sheet is gone; focus lands on the way back, not on the page
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole("button", { name: "Back to your books" })));
   });
 
   test("a title whose details come back 404 in hosted says the history is switched off", async () => {
