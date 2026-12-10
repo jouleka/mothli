@@ -1,0 +1,58 @@
+{
+ "readingJourney": {
+  "cover": {
+   "title": "Persuasion",
+   "url": "https://img.example/1003.jpg",
+   "format": "ebook"
+  },
+  "title": {
+   "text": "Persuasion",
+   "url": "https://share.libbyapp.example/title/1003",
+   "titleId": "1003"
+  },
+  "author": "Jane Austen",
+  "publisher": "Invented House",
+  "isbn": "9780000000024",
+  "percent": 1
+ },
+ "circulation": [
+  {
+   "activity": "Borrowed",
+   "details": "21 days",
+   "timestamp": 1700000000000
+  },
+  {
+   "activity": "Returned",
+   "details": "",
+   "timestamp": 1701700000000
+  }
+ ],
+ "highlights": [
+  {
+   "timestamp": 1700100000000,
+   "chapter": "Chapter 1",
+   "percent": 0.02,
+   "color": "#FFEB3B",
+   "quote": "Sir Walter Elliot, of Kellynch Hall, in Somersetshire, was a man who, for his own amusement, never took up any book but the Baronetage"
+  },
+  {
+   "timestamp": 1700200000000,
+   "chapter": "Chapter 23",
+   "percent": 0.95,
+   "quote": "",
+   "note": "The letter!"
+  },
+  {
+   "timestamp": 1700300000000,
+   "quote": "",
+   "note": ""
+  }
+ ],
+ "bookmarks": [
+  {
+   "timestamp": 1700150000000,
+   "chapter": "Chapter 4",
+   "percent": 0.1
+  }
+ ]
+}

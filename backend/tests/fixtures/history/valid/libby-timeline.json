@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "timeline": [
+  {
+   "title": {
+    "text": "Little Women",
+    "url": "https://share.libbyapp.example/title/1001",
+    "titleId": "1001"
+   },
+   "author": "Louisa May Alcott",
+   "publisher": "Invented Audio",
+   "timestamp": 1730000000000,
+   "activity": "Borrowed",
+   "details": "21 days",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "audiobook",
+    "url": "https://img.example/1001.jpg",
+    "color": "#5A6B7C"
+   },
+   "isbn": "9780000000017"
+  },
+  {
+   "title": {
+    "text": "Little Women",
+    "url": "https://share.libbyapp.example/title/1001",
+    "titleId": "1001"
+   },
+   "author": "Louisa May Alcott",
+   "publisher": "Invented Audio",
+   "timestamp": 1731500000000,
+   "activity": "Returned",
+   "details": "",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "audiobook",
+    "url": "https://img.example/1001.jpg",
+    "color": "#5A6B7C"
+   },
+   "isbn": "9780000000017"
+  },
+  {
+   "title": {
+    "text": "Emma",
+    "url": "https://share.libbyapp.example/title/1002",
+    "titleId": "1002"
+   },
+   "author": "Jane Austen",
+   "publisher": "Invented House",
+   "timestamp": 1720000000000,
+   "activity": "Placed on hold",
+   "details": "",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "ebook",
+    "url": "https://img.example/1002.jpg",
+    "color": "#5A6B7C"
+   }
+  },
+  {
+   "title": {
+    "text": "Emma",
+    "url": "https://share.libbyapp.example/title/1002",
+    "titleId": "1002"
+   },
+   "author": "Jane Austen",
+   "publisher": "Invented House",
+   "timestamp": 1722000000000,
+   "activity": "Borrowed",
+   "details": "14 days",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "ebook",
+    "url": "https://img.example/1002.jpg",
+    "color": "#5A6B7C"
+   }
+  },
+  {
+   "title": {
+    "text": "Emma",
+    "url": "https://share.libbyapp.example/title/1002",
+    "titleId": "1002"
+   },
+   "author": "Jane Austen",
+   "publisher": "Invented House",
+   "timestamp": 1723200000000,
+   "activity": "Renewed",
+   "details": "14 days",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "ebook",
+    "url": "https://img.example/1002.jpg",
+    "color": "#5A6B7C"
+   }
+  },
+  {
+   "title": {
+    "text": "Persuasion",
+    "url": "https://share.libbyapp.example/title/1003",
+    "titleId": "1003"
+   },
+   "author": "Jane Austen",
+   "publisher": "Invented House",
+   "timestamp": 1700000000000,
+   "activity": "Borrowed",
+   "details": "21 days",
+   "library": {
+    "text": "Invented County Library",
+    "url": "https://libbyapp.example/library/invented",
+    "key": "invented"
+   },
+   "cover": {
+    "format": "ebook",
+    "url": "https://img.example/1003.jpg",
+    "color": "#5A6B7C"
+   },
+   "isbn": "9780000000024"
+  }
+ ]
+}
