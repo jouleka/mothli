@@ -19,6 +19,9 @@ environment is used. On-demand cover fetches and cached images are scoped to the
 from __future__ import annotations
 
 import asyncio
+import contextlib
+import socket
+import threading
 import time
 import uuid
 from urllib.parse import urlsplit
@@ -61,8 +64,8 @@ router = APIRouter(prefix="/api/classics", tags=["hosted-library"])
 # request with no reply after 100 s, Caddy 504 after 2 minutes (deploy/Caddyfile), and either way
 # the reader would see a gateway error, not this module's line. Storing the book comes after:
 # 0.5-0.9 s for Little Women's 16.9 MB on this stack's filesystem storage (measured 10 Dec 2026),
-# so 80 s of fetching leaves more than 15 s to spare. No wait on the network runs past it
-# (``_Deadline``).
+# so 80 s of fetching leaves more than 15 s to spare. The fetch ends at its deadline even in the
+# middle of a wait on the network (``_Deadline``'s watchdog): no read timeout is added to it.
 FETCH_SECONDS = 80.0
 # The mirror's share of it, after which the rest goes to the main site. Measured on 10 Dec 2026:
 # the mirror sent Little Women (37106, 16.9 MB with its pictures) at 43-71 KB/s, about 5 minutes,
@@ -277,60 +280,107 @@ class _Deadline(httpx.BaseTransport):
     would never try the main site. Running out of either is a timeout, which sends
     ``fetch_classic`` on to its next address.
 
-    The clock is not only read between steps: before each one, every step's own timeout
-    (connect, read, write, pool) is cut to the time left, so no single wait, a stalled read or a
-    slow connect, can carry the fetch past its deadline."""
+    Cutting each request's timeouts to the time left bounds its connect, its write and its wait
+    for the headers, but not its body: httpcore reads the body's read timeout once, as the body
+    starts, so a stall late in the body would wait out the whole read timeout (30 s) past the
+    deadline. So a watchdog shuts down the host's connections when the time runs out, which ends
+    whatever wait is under way at once."""
 
     def __init__(self, inner: httpx.BaseTransport, seconds: float,
                  mirror_seconds: float | None = None) -> None:
         self._inner, self._until = inner, time.monotonic() + seconds
         self._mirror_seconds, self._mirror_until = mirror_seconds, None
+        # A duplicate of every connection's socket this fetch opened, by host (a later request to
+        # the same host may reuse one without opening it again). Taken as the connection opens,
+        # so it reaches the connection while its TLS handshake waits too, and closed with the
+        # fetch.
+        self._opened: dict[str, list[socket.socket]] = {}
 
     def handle_request(self, request: httpx.Request) -> httpx.Response:
-        until = self._until
-        if self._mirror_seconds is not None and request.url.host == _MIRROR:
+        host, until = request.url.host, self._until
+        if self._mirror_seconds is not None and host == _MIRROR:
             if self._mirror_until is None:
                 self._mirror_until = time.monotonic() + self._mirror_seconds
             until = min(until, self._mirror_until)
+        left = until - time.monotonic()
+        if left <= 0:
+            raise httpx.ReadTimeout("the fetch took too long")
         own = request.extensions.get("timeout") or {}
-        steps = {step: own.get(step) for step in ("connect", "read", "write", "pool")}
-        # The transport reads this dict before each wait on the network, so updating it in place
-        # keeps every wait within the time left.
-        timeout = request.extensions["timeout"] = dict(steps)
+        request.extensions["timeout"] = {
+            step: left if own.get(step) is None else min(own[step], left)
+            for step in ("connect", "read", "write", "pool")}
+        opened = self._opened.setdefault(host, [])
 
-        def check() -> None:
-            left = until - time.monotonic()
-            if left <= 0:
-                raise httpx.ReadTimeout("the fetch took too long")
-            for step, seconds in steps.items():
-                timeout[step] = left if seconds is None else min(seconds, left)
-        check()
-        response = self._inner.handle_request(request)
+        def trace(event: str, info: dict) -> None:
+            if event == "connection.connect_tcp.complete":
+                sock = info["return_value"].get_extra_info("socket")
+                if sock is not None:
+                    opened.append(sock.dup())
+        request.extensions["trace"] = trace
+        watchdog = _Watchdog(left, opened)
+        try:
+            response = self._inner.handle_request(request)
+        except Exception as exc:
+            watchdog.stop()
+            if watchdog.fired.is_set():
+                raise httpx.ReadTimeout("the fetch took too long") from exc
+            raise
         return httpx.Response(response.status_code, headers=response.headers,
-                              stream=_Timed(response.stream, check),
+                              stream=_Timed(response.stream, watchdog),
                               extensions=response.extensions)
 
     def close(self) -> None:
+        for sockets in self._opened.values():
+            for sock in sockets:
+                sock.close()
         self._inner.close()
 
 
-class _Timed(httpx.SyncByteStream):
-    """The body, with the deadline checked, and the waits cut to it, before each read."""
+class _Watchdog:
+    """After ``seconds``, shut down every connection ``opened`` holds a socket of: a read blocked
+    on one returns at once, as a broken connection, which ``_Timed`` and ``_Deadline`` report as
+    the timeout it is. A shutdown, not a close, because only a shutdown wakes a read already
+    blocked in another thread, and it acts on the connection, whichever socket names it."""
 
-    def __init__(self, inner, check) -> None:
-        self._inner, self._check = inner, check
+    def __init__(self, seconds: float, opened: list[socket.socket]) -> None:
+        self.fired = threading.Event()
+        self._opened = opened
+        self._timer = threading.Timer(seconds, self._fire)
+        self._timer.daemon = True
+        self._timer.start()
+
+    def _fire(self) -> None:
+        self.fired.set()
+        for sock in self._opened:
+            with contextlib.suppress(OSError):
+                sock.shutdown(socket.SHUT_RDWR)
+
+    def stop(self) -> None:
+        self._timer.cancel()
+
+
+class _Timed(httpx.SyncByteStream):
+    """The body, ended as a timeout once the watchdog has fired."""
+
+    def __init__(self, inner, watchdog: _Watchdog) -> None:
+        self._inner, self._watchdog = inner, watchdog
 
     def __iter__(self):
-        chunks = iter(self._inner)
-        while True:
-            self._check()
-            try:
-                chunk = next(chunks)
-            except StopIteration:
-                return
-            yield chunk
+        fired = self._watchdog.fired
+        try:
+            for chunk in self._inner:
+                if fired.is_set():
+                    raise httpx.ReadTimeout("the fetch took too long")
+                yield chunk
+        except Exception as exc:
+            if fired.is_set() and not isinstance(exc, httpx.ReadTimeout):
+                raise httpx.ReadTimeout("the fetch took too long") from exc
+            raise
+        finally:
+            self._watchdog.stop()
 
     def close(self) -> None:
+        self._watchdog.stop()
         close = getattr(self._inner, "close", None)
         if close is not None:
             close()

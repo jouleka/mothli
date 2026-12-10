@@ -165,7 +165,8 @@ def test_a_mirror_that_sends_slowly_leaves_the_rest_of_the_deadline_to_the_main_
 class _Source(BaseHTTPRequestHandler):
     """A source on this machine that answers as ``server.ways`` says for the host the request was
     meant for: "stall" sends its headers and a first chunk, then nothing until the test ends;
-    "hop" waits 0.3 s, then sends the reader back to the mirror; "book" sends the book."""
+    "flow" sends a chunk every 0.1 s for ``server.flowing`` seconds, then stalls; "hop" waits
+    0.3 s, then sends the reader back to the mirror; "book" sends the book."""
 
     def do_GET(self):
         way = self.server.ways[self.headers["x-meant-for"]]
@@ -177,13 +178,18 @@ class _Source(BaseHTTPRequestHandler):
             self.end_headers()
             return
         self.send_response(200)
-        self.send_header("Content-Length", "1000" if way == "stall" else "8")
+        self.send_header("Content-Length", "8" if way == "book" else "100000")
         self.end_headers()
         if way == "book":
             self.wfile.write(b"the book")
             return
-        self.wfile.write(b"x" * 10)
-        self.wfile.flush()
+        flowing = time.monotonic() + (self.server.flowing if way == "flow" else 0)
+        while True:
+            self.wfile.write(b"x" * 10)
+            self.wfile.flush()
+            if time.monotonic() >= flowing:
+                break
+            time.sleep(0.1)
         self.server.ended.wait(10)
 
     def log_message(self, *args):
@@ -215,22 +221,38 @@ def source(monkeypatch):
     server.server_close()
 
 
-@pytest.mark.parametrize(("ways", "mirror", "whole", "fetched", "within"), [
+@pytest.mark.parametrize(("ways", "flowing", "read", "mirror", "whole", "fetched", "within"), [
     # A read that stalls past the whole deadline: it ends at the deadline, not at the read's own
     # 30 s timeout, and the main site has no time left.
-    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "stall"}, 10.0, 1.0, None, 1.4),
+    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "stall"}, 0, None, 10.0, 1.0, None,
+     1.4),
     # The mirror stalls: it is cut off at its share, and the main site sends the book.
-    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "book"}, 0.5, 5.0, b"the book", 0.9),
+    ({"gutenberg.pglaf.org": "stall", "www.gutenberg.org": "book"}, 0, None, 0.5, 5.0,
+     b"the book", 0.9),
     # The mirror sends the reader back to itself, 0.3 s a hop: its share counts from the first
     # hop, not each, so the main site is asked at 0.5 s, not after every hop is spent.
-    ({"gutenberg.pglaf.org": "hop", "www.gutenberg.org": "book"}, 0.5, 5.0, b"the book", 0.9),
+    ({"gutenberg.pglaf.org": "hop", "www.gutenberg.org": "book"}, 0, None, 0.5, 5.0,
+     b"the book", 0.9),
+    # Production's case, scaled down: the body starts with more time left than the read
+    # timeout, flows, then stalls with less left than it (after deadline - read timeout). It
+    # ends at the deadline, 2 s, not when the stalled read times out, 1.5 + 1 s.
+    ({"gutenberg.pglaf.org": "flow", "www.gutenberg.org": "flow"}, 1.5, 1.0, 10.0, 2.0, None,
+     2.3),
+    # The same on the mirror: it hands over at its share, 1 s, not at 0.5 + 0.8 s.
+    ({"gutenberg.pglaf.org": "flow", "www.gutenberg.org": "book"}, 0.5, 0.8, 1.0, 5.0,
+     b"the book", 1.2),
 ])
 def test_no_wait_on_the_network_carries_the_fetch_past_its_deadlines(
-        monkeypatch, source, ways, mirror, whole, fetched, within):
-    """Code review R2-S1 and security R2W-3: the deadlines were read only between steps, so one
-    stalled read could take its whole 30 s timeout, and a connect 10 s, past them (a 1 s deadline
-    ran 2.58 s), and each redirect on the mirror started its share again."""
-    source.ways = ways
+        monkeypatch, source, ways, flowing, read, mirror, whole, fetched, within):
+    """Code review R2-S1 and R2F-S1, security R2W-3: the deadlines were read only between steps,
+    so one stalled read could take its whole 30 s timeout, and a connect 10 s, past them (a 1 s
+    deadline ran 2.58 s), and each redirect on the mirror started its share again. Then the
+    timeouts were cut to the time left, but httpcore reads a body's read timeout once, as the
+    body starts, so a body that flowed and then stalled still ran a read timeout past (a 2 s
+    deadline ran 3.81 s)."""
+    source.ways, source.flowing = ways, flowing
+    if read is not None:
+        monkeypatch.setattr(hosted_classics, "_TIMEOUT", httpx.Timeout(read))
     monkeypatch.setattr(hosted_classics, "MIRROR_SECONDS", mirror)
     monkeypatch.setattr(hosted_classics, "FETCH_SECONDS", whole)
     started = time.monotonic()
