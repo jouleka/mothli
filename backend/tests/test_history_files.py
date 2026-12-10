@@ -635,13 +635,16 @@ def test_a_koreader_page_is_a_whole_number():
 def test_every_invisible_format_character_goes_but_the_joiners():
     """Security nit: soft hyphen, invisible operators, interlinear annotation, Mongolian vowel
     separator, the Hangul fillers and the Braille blank stayed in titles and passages, so a
-    title could look empty."""
+    title could look empty. The Braille blank is Braille's word space: a space (N-R2-2)."""
     import sys
     import unicodedata
 
     formats = [chr(code) for code in range(sys.maxunicode + 1)
                if unicodedata.category(chr(code)) == "Cf" and code not in (0x200C, 0x200D)]
-    hidden = "".join(formats) + "ᅟᅠㅤﾠ\u2800"
+    hidden = "".join(formats) + "ᅟᅠㅤﾠ"
     assert history_files._clean(f"Wal{hidden}den", 500) == "Walden"
-    assert history_files._clean("\u2800 \u3164", 500) == ""
+    assert history_files._clean("\u2800 \u3164\u2800", 500) == ""
+    braille = "\u281e\u2813\u2811\u2800\u2809\u2815\u2813"
+    assert history_files._clean(braille, 500) == "\u281e\u2813\u2811 \u2809\u2815\u2813"
+    assert history_files._clean("one\u2800\u2800two", 500, long=True) == "one  two"
     assert history_files._clean("a‌b‍c", 500) == "a‌b‍c"

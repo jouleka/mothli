@@ -212,15 +212,17 @@ _NONCHARACTERS = "\ufdd0-\ufdef" + "".join(
     f"{chr(plane * 0x10000 + 0xFFFE)}{chr(plane * 0x10000 + 0xFFFF)}" for plane in range(17))
 # C0 but newline, DEL, C1, every invisible format character (Unicode's Cf: soft hyphen, zero-width
 # space, word joiner, invisible operators, BOM, bidi marks, embeddings, overrides and isolates,
-# interlinear annotation, tag characters, ...), the Hangul fillers and the Braille blank (U+2800)
-# that draw as blanks, and noncharacters. ZWJ and ZWNJ (U+200C, U+200D) stay: emoji, Persian and Indic scripts need them.
+# interlinear annotation, tag characters, ...), the Hangul fillers that draw as blanks, and
+# noncharacters. ZWJ and ZWNJ (U+200C, U+200D) stay: emoji, Persian and Indic scripts need them.
 _UNWANTED = re.compile(
     "[\x00-\x09\x0b-\x1f\x7f-\x9f\xad\u0600-\u0605\u061c\u06dd\u070f\u0890\u0891\u08e2"
-    "\u115f\u1160\u180e\u200b\u200e\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\u2800\u3164"
+    "\u115f\u1160\u180e\u200b\u200e\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\u3164"
     "\ufeff\uffa0\ufff9-\ufffb\U000110bd\U000110cd\U00013430-\U0001343f\U0001bca0-\U0001bca3"
     "\U0001d173-\U0001d17a\U000e0000-\U000e007f" + _NONCHARACTERS + "]")
-_LINE_BREAKS = str.maketrans({"\t": " ", "\r": "\n", "\u2028": "\n", "\u2029": "\n",
-                              "\x85": "\n"})
+# The Braille blank (U+2800) is Braille's space between words: a space, so a title made of it
+# alone is still empty, and a Braille title keeps its words apart.
+_LINE_BREAKS = str.maketrans({"\t": " ", "\u2800": " ", "\r": "\n", "\u2028": "\n",
+                              "\u2029": "\n", "\x85": "\n"})
 
 
 def _clean(text, limit: int, *, long: bool = False) -> str:
