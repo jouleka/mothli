@@ -564,6 +564,10 @@ class HostedHistory(OwnerBoundAdapter):
                     "made_at": [mark["made_at"] for _, mark in chunk]}).fetchall())
                 counts["highlights_added"] += added
                 wrote = wrote or added > 0
+            if counts["highlights_added"]:
+                # And now for the marks: a page's cursor finds its mark through the unique
+                # fingerprint index only once the numbers know this reader's marks (0056).
+                conn.execute("SELECT public.history_statistics_refresh()")
 
             if match is not None:
                 matched = []

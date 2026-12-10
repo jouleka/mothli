@@ -679,6 +679,28 @@ def test_an_import_or_a_forget_between_pages(history_app):
         lambda entry_id: call(history_app, "a", "DELETE", f"/api/history/{entry_id}"))
 
 
+def test_after_a_first_import_a_cursor_is_found_by_one_probe_of_the_fingerprint_index(
+        history_app, readers, database):
+    """Performance R2-N1: before autovacuum had analyzed history_marks, a page's cursor read the
+    title's marks with the fingerprint as a filter. The import's refresh now covers the marks
+    (migration 0056), so right after a reader's first import the anchor is a unique probe."""
+    get, sent = reader_a(history_app)
+    sent(history_paging.readwise([(f"Passage {number}", None, number) for number in range(400)]))
+    entry = history_paging.entry_titled(get)["id"]
+    following = get(f"/api/history/{entry}?marks_limit=50").json()["marks_next"]
+    with psycopg.connect(database) as conn:
+        assert conn.execute("SELECT reltuples FROM pg_class WHERE oid = 'history_marks'::regclass"
+                            ).fetchone()[0] >= 400
+        plan = conn.execute(
+            "EXPLAIN (FORMAT JSON) SELECT mark.entry_id, mark.position, mark.mark_id"
+            " FROM history_entries AS entry JOIN history_marks AS mark"
+            "   ON (mark.owner_id, mark.entry_id) = (entry.owner_id, entry.entry_id)"
+            " WHERE entry.owner_id = %s AND entry.public_id = %s AND mark.owner_id = %s"
+            "   AND mark.fingerprint = %s",
+            (readers["a"], entry, readers["a"], following[2:])).fetchone()[0]
+    assert "history_marks_owner_id_entry_id_fingerprint_key" in json.dumps(plan)
+
+
 def test_naming_the_readers_copy_answers_the_lists_entry(history_app):
     def link(entry_id):
         book = call(history_app, "a", "POST", "/api/books",
