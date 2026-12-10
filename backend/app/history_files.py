@@ -439,9 +439,11 @@ _GOODREADS_SHELVES = {"read": "read", "currently-reading": "reading", "to-read":
 _STORYGRAPH_STATUS = {"read": "read", "currently-reading": "reading", "to-read": "want",
                       "did-not-finish": "abandoned", "paused": "reading"}
 # "to-be-read", "unread", "owned-unread" and "not read" are shelves of books not read yet, so
-# they are tried first; "read", "finished" and "done" count only as whole words.
+# they are tried first; "read", "finished" and "done" count only as whole words. "Didn't finish"
+# is given up, not finished; "Finished reading" is finished, not reading.
 _WANT = re.compile(r"to[- ]?(?:be[- ]?)?read|\bunread\b|\bnot[- ]?(?:yet[- ]?)?read\b|want|wish|tbr|plan")
-_ABANDONED = re.compile(r"dnf|did[- ]not[- ]finish|abandon|dropped|gave up")
+_ABANDONED = re.compile(r"dnf|did[- ]not[- ]finish|\bdidn[’']?t[- ]finish|abandon|dropped|gave up")
+_DONE = re.compile(r"\b(?:finished|done|completed)\b")
 _READING = re.compile(r"current|reading|progress|started|paused")
 _READ = re.compile(r"\b(?:re-?)?read\b|\bfinish(?:ed)?\b|\bcompleted?\b|\bdone\b")
 
@@ -451,8 +453,8 @@ def _status_word(text) -> Status | None:
     word = text.strip().lower() if isinstance(text, str) else ""
     if not word:
         return None
-    for pattern, status in ((_WANT, "want"), (_ABANDONED, "abandoned"), (_READING, "reading"),
-                            (_READ, "read")):
+    for pattern, status in ((_WANT, "want"), (_ABANDONED, "abandoned"), (_DONE, "read"),
+                            (_READING, "reading"), (_READ, "read")):
         if pattern.search(word):
             return status
     return None

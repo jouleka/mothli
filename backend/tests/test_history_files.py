@@ -563,9 +563,13 @@ def test_a_notebook_of_endless_tags_ends_quickly(unit):
     ("to-be-read", "want"), ("unread", "want"), ("owned-unread", "want"), ("not-read", "want"),
     ("Not yet read", "want"), ("to-read", "want"), ("did-not-finish", "abandoned"),
     ("read", "read"), ("re-read", "read"), ("Finished", "read"), ("read-2021", "read"),
-    ("unfinished", None), ("owned", None), ("favourites", None)])
+    ("unfinished", None), ("owned", None), ("favourites", None),
+    ("Finished reading", "read"), ("done-reading", "read"), ("Currently reading", "reading"),
+    ("didn't finish", "abandoned"), ("Didn’t finish", "abandoned"), ("didnt-finish", "abandoned"),
+    ("DNF", "abandoned"), ("did not finish", "abandoned")])
 def test_a_custom_shelf_is_read_by_its_whole_words(shelf, status):
-    """Code review S1: "to-be-read" or "unread" held "read" and became a finished book."""
+    """Code review S1: "to-be-read" or "unread" held "read" and became a finished book. N-R4:
+    "Finished reading" became reading, and "didn't finish" read."""
     assert parse(f"Title,Author,Exclusive Shelf\nWalden,Henry Thoreau,{shelf}\n").books[0][
         "status"] == status
 
