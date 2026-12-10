@@ -653,16 +653,7 @@ def reader_a(history_app):
 
 def test_without_marks_limit_a_title_is_answered_byte_for_byte_as_before_pages(history_app):
     entry_id, body = history_paging.old_form(*reader_a(history_app))
-    assert body.decode() == (
-        f'{{"id":"{entry_id}","title":"A Book Of Many Passages","author":"Ann Writer","status":null,'
-        '"rating":null,"finished_on":null,"added_on":null,"classic_id":null,"isbn":null,'
-        '"sources":["readwise"],"highlights":3,"has_review":false,"review":null,"marks":['
-        '{"id":"0","text":"The first","note":"a note","location":"Location 2",'
-        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
-        '{"id":"1","text":"The second, placed first","note":null,"location":"Location 9",'
-        '"made_at":"2024-03-04T07:30:00","source":"readwise"},'
-        '{"id":"2","text":"Unplaced","note":"its note","location":null,'
-        '"made_at":"2024-03-04T07:30:00","source":"readwise"}],"book_id":null}')
+    assert body.decode() == history_paging.OLD_FORM_ANSWER.format(entry_id=entry_id)
 
 
 def test_following_next_walks_a_titles_marks_in_the_old_lists_order(history_app):

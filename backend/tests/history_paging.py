@@ -50,6 +50,19 @@ OLD_FORM = [("The second, placed first", None, 9), ("Unplaced", "its note", None
             ("The first", "a note", 2)]
 
 
+# The answer to it as both modes gave it before pages, taken from the code before the change.
+OLD_FORM_ANSWER = (
+    '{{"id":"{entry_id}","title":"A Book Of Many Passages","author":"Ann Writer","status":null,'
+    '"rating":null,"finished_on":null,"added_on":null,"classic_id":null,"isbn":null,'
+    '"sources":["readwise"],"highlights":3,"has_review":false,"review":null,"marks":['
+    '{{"id":"0","text":"The first","note":"a note","location":"Location 2",'
+    '"made_at":"2024-03-04T07:30:00","source":"readwise"}},'
+    '{{"id":"1","text":"The second, placed first","note":null,"location":"Location 9",'
+    '"made_at":"2024-03-04T07:30:00","source":"readwise"}},'
+    '{{"id":"2","text":"Unplaced","note":"its note","location":null,'
+    '"made_at":"2024-03-04T07:30:00","source":"readwise"}}],"book_id":null}}')
+
+
 def old_form(get, upload) -> tuple[str, bytes]:
     upload(readwise(OLD_FORM))
     entry_id = entry_titled(get)["id"]

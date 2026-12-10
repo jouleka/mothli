@@ -659,9 +659,10 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
                                                                          tenant_dsn, hosted_history):
     """The break it catches: reader B reading, linking, forgetting or exporting anything of reader
     A's history, or paging A's marks with a cursor naming one of them (by A's public id, a random
-    UUID, ``1`` or a 300-character id, all answered with the same 404), through the routes on the RLS-enforced role, through that role alone with
-    ``app.owner_id`` = B, and through the adapter bound to B on a superuser connection, where only
-    its own owner predicates keep readers apart (``test_companion_recollections_postgres.py``)."""
+    UUID, ``1`` or a 300-character id, all answered with the same 404), through the routes on the
+    RLS-enforced role, through that role alone with ``app.owner_id`` = B, and through the adapter
+    bound to B on a superuser connection, where only its own owner predicates keep readers apart
+    (``test_companion_recollections_postgres.py``)."""
     a, b = readers["a"], readers["b"]
     site.imported("a", fixture("valid", "goodreads.csv"))
     site.imported("a", fixture("valid", "readwise.csv"))
