@@ -42,6 +42,7 @@ vi.mock("../api", () => ({
 import { api } from "../api";
 import { streakName } from "../journey/journey";
 import { setMothliStanding } from "../ui/mothliStanding";
+import { ENTRY_LABEL } from "../history/words";
 import { Shelf } from "./Shelf";
 import { keptWithoutPlan } from "./SignIn";
 import { planDay } from "./YourPlan";
@@ -429,9 +430,9 @@ describe("Library interactions", () => {
     render(<Shelf onOpen={() => {}} onHistory={() => {}} session={session} />);
     await user.click(await screen.findByRole("button", { name: "Library settings and account" }));
     const menu = document.getElementById("library-utilities")!;
-    const header = Array.from(document.querySelectorAll(".ml-top-tools > button")).filter((button) => button.textContent === "Reading history");
+    const header = Array.from(document.querySelectorAll(".ml-top-tools > button")).filter((button) => button.textContent === ENTRY_LABEL);
     expect(header).toHaveLength(offered ? 1 : 0);
-    expect(within(menu).queryAllByRole("button", { name: "Reading history" })).toHaveLength(offered ? 1 : 0);
+    expect(within(menu).queryAllByRole("button", { name: ENTRY_LABEL })).toHaveLength(offered ? 1 : 0);
   });
 
   test("on a phone the way into the reading history is in the settings popover", async () => {
@@ -441,7 +442,7 @@ describe("Library interactions", () => {
     const toggle = screen.getByRole("button", { name: "Library settings and account" });
     await user.click(toggle);
     const menu = document.getElementById("library-utilities")!;
-    const entry = within(menu).getByRole("button", { name: "Reading history" });
+    const entry = within(menu).getByRole("button", { name: ENTRY_LABEL });
     expect(entry.className).toContain("ui-button--ghost");
     expect(entry.className).toContain("ml-history-entry");
     await user.click(entry);
@@ -461,7 +462,7 @@ describe("Library interactions", () => {
     await user.click(screen.getByRole("button", { name: "Library settings and account" }));
     const menu = document.getElementById("library-utilities")!;
     expect(Array.from(menu.children).map((child) => child.textContent)).toEqual([
-      "Your reading space", expect.stringMatching(/online/), "Wren Example", "Your account", "Reading history",
+      "Your reading space", expect.stringMatching(/online/), "Wren Example", "Your account", ENTRY_LABEL,
     ]);
   });
 
@@ -786,7 +787,7 @@ test("the shelf links to the reading history brought in from other apps", async 
   const user = userEvent.setup();
   const onHistory = vi.fn();
   render(<Shelf onOpen={() => {}} onHistory={onHistory} />);
-  await user.click(await screen.findByRole("button", { name: "Reading history" }));
+  await user.click(await screen.findByRole("button", { name: ENTRY_LABEL }));
   expect(onHistory).toHaveBeenCalled();
 });
 

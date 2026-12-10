@@ -510,7 +510,9 @@ export function Shelf({
         </a>
         <h1 className="sr-only">Your library</h1>
         <div className="ml-top-tools">
-          {/* Local always; hosted only when the server says so (ADR 0059). */}
+          {/* Local always; hosted only when the server says so (ADR 0059). The label is
+              history/words.ts's ENTRY_LABEL, written out here: importing that module would bring
+              all of it into the shelf's chunk. Shelf.test.tsx checks the two agree. */}
           {onHistory && offersHistory(session) && (
             <button className="ml-guide-toggle" onClick={onHistory}>
               Reading history
