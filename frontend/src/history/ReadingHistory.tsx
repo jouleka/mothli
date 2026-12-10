@@ -453,26 +453,6 @@ function Importer({
 const switchedOff = (error: unknown) => error instanceof ApiError && error.status === 404 && error.message !== "unknown title";
 const titleGone = (error: unknown) => error instanceof ApiError && error.status === 404 && error.message === "unknown title";
 
-/** Only the list's fields of a title: the `PUT …/book` answer updates the list's entry and never
- * stands in for the sheet's detail (an older server answered with the whole detail). */
-function asEntry(answer: HistoryEntry, fallback: HistoryEntry, bookId: string): HistoryEntry {
-  return {
-    ...fallback,
-    title: answer.title ?? fallback.title,
-    author: answer.author ?? fallback.author,
-    status: answer.status ?? fallback.status,
-    rating: answer.rating ?? fallback.rating,
-    finished_on: answer.finished_on ?? fallback.finished_on,
-    added_on: answer.added_on ?? fallback.added_on,
-    classic_id: answer.classic_id ?? fallback.classic_id,
-    isbn: answer.isbn ?? fallback.isbn,
-    sources: answer.sources ?? fallback.sources,
-    highlights: answer.highlights ?? fallback.highlights,
-    has_review: answer.has_review ?? fallback.has_review,
-    book_id: answer.book_id ?? bookId,
-  };
-}
-
 function EntrySheet({
   entry,
   hosted,
@@ -627,8 +607,9 @@ function EntrySheet({
         if (!already) throw error;
         bookId = already[1];
       }
+      // the answer is the list's entry: it updates the card, never the sheet's detail
       const answer = await api.setHistoryBook(entry.id, bookId).catch(() => null);
-      onAdded(answer ? asEntry(answer, entry, bookId) : { ...entry, book_id: bookId });
+      onAdded({ ...entry, ...answer, book_id: answer?.book_id ?? bookId });
     } catch (error) {
       setProblem(error instanceof Error && error.message ? error.message : "Couldn’t add this book. Try again.");
     } finally {
