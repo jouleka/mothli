@@ -18,6 +18,7 @@ import asyncio
 import multiprocessing
 import threading
 import time
+import weakref
 from concurrent.futures import ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
 
@@ -30,6 +31,9 @@ _GRACE_SECONDS = 2.0
 
 _pool: ProcessPoolExecutor | None = None
 _guard = threading.Lock()
+# Pools killed because a file overran. Another reader's file queued behind it lost its worker
+# through no fault of its own: it is told to try again, not that it could not be read.
+_overran: weakref.WeakSet[ProcessPoolExecutor] = weakref.WeakSet()
 
 
 # What the child runs, named by its module: the child imports ``app.history_files`` and what it
@@ -49,7 +53,7 @@ def _the_pool() -> ProcessPoolExecutor:
 
 def _discard(pool: ProcessPoolExecutor, *, kill: bool, wait: bool = False) -> None:
     """Drop a pool that overran or broke; the next file starts a fresh one. A file still queued
-    behind it is answered as unreadable."""
+    behind it loses its worker (``BrokenProcessPool``) or its place (cancelled)."""
     global _pool
     with _guard:
         if _pool is pool:
@@ -64,23 +68,33 @@ def _discard(pool: ProcessPoolExecutor, *, kill: bool, wait: bool = False) -> No
 
 async def parse_apart(blob: bytes, *, max_rows: int, deadline: float) -> ParsedHistory:
     """Parse ``blob`` in the worker process by ``deadline`` (a ``time.monotonic()`` value).
-    Raises the parser's own ``HistoryFileError``, ``too_slow`` for a child that overran and
-    ``unreadable`` for one that died; anything else the parse raised comes through as it is."""
+    Raises the parser's own ``HistoryFileError``, ``too_slow`` for a child that overran,
+    ``unreadable`` for one that died, and ``history_busy`` for a file that lost its worker or its
+    place to another file's overrun; anything else the parse raised comes through as it is."""
     pool = _the_pool()
     try:
         future = pool.submit(_parse, blob, max_rows=max_rows, deadline=deadline)
     except (BrokenProcessPool, RuntimeError):
+        # Another file broke or overran this pool between our taking it and submitting.
         _discard(pool, kill=True)
-        raise HistoryFileError("unreadable") from None
+        raise HistoryFileError("history_busy") from None
     try:
         return await asyncio.wait_for(asyncio.wrap_future(future),
                                       max(deadline - time.monotonic(), 0) + _GRACE_SECONDS)
     except TimeoutError:
+        _overran.add(pool)
         _discard(pool, kill=True)
         raise HistoryFileError("too_slow") from None
     except BrokenProcessPool:
         _discard(pool, kill=True)
-        raise HistoryFileError("unreadable") from None
+        # A child that died is not told apart from the files queued behind it: each is unreadable.
+        raise HistoryFileError("history_busy" if pool in _overran else "unreadable") from None
+    except asyncio.CancelledError:
+        # The request itself is being cancelled (the reader went away): that goes on as it is.
+        if not future.cancelled() or asyncio.current_task().cancelling():
+            raise
+        # The pool was dropped before this file reached the worker.
+        raise HistoryFileError("history_busy") from None
 
 
 def shut_down() -> None:

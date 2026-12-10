@@ -49,7 +49,8 @@ def refusing_unreadable_files():
     try:
         yield
     except HistoryFileError as exc:
-        raise refusal(422, exc.code) from None
+        # The worker was lost to another reader's file: nothing is wrong with this one.
+        raise refusal(503 if exc.code == "history_busy" else 422, exc.code) from None
     except Exception:  # noqa: BLE001 - any other failure to read a file is the file's, told plainly
         raise refusal(422, "unreadable") from None
 

@@ -408,6 +408,31 @@ def fresh_limits_now() -> None:
     hosted_history._started.clear()
 
 
+def test_files_queued_behind_a_stuck_one_are_told_to_try_again(monkeypatch):
+    """Security N1 / code N-R1: killing one reader's stuck child failed the files queued behind
+    it as unreadable, and one still waiting for the call queue came out as a bare
+    ``CancelledError``. Each is ``history_busy`` (503, try again); the stuck one is too_slow."""
+    monkeypatch.setattr(history_parsing, "_parse", history_children.stuck_or_whose)
+    monkeypatch.setattr(history_parsing, "_GRACE_SECONDS", 0.2)
+
+    async def three():
+        soon, later = time.monotonic() + 0.5, time.monotonic() + 30
+        return await asyncio.gather(
+            *(history_parsing.parse_apart(blob, max_rows=1, deadline=deadline)
+              for blob, deadline in ((b"stuck", soon), (b"next", later), (b"last", later))),
+            return_exceptions=True)
+
+    try:
+        answers = asyncio.run(three())
+        assert [(type(answer).__name__, getattr(answer, "code", None)) for answer in answers] == [
+            ("HistoryFileError", "too_slow"), ("HistoryFileError", "history_busy"),
+            ("HistoryFileError", "history_busy")]
+        assert history_parsing._pool is None
+        assert asyncio.run(_parsed_by(history_parsing)) != os.getpid()   # a fresh worker
+    finally:
+        history_parsing.shut_down()
+
+
 def test_the_worker_keeps_the_uploads_deadline(monkeypatch):
     """The child reads the clock the web process set the deadline by."""
     many = ("Title,Author\n" + "".join(f"Book {n},Author {n}\n" for n in range(20_000))).encode()

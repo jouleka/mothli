@@ -266,6 +266,20 @@ def test_local_and_hosted_read_an_upload_and_name_a_copy_through_one_set_of_rule
     assert c.put(f"/api/history/{entry}/book", json={"book_id": "x", "more": 1}).status_code == 422
 
 
+def test_a_file_that_lost_its_worker_to_another_is_told_to_try_again():
+    """Security N1: a file queued behind another reader's stuck parse is ``history_busy``, 503,
+    not the file's fault; the parser's own refusals stay 422."""
+    from fastapi import HTTPException
+
+    from app.history_files import HistoryFileError
+    from app.history_web import refusing_unreadable_files
+
+    for code, status in (("history_busy", 503), ("too_slow", 422), ("unreadable", 422)):
+        with pytest.raises(HTTPException) as refused, refusing_unreadable_files():
+            raise HistoryFileError(code)
+        assert (refused.value.status_code, refused.value.detail["code"]) == (status, code)
+
+
 def test_an_upload_naming_any_coding_in_any_content_encoding_line_is_refused(c):
     """Security nit: only the first Content-Encoding line was read, so "identity" then "gzip"
     passed."""
