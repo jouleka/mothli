@@ -82,6 +82,7 @@ NOT_GATED = {
     ("GET", "/api/classics/{classic_id}"), ("POST", "/api/classics/{classic_id}"),
     # ADR 0059: the reader's own history from other apps; no model reads it on these routes.
     ("GET", "/api/history"), ("GET", "/api/history/glimpse"), ("GET", "/api/history/{entry_id}"),
+    ("GET", "/api/history/{entry_id}/marks"),
     ("POST", "/api/history/upload"), ("PUT", "/api/history/{entry_id}/book"),
     ("DELETE", "/api/history/{entry_id}"), ("DELETE", "/api/history"),
     ("POST", "/api/account/delete"), ("POST", "/api/account/keep"), ("GET", "/api/account/export"),
