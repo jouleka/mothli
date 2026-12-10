@@ -22,6 +22,7 @@ from datetime import UTC, datetime
 import psycopg
 import pytest
 from fastapi.testclient import TestClient
+from starlette.datastructures import UploadFile
 
 from app.history_files import (
     HOSTED_MAX_UPLOAD_BYTES,
@@ -306,10 +307,10 @@ def test_one_upload_at_a_time_thirty_an_hour_and_two_in_the_process(history_app,
 BOUNDARY = "mothli-upload-boundary"
 
 
-def sent_in_chunks(history_app, label, content: bytes) -> tuple[int, dict, int]:
+def sent_in_chunks(history_app, label, content: bytes, last=None) -> tuple[int, dict, int]:
     """``POST /api/history/upload`` straight to the ASGI app, its body in 64 KiB chunks with no
     Content-Length, as a chunked upload arrives: the answer, and how many chunks the app read.
-    ``label`` None sends no session."""
+    ``label`` None sends no session; ``last`` runs as the last chunk is handed over."""
     _client, _tokens, app = history_app
     body = (f'--{BOUNDARY}\r\nContent-Disposition: form-data; name="file"; filename="export"\r\n'
             f"Content-Type: text/csv\r\n\r\n").encode() + content + f"\r\n--{BOUNDARY}--\r\n".encode()
@@ -324,6 +325,8 @@ def sent_in_chunks(history_app, label, content: bytes) -> tuple[int, dict, int]:
         if pulled == len(chunks):
             return {"type": "http.disconnect"}
         pulled += 1
+        if pulled == len(chunks) and last is not None:
+            last()
         return {"type": "http.request", "body": chunks[pulled - 1],
                 "more_body": pulled < len(chunks)}
 
@@ -377,13 +380,40 @@ def test_an_upload_is_refused_before_its_body_is_read(history_app, readers, monk
     seen = []
     original = hosted_history.read_upload
 
-    async def watched(request, cap):
+    async def watched(request, cap, before_reading):
         seen.append((a in hosted_history._importing, set(hosted_history._reading)))
-        return await original(request, cap)
+        return await original(request, cap, before_reading)
     monkeypatch.setattr(hosted_history, "read_upload", watched)
     status, said, pulled = sent_in_chunks(history_app, "a", GOODREADS.encode())
     assert (status, said["books_added"], pulled, seen) == (200, 2, 1, [(True, set())])
     assert not hosted_history._importing and not hosted_history._reading
+
+
+def test_a_file_that_arrives_while_the_places_are_taken_is_never_read_into_memory(
+        history_app, readers, monkeypatch):
+    """Security R2W-1: the place among ``MAX_IMPORTS`` was taken after the file had been read
+    into memory, so readers whose files all arrived at once each held a whole file before most
+    were refused. The place is now taken once the file is spooled to disk and before it is read:
+    a file refused then is never read, and the try is not counted against the reader's hour."""
+    reads = []
+    original = UploadFile.read
+
+    async def counted(self, size=-1):
+        reads.append(size)
+        return await original(self, size)
+    monkeypatch.setattr(UploadFile, "read", counted)
+    others = {OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())}
+    status, said, pulled = sent_in_chunks(
+        history_app, "a", GOODREADS.encode() + b"x" * (3 * 65_536),
+        last=lambda: hosted_history._reading.update(others))
+    assert (status, said["detail"]["code"], pulled) == (503, "history_busy", 4)
+    assert reads == []
+    assert hosted_history._reading == others and not hosted_history._importing
+    assert not hosted_history._started[OwnerId(readers["a"])]
+
+    hosted_history._reading.clear()
+    assert upload(history_app, "a", GOODREADS).status_code == 200
+    assert len(reads) == 1 and len(hosted_history._started[OwnerId(readers["a"])]) == 1
 
 
 def test_what_does_not_fit_the_readers_room_is_skipped_and_counted(history_app, monkeypatch):

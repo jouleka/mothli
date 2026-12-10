@@ -61,6 +61,8 @@ UNKNOWN_BOOK = "unknown book"
 # arrived and is being read or stored; and when each reader's uploads of the last hour began
 # (pruned on each look; readers with none are dropped, and the map is bounded). A file still
 # arriving holds no place among ``MAX_IMPORTS``: a slow connection would otherwise keep others out.
+# It takes one once it has arrived on disk and before it is read into memory, so only the files
+# with a place are ever held in memory, however many arrive at once.
 _importing: set = set()
 _reading: set = set()
 _started: dict = {}
@@ -227,12 +229,17 @@ async def upload_history(request: Request, response: Response,
     _private(response)
     _on(request)
     _admit(owner_id)
-    try:
-        blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES)
-        # Others' files may have arrived first while this one did.
+
+    def take_a_place():
+        # Others' files may have arrived first while this one did. Refused here, the file stays
+        # on disk, unread, and the try does not count against the reader's hour.
         if len(_reading) >= MAX_IMPORTS:
+            if started := _started.get(owner_id):
+                started.pop()
             raise refusal(503, "history_busy")
         _reading.add(owner_id)
+    try:
+        blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES, take_a_place)
         store, _catalog = _bound(request, owner_id)
         return await _bring_in(blob, store, request.app.state.settings)
     finally:

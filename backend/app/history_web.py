@@ -28,9 +28,12 @@ def refusal(status: int, code: str) -> HTTPException:
     return HTTPException(status, {"code": code, "message": MESSAGES[code]})
 
 
-async def read_upload(request: Request, cap: int) -> bytes:
+async def read_upload(request: Request, cap: int, before_reading=None) -> bytes:
     """The one file of a ``POST …/upload``: exactly one part, named ``file``, of at most ``cap``
-    bytes. Its name and type are not looked at: what is in it says which app wrote it."""
+    bytes. Its name and type are not looked at: what is in it says which app wrote it.
+
+    ``before_reading`` runs once the body has arrived, spooled to disk, and before the file is
+    read into memory: a refusal it raises reads none of it."""
     try:
         form = await request.form(max_files=1, max_fields=1)
     except UploadTooLarge:
@@ -41,6 +44,8 @@ async def read_upload(request: Request, cap: int) -> bytes:
         uploads = form.getlist("file")
         if set(form) != {"file"} or len(uploads) != 1 or not hasattr(uploads[0], "read"):
             raise refusal(422, "bad_upload")
+        if before_reading is not None:
+            before_reading()
         blob = await uploads[0].read(cap + 1)
         if len(blob) > cap:
             raise HTTPException(413, too_large_detail(cap))
