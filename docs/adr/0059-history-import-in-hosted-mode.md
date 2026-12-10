@@ -822,6 +822,113 @@ the parts above now say so; in short:
   deepest in about 15 ms. If a later migration touches `history_entries`, add
   `(owner_id, status, finished_on DESC NULLS LAST, added_on DESC NULLS LAST, entry_id DESC)`.
 
+## Addendum: a title's highlights come in pages (2026-12-10)
+
+`GET /api/history/{entry_id}` answers every mark of the title (`hosted/companion/history.py:244-249`,
+local `history.py:258-261`): 2.1 MB for 5,000. The web sheet draws them all
+(`frontend/src/history/ReadingHistory.tsx:605-621`); the app fetches them all and shows 50 at a time
+from memory (the app's `HistoryEntrySheet.tsx:52, 212-215`). This part supersedes part 5's "mark ids are
+ordinals" and part 6's `PUT …/book` row for clients that ask for pages.
+
+**Routes** (both modes, same paths and shapes):
+
+| Request | Answer |
+|---|---|
+| `GET /api/history/{entry_id}` (no `marks_limit`) | **Unchanged, byte for byte:** `Entry + {review, marks}` with every mark, ids `"0"`, `"1"`, … Kept for clients that predate paging. |
+| `GET /api/history/{entry_id}?marks_limit=N` (1..100) | `Entry + {review, marks, marks_next}`: the first N marks, each `{id, text, note, location, made_at, source}` with `id` the mark's fingerprint; `marks_next` is a string, or `null` when there are no more. |
+| `GET /api/history/{entry_id}/marks?after=C&limit=N` (`after` required, `limit` 1..100, 50) | `{marks, next}`: the N marks after cursor C, same mark shape, `next` as `marks_next`. |
+| `PUT /api/history/{entry_id}/book` | `Entry` (the list's shape, with `highlights` and the new `book_id`): no review, no marks. |
+
+- **Page size 50.** It is the app's page already (`HistoryEntrySheet.tsx:52`), about 20 KB of typical
+  highlights. The web and the app ask for 50; the server caps at 100.
+- **The heading's count is `Entry.highlights`.** It is already in the detail answer
+  (`_ENTRY_COLUMNS`, `hosted/companion/history.py:51-53`; local `history.py:253`). Clients stop counting
+  `marks.length` (`ReadingHistory.tsx:607`, the app's `HistoryEntrySheet.tsx:288`). Pages carry no
+  count, so no count runs per page. A client stops when `next` is `null`, never by comparing with
+  the count.
+- **A mark's id is its fingerprint** (32 hex, `history_files.py:1218-1222`; local `history.py:183`). It is
+  unique per title by constraint (`0055_reading_history.sql:62`, local `history.py:59`). Marks are
+  never changed once stored, since an import skips a known fingerprint
+  (`hosted/companion/history.py:103, 477-478`). So the id is the same on every page and after every
+  re-import, which keeps the virtualised lists' keys stable. It is a hash of words the same answer
+  already carries.
+- **Cursor:** `"1." + the id of the page's last mark`, matched by `^1\.[0-9a-f]{32}$`. Clients treat it
+  as opaque: `1.` versions it. Not `(position, mark_id)`: `mark_id` is a global identity and stays
+  inside (part 5). An encrypted `(position, mark_id)` was considered and not taken: it needs a new
+  production secret, or a per-process key whose cursors die at every restart. Our stack writes no
+  URLs to logs (`--no-access-log`, `deploy/compose.yaml:79`; no `log` in `deploy/Caddyfile`). If that
+  ever changes, `after` is redacted.
+- **Keyset, never OFFSET.** The order stays `position NULLS LAST, mark_id`, and locally
+  `position IS NULL, position, id`. Each page runs in one transaction:
+  1. Find the entry by `(owner_id, public_id)`.
+  2. Find the anchor's `(position, mark_id)` through the unique `(owner_id, entry_id, fingerprint)`
+     index.
+  3. Read at most N+1 rows over `ix_history_marks_owner_entry` (`0055_reading_history.sql:66`), in
+     two index-ordered steps:
+     - if the anchor's position is not null: `(position, mark_id) > (p, m)`, then, when short,
+       `position IS NULL` from the start;
+     - if it is null: `position IS NULL AND mark_id > m`.
+
+     The first page is the same two steps from the start. The N+1th row only says whether `next` is
+     set. Local does the same over `highlights_by_entry` (`history.py:61`) with SQLite row values.
+- **Refusals:**
+  - an `after` the pattern refuses, or a `limit` or `marks_limit` out of range: 422 (FastAPI's, as
+    the list's `status` and `limit`, `tenant/history.py:122-126`);
+  - an entry id that is malformed, foreign or missing: the same 404 `unknown title` as today;
+  - a well-formed cursor whose mark is not in this reader's title: 404 `unknown title`;
+  - while the flag is off: 404 `Not Found` after the dependency.
+
+**An open cursor, while things change.**
+
+- **No route forgets a single mark** (part 5: no route takes a mark id). A mark disappears only with
+  its title, through forgetting the title or everything. Then the next page is 404 `unknown title`,
+  and the sheet handles it as it handles the detail's 404.
+- **A re-import during a walk:**
+  - new marks after the anchor arrive on later pages;
+  - new marks before it appear when the title is next opened;
+  - no mark is repeated or skipped;
+  - the heading keeps the count from when the title opened.
+- **A page never shows half an import.** Each page is read in one transaction, so it sees a
+  committed import whole or not at all.
+
+**Compatibility.**
+
+- **App builds already out** (they call without `marks_limit`) see exactly today's answer: every
+  mark, ordinal ids, the heading from `marks.length`.
+- **The new `PUT` answer** has no `review` or `marks`. Both clients drop that answer today:
+  - the web: `ReadingHistory.tsx:529`;
+  - the app: `HistoryEntrySheet.tsx:146`, whose type `HistoryDetail` becomes `HistoryEntry`.
+
+  An old build therefore notices nothing.
+- **A web tab still open from before the deploy** also calls without the parameter, and works.
+- **When the old form can go.** TestFlight builds expire 90 days after upload, and the first build
+  that pages ships before any store release. A later change, with its own inventory version, can
+  then make `marks_limit` required. Until then the old form's cost is unchanged: at most the
+  reader's 64 MiB of stored words (part 5).
+
+**Inventory** (`hosted/tenant/endpoints.json`):
+
+- `version` goes from 34 to 35 (`:2`, asserted at `tests/hosted/test_tenant.py:118`).
+- One new row: `GET /api/history/{entry_id}/marks`, surface `get`, access `read`,
+  `repository_method` `HostedHistory.marks`, and the same `cross_tenant_test`.
+- `POLICY` gets it as `READ` (`tests/hosted/test_credential_policy.py:162`). It is a read, so it
+  stays open on probation.
+- The detail row (`:482-488`) is unchanged: a query parameter is not a route.
+
+**W5: no schema change.** Every page is served by 0055's unique index and
+`ix_history_marks_owner_entry`, so W1 needs no migration. The read-view index stays deferred, as
+"The build" says, and the number 0056 stays free.
+
+**What each role proves:**
+
+| Role | Proof |
+|---|---|
+| Web backend builder | **Hosted and local, with one contract suite** (`tests/hosted/test_history_routes_postgres.py`, `tests/api/test_history.py`).<br><br>**The walk:** following `next` through a title of 5,000 marks returns the old full list's marks in the same order, with no repeats or gaps, ending on `null`. The title mixes positions, ties at one position, and nulls, with page edges on the last non-null mark, in the null run, and at `limit=1`. A title with no marks gives `marks: []` and `marks_next: null`.<br><br>**The old form is unchanged:** the JSON without `marks_limit` equals the answer before the change.<br><br>**Refusals:** a malformed cursor 422; a cursor from another title, or another reader's title, 404 (the cross-tenant test is extended); flag off 404 `Not Found`.<br><br>**Changes during a walk:** a re-import mid-walk adds no repeats; forgetting the title mid-walk gives 404.<br><br>**`PUT`** answers the list's `Entry`.<br><br>**Gates:** the inventory and policy gates are green. |
+| Performance reviewer | **On the hosted stack, a 5,000-mark title:**<br>• the first answer's size and p50/p95, against today's 2.1 MB;<br>• page 1 and page 100 take the same time (no OFFSET);<br>• `EXPLAIN (ANALYZE, BUFFERS)` shows the anchor as one unique-index probe and the pages as index scans with no Sort, through the null run as well. |
+| Security reviewer | **Cursors:** no `mark_id` or `entry_id` leaves the server, and a cursor never reaches another reader's marks (RLS, plus the owner named in every statement).<br><br>**Inputs:** `after` and `limit` are bounded before any query. |
+| Web frontend builder | **Data:**<br>• `api.historyEntry` asks with `marks_limit=50` (`api.ts:560-561`), and the glimpse's open (`ReadingHistory.tsx:791`) does too;<br>• a new `api.historyMarks(id, after)`;<br>• `HistoryDetail` gains `marks_next`.<br><br>**The sheet:**<br>• the heading counts `detail.highlights`;<br>• the existing "Show more" `Button` in `.fl-more` (as at `:983-987`) shows while `next` is set, and an `IntersectionObserver` on it loads the next page as the reader nears the end;<br>• one request in flight, appended by id with no duplicates;<br>• a failed page shows the sheet's problem line and keeps the button;<br>• a 404 behaves as the detail's (W4).<br><br>**Screens:** no new styles; checked in light, dark and at phone width. |
+| Mobile builder (after the web merge and pin bump) | **Data:** `getHistoryEntry` asks with `marks_limit=50`, plus a new `getHistoryMarks`. The `marks.slice` paging (`HistoryEntrySheet.tsx:212-215, 327`) becomes server pages, on `onEndReached` and "Show more".<br><br>**Parity with the web:** the same page size, end, order, heading source, and 404 and failure handling.<br><br>**Robustness:** one request in flight, a stale page ignored after the sheet closes, and appends without duplicate ids.<br><br>**Re-measured in Release on both platforms:** time to open a 5,000-highlight title (most of Android's 0.8–1.2 s should go), each page append, and memory through all 100 pages. |
+
 ## Open questions
 
 - **Q1 (decided by the owner, 2026-12-10): consent wording, option A.** `AI_CONSENT_VERSION`
