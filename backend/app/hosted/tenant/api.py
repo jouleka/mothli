@@ -483,6 +483,30 @@ _UPLOAD_INVALID = {422: {"description": "Validation Error", "content": {"applica
     "schema": {"$ref": "#/components/schemas/HTTPValidationError"}}}}}
 
 
+# A book is read whole into memory (up to ``epub_max_upload_bytes``, 128 MiB) and then split into
+# chapters, so this process reads or stores at most ``MAX_BOOK_READS`` uploads at once, and each
+# reader one upload at a time. As for the history upload (``app.hosted.tenant.history``): a
+# reader's upload holds its place in ``_uploading`` from the start, and one of the process's
+# places in ``_reading_books`` only once its file has arrived on disk and before it is read into
+# memory, so a slow connection keeps no one else out. Touched only on the event loop, so each
+# check and the change after it are one step.
+MAX_BOOK_READS = 2
+_uploading: set = set()
+_reading_books: set = set()
+UPLOAD_REFUSALS = {
+    "upload_in_progress": "Mothli is still adding the last book you uploaded. Give it a moment, "
+                          "then try again.",
+    "uploads_busy": "Mothli is busy adding other books just now, so this one wasn’t added. Please "
+                    "try again in a minute.",
+}
+
+
+def _upload_refused(status: int, code: str, headers: dict | None = None) -> HTTPException:
+    """In the history upload's words (``app.history_web.refusal``): a code and a message to show."""
+    return HTTPException(status, {"code": code, "message": UPLOAD_REFUSALS[code]},
+                         headers=headers)
+
+
 @router.post("/books", status_code=201, openapi_extra={"requestBody": _UPLOAD_BODY},
              responses=_UPLOAD_INVALID)
 async def upload_book(
@@ -494,6 +518,17 @@ async def upload_book(
     parameter for the file would have FastAPI spool all of it first, for anyone (security review
     R2W-2). Every refusal is answered as FastAPI answered it then."""
     _private(response)
+    if owner_id in _uploading:
+        raise _upload_refused(429, "upload_in_progress", {"Retry-After": "5"})
+    _uploading.add(owner_id)
+    try:
+        return await _upload_book(request, owner_id)
+    finally:
+        _reading_books.discard(owner_id)
+        _uploading.discard(owner_id)
+
+
+async def _upload_book(request: Request, owner_id: OwnerId) -> dict:
     try:
         form = await request.form()
     except UploadTooLarge:
@@ -514,6 +549,11 @@ async def upload_book(
             raise HTTPException(422, "upload accepts exactly one server-addressed EPUB file")
         if file.content_type != EPUB_MEDIA_TYPE:
             raise HTTPException(415, "EPUB upload must use application/epub+zip")
+        # Others' files may have arrived first while this one did. Refused here, the file stays
+        # on disk, unread.
+        if len(_reading_books) >= MAX_BOOK_READS:
+            raise _upload_refused(503, "uploads_busy")
+        _reading_books.add(owner_id)
         limit = request.app.state.settings.epub_max_upload_bytes
         blob = await file.read(limit + 1)
     finally:
