@@ -2,7 +2,7 @@
 
 **Status:** Proposed (2026-12-09). Accepted when merged. Builds the history import that ADR 0041
 part 11 deferred (its "migrations 0025 and 0026" were never used; this is migration 0055). Local
-mode changes only where part 2 says. One wording choice waits for the owner (part 11, Q1).
+mode changes only where part 2 says. The consent wording (Q1) is decided: option A.
 
 File and line references are to `main` at 0358090 (PR #217). The timings in part 4 were measured
 on this record's own throwaway scripts (not committed); nothing else here was run.
@@ -824,8 +824,9 @@ the parts above now say so; in short:
 
 ## Open questions
 
-- **Q1 (decided by the owner, 2026-12-10): consent wording, option A.** `AI_CONSENT_VERSION` stays 1;
-  the import-screen line and the privacy-page paragraph say what imported books the home chat sees.
+- **Q1 (decided by the owner, 2026-12-10): consent wording, option A.** `AI_CONSENT_VERSION`
+  stays 1; the import-screen line and the privacy-page paragraph say what the home chat sees of
+  imported books.
   Option B (a line in both consent lists and a raised version, which would ask every reader again)
   was not taken.
 - **Q2 (decided by the lead, above): the 8 MiB cap.** Readers with more than about 22,000 Readwise highlights or 25,000
