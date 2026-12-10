@@ -196,6 +196,34 @@ def test_forgetting_while_an_import_stores_is_busy_not_a_server_error(
     assert call(history_app, "a", "GET", "/api/history").json()["books"] == 2
 
 
+# Read books finished in 2024 and 2022, and others with only the day they were added (2025,
+# 2023) or no day at all; one wanted book added after all of them.
+READ_YEARS = ("Title,Author,Date Read,Date Added,Exclusive Shelf\n"
+              "Finished In March,Ann Writer,2024/03/01,2020/01/01,read\n"
+              "Finished Long Ago,Ann Writer,2022/05/01,2020/01/01,read\n"
+              "Added Lately,Ann Writer,,2025/01/01,read\n"
+              "Finished In January,Ann Writer,2024/01/01,2019/01/01,read\n"
+              "Added Between,Ann Writer,,2023/06/01,read\n"
+              "Never Dated,Ann Writer,,,read\n"
+              "Wanted Lately,Ann Writer,,2026/01/01,to-read\n")
+# Each finished year one run, newest first, then the undated ("Sometime before"), newest added.
+READ_ORDER = ["Finished In March", "Finished In January", "Finished Long Ago", "Added Lately",
+              "Added Between", "Never Dated"]
+
+
+def test_the_read_view_keeps_each_finished_year_together_and_the_undated_last(history_app):
+    """Mobile release test P1: the read view heads a year where finished_on's year changes, but
+    the page was ordered by finished_on or else added_on, so a book with only an added day fell
+    between finished years and "2024" and "Sometime before" were headed again, page after page.
+    The other views keep their order, newest of either day first."""
+    assert upload(history_app, "a", READ_YEARS).json()["books_added"] == 7
+    pages = [call(history_app, "a", "GET", f"/api/history?status=read&offset={offset}&limit=2"
+                  ).json() for offset in (0, 2, 4)]
+    assert [entry["title"] for page in pages for entry in page["entries"]] == READ_ORDER
+    assert [entry["title"] for entry in call(history_app, "a", "GET", "/api/history").json()[
+        "entries"]][:3] == ["Wanted Lately", "Added Lately", "Finished In March"]
+
+
 def test_an_id_that_is_not_the_readers_is_the_same_404_whatever_it_is(history_app):
     upload(history_app, "a", GOODREADS)
     theirs = call(history_app, "a", "GET", "/api/history").json()["entries"][0]["id"]
