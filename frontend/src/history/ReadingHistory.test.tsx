@@ -466,7 +466,7 @@ test("a Goodreads ISBN requests edition artwork only when the reader enables loo
 describe("On mothli.com (hosted, ADR 0059)", () => {
   const LOCAL_LINE = "Your files are read by your own Mothli and go nowhere else.";
   const HOSTED_LINE =
-    "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title, author, your rating and when you finished it; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
+    "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title and author, whether and when you finished it, and your rating; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
 
   test("no Kobo or Apple Books card, no database files, no Readwise token: Readwise comes as its CSV", async () => {
     const user = userEvent.setup();

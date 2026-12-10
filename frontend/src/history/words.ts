@@ -199,7 +199,7 @@ export function sourcesFor(hosted: boolean): Source[] {
 
 /** Hosted: what Mothli does with what a reader brings, beneath the import (R3 §5.3). */
 export const HOSTED_PRIVACY_LINE =
-  "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title, author, your rating and when you finished it; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
+  "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title and author, whether and when you finished it, and your rating; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
 /** Local: the reader's own server reads the files. */
 export const LOCAL_PRIVACY_LINE = "Your files are read by your own Mothli and go nowhere else.";
 

@@ -70,6 +70,10 @@ describe("the words", () => {
     expect(tooLargeLine(8 * 1024 * 1024)).toBe("This file is larger than Mothli can read at once (8 MB), so nothing was brought in.");
     expect(DATABASE_LINE).toContain("Kobo and Apple Books databases can’t be brought in here.");
     expect(HOSTED_PRIVACY_LINE).toContain("doesn’t keep the file");
+    // the privacy page's wording for what the home chat sees, status included
+    expect(HOSTED_PRIVACY_LINE).toContain(
+      "When you talk with Mothli on your home page, it sees each book’s title and author, whether and when you finished it, and your rating; never your reviews, highlights or notes.",
+    );
     expect(importLabel(2, 0, 1)).toBe("2 files and 1 book for your shelf");
     expect(importLabel(1, 1, 0)).toBe("1 file and 1 reader database");
   });
