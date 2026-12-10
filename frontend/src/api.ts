@@ -75,12 +75,21 @@ export type HistoryPage = {
   matches: number;
   entries: HistoryEntry[];
 };
+/** A highlight or note of a title. In a page of marks its id is its fingerprint (32 hex), the same
+ * on every page and after every re-import; asked without `marks_limit`, an ordinal ("0", "1", …). */
+export type HistoryMark = { id: string; text: string; note: string | null; location: string | null; made_at: string | null; source: string };
+/** `GET /api/history/{id}?marks_limit=N` (N 1..100; the web asks for 50): the first N marks
+ * (ADR 0059 addendum, 2026-12-10). The heading counts `highlights`, never `marks.length`. */
 export type HistoryDetail = HistoryEntry & {
   review: string | null;
   isbn: string | null;
-  /** Mark ids are ordinals ("0", "1", …), only to tell the marks apart. */
-  marks: { id: string; text: string; note: string | null; location: string | null; made_at: string | null; source: string }[];
+  marks: HistoryMark[];
+  /** An opaque cursor for `historyMarks`, or null when there are no more marks. */
+  marks_next: string | null;
 };
+/** `GET /api/history/{id}/marks?after=C&limit=N` (N 1..100, 50): the marks after cursor C. A 404
+ * means the title is gone; a client stops when `next` is null. */
+export type HistoryMarksPage = { marks: HistoryMark[]; next: string | null };
 export type HistoryImported = { books_added: number; books_updated: number; highlights_added: number; skipped: number };
 /** What one uploaded export held (`found`) and what of it was new, ADR 0059 part 6. */
 export type HistoryUploaded = HistoryImported & { source: string; found: { books: number; highlights: number } };
@@ -590,7 +599,7 @@ export const api = {
       method: "PUT",
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ book_id: bookId }),
-    }).then((r) => j<HistoryDetail>(r)),
+    }).then((r) => j<HistoryEntry>(r)),
   forgetHistory: (id?: string) =>
     fetch(id === undefined ? "/api/history" : `/api/history/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() }).then((r) => {
       if (!r.ok) throw new Error("Couldn’t remove it.");
