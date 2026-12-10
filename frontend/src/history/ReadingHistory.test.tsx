@@ -85,7 +85,7 @@ const counted = (source: string, books: number, highlights: number, added = { bo
 const refusal = (status: number, code: string, message: string) => new ApiError(message, status, code);
 
 beforeEach(() => {
-  mocks.historyMarks.mockReset();
+  mocks.historyMarks.mockReset().mockResolvedValue({ marks: [], next: null });
   mocks.history.mockReset().mockResolvedValue(nothing);
   mocks.historyEntry.mockReset().mockResolvedValue(detail);
   mocks.uploadHistory.mockReset().mockResolvedValue(counted("goodreads", 2, 0));
@@ -712,6 +712,142 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     }
   });
 
+  // A real observer reports the target's state as soon as it is observed, and the sheet re-creates
+  // its observer after each page; this one does the same, after a tick, until disconnected.
+  function reportingObserver() {
+    const made: unknown[] = [];
+    vi.stubGlobal("IntersectionObserver", class {
+      callback: IntersectionObserverCallback;
+      gone = false;
+      constructor(callback: IntersectionObserverCallback) {
+        this.callback = callback;
+        made.push(this);
+      }
+      observe(target: Element) {
+        setTimeout(() => {
+          if (!this.gone) this.callback([{ isIntersecting: true, target } as unknown as IntersectionObserverEntry], this as unknown as IntersectionObserver);
+        });
+      }
+      disconnect() { this.gone = true; }
+    });
+    return made;
+  }
+  const tick = () => act(() => new Promise((resolve) => setTimeout(resolve, 20)));
+
+  // Catches (F-S1): a failing page asked again without end while "Show more" is in view.
+  test("a failed page is asked again only when the reader presses Show more", async () => {
+    const user = userEvent.setup();
+    reportingObserver();
+    try {
+      mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+      mocks.historyMarks.mockRejectedValue(new TypeError("Failed to fetch"));
+      const sheet = await openAusten(user);
+      expect((await within(sheet).findByRole("alert")).textContent).toBe("Couldn’t load more highlights. Try again.");
+      for (let i = 0; i < 5; i += 1) await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+      await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+      for (let i = 0; i < 5; i += 1) await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(2);
+      // once a page comes, nearing the end brings the next one again
+      mocks.historyMarks.mockResolvedValueOnce({ marks: [mark("b")], next: "1.b" }).mockResolvedValueOnce({ marks: [mark("c")], next: null });
+      await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+      await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(4);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // Catches: the watcher and a press both asking while a page is on its way (the in-flight guard
+  // alone: the button stays pressable while loading, so it keeps focus).
+  test("the watcher and a press together ask for one page", async () => {
+    const user = userEvent.setup();
+    reportingObserver();
+    try {
+      let answer!: (page: unknown) => void;
+      mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+      mocks.historyMarks.mockImplementationOnce(() => new Promise((resolve) => { answer = resolve; }));
+      const sheet = await openAusten(user);
+      await waitFor(() => expect(mocks.historyMarks).toHaveBeenCalledTimes(1));
+      const more = within(sheet).getByRole("button", { name: "Show more" });
+      expect(more.getAttribute("aria-disabled")).toBe("true");
+      await user.click(more);
+      await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+      expect(document.activeElement).toBe(more);
+      answer({ marks: [mark("b")], next: null });
+      await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b"]));
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // Catches (F-S3): the last page taking the focused button away and focus with it.
+  test("after the last page, focus moves from Show more to the first new highlight", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockResolvedValueOnce({ marks: [mark("a"), mark("b"), mark("c")], next: null });
+    const sheet = await openAusten(user);
+    within(sheet).getByRole("button", { name: "Show more" }).focus();
+    await user.keyboard("{Enter}");
+    await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
+    expect(document.activeElement).toBe(within(sheet).getByText("Passage b").closest("li"));
+  });
+
+  // Catches: a page that comes after the sheet closed acting on the screen behind it.
+  test("a page that comes after the sheet closed is dropped", async () => {
+    const user = userEvent.setup();
+    let refuse!: (error: unknown) => void;
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockImplementationOnce(() => new Promise((_, reject) => { refuse = reject; }));
+    const sheet = await openAusten(user, { hosted: true });
+    await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
+    await user.click(within(sheet).getByRole("button", { name: "Close" }));
+    await act(async () => refuse(new ApiError("Not Found", 404)));
+    await tick();
+    expect(screen.queryByRole("alert")).toBeNull();
+    expect(screen.getByRole("button", { name: AUSTEN_CARD })).toBeTruthy();
+  });
+
+  // Catches (F-S2): one title's highlights or cursor landing in another title's sheet.
+  test("opening another title while a page is on its way never mixes the two", async () => {
+    const user = userEvent.setup();
+    let austenPage!: (page: unknown) => void;
+    let hugoDetail!: (found: unknown) => void;
+    mocks.historyEntry.mockImplementation((id: string) =>
+      id === "1" ? Promise.resolve(paged([mark("a")], "1.a")) : new Promise((resolve) => { hugoDetail = resolve; }));
+    mocks.historyMarks.mockImplementationOnce(() => new Promise((resolve) => { austenPage = resolve; }));
+    const austenSheet = await openAusten(user);
+    await user.click(await within(austenSheet).findByRole("button", { name: "Show more" }));
+    // a pointer can still reach the cards behind the scrim
+    await user.click(screen.getByRole("button", { name: HUGO_CARD }));
+    const sheet = screen.getByRole("dialog", { name: "The Seven Husbands of Evelyn Hugo" });
+    expect(shown(sheet)).toEqual([]);
+    await act(async () => hugoDetail({ ...hugo, highlights: 2, review: null, isbn: null, marks: [mark("h")], marks_next: "1.h" }));
+    await act(async () => austenPage({ marks: [mark("b")], next: "1.b" }));
+    await tick();
+    expect(shown(sheet)).toEqual(["Passage h"]);
+    await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+    expect(mocks.historyMarks).toHaveBeenLastCalledWith("2", "1.h", 50);
+  });
+
+  test("Tab stays inside the sheet", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    const sheet = await openAusten(user);
+    await within(sheet).findByText("Passage a");
+    const close = within(sheet).getByRole("button", { name: "Close" });
+    const last = within(sheet).getByRole("button", { name: "Remove from my history" });
+    last.focus();
+    await user.tab();
+    expect(document.activeElement).toBe(close);
+    await user.tab({ shift: true });
+    expect(document.activeElement).toBe(last);
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: AUSTEN_CARD }));
+  });
+
   // Catches: a client that expects a cursor from a server that answers every mark at once.
   test("an older server's answer, every mark and no cursor, shows them all with no Show more", async () => {
     const user = userEvent.setup();
@@ -745,6 +881,8 @@ describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
     expect((await within(sheet).findByRole("alert")).textContent).toBe("This title is no longer in your reading history.");
     expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
     expect(within(sheet).getByText("Passage a")).toBeTruthy();
+    // the pressed button went; focus stays in the dialog, on the list
+    expect(document.activeElement).toBe(sheet.querySelector(".rh-marks"));
   });
 
   // W4, in the sheet: the history switched off while a title is open.

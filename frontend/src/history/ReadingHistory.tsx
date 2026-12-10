@@ -5,6 +5,7 @@ import { createContext, useContext, Fragment, useCallback, useEffect, useRef, us
 import { api, ApiError, type Book, type HistoryDetail, type HistoryEntry, type HistoryMark, type HistoryPage } from "../api";
 import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupportedBookMessage } from "../import/bookFiles";
 import { classicArt, ownedArt } from "../library/coverArt";
+import { keepTabFocusInside } from "../reader/focusTrap";
 import { BookCover } from "../shelf/Shelf";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
@@ -478,7 +479,15 @@ function EntrySheet({
   const [next, setNext] = useState<string | null>(null);
   const [paging, setPaging] = useState(false);
   const asking = useRef(false);
+  // a failed page is asked again only by a press of "Show more", never by the watcher below
+  const failed = useRef(false);
   const more = useRef<HTMLButtonElement>(null);
+  const list = useRef<HTMLOListElement>(null);
+  // where focus goes when "Show more" leaves with focus on it: a mark's id, or null for the list
+  const landing = useRef<string | null | undefined>(undefined);
+  // the title on show; a page asked for another one is dropped (the sheet is keyed by title too)
+  const showing = useRef(entry.id);
+  showing.current = entry.id;
   const [adding, setAdding] = useState(false);
   const [sure, setSure] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
@@ -496,6 +505,7 @@ function EntrySheet({
     ref.current?.focus();
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
+      else keepTabFocusInside(ref.current, event);
     };
     document.addEventListener("keydown", onKey);
     const scroll = document.body.style.overflow;
@@ -537,29 +547,52 @@ function EntrySheet({
   // arrives after the sheet closed is dropped
   const loadMore = useCallback(() => {
     if (!next || asking.current) return;
+    const title = entry.id;
+    const current = () => alive.current && showing.current === title;
     asking.current = true;
     setPaging(true);
     setProblem((said) => (said === MORE_MARKS_FAILED_LINE ? null : said));
+    // the button goes once nothing is left to ask for; focus must not fall out of the dialog with it
+    const leaving = () => {
+      if (document.activeElement === more.current) landing.current = null;
+    };
     api
-      .historyMarks(entry.id, next, MARKS_PAGE)
+      .historyMarks(title, next, MARKS_PAGE)
       .then((page) => {
-        if (!alive.current) return;
+        if (!current()) return;
+        failed.current = false;
+        const seen = new Set(marks.map((mark) => mark.id));
+        if (!page.next) {
+          leaving();
+          if (landing.current === null) landing.current = page.marks.find((mark) => !seen.has(mark.id))?.id ?? null;
+        }
         setMarks((shown) => {
-          const seen = new Set(shown.map((mark) => mark.id));
-          return [...shown, ...page.marks.filter((mark) => !seen.has(mark.id))];
+          const had = new Set(shown.map((mark) => mark.id));
+          return [...shown, ...page.marks.filter((mark) => !had.has(mark.id))];
         });
         setNext(page.next);
       })
       .catch((error: unknown) => {
-        if (!alive.current) return;
-        if (error instanceof ApiError && error.status === 404) refused(error, MORE_MARKS_FAILED_LINE);
-        else setProblem(MORE_MARKS_FAILED_LINE);
+        if (!current()) return;
+        failed.current = true;
+        if (error instanceof ApiError && error.status === 404) {
+          leaving();
+          refused(error, MORE_MARKS_FAILED_LINE);
+        } else setProblem(MORE_MARKS_FAILED_LINE);
       })
       .finally(() => {
-        asking.current = false;
-        if (alive.current) setPaging(false);
+        if (showing.current === title) asking.current = false;
+        if (current()) setPaging(false);
       });
-  }, [entry.id, next]);
+  }, [entry.id, next, marks]);
+
+  useEffect(() => {
+    if (landing.current === undefined || next) return;
+    const id = landing.current;
+    landing.current = undefined;
+    const mark = id === null ? undefined : Array.from(list.current?.children ?? []).find((item) => (item as HTMLElement).dataset.mark === id);
+    ((mark as HTMLElement | undefined) ?? list.current ?? ref.current)?.focus();
+  }, [next, marks]);
 
   // as the reader nears the end of the highlights, the next page comes without a press; "Show
   // more" stays for keyboards and browsers without IntersectionObserver
@@ -567,7 +600,8 @@ function EntrySheet({
     const button = more.current;
     if (!button || !next || paging || typeof IntersectionObserver === "undefined") return;
     const watch = new IntersectionObserver((seen) => {
-      if (seen.some((item) => item.isIntersecting)) loadMore();
+      // a real observer reports on observe(): after a failure that would ask again without end
+      if (!failed.current && seen.some((item) => item.isIntersecting)) loadMore();
     }, { root: ref.current, rootMargin: "0px 0px 600px 0px" });
     watch.observe(button);
     return () => watch.disconnect();
@@ -688,9 +722,9 @@ function EntrySheet({
             <section className="rh-part" aria-label="Your highlights and notes">
               {/* the count from when the title opened; pages carry none (ADR 0059 addendum) */}
               <h3>Your highlights and notes · {count(detail.marks_next !== undefined ? detail.highlights : detail.marks.length)}</h3>
-              <ol className="rh-marks">
+              <ol ref={list} className="rh-marks" tabIndex={-1}>
                 {marks.map((mark) => (
-                  <li key={mark.id}>
+                  <li key={mark.id} data-mark={mark.id} tabIndex={-1}>
                     {mark.text && <blockquote>{mark.text}</blockquote>}
                     {mark.note && <p className="m-hand rh-note">{mark.note}</p>}
                     <p className="rh-mark-where">
@@ -703,7 +737,16 @@ function EntrySheet({
               </ol>
               {next && (
                 <div className="fl-more">
-                  <Button ref={more} aria-busy={paging} disabled={paging} onClick={loadMore}>
+                  {/* aria-disabled, not disabled: a disabled button drops focus out of the dialog */}
+                  <Button
+                    ref={more}
+                    aria-busy={paging}
+                    aria-disabled={paging}
+                    onClick={() => {
+                      failed.current = false;
+                      loadMore();
+                    }}
+                  >
                     Show more
                   </Button>
                 </div>
@@ -1126,6 +1169,7 @@ export function ReadingHistory({
 
       {picked && (
         <EntrySheet
+          key={picked.id}
           entry={picked}
           onOpen={onOpen}
           hosted={hosted}
