@@ -10,18 +10,28 @@ from __future__ import annotations
 
 import asyncio
 import gzip
+import json
 import os
 import random
 import string
 import time
 import uuid
+from collections import deque
 from datetime import UTC, datetime
 
 import psycopg
 import pytest
 from fastapi.testclient import TestClient
+from starlette.datastructures import UploadFile
 
-from app.history_files import HOSTED_SECONDS, MESSAGES, HistoryFileError, ParsedHistory
+from app.history_files import (
+    HOSTED_MAX_UPLOAD_BYTES,
+    HOSTED_SECONDS,
+    MESSAGES,
+    HistoryFileError,
+    ParsedHistory,
+    too_large_detail,
+)
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.companion import history as companion_history
 from app.hosted.storage import EPUB_MEDIA_TYPE
@@ -29,6 +39,7 @@ from app.hosted.tenant import history as hosted_history
 from app.hosted.tenant import history_parsing
 from app.hosted.tenant.models import OwnerId
 from app.main import create_app
+from tests import history_paging
 from tests.hosted import history_children
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted.test_free_library_postgres import made_up_book, rows
@@ -50,7 +61,8 @@ PASSAGE = "The Beauty of the House is immeasurable; its Kindness infinite."
 CLIPPINGS = ("Piranesi (Clarke, Susanna)\r\n- Your Highlight on Location 62-63 | Added on Friday, "
              f"March 1, 2024 9:13:02 PM\r\n\r\n{PASSAGE}\r\n==========\r\n")
 ROUTES = [("GET", "/api/history"), ("GET", "/api/history/glimpse"),
-          ("GET", "/api/history/{id}"), ("POST", "/api/history/upload"),
+          ("GET", "/api/history/{id}"), ("GET", "/api/history/{id}/marks?after=1." + "0" * 32),
+          ("POST", "/api/history/upload"),
           ("PUT", "/api/history/{id}/book"), ("DELETE", "/api/history/{id}"),
           ("DELETE", "/api/history")]
 
@@ -68,11 +80,9 @@ def history_app(tenant_dsn: str, readers: dict, tmp_path):
 
 @pytest.fixture(autouse=True)
 def fresh_limits():
-    hosted_history._importing.clear()
-    hosted_history._started.clear()
+    fresh_limits_now()
     yield
-    hosted_history._importing.clear()
-    hosted_history._started.clear()
+    fresh_limits_now()
 
 
 def signed(history_app, label: str) -> dict:
@@ -289,9 +299,124 @@ def test_one_upload_at_a_time_thirty_an_hour_and_two_in_the_process(history_app,
     assert (late.status_code, late.json()["detail"]["code"]) == (429, "too_many_imports")
     assert 1 <= int(late.headers["retry-after"]) <= 3600
 
-    hosted_history._importing.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
+    hosted_history._reading.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
     busy = upload(history_app, "b", GOODREADS)
     assert (busy.status_code, busy.json()["detail"]["code"]) == (503, "history_busy")
+
+
+BOUNDARY = "mothli-upload-boundary"
+
+
+def sent_in_chunks(history_app, label, content: bytes, last=None, *,
+                   path="/api/history/upload", media_type="text/csv") -> tuple[int, dict, int]:
+    """``POST path`` (the history upload) straight to the ASGI app, one file part of
+    ``media_type`` in 64 KiB chunks with no Content-Length, as a chunked upload arrives: the
+    answer, and how many chunks the app read. ``label`` None sends no session; ``last`` runs as
+    the last chunk is handed over."""
+    _client, _tokens, app = history_app
+    body = (f'--{BOUNDARY}\r\nContent-Disposition: form-data; name="file"; filename="export"\r\n'
+            f"Content-Type: {media_type}\r\n\r\n").encode() + content + (
+        f"\r\n--{BOUNDARY}--\r\n".encode())
+    chunks = [body[at:at + 65_536] for at in range(0, len(body), 65_536)]
+    headers = {"host": "reader.example",
+               "content-type": f"multipart/form-data; boundary={BOUNDARY}",
+               **(signed(history_app, label) if label else {})}
+    pulled, answer = 0, []
+
+    async def receive():
+        nonlocal pulled
+        if pulled == len(chunks):
+            return {"type": "http.disconnect"}
+        pulled += 1
+        if pulled == len(chunks) and last is not None:
+            last()
+        return {"type": "http.request", "body": chunks[pulled - 1],
+                "more_body": pulled < len(chunks)}
+
+    async def send(message):
+        answer.append(message)
+
+    scope = {"type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1", "method": "POST",
+             "scheme": "https", "path": path, "raw_path": path.encode(),
+             "query_string": b"", "root_path": "", "client": ("127.0.0.1", 50_000),
+             "server": ("reader.example", 443),
+             "headers": [(name.lower().encode(), value.encode()) for name, value in headers.items()]}
+    history_app[0].portal.call(app, scope, receive, send)
+    status = next(message["status"] for message in answer if message["type"] == "http.response.start")
+    said = b"".join(message.get("body", b"") for message in answer
+                    if message["type"] == "http.response.body")
+    return status, json.loads(said), pulled
+
+
+def test_an_upload_is_refused_before_its_body_is_read(history_app, readers, monkeypatch):
+    """Security S3: the body was spooled whole, 8 MiB of it, before the session or any limit was
+    looked at, so anyone could make the process hold files. Now a refusal reads none of it, a
+    body past the limit is read only up to it, and a file still arriving holds no place among
+    the process's ``MAX_IMPORTS``."""
+    big = b"Title,Author\n" + b"x" * (2 * 1024 * 1024)
+    assert sent_in_chunks(history_app, None, big)[::2] == (401, 0)
+
+    a = OwnerId(readers["a"])
+    hosted_history._importing.add(a)
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (429, "already_importing", 0)
+    fresh_limits_now()
+    hosted_history._started[a] = deque([time.monotonic()] * hosted_history.HOURLY_IMPORTS)
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (429, "too_many_imports", 0)
+    fresh_limits_now()
+    hosted_history._reading.update({OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())})
+    status, said, pulled = sent_in_chunks(history_app, "a", big)
+    assert (status, said["detail"]["code"], pulled) == (503, "history_busy", 0)
+    fresh_limits_now()
+    monkeypatch.setattr(history_app[2].state.settings, "hosted_history_import", False)
+    assert sent_in_chunks(history_app, "a", big)[::2] == (404, 0)
+    monkeypatch.setattr(history_app[2].state.settings, "hosted_history_import", True)
+
+    # No Content-Length to go by: the count stops it at the limit, short of the rest.
+    status, said, pulled = sent_in_chunks(history_app, "a", b"Title,Author\n" + b"x" * (
+        HOSTED_MAX_UPLOAD_BYTES + 1024 * 1024))
+    assert (status, said) == (413, {"detail": too_large_detail(HOSTED_MAX_UPLOAD_BYTES)})
+    assert pulled == (HOSTED_MAX_UPLOAD_BYTES + 64 * 1024) // 65_536 + 1
+
+    # While it arrives the reader is in flight, so a second is refused, but holds no place yet.
+    seen = []
+    original = hosted_history.read_upload
+
+    async def watched(request, cap, before_reading):
+        seen.append((a in hosted_history._importing, set(hosted_history._reading)))
+        return await original(request, cap, before_reading)
+    monkeypatch.setattr(hosted_history, "read_upload", watched)
+    status, said, pulled = sent_in_chunks(history_app, "a", GOODREADS.encode())
+    assert (status, said["books_added"], pulled, seen) == (200, 2, 1, [(True, set())])
+    assert not hosted_history._importing and not hosted_history._reading
+
+
+def test_a_file_that_arrives_while_the_places_are_taken_is_never_read_into_memory(
+        history_app, readers, monkeypatch):
+    """Security R2W-1: the place among ``MAX_IMPORTS`` was taken after the file had been read
+    into memory, so readers whose files all arrived at once each held a whole file before most
+    were refused. The place is now taken once the file is spooled to disk and before it is read:
+    a file refused then is never read, and the try is not counted against the reader's hour."""
+    reads = []
+    original = UploadFile.read
+
+    async def counted(self, size=-1):
+        reads.append(size)
+        return await original(self, size)
+    monkeypatch.setattr(UploadFile, "read", counted)
+    others = {OwnerId(uuid.uuid4()), OwnerId(uuid.uuid4())}
+    status, said, pulled = sent_in_chunks(
+        history_app, "a", GOODREADS.encode() + b"x" * (3 * 65_536),
+        last=lambda: hosted_history._reading.update(others))
+    assert (status, said["detail"]["code"], pulled) == (503, "history_busy", 4)
+    assert reads == []
+    assert hosted_history._reading == others and not hosted_history._importing
+    assert not hosted_history._started[OwnerId(readers["a"])]
+
+    hosted_history._reading.clear()
+    assert upload(history_app, "a", GOODREADS).status_code == 200
+    assert len(reads) == 1 and len(hosted_history._started[OwnerId(readers["a"])]) == 1
 
 
 def test_what_does_not_fit_the_readers_room_is_skipped_and_counted(history_app, monkeypatch):
@@ -459,6 +584,7 @@ def refusal_of(response) -> tuple[int, str]:
 
 def fresh_limits_now() -> None:
     hosted_history._importing.clear()
+    hosted_history._reading.clear()
     hosted_history._started.clear()
 
 
@@ -514,3 +640,74 @@ def test_a_review_left_out_for_room_is_counted_and_lists_skip_counting_marks(
     assert sorted(entry["highlights"] for entry in whole) == [0, 1]
     assert [entry["id"] for entry in store.page(offset=1, limit=1)["entries"]] == [whole[1]["id"]]
     assert store.page(offset=1, limit=1)["entries"][0]["highlights"] == whole[1]["highlights"]
+
+
+# ---- a title's highlights in pages (ADR 0059 addendum, 2026-12-10): the contract in
+# tests/history_paging.py, which local mode passes too ---------------------------------------------
+
+def reader_a(history_app):
+    def get(path):
+        return call(history_app, "a", "GET", path)
+
+    def sent(text):
+        return upload(history_app, "a", text)
+    return get, sent
+
+
+def test_without_marks_limit_a_title_is_answered_byte_for_byte_as_before_pages(history_app):
+    entry_id, body = history_paging.old_form(*reader_a(history_app))
+    assert body.decode() == history_paging.OLD_FORM_ANSWER.format(entry_id=entry_id)
+
+
+def test_following_next_walks_a_titles_marks_in_the_old_lists_order(history_app):
+    get, sent = reader_a(history_app)
+    history_paging.the_walk_returns_the_full_list(get, sent)
+    entry = history_paging.entry_titled(get)["id"]
+    following = get(f"/api/history/{entry}?marks_limit=1").json()["marks_next"]
+    assert get(f"/api/history/{entry}/marks?after={following}").headers["cache-control"] == (
+        "private, no-store")
+
+
+def test_a_title_with_no_marks_opens_with_no_next(history_app):
+    history_paging.a_title_with_no_marks_has_no_next(*reader_a(history_app))
+
+
+def test_a_malformed_cursor_is_refused_and_one_from_elsewhere_is_unknown(history_app):
+    history_paging.refusals(*reader_a(history_app))
+
+
+def test_an_import_or_a_forget_between_pages(history_app):
+    history_paging.changes_during_a_walk(
+        *reader_a(history_app),
+        lambda entry_id: call(history_app, "a", "DELETE", f"/api/history/{entry_id}"))
+
+
+def test_after_a_first_import_a_cursor_is_found_by_one_probe_of_the_fingerprint_index(
+        history_app, readers, database):
+    """Performance R2-N1: before autovacuum had analyzed history_marks, a page's cursor read the
+    title's marks with the fingerprint as a filter. The import's refresh now covers the marks
+    (migration 0056), so right after a reader's first import the anchor is a unique probe."""
+    get, sent = reader_a(history_app)
+    sent(history_paging.readwise([(f"Passage {number}", None, number) for number in range(400)]))
+    entry = history_paging.entry_titled(get)["id"]
+    following = get(f"/api/history/{entry}?marks_limit=50").json()["marks_next"]
+    with psycopg.connect(database) as conn:
+        assert conn.execute("SELECT reltuples FROM pg_class WHERE oid = 'history_marks'::regclass"
+                            ).fetchone()[0] >= 400
+        plan = conn.execute(
+            "EXPLAIN (FORMAT JSON) SELECT mark.entry_id, mark.position, mark.mark_id"
+            " FROM history_entries AS entry JOIN history_marks AS mark"
+            "   ON (mark.owner_id, mark.entry_id) = (entry.owner_id, entry.entry_id)"
+            " WHERE entry.owner_id = %s AND entry.public_id = %s AND mark.owner_id = %s"
+            "   AND mark.fingerprint = %s",
+            (readers["a"], entry, readers["a"], following[2:])).fetchone()[0]
+    assert "history_marks_owner_id_entry_id_fingerprint_key" in json.dumps(plan)
+
+
+def test_naming_the_readers_copy_answers_the_lists_entry(history_app):
+    def link(entry_id):
+        book = call(history_app, "a", "POST", "/api/books",
+                    files={"file": ("mine.epub", made_up_book(), EPUB_MEDIA_TYPE)}).json()["id"]
+        return call(history_app, "a", "PUT", f"/api/history/{entry_id}/book",
+                    json={"book_id": book})
+    history_paging.linking_answers_the_lists_entry(*reader_a(history_app), link)

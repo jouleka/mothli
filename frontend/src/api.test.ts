@@ -608,11 +608,14 @@ describe("Reading history (ADR 0059)", () => {
     const fetch = vi.spyOn(globalThis, "fetch").mockImplementation(async () =>
       new Response(JSON.stringify({}), { status: 200, headers: { "content-type": "application/json" } }));
     await api.historyEntry("a/b?c");
+    await api.historyMarks("a/b?c", "1.x&y");
     await api.setHistoryBook("a/b?c", "bk1");
     fetch.mockResolvedValueOnce(new Response(null, { status: 204 }));
     await api.forgetHistory("a/b?c");
     expect(fetch.mock.calls.map((call) => call[0])).toEqual([
-      "/api/history/a%2Fb%3Fc", "/api/history/a%2Fb%3Fc/book", "/api/history/a%2Fb%3Fc",
+      // a title's first page of highlights, then the next by its cursor (ADR 0059 addendum)
+      "/api/history/a%2Fb%3Fc?marks_limit=50", "/api/history/a%2Fb%3Fc/marks?after=1.x%26y&limit=50",
+      "/api/history/a%2Fb%3Fc/book", "/api/history/a%2Fb%3Fc",
     ]);
   });
 });

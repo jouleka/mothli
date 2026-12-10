@@ -1,4 +1,4 @@
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { act, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
@@ -8,6 +8,7 @@ import { ReadingHistory } from "./ReadingHistory";
 const mocks = vi.hoisted(() => ({
   history: vi.fn(),
   historyEntry: vi.fn(),
+  historyMarks: vi.fn(),
   uploadHistory: vi.fn(),
   forgetHistory: vi.fn(),
   addClassic: vi.fn(),
@@ -84,6 +85,7 @@ const counted = (source: string, books: number, highlights: number, added = { bo
 const refusal = (status: number, code: string, message: string) => new ApiError(message, status, code);
 
 beforeEach(() => {
+  mocks.historyMarks.mockReset().mockResolvedValue({ marks: [], next: null });
   mocks.history.mockReset().mockResolvedValue(nothing);
   mocks.historyEntry.mockReset().mockResolvedValue(detail);
   mocks.uploadHistory.mockReset().mockResolvedValue(counted("goodreads", 2, 0));
@@ -456,7 +458,7 @@ describe("Your reading history", () => {
     const greeting = screen.getByText("Something you once underlined").closest("figure") as HTMLElement;
     await user.click(within(greeting).getByRole("button", { name: "Pride and Prejudice, Jane Austen" }));
     expect(await screen.findByRole("dialog", { name: "Pride and Prejudice" })).toBeTruthy();
-    expect(mocks.historyEntry).toHaveBeenCalledWith("1");
+    expect(mocks.historyEntry).toHaveBeenCalledWith("1", 50);
   });
 
   test("finished books sit under the year they were finished", async () => {
@@ -592,11 +594,20 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
   });
 
   // Catches: a reader left on a broken page after the history is switched off.
-  test("a 404 from the history returns to the shelf; local shows its retry instead", async () => {
+  // W4: the reader is told, in one line, and goes back when they choose.
+  test("a 404 from the history says it is switched off, with the way back; local shows its retry instead", async () => {
+    const user = userEvent.setup();
     mocks.history.mockRejectedValue(new ApiError("Not Found", 404));
     const onBack = vi.fn();
     const hosted = render(<ReadingHistory onBack={onBack} onOpen={() => {}} hosted />);
-    await waitFor(() => expect(onBack).toHaveBeenCalledTimes(1));
+    expect((await screen.findByRole("alert")).textContent).toContain("Reading history is switched off for now.");
+    expect(screen.queryByText("Couldn’t reach your reading history just now.")).toBeNull();
+    expect(screen.queryByRole("heading", { name: "Where have you been reading?" })).toBeNull();
+    expect(onBack).not.toHaveBeenCalled();
+    // what had focus went with the screen: the way back takes it
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole("button", { name: "Back to your books" })));
+    await user.click(screen.getByRole("button", { name: "Back to your books" }));
+    expect(onBack).toHaveBeenCalledTimes(1);
     hosted.unmount();
 
     const local = vi.fn();
@@ -631,6 +642,356 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     for (const element of container.querySelectorAll("[src], [href]")) {
       expect(element.getAttribute("src") ?? element.getAttribute("href")).not.toMatch(/javascript:|alert|onerror/);
     }
-    expect(mocks.historyEntry).toHaveBeenCalledWith(hostile.id);
+    expect(mocks.historyEntry).toHaveBeenCalledWith(hostile.id, 50);
+  });
+});
+
+describe("A title's highlights come in pages (ADR 0059 addendum)", () => {
+  const mark = (id: string, text = `Passage ${id}`) => ({ id, text, note: null, location: null, made_at: null, source: "kindle" });
+  const paged = (marks: ReturnType<typeof mark>[], next: string | null, highlights = 120) => ({
+    ...austen, highlights, review: null, isbn: null, marks, marks_next: next,
+  });
+  async function openAusten(user: ReturnType<typeof userEvent.setup>, props: { hosted?: boolean } = {}) {
+    mocks.history.mockResolvedValue(full);
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} {...props} />);
+    await user.click(await screen.findByRole("button", { name: AUSTEN_CARD }));
+    return screen.getByRole("dialog", { name: "Pride and Prejudice" });
+  }
+  // the one problem line sits under the highlights, after the last one, where the reader is
+  const saidUnderTheList = (sheet: HTMLElement) => {
+    const lines = within(sheet).getAllByRole("alert");
+    expect(lines).toHaveLength(1);
+    const highlights = within(sheet).getByRole("region", { name: "Your highlights and notes" });
+    expect(highlights.contains(lines[0])).toBe(true);
+    expect(highlights.querySelector(".rh-marks")!.compareDocumentPosition(lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  };
+  const shown = (sheet: HTMLElement) => Array.from(sheet.querySelectorAll(".rh-marks blockquote")).map((quote) => quote.textContent);
+
+  test("the first page, then the next ones by cursor, one at a time and never a mark twice", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a"), mark("b")], "1.b"));
+    let answer!: (page: unknown) => void;
+    mocks.historyMarks
+      .mockImplementationOnce(() => new Promise((resolve) => { answer = resolve; }))
+      .mockResolvedValueOnce({ marks: [mark("d")], next: null });
+    const sheet = await openAusten(user);
+    expect(await within(sheet).findByText("Passage a")).toBeTruthy();
+    expect(mocks.historyEntry).toHaveBeenCalledWith("1", 50);
+    // the heading counts the whole title, from when it opened, not the marks shown so far
+    expect(within(sheet).getByRole("heading", { name: "Your highlights and notes · 120" })).toBeTruthy();
+    const more = within(sheet).getByRole("button", { name: "Show more" });
+    await user.click(more);
+    await user.click(more);
+    expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+    expect(mocks.historyMarks).toHaveBeenCalledWith("1", "1.b", 50);
+    // a re-import mid-walk: the server may send a mark already shown; it shows once
+    answer({ marks: [mark("b"), mark("c")], next: "1.c" });
+    await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
+    await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+    expect(mocks.historyMarks).toHaveBeenLastCalledWith("1", "1.c", 50);
+    await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c", "Passage d"]));
+    // next is null: the end, whatever the count says
+    expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
+    expect(within(sheet).getByRole("heading", { name: "Your highlights and notes · 120" })).toBeTruthy();
+  });
+
+  test("nearing the end of the highlights brings the next page without a press", async () => {
+    const user = userEvent.setup();
+    const watched: { callback: IntersectionObserverCallback; target?: Element }[] = [];
+    vi.stubGlobal("IntersectionObserver", class {
+      entry: { callback: IntersectionObserverCallback; target?: Element };
+      constructor(callback: IntersectionObserverCallback) {
+        this.entry = { callback };
+        watched.push(this.entry);
+      }
+      observe(target: Element) { this.entry.target = target; }
+      disconnect() {}
+    });
+    try {
+      mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+      mocks.historyMarks.mockResolvedValueOnce({ marks: [mark("b")], next: null });
+      const sheet = await openAusten(user);
+      await within(sheet).findByText("Passage a");
+      const watching = watched.at(-1)!;
+      expect(watching.target?.textContent).toBe("Show more");
+      act(() => watching.callback([{ isIntersecting: true } as IntersectionObserverEntry], {} as IntersectionObserver));
+      expect(await within(sheet).findByText("Passage b")).toBeTruthy();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // A real observer reports the target's state as soon as it is observed, and the sheet re-creates
+  // its observer after each page; this one does the same, after a tick, until disconnected.
+  function reportingObserver() {
+    const made: unknown[] = [];
+    vi.stubGlobal("IntersectionObserver", class {
+      callback: IntersectionObserverCallback;
+      gone = false;
+      constructor(callback: IntersectionObserverCallback) {
+        this.callback = callback;
+        made.push(this);
+      }
+      observe(target: Element) {
+        setTimeout(() => {
+          if (!this.gone) this.callback([{ isIntersecting: true, target } as unknown as IntersectionObserverEntry], this as unknown as IntersectionObserver);
+        });
+      }
+      disconnect() { this.gone = true; }
+    });
+    return made;
+  }
+  const tick = () => act(() => new Promise((resolve) => setTimeout(resolve, 20)));
+
+  // Catches (F-S1): a failing page asked again without end while "Show more" is in view.
+  test("a failed page is asked again only when the reader presses Show more", async () => {
+    const user = userEvent.setup();
+    reportingObserver();
+    try {
+      mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+      mocks.historyMarks.mockRejectedValue(new TypeError("Failed to fetch"));
+      const sheet = await openAusten(user);
+      expect((await within(sheet).findByRole("alert")).textContent).toBe("Couldn’t load more highlights. Try again.");
+      for (let i = 0; i < 5; i += 1) await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+      await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+      for (let i = 0; i < 5; i += 1) await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(2);
+      // once a page comes, nearing the end brings the next one again
+      mocks.historyMarks.mockResolvedValueOnce({ marks: [mark("b")], next: "1.b" }).mockResolvedValueOnce({ marks: [mark("c")], next: null });
+      await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+      await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(4);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // Catches: the watcher and a press both asking while a page is on its way (the in-flight guard
+  // alone: the button stays pressable while loading, so it keeps focus).
+  test("the watcher and a press together ask for one page", async () => {
+    const user = userEvent.setup();
+    reportingObserver();
+    try {
+      let answer!: (page: unknown) => void;
+      mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+      mocks.historyMarks.mockImplementationOnce(() => new Promise((resolve) => { answer = resolve; }));
+      const sheet = await openAusten(user);
+      await waitFor(() => expect(mocks.historyMarks).toHaveBeenCalledTimes(1));
+      const more = within(sheet).getByRole("button", { name: "Show more" });
+      expect(more.getAttribute("aria-disabled")).toBe("true");
+      await user.click(more);
+      await tick();
+      expect(mocks.historyMarks).toHaveBeenCalledTimes(1);
+      expect(document.activeElement).toBe(more);
+      answer({ marks: [mark("b")], next: null });
+      await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b"]));
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // Catches (F-S3): the last page taking the focused button away and focus with it.
+  test("after the last page, focus moves from Show more to the first new highlight", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockResolvedValueOnce({ marks: [mark("a"), mark("b"), mark("c")], next: null });
+    const sheet = await openAusten(user);
+    within(sheet).getByRole("button", { name: "Show more" }).focus();
+    await user.keyboard("{Enter}");
+    await waitFor(() => expect(shown(sheet)).toEqual(["Passage a", "Passage b", "Passage c"]));
+    expect(document.activeElement).toBe(within(sheet).getByText("Passage b").closest("li"));
+    // and Tab goes on from there, not back to the top of the sheet
+    await user.tab();
+    expect(document.activeElement).toBe(within(sheet).getByRole("button", { name: "Remove from my history" }));
+  });
+
+  // Catches: a page that comes after the sheet closed acting on the screen behind it.
+  test("a page that comes after the sheet closed is dropped", async () => {
+    const user = userEvent.setup();
+    let refuse!: (error: unknown) => void;
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockImplementationOnce(() => new Promise((_, reject) => { refuse = reject; }));
+    const sheet = await openAusten(user, { hosted: true });
+    await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
+    await user.click(within(sheet).getByRole("button", { name: "Close" }));
+    await act(async () => refuse(new ApiError("Not Found", 404)));
+    await tick();
+    expect(screen.queryByRole("alert")).toBeNull();
+    expect(screen.getByRole("button", { name: AUSTEN_CARD })).toBeTruthy();
+  });
+
+  // Catches (F-S2): one title's highlights or cursor landing in another title's sheet.
+  test("opening another title while a page is on its way never mixes the two", async () => {
+    const user = userEvent.setup();
+    let austenPage!: (page: unknown) => void;
+    let hugoDetail!: (found: unknown) => void;
+    mocks.historyEntry.mockImplementation((id: string) =>
+      id === "1" ? Promise.resolve(paged([mark("a")], "1.a")) : new Promise((resolve) => { hugoDetail = resolve; }));
+    mocks.historyMarks.mockImplementationOnce(() => new Promise((resolve) => { austenPage = resolve; }));
+    const austenSheet = await openAusten(user);
+    await user.click(await within(austenSheet).findByRole("button", { name: "Show more" }));
+    // a pointer can still reach the cards behind the scrim
+    await user.click(screen.getByRole("button", { name: HUGO_CARD }));
+    const sheet = screen.getByRole("dialog", { name: "The Seven Husbands of Evelyn Hugo" });
+    expect(shown(sheet)).toEqual([]);
+    await act(async () => hugoDetail({ ...hugo, highlights: 2, review: null, isbn: null, marks: [mark("h")], marks_next: "1.h" }));
+    await act(async () => austenPage({ marks: [mark("b")], next: "1.b" }));
+    await tick();
+    expect(shown(sheet)).toEqual(["Passage h"]);
+    await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+    expect(mocks.historyMarks).toHaveBeenLastCalledWith("2", "1.h", 50);
+  });
+
+  test("Tab stays inside the sheet", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    const sheet = await openAusten(user);
+    await within(sheet).findByText("Passage a");
+    const close = within(sheet).getByRole("button", { name: "Close" });
+    const last = within(sheet).getByRole("button", { name: "Remove from my history" });
+    last.focus();
+    await user.tab();
+    expect(document.activeElement).toBe(close);
+    await user.tab({ shift: true });
+    expect(document.activeElement).toBe(last);
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: AUSTEN_CARD }));
+  });
+
+  // Catches: a client that expects a cursor from a server that answers every mark at once.
+  test("an older server's answer, every mark and no cursor, shows them all with no Show more", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue({ ...austen, highlights: 1, review: null, isbn: null, marks: [mark("0"), mark("1"), mark("2")] });
+    const sheet = await openAusten(user);
+    await waitFor(() => expect(shown(sheet)).toEqual(["Passage 0", "Passage 1", "Passage 2"]));
+    expect(within(sheet).getByRole("heading", { name: "Your highlights and notes · 3" })).toBeTruthy();
+    expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
+    expect(mocks.historyMarks).not.toHaveBeenCalled();
+  });
+
+  test("a page that fails says so and keeps the button to try again", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockRejectedValueOnce(new TypeError("Failed to fetch")).mockResolvedValueOnce({ marks: [mark("b")], next: null });
+    const sheet = await openAusten(user);
+    await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("Couldn’t load more highlights. Try again.");
+    // said where the reader is, under the highlights and above the button, and said once
+    saidUnderTheList(sheet);
+    await user.click(within(sheet).getByRole("button", { name: "Show more" }));
+    expect(await within(sheet).findByText("Passage b")).toBeTruthy();
+    expect(within(sheet).queryByRole("alert")).toBeNull();
+  });
+
+  // Catches: a title forgotten in another tab mid-walk leaving a button that can only fail.
+  test("a title forgotten mid-walk says so and stops", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockRejectedValueOnce(new ApiError("unknown title", 404));
+    const sheet = await openAusten(user);
+    await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("This title is no longer in your reading history.");
+    saidUnderTheList(sheet);
+    expect(within(sheet).queryByRole("button", { name: "Show more" })).toBeNull();
+    expect(within(sheet).getByText("Passage a")).toBeTruthy();
+    // nothing is left to add or remove
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    // the pressed button went; focus stays in the dialog, on the list
+    expect(document.activeElement).toBe(sheet.querySelector(".rh-marks"));
+    // and with no stop after the list, Tab wraps inside the sheet
+    await user.tab();
+    expect(document.activeElement).toBe(within(sheet).getByRole("button", { name: "Close" }));
+  });
+
+  // W4, in the sheet: the history switched off while a title is open.
+  test("switched off while a title is open: one line in the sheet, and the screen says it too", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockRejectedValueOnce(new ApiError("Not Found", 404));
+    const sheet = await openAusten(user, { hosted: true });
+    await user.click(await within(sheet).findByRole("button", { name: "Show more" }));
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("Reading history is switched off for now.");
+    saidUnderTheList(sheet);
+    // said once: the screen behind holds its line until the sheet closes
+    expect(screen.getAllByRole("alert")).toHaveLength(1);
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    await user.click(within(sheet).getByRole("button", { name: "Close" }));
+    expect((await screen.findByRole("alert")).textContent).toContain("Reading history is switched off for now.");
+    // the card that opened the sheet is gone; focus lands on the way back, not on the page
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole("button", { name: "Back to your books" })));
+  });
+
+  test("a title whose details come back 404 in hosted says the history is switched off", async () => {
+    const user = userEvent.setup();
+    mocks.historyEntry.mockRejectedValue(new ApiError("Not Found", 404));
+    const sheet = await openAusten(user, { hosted: true });
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("Reading history is switched off for now.");
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+  });
+
+  // Catches (R2F-N3): the focused "Add…" or "Remove…" going with the title, and focus with it.
+  test("focus on an action that goes with the title stays in the sheet", async () => {
+    const user = userEvent.setup();
+    let refuse!: (error: unknown) => void;
+    mocks.historyEntry.mockImplementationOnce(() => new Promise((_, reject) => { refuse = reject; }));
+    const sheet = await openAusten(user);
+    within(sheet).getByRole("button", { name: "Add it free" }).focus();
+    await act(async () => refuse(new ApiError("unknown title", 404)));
+    expect(within(sheet).queryByRole("button", { name: "Add it free" })).toBeNull();
+    expect(document.activeElement).toBe(sheet);
+    await user.click(within(sheet).getByRole("button", { name: "Close" }));
+
+    // and with highlights shown, on them
+    mocks.historyEntry.mockResolvedValue(paged([mark("a")], "1.a"));
+    mocks.historyMarks.mockRejectedValueOnce(new ApiError("unknown title", 404));
+    await user.click(screen.getByRole("button", { name: AUSTEN_CARD }));
+    const again = screen.getByRole("dialog");
+    const more = await within(again).findByRole("button", { name: "Show more" });
+    const remove = within(again).getByRole("button", { name: "Remove from my history" });
+    act(() => more.click());
+    remove.focus();
+    await within(again).findByRole("alert");
+    expect(within(again).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    expect(document.activeElement).toBe(again.querySelector(".rh-marks"));
+  });
+
+  test("a title gone from the history still opens the copy on your shelf", async () => {
+    const user = userEvent.setup();
+    mocks.history.mockResolvedValue({ ...full, entries: [{ ...austen, book_id: "bk1" }, hugo] });
+    mocks.historyEntry.mockRejectedValue(new ApiError("unknown title", 404));
+    const onOpen = vi.fn();
+    render(<ReadingHistory onBack={() => {}} onOpen={onOpen} />);
+    await user.click(await screen.findByRole("button", { name: /^Pride and Prejudice/ }));
+    const sheet = screen.getByRole("dialog");
+    expect((await within(sheet).findByRole("alert")).textContent).toBe("This title is no longer in your reading history.");
+    expect(within(sheet).queryByRole("button", { name: "Remove from my history" })).toBeNull();
+    await user.click(within(sheet).getByRole("button", { name: "Read it again" }));
+    expect(onOpen).toHaveBeenCalledWith("bk1");
+  });
+
+  // Catches: the PUT answer (the list's entry, no marks) wiping the sheet's highlights.
+  test("adding your own copy updates the list's entry and keeps the sheet's highlights", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    mocks.history.mockResolvedValue(full);
+    mocks.historyEntry.mockResolvedValue({ ...hugo, highlights: 2, review: "Loved it.", isbn: null, marks: [mark("a")], marks_next: "1.a" });
+    mocks.importBook.mockResolvedValue({ book_id: "bkhugo" });
+    mocks.setHistoryBook.mockResolvedValue({ ...hugo, highlights: 2, book_id: "bkhugo" });
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    await user.click(await screen.findByRole("button", { name: HUGO_CARD }));
+    const sheet = screen.getByRole("dialog");
+    await within(sheet).findByText("Passage a");
+    await user.upload(within(sheet).getByLabelText("Choose your copy of The Seven Husbands of Evelyn Hugo"),
+      new File(["PK"], "hugo.epub", { type: "application/epub+zip" }));
+    expect(await within(sheet).findByRole("button", { name: "Start reading" })).toBeTruthy();
+    expect(within(sheet).getByText("Passage a")).toBeTruthy();
+    expect(within(sheet).getByText("Loved it.")).toBeTruthy();
+    expect(within(sheet).getByRole("button", { name: "Show more" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "The Seven Husbands of Evelyn Hugo, Taylor Jenkins Reid, Want to read, 2 highlights, On your shelf" })).toBeTruthy();
   });
 });

@@ -11,20 +11,26 @@ any upload; nothing fetched is kept for, or shared with, another reader.
 
 Fenced in further than locally: one fetch in flight per reader and ``MAX_FETCHES`` in this
 process; a full shelf, or a book already on it, is refused before anything is fetched; the whole
-fetch has a deadline (``FETCH_SECONDS``) beside the per-step timeouts; and no proxy from the
+fetch has a deadline (``FETCH_SECONDS``), of which the mirror gets a share (``MIRROR_SECONDS``),
+beside the per-step timeouts; and no proxy from the
 environment is used. On-demand cover fetches and cached images are scoped to the reader.
 """
 
 from __future__ import annotations
 
 import asyncio
+import contextlib
+import socket
+import threading
 import time
 import uuid
+from urllib.parse import urlsplit
 
 import httpx
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 
 from app.classics import (
+    _DOWNLOAD_URLS,
     _TIMEOUT,
     _USER_AGENT,
     MAX_PAGE,
@@ -54,7 +60,18 @@ from app.hosted.tenant.models import AlreadyOnShelfError, OwnerId
 
 router = APIRouter(prefix="/api/classics", tags=["hosted-library"])
 
-FETCH_SECONDS = 120.0
+# The whole add must answer before the proxies in front give up on it: Cloudflare answers 524 to a
+# request with no reply after 100 s, Caddy 504 after 2 minutes (deploy/Caddyfile), and either way
+# the reader would see a gateway error, not this module's line. Storing the book comes after:
+# 0.5-0.9 s for Little Women's 16.9 MB on this stack's filesystem storage (measured 10 Dec 2026),
+# so 80 s of fetching leaves more than 15 s to spare. The fetch ends at its deadline even in the
+# middle of a wait on the network (``_Deadline``'s watchdog): no read timeout is added to it.
+FETCH_SECONDS = 80.0
+# The mirror's share of it, after which the rest goes to the main site. Measured on 10 Dec 2026:
+# the mirror sent Little Women (37106, 16.9 MB with its pictures) at 43-71 KB/s, about 5 minutes,
+# while the main site sent the same file in 2.5 s; a book that size never arrived in time.
+MIRROR_SECONDS = 40.0
+_MIRROR = urlsplit(_DOWNLOAD_URLS[0]).hostname
 MAX_FETCHES = 4
 # Readers with a fetch in flight in this process. Touched only on the event loop, so the check
 # and the add below are one step.
@@ -257,36 +274,117 @@ def _transport() -> httpx.BaseTransport:
 
 
 class _Deadline(httpx.BaseTransport):
-    """One whole fetch, every hop and every chunk, must finish within ``seconds``."""
+    """One whole fetch, every hop and every chunk, must finish within ``seconds``. The mirror's
+    requests must also finish within ``mirror_seconds`` of the first of them, redirects included:
+    a mirror that sends slowly would otherwise spend the whole deadline, and ``fetch_classic``
+    would never try the main site. Running out of either is a timeout, which sends
+    ``fetch_classic`` on to its next address.
 
-    def __init__(self, inner: httpx.BaseTransport, seconds: float) -> None:
+    Cutting each request's timeouts to the time left bounds its connect, its write and its wait
+    for the headers, but not its body: httpcore reads the body's read timeout once, as the body
+    starts, so a stall late in the body would wait out the whole read timeout (30 s) past the
+    deadline. So a watchdog shuts down the host's connections when the time runs out, which ends
+    whatever wait is under way at once."""
+
+    def __init__(self, inner: httpx.BaseTransport, seconds: float,
+                 mirror_seconds: float | None = None) -> None:
         self._inner, self._until = inner, time.monotonic() + seconds
-
-    def _check(self) -> None:
-        if time.monotonic() > self._until:
-            raise httpx.ReadTimeout("the fetch took too long")
+        self._mirror_seconds, self._mirror_until = mirror_seconds, None
+        # A duplicate of every connection's socket this fetch opened, by host (a later request to
+        # the same host may reuse one without opening it again). Taken as the connection opens,
+        # so it reaches the connection while its TLS handshake waits too, and closed with the
+        # fetch.
+        self._opened: dict[str, list[socket.socket]] = {}
 
     def handle_request(self, request: httpx.Request) -> httpx.Response:
-        self._check()
-        response = self._inner.handle_request(request)
+        host, until = request.url.host, self._until
+        if self._mirror_seconds is not None and host == _MIRROR:
+            if self._mirror_until is None:
+                self._mirror_until = time.monotonic() + self._mirror_seconds
+            until = min(until, self._mirror_until)
+        left = until - time.monotonic()
+        if left <= 0:
+            raise httpx.ReadTimeout("the fetch took too long")
+        own = request.extensions.get("timeout") or {}
+        request.extensions["timeout"] = {
+            step: left if own.get(step) is None else min(own[step], left)
+            for step in ("connect", "read", "write", "pool")}
+        opened = self._opened.setdefault(host, [])
+
+        def trace(event: str, info: dict) -> None:
+            if event == "connection.connect_tcp.complete":
+                sock = info["return_value"].get_extra_info("socket")
+                if sock is not None:
+                    opened.append(sock.dup())
+        request.extensions["trace"] = trace
+        watchdog = _Watchdog(left, opened)
+        try:
+            response = self._inner.handle_request(request)
+        except Exception as exc:
+            watchdog.stop()
+            if watchdog.fired.is_set():
+                raise httpx.ReadTimeout("the fetch took too long") from exc
+            raise
         return httpx.Response(response.status_code, headers=response.headers,
-                              stream=_Timed(response.stream, self._check),
+                              stream=_Timed(response.stream, watchdog),
                               extensions=response.extensions)
 
     def close(self) -> None:
+        for sockets in self._opened.values():
+            for sock in sockets:
+                sock.close()
         self._inner.close()
 
 
+class _Watchdog:
+    """After ``seconds``, shut down every connection ``opened`` holds a socket of: a read blocked
+    on one returns at once, as a broken connection, which ``_Timed`` and ``_Deadline`` report as
+    the timeout it is. A shutdown, not a close, because only a shutdown wakes a read already
+    blocked in another thread, and it acts on the connection, whichever socket names it."""
+
+    def __init__(self, seconds: float, opened: list[socket.socket]) -> None:
+        self.fired = threading.Event()
+        self._opened = opened
+        self._timer = threading.Timer(seconds, self._fire)
+        self._timer.daemon = True
+        self._timer.start()
+
+    def _fire(self) -> None:
+        self.fired.set()
+        for sock in self._opened:
+            with contextlib.suppress(OSError):
+                sock.shutdown(socket.SHUT_RDWR)
+
+    def stop(self) -> None:
+        self._timer.cancel()
+
+
 class _Timed(httpx.SyncByteStream):
-    def __init__(self, inner, check) -> None:
-        self._inner, self._check = inner, check
+    """The body, ended as a timeout once the watchdog has fired."""
+
+    def __init__(self, inner, watchdog: _Watchdog) -> None:
+        self._inner, self._watchdog = inner, watchdog
 
     def __iter__(self):
-        for chunk in self._inner:
-            self._check()
-            yield chunk
+        fired = self._watchdog.fired
+        try:
+            for chunk in self._inner:
+                if fired.is_set():
+                    raise httpx.ReadTimeout("the fetch took too long")
+                yield chunk
+            # A body that ends when the connection closes ends normally at the shutdown too: it
+            # is cut short all the same.
+            if fired.is_set():
+                raise httpx.ReadTimeout("the fetch took too long")
+        except Exception as exc:
+            if fired.is_set() and not isinstance(exc, httpx.ReadTimeout):
+                raise httpx.ReadTimeout("the fetch took too long") from exc
+            raise
+        finally:
+            self._watchdog.stop()
 
     def close(self) -> None:
+        self._watchdog.stop()
         close = getattr(self._inner, "close", None)
         if close is not None:
             close()
@@ -301,8 +399,8 @@ def _download_cover(entry):
 def _download(entry: dict, max_bytes: int) -> bytes:
     """``fetch_classic`` on a client of our own: no redirects followed by the client itself (the
     local module follows them only within its allowed hosts), no proxy from the environment, the
-    local per-step timeouts and a deadline for the whole fetch."""
-    with httpx.Client(transport=_Deadline(_transport(), FETCH_SECONDS), timeout=_TIMEOUT,
-                      follow_redirects=False, trust_env=False,
+    local per-step timeouts, a deadline for the whole fetch and the mirror's share of it."""
+    with httpx.Client(transport=_Deadline(_transport(), FETCH_SECONDS, MIRROR_SECONDS),
+                      timeout=_TIMEOUT, follow_redirects=False, trust_env=False,
                       headers={"user-agent": _USER_AGENT}) as client:
         return fetch_classic(entry, max_bytes=max_bytes, client=client)

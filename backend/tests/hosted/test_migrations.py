@@ -1409,7 +1409,8 @@ _PLANS_TO_CHECK = "paddle_plans_to_check(integer)"
 # and the list of store subscriptions the regular check asks the stores about.
 _STORE_HOLDERS = "store_purchase_holders(text,text,uuid)"
 _STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
-# 0055 (ADR 0059): the import's refresh of the planner's numbers for history_entries.
+# 0055 (ADR 0059): the import's refresh of the planner's numbers for history_entries, and from
+# 0056 for history_marks too.
 _HISTORY_REFRESH = "history_statistics_refresh()"
 _LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
                    _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}

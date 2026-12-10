@@ -25,8 +25,10 @@ admin_dsn = m0045.admin_dsn
 database = m0045.database          # an empty database: each test applies what it needs
 
 READING_HISTORY = 55
+MARKS_STATISTICS = 56
 TABLES = ("history_entries", "history_marks")
 ROLLBACK = Path(__file__).parents[2] / "scripts" / "rollback_0055_reading_history.sql"
+ROLLBACK_0056 = Path(__file__).parents[2] / "scripts" / "rollback_0056_history_statistics_marks.sql"
 ENTRY = ("INSERT INTO history_entries (owner_id, title_key, author_key, title, search_text, sources)"
          " VALUES (%s, %s, 'austen', 'Emma', 'emma jane austen', ARRAY['goodreads'])"
          " RETURNING entry_id")
@@ -146,12 +148,63 @@ def test_the_statistics_refresh_runs_as_its_owner_and_only_when_the_numbers_miss
         assert conn.execute(refresh).fetchone() == (False,)
 
 
+def _refresh_source(conn) -> str:
+    return conn.execute("SELECT prosrc FROM pg_proc WHERE oid ="
+                        " 'history_statistics_refresh()'::regprocedure").fetchone()[0]
+
+
+def _reltuples(conn, table: str) -> float:
+    return conn.execute("SELECT reltuples FROM pg_class WHERE oid = %s::regclass",
+                        (table,)).fetchone()[0]
+
+
+def test_0056_refreshes_the_marks_numbers_too_and_its_rollback_restores_0055s_refresh(
+        database: str, monkeypatch) -> None:
+    """Performance R2-N1: right after a first import history_marks had no numbers, so a page's
+    cursor read the title's marks instead of probing the fingerprint index. 0056's refresh
+    analyzes history_marks too when its numbers miss the calling reader's marks, as it does
+    history_entries, and keeps the function's owner, settings and grants."""
+    _apply_before(database, MARKS_STATISTICS, monkeypatch)
+    with psycopg.connect(database) as conn:
+        source_0055 = _refresh_source(conn)
+    apply_migrations(database)
+    with psycopg.connect(database) as conn:
+        assert _refresh_source(conn) != source_0055
+        assert conn.execute(
+            "SELECT prosecdef, proconfig, has_function_privilege('public', oid, 'EXECUTE')"
+            " FROM pg_proc WHERE oid = 'history_statistics_refresh()'::regprocedure").fetchone() == (
+            True, ["search_path=pg_catalog, public, pg_temp", "lock_timeout=2s"], False)
+        owner = _reader(conn)
+        conn.execute("ANALYZE history_entries")
+        conn.execute("ANALYZE history_marks")
+        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
+        entry = conn.execute(ENTRY, (owner, "emma")).fetchone()[0]
+        refresh = "SELECT history_statistics_refresh()"
+        assert conn.execute(refresh).fetchone() == (True,)        # the entry
+        assert conn.execute(refresh).fetchone() == (False,)
+        for number in range(40):
+            conn.execute(MARK, (owner, entry, f"{number:032x}", f"words {number}", "kindle"))
+        assert conn.execute(refresh).fetchone() == (True,)        # the marks
+        assert (_reltuples(conn, "history_entries"), _reltuples(conn, "history_marks")) == (1, 40)
+        assert conn.execute(refresh).fetchone() == (False,)
+    with psycopg.connect(database) as conn:
+        conn.execute(ROLLBACK_0056.read_text(encoding="utf-8"))
+    with psycopg.connect(database) as conn:
+        assert _refresh_source(conn) == source_0055
+        assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
+            READING_HISTORY
+    apply_migrations(database)
+    with psycopg.connect(database) as conn:
+        assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
+            MARKS_STATISTICS
+
+
 def test_the_rollback_script_restores_the_schema_before_0055(database: str, monkeypatch) -> None:
     _apply_before(database, READING_HISTORY, monkeypatch)
     with psycopg.connect(database) as conn:
         owner = _reader(conn)
         before = _shape(conn)
-    apply_migrations(database)
+    _apply_before(database, MARKS_STATISTICS, monkeypatch)
     with psycopg.connect(database) as conn:
         entry = conn.execute(ENTRY, (owner, "emma")).fetchone()[0]
         conn.execute(MARK, (owner, entry, "0" * 32, "words", "kindle"))
@@ -160,7 +213,7 @@ def test_the_rollback_script_restores_the_schema_before_0055(database: str, monk
     with psycopg.connect(database) as conn:
         assert _shape(conn) == before
         assert conn.execute("SELECT count(*) FROM users WHERE id = %s", (owner,)).fetchone()[0] == 1
-    apply_migrations(database)
+    _apply_before(database, MARKS_STATISTICS, monkeypatch)
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
             READING_HISTORY

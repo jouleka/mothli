@@ -28,11 +28,14 @@ from datetime import UTC, timedelta
 from typing import Literal
 
 import psycopg
-from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, UploadFile
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
+from starlette.datastructures import UploadFile
 
+from app.history_web import UploadTooLarge
 from app.hosted.auth.api import (
     AuthenticatedSession,
     _now,
@@ -468,24 +471,55 @@ def _limit_failure(exc: LimitExceededError) -> HTTPException:
     )
 
 
-@router.post("/books", status_code=201)
+# The upload's body as the API document has always described it, when FastAPI parsed it from an
+# ``UploadFile`` parameter. The route now reads the body itself, so FastAPI documents none.
+_UPLOAD_BODY = {"required": True, "content": {"multipart/form-data": {"schema": {
+    "title": "Body_upload_book_api_books_post", "type": "object", "required": ["file"],
+    "properties": {"file": {"title": "File", "type": "string",
+                            "contentMediaType": "application/octet-stream"}}}}}}
+# Also what ``_UploadBodyLimit`` in ``app.main`` answers when the size says so before any reading.
+_TOO_LARGE = "EPUB upload exceeds the configured size limit"
+_UPLOAD_INVALID = {422: {"description": "Validation Error", "content": {"application/json": {
+    "schema": {"$ref": "#/components/schemas/HTTPValidationError"}}}}}
+
+
+@router.post("/books", status_code=201, openapi_extra={"requestBody": _UPLOAD_BODY},
+             responses=_UPLOAD_INVALID)
 async def upload_book(
-    file: UploadFile,
     request: Request,
     response: Response,
     owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
+    """The body is read here, once the session and its limits have let the reader in: a
+    parameter for the file would have FastAPI spool all of it first, for anyone (security review
+    R2W-2). Every refusal is answered as FastAPI answered it then."""
     _private(response)
-    form = await request.form()
-    if set(form) != {"file"} or len(form.getlist("file")) != 1:
-        raise HTTPException(422, "upload accepts exactly one server-addressed EPUB file")
-    if file.content_type != EPUB_MEDIA_TYPE:
-        raise HTTPException(415, "EPUB upload must use application/epub+zip")
-    limit = request.app.state.settings.epub_max_upload_bytes
-    blob = await file.read(limit + 1)
-    await file.close()
+    try:
+        form = await request.form()
+    except UploadTooLarge:
+        raise HTTPException(413, _TOO_LARGE) from None
+    except Exception:  # noqa: BLE001 - FastAPI's own answer to a body it cannot parse
+        raise HTTPException(400, "There was an error parsing the body") from None
+    try:
+        file = form.get("file")
+        if file is None or file == "":
+            raise RequestValidationError([{"type": "missing", "loc": ("body", "file"),
+                                           "msg": "Field required", "input": None}])
+        if not isinstance(file, UploadFile):
+            raise RequestValidationError([{
+                "type": "value_error", "loc": ("body", "file"),
+                "msg": f"Value error, Expected UploadFile, received: {type(file)}",
+                "input": file, "ctx": {"error": {}}}])
+        if set(form) != {"file"} or len(form.getlist("file")) != 1:
+            raise HTTPException(422, "upload accepts exactly one server-addressed EPUB file")
+        if file.content_type != EPUB_MEDIA_TYPE:
+            raise HTTPException(415, "EPUB upload must use application/epub+zip")
+        limit = request.app.state.settings.epub_max_upload_bytes
+        blob = await file.read(limit + 1)
+    finally:
+        await form.close()
     if len(blob) > limit:
-        raise HTTPException(413, "EPUB upload exceeds the configured size limit")
+        raise HTTPException(413, _TOO_LARGE)
     if not blob:
         raise HTTPException(422, "empty upload")
     return await store_epub(

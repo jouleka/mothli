@@ -6,9 +6,10 @@ kept: its name, type and bytes are never stored, logged or echoed. The routes ar
 (the inventory holds no route that hangs on a switch) and answer 404 inside, after their
 dependency, while ``HOSTED_HISTORY_IMPORT`` is off.
 
-Fenced in beyond local: one upload in flight per reader and ``MAX_IMPORTS`` in this process, at
-most ``HOURLY_IMPORTS`` a reader in a rolling hour, ``HOSTED_MAX_UPLOAD_BYTES`` a file (the body is
-bounded before this by ``_UploadBodyLimit`` in ``app.main``), ``HOSTED_MAX_ROWS`` records and a
+Fenced in beyond local: one upload in flight per reader and ``MAX_IMPORTS`` files read or stored
+in this process, at most ``HOURLY_IMPORTS`` a reader in a rolling hour, ``HOSTED_MAX_UPLOAD_BYTES``
+a file (the body is read only after the session and these limits are checked, and counted as it
+is read by ``_UploadBodyLimit`` in ``app.main``), ``HOSTED_MAX_ROWS`` records and a
 ``HOSTED_SECONDS`` deadline for reading and storing it; it is read in a process of its own
 (``history_parsing``). Refusals are fixed lines (``app.history_files.MESSAGES``).
 """
@@ -23,7 +24,7 @@ import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
 
-from app.history import STATUSES
+from app.history import MARKS_CURSOR, MARKS_PAGE, MAX_MARKS_PAGE, STATUSES
 from app.history_files import (
     HOSTED_MAX_ROWS,
     HOSTED_MAX_UPLOAD_BYTES,
@@ -56,9 +57,14 @@ UNKNOWN_TITLE = "unknown title"
 UNKNOWN_BOOK = "unknown book"
 
 # Module state, touched only on the event loop (never in a thread), so each check and the change
-# after it are one step: readers with an upload in flight here, and when each reader's uploads of
-# the last hour began (pruned on each look; readers with none are dropped, and the map is bounded).
+# after it are one step: readers with an upload in flight here; of those, the ones whose file has
+# arrived and is being read or stored; and when each reader's uploads of the last hour began
+# (pruned on each look; readers with none are dropped, and the map is bounded). A file still
+# arriving holds no place among ``MAX_IMPORTS``: a slow connection would otherwise keep others out.
+# It takes one once it has arrived on disk and before it is read into memory, so only the files
+# with a place are ever held in memory, however many arrive at once.
 _importing: set = set()
+_reading: set = set()
 _started: dict = {}
 
 
@@ -79,7 +85,8 @@ def _reading_busy() -> HTTPException:
 
 
 def _admit(owner_id: OwnerId) -> None:
-    """Step 2 of the upload: one at a time per reader, 30 an hour, 2 in this process."""
+    """Step 2 of the upload, before its body is read: one at a time per reader, 30 an hour, and
+    none while this process already reads or stores ``MAX_IMPORTS`` files."""
     if owner_id in _importing:
         raise _refused(429, "already_importing", retry_after=5)
     now = time.monotonic()
@@ -90,7 +97,7 @@ def _admit(owner_id: OwnerId) -> None:
         if len(started) >= HOURLY_IMPORTS:
             raise _refused(429, "too_many_imports",
                            retry_after=max(1, math.ceil(started[0] + _HOUR - now)))
-    if len(_importing) >= MAX_IMPORTS:
+    if len(_reading) >= MAX_IMPORTS:
         raise refusal(503, "history_busy")
     if started is None:
         if len(_started) >= _MAX_READERS_COUNTED:
@@ -158,14 +165,17 @@ async def history_glimpse(request: Request, response: Response,
 
 @router.get("/{entry_id}")
 async def history_entry(entry_id: str, request: Request, response: Response,
+                        marks_limit: int | None = Query(None, ge=1, le=MAX_MARKS_PAGE),
                         owner_id: OwnerId = Depends(_owner)):
+    """The title with its review and marks: every mark, numbered, for app builds that predate
+    pages; with ``marks_limit``, the first page and ``marks_next`` (ADR 0059 addendum)."""
     _private(response)
     _on(request)
     store, catalog = _bound(request, owner_id)
     settings = request.app.state.settings
 
     def detail():
-        entry = store.detail(entry_id)
+        entry = store.detail(entry_id, marks_limit)
         return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(detail)
@@ -174,6 +184,24 @@ async def history_entry(entry_id: str, request: Request, response: Response,
     if entry is None:
         raise HTTPException(404, UNKNOWN_TITLE)
     return entry
+
+
+@router.get("/{entry_id}/marks")
+async def history_marks(entry_id: str, request: Request, response: Response,
+                        after: str = Query(..., pattern=MARKS_CURSOR),
+                        limit: int = Query(MARKS_PAGE, ge=1, le=MAX_MARKS_PAGE),
+                        owner_id: OwnerId = Depends(_owner)):
+    """The page of a title's marks after the cursor ``after``, a previous page's ``next``."""
+    _private(response)
+    _on(request)
+    store, _catalog = _bound(request, owner_id)
+    try:
+        found = await run_in_threadpool(store.marks, entry_id, after, limit)
+    except CompanionDatabaseBusy:
+        raise _reading_busy() from None
+    if found is None:
+        raise HTTPException(404, UNKNOWN_TITLE)
+    return found
 
 
 async def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
@@ -201,11 +229,21 @@ async def upload_history(request: Request, response: Response,
     _private(response)
     _on(request)
     _admit(owner_id)
+
+    def take_a_place():
+        # Others' files may have arrived first while this one did. Refused here, the file stays
+        # on disk, unread, and the try does not count against the reader's hour.
+        if len(_reading) >= MAX_IMPORTS:
+            if started := _started.get(owner_id):
+                started.pop()
+            raise refusal(503, "history_busy")
+        _reading.add(owner_id)
     try:
-        blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES)
+        blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES, take_a_place)
         store, _catalog = _bound(request, owner_id)
         return await _bring_in(blob, store, request.app.state.settings)
     finally:
+        _reading.discard(owner_id)
         _importing.discard(owner_id)
 
 
@@ -223,7 +261,7 @@ async def set_own_copy(entry_id: str, copy: OwnCopy, request: Request, response:
             raise HTTPException(404, UNKNOWN_BOOK)
         if not store.set_own_copy(entry_id, copy.book_id):
             return None
-        entry = store.detail(entry_id)
+        entry = store.entry(entry_id)
         return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(link)

@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "required_surface_classes": [
     "list",
     "get",
@@ -484,6 +484,14 @@
       "surface": "get",
       "access": "read",
       "repository_method": "HostedHistory.detail",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history/{entry_id}/marks",
+      "surface": "get",
+      "access": "read",
+      "repository_method": "HostedHistory.marks",
       "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
     },
     {

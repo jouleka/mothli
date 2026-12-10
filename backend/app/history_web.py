@@ -18,22 +18,35 @@ from app.history_files import MESSAGES, HistoryFileError, ParsedHistory, too_lar
 from app.match_keys import author_key, title_key
 
 
+class UploadTooLarge(OSError):
+    """A body counted past its route's limit while the route read it (``_UploadBodyLimit`` in
+    ``app.main``, streaming): the reading stops there. An ``OSError``, because that is what
+    Starlette's form parser closes its spooled parts on before passing the error up."""
+
+
 def refusal(status: int, code: str) -> HTTPException:
     """A refusal the web shows as it is: ``{"detail": {"code", "message"}}``, the message fixed."""
     return HTTPException(status, {"code": code, "message": MESSAGES[code]})
 
 
-async def read_upload(request: Request, cap: int) -> bytes:
+async def read_upload(request: Request, cap: int, before_reading=None) -> bytes:
     """The one file of a ``POST …/upload``: exactly one part, named ``file``, of at most ``cap``
-    bytes. Its name and type are not looked at: what is in it says which app wrote it."""
+    bytes. Its name and type are not looked at: what is in it says which app wrote it.
+
+    ``before_reading`` runs once the body has arrived, spooled to disk, and before the file is
+    read into memory: a refusal it raises reads none of it."""
     try:
         form = await request.form(max_files=1, max_fields=1)
+    except UploadTooLarge:
+        raise HTTPException(413, too_large_detail(cap)) from None
     except Exception:  # noqa: BLE001 - any malformed upload is the sender's mistake, not ours
         raise refusal(422, "bad_upload") from None
     try:
         uploads = form.getlist("file")
         if set(form) != {"file"} or len(uploads) != 1 or not hasattr(uploads[0], "read"):
             raise refusal(422, "bad_upload")
+        if before_reading is not None:
+            before_reading()
         blob = await uploads[0].read(cap + 1)
         if len(blob) > cap:
             raise HTTPException(413, too_large_detail(cap))

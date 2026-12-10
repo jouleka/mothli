@@ -408,6 +408,36 @@ def test_other_encodings_and_separators_are_read():
         "Effi Briest", None, "2024-05-03")
 
 
+# Every format whose days may come as a/b/yyyy, with how it says a day and where the day lands.
+SLASHED_DAYS = {
+    "goodreads": ("Title,Author,Exclusive Shelf,Date Read,Date Added\nEmma,Jane Austen,read,{day},"
+                  "{day}\n", ("finished_on", "added_on")),
+    "storygraph": ("Title,Authors,Read Status,Date Added,Last Date Read\nEmma,Jane Austen,read,"
+                   "{day},{day}\n", ("finished_on", "added_on")),
+    "table": ("Title,Author,Date Finished,Date Started\nEmma,Jane Austen,{day},{day}\n",
+              ("finished_on", "added_on")),
+    "semicolons": ("Title;Author;Status;Rating;Date Read\nEmma;Jane Austen;read;;{day}\n",
+                   ("finished_on",)),
+    "librarything": ("Title\tPrimary Author\tDate Read\tEntry Date\nEmma\tAusten, Jane\t{day}\t"
+                     "{day}\n", ("finished_on", "added_on")),
+    "libby": ("cover,title,author,publisher,isbn,timestamp,activity,details,library\n"
+              ",Emma,Jane Austen,,,{day},Borrowed,,Library\n", ("added_on",)),
+}
+
+
+@pytest.mark.parametrize("kind", SLASHED_DAYS)
+@pytest.mark.parametrize(("day", "read"), [
+    ("5/5/2024", "2024-05-05"), ("05/05/2024", "2024-05-05"), ("12/12/2023", "2023-12-12"),
+    ("13/5/2024", "2024-05-13"), ("5/13/2024", "2024-05-13"), ("31/12/2024", "2024-12-31"),
+    ("3/5/2024", None), ("12/1/2024", None), ("31/31/2024", None), ("30/2/2024", None)])
+def test_a_slashed_day_is_read_when_the_order_of_day_and_month_cannot_matter(kind, day, read):
+    """Round 2 W3: 5/5/2024 gave no day, though it is the 5th of May whichever side is the month.
+    When the sides are equal, or one is above 12, the day is read; 3/5/2024 still is none."""
+    content, fields = SLASHED_DAYS[kind]
+    [found] = parse(content.format(day=day)).books
+    assert [found[field] for field in fields] == [read] * len(fields)
+
+
 def test_kindle_clippings_in_other_languages():
     text = "\r\n".join([
         "Effi Briest (Fontane, Theodor)",
@@ -517,8 +547,13 @@ try:
     hf.parse_history_file(blob, max_rows=hf.HOSTED_MAX_ROWS, deadline=time.monotonic() + 60)
 except hf.HistoryFileError:
     pass
-peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
-print(peak / (2**20 if sys.platform == "darwin" else 2**10))
+if sys.platform == "darwin":
+    print(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20)
+else:
+    # Linux keeps ru_maxrss across fork and exec, so here it would be the test runner's peak
+    # (over 600 MB in a whole run); VmHWM starts again at exec.
+    hwm = next(line for line in open("/proc/self/status") if line.startswith("VmHWM:"))
+    print(int(hwm.split()[1]) / 2**10)
 '''
 
 
