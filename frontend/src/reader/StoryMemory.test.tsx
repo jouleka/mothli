@@ -62,6 +62,34 @@ describe("the cast and the story with hosted ids", () => {
     expect(opened).toHaveBeenCalledWith(MARA);
   });
 
+  test("searches only the notes up to the bookmark and keeps the latest marker on its own chapter", async () => {
+    const chapter = (n: number, title: string, event: string) => ({
+      chapter_key: String(n), revealed_at: n, title, summary: "A short note.", events: [event], new_characters: [],
+    });
+    mocks.notes.mockResolvedValue({ as_of_chapter: 2, cast: [], chapters: [
+      chapter(1, "Letters", "The ship sailed."), chapter(2, "Mist", "It snowed."), chapter(3, "Later", "The ship returned."),
+    ] });
+    const { container } = render(<StoryPanel bookId="b" bookmark={2} onOpenPerson={vi.fn()} onAskChapter={vi.fn()} />);
+    const search = await screen.findByRole("searchbox", { name: "Search chapter notes" });
+    fireEvent.change(search, { target: { value: "SHIP" } });
+    expect(screen.getByText("Letters")).toBeTruthy();
+    expect(screen.queryByText("Later")).toBeNull();
+    expect(container.querySelector(".is-latest")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Show more" }));
+    expect(screen.getByText("The ship sailed.")).toBeTruthy();
+    fireEvent.change(search, { target: { value: "" } });
+    expect(container.querySelector(".is-latest")?.textContent).toContain("Mist");
+  });
+
+  test("keeps a future character out of the list and search", async () => {
+    mocks.graph.mockResolvedValue(graph(1, [person(MARA, "Mara", 1), person(CORVUS, "Corvus", 2)]));
+    render(<PeoplePanel bookId="b" bookmark={1} onAsk={vi.fn()} />);
+    const search = await screen.findByRole("searchbox", { name: "Find a person" });
+    expect(screen.queryByText("Corvus")).toBeNull();
+    fireEvent.change(search, { target: { value: "Corvus" } });
+    expect(screen.getByText("Nobody by that name yet.")).toBeTruthy();
+  });
+
   test("a hosted id always gets the same colour, and a number keeps the colour it had", () => {
     expect(toneFor(MARA)).toBe(toneFor(`${MARA}`));
     // The local formula, unchanged: tones[|7n + 3| mod 5].
@@ -217,7 +245,7 @@ describe("chapter numbers in the story so far and the cast", () => {
     expect([...container.querySelectorAll(".memory-chapter-head")].map((head) => head.textContent)).toEqual([
       "Chapter 3", "Chapter 2The Pool of Tears", "Chapter 1Down the Rabbit-Hole",
     ]);
-    expect(container.querySelector(".memory-timeline-dot")?.textContent).toBe("");
+    expect(container.querySelector(".memory-timeline-dot")).toBeNull();
     expect(screen.queryByText(/^[45]$/)).toBeNull();
     fireEvent.click(screen.getAllByRole("button", { name: /Talk about this/ })[0]);
     expect(asked).toHaveBeenCalledWith("Chapter 3");

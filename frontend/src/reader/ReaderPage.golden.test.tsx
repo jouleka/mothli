@@ -726,7 +726,7 @@ const scenarios: Scenario[] = [
       server.bookmark = 2;
       await open();
       await turn("next");
-      fireEvent.click(screen.getByLabelText("Reading settings"));
+      fireEvent.click(screen.getByLabelText("reading appearance"));
       fireEvent.click(screen.getByRole("button", { name: "Start over" }));
       await settle();
       checkpoint("asked");
@@ -749,7 +749,7 @@ const scenarios: Scenario[] = [
     name: "start over without the read map",
     run: async () => {
       await open();
-      fireEvent.click(screen.getByLabelText("Reading settings"));
+      fireEvent.click(screen.getByLabelText("reading appearance"));
       fireEvent.click(screen.getByRole("button", { name: "Start over" }));
       await settle();
       fireEvent.click(screen.getByRole("button", { name: "start again" }));
@@ -1023,7 +1023,7 @@ const scenarios: Scenario[] = [
       await turn("next");
       server.overrides.push((method, path) => (method === "POST" && path.endsWith("/position/reset")
         ? json({ detail: "the server is busy" }, 503) : undefined));
-      fireEvent.click(screen.getByLabelText("Reading settings"));
+      fireEvent.click(screen.getByLabelText("reading appearance"));
       fireEvent.click(screen.getByRole("button", { name: "Start over" }));
       await settle();
       fireEvent.click(screen.getByRole("button", { name: "start again" }));

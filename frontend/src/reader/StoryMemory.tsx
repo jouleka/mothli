@@ -62,12 +62,31 @@ function groupLabel(relType: string) {
   return TIE_GROUPS.find((group) => group.key === relType)?.label ?? "Also connected";
 }
 
-function MemoryState({ mood, children }: { mood: "thinking" | "sleepy" | "curious"; children: React.ReactNode }) {
+function MemoryState({ mood, children, view }: {
+  mood: "thinking" | "sleepy" | "curious";
+  children: React.ReactNode;
+  view?: "cast" | "story";
+}) {
   return (
     <div className="memory-state">
-      <Moth mood={mood} size={64} />
+      {view ? (
+        <>
+          <img className="lp-plate" alt="" src={view === "cast" ? "/illustrations/austen-798.avif" : "/illustrations/guides.webp"} />
+          <h3>{view === "cast" ? "Who’s who" : "Your chapter notes"}</h3>
+        </>
+      ) : <Moth mood={mood} size={64} />}
       <p className="lp-voice">{children}</p>
     </div>
+  );
+}
+
+function MemorySearch({ label, value, onChange }: { label: string; value: string; onChange: (value: string) => void }) {
+  return (
+    <label className="memory-search">
+      <Icon name="search" size={17} />
+      <span className="sr-only">{label}</span>
+      <input type="search" value={value} onChange={(event) => onChange(event.currentTarget.value)} placeholder={label} />
+    </label>
   );
 }
 
@@ -130,7 +149,7 @@ export function PeoplePanel({
       .graph(bookId, bookmark)
       .then((graph) => {
         if (live && graph.as_of_chapter <= bookmark) {
-          setPeople(graph.characters.filter((node) => node.type === "character" || !node.type));
+          setPeople(graph.characters.filter((node) => node.revealed_at <= bookmark && (node.type === "character" || !node.type)));
           setAsOf(graph.as_of_chapter);
         }
       })
@@ -223,43 +242,31 @@ export function PeoplePanel({
     );
   }
 
+  if (failed) return <MemoryState mood="sleepy">I couldn’t gather the cast right now. Try again in a moment.</MemoryState>;
+  if (!people) return <MemoryState mood="thinking">Gathering everyone you’ve met…</MemoryState>;
+  if (!people.length)
+    return <MemoryState mood="curious" view="cast">{behind ? CATCHING_UP : "No one yet. Keep reading and I’ll keep track of who’s who."}</MemoryState>;
+
   return (
     <div className="memory-pane">
-      <p className="memory-intro">
-        Everyone you’ve met, in the order you met them. New faces join as you read.
+      <MemorySearch label="Find a person" value={query} onChange={setQuery} />
+      {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
+      <p className="memory-collection-count">
+        <strong>{people.length}</strong> {people.length === 1 ? "person" : "people"} in your cast
       </p>
-      <label className="memory-search">
-        <Icon name="search" size={15} />
-        <span className="sr-only">Find a person</span>
-        <input value={query} onChange={(event) => setQuery(event.currentTarget.value)} placeholder="Find someone" />
-      </label>
-      {failed ? (
-        <MemoryState mood="sleepy">I couldn’t gather the cast right now. Try again in a moment.</MemoryState>
-      ) : people == null ? (
-        <MemoryState mood="thinking">Gathering everyone you’ve met…</MemoryState>
-      ) : people.length === 0 ? (
-        <MemoryState mood="curious">{behind ? CATCHING_UP : "No one yet. Keep reading and I’ll keep track of who’s who."}</MemoryState>
-      ) : (
-        <>
-          {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
-          <p className="memory-collection-count">
-            <strong>{people.length}</strong> {people.length === 1 ? "person" : "people"} in your cast
-          </p>
-          <ul className="memory-people memory-collection" aria-label="People you’ve met">
-            {filtered.map((person) => (
-              <li key={person.entity_id}>
-                <button type="button" onClick={() => setSelected(person.entity_id)}>
-                  {person.revealed_at >= bookmark && <span className="memory-new">New</span>}
-                  <PersonAvatar id={person.entity_id} name={person.canonical_name} size={52} />
-                  <strong>{person.canonical_name}</strong>
-                  <small>{chapterName(person.revealed_at) ?? `Chapter ${person.revealed_at}`}</small>
-                </button>
-              </li>
-            ))}
-            {filtered.length === 0 && <li className="memory-empty-line">Nobody by that name yet.</li>}
-          </ul>
-        </>
-      )}
+      <ul className="memory-people memory-collection" aria-label="People you’ve met">
+        {filtered.map((person) => (
+          <li key={person.entity_id}>
+            <button type="button" onClick={() => setSelected(person.entity_id)}>
+              {person.revealed_at >= bookmark && <span className="memory-new">New</span>}
+              <PersonAvatar id={person.entity_id} name={person.canonical_name} size={44} />
+              <strong>{person.canonical_name}</strong>
+              <small>{chapterName(person.revealed_at) ?? `Chapter ${person.revealed_at}`}</small>
+            </button>
+          </li>
+        ))}
+        {filtered.length === 0 && <li className="memory-empty-line">Nobody by that name yet.</li>}
+      </ul>
     </div>
   );
 }
@@ -271,6 +278,7 @@ export function StoryPanel({
   refresh = 0,
   onOpenPerson,
   onAskChapter,
+  through,
   chapterName = plainChapter,
 }: {
   chapterName?: ChapterName;
@@ -280,9 +288,11 @@ export function StoryPanel({
   place?: number;
   /** Changes when more of the book has been extracted: fetch again, keeping what is shown. */
   refresh?: number;
+  through?: string;
   onOpenPerson: (id: EntityId) => void;
   onAskChapter: (title: string) => void;
 }) {
+  const [query, setQuery] = useState("");
   const [chapters, setChapters] = useState<ChapterNote[] | null>(null);
   const [asOf, setAsOf] = useState<number | null>(null);
   const [failed, setFailed] = useState(false);
@@ -312,29 +322,41 @@ export function StoryPanel({
   if (failed) return <MemoryState mood="sleepy">I couldn’t open my notes right now. Try again in a moment.</MemoryState>;
   if (!chapters) return <MemoryState mood="thinking">Flipping back through my notes…</MemoryState>;
   if (!chapters.length)
-    return <MemoryState mood="curious">{behind ? CATCHING_UP : "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState>;
+    return <MemoryState mood="curious" view="story">{behind ? CATCHING_UP : "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState>;
+
+  const needle = query.trim().toLowerCase();
+  const results = needle ? chapters.filter((chapter) =>
+    [chapterName(chapter.revealed_at), chapter.title, chapter.summary, ...chapter.events,
+      ...chapter.new_characters.map((person) => person.name)]
+      .some((line) => line?.toLowerCase().includes(needle))
+  ) : chapters;
 
   return (
     <div className="memory-pane">
-      <p className="memory-intro">What happened, chapter by chapter. Your latest chapter is first.</p>
+      {chapters.length > 1 && <MemorySearch label="Search chapter notes" value={query} onChange={setQuery} />}
+      <p className="memory-collection-count" role="status">
+        {needle ? `${results.length} matching ${results.length === 1 ? "chapter" : "chapters"}` :
+          through && !behind ? `Through ${through}` : "Latest chapter first"}
+      </p>
       {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
       <ol className="memory-timeline" aria-label="The story so far">
-        {chapters.map((chapter, index) => {
+        {results.map((chapter) => {
+          const latest = chapter === chapters[0];
           const expanded = open === chapter.chapter_key;
+          const expandable = chapter.events.length > 0 || chapter.new_characters.length > 4 || chapter.summary.length > 150;
           const name = chapterName(chapter.revealed_at);
           const title = chapter.title ? titleWords(chapter.title) : name ?? `Chapter ${chapter.revealed_at}`;
           return (
-            <li key={chapter.chapter_key} className={index === 0 ? "is-latest" : undefined}>
-              <span className="memory-timeline-dot" aria-hidden="true" />
+            <li key={chapter.chapter_key} className={latest ? "is-latest" : undefined}>
               <article>
                 <header className="memory-chapter-head">
-                  {name && title !== name && <span className="memory-chapter-number">{name}{index === 0 && " · latest"}</span>}
+                  {name && title !== name && <span className="memory-chapter-number">{name}{latest && " · latest"}</span>}
                   <h3>{title}</h3>
                 </header>
                 {chapter.unremembered ? (
                   <p className="lp-voice">{UNREMEMBERED}</p>
                 ) : (
-                  <p className={expanded ? undefined : "is-clamped"}>{chapter.summary}</p>
+                  <p className={expandable && !expanded ? "is-clamped" : undefined}>{chapter.summary}</p>
                 )}
                 {expanded && chapter.events.length > 0 && (
                   <ul className="memory-events">
@@ -354,9 +376,11 @@ export function StoryPanel({
                   </div>
                 )}
                 <div className="memory-chapter-actions">
-                  <button type="button" onClick={() => setOpen(expanded ? null : chapter.chapter_key)} aria-expanded={expanded}>
-                    {expanded ? "Show less" : "Show more"}
-                  </button>
+                  {expandable && (
+                    <button type="button" onClick={() => setOpen(expanded ? null : chapter.chapter_key)} aria-expanded={expanded}>
+                      {expanded ? "Show less" : "Show more"}
+                    </button>
+                  )}
                   <button type="button" className="memory-ask-inline" onClick={() => onAskChapter(chapter.title || name || `chapter ${chapter.revealed_at}`)}>
                     <Moth mood="curious" size={18} glow={false} />
                     Talk about this

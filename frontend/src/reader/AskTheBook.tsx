@@ -107,7 +107,7 @@ export function AskTheBook({
   readVersion = 0,
   throughCurrentPage = false,
   seed = null,
-  chapterLabel: _chapterLabel = "",
+  chapterLabel = "",
   initialTab = "talk",
   navigate = null,
   hosted = false,
@@ -575,7 +575,18 @@ export function AskTheBook({
     : bookmark > 0
       ? ["What just happened?", "What have I missed?"]
       : [];
-  const chips = (visibleExchanges.length ? [] : starters).slice(0, 3);
+  const chips = visibleExchanges.length ? [] : starters;
+  const promptButtons = chips.map((prompt) => (
+    <button key={prompt} type="button" className="lp-chip" disabled={busy} onClick={() => void send(prompt)}>
+      {prompt}
+    </button>
+  ));
+  const spoilerLine = (
+    <p className="lp-spoiler-line">
+      <Icon name="shield" size={14} />
+      {selection && !closed ? "Only this passage" : throughCurrentPage && !closed ? "Only up to this page. No spoilers." : "Only what you’ve read. No spoilers."}
+    </p>
+  );
   const keepable = (exchange: AskExchange) =>
     !exchange.answer.insufficient_evidence && exchange.answer.answer_type !== "conversation";
   const lastKeepable = visibleExchanges.reduce((last, exchange, index) => (keepable(exchange) ? index : last), -1);
@@ -633,11 +644,11 @@ export function AskTheBook({
           <span className="lp-moth-ring"><Moth mood={mood} size={42} glow={false} /></span>
           <div>
             <h2 id={titleId} className="lp-voice">Mothli</h2>
-            <span key={busy ? thinkingLine : "rest"} className="lp-companion-status">{busy ? thinkingLine : selection ? "Talking about the passage you picked" : "Knows the story up to here"}</span>
+            <span key={busy ? thinkingLine : "rest"} className="lp-companion-status">{busy ? thinkingLine : selection ? "Your selected passage" : place ? place.charAt(0).toUpperCase() + place.slice(1) : "Reading along"}</span>
           </div>
         </div>
         <div className="lp-companion-head-actions">
-          {!closed && (
+          {!closed && tab === "talk" && (
             <Button
               variant="ghost"
               className="mothli-menu"
@@ -662,11 +673,11 @@ export function AskTheBook({
         <nav className="lp-companion-tabs" aria-label="Mothli views">
           {(
             [
-              ["talk", "Chat"],
-              ["people", "Cast"],
-              ["story", "Story so far"],
+              ["talk", "Chat", "chat"],
+              ["people", "Cast", "people"],
+              ["story", "Story so far", "book"],
             ] as const
-          ).map(([key, label]) => (
+          ).map(([key, label, icon]) => (
             <button
               key={key}
               type="button"
@@ -677,7 +688,7 @@ export function AskTheBook({
                 if (key !== "people") setFocusPerson(null);
               }}
             >
-              {label}
+              <Icon name={icon} size={16} />{label}
             </button>
           ))}
         </nav>
@@ -716,21 +727,14 @@ export function AskTheBook({
           <div className="mothli-bottom lp-bottom">
             {!kept && !selection && !consentNeed && chips.length > 0 && (
               <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
-                {chips.map((prompt) => (
-                  <button key={prompt} type="button" className="lp-chip" onClick={() => void send(prompt)}>
-                    {prompt}
-                  </button>
-                ))}
+                {promptButtons}
               </div>
             )}
             <div key="status" className="mothli-status lp-status" role="status" aria-live="polite">
               {kept && <span className="sr-only">{KEPT_SAID}</span>}
             </div>
             {composer}
-            <p className="lp-spoiler-line" title="Mothli only uses the pages you’ve read">
-              <Icon name="shield" size={12} />
-              Only what you’ve read. No spoilers.
-            </p>
+            {spoilerLine}
           </div>
         </>
       ) : tab === "people" ? (
@@ -754,6 +758,7 @@ export function AskTheBook({
             place={finishedChapters}
             refresh={memoryRefresh}
             chapterName={chapterName}
+            through={chapterLabel}
             onOpenPerson={(id) => {
               setFocusPerson(id);
               setTab("people");
@@ -802,16 +807,22 @@ export function AskTheBook({
             )}
             {!visibleExchanges.length && !busy && history === "ready" && (
               <div className="lp-hello">
+                {!selection && (
+                  <>
+                    <img className="lp-plate" alt="" src="/illustrations/moth.webp" />
+                    <h3>{bookmark > 0 ? "Where were we?" : "Let’s read together"}</h3>
+                  </>
+                )}
                 <p className="lp-voice lp-hello-line">
                   {selection
                     ? "Ooh, good pick. What do you want to know about it?"
                     : bookmark > 0
-                      ? "Hi! I’ve been reading along with you. Forgot someone, lost the thread, or spotted something odd? Ask me."
-                      : "Hi! I’m Mothli. I’ll read along with you and remember the story, so you don’t have to."}
+                      ? "Hi! I’ve been reading along with you. Want a reminder of what just happened?"
+                      : "Hi! I’m Mothli. Ask me about a character, a clue or a passage as you read."}
                 </p>
                 {aiDisclosure && (
                   <p className="lp-hello-fine">
-                    I only know the pages you’ve already read, so I can’t spoil what’s ahead.{" "}
+                    I’ll stick to the pages you’ve read.{" "}
                     <button
                       type="button"
                       aria-label="Dismiss introduction"
@@ -993,7 +1004,7 @@ export function AskTheBook({
                           setTab("people");
                         }}
                       >
-                        See all {people.length} in People
+                        See all {people.length} in Cast
                       </button>
                     )}
                   </div>
@@ -1011,11 +1022,7 @@ export function AskTheBook({
               <Button variant="ghost" icon="search" className="lp-chip" disabled={busy} onClick={() => void openPeople()}>
                 Who was that?
               </Button>
-              {chips.map((prompt) => (
-                <button key={prompt} type="button" className="lp-chip" disabled={busy} onClick={() => void send(prompt)}>
-                  {prompt}
-                </button>
-              ))}
+              {promptButtons}
             </div>
             {selection && (
               <div className="mothli-selection lp-selection">
@@ -1045,10 +1052,7 @@ export function AskTheBook({
                 ))}
             </div>
             {composer}
-            <p className="lp-spoiler-line" title="Mothli only uses the pages you’ve read">
-              <Icon name="shield" size={12} />
-              {selection ? "Only this passage" : throughCurrentPage ? "Only up to this page. No spoilers." : "Only what you’ve read. No spoilers."}
-            </p>
+            {spoilerLine}
           </div>
         </>
       )}

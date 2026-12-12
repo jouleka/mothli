@@ -133,7 +133,6 @@ describe("ReaderPage a11y shell", () => {
   test("applies appearance presets immediately and syncs the whole preference object", async () => {
     const { container } = render(<ReaderPage bookId="b" onBack={() => {}} />);
     await screen.findByRole("heading", { level: 1, name: /the test book/i });
-    fireEvent.click(screen.getByText("Settings", {selector:"summary span"}));
     fireEvent.click(screen.getByRole("button", { name: /reading appearance/i }));
     fireEvent.click(screen.getByRole("radio", { name: /night/i }));
     expect(container.querySelector(".reader-grid")?.getAttribute("data-reader-theme")).toBe("night");
@@ -187,7 +186,7 @@ describe("ReaderPage a11y shell", () => {
   test("LIT-17: starting a new pass is confirmed and uses the current position epoch", async () => {
     render(<ReaderPage bookId="b" onBack={() => {}} />);
     await screen.findByRole("heading", {name:/the test book/i});
-    fireEvent.click(screen.getByText("Settings", {selector:"summary span"}));
+    fireEvent.click(screen.getByRole("button", { name: "reading appearance" }));
     const trigger = screen.getByRole("button", { name: /start over/i });
     fireEvent.click(trigger);
     expect(screen.getByRole("alertdialog").textContent).toMatch(/companion.*nothing read/i);

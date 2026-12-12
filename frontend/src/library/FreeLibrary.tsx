@@ -7,7 +7,6 @@ import {
   useMemo,
   useRef,
   useState,
-  type ReactNode,
   type RefObject,
 } from "react";
 import {
@@ -141,10 +140,8 @@ function Ghosts() {
 
 const DRAG_STARTS_AFTER_PX = 6;
 
-/** Lets a sideways row be moved the ways a hand expects: grab it with the mouse and pull, or (when
- * `wheel` is set) roll the mouse wheel over it. Touch and trackpads already scroll it natively.
- * A pull that moved the row is not also a click on whatever was under the pointer. */
-function useSlide(ref: RefObject<HTMLElement | null>, { wheel = false }: { wheel?: boolean } = {}) {
+/** Drag a shelf with a mouse. Touch and trackpads already scroll it natively. */
+function useSlide(ref: RefObject<HTMLElement | null>) {
   useEffect(() => {
     const row = ref.current;
     if (!row) return;
@@ -179,62 +176,19 @@ function useSlide(ref: RefObject<HTMLElement | null>, { wheel = false }: { wheel
       event.preventDefault();
       event.stopPropagation();
     };
-    const roll = (event: WheelEvent) => {
-      // a sideways gesture (trackpad, tilt wheel) scrolls the row by itself; turn an up/down roll
-      // into a sideways one, unless the row is already at that end, so the page can still move on
-      if (event.ctrlKey || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
-      const room = event.deltaY > 0 ? row.scrollWidth - row.clientWidth - row.scrollLeft : row.scrollLeft;
-      if (room <= 1) return;
-      event.preventDefault();
-      row.scrollLeft += event.deltaMode === 1 ? event.deltaY * 32 : event.deltaY;
-    };
-
     row.addEventListener("pointerdown", down);
     row.addEventListener("pointermove", move);
     row.addEventListener("pointerup", up);
     row.addEventListener("pointercancel", up);
     row.addEventListener("click", click, true);
-    if (wheel) row.addEventListener("wheel", roll, { passive: false });
     return () => {
       row.removeEventListener("pointerdown", down);
       row.removeEventListener("pointermove", move);
       row.removeEventListener("pointerup", up);
       row.removeEventListener("pointercancel", up);
       row.removeEventListener("click", click, true);
-      row.removeEventListener("wheel", roll);
     };
-  }, [ref, wheel]);
-}
-
-/** One line of chips that slides sideways: pull it, or roll the wheel over it. It fades at
- * whichever edge has more beyond it. */
-function ChipRow({ labelledBy, heading, children }: { labelledBy: string; heading: ReactNode; children: ReactNode }) {
-  const list = useRef<HTMLUListElement>(null);
-  const [more, setMore] = useState({ left: false, right: false });
-  useSlide(list, { wheel: true });
-  const measure = useCallback(() => {
-    const row = list.current;
-    if (!row) return;
-    const left = row.scrollLeft > 4;
-    const right = row.scrollLeft + row.clientWidth < row.scrollWidth - 4;
-    setMore((prev) => (prev.left === left && prev.right === right ? prev : { left, right }));
-  }, []);
-  useEffect(() => {
-    measure();
-    const row = list.current;
-    if (!row || typeof ResizeObserver === "undefined") return;
-    const observer = new ResizeObserver(measure);
-    observer.observe(row);
-    return () => observer.disconnect();
-  }, [measure, children]);
-  return (
-    <div className="fl-chips" role="group" aria-labelledby={labelledBy}>
-      {heading}
-      <ul ref={list} className="fl-slide" onScroll={measure} data-more-left={more.left} data-more-right={more.right}>
-        {children}
-      </ul>
-    </div>
-  );
+  }, [ref]);
 }
 
 function ShelfRow({
@@ -422,6 +376,8 @@ function BookSheet({
 
 export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (bookId: string) => void }) {
   const [filters, setFilters] = useState<Filters>(filtersFromLocation);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const filterButton = useRef<HTMLButtonElement>(null);
   const [summary, setSummary] = useState<ClassicsCatalog | null>(null);
   const [shelves, setShelves] = useState<{ language: string; shelves: ClassicShelf[] } | null>(null);
   const [results, setResults] = useState<Results | null>(null);
@@ -607,6 +563,10 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
     pickedFrom.current?.focus();
   }, []);
   const set = (change: Partial<Filters>) => setFilters((prev) => ({ ...prev, ...change }));
+  const closeFilters = () => {
+    setFiltersOpen(false);
+    filterButton.current?.focus();
+  };
   const clear = () => set({ q: "", genre: "", mood: "" });
 
   const moodLabel = summary?.moods.find((mood) => mood.id === filters.mood)?.label;
@@ -616,8 +576,14 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
   const languages = (summary?.languages ?? []).slice(0, LANGUAGE_CHOICES)
     .flatMap((item) => {
       const name = languageName(item.code);
-      return name ? [{ ...item, name }] : [];
+      return name ? [{ id: item.code, label: name }] : [];
     });
+  const facets = [
+    { key: "mood", label: "Mood", options: summary?.moods },
+    { key: "genre", label: "Genre", options: summary?.genres },
+    { key: "language", label: "Language", options: languages.length > 1 ? languages : undefined },
+  ] as const;
+  const activeCount = facets.filter(({ key }) => filters[key]).length;
   const shownShelves = shelves && shelves.language === filters.language ? shelves.shelves : null;
   // Choose from this view only. The details sheet still requires a separate action to add a book.
   const lastSurprise = useRef<string | null>(null);
@@ -634,7 +600,6 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
     lastSurprise.current = book.id;
     pick(book, opener);
   }
-
 
   return (
     <div className="mothli-library fl">
@@ -686,19 +651,11 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
                 onChange={(event) => set({ q: event.currentTarget.value })}
               />
             </label>
-            {languages.length > 1 && (
-              <label className="fl-language">
-                <span className="sr-only">Language</span>
-                <select value={filters.language} onChange={(event) => set({ language: event.currentTarget.value })}>
-                  <option value="">Any language</option>
-                  {languages.map((item) => (
-                    <option key={item.code} value={item.code}>
-                      {item.name}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
+            <button type="button" className="fl-filter-toggle" ref={filterButton} disabled={!summary}
+              aria-controls="fl-filters" aria-expanded={filtersOpen} onClick={() => setFiltersOpen(!filtersOpen)}>
+              <Icon name="filters" size={18} />
+              Filters{activeCount > 0 && <span>{activeCount}</span>}
+            </button>
             <button type="button" className="fl-surprise" disabled={!choices.length} onClick={(event) => surprise(event.currentTarget)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <g transform="rotate(-14 12 12)" stroke="currentColor" strokeWidth="1.6">
@@ -709,54 +666,26 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
               Surprise me
             </button>
           </div>
+          <div id="fl-filters" role="group" aria-label="Filter the library" hidden={!filtersOpen}
+            onKeyDown={(event) => { if (event.key === "Escape") closeFilters(); }}>
+            {facets.map(({ key, label, options }) => options?.length ? (
+              <label className="m-picker" key={key}>
+                <span className="sr-only">{label}</span>
+                <select value={filters[key]} onChange={(event) => set({ [key]: event.currentTarget.value })}>
+                  <option value="">Any {label.toLowerCase()}</option>
+                  {options.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+                </select>
+                <Icon name="chevronDown" size={18} />
+              </label>
+            ) : null)}
+            <button className="fl-link" disabled={!activeCount} onClick={() => {
+              set({ language: "", mood: "", genre: "" });
+              closeFilters();
+            }}>
+              Clear filters
+            </button>
+          </div>
         </section>
-
-        {summary && (
-          <nav className="fl-browse" aria-label="Browse the library">
-            <ChipRow
-              labelledBy="fl-moods-title"
-              heading={
-                <h2 id="fl-moods-title" className="m-hand fl-chips-title">
-                  How are you feeling?
-                </h2>
-              }
-            >
-                {summary.moods.map((mood) => (
-                  <li key={mood.id}>
-                    <button
-                      type="button"
-                      className="fl-chip fl-chip--mood"
-                      aria-pressed={filters.mood === mood.id}
-                      onClick={() => set({ mood: filters.mood === mood.id ? "" : mood.id })}
-                    >
-                      {mood.label}
-                    </button>
-                  </li>
-                ))}
-            </ChipRow>
-            <ChipRow
-              labelledBy="fl-genres-title"
-              heading={
-                <h2 id="fl-genres-title" className="fl-chips-label">
-                  Or pick a kind of book
-                </h2>
-              }
-            >
-                {summary.genres.map((genre) => (
-                  <li key={genre.id}>
-                    <button
-                      type="button"
-                      className="fl-chip"
-                      aria-pressed={filters.genre === genre.id}
-                      onClick={() => set({ genre: filters.genre === genre.id ? "" : genre.id })}
-                    >
-                      {genre.label}
-                    </button>
-                  </li>
-                ))}
-            </ChipRow>
-          </nav>
-        )}
 
         {failed && (
           <div className="fl-error fl-error--page" role="alert">

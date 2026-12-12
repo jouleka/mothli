@@ -99,8 +99,7 @@
   background: transparent;
   box-shadow: none;
 }
-.mr .mr-tools .reader-tool,
-.mr .mr-tools summary.reader-tool {
+.mr .mr-tools .reader-tool {
   display: grid;
   place-items: center;
   width: 40px;
@@ -113,9 +112,6 @@
   color: var(--m-soft);
   cursor: pointer;
   list-style: none;
-}
-.mr .mr-tools summary.reader-tool::-webkit-details-marker {
-  display: none;
 }
 .mr .mr-tools .reader-tool > span:not(.sr-only):not([aria-hidden]) {
   position: absolute;
@@ -130,8 +126,7 @@
   height: 20px;
 }
 .mr .mr-tools .reader-tool:hover,
-.mr .mr-tools .reader-tool[aria-expanded="true"],
-.mr .mr-tools details[open] > summary.reader-tool {
+.mr .mr-tools .reader-tool[aria-expanded="true"] {
   background: var(--m-surface-2);
   color: var(--m-ink);
 }
@@ -168,7 +163,8 @@
 /* popovers open under their button, aligned to the right edge */
 .mr .mr-tools .reader-navigation,
 .mr .mr-tools .reader-marks,
-.mr .mr-tools .reader-settings-menu {
+.mr .mr-tools .reader-controls,
+.mr .mr-tools .reader-tts {
   position: relative;
 }
 .mr .mr-tools .reader-popover,
@@ -187,24 +183,6 @@
   box-shadow: var(--m-shadow);
   z-index: 40;
 }
-.mr .reader-settings-body {
-  position: absolute;
-  top: calc(100% + 10px);
-  right: 0;
-  left: auto;
-  min-width: 240px;
-  border: 0;
-  border-radius: 22px;
-  background: var(--m-surface);
-  box-shadow: var(--m-shadow);
-  z-index: 40;
-}
-.mr .reader-settings-body .reader-popover {
-  position: fixed;
-  top: 80px;
-  right: 24px;
-}
-
 /* the book */
 .mr .book-view.mr-book {
   flex: 1;
@@ -374,8 +352,7 @@
     margin-right: 2px;
     padding: 0 9px;
   }
-  .mr .mr-tools .reader-tool,
-  .mr .mr-tools summary.reader-tool {
+  .mr .mr-tools .reader-tool {
     width: 36px;
     height: 36px;
     min-height: 36px;
@@ -402,8 +379,7 @@
   }
   .mr .mr-tools .reader-popover,
   .mr .mr-tools .navigation-panel,
-  .mr .mr-tools .marks-panel,
-  .mr .reader-settings-body {
+  .mr .mr-tools .marks-panel {
     position: fixed;
     top: 64px;
     left: 8px;

@@ -80,6 +80,7 @@ export function ReaderTTS({
         ref={triggerRef}
         className="plain reader-tool reader-tts-toggle"
         aria-label="read aloud"
+        title="Read aloud"
         aria-expanded={open && !closing}
         aria-controls={id}
         onClick={toggle}
@@ -140,15 +141,17 @@ export function ReaderTTS({
             </Button>
             <Button
               disabled={!supported || inactive}
+              title="Previous passage"
               onClick={() => void controllerRef.current?.previousBlock()}
             >
-              <Icon name="arrowLeft" size={16} /> <span>Previous passage</span>
+              <Icon name="arrowLeft" size={17} /> <span className="sr-only">Previous passage</span>
             </Button>
             <Button
               disabled={!supported || inactive}
+              title="Next passage"
               onClick={() => void controllerRef.current?.nextBlock()}
             >
-              <span>Next passage</span> <Icon name="arrowRight" size={16} />
+              <span className="sr-only">Next passage</span> <Icon name="arrowRight" size={17} />
             </Button>
             <Button
               variant="ghost"
@@ -158,7 +161,7 @@ export function ReaderTTS({
               Stop
             </Button>
           </div>
-          <label>
+          <label className="m-picker">
             <span>Speed</span>
             <select
               value={rate}
@@ -171,8 +174,9 @@ export function ReaderTTS({
               <option value={1.5}>1.5×</option>
               <option value={2}>2×</option>
             </select>
+            <Icon name="chevronDown" size={18} />
           </label>
-          <label>
+          <label className="m-picker">
             <span>Voice</span>
             <select
               value={voiceURI}
@@ -189,6 +193,7 @@ export function ReaderTTS({
                 </option>
               ))}
             </select>
+            <Icon name="chevronDown" size={18} />
           </label>
           <p className="reader-tts-status" role="status" aria-live="polite">
             {supported

@@ -907,11 +907,11 @@ describe("help with a picked passage", () => {
     expect(notebook.getAttribute("aria-expanded")).toBe("true");
     fireEvent.pointerDown(passage);
     expect(notebook.getAttribute("aria-expanded")).toBe("false");
-    const summary = screen.getByLabelText("Reading settings");
-    fireEvent.click(summary);
-    expect(summary.closest("details")?.open).toBe(true);
+    const appearance = screen.getByRole("button", { name: "reading appearance" });
+    fireEvent.click(appearance);
+    expect(appearance.getAttribute("aria-expanded")).toBe("true");
     fireEvent.pointerDown(passage);
-    expect(summary.closest("details")?.open).toBe(false);
+    expect(appearance.getAttribute("aria-expanded")).toBe("false");
 
     doc.getSelection()!.selectAllChildren(passage);
     fireEvent.pointerUp(passage);

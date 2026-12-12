@@ -36,7 +36,6 @@ import "./reader/companion.css";
 import "./reader/moth-corner.css";
 import "./reader/reader.css";
 import "./reader/panels.css";
-import "./reader/simple-reader.css";
 import "./reader/reading-tools-redesign.css";
 import "./reader/notebook.css";
 import "./reader/name-card.css";
