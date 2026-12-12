@@ -2,12 +2,15 @@
  * plain page of its own with its own title, description, absolute address and Book data; nothing
  * that runs; a who's who that never shows a chapter's people before it is opened and never says
  * anything from after the chapter it is listed under; and every page in the sitemap. */
-import { render } from "@testing-library/react";
-import { describe, expect, test } from "vitest";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { cleanup, fireEvent, render } from "@testing-library/react";
+import { afterEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../../test-a11y";
 import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/render";
 import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
+import { markup } from "../prerender";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
 import { CollectionPage } from "./ShelfPages";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, conflictingNames, readHref, type Book } from "./model";
@@ -71,7 +74,7 @@ const PLAY: Book = {
 const books = BOOKS.length ? BOOKS : [BOOK];
 const files = libraryFiles(SHELL, books);
 const KNOWN = new Set<string>([
-  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...books.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),
 ]);
@@ -93,7 +96,7 @@ describe("the book pages written out", () => {
 
   test("no script runs on them, and they keep the app's look", () => {
     for (const [name, document] of Object.entries(files)) {
-      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).not.toMatch(/<script(?![^>]*(application\/ld\+json|src=\"\/site(-[a-z]+)?\.js\"))/);
       expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
       expect(document, name).not.toContain('<div id="root"></div>');
     }
@@ -115,7 +118,7 @@ describe("the book pages written out", () => {
       titles.add(title);
       descriptions.add(description);
       expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
-      expect(document.match(/<h1>/g), name).toHaveLength(1);
+      expect(document.match(/<h1[ >]/g), name).toHaveLength(1);
     }
   });
 
@@ -144,6 +147,15 @@ describe("the book pages written out", () => {
         if (href.startsWith("#") || /^https?:\/\//.test(href)) continue;
         if (href.startsWith("/?library=1&amp;q=")) continue;
         expect(KNOWN.has(href), `${name} links to ${href}`).toBe(true);
+      }
+    }
+  });
+
+  test("the shared header links to the demo and pricing on every front-page variant", () => {
+    for (const html of Object.values(markup().front)) {
+      for (const id of ["demo", "pricing"]) {
+        expect(files["library.html"]).toContain(`href="/#${id}"`);
+        expect(html).toContain(`id="${id}"`);
       }
     }
   });
@@ -187,9 +199,10 @@ describe("the who's who keeps to its chapters", () => {
   test("a person's line says which chapter it is from", () => {
     const { container, unmount } = render(<BookPage book={BOOK} books={[BOOK]} />);
     const chapters = container.querySelectorAll("details.lb-chapter");
-    expect(chapters[1].querySelector("summary")!.textContent).toBe("By the end of Chapter IV1 new name");
-    expect(chapters[1].querySelector("blockquote footer")!.textContent).toBe("The Test of Time, Chapter III");
-    expect(chapters[0].querySelector(".lb-also")!.textContent).toBe("Also called Hale");
+    expect(chapters[1].querySelector("summary h3")!.textContent).toBe("Met by the end of Chapter IV");
+    expect(chapters[1].querySelector("summary")!.textContent).toContain("1 new person");
+    expect(chapters[1].querySelector("blockquote footer")!.textContent).toBe("Chapter III");
+    expect(chapters[0].querySelector(".lb-person-also")!.textContent).toBe("Also called Hale");
     unmount();
   });
 });
@@ -227,7 +240,7 @@ describe("what crawlers and assistants read", () => {
     const xml = sitemap();
     expect(xml).toContain("<loc>https://mothli.com/library</loc>");
     for (const book of BOOKS) {
-      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built}</lastmod>`);
+      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built > "2026-12-12" ? book.built : "2026-12-12"}</lastmod>`);
     }
   });
 
@@ -258,9 +271,11 @@ describe("plays", () => {
     const { container, unmount } = render(<BookPage book={PLAY} books={[PLAY]} />);
     expect(container.querySelector("h1")!.textContent).toBe("Ruritania: characters, act by act and scene by scene");
     const first = container.querySelector("details.lb-chapter")!;
-    expect(first.querySelector("summary")!.textContent).toBe("By the end of Act I, Scene I1 new name");
-    expect(first.querySelector(".lb-also")!.textContent).toBe("King of Ruritania");
-    expect(first.querySelector("blockquote footer")!.textContent).toBe("Ruritania, first words, Act I, Scene I");
+    expect(first.querySelector("summary h3")!.textContent).toBe("Met by the end of Act I, Scene I");
+    expect(first.querySelector(".lb-person-role")!.textContent).toBe("King of Ruritania");
+    expect(first.querySelector("blockquote footer")!.textContent).toBe("First words, Act I, Scene I");
+    expect(container.querySelector(".lb-upto-label")!.textContent).toBe("I’ve read or seen up to");
+    expect(container.querySelector("[data-step='1']")!.getAttribute("aria-label")).toBe("Next scene");
     expect(container.textContent).not.toContain("chapters ·");
     unmount();
   });
@@ -311,5 +326,144 @@ describe("one person's names", () => {
     const merged = structuredClone(BOOK);
     merged.cast[0].people[0].also = ["Hale", "Mrs. Hale"];
     expect(() => checkBooks([merged])).toThrow(/another person's name/);
+  });
+});
+
+/** public/site-library.js, run over a page drawn here as site.js runs it: after the page is read. */
+const SCRIPT = readFileSync(resolve(__dirname, "../../../public/site-library.js"), "utf8");
+function enhance() {
+  const page = window as unknown as { mothliPage?: (() => void)[] };
+  page.mothliPage = [];
+  new Function(SCRIPT)();
+  for (const hook of page.mothliPage) hook();
+}
+const THREE: Book = {
+  ...BOOK,
+  slug: "three-chapters",
+  cast: [
+    ...BOOK.cast,
+    { chapter: 7, label: "Chapter VII", people: [
+      { name: "Captain Vane", also: ["Vane"], line: "Captain Vane rode up the drive.", from: 7, from_label: "Chapter VII" },
+    ] },
+  ],
+};
+
+describe("the picker", () => {
+  afterEach(() => {
+    localStorage.clear();
+    document.body.innerHTML = "";
+  });
+
+  // Catches: the picker shown to a reader without the script (it would do nothing), or the people
+  // put into the page only by the script, where a search engine and a reader without it can't see them.
+  test("without the script the page is the closed chapters, and the picker waits hidden", () => {
+    const document = libraryFiles(SHELL, [THREE])["library/three-chapters.html"];
+    expect(document).toContain('<script src="/site-library.js" defer></script>');
+    const body = document.split("<body>")[1];
+    expect(body).toMatch(/<div class="lb-picker" data-picker="true" hidden="">/);
+    expect(body).toMatch(/<div class="lb-view" data-view="true" hidden=""><\/div>/);
+    expect(body).toMatch(/<div class="lb-locked" data-locked="true" hidden="">/);
+    expect([...body.matchAll(/<option value="(\d+)">([^<]+)<\/option>/g)].map(([, value, label]) => [value, label]))
+      .toEqual([["0", "Chapter I"], ["1", "Chapter IV"], ["2", "Chapter VII"]]);
+    for (const person of ["Mr. Hale", "Nora", "Captain Vane"]) expect(body).toContain(`>${person}</h4>`);
+  });
+
+  // Catches: anyone from after the chosen chapter shown, before or after the reader moves on.
+  test("with the script, only people met by the chosen chapter are shown, newest first", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const { container } = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    const names = () => [...container.querySelectorAll("[data-view] .lb-person-name")].map((name) => name.textContent);
+    const select = container.querySelector<HTMLSelectElement>("[data-upto]")!;
+    expect(container.querySelector("[data-picker]")!.hasAttribute("hidden")).toBe(false);
+    expect(container.querySelector("[data-chapters]")!.hasAttribute("hidden")).toBe(true);
+    expect(names()).toEqual(["Mr. Hale"]);
+    expect(container.querySelector("[data-count]")!.textContent).toBe("1 person so far");
+    expect(container.querySelector("[data-locked-title]")!.textContent).toBe("Everything after Chapter I is hidden, so nothing is spoiled.");
+    expect(container.querySelector<HTMLButtonElement>("[data-step='-1']")!.disabled).toBe(true);
+
+    fireEvent.change(select, { target: { value: "1" } });
+    expect(names()).toEqual(["Nora", "Mr. Hale"]);
+    expect(container.querySelector("[data-view] .lb-group--new h3")!.textContent).toBe("New by the end of Chapter IV");
+    expect(container.querySelector("[data-view]")!.textContent).not.toContain("Captain Vane");
+    expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBe("chapter-4");
+
+    fireEvent.click(container.querySelector("[data-further]")!);
+    expect(names()).toEqual(["Captain Vane", "Nora", "Mr. Hale"]);
+    expect(container.querySelector("[data-locked]")!.hasAttribute("hidden")).toBe(true);
+    expect(container.querySelector("[data-count]")!.textContent).toBe("3 people so far, the whole cast");
+
+    fireEvent.click(container.querySelector("[data-step='-1']")!);
+    fireEvent.click(container.querySelector("[data-step='-1']")!);
+    expect(names()).toEqual(["Mr. Hale"]);
+  });
+
+  test("it remembers the chapter for the book, and finds a name among those shown only", () => {
+    localStorage.setItem("mothli.whoswho.three-chapters", "chapter-4");
+    const { container } = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    expect(container.querySelector<HTMLSelectElement>("[data-upto]")!.value).toBe("1");
+    const find = container.querySelector<HTMLInputElement>("[data-find]")!;
+    fireEvent.input(find, { target: { value: "hale" } });
+    const shown = [...container.querySelectorAll("[data-view] .lb-person")].filter((card) => !card.hasAttribute("hidden"));
+    expect(shown.map((card) => card.querySelector("h4")!.textContent)).toEqual(["Mr. Hale"]);
+    fireEvent.input(find, { target: { value: "vane" } });
+    expect(container.querySelector(".lb-nobody")!.textContent).toBe("No one called “vane” yet, up to Chapter IV. They may not have appeared by then.");
+    expect(container.querySelector("[data-view]")!.textContent).not.toContain("Captain Vane");
+  });
+
+  // Catches: a link to a later chapter (shared, or a search result's jump to #chapter-N) showing
+  // people the reader hasn't met, or overwriting where they really are.
+  test("a link to a chapter never shows more than the reader has chosen, nor moves their place", () => {
+    history.replaceState(null, "", "#chapter-7");
+    const { container } = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    const names = () => [...container.querySelectorAll("[data-view] .lb-person-name")].map((name) => name.textContent);
+    expect(names()).toEqual(["Mr. Hale"]);
+    expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBeNull();
+    cleanup();
+    localStorage.setItem("mothli.whoswho.three-chapters", "chapter-4");
+    history.replaceState(null, "", "#chapter-1");
+    const again = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    expect(again.container.querySelector<HTMLSelectElement>("[data-upto]")!.value).toBe("0");
+    expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBe("chapter-4");
+    history.replaceState(null, "", "#");
+  });
+
+  test("surprise me chooses from matching books, skips repeats and clears stale suggestions", () => {
+    const { container } = render(<LibraryPage books={[BOOK, PLAY]} />);
+    enhance();
+    const button = container.querySelector<HTMLButtonElement>("[data-pick]")!;
+    const result = container.querySelector<HTMLElement>("[data-recommendation]")!;
+    const suggestion = () => result.querySelector("a")!.getAttribute("href");
+    fireEvent.click(button);
+    const first = suggestion();
+    fireEvent.click(button);
+    expect(suggestion()).not.toBe(first);
+    fireEvent.click(container.querySelector("[data-filter='play']")!);
+    expect(result.hidden).toBe(true);
+    fireEvent.click(button);
+    expect(suggestion()).toBe(bookPath(PLAY));
+    fireEvent.click(container.querySelector("[data-dismiss]")!);
+    expect(document.activeElement).toBe(button);
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "absent" } });
+    expect(button.disabled).toBe(true);
+    fireEvent.click(container.querySelector("[data-reset]")!);
+    expect(button.disabled).toBe(false);
+    expect(container.querySelector("[data-shown]")!.textContent).toBe("2 books");
+  });
+
+  test("the index's finder narrows the books by words and by kind", () => {
+    const { container } = render(<LibraryPage books={[BOOK, PLAY]} />);
+    enhance();
+    const visible = () => [...container.querySelectorAll("[data-books] > li")].filter((item) => !item.hasAttribute("hidden")).length;
+    expect(visible()).toBe(2);
+    fireEvent.click(container.querySelector("[data-filter='play']")!);
+    expect(visible()).toBe(1);
+    expect(container.querySelector("[data-shown]")!.textContent).toBe("1 of 2 books");
+    fireEvent.click(container.querySelector("[data-filter='all']")!);
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "ruritania" } });
+    expect(visible()).toBe(1);
   });
 });

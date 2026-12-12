@@ -1,164 +1,167 @@
-/** Hosted mode: the front page a first-time visitor sees (the welcome back after being signed
- * out, a payment link's checkout and the goodbye after deleting an account keep the plain
- * welcome in SignIn.tsx). It reads as one page of a book with Mothli living in its margin:
- * the moth flies in, lands beside each part, and writes its notes in blue pencil.
- *
- * Everything on it is drawn the same with or without JavaScript (the server writes it out
- * first, public/prerender.tsx), and the app's first draw over it changes nothing: the flying
- * moth and the lamp are drawn outside the page, and anything that moves waits for a tap. */
-import { type ReactNode, useEffect, useLayoutEffect, useState } from "react";
-import { Moth } from "../../ui/Moth";
-import { MothliMark } from "../../ui/MothliMark";
+/** The signed-out home page. The server and browser draw the same first example.
+ * The lamp and flying moth are enhancements outside the reading flow. */
+import { type ReactNode, useEffect, useState } from "react";
+import { SiteHeader } from "../SiteHeader";
 import { AboutMothli, SiteFooter } from "../PublicPage";
 import type { Site } from "../site";
-import { shownFor } from "./arrival";
 import { BookmarkDemo } from "./BookmarkDemo";
 import { Flyer } from "./Flyer";
+import { HeroDemo } from "./HeroDemo";
 import { MarkALine } from "./MarkALine";
 import { ShelfDemo } from "./ShelfDemo";
 import "./landing.css";
 
-// Layout effects in the browser only: the build draws this page without one.
-const useBrowserLayoutEffect = typeof document !== "undefined" && !import.meta.env.SSR
-  ? useLayoutEffect
-  : useEffect;
+const FAQ: { question: string; answer: ReactNode }[] = [
+  {
+    question: "How does Mothli avoid spoilers?",
+    answer: <p>Your bookmark sets the limit. Mothli uses passages up to that point to answer you. If the answer is still ahead, it’s designed to say so. Like any AI, it can make mistakes.</p>,
+  },
+  {
+    question: "Can I bring my own books?",
+    answer: <p>Yes. Upload a DRM-free EPUB, MOBI, AZW3 or FB2 file, or <a href="/library">browse free classics</a>. Copy-protected books, including most Kindle store purchases, can’t be opened.</p>,
+  },
+  {
+    question: "Does it work on my phone?",
+    answer: <p>Open Mothli in your browser on a phone, tablet or computer. Sign in with the same account and your place, notes and highlights follow you.</p>,
+  },
+  {
+    question: "What happens if I cancel?",
+    answer: <p>You keep the companion until your paid period ends. Your books, bookmarks, highlights and notes stay on your free account.</p>,
+  },
+  {
+    question: "Who sees what I read?",
+    answer: <p>Your books, conversations and notes are private to you. When you use the AI companion, the AI provider receives your prompts and relevant passages. Read more about <a href="/privacy">how Mothli handles your data</a>.</p>,
+  },
+];
 
-const THEME_KEY = "mothli.theme";
-
-export function Landing({ door, notes, site }: { door: ReactNode; notes: ReactNode; site: Site | null }) {
+export function Landing({ door, signIn, more, notes, site }: {
+  door: ReactNode; signIn: ReactNode; more: ReactNode; notes: ReactNode; site: Site | null;
+}) {
   const [lamp, setLamp] = useState(false);
+  const [search, setSearch] = useState("");
 
-  // Before the first paint: the opening's drawing-in carries on from where the written-out page
-  // had got to (arrival.ts), and the drawn moth in the margin gives way to the flying one.
-  useBrowserLayoutEffect(() => {
+  useEffect(() => {
     const root = document.documentElement;
-    root.style.setProperty("--lp-shift", `${-Math.round(shownFor())}ms`);
-    root.classList.add("lp-live");
+    const read = () => setLamp(root.dataset.theme === "dark");
+    read();
+    const theme = new MutationObserver(read);
+    theme.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+    const query = new URLSearchParams(window.location.search);
+    if (query.get("library") === "1") setSearch((query.get("q") ?? "").trim().slice(0, 100));
+
+    // A guide can link into a section before React and the book fonts finish laying it out.
+    const id = window.location.hash.slice(1);
+    let active = true;
+    if (id === "pricing" || id === "demo") {
+      const target = document.getElementById(id);
+      const align = () => {
+        if (active && window.location.hash === "#" + id) target?.scrollIntoView?.({ behavior: "instant" });
+      };
+      align();
+      void document.fonts?.ready.then(align);
+    }
     return () => {
-      root.classList.remove("lp-live", "lp-lamp");
-      root.style.removeProperty("--lp-shift");
+      active = false;
+      theme.disconnect();
     };
   }, []);
 
-  useEffect(() => {
-    setLamp(document.documentElement.dataset.theme === "dark");
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("lp-lamp", lamp);
-  }, [lamp]);
-
-  const switchLights = () => {
-    const off = !lamp;
-    setLamp(off);
-    document.documentElement.dataset.theme = off ? "dark" : "light";
-    try {
-      localStorage.setItem(THEME_KEY, off ? "dark" : "light");
-    } catch {
-      /* optional: the page still switches */
-    }
-  };
-
   return (
-    <div className="lp">
-      <header className="lp-top">
-        <span className="lp-brand">
-          <MothliMark size={34} />
-          <span>Mothli</span>
-        </span>
-        <button type="button" className="lp-lights" onClick={switchLights}>
-          <span className="lp-lights-bulb" aria-hidden="true" />
-          {lamp ? "Lights on" : "Lights off"}
-        </button>
-      </header>
-
+    <div className={lamp ? "lp lp-lamp" : "lp"}>
+      <a className="skip-link" href="#welcome-title">Skip to the page</a>
+      <SiteHeader signIn={signIn} />
       <main className="lp-main">
-        <section className="lp-sheet lp-hero" aria-labelledby="welcome-title">
-          <div className="lp-text">
-            <h1 id="welcome-title" className="lp-title">Read with a friend in the margin.</h1>
-            <p className="ml-spread-lede lp-lede lp-in lp-in--1">
-              Bring a book you love. Mothli reads along with you and only knows it as far as you’ve
-              read, so it can never spoil what happens next.
+        <section className="lp-hero" aria-labelledby="welcome-title">
+          <div className="lp-copy">
+            <p className="lp-eyebrow">Spoiler-free AI reading companion</p>
+            <h1 id="welcome-title" className="lp-title">
+              Ask your book. <em>Keep the surprise.
+                <svg viewBox="0 0 330 20" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M3 16Q144 -4 326 9Q180 5 110 17" pathLength="1" />
+                </svg>
+              </em>
+            </h1>
+            <p className="lp-lede">
+              {search
+                ? <>Sign in to find <bdi>“{search}”</bdi> in the free library. Your place and highlights will follow you across devices.</>
+                : "Forgot who someone is? Lost the plot after a week away? Mothli reads along with you and answers from the pages you’ve read so far."}
             </p>
-            <div className="lp-door lp-in lp-in--3">
-              {notes}
+            {notes}
+            <div className="lp-door">
               {door}
-              <p id="welcome-door" className="lp-small">
-                You’ll sign in on a secure page of its own. Mothli never sees your password.
-              </p>
+              {more}
+              <a className="lp-try" href="#demo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>
+                Try the demo
+              </a>
             </div>
+            <p id="welcome-door" className="lp-small">Free EPUB reader. <a href="#pricing">See plans for the AI companion</a>.</p>
           </div>
-          <div className="lp-margin lp-hero-margin">
-            <svg className="lp-rule" viewBox="0 0 8 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-              <path d="M4 0C2 50 6 90 4 150S2 260 5 320 3 380 4 400" pathLength={1} />
-            </svg>
-            <span className="lp-hero-moth" data-perch="hero">
-              <Moth size={64} />
-            </span>
-            <div className="m-hand lp-hero-note">
-              <p className="lp-pencil lp-pencil--1">Hi, I’m Mothli.</p>
-              <p className="lp-pencil lp-pencil--2">Lost track of who someone is? Just ask me.</p>
-              <p className="lp-pencil lp-pencil--3">I only know the pages you’ve read, so no spoilers. Promise.</p>
-            </div>
-            <svg className="lp-scribble" viewBox="0 0 120 70" aria-hidden="true" focusable="false">
-              <path d="M110 6C96 30 70 52 22 50" pathLength={1} />
-              <path d="M34 38 20 50l15 10" pathLength={1} />
-            </svg>
-          </div>
-          <p className="m-hand lp-onward">Scroll on, I’ll show you around.</p>
+          <HeroDemo />
         </section>
 
-        <section className="lp-sheet lp-sheet--book" aria-labelledby="lp-bookmark-title">
-          <div className="lp-text">
-            <h2 id="lp-bookmark-title" className="lp-heading">Ask anything. Hear nothing you haven’t read.</h2>
-            <p className="lp-lede">
-              Here’s Pride and Prejudice. Move the ribbon to where you’ve read up to, then ask
-              Mothli something, or read a <a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a>.
-            </p>
-          </div>
-          <div className="lp-margin">
-            <p className="m-hand lp-aside">Try asking how it ends. Go on, I dare you.</p>
+        <ShelfDemo />
+
+        <section id="demo" className="lp-lab" aria-labelledby="lp-bookmark-title">
+          <div className="lp-intro">
+            <p className="lp-eyebrow">Interactive demo · Pride and Prejudice</p>
+            <h2 id="lp-bookmark-title" className="lp-heading">Your bookmark sets the rules.</h2>
+            <p className="lp-lede">Try “Who’s Mr. Darcy?” at chapters III and XVI. Watch how the answer changes as you read.</p>
           </div>
           <BookmarkDemo />
         </section>
 
-        <section className="lp-sheet lp-sheet--mark" aria-labelledby="lp-mark-title">
-          <div className="lp-text">
-            <h2 id="lp-mark-title" className="lp-heading">Mark a line. Say what you think.</h2>
-            <p className="lp-lede">
-              Highlight whatever makes you laugh, wince or wonder, and react in your own words.
-              Mothli answers the way a friend would, right there in the margin. Tap a marked line
-              to try it.
-            </p>
+        <section className="lp-notes" aria-labelledby="lp-mark-title">
+          <div className="lp-intro">
+            <p className="lp-eyebrow">In the margins</p>
+            <h2 id="lp-mark-title" className="lp-heading">Did she really mean that?</h2>
+            <p className="lp-lede">Tap an underlined phrase to see how Mothli reads between the lines.</p>
           </div>
           <MarkALine />
         </section>
 
-        <section className="lp-sheet lp-sheet--shelf" aria-labelledby="lp-shelf-title">
-          <div className="lp-text">
-            <h2 id="lp-shelf-title" className="lp-heading">Your books, on your shelf.</h2>
-            <p className="lp-lede">
-              Upload your own EPUBs or <a href="/library">browse free classics</a>. Your place, your
-              highlights and your notes follow you to every device.
-            </p>
+        <section className="lp-return" aria-labelledby="lp-return-title">
+          <picture>
+            <source type="image/avif" media="(max-width: 520px)" srcSet="/illustrations/tea-390.avif" />
+            <img className="lp-engraving" loading="lazy" width="627" height="627" src="/illustrations/tea.webp" alt="" />
+          </picture>
+          <div>
+            <p className="lp-eyebrow">The story so far</p>
+            <h2 id="lp-return-title" className="lp-heading">A week away? <em>Or a year?</em></h2>
+            <p className="lp-lede">Open the book on any device and pick up where you left off. Get a quick recap of the story up to your bookmark, with the names and events you need to get going again.</p>
+            <p className="lp-read-more">Read a <a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a> →</p>
           </div>
-          <ShelfDemo />
         </section>
 
-        <section className="lp-sheet lp-sheet--plan" aria-label="Mothli and the plan">
-          <div className="lp-text">
-            <AboutMothli site={site} action={door} />
+        <div id="pricing" className="lp-pricing">
+          <AboutMothli site={site} action={door} />
+        </div>
+
+        <section className="lp-faq" aria-labelledby="lp-faq-title">
+          <div>
+            <p className="lp-eyebrow">FAQ</p>
+            <h2 id="lp-faq-title" className="lp-heading">Good to know</h2>
           </div>
-          <div className="lp-margin">
-            <span className="lp-perch lp-perch--plan" data-perch="plan" aria-hidden="true" />
-            <p className="m-hand lp-aside">The small print, in big print. No surprises.</p>
+          <div className="lp-faq-list">
+            {FAQ.map((item) => (
+              <details key={item.question} className="lp-faq-item">
+                <summary>
+                  <span>{item.question}</span>
+                  <span className="lp-faq-sign" aria-hidden="true" />
+                </summary>
+                <div className="lp-faq-answer">{item.answer}</div>
+              </details>
+            ))}
           </div>
+        </section>
+
+        <section className="lp-last" aria-labelledby="lp-last-title">
+          <span className="lp-perch" data-perch="last" aria-hidden="true" />
+          <h2 id="lp-last-title" className="lp-heading">Read with a friend in the margin.</h2>
+          {door}
         </section>
       </main>
-
-      <div className="lp-foot">
-        <SiteFooter site={site} />
-      </div>
+      <div className="lp-foot"><SiteFooter site={site} /></div>
       <Flyer lamp={lamp} />
     </div>
   );

@@ -4,6 +4,7 @@
  * one that could not be checked against the code. The operator's details come from the server's
  * settings, never from here. */
 import { createContext, type ReactNode, useContext } from "react";
+import { anchorOf } from "./guides/contents";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
@@ -70,11 +71,54 @@ function Mail({ operator }: { operator: Operator }) {
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="pp-section">
-      <h2>{title}</h2>
+      <h2 id={anchorOf(title)}>{title}</h2>
       {children}
     </section>
   );
 }
+
+/** Each page's headings, in order: its contents, shown beside the words (PublicPage.tsx). The
+ * same on the web and in the apps (AppPages.test.tsx). */
+export const CONTENTS: Record<PublicPageName, string[]> = {
+  terms: [
+    "Who runs Mothli",
+    "What Mothli is",
+    "Your account",
+    "Your books",
+    "Free reading, and the plan",
+    "Paying for the plan",
+    "Cancelling",
+    "Using Mothli fairly",
+    "Mothli’s answers come from AI",
+    "Changes",
+    "Ending your account",
+    "Our responsibility",
+    "The law",
+    "Contact",
+  ],
+  privacy: [
+    "Who is responsible",
+    "What we keep, and why",
+    "Who else handles it",
+    "What other readers can see",
+    "How long we keep it",
+    "Your copy, and your choices",
+    "Cookies, and what stays on your device",
+    "Children",
+    "Changes",
+  ],
+  refunds: [
+    "Cancel any time",
+    "Asking for a refund",
+    "After a refund",
+    "Your rights under the law",
+    "Something not working?",
+  ],
+  contact: [
+    "Who runs Mothli",
+    "Payments and receipts",
+  ],
+};
 
 export function Terms({ operator }: PageProps) {
   const app = useContext(InApp);

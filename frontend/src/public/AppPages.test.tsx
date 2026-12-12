@@ -135,7 +135,7 @@ describe("as the apps open them (?app=1)", () => {
     expect(container.querySelector("footer, nav")).toBeNull();
     expect(screen.queryByRole("link", { name: "Mothli home" })).toBeNull();
     expect(screen.queryByRole("link", { name: "Back to Mothli" })).toBeNull();
-    expect(screen.getByText("Mothli", { selector: ".ml-brand span" })).toBeTruthy();
+    expect(screen.getByText("Mothli", { selector: ".st-brand span" })).toBeTruthy();
     expect(app).not.toMatch(NEVER_IN_APP);
     expect(app).not.toMatch(NEVER_IN_APP_AS_WRITTEN);
     expect(container.innerHTML).not.toMatch(/paddle/i);

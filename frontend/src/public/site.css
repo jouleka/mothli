@@ -1,0 +1,204 @@
+/* What every public page shares (SiteHeader.tsx, the footer, public/site.js): the header, the
+ * light-or-dark switch, the gentle drift-in of parts marked `data-reveal`, and the paper the page
+ * sits on reaching the screen's edges on phones. Colours and type come from theme/mothli.css. */
+
+html { background: var(--m-bg); -webkit-text-size-adjust: 100%; }
+body { background: var(--m-bg); color: var(--m-body); }
+html.theme-switching,
+html.theme-switching * {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, fill 0.35s ease, stroke 0.35s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.theme-switching,
+  html.theme-switching * { transition: none !important; }
+}
+
+/* ---------- the header ---------- */
+.st-filters { position: absolute; }
+.st-top {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  padding: env(safe-area-inset-top) 0 0;
+  /* The paper reaches the screen's edges, past the page's own width, without widening the page. */
+  --st-paper: color-mix(in srgb, var(--m-bg) 92%, transparent);
+  --st-edge: var(--m-line-strong);
+  border-image: linear-gradient(to bottom, var(--st-paper) calc(100% - 1px), var(--st-edge) calc(100% - 1px)) fill 0 / 0 / 0 100vw;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.st-top.is-scrolled { --st-edge: var(--m-line); }
+
+.st-bar {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+  min-height: 80px;
+  justify-content: space-between;
+}
+.st-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--m-ink);
+  text-decoration: none;
+  font: italic 600 36px/1 var(--m-display);
+  letter-spacing: -0.01em;
+}
+.st-brand .moth { color: var(--m-mothli-ink); }
+.st-nav { display: flex; align-items: center; gap: 4px; font: 500 15px/1 var(--m-ui); }
+.st-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: var(--m-soft);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.st-nav a[aria-current="page"] { color: var(--m-ink); background: var(--m-surface-2); }
+@media (hover: hover) {
+  .st-nav a:hover { color: var(--m-ink); background: var(--m-surface-2); }
+}
+.st-tools { display: flex; align-items: center; gap: 14px; }
+.st-start {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 20px;
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  background: var(--m-cta);
+  color: var(--m-on-cta);
+  font: 600 15px/1 var(--m-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.st-start:hover { background: var(--m-cta-hover); }
+.st-start:active { transform: scale(0.97); }
+
+.st-theme {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: auto;
+  height: 42px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--m-ink);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.st-theme:active { transform: scale(0.94); }
+@media (hover: hover) {
+  .st-theme:hover { background: var(--m-surface-2); }
+}
+.st-theme svg {
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+.st-theme .st-theme-sun circle { fill: currentColor; stroke: none; }
+.st-theme-moon { opacity: 0; transform: rotate(-60deg) scale(0.6); }
+:root[data-theme="dark"] .st-theme-sun { opacity: 0; transform: rotate(90deg) scale(0.5); }
+:root[data-theme="dark"] .st-theme-moon { opacity: 1; transform: none; fill: currentColor; stroke: none; }
+
+.skip-link:focus { z-index: 60; }
+
+.st-theme-name { grid-area: 1 / 2; padding-left: 8px; font: 500 14px var(--m-ui); white-space: nowrap; }
+.st-theme-name span:last-child,
+:root[data-theme="dark"] .st-theme-name span:first-child { display: none; }
+:root[data-theme="dark"] .st-theme-name span:last-child { display: inline; }
+.st-menu { display: none; }
+.st-bar :focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: 2px; }
+@media (max-width: 1020px) {
+  .st-nav a { padding-inline: 9px; font-size: 14px; }
+  .st-theme-name { display: none; }
+  .st-theme { width: 42px; }
+  .st-tools { gap: 4px; }
+}
+@media (max-width: 880px) {
+  .st-bar { flex-wrap: wrap; gap: 0; min-height: 66px; }
+  .st-brand { font-size: 29px; gap: 6px; }
+  .st-brand .moth { width: 32px; }
+  .st-start { min-height: 40px; padding: 0 14px; font-size: 14px; }
+  .st-nav { order: 3; flex: 1 0 100%; flex-wrap: wrap; padding: 4px 0 10px; }
+  .st-ready .st-nav { display: none; }
+  .st-ready .st-menu {
+    width: 44px; height: 44px; margin-right: -8px; border: 0;
+    display: grid; align-content: center; justify-content: center; gap: 5px;
+    color: var(--m-ink); background: transparent; cursor: pointer;
+  }
+  .st-menu span { width: 20px; height: 2px; background: currentColor; }
+  .is-open .st-menu span:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .is-open .st-menu span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+  .st-ready .is-open .st-nav {
+    display: grid; position: absolute; z-index: 1; top: 100%; right: 0;
+    width: min(290px,100%); max-height: 70vh; overflow-y: auto;
+    background: var(--m-surface); border: 1px solid var(--m-line-strong);
+    border-radius: 8px; padding: 12px; box-shadow: var(--m-shadow);
+  }
+  .st-nav a { min-height: 44px; padding: 0 14px; font-size: 16px; }
+}
+@media (max-width: 380px) {
+  .st-brand { font-size: 25px; gap: 4px; }
+  .st-brand .moth { width: 25px; }
+  .st-start { font-size: 13px; padding-inline: 10px; }
+  .st-tools { gap: 0; }
+}
+
+/* ---------- parts that drift in as they're reached (site.js adds .reveal-ready) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal-ready [data-reveal].is-revealed { opacity: 1; transform: none; }
+}
+
+/* ---------- the footer, on every signed-out page ---------- */
+.pp-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+
+/* Browsers without color-mix(): solid paper behind the sticky bars, never see-through. */
+@supports not (color: color-mix(in srgb, red, blue)) {
+  .st-top,
+  .lp-dock,
+  .lb-picker,
+  .lb-dock,
+  .lb-finder { background: var(--m-bg) !important; }
+}
+
+/* Printing: everything shown, nothing waiting to drift in. */
+@media print {
+  .reveal-ready [data-reveal],
+  .lp-waiting { opacity: 1 !important; transform: none !important; }
+  .st-top,
+  .lp-dock,
+  .lp-flyer,
+  .lp-flyer-says { display: none !important; }
+}
+
+.pp-footer .pp-signature {
+  font: italic 600 38px/1 var(--m-display);
+  color: var(--m-ink);
+}
+.pp-footer .pp-signature:hover { text-decoration: none; }
+.pp-footer { justify-content: space-between; }
+.pp-footer nav::before, .pp-footer p { color: var(--m-soft); }
+@media (max-width: 740px) {
+  .pp-footer { grid-template-columns: 1fr; gap: 18px; }
+}

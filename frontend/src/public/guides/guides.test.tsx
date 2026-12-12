@@ -47,10 +47,10 @@ describe("the guides written out", () => {
   // over the guide), or the stylesheet lost.
   test("no script runs on them, and they keep the app's look", () => {
     for (const [name, document] of Object.entries(files)) {
-      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).not.toMatch(/<script(?![^>]*(application\/ld\+json|src=\"\/site(-[a-z]+)?\.js\"))/);
       expect(document, name).not.toContain("modulepreload");
       expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
-      expect(document, name).toContain('<html lang="en" data-theme="light">');
+      expect(document, name).toContain('<script src="/site.js"></script>');
       expect(document, name).not.toContain('<div id="root"></div>');
     }
   });
@@ -82,8 +82,13 @@ describe("the guides written out", () => {
   test("every link inside the site leads to a page that exists", () => {
     for (const [name, document] of Object.entries(files)) {
       const body = document.split("<body>")[1];
+      const page = new DOMParser().parseFromString(body, "text/html");
       for (const [, href] of body.matchAll(/href="([^"]+)"/g)) {
-        if (href.startsWith("#") || /^https?:\/\//.test(href)) continue;
+        if (href.startsWith("#")) {
+          expect(page.getElementById(href.slice(1)), `${name} links to missing ${href}`).toBeTruthy();
+          continue;
+        }
+        if (/^https?:\/\//.test(href) || href === "/#demo" || href === "/#pricing") continue;
         expect(KNOWN.has(href), `${name} links to ${href}`).toBe(true);
       }
     }
@@ -104,11 +109,61 @@ describe("the guides written out", () => {
   test("the sample recap stays behind its chapter boundary and leads to the source book", () => {
     const html = files["guides/spoiler-free-book-recaps.html"];
     const page = new DOMParser().parseFromString(html, "text/html");
-    const sample = page.querySelector("details");
+    const sample = page.querySelector<HTMLDetailsElement>(".gd-part details");
     expect(sample?.open).toBe(false);
     expect(sample?.querySelector("summary")?.textContent).toContain("through Chapter 3");
     expect(sample?.querySelector("[data-nosnippet]")?.textContent).toContain("dances twice with Jane");
     expect(page.querySelector('a[href="/library/pride-and-prejudice"]')).toBeTruthy();
+  });
+
+  // Catches: a contents link leading to no heading, or a part missing from the contents.
+  test("each guide's contents lead to its own headings, in order", () => {
+    for (const guide of GUIDES) {
+      const page = new DOMParser().parseFromString(files[`${guide.path.slice(1)}.html`], "text/html");
+      const contents = page.querySelector('nav[aria-label="On this page"]');
+      const headings = Array.from(page.querySelectorAll(".gd-body h2[id]")).filter((heading) => heading.id !== "related");
+      if (!contents) {
+        expect(headings.length, guide.path).toBeLessThanOrEqual(2);
+        continue;
+      }
+      const links = Array.from(contents.querySelectorAll("a")).map((link) => link.getAttribute("href"));
+      expect(links, guide.path).toEqual(headings.map((heading) => `#${heading.id}`));
+      expect(new Set(links).size, guide.path).toBe(links.length);
+    }
+  });
+
+  // Catches: a comparison whose short answer slipped below the table, or lost a side.
+  test("a comparison opens with its short answer, both sides named", () => {
+    const page = new DOMParser().parseFromString(files["compare/kindle-x-ray.html"], "text/html");
+    const first = page.querySelector(".gd-body")!.firstElementChild!;
+    expect(first.className).toBe("gd-verdict");
+    expect(Array.from(first.querySelectorAll("h2")).map((heading) => heading.textContent))
+      .toEqual(["Choose Mothli if…", "Choose Kindle if…"]);
+  });
+
+  test("each comparison jump leads to its table and phone labels match the column headings", () => {
+    for (const guide of GUIDES.filter((guide) => guide.section === "compare")) {
+      const page = new DOMParser().parseFromString(files[`${guide.path.slice(1)}.html`], "text/html");
+      const table = page.querySelector("table")!;
+      if (table.classList.contains("gd-table--vs")) {
+        expect(page.querySelector(".gd-verdict-head a")?.getAttribute("href")).toBe("#side-by-side");
+        expect(table.closest("section")?.querySelector("h2")?.id).toBe("side-by-side");
+      }
+      const headings = Array.from(table.querySelectorAll("thead th")).slice(1).map((th) => th.textContent);
+      for (const row of table.querySelectorAll("tbody tr")) {
+        expect(Array.from(row.querySelectorAll("td")).map((td) => td.dataset.label), guide.path).toEqual(headings);
+      }
+    }
+  });
+
+  test("each sample keeps answers in closed folds and later chapters out of the response", () => {
+    for (const slug of ["ai-reading-companion", "character-list-without-spoilers", "spoiler-free-book-recaps"]) {
+      const page = new DOMParser().parseFromString(files[`guides/${slug}.html`], "text/html");
+      const sample = page.querySelector(".gd-sample")!;
+      expect(sample.querySelectorAll("details:not([open]) [data-nosnippet]")).toHaveLength(4);
+      expect(sample.querySelector("details:last-child p")?.textContent).toContain("No weddings on these pages yet");
+      expect(sample.textContent).not.toMatch(/Wickham|Collins|proposal/);
+    }
   });
 
   test("a broken guide fails the build", () => {

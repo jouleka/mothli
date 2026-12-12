@@ -81,11 +81,11 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
     body = page.text
     for words in (
             "Read with a friend in the margin.",
-            "Mothli reads along with you and only knows it as far as you’ve read, so it can "
-            "never spoil what happens next.",
-            "I only know the pages you’ve read, so no spoilers. Promise.",
-            "Reading here is free, always: your books, your place, your highlights and the free library.",
-            "Mothli knows the book only as far as you’ve read it",
+            "Ask your book.",
+            "Mothli reads along with you and answers from the pages you’ve read so far.",
+            "Free EPUB reader.",
+            "Paid companion",
+            "Catch up with recaps that stop at your bookmark.",
             # The prices as the app writes them, from 12.99 a month and 79.99 a year.
             "$6.67 a month, billed $79.99 a year",
             "48% less than paying monthly.",
@@ -129,7 +129,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "Free reading, and the plan", "Paying for the plan", "Cancelling",
                     "Using Mothli fairly", "Mothli’s answers come from AI", "Changes",
                     "Ending your account", "Our responsibility", "The law", "Contact"):
-        assert f"<h2>{heading}</h2>" in found["/terms"].text, heading
+        assert heading in re.findall(r'<h2 id="[^"]+">([^<]+)</h2>', found["/terms"].text), heading
     assert "Paddle sells the plan to you on our behalf." in terms
     assert "Nothing in these terms takes away rights you have by law as a consumer." in terms
     privacy = text(found["/privacy"].text)
@@ -139,7 +139,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "What other readers can see", "How long we keep it",
                     "Your copy, and your choices", "Cookies, and what stays on your device",
                     "Children"):
-        assert f"<h2>{heading}</h2>" in found["/privacy"].text, heading
+        assert heading in re.findall(r'<h2 id="[^"]+">([^<]+)</h2>', found["/privacy"].text), heading
     refunds = text(found["/refunds"].text)
     assert "refunds are decided by Paddle" in refunds
     # A plan bought in the apps: Apple decides; Google Play for 48 hours, then Mothli.
@@ -171,7 +171,7 @@ def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, 
         app, web = found[f"{path}?app=1"], found[path]
         assert app.status_code == 200 and web.status_code == 200, path
         root = app.text.split('<div id="root">', 1)[1]
-        assert '<div class="mothli-library pp-page">' in root, path
+        assert '<div class="mothli-library pp-page gd-page pp-legal">' in root, path
         assert not APP_NEVER.search(app.text), (path, APP_NEVER.search(app.text))
         assert "@@" not in app.text, path
         # No link to the front page, the guides or the comparisons; links between the four
@@ -185,7 +185,7 @@ def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, 
                                         "https://play.google.com/store/account/",
                                         "https://support.google.com/googleplay/"))
                     or href in {f"{other}?app=1" for other in pages}), (path, href)
-        assert '<span class="ml-brand">' in root and 'aria-label="Mothli home"' not in root
+        assert '<span class="st-brand">' in root and 'aria-label="Mothli home"' not in root
         # Never kept by anything, so it cannot come back at the web's address.
         assert app.headers["cache-control"] == "no-store", path
         assert app.headers["content-type"].startswith("text/html")

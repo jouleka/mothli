@@ -96,15 +96,15 @@ jobs:
             if grep -q '@@' "page-$page.html"; then echo "/$page has a placeholder"; exit 1; fi
           done
           has page-.html 'Read with a friend in the margin.'
-          has page-.html 'so it can never spoil what happens next.'
+          has page-.html 'Mothli reads along with you and answers from the pages you’ve read so far.'
           has page-.html 'You’ll see the prices when you choose.'
           has page-.html 'who sells Mothli on our behalf.'
           has page-.html 'Mothli is run by Smoke Test Operator.'
           if grep -q 'billed yearly' page-.html; then echo "a price without Paddle"; exit 1; fi
           has page-terms.html 'Mothli is run by Smoke Test Operator, based in Testland'
-          has page-terms.html '<h2>Paying for the plan</h2>'
+          has page-terms.html '<h2 id="paying-for-the-plan">Paying for the plan</h2>'
           has page-terms.html 'mailto:contact@example.org'
-          has page-privacy.html '<h2>How long we keep it</h2>'
+          has page-privacy.html '<h2 id="how-long-we-keep-it">How long we keep it</h2>'
           has page-refunds.html 'refunds are decided by Paddle'
           has page-contact.html 'Smoke Test Operator, based in Testland.'
           # The four small-print pages as the Mothli apps open them (?app=1): written out from the
@@ -115,7 +115,7 @@ jobs:
             echo "/$page?app=1: $code"
             test "$code" = 200
             has "app-$page.html" 'id="root"><div class="mothli-library'
-            has "app-$page.html" '<span class="ml-brand">'
+            has "app-$page.html" '<span class="st-brand">'
             if grep -qiE 'paddle|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
               echo "/$page?app=1 shows the web's page"; exit 1
             fi

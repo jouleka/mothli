@@ -8,7 +8,7 @@
 // The app's components are drawn in a browser-like setting (jsdom, as the tests use) at the
 // address "/", signed out, online, with nothing remembered on the device: what a first visitor's
 // browser draws.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
@@ -29,7 +29,15 @@ const server = await createServer({
 });
 try {
   const { prerender } = await server.ssrLoadModule("/src/public/prerender.tsx");
-  const shell = readFileSync(resolve(here, "dist/index.html"), "utf8");
+  const assets = readdirSync(resolve(here, "dist/assets"));
+  // Start the heading and body fonts before the blocking theme script. These hints are
+  // for the prerendered public documents only, leaving the signed-in shell unchanged.
+  const fonts = assets
+    .filter((name) => /^(cormorant-garamond-latin-wght-(normal|italic)|eb-garamond-latin-400-normal)-.*\.woff2$/.test(name))
+    .map((name) => `<link rel="preload" href="/assets/${name}" as="font" type="font/woff2" crossorigin>`)
+    .join("\n    ");
+  const shell = readFileSync(resolve(here, "dist/index.html"), "utf8")
+    .replace('<script src="/site.js">', `${fonts}\n    <script src="/site.js">`);
   const out = resolve(here, "prerendered/public-pages.json");
   mkdirSync(dirname(out), { recursive: true });
   const written = prerender(shell);
@@ -38,9 +46,13 @@ try {
   console.log(`public pages: ${documents} documents, ${Object.keys(written.money).length} currencies -> prerendered/public-pages.json`);
 
   const { guideFiles, libraryFiles, shelfFiles, sitemap, robotsText, llmsText } = await server.ssrLoadModule("/src/public/guides/render.tsx");
-  const guides = guideFiles(shell);
-  const books = libraryFiles(shell);
-  const shelves = shelfFiles(shell);
+  // Use the public CSS entry for static HTML, keeping reader and account styles out of these pages.
+  const styles = assets.filter((name) => /^publicPages-.*\.css$/.test(name));
+  const staticShell = shell.replace(/href="\/assets\/index-[^"]+\.css"/, `href="/assets/${styles[0]}"`);
+  if (styles.length !== 1 || shell === staticShell) throw new Error("Missing public or app stylesheet");
+  const guides = guideFiles(staticShell);
+  const books = libraryFiles(staticShell);
+  const shelves = shelfFiles(staticShell);
   const files = { ...guides, ...books, ...shelves };
   for (const [name, html] of Object.entries(files)) {
     const file = resolve(here, "dist", name);

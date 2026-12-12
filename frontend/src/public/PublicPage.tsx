@@ -5,16 +5,16 @@
  * and Paddle's script never loads here. */
 import { type ReactNode, createContext, useCallback, useContext, useEffect, useState } from "react";
 import { Button } from "../ui/Button";
-import { MothliMark } from "../ui/MothliMark";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
-import { Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
+import { Contents } from "./guides/contents";
+import { CONTENTS, Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
 import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
 import "./public.css";
+import "./site.css";
+import { SiteHeader } from "./SiteHeader";
 import "./guides/guides.css";
-import "./library/library.css";
-import "./library/shelves.css";
 
 export const NOT_OPEN =
   "Mothli isn’t open for sign-ups here yet. Who runs it and how to reach them aren’t published on this server, so its terms aren’t either. Please come back later.";
@@ -98,6 +98,7 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
   const known = operator ?? site?.operator ?? null;
   return (
     <footer className="pp-footer">
+      <a className="pp-signature" href="/">Mothli</a>
       <nav aria-label="About Mothli">
         <ul>
           <li><a href={PAGE_PATHS.terms}>Terms</a></li>
@@ -106,11 +107,12 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
           <li><a href={PAGE_PATHS.contact}>Contact</a></li>
         </ul>
       </nav>
-      {/* The guides and comparisons: plain pages of their own (guides/), not the app's. */}
+      {/* The guides, comparisons and free classics: plain pages of their own (guides/, library/), not the app's. */}
       <nav aria-label="Reading guides">
         <ul>
           <li><a href="/guides">Guides</a></li>
           <li><a href="/compare">Compare</a></li>
+          <li><a href="/library">Free classics</a></li>
         </ul>
       </nav>
       {known && <p>Mothli is run by {known.legal_name}.</p>}
@@ -127,44 +129,38 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
   const shown = given === undefined ? planShown(site?.plan ?? null) : given;
   return (
     <section className="pp-about" aria-labelledby="about-title">
-      <h2 id="about-title">A reading friend who never spoils the ending</h2>
-      <ul className="pp-points">
-        <li>
-          <strong>Bring your books.</strong> Upload your own EPUBs, or pick a free classic from the
-          library.
-        </li>
-        <li>
-          <strong>Ask anything.</strong> Who was that again? What just happened? Mothli knows the
-          book only as far as you’ve read it, so it can’t spoil what comes next.
-        </li>
-        <li>
-          <strong>Keep your place.</strong> Your highlights, notes and bookmarks are kept for you,
-          on every device.
-        </li>
-      </ul>
-
-      <h2 id="plan-title">Free to read. Mothli is the plan.</h2>
-      <p>
-        Reading here is free, always: your books, your place, your highlights and the free library.
-        Mothli, a friend to talk with in every book, along with who’s who and the story so far, is the plan.
-      </p>
-      {shown ? (
-        <ul className="pp-prices" aria-labelledby="plan-title">
-          <li className="pp-price">
-            <h3>Yearly</h3>
-            <p className="pp-price-main">{yearlyMonth(shown.yearlyPerMonth, shown.yearlyTotal)}</p>
-            {shown.saving !== null && <p>{yearlySaving(shown.saving)}</p>}
-          </li>
-          <li className="pp-price">
-            <h3>Monthly</h3>
-            <p className="pp-price-main">{monthlyTotal(shown.monthly)}</p>
-          </li>
+      <div className="pp-free">
+        <p className="lp-eyebrow">Free reader</p>
+        <h2 id="about-title">Bring a book.</h2>
+        <p>Read your own EPUBs or explore thousands of free classics. Keep your place, highlights and notes in sync across your devices.</p>
+        <img className="lp-engraving" src="/illustrations/moth.webp" alt="" loading="lazy" width="627" height="627" />
+        <p className="m-hand">Yours to read, always free.</p>
+      </div>
+      <div className="pp-paid">
+        <p className="lp-eyebrow">Paid companion</p>
+        <h2 id="plan-title">Bring Mothli along.</h2>
+        <ul className="pp-points">
+          <li>Chat about a confusing passage without leaving the page.</li>
+          <li>Keep track of the cast as you meet new characters.</li>
+          <li>Catch up with recaps that stop at your bookmark.</li>
         </ul>
-      ) : (
-        <p>The plan is paid monthly or yearly. You’ll see the prices when you choose.</p>
-      )}
-      {/* The way in, again beside the prices (the welcome's own door, the same action). */}
-      {action && <div className="pp-cta">{action}</div>}
+        {shown ? (
+          <ul className="pp-prices" aria-labelledby="plan-title">
+            <li className="pp-price">
+              <h3>Yearly</h3>
+              <p className="pp-price-main">{yearlyMonth(shown.yearlyPerMonth, shown.yearlyTotal)}</p>
+              {shown.saving !== null && <p>{yearlySaving(shown.saving)}</p>}
+            </li>
+            <li className="pp-price">
+              <h3>Monthly</h3>
+              <p className="pp-price-main">{monthlyTotal(shown.monthly)}</p>
+            </li>
+          </ul>
+        ) : (
+          <p>The plan is paid monthly or yearly. You’ll see the prices when you choose.</p>
+        )}
+      </div>
+      {action && <div className="pp-cta">{action}<p>Sign in free, then add the plan in your account.</p></div>}
       <p className="pp-quiet">
         {DAILY_RHYTHM} Cancel any time from Your account, and keep reading for free either way. Payments are
         handled by Paddle, who sells Mothli on our behalf.
@@ -189,42 +185,37 @@ export function PublicPage({ page, app: given }: { page: PublicPageName; app?: b
   const operator = site?.operator ?? null;
   const Body = { terms: Terms, privacy: Privacy, refunds: Refunds, contact: Contact }[page];
   return (
-    <div className="mothli-library pp-page">
+    <div className="mothli-library pp-page gd-page pp-legal">
       <a className="skip-link" href="#page-main">Skip to the page</a>
-      <header className="ml-top">
-        {app ? (
-          <span className="ml-brand">
-            <MothliMark className="ml-brand-mark" size={38} />
-            <span>Mothli</span>
-          </span>
-        ) : (
-          <a className="ml-brand" href="/" aria-label="Mothli home">
-            <MothliMark className="ml-brand-mark" size={38} />
-            <span>Mothli</span>
-          </a>
-        )}
-      </header>
+      <SiteHeader app={app} />
       <main id="page-main" className="pp-main" tabIndex={-1}>
-        <article className="pp-article">
-          <h1>{title}</h1>
-          {failed ? (
-            <div className="pp-problem">
-              <p role="alert">{SITE_FAILED}</p>
-              <Button variant="secondary" onClick={retry}>Try again</Button>
-            </div>
-          ) : site === null ? (
-            <p role="status" aria-busy="true" className="pp-quiet">One moment…</p>
-          ) : operator ? (
-            <>
-              {page !== "contact" && <p className="pp-updated">Last updated {UPDATED}</p>}
+        <article className="pp-article gd-article pp-doc">
+          <header className="gd-hero pp-doc-head">
+            <p className="gd-eyebrow">The small print</p>
+            <h1>{title}</h1>
+            {operator && !failed && page !== "contact" && <p className="pp-updated">Last updated {UPDATED}</p>}
+          </header>
+          {/* The contents link within the page; the apps' pages carry no links but their own. */}
+          <div className="gd-side">
+            {operator && !app && !failed && CONTENTS[page].length > 2 && <Contents titles={CONTENTS[page]} />}
+          </div>
+          <div className="gd-body">
+            {failed ? (
+              <div className="pp-problem">
+                <p role="alert">{SITE_FAILED}</p>
+                <Button variant="secondary" onClick={retry}>Try again</Button>
+              </div>
+            ) : site === null ? (
+              <p role="status" aria-busy="true" className="pp-quiet">One moment…</p>
+            ) : operator ? (
               <InApp.Provider value={app}>
                 <Body operator={operator} writer={site.writer} />
               </InApp.Provider>
-            </>
-          ) : (
-            <p className="pp-not-open">{NOT_OPEN}</p>
-          )}
-          {!app && <p className="pp-back"><a href="/">Back to Mothli</a></p>}
+            ) : (
+              <p className="pp-not-open">{NOT_OPEN}</p>
+            )}
+            {!app && <p className="pp-back"><a href="/">Back to Mothli</a></p>}
+          </div>
         </article>
       </main>
       {!app && <SiteFooter operator={operator} />}

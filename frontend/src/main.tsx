@@ -24,9 +24,8 @@ import "./shelf/account.css";
 import "./ui/mothli-plan.css";
 import "./shelf/shelf-redesign.css";
 import "./public/public.css";
+import "./public/site.css";
 import "./public/guides/guides.css";
-import "./public/library/library.css";
-import "./public/library/shelves.css";
 import "./public/landing/landing.css";
 import "./history/reading-history.css";
 import { routedPublicPage } from "./public/pages";
@@ -52,9 +51,13 @@ import "./theme/mothli.css";
 import "./theme/bookish.css";
 
 // Light or dark, remembered per device; the reader keeps it in sync with its theme preference.
+// With nothing remembered the device's own setting decides (public/site.js has usually set it
+// already, before the first paint; this repeats it for pages without that script).
 try {
   const savedTheme = localStorage.getItem("mothli.theme");
-  document.documentElement.dataset.theme = savedTheme === "dark" ? "dark" : "light";
+  const deviceDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false;
+  document.documentElement.dataset.theme =
+    savedTheme === "dark" || savedTheme === "light" ? savedTheme : deviceDark ? "dark" : "light";
 } catch {
   document.documentElement.dataset.theme = "light";
 }

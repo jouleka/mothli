@@ -55,7 +55,7 @@ const books = libraryFiles(SHELL);
 const guides = guideFiles(SHELL);
 const ALL = { ...guides, ...books, ...shelves };
 const KNOWN = new Set<string>([
-  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...BOOKS.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),
 ]);
@@ -84,7 +84,7 @@ describe("the author and collection pages written out", () => {
 
   test("no script runs on them, and they keep the app's look", () => {
     for (const [name, document] of Object.entries(shelves)) {
-      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).not.toMatch(/<script(?![^>]*(application\/ld\+json|src=\"\/site(-[a-z]+)?\.js\"))/);
       expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
     }
   });

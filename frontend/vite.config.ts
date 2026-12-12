@@ -68,6 +68,7 @@ export default defineConfig({
   build: {
     // Foliate's PDF adapter loads its bundled layer CSS at module initialization.
     target: "es2022",
+    rollupOptions: { input: { index: "index.html", publicPages: "src/public/static.css" } },
   },
   server: {
     port: 5173,
