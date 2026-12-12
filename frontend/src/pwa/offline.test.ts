@@ -380,6 +380,15 @@ describe("tenant-scoped offline outbox", () => {
     });
   });
 
+  test("the signed-out landing page consumes the session reply and clears the saved session", async () => {
+    const reply = new Response('{"detail":"Authentication required"}', { status: 401 });
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(reply);
+    localStorage.setItem("litlet.offline.session", JSON.stringify({ user: { id: owner } }));
+    expect(await initializeOfflineSupport()).toBeNull();
+    expect(reply.bodyUsed).toBe(true);
+    expect(localStorage.getItem("litlet.offline.session")).toBeNull();
+  });
+
   test("a stalled session check aborts and resumes the same owner's valid offline session", async () => {
     vi.useFakeTimers();
     vi.spyOn(navigator, "onLine", "get").mockReturnValue(false);

@@ -404,6 +404,9 @@ export async function initializeOfflineSupport(): Promise<
       await setOwner(LOCAL_OWNER);
       session = undefined;
     } else if (response.status === 401) {
+      // Chromium can keep a streamed 401 pending until the unread body is collected.
+      // Drain the signed-out reply without delaying cleanup or treating it as an offline error.
+      void response.text().catch(() => undefined);
       await purgeOfflineTenant();
       session = null;
     } else {
