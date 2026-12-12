@@ -76,12 +76,14 @@ export function ReaderControls({
   status,
   nameTaps,
   onNameTapsChange,
+  onStartOver,
 }: {
   preferences: ReaderPreferences;
   onChange: (preferences: ReaderPreferences) => void;
   status: PreferenceSaveStatus;
   /** Whether names Mothli knows are underlined and tappable. Kept per device, not synced. */
   nameTaps?: boolean;
+  onStartOver?: () => void;
   onNameTapsChange?: (on: boolean) => void;
 }) {
   const { open, closing, id, triggerRef, panelRef, toggle, close } =
@@ -130,14 +132,14 @@ export function ReaderControls({
       <button
         ref={triggerRef}
         type="button"
-        className="plain reader-tool appearance-trigger"
+        className="plain reader-tool appearance-trigger mr-aa"
+        title="Reading appearance"
         aria-label="reading appearance"
         aria-expanded={open && !closing}
         aria-controls={id}
         onClick={toggle}
       >
-        <Icon name="type" />
-        <span>Appearance</span>
+        <span aria-hidden="true">Aa</span>
       </button>
       {open && (
         <section
@@ -160,6 +162,15 @@ export function ReaderControls({
             >
               <Icon name="close" />
             </Button>
+          </div>
+          <div className="appearance-preview" aria-hidden="true"
+            data-preview-theme={preferences.theme}
+            data-preview-size={preferences.font_size}
+            data-preview-spacing={preferences.line_height}
+            data-preview-typeface={preferences.typeface}
+            data-preview-margins={preferences.margins}
+            data-preview-measure={preferences.measure}>
+            <p>A moth settled on the edge of the page.</p>
           </div>
           <div className="appearance-groups appearance-essentials">
             {renderGroup(GROUPS.find((group) => group.key === "theme")!)}
@@ -203,6 +214,11 @@ export function ReaderControls({
               {GROUPS.filter((group) => group.key !== "theme" && group.key !== "font_size").map(renderGroup)}
             </div>
           </div>
+          {onStartOver && (
+            <button type="button" className="plain reader-reset" onClick={onStartOver}>
+              <Icon name="refresh" size={16} /> Start over
+            </button>
+          )}
           <p
             className={`preference-status ${status}`}
             role="status"

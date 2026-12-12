@@ -1052,6 +1052,7 @@ export function ReadingHistory({
               </figure>
             ) : (
               <div className="ml-note ml-note--stacked">
+                <img className="rh-plate" alt="" width="627" height="627" src="/illustrations/tea.webp" />
                 <Moth size={64} />
                 <div className="m-hand ml-note-text ml-note-text--large">
                   {page && !empty ? (

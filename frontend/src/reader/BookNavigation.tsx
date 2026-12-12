@@ -126,6 +126,13 @@ export function ReaderNavigation({
     [],
   );
 
+  // Open a long contents list at the reader's place without moving keyboard focus.
+  useEffect(() => {
+    if (open && view === "contents") {
+      panelRef.current?.querySelector('[aria-current="location"]')?.scrollIntoView?.({ block: "nearest" });
+    }
+  }, [open, view, panelRef, toc]);
+
   const submit = async (event: FormEvent) => {
     event.preventDefault();
     const value = query.trim();
@@ -150,6 +157,7 @@ export function ReaderNavigation({
         ref={triggerRef}
         type="button"
         className="plain reader-tool navigation-trigger"
+        title="Contents"
         aria-label="contents"
         aria-expanded={open && !closing}
         aria-controls={id}

@@ -5,6 +5,8 @@ import {
   normalizeReaderPreferences,
   READER_THEME_COLORS,
   ReaderPreferenceSaver,
+  readCachedReaderPreferences,
+  cacheReaderPreferences,
   withAppTheme,
 } from "./readerPreferences";
 
@@ -26,6 +28,22 @@ describe("reader typography presets", () => {
     );
     return (lighter + 0.05) / (darker + 0.05);
   };
+
+  test("uses device brightness for a new book and respects saved choices", () => {
+    const data = new Map<string, string>();
+    const store = {
+      getItem: (key: string) => data.get(key) ?? null,
+      setItem: (key: string, value: string) => data.set(key, value),
+      removeItem: (key: string) => data.delete(key),
+    };
+    const open = () => withAppTheme(readCachedReaderPreferences("new", store, "night"), store);
+    expect(open().theme).toBe("night");
+    data.set("mothli.theme", "light");
+    expect(open().theme).toBe("paper");
+    data.clear();
+    cacheReaderPreferences("new", { ...DEFAULT_READER_PREFERENCES, theme: "sepia" }, store);
+    expect(open().theme).toBe("sepia");
+  });
 
   test("rejects unknown cached values instead of injecting arbitrary CSS", () => {
     expect(

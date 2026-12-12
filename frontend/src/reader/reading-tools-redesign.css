@@ -9,32 +9,22 @@
 }
 .reader-controls .appearance-panel { width: min(440px, calc(100vw - 40px)); }
 .reader-controls .appearance-heading { margin-bottom: 18px; }
-.reader-controls .appearance-preview-frame { margin-bottom: 24px; }
 .reader-controls .appearance-preview {
-  padding: 20px 24px;
-  border: 1px solid #e6e1d9;
-  border-radius: 15px;
-  background: #fffcf5;
-  color: #252431;
+  padding: 12px 24px;
+  margin-bottom: 18px;
+  border: 1px solid var(--m-line);
+  border-radius: 4px;
+  background: #fffdf7;
+  color: #2a251e;
   font: 20px/1.6 Georgia, serif;
+  text-align: center;
   overflow-wrap: anywhere;
 }
-.reader-controls .appearance-preview p { margin: 8px auto 0; }
-.reader-controls .appearance-preview-kicker {
-  font: 600 10px/1.5 var(--font-ui);
-  letter-spacing: .13em;
-  text-transform: uppercase;
-  opacity: .68;
-}
-.reader-controls .appearance-preview-caption {
-  display: block;
-  margin-top: 9px;
-  text-align: center;
-  font-size: 11px;
-  color: var(--ink-soft);
-}
-.reader-controls [data-preview-theme="sepia"] { background: #f3e4c4; color: #34261b; border-color: #e6d5b5; }
-.reader-controls [data-preview-theme="night"] { background: #1c1c29; color: #eceaf3; border-color: #1c1c29; }
+.reader-controls .appearance-preview p { margin: 0 auto; }
+.reader-controls [data-preview-theme="sepia"] { background: #f1e6cb; color: #34281b; }
+.reader-controls [data-preview-theme="night"] { background: #1e1a15; color: #e0d5bf; }
+.reader-controls [data-preview-typeface="serif"] { font-family: var(--m-book); }
+.reader-controls .reader-reset { display: inline-flex; align-items: center; gap: 8px; color: var(--m-accent); min-height: 44px; font: 500 14px var(--m-ui); }
 .reader-controls [data-preview-size="small"] { font-size: 18px; }
 .reader-controls [data-preview-size="large"] { font-size: 22.5px; }
 .reader-controls [data-preview-size="x-large"] { font-size: 25px; }
@@ -124,7 +114,7 @@
 .reader-marks .mark-delete { font-size: 11px; color: var(--ink-soft); }
 .reader-marks .marks-export { margin-top: 18px; font-size: 11px; color: var(--accent); }
 @media (prefers-color-scheme: dark) {
-  .reader-controls [data-preview-theme="system"] { background: #1c1c29; color: #eceaf3; border-color: #1c1c29; }
+  .reader-controls [data-preview-theme="system"] { background: #1e1a15; color: #e0d5bf; }
 }
 @media (max-width: 900px) {
   .reader-controls .appearance-panel,

@@ -373,7 +373,7 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
       <header className="ml-hc-head">
         <Moth size={46} mood={busy ? "thinking" : "idle"} className="ml-hc-moth" />
         <div className="ml-hc-title">
-          <h2 id={titleId}>Talk with Mothli about your books</h2>
+          <h2 id={titleId}>Talk with Mothli</h2>
           <p>One conversation across your whole shelf.</p>
         </div>
         <div className="ml-hc-actions">

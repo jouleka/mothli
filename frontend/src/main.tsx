@@ -36,7 +36,6 @@ import "./reader/companion.css";
 import "./reader/moth-corner.css";
 import "./reader/reader.css";
 import "./reader/panels.css";
-import "./reader/simple-reader.css";
 import "./reader/reading-tools-redesign.css";
 import "./reader/notebook.css";
 import "./reader/name-card.css";
@@ -81,7 +80,8 @@ function preloadSignedIn(session: OfflineSession | null | undefined): Promise<un
   const search = new URLSearchParams(window.location.search);
   const first = search.get("book") ? loadReader() : search.has("library") ? loadLibrary()
     : search.has("history") ? loadHistory() : loadShelf();
-  return first.catch(() => undefined);
+  // Only the web app needs this layer. Keep the public pages and embedded reader independent.
+  return Promise.allSettled([first, import("./theme/reading-room.css")]);
 }
 
 // Router-less view switch for the shelf, the free library and the reader.

@@ -349,6 +349,15 @@ const ownerA = "05dbebd1-e9e8-4be8-8172-eb65ca8d2a67";
 const ownerB = "ae7eb4ca-c15e-4b0e-9476-15e671a005b9";
 
 describe("Library interactions", () => {
+  test("opens the book on display when its cover is pressed", async () => {
+    const user = userEvent.setup();
+    mocks.books.mockResolvedValue(library);
+    const onOpen = vi.fn();
+    render(<Shelf onOpen={onOpen} />);
+    await user.click(await screen.findByRole("button", { name: "Open featured book" }));
+    expect(onOpen).toHaveBeenCalledWith("lantern");
+  });
+
   test("keeps utilities in a keyboard-dismissible disclosure and restores focus", async () => {
     const user = userEvent.setup();
     const session = {

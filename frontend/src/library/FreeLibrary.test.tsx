@@ -87,12 +87,42 @@ describe("The Library", () => {
     expect(await axeAA(container)).toHaveNoViolations();
   });
 
+  test("Surprise me previews a matching book and returns focus without adding", async () => {
+    const user = userEvent.setup();
+    render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+    await user.click(await screen.findByRole("button", { name: "Filters" }));
+    await user.selectOptions(screen.getByRole("combobox", { name: "Mood" }), "chills");
+    await screen.findByText("2 books");
+    const surprise = screen.getByRole("button", { name: "Surprise me" });
+    await user.click(surprise);
+    const dialog = await screen.findByRole("dialog");
+    expect(within(dialog).getByRole("heading").textContent).toBe("Dracula");
+    await user.keyboard("{Escape}");
+    expect(document.activeElement).toBe(surprise);
+    expect(mocks.addClassic).not.toHaveBeenCalled();
+  });
+
+  test("Surprise me skips owned books and offers a different title on a second roll", async () => {
+    const user = userEvent.setup();
+    render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+    await screen.findByText("On your shelf");
+    const surprise = screen.getByRole("button", { name: "Surprise me" });
+    const names = [];
+    for (let roll = 0; roll < 2; roll++) {
+      await user.click(surprise);
+      const dialog = await screen.findByRole("dialog");
+      names.push(within(dialog).getByRole("heading").textContent);
+      await user.keyboard("{Escape}");
+    }
+    expect(names.sort()).toEqual(["Dracula", "Emma"]);
+  });
+
   test("a mood narrows the library to a grid that keeps loading, and remembers itself in the address", async () => {
     const user = userEvent.setup();
     render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
-    const mood = await screen.findByRole("button", { name: "Keep me up at night" });
-    await user.click(mood);
-    expect(mood.getAttribute("aria-pressed")).toBe("true");
+    await user.click(await screen.findByRole("button", { name: "Filters" }));
+    const mood = screen.getByRole("combobox", { name: "Mood" });
+    await user.selectOptions(mood, "chills");
     expect(await screen.findByText("2 books")).toBeTruthy();
     const chills = { q: "", language: "", genre: "", mood: "chills", limit: 60 };
     expect(mocks.classics).toHaveBeenCalledWith(chills);
@@ -115,7 +145,7 @@ describe("The Library", () => {
     expect(window.location.search).toBe("?library=1");
 
     // going back to a filter already seen shows it at once, both pages, asking for nothing
-    await user.click(screen.getByRole("button", { name: "Keep me up at night" }));
+    await user.selectOptions(mood, "chills");
     expect(screen.getByRole("button", { name: "Carmilla, Joseph Sheridan Le Fanu" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Dracula, Bram Stoker" })).toBeTruthy();
     expect(mocks.classics.mock.calls.length).toBe(asked);
@@ -129,9 +159,11 @@ describe("The Library", () => {
     );
     render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
     await user.click(await screen.findByRole("button", { name: "See all: Keep me up at night" }));
-    expect(screen.getByRole("button", { name: "Keep me up at night" }).getAttribute("aria-pressed")).toBe("true");
-    await user.click(screen.getByRole("button", { name: "Keep me up at night" }));
-    await user.click(screen.getByRole("button", { name: "Romance" }));
+    await user.click(screen.getByRole("button", { name: /Filters/ }));
+    const mood = screen.getByRole("combobox", { name: "Mood" }) as HTMLSelectElement;
+    expect(mood.value).toBe("chills");
+    await user.selectOptions(mood, "");
+    await user.selectOptions(screen.getByRole("combobox", { name: "Genre" }), "romance");
     expect(await screen.findByRole("button", { name: "Emma, Jane Austen" })).toBeTruthy();
     await user.selectOptions(screen.getByRole("combobox", { name: "Language" }), "French");
     expect(await screen.findByRole("button", { name: "Fantine, Victor Hugo" })).toBeTruthy();
@@ -150,6 +182,7 @@ describe("The Library", () => {
       mocks.classics.mockResolvedValue({ ...summary, languages: [
         ...summary.languages, { code: "enm", count: 3 }, { code: "arp", count: 2 }, { code: "xqz", count: 1 }] });
       render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+      await userEvent.click(await screen.findByRole("button", { name: "Filters" }));
       const select = await screen.findByRole("combobox", { name: "Language" });
       const names = within(select).getAllByRole("option").map((option) => option.textContent);
       expect(names).toEqual(["Any language", "English", "French", "Middle English", "Arapaho"]);
@@ -252,31 +285,30 @@ describe("The Library", () => {
     expect(await screen.findByRole("region", { name: "Most read right now" })).toBeTruthy();
   });
 
-  test("the mood and genre rows slide with the mouse wheel and by pulling, without picking a chip", async () => {
+  test("the filter disclosure closes with Escape and clearing keeps the search", async () => {
+    const user = userEvent.setup();
     render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
-    const chip = await screen.findByRole("button", { name: "Keep me up at night" });
-    const row = chip.closest("ul")!;
-    Object.defineProperty(row, "scrollWidth", { configurable: true, value: 900 });
-    Object.defineProperty(row, "clientWidth", { configurable: true, value: 300 });
+    const toggle = await screen.findByRole("button", { name: "Filters" });
+    expect(screen.queryByRole("combobox")).toBeNull();
+    await user.click(toggle);
+    await user.selectOptions(screen.getByRole("combobox", { name: "Language" }), "fr");
+    await user.keyboard("{Escape}");
+    expect(document.activeElement).toBe(toggle);
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    await user.type(screen.getByRole("searchbox"), "Jane");
+    await user.click(toggle);
+    await user.click(screen.getByRole("button", { name: "Clear filters" }));
+    expect(window.location.search).toBe("?library=1&q=Jane");
+  });
 
-    // rolling down slides the row and keeps the page still; at the start, rolling up is left to the page
-    const down = new WheelEvent("wheel", { deltaY: 120, bubbles: true, cancelable: true });
-    row.dispatchEvent(down);
-    expect(row.scrollLeft).toBe(120);
-    expect(down.defaultPrevented).toBe(true);
-    row.scrollLeft = 0;
-    const up = new WheelEvent("wheel", { deltaY: -120, bubbles: true, cancelable: true });
-    row.dispatchEvent(up);
-    expect(up.defaultPrevented).toBe(false);
-    // a sideways gesture is the browser's own business
-    const sideways = new WheelEvent("wheel", { deltaX: 80, deltaY: 5, bubbles: true, cancelable: true });
-    row.dispatchEvent(sideways);
-    expect(sideways.defaultPrevented).toBe(false);
-
+  test("dragging a bookshelf suppresses a click, a press still opens a book", async () => {
+    render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+    const card = await screen.findByRole("button", { name: "Emma, Jane Austen" });
+    const row = card.closest("ul")!;
     const pointer = (type: string, clientX: number) => {
       const event = new MouseEvent(type, { clientX, button: 0, bubbles: true, cancelable: true });
       Object.defineProperties(event, { pointerType: { value: "mouse" }, pointerId: { value: 1 } });
-      chip.dispatchEvent(event);
+      card.dispatchEvent(event);
     };
     pointer("pointerdown", 250);
     pointer("pointermove", 100);
@@ -284,13 +316,13 @@ describe("The Library", () => {
     expect(row.dataset.pulling).toBe("true");
     pointer("pointerup", 100);
     expect(row.dataset.pulling).toBeUndefined();
-    fireEvent.click(chip);
-    expect(chip.getAttribute("aria-pressed")).toBe("false");
+    fireEvent.click(card);
+    expect(screen.queryByRole("dialog")).toBeNull();
 
     // a press that does not move is still a click
     pointer("pointerdown", 100);
     pointer("pointerup", 100);
-    fireEvent.click(chip);
-    expect(chip.getAttribute("aria-pressed")).toBe("true");
+    fireEvent.click(card);
+    expect(await screen.findByRole("dialog")).toBeTruthy();
   });
 });

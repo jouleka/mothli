@@ -236,53 +236,6 @@
   font: 700 13px var(--m-ui);
 }
 
-/* text settings menu (opened by Aa) */
-.mr .reader-settings-body {
-  display: grid;
-  gap: 2px;
-  min-width: 240px;
-  padding: 8px;
-}
-.mr .reader-settings-body .reader-tool,
-.mr .reader-settings-body .reader-reset {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 10px;
-  width: 100%;
-  min-height: 44px;
-  padding: 0 12px;
-  border: 0;
-  border-radius: 14px;
-  background: transparent;
-  color: var(--m-ink);
-  font: 700 14px var(--m-ui);
-  text-align: left;
-  cursor: pointer;
-}
-.mr .reader-settings-body .reader-tool > span {
-  position: static;
-  width: auto;
-  height: auto;
-  overflow: visible;
-  clip: auto;
-}
-.mr .reader-settings-body .reader-tool:hover,
-.mr .reader-settings-body .reader-reset:hover {
-  background: var(--m-surface-2);
-}
-.mr .reader-settings-body .reader-tool svg,
-.mr .reader-settings-body .reader-reset svg {
-  color: var(--m-soft);
-}
-.mr .reader-settings-body .reader-popover {
-  position: absolute;
-  top: 0;
-  right: 0;
-  left: auto;
-  width: min(400px, calc(100vw - 32px));
-}
-
 /* appearance panel */
 .mr .appearance-groups {
   display: grid;

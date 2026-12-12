@@ -125,6 +125,7 @@ export function ReaderMarks({
         ref={triggerRef}
         type="button"
         className="plain reader-tool marks-trigger"
+        title="Notebook"
         aria-label="Notebook"
         aria-expanded={open && !closing}
         aria-controls={id}
@@ -269,7 +270,7 @@ export function ReaderMarks({
                 id={`${id}-label`}
                 value={label}
                 maxLength={500}
-                placeholder="Bookmark label (optional)"
+                placeholder="Label (optional)"
                 onChange={(event) => setLabel(event.currentTarget.value)}
               />
               <Button

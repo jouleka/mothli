@@ -27,7 +27,6 @@ import { finishedTheBook, leaveBookEndNote } from "./bookEndNote";
 import "./reader.css";
 import "./panels.css";
 import { keptPasses, keptReplyShown, readSavedReplies, writeSavedReplies, type SavedCompanionReply } from "./companionNotes";
-import "./simple-reader.css";
 import { arrowPagingBlocked } from "./guard";
 import { JumpNote } from "./JumpNote";
 import { watchMemory } from "./memoryCatchUp";
@@ -53,7 +52,6 @@ import { useWelcomeBack } from "./welcomeBack";
 import { useCompactReaderShell } from "./mobileShell";
 import { sceneCFI } from "./characterScene";
 import type { LocatedScene, SceneLookup } from "./LastScene";
-import { listenForReaderPress } from "./readerPagePress";
 import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
 import { minutesLeftLabel } from "./lastPassage";
@@ -214,8 +212,12 @@ export function ReaderPage({
   const [startOverBusy, setStartOverBusy] = useState(false);
   const [startOverError, setStartOverError] = useState<string | null>(null);
   const [syncState, setSyncState] = useState<PositionSyncState>("idle");
+  const prefersDark =
+    typeof window !== "undefined" && typeof window.matchMedia === "function"
+      ? window.matchMedia("(prefers-color-scheme: dark)").matches
+      : false;
   const [preferences, setPreferences] = useState<ReaderPreferences>(() =>
-    withAppTheme(readCachedReaderPreferences(bookId)),
+    withAppTheme(readCachedReaderPreferences(bookId, undefined, prefersDark ? "night" : "paper")),
   );
   const [preferenceStatus, setPreferenceStatus] =
     useState<PreferenceSaveStatus>("saved");
@@ -248,22 +250,6 @@ export function ReaderPage({
   const sourceFile = useRef<File | null>(null);
   const [scenePage, setScenePage] = useState<{ result: LocatedScene; scope: string } | null>(null);
   const [nameCard, setNameCard] = useState<{ person: GraphNode; anchor: TapRect; calledAs: string; before: ReturnType<typeof pageAnchor> } | null>(null);
-  const settingsMenu = useRef<HTMLDetailsElement>(null);
-  useEffect(() => {
-    const stopListening = listenForReaderPress((event) => {
-      const menu = settingsMenu.current;
-      if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
-    });
-    const onKey = (event: KeyboardEvent) => {
-      const menu = settingsMenu.current;
-      if (event.key !== "Escape" || event.defaultPrevented || !menu?.open
-          || !(event.target instanceof Node) || !menu.contains(event.target)) return;
-      menu.open = false;
-      menu.querySelector("summary")?.focus();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => { stopListening(); window.removeEventListener("keydown", onKey); };
-  }, []);
   const closeNameCard = useCallback(() => setNameCard(null), []);
   // The reader engine's own estimate of reading time left in this chapter, in minutes.
   const [minutesLeft, setMinutesLeft] = useState<number | null>(null);
@@ -643,10 +629,6 @@ export function ReaderPage({
     setSourceReturn(null);
   };
 
-  const prefersDark =
-    typeof window !== "undefined" && typeof window.matchMedia === "function"
-      ? window.matchMedia("(prefers-color-scheme: dark)").matches
-      : false;
   const isDark = preferences.theme === "night" || (preferences.theme === "system" && prefersDark);
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
@@ -860,30 +842,19 @@ export function ReaderPage({
               }}
               onClearSelection={clearReaderSelection}
             />
-            <details ref={settingsMenu} className="reader-settings-menu">
-              <summary className="plain reader-tool mr-aa" aria-label="Reading settings" title="Text size, font and theme">
-                <span aria-hidden="true">Aa</span>
-                <span className="sr-only">Settings</span>
-              </summary>
-              <div className="reader-settings-body">
-                <ReaderControls preferences={preferences} onChange={changePreferences} status={preferenceStatus} nameTaps={nameTapsOn} onNameTapsChange={chat ? changeNameTaps : undefined} />
-                <ReaderTTS getView={() => engine.view} getVisibleRange={() => engine.visibleRange} inactive={modalOpen || startOverOpen} resetKey={bookId} />
-                {pos && pos.bookmark > 0 && (
-                  <button
-                    className="plain reader-reset"
-                    aria-label="Start over"
-                    onClick={() => {
-                      readingState.paused = true;
-                      setStartOverError(null);
-                      setStartOverOpen(true);
-                    }}
-                  >
-                    <Icon name="refresh" size={16} />
-                    <span>Start over</span>
-                  </button>
-                )}
-              </div>
-            </details>
+            <ReaderTTS getView={() => engine.view} getVisibleRange={() => engine.visibleRange} inactive={modalOpen || startOverOpen} resetKey={bookId} />
+            <ReaderControls
+              preferences={preferences}
+              onChange={changePreferences}
+              status={preferenceStatus}
+              nameTaps={nameTapsOn}
+              onNameTapsChange={chat ? changeNameTaps : undefined}
+              onStartOver={pos && pos.bookmark > 0 ? () => {
+                readingState.paused = true;
+                setStartOverError(null);
+                setStartOverOpen(true);
+              } : undefined}
+            />
             <button
               className="plain reader-tool mr-theme"
               aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}

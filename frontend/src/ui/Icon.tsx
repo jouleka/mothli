@@ -18,6 +18,13 @@ const paths = {
       <path d="m16 16 4.5 4.5" />
     </>
   ),
+  filters: (
+    <>
+      <path d="M3 7h3m6 0h9M3 17h9m6 0h3" />
+      <circle cx="9" cy="7" r="3" />
+      <circle cx="15" cy="17" r="3" />
+    </>
+  ),
   settings: (
     <>
       <path
@@ -93,6 +100,7 @@ const paths = {
   cloud: (
     <path d="M7 18a5 5 0 0 1-1-9.9A6 6 0 0 1 17.5 7a5.5 5.5 0 0 1 .5 11H7Z" />
   ),
+  chat: <path d="M20 11a8 8 0 0 1-8 8c-1.3 0-2.5-.3-3.6-.8L3 20l1.8-5.2A8 8 0 1 1 20 11Z" />,
   people: (
     <>
       <circle cx="9" cy="8" r="3.2" />

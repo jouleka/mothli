@@ -89,14 +89,18 @@ export function withAppTheme(preferences: ReaderPreferences, store: KeyValueStor
   return preferences;
 }
 
-export function readCachedReaderPreferences(bookId: string, store: KeyValueStore = browserStore): ReaderPreferences {
+export function readCachedReaderPreferences(
+  bookId: string,
+  store: KeyValueStore = browserStore,
+  initialTheme: ReaderTheme = DEFAULT_READER_PREFERENCES.theme,
+): ReaderPreferences {
   try {
-    return normalizeReaderPreferences(
-      JSON.parse(store.getItem(cacheKey(bookId)) ?? "null"),
-    );
+    const saved = store.getItem(cacheKey(bookId));
+    if (saved) return normalizeReaderPreferences(JSON.parse(saved));
   } catch {
-    return { ...DEFAULT_READER_PREFERENCES };
+    // Storage can be disabled or contain an unreadable value.
   }
+  return { ...DEFAULT_READER_PREFERENCES, theme: initialTheme };
 }
 
 export function cacheReaderPreferences(
