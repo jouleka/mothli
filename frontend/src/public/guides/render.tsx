@@ -153,6 +153,7 @@ export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<strin
       description,
       type: "article",
       markup: renderToStaticMarkup(<BookPage book={book} books={books} />),
+      scripts: ["/site-library.js"],
       structured: bookStructuredData({
         path, title: book.title, author: book.author, description: book.blurb, pg: book.pg, genres: book.genres,
         image: book.cover ? coverPath(book) : null, readPath: readHref(book), updated: book.built,
@@ -167,6 +168,7 @@ export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<strin
     description: LIBRARY_DESCRIPTION,
     type: "website",
     markup: renderToStaticMarkup(<LibraryPage books={books} />),
+    scripts: ["/site-library.js"],
     structured: [
       breadcrumbData(crumbs),
       {
