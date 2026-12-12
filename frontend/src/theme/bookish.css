@@ -207,8 +207,7 @@
   color: var(--m-ink);
 }
 .lp-companion .lp-thread { padding: 24px 28px 8px; }
-/* Handwritten invitations lead into longer replies in the book typeface. */
-.lp-reply-body > p { font: 400 19px/1.5 var(--m-book); color: var(--m-ink); }
+.lp-reply-body > p { font: 500 24px/1.28 var(--m-hand); color: var(--m-mothli-ink); }
 .lp-hello-fine { margin: 0; max-width: 32ch; font: 400 13px/1.5 var(--m-ui); color: var(--m-soft); }
 .lp-hello-fine button { font-weight: 600; }
 .lp-companion .lp-exchange { gap: 10px; margin: 0 0 22px; padding-bottom: 22px; border-bottom: 1px solid var(--m-line); }
@@ -216,7 +215,7 @@
 .lp-companion .mothli-question.lp-you {
   justify-self: end; max-width: 92%; padding: 10px 15px;
   border-radius: 18px 18px 3px 18px; background: var(--m-surface-2);
-  color: var(--m-ink); font: 500 15px/1.45 var(--m-ui);
+  color: var(--m-pencil); font: 500 22px/1.2 var(--m-hand);
 }
 .lp-moment-label {
   padding: 0;
@@ -330,7 +329,7 @@
   min-height: 44px;
   padding: 8px 0 !important;
   font: 500 25px/1.2 var(--m-hand);
-  color: var(--m-ink);
+  color: var(--m-pencil);
   background: transparent;
 }
 .lp-companion.mothli-conversation .lp-composer textarea::placeholder { color: var(--m-soft); }

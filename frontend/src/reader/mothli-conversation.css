@@ -241,19 +241,16 @@
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--mothli-accent) 12%, transparent);
 }
 .mothli-composer textarea {
-  font: 500 25px/1.2 var(--m-hand) !important;
   border: 0 !important;
   outline: 0 !important;
   box-shadow: none !important;
   background: transparent !important;
-  color: inherit !important;
   border-radius: 0 !important;
   padding: 0 !important;
   resize: none;
   width: 100%;
   min-height: 42px;
   max-height: 120px;
-  line-height: 1.2 !important;
 }
 .mothli-composer > div {
   display: flex;
