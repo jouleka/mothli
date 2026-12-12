@@ -8,7 +8,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-li
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 import { SignIn } from "../shelf/SignIn";
-import { CHAT_NOT_OPEN, DAILY_RHYTHM, PADDLE_LINKS, SHARED_NOTES } from "./legal";
+import { CHAT_NOT_OPEN, CONTENTS, DAILY_RHYTHM, PADDLE_LINKS, SHARED_NOTES } from "./legal";
 import { PAGE_PATHS, publicPageAt, routedPublicPage, type PublicPageName } from "./pages";
 import { NOT_OPEN, PublicPage, SITE_FAILED, TITLES, forgetSite } from "./PublicPage";
 import type { Site } from "./site";
@@ -49,6 +49,27 @@ async function opened(page: PublicPageName) {
   await waitFor(() => expect(screen.queryByText("One moment…")).toBeNull());
   return view;
 }
+
+describe("each page's contents", () => {
+  // Catches: a section added, renamed or moved without its link in the contents, or a link
+  // leading to no heading.
+  test.each(PAGES)("%s: the contents are its headings, in order, and lead to them", async (page) => {
+    serve({ operator: OPERATOR, plan: PLAN, writer: "Example AI" });
+    const { container } = await opened(page);
+    const headings = Array.from(container.querySelectorAll("main h2"));
+    expect(headings.map((heading) => heading.textContent)).toEqual(CONTENTS[page]);
+    const contents = container.querySelector('nav[aria-label="On this page"]');
+    if (CONTENTS[page].length <= 2) {
+      expect(contents).toBeNull();
+      return;
+    }
+    const links = Array.from(contents!.querySelectorAll("a"));
+    expect(links.map((link) => link.textContent)).toEqual(CONTENTS[page]);
+    for (const [index, link] of links.entries()) {
+      expect(link.getAttribute("href")).toBe(`#${headings[index].id}`);
+    }
+  });
+});
 
 describe("where each page is", () => {
   // Catches: a page at no address, the same page at two, or the pages showing in local mode.
