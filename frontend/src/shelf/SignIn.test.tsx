@@ -67,7 +67,12 @@ describe("SignInGate", () => {
     const library = screen.getByRole("link", { name: "browse free classics" });
     expect(recap.getAttribute("href")).toBe("/guides/spoiler-free-book-recaps");
     expect(library.getAttribute("href")).toBe("/library");
-    expect(screen.getAllByRole("link").filter((link) => !footer.contains(link))).toEqual([door, recap, library, again]);
+    // Besides the header's three places to read about Mothli and the questions' own links.
+    const header = container.querySelector(".lp-top")!;
+    const questions = container.querySelector(".lp-faq")!;
+    expect(screen.getAllByRole("link").filter((link) => !footer.contains(link) && !header.contains(link) && !questions.contains(link) && !link.getAttribute("href")!.startsWith("#")))
+      .toEqual([door, recap, library, again]);
+    expect([...header.querySelectorAll("a")].map((link) => link.getAttribute("href"))).toEqual(["/library", "/guides", "/compare"]);
     expect(container.querySelector("form, input")).toBeNull();
     expect(await axeAA(container)).toHaveNoViolations();
   });
