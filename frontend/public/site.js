@@ -62,7 +62,10 @@
 
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var marked = document.querySelectorAll("[data-reveal]");
-    if (!still && "IntersectionObserver" in window && marked.length) {
+    // Only on pages written out whole (no app script): the app draws its pages afresh, and would
+    // leave a part waiting, unseen, for a reveal that never comes.
+    var app = document.querySelector('script[type="module"]');
+    if (!still && !app && "IntersectionObserver" in window && marked.length) {
       root.classList.add("reveal-ready");
       var seen = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
