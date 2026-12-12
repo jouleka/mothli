@@ -18,15 +18,16 @@ html.theme-switching * {
   position: sticky;
   top: 0;
   z-index: 40;
-  margin: 0 calc(-1 * clamp(20px, 4vw, 48px));
-  padding: env(safe-area-inset-top) clamp(20px, 4vw, 48px) 0;
-  background: color-mix(in srgb, var(--m-bg) 86%, transparent);
-  -webkit-backdrop-filter: saturate(1.4) blur(14px);
-  backdrop-filter: saturate(1.4) blur(14px);
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  padding: env(safe-area-inset-top) 0 0;
+  /* The paper reaches the screen's edges, past the page's own width, without widening the page. */
+  --st-paper: color-mix(in srgb, var(--m-bg) 92%, transparent);
+  --st-edge: transparent;
+  border-image: linear-gradient(to bottom, var(--st-paper) calc(100% - 1px), var(--st-edge) calc(100% - 1px)) fill 0 / 0 / 0 100vw;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
 }
-.st-top.is-scrolled { border-bottom-color: var(--m-line); box-shadow: 0 8px 24px -22px rgba(0, 0, 0, 0.5); }
+.st-top.is-scrolled { --st-edge: var(--m-line); }
+
 .st-bar {
   display: flex;
   align-items: center;
@@ -120,8 +121,8 @@ html.theme-switching * {
   .st-nav {
     order: 3;
     flex: 1 0 100%;
-    margin: 0 calc(-1 * clamp(20px, 4vw, 48px));
-    padding: 6px clamp(20px, 4vw, 48px) 10px;
+    margin: 0;
+    padding: 6px 0 10px;
     overflow-x: auto;
     scrollbar-width: none;
   }
