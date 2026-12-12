@@ -92,7 +92,7 @@ export function BookmarkDemo() {
             className="lp-edge-stop"
             data-stop={each.id}
             aria-pressed={each.id === at}
-            aria-label={`Read up to ${each.spoken}`}
+            aria-label={`Ch. ${each.numeral}, read up to ${each.spoken}`}
             onClick={() => moveTo(each.id)}
           >
             <span>Ch. </span>{each.numeral}

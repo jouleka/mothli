@@ -121,7 +121,10 @@ export function Landing({ door, signIn, more, notes, site }: {
         </section>
 
         <section className="lp-return" aria-labelledby="lp-return-title">
-          <img className="lp-engraving" loading="lazy" width="627" height="627" src="/illustrations/tea.webp" alt="" />
+          <picture>
+            <source type="image/avif" media="(max-width: 520px)" srcSet="/illustrations/tea-390.avif" />
+            <img className="lp-engraving" loading="lazy" width="627" height="627" src="/illustrations/tea.webp" alt="" />
+          </picture>
           <div>
             <p className="lp-eyebrow">The story so far</p>
             <h2 id="lp-return-title" className="lp-heading">A week away? <em>Or a year?</em></h2>

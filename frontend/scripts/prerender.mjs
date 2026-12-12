@@ -33,7 +33,7 @@ try {
   // Start the heading and body fonts before the blocking theme script. These hints are
   // for the prerendered public documents only, leaving the signed-in shell unchanged.
   const fonts = assets
-    .filter((name) => /^(cormorant-garamond-latin-wght-normal|eb-garamond-latin-400-normal)-.*\.woff2$/.test(name))
+    .filter((name) => /^(cormorant-garamond-latin-wght-(normal|italic)|eb-garamond-latin-400-normal)-.*\.woff2$/.test(name))
     .map((name) => `<link rel="preload" href="/assets/${name}" as="font" type="font/woff2" crossorigin>`)
     .join("\n    ");
   const shell = readFileSync(resolve(here, "dist/index.html"), "utf8")

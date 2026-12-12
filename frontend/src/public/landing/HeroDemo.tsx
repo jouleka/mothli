@@ -21,11 +21,12 @@ export function HeroDemo() {
   return (
     <div className="lp-scene" role="group" aria-label="Sample conversation from Pride and Prejudice">
       <div className="lp-stage">
-        <img className="lp-engraving" src="/illustrations/austen.webp"
-          srcSet="/illustrations/austen-798.webp 798w, /illustrations/austen.webp 1200w"
-          sizes="(max-width: 555px) 90vw, (max-width: 880px) 500px, (max-width: 1333px) 44vw, 588px"
-          {...{ fetchpriority: "high" }}
-          alt="Elizabeth Bennet and Mr. Darcy step out of an open book." width="1200" height="800" />
+        <picture>
+          <source type="image/avif" srcSet="/illustrations/austen-798.avif 798w, /illustrations/austen.avif 1200w"
+            sizes="(max-width: 555px) 90vw, (max-width: 880px) 500px, (max-width: 1333px) 44vw, 588px" />
+          <img className="lp-engraving" src="/illustrations/austen.webp" {...{ fetchpriority: "high" }}
+            alt="Elizabeth Bennet and Mr. Darcy step out of an open book." width="1200" height="800" />
+        </picture>
         <svg className="lp-flight" viewBox="0 0 180 130" aria-hidden="true">
           <path d="M2 126C54 110 110 18 64 36S65 106 161 9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 6" />
         </svg>

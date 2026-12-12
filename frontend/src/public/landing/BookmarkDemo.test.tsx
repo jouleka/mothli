@@ -7,7 +7,7 @@ test("every prompt and answer stays within the selected stop, including a rewind
   try {
     const { container } = render(<BookmarkDemo />);
     const group = within(screen.getByRole("group", { name: "Ask Mothli" }));
-    const stop = (where: string) => fireEvent.click(screen.getByRole("button", { name: "Read up to chapter " + where }));
+    const stop = (where: string) => fireEvent.click(screen.getByRole("button", { name: new RegExp("^Ch\\. [XVI]+, read up to chapter " + where + "$") }));
     for (const [where, future] of [
       ["thirty-six", /Lydia’s wedding/i], ["sixteen", /Georgiana|his letter/i],
       ["three", /Wickham|Collins|Georgiana/i], ["one", /Darcy|Wickham|Collins|Georgiana/i],

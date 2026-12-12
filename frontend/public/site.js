@@ -118,7 +118,7 @@
       if (top) top.classList.toggle("is-scrolled", window.scrollY > 8);
     };
     window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+    window.addEventListener("pageshow", onScroll);
 
     var hooks = window.mothliPage || [];
     for (var h = 0; h < hooks.length; h += 1) {

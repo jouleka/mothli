@@ -61,7 +61,7 @@ export function Cover({ book, eager = false, decorative = false }: { book: Book;
   }
   return (
     <img className="lb-cover" src={coverPath(book)} alt={decorative ? "" : `Cover of ${book.short}`} width={COVER.width}
-      height={COVER.height} loading={eager ? "eager" : "lazy"} decoding="async" />
+      height={COVER.height} {...(eager && !decorative ? { fetchpriority: "high" } : {})} loading={eager ? "eager" : "lazy"} decoding="async" />
   );
 }
 
