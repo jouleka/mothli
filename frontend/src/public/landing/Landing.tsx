@@ -93,8 +93,10 @@ const FAQ: { question: string; answer: ReactNode }[] = [
     question: "Who sees what I read?",
     answer: (
       <p>
-        You sign in on a secure page of its own, and Mothli never sees your password. What is kept,
-        and why, is all in the <a href="/privacy">privacy page</a>, in plain words.
+        Nothing of yours is shared with other readers: not your highlights, notes, conversations or
+        reading position, and not your copy of the book. You sign in on a secure page of its own, and
+        Mothli never sees your password. The <a href="/privacy">privacy page</a> says exactly what is
+        kept and who helps run Mothli, in plain words.
       </p>
     ),
   },
@@ -209,7 +211,7 @@ export function Landing({ door, notes, site }: { door: ReactNode; notes: ReactNo
           <a href="/guides">Guides</a>
           <a href="/compare">Compare</a>
         </nav>
-        <button type="button" className="lp-lights" onClick={switchLights} aria-pressed={lamp}>
+        <button type="button" className="lp-lights" onClick={switchLights}>
           <span className="lp-lights-bulb" aria-hidden="true" />
           {lamp ? "Lights on" : "Lights off"}
         </button>

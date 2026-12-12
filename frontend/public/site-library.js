@@ -66,15 +66,19 @@
     var ids = sections.map(function (section) { return section.id; });
     var cards = sections.map(function (section) { return all(".lb-person", section); });
 
+    /* Where to open: the chapter the reader chose here before (or the first). A link to a later
+     * chapter (#chapter-N, shared or from a search result) never moves the reader past where they
+     * are: only "I've read further" or the picker does that. */
     function remembered() {
-      var wanted = location.hash ? location.hash.slice(1) : null;
-      if (wanted && ids.indexOf(wanted) >= 0) return ids.indexOf(wanted);
+      var saved = 0;
       try {
-        var saved = localStorage.getItem(key);
-        if (saved && ids.indexOf(saved) >= 0) return ids.indexOf(saved);
+        var kept = localStorage.getItem(key);
+        if (kept && ids.indexOf(kept) >= 0) saved = ids.indexOf(kept);
       } catch (error) { /* nothing remembered */ }
-      return 0;
+      var wanted = location.hash ? ids.indexOf(location.hash.slice(1)) : -1;
+      return wanted >= 0 && wanted <= saved ? wanted : saved;
     }
+    var opening = true;
 
     function remember(index) {
       try { localStorage.setItem(key, ids[index]); } catch (error) { /* this visit only */ }
@@ -152,7 +156,8 @@
         } else {
           locked.hidden = true;
         }
-        remember(index);
+        // Opening the page (perhaps from a link to an earlier chapter) doesn't change what's remembered.
+        if (!opening) remember(index);
       }
       view.appendChild(nobody);
       count.textContent = single ? people(total) : people(total) + " so far" + (index === last ? ", the whole cast" : "");
@@ -178,6 +183,7 @@
     view.hidden = false;
 
     draw(single ? 0 : remembered(), false);
+    opening = false;
 
     if (!single) {
       select.addEventListener("change", function () { draw(Number(select.value), true); showTop(); });
@@ -204,7 +210,7 @@
     var box = document.querySelector("[data-finder]");
     var list = document.querySelector("[data-books]");
     if (!box || !list) return null;
-    var items = all(":scope > li", list).map(function (item) {
+    var items = Array.prototype.filter.call(list.children, function (child) { return child.tagName === "LI"; }).map(function (item) {
       return {
         item: item,
         words: plain(item.getAttribute("data-q") || ""),

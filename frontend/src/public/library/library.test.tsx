@@ -4,7 +4,7 @@
  * anything from after the chapter it is listed under; and every page in the sitemap. */
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { fireEvent, render } from "@testing-library/react";
+import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../../test-a11y";
 import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/render";
@@ -400,6 +400,25 @@ describe("the picker", () => {
     fireEvent.input(find, { target: { value: "vane" } });
     expect(container.querySelector(".lb-nobody")!.textContent).toBe("No one called “vane” yet, up to Chapter IV. They may not have appeared by then.");
     expect(container.querySelector("[data-view]")!.textContent).not.toContain("Captain Vane");
+  });
+
+  // Catches: a link to a later chapter (shared, or a search result's jump to #chapter-N) showing
+  // people the reader hasn't met, or overwriting where they really are.
+  test("a link to a chapter never shows more than the reader has chosen, nor moves their place", () => {
+    history.replaceState(null, "", "#chapter-7");
+    const { container } = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    const names = () => [...container.querySelectorAll("[data-view] .lb-person-name")].map((name) => name.textContent);
+    expect(names()).toEqual(["Mr. Hale"]);
+    expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBeNull();
+    cleanup();
+    localStorage.setItem("mothli.whoswho.three-chapters", "chapter-4");
+    history.replaceState(null, "", "#chapter-1");
+    const again = render(<BookPage book={THREE} books={[THREE]} />);
+    enhance();
+    expect(again.container.querySelector<HTMLSelectElement>("[data-upto]")!.value).toBe("0");
+    expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBe("chapter-4");
+    history.replaceState(null, "", "#");
   });
 
   test("the index's finder narrows the books by words and by kind", () => {

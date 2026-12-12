@@ -2,6 +2,7 @@
  * privacy, refunds and contact pages): Mothli's name home, the three places to read about it, the
  * light-or-dark switch and the way in. Drawn the same at build time and in the app; the switch is
  * worked by public/site.js (`data-theme-toggle`), so it works on pages that run nothing else. */
+import { useEffect, useState } from "react";
 import { MothliMark } from "../ui/MothliMark";
 
 export type SiteSection = "library" | "guides" | "compare" | null;
@@ -13,8 +14,18 @@ const PLACES: { id: Exclude<SiteSection, null>; href: string; label: string }[] 
 ];
 
 export function ThemeSwitch({ className = "" }: { className?: string }) {
+  // Drawn "not pressed" (as written out at build time); the app's own draw then says how it is.
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    const root = document.documentElement;
+    const read = () => setDark(root.dataset.theme === "dark");
+    read();
+    const watch = new MutationObserver(read);
+    watch.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => watch.disconnect();
+  }, []);
   return (
-    <button type="button" className={`st-theme ${className}`} data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+    <button type="button" className={`st-theme ${className}`} data-theme-toggle aria-pressed={dark} aria-label="Dark mode">
       <svg className="st-theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <circle cx="12" cy="12" r="4.2" />
         <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" />

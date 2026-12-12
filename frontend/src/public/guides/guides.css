@@ -592,8 +592,10 @@
 .pp-article .gd-card h2 a { color: var(--m-ink); text-decoration: none; }
 /* The whole card is the link. */
 .gd-card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.gd-card h2 a:focus-visible { outline: none; }
-.gd-card:has(h2 a:focus-visible) { outline: 2px solid var(--m-accent); outline-offset: 3px; }
+@supports selector(:has(*)) {
+  .gd-card h2 a:focus-visible { outline: none; }
+  .gd-card:has(h2 a:focus-visible) { outline: 2px solid var(--m-accent); outline-offset: 3px; }
+}
 .pp-article .gd-card p { margin: 0; font-size: 16.5px; line-height: 1.5; color: var(--m-soft); }
 .gd-card-more { margin-top: auto; padding-top: 8px; font: 600 14px/1 var(--m-ui); color: var(--m-accent); }
 .pp-article .gd-card:active { transform: scale(0.99); }

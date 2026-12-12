@@ -81,13 +81,14 @@
       }
     }
 
-    // A thin bar on the header once the page has scrolled, as native apps do.
-    var top = document.querySelector("[data-site-top]");
-    if (top) {
-      var onScroll = function () { top.classList.toggle("is-scrolled", window.scrollY > 8); };
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-    }
+    // A thin bar on the header once the page has scrolled, as native apps do. Looked up each time:
+    // on the app's pages the header drawn first is replaced by the app's own.
+    var onScroll = function () {
+      var top = document.querySelector("[data-site-top]");
+      if (top) top.classList.toggle("is-scrolled", window.scrollY > 8);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 
     var hooks = window.mothliPage || [];
     for (var h = 0; h < hooks.length; h += 1) {

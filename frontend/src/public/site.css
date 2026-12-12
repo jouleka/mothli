@@ -143,3 +143,22 @@ html.theme-switching * {
 
 /* ---------- the footer, on every signed-out page ---------- */
 .pp-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+
+/* Browsers without color-mix(): solid paper behind the sticky bars, never see-through. */
+@supports not (color: color-mix(in srgb, red, blue)) {
+  .st-top,
+  .lp-dock,
+  .lb-picker,
+  .lb-dock,
+  .lb-finder { background: var(--m-bg) !important; }
+}
+
+/* Printing: everything shown, nothing waiting to drift in. */
+@media print {
+  .reveal-ready [data-reveal],
+  .lp-waiting { opacity: 1 !important; transform: none !important; }
+  .st-top,
+  .lp-dock,
+  .lp-flyer,
+  .lp-flyer-says { display: none !important; }
+}

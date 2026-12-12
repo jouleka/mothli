@@ -33,6 +33,8 @@ export function HeroDemo() {
   const [typed, setTyped] = useState(SCENES[0].asked.length);
   const [played, setPlayed] = useState(false);
   const [held, setHeld] = useState(false);
+  // What a screen reader hears: only a scene someone chose, never the playing on its own.
+  const [said, setSaid] = useState("");
   const box = useRef<HTMLDivElement>(null);
 
   // Playing on its own: only in view, only with motion, and never again once someone has chosen.
@@ -93,6 +95,7 @@ export function HeroDemo() {
 
   const choose = (index: number) => {
     setHeld(true);
+    setSaid(`You ask: ${SCENES[index].asked} Mothli: ${SCENES[index].answer}`);
     setPlayed(true);
     setScene(index);
     setTyped(SCENES[index].asked.length);
@@ -129,8 +132,7 @@ export function HeroDemo() {
           <p className="lp-hd-passage">“{stop.passage}”</p>
         </div>
 
-        {/* Read out only once someone has chosen a question: the playing on its own isn't announced. */}
-        <div className="lp-hd-chat" aria-live={held ? "polite" : "off"} aria-atomic="true">
+        <div className="lp-hd-chat">
           <p className="lp-hd-you" key={`you-${scene}`}>
             <span className="lp-sr">You ask: </span>
             {asking}
@@ -150,6 +152,7 @@ export function HeroDemo() {
         </div>
       </div>
 
+      <p className="lp-sr" aria-live="polite">{said}</p>
       <div className="lp-hd-scenes" role="group" aria-label="Try it yourself">
         {SCENES.map((each, index) => (
           <button
@@ -163,6 +166,17 @@ export function HeroDemo() {
             {each.asked}
           </button>
         ))}
+        <button
+          type="button"
+          className="lp-hd-pause"
+          aria-pressed={held}
+          aria-label="Pause the example"
+          onClick={() => setHeld((was) => !was)}
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            {held ? <path d="M5 3.5v9l7.5-4.5z" /> : <path d="M5 3.5h2v9H5zM9.5 3.5h2v9h-2z" />}
+          </svg>
+        </button>
       </div>
     </div>
   );
