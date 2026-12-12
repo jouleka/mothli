@@ -129,7 +129,8 @@ export function HeroDemo() {
           <p className="lp-hd-passage">“{stop.passage}”</p>
         </div>
 
-        <div className="lp-hd-chat" aria-live="polite" aria-atomic="true">
+        {/* Read out only once someone has chosen a question: the playing on its own isn't announced. */}
+        <div className="lp-hd-chat" aria-live={held ? "polite" : "off"} aria-atomic="true">
           <p className="lp-hd-you" key={`you-${scene}`}>
             <span className="lp-sr">You ask: </span>
             {asking}
