@@ -43,6 +43,8 @@ export const GUIDES: Guide[] = [...FEATURE_GUIDES, ...COMPARISONS];
 const SECTIONS: Section[] = ["guides", "compare"];
 
 const ROOT = '<div id="root"></div>';
+/** Light or dark before the first paint, on every public page (public/site.js; index.html carries it). */
+export const SITE_SCRIPT = '<script src="/site.js"></script>';
 
 /** Each guide's heading, by address, for the links between them. */
 export function titleOf(path: string): string {
@@ -72,20 +74,25 @@ export function checkGuides(guides: Guide[] = GUIDES): void {
  * and markup; the app's module script and preloads taken out, its stylesheet kept. */
 export function staticDocument(shell: string, page: {
   path: string; title: string; description: string; markup: string; structured: unknown[]; type: "website" | "article";
+  /** The page's own enhancements (public/site-*.js), run after it is read; it is whole without them. */
+  scripts?: `/site-${string}.js`[];
 }): string {
   if (shell.split(ROOT).length !== 2) throw new Error(`index.html must hold ${ROOT} once`);
   const title = escapeAttribute(page.title);
   const description = escapeAttribute(page.description);
   const head = headTags({ path: page.path, title, description, type: page.type, structured: page.structured }).join("\n    ");
   const document = shell
-    .replace(/<html lang="en">/, () => '<html lang="en" data-theme="light">')
     .replace(/\s*<script type="module"[^>]*><\/script>/g, "")
     .replace(/\s*<link rel="modulepreload"[^>]*>/g, "")
     .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${title}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, (_all, before, after) => `${before}${description}${after}`)
-    .replace("</head>", () => `  ${head}\n  </head>`)
+    .replace("</head>", () => `  ${head}${shell.includes(SITE_SCRIPT) ? "" : `\n    ${SITE_SCRIPT}`}${page.scripts?.map((src) => `\n    <script src="${src}" defer></script>`).join("") ?? ""}\n  </head>`)
     .replace(ROOT, () => `<div id="root">${page.markup}</div>`);
-  if (/<script(?![^>]*application\/ld\+json)/.test(document)) throw new Error(`${page.path}: a script is left on a guide`);
+  // Only the public pages' own small script (public/site.js: light or dark, and what each page
+  // adds on top of its written-out words, site-*.js) and structured data; never the app's.
+  if (/<script(?![^>]*(application\/ld\+json|src="\/site(-[a-z]+)?\.js"))/.test(document)) {
+    throw new Error(`${page.path}: a script is left on a guide`);
+  }
   return document;
 }
 

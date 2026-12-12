@@ -5,13 +5,14 @@
  * and Paddle's script never loads here. */
 import { type ReactNode, createContext, useCallback, useContext, useEffect, useState } from "react";
 import { Button } from "../ui/Button";
-import { MothliMark } from "../ui/MothliMark";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
 import { Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
 import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
 import "./public.css";
+import "./site.css";
+import { SiteHeader } from "./SiteHeader";
 import "./guides/guides.css";
 import "./library/library.css";
 import "./library/shelves.css";
@@ -191,19 +192,7 @@ export function PublicPage({ page, app: given }: { page: PublicPageName; app?: b
   return (
     <div className="mothli-library pp-page">
       <a className="skip-link" href="#page-main">Skip to the page</a>
-      <header className="ml-top">
-        {app ? (
-          <span className="ml-brand">
-            <MothliMark className="ml-brand-mark" size={38} />
-            <span>Mothli</span>
-          </span>
-        ) : (
-          <a className="ml-brand" href="/" aria-label="Mothli home">
-            <MothliMark className="ml-brand-mark" size={38} />
-            <span>Mothli</span>
-          </a>
-        )}
-      </header>
+      <SiteHeader app={app} />
       <main id="page-main" className="pp-main" tabIndex={-1}>
         <article className="pp-article">
           <h1>{title}</h1>

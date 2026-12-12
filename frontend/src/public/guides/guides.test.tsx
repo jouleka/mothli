@@ -47,10 +47,10 @@ describe("the guides written out", () => {
   // over the guide), or the stylesheet lost.
   test("no script runs on them, and they keep the app's look", () => {
     for (const [name, document] of Object.entries(files)) {
-      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).not.toMatch(/<script(?![^>]*(application\/ld\+json|src=\"\/site(-[a-z]+)?\.js\"))/);
       expect(document, name).not.toContain("modulepreload");
       expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
-      expect(document, name).toContain('<html lang="en" data-theme="light">');
+      expect(document, name).toContain('<script src="/site.js"></script>');
       expect(document, name).not.toContain('<div id="root"></div>');
     }
   });

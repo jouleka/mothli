@@ -3,8 +3,8 @@
  * written out, the way in, and links to the related pages. Drawn once at build time into plain
  * HTML (render.tsx); nothing here runs in the browser. */
 import type { ReactNode } from "react";
-import { MothliMark } from "../../ui/MothliMark";
 import { SiteFooter } from "../PublicPage";
+import { SiteHeader, type SiteSection } from "../SiteHeader";
 import { SECTION_LEDES, SECTION_PATHS, SECTION_TITLES, type Guide, type Question, type Section } from "./model";
 // Their styles (guides.css) ship in the app's own stylesheet, imported by PublicPage.tsx: these
 // pages are drawn at build time only, so nothing imported here reaches the built CSS.
@@ -74,21 +74,11 @@ function Questions({ faq }: { faq: Question[] }) {
   );
 }
 
-export function Frame({ crumbs, children }: { crumbs: { name: string; path: string }[]; children: ReactNode }) {
+export function Frame({ crumbs, current = null, children }: { crumbs: { name: string; path: string }[]; current?: SiteSection; children: ReactNode }) {
   return (
     <div className="mothli-library pp-page gd-page">
       <a className="skip-link" href="#page-main">Skip to the page</a>
-      <header className="ml-top">
-        <a className="ml-brand" href="/" aria-label="Mothli home">
-          <MothliMark className="ml-brand-mark" size={38} />
-          <span>Mothli</span>
-        </a>
-        <nav className="gd-top-nav" aria-label="Guides">
-          <a href={SECTION_PATHS.guides}>Guides</a>
-          <a href={SECTION_PATHS.compare}>Compare</a>
-          <a className="gd-top-start" href="/">Start reading</a>
-        </nav>
-      </header>
+      <SiteHeader current={current ?? sectionOf(crumbs)} />
       <nav className="gd-crumbs" aria-label="You are here">
         <ol>
           {crumbs.map((crumb, index) => (
@@ -106,6 +96,12 @@ export function Frame({ crumbs, children }: { crumbs: { name: string; path: stri
       <SiteFooter />
     </div>
   );
+}
+
+/** Which of the header's places a page is in, from its trail. */
+function sectionOf(crumbs: { path: string }[]): SiteSection {
+  const path = crumbs[1]?.path ?? "";
+  return path.startsWith("/library") ? "library" : path.startsWith("/compare") ? "compare" : path.startsWith("/guides") ? "guides" : null;
 }
 
 export function crumbsOf(guide: Guide): { name: string; path: string }[] {

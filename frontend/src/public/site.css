@@ -1,0 +1,144 @@
+/* What every public page shares (SiteHeader.tsx, the footer, public/site.js): the header, the
+ * light-or-dark switch, the gentle drift-in of parts marked `data-reveal`, and the paper the page
+ * sits on reaching the screen's edges on phones. Colours and type come from theme/mothli.css. */
+
+html { background: var(--m-bg); -webkit-text-size-adjust: 100%; }
+body { background: var(--m-bg); color: var(--m-body); }
+html.theme-switching,
+html.theme-switching * {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, fill 0.35s ease, stroke 0.35s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.theme-switching,
+  html.theme-switching * { transition: none !important; }
+}
+
+/* ---------- the header ---------- */
+.st-top {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  margin: 0 calc(-1 * clamp(20px, 4vw, 48px));
+  padding: env(safe-area-inset-top) clamp(20px, 4vw, 48px) 0;
+  background: color-mix(in srgb, var(--m-bg) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.st-top.is-scrolled { border-bottom-color: var(--m-line); box-shadow: 0 8px 24px -22px rgba(0, 0, 0, 0.5); }
+.st-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px 28px;
+  min-height: 68px;
+}
+.st-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--m-ink);
+  text-decoration: none;
+  font: italic 600 30px/1 var(--m-display);
+  letter-spacing: -0.01em;
+}
+.st-brand .moth { color: var(--m-ink); }
+.st-nav { display: flex; align-items: center; gap: 4px; margin-right: auto; font: 500 15px/1 var(--m-ui); }
+.st-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: var(--m-soft);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.st-nav a[aria-current="page"] { color: var(--m-ink); background: var(--m-surface-2); }
+@media (hover: hover) {
+  .st-nav a:hover { color: var(--m-ink); background: var(--m-surface-2); }
+}
+.st-tools { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.st-start {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--m-cta);
+  color: var(--m-on-cta);
+  font: 600 15px/1 var(--m-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.st-start:hover { background: var(--m-cta-hover); }
+.st-start:active { transform: scale(0.97); }
+
+.st-theme {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 999px;
+  background: var(--m-surface);
+  color: var(--m-ink);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.st-theme:active { transform: scale(0.94); }
+@media (hover: hover) {
+  .st-theme:hover { background: var(--m-surface-2); }
+}
+.st-theme svg {
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+.st-theme .st-theme-sun circle { fill: currentColor; stroke: none; }
+.st-theme-moon { opacity: 0; transform: rotate(-60deg) scale(0.6); }
+:root[data-theme="dark"] .st-theme-sun { opacity: 0; transform: rotate(90deg) scale(0.5); }
+:root[data-theme="dark"] .st-theme-moon { opacity: 1; transform: none; fill: currentColor; stroke: none; }
+
+.skip-link:focus { z-index: 60; }
+
+@media (max-width: 760px) {
+  .st-bar { flex-wrap: wrap; gap: 0 10px; min-height: 0; padding-top: 10px; }
+  .st-brand { font-size: 26px; min-height: 44px; }
+  .st-tools { gap: 8px; }
+  .st-start { min-height: 40px; padding: 0 14px; font-size: 14px; }
+  /* The three places become a row of their own under the name, scrolling sideways if need be. */
+  .st-nav {
+    order: 3;
+    flex: 1 0 100%;
+    margin: 0 calc(-1 * clamp(20px, 4vw, 48px));
+    padding: 6px clamp(20px, 4vw, 48px) 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .st-nav::-webkit-scrollbar { display: none; }
+  .st-nav a { min-height: 36px; font-size: 14px; }
+}
+
+/* ---------- parts that drift in as they're reached (site.js adds .reveal-ready) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal-ready [data-reveal].is-revealed { opacity: 1; transform: none; }
+}
+
+/* ---------- the footer, on every signed-out page ---------- */
+.pp-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }

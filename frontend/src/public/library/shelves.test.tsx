@@ -84,7 +84,7 @@ describe("the author and collection pages written out", () => {
 
   test("no script runs on them, and they keep the app's look", () => {
     for (const [name, document] of Object.entries(shelves)) {
-      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).not.toMatch(/<script(?![^>]*(application\/ld\+json|src=\"\/site(-[a-z]+)?\.js\"))/);
       expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
     }
   });
