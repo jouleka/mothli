@@ -6,7 +6,8 @@
 import { type ReactNode, createContext, useCallback, useContext, useEffect, useState } from "react";
 import { Button } from "../ui/Button";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
-import { Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
+import { Contents } from "./guides/contents";
+import { CONTENTS, Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
 import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
@@ -107,11 +108,12 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
           <li><a href={PAGE_PATHS.contact}>Contact</a></li>
         </ul>
       </nav>
-      {/* The guides and comparisons: plain pages of their own (guides/), not the app's. */}
+      {/* The guides, comparisons and free classics: plain pages of their own (guides/, library/), not the app's. */}
       <nav aria-label="Reading guides">
         <ul>
           <li><a href="/guides">Guides</a></li>
           <li><a href="/compare">Compare</a></li>
+          <li><a href="/library">Free classics</a></li>
         </ul>
       </nav>
       {known && <p>Mothli is run by {known.legal_name}.</p>}
@@ -190,30 +192,37 @@ export function PublicPage({ page, app: given }: { page: PublicPageName; app?: b
   const operator = site?.operator ?? null;
   const Body = { terms: Terms, privacy: Privacy, refunds: Refunds, contact: Contact }[page];
   return (
-    <div className="mothli-library pp-page">
+    <div className="mothli-library pp-page gd-page pp-legal">
       <a className="skip-link" href="#page-main">Skip to the page</a>
       <SiteHeader app={app} />
       <main id="page-main" className="pp-main" tabIndex={-1}>
-        <article className="pp-article">
-          <h1>{title}</h1>
-          {failed ? (
-            <div className="pp-problem">
-              <p role="alert">{SITE_FAILED}</p>
-              <Button variant="secondary" onClick={retry}>Try again</Button>
-            </div>
-          ) : site === null ? (
-            <p role="status" aria-busy="true" className="pp-quiet">One moment…</p>
-          ) : operator ? (
-            <>
-              {page !== "contact" && <p className="pp-updated">Last updated {UPDATED}</p>}
+        <article className="pp-article gd-article pp-doc">
+          <header className="gd-hero pp-doc-head">
+            <p className="gd-eyebrow">The small print</p>
+            <h1>{title}</h1>
+            {operator && !failed && page !== "contact" && <p className="pp-updated">Last updated {UPDATED}</p>}
+          </header>
+          {/* The contents link within the page; the apps' pages carry no links but their own. */}
+          <div className="gd-side">
+            {operator && !app && !failed && CONTENTS[page].length > 2 && <Contents titles={CONTENTS[page]} />}
+          </div>
+          <div className="gd-body">
+            {failed ? (
+              <div className="pp-problem">
+                <p role="alert">{SITE_FAILED}</p>
+                <Button variant="secondary" onClick={retry}>Try again</Button>
+              </div>
+            ) : site === null ? (
+              <p role="status" aria-busy="true" className="pp-quiet">One moment…</p>
+            ) : operator ? (
               <InApp.Provider value={app}>
                 <Body operator={operator} writer={site.writer} />
               </InApp.Provider>
-            </>
-          ) : (
-            <p className="pp-not-open">{NOT_OPEN}</p>
-          )}
-          {!app && <p className="pp-back"><a href="/">Back to Mothli</a></p>}
+            ) : (
+              <p className="pp-not-open">{NOT_OPEN}</p>
+            )}
+            {!app && <p className="pp-back"><a href="/">Back to Mothli</a></p>}
+          </div>
         </article>
       </main>
       {!app && <SiteFooter operator={operator} />}

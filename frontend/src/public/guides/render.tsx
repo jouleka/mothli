@@ -109,6 +109,7 @@ export function guideFiles(shell: string): Record<string, string> {
       description: guide.description,
       type: "article",
       markup: renderToStaticMarkup(<GuidePage guide={guide} titleOf={titleOf} />),
+      scripts: ["/site-guides.js"],
       structured: guideStructuredData({
         path: guide.path, title: guide.title, description: guide.description, updated: guide.updated,
         crumbs: crumbsOf(guide), faq: guide.faq,

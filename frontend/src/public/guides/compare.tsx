@@ -2,7 +2,7 @@
  * they say about another product is what its own pages, or the press cited, said on the date
  * given; where something could not be checked, they say so. They say where Mothli costs more or
  * does less, too. */
-import { CompareTable, Out, Part } from "./GuidePage";
+import { Choose, CompareTable, Out, Part, Verdict } from "./GuidePage";
 import type { Guide } from "./model";
 
 const UPDATED = "2026-11-30";
@@ -38,19 +38,19 @@ export const COMPARISONS: Guide[] = [
         </Part>
         <Part title="At a glance">
           <div className="gd-table-wrap">
-            <table className="gd-table">
+            <table className="gd-table gd-table--stack">
               <caption className="pp-quiet">As described by each product’s own pages or the press cited, {CHECKED}.</caption>
               <thead>
                 <tr><th scope="col">Product</th><th scope="col">Limited to what you’ve read?</th><th scope="col">Your own EPUBs?</th><th scope="col">Where</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Mothli</th><td>Yes: notes stamped by chapter, bounded by your bookmark</td><td>Yes (plus FB2, MOBI, AZW3 without DRM)</td><td>Any browser; installable</td></tr>
-                <tr><th scope="row">BookPal</th><td>Yes (“Spoiler Shield”)</td><td>Yes</td><td>iPhone; Android announced</td></tr>
-                <tr><th scope="row">Kindle Ask This Book / Story So Far</th><td>Yes, by default</td><td>No: selected Kindle store titles</td><td>Kindle app and devices; US</td></tr>
-                <tr><th scope="row">Google Play Books “Book Insights”</th><td>Recaps cover what you’ve read</td><td>Unclear</td><td>Android, iOS, web; English</td></tr>
-                <tr><th scope="row">Inkspell</th><td>Yes, by chapter</td><td>Yes (EPUB); you read elsewhere</td><td>Android; iOS waitlist</td></tr>
-                <tr><th scope="row">Seven Reads</th><td>Yes</td><td>Yes (EPUB, PDF)</td><td>iPhone and web</td></tr>
-                <tr><th scope="row">ChatGPT and other chatbots</th><td>No: it doesn’t know where you are</td><td>Uploads, but sees the whole book</td><td>Everywhere</td></tr>
+                <tr><th scope="row">Mothli</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes: notes stamped by chapter, bounded by your bookmark</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (plus FB2, MOBI, AZW3 without DRM)</td><td data-label="Where">Any browser; installable</td></tr>
+                <tr><th scope="row">BookPal</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (“Spoiler Shield”)</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Where">iPhone; Android announced</td></tr>
+                <tr><th scope="row">Kindle Ask This Book / Story So Far</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by default</td><td data-label="Your own EPUBs?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: selected Kindle store titles</td><td data-label="Where">Kindle app and devices; US</td></tr>
+                <tr><th scope="row">Google Play Books “Book Insights”</th><td data-label="Limited to what you’ve read?">Recaps cover what you’ve read</td><td data-label="Your own EPUBs?">Unclear</td><td data-label="Where">Android, iOS, web; English</td></tr>
+                <tr><th scope="row">Inkspell</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by chapter</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB); you read elsewhere</td><td data-label="Where">Android; iOS waitlist</td></tr>
+                <tr><th scope="row">Seven Reads</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB, PDF)</td><td data-label="Where">iPhone and web</td></tr>
+                <tr><th scope="row">ChatGPT and other chatbots</th><td data-label="Limited to what you’ve read?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: it doesn’t know where you are</td><td data-label="Your own EPUBs?">Uploads, but sees the whole book</td><td data-label="Where">Everywhere</td></tr>
               </tbody>
             </table>
           </div>
@@ -143,6 +143,22 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>Your books are EPUBs from somewhere else: publishers, bundles, Kobo or Google exports without DRM, Standard Ebooks, Project Gutenberg.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> for those books.</li>
+              <li>You want to ask anything in your own words, not only about a highlighted passage.</li>
+              <li>You live outside the US, or read on Android or a computer.</li>
+            </ul>
+          </Choose>
+          <Choose name="Kindle">
+            <ul>
+              <li>Your books are Kindle store purchases. Mothli can’t open copy-protected books.</li>
+              <li>You read on a Kindle e-ink device and want everything on it.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Kindle"
@@ -162,20 +178,6 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://bgr.com/2192985/kindle-cool-new-feature-story-so-far-june">BGR</Out> and{" "}
             <Out href="https://www.mobileread.com/forums/showthread.php?p=4150386">MobileRead</Out>. Amazon changes these features often.
           </p>
-        </Part>
-        <Part title="Choose Kindle if…">
-          <ul>
-            <li>Your books are Kindle store purchases. Mothli can’t open copy-protected books.</li>
-            <li>You read on a Kindle e-ink device and want everything on it.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>Your books are EPUBs from somewhere else: publishers, bundles, Kobo or Google exports without DRM, Standard Ebooks, Project Gutenberg.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> for those books.</li>
-            <li>You want to ask anything in your own words, not only about a highlighted passage.</li>
-            <li>You live outside the US, or read on Android or a computer.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -268,6 +270,23 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You read on Android, a Chromebook or a computer, or move between devices.</li>
+              <li>You want reading and the companion in one place, with your highlights and notes beside the chat.</li>
+              <li>You want <a href="/guides/free-classic-books-online">free classics</a> ready to read.</li>
+              <li>You have FB2, MOBI or AZW3 files without DRM.</li>
+            </ul>
+          </Choose>
+          <Choose name="BookPal">
+            <ul>
+              <li>You read on an iPhone and want an app from the App Store.</li>
+              <li>Price matters most, or you’d like a free trial first.</li>
+              <li>You like setting your place by taking a photo of a paper book’s page.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="BookPal"
@@ -284,21 +303,6 @@ export const COMPARISONS: Guide[] = [
             BookPal details from <Out href="https://www.getbookpal.com/">getbookpal.com</Out> and its{" "}
             <Out href="https://www.producthunt.com/products/bookpal-ai-that-never-reads-ahead-of-you">Product Hunt page</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose BookPal if…">
-          <ul>
-            <li>You read on an iPhone and want an app from the App Store.</li>
-            <li>Price matters most, or you’d like a free trial first.</li>
-            <li>You like setting your place by taking a photo of a paper book’s page.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You read on Android, a Chromebook or a computer, or move between devices.</li>
-            <li>You want reading and the companion in one place, with your highlights and notes beside the chat.</li>
-            <li>You want <a href="/guides/free-classic-books-online">free classics</a> ready to read.</li>
-            <li>You have FB2, MOBI or AZW3 files without DRM.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -323,6 +327,21 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You mostly read novels and want an AI that can’t spoil them.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and <a href="/guides/spoiler-free-book-recaps">recaps</a> that stop where you stopped.</li>
+              <li>You want reading itself to be free.</li>
+            </ul>
+          </Choose>
+          <Choose name="Readwise Reader">
+            <ul>
+              <li>Most of your reading is articles, newsletters, research and nonfiction.</li>
+              <li>You want every highlight from every app in one place, with spaced review.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Readwise Reader"
@@ -338,19 +357,6 @@ export const COMPARISONS: Guide[] = [
             Readwise details from <Out href="https://docs.readwise.io/reader/guides/ghostreader/overview">Readwise’s Ghostreader documentation</Out> and{" "}
             <Out href="https://www.readless.app/blog/readwise-reader-pricing-2026">a third-party pricing summary</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Readwise Reader if…">
-          <ul>
-            <li>Most of your reading is articles, newsletters, research and nonfiction.</li>
-            <li>You want every highlight from every app in one place, with spaced review.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You mostly read novels and want an AI that can’t spoil them.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and <a href="/guides/spoiler-free-book-recaps">recaps</a> that stop where you stopped.</li>
-            <li>You want reading itself to be free.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -368,6 +374,24 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You read novels and want to ask “who is this again?” without being told what happens next.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop at your bookmark.</li>
+              <li>You want <a href="/library">free classics</a> ready to read, without setting up a catalogue.</li>
+              <li>You’d rather open a browser tab than install anything.</li>
+            </ul>
+          </Choose>
+          <Choose name="Readest">
+            <ul>
+              <li>You want a native app on your computer or phone, or one that’s open source.</li>
+              <li>You read PDFs, comics (CBZ) or plain text as well as EPUBs.</li>
+              <li>You want translation, dictionaries, side-by-side reading or deep control over the layout.</li>
+              <li>You want a cheaper paid plan, or only a reader and no AI companion.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Readest"
@@ -389,22 +413,6 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://readest.com/pricing">pricing page</Out> and its{" "}
             <Out href="https://github.com/readest/readest">GitHub README</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Readest if…">
-          <ul>
-            <li>You want a native app on your computer or phone, or one that’s open source.</li>
-            <li>You read PDFs, comics (CBZ) or plain text as well as EPUBs.</li>
-            <li>You want translation, dictionaries, side-by-side reading or deep control over the layout.</li>
-            <li>You want a cheaper paid plan, or only a reader and no AI companion.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You read novels and want to ask “who is this again?” without being told what happens next.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop at your bookmark.</li>
-            <li>You want <a href="/library">free classics</a> ready to read, without setting up a catalogue.</li>
-            <li>You’d rather open a browser tab than install anything.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -439,6 +447,23 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>Your books are DRM-free EPUBs from elsewhere, or FB2, MOBI or AZW3 files.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> that grows chapter by chapter as well as a recap.</li>
+              <li>You want <a href="/library">free classics</a> with the companion ready on every one.</li>
+              <li>Your book isn’t in English (Mothli’s companion still answers in English).</li>
+            </ul>
+          </Choose>
+          <Choose name="Google Play Books">
+            <ul>
+              <li>You buy your ebooks from Google Play: Book insights is built into the app you already read in.</li>
+              <li>You want a native app on Android or iPhone.</li>
+              <li>You read PDFs.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Google Play Books"
@@ -460,21 +485,6 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://blog.google/products-and-platforms/platforms/google-play/book-insights-ios-million-ebooks/">2 September 2026</Out>, and its{" "}
             <Out href="https://support.google.com/googleplay/answer/11012086">help page on uploading files</Out>, checked {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Google Play Books if…">
-          <ul>
-            <li>You buy your ebooks from Google Play: Book insights is built into the app you already read in.</li>
-            <li>You want a native app on Android or iPhone.</li>
-            <li>You read PDFs.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>Your books are DRM-free EPUBs from elsewhere, or FB2, MOBI or AZW3 files.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> that grows chapter by chapter as well as a recap.</li>
-            <li>You want <a href="/library">free classics</a> with the companion ready on every one.</li>
-            <li>Your book isn’t in English (Mothli’s companion still answers in English).</li>
-          </ul>
         </Part>
       </>
     ),
@@ -504,6 +514,23 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You want to ask questions in your own words, not only read a recap, and get answers from what you’ve read.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> for a long novel with a big cast.</li>
+              <li>You want your own EPUBs on every device without a subscription to sync them.</li>
+              <li>You’re coming back to a book after weeks away: <a href="/guides/get-back-into-a-book">how Mothli helps</a>.</li>
+            </ul>
+          </Choose>
+          <Choose name="Kobo">
+            <ul>
+              <li>You want an e-ink reader. Mothli runs in a browser, so on a phone, tablet or computer.</li>
+              <li>You buy from the Kobo store, read through Kobo Plus, or borrow from your library.</li>
+              <li>You want audiobooks alongside your ebooks.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Kobo"
@@ -526,21 +553,6 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://www.kobo.com/us/en/stack">Kobo Stack</Out> and{" "}
             <Out href="https://www.kobo.com/us/en/plus">Kobo Plus</Out> pages, checked {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Kobo if…">
-          <ul>
-            <li>You want an e-ink reader. Mothli runs in a browser, so on a phone, tablet or computer.</li>
-            <li>You buy from the Kobo store, read through Kobo Plus, or borrow from your library.</li>
-            <li>You want audiobooks alongside your ebooks.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You want to ask questions in your own words, not only read a recap, and get answers from what you’ve read.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> for a long novel with a big cast.</li>
-            <li>You want your own EPUBs on every device without a subscription to sync them.</li>
-            <li>You’re coming back to a book after weeks away: <a href="/guides/get-back-into-a-book">how Mothli helps</a>.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -570,6 +582,22 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You read on an Android phone, a Windows laptop or a Chromebook, or move between Apple and other devices.</li>
+              <li>You want an AI <a href="/guides/ai-reading-companion">reading companion</a> that only knows the pages you’ve read.</li>
+              <li>You have FB2, MOBI or AZW3 files without DRM.</li>
+            </ul>
+          </Choose>
+          <Choose name="Apple Books">
+            <ul>
+              <li>You only use Apple devices, and want a native app that’s free.</li>
+              <li>You listen to audiobooks as well as reading.</li>
+              <li>You buy from Apple’s Book Store, or read PDFs.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Apple Books"
@@ -588,20 +616,6 @@ export const COMPARISONS: Guide[] = [
             Apple Books details from <Out href="https://www.apple.com/apple-books/">apple.com/apple-books</Out> and the{" "}
             <Out href="https://support.apple.com/guide/books/import-books-audiobooks-or-pdfs-ibkseed72068/mac">Apple Books User Guide</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Apple Books if…">
-          <ul>
-            <li>You only use Apple devices, and want a native app that’s free.</li>
-            <li>You listen to audiobooks as well as reading.</li>
-            <li>You buy from Apple’s Book Store, or read PDFs.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You read on an Android phone, a Windows laptop or a Chromebook, or move between Apple and other devices.</li>
-            <li>You want an AI <a href="/guides/ai-reading-companion">reading companion</a> that only knows the pages you’ve read.</li>
-            <li>You have FB2, MOBI or AZW3 files without DRM.</li>
-          </ul>
         </Part>
       </>
     ),
@@ -631,6 +645,22 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You want somewhere to read your EPUBs and <a href="/library">free classics</a>, not just log them.</li>
+              <li>You want to ask about a character or a plot point mid-book without seeing spoilers.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> for the book you’re in.</li>
+            </ul>
+          </Choose>
+          <Choose name="The StoryGraph">
+            <ul>
+              <li>You want to log every book, see your reading in charts and set goals.</li>
+              <li>You want recommendations by mood and pace, and content warnings.</li>
+              <li>You want buddy reads, readalongs and book clubs, or are moving from Goodreads.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="The StoryGraph"
@@ -649,20 +679,6 @@ export const COMPARISONS: Guide[] = [
             StoryGraph details from its <Out href="https://apps.apple.com/us/app/storygraph-reading-tracker/id1570489264">App Store listing</Out> and its{" "}
             <Out href="https://roadmap.thestorygraph.com/changelog/live-on-the-app-store-and-google-play-store-">changelog</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose The StoryGraph if…">
-          <ul>
-            <li>You want to log every book, see your reading in charts and set goals.</li>
-            <li>You want recommendations by mood and pace, and content warnings.</li>
-            <li>You want buddy reads, readalongs and book clubs, or are moving from Goodreads.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You want somewhere to read your EPUBs and <a href="/library">free classics</a>, not just log them.</li>
-            <li>You want to ask about a character or a plot point mid-book without seeing spoilers.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> for the book you’re in.</li>
-          </ul>
         </Part>
         <Part title="Using both">
           <p>
@@ -698,6 +714,22 @@ export const COMPARISONS: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Verdict>
+          <Choose name="Mothli">
+            <ul>
+              <li>You read on your own and want answers now, not when your club reaches the chapter.</li>
+              <li>Your books are DRM-free EPUBs from elsewhere.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop where you stopped.</li>
+            </ul>
+          </Choose>
+          <Choose name="Fable">
+            <ul>
+              <li>You want to read with a club, or start one, and talk about the book milestone by milestone.</li>
+              <li>You want lists, goals, streaks and a feed of what friends are reading.</li>
+              <li>You’re moving from Goodreads, or already pay for Everand.</li>
+            </ul>
+          </Choose>
+        </Verdict>
         <Part title="Side by side">
           <CompareTable
             other="Fable"
@@ -720,20 +752,6 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://help.fable.co/article/142-how-much-will-fable-plus-cost">Fable Plus prices</Out> and the{" "}
             <Out href="https://help.fable.co/article/185-what-is-the-fable-everand-bundle">Everand bundle</Out>, {CHECKED}.
           </p>
-        </Part>
-        <Part title="Choose Fable if…">
-          <ul>
-            <li>You want to read with a club, or start one, and talk about the book milestone by milestone.</li>
-            <li>You want lists, goals, streaks and a feed of what friends are reading.</li>
-            <li>You’re moving from Goodreads, or already pay for Everand.</li>
-          </ul>
-        </Part>
-        <Part title="Choose Mothli if…">
-          <ul>
-            <li>You read on your own and want answers now, not when your club reaches the chapter.</li>
-            <li>Your books are DRM-free EPUBs from elsewhere.</li>
-            <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop where you stopped.</li>
-          </ul>
         </Part>
       </>
     ),

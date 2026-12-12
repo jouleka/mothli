@@ -104,11 +104,36 @@ describe("the guides written out", () => {
   test("the sample recap stays behind its chapter boundary and leads to the source book", () => {
     const html = files["guides/spoiler-free-book-recaps.html"];
     const page = new DOMParser().parseFromString(html, "text/html");
-    const sample = page.querySelector("details");
+    const sample = page.querySelector<HTMLDetailsElement>(".gd-part details");
     expect(sample?.open).toBe(false);
     expect(sample?.querySelector("summary")?.textContent).toContain("through Chapter 3");
     expect(sample?.querySelector("[data-nosnippet]")?.textContent).toContain("dances twice with Jane");
     expect(page.querySelector('a[href="/library/pride-and-prejudice"]')).toBeTruthy();
+  });
+
+  // Catches: a contents link leading to no heading, or a part missing from the contents.
+  test("each guide's contents lead to its own headings, in order", () => {
+    for (const guide of GUIDES) {
+      const page = new DOMParser().parseFromString(files[`${guide.path.slice(1)}.html`], "text/html");
+      const contents = page.querySelector('nav[aria-label="On this page"]');
+      const headings = Array.from(page.querySelectorAll(".gd-body h2[id]")).filter((heading) => heading.id !== "related");
+      if (!contents) {
+        expect(headings.length, guide.path).toBeLessThanOrEqual(2);
+        continue;
+      }
+      const links = Array.from(contents.querySelectorAll("a")).map((link) => link.getAttribute("href"));
+      expect(links, guide.path).toEqual(headings.map((heading) => `#${heading.id}`));
+      expect(new Set(links).size, guide.path).toBe(links.length);
+    }
+  });
+
+  // Catches: a comparison whose short answer slipped below the table, or lost a side.
+  test("a comparison opens with its short answer, both sides named", () => {
+    const page = new DOMParser().parseFromString(files["compare/kindle-x-ray.html"], "text/html");
+    const first = page.querySelector(".gd-body")!.firstElementChild!;
+    expect(first.className).toBe("gd-verdict");
+    expect(Array.from(first.querySelectorAll("h2")).map((heading) => heading.textContent))
+      .toEqual(["Choose Mothli if…", "Choose Kindle if…"]);
   });
 
   test("a broken guide fails the build", () => {
