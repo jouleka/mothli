@@ -6,12 +6,12 @@
  * with JavaScript (public/site-guides.js: the contents follow the reader) it is whole without. */
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { MothliMark } from "../../ui/MothliMark";
+import { BOOKS, coverPath } from "../library/model";
 import { SiteFooter } from "../PublicPage";
 import { SiteHeader, type SiteSection } from "../SiteHeader";
 import { Contents, anchorOf } from "./contents";
 import { SECTION_LEDES, SECTION_PATHS, SECTION_TITLES, type Guide, type Question, type Section } from "./model";
-// Their styles (guides.css) ship in the app's own stylesheet, imported by PublicPage.tsx: these
-// pages are drawn at build time only, so nothing imported here reaches the built CSS.
+// Build-time pages load their styles through public/static.css.
 
 /** The way in from a guide: the front page, which shows Mothli, the plan and the sign-in. */
 export function StartReading({ children = "Start reading free" }: { children?: ReactNode }) {
@@ -21,12 +21,13 @@ export function StartReading({ children = "Start reading free" }: { children?: R
         <MothliMark size={64} />
       </div>
       <div className="gd-cta-words">
-        <p className="gd-cta-title">Read with a friend who never spoils the ending.</p>
-        <p className="gd-cta-note" aria-hidden="true">I only know as far as you’ve read.</p>
+        <p className="gd-cta-title">Give your next book a reading companion.</p>
+        <p className="gd-cta-note" aria-hidden="true">I’ll stop at your bookmark.</p>
         <p className="gd-cta-go">
           <a className="ui-button ui-button--primary ml-spread-cta" href="/">{children}</a>
+          <a href="/#demo">Try the demo</a>
         </p>
-        <p className="pp-quiet">Reading and the free library cost nothing. Mothli, the companion, is the plan.</p>
+        <p className="pp-quiet">Read your EPUBs and free classics at no charge. The <a href="/#pricing">paid plan</a> adds chat, character guides and recaps as you read.</p>
       </div>
     </aside>
   );
@@ -86,7 +87,10 @@ export function Part({ title, children }: { title: string; children: ReactNode }
 export function Verdict({ children }: { children: ReactNode }) {
   return (
     <div className="gd-verdict">
-      <p className="gd-verdict-label">The short answer</p>
+      <div className="gd-verdict-head">
+        <p className="gd-verdict-label">The short answer</p>
+        <a href="#side-by-side">Compare features <span aria-hidden="true">↓</span></a>
+      </div>
       <div className="gd-verdict-grid">{children}</div>
     </div>
   );
@@ -214,82 +218,46 @@ function kindOf(path: string): string {
   return path.startsWith(SECTION_PATHS.compare) ? KIND.compare : KIND.guides;
 }
 
-/** A small drawing for each guide's card, in the colour of the words around it. */
-const GLYPHS: Record<string, ReactNode> = {
-  "/guides/spoiler-free-book-recaps": (
-    <>
-      <path d="M4 6.5C7 5 10 5 12 6.5v12C10 17 7 17 4 18.5z" />
-      <path d="M20 6.5C17 5 14 5 12 6.5v12c2-1.5 5-1.5 8 0z" />
-      <path d="M15.5 5.6V11l1.5-1.2 1.5 1.2V5.4" />
-    </>
-  ),
-  "/guides/character-list-without-spoilers": (
-    <>
-      <circle cx="9" cy="9" r="3" />
-      <path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" />
-      <circle cx="16.5" cy="8" r="2.4" />
-      <path d="M15.5 13.2c2.6-.4 4.6 1.2 5 4.3" />
-    </>
-  ),
-  "/guides/ai-reading-companion": (
-    <>
-      <path d="M4 5.5h16v10H11l-4.5 3.5v-3.5H4z" />
-      <path d="M8 9.5h8M8 12.5h5" />
-    </>
-  ),
-  "/guides/read-epub-online": (
-    <>
-      <rect x="3" y="4.5" width="18" height="15" rx="2" />
-      <path d="M3 8.5h18" />
-      <path d="M8 16c1.4-.8 2.7-.8 4 0 1.3-.8 2.6-.8 4 0v-4.5c-1.4-.8-2.7-.8-4 0-1.3-.8-2.6-.8-4 0z" />
-    </>
-  ),
-  "/guides/free-classic-books-online": (
-    <>
-      <rect x="4" y="5" width="4" height="14" rx="1" />
-      <rect x="9" y="3.5" width="4" height="15.5" rx="1" />
-      <path d="M14.6 6.2l3.7-1 3 13.4-3.7 1z" />
-      <path d="M3 19.5h18" />
-    </>
-  ),
-  "/guides/get-back-into-a-book": (
-    <>
-      <path d="M4 12a8 8 0 1 0 2.4-5.7" />
-      <path d="M4 4v4.5h4.5" />
-      <path d="M12 8v4.5l3 1.8" />
-    </>
-  ),
-  "/compare/best-ai-reading-companions": (
-    <>
-      <path d="M12 3.5l2.5 5.2 5.6.7-4.1 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.7z" />
-    </>
-  ),
-};
-
-/** A comparison's card shows the other product's first letter beside Mothli's moth. */
-function otherOf(guide: Guide): string | null {
-  const found = /^Mothli vs (.+?)(?::| for | and |,|$)/.exec(guide.title);
-  return found ? found[1].replace(/^The /, "") : null;
+/** The illustrations are ornamental. The headings and accessible link names stand alone. */
+function Plate({ section }: { section: Section }) {
+  return (
+    <div className="gd-plate" aria-hidden="true">
+      <img src={`/illustrations/${section}.webp`} alt="" width="627" height="627" />
+    </div>
+  );
 }
 
-function Glyph({ guide }: { guide: Guide }) {
-  const drawn = GLYPHS[guide.path];
-  if (drawn) {
-    return (
-      <span className="gd-glyph" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" focusable="false">
-          {drawn}
-        </svg>
-      </span>
-    );
-  }
-  const other = otherOf(guide);
+/** Small jacket thumbnails alongside the guides, drawn from the same local editions as the library. */
+const JACKETS: Record<string, number> = {
+  "/guides/spoiler-free-book-recaps": 1342,
+  "/guides/character-list-without-spoilers": 2600,
+  "/guides/ai-reading-companion": 1661,
+  "/guides/read-epub-online": 11,
+  "/guides/free-classic-books-online": 84,
+  "/guides/get-back-into-a-book": 2701,
+};
+
+function DirectoryEntry({ guide, number }: { guide: Guide; number: number }) {
+  const book = BOOKS.find((book) => book.pg === JACKETS[guide.path]);
+  const comparing = guide.section === "compare";
+  const roundup = guide.path === "/compare/best-ai-reading-companions";
   return (
-    <span className="gd-glyph gd-glyph--vs" aria-hidden="true">
-      <MothliMark size={26} />
-      <span className="gd-glyph-vs">vs</span>
-      <span className="gd-glyph-letter">{other ? other[0] : "?"}</span>
-    </span>
+    <li className={`gd-entry${roundup ? " gd-roundup" : ""}`} data-reveal>
+      {book?.cover ? (
+        <img className="gd-jacket" alt="" width="80" height="120" loading="lazy" src={coverPath(book)} />
+      ) : (
+        <span className="gd-number" aria-hidden="true">{roundup ? <MothliMark size={46} /> : String(number).padStart(2, "0")}</span>
+      )}
+      <div>
+        <p className="gd-entry-meta">
+          {roundup ? "All seven apps" : comparing ? "Side by side" : "Reading guide"}
+          <span aria-hidden="true"> · </span>{minutesOf(guide)} min read
+        </p>
+        <h2><a href={guide.path}>{guide.title}</a></h2>
+        <p className="gd-entry-text">{guide.description}</p>
+      </div>
+      <span className="gd-arrow" aria-hidden="true">→</span>
+    </li>
   );
 }
 
@@ -318,8 +286,9 @@ export function GuidePage({ guide, titleOf }: { guide: Guide; titleOf: (path: st
   const extra = guide.faq ? [{ id: "questions", title: "Questions" }] : [];
   return (
     <Frame crumbs={crumbsOf(guide)}>
-      <article className="pp-article gd-article">
-        <header className="gd-hero">
+      <article className={`pp-article gd-article gd-feature gd-${guide.section}`}>
+        <header className="gd-hero gd-opening">
+          <Plate section={guide.section} />
           <p className="gd-eyebrow">{KIND[guide.section]}</p>
           <h1>{guide.title}</h1>
           <p className="pp-lede gd-lede">{guide.lede}</p>
@@ -346,26 +315,19 @@ export function GuidePage({ guide, titleOf }: { guide: Guide; titleOf: (path: st
 export function SectionPage({ section, guides }: { section: Section; guides: Guide[] }) {
   return (
     <Frame crumbs={[{ name: "Mothli", path: "/" }, { name: SECTION_TITLES[section], path: SECTION_PATHS[section] }]}>
-      <article className="pp-article gd-article gd-index">
-        <header className="gd-hero gd-hero--index">
-          <div className="gd-hero-lamp" aria-hidden="true">
-            <MothliMark size={72} />
-          </div>
+      <article className={`pp-article gd-article gd-index gd-${section}`}>
+        <header className="gd-hero gd-opening">
+          <Plate section={section} />
           <p className="gd-eyebrow">{guides.length} {section === "compare" ? "comparisons" : "guides"}</p>
           <h1>{SECTION_TITLES[section]}</h1>
           <p className="pp-lede gd-lede">{SECTION_LEDES[section]}</p>
+          <a className="gd-quick" href={guides[0].path}>
+            {section === "compare" ? "Compare seven reading apps" : "Try a spoiler-free recap"}
+            <span aria-hidden="true" className="gd-arrow">→</span>
+          </a>
         </header>
-        <ul className="gd-cards">
-          {guides.map((guide, index) => (
-            <li key={guide.path} className={`gd-card gd-delay-${index % 3}`} data-reveal>
-              <Glyph guide={guide} />
-              <h2><a href={guide.path}>{guide.title}</a></h2>
-              <p>{guide.description}</p>
-              <span className="gd-card-more" aria-hidden="true">
-                {section === "compare" ? "Read the comparison" : "Read the guide"} <span className="gd-arrow">→</span>
-              </span>
-            </li>
-          ))}
+        <ul className="gd-directory">
+          {guides.map((guide, index) => <DirectoryEntry key={guide.path} guide={guide} number={index} />)}
         </ul>
         <StartReading />
       </article>

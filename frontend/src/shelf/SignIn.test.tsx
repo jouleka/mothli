@@ -53,11 +53,10 @@ describe("SignInGate", () => {
     history.replaceState(null, "", "/?book=b1");
     const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
     expect(screen.queryByText("The shelf")).toBeNull();
-    expect(screen.getByRole("heading", { level: 1, name: "Read with a friend in the margin." })).toBeTruthy();
-    // One way in, offered on the welcome and again beside the prices (L9 of the plan walk):
-    // the same door. Visitors can browse the two public reading resources before signing in.
-    const doors = screen.getAllByRole("link", { name: "Sign in to start reading" });
-    expect(doors).toHaveLength(2);
+    expect(screen.getByRole("heading", { level: 1, name: "Ask your book. Keep the surprise." })).toBeTruthy();
+    // The hero, plan, final invitation and header all lead to the same sign-in.
+    const doors = screen.getAllByRole("link", { name: "Start reading free" });
+    expect(doors).toHaveLength(3);
     const [door, again] = doors;
     expect(door.getAttribute("href")).toBe("/api/auth/login?return_to=%2F%3Fbook%3Db1");
     expect(again.getAttribute("href")).toBe(door.getAttribute("href"));
@@ -67,14 +66,25 @@ describe("SignInGate", () => {
     const library = screen.getByRole("link", { name: "browse free classics" });
     expect(recap.getAttribute("href")).toBe("/guides/spoiler-free-book-recaps");
     expect(library.getAttribute("href")).toBe("/library");
-    // Besides the header's three places to read about Mothli and the questions' own links.
     const header = container.querySelector(".lp-top")!;
-    const questions = container.querySelector(".lp-faq")!;
-    expect(screen.getAllByRole("link").filter((link) => !footer.contains(link) && !header.contains(link) && !questions.contains(link) && !link.getAttribute("href")!.startsWith("#")))
-      .toEqual([door, recap, library, again]);
-    expect([...header.querySelectorAll("a")].map((link) => link.getAttribute("href"))).toEqual(["/library", "/guides", "/compare"]);
+    expect([...header.querySelectorAll("nav a")].map((link) => link.getAttribute("href")))
+      .toEqual(["#demo", "/library", "/guides", "/compare", "#pricing"]);
+    expect(screen.getByRole("link", { name: "Sign in" }).getAttribute("href")).toBe(door.getAttribute("href"));
+    expect(doors[2].getAttribute("href")).toBe(door.getAttribute("href"));
+    expect(footer.querySelector('a[href="/privacy"]')).toBeTruthy();
+    const shelf = [...container.querySelectorAll(".lp-shelf a")];
+    expect(shelf).toHaveLength(8);
+    expect(shelf.every(link => link.getAttribute("href")?.startsWith("/library/"))).toBe(true);
     expect(container.querySelector("form, input")).toBeNull();
     expect(await axeAA(container)).toHaveNoViolations();
+  });
+
+  test("a public book selection carries its search into sign-in", () => {
+    history.replaceState(null, "", "/?library=1&q=Jane+Eyre");
+    render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    expect(screen.getByText("“Jane Eyre”")).toBeTruthy();
+    const invite = screen.getByRole("link", { name: "Sign in" });
+    expect(invite.getAttribute("href")).toBe("/api/auth/login?return_to=%2F%3Flibrary%3D1%26q%3DJane%2BEyre");
   });
 
   // Catches (ADR 0046): the welcome or the welcome-back promising free weeks that no longer exist.
@@ -109,7 +119,7 @@ describe("SignInGate", () => {
     const stay = (event: Event) => event.preventDefault();
     window.addEventListener("click", stay);
     // The door beside the prices does the same as the welcome's.
-    fireEvent.click(screen.getAllByRole("link", { name: "Sign in to start reading" })[1]);
+    fireEvent.click(screen.getAllByRole("link", { name: "Start reading free" })[1]);
     window.removeEventListener("click", stay);
     first.unmount();
     render(<SignInGate session={null}>{theApp()}</SignInGate>);
@@ -127,7 +137,7 @@ describe("SignInGate", () => {
     expect(status.textContent).toBe(SIGN_IN_AGAIN_LINE);
     expect(SIGN_IN_AGAIN_LINE).not.toMatch(/error|session|expired|token/i);
     expect(screen.queryByText(/didn’t quite work/)).toBeNull();
-    const [door] = screen.getAllByRole("link", { name: "Sign in to start reading" });
+    const [door] = screen.getAllByRole("link", { name: "Start reading free" });
     expect(door.getAttribute("href")).toBe("/api/auth/login?return_to=%2F");
     expect(window.location.search).toBe("");
     expect(await axeAA(container)).toHaveNoViolations();
@@ -433,8 +443,8 @@ describe("Mothli's own sign-in buttons", () => {
       expect(ownDoors(site(methods))).toBeNull();
       history.replaceState(null, "", "/?book=b1");
       render(<SignInGate session={null}>{theApp()}</SignInGate>);
-      const doors = screen.getAllByRole("link", { name: "Sign in to start reading" });
-      expect(doors).toHaveLength(2);
+      const doors = screen.getAllByRole("link", { name: "Start reading free" });
+      expect(doors).toHaveLength(3);
       expect(doors[0].getAttribute("href")).toBe("/api/auth/login?return_to=%2F%3Fbook%3Db1");
       for (const label of Object.values(SIGN_IN_LABELS)) expect(screen.queryByRole("link", { name: label })).toBeNull();
     });
@@ -443,9 +453,8 @@ describe("Mothli's own sign-in buttons", () => {
     knowSite(site(["google", "apple", "email"]));
     history.replaceState(null, "", "/?book=b1");
     const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
-    // The page itself is as it was with one way: the same button, twice, and no way drawn on it.
-    const openers = screen.getAllByRole("button", { name: "Sign in to start reading" });
-    expect(openers).toHaveLength(2);
+    const openers = screen.getAllByRole("button", { name: "Start reading free" });
+    expect(openers).toHaveLength(3);
     expect(container.querySelector(".ml-welcome-doors")).toBeNull();
     expect(screen.queryByRole("dialog")).toBeNull();
     for (const label of Object.values(SIGN_IN_LABELS)) expect(screen.queryByRole("link", { name: label })).toBeNull();
@@ -472,6 +481,12 @@ describe("Mothli's own sign-in buttons", () => {
     expect(container.inert).toBeFalsy();
     expect(document.body.style.overflow).toBe("");
     expect(document.activeElement).toBe(openers[0]);
+    const header = screen.getByRole("button", { name: "Sign in" });
+    for (const opener of [header, openers[2]]) {
+      fireEvent.click(opener);
+      fireEvent.keyDown(document, { key: "Escape" });
+      expect(document.activeElement).toBe(opener);
+    }
     // The other button opens the same sheet; the close button and a click outside close it.
     fireEvent.click(openers[1]);
     fireEvent.click(screen.getByRole("button", { name: "Close" }));

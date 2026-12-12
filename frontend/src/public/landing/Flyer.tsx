@@ -20,7 +20,13 @@ const HELLOS = [
 
 export function Flyer({ lamp }: { lamp: boolean }) {
   const [host, setHost] = useState<HTMLElement | null>(null);
-  useEffect(() => setHost(document.body), []);
+  useEffect(() => {
+    const motion = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+    const update = () => setHost(motion?.matches ? null : document.body);
+    update();
+    motion?.addEventListener?.("change", update);
+    return () => motion?.removeEventListener?.("change", update);
+  }, []);
   return host ? createPortal(<FlyingMoth lamp={lamp} />, host) : null;
 }
 
@@ -37,10 +43,10 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
     const node = body.current!;
     // Browsers without it (and tests) are treated as moving freely.
     const still = window.matchMedia?.("(prefers-reduced-motion: reduce)") ?? { matches: false };
+    const fine = window.matchMedia?.("(pointer: fine)");
     const root = document.documentElement;
-    const perches = () => [...document.querySelectorAll<HTMLElement>("[data-perch]")];
+    const marks = [...document.querySelectorAll<HTMLElement>("[data-perch]")];
     const perchAt = () => {
-      const marks = perches();
       const line = window.innerHeight * 0.42;
       let best: DOMRect | null = null;
       let score = Infinity;
@@ -65,7 +71,6 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
     let vy = late ? 0 : 5;
     const begin = performance.now() + (late ? 0 : Math.max(0, 900 - shownFor()));
     let pointer: { x: number; y: number; at: number } | null = null;
-    let lastLamp = { x: window.innerWidth / 2, y: window.innerHeight * 0.35 };
     let state = "";
     let frame = 0;
 
@@ -78,10 +83,10 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
 
     const onPointer = (event: PointerEvent) => {
       // A finger scrolling the page isn't something to chase; only a mouse (or the lamp) leads.
+      if (still.matches) return;
       if (event.pointerType === "mouse" || lampOn.current) {
         pointer = { x: event.clientX, y: event.clientY, at: performance.now() };
       }
-      lastLamp = { x: event.clientX, y: event.clientY };
       root.style.setProperty("--lp-lamp-x", `${event.clientX}px`);
       root.style.setProperty("--lp-lamp-y", `${event.clientY}px`);
     };
@@ -107,12 +112,12 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
         return;
       }
       const t = now / 1000;
-      const followLamp = lampOn.current;
+      const followLamp = lampOn.current && !still.matches;
       const recent = pointer && now - pointer.at < FOLLOW_MS && pointer.y > 0;
       let target: { x: number; y: number } | null = null;
       let orbit = false;
-      if (followLamp) {
-        target = pointer ?? lastLamp;
+      if (followLamp && pointer && (recent || fine?.matches)) {
+        target = pointer;
         orbit = true;
       } else if (recent && pointer && inOpening(pointer.y) && !still.matches) {
         target = pointer;
@@ -152,9 +157,11 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
       setState(resting ? "resting" : orbit ? "hovering" : "flying");
       const tilt = Math.max(-26, Math.min(26, vx * 2.4));
       node.style.transform = `translate3d(${x - SIZE / 2}px, ${y - SIZE / 2}px, 0) rotate(${tilt}deg)`;
-      if (bubble.current) {
-        const right = x + 30 + bubble.current.offsetWidth < window.innerWidth - 12;
-        bubble.current.style.transform = `translate3d(${right ? x + 30 : x - 30 - bubble.current.offsetWidth}px, ${y - 64}px, 0)`;
+      if (bubble.current?.textContent) {
+        const width = bubble.current.offsetWidth;
+        const right = x + 30 + width < window.innerWidth - 12;
+        const left = Math.max(8, right ? x + 30 : x - 30 - width);
+        bubble.current.style.transform = `translate3d(${left}px, ${Math.max(8, y - 64)}px, 0)`;
       }
     };
     frame = requestAnimationFrame(tick);
@@ -162,6 +169,8 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
       cancelAnimationFrame(frame);
       window.removeEventListener("pointermove", onPointer);
       window.removeEventListener("pointerdown", onPointer);
+      root.style.removeProperty("--lp-lamp-x");
+      root.style.removeProperty("--lp-lamp-y");
     };
   }, []);
 
@@ -175,7 +184,7 @@ function FlyingMoth({ lamp }: { lamp: boolean }) {
     <>
       <div
         ref={body}
-        className="lp-flyer"
+        className={lamp ? "lp-flyer lp-glow" : "lp-flyer"}
         aria-hidden="true"
         onClick={() => {
           poke.current();

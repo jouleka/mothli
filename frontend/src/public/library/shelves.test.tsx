@@ -55,7 +55,7 @@ const books = libraryFiles(SHELL);
 const guides = guideFiles(SHELL);
 const ALL = { ...guides, ...books, ...shelves };
 const KNOWN = new Set<string>([
-  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...BOOKS.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),
 ]);

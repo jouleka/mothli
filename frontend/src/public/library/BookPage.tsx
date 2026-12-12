@@ -10,12 +10,12 @@
 import { Frame, Out } from "../guides/GuidePage";
 import { MothliMark } from "../../ui/MothliMark";
 import {
-  LIBRARY_PATH, LIBRARY_TITLE, UNITS, bookPath, coverPath, firstAuthor, readHref, unitsOf, type Book, type CastSection,
+  LIBRARY_PATH, UNITS, bookPath, coverPath, firstAuthor, readHref, unitsOf, type Book, type CastSection,
   type Person,
 } from "./model";
+import { summaryLine } from "./shelves";
 import { BookShelves, Byline, LibraryShelves } from "./ShelfPages";
-// Their styles (library.css) ship in the app's own stylesheet, imported by PublicPage.tsx, as the
-// guides' do.
+// Build-time pages load their styles through public/static.css.
 
 const COVER = { width: 240, height: 360 };
 
@@ -65,12 +65,41 @@ export function Cover({ book, eager = false, decorative = false }: { book: Book;
   );
 }
 
+/** An engraved halo behind the first edition, shared by books and shelves. */
+function Bookplate() {
+  return (
+    <svg className="lb-plate" aria-hidden="true" viewBox="0 0 400 300" fill="none" focusable="false">
+      <circle cx="200" cy="150" r="138" fill="var(--m-gold)" opacity=".18" />
+      <circle cx="200" cy="150" r="145" stroke="currentColor" strokeDasharray="1 6" strokeWidth="2" opacity=".55" />
+      <path d="M35 124c65-132 280-106 314-36s-113 192-234 169S1 101 95 54" stroke="currentColor" opacity=".38"/>
+      <path d="M51 60q2 19 16 20-14 2-16 22-2-20-16-22 14-1 16-20m302 124q2 21 18 23-16 1-18 23-2-22-18-23 16-2 18-23M306 8q1 13 10 14-9 1-10 14-1-13-10-14 9-1 10-14" fill="currentColor"/>
+      <path d="M74 46v17m-8-9h16m254 173v15m-7-7h14" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+    </svg>
+  );
+}
+
+/** The three featured books are genuine links. The first book sits in front. */
+export function FeaturedBooks({ books }: { books: Book[] }) {
+  const featured = books.slice(0, 3);
+  if (!featured.length) return null;
+  return (
+    <div className="lb-fanned" data-size={featured.length}>
+      <Bookplate />
+      {featured.map((book) => (
+        <a key={book.slug} href={bookPath(book)} aria-label={book.short} className="lb-binding">
+          <Cover book={book} decorative eager />
+        </a>
+      ))}
+    </div>
+  );
+}
+
 /** A book as a card: its cover, title and author, linking to its page. */
 export function BookCard({ book, meta = true }: { book: Book; meta?: boolean }) {
   const time = shortTime(book.minutes);
   return (
     <a className="lb-card" href={bookPath(book)}>
-      <span className="lb-card-cover"><Cover book={book} decorative /></span>
+      <span className="lb-card-cover lb-binding"><Cover book={book} decorative /></span>
       <span className="lb-card-title">{book.short}</span>
       <span className="lb-card-author">{firstAuthor(book)}</span>
       {meta && time && <span className="lb-card-meta">{book.kind ? `${book.kind === "play" ? "Play" : "Dialogue"} · ` : ""}{time}</span>}
@@ -82,7 +111,7 @@ function ReadFree({ book, children, id }: { book: Book; children: string; id?: s
   return (
     <div className="lb-cta" id={id}>
       <a className="lb-button" href={readHref(book)}>{children}</a>
-      <p className="lb-cta-note">Free to read, always, in your browser on any phone, tablet or computer.</p>
+      {id === "read" && <a href="#whos-who" className="lb-skip">Find a character <span aria-hidden="true">↓</span></a>}
     </div>
   );
 }
@@ -128,7 +157,7 @@ function promise(book: Book): string {
       : `Forgot who someone is? Here is everyone you meet in the ${book.kind ?? "book"}, with a line from the text.`;
   }
   const finished = book.kind === "play" ? `the last ${one} you’ve read or seen` : `the last ${one} you finished`;
-  return `Forgot who someone is? Pick ${finished}, and you’ll only see people you’ve already met. No spoilers.`;
+  return `Pick ${finished} to see everyone you’ve met so far, with a line from the book. Later names stay hidden.`;
 }
 
 /** Where the names come from, kept short. */
@@ -152,7 +181,7 @@ function Cast({ book }: { book: Book }) {
     <section className="lb-cast" aria-labelledby="whos-who" data-cast={book.slug} data-unit={one}
       data-single={single ? "" : undefined}>
       <div className="lb-cast-head">
-        <h2 id="whos-who">Who’s who in {book.short}, {UNITS[units].by}</h2>
+        <h2 id="whos-who" tabIndex={-1}>Who’s who <span className="gd-sr">in {book.short}, {UNITS[units].by}</span></h2>
         <p className="lb-cast-how" data-static>
           {single
             ? "Open the list to see everyone, with a line from the text."
@@ -264,7 +293,10 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
     <Frame crumbs={crumbsOfBook(book)}>
       <article className="pp-article gd-article lb-book lb-wide">
         <header className="lb-hero">
-          <div className="lb-hero-cover"><Cover book={book} eager /></div>
+          <div className="lb-edition">
+            <Bookplate />
+            <div className="lb-hero-cover lb-binding"><Cover book={book} eager /></div>
+          </div>
           <div className="lb-hero-words">
             <h1 className="lb-title">
               <span className="lb-title-book">{book.short}</span>
@@ -272,7 +304,8 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
               <span className="lb-title-what">characters, {UNITS[units].by}</span>
             </h1>
             <Byline book={book} />
-            {book.title !== book.short && <p className="lb-full-title">{book.title}</p>}
+          </div>
+          <div className="lb-hero-detail">
             <ul className="lb-facts" aria-label="About this book">
               {facts.map((fact) => <li key={fact}>{fact}</li>)}
             </ul>
@@ -285,6 +318,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
 
         <section className="lb-about" aria-labelledby="about">
           <h2 id="about">About the book</h2>
+          {book.title !== book.short && <p className="lb-full-title">{book.title}</p>}
           <p>{book.blurb}</p>
           <p className="lb-smallprint">
             Project Gutenberg’s summary, read by us to be sure it gives nothing away. In the public domain in the United States (
@@ -297,10 +331,10 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
           <div className="lb-ask-words">
             <h2 id="ask">Ask about anyone as you read</h2>
             <p>
-              In Mothli you can tap a name or ask “who is this?” beside the page. Mothli, the companion, keeps notes on the book chapter by chapter and only sees the ones up to your bookmark, so it can remind you who someone is and what they’ve done so far, and nothing more.
+              Tap a name while you read. Ask what they did last time, or how they know someone else. Mothli answers using the story up to your bookmark.
             </p>
             <p className="lb-smallprint">
-              Reading is free; the companion is Mothli’s plan. More on{" "}
+              Reading is free. Asking Mothli requires a subscription. More on{" "}
               <a href="/guides/character-list-without-spoilers">keeping track of characters without spoilers</a>.
             </p>
             <ReadFree book={book} id="read-again">{`Read ${book.short} free`}</ReadFree>
@@ -337,46 +371,68 @@ export function LibraryPage({ books }: { books: Book[] }) {
   return (
     <Frame crumbs={[{ name: "Mothli", path: "/" }, { name: "Free classics", path: LIBRARY_PATH }]}>
       <article className="pp-article gd-article lb-index lb-wide">
-        <div className="lb-index-top">
-        <header className="lb-index-hero">
-          <p className="lb-kicker">Free classics · {books.length} books</p>
-          <h1>{LIBRARY_TITLE}</h1>
-          <p className="lb-index-lede">
-            The most-read public-domain books in Mothli’s free library, each free to read in your browser, with a who’s who you open one chapter at a time, so you meet no one before the book introduces them.
-          </p>
-          <p className="lb-index-more">
-            The whole library holds tens of thousands of books from Project Gutenberg; these are the ones readers reach for most. More on{" "}
-            <a href="/guides/free-classic-books-online">reading free classics in Mothli</a>.
-          </p>
+        <header className="lb-index-top">
+          <div className="lb-index-hero">
+            <p className="lb-kicker">The free library · {books.length} books</p>
+            <h1>Free classics, <em>chapter by chapter.</em></h1>
+            <p className="lb-index-lede">
+              Pick a book to read for free, or look up a character without seeing past your chapter.
+            </p>
+          </div>
+          <FeaturedBooks books={books} />
         </header>
-        <div className="lb-fanned" aria-hidden="true">
-          {books.filter((book) => book.cover).slice(0, 4).map((book) => <span key={book.slug}><Cover book={book} decorative /></span>)}
-        </div>
-        </div>
         <LibraryShelves />
         <div className="lb-finder" data-finder hidden>
-          <label className="lb-find lb-find--big">
-            <span className="gd-sr">Find a book or an author</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
-            <input type="search" placeholder="Find a book or an author" autoComplete="off" spellCheck={false} data-find />
-          </label>
+          <div className="lb-search-row">
+            <label className="lb-find lb-find--big">
+              <span className="gd-sr">Find a book or an author</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+              <input type="search" placeholder="Book or author" autoComplete="off" spellCheck={false} data-find />
+            </label>
+            <button type="button" className="lb-pick" title="Surprise me" data-pick>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                <g transform="rotate(-15 12 12)">
+                  <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.7" />
+                  <g fill="currentColor">
+                    <circle cx="8" cy="8" r="1.45" /><circle cx="12" cy="12" r="1.45"/><circle cx="16" cy="16" r="1.45"/>
+                  </g>
+                </g>
+              </svg>
+              Surprise me
+            </button>
+          </div>
           <div className="lb-filters" role="group" aria-label="Show">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
             <button type="button" data-filter="short" aria-pressed="false">Under 3 hours</button>
             <button type="button" data-filter="novel" aria-pressed="false">Novels and stories</button>
             <button type="button" data-filter="play" aria-pressed="false">Plays and dialogues</button>
           </div>
+        </div>
+        <div className="lb-result">
+          <h2 className="lb-grid-heading" data-heading>Most read first</h2>
           <p className="lb-count" data-shown aria-live="polite">{books.length} books</p>
+        </div>
+        <div className="lb-pick-result" data-recommendation hidden>
+          <p className="gd-sr" aria-live="polite" data-picked-title />
+          <div data-picked-book />
+          <button type="button" data-dismiss aria-label="Dismiss book suggestion">×</button>
         </div>
         <ul className="lb-grid" data-books>
           {books.map((book) => (
             <li key={book.slug} data-q={`${book.short} ${book.title} ${book.author}`.toLowerCase()} data-kind={kindOf(book)}
-              data-minutes={book.minutes ?? ""}>
+              data-minutes={book.minutes ?? ""} data-preview={summaryLine(book)}>
               <BookCard book={book} />
             </li>
           ))}
         </ul>
-        <p className="lb-empty" data-empty hidden>No book here matches that. The whole free library in Mothli holds tens of thousands more.</p>
+        <div className="lb-empty" data-empty hidden>
+          <p>No match here. Try a shorter title or a different spelling.</p>
+          <button type="button" className="lb-further" data-reset>Show all books</button>
+        </div>
+        <p className="lb-index-more">
+          These are the most-read public-domain books from Project Gutenberg. Mothli’s full library has tens of thousands more. Learn about{" "}
+          <a href="/guides/free-classic-books-online">reading free classics in Mothli</a>.
+        </p>
       </article>
     </Frame>
   );

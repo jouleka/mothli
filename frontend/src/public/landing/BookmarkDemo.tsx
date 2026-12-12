@@ -95,10 +95,10 @@ export function BookmarkDemo() {
             aria-label={`Read up to ${each.spoken}`}
             onClick={() => moveTo(each.id)}
           >
-            {each.numeral}
+            <span>Ch. </span>{each.numeral}
           </button>
         ))}
-        <span className="lp-edge-end" aria-hidden="true">LXI</span>
+
         <span className="lp-ribbon" aria-hidden="true">
           <span className="lp-ribbon-tail" key={`ribbon-${at}`} />
         </span>
@@ -106,7 +106,7 @@ export function BookmarkDemo() {
 
       <div className="lp-book">
         <div className="lp-book-page lp-book-page--left">
-          <p className="lp-folio">Pride and Prejudice, by Jane Austen</p>
+          <p className="lp-folio">Pride and Prejudice · Jane Austen</p>
           <div className="lp-passage-wrap" key={`passage-${at}`}>
             <p className="lp-chapter">Chapter {stop.numeral}</p>
             <blockquote className="lp-passage">
@@ -114,19 +114,21 @@ export function BookmarkDemo() {
             </blockquote>
             <p className="lp-passage-said">{stop.said}</p>
           </div>
-          <h3 className="lp-cast-title">Who’s who so far</h3>
-          <ul className="lp-cast">
-            {met.map((person) => (
-              <li key={person.name} className="lp-cast-card">
-                <strong>{person.name}</strong>
-                <span key={person.line} className="lp-cast-line">{person.line}</span>
-              </li>
-            ))}
-          </ul>
+          <details className="lp-people">
+            <summary className="lp-cast-title">Who’s who so far ({met.length})</summary>
+            <ul className="lp-cast">
+              {met.map((person) => (
+                <li key={person.name} className="lp-cast-card">
+                  <strong>{person.name}</strong>
+                  <span key={person.line} className="lp-cast-line">{person.line}</span>
+                </li>
+              ))}
+            </ul>
+          </details>
         </div>
 
         <div className="lp-book-page lp-book-page--right">
-          <div className="lp-chat" aria-live="polite">
+          <div className="lp-chat" aria-live="polite" aria-atomic="true">
             <p className="lp-chat-reader" key={`asked-${take}`}>{asked.text}</p>
             <div className="lp-chat-mothli" key={`said-${take}`}>
               <Moth size={34} mood={thinking ? "thinking" : "idle"} className="lp-chat-moth" />

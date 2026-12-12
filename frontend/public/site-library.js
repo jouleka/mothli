@@ -50,6 +50,7 @@
     var single = box.hasAttribute("data-single");
     var view = box.querySelector("[data-view]");
     var picker = box.querySelector("[data-picker]");
+    var tools = box.querySelector("[data-tools]");
     var select = box.querySelector("[data-upto]");
     var steps = all("[data-step]", box);
     var progress = box.querySelector("[data-progress]");
@@ -61,6 +62,7 @@
     var key = "mothli.whoswho." + box.getAttribute("data-cast");
     var last = sections.length - 1;
     var current = -1;
+    var total = 0;
 
     var labels = sections.map(function (section) { return section.getAttribute("data-label") || ""; });
     var ids = sections.map(function (section) { return section.id; });
@@ -120,6 +122,9 @@
         part.hidden = here === 0;
         shown += here;
       });
+      count.textContent = wanted
+        ? shown + (shown === 1 ? " match" : " matches") + " in " + people(total)
+        : people(total) + (single ? "" : " so far" + (current === last ? ", the whole cast" : ""));
       nobody.hidden = !wanted || shown > 0;
       if (wanted && !shown) {
         nobody.textContent = single
@@ -133,7 +138,6 @@
       var changed = index !== current;
       current = index;
       view.textContent = "";
-      var total = 0;
       if (single) {
         total = cards[0].length;
         view.appendChild(group(chapters.querySelector(".lb-chapter-name").textContent, null, null, cards[0], false, animate));
@@ -160,7 +164,6 @@
         if (!opening) remember(index);
       }
       view.appendChild(nobody);
-      count.textContent = single ? people(total) : people(total) + " so far" + (index === last ? ", the whole cast" : "");
       filter();
     }
 
@@ -168,9 +171,9 @@
      * reader has scrolled past them. */
     function showTop() {
       var offset = headerHeight() + (picker ? picker.getBoundingClientRect().height : 0) + 12;
-      var top = view.getBoundingClientRect().top;
-      if (top < offset || top > window.innerHeight * 0.8) {
-        window.scrollTo({ top: window.scrollY + top - offset - 64, behavior: still ? "auto" : "smooth" });
+      var top = tools.getBoundingClientRect().top;
+      if (top < offset || view.getBoundingClientRect().top > window.innerHeight * 0.8) {
+        window.scrollTo({ top: window.scrollY + top - offset, behavior: still ? "instant" : "smooth" });
       }
     }
 
@@ -179,7 +182,7 @@
     var words = box.querySelector("[data-static]");
     if (words) words.hidden = true;
     if (picker) picker.hidden = false;
-    box.querySelector("[data-tools]").hidden = false;
+    tools.hidden = false;
     view.hidden = false;
 
     draw(single ? 0 : remembered(), false);
@@ -220,10 +223,39 @@
     });
     var input = box.querySelector("[data-find]");
     var buttons = all("[data-filter]", box);
-    var shown = box.querySelector("[data-shown]");
+    var shown = document.querySelector("[data-shown]");
     var empty = document.querySelector("[data-empty]");
     var heading = document.querySelector(".lb-grid-heading");
     var mode = "all";
+    var pick = box.querySelector("[data-pick]");
+    var result = document.querySelector("[data-recommendation]");
+    var lastPick = null;
+
+    // The suggested book always belongs to the current search. Leave the list in
+    // catalogue order and the focus on the button so another roll is just a tap.
+    if (pick && result) {
+      var content = result.querySelector("[data-picked-book]");
+      var title = result.querySelector("[data-picked-title]");
+      pick.addEventListener("click", function () {
+        var matches = items.filter(function (book) { return !book.item.hidden; });
+        if (!matches.length) return;
+        if (matches.length > 1) matches = matches.filter(function (book) { return book !== lastPick; });
+        lastPick = matches[Math.floor(Math.random() * matches.length)];
+        var card = lastPick.item.querySelector(".lb-card").cloneNode(true);
+        card.appendChild(element("span", "lb-pick-preview", lastPick.item.getAttribute("data-preview")));
+        content.textContent = "";
+        content.appendChild(card);
+        result.hidden = false;
+        if (heading && result.getBoundingClientRect().top < headerHeight() + box.offsetHeight) {
+          heading.scrollIntoView({ block: "start", behavior: still ? "instant" : "smooth" });
+        }
+        title.textContent = "Try " + card.querySelector(".lb-card-title").textContent + ".";
+      });
+      result.querySelector("[data-dismiss]").addEventListener("click", function () {
+        result.hidden = true;
+        pick.focus();
+      });
+    }
 
     function apply() {
       var words = plain(input.value.trim()).split(/\s+/).filter(Boolean);
@@ -239,22 +271,43 @@
         if (match) count += 1;
       });
       shown.textContent = count === items.length ? items.length + " books" : count + " of " + items.length + " books";
+      if (heading) heading.textContent = words.length ? "Search results" : "Most read first";
+      if (pick) pick.disabled = count === 0;
+      if (result) result.hidden = true;
       if (empty) empty.hidden = count > 0;
     }
 
+    function changeMode(next) {
+      mode = next;
+      buttons.forEach(function (button) { button.setAttribute("aria-pressed", button.getAttribute("data-filter") === mode ? "true" : "false"); });
+      search();
+    }
+
+    function search() {
+      // When the finder is sticky it is not the start of the list. Bring the first
+      // result back into view even if the reader started half way down the page.
+      var scrolled = heading && heading.getBoundingClientRect().top < headerHeight() + box.offsetHeight;
+      apply();
+      if (scrolled && box.offsetHeight) {
+        window.scrollTo({ top: window.scrollY + heading.getBoundingClientRect().top - headerHeight() - box.offsetHeight - 12, behavior: "instant" });
+      }
+    }
     buttons.forEach(function (button) {
       button.addEventListener("click", function () {
-        mode = button.getAttribute("data-filter");
-        buttons.forEach(function (other) { other.setAttribute("aria-pressed", other === button ? "true" : "false"); });
-        apply();
-        if (heading && heading.getBoundingClientRect().top < 0) {
-          window.scrollTo({ top: window.scrollY + box.getBoundingClientRect().top - headerHeight(), behavior: still ? "auto" : "smooth" });
-        }
+        changeMode(button.getAttribute("data-filter"));
       });
     });
-    input.addEventListener("input", apply);
+    if (empty) {
+      var reset = empty.querySelector("[data-reset]");
+      if (reset) reset.addEventListener("click", function () {
+        input.value = "";
+        changeMode("all");
+        input.focus();
+      });
+    }
+    input.addEventListener("input", search);
     input.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") { input.value = ""; apply(); }
+      if (event.key === "Escape") { input.value = ""; search(); }
     });
     box.hidden = false;
     apply();

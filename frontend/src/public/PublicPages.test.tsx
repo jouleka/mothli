@@ -275,7 +275,7 @@ describe("the front page", () => {
     expect(screen.getByText(DAILY_RHYTHM, { exact: false }).closest(".pp-about")).toBeTruthy();
     expect(DAILY_RHYTHM).not.toMatch(/\d/);
     // A way in right beside the prices too (L9 of the plan walk), the same as the welcome's.
-    const [door, again] = screen.getAllByRole("link", { name: "Sign in to start reading" });
+    const [door, again] = screen.getAllByRole("link", { name: "Start reading free" });
     expect(again.getAttribute("href")).toBe(door.getAttribute("href"));
     expect(monthly.compareDocumentPosition(again) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(again.closest(".pp-about")).toBeTruthy();

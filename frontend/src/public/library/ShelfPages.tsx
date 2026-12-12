@@ -3,14 +3,14 @@
  * where else to look. The book pages' own frame and covers (BookPage.tsx), drawn once at build time
  * into plain HTML (guides/render.tsx); nothing here runs in the browser. */
 import { Frame, Out } from "../guides/GuidePage";
-import { Cover, readingTime } from "./BookPage";
+import { Cover, FeaturedBooks, readingTime } from "./BookPage";
 import { LIBRARY_PATH, UNITS, bookPath, readHref, unitsOf, type Book } from "./model";
 import {
   AUTHORS, AUTHORS_PATH, AUTHORS_TITLE, COLLECTIONS, COLLECTIONS_PATH, COLLECTIONS_TITLE, authorPath, authorsOfBook,
   authorsWithPages, collectionPath, collectionsOfBook, countWords, joinAnd, lifeYears, summaryLine, surname,
   type Author, type BuiltCollection,
 } from "./shelves";
-// Their styles (shelves.css) ship in the app's own stylesheet, imported by PublicPage.tsx.
+// Build-time pages load their styles through public/static.css.
 
 const LIBRARY_CRUMB = { name: "Free classics", path: LIBRARY_PATH };
 const HOME_CRUMB = { name: "Mothli", path: "/" };
@@ -82,33 +82,28 @@ export function BookShelves({ book, authors = AUTHORS, collections = COLLECTIONS
 export function LibraryShelves({ authors = AUTHORS, collections = COLLECTIONS }: { authors?: Author[]; collections?: BuiltCollection[] }) {
   const most = authorsWithPages(authors).slice(0, 10);
   return (
-    <>
+    <nav className="lb-browse" aria-label="Browse free classics">
       {collections.length > 0 && (
-        <section className="lb-index-part" aria-labelledby="collections">
-          <h2 id="collections">Collections</h2>
-          <ul className="lb-chips">
+        <details id="collections">
+          <summary>Collections</summary>
+          <ul className="lb-browse-links">
+            <li><a href={COLLECTIONS_PATH}>All collections</a></li>
             {collections.map((collection) => (
               <li key={collection.slug}>
                 <a href={collectionPath(collection)}>{collection.title} <span className="lb-chip-count">{collection.books.length}</span></a>
               </li>
             ))}
           </ul>
-        </section>
+        </details>
       )}
-      <section className="lb-index-part" aria-labelledby="authors">
-        <h2 id="authors">Authors</h2>
-        <p className="lb-author-list">
-          {most.map((author) => (
-            <span key={author.slug}>
-              <a href={authorPath(author)}>{author.name}</a>,{" "}
-            </span>
-          ))}
-          {most.length > 0 && "and "}
-          <a href={AUTHORS_PATH}>all {authors.length} authors A to Z</a>.
-        </p>
-      </section>
-      <h2 className="lb-grid-heading">Every book, most read first</h2>
-    </>
+      <details id="authors">
+        <summary>Authors</summary>
+        <ul className="lb-browse-links">
+          <li><a href={AUTHORS_PATH}>All {authors.length} authors A to Z</a></li>
+          {most.map((author) => <li key={author.slug}><a href={authorPath(author)}>{author.name}</a></li>)}
+        </ul>
+      </details>
+    </nav>
   );
 }
 
@@ -120,12 +115,12 @@ function BookEntry({ book, authors, whole = false, showAuthor = true }: {
   const facts = [time && `${time} to read`, !book.kind && `${book.chapters} chapters`].filter(Boolean).join(" · ");
   return (
     <li className="lb-entry">
-      <a className="lb-entry-cover" href={bookPath(book)} tabIndex={-1} aria-hidden="true"><Cover book={book} decorative /></a>
+      <a className="lb-entry-cover lb-binding" href={bookPath(book)} tabIndex={-1} aria-hidden="true"><Cover book={book} decorative /></a>
       <div className="lb-entry-words">
         <h2><a href={bookPath(book)}>{book.short}</a></h2>
         {showAuthor && <p className="lb-entry-by">by <AuthorNames book={book} authors={authors} /></p>}
         {facts && <p className="lb-entry-facts">{facts}</p>}
-        <p>{whole ? book.blurb : summaryLine(book)}</p>
+        <p className="lb-entry-summary">{whole ? book.blurb : summaryLine(book)}</p>
         <p className="lb-entry-links">
           <a className="lb-entry-whos" href={bookPath(book)}>Who’s who{UNITS[unitsOf(book)].title.toLowerCase()}</a>
           <a className="lb-entry-read" href={readHref(book)}>Read it free<span className="gd-sr"> ({book.short})</span></a>
@@ -170,13 +165,17 @@ export function AuthorPage({ author, authors = AUTHORS, collections = COLLECTION
   return (
     <Frame crumbs={crumbsOfAuthor(author)}>
       <article className="pp-article gd-article lb-shelf lb-wide">
-        <header className="lb-index-hero">
-        <p className="lb-kicker">Author{years ? ` · ${years}` : ""}</p>
-        <h1>Books by {author.name}</h1>
-        <p className="lb-index-lede">
-          {countWords(count).charAt(0).toUpperCase() + countWords(count).slice(1)} books by {author.name}, free to read online in Mothli, each with a who’s who you open one chapter at a time, so you meet no one before the book introduces them.
-        </p>
-        <p>
+        <header className="lb-index-top">
+          <div className="lb-index-hero">
+            <p className="lb-kicker">Author{years ? ` · ${years}` : ""}</p>
+            <h1>Books by <em>{author.name}</em></h1>
+            <p className="lb-index-lede">
+              Read {countWords(count)} books by {author.name} for free, each with a character guide that follows your bookmark.
+            </p>
+          </div>
+          <FeaturedBooks books={author.books} />
+        </header>
+        <p className="lb-index-more">
           {hours > 0 && <>Together they come to about {hours} hours of reading. </>}
           {genres.length > 0 && <>Project Gutenberg’s catalogue files them under {joinAnd(genres)}. </>}
           They are listed most read first.
@@ -184,7 +183,6 @@ export function AuthorPage({ author, authors = AUTHORS, collections = COLLECTION
             <> Project Gutenberg lists everything it holds by {author.name} on its <Out href={`https://www.gutenberg.org/ebooks/author/${author.gutenberg}`}>page for the author</Out>, and you can search Mothli’s free library for any of it.</>
           )}
         </p>
-        </header>
         <ol className="lb-entries">
           {author.books.map((book) => <BookEntry key={book.slug} book={book} authors={authors} whole showAuthor={false} />)}
         </ol>
@@ -235,10 +233,10 @@ export function AuthorsPage({ authors = AUTHORS }: { authors?: Author[] }) {
         <p className="lb-kicker">Free classics · {authors.length} authors</p>
         <h1>{AUTHORS_TITLE}</h1>
         <p className="lb-index-lede">
-          The writers of the most-read public-domain books in Mothli’s free library, A to Z, each book free to read in your browser with a who’s who by chapter (by act and scene for plays).
+          Browse the free library by surname. Every book comes with a character guide you can open as you read.
         </p>
-        <p>
-          The {withPages} with more than one book here have a page of their own; for the rest, the link goes straight to their book. Years are as Project Gutenberg’s catalogue records them.
+        <p className="lb-index-more">
+          {withPages} authors have their own shelves. For the rest, the link opens their one book. Dates come from Project Gutenberg.
         </p>
         </header>
         <nav aria-label="Authors by letter">
@@ -281,15 +279,18 @@ export function CollectionPage({ collection, authors = AUTHORS, collections = CO
   return (
     <Frame crumbs={crumbsOfCollection(collection)}>
       <article className="pp-article gd-article lb-shelf lb-wide">
-        <header className="lb-index-hero">
-        <p className="lb-kicker">Collection · {collection.books.length} books</p>
-        <h1>{collection.title}</h1>
-        <p className="lb-index-lede">{collection.intro}</p>
+        <header className="lb-index-top">
+          <div className="lb-index-hero">
+            <p className="lb-kicker">Collection · {collection.books.length} books</p>
+            <h1>{collection.title}</h1>
+            <p className="lb-index-lede">{collection.intro}</p>
+          </div>
+          <FeaturedBooks books={collection.books} />
+        </header>
         <p className="lb-index-more">
-          {countWords(collection.books.length).charAt(0).toUpperCase() + countWords(collection.books.length).slice(1)} books, each free to read in Mothli with a who’s who you open one chapter at a time. How they were chosen: {collection.basis.charAt(0).toLowerCase() + collection.basis.slice(1)}
+          {collection.basis} Each book is free to read in Mothli and comes with a character guide.
           {!collection.order && " Most read first."}
         </p>
-        </header>
         <ol className="lb-entries">
           {collection.books.map((book) => <BookEntry key={book.slug} book={book} authors={authors} />)}
         </ol>
@@ -316,7 +317,7 @@ export function CollectionsPage({ collections = COLLECTIONS }: { collections?: B
         <p className="lb-kicker">Free classics · {collections.length} collections</p>
         <h1>{COLLECTIONS_TITLE}</h1>
         <p className="lb-index-lede">
-          Lists of public-domain classics to read free in Mothli, each book with a who’s who by chapter (by act and scene for plays). Every list is chosen from Project Gutenberg’s own catalogue: its subject headings, its bookshelves and the length of each book.
+          Looking for a short read, a mystery or a play? Explore the free library by subject and length. Each book comes with a character guide.
         </p>
         </header>
         <ul className="lb-collections">

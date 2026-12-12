@@ -356,26 +356,26 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   const refusedNote = refused && !offline ? (
     <p className="ml-welcome-note" role="status">{refusalLine(refused, site?.operator?.contact_email ?? null)}</p>
   ) : pending && !offline ? <PendingSignIn marker={pending} /> : null;
-  const door = doors ? (
+  const landing = !ended && !paymentLink && !deleted;
+  const doorLabel = landing ? "Start reading free" : ended ? "Sign in again" : "Sign in to start reading";
+  // Every public call to action uses the existing redirect, or opens the same chooser.
+  // Give the chooser the actual trigger so Escape restores focus without moving the page.
+  const invite = (label: string, className: string) => doors ? (
     <button
       type="button"
-      className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
+      className={className}
       aria-describedby="welcome-door"
       aria-haspopup="dialog"
       onClick={(event) => setChoosing({ opener: event.currentTarget })}
     >
-      {ended ? "Sign in again" : "Sign in to start reading"}
+      {label}
     </button>
   ) : (
-    <a
-      className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
-      href={signInHref(back)}
-      aria-describedby="welcome-door"
-      onClick={opened}
-    >
-      {ended ? "Sign in again" : "Sign in to start reading"}
+    <a className={className} href={signInHref(back)} aria-describedby="welcome-door" onClick={opened}>
+      {label}
     </a>
   );
+  const door = invite(doorLabel, "ui-button ui-button--primary ml-spread-cta ml-welcome-cta");
 
   const chooser = choosing && doors ? (
     <SignInChoices
@@ -388,7 +388,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   ) : null;
 
   // A first-time visitor: the front page (public/landing). Everyone else, the plain welcome.
-  if (!ended && !paymentLink && !deleted) {
+  if (landing) {
     const notes = (
       <>
         {refusedNote}
@@ -409,7 +409,13 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
     );
     return (
       <>
-        <Landing door={<>{door}{more}</>} notes={notes} site={site} />
+        <Landing
+          signIn={invite("Sign in", "st-start")}
+          door={door}
+          more={more}
+          notes={notes}
+          site={site}
+        />
         {chooser}
       </>
     );

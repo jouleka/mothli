@@ -1,7 +1,7 @@
 /** The guides and comparisons: public pages about reading with Mothli, written out as plain HTML
  * files at build time (render.tsx) and served as they are by the proxy (deploy/Caddyfile,
  * `@content`). They are for people searching for what Mothli does, and for the assistants that
- * answer them. No JavaScript runs on them; every link is an ordinary link.
+ * answer them. Every link works without JavaScript.
  *
  * What they say about Mothli is true of the hosted app as it is. What they say about another
  * product is what that product's own pages said on the date the page gives, with the address. */
@@ -50,9 +50,9 @@ export const SECTION_SEARCH_TITLES: Record<Section, string> = {
 
 export const SECTION_LEDES: Record<Section, string> = {
   guides:
-    "Short, practical guides to reading with Mothli: catching up on a book without spoilers, keeping track of who’s who, and reading your own EPUBs or free classics in the browser.",
+    "Lost the plot? Forgotten a name? Find your way back into a book, get a spoiler-free recap or open your first EPUB.",
   compare:
-    "How Mothli compares with other ways to get help with a book: e-reader features, AI reading apps and general chatbots. Each page says when we checked and links to the other product’s own pages.",
+    "Which app suits the way you read? See how Mothli compares on spoilers, the books you can bring and what you’ll pay.",
 };
 
 export const SECTION_DESCRIPTIONS: Record<Section, string> = {

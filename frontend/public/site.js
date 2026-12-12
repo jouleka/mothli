@@ -52,7 +52,34 @@
     },
   };
 
+  // Also handles a header that React replaces after the initial page load.
+  function closeMenu(focus) {
+    var menu = document.querySelector('.st-menu[aria-expanded="true"]');
+    if (!menu) return;
+    menu.setAttribute("aria-expanded", "false");
+    menu.closest(".st-bar").classList.remove("is-open");
+    if (focus) menu.focus();
+  }
+
+  // Collapse the mobile navigation before first paint. Without JS the links stay visible.
+  root.classList.add("st-ready");
   function ready() {
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeMenu(true);
+    });
+    document.addEventListener("focusin", function (event) {
+      if (!event.target.closest(".st-bar")) closeMenu(false);
+    });
+    document.addEventListener("click", function (event) {
+      var button = event.target.closest && event.target.closest(".st-menu");
+      var expand = button && button.getAttribute("aria-expanded") !== "true";
+      closeMenu(false);
+      if (expand) {
+        button.closest(".st-bar").classList.add("is-open");
+        button.setAttribute("aria-expanded", "true");
+        document.querySelector("#site-nav a").focus();
+      }
+    });
     paint(window.mothliTheme.get());
     document.addEventListener("click", function (event) {
       var button = event.target && event.target.closest ? event.target.closest("[data-theme-toggle]") : null;
@@ -73,12 +100,15 @@
           entry.target.classList.add("is-revealed");
           seen.unobserve(entry.target);
         });
-      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-      for (var k = 0; k < marked.length; k += 1) {
-        var box = marked[k].getBoundingClientRect();
-        if (box.top < window.innerHeight) marked[k].classList.add("is-revealed");
-        else seen.observe(marked[k]);
-      }
+      }, { rootMargin: "0px 0px -8% 0px", threshold: 0 });
+      // Measure before changing any classes so a long shelf needs only one layout pass.
+      var visible = Array.from(marked, function (node) {
+        return node.getBoundingClientRect().top < window.innerHeight;
+      });
+      marked.forEach(function (node, index) {
+        if (visible[index]) node.classList.add("is-revealed");
+        else seen.observe(node);
+      });
     }
 
     // A thin bar on the header once the page has scrolled, as native apps do. Looked up each time:

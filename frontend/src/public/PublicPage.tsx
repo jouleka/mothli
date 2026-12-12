@@ -15,8 +15,6 @@ import "./public.css";
 import "./site.css";
 import { SiteHeader } from "./SiteHeader";
 import "./guides/guides.css";
-import "./library/library.css";
-import "./library/shelves.css";
 
 export const NOT_OPEN =
   "Mothli isn’t open for sign-ups here yet. Who runs it and how to reach them aren’t published on this server, so its terms aren’t either. Please come back later.";
@@ -100,6 +98,7 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
   const known = operator ?? site?.operator ?? null;
   return (
     <footer className="pp-footer">
+      <a className="pp-signature" href="/">Mothli</a>
       <nav aria-label="About Mothli">
         <ul>
           <li><a href={PAGE_PATHS.terms}>Terms</a></li>
@@ -130,44 +129,38 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
   const shown = given === undefined ? planShown(site?.plan ?? null) : given;
   return (
     <section className="pp-about" aria-labelledby="about-title">
-      <h2 id="about-title">A reading friend who never spoils the ending</h2>
-      <ul className="pp-points">
-        <li>
-          <strong>Bring your books.</strong> Upload your own EPUBs, or pick a free classic from the
-          library.
-        </li>
-        <li>
-          <strong>Ask anything.</strong> Who was that again? What just happened? Mothli knows the
-          book only as far as you’ve read it, so it can’t spoil what comes next.
-        </li>
-        <li>
-          <strong>Keep your place.</strong> Your highlights, notes and bookmarks are kept for you,
-          on every device.
-        </li>
-      </ul>
-
-      <h2 id="plan-title">Free to read. Mothli is the plan.</h2>
-      <p>
-        Reading here is free, always: your books, your place, your highlights and the free library.
-        Mothli, a friend to talk with in every book, along with who’s who and the story so far, is the plan.
-      </p>
-      {shown ? (
-        <ul className="pp-prices" aria-labelledby="plan-title">
-          <li className="pp-price">
-            <h3>Yearly</h3>
-            <p className="pp-price-main">{yearlyMonth(shown.yearlyPerMonth, shown.yearlyTotal)}</p>
-            {shown.saving !== null && <p>{yearlySaving(shown.saving)}</p>}
-          </li>
-          <li className="pp-price">
-            <h3>Monthly</h3>
-            <p className="pp-price-main">{monthlyTotal(shown.monthly)}</p>
-          </li>
+      <div className="pp-free">
+        <p className="lp-eyebrow">Free reader</p>
+        <h2 id="about-title">Bring a book.</h2>
+        <p>Read your own EPUBs or explore thousands of free classics. Keep your place, highlights and notes in sync across your devices.</p>
+        <img className="lp-engraving" src="/illustrations/moth.webp" alt="" loading="lazy" width="627" height="627" />
+        <p className="m-hand">Yours to read, always free.</p>
+      </div>
+      <div className="pp-paid">
+        <p className="lp-eyebrow">Paid companion</p>
+        <h2 id="plan-title">Bring Mothli along.</h2>
+        <ul className="pp-points">
+          <li>Chat about a confusing passage without leaving the page.</li>
+          <li>Keep track of the cast as you meet new characters.</li>
+          <li>Catch up with recaps that stop at your bookmark.</li>
         </ul>
-      ) : (
-        <p>The plan is paid monthly or yearly. You’ll see the prices when you choose.</p>
-      )}
-      {/* The way in, again beside the prices (the welcome's own door, the same action). */}
-      {action && <div className="pp-cta">{action}</div>}
+        {shown ? (
+          <ul className="pp-prices" aria-labelledby="plan-title">
+            <li className="pp-price">
+              <h3>Yearly</h3>
+              <p className="pp-price-main">{yearlyMonth(shown.yearlyPerMonth, shown.yearlyTotal)}</p>
+              {shown.saving !== null && <p>{yearlySaving(shown.saving)}</p>}
+            </li>
+            <li className="pp-price">
+              <h3>Monthly</h3>
+              <p className="pp-price-main">{monthlyTotal(shown.monthly)}</p>
+            </li>
+          </ul>
+        ) : (
+          <p>The plan is paid monthly or yearly. You’ll see the prices when you choose.</p>
+        )}
+      </div>
+      {action && <div className="pp-cta">{action}<p>Sign in free, then add the plan in your account.</p></div>}
       <p className="pp-quiet">
         {DAILY_RHYTHM} Cancel any time from Your account, and keep reading for free either way. Payments are
         handled by Paddle, who sells Mothli on our behalf.

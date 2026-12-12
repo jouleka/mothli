@@ -10,6 +10,7 @@ import { axeAA } from "../../test-a11y";
 import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/render";
 import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
+import { markup } from "../prerender";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
 import { CollectionPage } from "./ShelfPages";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, conflictingNames, readHref, type Book } from "./model";
@@ -73,7 +74,7 @@ const PLAY: Book = {
 const books = BOOKS.length ? BOOKS : [BOOK];
 const files = libraryFiles(SHELL, books);
 const KNOWN = new Set<string>([
-  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...books.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),
 ]);
@@ -146,6 +147,15 @@ describe("the book pages written out", () => {
         if (href.startsWith("#") || /^https?:\/\//.test(href)) continue;
         if (href.startsWith("/?library=1&amp;q=")) continue;
         expect(KNOWN.has(href), `${name} links to ${href}`).toBe(true);
+      }
+    }
+  });
+
+  test("the shared header links to the demo and pricing on every front-page variant", () => {
+    for (const html of Object.values(markup().front)) {
+      for (const id of ["demo", "pricing"]) {
+        expect(files["library.html"]).toContain(`href="/#${id}"`);
+        expect(html).toContain(`id="${id}"`);
       }
     }
   });
@@ -230,7 +240,7 @@ describe("what crawlers and assistants read", () => {
     const xml = sitemap();
     expect(xml).toContain("<loc>https://mothli.com/library</loc>");
     for (const book of BOOKS) {
-      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built}</lastmod>`);
+      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built > "2026-12-12" ? book.built : "2026-12-12"}</lastmod>`);
     }
   });
 
@@ -419,6 +429,29 @@ describe("the picker", () => {
     expect(again.container.querySelector<HTMLSelectElement>("[data-upto]")!.value).toBe("0");
     expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBe("chapter-4");
     history.replaceState(null, "", "#");
+  });
+
+  test("surprise me chooses from matching books, skips repeats and clears stale suggestions", () => {
+    const { container } = render(<LibraryPage books={[BOOK, PLAY]} />);
+    enhance();
+    const button = container.querySelector<HTMLButtonElement>("[data-pick]")!;
+    const result = container.querySelector<HTMLElement>("[data-recommendation]")!;
+    const suggestion = () => result.querySelector("a")!.getAttribute("href");
+    fireEvent.click(button);
+    const first = suggestion();
+    fireEvent.click(button);
+    expect(suggestion()).not.toBe(first);
+    fireEvent.click(container.querySelector("[data-filter='play']")!);
+    expect(result.hidden).toBe(true);
+    fireEvent.click(button);
+    expect(suggestion()).toBe(bookPath(PLAY));
+    fireEvent.click(container.querySelector("[data-dismiss]")!);
+    expect(document.activeElement).toBe(button);
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "absent" } });
+    expect(button.disabled).toBe(true);
+    fireEvent.click(container.querySelector("[data-reset]")!);
+    expect(button.disabled).toBe(false);
+    expect(container.querySelector("[data-shown]")!.textContent).toBe("2 books");
   });
 
   test("the index's finder narrows the books by words and by kind", () => {

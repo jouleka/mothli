@@ -12,33 +12,64 @@ function BookLink({ pg, children }: { pg: number; children: ReactNode }) {
   return book ? <a href={bookPath(book)}><em>{children}</em></a> : <em>{children}</em>;
 }
 
-const UPDATED = "2026-11-30";
+const UPDATED = "2026-12-12";
+
+const EXAMPLES = {
+  recap: {
+    question: "Read the recap through Chapter 3",
+    answer: "Mr. Bingley has rented Netherfield, and Mrs. Bennet hopes one of her daughters might marry him. At the assembly he dances twice with Jane. His friend Mr. Darcy leaves a very different impression on Elizabeth. She overhears him telling Bingley she isn’t handsome enough to tempt him to dance. By the time the Bennets get home, Mrs. Bennet has plenty to say about both men.",
+  },
+  cast: {
+    question: "Wait, is Lizzy the same person as Elizabeth?",
+    answer: "Yes! Elizabeth Bennet is Lizzy to her family. She’s the one who overheard Darcy at the ball. Jane is her older sister, the one Bingley danced with twice.",
+  },
+  chat: {
+    question: "Why is Mrs. Bennet so cross with Darcy?",
+    answer: "Imagine hearing that your daughter is only “tolerable.” He refused to dance with Elizabeth, and Mrs. Bennet has taken it very personally.",
+  },
+  ahead: {
+    question: "So who gets married?",
+    answer: "You’re nearly as eager as Mrs. Bennet! We’ve made it to a ball. No weddings on these pages yet.",
+  },
+};
+
+/** A small, hand-written sample. The folds work offline and without JavaScript. */
+function AustenSample({ first }: { first: "recap" | "cast" | "chat" }) {
+  const prompts = [EXAMPLES[first], ...Object.entries(EXAMPLES).filter(([key]) => key !== first).map(([, prompt]) => prompt)];
+  return (
+    <figure className="gd-sample">
+      <figcaption>
+        <img src="/book-covers/1342.webp" width="60" height="90" alt="" />
+        <span>Pride and Prejudice<small>Sample through Chapter 3</small></span>
+      </figcaption>
+      <div className="gd-sample-prompts">
+        {prompts.map(({ question, answer }) => (
+          <details key={question}>
+            <summary>{question}</summary>
+            <p data-nosnippet="">{answer}</p>
+          </details>
+        ))}
+      </div>
+    </figure>
+  );
+}
 
 export const FEATURE_GUIDES: Guide[] = [
   {
     path: "/guides/spoiler-free-book-recaps",
     section: "guides",
-    title: "Spoiler-free book recaps: catch up on a book without reading ahead",
+    title: "Spoiler-free book recaps that stop where you stopped",
     searchTitle: "Spoiler-Free Book Recaps: Catch Up Without Reading Ahead",
     description:
       "See a spoiler-free recap of Pride and Prejudice through Chapter 3. Learn how to catch up on your own book from the pages you’ve already read.",
     lede:
       "Put a book down for a week and the details slip. Search for a summary and the first result tells you how it ends. Mothli gives you the story so far, written only from the pages you’ve already read.",
-    updated: "2026-12-07",
+    updated: UPDATED,
     body: () => (
       <>
         <Part title="A spoiler-free recap of Pride and Prejudice">
-          <p>Suppose you put your bookmark at the end of Chapter 3. Here’s the story so far.</p>
-          <details>
-            <summary>Read the recap through Chapter 3</summary>
-            <p><span data-nosnippet="">
-              Mr. Bingley has rented Netherfield, and Mrs. Bennet hopes one of her daughters might
-              marry him. At the assembly he dances twice with Jane. His friend Mr. Darcy leaves a
-              very different impression on Elizabeth: she overhears him telling Bingley she isn’t
-              handsome enough to tempt him to dance. By the time the Bennets get home, Mrs. Bennet
-              has plenty to say about both men.
-            </span></p>
-          </details>
+          <p>Back after a week away? Open the recap, then ask a question about the ball.</p>
+          <AustenSample first="recap" />
           <p>Reading along? Open the free <BookLink pg={1342}>Pride and Prejudice</BookLink> chapter guide.</p>
         </Part>
         <Part title="Why ordinary summaries spoil the book">
@@ -102,15 +133,19 @@ export const FEATURE_GUIDES: Guide[] = [
   {
     path: "/guides/character-list-without-spoilers",
     section: "guides",
-    title: "Who is that again? A character list that never spoils the book",
+    title: "Who was that again? A character list without spoilers",
     searchTitle: "Character List Without Spoilers: Who’s Who as You Read",
     description:
-      "Forgot who a character is? Mothli keeps a who’s who for the book you’re reading that grows as you read, so it can’t reveal anyone’s fate early.",
+      "Forgot a character’s name? See how Mothli keeps track of the people you’ve met so far and the names they go by.",
     lede:
       "You meet a name you know you’ve seen before. Look it up online and the first line of the character page tells you what happens to them. Mothli’s who’s who only knows the people you’ve already met, as far as you’ve met them.",
     updated: UPDATED,
     body: () => (
       <>
+        <Part title="Meet the Bennets">
+          <AustenSample first="cast" />
+          <p>Try the free <BookLink pg={1342}>Pride and Prejudice</BookLink> character guide. Pick your chapter and look up a name.</p>
+        </Part>
         <Part title="The problem with character pages">
           <p>
             Fan wikis and study guides describe a character’s whole arc: who they marry, who they
@@ -128,7 +163,7 @@ export const FEATURE_GUIDES: Guide[] = [
           </p>
           <ul>
             <li><strong>Ask by name, or by description.</strong> “Who’s the man with the scar?” works as well as a name.</li>
-            <li><strong>Nicknames and titles.</strong> Lizzy, Eliza and Miss Bennet are the same person, and Mothli knows it.</li>
+            <li><strong>Nicknames and titles.</strong> Elizabeth Bennet goes by Lizzy or Eliza. Ask Mothli which sister you’ve met.</li>
             <li><strong>Relationships so far.</strong> Ask how two people know each other, and the answer stays inside the pages you’ve read.</li>
           </ul>
         </Part>
@@ -164,10 +199,13 @@ export const FEATURE_GUIDES: Guide[] = [
     description:
       "An AI reading companion answers questions about the book you’re reading as you read it. Here’s what a good one does, and why it must know where you are.",
     lede:
-      "An AI reading companion is a chat that sits beside the book you’re reading: you ask who someone is, what just happened or what a passage means, and it answers about that book. The one rule that matters most is that it must not know more than you do.",
+      "An AI reading companion lets you ask questions beside the page. It can untangle a sentence or explain a grudge. The tricky part is keeping the answer inside your bookmark.",
     updated: UPDATED,
     body: () => (
       <>
+        <Part title="Ask about the scene you just read">
+          <AustenSample first="chat" />
+        </Part>
         <Part title="What a reading companion is for">
           <ul>
             <li><strong>Remembering.</strong> Who is this? Where did we meet them? Why are these two angry with each other?</li>
@@ -255,6 +293,13 @@ export const FEATURE_GUIDES: Guide[] = [
             <Out href="https://standardebooks.org/">Standard Ebooks</Out> offer DRM-free EPUBs.
           </p>
         </Part>
+        <Part title="Bring your reading history">
+          <p>
+            Got a shelf on Goodreads or StoryGraph? Import your exported list, ratings and reviews.
+            You can also bring highlights from Kindle or Readwise. To read a title, add your own
+            DRM-free copy or find a match in the <a href="/library">free library</a>.
+          </p>
+        </Part>
         <Part title="Reading in Mothli">
           <ul>
             <li><strong>On every device.</strong> Sign in anywhere and your shelf, place, highlights, notes and bookmarks are there.</li>
@@ -316,7 +361,7 @@ export const FEATURE_GUIDES: Guide[] = [
             shelves, pick a mood or a genre, or search by title or author. If you live outside the United
             States, check your own country’s rules for a book before you read it.
           </p>
-          <p>A few to start with:</p>
+          <p>Try one of these classics.</p>
           <ul>
             <li><BookLink pg={1342}>Pride and Prejudice</BookLink> and <BookLink pg={158}>Emma</BookLink>, Jane Austen</li>
             <li><BookLink pg={1260}>Jane Eyre</BookLink>, Charlotte Brontë, and <BookLink pg={768}>Wuthering Heights</BookLink>, Emily Brontë</li>
@@ -349,7 +394,7 @@ export const FEATURE_GUIDES: Guide[] = [
         <Part title="Why read classics with Mothli">
           <p>
             Classics are the books everyone already knows the ending of, except you. Search for help with{" "}
-            <em>Anna Karenina</em> and you will learn what happens at the station before you’ve met her.
+            <em>Anna Karenina</em> and you might learn how it ends before you’ve even met Anna.
             Mothli only knows the book as far as you’ve read, so you can ask who Vronsky is, what an
             entail was or why everyone is so cross with Mr Darcy, and hear nothing you haven’t reached.
           </p>
@@ -387,7 +432,7 @@ export const FEATURE_GUIDES: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
-        <Part title="1. Reread the last few pages, not the last few chapters">
+        <Part title="1. Reread the last few pages">
           <p>
             Go back to the start of the scene you stopped in, or one chapter at most. Your memory of the
             big picture is usually better than it feels; it’s the last few threads that need picking up.
