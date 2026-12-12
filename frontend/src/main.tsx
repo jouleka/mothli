@@ -24,6 +24,7 @@ import "./shelf/account.css";
 import "./ui/mothli-plan.css";
 import "./shelf/shelf-redesign.css";
 import "./public/public.css";
+import "./public/site.css";
 import "./public/guides/guides.css";
 import "./public/library/library.css";
 import "./public/library/shelves.css";
