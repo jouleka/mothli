@@ -1,13 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">Mothli, a little book moth</title>
-  <rect width="512" height="512" rx="112" fill="#6050c8"/>
-  <path d="M247 252C220 185 146 147 109 164c-26 52 8 133 132 158Z" fill="#fff5e4"/>
-  <path d="M265 252c27-67 101-105 138-88 26 52-8 133-132 158Z" fill="#fff5e4"/>
-  <path d="M241 284c-50-20-104-5-102 28 2 33 43 55 86 44l24-40Zm30 0c50-20 104-5 102 28-2 33-43 55-86 44l-24-40Z" fill="#c7b8f1"/>
-  <path d="M139 197c34 6 66 24 91 50m-83-11c26 6 48 18 65 32m161-71c-34 6-66 24-91 50m83-11c-26 6-48 18-65 32" fill="none" stroke="#c9b8e7" stroke-width="9" stroke-linecap="round"/>
-  <path d="M243 207c-2-21-11-35-26-41m52 41c2-21 11-35 26-41" fill="none" stroke="#fff5e4" stroke-width="9" stroke-linecap="round"/>
-  <path d="M242 254h28v88l-14 23-14-23Z" fill="#f3d8a8"/>
-  <ellipse cx="256" cy="232" rx="31" ry="32" fill="#fff5e4"/>
-  <g fill="#403366"><ellipse cx="245" cy="231" rx="3.4" ry="4.5"/><ellipse cx="267" cy="231" rx="3.4" ry="4.5"/></g>
-  <path d="M249 243q7 7 14 0" fill="none" stroke="#403366" stroke-width="4" stroke-linecap="round"/>
+  <title id="title">Mothli, a book moth by lamplight</title>
+  <defs>
+    <radialGradient id="night" cx=".5" cy=".4" r=".7">
+      <stop stop-color="#334983"/><stop offset="1" stop-color="#101833"/>
+    </radialGradient>
+    <linearGradient id="paper" x2=".25" y2="1">
+      <stop stop-color="#fffbea"/><stop offset="1" stop-color="#efd8a4"/>
+    </linearGradient>
+    <path id="star" d="M0-30Q4-4 23 0Q4 4 0 30Q-4 4-23 0Q-4-4 0-30" fill="#ffda83"/>
+    <g id="wing">
+      <path d="M246 287C201 251 117 295 137 359Q151 398 189 377Q236 349 246 287" fill="#e4aa55"/>
+      <path d="M239 290Q213 296 172 356Q187 308 215 292" fill="#59311f"/>
+      <path d="M249 256C220 184 131 135 78 164C68 226 128 296 239 296Z" fill="url(#paper)"/>
+      <path d="M84 177Q108 246 228 284Q101 259 84 177" fill="#99512a"/>
+      <path d="M100 171Q184 168 232 257Q172 184 100 171" fill="#c58139"/>
+      <ellipse cx="154" cy="217" rx="32" ry="23" transform="rotate(35 154 217)" fill="#233468"/>
+      <use href="#star" transform="translate(154 217) scale(.61)"/>
+      <path d="M250 225Q244 171 203 151" fill="none" stroke="#ffda83" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="201" cy="151" r="9" fill="#ffda83"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" fill="url(#night)"/>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(512) scale(-1 1)"/>
+  <path d="M256 215C227 245 246 335 256 355C266 335 285 245 256 215" fill="#ffcf71" stroke="#1b2953" stroke-width="8"/>
+  <circle cx="256" cy="219" r="16" fill="#ffdc87"/>
+  <use href="#star" transform="translate(256 119) scale(1.22)"/>
+  <use href="#star" transform="translate(95 312) scale(.64)"/>
+  <use href="#star" transform="translate(417 312) scale(.64)"/>
 </svg>
