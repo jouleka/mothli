@@ -106,12 +106,12 @@ function BookCard({
 }: {
   book: Classic;
   onShelf: boolean;
-  onPick: (book: Classic) => void;
+  onPick: (book: Classic, opener: HTMLButtonElement) => void;
   /** Among the first books on the page: its cover is fetched at once rather than when scrolled to. */
   eager?: boolean;
 }) {
   return (
-    <button type="button" className="fl-card" onClick={() => onPick(book)} aria-label={`${book.title}, ${book.author}`}>
+    <button type="button" className="fl-card" onClick={(event) => onPick(book, event.currentTarget)} aria-label={`${book.title}, ${book.author}`}>
       <Cover book={book} eager={eager} />
       <span className="fl-card-title">{book.title}</span>
       <span className="fl-card-author">{book.author}</span>
@@ -247,7 +247,7 @@ function ShelfRow({
   eager?: boolean;
   shelf: ClassicShelf;
   owned: (book: Classic) => boolean;
-  onPick: (book: Classic) => void;
+  onPick: (book: Classic, opener: HTMLButtonElement) => void;
   onSeeAll?: () => void;
 }) {
   const row = useRef<HTMLUListElement>(null);
@@ -597,8 +597,9 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
   }, [hasMore, loadMore]);
 
   const owned = useCallback((book: Classic) => Boolean(book.book_id ?? added[book.id]), [added]);
-  const pick = (book: Classic) => {
-    pickedFrom.current = document.activeElement as HTMLElement | null;
+  const pick = (book: Classic, opener: HTMLButtonElement) => {
+    // A pointer click in Safari need not move focus to the button that opened the sheet.
+    pickedFrom.current = opener;
     setPicked(book);
   };
   const closeSheet = useCallback(() => {
@@ -618,6 +619,22 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
       return name ? [{ ...item, name }] : [];
     });
   const shownShelves = shelves && shelves.language === filters.language ? shelves.shelves : null;
+  // Choose from this view only. The details sheet still requires a separate action to add a book.
+  const lastSurprise = useRef<string | null>(null);
+  const choices = useMemo(() => {
+    const visible = wandering ? shownShelves?.flatMap((shelf) => shelf.books) : current?.books;
+    const unique = new Map<string, Classic>();
+    for (const book of visible ?? []) if (!owned(book)) unique.set(book.id, book);
+    return Array.from(unique.values());
+  }, [wandering, shownShelves, current, owned]);
+  function surprise(opener: HTMLButtonElement) {
+    const pool = choices.length > 1 ? choices.filter((book) => book.id !== lastSurprise.current) : choices;
+    const book = pool[Math.floor(Math.random() * pool.length)];
+    if (!book) return;
+    lastSurprise.current = book.id;
+    pick(book, opener);
+  }
+
 
   return (
     <div className="mothli-library fl">
@@ -647,6 +664,7 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
 
       <main id="fl-main">
         <section className="fl-hero">
+          <img className="fl-plate" alt="" width="627" height="627" src="/illustrations/guides.webp" />
           <p className="m-kicker">Free to keep</p>
           <h1>The Library</h1>
           <div className="ml-note fl-hero-note">
@@ -681,6 +699,15 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
                 </select>
               </label>
             )}
+            <button type="button" className="fl-surprise" disabled={!choices.length} onClick={(event) => surprise(event.currentTarget)}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <g transform="rotate(-14 12 12)" stroke="currentColor" strokeWidth="1.6">
+                  <rect x="3" y="3" width="18" height="18" rx="4" />
+                  <path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01" strokeWidth="2.7" strokeLinecap="round" />
+                </g>
+              </svg>
+              Surprise me
+            </button>
           </div>
         </section>
 

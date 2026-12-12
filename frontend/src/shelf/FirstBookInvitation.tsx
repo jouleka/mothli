@@ -47,7 +47,7 @@ export const KEEP_READING_FREE = "Keep reading for free";
 
 /** Mothli's words about the reader's first book (the title is set apart by the card). */
 export const FIRST_BOOK_AFTER_TITLE =
-  "I’d love to read along with you. Ask me anything about the pages you’ve read, like who’s who or what just happened, and I’ll never spoil what’s ahead. Join me on the plan whenever you like.";
+  "Want a reading companion? With the plan, I can help you remember who’s who up to your bookmark.";
 
 export function FirstBookInvitation({ book, onDone }: { book: Book; onDone: () => void }) {
   // Closed without joining: the card goes, as with "Keep reading for free". Joining changes where
@@ -71,7 +71,7 @@ export function FirstBookInvitation({ book, onDone }: { book: Book; onDone: () =
           Ooh, <cite>{book.title}</cite>! {FIRST_BOOK_AFTER_TITLE}
         </p>
         <div className="ml-first-invite-actions">
-          <Button ref={buttonRef} variant="secondary" aria-haspopup="dialog" onClick={open}>
+          <Button ref={buttonRef} variant="primary" aria-haspopup="dialog" onClick={open}>
             {START_TALKING}
           </Button>
           <Button variant="secondary" onClick={onDone}>

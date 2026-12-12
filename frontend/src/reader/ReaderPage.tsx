@@ -214,8 +214,12 @@ export function ReaderPage({
   const [startOverBusy, setStartOverBusy] = useState(false);
   const [startOverError, setStartOverError] = useState<string | null>(null);
   const [syncState, setSyncState] = useState<PositionSyncState>("idle");
+  const prefersDark =
+    typeof window !== "undefined" && typeof window.matchMedia === "function"
+      ? window.matchMedia("(prefers-color-scheme: dark)").matches
+      : false;
   const [preferences, setPreferences] = useState<ReaderPreferences>(() =>
-    withAppTheme(readCachedReaderPreferences(bookId)),
+    withAppTheme(readCachedReaderPreferences(bookId, undefined, prefersDark ? "night" : "paper")),
   );
   const [preferenceStatus, setPreferenceStatus] =
     useState<PreferenceSaveStatus>("saved");
@@ -643,10 +647,6 @@ export function ReaderPage({
     setSourceReturn(null);
   };
 
-  const prefersDark =
-    typeof window !== "undefined" && typeof window.matchMedia === "function"
-      ? window.matchMedia("(prefers-color-scheme: dark)").matches
-      : false;
   const isDark = preferences.theme === "night" || (preferences.theme === "system" && prefersDark);
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";

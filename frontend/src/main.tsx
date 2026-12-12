@@ -81,7 +81,8 @@ function preloadSignedIn(session: OfflineSession | null | undefined): Promise<un
   const search = new URLSearchParams(window.location.search);
   const first = search.get("book") ? loadReader() : search.has("library") ? loadLibrary()
     : search.has("history") ? loadHistory() : loadShelf();
-  return first.catch(() => undefined);
+  // Only the web app needs this layer. Keep the public pages and embedded reader independent.
+  return Promise.allSettled([first, import("./theme/reading-room.css")]);
 }
 
 // Router-less view switch for the shelf, the free library and the reader.

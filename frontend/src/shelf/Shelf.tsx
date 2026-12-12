@@ -80,6 +80,41 @@ function CoverPicture({ book, className = "", art, fallback, eager }: CoverProps
   );
 }
 
+/** Mouse movement tilts the binding. Touch, keyboard and reduced-motion users can open it directly. */
+function OnTheDesk({ book, onOpen }: { book: Book; onOpen: (id: string) => void }) {
+  const follow = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType !== "mouse" || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    const desk = event.currentTarget;
+    const box = desk.getBoundingClientRect();
+    desk.style.setProperty("--desk-x", String((event.clientX - box.left) / box.width - .5));
+    desk.style.setProperty("--desk-y", String((event.clientY - box.top) / box.height - .5));
+  };
+  return (
+    <div className="ml-desk" onPointerMove={follow}
+      onPointerLeave={({ currentTarget }) => {
+        currentTarget.style.removeProperty("--desk-x");
+        currentTarget.style.removeProperty("--desk-y");
+      }}>
+      <svg aria-hidden="true" className="ml-orbit" viewBox="0 0 300 300" fill="none">
+        <circle cx="150" cy="150" r="125" fill="var(--m-gold)" opacity=".18" />
+        <g stroke="currentColor" strokeWidth=".8" opacity=".65">
+          <circle cx="150" cy="150" r="131" />
+          <circle cx="150" cy="150" r="137" strokeDasharray="1 5" strokeLinecap="round" />
+          <path d="M41 54Q54 42 68 33M233 267Q263 246 281 209" />
+        </g>
+        <g fill="currentColor">
+          <path d="M30 62q0 17 12 17-12 0-12 17 0-17-12-17 12 0 12-17M15 98l3 6 5 2-5 2-3 6-2-6-5-2 5-2zM266 222q0 15 10 15-10 0-10 15 0-15-10-15 10 0 10-15" />
+        </g>
+      </svg>
+      <button type="button" className="ml-standing" aria-label="Open featured book"
+        aria-describedby="ml-feature-title" onClick={() => onOpen(book.book_id)}>
+        <BookCover book={book} eager />
+      </button>
+      <span className="ml-desk-moth"><MothliMark size={50} /></span>
+    </div>
+  );
+}
+
 function StreakStrip() {
   const [days] = useState(() => recentDays());
   const [streak] = useState(() => readingStreak());
@@ -99,7 +134,7 @@ function StreakStrip() {
       </ol>
       <p className="ml-streak-line">
         <strong id="ml-streak-title">
-          {streak > 0 ? streakName(streak) : "No streak yet"}
+          {streak > 0 ? streakName(streak) : "Last 7 days"}
         </strong>
         <span>
           {readCount
@@ -455,7 +490,11 @@ export function Shelf({
     setToastIcon("check");
     setOfflineStatus(`${book.title} is off your shelf.`);
     // Its button is gone with it: focus the list it was in.
-    window.setTimeout(() => collectionTitle.current?.focus());
+    window.setTimeout(() => {
+      const heading = collectionTitle.current;
+      if (heading?.closest("[hidden]")) document.querySelector<HTMLButtonElement>(".ml-first .ml-spread-cta")?.focus();
+      else heading?.focus();
+    });
     void refresh();
   };
   const bookName = (book: Book) =>
@@ -469,13 +508,15 @@ export function Shelf({
       : spotJourney.done === 0
         ? spotJourney.place
           ? `In chapter ${spotJourney.place} of ${spotJourney.total}`
-          : `Ready to begin, ${spotJourney.total} chapters ahead`
+          : resuming
+            ? `Your bookmark · ${spotJourney.total} chapters`
+            : `Ready to begin, ${spotJourney.total} chapters ahead`
         : `Chapter ${spotJourney.done + 1} of ${spotJourney.total}`
     : null;
 
   return (
     <div
-      className={`mothli-library ${dragging ? "is-dragging" : ""}`}
+      className={`mothli-library ml-room ${dragging ? "is-dragging" : ""}`}
       onDragEnter={(event) => {
         if (!event.dataTransfer.types.includes("Files")) return;
         event.preventDefault();
@@ -509,6 +550,11 @@ export function Shelf({
           <span>Mothli</span>
         </a>
         <h1 className="sr-only">Your library</h1>
+        {classics && onBrowse && !libraryEmpty && (
+          <button type="button" className="ml-explore" onClick={onBrowse}>
+            <Icon name="library" size={17} /> Free library
+          </button>
+        )}
         <div className="ml-top-tools">
           {/* Local always; hosted only when the server says so (ADR 0059). The label is
               history/words.ts's ENTRY_LABEL, written out here: importing that module would bring
@@ -621,17 +667,16 @@ export function Shelf({
           </div>
         )}
 
-        {showInvitation && <FirstBookInvitation book={invited} onDone={endInvitation} />}
-
         {/* The open book: the left page is the book you are in, the right page is Mothli's margin. */}
         {spotlight && browsingAll && (
           <section
             className="ml-spread"
             aria-label={featured ? "Recently opened book" : "Your next read"}
           >
+            <OnTheDesk book={spotlight} onOpen={openBook} />
             <div className="ml-page ml-page--left">
               <p className="m-kicker">{resuming ? "Continue reading" : "Your next read"}</p>
-              <h2 className="ml-spread-title">{spotlight.title}</h2>
+              <h2 className="ml-spread-title" id="ml-feature-title" title={spotlight.title}>{spotlight.title}</h2>
               <p className="ml-spread-author">{spotlight.author || "From your collection"}</p>
               <div className="ml-spread-foot">
                 {spotJourney && progressLine && (
@@ -647,11 +692,19 @@ export function Shelf({
                   className="ml-spread-cta"
                   onClick={() => openBook(spotlight.book_id)}
                 >
-                  {resuming ? "Continue reading" : "Start reading"}
+                  {resuming ? "Continue reading" : "Start reading"}<Icon name="arrowRight" size={18} />
                 </Button>
+                <button className="ml-jump" type="button" onClick={() => {
+                  collectionTitle.current?.focus({ preventScroll: true });
+                  collectionTitle.current?.scrollIntoView?.({ block: "start" });
+                }}>Your books ↓</button>
               </div>
             </div>
-            <div className="ml-page ml-page--right">
+            <div className="ml-page ml-page--right ml-diary">
+              <div className="ml-diary-top">
+                <span>Reading journal</span>
+                <img width="76" height="76" src="/illustrations/tea-390.avif" alt="" />
+              </div>
               {stopped ? (
                 <>
                   <p className="ml-stopped">{stopped.text}</p>
@@ -677,11 +730,11 @@ export function Shelf({
         )}
 
         {libraryEmpty && browsingAll && (
-          <section className="ml-spread" aria-label="Add your first book">
+          <section className="ml-spread ml-first" aria-label="Add your first book">
             <div className="ml-page ml-page--left">
               <p className="m-kicker">Chapter one</p>
               <h2 className="ml-spread-title">Make yourself at home.</h2>
-              <p className="ml-spread-lede">This shelf is waiting for its first story. Add a book you own and I’ll follow along, one chapter at a time.</p>
+              <p className="ml-spread-lede">{classics && onBrowse ? "Start with a book you own or pick a free classic." : "Add your first book and I’ll read along."}</p>
               <div className="ml-spread-foot">
                 <Button
                   variant="primary"
@@ -702,6 +755,7 @@ export function Shelf({
               </div>
             </div>
             <div className="ml-page ml-page--right">
+              <img className="ml-first-art" src="/illustrations/austen-798.avif" width="798" height="532" alt="" />
               <div className="ml-note ml-note--stacked">
                 <Moth size={64} />
                 <div className={`m-hand ml-note-text ml-note-text--large${pencil}`}>
@@ -714,9 +768,11 @@ export function Shelf({
           </section>
         )}
 
+        {showInvitation && <FirstBookInvitation book={invited} onDone={endInvitation} />}
+
         {chat && "homeConversation" in api && <HomeChat shelfEmpty={libraryEmpty} invitedElsewhere={!!showInvitation} onShelfChanged={() => void refresh()} />}
 
-        <section className="ml-collection" aria-labelledby="collection-title">
+        <section className="ml-collection" aria-labelledby="collection-title" hidden={libraryEmpty && browsingAll}>
           <div className="ml-collection-head">
             <h2 id="collection-title" ref={collectionTitle} tabIndex={-1}>
               {filter === "recent"
@@ -852,7 +908,8 @@ export function Shelf({
                         >
                           <BookCover book={book} />
                         </button>
-                        <span className="sr-only" id={`book-${book.book_id}-title`}>{book.title}</span>
+                        <span className="ml-caption" id={`book-${book.book_id}-title`}>{book.title}</span>
+                        {book.author && <span className="ml-credit">{book.author}</span>}
                         <div className="ml-book-actions">
                           {offlineButton(book)}
                           {removeButton(book)}
@@ -877,7 +934,7 @@ export function Shelf({
                     {browsingAll && classics && onBrowse && (
                       <div className="ml-book ml-book--add">
                         <button className="ml-book-add ml-book-classics" onClick={onBrowse}>
-                          <Moth size={44} />
+                          <img width="84" height="84" alt="" loading="lazy" src="/illustrations/guides.webp" />
                           <span className="ml-book-add-title">Browse the library</span>
                           <span className="ml-book-add-hint">{classics.total.toLocaleString("en")} free books to choose from</span>
                         </button>

@@ -87,6 +87,35 @@ describe("The Library", () => {
     expect(await axeAA(container)).toHaveNoViolations();
   });
 
+  test("Surprise me previews a matching book and returns focus without adding", async () => {
+    const user = userEvent.setup();
+    render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+    await user.click(await screen.findByRole("button", { name: "Keep me up at night" }));
+    await screen.findByText("2 books");
+    const surprise = screen.getByRole("button", { name: "Surprise me" });
+    await user.click(surprise);
+    const dialog = await screen.findByRole("dialog");
+    expect(within(dialog).getByRole("heading").textContent).toBe("Dracula");
+    await user.keyboard("{Escape}");
+    expect(document.activeElement).toBe(surprise);
+    expect(mocks.addClassic).not.toHaveBeenCalled();
+  });
+
+  test("Surprise me skips owned books and offers a different title on a second roll", async () => {
+    const user = userEvent.setup();
+    render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
+    await screen.findByText("On your shelf");
+    const surprise = screen.getByRole("button", { name: "Surprise me" });
+    const names = [];
+    for (let roll = 0; roll < 2; roll++) {
+      await user.click(surprise);
+      const dialog = await screen.findByRole("dialog");
+      names.push(within(dialog).getByRole("heading").textContent);
+      await user.keyboard("{Escape}");
+    }
+    expect(names.sort()).toEqual(["Dracula", "Emma"]);
+  });
+
   test("a mood narrows the library to a grid that keeps loading, and remembers itself in the address", async () => {
     const user = userEvent.setup();
     render(<FreeLibrary onBack={() => {}} onOpen={() => {}} />);
