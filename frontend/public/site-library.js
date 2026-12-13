@@ -48,6 +48,8 @@
     if (!sections.length) return null;
 
     var single = box.hasAttribute("data-single");
+    var reviewed = box.hasAttribute("data-reviewed");
+    var openCast = box.querySelector("[data-open-cast]");
     var view = box.querySelector("[data-view]");
     var picker = box.querySelector("[data-picker]");
     var tools = box.querySelector("[data-tools]");
@@ -72,7 +74,7 @@
      * chapter (#chapter-N, shared or from a search result) never moves the reader past where they
      * are: only "I've read further" or the picker does that. */
     function remembered() {
-      var saved = 0;
+      var saved = reviewed ? -1 : 0;
       try {
         var kept = localStorage.getItem(key);
         if (kept && ids.indexOf(kept) >= 0) saved = ids.indexOf(kept);
@@ -134,18 +136,49 @@
     }
 
     function draw(index, animate) {
+      if (index < 0 && reviewed) {
+        current = -1;
+        view.textContent = "";
+        view.hidden = tools.hidden = true;
+        find.value = "";
+        if (locked) locked.hidden = true;
+        if (openCast) openCast.hidden = false;
+        if (select) select.value = "-1";
+        if (progress) progress.style.width = "0%";
+        steps.forEach(function (step) { step.disabled = step.getAttribute("data-step") === "-1"; });
+        if (!opening) {
+          try { localStorage.removeItem(key); } catch (error) { /* this visit only */ }
+        }
+        return;
+      }
+      tools.hidden = view.hidden = false;
       index = Math.max(0, Math.min(last, index));
       var changed = index !== current;
       current = index;
       view.textContent = "";
+      var recap = sections[index].querySelector(".lb-recap");
+      if (recap) view.appendChild(recap.cloneNode(true));
       if (single) {
         total = cards[0].length;
         view.appendChild(group(chapters.querySelector(".lb-chapter-name").textContent, null, null, cards[0], false, animate));
       } else {
         var earlier = [];
-        for (var back = index - 1; back >= 0; back -= 1) earlier = earlier.concat(cards[back]);
+        // Walk backwards from the chosen stop so a later identity never affects an earlier view.
+        var replaced = new Set();
+        for (var back = index; back >= 0; back -= 1) {
+          cards[back].forEach(function (card) {
+            if (back !== index && !replaced.has(card.getAttribute("data-names").split("|")[0])) earlier.push(card);
+          });
+          cards[back].forEach(function (card) {
+            if (card.hasAttribute("data-updates")) replaced.add(card.getAttribute("data-updates"));
+          });
+        }
         total = cards[index].length + earlier.length;
-        view.appendChild(group("New by the end of " + labels[index], "New", people(cards[index].length), cards[index], true, animate && changed));
+        if (cards[index].length) {
+          var revised = cards[index].some(function (card) { return card.hasAttribute("data-updates"); });
+          view.appendChild(group((revised ? "New or updated by " : "New by the end of ") + labels[index],
+            revised ? null : "New", people(cards[index].length), cards[index], true, animate && changed));
+        }
         if (earlier.length) view.appendChild(group("Met earlier", null, people(earlier.length), earlier, false, false));
         select.value = String(index);
         steps.forEach(function (step) {
@@ -185,11 +218,19 @@
     tools.hidden = false;
     view.hidden = false;
 
-    draw(single ? 0 : remembered(), false);
+    if (openCast) {
+      openCast.addEventListener("click", function () {
+        openCast.hidden = true;
+        draw(0, false);
+        find.focus({ preventScroll: true });
+        showTop();
+      });
+    }
+    draw(single && !openCast ? 0 : remembered(), false);
     opening = false;
 
     if (!single) {
-      select.addEventListener("change", function () { draw(Number(select.value), true); showTop(); });
+      select.addEventListener("change", function () { draw(Number(select.value), true); if (current >= 0) showTop(); });
       steps.forEach(function (step) {
         step.addEventListener("click", function () {
           draw(current + Number(step.getAttribute("data-step")), true);

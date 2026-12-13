@@ -112,6 +112,20 @@ describe("the author and collection pages written out", () => {
     }
   });
 
+  test("readers can choose a book on the shelf by mood and reading time", () => {
+    for (const path of ["authors/agatha-christie", "authors/alexandre-dumas", "collections/gothic-horror-classics"]) {
+      const page = new DOMParser().parseFromString(shelves["library/" + path + ".html"], "text/html");
+      const picks = [...page.querySelectorAll(".lb-picks li")];
+      expect(picks.length).toBeGreaterThanOrEqual(2);
+      for (const pick of picks) {
+        const href = pick.querySelector("a")!.getAttribute("href");
+        expect(page.querySelector('.lb-entry a[href="' + href + '"]')).toBeTruthy();
+        expect(pick.querySelector("span")!.textContent).toMatch(/hour|minute/);
+      }
+      expect(sitemap()).toContain("<loc>https://mothli.com/library/" + path + "</loc><lastmod>2026-12-13");
+    }
+  });
+
   test("an author page names the person, their years and their books, for search engines too", () => {
     for (const author of authorsWithPages()) {
       const document = shelves[`library/authors/${author.slug}.html`];

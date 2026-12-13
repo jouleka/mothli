@@ -426,7 +426,7 @@
 /* without the script: one closed section a chapter */
 .lb-chapters { margin-top: 20px; border-top: 1px solid var(--m-line-strong); }
 .lb-chapter { border-bottom: 1px solid var(--m-line-strong); }
-.lb-chapter summary {
+.lb-chapter > summary {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -436,8 +436,8 @@
   cursor: pointer;
   list-style: none;
 }
-.lb-chapter summary::-webkit-details-marker { display: none; }
-.lb-chapter summary::before {
+.lb-chapter > summary::-webkit-details-marker { display: none; }
+.lb-chapter > summary::before {
   content: "";
   flex: none;
   width: 9px;
@@ -448,10 +448,10 @@
   transform: rotate(-45deg);
   transition: transform 0.2s ease;
 }
-.lb-chapter[open] summary::before { transform: rotate(45deg); }
+.lb-chapter[open] > summary::before { transform: rotate(45deg); }
 .pp-article .lb-chapter-name { flex: 1; margin: 0; font: 600 21px/1.25 var(--m-display); color: var(--m-ink); }
 .lb-chapter-count { font: 400 14px/1.3 var(--m-ui); color: var(--m-soft); }
-.lb-chapter summary:focus-visible { outline: 2px solid var(--m-accent); outline-offset: 2px; }
+.lb-chapter > summary:focus-visible { outline: 2px solid var(--m-accent); outline-offset: 2px; }
 .lb-chapter .lb-people { padding-bottom: 20px; }
 
 /* everything after the chosen chapter, out of sight */
@@ -809,3 +809,24 @@
   .lb-picker, .lb-finder { position: static; }
   .lb-dock:not([hidden]) { display: none; }
 }
+
+
+/* A chapter stays closed even when its cast is visible. */
+.pp-article .lb-recap {
+  margin: 0 0 20px;
+  padding: 0 clamp(14px, 3vw, 24px);
+  border: 1px solid var(--m-line);
+  background: var(--m-surface);
+  border-radius: 16px;
+  align-self: start;
+  min-width: 0;
+}
+.lb-recap > summary {
+  cursor: pointer;
+  padding: 15px 0;
+  color: var(--m-mothli-ink);
+  font: 600 16px/1.45 var(--m-ui);
+}
+.pp-article .lb-recap > p { max-width: 65ch; margin: 0 0 18px; font: 400 20px/1.45 var(--m-book); }
+.pp-article .lb-recap .lb-discuss { border-top: 1px solid var(--m-line); padding-top: 14px; }
+.lb-discuss strong { display: block; font: 600 22px/1.25 var(--m-hand); color: var(--m-mothli-ink); }

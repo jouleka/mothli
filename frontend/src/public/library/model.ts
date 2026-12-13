@@ -1,7 +1,7 @@
 /** The free library's book pages (`/library/<slug>`): one plain page for each of the most-read
  * public-domain books, with how to read it free in Mothli and a who's who by chapter. Written out
  * at build time with the guides (guides/render.tsx) and served as they are by the proxy
- * (deploy/Caddyfile, `@content`). No JavaScript runs on them.
+ * (deploy/Caddyfile, `@content`). The optional picker enhances the same HTML.
  *
  * Their data is in classics/, one JSON file a book, made by backend/scripts/build_book_pages.py from
  * the free library's catalogue and each book's own text: only books whose Project Gutenberg summary
@@ -10,6 +10,8 @@
  * The rule every cast section keeps, checked here at build time: **nothing in a chapter's section
  * comes from after that chapter.** Each person's line is from their section's chapter or earlier,
  * and the sections run in chapter order. */
+
+import { applyReview } from "./editorial";
 
 export type Person = {
   /** The name they go by in the chapters so far. */
@@ -21,8 +23,11 @@ export type Person = {
   /** The chapter the line is from, by its place in the edition's text (1 is the first part). */
   from: number;
   from_label: string;
-  /** In a play or dialogue: the cast list's own short description ("Prince of Denmark"), if any. */
+  /** A short introduction, from the cast list or checked against this chapter. */
   role?: string;
+  /** Replace this earlier card only after reaching the new section. */
+  updates?: string;
+  earlierNames?: string[];
   /** In a play: the line is the first words they speak, in the scene they are listed under. */
   spoken?: boolean;
 };
@@ -33,10 +38,14 @@ export type CastSection = {
   /** What the book calls it ("Chapter XII", "Letter 4"), or "Chapter 12" counted from its first chapter. */
   label: string;
   people: Person[];
+  recap?: string;
+  question?: string;
 };
 
 export type Book = {
   slug: string;
+  /** Search description for an editorially reviewed guide. */
+  intro?: string;
   /** Its place by Project Gutenberg downloads among the pages (1 is the most read). */
   rank: number;
   /** When the data was last changed, YYYY-MM-DD. */
@@ -92,7 +101,7 @@ export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const files = import.meta.glob<Book>("./classics/*.json", { eager: true, import: "default" });
 
 /** Every book page, most read first. */
-export const BOOKS: Book[] = Object.values(files).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
+export const BOOKS: Book[] = Object.values(files).map(applyReview).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
 
 export const bookPath = (book: Book) => `${LIBRARY_PATH}/${book.slug}`;
 export const coverPath = (book: Book) => `/book-covers/${book.pg}.webp`;
@@ -108,6 +117,7 @@ export const firstAuthor = (book: Book) => book.author.split(",")[0].trim() || "
 /** The search result's description, kept under 160 characters: the characters first (what people
  * search for), then reading it free. */
 export function bookDescription(book: Book): string {
+  if (book.intro) return book.intro;
   const by = UNITS[unitsOf(book)].by;
   const noun = book.kind ?? "book";
   for (const text of [
@@ -120,6 +130,7 @@ export function bookDescription(book: Book): string {
 
 /** The title in search results (before " · Mothli"), within about 60 characters. */
 export function bookSearchTitle(book: Book): string {
+  if (book.intro && book.pg === 64317) return "The Great Gatsby Characters and Chapter Recaps";
   const by = UNITS[unitsOf(book)].title;
   for (const title of [
     `${book.short} Characters: Who’s Who${by} (No Spoilers)`,

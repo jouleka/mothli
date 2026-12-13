@@ -124,10 +124,18 @@ describe("the guides written out", () => {
   test("the sample recap stays behind its chapter boundary and leads to the source book", () => {
     const html = files["guides/spoiler-free-book-recaps.html"];
     const page = new DOMParser().parseFromString(html, "text/html");
-    const sample = page.querySelector<HTMLDetailsElement>(".gd-part details");
-    expect(sample?.open).toBe(false);
-    expect(sample?.querySelector("summary")?.textContent).toContain("through Chapter 3");
-    expect(sample?.querySelector("[data-nosnippet]")?.textContent).toContain("dances twice with Jane");
+    const samples = [...page.querySelectorAll<HTMLDetailsElement>(".gd-sample details")];
+    expect(samples).toHaveLength(3);
+    samples.forEach((sample, i) => {
+      expect(sample.open).toBe(false);
+      expect(sample.querySelector("summary")?.textContent).toBe("Read the recap through Chapter " + (i + 1));
+      expect(sample.querySelectorAll("p:not([data-nosnippet])")).toHaveLength(0);
+    });
+    expect(samples[0].textContent).not.toContain("already called");
+    expect(samples.slice(0, 2).map(sample => sample.textContent).join(" ")).not.toMatch(/Darcy|dances twice|the ball/);
+    expect(samples[2].textContent).toContain("dances twice with Jane");
+    expect(samples[2].textContent).toContain("Lizzy");
+    expect(page.querySelector('a[href="/library/the-great-gatsby"]')).toBeTruthy();
     expect(page.querySelector('a[href="/library/pride-and-prejudice"]')).toBeTruthy();
   });
 
@@ -172,7 +180,7 @@ describe("the guides written out", () => {
   });
 
   test("each sample keeps answers in closed folds and later chapters out of the response", () => {
-    for (const slug of ["ai-reading-companion", "character-list-without-spoilers", "spoiler-free-book-recaps"]) {
+    for (const slug of ["ai-reading-companion", "character-list-without-spoilers"]) {
       const page = new DOMParser().parseFromString(files[`guides/${slug}.html`], "text/html");
       const sample = page.querySelector(".gd-sample")!;
       expect(sample.querySelectorAll("details:not([open]) [data-nosnippet]")).toHaveLength(4);

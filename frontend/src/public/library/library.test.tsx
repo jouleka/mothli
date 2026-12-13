@@ -228,6 +228,12 @@ describe("the book's words", () => {
     unmount();
   });
 
+  test("the related reading shelf prefers matching subjects to unrelated popular titles", () => {
+    const match = { ...BOOK, slug: "related", author: "Another writer", subjects: ["Sea stories"] };
+    const popular = { ...BOOK, slug: "popular", author: "Popular writer", genres: ["Classics"] };
+    expect(nextBooks({ ...BOOK, subjects: ["Sea stories"] }, [BOOK, popular, match], 1)).toEqual([match]);
+  });
+
   test("more to read: the same author first", () => {
     const other = { ...BOOK, slug: "another", rank: 3, author: "Somebody Else" };
     const sibling = { ...BOOK, slug: "sibling", rank: 2 };
@@ -240,7 +246,8 @@ describe("what crawlers and assistants read", () => {
     const xml = sitemap();
     expect(xml).toContain("<loc>https://mothli.com/library</loc>");
     for (const book of BOOKS) {
-      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built > "2026-12-12" ? book.built : "2026-12-12"}</lastmod>`);
+      const revision = "2026-12-13";
+      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built > revision ? book.built : revision}</lastmod>`);
     }
   });
 
@@ -369,6 +376,61 @@ describe("the picker", () => {
   });
 
   // Catches: anyone from after the chosen chapter shown, before or after the reader moves on.
+  test("the selected recap is opt-in, resets on rewind and works even when nobody joins the cast", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 64317)!;
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    expect(book.cast).toHaveLength(9);
+    expect(container.querySelectorAll(".lb-chapter:not([open]) .lb-recap:not([open])")).toHaveLength(9);
+    enhance();
+    const view = container.querySelector("[data-view]")!;
+    const select = container.querySelector("[data-upto]")!;
+    const recap = () => view.querySelector<HTMLDetailsElement>(".lb-recap")!;
+    expect(view.textContent).toBe("");
+    fireEvent.change(select, { target: { value: "0" } });
+    expect(recap().open).toBe(false);
+    expect(recap().textContent).toContain("green light");
+    expect(view.textContent).not.toMatch(/James Gatz|Myrtle|New Haven/);
+    fireEvent.change(select, { target: { value: "1" } });
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "Wilson" } });
+    expect([...view.querySelectorAll(".lb-person:not([hidden]) h4")].map(h => h.textContent))
+      .toEqual(["Myrtle Wilson", "George Wilson"]);
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "" } });
+    fireEvent.change(select, { target: { value: "5" } });
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "Gatsby" } });
+    expect([...view.querySelectorAll(".lb-person:not([hidden]) h4")].map(h => h.textContent)).toEqual(["James Gatz"]);
+    fireEvent.input(container.querySelector("[data-find]")!, { target: { value: "" } });
+    fireEvent.change(select, { target: { value: "7" } });
+    expect(view.querySelector(".lb-group--new")).toBeNull();
+    expect(recap().textContent).toContain("waiting for a call");
+    expect(recap().textContent).not.toContain("funeral");
+    recap().open = true;
+    fireEvent.change(select, { target: { value: "0" } });
+    expect(recap().open).toBe(false);
+    expect(view.textContent).not.toMatch(/James Gatz|Myrtle|waiting for a call/);
+  });
+
+  test("opening notes stay with their chapters and the first act works without a picker", () => {
+    const book = BOOKS.find(b => b.pg === 2542)!;
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    expect(container.querySelector("[data-view]")!.textContent).toBe("");
+    fireEvent.click(container.querySelector("[data-open-cast]")!);
+    expect(container.querySelector("[data-view] .lb-recap:not([open])")?.textContent).toContain("macaroons");
+    expect(container.querySelector("[data-view] .lb-person-role")?.textContent).toContain("Torvald");
+    for (const reviewed of BOOKS.filter(b => b.intro)) {
+      expect(reviewed.cast[0].people[0].role, reviewed.short).toBeTruthy();
+      for (const section of reviewed.cast) {
+        expect(!!section.question).toBe(!!section.recap);
+        expect(section.people.length || section.recap).toBeTruthy();
+      }
+    }
+    const dracula = BOOKS.find(b => b.pg === 345)!;
+    expect(dracula.cast[0].people.map(p => p.name)).toEqual(["Count Dracula", "Jonathan Harker", "Mina"]);
+    expect(JSON.stringify(dracula.cast[0])).not.toMatch(/fiancée|Slovaks|Renfield/);
+  });
+
   test("with the script, only people met by the chosen chapter are shown, newest first", () => {
     vi.spyOn(window, "scrollTo").mockImplementation(() => {});
     const { container } = render(<BookPage book={THREE} books={[THREE]} />);
