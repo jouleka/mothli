@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { AUTHORS_PATH, COLLECTIONS, collectionPath } from "../library/shelves";
+import { PLAN_DATE, READING_PLAN } from "./ReadingPlan";
 import { Out, Part } from "./GuidePage";
 import type { Guide } from "./model";
 
@@ -64,7 +65,7 @@ export const FEATURE_GUIDES: Guide[] = [
       "See a spoiler-free recap of Pride and Prejudice through Chapter 3. Learn how to catch up on your own book from the pages you’ve already read.",
     lede:
       "Put a book down for a week and the details slip. Search for a summary and the first result tells you how it ends. Mothli gives you the story so far, written only from the pages you’ve already read.",
-    updated: UPDATED,
+    updated: PLAN_DATE,
     body: () => (
       <>
         <Part title="A spoiler-free recap of Pride and Prejudice">
@@ -106,7 +107,8 @@ export const FEATURE_GUIDES: Guide[] = [
           </ul>
           <p>
             For more on getting back into a book you put down, see{" "}
-            <a href="/guides/get-back-into-a-book">how to get back into a book you stopped reading</a>.
+            <a href="/guides/get-back-into-a-book">how to get back into a book you stopped reading</a>
+            {" "}or <a href={READING_PLAN.path}>calculate how many pages to read each day</a>.
           </p>
         </Part>
       </>
@@ -429,7 +431,7 @@ export const FEATURE_GUIDES: Guide[] = [
       "Forgot what happened in the book you put down? Five ways to pick it up again, and how to catch up on the plot and characters without spoiling the rest.",
     lede:
       "Life gets in the way, the book sits on the nightstand, and three weeks later you can’t remember why anyone is angry with anyone. Here’s how to get back in without starting over, and without spoiling the rest.",
-    updated: UPDATED,
+    updated: PLAN_DATE,
     body: () => (
       <>
         <Part title="1. Reread the last few pages">
@@ -461,7 +463,8 @@ export const FEATURE_GUIDES: Guide[] = [
         <Part title="5. Read a little, often">
           <p>
             Ten pages a day keeps a book alive in your head far better than a hundred pages once a
-            fortnight. A book that follows you on your phone makes the ten pages easier to find.
+            fortnight. Try the <a href={READING_PLAN.path}>reading plan calculator</a> to split the pages
+            you have left across a few evenings a week and print your own bookmark.
           </p>
         </Part>
       </>

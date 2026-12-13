@@ -39,12 +39,13 @@ export type HeadOf = {
   description: string;
   type?: "website" | "article";
   structured?: unknown[];
+  card?: typeof CARD_IMAGE;
 };
 
 /** The tags a page carries in its head beyond its title and description. */
-export function headTags({ path, title, description, type = "website", structured = [] }: HeadOf): string[] {
+export function headTags({ path, title, description, type = "website", structured = [], card = CARD_IMAGE }: HeadOf): string[] {
   const url = absolute(path);
-  const image = absolute(CARD_IMAGE.path);
+  const image = absolute(card.path);
   return [
     `<link rel="canonical" href="${url}" />`,
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />`,
@@ -55,14 +56,14 @@ export function headTags({ path, title, description, type = "website", structure
     `<meta property="og:title" content="${title}" />`,
     `<meta property="og:description" content="${description}" />`,
     `<meta property="og:image" content="${image}" />`,
-    `<meta property="og:image:width" content="${CARD_IMAGE.width}" />`,
-    `<meta property="og:image:height" content="${CARD_IMAGE.height}" />`,
-    `<meta property="og:image:alt" content="${escapeAttribute(CARD_IMAGE.alt)}" />`,
+    `<meta property="og:image:width" content="${card.width}" />`,
+    `<meta property="og:image:height" content="${card.height}" />`,
+    `<meta property="og:image:alt" content="${escapeAttribute(card.alt)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${description}" />`,
     `<meta name="twitter:image" content="${image}" />`,
-    `<meta name="twitter:image:alt" content="${escapeAttribute(CARD_IMAGE.alt)}" />`,
+    `<meta name="twitter:image:alt" content="${escapeAttribute(card.alt)}" />`,
     ...structured.map(jsonLd),
   ];
 }
@@ -138,6 +139,7 @@ export function guideStructuredData(page: {
   title: string;
   description: string;
   updated: string;
+  card?: typeof CARD_IMAGE;
   crumbs: { name: string; path: string }[];
   faq?: { question: string; answer: string }[];
 }): unknown[] {
@@ -149,7 +151,7 @@ export function guideStructuredData(page: {
       description: page.description,
       url: absolute(page.path),
       mainEntityOfPage: absolute(page.path),
-      image: absolute(CARD_IMAGE.path),
+      image: absolute((page.card ?? CARD_IMAGE).path),
       dateModified: page.updated,
       inLanguage: "en",
       author: { "@id": ORGANIZATION_ID, "@type": "Organization", name: SITE_NAME, url: absolute("/") },

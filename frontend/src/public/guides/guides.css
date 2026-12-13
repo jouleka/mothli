@@ -818,3 +818,83 @@
   .gd-roundup .gd-arrow { right: 12px; }
   .gd-entry .gd-entry-meta { padding-right: 20px; }
 }
+
+/* A reading plan that doubles as a cut-out bookmark. */
+.gd-plan {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 28px;
+  grid-template-rows: max-content 1fr;
+  align-items: start;
+  margin: 26px 0;
+  color: var(--m-ink);
+  font: 500 14px/1.4 var(--m-ui);
+}
+.gd-plan fieldset { padding: 0; margin: 0; border: none; min-width: 0; }
+.gd-plan legend { padding: 0; font: 600 27px/1.15 var(--m-display); }
+.gd-plan-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0 12px; }
+.gd-plan-fields label { display: grid; gap: 6px; align-content: end; }
+.gd-plan-fields :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  background: var(--m-surface);
+  color: var(--m-ink);
+  font: 600 17px/1.3 var(--m-ui);
+  padding: 8px 10px;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 6px;
+}
+.gd-plan-bookmark {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  padding: 24px 20px 16px;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 3px;
+  background: var(--m-surface);
+  box-shadow: var(--m-shadow);
+  font-variant-numeric: tabular-nums;
+}
+.gd-plan-bookmark::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  right: 18px;
+  width: 22px;
+  height: 36px;
+  background: var(--m-accent);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+}
+.gd-plan-brand { display: block; margin-right: 28px; font: 600 12px/1.4 var(--m-ui); letter-spacing: .06em; text-transform: uppercase; color: var(--m-accent); }
+.gd-plan-bookmark strong { display: block; margin: 12px 0 6px; font: 600 26px/1.1 var(--m-hand); color: var(--m-mothli-ink); }
+.gd-plan-bookmark ol { padding: 0; margin: 14px 0 0; }
+.gd-plan-bookmark li { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--m-line); padding: 8px 0; margin: 0; }
+.gd-plan-bookmark li::before { content: ""; width: 12px; height: 12px; border: 1px solid var(--m-soft); border-radius: 2px; }
+.gd-plan-bookmark li span { margin-left: auto; }
+.gd-plan button { justify-self: start; }
+@media (max-width: 650px) {
+  .gd-plan { grid-template-columns: 1fr; }
+  .gd-plan-bookmark { grid-column: 1; grid-row: auto; }
+  .gd-plan button { justify-self: stretch; margin-top: 8px; }
+}
+@media print {
+  body:has(.gd-plan:not([hidden]) button:enabled) :not(:has(.gd-plan-bookmark), .gd-plan-bookmark, .gd-plan-bookmark *) { display: none !important; }
+  html:has(.gd-plan:not([hidden]) button:enabled) :has(.gd-plan-bookmark) {
+    display: block !important;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+  .gd-plan-bookmark::before { display: none; }
+  .gd-plan-bookmark {
+    width: 72mm;
+    margin: 6mm;
+    break-inside: avoid;
+    background: white;
+    box-shadow: none;
+    border: 1px dashed black;
+  }
+  .gd-plan-bookmark, .gd-plan-bookmark * { color: black !important; }
+}
