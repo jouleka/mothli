@@ -7,6 +7,23 @@ import { DEFAULT_READER_PREFERENCES } from "./readerPreferences";
 const { destroy } = vi.hoisted(() => ({ destroy: vi.fn() }));
 vi.mock("../vendor/foliate-js/view.js", () => ({ makeBook: async () => ({ destroy }) }));
 
+test("a scene with no resolved page can release its renderer on return", async () => {
+  const { Paginator } = await import("../vendor/foliate-js/paginator.js");
+  const disconnect = vi.fn();
+  const removeEventListener = vi.fn();
+  vi.stubGlobal("ResizeObserver", class { observe() {} disconnect = disconnect; });
+  vi.stubGlobal("matchMedia", () => ({ addEventListener() {}, removeEventListener }));
+  try {
+    const pager = new Paginator();
+    pager.open({ sections: [] });
+    pager.destroy();
+    expect(disconnect).toHaveBeenCalledOnce();
+    expect(removeEventListener).toHaveBeenCalledWith("change", expect.any(Function));
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});
+
 test("the preview uses its own document, exposes only the read stretch, and releases it on return", async () => {
   const previewDoc = document.implementation.createHTMLDocument();
   previewDoc.body.innerHTML = "<p>Mara walked. Unread ending.</p>";

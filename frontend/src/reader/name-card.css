@@ -87,7 +87,12 @@
 }
 .scene-page[open] { display: flex; flex-direction: column; }
 .scene-page::backdrop { background: rgb(0 0 0 / .45); }
-.scene-page header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.scene-page h2 { margin: 0; font: 1.4rem var(--m-book); }
+.scene-page header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-shrink: 0; }
+.scene-page h2 { margin: 0; font: 1.4rem var(--m-book); overflow-wrap: anywhere; }
+.scene-page button { flex-shrink: 0; max-width: 60%; }
+.scene-page blockquote:not(.sr-only) {
+  overflow-y: auto; overscroll-behavior: contain; margin: 0; padding-block: .5rem;
+  overflow-wrap: anywhere; font: 1.15rem/1.55 var(--m-book);
+}
 .scene-book { flex: 1; min-height: 0; }
 .scene-book foliate-view { display: block; width: 100%; height: 100%; }
