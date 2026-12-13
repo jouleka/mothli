@@ -1,9 +1,9 @@
 {
  "slug": "the-book-of-wonders",
  "rank": 230,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75948,
- "title": "The Book of Wonders : $b Gives Plain and Simple Answers to the Thousands of Everyday Questions That Are Asked and Which All Should Be Able To, but Cannot Answer...",
+ "title": "The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions That Are Asked and Which All Should Be Able To, but Cannot Answer...",
  "author": "",
  "blurb": "\"The Book of Wonders: Gives Plain and Simple Answers to the Thousands of...\" edited by Rudolph J. Bodmer is an illustrated educational compendium written in the early 20th century.",
  "genres": [
@@ -12,7 +12,7 @@
  ],
  "minutes": 982,
  "short": "The Book of Wonders",
- "chapters": 577,
+ "chapters": 576,
  "cover": true,
  "authors": [],
  "subjects": [
@@ -36,6 +36,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 881,
+   "passages": [
+    "It began with the attempt of a father to answer the natural questions of the active mind of a growing boy.",
+    "The Book of Wonders does this with illuminating pictures which stimulate the mind and give a bird’s-eye view of each subject step by step."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter 2",
    "people": [
@@ -53,6 +63,112 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1456,
+   "passages": [
+    "Then came the time, known as the Bronze Age, when men learned to hammer metal into shapes, and metal having many advantages over stone, the stylus of stone gave way to one of iron.",
+    "The use of the Reed can be traced to a remote antiquity among the civilized nations of the East, where Reeds are in use now as instruments for writing.",
+    "The earliest specific allusion to the quill occurs in the writings of St. Isadore de Seville, seventh century, although it is believed to have been in use at an earlier period."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 703,
+   "passages": [
+    "Marking the Name. —This is done by means of a punch fixed in the hammer of a stamp, worked by the foot.",
+    "Coloring and Varnishing. —The pens having been polished to a bright silver color are placed in an iron cylinder and kept revolving over a gas or charcoal fire until the tint required is produced."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 158,
+   "passages": [
+    "You can use a pencil to write with or to make marks, because the pencil wears off if you are scratching it on a surface that is rough enough to make it do so."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 106,
+   "passages": [
+    "Why Can’t I Write on Paper With a Slate-pencil?"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 126,
+   "passages": [
+    "For this purpose we must have a surface that will absorb the ink from the pen, and draw the ink down off the pen and make it flow."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 86,
+   "passages": [
+    "How Does a Blotter Take Up the Ink of a Blot?"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 148,
+   "passages": [
+    "It took thousands of years to make these chalk deposits of the thickness in which they are found."
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 330,
+   "passages": [
+    "Talking and the words used came into being through the desire of men to communicate with each other."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 152,
+   "passages": [
+    "How Did Shaking the Head Come to Mean “No”?"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 132,
+   "passages": [
+    "Hence, the pushing forward of the head and the open mouth (always more or less opened when you nod to indicate “Yes”) and an expression of gladness."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 119,
+   "passages": [
+    "When we to-day count on our fingers we confine ourselves to our fingers leaving our toes stay in our shoes, where they naturally belong."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 282,
+   "passages": [
+    "Then, so that he would remember the number of times he had counted himself, he made a mark some place each time he reached twenty."
    ]
   },
   {
@@ -66,6 +182,30 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 988,
+   "passages": [
+    "Where Did All the Names of People Originate?",
+    "On the other hand, the early Greeks began the system of introducing a local name instead of the gentile name.",
+    "Thus, in the same way also came Willson, Clarkson, and other names of that kind."
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 170,
+   "passages": [
+    "You must hold the lighted match to the wick until the wax begins to melt and change to gases."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 263,
+   "passages": [
+    "When we look upon the surface of a mirror we see the image of ourself and our surroundings."
    ]
   },
   {
@@ -86,6 +226,131 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1358,
+   "passages": [
+    "Now, if we could look inside the camera we would note that the image was inverted, or upside down.",
+    "These chemicals, with the help of the photographer, form themselves into a society called the developer.",
+    "M. Weaver, holds our shores and harbors in a state of alert preparedness against foreign aggression."
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1318,
+   "passages": [
+    "Each pit has four mortars usually served by an entire Coast Artillery Company.",
+    "These are some of the questions that Captain Behr set himself to solve, or to help in solving, as he worked out his methods of rapid photography.",
+    "Captain Behr’s general idea was to utilize some phenomena connected with the discharge to actuate, by electrical connections, a mechanism that would work a rapid shutter in a properly placed camera."
+   ],
+   "mentions": [
+    "Captain Behr"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 501,
+   "passages": [
+    "The strange “powder-puff” effect shown in Number Three is never seen; nor the earlier effects in Numbers One and Two .",
+    "This shows one of Captain Behr’s earliest efforts to photograph the projectile from a twelve-inch gun."
+   ],
+   "mentions": [
+    "Captain Behr"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 828,
+   "passages": [
+    "The Projectile Travels Faster Than the Sound It Makes.",
+    "It is difficult to realize what an enormous force is released when one of these twelve-inch guns is discharged."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 144,
+   "passages": [
+    "The recent destruction of two ships of the French navy was due, it is believed, to deterioration of their smokeless powder."
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 145,
+   "passages": [
+    "Why Do Some Eyes In a Picture Seem to Follow Us?"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 542,
+   "passages": [
+    "If it cannot penetrate the walls of the room it is either reflected back in the direction from which it came or transformed by the objects which it strikes into some other kind of energy.",
+    "They either go on as light or, as said above, are changed into other forms of energy when they strike things they cannot penetrate in the form of light, or rather one thing, which is heat."
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 262,
+   "passages": [
+    "Fire will go out naturally when there is nothing left to burn, or it will go out if it cannot secure enough oxygen out of the air to keep it going."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 294,
+   "passages": [
+    "Why Does a Lamp Give a Better Light With the Chimney On?"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 205,
+   "passages": [
+    "When men had studied light thoroughly, however, they came to the conclusion that it must have the power of pressure, which, from the standpoint of results, would amount to the same thing as having weight."
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 211,
+   "passages": [
+    "Why Does a Stick Seem to Bend When Put in Water?"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 202,
+   "passages": [
+    "But since they really do seem to twinkle, and that is what causes your question, I will tell you."
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 323,
+   "passages": [
+    "Every time you wink a little tear is released from under the eyelid, and the wink spreads it all over the eyeball."
    ]
   },
   {
@@ -99,6 +364,134 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 3195,
+   "passages": [
+    "Firearms are really but a more perfect form of stone-throwing, and this early Cave Man took the first step that has led down the ages.",
+    "Berthold Schwartz, a monk of Freiburg, studied Bacon’s works and carried on dangerous experiments of his own, so that he is ranked with Bacon for the honor.",
+    "One story runs that the flint-lock which was often styled “Lock à la Miquelet,” from the Spanish word, “Miquelitos”—marauders—told its origin in its name."
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 226,
+   "passages": [
+    "This he welded skillfully into a gun-barrel, walked fifteen miles to Utica to have it rifled, and finally had a weapon of which he might well be proud."
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 919,
+   "passages": [
+    "It would be the last thing you ever did suppose, for there is force enough in that double handful to blow its surroundings into fragments.",
+    "Each machine has but just sufficient powder in its hopper to run until a new supply can reach it.",
+    "The pictures shown in this story were prepared especially to illustrate this story of “How Man Learned to Shoot” by the Searchlight Library for the Remington Arms Company."
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 3567,
+   "passages": [
+    "Now, in order to produce such wonderful power in a gun, great pressure must be generated in the bore, and it was soon found that a one-piece gun, whether cast or forged, could not withstand such pressures.",
+    "After annealing, the forging is ready to go to the machine shop to be rough bored and turned.",
+    "Explanation of working of bore-searcher The bore is also inspected by the foreman after each boring, but the final “bore-searching” is done by an inspector."
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 500,
+   "passages": [
+    "Some of the things we see confuse us, if we bear in mind that everything is either matter or motion.",
+    "Then, of course, the ice melted and no one could tell how the man received his wound, for no trace of anything like a bullet could be found."
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 94,
+   "passages": [
+    "Perpetual motion will never be possible unless some one discovers a way to overcome the law of gravitation and also the certainty that materials will eventually wear out."
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 369,
+   "passages": [
+    "How Can an Explosion Break Windows That Are at a Distance?"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 285,
+   "passages": [
+    "When an outside force is applied to some objects, some of them will bend and others break."
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 290,
+   "passages": [
+    "When you throw a ball against the floor in order to make it bounce the ball gets out of shape as soon as it comes in contact with the floor."
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 165,
+   "passages": [
+    "When it strikes the floor it is again flattened to a certain extent and bounces up again, but does not come back so high."
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "What Makes a Cold Glass Crack if We Put Hot Water Into It?"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 177,
+   "passages": [
+    "What Causes the Gurgle When I Pour Water from a Bottle?"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 222,
+   "passages": [
+    "Where Does the Part of a Stocking Go That Was Where the Hole Comes?"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 295,
+   "passages": [
+    "The practice of putting buttons on coat sleeves, which serve no useful purpose at all and do not add to the beauty of the coat, is a relic of very old days."
    ]
   },
   {
@@ -126,6 +519,12 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 1469,
+   "passages": [
+    "The operator inserts a “plug” in a little hole on the switchboard called a “jack,” directly above the tiny light which appeared when Mrs. Smith lifted the receiver.",
+    "The light announcing Mrs. Smith’s desire to make a call is called the “line lamp,” and is flashing on the switchboard.",
+    "Then she pushes forward the “operator’s key” directly in front of her and is connected with Mrs. Smith’s line."
    ]
   },
   {
@@ -146,6 +545,12 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 1034,
+   "passages": [
+    "He was appointed a professor in the Boston University and opened a school of “Vocal Physiology” which was at once successful.",
+    "It didn’t start and I kept on plucking it, when suddenly I heard a shout from Bell in the next room, and then out he came with a rush, demanding, ‘What did you do then?",
+    "The shout I heard and his excited rush into my room were the result of that recognition."
    ]
   },
   {
@@ -173,6 +578,11 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 687,
+   "passages": [
+    "That was the year of the Centennial Exposition at Philadelphia and Professor Bell had a working model of the telephone on exhibition.",
+    "‘Come along,’ he said, and he took my arm and walked off with me—and, of course, where an Emperor led the way the other judges followed."
    ]
   },
   {
@@ -186,6 +596,485 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 1065,
+   "passages": [
+    "And he put it down; and then Sir William Thomson took it up and one after another in the crowd took it up and listened.",
+    "But I had to go back to Boston and couldn’t wait any longer.",
+    "But he undertook to remove this apparatus and set up the line under the direction of the judges themselves."
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 520,
+   "passages": [
+    "The buzz of the bumble-bee is caused by the quick movement of his wings in the air.",
+    "If you shorten the distance on the wire where it is fastened at both ends and pull it as before, the sound produced will be in a higher key."
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 149,
+   "passages": [
+    "The sounds we make when we talk are produced in exactly the same way with the exception of the little hammers."
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 114,
+   "passages": [
+    "Why Does the Sound Stop When We Touch a Gong that Has Been Sounded?"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 300,
+   "passages": [
+    "When a sound wave strikes a poor conductor it loses some of its power and the sound, although it may be heard through the wall, will be fainter."
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 76,
+   "passages": [
+    "What Is Meant by Deadening a Floor or a Wall?"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 66,
+   "passages": [
+    "What Makes the Sounds Like Waves in a Sea Shell?"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 246,
+   "passages": [
+    "The sounds we hear in the sea shell are really air waves or sounds made by air waves, because all sounds are produced by air waves."
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 80,
+   "passages": [
+    "Where Does Wool Come From? We could not write the story of a suit of clothes without dealing largely with the sheep,…"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 250,
+   "passages": [
+    "The sheep is not a native of America, but it came here with the first white men."
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 407,
+   "passages": [
+    "However, when settlement reached the Mississippi River, conditions changed."
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 126,
+   "passages": [
+    "Why Does the Sheep Precede the Plow in Civilizing a Country?"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 239,
+   "passages": [
+    "Its winters are spent largely around the hay-stack of the farmer, and about fifty to sixty cents’ worth of hay is fed to each sheep in the West each winter."
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 44,
+   "passages": [
+    "How Much Wool Does America Produce Yearly?"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 354,
+   "passages": [
+    "While the bulk of the wool in the United States is produced west of the Missouri River, that territory manufactures very little wool."
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 2959,
+   "passages": [
+    "The sheep which Columbus brought to this country, and, in fact, all the sheep of the world in that day, produced wool of very coarse, inferior quality, and but very little of it.",
+    "The harnesses are placed in the loom, and by means of what is called the “head-motion,” part of the threads are raised and part are lowered.",
+    "If the wool is to be “dyed in the wool” it is now conveyed to the dyehouse, dyed the shade required, then returned to the mixing room."
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "Scientifically speaking, we see that part of the sunlight or other light which is shining upon it, which the object is able to reflect."
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 334,
+   "passages": [
+    "Why Can Cats and Some Other Animals See in the Dark?"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 293,
+   "passages": [
+    "Why Is It Difficult to Walk Straight with My Eyes Closed?"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 218,
+   "passages": [
+    "We cannot sleep with our eyes open, because to be asleep involves losing control of most of the functions of the body."
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 147,
+   "passages": [
+    "Why Do Our Eyes Sparkle When We Are Merry?"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 289,
+   "passages": [
+    "You do not laugh so heartily the second time you hear a funny story, because the impression the brain receives when the story is told the second time is not so vivid."
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 207,
+   "passages": [
+    "Practically the same things happen when we are tickled, and explains why you laugh when tickled."
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 118,
+   "passages": [
+    "Your mind will not respond to the tickling sensation when it is aware that the cause of the tickle is yourself."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 308,
+   "passages": [
+    "The action is practically the same as when you hold a light before a mirror."
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 304,
+   "passages": [
+    "We cry when we are hurt for the same reason that we laugh when we are glad."
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [],
+   "words": 332,
+   "passages": [
+    "Up above each eye, inside, of course, there is a little gland called the tear-gland."
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 186,
+   "passages": [
+    "Look right down here at the inner corner of my eyelid, where you will see a little hole."
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 65,
+   "passages": [
+    "This story has to do with Portland cement, which is a structural or building material used in countless ways."
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 133,
+   "passages": [
+    "Formerly all Portland cement was brought from foreign countries."
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 170,
+   "passages": [
+    "In time it was found that certain clays, marls and shale could also be manufactured into Portland cement, and thus mills have been erected in all sections of the United States."
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 167,
+   "passages": [
+    "When mixed with sand and stone the resulting mixture is called concrete."
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 1702,
+   "passages": [
+    "It has been said that concrete is a plastic material, meaning that it is soft and pliable in the sense that clay or putty are plastic.",
+    "The finely ground raw material must be calcined or burned before it becomes Portland cement.",
+    "As already stated, water does not affect the life or strength of concrete, except to improve it. leftsplit This is a concrete silo."
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 173,
+   "passages": [
+    "You see water has the faculty of running only in one direction, and that is downward."
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [],
+   "words": 203,
+   "passages": [
+    "When the passerby had paid his tolls, the toll-collector opened the gate and let him pass."
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 82,
+   "passages": [
+    "It becomes mixed with other things, such as the street deposits of animals, particles of carbon, etc."
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 116,
+   "passages": [
+    "In any event, the rain which is certain to come sooner or later, washes this dust back into the soil, or into the sewers."
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 174,
+   "passages": [
+    "Particles of this dead matter, found in stones, etc., are in many cases taken up by things that are actually alive, and help to form the bodies of living things."
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 227,
+   "passages": [
+    "If we were to put anything burnable into the fire and establish just the right amount of draft, and knew how to build our fires properly, there would be no smoke and very little ashes."
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 185,
+   "passages": [
+    "We cannot burn anything that has already been burned, and a stone has already been burned."
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 202,
+   "passages": [
+    "There is another kind of fog which settles down over the land, especially in the cities."
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "There are a number of things in smoke, and when we know what they are, we will find a natural answer to this question."
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 116,
+   "passages": [
+    "When the peel is unbroken it protects the inside of the apple against this action by the oxygen."
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 199,
+   "passages": [
+    "If you had a piece of wood so shaped that it just filled a glass completely, and then took another glass and filled it with water, you would find that the glass containing the water weighed the most."
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 108,
+   "passages": [
+    "The explanation in regard to the piece of wood floating in water is the beginning of the answer to this question."
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 417,
+   "passages": [
+    "This is a very natural question for you to ask right after you were told why iron sinks in water."
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "Why Does a Poker Get Hot at Both Ends if Left in the Fire?"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "The atoms which compose the wood have not the power to transmit the heat to each other."
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 293,
+   "passages": [
+    "If you took a hollow rod of iron and filled it with water, it would not become red hot as long as any water remained in the hollow portion."
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "Silica is the name given to the thing which is left after you burn silicon."
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 133,
+   "passages": [
+    "What Makes a Soap Bubble? A bubble is merely a hollow ball of water with air inside. The air in coming up…"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 114,
+   "passages": [
+    "The colors we see on soap bubbles are produced by the rays of sunlight, which strike the bubble and reflect them back to us in colors very similar to those of the rainbow."
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 44,
+   "passages": [
+    "Why Are Bubbles Round? Bubbles are round because the air which forms the inside of the bubble exerts an equal pressure in…"
    ]
   },
   {
@@ -206,6 +1095,90 @@
      "from": 100,
      "from_label": "Chapter 100"
     }
+   ],
+   "words": 4392,
+   "passages": [
+    "Weavers, brought from Tyre and Berytus, were employed to manufacture the silk, and the whole production was a monopoly of the emperor, he fixing its prices.",
+    "It has a small spot on one end called the micropyle, and when the worm hatches, which in our climate is about the first of June, it gnaws a hole through this spot.",
+    "Growers of silk in the United States, by working early and late every day during the season, which lasts from six to eight weeks, could scarcely average fifteen cents for a day’s labor of ten hours."
+   ],
+   "mentions": [
+    "Greeks"
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [],
+   "words": 279,
+   "passages": [
+    "What Animal Can Leap the Greatest Distance?"
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "The ballot progressed slowly in the Southern States, Kentucky retaining the viva voce method until a comparatively recent date."
+   ],
+   "mentions": [
+    "Greeks"
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "In London, England, the cab or hansom was called the “gondola” of the British metropolis by Disraeli."
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 62,
+   "passages": [
+    "Where Did the Name Calico Come From? A fabric of cotton cloth, the name being derived from the city of Calicut, in…"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 84,
+   "passages": [
+    "The people did not like them, however, and the adhesive stamp invented by Chalmers was substituted."
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 60,
+   "passages": [
+    "Most of them belong, of course, to savage or uncivilized people."
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [],
+   "words": 83,
+   "passages": [
+    "It is not, however, straight down but somewhat slanting."
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [],
+   "words": 282,
+   "passages": [
+    "What is termed the color-sense is the power or ability to distinguish kinds or varieties of light and their distinctive tints."
    ]
   },
   {
@@ -226,6 +1199,73 @@
      "from": 109,
      "from_label": "Chapter 109"
     }
+   ],
+   "words": 324,
+   "passages": [
+    "As Dixie’s slaves increased beyond the requirements of the plantation, many were sent to distant parts."
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [],
+   "words": 241,
+   "passages": [
+    "The third planet in order of distance from the sun, Mercury and Venus being nearer to it."
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "Hail falls chiefly in Spring and Summer, and often accompanies a thunderstorm."
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 164,
+   "passages": [
+    "Why Does a Human Being Have To Learn to Swim?"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "This will happen often when all of the moisture in the room outside of what is in your body, is evaporated by the heat in the room."
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "They come one on each side of the jaw and arrive somewhere between the ages of twenty and twenty-five years."
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 148,
+   "passages": [
+    "Freckles are generally caused by the exposure of unprotected parts of the body to the sun, but this will not cause freckles on all people."
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "When a kite was flown for the first time the principle of aviation, or dynamic flight, was uncovered."
    ]
   },
   {
@@ -239,6 +1279,10 @@
      "from": 117,
      "from_label": "Chapter 117"
     }
+   ],
+   "words": 103,
+   "passages": [
+    "They are the result of evolution,—of the combined work and thought of hundreds of men, many of whose names are unrecorded."
    ]
   },
   {
@@ -345,6 +1389,403 @@
      "from": 118,
      "from_label": "Chapter 118"
     }
+   ],
+   "words": 3556,
+   "passages": [
+    "Otto and Gustav Lilienthal are said to have been the first to attempt to balance aeroplanes by flexing or bending the wings.",
+    "Mr. Wright then arranged his rudder in such a way that when the wing was warped the rudder turned in a way to offset the swerve.",
+    "Only the government of the United States has failed as yet to appreciate the military significance of the flying machine."
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "To understand this perfectly we must study a little and find out what wind is."
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 204,
+   "passages": [
+    "We have probably felt the wind which comes out of the valve of the automobile tire when the cap is taken off to pump up the tire."
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [],
+   "words": 237,
+   "passages": [
+    "The whistle of the wind is caused very much like the whistle you make with your mouth or the noise made by the steam escaping through the spout of the kettle."
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 208,
+   "passages": [
+    "The three gases, oxygen, nitrogen and carbonic acid gas, which are found in the air about us, are constantly being used up."
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 224,
+   "passages": [
+    "You know the grass and trees on the mountains are green, so it cannot be they that have turned blue, and so you think the air is blue."
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "Why Does Thunder Always Come After the Lightning?"
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [],
+   "words": 390,
+   "passages": [
+    "Now, you can see why I said it is very difficult to get a clear conception of the sun’s size."
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 87,
+   "passages": [
+    "We begin to get sunburned long before it reaches that high."
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "It is warm in summer because at that season of the year the heat rays of the sun strike our part of the earth through less air."
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [],
+   "words": 176,
+   "passages": [
+    "In between, when it is neither hot nor cold, we have spring and fall, due to the fact that the rays come down at an angle, but not so great an angle."
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 273,
+   "passages": [
+    "Why Have We Five Fingers on Each Hand and Five Toes on Each Foot?"
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [],
+   "words": 148,
+   "passages": [
+    "Finger nails and toe nails are only another phase of the development of man from the animal that originally walked on four feet."
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [],
+   "words": 202,
+   "passages": [
+    "We must go back to the time, however, when man walked on fours, for that is probably the real explanation."
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [],
+   "words": 262,
+   "passages": [
+    "What happens, of course, is this: When you cut your finger you sever the tiny little veins and nerves which are in your finger."
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 136,
+   "passages": [
+    "Why Don’t My Hair Hurt When It Is Being Cut?"
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [],
+   "words": 215,
+   "passages": [
+    "If you were to go out into the woods without clothes and live a long time your body would probably again become covered with hairs."
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [],
+   "words": 117,
+   "passages": [
+    "Why Does My Hair Stand On End When I Am Frightened?"
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 136",
+   "people": [],
+   "words": 278,
+   "passages": [
+    "The hat pulled down tight over the head presses against the scalp and interferes with the circulation of the blood in the scalp."
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [],
+   "words": 271,
+   "passages": [
+    "What Makes Some Things in the Same Room Colder than Others?"
+   ]
+  },
+  {
+   "chapter": 138,
+   "label": "Chapter 138",
+   "people": [],
+   "words": 109,
+   "passages": [
+    "Why Does the Hair Grow After the Body Stops Growing?"
+   ]
+  },
+  {
+   "chapter": 139,
+   "label": "Chapter 139",
+   "people": [],
+   "words": 68,
+   "passages": [
+    "If that time comes we shall have a hairless race of men and women."
+   ]
+  },
+  {
+   "chapter": 140,
+   "label": "Chapter 140",
+   "people": [],
+   "words": 2725,
+   "passages": [
+    "Practically all the beet seed used in America is grown in Europe, principally in Germany, but it has been demonstrated that superior seed can be produced in the United States.",
+    "It then is drawn off and is called diffusion juice or raw juice.",
+    "The syrup, still containing a large amount of sugar, goes out to be sold as cattle feed or to an Osmose or Steffens process, where a portion of the remaining sugar may be recovered."
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 141",
+   "people": [],
+   "words": 416,
+   "passages": [
+    "You do not need to be told what organ of the body we use in exercising the sense of smell."
+   ]
+  },
+  {
+   "chapter": 142,
+   "label": "Chapter 142",
+   "people": [],
+   "words": 559,
+   "passages": [
+    "In fact we do a good deal of what we think is tasting by using our sense of smell.",
+    "They are arranged so that the taste nerves have ample opportunity to test what comes in and to give warning to the brain of what is being sent to the stomach."
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 143",
+   "people": [],
+   "words": 692,
+   "passages": [
+    "These eye spots may be located in any part of the body, and are often found in great numbers on the same body.",
+    "The principal parts of the eye are arranged in a globe-like ball called the eyeball."
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [],
+   "words": 302,
+   "passages": [
+    "In man and mammals the ear is generally found on the outside of the body, but the principal part of the ear is located within the skull."
+   ]
+  },
+  {
+   "chapter": 145,
+   "label": "Chapter 145",
+   "people": [],
+   "words": 176,
+   "passages": [
+    "Later on they began to distinguish individuals by giving them additional names characteristic of the individual, such as “Lonely Wolf,” “Growling Wolf,” or other names."
+   ]
+  },
+  {
+   "chapter": 146,
+   "label": "Chapter 146",
+   "people": [],
+   "words": 112,
+   "passages": [
+    "The oils produced are what are known as the volatile oils, which means “flying oils,” because, if extracted from the flower and placed in a bottle and the cork left out, they will vanish into the air."
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [],
+   "words": 145,
+   "passages": [
+    "Each flower produces within itself a little powder called the pollen, but as plants are like people—also male and female—they are dependent upon each other for the production of a perfect seed."
+   ]
+  },
+  {
+   "chapter": 148,
+   "label": "Chapter 148",
+   "people": [],
+   "words": 365,
+   "passages": [
+    "Naturally, the nearest male plant to a female plant may be quite some distance off."
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "Leaves are of different shapes because they belong to different families of plants or trees."
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 150",
+   "people": [],
+   "words": 183,
+   "passages": [
+    "Why Are Some Radiators Longer Than Others?"
+   ]
+  },
+  {
+   "chapter": 151,
+   "label": "Chapter 151",
+   "people": [],
+   "words": 135,
+   "passages": [
+    "The color of the rose, and in fact the color of all flowers is due to the way they absorb and reflect the sunlight."
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [],
+   "words": 275,
+   "passages": [
+    "Why Do Plants and Trees Grow Up Instead of Down?"
+   ]
+  },
+  {
+   "chapter": 153,
+   "label": "Chapter 153",
+   "people": [],
+   "words": 172,
+   "passages": [
+    "What Becomes of the Plants and Flowers in Winter?"
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 154",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "To get at the answer to this question, we should pick out one kind of plant like the creeping ivy vine."
+   ]
+  },
+  {
+   "chapter": 155,
+   "label": "Chapter 155",
+   "people": [],
+   "words": 97,
+   "passages": [
+    "What Are the Thorns on Roses and Other Plants Good For?"
+   ]
+  },
+  {
+   "chapter": 156,
+   "label": "Chapter 156",
+   "people": [],
+   "words": 219,
+   "passages": [
+    "To breathe is just as important to the life of a plant as it is to a boy or girl."
+   ]
+  },
+  {
+   "chapter": 157,
+   "label": "Chapter 157",
+   "people": [],
+   "words": 67,
+   "passages": [
+    "The act of breathing consists really of two actions."
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 158",
+   "people": [],
+   "words": 245,
+   "passages": [
+    "The lungs of a plant, or what the plant breathes with corresponding to our lungs, are located in the leaves of the plant."
+   ]
+  },
+  {
+   "chapter": 159,
+   "label": "Chapter 159",
+   "people": [],
+   "words": 231,
+   "passages": [
+    "Most plants, if placed where no light from the sun can reach them, will die very quickly."
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [],
+   "words": 234,
+   "passages": [
+    "If when they drop into the milk it is warm enough for them to get in their work so to speak, they fall upon the sugar in the milk and turn it into the acid."
+   ]
+  },
+  {
+   "chapter": 161,
+   "label": "Chapter 161",
+   "people": [],
+   "words": 107,
+   "passages": [
+    "Such wool is not produced in America, and the markets of the distant lands that supply it are practically exhausted to supply the American manufacturers."
    ]
   },
   {
@@ -358,6 +1799,638 @@
      "from": 162,
      "from_label": "Chapter 162"
     }
+   ],
+   "words": 697,
+   "passages": [
+    "It came into being in the sunrise lands of the East where color has endless charm and variety and where figure is made to serve the purpose of fact and fancy.",
+    "He wrote at length of a vast rug displayed at a banquet of Ptolemy Philadelphius, the value of which was placed at a fabulous sum."
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [],
+   "words": 489,
+   "passages": [
+    "According to students of the art of weaving, the perfection of this art was attained about the sixteenth century, after many centuries of slow growth.",
+    "It is only a step from the ancient weaving of rugs, with all the color, glamor and romance that attached to rug-weaving in the ancient days, to the manufacture of rugs in America to-day."
+   ]
+  },
+  {
+   "chapter": 164,
+   "label": "Chapter 164",
+   "people": [],
+   "words": 305,
+   "passages": [
+    "And in the days of the early Greeks, Hebrews and Egyptians and on through the succeeding centuries until the middle ages the rug was used as a symbolical part of state, religious and romantic ceremonies."
+   ],
+   "mentions": [
+    "Greeks"
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [],
+   "words": 580,
+   "passages": [
+    "This is an American machine-made interpretation of a Chinese rug.",
+    "The most valuable Persian rugs come from Kurdistan, Khurasan, Peraghan and Karman."
+   ]
+  },
+  {
+   "chapter": 166,
+   "label": "Chapter 166",
+   "people": [],
+   "words": 1174,
+   "passages": [
+    "Attached to it are several freight cars that only the day before received their cargoes at the New York docks fresh from steamships coming from foreign lands.",
+    "It passes through a picking-machine, which blends the different grades of the raw material, selecting the strands as to fiber and color.",
+    "By the famous Jacquard motion of cards each color wanted in the surface of the rug is pulled up in its proper place, the other frame color laying in the back of the rug."
+   ]
+  },
+  {
+   "chapter": 167,
+   "label": "Chapter 167",
+   "people": [],
+   "words": 306,
+   "passages": [
+    "The yawn is controlled by a part of our nerve structure which looks after the breathing apparatus."
+   ]
+  },
+  {
+   "chapter": 168,
+   "label": "Chapter 168",
+   "people": [],
+   "words": 76,
+   "passages": [
+    "This took a long time, but they had to be there before the living things could begin to be."
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [],
+   "words": 132,
+   "passages": [
+    "This thing we have spoken of is called inorganic matter, which means “without life,” and everything in the world which has no life is called inorganic matter."
+   ]
+  },
+  {
+   "chapter": 170,
+   "label": "Chapter 170",
+   "people": [],
+   "words": 246,
+   "passages": [
+    "After the inorganic things had been made and the earth was ready for life, the different kinds of living things which we find on the earth began to exist."
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 171",
+   "people": [],
+   "words": 54,
+   "passages": [
+    "When Did Man Begin to Live? Man was not created until all the other living things on earth had been started, and…"
+   ]
+  },
+  {
+   "chapter": 172,
+   "label": "Chapter 172",
+   "people": [],
+   "words": 388,
+   "passages": [
+    "To avoid such a calamity God put into each living thing, both vegetables and animals, a power to cause other things of the same kind as itself to grow."
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 173",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "The little trees grow up to be exactly like their fathers and mothers (for they have fathers and mothers), which is something all living things must have."
+   ]
+  },
+  {
+   "chapter": 174,
+   "label": "Chapter 174",
+   "people": [],
+   "words": 75,
+   "passages": [
+    "In the spring we put seeds into the ground and later on plants grow up where the seeds were planted, and later the flowers come."
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 175",
+   "people": [],
+   "words": 359,
+   "passages": [
+    "These form what is called the calyx , and help to hold the petals in place."
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 176",
+   "people": [],
+   "words": 318,
+   "passages": [
+    "You know what it looks like—a tall plant, generally six or seven feet high."
+   ]
+  },
+  {
+   "chapter": 177,
+   "label": "Chapter 177",
+   "people": [],
+   "words": 169,
+   "passages": [
+    "How Does the Pollen Touch the Grain of Corn?"
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [],
+   "words": 165,
+   "passages": [
+    "Do Father and Mother Plants Always Live Together?"
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 179",
+   "people": [],
+   "words": 471,
+   "passages": [
+    "Where the bees do this it is because the bee has been visiting the flowers in his search for honey."
+   ]
+  },
+  {
+   "chapter": 180,
+   "label": "Chapter 180",
+   "people": [],
+   "words": 880,
+   "passages": [
+    "In the animal kingdom, too, what we have previously called the seed is known as the egg .",
+    "If any of this fluid fails to reach some of the eggs it is not possible for the sun to bring them to life."
+   ]
+  },
+  {
+   "chapter": 181,
+   "label": "Chapter 181",
+   "people": [],
+   "words": 534,
+   "passages": [
+    "Before they can look after themselves the little birds must learn how to search for food and the kinds of food good for them.",
+    "The fish looks for a suitable place to lay the eggs and then goes off and leaves them."
+   ]
+  },
+  {
+   "chapter": 182,
+   "label": "Chapter 182",
+   "people": [],
+   "words": 629,
+   "passages": [
+    "This class includes the dogs, horses, cows, cats and all other animals in the Zoo and in the woods.",
+    "The mother’s body supplies the necessary warmth to develop the life of the little animal in the egg, just as the birds supplied this with their bodies."
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 183",
+   "people": [],
+   "words": 83,
+   "passages": [
+    "The offspring of the human family is the most helpless of all animals at birth."
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 184",
+   "people": [],
+   "words": 320,
+   "passages": [
+    "The human baby has a great many more things to learn than a horse baby before it is safe for him to go about alone."
+   ]
+  },
+  {
+   "chapter": 185,
+   "label": "Chapter 185",
+   "people": [],
+   "words": 108,
+   "passages": [
+    "This proved to be a wonderful invention, and when this combination is arranged and oiled, there is hardly any friction."
+   ]
+  },
+  {
+   "chapter": 186,
+   "label": "Chapter 186",
+   "people": [],
+   "words": 1665,
+   "passages": [
+    "As shown in Fig. 1 , the fly-wheel is being turned, and is drawing the piston down the cylinder, which in turn sucks gasoline vapor, (shown by little arrows) through the ‘intake valve’.",
+    "The cylinders are next bolted down to the crankcase, the pistons and crankshaft having been connected, as shown in Fig. 3 .",
+    "The first American-built automobile, now in Smithsonian Institute, Washington, D."
+   ]
+  },
+  {
+   "chapter": 187,
+   "label": "Chapter 187",
+   "people": [],
+   "words": 316,
+   "passages": [
+    "Why Does the Heart Beat When the Brain Is Asleep?"
+   ]
+  },
+  {
+   "chapter": 188,
+   "label": "Chapter 188",
+   "people": [],
+   "words": 133,
+   "passages": [
+    "Why Do Our Hearts Beat Faster When We Are Running?"
+   ]
+  },
+  {
+   "chapter": 189,
+   "label": "Chapter 189",
+   "people": [],
+   "words": 224,
+   "passages": [
+    "This is also caused by your brain in its efforts to keep up your supply of good blood."
+   ]
+  },
+  {
+   "chapter": 190,
+   "label": "Chapter 190",
+   "people": [],
+   "words": 79,
+   "passages": [
+    "Why Does My Heart Beat Faster When I Am Scared?"
+   ]
+  },
+  {
+   "chapter": 191,
+   "label": "Chapter 191",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "The blood in circulating through your body sends warm red blood through the arteries, and this is returned to the heart through the lungs by way of the veins."
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 192",
+   "people": [],
+   "words": 121,
+   "passages": [
+    "When you run hard to get red in the face because you are causing an unusual amount of red blood to flow through your whole body by your violent exercise."
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 193",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "The desire to yawn which comes to us when we see some one else does so comes under the heading of suggestion."
+   ]
+  },
+  {
+   "chapter": 194,
+   "label": "Chapter 194",
+   "people": [],
+   "words": 278,
+   "passages": [
+    "Now, it is not so much the result of a desire to encourage the home team as the natural following out of nature’s laws that originally started this practice."
+   ]
+  },
+  {
+   "chapter": 195,
+   "label": "Chapter 195",
+   "people": [],
+   "words": 150,
+   "passages": [
+    "The tubing becomes flat instead of perfectly round, and it is not so easy to send water through a flat tube as through a round one."
+   ]
+  },
+  {
+   "chapter": 196,
+   "label": "Chapter 196",
+   "people": [],
+   "words": 244,
+   "passages": [
+    "Why Can We Think of Only One Thing at a Time?"
+   ]
+  },
+  {
+   "chapter": 197,
+   "label": "Chapter 197",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "Simply because, when you are scared or frightened, the blood almost leaves your face entirely."
+   ]
+  },
+  {
+   "chapter": 198,
+   "label": "Chapter 198",
+   "people": [],
+   "words": 68,
+   "passages": [
+    "What Makes Me Blush? Anything that will make your heart send an extra supply of blood into the arteries and veins which…"
+   ]
+  },
+  {
+   "chapter": 199,
+   "label": "Chapter 199",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "You know the thought of one thing calls up another, and this leads to something else."
+   ]
+  },
+  {
+   "chapter": 200,
+   "label": "Chapter 200",
+   "people": [],
+   "words": 176,
+   "passages": [
+    "It is now believed that many animals have to a certain extent the power to remember."
+   ]
+  },
+  {
+   "chapter": 201,
+   "label": "Chapter 201",
+   "people": [],
+   "words": 349,
+   "passages": [
+    "It is brought on only when some particularly difficult job of nose-cleaning has to be done."
+   ]
+  },
+  {
+   "chapter": 202,
+   "label": "Chapter 202",
+   "people": [],
+   "words": 201,
+   "passages": [
+    "The muscles of your throat act in the form of a ring when food passes into your throat."
+   ]
+  },
+  {
+   "chapter": 203,
+   "label": "Chapter 203",
+   "people": [],
+   "words": 288,
+   "passages": [
+    "What Makes the Lump Come In My Throat When I Cry?"
+   ]
+  },
+  {
+   "chapter": 204,
+   "label": "Chapter 204",
+   "people": [],
+   "words": 257,
+   "passages": [
+    "We eventually stop growing because certain of the cells of the body lose their ability of increasing in size and producing other cells."
+   ]
+  },
+  {
+   "chapter": 205,
+   "label": "Chapter 205",
+   "people": [],
+   "words": 289,
+   "passages": [
+    "You can bend a wire back and forth a number of times at the same point without breaking it, but eventually it will break."
+   ]
+  },
+  {
+   "chapter": 206,
+   "label": "Chapter 206",
+   "people": [],
+   "words": 233,
+   "passages": [
+    "When you took the sling off you would find your arm useless—a dead arm."
+   ]
+  },
+  {
+   "chapter": 207,
+   "label": "Chapter 207",
+   "people": [],
+   "words": 125,
+   "passages": [
+    "Thunder is only a noise and noise cannot do anything but make itself heard."
+   ]
+  },
+  {
+   "chapter": 208,
+   "label": "Chapter 208",
+   "people": [],
+   "words": 368,
+   "passages": [
+    "What Makes the Rings in the Water When I Throw a Stone Into It?"
+   ]
+  },
+  {
+   "chapter": 209,
+   "label": "Chapter 209",
+   "people": [],
+   "words": 308,
+   "passages": [
+    "In doing so they developed their language without knowing that other communities were working out the same problems for themselves."
+   ]
+  },
+  {
+   "chapter": 210,
+   "label": "Chapter 210",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "What Makes a Match Light When We Strike It?"
+   ]
+  },
+  {
+   "chapter": 211,
+   "label": "Chapter 211",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "You see, when the water starts boiling, the inside of the kettle is at once filled with steam and more is coming out of the water all the time."
+   ]
+  },
+  {
+   "chapter": 212,
+   "label": "Chapter 212",
+   "people": [],
+   "words": 444,
+   "passages": [
+    "What Makes the Water From a Fountain Shoot Into the Air?"
+   ]
+  },
+  {
+   "chapter": 213,
+   "label": "Chapter 213",
+   "people": [],
+   "words": 396,
+   "passages": [
+    "You, of course, have seen many of the red, white and blue paper balloons which are sent up on the Fourth of July."
+   ]
+  },
+  {
+   "chapter": 214,
+   "label": "Chapter 214",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "Why Did People of Long Ago Live Longer Than We Do Now?"
+   ]
+  },
+  {
+   "chapter": 215,
+   "label": "Chapter 215",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "The world is so constructed that there must be a reason or cause for everything."
+   ]
+  },
+  {
+   "chapter": 216,
+   "label": "Chapter 216",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "You can place them as far away from you as your shout can be heard if you wish."
+   ]
+  },
+  {
+   "chapter": 217,
+   "label": "Chapter 217",
+   "people": [],
+   "words": 295,
+   "passages": [
+    "In the room beneath the great dome of our Capitol at Washington is an almost perfect whispering gallery."
+   ]
+  },
+  {
+   "chapter": 218,
+   "label": "Chapter 218",
+   "people": [],
+   "words": 414,
+   "passages": [
+    "Why Do We Get a Bump Instead of a Dent When We Knock Our Heads?"
+   ]
+  },
+  {
+   "chapter": 219,
+   "label": "Chapter 219",
+   "people": [],
+   "words": 148,
+   "passages": [
+    "What Does the Bottom of the Sea Look Like?"
+   ]
+  },
+  {
+   "chapter": 220,
+   "label": "Chapter 220",
+   "people": [],
+   "words": 732,
+   "passages": [
+    "It is made of tinned copper, with three glass-covered openings, to enable the diver to look out.",
+    "The dangers of diving are manifold, and so risky is the calling that there are comparatively few divers in the United States."
+   ]
+  },
+  {
+   "chapter": 221,
+   "label": "Chapter 221",
+   "people": [],
+   "words": 619,
+   "passages": [
+    "Again and again have expeditions left New York or San Francisco in the certainty of recovering tons of bullion sunk off the Brazilian coast, or lying undisturbed in the mud of the Rio de la Plata.",
+    "Co., sank off Trincomalee, having on board a very valuable East-India cargo, together with a large amount of specie."
+   ]
+  },
+  {
+   "chapter": 222,
+   "label": "Chapter 222",
+   "people": [],
+   "words": 540,
+   "passages": [
+    "The oldest, and most widely known, explosive that we possess is gunpowder, the invention of which is generally credited to the Chinese.",
+    "It is a mixture of potassium nitrate, or saltpeter, with powdered charcoal and sulphur."
+   ]
+  },
+  {
+   "chapter": 223,
+   "label": "Chapter 223",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "What Causes the Smoke When a Gun Goes Off?"
+   ]
+  },
+  {
+   "chapter": 224,
+   "label": "Chapter 224",
+   "people": [],
+   "words": 159,
+   "passages": [
+    "The most satisfactory forms of smokeless powder are all made from guncotton or nitrocellulose."
+   ]
+  },
+  {
+   "chapter": 225,
+   "label": "Chapter 225",
+   "people": [],
+   "words": 172,
+   "passages": [
+    "The difficulty in handling nitroglycerine led to the plan of mixing it with a quantity of very fine sand called infusorial earth."
+   ]
+  },
+  {
+   "chapter": 226,
+   "label": "Chapter 226",
+   "people": [],
+   "words": 118,
+   "passages": [
+    "What Makes Nitroglycerine and Guncotton Explode So Readily?"
+   ]
+  },
+  {
+   "chapter": 227,
+   "label": "Chapter 227",
+   "people": [],
+   "words": 298,
+   "passages": [
+    "The first regular coinage of either gold or silver was in Phrygia, or Lydia, in Asia Minor."
+   ]
+  },
+  {
+   "chapter": 228,
+   "label": "Chapter 228",
+   "people": [],
+   "words": 152,
+   "passages": [
+    "It is generally in the future, sometimes in the past, but never in the present."
+   ]
+  },
+  {
+   "chapter": 229,
+   "label": "Chapter 229",
+   "people": [],
+   "words": 192,
+   "passages": [
+    "We worry because we are able through a power called self-consciousness to place ourselves through our minds for the time being."
+   ]
+  },
+  {
+   "chapter": 230,
+   "label": "Chapter 230",
+   "people": [],
+   "words": 367,
+   "passages": [
+    "On the left is a cross section showing, in diagram, the back view of a shield."
    ]
   },
   {
@@ -378,6 +2451,203 @@
      "from": 231,
      "from_label": "Chapter 231"
     }
+   ],
+   "words": 3912,
+   "passages": [
+    "The first shield was used by Mr. Brunel to make a tunnel across the Thames River at London, England.",
+    "This is a photograph taken in one of the Pennsylvania tunnels under the Hudson River.",
+    "This shows two of the Pennsylvania tunnel shields which have met far below the Hudson River."
+   ]
+  },
+  {
+   "chapter": 232,
+   "label": "Chapter 232",
+   "people": [],
+   "words": 134,
+   "passages": [
+    "This is repeated many times and, as the action is quick, the chattering occurs."
+   ]
+  },
+  {
+   "chapter": 233,
+   "label": "Chapter 233",
+   "people": [],
+   "words": 418,
+   "passages": [
+    "Where Did All the Water in the Oceans Come From?"
+   ]
+  },
+  {
+   "chapter": 234,
+   "label": "Chapter 234",
+   "people": [],
+   "words": 117,
+   "passages": [
+    "This water, if it can keep on going, will eventually reach the inside of the earth, where it is red hot, and is turned into steam."
+   ]
+  },
+  {
+   "chapter": 235,
+   "label": "Chapter 235",
+   "people": [],
+   "words": 213,
+   "passages": [
+    "Where Does the Water in the Ocean Go at Low Tide?"
+   ]
+  },
+  {
+   "chapter": 236,
+   "label": "Chapter 236",
+   "people": [],
+   "words": 283,
+   "passages": [
+    "Why Does the Ocean Look Blue at Times and at Other Times Green?"
+   ]
+  },
+  {
+   "chapter": 237,
+   "label": "Chapter 237",
+   "people": [],
+   "words": 441,
+   "passages": [
+    "These solid substances are either naturally cohesive or else man, as in the case of the brick, has brought together certain things with little or no cohesion and made them stick together permanently."
+   ]
+  },
+  {
+   "chapter": 238,
+   "label": "Chapter 238",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "Water consists of two gases—hydrogen and oxygen—in fact, two parts of hydrogen gas and one part of oxygen gas when mixed will always make pure water."
+   ]
+  },
+  {
+   "chapter": 239,
+   "label": "Chapter 239",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "If we took a balloon from the top of the mountain we would come to a height where there was no air pressure at all."
+   ]
+  },
+  {
+   "chapter": 240,
+   "label": "Chapter 240",
+   "people": [],
+   "words": 85,
+   "passages": [
+    "The name Fahrenheit is used to distinguish the kind of scale most commonly used on thermometers in Great Britain and the United States."
+   ]
+  },
+  {
+   "chapter": 241,
+   "label": "Chapter 241",
+   "people": [],
+   "words": 251,
+   "passages": [
+    "Great Salt Lake in Utah is so salty that one cannot sink in it for this reason."
+   ]
+  },
+  {
+   "chapter": 242,
+   "label": "Chapter 242",
+   "people": [],
+   "words": 228,
+   "passages": [
+    "Why Do We Say Some Water Is Hard and Other Water Soft?"
+   ]
+  },
+  {
+   "chapter": 243,
+   "label": "Chapter 243",
+   "people": [],
+   "words": 260,
+   "passages": [
+    "It required great heat to make oxygen and hydrogen combine and form water, and it also takes great heat to separate them again."
+   ]
+  },
+  {
+   "chapter": 244,
+   "label": "Chapter 244",
+   "people": [],
+   "words": 272,
+   "passages": [
+    "But many other things happen to parts of the rain which do not find their way into the ocean."
+   ]
+  },
+  {
+   "chapter": 245,
+   "label": "Chapter 245",
+   "people": [],
+   "words": 210,
+   "passages": [
+    "The air above our cities is almost constantly filled with smoke, containing various poisonous gases, and these are driven away by the falling rain."
+   ]
+  },
+  {
+   "chapter": 246,
+   "label": "Chapter 246",
+   "people": [],
+   "words": 290,
+   "passages": [
+    "It is harder to stop a train than to start it, or rather it takes more power."
+   ]
+  },
+  {
+   "chapter": 247,
+   "label": "Chapter 247",
+   "people": [],
+   "words": 168,
+   "passages": [
+    "You will also find that the wood in the knot is harder generally than the rest of the board."
+   ]
+  },
+  {
+   "chapter": 248,
+   "label": "Chapter 248",
+   "people": [],
+   "words": 191,
+   "passages": [
+    "Astronomers have found that a photographic plate exposed to the stars will show more of them than can be seen by the naked eye."
+   ]
+  },
+  {
+   "chapter": 249,
+   "label": "Chapter 249",
+   "people": [],
+   "words": 2111,
+   "passages": [
+    "The Story in a Can of Paint Paint such as is most frequently used is the material used for painting buildings, such as houses, barns, stores, and many others which we need not mention here.",
+    "In the United States, the seed is sown early in spring, much the same as is done with other crops, and ripens and is harvested early in the fall of the year.",
+    "The paint-maker may also add in a small amount of thin liquid called “Turpentine,” which also aids in the drying and the working of the paint."
+   ]
+  },
+  {
+   "chapter": 250,
+   "label": "Chapter 250",
+   "people": [],
+   "words": 98,
+   "passages": [
+    "Why Does a Dog Turn Round and Round Before He Lies Down?"
+   ]
+  },
+  {
+   "chapter": 251,
+   "label": "Chapter 251",
+   "people": [],
+   "words": 225,
+   "passages": [
+    "You already learned that a substance called ether is found in all substances, filling the spaces between the molecules."
+   ]
+  },
+  {
+   "chapter": 252,
+   "label": "Chapter 252",
+   "people": [],
+   "words": 141,
+   "passages": [
+    "The rays that come to us from the sun are practically parallel and are called sunbeams."
    ]
   },
   {
@@ -391,6 +2661,111 @@
      "from": 253,
      "from_label": "Chapter 253"
     }
+   ],
+   "words": 380,
+   "passages": [
+    "The thing which produces these sensations is called heat."
+   ]
+  },
+  {
+   "chapter": 254,
+   "label": "Chapter 254",
+   "people": [],
+   "words": 103,
+   "passages": [
+    "If the heat from the sun did not reach us, no living thing would exist on the earth."
+   ]
+  },
+  {
+   "chapter": 255,
+   "label": "Chapter 255",
+   "people": [],
+   "words": 159,
+   "passages": [
+    "There are, however, some members of the same species of beetle common to the United States."
+   ]
+  },
+  {
+   "chapter": 256,
+   "label": "Chapter 256",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "This expression originally came from the allowance which a husband gave his wife to purchase pins."
+   ]
+  },
+  {
+   "chapter": 257,
+   "label": "Chapter 257",
+   "people": [],
+   "words": 239,
+   "passages": [
+    "Why Do People Shake Hands With the Right Hand?"
+   ]
+  },
+  {
+   "chapter": 258,
+   "label": "Chapter 258",
+   "people": [],
+   "words": 284,
+   "passages": [
+    "In the days of the Roman gladiators, before a duel with swords, it became the custom of each of the participants to drink a glass of wine before fighting."
+   ]
+  },
+  {
+   "chapter": 259,
+   "label": "Chapter 259",
+   "people": [],
+   "words": 373,
+   "passages": [
+    "To live by breathing the air we find on or above the land, it is necessary to have lungs and fishes do not have lungs."
+   ]
+  },
+  {
+   "chapter": 260,
+   "label": "Chapter 260",
+   "people": [],
+   "words": 246,
+   "passages": [
+    "Of course, you at once cause several other questions as soon as you ask this one such as the following: Does the water in front of him move out of the way and then close in behind him?"
+   ]
+  },
+  {
+   "chapter": 261,
+   "label": "Chapter 261",
+   "people": [],
+   "words": 196,
+   "passages": [
+    "In order that the eggs so left alone may have a better chance of not being discovered, nature has arranged matters so that the eggs take the color very much of the surroundings in which they are laid."
+   ]
+  },
+  {
+   "chapter": 262,
+   "label": "Chapter 262",
+   "people": [],
+   "words": 142,
+   "passages": [
+    "Why Does a Hen Cackle After Laying an Egg?"
+   ]
+  },
+  {
+   "chapter": 263,
+   "label": "Chapter 263",
+   "people": [],
+   "words": 164,
+   "passages": [
+    "The reason that water runs of a duck’s back, is that the feathers of ducks are oily and, as water and oil will not mix, the water runs off instead of soaking in."
+   ]
+  },
+  {
+   "chapter": 264,
+   "label": "Chapter 264",
+   "people": [],
+   "words": 1299,
+   "passages": [
+    "At this point “recarburizers” (consisting of Ferro-Manganese, Ferro-Silicon, and pig-iron, or coal) are added to get the required composition.",
+    "Crane Carrying Ingot and Soaking Pit Furnaces.",
+    "The blooming mill derives its name from the fact that after an ingot is rolled in same it is no longer called an ingot, but a bloom."
    ]
   },
   {
@@ -404,6 +2779,76 @@
      "from": 265,
      "from_label": "Chapter 265"
     }
+   ],
+   "words": 272,
+   "passages": [
+    "The Phrygian bonnet was an elevated cap without a brim, the apex turned over in front."
+   ],
+   "mentions": [
+    "Greeks"
+   ]
+  },
+  {
+   "chapter": 266,
+   "label": "Chapter 266",
+   "people": [],
+   "words": 179,
+   "passages": [
+    "The hottest regions on earth is said to be along the Persian Gulf, where little or no rain falls."
+   ]
+  },
+  {
+   "chapter": 267,
+   "label": "Chapter 267",
+   "people": [],
+   "words": 143,
+   "passages": [
+    "It is used extensively for industrial purposes and is derived from the elephant, walrus, hippopotamus, narwhal, and some other animals."
+   ]
+  },
+  {
+   "chapter": 268,
+   "label": "Chapter 268",
+   "people": [],
+   "words": 344,
+   "passages": [
+    "The present system of trial by jury is the result of a gradual growth under the English Common Law."
+   ]
+  },
+  {
+   "chapter": 269,
+   "label": "Chapter 269",
+   "people": [],
+   "words": 349,
+   "passages": [
+    "Certain movements on the part of the animal creation before a change of weather appear to indicate a reasoning faculty."
+   ]
+  },
+  {
+   "chapter": 270,
+   "label": "Chapter 270",
+   "people": [],
+   "words": 285,
+   "passages": [
+    "Goff, a wealthy American, has in his hall an old-fashioned clock, which, so long as the house is occupied, never runs down."
+   ]
+  },
+  {
+   "chapter": 271,
+   "label": "Chapter 271",
+   "people": [],
+   "words": 205,
+   "passages": [
+    "Plants, like animals, breathe the air; plants breathe through their leaves and stems just as animals do by means of their respiratory organs."
+   ]
+  },
+  {
+   "chapter": 272,
+   "label": "Chapter 272",
+   "people": [],
+   "words": 165,
+   "passages": [
+    "What Depth of Snow Is Equivalent to an Inch of Rain?"
    ]
   },
   {
@@ -417,6 +2862,139 @@
      "from": 273,
      "from_label": "Chapter 273"
     }
+   ],
+   "words": 285,
+   "passages": [
+    "Ball, in one of his lectures mentioned a photograph which had been obtained by Mr. Isaac Roberts representing a small part of the constellation of the Swan."
+   ]
+  },
+  {
+   "chapter": 274,
+   "label": "Chapter 274",
+   "people": [],
+   "words": 200,
+   "passages": [
+    "The simplest method of determining the number of vibrations of a sound is by means of Savart’s apparatus."
+   ]
+  },
+  {
+   "chapter": 275,
+   "label": "Chapter 275",
+   "people": [],
+   "words": 271,
+   "passages": [
+    "It takes about two-fifths of a second to call to mind the country in which a well-known town is situated, or the language in which a familiar author wrote."
+   ]
+  },
+  {
+   "chapter": 276,
+   "label": "Chapter 276",
+   "people": [],
+   "words": 283,
+   "passages": [
+    "In San Francisco, encircled by a circus tent of ample dimensions, is a section of the largest tree in the world—exceeding the diameter of the famous tree of Calaveras by five feet."
+   ]
+  },
+  {
+   "chapter": 277,
+   "label": "Chapter 277",
+   "people": [],
+   "words": 69,
+   "passages": [
+    "Where Did the Term Yankees Originate? This is a word said to be a corruption of Yengees, the Indian pronunciation of English,…"
+   ]
+  },
+  {
+   "chapter": 278,
+   "label": "Chapter 278",
+   "people": [],
+   "words": 131,
+   "passages": [
+    "It is, perhaps, generally known that enveloping the earth is a layer of air fifty or more miles in thickness."
+   ]
+  },
+  {
+   "chapter": 279,
+   "label": "Chapter 279",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "As soon as the stomach is then called upon to supply more blood-making material, it goes to work on what is in the stomach and begins mixing things."
+   ]
+  },
+  {
+   "chapter": 280,
+   "label": "Chapter 280",
+   "people": [],
+   "words": 158,
+   "passages": [
+    "Thirst is a sensation of dryness and heat which is generally communicated to us through the tongue and throat."
+   ]
+  },
+  {
+   "chapter": 281,
+   "label": "Chapter 281",
+   "people": [],
+   "words": 503,
+   "passages": [
+    "Pain is the result of an injury to some part of our bodies, or a disturbed condition—a change from the normal condition.",
+    "If the stomach could always digest everything or any amount of stuff you put in it, you would not have a stomach pain."
+   ]
+  },
+  {
+   "chapter": 282,
+   "label": "Chapter 282",
+   "people": [],
+   "words": 174,
+   "passages": [
+    "On land it is where the earth and sky appear to meet, and on water it is where sky and water appear to meet."
+   ]
+  },
+  {
+   "chapter": 283,
+   "label": "Chapter 283",
+   "people": [],
+   "words": 309,
+   "passages": [
+    "The actual distance of the horizon away from us depends altogether upon the height above the sea level from which we are looking as far as we can."
+   ]
+  },
+  {
+   "chapter": 284,
+   "label": "Chapter 284",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "Why Can We See Farther When We Are Up High?"
+   ]
+  },
+  {
+   "chapter": 285,
+   "label": "Chapter 285",
+   "people": [],
+   "words": 142,
+   "passages": [
+    "We know that he has been boiled and we know that he goes into the boiling water green and comes out red."
+   ]
+  },
+  {
+   "chapter": 286,
+   "label": "Chapter 286",
+   "people": [],
+   "words": 175,
+   "passages": [
+    "Death is one of the things that must occur if we are to continue to have more life."
+   ]
+  },
+  {
+   "chapter": 287,
+   "label": "Chapter 287",
+   "people": [],
+   "words": 2267,
+   "passages": [
+    "Commercial plate glass was first made in France somewhat more than two hundred years ago; although glass in one form or another has been in use for many centuries.",
+    "These materials are sand, emery, natural sandstone imported from England, pumice and rouge.",
+    "In some European countries stringent laws were enacted, stipulating that men should work only a certain number of hours."
    ]
   },
   {
@@ -430,6 +3008,149 @@
      "from": 288,
      "from_label": "Chapter 288"
     }
+   ],
+   "words": 490,
+   "passages": [
+    "The explanation follows: All the light we have is sunlight, which is pure white light.",
+    "This fact brings up a question which you have not asked, but which would come naturally as the result of your first."
+   ]
+  },
+  {
+   "chapter": 289,
+   "label": "Chapter 289",
+   "people": [],
+   "words": 329,
+   "passages": [
+    "But when the sun is setting the light has a greater distance to travel through the belt of air which surrounds the earth than when it is high up over our heads."
+   ]
+  },
+  {
+   "chapter": 290,
+   "label": "Chapter 290",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "The rainbow is made by reflection of the rays of sunlight through drops of water in the air, but you can never see a rainbow unless you are between it and the sun."
+   ]
+  },
+  {
+   "chapter": 291,
+   "label": "Chapter 291",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "Of course, if any of the drops of water touched the ground they would cease to be raindrops and, therefore, could not reflect the rays of the sunlight."
+   ]
+  },
+  {
+   "chapter": 292,
+   "label": "Chapter 292",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "What Causes the Different Colors of the Rainbow?"
+   ]
+  },
+  {
+   "chapter": 293,
+   "label": "Chapter 293",
+   "people": [],
+   "words": 114,
+   "passages": [
+    "This is due to the fact that when the hills look blue you are looking at them at a distance, and there is a long stretch of air between you and the hills."
+   ]
+  },
+  {
+   "chapter": 294,
+   "label": "Chapter 294",
+   "people": [],
+   "words": 258,
+   "passages": [
+    "In most museums can be seen such meteorites that have been dug up after striking the earth."
+   ]
+  },
+  {
+   "chapter": 295,
+   "label": "Chapter 295",
+   "people": [],
+   "words": 136,
+   "passages": [
+    "No, the sky can never fall down, because it is not made of the kind of things that fall."
+   ]
+  },
+  {
+   "chapter": 296,
+   "label": "Chapter 296",
+   "people": [],
+   "words": 78,
+   "passages": [
+    "The “Galaxy,” or “Milky Way,” as it is popularly called, is a luminous circle extending completely around the heavens."
+   ]
+  },
+  {
+   "chapter": 297,
+   "label": "Chapter 297",
+   "people": [],
+   "words": 175,
+   "passages": [
+    "The stars in the group are so numerous that they present to the naked eye a whiteness like a stream of milk."
+   ]
+  },
+  {
+   "chapter": 298,
+   "label": "Chapter 298",
+   "people": [],
+   "words": 226,
+   "passages": [
+    "Why Don’t the Stars Shine in the Day-time?"
+   ]
+  },
+  {
+   "chapter": 299,
+   "label": "Chapter 299",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "Space surrounds all earths, planets, suns, and extends for an infinite distance beyond each of them in all directions."
+   ]
+  },
+  {
+   "chapter": 300,
+   "label": "Chapter 300",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "When engines came into use they replaced the horses because they were capable of developing many times the power of the horse."
+   ]
+  },
+  {
+   "chapter": 301,
+   "label": "Chapter 301",
+   "people": [],
+   "words": 1328,
+   "passages": [
+    "The hydrogen and oxygen which constituted the greater part of the plant substance was driven off and the carbon left behind.",
+    "The coal formed later is very different in composition and is called bituminous or soft coal.",
+    "The formation of lignite has been observed in the timbers of some old mines in Europe."
+   ]
+  },
+  {
+   "chapter": 302,
+   "label": "Chapter 302",
+   "people": [],
+   "words": 108,
+   "passages": [
+    "Why Does Firedamp Explode in a Safety Lamp Without Producing an Explosion of the Gas With Which the Lamp Is Surrounded?"
+   ]
+  },
+  {
+   "chapter": 303,
+   "label": "Chapter 303",
+   "people": [],
+   "words": 477,
+   "passages": [
+    "Are There Any Conditions Under Which it Would Not Be Safe to Use a Safety Lamp?",
+    "The above is a modern lamp similar to a bonnetted Clanny lamp."
    ]
   },
   {
@@ -443,6 +3164,169 @@
      "from": 304,
      "from_label": "Chapter 304"
     }
+   ],
+   "words": 743,
+   "passages": [
+    "This was extremely dangerous work which, in the Middle Ages, was generally done by a criminal, in order that he might atone for his crimes, or by a penitent for the benefit of mankind.",
+    "The lamp proved to be absolutely safe and was successfully introduced by the management of Herrington Mill pit mine."
+   ]
+  },
+  {
+   "chapter": 305,
+   "label": "Chapter 305",
+   "people": [],
+   "words": 80,
+   "passages": [
+    "Some of the properties by which we distinguish metals are the following: They are solid and not transparent; they have luster and are heavy."
+   ]
+  },
+  {
+   "chapter": 306,
+   "label": "Chapter 306",
+   "people": [],
+   "words": 655,
+   "passages": [
+    "It is generally found compounded with carbon and other substances, and we obtain pure iron by burning these other substances out of the compound.",
+    "The process by which pig-iron is changed into wrought-iron is called puddling ."
+   ]
+  },
+  {
+   "chapter": 307,
+   "label": "Chapter 307",
+   "people": [],
+   "words": 240,
+   "passages": [
+    "The gold coins of the United States are made of nine parts of gold to one of copper."
+   ]
+  },
+  {
+   "chapter": 308,
+   "label": "Chapter 308",
+   "people": [],
+   "words": 179,
+   "passages": [
+    "What Do We Mean By 18-Carat Fine? We often hear people in speaking of their watches say, “It is an 18-carat case.”…"
+   ]
+  },
+  {
+   "chapter": 309,
+   "label": "Chapter 309",
+   "people": [],
+   "words": 197,
+   "passages": [
+    "It ranks below gold as a precious metal for use in making ornaments and is not so costly, because there is a great deal more of it to be found in the world."
+   ]
+  },
+  {
+   "chapter": 310,
+   "label": "Chapter 310",
+   "people": [],
+   "words": 224,
+   "passages": [
+    "One of the characteristics which distinguishes copper is its color—a peculiar red."
+   ]
+  },
+  {
+   "chapter": 311,
+   "label": "Chapter 311",
+   "people": [],
+   "words": 267,
+   "passages": [
+    "The process of making white lead for paint is quite interesting and pictures of it are shown in “ The Story In a Can of Paint ” in another part of “The Book of Wonders.”"
+   ]
+  },
+  {
+   "chapter": 312,
+   "label": "Chapter 312",
+   "people": [],
+   "words": 140,
+   "passages": [
+    "It is also inferior in many ways to the others in this group of elements, but is tougher than lead and will make a better wire, though not a really good one."
+   ]
+  },
+  {
+   "chapter": 313,
+   "label": "Chapter 313",
+   "people": [],
+   "words": 335,
+   "passages": [
+    "Gravitation is the result of the attraction which every body, no matter what its size, has for every other body."
+   ]
+  },
+  {
+   "chapter": 314,
+   "label": "Chapter 314",
+   "people": [],
+   "words": 182,
+   "passages": [
+    "Specific gravity is the ratio of weight of a given bulk of any substance to that of a standard substance."
+   ]
+  },
+  {
+   "chapter": 315,
+   "label": "Chapter 315",
+   "people": [],
+   "words": 295,
+   "passages": [
+    "We do not really see stars, of course, when we are hit on the eye or when we fall in such a way as to bump the front of our heads."
+   ]
+  },
+  {
+   "chapter": 316,
+   "label": "Chapter 316",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "We never dreamed that the great story of Jules Verne would be realized in the little but very destructive ships of war which can be seen to-day in the naval ports of the nations of the world."
+   ]
+  },
+  {
+   "chapter": 317,
+   "label": "Chapter 317",
+   "people": [],
+   "words": 1317,
+   "passages": [
+    "How Does the Submarine Get Down Under the Surface?",
+    "The largest, fastest submarine in the United States and the most powerfully armed submarine torpedo boat in the world.",
+    "In the larger type boats the steersman also has a periscope which enables him to see what is going on above the surface."
+   ]
+  },
+  {
+   "chapter": 318,
+   "label": "Chapter 318",
+   "people": [],
+   "words": 1101,
+   "passages": [
+    "This has been attempted before, but it has been found very difficult to obtain an annular lens mirror which would project the image down the periscope tube without distortion.",
+    "The lens mirror is shown in section at A in Fig. 1.",
+    "With the eyepiece at the right or at the left he sees objects at the right or left, respectively, of the submarine."
+   ]
+  },
+  {
+   "chapter": 319,
+   "label": "Chapter 319",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "The accidents which submarine vessels must guard against are as follows: collision, foundering, explosions and asphyxiation."
+   ]
+  },
+  {
+   "chapter": 320,
+   "label": "Chapter 320",
+   "people": [],
+   "words": 201,
+   "passages": [
+    "This gas is a heavy gas and so goes to the bottom of the vessel, where it is not so easily detected as a gas which rises."
+   ]
+  },
+  {
+   "chapter": 321,
+   "label": "Chapter 321",
+   "people": [],
+   "words": 408,
+   "passages": [
+    "When submarines first came into practical use, it was found a good idea to take a number of little white mice down with the vessel to warn all if the air began to become impure."
    ]
   },
   {
@@ -486,6 +3370,94 @@
      "from": 322,
      "from_label": "Chapter 322"
     }
+   ],
+   "words": 2380,
+   "passages": [
+    "Skippers were so badly frightened that they slipped their cables and went down to Sandy Hook.",
+    "After several years of unsuccessful efforts in France to get his plans adopted, Fulton finally went over to England and interested William Pitt, then chancellor, in his schemes.",
+    "Mr. Lake then received orders from the Russian and other Governments for a number of additional boats of the even keel type, to be controlled by hydroplanes."
+   ],
+   "mentions": [
+    "Civil War"
+   ]
+  },
+  {
+   "chapter": 323,
+   "label": "Chapter 323",
+   "people": [],
+   "words": 291,
+   "passages": [
+    "Recovering Cargo or Submerged Objects Without the Aid of Divers."
+   ]
+  },
+  {
+   "chapter": 324,
+   "label": "Chapter 324",
+   "people": [],
+   "words": 562,
+   "passages": [
+    "From this peculiarity, combined with its pleasant softness, arises the value of the sponge for the purposes to which it is applied.",
+    "In the Bahama Islands and along the coast of Florida, the breeding time of many sponges covers the period from mid-summer on through early Autumn."
+   ]
+  },
+  {
+   "chapter": 325,
+   "label": "Chapter 325",
+   "people": [],
+   "words": 144,
+   "passages": [
+    "In their growth, some sponges assume a determinate figure or at least one whose variations are confined within certain limits."
+   ]
+  },
+  {
+   "chapter": 326,
+   "label": "Chapter 326",
+   "people": [],
+   "words": 408,
+   "passages": [
+    "The finest sponges come from the East, but one of the American species, the so-called “sheep’s wool,” stands high in favor."
+   ]
+  },
+  {
+   "chapter": 327,
+   "label": "Chapter 327",
+   "people": [],
+   "words": 473,
+   "passages": [
+    "In the past quarter-century the sponge-fishery of the Florida coast has grown remarkably.",
+    "After drying, the hold of the large vessel is loaded to the utmost with the product and the voyage to Key West is made."
+   ]
+  },
+  {
+   "chapter": 328,
+   "label": "Chapter 328",
+   "people": [],
+   "words": 205,
+   "passages": [
+    "To make good bread from the dough it is necessary to ferment the sugar which is in the ingredients from which it is made."
+   ]
+  },
+  {
+   "chapter": 329,
+   "label": "Chapter 329",
+   "people": [],
+   "words": 111,
+   "passages": [
+    "Yeast is a living plant that is used for the purpose of causing fermentation."
+   ]
+  },
+  {
+   "chapter": 330,
+   "label": "Chapter 330",
+   "people": [],
+   "words": 1257,
+   "passages": [
+    "Prometheus, brother of Atlas, the god who supported the world on his shoulders, determined that the use of fire should be given to the people.",
+    "The early Greeks found out how to catch the rays of the sun on a burning-glass and produce fire; the Romans achieved the same results through the use of mirrors.",
+    "When man had learned to make a fire he was free to move and live anywhere and, therefore, people began to cover more territory."
+   ],
+   "mentions": [
+    "Greeks"
    ]
   },
   {
@@ -506,6 +3478,38 @@
      "from": 331,
      "from_label": "Chapter 331"
     }
+   ],
+   "words": 610,
+   "passages": [
+    "It might help the world to realize how much it owes to the inventors of the Lucifer Match, were it possible to cut off the supply of these magic fire producers for only one brief day.",
+    "At the present writing, in America the consumption of matches amounts to over a billion of matches a day."
+   ]
+  },
+  {
+   "chapter": 332,
+   "label": "Chapter 332",
+   "people": [],
+   "words": 322,
+   "passages": [
+    "These boxes are kept continually shaking, to that no spaces are left and the matches fill them completely."
+   ]
+  },
+  {
+   "chapter": 333,
+   "label": "Chapter 333",
+   "people": [],
+   "words": 223,
+   "passages": [
+    "The machines for making the wooden box which contain the matches are in themselves wonderful."
+   ]
+  },
+  {
+   "chapter": 334,
+   "label": "Chapter 334",
+   "people": [],
+   "words": 291,
+   "passages": [
+    "It would be unconstitutional to absolutely prohibit the manufacture of white phosphorus matches, but the Hughes-Esch bill obtains the same result, viz.: absolute prohibition by means of excessive taxation."
    ]
   },
   {
@@ -519,6 +3523,13 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 152,
+   "passages": [
+    "Those old Egyptian tombs, which have unlocked many mysteries, held lamps, and through them evidence of ancient burial customs."
+   ],
+   "mentions": [
+    "Greeks"
    ]
   },
   {
@@ -532,6 +3543,28 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 186,
+   "passages": [
+    "Gregory, interpreting its significance for the Christian, says that departed souls, having walked here as the children of light, now walk with God in the light of the living."
+   ]
+  },
+  {
+   "chapter": 337,
+   "label": "Chapter 337",
+   "people": [],
+   "words": 206,
+   "passages": [
+    "Many and beautiful examples of these ancient lamps have been unearthed from the ruins of Herculaneum and Pompeii."
+   ]
+  },
+  {
+   "chapter": 338,
+   "label": "Chapter 338",
+   "people": [],
+   "words": 198,
+   "passages": [
+    "Even Rome, at the height of her luxury and beauty, rarely exhibited more than one or two lanterns in her streets."
    ]
   },
   {
@@ -552,6 +3585,71 @@
      "from": 339,
      "from_label": "Chapter 339"
     }
+   ],
+   "words": 740,
+   "passages": [
+    "In the Middle Ages wax candles provided the usual means of illumination, and these were made, not by common craftsmen, but by monks, or by the servants of the rich.",
+    "A Belgium chemist, Van Helmont, coined the word “gas” in the first half of the seventeenth century."
+   ],
+   "mentions": [
+    "Frenchman"
+   ]
+  },
+  {
+   "chapter": 340,
+   "label": "Chapter 340",
+   "people": [],
+   "words": 309,
+   "passages": [
+    "One of the first great structures to be lighted by gas was Westminster Bridge in London, and great crowds gathered to watch the burning jets nightly."
+   ]
+  },
+  {
+   "chapter": 341,
+   "label": "Chapter 341",
+   "people": [],
+   "words": 696,
+   "passages": [
+    "Now, then, you will remember that water is a mixture of oxygen and hydrogen, and that when hydrogen is burned in the air, water is formed.",
+    "Almost pure carbon can easily be obtained by heating a piece of wood, in a covered utensil, until it is turned into charcoal."
+   ]
+  },
+  {
+   "chapter": 342,
+   "label": "Chapter 342",
+   "people": [],
+   "words": 104,
+   "passages": [
+    "The part of the coal that is left consists largely of carbon and is what we call coke."
+   ]
+  },
+  {
+   "chapter": 343,
+   "label": "Chapter 343",
+   "people": [],
+   "words": 1253,
+   "passages": [
+    "These receptacles are called the scrubbers, and they take out of the gas the last traces of tar and some of the other compounds found present.",
+    "The light-giving quality of the gas is found in the compounds of carbon and hydrogen.",
+    "Attention was directed to it a few years ago by the discovery of a substance called calcium carbide."
+   ]
+  },
+  {
+   "chapter": 344,
+   "label": "Chapter 344",
+   "people": [],
+   "words": 371,
+   "passages": [
+    "Mazda is a trade name given to all metal filament lamps made by the prominent American lamp manufacturers."
+   ]
+  },
+  {
+   "chapter": 345,
+   "label": "Chapter 345",
+   "people": [],
+   "words": 241,
+   "passages": [
+    "In this form of light the carbons are not enclosed in a space from which air is excluded, consequently there is some destruction of the carbon."
    ]
   },
   {
@@ -567,6 +3665,83 @@
      "from": 346,
      "from_label": "Chapter 346"
     }
+   ],
+   "words": 372,
+   "passages": [
+    "For want of a better name to give to a disturbance which was not well understood, Roentgen called his discovery the X-Ray, but it is now frequently called in his honor the Roentgen ray."
+   ]
+  },
+  {
+   "chapter": 347,
+   "label": "Chapter 347",
+   "people": [],
+   "words": 405,
+   "passages": [
+    "The first record of what we would call a fire department is also found in Rome."
+   ]
+  },
+  {
+   "chapter": 348,
+   "label": "Chapter 348",
+   "people": [],
+   "words": 529,
+   "passages": [
+    "Occasionally travellers have reported that people have been found who were unacquainted with either fire or cooking, but investigation has always proven these reports unauthentic.",
+    "Perhaps, therefore, Charles Lamb’s “Roast Pig” story, which we read with much laughter in our school readers, was quite accurate from a historical standpoint."
+   ]
+  },
+  {
+   "chapter": 349,
+   "label": "Chapter 349",
+   "people": [],
+   "words": 286,
+   "passages": [
+    "The smaller the hole through the glass tube, the higher the water will rise."
+   ]
+  },
+  {
+   "chapter": 350,
+   "label": "Chapter 350",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "Why Is the Right Hand Stronger Than the Left?"
+   ]
+  },
+  {
+   "chapter": 351,
+   "label": "Chapter 351",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "Why Do My Muscles Get Sore When I Play Ball In the Spring?"
+   ]
+  },
+  {
+   "chapter": 352,
+   "label": "Chapter 352",
+   "people": [],
+   "words": 225,
+   "passages": [
+    "It stood for the brass basin which the barber used to prepare lather for shaving customers."
+   ]
+  },
+  {
+   "chapter": 353,
+   "label": "Chapter 353",
+   "people": [],
+   "words": 245,
+   "passages": [
+    "This made the stars and stripes again equal and it was the plan to add a new stripe and a new star for each new state admitted to the Union."
+   ]
+  },
+  {
+   "chapter": 354,
+   "label": "Chapter 354",
+   "people": [],
+   "words": 114,
+   "passages": [
+    "It was discharged by turning a crank and would shoot in proportion to the rapidity with which the crank was turned."
    ]
   },
   {
@@ -580,6 +3755,55 @@
      "from": 355,
      "from_label": "Chapter 355"
     }
+   ],
+   "words": 187,
+   "passages": [
+    "Tobias Hobson was a livery stable keeper at Cambridge, England, during the reign of King Charles I."
+   ]
+  },
+  {
+   "chapter": 356,
+   "label": "Chapter 356",
+   "people": [],
+   "words": 152,
+   "passages": [
+    "The word originated in an old custom quite common among newly married couples among the ancient Teutons of drinking a kind of wine made from honey during the first thirty days after being married."
+   ]
+  },
+  {
+   "chapter": 357,
+   "label": "Chapter 357",
+   "people": [],
+   "words": 154,
+   "passages": [
+    "Why Is a Horseshoe Said to Bring Good Luck?"
+   ]
+  },
+  {
+   "chapter": 358,
+   "label": "Chapter 358",
+   "people": [],
+   "words": 228,
+   "passages": [
+    "There are said to be more than two million little openings in the skins of our bodies to serve as outlets for an equal number of sweat glands."
+   ]
+  },
+  {
+   "chapter": 359,
+   "label": "Chapter 359",
+   "people": [],
+   "words": 216,
+   "passages": [
+    "Many investigators hold to the belief that a man named Bolsover was the first to “kick the bucket” literally and that the expression came from the manner of his death."
+   ]
+  },
+  {
+   "chapter": 360,
+   "label": "Chapter 360",
+   "people": [],
+   "words": 179,
+   "passages": [
+    "Almost one-half the whole number of newspapers published in the world are published in the United States and Canada."
    ]
   },
   {
@@ -593,6 +3817,48 @@
      "from": 361,
      "from_label": "Chapter 361"
     }
+   ],
+   "words": 263,
+   "passages": [
+    "Mr. Hanway is said to be the first man who walked in the streets of London with an open umbrella over his head to keep off the rain."
+   ]
+  },
+  {
+   "chapter": 362,
+   "label": "Chapter 362",
+   "people": [],
+   "words": 307,
+   "passages": [
+    "Definitions will be found to be merely explanations of the sense in which we use the word in matters of practical life."
+   ]
+  },
+  {
+   "chapter": 363,
+   "label": "Chapter 363",
+   "people": [],
+   "words": 512,
+   "passages": [
+    "Note, further, that references are to “hours”; so it is evident that in New Testament times they did not need smaller subdivisions.",
+    "Hotels in Constantinople often show two clocks, one of them to our twelve o’clock noon system."
+   ]
+  },
+  {
+   "chapter": 364,
+   "label": "Chapter 364",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "The Sun-dial is only an improvement on the stick which cast a shadow which enabled man to tell the time of day at any hour."
+   ]
+  },
+  {
+   "chapter": 365,
+   "label": "Chapter 365",
+   "people": [],
+   "words": 886,
+   "passages": [
+    "This becomes extremely interesting when we find that in India there still remains an immense dial built with steps instead of hour lines.",
+    "The necessity for time during the night, as man’s life became a little more complicated, necessitated the invention of time machines."
    ]
   },
   {
@@ -606,6 +3872,276 @@
      "from": 366,
      "from_label": "Chapter 366"
     }
+   ],
+   "words": 2244,
+   "passages": [
+    "The Water-clock consisted of a large vessel filled with water, on the surface of which was placed a smaller vessel, really a gong, with a hole in the bottom.",
+    "Commencing at the top jar each one drops into the next downward until the water reaches the solid bottom jar.",
+    "Public clocks may still be seen in Europe with only one hand."
+   ]
+  },
+  {
+   "chapter": 367,
+   "label": "Chapter 367",
+   "people": [],
+   "words": 139,
+   "passages": [
+    "To understand this subject we must first appreciate that a day as we think of it is a division of time made by man for the purpose of his own reckoning."
+   ]
+  },
+  {
+   "chapter": 368,
+   "label": "Chapter 368",
+   "people": [],
+   "words": 724,
+   "passages": [
+    "How Much of the Earth Does the Sun Shine on at One Time?",
+    "When you have turned the orange half way round the part that was formerly dark is now lighted up and the other part is now dark."
+   ]
+  },
+  {
+   "chapter": 369,
+   "label": "Chapter 369",
+   "people": [],
+   "words": 298,
+   "passages": [
+    "The first zone takes in everything on a straight north and south line east of Pittsburg, and is called Eastern time."
+   ]
+  },
+  {
+   "chapter": 370,
+   "label": "Chapter 370",
+   "people": [],
+   "words": 227,
+   "passages": [
+    "Thus he could spend all of Sunday travelling toward the International Day Line, as this is called, and after crossing it spend another Sunday, which would be the next day, going away from it."
+   ]
+  },
+  {
+   "chapter": 371,
+   "label": "Chapter 371",
+   "people": [],
+   "words": 128,
+   "passages": [
+    "The first and most important reason to us is that the application of heat to food makes it more easy to digest."
+   ]
+  },
+  {
+   "chapter": 372,
+   "label": "Chapter 372",
+   "people": [],
+   "words": 430,
+   "passages": [
+    "A Bottom Plate. —The under side of the magnet is closed by a very tough and hard non-magnetic steel plate, in order to protect the coil.",
+    "This renders the magnet absolutely fireproof, eliminating all danger of short circuiting of the coil."
+   ]
+  },
+  {
+   "chapter": 373,
+   "label": "Chapter 373",
+   "people": [],
+   "words": 807,
+   "passages": [
+    "The name magnet comes from the name of the mineral magnetite and this in turn derived its name from the fact that it was first discovered in Magnesia.",
+    "The magnet is attached to the arm of a crane by the loop in the center and when the magnet then comes in contact with any kind of iron or steel it lifts it as soon as the current is turned on."
+   ]
+  },
+  {
+   "chapter": 374,
+   "label": "Chapter 374",
+   "people": [],
+   "words": 2016,
+   "passages": [
+    "Some simple experiments will be found instructive and interesting.",
+    "Substances over which electricity flows readily are called conductors of electricity.",
+    "It has the decided advantage, however, of being easily separated into two parts."
+   ]
+  },
+  {
+   "chapter": 375,
+   "label": "Chapter 375",
+   "people": [],
+   "words": 617,
+   "passages": [
+    "One of the commonest forms of condenser is the Leyden jar, which is so named because it was invented at Leyden, in Holland.",
+    "When a Leyden jar is disconnected from the electrical machine, two opposite charges of electricity are present on it, one inside and the other on the outside."
+   ]
+  },
+  {
+   "chapter": 376,
+   "label": "Chapter 376",
+   "people": [],
+   "words": 227,
+   "passages": [
+    "You have been told how they may be produced, what some of their leading properties are, and what effects they produce, when they are discharged."
+   ]
+  },
+  {
+   "chapter": 377,
+   "label": "Chapter 377",
+   "people": [],
+   "words": 1854,
+   "passages": [
+    "When this has been done, a current of electricity will be sent up along the wire and through the water between the two strips of zinc and copper.",
+    "The other element, upon which the exciting fluid may have no action, is called the negative element.",
+    "Besides electro-magnets there are others, which are called permanent magnets."
+   ]
+  },
+  {
+   "chapter": 378,
+   "label": "Chapter 378",
+   "people": [],
+   "words": 73,
+   "passages": [
+    "Primarily it is for the sole purpose of enabling him to help defend the hive from his enemies."
+   ]
+  },
+  {
+   "chapter": 379,
+   "label": "Chapter 379",
+   "people": [],
+   "words": 205,
+   "passages": [
+    "When a colony becomes overstocked, a new colony is sent out to establish a new hive under the direction of a queen bee."
+   ]
+  },
+  {
+   "chapter": 380,
+   "label": "Chapter 380",
+   "people": [],
+   "words": 810,
+   "passages": [
+    "The “Britannic” on the ways at Belfast (Harland & Wolff’s).",
+    "There is a fully equipped Gymnasium, a children’s Play Room for the younger passengers, a Squash Racquet Court, a Swimming Pool with sea-water, and the Turkish Bath establishment."
+   ]
+  },
+  {
+   "chapter": 381,
+   "label": "Chapter 381",
+   "people": [],
+   "words": 160,
+   "passages": [
+    "The word used in describing these tiny particles in any substance, water, sugar, sand, salt or anything else is molecule."
+   ]
+  },
+  {
+   "chapter": 382,
+   "label": "Chapter 382",
+   "people": [],
+   "words": 107,
+   "passages": [
+    "The word molecule means “smallest mass,” which indicates the very smallest division that can be made of any substance without destroying its identity."
+   ]
+  },
+  {
+   "chapter": 383,
+   "label": "Chapter 383",
+   "people": [],
+   "words": 107,
+   "passages": [
+    "How Do We Know a Thing Is Solid, Liquid or Gas?"
+   ]
+  },
+  {
+   "chapter": 384,
+   "label": "Chapter 384",
+   "people": [],
+   "words": 369,
+   "passages": [
+    "An eminent scientist, Sir William Thomson, has given us probably the nearest approach to a correct way of saying something of the size of a molecule."
+   ],
+   "mentions": [
+    "Sir William Thomson"
+   ]
+  },
+  {
+   "chapter": 385,
+   "label": "Chapter 385",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "An element is any substance whose molecules cannot be broken up and made to form other substances."
+   ]
+  },
+  {
+   "chapter": 386,
+   "label": "Chapter 386",
+   "people": [],
+   "words": 237,
+   "passages": [
+    "Hydrogen is not found free in the air except in small quantities like oxygen and nitrogen and is, therefore, secured by separating compounds by known methods."
+   ]
+  },
+  {
+   "chapter": 387,
+   "label": "Chapter 387",
+   "people": [],
+   "words": 348,
+   "passages": [
+    "It is an elementary substance in the form of a gas which is found free in the air."
+   ]
+  },
+  {
+   "chapter": 388,
+   "label": "Chapter 388",
+   "people": [],
+   "words": 286,
+   "passages": [
+    "The nitrogen which the body uses is valuable to the body only when found in a compound."
+   ]
+  },
+  {
+   "chapter": 389,
+   "label": "Chapter 389",
+   "people": [],
+   "words": 323,
+   "passages": [
+    "Why Are Some Things Transparent and Others Not?"
+   ]
+  },
+  {
+   "chapter": 390,
+   "label": "Chapter 390",
+   "people": [],
+   "words": 373,
+   "passages": [
+    "The moisture which the sun takes into the air from the ocean is eventually turned back to the earth again in the form of rain."
+   ]
+  },
+  {
+   "chapter": 391,
+   "label": "Chapter 391",
+   "people": [],
+   "words": 160,
+   "passages": [
+    "The blood in our body contains about the same proportion of salt as the water in the ocean normally."
+   ]
+  },
+  {
+   "chapter": 392,
+   "label": "Chapter 392",
+   "people": [],
+   "words": 367,
+   "passages": [
+    "Many things which were at one time thought by our wisest men to be elements were later found to be compounds of other substances."
+   ]
+  },
+  {
+   "chapter": 393,
+   "label": "Chapter 393",
+   "people": [],
+   "words": 89,
+   "passages": [
+    "The fibers which lay in the tissue under the outside skin help to hold the skin firm."
+   ]
+  },
+  {
+   "chapter": 394,
+   "label": "Chapter 394",
+   "people": [],
+   "words": 366,
+   "passages": [
+    "Fear of the dark, however, cannot be said to be entirely natural."
    ]
   },
   {
@@ -619,6 +4155,143 @@
      "from": 395,
      "from_label": "Chapter 395"
     }
+   ],
+   "words": 3019,
+   "passages": [
+    "The bales are first opened up—in the case of Manila this means cutting the straw matting put on to protect the fiber in shipment.",
+    "At this point hard fibers—Manila, Sisal and New Zealand—are usually oiled to soften them and to make them more workable for the operations that follow.",
+    "Pure Manila rope is the very best and the most satisfactory for all around use."
+   ],
+   "mentions": [
+    "Egyptians"
+   ]
+  },
+  {
+   "chapter": 396,
+   "label": "Chapter 396",
+   "people": [],
+   "words": 415,
+   "passages": [
+    "It is such a gradual passing into unconsciousness that you can hardly ever tell where you left off reading."
+   ]
+  },
+  {
+   "chapter": 397,
+   "label": "Chapter 397",
+   "people": [],
+   "words": 303,
+   "passages": [
+    "Now then, when all of anyone of us is sleepy, we go into what is called a deep sleep and at such times only something out of the ordinary would awaken us."
+   ]
+  },
+  {
+   "chapter": 398,
+   "label": "Chapter 398",
+   "people": [],
+   "words": 161,
+   "passages": [
+    "They thought this because it was the only explanation they could think of for the dreams they had, since almost invariably the dream was about some other place."
+   ]
+  },
+  {
+   "chapter": 399,
+   "label": "Chapter 399",
+   "people": [],
+   "words": 198,
+   "passages": [
+    "Why Does It Seem When We Have Slept All Night That We Have Been Asleep Only a Minute?"
+   ]
+  },
+  {
+   "chapter": 400,
+   "label": "Chapter 400",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "Why Should We Not Sleep With the Moon Shining On Us?"
+   ]
+  },
+  {
+   "chapter": 401,
+   "label": "Chapter 401",
+   "people": [],
+   "words": 429,
+   "passages": [
+    "If all parts of the brain are actually asleep, it is said there can be no dreams."
+   ]
+  },
+  {
+   "chapter": 402,
+   "label": "Chapter 402",
+   "people": [],
+   "words": 149,
+   "passages": [
+    "Why Do We Know We Have Dreamed When We Wake Up?"
+   ]
+  },
+  {
+   "chapter": 403,
+   "label": "Chapter 403",
+   "people": [],
+   "words": 192,
+   "passages": [
+    "The latter word in one of its several meanings indicates an incubus or evil vision, and a dream of an evil vision involving fear or horror came to be termed a mare."
+   ]
+  },
+  {
+   "chapter": 404,
+   "label": "Chapter 404",
+   "people": [],
+   "words": 377,
+   "passages": [
+    "The idea of ghosts is the result of a mistake of the brain or an attempt to account for something of which we see the results, but have no actual knowledge."
+   ]
+  },
+  {
+   "chapter": 405,
+   "label": "Chapter 405",
+   "people": [],
+   "words": 184,
+   "passages": [
+    "Girls like dolls because they come into the world for the purpose of becoming mothers and the love which they display for dolls is the mother instinct which begins to show itself early in life."
+   ]
+  },
+  {
+   "chapter": 406,
+   "label": "Chapter 406",
+   "people": [],
+   "words": 230,
+   "passages": [
+    "The natural state of a watch spring is to be open flat and spread out to its full length."
+   ]
+  },
+  {
+   "chapter": 407,
+   "label": "Chapter 407",
+   "people": [],
+   "words": 76,
+   "passages": [
+    "This reduces the friction and keeps the axle and hub from becoming hot and expanding."
+   ]
+  },
+  {
+   "chapter": 408,
+   "label": "Chapter 408",
+   "people": [],
+   "words": 743,
+   "passages": [
+    "To begin at the beginning, we must start with the negative stock, or film on which the pictures are taken.",
+    "The director, or producer, of the play, being furnished with such a guide, proceeds to select the actors and actresses (called players) suitable for the parts and the filling of the cast."
+   ]
+  },
+  {
+   "chapter": 409,
+   "label": "Chapter 409",
+   "people": [],
+   "words": 769,
+   "passages": [
+    "Already it is felt in educational, religious, scientific, and industrial affairs.",
+    "These exhibition rooms are called, in the parlance of the studios, “knocklodeums,” for here is where everything is criticised."
    ]
   },
   {
@@ -648,6 +4321,369 @@
      "from": 410,
      "from_label": "Chapter 410"
     }
+   ],
+   "words": 335,
+   "passages": [
+    "Two of Them Become Eight Hundred Pigs so Rapidly, They Set Bunny Daffy and Almost Ruin the Express Business."
+   ]
+  },
+  {
+   "chapter": 411,
+   "label": "Chapter 411",
+   "people": [],
+   "words": 783,
+   "passages": [
+    "About ten years later Le Prince arranged what he called a multiple camera.",
+    "The Le Prince camera was therefore the real parent from which the modern motion-picture camera sprang."
+   ]
+  },
+  {
+   "chapter": 412,
+   "label": "Chapter 412",
+   "people": [],
+   "words": 101,
+   "passages": [
+    "Taking Motion Pictures a Simple Operation."
+   ]
+  },
+  {
+   "chapter": 413,
+   "label": "Chapter 413",
+   "people": [],
+   "words": 140,
+   "passages": [
+    "There is no question that the hand can be moved so quickly that the eye cannot detect the movement."
+   ]
+  },
+  {
+   "chapter": 414,
+   "label": "Chapter 414",
+   "people": [],
+   "words": 124,
+   "passages": [
+    "In making the negative for the motion picture the film does not move forward regularly, but it goes by jumps."
+   ]
+  },
+  {
+   "chapter": 415,
+   "label": "Chapter 415",
+   "people": [],
+   "words": 233,
+   "passages": [
+    "Pictures by courtesy of the Vitagraph Company."
+   ]
+  },
+  {
+   "chapter": 416,
+   "label": "Chapter 416",
+   "people": [],
+   "words": 1045,
+   "passages": [
+    "Some types of rubber, such as Manicoba, which have large quantities of sand in them, are washed in a special form of washing machine known as the beater washer.",
+    "Besides sulphur, some of the more important ingredients used in compounding rubber are: Zinc oxide. —This toughens the rubber and increases its wearing properties and tensile strength.",
+    "Lime (unslacked).—This hastens vulcanization and chemically removes any water left in the rubber."
+   ]
+  },
+  {
+   "chapter": 417,
+   "label": "Chapter 417",
+   "people": [],
+   "words": 1100,
+   "passages": [
+    "The batch is then sent into the mill-room to be mixed into a uniform pasty mass, which is the characteristic uncured, or so-called green, rubber compound.",
+    "Another form in which rubber is used is the so-called Rubber-Cement.",
+    "In the spreading process, a machine called a spreader is used."
+   ]
+  },
+  {
+   "chapter": 418,
+   "label": "Chapter 418",
+   "people": [],
+   "words": 950,
+   "passages": [
+    "The proper number of these laid-up pieces, or plies, as they are called, are placed together with cotton cloth between and taken to the tire builder.",
+    "After all the plies have been put onto the core the so-called cover rubber is put on.",
+    "After the vulcanizing is completed, the tire is removed from the mold, the inside is painted with a French talc mixture, the tire inspected and cleaned, and so made ready for the market."
+   ]
+  },
+  {
+   "chapter": 419,
+   "label": "Chapter 419",
+   "people": [],
+   "words": 364,
+   "passages": [
+    "For seamed tubes, the rubber is taken from the calender in the form of sheets from one-sixteenth to three-sixteenths of an inch in thickness."
+   ]
+  },
+  {
+   "chapter": 420,
+   "label": "Chapter 420",
+   "people": [],
+   "words": 221,
+   "passages": [
+    "Carrying Balls of Crude Rubber to Native Market. rightsplit split Pictures herewith by courtesy of The B."
+   ]
+  },
+  {
+   "chapter": 421,
+   "label": "Chapter 421",
+   "people": [],
+   "words": 713,
+   "passages": [
+    "These rubber-producing trees, shrubs, etc., are found mostly in Northern South America, Central America, Mexico, Central Africa and Borneo.",
+    "From Central Africa and from Borneo come the so-called African gums, such as Congo, Soudan, Massai, Lapori, Manicoba, Pontianic, etc."
+   ]
+  },
+  {
+   "chapter": 422,
+   "label": "Chapter 422",
+   "people": [],
+   "words": 484,
+   "passages": [
+    "It is quite often called cocoa, although this is not quite a correct way of spelling the word.",
+    "Columbus found the cacao tree flourishing both in a wild and in a cultivated state upon one of his voyages to Mexico."
+   ],
+   "mentions": [
+    "Frenchman"
+   ]
+  },
+  {
+   "chapter": 423,
+   "label": "Chapter 423",
+   "people": [],
+   "words": 111,
+   "passages": [
+    "What is the Difference Between Cacao and Chocolate?"
+   ]
+  },
+  {
+   "chapter": 424,
+   "label": "Chapter 424",
+   "people": [],
+   "words": 94,
+   "passages": [
+    "One is called Broma—which is the dry powder of the seeds, after the oil has been taken out."
+   ]
+  },
+  {
+   "chapter": 425,
+   "label": "Chapter 425",
+   "people": [],
+   "words": 54,
+   "passages": [
+    "The oil from the cacao seeds, when separated from the seeds, is what we call cocoa butter."
+   ]
+  },
+  {
+   "chapter": 426,
+   "label": "Chapter 426",
+   "people": [],
+   "words": 274,
+   "passages": [
+    "In the process of curing or sweating, the acid which is found with the seeds is poured off."
+   ]
+  },
+  {
+   "chapter": 427,
+   "label": "Chapter 427",
+   "people": [],
+   "words": 802,
+   "passages": [
+    "When the cacao beans arrive at the chocolate factory they are put through various processes to develop their aroma, palatability and digestibility.",
+    "In this process the heat developed by the friction in the machine is sufficient to liquefy the oil in the beans and form the paste."
+   ]
+  },
+  {
+   "chapter": 428,
+   "label": "Chapter 428",
+   "people": [],
+   "words": 362,
+   "passages": [
+    "The most advanced type of elevator to-day is called a Gearless Traction Elevator."
+   ]
+  },
+  {
+   "chapter": 429,
+   "label": "Chapter 429",
+   "people": [],
+   "words": 484,
+   "passages": [
+    "It can be truthfully said that on every modern elevator there are safety devices which should make it practically impossible to have a serious accident, due to the fall of the car.",
+    "The elevators in the Woolworth Building are the latest type in modern elevator construction."
+   ]
+  },
+  {
+   "chapter": 430,
+   "label": "Chapter 430",
+   "people": [],
+   "words": 903,
+   "passages": [
+    "It has been found that one hundred cubic inches of air at the sea level weighs, under ordinary conditions, about thirty-one grains.",
+    "Of these the most important is carbonic acid gas, or, as it is frequently called, carbon dioxide."
+   ]
+  },
+  {
+   "chapter": 431,
+   "label": "Chapter 431",
+   "people": [],
+   "words": 311,
+   "passages": [
+    "Why Does the Scenery Appear to Move When We Are Riding in a Train?"
+   ]
+  },
+  {
+   "chapter": 432,
+   "label": "Chapter 432",
+   "people": [],
+   "words": 212,
+   "passages": [
+    "Why Don’t the Scenery Appear to Move When I am in a Street Car?"
+   ]
+  },
+  {
+   "chapter": 433,
+   "label": "Chapter 433",
+   "people": [],
+   "words": 276,
+   "passages": [
+    "Why Does the Moon Travel With Us When We Walk or Ride?"
+   ]
+  },
+  {
+   "chapter": 434,
+   "label": "Chapter 434",
+   "people": [],
+   "words": 126,
+   "passages": [
+    "The markings which we see on the face of the moon when it is full can by a stretch of the imagination be said to form the face of a man."
+   ]
+  },
+  {
+   "chapter": 435,
+   "label": "Chapter 435",
+   "people": [],
+   "words": 214,
+   "passages": [
+    "Does the Air Surrounding the Earth Move With It?"
+   ]
+  },
+  {
+   "chapter": 436,
+   "label": "Chapter 436",
+   "people": [],
+   "words": 139,
+   "passages": [
+    "Why Does Oiling the Axle Make the Wheel Turn More Easily?"
+   ]
+  },
+  {
+   "chapter": 437,
+   "label": "Chapter 437",
+   "people": [],
+   "words": 189,
+   "passages": [
+    "The earth was a hot molten mass that began to cool off from the outside inward."
+   ]
+  },
+  {
+   "chapter": 438,
+   "label": "Chapter 438",
+   "people": [],
+   "words": 84,
+   "passages": [
+    "It is no different in any sense than the same noise would be if the same air waves could be produced on the land away from the water."
+   ]
+  },
+  {
+   "chapter": 439,
+   "label": "Chapter 439",
+   "people": [],
+   "words": 245,
+   "passages": [
+    "Heat was formerly thought to be an actual substance, but we know now that radiant heat is known to be the energy of heat transferred to the ether which fills all of space and is in all bodies also."
+   ]
+  },
+  {
+   "chapter": 440,
+   "label": "Chapter 440",
+   "people": [],
+   "words": 331,
+   "passages": [
+    "When I Throw a Ball Into the Air While Walking, Why Does It Follow Me?"
+   ]
+  },
+  {
+   "chapter": 441,
+   "label": "Chapter 441",
+   "people": [],
+   "words": 169,
+   "passages": [
+    "What Good Are the Lines On the Palms of Our Hands?"
+   ]
+  },
+  {
+   "chapter": 442,
+   "label": "Chapter 442",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "What Makes Things Whirl Round When I Am Dizzy?"
+   ]
+  },
+  {
+   "chapter": 443,
+   "label": "Chapter 443",
+   "people": [],
+   "words": 147,
+   "passages": [
+    "Why Are the Complexions of Some People Light and Others Dark?"
+   ]
+  },
+  {
+   "chapter": 444,
+   "label": "Chapter 444",
+   "people": [],
+   "words": 324,
+   "passages": [
+    "It is said that every movement of any part of the body really produces certain defective cells and that these accumulate in the blood."
+   ]
+  },
+  {
+   "chapter": 445,
+   "label": "Chapter 445",
+   "people": [],
+   "words": 157,
+   "passages": [
+    "Being right-handed or left-handed depends largely on how we get started in that connection."
+   ]
+  },
+  {
+   "chapter": 446,
+   "label": "Chapter 446",
+   "people": [],
+   "words": 211,
+   "passages": [
+    "Why Are Some Faculties Stronger Than Others?"
+   ]
+  },
+  {
+   "chapter": 447,
+   "label": "Chapter 447",
+   "people": [],
+   "words": 1141,
+   "passages": [
+    "Clays from Florida, North Carolina, Cornwall and Devon.",
+    "The racks to the left are full of molds on which the clay is drying.",
+    "After the gold and colors are applied, the China must again go through the oven’s heat for a period of twelve hours."
+   ]
+  },
+  {
+   "chapter": 448,
+   "label": "Chapter 448",
+   "people": [],
+   "words": 103,
+   "passages": [
+    "The most interesting phase of the movement of animals from place to place is found in the flight of birds during the spring and fall."
    ]
   },
   {
@@ -661,6 +4697,46 @@
      "from": 449,
      "from_label": "Chapter 449"
     }
+   ],
+   "words": 313,
+   "passages": [
+    "How Does a Captain Steer His Ship Across the Ocean?"
+   ]
+  },
+  {
+   "chapter": 450,
+   "label": "Chapter 450",
+   "people": [],
+   "words": 175,
+   "passages": [
+    "The environment in which a bird or human being is brought up generally becomes to a greater or less extent a permanent part of him in this sense."
+   ]
+  },
+  {
+   "chapter": 451,
+   "label": "Chapter 451",
+   "people": [],
+   "words": 191,
+   "passages": [
+    "As food grows scarce towards the end of summer in the farthest northern places where birds live, the birds there must find food elsewhere."
+   ]
+  },
+  {
+   "chapter": 452,
+   "label": "Chapter 452",
+   "people": [],
+   "words": 180,
+   "passages": [
+    "Just think of what would happen in the south-land if all the birds that stay there in the winter built their nests there and brought up a new family."
+   ]
+  },
+  {
+   "chapter": 453,
+   "label": "Chapter 453",
+   "people": [],
+   "words": 230,
+   "passages": [
+    "In this it is said that the older birds—those who have gone that way before—lead the flocks and show the way."
    ]
   },
   {
@@ -674,6 +4750,131 @@
      "from": 454,
      "from_label": "Chapter 454"
     }
+   ],
+   "words": 223,
+   "passages": [
+    "The male bird is the “singer,” as we call them at home, when we think of the canary in the cage near us."
+   ]
+  },
+  {
+   "chapter": 455,
+   "label": "Chapter 455",
+   "people": [],
+   "words": 170,
+   "passages": [
+    "It is caused by the power generated when you bend the bow and string of the bow and arrow out of shape."
+   ]
+  },
+  {
+   "chapter": 456,
+   "label": "Chapter 456",
+   "people": [],
+   "words": 193,
+   "passages": [
+    "It is actually turned into real energy within a few minutes after it is eaten."
+   ]
+  },
+  {
+   "chapter": 457,
+   "label": "Chapter 457",
+   "people": [],
+   "words": 148,
+   "passages": [
+    "Why Does Eating Candy Make Some People Fat?"
+   ]
+  },
+  {
+   "chapter": 458,
+   "label": "Chapter 458",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "In other words, sunlight or other light will pass through water without being reflected."
+   ]
+  },
+  {
+   "chapter": 459,
+   "label": "Chapter 459",
+   "people": [],
+   "words": 57,
+   "passages": [
+    "What Makes the White Caps on the Waves White?"
+   ]
+  },
+  {
+   "chapter": 460,
+   "label": "Chapter 460",
+   "people": [],
+   "words": 185,
+   "passages": [
+    "Very few of us realize that an aching tooth is a good thing for us, provided we have it attended to and the ache removed."
+   ]
+  },
+  {
+   "chapter": 461,
+   "label": "Chapter 461",
+   "people": [],
+   "words": 157,
+   "passages": [
+    "The various parts of the body, including the gums, are connected by a lymphatic tissue, which is practically a series of canals."
+   ]
+  },
+  {
+   "chapter": 462,
+   "label": "Chapter 462",
+   "people": [],
+   "words": 81,
+   "passages": [
+    "The ache comes when the tiny nerve at the heart of the tooth is exposed to the air."
+   ]
+  },
+  {
+   "chapter": 463,
+   "label": "Chapter 463",
+   "people": [],
+   "words": 111,
+   "passages": [
+    "All pains and aches are helpful in sounding a warning."
+   ]
+  },
+  {
+   "chapter": 464,
+   "label": "Chapter 464",
+   "people": [],
+   "words": 85,
+   "passages": [
+    "The pain you feel is the nerve in the ear warning the brain that something is wrong in the ear."
+   ]
+  },
+  {
+   "chapter": 465,
+   "label": "Chapter 465",
+   "people": [],
+   "words": 825,
+   "passages": [
+    "As long ago as two thousand years, the Germans had an ointment which was made in practically the same way as we now make soap.",
+    "The savage Indians found their system of smoke signals quite effective in sending messages from place to place."
+   ]
+  },
+  {
+   "chapter": 466,
+   "label": "Chapter 466",
+   "people": [],
+   "words": 547,
+   "passages": [
+    "One of the most interesting of the early methods for sending messages was the Indian way of smoke signalling with the simple equipment of a fire with its rising column of smoke and a blanket or shield.",
+    "The messenger on foot finally gave way to the Pony Telegraph, which not only shortened the time necessary to deliver a message, but marked the beginning of a system."
+   ]
+  },
+  {
+   "chapter": 467,
+   "label": "Chapter 467",
+   "people": [],
+   "words": 1908,
+   "passages": [
+    "The next time your daddy takes you down to the office, ask him to show you the telegraph call box.",
+    "They send the message by Morse Code in dots and dashes which are sent over the wire as electric impulses.",
+    "Period · · — — · · : Colon — · — · · ; Semicolon · · · · · , Comma · — · — ?"
    ]
   },
   {
@@ -687,6 +4888,10 @@
      "from": 468,
      "from_label": "Chapter 468"
     }
+   ],
+   "words": 183,
+   "passages": [
+    "Stephen Gray with his Leyden jars, which stored up a charge of electricity, inspired Sir William Watson to experiment, and he sent current from one jar to another two miles away."
    ]
   },
   {
@@ -700,6 +4905,10 @@
      "from": 469,
      "from_label": "Chapter 469"
     }
+   ],
+   "words": 271,
+   "passages": [
+    "Some believe this man to have been a doctor named Charles Morrison of Greenock, Scotland."
    ]
   },
   {
@@ -727,6 +4936,10 @@
      "from": 470,
      "from_label": "Chapter 470"
     }
+   ],
+   "words": 163,
+   "passages": [
+    "He worked along the lines laid down by the unknown Scotchman, whom we have supposed to be Charles Morrison."
    ]
   },
   {
@@ -740,6 +4953,10 @@
      "from": 471,
      "from_label": "Chapter 471"
     }
+   ],
+   "words": 263,
+   "passages": [
+    "The telegraph, working on the electro-magnetic principle, as used to-day, was developed almost simultaneously on the two sides of the Atlantic Ocean."
    ]
   },
   {
@@ -760,6 +4977,10 @@
      "from": 472,
      "from_label": "Chapter 472"
     }
+   ],
+   "words": 219,
+   "passages": [
+    "This set Morse to thinking and after three years’ hard work on the problem he produced a telegraph which worked on the principle of the electro-magnet."
    ]
   },
   {
@@ -780,6 +5001,26 @@
      "from": 473,
      "from_label": "Chapter 473"
     }
+   ],
+   "words": 2135,
+   "passages": [
+    "To remove the obscurity as to the purpose to be served by the telegraph was the first problem which presented itself to Morse and his backers.",
+    "These instruments may be seen in the Smithsonian Institution at Washington, D.",
+    "The recording instrument here shown is a much neater affair than the cumbersome device which Professor Morse first built."
+   ],
+   "mentions": [
+    "Government",
+    "Professor Morse",
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 474,
+   "label": "Chapter 474",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "Strands of copper wire instead of one thick wire of copper are used, because the former is more flexible."
    ]
   },
   {
@@ -793,6 +5034,85 @@
      "from": 475,
      "from_label": "Chapter 475"
     }
+   ],
+   "words": 1811,
+   "passages": [
+    "The cable is carefully coiled in the tank, the different coils being prevented from adhering by a coat of whitewash.",
+    "When tried it was found to work successfully and Queen Victoria and President Buchanan were able to exchange greetings upon the achievement of a wonderful work.",
+    "The dots and dashes sent into the wire on one side of the ocean according to the Morse code, cause the siphon recorder through the means of electrified ink to make a waving line on a tape."
+   ],
+   "mentions": [
+    "Professor Morse",
+    "Queen Victoria"
+   ]
+  },
+  {
+   "chapter": 476,
+   "label": "Chapter 476",
+   "people": [],
+   "words": 1018,
+   "passages": [
+    "The necessity for economy in hauling long freight trains has led to the development of this type of engine.",
+    "This is a picture of the Sweet locomotive stoker installed in a railroad engine.",
+    "This picture shows a tank built between the tracks which enables the engineer to fill his boilers without slackening speed."
+   ]
+  },
+  {
+   "chapter": 477,
+   "label": "Chapter 477",
+   "people": [],
+   "words": 202,
+   "passages": [
+    "What is the Principle of the Wireless Telegraphy?"
+   ]
+  },
+  {
+   "chapter": 478,
+   "label": "Chapter 478",
+   "people": [],
+   "words": 121,
+   "passages": [
+    "The Marconi Wireless station at Miami, Fla., which is typical of the shore stations that handle messages to several thousand ships at sea."
+   ]
+  },
+  {
+   "chapter": 479,
+   "label": "Chapter 479",
+   "people": [],
+   "words": 217,
+   "passages": [
+    "When it has been given, the Sea Gate station “signs off” with its call letters W S E and the ship operator enters in his record that that particular message reached him via the Marconi station at Sea Gate."
+   ]
+  },
+  {
+   "chapter": 480,
+   "label": "Chapter 480",
+   "people": [],
+   "words": 170,
+   "passages": [
+    "What Kind of Signs Are Used in the Wireless?"
+   ],
+   "mentions": [
+    "Government"
+   ]
+  },
+  {
+   "chapter": 481,
+   "label": "Chapter 481",
+   "people": [],
+   "words": 503,
+   "passages": [
+    "What Does a Wireless Equipment Consist of?",
+    "The incoming signals are heard as long and short buzzing sounds corresponding to the dots and dashes."
+   ]
+  },
+  {
+   "chapter": 482,
+   "label": "Chapter 482",
+   "people": [],
+   "words": 322,
+   "passages": [
+    "Revenue Cutter “Seneca,” patrolling the North Atlantic, found these two gigantic icebergs in the regular steamer lanes and sent out wireless warnings to all nearby steamships."
    ]
   },
   {
@@ -813,6 +5133,87 @@
      "from": 483,
      "from_label": "Chapter 483"
     }
+   ],
+   "words": 1376,
+   "passages": [
+    "Then on Christmas Eve was inaugurated the first lightship wireless service, messages being sent from the East Goodwin lightship to the lighthouse at South Foreland.",
+    "These were printed aboard the vessel in a leaflet called “The Transatlantic Times,” the first of the chain of wireless newspapers now published daily on practically all passenger steamships.",
+    "The wonderful growth of the Marconi system within the last twelve years is well known to all and does not require detailing."
+   ],
+   "mentions": [
+    "Queen Victoria"
+   ]
+  },
+  {
+   "chapter": 484,
+   "label": "Chapter 484",
+   "people": [],
+   "words": 248,
+   "passages": [
+    "The fly has little suckers like these on each of his feet, and they act automatically when he puts his foot down."
+   ]
+  },
+  {
+   "chapter": 485,
+   "label": "Chapter 485",
+   "people": [],
+   "words": 290,
+   "passages": [
+    "This is rather a long sentence and perhaps difficult to understand, and so we will try to analyze what this means."
+   ]
+  },
+  {
+   "chapter": 486,
+   "label": "Chapter 486",
+   "people": [],
+   "words": 62,
+   "passages": [
+    "Why Do We Need Money? We need money for the sake of the convenience which it provides in making the exchange of…"
+   ]
+  },
+  {
+   "chapter": 487,
+   "label": "Chapter 487",
+   "people": [],
+   "words": 953,
+   "passages": [
+    "Some of the old Australian tribes had a tough green stone which was valuable for making hatchets.",
+    "This change undoubtedly came because a whole animal is more valuable than only its skin.",
+    "The Latin word pecunia (pecus) shows that the earliest Roman money was composed of cattle."
+   ],
+   "mentions": [
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 488,
+   "label": "Chapter 488",
+   "people": [],
+   "words": 192,
+   "passages": [
+    "Iron according to the statement of Aristotle was at one time extensively used as money."
+   ],
+   "mentions": [
+    "Egyptians"
+   ]
+  },
+  {
+   "chapter": 489,
+   "label": "Chapter 489",
+   "people": [],
+   "words": 774,
+   "passages": [
+    "Why Do We Use Gold and Silver as Money Principally?",
+    "The material out of which money is made should be the same throughout in quality and weight so that one unit of money should be worth as much as any other unit."
+   ]
+  },
+  {
+   "chapter": 490,
+   "label": "Chapter 490",
+   "people": [],
+   "words": 223,
+   "passages": [
+    "Vermont was the first state to issue copper cents."
    ]
   },
   {
@@ -840,6 +5241,243 @@
      "from": 491,
      "from_label": "Chapter 491"
     }
+   ],
+   "words": 294,
+   "passages": [
+    "The latter was very popular among the men and was known as “Uncle Sam Wilson” and everybody called him that."
+   ],
+   "mentions": [
+    "Government"
+   ]
+  },
+  {
+   "chapter": 492,
+   "label": "Chapter 492",
+   "people": [],
+   "words": 273,
+   "passages": [
+    "It is an interesting fact that just as Japan is changing from a rice-eating nation to a bread-eating nation she is asserting her power."
+   ]
+  },
+  {
+   "chapter": 493,
+   "label": "Chapter 493",
+   "people": [],
+   "words": 201,
+   "passages": [
+    "Food which was pounded was said to be brayed and later this spelling was changed to bread."
+   ]
+  },
+  {
+   "chapter": 494,
+   "label": "Chapter 494",
+   "people": [],
+   "words": 101,
+   "passages": [
+    "The origin of the wheat plant is said to have been a kind of grass which is given a Latin name Ægilops ovata by the botanists."
+   ]
+  },
+  {
+   "chapter": 495,
+   "label": "Chapter 495",
+   "people": [],
+   "words": 84,
+   "passages": [
+    "This is a question that has puzzled the world’s scientists for more than two thousand years."
+   ]
+  },
+  {
+   "chapter": 496,
+   "label": "Chapter 496",
+   "people": [],
+   "words": 341,
+   "passages": [
+    "In making Graham flour every part of the grain of wheat is left in the flour, and ground up finely."
+   ]
+  },
+  {
+   "chapter": 497,
+   "label": "Chapter 497",
+   "people": [],
+   "words": 198,
+   "passages": [
+    "In great factories the raw material is frequently taken in at one end and comes out of the opposite end as a finished locomotive, a Pullman palace car, or a pair of shoes."
+   ]
+  },
+  {
+   "chapter": 498,
+   "label": "Chapter 498",
+   "people": [],
+   "words": 287,
+   "passages": [
+    "After this general cleaning the grain goes to the “scouring machine,” which is an interesting device—a rapidly revolving cylinder with what are called “beaters” attached."
+   ]
+  },
+  {
+   "chapter": 499,
+   "label": "Chapter 499",
+   "people": [],
+   "words": 182,
+   "passages": [
+    "Closely allied with the rolling process is the bolting process, which, working hand in hand with it has made modern flour making so perfect."
+   ]
+  },
+  {
+   "chapter": 500,
+   "label": "Chapter 500",
+   "people": [],
+   "words": 128,
+   "passages": [
+    "The filled packages are sent down “chutes” to the shipping floor."
+   ]
+  },
+  {
+   "chapter": 501,
+   "label": "Chapter 501",
+   "people": [],
+   "words": 97,
+   "passages": [
+    "It derives its name from the fact that prior to the time when pencils were made from graphite, metallic lead was employed for the purpose."
+   ]
+  },
+  {
+   "chapter": 502,
+   "label": "Chapter 502",
+   "people": [],
+   "words": 227,
+   "passages": [
+    "In the eighteenth century, however, the lead-pencil industry had found its way into Germany."
+   ]
+  },
+  {
+   "chapter": 503,
+   "label": "Chapter 503",
+   "people": [],
+   "words": 219,
+   "passages": [
+    "The graphites found in Eastern Siberia, Mexico, Bohemia and Ceylon are principally used by manufacturers."
+   ]
+  },
+  {
+   "chapter": 504,
+   "label": "Chapter 504",
+   "people": [],
+   "words": 82,
+   "passages": [
+    "The graphite, as it comes from the mines, is broken into small pieces, the impure particles being separated by hand."
+   ]
+  },
+  {
+   "chapter": 505,
+   "label": "Chapter 505",
+   "people": [],
+   "words": 374,
+   "passages": [
+    "An idea of this operation is given by Fig. 5, which shows a block half cut through."
+   ]
+  },
+  {
+   "chapter": 506,
+   "label": "Chapter 506",
+   "people": [],
+   "words": 194,
+   "passages": [
+    "No better wood has been found than the red cedar, a native of the United States, a durable, compact and fragrant wood to-day almost exclusively used by pencil makers the world over."
+   ]
+  },
+  {
+   "chapter": 507,
+   "label": "Chapter 507",
+   "people": [],
+   "words": 343,
+   "passages": [
+    "How is the Color Put on the Outside of the Pencil?"
+   ]
+  },
+  {
+   "chapter": 508,
+   "label": "Chapter 508",
+   "people": [],
+   "words": 103,
+   "passages": [
+    "In this country about nine-tenths of the pencils are provided with rubber erasers."
+   ]
+  },
+  {
+   "chapter": 509,
+   "label": "Chapter 509",
+   "people": [],
+   "words": 1470,
+   "passages": [
+    "Before the birth of Christ people knew about cotton.",
+    "The roving from the speeders is placed on the Spinning Frames, and now undergoes its final draft as it passes through the spinning rolls.",
+    "This Dye-house is equipped with one hundred indigo vats, and is one of the best-lighted and cleanest-kept dye-houses in the world."
+   ]
+  },
+  {
+   "chapter": 510,
+   "label": "Chapter 510",
+   "people": [],
+   "words": 79,
+   "passages": [
+    "Long before Cæsar’s time, among the Hindoos they had a law that if you stole a piece of cotton you were fined three times its value."
+   ],
+   "mentions": [
+    "Egyptians"
+   ]
+  },
+  {
+   "chapter": 511,
+   "label": "Chapter 511",
+   "people": [],
+   "words": 51,
+   "passages": [
+    "What Nation Produces the Most Cotton? The United States is the leader in the production of cotton, as in many other important…"
+   ]
+  },
+  {
+   "chapter": 512,
+   "label": "Chapter 512",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "The cotton plant is one of the wonder plants of the world, when you stop to think how well we could get along without wool or silk or other fabrics if we had to."
+   ]
+  },
+  {
+   "chapter": 513,
+   "label": "Chapter 513",
+   "people": [],
+   "words": 180,
+   "passages": [
+    "For instance, in Plain Goods, the different kinds are lawn, nainsook, sheeting, mull, print cloth, madras."
+   ]
+  },
+  {
+   "chapter": 514,
+   "label": "Chapter 514",
+   "people": [],
+   "words": 123,
+   "passages": [
+    "How Much Cotton Cloth Will a Pound of Cotton Make?"
+   ]
+  },
+  {
+   "chapter": 515,
+   "label": "Chapter 515",
+   "people": [],
+   "words": 216,
+   "passages": [
+    "All sounds, whether musical or not, are the result of sound waves in the air."
+   ]
+  },
+  {
+   "chapter": 516,
+   "label": "Chapter 516",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "The first real piano was made by Bartolomeo Christofori, an Italian."
    ]
   },
   {
@@ -853,6 +5491,254 @@
      "from": 517,
      "from_label": "Chapter 517"
     }
+   ],
+   "words": 752,
+   "passages": [
+    "At the same time Mercury heard a musical note and, after vainly trying to find a cause for the musical sound, twanged the string again and discovered the music in tightly-stretched strings.",
+    "The elder Bach composed his music on the clavichord, his favorite instrument, and that is why the music written by Bach is full of soft and melancholy notes."
+   ],
+   "mentions": [
+    "Egyptians",
+    "Greeks",
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 518,
+   "label": "Chapter 518",
+   "people": [],
+   "words": 583,
+   "passages": [
+    "Why Do We Have Only Seven Octaves On a Piano?",
+    "It took a great many years for our musical instrument makers to hit upon the idea of using these little hammers, and thus make the piano a perfect instrument."
+   ]
+  },
+  {
+   "chapter": 519,
+   "label": "Chapter 519",
+   "people": [],
+   "words": 522,
+   "passages": [
+    "If you look closely at a tuning fork, or a piano string, while it is sounding, you can see that it is swinging rapidly to and fro, or vibrating.",
+    "In this way waves of compression are sent through the air, at each vibration, in all directions from the vibrating body."
+   ]
+  },
+  {
+   "chapter": 520,
+   "label": "Chapter 520",
+   "people": [],
+   "words": 304,
+   "passages": [
+    "From what has already been said, you will probably answer that sounds are waves in the air, which produce the sensation of hearing."
+   ]
+  },
+  {
+   "chapter": 521,
+   "label": "Chapter 521",
+   "people": [],
+   "words": 351,
+   "passages": [
+    "Accurate measurements of the speed of sound have been made, and it has been found that sound usually travels in air at a speed of about eleven hundred feet a second."
+   ]
+  },
+  {
+   "chapter": 522,
+   "label": "Chapter 522",
+   "people": [],
+   "words": 309,
+   "passages": [
+    "Sounds differ from each other by the extent to which they possess three qualities, namely; intensity, pitch and quality."
+   ]
+  },
+  {
+   "chapter": 523,
+   "label": "Chapter 523",
+   "people": [],
+   "words": 428,
+   "passages": [
+    "Why Can You Hear More Easily Through a Speaking Tube?"
+   ]
+  },
+  {
+   "chapter": 524,
+   "label": "Chapter 524",
+   "people": [],
+   "words": 896,
+   "passages": [
+    "What Is Meant By the Length of Sound Waves?",
+    "At the downward movement of the lower prong of the tuning fork, a wave of compression is sent down into the tube, and is reflected at the surface of the water."
+   ]
+  },
+  {
+   "chapter": 525,
+   "label": "Chapter 525",
+   "people": [],
+   "words": 976,
+   "passages": [
+    "By musical sounds, are meant sounds that are pleasant to hear, and their combination in such a way that their effect is agreeable produces music.",
+    "If their vibration frequencies are measured it will be found that the shorter string has a vibration frequency just twice as great as that of the longer string.",
+    "The combined sound of the fundamental tone and the overtones is called a note."
+   ]
+  },
+  {
+   "chapter": 526,
+   "label": "Chapter 526",
+   "people": [],
+   "words": 304,
+   "passages": [
+    "The first talking machine was that invented by Thomas A."
+   ]
+  },
+  {
+   "chapter": 527,
+   "label": "Chapter 527",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "It is very doubtful if a red flag really makes a bull more excited or more quickly than a rag of any other color or any other object which the bull can see plainly but does not understand."
+   ]
+  },
+  {
+   "chapter": 529,
+   "label": "Chapter 529",
+   "people": [],
+   "words": 181,
+   "passages": [
+    "Before the knob is turned, the parts are in the position shown in figure 2 , with the latch bolt protruding."
+   ]
+  },
+  {
+   "chapter": 530,
+   "label": "Chapter 530",
+   "people": [],
+   "words": 389,
+   "passages": [
+    "All of that portion of the lock which is shown below the round central post is operated by the key."
+   ]
+  },
+  {
+   "chapter": 531,
+   "label": "Chapter 531",
+   "people": [],
+   "words": 350,
+   "passages": [
+    "Figure 2 shows the front, the only part which is visible when the lock is in use, with its keyway of tortuous shape which will not admit flat-picking tools."
+   ]
+  },
+  {
+   "chapter": 532,
+   "label": "Chapter 532",
+   "people": [],
+   "words": 1133,
+   "passages": [
+    "Salt is one of the things with which we come in contact with daily perhaps more than any other.",
+    "Salt is sometimes found almost pure; but generally is mixed with so many other things that we have to take them out to get absolutely pure salt.",
+    "One, known as the Salsoda soda-plant, was formerly cultivated in Spain for the soda contained in it, and the ashes, or Barilla, as they were called, were soaked in water to dissolve out the soda."
+   ]
+  },
+  {
+   "chapter": 533,
+   "label": "Chapter 533",
+   "people": [],
+   "words": 235,
+   "passages": [
+    "Where Do All the Little Round Stones Come From?"
+   ]
+  },
+  {
+   "chapter": 534,
+   "label": "Chapter 534",
+   "people": [],
+   "words": 279,
+   "passages": [
+    "There is a pure white clay called Kaolin which is very excellent for this purpose."
+   ]
+  },
+  {
+   "chapter": 535,
+   "label": "Chapter 535",
+   "people": [],
+   "words": 167,
+   "passages": [
+    "Some of the slate, as found in slate mines, is used to make roofs over buildings and for this purpose they are cut to shapes very much like wooden shingles."
+   ]
+  },
+  {
+   "chapter": 536,
+   "label": "Chapter 536",
+   "people": [],
+   "words": 248,
+   "passages": [
+    "We notice shadows when the sun is bright in the daytime and at night when we walk along the streets lighted partly by street lamps."
+   ]
+  },
+  {
+   "chapter": 537,
+   "label": "Chapter 537",
+   "people": [],
+   "words": 1155,
+   "passages": [
+    "How Hollow Steel Piles, Compressed and Concrete Are Employed to Make a Foundation Rapidity of building construction is of primary importance in every city of metropolitan size.",
+    "After he had left the ground a compressor was set up, and the first pipe was blown on July 7th.",
+    "The excessive cost of open-pit work has sometimes made it impossible to build twelve or fourteen-story buildings in many sections of the city of New York."
+   ]
+  },
+  {
+   "chapter": 538,
+   "label": "Chapter 538",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "We are so used to having all the water we want at any time that we even complain when in summer we are asked to drink water which is not iced."
+   ]
+  },
+  {
+   "chapter": 539,
+   "label": "Chapter 539",
+   "people": [],
+   "words": 2718,
+   "passages": [
+    "The great Ashokan reservoir is situated about fourteen miles west of Kingston on the Hudson River.",
+    "It is quite the largest pipe you ever saw.",
+    "Of the many siphons constructed, by far the most interesting and difficult is that which has been completed beneath the Hudson River."
+   ]
+  },
+  {
+   "chapter": 540,
+   "label": "Chapter 540",
+   "people": [],
+   "words": 1854,
+   "passages": [
+    "Two such places are the famous Poison Valley of Java, and the Grotto del Cane, near Naples, in Italy.",
+    "After severe thunderstorms, it is said to be present, sometimes, in sufficient proportion to give to the air a slightly pungent odor.",
+    "When a breath is taken some of the material of the body disappears, as does some of the oxygen of the air, and in place of them carbonic acid gas is found."
+   ]
+  },
+  {
+   "chapter": 541,
+   "label": "Chapter 541",
+   "people": [],
+   "words": 185,
+   "passages": [
+    "Is It a Fact that the Sun Revolves On Its Axis?"
+   ]
+  },
+  {
+   "chapter": 542,
+   "label": "Chapter 542",
+   "people": [],
+   "words": 141,
+   "passages": [
+    "If you were guessing you would naturally say that gold is, of course, the most valuable of the metals."
+   ]
+  },
+  {
+   "chapter": 543,
+   "label": "Chapter 543",
+   "people": [],
+   "words": 98,
+   "passages": [
+    "It is now generally agreed that the word tobacco is derived from “tobago,” which was an Indian pipe."
    ]
   },
   {
@@ -866,6 +5752,104 @@
      "from": 544,
      "from_label": "Chapter 544"
     }
+   ],
+   "words": 165,
+   "passages": [
+    "While tobacco is now found growing in all inhabited countries, it is a native of the Americas and adjacent islands."
+   ]
+  },
+  {
+   "chapter": 545,
+   "label": "Chapter 545",
+   "people": [],
+   "words": 756,
+   "passages": [
+    "While tobacco is a native of the Americas, it is a fact that it will grow after a fashion almost anywhere.",
+    "If a fourth general classification were to be added, it would be Semi-Vueltas."
+   ]
+  },
+  {
+   "chapter": 546,
+   "label": "Chapter 546",
+   "people": [],
+   "words": 216,
+   "passages": [
+    "About the middle of January this wood is stacked up on skid poles and ignited."
+   ]
+  },
+  {
+   "chapter": 547,
+   "label": "Chapter 547",
+   "people": [],
+   "words": 106,
+   "passages": [
+    "In the meantime, the tobacco-growing areas have been prepared by plowing and fertilizing."
+   ]
+  },
+  {
+   "chapter": 548,
+   "label": "Chapter 548",
+   "people": [],
+   "words": 101,
+   "passages": [
+    "After the fertilizer is well plowed into the land the ground is laid off into ridges about four feet apart, made by throwing two one-horse furrows together."
+   ]
+  },
+  {
+   "chapter": 549,
+   "label": "Chapter 549",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "The growers usually calculate on finishing their planting about the first of June."
+   ]
+  },
+  {
+   "chapter": 550,
+   "label": "Chapter 550",
+   "people": [],
+   "words": 395,
+   "passages": [
+    "The primer detaches each leaf carefully and places it face down in his left hand, inspecting it at the same time to see that no worms are carried to the barns."
+   ]
+  },
+  {
+   "chapter": 551,
+   "label": "Chapter 551",
+   "people": [],
+   "words": 118,
+   "passages": [
+    "This consists of uniform piles of tobacco covered over with blankets, and which are frequently “turned” in order that they shall cure evenly and not become too dark in color."
+   ]
+  },
+  {
+   "chapter": 552,
+   "label": "Chapter 552",
+   "people": [],
+   "words": 477,
+   "passages": [
+    "The plants are carefully protected from weeds and insects, and in December the early tobacco is ready to be harvested.",
+    "After a few weeks, and when the hanging tobacco has reached the proper stage of maturity, a period of damp weather is looked for so that the dry leaves may be rehandled without injury."
+   ]
+  },
+  {
+   "chapter": 553,
+   "label": "Chapter 553",
+   "people": [],
+   "words": 143,
+   "passages": [
+    "This method is employed by some growers in cigar-leaf districts, such as Cuba, Florida and Connecticut."
+   ]
+  },
+  {
+   "chapter": 554,
+   "label": "Chapter 554",
+   "people": [],
+   "words": 1069,
+   "passages": [
+    "In fact, it may be said that in the process of manufacturing fine cigars exactly the same principles are followed as those of two centuries ago.",
+    "Each of these piles is divided into packs of twenty-five each, and each lot of twenty-five is folded over into what is called a “pad” and tied with a stem.",
+    "After being packed, the filled boxes are put into a press and so left for twelve hours or until the cigars conform somewhat to the shape of the box which contains them."
    ]
   },
   {
@@ -879,6 +5863,11 @@
      "from": 410,
      "from_label": "Chapter 410"
     }
+   ],
+   "words": 525,
+   "passages": [
+    "It would pay the interest on the public debt for three years, and there would be enough left over to add a dollar to the account of every savings bank depositor in the United States.",
+    "The annual per capita consumption of cigars in the United States, counting men, women and children, is eighty-six cigars."
    ]
   },
   {
@@ -913,6 +5902,39 @@
      "from": 556,
      "from_label": "Chapter 556"
     }
+   ],
+   "words": 2198,
+   "passages": [
+    "An officer of the Birmingham City Police took the bottle to New Scotland Yard, London, and within a few minutes a duplicate print was found in the records.",
+    "The system was first used by the police in the Province of Bengal, India, at the instigation of Sir William Herschel.",
+    "When the British police discover finger prints on articles at the scene of crime, the latter are at once conveyed to New Scotland Yard."
+   ]
+  },
+  {
+   "chapter": 557,
+   "label": "Chapter 557",
+   "people": [],
+   "words": 275,
+   "passages": [
+    "The story of the honey bee is one of the most interesting of all stories of the living things found on the earth."
+   ]
+  },
+  {
+   "chapter": 558,
+   "label": "Chapter 558",
+   "people": [],
+   "words": 192,
+   "passages": [
+    "Honey Is Produced by Bees which Live in Colonies."
+   ]
+  },
+  {
+   "chapter": 559,
+   "label": "Chapter 559",
+   "people": [],
+   "words": 377,
+   "passages": [
+    "How Does a Bee Make Honey from Flower Nectar?"
    ]
   },
   {
@@ -926,6 +5948,75 @@
      "from": 560,
      "from_label": "Chapter 560"
     }
+   ],
+   "words": 341,
+   "passages": [
+    "The eggs do not develop directly into adult bees, as might be inferred from what has just been said; but after three days there hatches from the egg a small white worm-like larva."
+   ]
+  },
+  {
+   "chapter": 561,
+   "label": "Chapter 561",
+   "people": [],
+   "words": 577,
+   "passages": [
+    "Several young worker larvæ are chosen as the material for queen-rearing, generally located near the margin of the comb.",
+    "The house-apiary is shown in the background, the upper story of which is used as a workshop."
+   ]
+  },
+  {
+   "chapter": 562,
+   "label": "Chapter 562",
+   "people": [],
+   "words": 503,
+   "passages": [
+    "Some of the bees begin to clean out the new quarters and get it fit for occupancy; but most of them begin the construction of new combs.",
+    "The cells are hexagonal in shape, so that each cell in the center of the comb is surrounded by six others."
+   ]
+  },
+  {
+   "chapter": 563,
+   "label": "Chapter 563",
+   "people": [],
+   "words": 71,
+   "passages": [
+    "Can a Bee Sting? It is true that bees cannot bite and kick like horses, nor can they hook like cattle; but…"
+   ]
+  },
+  {
+   "chapter": 564,
+   "label": "Chapter 564",
+   "people": [],
+   "words": 261,
+   "passages": [
+    "If you will be patient and let it alone, it will get it out by this very process, and fly off unharmed."
+   ]
+  },
+  {
+   "chapter": 565,
+   "label": "Chapter 565",
+   "people": [],
+   "words": 69,
+   "passages": [
+    "Odor of the Bee-sting Poison. After one bee has stung you, if you remain where you were stung, the smell of the…"
+   ]
+  },
+  {
+   "chapter": 566,
+   "label": "Chapter 566",
+   "people": [],
+   "words": 182,
+   "passages": [
+    "The blade of a knife, if one is handy, may be slid under the poison-bag, and the sting lifted out, without pressing a particle more of the poison into the wound."
+   ]
+  },
+  {
+   "chapter": 567,
+   "label": "Chapter 567",
+   "people": [],
+   "words": 225,
+   "passages": [
+    "In the case of Caucasians, they are said to have become white by adding salt to their foods, which common salt is a strong chloride, and powerful in bleaching the skin."
    ]
   },
   {
@@ -939,6 +6030,64 @@
      "from": 92,
      "from_label": "Chapter 92"
     }
+   ],
+   "words": 800,
+   "passages": [
+    "With an unusually long bladed knife the workman quickly cuts down through the center and the hides which are now called sides, fall to the floor.",
+    "They are next hooked together and pass on through vat after vat of lime solution which loosens the hair and superfluous flesh."
+   ]
+  },
+  {
+   "chapter": 569,
+   "label": "Chapter 569",
+   "people": [],
+   "words": 121,
+   "passages": [
+    "Who Made the First Shoes? WHERE SHOES COME FROM The making of shoes is one of the oldest arts of which there…"
+   ]
+  },
+  {
+   "chapter": 570,
+   "label": "Chapter 570",
+   "people": [],
+   "words": 400,
+   "passages": [
+    "In this period a form of foot covering was developed—that was appropriated by the Emperor and worn by him only—which covered the entire foot with the exception of the toes."
+   ],
+   "mentions": [
+    "Government",
+    "Greeks",
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 571,
+   "label": "Chapter 571",
+   "people": [],
+   "words": 325,
+   "passages": [
+    "It was but a step from this form of foot covering to the boot which covered not only the foot but the lower leg as well and which came widely into use afterwards in the form of the Jack-boot."
+   ]
+  },
+  {
+   "chapter": 572,
+   "label": "Chapter 572",
+   "people": [],
+   "words": 795,
+   "passages": [
+    "Baird was under contract with the Plymouth Company to make shoes for the colonists and brought with him divers hides, etc., for this purpose.",
+    "The fame of New England made shoes was due largely to the teachings of these men and the industry has continued to be one of the first in importance."
+   ]
+  },
+  {
+   "chapter": 573,
+   "label": "Chapter 573",
+   "people": [],
+   "words": 938,
+   "passages": [
+    "This was shortly followed by a very important invention by Lyman E.",
+    "Contemporary with the early success of the McKay machines, a French inventor, August Destoney, conceived the idea of making a machine which would sew turned shoes—then a popular type of footwear for women.",
+    "No sooner had the machine become perfected for the sewing of turned shoes, however, than he set to work to make changes which would fit it to sew welt shoes."
    ]
   },
   {
@@ -959,6 +6108,49 @@
      "from": 574,
      "from_label": "Chapter 574"
     }
+   ],
+   "words": 4666,
+   "passages": [
+    "This sole is next fed to a machine called the “Summit Splitting Machine—Model M,” which reduces it to an exactly even thickness.",
+    "Insole Tacking Machine—which drives tacks automatically—the insole, which, it will be noticed, conforms exactly to the shape of the bottom of the last.",
+    "The “Star Channel Cementing Machine—Model A” is again called into operation for the purpose of coating with cement the inside of the channel in which this stitch has been made."
+   ]
+  },
+  {
+   "chapter": 575,
+   "label": "Chapter 575",
+   "people": [],
+   "words": 552,
+   "passages": [
+    "The Egyptians took stalks of reed cut into as thin slices as they could, laid them side by side; then they arranged another layer on top with the slices the other way and put this in a press.",
+    "This was done by sizing which gave the paper great firmness."
+   ],
+   "mentions": [
+    "Egyptians"
+   ]
+  },
+  {
+   "chapter": 576,
+   "label": "Chapter 576",
+   "people": [],
+   "words": 3663,
+   "passages": [
+    "Straw and esparto grass, a plant that grows wild in North America, were found to yield cellulose having the desired qualities and were used to some extent.",
+    "The Linotype is sometimes called a typesetting machine, but this is not correct: it does not set type.",
+    "The rapidity of the Linotype is limited only by the ability of the operator to manipulate the keys, and the extreme capacity of the machine has never yet been attained."
+   ],
+   "mentions": [
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 577,
+   "label": "Chapter 577",
+   "people": [],
+   "words": 647,
+   "passages": [
+    "How Is Photo Engraving Done? container This cut shows a section of a photo-engraving screen enlarged, illustrating the squares above-mentioned.",
+    "This is now heated until the enamel, as the coating is called, turns dark brown and the picture can be easily seen."
    ]
   }
  ]

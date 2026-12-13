@@ -1,7 +1,7 @@
 {
  "slug": "complete-original-short-stories-of-guy-de-maupassant",
  "rank": 182,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3090,
  "title": "Complete Original Short Stories of Guy De Maupassant",
  "author": "Guy de Maupassant",
@@ -155,6 +155,12 @@
      "from": 1,
      "from_label": "Volume I"
     }
+   ],
+   "words": 47982,
+   "passages": [
+    "Zola had contributed the manuscript of the “Attaque du Moulin,” and it was at Maupassant's house that the five young men gave in their contributions.",
+    "Boule de Suif, in the haste and confusion of her departure, had not thought of anything, and, stifling with rage, she watched all these people placidly eating.",
+    "But, one morning, Father Milon was found stretched out in the barn, with a sword gash across his face."
    ]
   },
   {
@@ -275,6 +281,16 @@
      "from": 2,
      "from_label": "Volume II"
     }
+   ],
+   "words": 32742,
+   "passages": [
+    "It is for a pretty girl, comrades,' Pratique said, and ten cloaks were thrown to him.",
+    "And Monsieur and Madame Fontanelle looked on their daughter as they would have done on a son who had just been released from the hulks.",
+    "Toward seven o'clock they went up the stairs of one of the big cafes on the Boulevard, he, smiling, with the look of a conqueror, she, timid, veiled, delighted."
+   ],
+   "mentions": [
+    "Monsieur Sauvage",
+    "Prussian"
    ]
   },
   {
@@ -399,6 +415,18 @@
      "from": 3,
      "from_label": "Volume III"
     }
+   ],
+   "words": 43800,
+   "passages": [
+    "Mother Lecacheur, anxious to examine the thing for herself, went and looked down the hole.",
+    "At his feet he saw the Brindille flowing amid the rocks, where he would soon be crushed to death.",
+    "The matter was about to be given up, when a young carpenter from a neighboring village, Georges Louis, nicknamed “the Bourgeois,” gave himself up."
+   ],
+   "mentions": [
+    "Bertha",
+    "Maupassant",
+    "Normandy",
+    "Republican"
    ]
   },
   {
@@ -524,6 +552,20 @@
      "from": 4,
      "from_label": "Volume IV"
     }
+   ],
+   "words": 38632,
+   "passages": [
+    "They also went to the health officer, who likewise promised, in order to oblige Maitre Chicot, to antedate the death certificate.",
+    "Two days later, they heard that the work of renovation had been entrusted to Celestin Chambrelan, the carpenter from Percheville.",
+    "This is what the old Marquis d'Arville told us after St. Hubert's dinner at the house of the Baron des Ravels."
+   ],
+   "mentions": [
+    "Breton",
+    "Celeste",
+    "Chicot",
+    "Louise Roque",
+    "Mercy",
+    "Rouen"
    ]
   },
   {
@@ -652,6 +694,25 @@
      "from": 5,
      "from_label": "Volume V"
     }
+   ],
+   "words": 39403,
+   "passages": [
+    "Monsieur Parent, accidentally looking up at the church clock, saw that he was five minutes late.",
+    "Then one of the cats left its window, stretched, jumped into the room and on to Mme. Cimme's knees.",
+    "The verses of the Song of Songs began to ring in his ears, the appeal of passion, all the poetry of this poem replete with tenderness."
+   ],
+   "mentions": [
+    "Bertha",
+    "Celeste",
+    "Francois",
+    "Henriette",
+    "Louise Roque",
+    "Mathilde",
+    "Melanie",
+    "Parisian",
+    "Prussian",
+    "Rouen",
+    "Sam"
    ]
   },
   {
@@ -775,6 +836,23 @@
      "from": 6,
      "from_label": "Volume VI"
     }
+   ],
+   "words": 43432,
+   "passages": [
+    "Hector de Gribelin met in this circle a young girl as well born and as poor as himself and married her.",
+    "Then M. le Brument, who was sometimes called “the illustrious judge” and at other times “the illustrious lawyer,” went and stood with his back to the fire.",
+    "She began to laugh: “You are not going to try to tell me that Maramballe's sweet disposition caused you to become attached to him for life.”"
+   ],
+   "mentions": [
+    "Bertha",
+    "Brument",
+    "Englishman",
+    "Francois",
+    "Jacques",
+    "Julie",
+    "Louise Roque",
+    "Parisian",
+    "Rouen"
    ]
   },
   {
@@ -898,6 +976,24 @@
      "from": 7,
      "from_label": "Volume VII"
     }
+   ],
+   "words": 38783,
+   "passages": [
+    "Monsieur Lantin had met the young girl at a reception at the house of the second head of his department, and had fallen head over heels in love with her.",
+    "As I was looking up in ecstasy a Lower Normandy peasant came up to me and told me the story of the great quarrel between Saint Michael and the devil.",
+    "But Rosa, who was alone in her little dark cupboard, felt a vague and painful emotion come over her."
+   ],
+   "mentions": [
+    "Cure",
+    "Englishman",
+    "Englishmen",
+    "Jacques",
+    "Louise Roque",
+    "M. Marin",
+    "Mercy",
+    "Normandy",
+    "Parisian",
+    "Rouen"
    ]
   },
   {
@@ -1022,6 +1118,27 @@
      "from": 3,
      "from_label": "Volume III"
     }
+   ],
+   "words": 42964,
+   "passages": [
+    "She was an old seamstress who came to my parents' house once a week, every Thursday, to mend the linen.",
+    "When he had visited all the houses he knew, “Bell” sank down in the corner of a ditch running across Chiquet's farmyard.",
+    "As the mayor was about to sit down to breakfast, word was brought to him that the rural policeman, with two prisoners, was awaiting him at the Hotel de Ville."
+   ],
+   "mentions": [
+    "Bois de Boulogne",
+    "Breton",
+    "Francois",
+    "Frenchman",
+    "Jacques",
+    "Jules",
+    "Madame Lecacheur",
+    "Mathilde",
+    "Monsieur Philippe",
+    "Normandy",
+    "Parisian",
+    "Queen Hortense",
+    "Rouen"
    ]
   },
   {
@@ -1154,6 +1271,31 @@
      "from": 1,
      "from_label": "Volume I"
     }
+   ],
+   "words": 48000,
+   "passages": [
+    "But he went in whenever a customer appeared, for it was only right that Toine should be invited to take his thimbleful of whatever was drunk in his wine shop.",
+    "In the quiet parlor Madame Roubere was reading in the twilight in an absent-minded way, raising her, eyes whenever she heard a sound.",
+    "After passing between two islands the Swallow went round a curved verdant slope dotted with white houses."
+   ],
+   "mentions": [
+    "Berthe",
+    "Celeste",
+    "Cure",
+    "Englishman",
+    "Frenchman",
+    "Henriette",
+    "Jacques",
+    "Julie",
+    "Monsieur Philippe",
+    "Normandy",
+    "Parisian",
+    "Paul",
+    "Poissy",
+    "Republican",
+    "Rosalie",
+    "Rouen",
+    "Schopenhauer"
    ]
   },
   {
@@ -1280,6 +1422,28 @@
      "from": 10,
      "from_label": "Volume X"
     }
+   ],
+   "words": 33752,
+   "passages": [
+    "As Kerandec had no more brandy or money, he took some wood alcohol, which monsieur gave him for the lamp, and all four of them are now drinking that.",
+    "“We must cut it,” said a sailor, and he took from his pocket a big knife, which, with two strokes, could save young Javel's arm.",
+    "Father Anthony shuddered to the marrow of his bones, and each time the beast began his long and lugubrious wail the old man's skin turned to goose flesh."
+   ],
+   "mentions": [
+    "Aunt Rose",
+    "Breton",
+    "Chicot",
+    "Cure",
+    "Havre",
+    "Henriette",
+    "Louise Roque",
+    "Melie",
+    "Monsieur Joseph Rivet",
+    "Normandy",
+    "Prussian",
+    "Rosalie",
+    "Rouen",
+    "Simon"
    ]
   },
   {
@@ -1406,6 +1570,24 @@
      "from": 11,
      "from_label": "Volume XI"
     }
+   ],
+   "words": 26159,
+   "passages": [
+    "When the men in the office saw the article, which was being sold in Paris by the thousand, they began their jokes again, and Oreille had a dreadful time of it.",
+    "No one took up the refrain about this bread, supposed to be eaten with tears, except old Touchard and the two servants.",
+    "Madame Radevin took my arm in a ceremonious manner, and we passed into the dining-room."
+   ],
+   "mentions": [
+    "Aunt Rose",
+    "Berthe",
+    "Criquetot",
+    "Frenchmen",
+    "George",
+    "Gontran",
+    "Havre",
+    "Normandy",
+    "Parisian",
+    "Simon"
    ]
   },
   {
@@ -1527,6 +1709,31 @@
      "from": 12,
      "from_label": "Volume XII"
     }
+   ],
+   "words": 21780,
+   "passages": [
+    "One evening, as they were sitting down to supper, Celeste brought on the soup with an air of authority and an assurance which she did not usually have.",
+    "Monsieur and Madame Varambot were already asleep, so I went up, not without difficulty, dragging myself up by the banister, and I lay down on the bare floor.",
+    "When he did come at last, he found Coco still stretched out; he saw that he was dead."
+   ],
+   "mentions": [
+    "Aunt Rose",
+    "Celeste",
+    "Englishman",
+    "Francois",
+    "Havre",
+    "Henriette",
+    "Isidore",
+    "Jeanne",
+    "M. Saval",
+    "Normandy",
+    "Parisian",
+    "Paul",
+    "Poissy",
+    "Rene",
+    "Rosalie",
+    "Rouen",
+    "Simon"
    ]
   },
   {
@@ -1647,6 +1854,29 @@
      "from": 13,
      "from_label": "Volume XIII"
     }
+   ],
+   "words": 30226,
+   "passages": [
+    "Just one house stood on the banks of that dark lake, a small, low house inhabited by Uncle Joseph, an old boatman, who lived on what he could make by his fishing.",
+    "“Take care, Devil” (they called her the Devil); said my friend, “take care; some day you will get yourself into trouble through this.”",
+    "Down yonder, through the branches, I saw, like patches, bits of the Mediterranean gleaming so that they fairly dazzled my eyes."
+   ],
+   "mentions": [
+    "Alexandre",
+    "Chicot",
+    "Englishman",
+    "Englishmen",
+    "George",
+    "Gontran",
+    "Havre",
+    "Jewess",
+    "Jules",
+    "Maupassant",
+    "Normandy",
+    "Paul",
+    "Poissy",
+    "Rosalie",
+    "Victor Hugo"
    ]
   }
  ]

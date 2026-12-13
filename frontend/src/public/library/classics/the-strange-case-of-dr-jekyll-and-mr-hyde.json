@@ -1,7 +1,7 @@
 {
  "slug": "the-strange-case-of-dr-jekyll-and-mr-hyde",
  "rank": 7,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 43,
  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
  "author": "Robert Louis Stevenson",
@@ -14,7 +14,7 @@
  ],
  "minutes": 109,
  "short": "The Strange Case of Dr. Jekyll and Mr. Hyde",
- "chapters": 9,
+ "chapters": 10,
  "cover": true,
  "authors": [
   {
@@ -69,6 +69,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2394,
+   "passages": [
+    "Mr. Enfield and the lawyer were on the other side of the by-street; but when they came abreast of the entry, the former lifted up his cane and pointed.",
+    "Well, sir, he was like the rest of us; every time he looked at my prisoner, I saw that Sawbones turn sick and white with the desire to kill him.",
+    "The pair walked on again for a while in silence; and then “Enfield,” said Mr. Utterson, “that’s a good rule of yours.”"
    ]
   },
   {
@@ -136,6 +142,32 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2932,
+   "passages": [
+    "That evening Mr. Utterson came home to his bachelor house in sombre spirits and sat down to dinner without relish.",
+    "“I am an old friend of Dr. Jekyll’s—Mr. Utterson of Gaunt Street—you must have heard of my name; and meeting you so conveniently, I thought you might admit me.”",
+    "The lawyer stood awhile when Mr. Hyde had left him, the picture of disquietude."
+   ],
+   "mentions": [
+    "Mr. Enfield",
+    "Mr. Utterson"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 793,
+   "passages": [
+    "“I have been wanting to speak to you, Jekyll,” began the latter.",
+    "The large handsome face of Dr. Jekyll grew pale to the very lips, and there came a blackness about his eyes."
+   ],
+   "mentions": [
+    "Dr. Lanyon",
+    "Henry Jekyll",
+    "Mr. Hyde",
+    "Mr. Utterson"
    ]
   },
   {
@@ -156,6 +188,17 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1663,
+   "passages": [
+    "The old gentleman took a step back, with the air of one very much surprised and a trifle hurt; and at that Mr. Hyde broke out of all bounds and clubbed him to the earth.",
+    "Mr. Utterson reflected; and then, raising his head, “If you will come with me in my cab,” he said, “I think I can take you to his house.”",
+    "This was the home of Henry Jekyll’s favourite; of a man who was heir to a quarter of a million sterling."
+   ],
+   "mentions": [
+    "Henry Jekyll",
+    "Mr. Hyde",
+    "Mr. Utterson"
    ]
   },
   {
@@ -171,6 +214,72 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1631,
+   "passages": [
+    "“And now,” said Mr. Utterson, as soon as Poole had left them, “you have heard the news?”",
+    "“And now one word more: it was Hyde who dictated the terms in your will about that disappearance?”",
+    "“This is a sad business about Sir Danvers,” he said."
+   ],
+   "mentions": [
+    "Henry Jekyll",
+    "Mr. Hyde",
+    "Mr. Utterson",
+    "Poole"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1492,
+   "passages": [
+    "Now that that evil influence had been withdrawn, a new life began for Dr. Jekyll.",
+    "“I wish to see or hear no more of Dr. Jekyll,” he said in a loud, unsteady voice.",
+    "So great and unprepared a change pointed to madness; but in view of Lanyon’s manner and words, there must lie for it some deeper ground."
+   ],
+   "mentions": [
+    "Dr. Lanyon",
+    "Henry Jekyll",
+    "Mr. Guest",
+    "Mr. Hyde",
+    "Mr. Utterson",
+    "Poole"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 551,
+   "passages": [
+    "“It was impossible to do the one without the other,” returned Enfield.",
+    "But Mr. Enfield only nodded his head very seriously, and walked on once more in silence."
+   ],
+   "mentions": [
+    "Henry Jekyll",
+    "Mr. Enfield",
+    "Mr. Hyde",
+    "Mr. Utterson"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 4354,
+   "passages": [
+    "“I’ve been afraid for about a week,” returned Poole, doggedly disregarding the question, “and I can bear it no more.”",
+    "“The man at Maw’s was main angry, sir, and he threw it back to me like so much dirt,” returned Poole.",
+    "They drew near on tiptoe, turned it on his back and beheld the face of Edward Hyde."
+   ],
+   "mentions": [
+    "Dr. Lanyon",
+    "Harry",
+    "Henry Jekyll",
+    "Mr. Hyde",
+    "Mr. Utterson",
+    "Poole"
    ]
   },
   {
@@ -184,6 +293,43 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2788,
+   "passages": [
+    "The press marked E was unlocked; and I took out the drawer, had it filled up with straw and tied in a sheet, and returned with it to Cavendish Square.",
+    "Here were a phial of some salt, and the record of a series of experiments that had led (like too many of Jekyll’s investigations) to no end of practical usefulness.",
+    "“I beg your pardon, Dr. Lanyon,” he replied civilly enough."
+   ],
+   "mentions": [
+    "Dr. Lanyon",
+    "Henry Jekyll",
+    "Mr. Utterson",
+    "Poole"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Edward Hyde",
+     "also": [],
+     "line": "They drew near on tiptoe, turned it on his back and beheld the face of Edward Hyde.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ],
+   "words": 6932,
+   "passages": [
+    "And hence, as I think, it came about that Edward Hyde was so much smaller, slighter and younger than Henry Jekyll.",
+    "But in the hands of Edward Hyde, they soon began to turn toward the monstrous.",
+    "Thereupon, I arranged my clothes as best I could, and summoning a passing hansom, drove to an hotel in Portland Street, the name of which I chanced to remember."
+   ],
+   "mentions": [
+    "Dr. Lanyon",
+    "Henry Jekyll",
+    "Mr. Hyde",
+    "Poole"
    ]
   }
  ]

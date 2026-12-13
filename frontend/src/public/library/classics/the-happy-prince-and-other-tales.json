@@ -1,7 +1,7 @@
 {
  "slug": "the-happy-prince-and-other-tales",
  "rank": 166,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 902,
  "title": "The Happy Prince, and Other Tales",
  "author": "Oscar Wilde",
@@ -77,6 +77,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3485,
+   "passages": [
+    "High above the city, on a tall column, stood the statue of the Happy Prince.",
+    "He passed over the Ghetto, and saw the old Jews bargaining with each other, and weighing out money in copper scales.",
+    "“I will stay with you always,” said the Swallow, and he slept at the Prince’s feet."
    ]
   },
   {
@@ -118,6 +124,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2343,
+   "passages": [
+    "From her nest in the holm-oak tree the Nightingale heard him, and she looked out through the leaves, and wondered.",
+    "The young Student was still lying on the grass, where she had left him, and the tears were not yet dry in his beautiful eyes.",
+    "But the thorn had not yet reached her heart, so the rose’s heart remained white, for only a Nightingale’s heart’s-blood can crimson the heart of a rose."
    ]
   },
   {
@@ -133,6 +145,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1668,
+   "passages": [
+    "Then the Spring came, and all over the country there were little blossoms and little birds.",
+    "The Autumn gave golden fruit to every garden, but to the Giant’s garden she gave none.",
+    "And the other children, when they saw that the Giant was not wicked any longer, came running back, and with them came the Spring."
+   ],
+   "mentions": [
+    "Tree"
    ]
   },
   {
@@ -181,6 +202,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4343,
+   "passages": [
+    "“And what, pray, is your idea of the duties of a devoted friend?” asked a Green Linnet, who was sitting in a willow-tree hard by, and had overheard the conversation.",
+    "Besides, if Hans came here, he might ask me to let him have some flour on credit, and that I could not do.",
+    "“It is quite evident then that you have no sympathy in your nature,” said the Water-rat."
    ]
   }
  ]

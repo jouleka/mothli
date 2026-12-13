@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { AUTHORS_PATH, COLLECTIONS, collectionPath } from "../library/shelves";
-import { PLAN_DATE, READING_PLAN } from "./ReadingPlan";
+import { READING_PLAN } from "./ReadingPlan";
 import { Out, Part } from "./GuidePage";
 import type { Guide } from "./model";
 
@@ -13,7 +13,7 @@ function BookLink({ pg, children }: { pg: number; children: ReactNode }) {
   return book ? <a href={bookPath(book)}><em>{children}</em></a> : <em>{children}</em>;
 }
 
-const UPDATED = "2026-12-12";
+const UPDATED = "2026-12-13";
 
 const EXAMPLES = {
   recap: {
@@ -36,18 +36,31 @@ const EXAMPLES = {
 
 /** A small, hand-written sample. The folds work offline and without JavaScript. */
 function AustenSample({ first }: { first: "recap" | "cast" | "chat" }) {
-  const prompts = [EXAMPLES[first], ...Object.entries(EXAMPLES).filter(([key]) => key !== first).map(([, prompt]) => prompt)];
+  const prompts = first === "recap" ? [
+    {
+      question: "Read the recap through Chapter 1",
+      answer: "Netherfield Park has been let to Mr. Bingley. Mrs. Bennet is already matchmaking for her daughters. The first step is persuading her husband to pay their new neighbour a visit.",
+    },
+    {
+      question: "Read the recap through Chapter 2",
+      answer: "Mrs. Bennet fears her daughters will miss their chance to meet Bingley. Mr. Bennet lets the family worry about introductions before revealing that he has already called on him.",
+    },
+    EXAMPLES.recap,
+  ] : [EXAMPLES[first], ...Object.entries(EXAMPLES).filter(([key]) => key !== first).map(([, prompt]) => prompt)];
   return (
     <figure className="gd-sample">
       <figcaption>
         <img src="/book-covers/1342.webp" width="60" height="90" alt="" />
-        <span>Pride and Prejudice<small>Sample through Chapter 3</small></span>
+        <span>Pride and Prejudice<small>{first === "recap" ? "Choose your chapter" : "Sample through Chapter 3"}</small></span>
       </figcaption>
       <div className="gd-sample-prompts">
         {prompts.map(({ question, answer }) => (
           <details key={question}>
             <summary>{question}</summary>
             <p data-nosnippet="">{answer}</p>
+            {first === "recap" && question === EXAMPLES.recap.question && (
+              <p data-nosnippet=""><strong>Try a follow-up. </strong>{EXAMPLES.cast.question} {EXAMPLES.cast.answer}</p>
+            )}
           </details>
         ))}
       </div>
@@ -62,28 +75,28 @@ export const FEATURE_GUIDES: Guide[] = [
     title: "Spoiler-free book recaps that stop where you stopped",
     searchTitle: "Spoiler-Free Book Recaps: Catch Up Without Reading Ahead",
     description:
-      "See a spoiler-free recap of Pride and Prejudice through Chapter 3. Learn how to catch up on your own book from the pages you’ve already read.",
+      "Try free chapter recaps for Pride and Prejudice and The Great Gatsby. Learn how to remember a plot without seeing what happens next.",
     lede:
       "Put a book down for a week and the details slip. Search for a summary and the first result tells you how it ends. Mothli gives you the story so far, written only from the pages you’ve already read.",
-    updated: PLAN_DATE,
+    updated: UPDATED,
     body: () => (
       <>
         <Part title="A spoiler-free recap of Pride and Prejudice">
-          <p>Back after a week away? Open the recap, then ask a question about the ball.</p>
+          <p>Pick the last chapter you finished. Halfway through Chapter 3? Choose Chapter 2 and reread the beginning of 3. These examples are free to open.</p>
           <AustenSample first="recap" />
           <p>Reading along? Open the free <BookLink pg={1342}>Pride and Prejudice</BookLink> chapter guide.</p>
         </Part>
-        <Part title="Why ordinary summaries spoil the book">
-          <p>
-            Chapter summaries, wiki pages and study guides are written for people who have finished the
-            book. Even a page that promises to be spoiler-free usually covers a whole chapter or a whole
-            part, and the line between what you have read and what you haven’t is rarely where you
-            actually stopped. One careless scroll and a death, a twist or a betrayal is gone for good.
-          </p>
-          <p>
-            General AI chatbots have the same problem. They may know the whole book, and they don’t know
-            where your bookmark is. Asking one to “avoid spoilers” is a polite request, not a boundary.
-          </p>
+        <Part title="Free recaps for your book club">
+          <p>Agree on the last chapter everyone has finished. Open its recap together, then try the discussion question before moving on.</p>
+          <ul>
+            <li><BookLink pg={64317}>The Great Gatsby</BookLink> has a recap and a question for every chapter.</li>
+            <li><BookLink pg={345}>Dracula</BookLink> covers the first five chapters, including the switch from the journal to the letters.</li>
+            <li>For a mystery, compare your clues after each chapter of <BookLink pg={69087}>The Murder of Roger Ackroyd</BookLink>, or choose one of the twelve cases in <BookLink pg={1661}>The Adventures of Sherlock Holmes</BookLink>.</li>
+            <li>At the interval, choose your last scene in <BookLink pg={1524}>Hamlet</BookLink> or your last act in <BookLink pg={2542}>A Doll’s House</BookLink>, <BookLink pg={3825}>Pygmalion</BookLink> or <BookLink pg={844}>The Importance of Being Earnest</BookLink>.</li>
+            <li>For a shorter read, try <BookLink pg={60976}>Rip Van Winkle</BookLink>, the five staves of <BookLink pg={24022}>A Christmas Carol</BookLink>, or the ten chapters of <BookLink pg={43}>Dr Jekyll and Mr Hyde</BookLink>.</li>
+            <li>Reading aloud? Pause after each chapter of <BookLink pg={11}>Alice’s Adventures in Wonderland</BookLink> or <BookLink pg={12}>Through the Looking-Glass</BookLink> and let someone else answer the question first.</li>
+          </ul>
+          <p>For another book, spend a minute answering three questions. Who was in the last scene? What did they want? What was still unresolved when you closed the book? Keep that last one open.</p>
         </Part>
         <Part title="How Mothli’s recap works">
           <p>
@@ -127,7 +140,7 @@ export const FEATURE_GUIDES: Guide[] = [
       {
         question: "Is the recap free?",
         answer:
-          "Reading, highlights and the free library are free. The story so far, who’s who and the chat are part of Mothli’s paid plan, shown with prices on the front page.",
+          "The public examples and selected classics’ chapter recaps are free without signing in. Personalised Story so far recaps, Cast and chat inside the reader are part of the paid plan.",
       },
     ],
     related: ["/guides/character-list-without-spoilers", "/guides/get-back-into-a-book", "/compare/chatgpt"],
@@ -148,13 +161,14 @@ export const FEATURE_GUIDES: Guide[] = [
           <AustenSample first="cast" />
           <p>Try the free <BookLink pg={1342}>Pride and Prejudice</BookLink> character guide. Pick your chapter and look up a name.</p>
         </Part>
-        <Part title="The problem with character pages">
-          <p>
-            Fan wikis and study guides describe a character’s whole arc: who they marry, who they
-            betray, whether they survive. That is useful once you have finished, and ruinous in chapter
-            twelve. Even a list of “main characters” can be a spoiler when it includes someone who only
-            arrives later.
-          </p>
+        <Part title="How to find a name without a wiki">
+          <p>Open a free character guide, choose the last section you finished and type a surname. If nothing matches, try a first name or a title. Keep the chapter where it is, even if you suspect someone has a second name.</p>
+          <ul>
+            <li><BookLink pg={64317}>The Great Gatsby</BookLink> · Try “Wilson” after Chapter II to see which Wilson runs the garage.</li>
+            <li><BookLink pg={345}>Dracula</BookLink> · Check who wrote the journal before you move on to the letters.</li>
+            <li><BookLink pg={25344}>The Scarlet Letter</BookLink> · Keep the ministers and officials on the balcony straight in Chapter III.</li>
+          </ul>
+          <p>Reading a different edition? Match the last scene you remember before you open a recap. Some editions split letters, parts and chapters differently.</p>
         </Part>
         <Part title="Mothli’s who’s who">
           <p>
@@ -183,7 +197,7 @@ export const FEATURE_GUIDES: Guide[] = [
       {
         question: "How do I look up a character without spoilers?",
         answer:
-          "Read the book in Mothli and open the Cast, or ask Mothli “who is this?” in the chat. It only knows the people and events from the chapters you have read.",
+          "For classics, use the free public chapter guide. For a book on your shelf, open Cast or ask “Who is this?” in the paid companion. Choose a point you have already reached.",
       },
       {
         question: "Does Mothli know about characters I haven’t met yet?",
@@ -207,6 +221,7 @@ export const FEATURE_GUIDES: Guide[] = [
       <>
         <Part title="Ask about the scene you just read">
           <AustenSample first="chat" />
+          <p>Try the <a href="/#demo">interactive bookmark demo</a>. Ask about Darcy at Chapter III. If you’ve finished Chapter XVI, move the ribbon there and ask again. Look for a detail that the earlier answer couldn’t have known.</p>
         </Part>
         <Part title="What a reading companion is for">
           <ul>
@@ -282,6 +297,14 @@ export const FEATURE_GUIDES: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Part title="Open your first EPUB">
+          <ol>
+            <li>Save the EPUB file to your device. On a phone, check Downloads in your files app.</li>
+            <li><a href="/">Sign in to Mothli</a>, choose <strong>Add a book</strong> on your shelf and select the file.</li>
+            <li>Open the book from your shelf. To continue on another device, sign in there with the same account.</li>
+          </ol>
+          <p>Only have a reading list from another service? That list contains titles and reading history. You’ll need the actual DRM-free EPUB. You can also start with a <a href="/library">free classic</a>.</p>
+        </Part>
         <Part title="What you can read">
           <ul>
             <li><strong>EPUB</strong> files that aren’t copy-protected (DRM-free).</li>
@@ -355,6 +378,13 @@ export const FEATURE_GUIDES: Guide[] = [
     updated: UPDATED,
     body: () => (
       <>
+        <Part title="Where to start tonight">
+          <ul>
+            <li><strong>A puzzle before bed.</strong> Pick one case from <BookLink pg={61262}>Poirot Investigates</BookLink> or <a href="/library/authors/agatha-christie">choose a first Agatha Christie novel</a>.</li>
+            <li><strong>A weekend with friends.</strong> Try <BookLink pg={64317}>The Great Gatsby</BookLink>. Stop after Chapter IV and compare what each of you believes about the host.</li>
+            <li><strong>A long adventure.</strong> <a href="/library/authors/alexandre-dumas">Compare Dumas’s books by reading time</a>, then split your favourite into evenings with the <a href={READING_PLAN.path}>reading plan calculator</a>.</li>
+          </ul>
+        </Part>
         <Part title="What’s in the library">
           <p>
             The library is every book{" "}
@@ -431,13 +461,14 @@ export const FEATURE_GUIDES: Guide[] = [
       "Forgot what happened in the book you put down? Five ways to pick it up again, and how to catch up on the plot and characters without spoiling the rest.",
     lede:
       "Life gets in the way, the book sits on the nightstand, and three weeks later you can’t remember why anyone is angry with anyone. Here’s how to get back in without starting over, and without spoiling the rest.",
-    updated: PLAN_DATE,
+    updated: UPDATED,
     body: () => (
       <>
         <Part title="1. Reread the last few pages">
           <p>
-            Go back to the start of the scene you stopped in, or one chapter at most. Your memory of the
-            big picture is usually better than it feels; it’s the last few threads that need picking up.
+            Give yourself five minutes. Go back to the last scene break and read until you reach your bookmark.
+            Cover the next paragraph. Can you picture where you are, who is there and what they want?
+            If you can, keep reading. If one detail is missing, look up just that detail.
           </p>
         </Part>
         <Part title="2. Get a recap that stops where you stopped">
@@ -454,7 +485,8 @@ export const FEATURE_GUIDES: Guide[] = [
             <a href="/guides/character-list-without-spoilers">character list that grows as you read</a>.
           </p>
         </Part>
-        <Part title="4. Look at what you marked">
+        <Part title="4. Leave a note for next time">
+          <p>Write one sentence before you put the book down. Try “We’re in ___, ___ wants ___, and I’m still wondering ___.” A question gives you a reason to come back.</p>
           <p>
             Your own highlights and notes are the best recap of all: they’re what struck <em>you</em>. In
             Mothli they’re kept in your Notebook with the place in the book they came from.

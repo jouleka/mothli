@@ -1,7 +1,7 @@
 {
  "slug": "the-first-of-the-english",
  "rank": 175,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 67804,
  "title": "The First of the English: A Novel",
  "author": "Archibald Clavering Gunter",
@@ -103,6 +103,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3967,
+   "passages": [
+    "“Forward, sir, seeing the best bower cleared,” returns Harry Dalton, the ranking lieutenant of the Dover Lass .",
+    "“Dirk Duyvel and his band of Sea Beggars; and Dirk’s thunderin’ mad and swears he is being badly treated.”",
+    "We saw a dyke burst down this side of Sandvliet and went over to take charge of the farmers’ goods, so if they came to life again we might return em."
    ]
   },
   {
@@ -130,6 +136,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6993,
+   "passages": [
+    "This assertion is made by the sweet voice beside him as confidently as if it came from the Queen of Spain herself.",
+    "At the first fire by the Beggars of the Sea she fainted comfortably away, and has been insensible ever since.",
+    "For in her eyes has come something that has answered to his words: “ Were you the Queen of Spain I love you !”"
+   ],
+   "mentions": [
+    "Captain Chester",
+    "Captain Guy Stanhope Chester",
+    "Dirk Duyvel",
+    "Englishman",
+    "Lieutenant Dalton"
    ]
   },
   {
@@ -222,6 +241,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4715,
+   "passages": [
+    "For one second the Englishman turns after him, a question that has been on his mind every instant since he left her, is now full upon his lips.",
+    "“Well, here’s a stiver to buy pigeon pie for yourself, my little man,” laughs Chester, giving the child a coin.",
+    "“You only gave us six pigeons, Captain Vasco.”"
+   ],
+   "mentions": [
+    "Captain Guido",
+    "Captain Guy",
+    "Captain Guy Stanhope Chester",
+    "Englishman",
+    "Viceroy"
    ]
   },
   {
@@ -270,6 +302,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4040,
+   "passages": [
+    "The voluble little Frenchman darts out to meet him, crying: “He is anxious for you; I told him you had asked for him!”",
+    "“Then I was ready to hate the Spaniards and do Queen Elizabeth’s work,” mutters Guy, after a moment’s pause, “the work that gave me this miniature.”",
+    "“Yes, it came to me under peculiar circumstances,” answers the Englishman, a little sulkily perhaps, for the artist’s tone is somewhat bantering."
+   ],
+   "mentions": [
+    "Captain Guy Stanhope Chester",
+    "Englishman",
+    "Queen Elizabeth",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -327,6 +372,23 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3890,
+   "passages": [
+    "If you have hit her heart you’re the first, and she has had half of Spain at her feet, I’m told.",
+    "“Only what I heard last evening from little Marvedie, son of Touraine the barber.”",
+    "With this Guy tells the astounded Oliver what he saw and heard at the carouse of the Six Drunkards of Brussels in the Painted Inn the night before."
+   ],
+   "mentions": [
+    "Captain Guido",
+    "Captain Guy Stanhope Chester",
+    "Englishman",
+    "Monsieur Oliver",
+    "Niklaas Bodé Volcker",
+    "Queen Elizabeth",
+    "Ridolfi",
+    "Vasco de Guerra",
+    "Viceroy"
    ]
   },
   {
@@ -391,6 +453,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5445,
+   "passages": [
+    "Vasco de Guerra is a suitor for the hand of Mademoiselle Bodé Volcker, the fair Mina that I love.",
+    "As the Spaniard turns his back the Flemish artist is by Chester’s side whispering: “I have done your errand.”",
+    "The color has returned to his face, and he laughs: “It was your lucky coming and the pigeon pie that saved me—for a little while—my friend, my Guido!”"
+   ],
+   "mentions": [
+    "Achille",
+    "Brussels",
+    "Captain Guy Stanhope Chester",
+    "Englishman",
+    "Guido",
+    "Hermoine de Alva",
+    "Marvedie",
+    "Monsieur Oliver",
+    "Spaniard",
+    "Vasco de Guerra",
+    "Viceroy"
    ]
   },
   {
@@ -439,6 +520,28 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5697,
+   "passages": [
+    "Then he takes a hasty look at the tall Dutch clock ticking lazily away in the wine room.",
+    "“Yes, I took the muster-roll of the regiment myself, and saw that Captain was altered to Major.”",
+    "Though theoretically he is present, practically he sees nothing, hears nothing, and the daughter of the Viceroy and Guy Stanhope Chester are alone together."
+   ],
+   "mentions": [
+    "Andalusian",
+    "Bodé Volcker",
+    "Brussels",
+    "Captain Guido",
+    "Captain Guido Amati",
+    "Captain Guy Stanhope Chester",
+    "Countess Mansfeld",
+    "De Busaco",
+    "De Guerra",
+    "Englishman",
+    "Guido",
+    "Hermoine de Alva",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -454,6 +557,28 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3558,
+   "passages": [
+    "The workmen employed upon its base have been brought from Italy, and are under the direct personal supervision of Paciotto, his engineer.",
+    "She remarked to me that Captain Amati, who had brought her barge up so successfully last night, was just the man to take it down this evening.",
+    "Five minutes after they are in the open river, and, though the tide is against them, they are en route toward Sandvliet and safety."
+   ],
+   "mentions": [
+    "Bodé Volcker",
+    "Captain Amati",
+    "Captain Guido",
+    "Captain Guido Amati",
+    "Captain Guy Stanhope Chester",
+    "De Busaco",
+    "Englishman",
+    "Ensign de Busaco",
+    "Guido",
+    "Hermoine de Alva",
+    "Lieutenant Dalton",
+    "Major Guido Amati de Medina",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -530,6 +655,24 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3812,
+   "passages": [
+    "On the morning of the second day after this, Chester lands at Sandwich, and by relays of horses travels as fast as is in man and beast to London.",
+    "“No,” returns Guy, “for every blow I strike against the father brings me nearer to the daughter.”",
+    "“Very well,” answers Her Majesty, “this I forgive you if you gave a good wholesome dinner and plenty of strong wine to those poor famishing officers of the Gueux , Van Tresslong and Lord de la Mark.”"
+   ],
+   "mentions": [
+    "Captain Guy Stanhope Chester",
+    "Dirk Duyvel",
+    "Englishman",
+    "Lieutenant Dalton",
+    "Lord Burleigh",
+    "Queen Bess",
+    "Queen Elizabeth",
+    "Ridolfi",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -564,6 +707,27 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3121,
+   "passages": [
+    "“I beg for law of war, William de Blois, Lord of Tresslong,” says Paciotto, quite haughtily, though hope has left his face.",
+    "“The same law of war that Alva gave to my murdered brother, when he executed him with seventeen other nobles in the Brussels horse market,” answers the Fleming.",
+    "For the town executioner is absent at Middelburg and word of this being now brought to Van Tresslong he raises his voice in the crowd in front of the town hall, proclaiming largess for a hangman."
+   ],
+   "mentions": [
+    "Brussels",
+    "Captain General",
+    "Captain Guy Stanhope Chester",
+    "Dirk Duyvel",
+    "Englishman",
+    "Flemish",
+    "Gueux",
+    "Lieutenant Dalton",
+    "Orange",
+    "Sir Guy",
+    "Spaniard",
+    "Van Tresslong",
+    "Viceroy"
    ]
   },
   {
@@ -628,6 +792,31 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4145,
+   "passages": [
+    "In fact, he will assert Alva’s gold came from a captured galleon and pay Elizabeth her ten per cent. upon the same, the usual impost on such plunder.",
+    "Alva has heard how you sent the Gueux against him laden with powder and ball to fight for their breakfasts.",
+    "‘This horrible and audacious caricature’ went on His Highness ‘was found placarded near my palace."
+   ],
+   "mentions": [
+    "Achille",
+    "Brussels",
+    "Captain Guy Stanhope Chester",
+    "Dover Lass",
+    "Englishman",
+    "Flemish",
+    "Gueux",
+    "Guido",
+    "Hermoine de Alva",
+    "Lieutenant Dalton",
+    "Major Guido Amati de Medina",
+    "Netherlands",
+    "Orange",
+    "Paciotto",
+    "Queen Elizabeth",
+    "Sir Guy",
+    "Viceroy"
    ]
   },
   {
@@ -662,6 +851,62 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3963,
+   "passages": [
+    "Promise me, Guido,” his tone is very anxious, “if you cannot sleep here, that you will at least come every night and every morning and see if carrier pigeon has brought message from me.",
+    "Then he said to me, ‘You’ve let the pigeons go, you must take a letter— Misericorde! my friend!",
+    "The place he has been put into by Niklaas has a little lattice door, through it all sound in the sanctum of the merchant can be easily heard."
+   ],
+   "mentions": [
+    "Achille",
+    "Bodé Volcker",
+    "Brussels",
+    "Captain Amati",
+    "Captain Andrea Blanco",
+    "Captain Guido",
+    "Captain Guido Amati",
+    "Captain Guy Stanhope Chester",
+    "De Busaco",
+    "Englishman",
+    "Flemish",
+    "Guido",
+    "Hermoine de Alva",
+    "Jacobszoon",
+    "Mina Bodé Volcker",
+    "Monsieur Oliver",
+    "Netherlands",
+    "Niklaas Bodé Volcker",
+    "Olins",
+    "Paciotto",
+    "Sir Guy"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3920,
+   "passages": [
+    "With this thought Guy, with light steps, crosses the room and locks the door.",
+    "Then with lie on his lips Guy turns suddenly away, for the Burgomaster’s rap is heard on the door.",
+    "Dost remember the bargains I gave to her duenna, Major Guido Amati de Medina?"
+   ],
+   "mentions": [
+    "Bodé Volcker",
+    "Brussels",
+    "Captain Guy Stanhope Chester",
+    "Englishman",
+    "Flemish",
+    "Guido",
+    "Hermoine de Alva",
+    "Major Guido",
+    "Major Guido Amati de Medina",
+    "Mina Bodé Volcker",
+    "Olins",
+    "Orange",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -713,6 +958,35 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3393,
+   "passages": [
+    "“Yes, by my advice about the Gueux , you are now called the astute, the wise, far-seeing old fox Burleigh.”",
+    "“By the by,” says Guy, “ speaking of Spaniards, have you heard anything of our friend, Major Guido Amati?”",
+    "He first looks about for pilot knowing the inland waters in which he is to sail his ship, and quickly engages a harum-scarum Friesland freebooter called ’t Hoen ( Anglice the Chicken)."
+   ],
+   "mentions": [
+    "Achille",
+    "Bodé Volcker",
+    "Captain Chester",
+    "Captain Guy Stanhope Chester",
+    "Dover Lass",
+    "Englishman",
+    "Fleming",
+    "Gueux",
+    "Guido",
+    "Hollander",
+    "Lieutenant Dalton",
+    "Lord Burleigh",
+    "Major Guido",
+    "Mina Bodé Volcker",
+    "Monsieur Oliver",
+    "Netherlands",
+    "Orange",
+    "Queen Elizabeth",
+    "Sir Guy",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -733,6 +1007,30 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3602,
+   "passages": [
+    "So buckling on sharp iron Friesland skates, the two fly over the smooth frozen Zuyder Zee, and in a few seconds are at the vessels of the Gueux .",
+    "Soon balls are whistling over the bulwarks and through the rigging of the Dover Lass in stinging volleys, as well as scattering shots.",
+    "“I swear it by this cross my mother gave me,” says the little Ensign, putting crucifix to his lips."
+   ],
+   "mentions": [
+    "Beggars",
+    "Captain Guido",
+    "Captain Guido Amati",
+    "Captain Guy Stanhope Chester",
+    "De Busaco",
+    "Dover Lass",
+    "Dutchman",
+    "Englishman",
+    "Ensign de Busaco",
+    "Gueux",
+    "Guido",
+    "Hermoine de Alva",
+    "Holland",
+    "Netherlands",
+    "Sir Guy",
+    "Spaniard"
    ]
   },
   {
@@ -755,6 +1053,28 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3506,
+   "passages": [
+    "“Certainly not—for I never had them manufactured—I felt I was suspected even when I reached Malines—so I gave no order about the keys, and before I fled from Brussels destroyed the drafts,” answers Oliver.",
+    "In the locker in the other side of the boat Chester has found four Spanish arquebuses with ammunition, a sword and a battle axe.",
+    "With this come two reports, and the soldiers lie doubled up with arquebus balls between their ribs, as the little skiff enters the Amstel river."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Brussels",
+    "Captain Chester",
+    "Captain Guy Stanhope Chester",
+    "Dover Lass",
+    "Dutchman",
+    "Englishman",
+    "Fleming",
+    "Gueux",
+    "Guido",
+    "Holland",
+    "Hollander",
+    "Orange",
+    "Spaniard"
    ]
   },
   {
@@ -775,6 +1095,27 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3640,
+   "passages": [
+    "“Tell me of my wife in Delft, Margaret Enkhuysen—you left there, didn’t you?” asks another.",
+    "In all this fight Guy and Haring have stood side by side with Kenau Hasselaer.",
+    "“Oh he—he came part way,” falters Guy, and goes with Haring to make arrangements for their journey."
+   ],
+   "mentions": [
+    "Bodé Volcker",
+    "Captain Guy Stanhope Chester",
+    "Captain Wybout Ripperda",
+    "Dutchman",
+    "Englishman",
+    "Guido",
+    "Holland",
+    "John Haring",
+    "Mina Bodé Volcker",
+    "Niklaas Bodé Volcker",
+    "Orange",
+    "Pieter Kies",
+    "Spaniard"
    ]
   },
   {
@@ -816,6 +1157,38 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5527,
+   "passages": [
+    "The house though reached by the walk, is situated right upon the dyke itself, giving it a water view and summer breezes blowing up the Schelde.",
+    "And he told me; but before he left said, ‘I venture this is not the last you will see of Colonel Guido Amati.",
+    "“The Englishman is very well able to take care of himself, so we’ll let him alone and return to Colonel Guido Amati.”"
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Beggars",
+    "Bodé Volcker",
+    "Captain Andrea Blanco",
+    "Captain Guido",
+    "Captain Guido Amati",
+    "Captain Guy Stanhope Chester",
+    "Countess Mansfeld",
+    "De Busaco",
+    "Dirk Duyvel",
+    "Dover Lass",
+    "Dutchman",
+    "Englishman",
+    "Flemish",
+    "Gueux",
+    "Guido",
+    "Hasselaer",
+    "Hermoine de Alva",
+    "Holland",
+    "John Haring",
+    "Lieutenant Dalton",
+    "Mina Bodé Volcker",
+    "Miss Brunette",
+    "Viceroy"
    ]
   },
   {
@@ -843,6 +1216,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2913,
+   "passages": [
+    "Then the girl suddenly puts her arms about the lost one that has returned to her and whispers impulsively: “Oh, my Guido, if we never had to say good-night!”",
+    "So far the dying Paciotto has told him the truth.",
+    "The Fortress dominates the town and could prevent any rebellion or uprising, but the policing of the place is left entirely to the burghers themselves."
+   ],
+   "mentions": [
+    "Bodé Volcker",
+    "Captain Guy Stanhope Chester",
+    "Dover Lass",
+    "Englishman",
+    "Frenchman",
+    "Gueux",
+    "Guido",
+    "Holland",
+    "Lieutenant Dalton",
+    "Martin Corker",
+    "Paciotto"
    ]
   },
   {
@@ -870,6 +1262,24 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2514,
+   "passages": [
+    "This is instantly opened by Alida, who is apparently waiting.",
+    "You saw him before, you remember, at the merchant Bodé Volcker’s.",
+    "“What need of such long testament?” asks Guy, who has looked upon the scene astonished, Miss Hermoine, giving him new views of her character."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Bodé Volcker",
+    "Brussels",
+    "Captain Guy Stanhope Chester",
+    "Doña Hermoine",
+    "Guido",
+    "Holland",
+    "Miss Hermoine",
+    "Netherlands",
+    "Viceroy"
    ]
   },
   {
@@ -883,6 +1293,32 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4765,
+   "passages": [
+    "“Bodé Volcker is as grand a buccaneer as ever walked the plank,” whispers that mariner as he makes report to Chester.",
+    "It is this careless line that has brought My Lord of Alva so suddenly from Nijmegen , where he has been forwarding munitions to the besieging army round Haarlem.",
+    "“Yes, papa; that was the night I told you of, when he protected me from the Gueux.”"
+   ],
+   "mentions": [
+    "Alida",
+    "Bodé Volcker",
+    "Brussels",
+    "Captain Guy Stanhope Chester",
+    "Countess de Pariza",
+    "De Busaco",
+    "Doña Hermoine",
+    "Englishman",
+    "Gueux",
+    "Guido",
+    "Hermoine de Alva",
+    "Holland",
+    "Martin Corker",
+    "Miss Hermoine",
+    "Netherlands",
+    "Orange",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -896,6 +1332,30 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3575,
+   "passages": [
+    "All this day during which his sweetheart has been obtaining papa’s consent, Chester has worked like a beaver laying in winter store.",
+    "‘The First of the English,’ though he wars against Alva, is a true son of Rome.",
+    "This man who was a friend of Oliver, the traitor in my household, whose attack on Mons gave Orange time to rise with all of Holland; this man who robbed me for his queen of my Italian treasure?"
+   ],
+   "mentions": [
+    "Achille",
+    "Alida",
+    "Bodé Volcker",
+    "Captain Andrea Blanco",
+    "Captain Guy Stanhope Chester",
+    "Countess de Pariza",
+    "Dover Lass",
+    "Englishman",
+    "Guido",
+    "Holland",
+    "Lieutenant Dalton",
+    "Martin Corker",
+    "Orange",
+    "Señora Sebastian",
+    "Spaniard",
+    "Viceroy"
    ]
   },
   {
@@ -1018,6 +1478,41 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 8379,
+   "passages": [
+    "In his military mind has sprung this idea: “ The butchery of the musicians was warning to my boats that their captain is beset. ”",
+    "And now in after years that picture is attributed to the early brush of Murillo, and goes to make that Master’s glory—tourists being told it is without price.",
+    "Then her face grows serious and she falters: “What awful risks you took to win your bride, my Guy—my Englishman!”"
+   ],
+   "mentions": [
+    "Achille",
+    "Alida",
+    "Amsterdam",
+    "Bodé Volcker",
+    "Captain Guy Stanhope Chester",
+    "Captain Wybout Ripperda",
+    "Cecil",
+    "Countess de Pariza",
+    "Dirk Duyvel",
+    "Dover Lass",
+    "Englishman",
+    "Father Anastasius",
+    "Fleming",
+    "Frenchman",
+    "Guido",
+    "Hasselaer",
+    "Hermoine de Alva",
+    "Hoen",
+    "Holland",
+    "Lieutenant Dalton",
+    "Orange",
+    "Paciotto",
+    "Queen Bess",
+    "Queen Elizabeth",
+    "Sir Guy",
+    "Sir William",
+    "Viceroy"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-new-terror",
  "rank": 299,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76493,
  "title": "The New Terror",
  "author": "Gaston Leroux",
@@ -38,6 +38,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 530,
+   "passages": [
+    "At that period Cordélia had already given me her heart, the budding heart of a little maid of eight.",
+    "They postponed our trip on horseback for five years from then, and packed me off to America, which seemed to me a cruel and bitter mockery."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter II",
    "people": [
@@ -48,6 +58,26 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1391,
+   "passages": [
+    "Boxing, tennis, golf, riding, swimming, boating, into which I fiercely threw myself, diverted my thoughts from Cordélia without making me forget her.",
+    "At length I reached my twenty-fourth year, and I sailed in the mail steamer to Havre.",
+    "Dearest Cordélia, we shall have heaps of beautiful children crowding round our knee."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1554,
+   "passages": [
+    "Old Surdon, the man-servant, who was never a gossip, gave me to understand by a gesture that he knew nothing.",
+    "My dislike was still further increased when I found myself there with old Surdon and Mathilde, his wife, but without Cordélia.",
+    "He told me that he was a celebrated English painter, and people in the country round said of him that he was “a bit touched.”"
+   ],
+   "mentions": [
+    "Cordélia"
    ]
   },
   {
@@ -61,6 +91,15 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1779,
+   "passages": [
+    "On opening it I found a line from my uncle who had written a hurried scrawl from the Tyrol.",
+    "Then, oh then, a few days later, I received eight pages from Cordélia—eight long pages which made me weep for joy.",
+    "The wedding breakfast, in accordance with Cordélia’s wishes, was called lunch."
+   ],
+   "mentions": [
+    "Cordélia"
    ]
   },
   {
@@ -74,6 +113,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1242,
+   "passages": [
+    "My uncle read the card, turned pale, lifted his eyes and looked at Cordélia, who also read it.",
+    "In short, in this effulgent portrait it was as though Cordélia’s soul came to greet you from the first with a divine smile which emanated from the entire expression of her face.",
+    "When I went to Hennequeville I saw a man outside the garden gate looking up at the empty house."
+   ],
+   "mentions": [
+    "Cordélia"
    ]
   },
   {
@@ -87,6 +135,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4435,
+   "passages": [
+    "You must know that Cordélia came back to the house one evening with a stranger whom she had discovered in a farmyard painting some wench feeding her fowls.",
+    "“The portrait which Patrick sent to me and I ordered to be taken down into the cellar.”",
+    "“I’m glad of that,” I returned as I gazed into my Cordélia’s face with the tenderest expression."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Hector",
+    "Surdon"
    ]
   },
   {
@@ -100,6 +159,16 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 838,
+   "passages": [
+    "That was true, but I more or less learned for the first time the meaning of catalepsy from the village doctor whom Surdon brought back.",
+    "By what fatality had Cordélia fallen asleep at the very moment when she was in my arms?"
+   ],
+   "mentions": [
+    "Cordélia",
+    "Mathilde",
+    "Surdon"
    ]
   },
   {
@@ -113,6 +182,81 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2559,
+   "passages": [
+    "The story which he told, straightway induced the doctor to leave, and he did not even take the trouble to return to his house and change his clothes.",
+    "And my thoughts were revolving, endlessly revolving, round the extraordinary language uttered by Cordélia in the interval between the two sleeps.",
+    "Dr. Thurel had seated himself in the boudoir without a sound, and I had closed the door behind me."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector",
+    "Surdon"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 958,
+   "passages": [
+    "Surdon wanted to saddle Thunder and Monarch, or to get out the gig so that we might go for a long drive before lunch, but Cordélia would not hear of it.",
+    "But one thing was certain: I felt distinctly uneasy.",
+    "My uncle had been for a short walk with Cordélia, and when she returned her face was beaming with happiness."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Hector",
+    "Mathilde",
+    "Surdon"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2334,
+   "passages": [
+    "Remember the altogether unforeseen attitude of a Cordélia filled with gratitude and affection.",
+    "And I was powerless against Cordélia’s determination to remain at the window.",
+    "Cordélia and I knew English perfectly, but we did not speak it when we were together."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1586,
+   "passages": [
+    "Or rather did it not seem that I had but to press Cordélia’s lips with my own to cause a repetition of the catastrophe of the night before?",
+    "My pace, however, began to slacken when I left the poplars behind me; and soon I had considerable obstacles to surmount in order to follow the stream.",
+    "It was none the less beautiful, but truth to tell, the scene and the charm of this sylvan bower were just then the least of my preoccupations."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1523,
+   "passages": [
+    "It explained quite clearly why my poor dear Cordélia was the victim of these perverse and uncanny influences.",
+    "Dr. Thurel’s intervention had been fruitless, because the instigator of the mischief was near at hand, prowling round us, prowling round her .",
+    "The picture at once vanished, that is to say, nothing remained on the surface of the water but Patrick’s reflection."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel"
    ]
   },
   {
@@ -126,6 +270,46 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1834,
+   "passages": [
+    "Moreover I left word for Surdon to join us in Paris the following day with our luggage; and we went off in the small car, which I drove myself.",
+    "He at once asked after Cordélia, and was so greatly interested in my story of what happened on the second night of my honeymoon, that he took me off with him to his flat.",
+    "The Colosseum greatly attracted Cordélia, who told me mournful stories about the martyrdom of the early Christians."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector",
+    "Surdon"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 494,
+   "passages": [
+    "We went to Capri Sorrento and Castellammare.",
+    "After Naples we retraced our steps to Florence, and finally we reached Venice which I had reserved for the last."
+   ],
+   "mentions": [
+    "Cordélia"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 824,
+   "passages": [
+    "It was in this hotel, it seems, that Alfred de Musset fell ill and learned the treachery of his lady love, George Sand.",
+    "And then suddenly, observing my bewilderment, she came to a stop, and declined to say another word about her visit to the Salute."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector"
    ]
   },
   {
@@ -139,6 +323,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3151,
+   "passages": [
+    "The mere thought of it made me shake with fever, but could I doubt the truth when I recalled what had passed that very day between Cordélia and me?",
+    "Whereupon Patrick began to laugh, and I seemed to hear Cordélia laugh as well.",
+    "“Calm yourself, monsieur,” he returned with characteristic English coolness."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector",
+    "Surdon"
    ]
   },
   {
@@ -159,6 +355,36 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2482,
+   "passages": [
+    "At the sound of my voice Cordélia gave a start and raised her head, and I perceived that she was deadly pale.",
+    "We strolled to the Piazzetta, and even went as far as the Café de Florian, where we drank port to the music of the guitar.",
+    "Here the Comte de C—— alone enjoyed this privilege, so that at that hour, when the gardens were closed, it was as though we were in the Comte’s own private property."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Hector",
+    "Patrick",
+    "Surdon"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1249,
+   "passages": [
+    "But I, O Cordélia, I was never anything but a poor man in love, and I am still but a poor man in love before your dead heart as I was before your living heart....",
+    "The preliminary investigation took some time, and was postponed by the illness which came upon me as a result of the tragedy.",
+    "That is what Dr. Thurel called death by astral traumatism...."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Dr. Thurel",
+    "Patrick",
+    "Surdon"
    ]
   },
   {
@@ -226,6 +452,17 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 7593,
+   "passages": [
+    "Had Cordélia met a little of you and a little of me, in one and the same man, she would have been happy; at least I like to think so.",
+    "He, likewise, had never seen the husband, but he told me that his name was Gérard Beauvisage.",
+    "The four friends looked at each other smiling, and Captain Michel grew pale, whereupon seeing that they had carried matters too far they hung their heads."
+   ],
+   "mentions": [
+    "Cordélia",
+    "Hector",
+    "Patrick"
    ]
   }
  ]

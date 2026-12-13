@@ -1,7 +1,7 @@
 {
  "slug": "alices-adventures-in-wonderland",
  "rank": 4,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 11,
  "title": "Alice's Adventures in Wonderland",
  "author": "Lewis Carroll",
@@ -52,6 +52,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2184,
+   "passages": [
+    "In another moment down went Alice after it, never once considering how in the world she was to get out again.",
+    "There was nothing else to do, so Alice soon began talking again.",
+    "“What a curious feeling!” said Alice; “I must be shutting up like a telescope.”"
    ]
   },
   {
@@ -65,6 +71,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2097,
+   "passages": [
+    "Alice’s Right Foot, Esq., Hearthrug, near the Fender, ( with Alice’s love ).",
+    "As she said this she looked down at her hands, and was surprised to see that she had put on one of the Rabbit’s little white kid gloves while she was talking.",
+    "So she began again: “Où est ma chatte?” which was the first sentence in her French lesson-book."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -106,6 +121,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1700,
+   "passages": [
+    "“I beg your pardon!” said the Mouse, frowning, but very politely: “Did you speak?”",
+    "“You promised to tell me your history, you know,” said Alice, “and why it is you hate—C and D,” she added in a whisper, half afraid that it would be offended again.",
+    "“A knot!” said Alice, always ready to make herself useful, and looking anxiously about her."
+   ],
+   "mentions": [
+    "Alice",
+    "Mouse"
    ]
   },
   {
@@ -128,6 +153,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2614,
+   "passages": [
+    "She went in without knocking, and hurried upstairs, in great fear lest she should meet the real Mary Ann, and be turned out of the house before she had found the fan and gloves.",
+    "Presently the Rabbit came up to the door, and tried to open it; but, as the door opened inwards, and Alice’s elbow was pressed hard against it, that attempt proved a failure.",
+    "“We must burn the house down!” said the Rabbit’s voice; and Alice called out as loud as she could, “If you do, I’ll set Dinah at you!”"
+   ],
+   "mentions": [
+    "Alice",
+    "Dinah"
    ]
   },
   {
@@ -155,6 +190,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2189,
+   "passages": [
+    "“I can’t explain myself , I’m afraid, sir,” said Alice, “because I’m not myself, you see.”",
+    "“Not quite right, I’m afraid,” said Alice, timidly; “some of the words have got altered.”",
+    "Alice was more and more puzzled, but she thought there was no use in saying anything more till the Pigeon had finished."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -175,6 +219,15 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2594,
+   "passages": [
+    "He was looking up into the sky all the time he was speaking, and this Alice thought decidedly uncivil.",
+    "“I don’t know of any that do,” Alice said very politely, feeling quite pleased to have got into a conversation.",
+    "“Cheshire Puss,” she began, rather timidly, as she did not at all know whether it would like the name: however, it only grinned a little wider."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -202,6 +255,15 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2291,
+   "passages": [
+    "“Very uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep, I suppose it doesn’t mind.”",
+    "Alice felt dreadfully puzzled, The Hatter’s remark seemed to have no sort of meaning in it, and yet it was certainly English.",
+    "“They lived on treacle,” said the Dormouse, after thinking a minute or two."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -215,6 +277,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2486,
+   "passages": [
+    "“Yes, it is his business!” said Five, “and I’ll tell him—it was for bringing the cook tulip-roots instead of onions.”",
+    "“May it please your Majesty,” said Two, in a very humble tone, going down on one knee as he spoke, “we were trying—”",
+    "“Who are you talking to?” said the King, going up to Alice, and looking at the Cat’s head with great curiosity."
+   ],
+   "mentions": [
+    "Alice",
+    "Cat",
+    "White Rabbit"
    ]
   },
   {
@@ -235,6 +308,34 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2272,
+   "passages": [
+    "She had quite forgotten the Duchess by this time, and was a little startled when she heard her voice close to her ear.",
+    "“Let’s go on with the game,” the Queen said to Alice; and Alice was too much frightened to say a word, but slowly followed her back to the croquet-ground.",
+    "“Ah! then yours wasn’t a really good school,” said the Mock Turtle in a tone of great relief."
+   ],
+   "mentions": [
+    "Alice"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2037,
+   "passages": [
+    "He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice.",
+    "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last: “and I do so like that curious song about the whiting!”",
+    "He looked at the Gryphon as if he thought it had some kind of authority over Alice."
+   ],
+   "mentions": [
+    "Alice",
+    "Caterpillar",
+    "Father William",
+    "Gryphon",
+    "Mock Turtle",
+    "White Rabbit"
    ]
   },
   {
@@ -248,6 +349,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1878,
+   "passages": [
+    "“A nice muddle their slates’ll be in before the trial’s over!” thought Alice.",
+    "The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse.",
+    "The miserable Hatter dropped his teacup and bread-and-butter, and went down on one knee."
+   ],
+   "mentions": [
+    "Alice",
+    "Dormouse",
+    "Gryphon",
+    "Hare",
+    "Hatter",
+    "Hearts",
+    "White Rabbit"
    ]
   },
   {
@@ -268,6 +384,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2124,
+   "passages": [
+    "“Well, I shan’t go, at any rate,” said Alice: “besides, that’s not a regular rule: you invented it just now.”",
+    "“It must have been that,” said the King, “unless it was written to nobody, which isn’t usual, you know.”",
+    "My notion was that you had been (Before she had this fit) An obstacle that came between Him, and ourselves, and it."
+   ],
+   "mentions": [
+    "Alice",
+    "Gryphon",
+    "Hare",
+    "Lizard",
+    "Mock Turtle",
+    "Mouse",
+    "White Rabbit"
    ]
   }
  ]

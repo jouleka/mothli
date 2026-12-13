@@ -1,7 +1,7 @@
 {
  "slug": "the-case-book-of-sherlock-holmes",
  "rank": 78,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 69700,
  "title": "The Case-book of Sherlock Holmes",
  "author": "Arthur Conan Doyle",
@@ -162,6 +162,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 9745,
+   "passages": [
+    "\"It can't hurt now,\" was Mr. Sherlock Holmes's comment when, for the tenth time in as many years, I asked his leave to reveal the following narrative.",
+    "Yes, by Gripes! if it had not been for his poisonous, lying tongue that explains and soothes, I'd have left him that very night.",
+    "The beautiful house and grounds indicated that Baron Gruner was, as Sir James had said, a man of considerable wealth."
    ]
   },
   {
@@ -231,6 +237,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 7705,
+   "passages": [
+    "However, Mr. Dodd, it was not to discuss the science of observation that you called upon me this morning.",
+    "In the train I asked Dodd one more question which I wished our companion to hear.",
+    "The African sun flooded through the big, curtainless windows, and every detail of the great, bare, whitewashed dormitory stood out hard and clear."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes",
+    "Sir James"
    ]
   },
   {
@@ -323,6 +340,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5636,
+   "passages": [
+    "He knew only too well the immense risks taken by Holmes, and was well aware that what he said was more likely to be under-statement than exaggeration.",
+    "Old Baron Dowson said the night before he was hanged that in my case what the law had gained the stage had lost.",
+    "\"What is it, then?\" asked Merton anxiously, as his companion turned to him."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -357,6 +384,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6045,
+   "passages": [
+    "\"It is certainly the last thing you need,\" said Holmes, staring at our visitor's hideous mouth.",
+    "\"Suppose I tell you that it was Barney Stockdale to whom you spoke?\" said Holmes.",
+    "She smiled—yes, by Heaven! she smiled, like the heartless fiend she was, as he looked up at her."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -401,6 +438,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5957,
+   "passages": [
+    "\"Matilda Briggs was not the name of a young woman, Watson,\" said Holmes, in a reminiscent voice.",
+    "\"I fear that there is pain for you, Mr. Ferguson, whatever the solution may be,\" said he.",
+    "\"I came early because my friends, Mr. Holmes and Dr. Watson, have been persuaded to come down and spend an evening with us.\""
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -460,6 +507,17 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 6203,
+   "passages": [
+    "But business brought me over here some time ago, and so, as you say, my outfit is nearly all London.",
+    "But you can imagine, Mr. Holmes, what a terrific shock—pleasant but terrific—it was for me when I heard of this unparalleled good fortune.",
+    "Sure enough, I found his chubby face smiling up at me from the Rogues' Portrait Gallery."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mrs. Hudson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -521,6 +579,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 9572,
+   "passages": [
+    "\"There you have it,\" said Sherlock Holmes, knocking out the ashes of his after-breakfast pipe and slowly refilling it.",
+    "\"It is only for the young lady's sake that I touch your case at all,\" said Holmes sternly.",
+    "In spite of the very evident dislike which Mr. Bates has to his employer, I gather from him that when the alarm came he was undoubtedly in his library."
+   ],
+   "mentions": [
+    "Billy",
+    "Dr. Watson",
+    "Mr. Ferguson",
+    "Mr. James",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -565,6 +636,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 7643,
+   "passages": [
+    "When I arrived at Baker Street I found him huddled up in his arm-chair with updrawn knees, his pipe in his mouth and his brow furrowed with thought.",
+    "What Sherlock Holmes was about to suggest will never be known, for at this moment the door opened and a young lady was shown into the room.",
+    "\"I don't think you have anything to fear now for a week at least,\" Holmes answered."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Jack",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -649,6 +731,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 7170,
+   "passages": [
+    "As I walked I heard a shout behind me, and there was Harold Stackhurst waving his hand in cheery greeting.",
+    "He strode off upon his way, while Stackhurst, with angry eyes, stood glaring after him.",
+    "Behind him came Stackhurst, hatless and panting, almost as distrait as his companion."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -683,6 +775,16 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4450,
+   "passages": [
+    "\"This is Mrs. Merrilow, of South Brixton,\" said my friend, with a wave of the hand.",
+    "When our hansom deposited us at the house of Mrs. Merrilow, we found that plump lady blocking up the open door of her humble but retired abode.",
+    "One night my cries brought Leonardo to the door of our van."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -752,6 +854,18 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6232,
+   "passages": [
+    "\"Only that it is in the centre of Shoscombe Park, and that the famous Shoscombe stud and training quarters are to be found there.\"",
+    "\"I am not clear yet what you want me to do in this matter, Mr. Mason,\" he said at last.",
+    "\"Well, Watson, that's done it,\" said Holmes, as he fastened the lead to the neck of the excited spaniel."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes",
+    "Sir James",
+    "William"
    ]
   },
   {
@@ -782,6 +896,16 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1036,
+   "passages": [
+    "He says he was junior partner of Brickfall and Amberley, who are manufacturers of artistic materials.",
+    "It was late that evening before I returned to Baker Street and gave an account of my mission.",
+    "\"I have, of course, studied it, and yet I should be interested to have your impression,\" said Holmes."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   }
  ]

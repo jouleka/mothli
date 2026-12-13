@@ -1,9 +1,9 @@
 {
  "slug": "the-nowadays-girls-in-the-adirondacks",
  "rank": 262,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76084,
- "title": "The Nowadays Girls in the Adirondacks : $b Or, The Deserted Bungalow on Saranac Lake",
+ "title": "The Nowadays Girls in the Adirondacks: Or, The Deserted Bungalow on Saranac Lake",
  "author": "Gertrude Hall Brownell",
  "blurb": "\"The Nowadays Girls in the Adirondacks: or, The Deserted Bungalow on Saranac…\" by Gertrude Calvert Hall is a juvenile adventure novel written in the early 20th century.",
  "genres": [
@@ -101,6 +101,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1815,
+   "passages": [
+    "And Rose had her special reasons for wanting to look at least \"smart\" when she reached Sylvia's apartment.",
+    "\"I wasn't sure,\" and Rose turned at the entrance of the butler with the tray of tea things as though she expected to see some one else.",
+    "\"Well, are you surprised to see me?\" demanded Alice, a moment later, when the maid had left the room."
    ]
   },
   {
@@ -135,6 +141,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2004,
+   "passages": [
+    "\"New York is the best place in the world to get them, and in a hurry, too,\" said Rose.",
+    "Well, when it did Sylvia, Rose, Hazel and Alice would not only be ready for it, but waiting impatiently.",
+    "The pleasant days at Miss Stevenson's school came to an end in the glories of commencement, with \"sweet girl graduates\" galore."
+   ],
+   "mentions": [
+    "Alice",
+    "Miss Pursell",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -155,6 +173,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1867,
+   "passages": [
+    "\"Why, he didn't even hint anything to me the last time he wrote,\" said Rose, the colour gradually coming back to her cheeks.",
+    "His firm was very nice to him, granted him a leave of absence and all that, and even sent one of their young men from the office away with Roy.",
+    "\"Not in the least, my dear,\" answered Sylvia, as she was making the necessary connection, a central being dispensed with."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Miss Pursell",
+    "Mrs. Pursell",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -184,6 +216,23 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2086,
+   "passages": [
+    "The door swung shut, closing Sylvia away from her chums, and they only heard the murmur of her voice as she talked.",
+    "\"Are you worried, dear?\" asked Sylvia, in a whisper, as Alice and Hazel led the way to the library for dance practice.",
+    "Trunks began to fill, and finally came the day when the Nowadays Club held a last informal meeting in the home of Sylvia."
+   ],
+   "mentions": [
+    "Alice",
+    "Aunt Theodora Leigh Brownley",
+    "Hazel",
+    "Miss Pursell",
+    "Mr. Pursell",
+    "Mrs. Pursell",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -218,6 +267,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1537,
+   "passages": [
+    "But Hazel knew how to put up the barriers, though she smiled innocently enough at the youth.",
+    "\"Sylvia—Hazel—all of you—you must remember Ruth Benton,\" said Mrs. Brownley.",
+    "\"You certainly have a fine trip ahead of you,\" Jack said, when the objective of the Nowadays Girls had been revealed to him."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Miss Pursell",
+    "Miss Stevenson",
+    "Mrs. Pursell",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -231,6 +295,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2004,
+   "passages": [
+    "\"What are we going to do when we get to Old Forge?\" asked Rose.",
+    "\"It's where you have to carry your boat, and everything in it, over dry land, from one body of water to another,\" said Sylvia.",
+    "It was when Alice went with Sylvia to get a glass of lemonade, after the sixth dance, that she made a discovery."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -244,6 +321,75 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2650,
+   "passages": [
+    "\"We must tell Aunt Theodora at once,\" was the decision the three girls reached for Alice, since she was too nervous to decide for herself.",
+    "But the ring was not found, and Alice had much ado to keep from falling the tears that brimmed into her eyes.",
+    "\"Oh, Sylvia!\" she called, pretending she had seen her chum at the hall entrance, and she fled with a rustle of skirts."
+   ],
+   "mentions": [
+    "Alice",
+    "Baby",
+    "Hazel",
+    "Miss Harrow",
+    "Rose",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1437,
+   "passages": [
+    "Now Alice was a good swimmer—in fact all the Nowadays Girls were—and she had held her breath as she felt the waters closing over her.",
+    "Very much bedraggled, and not a little embarrassed, Alice was helped on shore near a small summer cottage, the owner of which at once sent his wife to look after the unfortunate one.",
+    "Reassuring word was also sent to Mrs. Brownley, for fear she would hear an exaggerated report of the accident and worry unnecessarily."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Sylvia Pursell",
+    "Tupson"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1380,
+   "passages": [
+    "\"Oh, are you sure you're all right?\" asked Rose, anxiously, while the circle of caddies stood in an outer ring, grinning sympathetically.",
+    "The girls insisted on Rose taking her drive again, and she went far beyond the bunker.",
+    "There was a last dance at the hotel, a dance that brought forth many expressions of regret from the young men who had enjoyed the company of the Nowadays Girls."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2159,
+   "passages": [
+    "As has been said, the journey may be made in a day, enabling one, with proper equipment and by using due speed, to reach Raquette Lake in time for a late dinner.",
+    "\"About what time do you think we shall get to Raquette Lake?\" asked Sylvia of the man in her boat, when they were once more under way.",
+    "\"Oh!\" screamed Rose as a particularly vivid flash and a crash of thunder came almost together."
+   ],
+   "mentions": [
+    "Alice",
+    "Baby",
+    "Hazel",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -257,6 +403,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 990,
+   "passages": [
+    "\"It's better than I expected, my dears,\" said Mrs. Brownley, after a quick survey of the small bedrooms opening from the main apartment.",
+    "Mrs. Brownley and the girls proceeded to make themselves comfortable, and to wait for the blaze to dry some of their damp garments and their shoes.",
+    "This they all decided when one of the guides went out to find the nearest telephone to communicate with the Antlers."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -305,6 +463,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2685,
+   "passages": [
+    "\"What is it?\" she turned to ask Sylvia, who, too, had arisen, and hastily garbed herself in whatever was nearest to hand.",
+    "\"All right, they're here now, at least some men are calling to me to come to them,\" Bob said.",
+    "\"Oh, isn't it just glorious!\" cried Natalie, as she stood in the doorway and waved her hand toward the guides' camp."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -332,6 +502,74 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1550,
+   "passages": [
+    "\"Who is he?\" asked Rose of Sylvia in a whisper as they came to the edge of the dock and looked with longing eyes—all four of the Nowadays Girls—at the boat.",
+    "\"And you go with the boat,\" said Sylvia to the sour-faced man, sour no longer now that he realised he would have employment.",
+    "\"She was built to allow folks to spend a night or two out in her,\" said Mr. Wrack, as he sat at the wheel."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Mr. Parson",
+    "Natalie",
+    "Rose",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1578,
+   "passages": [
+    "\"You did put the lunch aboard; didn't you?\" asked Rose, a \"horrible suspicion gnawing at her vitals,\" as she confessed afterward.",
+    "\"It would have been nice if Natalie and her husband had come along,\" said Rose.",
+    "Osprey Island was reached in due season, and finding a secluded spot, the girls moored their boat, went ashore and had lunch."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Natalie",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1424,
+   "passages": [
+    "\"Can't you make it work?\" asked Hazel, when Sylvia had spent some time over the self-starter.",
+    "\"It's the ignition,\" declared Sylvia, who came back in the gathering twilight to report that she could find no one to help in the comparatively short distance she went away from the others.",
+    "The Clytie started forward and then suddenly brought up with a jerk that jarred the girls."
+   ],
+   "mentions": [
+    "Alice",
+    "Baby",
+    "Hazel",
+    "Rose",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2057,
+   "passages": [
+    "\"We don't have to stay there, we can sleep on the boat and anchor it out in the lake,\" said Alice.",
+    "\"It will be an experience before we have finished,\" said Hazel, with a short laugh.",
+    "\"Well, the first thing to do is to go ashore and find a stone for an anchor,\" said Sylvia, getting practical suddenly."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -345,6 +583,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1648,
+   "passages": [
+    "\"Well, I hope that one keeps on swimming and diving and that he'll be too busy to do any more yelling this night,\" said Hazel.",
+    "They left a single lantern burning outside on deck, \"to scare away snakes,\" as Rose jokingly put it.",
+    "\"Was the dance nice?\" asked Hazel, when she and her chums had changed to fresh garments."
+   ],
+   "mentions": [
+    "Alice",
+    "Baby",
+    "Hazel",
+    "Mrs. Parson",
+    "Natalie",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -358,6 +611,39 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1173,
+   "passages": [
+    "\"Well, I don't blame her for thinking of him, if he's as nice as his picture indicates,\" said Natalie—for so all the girls called her.",
+    "\"I do hope he will get over it,\" Natalie said.",
+    "\"Oh, I mean it!\" declared \"Guardy!\" as the girls affectionately called Mrs. Brownley at times."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Hazel",
+    "Natalie",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2624,
+   "passages": [
+    "It was Hazel who gave the command, and the momentary feeling of panic that had swept over Alice passed.",
+    "\"If it struck a rock with enough force for that, it would be in pieces, instead of whole, as it seems to be,\" Sylvia answered.",
+    "\"Oh, then you are camping here?\" he asked, and Rose said afterward that his voice had a \"hopeful\" sound."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Miss Stevenson",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -378,6 +664,21 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1292,
+   "passages": [
+    "\"Well, are you almost ready?\" asked Sylvia, as she slipped into the room of Alice, not wearing her mask, for the Nowadays Girls and Mrs. Brownley had a private hall to themselves.",
+    "\"Aren't you ready yet, Rose?\" asked Sylvia; for they were waiting for some last touches to be put to her dress by one of the chambermaids.",
+    "\"Yes,\" she said, trying to speak unnaturally, for she suspected her partner was a certain young man staying at the Antlers."
+   ],
+   "mentions": [
+    "Alice",
+    "Baby",
+    "Hazel",
+    "Jack",
+    "Natalie",
+    "Rose",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -398,6 +699,40 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1410,
+   "passages": [
+    "Alice, Hazel and Rose found Sylvia standing on the porch in the brilliant moonlight.",
+    "Three young men, as if moved by a common impulse, came fairly charging down on Alice, Rose and Hazel.",
+    "\"I see yours approaching,\" he added, and Sylvia looked up to note the approach of Alice, Hazel and Rose, each with an escort."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Rose",
+    "Spaniard",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1703,
+   "passages": [
+    "\"Are you staying at the Antlers much longer?\" the cavalier asked, as the music came to an end, and the dancers vigorously begged for an encore.",
+    "\"Who can they be?\" asked Hazel, when they were in the dressing-room, just before the signal for unmasking was to be given.",
+    "\"And at one time I thought there was only one of you, and that you changed your costume after every dance,\" Sylvia said."
+   ],
+   "mentions": [
+    "Alice",
+    "Antlers",
+    "Harry Montray",
+    "Hazel",
+    "Mephistopheles",
+    "Rose",
+    "Spaniard",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -420,6 +755,44 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1361,
+   "passages": [
+    "He said there was nothing to be alarmed about, but he thought Roy had gotten to the point where it would be better to see some one from home.",
+    "\"Yes, we couldn't very well get back to camp,\" said James Pendleton, who had been the Dutchman.",
+    "The four young men walked away, rather downcast, for they had thoroughly enjoyed the company of Sylvia and her chums."
+   ],
+   "mentions": [
+    "Alice",
+    "Antlers",
+    "Harry Montray",
+    "Hazel",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1757,
+   "passages": [
+    "\"This doesn't look like it,\" Sylvia answered, pointing to the emptied plate.",
+    "\"But we can come back and enjoy that after we have seen Roy,\" decided Rose, and the others agreed with her.",
+    "\"It's a bit lonesome,\" said Alice, with a glance at the dense woods on either side of the waggon trail."
+   ],
+   "mentions": [
+    "Alice",
+    "Antlers",
+    "Baby",
+    "Harry Montray",
+    "Hazel",
+    "Mr. Montray",
+    "Mr. Pursell",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -440,6 +813,23 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1851,
+   "passages": [
+    "\"He must have written this in a hurry,\" was Sylvia's thought as she took from the torn envelope the single sheet of paper.",
+    "\"Thank you, we will go back to the Inn, and start from there in the morning,\" Sylvia decided.",
+    "They reached Saranac Inn well in time for dinner, and then began their arrangements for making an early morning start for the lower lake and the bungalow."
+   ],
+   "mentions": [
+    "Alice",
+    "Harry Montray",
+    "Hazel",
+    "Miss Pursell",
+    "Mr. Montray",
+    "Mr. Pursell",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -456,6 +846,62 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1817,
+   "passages": [
+    "\"Yes,\" Mrs. Brownley said, \"but where is Mr. Wherry?\" and she looked around for the man from whom she had engaged the boat.",
+    "\"Oh, there isn't so much to do,\" Sylvia said, gazing with an experienced eye at the machinery.",
+    "Then they went on again, but the running aground had delayed them, so that the afternoon was fast waning as they emerged into Lower Saranac Lake proper."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Professor Russman",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1737,
+   "passages": [
+    "\"There's your landing,\" said Mr. Wherry, suddenly, as he shut off the power and turned the bow of the Balsam toward the shore.",
+    "\"It's rather an awkward time to come visiting,\" Sylvia said, as she and her chums, with Mrs. Brownley, walked up the front steps.",
+    "\"That is strange,\" said Sylvia, voicing aloud the feeling that was overmastering her."
+   ],
+   "mentions": [
+    "Alice",
+    "Hank Wherry",
+    "Hazel",
+    "Mr. Montray",
+    "Mr. Russman",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2279,
+   "passages": [
+    "\"I hope that wasn't the reason,\" Alice said, grimly enough, but even she did not smile at her joke.",
+    "They raised their shrill voices in a shout after Hank Wherry, who had turned about and departed in the Balsam .",
+    "Mrs. Brownley put on a kettle of water to make fresh tea, for that in the pot had stood too long."
+   ],
+   "mentions": [
+    "Alice",
+    "Hank Wherry",
+    "Hazel",
+    "Mr. Russman",
+    "Professor Russman",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -469,6 +915,21 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1522,
+   "passages": [
+    "\"That we do not know, my dear young lady,\" said Professor Russman, who had now ascended the steps of his bungalow, followed by his wife and the servants.",
+    "\"He is out there—somewhere,\" said Professor Russman, solemnly, and he waved his hand toward the forest that enclosed the bungalow on three sides.",
+    "Then his friend, Harry, called to us to go after him—that Roy was out of his mind, did not know what he was doing, and might come to some harm."
+   ],
+   "mentions": [
+    "Harry Montray",
+    "Mr. Montray",
+    "Mr. Russman",
+    "Professor Russman",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -489,6 +950,45 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1832,
+   "passages": [
+    "\"First, a good breakfast!\" said Professor Russman, as he greeted his guests.",
+    "\"Shall you let your folks know Roy is missing?\" asked Hazel.",
+    "He told of the visit of Adolph and Harry and described the plan of procedure he had mapped out for them."
+   ],
+   "mentions": [
+    "Alice",
+    "Harry Montray",
+    "Hazel",
+    "Mr. Russman",
+    "Mrs. Russman",
+    "Professor Russman",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1563,
+   "passages": [
+    "\"It sounds like something I heard when once I was in Scotland,\" commented Mrs. Brownley.",
+    "\"Will they all hear that horn?\" asked Sylvia, indicating the one Sam had blown.",
+    "Sylvia felt much stronger, and certainly more hopeful after the meal, and so did Rose."
+   ],
+   "mentions": [
+    "Adolph",
+    "Alice",
+    "Harry Montray",
+    "Hazel",
+    "Mr. Russman",
+    "Rose",
+    "Roy",
+    "Sam",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -502,6 +1002,44 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4122,
+   "passages": [
+    "\"Well, I reckon we're pretty well equipped,\" said Pete, as if satisfied with his scrutiny.",
+    "\"As long as we know it isn't a family defect, and that it only came to Roy as a sort of horrid disease,\" added Alice.",
+    "\"I've heard many an expression like that from my girls,\" and she smiled at Sylvia and her chums."
+   ],
+   "mentions": [
+    "Alice",
+    "Harry Montray",
+    "Hazel",
+    "Miss Pursell",
+    "Mr. Russman",
+    "Mrs. Pursell",
+    "Rose",
+    "Roy",
+    "Sam",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 1532,
+   "passages": [
+    "For the girls had left their friends, the guide was with Mr. Russman and the others, and they had taken a wrong trail.",
+    "\"I thought we had come over a straight path from the time we met that old man,\" was the contribution of Hazel.",
+    "\"It means we must hurry more than ever,\" Sylvia said."
+   ],
+   "mentions": [
+    "Alice",
+    "Hazel",
+    "Mr. Russman",
+    "Pete",
+    "Rose",
+    "Roy",
+    "Sylvia Pursell"
    ]
   },
   {
@@ -515,6 +1053,47 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2984,
+   "passages": [
+    "\"Of course,\" answered Hazel, and she spoke a bit sharply, as if her nerves were near the breaking point.",
+    "\"Welcome to our woodland camp, Princess of the Night,\" said Felton, whimsically, with a low bow.",
+    "\"Then it certainly is a good thing the boys found us,\" Mrs. Brownley remarked."
+   ],
+   "mentions": [
+    "Alice",
+    "Felton Ware",
+    "Harry Montray",
+    "Hazel",
+    "Jimmie",
+    "Miss Pursell",
+    "Mr. Russman",
+    "Pete",
+    "Rose",
+    "Roy",
+    "Sam",
+    "Sylvia Pursell"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2089,
+   "passages": [
+    "As they gathered around, Sylvia kneeling on the hard, stone floor of the niche beside her brother, he opened his eyes.",
+    "Roy protested that he could sit up, but Mrs. Brownley took charge of him, as she knew something of nursing, and made him lie down.",
+    "Then came happy times for the Nowadays Girls and the boys; for the Knight of the Overturned Canoe and his chums came to see them quite often."
+   ],
+   "mentions": [
+    "Alice",
+    "Felton Ware",
+    "Harry Montray",
+    "Hazel",
+    "Rose",
+    "Roy",
+    "Sam",
+    "Sylvia Pursell"
    ]
   }
  ]

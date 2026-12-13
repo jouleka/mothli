@@ -1,7 +1,7 @@
 {
  "slug": "forest-days",
  "rank": 237,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 49987,
  "title": "Forest Days: A Romance of Old Times",
  "author": "G. P. R. James",
@@ -41,6 +41,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 1206,
+   "passages": [
+    "What a difference has there always been between thee and every other land!",
+    "What a spirit of sylvan cheer and rustic hardihood in all the tales of thy old times!",
+    "There too, in their season, were the merry maypole and the dance, the tabor and the pipe."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter II",
    "people": [
@@ -65,6 +76,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4212,
+   "passages": [
+    "Ay, I never yet met a delver in the earth that did not find fault with God's seasons.",
+    "He's a friend, too, of the peasant and the citizen, and the good De Montfort.",
+    "\"He called thee a poor rogue, Timothy,\" said his companion."
    ]
   },
   {
@@ -115,6 +132,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3240,
+   "passages": [
+    "\"Give thee good day, host, give thee good day,\" he said, as he issued forth.",
+    "\"Why, Sir Richard de Ashby, to be sure,\" replied the man; \"Truly!\" answered Hardy.",
+    "\"First tell your lord the whole,\" said Hardy, somewhat sternly."
+   ],
+   "mentions": [
+    "Hardy",
+    "Richard de Ashby",
+    "Sir Richard"
    ]
   },
   {
@@ -160,6 +188,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4821,
+   "passages": [
+    "Pretty Kate,\" he continued, advancing to the spot where she stood, \"will you give me your hand to lead you a measure round the Maypole?",
+    "He was no coward, however; for, amongst the swarm of vices, and follies, and faults, which degraded so many of the Norman nobility of that day, cowardice was rarely, if ever, to be met with.",
+    "Richard de Ashby, however, shouting aloud, and waving his hand to the party of gentlemen who were advancing, soon brought some of them to his side."
+   ],
+   "mentions": [
+    "Earl",
+    "Hardy",
+    "Kate Greenly",
+    "Richard de Ashby",
+    "Sir Richard"
    ]
   },
   {
@@ -206,6 +247,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5237,
+   "passages": [
+    "The sunshiny gaiety of the morning, in the April day of states and societies, is too often changed into sorrow and clouds ere night.",
+    "\"You must get some fair lady to darn the hole in your hood, Richard,\" said the Lord Alured.",
+    "\"If I am to have no support from my own relations----\" \"An honest man needs no support, sir, but his own honesty,\" said Lord Alured, interrupting him."
+   ],
+   "mentions": [
+    "Earl",
+    "John Greenly",
+    "Kate Greenly",
+    "Lord Hugh",
+    "Ralph Harland",
+    "Richard de Ashby",
+    "Sir Richard"
    ]
   },
   {
@@ -243,6 +299,20 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4826,
+   "passages": [
+    "\"Ay, ay, they show themselves in all sorts of forms,\" answered his companion, while Harland dismounted and approached the stranger.",
+    "Ralph Harland sprang upon his horse's back again, and rode on with the rest, while the forester took a narrow path across the brushwood, which led to the thicker wood above.",
+    "\"There is scarcely a chance!\" said Robert of the Lees; \"I believe they passed some two hours since, and----\" \"And what?\" demanded Ralph, in a low, but eager tone."
+   ],
+   "mentions": [
+    "Earl",
+    "John Greenly",
+    "Kate Greenly",
+    "Ralph Harland",
+    "Richard Keen",
+    "Richard de Ashby"
    ]
   },
   {
@@ -279,6 +349,56 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3834,
+   "passages": [
+    "\"But they are friends now,\" rejoined Lucy, into whose cheek, to say truth, the blood had come up somewhat warmly.",
+    "\"And women as well as both,\" answered Lucy.",
+    "What I shall do, will be to cut off the ears of the scoundrels that left their lady on any account, when they were following her to Nottingham."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Lord Hugh"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 4064,
+   "passages": [
+    "Another moment, however, showed him that he was mistaken, for the horse whose tramp he heard came from the side of Nottingham, and not from that of Yorkshire.",
+    "The enmity of my lord of Gloucester stood me in good stead.",
+    "You judge, perhaps, that he came down but upon the lewd errand of carrying off a peasant girl, but his business in Barnsdale was of a darker character than that."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "John Greenly",
+    "Lord Hugh",
+    "Ralph Harland",
+    "Richard Keen",
+    "Richard de Ashby",
+    "Robert",
+    "Robin Hood",
+    "Sir Richard"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 4056,
+   "passages": [
+    "The words of the old Earl gave a good idea of the picture which was presented to his eyes.",
+    "\"John of Andelys would recollect it better, my lord, if he could recollect anything, poor fellow,\" answered the yeoman.",
+    "\"I will leave either the priest or my good yeoman, Blawket, with you,\" said the Earl, in a low tone."
+   ],
+   "mentions": [
+    "Earl",
+    "Lord Hugh",
+    "Robin Hood"
    ]
   },
   {
@@ -308,6 +428,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3416,
+   "passages": [
+    "The lady, he said, was gaily dressed, and very beautiful\"--the Earl smiled,--\"and certainly a lady of high degree.",
+    "\"Gloucester proclaimed a traitor!\" said Hugh de Monthermer.",
+    "\"Now I am ready,\" said Hugh de Monthermer; and, mounting their horses, they rode away into the wood."
+   ],
+   "mentions": [
+    "Earl",
+    "Kate Greenly",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Richard de Ashby",
+    "Robert",
+    "Robin Hood"
    ]
   },
   {
@@ -335,6 +471,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6346,
+   "passages": [
+    "You have been feasting in the forest, I know, and carried off little Harry with you to pamper him on wine and comfits, and left Tangel behind with the women.",
+    "Thus went on the history of Lucy's love till that reconciliation was brought about between the families, of which we have already spoken.",
+    "She at once saw, when she reflected on all he had just told her, that Hugh was bound by his promise to the Outlaw to take no step whatever to set her free."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Outlaw",
+    "Robin Hood"
    ]
   },
   {
@@ -355,6 +506,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5339,
+   "passages": [
+    "The rough touch of passion had brushed the bloom from the fruit, and Kate Greenly, in look at least, was three or four years older than a few weeks before.",
+    "\"I'll not drink that,\" replied the worthy who had carried Kate Greenly behind him.",
+    "After a hasty meal the light-o'-love and those who accompanied her once more set out upon their way, and rode on some fifteen miles down the Wye without stopping."
+   ],
+   "mentions": [
+    "Kate Greenly",
+    "Ralph Harland",
+    "Richard de Ashby",
+    "Sir Richard"
    ]
   },
   {
@@ -375,6 +538,46 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3025,
+   "passages": [
+    "At the step of the young lord, however, the latter turned round, displaying the face of the good franklin, Ralph Harland.",
+    "But vices and follies find ready chroniclers--virtues and good actions are rarely written but in the book of Heaven.",
+    "In this age, and in others gone before, the nobles of England have stood forward against tyranny wherever they found it."
+   ],
+   "mentions": [
+    "Cicely",
+    "Earl",
+    "Kate Greenly",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Outlaw",
+    "Ralph Harland",
+    "Richard de Ashby",
+    "Robin Hood"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 3734,
+   "passages": [
+    "When Hugh de Monthermer had placed Lucy on her horse, he turned to bid their host good bye, frankly holding out his hand.",
+    "No, no, Hugh, if you are a good knight and true, you will guide me on to seek my father till we have found him.",
+    "Why have you turned your back upon Lindwell, my good lord? and whither are you having the great kindness to conduct my sister?"
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Harry",
+    "Lindwell",
+    "Lord Ashby",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Outlaw",
+    "Robin Hood",
+    "Tangel"
    ]
   },
   {
@@ -404,6 +607,21 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2834,
+   "passages": [
+    "The dwarf, who had seemed to grow more sad at each day's journey from Sherwood, stood in the doorway of the ante-room, as the young lord entered, listening to the arrangements which had been made.",
+    "Hugh gave his name, and demanded to see the Earl; upon which a page was sent to knock at the council chamber, and ask if the Earl would see the young Lord of Monthermer.",
+    "\"Haste away, Hugh,\" said his uncle; \"in an hour I shall be at the inn.\""
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "King Henry",
+    "Lord Hugh",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Tangel"
    ]
   },
   {
@@ -431,6 +649,47 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3296,
+   "passages": [
+    "He, however, turned his head, and looked at them steadily, but still walked on without slackening his pace.",
+    "The soft air of summer wafted to the window the scent of the blossoms from the fields beyond; and Edward thought it spoke of liberty.",
+    "It was speedily drawn forth and opened, as the reader may suppose; but the first words which met the eye of the Prince puzzled him not a little."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Leicester",
+    "Lord Hugh",
+    "Prince Edward",
+    "Richard de Ashby"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3373,
+   "passages": [
+    "He spoke evidently with considerable irritation, which the Great Earl of Leicester, as he was generally called, was seldom, if ever, known to display.",
+    "\"I can meddle, my lord, with no man's pastimes,\" said the Earl de Ashby, carried away by the example of his son.",
+    "Alured de Ashby saw that he had gone somewhat too far, and might, perhaps, if he said more, endanger his own liberty."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "John Greenly",
+    "Leicester",
+    "Lord Ashby",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Richard",
+    "Tangel"
    ]
   },
   {
@@ -474,6 +733,22 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2510,
+   "passages": [
+    "He was gazing, with a look of expectation, at the door, when it opened, and his young companion, Thomas de Clare, entered in haste.",
+    "Blundel, however, was the first to reach the gate; but Ingelby dared him to try his chance back again, and away they came once more at headlong speed.",
+    "In about half an hour the messenger returned, whom he had sent to order the arrest of Thomas de Clare."
+   ],
+   "mentions": [
+    "De Clare",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Leicester",
+    "Prince Edward",
+    "Ralph Basset",
+    "Thomas de Clare"
    ]
   },
   {
@@ -508,6 +783,26 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4001,
+   "passages": [
+    "\"Then there is time,\" said Hugh de Monthermer; and mounting the servant's horse, he retrod his steps for some distance.",
+    "\"I forget the place, though I have seen it often,\" replied Hugh; and, musing over what the dwarf had told him, he rode on till the highway entered a little copse intersected by numerous paths.",
+    "Thus saying, he turned his horse, and rode quickly but thoughtfully back to Hereford."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Leicester",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Maypole",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Richard",
+    "Tangel"
    ]
   },
   {
@@ -521,6 +816,49 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4843,
+   "passages": [
+    "\"Some three hundred horses!\" said De Montfort, as he listened to the young nobleman's account of his meeting with Richard de Ashby.",
+    "Hugh obeyed at once; and, proceeding to the head-quarters of De Montfort, he found his uncle and Lord Ralph Basset in conference with the Earl of Leicester.",
+    "The distance from Worcester was only three miles, but still no tidings reached the army of Prince Edward's movements."
+   ],
+   "mentions": [
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Leicester",
+    "Lord Hugh",
+    "Lord Ralph",
+    "Prince Edward",
+    "Ralph Basset",
+    "Ralph Harland",
+    "Richard de Ashby",
+    "Robin Hood",
+    "Sir Richard",
+    "Tangel"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2639,
+   "passages": [
+    "After the pikemen came the bands of archers, the pride of the English army.",
+    "They thought it was the Prince's army again, and sent me out of the wood to discover.",
+    "This being done, and the usual measures having been taken to guard against the monarch's escape, the Earl turned to go back to the refectory."
+   ],
+   "mentions": [
+    "De Montfort",
+    "Earl",
+    "Leicester",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Prince Edward",
+    "Ralph Harland",
+    "Robin Hood",
+    "Tangel"
    ]
   },
   {
@@ -555,6 +893,26 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 6255,
+   "passages": [
+    "\"What is this?\" asked De Montfort, spurring on his horse to meet the first of the men-at-arms who was approaching.",
+    "\"Ours will tell now!\" said Robin, and at the same time he raised his bow above his head as a signal to his men.",
+    "When Hugh came near, however, he saw that the occasion was a sadder one."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Hardy",
+    "King Henry",
+    "Leicester",
+    "Lord Hugh",
+    "Lord Ralph",
+    "Prince Edward",
+    "Ralph Basset",
+    "Robin Hood"
    ]
   },
   {
@@ -568,6 +926,21 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2984,
+   "passages": [
+    "About half an hour later than his usual time, the firm step of Edward was heard in the ante-room, and his voice bidding the page who followed stop at the door.",
+    "They were absent for some two hours; but, as they returned, the look of Hugh de Monthermer was brightened, and his smile as cheerful as the rest.",
+    "But it was Lucy herself who took advantage of it."
+   ],
+   "mentions": [
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "King Henry",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Prince Edward"
    ]
   },
   {
@@ -581,6 +954,19 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4283,
+   "passages": [
+    "But if anything could have added to Lucy's joy in thus meeting Hugh again, and sitting by his side, it would have been the terms with which Edward had that night brought him forward to the king.",
+    "Such, dear Hugh, was the message he bade me give you, and I willingly undertook to do so, though I knew not when I might have the means.",
+    "\"Well, I will,\" said Lucy; but ere she could, explain what it was, she was interrupted."
+   ],
+   "mentions": [
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Princess Eleanor"
    ]
   },
   {
@@ -654,6 +1040,46 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3561,
+   "passages": [
+    "\"How will you seek it, De Margan?\" asked another.",
+    "\"They will be merrier now, I trust,\" said Richard de Ashby.",
+    "There is the Countess of Pembroke, and Mortimer's wife; but she is ugly enough, Heaven knows!"
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Harry",
+    "King Henry",
+    "Leicester",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Richard de Ashby",
+    "Sir Guy de Margan",
+    "Sir Richard"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2704,
+   "passages": [
+    "It was to the highest of the galleries that Richard de Ashby now directed his steps, for arriving late, it had been with difficulty he had found lodging at all.",
+    "After having given this intimation, the Earl's kinsman retired to his chamber again, and, sitting down at the table, wrote a few lines to the man whose unscrupulous assistance he required.",
+    "Kate Greenly crept quietly back to bed again; but the reader need not be told that she found there no repose."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Kate Greenly",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Richard de Ashby"
    ]
   },
   {
@@ -688,6 +1114,22 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2350,
+   "passages": [
+    "\"What seekest thou, fat friar?\" said one of a party of three gentlemen, who were standing under the arch which gave entrance into the great court of Nottingham Castle.",
+    "No one knows of his being in Nottingham but myself; but I have found him out, and will take you to him if you like to go.",
+    "At length the door was opened, and after some difficulty Sir Guy de Margan was permitted to enter, Sir William Geary leaving him as he went in."
+   ],
+   "mentions": [
+    "Earl",
+    "Harry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Richard de Ashby",
+    "Sir Guy de Margan",
+    "Sir Harry Grey"
    ]
   },
   {
@@ -715,6 +1157,32 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 5299,
+   "passages": [
+    "\"Oh, willingly, willingly, now!\" answered Lucy, withdrawing her hand for a moment, and then giving it back again.",
+    "\"Follow me, then,\" said the Earl; and opening the door, he announced the arrival of the young knight to Henry, who immediately ordered him to be brought in.",
+    "Three of them had vizards on their faces, too, and the two that were unmasked were Hugh de Monthermer and the friar we have heard of."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Harry",
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Guy de Margan",
+    "Sir Harry Grey",
+    "Sir William",
+    "Sir William Geary",
+    "Sir William Lemwood",
+    "Tom Blawket",
+    "William de Valence"
    ]
   },
   {
@@ -735,6 +1203,27 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 4494,
+   "passages": [
+    "\"Poor hunting, Robin! poor hunting!\" he said.",
+    "But he asked for you, Robin, and so Harry is bringing him along down the vert course and by the roe lane.",
+    "The King has called together all the Barons on the spot--luckily, Gloucester was away, and Talbot's voice was drowned in the rest."
+   ],
+   "mentions": [
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Harry",
+    "Kate Greenly",
+    "Leicester",
+    "Lord Hugh",
+    "Mortimer",
+    "Outlaw",
+    "Richard de Ashby",
+    "Robin Hood",
+    "Tangel",
+    "Tom Blawket"
    ]
   },
   {
@@ -769,6 +1258,24 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3965,
+   "passages": [
+    "He had solemnly appealed against the sentence, telling Lord Pembroke, who had brought the announcement thereof, that such a deed was mere murder.",
+    "\"But there are sentries in the outer court, too,\" said Hugh de Monthermer.",
+    "\"Because you sit your horse like the Earl of Mortimer,\" answered the boy."
+   ],
+   "mentions": [
+    "Earl",
+    "Hardy",
+    "Harry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Outlaw",
+    "Robin Hood",
+    "Tangel"
    ]
   },
   {
@@ -789,6 +1296,30 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3708,
+   "passages": [
+    "In a moment or two after, the door of the room again opened, and four men came in; two dressed as noblemen of the Court, and two as inferior persons.",
+    "However, there is a thing or two to be said upon other affairs;--but speak you, Ellerby--speak!",
+    "\"Why not the woman you have with you?\" said Ellerby."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Earl",
+    "Gloucester",
+    "Kate Greenly",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Nottingham",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Richard",
+    "Sir William",
+    "Sir William Geary",
+    "Tangel"
    ]
   },
   {
@@ -802,6 +1333,25 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3873,
+   "passages": [
+    "But then he thought of the bond that he had given--of the objects that he had in view--of rank, and wealth, and station--of Lucy de Ashby, and her beauty--of triumph over the hated Monthermer.",
+    "In a minute they came round, and Ellerby--springing to the ground, while the man they had called Parson, held the rein of Dighton's horse--aided the latter to dismount, and led him into the cottage.",
+    "His horse was fleet; the distance was not great; and in the space of about a quarter of an hour, he saw the towers of Lindwell rising over the woody slopes around."
+   ],
+   "mentions": [
+    "Dighton",
+    "Earl",
+    "Ellerby",
+    "Kate Greenly",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Nottingham",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Richard"
    ]
   },
   {
@@ -815,6 +1365,26 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3113,
+   "passages": [
+    "In a rapid but clear manner, Richard explained that the search had been ineffectual, and told all that had been done in vain for the discovery of the corpse.",
+    "Then there was much spoken in a lower tone; and then Monthermer came nearer to the door, where he stopped, and said aloud, 'You will not fail, my lord?",
+    "The boy stayed near the door, but Richard de Ashby advanced with the porter, the latter bowing low to his lord as he came up."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Nottingham",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Guy de Margan",
+    "Sir Richard",
+    "Sir William",
+    "Sir William Geary"
    ]
   },
   {
@@ -828,6 +1398,27 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3820,
+   "passages": [
+    "In about a quarter of an hour the door opened, and Edward entered, with a brow somewhat sad and gloomy.",
+    "\"Can you repeat what it contained?\" asked Edward, with a look of keen anxiety.",
+    "But Henry went on to cross-question poor Lucy, to whom zeal and anxiety for her lover had given a temporary strength which was now failing rapidly."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "King Henry",
+    "Lord Hugh",
+    "Lord Pembroke",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Nottingham",
+    "Prince Edward",
+    "Princess Eleanor",
+    "Richard de Ashby",
+    "Sir Guy de Margan",
+    "Sir John"
    ]
   },
   {
@@ -841,6 +1432,26 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3629,
+   "passages": [
+    "And Richard de Ashby was left to snap asunder the ties between his house and the cause of the people, and to furnish the horse that bore Prince Edward from Hereford.",
+    "\"And this is the administration of the law under Henry the Third?\" said the old Earl.",
+    "Then, ere you go to the lists, you shall put the proofs which I will give you in the hand of the Prince, to be opened when the fight is over."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Nottingham",
+    "Outlaw",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Robin Hood",
+    "Tangel"
    ]
   },
   {
@@ -854,6 +1465,45 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2964,
+   "passages": [
+    "Richard de Ashby walked thoughtfully across the room, and brought him a cup of water, pausing once as he did so, to gaze upon the floor and meditate.",
+    "Kate stooped her head down, and held the lamp to the spot where the sword of the old Earl of Ashby had entered, and examined it attentively for a full minute.",
+    "The time seemed long; she began to fear that the murderer would remain obdurate, and she had risen, thinking it would be better to send for Father Mark at once."
+   ],
+   "mentions": [
+    "Dighton",
+    "Earl",
+    "Ellerby",
+    "Kate Greenly",
+    "Nottingham",
+    "Richard de Ashby"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 4433,
+   "passages": [
+    "Thus speaking, the King turned to leave the hall, but Edward paused a moment, and took Hugh de Monthermer's hand.",
+    "\"That Richard is the real accuser, there can be no doubt,\" said the Prince.",
+    "And 'tis but yesterday that I moved my father to give him the lands of Cottington as his reward."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Hardy",
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Nottingham",
+    "Prince Edward",
+    "Princess Eleanor",
+    "Richard de Ashby",
+    "Sir John"
    ]
   },
   {
@@ -874,6 +1524,104 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 4035,
+   "passages": [
+    "He had twice met with Hugh de Monthermer, once in the hall, when many others were present, and once in the court when they were nearly alone.",
+    "Such confession as he did make, I myself wrote down, he signed it with his dying hand, and I and Father Mark were the witnesses thereunto.",
+    "If they wish to remove this body?\"--she added, as the Earl walked towards the door, \"Let them do it,\" answered Alured--\"let them do it--they shall be watched!"
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Dighton",
+    "Earl",
+    "Ellerby",
+    "Father Mark",
+    "Harry",
+    "Kate Greenly",
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Nottingham",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Harry Grey",
+    "Sir Richard",
+    "Sir William",
+    "Sir William Geary"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 4430,
+   "passages": [
+    "Hugh de Monthermer remained calm and pale, but the cheek of Alured de Ashby flushed as if every word he heard was fire.",
+    "When he was about halfway there, however, he turned his charger's head, and reached the gates of Nottingham just as night was falling.",
+    "And with a quick step she hurried to the apartments of Eleanor, whom, for once, she found alone."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Hardy",
+    "Kate Greenly",
+    "King Henry",
+    "Leicester",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Nottingham",
+    "Sir Guy de Margan",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 4206,
+   "passages": [
+    "\"Perhaps he went to see the young one you have there,\" said Guy de Margan, in a careless tone.",
+    "Ask him if he ever saw Hugh de Monthermer unhorsed by a straight-forward stroke of a lance whoever was his opponent?",
+    "But where is the girl herself, and what has been her communication with Alured?"
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Margan",
+    "De Montfort",
+    "Dickon",
+    "Earl",
+    "Ellerby",
+    "Kate Greenly",
+    "Leicester",
+    "Lindwell",
+    "Lord Hugh",
+    "Nottingham",
+    "Prince Edward",
+    "Richard de Ashby",
+    "Sir Richard",
+    "Sir William",
+    "Sir William Geary"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 1834,
+   "passages": [
+    "\"The Earl of Ashby, my good lord, desires to speak with you,\" said stout Tom Blawket, addressing Hugh de Monthermer, as he sat at a table, writing.",
+    "He said nothing, however; for he would not urge the Earl to forego his purpose, and he knew that reproach would irritate, but not change him.",
+    "\"Thou hast aided him with all thy might, to fix the crime of my father's death on Hugh de Monthermer!\" said the Earl, and then paused, as if for a reply."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Earl",
+    "Lord Hugh",
+    "Richard de Ashby",
+    "Tom Blawket"
    ]
   },
   {
@@ -887,6 +1635,24 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 4780,
+   "passages": [
+    "\"Cannot you, my most gracious lord?\" asked Lucy, \"Ay, that is the question,\" rejoined the Prince, again walking up and down the room.",
+    "\"Stay you here, Claude, for a minute or two;\" and without knocking, she gently opened the door and looked in.",
+    "They reached the court, too, in safety, and Hugh de Monthermer took a step or two forward to see that all was clear."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Hardy",
+    "Leicester",
+    "Lindwell",
+    "Lord Hugh",
+    "Lucy de Ashby",
+    "Mortimer",
+    "Nottingham",
+    "Prince Edward",
+    "Sir John"
    ]
   },
   {
@@ -900,6 +1666,56 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 3023,
+   "passages": [
+    "Richard de Ashby had some acquaintance with the world, and fancied that he knew perfectly the character of the person before him.",
+    "The moment, however, that his mind had thus cast off the thought of Kate Greenly, and the secret she possessed, it turned with maddening rapidity to all the other points of his situation.",
+    "He was an old man of seventy-three, she said, and he had had two sons; but one had died in consequence of a fall from a tree, and another had been killed at Lewes."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "Dighton",
+    "Ellerby",
+    "Father Mark",
+    "Kate Greenly",
+    "Lord Hugh",
+    "Nottingham",
+    "Richard de Ashby",
+    "Sir Knight",
+    "Tangel"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 3783,
+   "passages": [
+    "In a wide, open field, by the side of the Trent, were erected the lists for a battle at outrance .",
+    "Edward was about to reply; but, at that moment, the knight he had sent to the other pavilion approached at a quick pace, and whispered something in the Prince's ear.",
+    "Both spurred forward quickly at the same moment, and reached the spot before the royal pavilion, just as Hugh de Monthermer paused there also."
+   ],
+   "mentions": [
+    "Alured de Ashby",
+    "De Montfort",
+    "Dighton",
+    "Earl",
+    "Ellerby",
+    "Hardy",
+    "Harry",
+    "King Henry",
+    "Lindwell",
+    "Lord Hugh",
+    "Mortimer",
+    "Nottingham",
+    "Prince Edward",
+    "Princess Eleanor",
+    "Richard de Ashby",
+    "Robin Hood",
+    "Sir Harry Grey",
+    "Sir John",
+    "Sir Richard"
    ]
   }
  ]

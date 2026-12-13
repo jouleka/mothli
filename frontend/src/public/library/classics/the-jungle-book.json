@@ -1,7 +1,7 @@
 {
  "slug": "the-jungle-book",
  "rank": 106,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 236,
  "title": "The Jungle Book",
  "author": "Rudyard Kipling",
@@ -146,6 +146,24 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7462,
+   "passages": [
+    "“Enter, then, and look,” said Father Wolf stiffly, “but there is no food here.”",
+    "Everybody knew Bagheera, and nobody cared to cross his path; for he was as cunning as Tabaqui, as bold as the wild buffalo, and as reckless as the wounded elephant.",
+    "“They are very like me,” said Mowgli, blowing into the pot as he had seen the woman do."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 134,
+   "passages": [
+    "And a wolf stole back, and a wolf stole back To carry the word to the waiting pack, And we sought and we found and we bayed on his track Once, twice and again!"
+   ],
+   "mentions": [
+    "Pack"
    ]
   },
   {
@@ -208,6 +226,31 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 9012,
+   "passages": [
+    "If ye find that the Bullock can toss you, or the heavy-browed Sambhur can gore; Ye need not stop work to inform us: we knew it ten seasons before.",
+    "“At least he gave me all the Words correctly a little time ago,” said Bagheera impatiently.",
+    "The cloud hid the moon, and as Mowgli wondered what would come next he heard Bagheera’s light feet on the terrace."
+   ],
+   "mentions": [
+    "Bagheera",
+    "Baloo",
+    "Black Panther",
+    "Jungle",
+    "Mowgli",
+    "Pack",
+    "Shere Khan",
+    "Tabaqui"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "All the talk we ever have heard Uttered by bat or beast or bird— Hide or fin or scale or feather— Jabber it quickly and all together!"
    ]
   },
   {
@@ -235,6 +278,42 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 6457,
+   "passages": [
+    "The priest came to the gate, and with him at least a hundred people, who stared and talked and shouted and pointed at Mowgli.",
+    "“Has he eaten today, or does he hunt empty?” said Mowgli, for the answer meant life and death to him.",
+    "Presently a hand fell on his shoulder, and looking up he saw Buldeo with the Tower musket."
+   ],
+   "mentions": [
+    "Akela",
+    "Bagheera",
+    "Free People",
+    "Jungle",
+    "Lone Wolf",
+    "Mother Wolf",
+    "Mowgli",
+    "Pack",
+    "Shere Khan",
+    "Tabaqui"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 595,
+   "passages": [
+    "Waters of the Waingunga, whither went Shere Khan?",
+    "Waters of the Waingunga, Shere Khan gives me his coat for the love that he bears me."
+   ],
+   "mentions": [
+    "Akela",
+    "Gray",
+    "Lone Wolf",
+    "Mowgli",
+    "Pack",
+    "Shere Khan"
    ]
   },
   {
@@ -318,6 +397,21 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 7119,
+   "passages": [
+    "They were called the holluschickie—the bachelors—and there were perhaps two or three hundred thousand of them at Novastoshnah alone.",
+    "Kerick Booterin turned nearly white under his oil and smoke, for he was an Aleut, and Aleuts are not clean people.",
+    "He chased them till he was tired, and then he curled himself up and went to sleep on the hollows of the ground swell that sets in to Copper Island."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 276,
+   "passages": [
+    "Men shoot us in the water and club us on the land; Men drive us to the Salt House like silly sheep and tame, And still we sing Lukannon—before the sealers came."
    ]
   },
   {
@@ -387,6 +481,26 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 5909,
+   "passages": [
+    "“Rikki-Tikki-Tavi” At the hole where he went in Red-Eye called to Wrinkle-Skin.",
+    "He went away for a dust bath under the castor-oil bushes, while Teddy’s father beat the dead Karait.",
+    "And just because he knew that Nagaina’s children were born in eggs like his own, he didn’t think at first that it was fair to kill them."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "Rikki, the valiant, the true, Tikki, with eyeballs of flame, Rikk-tikki-tikki, the ivory-fanged, the hunter with eyeballs of flame!"
+   ],
+   "mentions": [
+    "Darzee",
+    "Rikki",
+    "Rikki-tikki"
    ]
   },
   {
@@ -425,6 +539,15 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 7311,
+   "passages": [
+    "So, before he was twenty-five, he gave up being afraid, and so he was the best-loved and the best-looked-after elephant in the service of the Government of India.",
+    "“Remember, though, that Keddahs are not good for children to play in,” Petersen Sahib went on.",
+    "Little Toomai could only count up to ten, and he counted again and again on his fingers till he lost count of the tens, and his head began to swim."
+   ],
+   "mentions": [
+    "Nag"
    ]
   },
   {
@@ -438,6 +561,13 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 299,
+   "passages": [
+    "From her breast she plucked it, Parbati the thief, Saw the Least of Little Things gnawed a new-grown leaf!"
+   ],
+   "mentions": [
+    "Big Toomai"
    ]
   },
   {
@@ -472,6 +602,12 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 5839,
+   "passages": [
+    "The gun-bullocks lay down together and began chewing the cud, but the young mule huddled close to Billy.",
+    "“Never you mind my family on my father’s side,” said Billy angrily, for every mule hates to be reminded that his father was a donkey.",
+    "Then he stopped suddenly, and I heard a little whimper in the dark, and knew that Vixen had found me at last."
    ]
   }
  ]

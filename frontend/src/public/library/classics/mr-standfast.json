@@ -1,7 +1,7 @@
 {
  "slug": "mr-standfast",
  "rank": 110,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 560,
  "title": "Mr. Standfast",
  "author": "John Buchan",
@@ -126,6 +126,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 6752,
+   "passages": [
+    "They gave me my battalion before the Somme, and I came out of that weary battle after the first big September fighting with a crack in my head and a D.S.O.",
+    "But the British Army knew all about him, and the men in the trenches used to discuss him as if he were a crack football-player.",
+    "They were talking about some Russian novel—a name like Leprous Souls —and she asked me if I had read it."
    ]
   },
   {
@@ -206,6 +212,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6629,
+   "passages": [
+    "They were mostly English classics, whose names I knew but which I had never read, and they were all in a little flat-backed series at a shilling apiece.",
+    "It belonged to a man called Moxon Ivery, who was a kind of academic pacificist and a great god in the place.",
+    "“You’re coming on well, Brand,” he said, and then he introduced me to Mr Ivery."
+   ],
+   "mentions": [
+    "Mr Brand",
+    "Peter"
    ]
   },
   {
@@ -233,6 +249,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4636,
+   "passages": [
+    "But there was no message—only a line from Peter, saying he had hopes of being sent to Switzerland.",
+    "He couldn’t get closer than that, till he heard from his people that a certain Abel Gresson had turned up in Glasgow from the States.",
+    "As we emerged from the station into the golden evening I saw Mary Lamington again."
+   ],
+   "mentions": [
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Peter"
    ]
   },
   {
@@ -290,6 +318,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6427,
+   "passages": [
+    "He was an incomer, he told me, from the Borders, his native place being the town of Galashiels, or, as he called it, “Gawly”.",
+    "Presently came Niven, a bearded giant, and Mr Norie, the editor, a fat dirty fellow smoking a rank cigar.",
+    "He said we were there tonight to protest against the continuation of the war and to form a branch of the new British Council of Workmen and Soldiers."
+   ],
+   "mentions": [
+    "Gresson",
+    "Launcelot Wake",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Peter"
    ]
   },
   {
@@ -319,6 +361,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 7525,
+   "passages": [
+    "But it was my business to keep alongside Gresson, and if the boat stayed a week in some port and he went off ashore, I must follow him.",
+    "It took us four days to crawl up that coast and make Oban, for we seemed to be a floating general store for every hamlet in those parts.",
+    "“It’s a warm day, mistress,” I said, my voice falling into the broad Lowland speech, for I had an instinct that she was not of the Highlands."
+   ],
+   "mentions": [
+    "Germans",
+    "Gresson",
+    "Letchford",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Peter"
    ]
   },
   {
@@ -339,6 +397,40 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6940,
+   "passages": [
+    "It was a blessed glen, and I was as happy as a king, till I began to feel the coming of hunger, and reflected that the Lord alone knew when I might get a meal.",
+    "About half-way across, Gresson took the oars, but soon surrendered them to the Tobermory man, and lit a pipe.",
+    "If the Portuguese Jew had come here, that was the way by which he had reached it, for he would not have had the time to make my ascent."
+   ],
+   "mentions": [
+    "Gresson",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 4815,
+   "passages": [
+    "Something began to beat in my temples when I remembered that Mary and this man had been friends, that he had held her hand, and called her by her Christian name.",
+    "Then I heard “ Nix, mein freund, ” and the two went back, the naval officer’s boots slipping on the gravel.",
+    "“I believe the whole thing was a whimsy,” said Wake, his eyes on the chimneys of Sgurr Dearg."
+   ],
+   "mentions": [
+    "Gresson",
+    "Miss Lamington",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Peter",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -380,6 +472,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5952,
+   "passages": [
+    "He went by here yesterday, on the Mallaig boat, and there was a wee blackavised man with him that got out at the Kyle.",
+    "This man had been in Gresson’s company, he knew German, he was obviously something very different from what he professed to be.",
+    "So I took the other way, for I wasn’t going to have the whole population of Muirtown on the hue-and-cry after me."
+   ],
+   "mentions": [
+    "Gresson",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -417,6 +523,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5064,
+   "passages": [
+    "“Drive me somewhere to breakfast, Archie,” I said, “for I’m perishing hungry.”",
+    "My first thought was that Home Forces had gone dotty, for this kind of show could have no sort of training value.",
+    "Then my friend gave me supper—bread and cold meat and a bottle of Bass, which I wolfed savagely, for I had had nothing since breakfast."
+   ],
+   "mentions": [
+    "Black Stone",
+    "Germans",
+    "Mr Amos",
+    "Peter"
    ]
   },
   {
@@ -437,6 +555,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3871,
+   "passages": [
+    "It was due at eight-twenty-seven, but it was nearly ten when we reached St Pancras.",
+    "More, I knew that he knew that I had recognised him—not as Ivery, but as that other man.",
+    "The only meagre consolation was that the gang had thought me dangerous enough to attempt to murder me, and that they knew nothing about my doings in Skye."
+   ],
+   "mentions": [
+    "Black Stone",
+    "General Hannay",
+    "Gresson",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Brand",
+    "Mr Macgillivray",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -492,6 +626,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4676,
+   "passages": [
+    "Billy I knew all about; he had been Peter’s hero and leader till a lion got him in the Blaauwberg.",
+    "“So it would appear,” she said gravely, and sat very quietly on the edge of Sir Walter’s chair with her small, cool hand upon his.",
+    "You thought I was mad when I asked for Scudder’s book, but we put our backs into the job and in twenty-four hours we had won out."
+   ],
+   "mentions": [
+    "Black Stone",
+    "General Hannay",
+    "Miss Lamington",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Macgillivray",
+    "Peter",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -519,6 +669,21 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 6022,
+   "passages": [
+    "From that front we were hurried down to Cambrai in support, but came in only for the last backwash of that singular battle.",
+    "The first was when Hamilton, having gone to Boulogne to fetch some mess-stores, returned with the startling news that he had seen Gresson.",
+    "Tim Wilbraham got left there in the Retreat, and it took him nine months to make the Dutch frontier."
+   ],
+   "mentions": [
+    "Archie Roylance",
+    "Fusilier",
+    "Gresson",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Macgillivray",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -576,6 +741,21 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 5177,
+   "passages": [
+    "There was a second American, an Englishman called Halford, a Paris Jew-banker, and an Egyptian prince.",
+    "You see I had found out a good deal, and I wanted to find out the one vital thing which had puzzled Mr Blenkiron.",
+    "Recognizing a fellow countryman, he gave thanks for the lift in the broadest Doric."
+   ],
+   "mentions": [
+    "Archie Roylance",
+    "Gresson",
+    "Intelligence",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Peter"
    ]
   },
   {
@@ -617,6 +797,25 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 8626,
+   "passages": [
+    "Every thought in my head was directed to the game which we were playing against Ivery.",
+    "Well, one day there came an almighty court scandal, and the bottom dropped out of the Graf’s world.",
+    "The Colonel, who spoke good English, asked a question about a speech which some politician had made."
+   ],
+   "mentions": [
+    "Englishman",
+    "Germans",
+    "Gresson",
+    "Launcelot Wake",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Peter",
+    "Sir Walter Bullivant",
+    "Switzerland"
    ]
   },
   {
@@ -651,6 +850,25 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 7001,
+   "passages": [
+    "Then I knew that Wake’s fault was not spiritual pride, as I had diagnosed it at Biggleswick.",
+    "They had pumped him about our air service, and Peter had told them many ingenious lies and heard curious things in return.",
+    "Once, when I said something about his patience, he said he had got to try to live up to Mr Standfast."
+   ],
+   "mentions": [
+    "Dick",
+    "Englishman",
+    "Germans",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Standfast",
+    "Mr Valiant-for-Truth",
+    "Peter",
+    "Stumm",
+    "Switzerland"
    ]
   },
   {
@@ -685,6 +903,24 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4980,
+   "passages": [
+    "Mr Donne moved softly and assuredly, for he was better shod for the job than me, and his guiding hand came back constantly to make sure of my whereabouts.",
+    "What made me laugh was the thought of Peter.",
+    "Peter and I had watched them by night, and I knew the place of all the chief constellations in relation to the St Anton valley."
+   ],
+   "mentions": [
+    "General Staff",
+    "Intelligence",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Mr Donne",
+    "Peter",
+    "Sir Walter Bullivant",
+    "Stumm",
+    "Switzerland"
    ]
   },
   {
@@ -698,6 +934,23 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 6265,
+   "passages": [
+    "The man’s face was honest and kindly, rather like that of the engineer Gaudian, whom two years before I had met in Germany.",
+    "He went down the valley; therefore he is going to Switzerland by the Marjolana.",
+    "The Kaffirs used to say that there were devils in the high berg, and this place was assuredly given over to the powers of the air who had no thought of human life."
+   ],
+   "mentions": [
+    "Black Stone",
+    "Chelius",
+    "Dick",
+    "Launcelot Wake",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Peter",
+    "Switzerland"
    ]
   },
   {
@@ -718,6 +971,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4164,
+   "passages": [
+    "The following morning came a letter from Ivery in which he ardently pressed for a meeting.",
+    "But she had learned Blenkiron’s gospel and knew that Heaven sends amazing chances to the bold.",
+    "The word gave her the faintest glimmering of hope, for she knew that Peter and I had lived at St Anton."
+   ],
+   "mentions": [
+    "Mary",
+    "Moxon Ivery",
+    "Mr Blenkiron",
+    "Peter",
+    "Switzerland"
    ]
   },
   {
@@ -731,6 +997,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3357,
+   "passages": [
+    "You and your friends will be dragged at the chariot wheels of a triumph such as Rome never saw.",
+    "“I reckon you’ve gotten a strong hand, Graf,” he said, and his voice was flat with despair.",
+    "He told me in two days’ time Germany would smash our armies to hell."
+   ],
+   "mentions": [
+    "Conradi",
+    "Dick",
+    "General Hannay",
+    "Geordie Hamilton",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Mr Donne",
+    "Peter",
+    "Wild Birds"
    ]
   },
   {
@@ -758,6 +1043,26 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 5992,
+   "passages": [
+    "After that, Blenkiron’s own arrangements began, and soon I was drinking coffee with a young lieutenant of Chasseurs, and had taken the gag from Ivery’s mouth.",
+    "The northern pillar of our defence, south of Arras, which they had been nervous about, had stood like a rock.",
+    "They had told me in Paris that the British were as far south as the Oise, so the bombardment we had heard must be directed to our address."
+   ],
+   "mentions": [
+    "Archie Roylance",
+    "Arosa",
+    "Dick",
+    "Geordie Hamilton",
+    "Lensch",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Peter",
+    "Sir Archibald Roylance",
+    "Wild Birds"
    ]
   },
   {
@@ -778,6 +1083,27 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 8520,
+   "passages": [
+    "After that I went to the detail camp and found that Ivery had duly arrived.",
+    "If he knew how little there was to stop him in my section he might make a push which would carry him to Amiens.",
+    "The ones that came down the main road got on well enough at the start, but Blenkiron very sensibly had mined the highway, and we blew a hole like a diamond pit."
+   ],
+   "mentions": [
+    "Archie Roylance",
+    "Army Commander",
+    "Dick",
+    "Fusilier",
+    "Geordie Hamilton",
+    "Germans",
+    "Intelligence",
+    "Mary",
+    "Moxon Ivery",
+    "Mr Amos",
+    "Mr Blenkiron",
+    "Peter",
+    "Scudder"
    ]
   },
   {
@@ -805,6 +1131,24 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 4609,
+   "passages": [
+    "For I remembered what a preposterous bluff it all had been, and what a piteous broken handful stood between the Germans and their goal.",
+    "And at the thought of Mary a flight of warm and happy hopes seemed to settle on my mind.",
+    "Automatically I must have run down the knoll, for the next I knew I was staring at the heavens with Archie by my side."
+   ],
+   "mentions": [
+    "Archie Roylance",
+    "Division",
+    "Geordie Hamilton",
+    "Germans",
+    "Lensch",
+    "Mary",
+    "Mr Blenkiron",
+    "Mr Standfast",
+    "Mr Valiant-for-Truth",
+    "Peter"
    ]
   }
  ]

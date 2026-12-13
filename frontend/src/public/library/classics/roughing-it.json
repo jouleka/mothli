@@ -1,7 +1,7 @@
 {
  "slug": "roughing-it",
  "rank": 164,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3177,
  "title": "Roughing It",
  "author": "Mark Twain",
@@ -52,6 +52,11 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 681,
+   "passages": [
+    "Not much packing up was necessary, because we were going in the overland stage from the Missouri frontier to Nevada, and passengers were only allowed a small quantity of baggage apiece.",
+    "There was no Pacific railroad in those fine times of ten or twelve years ago—not a single rail of it."
    ]
   },
   {
@@ -67,6 +72,52 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1632,
+   "passages": [
+    "We put our lawful twenty-five pounds apiece all in one valise, and shipped the trunks back to St. Louis again.",
+    "We jumped into the stage, the driver cracked his whip, and we bowled away and left “the States” behind us.",
+    "We jumped out and stretched our legs every time the coach stopped, and so the night found us still vivacious and unfatigued."
+   ],
+   "mentions": [
+    "Mr. Secretary"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2427,
+   "passages": [
+    "“Why, it happened by trying to make one coach carry three days’ mail—that’s how it happened,” said he.",
+    "About a mile further on, we came to the Big Sandy—one hundred and eighty miles from St. Joseph.",
+    "The tails went next, along with some percussion caps and cough candy, and some fig-paste from Constantinople."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 3269,
+   "passages": [
+    "Every time we avalanched from one end of the stage to the other, the Unabridged Dictionary would come too; and every time it came it damaged somebody.",
+    "We had towels—in the valise; they might as well have been in Sodom and Gomorrah.",
+    "At 2 P.M. the belt of timber that fringes the North Platte and marks its windings through the vast level floor of the Plains came in sight."
+   ],
+   "mentions": [
+    "Mr. George Bemis",
+    "Mr. Secretary"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1493,
+   "passages": [
+    "Along about an hour after breakfast we saw the first prairie-dog villages, the first antelope, and the first wolf.",
+    "The cayote is a living, breathing allegory of Want.",
+    "He will eat anything in the world that his first cousins, the desert- frequenting tribes of Indians will, and they will eat anything they can bite."
    ]
   },
   {
@@ -89,6 +140,12 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1671,
+   "passages": [
+    "There were about eight of these kings, all told, on the overland route.",
+    "He had absolute charge of the mails, express matter, passengers and stage-coach, until he delivered them to the next conductor, and got his receipt for them.",
+    "Also in our party was an elderly pilgrim who was the reverse of Jack, in that he was learned in the Scriptures and an enthusiast concerning them."
    ]
   },
   {
@@ -109,6 +166,26 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2463,
+   "passages": [
+    "For an hour we took as much interest in Overland City as if we had never seen a town before.",
+    "Quicker than lightning I out with the Allen and let him have it in the face.",
+    "The minute the boys go to pumping at Eckert he knows perfectly well what they are after, and of course he shuts up his shell."
+   ],
+   "mentions": [
+    "Mr. George Bemis"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1342,
+   "passages": [
+    "The pony-rider was usually a little bit of a man, brimful of spirit and endurance.",
+    "The little flat mail-pockets strapped under the rider’s thighs would each hold about the bulk of a child’s primer.",
+    "The most trustworthy tradition avers, however, that only one man, a person named Babbitt, survived the massacre, and he was desperately wounded."
    ]
   },
   {
@@ -122,6 +199,12 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1577,
+   "passages": [
+    "He said the place to keep a man “huffy” was down on the Southern Overland, among the Apaches, before the company moved the stage line up on the northern route.",
+    "We fed on that mystery the rest of the night—what was left of it, for it was waning fast.",
+    "Day or night, now, I stood always ready to drop any subject in hand, to listen to something new about Slade and his ghastly exploits."
    ]
   },
   {
@@ -158,6 +241,15 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2516,
+   "passages": [
+    "Really and truly, two thirds of the talk of drivers and conductors had been about this man Slade, ever since the day before we reached Julesburg.",
+    "On one occasion some emigrants had their stock lost or stolen, and told Slade, who chanced to visit their camp.",
+    "They brought him to Rocky Ridge, bound hand and foot, and deposited him in the middle of the cattle-yard with his back against a post."
+   ],
+   "mentions": [
+    "Slade"
    ]
   },
   {
@@ -192,6 +284,17 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2707,
+   "passages": [
+    "News came to the Pacific coast that the Vigilance Committee in Montana (whither Slade had removed from Rocky Ridge) had hanged him.",
+    "The miners turned out almost en masse, leaving their work and forming in solid column about six hundred strong, armed to the teeth, they marched up to Virginia.",
+    "Scarcely a leading man in Virginia could be found, though numbers of the citizens joined the ranks of the guard when the arrest was made."
+   ],
+   "mentions": [
+    "Montana",
+    "Prof. Thos",
+    "Slade"
    ]
   },
   {
@@ -212,6 +315,41 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3202,
+   "passages": [
+    "He gave us a little Indian news, and a little Rocky Mountain news, and we gave him some Plains information in return.",
+    "At five P.M. we reached Fort Bridger, one hundred and seventeen miles from the South Pass, and one thousand and twenty-five miles from St. Joseph.",
+    "Half an hour or an hour later, we changed horses, and took supper with a Mormon “Destroying Angel.”"
+   ],
+   "mentions": [
+    "Mr. George Bemis"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1334,
+   "passages": [
+    "We walked about the streets some, afterward, and glanced in at shops and stores; and there was fascination in surreptitiously staring at every creature we took to be a Mormon.",
+    "They always give you a good substantial article of truth in Salt Lake, and good measure and good weight, too.",
+    "We saw the “Tithing-House,” and the “Lion House,” and I do not know or remember how many more church and government buildings of various kinds and curious names."
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. George Bemis"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1019,
+   "passages": [
+    "They said they would “admire” to see a “Gentile” force a Mormon to fulfil a losing contract in Utah!",
+    "But at last a Gentile said, ‘Go to Brigham Young!—these small fry cannot do you any good.",
+    "Mr. Young asked them a number of questions, and their answers made my statement good."
    ]
   },
   {
@@ -239,6 +377,12 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2212,
+   "passages": [
+    "Mrs. Young said that if the state of things inside the house was not agreeable to the stranger, he could find room outside.",
+    "And presently three Mrs. Youngs entered in a body and opened on their husband a tempest of tears, abuse, and entreaty.",
+    "And if ever another man gives a whistle to a child of mine and I get my hands on him, I will hang him higher than Haman!"
    ]
   },
   {
@@ -280,6 +424,15 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3392,
+   "passages": [
+    "All men have heard of the Mormon Bible, but few except the “elect” have seen it, or, at least, taken the trouble to read it.",
+    "And it came to pass that I prayed unto the Lord; and after I had prayed, the winds did cease, and the storm did cease, and there was a great calm.",
+    "So he wrote to Shiz, asking a cessation of hostilities, and offering to give up his kingdom to save his people."
+   ],
+   "mentions": [
+    "Gentile"
    ]
   },
   {
@@ -300,6 +453,27 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1387,
+   "passages": [
+    "All our “information” had three sides to it, and so I gave up the idea that I could settle the “Mormon question” in two days.",
+    "How sunburnt with blushes I used to get in gaudy Nevada, every time I thought of my first financial experience in Salt Lake.",
+    "And many a time in Nevada, afterwards, we had occasion to remember with humiliation that we were “emigrants,” and consequently a low and inferior sort of creatures."
+   ],
+   "mentions": [
+    "Gentile",
+    "Indians"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1178,
+   "passages": [
+    "At eight in the morning we reached the remnant and ruin of what had been the important military station of “Camp Floyd,” some forty-five or fifty miles from Salt Lake City.",
+    "This enthusiasm, this stern thirst for adventure, wilted under the sultry August sun and did not last above one hour.",
+    "And it was so hot! and so close! and our water canteens went dry in the middle of the day and we got so thirsty!"
    ]
   },
   {
@@ -313,6 +487,15 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1122,
+   "passages": [
+    "On the morning of the sixteenth day out from St. Joseph we arrived at the entrance of Rocky Canyon, two hundred and fifty miles from Salt Lake.",
+    "The Judge distanced the enemy and at last rattled up to the station and knew that the night’s perils were done; but there was no comrade-in-arms for him to rejoice with, for the soldierly driver was dead.",
+    "There is an impression abroad that the Baltimore and Washington Railroad Company and many of its employees are Goshoots; but it is an error."
+   ],
+   "mentions": [
+    "Indians"
    ]
   },
   {
@@ -326,6 +509,16 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2191,
+   "passages": [
+    "On the eighteenth day we encountered the eastward-bound telegraph- constructors at Reese River station and sent a message to his Excellency Gov.",
+    "When he was leaving Carson City he told the driver, Hank Monk, that he had an engagement to lecture at Placerville and was very anxious to go through quick.",
+    "When he was leaving Carson City he told the driver, Hank Monk, that he had an engagement to lecture in Placerville, and was very anxious to go through quick."
+   ],
+   "mentions": [
+    "Indians",
+    "Smith"
    ]
   },
   {
@@ -353,6 +546,55 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2828,
+   "passages": [
+    "At noon we would reach Carson City, the capital of Nevada Territory.",
+    "The Secretary and I took quarters in the “ranch” of a worthy French lady by the name of Bridget O’Flannigan, a camp follower of his Excellency the Governor.",
+    "Indeed, they would take up a straw and pick their teeth like a member of Congress."
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. Secretary"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1543,
+   "passages": [
+    "We had heard a world of talk about the marvellous beauty of Lake Tahoe, and finally curiosity drove us thither to see it.",
+    "We found the small skiff belonging to the Brigade boys, and without loss of time set out across a deep bend of the lake toward the landmarks that signified the locality of the camp.",
+    "Three months of camp life on Lake Tahoe would restore an Egyptian mummy to his pristine vigor, and give him an appetite like an alligator."
+   ],
+   "mentions": [
+    "Mr. Secretary"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1694,
+   "passages": [
+    "It interrupted the Sabbath stillness, and marred the dreams the luxurious rest and indolence brought.",
+    "While I was at this, I heard a shout from Johnny, and looking up I saw that my fire was galloping all over the premises!",
+    "So I baled out the seas we shipped, and Johnny pulled heavily through the billows till we had reached a point three or four miles beyond the camp."
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1846,
+   "passages": [
+    "“And sold!” said the auctioneer, and passed over the Genuine Mexican Plug to me.",
+    "He mounted the Genuine, got lifted into the air once, but sent his spurs home as he descended, and the horse darted away like a telegram.",
+    "Parties said earthquakes were handy enough on the Pacific coast—they did not wish to own one."
+   ],
+   "mentions": [
+    "Governor"
    ]
   },
   {
@@ -373,6 +615,16 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1951,
+   "passages": [
+    "Originally, Nevada was a part of Utah and was called Carson county; and a pretty large county it was, too.",
+    "Everybody knew that Congress had appropriated only twenty thousand dollars a year in greenbacks for its support—about money enough to run a quartz mill a month.",
+    "There was one too many, and the Secretary gave it to the Clerk of the House of Representatives."
+   ],
+   "mentions": [
+    "Governor",
+    "Mr. Secretary"
    ]
   },
   {
@@ -400,6 +652,15 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1660,
+   "passages": [
+    "The great “Gould and Curry” mine was held at three or four hundred dollars a foot when we arrived; but in two months it had sprung up to eight hundred.",
+    "At this time, our near neighbor, Gold Hill, was the most successful silver mining locality in Nevada.",
+    "The instant we had finished reading the above article, four of us decided to go to Humboldt."
+   ],
+   "mentions": [
+    "Smith"
    ]
   },
   {
@@ -413,6 +674,30 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 1350,
+   "passages": [
+    "We put eighteen hundred pounds of provisions and mining tools in the wagon and drove out of Carson on a chilly December afternoon.",
+    "His one striking peculiarity was his Partingtonian fashion of loving and using big words for their own sakes , and independent of any bearing they might have upon the thought he was purposing to convey.",
+    "We are descended from desert-lounging Arabs, and countless ages of growth toward perfect civilization have failed to root out of us the nomadic instinct."
+   ],
+   "mentions": [
+    "Montana"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1577,
+   "passages": [
+    "Indians brought brush and bushes several miles on their backs; and when we could catch a laden Indian it was well—and when we could not (which was the rule, not the exception), we shivered and bore it.",
+    "“Can’t tell, yet,” said Mr. Ballou, who was an old gold miner, and had likewise had considerable experience among the silver mines.",
+    "“I should say he was as crazy as a loon!” said old Ballou, but wild with excitement, nevertheless."
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. Ballou"
    ]
   },
   {
@@ -426,6 +711,15 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 1450,
+   "passages": [
+    "We went out “prospecting” with Mr. Ballou.",
+    "We were not jubilant, but Mr. Ballou said there were worse ledges in the world than that.",
+    "Meantime the camp was filling up with people, and there was a constantly growing excitement about our Humboldt mines."
+   ],
+   "mentions": [
+    "Mr. Ballou"
    ]
   },
   {
@@ -439,6 +733,18 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1604,
+   "passages": [
+    "Before leaving Carson, the Secretary and I had purchased “feet” from various Esmeralda stragglers.",
+    "We walked out, after supper, and visited a small Indian camp in the vicinity.",
+    "But Owens was drowsy and resumed his nap; but only for a minute or two, for presently he turned in his bed, his hand dropped over the side and came in contact with the cold water!"
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. Ballou",
+    "Mr. Secretary",
+    "Smith"
    ]
   },
   {
@@ -468,6 +774,44 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2904,
+   "passages": [
+    "One was a little Swede, about twenty-five years old, who knew only one song, and he was forever singing it.",
+    "With that, Arkansas began to shoot, and the landlord to clamber over benches, men and every sort of obstacle in a frantic desire to escape.",
+    "Presently the Overland stage forded the now fast receding stream and started toward Carson on its first trip since the flood came."
+   ],
+   "mentions": [
+    "Smith"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1551,
+   "passages": [
+    "Patiently, but with blighted hope, we broke more sticks and piled them, and once more the Prussian shot them into annihilation.",
+    "We bitterly execrated the Indians, the hunters and the books that had betrayed us with the silly device, and wondered dismally what was next to be done.",
+    "Poor Ollendorff broke down and the tears came."
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. Ballou",
+    "Ollendorff"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 788,
+   "passages": [
+    "It was Ballou—at least it was a towzled snow image in a sitting posture, with Ballou’s voice.",
+    "As I turned the one corner, smoking, Ollendorff turned the other with his bottle to his lips, and between us sat unconscious Ballou deep in a game of “solitaire” with the old greasy cards!"
+   ],
+   "mentions": [
+    "Ollendorff"
    ]
   },
   {
@@ -495,6 +839,17 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 1823,
+   "passages": [
+    "He told the General that he wanted him to conduct a suit for him and would pay him five hundred dollars if he achieved a victory.",
+    "He said he had never heard of such high-handed conduct in all his life as this Morgan’s.",
+    "Gentlemen, I have listened attentively to the evidence, and have perceived that the weight of it, the overwhelming weight of it, is in favor of the plaintiff Hyde."
+   ],
+   "mentions": [
+    "Governor",
+    "Indians",
+    "United States"
    ]
   },
   {
@@ -510,6 +865,26 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1019,
+   "passages": [
+    "When we finally left for Esmeralda, horseback, we had an addition to the company in the person of Capt. John Nye, the Governor’s brother.",
+    "Finally an assessment was levied to run a tunnel two hundred and fifty feet on the Daley, and Townsend went up on the hill to look into matters.",
+    "The ways of silver mining Boards are exceedingly dark and sinuous."
+   ],
+   "mentions": [
+    "Governor"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 1856,
+   "passages": [
+    "One of us stood by the battery all day long, breaking up masses of silver-bearing rock with a sledge and shoveling it into the battery.",
+    "The quicksilver turned to vapor, escaped through the pipe into the pail, and the water turned it into good wholesome quicksilver again.",
+    "One assayer got such rich results out of all specimens brought to him that in time he acquired almost a monopoly of the business."
    ]
   },
   {
@@ -532,6 +907,41 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 1890,
+   "passages": [
+    "It was somewhere in the neighborhood of Mono Lake that the marvellous Whiteman cement mine was supposed to lie.",
+    "One evening Higbie came in greatly excited, and said he felt certain he had recognized Whiteman, up town, disguised and in a pretended state of intoxication.",
+    "We remounted the cargo on the pack horse and got under way, and as day broke we reached the “divide” and joined Van Dorn."
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 1344,
+   "passages": [
+    "Mono Lake lies in a lifeless, treeless, hideous desert, eight thousand feet above the level of the sea, and is guarded by mountains two thousand feet higher, whose summits are always clothed in clouds.",
+    "It is said that the Indians in the vicinity drink it sometimes, though.",
+    "Half a dozen little mountain brooks flow into Mono Lake, but not a stream of any kind flows out of it."
+   ],
+   "mentions": [
+    "Indians"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 1831,
+   "passages": [
+    "About seven o’clock one blistering hot morning—for it was now dead summer time—Higbie and I took the boat and started on a voyage of discovery to the two islands.",
+    "But we were so distressed by thirst that we decide to try it, and so Higbie fell to work and I took the steering-oar.",
+    "Then we returned to Mono Lake, and finding that the cement excitement was over for the present, packed up and went back to Esmeralda."
+   ],
+   "mentions": [
+    "Mr. Ballou",
+    "Mr. Higbie"
    ]
   },
   {
@@ -545,6 +955,16 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2131,
+   "passages": [
+    "He said once or twice that he meant to have a look into the Wide West shaft if he got shot for it.",
+    "We thought it well to have a strong friend, and therefore we brought the foreman of the Wide West to our cabin that night and revealed the great surprise to him.",
+    "He was not there, but I left a note on the table for him, and a few minutes later I left town in Gardiner’s wagon."
+   ],
+   "mentions": [
+    "Capt. John",
+    "Mr. Higbie"
    ]
   },
   {
@@ -558,6 +978,15 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 2154,
+   "passages": [
+    "When I had been nursing the Captain nine days he was somewhat better, but very feeble.",
+    "It came out that Higbie had depended on me, as I had on him, and as both of us had on the foreman.",
+    "How such a thought would have insulted him the night we lay in our cabin planning European trips and brown stone houses on Russian Hill!"
+   ],
+   "mentions": [
+    "Mr. Higbie"
    ]
   },
   {
@@ -571,6 +1000,26 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 1974,
+   "passages": [
+    "Twenty-Five Dollars a week—it looked like bloated luxury—a fortune a sinful and lavish waste of money.",
+    "But I secured a more Christian costume and discarded the revolver.",
+    "However, I found one wagon that was going on to California, and made some judicious inquiries of the proprietor."
+   ],
+   "mentions": [
+    "Mr. Higbie"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 1918,
+   "passages": [
+    "Presently, a few steps up the almost deserted street I stumbled on Boggs and asked him where he was going.",
+    "Six months after my entry into journalism the grand “flush times” of Silverland began, and they continued with unabated splendor for three years.",
+    "Often we felt our chairs jar, and heard the faint boom of a blast down in the bowels of the earth under the office."
    ]
   },
   {
@@ -584,6 +1033,15 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2110,
+   "passages": [
+    "They did not care a fig what you said about the property so you said something.",
+    "Mr. Stewart (Senator, now, from Nevada) one day told me he would give me twenty feet of “Justis” stock if I would walk over to his office.",
+    "In the middle of one of the principal business streets of Virginia, a man “located” a mining claim and began a shaft on it."
+   ],
+   "mentions": [
+    "United States"
    ]
   },
   {
@@ -597,6 +1055,17 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2018,
+   "passages": [
+    "They found the Territorial Enterprise , a poverty-stricken weekly journal, gasping for breath and likely to die.",
+    "Thirty-six hours afterward Gridley arrived, and an afternoon mass meeting was held in the Opera House, and the auction began.",
+    "Gridley stood up and asked who would make the first bid for the National Sanitary Flour Sack."
+   ],
+   "mentions": [
+    "Indians",
+    "Mr. Goodman",
+    "United States"
    ]
   },
   {
@@ -624,6 +1093,17 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 2568,
+   "passages": [
+    "And when he came back he was never tired of telling about the fine hogs he had seen in England, and the gorgeous sheep he had seen in Spain, and the fine cattle he had noticed in the vicinity of Rome.",
+    "Once it was heard that he was in New York, and one or two speculators went east but failed to find him.",
+    "“Well, for clean, cool, out-and-out cheek, if this don’t bang anything that ever I saw, I’m an Injun!” whispered Col. Jack."
+   ],
+   "mentions": [
+    "Jack",
+    "Mr. Curry",
+    "Smith"
    ]
   },
   {
@@ -637,6 +1117,30 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2973,
+   "passages": [
+    "He had held a high position in the fire department and been a very Warwick in politics.",
+    "Put Buck through as bully as you can, pard, for anybody that knowed him will tell you that he was one of the whitest men that was ever in the mines.",
+    "But it didn’t make no difference about that when it came down to what a man’s rights was—and so, when some roughs jumped the Catholic bone-yard and started in to stake out town-lots in it he went for ’em!"
+   ],
+   "mentions": [
+    "Silverland"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 2093,
+   "passages": [
+    "The first twenty-six graves in the Virginia cemetery were occupied by murdered men.",
+    "To attempt a portrayal of that era and that land, and leave out the blood and carnage, would be like portraying Mormondom and leaving out polygamy.",
+    "Presently a stranger with a long-tailed coat on came in, and not noticing Brown’s hat, which was lying in a chair, sat down on it."
+   ],
+   "mentions": [
+    "Indians",
+    "Jack"
    ]
   },
   {
@@ -671,6 +1175,15 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2127,
+   "passages": [
+    "On the stairway he met the German, and drawing his pistol knocked him down and rifled his pockets of some seventy dollars.",
+    "Gumbert said that Williams had “as good a show as he gave Billy Brown,” meaning the man killed by Williams last March.",
+    "He went to Carson and sat down in a saloon to wait for the stage—it would leave at four in the morning."
+   ],
+   "mentions": [
+    "Jack"
    ]
   },
   {
@@ -693,6 +1206,12 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2008,
+   "passages": [
+    "Arrived in the islands, he found that the staple of conversation was the exploits of one Bill Noakes, a bully, the mate of a trading ship.",
+    "Noakes spent the night on board Blakely’s ship, a prisoner under strict guard.",
+    "The captains came in a body and pleaded with Capt. Ned not to do this rash thing."
    ]
   },
   {
@@ -713,6 +1232,12 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 3450,
+   "passages": [
+    "The Weekly Occidental, “devoted to literature,” made its appearance in Virginia.",
+    "But, by and by, two hundred miles off New Bedford, the ship took fire; she burned to the water’s edge; of all her crew and passengers, only thirty were saved.",
+    "The idea (not the chief idea, but the vehicle that bears it) was probably suggested by the old song called “The Raging Canal,” but I cannot remember now."
    ]
   },
   {
@@ -733,6 +1258,12 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 2657,
+   "passages": [
+    "Its long route was traceable clear across the deserts of the Territory by the writhing serpent of dust it lifted up.",
+    "Traversing a drift, we came to the Spanish line, passed five sets of timbers still uninjured, and found the earthquake.",
+    "Returning along the fifth gallery, we struck the safe part of the Ophir incline, and went down it to the sixth; but we found ten inches of water there, and had to come back."
    ]
   },
   {
@@ -788,6 +1319,12 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 1930,
+   "passages": [
+    "‘Seth Green was prob’ly the pick of the flock; he married a Wilkerson—Sarah Wilkerson—good cretur, she was—one of the likeliest heifers that was ever raised in old Stoddard, everybody said that knowed her.",
+    "He got one of his feet froze, and lost money, too, becuz old Robbins took a favorable turn and got well.",
+    "He was a reglar shepherd—or ruther he was part bull and part shepherd—splendid animal; belonged to parson Hagar before Uncle Lem got him."
    ]
   },
   {
@@ -822,6 +1359,12 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2149,
+   "passages": [
+    "Of course there was a large Chinese population in Virginia—it is the case with every town and city on the Pacific coast.",
+    "Mr. Burlingame said that herein lay China’s bitter opposition to railroads; a road could not be built anywhere in the empire without disturbing the graves of their ancestors or friends.",
+    "As few importers of Chinese would want to go to an expense like that, the law-makers thought this would be another heavy blow to Chinese immigration."
    ]
   },
   {
@@ -835,6 +1378,43 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 2951,
+   "passages": [
+    "About this time a schoolmate of mine whom I had not seen since boyhood, came tramping in on foot from Reese River, a very allegory of Poverty.",
+    "He said it had not occurred to him that I would like to go, and so he had recommended them to apply to Marshall, the reporter of the other paper.",
+    "It was nothing but a bit of acting, but it seemed to me a perfect rendering, and worthy of Toodles himself."
+   ],
+   "mentions": [
+    "Mr. Goodman"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 1762,
+   "passages": [
+    "We rumbled over the plains and valleys, climbed the Sierras to the clouds, and looked down upon summer-clad California.",
+    "The wind blows there a good deal in the summer months, but then you can go over to Oakland, if you choose—three or four miles away—it does not blow there.",
+    "One never sees Summer-clothing or mosquitoes in San Francisco—but they can be found in Sacramento."
+   ],
+   "mentions": [
+    "Californians"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 1251,
+   "passages": [
+    "In no other land, in modern times, have towns so absolutely died and disappeared, as in the old mining regions of California.",
+    "They had a particular and malignant animosity toward what they called a “biled shirt.”",
+    "He said: “It is my wife, gentlemen—she is sick—we have been robbed of money, provisions, everything, by the Indians—we want to rest.”"
+   ],
+   "mentions": [
+    "Indians"
    ]
   },
   {
@@ -848,6 +1428,15 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 2460,
+   "passages": [
+    "After the sage-brush and alkali deserts of Washoe, San Francisco was Paradise to me.",
+    "Prominent citizens who were supposed to keep the Sabbath strictly, rushed out of saloons in their shirt-sleeves, with billiard cues in their hands.",
+    "Such another destruction of mantel ornaments and toilet bottles as the earthquake created, San Francisco never saw before."
+   ],
+   "mentions": [
+    "Dan"
    ]
   },
   {
@@ -877,6 +1466,23 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 2029,
+   "passages": [
+    "For a time I wrote literary screeds for the Golden Era.",
+    "He knew that at the Miner’s Restaurant he could get a plate of beans and a piece of bread for ten cents; or a fish-ball and some few trifles, but they gave “no bread with one fish-ball” there.",
+    "He turned out and went up Merchant street, still ciphering; and chewing a bit of stick, as is the way of starving men."
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 1345,
+   "passages": [
+    "By and by, an old friend of mine, a miner, came down from one of the decayed mining camps of Tuolumne, California, and I went back with him.",
+    "It is called “pocket mining” and I am not aware that any of it is done outside of that little corner.",
+    "By and by two vagrant Mexicans came along and occupied the seat."
    ]
   },
   {
@@ -890,6 +1496,12 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 1708,
+   "passages": [
+    "He was a large gray one of the Tom specie, an’ he had more hard, natchral sense than any man in this camp—’n’ a power of dignity—he wouldn’t let the Gov’ner of Californy be familiar with him.",
+    "An’ then we lit the fuse ’n’ clumb out ’n’ got off ’bout fifty yards—’n’ forgot ’n’ left Tom Quartz sound asleep on the gunny sack.",
+    "We prospected around Angel’s Camp, in Calaveras county, during three weeks, but had no success."
    ]
   },
   {
@@ -903,6 +1515,23 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 3206,
+   "passages": [
+    "After a three months’ absence, I found myself in San Francisco again, without a cent.",
+    "The Admiral seldom read newspapers; and when he did he never believed anything they said.",
+    "Here the Admiral’s fires began to wax hot, the atmosphere thickened, the coming earthquake rumbled, he began to thunder and lighten."
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [],
+   "words": 1247,
+   "passages": [
+    "On a certain bright morning the Islands hove in sight, lying low on the lonely sea, and everybody climbed to the upper deck to look.",
+    "Then came an adjournment to the bed-chamber and the pastime of writing up the day’s journal with one hand and the destruction of mosquitoes with the other—a whole community of them at a slap.",
+    "We had an abundance of fruit in Honolulu, of course."
    ]
   },
   {
@@ -930,6 +1559,12 @@
      "from": 64,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 1975,
+   "passages": [
+    "The landlord of the American said the party had been gone nearly an hour, but that he could give me my choice of several horses that could overtake them.",
+    "And now there can be no fitter occasion than the present to pronounce a left-handed blessing upon the man who invented the American saddle.",
+    "The King’s flag was flying from the roof of one of the cottages, and His Majesty was probably within."
    ]
   },
   {
@@ -943,6 +1578,16 @@
      "from": 65,
      "from_label": "Chapter LXV"
     }
+   ],
+   "words": 2135,
+   "passages": [
+    "He said that when Kamehameha (who was at first merely a subordinate chief on the island of Hawaii), landed here, he brought a large army with him, and encamped at Waikiki.",
+    "Never mind what he heard, I stopped apostrophising and convinced him that I was not a man to allow contempt of Court on the part of a horse.",
+    "The Kanaka’s mysterious conduct stood explained."
+   ],
+   "mentions": [
+    "Mexican",
+    "Smith"
    ]
   },
   {
@@ -963,6 +1608,16 @@
      "from": 66,
      "from_label": "Chapter LXVI"
     }
+   ],
+   "words": 1871,
+   "passages": [
+    "Passing through the market place we saw that feature of Honolulu under its most favorable auspices—that is, in the full glory of Saturday afternoon, which is a festive day with the natives.",
+    "Of late years, however, Saturday has lost most of its quondam gala features.",
+    "“I’m only a private personage—an unassuming stranger—lately arrived from America.”"
+   ],
+   "mentions": [
+    "Captain Cook",
+    "Mr. Secretary"
    ]
   },
   {
@@ -1004,6 +1659,15 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 2622,
+   "passages": [
+    "The nobles and Ministers (about a dozen of them altogether) occupied the extreme left of the hall, with David Kalakaua (the King’s Chamberlain) and Prince William at the head.",
+    "These poor ignorant heathen seem to have had a sort of groping idea of what came of woman eating fruit in the garden of Eden, and they did not choose to take any more chances.",
+    "Few of them can carry their royal splendors far enough to ride in carriages, however; they sport the economical Kanaka horse or “hoof it” with the plebeians."
+   ],
+   "mentions": [
+    "United States"
    ]
   },
   {
@@ -1068,6 +1732,17 @@
      "from": 68,
      "from_label": "Chapter LXVIII"
     }
+   ],
+   "words": 3020,
+   "passages": [
+    "The privileged few who followed the coffin into the mausoleum remained sometime, but the King soon came out and stood in the door and near one side of it.",
+    "The name of this god was Pua; its body was made of a bird, now eaten by the Hawaiians, and called in their language alae.",
+    "Kaahumanu (one of the dead King’s widows) replied, ‘Perhaps his body is not at our disposal; that is more properly with his successor."
+   ],
+   "mentions": [
+    "Governor",
+    "Prince William",
+    "United States"
    ]
   },
   {
@@ -1081,6 +1756,12 @@
      "from": 69,
      "from_label": "Chapter LXIX"
     }
+   ],
+   "words": 1673,
+   "passages": [
+    "The Boomerang was about as long as two street cars, and about as wide as one.",
+    "Mauna Loa is said to be sixteen thousand feet high.",
+    "By and by we took boat and went ashore at Kailua, designing to ride horseback through the pleasant orange and coffee region of Kona, and rejoin the vessel at a point some leagues distant."
    ]
   },
   {
@@ -1117,6 +1798,44 @@
      "from": 70,
      "from_label": "Chapter LXX"
     }
+   ],
+   "words": 2247,
+   "passages": [
+    "They said he was in the Islands for his health; was a preacher; his home, Michigan.",
+    "Now the letter took a different aspect—all save the signature, which latter I judged to be only a harmless affectation of Hebrew.",
+    "So ended Erickson, and lapsed again into nodding, mumbling, and abstraction."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter LXXI",
+   "people": [],
+   "words": 1418,
+   "passages": [
+    "However, they had their merits; the Romans exhibited the higher pluck, but the Kanakas showed the sounder judgment.",
+    "Why did not Captain Cook have taste enough to call his great discovery the Rainbow Islands?",
+    "Near the shore we found “Cook’s Monument”—only a cocoanut stump, four feet high and about a foot in diameter at the butt."
+   ],
+   "mentions": [
+    "Captain Cook"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter LXXII",
+   "people": [],
+   "words": 1747,
+   "passages": [
+    "In the breezy morning we went ashore and visited the ruined temple of the last god Lono .",
+    "It is said that the first thing an Islander learns is how to swim; learning to walk being a matter of smaller consequence, comes afterward.",
+    "In the first skirmish the idolaters triumphed over the royal army sent against them, and full of confidence they resolved to march upon Kailua."
+   ],
+   "mentions": [
+    "Captain Cook",
+    "Kaahumanu",
+    "Kamehameha",
+    "King Liholiho",
+    "Major General"
    ]
   },
   {
@@ -1130,6 +1849,27 @@
      "from": 65,
      "from_label": "Chapter LXV"
     }
+   ],
+   "words": 2211,
+   "passages": [
+    "Where did these isolated pagans get this idea of a City of Refuge—this ancient Oriental custom?",
+    "The same food for speculation that is offered the visitor to the Pyramids of Egypt he will find here—the mystery of how they were constructed by a people unacquainted with science and mechanics.",
+    "The flaming torrent cooled in the winds from the sea, and remains there to-day, all seamed, and frothed and rippled a petrified Niagara."
+   ],
+   "mentions": [
+    "Kaahumanu",
+    "Kamehameha"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter LXXIV",
+   "people": [],
+   "words": 1694,
+   "passages": [
+    "We got back to the schooner in good time, and then sailed down to Kau, where we disembarked and took final leave of the vessel.",
+    "The place below looked like the infernal regions and these men like half-cooled devils just come up on a furlough.",
+    "It looked like a colossal railroad map of the State of Massachusetts done in chain lightning on a midnight sky."
    ]
   },
   {
@@ -1143,6 +1883,27 @@
      "from": 75,
      "from_label": "Chapter LXXV"
     }
+   ],
+   "words": 1311,
+   "passages": [
+    "So the native guides refused to continue the venture, and then every body deserted except a stranger named Marlette.",
+    "We reached the North Lake between ten and eleven o’clock, and sat down on a huge overhanging lava-shelf, tired but satisfied.",
+    "Only a Pompeii and a Herculaneum were needed at the foot of Kilauea to make the story of the irruption immortal."
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter LXXVI",
+   "people": [],
+   "words": 2113,
+   "passages": [
+    "We returned to Honolulu, and from thence sailed to the island of Maui, and spent several weeks there very pleasantly.",
+    "It seemed to me that if Captain Cook needed a monument, here was one ready made—therefore, why not put up his sign here, and sell out the venerable cocoanut stump?",
+    "Formerly, when I had read an article in which Poe treated of this singular fraud perpetrated upon the eye by isolated great altitudes, I had looked upon the matter as an invention of his own fancy."
+   ],
+   "mentions": [
+    "Captain Cook",
+    "Kanaka"
    ]
   },
   {
@@ -1177,6 +1938,23 @@
      "from": 77,
      "from_label": "Chapter LXXVII"
     }
+   ],
+   "words": 1806,
+   "passages": [
+    "My first glimpse of him was in a sort of public room in the town of Lahaina.",
+    "Bless your heart, if you could only have seen my mare Margaretta; there was a beast!— there was lightning for you!",
+    "And the very next day I packed up, out of all patience, and left the Island."
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter LXXVIII",
+   "people": [],
+   "words": 1605,
+   "passages": [
+    "We were at sea five Sundays; and yet, but for the almanac, we never would have known but that all the other days were Sundays too.",
+    "In three days I did a hundred and fifty dollars’ worth of printing and advertising, and was the most distressed and frightened creature on the Pacific coast.",
+    "Then I recognized the charity and the friendliness in the faces before me, and little by little my fright melted away, and I began to talk."
    ]
   },
   {
@@ -1190,6 +1968,12 @@
      "from": 79,
      "from_label": "Chapter LXXIX"
     }
+   ],
+   "words": 1817,
+   "passages": [
+    "The night after instructing Virginia, I walked over the desolate “divide” and down to Gold Hill, and lectured there.",
+    "Then three of them, with the small, spry leader, adjourned to Mike and fell to searching him.",
+    "These changes touched me deeply, and I went away and joined the famous Quaker City European Excursion and carried my tears to foreign lands."
    ]
   }
  ]

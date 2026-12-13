@@ -1,7 +1,7 @@
 {
  "slug": "a-tale-of-two-cities",
  "rank": 16,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 98,
  "title": "A Tale of Two Cities",
  "author": "Charles Dickens",
@@ -61,6 +61,12 @@
      "from": 1,
      "from_label": "Book the First, Chapter I"
     }
+   ],
+   "words": 1001,
+   "passages": [
+    "In both countries it was clearer than crystal to the lords of the State preserves of loaves and fishes, that things in general were settled for ever.",
+    "Spiritual revelations were conceded to England at that favoured period, as at this.",
+    "In England, there was scarcely an amount of order and protection to justify much national boasting."
    ]
   },
   {
@@ -84,6 +90,12 @@
      "from": 2,
      "from_label": "Book the First, Chapter II"
     }
+   ],
+   "words": 2019,
+   "passages": [
+    "The Dover road lay, as to him, beyond the Dover mail, as it lumbered up Shooter’s Hill.",
+    "The pace was suddenly checked, and, with much splashing and floundering, a man’s voice called from the mist, “Is that the Dover mail?”",
+    "“That’s a Blazing strange answer, too,” said he, at his hoarsest."
    ]
   },
   {
@@ -97,6 +109,15 @@
      "from": 3,
      "from_label": "Book the First, Chapter III"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "“No, Jerry, no!” said the messenger, harping on one theme as he rode.",
+    "Tellson’s Bank had a run upon it in the mail.",
+    "The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there."
+   ],
+   "mentions": [
+    "Jerry"
    ]
   },
   {
@@ -117,6 +138,15 @@
      "from": 4,
      "from_label": "Book the First, Chapter IV"
     }
+   ],
+   "words": 4381,
+   "passages": [
+    "When Mr. Lorry had finished his breakfast, he went out for a stroll on the beach.",
+    "“I kiss your hand, miss,” said Mr. Lorry, with the manners of an earlier date, as he made his formal bow again, and took his seat.",
+    "“I hope,” said Mr. Lorry, after another pause of feeble sympathy and humility, “that you accompany Miss Manette to France?”"
+   ],
+   "mentions": [
+    "Mr. Lorry"
    ]
   },
   {
@@ -137,6 +167,35 @@
      "from": 5,
      "from_label": "Book the First, Chapter V"
     }
+   ],
+   "words": 4150,
+   "passages": [
+    "Madame Defarge, his wife, sat in the shop behind the counter as he came in.",
+    "“What the devil do you do in that galley there?” said Monsieur Defarge to himself; “I don’t know you.”",
+    "Mr. Lorry got his arm securely round the daughter’s waist, and held her; for he felt that she was sinking."
+   ],
+   "mentions": [
+    "Miss Manette",
+    "Monsieur Manette",
+    "Mr. Lorry"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Book the First, Chapter VI",
+   "people": [],
+   "words": 4133,
+   "passages": [
+    "“Are you going to finish that pair of shoes to-day?” asked Defarge, motioning to Mr. Lorry to come forward.",
+    "“Have you recognised him, monsieur?” asked Defarge in a whisper.",
+    "“That’s business,” said Mr. Lorry, resuming on the shortest notice his methodical manners; “and if business is to be done, I had better do it.”"
+   ],
+   "mentions": [
+    "Madame Defarge",
+    "Miss Manette",
+    "Monsieur Defarge",
+    "Monsieur Manette",
+    "Mr. Lorry"
    ]
   },
   {
@@ -171,6 +230,16 @@
      "from": 7,
      "from_label": "Book the Second, Chapter I"
     }
+   ],
+   "words": 2390,
+   "passages": [
+    "Tellson’s (they said) wanted no elbow-room, Tellson’s wanted no light, Tellson’s wanted no embellishment.",
+    "Outside Tellson’s—never by any means in it, unless called in—was an odd-job-man, an occasional porter and messenger, who served as the live sign of the house.",
+    "Master Cruncher (who was in his shirt) took this very ill, and, turning to his mother, strongly deprecated any praying away of his personal board."
+   ],
+   "mentions": [
+    "Jerry",
+    "Temple Bar"
    ]
   },
   {
@@ -191,6 +260,17 @@
      "from": 8,
      "from_label": "Book the Second, Chapter II"
     }
+   ],
+   "words": 2382,
+   "passages": [
+    "Therefore, all the Old Bailey doors were well guarded—except, indeed, the social doors by which the criminals got there, and those were always left wide open.",
+    "After some delay and demur, the door grudgingly turned on its hinges a very little way, and allowed Mr. Jerry Cruncher to squeeze himself into court.",
+    "Whatever gloss the various spectators put upon the interest, according to their several arts and powers of self-deceit, the interest was, at the root of it, Ogreish."
+   ],
+   "mentions": [
+    "Jerry",
+    "Mr. Cruncher",
+    "Mr. Lorry"
    ]
   },
   {
@@ -232,6 +312,20 @@
      "from": 9,
      "from_label": "Book the Second, Chapter III"
     }
+   ],
+   "words": 4853,
+   "passages": [
+    "He had asked the prisoner, aboard the Calais packet, if he wanted a handy fellow, and the prisoner had engaged him.",
+    "“I was returning from France a few days afterwards, and, at Calais, the prisoner came on board the packet-ship in which I returned, and made the voyage with me.”",
+    "“What,” said Carton, still only half turned towards him, “do you expect, Mr. Darnay?”"
+   ],
+   "mentions": [
+    "Jerry",
+    "Miss Manette",
+    "Mr. Attorney-General",
+    "Mr. Cruncher",
+    "Mr. Lorry",
+    "Temple Bar"
    ]
   },
   {
@@ -245,6 +339,20 @@
      "from": 10,
      "from_label": "Book the Second, Chapter IV"
     }
+   ],
+   "words": 2239,
+   "passages": [
+    "Mr. Darnay had kissed her hand fervently and gratefully, and had turned to Mr. Stryver, whom he warmly thanked.",
+    "“I hardly seem yet,” returned Charles Darnay, “to belong to this world again.”",
+    "“That’s a fair young lady to hand to a coach in the dark, Mr. Darnay!” he said, filling his new goblet."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Miss Manette",
+    "Mr. Carton",
+    "Mr. Lorry",
+    "Mr. Stryver"
    ]
   },
   {
@@ -260,6 +368,17 @@
      "from": 11,
      "from_label": "Book the Second, Chapter V"
     }
+   ],
+   "words": 2133,
+   "passages": [
+    "He turned into the Temple, and, having revived himself by twice pacing the pavements of King’s Bench-walk and Paper-buildings, turned into the Stryver chambers.",
+    "“Not much boiling down to be done to-night, Memory,” said Mr. Stryver, gaily, as he looked among his papers.",
+    "“I was not present at the ceremony; but my opinion is you were,” said Carton."
+   ],
+   "mentions": [
+    "Lord Chief Justice",
+    "Miss Manette",
+    "Mr. Stryver"
    ]
   },
   {
@@ -294,6 +413,22 @@
      "from": 12,
      "from_label": "Book the Second, Chapter VI"
     }
+   ],
+   "words": 4561,
+   "passages": [
+    "On this certain fine Sunday, Mr. Lorry walked towards Soho, early in the afternoon, for three reasons of habit.",
+    "“Here they are!” said Miss Pross, rising to break up the conference; “and now we shall have hundreds of people pretty soon!”",
+    "“The rain-drops are still falling, large, heavy, and few,” said Doctor Manette."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Jerry",
+    "Miss Lucie",
+    "Miss Manette",
+    "Mr. Carton",
+    "Mr. Lorry",
+    "Sydney Carton"
    ]
   },
   {
@@ -321,6 +456,12 @@
      "from": 13,
      "from_label": "Book the Second, Chapter VII"
     }
+   ],
+   "words": 3313,
+   "passages": [
+    "Yet, Monseigneur had slowly found that vulgar embarrassments crept into his affairs, both private and public; and he had, as to both classes of affairs, allied himself perforce with a Farmer-General.",
+    "There, Monseigneur turned, and came back again, and so in due course of time got himself shut up in his sanctuary by the chocolate sprites, and was seen no more.",
+    "As the tall man suddenly got up from the ground, and came running at the carriage, Monsieur the Marquis clapped his hand for an instant on his sword-hilt."
    ]
   },
   {
@@ -334,6 +475,108 @@
      "from": 14,
      "from_label": "Book the Second, Chapter VIII"
     }
+   ],
+   "words": 1837,
+   "passages": [
+    "“It will die out,” said Monsieur the Marquis, glancing at his hands, “directly.”",
+    "The picture produced an immense sensation in the little crowd; but all eyes, without comparing notes with other eyes, looked at Monsieur the Marquis.",
+    "With an exclamation of impatience, but with his unchangeable face, Monseigneur looked out."
+   ],
+   "mentions": [
+    "Marquis",
+    "Monseigneur"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Book the Second, Chapter IX",
+   "people": [],
+   "words": 4062,
+   "passages": [
+    "“My nephew,” said the Marquis, glancing at the supper preparation; “they said he was not arrived.”",
+    "“This property and France are lost to me,” said the nephew, sadly; “I renounce them.”",
+    "The valet come and gone, Monsieur the Marquis walked to and fro in his loose chamber-robe, to prepare himself gently for sleep, that hot still night."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Marquis",
+    "Monseigneur",
+    "Monsieur Gabelle"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Book the Second, Chapter X",
+   "people": [],
+   "words": 2947,
+   "passages": [
+    "It was the close of the summer day, and he knew Lucie to be out with Miss Pross.",
+    "“It is a tone of fervent admiration, true homage, and deep love, Doctor Manette!” he said deferentially.",
+    "So strange was the way in which he faded into silence, and so strange his fixed look when he had ceased to speak, that Darnay felt his own hand turn cold in the hand that slowly released and dropped it."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Lucie",
+    "Miss Manette",
+    "Miss Pross",
+    "Mr. Carton",
+    "Mr. Stryver",
+    "Sydney Carton"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Book the Second, Chapter XI",
+   "people": [],
+   "words": 1394,
+   "passages": [
+    "“Are you mixing that other bowl of punch?” said Stryver the portly, with his hands in his waistband, glancing round from the sofa where he lay on his back.",
+    "“It should be very beneficial to a man in your practice at the bar, to be ashamed of anything,” returned Sydney; “you ought to be much obliged to me.”",
+    "“Now you know all about it, Syd,” said Mr. Stryver."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Miss Manette",
+    "Mr. Stryver",
+    "Sydney Carton"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Book the Second, Chapter XII",
+   "people": [],
+   "words": 2558,
+   "passages": [
+    "He was so much too big for Tellson’s, that old clerks in distant corners looked up with looks of remonstrance, as though he squeezed them against the wall.",
+    "“If you come to advancing you know,” said Mr. Lorry, delighted to be able to make another admission, “nobody can doubt that.”",
+    "“And now,” said Mr. Stryver, shaking his forensic forefinger at the Temple in general, when it was down, “my way out of this, is, to put you all in the wrong.”"
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Miss Manette",
+    "Mr. Lorry",
+    "Mr. Stryver",
+    "Temple Bar"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Book the Second, Chapter XIII",
+   "people": [],
+   "words": 1827,
+   "passages": [
+    "From being irresolute and purposeless, his feet became animated by an intention, and, in the working out of that intention, they took him to the Doctor’s door.",
+    "“Since it is my misfortune, Mr. Carton, to have made you more unhappy than you were before you knew me—”",
+    "“Mr. Carton,” she answered, after an agitated pause, “the secret is yours, not mine; and I promise to respect it.”"
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Lucie",
+    "Miss Manette",
+    "Mr. Carton",
+    "Mr. Stryver",
+    "Sydney Carton"
    ]
   },
   {
@@ -347,6 +590,17 @@
      "from": 20,
      "from_label": "Book the Second, Chapter XIV"
     }
+   ],
+   "words": 3877,
+   "passages": [
+    "Mr. Cruncher, sitting on a stool in a public place, but not being a poet, mused as little as possible, and looked about him.",
+    "“Why, you’re at it afore my face!” said Mr. Cruncher, with signs of angry apprehension.",
+    "“Father,” said Young Jerry, as they walked along: taking care to keep at arm’s length and to have the stool well between them: “what’s a Resurrection-Man?”"
+   ],
+   "mentions": [
+    "Jerry",
+    "Mr. Cruncher",
+    "Mrs. Cruncher"
    ]
   },
   {
@@ -367,6 +621,18 @@
      "from": 21,
      "from_label": "Book the Second, Chapter XV"
     }
+   ],
+   "words": 4204,
+   "passages": [
+    "Madame Defarge set wine before the mender of roads called Jacques, who doffed his blue cap to the company, and drank.",
+    "Observant of his unwillingness to mar the effect by opening it again, Defarge said, “Go on, Jacques.”",
+    "Whom Defarge escorted to the top of the stairs, and, leaving seated there, returned."
+   ],
+   "mentions": [
+    "Madame Defarge",
+    "Marquis",
+    "Monseigneur",
+    "Monsieur Defarge"
    ]
   },
   {
@@ -389,6 +655,39 @@
      "from": 22,
      "from_label": "Book the Second, Chapter XVI"
     }
+   ],
+   "words": 3850,
+   "passages": [
+    "The Defarges, husband and wife, came lumbering under the starlight, in their public vehicle, to that gate of Paris whereunto their journey naturally tended.",
+    "Curious to consider how heedless flies are!—perhaps they thought as much at Court that sunny summer day.",
+    "For some minutes after he had emerged into the outer presence of Saint Antoine, the husband and wife remained exactly as he had left them, lest he should come back."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Jacques",
+    "Madame Defarge",
+    "Marquis",
+    "Miss Manette",
+    "Monsieur Defarge",
+    "Mr. Lorry"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Book the Second, Chapter XVII",
+   "people": [],
+   "words": 1896,
+   "passages": [
+    "Never did the moon rise with a milder radiance over great London, than on that night when it found them still seated under the tree, and shone upon their faces through its leaves.",
+    "“See!” said the Doctor of Beauvais, raising his hand towards the moon.",
+    "When they passed a prison of the State, they kept far from its frowning walls, and looked up at its bars, and spoke in whispers."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Lorry"
    ]
   },
   {
@@ -402,6 +701,37 @@
      "from": 24,
      "from_label": "Book the Second, Chapter XVIII"
     }
+   ],
+   "words": 2408,
+   "passages": [
+    "“You think there never might have been a Mrs. Lorry?” asked the gentleman of that name.",
+    "Mr. Lorry said what he could to calm her, and went himself into the Doctor’s room.",
+    "He therefore made arrangements to absent himself from Tellson’s for the first time in his life, and took his post by the window in the same room."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Lorry",
+    "Solomon"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Book the Second, Chapter XIX",
+   "people": [],
+   "words": 2772,
+   "passages": [
+    "If the impression were not produced by a real corresponding and sufficient cause, how came he, Jarvis Lorry, there?",
+    "“Now, did you ever see him,” asked the Doctor, distinctly and collectedly, though in the same low voice, “engaged in that pursuit originally?”",
+    "“He has always kept it by him,” said Mr. Lorry, with an anxious look at his friend."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Lorry"
    ]
   },
   {
@@ -415,6 +745,20 @@
      "from": 26,
      "from_label": "Book the Second, Chapter XX"
     }
+   ],
+   "words": 1343,
+   "passages": [
+    "Charles Darnay—as was natural—asked him, in all good-humour and good-fellowship, what he did mean?",
+    "“You make light of the obligation,” returned Darnay, “but I will not quarrel with your light answer.”",
+    "“We are thoughtful to-night!” said Darnay, drawing his arm about her."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Carton",
+    "Mr. Lorry",
+    "Sydney Carton"
    ]
   },
   {
@@ -442,6 +786,21 @@
      "from": 27,
      "from_label": "Book the Second, Chapter XXI"
     }
+   ],
+   "words": 4239,
+   "passages": [
+    "And it was now, about little Lucie’s sixth birthday, that they began to have an awful sound, as of a great storm in France with a dreadful sea rising.",
+    "“No; I am going to play backgammon with you, if you like,” said the Doctor.",
+    "“Pass that torch slowly along these walls, that I may see them,” said Defarge to the turnkey."
+   ],
+   "mentions": [
+    "Jacques",
+    "Lucie",
+    "Madame Defarge",
+    "Miss Pross",
+    "Mr. Lorry",
+    "Mr. Stryver",
+    "Sydney Carton"
    ]
   },
   {
@@ -455,6 +814,35 @@
      "from": 28,
      "from_label": "Book the Second, Chapter XXII"
     }
+   ],
+   "words": 2030,
+   "passages": [
+    "“Does everybody here recall old Foulon, who told the famished people that they might eat grass, and who died, and went to Hell?”",
+    "The Vengeance stooped, and the jar of a drum was heard as she moved it at her feet behind the counter.",
+    "The favour was too much to bear; in an instant the barrier of dust and chaff that had stood surprisingly long, went to the winds, and Saint Antoine had got him!"
+   ],
+   "mentions": [
+    "Jacques",
+    "Madame Defarge",
+    "Monsieur Defarge",
+    "Saint Antoine"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Book the Second, Chapter XXIII",
+   "people": [],
+   "words": 2622,
+   "passages": [
+    "Such a man came upon him, like a ghost, at noon in the July weather, as he sat on his heap of stones under a bank, taking such shelter as he could get from a shower of hail.",
+    "And when he lifted his eyes from it to the horizon and looked around, he saw in his small fancy similar figures, stopped by no obstacle, tending to centres all over France.",
+    "But, the friendly dawn appearing at last, and the rush-candles of the village guttering out, the people happily dispersed, and Monsieur Gabelle came down bringing his life with him for that while."
+   ],
+   "mentions": [
+    "Jacques",
+    "Marquis",
+    "Monseigneur",
+    "Monsieur Gabelle"
    ]
   },
   {
@@ -468,6 +856,24 @@
      "from": 30,
      "from_label": "Book the Second, Chapter XXIV"
     }
+   ],
+   "words": 4415,
+   "passages": [
+    "Royalty was gone; had been besieged in its Palace and “suspended,” when the last tidings came over.",
+    "The House approached Mr. Lorry, and laying a soiled and unopened letter before him, asked if he had yet discovered any traces of the person to whom it was addressed?",
+    "He knew very well, that in his love for Lucie, his renunciation of his social place, though by no means new to his own mind, had been hurried and incomplete."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Jerry",
+    "Lucie",
+    "Marquis",
+    "Monseigneur",
+    "Monsieur Gabelle",
+    "Mr. Lorry",
+    "Mr. Stryver",
+    "Temple Bar"
    ]
   },
   {
@@ -488,6 +894,37 @@
      "from": 7,
      "from_label": "Book the Second, Chapter I"
     }
+   ],
+   "words": 4236,
+   "passages": [
+    "He had been days upon his journey in France alone, when he went to bed tired out, in a little town on the high road, still a long way from Paris.",
+    "Casting his eyes over Gabelle’s letter, the same personage in authority showed some disorder and surprise, and looked at Darnay with a close attention.",
+    "That he had fallen among far greater dangers than those which had developed themselves when he left England, he of course knew now."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Mr. Lorry",
+    "Saint Antoine"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Book the Third, Chapter II",
+   "people": [],
+   "words": 2476,
+   "passages": [
+    "For, what would staid British responsibility and respectability have said to orange-trees in boxes in a Bank courtyard, and even to a Cupid over the counter?",
+    "My old pain has given me a power that has brought us through the barrier, and gained us news of Charles there, and brought us here.",
+    "The great grindstone, Earth, had turned when Mr. Lorry looked out again, and the sun was red on the courtyard."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Evrémonde",
+    "Lucie",
+    "Miss Pross",
+    "Monseigneur",
+    "Mr. Lorry"
    ]
   },
   {
@@ -501,6 +938,56 @@
      "from": 28,
      "from_label": "Book the Second, Chapter XXII"
     }
+   ],
+   "words": 1722,
+   "passages": [
+    "She said that her father had spoken of hiring a lodging for a short term, in that Quarter, near the Banking-house.",
+    "“Madame Defarge, surely!” said Mr. Lorry, who had left her in exactly the same attitude some seventeen years ago.",
+    "“Your husband is not my business here,” returned Madame Defarge, looking down at her with perfect composure."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Jerry",
+    "Lucie",
+    "Madame Defarge",
+    "Miss Pross",
+    "Mr. Lorry"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Book the Third, Chapter IV",
+   "people": [],
+   "words": 2133,
+   "passages": [
+    "For the first time the Doctor felt, now, that his suffering was strength and power.",
+    "This new life of the Doctor’s was an anxious life, no doubt; still, the sagacious Mr. Lorry saw that there was a new sustaining pride in it.",
+    "He was not suspected or brought in question, any more than if he had indeed been recalled to life some eighteen years before, or were a Spirit moving among mortals."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Lucie",
+    "Mr. Lorry"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Book the Third, Chapter V",
+   "people": [],
+   "words": 2271,
+   "passages": [
+    "He always resolutely answered: “Nothing can happen to him without my knowledge, and I know that I can save him, Lucie.”",
+    "These occupations brought her round to the December month, wherein her father walked among the terrors with a steady head.",
+    "“No, father,” said Lucie, yearning and weeping as she kissed her hand, “no.”"
+   ],
+   "mentions": [
+    "Lucie",
+    "Madame Defarge",
+    "Monseigneur",
+    "Mr. Lorry",
+    "Saint Antoine",
+    "Vengeance"
    ]
   },
   {
@@ -535,6 +1022,19 @@
      "from": 33,
      "from_label": "Book the Third, Chapter III"
     }
+   ],
+   "words": 2492,
+   "passages": [
+    "Charles Evrémonde, called Darnay, had reason to know the usage; he had seen hundreds pass away so.",
+    "They seemed to be waiting for something with a dogged determination, and they looked at the Jury, but at nothing else.",
+    "The first of them told him so, with the customary prison sign of Death—a raised finger—and they all added in words, “Long live the Republic!”"
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Doctor Manette",
+    "Evrémonde",
+    "Lucie",
+    "Mr. Lorry"
    ]
   },
   {
@@ -555,6 +1055,26 @@
      "from": 37,
      "from_label": "Book the Third, Chapter VII"
     }
+   ],
+   "words": 1844,
+   "passages": [
+    "Her mind pursued them, looking for him among the Condemned; and then she clung closer to his real presence and trembled more.",
+    "“Now, Mr. Cruncher,” said Miss Pross, whose eyes were red with felicity; “if you are ready, I am.”",
+    "“I thought, my father,” said Lucie, excusing herself, with a pale face and in a faltering voice, “that I heard strange feet upon the stairs.”"
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Evrémonde",
+    "Jerry",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Cruncher",
+    "Mr. Lorry",
+    "People",
+    "Pross",
+    "Saint Antoine",
+    "Solomon",
+    "Tribunal"
    ]
   },
   {
@@ -568,6 +1088,57 @@
      "from": 38,
      "from_label": "Book the Third, Chapter VIII"
     }
+   ],
+   "words": 4653,
+   "passages": [
+    "“What is the matter?” said the man who had caused Miss Pross to scream; speaking in a vexed, abrupt voice (though in a low tone), and in English.",
+    "He had his hands behind him under the skirts of his riding-coat, and he stood at Mr. Cruncher’s elbow as negligently as he might have stood at the Old Bailey itself.",
+    "“You scarcely seem to like your hand,” said Sydney, with the greatest composure."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Jerry",
+    "Madame Defarge",
+    "Miss Pross",
+    "Mr. Barsad",
+    "Mr. Cruncher",
+    "Mr. Lorry",
+    "Pross",
+    "Saint Antoine",
+    "Solomon",
+    "Sydney Carton",
+    "Tribunal"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Book the Third, Chapter IX",
+   "people": [],
+   "words": 4627,
+   "passages": [
+    "Mr. Cruncher came forward sideways, with one of his shoulders in advance of him.",
+    "Carton terminated the conversation here, by rising to help him on with his outer coat; “But you,” said Mr. Lorry, reverting to the theme, “you are young.”",
+    "Then, the night, with the moon and the stars, turned pale and died, and for a little while it seemed as if Creation were delivered over to Death’s dominion."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Evrémonde",
+    "Jacques",
+    "Jerry",
+    "Jury",
+    "Lucie",
+    "Madame Defarge",
+    "Mr. Barsad",
+    "Mr. Carton",
+    "Mr. Cruncher",
+    "Mr. Crunches",
+    "Mr. Lorry",
+    "Mrs. Cruncher",
+    "President",
+    "Sheep",
+    "Sydney Carton",
+    "Tribunal",
+    "Vengeance"
    ]
   },
   {
@@ -581,6 +1152,68 @@
      "from": 40,
      "from_label": "Book the Third, Chapter X"
     }
+   ],
+   "words": 5762,
+   "passages": [
+    "On one of them, which was a fringed scarf for a dress of ceremony, I saw the armorial bearings of a Noble, and the letter E.",
+    "They have had their shameful rights, these Nobles, in the modesty and virtue of our sisters, many years, but we have had good girls among us.",
+    "My fair young English wife!—we saw the man, who was supposed to be at the gate, standing silent behind him."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Evrémonde",
+    "Madame Defarge",
+    "Marquis",
+    "People",
+    "President",
+    "Saint Antoine",
+    "Vengeance"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Book the Third, Chapter XI",
+   "people": [],
+   "words": 1454,
+   "passages": [
+    "There was but a gaoler left, along with two of the four men who had taken him last night, and Barsad.",
+    "Then, issuing from the obscure corner from which he had never moved, Sydney Carton came and took her up.",
+    "“I have no hope,” said Mr. Lorry, in a low and sorrowful whisper."
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Lucie",
+    "Miss Pross",
+    "Mr. Barsad",
+    "Mr. Lorry",
+    "President",
+    "Pross",
+    "Sydney Carton",
+    "Tribunal"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Book the Third, Chapter XII",
+   "people": [],
+   "words": 3191,
+   "passages": [
+    "Having ascertained its situation, Carton came out of those closer streets again, and dined at a place of refreshment and fell sound asleep after dinner.",
+    "“Then tell Wind and Fire where to stop,” returned madame; “but don’t tell me.”",
+    "He opened it, and exclaimed, “Thank God! ”"
+   ],
+   "mentions": [
+    "Doctor Manette",
+    "Evrémonde",
+    "Jacques",
+    "Jury",
+    "Lucie",
+    "Madame Defarge",
+    "Marquis",
+    "Mr. Lorry",
+    "Saint Antoine",
+    "Sydney Carton",
+    "Vengeance"
    ]
   },
   {
@@ -594,6 +1227,68 @@
      "from": 39,
      "from_label": "Book the Third, Chapter IX"
     }
+   ],
+   "words": 4390,
+   "passages": [
+    "Charles Darnay, alone in a cell, had sustained himself with no flattering delusion since he came to it from the Tribunal.",
+    "The pen dropped from Darnay’s fingers on the table, and he looked about him vacantly.",
+    "“Citizen Evrémonde,” she said, touching him with her cold hand."
+   ],
+   "mentions": [
+    "Charles Darnay",
+    "Evrémonde",
+    "Lucie",
+    "Mr. Barsad",
+    "Mr. Carton",
+    "Mr. Lorry",
+    "Sydney Carton",
+    "Tribunal"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Book the Third, Chapter XIV",
+   "people": [],
+   "words": 4630,
+   "passages": [
+    "“Touching those signals, little citizen,” said Madame Defarge, sternly, “that she made to the prisoners; you are ready to bear witness to them this very day?”",
+    "And still Madame Defarge, pursuing her way along the streets, came nearer and nearer.",
+    "“It will do her no good to keep herself concealed from me at this moment,” said Madame Defarge."
+   ],
+   "mentions": [
+    "Evrémonde",
+    "Jacques",
+    "Jerry",
+    "Jury",
+    "Lucie",
+    "Madame Defarge",
+    "Miss Pross",
+    "Mr. Cruncher",
+    "Mr. Lorry",
+    "Mrs. Cruncher",
+    "Pross",
+    "Saint Antoine",
+    "Solomon",
+    "Temple Bar",
+    "Vengeance"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Book the Third, Chapter XV",
+   "people": [],
+   "words": 2218,
+   "passages": [
+    "All the devouring and insatiate Monsters imagined since imagination could record itself, are fused in the one realisation, Guillotine.",
+    "But the man continuing to exclaim, “Down, Evrémonde!” the face of Evrémonde is for a moment turned towards him.",
+    "As The Vengeance descends from her elevation to do it, the tumbrils begin to discharge their loads."
+   ],
+   "mentions": [
+    "Evrémonde",
+    "Mr. Barsad",
+    "Spy",
+    "Sydney Carton",
+    "Vengeance"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-life-and-adventures-of-robinson-crusoe",
  "rank": 117,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 521,
  "title": "The Life and Adventures of Robinson Crusoe",
  "author": "Daniel Defoe",
@@ -51,6 +51,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5233,
+   "passages": [
+    "The sixth day of our being at sea we came into Yarmouth Roads; the wind having been contrary and the weather calm, we had made but little way since the storm.",
+    "Two more ships, being driven from their anchors, were run out of the Roads to sea, at all adventures, and that with not a mast standing.",
+    "Perhaps this has all befallen us on your account, like Jonah in the ship of Tarshish."
    ]
   },
   {
@@ -71,6 +77,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5165,
+   "passages": [
+    "My first contrivance was to make a pretence to speak to this Moor, to get something for our subsistence on board; for I told him we must not presume to eat of our patron’s bread.",
+    "He rose immediately, for he swam like a cork, and called to me, begged to be taken in, told me he would go all over the world with me.",
+    "As I had been one voyage to this coast before, I knew very well that the islands of the Canaries, and the Cape de Verde Islands also, lay not far off from the coast."
    ]
   },
   {
@@ -84,6 +96,38 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 7601,
+   "passages": [
+    "But we both wanted help; and now I found, more than before, I had done wrong in parting with my boy Xury.",
+    "With this design we changed our course, and steered away N.W. by W., in order to reach some of our English islands, where I hoped for relief.",
+    "It took us with such a fury, that it overset the boat at once; and separating us as well from the boat as from one another, gave us no time to say, “O God!” for we were all swallowed up in a moment."
+   ],
+   "mentions": [
+    "Sallee",
+    "Xury"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 8863,
+   "passages": [
+    "So I went to work, and with a carpenter’s saw I cut a spare topmast into three lengths, and added them to my raft, with a great deal of labour and pains.",
+    "Where I was, I yet knew not; whether on the continent or on an island; whether inhabited or not inhabited; whether in danger of wild beasts or not.",
+    "But I am cast on an island where I see no wild beasts to hurt me, as I saw on the coast of Africa; and what if I had been shipwrecked there?"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 5395,
+   "passages": [
+    "All the rest of the day I spent in afflicting myself at the dismal circumstances I was brought to—viz.",
+    "Note .—I soon neglected my keeping Sundays; for, omitting my mark for them on my post, I forgot which was which.",
+    "All this while I had not the least serious religious thought; nothing but the common “Lord have mercy upon me!” and when it was over that went away too."
    ]
   },
   {
@@ -97,6 +141,37 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5622,
+   "passages": [
+    "Prayed to God, for the first time since the storm off Hull, but scarce knew what I said, or why, my thoughts being all confused.",
+    "As I sat here some such thoughts as these occurred to me: What is this earth and sea, of which I have seen so much?",
+    "This touched my heart very much; and immediately I knelt down and gave God thanks aloud for my recovery from my sickness."
+   ],
+   "mentions": [
+    "Sallee"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3901,
+   "passages": [
+    "In this part I found different fruits, and particularly I found melons upon the ground, in great abundance, and grapes upon the trees.",
+    "About the beginning of August, as I said, I had finished my bower, and began to enjoy myself.",
+    "The half of April, the whole of May, June, and July, and the half of August—dry, the sun being then to the north of the line."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 4357,
+   "passages": [
+    "But now I began to exercise myself with new thoughts: I daily read the word of God, and applied all the comforts of it to my present state.",
+    "This was what I wished for; so I took them up, and served them as we serve notorious thieves in England—hanged them in chains, for a terror to others.",
+    "However, this was a great encouragement to me, and I foresaw that, in time, it would please God to supply me with bread."
    ]
   },
   {
@@ -110,6 +185,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6968,
+   "passages": [
+    "My next concern was to get me a stone mortar to stamp or beat some corn in; for as to the mill, there was no thought of arriving at that perfection of art with one pair of hands.",
+    "The baking part was the next thing to be considered, and how I should make bread when I came to have corn; for first, I had no yeast.",
+    "Let them consider how much worse the cases of some people are, and their case might have been, if Providence had thought fit."
+   ],
+   "mentions": [
+    "Sallee",
+    "Xury"
    ]
   },
   {
@@ -130,6 +215,27 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4988,
+   "passages": [
+    "And now I saw how easy it was for the providence of God to make even the most miserable condition of mankind worse.",
+    "Here I put in, and having stowed my boat very safe, I went on shore to look about me, and see where I was.",
+    "How mercifully can our Creator treat His creatures, even in those conditions in which they seemed to be overwhelmed in destruction!"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 5546,
+   "passages": [
+    "It would have made a Stoic smile to have seen me and my little family sit down to dinner.",
+    "And here, whenever I had occasion to be absent from my chief seat, I took up my country habitation.",
+    "How strange a chequer-work of Providence is the life of man! and by what secret different springs are the affections hurried about, as different circumstances present!"
+   ],
+   "mentions": [
+    "Poll",
+    "Sallee"
    ]
   },
   {
@@ -143,6 +249,27 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 7056,
+   "passages": [
+    "Things going on thus, as I have said, for some time, I seemed, excepting these cautions, to be reduced to my former calm, sedate way of living.",
+    "This fancy pleased my thoughts for some weeks, and I was so full of it that I often dreamed of it, and, sometimes, that I was just going to let fly at them in my sleep.",
+    "What it was in the rock—whether diamonds or any other precious stones, or gold which I rather supposed it to be—I knew not."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 5543,
+   "passages": [
+    "How long he might have lived afterwards I know not, though I know they have a notion in the Brazils that they live a hundred years.",
+    "And no doubt they did; for as soon as ever my fire blazed up, I heard another gun, and after that several others, all from the same quarter.",
+    "It was a dismal sight to look at; the ship, which by its building was Spanish, stuck fast, jammed in between two rocks."
+   ],
+   "mentions": [
+    "Poll",
+    "Robin Crusoe"
    ]
   },
   {
@@ -156,6 +283,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 6793,
+   "passages": [
+    "How they had cooked it I knew not, or what it was; but they were all dancing, in I know not how many barbarous gestures and figures, their own way, round the fire.",
+    "But that which astonished him most was to know how I killed the other Indian so far off; so, pointing to him, he made signs to me to let him go to him; and I bade him go, as well as I could.",
+    "In a little time I began to speak to him; and teach him to speak to me; and first, I let him know his name should be Friday, which was the day I saved his life; I called him so for the memory of the time."
+   ],
+   "mentions": [
+    "Nature",
+    "Sallee"
    ]
   },
   {
@@ -169,6 +306,17 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 6205,
+   "passages": [
+    "Master .—You always fight the better; how came you to be taken prisoner, then, Friday?",
+    "Upon seeing this boat, Friday stood, musing a great while, and said nothing.",
+    "He assured me they lived still there; that they had been there about four years; that the savages left them alone, and gave them victuals to live on."
+   ],
+   "mentions": [
+    "Nature",
+    "Power",
+    "Scripture"
    ]
   },
   {
@@ -182,6 +330,12 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 7075,
+   "passages": [
+    "He looked confused again at that word; and running to one of the hatchets which he used to wear, he takes it up hastily, and gives it to me.",
+    "He answered in Latin, Christianus; but was so weak and faint that he could scarce stand or speak.",
+    "When I saw that upon Friday’s coming to him with the water he sat up and drank, and took the bread and began to eat, I went to him and gave him a handful of raisins."
    ]
   },
   {
@@ -202,6 +356,15 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 6366,
+   "passages": [
+    "And now, having a full supply of food for all the guests I expected, I gave the Spaniard leave to go over to the main, to see what he could do with those he had left behind him there.",
+    "They made no answer at all, but I thought I perceived them just going to fly from me, when I spoke to them in English.",
+    "He told me he could not at that distance distinguish them, but he would obey my orders in anything I would direct."
+   ],
+   "mentions": [
+    "Spaniard"
    ]
   },
   {
@@ -231,6 +394,15 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 6897,
+   "passages": [
+    "For my part,” said I, “there seems to be but one thing amiss in all the prospect of it.",
+    "Tom Smith answered immediately, “Is that Robinson?” for it seems he knew the voice.",
+    "They seemed very thankful for it, and said they would much rather venture to stay there than be carried to England to be hanged."
+   ],
+   "mentions": [
+    "Power"
    ]
   },
   {
@@ -244,6 +416,31 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 6084,
+   "passages": [
+    "When I came to England I was as perfect a stranger to all the world as if I had never been known there.",
+    "But I soon brought him to my remembrance, and as soon brought myself to his remembrance, when I told him who I was.",
+    "Poor Friday was really frightened when he saw the mountains all covered with snow, and felt cold weather, which he had never seen or felt before in his life."
+   ],
+   "mentions": [
+    "Portuguese",
+    "Sallee"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 5067,
+   "passages": [
+    "We were all a little surprised when we saw him; but when Friday saw him, it was easy to see joy and courage in the fellow’s countenance.",
+    "“So we kill bear in my country,” says Friday.",
+    "As to the Englishmen, I promised to send them some women from England, with a good cargo of necessaries, if they would apply themselves to planting—which I afterwards could not perform."
+   ],
+   "mentions": [
+    "Englishmen",
+    "Lisbon"
    ]
   }
  ]

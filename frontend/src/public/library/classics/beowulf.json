@@ -1,7 +1,7 @@
 {
  "slug": "beowulf",
  "rank": 32,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 16328,
  "title": "Beowulf: An Anglo-Saxon Epic Poem",
  "author": "",
@@ -13,7 +13,7 @@
  ],
  "minutes": 200,
  "short": "Beowulf",
- "chapters": 44,
+ "chapters": 43,
  "cover": true,
  "authors": [],
  "subjects": [
@@ -42,6 +42,11 @@
      "from": 2,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 765,
+   "passages": [
+    "Lo! the Spear-Danes’ glory through splendid achievements The folk-kings’ former fame we have heard of, How princes displayed then their prowess-in-battle.",
+    "Famed was Beowulf, far spread the glory Of Scyld’s great son in the lands of the Danemen."
    ]
   },
   {
@@ -62,6 +67,14 @@
      "from": 3,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 649,
+   "passages": [
+    "The well-beloved bedmate of the War-Scylfing leader.",
+    "Then the mighty war-spirit 1 endured for a season, The Monster Grendel is madly envious of the Danemen’s joy."
+   ],
+   "mentions": [
+    "Scyld"
    ]
   },
   {
@@ -77,6 +90,26 @@
      "from": 2,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 931,
+   "passages": [
+    "Then he found there reposing many a noble 5 Asleep after supper; sorrow the heroes, 1 Misery knew not.",
+    "Not longer he tarried, But one night after continued his slaughter Shameless and shocking, shrinking but little From malice and murder; they mastered him fully.",
+    "Not seldom in private Sat the king in his council; conference held they What the braves should determine ’gainst terrors unlooked for."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 932,
+   "passages": [
+    "One rendering is: Beowulf, being away from home, heard of Hrothgar’s troubles, etc .",
+    "Another, that adopted by S. and endorsed in the H.-So. notes, is: B. heard from his neighborhood (neighbors), i.e. in his home, etc .",
+    "Translate : What warriors are ye, clad in armor, who have thus come bringing the foaming vessel over the water way, hither over the seas?"
+   ],
+   "mentions": [
+    "King Hrothgar"
    ]
   },
   {
@@ -90,6 +123,15 @@
      "from": 6,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 677,
+   "passages": [
+    "The chief of the strangers rendered him answer, War-troopers’ leader, and word-treasure opened: We are Geats.",
+    "Pass ye then onward With weapons and armor."
+   ],
+   "mentions": [
+    "Father Almighty",
+    "King Hrothgar"
    ]
   },
   {
@@ -103,6 +145,14 @@
      "from": 7,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 558,
+   "passages": [
+    "They make this petition: with thee, O my chieftain, To be granted a conference; O gracious King Hrothgar, Friendly answer refuse not to give them!",
+    "Hrothgar, too, is struck with Beowulf’s appearance."
+   ],
+   "mentions": [
+    "King Hrothgar"
    ]
   },
   {
@@ -118,6 +168,16 @@
      "from": 5,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1231,
+   "passages": [
+    "Seafaring sailors asserted it then, Beowulf is reported to have the strength of thirty men.",
+    "Here let your battle-boards, Wood-spears and war-shafts, await your conferring.",
+    "R. translates: Thou needst not take care longer as to the consumption of my dead body. ‘ Líc ’ is also a crux here, as it may mean living body or dead body."
+   ],
+   "mentions": [
+    "King Hrothgar",
+    "Wulfgar"
    ]
   },
   {
@@ -131,6 +191,28 @@
      "from": 2,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 550,
+   "passages": [
+    "Waned is my war-band, wasted my hall-troop; Weird hath offcast them to the clutches of Grendel.",
+    "Sit at the feast now, thy intents unto heroes, 2 Thy victor-fame show, as thy spirit doth urge thee!"
+   ],
+   "mentions": [
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 640,
+   "passages": [
+    "Unferth, a thane of Hrothgar, is jealous of Beowulf, and undertakes to twit him.",
+    "Thou fuddled with beer of Breca hast spoken, Hast told of his journey!"
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Hrothgar"
    ]
   },
   {
@@ -151,6 +233,45 @@
      "from": 11,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1138,
+   "passages": [
+    "Came a light from the east, God’s beautiful beacon; the billows subsided, That well I could see the nesses projecting, Fortune helps the brave earl.",
+    "He shall go who is able Bravely to banquet, when the bright-light of morning On the second day, any warrior may go unmolested to the mead-banquet.",
+    "These words to the lady were welcome and pleasing, The boast of the Geatman; with gold trappings broidered Went the freeborn folk-queen her fond-lord to sit by."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 645,
+   "passages": [
+    "Seemed it unlikely They thought it very unlikely that they should ever see their homes again.",
+    "First, he (Grendel) came in the wan night ; second, he came from the moor ; third, he came to the hall ."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 832,
+   "passages": [
+    "Grendel comes from the fens. ’Neath the cloudy cliffs came from the moor then Grendel going, God’s anger bare he.",
+    "Nearer he strode then, the stout-hearted warrior Beowulf and Grendel grapple."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "King Hrothgar"
    ]
   },
   {
@@ -164,6 +285,62 @@
      "from": 10,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 456,
+   "passages": [
+    "For no cause whatever would the earlmen’s defender Leave in life-joys the loathsome newcomer, He deemed his existence utterly useless To men under heaven.",
+    "At last for the Danemen, When the slaughter was over, their wish was accomplished."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1006,
+   "passages": [
+    "Few of the warriors Few warriors lamented Grendel’s destruction.",
+    "There were heard very often Beowulf is the hero of the hour.",
+    "Wisely to tell of, and words that were clever To utter skilfully, earnestly speaking, Everything told he that he heard as to Sigmund’s Also of Sigemund, who has slain a great fire-dragon."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 719,
+   "passages": [
+    "Much evil I bided, Snaring from Grendel: 2 God can e’er ’complish Wonder on wonder, Wielder of Glory!",
+    "Full often for lesser service I’ve given Hero less hardy hoard-treasure precious, Thou hast won immortal distinction."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 637,
+   "passages": [
+    "Gold-flashing sparkled 5 Webs on the walls then, of wonders a many To each of the heroes that look on such objects.",
+    "And to Beowulf granted The prince of the Ingwins, power over both, O’er war-steeds and weapons; bade him well to enjoy them."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Healfdene",
+    "King Healfdene",
+    "King Hrothgar"
    ]
   },
   {
@@ -177,6 +354,17 @@
      "from": 18,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 846,
+   "passages": [
+    "Then if one of the Frisians the quarrel should speak of In tones that were taunting, terrible edges Should cut in requital.",
+    "Hildeburg bade then, at the burning of Hnæf, Queen Hildeburg has her son burnt along with Hnæf."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Had",
+    "Healfdene",
+    "King Hrothgar"
    ]
   },
   {
@@ -190,6 +378,33 @@
      "from": 18,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 835,
+   "passages": [
+    "Then winter was gone, Earth’s bosom was lovely; the exile would get him, He devises schemes of vengeance.",
+    "Shouts again rose then, Bench-glee resounded, bearers then offered Skinkers carry round the beaker."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Had",
+    "King Hrothgar",
+    "Queen Wealhtheow"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 716,
+   "passages": [
+    "Of heroes not any More splendid from jewels have I heard ’neath the welkin, A famous necklace is referred to, in comparison with the gems presented to Beowulf.",
+    "Here each of the nobles Is true unto other, gentle in spirit, Loyal to leader."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "King Hrothgar",
+    "Queen Wealhtheow"
    ]
   },
   {
@@ -203,6 +418,29 @@
      "from": 3,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 867,
+   "passages": [
+    "Eager and gloomy was anxious to go on Her mournful mission, mindful of vengeance For the death of her son.",
+    "Quick from a room was Beowulf brought, brave and triumphant."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 654,
+   "passages": [
+    "Grief is renewed to The folk of the Danemen.",
+    "The abode thou know’st not, The dangerous place where thou’rt able to meet with The sin-laden hero: seek if thou darest!"
+   ],
+   "mentions": [
+    "Grendel",
+    "King Hrothgar"
    ]
   },
   {
@@ -216,6 +454,104 @@
      "from": 8,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 769,
+   "passages": [
+    "Beowulf answered, Ecgtheow’s son: Beowulf exhorts the old king to arouse himself for action.",
+    "Sad to be suffered, a sorrow unlittle To each of the earlmen, when to Æschere’s head they Came on the cliff."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Grendel",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 901,
+   "passages": [
+    "The lord of the Geatmen May perceive from the gold, the Hrethling may see it I should like my king to know how generous a lord I found thee to be.",
+    "The sea-wolf bare then, when bottomward came she, She grabs him, and bears him to her den.",
+    "Then she sat on the hall-guest And wielded her war-knife wide-bladed, flashing, For her son would take vengeance, her one only bairn."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Grendel",
+    "Had",
+    "Healfdene",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1143,
+   "passages": [
+    "He glanced ’long the building, And turned by the wall then, Higelac’s vassal Raging and wrathful raised his battle-sword Strong by the handle.",
+    "From the ness-edge departed The bold-mooded Scyldings; the gold-friend of heroes Homeward betook him.",
+    "Translate: The damaskeened sword burned up ."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Grendel",
+    "Had",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 860,
+   "passages": [
+    "Gave me willingly to see on the wall a Heavy old hand-sword hanging in splendor (He guided most often the lorn and the friendless), That I swung as a weapon.",
+    "The Lord everlasting, through lash of the billows The Father gave them final requital.",
+    "The wise one then said (silent they all were) Hrothgar praises Beowulf."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Had",
+    "Healfdene",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 738,
+   "passages": [
+    "Then again as before were the famous-for-prowess, Hall-inhabiters, handsomely banqueted, Feasted anew.",
+    "The valiant one bade then, 3 Unferth asks Beowulf to accept his sword as a gift."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Grendel",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 719,
+   "passages": [
+    "Ne’er heard I an earlman thus early in life More clever in speaking: thou’rt cautious of spirit, Mighty of muscle, in mouth-answers prudent.",
+    "This people I know Tow’rd foeman and friend firmly established, 1 After ancient etiquette everywise blameless."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Healfdene",
+    "King Higelac",
+    "King Hrothgar"
    ]
   },
   {
@@ -229,6 +565,17 @@
      "from": 8,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 873,
+   "passages": [
+    "Then the band of very valiant retainers Came to the current; they were clad all in armor, The coast-guard again.",
+    "The wave-goer hastened Driven by breezes, stood on the shore.",
+    "Such no womanly custom For a lady to practise, though lovely her person, That a weaver-of-peace, on pretence of anger A belovèd liegeman of life should deprive."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "King Hrothgar"
    ]
   },
   {
@@ -242,6 +589,21 @@
      "from": 30,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 904,
+   "passages": [
+    "Then the brave one departed, his band along with him, Beowulf and his party seek Higelac.",
+    "How throve your journeying, when thou thoughtest suddenly Far o’er the salt-streams to seek an encounter, A battle at Heorot?",
+    "The troop was in joyance; mead-glee greater ’Neath arch of the ether not ever beheld I The queen also showed up no little honor. ’Mid hall-building holders."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Grendel",
+    "Had",
+    "Healfdene",
+    "King Higelac",
+    "King Hrothgar"
    ]
   },
   {
@@ -255,6 +617,17 @@
      "from": 18,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1059,
+   "passages": [
+    "More about Grendel, that thou fully mayst hear, Ornament-giver, what afterward came from The hand-rush of heroes.",
+    "From morning till night then We joyed us therein as etiquette suffered, Till the second night season came unto earth-folk.",
+    "The horrible woman avengèd her offspring, And with mighty mainstrength murdered a hero."
+   ],
+   "mentions": [
+    "Grendel",
+    "Healfdene",
+    "King Hrothgar"
    ]
   },
   {
@@ -268,6 +641,19 @@
      "from": 32,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 804,
+   "passages": [
+    "And still unto thee is all my affection: 1 But few of my folk-kin find I surviving But thee, dear Higelac!",
+    "To Beowulf’s keeping Turned there in time extensive dominions: He rules the Geats fifty years."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Healfdene",
+    "Hrethel",
+    "King Higelac",
+    "King Hrothgar"
    ]
   },
   {
@@ -281,6 +667,65 @@
      "from": 26,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1004,
+   "passages": [
+    "No sword-bearer have I, And no one to burnish the gold-plated vessel, The high-valued beaker: my heroes are vanished.",
+    "So, woful of spirit one after all Lamented mournfully, moaning in sadness By day and by night, till death with its billows The fire-dragon Dashed on his spirit.",
+    "So undoomed he may ’scape from Anguish and exile with ease who possesseth The favor of Heaven."
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 771,
+   "passages": [
+    "The fire-spewing dragon fully had wasted The fastness of warriors, the water-land outward, The manor with fire.",
+    "The warmen’s defender bade them to make him, Earlmen’s atheling, an excellent war-shield He orders an iron shield to be made from him, wood is useless."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Grendel",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 790,
+   "passages": [
+    "Ohthere’s son then Went with a war-troop o’er the wide-stretching currents 5 With warriors and weapons: with woe-journeys cold he After avenged him, the king’s life he took.",
+    "Knight in the boroughs, than the bairns of his household, Herebald and Hæthcyn and Higelac mine."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Had",
+    "Hrethel",
+    "King Higelac"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 1354,
+   "passages": [
+    "With price that was hard: the struggle became then Fatal to Hæthcyn, lord of the Geatmen.",
+    "The lord of the troopers intrepidly stood then ’Gainst his high-rising shield, when the dragon coiled him The dragon coils himself.",
+    "His companions by no means Were banded about him, bairns of the princes, His comrades flee!"
+   ],
+   "mentions": [
+    "Beowulf",
+    "Ecgtheow",
+    "Grendel",
+    "Had",
+    "Hrethel",
+    "Tis"
    ]
   },
   {
@@ -294,6 +739,55 @@
      "from": 35,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 931,
+   "passages": [
+    "Nor did kinsman’s bequest quail at the battle: This the dragon discovered on their coming together.",
+    "Through the bale-smoke he stalked then, Went under helmet to the help of his chieftain, Wiglaf reminds Beowulf of his youthful boasts.",
+    "Thy life thou shalt save, mighty in actions, Atheling undaunted, with all of thy vigor; The monster advances on them."
+   ],
+   "mentions": [
+    "Beowulf"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 717,
+   "passages": [
+    "To the prince ’twas the last of His era of conquest by his own great achievements, Beowulf’s wound swells and burns.",
+    "Then the long-worthy liegeman laved with his hand the Wiglaf bathes his lord’s head."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Had"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 751,
+   "passages": [
+    "Since I’ve bartered the agèd life to me granted For treasure of jewels, attend ye henceforward He desires to be held in memory by his people.",
+    "One takes ‘ oferhígian ’ as meaning ‘to exceed,’ and, inserting ‘ hord ’ after ‘ gehwone ,’ renders: The treasure may easily, the gold in the ground, exceed in value every hoard of man, hide it who will."
+   ],
+   "mentions": [
+    "Beowulf"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 721,
+   "passages": [
+    "The slayer too lay there, of life all bereavèd, 5 Horrible earth-drake, harassed with sorrow: The dragon has plundered his last hoard.",
+    "Too few of protectors Came round the king at the critical moment."
+   ],
+   "mentions": [
+    "Beowulf"
    ]
   },
   {
@@ -314,6 +808,61 @@
      "from": 37,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 501,
+   "passages": [
+    "Little reserved he Of news that was known, who the ness-cliff did travel, But he truly discoursed to all that could hear him: The messenger speaks.",
+    "S. proposes ‘ hige-méðe ,’ nom. sing. limiting Wigláf; i.e."
+   ],
+   "mentions": [
+    "Beowulf",
+    "King Higelac",
+    "Ohthere"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 1366,
+   "passages": [
+    "Then was offered pursuance To the braves of the Swedemen, the banner 2 to Higelac.",
+    "He feared not however, Gray-headed Scylfing, but speedily quited Ongentheow gives a stout blow in return.",
+    "None upon mid-earth needed to twit him 3 With the gifts he gave them, when glory they conquered; To Eofor he also gives his only daughter in marriage."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Hrethel",
+    "King Higelac",
+    "King Hrothgar"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1009,
+   "passages": [
+    "Then ’twas seen that the journey prospered him little Who wrongly within had the ornaments hidden 1 Down ’neath the wall.",
+    "Now the wise-mooded son of Wihstan did summon The best of the braves from the band of the ruler He takes seven thanes, and enters the den.",
+    "The dear-valued jewels; the dragon eke pushed they, The worm o’er the wall, let the wave-currents take him, The waters enwind the ward of the treasures."
+   ],
+   "mentions": [
+    "Beowulf",
+    "Tis",
+    "Wihstan"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 390,
+   "passages": [
+    "They placed in the barrow rings and jewels, Rings and gems are laid in the barrow."
+   ],
+   "mentions": [
+    "Beowulf"
    ]
   }
  ]

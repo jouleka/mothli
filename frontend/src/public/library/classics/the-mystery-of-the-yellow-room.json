@@ -1,7 +1,7 @@
 {
  "slug": "the-mystery-of-the-yellow-room",
  "rank": 127,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1685,
  "title": "The Mystery of the Yellow Room",
  "author": "Gaston Leroux",
@@ -82,6 +82,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3094,
+   "passages": [
+    "But when, at the Assize Court, he brought in the key to the whole case, he did not tell the whole truth.",
+    "We have, at least, been able to interview Daddy Jacques—as he is called in the country—an old servant in the Stangerson family.",
+    "When Monsieur Stangerson saw his daughter in that state, he threw himself on his knees beside her, uttering a cry of despair."
    ]
   },
   {
@@ -111,6 +117,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2146,
+   "passages": [
+    "For this left foot the police had been vainly searching for a week, and young Rouletabille had found it in a drain where nobody had thought of looking for it.",
+    "While things were in this state between us, the famous case of “The Yellow Room” took place.",
+    "That was why she took such precautions—even Daddy Jacques’s revolver—without telling him of it."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Mademoiselle Stangerson",
+    "Monsieur Stangerson"
    ]
   },
   {
@@ -138,6 +155,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3000,
+   "passages": [
+    "On the platform we found Monsieur de Marquet and his Registrar, who represented the Judicial Court of Corbeil.",
+    "“Then it was not with the revolver she was wounded,” said Rouletabille, glancing at me in triumph.",
+    "“Could that window have been closed and refastened after the flight of the assassin?” asked Rouletabille."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "de Marquet"
    ]
   },
   {
@@ -151,6 +182,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1483,
+   "passages": [
+    "The Glandier—ancient Glandierum—was so called from the quantity of glands (acorns) which, in all times, had been gathered in that neighbourhood.",
+    "He had returned from America, where his works had made a great stir.",
+    "Mademoiselle Stangerson was, at the time when her father returned from America and bought the Glandier estate, twenty years of age."
+   ],
+   "mentions": [
+    "Mademoiselle Stangerson",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson"
    ]
   },
   {
@@ -182,6 +225,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1449,
+   "passages": [
+    "“The concierges will be able to inform us no doubt?” said Rouletabille, pointing to the lodge the door and windows of which were close shut.",
+    "“Because of nothing,” said Larsan, shaking his head.",
+    "“Ah!” said Frédéric Larsan, “if you want to speak with Monsieur Robert Darzac, he is here.”"
+   ],
+   "mentions": [
+    "Joseph Rouletabille",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Registrar"
    ]
   },
   {
@@ -209,6 +264,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3927,
+   "passages": [
+    "Monsieur Robert Darzac led us into the modern part of the château by a large door, protected by a projecting awning—a “marquise” as it is called.",
+    "“Speaking for myself, Monsieur, there can be no doubt on the matter,” said Mademoiselle Stangerson’s fiancé, greatly distressed.",
+    "“And fastened with the iron catch inside,” said Daddy Jacques, “and I am quite sure that the murderer did not get out that way.”"
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson",
+    "Registrar",
+    "Sainclair",
+    "de Marquet"
    ]
   },
   {
@@ -222,6 +295,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2652,
+   "passages": [
+    "Daddy Jacques who was in his stockings—he usually left his sabots in the vestibule—entered The Yellow Room with his bit of a vesta.",
+    "“Young fellow, you are giving yourself a great deal of trouble,” said Daddy Jacques ironically.",
+    "Ah!—I have asked myself more than once whether it was not her that took our poor Mademoiselle by the throat with her claws."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Jacques",
+    "Monsieur Stangerson",
+    "Registrar"
    ]
   },
   {
@@ -235,6 +324,42 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1954,
+   "passages": [
+    "Monsieur Darzac uttered a muttered excuse to us and set off running towards the château, the man running after him.",
+    "Strange!—Do you recollect, Monsieur Stangerson, if during your absence, and before going out, he had opened it?",
+    "When Monsieur Darzac had finished, I said: “The examination has not advanced the problem much.”"
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Registrar"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2605,
+   "passages": [
+    "It was while hiding in that clump of trees that he saw Monsieur and Mademoiselle Stangerson, and then Daddy Jacques, leave the pavilion.",
+    "The great Fred may have seen us approaching, but we probably interested him very little, for he took hardly any notice of us and continued to be stirring with his cane something which we could not see.",
+    "The reporter looked gravely at Fred, who looked gravely at him."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson"
    ]
   },
   {
@@ -269,6 +394,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2358,
+   "passages": [
+    "There was no need for me to draw Rouletabille’s attention; he had already left our omelette and had joined the landlord at the window.",
+    "“Ah!—there you are, Mother Angenoux!—It’s long since we saw you last,” said our host.",
+    "“Then how was it, Madame Angenoux, that all through the night of the murder nothing but the cry of the Bête du bon Dieu was heard?”"
+   ],
+   "mentions": [
+    "Dieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson"
    ]
   },
   {
@@ -296,6 +437,27 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6708,
+   "passages": [
+    "“Did Mademoiselle give you any explanation,—did she tell you what her motive was?” asked Monsieur Dax.",
+    "“You’ll certainly not find the motive there, Monsieur Dax,” Monsieur Stangerson said with a cold smile.",
+    "The first four at once pointed to a Christian name; evidently I said Math is Mathilde."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Dieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Madame Bernier",
+    "Mademoiselle Stangerson",
+    "Monsieur Maleine",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson",
+    "Registrar",
+    "de Marquet"
    ]
   },
   {
@@ -309,6 +471,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1577,
+   "passages": [
+    "It was not till six o’clock that I left the château, taking with me the article hastily written by my friend in the little sitting-room which Monsieur Robert Darzac had placed at our disposal.",
+    "Evidently that was what Rouletabille thought, for, enjoining me to remain hidden, he clasped the trunk with his vigorous arms and climbed up.",
+    "Almost immediately the door opened and Frédéric Larsan made his appearance, brandishing his famous cane."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Sainclair"
    ]
   },
   {
@@ -336,6 +515,122 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4031,
+   "passages": [
+    "Moreover, he knew how keenly interested I was in his journalistic adventures in general and, above all, in the murder at the Glandier.",
+    "Mademoiselle Stangerson threw a fichu shawl over her shoulders and I plainly saw that it was she who was begging Monsieur Darzac to go with her into the garden.",
+    "He had usually left it at the château; why did he take it to Paris on that particular occasion?"
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson",
+    "de Marquet"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2176,
+   "passages": [
+    "As we passed round the donjon, we met the Green Man, the forest-keeper, who did not greet us, but walked by as if we had not existed.",
+    "Rouletabille asked me, in a low tone, to walk carefully, as we were passing the door of Mademoiselle Stangerson’s apartment.",
+    "“Frédéric Larsan, however, is not a novice,” I said."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Green Man",
+    "Joseph Rouletabille",
+    "Madame Mathieu",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 3820,
+   "passages": [
+    "He had entered by the open window at the extremity of the ‘off-turning’ gallery; he had passed Frédéric Larsan’s door and mine, had turned to the right, and had entered Mademoiselle Stangerson’s room.",
+    "This nervousness and sudden care on her part, which had struck Monsieur Darzac, had given me, also, food for thought.",
+    "But Daddy Jacques and Monsieur Stangerson are old men, and I am not yet fully developed."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Dieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Professor Stangerson"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 861,
+   "passages": [
+    "He had heard the grating of the ladder on the wall, and I saw the monstrous back of the man raise itself.",
+    "That was, in brief, the chief sensation I received from that face in the dim half-light in which I saw it."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Monsieur Stangerson"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2446,
+   "passages": [
+    "In truth, in truth, Monsieur Darzac knew the murderer so well that—while wishing to kill him himself—he was afraid I should find him.",
+    "Mademoiselle Stangerson in a tone of tender distress said: ‘Father!—father!",
+    "Monsieur Stangerson asked us to go back to our rooms and thanked us."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 634,
+   "passages": [
+    "Here I may make a remark,—I am not accustomed to attach an exaggerated importance to exterior signs left in the track of a crime.",
+    "And that is why I can triumph over your error and your merely animal intelligence, Frédéric Larsan."
+   ],
+   "mentions": [
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Monsieur Fred"
    ]
   },
   {
@@ -352,6 +647,105 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4010,
+   "passages": [
+    "It was not until later that Rouletabille sent me the Note-Book in which he had written at length the story of the phenomenon of the inexplicable gallery.",
+    "Some rabbits they caught in that way were sold by them to the landlord of the Donjon Inn, who served them to his customers, or sent them to Paris.",
+    "He replied ‘Perhaps.’—I asked him if Mademoiselle Stangerson was compelling him."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Daddy Mathieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Madame Bernier",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Philadelphia"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1378,
+   "passages": [
+    "Frédéric Larsan did not tell me where he had picked up this information; but he appeared to be quite sure of what he said.",
+    "Arthur Rance then took the lead in talk, paying no heed to some of Rouletabille’s questions.",
+    "We then continued our way in the gallery of the left wing, passing Professor Stangerson’s apartment."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Stangerson",
+    "Mr. Rance",
+    "Philadelphia",
+    "Professor Stangerson"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2713,
+   "passages": [
+    "If I took him alive, Mademoiselle Stangerson and Robert Darzac would, perhaps, never forgive me!",
+    "“Youth never doubts anything,” said the great Fred laughingly, and held out his hand to me by way of conclusion.",
+    "It was not more than half-past eleven, however, when I heard the door of Arthur Rance’s room open very slowly."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Dieu",
+    "Frédéric Larsan",
+    "Green Man",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Stangerson"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1170,
+   "passages": [
+    "This, no doubt, was the work of Mademoiselle Stangerson.",
+    "By its light we saw Daddy Bernier with his gun on the threshold of the donjon door.",
+    "Then snatching the lantern from Daddy Jacques, he held it over the corpse and saw a gaping wound."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Green Man",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 956,
+   "passages": [
+    "There they turned off to a little path leading to the high road to Epinay where we lost the traces in the newly macadamised highway.",
+    "We met again, however, in Daddy Jacques’s room to which our separate trains of thinking had led us both.",
+    "“But,” he said abruptly, “let’s find out further about Mademoiselle Stangerson.”"
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson"
    ]
   },
   {
@@ -372,6 +766,37 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2264,
+   "passages": [
+    "The ante-room door was open and when he entered he found Mademoiselle Stangerson lying partly thrown over the desk.",
+    "He heard revolver shots from behind the figure and saw Rouletabille at one of the gallery windows.",
+    "We felt that what was about to happen would decide the fate of Monsieur Robert Darzac."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Registrar",
+    "de Marquet"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 274,
+   "passages": [
+    "We reached Paris about eight o’clock, dined, and then, tired out, we separated, agreeing to meet the next morning at my rooms."
+   ],
+   "mentions": [
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson"
    ]
   },
   {
@@ -394,6 +819,76 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2214,
+   "passages": [
+    "When Paris heard of Monsieur Robert Darzac’s arrest a unanimous cry of protest arose from all sides.",
+    "Some pretended to know him; and when a young man with a “pass” crossed the open space which separated the crowd from the Court House, a scuffle took place.",
+    "Maître Henri Robert thereupon asked the court to hear Frédéric Larsan on this point."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Daddy Mathieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Madame Mathieu",
+    "Mademoiselle Stangerson",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "de Marquet"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 8554,
+   "passages": [
+    "“Are you going to tell us who the murderer was?” asked the President, somewhat convinced though still sceptical.",
+    "“Do you mean to say that knowing Larsan was the murderer you gave him the opportunity to escape?”",
+    "One phase in which Mademoiselle Stangerson had really been attacked—the other phase in which those who heard her cries thought she was being attacked."
+   ],
+   "mentions": [
+    "Arthur Rance",
+    "Daddy Jacques",
+    "Daddy Mathieu",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Madame Bernier",
+    "Madame Mathieu",
+    "Mademoiselle Stangerson",
+    "Maître Henri Robert",
+    "Monsieur President",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Sainclair",
+    "Sûreté"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1241,
+   "passages": [
+    "Maître Henri Robert called for an adjournment of the trial and was supported in his motion by the public prosecutor himself.",
+    "You ought to have suspected, because when we were talking of the murderer’s arrival, I said to you: ‘I am quite sure Larsan will be here to-night.’",
+    "If you will remember, he told us then that the cane had been given him in London."
+   ],
+   "mentions": [
+    "Daddy Jacques",
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Maître Henri Robert",
+    "Monsieur Fred",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Sûreté"
    ]
   },
   {
@@ -409,6 +904,21 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1772,
+   "passages": [
+    "Rouletabille evidently had found it necessary to go to America to find out what the mysterious tie was that bound her to Larsan by so strange and terrible a bond.",
+    "She showed him the letter in which Jean Roussel asked her to recall the first hours of their union in their beautiful and charming Louisville home.",
+    "He asked Darzac to meet him for the purpose of arranging the matter, appointing the time when Larsan would be with Mademoiselle Stangerson."
+   ],
+   "mentions": [
+    "Frédéric Larsan",
+    "Joseph Rouletabille",
+    "Mademoiselle Stangerson",
+    "Monsieur Robert",
+    "Monsieur Robert Darzac",
+    "Monsieur Stangerson",
+    "Philadelphia"
    ]
   }
  ]

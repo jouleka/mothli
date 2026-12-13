@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-heine",
  "rank": 284,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76462,
  "title": "The Adventures of Heine",
  "author": "Edgar Wallace",
@@ -103,6 +103,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5726,
+   "passages": [
+    "Even Herr Kressler, of the Bremen-America Line, who gave me my monthly cheque, used to nod and wink when he handed over my two hundred marks.",
+    "It was not until we had reached the Mall, comparatively deserted, that Koos continued this story.",
+    "Prompt at eight o’clock, I took my place at the table and ordered an excellent dinner (my waiter was naturally a good German) and a bottle of Rhenish wine."
    ]
   },
   {
@@ -172,6 +178,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6128,
+   "passages": [
+    "Otherwise our general staff would have known of its existence and have advised us. (2) Supposing a secret service had been initiated where would its agents be found?",
+    "Accordingly I went into the Dundee branch of the Bank of Tayside and producing a small bundle of notes asked for their British equivalent.",
+    "“I would ask your Excellency,” he said, “if you ever refer to this meeting to the illustrious Chief of Naval Intelligence that you will give him a testimonial.”"
+   ],
+   "mentions": [
+    "Alexander",
+    "General Staff",
+    "Koos"
    ]
   },
   {
@@ -254,6 +271,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5635,
+   "passages": [
+    "“We are ordered to place ourselves at your disposal, Herr Heine,” said Klein, “and we have been here two days investigating the conditions.”",
+    "This interested Bluer and it was not long before he told of the secret experiments which had been conducted on the firm’s private range with the new hand grenade.",
+    "We dismissed the cab at the hotel and walked into the brightly-lighted vestibule, and came face to face with Miss Harrymore!"
+   ],
+   "mentions": [
+    "Herr Heine",
+    "Koos",
+    "State"
    ]
   },
   {
@@ -302,6 +330,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4881,
+   "passages": [
+    "They are not so common in Fleet Street as they used to be when I first came to London.",
+    "“I don’t want three months’ hard labour under the Defence of the Realm Act,” he said.",
+    "Posser’s trunks were still in the position where he had left them, but there was no sign of Posser."
+   ],
+   "mentions": [
+    "Fatherland",
+    "General Staff",
+    "Herr Klein",
+    "Mr. Craigmair",
+    "Posser"
    ]
   },
   {
@@ -336,6 +377,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5161,
+   "passages": [
+    "He reminds me of a character in Charles Dickens, the great English poet, who invariably thought that his head was the head of King Charles II!",
+    "To my wrath and humiliation, the next evening brought a peremptory demand from Berlin.",
+    "“I only asked,” I said carelessly, “because it is necessary for me to see one of my agents in North Devon one day this week, and I should not like to miss the raid.”"
+   ],
+   "mentions": [
+    "Fatherland",
+    "Government",
+    "Herr Baron"
    ]
   },
   {
@@ -377,6 +429,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5842,
+   "passages": [
+    "The British Intelligence Department knew that I was associated with Posser and Klein.",
+    "It was in order to entertain this Council that Lord Leatham’s house had been decorated!",
+    "At one end of the corridor was another door and Heinrich, after a vain attempt to pick the lock, said it had been bolted from the outside."
+   ],
+   "mentions": [
+    "Deutschland",
+    "Fatherland",
+    "Government",
+    "Herr Baron",
+    "Herr Heine",
+    "Herr Klein",
+    "Intelligence Department",
+    "Kahn",
+    "Koos",
+    "Mister Haynes",
+    "Posser"
    ]
   },
   {
@@ -455,6 +526,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4178,
+   "passages": [
+    "“Oh, yes, I remember you,” I said, for we Germans never admit ignorance on any subject.",
+    "“Can you supply three dozen dress-collars for a gentleman from Slough?” said a voice.",
+    "And I told him something of this delightful girl’s history, of how her father had been a Fenian and how she was bitterly anti-English."
+   ],
+   "mentions": [
+    "Fatherland",
+    "Government",
+    "Secretary",
+    "State"
    ]
   },
   {
@@ -547,6 +630,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4395,
+   "passages": [
+    "Men who found themselves in a tight corner blessed the name of the Jermyn Credit Bank.",
+    "“My dear Thompson,” I said testily, “you know very well that it is impossible that we should meet.”",
+    "But they’re after me; one of those damned English officers spotted me and asked me in the street who I was."
+   ],
+   "mentions": [
+    "Fatherland",
+    "Intelligence Department",
+    "Major Haynes",
+    "Secretary"
    ]
   },
   {
@@ -574,6 +669,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4194,
+   "passages": [
+    "All this he told me within the first hour of our meeting; in fact, on the way up from an East Coast port to whither I had gone to meet him.",
+    "He might have held a position in the Government but for certain disclosures which came to light in the matrimonial suit in which he became involved.",
+    "“After all,” he said as we sat down at the table, “perhaps I have been rather unkind about Italy—my articles have borne fruit.”"
+   ],
+   "mentions": [
+    "Deutschland",
+    "Fatherland",
+    "General Staff",
+    "Government",
+    "Intelligence Department",
+    "Mister Haynes"
    ]
   },
   {
@@ -617,6 +726,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3689,
+   "passages": [
+    "It may be thought that I make extravagant claims for Germans because I am of that chosen race.",
+    "“They are the people we are anxious to get,” said Major Haynes, “and, I might add,” he said, “to shoot.”",
+    "“You would probably be notified by letter,” said the Major suavely, “at any rate, you will know.”"
+   ],
+   "mentions": [
+    "Berlin",
+    "Deutschland",
+    "Englishmen",
+    "Fatherland",
+    "Intelligence Department",
+    "Major Haynes"
    ]
   },
   {
@@ -676,6 +799,25 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5234,
+   "passages": [
+    "So I shuddered and passed from my mind all thought of Carl Jan Kattz and Rudolph Kister.",
+    "Fortunately the rest of the day was so fully occupied with sheer routine work that I had not time to speculate upon the mystery of the Yellow Raid, as I called it.",
+    "“Make your own arrangements about young Jabowski,” I said hastily, “but how are you going to deal with the old man—he is safely in prison?”"
+   ],
+   "mentions": [
+    "Berlin",
+    "Deutschland",
+    "Englishmen",
+    "Fatherland",
+    "General Staff",
+    "Government",
+    "Herr Heine",
+    "Intelligence Department",
+    "Major Haynes",
+    "Mr. Heine",
+    "Paddington"
    ]
   },
   {
@@ -689,6 +831,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4796,
+   "passages": [
+    "“How are you, Heine,” he said, pulling a chair up for me to sit upon, “and how are our friends Kattz and Kister?”",
+    "Here I changed, leaving the North-Western station and joining the Central line, found myself at half-past ten at night at Sheffield.",
+    "“Well, Heine,” he said, “your travels are nearly over, and I think that some explanation is due to you.”"
+   ],
+   "mentions": [
+    "Chilian",
+    "Fatherland",
+    "Government",
+    "Herr Heine",
+    "Intelligence Department",
+    "Major Haynes",
+    "Mister Haynes",
+    "Mr. Kattz",
+    "State"
    ]
   },
   {
@@ -702,6 +861,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4233,
+   "passages": [
+    "The stupid English said that the first was only a barrel and that the up-and-down-diving U-boat was a porpoise, but Heine’s eyes are sharp.",
+    "“Pardon, Excellency,” I said, and would have taken off my hat, only I remembered I had left the ship without one.",
+    "At eight o’clock that night, we came slowly into the deep waters of Siddicombe Bay."
+   ],
+   "mentions": [
+    "Berlin",
+    "Fatherland",
+    "Government",
+    "Herr Lieutenant",
+    "Major Haynes"
    ]
   },
   {
@@ -750,6 +922,20 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4192,
+   "passages": [
+    "“There was one of our heroic U-boats destroyed this morning in Siddicombe Bay,” he said.",
+    "We met by appointment that night at the Marble Arch, and almost the first question he asked me was whether I had got into touch with the Sons of Irish Freedom?",
+    "Mr. Moore, scarcely raising his voice above a whisper, asked me a number of questions."
+   ],
+   "mentions": [
+    "Chilian",
+    "Englishmen",
+    "Fatherland",
+    "Herr Heine",
+    "Major Haynes",
+    "Paddington"
    ]
   },
   {
@@ -828,6 +1014,20 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4647,
+   "passages": [
+    "Who in the world has not roared with delight at that true German story of the lady who went to a doctor of music and showed him the corn of her knee?",
+    "“Oh, by the way,” he looked at me sharply, “have you ever heard of Bilbury’s Tablets?”",
+    "How he posted them or whether he sent them to London, I did not know, but I presumed that a Foreign Office messenger attended discreetly and performed this duty."
+   ],
+   "mentions": [
+    "Fatherland",
+    "Government",
+    "Kriessler",
+    "Major Haynes",
+    "Paddington",
+    "State"
    ]
   },
   {
@@ -869,6 +1069,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 5360,
+   "passages": [
+    "“If I leave you here——” Major Haynes went on, helping himself to a cigarette.",
+    "Now here is the situation,” he said, tapping on the blot-pad, “you are a good German patriot (to my eternal credit, I didn’t deny it!), I am a British patriot.",
+    "He led me into an office which was comfortably furnished, and here I met Mr. Perkins, a well-fed typical Englishman who hoped I had had a pleasant journey down."
+   ],
+   "mentions": [
+    "Berlin",
+    "Chilian",
+    "Fatherland",
+    "General Staff",
+    "Government",
+    "Intelligence Department",
+    "Major Haynes",
+    "Paddington"
    ]
   },
   {
@@ -917,6 +1133,22 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4355,
+   "passages": [
+    "From thence my cab took me into the south of London to another butter merchant, who was unable to supply me.",
+    "We Germans never despise an enemy who is worthy of our steel, and I felt that Major Haynes was not only worthy of my steel, but my carving knife as well.",
+    "“There is a man arriving in this country in the course of this week, named Loski,” said the Major."
+   ],
+   "mentions": [
+    "Englishman",
+    "Fatherland",
+    "Government",
+    "Herr Baron",
+    "Intelligence Department",
+    "Intelligence Officer",
+    "Major Haynes",
+    "Mr. Smith"
    ]
   },
   {
@@ -958,6 +1190,29 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 6960,
+   "passages": [
+    "“Find me the best train for Newmarket, my good fellow,” I said; “for I am going down to back the field.”",
+    "I, Heine, who hated and despised the so-called sport, was already famous as a gambling plunger in this home of rascality.",
+    "They were foreign-looking men and I knew instinctively that the majority of them were Russians."
+   ],
+   "mentions": [
+    "Captain Baron von Hazfeld",
+    "Chilian",
+    "Englishman",
+    "Englishmen",
+    "Fatherland",
+    "Government",
+    "Herr Baron",
+    "Intelligence Department",
+    "Kahn",
+    "M. Loski",
+    "Major Haynes",
+    "Miss Kathleen O’Mara",
+    "Missovitch",
+    "Mr. Craigmair",
+    "State"
    ]
   }
  ]

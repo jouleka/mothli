@@ -1,7 +1,7 @@
 {
  "slug": "the-enchanted-april",
  "rank": 22,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 16389,
  "title": "The Enchanted April",
  "author": "Elizabeth Von Arnim",
@@ -69,6 +69,27 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4922,
+   "passages": [
+    "And if one’s clothes and face and conversation are all negligible, thought Mrs. Wilkins, who recognised her disabilities, what, at parties, is there left of one?",
+    "“This poor thing,” thought Mrs. Arbuthnot, whose life was spent in helping and alleviating, “needs advice.”",
+    "She sat and looked uneasily at Mrs. Wilkins, feeling more and more the urgent need to getting her classified."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 2583,
+   "passages": [
+    "“It isn’t as if it committed us to anything,” said Mrs. Wilkins, also in a low voice, but her voice shook.",
+    "“Perhaps they need a holiday,” suggested Mrs. Arbuthnot; an unsatisfactory, a queer reply, the vicar thought.",
+    "Only the vicar knew where the money for the parish came from, and he regarded it, he told Mrs. Arbuthnot, as a matter of honour not to mention it."
+   ],
+   "mentions": [
+    "Mrs. Arbuthnot",
+    "Mrs. Wilkins"
    ]
   },
   {
@@ -105,6 +126,34 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3465,
+   "passages": [
+    "Mrs. Arbuthnot and Mrs. Wilkins had not thought of references, and they had not dreamed a rent could be so high.",
+    "“Well, we only want two,” said Mrs. Wilkins, quickly recovering, for she had imagined a great rush.",
+    "Mrs. Fisher, after a pause, said with sub-acid reserve that she had been unacquainted with both Keats and Shakespeare."
+   ],
+   "mentions": [
+    "Mrs. Arbuthnot",
+    "Mrs. Wilkins"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 2005,
+   "passages": [
+    "The only proof was Mrs. Arbuthnot, and Mrs. Wilkins had produced her; but after what entreaties, what passionate persuading!",
+    "“Think how much nicer we shall be when we come back,” she said to Mrs. Arbuthnot, encouraging that pale lady.",
+    "Mrs. Arbuthnot, patiently pacing, did not ask who she meant by them , because she knew."
+   ],
+   "mentions": [
+    "Lady Caroline",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins"
    ]
   },
   {
@@ -125,6 +174,17 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3247,
+   "passages": [
+    "And each time he answered vociferously, encouragingly, “ Sì, sì —San Salvatore.”",
+    "Every time they said it, and their voices each time were fainter, Beppo and the other man merely echoed it in a series of loud shouts.",
+    "“San Salvatore,” said the man pointing with his lantern to a black mass curved round the water like an arm flung about it."
+   ],
+   "mentions": [
+    "Mr. Briggs",
+    "Mrs. Arbuthnot",
+    "Mrs. Wilkins"
    ]
   },
   {
@@ -152,6 +212,19 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4432,
+   "passages": [
+    "She had no idea what time it was; she had forgotten to wind up her watch ever since, centuries ago, she last went to bed in Hampstead.",
+    "The bedrooms and two of the sitting-rooms at San Salvatore were on the top floor, and opened into a roomy hall with a wide glass window at the north end.",
+    "“And we had meant to make it pretty for you with flowers,” said Mrs. Wilkins."
+   ],
+   "mentions": [
+    "Domenico",
+    "Lady Caroline",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins"
    ]
   },
   {
@@ -165,6 +238,19 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2644,
+   "passages": [
+    "This was the one, Mrs. Fisher remembered, briefly glancing at her, who when she came to Prince of Wales Terrace said she had seen Keats.",
+    "“I suppose you realise, don’t you, that we’ve got to heaven?” she said, beaming at Mrs. Fisher with all the familiarity of a fellow-angel.",
+    "Considering her, she thought what a splendid wife she would have been for poor Carlyle."
+   ],
+   "mentions": [
+    "Lady Caroline",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose"
    ]
   },
   {
@@ -199,6 +285,65 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4955,
+   "passages": [
+    "Mrs. Arbuthnot said she did see, but nevertheless she thought it rather silly to have everything taken out of their hands.",
+    "Lady Caroline asked her crossly what she wanted, and Costanza’s head went on one side with delight at the sheer music of her voice.",
+    "Costanza of course had finally to go because she had to cook, but hardly had she gone before Domenico came."
+   ],
+   "mentions": [
+    "Domenico",
+    "Lady Caroline",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 3507,
+   "passages": [
+    "It was true what she had told the two who came to Prince of Wales Terrace, that all she wished to do at San Salvatore was to sit by herself in the sun and remember.",
+    "“Serve me,” she said to Francesca, who showed a disposition to wait for the others.",
+    "“I’m afraid you’re not well,” said a voice that was not Mrs. Fisher’s, and therefore must belong to one of the originals."
+   ],
+   "mentions": [
+    "Carlyle",
+    "Domenico",
+    "Francesca",
+    "Lady Caroline",
+    "Mr. Fisher",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Scrap"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 3146,
+   "passages": [
+    "Into it accordingly she went, and was immediately aware that Lady Caroline was smoking.",
+    "Scrap asked herself, her eyes fixed on Mrs. Fisher in what felt to her an indignant stare but appeared to Mrs. Fisher as really charming docility.",
+    "She was one of the major marchionesses—there being, as no one knew better than Scrap, marchionesses and marchionesses—and had held high positions at Court."
+   ],
+   "mentions": [
+    "Domenico",
+    "Francesca",
+    "Lady Caroline",
+    "Mellersh",
+    "Mr. Fisher",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -212,6 +357,21 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2878,
+   "passages": [
+    "She stood looking at her and Rose with an expression that appeared to be one of anger.",
+    "“Poor old thing,” said Mrs. Wilkins, shutting the door gently on Mrs. Fisher and her triumph.",
+    "“Oh, I hope so,” said Lotty with the utmost earnestness; and added, “Poor lamb.”"
+   ],
+   "mentions": [
+    "Mellersh",
+    "Mr. Fisher",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose"
    ]
   },
   {
@@ -225,6 +385,26 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 4270,
+   "passages": [
+    "“What—this old rag?” said Scrap, glancing down at it as if to see which one she had got on.",
+    "Nothing had been said at the interview in London about men; if there had been she would have declined, of course, to come.",
+    "“Really what?” asked Mrs. Wilkins, turning hopefully to her, for she thought the word this time was the preliminary to a helpful suggestion."
+   ],
+   "mentions": [
+    "Costanza",
+    "Francesca",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Fisher",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -245,6 +425,26 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 5281,
+   "passages": [
+    "Even Lady Caroline, used all her life to beauty, who had been everywhere and seen everything, felt the surprise of it.",
+    "She seemed to understand and see inside one, but would she understand and see inside one when it came to Mr. Wilkins?",
+    "Having flung Frederick into her mind again the day before, Lotty had left her; for the whole afternoon she had left her alone with her thoughts."
+   ],
+   "mentions": [
+    "Beppo",
+    "Domenico",
+    "Francesca",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -279,6 +479,55 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3731,
+   "passages": [
+    "That first week the wistaria began to fade, and the flowers of the Judas-tree and peach-trees fell off and carpeted the ground with rose-colour.",
+    "She just walked down the hill singing—Mrs. Fisher could hear her—and picked up her husband in the street as casually as if he were a pin.",
+    "Lotty had merely said, “There are two other women here, Mrs. Fisher and Lady Caroline Dester,” but that was enough."
+   ],
+   "mentions": [
+    "Beppo",
+    "Castagneto",
+    "Costanza",
+    "Domenico",
+    "Francesca",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Fisher",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 3974,
+   "passages": [
+    "Scrap, whenever she looked at Mr. Wilkins, saw him in his towel, dripping water, and felt indulgent.",
+    "Whereupon she put her arm through his and held it tight and said, “Oh, Mellersh, you really are too sweet!”—her face red with pride in him.",
+    "“I want to find Lady Caroline,” said Mrs. Fisher, going towards the glass door leading into the top garden."
+   ],
+   "mentions": [
+    "Carlyle",
+    "Castagneto",
+    "Costanza",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Fisher",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -292,6 +541,50 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3939,
+   "passages": [
+    "He was so much obliged to her, so much pleased with her, for making him acquainted with Lady Caroline, that he felt really fond of her.",
+    "That, thought Mrs. Fisher, her eyes going steadily line by line down the page and not a word of it getting through into her consciousness, is foolish of friends.",
+    "Mr. Wilkins began too to believe there was something peculiar, as Lotty had almost at once informed him, in the atmosphere of San Salvatore."
+   ],
+   "mentions": [
+    "Frederick",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Mellersh-Wilkins",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 3009,
+   "passages": [
+    "In case she should again hesitate and not post the letter, she gave it to Domenico to post; for if she did not write now there would be no time left at all.",
+    "“Poor old thing,” said Lotty, on his asking her if she perhaps could throw light on Mrs. Fisher’s troubles.",
+    "He was here, she felt, the telegram bitter in her heart, instead of Frederick, doing what she had longed Frederick would do, taking his place."
+   ],
+   "mentions": [
+    "Castagneto",
+    "Domenico",
+    "Francesca",
+    "Frederick",
+    "Lady Caroline",
+    "Lotty",
+    "Mr. Briggs",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -305,6 +598,25 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3292,
+   "passages": [
+    "No wonder, she thought, for a moment clear-brained, that Frederick avoided it.",
+    "Briggs thought Mrs. Fisher a dear old lady, and showed he thought so; and again the magic worked, and she became a dear old lady.",
+    "“So you see, my dear boy,” said Mrs. Fisher, “you must stay here and give us all a great deal of pleasure.”"
+   ],
+   "mentions": [
+    "Domenico",
+    "Francesca",
+    "Frederick",
+    "Lady Caroline",
+    "Lotty",
+    "Mr. Briggs",
+    "Mr. Fisher",
+    "Mr. Wilkins",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose"
    ]
   },
   {
@@ -342,6 +654,24 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 3822,
+   "passages": [
+    "All Scrap said was, “How do you do,” on Mr. Wilkins presenting him, but it was enough; it undid Briggs.",
+    "She saw no reason why she should sit there in order to gratify Mr. Briggs’s desire to stare.",
+    "“This,” thought Scrap, “comes of mother insisting on having authors to lunch, and me being so much more amiable in appearance than I really am.”"
+   ],
+   "mentions": [
+    "Domenico",
+    "Francesca",
+    "Lady Caroline",
+    "Lotty",
+    "Mr. Briggs",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Rose",
+    "Scrap"
    ]
   },
   {
@@ -355,6 +685,77 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2040,
+   "passages": [
+    "But presently the things Lady Droitwich had said took on an unusual quality: they became amusing.",
+    "For Rose, who between lunch and tea had left off thinking about Frederick, was now, between tea and dinner, thinking of him harder than ever.",
+    "For a person who wrote books, thought Rose, Frederick didn’t seem to have much imagination."
+   ],
+   "mentions": [
+    "Francesca",
+    "Frederick",
+    "Lady Caroline",
+    "Lady Droitwich",
+    "Lotty",
+    "Mr. Arundel",
+    "Mr. Briggs",
+    "Mr. Wilkins",
+    "Mrs. Fisher",
+    "Rose",
+    "Ruskin",
+    "San Salvatore",
+    "Scrap"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 3312,
+   "passages": [
+    "She kept on referring everything to what she called God’s eyes—in God’s eyes it couldn’t be right, it wasn’t right.",
+    "“Introduce me,” said Frederick on Mrs. Fisher’s entrance, touching Rose’s elbow.",
+    "No, he couldn’t go away after dinner and catch his train and disappear to Rome; not unless, that is, Rose came with him."
+   ],
+   "mentions": [
+    "Frederick",
+    "Lady Caroline",
+    "Lotty",
+    "Mr. Arundel",
+    "Mr. Briggs",
+    "Mr. Wilkins",
+    "Mrs. Arbuthnot",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "Scrap"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 3777,
+   "passages": [
+    "Scrap and Lotty, their faces upturned to the sky, said very little and in whispers.",
+    "Never else would she and Lotty have met; never else would she have known her.",
+    "“I want to tell you something, Mellersh,” said Lotty at this juncture, getting up."
+   ],
+   "mentions": [
+    "Domenico",
+    "Frederick",
+    "Lady Caroline",
+    "Lotty",
+    "Mellersh",
+    "Mr. Arundel",
+    "Mr. Briggs",
+    "Mr. Wilkins",
+    "Mrs. Fisher",
+    "Mrs. Wilkins",
+    "Rose",
+    "San Salvatore",
+    "Scrap"
    ]
   }
  ]

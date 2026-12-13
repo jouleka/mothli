@@ -1,7 +1,7 @@
 {
  "slug": "one-of-the-six-hundred",
  "rank": 227,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 55179,
  "title": "One of the Six Hundred: A Novel",
  "author": "James Grant",
@@ -116,6 +116,12 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2934,
+   "passages": [
+    "\"Many happy ones be yours, Cora,\" said I, kissing her cheek.",
+    "Come, Cora; we have barely half an hour, and old General Rammerscales is so impatient—he studies 'military time,' and with a 'military appetite.",
+    "\"I really have no news, Berkeley,\" said I."
    ]
   },
   {
@@ -150,6 +156,22 @@
      "from": 2,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3081,
+   "passages": [
+    "As I have stated, we had met frequently before, at Canterbury, Bath, and elsewhere.",
+    "In that old Scottish château, the mode of life was deprived of all ostentation, though luxurious and even fashionable.",
+    "The pack was in a most workman-like condition, and, as Lady Louisa remembers, they soon proclaimed a find, with open mouth."
+   ],
+   "mentions": [
+    "Cora",
+    "General Rammerscales",
+    "Lady Louisa",
+    "Miss Wilford",
+    "Mr. Binns",
+    "Mr. De Warr Berkeley",
+    "Mr. Norcliff",
+    "Sir Nigel"
    ]
   },
   {
@@ -177,6 +199,19 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2222,
+   "passages": [
+    "\"Thank you, Sir Nigel; but Binns, I see, has brought the three elements, so I'll e'en brew some whisky-toddy,\" replied the magistrate.",
+    "He had been so many years in India that he found a difficulty in assuring himself that he was not \"up country\" and in cantonments still.",
+    "\"I have known a few honest fellows—and men of first-rate ability, too—connected with the Scottish Parliament House,\" said Sir Nigel."
+   ],
+   "mentions": [
+    "Cora",
+    "General Rammerscales",
+    "Mr. Binns",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel"
    ]
   },
   {
@@ -197,6 +232,22 @@
      "from": 4,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2459,
+   "passages": [
+    "\"I cannot sing after Lady Loftus's brilliant performance,\" she said, nervously and hurriedly.",
+    "\"To take out in fashion what we lose in genuine amusement and enthusiasm is an English habit becoming more common in Scotland every day,\" said the general.",
+    "\"Yes; there are some magnificent exotics here,\" said the tall, pale beauty, as she swept through, accompanied by Cora and myself."
+   ],
+   "mentions": [
+    "Cora",
+    "Glen",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Mr. De Warr Berkeley",
+    "Mr. Norcliff",
+    "Sir Nigel",
+    "Thackeray"
    ]
   },
   {
@@ -243,6 +294,23 @@
      "from": 5,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3812,
+   "passages": [
+    "But over night the snow had fallen heavily; it was six inches deep on the lawn, as Willie Pitblado told me.",
+    "Berkeley, re-entering, urged that he had letters to write, and so must remain behind; so said Mr. Spittal, the M.P.",
+    "We reached the gamekeeper's cottage, which was situated amid a dense copsewood, beside a wimpling burn, and near King James's Well."
+   ],
+   "mentions": [
+    "Cora",
+    "Glen",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Miss Wilford",
+    "Mr. Binns",
+    "Mr. De Warr Berkeley",
+    "Mr. Spittal",
+    "Sir Nigel"
    ]
   },
   {
@@ -270,6 +338,21 @@
      "from": 6,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2267,
+   "passages": [
+    "By their embowering foliage, sent on high Their pallid wreaths of smoke unruffled to the sky.",
+    "Often when I looked at her, the idea occurred to me that if I had not been dazzled by Lady Louisa, I should certainly have loved Cora.",
+    "By some antiquarians it is thought to mean Pict; by others a grave."
+   ],
+   "mentions": [
+    "Cora",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Miss Wilford",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -358,6 +441,22 @@
      "from": 7,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5872,
+   "passages": [
+    "Falsehood never came o' his line, and the Calderwoods are auld as the three trees o' Dysart.",
+    "\"Get me a stoup o' ale,\" said Symon, with something like an oath, as he flung aside his sword and gauntlets.",
+    "Such was Cora's strange story, to which we all, myself included, listened with attention, though, sooth to say, I had heard it frequently before."
+   ],
+   "mentions": [
+    "Cora",
+    "General Assembly",
+    "Glen",
+    "Lady Louisa",
+    "Miss Wilford",
+    "Mr. De Warr Berkeley",
+    "Mr. Norcliff",
+    "Willie Pitblado"
    ]
   },
   {
@@ -387,6 +486,44 @@
      "from": 8,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2538,
+   "passages": [
+    "In the drawing-room the first who met me was my Cousin Cora, looking pale, but bright-eyed, with her pure complexion, and in all her morning prettiness.",
+    "\"If by that you mean luncheon, I say after it, decidedly,\" said Lady Chillingham, in her cool, determined manner, which few—the earl, her husband, especially—could gainsay.",
+    "Lady Louisa's eyes were upon me as I said this; their expression was unfathomable, so I was fain to construe it into something sympathetic or of interest in my fate."
+   ],
+   "mentions": [
+    "Cora",
+    "Glen",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Miss Wilford",
+    "Mr. Binns",
+    "Mr. De Warr Berkeley",
+    "Mr. Norcliff",
+    "Sir Nigel",
+    "Willie Pitblado"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2857,
+   "passages": [
+    "\"Lady Louisa, I implore your permission to retain it,\" said I, in a low voice.",
+    "\"I know that you love me, Mr. Norcliff,\" she said, in a low and agitated voice, as her constitutional self-possession returned.",
+    "In short, I felt only the most exquisite joy that I had gained, as it were, life and Louisa together."
+   ],
+   "mentions": [
+    "Glen",
+    "Lady Louisa",
+    "Miss Calderwood",
+    "Mr. De Warr Berkeley",
+    "Mr. Norcliff",
+    "Willie Pitblado"
    ]
   },
   {
@@ -409,6 +546,23 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2671,
+   "passages": [
+    "It passed—and never marble looked more pale Than Lucy, while she listened to his tale.",
+    "Maxwell, and the same surmise frequently occurred to myself, before I met or knew Louisa Loftus.",
+    "She abruptly withdrew her tremulous hands from mine, and just as Louisa approached, hurriedly left me."
+   ],
+   "mentions": [
+    "Cora",
+    "Glen",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Lord Chillingham",
+    "Lord Slubber",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -422,6 +576,23 @@
      "from": 11,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1563,
+   "passages": [
+    "Even her cold and stately mother kissed me lightly on the cheek; and at that moment, for Louisa's sake, I felt my heart swell with sudden emotion of regard for her.",
+    "\"Good-bye to Calderwood Glen,\" cried I, leaping into the carriage.",
+    "More than this—I felt that the suspicion of having excited this secret passion must preclude my writing to Louisa under cover to Cora."
+   ],
+   "mentions": [
+    "Cora",
+    "Glen",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -456,6 +627,23 @@
      "from": 12,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2537,
+   "passages": [
+    "\"Ah, and are there—haw—any infantry to accompany us?\" asked Berkeley.",
+    "He shot a magnificent silver pheasant before the Chillingham party left (they are gone then!) and Lady Louisa got the wings for her pork-pie hat.",
+    "Lady Louisa has written to her thrice since they left."
+   ],
+   "mentions": [
+    "Cora",
+    "Fred Wilford",
+    "General Rammerscales",
+    "Glen",
+    "Lady Louisa",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel",
+    "Thackeray",
+    "Willie Pitblado"
    ]
   },
   {
@@ -476,6 +664,20 @@
      "from": 13,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3759,
+   "passages": [
+    "At last, finding suspense intolerable, one evening—I remember that it was the last of March—Beverley gave me leave from parades for two days.",
+    "The place was lonely and still; and, save the chafing of the sea on the rocks at the Reculvers, not a sound came on the calm atmosphere of the soft spring evening.",
+    "It seemed to me also that I heard among their voices that of the fellow Potkins, whom I had so recently thrashed at the stile."
+   ],
+   "mentions": [
+    "Cora",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel"
    ]
   },
   {
@@ -496,6 +698,20 @@
      "from": 14,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2629,
+   "passages": [
+    "Prudence suggested that such things were not uncommon in this good land of Britain.",
+    "This access of coughing so promptly brought Mrs. Goldsworthy in that I think she must have been listening outside the door.",
+    "And as thoughts of the Chillinghams and of the mess flashed upon me, I felt that I would gladly have changed places with Sinbad on the whale's back, or Daniel in the lion's den."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "King Ethelbert",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Willie Pitblado"
    ]
   },
   {
@@ -516,6 +732,20 @@
      "from": 15,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1565,
+   "passages": [
+    "Have you not heard—have you not heard,\" she repeated, making a fearful effort at articulation, \"that he is to be married to the only daughter and heiress of Lord Chillingham?",
+    "My heart swelled with rage; and yet I felt that I loved Louisa with a passion that bade fair to turn my brain!",
+    "She admitted that she had, and stated mournfully that for the last three days he had been constantly at the park, thus confirming what Frank Jocelyn had told me."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Cora",
+    "Lord Chillingham",
+    "Mr. De Warr Berkeley",
+    "Mrs. Goldsworthy",
+    "Willie Pitblado"
    ]
   },
   {
@@ -529,6 +759,22 @@
      "from": 13,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3049,
+   "passages": [
+    "She was the orphan daughter of the poor curate of a secluded village on the borders of Wales.",
+    "Suffice that the gentle Agnes fell into the snare, as our common ancestress did before, and became what I now found her to be.",
+    "\"Oh, sir—sir—but she'll never take it from you,\" said Mrs. Goldsworthy, sobbing into her apron with great vociferation."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "Cora",
+    "Glen",
+    "Lady Louisa",
+    "Mr. De Warr Berkeley",
+    "Mrs. Goldsworthy",
+    "Willie Pitblado"
    ]
   },
   {
@@ -545,6 +791,23 @@
      "from": 4,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "My heart was so filled with sudden joy that I knew not what I said; but I kissed Cora's hand to conceal my confusion.",
+    "\"You knew that I was at Chillingham Park, it appears?\" she observed, with a pretty air of pique.",
+    "Berkeley had been watching my interview with Louisa narrowly, and took in our whole situation at a glance, or thought he did so."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "Fred Wilford",
+    "Lady Louisa",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -558,6 +821,21 @@
      "from": 18,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3236,
+   "passages": [
+    "\"Thanks; after we have tiffed then,\" said he, lifting his hat, and passing after her and Cora into the marble vestibule, with a self-satisfied smile.",
+    "\"Why could he not dine here at eight this evening?\" asked Berkeley.",
+    "He knew, from past experience, and my general character when serving in India, that I was not to be trifled with."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Cora",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Miss Calderwood",
+    "Mr. De Warr Berkeley",
+    "Newton"
    ]
   },
   {
@@ -578,6 +856,25 @@
      "from": 19,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2752,
+   "passages": [
+    "\"You must not talk in this mournful way, Miss Auriol—you are too beautiful and too young to court such an early fate,\" said I.",
+    "\"So—so this is the duty which prevented us from having the pleasure of your company at dinner, Captain Norcliff?\" said Lady Louisa.",
+    "Trembling, I opened it by the light of the main-guard lantern, and found it to contain my ring—my famous Rangoon ring— returned ."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "Cora",
+    "Glen",
+    "Lady Louisa",
+    "Mr. De Warr Berkeley",
+    "Mrs. Goldsworthy",
+    "Newton",
+    "Saxon",
+    "Sir Harry Scarlett",
+    "Willie Pitblado"
    ]
   },
   {
@@ -593,6 +890,24 @@
      "from": 4,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3304,
+   "passages": [
+    "If wrongs be evils, and enforce us kill, What folly 'tis to hazard life for ill!",
+    "\"Egad, Norcliff, you have come by the same train from Canterbury,\" said the colonel, after the servant had withdrawn.",
+    "While Beverley and I began to talk over such things, Studhome was, as he phrased it, \"bringing Berkeley to book\" in the affair."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Lord Chillingham",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel"
    ]
   },
   {
@@ -613,6 +928,28 @@
      "from": 21,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4531,
+   "passages": [
+    "She was found dead at the stile which led to the village burying-ground; and the verdict of the jury was \"Death by the visitation of God.\"",
+    "\"Remember that he is a devoted admirer of yours,\" I heard Lady Chillingham whisper, with a glance which repressed her daughter's desire to laugh outright.",
+    "\"Your route will be a long but very pleasant one, by classic seas and classic shores,\" said Louisa."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "Jack Studhome",
+    "Lady Chillingham",
+    "Lady Louisa",
+    "Lord Chillingham",
+    "Lord Slubber",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Saxon",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -661,6 +998,25 @@
      "from": 22,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4814,
+   "passages": [
+    "\"How clumsily we English show grief,\" I heard Berkeley say, as he witnessed a very affecting parting between a mother and her son.",
+    "My uncle and Lady Louisa, who were on horseback, came at once close up to me.",
+    "Even the mattocks and shovels issued to the troops had been sent home from the Peninsula by the Duke of Wellington as worthless!"
+   ],
+   "mentions": [
+    "Cora",
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Lord Chillingham",
+    "Lord Slubber",
+    "Miss Wilford",
+    "Mr. De Warr Berkeley",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -697,6 +1053,16 @@
      "from": 23,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2228,
+   "passages": [
+    "The cattle were of course our chief care, and Beverley was always particular about his mounts.",
+    "They were in despair at the prospect of losing their pet horse; but no such passengers ever went round the Cape, so they had to part with Bob at last.",
+    "So he was turned into the paddock; but then he leaped the bamboo fence, and with all his remaining speed rushed direct to the barracks at Cawnpore."
+   ],
+   "mentions": [
+    "Jack Studhome",
+    "Willie Pitblado"
    ]
   },
   {
@@ -751,6 +1117,12 @@
      "from": 24,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 5171,
+   "passages": [
+    "We called him Scotch Willy, for his name was William Ormiston, from the village of Gourock, on the Clyde.",
+    "He spoke English, but when excited resorted to Canadian-French oaths and interjections.",
+    "Returning to the Bay of Exploits (about seventy miles westward from Bloody Bay) next summer, he found the savages gone, and the headless remains of his two marines lying in the bush."
    ]
   },
   {
@@ -764,6 +1136,19 @@
      "from": 25,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3120,
+   "passages": [
+    "Captain Benson remarked this, and said— \"'You have hunted and found something to eat?' \"' Tonnerre de ciel !",
+    "Then, to add to our troubles, it was found that only three of us, to wit, the captain, Urbain, and myself, had dry powder left.",
+    "It commanded an extensive view so far as from the borders of the great Unexplored Lake on our right, to the head of Smith's Sound on our left."
+   ],
+   "mentions": [
+    "Bob Jenner",
+    "Captain Benson",
+    "Tom Dacres",
+    "Urbain Gautier",
+    "Willy Ormiston"
    ]
   },
   {
@@ -798,6 +1183,25 @@
      "from": 26,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2283,
+   "passages": [
+    "But these orders did not prevent us from visiting our comrades in the Ganges ; so Binnacle sent off his gig, with the colonel, Studhome, Sir Harry Scarlett, and me.",
+    "Studhome and the colonel were chatting gaily, and Scarlett was humming a waltz, as he pulled the stroke-oar and thought of past days at Oxford.",
+    "He had hunted all the counties on the Welsh border—could tell the pedigree of a hound at a glance—was perfect in his work, and rode under ten stone."
+   ],
+   "mentions": [
+    "Cora",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Lord Aberdeen",
+    "Lord Chillingham",
+    "Marquis",
+    "Mr. De Warr Berkeley",
+    "Sir Harry Scarlett",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -881,6 +1285,23 @@
      "from": 27,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 6024,
+   "passages": [
+    "One might have supposed that Captain Robert Binnacle had succeeded to the bag of wind which that airy monarch gave to the wise and gentle king of Ithaca.",
+    "His chief worldly possessions were a melon-garden, and two ricketty old windmills, which whirled their brown and tattered sails on the breezes that came from the Hellespont.",
+    "Poor Steriopoli came back next day to a desolate house—a degraded and broken home!"
+   ],
+   "mentions": [
+    "Captain Robert Binnacle",
+    "Colonel Beverley",
+    "Cora",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lanty O'Regan",
+    "Mr. De Warr Berkeley",
+    "Sir Harry Scarlett",
+    "Willie Pitblado"
    ]
   },
   {
@@ -903,6 +1324,27 @@
      "from": 28,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3993,
+   "passages": [
+    "That night a letter came to me from Cora, the first I had received since we landed at Gallipoli.",
+    "No public work was ever undertaken until he declared the stars to be propitious; and now he was steaming ahead to see how they looked at Varna!",
+    "Then its streets became literally alive, and crowded with the British, who came by sea, and the French, who came pouring over the Balkan."
+   ],
+   "mentions": [
+    "Colonel Beverley",
+    "Cora",
+    "Frank Jocelyn",
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Mademoiselle Sophie",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Sir Nigel",
+    "Willie Pitblado",
+    "Zouave"
    ]
   },
   {
@@ -960,6 +1402,26 @@
      "from": 29,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 4584,
+   "passages": [
+    "And heart saw heart, translucid through the rays, One same harmonious universal law, Atom to atom, star to star can draw, And heart to heart.",
+    "\"Hang—hang— il mérite la corde , you mean, monsieur?\" asked the puzzled Frenchman.",
+    "The first to whom he addressed himself was the Turkish soldier with whom we had found him in conversation."
+   ],
+   "mentions": [
+    "Colonel Hadjee Mehmet",
+    "Cora",
+    "Fred Wilford",
+    "Hadjee",
+    "Jack Studhome",
+    "Mademoiselle Sophie",
+    "Monsieur Jolicoeur",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Sir John Franklin",
+    "Sir Nigel",
+    "Zouave"
    ]
   },
   {
@@ -1010,6 +1472,23 @@
      "from": 30,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3693,
+   "passages": [
+    "The murmuring breeze that came so pleasantly to my dreaming ear passed over wooded mountains; but, alas! they were those of Bulgaria, and not my native land.",
+    "Though no act unbecoming British soldiers was committed—though no breach of discipline could be charged—it was impossible to refrain from discontent.",
+    "An Italian surgeon chanced to mention it at the Restaurant de l'Armée d'Orient, and they brought me here."
+   ],
+   "mentions": [
+    "Abd-el-Rasig",
+    "Bishop",
+    "Cora",
+    "Glen",
+    "Jack Studhome",
+    "Jules Jolicoeur",
+    "Lieutenant Jolicoeur",
+    "Mr. De Warr Berkeley",
+    "Newton"
    ]
   },
   {
@@ -1083,6 +1562,24 @@
      "from": 31,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 5191,
+   "passages": [
+    "\"A rumour reached us of a British cavalry officer being conveyed seriously ill to the house of an Armenian gentleman,\" resumed Beverley.",
+    "\"Have you ever heard of St. Jerome?\" she asked, gravely.",
+    "Such, as nearly as I can remember, was the sad story of her early life told me by Mademoiselle Chaverondier."
+   ],
+   "mentions": [
+    "Abd-el-Rasig",
+    "Colonel Beverley",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lord Lucan",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Russians",
+    "Sister Archange",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1131,6 +1628,27 @@
      "from": 32,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3226,
+   "passages": [
+    "Fusiliers, Highlanders, guardsmen and rifles, lancers and hussars, all rapidly formed line upon the beach, where the infantry piled arms, and the cavalry stood by their horses.",
+    "The reason for our tents being left on board was occasioned by the curse of the red-tapeism and ignorance in London.",
+    "\"And those vedettes seem to be thrown forward from a large force, colonel,\" said Studhome."
+   ],
+   "mentions": [
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lord Raglan",
+    "Mademoiselle Chaverondier",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Russians",
+    "Sir Colin",
+    "Sir Harry Scarlett",
+    "Sir Nigel",
+    "Sister Archange",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1245,6 +1763,29 @@
      "from": 33,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4977,
+   "passages": [
+    "\"By Jove, some of us may sleep sound enough to-night yet,\" said the colonel, half starting up.",
+    "My secret enemy, Mr. Berkeley, was a troop leader on my left, at some little distance, and at this exciting moment there was a singular expression in his eyes.",
+    "\"Some said he became a soldier, others that he was spirited away by the fairies,\" said Gretchen."
+   ],
+   "mentions": [
+    "Captain Bolton",
+    "Colonel Beverley",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Lord Cardigan",
+    "Lord Lucan",
+    "Lord Raglan",
+    "Mr. De Warr Berkeley",
+    "Punch",
+    "Russians",
+    "Sergeant Dashwood",
+    "Sergeant Stapylton",
+    "Travers",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1286,6 +1827,26 @@
      "from": 34,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2708,
+   "passages": [
+    "The morning was yet dark, but a red streak of light above the hilly ground that rose between our left flank and the Perekop road, showed where the dawn was about to break.",
+    "She had crept ashore, and was making her way to our bivouac, when the progress of her illness became so rapid and destroying that she was reduced to the condition in which Stapylton found her.",
+    "Poor Stapylton, a worthy but stolid John Bull, looked rather bewildered by this information; but my Irish groom understood her."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Cecile Montallé",
+    "Claude",
+    "Colonel Beverley",
+    "Lanty O'Regan",
+    "Lord Cardigan",
+    "Lord Raglan",
+    "Lucrece",
+    "Russians",
+    "Sergeant Stapylton",
+    "Sister Archange",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1341,6 +1902,29 @@
      "from": 35,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2630,
+   "passages": [
+    "There were times when Cora thought that, bitter though it was, this hopeless sorrow for the absence of one she loved, how sweet it might have been—how sadly sweet—had Newton loved her in return.",
+    "Cora was always most irritable when a letter came from her English friends in Kent.",
+    "In vain the horns were blown by Largo's slopes and Balcarris Wood; in vain the dogs gave mouth, and yelped, and wagged their upright tails."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "General Rammerscales",
+    "Glen",
+    "Jack Studhome",
+    "King Charles",
+    "King James",
+    "Lord Slubber",
+    "Mr. Binns",
+    "Newton",
+    "Saxon",
+    "Sir Nigel",
+    "Slubber",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1361,6 +1945,30 @@
      "from": 36,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 2694,
+   "passages": [
+    "Two miles from the mouth of the Alma stood the picturesque little village of Burliuk.",
+    "\"Can't say; but you see the danger of having a reputation, Newton,\" said Jack, laughing, for he was in unusual high spirits.",
+    "And just as we wheeled into our places, a roar of musketry on our right announced that the impetuous French had commenced the attack!"
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "Englishman",
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lord Raglan",
+    "Newton",
+    "Russians",
+    "Sergeant Dashwood",
+    "Sir Colin",
+    "Sir George Brown",
+    "Sir Henry Scarlett",
+    "Travers",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1390,6 +1998,18 @@
      "from": 37,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 1749,
+   "passages": [
+    "At half-past one the British infantry advanced into action; like lightning the order flew along the line, for it was borne by Nolan, the impetuous and the gallant.",
+    "The wounded are crawling, limping, and streaming to the rear; the dead lie close as autumn leaves in Vallombrosa.",
+    "Now, men—the army are watching us—make me proud of my Highland brigade!"
+   ],
+   "mentions": [
+    "Bishop",
+    "Russians",
+    "Sir Colin",
+    "Sir George Brown"
    ]
   },
   {
@@ -1410,6 +2030,26 @@
      "from": 38,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 1942,
+   "passages": [
+    "We had six guns with us, and their fire told fearfully upon the retreating masses of the Russians, who left mangled piles of dead in their rear.",
+    "As we passed along with our prisoners, many of our wounded reviled and execrated them, for on all hands we heard stories of Russian treachery.",
+    "He fell when planting the standard of the 2nd Zouaves on the summit, where you may still see it flying."
+   ],
+   "mentions": [
+    "Captain Bolton",
+    "General Baur",
+    "Jules Jolicoeur",
+    "Lord Cardigan",
+    "Lord Lucan",
+    "Lord Raglan",
+    "M. Jolicoeur",
+    "Mademoiselle Sophie",
+    "Russians",
+    "Sophie",
+    "Sutherland Highlanders",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1430,6 +2070,27 @@
      "from": 39,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 1542,
+   "passages": [
+    "Cora Calderwood, pale, and still suffering from the recent shock, read over the lists; but looked in vain for the name of her cousin Newton.",
+    "Sir Nigel instantly wrote to the War Office requesting some information regarding Captain Newton C.",
+    "The meets of the county pack took place at Largo, at Falfield, and elsewhere."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Cora",
+    "Glen",
+    "Lady Louisa",
+    "Lord Slubber",
+    "Mr. Brassy Wheedleton",
+    "Newton",
+    "Nigel",
+    "Rakeleigh",
+    "Russians",
+    "Sir Nigel",
+    "Slubber",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1478,6 +2139,34 @@
      "from": 40,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 3521,
+   "passages": [
+    "The letter had been posted before news had reached Calderwood of our departure from Varna.",
+    "\"The Russians, no doubt,\" said Travers, drily, as his handsome face brightened with courage and excitement.",
+    "\"Aw—aw—for Heaven's sake, don't leave me here!\" cried Berkeley, piteously, while we heard the steel ramrods ringing, as the Russians cast about and reloaded."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Cora",
+    "General Baur",
+    "Jack Studhome",
+    "Lanty O'Regan",
+    "Lickspittal",
+    "Lord Advocate",
+    "Lord Raglan",
+    "Mr. Brassy Wheedleton",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Nigel",
+    "Punch",
+    "Russians",
+    "Sir Harry Scarlett",
+    "Sir Nigel",
+    "Splinterbar",
+    "Travers",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1519,6 +2208,32 @@
      "from": 41,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 1655,
+   "passages": [
+    "By the law of arms, thou wast not bound to answer An unknown opposite; thou art not vanquished, But cozened and beguiled.",
+    "The army halted at Belbeck, where five hundred sick—among whom were many of my lancer comrades—were left behind, all ill with cholera.",
+    "\"And Norcliff was not such a muff as to surrender quietly,\" said M'Goldrick."
+   ],
+   "mentions": [
+    "Captain Norcliff",
+    "Colonel Beverley",
+    "Fred Wilford",
+    "General Airey",
+    "General Baur",
+    "Glen",
+    "Jack Studhome",
+    "Lanty O'Regan",
+    "Lord Raglan",
+    "M'Goldrick",
+    "Mr. Brassy Wheedleton",
+    "Mr. De Warr Berkeley",
+    "Nigel",
+    "Russians",
+    "Sir Nigel",
+    "Sutherland Highlanders",
+    "Travers",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1546,6 +2261,27 @@
      "from": 42,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2109,
+   "passages": [
+    "The Cossacks hobbled their horses, and proceeded to seat themselves on the green sward that covered the bones of the classic warriors of other times.",
+    "But to be a prisoner—the prisoner of these filthy wretches—and to be conveyed by them, like a helpless Polish exile, I knew not whither!",
+    "Now she had married, or was about to marry the Marquis of Slubber, believing me dead—that I had perished in the East."
+   ],
+   "mentions": [
+    "Abd-el-Rasig",
+    "Cora",
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lady Chillingham",
+    "Marquis",
+    "Mr. De Warr Berkeley",
+    "Nigel",
+    "Princess Maria Paulowna",
+    "Sir Nigel",
+    "Slubber",
+    "Travers"
    ]
   },
   {
@@ -1566,6 +2302,25 @@
      "from": 43,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 3920,
+   "passages": [
+    "Situated on a rocky slope, under the shadow of the hills of Karaba Yaila, stand the town and castle of Kourouk.",
+    "\"Ah, that day at Alma played the deuce with many a family circle in Sebastopol,\" said Baur, twisting his moustache angrily.",
+    "When the smoke cleared away I saw the Cossack and his dog lying dead on the gravel, side by side."
+   ],
+   "mentions": [
+    "Captain Anitchoff",
+    "Corporal Pugacheff",
+    "General Baur",
+    "Hussars",
+    "Karl",
+    "Lieutenant Adrian Trebitski",
+    "Michel",
+    "Mr. De Warr Berkeley",
+    "Muscovite",
+    "Russians",
+    "Tartar"
    ]
   },
   {
@@ -1593,6 +2348,27 @@
      "from": 44,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 4525,
+   "passages": [
+    "Pst! pst! c'est le diable! \" Then, addressing himself to me, he said, \" Ah, le Cossaque! —yon devil of a Trebitski—is a shocking ruffian—a veritable brigand!",
+    "The Cossack escort was now reduced to twenty dismounted men, who left their horses and lances behind them, and were distributed among the carriages; but luckily there were none in mine.",
+    "Every sound startled me; but I heard only the occasional gobble of the wild bustards, which usually go in great flocks through all the wild places of the Crimea."
+   ],
+   "mentions": [
+    "Captain Anitchoff",
+    "Captain Baudeuf",
+    "Cossack",
+    "Frenchman",
+    "General Baur",
+    "Jules Jolicoeur",
+    "Mademoiselle Sophie",
+    "Mr. De Warr Berkeley",
+    "Muscovite",
+    "Russians",
+    "Sophie",
+    "Tartar",
+    "Vladimir Dahl"
    ]
   },
   {
@@ -1620,6 +2396,67 @@
      "from": 45,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 2265,
+   "passages": [
+    "\"Already,\" said Studhome, with a grim smile, as he twisted up a cigarette, a luxury unknown to the \"gentlemen of England\" until introduced by returned Crimeans.",
+    "No letters had reached me from home; nor had anything come, save an old Punch or two, addressed in my uncle's handwriting.",
+    "\"But before the order came, a shot struck our brave young sailor, and killed him on the spot,\" added the Colonel."
+   ],
+   "mentions": [
+    "Captain Scriven",
+    "Colonel Beverley",
+    "Cora",
+    "Death",
+    "Frank Jocelyn",
+    "Fred Wilford",
+    "Jack Studhome",
+    "Lord Raglan",
+    "M'Goldrick",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Nigel",
+    "Punch",
+    "Russians",
+    "Scot",
+    "Sir Colin",
+    "Sir George Cathcart",
+    "Sir Harry Scarlett",
+    "Sir Nigel",
+    "Tartar",
+    "Travers",
+    "Willie Pitblado"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 2457,
+   "passages": [
+    "Medals, save those of the old Waterloo veterans, were scarcely known in our service, as yet—thus a decorated man was a man of mark.",
+    "The Black Watch and the gay Cameron Highlanders were in the same condition.",
+    "The latter seemed not unlikely, as I heard of her having been seen at the Derby with the marquis, and his party at Brighton."
+   ],
+   "mentions": [
+    "Abd-el-Rasig",
+    "Captain Scriven",
+    "Cora",
+    "Fred Wilford",
+    "Glen",
+    "Jack Studhome",
+    "Lady Louisa",
+    "Lanty O'Regan",
+    "Lord Aberdeen",
+    "Mr. Brassy Wheedleton",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Nigel",
+    "Punch",
+    "Sir Nigel",
+    "Splinterbar",
+    "Sutherland Highlanders",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1640,6 +2477,26 @@
      "from": 47,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 3854,
+   "passages": [
+    "They asked me to join them, and offered me the chair, which had just been vacated by a—a—pretty Greek girl whom he has on board.",
+    "It was \"Annie Laurie\"—an air heard daily and hourly among our tents in the Crimea.",
+    "\"Read that, Jack!\" said I, in a hoarse voice, while the miserable tent swam round and round me."
+   ],
+   "mentions": [
+    "Agnes Auriol",
+    "Bob Jenner",
+    "Captain Scriven",
+    "Cora",
+    "Englishman",
+    "Jack Studhome",
+    "Mr. De Warr Berkeley",
+    "Newton",
+    "Nigel",
+    "Russians",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1697,6 +2554,25 @@
      "from": 48,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 1461,
+   "passages": [
+    "The line divides: the right half, which is Conspicuous for madder breeches, Presses, like flock of hunted sheep, Towards yon tower, so grim and steep.",
+    "But before this bourn was reached a Russian bullet had sent the soul of Hadjie Mehmet in search of the wonders of Paradise.",
+    "In two long, compact, and glittering lines, the Russian horse once more came on."
+   ],
+   "mentions": [
+    "Colonel Beverley",
+    "Death",
+    "General Baur",
+    "General Bosquet",
+    "Hussars",
+    "Jack Studhome",
+    "Lord Lucan",
+    "Lord Raglan",
+    "Russians",
+    "Sir Colin",
+    "Sutherland Highlanders"
    ]
   },
   {
@@ -1726,6 +2602,52 @@
      "from": 49,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 2340,
+   "passages": [
+    "Recoiling before the glorious charges of our Heavy Brigade, the Russian horse and foot had retired into a narrow gorge at the head of the long green valley.",
+    "From a distance came the cheers of the Heavy Brigade, avenging us, and completing the work we had begun.",
+    "\"There are eighty-one of ours, sir, to be buried in yonder pit,\" said a trumpeter named Jones, as he came to my tent next morning."
+   ],
+   "mentions": [
+    "Captain Nolan",
+    "Captain Scriven",
+    "Death",
+    "Frank Jocelyn",
+    "Fred Wilford",
+    "Hussars",
+    "Jack Studhome",
+    "Lanty O'Regan",
+    "Lord Lucan",
+    "Sutherland Highlanders",
+    "Travers",
+    "Turks",
+    "Willie Pitblado"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 2426,
+   "passages": [
+    "No surgeon had succeeded in extracting the ball; their attempts had produced torture, which brought on a low fever, and Willie was going home with me now—only, I feared, to die.",
+    "Many poor fellows whom she had embarked had died on the way home, and found a grave under the waves of the Mediterranean.",
+    "Cora wore at her breast the silver crescent and lion I had sent her from India."
+   ],
+   "mentions": [
+    "Cora",
+    "Death",
+    "Glen",
+    "Lady Chillingham",
+    "Newton",
+    "Nigel",
+    "Osmanli",
+    "Russians",
+    "Sir Bernard Burke",
+    "Sir Nigel",
+    "Slubber",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1739,6 +2661,19 @@
      "from": 51,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 1488,
+   "passages": [
+    "He saw the fertile plains of lovely Kent stretching far away towards Rainham, and the windmills tossing their arms on the green upland slopes.",
+    "That morning was long remembered in Fort Pitt; and it was one which, no doubt, our good Queen long remembered too.",
+    "God has been gude to me—I might hae found a grave for ever far awa' in the Crimea—and—and no within the sound o' a Christian bell."
+   ],
+   "mentions": [
+    "Glen",
+    "Nigel",
+    "Prince Albert",
+    "Sir Nigel",
+    "Willie Pitblado"
    ]
   },
   {
@@ -1752,6 +2687,24 @@
      "from": 52,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 848,
+   "passages": [
+    "Banished every thought of sadness In our home of quiet gladness; Absence, separation o'er, Together, and to part no more.",
+    "And dearly I kissed her, for we had been but three days married—so Cora was my kismet , my destiny, after all!"
+   ],
+   "mentions": [
+    "Abd-el-Rasig",
+    "Captain Baudeuf",
+    "Cora",
+    "Glen",
+    "Jack Studhome",
+    "Jules Jolicoeur",
+    "Mr. Brassy Wheedleton",
+    "Newton",
+    "Nigel",
+    "Rakeleigh",
+    "Sir Nigel"
    ]
   }
  ]

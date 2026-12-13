@@ -1,7 +1,7 @@
 {
  "slug": "the-call-of-the-wild",
  "rank": 97,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 215,
  "title": "The Call of the Wild",
  "author": "Jack London",
@@ -72,6 +72,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3733,
+   "passages": [
+    "No one saw him and Buck go off through the orchard on what Buck imagined was merely a stroll.",
+    "More tormentors, Buck decided, for they were evil-looking creatures, ragged and unkempt; and he stormed and raged at them through the bars.",
+    "The man struck the shrewd blow he had purposely withheld for so long, and Buck crumpled up and went down, knocked utterly senseless."
    ]
   },
   {
@@ -92,6 +98,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3315,
+   "passages": [
+    "He saw Spitz run out his scarlet tongue in a way he had of laughing; and he saw François, swinging an axe, spring into the mess of dogs.",
+    "Like Dave, he asked nothing, gave nothing, expected nothing; and when he marched slowly and deliberately into their midst, even Spitz left him alone.",
+    "He never nipped Buck without cause, and he never failed to nip him when he stood in need of it."
+   ],
+   "mentions": [
+    "Judge Miller",
+    "Manuel"
    ]
   },
   {
@@ -126,6 +142,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5149,
+   "passages": [
+    "He even went out of his way to bully Buck, striving constantly to start the fight which could end only in the death of one or the other.",
+    "At the Pelly one morning, as they were harnessing up, Dolly, who had never been conspicuous for anything, went suddenly mad.",
+    "François knew he was behind all the trouble, and Buck knew he knew; but Buck was too clever ever again to be caught red-handed."
+   ],
+   "mentions": [
+    "Dave",
+    "Perrault"
    ]
   },
   {
@@ -146,6 +172,20 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3219,
+   "passages": [
+    "“Dat Spitz fight lak hell,” said Perrault, as he surveyed the gaping rips and cuts.",
+    "At the Rink Rapids two native huskies, Teek and Koona, were added; and the celerity with which Buck broke them in took away François’s breath.",
+    "By the time Cassiar Bar was reached, he was so weak that he was falling repeatedly in the traces."
+   ],
+   "mentions": [
+    "Buck",
+    "Dave",
+    "François",
+    "Judge Miller",
+    "Perrault",
+    "Pike"
    ]
   },
   {
@@ -189,6 +229,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5336,
+   "passages": [
+    "Thirty days from the time it left Dawson, the Salt Water Mail, with Buck and his mates at the fore, arrived at Skaguay.",
+    "These, added to the six of the original team, and Teek and Koona, the huskies obtained at the Rink Rapids on the record trip, brought the team up to fourteen.",
+    "John Thornton stood over Buck, struggling to control himself, too convulsed with rage to speak."
+   ],
+   "mentions": [
+    "Billee",
+    "Buck",
+    "François",
+    "Perrault",
+    "Pike",
+    "Sol-leks"
    ]
   },
   {
@@ -216,6 +270,36 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4736,
+   "passages": [
+    "He was still limping slightly at the time he rescued Buck, but with the continued warm weather even the slight limp left him.",
+    "A “miners’ meeting,” called on the spot, decided that the dog had sufficient provocation, and Buck was discharged.",
+    "“Sure,” answered O’Brien, thumping down a plethoric sack by the side of Matthewson’s."
+   ],
+   "mentions": [
+    "Buck",
+    "François",
+    "John Thornton",
+    "Judge Miller",
+    "Perrault"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 6230,
+   "passages": [
+    "The months came and went, and back and forth they twisted through the uncharted vastness, where no men were and yet where men had been if the Lost Cabin were true.",
+    "“Never was there such a dog,” said John Thornton one day, as the partners watched Buck marching out of camp.",
+    "Bellying forward to the edge of the clearing, he found Hans, lying on his face, feathered with arrows like a porcupine."
+   ],
+   "mentions": [
+    "Buck",
+    "John Thornton",
+    "Nig",
+    "Pete"
    ]
   }
  ]

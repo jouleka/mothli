@@ -1,7 +1,7 @@
 {
  "slug": "symposium",
  "rank": 128,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1600,
  "title": "Symposium",
  "author": "Plato",
@@ -107,6 +107,32 @@
      "from": 1,
      "from_label": "Part 1"
     }
+   ],
+   "words": 12166,
+   "passages": [
+    "Your informant, Glaucon, I said, must have been very indistinct indeed, if you imagine that the occasion was recent; or that I could have been of the party.",
+    "Wherefore the gods honoured him even above Alcestis, and sent him to the Islands of the Blest.",
+    "Very good, Phaedrus, said Agathon; I see no reason why I should not proceed with my speech, as I shall have many other opportunities of conversing with Socrates."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Part 2",
+   "people": [],
+   "words": 9911,
+   "passages": [
+    "'And how, Socrates,' she said with a smile, 'can Love be acknowledged to be a great god by those who say that he is not a god at all?",
+    "Or who would not have such children as Lycurgus left behind him to be the saviours, not only of Lacedaemon, but of Hellas, as one may say?",
+    "To be sure he is: his outer mask is the carved head of the Silenus; but, O my companions in drink, when he is opened, what temperance there is residing within!"
+   ],
+   "mentions": [
+    "Agathon",
+    "Alcibiades",
+    "Aristophanes",
+    "Eryximachus",
+    "Pausanias",
+    "Phaedrus",
+    "Socrates"
    ]
   }
  ]

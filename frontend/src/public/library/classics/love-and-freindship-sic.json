@@ -1,7 +1,7 @@
 {
  "slug": "love-and-freindship-sic",
  "rank": 126,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1212,
  "title": "Love and Freindship [sic]",
  "author": "Jane Austen",
@@ -13,7 +13,7 @@
  ],
  "minutes": 141,
  "short": "Love and Freindship [sic]",
- "chapters": 40,
+ "chapters": 37,
  "cover": true,
  "authors": [
   {
@@ -40,6 +40,24 @@
  ],
  "cast": [
   {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "When I had reached my eighteenth Year I was recalled by my Parents to my paternal roof in Wales."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 223,
+   "passages": [
+    "She may probably have already told you that being left by her Parents in indigent Circumstances she had retired into Wales on eoconomical motives."
+   ]
+  },
+  {
    "chapter": 6,
    "label": "Chapter 3",
    "people": [
@@ -50,6 +68,10 @@
      "from": 4,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 403,
+   "passages": [
+    "“Shall we go now?” (said my Mother,) “The sooner the better.” (answered he."
    ]
   },
   {
@@ -72,6 +94,29 @@
      "from": 7,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 502,
+   "passages": [
+    "He told us that he was the son of an English Baronet, that his Mother had been for many years no more and that he had a Sister of the middle size.",
+    "Lady Dorothea is lovely and Engaging; I prefer no woman to her; but know Sir, that I scorn to marry her in compliance with your Wishes."
+   ],
+   "mentions": [
+    "Mother"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 780,
+   "passages": [
+    "None of that interesting Sensibility or amiable simpathy in her manners and Address to me when we first met which should have distinguished our introduction to each other.",
+    "“You are too ridiculous (said Augusta) to argue with; perhaps however you may in time be convinced that...”"
+   ],
+   "mentions": [
+    "Lady Dorothea",
+    "Mother",
+    "Sir Edward"
    ]
   },
   {
@@ -85,6 +130,15 @@
      "from": 9,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 421,
+   "passages": [
+    "Lady Dorothea had not left us long before another visitor as unexpected a one as her Ladyship, was announced."
+   ],
+   "mentions": [
+    "Lady Dorothea",
+    "Mother",
+    "Sir Edward"
    ]
   },
   {
@@ -98,6 +152,15 @@
      "from": 9,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 709,
+   "passages": [
+    "Towards the close of the day we received the following Letter from Philippa.",
+    "By our arrival their Expenses were considerably encreased tho’ their means for supplying them were then nearly exhausted."
+   ],
+   "mentions": [
+    "Sir Edward",
+    "Sophia"
    ]
   },
   {
@@ -111,6 +174,32 @@
      "from": 11,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 566,
+   "passages": [
+    "In vain did we count the tedious moments of his absence—in vain did we weep—in vain even did we sigh—no Edward returned—.",
+    "“Where am I to drive?” said the Postilion."
+   ],
+   "mentions": [
+    "Augustus",
+    "Mother",
+    "Sir Edward",
+    "Sophia"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 655,
+   "passages": [
+    "We therefore determined to change Horses at the next Town and to travel Post the remainder of the Journey—.",
+    "He folded her in his arms, and whilst they were tenderly embracing, the Door of the Apartment opened and a most beautifull young Man appeared."
+   ],
+   "mentions": [
+    "Mother",
+    "Postilion",
+    "Sophia"
    ]
   },
   {
@@ -138,6 +227,15 @@
      "from": 13,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1073,
+   "passages": [
+    "“Unworthy Grandfather!” said I, and instantly fainted in each other’s arms.",
+    "He told Sophia that his Daughter depended on her returning with him to Macdonald-Hall, and that as his Cousin’s freind he should be happy to see me there also.",
+    "“So far from having ever declared it, I have no reason to imagine that he has ever felt any for me.” said Janetta."
+   ],
+   "mentions": [
+    "Sophia"
    ]
   },
   {
@@ -165,6 +263,19 @@
      "from": 8,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1811,
+   "passages": [
+    "“We shall go willingly; (answered Sophia) our hearts have long detested thee, and nothing but our freindship for thy Daughter could have induced us to remain so long beneath thy roof.”",
+    "“What a beautifull sky! (said I) How charmingly is the azure varied by those delicate streaks of white!”",
+    "“Laura (said He fixing his now languid Eyes on me) I fear I have been overturned.”"
+   ],
+   "mentions": [
+    "Augustus",
+    "Janetta",
+    "Nature",
+    "Sir Edward",
+    "Sophia"
    ]
   },
   {
@@ -206,6 +317,22 @@
      "from": 14,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1697,
+   "passages": [
+    "Her disorder turned to a galloping Consumption and in a few days carried her off.",
+    "Regardless however of anything concerning them, I gave myself up to my own sad Reflections.",
+    "By his side sate Augusta, and on the same seat with me were your Mother and Lady Dorothea."
+   ],
+   "mentions": [
+    "Augustus",
+    "Daughter",
+    "Janetta",
+    "Lady Dorothea",
+    "Mother",
+    "Nature",
+    "Sir Edward",
+    "Sophia"
    ]
   },
   {
@@ -226,6 +353,30 @@
      "from": 16,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1139,
+   "passages": [
+    "This nine Hundred they always kept in a Drawer in one of the Tables which stood in our common sitting Parlour, for the convenience of having it always at Hand.",
+    "We happened to be quartered in that very Town, where you came and met your Grandfather—.",
+    "When we arrived at Edinburgh Sir Edward told me that as the Widow of his son, he desired I would accept from his Hands of four Hundred a year."
+   ],
+   "mentions": [
+    "Freind",
+    "Lady Dorothea",
+    "Laura",
+    "Marianne",
+    "Mother",
+    "Nature",
+    "Sir Edward"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 105,
+   "passages": [
+    "Messrs Demand and Co—please to pay Jane Austen Spinster the sum of one hundred guineas on account of your Humble Servant."
    ]
   },
   {
@@ -267,6 +418,15 @@
      "from": 18,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 811,
+   "passages": [
+    "So good a Husband to so bad a Wife! for you know my dear Charlotte that the Worthless Louisa left him, her Child and reputation a few weeks ago in company with Danvers and dishonour.",
+    "Let me rather repeat the praise of our dear little Neice the innocent Louisa, who is at present sweetly smiling in a gentle Nap, as she reposes on the sofa."
+   ],
+   "mentions": [
+    "Freind",
+    "Mother"
    ]
   },
   {
@@ -287,6 +447,18 @@
      "from": 19,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1150,
+   "passages": [
+    "And now what provokes me more than anything else is that the Match is broke off, and all my Labour thrown away.",
+    "We agreed that the best thing we could do was to begin eating them immediately, and accordingly we ordered up the cold Ham and Fowls, and instantly began our Devouring Plan on them with great Alacrity.",
+    "She is still extremely ill, and her Physicians are greatly afraid of her going into a Decline."
+   ],
+   "mentions": [
+    "Freind",
+    "Matilda",
+    "Mother",
+    "Sir George"
    ]
   },
   {
@@ -328,6 +500,20 @@
      "from": 20,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1086,
+   "passages": [
+    "By this, you may perceive that he has entirely regained that chearful Gaiety, and sprightly Wit, for which he was once so remarkable.",
+    "When he first became acquainted with Louisa which was little more than three years ago, he was one of the most lively, the most agreable young Men of the age—.",
+    "My Father was at first highly displeased at so hasty and imprudent a connection; but when he found that they did not mind it, he soon became perfectly reconciled to the match."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Daughter",
+    "Louisa",
+    "Matilda",
+    "Mother",
+    "Sir George"
    ]
   },
   {
@@ -362,6 +548,19 @@
      "from": 21,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1048,
+   "passages": [
+    "You ask me whether your new Mother in law is handsome and amiable—I will now give you an exact description of her bodily and mental charms.",
+    "She plays, sings and Dances, but has no taste for either, and excells in none, tho’ she says she is passionately fond of all.",
+    "Eloisa’s indisposition has brought us to Bristol at so unfashionable a season of the year, that we have actually seen but one genteel family since we came."
+   ],
+   "mentions": [
+    "Daughter",
+    "Louisa",
+    "Man",
+    "Mother",
+    "Sir George"
    ]
   },
   {
@@ -375,6 +574,17 @@
      "from": 22,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 377,
+   "passages": [
+    "At nine in the Evening on the following day, they came, accompanied by one of Lady Lesleys brothers."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Lady Lesley",
+    "Louisa",
+    "Matilda",
+    "Sir George"
    ]
   },
   {
@@ -409,6 +619,21 @@
      "from": 23,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1740,
+   "passages": [
+    "Accordingly finding myself this Morning alone with him in one of the horrid old rooms of this Castle, I opened the cause to him in the following Manner.",
+    "“Oh! pray dont mind me; (replied I) every one knows Sir George is horribly ugly, and I assure you I always thought him a fright.”",
+    "Dear Brother, how came such a thought in your head! (returned I) No really!"
+   ],
+   "mentions": [
+    "Charlotte",
+    "Daughter",
+    "Freind",
+    "Man",
+    "Margaret",
+    "Matilda",
+    "Sir George"
    ]
   },
   {
@@ -429,6 +654,35 @@
      "from": 24,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1209,
+   "passages": [
+    "Mama always found me her best scholar, tho’ when Papa was alive Eloisa was his .",
+    "No one could sing a better song than she, and no one make a better Pye than I.—And so it has always continued since we have been no longer children.",
+    "The alteration in my Sisters behaviour which I have before hinted at, now took place."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Daughter",
+    "Henry",
+    "Matilda",
+    "Mother",
+    "Mrs Marlowe"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 491,
+   "passages": [
+    "You must not expect news for we see no one with whom we are in the least acquainted, or in whose proceedings we have any Interest.",
+    "The Possibility of being able to write, to speak, to you of my lost Henry will be a luxury to me, and your goodness will not I know refuse to read what it will so much releive my Heart to write."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Freind",
+    "Henry"
    ]
   },
   {
@@ -470,6 +724,19 @@
      "from": 26,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 821,
+   "passages": [
+    "In the first place you are to learn that I have met your sisters three freinds Lady Lesley and her Daughters, twice in Public since I have been here.",
+    "What would my Husband and Brother say of us, if they knew all the fine things I have been saying to you in this letter."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Freind",
+    "Lady Lesley",
+    "Margaret",
+    "Matilda",
+    "Polite"
    ]
   },
   {
@@ -513,6 +780,27 @@
      "from": 27,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1226,
+   "passages": [
+    "He did not speak; but I can imagine everything he would have said, had he opened his Mouth.",
+    "We have since often met Mr and Mrs Marlowe but no Cleveland—he is always engaged some where else.",
+    "Would she but Present them to Matilda and me, how greatly should we be obliged to her, How becoming would Diamonds be on our fine majestic figures!"
+   ],
+   "mentions": [
+    "Charlotte",
+    "Eloisa",
+    "Freind",
+    "Lady Lesley",
+    "Louisa",
+    "Man",
+    "Margaret",
+    "Matilda",
+    "Mother",
+    "Mr Cleveland",
+    "Mrs Marlowe",
+    "Sir George",
+    "Woman"
    ]
   },
   {
@@ -533,6 +821,10 @@
      "from": 28,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 56,
+   "passages": [
+    "There will be very few Dates in this History."
    ]
   },
   {
@@ -657,6 +949,31 @@
      "from": 29,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 3459,
+   "passages": [
+    "His Majesty then turned his thoughts to France, where he went and fought the famous Battle of Agincourt.",
+    "This Monarch soon after his accession married the Princess Elizabeth of York, by which alliance he plainly proved that he thought his own right inferior to hers, tho’ he pretended to the contrary.",
+    "But this is a striking proof of their narrow souls and prejudiced Judgements who accuse her."
+   ],
+   "mentions": [
+    "Henry",
+    "Man",
+    "Margaret",
+    "Mother",
+    "Relations",
+    "Sir Edward",
+    "William",
+    "Woman"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 57,
+   "passages": [
+    "…Conscious of the Charming Character which in every Country, and every Clime in Christendom is Cried, Concerning you, with Caution and Care…"
    ]
   },
   {
@@ -705,6 +1022,15 @@
      "from": 31,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 712,
+   "passages": [
+    "As their progress in every thing they have learnt has been always the same, I am willing to forget the difference of age, and to introduce them together into Public.",
+    "Before the Carriage drove to the door, I called them into my dressing-room, and as soon as they were seated thus addressed them."
+   ],
+   "mentions": [
+    "Daughter",
+    "Margaret"
    ]
   },
   {
@@ -755,6 +1081,20 @@
      "from": 32,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 1241,
+   "passages": [
+    "Friday Evening Lady Bridget came this morning, and with her, her sweet sister Miss Jane—.",
+    "Miss Jane (said I)—and stopped from an inability at the moment of expressing myself as I could wish—Oh!",
+    "“Have you not heard Madam of Willoughby’s Marriage?”"
+   ],
+   "mentions": [
+    "Henry",
+    "Mother",
+    "Sir Edward",
+    "Sophia",
+    "Widow",
+    "Woman"
    ]
   },
   {
@@ -831,6 +1171,15 @@
      "from": 33,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1531,
+   "passages": [
+    "Miss Greville laughed but I am sure Ellen felt for me.",
+    "“I should never wish for a better supper.” said Ellen.",
+    "“I am afraid you find it very cold Maria.” said Ellen."
+   ],
+   "mentions": [
+    "Mother"
    ]
   },
   {
@@ -886,6 +1235,16 @@
      "from": 34,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 758,
+   "passages": [
+    "This was what I wished and being determined not to remain in ignorance for want of asking, I began the Conversation in the following Manner.",
+    "“Perfect Felicity is not the property of Mortals, and no one has a right to expect uninterrupted Happiness.— Some Misfortunes I have certainly met with.”"
+   ],
+   "mentions": [
+    "Girl",
+    "Mother",
+    "Relations"
    ]
   },
   {
@@ -955,6 +1314,22 @@
      "from": 35,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 2699,
+   "passages": [
+    "Such sense, such sentiment, such purity of Thought, such flow of Language and such unfeigned Love in one sheet?",
+    "Words cannot express how happy your Letter made me; I thought I should have cried for joy, for I love you better than any body in the World.",
+    "“Oh Lady Scudamore, said I wiping my eyes, that such a sweet Creature should talk of dieing!”"
+   ],
+   "mentions": [
+    "Freind",
+    "Girl",
+    "Ladies",
+    "Life",
+    "Man",
+    "Matilda",
+    "Relations",
+    "Woman"
    ]
   },
   {
@@ -968,6 +1343,13 @@
      "from": 18,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 99,
+   "passages": [
+    "…To Miss FANNY CATHERINE AUSTEN…"
+   ],
+   "mentions": [
+    "Mother"
    ]
   },
   {
@@ -988,6 +1370,19 @@
      "from": 37,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 511,
+   "passages": [
+    "Though you have often told me that Miss Millar was remarkably handsome, you never mentioned anything of her Sisters’ beauty; yet they are certainly extremely pretty.",
+    "She is fair and her face is expressive sometimes of softness the most bewitching, and at others of Vivacity the most striking."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Girl",
+    "Louisa",
+    "Love",
+    "Men",
+    "Mother"
    ]
   },
   {
@@ -1001,6 +1396,16 @@
      "from": 29,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 442,
+   "passages": [
+    "Hostess to Maria If the gentry in the Lion should want beds, shew them number 9."
+   ],
+   "mentions": [
+    "Charles",
+    "Girl",
+    "Mother",
+    "Postilion"
    ]
   },
   {
@@ -1021,6 +1426,28 @@
      "from": 39,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 400,
+   "passages": [
+    "Upon his small pittance the Colonel lived tolerably contented for nearly four months when he took it into his head to determine on getting the whole of his eldest Brother’s Estate."
+   ],
+   "mentions": [
+    "Children",
+    "Life",
+    "Mother"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "My Mother rode upon our little poney and Fanny and I walked by her side or rather ran, for my Mother is so fond of riding fast that she galloped all the way."
+   ],
+   "mentions": [
+    "Mother",
+    "Princess Elizabeth"
    ]
   }
  ]

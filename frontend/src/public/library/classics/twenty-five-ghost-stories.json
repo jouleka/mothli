@@ -1,7 +1,7 @@
 {
  "slug": "twenty-five-ghost-stories",
  "rank": 192,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 53419,
  "title": "Twenty-Five Ghost Stories",
  "author": "",
@@ -40,6 +40,23 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1734,
+   "passages": [
+    "“Then I will tell you about him,” said Sara, taking a seat directly in front of one of those curtains.",
+    "We became dry with talk, and when the train stopped at Rivermouth, we went out to have some beer.",
+    "Now, if you recall the story of the Flying Dutchman, he was saved by the charity of a good woman."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 1745,
+   "passages": [
+    "The town is about as small and dirty a place as ever I saw, and the Buckstown Inn is not much above the general character of the place.",
+    "Indeed, it would have been a sore puzzle for him to know what to do with a fortune unless perhaps his wife came to his aid.",
+    "So I decided to leave some mark to identify the place and come around again at daybreak."
    ]
   },
   {
@@ -74,6 +91,23 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4032,
+   "passages": [
+    "After serving nearly two years of his time he had escaped from Portland, getting away in such clever fashion that he had never been heard of since.",
+    "If matters had come to a fight between us I could have done what I pleased with him; but I knew that Jim would not chance a fight.",
+    "Gradually I came to have a firm belief that I had indeed been visited by Barksea Bill’s ghost, and I often told the story to brother officers, and sometimes got well laughed at."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1354,
+   "passages": [
+    "The fact is, I had incautiously partaken at supper of that favorite Dutch dish, sauerkraut, and I suppose it had disagreed with me and put strange fancies into my head.",
+    "For the first instant I thought the vision must be some effect of moonlight, then that I was only half awake and could not see distinctly.",
+    "The next instant I ran against something and felt an iron grip round my body."
    ]
   },
   {
@@ -119,6 +153,25 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 933,
+   "passages": [
+    "Professor Benjamin Davenport was a celebrity, but it was said that he owed his fame to somewhat questionable means.",
+    "The waiter heard a loud, brutal laugh and the chair groaning beneath the weight of the demonstrative professor.",
+    "My God! if some time the dead whom I counterfeit should rise up before me with uplifted arms and dreadful imprecations!"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 186,
+   "passages": [
+    "That evening forty persons were assembled in Mrs. Joanne Harding’s parlor, staring at the curtain where a spirit form was in process of materializing."
+   ],
+   "mentions": [
+    "Mrs. Harding",
+    "Professor Davenport"
    ]
   },
   {
@@ -132,6 +185,14 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 414,
+   "passages": [
+    "But in the communicating room, behind the curtain, they found the body of poor Miss Ida Soutchotte with horribly distorted features."
+   ],
+   "mentions": [
+    "Miss Ida Soutchotte",
+    "Mrs. Harding"
    ]
   },
   {
@@ -152,6 +213,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2240,
+   "passages": [
+    "Next morning he walked down Wood Lane on his way to the office.",
+    "Then he went up to Gilbert Dent, who stood in the middle of the room with his hands before his eyes, and took his shoulder and shook it none too gently.",
+    "After luncheon Ned persuaded him to rest—watched him fall asleep, and then went out."
    ]
   },
   {
@@ -172,6 +239,12 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1102,
+   "passages": [
+    "Every day about four o’clock Albert would order the phaeton, and we would take a long ride, returning home in the evening.",
+    "We walked some little distance through the fields before reaching the giant remains of the old Druid religion.",
+    "So soon as we reached home, Madame Albert untied her veil; it was literally in shreds."
    ]
   },
   {
@@ -192,6 +265,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1912,
+   "passages": [
+    "There came only two, but very peculiar ones, those of a man and a woman—father and daughter.",
+    "At present they attribute it to the stomach—that great motor and regulator of the body—this Protean disease of a thousand forms, a thousand modes of attack.",
+    "This was in the country, in the province of Lorraine."
    ]
   },
   {
@@ -212,6 +291,12 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1985,
+   "passages": [
+    "John Barr’s eyes scanned her intently, and a flush came to her cheeks.",
+    "He put the question very suddenly, and a look of disappointment crossed his face when Barr told him that he did not believe in spooks.",
+    "Next mornin’ the gal showed me a letter thet Sandy give her jes’ afore he died."
    ]
   },
   {
@@ -267,6 +352,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1139,
+   "passages": [
+    "To the northward of Mississippi City and its neighbor, Handsboro, there extends a tract of pine forest for miles with but few habitations scattered through it.",
+    "Old Jack was naturally asked why he didn’t care about visiting the Gibbet’s place at night.",
+    "It showed out froo de windows, an’ I saw shadders of Miss Gibbet and Mrs. Gibbet on de window curtain—shore, honeys, shore."
    ]
   },
   {
@@ -280,6 +371,12 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1345,
+   "passages": [
+    "The night Ralph Hagadorn started out for Echo Bay he felt as if he were the only man in the world, so complete was the solitude through which he was passing.",
+    "Indeed, Venus made a glowing path toward the west and seemed to reassure him.",
+    "Then she cried that you could come in by the old French Creek if you only knew——?"
    ]
   },
   {
@@ -307,6 +404,12 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2253,
+   "passages": [
+    "So the maid-of-all-work was dismissed and the Craig family locked the doors and went to their rooms, worn out with the day’s anxieties.",
+    "“Hold the lamp a minute, Maggie,” David said, at last, and then he went all over the room, and looked more particularly at its emptiness, and even felt the walls.",
+    "That day David made a purchase down town and brought home a bulky bundle, which he hid in his own room and would not let his sister even peep at."
    ]
   },
   {
@@ -320,6 +423,12 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 1993,
+   "passages": [
+    "It was just such a night that Nancy Black died.",
+    "“Do not fail me, and pray for us, Jeannette, pray,” and with a longing, wistful gaze, and a deep, sobbing sigh, Nancy Black faded from my sight.",
+    "When morning came I took the keys, and, with my maid, went over to Nancy’s house."
    ]
   },
   {
@@ -356,6 +465,12 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 3658,
+   "passages": [
+    "It was just after he became engaged to Miss Stonor, who is now Mrs. Carson, that he asked me to go down to a place which his people had taken in the country.",
+    "But at last Mrs. Carson said good-night, with a confidential nod to me, and Miss Stonor murmured, ‘So many thanks; I’ve got it,’ and they both went upstairs.",
+    "For we both knew that none but a woman in mortal fear would shriek like that, and that that woman was Miss Stonor."
    ]
   },
   {
@@ -406,6 +521,12 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 4640,
+   "passages": [
+    "They had gone in to dinner when I came down, despite all the haste I made in dressing; but a place had been kept for me next Lady Lynton.",
+    "Your servant has been told to put your things together, but Lady Lynton did not like to give orders to have them actually moved before my speaking to you.",
+    "You know now that, owing to the death of my father when quite young, I and my brother and sister were brought up here with our grandfather, Sir Richard."
    ]
   },
   {
@@ -419,6 +540,12 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2919,
+   "passages": [
+    "“I saw a ghost here last night, Miss James,” announces our cashier with much eclat and evident pride.",
+    "And at eleven o’clock, grazia a Dios, I had the thirteen dollars all safe, and would have whooped for joy, had I the time.",
+    "No wonder he couldn’t rest in his Spanish grave, but must come back to the scene of his wickedness and deceit to make reparation!"
    ]
   },
   {
@@ -446,6 +573,12 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1803,
+   "passages": [
+    "Some would stop at Cranmer’s and others went on down the beach to Homer’s which was clear down at End by the Inlet.",
+    "The people made it too hot for him, and he and his family went away South, where it was said he bought a big plantation and a lot of slaves.",
+    "We didn’t go home at nights, but did our own cooking in the Old Mansion kitchen, and at nights slept on piles of hay upstairs."
    ]
   },
   {
@@ -473,6 +606,15 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1046,
+   "passages": [
+    "Soon after that she was capsized by a sudden squall off the landing at Stapleton, N.",
+    "Their silence did not lead me to suspect anything, though I knew that the Eagre had once been the Mohawk.",
+    "Some of the others had been led by their curiosity to inquire if anyone lost on the Mohawk resembled the figure, and found that none of the unfortunate ones at all fitted the description."
+   ],
+   "mentions": [
+    "Jack"
    ]
   },
   {
@@ -507,6 +649,15 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1068,
+   "passages": [
+    "They looked upstairs, under the various beds, Kate suggesting that in novels they were always to be found there.",
+    "“Oh, Tom! he had on such heavy boots and was so dreadfully bold about it,” said Kate, tearfully.",
+    "We were not a little surprised at finding Kate so pale and Tom rather distrait."
+   ],
+   "mentions": [
+    "Ned"
    ]
   },
   {
@@ -520,6 +671,12 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1331,
+   "passages": [
+    "Not long ago he was sent for by a rich Jewish family at St. Paul to photograph the mother, who had just died.",
+    "The face was a strong and positive one, such as may often be seen among Jewish matrons.",
+    "For what the lady saw was this: Over face and flowers and the head of the coffin fell a thick veil, the edges of which touched the floor in some places."
    ]
   },
   {
@@ -533,6 +690,12 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2094,
+   "passages": [
+    "He had endeared himself to every man on board, and when Bosun ‘took water’ something very serious was in the wind.",
+    "He was thin and pale and haggard, and as he advanced he looked about the cabin and at the rolled up chart on the table.",
+    "Then looking steadily into my face the mate solemnly added: “I can’t explain this, sir, perhaps you can; but I can tell you on my honor it is God’s own truth that I have told you.”"
    ]
   },
   {
@@ -562,6 +725,12 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 4844,
+   "passages": [
+    "“Hello!” said a rough voice almost in Reilly’s ear.",
+    "“And it is not for you to be so gay,” Reilly returned, angrily, giving the blow back with added force.",
+    "At this very second, with a face marked with rage and hatred, Harry brought his horse suddenly across the road to thet part of it which he had been warned to avoid."
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-mystery-of-angelina-frood",
  "rank": 280,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76072,
  "title": "The Mystery of Angelina Frood",
  "author": "R. Austin Freeman",
@@ -54,6 +54,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4158,
+   "passages": [
+    "“Dr. Pumphrey?” he asked; and by that token I gathered that he was a stranger.",
+    "“Now, Mrs. Johnson,” I said, when I had prepared the draught—and as I spoke she opened her eyes and looked at me with a slightly puzzled expression—“I want you to drink this.”",
+    "Of course, I received no further summons; and the whereabouts of the house of mystery remained a secret until almost the end of my stay in Osnaburgh-street."
    ]
   },
   {
@@ -106,6 +112,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3569,
+   "passages": [
+    "Mr. Turcival had several practices to sell, but only one that he thought quite suitable.",
+    "As I walked along the picturesque old street at Mr. Bundy’s side, I reverted to my late fellow passenger and my prospective landlady.",
+    "As the light of battle began to gleam in Mrs. Dunk’s eyes, I thought it best to intervene and conduct the negotiations myself."
    ]
   },
   {
@@ -149,6 +161,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5158,
+   "passages": [
+    "“You’ve got Dr. Strangeways’s agreement ready, haven’t you, Bundy?” he asked.",
+    "There I found Nicholas, who had seen our arrival from the window, and was in a state of furious jealousy.",
+    "“I am my own bottle-boy, you see, Mrs. Frood,” said I, handing her the medicine."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Dr. Strangeways",
+    "Mr. Bundy",
+    "Mrs. Dunk",
+    "Mrs. Frood"
    ]
   },
   {
@@ -183,6 +208,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4395,
+   "passages": [
+    "He supposed that Rochester was a little place where everybody knew everybody else, and that he would have no difficulty in discovering her whereabouts.",
+    "“Leaving the town, is he?” said Mr. Japp, elevating his eyebrows and thereby causing his forehead to resemble a small Venetian blind.",
+    "“If he had run his wife to earth, he could have collected it from her,” said Bundy."
+   ],
+   "mentions": [
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Frood"
    ]
   },
   {
@@ -215,6 +251,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3326,
+   "passages": [
+    "She was not a really beautiful woman, though I thought her more than commonly good-looking; and she had evidently made no particular impression on Bundy.",
+    "The conversation now turned from my affairs to those of my friends, and I ventured to inquire what had brought them to Rochester.",
+    "With the exception of Mr. Japp, you are the only human creature that I hold converse with."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Mr. Bundy",
+    "Mr. Frood",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas"
    ]
   },
   {
@@ -237,6 +289,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4677,
+   "passages": [
+    "Such was Angelina Frood as I looked on her in those never-to-be-forgotten evenings; as she rises before the eyes of memory as I write, and as she will remain in my recollection so long as I live.",
+    "Smith indicated grumpily that he understood; and when Bundy had handed him the duplicate key, he took his departure in dudgeon.",
+    "“I recollect quite distinctly,” the lady called Martha interposed, a little haughtily."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas"
    ]
   },
   {
@@ -250,6 +318,23 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5840,
+   "passages": [
+    "“I hope you’ll excuse me for disturbing you on a Sunday morning, but I thought, as you were her doctor, and a friend, too, and I may say——”",
+    "“I am afraid there is no doubt of the fact,” I replied, and I gave him the details with which Mrs. Gillow had furnished me.",
+    "As we walked down to the building where the inquest was to be held, we pursued the topic, and Thorndyke pointed out my position in the case."
+   ],
+   "mentions": [
+    "Dr. Jervis",
+    "Dr. Pumphrey",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas"
    ]
   },
   {
@@ -284,6 +369,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4172,
+   "passages": [
+    "“I suppose you are right,” said Japp; “but it is a horrible thing to think of the poor girl’s face looking out from posters and newspaper pages.”",
+    "Of the first two I knew no more than what I had observed myself and what Angelina had told me; of the last three I knew practically nothing.",
+    "It seems that last Friday he went away from his lodgings for a couple of days; but he hasn’t come back, and nobody knows what has become of him."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas"
    ]
   },
   {
@@ -297,6 +398,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2547,
+   "passages": [
+    "Before I reached the door it had opened and admitted him, and when I arrived I found him in the hall nervously explaining his business to Mrs. Dunk.",
+    "“What struck me,” said Bundy, “was that it doesn’t seem to have been in the water.”",
+    "“There’s no need to ask you to identify it, Doctor,” said the sergeant, as he despoiled the water-rat of his prize."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -324,6 +439,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 6439,
+   "passages": [
+    "But, as events turned out, I congratulated myself warmly on not having missed the morning visit to the Cathedral.",
+    "“Let me see,” said Bundy, looking up at Thorndyke with a sort of pert shyness, “weren’t you down here a week or two ago?”",
+    "“One of the Customs men has found Mrs. Frood’s scarf,” and I repeated what the sergeant had told me as to the circumstances."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood"
    ]
   },
   {
@@ -337,6 +465,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4863,
+   "passages": [
+    "“If you come across any photographs of Mrs. Frood,” I said, “I should like to see them.”",
+    "“I certainly thought I saw someone moving in those bushes,” said Cobbledick, with a disappointed air.",
+    "“He has found one of Mrs. Frood’s shoes,” answered the sergeant, producing it from his pocket and offering it for inspection."
+   ],
+   "mentions": [
+    "Dr. Strangeways",
+    "Dr. Thorndyke",
+    "Hooper",
+    "Mr. Bundy",
+    "Mr. Noah",
+    "Mrs. Frood"
    ]
   },
   {
@@ -357,6 +499,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5584,
+   "passages": [
+    "You mentioned to me that Mrs. Gillow told you, at the time of the disappearance, that she had been expecting a tragedy of some kind.",
+    "When I returned to the sitting-room I found Thorndyke engaged in a minute examination of the tea-things, and in particular of the spoon.",
+    "He adopted the suggestion and we opened the side-door—which had a Yale night-latch—and went out into the covered passage that was common to the two houses."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Hooper",
+    "Miss Cumbers",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -370,6 +530,20 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4741,
+   "passages": [
+    "Presently the dining-room door opened—in time for me to catch a concluding growl of defiance from Mrs. Dunk—and that lady announced gruffly: “Mr. Bundy.”",
+    "“It is the lane we came down after we left Japp and Willard that day,” Bundy explained.",
+    "“He is pretty difficult to get a rise out of, all the same,” said Bundy, brightening up perceptibly at the invitation."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mr. Noah",
+    "Mrs. Dunk",
+    "Mrs. Frood"
    ]
   },
   {
@@ -383,6 +557,22 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 5607,
+   "passages": [
+    "But, at this moment, Mrs. Dunk entered with the soup tureen, and we forthwith took our places at the table.",
+    "“I don’t suppose I shall,” Bundy retorted with a grin, “if it is of the same brand as the sample that I have heard.”",
+    "On the 7th of May the box of tablets and the bag were found on the shore at Chatham, apparently fixing the place of the crime."
+   ],
+   "mentions": [
+    "Dr. Strangeways",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mr. Willard",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -403,6 +593,21 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4195,
+   "passages": [
+    "He didn’t much want to go, but I thought it best that either he or Mr. Japp should be present.",
+    "“There isn’t any doubt about it, is there, Doctor?” the sergeant asked anxiously.",
+    "And it was just as well that I did; for about eight o’clock, Cobbledick called to give me the latest tidings."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Hooper",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Frood",
+    "Nicholas",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -434,6 +639,24 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 6361,
+   "passages": [
+    "This was Dr. Baines, a somewhat dry-looking gentleman, who gave his evidence clearly, concisely, and with due scientific caution.",
+    "“You heard Sergeant Cobbledick’s description of the articles which have been found, and which are now lying in the mortuary?” the coroner began.",
+    "And that reminds me that I haven’t yet looked through Anstey’s abstract of the evidence at the inquest, which I saw that he had left for me."
+   ],
+   "mentions": [
+    "Dr. Baines",
+    "Dr. Strangeways",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -447,6 +670,24 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4270,
+   "passages": [
+    "The officer took the note and laid it down before the coroner, who glanced at it and nodded and then looked with sudden interest at Thorndyke.",
+    "These bodies were left thus buried for six months, the boxes being placed on the laboratory roof at Cairo.",
+    "That skeleton has been examined by an expert, and found to be that of a woman of similar size and age to Angelina Frood."
+   ],
+   "mentions": [
+    "Dr. Baines",
+    "Dr. Strangeways",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Japp",
+    "Mr. Pilley",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Nicholas",
+    "Sergeant Cobbledick"
    ]
   },
   {
@@ -467,6 +708,40 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3818,
+   "passages": [
+    "“Well, Mr. Chairman,” he said cheerfully, “I suppose we can consider the inquest practically over.”",
+    "The coroner held up his hand to enjoin silence and asked, as he gazed in astonishment at Angelina.",
+    "When I had given confirmatory evidence of my sentiments towards her, we went out, just in time to encounter Mrs. Gillow and acquaint her with the program."
+   ],
+   "mentions": [
+    "Dr. Partridge",
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mr. Frood",
+    "Mr. Japp",
+    "Mr. Pilley",
+    "Mrs. Dunk",
+    "Mrs. Frood",
+    "Mrs. Gillow",
+    "Sergeant Cobbledick"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1965,
+   "passages": [
+    "It was inconceivable that a person like Mrs. Frood should have been in this remote, inaccessible, disreputable place at such an hour.",
+    "“You can’t say I didn’t make it as easy as I could for poor old Cobbledick,” she said.",
+    "He goes back later and interviews Mr. Bundy, who is just on the point of taking him to introduce him to Mrs. Frood, when he is called away."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Mr. Bundy",
+    "Mrs. Frood"
    ]
   }
  ]

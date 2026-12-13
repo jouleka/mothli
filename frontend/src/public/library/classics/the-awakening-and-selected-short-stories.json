@@ -1,7 +1,7 @@
 {
  "slug": "the-awakening-and-selected-short-stories",
  "rank": 119,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 160,
  "title": "The Awakening, and Selected Short Stories",
  "author": "Kate Chopin",
@@ -64,6 +64,27 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1008,
+   "passages": [
+    "He walked down the gallery and across the narrow “bridges” which connected the Lebrun cottages one with the other.",
+    "Mr. Pontellier finally lit a cigar and began to smoke, letting the paper drag idly from his hand.",
+    "She slipped them upon her fingers; then clasping her knees, she looked across at Robert and began to laugh."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 627,
+   "passages": [
+    "Mrs. Pontellier reached over for a palm-leaf fan that lay on the porch and began to fan herself, while Robert sent between his lips light puffs from his cigarette.",
+    "Meanwhile he held on to his modest position in a mercantile house in New Orleans, where an equal familiarity with English, French and Spanish gave him no small value as a clerk and correspondent."
+   ],
+   "mentions": [
+    "Madame Lebrun",
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -77,6 +98,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1162,
+   "passages": [
+    "Mr. Pontellier returned to his wife with the information that Raoul had a high fever and needed looking after.",
+    "The tears came so fast to Mrs. Pontellier’s eyes that the damp sleeve of her peignoir no longer served to dry them.",
+    "He was eager to be gone, as he looked forward to a lively week in Carondelet Street."
+   ],
+   "mentions": [
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -97,6 +128,16 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1077,
+   "passages": [
+    "IV It would have been a difficult matter for Mr. Pontellier to define to his own satisfaction or any one else’s wherein his wife failed in her duty toward their children.",
+    "Madame Ratignolle was very fond of Mrs. Pontellier, and often she took her sewing and went over to sit with her in the afternoons.",
+    "Mrs. Pontellier gave over being astonished, and concluded that wonders would never cease."
+   ],
+   "mentions": [
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -119,6 +160,29 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1195,
+   "passages": [
+    "It was ‘Robert, come; go; stand up; sit down; do this; do that; see if the baby sleeps; my thimble, please, that I left God knows where.",
+    "Mrs. Pontellier had brought her sketching materials, which she sometimes dabbled with in an unprofessional way.",
+    "Her glance wandered from his face away toward the Gulf, whose sonorous murmur reached her like a loving but imperative entreaty."
+   ],
+   "mentions": [
+    "Madame Ratignolle",
+    "Mrs. Pontellier"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 249,
+   "passages": [
+    "In short, Mrs. Pontellier was beginning to realize her position in the universe as a human being, and to recognize her relations as an individual to the world within and about her."
+   ],
+   "mentions": [
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -146,6 +210,17 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2575,
+   "passages": [
+    "That summer at Grand Isle she began to loosen a little the mantle of reserve that had always enveloped her.",
+    "“And have you been running away from prayers ever since, ma chère? ” asked Madame Ratignolle, amused.",
+    "Edna did not reveal so much as all this to Madame Ratignolle that summer day when they sat with faces turned to the sea."
+   ],
+   "mentions": [
+    "Madame Ratignolle",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -159,6 +234,19 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1336,
+   "passages": [
+    "Madame Ratignolle, when they had regained her cottage, went in to take the hour’s rest which she considered helpful.",
+    "Two broad dormer windows looked out toward the Gulf, and as far across it as a man’s eye might reach.",
+    "Madame Lebrun went back to the machine, crimson with annoyance."
+   ],
+   "mentions": [
+    "Adèle",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -179,6 +267,38 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1732,
+   "passages": [
+    "IX Every light in the hall was ablaze; every lamp turned as high as it could be without smoking the chimney or threatening explosion.",
+    "“Would you like to hear Mademoiselle Reisz play?” asked Robert, coming out on the porch where she was.",
+    "Another piece called to her mind a dainty young woman clad in an Empire gown, taking mincing dancing steps as she came down a long avenue between tall hedges."
+   ],
+   "mentions": [
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Monsieur Farival",
+    "Mr. Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1717,
+   "passages": [
+    "The Pontelliers and Ratignolles walked ahead; the women leaning upon the arms of their husbands.",
+    "“Sometimes I am tempted to think that Mrs. Pontellier is capricious,” said Madame Lebrun, who was amusing herself immensely and feared that Edna’s abrupt departure might put an end to the pleasure.",
+    "When the voices of the bathers were heard approaching, Robert said good-night."
+   ],
+   "mentions": [
+    "Madame Lebrun",
+    "Mademoiselle Reisz",
+    "Mr. Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -192,6 +312,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 685,
+   "passages": [
+    "“Edna!” called Mr. Pontellier from within, after a few moments had gone by.",
+    "Mrs. Pontellier again declined to accept a glass when it was offered to her."
+   ],
+   "mentions": [
+    "Madame Lebrun",
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -207,6 +337,18 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1316,
+   "passages": [
+    "Edna sent her up into the house to awaken Robert.",
+    "Old Monsieur Farival talked incessantly of what he knew about handling a boat, and of what Beaudelet did not know on the same subject.",
+    "Old Monsieur Farival laughed sardonically at something as he looked at the sails, and Beaudelet swore at the old man under his breath."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Monsieur Farival",
+    "Robert Lebrun"
    ]
   },
   {
@@ -220,6 +362,38 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1736,
+   "passages": [
+    "Old Monsieur Farival, flurried, curious, stood up, but upon seeing that Robert had followed Mrs. Pontellier, he sank back into his seat.",
+    "She could hear Madame Antoine’s heavy, scraping tread as she walked back and forth on the sanded floor.",
+    "“If it has turned to stone, still will I eat it,” said Edna, moving with him into the house."
+   ],
+   "mentions": [
+    "Edna",
+    "Léonce Pontellier",
+    "Monsieur Farival",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 638,
+   "passages": [
+    "Léonce had been very uneasy at first, Madame Ratignolle said, and had wanted to start at once for the Chênière .",
+    "“Do you know we have been together the whole livelong day, Robert—since early this morning?” she said at parting."
+   ],
+   "mentions": [
+    "Edna",
+    "Léonce Pontellier",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Monsieur Farival",
+    "Monsieur Ratignolle",
+    "Robert Lebrun"
    ]
   },
   {
@@ -256,6 +430,41 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2127,
+   "passages": [
+    "She took her seat at table between old Monsieur Farival and Madame Ratignolle.",
+    "No one would listen to him but old Monsieur Farival, who went into convulsions over the droll story.",
+    "Madame Ratignolle came down to discover what was the matter."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Monsieur Farival",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1742,
+   "passages": [
+    "She went up in the mornings to Madame Lebrun’s room, braving the clatter of the old sewing-machine.",
+    "Mr. Pontellier had seen Robert in the city, and Edna asked him a dozen questions or more.",
+    "“She must feel very lonely without her son,” said Edna, desiring to change the subject."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Mr. Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun",
+    "Victor Lebrun"
    ]
   },
   {
@@ -299,6 +508,17 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1551,
+   "passages": [
+    "Mr. Pontellier left his home in the mornings between nine and ten o’clock, and rarely returned before half-past six or seven in the evening—dinner being served at half-past seven.",
+    "“Where are you going?” asked Edna, seeing that her husband arose from table without having eaten a morsel except a taste of the highly-seasoned soup.",
+    "But that evening Edna finished her dinner alone, with forced deliberation."
+   ],
+   "mentions": [
+    "Edna",
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -312,6 +532,35 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1564,
+   "passages": [
+    "“The way to become rich is to make money, my dear Edna, not to save it,” he said.",
+    "There was something which Edna thought very French, very foreign, about their whole manner of living.",
+    "“Perhaps I shall be able to paint your picture some day,” said Edna with a smile when they were seated."
+   ],
+   "mentions": [
+    "Edna",
+    "Léonce Pontellier",
+    "Madame Ratignolle",
+    "Monsieur Ratignolle",
+    "Mr. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 732,
+   "passages": [
+    "She completely abandoned her Tuesdays at home, and did not return the visits of those who had called upon her.",
+    "The quadroon sat for hours before Edna’s palette, patient as a savage, while the house-maid took charge of the children, and the drawing-room went undusted."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Ratignolle",
+    "Mr. Pontellier"
    ]
   },
   {
@@ -332,6 +581,22 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1478,
+   "passages": [
+    "They had been living there for six months, and knew absolutely nothing of a Mademoiselle Reisz.",
+    "Before she saw them Edna could hear them in altercation, the woman—plainly an anomaly—claiming the right to be allowed to perform her duties, one of which was to answer the bell.",
+    "Victor went and reclined on the wicker lounge behind his mother’s chair, where he commanded a view of Edna’s face."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Mr. Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun",
+    "Victor Lebrun"
    ]
   },
   {
@@ -345,6 +610,19 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1227,
+   "passages": [
+    "The little musician laughed all over when she saw Edna.",
+    "She took Edna’s hand between her strong wiry fingers, holding it loosely without warmth, and executing a sort of double theme upon the back and palm.",
+    "She placed it in Edna’s hands, and without further comment arose and went to the piano."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Mademoiselle Reisz",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -365,6 +643,18 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1188,
+   "passages": [
+    "“Why, I saw her—I think it was a week ago—walking along Canal Street, the picture of health, it seemed to me.”",
+    "The old gentleman, her father, I have heard, used to atone for his weekday sins with his Sunday devotions.",
+    "The Doctor would have liked during the course of conversation to ask, “Is there any man in the case?” but he knew his Creole too well to make such a blunder as that."
+   ],
+   "mentions": [
+    "Edna",
+    "Margaret",
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
    ]
   },
   {
@@ -378,6 +668,42 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 1667,
+   "passages": [
+    "Madame coquetted with him in the most captivating and naive manner, with eyes, gestures, and a profusion of compliments, till the Colonel’s old head felt thirty years younger on his padded shoulders.",
+    "To Madame Ratignolle he said the music dispensed at her soirées was too “heavy,” too far beyond his untrained comprehension.",
+    "They were lost amid the Baratarian Islands, and no one ever heard of them or found trace of them from that day to this."
+   ],
+   "mentions": [
+    "Doctor Mandelet",
+    "Edna",
+    "Madame Antoine",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Mr. Pontellier",
+    "Mrs. Highcamp",
+    "Mrs. Pontellier"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 996,
+   "passages": [
+    "Mr. Pontellier had a vague suspicion of it which he thought it needless to mention at that late day.",
+    "The garden walks were damp, and Edna called to the maid to bring out her rubber sandals.",
+    "As she gave a dainty scrap or two to the doggie, she talked intimately to him about Etienne and Raoul."
+   ],
+   "mentions": [
+    "Doctor Mandelet",
+    "Edna",
+    "Léonce Pontellier",
+    "Madame Pontellier",
+    "Madame Ratignolle",
+    "Margaret",
+    "Mr. Pontellier"
    ]
   },
   {
@@ -407,6 +733,82 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 2064,
+   "passages": [
+    "On rainy or melancholy days Edna went out and sought the society of the friends she had made at Grand Isle.",
+    "When the time came for her to go home, Mr. Highcamp grunted a lame offer to escort her, looking down at his slippered feet with tactless concern.",
+    "“Your manner has not misled me, Mrs. Pontellier,” he said finally."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Mrs. Highcamp",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 1972,
+   "passages": [
+    "The room looked cheerless and dingy to Edna as she entered.",
+    "“I will take some brandy,” said Edna, shivering as she removed her gloves and overshoes.",
+    "Edna went forward and opened the stove door, and Mademoiselle rising, took a letter from under the bust of Beethoven and handed it to Edna."
+   ],
+   "mentions": [
+    "Edna",
+    "Mademoiselle Reisz",
+    "Mr. Arobin",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 550,
+   "passages": [
+    "“Don’t you know the weather prophet has told us we shall see the sun pretty soon?”",
+    "“Do you know Mademoiselle Reisz?” she asked irrelevantly."
+   ],
+   "mentions": [
+    "Edna",
+    "Mademoiselle Reisz",
+    "Mr. Arobin"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 170,
+   "passages": [
+    "There was Robert’s reproach making itself felt by a quicker, fiercer, more overpowering love, which had awakened within her toward him."
+   ],
+   "mentions": [
+    "Edna",
+    "Mr. Arobin",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 841,
+   "passages": [
+    "Early upon the morning following those hours passed in Arobin’s society, Edna set about securing her new abode and hurrying her arrangements for occupying it.",
+    "She kept the young woman occupied in the drawing-room, unwilling to be left alone with Arobin."
+   ],
+   "mentions": [
+    "Edna",
+    "Léonce Pontellier",
+    "Mr. Arobin"
    ]
   },
   {
@@ -436,6 +838,25 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 2130,
+   "passages": [
+    "There was a Miss Mayblunt, no longer in her teens, who looked at the world through lorgnettes and with the keenest interest.",
+    "Mademoiselle Reisz answered Monsieur Ratignolle in French, which Edna thought a little rude, under the circumstances, but characteristic.",
+    "“Oh! to be able to paint in color rather than in words!” exclaimed Miss Mayblunt, losing herself in a rhapsodic dream as she looked at him."
+   ],
+   "mentions": [
+    "Edna",
+    "Madame Lebrun",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Miss Highcamp",
+    "Monsieur Ratignolle",
+    "Mr. Arobin",
+    "Mrs. Highcamp",
+    "Mrs. Pontellier",
+    "Sister Janet",
+    "Victor Lebrun"
    ]
   },
   {
@@ -449,6 +870,15 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 736,
+   "passages": [
+    "When everything was secured and the lights put out, they left through the front door, Arobin locking it and taking the key, which he carried for Edna.",
+    "Arobin had sent them, and had had Celestine distribute them during Edna’s absence."
+   ],
+   "mentions": [
+    "Edna",
+    "Mr. Arobin"
    ]
   },
   {
@@ -462,6 +892,99 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 921,
+   "passages": [
+    "It might get noised about that the Pontelliers had met with reverses, and were forced to conduct their ménage on a humbler scale than heretofore.",
+    "After a little while, a few days, in fact, Edna went up and spent a week with her children in Iberville.",
+    "They listened, breathless, when she told them the house in Esplanade Street was crowded with workmen, hammering, nailing, sawing, and filling the place with clatter."
+   ],
+   "mentions": [
+    "Edna",
+    "Mr. Pontellier",
+    "Mrs. Pontellier"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 2270,
+   "passages": [
+    "The key was always left in a secret hiding-place in the entry, which Edna knew.",
+    "She vaguely wondered what these people did when they found Mademoiselle’s door locked.",
+    "Part of the distance they rode in the car, and after disembarking, passed the Pontellier mansion, which looked broken and half torn asunder."
+   ],
+   "mentions": [
+    "Celestine",
+    "Edna",
+    "Madame Ratignolle",
+    "Mademoiselle Reisz",
+    "Monsieur Ratignolle",
+    "Mr. Arobin",
+    "Mr. Merriman",
+    "Mr. Pontellier",
+    "Mrs. Highcamp",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 1083,
+   "passages": [
+    "He went out to a neighboring cigar stand to purchase cigarette papers, and when he came back he found that Celestine had served the black coffee in the parlor.",
+    "“Did they embroider slippers and tobacco pouches and hat-bands and things for you?” asked Edna.",
+    "Step by step she lived over every instant of the time she had been with Robert after he had entered Mademoiselle Reisz’s door."
+   ],
+   "mentions": [
+    "Celestine",
+    "Edna",
+    "Mademoiselle Reisz",
+    "Mexican",
+    "Mr. Arobin",
+    "Mr. Pontellier",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 753,
+   "passages": [
+    "Much to her surprise she received a note from Arobin, written at midnight from the club.",
+    "She saw no one but a picture dealer, who asked her if it were true that she was going abroad to study in Paris."
+   ],
+   "mentions": [
+    "Celestine",
+    "Edna",
+    "Madame Lebrun",
+    "Mademoiselle Reisz",
+    "Mr. Arobin",
+    "Robert Lebrun"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 1840,
+   "passages": [
+    "Within she had found the slumbering mulatresse , the drowsy cat, and a glass of milk which reminded her of the milk she had tasted in Iberville.",
+    "He looked at Edna’s book, which he had read; and he told her the end, to save her the trouble of wading through it, he said.",
+    "“Now you know,” he said, “now you know what I have been fighting against since last summer at Grand Isle; what drove me away and drove me back again.”"
+   ],
+   "mentions": [
+    "Celestine",
+    "Edna",
+    "Léonce Pontellier",
+    "Madame Ratignolle",
+    "Mr. Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -475,6 +998,38 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 729,
+   "passages": [
+    "“There is no use, there is no use,” she said at once to Edna.",
+    "But Madame only set her teeth hard into her under lip, and Edna saw the sweat gather in beads on her white forehead."
+   ],
+   "mentions": [
+    "Adèle",
+    "Doctor Mandelet",
+    "Edna",
+    "Madame Ratignolle",
+    "Monsieur Ratignolle",
+    "Mrs. Pontellier"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 914,
+   "passages": [
+    "The Doctor’s coupé had returned for him and stood before the porte cochère .",
+    "She was still awake in the morning, when Celestine unlocked the kitchen door and came in to light the fire."
+   ],
+   "mentions": [
+    "Adèle",
+    "Celestine",
+    "Doctor Mandelet",
+    "Edna",
+    "Léonce Pontellier",
+    "Mrs. Pontellier",
+    "Robert Lebrun"
    ]
   },
   {
@@ -495,6 +1050,25 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 1476,
+   "passages": [
+    "She got it into her head that Victor was in love with Mrs. Pontellier, and he gave her evasive answers, framed so as to confirm her belief.",
+    "Mariequita ran over to Victor’s room, and returned with some towels, which she gave to Edna.",
+    "How Mademoiselle Reisz would have laughed, perhaps sneered, if she knew!"
+   ],
+   "mentions": [
+    "Adèle",
+    "Beaudelet",
+    "Doctor Mandelet",
+    "Edna",
+    "Léonce Pontellier",
+    "Mademoiselle Reisz",
+    "Margaret",
+    "Mr. Arobin",
+    "Mrs. Pontellier",
+    "Robert Lebrun",
+    "Victor Lebrun"
    ]
   },
   {
@@ -529,6 +1103,12 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 2271,
+   "passages": [
+    "People at Bellissime had grown used to her and her way, and they thought nothing of it.",
+    "La Folle gave a last despairing look around her.",
+    "Then the world that had looked red to La Folle suddenly turned black,—like that day she had seen powder and blood."
    ]
   },
   {
@@ -553,6 +1133,25 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 792,
+   "passages": [
+    "I When the war began, there stood on Côte Joyeuse an imposing mansion of red brick, shaped like the Pantheon.",
+    "Now, Léandre’s business called him frequently and upon long journeys from home, and his motherless daughter was coming to stay with her aunts at Côte Joyeuse."
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 834,
+   "passages": [
+    "II La Petite had determined upon trying to fit herself to the strange, narrow existence which she knew awaited her at Côte Joyeuse.",
+    "She said not a word, and the silence was broken only by Mam’selle Pauline’s continued sobs."
+   ],
+   "mentions": [
+    "Mam’selle Pauline",
+    "Ma’ame Pélagie"
    ]
   },
   {
@@ -573,6 +1172,29 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 1095,
+   "passages": [
+    "There is young Jérôme Lafirme playing at checkers upon the sofa with Léandre.",
+    "The sound of a cannon, shot at Sumter, has rolled across the Southern States, and its echo is heard along the whole stretch of Côte Joyeuse.",
+    "She wants to show them how a daughter of Louisiana can perish before her conquerors."
+   ],
+   "mentions": [
+    "Mam’selle Pauline",
+    "Ma’ame Pélagie"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [],
+   "words": 368,
+   "passages": [
+    "The laughter of young people was heard out under the trees, and within the house where La Petite was playing upon the piano."
+   ],
+   "mentions": [
+    "Mam’selle Pauline",
+    "Ma’ame Pélagie"
    ]
   },
   {
@@ -614,6 +1236,12 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 2147,
+   "passages": [
+    "The wonder was that he had not loved her before; for he had known her since his father brought him home from Paris, a boy of eight, after his mother died there.",
+    "“Yes, the child has grown, has changed,” said Madame Valmondé, slowly, as she replaced it beside its mother.",
+    "“As white as La Blanche’s,” he returned cruelly; and went away leaving her alone with their child."
    ]
   },
   {
@@ -634,6 +1262,15 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 1449,
+   "passages": [
+    "Then finding that Gouvernail took no manner of exception to her action, she imposed her society upon him, accompanying him in his idle strolls to the mill and walks along the batture.",
+    "“Here you are,” he went on, “taking poor Gouvernail seriously and making a commotion over him, the last thing he would desire or expect.”",
+    "Before she reached the house, Gouvernail had lighted a fresh cigar and ended his apostrophe to the night."
+   ],
+   "mentions": [
+    "Mr. Gouvernail"
    ]
   },
   {
@@ -661,6 +1298,12 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 1016,
+   "passages": [
+    "During one of the pauses between their talk of the last tea and the next reception the door opened and a young man entered whom Brantain knew quite well.",
+    "At that next reception which she and Brantain had been talking about she approached the young man with a delicious frankness of manner when she saw him there.",
+    "When they turned to retrace their steps Brantain’s face was radiant and hers was triumphant."
    ]
   },
   {
@@ -674,6 +1317,12 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 1891,
+   "passages": [
+    "The neighbors sometimes talked of certain “better days” that little Mrs. Sommers had known before she had ever thought of being Mrs. Sommers.",
+    "Mrs. Sommers selected a black pair and looked at them very long and closely.",
+    "Mrs. Sommers went to the corner and waited for the cable car."
    ]
   },
   {
@@ -687,6 +1336,12 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 963,
+   "passages": [
+    "“What’s that you got around your neck, Ned?” asked one of the men lying in the obscurity.",
+    "He dreamed that the fair Octavie brought him a letter.",
+    "But the retreat had been hurried and the vultures and the good Samaritans would have to look to the dead."
    ]
   },
   {
@@ -714,6 +1369,15 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 1182,
+   "passages": [
+    "II The peace and beauty of a spring day had descended upon the earth like a benediction.",
+    "As she sat in the old cabriolet beside the father of her dead lover, again there came to Octavie the terrible sense of loss which had assailed her so often before.",
+    "Amid the blur of green, and dimly, she saw familiar faces and heard voices as if they came from far across the fields, and Edmond was holding her."
+   ],
+   "mentions": [
+    "Edmond"
    ]
   }
  ]

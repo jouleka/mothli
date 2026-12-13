@@ -1,7 +1,7 @@
 {
  "slug": "the-hunniwell-boys-and-the-platinum-mystery",
  "rank": 264,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76521,
  "title": "The Hunniwell Boys and the Platinum Mystery",
  "author": "L. P. Wyman",
@@ -63,6 +63,28 @@
      "from": 1,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2260,
+   "passages": [
+    "“If I starve before then don’t forget that I forgive you,” Gordon told him.",
+    "“Always thinking of your tummy,” Bill laughed as he began dragging what was left of their supply of food from the plane.",
+    "“He only told you what you asked him,” Bill whispered back trying to keep from laughing."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter V",
+   "people": [],
+   "words": 2833,
+   "passages": [
+    "“Now I think we’d better go into a committee of the whole and take a look at that map again,” Rogers told them when they were finished.",
+    "“I reckon it’ll be a couple of hours before the water gets up to the rocks,” Rogers told them as they started along toward the north.",
+    "“Oh, baby,” Gordon shouted as he saw that Bill was holding up two of the precious cells."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
    ]
   },
   {
@@ -76,6 +98,50 @@
      "from": 3,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2530,
+   "passages": [
+    "But Gordon was mad and paid no attention to the warning as he came in front of the man who was standing with a look of incredulity on his face.",
+    "“Which means that one of us will have to stay right here all the time,” Rogers said.",
+    "“I reckon the sun doesn’t get in here for a very long time each day,” Gordon said glancing up."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2245,
+   "passages": [
+    "“Well, I’d rather take a walk on the top of them than down below the way things stand now,” Gordon told him.",
+    "“Well, I reckon we’ve drawn a blank so far,” Bill whispered as they stood close together on the edge of the rift.",
+    "“I’m going to fly as slow as possible and keep as near the ground as I dare,” Bill told his companion."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2418,
+   "passages": [
+    "“You win,” Gordon told him as he turned and started off in the direction indicated.",
+    "“Once more, are you going to answer my question?” the Jap asked getting up from his seat.",
+    "Again the Jap went outside and this time he was gone longer than on the previous occasions."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Jap",
+    "Rogers"
    ]
   },
   {
@@ -89,6 +155,68 @@
      "from": 6,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2618,
+   "passages": [
+    "“You follow me and don’t make any noise if you can help it,” Rogers said as he started to push his way through the dense growth.",
+    "But a few days later a man came into the store and said he was Doctor Horn from the health department.",
+    "“Which means that I’m going to stay behind,” Rogers said as he started to climb out."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Jap",
+    "Rogers"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2813,
+   "passages": [
+    "Several people had seen the Albatross before it reached the ground and, as on the former occasion, a crowd soon collected about them.",
+    "“You sent me to Molokai three months ago and you know it,” the Jap cried shaking his fist at the doctor who was now regarding him with an amused smile on his face.",
+    "“I can never repay you for what you have done for me,” the Jap told them as he shook their hands."
+   ],
+   "mentions": [
+    "Bill",
+    "Doctor Horn",
+    "Gordon",
+    "Jap",
+    "Rogers"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 3708,
+   "passages": [
+    "“Here’s hoping that no one has rifled the grub,” Gordon said as he leaped to the ground.",
+    "“A drill and a stick of dynamite would be better,” Bill said as Gordon jumped to the ground.",
+    "“I was afraid it wouldn’t work,” Rogers said a few minutes later, after Bill had turned all the power into the elevator."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2507,
+   "passages": [
+    "“Well, take it all round, I guess we got out of a bad fix rather handily,” Rogers told them.",
+    "“Well, I’ve got a hunch that your guess is right so I’m going to bed and sleep on that idea,” Gordon told them as he got to his feet.",
+    "Bill again assumed the task and Rogers looked on with amazement to see how steadily he held him."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
    ]
   },
   {
@@ -102,6 +230,17 @@
      "from": 4,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2536,
+   "passages": [
+    "Three o’clock came at last although Gordon had declared a dozen times that all their watches must have stopped.",
+    "He saw that Bill had already thrown a rope over the side and in another minute he had grasped it.",
+    "She was a very handsome girl but little more than twenty years old and had told them that her name was Laura Mann."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Rogers"
    ]
   },
   {
@@ -122,6 +261,19 @@
      "from": 11,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3039,
+   "passages": [
+    "“It won’t take us long to find out what’s what if we don’t get stopped again,” Bill told him as he flipped a cake in the pan.",
+    "“Well, it’s some consolation to know that you’re not disappointed,” Rogers said slowly.",
+    "“Hope I never fall in love,” Gordon said in an undertone but loudly enough for both of them to hear."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Jap",
+    "Rogers",
+    "Steve"
    ]
   },
   {
@@ -135,6 +287,20 @@
      "from": 10,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1037,
+   "passages": [
+    "Gordon had told him what he had told Bill during the night and he was all excitement in an instant.",
+    "“But I thought you were keen for it,” Rogers told him.",
+    "Mr. Mann asked as they rolled into the driveway shortly before six o’clock."
+   ],
+   "mentions": [
+    "Bill",
+    "Gordon",
+    "Jap",
+    "Mr. Mann",
+    "Mrs. Mann",
+    "Rogers"
    ]
   }
  ]

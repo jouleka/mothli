@@ -1,7 +1,7 @@
 {
  "slug": "the-sea-gull",
  "rank": 243,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1754,
  "title": "The Sea-gull",
  "author": "Anton Pavlovich Chekhov",
@@ -140,6 +140,65 @@
      "from": 1,
      "from_label": "Act I"
     }
+   ],
+   "words": 5313,
+   "passages": [
+    "Yes, she is furious because Nina is going to have a success on this little stage.",
+    "As for his stories, they are—how shall I put it?—pleasing, full of talent, but if you have read Tolstoi or Zola you somehow don’t enjoy Trigorin.",
+    "When the girl spoke of her solitude and the Devil’s eyes gleamed across the lake, I felt my hands shaking with excitement."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act II",
+   "people": [],
+   "words": 4207,
+   "passages": [
+    "Father and stepmother have gone away to Tver, and we are free for three whole days!",
+    "Your husband deserves to be thrown out of here neck and crop, but it will all end by this old granny Sorin and his sister asking the man’s pardon.",
+    "Day and night I am held in the grip of one besetting thought, to write, write, write!"
+   ],
+   "mentions": [
+    "Arkadina",
+    "Nina",
+    "Sorin",
+    "Trigorin"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act III",
+   "people": [],
+   "words": 3880,
+   "passages": [
+    "Yet I am courageous; I have decided to tear this love of mine out of my heart by the roots.",
+    "Nevertheless, when he has been told that I wish to challenge him to a duel his nobility does not prevent him from playing the coward.",
+    "Would you be kind enough, madam, to remember to inquire for me where Suzdaltzeff the actor is now?"
+   ],
+   "mentions": [
+    "Masha",
+    "Medviedenko",
+    "Nina",
+    "Paulina",
+    "Trigorin"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act IV",
+   "people": [],
+   "words": 5450,
+   "passages": [
+    "There is a Turkish divan near the door on the left, and shelves full of books stand against the walls.",
+    "As far as I can make out from what I have heard, Nina’s domestic life has not been altogether a success.",
+    "You told me to have the sea-gull stuffed that Mr. Constantine killed some time ago."
+   ],
+   "mentions": [
+    "Arkadina",
+    "Masha",
+    "Nina",
+    "Sorin",
+    "Trigorin"
    ]
   }
  ]

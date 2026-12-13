@@ -1,7 +1,7 @@
 {
  "slug": "the-odyssey",
  "rank": 20,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1727,
  "title": "The Odyssey: Rendered into English Prose for the Use of Those Who Cannot Read the Original",
  "author": "Homer",
@@ -106,6 +106,12 @@
      "from": 1,
      "from_label": "Book I"
     }
+   ],
+   "words": 4130,
+   "passages": [
+    "Thus brooding as he sat among them, he caught sight of Minerva and went straight to the gate, for he was vexed that a stranger should be kept waiting for admittance.",
+    "You are indeed wonderfully like him about the head and eyes, for we were close friends before he set sail for Troy where the flower of all the Argives went also.",
+    "Phemius was still singing, and his hearers sat rapt in silence as he told the sad tale of the return from Troy, and the ills Minerva had laid upon the Achaeans."
    ]
   },
   {
@@ -140,6 +146,17 @@
      "from": 2,
      "from_label": "Book II"
     }
+   ],
+   "words": 4205,
+   "passages": [
+    "He stood in the middle of the assembly and the good herald Pisenor brought him his staff.",
+    "As he spoke Jove sent two eagles from the top of the mountain, and they flew on and on with the wind, sailing side by side in their own lordly flight.",
+    "She went also to Noemon son of Phronius, and asked him to let her have a ship—which he was very ready to do."
+   ],
+   "mentions": [
+    "Minerva",
+    "Penelope",
+    "Telemachus"
    ]
   },
   {
@@ -181,6 +198,20 @@
      "from": 3,
      "from_label": "Book III"
     }
+   ],
+   "words": 4714,
+   "passages": [
+    "She then went quickly on, and Telemachus followed in her steps till they reached the place where the guilds of the Pylian people were assembled.",
+    "Here he divided his fleet and took the one half towards Crete where the Cydonians dwell round about the waters of the river Iardanus.",
+    "As soon as they had had enough to eat and drink Nestor said, “Sons, put Telemachus’s horses to the chariot that he may start at once.”"
+   ],
+   "mentions": [
+    "Aegisthus",
+    "Agamemnon",
+    "Minerva",
+    "Neptune",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -264,6 +295,28 @@
      "from": 4,
      "from_label": "Book IV"
     }
+   ],
+   "words": 8060,
+   "passages": [
+    "When the servants had washed them and anointed them with oil, they brought them woollen cloaks and shirts, and the two took their seats by the side of Menelaus.",
+    "Then he sent his chariots and horsemen to Agamemnon, and invited him to the feast, but he meant foul play.",
+    "Phaedimus, king of the Sidonians, gave it me in the course of a visit which I paid him when I returned thither on my homeward journey."
+   ],
+   "mentions": [
+    "Aegisthus",
+    "Agamemnon",
+    "Antinous",
+    "Atreus",
+    "Calypso",
+    "Icarius",
+    "Menelaus",
+    "Minerva",
+    "Neptune",
+    "Nestor",
+    "Penelope",
+    "Pisistratus",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -314,6 +367,24 @@
      "from": 3,
      "from_label": "Book III"
     }
+   ],
+   "words": 4671,
+   "passages": [
+    "Thereon Minerva began to tell them of the many sufferings of Ulysses, for she pitied him away there in the house of the nymph Calypso.",
+    "Meanwhile Calypso came back with some augers, so he bored holes with them and fitted the timbers together with bolts and rivets.",
+    "Seeing in what great distress Ulysses now was, she had compassion upon him, and, rising like a sea-gull from the waves, took her seat upon the raft."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Atreus",
+    "Calypso",
+    "Ethiopians",
+    "Laertes",
+    "Minerva",
+    "Neptune",
+    "Penelope",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -336,6 +407,19 @@
      "from": 6,
      "from_label": "Book VI"
     }
+   ],
+   "words": 3437,
+   "passages": [
+    "She went straight to the beautifully decorated bedroom in which there slept a girl who was as lovely as a goddess, Nausicaa, daughter to King Alcinous.",
+    "When they had done dinner they threw off the veils that covered their heads and began to play at ball, while Nausicaa sang for them.",
+    "They did as they were told, and set food before Ulysses, who ate and drank ravenously, for it was long since he had had food of any kind."
+   ],
+   "mentions": [
+    "Diana",
+    "Minerva",
+    "Neptune",
+    "Phaeacians",
+    "Ulysses"
    ]
   },
   {
@@ -358,6 +442,24 @@
      "from": 7,
      "from_label": "Book VII"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "Presently Ulysses got up to go towards the town; and Minerva shed a thick mist all round him to hide him in case any of the proud Phaeacians who met him should be rude to him, or ask him who he was.",
+    "So here Ulysses stood for a while and looked about him, but when he had looked long enough he crossed the threshold and went within the precincts of the house.",
+    "Fortune, however, brought me to her hearth all desolate and alone, for Jove struck my ship with his thunderbolts, and broke it up in mid-ocean."
+   ],
+   "mentions": [
+    "Atlas",
+    "Calypso",
+    "Father Jove",
+    "King Alcinous",
+    "Mercury",
+    "Minerva",
+    "Nausicaa",
+    "Neptune",
+    "Phaeacians",
+    "Ulysses"
    ]
   },
   {
@@ -408,6 +510,29 @@
      "from": 8,
      "from_label": "Book VIII"
     }
+   ],
+   "words": 5599,
+   "passages": [
+    "This stranger, whoever he may be, has found his way to my house from somewhere or other either East or West.",
+    "This in fact was how Eurytus came prematurely by his end, for Apollo was angry with him and killed him because he challenged him as an archer.",
+    "When Ulysses heard this he put the lid on the chest and made it fast with a bond that Circe had taught him."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Agamemnon",
+    "Calypso",
+    "Danaans",
+    "Father Jove",
+    "King Alcinous",
+    "Menelaus",
+    "Mercury",
+    "Minerva",
+    "Nausicaa",
+    "Neptune",
+    "Phaeacians",
+    "Queen Arete",
+    "Ulysses",
+    "Venus"
    ]
   },
   {
@@ -449,6 +574,22 @@
      "from": 9,
      "from_label": "Book IX"
     }
+   ],
+   "words": 5809,
+   "passages": [
+    "Now, however, I will tell you of the many hazardous adventures which by Jove’s will I met with on my return from Troy.",
+    "We are the people of Agamemnon, son of Atreus, who has won infinite renown throughout the whole world, by sacking so great a city and killing so many people.",
+    "Then, when I had got as far out as my voice would reach, I began to jeer at the Cyclops."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Agamemnon",
+    "Atreus",
+    "Calypso",
+    "King Alcinous",
+    "Laertes",
+    "Neptune",
+    "Ulysses"
    ]
   },
   {
@@ -476,6 +617,19 @@
      "from": 10,
      "from_label": "Book X"
     }
+   ],
+   "words": 5689,
+   "passages": [
+    "The West wind which was fair for us did he alone let blow as it chose; but it all came to nothing, for we were lost through our own folly.",
+    "When the child of morning, rosy-fingered Dawn, appeared, I called a council and said, ‘My friends, we are in very great difficulties; listen therefore to me.",
+    "‘Sir,’ said the affectionate creatures, ‘we are as glad to see you back as though we had got safe home to Ithaca; but tell us all about the fate of our comrades.’"
+   ],
+   "mentions": [
+    "Achaeans",
+    "Laertes",
+    "Mercury",
+    "Polyphemus",
+    "Ulysses"
    ]
   },
   {
@@ -518,18 +672,18 @@
      "from_label": "Book XI"
     },
     {
-     "name": "Echeneus",
-     "also": [],
-     "line": "Then he sat down on the hearth among the ashes and they all held their peace, till presently the old hero Echeneus, who was an excellent speaker and an elder among the Phaeacians, plainly and in all honesty addressed them thus:",
-     "from": 7,
-     "from_label": "Book VII"
-    },
-    {
      "name": "Neoptolemus",
      "also": [],
      "line": "They say the Myrmidons returned home safely under Achilles’ son Neoptolemus; so also did the valiant son of Poias, Philoctetes.",
      "from": 3,
      "from_label": "Book III"
+    },
+    {
+     "name": "Echeneus",
+     "also": [],
+     "line": "Then he sat down on the hearth among the ashes and they all held their peace, till presently the old hero Echeneus, who was an excellent speaker and an elder among the Phaeacians, plainly and in all honesty addressed them thus:",
+     "from": 7,
+     "from_label": "Book VII"
     },
     {
      "name": "Amphitryon",
@@ -545,6 +699,38 @@
      "from": 11,
      "from_label": "Book XI"
     }
+   ],
+   "words": 6026,
+   "passages": [
+    "When we got there we beached the ship, took the sheep out of her, and went along by the waters of Oceanus till we came to the place of which Circe had told us.",
+    "‘How did you come by your death,’ said I, ‘King Agamemnon?",
+    "We left her a young bride with an infant at her breast when we set out for Troy."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Aegisthus",
+    "Agamemnon",
+    "Antilochus",
+    "Atreus",
+    "Circe",
+    "Danaans",
+    "Diana",
+    "Eurylochus",
+    "King Alcinous",
+    "King Priam",
+    "Laertes",
+    "Mars",
+    "Menelaus",
+    "Mercury",
+    "Minerva",
+    "Myrmidons",
+    "Neptune",
+    "Nestor",
+    "Penelope",
+    "Phaeacians",
+    "Queen Arete",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -558,6 +744,49 @@
      "from": 12,
      "from_label": "Book XII"
     }
+   ],
+   "words": 4598,
+   "passages": [
+    "Then Circe took me by the hand and bade me be seated away from the others, while she reclined by my side and asked me all about our adventures.",
+    "When we had got within earshot of the land, and the ship was going at a good rate, the Sirens saw that we were getting in shore and began with their singing.",
+    "Then I remembered what the blind Theban prophet Teiresias had told me, and how carefully Aeaean Circe had warned me to shun the island of the blessed sun-god."
+   ],
+   "mentions": [
+    "Calypso",
+    "Circe",
+    "Eurylochus",
+    "Father Jove",
+    "Mercury",
+    "Neptune",
+    "Ulysses"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Book XIII",
+   "people": [],
+   "words": 4210,
+   "passages": [
+    "Thus did he speak, and they all held their peace throughout the covered cloister, enthralled by the charm of his story, till presently Alcinous began to speak.",
+    "Then they took out the presents which Minerva had persuaded the Phaeacians to give him when he was setting out on his voyage homewards.",
+    "When the pair had thus laid their plans they parted, and the goddess went straight to Lacedaemon to fetch Telemachus."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Agamemnon",
+    "Demodocus",
+    "Father Jove",
+    "King Alcinous",
+    "King Priam",
+    "Laertes",
+    "Menelaus",
+    "Minerva",
+    "Neptune",
+    "Penelope",
+    "Phaeacians",
+    "Queen Arete",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -585,6 +814,25 @@
      "from": 14,
      "from_label": "Book XIV"
     }
+   ],
+   "words": 5378,
+   "passages": [
+    "The swineherd then mixed wine in a bowl of ivy-wood, and taking a seat opposite Ulysses told him to begin.",
+    "Before the Achaeans went to Troy, nine times was I in command of men and ships on foreign service, and I amassed much wealth.",
+    "He said Ulysses would return in the following summer or autumn with his men, and that he would bring back much wealth."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Agamemnon",
+    "King Priam",
+    "Laertes",
+    "Mars",
+    "Menelaus",
+    "Mercury",
+    "Minerva",
+    "Penelope",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -599,18 +847,18 @@
      "from_label": "Book IV"
     },
     {
-     "name": "Megapenthes",
-     "also": [],
-     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
-     "from": 4,
-     "from_label": "Book IV"
-    },
-    {
      "name": "Theoclymenus",
      "also": [],
      "line": "His son, Theoclymenus, it was who now came up to Telemachus as he was making drink-offerings and praying in his ship.",
      "from": 15,
      "from_label": "Book XV"
+    },
+    {
+     "name": "Megapenthes",
+     "also": [],
+     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
+     "from": 4,
+     "from_label": "Book IV"
     },
     {
      "name": "Melampus",
@@ -633,6 +881,30 @@
      "from": 15,
      "from_label": "Book XV"
     }
+   ],
+   "words": 5411,
+   "passages": [
+    "But Minerva went to the fair city of Lacedaemon to tell Ulysses’ son that he was to return at once.",
+    "Then they reached Pherae, where Diocles lived who was son of Ortilochus, the son of Alpheus.",
+    "When, however, we both grew up, they sent Ctimene to Same and received a splendid dowry for her."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Antiphates",
+    "Diana",
+    "Eumaeus",
+    "Eurymachus",
+    "King Vulcan",
+    "Laertes",
+    "Menelaus",
+    "Mercury",
+    "Minerva",
+    "Neleus",
+    "Nestor",
+    "Penelope",
+    "Pisistratus",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -646,6 +918,28 @@
      "from": 14,
      "from_label": "Book XIV"
     }
+   ],
+   "words": 4542,
+   "passages": [
+    "Meanwhile Ulysses and the swineherd had lit a fire in the hut and were were getting breakfast ready at daybreak, for they had sent the men out with the pigs.",
+    "They took me over the sea while I was fast asleep, and landed me in Ithaca, after giving me many presents in bronze, gold, and raiment.",
+    "Thus did they converse, and meanwhile the ship which had brought Telemachus and his crew from Pylos had reached the town of Ithaca."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Antinous",
+    "Eumaeus",
+    "Eurymachus",
+    "Icarius",
+    "Laertes",
+    "Medon",
+    "Mercury",
+    "Minerva",
+    "Penelope",
+    "Phaeacians",
+    "Polybus",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -694,19 +988,41 @@
      "from": 17,
      "from_label": "Book XVII"
     }
+   ],
+   "words": 5849,
+   "passages": [
+    "Penelope came out of her room looking like Diana or Venus, and wept as she flung her arms about her son.",
+    "When he saw Eumaeus and Ulysses he reviled them with outrageous and unseemly language, which made Ulysses very angry.",
+    "But Telemachus said, “Hush, do not answer him; Antinous has the bitterest tongue of all the suitors, and he makes the others worse.”"
+   ],
+   "mentions": [
+    "Achaeans",
+    "Antinous",
+    "Atreus",
+    "Calypso",
+    "Diana",
+    "Eumaeus",
+    "Euryclea",
+    "Eurymachus",
+    "Halitherses",
+    "Medon",
+    "Menelaus",
+    "Minerva",
+    "Minos",
+    "Nestor",
+    "Penelope",
+    "Phemius",
+    "Telemachus",
+    "Theoclymenus",
+    "Thesprotians",
+    "Ulysses",
+    "Venus"
    ]
   },
   {
    "chapter": 18,
    "label": "Book XVIII",
    "people": [
-    {
-     "name": "Eurynome",
-     "also": [],
-     "line": "“My dear child,” answered Eurynome, “all that you have said is true, go and tell your son about it, but first wash yourself and anoint your face.",
-     "from": 18,
-     "from_label": "Book XVIII"
-    },
     {
      "name": "Irus",
      "also": [],
@@ -722,6 +1038,13 @@
      "from_label": "Book XVI"
     },
     {
+     "name": "Eurynome",
+     "also": [],
+     "line": "“My dear child,” answered Eurynome, “all that you have said is true, go and tell your son about it, but first wash yourself and anoint your face.",
+     "from": 18,
+     "from_label": "Book XVIII"
+    },
+    {
      "name": "Nisus",
      "also": [],
      "line": "He was the son of Nisus, who was son to king Aretias, and he was foremost among all the suitors from the wheat-growing and well grassed island of Dulichium; his conversation, moreover, was more agreeable to Penelope than that of any of the…",
@@ -735,6 +1058,28 @@
      "from": 18,
      "from_label": "Book XVIII"
     }
+   ],
+   "words": 4152,
+   "passages": [
+    "Now there came a certain common tramp who used to go begging all over the city of Ithaca, and was notorious as an incorrigible glutton and drunkard.",
+    "When Minerva had done all this she went away, whereon the maids came in from the women’s room and woke Penelope with the sound of their talking.",
+    "The maids looked at one another and laughed, while pretty Melantho began to gibe at him contemptuously."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Antinous",
+    "Argos",
+    "Diana",
+    "Dolius",
+    "Eurymachus",
+    "Father Jove",
+    "Icarius",
+    "Minerva",
+    "Penelope",
+    "Polybus",
+    "Telemachus",
+    "Ulysses",
+    "Venus"
    ]
   },
   {
@@ -762,6 +1107,60 @@
      "from": 18,
      "from_label": "Book XVIII"
     }
+   ],
+   "words": 6008,
+   "passages": [
+    "Ulysses was left in the cloister, pondering on the means whereby with Minerva’s help he might be able to kill the suitors.",
+    "“Those who have seen us both,” answered Ulysses, “have always said we were wonderfully like each other, and now you have noticed it too.”",
+    "It happened once that Autolycus had gone to Ithaca and had found the child of his daughter just born."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Diana",
+    "Euryclea",
+    "Eurynome",
+    "Icarius",
+    "Laertes",
+    "Mercury",
+    "Minerva",
+    "Minos",
+    "Penelope",
+    "Phaeacians",
+    "Telemachus",
+    "Thesprotians",
+    "Ulysses",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Book XX",
+   "people": [],
+   "words": 3830,
+   "passages": [
+    "The daughters of Pandareus lost their father and mother, for the gods killed them, so they were left orphans.",
+    "“May heaven,” answered Ulysses, “requite to them the wickedness with which they deal high-handedly in another man’s house without any sense of shame.”",
+    "On this Amphinomus said, “My friends, this plot of ours to murder Telemachus will not succeed; let us go to dinner instead.”"
+   ],
+   "mentions": [
+    "Achaeans",
+    "Amphinomus",
+    "Antinous",
+    "Diana",
+    "Eumaeus",
+    "Euryclea",
+    "Eurymachus",
+    "Eurynome",
+    "Father Jove",
+    "Icarius",
+    "Melanthius",
+    "Minerva",
+    "Penelope",
+    "Piraeus",
+    "Telemachus",
+    "Theoclymenus",
+    "Ulysses",
+    "Venus"
    ]
   },
   {
@@ -782,6 +1181,28 @@
      "from": 15,
      "from_label": "Book XV"
     }
+   ],
+   "words": 4244,
+   "passages": [
+    "In quest of these Ulysses took a long journey while still quite young, for his father and the other chieftains sent him on a mission to recover them.",
+    "Then the swineherd and the stockman left the cloisters together, and Ulysses followed them.",
+    "Then going upstairs with her handmaids into her room, she mourned her dear husband till Minerva sent sweet sleep over her eyelids."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Antinous",
+    "Argos",
+    "Autolycus",
+    "Echetus",
+    "Eumaeus",
+    "Euryclea",
+    "Eurymachus",
+    "Father Jove",
+    "Melanthius",
+    "Minerva",
+    "Penelope",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -802,6 +1223,31 @@
      "from": 22,
      "from_label": "Book XXII"
     }
+   ],
+   "words": 4557,
+   "passages": [
+    "Thus they spoke, for they thought that he had killed Antinous by mistake, and did not perceive that death was hanging over the head of every one of them.",
+    "He saw the greatness of the danger, and said to Telemachus, “Some one of the women inside is helping the suitors against us, or it may be Melanthius.”",
+    "The pair went into the outer court as fast as they could, and sat down by Jove’s great altar, looking fearfully round, and still expecting that they would be killed."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Amphinomus",
+    "Antinous",
+    "Dolius",
+    "Eumaeus",
+    "Euryclea",
+    "Eurymachus",
+    "King Priam",
+    "Laertes",
+    "Medon",
+    "Melanthius",
+    "Minerva",
+    "Penelope",
+    "Phemius",
+    "Polybus",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -822,6 +1268,31 @@
      "from": 10,
      "from_label": "Book X"
     }
+   ],
+   "words": 3692,
+   "passages": [
+    "Then I found Ulysses standing over the corpses that were lying on the ground all round him, one on top of the other.",
+    "Then Phemius took his lyre and set them all longing for sweet song and stately dance.",
+    "And Penelope said, “If the gods are going to vouchsafe you a happier time in your old age, you may hope then to have some respite from misfortune.”"
+   ],
+   "mentions": [
+    "Achaeans",
+    "Calypso",
+    "Cicons",
+    "Circe",
+    "Eumaeus",
+    "Euryclea",
+    "Eurynome",
+    "King Vulcan",
+    "Lotus-eaters",
+    "Minerva",
+    "Neptune",
+    "Penelope",
+    "Phaeacians",
+    "Phemius",
+    "Sirens",
+    "Telemachus",
+    "Ulysses"
    ]
   },
   {
@@ -843,42 +1314,49 @@
      "from_label": "Book III"
     },
     {
-     "name": "Hermione",
-     "also": [],
-     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
-     "from": 4,
-     "from_label": "Book IV"
-    },
-    {
      "name": "Amphimedon",
      "also": [],
      "line": "The ghost of Agamemnon recognised Amphimedon son of Melaneus, who lived in Ithaca and had been his host, so it began to talk to him.",
      "from": 24,
      "from_label": "Book XXIV"
-    },
-    {
-     "name": "Mr. Andrew Lang",
-     "also": [
-      "Mr. Lang"
-     ],
-     "line": "I have been unable to find grounds for asserting that B.C. 1000 there was any commerce between the Mediterranean and the “Far North,” but I shall be very ready to learn if Mr. Lang will enlighten me.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Lord Grimthorpe",
-     "also": [],
-     "line": "[178] [ Lord Grimthorpe, whose understanding does not lend itself to easy imposition, has been good enough to write to me about my conviction that the “Odyssey” was written by a woman, and to send me remarks upon the gross absurdity of the…",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Dr. Orsi",
-     "also": [],
-     "line": "Modern excavations establish the existence of two and only two pre-Dorian communities at Syracuse; they were, so Dr. Orsi informed me, at Plemmirio and Cozzo Pantano.",
-     "from": 24,
-     "from_label": "Book XXIV"
     }
+   ],
+   "words": 5185,
+   "passages": [
+    "We fought the whole of the livelong day, nor should we ever have left off if Jove had not sent a hurricane to stay us.",
+    "Meanwhile Ulysses and the others passed out of the town and soon reached the fair and well-tilled farm of Laertes, which he had reclaimed with infinite labour.",
+    "They then met angrily in the place of assembly, and when they were got together Eupeithes rose to speak."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Aegisthus",
+    "Agamemnon",
+    "Ajax",
+    "Antilochus",
+    "Antinous",
+    "Argos",
+    "Atreus",
+    "Autolycus",
+    "Danaans",
+    "Dolius",
+    "Elis",
+    "Eumaeus",
+    "Father Jove",
+    "Halitherses",
+    "Icarius",
+    "King Vulcan",
+    "Laertes",
+    "Medon",
+    "Menelaus",
+    "Mercury",
+    "Minerva",
+    "Neptune",
+    "Nestor",
+    "Peleus",
+    "Penelope",
+    "Phemius",
+    "Telemachus",
+    "Ulysses"
    ]
   }
  ]

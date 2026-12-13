@@ -1,7 +1,7 @@
 {
  "slug": "the-thing-in-the-woods",
  "rank": 273,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76059,
  "title": "The Thing in the Woods",
  "author": "Harper Williams",
@@ -85,6 +85,12 @@
      "from": 1,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4443,
+   "passages": [
+    "Mrs. Searle had evidently been interrupted in her morning tidying, and she came back, duster in hand, as I stood there.",
+    "\"They are interesting,\" said Lessing drily.",
+    "He had been found on a stretch of road a few miles beyond Coopersville by a farmer taking an early load of milk to the Coopersville creamery."
    ]
   },
   {
@@ -105,6 +111,31 @@
      "from": 2,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1584,
+   "passages": [
+    "Dinner was laid on a small round table near the window, and Mary Lessing came in from the kitchen with uprolled sleeves and a big apron tied about her.",
+    "Before I could answer Mary Lessing came in with the coffee-cups, and the subject was dropped.",
+    "We walked leisurely, smoking, as far as the crossroad at the top of Dutchman's Hill."
+   ],
+   "mentions": [
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Miss Lessing"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3365,
+   "passages": [
+    "Instead, it was Lessing who came a day or two later to see me.",
+    "But there would be time to contribute my data presently, after Lessing had told me all that he knew.",
+    "It was said to have been seen before Lincoln's assassination, before the Spanish-American War, and before the assassination of President McKinley."
+   ],
+   "mentions": [
+    "Doctor Lennox"
    ]
   },
   {
@@ -127,6 +158,18 @@
      "from": 4,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3821,
+   "passages": [
+    "Even if Lennox came back at the time agreed upon, I had still another six weeks before me, and in six weeks a good deal might happen.",
+    "On Herrick's mantelshelf, in his shabby comfortable room at the settlement, there had stood always a photograph in a silver frame.",
+    "We looked at one another, and Mary laughed, a little nervously on the stillness."
+   ],
+   "mentions": [
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Miss Lessing",
+    "Mrs. Searle"
    ]
   },
   {
@@ -140,6 +183,16 @@
      "from": 1,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2233,
+   "passages": [
+    "Mary Lessing had asked me, on our homeward walk, not to mention the cut railing to her brother, and I had not done so.",
+    "He was attacked actually in the woods or at the edge of them, and he ran the twenty feet to where his body was found.",
+    "There was a moment's silence in the room, while I looked at Lessing and he looked at me."
+   ],
+   "mentions": [
+    "Mary Lessing",
+    "Mrs. Lessing"
    ]
   },
   {
@@ -162,6 +215,16 @@
      "from": 6,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1812,
+   "passages": [
+    "The weather lifted on Friday night, and by Saturday morning the roads were passable.",
+    "His daughter was inside, getting supper, and the new baby lay in a ramshackle baby-coach near Paddy's elbow.",
+    "He had a bad streak in him, Jake, an' it was the devil took him in the end."
+   ],
+   "mentions": [
+    "Aaron",
+    "Mary Lessing"
    ]
   },
   {
@@ -191,6 +254,18 @@
      "from": 7,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1843,
+   "passages": [
+    "It did me good to see Herrick's cheery face on the platform, and to feel the hand-grip he gave me.",
+    "Yesterday, as I have said, was rainy, and Rebecca had expected her sweetheart at the house.",
+    "When it was over, and she lay back on the pillows, still sobbing exhaustedly, I took Mrs. Sliefer aside."
+   ],
+   "mentions": [
+    "Aaron",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mrs. Searle"
    ]
   },
   {
@@ -206,6 +281,41 @@
      "from": 8,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1466,
+   "passages": [
+    "\"I'm afraid I don't know much about the flora round here,\" I said, \"but I imagine Mr. Crowfoot will find a good deal to interest him.\"",
+    "\"A queer chicken!\" said Herrick as we watched his jerky little figure disappear down the road.",
+    "Like the Irishman, we each thought we were someone else and when we met it was neither of us!"
+   ],
+   "mentions": [
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Mister Menning",
+    "Mr. Sliefer",
+    "Mrs. Sliefer",
+    "Rebecca"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2078,
+   "passages": [
+    "We took the road past Sliefer's, and it is to be admitted that I made no effort to hurry.",
+    "There was the usual group of loafers gathered on the porch of Haskell's grocery store when we reached the village.",
+    "\"I dare say he's really quite a simple and kind-hearted man,\" said Mary, with no other purpose, I felt sure, than to irritate me."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mr. Sliefer",
+    "Rebecca"
    ]
   },
   {
@@ -219,6 +329,21 @@
      "from": 10,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2108,
+   "passages": [
+    "She brought a letter for Herrick which had come by the afternoon mail.",
+    "\"He takes other mild exercise,\" said Mary, her mouth curving in sudden recollection.",
+    "Our fooling had brought us to a pause at the beginning of the little plank bridge, and Herrick, leaning against the rail, had employed the interval in making a cigarette."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Haverill",
+    "Mary Lessing",
+    "Miss Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mrs. Searle"
    ]
   },
   {
@@ -239,6 +364,23 @@
      "from": 11,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3200,
+   "passages": [
+    "\"Compound fracture and a broken collar-bone,\" said Crowfoot in his precise tones, oddly precise even in this moment.",
+    "They had taken one of the stable doors off its hinges, and Herrick and the farmer carried it between them while Crowfoot walked ahead with the lantern.",
+    "\"Have you any idea,\" asked Herrick, \"what Freeman wanted to see you about tonight?\""
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Haverill",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mr. Sliefer",
+    "Mrs. Searle",
+    "Mrs. Sliefer",
+    "Rebecca"
    ]
   },
   {
@@ -259,6 +401,23 @@
      "from": 12,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1929,
+   "passages": [
+    "An alder bush on the left side, overhanging the timbered edge of the pool, was partly broken, indicating the point of Freeman's fall.",
+    "Mrs. Searle went to bed always at ten, and I had the impression of having slept already for several hours.",
+    "Bring that revolver with you and don't wake the house, and don't for God's sake stand wasting any more time!"
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Freeman",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mrs. Searle",
+    "Rebecca"
    ]
   },
   {
@@ -286,6 +445,25 @@
      "from": 13,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2067,
+   "passages": [
+    "Just before we came to Dutchman's Hill Lennox said a word to the chauffeur, and he paused to extinguish the two headlights.",
+    "\"It's Menning's place,\" said Lennox as we came up.",
+    "Mary Lessing was on the porch, and while the others went indoors I stayed outside to smoke a cigarette in the open air and watch the road in case Jackson turned up."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Haverill",
+    "Doctor Lennox",
+    "Freeman",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mr. Keary",
+    "Mr. Lessing",
+    "Mr. Sliefer",
+    "Rebecca"
    ]
   },
   {
@@ -299,6 +477,23 @@
      "from": 1,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3379,
+   "passages": [
+    "He occupied himself in the huckstering business, and took the wagon round in turn with Aaron, week and week about.",
+    "The farmer who found the body identified it as that of a huckster named Menning who had called upon him the week before.",
+    "He disappeared when Freeman fell, but in a paroxysm of rage and fear came back and tried to pull the gate open on us while we were both down there."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Lennox",
+    "Freeman",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mr. Herrick",
+    "Mr. Lessing",
+    "Mrs. Searle",
+    "Rebecca"
    ]
   },
   {
@@ -326,6 +521,28 @@
      "from": 15,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4851,
+   "passages": [
+    "What had Herrick meant by his insistence upon the silver button and those queer footprints by the cedar where Aaron had met his death?",
+    "\"And it doesn't explain another thing, either,\" said Mary, breaking in for the first time.",
+    "We had passed the mill and were just turning into the little path that would bring us to the road near the bungalow, when Lessing met us."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Lennox",
+    "Freeman",
+    "Jakey",
+    "Mary Lessing",
+    "Miss Lessing",
+    "Mister Menning",
+    "Mr. Crowfoot",
+    "Mr. Sliefer",
+    "Mrs. Lessing",
+    "Mrs. Searle",
+    "Mrs. Sliefer",
+    "Paddy",
+    "Rebecca"
    ]
   },
   {
@@ -339,6 +556,63 @@
      "from": 16,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4241,
+   "passages": [
+    "While we were lingering over our coffee I remembered what Mary had said that morning, and asked him point-blank about it.",
+    "When he came back, still vigorously towelling his face, Lennox had already mixed him a drink at the sideboard.",
+    "It was near the identical spot where we had missed the dog before, when he broke away from us on our way down, just before we saw Menning's mother."
+   ],
+   "mentions": [
+    "Aaron",
+    "Doctor Lennox",
+    "Freeman",
+    "Jakey",
+    "Mary Lessing",
+    "Mister Menning",
+    "Mrs. Searle",
+    "Rebecca"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 4294,
+   "passages": [
+    "It was decided to take Lessing straightway to the doctor's house, where he could be better looked after than in the bungalow.",
+    "After a little while Spot came back, breaking cover near the back of the mill, and returned to us, uneasiness and perplexity in every line of his taut body.",
+    "Again that queer look flitted across Herrick's face, but he said nothing, only fell in silently beside me as we followed Sliefer into the path."
+   ],
+   "mentions": [
+    "Dick",
+    "Doctor Lennox",
+    "Mary Lessing",
+    "Miss Lessing",
+    "Mister Menning",
+    "Mr. Sliefer"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2067,
+   "passages": [
+    "On a small broken rocker in the middle of the floor, Mrs. Menning sat huddled, swaying to and fro, with the low crooning mutter we had heard from outside.",
+    "And then Leo found me, I heard him barking and she tried to drive him away, but he wouldn't go.",
+    "Remember also what Lennox said about the strong persistence of type in both sons, although of different paternity."
+   ],
+   "mentions": [
+    "Aaron",
+    "Dick",
+    "Doctor Lennox",
+    "Jakey",
+    "Mary Lessing",
+    "Miss Lessing",
+    "Mister Menning",
+    "Mr. Sliefer",
+    "Mrs. Menning"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "ann-veronica",
  "rank": 149,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 524,
  "title": "Ann Veronica: A Modern Love Story",
  "author": "H. G. Wells",
@@ -11,7 +11,7 @@
  ],
  "minutes": 396,
  "short": "Ann Veronica",
- "chapters": 123,
+ "chapters": 107,
  "cover": true,
  "authors": [
   {
@@ -36,6 +36,16 @@
   "Romance"
  ],
  "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 868,
+   "passages": [
+    "Then he hovered undecidedly for some seconds with his hands in his pockets and his mouth puckered to a whistle before he turned to go home by the Avenue.",
+    "Behind the Avenue was a little hill, and an iron-fenced path went over the crest of this to a stile under an elm-tree, and forked there, with one branch going back into the Avenue again."
+   ]
+  },
   {
    "chapter": 2,
    "label": "Chapter 2",
@@ -68,6 +78,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1407,
+   "passages": [
+    "Ann Veronica Stanley was twenty-one and a half years old.",
+    "Nevertheless, Ann Veronica found it a difficult matter not to think of these things.",
+    "He had one son, who had been co-educated, and three daughters with peculiarly jolly red hair that Ann Veronica found adorable."
    ]
   },
   {
@@ -81,6 +97,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1402,
+   "passages": [
+    "The City worried him a good deal, and what energy he had left over he spent partly in golf, a game he treated very seriously, and partly in the practices of microscopic petrography.",
+    "One was in the Indian Civil Service and one in the rapidly developing motor business.",
+    "There one comes to a relationship that Mr. Stanley had never thought out."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Vee"
    ]
   },
   {
@@ -101,6 +127,17 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1068,
+   "passages": [
+    "He was arrested for a moment by an indistinct picture of Veronica reading this last sentence.",
+    "It is not, my dear Veronica, that I think there is any harm in you; there is not.",
+    "Mr. Stanley took the letter and stood with it in his hand thoughtfully for a time."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Stanley",
+    "Vee"
    ]
   },
   {
@@ -128,6 +165,18 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1350,
+   "passages": [
+    "He was not due from the City until about six, and so she went and played Badminton with the Widgett girls until dinner-time.",
+    "“Stuffy these trees make the Avenue,” said Mr. Stanley as they drew alongside, to account for his own ruffled and heated expression.",
+    "For a time he heard no more, and stared with stony eyes at a Book-War proclamation in leaded type that filled half a column of the Times that day."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Mr. Stanley",
+    "Vee"
    ]
   },
   {
@@ -141,6 +190,31 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 896,
+   "passages": [
+    "“Curious case,” said Ogilvy, buttering his bread and cutting it up in a way he had.",
+    "Went up to Somerset House to examine the will before he did it.",
+    "“This girl—she’s really a very charming, frank person—had had her imagination fired, so she told me, by a school performance of Romeo and Juliet.”"
+   ],
+   "mentions": [
+    "Mr. Stanley"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1745,
+   "passages": [
+    "When Ann Veronica came into the study she found every evidence of a carefully foreseen grouping about the gas fire.",
+    "Ann Veronica tried to keep hold of a complicated situation and not lose her head.",
+    "And a time will come, Veronica, mark my words, a time will come when you will bless me for my firmness to-night."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Stanley",
+    "Vee"
    ]
   },
   {
@@ -182,6 +256,30 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2063,
+   "passages": [
+    "“Are you coming to the Fadden Dance, Ann Veronica?” asked Constance Widgett.",
+    "“There’s art,” said Ann Veronica, “and writing.”",
+    "“It has been proved,” said Miss Miniver, and added, “by American professors.”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 253,
+   "passages": [
+    "As Ann Veronica went back along the Avenue to her aunt she became aware of a light-footed pursuer running."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Teddy",
+    "Vee"
    ]
   },
   {
@@ -223,6 +321,62 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 2758,
+   "passages": [
+    "The Widgetts talked with a remarkable absence of external coverings; the Palsworthys found all the meanings of life on its surfaces.",
+    "Then the distant relationship to Miss Stanley gave them a slight but pleasant sense of proprietorship in the girl.",
+    "Ann Veronica turned her back on the Michaelmas daisies, and faced toward the house with an air of a duty completed."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver",
+    "Miss Stanley",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 2044,
+   "passages": [
+    "She did not know Mr. Manning’s handwriting, and opened his letter and read some lines before its import appeared.",
+    "“No you don’t!” said Ann Veronica, and walked out at a brisk and business-like pace toward the house.",
+    "Miss Stanley walked round the garden thinking, and presently house and garden reverberated to Ann Veronica’s slamming of the front door."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Lady Palsworthy",
+    "Miss Stanley",
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 745,
+   "passages": [
+    "When she got back to her questions again in the monotonous high-road that led up the hill, she found the image of Mr. Manning central in her mind.",
+    "“Marriage and mothering,” said Ann Veronica, with her mind crystallizing out again as the lark dropped to the nest in the turf."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 385,
+   "passages": [
+    "Mr. Manning came into her thoughts again, an unexpected, tall, dark, self-contained presence at the Fadden."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Manning"
    ]
   },
   {
@@ -285,6 +439,17 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1431,
+   "passages": [
+    "She thought Alice a bit of a sneak, an opinion her brothers shared, and Gwen rather a snatch at meals.",
+    "Doctor Ralph looked kind and large, and listened to Alice’s responses as though he was listening to symptoms and thought that on the whole she was progressing favorably.",
+    "When they were going home she asked her mother why she and Gwen and Alice had cried."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mrs. Stanley",
+    "Vee"
    ]
   },
   {
@@ -298,6 +463,82 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 786,
+   "passages": [
+    "The Gwen affair happened when she was away at school at Marticombe-on-Sea, a term before she went to the High School, and was never very clear to her.",
+    "“You see, Vee,” said Mrs. Stanley, “Mr. Fortescue is an actor, and your father does not approve of the profession.”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Gwen",
+    "Mrs. Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 957,
+   "passages": [
+    "She evolved a dim image of herself cooped up in a house under the benevolent shadow of Mr. Manning.",
+    "“I want to be a Person,” said Ann Veronica to the downs and the open sky; “I will not have this happen to me, whatever else may happen in its place.”",
+    "Somewhere at this point Ann Veronica’s speculations were interrupted and turned aside by the approach of a horse and rider."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Manning",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1965,
+   "passages": [
+    "“There’s quite enough still,” said Ann Veronica, smiling, “that one doesn’t understand.”",
+    "Ann Veronica listened thoughtfully, with her eyes on the turf, and now and then she asked a question or looked up to discuss a point.",
+    "“I wonder,” said Ramage, “that more girls don’t think as you do and want to strike out in the world.”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Hetty",
+    "Mr. Manning",
+    "Mr. Stanley",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 525,
+   "passages": [
+    "We left Miss Stanley with Ann Veronica’s fancy dress in her hands and her eyes directed to Ann Veronica’s pseudo-Turkish slippers.",
+    "“But that is flat rebellion!” said Mr. Stanley, standing on the hearthrug with his back to the unlit gas-fire."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Mr. Stanley"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 651,
+   "passages": [
+    "Miss Stanley emerged from the study and stood watching Ann Veronica descend.",
+    "“Oh God!” she cried, “Oh God!” and flung aside her opera-cloak, and for a time walked about the room—a Corsair’s bride at a crisis of emotion."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Mr. Stanley",
+    "Vee"
    ]
   },
   {
@@ -311,6 +552,74 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 227,
+   "passages": [
+    "She opened this and scrambled out—a thing she had not done for five long years of adolescence—upon the leaded space above the built-out bath-room on the first floor."
+   ],
+   "mentions": [
+    "Ramage",
+    "Roddy"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 546,
+   "passages": [
+    "So that the thought of Ann Veronica up-stairs had been extremely painful for her through all the silent dinner-time that night.",
+    "“That’s no reason,” said Ann Veronica, speaking through her handkerchief and stopping abruptly."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 676,
+   "passages": [
+    "“I don’t care,” said Ann Veronica to the darkness; “I’ll fight it.”",
+    "She decided to call in the help of Teddy Widgett, or, failing him, of one of his sisters."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 848,
+   "passages": [
+    "Every one became tremendously animated when they heard that Ann Veronica had failed them because she had been, as she expressed it, “locked in.”",
+    "Finally she decided that even for an hotel she must look round, and that meanwhile she would “book” her luggage at Waterloo."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Constance",
+    "Hetty",
+    "Miss Stanley",
+    "Teddy",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 458,
+   "passages": [
+    "She dismissed the first hotels she passed, she scarcely knew why, mainly perhaps from the mere dread of entering them, and crossed Waterloo Bridge at a leisurely pace.",
+    "And this great mellow place, this London, now was hers, to struggle with, to go where she pleased in, to overcome and live in."
+   ],
+   "mentions": [
+    "Ann Veronica"
    ]
   },
   {
@@ -324,6 +633,89 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 1964,
+   "passages": [
+    "She decided to go out into the London afternoon again and get something to eat in an Aerated Bread shop or some such place, and perhaps find a cheap room for herself.",
+    "It was in the quiet streets and squares toward Oxford Street that it first came into her head disagreeably that she herself was being followed.",
+    "She went on from street to street, and all the glory of London had departed."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Hetty",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 869,
+   "passages": [
+    "She decided to leave this matter until the morrow and devote the morning to settling up with Mr. Manning.",
+    "So I am already no longer the girl you knew at Morningside Park."
+   ],
+   "mentions": [
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 1028,
+   "passages": [
+    "She drifted northward from the Strand, and came on some queer and dingy quarters.",
+    "For a time Ann Veronica went on her way gauging the quality of sordid streets.",
+    "“And now,” said Ann Veronica surveying her apartment with an unprecedented sense of proprietorship, “what is the next step?”"
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 932,
+   "passages": [
+    "The next morning opened calmly, and Ann Veronica sat in her own room, her very own room, and consumed an egg and marmalade, and read the advertisements in the Daily Telegraph.",
+    "And with that he went off to the City, stern and silent, leaving his bacon on his plate—a great slice of bacon hardly touched."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Gwen",
+    "Miss Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 356,
+   "passages": [
+    "It reached her only slowly that Ann Veronica was standing to her resolution."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Lady Palsworthy",
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 1034,
+   "passages": [
+    "And, in spite of her resolve to be a Person, Ann Veronica began to weep with terror at herself.",
+    "“Sha’n’t get odd jobs,” said Ann Veronica, wiping her eyes.",
+    "Anything else that was said she now regarded only as an aspect of or diversion from that."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Stanley"
    ]
   },
   {
@@ -337,6 +729,35 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 689,
+   "passages": [
+    "“I can’t imagine what makes you fly out against everything like this,” said Miss Stanley to her niece.",
+    "“Come, Molly,” said Mr. Stanley, at the door."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Mr. Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 765,
+   "passages": [
+    "Her brother Roddy, who was in the motor line, came to expostulate; her sister Alice wrote.",
+    "“I’d chuck this lark right off if I were you, Vee,” he said."
+   ],
+   "mentions": [
+    "Alice",
+    "Ann Veronica",
+    "Gwen",
+    "Mr. Manning",
+    "Roddy",
+    "Vee"
    ]
   },
   {
@@ -350,6 +771,31 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 1206,
+   "passages": [
+    "“It’s unforgivable of me to call, Miss Stanley,” he said, shaking hands in a peculiar, high, fashionable manner; “but you know you said we might be friends.”",
+    "“I’m afraid I’m anything but a Princess when it comes to earning a salary,” said Ann Veronica.",
+    "“Oh, I’m not trying to help it,” said Ann Veronica."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley",
+    "Mr. Manning",
+    "Roddy"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 663,
+   "passages": [
+    "She went about in a negligent November London that had become very dark and foggy and greasy and forbidding indeed, and tried to find that modest but independent employment she had so rashly assumed.",
+    "One day she desisted from her search and went unexpectedly to the Tredgold College."
+   ],
+   "mentions": [
+    "Ann Veronica"
    ]
   },
   {
@@ -370,6 +816,16 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 1170,
+   "passages": [
+    "“You’re Glorious!” said Miss Miniver in tones of rapture, holding a hand in each of hers and peering up into Ann Veronica’s face.",
+    "“Let us put the lamp out,” she said; “the flames are ever so much better for talking,” and Ann Veronica agreed.",
+    "“The dawn!” said Miss Miniver, with her glasses reflecting the fire like pools of blood-red flame."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver"
    ]
   },
   {
@@ -403,6 +859,84 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 1637,
+   "passages": [
+    "Miss Miniver let Ann Veronica into her peculiar levels of the world with so enthusiastic a generosity that it seemed ingratitude to remain critical.",
+    "Then Alderman Dunstable, who had hitherto been silent, broke out into speech and went off at a tangent, and gave his personal impressions of quite a number of his fellow-councillors.",
+    "And from that they came back by way of the Kreutzer Sonata and Resurrection to Tolstoy again."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Doctor Tumpany",
+    "Miss Miniver"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 1426,
+   "passages": [
+    "“I knew you would feel it,” said Miss Miniver, as they came away flushed and heated.",
+    "Imperceptibly almost Ann Veronica began to acquire the new attitude, even while her mind still resisted the felted ideas that went with it.",
+    "It got into Ann Veronica’s nights at last and kept her awake, the perplexing contrast between the advanced thought and the advanced thinker."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Doctor Tumpany",
+    "Hetty",
+    "Miss Miniver",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [],
+   "words": 1659,
+   "passages": [
+    "In the beginning of December Ann Veronica began to speculate privately upon the procedure of pawning.",
+    "“Of course not,” said Ramage, as one who rouses himself from deep preoccupations And he began to question her in a business-like way upon the steps she had taken and the inquiries she had made.",
+    "“I couldn’t do that,” said Ann Veronica, sharply."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Stanley",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 925,
+   "passages": [
+    "It did seem in so many ways exactly what Ramage said it was—the sensible thing to do.",
+    "Mr. Ramage controlled his expression and thought very quickly.",
+    "It was an overcast day, albeit not foggy, and the electric light shades glowed warmly, and an Italian waiter with insufficient English took Ramage’s orders, and waited with an appearance of affection."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Goopes",
+    "Ramage",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 487,
+   "passages": [
+    "The next morning came a compact letter from her father.",
+    "Presently, as if for comparison with her father’s letter, she got out Ramage’s check from the box that contained her papers."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Gwen",
+    "Ramage",
+    "Roddy"
    ]
   },
   {
@@ -423,6 +957,125 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 1363,
+   "passages": [
+    "It was at the top of the building, and looked clear over a clustering mass of inferior buildings toward Regent’s Park.",
+    "Russell burned like a beacon, but Capes illuminated by darting flashes and threw light, even if it was but momentary light, into a hundred corners that Russell left steadfastly in the shade.",
+    "The women, Ann Veronica thought, were not quite so interesting as the men."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver",
+    "Mr. Goopes",
+    "Ramage",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 1571,
+   "passages": [
+    "The next few weeks were a time of the very liveliest thought and growth for Ann Veronica.",
+    "And, in addition, she was now seeing and talking to Ramage almost weekly, on a theory which she took very gravely, that they were exceptionally friends.",
+    "“I’ve had most of the things I wanted,” said Ramage, in the stillness of the night."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver",
+    "Mr. Manning",
+    "Ramage",
+    "Teddy"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 767,
+   "passages": [
+    "She felt that Ann Veronica had duped her in that dream, and now that she had come up to London she might as well speak her mind.",
+    "Ann Veronica at once, and with a feeling of immense relief, took refuge in her dignity."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver",
+    "Miss Stanley",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 527,
+   "passages": [
+    "It was by imperceptible degrees that Capes became important in Ann Veronica’s thoughts.",
+    "Miss Klegg and the youngest girl made a vigorous attack on Miss Garvice, who had said she thought women lost something infinitely precious by mingling in the conflicts of life."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Garvice",
+    "Miss Klegg"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 1173,
+   "passages": [
+    "“A young man comes into life asking how best he may place himself,” Ramage had said; “a woman comes into life thinking instinctively how best she may give herself.”",
+    "“Yes, but men;” said Ann Veronica, plunging; “don’t you want the love of men?”",
+    "“Tolstoy is so good about this,” said Miss Miniver, regardless of her friend’s attitude."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Miniver",
+    "Mr. Goopes",
+    "Mrs. Goopes",
+    "Ramage",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 584,
+   "passages": [
+    "Then, arising she knew not how, like a new-born appetite, came a craving in Ann Veronica for the sight and sound of beauty.",
+    "He turned his eyes and stared at Miss Garvice like one who wakes from a reverie, and then got up and strolled down the laboratory toward his refuge, the preparation-room."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Garvice"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 367,
+   "passages": [
+    "But now Ann Veronica knew what was the matter with her."
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 250,
+   "passages": [
+    "And as she sat on her bed that night, musing and half-undressed, she began to run one hand down her arm and scrutinize the soft flow of muscle under her skin."
+   ],
+   "mentions": [
+    "Ann Veronica"
    ]
   },
   {
@@ -436,6 +1089,15 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 963,
+   "passages": [
+    "She began to think persistently of Capes, and it seemed to her now that for some weeks at least she must have been thinking persistently of him unawares.",
+    "She felt that with Capes near to her she would be content always to go on loving.",
+    "“I wonder if there is!” said Capes, and paused, and then bent down over the boy who wore his hair like Russell."
+   ],
+   "mentions": [
+    "Ann Veronica"
    ]
   },
   {
@@ -449,6 +1111,75 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 2969,
+   "passages": [
+    "One afternoon, soon after Ann Veronica’s great discovery, a telegram came into the laboratory for her.",
+    "Her mind had been and was full of the thought of Capes, a huge generalized Capes-lover.",
+    "His voice rose and fell amidst the music and the singing of Tristan and King Mark, like a voice heard in a badly connected telephone."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Ramage",
+    "Women"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 1086,
+   "passages": [
+    "“Odd little room,” said Ann Veronica, dimly apprehending that obtrusive sofa.",
+    "Ann Veronica’s universe, which had never been altogether so respectful to her as she could have wished, gave a shout and whirled head over heels.",
+    "“Mr. Ramage!” she began, and his mouth sealed hers and his breath was mixed with her breath."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 143,
+   "passages": [
+    "“You vixen!” said Mr. Ramage, speaking the simplest first thought of his heart."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 1743,
+   "passages": [
+    "“You said you were in love with me,” said Ann Veronica; “I wanted to explain—”",
+    "“Mr. Ramage, I came here—I didn’t suppose for one moment you would dare—”",
+    "She began at once a hasty readjustment of her hair, while Ramage parleyed with inaudible interrogations."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 541,
+   "passages": [
+    "He loved Ann Veronica, he said; he was so mad to have her that he defeated himself, and did crude and alarming and senseless things.",
+    "But at last this ordeal was over, and Ramage opened the door."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
    ]
   },
   {
@@ -462,6 +1193,35 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 1244,
+   "passages": [
+    "When Ann Veronica reached her little bed-sitting-room again, every nerve in her body was quivering with shame and self-disgust.",
+    "That night was the most intolerable one that Ann Veronica had ever spent.",
+    "She would always be going to and fro up the Avenue, getting glimpses of Ramage, seeing him in trains...."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 1252,
+   "passages": [
+    "Miss Klegg raised the question of women’s suffrage, and he set himself to provoke a duel between her and Miss Garvice.",
+    "“Women should understand men’s affairs, perhaps,” said Miss Garvice, “but to mingle in them is just to sacrifice that power of influencing they can exercise now.”",
+    "Her words, as she said them, seemed to her to mean nothing, and there was so much that struggled for expression."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Garvice",
+    "Miss Klegg",
+    "Women"
    ]
   },
   {
@@ -475,6 +1235,30 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 680,
+   "passages": [
+    "She went to the post-office and drew out and sent off her money to Ramage.",
+    "“He’s a Fellow of the Royal Society, and he can’t be much over thirty,” said Miss Klegg."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Klegg",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 145,
+   "passages": [
+    "She opened it and drew out a letter, and folded within it were the notes she had sent off to Ramage that day."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
    ]
   },
   {
@@ -488,6 +1272,16 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 758,
+   "passages": [
+    "“There is only one way out of all this,” said Ann Veronica, sitting up in her little bed in the darkness and biting at her nails.",
+    "She wallowed for a time in the thought of Capes, unable to escape from his image and the idea of his presence in her life."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Mr. Goopes"
    ]
   },
   {
@@ -501,6 +1295,77 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 1018,
+   "passages": [
+    "She went up-stairs and hesitated between four doors with ground-glass panes, each of which professed “The Women’s Bond of Freedom” in neat black letters.",
+    "The tired woman looked up in inquiring silence at Ann Veronica’s diffident entry.",
+    "“Isn’t the question more complicated than that?” said Ann Veronica."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miniver",
+    "Miss Miniver",
+    "Ramage",
+    "Women"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 667,
+   "passages": [
+    "“How can you change people’s ideas if you have no power?” said Kitty Brett.",
+    "“Yes,” said Ann Veronica, trying to think where they were, trying to get things plain again that had seemed plain enough in the quiet of the night."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miniver",
+    "Miss Miniver"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 738,
+   "passages": [
+    "Ann Veronica found herself in a little stirring crowd of excited women, whispering and tittering and speaking in undertones.",
+    "“Before I took up the Suffrage,” a firm, flat voice remarked, “I could scarcely walk up-stairs without palpitations.”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Women"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 2386,
+   "passages": [
+    "The bolder members in the House left their places to go lobbyward, grinning.",
+    "“Kick aht at ‘em!” though, indeed, she went now with Christian meekness, resenting only the thrusting policemen’s hands.",
+    "At last, after a long rumbling journey in a stuffy windowless van, she reached Canongate Prison—for Holloway had its quota already."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Women"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 846,
+   "passages": [
+    "This couplet sprang into her mind from nowhere, and immediately begot an endless series of similar couplets that she began to compose and address to Capes.",
+    "She found herself talking to Capes in an undertone of rational admission."
+   ],
+   "mentions": [
+    "Capes",
+    "Women"
    ]
   },
   {
@@ -514,6 +1379,76 @@
      "from": 75,
      "from_label": "Chapter 75"
     }
+   ],
+   "words": 361,
+   "passages": [
+    "Never really thought about Him—people don’t.. .."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 237,
+   "passages": [
+    "“Are you a special sort of clergyman,” she said, after a pause, and looking down her nose at him, “or do you go to the Universities?”"
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 571,
+   "passages": [
+    "Ann Veronica decided that “hoydenish ragger” was the only phrase to express her.",
+    "As the long, solitary days wore on, Ann Veronica found a number of definite attitudes and conclusions in her mind."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 35,
+   "passages": [
+    "Part 5 One afternoon, while everything was still, the wardress heard her cry out suddenly and alarmingly,…"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 213,
+   "passages": [
+    "One doesn’t realize that even the sort of civilization one has at Morningside Park is held together with difficulty."
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 620,
+   "passages": [
+    "Even Capes had been for her merely an excitant to passionate love—a mere idol at whose feet one could enjoy imaginative wallowings.",
+    "There was no reason why she shouldn’t be Capes’ friend."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miniver",
+    "Miss Miniver",
+    "Ramage",
+    "Teddy"
    ]
   },
   {
@@ -527,6 +1462,26 @@
      "from": 82,
      "from_label": "Chapter 82"
     }
+   ],
+   "words": 223,
+   "passages": [
+    "“Bit starchy,” said Ann Veronica, and altered the key abruptly."
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 312,
+   "passages": [
+    "“I thought we had to,” said Ann Veronica, who had also been a little under the compulsion of the marshals of the occasion."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Miss Stanley"
    ]
   },
   {
@@ -540,6 +1495,472 @@
      "from": 84,
      "from_label": "Chapter 84"
     }
+   ],
+   "words": 987,
+   "passages": [
+    "When Ann Veronica found herself in her father’s study that evening it seemed to her for a moment as though all the events of the past six months had been a dream.",
+    "“Daddy,” said Ann Veronica, “these affairs—being away from home has—cost money.”",
+    "“I know,” said Ann Veronica (fifteen pounds!)."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Stanley",
+    "Ramage",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 516,
+   "passages": [
+    "It became suddenly glaringly apparent to her that it was impossible to return fifteen pounds or any sum less than twenty pounds to Ramage—absolutely impossible.",
+    "She turned about, and was persecuted by visions, half memories, half dreams, of Ramage."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 766,
+   "passages": [
+    "“Well, I take it we’re straight again,” said Capes with a note of relief, and assumed an easier position on the edge of her table.",
+    "When she saw Ann Veronica she stood for a moment as if entranced, and then advanced with outstretched hands."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Garvice",
+    "Miss Klegg",
+    "Miss Stanley"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 581,
+   "passages": [
+    "She saw, twenty yards down the platform, the shiny hat and broad back and inimitable swagger of Ramage.",
+    "And as he walked by her side they began a wrangle that was none the less pleasant to Ann Veronica because it served to banish a disagreeable preoccupation."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Garvice",
+    "Ramage",
+    "Women"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 724,
+   "passages": [
+    "That simple statement of the case was by no means all that went on in Ann Veronica’s mind.",
+    "“Better,” said Ann Veronica, with an unreal alacrity."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 437,
+   "passages": [
+    "“I wonder which of us enjoys that most,” said Capes—“does he, or do we?”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Klegg"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 718,
+   "passages": [
+    "When at last she did so, the sapphire ring took on a new quality in the imagination of Capes.",
+    "“I’m ready,” said Ann Veronica, closing her microscope-box with a click, and looking for one brief instant up the laboratory."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Klegg"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 1061,
+   "passages": [
+    "She felt she was bound in honor to tell the whole affair to Manning sooner or later.",
+    "“It astonishes me that I don’t,” said Manning, in a tone of intense self-enjoyment.",
+    "“You shall tell me your faults,” said Manning."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 869,
+   "passages": [
+    "“You ask me to be engaged to you, Mr. Manning,” she began.",
+    "She looked at him; his face, downcast and in profile, was handsome and strong."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 1658,
+   "passages": [
+    "Then it came to her with a shock, as an extraordinary oversight, that she could never tell Manning about Ramage—never.",
+    "The thought of Capes flooded her being like long-veiled sunlight breaking again through clouds.",
+    "“My God!” he said at last, with tremendous feeling, and then again, “My God!”"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Mr. Manning",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 1045,
+   "passages": [
+    "They crossed the Park to the westward, and then turned back and walked round the circle about the Royal Botanical Gardens and then southwardly toward Waterloo.",
+    "“When one wants a thing more than anything else in the world,” she said with outrageous frankness, “one naturally wishes one had it.”",
+    "He saw her into the train at Waterloo, and stood, a tall, grave figure, with hat upraised, as the carriage moved forward slowly and hid him."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Mr. Manning"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 596,
+   "passages": [
+    "Spring had held back that year until the dawn of May, and then spring and summer came with a rush together.",
+    "“I’ve broken off my engagement,” she said, in a matter-of-fact tone, and found her heart thumping in her neck."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "Before Capes could answer her in any way the door at the end of the laboratory opened noisily and Miss Klegg appeared."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Klegg"
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 794,
+   "passages": [
+    "For a time they walked in silence through the back streets that lead southward from the College.",
+    "“Very well,” said Ann Veronica, with an air of concluding the discussion."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Stanley"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 1672,
+   "passages": [
+    "“I don’t deal very much,” said Ann Veronica, “in the Higher Morality, or the Higher Truth, or any of those things.”",
+    "“I think so,” said Ann Veronica, and colored.",
+    "“Nothing,” said Ann Veronica, with a radiant face."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [],
+   "words": 624,
+   "passages": [
+    "“I don’t see there’s any getting away from the fact that you and I love each other,” he said, slowly.",
+    "You’re the only person I’ve really given good, straight, unselfish thought to."
+   ],
+   "mentions": [
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 464,
+   "passages": [
+    "“What are we going to do?” said Capes, with his eyes on the broad distances beyond the ribbon of the river."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 669,
+   "passages": [
+    "It was rather less than a week after that walk that Capes came and sat down beside Ann Veronica for their customary talk in the lunch hour.",
+    "“Go!” said Ann Veronica, clenching her hands."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 1219,
+   "passages": [
+    "She got up early, and walked about the garden in the dewy June sunshine and revived her childhood.",
+    "The back of the house had been the Alps for climbing, and the shrubs in front of it a Terai.",
+    "He touched a long-standing sore, and Ann Veronica found herself vainly trying to explain—the inexplicable."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Constance",
+    "Miniver",
+    "Miss Miniver",
+    "Ramage",
+    "Roddy"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 1100,
+   "passages": [
+    "Ann Veronica’s tense nerves started, and she stood still with her eyes upon him, wondering what it might be that impended.",
+    "“I suppose we are,” said Vee, rearranging the flowers in her hand.",
+    "“I’m glad to hear you say it,” said Mr. Stanley, and was so evidently pleased that Ann Veronica’s heart smote her."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Constance",
+    "Mr. Stanley",
+    "Ramage",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [],
+   "words": 981,
+   "passages": [
+    "After dinner Ann Veronica went into the drawing-room with Miss Stanley, and her father went up to his den for his pipe and pensive petrography.",
+    "Ann Veronica hesitated with a question that had leaped up in her mind, and that she felt was cruel.",
+    "Away in London even now Capes was packing and preparing; Capes, the magic man whose touch turned one to trembling fire."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 1397,
+   "passages": [
+    "Next day Ann Veronica and Capes felt like newborn things.",
+    "She thought of her father in the garden, and of her aunt with her Patience, as she had seen them—how many ages was it ago?",
+    "Long before religion and Society heard of Doubt, girls were all for midnight coaches and Gretna Green."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [],
+   "words": 732,
+   "passages": [
+    "“I never felt so absolutely right,” said Ann Veronica.",
+    "“This is MY thing,” said Ann Veronica, softly, with thoughtful eyes upon him."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 339,
+   "passages": [
+    "“Any place would be beautiful,” said Ann Veronica, in a low voice."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 239,
+   "passages": [
+    "“That depends whether we carry ourselves as though we expected pelting,” said Ann Veronica."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 895,
+   "passages": [
+    "“It is a very pleasant place,” said Ann Veronica, biting a rhododendron stalk through, and with that faint shadow of a smile returning to her lips....",
+    "“I do it—of my own free will,” said Ann Veronica, kissing his hand again."
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 526,
+   "passages": [
+    "“It isn’t that you’re splendid or I,” said Capes.",
+    "If I had never met anything of you at all but a scrap of your skin binding a book, Ann Veronica, I know I would have kept that somewhere near to me...."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 366,
+   "passages": [
+    "Capes went first, finding footholds and, where the drops in the strata-edges came like long, awkward steps, placing Ann Veronica’s feet."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Ramage"
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 626,
+   "passages": [
+    "They found themselves next day talking love to one another high up on some rocks above a steep bank of snow that overhung a precipice on the eastern side of the Fee glacier.",
+    "And besides—We’re going to live, Ann Veronica!"
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [],
+   "words": 343,
+   "passages": [
+    "“The real, identical other,” said Capes, and took and bit the tip of her little finger."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 181,
+   "passages": [
+    "Do you know, Ann Veronica, it is all a lie about your birth certificate; a forgery—and fooling at that."
+   ],
+   "mentions": [
+    "Ann Veronica"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 283,
+   "passages": [
+    "“Gods!” cried Ann Veronica, and kept him standing."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes"
    ]
   },
   {
@@ -553,6 +1974,53 @@
      "from": 121,
      "from_label": "Chapter 121"
     }
+   ],
+   "words": 994,
+   "passages": [
+    "“I think everything’s right,” said Ann Veronica, with the roaming eye of a capable but not devoted house-mistress.",
+    "“Wonderful man!” said Ann Veronica, reassured, and stroking his cheek with her finger.",
+    "“You are developing far too retentive a memory for praises,” said Ann Veronica."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Mr. Stanley",
+    "Ogilvy",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 1231,
+   "passages": [
+    "“And let’s have a look at you, Vee!” said Mr. Stanley, standing up with a sudden geniality and rubbing his hands together.",
+    "“Come, daddy,” said Ann Veronica, following her husband and Miss Stanley; and in the fulness of her heart she gave a friendly squeeze to the parental arm.",
+    "Then Capes flittered to the hearthrug and poked the fire, stood up, and turned about."
+   ],
+   "mentions": [
+    "Ann Veronica",
+    "Capes",
+    "Miss Stanley",
+    "Mr. Stanley",
+    "Vee"
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 870,
+   "passages": [
+    "She said”—Ann Veronica shivered again—“‘I hope it won’t make you uncomfortable, my dear’—like that—‘and whatever you do, do be careful of your hair!",
+    "“We are not the sort that goes under,” said Ann Veronica, holding her hands so that the red reflections vanished from her eyes."
+   ],
+   "mentions": [
+    "Alice",
+    "Ann Veronica",
+    "Capes",
+    "Mr. Stanley"
    ]
   }
  ]

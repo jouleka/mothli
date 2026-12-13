@@ -1,7 +1,7 @@
 {
  "slug": "a-connecticut-yankee-in-king-arthurs-court",
  "rank": 141,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 86,
  "title": "A Connecticut Yankee in King Arthur's Court",
  "author": "Mark Twain",
@@ -47,6 +47,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 802,
+   "passages": [
+    "It was a soft, reposeful summer landscape, as lovely as a dream, and as lonesome as Sunday.",
+    "And there she stood gazing, in a sort of stupefied fascination, till we turned a corner of the wood and were lost to her view."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter II",
    "people": [
@@ -64,6 +74,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2033,
+   "passages": [
+    "As he started away he pointed and said yonder was one who was idle enough for my purpose, and was seeking me besides, no doubt.",
+    "My reason straightway began to clamor; that was natural.",
+    "In the middle of this groined and vaulted public square was an oaken table which they called the Table Round."
    ]
   },
   {
@@ -105,6 +121,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2124,
+   "passages": [
+    "There was presently an incident which centered the general interest upon this Sir Launcelot.",
+    "Damsel, said Arthur, what sword is that, that yonder the arm holdeth above the water?",
+    "That is well said, said Arthur, now have I a sword, now will I wage battle with him, and be avenged on him."
+   ],
+   "mentions": [
+    "Sir Kay"
    ]
   },
   {
@@ -125,6 +150,31 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1155,
+   "passages": [
+    "He said the most of Sir Dinadan’s jokes were rotten and the rest were petrified.",
+    "Now Sir Kay arose and began to fire up on his history-mill with me for fuel.",
+    "Queen Guenever was as naively interested as the rest, and said she had never seen anybody with legs just like mine before."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Queen Guenever",
+    "Sir Kay"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1937,
+   "passages": [
+    "But just then I heard the harsh music of rusty chains and bolts, a light flashed in my eyes, and that butterfly, Clarence, stood before me!",
+    "Now look here, Clarence, I am going to stand your friend, right along, and in return you must be mine.",
+    "They disputed long, but in the end, Merlin, scoffing, said, ‘Wherefore hath he not named his brave calamity?"
+   ],
+   "mentions": [
+    "Sir Kay"
    ]
   },
   {
@@ -138,6 +188,40 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2355,
+   "passages": [
+    "The next second Clarence had slipped from some place of concealment and was pouring news into my ear, his eyes beaming with triumph and gladness.",
+    "The one was from Merlin, the other from the king.",
+    "Yes, I was in King Arthur’s court, and I might as well make the most out of it I could."
+   ],
+   "mentions": [
+    "King Arthur"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2404,
+   "passages": [
+    "Inasmuch as I was now the second personage in the Kingdom, as far as political power and authority were concerned, much was made of me.",
+    "It turned Brer Merlin green with envy and spite, which was a great satisfaction to me.",
+    "We could have blown up the Tower of London with these charges."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2229,
+   "passages": [
+    "There was nothing back of me that could approach it, unless it might be Joseph’s case; and Joseph’s only approached it, it didn’t equal it, quite.",
+    "And for all this, the thanks they got were cuffs and contempt; and so poor-spirited were they that they took even this sort of attention as an honor.",
+    "Of course that taint, that reverence for rank and title, had been in our American blood, too—I know that; but when I left America it had disappeared—at least to all intents and purposes."
+   ],
+   "mentions": [
+    "King Arthur"
    ]
   },
   {
@@ -262,6 +346,32 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2280,
+   "passages": [
+    "They were always having grand tournaments there at Camelot; and very stirring and picturesque and ridiculous human bull-fights they were, too, but just a little wearisome to the practical mind.",
+    "When Sir Galihodin saw that, he bad Sir Gareth keep him, and Sir Gareth smote him to the earth.",
+    "Wherefore the king called unto him Sir Launcelot, and prayed him to encounter with that knight."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Sir Dinadan",
+    "Sir Kay",
+    "Sir Launcelot"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1622,
+   "passages": [
+    "The Round Table soon heard of the challenge, and of course it was a good deal discussed, for such things interested the boys.",
+    "The people could not have stood it; and, moreover, I should have had the Established Roman Catholic Church on my back in a minute.",
+    "So we had given the thing up, for the present; it would be poor wisdom to antagonize the Church."
+   ],
+   "mentions": [
+    "Sir Sagramor"
    ]
   },
   {
@@ -275,6 +385,34 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2924,
+   "passages": [
+    "Every knight of the Table jumped for the chance, and begged for it; but to their vexation and chagrin the king conferred it upon me, who had not asked for it at all.",
+    "Just as I was ending-up these reflections, Clarence came back.",
+    "“In East Har—” I came to myself and stopped, a little confused; then I said, “Never mind, now; I’ll tell you some time.”"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1737,
+   "passages": [
+    "Things which I didn’t mind at all, at first, I began to mind now—and more and more, too, all the time.",
+    "So I gave in, and got Alisande to unship the helmet and relieve me of it.",
+    "Gradually, as the time wore along, one annoying fact was borne in upon my understanding—that we were weather-bound."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3091,
+   "passages": [
+    "There was probably not a knight of all the Round Table combination who would not rather have died than been caught carrying such a thing as that on his flagstaff.",
+    "On their journeys those Britons were used to long fasts, and knew how to bear them; and also how to freight up against probable fasts before starting, after the style of the Indian and the anaconda.",
+    "Wherefore, the “deal” which had been for some time working into shape in my mind was of a quite different pattern from the Cade-Tyler sort."
    ]
   },
   {
@@ -288,6 +426,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1436,
+   "passages": [
+    "Still the delay was not wholly unproductive, for it took all that time to get Sandy thoroughly wonted to the new thing, she being so close to it, you know.",
+    "We tarried with a holy hermit, that night, and my opportunity came about the middle of the next afternoon.",
+    "But Sandy was radiant; and was going to be eloquent—but I stopped her, and told her my magic had miscarried, somehow or other, and she must mount, with all despatch, and we must ride for life."
+   ],
+   "mentions": [
+    "Sir Aglovale",
+    "Sir Carados",
+    "Sir Launcelot",
+    "Sir Pellinore"
    ]
   },
   {
@@ -322,6 +472,15 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2919,
+   "passages": [
+    "Then Sir Gawaine and Sir Uwaine went and saluted them, and asked them why they did that despite to the shield.",
+    "“I know him well, said Sir Uwaine, he is a passing good knight as any is on live.”",
+    "It was the largest castle we had seen, and so I thought it might be the one we were after, but Sandy said no."
+   ],
+   "mentions": [
+    "Sandy"
    ]
   },
   {
@@ -344,6 +503,21 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2339,
+   "passages": [
+    "La Cote was much depressed, for he had scored here the worst failure of his campaign.",
+    "But it was not a disappointment, for I knew Mrs. le Fay by reputation, and was not expecting anything pleasant.",
+    "Sir Uwaine, at a sign from his mother, went to the anteroom and called some servants, and meanwhile madame went rippling sweetly along with her talk."
+   ],
+   "mentions": [
+    "King Arthur",
+    "King Uriens",
+    "Sandy",
+    "Sir Gawaine",
+    "Sir Launcelot",
+    "Sir Marhaus",
+    "Sir Uwaine"
    ]
   },
   {
@@ -357,6 +531,16 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3122,
+   "passages": [
+    "And often, in spite of me, I found myself saying, “What would this country be without the Church?”",
+    "“Then is this Unknown the only person who saw the stag killed?”",
+    "There was no color in him; his features were contorted and set, and sweat-drops stood upon his forehead."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Sandy"
    ]
   },
   {
@@ -377,6 +561,12 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3977,
+   "passages": [
+    "The queen was a good deal outraged, next morning when she found she was going to have neither Hugo’s life nor his property.",
+    "Not that she felt any personal interest in the matter, but she thought it disrespectful to Sir Breuse Sance Pite.",
+    "Morgan le Fay hated him with her whole heart, and she never would have softened toward him."
    ]
   },
   {
@@ -390,6 +580,18 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1183,
+   "passages": [
+    "And on the morn the duke sent unto Sir Marhaus, and bad him make him ready.",
+    "Then Sir Marhaus said to the duke, Cease thy sons, or else I will do the uttermost to you all.",
+    "As I understand it, Sir Gawaine killed seven of his sons, and still he had six left for Sir Marhaus and me to take into camp."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Sandy",
+    "Sir Gawaine",
+    "Sir Marhaus"
    ]
   },
   {
@@ -424,6 +626,16 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2604,
+   "passages": [
+    "With characteristic zeal Sir Madok had plunged away at once upon this quest, and after three hours of awful crosslot riding had overhauled his game.",
+    "Two days later, toward noon, Sandy began to show signs of excitement and feverish expectancy.",
+    "You have heard of it before, Sandy, though you haven’t happened to experience it."
+   ],
+   "mentions": [
+    "Sandy",
+    "Sir Launcelot"
    ]
   },
   {
@@ -439,6 +651,18 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4440,
+   "passages": [
+    "Being awake, my thoughts were busy, of course; and mainly they busied themselves with Sandy’s curious delusion.",
+    "What they regarded as the merry tale went the continual round and caused no more embarrassment than it would have caused in the best English society twelve centuries later.",
+    "“Ye will note that I have but these four left; yet were they sixteen whenas I got me from Camelot.”"
+   ],
+   "mentions": [
+    "Sandy",
+    "Sir Boss",
+    "Sir Dinadan",
+    "Sir Sagramor"
    ]
   },
   {
@@ -461,6 +685,44 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3865,
+   "passages": [
+    "We made good time; and a couple of hours before sunset we stood upon the high confines of the Valley of Holiness, and our eyes swept it from end to end and noted its features.",
+    "But I did not want Merlin to retire from the job until I was ready to take hold of it effectively myself; and I could not do that until I got my things from Camelot, and that would take two or three days.",
+    "Brother Merlin is a very passable artist, but only in the parlor-magic line, and he may not succeed; in fact, is not likely to succeed."
+   ],
+   "mentions": [
+    "Sandy"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2765,
+   "passages": [
+    "The water will flow no more forever, good Father.",
+    "With it came Merlin, and took a front seat on the platform; he was as good as his word for once.",
+    "You should have heard that Atlantic of people moan and howl when that crimson hell joined the blue!"
+   ],
+   "mentions": [
+    "Brother Merlin"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 3744,
+   "passages": [
+    "So I went to the abbot and asked for a permit for this Brother.",
+    "He asked if any would like to know what the Emperor of the East was doing now?",
+    "They were not used to hearing these awful beings called names, and they did not know what might be the consequence."
+   ],
+   "mentions": [
+    "Sandy",
+    "Sir Boss"
    ]
   },
   {
@@ -481,6 +743,15 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 4252,
+   "passages": [
+    "Thus Dissenters were ineligible; they could not run if asked, they could not serve if elected.",
+    "When the Board was assembled, I followed him in; and behind us came the candidates.",
+    "He called up the competing lordling again, and asked: “What was the rank and condition of the great-grandmother who conferred British nobility upon your great house?”"
+   ],
+   "mentions": [
+    "King Arthur"
    ]
   },
   {
@@ -550,6 +821,16 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3222,
+   "passages": [
+    "Conspicuous, both for location and personal outfit, stood Marinel, a hermit of the quack-doctor species, to introduce the sick.",
+    "Sir Launcelot met up with old King Agrivance of Ireland unexpectedly last weok over on the moor south of Sir Balmoral le Merveilleuse’s hog dasture.",
+    "They suspected it was writing, because those among them who knew how to read Latin and had a smattering of Greek, recognized some of the letters, but they could make nothing out of the result as a whole."
+   ],
+   "mentions": [
+    "Sir Boss",
+    "Sir Launcelot"
    ]
   },
   {
@@ -563,6 +844,49 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2931,
+   "passages": [
+    "He looked as humble as the leaning tower at Pisa.",
+    "It is properer to Merlin’s sort—stump-tail prophets, as we call them in the profession.",
+    "It resembled a steamboat explosion on the Mississippi; and during the next fifteen minutes we stood under a steady drizzle of microscopic fragments of knights and hardware and horse-flesh."
+   ],
+   "mentions": [
+    "Brother Merlin",
+    "Sir Boss"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1474,
+   "passages": [
+    "The king took careful note, and then tried an imitation.",
+    "“That would answer, your grace, but it would be still better if you said friend, or brother.”",
+    "He was complete now with that knapsack on, and looked as little like a king as any man I had ever seen."
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2326,
+   "passages": [
+    "Would God I had a sup of water!—but hold, hold, forget I said it, and fly; for there is that here that even he that feareth not the Church must fear: this disease whereof we die.",
+    "And so there was no parting, for in his fancy I went with him; he knew not but I went with him, my hand in his—my young soft hand, not this withered claw.",
+    "He carried my trespass to his betters; I was stubborn; wherefore, presently upon my head and upon all heads that were dear to me, fell the curse of Rome."
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 3561,
+   "passages": [
+    "Their home must be these people’s grave, for they could not have Christian burial, or be admitted to consecrated ground.",
+    "She became talkative, then, and asked if we had heard of the terrible goings-on at the manor-house of Abblasoure.",
+    "Well, as it turned out, this charcoal burner was just the twin of the Southern “poor white” of the far future."
    ]
   },
   {
@@ -583,6 +907,15 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2625,
+   "passages": [
+    "In the North a carpenter got three dollars a day, gold valuation; in the South he got fifty—payable in Confederate shinplasters worth a dollar a bushel.",
+    "Dowley and I fraternized at once; I had had just such picked men, splendid fellows, under me in the Colt Arms Factory.",
+    "So I got rid of Marco, by sending him off to invite the mason and the wheelwright, which left the field free to me."
+   ],
+   "mentions": [
+    "Gaul"
    ]
   },
   {
@@ -596,6 +929,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2191,
+   "passages": [
+    "It turned out to be one of those rich and rare fall days which is just a June day toned down to a degree where it is heaven to be out of doors.",
+    "“And I say it as knowing God is my judge, and we tarry not here alway, but must answer at the last day for the things said in the body, be they false or be they sooth.”",
+    "Yes, Dowley was a good deal wilted, and shrunk-up and collapsed; he had the aspect of a bladder-balloon that’s been stepped on by a cow."
+   ],
+   "mentions": [
+    "Dowley"
    ]
   },
   {
@@ -630,6 +972,54 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 4025,
+   "passages": [
+    "Before long, Dowley and I were doing all the talking, the others hungrily listening.",
+    "That is the way I went for brother Dowley.",
+    "“Perdition catch such an age!” shouted Dowley, in strong indignation."
+   ],
+   "mentions": [
+    "Dowley"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 4019,
+   "passages": [
+    "There sat Marco, petrified in the act of trying to get the hang of his miller-gun—turned to stone, just in the attitude he was in when my pile-driver fell, the toy still gripped in his unconscious fingers.",
+    "“They reason that we were advantaged by no parlous start of them, and being on foot are as yet no mighty way from where we took the water.”",
+    "Our companions, those servants, had done it; my lord Grip stood looking on."
+   ],
+   "mentions": [
+    "Marco"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2772,
+   "passages": [
+    "And what Englishman was the most interested in the slavery question by that time?",
+    "He was become the bitterest hater of the institution I had ever heard talk.",
+    "We had struck a suburb of London, outside the walls, and this was a sample of one sort of London society."
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 1434,
+   "passages": [
+    "Still, I had one comfort—here was proof that Clarence was still alive and banging away.",
+    "He began to choke and gag, and meantime the master and the gentleman moved away discussing.",
+    "Just then my antagonist turned his face around in my direction, the freckled light from the watchman’s tin lantern fell on it, and, by George, he was the wrong man!"
+   ],
+   "mentions": [
+    "Sandy"
    ]
   },
   {
@@ -643,6 +1033,25 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2568,
+   "passages": [
+    "We waited five nerve-straining minutes—ten minutes—how long it did seem!—and then came a click that was as familiar to me as a human voice; for Clarence had been my own pupil.",
+    "“All right, Clarence; now tell this lad here that I’m a friend of yours and a dead-head; and that he must be discreet and say nothing about this visit of mine.”",
+    "Nothing in the world could save the King of England; nor me, which was more important."
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 863,
+   "passages": [
+    "The scene was just outside the walls of London.",
+    "But presently there was silence; for the sheriffs of London, in their official robes, with their subordinates, began to make a stir which indicated that business was about to begin."
+   ],
+   "mentions": [
+    "Clarence"
    ]
   },
   {
@@ -663,6 +1072,53 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 3565,
+   "passages": [
+    "The battle wiil be a l outrance, sith the said offence was of a deadly sort, admitting of no commmon Position.",
+    "The moment my lasso was released and Sir Sagramor had been assisted to his tent, I hauled in the slack, took my station and began to swing my loop around my head again.",
+    "“And I will lend!” said Sir Launcelot, limping up."
+   ],
+   "mentions": [
+    "Brother Merlin",
+    "Clarence",
+    "Sir Boss",
+    "Sir Galahad",
+    "Sir Lamorak de Galis",
+    "Sir Launcelot",
+    "Sir Sagramor"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2742,
+   "passages": [
+    "We were building several lines of railway, and our line from Camelot to London was already finished and in operation.",
+    "In two minutes I was kneeling by the child’s crib, and Sandy was dispatching servants here, there, and everywhere, all over the palace.",
+    "Being ball-proof, they never skipped out of the way, but stood still and took the result; when a Bessemer was at the bat and a ball hit him, it would bound a hundred and fifty yards sometimes."
+   ],
+   "mentions": [
+    "Clarence",
+    "Sandy",
+    "Sir Dinadan",
+    "Sir Galahad",
+    "Sir Launcelot"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 1466,
+   "passages": [
+    "She had hunted Britain over for me; had found me at the hanging-bout outside of London, and had straightway resumed her old place at my side in the placidest way and as of right.",
+    "Then our reward came: the center of the universe turned the corner and began to mend.",
+    "There were ships in the harbor, at Dover, but they were naked as to sails, and there was no sign of life about them."
+   ],
+   "mentions": [
+    "Sandy"
    ]
   },
   {
@@ -783,6 +1239,29 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 3852,
+   "passages": [
+    "When you left, three miles of the London, Canterbury and Dover were ready for the rails, and also ready and ripe for manipulation in the stock-market.",
+    "The king returned; Mordred fought him at Dover, at Canterbury, and again at Barham Down.",
+    "We imagined we had educated it out of them; they thought so, too; the Interdict woke them up like a thunderclap!"
+   ],
+   "mentions": [
+    "Brother Merlin",
+    "Clarence",
+    "King Arthur",
+    "Queen Guenever",
+    "Sir Aglovale",
+    "Sir Arthur",
+    "Sir Bedivere",
+    "Sir Brandiles",
+    "Sir Gaheris",
+    "Sir Gareth",
+    "Sir Gauter",
+    "Sir Gawaine",
+    "Sir Kay",
+    "Sir Launcelot",
+    "Sir Tor"
    ]
   },
   {
@@ -803,6 +1282,18 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 4659,
+   "passages": [
+    "The Church, the nobles, and the gentry then turned one grand, all-disapproving frown upon them and shriveled them into sheep!",
+    "But there would be no reinforcements; this was the last stand of the chivalry of England; it was all that was left of the order, after the recent annihilating wars.",
+    "Within ten short minutes after we had opened fire, armed resistance was totally annihilated, the campaign was ended, we fifty-four were masters of England."
+   ],
+   "mentions": [
+    "Brother Merlin",
+    "Church",
+    "Clarence",
+    "Sandy"
    ]
   },
   {
@@ -816,6 +1307,19 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 1272,
+   "passages": [
+    "That knight was Sir Meliagraunce, as I found out by tearing off his helmet.",
+    "About midnight I awoke, and saw that hag making curious passes in the air about The Boss’s head and face, and wondered what it meant.",
+    "Where is your hand?—give it me, dear, let me hold it—there—now all is well, all is peace, and I am happy again— we are happy again, isn’t it so, Sandy?"
+   ],
+   "mentions": [
+    "Brother Merlin",
+    "Clarence",
+    "Gaul",
+    "Hello-Central",
+    "Sandy"
    ]
   }
  ]

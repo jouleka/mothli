@@ -1,7 +1,7 @@
 {
  "slug": "mrs-dalloway",
  "rank": 143,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 71865,
  "title": "Mrs. Dalloway",
  "author": "Virginia Woolf",
@@ -11,7 +11,7 @@
  ],
  "minutes": 260,
  "short": "Mrs. Dalloway",
- "chapters": 9,
+ "chapters": 6,
  "cover": true,
  "authors": [
   {
@@ -166,6 +166,12 @@
      "from": 4,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 11788,
+   "passages": [
+    "And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
+    "“Let us go on, Septimus,” said his wife, a little woman, with large eyes in a sallow pointed face; an Italian girl.",
+    "Millicent Bruton, whose lunch parties were said to be extraordinarily amusing, had not asked her."
    ]
   },
   {
@@ -228,6 +234,24 @@
      "from": 5,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 11360,
+   "passages": [
+    "And Lucy stopped at the drawing-room door, holding the cushion, and said, very shyly, turning a little pink, Couldn’t she help to mend that dress?",
+    "It is, thought Peter Walsh, beginning to keep step with them, a very fine training.",
+    "“Don’t you want to go with them?” said Aunt Helena—old Miss Parry!—she had guessed."
+   ],
+   "mentions": [
+    "Aunt Helena",
+    "Clarissa Dalloway",
+    "Dr. Holmes",
+    "Hugh Whitbread",
+    "Lady Bruton",
+    "Mrs. Dalloway",
+    "Mrs. Walker",
+    "Peter Walsh",
+    "Rezia",
+    "Septimus Warren Smith"
    ]
   },
   {
@@ -348,6 +372,29 @@
      "from": 6,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 11271,
+   "passages": [
+    "For of all the people he had ever met Hugh was the greatest snob—the most obsequious—no, he didn’t cringe exactly.",
+    "“You have done your duty; it is up to us—” began Mr. Brewer; and could not finish, so pleasurable was his emotion.",
+    "Probably, Rezia thought, that was Sir William Bradshaw’s house with the grey motor car in front of it."
+   ],
+   "mentions": [
+    "Clarissa Dalloway",
+    "Dr. Holmes",
+    "Elizabeth",
+    "Evans",
+    "Hugh Whitbread",
+    "Lady Bexborough",
+    "Lady Bruton",
+    "Miss Isabel Pole",
+    "Mr. Dalloway",
+    "Mrs. Dalloway",
+    "Mrs. Filmer",
+    "Peter Walsh",
+    "Rezia",
+    "Sally",
+    "Septimus Warren Smith"
    ]
   },
   {
@@ -445,6 +492,29 @@
      "from": 7,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 11660,
+   "passages": [
+    "“However,” said Lady Bruton, anxious to leave the subject, “we shall hear the whole story from Peter himself.”",
+    "They thought, or Peter at any rate thought, that she enjoyed imposing herself; liked to have famous people about her; great names; was simply a snob in short.",
+    "Then Miss Kilman took her to some church in Kensington and they had tea with a clergyman."
+   ],
+   "mentions": [
+    "Clarissa Dalloway",
+    "Dr. Holmes",
+    "Elizabeth",
+    "Evans",
+    "Hugh Whitbread",
+    "Lady Bruton",
+    "Miss Brush",
+    "Miss Kilman",
+    "Mr. Dalloway",
+    "Mrs. Dalloway",
+    "Mrs. Filmer",
+    "Peter Walsh",
+    "Rezia",
+    "Sally",
+    "Septimus Warren Smith"
    ]
   },
   {
@@ -565,6 +635,33 @@
      "from": 8,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 11699,
+   "passages": [
+    "“There it is,” said Rezia, twirling Mrs. Peters’ hat on the tips of her fingers.",
+    "He went upstairs—he saw her most often at Bourton, in the late summer, when he stayed there for a week, or fortnight even, as people did in those days.",
+    "Jenny must remember the dog, Miss Elizabeth’s fox-terrier, which, since it bit, had to be shut up and might, Elizabeth thought, want something."
+   ],
+   "mentions": [
+    "Aunt Helena",
+    "Clarissa Dalloway",
+    "Daisy",
+    "Dr. Holmes",
+    "Elizabeth",
+    "Evans",
+    "Hugh Whitbread",
+    "Lady Bradshaw",
+    "Lady Bruton",
+    "Mr. Bowley",
+    "Mr. Dalloway",
+    "Mrs. Dalloway",
+    "Mrs. Filmer",
+    "Mrs. Hilbery",
+    "Mrs. Walker",
+    "Peter Walsh",
+    "Rezia",
+    "Sally",
+    "Septimus Warren Smith"
    ]
   },
   {
@@ -585,6 +682,31 @@
      "from": 9,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 5640,
+   "passages": [
+    "“We will talk later,” said Clarissa, leading him up to Aunt Helena, in her white shawl, with her stick.",
+    "That was his old trick, opening a pocket-knife, thought Sally, always opening and shutting a knife when he got excited.",
+    "“Old Mrs. Hilbery,” said Peter; but who was that? that lady standing by the curtain all the evening, without speaking?"
+   ],
+   "mentions": [
+    "Aunt Helena",
+    "Clarissa Dalloway",
+    "Elizabeth",
+    "Ellie Henderson",
+    "Hugh Whitbread",
+    "Lady Bexborough",
+    "Lady Bradshaw",
+    "Lady Bruton",
+    "Lady Rosseter",
+    "Lord Gayton",
+    "Milly Brush",
+    "Mr. Dalloway",
+    "Mr. Parry",
+    "Mrs. Dalloway",
+    "Mrs. Hilbery",
+    "Peter Walsh",
+    "Sally"
    ]
   }
  ]

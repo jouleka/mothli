@@ -1,7 +1,7 @@
 {
  "slug": "daredevil",
  "rank": 279,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75998,
  "title": "Daredevil",
  "author": "Leslie Charteris",
@@ -92,6 +92,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2592,
+   "passages": [
+    "Wherefore she went to Lord Hannassay, because he seemed to be the only friend of her father's who was in England.",
+    "After a month she began to consider herself an authority on affairs of State, for Lord Hannassay held a high post in the Home Office.",
+    "\"If it wasn't so absurd,\" said Storm, \"I'd tell you the only explanation I can see that fits.\""
    ]
   },
   {
@@ -158,6 +164,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3158,
+   "passages": [
+    "Mr. Teal loved talking shop, and would do so for hours on end if he found a listener on whom his enthusiasm was not wasted.",
+    "Inspector Teal surged across (as I have said, one has to use extraordinary words to convey his ponderous mode of progression).",
+    "\"If you know everything you know nearly everything,\" said Joe sententiously, and Mr. Teal stared at him."
+   ],
+   "mentions": [
+    "Inspector Teal",
+    "Lord Hannassay",
+    "Mr. Teal",
+    "Storm"
    ]
   },
   {
@@ -203,6 +221,23 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3242,
+   "passages": [
+    "Into this wandered Mr. Brome, continued about fifty yards, and stopped to light a cigar—a process which took him some time.",
+    "James Mattock, returning that evening, was informed that \"Mrs. Mattock\" had left, and read the note that was waiting for him uneasily.",
+    "If I printed what I've just told you there'd be a libel action within the week, and young Storm wouldn't win it!"
+   ],
+   "mentions": [
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Brome",
+    "Mr. Teal",
+    "Sir John Marker",
+    "Snooper",
+    "Storm"
    ]
   },
   {
@@ -228,6 +263,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2035,
+   "passages": [
+    "Susan Hawthorne saw the door of the library opening slowly, and her heart stood still.",
+    "He looked at Teal, and his gunmetal grey eyes were alight with challenge.",
+    "They returned to the library, and he gave Henderson his instructions."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Teal",
+    "Storm"
    ]
   },
   {
@@ -248,6 +298,25 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3781,
+   "passages": [
+    "He found the vanguard of another contingent sitting patiently on his doorstep when he got back to the Albany, and was instantly deluged with questions.",
+    "Then, without a word, Raegenssen wrote out the cheques, blotted them, and handed them back.",
+    "You've heard what they've done already—tried to poison me, shot me up, and sent the gentle Gat gunning for Susan."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Blaythwayt",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Susan Hawthorne"
    ]
   },
   {
@@ -284,6 +353,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3478,
+   "passages": [
+    "Storm breakfasted with Hannassay on the morning his lordship left for his holiday.",
+    "The Under Secretary said nothing, but the ramrod set of his giant frame was now only superficial, for Storm saw that the whole man was vibrant with tiny tremors.",
+    "Then he drew a clean sheet of paper towards him and made some notes, and when he had finished he called Teal over to study the result."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Sir John Marker",
+    "Storm",
+    "Susan Hawthorne"
    ]
   },
   {
@@ -297,6 +383,49 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3753,
+   "passages": [
+    "\"The car's in Cannon Row,\" said Storm, and led the way down the stone stairs.",
+    "\"Everybody will now move down to the far end of the room,\" said Gat Morini.",
+    "The detectives, led by Teal, poured out of the other door which led to the street, and were met by the inrush of the outside guards who had heard the explosion."
+   ],
+   "mentions": [
+    "Birdie",
+    "Captain Arden",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mr. Teal",
+    "Sir John Marker",
+    "Snooper",
+    "Storm",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3821,
+   "passages": [
+    "Immediately he heard of the display of jewels, he ordered fifty officers in plain clothes to be armed and dispatched to Moraine's.",
+    "\"What are you doing?\" asked Mr. Brome, though the question was rather unnecessary.",
+    "\"Take that man!\" he screamed, and one of the constables released his hold and came towards Storm."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mr. Blaythwayt",
+    "Mr. Brome",
+    "Mr. Eddie",
+    "Oscar Raegenssen",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -333,6 +462,57 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4765,
+   "passages": [
+    "Then he told me Raegenssen lived near by, and promptly added that women shouldn't get mixed up with crime.",
+    "Stopping only to pull on a dressing-gown, Mr. Raegenssen hastened downstairs and found the window wide open and his safe broken open.",
+    "He himself was sublimely unconcerned, for he knew exactly where he had the Great Ones of Scotland Yard."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Miss Hawthorne",
+    "Mr. Arden",
+    "Mr. Blaythwayt",
+    "Mr. Kennedy",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Sir John Marker",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3146,
+   "passages": [
+    "But you can get out of it—it nearly broke me up when I found you were in the Triangle, but it's been on my mind ever since.",
+    "He went to the City and Continental, drew some money, and made certain arrangements.",
+    "Oh—I remember the Hirondel was very battered—looked as if it had been in an air-raid."
+   ],
+   "mentions": [
+    "Bill Kennedy",
+    "Captain Arden",
+    "Cork",
+    "Gat Morini",
+    "Home Secretary",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Triangle"
    ]
   },
   {
@@ -360,6 +540,64 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2275,
+   "passages": [
+    "He was a tall loose-limbed man of rising sixty, yet the elasticity of his gait as he walked down Constitution Hill that evening showed that the years had made only superficial inroads on his physique.",
+    "\"It gives no trouble?\" he asked in German, and the man shook his head.",
+    "\"The bulls aren't after me,\" said Morini calmly."
+   ],
+   "mentions": [
+    "Gat Morini",
+    "Mecklen"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2866,
+   "passages": [
+    "Certainly, when Adventure loomed ahead, the teaching of old Smiler took no stock of convention.",
+    "What was more, she entered her part so thoroughly and she permitted herself a coarse reply which would have sent the simple Joe, had he been there to hear, purple to the ears.",
+    "It was getting her no farther in her quest, however, except that it gave her time to deduce that the French janitor had not found Prester John."
+   ],
+   "mentions": [
+    "Chief",
+    "Gat Morini",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 5714,
+   "passages": [
+    "I've sent a man round to take him, though I doubt if Olaf's still rooted in Finchley.",
+    "Seventy of these he told off to draw an inconspicuous cordon round the whole block, and thirty he sent down to cover the Tube bolt-hole at London Bridge Station.",
+    "\"D'you really think you'll get us to the station?\" he asked, and Storm showed his teeth."
+   ],
+   "mentions": [
+    "Birdie",
+    "Chief",
+    "Cork",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Lord Hannassay",
+    "Miss Hawthorne",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -380,6 +618,27 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4250,
+   "passages": [
+    "When he reached the Cockspur Street office that morning, he found that Raegenssen had not arrived, and the police were in possession.",
+    "Teal went back to the outer office and interrupted Mattock from the work of balancing a bulky ledger.",
+    "But he already knew the Triangle news by heart, and the second manifesto was by then as familiar to him as his own face."
+   ],
+   "mentions": [
+    "Birdie",
+    "Captain Arden",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mattock",
+    "Mecklen",
+    "Miss Hawthorne",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Triangle"
    ]
   },
   {
@@ -416,6 +675,27 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3911,
+   "passages": [
+    "When once the door of the sawmill had been opened, and the janitor removed without noise, the fate of the Alpha Triangle hung by a hair.",
+    "Teal went in front and Storm brought up the rear, and as the cortège came into view of the street Teal halted so suddenly that Storm trod on the prisoner's heels.",
+    "Inspector Teal cleared his throat noisily, fumbled aimlessly in his pockets, and came across a battered cigar."
+   ],
+   "mentions": [
+    "Captain Arden",
+    "Inspector Teal",
+    "Kit Arden",
+    "Lord Hannassay",
+    "Mattock",
+    "Mecklen",
+    "Miss Hawthorne",
+    "Mr. Surcon",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Sir John Marker",
+    "Storm",
+    "Triangle"
    ]
   },
   {
@@ -429,6 +709,28 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3885,
+   "passages": [
+    "\"Oh—Prester John sent you his love,\" Storm replied truthfully but uncertainly.",
+    "That evening, before he went to dinner, he made his last arrangements for the guarding of Lew Mecklen.",
+    "The four were sent to join their fellow-choristers in the bonny, bonny cells of Marlborough Street."
+   ],
+   "mentions": [
+    "Bill Kennedy",
+    "Chief",
+    "Inspector Teal",
+    "Kit Arden",
+    "Lord Hannassay",
+    "Mattock",
+    "Mecklen",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Prester John",
+    "Sir Brodie Smethurst",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -442,6 +744,28 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2239,
+   "passages": [
+    "\"We don't want to lose you,\" said Mr. Brome carefully, \"so we think you ought to go.\"",
+    "\"The bomb goes off in about two hours,\" said Mr. Brome.",
+    "\"You have nothing to be afraid of as long as you're careful,\" the Voice went on."
+   ],
+   "mentions": [
+    "Apex",
+    "Birdie",
+    "Chief",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joan Sands",
+    "Mecklen",
+    "Mr. Brome",
+    "Mr. Eddie",
+    "Mr. Teal",
+    "Prester John",
+    "Snooper",
+    "Storm",
+    "Triangle"
    ]
   },
   {
@@ -462,6 +786,52 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2750,
+   "passages": [
+    "\"What's the game?\" he asked inquisitorially, addressing the redoubtable Horring; but that holdup expert was less suave than his confrère.",
+    "Morini's hand went to his hip, and in answer to that movement Teal shifted something in his hand so that the light caught it.",
+    "The sitting-room was empty, but in that cursory glance round Storm saw that the headpieces and transmitter he had left on a chair had vanished."
+   ],
+   "mentions": [
+    "Apex",
+    "Captain Arden",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mr. Teal",
+    "Storm",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3695,
+   "passages": [
+    "Mattock had a little Joan Whose soul was blushing poor, And everywhere lamb Mattock went His Joan went on before.",
+    "\"Just by the Bank of England!\" said Storm coolly, and the Teal and Blaythwayt jaws sagged limply.",
+    "\"I hate talking like a detective story,\" Kit Arden said slowly, \"but—if you've told me the truth—it looks ... bad ... for Jimmy, doesn't it?\""
+   ],
+   "mentions": [
+    "Apex",
+    "Captain Arden",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mattock",
+    "Mecklen",
+    "Miss Sands",
+    "Mr. Blaythwayt",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -496,6 +866,27 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3412,
+   "passages": [
+    "She knew some people who were connected with the mystery: Lord Hannassay, Mattock, Raegenssen, and—Uncle Joe.",
+    "Then where did Sylvia come in, and who was Sylvia—why should she have such an incredible influence upon three men brought together practically by a fluke?",
+    "She could not understand his hesitation, until she turned and saw Terry and Ann standing behind her."
+   ],
+   "mentions": [
+    "Apex",
+    "Captain Arden",
+    "Chief",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Lord Hannassay",
+    "Mattock",
+    "Mecklen",
+    "Oscar Raegenssen",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle",
+    "Voice"
    ]
   },
   {
@@ -509,6 +900,154 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4203,
+   "passages": [
+    "Approximately at this time, John Cardan, editor of the Daily Record , left the offices of that enterprising newspaper.",
+    "The only man who seemed unaffected was Blaythwayt, who stood a little to one side, staring about him in wide-eyed curiosity.",
+    "He gave the Assistant Commissioner a brief account of the conversation, and he was still speaking when the telephone bell shrilled again."
+   ],
+   "mentions": [
+    "Apex",
+    "Bill Kennedy",
+    "Birdie",
+    "Captain Arden",
+    "Chief",
+    "Ezra Surcon",
+    "Inspector Teal",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mattock",
+    "Mr. Blaythwayt",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Prester John",
+    "Storm",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3628,
+   "passages": [
+    "They saw Malleson off in a taxi, and then hailed a second cab for themselves.",
+    "Terry went on bandaging Teal, and tried to infuse flippancy into his tone as he gave the account.",
+    "Terry went, and then Storm crossed to the telephone and called Scotland Yard."
+   ],
+   "mentions": [
+    "Apex",
+    "Bill Kennedy",
+    "Birdie",
+    "Captain Arden",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Mr. Eddie",
+    "Mr. Mannering",
+    "Mr. Teal",
+    "Prester John",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Terry",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3051,
+   "passages": [
+    "Within a few hours—she looked at her watch—within eight hours at the very limit Storm would know all about it, would be out scouring the metropolis for her.",
+    "They found their hold and, crushing the pickpocket's scraggy neck in that boa-constrictor twist, Mecklen shook him as a Great Dane might shake a poodle.",
+    "But Morini still had his gun, and he never gave Mecklen a chance to catch him off his guard."
+   ],
+   "mentions": [
+    "Birdie",
+    "Captain Arden",
+    "Chief",
+    "Gat Morini",
+    "Kit Arden",
+    "Mecklen",
+    "Storm",
+    "Susan Hawthorne",
+    "Terry",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2100,
+   "passages": [
+    "And where the Triangle went Jimmy went—even to the gallows....",
+    "\"The Triangle have blown up Piccadilly—my taxi driver told me about it,\" he said.",
+    "Mattock's bag stood on the table but Mattock himself was gone and the door leading into the passage stood wide."
+   ],
+   "mentions": [
+    "Apex",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Mattock",
+    "Storm",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 3909,
+   "passages": [
+    "Oh, by the way, Chief, Lew went slinking out to a coffee-stall just before dawn—the darn chaw-bacon!—and he came back through the garage.",
+    "It was half a second later that she saw that the Triangle was not alone on the platform.",
+    "He saw Wellington Barracks on his left, and half a minute later the taxi whisked down a side street and turned into a mews, Mecklen's cab following."
+   ],
+   "mentions": [
+    "Apex",
+    "Chief",
+    "Gat Morini",
+    "Kit Arden",
+    "Mattock",
+    "Mecklen",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 4367,
+   "passages": [
+    "There was a short silence, while Storm met his father's gaze inscrutably, and Morini propped the door, an automatic swinging unobtrusively in one hand.",
+    "I've told the Assistant Commissioner that if I'm not back in his office by twelve to-night he's to open the envelope I've given him and act on what he finds in it.",
+    "And then Susan was in the room, and a little of Storm's grimness relaxed as he heard her gasp of surprise."
+   ],
+   "mentions": [
+    "Apex",
+    "Bill Kennedy",
+    "Captain Arden",
+    "Chief",
+    "Ezra Surcon",
+    "Gat Morini",
+    "Joan Sands",
+    "Kit Arden",
+    "Lord Hannassay",
+    "Mattock",
+    "Mecklen",
+    "Miss Hawthorne",
+    "Oscar Raegenssen",
+    "Prester John",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -529,6 +1068,70 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 1975,
+   "passages": [
+    "As he replaced the instrument he saw that Teal was struggling off the sofa.",
+    "\"We'll get in through the mews—most of these old houses have back entrances that way,\" said Teal.",
+    "At the same time, the front door was unbolted without noise, and Bill Kennedy, together with some of those who were watching Buckingham Gate, came in soundlessly."
+   ],
+   "mentions": [
+    "Bill Kennedy",
+    "Birdie",
+    "Captain Arden",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Mattock",
+    "Miss Hawthorne",
+    "Mr. Kennedy",
+    "Mr. Teal",
+    "Storm",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2277,
+   "passages": [
+    "One gun motioned him away from the platform, and then returned to aim on Surcon's heart.",
+    "Slowly the Apex stepped off the daïs and walked towards one wall in the body of the room.",
+    "The Apex looked drawn and haggard suddenly, and an almost childlike puzzlement crept into his eyes."
+   ],
+   "mentions": [
+    "Apex",
+    "Captain Arden",
+    "Ezra Surcon",
+    "Gat Morini",
+    "Kit Arden",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1001,
+   "passages": [
+    "Teal was the first through, and when he saw where he was he nearly choked, for it was the narrow passage where he had caught Blaythwayt.",
+    "Teal and Storm sprinted down the mews, Teal dragging his revolver from his pocket as he went.",
+    "The black felt hat had fallen off, and they saw the greying hair which had once been Saxon yellow."
+   ],
+   "mentions": [
+    "Apex",
+    "Inspector Teal",
+    "Joan Sands",
+    "Lord Hannassay",
+    "Mattock",
+    "Mr. Teal",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   },
   {
@@ -549,6 +1152,33 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1112,
+   "passages": [
+    "Four people went back to the Albany that night, and sat in Kit's snug den smoking and clearing up the odd threads which remained of the Triangle mystery.",
+    "Hannassay was rather a brute to my mother, so when Jimmy came out of stir he had a double grudge to settle off his own bat.",
+    "They went down Buckingham Gate in procession, and all landed up in the right place."
+   ],
+   "mentions": [
+    "Apex",
+    "Bill Kennedy",
+    "Cork",
+    "Gat Morini",
+    "Inspector Teal",
+    "Joan Sands",
+    "Joe Blaythwayt",
+    "Kit Arden",
+    "Lord Hannassay",
+    "Mattock",
+    "Miss Hawthorne",
+    "Mr. Brome",
+    "Mr. Kennedy",
+    "Mr. Teal",
+    "Oscar Raegenssen",
+    "Snooper",
+    "Storm",
+    "Susan Hawthorne",
+    "Triangle"
    ]
   }
  ]

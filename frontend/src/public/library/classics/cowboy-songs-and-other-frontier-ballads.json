@@ -1,7 +1,7 @@
 {
  "slug": "cowboy-songs-and-other-frontier-ballads",
  "rank": 212,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 21300,
  "title": "Cowboy Songs, and Other Frontier Ballads",
  "author": "",
@@ -42,6 +42,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1112,
+   "passages": [
+    "\"O bury me not,\" and his voice failed there, But we took no heed of his dying prayer; In a narrow grave just six by three We buried him there on the lone prairie.",
+    "Whatever the pinch, they ne'er would flinch; They never would fret nor whine, Like good old bricks they stood the kicks In the days of Forty-Nine.",
+    "Of all the comrades that I've had There's none that's left to boast, And I am left alone in my misery Like some poor wandering ghost."
    ]
   },
   {
@@ -97,6 +103,25 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2081,
+   "passages": [
+    "I'll tell you why I left there And how I came to roam, And leave my poor old mammy, So far away from home.",
+    "His old \"buggy\" in the corner told the same old plaintive tale, His ore had left in all his poverty.",
+    "It was on Saturday night, Jesse was at home Talking with his family brave, Robert Ford came along like a thief in the night And laid poor Jesse in his grave."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 920,
+   "passages": [
+    "He called his comrade to his side, For much he had to say, In briefest words to those who were Some thousand miles away.",
+    "Home, home on the range, Where the deer and the antelope play; Where seldom is heard a discouraging word And the skies are not cloudy all day."
+   ],
+   "mentions": [
+    "Jesse"
    ]
   },
   {
@@ -110,6 +135,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2580,
+   "passages": [
+    "We fought full nine hours before the strife was o'er, The like of dead and wounded I never saw before.",
+    "When they saw their bold chief lying dead in his gore, They whooped and they yelled and we saw them no more.",
+    "My hoss throwed me off at the creek called Mud, My hoss throwed me off round the 2-U herd."
    ]
   },
   {
@@ -151,6 +182,22 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3567,
+   "passages": [
+    "So quickly then the horse police From Sidney came to view; \"Begone from here, you cowardly dogs,\" Says bold Jack Donahoo.",
+    "He first came to Texas and hired to a ranchman, Oh, I'm a young cowboy and I know I've done wrong.",
+    "My parents raised me tenderly, they had no child but me, Till I began to ramble and with them could never agree."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 926,
+   "passages": [
+    "He will put you in a wagon and be off in the rain, You will go up on Tongue River on the U-S-U range.",
+    "He started in business way down at bed rock, And made quite a streak at handling stock; Then David went from night-herding to using a sling; And, winning the battle, he became a great king."
    ]
   },
   {
@@ -187,6 +234,15 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 4083,
+   "passages": [
+    "For your wedding supper, there'll be beef and cornbread; There it is to eat when the ceremony's said.",
+    "He takened her all upon his back, Chir-u-ra-wee, upon his back, And like an old rascal went rickity rack, Sing chir-u-ra-wee, went rickity rack.",
+    "But we found great joy, old comrades, To hear, and make it die; We won bright homes for gentle ones, And now, our West, good-bye."
+   ],
+   "mentions": [
+    "Joe"
    ]
   },
   {
@@ -207,6 +263,27 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2757,
+   "passages": [
+    "'Twas all in the merry month of May When I started for Texas far away, I left my darling girl behind,— She said her heart was only mine.",
+    "Well, once near old Fort Reno, A trapper used to dwell; We called him old Pap Reynolds, The scouts all knew him well.",
+    "The sun was slowly sinking, When Maggie, my wife, and I Went riding through the valley, The tear-drops in her eye."
+   ],
+   "mentions": [
+    "Joe",
+    "Warren"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 1085,
+   "passages": [
+    "He just kept on talking till he made the boys all sick, And they began to look around just how to play a trick.",
+    "Old Dunny stood right still,—as if he didn't know,— Until he was saddled and ready for to go.",
+    "Oh, it's now we've crossed Pease River and homeward we are bound, No more in that hell-fired country shall ever we be found."
    ]
   },
   {
@@ -234,6 +311,28 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 854,
+   "passages": [
+    "Oh, I was thoughtless, young, and gay And often broke the Sabbath day, In wickedness I took delight And sometimes done what wasn't right.",
+    "With his brogan shoes and overalls, a tougher kid You never in your life before had saw."
+   ],
+   "mentions": [
+    "Joe"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 1002,
+   "passages": [
+    "His brothers they were sent for, likewise his sisters too, The doctors came and dressed his wound, but kind words proved untrue.",
+    "They took him to the graveyard and laid him away to rest, His body lies mouldering, his soul is among the blest.",
+    "They buried him quite decently; 'twas on the first of May; Come all you brave young shanty boys and for your comrade pray."
+   ],
+   "mentions": [
+    "Joe"
    ]
   },
   {
@@ -261,6 +360,17 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2555,
+   "passages": [
+    "There's no one left but me and Bet to hoe the cotton tree,— God pity any Mormon that attempts to follow me!",
+    "They held it while I mounted and gave the word to go; The shove they gave to start me warn't unreasonably slow.",
+    "No one can e'er say That ingratitude dwelt In the bosom of Turpin,— 'Twas a vice never felt."
+   ],
+   "mentions": [
+    "Bill",
+    "Texas",
+    "Uncle Sam"
    ]
   },
   {
@@ -274,6 +384,16 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1901,
+   "passages": [
+    "Her parents came to know this, That such a thing could be, A sailor Jack, a sailor lad, Just from the wars of Germany.",
+    "She picked him up all in her arms, To Tousen town she went; She soon found a doctor To dress and heal his wounds, Sing I am left alone, Sing I am left alone.",
+    "When to stop the life-blood flowing He found 'twas all in vain, The tears rolled down each man's cheek Like light showers of rain."
+   ],
+   "mentions": [
+    "Arizona",
+    "Texas"
    ]
   },
   {
@@ -287,6 +407,17 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2219,
+   "passages": [
+    "Till at length, claimed by death, He was brought to this shore And laid by the side Of the fair Fannie Moore.",
+    "She was the Red Chief's only child and sought by many a brave, But to the gallant young White Cloud her plighted troth she gave.",
+    "Work in Montana Is six months in the year; When all your bills are settled There is nothing left for beer."
+   ],
+   "mentions": [
+    "Jesse",
+    "Take",
+    "Texas"
    ]
   },
   {
@@ -300,6 +431,17 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2767,
+   "passages": [
+    "One New Year's Eve as the sun went down, she cast a wistful eye Out from the window pane as a merry sleigh went by.",
+    "Then quickly to the lighted hall her lifeless form he bore;— Young Charlottie's eyes were closed forever, her voice was heard no more.",
+    "With fights between the dancing— Till Silver Jack cleaned out the ranch And sent the mossbacks prancing."
+   ],
+   "mentions": [
+    "Arizona",
+    "Texas",
+    "Were"
    ]
   },
   {
@@ -327,6 +469,19 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 3966,
+   "passages": [
+    "He came out to New Mexico A fortune for to make, He punched the bottom out of the earth And never made a stake.",
+    "Come fill up your bottles, boys, drink Bourbon around; Here is luck to the single wherever they are found.",
+    "And I wonder if any will greet me On the sands of the evergreen shore With a hearty, \"God bless you, old fellow,\" That I've met with so often before."
+   ],
+   "mentions": [
+    "Arizona",
+    "Betsy",
+    "Mary",
+    "Texas",
+    "Were"
    ]
   },
   {
@@ -347,6 +502,14 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 727,
+   "passages": [
+    "My prison life will soon be o'er, my life will soon be gone,— May the angels waft it heavenward to a bright and happy home.",
+    "O Baby, O Baby, I've told you before, Do make me a pallet, I'll lie on the floor."
+   ],
+   "mentions": [
+    "Texas"
    ]
   },
   {
@@ -411,6 +574,23 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 15119,
+   "passages": [
+    "So no wonder he grew pale When he heard the cowboy's tale Of the men that he'd seen murdered the day before at Rocky Run.",
+    "But we found great joy, old comrades, To hear and make it die; We won bright homes for gentle ones, And now, our West, good-bye.",
+    "But the boys they knew of an old black steer, A sort of an old outlaw That ran down in the malpais At the foot of a rocky draw."
+   ],
+   "mentions": [
+    "Apache",
+    "Arizona",
+    "Bill",
+    "Frank",
+    "Larry O'Sullivan",
+    "Take",
+    "Texas",
+    "Uncle Sam",
+    "Were"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "red-nails",
  "rank": 235,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 32759,
  "title": "Red Nails",
  "author": "Robert E. Howard",
@@ -60,6 +60,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7021,
+   "passages": [
+    "And that's the only kind that came to our camp at Sukhmet—rings in their noses and their teeth filed—bah!",
+    "The whitish belly almost raked the ground, while the serrated back-bone rose higher than Conan could have reached on tiptoe.",
+    "He made less noise than a breeze blowing among the tree-trunks, but Valeria felt as if her soft boots were betraying their flight to all the forest."
    ]
   },
   {
@@ -80,6 +86,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6537,
+   "passages": [
+    "But they went on, and as they went Conan pointed out the fact that no road ran to the city from the north.",
+    "Consumed with curiosity, Valeria glided along the gallery until she came to a door above the one through which the man had passed.",
+    "Up went the sword again, with a low, beast-like cry of triumph—and then a giant form loomed behind the Xotalanc and steel flashed like a jet of blue lightning."
+   ],
+   "mentions": [
+    "Conan",
+    "Valeria"
    ]
   },
   {
@@ -109,6 +125,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4974,
+   "passages": [
+    "The People of the Feud Techotl smote on the bronze door with his clenched hand, and then turned sidewise, so that he could watch back along the hall.",
+    "Her dark, enigmatic eyes, burning with a mysterious light, never left Valeria's supple figure.",
+    "Without emotion Olmec told of hideous battles fought in black corridors, of ambushes on twisting stairs, and red butcheries."
+   ],
+   "mentions": [
+    "Conan",
+    "Techotl",
+    "Valeria",
+    "Xotalanc"
    ]
   },
   {
@@ -129,6 +157,17 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1806,
+   "passages": [
+    "The woman turned lithely, but before she could run Valeria was on her feet and had caught her arm.",
+    "The pliant cords made no great sound as they encountered the quivering body of the captive; only a sharp crackling snap, but each cord left a red streak across Yasala's dark flesh.",
+    "Through a smarting mist she saw Yasala dart across the room, fling back a bolt, throw open the copper-bound door and run down the hall."
+   ],
+   "mentions": [
+    "Conan",
+    "Prince Olmec",
+    "Valeria"
    ]
   },
   {
@@ -163,6 +202,64 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4410,
+   "passages": [
+    "One who wore a feathered head-dress had a set of pipes which he set to his lips, and even as the Tecuhltli started to shout a warning, the pipes began to skirl.",
+    "\"They would not split the clan on a foray like this,\" said Olmec, shaking his head, and regaining some of his ordinary intelligence.",
+    "\"So that's why he told Topal to kill me!\" murmured Conan, dropping to his knee beside the man, who his experienced eye told him was dying."
+   ],
+   "mentions": [
+    "Conan",
+    "Prince Olmec",
+    "Tascela",
+    "Techotl",
+    "Tolkemec",
+    "Valeria",
+    "Xotalanc",
+    "Xotalancas"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 2780,
+   "passages": [
+    "\"I know the ghost of Tolkemec dwells in the catacombs,\" she answered with a shiver.",
+    "Valeria twisted herself about in his iron grip, and when she met the burning eyes of Tascela, a chill tingled along her supple spine.",
+    "She turned and sprang toward the door, but with a movement that would have shamed a leaping panther, Tascela was before her."
+   ],
+   "mentions": [
+    "Conan",
+    "Prince Olmec",
+    "Tascela",
+    "Techotl",
+    "Tecuhltli",
+    "Tolkemec",
+    "Valeria",
+    "Xotalanc",
+    "Xotalancas"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 3615,
+   "passages": [
+    "But she discovered the secret, and barred the hidden door against him one day as he fled back from an unsuccessful raid, and the Xotalancas took him and flayed him.",
+    "On that altar lay Valeria, stark naked, her white flesh gleaming in shocking contrast to the glistening ebon stone.",
+    "The last Tecuhltli except Tascela had fallen when the princess reached the Cimmerian and the girl who had taken refuge beside him."
+   ],
+   "mentions": [
+    "Conan",
+    "Prince Olmec",
+    "Tascela",
+    "Tecuhltli",
+    "Tolkemec",
+    "Valeria",
+    "Xotalancas"
    ]
   }
  ]

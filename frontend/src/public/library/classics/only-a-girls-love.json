@@ -1,7 +1,7 @@
 {
  "slug": "only-a-girls-love",
  "rank": 216,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 53416,
  "title": "Only a Girl's Love",
  "author": "Charles Garvice",
@@ -89,6 +89,27 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4308,
+   "passages": [
+    "Why—I thought you were at the school there in Florence—why—have you come here alone?",
+    "The woman looked at him with amazement, that increased as glancing round the room she failed to see any poor child, Stella being hidden behind the antique high-backed chair.",
+    "The infinite tenderness of the last words caused Stella to stop on her way to the door; she came back, and, putting her arms around his neck, kissed him."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 3641,
+   "passages": [
+    "\"The reflection of a man's soul, Stella,\" he said.",
+    "But not so the horse; his quick, restless eye had caught sight of the shimmer of Stella's dress, and with a toss of the head he swerved aside and stood still.",
+    "\"The little white gate—to Etheridge's, the artist's?\" he said gently, with a tone of surprise."
+   ],
+   "mentions": [
+    "Mr. Etheridge",
+    "Stella"
    ]
   },
   {
@@ -160,6 +181,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3578,
+   "passages": [
+    "\"No; the proverbial lamb could not have been more quiet,\" said Stella, with a musical laugh.",
+    "The lodge-keeper heard the beat of the chestnut's feet, for which he had been listening intently, and threw open the gates, and Lord Leycester entered the grounds.",
+    "Lady Wyndward saw the frown and sought the cause, but her face showed no signs of surprise or displeasure."
+   ],
+   "mentions": [
+    "Lady Wyndward",
+    "Lord Wyndward",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -180,6 +215,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2892,
+   "passages": [
+    "Do you remember what Nelson said, when Hardy asked him why he did nothing while one of their ships was fighting two of the enemy's?",
+    "As she wrote the signature she heard a step behind her, which she knew was Leycester's.",
+    "As Leycester entered, she half rose and turned a pale, but beautiful face toward him with an expectant smile."
+   ],
+   "mentions": [
+    "Lady Wyndward",
+    "Leycester",
+    "Mr. Etheridge",
+    "Stella"
    ]
   },
   {
@@ -202,6 +249,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4107,
+   "passages": [
+    "The voice sounded on the stairs, in the hall, and a moment afterward the door opened and Stella stood looking smilingly into the room.",
+    "\"No, thanks,\" he said; then, as Stella rose and rang the bell, he walked to the easel.",
+    "\"I mean that Lord Leycester has made himself too famous—I was going to say infamous—\" A vivid crimson rushed to her face, and left it pale again the next instant."
+   ],
+   "mentions": [
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mr. Fielding",
+    "Mrs. Hamilton",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -224,6 +286,57 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2473,
+   "passages": [
+    "Stella heard a step on the threshold of the window, and turning to follow the direction of his eyes, saw the stalwart form of Lord Leycester standing in the window.",
+    "Lord Leycester's laugh chimed in, and he turned to Stella with the air of a man who has conquered and needs no more words.",
+    "\"I would not desert the pudding for anything, my lord,\" said Stella, naively."
+   ],
+   "mentions": [
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3570,
+   "passages": [
+    "\"A very substantial and responsible one, then,\" said Stella, with her little laugh.",
+    "\"Keep those dogs off my back, Leycester,\" he said.",
+    "\"Do you know what the poets say?\" \"'Count no man happy till he dies,' do you mean?\" said Stella."
+   ],
+   "mentions": [
+    "Lady Lilian",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mr. Fielding",
+    "Mrs. Hamilton",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2693,
+   "passages": [
+    "She held it so loosely that as the phæton came along the top of the bank which hid Stella, the book dropped from the lax grasp of the white fingers.",
+    "Stella took the thin, white hand, and held it for a moment; then Lady Lilian looked from one to the other.",
+    "Then, at the thought, his fiery passion broke out again, and he turned to the silent, white-faced Jasper."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lilian",
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Stella"
    ]
   },
   {
@@ -239,6 +352,22 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3610,
+   "passages": [
+    "She had told him of her walk in the woods, had told him of her meeting with Lady Lilian, but of that passionate encounter between the two men she said nothing.",
+    "Already, so it seemed to her, she felt fascinated by this beautiful creature, who appeared as perfect and faultless as one of the heathen goddesses—say Diana.",
+    "This woman had everything, while she—— The door opened and a stream of light broke in from the lamp carried by Mrs. Penfold."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lilian",
+    "Lady Wyndward",
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -252,6 +381,99 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2832,
+   "passages": [
+    "The great clock in the Hall stables chimed the half-hour—half-past seven, and the sound came floating down the valley.",
+    "Lady Wyndward had heard the announcement and had risen from where she was sitting with the Countess of Longford to welcome the guests.",
+    "There was a tall, fair girl leaning against the piano, but somehow Stella did not think it was the famous beauty."
+   ],
+   "mentions": [
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Wyndward",
+    "Leycester",
+    "Lord Wyndward",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 7820,
+   "passages": [
+    "As Stella looked up at the great beauty, she felt for the first time that her own dress, pretty as it was, was only sateen.",
+    "Lady Wyndward was making tea, but looked up and pushed a chair close beside her.",
+    "\"How good of you to come!\" she said, eagerly, and as the voice broke on Stella's ear, she knew what Lady Lenore's voice wanted."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Longford",
+    "Lady Wyndward",
+    "Leycester",
+    "Lord Charles",
+    "Mr. Etheridge",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2941,
+   "passages": [
+    "She was a girl—a mere child, as Lady Wyndward had said; never, save from her father's lips, had she heard those words before.",
+    "No, Stella, such love as I feel for you is not to be turned aside.",
+    "Something had happened to change her whole existence, it was as if the old Stella whom she knew so well had gone, and a new being, wonderfully blessed, wonderfully happy, had taken her place."
+   ],
+   "mentions": [
+    "Lady Wyndward",
+    "Leycester",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2410,
+   "passages": [
+    "\"No one seems to notice,\" she whispered behind her fan, but Lord Leycester smiled—he knew better.",
+    "If he asked her to meet him on the banks of the Styx, she would have answered as obediently.",
+    "\"Yes—no—I mean yes,\" said Stella, and a happy smile came into her eyes as she leant back."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1891,
+   "passages": [
+    "\"I—I must go to London,\" he said, brokenly.",
+    "Mechanically she rose and went over to the Venetian mirror, and looked at the reflection which beamed softly in the dim light.",
+    "With a little exclamation of self-reproach and dismay, Stella went down on her knees to collect the scattered curios."
+   ],
+   "mentions": [
+    "Lady Lenore",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -274,6 +496,57 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4771,
+   "passages": [
+    "Lord Leycester stood for a minute or two looking after the carriage that bore Stella and her uncle away; then he returned to the house.",
+    "He thought he knew one at least, and his eyes went to that mental vision of Stella again.",
+    "Lord Leicester, left alone, fell to pacing the room, his brow bent, his mind in a turmoil."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Longford",
+    "Lady Wyndward",
+    "Leycester",
+    "Lord Charles",
+    "Lord Leicester",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2729,
+   "passages": [
+    "That was almost the finishing stroke, unwittingly dealt by Stella, and he went away inwardly raging with incipient jealousy.",
+    "He went home to the Rectory and pondered, recalling all he knew of old Etheridge.",
+    "The train came up, Mr. Etheridge got into a first-class carriage, and Jasper, waiting until the last moment, sprang into one at the further end of the train."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Wyndward",
+    "Leycester",
+    "Mr. Etheridge",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3678,
+   "passages": [
+    "\"I was there the other night—I'm there every night, I'm afraid,\" he added; \"but I am referring to the night before last——\" \"Yes,\" said Jasper, intending to help him.",
+    "The captain put on his hat and turned to go, but at that moment the door opened and Scrivell entered.",
+    "\"Of course,\" said Jasper, with a smile; and he glanced at the slip of paper."
+   ],
+   "mentions": [
+    "Captain Halliday",
+    "Jasper Adelstone",
+    "Mr. Etheridge",
+    "Stella"
    ]
   },
   {
@@ -308,6 +581,22 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 6499,
+   "passages": [
+    "She had to meet Mrs. Penfold, and communicate the information that Mr. Etheridge had suddenly been called to London on important business.",
+    "\"It is not that,\" said Stella, her eyes fixed on the line of light that fell on the water from the rising moon.",
+    "\"I have no money——\" Then he started and stood before her, and what there was of manliness awoke within him."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Leycester",
+    "Miss Stella",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -328,6 +617,75 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3067,
+   "passages": [
+    "\"Are you—you are Stella!\" he said, in a voice that made her start,—it was so like her uncle's, but softer and brighter.",
+    "He seemed a queer boy; there was something almost sad in his quietness, but Stella felt that it was only temporary.",
+    "As he disappeared, Frank heaved a sigh of relief, and Stella looked at him."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 3719,
+   "passages": [
+    "\"Frank follows you like a dog, Stella,\" he said, the third evening after the boy's arrival.",
+    "As he spoke he took her hand, and held it to his lips as if he never meant to part with it, and Stella could not find a word to say.",
+    "\"All right,\" said Frank, but at the moment the fish, jack or trout, seized the bait, and with an exultant cry, Frank jerked his rod."
+   ],
+   "mentions": [
+    "Frank",
+    "Lady Lenore",
+    "Lady Wyndward",
+    "Leycester",
+    "Mr. Etheridge",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2739,
+   "passages": [
+    "And he does love you, Stella; I could see it by the way he looked at you, and you thought to hide it, and that I shouldn't see it.",
+    "\"Curs are not particularly fond of lions, but——\" Stella would hear no more, but pushed him up the stairs with anxious impatience; then she went into the studio.",
+    "\"Stay one moment—only a moment,\" he said, and in his eagerness he put out his hand and touched her arm, the arm sacred to Leycester."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Miss Stella",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1569,
+   "passages": [
+    "\"You have no right to ask me!\" said Stella, firmly.",
+    "The words had scarcely left his lips, when the rose was dashed from his hand, and Frank stood white and panting between them.",
+    "As the bantering words left the thin, smiling lips, Frank recoiled suddenly, and his face went white."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Miss Stella",
+    "Stella"
    ]
   },
   {
@@ -348,6 +706,25 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3221,
+   "passages": [
+    "She knew nothing of that meeting between the proud beauty and Jasper Adelstone.",
+    "Now as he came toward the terrace, she stood with Lady Longford and Lord Charles looking down at him.",
+    "\"What's the matter Ley?\" he asked, when the man left the room for a moment."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Ethel",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Longford",
+    "Lady Wyndward",
+    "Leycester",
+    "Lord Charles",
+    "Oliver",
+    "Stella"
    ]
   },
   {
@@ -368,6 +745,45 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2863,
+   "passages": [
+    "Lord Charles hesitated and looked up with a grave light in his eyes and a faint flush on his face.",
+    "Then she knew that Leycester had given him some missive, and she watched him closely.",
+    "\"Here is Miss Dalton dying to play, aren't you, dear?\" she said, turning to a young girl who had been watching the game."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Wyndward",
+    "Lenore",
+    "Leycester",
+    "Lord Charles",
+    "Oliver"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2390,
+   "passages": [
+    "\"I am Frank Etheridge,\" said Frank, looking up at Lord Charles, as the latter stopped at the little gate in the lane.",
+    "\"You will go, Stel; you will do what he asks!\" and Stella looked down at him with gentle wonder.",
+    "It was a happy day for me; it would be a miserable day the day you left me, Stella!"
+   ],
+   "mentions": [
+    "Charles",
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lenore",
+    "Leycester",
+    "Lord Charles",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   },
   {
@@ -381,6 +797,20 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2318,
+   "passages": [
+    "She turned and inclined her head haughtily, and waited, as if for him to speak, but Jasper remained silent.",
+    "\"Ah!\" he said, and a malignant smile curled his lips; \"I can scotch that small snake; but him—Lord Leycester!\" and his hands clinched.",
+    "Stella Etheridge shall never be Lord Leycester's wife; but neither shall a certain Lady Lenore Beauchamp."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lenore",
+    "Leycester",
+    "Miss Stella",
+    "Stella"
    ]
   },
   {
@@ -394,6 +824,74 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2815,
+   "passages": [
+    "At an early hour she heard Frank wandering up and down outside her door, and at last he knocked.",
+    "And Stella smiled as she thought in her innermost heart how sure she was of Lord Leycester not minding.",
+    "\"This way, sir,\" said Scrivell, and he opened the inner door and ushered them in."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2819,
+   "passages": [
+    "Jasper Adelstone just glanced at him, then looked at Stella—pale, beautiful and indignant.",
+    "Then he moved to the door, but paused and looked at Jasper with all the scorn and contempt he could summon up into his boyish face.",
+    "\"I would have saved you without this last step,\" he said, slowly, almost inaudibly."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Scrivell",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2871,
+   "passages": [
+    "\"Five minutes!\" said Stella, warningly; and she turned her face from him, and kept her eyes fixed on the clock.",
+    "\"You do not know Lord Leycester—you do not know—but we will not speak of that,\" she broke off, suddenly.",
+    "The door opened as he spoke, and Scrivell came in followed by Frank, who hurled Scrivell out of the way and sprang before Jasper, inarticulate with rage."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Scrivell",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2320,
+   "passages": [
+    "Leycester just glanced at him, then returned to the study of Stella's face.",
+    "He paused again, and Leycester removed his eyes from the pale face and looked at Stella.",
+    "Leycester turned to him slowly, but without speaking to him went up to Stella."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Mr. Etheridge",
+    "Stella"
    ]
   },
   {
@@ -407,6 +905,61 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3576,
+   "passages": [
+    "Striking along, careless of where he was going, he found himself at last in Pall Mall.",
+    "\"I think he will come back to-night,\" said Lenore, with a smile that was too placid to be confident or boastful.",
+    "\"This is weak of me, worse than weak, inconsiderate, Lil,\" he said, with a wan smile."
+   ],
+   "mentions": [
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Wyndward",
+    "Lenore",
+    "Leycester",
+    "Oliver",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1903,
+   "passages": [
+    "As the door closed on Lord Leycester, Stella's heart seemed to leave her bosom; it was as if all hope had fled with him, and as if her doom was irrevocably fixed.",
+    "Jasper glanced at Stella, almost with an air of command, and Stella went over to Frank and laying her hand on his arm, bent and kissed him.",
+    "As they came in sight of the Hall, shining whitely in the evening sunlight, Stella raised her eyes and looked at it, and a cold hand seemed to grasp her heart."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Scrivell",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 3048,
+   "passages": [
+    "She stood with her arms outstretched toward the white walls of the Hall, the moon shining over meadow and river, the night jay creaking in silence.",
+    "Oh, Stella, if you had seen him as I have done!—if you had heard him speak!",
+    "He stood looking down at her, his face working, then at last he answered: \"You are a brave girl, Lil,\" he said."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Lilian",
+    "Ley",
+    "Leycester",
+    "Stella"
    ]
   },
   {
@@ -427,6 +980,24 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2923,
+   "passages": [
+    "Before many weeks had elapsed since his parting with Stella, the world had decided that he was indeed very bad.",
+    "The one creature in the world—excepting Stella—who could have influenced him, knew nothing of what was going on.",
+    "Lord Charles dropped on to a chair and called for some coffee—a great deal of coffee was drank at the \"Rookery\"—but Leycester wandered about from table to table."
+   ],
+   "mentions": [
+    "Charles",
+    "Lady Ethel",
+    "Lady Lilian",
+    "Lady Longford",
+    "Lady Wyndward",
+    "Lenore",
+    "Ley",
+    "Leycester",
+    "Lord Charles",
+    "Stella"
    ]
   },
   {
@@ -447,6 +1018,42 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 3118,
+   "passages": [
+    "\"Certainly not ill,\" and he went on to explain that Frank was delicate—that all boys with fair hair and fair complexions were more or less delicate.",
+    "But I have just sent Frank in, he has been coughing terribly—he does not seem at all strong.",
+    "Mr. Etheridge was wandering about the room, smoking his pipe, his head upon his breast, buried in thought, as usual."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2998,
+   "passages": [
+    "\"I've got a little place in the Doone Valley, Devonshire, you know,\" said Lord Charles, talking to Oliver quite confidentially.",
+    "\"Ever hear anything of your people, Ley?\" he asked one night, as they sat in the living room of the hut.",
+    "But Leycester stopped suddenly; for a figure came out of one of the windows, and stood looking down at them."
+   ],
+   "mentions": [
+    "Charles",
+    "Jasper Adelstone",
+    "Lady Lilian",
+    "Lenore",
+    "Ley",
+    "Leycester",
+    "Lord Charles",
+    "Oliver",
+    "Stella"
    ]
   },
   {
@@ -460,6 +1067,86 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3901,
+   "passages": [
+    "The countess was satisfied with this, and went down to find Leycester and Lord Charles standing near the fire.",
+    "\"Will you hunt this year, Leycester?\" said the earl, addressing him at last.",
+    "\"Not too tired to see me if I come?\" she said, in a whisper, and Lady Lenore shook her head."
+   ],
+   "mentions": [
+    "Charles",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lenore",
+    "Ley",
+    "Leycester",
+    "Lord Charles",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 2342,
+   "passages": [
+    "Just as Jasper said of Stella, so she said of Leycester.",
+    "\"Nor in London,\" she said, almost quickly.",
+    "The day Leycester is married, a heavy load of care and apprehension and I shall be divorced."
+   ],
+   "mentions": [
+    "Charles",
+    "Charlie",
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Wyndward",
+    "Lenore",
+    "Leycester",
+    "Lord Charles",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 4621,
+   "passages": [
+    "\"It certainly must have been made a hundred years after the rest of the world,\" said Mr. Etheridge.",
+    "But it was not Jasper, it was a straighter, more stalwart figure, and in a moment, as he stood to look at the sea, she knew him.",
+    "\"I have come to speak to you, Jasper,\" he said, and his thin voice was strangely set and earnest."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lenore",
+    "Leycester",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 3020,
+   "passages": [
+    "So Leycester was left alone to his own wild will during those last few days, while the dressmakers and upholsterers were hard at work preparing for \"the\" day.",
+    "Silent and breathless they gained the top, and stood for a moment uncertain; then Leycester saw one of them step forward with a rope.",
+    "He looked up as Leycester entered, and raised a thin white hand to beckon him near."
+   ],
+   "mentions": [
+    "Charlie",
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Wyndward",
+    "Lenore",
+    "Leycester",
+    "Stella"
    ]
   },
   {
@@ -473,19 +1160,29 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 3874,
+   "passages": [
+    "Certainly there must be some slight fuss, and Lenore, as she thought of Leycester's absence, ascribed it to his dislike to the aforesaid fuss, and his desire to escape from it.",
+    "\"I will wear that last blue dress of Worth's, and the pearls,\" she said to her maid, and the girl started.",
+    "\"Yes, I have come back, Lady Lenore,\" he said, his voice dry and hoarse."
+   ],
+   "mentions": [
+    "Frank",
+    "Jasper Adelstone",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Wyndward",
+    "Lenore",
+    "Ley",
+    "Leycester",
+    "Stella"
    ]
   },
   {
    "chapter": 42,
    "label": "Chapter XLII",
    "people": [
-    {
-     "name": "Mr. Cook",
-     "also": [],
-     "line": "The reason is that Mr. Cook is a widely traveled man and has, therefore, been enabled to lay the plot of one of his stories in the \"land of little rain,\" another on the high seas, another in Spain and Spanish America, and to write a…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
     {
      "name": "Mr. Jackanapes",
      "also": [],
@@ -506,91 +1203,29 @@
      "line": "Like Lord Byron, she woke one morning to find herself famous; the world had pronounced her a beauty, and had elected her to one of its thrones.",
      "from": 42,
      "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Miss Vassar",
-     "also": [],
-     "line": "…5—The Gold Gleaners. 28—The Cotton Bag. 6—The Spur of Necessity. 29—Little Miss Vassar. 7—The Mysterious Mission. 30—Cast Away at the Pole. 8—The Goal of a Million. 31—The Testing of Noyes. 9—Marooned in 1492. 32—The Fateful Seventh.…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "M. Clay",
-     "also": [],
-     "line": "BERTHA CLAY LIBRARY ISSUED SEMI-MONTHLY The only complete line of Bertha M. Clay's stories.",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lord Lynne",
-     "also": [],
-     "line": "…must be added to the price per copy to cover postage. 1—A Bitter Atonement. 32—Lord Lynne's Choice. 2—Dora Thorne. 33—Set in Diamonds. 3—A Golden Heart. 34—The Romance of a Young Girl; or, The Heiress of Hill-drop. 4—Lord Lisle's…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lord Lisle",
-     "also": [],
-     "line": "…Golden Heart. 34—The Romance of a Young Girl; or, The Heiress of Hill-drop. 4—Lord Lisle's Daughter. 35—A Woman's War. 5—The Mystery of Colde Fell; or, \"Not Proven.\" 36—On Her Wedding Morn, and Her Only Sin. 6—Diana's Discipline; or…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Hutton",
-     "also": [],
-     "line": "…38—Love's Warfare. 8—Hilda's Lover; or, The False Vow; 40—A Nameless Sin. or, Lady Hutton's Ward. 9—Her Mother's Sin; or, A Bright Wedding Day. 41—A Mad Love. 10—One Against Many. 42—Hilary's Folly; or, Her Marriage Vow. 11—For Another's…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Damer",
-     "also": [],
-     "line": "…and Husband. 14—A Haunted Life. 46—Beauty's Marriage, and Between Two Sins. 15—Lady Damer's Secret. 47—The Duke's Secret. 16—His Wife's Judgment. 48—Her Second Love. 17—Lady Castlemaine's Divorce; or, Put Asunder. 49—Addie's Husband, and…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Castlemaine",
-     "also": [],
-     "line": "…Secret. 47—The Duke's Secret. 16—His Wife's Judgment. 48—Her Second Love. 17—Lady Castlemaine's Divorce; or, Put Asunder. 49—Addie's Husband, and Arnold's Promise. 19—Two Fair Women; or, Which Loved Him Best? 50—A True Magdalen; or, One…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Gwendoline",
-     "also": [],
-     "line": "…67—In Love's Crucible. 128—Society's Verdict. 68—'Twixt Love and Hate. 129—Lady Gwendoline's Dream. 69—Fair But Faithless. 130—The Rival Heiresses. 70—A Heart's Bitterness. 131—A Bride from the Sea, and Other Stories. 71—Marjorie…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Latimer",
-     "also": [],
-     "line": "…143—How Will It End? 83—A Fatal Dower. 144—The Hand Without a Wedding Ring. 84—Lady Latimer's Escape, and Other Stories. 145—A Sinful Secret. 85—A Woman's Error. 146—Lady Marchmont's Widowhood. 86—Guelda. 147—The Broken Trust. 87—Beyond…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Marchmont",
-     "also": [],
-     "line": "…Escape, and Other Stories. 145—A Sinful Secret. 85—A Woman's Error. 146—Lady Marchmont's Widowhood. 86—Guelda. 147—The Broken Trust. 87—Beyond Pardon. 148—Lady Ethel's Whim. 88—If Love Be Love. 149—A Wife's Peril. 89—A Coquette's…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Ona",
-     "also": [],
-     "line": "…Tragedy of Lime Hall. 90—In Cupid's Net, and So Near and Yet So Far. 151—Lady Ona's Sin. 91—Under a Shadow. 152—A Bitter Courtship. 92—At Any Cost, and A Modern Cinderella. 153—A Tragedy of Love and Hate. 94—Margery Daw. 154—A…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lady Aurelia",
-     "also": [],
-     "line": "More Bitter Than Death. 100—In Shallow Waters. 160—The Love of Lady Aurelia. 101—A Broken Wedding Ring. 161—His Great Temptation. 102—Dream Faces. 162—An Evil Heart. 103—Two Kisses, and The Fatal Lilies. 163—Gladys' Wedding Day. 105—A…",
-     "from": 42,
-     "from_label": "Chapter XLII"
     }
+   ],
+   "words": 4573,
+   "passages": [
+    "He was standing beside a low rustic seat which fronted the world-famous view from the Piazza at Nice.",
+    "I'll leave you to your Midsummer madness—no, to your Autumn wisdom, for, upon my word, it's the most sensible word I've heard you utter for months past!",
+    "\"Where I go I take my wife,\" he said, in his quiet way, and Stella knew that it was useless to urge him."
+   ],
+   "mentions": [
+    "Charles",
+    "Charlie",
+    "Lady Lenore",
+    "Lady Lilian",
+    "Lady Longford",
+    "Lady Trevor",
+    "Lady Wyndward",
+    "Lenore",
+    "Ley",
+    "Leycester",
+    "Lord Charles",
+    "Mr. Etheridge",
+    "Mrs. Penfold",
+    "Stella"
    ]
   }
  ]

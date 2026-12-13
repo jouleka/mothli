@@ -1,7 +1,7 @@
 {
  "slug": "helen-vardons-confession",
  "rank": 213,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76728,
  "title": "Helen Vardon's Confession",
  "author": "R. Austin Freeman",
@@ -54,6 +54,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1655,
+   "passages": [
+    "“The Spectators” stood on a shelf close to the door; a goodly row clothed in rusty calf to which the worn gilt tooling imparted a certain sumptuousness that had always seemed very pleasant to my eye.",
+    "“You might have thought of her happiness a little sooner, Vardon,” Mr. Otway remarked.",
+    "“You are taking a ridiculously wrong-headed view of the whole affair,” I heard Mr. Otway declare."
    ]
   },
   {
@@ -102,6 +108,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4746,
+   "passages": [
+    "Atra Cura As the study door closed, I sank into my easy chair with a sudden feeling of faintness and bodily exhaustion.",
+    "“Where’s your apron, Jimmy?” he asked (the pet name “Jimmy” had been evolved out of an ancient fiction that my name was Jemima).",
+    "For the eye of love is very keen and can see plainly, despite quip or joke or jovial carol, when “Black Care rides behind the horseman.”"
+   ],
+   "mentions": [
+    "Mr. Otway",
+    "Queen Anne"
    ]
   },
   {
@@ -115,6 +131,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3992,
+   "passages": [
+    "“Your father, then,” said Mr. Otway, “has mentioned to you the subject of our not entirely pleasant interview?”",
+    "“You are a true lawyer’s daughter, Miss Vardon,” said he, with a somewhat wry smile.",
+    "Mr. Otway gave me a quick glance, and I could see that he was considerably startled."
+   ],
+   "mentions": [
+    "Mr. Otway"
    ]
   },
   {
@@ -128,6 +153,31 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2948,
+   "passages": [
+    "The Eleventh Hour As I drew near the neighbourhood of our house my fears grew so that I was compelled by sheer breathlessness and the trembling of my limbs to slacken my pace.",
+    "Callously, cynically, he had driven his Juggernaut car over my father and me, his eyes fixed upon his own desires and seeing nothing else.",
+    "Those other men, too, had talked “high philosophy,” but I had forgotten utterly what it was that they had said."
+   ],
+   "mentions": [
+    "Mr. Otway",
+    "Queen Anne"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 2312,
+   "passages": [
+    "If he had suspected Mr. Otway of putting unfair pressure on me—which he would certainly have done—then I would not have answered for the consequences to Mr. Otway.",
+    "“I’ve always been very happy with you, dear old Pater,” I said; and a lump rose in my throat as I spoke.",
+    "Nor if it had been possible for me to go back on a promise voluntarily given—which it obviously was not—could Mr. Otway have been held to his."
+   ],
+   "mentions": [
+    "Mr. Otway",
+    "Queen Anne"
    ]
   },
   {
@@ -155,6 +205,35 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5798,
+   "passages": [
+    "“This is Miss Vardon, Mrs. Gregg,” said Mr. Otway, introducing me in a heavy, embarrassed manner.",
+    "And our doctor, Dr. Sharpe, knew it, too, and had warned him to be careful, had cautioned him not only to avoid over-exertion, but excessive excitement of any kind.",
+    "At length the doctor rose, and, folding his stethoscope, deliberately slipped it into his pocket and turned to Mr. Otway."
+   ],
+   "mentions": [
+    "Dr. Sharpe",
+    "Miss Vardon",
+    "Mr. Otway",
+    "Mr. Vardon"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2901,
+   "passages": [
+    "Presently I heard Dr. Bury leave the house, and then the door opened and Mr. Otway came into the room, looking like a man who had risen prematurely after a severe illness.",
+    "“It’s an unfortunate business, Helen,” he said.",
+    "“I can’t give you an answer now, Mr. Otway,” I said."
+   ],
+   "mentions": [
+    "Dr. Bury",
+    "Helen",
+    "Mr. Otway",
+    "Mrs. Gregg"
    ]
   },
   {
@@ -168,6 +247,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4176,
+   "passages": [
+    "As I walked away from Mr. Otway’s house, I think I was dimly surprised at my own self-possession.",
+    "When the marriage took place, I was under a misapprehension and I was misled by Mr. Otway.",
+    "However, I agreed to maintain a discreet reticence, and when he had made the two copies—which I carefully read through—I went out and called Jessie and the cook."
+   ],
+   "mentions": [
+    "Dr. Bury",
+    "Dr. Sharpe",
+    "Helen",
+    "Jessie",
+    "Miss Vardon",
+    "Mr. Otway"
    ]
   },
   {
@@ -181,6 +274,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4318,
+   "passages": [
+    "“I thought we had better go in together, Helen,” he said, as we exchanged a formal greeting.",
+    "“I heard my father ask where I was, and I heard Mr. Otway tell him that the marriage had taken place.”",
+    "My own reservations began to weigh on me somewhat—and Dr. Thorndyke was not quite the same type of listener as the coroner."
+   ],
+   "mentions": [
+    "Dr. Bury",
+    "Dr. Sharpe",
+    "Helen",
+    "Mr. Jackson",
+    "Mr. Otway",
+    "Mr. Vardon"
    ]
   },
   {
@@ -194,6 +301,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3718,
+   "passages": [
+    "It is a case in which one of the parties has disregarded the old legal maxim, Caveat emptor —buyer beware!",
+    "Dr. Thorndyke rose, and, stepping over to the mantelpiece, looked at the work with keen interest.",
+    "Sailing ships have to a great extent disappeared, and Miss Polton’s clients with them, while the hobby of making excellent cloth has turned out quite a profitable one."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Jessie",
+    "Mr. Jackson",
+    "Mr. Otway"
    ]
   },
   {
@@ -235,6 +354,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3680,
+   "passages": [
+    "“I beg your pardon, Miss,” he said, incredulously; “did you say Wellclose Square?”",
+    "“Is it?” said I, noting that Miss Barnard had broken out into a slow smile, which she was trying to obliterate with the lump of bread and marmalade.",
+    "Her name is really Winifred, but we call her Lilith because she looks as if she had come out of a stained-glass window."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Miss Polton"
    ]
   },
   {
@@ -248,6 +377,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3308,
+   "passages": [
+    "Although I had walked slowly, it wanted yet ten minutes to six when I passed under the side span of the Tower Bridge and came out on to the gravelled walk overlooking the river.",
+    "He paused for a few moments, and then, in a lower tone, asked hesitatingly: “I suppose, Helen, you cannot—er—guess or—ah—surmise who might have——”",
+    "As I took my way slowly back to Wellclose Square, I reflected on the new developments that my meeting with Mr. Otway had disclosed."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Mr. Jackson",
+    "Mr. Otway",
+    "Mr. Vardon"
    ]
   },
   {
@@ -275,6 +417,20 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 5334,
+   "passages": [
+    "On my landing I found Lilith and Miss Finch engaged in earnest discussion, and both greeted me as if I had returned after a long absence.",
+    "Entering the Underground Railway at Mark Lane, I came to the surface at Charing Cross Station and bore away northwards across Leicester Square.",
+    "As Mr. Campbell was speaking, a woman came out of an inner room and advanced to the counter."
+   ],
+   "mentions": [
+    "Lilith",
+    "Miss Finch",
+    "Miss Vardon",
+    "Mr. Campbell",
+    "Mr. Davenant",
+    "Mr. Otway"
    ]
   },
   {
@@ -311,6 +467,20 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4934,
+   "passages": [
+    "We decided to walk to Essex Street, in which the club had its premises, and to go by way of the side streets for greater quiet and ease of conversation.",
+    "We returned to the glass case, of which Miss Tallboy-Smith opened a door and lifted from its shelf a dainty porcelain teacup.",
+    "“I have wasted a fearful amount of your time, Mr. Davenant,” said I; “but it has been a very pleasant interlude for me.”"
+   ],
+   "mentions": [
+    "Lilith",
+    "Miss Polton",
+    "Mr. Campbell",
+    "Mr. Davenant",
+    "Mr. Otway",
+    "Titmouse"
    ]
   },
   {
@@ -324,6 +494,23 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5168,
+   "passages": [
+    "“Yes, I think I may say I did,” and here I gave her an account of Mr. Campbell’s two alternative offers.",
+    "She looked the letters through again and then asked eagerly: “There wasn’t any Wedgwood there I suppose?”",
+    "“It has been a jolly day for me, Mrs. Otway,” said Mr. Davenant, as he wished me “good-bye” at the Underground Station."
+   ],
+   "mentions": [
+    "Helen",
+    "Lilith",
+    "Miss Polton",
+    "Mr. Campbell",
+    "Mr. Davenant",
+    "Mr. Hawkesley",
+    "Mr. Otway",
+    "Sibyl",
+    "Titmouse"
    ]
   },
   {
@@ -351,6 +538,26 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4349,
+   "passages": [
+    "The Sweated Artist I had told Mr. Otway that I had to go; but I did not tell him why.",
+    "Already I began to speculate on what Mr. Campbell’s idea of “a good price” would turn out to be.",
+    "But it turned out that there was no need for scheming on my part, for chance or Providence offered me the opportunity ready-made."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Lilith",
+    "Miss Finch",
+    "Miss Tallboy-Smith",
+    "Mr. Campbell",
+    "Mr. Davenant",
+    "Mr. Hawkesley",
+    "Mr. Otway",
+    "Mrs. Gregg",
+    "Sibyl",
+    "Titmouse"
    ]
   },
   {
@@ -364,6 +571,30 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4462,
+   "passages": [
+    "She was my importation to the Magpies, and I felt that she was doing me credit.",
+    "As he unlocked the door my heart began to thump, and I cast an anxious eye on Peggy.",
+    "“Well,” said Mr. Davenant, “my law is a trifle rusty, but I should say that that agreement would not hold water.”"
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Lilith",
+    "Major Dewham-Brown",
+    "Miss Finch",
+    "Miss Helen",
+    "Miss Polton",
+    "Miss Tallboy-Smith",
+    "Miss Vardon",
+    "Mr. Davenant",
+    "Mr. Goldstein",
+    "Mr. Hawkesley",
+    "Mr. Otway",
+    "Peggy",
+    "Sibyl",
+    "Titmouse"
    ]
   },
   {
@@ -377,6 +608,24 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5226,
+   "passages": [
+    "“That’s a long price,” said Mr. Campbell, pulling a face of proportionate length.",
+    "“I suppose, Helen,” he said, after a long pause, “you realize that I love you very dearly?”",
+    "“If you say it must be, Helen, then I suppose it must,” he said, dejectedly."
+   ],
+   "mentions": [
+    "Helen",
+    "Lilith",
+    "Miss Finch",
+    "Miss Polton",
+    "Miss Tallboy-Smith",
+    "Mr. Campbell",
+    "Mr. Davenant",
+    "Mr. Hawkesley",
+    "Mr. Otway",
+    "Peggy"
    ]
   },
   {
@@ -390,6 +639,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 5873,
+   "passages": [
+    "It was due but a day or two after my parting with Jasper, and I loathed the thought of it; but it had to be; for who could say how much it might mean to Peggy?",
+    "She removed the handkerchief from her forehead and held it out towards Mr. Quecks, who took it from her and tip-toed round to where I was sitting.",
+    "Shortly after this the meeting broke up, and Peggy and I took our departure."
+   ],
+   "mentions": [
+    "Jasper",
+    "Lilith",
+    "Miss Blake",
+    "Miss Tallboy-Smith",
+    "Mr. Davenant",
+    "Mr. Hawkesley",
+    "Mr. Otway",
+    "Mr. Quecks",
+    "Peggy",
+    "Sibyl",
+    "Titmouse"
    ]
   },
   {
@@ -417,6 +685,66 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4997,
+   "passages": [
+    "It was all very well for Peggy to put it aside with the easy explanation that it was merely post-hypnotic suggestion, and that the doctors knew all about it.",
+    "My fears were relieved, indeed, for evidently Jasper’s condition was not such as to occasion alarm; but, as my anxiety subsided, other emotions made themselves felt.",
+    "“I’ve just come to see if I can do anything,” said he, when Jasper had introduced me."
+   ],
+   "mentions": [
+    "Helen",
+    "Jasper",
+    "Lilith",
+    "Miss Finch",
+    "Miss Morgan",
+    "Miss Tallboy-Smith",
+    "Mr. Davenant",
+    "Mr. Otway",
+    "Mr. Quecks",
+    "Peggy",
+    "Titmouse"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 7129,
+   "passages": [
+    "Or it may be that I had found a life of separation impossible, and had realised it consciously only when I found myself once more in Jasper’s presence.",
+    "As I came to the end of this document I raised my eyes and met Mr. Otway’s fixed on me with a very singular expression.",
+    "Having made this reply, Mr. Otway closed his eyes and took a deep breath; and I reflected on the significance of his answer."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Jasper",
+    "Lilith",
+    "Miss Polton",
+    "Mr. Otway",
+    "Mr. Vardon",
+    "Mrs. Campbell",
+    "Mrs. Gregg",
+    "Peggy"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2792,
+   "passages": [
+    "The candlestick, which was finished and successful beyond my expectations, I took upstairs to place in my trunk that I might give it to Jasper this very day.",
+    "By the time I returned, the letter from Jasper would probably have arrived and I should know how matters stood.",
+    "Mr. Otway was dead; and it was my act that sent him to his death."
+   ],
+   "mentions": [
+    "Jasper",
+    "Miss Polton",
+    "Mr. Otway",
+    "Mrs. Gregg",
+    "Peggy"
    ]
   },
   {
@@ -444,6 +772,16 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4031,
+   "passages": [
+    "And that question I could have answered in four words—Silent Willing and Suggestion.",
+    "Mrs. Gregg listened suspiciously, and as Mr. Smallwood came into sight there was a visible change in her demeanour.",
+    "Mr. Smallwood opened the drawer and produced a bunch of keys which he handed to me."
+   ],
+   "mentions": [
+    "Mr. Otway",
+    "Mrs. Gregg"
    ]
   },
   {
@@ -457,6 +795,25 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 8011,
+   "passages": [
+    "The Gathering Clouds The distaste which I felt for my errand did not prevent me from following Mr. Smallwood’s advice on the subject of punctuality.",
+    "The policeman was then called and briefly corroborated Mrs. Gregg’s evidence.",
+    "“Yes; but I was merely asked if I confirmed Mr. Otway’s evidence, which I did.”"
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Jasper",
+    "Miss Helen",
+    "Mr. Hyams",
+    "Mr. Isaacs",
+    "Mr. Otway",
+    "Mr. Smallwood",
+    "Mr. Vardon",
+    "Mrs. Campbell",
+    "Mrs. Gregg"
    ]
   },
   {
@@ -477,6 +834,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 5297,
+   "passages": [
+    "“You seem to suggest that I am charged with having brought about Mr. Otway’s death.”",
+    "He gave me the name of a suitable counsel—a rising junior named Cawley—with whom I have made the necessary arrangements.",
+    "As I walked slowly to the Temple, I turned over in my mind the significance of this strange discovery."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Jasper",
+    "Mr. Davenant",
+    "Mr. Isaacs",
+    "Mr. Otway",
+    "Mr. Polton",
+    "Mrs. Gregg",
+    "Peggy",
+    "Sibyl",
+    "Titmouse"
    ]
   },
   {
@@ -504,6 +880,25 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 7183,
+   "passages": [
+    "“You had some knowledge of the deceased, Lewis Otway, and his affairs, I understand?” said the coroner.",
+    "Then the coroner pronounced the name of Mr. Hyams, and its owner took his place by the table.",
+    "“And to plant the stick for Dr. Thorndyke to find, eh?” said one of the jurors, with a truculent leer."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Mr. Campbell",
+    "Mr. Cawley",
+    "Mr. Davenant",
+    "Mr. Hyams",
+    "Mr. Isaacs",
+    "Mr. Otway",
+    "Mr. Vardon",
+    "Mrs. Campbell",
+    "Mrs. Gregg"
    ]
   },
   {
@@ -517,6 +912,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4896,
+   "passages": [
+    "Among the Ancient Egyptians the deceased was conceived as being brought before the tribunal of Osiris to answer for his conduct during his earthly life.",
+    "By the provisions of that will Helen Otway stood to gain from eight to twelve thousand pounds by the death of her husband.",
+    "You have heard Mr. Isaacs swear that it was not there when he made out the inventory, and you will probably agree that he could hardly be mistaken."
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Mr. Isaacs",
+    "Mr. Vardon",
+    "Mrs. Gregg"
    ]
   },
   {
@@ -537,6 +945,28 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 7012,
+   "passages": [
+    "The answer again is yes; and the person who stood to gain—by liberation from an intolerable bondage—was Helen Otway.",
+    "“As a witness,” said Dr. Thorndyke, “I am not concerned with the testimony of other witnesses, but only with the facts as ascertained by me.”",
+    "“Our verdict is that the deceased, Lewis Otway, met his death as the result of a poisonous dose of nicotine administered to him by Rachel Goldstein.”"
+   ],
+   "mentions": [
+    "Dr. Thorndyke",
+    "Helen",
+    "Jasper",
+    "Maidstone",
+    "Miss Finch",
+    "Miss Vardon",
+    "Mr. Campbell",
+    "Mr. Hyams",
+    "Mr. Isaacs",
+    "Mr. Jackson",
+    "Mr. Otway",
+    "Mr. Vardon",
+    "Mrs. Gregg",
+    "Peggy"
    ]
   }
  ]

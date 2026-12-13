@@ -1,7 +1,7 @@
 {
  "slug": "the-social-cancer",
  "rank": 217,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6737,
  "title": "The Social Cancer: A Complete English Version of Noli Me Tangere",
  "author": "José Rizal",
@@ -11,7 +11,7 @@
  ],
  "minutes": 698,
  "short": "The Social Cancer",
- "chapters": 71,
+ "chapters": 69,
  "cover": true,
  "authors": [
   {
@@ -57,6 +57,12 @@
      "from": 3,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 6774,
+   "passages": [
+    "In those times the cross and the sword went hand in hand, but in the Philippines the latter was rarely needed or used.",
+    "To them was assigned the missionary field of Mindanao, which meant the displacement of the Recollect Fathers in the missions there, and for these other berths had to be found.",
+    "From the Vatican came bull after bull, from the Escorial decree after decree, only to be archived in Manila, sometimes after a hollow pretense of compliance."
    ]
   },
   {
@@ -84,6 +90,15 @@
      "from": 4,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 5694,
+   "passages": [
+    "The archaic instruction in Santo Tomas soon disgusted him and led to disagreements with the instructors, and he turned to Spain.",
+    "The friar orders looked upon themselves as the sum of human achievement in man-driving and God-persuading, divinely appointed to rule, fixed in their power, far above suspicion.",
+    "Meanwhile, the author had returned to the Philippines for a visit to his family, during which time he was constantly attended by an officer of the Civil Guard, detailed ostensibly as a body-guard."
+   ],
+   "mentions": [
+    "Filipinos"
    ]
   },
   {
@@ -127,6 +142,42 @@
      "from": 5,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3627,
+   "passages": [
+    "She had the information from a devoted pupil, whose brother was a compositor in the office of the Diario de Manila .",
+    "He was placed on the Isla de Panay when it left for Spain on September third and traveled at first as a passenger.",
+    "Rizal appeared before the tribunal bound, closely guarded by two Peninsular soldiers, but maintained his serenity throughout and answered the charges in a straightforward way."
+   ],
+   "mentions": [
+    "Filipinos",
+    "Rizal",
+    "Tagalog"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 2148,
+   "passages": [
+    "The calmest man in all Manila that day was he who must stand before the firing-squad.",
+    "There he stood, expecting a volley of Remington bullets in his back—Time was, and Life’s stream ebbed to Eternity’s flood—when the military surgeon stepped forward and asked if he might feel his pulse!",
+    "Dark Andres went his wild way to perish by the violence he had himself invoked, a prey to the rising ambition of a young leader of considerable culture and ability, a schoolmaster named Emilio Aguinaldo."
+   ],
+   "mentions": [
+    "Bonifacio",
+    "Filipinos",
+    "Rizal"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 179,
+   "passages": [
+    "Recorded in the history of human sufferings is a cancer of so malignant a character that the least touch irritates it and awakens in it the sharpest pains."
    ]
   },
   {
@@ -198,6 +249,33 @@
      "from": 8,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4779,
+   "passages": [
+    "San Diego has a population of six thousand souls and I knew every inhabitant as well as if I had been his mother and wet-nurse.",
+    "The Dominican went on in a still more indifferent tone.",
+    "“Either you withdraw what you have said or tomorrow I will report it to his Excellency!”"
+   ],
+   "mentions": [
+    "Civil Guard",
+    "Tagalog"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1038,
+   "passages": [
+    "“I have the honor of presenting to you Don Crisostomo Ibarra, the son of my deceased friend,” went on Capitan Tiago.",
+    "“I knew him well and can say that he was one of the worthiest and most honorable men in the Philippines.”",
+    "Capitan Tiago is a friend of mine and I knew your respected father."
+   ],
+   "mentions": [
+    "Dominican",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Sibyla"
    ]
   },
   {
@@ -211,6 +289,22 @@
      "from": 8,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1714,
+   "passages": [
+    "He even condescended to speak to the lame doctor, De Espadaña, who answered in monosyllables only, as he was somewhat of a stutterer.",
+    "Doctor De Espadaña, who until now had not ventured upon any conversation, thought this a good opportunity to say something.",
+    "But before visiting a country, I tried to familiarize myself with its history, its Exodus, if I may so speak, and afterwards I found everything quite natural."
+   ],
+   "mentions": [
+    "Doctor De Espadaña",
+    "Dominican",
+    "Doña Victorina",
+    "Filipinos",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Sibyla",
+    "Señor Laruja"
    ]
   },
   {
@@ -231,6 +325,33 @@
      "from": 8,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2591,
+   "passages": [
+    "“How slowly everything moves,” he murmured as he turned into Calle Sacristia.",
+    "The worst characters of the Peninsula come here, and even if a good man does come, the country soon ruins him.",
+    "The old lieutenant became silent, but still Ibarra said nothing."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Fray Damaso"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 807,
+   "passages": [
+    "Padre Damaso stood at the side of the beauty, smiling like one especially blessed.",
+    "Only the young Franciscan whom we saw not so long ago standing motionless and silent in the midst of the gaiety of the ballroom slept not, but kept vigil."
+   ],
+   "mentions": [
+    "Doña Victorina",
+    "Filipinos",
+    "Franciscan",
+    "Fray Sibyla",
+    "Padre Damaso"
    ]
   },
   {
@@ -288,6 +409,21 @@
      "from": 13,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 5188,
+   "passages": [
+    "His holdings of real estate in the city were large, and it is superfluous to state that the opium monopoly controlled by him and a Chinese brought in large profits.",
+    "He married a pretty young woman of Santa Cruz, who gave him social position and helped him to make his fortune.",
+    "The little girl grew up under the care of her aunt Isabel, that good old lady of monkish urbanity whom we met at the beginning of the story."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Dominican",
+    "Filipinos",
+    "Fray Damaso",
+    "Indians",
+    "Padre Damaso",
+    "Tagalog"
    ]
   },
   {
@@ -301,6 +437,18 @@
      "from": 13,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3367,
+   "passages": [
+    "Maria Clara wanted to embrace her aunt for this speech, but hearing a carriage stop, she turned pale.",
+    "Soon the two lovers, fleeing from the dust raised by Aunt Isabel’s broom, found themselves on the azotea where they could commune in liberty among the little arbors.",
+    "Once you disappeared suddenly and when you returned you brought a crown of leaves and orange blossoms, which you placed upon my head, calling me Chloe."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Prosperous Voyages",
+    "Virgin"
    ]
   },
   {
@@ -321,6 +469,57 @@
      "from": 12,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1963,
+   "passages": [
+    "The noise of the stones being crushed to fill the puddles and the merry clank of the heavy fetters on the swollen ankles seemed to remain with Ibarra.",
+    "In an elegant victoria he thought he recognized Padre Damaso, grave and frowning, but he had already passed.",
+    "He gave little heed to Ermita, the phenix of nipa that had rearisen from its ashes under the form of blue and white houses with red-painted roofs of corrugated iron."
+   ],
+   "mentions": [
+    "Padre Damaso",
+    "Tagalog"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 1567,
+   "passages": [
+    "“Where are you going?” asked the friar of Maria Clara and Aunt Isabel, who were about to enter a silver-mounted carriage.",
+    "Fray Sibyla looked at the old man in surprise.",
+    "After they had conversed a while longer on unimportant subjects, Fray Sibyla took his departure."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Dominican",
+    "Franciscan",
+    "Fray Sibyla",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Sibyla",
+    "Santiago",
+    "Señor Laruja"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 1278,
+   "passages": [
+    "But that which always attracts particular notice is what might be called a peninsula of forest in the sea of cultivated fields.",
+    "The people thought that he had been spirited away, when a bad odor from the neighboring wood attracted the attention of some herdsmen.",
+    "The agricultural methods introduced and encouraged by his father spread rapidly, new settlers poured in, the Chinese came, and the settlement became a village with a native priest."
+   ],
+   "mentions": [
+    "Filipinos",
+    "Fray Damaso",
+    "Santiago",
+    "Spaniard",
+    "Tagalog"
    ]
   },
   {
@@ -334,6 +533,34 @@
      "from": 8,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2102,
+   "passages": [
+    "All this was true, but they laughed at him behind his back and in secret called him “Sacristan Tiago.”",
+    "As we have said, Fray Salvi was very assiduous in the fulfilment of his duties, too assiduous, the alferez thought.",
+    "Whenever these scandals reached the ears of Padre Salvi, he would smile, cross himself, and recite a paternoster."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Civil Guard",
+    "Franciscan",
+    "Padre Damaso"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1519,
+   "passages": [
+    "It is also related that the people of New Guinea preserve the bones of their dead in chests and maintain communication with them.",
+    "If I didn’t know you and was not sure that you are a man I would say that you were certainly a Spaniard of the Civil Guard, since you ask questions just as he did.",
+    "The old man did not seem to pay any attention to these demonstrations as he went toward a pile of skulls and knelt to look earnestly for something among the bones."
+   ],
+   "mentions": [
+    "Civil Guard",
+    "Spaniard",
+    "Tagalog"
    ]
   },
   {
@@ -347,6 +574,17 @@
      "from": 18,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1211,
+   "passages": [
+    "Followed by an aged servant, Ibarra left the carriage and dismissed it with a wave of his hand, then gravely and silently turned toward the cemetery.",
+    "The fat curate ordered me to do so and to take it to the cemetery of the Chinamen.",
+    "After a moment of hesitation Ibarra went up to him quickly and dropping a heavy hand on his shoulder, asked in a husky voice, “What did you do with my father?”"
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Franciscan",
+    "Padre Damaso"
    ]
   },
   {
@@ -405,6 +643,15 @@
      "from": 21,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 3175,
+   "passages": [
+    "“Some thunderbolts that will kill people and burn down houses,” returned the Sage seriously.",
+    "The Sage raised his head and saw a man of thirty or thirty-five years of age smiling at him.",
+    "“Oh, but divine Justice and divine Purity saw the future before the creation,” answered the old man, as he rose shuddering."
+   ],
+   "mentions": [
+    "Tagalog"
    ]
   },
   {
@@ -418,6 +665,15 @@
      "from": 22,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1469,
+   "passages": [
+    "On the second floor of the church tower were the two boys whom we saw talking to the Sage.",
+    "“On you, Basilio, I impose a fine of two reals for not ringing the bells in time,” he said in a voice so hollow that his throat seemed to lack vocal chords.",
+    "As they disappeared among the shadows below Basilio stood speechless, listening to the sounds of his brother’s body striking against the steps."
+   ],
+   "mentions": [
+    "Sage Tasio"
    ]
   },
   {
@@ -438,6 +694,17 @@
      "from": 21,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1916,
+   "passages": [
+    "The Church does not gratuitously save the beloved souls for you nor does it distribute indulgences without payment.",
+    "She was what the Tagalogs call kayumanguing-kaligátan ; that is, her color was a clear, pure brown.",
+    "Then Sisa smiled happily and resolved that she would not eat that night, because what remained was not enough for three."
+   ],
+   "mentions": [
+    "Crispin",
+    "Sage Tasio",
+    "Virgin"
    ]
   },
   {
@@ -451,6 +718,21 @@
      "from": 22,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1948,
+   "passages": [
+    "“Father came?” asked Basilio, instinctively examining the face and hands of his mother.",
+    "“Mother, I’ve thought of a plan tonight,” said Basilio after a few moments’ silence.",
+    "“What can I say but yes?” said Sisa as she embraced her son."
+   ],
+   "mentions": [
+    "Crispin",
+    "Don Rafael",
+    "Franciscan",
+    "Sage Tasio",
+    "Sisa",
+    "Thou",
+    "Virgin"
    ]
   },
   {
@@ -491,6 +773,20 @@
      "from": 25,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2191,
+   "passages": [
+    "“I thought, so many more the better,” answered the simple Sister Juana, smiling.",
+    "“Well, I’ll know how to get out,” answered Brother Pedro with sublime confidence.",
+    "“Basilio is at home, but Crispin stayed here,” answered Sisa, “and I want to see him.”"
+   ],
+   "mentions": [
+    "Basilio",
+    "Civil Guard",
+    "Crispin",
+    "Fray Salvi",
+    "Padre Damaso",
+    "Sisa"
    ]
   },
   {
@@ -518,6 +814,18 @@
      "from": 26,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 3894,
+   "passages": [
+    "Two men dressed in deep mourning stood gazing at the water from a little elevation: one was Ibarra and the other a youth of humble aspect and melancholy features.",
+    "Then I began to get impatient and saw that I was about to do something indiscreet, since to be a good Christian and to preserve one’s dignity are not incompatible.",
+    "The first reading exercise is some devotional book, then the catechism; the reader is called Casaysayan ."
+   ],
+   "mentions": [
+    "Indians",
+    "Padre Damaso",
+    "Sage Tasio",
+    "Tagalog"
    ]
   },
   {
@@ -531,6 +839,53 @@
      "from": 14,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 4066,
+   "passages": [
+    "“Go on, you have our undivided attention!” said the notables alluded to and some others who considered Capitan Basilio a great orator.",
+    "“Write it down, Señor Director, two hundred pesos for the theater,” said Don Filipo.",
+    "“Let’s adopt it for the time being and humiliate that fellow,” said others, indicating Don Filipo."
+   ],
+   "mentions": [
+    "Bagumbayan",
+    "Basilio",
+    "Don Filipo",
+    "Don Rafael",
+    "Sage Tasio"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 2654,
+   "passages": [
+    "The soldiers were leaving the house and were alone, as they had arrested nothing more than the hen which Sisa had been fattening.",
+    "“At least, let me go ahead of you some distance,” she begged, when she felt them take hold of her brutally and push her along.",
+    "“Yes, the hen is always worth more than the chicks,” Sisa herself answered when she observed that the soldiers were silent."
+   ],
+   "mentions": [
+    "Basilio",
+    "Crispin",
+    "Sage Tasio",
+    "Sisa"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 1155,
+   "passages": [
+    "There was a great deal of comment on the arrival of Maria Clara, accompanied by her Aunt Isabel.",
+    "“No, we rather find the night pleasant and the breeze delicious,” answered Ibarra.",
+    "Fray Salvi smiled and began to talk of commonplace things, of the weather, of the town, and of the fiesta."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Fray Salvi",
+    "Maria Clara",
+    "Sisa"
    ]
   },
   {
@@ -586,6 +941,18 @@
      "from": 30,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 4347,
+   "passages": [
+    "“We ought to have heard mass first,” sighed Aunt Isabel, clasping her hands.",
+    "At the approach of the bankas the herons took to flight, and Maria Clara followed them with her gaze as they flew in the direction of the neighboring mountain.",
+    "It was a large one, as Leon had said, speckled, and on its back grew the green moss which is to the caymans what gray hairs are to men."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Maria Clara",
+    "Tagalog"
    ]
   },
   {
@@ -613,6 +980,28 @@
      "from": 31,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 4154,
+   "passages": [
+    "From his hiding-place Padre Salvi saw Maria Clara, Victoria, and Sinang wading along the border of the brook.",
+    "“An unfortunate woman who has become insane from fear and sorrow,” answered Don Filipo.",
+    "“Well then, this is my present,” he said as he gave one piece to Maria Clara."
+   ],
+   "mentions": [
+    "Albino",
+    "Aunt Isabel",
+    "Basilio",
+    "Civil Guard",
+    "Don Filipo",
+    "Don Rafael",
+    "Fray Salvi",
+    "Iday",
+    "Leon",
+    "Maria Clara",
+    "Padre Damaso",
+    "Sinang",
+    "Sisa",
+    "Victoria"
    ]
   },
   {
@@ -640,6 +1029,22 @@
      "from": 21,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 4304,
+   "passages": [
+    "“Ah, you here?” he asked, gazing at Ibarra with a strange expression.",
+    "Eve was a good woman, sprung from the hands of God—they say that Doña Consolacion is evil and it’s not known whose hands she came from!",
+    "The thought of Maria Clara was in his mind and his promise must be fulfilled."
+   ],
+   "mentions": [
+    "Civil Guard",
+    "Elias",
+    "Indians",
+    "Maria Clara",
+    "Padre Damaso",
+    "Sage Tasio",
+    "Santo Tomas",
+    "Tagalog"
    ]
   },
   {
@@ -674,6 +1079,56 @@
      "from": 14,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3040,
+   "passages": [
+    "The house itself is filled with plants and flower-pots on stands of Chinese porcelain.",
+    "Musicians praise his funeral march, “El Sauce,” 2 and deplore his lack of musical education, since with his genius he might have brought glory to his country.",
+    "Typical sketches of them may be found in Foreman’s The Philippine Islands , Chap."
+   ],
+   "mentions": [
+    "Basilio",
+    "Capitan Tiago",
+    "Chinaman",
+    "Dominican",
+    "Padre Damaso",
+    "Rizal",
+    "Sage Tasio",
+    "Santa Cruz",
+    "Sister Rufa",
+    "Spaniard",
+    "Tagalog"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 2503,
+   "passages": [
+    "Then turning to Ibarra, who had become thoughtful, he said, “You dine with us also, you’ll be all alone in your house.”",
+    "They were ushered into a large room filled with people, some of whom came forward to greet Ibarra, for his name was now well known.",
+    "Maria Clara divined that there must be some misfortune there, and full of interest she asked concerning the strange creature."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Basilio",
+    "Capitan Tiago",
+    "Civil Guard",
+    "Crispin",
+    "Filipinos",
+    "Fray Salvi",
+    "Iday",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Sinang",
+    "Sisa",
+    "Spaniard",
+    "Victoria",
+    "Virgin"
    ]
   },
   {
@@ -715,6 +1170,31 @@
      "from": 35,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2561,
+   "passages": [
+    "Chananay and Balbino were very good, though a little hoarse; the latter made one break, but together, and as regards earnest effort, they were admirable.",
+    "Then homage was paid to Terpsichore in many homes, but especially in that of the cultured Filipino millionaire, where we were all invited to dine.",
+    "Padre Damaso smashed a lamp with his fist because up to now he hasn’t won on a single card."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Chinaman",
+    "Civil Guard",
+    "Dominican",
+    "Don Rafael",
+    "Filipinos",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Salvi",
+    "Indians",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Santa Cruz",
+    "Santiago",
+    "Tagalog",
+    "Virgin"
    ]
   },
   {
@@ -737,6 +1217,28 @@
      "from": 23,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1940,
+   "passages": [
+    "To this the pious women answered, “Even so, the marriage of so many Chinamen at once would be little short of a miracle and their wives would convert them.”",
+    "The hermano mayor for this day had sent servants to seek in the streets for whomsoever they might invite, as did he who gave the feast of which the Gospel tells us.",
+    "Devoutly the curious spectators knelt at the passage of the float of the Mother of God, reciting Credos and Salves fervently."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Don Filipo",
+    "Franciscan",
+    "Fray Damaso",
+    "Indians",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Reverend Fray Damaso Verdolagas",
+    "Sage Tasio",
+    "Santiago",
+    "Virgin"
    ]
   },
   {
@@ -750,6 +1252,22 @@
      "from": 37,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 1389,
+   "passages": [
+    "“What has that to do with the drama?” testily inquired the nervous leader of the Tertiary Brethren.",
+    "Ibarra stood in one corner while Maria Clara knelt near the high altar in a space which the curate had had the courtesy to order the sacristans to clear for her.",
+    "He noticed Ibarra and with a special wink gave to understand that he would not overlook that youth in his prayers."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Prince Villardo",
+    "Sage Tasio",
+    "Tagalog"
    ]
   },
   {
@@ -786,6 +1304,31 @@
      "from": 38,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 3474,
+   "passages": [
+    "Padre Manuel Martin turned pale and swallowed hard that was better than his!",
+    "He began with a “ Mana capatir con cristiano ,” 4 followed by an avalanche of untranslatable phrases.",
+    "He spoke of the times when every Filipino upon meeting a priest took off his hat, knelt on the ground, and kissed the priest’s hand."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Civil Guard",
+    "Elias",
+    "Filipinos",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Sibyla",
+    "Indians",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Sister Puté",
+    "Sister Rufa",
+    "Tagalog",
+    "Thou"
    ]
   },
   {
@@ -806,6 +1349,41 @@
      "from": 39,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 3518,
+   "passages": [
+    "With the music came the alcalde, the municipal officials, the friars, with the exception of Padre Damaso, and the Spanish employees.",
+    "With surprise he noticed Elias, who with a significant wink gave him to understand that he should remember the warning in the church.",
+    "On hearing his voice Maria Clara felt her strength leave her and fell half-fainting into the arms of her friends."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Elias",
+    "Franciscan",
+    "Fray Salvi",
+    "History",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Sage Tasio",
+    "San Diego",
+    "Señor Ibarra",
+    "Spaniard"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1221,
+   "passages": [
+    "Greatly to his surprise he found himself face to face with the severe and mysterious figure of Elias.",
+    "“You have enemies in high and low places,” continued Elias, without heeding the young man’s words.",
+    "“I have had to believe greatly in God, because I have lost faith in men,” answered the pilot, avoiding the question."
+   ],
+   "mentions": [
+    "Elias",
+    "Tagalog"
    ]
   },
   {
@@ -847,6 +1425,25 @@
      "from": 41,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 3404,
+   "passages": [
+    "“I was told of this yesterday,” said the alcalde, “but at that time his Excellency had not yet fully decided.”",
+    "The alcalde quoted this in French, so the employees, thinking that his Honor had cracked a joke, began to laugh in appreciation of it.",
+    "“Nevertheless,” answered the alcalde, seeing that Ibarra was silent, “when we consider certain buildings, as, for example, this schoolhouse, we need an expert.”"
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Captain-General",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Sibyla",
+    "Indians",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Señor Ibarra"
    ]
   },
   {
@@ -881,6 +1478,25 @@
      "from": 35,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2178,
+   "passages": [
+    "“You saw that Spanish mestizo go out through the sacristy in the midst of the sermon?”",
+    "“What are you saying, Capitana Maria!” exclaimed the first, clasping her hands.",
+    "“It seems to me that you don’t love your children as God commands,” said Sister Rufa in a rather severe tone."
+   ],
+   "mentions": [
+    "Basilio",
+    "Capitan Tiago",
+    "Captain-General",
+    "Don Filipo",
+    "Franciscan",
+    "Padre Damaso",
+    "Pope",
+    "Señor Ibarra",
+    "Sister Rufa",
+    "Spaniard",
+    "Tagalog"
    ]
   },
   {
@@ -901,6 +1517,24 @@
      "from": 43,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 1225,
+   "passages": [
+    "“Don’t cry, daughter,” said Aunt Isabel, as she polished the bright plates of the mirrors with a piece of chamois.",
+    "The Captain-General is coming, he’ll want to see you, and your eyes are all red.",
+    "Would these cries unheard by men reach the throne of God or be heard by the Mother of the distressed?"
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Captain-General",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Sibyla",
+    "Pope",
+    "Santiago",
+    "Thou",
+    "Virgin"
    ]
   },
   {
@@ -921,6 +1555,31 @@
      "from": 13,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 2877,
+   "passages": [
+    "“If I am not mistaken,” said the latter with a slight bow, “he is the young man who this morning had a quarrel with Padre Damaso over the sermon.”",
+    "Neither the Dominican nor the Augustinians could endure the thought that they had been so coldly received on a Franciscan’s account.",
+    "The Captain-General rose and began to walk back and forth in the room."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Captain-General",
+    "Dominican",
+    "Filipinos",
+    "Franciscan",
+    "Fray Sibyla",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "San Diego",
+    "Santiago",
+    "Señor Ibarra",
+    "Sinang",
+    "Spaniard",
+    "Tagalog"
    ]
   },
   {
@@ -941,6 +1600,26 @@
      "from": 45,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 2133,
+   "passages": [
+    "“Señor Alcalde,” said Ibarra in a low voice, “do they administer those blows as a punishment for sin or simply because they like to do so?”",
+    "But why record here what he said in Latin, Tagalog, and Spanish, all in verse—this poor victim of the gobernadorcillo?",
+    "Terror and melancholy settled down upon Ibarra’s heart as he listened to the voice from the window where he stood."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Captain-General",
+    "Franciscan",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Sage Tasio",
+    "San Diego",
+    "Señor Ibarra",
+    "Tagalog",
+    "Tertiary Sisters",
+    "Virgin"
    ]
   },
   {
@@ -968,6 +1647,23 @@
      "from": 46,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 3698,
+   "passages": [
+    "The story goes that on the day after her wedding, when she was talking with her husband, who was then a corporal, she had said Pilipinas .",
+    "Doesn’t this book say that Alonso Saavedra gave the country that name in honor of the prince, Don Felipe?",
+    "She then caught Sisa with one hand and, whipping her with the other, began to dance about."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Civil Guard",
+    "Filipina",
+    "Indians",
+    "Maria Clara",
+    "Señor Ibarra",
+    "Sinang",
+    "Sisa",
+    "Tagalog"
    ]
   },
   {
@@ -995,6 +1691,31 @@
      "from": 47,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 2804,
+   "passages": [
+    "“May God reward them also in the next life,” muttered old Tasio as he went away.",
+    "The curate arose and approached Don Filipo, with whom he began an animated conversation.",
+    "The crowd maintained its hostile attitude, so he looked about him for help and noticed Ibarra."
+   ],
+   "mentions": [
+    "Andeng",
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Captain-General",
+    "Civil Guard",
+    "Don Filipo",
+    "Doña Consolacion",
+    "Elias",
+    "Franciscan",
+    "Manila",
+    "Maria Clara",
+    "Padre Salvi",
+    "Prince Villardo",
+    "Sage Tasio",
+    "San Diego",
+    "Señor Ibarra",
+    "Sinang"
    ]
   },
   {
@@ -1008,6 +1729,17 @@
      "from": 48,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 680,
+   "passages": [
+    "“How were you able to quiet the disturbance last night?” asked Ibarra, looking steadily at him.",
+    "“You haven’t time now, sir?” asked Lucas bitterly, placing himself in front of the young man."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Civil Guard",
+    "Elias",
+    "Tagalog"
    ]
   },
   {
@@ -1049,6 +1781,87 @@
      "from": 49,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 4375,
+   "passages": [
+    "As at the time we saw her in Manila, she now supported her lame husband on her arm.",
+    "Don Tiburcio then saw a patch of blue sky and asked to be introduced to her.",
+    "Every time Capitan Tiago saw her and recalled having made love to her in vain he forthwith sent a peso to the church for a mass of thanksgiving."
+   ],
+   "mentions": [
+    "Andeng",
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Captain-General",
+    "Doña Victorina",
+    "Filipinos",
+    "Indians",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Pope",
+    "Santa Cruz",
+    "Santiago",
+    "Sinang",
+    "Spaniard",
+    "Victoria",
+    "Virgin"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 927,
+   "passages": [
+    "No one who knew the Franciscan had suspected in him such tender feelings, no one had believed that under his rude and rough exterior there might beat a heart.",
+    "Then raising his voice he approached Linares and said to him, “Come, boy, let’s talk to Santiago.”",
+    "“Padre, I’m the brother of the man who was killed on the day of the fiesta,” began Lucas in tearful accents."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Doña Victorina",
+    "Franciscan",
+    "Fray Damaso",
+    "Fray Salvi",
+    "Linares",
+    "Lucas",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Santiago"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 2039,
+   "passages": [
+    "“Well, I feel very sorry about it,” said the doctor; “Padre Damaso also will regret it very much.”",
+    "“Take one more grain,” Sinang whispered, as she offered her a white tablet that she took from a small glass tube.",
+    "Aunt Isabel had never heard a Quaker preach or she would also have trembled."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Doctor De Espadaña",
+    "Doña Victorina",
+    "Fray Salvi",
+    "Linares",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Santa Cruz",
+    "Santiago",
+    "Señor Ibarra",
+    "Sinang",
+    "Tagalog",
+    "Victoria",
+    "Virgin"
    ]
   },
   {
@@ -1062,6 +1875,21 @@
      "from": 24,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2346,
+   "passages": [
+    "“Who are you?” he asked in Tagalog in an imperious tone, cocking the weapon.",
+    "Having sought in vain for some survivor of the family that caused the misfortunes of mine, I’ve decided to leave the province where I live and move toward the North among the independent pagan tribes.",
+    "“Let us try it before we resort to violent measure,” answered Elias."
+   ],
+   "mentions": [
+    "Captain-General",
+    "Civil Guard",
+    "Elias",
+    "Madrid",
+    "Rizal",
+    "San Diego",
+    "Tagalog"
    ]
   },
   {
@@ -1082,6 +1910,50 @@
      "from": 53,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 3415,
+   "passages": [
+    "The cockpit of San Diego does not differ from those to be found in other towns, except in some details.",
+    "“Let’s take him up, what’s the difference?” said Bruno.",
+    "“Wait!” said Tarsilo, as he gazed at him fixedly, eye to eye, while both turned pale."
+   ],
+   "mentions": [
+    "Basilio",
+    "Capitan Tiago",
+    "Captain-General",
+    "Civil Guard",
+    "Lucas",
+    "Pablo",
+    "San Diego",
+    "Sinang",
+    "Sisa"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 1724,
+   "passages": [
+    "Doña Consolacion slowly turned her head, calmly looked her over again, and once more spat, this time with greater disdain.",
+    "“Train your woman better, buy her some decent clothes, and if you haven’t any money left, rob the people—that’s what you’ve got soldiers for!” yelled Doña Victorina.",
+    "Linares was talking with Maria Clara, Sinang, and Victoria, and as he had heard nothing of the quarrel, became rather uneasy at sight of his cousins."
+   ],
+   "mentions": [
+    "Capitan Tiago",
+    "Captain-General",
+    "Civil Guard",
+    "Doña Consolacion",
+    "Doña Victorina",
+    "Fray Salvi",
+    "Indians",
+    "Linares",
+    "Manila",
+    "Maria Clara",
+    "Muse",
+    "Santiago",
+    "Sinang",
+    "Victoria"
    ]
   },
   {
@@ -1095,6 +1967,21 @@
      "from": 3,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 845,
+   "passages": [
+    "At the appearance of Ibarra, Linares turned pale and Maria Clara’s cheeks flushed crimson.",
+    "Among the laborers Ibarra caught sight of Elias, who, as he saluted him along with the others, gave him to understand by a look that he had something to say to him."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Elias",
+    "Linares",
+    "Lucas",
+    "Maria Clara",
+    "Padre Damaso",
+    "Ñor Juan"
    ]
   },
   {
@@ -1108,6 +1995,19 @@
      "from": 56,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 3718,
+   "passages": [
+    "“I appreciate your thoughtfulness, but you might simply have invited him to accompany you,” answered Elias naturally.",
+    "Remember what the prudence of the Captain-General de la Torre 1 accomplished.",
+    "“Reform in the priesthood,” answered Elias in a sad and discouraged tone."
+   ],
+   "mentions": [
+    "Captain-General",
+    "Civil Guard",
+    "Elias",
+    "Madrid",
+    "Maria Clara"
    ]
   },
   {
@@ -1121,6 +2021,49 @@
      "from": 57,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 2997,
+   "passages": [
+    "If she swears, they call her a perjurer; if she weeps, they say that she is acting; and that she blasphemes when she calls on God.",
+    "When he thought that he had reached a place where he was not known, he hired himself out as a laborer in the house of a rich man in the province of Tayabas.",
+    "“Neither is there liberty without strife!” answered Elias."
+   ],
+   "mentions": [
+    "Elias",
+    "Gomez",
+    "History",
+    "Indians",
+    "Manila",
+    "Santo Tomas",
+    "Spanish-Filipino",
+    "Tertiary Sisters"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 1178,
+   "passages": [
+    "While the good Linares was in the midst of his soliloquy, Padre Salvi came in.",
+    "“But if Padre Damaso doesn’t pardon him?” asked Capitan Tiago in a low voice.",
+    "“Tell me, little friend,” he asked, “is Maria angry with me?”"
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Doña Victorina",
+    "Franciscan",
+    "Fray Salvi",
+    "Linares",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Santiago",
+    "Señor Ibarra",
+    "Sinang",
+    "Victoria"
    ]
   },
   {
@@ -1141,6 +2084,19 @@
      "from": 59,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 1483,
+   "passages": [
+    "“Have you spoken to Elias?” asked a voice.",
+    "“Cut!” called Lucas, still staring at the other.",
+    "“Do you know why Elias is tall to the alferez and of medium height to the curate?” asked the Tagalog thoughtfully."
+   ],
+   "mentions": [
+    "Elias",
+    "Lucas",
+    "Manila",
+    "Padre Damaso",
+    "Tagalog"
    ]
   },
   {
@@ -1154,6 +2110,67 @@
      "from": 3,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "She could furnish names to the families interested and only asked for a few alms to succor the Pope in his needs.",
+    "Other names resound within the walls of the schools, there where we heard only those of St. Thomas, Suarez, Amat, Sanchez, 3 and others who were the idols of our times.",
+    "“So, according to you, the Jesuits keep up with progress ?” asked Don Filipo in wonder."
+   ],
+   "mentions": [
+    "Civil Guard",
+    "Don Crisostomo",
+    "Don Filipo",
+    "Pope",
+    "Sage Tasio",
+    "Santo Tomas",
+    "Señor Ibarra",
+    "Sister Rufa",
+    "Sister Sipa",
+    "Tertiary Sisters"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 1994,
+   "passages": [
+    "The devout women then think it time to cease the movement of their lips in order to kiss the curate’s hand, but Padre Salvi takes no notice of them.",
+    "“It’ll be acknowledged, Padre, it’ll be acknowledged—and perhaps you’ll get a miter!” answered the glowing alferez, glancing at the cuffs of his uniform.",
+    "“I should say so!” answered Ibarra, as he opened a chest and took out a bundle of papers."
+   ],
+   "mentions": [
+    "Doña Consolacion",
+    "Elias",
+    "Manila",
+    "Maria Clara",
+    "Padre Salvi",
+    "Spaniard"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 1990,
+   "passages": [
+    "Maria Clara had said that she was not hungry and had seated herself at the piano in company with the merry Sinang, who was murmuring mysterious words into her ear.",
+    "“Open, in the King’s name, open at once, or we’ll break the door down,” answered an imperious voice in Spanish.",
+    "Leaving the hill, Elias descended to the lake and ran along the shore excitedly."
+   ],
+   "mentions": [
+    "Andeng",
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Elias",
+    "Fray Salvi",
+    "Linares",
+    "Maria Clara",
+    "Padre Salvi",
+    "Santiago",
+    "Sinang",
+    "Virgin"
    ]
   },
   {
@@ -1167,6 +2184,32 @@
      "from": 20,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2298,
+   "passages": [
+    "In the house opposite, another window was now timidly opened to reveal Sister Rufa, she who did not wish to cheat or be cheated.",
+    "“Yes,” continued the old lady, “after striking Padre Damaso there wasn’t anything left for him to do but to kill Padre Salvi.”",
+    "“I could have caught him last night!” he sighed, as he took off the bandage and stood erect to recover the face and form of Elias."
+   ],
+   "mentions": [
+    "Archbishop",
+    "Bruno",
+    "Capitan Tiago",
+    "Civil Guard",
+    "Don Crisostomo",
+    "Don Filipo",
+    "Elias",
+    "Lucas",
+    "Manila",
+    "Maria Clara",
+    "Pablo",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Pope",
+    "Sister Puté",
+    "Sister Rufa",
+    "Spaniard",
+    "Virgin"
    ]
   },
   {
@@ -1180,6 +2223,23 @@
      "from": 64,
      "from_label": "Chapter 62"
     }
+   ],
+   "words": 2600,
+   "passages": [
+    "The curate saluted Doña Consolacion, who responded with a yawn, and took his seat in the big chair under his Majesty’s portrait.",
+    "The wretched boy looked about him as if seeking something and noticed Doña Consolacion, at sight of whom he smiled sardonically.",
+    "When Tarsilo again came up his features were contracted and livid."
+   ],
+   "mentions": [
+    "Bruno",
+    "Don Crisostomo",
+    "Doña Consolacion",
+    "Filipinos",
+    "Lucas",
+    "Muse",
+    "Padre Salvi",
+    "Tagalog",
+    "Tarsilo"
    ]
   },
   {
@@ -1193,6 +2253,27 @@
      "from": 65,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 1265,
+   "passages": [
+    "Capitana Tinay wept and called upon her son Antonio.",
+    "Antonio, the son of Capitana Tinay, appeared crying like a baby, which only added to the lamentations of his family.",
+    "Motionless, with lips contracted and eyes full of silent tears, she saw her two sons move away; her firmness, her dumb grief surpassed that of the fabled Niobe."
+   ],
+   "mentions": [
+    "Albino",
+    "Andong",
+    "Basilio",
+    "Capitana Maria",
+    "Capitana Tinay",
+    "Don Crisostomo",
+    "Don Filipo",
+    "Doray",
+    "Elias",
+    "Manila",
+    "Sage Tasio",
+    "Sinang",
+    "Ñor Juan"
    ]
   },
   {
@@ -1236,6 +2317,159 @@
      "from": 66,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 3677,
+   "passages": [
+    "He wrote a cheap little work demonstrating that the Indians are not capable of being anything but mechanics.",
+    "“But, Tinchang, it was the first time that I ever saw him, that I ever heard him spoken of!”",
+    "“But it’s said that this filibuster is the descendant of Spaniards,” observed the one-armed man, without looking at any one in particular."
+   ],
+   "mentions": [
+    "Bagumbayan",
+    "Capitan Tiago",
+    "Capitan Tinong",
+    "Captain-General",
+    "Civil Guard",
+    "Don Crisostomo",
+    "Gomez",
+    "Indians",
+    "Jesuits",
+    "Manila",
+    "Manilans",
+    "Padre Salvi",
+    "Santiago",
+    "Tagalog",
+    "Virgin"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 3941,
+   "passages": [
+    "Capitan Tinong had returned to his home sick, pale, and swollen; the excursion had not done him good.",
+    "“I’ve heard it said that your Reverence is leaving the town, Padre Salvi?” inquired the new major, whose fresh star had made him more amiable.",
+    "“What are you thinking of doing?” asked Ibarra, trying to read the look in her eyes."
+   ],
+   "mentions": [
+    "Antonio",
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Capitan Tinong",
+    "Captain-General",
+    "Civil Guard",
+    "Crisostomo Ibarra",
+    "Don Primitivo",
+    "Doña Victorina",
+    "Elias",
+    "Franciscan",
+    "Fray Sibyla",
+    "Indians",
+    "Latinist",
+    "Linares",
+    "Lucas",
+    "Manila",
+    "Maria Clara",
+    "Padre Salvi",
+    "Padre Sibyla",
+    "Santiago",
+    "Señor Ibarra",
+    "Virgin"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 2546,
+   "passages": [
+    "At that moment they reached the Pasig and the banka began to ascend the current.",
+    "“You are the master of your own will, sir, and of your future,” he said to Crisostomo, who had remained silent.",
+    "He gazed at his robust arms and, adopting the only course left, began to row with all his might toward Talim Island, just as the sun was rising."
+   ],
+   "mentions": [
+    "Baltazar",
+    "Captain-General",
+    "Civil Guard",
+    "Elias",
+    "Jesuits",
+    "Manila"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 1205,
+   "passages": [
+    "Without reading or even seeing it the maiden sat staring at the newspaper which gave an account of the death of Ibarra, drowned in the lake.",
+    "Maria Clara approached him slowly, fell upon her knees, and raising her tear-stained face toward his asked in a low, scarcely audible tone, “Do you still love me?”",
+    "With bowed head Fray Damaso went away, sad and sighing."
+   ],
+   "mentions": [
+    "Franciscan",
+    "Fray Damaso",
+    "Linares",
+    "Maria Clara",
+    "Padre Damaso",
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 2717,
+   "passages": [
+    "“Sell these brooms,” said the grandfather to the young woman, “and buy something for the children, for tomorrow is Christmas.”",
+    "“Yours is not a little good fortune, to get off free in these times!” said Capitan Basilio to Don Filipo.",
+    "To his great surprise he saw that his mother had plunged into the thick undergrowth and was going through the wooden gateway that opened into the tomb of the old Spaniard at the foot of the balete."
+   ],
+   "mentions": [
+    "Basilio",
+    "Capitan Tiago",
+    "Cicero",
+    "Crispin",
+    "Don Crisostomo",
+    "Don Filipo",
+    "Iday",
+    "Linares",
+    "Maria Clara",
+    "Padre Salvi",
+    "Sage Tasio",
+    "San Diego",
+    "Sinang",
+    "Sisa",
+    "Sister Rufa",
+    "Spaniard",
+    "Tagalog",
+    "Victoria"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 1803,
+   "passages": [
+    "The victorious alferez returned to Spain a major, leaving his amiable spouse in her flannel camisa, the color of which is now indescribable.",
+    "The distinguido thrust his head out to look, just as a flash of lightning furrowed the heavens with a vein of fire and sent a horrible crash earthwards. “ Jesús! ” he exclaimed, also crossing himself.",
+    "Had the Lord abandoned his altar in the nunnery so that He no longer heard her supplications?"
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Capitan Tiago",
+    "Capitan Tinong",
+    "Doña Victorina",
+    "Linares",
+    "Manila",
+    "Maria Clara",
+    "Padre Damaso",
+    "Padre Salvi",
+    "Reverend Father",
+    "San Diego",
+    "Virgin"
    ]
   }
  ]

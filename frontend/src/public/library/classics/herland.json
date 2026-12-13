@@ -1,7 +1,7 @@
 {
  "slug": "herland",
  "rank": 245,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 32,
  "title": "Herland",
  "author": "Charlotte Perkins Gilman",
@@ -64,6 +64,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4182,
+   "passages": [
+    "They needed a doctor, and that gave Jeff an excuse for dropping his just opening practice; they needed Terry’s experience, his machine, and his money; and as for me, I got in through Terry’s influence.",
+    "“Yes, but how will they get up?” asked Jeff.",
+    "And from what we could see of the sides—and that icy ridge at the back end—“It’s a pretty enterprising savage who would manage to get into it,” Jeff said."
    ]
   },
   {
@@ -84,6 +90,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3947,
+   "passages": [
+    "Even Terry’s ardor was held in check by his firm conviction that there were men to be met, and we saw to it that each of us had a good stock of cartridges.",
+    "There it was, about four miles off, the same town, we concluded, unless, as Jeff ventured, they all had pink houses.",
+    "Then we found ourselves much in the position of the suffragette trying to get to the Parliament buildings through a triple cordon of London police."
+   ],
+   "mentions": [
+    "Jeff",
+    "Terry"
    ]
   },
   {
@@ -104,6 +120,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4585,
+   "passages": [
+    "“Not half bad,” said Terry, surveying himself in a long mirror.",
+    "“This thing is a regular fortress—and no women built it, I can tell you that,” said Terry.",
+    "“Never thought I’d live to be bossed by a lot of elderly lady acrobats,” Terry protested."
+   ],
+   "mentions": [
+    "Jeff",
+    "Terry"
    ]
   },
   {
@@ -124,6 +150,16 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4392,
+   "passages": [
+    "“It’s not quite vertical here, you see,” said Terry, full of pride and enthusiasm.",
+    "Then Celis set up the little tripod again, and looked back at us, knocking it down, pointing at it, and shaking her short curls severely.",
+    "Nothing irritated Terry more than to have us assume that there were no men; but there were no signs of them in the books they gave us, or the pictures."
+   ],
+   "mentions": [
+    "Jeff",
+    "Terry"
    ]
   },
   {
@@ -137,6 +173,18 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4532,
+   "passages": [
+    "We did get away, as described, and were peacefully brought back again without, as Terry complained, even the satisfaction of hitting anybody.",
+    "And when Jeff told them of the effect of dogs on sidewalk merchandise and the streets generally, they found it hard to believe.",
+    "“A lot of traditions as old as Herodotus—and about as trustworthy!” he said."
+   ],
+   "mentions": [
+    "Jeff",
+    "Somel",
+    "Terry",
+    "Zava"
    ]
   },
   {
@@ -150,6 +198,36 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3903,
+   "passages": [
+    "Compared with the other lands and other races I knew, the United States of America had always seemed to me, speaking modestly, as good as the best of them.",
+    "He looked so amazed and outraged that Jeff and I laughed outright, but she went on gently.",
+    "When I got this far in my reading I went to Somel for more light."
+   ],
+   "mentions": [
+    "Jeff",
+    "Somel",
+    "Terry",
+    "Zava"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 4070,
+   "passages": [
+    "Jeff said he loved Zava like an aunt—“only jollier than any aunt I ever saw”; Somel and I were as chummy as could be—the best of friends; but it was funny to watch Terry and Moadine.",
+    "When they are babies, we do speak of them, at times, as ‘Essa’s Lato,’ or ‘Novine’s Amel’; but that is merely descriptive and conversational.",
+    "“You’ll find they have their faults too,” Terry insisted; and partly in self-defense, we all three began to look for those faults of theirs."
+   ],
+   "mentions": [
+    "Jeff",
+    "Moadine",
+    "Somel",
+    "Terry",
+    "Zava"
    ]
   },
   {
@@ -177,6 +255,37 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4435,
+   "passages": [
+    "Jeff looked more like—well, like a Huguenot Lover; and I don’t know what I looked like, only that I felt very comfortable.",
+    "As I’ve said, I had never cared very much for women, nor they for me—not Terry-fashion.",
+    "When Jeff said, taking the fruit basket from his adored one, “A woman should not carry anything,” Celis said, “Why?” with the frankest amazement."
+   ],
+   "mentions": [
+    "Jeff",
+    "Moadine",
+    "Somel",
+    "Terry"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 4588,
+   "passages": [
+    "“We are together now,” urged Alima, looking proudly at Terry’s stalwart nearness.",
+    "From the first memory, they knew Peace, Beauty, Order, Safety, Love, Wisdom, Justice, Patience, and Plenty.",
+    "“You know my stupidities by heart, and I do not want to show them to Ellador—she thinks me so wise!”"
+   ],
+   "mentions": [
+    "Alima",
+    "Celis",
+    "Ellador",
+    "Jeff",
+    "Somel",
+    "Terry"
    ]
   },
   {
@@ -197,6 +306,22 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3892,
+   "passages": [
+    "It took me a long time, as a man, a foreigner, and a species of Christian—I was that as much as anything—to get any clear understanding of the religion of Herland.",
+    "They applied their minds to the thought of God, and worked out the theory that such an inner power demanded outward expression.",
+    "As to the names, Alima, frank soul that she was, asked what good it would do."
+   ],
+   "mentions": [
+    "Alima",
+    "Celis",
+    "Ellador",
+    "Jeff",
+    "Moadine",
+    "Somel",
+    "Terry",
+    "Zava"
    ]
   },
   {
@@ -210,6 +335,21 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 4744,
+   "passages": [
+    "We had discussed—at least Ellador and I had—the conditions of The Great Adventure, and thought the path was clear before us.",
+    "The thing that Terry had so complained of when we first came—that they weren’t “feminine,” they lacked “charm,” now became a great comfort.",
+    "To hear him rage you’d not have believed that he loved Alima at all—you’d have thought that she was some quarry he was pursuing, something to catch and conquer."
+   ],
+   "mentions": [
+    "Alima",
+    "Celis",
+    "Ellador",
+    "Jeff",
+    "Moadine",
+    "Motherhood",
+    "Terry"
    ]
   },
   {
@@ -244,6 +384,23 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 4877,
+   "passages": [
+    "“If the people had come after us according to the directions we left, there’d have been quite a different story!” said Terry.",
+    "When I tried to tell Ellador that women too felt so, with us, she drew away from me, and tried hard to grasp intellectually what she could in no way sympathize with.",
+    "If Mr. Lucretius had asked him how he came to be in his wife’s bedroom overlooking her morals, what could he have said?"
+   ],
+   "mentions": [
+    "Alima",
+    "Celis",
+    "Ellador",
+    "Jeff",
+    "Moadine",
+    "Motherhood",
+    "Somel",
+    "Terry",
+    "Zava"
    ]
   }
  ]

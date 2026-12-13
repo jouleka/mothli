@@ -1,9 +1,9 @@
 {
  "slug": "limanora",
  "rank": 293,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76533,
- "title": "Limanora : $b the Island of Progress",
+ "title": "Limanora: the Island of Progress",
  "author": "Godfrey Sweven",
  "blurb": "\"Limanora : the island of progress\" by Godfrey Sweven is a utopian speculative novel written in the early 20th century. It presents a hidden island civilization devoted to scientific, ethical, and physiological “progress,” told through a castaway narrator who is examined, rehabilitated, and…",
  "genres": [
@@ -35,6 +35,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Book I, Chapter I",
+   "people": [],
+   "words": 4163,
+   "passages": [
+    "It was capable of being moulded into the most delicate lace-work, and yet could be made as massive as marble walls of Eastern palaces that were built for both pleasure and siege.",
+    "It was in the primary or simplest vocabulary of Limanora, the vocabulary that Noola had taught me.",
+    "But his long and painful self-discipline in Broolyi has shortened the process; and he will soon be able to keep step with his old comrades."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Book I, Chapter II",
    "people": [
@@ -45,6 +56,34 @@
      "from": 2,
      "from_label": "Book I, Chapter II"
     }
+   ],
+   "words": 2898,
+   "passages": [
+    "They wept as I bent their thoughts to the weary mission of this lofty spirit amongst men, and His despair as He saw them turn in contempt from Him.",
+    "This passionate devotion to a dead Christ had found Him in living form and had crucified Him again.",
+    "And the Limanoran medical sages had taken advantage of this prophetic provision of nature."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Book I, Chapter III",
+   "people": [],
+   "words": 3088,
+   "passages": [
+    "They knew that there never could be any complete rest for a living system short of death.",
+    "For generations their biologists, anatomists, and physicists had studied the wing-power of animals with a view to the practical mastery of it for the Limanorans themselves.",
+    "They were short and squat; and this, with their broad chests, great heads, and long arms, would have led Europeans to call the Limanorans gnomes."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Book I, Chapter IV",
+   "people": [],
+   "words": 4730,
+   "passages": [
+    "The Limanorans looked back to that stage of their development with a shudder, so far in the mists and darkness of animalism did it seem.",
+    "What could be nobler than such intellectual brilliancy of intercourse as is recorded in the biographies of the great men and beautiful and refined women of the West!",
+    "Nothing did the Limanorans so shudder at as the chance of perpetuating the methods and habits of this early and undeveloped stage throughout later life."
    ]
   },
   {
@@ -58,6 +97,121 @@
      "from": 5,
      "from_label": "Book I, Chapter V"
     }
+   ],
+   "words": 3649,
+   "passages": [
+    "The name Fialume came repeatedly into their conversations with each other till at last it roused my curiosity.",
+    "So they sent with me Thyriel, who, I long afterwards found, had been selected by the sages as my spiritual twin as soon as they had tested my past history, my faculties, and my possibilities.",
+    "She showed me why we had risen so high into upper air far above most of the Limanorans who were flying with us."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Book I, Chapter VI",
+   "people": [],
+   "words": 7461,
+   "passages": [
+    "For I now felt that, however superior Thyriel was to myself in instincts and development and beauty of soul, she was completely overshadowed by this spirit of centuries.",
+    "They came nearest of all to the ideal beauty and the haughty bearing of aristocratic Europe.",
+    "It took but a few years to master the recorded lore of the Leomo, the work of our predecessors had made it so easy, and it was an epoch in our existence when we began the practical part of our training."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Book I, Chapter VII",
+   "people": [],
+   "words": 3147,
+   "passages": [
+    "This little people was itself the Vulcan that turned the bowels of the world into smelting-works and used the mighty forces lying underneath the crust of our orb with the ease of a smith at his forge.",
+    "They rose picturesque and romantic from the top of lonely rocks, like the castles of the Rhine, dominating the whole locality.",
+    "The Leomo felt daily the pulse of Lilaroma as a doctor would that of his most valued fever patient."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Book I, Chapter VIII",
+   "people": [],
+   "words": 3810,
+   "passages": [
+    "One day on their return they told me that I was to be admitted to Rimla, which they explained to mean the centre of force.",
+    "Upon the slope of Lilaroma they utilised the miles of snow surface and gathered their gleam into a few heat-engines that sent the generated electricity into Rimla.",
+    "The Limanorans did not need to grow the plants and trees that used to produce their food."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Book I, Chapter IX",
+   "people": [],
+   "words": 6003,
+   "passages": [
+    "Every Limanoran except the young and undeveloped had as the result of attention to health in past ages what they called the conscience of the health.",
+    "Their hearing could detect any change in the normal beat of the heart and even the passage of the blood in the veins, which, Thyriel has told me, sounded like the liquid rhythm of mountain-rills.",
+    "They were the ailments of childhood and youth; and hundreds of the Limanorans now grew up without once experiencing any one of them."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Book I, Chapter X",
+   "people": [],
+   "words": 4876,
+   "passages": [
+    "Long-continued emotional dialogues would proceed in companies where I could not hear a sound, and at the end Thyriel would tell me the intricacies of the interplay of thought and emotion.",
+    "There was to me something very winsome in most of them, even when saying and doing nothing; and in Thyriel, although my intellect told me she was not what Europeans call beautiful, this became ravishing.",
+    "It was thus too I came to understand the passion they had for Firlalain, as this section of Oomalefa was called."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Book I, Chapter XI",
+   "people": [],
+   "words": 4010,
+   "passages": [
+    "Any curiosity Thyriel or I could have felt was repressed by these ominous symbols; for this people never relied on mere authority.",
+    "We had done all that we could and were sent out to Oomalefa to uncloud our troubled minds.",
+    "But Thyriel was silently decided in her dissent."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Book I, Chapter XII",
+   "people": [],
+   "words": 3537,
+   "passages": [
+    "As we approached Oolorefa it seemed to me that we had made a mistake and come to the wrong building; for it rang with the most entrancing music and I thought that it must be the cathedral of the island.",
+    "This was the great Ooloran that I had come to see, and only the most skilled musician and architect was allowed to sit down at the key-board.",
+    "This criticism I brought down on me from my guide when I expressed amazement at the beauty of the music and the resulting design in one chapel, and attempted to translate the word “genius” into Limanoran."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Book I, Chapter XIII",
+   "people": [],
+   "words": 5220,
+   "passages": [
+    "No sooner had I done so than the whizzing sound which accompanied our flight ceased and in a moment we were at our destination, close to the peak of Lilaroma.",
+    "All the members of the Lilamo were called up, and in a few minutes were assembled in the observatory.",
+    "It took them as many days as the tornado lasted hours to generate and store in Rimla all this energy which was now falling useless, or rather mischievous, upon the face of the ocean."
+   ],
+   "mentions": [
+    "Thyriel"
    ]
   },
   {
@@ -78,6 +232,41 @@
      "from": 14,
      "from_label": "Book I, Chapter XIV"
     }
+   ],
+   "words": 8125,
+   "passages": [
+    "Even the best of these islanders were as far behind the Limanorans in true human qualities as they thought themselves in advance of apes.",
+    "He announced that he had sent envoys to the Isle of Devils to open intercourse with it, but they were not allowed to approach.",
+    "Step by step the Lilamo brought their new weapon to perfection; at any moment they could concentrate the forces of Rimla into this faculty of the lilaran."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Book I, Chapter XV",
+   "people": [],
+   "words": 3257,
+   "passages": [
+    "What I had taken for smaller and higher terraces and bastions were the walls of towers and square citadels that seemed built to outlast the wars of Titans.",
+    "By means of the duomovamolan, a marvellous instrument which reversed the processes of Oolorefa, we heard the harmony that the worlds made in their motions.",
+    "We gazed, and the stars in their silver motions, motions unnoticed by the naked eye, told their tale in sweet harmony."
+   ],
+   "mentions": [
+    "Lilamo",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Book I, Chapter XVI",
+   "people": [],
+   "words": 4246,
+   "passages": [
+    "My first visit to the great building, which they called Terralona, or millenarium, was not long after the final repulse of Choktroo.",
+    "It was called Ciralaison, or the museum of terrors.",
+    "The next scene that came through the lens was one of the most envied of Christendom."
    ]
   },
   {
@@ -91,6 +280,15 @@
      "from": 2,
      "from_label": "Book I, Chapter II"
     }
+   ],
+   "words": 13963,
+   "passages": [
+    "It was this that gave them such hypnotic power over Choktroo and his followers.",
+    "One of the most interesting departments of Minella, as this great building was called, was that which contained the measurers of time.",
+    "He told me that the earth was then tremulous with suppressed passion, and that far off in his old home in the Pacific her heart was about to break."
+   ],
+   "mentions": [
+    "Thyriel"
    ]
   },
   {
@@ -104,6 +302,30 @@
      "from": 18,
      "from_label": "Book II, Chapter I"
     }
+   ],
+   "words": 12261,
+   "passages": [
+    "At first I thought the impulse had come from Thyriel, and then from my proparents or my teachers.",
+    "The Floramo afterwards brought out the oxygen-storing power of the shrub more strongly by careful cultivation and selection.",
+    "As usual they followed up the steps of the Floramo, and created what the botanical families had found in nature."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Book II, Chapter II",
+   "people": [],
+   "words": 4360,
+   "passages": [
+    "The tissues and nerves of every Limanoran felt the stimulus; each worked with a will.",
+    "It was thought that, as every Limanoran would be awake and on the alert at dawn, help in any emergency could easily be procured.",
+    "But, as soon as it revealed the approach of the soul, the friends of Tamarna were brought near her, all who had magnetic affinities with her, and especially her betrothed Omirlo."
+   ],
+   "mentions": [
+    "Limanoran"
    ]
   },
   {
@@ -117,6 +339,17 @@
      "from": 20,
      "from_label": "Book II, Chapter III"
     }
+   ],
+   "words": 11702,
+   "passages": [
+    "But, when all was well and the families of the Piramo were busy again at the expansion of meteorology, he knew that the old nausea had returned with redoubled force.",
+    "A European would have called their farewells dull and emotionless, if not stony-hearted.",
+    "The Limanorans would gladly abandon the delight of recognising and loving again the souls they knew and loved, if only to be free from such a horror."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Ooaromo",
+    "Thyriel"
    ]
   },
   {
@@ -130,6 +363,87 @@
      "from": 21,
      "from_label": "Book II, Chapter IV"
     }
+   ],
+   "words": 4285,
+   "passages": [
+    "There were we together to see the flaming picture the set of sun drew on Lilaroma.",
+    "It became a complete puzzle to me, when I saw the horror with which the Limanorans looked on oratory.",
+    "The offer was readily accepted; for it was clear that nothing would then be left in Limanora worth plundering."
+   ],
+   "mentions": [
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Book II, Chapter V",
+   "people": [],
+   "words": 3451,
+   "passages": [
+    "He who was the sole guide of language would be the master of Limanora, not in the shallow sense of a ruler, but in that of the complete arbiter of its destinies.",
+    "There had grown up an instinct in them that moulded their sentences into what Europeans would have called poems.",
+    "It was the play of meaning, the opalescent glimmer of light in language that rendered European poetry so beautiful and undyingly suggestive."
+   ],
+   "mentions": [
+    "Limanoran"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Book II, Chapter VI",
+   "people": [],
+   "words": 4976,
+   "passages": [
+    "After what I had heard in depreciation of literature such as I had been accustomed to in Europe, I was somewhat startled at this invitation.",
+    "My spirit of enquiry stirred my guardians, and I soon knew from them that this was the first publication of a new book, called Human Sculpture.",
+    "Every book was sacred to the Limanorans which threw light upon the track ahead into the darkness; and so long as it still gave light where light was needed, it remained sacred."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Book II, Chapter VII",
+   "people": [],
+   "words": 15589,
+   "passages": [
+    "Step by step (and each step, I came afterwards to feel, represented a Limanoran generation) they traced it back to its secret.",
+    "And here was I, only fulfilling the instinct and bursting into the appropriate transports of passion, reined in by what I thought at first the cynicism of my Juliet.",
+    "We saw a Limanoran on the stage in Loomiefa passing through the new transmutation from mortal to immortal."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Book II, Chapter VIII",
+   "people": [],
+   "words": 5925,
+   "passages": [
+    "As we flew across the upper slopes of the mountain we found out that the aërial stranger had settled upon one of the lonelier heights of the island of Broolyi.",
+    "The Broolyian monarch saw the peril of his too great success, and set the stranger and his balloons aside in time to let the popular enthusiasm cool.",
+    "When the sentries awoke and the troops began to move about in preparation for their struggle, the medical embassy had winged its way back to Limanora."
+   ],
+   "mentions": [
+    "Limanoran"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Book II, Chapter IX",
+   "people": [],
+   "words": 9276,
+   "passages": [
+    "Monthly, almost weekly, it met to agree on questions and schemes which had no connection with the world outside of Limanora.",
+    "Reason was at the back of every word and act of the Limanorans; a new feature or thought or discovery had to prove itself worthy and real before it was accepted.",
+    "They smiled at the farce that went on in Tirralaria, a farce that at intervals culminated in tragedy."
+   ],
+   "mentions": [
+    "Limanoran"
    ]
   },
   {
@@ -143,6 +457,76 @@
      "from": 24,
      "from_label": "Book II, Chapter VII"
     }
+   ],
+   "words": 4656,
+   "passages": [
+    "The word Manora occurred too often on the lips and in the minds of my neighbours and friends to escape my observation and on inquiry I found it meant the decennial review.",
+    "The decennial development of the Leomo was graphically focussed in pictures that told their story in a flash even to the least mature.",
+    "In the West we should have called the passionate ardour with which they threw off scheme after scheme, inspiration of the highest order."
+   ],
+   "mentions": [
+    "Limanoran"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Book II, Chapter XI",
+   "people": [],
+   "words": 22610,
+   "passages": [
+    "Though all phases of the civilisation were reviewed in relation to the future, generally one phase took prominence and gave character to each Imanora.",
+    "One by one these had been antiquated and Limanoran civilisation had now found as the basis for its moral code the principle of the cosmos, that of evolution.",
+    "They rose from the idrovamolan with an intense loathing for all forms of deceit, so impressive was the drama they saw enacted in Aleofane."
+   ],
+   "mentions": [
+    "Deity",
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Book II, Chapter XII",
+   "people": [],
+   "words": 7541,
+   "passages": [
+    "This they knew as soon as they began to study the natural history of Limanora and of the archipelago around it.",
+    "But when Thyriel gazed at it and then at the agitation of the fireflies abreast of us, she knew it was the reflection of the great antarctic torch-mountains.",
+    "Then Thyriel took flight from above, and with the impetus we bore ourselves and the boat through one of the passages past the jagged tooth of rock."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Book II, Chapter XIII",
+   "people": [],
+   "words": 12114,
+   "passages": [
+    "They would have to resign for many centuries the conquests of the elements and of the forces of nature, that they had achieved in Limanora.",
+    "This unconscious meliorism was considered by the Limanorans as little better than the development of animals, when left to themselves.",
+    "Following their analogy from man, they occasionally allowed themselves to think that this was the brain of God, the concentration of His thought-energy."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Book II, Chapter XIV",
+   "people": [],
+   "words": 5002,
+   "passages": [
+    "Then had come a sudden and ominous lull during the latter half of the Manora; the earth had grown quiescent and the whole summit of Limanora stood vivid and clear in the azure.",
+    "We did not encumber ourselves with more than we thought would be essential for the long air-journey back to Riallaro.",
+    "But I am persuaded that after seeing me drawn by you safely to land she went off before the favouring wind towards Limanora for help."
+   ],
+   "mentions": [
+    "Limanoran",
+    "Thyriel"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-man-who-mastered-time",
  "rank": 254,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76503,
  "title": "The Man Who Mastered Time",
  "author": "Ray Cummings",
@@ -79,6 +79,87 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 3414,
+   "passages": [
+    "\"You said that time, space, and matter are not separate, distinct entities, but are blended together,\" the Doctor declared.",
+    "\"We were looking across countless centuries into the future,\" said Loto.",
+    "\"You said the house looked about a quarter of a mile away,\" the Banker declared."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter Two",
+   "people": [],
+   "words": 3337,
+   "passages": [
+    "\"I know very little myself,\" Rogers answered.",
+    "Loto looked at Rogers somewhat helplessly, with a faintly quizzical smile twitching at his lips.",
+    "The strain of anxiety under which Rogers was subconsciously laboring came out suddenly in his voice."
+   ],
+   "mentions": [
+    "Banker",
+    "Big Business Man",
+    "George",
+    "Loto",
+    "Mr. Rogers"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter Three",
+   "people": [],
+   "words": 3295,
+   "passages": [
+    "Then I saw George staring directly at me, and I could tell by the expression of his face that he was looking, not at the plane, but at an empty space where the plane had been.",
+    "From this height—a thousand feet above the southern boundary of Central Park—the scene below me was a strange one.",
+    "And suddenly I discovered that the southern half of Central Park was obliterated."
+   ],
+   "mentions": [
+    "George"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter Four",
+   "people": [],
+   "words": 4814,
+   "passages": [
+    "From the next compartment came the drone of the Frazia motors.",
+    "Shutting off my Frazia motors completely, I descended and came to rest on the surface of the snow, in a time world forty-six thousand and eight years beyond our present.",
+    "And suddenly the whimsical thought came over me that I was crossing Fifty-ninth Street, and soon I would be near Columbus Circle."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter Five",
+   "people": [],
+   "words": 4625,
+   "passages": [
+    "Once Toroh brought me my electric torch, and, making sure I did not aim it at him, he made me light it.",
+    "She appeared suddenly, and with a furtive glance around, told Azeela she would help us escape.",
+    "As we rose into the air I saw Bool, a quarter of the way from the house, stumbling along through the snow, following the trail."
+   ],
+   "mentions": [
+    "George"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter Six",
+   "people": [],
+   "words": 4266,
+   "passages": [
+    "George turned and flashed an admiring glance at Lylda; her face was strained, but she smiled at him gently.",
+    "\"And we've got eight hundred or a thousand miles of space to travel also,\" said George.",
+    "They crossed above North Carolina and came to the coast again."
+   ],
+   "mentions": [
+    "Banker",
+    "Big Business Man",
+    "George",
+    "Loto",
+    "Mr. Rogers"
    ]
   },
   {
@@ -92,6 +173,17 @@
      "from": 5,
      "from_label": "Chapter Five"
     }
+   ],
+   "words": 3366,
+   "passages": [
+    "They scattered hastily, and the plane, rapidly losing velocity, went past them and stopped a hundred yards farther. \" We're here! \" George cried.",
+    "It was lined with something soft, thin and yet absorbent; it felt smooth and comfortable next to George's skin.",
+    "The Anglese came to this island and grew apathetic, but the Scientists, in some measure, clung to their learning."
+   ],
+   "mentions": [
+    "George",
+    "Loto",
+    "Mr. Rogers"
    ]
   },
   {
@@ -119,6 +211,18 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 2794,
+   "passages": [
+    "\"You'd better take the controls, Loto,\" Rogers said anxiously.",
+    "Most of them saluted Loto—a queer, flowing gesture of the left hand—and all of them stared with frank curiosity at the strangers.",
+    "He went on to explain that Toroh had two younger brothers, banished like himself."
+   ],
+   "mentions": [
+    "Azeela",
+    "George",
+    "Loto",
+    "Mr. Rogers"
    ]
   },
   {
@@ -139,6 +243,20 @@
      "from": 9,
      "from_label": "Chapter Nine"
     }
+   ],
+   "words": 2619,
+   "passages": [
+    "Rogers voiced the question in a whisper to Loto, who stood beside him.",
+    "Rogers, standing beside Fahn, heard the Scientist leader mutter an oath.",
+    "And as though to confirm his words, the figure of a Bas man stood motionless on the next street corner."
+   ],
+   "mentions": [
+    "Azeela",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mr. Rogers",
+    "Toroh"
    ]
   },
   {
@@ -152,6 +270,83 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 3718,
+   "passages": [
+    "He was looking about, wondering just where they had been standing before, when he saw Dee.",
+    "It all took no more than a moment or two, for Dee was hurrying, and her eagerness seemed to communicate itself to the dogs.",
+    "But Fahn opened it in some fashion and it swung on a central, horizontal pivot so that they might crawl under it."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mr. Rogers",
+    "Toroh"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter Eleven",
+   "people": [],
+   "words": 4281,
+   "passages": [
+    "It was further than George had thought; then he realized that the girl had turned into a different road.",
+    "She recounted succinctly the events of the night in Anglese City as the guard had told them to her.",
+    "On the afternoon of the third day, Fahn took Loto and his father through the cavern."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mme. Voluptua",
+    "Mr. Rogers",
+    "Toroh"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter Twelve",
+   "people": [],
+   "words": 2862,
+   "passages": [
+    "She thought it best to show Toroh how to fly the plane; she was afraid to remain underground.",
+    "The incident left George and Dee shuddering; but confident now that, so long as they kept moving through time, Toroh could not harm them.",
+    "He had chosen a night, bound Azeela, left her in the plane and stolen weapons."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Toroh"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter Thirteen",
+   "people": [],
+   "words": 1213,
+   "passages": [
+    "\"It's a development of the communication towers, combined with the levitation dais you saw at the Festival—the apparatus Toroh's brothers tried to steal,\" Loto said to his father.",
+    "\"This was greatly used a few centuries ago,\" Fahn said.",
+    "Somewhere in time Azeela was lying there, unconscious, killed perhaps; the thought messages from her were stilled."
+   ],
+   "mentions": [
+    "Azeela",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mr. Rogers",
+    "Toroh"
    ]
   },
   {
@@ -165,6 +360,44 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 2773,
+   "passages": [
+    "In every village recruiting stations were listing the names of the young men of the Bas who presented themselves, but no Arans came.",
+    "\"The atmosphere exerts a pressure here of some sixteen pounds to the square inch,\" Loto said.",
+    "Its image grew; it resolved itself from a dot, so what Fahn saw was a thin, gleaming disc."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mr. Rogers",
+    "Toroh"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter Fifteen",
+   "people": [],
+   "words": 3215,
+   "passages": [
+    "Though George felt no rush of air, he found he could not talk to Loto, even though no more than twenty feet separated them.",
+    "When the Anglese came up after these attacks and reformed themselves in orderly array, there were only ten more of their number missing.",
+    "But now Loto was aloft; by the moonlight and the glare of the rockets and bombs, Fahn saw that another Noth vessel had appeared—a very small barge."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mogruud",
+    "Mr. Rogers",
+    "Toroh"
    ]
   },
   {
@@ -199,6 +432,48 @@
      "from": 9,
      "from_label": "Chapter Nine"
     }
+   ],
+   "words": 3277,
+   "passages": [
+    "As the blackness cleared, George saw that both the Noth vessels were blazing.",
+    "Fahn, with his two daughters, and Rogers, Loto and George, took the Frazia plane.",
+    "The king's palace in Orleen stood near the waterfront, in the midst of broad, magnificent gardens."
+   ],
+   "mentions": [
+    "Azeela",
+    "Bas",
+    "Dee",
+    "Fahn",
+    "George",
+    "Loto",
+    "Mogruud",
+    "Mr. Rogers",
+    "Toroh"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter Seventeen",
+   "people": [],
+   "words": 1367,
+   "passages": [
+    "Azeela and Dee, left orphans, had no wish to stay.",
+    "The roof of the Scientific Club came into view among the buildings south of the plane.",
+    "\"That Toroh and his Noths were in the cavern at Orleen\" the Banker said gruffly."
+   ],
+   "mentions": [
+    "Anglese",
+    "Azeela",
+    "Banker",
+    "Bas",
+    "Big Business Man",
+    "Dee",
+    "George",
+    "Loto",
+    "Mogruud",
+    "Mr. Rogers",
+    "Orleen",
+    "Toroh"
    ]
   }
  ]

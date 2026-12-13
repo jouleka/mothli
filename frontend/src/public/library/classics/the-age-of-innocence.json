@@ -1,7 +1,7 @@
 {
  "slug": "the-age-of-innocence",
  "rank": 223,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 541,
  "title": "The Age of Innocence",
  "author": "Edith Wharton",
@@ -120,6 +120,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2384,
+   "passages": [
+    "When Newland Archer opened the door at the back of the club box the curtain had just gone up on the garden scene.",
+    "\"The darling!\" thought Newland Archer, his glance flitting back to the young girl with the lilies-of-the-valley.",
+    "Newland Archer, following Lefferts's glance, saw with surprise that his exclamation had been occasioned by the entry of a new figure into old Mrs. Mingott's box."
    ]
   },
   {
@@ -175,6 +181,21 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1971,
+   "passages": [
+    "No, he felt as old Sillerton Jackson felt; he did not think the Mingotts would have tried it on!",
+    "\"After all,\" he heard one of the younger men begin behind him (everybody talked through the Mephistopheles-and-Martha scenes), \"after all, just what happened?\"",
+    "Her eyes said: \"You see why Mamma brought me,\" and his answered: \"I would not for the world have had you stay away.\""
+   ],
+   "mentions": [
+    "Lawrence Lefferts",
+    "Mrs. Lovell Mingott",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -213,6 +234,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2206,
+   "passages": [
+    "But the Beauforts were not exactly common; some people said they were even worse.",
+    "\"Now we shan't have to talk,\" he said, smiling into her candid eyes, as they floated away on the soft waves of the Blue Danube.",
+    "\"Did you tell my cousin Ellen?\" she asked presently, as if she spoke through a dream."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Miss Welland",
+    "Mrs. Manson Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -247,6 +283,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1716,
+   "passages": [
+    "Mrs. Mingott said she had gone out; which, on a day of such glaring sunlight, and at the \"shopping hour,\" seemed in itself an indelicate thing for a compromised woman to do.",
+    "\"I'm generally so tied down; but I met the Countess Ellen in Madison Square, and she was good enough to let me walk home with her.\"",
+    "In the hall, while Mrs. Welland and May drew on their furs, Archer saw that the Countess Olenska was looking at him with a faintly questioning smile."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "Newland Archer"
    ]
   },
   {
@@ -288,6 +338,24 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2815,
+   "passages": [
+    "Mr. Jackson, if perfection had been attainable on earth, would also have asked that Mrs. Archer's food should be a little better.",
+    "\"Oh, well—at the pass we've come to nowadays, it doesn't matter,\" said Mrs. Archer indifferently.",
+    "\"It sounds more conspicuous; and that can hardly be what she wishes,\" said Mrs. Archer distantly."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mrs. Beaufort",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -322,6 +390,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2584,
+   "passages": [
+    "The case of the Countess Olenska had stirred up old settled convictions and set them drifting dangerously through his mind.",
+    "But they were generally accompanied by a sense of compunction and self-abasement of which Newland Archer felt no trace.",
+    "The blow was unexpected; but the Mingotts, as their way was, met it gallantly."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Mrs. Lovell Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -365,6 +448,23 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1942,
+   "passages": [
+    "\"I had just finished reading the Times,\" he said, laying his long finger-tips together.",
+    "\"Oh, it's really Newland's story,\" said his mother smiling; and proceeded to rehearse once more the monstrous tale of the affront inflicted on Mrs. Lovell Mingott.",
+    "\"Why, yes, sir,\" said Archer, who usually tossed off half a dozen papers with his morning coffee."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Lawrence Lefferts",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mrs. Henry",
+    "Mrs. Lovell Mingott",
+    "Mrs. Mingott",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -424,6 +524,24 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2423,
+   "passages": [
+    "Then came the news that Ellen's own marriage had ended in disaster, and that she was herself returning home to seek rest and oblivion among her kinsfolk.",
+    "Mrs. van der Luyden looked more than ever like a Cabanel, and Mrs. Archer, in her grandmother's seed-pearls and emeralds, reminded her son of an Isabey miniature.",
+    "She looked down at her Viennese fan of eagle feathers, and he saw that her lips trembled."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Janey",
+    "Lawrence Lefferts",
+    "Luyden",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mr. Henry",
+    "Mrs. Lovell Mingott",
+    "Newland Archer",
+    "Thorley"
    ]
   },
   {
@@ -444,6 +562,24 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3906,
+   "passages": [
+    "He knew that May most particularly wanted him to be kind to her cousin; was it not that wish which had hastened the announcement of their engagement?",
+    "The words gave him an electric shock, for few were the rebellious spirits who would have dared to call the stately home of the van der Luydens gloomy.",
+    "But since she felt that he understood her also, his business would be to make her see Beaufort as he really was, with all he represented—and abhor it."
+   ],
+   "mentions": [
+    "Austrey",
+    "Countess Olenska",
+    "Granny Mingott",
+    "Luyden",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mr. Archer",
+    "Mr. Beaufort",
+    "Mrs. Welland",
+    "Newland Archer"
    ]
   },
   {
@@ -464,6 +600,30 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3019,
+   "passages": [
+    "\"Oh, well, no wonder mine were overshadowed by Beaufort's,\" said Archer irritably.",
+    "\"What if it had happened to Mrs. van der Luyden?\" people asked each other with a shudder.",
+    "\"I've heard you often enough, mother, grumble at the English Sunday when we've been in London.\""
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Gertrude Lefferts",
+    "Janey",
+    "Lawrence Lefferts",
+    "Luyden",
+    "Madame Olenska",
+    "Miss Sophy Jackson",
+    "Mr. Beaufort",
+    "Mr. Henry",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Lovell Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson",
+    "Thorley"
    ]
   },
   {
@@ -500,6 +660,51 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2476,
+   "passages": [
+    "\"The Mingott family,\" said Mr. Letterblair with an explanatory smile and bow.",
+    "But this behest of old Mrs. Mingott's roused him to a sense of what the clan thought they had the right to exact from a prospective son-in-law; and he chafed at the role.",
+    "In the complicated old European communities, Archer began to guess, love-problems might be less simple and less easily classified."
+   ],
+   "mentions": [
+    "Austrey",
+    "Count Olenski",
+    "Countess Olenska",
+    "Janey",
+    "Madame Olenska",
+    "Mr. Archer",
+    "Mr. Welland",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Rushworth",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Thorley"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3577,
+   "passages": [
+    "Mrs. Archer and her group felt a certain timidity concerning these persons.",
+    "For a moment Archer fancied that Mr. Letterblair must have told her of his coming; but the irrelevance of her next remark made him change his mind.",
+    "Madame Olenska rose, wound it up and returned to the fire, but without resuming her seat."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Countess Olenska",
+    "Madame Olenska",
+    "Medora Manson",
+    "Miss Fanny Ring",
+    "Mr. Archer",
+    "Mr. Letterblair",
+    "Mr. Skipworth",
+    "Mrs. Mingott",
+    "Newland Archer"
    ]
   },
   {
@@ -520,6 +725,28 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2148,
+   "passages": [
+    "It was that in which Harry Montague, after a sad, almost monosyllabic scene of parting with Miss Dyas, bade her good-bye, and turned to go.",
+    "Archer had left her with the conviction that Count Olenski's accusation was not unfounded.",
+    "Only the day before he had received a letter from May Welland in which, with characteristic candour, she had asked him to \"be kind to Ellen\" in their absence."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Ellen Mingott",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Luyden",
+    "Madame Olenska",
+    "Mr. Letterblair",
+    "Mr. Welland",
+    "Mrs. Beaufort",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -554,6 +781,21 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2303,
+   "passages": [
+    "He had caught sight, across the house, of Winsett's shabby round-shouldered back, and had once noticed his eyes turned toward the Beaufort box.",
+    "\"The fact is, life isn't much a fit for either of us,\" Winsett had once said.",
+    "The doors of Skuytercliff were rarely and grudgingly opened to visitors, and a chilly week-end was the most ever offered to the few thus privileged."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Janey",
+    "Madame Olenska",
+    "Mr. Letterblair",
+    "Mrs. Mingott",
+    "New York"
    ]
   },
   {
@@ -567,6 +809,25 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3354,
+   "passages": [
+    "Newland Archer arrived at the Chiverses' on Friday evening, and on Saturday went conscientiously through all the rites appertaining to a week-end at Highbank.",
+    "The shutters stood wide, and through one of the newly-washed windows Archer caught the light of a fire.",
+    "Mrs. van der Luyden had not yet returned; and Archer took his leave and walked off to fetch the cutter, while Beaufort followed the Countess Olenska indoors."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Countess Olenska",
+    "Ellen Mingott",
+    "Ellen Olenska",
+    "Janey",
+    "Louisa",
+    "Luyden",
+    "Madame Olenska",
+    "Mr. Letterblair",
+    "New York",
+    "Newland Archer"
    ]
   },
   {
@@ -580,6 +841,24 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3129,
+   "passages": [
+    "As she walked beside Archer with her long swinging gait her face wore the vacant serenity of a young marble athlete.",
+    "He wondered what Mrs. Welland would have said if he had uttered the words instead of merely thinking them.",
+    "And of course, long before you told me that you cared for me, I'd known that there was some one else you were interested in; every one was talking about it two years ago at Newport."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Medora Manson",
+    "Mr. Archer",
+    "Mr. Letterblair",
+    "Mr. Welland",
+    "Mrs. Manson Mingott",
+    "Mrs. Thorley Rushworth",
+    "Mrs. Welland",
+    "New York",
+    "Thorley"
    ]
   },
   {
@@ -630,6 +909,52 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3110,
+   "passages": [
+    "\"Your cousin the Countess called on mother while you were away,\" Janey Archer announced to her brother on the evening of his return.",
+    "The gaiety had faded from her eyes, and she said with great gentleness: \"Surely, Granny, we can persuade them between us to do as he wishes.\"",
+    "\"Madame Olenska exaggerates; I simply gave her a legal opinion, as she asked me to.\""
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Janey",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mr. Archer",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Ned Winsett",
+    "New York",
+    "Newland Archer"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3755,
+   "passages": [
+    "\"Yes—I gave you time enough: my hair wouldn't go,\" Madame Olenska said, raising her hand to the heaped-up curls of her chignon.",
+    "And because my family was going to be your family—for May's sake and for yours—I did what you told me, what you proved to me that I ought to do.",
+    "But Madame Olenska only grew a shade paler, and stood with her arms hanging down before her, and her head slightly bent, as her way was when she pondered a question."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Countess Olenska",
+    "Dr. Carver",
+    "Ellen Olenska",
+    "Janey",
+    "Madame Olenska",
+    "Marchioness",
+    "Medora Manson",
+    "Mr. Archer",
+    "Mr. Winsett",
+    "Mrs. Manson",
+    "Nastasia",
+    "New York"
    ]
   },
   {
@@ -657,6 +982,33 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3557,
+   "passages": [
+    "\"Poor Janey!\" he thought, looking at his sister, \"even by screwing her head around she can see only the people in the few front pews; and they're mostly dowdy Newlands and Dagonets.\"",
+    "\"My God,\" he thought, \" have I got the ring?\"—and once more he went through the bridegroom's convulsive gesture.",
+    "In the spring twilight the train stopped at the Rhinebeck station, and they walked along the platform to the waiting carriage."
+   ],
+   "mentions": [
+    "Dr. Carver",
+    "Granny Mingott",
+    "Janey",
+    "Lawrence Lefferts",
+    "Lovell",
+    "Luyden",
+    "Madame Olenska",
+    "Marchioness",
+    "Medora Manson",
+    "Mr. Henry",
+    "Mr. Mingott",
+    "Mrs. Beaufort",
+    "Mrs. Lovell Mingott",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -698,6 +1050,19 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3773,
+   "passages": [
+    "When the Archers left Botzen they had no idea of ever seeing Mrs. Carfry and Miss Harle again.",
+    "All these things went through his mind during their long slow drive from Mayfair to South Kensington, where Mrs. Carfry and her sister lived.",
+    "New York, for a young man who had frequented the Goncourts and Flaubert, and who thought the life of ideas the only one worth living!"
+   ],
+   "mentions": [
+    "Austrey",
+    "Janey",
+    "Ned Winsett",
+    "New York",
+    "Newland Archer"
    ]
   },
   {
@@ -720,6 +1085,29 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4349,
+   "passages": [
+    "Newland Archer, standing on the verandah of the house, looked curiously down upon this scene.",
+    "His host's contemptuous tribute to May's \"niceness\" was just what a husband should have wished to hear said of his wife.",
+    "But I thought she was going back to Portsmouth?\" she answered placidly: \"So she is—but she's got to come here first to pick up Ellen."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Dr. Carver",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Marchioness",
+    "Medora Manson",
+    "Miss Fanny Ring",
+    "Mr. Welland",
+    "Mrs. Beaufort",
+    "Mrs. Manson",
+    "Mrs. Mingott",
+    "Mrs. Reggie",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer"
    ]
   },
   {
@@ -770,6 +1158,57 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2769,
+   "passages": [
+    "\"Of course I'll drive with Papa—I'm sure Newland will find something to do,\" May said, in a tone that gently reminded her husband of his lack of response.",
+    "But at three o'clock he shook out the reins over the trotters and turned into the by-roads leading to Portsmouth.",
+    "Symptoms of a lumbering coquetry became visible in her, and Archer found the strength to break in: \"But Madame Olenska—has she gone to Newport too?\""
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Madame Olenska",
+    "Marchioness",
+    "Mr. Archer",
+    "Mr. Welland",
+    "Mrs. Blenker",
+    "Mrs. Welland",
+    "Sillerton Jackson"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3155,
+   "passages": [
+    "Care-takers in calico lounged on the door-steps of the wealthy, and the Common looked like a pleasure-ground on the morrow of a Masonic picnic.",
+    "The allusion brought the colour to her cheek, and it reflected itself in Archer's vivid blush.",
+    "Madame Olenska slipped the sheet into the envelope, wrote a name on it, and put it into her pocket."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Madame Olenska",
+    "Nastasia",
+    "New York"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1728,
+   "passages": [
+    "\"And Beaufort—do you say these things to Beaufort?\" he asked abruptly.",
+    "The face exposed her as much as if it had been her whole person, with the soul behind it: Archer stood dumb, overwhelmed by what it suddenly told him.",
+    "\"What's the use—when you will go back?\" he broke out, a great hopeless How on earth can I keep you? crying out to her beneath his words."
+   ],
+   "mentions": [
+    "Dr. Carver",
+    "Medora Manson",
+    "New York"
    ]
   },
   {
@@ -790,6 +1229,22 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2850,
+   "passages": [
+    "Once more on the boat, and in the presence of others, Archer felt a tranquillity of spirit that surprised as much as it sustained him.",
+    "He paused to take in the situation thus suddenly lighted up for him, and M. Rivière also remained silent, as if aware that what he had said was enough.",
+    "\"May I ask,\" he said at length, \"if this is the line you took with the Countess Olenska?\""
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Countess Olenska",
+    "Lovell",
+    "M. Rivière",
+    "Madame Olenska",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "New York"
    ]
   },
   {
@@ -824,6 +1279,30 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3519,
+   "passages": [
+    "Every year on the fifteenth of October Fifth Avenue opened its shutters, unrolled its carpets and hung up its triple layer of window-curtains.",
+    "Everybody knew that the Countess Olenska was no longer in the good graces of her family.",
+    "Archer had no sooner said it than he had once more the feeling that it was exactly what Mr. Jackson had been waiting for."
+   ],
+   "mentions": [
+    "Count Olenski",
+    "Countess Olenska",
+    "Janey",
+    "Lawrence Lefferts",
+    "Madame Olenska",
+    "Medora Manson",
+    "Miss Sophy Jackson",
+    "Mr. Welland",
+    "Mrs. Beaufort",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer",
+    "Rector",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -858,6 +1337,168 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2325,
+   "passages": [
+    "On the Wednesday morning, when he reached his office, Mr. Letterblair met him with a troubled face.",
+    "\"And when she said: 'But my name, Auntie—my name's Regina Dallas,' I said: 'It was Beaufort when he covered you with jewels, and it's got to stay Beaufort now that he's covered you with shame.'\"",
+    "The mulatto maid called Mrs. Lovell Mingott into the hall, and the latter came back in a moment with a frowning brow."
+   ],
+   "mentions": [
+    "Catherine",
+    "Ellen Olenska",
+    "Lovell",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mr. Letterblair",
+    "Mr. Lovell Mingott",
+    "Mrs. Beaufort",
+    "Mrs. Lovell Mingott",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "New York",
+    "Regina"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2191,
+   "passages": [
+    "\"Ol—ol—howjer spell it, anyhow?\" asked the tart young lady to whom Archer had pushed his wife's telegram across the brass ledge of the Western Union office.",
+    "And having arrived at this Spartan decision Mr. Welland firmly took up his fork.",
+    "Archer turned from the fascinated contemplation of a small painting representing two Cardinals carousing, in an octagonal ebony frame set with medallions of onyx."
+   ],
+   "mentions": [
+    "Catherine",
+    "Countess Olenska",
+    "Dr. Bencomb",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Lovell",
+    "Luyden",
+    "Madame Olenska",
+    "Mamma",
+    "Medora Manson",
+    "Mr. Henry",
+    "Mr. Letterblair",
+    "Mr. Lovell Mingott",
+    "Mr. Welland",
+    "Mrs. Beaufort",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer",
+    "Regina"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2234,
+   "passages": [
+    "And then, suddenly, he saw Madame Olenska's pale and surprised face close at hand, and had again the mortified sensation of having forgotten what she looked like.",
+    "\"No. You ought not to have come today,\" she said in an altered voice; and suddenly she turned, flung her arms about him and pressed her lips to his.",
+    "He thrust his hands in his pockets, and walked at a sharp pace down Fifth Avenue to his own house."
+   ],
+   "mentions": [
+    "Ellen Olenska",
+    "M. Rivière",
+    "Madame Olenska",
+    "New York",
+    "Newland Archer",
+    "Regina"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 3144,
+   "passages": [
+    "That evening when Archer came down before dinner he found the drawing-room empty.",
+    "Archer heard nothing from Madame Olenska, and became aware that her name would not be mentioned in his presence by any member of the family.",
+    "He flushed with disappointment, and she went on: \"She's gone out, my child: gone in my carriage to see Regina Beaufort.\""
+   ],
+   "mentions": [
+    "Catherine",
+    "Countess Olenska",
+    "Lovell",
+    "Madame Olenska",
+    "Mr. Letterblair",
+    "Mr. Welland",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "New York",
+    "Regina"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3758,
+   "passages": [
+    "Now, however, as he walked home from Mrs. Mingott's, he was conscious of a growing distaste for what lay before him.",
+    "\"There's the Art Museum—in the Park,\" he explained, as she looked puzzled.",
+    "\"No, sir; Mrs. Archer went out in the carriage after luncheon, and hasn't come back.\""
+   ],
+   "mentions": [
+    "Catherine",
+    "Count Olenski",
+    "Ellen Olenska",
+    "Lawrence Lefferts",
+    "Lovell",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mrs. Beaufort",
+    "Mrs. Lovell Mingott",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Mingott",
+    "Mrs. Thorley Rushworth",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer",
+    "Sillerton Jackson",
+    "Thorley"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 2819,
+   "passages": [
+    "The subject which had called forth Mr. Sillerton Jackson's favourite allusion had been brought up (Archer fancied not without intention) by their hostess.",
+    "He walked along the semi-circular passage at the back of the house, and opened the door of Mrs. van der Luyden's box as if it had been a gate into the unknown.",
+    "\"Madame Olenska—\" he said; but at the name his wife raised her hand as if to silence him."
+   ],
+   "mentions": [
+    "Ellen Olenska",
+    "Janey",
+    "Louisa",
+    "Lovell",
+    "Luyden",
+    "Madame Nilsson",
+    "Madame Olenska",
+    "Medora Manson",
+    "Mr. Henry",
+    "Mrs. Beaufort",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Lovell Mingott",
+    "Mrs. Mingott",
+    "New York",
+    "Newland Archer",
+    "Regina",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -873,6 +1514,39 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 4858,
+   "passages": [
+    "It was, as Mrs. Archer smilingly said to Mrs. Welland, a great event for a young couple to give their first big dinner.",
+    "Madame Olenska's name had not been pronounced between them since the night of her flight to Washington; and Archer looked at his wife with surprise.",
+    "She went up to May, the rest of the company making a circle about her as she advanced."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Dr. Bencomb",
+    "Ellen Mingott",
+    "Gertrude Lefferts",
+    "Lawrence Lefferts",
+    "Louisa",
+    "Lovell",
+    "Luyden",
+    "Madame Olenska",
+    "Mamma",
+    "Medora Manson",
+    "Mr. Henry",
+    "Mr. Letterblair",
+    "Mr. Welland",
+    "Mrs. Lemuel Struthers",
+    "Mrs. Manson",
+    "Mrs. Manson Mingott",
+    "Mrs. Reggie",
+    "Mrs. Selfridge Merry",
+    "Mrs. Welland",
+    "New York",
+    "Newland Archer",
+    "Reggie Chivers",
+    "Regina",
+    "Sillerton Jackson"
    ]
   },
   {
@@ -909,6 +1583,27 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 5541,
+   "passages": [
+    "Our client wants me to look at some Italian gardens before we settle anything, and has asked me to nip over on the next boat.",
+    "But Archer had found himself held fast by habit, by memories, by a sudden startled shrinking from new things.",
+    "He got up and walked across the Place de la Concorde and the Tuileries gardens to the Louvre."
+   ],
+   "mentions": [
+    "Countess Olenska",
+    "Ellen Olenska",
+    "Frenchman",
+    "Janey",
+    "Lawrence Lefferts",
+    "M. Rivière",
+    "Madame Olenska",
+    "Mr. Beaufort",
+    "Mrs. Beaufort",
+    "Ned Winsett",
+    "New York",
+    "Newland Archer",
+    "Reggie Chivers"
    ]
   }
  ]

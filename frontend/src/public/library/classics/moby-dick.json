@@ -1,7 +1,7 @@
 {
  "slug": "moby-dick",
  "rank": 3,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2701,
  "title": "Moby Dick; Or, The Whale",
  "author": "Herman Melville",
@@ -55,6 +55,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2194,
+   "passages": [
+    "With a philosophical flourish Cato throws himself upon his sword; I quietly take to the ship.",
+    "And still deeper the meaning of that story of Narcissus, who because he could not grasp the tormenting, mild image he saw in the fountain, plunged into it and was drowned.",
+    "It touches one’s sense of honor, particularly if you come of an old established family in the land, the Van Rensselaers, or Randolphs, or Hardicanutes."
    ]
   },
   {
@@ -75,6 +81,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1418,
+   "passages": [
+    "With halting steps I paced the streets, and passed the sign of “The Crossed Harpoons”—but it looked too expensive and jolly there.",
+    "Ha! thought I, ha, as the flying particles almost choked me, are these ashes from that destroyed city, Gomorrah?",
+    "Euroclydon! says old Dives, in his red silken wrapper—(he had a redder one afterwards) pooh, pooh!"
    ]
   },
   {
@@ -88,6 +100,33 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 5789,
+   "passages": [
+    "It was cold as Iceland—no fire at all—the landlord said he couldn’t afford it.",
+    "But I got a dreaming and sprawling about one night, and somehow, Sam got pitched on the floor, and came near breaking his arm.",
+    "Placing these on the old chest in the middle of the room, he then took the New Zealand head—a ghastly thing enough—and crammed it down into the bag."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1642,
+   "passages": [
+    "Upon waking next morning about daylight, I found Queequeg’s arm thrown over me in the most loving and affectionate manner.",
+    "Nevertheless, a man like Queequeg you don’t see every day, he and his ways were well worth unusual regarding.",
+    "But Queequeg, do you see, was a creature in the transition stage—neither caterpillar nor butterfly."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 736,
+   "passages": [
+    "This young fellow’s healthy cheek is like a sun-toasted pear in hue, and would seem to smell almost as musky; he cannot have been three days landed from his Indian voyage.",
+    "Not always, though: Ledyard, the great New England traveller, and Mungo Park, the Scotch one; of all men, they possessed the least assurance in the parlor."
    ]
   },
   {
@@ -101,6 +140,11 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 809,
+   "passages": [
+    "Many are as green as the Green Mountains whence they came.",
+    "Yes; all these brave houses and flowery gardens came from the Atlantic, Pacific, and Indian oceans."
    ]
   },
   {
@@ -121,6 +165,15 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 948,
+   "passages": [
+    "Shaking off the sleet from my ice-glazed hat and jacket, I seated myself near the door, and turning sideways was surprised to see Queequeg near me.",
+    "What deadly voids and unbidden infidelities in the lines that seem to gnaw upon all Faith, and refuse resurrections to the beings who have placelessly perished without a grave.",
+    "But Faith, like a jackal, feeds among the tombs, and even from these dead doubts she gathers her most vital hope."
+   ],
+   "mentions": [
+    "Ishmael"
    ]
   },
   {
@@ -134,6 +187,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 945,
+   "passages": [
+    "Yes, it was the famous Father Mapple, so called by the whalemen, among whom he was a very great favourite.",
+    "Father Mapple enjoyed such a wide reputation for sincerity and sanctity, that I could not suspect him of courting notoriety by any mere tricks of the stage.",
+    "From thence it is the storm of God’s quick wrath is first descried, and the bow must bear the earliest brunt."
    ]
   },
   {
@@ -147,6 +206,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3555,
+   "passages": [
+    "As with all sinners among men, the sin of this son of Amittai was in his wilful disobedience of the command of God—never mind now what that command was, or how conveyed—which he found a hard command.",
+    "In this world, shipmates, sin that pays its way can travel freely, and without a passport; whereas Virtue, if a pauper, is stopped at all frontiers.",
+    "There now came a lull in his look, as he silently turned over the leaves of the Book once more; and, at last, standing motionless, with closed eyes, for the moment, seemed communing with God and himself."
+   ],
+   "mentions": [
+    "Father Mapple"
    ]
   },
   {
@@ -160,6 +228,25 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1548,
+   "passages": [
+    "Returning to the Spouter-Inn from the Chapel, I found Queequeg there quite alone; he having left the Chapel before the benediction some time.",
+    "I’ll try a pagan friend, thought I, since Christian kindness has proved but hollow courtesy.",
+    "Do you suppose now, Ishmael, that the magnanimous God of heaven and earth—pagans and all included—can possibly be jealous of an insignificant bit of black wood?"
+   ],
+   "mentions": [
+    "Ishmael"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 723,
+   "passages": [
+    "We felt very nice and snug, the more so since it was so chilly out of doors; indeed out of bed-clothes too, seeing that there was no fire in the room.",
+    "For now I liked nothing better than to have Queequeg smoking by me, even in bed, because he seemed to be full of such serene household joy then."
    ]
   },
   {
@@ -173,6 +260,11 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 877,
+   "passages": [
+    "Struck by his desperate dauntlessness, and his wild desire to visit Christendom, the captain at last relented, and told him he might make himself at home.",
+    "Arrived at last in old Sag Harbor; and seeing what the sailors did there; and then going on to Nantucket, and seeing how they spent their wages in that place also, poor Queequeg gave it up for lost."
    ]
   },
   {
@@ -193,6 +285,29 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1676,
+   "passages": [
+    "“Now,” said Queequeg, “what you tink now?—Didn’t our people laugh?”",
+    "“What him say?” said Queequeg, as he mildly turned to me.",
+    "From that hour I clove to Queequeg like a barnacle; yea, till poor Queequeg took his last long dive."
+   ],
+   "mentions": [
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 754,
+   "passages": [
+    "Nothing more happened on the passage worthy the mentioning; so, after a fine run, we safely arrived in Nantucket.",
+    "Setting out in their canoes, after a perilous passage they discovered the island, and there they found an empty ivory casket,—the poor little Indian’s skeleton."
+   ],
+   "mentions": [
+    "Nantucket",
+    "Pacific"
    ]
   },
   {
@@ -223,6 +338,17 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 1181,
+   "passages": [
+    "It was quite late in the evening when the little Moss came snugly to anchor, and Queequeg and I went ashore; so we could attend to no business that day, at least none but a supper and a bed.",
+    "And so it turned out; Mr. Hosea Hussey being from home, but leaving Mrs. Hussey entirely competent to attend to all his affairs.",
+    "Fishiest of all fishy places was the Try Pots, which well deserved its name; for the pots there were always boiling chowders."
+   ],
+   "mentions": [
+    "Moss",
+    "Nantucket",
+    "Queequeg"
    ]
   },
   {
@@ -254,6 +380,70 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 5430,
+   "passages": [
+    "The helmsman who steered by that tiller in a tempest, felt like the Tartar, when he holds back his fiery steed by clutching its jaw.",
+    "Such, then, was the person that I saw seated on the transom when I followed Captain Peleg down into the cabin.",
+    "“Captain Peleg,” said I, “I have a friend with me who wants to ship too—shall I bring him down to-morrow?”"
+   ],
+   "mentions": [
+    "Ishmael",
+    "Nantucket",
+    "Pacific",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 2253,
+   "passages": [
+    "Running to a little closet under the landing of the stairs, she glanced in, and returning, told me that Queequeg’s harpoon was missing.",
+    "“Mrs. Hussey,” said I, “he’s alive at all events; so leave us, if you please, and I will see to this strange affair myself.”",
+    "“No more, Queequeg,” said I, shuddering; “that will do;” for I knew the inferences without his further hinting them."
+   ],
+   "mentions": [
+    "Ishmael",
+    "Mrs. Hussey",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1346,
+   "passages": [
+    "“What do you mean by that, Captain Peleg?” said I, now jumping on the bulwarks, and leaving my comrade standing on the wharf.",
+    "“Now,” said Queequeg, quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.”",
+    "There was young Nat Swaine, once the bravest boat-header out of all Nantucket and the Vineyard; he joined the meeting, and never came to good."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Captain Bildad",
+    "Captain Peleg",
+    "Father Mapple",
+    "Nantucket",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1200,
+   "passages": [
+    "“You mean the ship Pequod, I suppose,” said I, trying to gain a little more time for an uninterrupted look at him.",
+    "“Who’s Old Thunder?” said I, again riveted with the insane earnestness of his manner.",
+    "Somehow, the sight of him struck me so, that I said nothing to Queequeg of his being behind, but passed on with my comrade, anxious to see whether the stranger would turn the same corner that we did."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Captain Peleg",
+    "Nantucket",
+    "Queequeg"
    ]
   },
   {
@@ -267,6 +457,18 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 919,
+   "passages": [
+    "But no wonder; there was a good deal to be done, and there is no telling how many things to be thought of, before the Pequod was fully equipped.",
+    "Never did any woman better deserve her name, which was Charity—Aunt Charity, as everybody called her.",
+    "As for Bildad, he carried about with him a long list of the articles needed, and at every fresh arrival, down went his mark opposite that article upon the paper."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Captain Bildad",
+    "Captain Peleg",
+    "Queequeg"
    ]
   },
   {
@@ -282,6 +484,17 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1066,
+   "passages": [
+    "“There are some sailors running ahead there, if I see right,” said I to Queequeg, “it can’t be shadows; she’s off by sunrise, I guess; come on!”",
+    "At last, stepping on board the Pequod, we found everything in profound quiet, not a soul moving.",
+    "“Oh! perry dood seat,” said Queequeg, “my country way; won’t hurt him face.”"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Pacific",
+    "Queequeg"
    ]
   },
   {
@@ -313,6 +526,130 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1612,
+   "passages": [
+    "“No need of profane words, however great the hurry, Peleg,” said Bildad, “but away with thee, friend Starbuck, and do our bidding.”",
+    "It was a short, cold Christmas; and as the short northern day merged into night, we found ourselves almost broad upon the wintry ocean, whose freezing spray cased us in ice, as in polished armor.",
+    "As for Peleg himself, he took it more like a philosopher; but for all his philosophy, there was a tear twinkling in his eye, when the lantern came too near."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Captain Bildad",
+    "Captain Peleg",
+    "Nantucket",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 361,
+   "passages": [
+    "Some chapters back, one Bulkington was spoken of, a tall, newlanded mariner, encountered in New Bedford at the inn."
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 1647,
+   "passages": [
+    "But butchers, also, and butchers of the bloodiest badge have been all Martial Commanders whom the world invariably delights to honor.",
+    "Who wrote the first account of our Leviathan?",
+    "Who, but no less a prince than Alfred the Great, who, with his own royal pen, took down the words from Other, the Norwegian whale-hunter of those times!"
+   ],
+   "mentions": [
+    "Nantucket",
+    "Pacific",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 279,
+   "passages": [
+    "Think of that, ye loyal Britons! we whalemen supply your kings and queens with coronation stuff!"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 1218,
+   "passages": [
+    "The chief mate of the Pequod was Starbuck, a native of Nantucket, and a Quaker by descent.",
+    "But we shall ere long see what that word “careful” precisely means when used by a man like Stubb, or almost any other whale hunter.",
+    "For, thought Starbuck, I am here in this critical ocean to kill whales for my living, and not to be killed by them for theirs; and that hundreds of men had been so killed Starbuck well knew."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 1662,
+   "passages": [
+    "He was a native of Cape Cod; and hence, according to local usage, was called a Cape-Cod-man.",
+    "Little Flask was one of the wrought ones; made to clinch tight and last long.",
+    "Curious to tell, this imperial negro, Ahasuerus Daggoo, was the Squire of little Flask, who looked like a chess-man beside him."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 1395,
+   "passages": [
+    "Three better, more likely sea-officers and men, each in his own different way, could not readily be found, and they were every one of them Americans; a Nantucketer, a Vineyarder, a Cape man.",
+    "His whole high, broad form, seemed made of solid bronze, and shaped in an unalterable mould, like Cellini’s cast Perseus.",
+    "His bone leg steadied in that hole; one arm elevated, and holding by a shroud; Captain Ahab stood erect, looking straight out beyond the ship’s ever-pitching prow."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Elijah",
+    "Nantucket"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 1188,
+   "passages": [
+    "“No, sir; not yet,” said Stubb, emboldened, “I will not tamely be called a dog, sir.”",
+    "As he said this, Ahab advanced upon him with such overbearing terrors in his aspect, that Stubb involuntarily retreated.",
+    "But how’s that? didn’t he call me a dog? blazes! he called me ten times a donkey, and piled a lot of jackasses on top of that!"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 289,
+   "passages": [
+    "In old Norse times, the thrones of the sea-loving Danish kings were fabricated, saith tradition, of the tusks of the narwhale."
+   ],
+   "mentions": [
+    "Mr. Stubb"
    ]
   },
   {
@@ -326,6 +663,15 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 844,
+   "passages": [
+    "‘Wise Stubb,’ said he, ‘wise Stubb;’ and kept muttering it all the time, a sort of eating of his own gums like a chimney hag.",
+    "Seeing he wasn’t going to stop saying over his ‘wise Stubb, wise Stubb,’ I thought I might as well fall to kicking the pyramid again."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Stubb"
    ]
   },
   {
@@ -369,6 +715,32 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 5191,
+   "passages": [
+    "Of the names in this list of whale authors, only those following Owen ever saw living whales; and but one of them was a real professional harpooneer and whaleman.",
+    "Of these so called Whalebone whales, there would seem to be several varieties, most of which, however, are little known.",
+    "The Narwhale I have heard called the Tusked whale, the Horned whale, and the Unicorn whale."
+   ],
+   "mentions": [
+    "Jonah",
+    "Nantucket",
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 965,
+   "passages": [
+    "Literally this word means Fat-Cutter; usage, however, in time made it equivalent to Chief Harpooneer.",
+    "Hence, in whale-ships and merchantmen alike, the mates have their quarters with the captain; and so, too, in most of the American whalers the harpooneers are lodged in the after part of the ship.",
+    "Oh, Ahab! what shall be grand in thee, it must needs be plucked at from the skies, and dived for in the deep, and featured in the unbodied air!"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Nantucket"
    ]
   },
   {
@@ -389,6 +761,18 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 2191,
+   "passages": [
+    "From his complete inattention to the tidings, you would think that moody Ahab had not heard his menial.",
+    "Peace and satisfaction, thought Flask, have for ever departed from my stomach.",
+    "So that, in real truth, the mates and harpooneers of the Pequod might more properly be said to have lived out of the cabin than in it."
+   ],
+   "mentions": [
+    "Mr. Flask",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Queequeg"
    ]
   },
   {
@@ -409,6 +793,16 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 2535,
+   "passages": [
+    "It was during the more pleasant weather, that in due rotation with the other seamen my first mast-head came round.",
+    "In shape, the Sleet’s crow’s-nest is something like a large tierce or pipe; it is open above, however, where it is furnished with a movable side-screen to keep to windward of your head in a hard gale.",
+    "And let me in this place movingly admonish you, ye ship-owners of Nantucket!"
+   ],
+   "mentions": [
+    "Nantucket",
+    "Queequeg"
    ]
   },
   {
@@ -429,6 +823,57 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 2776,
+   "passages": [
+    "“Captain Ahab,” said Tashtego, “that white whale must be the same that some call Moby Dick.”",
+    "But look ye, Starbuck, what is said in heat, that thing unsays itself.",
+    "Stubb and Flask looked sideways from him; the honest eye of Starbuck fell downright."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 504,
+   "passages": [
+    "Gifted with the high perception, I lack the low, enjoying power; damned, most subtly and most malignantly! damned in the midst of Paradise!",
+    "Come, Ahab’s compliments to ye; come and see if ye can swerve me."
+   ],
+   "mentions": [
+    "Mr. Starbuck"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 394,
+   "passages": [
+    "Oh, God! to sail with such a heathen crew that have small touch of human mothers in them!"
+   ],
+   "mentions": [
+    "Mr. Starbuck"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 260,
+   "passages": [
+    "Oh— We’ll drink to-night with hearts as light, To love, as gay and fleeting As bubbles that swim, on the beaker’s brim, And break on the lips while meeting."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb"
    ]
   },
   {
@@ -442,6 +887,15 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1559,
+   "passages": [
+    "Oh, your tubs in your boats, my boys, And by your braces stand, And we’ll have one of those fine whales, Hand, boys, over hand!",
+    "The sky-born, high-tide Ganges turned to wind!",
+    "Hear I the roaring streams from Pirohitee’s peak of spears, when they leap down the crags and drown the villages?—The blast! the blast!"
+   ],
+   "mentions": [
+    "Daggoo"
    ]
   },
   {
@@ -462,6 +916,47 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 3759,
+   "passages": [
+    "So that in many cases such a panic did he finally strike, that few who by those rumors, at least, had heard of the White Whale, few of those hunters were willing to encounter the perils of his jaw.",
+    "The White Whale swam before him as the monomaniac incarnation of all those malicious agencies which some deep men feel eating in them, till they are left living on with half a heart and half a lung.",
+    "So with a broken throne, the great gods mock that captive king; so like a Caryatid, he patient sits, upholding on his frozen brow the piled entablatures of ages."
+   ],
+   "mentions": [
+    "Ishmael",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 3604,
+   "passages": [
+    "Through its inexpressible, strange eyes, methought I peeped to secrets which took hold of God.",
+    "So that by no possibility could Coleridge’s wild Rhyme have had aught to do with those mystical impressions which were mine, when I saw that bird upon our deck.",
+    "From its snowy aspect, the gauntleted ghost of the Southern Seas has been denominated the White Squall."
+   ],
+   "mentions": [
+    "Adam",
+    "Ishmael",
+    "Jove"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "“Aye, you are the chap, ain’t ye, that heard the hum of the old Quakeress’s knitting-needles fifty miles at sea from Nantucket; you’re the chap.”"
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Nantucket"
    ]
   },
   {
@@ -475,6 +970,17 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 2025,
+   "passages": [
+    "For with the charts of all four oceans before him, Ahab was threading a maze of currents and eddies, with a view to the more certain accomplishment of that monomaniac thought of his soul.",
+    "That particular set time and place were conjoined in the one technical phrase—the Season-on-the-Line.",
+    "For the peculiar snow-white brow of Moby Dick, and his snow-white hump, could not but be unmistakable."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Nantucket",
+    "Pacific"
    ]
   },
   {
@@ -523,6 +1029,31 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 3541,
+   "passages": [
+    "In fact, did you ever hear what might be called regular news direct or indirect from New Guinea?",
+    "Conversation turning upon whales, the Commodore was pleased to be sceptical touching the amazing strength ascribed to them by the professional gentlemen present.",
+    "In the Propontis, as far as I can learn, none of that peculiar substance called brit is to be found, the aliment of the right whale."
+   ],
+   "mentions": [
+    "Nantucket",
+    "New Zealand",
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 991,
+   "passages": [
+    "To accomplish his object Ahab must use tools; and of all tools used in the shadow of the moon, men are most apt to get out of order.",
+    "The permanent constitutional condition of the manufactured man, thought Ahab, is sordidness.",
+    "Nor was there wanting still another precautionary motive more related to Ahab personally."
+   ],
+   "mentions": [
+    "Mr. Starbuck"
    ]
   },
   {
@@ -536,6 +1067,18 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 916,
+   "passages": [
+    "Queequeg and I were mildly employed weaving what is called a sword-mat, for an additional lashing to our boat.",
+    "The Sperm Whale blows as a clock ticks, with the same undeviating and reliable uniformity.",
+    "One of the men selected for shipkeepers—that is, those not appointed to the boats, by this time relieved the Indian at the main-mast head."
+   ],
+   "mentions": [
+    "Dough-Boy",
+    "Fates",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -563,6 +1106,72 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 3911,
+   "passages": [
+    "“Halloa!” returned Starbuck, turning round not a single inch as he spoke; still earnestly but whisperingly urging his crew; his face set like a flint from Stubb’s.",
+    "Upon this, Daggoo, with either hand upon the gunwale to steady his way, swiftly slid aft, and then erecting himself volunteered his lofty shoulders for a pedestal.",
+    "But what it was that inscrutable Ahab said to that tiger-yellow crew of his—these were words best omitted here; for you live under the blessed light of the evangelical land."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Daggoo",
+    "Dough-Boy",
+    "Mr. Elijah",
+    "Mr. Flask",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 832,
+   "passages": [
+    "“Can’t you twist that smaller?” said Flask.",
+    "“Queequeg,” said I, “come along, you shall be my lawyer, executor, and legatee.”"
+   ],
+   "mentions": [
+    "King-Post",
+    "Mr. Flask",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 1008,
+   "passages": [
+    "“I don’t think it so strange, after all, on that account,” said Flask.",
+    "As a general thing, the joint-owners of the Pequod must have plainly thought not.",
+    "But one cannot sustain an indifferent air concerning Fedallah."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Fedallah",
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 1502,
+   "passages": [
+    "You may think with what emotions, then, the seamen beheld this old Oriental perched aloft at such unusual hours; his turban and the moon, companions in one sky.",
+    "And had you watched Ahab’s face that night, you would have thought that in him also two different things were warring.",
+    "Terrible old man! thought Starbuck with a shudder, sleeping in this gale, still thou steadfastly eyest thy purpose."
+   ],
+   "mentions": [
+    "Fedallah",
+    "Mr. Starbuck"
    ]
   },
   {
@@ -576,6 +1185,15 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 713,
+   "passages": [
+    "South-eastward from the Cape, off the distant Crozetts, a good cruising ground for Right Whalemen, a sail loomed ahead, the Goney (Albatross) by name.",
+    "This is the Pequod, bound round the world!"
+   ],
+   "mentions": [
+    "Nantucketer",
+    "Pacific"
    ]
   },
   {
@@ -589,6 +1207,15 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 1608,
+   "passages": [
+    "The ostensible reason why Ahab did not go on board of the whaler we had spoken was this: the wind and sea betokened storms.",
+    "As touching Slave-ships meeting, why, they are in such a prodigious hurry, they run away from each other as soon as possible.",
+    "Dr. Johnson never attained to that erudition; Noah Webster’s ark does not hold it."
+   ],
+   "mentions": [
+    "Nantucketer"
    ]
   },
   {
@@ -653,6 +1280,19 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 7918,
+   "passages": [
+    "Pray, what is a Lakeman, and where is Buffalo?’ said Don Sebastian, rising in his swinging mat of grass.",
+    "‘We have seen many whale-ships in our harbours, but never heard of your Canallers.",
+    "Upon this, and one or two other circumstances, Steelkilt systematically built the plan of his revenge."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Nantucket",
+    "Nantucketer",
+    "Pacific",
+    "Tashtego"
    ]
   },
   {
@@ -666,6 +1306,77 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 1878,
+   "passages": [
+    "It may be that the primal source of all those pictorial delusions will be found among the oldest Hindoo, Egyptian, and Grecian sculptures.",
+    "Then, there are the Prodromus whales of old Scotch Sibbald, and Jonah’s whale, as depicted in the prints of old Bibles and the cuts of old primers.",
+    "Though elephants have stood for their full-lengths, the living Leviathan has never yet fairly floated himself for his portrait."
+   ],
+   "mentions": [
+    "Jonah",
+    "Mr. Stubb",
+    "Nantucket",
+    "Nantucketer"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 1307,
+   "passages": [
+    "Of the Less Erroneous Pictures of Whales, and the True Pictures of Whaling Scenes.",
+    "Sea fowls are pecking at the small crabs, shell-fish, and other sea candies and maccaroni, which the Right Whale sometimes carries on his pestilent back.",
+    "Not wholly unworthy of a place in that gallery, are these sea battle-pieces of Garnery."
+   ],
+   "mentions": [
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 948,
+   "passages": [
+    "Of Whales in Paint; in Teeth; in Wood; in Sheet-Iron; in Stone; in Mountains; in Stars.",
+    "Long exile from Christendom and civilization inevitably restores a man to that condition in which God placed him, i.e. what is called savagery.",
+    "Wooden whales, or whales cut in profile out of the small dark slabs of the noble South Sea war-wood, are frequently met with in the forecastles of American whalers."
+   ],
+   "mentions": [
+    "Nantucket",
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 1008,
+   "passages": [
+    "Steering north-eastward from the Crozetts, we fell in with vast meadows of brit, the minute, yellow substance, upon which the Right Whale largely feeds.",
+    "The first boat we read of, floated on an ocean, that with Portuguese vengeance had whelmed a whole world without leaving so much as a widow.",
+    "Consider, once more, the universal cannibalism of the sea; all whose creatures prey upon each other, carrying on eternal war since the world began."
+   ],
+   "mentions": [
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 919,
+   "passages": [
+    "It seemed not a whale; and yet is this Moby Dick? thought Daggoo.",
+    "The four boats were soon on the water; Ahab’s in advance, and all swiftly pulling towards their prey.",
+    "But Ahab said nothing; turning his boat, he sailed back to the vessel; the rest as silently following."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Mr. Starbuck",
+    "Pequod"
    ]
   },
   {
@@ -679,6 +1390,52 @@
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 1454,
+   "passages": [
+    "Hemp is a dusky, dark fellow, a sort of Indian; but Manilla is as a golden-haired Circassian to behold.",
+    "In the English boats two tubs are used instead of one; the same line being continuously coiled in both tubs.",
+    "All the oarsmen are involved in its perilous contortions; so that to the timid eye of the landsman, they seem as Indian jugglers, with the deadliest snakes sportively festooning their limbs."
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 1946,
+   "passages": [
+    "If to Starbuck the apparition of the Squid was a thing of portents, to Queequeg it was quite a different object.",
+    "“Wet the line! wet the line!” cried Stubb to the tub oarsman (him seated by the tub) who, snatching off his hat, dashed sea-water into it.* More turns were taken, so that the line began holding its place.",
+    "“Haul in—haul in!” cried Stubb to the bowsman! and, facing round towards the whale, all hands began pulling the boat up to him, while yet the boat was being towed on."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Gay-Header",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 566,
+   "passages": [
+    "Now it needs a strong, nervous arm to strike the first iron into the fish; for often, in what is called a long dart, the heavy implement has to be flung to the distance of twenty or thirty feet.",
+    "It is then they change places; and the headsman, the chief officer of the little craft, takes his proper station in the bows of the boat."
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 474,
+   "passages": [
+    "Thereby the weapon is instantly at hand to its hurler, who snatches it up as readily from its rest as a backwoodsman swings his rifle from the wall.",
+    "It is customary to have two harpoons reposing in the crotch, respectively called the first and second irons."
    ]
   },
   {
@@ -692,6 +1449,77 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 2965,
+   "passages": [
+    "Darkness came on; but three lights up and down in the Pequod’s main-rigging dimly guided our way; till drawing nearer we saw Ahab dropping one of several more lanterns over the bulwarks.",
+    "“Now, cook,” said Stubb, resuming his supper at the capstan; “stand just where you stood before, there, over against me, and pay particular attention.”",
+    "“Up dere,” said Fleece, holding his tongs straight over his head, and keeping it there very solemnly."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Daggoo",
+    "Mr. Elijah",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 982,
+   "passages": [
+    "It is upon record, that three centuries ago the tongue of the Right Whale was esteemed a great delicacy in France, and commanded large prices there.",
+    "In the case of a small Sperm Whale the brains are accounted a fine dish.",
+    "The head looks a sort of reproachfully at him, with an “Et tu Brute!” expression."
+   ],
+   "mentions": [
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 627,
+   "passages": [
+    "But in the foamy confusion of their mixed and struggling hosts, the marksmen could not always hit their mark; and this brought about new revelations of the incredible ferocity of the foe.",
+    "Killed and hoisted on deck for the sake of his skin, one of these sharks almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Nantucket",
+    "Pacific",
+    "Pequod",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 729,
+   "passages": [
+    "The ivory Pequod was turned into what seemed a shamble; every sailor a butcher.",
+    "One of the attending harpooneers now advances with a long, keen weapon called a boarding-sword, and watching his chance he dexterously slices out a considerable hole in the lower part of the swaying mass."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 1193,
+   "passages": [
+    "In life, the visible surface of the Sperm Whale is not the least among the many marvels he presents.",
+    "This allusion to the Indian rocks reminds me of another thing.",
+    "What would become of a Greenland whale, say, in those shuddering, icy seas of the North, if unsupplied with his cosy surtout?"
    ]
   },
   {
@@ -705,6 +1533,10 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 432,
+   "passages": [
+    "There are other ghosts than the Cock-Lane one, and far deeper men than Doctor Johnson who believe in them."
    ]
   },
   {
@@ -718,6 +1550,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 865,
+   "passages": [
+    "Now, the beheading of the Sperm Whale is a scientific anatomical feat, upon which experienced whale surgeons very much pride themselves: and not without reason.",
+    "It was a black and hooded head; and hanging there in the midst of so intense a calm, it seemed the Sphynx’s in the desert.",
+    "Would now St. Paul would come along that way, and to my breezelessness bring his breeze!"
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Pequod"
    ]
   },
   {
@@ -763,6 +1605,40 @@
      "from": 71,
      "from_label": "Chapter 71"
     }
+   ],
+   "words": 2233,
+   "passages": [
+    "Hand in hand, ship and breeze blew on; but the breeze came faster than the ship, and soon the Pequod began to rock.",
+    "Nor would they permit Gabriel to be any way maltreated, say or do what he would; so that it came to pass that Gabriel had the complete freedom of the ship.",
+    "Soon Starbuck returned with a letter in his hand."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Pequod",
+    "Town-Ho"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 1619,
+   "passages": [
+    "Just so, from the ship’s steep side, did I hold Queequeg down there in the sea, by what is technically called in the fishery a monkey-rope, attached to a strong strip of canvas belted round his waist.",
+    "For, before we proceed further, it must be said that the monkey-rope was fast at both ends; fast to Queequeg’s broad canvas belt, and fast to my narrow leather one.",
+    "When Stubb reappeared, he came with a dark flask in one hand, and a sort of tea-caddy in the other."
+   ],
+   "mentions": [
+    "Aunt Charity",
+    "Daggoo",
+    "Dough-Boy",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -776,6 +1652,37 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 2160,
+   "passages": [
+    "“I wonder what the old man wants with this lump of foul lard,” said Stubb, not without some disgust at the thought of having to do with so ignoble a leviathan.",
+    "“I think I remember some such story as you were telling,” said Flask, when at last the two boats were slowly advancing with their burden towards the ship, “but I can’t remember where.”",
+    "“Didn’t I tell you so?” said Flask; “yes, you’ll soon see this right whale’s head hoisted up opposite that parmacetti’s.”"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Fedallah",
+    "Mr. Flask",
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 1621,
+   "passages": [
+    "Of the grand order of folio leviathans, the Sperm Whale and the Right Whale are by far the most noteworthy.",
+    "If he can, then is it as marvellous a thing in him, as if a man were able simultaneously to go through the demonstrations of two distinct problems in Euclid.",
+    "But if his eyes were broad as the lens of Herschel’s great telescope; and his ears capacious as the porches of cathedrals; would that make him any longer of sight, or sharper of hearing?"
+   ],
+   "mentions": [
+    "Daggoo",
+    "Nantucketer",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -789,6 +1696,39 @@
      "from": 75,
      "from_label": "Chapter 75"
     }
+   ],
+   "words": 1219,
+   "passages": [
+    "Good Lord! is this the road that Jonah went?",
+    "At any rate, if we yield to it, we must grant a far greater age to the Right Whale than at first glance will seem reasonable.",
+    "Ere this, you must have plainly seen the truth of what I started with—that the Sperm Whale and the Right Whale have almost entirely different heads."
+   ],
+   "mentions": [
+    "Jonah"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 865,
+   "passages": [
+    "Ere quitting, for the nonce, the Sperm Whale’s head, I would have you, as a sensible physiologist, simply—particularly remark its front aspect, in all its compacted collectedness.",
+    "It is as though the forehead of the Sperm Whale were paved with horses’ hoofs.",
+    "For unless you own the whale, you are but a provincial and sentimentalist in Truth."
+   ],
+   "mentions": [
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 632,
+   "passages": [
+    "But to comprehend it aright, you must know something of the curious internal structure of the thing operated upon.",
+    "Thus much being said, attend now, I pray you, to that marvellous and—in this particular instance—almost fatal operation whereby the Sperm Whale’s great Heidelburgh Tun is tapped."
    ]
   },
   {
@@ -802,6 +1742,20 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 1630,
+   "passages": [
+    "These last now hoist the bucket within grasp of the Indian, to whom another person has reached up a very long pole.",
+    "“Man overboard!” cried Daggoo, who amid the general consternation first came to his senses.",
+    "Drawn into the waiting boat, they were quickly brought to the deck; but Tashtego was long in coming to, and Queequeg did not look very brisk."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Gay-Header",
+    "Mr. Stubb",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -815,6 +1769,16 @@
      "from": 79,
      "from_label": "Chapter 79"
     }
+   ],
+   "words": 929,
+   "passages": [
+    "To scan the lines of his face, or feel the bumps on the head of this Leviathan; this is a thing which no Physiognomist or Phrenologist has as yet undertaken.",
+    "In thought, a fine human brow is like the East when troubled with the morning.",
+    "And this reminds me that had the great Sperm Whale been known to the young Orient World, he would have been deified by their child-magian thoughts."
+   ],
+   "mentions": [
+    "Ishmael",
+    "Jove"
    ]
   },
   {
@@ -828,6 +1792,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 894,
+   "passages": [
+    "If the Sperm Whale be physiognomically a Sphinx, to the phrenologist his brain seems that geometrical circle which it is impossible to square.",
+    "It is a German conceit, that the vertebræ are absolutely undeveloped skulls.",
+    "But leaving this hint to operate as it may with the phrenologists, I would merely assume the spinal theory for a moment, in reference to the Sperm Whale’s hump."
    ]
   },
   {
@@ -841,6 +1811,23 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 4282,
+   "passages": [
+    "The predestinated day arrived, and we duly met the ship Jungfrau, Derick De Deer, master, of Bremen.",
+    "In that sloping afternoon sunlight, the shadows that the three boats sent down beneath the surface, must have been long enough and broad enough to shade half Xerxes’ army.",
+    "Be it said, however, that the Sperm Whale is far less liable to this accident than any other species."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "New Zealand",
+    "Pacific",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -861,6 +1848,17 @@
      "from": 82,
      "from_label": "Chapter 82"
     }
+   ],
+   "words": 1144,
+   "passages": [
+    "When the Romans took Joppa, the same skeleton was carried to Italy in triumph.",
+    "Any man may kill a snake, but only a Perseus, a St. George, a Coffin, have the heart in them to march boldly up to a whale.",
+    "Was not this Vishnoo a whaleman, then? even as a man who rides a horse is called a horseman?"
+   ],
+   "mentions": [
+    "Jonah",
+    "Nantucket",
+    "Nantucketer"
    ]
   },
   {
@@ -874,6 +1872,41 @@
      "from": 83,
      "from_label": "Chapter 83"
     }
+   ],
+   "words": 768,
+   "passages": [
+    "Now some Nantucketers rather distrust this historical story of Jonah and the whale.",
+    "But was there no other way for the whale to land the prophet within that short distance of Nineveh?"
+   ],
+   "mentions": [
+    "Jonah",
+    "Leviathan"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 804,
+   "passages": [
+    "Towards noon whales were raised; but so soon as the ship sailed down to them, they turned and fled with swift precipitancy; a disordered flight, as of Cleopatra’s barges from Actium.",
+    "Look now at Stubb; a man who from his humorous, deliberate coolness and equanimity in the direst emergencies, was specially qualified to excel in pitchpoling."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 2055,
+   "passages": [
+    "If unmolested, upon rising to the surface, the Sperm Whale will continue there for a period of time exactly uniform with all his other unmolested risings.",
+    "But the Sperm Whale’s food is far beneath the surface, and there he cannot spout even if he would.",
+    "While composing a little treatise on Eternity, I had the curiosity to place a mirror before me; and ere long saw reflected there, a curious involved worming and undulation in the atmosphere over my head."
    ]
   },
   {
@@ -887,6 +1920,15 @@
      "from": 86,
      "from_label": "Chapter 86"
     }
+   ],
+   "words": 1842,
+   "passages": [
+    "Nor does this—its amazing strength, at all tend to cripple the graceful flexion of its motions; where infantileness of ease undulates through a Titanism of power.",
+    "First, when used as a fin for progression; Second, when used as a mace in battle; Third, in sweeping; Fourth, in lobtailing; Fifth, in peaking flukes.",
+    "So in dreams, have I seen majestic Satan thrusting forth his tormented colossal claw from the flame Baltic of Hell."
+   ],
+   "mentions": [
+    "Leviathan"
    ]
   },
   {
@@ -914,6 +1956,22 @@
      "from": 87,
      "from_label": "Chapter 87"
     }
+   ],
+   "words": 4724,
+   "passages": [
+    "So with stun-sail piled on stun-sail, we sailed along, driving these leviathans before us; when, of a sudden, the voice of Tashtego was heard, loudly directing attention to something in our wake.",
+    "All whaleboats carry certain curious contrivances, originally invented by the Nantucket Indians, called druggs.",
+    "“Look-e here,” said Queequeg, pointing down."
+   ],
+   "mentions": [
+    "Leviathan",
+    "Mr. Starbuck",
+    "Nantucket",
+    "Nantucketer",
+    "Pacific",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   },
   {
@@ -934,6 +1992,15 @@
      "from": 88,
      "from_label": "Chapter 88"
     }
+   ],
+   "words": 1183,
+   "passages": [
+    "In truth, this gentleman is a luxurious Ottoman, swimming about over the watery world, surroundingly accompanied by all the solaces and endearments of the harem.",
+    "Gently he insinuates his vast bulk among them again and revels there awhile, still in tantalizing vicinity to young Lothario, like pious Solomon devoutly worshipping among his thousand concubines.",
+    "Almost universally, a lone whale—as a solitary Leviathan is called—proves an ancient one."
+   ],
+   "mentions": [
+    "Leviathan"
    ]
   },
   {
@@ -968,6 +2035,15 @@
      "from": 89,
      "from_label": "Chapter 89"
     }
+   ],
+   "words": 1392,
+   "passages": [
+    "Perhaps the only formal whaling code authorized by legislative enactment, was that of Holland.",
+    "Is it not a saying in every one’s mouth, Possession is half of the law: that is, regardless of how the thing came into possession?",
+    "But if the doctrine of Fast-Fish be pretty generally applicable, the kindred doctrine of Loose-Fish is still more widely so."
+   ],
+   "mentions": [
+    "Queen Anne"
    ]
   },
   {
@@ -988,6 +2064,12 @@
      "from": 90,
      "from_label": "Chapter 90"
     }
+   ],
+   "words": 1043,
+   "passages": [
+    "Now the Cinque Ports are partially or somehow under the jurisdiction of a sort of policeman or beadle, called a Lord Warden.",
+    "“We have been at great trouble, and peril, and some expense, and is all that to go to the Duke’s benefit; we getting nothing at all for our pains but our blisters?”",
+    "We must needs inquire then on what principle the Sovereign is originally invested with that right."
    ]
   },
   {
@@ -1001,6 +2083,18 @@
      "from": 91,
      "from_label": "Chapter 91"
     }
+   ],
+   "words": 2482,
+   "passages": [
+    "Issuing from the cabin, Stubb now called his boat’s crew, and pulled off for the stranger.",
+    "“I wish it was broken, or that I didn’t have any nose at all!” answered the Guernsey-man, who did not seem to relish the job he was at very much.",
+    "“What now?” said the Guernsey-man to Stubb."
+   ],
+   "mentions": [
+    "Leviathan",
+    "Moby Dick",
+    "Mr. Stubb",
+    "Pequod"
    ]
   },
   {
@@ -1014,6 +2108,50 @@
      "from": 92,
      "from_label": "Chapter 92"
     }
+   ],
+   "words": 968,
+   "passages": [
+    "Though the word ambergris is but the French compound for grey amber, yet the two substances are quite distinct.",
+    "Bethink thee of that saying of St. Paul in Corinthians, about corruption and incorruption; how that we are sown in dishonor, but raised in glory.",
+    "Also forget not the strange fact that of all things of ill-savor, Cologne-water, in its rudimental manufacturing stages, is the worst."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Paul"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 1600,
+   "passages": [
+    "Poor Pip! ye have heard of him before; ye must remember his tambourine on that dramatic midnight, so gloomy-jolly.",
+    "Meantime Pip’s blue, choked face plainly looked, Do, for God’s sake!",
+    "Out from the centre of the sea, poor Pip turned his crisp, curling, black head to the sun, another lonely castaway, though the loftiest and the brightest."
+   ],
+   "mentions": [
+    "Dough-Boy",
+    "Mr. Stubb",
+    "Pequod",
+    "Pip",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 1257,
+   "passages": [
+    "After having my hands in it for only a few minutes, my fingers felt like eels, and began, as it were, to serpentine and spiralise.",
+    "They look much like blocks of Berkshire marble.",
+    "On one side, lit by a dull lantern, a space has been left clear for the workmen."
+   ],
+   "mentions": [
+    "Leviathan",
+    "Mr. Stubb",
+    "Pequod"
    ]
   },
   {
@@ -1034,6 +2172,53 @@
      "from": 95,
      "from_label": "Chapter 95"
     }
+   ],
+   "words": 496,
+   "passages": [
+    "Extending it upon the forecastle deck, he now proceeds cylindrically to remove its dark pelt, as an African hunter the pelt of a boa.",
+    "The mincer now stands before you invested in the full canonicals of his calling."
+   ],
+   "mentions": [
+    "Pequod",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 1811,
+   "passages": [
+    "Besides her hoisted boats, an American whaler is outwardly distinguished by her try-works.",
+    "It has an unspeakable, wild, Hindoo odor about it, such as may lurk in the vicinity of funereal pyres.",
+    "My God! what is the matter with me? thought I."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 240,
+   "passages": [
+    "He makes his berth an Aladdin’s lamp, and lays him down in it; so that in the pitchiest night the ship’s black hull still houses an illumination."
+   ],
+   "mentions": [
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 1013,
+   "passages": [
+    "This done, the hatches are replaced, and hermetically closed, like a closet walled up.",
+    "This is the reason why the decks never look so white as just after what they call an affair of oil.",
+    "All the numerous implements which have been in use are likewise faithfully cleansed and put away."
    ]
   },
   {
@@ -1054,6 +2239,23 @@
      "from": 99,
      "from_label": "Chapter 99"
     }
+   ],
+   "words": 2403,
+   "passages": [
+    "“No fairy fingers can have pressed the gold, but devil’s claws must have left their mouldings there since yesterday,” murmured Starbuck to himself, leaning against the bulwarks.",
+    "But, avast; here comes our old Manxman—the old hearse-driver, he must have been, that is, before he took to the sea.",
+    "And by Jove, he’s found something there in the vicinity of his thigh—I guess it’s Sagittarius, or the Archer."
+   ],
+   "mentions": [
+    "Death",
+    "Fedallah",
+    "Jove",
+    "King-Post",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod",
+    "Pip",
+    "Queequeg"
    ]
   },
   {
@@ -1097,6 +2299,18 @@
      "from": 100,
      "from_label": "Chapter 100"
     }
+   ],
+   "words": 2650,
+   "passages": [
+    "“And he took that arm off, did he?” asked Ahab, now sliding down from the capstan, and resting on the Englishman’s shoulder, as he did so.",
+    "But, at his superior’s introduction of him to Ahab, he politely bowed, and straightway went on to do his captain’s bidding.",
+    "With back to the stranger ship, and face set like a flint to his own, Ahab stood upright till alongside of the Pequod."
+   ],
+   "mentions": [
+    "Fedallah",
+    "Moby Dick",
+    "Nantucket",
+    "Pequod"
    ]
   },
   {
@@ -1110,6 +2324,19 @@
      "from": 101,
      "from_label": "Chapter 101"
     }
+   ],
+   "words": 1749,
+   "passages": [
+    "That ship—well called the “Syren”—made a noble experimental cruise; and it was thus that the great Japanese Whaling Ground first became generally known.",
+    "The abounding good cheer of these English whalers is matter for historical research.",
+    "During my researches in the Leviathanic histories, I stumbled upon an ancient Dutch volume, which, by the musty whaling smell of it, I knew must be about whalers."
+   ],
+   "mentions": [
+    "Captain Coffin",
+    "Leviathan",
+    "Nantucket",
+    "Nantucketer",
+    "Pacific"
    ]
   },
   {
@@ -1134,6 +2361,32 @@
      "from": 102,
      "from_label": "Chapter 102"
     }
+   ],
+   "words": 1526,
+   "passages": [
+    "Did erudite Stubb, mounted upon your capstan, deliver lectures on the anatomy of the Cetacea; and by help of the windlass, hold up a specimen rib for exhibition?",
+    "Now, amid the green, life-restless loom of that Arsacidean wood, the great, white, worshipped skeleton lay lounging—a gigantic idler!",
+    "King Tranquo seizing his because he wanted it; and Sir Clifford, because he was lord of the seignories of those parts."
+   ],
+   "mentions": [
+    "Death",
+    "Ishmael",
+    "Jonah",
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 917,
+   "passages": [
+    "In some of the Arsacides they are used for beams whereon to lay footpath bridges over small streams.",
+    "The largest of the Tranque ribs, one of the middle ones, occupied that part of the fish which, in life, is greatest in depth.",
+    "No. Only in the heart of quickest perils; only when within the eddyings of his angry flukes; only on the profound unbounded sea, can the fully invested whale be truly and livingly found out."
+   ],
+   "mentions": [
+    "Captain Scoresby"
    ]
   },
   {
@@ -1147,6 +2400,63 @@
      "from": 104,
      "from_label": "Chapter 104"
     }
+   ],
+   "words": 1413,
+   "passages": [
+    "Applied to any other creature than the Leviathan—to an ant or a flea—such portly terms might justly be deemed unwarrantably grandiloquent.",
+    "But some specimen bones of it being taken across the sea to Owen, the English Anatomist, it turned out that this alleged reptile was a whale, though of a departed species.",
+    "Then the whole world was the whale’s; and, king of creation, he left his wake along the present lines of the Andes and the Himmalehs."
+   ],
+   "mentions": [
+    "Leviathan",
+    "Nantucketer"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 1542,
+   "passages": [
+    "And I have heard, on whalemen’s authority, that Sperm Whales have been captured near a hundred feet long at the time of capture.",
+    "And if ever I go where Pliny is, I, a whaleman (more than he was), will make bold to tell him so.",
+    "Furthermore: concerning these last mentioned Leviathans, they have two firm fortresses, which, in all human probability, will for ever remain impregnable."
+   ],
+   "mentions": [
+    "Adam",
+    "Leviathan"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 920,
+   "passages": [
+    "And, indeed, it seemed small matter for wonder, that for all his pervading, mad recklessness, Ahab did at times give careful heed to the condition of that dead bone upon which he partly stood.",
+    "Yea, more than equally, thought Ahab; since both the ancestry and posterity of Grief go further than the ancestry and posterity of Joy.",
+    "But, in the end, it all came out; this one matter did, at least."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Captain Peleg",
+    "Nantucket",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [],
+   "words": 1033,
+   "passages": [
+    "Seat thyself sultanically among the moons of Saturn, and take high abstracted man alone; and he seems a wonder, a grandeur, and a woe.",
+    "Thus, this carpenter was prepared at all points, and alike indifferent and without respect in all.",
+    "He was a stript abstract; an unfractioned integral; uncompromised as a new-born babe; living without premeditated reference to this world or the next."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Pequod"
    ]
   },
   {
@@ -1160,6 +2470,35 @@
      "from": 108,
      "from_label": "Chapter 108"
     }
+   ],
+   "words": 1573,
+   "passages": [
+    "There; before I saw it off, now, I must call his old Mogulship, and see whether the length will be all right; too short, if anything, I guess.",
+    "Hold; while Prometheus is about it, I’ll order a complete man after a desirable pattern.",
+    "Here I am, proud as Greek god, and yet standing debtor to this blockhead for a bone to stand on!"
+   ],
+   "mentions": [
+    "Adam",
+    "Mr. Starbuck",
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 898,
+   "passages": [
+    "According to usage they were pumping the ship next morning; and lo! no inconsiderable oil came up with the water; the casks below must have sprung a bad leak.",
+    "Aye! leaks in leaks! not only full of leaky casks, but those leaky casks are in a leaky ship; and that’s a far worse plight than the Pequod’s, man.",
+    "“He waxes brave, but nevertheless obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Starbuck",
+    "Nantucket",
+    "Pacific",
+    "Pequod"
    ]
   },
   {
@@ -1173,6 +2512,45 @@
      "from": 110,
      "from_label": "Chapter 110"
     }
+   ],
+   "words": 2227,
+   "passages": [
+    "Now, at this time it was that my poor pagan companion, and fast bosom-friend, Queequeg, was seized with a fever, which brought him nigh to his endless end.",
+    "He lay without moving a few minutes, then told one to go to his bag and bring out his little god, Yojo.",
+    "So, to my fond faith, poor Pip, in this strange sweetness of his lunacy, brings heavenly vouchers of all our heavenly homes."
+   ],
+   "mentions": [
+    "Death",
+    "Mr. Starbuck",
+    "Nantucket",
+    "Pip",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 417,
+   "passages": [
+    "To any meditative Magian rover, this serene Pacific, once beheld, must ever after be the sea of his adoption."
+   ],
+   "mentions": [
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 924,
+   "passages": [
+    "Nevertheless, this old man’s was a patient hammer wielded by a patient arm.",
+    "He was an old man, who, at the age of nearly sixty, had postponedly encountered that thing in sorrow’s technicals called ruin.",
+    "Hearkening to these voices, East and West, by early sunrise, and by fall of eve, the blacksmith’s soul responded, Aye, I come!"
+   ],
+   "mentions": [
+    "Death"
    ]
   },
   {
@@ -1186,6 +2564,64 @@
      "from": 112,
      "from_label": "Chapter 112"
     }
+   ],
+   "words": 1211,
+   "passages": [
+    "“Because I am scorched all over, Captain Ahab,” answered Perth, resting for a moment on his hammer; “I am past scorching; not easily can’st thou scorch a scar.”",
+    "This done, Perth was about to begin welding the twelve into one, when Ahab stayed his hand, and said he would weld his own iron.",
+    "Three punctures were made in the heathen flesh, and the White Whale’s barbs were then tempered."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Daggoo",
+    "Fates",
+    "Mr. Stubb",
+    "Pip",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 634,
+   "passages": [
+    "Penetrating further and further into the heart of the Japanese cruising ground, the Pequod was soon all astir in the fishery.",
+    "But once gone through, we trace the round again; and are infants, boys, and men, and Ifs eternally."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 868,
+   "passages": [
+    "And jolly enough were the sights and the sounds that came bearing down before the wind, some few weeks after Ahab’s harpoon had been welded.",
+    "You would have almost thought they were pulling down the cursed Bastille, such wild cries they raised, as the now useless brick and mortar were being hurled into the sea.",
+    "“Come aboard, come aboard!” cried the gay Bachelor’s commander, lifting a glass and a bottle in the air."
+   ],
+   "mentions": [
+    "Nantucket",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 509,
+   "passages": [
+    "For next day after encountering the gay Bachelor, whales were seen and four were slain; and one of them by Ahab.",
+    "Oh, high aspiring, rainbowed jet!—that one strivest, this one jettest all in vain!"
+   ],
+   "mentions": [
+    "Pequod"
    ]
   },
   {
@@ -1199,6 +2635,127 @@
      "from": 73,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 464,
+   "passages": [
+    "Started from his slumbers, Ahab, face to face, saw the Parsee; and hooped round by the gloom of the night they seemed the last men in a flooded world.",
+    "“Take another pledge, old man,” said the Parsee, as his eyes lighted up like fire-flies in the gloom—“Hemp only can kill thee.”"
+   ],
+   "mentions": [
+    "Moby Dick"
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 884,
+   "passages": [
+    "Now, in that Japanese sea, the days in summer are as freshets of effulgences.",
+    "Well that Ahab’s quadrant was furnished with coloured glasses, through which to take sight of that solar fire.",
+    "Standing between the knight-heads, Starbuck watched the Pequod’s tumultuous way, and Ahab’s also, as he went lurching along the deck."
+   ],
+   "mentions": [
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Parsee",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 2517,
+   "passages": [
+    "Towards evening of that day, the Pequod was torn of her canvas, and bare-poled was left to fight a Typhoon which had struck her directly ahead.",
+    "“Old Thunder!” said Ahab, groping his way along the bulwarks to his pivot-hole; but suddenly finding his path made plain to him by elbowed lances of fire.",
+    "Overhearing Starbuck, the panic-stricken crew instantly ran to the braces—though not a sail was left aloft."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Parsee",
+    "Pequod",
+    "Perth",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 171,
+   "passages": [
+    "Quick, and see to it.—By masts and keels! he takes me for the hunch-backed skipper of some coasting smack."
+   ],
+   "mentions": [
+    "Mr. Starbuck"
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [],
+   "words": 618,
+   "passages": [
+    "Shake yourself; you’re Aquarius, or the water-bearer, Flask; might fill pitchers at your coat collar.",
+    "Tying these two anchors here, Flask, seems like tying a man’s hands behind him."
+   ],
+   "mentions": [
+    "King-Post",
+    "Mr. Stubb"
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 50,
+   "passages": [
+    "We don’t want thunder; we want rum; give us a glass of rum."
+   ],
+   "mentions": [
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 1198,
+   "passages": [
+    "The loaded muskets in the rack were shiningly revealed, as they stood upright against the forward bulkhead.",
+    "Fair for death and doom,— that’s fair for Moby Dick.",
+    "Such were the sounds that now came hurtling from out the old man’s tormented sleep, as if Starbuck’s voice had caused the long dumb dream to speak."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [],
+   "words": 1193,
+   "passages": [
+    "Emblazonings, as of crowned Babylonian kings and queens, reigned over everything.",
+    "Standing behind him Starbuck looked, and lo! the two compasses pointed East, and the Pequod was as infallibly going West.",
+    "In his fiery eyes of scorn and triumph, you then saw Ahab in all his fatal pride."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod"
    ]
   },
   {
@@ -1212,6 +2769,55 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 1093,
+   "passages": [
+    "While now the fated Pequod had been so long afloat this voyage, the log and line had but very seldom been in use.",
+    "Here’s a man from Man; a man born in once independent Man, and now unmanned of Man; which is sucked in—by what?",
+    "One hundred pounds of clay reward for Pip; five feet high—looks cowardly—quickest known by that!"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Mr. Stubb",
+    "Nature",
+    "Pequod",
+    "Perth",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 1351,
+   "passages": [
+    "The Christian or civilized part of the crew said it was mermaids, and shuddered; but the pagan harpooneers remained unappalled.",
+    "“It will make a good enough one,” said Flask, “the carpenter here can arrange it easily.”",
+    "Any way, I’ll have me thirty separate, Turk’s-headed life-lines, each three feet long hanging all round to the coffin."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Manxman",
+    "Mr. Flask",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod",
+    "Queequeg"
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 698,
+   "passages": [
+    "“Aye, sir; I patched up this thing here as a coffin for Queequeg; but they’ve set me now to turning it into something else.”",
+    "I’ve heard that the Isle of Albemarle, one of the Gallipagos, is cut by the Equator right in the middle."
+   ],
+   "mentions": [
+    "Mr. Starbuck",
+    "Pip",
+    "Queequeg"
    ]
   },
   {
@@ -1225,6 +2831,71 @@
      "from": 128,
      "from_label": "Chapter 128"
     }
+   ],
+   "words": 1369,
+   "passages": [
+    "But ere her commander, who, with trumpet to mouth, stood up in his boat; ere he could hopefully hail, Ahab’s voice was heard.",
+    "The story told, the stranger Captain immediately went on to reveal his object in boarding the Pequod.",
+    "But starting from his enchantment, Gardiner silently hurried to the side; more fell than stepped into his boat, and returned to his ship."
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Manxman",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Nantucketer",
+    "Pequod"
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 576,
+   "passages": [
+    "The hour is coming when Ahab would not scare thee from him, yet would not have thee by him.",
+    "It must be the spell; he told me to stay here: Aye, and told me this screwed chair was mine."
+   ],
+   "mentions": [
+    "Mr. Stubb",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [],
+   "words": 1670,
+   "passages": [
+    "Stubb no more strove to raise a smile; Starbuck no more strove to check one.",
+    "For not by night, even, had Fedallah ever certainly been known to slumber, or go below.",
+    "Then arranging his person in the basket, he gave the word for them to hoist him to his perch, Starbuck being the one who secured the rope at last; and afterwards stood near it."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Fedallah",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Parsee",
+    "Queequeg",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [],
+   "words": 416,
+   "passages": [
+    "As Ahab now glided from the dejected Delight, the strange life-buoy hanging at the Pequod’s stern came into conspicuous relief."
+   ],
+   "mentions": [
+    "Nantucketer",
+    "Pequod",
+    "Perth"
    ]
   },
   {
@@ -1238,6 +2909,88 @@
      "from": 123,
      "from_label": "Chapter 123"
     }
+   ],
+   "words": 1579,
+   "passages": [
+    "Sweet childhood of air and sky! how oblivious were ye of old Ahab’s close-coiled woe!",
+    "Why this strife of the chase? why weary, and palsy the arm at the oar, and the iron, and the lance? how the richer or better is Ahab now?",
+    "By heaven, man, we are turned round and round in this world, like yonder windlass, and Fate is the handspike."
+   ],
+   "mentions": [
+    "Adam",
+    "Fedallah",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Nantucket",
+    "Pacific"
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 3489,
+   "passages": [
+    "“I saw him almost that same instant, sir, that Captain Ahab did, and I cried out,” said Tashtego.",
+    "“An hour,” said Ahab, standing rooted in his boat’s stern; and he gazed beyond the whale’s place, towards the dim blue spaces and wide wooing vacancies to leeward.",
+    "“The harpoon,” said Ahab, half way rising, and draggingly leaning on one bended arm—“is it safe?”"
+   ],
+   "mentions": [
+    "Captain Ahab",
+    "Daggoo",
+    "Fedallah",
+    "Jove",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Pequod",
+    "Perth",
+    "Tashtego"
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [],
+   "words": 3236,
+   "passages": [
+    "“Why sing ye not out for him, if ye see him?” cried Ahab, when, after the lapse of some minutes since the first cry, no more had been heard.",
+    "As if to strike a quick terror into them, by this time being the first assailant himself, Moby Dick had turned, and was now coming for the three crews.",
+    "But quickly they returned to him with the tidings that the Parsee was nowhere to be found."
+   ],
+   "mentions": [
+    "Fates",
+    "Fedallah",
+    "Leviathan",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Parsee"
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [],
+   "words": 4718,
+   "passages": [
+    "Here’s food for thought, had Ahab time to think; but Ahab never thinks; he only feels, feels, feels; that’s tingling enough for mortal man! to think’s audacity.",
+    "Aye, aye, like many more thou told’st direful truth as touching thyself, O Parsee; but, Ahab, there thy shot fell short.",
+    "It was the devious-cruising Rachel, that in her retracing search after her missing children, only found another orphan."
+   ],
+   "mentions": [
+    "Daggoo",
+    "Fates",
+    "Mary",
+    "Moby Dick",
+    "Mr. Starbuck",
+    "Mr. Stubb",
+    "Nantucket",
+    "Parsee",
+    "Pequod",
+    "Queequeg",
+    "Tashtego"
    ]
   }
  ]

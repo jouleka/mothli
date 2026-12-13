@@ -1,7 +1,7 @@
 {
  "slug": "andersens-fairy-tales",
  "rank": 150,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1597,
  "title": "Andersen's Fairy Tales",
  "author": "H. C. Andersen",
@@ -160,6 +160,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 12642,
+   "passages": [
+    "Thus caparisoned the good man walked out of the well-lighted rooms into East Street.",
+    "Now that would be a very pretty joke, if the spirit when it came back and looked for the body in East Street, were not to find one.",
+    "So the copying-clerk came to Copenhagen as guest, or rather as prisoner in a family living in Gother Street."
    ]
   },
   {
@@ -211,6 +217,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3211,
+   "passages": [
+    "Neither the sunbeams, nor the birds, nor the red clouds which morning and evening sailed above him, gave the little Tree any pleasure.",
+    "And the man told about Humpy-Dumpy that tumbled down, who notwithstanding came to the throne, and at last married the princess.",
+    "And then he told about Christmas-eve, when he was decked out with cakes and candles."
    ]
   },
   {
@@ -287,6 +299,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 11931,
+   "passages": [
+    "Every time he was going to untie his sledge, the person nodded to him, and then Kay sat quiet; and so on they went till they came outside the gates of the town.",
+    "Gerda kissed the roses, thought of her own dear roses at home, and with them of little Kay.",
+    "“You naughty child!” said the mother: and now she had not time to kill Gerda."
    ]
   },
   {
@@ -307,6 +325,11 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 671,
+   "passages": [
+    "It was thus that the Flea and the Grasshopper gave an account of themselves, and thought they were quite good enough to marry a Princess.",
+    "The Flea jumped so high that nobody could see where he went to; so they all asserted he had not jumped at all; and that was dishonorable."
    ]
   },
   {
@@ -320,6 +343,28 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3001,
+   "passages": [
+    "So his mother undressed him, put him to bed, and had the tea-pot brought in, to make him a good cup of Elderflower tea.",
+    "And the Elderbush sent forth a strong odour in the sun, that was just about to set, and shone right in the old people's faces.",
+    "So there they both sat, like a king and a queen, under the fragrant tree, that looked exactly like an elder: the old man told his wife the story of “Old Nanny,” as it had been told him when a boy."
+   ],
+   "mentions": [
+    "Danish",
+    "Denmark",
+    "Fir Tree"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 2019,
+   "passages": [
+    "So now he got the place of “Universal Bell-ringer,” and wrote yearly a short treatise “On the Owl”; but everybody was just as wise as before.",
+    "“Why, then, we can go together,” said the King's Son.",
+    "The King's Son often stood still and listened."
    ]
   },
   {
@@ -333,6 +378,12 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3030,
+   "passages": [
+    "The little boy heard his parents say, “The old man opposite is very well off, but he is so very, very lonely!”",
+    "“They say at home,” said the little boy, “that you are so very, very lonely!”",
+    "“Yes, she could sing that!” said he, and nodded to the portrait, which he had bought at the broker's, and the old man's eyes shone so bright!"
    ]
   },
   {
@@ -363,6 +414,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1301,
+   "passages": [
+    "“Hear how it beats like a drum on the dock-leaves!” said Father Snail.",
+    "“The manor-house has most likely fallen to ruin!” said Father Snail.",
+    "In other respects the whole went off very quietly, for the old folks could not bear noise and merriment; but old Dame Snail made a brilliant speech."
    ]
   },
   {
@@ -383,6 +440,41 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1942,
+   "passages": [
+    "“Hast thou not seen Death go past with my little child?” said the mother.",
+    "“He has not come here yet!” said the old grave woman, who was appointed to look after Death's great greenhouse!",
+    "Then Death blew on her hands, and she felt that it was colder than the cold wind, and her hands fell down powerless."
+   ],
+   "mentions": [
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 895,
+   "passages": [
+    "It was so old, that it began to think of marriage; and it happened that it came to be washed in company with a garter.",
+    "“Rag!” said the box-iron; and went proudly over the collar: for she fancied she was a steam-engine, that would go on the railroad and draw the waggons."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 4968,
+   "passages": [
+    "It was first towards evening when the sun was down, that they began to freshen up again.",
+    "She stood on the balcony and shone as the Aurora Borealis shines.",
+    "So they came to a watering-place where there were many strangers, and amongst them was a princess, who was troubled with seeing too well; and that was so alarming!"
+   ],
+   "mentions": [
+    "Danish",
+    "Denmark",
+    "Thou"
    ]
   }
  ]

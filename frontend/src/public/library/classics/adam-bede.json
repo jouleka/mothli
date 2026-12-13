@@ -1,7 +1,7 @@
 {
  "slug": "adam-bede",
  "rank": 309,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 507,
  "title": "Adam Bede",
  "author": "George Eliot",
@@ -99,6 +99,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3136,
+   "passages": [
+    "The idle tramps always felt sure they could get a copper from Seth; they scarcely ever spoke to Adam.",
+    "In a moment Adam turned him round, seized his other shoulder, and, pushing him along, pinned him against the wall.",
+    "“On’y he’ll lave the panels out o’ th’ doors sometimes, eh, Seth?” said Wiry Ben."
    ]
   },
   {
@@ -173,6 +179,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 8085,
+   "passages": [
+    "But she’s a-visitin’ hereabout at Mester Poyser’s at the Hall Farm—it’s them barns an’ big walnut-trees, right away to the left, sir.",
+    "When a poor woman laden with sins, went out to the well to draw water, she found Thee sitting at the well.",
+    "Wiry Ben was feeling very uncomfortable, and almost wishing he had not come to hear Dinah; he thought what she said would haunt him somehow."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Sandy Jim",
+    "Seth",
+    "Wiry Ben"
    ]
   },
   {
@@ -207,6 +225,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2504,
+   "passages": [
+    "And this morning when I opened the Bible for direction, the first words my eyes fell on were, ‘And after we had seen the vision, immediately we endeavoured to go into Macedonia.",
+    "And when I’ve opened the Bible for direction, I’ve always lighted on some clear word to tell me where my work lay.",
+    "Dinah pressed his hand with rather a sad look in her loving eyes, and then passed through the gate, while Seth turned away to walk lingeringly home."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Mr. Jonathan Burge",
+    "Mr. Wesley",
+    "Seth"
    ]
   },
   {
@@ -236,6 +267,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6128,
+   "passages": [
+    "“Done the coffin?” said Lisbeth, following him, and knitting uninterruptedly, though she looked at her son very anxiously.",
+    "Seth knew that Adam always meant what he said, and was not to be persuaded into meaning anything else.",
+    "At this moment a smart rap, as if with a willow wand, was given at the house door, and Gyp, instead of barking, as might have been expected, gave a loud howl."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Seth"
    ]
   },
   {
@@ -340,6 +381,23 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6791,
+   "passages": [
+    "“Preaching on the Green!” said Mr. Irwine, looking surprised but quite serene.",
+    "Turning round to take a chair, Captain Donnithorne said, “But don’t let me interrupt Joshua’s business—he has something to say.”",
+    "“I mean to bring out my best brocade, that I wore at your christening twenty years ago,” said Mrs. Irwine."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Captain Donnithorne",
+    "Chad Cranage",
+    "Joshua Rann",
+    "Mr. Irwine",
+    "Quaker",
+    "Seth",
+    "Squire Donnithorne",
+    "Thias Bede"
    ]
   },
   {
@@ -395,6 +453,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5102,
+   "passages": [
+    "Why, you’d leave the dirt in heaps i’ the corners—anybody ’ud think you’d never been brought up among Christians.",
+    "“No, no, no; Totty ’ud get her feet wet,” said Mrs. Poyser, carrying away her iron.",
+    "“Well, Mrs. Poyser, how are you after this stormy morning?” said Mr. Irwine, with his stately cordiality."
+   ],
+   "mentions": [
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Lord Dacey",
+    "Methodist",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Seth"
    ]
   },
   {
@@ -424,6 +497,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1994,
+   "passages": [
+    "“Where is the little un, Hetty?” said Mrs. Poyser.",
+    "“And do you carry the butter to market when you’ve made it?” said the Captain to Hetty, meanwhile.",
+    "With a “good-bye,” a bright glance, and a bow to Hetty Arthur left the dairy."
+   ],
+   "mentions": [
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Totty"
    ]
   },
   {
@@ -458,6 +544,30 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3335,
+   "passages": [
+    "It seems as if I could sit silent all day long with the thought of God overflowing my soul—as the pebbles lie bathed in the Willow Brook.",
+    "And they all came round me out of all the cottages, and many wept over their sins, and have since been joined to the Lord.",
+    "“Pleasant! and what else did y’ expect to find him but pleasant?” said Mrs. Poyser impatiently, resuming her knitting."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Lisbeth",
+    "Methodist",
+    "Miss Anne",
+    "Miss Kate",
+    "Molly",
+    "Mr. Irwine",
+    "Mr. Wesley",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield",
+    "Thias Bede",
+    "Totty"
    ]
   },
   {
@@ -495,6 +605,22 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2819,
+   "passages": [
+    "Not at all like that slouching Luke Britton, who, when she once walked with him all the way from Broxton to Hayslope, had only broken silence to remark that the grey goose had begun to lay.",
+    "She thought, if Adam had been rich and could have given her these things, she loved him well enough to marry him.",
+    "But when I mentioned the subject to Adam he looked uneasy and turned the conversation."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Hetty Sorrel",
+    "Mr. Irwine",
+    "Mrs. Poyser",
+    "Thias Bede",
+    "Totty"
    ]
   },
   {
@@ -508,6 +634,44 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4924,
+   "passages": [
+    "At five o’clock Lisbeth came downstairs with a large key in her hand: it was the key of the chamber where her husband lay dead.",
+    "Like all complaining women, she complained in the expectation of being soothed, and when Adam said nothing, she was only prompted to complain more bitterly.",
+    "“What!” said Lisbeth, taking the cup and speaking in a less querulous tone, “had ye got no feyther and mother, then, as ye war so sorry about your aunt?”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Gyp",
+    "Lisbeth",
+    "Maskery",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield",
+    "Thias Bede"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 3381,
+   "passages": [
+    "“How do you do, Adam Bede?” said Dinah, in her calm treble, pausing from her sweeping and fixing her mild grave eyes upon him.",
+    "“You see Gyp bids you welcome,” said Adam, “and he’s very slow to welcome strangers.”",
+    "“No, mother,” said Adam; “we’re going to take the wood to the village and have it made there.”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Gyp",
+    "Lisbeth",
+    "Mother",
+    "Mr. Irwine",
+    "Seth",
+    "Snowfield"
    ]
   },
   {
@@ -535,6 +699,36 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4362,
+   "passages": [
+    "Not an heroic strain; nevertheless Arthur felt himself very heroic as he strode towards the stables to give his orders about the horses.",
+    "“Why, th’ lad took her too close to Dalton’s hosses, an’ one on ’em flung out at her, an’ she’s got her shank bruised o’ the near foreleg.”",
+    "Hetty spoke more audibly now, but still rather tremulously; she thought, perhaps she seemed as stupid to Captain Donnithorne as Luke Britton did to her."
+   ],
+   "mentions": [
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Luke Britton",
+    "Mrs. Pomfret"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2092,
+   "passages": [
+    "Hetty walked hastily across the short space of pleasure-ground which she had to traverse, dreading to meet Mr. Craig, to whom she could hardly have spoken civilly.",
+    "He is going to see Hetty again: that is the longing which has been growing through the last three hours to a feverish thirst.",
+    "He walked right on into the Chase, glad to get out of the Grove, which surely was haunted by his evil genius."
+   ],
+   "mentions": [
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Mr. Craig",
+    "Mrs. Best",
+    "Mrs. Pomfret"
    ]
   },
   {
@@ -557,6 +751,25 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3616,
+   "passages": [
+    "“Eh, I’m loath to see the last on her,” she said to Adam, as they turned into the house again.",
+    "Mrs. Poyser, seated in the rocking-chair, which had been brought out of the “right-hand parlour,” was trying to soothe Totty to sleep.",
+    "Hetty complied silently by going towards the pantry, and Mrs. Poyser went on speaking to Dinah."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Lisbeth",
+    "Luke Britton",
+    "Mother",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield",
+    "Totty"
    ]
   },
   {
@@ -577,6 +790,27 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5478,
+   "passages": [
+    "And Hetty looked at herself to-night with quite a different sensation from what she had ever felt before; there was an invisible spectator whose eye rested on her like morning on the flowers.",
+    "It was very much in this way that our friend Adam Bede thought about Hetty; only he put his thoughts into different words.",
+    "She felt a deep longing to go now and pour into Hetty’s ear all the words of tender warning and appeal that rushed into her mind."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Lady Dacey",
+    "Miss Lydia Donnithorne",
+    "Molly",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Paul",
+    "Seth",
+    "Snowfield",
+    "Totty"
    ]
   },
   {
@@ -592,6 +826,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5325,
+   "passages": [
+    "He never shook hands with any of the farmers, and Adam felt the honour keenly.",
+    "How could he make Irwine understand his position unless he told him those little scenes in the wood; and how could he tell them without looking like a fool?",
+    "In asking this question, Mr. Irwine pushed his plate away, threw himself back in his chair, and looked straight at Arthur."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Carroll",
+    "Mr. Irwine",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Pug",
+    "Seth",
+    "Squire Donnithorne"
    ]
   },
   {
@@ -626,6 +877,21 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3861,
+   "passages": [
+    "With your neighbour, Mrs. Green, who was really kind to you in your last illness, but has said several ill-natured things about you since your convalescence?",
+    "Somehow, the congregation began to fall off, and people began to speak light o’ Mr. Ryde.",
+    "So I took to going nowhere but to church, and hearing nobody but Mr. Irwine, for he said nothing but what was good and what you’d be the wiser for remembering."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Methodist",
+    "Miss Anne",
+    "Mr. Irwine",
+    "Mrs. Poyser",
+    "Seth"
    ]
   },
   {
@@ -695,6 +961,56 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 9130,
+   "passages": [
+    "If ever a girl looked as if she had been made of roses, that girl was Hetty in her Sunday hat and frock.",
+    "It was not entirely to see Thias Bede’s funeral that the people were standing about the churchyard so long before service began; that was their common practice.",
+    "Mr. Poyser paused and looked round while he was speaking, as if to see where Hetty was; for the children were running on before."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Aunt Judith",
+    "Bartle Massey",
+    "Chad Cranage",
+    "Dinah Morris",
+    "Joshua Rann",
+    "Lisbeth",
+    "Martin Poyser",
+    "Maskery",
+    "Methodist",
+    "Molly",
+    "Mother",
+    "Mr. Casson",
+    "Mr. Craig",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Bede",
+    "Mrs. Poyser",
+    "Sandy Jim",
+    "Seth",
+    "Thias Bede",
+    "Totty"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2719,
+   "passages": [
+    "It was impossible for Adam not to feel that what had happened in the last week had brought the prospect of marriage nearer to him.",
+    "Whenever Adam was strongly convinced of any proposition, it took the form of a principle in his mind: it was knowledge to be acted on, as much as the knowledge that damp will cause rust.",
+    "But it was Adam’s strength, not its correlative hardness, that influenced his meditations this morning."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Bartle Massey",
+    "Lisbeth",
+    "Mr. Craig",
+    "Mrs. Poyser",
+    "Seth"
    ]
   },
   {
@@ -708,6 +1024,29 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 7303,
+   "passages": [
+    "“What’s thee got thy Sunday cloose on for?” said Lisbeth complainingly, as he came downstairs.",
+    "“I’ll help you,” said Adam; and he fetched the large basket, which was nearly full of currants, and set it close to them.",
+    "Soon they were all seated—the two rosy lads, one on each side, by the pale mother, a place being left for Hetty between Adam and her uncle."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Bartle Massey",
+    "Dinah Morris",
+    "Lisbeth",
+    "Martin Poyser",
+    "Marty",
+    "Methodist",
+    "Molly",
+    "Mother",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Tommy",
+    "Totty"
    ]
   },
   {
@@ -749,6 +1088,24 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 6391,
+   "passages": [
+    "With this final sentence, Bartle Massey gave a sharper rap than ever with his knobbed stick, and the discomfited lads got up to go with a sulky look.",
+    "“I know little about their hours,” said Bartle dryly, cutting his bread and not shrinking from the crust.",
+    "“Well, well, we’ll go to the gate with you—it’s a fine night,” said Bartle, taking up his stick."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Bartle Massey",
+    "Carroll",
+    "Martin Poyser",
+    "Methodist",
+    "Mother",
+    "Mr. Irwine",
+    "Mrs. Poyser",
+    "Satchell",
+    "Seth"
    ]
   },
   {
@@ -792,6 +1149,30 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 4459,
+   "passages": [
+    "Arthur had said, pretending to pinch them one evening, as Hetty sat beside him on the grass without her hat.",
+    "“Aye, aye,” said old Martin, walking slowly under the shade of the lodge porch, from which he could see the aged party descend.",
+    "That second table is for the farmers’ wives and children: Mrs. Best said it would be more comfortable for the mothers and children to be by themselves."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Jacob",
+    "Martin Poyser",
+    "Marty",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Best",
+    "Mrs. Poyser",
+    "Nature",
+    "Satchell",
+    "Seth",
+    "Tommy",
+    "Totty"
    ]
   },
   {
@@ -805,6 +1186,49 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1910,
+   "passages": [
+    "“Well, Mester Massey,” said Adam, as Bartle came up “I’m going to dine upstairs with you to-day: the captain’s sent me orders.”",
+    "“Well,” said Mr. Poyser, “suppose we say the man wi’ the foulest land shall sit at top; then whoever gets th’ honour, there’ll be no envying on him.”",
+    "“Yes, there’s folks as find a pleasure in undervallying what they know but little about,” said Mr. Craig."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Bartle Massey",
+    "Captain Donnithorne",
+    "Chowne",
+    "Luke Britton",
+    "Martin Poyser",
+    "Mr. Bede",
+    "Mr. Casson",
+    "Mr. Craig",
+    "Mr. Massey",
+    "Mr. Poyser",
+    "Seth",
+    "Totty"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 3291,
+   "passages": [
+    "When the young squire entered, with Mr. Irwine by his side, every one stood up, and this moment of homage was very agreeable to Arthur.",
+    "As Mr. Irwine paused, Arthur jumped up and, filling his glass, said, “A bumper to Adam Bede, and may he live to have sons as faithful and clever as himself!”",
+    "And as to this new employment I’ve taken in hand, I’ll only say that I took it at Captain Donnithorne’s desire, and that I’ll try to fulfil his expectations."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Bartle Massey",
+    "Captain Donnithorne",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Totty"
    ]
   },
   {
@@ -839,6 +1263,34 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3151,
+   "passages": [
+    "“You’re so terribly fastidious, Godmother,” said Arthur, “I’m afraid I should never satisfy you with my choice.”",
+    "“Here’s a delicate bit of womanhood, or girlhood, coming to receive a prize, I suppose,” said Mr. Gawaine.",
+    "“What’s the matter wi’ ye?” said Bess the matron, taking up the bundle and examining it."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Chad Cranage",
+    "Dinah Morris",
+    "Hetty Sorrel",
+    "Joshua Rann",
+    "Martin Poyser",
+    "Methodist",
+    "Miss Anne",
+    "Miss Irwine",
+    "Miss Lydia Donnithorne",
+    "Mother",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Queen Anne",
+    "Seth",
+    "Tommy",
+    "Wiry Ben"
    ]
   },
   {
@@ -859,6 +1311,122 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4455,
+   "passages": [
+    "One of these was Lisbeth Bede, and Seth went with her—not from filial attention only, for his conscience would not let him join in dancing.",
+    "That pale look came upon Arthur like the beginning of a dull pain, which clung to him, though he must dance and smile and joke all the same.",
+    "It looked too expensive for that—it looked like the things on white satin in the great jeweller’s shop at Rosseter."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Broxton",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Gyp",
+    "Lisbeth",
+    "Luke Britton",
+    "Martin Poyser",
+    "Miss Anne",
+    "Miss Irwine",
+    "Miss Lyddy",
+    "Miss Mary",
+    "Molly",
+    "Mother",
+    "Mr. Craig",
+    "Mr. Gawaine",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Best",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Queen Anne",
+    "Rosseter",
+    "Seth",
+    "Totty"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 4559,
+   "passages": [
+    "The eighteenth of August was one of these days when the sunshine looked brighter in all eyes for the gloom that went before.",
+    "He cared to say no more—he had thrown quite dust enough into honest Adam’s eyes—and as he spoke the last words, he walked on.",
+    "“No,” said Adam, bitterly; “you don’t want to fight me—you think I’m a common man, as you can injure without answering for it.”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Broxton",
+    "Gyp",
+    "Hetty Sorrel",
+    "Mother",
+    "Mr. Casson",
+    "Mr. Craig",
+    "Mrs. Poyser",
+    "Nature",
+    "Satchell",
+    "Seth"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2988,
+   "passages": [
+    "Arthur turned his eyes on Adam with a vague stare which gave way to a slightly startled motion as if from the shock of returning memory.",
+    "When Adam came back with his supplies, his entrance awoke Arthur from a doze.",
+    "But it was several minutes before he turned round and stepped nearer to Arthur, standing and looking down on him as he lay."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 3057,
+   "passages": [
+    "But at seven he rang his bell and astonished Pym by declaring he was going to get up, and must have breakfast brought to him at eight.",
+    "The temporary sadness for Hetty was the worst consequence; he resolutely turned away his eyes from any bad consequence that was not demonstrably inevitable.",
+    "Even a movement of jealousy at the thought of giving up Hetty to Adam went to convince him that he was making a sacrifice."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "John"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 5367,
+   "passages": [
+    "He expected this, for it was the first time she had met him since she had been aware that he had seen her with Arthur in the Grove.",
+    "Hetty said nothing; she felt a revival of hope at the mention of a letter which Adam had not read.",
+    "“I thought thee’dst be at home before me,” he said, as Seth turned round to wait for him, “for I’m later than usual to-night.”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Gyp",
+    "John",
+    "Lisbeth",
+    "Mother",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield",
+    "Totty"
    ]
   },
   {
@@ -872,6 +1440,25 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3982,
+   "passages": [
+    "She felt nothing but that Arthur was cruel—cruel to write so, cruel not to marry her.",
+    "Miss Lydia’s maid would help her to get a situation, if she knew Hetty had her uncle’s leave.",
+    "“Na-a-y,” said old Martin, with an elongation of the word, meant to make it bitter as well as negative, while he leaned forward and looked down on the floor."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Broxton",
+    "Dinah Morris",
+    "Martin Poyser",
+    "Marty",
+    "Molly",
+    "Mr. Poyser",
+    "Mrs. Best",
+    "Mrs. Pomfret",
+    "Mrs. Poyser"
    ]
   },
   {
@@ -901,6 +1488,23 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3737,
+   "passages": [
+    "No one had thought of denying Mr. Casson’s testimony to the fact that he had seen the stranger; nevertheless, he proffered various corroborating circumstances.",
+    "Mr. Poyser, who looked and felt the reverse of icy, did sit down in his three-cornered chair.",
+    "“Thee’st done it now,” said Mr. Poyser, a little alarmed and uneasy, but not without some triumphant amusement at his wife’s outbreak."
+   ],
+   "mentions": [
+    "Bartle Massey",
+    "John",
+    "Martin Poyser",
+    "Molly",
+    "Mr. Casson",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Satchell",
+    "Totty"
    ]
   },
   {
@@ -914,6 +1518,109 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2679,
+   "passages": [
+    "The woods behind the Chase, and all the hedgerow trees, took on a solemn splendour under the dark low-hanging skies.",
+    "Apart from this foreboding, things went on much as usual in the Poyser household.",
+    "The hopes he felt about Hetty softened a little his feeling towards Arthur."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Dinah Morris",
+    "Mother",
+    "Mr. Craig",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mr. Thurle",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Seth"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 1835,
+   "passages": [
+    "It was nothing to her, putting her arm through Adam’s, but she knew he cared a great deal about having her arm through his, and she wished him to care.",
+    "Hetty thought he was going to marry Mary Burge—she didn’t like him to marry—perhaps she didn’t like him to marry any one but herself?",
+    "“Come, my wench,” said Mr. Poyser, when Hetty came down, “come and kiss us, and let us wish you luck.”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Martin Poyser",
+    "Marty",
+    "Maskery",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2407,
+   "passages": [
+    "There was only one cloud that now and then came across Adam’s sunshine: Hetty seemed unhappy sometimes.",
+    "Whenever the thought of writing to Arthur had occurred to her, she had rejected it.",
+    "And then, when she got to Stoniton, where nobody knew her, she would ask for the coach that would take her on the way to Windsor."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Dinah Morris",
+    "Gyp",
+    "Lisbeth",
+    "Molly",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 3620,
+   "passages": [
+    "Here she asked the landlord if he could tell her what places she must go to, to get to Windsor.",
+    "“Could you take me up in your waggon, if you’re going towards Ashby?” said Hetty.",
+    "He took her into the bar and said to his wife, “Here, missis, take this young woman into the parlour; she’s a little overcome”—for Hetty’s tears were falling fast."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Rosseter",
+    "Totty"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 5112,
+   "passages": [
+    "She thought of a young woman who had been found against the church wall at Hayslope one Sunday, nearly dead with cold and hunger—a tiny infant in her arms.",
+    "The husband thought, if the ornaments were not redeemed, he could make a good thing of it by taking them to London and selling them.",
+    "The thought of Dinah urged itself more strongly now, since the experience of the night had driven her shuddering imagination away from the pool."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Broxton",
+    "Captain Donnithorne",
+    "Dinah Morris",
+    "Joshua Rann",
+    "Snowfield"
    ]
   },
   {
@@ -927,6 +1634,47 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 5614,
+   "passages": [
+    "It was quite time Hetty came home, and he would afford to lose his Monday for the sake of bringing her.",
+    "Every sad look of Hetty’s, since she had been engaged to Adam, returned upon him now with all the exaggeration of painful retrospect.",
+    "Seth had not heard Adam’s entrance, but he had been roused by Gyp’s bark, and Adam heard him moving about in the room above, dressing himself."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Dinah Morris",
+    "Gyp",
+    "Hetty Sorrel",
+    "Martin Poyser",
+    "Mother",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 2847,
+   "passages": [
+    "Adam turned his face towards Broxton and walked with his swiftest stride, looking at his watch with the fear that Mr. Irwine might be gone out—hunting, perhaps.",
+    "There’d been nothing said between me and Hetty then, though I’d loved her for a long while, and she knew it.",
+    "“But what proof have they got against her, if it is Hetty?” said Adam, still violently, with an effort that seemed to shake his whole frame."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Broxton",
+    "Carroll",
+    "Dinah Morris",
+    "Hetty Sorrel",
+    "Mr. Irwine",
+    "Snowfield"
    ]
   },
   {
@@ -940,6 +1688,93 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3610,
+   "passages": [
+    "“Ah, and it’s right people should know how she was tempted into the wrong way,” said Adam, with bitter earnestness.",
+    "“Ah, there’s no staying i’ this country for us now,” said Mr. Poyser, and the hard tears trickled slowly down his round cheeks.",
+    "“You wish to know the truth about the sad news that has reached you... about Hetty Sorrel?”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Aunt Judith",
+    "Bartle Massey",
+    "Broxton",
+    "Carroll",
+    "Dinah Morris",
+    "Hetty Sorrel",
+    "Lisbeth",
+    "Martin Poyser",
+    "Methodist",
+    "Mother",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Seth",
+    "Squire Donnithorne",
+    "Vixen"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 2018,
+   "passages": [
+    "“There he is,” said Bartle Massey, rising hastily and unfastening the door.",
+    "But he stood still then, and looked at Mr. Irwine, as if he had a question to ask which it was yet difficult to utter.",
+    "But I think she would, for the Methodists are great folks for going into the prisons; and Seth said he thought she would."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Bartle Massey",
+    "Broxton",
+    "Dinah Morris",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Seth"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1819,
+   "passages": [
+    "Bartle entered quietly, and, going up to Adam, grasped his hand and said, “I’m just come to look at you, my boy, for the folks are gone out of court for a bit.”",
+    "“But does it seem to be going against her?” said Adam.",
+    "“God bless him, and you too, Mr. Massey,” said Adam, in a low voice, laying his hand on Bartle’s arm."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Bartle Massey",
+    "Martin Poyser",
+    "Mr. Irwine",
+    "Mr. Massey",
+    "Vixen"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 2965,
+   "passages": [
+    "But that sorrow seemed to have made it itself feebly felt hitherto, now when Adam Bede’s tall figure was suddenly seen being ushered to the side of the prisoner’s dock.",
+    "The whole time this witness was being examined, Hetty had stood as motionless as before: no word seemed to arrest her ear.",
+    "Adam felt a shuddering horror that would not let him look at Hetty, but she had long relapsed into her blank hard indifference."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Bartle Massey",
+    "Hayslope",
+    "Hetty Sorrel",
+    "John",
+    "Mr. Irwine"
    ]
   },
   {
@@ -953,6 +1788,23 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2966,
+   "passages": [
+    "The happy faces Arthur saw greeting him were not pale abstractions, but real ruddy faces, long familiar to him: Martin Poyser was there—the whole Poyser family.",
+    "No, Arthur had not an evil feeling in his mind towards any human being: he was happy, and would make every one else happy that came within his reach.",
+    "“It was so sudden and so dreadful, Arthur,” poor Miss Lydia began, pouring out her little plaints, and Arthur sat down to listen with impatient patience."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Grandfather",
+    "Hayslope",
+    "Hetty Sorrel",
+    "Martin Poyser",
+    "Mr. Craig",
+    "Mr. Irwine",
+    "Rosseter"
    ]
   },
   {
@@ -966,6 +1818,55 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 4298,
+   "passages": [
+    "“As you like,” said the jailer, turning the harsh key in the lock and opening the door wide enough to admit Dinah.",
+    "“And do you remember the time when we were at the Hall Farm together, and that night when I told you to be sure and think of me as a friend in trouble?”",
+    "At last Hetty burst out, with a sob, “Dinah, do you think God will take away that crying and the place in the wood, now I’ve told everything?”"
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Hayslope",
+    "Hetty Sorrel",
+    "Martin Poyser",
+    "Mr. Irwine",
+    "Saviour"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 2294,
+   "passages": [
+    "There was a trembling in her clear voice as she put her hand into his and said, “Be comforted, Adam Bede, the Lord has not forsaken her.”",
+    "“Let us go to the prison now, Mr. Massey,” said Adam, when he saw the hand of his watch at six.",
+    "Dinah had sent him word that she could not come to him; she could not leave Hetty one moment; but Hetty was prepared for the meeting."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Bartle Massey",
+    "Dinah Morris",
+    "Methodist",
+    "Mr. Irwine",
+    "Mr. Massey",
+    "Seth"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 339,
+   "passages": [
+    "“Close your eyes, Hetty,” Dinah said, “and let us pray without ceasing to God.”"
+   ],
+   "mentions": [
+    "Arthur Donnithorne",
+    "Dinah Morris",
+    "Methodist"
    ]
   },
   {
@@ -979,6 +1880,53 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 3676,
+   "passages": [
+    "That word of Mr. Irwine’s—that he must remember what he had felt after giving the last blow to Arthur in the Grove—had remained with him.",
+    "“I know it is painful to you to meet me,” Arthur went on, “but it is not likely to happen again for years to come.”",
+    "There was silence for several minutes, for the struggle in Adam’s mind was not easily decided."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Dinah Morris",
+    "Hayslope",
+    "Martin Poyser",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Seth"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 3771,
+   "passages": [
+    "Yes,” said Mrs. Poyser, returning from a parenthetic glance at the cows, “that’s allays the reason I’m to sit down wi’, when you’ve a mind to do anything contrairy.",
+    "“Yes, but come in,” said Mrs. Poyser, making way for him; “there’s no bad news, I hope?”",
+    "“Why, that’s just the reason she wants to go, as fur as she can give a reason,” said Mrs. Poyser."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Aunt Rachel",
+    "Bartle Massey",
+    "Bessy",
+    "Dinah Morris",
+    "Martin Poyser",
+    "Marty",
+    "Methodist",
+    "Molly",
+    "Mother",
+    "Mr. Irwine",
+    "Mr. Poyser",
+    "Mrs. Bede",
+    "Mrs. Poyser",
+    "Snowfield",
+    "Tommy",
+    "Totty"
    ]
   },
   {
@@ -999,6 +1947,48 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 4427,
+   "passages": [
+    "Dinah always called Arthur so; she had never lost the image of him as she had seen him in the prison.",
+    "“What’s the matter wi’ thee?” said Lisbeth, in astonishment; “thee’st been a-cryin’.”",
+    "Adam, who had sat up late at his writing, was still asleep, and was not likely, Seth said, to be down till breakfast-time."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Aunt Poyser",
+    "Dinah Morris",
+    "Hayslope",
+    "Jacob",
+    "Lisbeth",
+    "Mother",
+    "Mr. Irwine",
+    "Mrs. Poyser",
+    "Seth",
+    "Thias Bede"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [],
+   "words": 4902,
+   "passages": [
+    "“For a long while,” Dinah had said, for she had told Lisbeth of her resolve.",
+    "“Nay,” said Lisbeth, frightened at her own courage, yet feeling that she had broken the ice, and the waters must flow, whatever mischief they might do.",
+    "Adam longed to know this, for he thought he could trust Seth’s observation better than his mother’s."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Gyp",
+    "Hayslope",
+    "Lisbeth",
+    "Mother",
+    "Mrs. Fletcher",
+    "Seth",
+    "Thias Bede"
    ]
   },
   {
@@ -1012,6 +2002,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3373,
+   "passages": [
+    "“No, she’s very hearty to-day,” said Adam, happy in the signs of Dinah’s feeling at the sight of him, but shy.",
+    "Adam said, “Take my arm, Dinah,” and she took it.",
+    "“To be sure I have,” said Mrs. Poyser, who always declined, if possible, to be taken by surprise."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Bartle Massey",
+    "Dinah Morris",
+    "Martin Poyser",
+    "Methodist",
+    "Molly",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Seth",
+    "Snowfield",
+    "Tommy"
    ]
   },
   {
@@ -1046,6 +2055,49 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 5015,
+   "passages": [
+    "Fainter and fainter, and more musical through the growing distance, the falling dying sound still reached him, as he neared the Willow Brook.",
+    "“Well, then, David, ye’re the lad to sing,” said Ben, willing to show that he was not discomfited by this check.",
+    "Mrs. Poyser had thought of Dinah several times since Adam had come in, but she had had “no heart” to mention the bad news."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Alick",
+    "Bartle Massey",
+    "Dinah Morris",
+    "Gyp",
+    "Hayslope",
+    "King George",
+    "Martin Poyser",
+    "Miss Lyddy",
+    "Molly",
+    "Mr. Craig",
+    "Mr. Irwine",
+    "Mr. Massey",
+    "Mr. Poyser",
+    "Mrs. Poyser",
+    "Snowfield",
+    "Totty",
+    "Vixen",
+    "Wiry Ben"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [],
+   "words": 2141,
+   "passages": [
+    "But towards the middle of October the resolution began to dwindle perceptibly, and showed dangerous symptoms of exhaustion.",
+    "Adam could never cease to mourn over that mystery of human sorrow which had been brought so close to him; he could never thank God for another’s misery.",
+    "Slowly, Adam thought, but Dinah was really walking at her usual pace, with a light quiet step."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Dinah Morris",
+    "Snowfield"
    ]
   },
   {
@@ -1059,6 +2111,38 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 2337,
+   "passages": [
+    "The churchyard walk was quite lined with familiar faces, many of them faces that had first looked at Dinah when she preached on the Green.",
+    "“Better take him on thy arm, Seth,” said Dinah, looking fondly at the stout black-eyed fellow.",
+    "‘I shall turn Methodist some day,’ he said, ‘when she preaches out of doors, and go to hear her."
+   ],
+   "mentions": [
+    "Adam Bede",
+    "Arthur Donnithorne",
+    "Aunt Poyser",
+    "Bartle Massey",
+    "Bessy",
+    "Dinah Morris",
+    "Hayslope",
+    "Joshua Rann",
+    "Lisbeth",
+    "Martin Poyser",
+    "Methodist",
+    "Miss Lydia Donnithorne",
+    "Mother",
+    "Mr. Craig",
+    "Mr. Irwine",
+    "Mr. Mills",
+    "Mr. Poyser",
+    "Mrs. Best",
+    "Mrs. Irwine",
+    "Mrs. Poyser",
+    "Quaker",
+    "Seth",
+    "Totty",
+    "Wiry Ben"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-wind-in-the-willows",
  "rank": 158,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 289,
  "title": "The Wind in the Willows",
  "author": "Kenneth Grahame",
@@ -73,6 +73,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4307,
+   "passages": [
+    "“Oh, its all very well to talk ,” said the Mole, rather pettishly, he being new to a river and riverside life and its ways.",
+    "“I beg your pardon,” said the Mole, pulling himself together with an effort.",
+    "The Rat stood up and hailed him, but Toad—for it was he—shook his head and settled sternly to his work."
    ]
   },
   {
@@ -95,6 +101,16 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4252,
+   "passages": [
+    "“Ratty,” said the Mole suddenly, one bright summer morning, “if you please, I want to ask you a favour.”",
+    "“I beg your pardon,” said the Rat slowly, as he chewed a straw, “but did I overhear you say something about ‘ we ,’ and ‘ start ,’ and ‘ this afternoon? ’”",
+    "The Rat came to help him, but their united efforts were not sufficient to right the cart."
+   ],
+   "mentions": [
+    "Mr. Mole",
+    "Water Rat"
    ]
   },
   {
@@ -110,6 +126,19 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4415,
+   "passages": [
+    "But whenever the Mole mentioned his wish to the Water Rat he always found himself put off.",
+    "“Get out of this, you fool, get out!” the Mole heard him mutter as he swung round a stump and disappeared down a friendly burrow.",
+    "“I must have tripped over a hidden branch or a stump,” said the Mole miserably."
+   ],
+   "mentions": [
+    "Mr. Mole",
+    "Mr. Toad",
+    "Otter",
+    "Ratty",
+    "Water Rat"
    ]
   },
   {
@@ -130,6 +159,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4676,
+   "passages": [
+    "One of these the Badger flung open, and at once they found themselves in all the glow and warmth of a large fire-lit kitchen.",
+    "“He’s been asleep two or three times since supper,” said the Mole, laughing.",
+    "When they got back to the kitchen again, they found the Rat walking up and down, very restless."
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad",
+    "Otter",
+    "Ratty",
+    "Water Rat"
    ]
   },
   {
@@ -143,6 +186,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5214,
+   "passages": [
+    "The Mole subsided forlornly on a tree-stump and tried to control himself, for he felt it surely coming.",
+    "Mole reached down a lantern from a nail on the wall and lit it... and the Rat, looking round him, saw that they were in a sort of fore-court.",
+    "Goodman Joseph toiled through the snow— Saw the star o’er a stable low; Mary she might not further go— Welcome thatch, and litter below!"
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad",
+    "Otter",
+    "Ratty"
    ]
   },
   {
@@ -163,6 +219,36 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4439,
+   "passages": [
+    "The Mole went to attend the summons, and the Rat heard him utter a cry of surprise.",
+    "“Then you don’t promise,” said the Badger, “never to touch a motor-car again?”",
+    "It was a gloomy luncheon for Rat when the Badger and the Mole at length returned, and he had to face them at table with his pitiful and unconvincing story."
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad",
+    "Ratty",
+    "Water Rat"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3735,
+   "passages": [
+    "The Rat’s light footfall was presently heard approaching over the parched grass.",
+    "In silence Mole rowed steadily, and soon they came to a point where the river divided, a long backwater branching off to one side.",
+    "The Mole ran quickly to comfort the little animal; but Rat, lingering, looked long and doubtfully at certain hoof-marks deep in the sward."
+   ],
+   "mentions": [
+    "Mr. Mole",
+    "Mr. Rat",
+    "Otter",
+    "Water Rat"
    ]
   },
   {
@@ -176,6 +262,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4785,
+   "passages": [
+    "So that day she went on her errand of mercy, and knocked at the door of Toad’s cell.",
+    "“More luck!” said Toad, his spirits rising rapidly, and went off to the booking-office to buy his ticket.",
+    "“It was nothing very much,” said poor Toad, colouring deeply."
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad"
    ]
   },
   {
@@ -196,6 +293,71 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5860,
+   "passages": [
+    "The Rat was a self-sufficing sort of animal, rooted to the land, and, whoever went, he stayed; still, he could not help noticing what was in the air, and feeling some of its influence in his bones.",
+    "Footsteps fell on his ear, and the figure of one that walked somewhat wearily came into view; and he saw that it was a Rat, and a very dusty one.",
+    "“That is indeed an excellent suggestion,” said the Water Rat, and hurried off home."
+   ],
+   "mentions": [
+    "Mr. Mole",
+    "Ratty",
+    "Water Rat"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 5918,
+   "passages": [
+    "“I dare say it is, ma’am!” responded Toad politely, as he walked along the tow-path abreast of her.",
+    "“Put yourself through your mangle, washerwoman,” she called out, “and iron your face and crimp it, and you’ll pass for quite a decent-looking Toad!”",
+    "So they carefully helped Toad into the front seat beside the driver, and on they went again."
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Toad",
+    "Water Rat"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 6016,
+   "passages": [
+    "“Do you mean to tell me,” shouted the Rat, thumping with his little fist upon the table, “that you’ve heard nothing about the Stoats and Weasels?”",
+    "Toad was nervous, but the Rat, nodding mysteriously at him, went straight up to the door and opened it, and in walked Mr. Badger.",
+    "“There—is—an—underground—passage,” said the Badger, impressively, “that leads from the river-bank, quite near here, right up into the middle of Toad Hall.”"
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad",
+    "Otter",
+    "Ratty",
+    "Water Rat"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 4769,
+   "passages": [
+    "The Toad was so anxious not to be left out that he took up the inferior position assigned to him without a murmur, and the animals set off.",
+    "“Excellent and deserving animal!” said the Badger, his mouth full of chicken and trifle.",
+    "“Badger,” said the Rat, “ I feel like a brute; I wonder what you feel like?”"
+   ],
+   "mentions": [
+    "Mr. Badger",
+    "Mr. Mole",
+    "Mr. Toad",
+    "Otter",
+    "Ratty",
+    "Water Rat"
    ]
   }
  ]

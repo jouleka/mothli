@@ -1,7 +1,7 @@
 {
  "slug": "the-vampyre",
  "rank": 168,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6087,
  "title": "The Vampyre; a Tale",
  "author": "John William Polidori",
@@ -12,7 +12,7 @@
  ],
  "minutes": 63,
  "short": "The Vampyre",
- "chapters": 3,
+ "chapters": 2,
  "cover": true,
  "authors": [
   {
@@ -128,6 +128,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 10916,
+   "passages": [
+    "You must have heard, or the Third Canto of Childe Harold will have informed you, that Lord Byron resided many months in this neighbourhood.",
+    "Having left Rome, Aubrey directed his steps towards Greece, and crossing the Peninsula, soon found himself at Athens.",
+    "Lord Ruthven had called the morning after the drawing-room, and had been refused with every one else."
    ]
   },
   {
@@ -141,6 +147,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1683,
+   "passages": [
+    "In the hall stood half a dozen English cane chairs, and an empty book-case: there were no mirrors, nor a single painting.",
+    "\"I suppose,\" said the old man, \"praying\" for he was very devout, \"and always attended our church twice a week, besides Sundays.\"",
+    "We had never then heard of his lordship's fame, as we had been some years from home; but \"Childe Harolde\" being put into our hands we recognized the recluse of Calcla in every page."
+   ],
+   "mentions": [
+    "Lord Byron"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-expedition-of-humphry-clinker",
  "rank": 21,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2160,
  "title": "The Expedition of Humphry Clinker",
  "author": "T. Smollett",
@@ -76,6 +76,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1708,
+   "passages": [
+    "The rash boy, without saying a word of the matter to me, went immediately in search of Wilson; and, I suppose, treated him with insolence enough.",
+    "The theatrical hero was too far gone in romance to brook such usage: he replied in blank verse, and a formal challenge ensued.",
+    "Tell Barns I am obliged to him for his advice; but don’t choose to follow it."
    ]
   },
   {
@@ -98,6 +104,11 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 464,
+   "passages": [
+    "Miss Willis has pronounced my doom—you are going away, dear Miss Melford!—you are going to be removed, I know not whither! what shall I do? which way shall I turn for consolation?",
+    "Yet there is something in this heart, which I have not yet disclosed.—I flattered myself—But, I will not—I must not proceed."
    ]
   },
   {
@@ -118,6 +129,26 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1785,
+   "passages": [
+    "My uncle was complaining of the stink, occasioned by the vast quantity of mud and slime which the river leaves at low ebb under the windows of the Pumproom.",
+    "‘Sir, I beg pardon (replied the Doctor) I perceive your ancles are swelled, and you seem to have the facies leucophlegmatica.",
+    "My uncle said it was a matter of such delicacy to meddle with a gentleman’s nose, that he declined the office—upon which, the Doctor turning to me, intreated me to do him that favour."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1087,
+   "passages": [
+    "There is a decent sort of woman, not disagreeable in her person, that comes to the Well, with a poor emaciated child, far gone in a consumption.",
+    "His face grew pale, his teeth chattered, and his eyes flashed—‘Sister (cried he, in a voice like thunder) I vow to God, your impertinence is exceedingly provoking.",
+    "The people of the Well-house give her an excellent character."
+   ],
+   "mentions": [
+    "Tabby"
    ]
   },
   {
@@ -138,6 +169,11 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 873,
+   "passages": [
+    "He believes every thing he has read; especially if it has any thing of the marvellous in it and his conversation is a surprizing hotch-potch of erudition and extravagance.",
+    "Direct your next for me at Bath, whither I propose to remove to-morrow; not only on my own account, but for the sake of my niece, Liddy, who is like to relapse."
    ]
   },
   {
@@ -151,6 +187,11 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 901,
+   "passages": [
+    "What shall I tell you? for several days past there was a Jew-looking man, that plied at the Wells with a box of spectacles; and he always eyed me so earnestly, that I began to be very uneasy.",
+    "Dear Letty! you see how Fortune takes pleasure in persecuting your poor friend."
    ]
   },
   {
@@ -201,6 +242,17 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2616,
+   "passages": [
+    "Scarce had he settled this knotty point, when a strange kind of thumping and bouncing was heard right over-head, in the second story, so loud and violent, as to shake the whole building.",
+    "Mr Bramble no sooner received this reply, than his eyes began to glisten, his face grew pale, and his teeth chattered.",
+    "He accordingly dispatched his man upon this service; and next day he found a small house in Milsham-street, which he hires by the week."
+   ],
+   "mentions": [
+    "Liddy",
+    "Mansel",
+    "Tabby"
    ]
   },
   {
@@ -214,6 +266,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2171,
+   "passages": [
+    "You must know, I find nothing but disappointment at Bath; which is so altered, that I can scarce believe it is the same place that I frequented about thirty years ago.",
+    "The Circus is a pretty bauble, contrived for shew, and looks like Vespasian’s amphitheatre turned outside in.",
+    "After having been agitated in a short hurricane, on my first arrival, I have taken a small house in Milsham-street, where I am tolerably well lodged, for five guineas a week."
    ]
   },
   {
@@ -234,6 +292,16 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1571,
+   "passages": [
+    "The pleasure I received from yours, which came to hand yesterday, is not to be expressed.",
+    "He did us the favour to dine with us, by my uncle’s invitation; and next day squired my aunt and me to every part of Bath; which, to be sure, is an earthly paradise.",
+    "After all, the great scenes of entertainment at Bath, are the two public rooms; where the company meet alternately every evening."
+   ],
+   "mentions": [
+    "Sir Ulic Mackilligut",
+    "Win"
    ]
   },
   {
@@ -275,6 +343,19 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 879,
+   "passages": [
+    "No body wears such things in this place—O Molly! you that live in the country have no deception of our doings at Bath.",
+    "As for house news, the worst is, Chowder has fallen off greatly from his stomick—He eats nothing but white meats, and not much of that; and wheezes, and seems to be much bloated."
+   ],
+   "mentions": [
+    "Higgins",
+    "Liddy",
+    "Miss Liddy",
+    "Mr Wilson",
+    "Mrs Tabitha",
+    "Tabitha"
    ]
   },
   {
@@ -290,6 +371,30 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 520,
+   "passages": [
+    "My brother is little better than Noncompush.",
+    "Well, patience is like a stout Welsh poney; it bears a great deal, and trots a great way; but it will tire at the long run."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 1293,
+   "passages": [
+    "To purify myself from all such contamination, I went to the duke of Kingston’s private Bath, and there I was almost suffocated for want of free air; the place was so small, and the steam so stifling.",
+    "When a person dies of it in Italy, the bed and bedding are destroyed; the other furniture is exposed to the weather and the apartment white-washed, before it is occupied by any other living soul.",
+    "Well, this amiable maiden has actually commenced a flirting correspondence with an Irish baronet of sixty-five."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Liddy",
+    "Mrs Tabitha",
+    "Sir Ulic Mackilligut",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -327,6 +432,19 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2443,
+   "passages": [
+    "The ball was opened by a Scotch lord, with a mulatto heiress from St Christopher’s; and the gay colonel Tinsel danced all the evening with the daughter of an eminent tinman from the borough of Southwark.",
+    "‘But let us have recourse to experience (said I)—Jack Holder, who was intended for a parson, has succeeded to an estate of two thousand a year, by the death of his elder brother.",
+    "‘I would pit her for a cool hundred (cried Quin) against the best shake-bag of the whole main."
+   ],
+   "mentions": [
+    "Mr Bramble",
+    "Mrs Tabitha",
+    "Sir Ulic Mackilligut",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -340,6 +458,35 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1529,
+   "passages": [
+    "At length I discovered rear-admiral Balderick, the companion of my youth, whom I had not seen since he was appointed lieutenant of the Severn.",
+    "You and I, Lewis, having been always together, never tasted friendship in this high gout, contracted from long absence.",
+    "Here is now a mushroom of opulence, who pays a cook seventy guineas a week for furnishing him with one meal a day."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Liddy",
+    "Mr Quin",
+    "Sir Ulic Mackilligut",
+    "Tabby"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 633,
+   "passages": [
+    "Yesterday, in the forenoon, she went by herself to a breakfasting in one of the rooms; and, in half an hour, returned in great agitation, having Chowder along with her in the chair.",
+    "My aunt sobs and scolds by turns; and her woman, Win."
+   ],
+   "mentions": [
+    "Sir Ulic Mackilligut",
+    "Tabitha",
+    "Willis",
+    "Win"
    ]
   },
   {
@@ -367,6 +514,22 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 2113,
+   "passages": [
+    "The Irish baronet is an old hound, that, finding her carrion, has quitted the scent—I have already told you, that Mrs Tabitha Bramble is a maiden of forty-five.",
+    "She layed all her snares for Dr Lewis, who is the fidus Achates of my uncle.",
+    "She was not so inaccessible to Derrick, who came to demand satisfaction for the insult she had offered to him, even in the verge of his own court."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Liddy",
+    "Mr Quin",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Sir Ulic Mackilligut",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -382,6 +545,18 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1006,
+   "passages": [
+    "Shall I attempt the Downs, and fatigue myself to death in climbing up an eternal ascent, without any hopes of reaching the summit?",
+    "The continual swimming of these phantoms before my eyes, gave me a swimming of the head; which was also affected by the fouled air, circulating through such a number of rotten human bellows.",
+    "Then, all of a sudden, came rushing upon me an Egyptian gale, so impregnated with pestilential vapours, that my nerves were overpowered, and I dropt senseless upon the floor."
+   ],
+   "mentions": [
+    "Baronet",
+    "Liddy",
+    "Mr Quin",
+    "Tabby"
    ]
   },
   {
@@ -402,6 +577,29 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "Mr Bramble is extravagantly delicate in all his sensations, both of soul and body.",
+    "‘If that be the case (replied Mr Serle) I shall gratify you without hesitation, by owning that I have had no card.",
+    "‘I have my own reasons (cried Mr Bramble, with some emotion) and am convinced, more than ever, that this Paunceford is a contemptible fellow."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Mr Bramble"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 722,
+   "passages": [
+    "O Molly! the sarvants at Bath are devils in garnet.",
+    "And as the cuck had thrown her slush at me, because I had taken part with Chowder, when he fit, with the turnspit, I resolved to make a clear kitchen, and throw some of her fat into the fire."
+   ],
+   "mentions": [
+    "Sir Ulic Mackilligut"
    ]
   },
   {
@@ -431,6 +629,12 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1423,
+   "passages": [
+    "Not a soul is seen in this place, but a few broken-winded parsons, waddling like so many crows along the North Parade.",
+    "‘I have no pretensions to such a valet (said Tom) but if you should do me that office, and overheat yourself, I have here a good oaken towel at your service.’",
+    "In the morning, Eastgate, who knew his man, and had taken his resolution, went to Prankley’s lodgings, and roused him by five o’clock."
    ]
   },
   {
@@ -451,6 +655,15 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1073,
+   "passages": [
+    "Although I am no admirer of Bath, I shall leave it with regret; because I must part with some old friends, whom, in all probability, I shall never see again.",
+    "Two days ago, I was favoured with a visit by Mr Fitzowen; who, with great formality, solicited my vote and interest at the general election.",
+    "Pray settle accompts with Barnes; take what money of mine is in his hands, and give him acquittance."
+   ],
+   "mentions": [
+    "Tabby"
    ]
   },
   {
@@ -464,6 +677,10 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 308,
+   "passages": [
+    "Give me leaf to tell you, methinks you mought employ your talons better, than to encourage servants to pillage their masters."
    ]
   },
   {
@@ -515,6 +732,36 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 3232,
+   "passages": [
+    "When I looked into the coach, I could see nothing distinctly, but the nether end of Jenkins, who was kicking her heels and squalling with great vociferation.",
+    "Mrs Bramble, however, found new matter of offence; which, indeed, she has a particular genius for extracting at will from almost every incident in life.",
+    "This compliment and humiliation had some effect upon Tabby; but she made no reply; and Clinker, taking silence for consent, gave his attendance at dinner."
+   ],
+   "mentions": [
+    "Liddy",
+    "Matt",
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha",
+    "Win"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 1683,
+   "passages": [
+    "London is literally new to me; new in its streets, houses, and even in its situation; as the Irishman said, ‘London is now gone out of town.",
+    "They hold assemblies at their own houses: they make sumptuous entertainments, and treat with the richest wines of Bordeaux, Burgundy, and Champagne.",
+    "The hackney-coachmen make their horses smoke, and the pavement shakes under them; and I have actually seen a waggon pass through Piccadilly at the hand-gallop."
+   ],
+   "mentions": [
+    "Tabby"
    ]
   },
   {
@@ -570,6 +817,17 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 1880,
+   "passages": [
+    "The cities of London and Westminster are spread out into an incredible extent.",
+    "There I heard the famous Tenducci, a thing from Italy—It looks for all the world like a man, though they say it is not.",
+    "My brother went to look for the coach, and found it with much difficulty; but as it could not hold us all, Mr Barton stayed behind."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Willis"
    ]
   },
   {
@@ -597,6 +855,41 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 2732,
+   "passages": [
+    "‘I think he is (said Mr Bramble) but who are these young gentlemen that stand beside him?",
+    "When Barton told him their names, ‘To their characters (said Mr Bramble) I am no stranger.",
+    "She has twice called for Liddy, of a forenoon, to take an airing in the coach; but Mrs Tabby was always so alert (I suppose by his direction) that she never could have the niece without her aunt’s company."
+   ],
+   "mentions": [
+    "Chowder",
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Barton",
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 2524,
+   "passages": [
+    "‘And pray, Sir (said Mr Barton), what steps would you have him take?",
+    "If the lowest ruffian may stab your good name with impunity in England, will you be so uncandid as to exclaim against Italy for the practice of common assassination?",
+    "This is a malignant species of jealousy, of which I stand acquitted in my own conscience."
+   ],
+   "mentions": [
+    "Chowder",
+    "Humphry Clinker",
+    "Jery",
+    "Mr Barton",
+    "Tabby"
    ]
   },
   {
@@ -624,6 +917,17 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 1011,
+   "passages": [
+    "Lady Griskin’s botler, Mr Crumb, having got ‘squire Barton to frank me a kiver, I would not neglect to let you know how it is with me, and the rest of the family.",
+    "Even Bath itself is but a fillitch, in the naam of God—One would think there’s no end of the streets, but the land’s end.",
+    "O Molly! let not your poor heart be puffed up with vanity."
+   ],
+   "mentions": [
+    "Chowder",
+    "John Thomas",
+    "Lady Griskin"
    ]
   },
   {
@@ -674,6 +978,17 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3194,
+   "passages": [
+    "Then, turning to us, ‘This poor Turk (said he) notwithstanding his grey beard, is a green-horn—He has been several years resident in London, and still is ignorant of our political revolutions.",
+    "‘Odso! no more it is Sir Francis—(said this wise statesman) Mr Melford, I’m glad to see you—I sent you an engineer to fortify your dock—Mr Bramble—your servant, Mr Bramble—How d’ye, good Mr Bramble?",
+    "‘Dead! how—Yes faith! now I remember: he is dead sure enough—Well, and how—does the young gentleman stand for Haverford West? or—a what d’ye."
+   ],
+   "mentions": [
+    "Doctor Ch",
+    "Mr Barton",
+    "Mr Bramble"
    ]
   },
   {
@@ -687,6 +1002,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2483,
+   "passages": [
+    "What temptation can a man of my turn and temperament have, to live in a place where every corner teems with fresh objects of detestation and disgust?",
+    "You, yourself, my dear Doctor, can vouch for the truth of these assertions.",
+    "All the people I see, are too much engrossed by schemes of interest or ambition, to have any room left for sentiment or friendship."
    ]
   },
   {
@@ -737,6 +1058,15 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 4322,
+   "passages": [
+    "For this reason, I fancy, that an assembly of Grubs must be very diverting.’",
+    "Our landlord, having reconnoitered the shoes he had left, which, indeed, hardly deserved that name, ‘Pray (said he), Mr Birkin, wa’n’t your boots made of calf-skin?",
+    "‘Envy (answered Dick) is the general incitement; but they are galled by an additional scourge of provocation."
+   ],
+   "mentions": [
+    "Dick Ivy"
    ]
   },
   {
@@ -750,6 +1080,62 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 957,
+   "passages": [
+    "This insinuation threw me into such a flutter, that she could not but observe my disorder; and, presuming upon the discovery, insisted upon my making her the confidante of my passion.",
+    "But, although I had not such command of myself as to conceal the emotion of my heart, I am not such a child as to disclose its secret to a person who would certainly use them to its prejudice.",
+    "This remark implied a design to interest my uncle or my aunt, perhaps my brother, in behalf of Mr Barton’s passion; and I am sadly afraid that my aunt is already gained over."
+   ],
+   "mentions": [
+    "Letty",
+    "Mr Barton",
+    "Willis"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 2379,
+   "passages": [
+    "Curious to see this phoenomenon, we squeezed into the place with much difficulty; and who should this preacher be, but the identical Humphry Clinker.",
+    "Heark ye, Clinker, you are either an hypocritical knave, or a wrong-headed enthusiast; and in either case, unfit for my service.",
+    "As she had certainly marked Barton for her own prey, she cannot possibly favour his suit to Liddy; and therefore I expect something extraordinary will attend his declaring himself my sister’s admirer."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Barton",
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Mrs Winifred Jenkins",
+    "Tabby",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 2035,
+   "passages": [
+    "Then Mr Barton proceeded to this effect—‘I am, indeed, extremely ambitious of being allied to your family, Mr Bramble, and I hope you will see no cause to interpose your authority.",
+    "Having cast my eyes over this billet, I told her ladyship, that I would no longer retard the friendly office she had undertaken: and I and Jery forthwith retired into another room.",
+    "He denounced vengeance against the adventurer, and was disposed to be very peremptory with his sister; but I desired he would suppress his resentment, until I should have talked with her in private."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Jery",
+    "Lady Griskin",
+    "Liddy",
+    "Miss Liddy",
+    "Mr Barton",
+    "Mr Bramble",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -782,6 +1168,24 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 2698,
+   "passages": [
+    "‘No (cried he) God forbid that I should call myself innocent, while my conscience is burthened with sin.",
+    "It seems, he lived some time as a clerk to a timber-merchant, whose daughter Martin having privately married, was discarded, and his wife turned out of doors.",
+    "The variety of attention exhibited in the faces of those ragamuffins, formed a groupe that would not have disgraced the pencil of a Raphael."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Lady Griskin",
+    "Liddy",
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Mrs Winifred Jenkins",
+    "Tabby",
+    "Tabitha",
+    "Win"
    ]
   },
   {
@@ -802,6 +1206,32 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 760,
+   "passages": [
+    "Thank Heaven! dear Lewis, the clouds are dispersed, and I have now the clearest prospect of my summer campaign, which, I hope, I shall be able to begin to-morrow.",
+    "We have had fair weather these ten days, to the astonishment of the Londoners, who think it portentous."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Humphry Clinker",
+    "Tabby",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 517,
+   "passages": [
+    "O Mary! the whole family have been in such a constipation!—Mr Clinker has been in trouble, but the gates of hell have not been able to prevail again him.",
+    "His virtue is like poor gould, seven times tried in the fire."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Miss Liddy"
    ]
   },
   {
@@ -815,6 +1245,13 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 377,
+   "passages": [
+    "You will do well to keep a watchful eye over the hind Villiams, who is one of his amissories, and, I believe, no better than he should be at bottom."
+   ],
+   "mentions": [
+    "Dick Ivy"
    ]
   },
   {
@@ -830,6 +1267,22 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 2225,
+   "passages": [
+    "The very day after I wrote my last, Clinker was set at liberty.",
+    "He commended Clinker for his courage, and said, if we would give him leave, he would have the honour to accompany us as far as Stevenage, where he had some business.",
+    "One custom, however, prevails, which I looked upon as a solecism in politeness."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Martin",
+    "Mr Mead",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -891,6 +1344,21 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 4678,
+   "passages": [
+    "His mother, espousing this opinion, had sent an express to York for a surgeon to perform the operation, and he was already come with his ‘prentice and instruments.",
+    "‘Sixteen years ago (answered the vicar) I christened her by the names of Seraphina Melvilia.",
+    "By that time we reached Harrigate, I began to be visited by certain rheumatic symptoms."
+   ],
+   "mentions": [
+    "Dick Ivy",
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Dutton",
+    "Tabby",
+    "Tabitha",
+    "Turk"
    ]
   },
   {
@@ -904,6 +1372,59 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 2885,
+   "passages": [
+    "At length, turning about, he took hold of my bottle, instead of his own, and, filling a large glass, drank to the health of Mrs Tabitha.",
+    "It was about the middle of the night, which succeeded this adventure, that the vent of the kitchen chimney being foul, the soot took fire, and the alarm was given in a dreadful manner.",
+    "From Harrigate, we came hither, by the way of York, and here we shall tarry some days, as my uncle and Tabitha are both resolved to make use of the waters."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Micklewhimmen",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Mrs Winifred Jenkins",
+    "Tabby",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 2285,
+   "passages": [
+    "Those British architects who adopted this stile, don’t seem to have considered the propriety of their adoption.",
+    "When he was going abroad the last time, he took his passage in a ship bound for Leghorn, and his baggage was actually embarked.",
+    "Being taken with a suppression of urine, he resolved, in imitation of Pomponius Atticus, to take himself off by abstinence; and this resolution he executed like an ancient Roman."
+   ],
+   "mentions": [
+    "Humphry Clinker"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 2568,
+   "passages": [
+    "The shock was so great, that my sister Liddy struck her head against Mrs Tabitha’s nose with such violence that the blood flowed; and Win.",
+    "The poor widow was put to bed again; and we did not leave the village without doing something for her benefit—Even Tabitha’s charity was awakened on this occasion.",
+    "There is no hold by which an Englishman is sooner taken than that of compassion—We were immediately interested in behalf of this veteran."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Bramble",
+    "Mr Justice Buzzard",
+    "Mr Martin",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha",
+    "Win"
    ]
   },
   {
@@ -966,6 +1487,23 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 4647,
+   "passages": [
+    "Mrs Tabitha chancing to accost her brother by the familiar diminutive of Matt, ‘Pray, sir (said the lieutenant), ‘is your name Matthias?",
+    "After some pause, ‘In the name of God, captain Lismahago (cried she), what religion do they profess?",
+    "In the course of this conversation, lieutenant Lismahago dropt some hints by which it appeared he himself was a free-thinker."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Matt",
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Scotchman",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -979,6 +1517,22 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 2541,
+   "passages": [
+    "Our adventures since we left Scarborough, are scarce worth reciting; and yet I must make you acquainted with my sister Tabby’s progress in husband-hunting, after her disappointments at Bath and London.",
+    "‘At least (cried Tabby), all the world allows that the Scots behaved gloriously in fighting and conquering the savages of America.",
+    "This absurdity is avoided in Sweden, where a bare majority is sufficient; and in Scotland, where two thirds of the jury are required to concur in the verdict."
+   ],
+   "mentions": [
+    "Englishman",
+    "Humphry Clinker",
+    "Jery",
+    "Mr Dutton",
+    "North-Briton",
+    "Northumberland",
+    "Scots",
+    "Tabby"
    ]
   },
   {
@@ -1048,6 +1602,28 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 3308,
+   "passages": [
+    "Clinker was so incensed at Dutton, whom he considered as the cause of her disgrace, that he upbraided him severely for having turned the poor woman’s brain.",
+    "There was, however, another consideration that gave Mrs Tabitha some disturbance.",
+    "We entered Scotland by a frightful moor of sixteen miles, which promises very little for the interior parts of the kingdom; but the prospect mended as we advanced."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Bramble",
+    "Mr Dutton",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Mrs Winifred Jenkins",
+    "Northumberland",
+    "Phillips",
+    "Scotchman",
+    "Scots",
+    "Tabby",
+    "Tabitha",
+    "Win"
    ]
   },
   {
@@ -1068,6 +1644,32 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 1700,
+   "passages": [
+    "That part of Scotland contiguous to Berwick, nature seems to have intended as a barrier between two hostile nations.",
+    "Inclosures would not only keep the grounds warm, and the several fields distinct, but would also protect the crop from the high winds, which are so frequent in this part of the island.",
+    "In all parts of the world, we see the force of habit prevailing over all the dictates of convenience and sagacity."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Liddy",
+    "Scots"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 797,
+   "passages": [
+    "The ‘squire has been so kind as to rap my bit of nonsense under the kiver of his own sheet—O, Mary Jones!",
+    "But I am no harlot; and, with God’s blessing, no dog shall have my poor blood to lick: marry, Heaven forbid, amen!"
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Irishman",
+    "Scots"
    ]
   },
   {
@@ -1104,6 +1706,28 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 4114,
+   "passages": [
+    "If I stay much longer at Edinburgh, I shall be changed into a downright Caledonian—My uncle observes, that I have already acquired something of the country accent.",
+    "‘Well (said his Lordship) as you have expended some wit, you have a right to save your money.",
+    "In one of these our whole family embarked three days ago, excepting my sister, who, being exceedingly fearful of the water, was left to the care of Mrs Mitchelson."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Melville",
+    "Mr Bramble",
+    "Mr Grieve",
+    "Mr Mitchelson",
+    "Mr Quin",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Mrs Winifred Jenkins",
+    "Scotchman",
+    "Scots",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -1152,6 +1776,20 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 2002,
+   "passages": [
+    "What renders this part of education still more complete, is the advantage of attending the infirmary, which is the best instituted charitable foundation that I ever knew.",
+    "These acquaintances I owe to the friendship of Dr Carlyle, who wants nothing but inclination to figure with the rest upon paper.",
+    "The sea-port is Leith, a flourishing town, about a mile from the city, in the harbour of which I have seen above one hundred ships lying all together."
+   ],
+   "mentions": [
+    "Dr Lewis",
+    "Englishman",
+    "Liddy",
+    "Mr Lismahago",
+    "Scots",
+    "Tabby"
    ]
   },
   {
@@ -1221,6 +1859,21 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 3532,
+   "passages": [
+    "What made her leave Edinburgh with reluctance at last, if we may believe her own assertions, was a dispute which she left unfinished with Mr Moffat, touching the eternity of hell torments.",
+    "In short, this meeting had all the air of a grand festival; and the guests did such honour to the entertainment, that many of them could not stand when we were reminded of the business on which we had met.",
+    "We had a fine chace over the mountains, after a roebuck, which we killed, and I got home time enough to drink tea with Mrs Campbell and our ‘squire."
+   ],
+   "mentions": [
+    "Edinburgh",
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Moffat",
+    "Mrs Tabitha",
+    "Scots",
+    "Tabitha"
    ]
   },
   {
@@ -1255,6 +1908,19 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 2506,
+   "passages": [
+    "About a fortnight is now elapsed, since we left the capital of Scotland, directing our course towards Stirling, where we lay.",
+    "The same neighbourhood gave birth to St Patrick, the apostle of Ireland, at a place where there is still a church and village, which retain his name.",
+    "It was formerly noted for a rich monastery of the monks of Clugny, who wrote the famous Scoti-Chronicon, called The Black Book of Paisley."
+   ],
+   "mentions": [
+    "Edinburgh",
+    "Mr Moore",
+    "Mr Smollett",
+    "Northumberland",
+    "Scots"
    ]
   },
   {
@@ -1282,6 +1948,42 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 3196,
+   "passages": [
+    "If I was disposed to be critical, I should say this house of Cameron is too near the lake, which approaches, on one side, to within six or seven yards of the window.",
+    "Notwithstanding the solitude that prevails among these mountains, there is no want of people in the Highlands.",
+    "In the first, we saw the remains of a castle, built in a lake, where Macdonald, lord or king of the isles, formerly resided."
+   ],
+   "mentions": [
+    "Argyle",
+    "Highlanders",
+    "Humphry Clinker",
+    "Mr Smollett",
+    "Mrs Tabitha",
+    "Sir George Colquhoun",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 1088,
+   "passages": [
+    "As for Mrs Jenkins, she herself is really an object of compassion—Between vanity, methodism, and love, her head is almost turned.",
+    "As for Jenkins, she affects to take all her mistress’s reveries for gospel."
+   ],
+   "mentions": [
+    "Edinburgh",
+    "Humphry Clinker",
+    "Jery",
+    "Letty",
+    "Mr Dutton",
+    "Mr Gordon",
+    "Scotchman",
+    "Willis",
+    "Win"
    ]
   },
   {
@@ -1295,6 +1997,17 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 814,
+   "passages": [
+    "Miss Liddy has been puny, and like to go into a decline—I doubt her pore art is too tinder—but the got’s-fey has set her on her legs again.—You nows got’s-fey is mother’s milk to a Velch woman.",
+    "Remember me, as usual, to Sall.—We are now coming home, though not the nearest road.—I do suppose, I shall find the kitten a fine boar at my return."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Miss Liddy",
+    "Scotchman"
    ]
   },
   {
@@ -1322,6 +2035,70 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 2571,
+   "passages": [
+    "The ancient paviour said, his eldest son was a captain in the East Indies; and the youngest had lately inlisted as a soldier, in hopes of prospering like his brother.",
+    "‘I am!—I am!—(cried the stranger, clasping the old man in his arms, and shedding a flood of tears)—I am your son Willy, sure enough!",
+    "But the fleeces of this country, called Nithsdale, are not comparable to the wool of Galloway, which is said to equal that of Salisbury plain."
+   ],
+   "mentions": [
+    "Edinburgh",
+    "Humphry Clinker",
+    "Liddy",
+    "Miamis",
+    "Mr Bramble",
+    "Mr Lismahago",
+    "Mrs Tabitha",
+    "Northumberland",
+    "Sir George Colquhoun",
+    "Squinkinacoosta",
+    "Tabitha"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 2448,
+   "passages": [
+    "The conversation turned upon the vulgar notions of spirits and omens, that prevail among the commonalty of North-Britain, and all the company agreed, that nothing could be more ridiculous.",
+    "Astonished at this declaration, I asked who had given him intelligence of our coming? and he smiled without making any other reply.",
+    "If the season has been as favourable in Wales as in the North, your harvest is happily finished; and we have nothing left to think of but our October, of which let Barns be properly reminded."
+   ],
+   "mentions": [
+    "Argyle",
+    "Miamis",
+    "Scots",
+    "Tabby"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 459,
+   "passages": [
+    "Let the ould hogsheads be well skewred and seasoned for bear, as Mat is resolved to have his seller choak fool."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Win"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 2568,
+   "passages": [
+    "The Lacedaemonians were poorer than the Scots, when they took the lead among all the free states of Greece, and were esteemed above them all for their valour and their virtue.",
+    "‘Softly, captain (cried I), you cannot be said to have lost your own parliament, while you are represented in that of Great-Britain.",
+    "Here again I brought my self into a premunire with the disputative Caledonian."
+   ],
+   "mentions": [
+    "Scots",
+    "Tabby"
    ]
   },
   {
@@ -1335,6 +2112,19 @@
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 1709,
+   "passages": [
+    "Lismahago has now professed himself the admirer of our aunt, and carries on his addresses under the sanction of her brother’s approbation; so that we shall certainly have a wedding by Christmas.",
+    "Lord Oxmington was so confounded at this unexpected message, that he could not, for some time, make any articulate reply; but stood staring at the lieutenant with manifest marks of perturbation.",
+    "His lordship had no sooner pronounced his apology, with a very bad grace, than he went away in some disorder, and, I dare say, he will never invite another Welchman to his table."
+   ],
+   "mentions": [
+    "Mr Bramble",
+    "Mrs Tabby",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -1392,6 +2182,19 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 5400,
+   "passages": [
+    "In order to prevent this catastrophe, she was speedily removed to Geneva, from whence they returned to England by the way of Lyons and Paris.",
+    "In short, Baynard fairly owned that he spent double his income, and that in a few years he should be obliged to sell his estate for the payment of his creditors.",
+    "After dinner we withdrew into another apartment, where the boy began to be impertinently troublesome to my niece Liddy."
+   ],
+   "mentions": [
+    "Dick Ivy",
+    "Jery",
+    "Liddy",
+    "Miss Liddy",
+    "Sir Thomas"
    ]
   },
   {
@@ -1421,6 +2224,21 @@
      "from": 62,
      "from_label": "Chapter 62"
     }
+   ],
+   "words": 3577,
+   "passages": [
+    "Will you talk any more of your Pargolesi and your Corelli?’—At the same time, he thrust his tongue in one cheek, and leered with one eye at the doctor and me, who sat on his left hand.",
+    "‘Now the Lord forbid! (said the other)—what! man, have a good heart—How does thy stomach feel?—hall?’",
+    "The same expedient was used by the knight and me, who, with the doctor, entered the chamber at this juncture, and found Frogmore enthroned on an easing-chair, under the pressure of a double evacuation."
+   ],
+   "mentions": [
+    "Matt",
+    "Mr Bramble",
+    "Mr Lismahago",
+    "Mrs Tabitha",
+    "Sir Thomas",
+    "Sir Thomas Bullford",
+    "Tabitha"
    ]
   },
   {
@@ -1434,6 +2252,46 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 669,
+   "passages": [
+    "…Miss Liddy is so good as to unclose me in a kiver as fur as Gloster, and the carrier will bring it…"
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Miss Liddy"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 1046,
+   "passages": [
+    "Perhaps I ought to be silent on the foibles of my poor aunt; but with you, my dear Willis, I have no secrets; and, truly, her weaknesses are such as cannot be concealed.",
+    "Yesterday in the forenoon, as I stood with my brother at the parlour window of an inn, where we had lodged, a person passed a horseback, whom (gracious Heaven!",
+    "Thank God, my uncle is much better than he was yesterday."
+   ],
+   "mentions": [
+    "Jery",
+    "Letty",
+    "Willis"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 1109,
+   "passages": [
+    "He told me, however, that there was an inn, called the Red Lion, at that end of the town, where he supposed the horseman had alighted, but that he would not enquire without further orders.",
+    "My man assured me he had delivered it into his own hand; and, that having read it, he declared he would wait upon the gentleman at the place and time appointed.",
+    "Vexed as I was at this adventure, I could not help admiring the coolness of this officer, whose open countenance prepossessed me in his favour."
+   ],
+   "mentions": [
+    "Liddy",
+    "Mr Wilson"
    ]
   },
   {
@@ -1468,6 +2326,19 @@
      "from": 66,
      "from_label": "Chapter 66"
     }
+   ],
+   "words": 3382,
+   "passages": [
+    "Before I went to shift myself, I inquired about the rest of the family—I found Mrs Tabitha still delirious from her fright, discharging very copiously the water she had swallowed.",
+    "My uncle having made a proper return to this courteous exhibition, eyed him attentively, and then asked if he had not been at Oxford, a commoner of Queen’s college?",
+    "Whenever I seem proud, Mrs Jenkins, I beg of you to put me in mind of the condition I was in, when I first saw you between Chippenham and Marlborough.’"
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Mr Bramble",
+    "Mrs Tabitha",
+    "Tabitha"
    ]
   },
   {
@@ -1481,6 +2352,16 @@
      "from": 66,
      "from_label": "Chapter 66"
     }
+   ],
+   "words": 1317,
+   "passages": [
+    "Know then, it was a thousand pounds to a sixpence, that you should now be executing my will, instead of perusing my letter!",
+    "As to the danger of vying with the rich in pomp and equipage, it never gave him the least disturbance.",
+    "He was now turned of forty, and, having lived half that time in the busy scenes of life, was well skilled in the science of mankind."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Mr Dennison"
    ]
   },
   {
@@ -1522,6 +2403,25 @@
      "from": 68,
      "from_label": "Chapter 68"
     }
+   ],
+   "words": 3427,
+   "passages": [
+    "‘At this period I accidentally became acquainted with a person, whose friendship laid the foundation of all my prosperity.",
+    "He then gave me to understand that the young gentleman, at his emerging from concealment, had disclosed his passion for Miss Melford, the niece of Mr Bramble, of Monmouthshire.",
+    "Mrs Dennison interposing said, ‘Compose yourselves, my dear children.—Your mutual happiness shall be our peculiar care."
+   ],
+   "mentions": [
+    "Charles Dennison",
+    "Jery",
+    "Liddy",
+    "Miss Liddy",
+    "Mr Bramble",
+    "Mr Dennison",
+    "Mr Lismahago",
+    "Mr Wilson",
+    "Mrs Tabitha",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -1542,6 +2442,24 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 1210,
+   "passages": [
+    "Had you asked me a few days ago, the picture of Wilson the player, I should have drawn a portrait very unlike the real person and character of George Dennison.",
+    "The real Wilson is a great original, and the best tempered, companionable man I ever knew—I question if ever he was angry or low-spirited in his life.",
+    "Wilson undertakes to entertain the country people with Harlequin Skeleton, for which he has got a jacket ready painted with his own hand."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Liddy",
+    "Matthew Loyd",
+    "Mr Bramble",
+    "Mr Dennison",
+    "Mr Wilson",
+    "Mrs Tabby",
+    "Mrs Winifred Jenkins",
+    "Tabby",
+    "Tabitha"
    ]
   },
   {
@@ -1555,6 +2473,18 @@
      "from": 70,
      "from_label": "Chapter 70"
     }
+   ],
+   "words": 729,
+   "passages": [
+    "Was it not the voice of nature that loudly called upon him to save the life of his own father? for, 0 Letty, it was discovered that Humphry Clinker was my uncle’s natural son."
+   ],
+   "mentions": [
+    "Humphry Clinker",
+    "Letty",
+    "Mr Bramble",
+    "Mr Dennison",
+    "Mrs Dennison",
+    "Willis"
    ]
   },
   {
@@ -1568,6 +2498,18 @@
      "from": 71,
      "from_label": "Chapter 71"
     }
+   ],
+   "words": 386,
+   "passages": [
+    "Though I was not so fortunate as to be favoured with an answer to the letter with which I troubled you in the spring, I still flatter myself that you retain some regard for me and my concerns."
+   ],
+   "mentions": [
+    "George Dennison",
+    "Letty",
+    "Lydia Melford",
+    "Miss Willis",
+    "Mrs Dennison",
+    "Willis"
    ]
   }
  ]

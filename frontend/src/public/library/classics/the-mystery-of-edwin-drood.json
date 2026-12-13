@@ -1,7 +1,7 @@
 {
  "slug": "the-mystery-of-edwin-drood",
  "rank": 79,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 564,
  "title": "The Mystery of Edwin Drood",
  "author": "Charles Dickens",
@@ -43,6 +43,17 @@
   "Novels"
  ],
  "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 1251,
+   "passages": [
+    "Maybe it is set up by the Sultan’s orders for the impaling of a horde of Turkish robbers, one by one.",
+    "Lying, also dressed and also across the bed, not longwise, are a Chinaman, a Lascar, and a haggard woman.",
+    "Said Chinaman convulsively wrestles with one of his many Gods or Devils, perhaps, and snarls horribly."
+   ]
+  },
   {
    "chapter": 2,
    "label": "Chapter II",
@@ -161,6 +172,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4077,
+   "passages": [
+    "“And Mr. Jasper has gone home quite himself, has he?” asked the Dean.",
+    "“What a jolly old Jack it is!” cries the young fellow, with a clap of his hands.",
+    "“There is said to be a hidden skeleton in every house; but you thought there was none in mine, dear Ned.”"
    ]
   },
   {
@@ -226,6 +243,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4196,
+   "passages": [
+    "The pet pupil of the Nuns’ House is Miss Rosa Bud, of course called Rosebud; wonderfully pretty, wonderfully childish, wonderfully whimsical.",
+    "But she quickly adds, and pleadingly too, seeing displeasure in his face: “Dear Eddy, you were just as tired of me, you know.”",
+    "We should both of us have done better, if What is to be had been left What might have been."
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Jack",
+    "Pussy"
    ]
   },
   {
@@ -262,6 +290,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3477,
+   "passages": [
+    "“I mention it, sir,” Mr. Sapsea rejoins, with unspeakable complacency, “because, as I say, it don’t do to boast of what you are; but show how you came to be it, and then you prove it.”",
+    "The old chap gave Durdles a look with his open eyes, as much as to say, ‘Is your name Durdles?",
+    "“Or whether Stony stood for Stephen;” clinking with a change of keys."
+   ],
+   "mentions": [
+    "Mr. Dean",
+    "Mr. Jasper"
    ]
   },
   {
@@ -282,6 +320,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2279,
+   "passages": [
+    "Sometimes the stones hit him, and sometimes they miss him, but Durdles seems indifferent to either fortune.",
+    "“Departed Assessed Taxes;” introducing a vase and towel, standing on what might represent the cake of soap.",
+    "Which, if not strictly true, is approximately so, if taken to express that Durdles may always be found in a state of vagabondage somewhere."
+   ],
+   "mentions": [
+    "Durdles",
+    "Mr. Jasper",
+    "Mrs. Sapsea"
    ]
   },
   {
@@ -348,6 +397,20 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3732,
+   "passages": [
+    "Indeed, the Reverend Septimus left off at this very moment to take the pretty old lady’s entering face between his boxing-gloves and kiss it.",
+    "In those days there was no railway to Cloisterham, and Mr. Sapsea said there never would be.",
+    "“Be a Member of that Society,” said the passenger."
+   ],
+   "mentions": [
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Jasper",
+    "Mr. Sapsea",
+    "Mr. Tope",
+    "Reverend Septimus"
    ]
   },
   {
@@ -368,6 +431,54 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3358,
+   "passages": [
+    "“I know very little of that gentleman, sir,” said Neville to the Minor Canon as they turned back.",
+    "Mr. Jasper was seated at the piano as they came into his drawing-room, and was accompanying Miss Rosebud while she sang.",
+    "O, well, I suppose he does,” said Rosa, pouting again; “I am sure I have no right to say he doesn’t."
+   ],
+   "mentions": [
+    "Eddy",
+    "Edwin Drood",
+    "Jack",
+    "Minor Canon",
+    "Miss Rosa",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Honeythunder",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mr. Tope",
+    "Mrs. Crisparkle",
+    "Mrs. Tisher",
+    "Pussy",
+    "Rosa",
+    "Rosebud",
+    "Verger"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3472,
+   "passages": [
+    "“But if Mr. Drood knew all that lies behind me, far away from here, he might know better how it is that sharp-edged words have sharp edges to wound me.”",
+    "“You recognise that picture, Mr. Neville?” shading the lamp to throw the light upon it.",
+    "“Mr. Neville, Mr. Neville,” says the Minor Canon, shaking his head with a sorrowful smile; “I have heard that said before.”"
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Helena",
+    "Jack",
+    "Minor Canon",
+    "Mr. Crisparkle",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Ned",
+    "Pussy",
+    "Rosebud"
    ]
   },
   {
@@ -423,6 +534,25 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5595,
+   "passages": [
+    "Rosa, having no relation that she knew of in the world, had, from the seventh year of her age, known no home but the Nuns’ House, and no mother but Miss Twinkleton.",
+    "His ungainliness gave him enough of the air of his simile to set Rosa off laughing heartily.",
+    "Mr. Grewgious said all this, as if he were reading it aloud; or, still more, as if he were repeating a lesson."
+   ],
+   "mentions": [
+    "Eddy",
+    "Edwin Drood",
+    "Helena",
+    "Miss Rosa",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mrs. Tisher",
+    "Ned",
+    "Rosa"
    ]
   },
   {
@@ -450,6 +580,28 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5408,
+   "passages": [
+    "“Blame Mr. Neville for it, Sept, and not me,” said the old lady, with stately severity.",
+    "“I have no doubt he is, poor fellow,” said Helena, with a look of proud compassion at her brother, expressing a deep sense of his being ungenerously treated.",
+    "“Then you relieve my mind of a great dread, and a heavy weight,” said Jasper; “I will do it.”"
+   ],
+   "mentions": [
+    "Helena",
+    "Jack",
+    "Ma",
+    "Minor Canon",
+    "Miss Helena",
+    "Miss Rosa",
+    "Mr. Crisparkle",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mrs. Crisparkle",
+    "Ned",
+    "Pussy",
+    "Reverend Septimus",
+    "Septimus"
    ]
   },
   {
@@ -472,6 +624,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5242,
+   "passages": [
+    "Who could have told, by looking at Mr. Grewgious, whether he had ever known ambition or disappointment?",
+    "To bid, with a shiver, the unfortunate flying waiter shut the door before he had opened it, was a condiment of a profounder flavour than Harvey.",
+    "“His responsibility is very great, though,” said Mr. Grewgious at length, with his eyes on the fire."
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Miss Rosa",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Pussy",
+    "Rosa"
    ]
   },
   {
@@ -508,6 +674,25 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5219,
+   "passages": [
+    "Mr. Sapsea’s knowledge of mankind and power of drawing out whatever is recluse or odd around him, first led to my bestowing a second thought upon the man: though of course I had met him constantly about.",
+    "Jasper and Durdles would have turned this wall in another instant; but, stopping so short, stand behind it.",
+    "“So I thought myself,” answers Durdles with his usual composure; “and yet I was picked out for it.”"
+   ],
+   "mentions": [
+    "Deputy",
+    "Durdles",
+    "Minor Canon",
+    "Mr. Crisparkle",
+    "Mr. Dean",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mr. Sapsea",
+    "Mr. Tope",
+    "Mrs. Sapsea",
+    "Verger"
    ]
   },
   {
@@ -521,6 +706,29 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4078,
+   "passages": [
+    "On charges of inviolable secrecy, confidences were interchanged respecting golden youth of England expected to call, “at home,” on the first opportunity.",
+    "“And that is just what I mean; that is just how it was with us,” said Rosa.",
+    "“Why, sister Rosa, sister Rosa, what do you see from the turret?” said Edwin, rallying her."
+   ],
+   "mentions": [
+    "Eddy",
+    "Edwin Drood",
+    "Helena",
+    "Jack",
+    "Miss Ferdinand",
+    "Miss Giggles",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Sapsea",
+    "Mrs. Tisher",
+    "Mrs. Tope",
+    "Pussy",
+    "Rosa",
+    "Rosebud"
    ]
   },
   {
@@ -541,6 +749,78 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 5121,
+   "passages": [
+    "“You can hear, my dear, what Mr. Crisparkle has heard, and heard with approval.”",
+    "He recalls the time when Rosa and he walked here or there, mere children, full of the dignity of being engaged.",
+    "As he thought, Mr. Neville has not come back; indeed, as he remembers now, Mr. Neville said he would probably go straight to the gatehouse."
+   ],
+   "mentions": [
+    "Durdles",
+    "Eddy",
+    "Edwin Drood",
+    "Helena",
+    "Jack",
+    "Minor Canon",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Dean",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mr. Sapsea",
+    "Mr. Tope",
+    "Mrs. Tope",
+    "Ned",
+    "Rosa"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 3193,
+   "passages": [
+    "However, Man, in the present case, was not critical, but took what entertainment he could get, and went on again after a longer rest than he needed.",
+    "“I ask you,” retorted Jasper, “because you were the last person in his company, and he is not to be found.”",
+    "“How is your ward?” asked Jasper, after a time, in a faint, fatigued voice."
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Minor Canon",
+    "Miss Rosa",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Mayor",
+    "Mr. Neville",
+    "Mr. Sapsea",
+    "Rosa"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3966,
+   "passages": [
+    "When John Jasper recovered from his fit or swoon, he found himself being tended by Mr. and Mrs. Tope, whom his visitor had summoned for the purpose.",
+    "He turned his back upon the Weir, and looked far away at the sky, and at the earth, and then looked again at that one spot.",
+    "So Minor Canon Row knew Neville Landless no more; and he went whithersoever he would, or could, with a blight upon his name and fame."
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Minor Canon",
+    "Mr. Crisparkle",
+    "Mr. Dean",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Mayor",
+    "Mr. Neville",
+    "Mr. Sapsea",
+    "Mrs. Crisparkle",
+    "Mrs. Tope"
    ]
   },
   {
@@ -561,6 +841,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5581,
+   "passages": [
+    "“Sir,” said Mr. Honeythunder, in his tremendous voice, like a schoolmaster issuing orders to a boy of whom he had a bad opinion, “sit down.”",
+    "“I wish your eyes were not quite so large and not quite so bright,” said the Minor Canon, slowly releasing the hand he had taken in his.",
+    "“Do so, and be a truly brave man, as she is a truly brave woman,” answered Mr. Crisparkle stoutly."
+   ],
+   "mentions": [
+    "Edwin Drood",
+    "Helena",
+    "Minor Canon",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Honeythunder",
+    "Mr. Jasper",
+    "Mr. Neville"
    ]
   },
   {
@@ -574,6 +870,93 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3137,
+   "passages": [
+    "“Mr. Tope,” said the waiter, brightening, as he rubbed his chin with his hand, “would be the likeliest party to inform in that line.”",
+    "Perhaps Mr. Datchery had heard something of what had occurred there last winter?",
+    "“His Honour the Mayor,” said Mr. Datchery, “is more than kind and gracious.”"
+   ],
+   "mentions": [
+    "Deputy",
+    "Durdles",
+    "Mr. Dean",
+    "Mr. Jasper",
+    "Mr. Mayor",
+    "Mr. Sapsea",
+    "Mr. Tope",
+    "Mrs. Sapsea",
+    "Mrs. Tope",
+    "Verger"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2810,
+   "passages": [
+    "Helena Landless has left the Nuns’ House to attend her brother’s fortunes, and pretty Rosa is alone.",
+    "This lie, so gross, while the mere words in which it is told are so true, is more than Rosa can endure.",
+    "Again Rosa quails before his threatening face, though innocent of its meaning, and she remains."
+   ],
+   "mentions": [
+    "Helena",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Jasper",
+    "Mr. Mayor",
+    "Mr. Sapsea",
+    "Mrs. Tisher",
+    "Rosa"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 3906,
+   "passages": [
+    "If she went to Helena, and told her what had passed, that very act might bring down the irreparable mischief that he threatened he had the power, and that she knew he had the will, to do.",
+    "“Can you go round when you get back, and tell Miss Twinkleton that you saw me safely off, Joe?”",
+    "“He bears up against it with commendable fortitude if he is,” returned Mr. Grewgious, after considering the matter."
+   ],
+   "mentions": [
+    "Eddy",
+    "Helena",
+    "Miss Twinkleton",
+    "Mr. Bazzard",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Rosa"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2009,
+   "passages": [
+    "With Mr. Grewgious, when the clock struck ten in the morning, came Mr. Crisparkle, who had come at one plunge out of the river at Cloisterham.",
+    "Permit me, sir, to have the honour,” said Mr. Grewgious, advancing with extended hand, “for an honour I truly esteem it.",
+    "“I begin to understand to what you tend,” said Mr. Crisparkle, “and highly approve of your caution.”"
+   ],
+   "mentions": [
+    "Eddy",
+    "Helena",
+    "Ma",
+    "Minor Canon",
+    "Miss Helena",
+    "Miss Rosa",
+    "Miss Twinkleton",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Neville",
+    "Mr. Tartar",
+    "Rosa",
+    "Rosebud"
    ]
   },
   {
@@ -608,6 +991,25 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 6502,
+   "passages": [
+    "But Rosa, waking, told in a hurry how they came to be together, and all the why and wherefore of that matter.",
+    "Mr. Crisparkle, willingly accepting the commission, took his departure; Mr. Grewgious and his ward set forth on their expedition.",
+    "Miss Twinkleton brought a quantity of luggage with her, having all Rosa’s as well as her own."
+   ],
+   "mentions": [
+    "Helena",
+    "Minor Canon",
+    "Miss Twinkleton",
+    "Mr. Bazzard",
+    "Mr. Crisparkle",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mr. Tartar",
+    "Rosa",
+    "Rosebud"
    ]
   },
   {
@@ -651,6 +1053,31 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 7952,
+   "passages": [
+    "If it ever haunted Helena’s thoughts or Neville’s, neither gave it one spoken word of utterance.",
+    "“I said so; Jacks; and Chayner men: and hother Knifers.”",
+    "So, not being certain on what terms I and Kimber stood, I was grave, I was chilling."
+   ],
+   "mentions": [
+    "Deputy",
+    "Durdles",
+    "Edwin Drood",
+    "Helena",
+    "Jack",
+    "Minor Canon",
+    "Mr. Crisparkle",
+    "Mr. Datchery",
+    "Mr. Dean",
+    "Mr. Grewgious",
+    "Mr. Jasper",
+    "Mr. Neville",
+    "Mr. Sapsea",
+    "Mr. Tope",
+    "Mrs. Sapsea",
+    "Mrs. Tope",
+    "Rosa"
    ]
   }
  ]

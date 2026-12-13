@@ -1,7 +1,7 @@
 {
  "slug": "law-star-for-an-outlaw",
  "rank": 288,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76995,
  "title": "Law-star for an Outlaw",
  "author": "W. C. Tuttle",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1577,
+   "passages": [
+    "II Irish Delaney was back and folks knew that he didn’t merely come back to thank John Calvin, their minister.",
+    "Said he didn’t have it comin’, and that his business didn’t concern the Night Hawks, but I told him I’d feel safer if he took it.",
+    "Long about that time, Hank Farley asked the bank for a loan, but didn’t get it."
    ]
   },
   {
@@ -111,6 +117,17 @@
      "from": 2,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1401,
+   "passages": [
+    "Irish dismounted near the porch, but Buck paid no attention until Irish walked up to him, when he held out a big hand to the cowboy.",
+    "Yuh see, I went with the sheriff to the Seventy-Four and helped bring Hank’s body to town.",
+    "Irish turned abruptly and walked outside, leaving Al Briggs impotently swearing at himself."
+   ],
+   "mentions": [
+    "Hank Farley",
+    "Johnny McCune",
+    "Reverend John Calvin"
    ]
   },
   {
@@ -142,6 +159,20 @@
      "from": 1,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1641,
+   "passages": [
+    "IV Irish walked down to the sheriff’s office, where he found “Shorty” Long, the deputy, enjoying a siesta.",
+    "“But he pulled every other job alone,” said Johnny McCune.",
+    "They found Slim Duarte and told him that Irish Delaney had an iron-clad alibi."
+   ],
+   "mentions": [
+    "Briggs",
+    "Hank Farley",
+    "Johnny McCune",
+    "Mr. Shearer",
+    "Nell",
+    "Tucson"
    ]
   },
   {
@@ -162,6 +193,79 @@
      "from": 4,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1509,
+   "passages": [
+    "Both Ed Shearer and the sheriff looked rather bleakly at Irish, but the minister shook hands with him.",
+    "Irish knew many of them, and they knew that Irish had been an immediate suspect.",
+    "There was a pile of old corral-posts near the kitchen door, so Irish took the ax and proceeded to do a little chopping."
+   ],
+   "mentions": [
+    "Briggs",
+    "Jim Corwin",
+    "Johnny McCune",
+    "Mr. Shearer",
+    "Slim Duarte",
+    "Tucson"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2217,
+   "passages": [
+    "VI About midafternoon Johnny McCune came back to the ranch and listened to Tucson’s version of what happened.",
+    "He met Johnny and Tucson later and they all went to a little restaurant for supper.",
+    "He finally sent one of his men outside to scout around, but the man came back and reported that Irish Delaney was not in evidence."
+   ],
+   "mentions": [
+    "Briggs",
+    "Jim Corwin",
+    "Johnny McCune",
+    "Mr. Shearer",
+    "Nell",
+    "Shorty Long",
+    "Slim Duarte",
+    "Tucson"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1891,
+   "passages": [
+    "“I don’t like the looks of things,” declared Johnny, as they went out to check up on Tucson’s findings.",
+    "The sheriff turned around and Shorty Long proceeded to tie his wrists together.",
+    "The man grasped Irish under the arms and began dragging him, cursing about the rough ground and the uphill pull."
+   ],
+   "mentions": [
+    "Jim Corwin",
+    "Johnny McCune",
+    "Shorty Long",
+    "Tucson"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1472,
+   "passages": [
+    "Hank usually had an extra gun around the place, and Irish felt the need of a gun.",
+    "He could not find the sheriff or deputy, and decided that they were looking for Irish.",
+    "“Did you know that somebody shot Slim Duarte tonight, Irish?” asked Shorty Long."
+   ],
+   "mentions": [
+    "Buck",
+    "Hank Farley",
+    "Jim Corwin",
+    "Johnny McCune",
+    "Nell",
+    "Shorty Long",
+    "Slim Duarte",
+    "Tucson"
    ]
   },
   {
@@ -175,6 +279,23 @@
      "from": 8,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1597,
+   "passages": [
+    "After a few moments Ed Shearer opened the door.",
+    "He braced his feet and tried to swing the gun up again, but Irish shot again, and the man went down, striking a chair and knocking it across the room.",
+    "“Yuh won’t have to move the preacher—not for medical attention,” said Tucson."
+   ],
+   "mentions": [
+    "Briggs",
+    "Buck",
+    "Hank Farley",
+    "Johnny McCune",
+    "Mr. Shearer",
+    "Nell",
+    "Shorty Long",
+    "Slim Duarte",
+    "Tucson"
    ]
   }
  ]

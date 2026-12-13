@@ -1,9 +1,9 @@
 {
  "slug": "eloisa",
  "rank": 99,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76639,
- "title": "Eloisa : $b Or, A Series of Original Letters",
+ "title": "Eloisa: Or, A Series of Original Letters",
  "author": "Jean-Jacques Rousseau",
  "blurb": "This book concerns the forbidden love between a middle-rank tutor named St. Preux and his aristocratic student, the titular Eloisa.",
  "genres": [
@@ -41,6 +41,93 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1577,
+   "passages": [
+    "Believing me possessed of some little knowledge, she thought that I might be of service in the education of her beloved daughter, in a situation where proper masters were not to be obtained.",
+    "No, charming Eloisa; your beauty might have dazzled my eyes, but it never would have misled my heart, had it not been animated with something yet more powerful.",
+    "Even yesterday you almost suffered me, as a forfeit, to take a kiss: you made but a faint resistance."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 647,
+   "passages": [
+    "Your silence, your cold, and reserved behaviour, but too plainly indicate my doom.",
+    "My pen refuses to disavow the transgression of which my heart is but too justly accused."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 565,
+   "passages": [
+    "Do not be impatient, madam; this is the last importunity you will receive from me.",
+    "But there is now no remedy: my despair whispers, that nothing but the cold tomb will extinguish the raging fire within my breast."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 36,
+   "passages": [
+    "Billet I. From Eloisa. Be not too positive in your opinion that your absence is become necessary. A…"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 39,
+   "passages": [
+    "Answer. I was a long time silent; your cold indifference forced me to speak at last. Virtue may possibly…"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 35,
+   "passages": [
+    "Billet II. From Eloisa. No, Sir; after what you have seemed to feel; after what you have…"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 37,
+   "passages": [
+    "Answer. I have feigned nothing except the moderate passion of a heart filled with despair. To-morrow you shall…"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 34,
+   "passages": [
+    "Billet III. From Eloisa. Foolish youth! if my life be dear to thee, do not dare to…"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 1064,
+   "passages": [
+    "What shall I say, how shall I break the painful silence? or rather, have I not said all, and am I not already too well understood?",
+    "The very first day we met, I imbibed the poison which now infects my senses and my reason; I felt it instantly, and thy eyes, thy sentiments, thy discourse, thy guilty pen, daily increase its malignity.",
+    "Thou shalt be virtuous, or be despised; I will be respected, or be myself again; it is the only hope I have left, preferable to the hope of death."
+   ]
+  },
+  {
    "chapter": 10,
    "label": "Chapter 10",
    "people": [
@@ -51,6 +138,11 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 710,
+   "passages": [
+    "My Eloisa weep!——Shall she, to whom the universe should bend, supplicate the man who adores her, to be careful of her honour, and to preserve his own?",
+    "No, my dearest Eloisa, there can be nothing to fear from a friend, a lover, who must ever be incapable of deceiving you."
    ]
   },
   {
@@ -64,6 +156,14 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 607,
+   "passages": [
+    "Is my dear cousin resolved to spend her whole life in bewailing her poor Chaillot, and will she forget the living because of the dead?",
+    "So long as your attendance was of service to poor Chaillot, I was silent; I should even have been the first to exhort you to such an act of benevolence."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -77,6 +177,286 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1058,
+   "passages": [
+    "My dear Eloisa, be careful of yourself! the better she thought of your understanding, the more she was apprehensive of your heart.",
+    "Dost thou presume to hope he will?——or what dost thou hope? what would’st thou have? poor Eloisa!——Fear nothing however on my account.",
+    "My mother I scarce knew; I am indeed loved by my father, as much as is possible for him to love; your amiable brother is no more; and I very seldom see my own."
+   ],
+   "mentions": [
+    "Chaillot",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 813,
+   "passages": [
+    "O, my fair Eloisa, what a strange capricious deity is Love!",
+    "Your father’s absence is so far from giving you more liberty, that it is now almost impossible to catch you alone."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 1047,
+   "passages": [
+    "Say what you will, your heart is much better satisfied with mine than you would have me think.",
+    "Now judge, you who are a lover of virtue, what joy I must have felt at this discovery.",
+    "And yet a strange foreboding whispers to my heart, that these are the only days of happiness allotted us by heaven."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 719,
+   "passages": [
+    "How entirely was my Eloisa in the right when she said that I did not yet know her sufficiently!",
+    "But, no: I am condemned to creep upon the earth, and to behold Eloisa a constellation in the heavens."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 726,
+   "passages": [
+    "My attachment to my dear friend grows every day stronger; your absence becomes insupportable, and I have no relief but in my pen.",
+    "Do not flatter yourself with the idle prospect of felicity founded upon Eloisa’s dishonour, or imagine that you could behold my ignominy and my tears, without horror."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1784,
+   "passages": [
+    "Yes, my Eloisa, the care of our destiny shall be entirely yours: not because it is your right, but as your duty, and as a piece of justice I expect from your reason, for the injury you have done to mine.",
+    "We are born rich, says Montaigne, and yet our whole education consists in borrowing.",
+    "We will diminish the languages, except the Italian, which you understand and admire."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 869,
+   "passages": [
+    "We have indeed many obstacles to surmount, and the expedients are slow, doubtful and difficult.",
+    "Now I have mentioned my cousin, I am determined, if it does not displease you, that you shall accompany her hither on Monday next."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 597,
+   "passages": [
+    "Never, never to be effaced so long as Eloisa lives within my soul; till my heart is deprived of all sensation thou wilt continue to be the happiness and torment of my life!",
+    "But what became of me a moment after, when I felt——My hands shook——A gentle tremor——Thy balmy lips——My Eloisa’s lips——touch, pressed to mine, and myself within her arms?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 350,
+   "passages": [
+    "Resolve therefore to set out to-morrow: you will write to me by the direction which I shall send, and you will give me yours when you arrive at Sion."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 131,
+   "passages": [
+    "But you cannot conceive, no, barbarous Eloisa, you will never comprehend how this cruel sacrifice affects my heart."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 605,
+   "passages": [
+    "How despicable art thou if thou hast no honour but that which is unknown to Eloisa!",
+    "Nothing can be more despicable than a man whose love and assiduities are bought, except the woman by whom they are purchased."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 310,
+   "passages": [
+    "No, Eloisa, with all your rigour, it is not in your power to separate me from you entirely."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 536,
+   "passages": [
+    "O Eloisa, how many unforeseen accidents may have happened in the space of one week, to dissolve the most perfect union that ever existed!",
+    "Ah, Eloisa! for heaven’s sake, support the flattering expectation in my heart, and invent, if you can, some torment better proportioned to the reward."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 511,
+   "passages": [
+    "Your two epistles came both together; because the post happened not to set out till after he had received the second.",
+    "Would you, because you are uneasy, have me insensible to the endearments of a kind father?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 711,
+   "passages": [
+    "The mail was scarce opened before I gave in my name, and begun to importune the man.",
+    "Till you are pleased to recall me from exile, I will try to deceive the tedious hours in exploring the mountains of Valais, whilst they are yet practicable."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 581,
+   "passages": [
+    "He then enquired about your fortune; he was told, it was not great: Your birth? he was answered, honest .",
+    "Come therefore, my dear friend, come nearer to your Eloisa: it is not yet time to return to Vevey; but I would have you less rudely situated, and so as to facilitate our correspondence."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 2941,
+   "passages": [
+    "But, besides that I was driven off by the snow, I chose to be before the post, who brings me, I hope, a letter from Eloisa.",
+    "The only compliment which they made me, when they heard that I was a Swiss, was that they looked upon me as a brother, and I ought therefore to think myself at home.",
+    "You may certainly believe them beautiful, since they appeared so to me; for my eyes have been accustomed to Eloisa, and are therefore extremely difficult to please."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 893,
+   "passages": [
+    "Let us, my Eloisa, apply these principles to your question, and it will be soon resolved.",
+    "When the letters of your name’s sake and Abelard fell into your hands, you remember my opinion of the conduct of that priest."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 1057,
+   "passages": [
+    "But I fear I have already said too much on a subject which perhaps had better been entirely passed over.",
+    "Leaving then, my dear friend, the Valais to some future opportunity, let us now fix our attention on what more immediately concerns ourselves; we shall find sufficient matter of employment.",
+    "Sentirsi, Oh Dei, morir, E non poter mai dir, Morir mi Sento!"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 53,
+   "passages": [
+    "Billet. As this comes to your hands by a waterman, an entire stranger to me, I shall only say at present, that…"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 2189,
+   "passages": [
+    "And yet, Eloisa, I am sensible enough that if I were once forced to abandon you, I should stand in need of no other abode, no other season.",
+    "No, be assured, my Eloisa, that the irresistible decree of heaven has designed us for each other.",
+    "You know, Eloisa, the use which was formerly made of the rock of Leucatia; it was the last sad refuge of disappointed lovers."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 302,
+   "passages": [
+    "In short, the lovely Eloisa is very dangerously ill, and ere this can reach you, may perhaps be no more."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -90,6 +470,67 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 393,
+   "passages": [
+    "Alas, my dear Clara, how is the life you have restored me imbittered by your absence."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 875,
+   "passages": [
+    "Was that fatal absence of yours so indispensable, so necessary, and couldest thou leave thy friend in the most critical time of danger?",
+    "Love alone might perhaps have been my security; but compassion, O my Clara! has fatally undone me."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "You will easily believe how dreadfully I was alarmed, when I found you determined as it were against living, and just on the verge of death.",
+    "You lose yourself so entirely in the thought of your defeat, that you have no leisure to consider the triumphs by which it was preceded.",
+    "But the ungrateful Eloisa neglects all friendship, and thinks only of her love."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 971,
+   "passages": [
+    "What an amazing mystery is the conduct and sentiments of the charming Eloisa!",
+    "Be more just to yourself, my dearest Eloisa, and less prejudiced against the sacred ties which your own heart approved.",
+    "Oh my dearest Eloisa! no longer conceal any thing from your other self."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1092,
+   "passages": [
+    "Those inexpressible transports which at once gave both vigour to our affections, and purity to our desires, are now no more.",
+    "Our enjoyments were formerly both temperate and lasting; they are now degenerated into transports, resembling rather the fury of madness than the caresses of love.",
+    "The only honour I have left is solely centered in thee; and while thou in any degree art respected, I can never be wholly despised or rejected."
    ]
   },
   {
@@ -103,6 +544,15 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 625,
+   "passages": [
+    "As I recovered from my confusion by degrees, I perceived your distress, till, by Mrs. Belon’s coming up to you, you was relieved.",
+    "My anxieties are too disquieting, and your indiscretions too dangerous; I cannot always have a Mrs. Belon to make a convenient diversion."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
    ]
   },
   {
@@ -116,6 +566,16 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1127,
+   "passages": [
+    "Can I tell one word that Mrs. Belon said to me?",
+    "Is not Eloisa the sole mistress of my fate, and does not she alone determine my future rank and estimation?",
+    "Surely, Eloisa, we may attain much more solid satisfaction, in any situation, than under our present restraint."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Belon"
    ]
   },
   {
@@ -129,6 +589,57 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 1496,
+   "passages": [
+    "The most trifling incidents, when attended to minutely, immediately grow up into events of importance.",
+    "There is a certain delicacy, a tender confidence which persuades me to rely so entirely on your sincerity, as to make me incapable of believing any accusation which came not from your own lips.",
+    "Your learned commentaries on the Gazette have raised you so highly in his esteem, that no great artifice was wanting to persuade him to invite you."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Belon"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 862,
+   "passages": [
+    "My mother choses to leave her own woman behind; Bab, therefore, will be considered as a kind of governess to me.",
+    "The heart of thy devoted Eloisa anticipates, alas, too eagerly the pleasures of the dairy-house."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 554,
+   "passages": [
+    "Guilty and fearful as I now am, the very thought of them gives me pain, and the recollection of myself makes me blush with confusion.",
+    "Forgive me, my dear friend, these involuntary emotions, nor imagine that I carry these reflections farther than I ought."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [],
+   "words": 842,
+   "passages": [
+    "Oh how could I have admired, nay, adored your dear cousin, if the divine Eloisa herself had not taken up all my thoughts!",
+    "O, my Eloisa, my dearer better half! let us immediately add to these beauties of the spring, the presence of two faithful lovers."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -142,6 +653,14 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 739,
+   "passages": [
+    "Can you be unmoved at my Fanny’s filial piety, at the integrity of her sentiments, and the simplicity of her innocence?",
+    "You will then go to Mr. Merveilleux, and try to obtain the young man’s release; spare neither money nor intreaties."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -162,6 +681,49 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 482,
+   "passages": [
+    "Claud Anet (formerly in your father’s service) is a very sober discreet person, master of a good trade, and has taken a liking to me.",
+    "If, through your interest or the Baron’s, five or six weeks longer might be given us, we would endeavour in that time either to get married, or repay the young man his money."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 197,
+   "passages": [
+    "You need not be uneasy on Claud Anet’s account; my father is from home, but we shall do all we can towards his immediate release."
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 56,
+   "passages": [
+    "O Eloisa! how could you cruelly suppose me possessed of such a selfish unfeeling heart?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 625,
+   "passages": [
+    "You will easily conceive by your own satisfaction, what joy I must have felt.",
+    "Oh my dearest, kindest Eloisa, you are indeed an angel; if any thing could be wanting to confirm the truth of this, your unbounded empire over my soul would be a sufficient confirmation."
+   ],
+   "mentions": [
+    "Eloisa",
+    "M. Merveilleux"
    ]
   },
   {
@@ -175,6 +737,28 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 1008,
+   "passages": [
+    "My Argus will not fail to tell my mother, that you have been but seldom at my cousin’s.",
+    "My cousin has been made privy to the conversation you had with her father, about M. Orbe, and seems to think herself as much indebted to you, as if we had never been obliged to her in our lives.",
+    "B—— lately come from Geneva, where he has resided about eight months; he told me he had seen you at Sion, in his return from Italy."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 762,
+   "passages": [
+    "At the end of eight days, we were full as familiar, as we ever were afterwards, and as two Frenchmen would have been in the same number of hours.",
+    "He had formerly told me that he intended to pass the winter at Geneva, the summer at Lausanne and that he would come to Vevey before he returned into Italy."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -188,6 +772,267 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 989,
+   "passages": [
+    "Do you think that Love, who raised Armida’s palace in the midst of a desert, cannot give us a dairy-house in the town?",
+    "To return to our Englishman, I told you he appeared to have a truly great and intrepid soul; but that he was rather sensible than agreeable.",
+    "No, ’tis a power which belongs only to honest friendship, and in that your pupil Clara is much your superior."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 764,
+   "passages": [
+    "That delightful air you sung below your usual pitch, which rendered your voice more enchantingly soft, and which made your song, though French, please even Lord B——.",
+    "Why should not the same cause which made it disagreeable at Sion, gave it a contrary effect in a contrary situation?"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 1518,
+   "passages": [
+    "This lesson I was taught by his lordship’s Italian singer, who, for a musician, talks pretty sensibly of his own art.",
+    "In this, continued he, consists the error of the French with regard to the power of music.",
+    "Where are those who in softer and more pathetic accents could pronounce the Cor mio , the Idolo amato ?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 762,
+   "passages": [
+    "How much soever we might think ourselves honoured in the addresses of a man of his Lordship’s rank, never, with her own or her father’s consent, would Eloisa D’Etange become Lady B——.",
+    "Judge then, by my sufferings for one indiscretion, how I ought to dread the commission of another!"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 1175,
+   "passages": [
+    "Similar expressions have sometimes reached my ears from the street; but I never thought they could come from the lips of any worthy man.",
+    "Tell me, you who once knew what true pleasures were, how can a cynic impudence be consistent with their enjoyment?",
+    "Either renounce Eloisa, or continue to merit her esteem."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 806,
+   "passages": [
+    "Ah! my Eloisa, you know that heart but little, if you accuse it of wanting towards you the ordinary respect which even a common lover entertains for his mistress.",
+    "No, Eloisa, some demon, envious of happiness, too great for a mortal, has taken upon him my form to destroy my felicity."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 1168,
+   "passages": [
+    "How many motives might be found to prolong this mortifying abstinence, of which love alone will have all the credit?",
+    "But to our concert on Tuesday; that blunderer Regianino has got it into his head that I am already able to sing an Italian air, and even a duo with him.",
+    "On Tuesday then, my dear friend, my preceptor, my penitent, my apostle, alas! what are you not to me?"
+   ],
+   "mentions": [
+    "Chaillot",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 751,
+   "passages": [
+    "If thou art afraid, read no farther; but if thy heart shrinks no more at the point of a sword than formerly at the precipice of Meillerie, mine shares the danger and hesitates no longer.",
+    "The darkness of the night will then favour your progress through the streets without the least risk of being observed, and you are not unacquainted with the house."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 483,
+   "passages": [
+    "Yes, Eloisa, I am now in your closet: I am in the sanctuary of my soul’s adored.",
+    "Ah! methinks I feel already a tender heart beat softly under my happy hand; Eloisa, my charming Eloisa, I see, I feel thee at every pore."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 999,
+   "passages": [
+    "Tell me, Eloisa, you, who ought from your own sensibility to judge so well of mine, do you think I ever tasted real love before?",
+    "Tell me then, Eloisa, did I not love you before, or have I ceased to love you since?",
+    "Yes, my Eloisa, it is on you that my life, my being depends: I revere you with all the faculties of my soul; but yours contains more of love."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 807,
+   "passages": [
+    "Thus it was, as I had it from Mr. Orbe, who was present, and who gave me the following account this morning.",
+    "The watch-man has been heard to say, that, some time ago, he saw your friend come out of your house at five o’clock in the morning."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 3941,
+   "passages": [
+    "To come now to myself; we will agree that I was insulted by the conversation of my Lord B——, although he said no more of me than he might justify.",
+    "Did Caesar send a challenge to Cato, or Pompey to Caesar, for their many reciprocal affronts?",
+    "From all which I conclude, that you cannot either give or accept a challenge on this occasion, without giving up at once the cause of reason, virtue, honour, and Eloisa."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 416,
+   "passages": [
+    "Yes, Sir, you will reap the glory of having, in one instant, sent to the grave two unhappy lovers, whose offence was not intentional, and by whom you were honoured and esteemed."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "When he had done, these were his words: You know, Sir, that affairs of honour have their fixt rules which cannot be dispensed with."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 1955,
+   "passages": [
+    "It was opened, and immediately entered Lord B——, without his sword, leaning on his cane; he was followed by three gentlemen, one of whom I observed to be Mr. Orbe.",
+    "While I was indulging myself in these cruel reflections, I paid little attention to his lordship’s discourse; till I heard the name of Eloisa.",
+    "In fine, I found that the philosophical inflexibility of his nation had no influence over the natural humanity of this honest Englishman; but that his heart was really interested in our difficulties."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 200,
+   "passages": [
+    "Bring my Lord B—— hither to-morrow, that I may throw myself at his feet, as he has done at yours."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 2111,
+   "passages": [
+    "Your father rejected the proposal with disdain, and upon that the conversation began to grow warm.",
+    "If you have well served, you have been well paid; and, whatever honour you may have acquired by arms, a hundred Plebeians may have acquired still more.",
+    "The affair between my Lord B—— and your friend has made all the noise in town, which was natural to expect."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 2578,
+   "passages": [
+    "For Heaven’s sake, my dear father, said I, be pacified: never could your daughter be in danger from a man deserving such abuse.",
+    "Think, my dear Clara, on the result of such opposite emotions, destroying the effects of each other in my heart.",
+    "You know, Clara, yes, you know, how sincerely I am beloved; that I have not even the consolation of being the most to be pitied."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 645,
+   "passages": [
+    "When I tell you that my Eloisa is dearer to me than yourself, you only laugh at, me; and yet nothing can be more certain.",
+    "Be it as it will, you may be assured that I shall not dream of marriage till Eloisa has recovered her peace of mind."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
    ]
   },
   {
@@ -201,6 +1046,31 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 3572,
+   "passages": [
+    "On my return home, I found here Mr. Orbe and my Lord B——; with whom I immediately begun, by declaring to the latter how much we were both affected by his heroic generosity.",
+    "In the joy he felt at this, he cried out, My Eloisa lives,——let her live, and if possible be happy.",
+    "No, Eloisa, my dear Eloisa! said he, raising his voice and kissing the letter, no, we shall not live long asunder."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 1137,
+   "passages": [
+    "May I venture to speak of a passion extinguished or despised? and am I not to make as defiant approaches to Eloisa, as on the first day I presumed to write?",
+    "Better is it to enjoy the recollection of my past happiness, though imbittered with present sorrow, than to be for ever happy without Eloisa.",
+    "Say, cruel Eloisa, did you not flatter me thus only to render my disappointment the more mortifying, my affliction the more severe?"
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -214,6 +1084,57 @@
      "from": 73,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 1759,
+   "passages": [
+    "He wanted one moment to know if we had reached the French territories, and the next if we should soon arrive at Vevey.",
+    "Why should an absurd prejudice then cross the eternal directions of nature, and subvert the harmony of thinking Beings?",
+    "Though the winter be pretty far advanced and I am obliged to go to Rome, I shall not leave our friend till I have brought him to such a consistency of temper that I may safely trust him with himself."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 317,
+   "passages": [
+    "Are these your favours?—— Have you consulted your heart in driving me from you so suddenly?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 1480,
+   "passages": [
+    "Examine your heart, Eloisa, and see if it be possible for you to extinguish the flame with which it burns.",
+    "The river Ouse, which runs through the park, presents at once a charming prospect to the view, and affords a commodious transport for all kinds of necessaries.",
+    "Come, and, in the face of God and man, confirm the gentle ties by which you are united."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 825,
+   "passages": [
+    "Read over the letter of that generous Englishman; read it, my dear, again, and again.",
+    "May I hope to expire with love and joy, in the embraces of a beloved husband amidst the dear pledges of his tenderness!"
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
    ]
   },
   {
@@ -227,6 +1148,85 @@
      "from": 77,
      "from_label": "Chapter 77"
     }
+   ],
+   "words": 1977,
+   "passages": [
+    "God forbid I should extenuate his Lordship’s beneficence, or undervalue his greatness of soul.",
+    "Congiunti eran gl’ alberghi, Ma più congiunti i cori: Conforme era l’ etate, Ma l’ pensier più conforme.",
+    "Manco-male, my dear, it is the affair of Mr. Orbe, if he loves me, to console himself for the disappointment."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 31,
+   "passages": [
+    "Billet. Eloisa to Clara. I understand you, my dear Clara, and thank you. For once,…"
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 1065,
+   "passages": [
+    "Ah, my Lord, shall I be worthy of another father when I abandon him whom nature gave me?",
+    "Shall I cruelly abandon those by whom I live and breathe, those who so tenderly preserve the life and being they gave me; those who have no hope, no pleasure, but in me?",
+    "Your Lordship may indeed believe me, had he been only a common person, Eloisa, had not been undone."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 1827,
+   "passages": [
+    "Good God! that in my present state of humiliation I should be reduced to blush for my choice, as much as for my weakness.",
+    "Think of Eloisa’s, and lament only for her.",
+    "Recall then your resolution; learn to bear your misfortunes, and be like a man: be yet, if I dare to say so, the lover of Eloisa."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [],
+   "words": 562,
+   "passages": [
+    "You would otherwise never have written in a strain of reproach to Eloisa, in her present situation.",
+    "You must change your tone, believe me, if you would have Eloisa survive her present distress: it is too much for her to support her own grief and your displeasure."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 488,
+   "passages": [
+    "Now, charming Eloisa, we gain our point: a lucky mistake of our friend hath brought him to reason.",
+    "As I purpose to return the approaching summer, we have agreed that he shall go to wait for me at Paris, from whence we shall proceed together to England."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -240,6 +1240,70 @@
      "from": 83,
      "from_label": "Chapter 83"
     }
+   ],
+   "words": 1763,
+   "passages": [
+    "My lord’s conversation with the Baron D’Etange, and his peremptory manner, which I took to be affected, the quarrel which ensued.",
+    "It is Eloisa; she has undone me; yet cruel as she is, I love and admire her but the more.",
+    "No, my Eloisa can make no refusal that is not of equal value to what she bestows."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 2565,
+   "passages": [
+    "The peaceful serenity it has caused in my soul convinces me of the ascendant you hold, whether present or absent, over the affections of Eloisa.",
+    "Did you never covet the riches of Croesus, the honours of Caesar, nor the pleasures of Heliogabalus?",
+    "Forget not then that Eloisa, who lived for you, and whose heart can never be another’s."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 337,
+   "passages": [
+    "Letter LXXVII. To Eloisa. O qual fiamma di gloria d’onore, Scorrer sento per tutte le sene, Alma grande parlando conto! O Eloisa,…"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 1355,
+   "passages": [
+    "But that dismal career is hid in the gloom of futurity; its bounds are concealed from my feeble sight.",
+    "Fear not the return of my former weakness; my heart is in your hands, Eloisa, and while you are its support it cannot debase itself.",
+    "Ah, Eloisa, do you entertain such changeable sentiments? what, though I had promised you nothing, should I the sooner cease to be yours?"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 2086,
+   "passages": [
+    "There is, however, some truth in all this profession: the French are naturally good-natured, open, hospitable, and generous.",
+    "There is one kind of reason for the lawyer, another for the officer of the revenue, and a third for the soldier.",
+    "Not that M. de Muralt was in the wrong, when he gave the preference to the conversation of a soldier; but, what might be true in his time, is no longer so now."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -253,6 +1317,46 @@
      "from": 88,
      "from_label": "Chapter 88"
     }
+   ],
+   "words": 1717,
+   "passages": [
+    "Qui canto dolcemente e qui s’assise Qiu si revolve, e qui ritenne il passo Qui co ’begli occhi me trafise il core Qui disse una parola, e qui sorrise.",
+    "There is this difference, however, that while it is agreeable enough in the French, the Swiss are of all people in the world those it becomes the least.",
+    "The good Mr. Orbe, whose head is also a little turned, was highly delighted with the comical manner in which he was received."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 2342,
+   "passages": [
+    "Besides, it is not the use of rhetorical figures, but the choice of them, which I blame in Marini.",
+    "And now, Eloisa, let me reply to you; for I am at no loss to distinguish between critical raillery and serious reproaches.",
+    "It is impossible for any other to love, to think, to speak, to act, to write like Eloisa."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Marini",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 4851,
+   "passages": [
+    "At length, Eloisa, behold me swim with the stream.",
+    "The Greek tragedies turned upon real events, or such as were supposed to be real, being founded on historical tradition.",
+    "The same might be said of the French plays."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -280,6 +1384,30 @@
      "from": 91,
      "from_label": "Chapter 91"
     }
+   ],
+   "words": 2576,
+   "passages": [
+    "Thus Regianino himself may know nothing of our correspondence, or at most can only form suspicions, which he dares not confirm; for Lord B——, on whose favour he depends, has answered for his fidelity.",
+    "What I am surprized at the most, however, is, that the very circumstance, which usually prejudices foreigners in favour of the French, should give you disgust.",
+    "Never did this incomparable parent appear so good, so charming, so worthy to be revered!——Do you know that she asked Mr. Orbe concerning you several times?"
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 817,
+   "passages": [
+    "There, my Eloisa, scold me, quarrel with me, beat me; I will endure every thing, but I will not cease to acquaint you with my thoughts.",
+    "You are not ignorant of what Lord B—— proposed to do for me, and of my intention to justify his zeal."
+   ],
+   "mentions": [
+    "Eloisa"
    ]
   },
   {
@@ -293,6 +1421,29 @@
      "from": 93,
      "from_label": "Chapter 93"
     }
+   ],
+   "words": 245,
+   "passages": [
+    "You will find in this packet a small trinket for your particular use. ’Tis a kind of charm which lovers gladly wear."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 6044,
+   "passages": [
+    "They saw——many things, which, my Eloisa, young as she is, will never see.",
+    "But Paris is full of avanturiers , priests and abbés, who spend their whole lives in running from house to house.",
+    "Oh, says I to myself, if she were even Eloisa, she could not act otherwise!"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
    ]
   },
   {
@@ -306,6 +1457,116 @@
      "from": 95,
      "from_label": "Chapter 95"
     }
+   ],
+   "words": 886,
+   "passages": [
+    "Since the receipt of your letter, I have been daily with Mr. Silvester, to see after the packet you mentioned: but my impatience has been seven times disappointed.",
+    "The palpitations of my heart increased at every paper I unfolded; till coming to the last, I was forced to stop and take breath a moment, before I could open it."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 3485,
+   "passages": [
+    "It is said to be the most superb monument of the magnificence of Louis the fourteenth.",
+    "And I will venture to say, never did they talk at Rome with so much respect, of the majesty of the Roman people, as they do at Paris, of the majesty of the opera.",
+    "As also that of their magicians, conjurers and witches; all which, however meets with the greatest applause at the French opera."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Pope",
+    "Mrs. Orbe",
+    "Regianino"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 518,
+   "passages": [
+    "We had here some time ago a miniature painter, on his return from Italy: he brought letters from Lord B——, who perhaps had some view in sending him.",
+    "Mr. Orbe embraced this opportunity to have a portrait of my cousin; I was desirous of one also."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 1397,
+   "passages": [
+    "He has also forgotten two or three little veins, seen through the transparent skin in winding branches of purple, resembling those on the Iris we once stood admiring in the gardens of Clarens .",
+    "You had then no other head-dress than your long tresses, turned up and fastened at top with a golden bodkin, in the manner of the villagers of Berne.",
+    "Tell my cousin, for I discover her choice and direction, that the flowers with which she has thus covered and profaned your tresses, are in no better taste than those she gathers in Adonis ."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 1633,
+   "passages": [
+    "Support my resolution that fails me, and give my contrition the power to avow the involuntary crime into which the absence of Eloisa has plunged me.",
+    "To find an easy topic, they brought up at length their family affairs, and as I knew none of them, I had little share in the conversation.",
+    "O Eloisa! it is from you I expect my doom; I demand, I deserve, your severity."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 3608,
+   "passages": [
+    "As to the security you found in your aversion to the manners of such a company, I will say nothing of it; the event has shewn you how well it was founded.",
+    "This is on such occasions to make in thought a slight transposition of circumstances, to anticipate a few minutes of time.",
+    "But, for the future, remember well that maxim, from which I shall never recede: he who is a second time deceived on these occasions, cannot be said to have been deceived the first."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [],
+   "words": 175,
+   "passages": [
+    "But oh! the grief, the tears of a weeping mother——O, my heart, how piercing!——she waits for me; I can stay no longer——she will know——I must tell her all—— Regianino will be dismissed."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Regianino"
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 1480,
+   "passages": [
+    "You know in what manner the secret of your passion, so long concealed from the suspicions of my aunt, has been discovered by your letters.",
+    "She has such an esteem for you, as to believe that no other man in your place would have made a better resistance; and that your faults even spring from virtue.",
+    "This unfortunate mother resolved to write to you: she even began the painful task."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -319,6 +1580,179 @@
      "from": 103,
      "from_label": "Chapter 103"
     }
+   ],
+   "words": 571,
+   "passages": [
+    "Oh, let him be found! and let him dare to tell me that his passion for Elois is greater than mine!",
+    "My unexperienced heart knew not the danger, till it was too late to fly: I had not then learned of your daughter the cruel art she has since taught me, of conquering love with its own weapons."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 346,
+   "passages": [
+    "To Mrs. Orbe, With the preceding Letter inclosed."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 605,
+   "passages": [
+    "Return thanks to that virtue you believe you hate, and which does more for you than even your love.",
+    "If I am well acquainted with your heart, the most cruel manner of losing Eloisa, would be by rendering yourself unworthy of her."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 755,
+   "passages": [
+    "She saw me without a guide, and void of hope, overwhelmed by my misfortunes and my crime: to her, death was nothing; she grieved only to leave her daughter in such a state of misery.",
+    "These are the sighs of a last adieu, which escape from me in spite of myself."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [],
+   "words": 963,
+   "passages": [
+    "Can he who has enjoyed the blessings I have lost, be deprived of felicity, and still exist? and can such contrary sensations affect the same mind?",
+    "All is changed with respect to me; except the steadfastness of my own heart, which serves but to render my fate still more dreadful.",
+    "O Eloisa! oughtest thou to feel these terrible sensations? thou who wert a witness of the sickness and of the last moments of that unfortunate parent!"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [],
+   "words": 2207,
+   "passages": [
+    "You will be sensible that your love for Eloisa was in proportion to her merit; and that will increase your happiness.",
+    "Remember the passionate letter you wrote after a rash interview.",
+    "All this she knows; but you will ask, what I think of her apparent remorse? in answer to which I must tell you, that Love is more ingenuous than she."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 102,
+   "passages": [
+    "But what are my pretensions, my necessities, or my eagerness to you? you have forgot me, you do not even deign to write to me."
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [],
+   "words": 47,
+   "passages": [
+    "Letter CII. The Answer. Yes, my kind friend, you may come. I was determined to taste no more pleasure upon earth, but…"
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 56,
+   "passages": [
+    "It is time to renounce the errors of youth, and to abandon an illusive hope."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 137,
+   "passages": [
+    "In which the preceding billet was inclosed."
+   ],
+   "mentions": [
+    "Baron D’Etange"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 508,
+   "passages": [
+    "Let me intreat you, Sir, to spare those vain menaces, and that unjust reproach, which can neither terrify nor humble me.",
+    "Respect Eloisa’s choice, and your honour is secure; for I honour you in my heart, regardless of your insults."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 27,
+   "passages": [
+    "Billet. Inclosed in the foregoing. I restore to Eloisa Etange the power to…"
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 225,
+   "passages": [
+    "We are divided for ever! and to increase my horror, I am going to be forced into the——O heavens! it was once in my power to live in thine."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 952,
+   "passages": [
+    "Can it be true, my dear, my cruel friend, that you have called me back to life and sorrow?",
+    "He took my hand, not disgusted with its appearance, and fearless of the sad infection, eagerly kissed and bathed it with his tears.",
+    "His plaintive voice melts my heart; now I behold him dragged far from me, whilst I endeavour in vain to hold him fast."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -332,6 +1766,56 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 1660,
+   "passages": [
+    "The next day gave birth to new perplexity: he was absolutely determined to see you.",
+    "He departed with reluctance, and we remained by ourselves Mr. Orbe came about eleven, and told me that he had left your friend in the street.",
+    "The author of life preserved the most tender lover that ever existed; he is recovered, and according to my lord’s last letter, they are by this time actually set out for Paris."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Orbe"
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 593,
+   "passages": [
+    "Yes, thou most tender and generous lover, thy Eloisa will be ever thine, will love thee ever: I must, I will, I ought.",
+    "No, she whom he expects to be his only comfort hereafter, will not increase the affliction of his soul, already oppressed with disquietude: I will not destroy all that gave me life."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 1570,
+   "passages": [
+    "We revive my Eloisa; all the real sentiments of our souls resume their wonted course.",
+    "O Eloisa, thou most adorable object! if we must be wretched for ever, yet let us enjoy one hour of transport, and then resign ourselves to eternal lamentations.",
+    "O God forbid, thou dear partner of my soul, that I should wish to preserve thy affections by such shameful maxims."
+   ],
+   "mentions": [
+    "Eloisa"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 128,
+   "passages": [
+    "Your mistress is no more; but I have recovered my friend, and you too have gained one, whose affection will more than recompense your loss."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -359,6 +1843,53 @@
      "from": 121,
      "from_label": "Chapter 121"
     }
+   ],
+   "words": 11617,
+   "passages": [
+    "M. Wolmar was advanced in years, and tho’ of high birth, he had met with no woman who had fixed his affections.",
+    "An inconceivable terror seized my mind in that solemn and august place which was full of the Being worshipped there.",
+    "Every thing which we cannot separate from the idea of divine essence, is God; all the rest is the work of men."
+   ],
+   "mentions": [
+    "Bab",
+    "Chaillot",
+    "Eloisa",
+    "Love",
+    "Mr. Wolmar",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 1578,
+   "passages": [
+    "O! you had too much reason when you told me, she is no more——She is indeed no more than affectionate Eloisa, to whom I could disclose every emotion of my heart.",
+    "Virtue herself has pronounced the decree; and your hand has been capable of transcribing it.",
+    "Do not deceive yourself, Eloisa; it is not to your husband, it is to your friend, that you have violated your engagement."
+   ],
+   "mentions": [
+    "Eloisa",
+    "M. Wolmar"
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 3340,
+   "passages": [
+    "If, in my last, I avoided making any mention of Mr. Wolmar, it was out of tenderness to you.",
+    "What I have said to remove your doubts, may, in some measure, serve to resolve your objections against the confession which I think it my duty to make to my husband.",
+    "You may write to Mr. Orbe from time to time when you have any thing interesting to communicate."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Love",
+    "Mr. Orbe",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -372,6 +1903,48 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 4167,
+   "passages": [
+    "Since we have been in London , so far from thinking of employing me in your concerns, you have been kind enough to make me your only concern.",
+    "This is one of the quibbles of the Phaedo, which, in other respects, abounds with sublime truths.",
+    "But still, they tell us, we must patiently endure the evils which God inflicts; and make a merit of our sufferings."
+   ],
+   "mentions": [
+    "Being"
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [],
+   "words": 3134,
+   "passages": [
+    "Thou art distracted, my friend, by a blind passion; be more discreet; do not give council, while you stand in need of advice.",
+    "Sooner or later you will receive consolation, and then you will say life is a blessing.",
+    "When Regulus was on his return to Carthage, did he prevent the torments which he knew were preparing for him, by destroying himself?"
+   ],
+   "mentions": [
+    "Cato"
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 557,
+   "passages": [
+    "Nevertheless, in conversing with these busy sluggards, a thought struck me with regard to you, and I only wait your consent to dispose of you to advantage.",
+    "To recover yourself, you must be detached from inward reflection, and nothing but the agitation of an active life, can restore you to serenity."
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 32,
+   "passages": [
+    "Letter CXVII. Answer. Do, my lord; dispose of me; I will agree to whatever you propose.…"
    ]
   },
   {
@@ -387,6 +1960,23 @@
      "from": 128,
      "from_label": "Chapter 128"
     }
+   ],
+   "words": 299,
+   "passages": [
+    "You know that a squadron of five men of war is equipped at Plymouth, and that they are ready to set sail."
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 457,
+   "passages": [
+    "Without the smallest hopes of a cure, at least I will take pains for it; Eloisa and virtue require the sacrifice."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -400,6 +1990,37 @@
      "from": 130,
      "from_label": "Chapter 130"
     }
+   ],
+   "words": 3175,
+   "passages": [
+    "As to love, it is wholly extinguished, it is dead for ever, and has left a vacancy in my heart, which will never be filled up again.",
+    "Good God! from whom do I conceal my secret thoughts, and hide the recesses of a soul with which he has so much reason to be satisfied?",
+    "You know my dislike of the town, my taste for the country, for rural occupations, and how strongly a residence of three years has attached me to my house at Clarens."
+   ],
+   "mentions": [
+    "Being",
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [],
+   "words": 3099,
+   "passages": [
+    "When he had finished his harangue, comes another; a plain man; with a grave, sober, and unaffected air...who answered, as your cousin Clara might do...with a low, hollow, and deep tone...",
+    "Experience gave me a more advantageous opinion of marriage than I had conceived of it, and effaced those impressions I had received from Chaillot.",
+    "Lord B—— has heard from him twice, and wrote to me on the receipt of the last letter, to acquaint me that he was in the South seas, and had already escaped all the dangers you apprehend."
+   ],
+   "mentions": [
+    "Chaillot",
+    "Clara",
+    "Eloisa",
+    "Mr. Orbe",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -413,6 +2034,94 @@
      "from": 132,
      "from_label": "Chapter 132"
     }
+   ],
+   "words": 1900,
+   "passages": [
+    "Such is the right of war among the intelligent, humane, and refined Europeans!",
+    "In their commander, I beheld a captain, a soldier, a pilot, a prudent and great man, and to say still more perhaps, a friend worthy of Lord B——.",
+    "Permit me to see you, and examine me yourself, or allow me to see Eloisa, and I shall then know my own heart."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 123,
+   "passages": [
+    "The most discreet and most beloved wife, has lately disclosed her heart to her happy husband."
+   ],
+   "mentions": [
+    "Mr. Wolmar"
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [],
+   "words": 368,
+   "passages": [
+    "Welcome, welcome a thousand times, dear St. Preux! for I intend that you shall retain that name, at least among us."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [],
+   "words": 3723,
+   "passages": [
+    "When I perceived the top of the hills, my heart beat violently, and told me, There she is!",
+    "Mr. Wolmar was present; I knew he was, I saw him: but what was I capable of seeing?",
+    "After we had joined Mrs. Wolmar, her husband was called away to give some necessary orders, and I was left alone with her."
+   ],
+   "mentions": [
+    "Baron D’Etange",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 136",
+   "people": [],
+   "words": 2355,
+   "passages": [
+    "In truth, Clara, I cannot tell what idle apprehensions bewitched my mind with respect to his coming hither, and I am ashamed to have opposed it with such obstinacy.",
+    "Ah! if you saw with what tenderness he caresses my children; if you knew what pleasure he takes in talking of you, you would find, Clara, that I am still dear to him.",
+    "Afterwards, he continued, in a more serious tone; Marriage, said he, is too grave and solemn a state to admit of that free communication which tender friendship allows."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [],
+   "words": 1695,
+   "passages": [
+    "Impossible! our traveller returned, and have I not yet seen him at my feet, loaded with the spoils of America?",
+    "Mr. Wolmar would immediately have observed that our friend was the subject of your whole letter, and he would not have seen the postscript, in which you do not once mention him.",
+    "Does he wear a great cutlass? has he the look of a Buccaneer?"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -426,6 +2135,17 @@
      "from": 138,
      "from_label": "Chapter 138"
     }
+   ],
+   "words": 2475,
+   "passages": [
+    "He began, as I may say, to run over the whole course of his former affections.",
+    "He told me that you were of the same opinion; but that Mr. Wolmar was silent.",
+    "My dear Henriette, said I, assuming a serious air, I assure you that he is not fit for you neither."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -462,6 +2182,20 @@
      "from": 139,
      "from_label": "Chapter 139"
     }
+   ],
+   "words": 12960,
+   "passages": [
+    "She who is taken in her room, is that same Fanny, of whom you have often heard me speak with so much pleasure.",
+    "She told me aloud that she granted it for that once only, and that she had even refused Mr. Wolmar himself.",
+    "On the contrary, both he and Mrs. Wolmar always reject the solicitations of those who only regard themselves."
+   ],
+   "mentions": [
+    "Baron D’Etange",
+    "Being",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
    ]
   },
   {
@@ -475,6 +2209,149 @@
      "from": 140,
      "from_label": "Chapter 140"
     }
+   ],
+   "words": 7633,
+   "passages": [
+    "As to them, said Mr. Wolmar, you may observe that there are none very large, and they were here before.",
+    "Mr. Wolmar then taking me cordially by the hand, said, You have friends, and those friends have children; how can you be a stranger to paternal affection?",
+    "Eloisa and I returned into elysium to take a little turn with them; afterwards we went to join Mr. Wolmar who was talking to some workmen."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 141",
+   "people": [],
+   "words": 4862,
+   "passages": [
+    "Therefore, Clara, attend to me patiently, and believe that I shall never need your advice in difficulties which honour alone can resolve.",
+    "You find that I do not attempt to extenuate my fault; had it been one, I should infallibly have committed it; but I knew you, Eloisa, and was guilty of none when I married you.",
+    "On our return, my husband, who has long been expected at Etange, told me that he proposed going thither to-morrow, that he should see you in his way, and that he should stay there five or six days."
+   ],
+   "mentions": [
+    "Baron D’Etange",
+    "Being",
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 142,
+   "label": "Chapter 142",
+   "people": [],
+   "words": 3128,
+   "passages": [
+    "All thy misfortunes come from thyself, O Israel!",
+    "How could my cousin, my sister, my friend, my Eloisa, confound the indiscretions of a girl of too much sensibility, with the infidelity of a guilty wife?",
+    "Take the advantage of this absence, to entertain yourself with this recreation, and leave your children to the care of Fanny."
+   ],
+   "mentions": [
+    "Being",
+    "Chaillot",
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar"
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 143",
+   "people": [],
+   "words": 2200,
+   "passages": [
+    "What you wrote to Eloisa concerning the picture, has served more than any thing to explain the mystery, and I find that they are always sincere, even in contradicting themselves continually.",
+    "It is true she is very like that person, and often puts him in mind of her.",
+    "Though I have not entered into these explanations with Eloisa, I do not desire you to keep them secret from her."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [],
+   "words": 776,
+   "passages": [
+    "Mr. Wolmar set out yesterday for Etange, and you can scarce conceive in what a melancholy state his departure has left me.",
+    "But this is the hour of recreation, Mrs. Wolmar is come out of the nursery to walk with her children, she has just told me as much."
+   ],
+   "mentions": [
+    "Mr. Wolmar",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 145,
+   "label": "Chapter 145",
+   "people": [],
+   "words": 83,
+   "passages": [
+    "Call on Mrs. Orbe in your way back; she will tell you what has passed during your absence; I had rather you should learn it from her than from me."
+   ],
+   "mentions": [
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 146,
+   "label": "Chapter 146",
+   "people": [],
+   "words": 3222,
+   "passages": [
+    "At length, by dint of labour, we reached Meillerie; and after having struggled above an hour within ten paces of the shore, we at last compassed our landing.",
+    "You know, that when I was banished from Valais, I came, about ten years ago, to Meillerie, to wait for leave to return.",
+    "When I was tolerably composed, I returned to Eloisa, and took her by the hand again."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [],
+   "words": 1481,
+   "passages": [
+    "All the pleasures and pains, of which a susceptible mind is capable, you have felt; all that a man can see, you have seen.",
+    "Will you never, like Eloisa, court virtue of your own accord?",
+    "Believe me, were Eloisa as weak as you, the very first opportunity would debase you into an infamous adulterer."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 148,
+   "label": "Chapter 148",
+   "people": [],
+   "words": 12684,
+   "passages": [
+    "Yes, my Lord, I can with transport assure you, the affair of Meillerie was the crisis of my folly and misfortunes.",
+    "Thus Gustin, my gardener, from seeing some of my works, must needs learn to draw.",
+    "You are ruining yourselves, said I to Mr. and Mrs. Wolmar; it is impossible so moderate a revenue can supply so much expense."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar",
+    "Swiss"
    ]
   },
   {
@@ -495,6 +2372,51 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 11898,
+   "passages": [
+    "Mrs. Wolmar was at work on some embroidery near the window opposite the children, and her husband and I were still sitting at the tea-table, reading the Gazette, to which she gave but little attention.",
+    "He then engaged Eloisa to explain her method of education; which, after a short pause, she did in the following manner.",
+    "The reason is, said she, that I would have them some time or other believe it: I would have them be Christians."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 150",
+   "people": [],
+   "words": 549,
+   "passages": [
+    "For again, I say, if happiness and peace dwell not in Eloisa’s mind, I know not where they will find an asylum on earth.",
+    "As we are very sanguine, however; we may probably raise difficulties which the best generals would not be able to surmount, and at length oblige the French to fight us."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 151,
+   "label": "Chapter 151",
+   "people": [],
+   "words": 3731,
+   "passages": [
+    "But if it was improper for me to follow you to the army, you should at least have left me in London; that would have displeased me less than your sending me hither.",
+    "They have been married now almost eight years, during which time Mrs. Orbe only has been in the secret; nor probably would she of herself ever have discovered it.",
+    "We were in the heat of our dispute when I perceived Eloisa had left us."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
    ]
   },
   {
@@ -515,6 +2437,19 @@
      "from": 138,
      "from_label": "Chapter 138"
     }
+   ],
+   "words": 2136,
+   "passages": [
+    "Mr. Wolmar came out to meet her, but she was in too much hurry to speak to him.",
+    "No body even thought of the saloon of Apollo; there was no occasion for thinking of it when every place gave equal pleasure.",
+    "After supper, I play’d off the fireworks I brought from China, which had a pretty effect."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
    ]
   },
   {
@@ -528,6 +2463,65 @@
      "from": 89,
      "from_label": "Chapter 89"
     }
+   ],
+   "words": 3585,
+   "passages": [
+    "The Parisians, who imagine they go into the country, mistake the thing; they carry Paris along with them.",
+    "And then he calls out, as we go out of doors; here, Clara, Clara! provide a good supper for your master; I am going to get him an appetite.",
+    "They are no longer such as I need suppress, even in the presence of the sagacious Wolmar."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 154",
+   "people": [],
+   "words": 904,
+   "passages": [
+    "It was necessary for me to be absent from you and Eloisa, to know what I should be without your support.",
+    "My dear Wolmar, I retain all your lessons in my heart; but, to make them useful, why don’t I possess your sagacity?"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 155,
+   "label": "Chapter 155",
+   "people": [],
+   "words": 2843,
+   "passages": [
+    "My Lord B——, taking me to task for my past follies, laid before me no very agreeable picture; and I knew by the just severity with which he censured my foibles, that he was little afraid of imitating them.",
+    "Upon which, methought, she addressed me in a faint voice, and said, Friend, be composed, the awful veil that is spread over me, is too sacred to be removed.",
+    "The rattling of the chaise upon the pavement, however, at length awoke me out of my lethargy; I looked up, and to my great surprise, found we were returned to Clarens."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 156,
+   "label": "Chapter 156",
+   "people": [],
+   "words": 826,
+   "passages": [
+    "They all were pleased that you had happily passed the Alps; for my part, I had no pleasure in reflecting that the Alps were between us.",
+    "It appears by a letter of Lord B——’s to Mr. Wolmar, that he thinks seriously of coming to settle with us."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -541,6 +2535,14 @@
      "from": 152,
      "from_label": "Chapter 152"
     }
+   ],
+   "words": 389,
+   "passages": [
+    "As I write to Lord B——, and explain myself so fully with respect to you, I have hardly any thing more to say at present than to refer you to his letter."
+   ],
+   "mentions": [
+    "Mr. Wolmar",
+    "Mrs. Wolmar"
    ]
   },
   {
@@ -554,6 +2556,16 @@
      "from": 158,
      "from_label": "Chapter 158"
     }
+   ],
+   "words": 1352,
+   "passages": [
+    "His heart, exhausted by so many trials, was left in a state of weakness of which she has taken the advantage.",
+    "But what shall I do! how shall I behave myself? you know his impetuosity of temper.",
+    "You have often told me, that the inferior passions are not easily converted from their pursuit; but that the superior ones may be armed against themselves."
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -574,6 +2586,86 @@
      "from": 159,
      "from_label": "Chapter 159"
     }
+   ],
+   "words": 4524,
+   "passages": [
+    "What they are to be, my husband has not told me; but he expects that St. Preux will stay with us.",
+    "You consider in the opinion of Chaillot; who, because of your vivacity of disposition; judged you to be little susceptible of heart; but a heart like yours was beyond her talents to penetrate.",
+    "While I was writing this letter, Miss Harriot truly must give herself the air of writing to her mamma too."
+   ],
+   "mentions": [
+    "Chaillot",
+    "Clara",
+    "Eloisa",
+    "Harriot",
+    "Laura",
+    "Love",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [],
+   "words": 386,
+   "passages": [
+    "Indeed, mamma, I don’t know how it is; but, since our good friend has left us, we are all scattered about strangely."
+   ],
+   "mentions": [
+    "Frenchwoman",
+    "Harriot"
+   ]
+  },
+  {
+   "chapter": 161,
+   "label": "Chapter 161",
+   "people": [],
+   "words": 577,
+   "passages": [
+    "Can you conceive the intrepid Lord B—— would stand to see his countrymen run away, or that he would have joined them in their flight?",
+    "Was not yesterday the day for the courier to come from Italy?"
+   ],
+   "mentions": [
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [],
+   "words": 5071,
+   "passages": [
+    "Shall Eloisa Wolmar receive Lauretta Pisana into her house! permit her to live with her! think of it, child, again.",
+    "This was one evening when he played with us that simple and affecting duo of Leo’s Vado a morir ben mio .",
+    "There is that of Harriot, I can assure you, even exceeds your own; nor have either you or I, in all our lives, ever wrote any thing so pretty."
+   ],
+   "mentions": [
+    "Chaillot",
+    "Eloisa",
+    "Frenchwoman",
+    "Harriot",
+    "Laura",
+    "Mrs. Orbe",
+    "Mrs. Wolmar",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [],
+   "words": 3040,
+   "passages": [
+    "After some time, however, I began to be more uneasy on account of St. Preux, as he did not appear to act the part he had undertaken with that zeal I expected.",
+    "For, though I was ignorant of the bottom of their intrigue, I saw the heart of Laura was still the same; and that proof of her affection endeared her to me the more.",
+    "Fix on whatever place of residence you please, Clarens, Oxford, London, Paris, or Rome; it is equal to me, so we but live together."
+   ],
+   "mentions": [
+    "Laura",
+    "Love",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -587,6 +2679,15 @@
      "from": 164,
      "from_label": "Chapter 164"
     }
+   ],
+   "words": 776,
+   "passages": [
+    "Not but that, in spite of this assurance, I still entertained some doubts of the event; and, if my suspicions had been disappointed, I would never have seen St. Preux again.",
+    "Our sprightly cousin has been for these eight or ten days past at Geneva, with her relations, on family affairs: but we daily expect her return."
+   ],
+   "mentions": [
+    "Clara",
+    "Laura"
    ]
   },
   {
@@ -600,6 +2701,52 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 2741,
+   "passages": [
+    "For my part, I perceive that, if I had been born in this, I should have had truly a Roman soul.",
+    "Instead of writing like Frenchmen, as they speak, they, on the contrary, speak as they write.",
+    "For my part, I know not what they may be abroad, but at home they are an agreeable people: and I know but one way to quit Geneva without regret."
+   ],
+   "mentions": [
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 166,
+   "label": "Chapter 166",
+   "people": [],
+   "words": 4513,
+   "passages": [
+    "How delightful are my sensations in beginning this letter! it is the first time in my life that I ever wrote to you without fear or shame!",
+    "O St. Preux! to her I transfer that ancient debt.",
+    "She is as capable of love as Eloisa, and should be loved in the same degree."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 167,
+   "label": "Chapter 167",
+   "people": [],
+   "words": 5527,
+   "passages": [
+    "From Eloisa! a letter from her after seven years silence! yes it is her writing.",
+    "When the formidable Eloisa pursues me, I fly for refuge to Mrs. Wolmar, and I am secure.",
+    "Read over again, now and then, the letter which Lord B——, wrote to you last year, on the subject of your husband; you will find in it some good advice that may be of service to you in many respects."
+   ],
+   "mentions": [
+    "Being",
+    "Clara",
+    "Eloisa",
+    "Geneva",
+    "Love",
+    "Mrs. Wolmar"
    ]
   },
   {
@@ -613,6 +2760,49 @@
      "from": 168,
      "from_label": "Chapter 168"
     }
+   ],
+   "words": 6361,
+   "passages": [
+    "As to Mr. Wolmar’s having no fears, it was not his place to fear, but yours.",
+    "My turn to be heard must come at last; for you as with your friends in a dispute, as with your adversaries at chess; you defend yourself by attacking them.",
+    "The God I serve is a merciful Being; a Father, whose goodness only affects me, and surpasses all his other attributes."
+   ],
+   "mentions": [
+    "Being",
+    "Eloisa",
+    "Fanny",
+    "Geneva",
+    "Mr. Wolmar",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [],
+   "words": 497,
+   "passages": [
+    "The baron, who was going into Savoy to spend some days at the castle of Blonay, went away after dinner.",
+    "The moment she came to herself, she enquired eagerly after the child——heavens! with what transport did she embrace him!"
+   ],
+   "mentions": [
+    "Claud Anet",
+    "Fanny",
+    "Harriot",
+    "Mrs. Orbe"
+   ]
+  },
+  {
+   "chapter": 170,
+   "label": "Chapter 170",
+   "people": [],
+   "words": 56,
+   "passages": [
+    "Letter CLX. From Mrs. Orbe. Imprudent, unfortunate man! unhappy dreamer! you will now indeed never see her more——the veil——Eloisa is no more.——…"
+   ],
+   "mentions": [
+    "Eloisa",
+    "Mrs. Orbe"
    ]
   },
   {
@@ -633,6 +2823,42 @@
      "from": 171,
      "from_label": "Chapter 171"
     }
+   ],
+   "words": 16294,
+   "passages": [
+    "This sight threw poor Mrs. Orbe into such an agony of grief, that I began to be afraid for her senses.",
+    "Madam, continued he, turning to Eloisa and approaching her bed, I thought to have instructed you, but have myself been instructed.",
+    "Then turning to me, she said, I shall have no need to recommend Claud Anet to your protection."
+   ],
+   "mentions": [
+    "Being",
+    "Christianity",
+    "Clara",
+    "Claud Anet",
+    "Eloisa",
+    "Fanny",
+    "Geneva",
+    "Harriot",
+    "Mr. Orbe",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Mrs. Wolmar"
+   ]
+  },
+  {
+   "chapter": 172,
+   "label": "Chapter 172",
+   "people": [],
+   "words": 1288,
+   "passages": [
+    "Come and join her family, in the midst of whom Eloisa’s heart will still be found.",
+    "Think there remains for you another Eloisa, and forget not what you owe her.",
+    "In the most fatiguing moments of such employment, reflect that they are the children of Eloisa, and every thing will be easy."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Mr. Wolmar"
    ]
   },
   {
@@ -681,6 +2907,22 @@
      "from": 173,
      "from_label": "Chapter 173"
     }
+   ],
+   "words": 5409,
+   "passages": [
+    "Come then, dear and respectable friends, come and rejoin all that is left of Eloisa.",
+    "After having lived, said he, sixty years with honour, I left my house this morning, a Roman knight, but shall return to it this evening an infamous stage-player.",
+    "One would imagine that nature was different in France, from what it is in any other part of the world, they take so much pains to disfigure her."
+   ],
+   "mentions": [
+    "Clara",
+    "Eloisa",
+    "Geneva",
+    "Marini",
+    "Mr. Wolmar",
+    "Mrs. Orbe",
+    "Plato",
+    "Swiss"
    ]
   }
  ]

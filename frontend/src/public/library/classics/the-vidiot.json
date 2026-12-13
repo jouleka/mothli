@@ -1,7 +1,7 @@
 {
  "slug": "the-vidiot",
  "rank": 72,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 78057,
  "title": "The Vidiot",
  "author": "Ib Melchior",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3263,
+   "passages": [
+    "If he could have everything set up when George returned the director was bound to send a note of commendation to Barnes, the big brass in the front office.",
+    "For a split second Don’s world stood still.",
+    "“Hello, Don,” said Barnes seriously, “sit down.”"
    ]
   }
  ]

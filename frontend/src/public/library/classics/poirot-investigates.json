@@ -1,7 +1,7 @@
 {
  "slug": "poirot-investigates",
  "rank": 43,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 61262,
  "title": "Poirot Investigates",
  "author": "Agatha Christie",
@@ -147,6 +147,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 7331,
+   "passages": [
+    "“What is, mon ami ?” asked Poirot placidly, from the depths of his comfortable chair.",
+    "It is true that they came by post, but there is a curious perfume impregnating them—something in the nature of joss-stick—that at once suggested the East to me.",
+    "He listened for some moments, then with a brief “ Bien, j’y serai ” he rang off, and turned to me."
    ]
   },
   {
@@ -206,6 +212,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4456,
+   "passages": [
+    "“I understand that he had had considerable losses of late,” said Poirot, watching the doctor narrowly.",
+    "Mrs. Maltravers almost staggered where she stood, and her face blanched noticeably.",
+    "She thought of it too, I am sure, for a minute later, she caught Poirot’s arm with a scream."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -249,6 +265,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4727,
+   "passages": [
+    "Finally the floor was left to Mrs. Robinson, a charming little bride who was there with her husband.",
+    "In the afternoon, Poirot left the front door ajar, and summoned me hastily as a bang reverberated from somewhere below.",
+    "“My dear sir——” The door was opened again, the man, clad in a dressing-gown and slippers, stepped forward to pacify Poirot with an uneasy glance round."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Inspector Japp",
+    "Monsieur Poirot",
+    "Mr. Poirot"
    ]
   },
   {
@@ -315,6 +343,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4501,
+   "passages": [
+    "Hunter’s Lodge is looked after by a housekeeper who is quite capable of doing all we need when we run down for an occasional week-end.",
+    "They came back with me, and the constable he stayed all night, and this morning the police gentleman from London arrived.",
+    "She came to me from Mrs. Selbourne’s Agency in Mount Street—a very well-known place."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Inspector Japp",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -375,6 +414,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3332,
+   "passages": [
+    "“I am afraid it is a big problem I have brought you to-day, Monsieur Poirot,” said the girl, giving me a pleasant bow as she seated herself.",
+    "“Curious,” said Poirot, his eyes beginning to flicker with the green light I knew so well.",
+    "Tuesday saw us speeding to Liverpool in a first-class carriage of the L. & N.W.R."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Monsieur Poirot",
+    "Mr. Poirot"
    ]
   },
   {
@@ -466,6 +516,17 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5066,
+   "passages": [
+    "In fact I never knew of his existence till I read of his death in the paper, I do not think he and Mr. Bleibner can have been at all intimate.",
+    "“Monsieur Poirot and Captain Hastings have arrived, Sir Guy,” said Tosswill.",
+    "The floor was left to Dr. Tosswill, who discoursed at length upon Egyptian antiquities."
+   ],
+   "mentions": [
+    "Captain Black",
+    "Captain Hastings",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -486,6 +547,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5004,
+   "passages": [
+    "Saturday evening saw us dining at the Grand Metropolitan in the midst of a gay throng.",
+    "Célestine sat down, and then, at a sign from Poirot, rose, passed into the adjoining room, took up an object from the chest of drawers, and returned.",
+    "“Just wonderful, I call it!” said Mrs. Opalsen, smiling all over her fat face."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Inspector Japp",
+    "Mr. Poirot"
    ]
   },
   {
@@ -584,6 +656,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 6402,
+   "passages": [
+    "“I was asking you what you thought of this attempt to assassinate MacAdam?” “ Enfantillage! ” replied Poirot promptly.",
+    "Did O’Murphy take that turning of his own accord, or was it Daniels who told him to do so?",
+    "The Scotland Yard man was obviously contemptuous, Major Norman was bored and impatient, and I myself found the time pass with wearisome slowness."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "John",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -642,6 +725,17 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4981,
+   "passages": [
+    "On Saturday last he had walked out of his house, and had never been seen since.",
+    "Nevertheless, he has been able once or twice to score a coup off Davenheim in the market, though it seems they seldom or never actually met.",
+    "In his left hand was a paper; in his right was Poirot’s telegram, which he banged down on the table in front of my friend."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Inspector Japp",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -686,6 +780,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3767,
+   "passages": [
+    "Mr. Graves—that’s Count Foscatini’s man—went out about half an hour ago, and he said nothing.",
+    "They were Italians, and the elder of the two, a man of about forty, gave his name as Signor Ascanio.",
+    "After bowing his guest out, Poirot returned to his arm-chair and smiled at me."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Inspector Japp",
+    "John",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -730,6 +836,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3233,
+   "passages": [
+    "“My business is of a somewhat unusual nature, Monsieur Poirot,” she began, after she had accepted a chair.",
+    "“Yes, their name is Baker.” • • • • • • • The following morning saw us started on the hunt proper.",
+    "Our informant was a man called Coghan, a big, gaunt man with a grizzled moustache."
+   ],
+   "mentions": [
+    "Captain Hastings",
+    "Monsieur Poirot"
    ]
   }
  ]

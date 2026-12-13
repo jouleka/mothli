@@ -1,7 +1,7 @@
 {
  "slug": "myths-and-legends-of-ancient-greece-and-rome",
  "rank": 178,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 22381,
  "title": "Myths and Legends of Ancient Greece and Rome",
  "author": "E. M. Berens",
@@ -149,6 +149,12 @@
      "from": 1,
      "from_label": "Part I"
     }
+   ],
+   "words": 60140,
+   "passages": [
+    "Their blood, a bright ethereal fluid called Ichor, never engendered disease, and, when shed, had the power of producing new life.",
+    "At length he reached the southern side of the rocky heights of Parnassus, beneath which lay the harbour of Crissa.",
+    "Their sacrifices consisted of black sheep and a libation composed of a mixture of honey and water, called Nephalia."
    ]
   },
   {
@@ -269,6 +275,30 @@
      "from": 1,
      "from_label": "Part I"
     }
+   ],
+   "words": 45707,
+   "passages": [
+    "Scarcely had Cadmus left the sacred fane, when he observed a heifer who bore no marks of servitude on her neck, walking slowly in front of him.",
+    "On approaching the lake, Heracles observed great numbers of them; and, while hesitating how to commence the attack, he suddenly felt a hand on his shoulder.",
+    "As we have already seen, he gave his decision in favour of Aphrodite; thus creating for himself two implacable enemies, for Hera and Athene never forgave the slight."
+   ],
+   "mentions": [
+    "Achilles",
+    "Aphrodite",
+    "Apollo",
+    "Artemis",
+    "Athens",
+    "Aïdes",
+    "Dionysus",
+    "Greeks",
+    "Hera",
+    "Heracles",
+    "Hermes",
+    "Olympus",
+    "Page",
+    "Poseidon",
+    "Troy",
+    "Zeus"
    ]
   }
  ]

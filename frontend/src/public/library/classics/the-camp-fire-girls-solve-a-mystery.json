@@ -1,7 +1,7 @@
 {
  "slug": "the-camp-fire-girls-solve-a-mystery",
  "rank": 240,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 38983,
  "title": "The Camp Fire Girls Solve a Mystery; Or, The Christmas Adventure at Carver House",
  "author": "Hildegard G. Frey",
@@ -53,6 +53,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2862,
+   "passages": [
+    "The expectant smile faded from Katherine’s face and in its place there came a look of puzzled wonder.",
+    "The thought of supper made Katherine suddenly realize that she was ravenously hungry.",
+    "Somehow the thought of hunger, and the idea of food, commonplace, familiar victuals which it connoted, dissipated the supernatural atmosphere of the place, and Katherine shook off her terror."
    ]
   },
   {
@@ -117,6 +123,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "There was an open transom over the door before which Katherine stood and she perceived that the voice came through this.",
+    "“And now, if you’ll tell me where things are I’ll prepare your Majesty’s supper,” she said playfully.",
+    "Aunt Aggie makes shirts, but her eyes gave out this week and she couldn’t do anything, so there wasn’t any pay."
+   ],
+   "mentions": [
+    "Katherine"
    ]
   },
   {
@@ -167,6 +182,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2152,
+   "passages": [
+    "The romantic way in which Katherine had found her appealed to their imaginations and added to their interest in her.",
+    "“Wherever the Winnebagos come there’s sure to be something doing,” said the captain.",
+    "The Winnebagos trooped in and looked curiously about them at the queer old desks and tables and cabinets that stood about."
+   ],
+   "mentions": [
+    "Katherine",
+    "Nyoda",
+    "Princess Sylvia"
    ]
   },
   {
@@ -180,6 +206,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1899,
+   "passages": [
+    "It’s a good thing you got curious about this room, Sahwah dear; I’m afraid I wouldn’t have thought of opening it until spring.",
+    "Nyoda said he was grieving for Uncle Jasper; Sherry said it was the goat he was mourning for.",
+    "“Please try to remember!” said Nyoda, trying hard to hold on to her patience, but morally certain that Hercules was trying to sidestep her questions."
+   ],
+   "mentions": [
+    "Justice",
+    "Katherine",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Uncle Jasper"
    ]
   },
   {
@@ -200,6 +242,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1870,
+   "passages": [
+    "“I can’t imagine,” said Nyoda, thoroughly mystified.",
+    "“You sound like Lady Imogen, in ‘The Lost Heiress,’” said Katherine derisively.",
+    "But from the date of its publishing, Uncle Jasper must have been a very young man when he wrote it, probably before the ancient history spider bit him."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Hinpoha",
+    "Katherine",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Uncle Jasper"
    ]
   },
   {
@@ -234,6 +292,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2643,
+   "passages": [
+    "He is a new boy in town and his name is Sydney Phillips, but he wants to be called Tad.",
+    "“What a beautiful idea!” said Hinpoha, carried away completely by the great love of Jasper Carver for his friend, so simply expressed in his diary.",
+    "“I wonder what Tad and Sylvia did after they were married,” said Hinpoha, with romantic curiosity."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Hinpoha",
+    "Katherine",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Uncle Jasper"
    ]
   },
   {
@@ -268,6 +342,26 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3446,
+   "passages": [
+    "Looking up they saw Justice Dalrymple leaning over the banisters at the head of the stairs.",
+    "The rest of the “team” came in then, Sahwah and Gladys and Hinpoha, all three arm in arm, and Migwan behind them, pushing Sylvia in her rolling chair.",
+    "“But the front door stood open when I came up on the porch,” said Katherine."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Uncle Jasper"
    ]
   },
   {
@@ -281,6 +375,51 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2540,
+   "passages": [
+    "Justice and Slim were in the upper hall when she came up, just in the act of coming down.",
+    "“He must have come in through one of the upstairs windows after all,” said Nyoda.",
+    "The loose, flapping felt slippers which Hercules invariably wore, bursting out on all sides, would have left a mark twice the size of the mysterious footprints."
+   ],
+   "mentions": [
+    "Gladys",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Nyoda",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Uncle Jasper",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1412,
+   "passages": [
+    "Sahwah snorted and returned to the search, which was now centered in Uncle Jasper’s study.",
+    "“You are going to do things like other girls!” said Hinpoha in the tone of one who knows a delightful secret.",
+    "The stream of vinegar was diverted into a nearby drain, and Slim told his tale of woe."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Gladys",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Uncle Jasper",
+    "Winnebagos"
    ]
   },
   {
@@ -294,6 +433,135 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5266,
+   "passages": [
+    "Sylvia had not been able to conceal her rapture for a minute after Hinpoha had told her the news the day before.",
+    "“Maybe the burglar discovered the other end of the passage himself, by accident, just as we did this end,” said Slim.",
+    "“Let’s go on into the cellar proper and up into the house,” said the Captain, eager to continue his exploration."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Gladys",
+    "Hercules",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Mrs. Deane",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Tad",
+    "Uncle Jasper",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 775,
+   "passages": [
+    "“It must have been a ghost that unlatched the door, after all,” said Justice.",
+    "She heated the coffee and motioned Hercules to a seat at the kitchen table, but he took the steaming cup and edged toward the door."
+   ],
+   "mentions": [
+    "Hercules",
+    "Justice",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sherry"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1455,
+   "passages": [
+    "Stunned by the unexpected verdict the Winnebagos stood mutely about Sylvia in anguished sympathy.",
+    "Going into Hinpoha’s room she found her lying face downward on the bed in an agony of remorse, her red curls tumbled about her shoulders.",
+    "Her tone was gentle, and her hand stroked the dishevelled red curls as she spoke; but what she said pierced Hinpoha’s heart like a knife."
+   ],
+   "mentions": [
+    "Aunt Aggie",
+    "Hinpoha",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2488,
+   "passages": [
+    "And that reminds me, I must go and bring out my old Navajo blanket for—” “Goodness!” she said, stopping herself just in time, “I almost told who is going to wear it.",
+    "There stood Slim before a mirror, hopelessly entangled in a sheet which he was trying to drape around himself.",
+    "The Princess called on Punch and Judy to do their stunt over and over again until they were too hoarse to utter another sound."
+   ],
+   "mentions": [
+    "Gladys",
+    "Hercules",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sherry",
+    "Slim",
+    "Uncle Jasper",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 527,
+   "passages": [
+    "“What’s the matter?” asked Nyoda in alarm, seeing her pale face and staring eyes.",
+    "“Did he fly away?” asked Sherry in perplexity."
+   ],
+   "mentions": [
+    "Hercules",
+    "Justice",
+    "Migwan",
+    "Nyoda",
+    "Sherry"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1916,
+   "passages": [
+    "“But you said you didn’t know anything about a secret passage,” said Nyoda, in surprise.",
+    "He left dem footprints on de stairs, Mis’ ’Lizbeth; it ain’t blood; it’s paint.",
+    "Den all of a sudden out come Missy Camphor Girl and sees me and screeches dat she jest left me inside."
+   ],
+   "mentions": [
+    "Hercules",
+    "Jasper",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sherry",
+    "Slim",
+    "Tad",
+    "Uncle Jasper"
    ]
   },
   {
@@ -323,6 +591,54 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1742,
+   "passages": [
+    "Nyoda turned Hercules over to Sherry and Justice and gave Sylvia her whole attention.",
+    "The doctor left the Post, a broken-down, ruined man, and died of yellow fever in Cuba not long after.",
+    "“We must bring him back!” said Nyoda, and ran out to the barn to Sherry with the letter in her hand."
+   ],
+   "mentions": [
+    "Hercules",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Tad",
+    "Uncle Jasper",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1862,
+   "passages": [
+    "“Is it going to be pneumonia?” asked Katherine steadily, her eyes searching Nyoda’s face.",
+    "“They’ve had plenty of chance by this time to get down on board the boat,” returned Sahwah, getting up from her chair and pacing restlessly up and down the room.",
+    "He perched the cap rakishly on top of Slim’s head and stood off a little distance to eye the effect critically."
+   ],
+   "mentions": [
+    "Dr. Phillips",
+    "Gladys",
+    "Hercules",
+    "Hinpoha",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Winnebagos"
    ]
   },
   {
@@ -350,6 +666,107 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3248,
+   "passages": [
+    "“I’ll go,” said Katherine readily, her spirits rising at this prospect of action.",
+    "“Remember the mixtures we used to cook up in the House of the Open Door?” she asked, turning to Katherine.",
+    "“Aren’t you going to play any of your own compositions?” asked Katherine, when Veronica had finished talking about the Nágár cycle."
+   ],
+   "mentions": [
+    "Gladys",
+    "Hinpoha",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Mrs. Deane",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sahwah",
+    "Sherry",
+    "Slim",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 5397,
+   "passages": [
+    "The clock which had wakened her so rudely was in the steeple just above her and Katherine gave a gasp of dismay when she saw the time.",
+    "She hastened toward it, but her heart turned to water within her when she saw that the lettering on the window pane was Chinese.",
+    "“One went over my hat and the other over the tail of my coat,” replied Katherine cheerfully."
+   ],
+   "mentions": [
+    "Dr. Phillips",
+    "Hercules",
+    "Katherine",
+    "Mrs. Lehar",
+    "Nyoda",
+    "Sahwah",
+    "Sherry",
+    "Tad",
+    "Veronica"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1060,
+   "passages": [
+    "Hercules, trying to tell the story all at once, became utterly incoherent in his excitement, and Sherry saw that he would have to step in.",
+    "The tale of Katherine’s adventure, with its astonishing ending, left them all staring and breathless.",
+    "The Winnebagos looked at Dr. Phillips with a surprise which it was difficult to conceal."
+   ],
+   "mentions": [
+    "Dr. Phillips",
+    "Hercules",
+    "Hinpoha",
+    "Jasper",
+    "Justice",
+    "Katherine",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sherry",
+    "Slim",
+    "Tad",
+    "Uncle Jasper",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 590,
+   "passages": [
+    "For a moment Sylvia sat as if turned to stone; then with a cry of unbelieving ecstasy, she clasped the picture of Sylvia Warrington to her heart.",
+    "“His Majesty, the King,” said Nyoda, throwing open the door with a dramatic flourish."
+   ],
+   "mentions": [
+    "Dr. Phillips",
+    "Hinpoha",
+    "Migwan",
+    "Nyoda",
+    "Princess Sylvia",
+    "Sherry",
+    "Winnebagos"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 54,
+   "passages": [
+    "proposed Katherine, raising on high her glass of fruit punch. New Year’s dinner was over, and they all stood in their places…"
+   ],
+   "mentions": [
+    "Katherine",
+    "Winnebagos"
    ]
   }
  ]

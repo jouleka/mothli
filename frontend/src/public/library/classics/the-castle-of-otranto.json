@@ -1,7 +1,7 @@
 {
  "slug": "the-castle-of-otranto",
  "rank": 188,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 696,
  "title": "The Castle of Otranto",
  "author": "Horace Walpole",
@@ -99,6 +99,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 7808,
+   "passages": [
+    "Manfred, Prince of Otranto, had one son and one daughter: the latter, a most beautiful virgin, aged eighteen, was called Matilda.",
+    "The Prince, collecting courage from this delay, would have forcibly burst open the door with his foot, but found that it resisted his utmost efforts.",
+    "“Providence should have gone a little farther, and have placed thee out of the reach of my resentment,” said Manfred."
    ]
   },
   {
@@ -142,6 +148,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 7479,
+   "passages": [
+    "She waited anxiously for the return of Bianca, a young damsel that attended her, whom she had sent to learn what was become of Isabella.",
+    "She was going to open the casement, when they heard the bell ring at the postern-gate of the castle, which is on the right hand of the tower, where Matilda lay.",
+    "With this unhappy policy, he answered in a manner to confirm Manfred in the belief of some connection between Isabella and the youth."
+   ],
+   "mentions": [
+    "Conrad",
+    "Lady Isabella",
+    "Manfred",
+    "Matilda",
+    "Princess Hippolita"
    ]
   },
   {
@@ -215,6 +234,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 7115,
+   "passages": [
+    "“I thought,” replied the Friar, “your Highness would excuse my thanking you first in this tribute of my heart.”",
+    "Why dost thou neglect thy own safety, and waste a thought on a wretch like Theodore?",
+    "“What!” said Theodore, “was it another, and not thy lovely self that I assisted to find the subterraneous passage?”"
+   ],
+   "mentions": [
+    "Conrad",
+    "Father Jerome",
+    "Friar",
+    "Lady Isabella",
+    "Manfred",
+    "Matilda",
+    "Princess Hippolita",
+    "Theodore"
    ]
   },
   {
@@ -242,6 +277,24 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6415,
+   "passages": [
+    "The surgeons soon came to acquaint Hippolita that none of the Marquis’s wounds were dangerous; and that he was desirous of seeing his daughter and the Princesses.",
+    "This attitude, so correspondent to what she felt herself, revived Isabella’s suspicions, and destroyed the confidence she had purposed to place in her friend.",
+    "“I will go to the convent,” said Hippolita, “and order new masses to be said for a deliverance from these calamities.”"
+   ],
+   "mentions": [
+    "Bianca",
+    "Father Jerome",
+    "Friar",
+    "Lady Isabella",
+    "Lord Frederic",
+    "Manfred",
+    "Matilda",
+    "Nicholas",
+    "Princes",
+    "Theodore"
    ]
   },
   {
@@ -269,6 +322,29 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5749,
+   "passages": [
+    "Dismissing Hippolita to her apartment, he repaired to that of the Marquis; but crossing the great hall through which he was to pass he met Bianca.",
+    "The Marquis was about to return, when the figure, rising, stood some moments fixed in meditation, without regarding him.",
+    "Ordering the litter to stop, as soon as Hippolita was brought to herself, she asked for her father."
+   ],
+   "mentions": [
+    "Bianca",
+    "Conrad",
+    "Diego",
+    "Father Jerome",
+    "Friar",
+    "Jaquez",
+    "Lady Hippolita",
+    "Lady Isabella",
+    "Lord Frederic",
+    "Manfred",
+    "Marquis",
+    "Matilda",
+    "Nicholas",
+    "Princess Hippolita",
+    "Theodore"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "cursed-be-the-treasure",
  "rank": 270,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75790,
  "title": "Cursed Be the Treasure",
  "author": "H. B. Drake",
@@ -41,6 +41,28 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 3753,
+   "passages": [
+    "It was indeed part of our game, for our hide-and-seek was no garden affair; we needed the whole of England for our playground.",
+    "\"Time to dress, Tommy,\" he said, helping me pull on my stockings, which were almost toasted by the fire and felt comfortingly warm.",
+    "For you see, Tommy, he could hear the voices calling to him; and if he shut his ears against them, there were terrible curses screaming inside his head, for he knew he had left them there to die."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 2234,
+   "passages": [
+    "But I thought he watched her all the while, and took due note of her peering and prying.",
+    "Foiled again, I thought, as she crouched back into her place; and my father hissed between his teeth, and made a sudden grab at something in the fire.",
+    "Then he seized me by the hand and danced me round repeating excitedly, \"We're free, Tommy, we're free!\""
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter III",
    "people": [
@@ -53,6 +75,65 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3147,
+   "passages": [
+    "Except when we returned to the Dolphin Inn.",
+    "But once in my ramblings I came face to face with old Dirk Stormaway, whom I had always taken to be the chief of the mysterious band.",
+    "In my belt I carried a wooden knife which I had whittled myself, and this I drew and rushed in on Dirk to show that my boast was no idle one."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2319,
+   "passages": [
+    "This cave I named the Dragon's Mouth because blocking the opening was one huge rock like the tongue of some colossal monster thrust out through its jaws.",
+    "Particularly the few short tunnels that gave on to a sandy bay to the east of Ebb-Tide Pool.",
+    "To tell the truth I felt rather stupid and asleep, and for the life of me couldn't bring myself to try Dirk's trick."
+   ],
+   "mentions": [
+    "Dirk Stormaway"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1557,
+   "passages": [
+    "And then my father set his lantern in a niche high up in the wall, and said, \"Well, what do you make of it, Tommy?\"",
+    "\"Ha!\" he exclaimed, \"you're very cute, Tommy.\"",
+    "\"Heigh, Tommy, what?\" he answered quickly, and was at my side."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 5006,
+   "passages": [
+    "More ominously sounded the grating whisper of one harsh voice, \"The King's Man, freeze un!\" and again I heard the same voice muttering, \"Spy!\"",
+    "It was clear to me that he was suspected of being a King's Man and spying on the smugglers to betray them.",
+    "So swift a thing is thought that I had time to remember the talk in the cave about the King's Man."
+   ],
+   "mentions": [
+    "Dirk Stormaway"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2720,
+   "passages": [
+    "And it wasn't until we were installed at the Snow Man some days later that the answer came, and then in a strange manner.",
+    "And then a word or two told me it was Latin, but the meaning was quite dark to me, as my father hadn't so far succeeded in making much of a scholar of me.",
+    "My father started, but smiling humorously said, \"A little learning, Tommy ...\" but left the quotation unfinished."
+   ],
+   "mentions": [
+    "Dirk Stormaway"
    ]
   },
   {
@@ -66,6 +147,12 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2869,
+   "passages": [
+    "\"A ro—ving, a ro—ving, Since roving's been my ru—i—in, I'll go no more a ro—o—ving With you—fair—maid.\"",
+    "\"Dance to your daddy, My little laddy; Dance to your daddy, My little man.\"",
+    "And how was it Picardino had returned and carried me away?"
    ]
   },
   {
@@ -88,6 +175,52 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5380,
+   "passages": [
+    "\"How will it be, Tommy?\" asked my father, and for answer I tightened my grip of his hand and gave a glad sigh.",
+    "And looking at Worthing with the memory of these things in mind I felt a reluctant compunction at submitting him to such a trial.",
+    "It was in Worthing's room that I came to myself, and Worthing was throwing water on my brow."
+   ],
+   "mentions": [
+    "Picardino"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2990,
+   "passages": [
+    "For he took us right away from the life we knew, and we were afloat with a band of adventurers on the Spanish Main, with our schooner nosing out to El Dorado far across the sea.",
+    "So they called the roll to see who were missing; and Jack Priest mumbled a prayer and scattered a handful of dust upon them, and they were left by the wayside for the beasts and the birds.",
+    "Till at last before them rose the cliffs of England; but there were only the captain and the priest and one other left alive to see them."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2247,
+   "passages": [
+    "Something which wasn't of the earth we knew had caught us in its toils.",
+    "There were eyes looking at me, there were hands feeling for me; and the eyes and the hands were those of the old witch, Bite-in-the-Dark.",
+    "\"Come and help me, Tommy,\" he said; and I lent him what strength I had, but to no purpose."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2442,
+   "passages": [
+    "But I didn't mention Drift-Wood Cavern, though I told all I knew of Ebb-Tide Cave and the Smugglers' Tunnel, for these were open secrets now and lay exposed to all.",
+    "Again and again we came to the corner where Worthing had found me, but the wall continued to confront us, grim and unyielding, refusing to give up its secret.",
+    "But no signal came that day; and my thoughts were suddenly whipped back to the present and the actual by Worthing saying bitterly, \"So that's what you've been making of me!\""
+   ],
+   "mentions": [
+    "Staggers",
+    "Worthing Bright"
    ]
   },
   {
@@ -101,6 +234,30 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3966,
+   "passages": [
+    "He gripped my hand, and looking straight into my eyes said, \"Don't go, Tommy.\"",
+    "Still, I decided to examine the passage first, and holding out my lantern before me ventured into the dark, trying to remember by the plan Worthing had drawn up what turns and stairways to expect.",
+    "But perhaps the door was closed; and Abou might open the wardrobe at any minute."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1737,
+   "passages": [
+    "\"So you're Tommy, eh?\" repeated the man, whom somehow I immediately knew to be Abou's master; perhaps by his voice, but rather as I think because of a lurking shadow of uneasiness in his kindly grey eyes.",
+    "There was something, too, of that awful imbecile look I had seen that night on my father's face when he had told me the story of the Mad Captain.",
+    "But he put another question to me, watching me intently for the answer; \"And if you heard—heard me crying in the night, would you think it a ghost?\""
+   ],
+   "mentions": [
+    "Abou"
    ]
   },
   {
@@ -121,6 +278,16 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3046,
+   "passages": [
+    "At that he went, still chuckling a little to himself; and I started on my quest, little realizing the significance of that first step in the pursuit of Jenny.",
+    "The crazy wall still swayed beneath me, and Jenny crept out to the very last stone, which looked as though it might slip from under her at any moment.",
+    "Again I looked towards Sunset Towers; but the light had gone from the window."
+   ],
+   "mentions": [
+    "Abou",
+    "Dirk Stormaway"
    ]
   },
   {
@@ -141,6 +308,156 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3085,
+   "passages": [
+    "Still, interesting as I found all this, when once free of the class-room and out among the ruins with Jenny I didn't give much thought to what I had learnt.",
+    "But the knowledge that if I did so I should be saying good-bye to Sunset Towers for many a long day came as a check to my peevish anger.",
+    "He went straight to the Captain and said, \"Come, my master,\" in that smooth voice of his which fell like a charm on the terrible scene."
+   ],
+   "mentions": [
+    "Abou",
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2068,
+   "passages": [
+    "\"Are you going to leave me, Tommy?\" she said; and her voice was gentle enough now.",
+    "But Jenny had heard me return; and I heard my door opened, and her voice whispering to me through the dark, for I hadn't lit my candle: \"Tommy, did you find him?\"",
+    "Then some one called \"Hullo, Tommy!\" and I saw the faces of my schoolmates about me."
+   ],
+   "mentions": [
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3765,
+   "passages": [
+    "When Staggers brought me my first meal I did indeed ask him how many days there were to May-day, but he merely snarled at me, and kicked me where I lay with the chains about my wrists.",
+    "At the top was a door which yielded to my pressure, for Worthing had left it unlocked, though the key was in its place on the other side.",
+    "So I set to with a relish, while Jenny told me the story of the day's happenings."
+   ],
+   "mentions": [
+    "Abou",
+    "Jenny",
+    "Staggers",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3196,
+   "passages": [
+    "There I paused to say a last farewell, and Jenny stooping swiftly caught my cheeks between her little hands and kissed me with a passionate vigour, saying, \"You'll find him, Tommy?\"",
+    "Also I realized that during the day, supposing a day to have gone by, the wind had risen, for it had been serenely calm when I had left Sunset Towers.",
+    "And then the memory of the paralysing fear I had felt told me it must have been the witch, Bite-in-the-Dark."
+   ],
+   "mentions": [
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2750,
+   "passages": [
+    "For I was tired out with my captivity, first at Rancey Bridge and then in this vessel, and my spirit was broken.",
+    "\"That's him,\" I concluded, \"that's the King's Man; the officer who was waiting there for me.\"",
+    "\"'Twas at Ebb-Tide Cave by the Smuggler's Gate, At the dawn of a summer's day; And there those happy lovers met, All on the first of May.\""
+   ],
+   "mentions": [
+    "Dirk Stormaway"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2123,
+   "passages": [
+    "And then I sprang to my feet and gazed with a searching scrutiny at the waving figure, for it was none other than Worthing.",
+    "But what I saw was a little boat already threading the channel into Ebb-Tide Pool, bobbing like a see-saw on the backs of the rearing waves.",
+    "He reached the space and ran; and I knew that if he slipped as he climbed the slimy stones I should have him."
+   ],
+   "mentions": [
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3499,
+   "passages": [
+    "Not that I learnt much philosophy from him; rather it would seem that he tended to undo the good that Worthing did me.",
+    "But the smack towards which I thought he had been making was still at anchor when Worthing found me.",
+    "Yet I couldn't explain to Worthing why it didn't satisfy me, for it was merely that in my heart I felt there was something darker and more mysterious than mere greed of gold that had laid my father low."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 4121,
+   "passages": [
+    "At Ebb-Tide Pool we found his boat in waiting, and it was only a matter of a few strokes of the oar before we were aboard his brig, the Revenge .",
+    "But perhaps it had never been properly replaced since it had been opened for Worthing.",
+    "Indeed the blow of Jenny's absence with no word of where I was to find her had reduced me to a stupid self-pity, and I had no spirit left for fight."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1416,
+   "passages": [
+    "It was lunch-time, so Worthing whisked me away to an ordinary, and over a savoury pie and a mug of porter we chatted of our doings.",
+    "Evidently his dying thought turning towards me had been that Worthing would care for me if he left the whole matter in his hands.",
+    "With a name of my own, and with a father who also had his individual title, I took my first step out of Fairyland into the world of men and women."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 3016,
+   "passages": [
+    "He had even left the country, and Dirk couldn't hazard a guess where he might be bound for.",
+    "But always I saw Dirk's face grow darker with the evil purpose at his heart still baulked and frustrated.",
+    "And I knew that the fermenting uneasiness that the thought of Jenny had aroused in me meant merely that I loved her."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Jenny",
+    "Picardino",
+    "Worthing Bright"
    ]
   },
   {
@@ -154,6 +471,121 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3118,
+   "passages": [
+    "It was there that the Captain,\" he stressed the title with a slight sneer, \"first discovered the manuscript which told of the winning and burying of the accursed treasure.",
+    "The thought in my mind was that this was Bite-in-the-Dark, and the larger man who seemed to have the matter in hand was Shadow-of-Fear himself.",
+    "Indeed for half a minute I wondered whether Providence were coming to my aid, for I had heard of prisoners being miraculously freed in such a way."
+   ],
+   "mentions": [
+    "Abou",
+    "Captain Field",
+    "Dirk Stormaway",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2135,
+   "passages": [
+    "My mind was turned homewards to Jenny and the welcome that awaited me; and the things that lay at my heart to say made me flush and throb as with a fever.",
+    "Bitterly I said that the Shadow of Fear was over me more deeply and darkly now that the evil thing was killed.",
+    "At length with the evening Dirk returned, and gave orders for sailing with the dawn."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Jenny",
+    "Picardino"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2361,
+   "passages": [
+    "Something of the hesitation that had delayed me at Sunset Towers when I had stood fingering the handle of her door possessed me now.",
+    "He asked but little of my truancy from Sunset Towers, and spoke chiefly of my doings at sea.",
+    "At that I felt very guilty, for all this while I had been gaily sailing the seas with Dirk without a notion in my head as to how my mission was to be accomplished."
+   ],
+   "mentions": [
+    "Abou",
+    "Dirk Stormaway",
+    "Jenny",
+    "Miss Jenny",
+    "Picardino",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2420,
+   "passages": [
+    "Some papers were stuffed into my hands, I remember; for Worthing had been managing my affairs, and now I must find another to steer me through the legal maze.",
+    "But I knew enough to realize I hadn't yet fulfilled the quest Jenny had set me on.",
+    "For Jenny pulled aside her blind, and I heard her brokenly sighing my name."
+   ],
+   "mentions": [
+    "Abou",
+    "Dirk Stormaway",
+    "Jenny",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 4212,
+   "passages": [
+    "It appealed to me because it reminded me of the night at Sunset Towers when my father had told the story of the cursing of the treasure and the terrible fulfilment of the curse.",
+    "So at last I set myself to explore Drift-Wood Cavern.",
+    "As I looked I saw the knife-hand slowly opening with the pressure of Dirk's fingers upon it."
+   ],
+   "mentions": [
+    "Dirk Stormaway",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3613,
+   "passages": [
+    "\"Steady, lad,\" said Dirk slowly, while the little fellow in his arms writhed unavailingly, darting from his eyes such a fury of malignant passion that his very gaze seemed poisonous.",
+    "And then I gave a cry, and stooped over the body, gazing deep into the eyes; for the face was the face of Picardino.",
+    "So I began mechanically pulling on my clothes, while Dirk shouldered the dead man and set off down the cliff."
+   ],
+   "mentions": [
+    "Abou",
+    "Captain Field",
+    "Dirk Stormaway",
+    "Jenny",
+    "Picardino",
+    "Worthing Bright"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 3393,
+   "passages": [
+    "This dismay on the Captain's face grew into an expression of savage cunning, and I knew that all the deviltry of his lifelong madness was roused to a ferocious passion.",
+    "If I had stifled my suspicions and gone to the Captain when he had called me, all might have been well.",
+    "My sympathy went out to him, for my father's stories had so stimulated my imagination that I could put myself in the Captain's place."
+   ],
+   "mentions": [
+    "Abou",
+    "Captain Field",
+    "Dirk Stormaway",
+    "Jenny"
    ]
   }
  ]

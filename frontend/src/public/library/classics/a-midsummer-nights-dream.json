@@ -1,7 +1,7 @@
 {
  "slug": "a-midsummer-nights-dream",
  "rank": 115,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1514,
  "title": "A Midsummer Night's Dream",
  "author": "William Shakespeare",
@@ -17,7 +17,7 @@
  "kind": "play",
  "units": "scene",
  "short": "A Midsummer Night's Dream",
- "chapters": 10,
+ "chapters": 9,
  "cover": true,
  "authors": [
   {
@@ -112,6 +112,12 @@
      "from": 1,
      "from_label": "Act I, Scene I"
     }
+   ],
+   "words": 2022,
+   "passages": [
+    "Now, fair Hippolyta, our nuptial hour Draws on apace; four happy days bring in Another moon; but oh, methinks, how slow This old moon wanes!",
+    "Demetrius and Egeus, go along; I must employ you in some business Against our nuptial, and confer with you Of something nearly that concerns yourselves.",
+    "And therefore is love said to be a child, Because in choice he is so oft beguil’d."
    ]
   },
   {
@@ -172,6 +178,11 @@
      "from": 2,
      "from_label": "Act I, Scene II"
     }
+   ],
+   "words": 824,
+   "passages": [
+    "Here is the scroll of every man’s name, which is thought fit through all Athens, to play in our interlude before the Duke and Duchess, on his wedding-day at night.",
+    "I’ll speak in a monstrous little voice; ‘Thisne, Thisne!’—‘Ah, Pyramus, my lover dear! thy Thisbe dear! and lady dear!’"
    ]
   },
   {
@@ -214,6 +225,41 @@
      "from": 3,
      "from_label": "Act II, Scene I"
     }
+   ],
+   "words": 2192,
+   "passages": [
+    "The cowslips tall her pensioners be, In their gold coats spots you see; Those be rubies, fairy favours, In those freckles live their savours.",
+    "Thou told’st me they were stol’n into this wood, And here am I, and wode within this wood Because I cannot meet with Hermia.",
+    "Then how can it be said I am alone When all the world is here to look on me?"
+   ],
+   "mentions": [
+    "Demetrius",
+    "Helena",
+    "Hermia",
+    "Hippolyta",
+    "Lysander",
+    "Theseus"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act II, Scene II",
+   "people": [],
+   "words": 1255,
+   "passages": [
+    "Philomel, with melody, Sing in our sweet lullaby: Lulla, lulla, lullaby; lulla, lulla, lullaby.",
+    "Through the forest have I gone, But Athenian found I none, On whose eyes I might approve This flower’s force in stirring love.",
+    "What wicked and dissembling glass of mine Made me compare with Hermia’s sphery eyne?"
+   ],
+   "mentions": [
+    "Demetrius",
+    "Fairy",
+    "Helena",
+    "Hermia",
+    "Lysander",
+    "Oberon",
+    "Puck",
+    "Titania"
    ]
   },
   {
@@ -274,6 +320,98 @@
      "from": 5,
      "from_label": "Act III, Scene I"
     }
+   ],
+   "words": 1627,
+   "passages": [
+    "This green plot shall be our stage, this hawthorn brake our tiring-house; and we will do it in action, as we will do it before the Duke.",
+    "Ay, marry, must you, For you must understand he goes but to see a noise that he heard, and is to come again.",
+    "So is mine eye enthrallèd to thy shape; And thy fair virtue’s force perforce doth move me, On the first view, to say, to swear, I love thee."
+   ],
+   "mentions": [
+    "Bottom",
+    "Fairy",
+    "Flute",
+    "Puck",
+    "Quince",
+    "Snout",
+    "Snug",
+    "Starveling"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Act III, Scene II",
+   "people": [],
+   "words": 3857,
+   "passages": [
+    "When in that moment, so it came to pass, Titania wak’d, and straightway lov’d an ass.",
+    "If you were civil, and knew courtesy, You would not do me thus much injury.",
+    "She was a vixen when she went to school, And though she be but little, she is fierce."
+   ],
+   "mentions": [
+    "Demetrius",
+    "Helena",
+    "Hermia",
+    "Lysander",
+    "Oberon",
+    "Puck",
+    "Pyramus",
+    "Theseus",
+    "Thisbe",
+    "Titania"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Act IV, Scene I",
+   "people": [],
+   "words": 1834,
+   "passages": [
+    "Enter Titania and Bottom; Peaseblossom, Cobweb, Moth, Mustardseed and other Fairies attending; Oberon behind, unseen.",
+    "No doubt they rose up early to observe The rite of May; and, hearing our intent, Came here in grace of our solemnity.",
+    "My lord, fair Helen told me of their stealth, Of this their purpose hither to this wood; And I in fury hither follow’d them, Fair Helena in fancy following me."
+   ],
+   "mentions": [
+    "Bottom",
+    "Cobweb",
+    "Demetrius",
+    "Egeus",
+    "Fairy",
+    "Flute",
+    "Helena",
+    "Hermia",
+    "Hippolyta",
+    "Lysander",
+    "Moth",
+    "Mustardseed",
+    "Oberon",
+    "Peaseblossom",
+    "Puck",
+    "Pyramus",
+    "Quince",
+    "Snout",
+    "Starveling",
+    "Theseus",
+    "Titania"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Act IV, Scene II",
+   "people": [],
+   "words": 390,
+   "passages": [
+    "An the Duke had not given him sixpence a day for playing Pyramus, I’ll be hanged."
+   ],
+   "mentions": [
+    "Bottom",
+    "Flute",
+    "Pyramus",
+    "Quince",
+    "Snout",
+    "Snug",
+    "Starveling",
+    "Thisbe"
    ]
   },
   {
@@ -289,6 +427,27 @@
      "from": 9,
      "from_label": "Act V, Scene I"
     }
+   ],
+   "words": 3298,
+   "passages": [
+    "That is an old device, and it was play’d When I from Thebes came last a conqueror.",
+    "This man is Pyramus, if you would know; This beauteous lady Thisbe is certain.",
+    "Out, sword, and wound The pap of Pyramus; Ay, that left pap, Where heart doth hop: Thus die I, thus, thus, thus."
+   ],
+   "mentions": [
+    "Demetrius",
+    "Helena",
+    "Hermia",
+    "Hippolyta",
+    "Lysander",
+    "Oberon",
+    "Puck",
+    "Pyramus",
+    "Snout",
+    "Snug",
+    "Theseus",
+    "Thisbe",
+    "Titania"
    ]
   }
  ]

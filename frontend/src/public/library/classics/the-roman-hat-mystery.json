@@ -1,9 +1,9 @@
 {
  "slug": "the-roman-hat-mystery",
  "rank": 266,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76339,
- "title": "The Roman Hat Mystery : $b A Problem in Deduction",
+ "title": "The Roman Hat Mystery: A Problem in Deduction",
  "author": "Ellery Queen",
  "blurb": "\"The Roman Hat Mystery: A Problem in Deduction\" by Ellery Queen is a detective novel written in the early 20th century. It presents a classic closed-circle murder set in a Broadway theatre, where Inspector Richard Queen and his son Ellery investigate the poisoning of a notorious lawyer during a…",
  "genres": [
@@ -105,6 +105,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2503,
+   "passages": [
+    "Several plays were then and there given their walking-papers by the men higher up, who called upon God and the weather-bureau to witness their discomfiture.",
+    "The swarthy theatre-manager whom Doyle had commanded to place guards at the exits and alleys came scurrying back through the press.",
+    "“What’s up, Doyle?” asked the newcomer, frowning at the pandemonium raging about them."
    ]
   },
   {
@@ -157,6 +163,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4823,
+   "passages": [
+    "He asked a low-voiced question of Velie, who nodded his head in assent; then he crooked his finger at Doyle.",
+    "“My examination was necessarily a cursory one,” said Dr. Stuttgard carefully, his fingers brushing a phantom speck from his satin lapel.",
+    "“Right, Inspector,” said Flint cheerfully, and he began a methodical search of the indicated area."
+   ],
+   "mentions": [
+    "Doyle",
+    "Dr. Stuttgard",
+    "Inspector Queen",
+    "Mr. Panzer",
+    "Velie"
    ]
   },
   {
@@ -209,6 +228,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5187,
+   "passages": [
+    "The Inspector smoothed his grey mustache and took a pinch of snuff, inhaling deeply.",
+    "“You said something there, Inspector,” he said, setting down the bag and shaking hands with both Ellery and Queen.",
+    "He glanced at the back of the Medical Examiner, who was busy over the dead man; then looked away with repugnance."
+   ],
+   "mentions": [
+    "Doyle",
+    "Ellery",
+    "Flint",
+    "Inspector Queen",
+    "Monte Field",
+    "Mr. Panzer",
+    "Velie"
    ]
   },
   {
@@ -245,6 +279,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2443,
+   "passages": [
+    "“So you bought a ticket, did you?” asked the Inspector, rocking on his heels.",
+    "He squinted at the name which had halted him and looked up at Velie with a puzzled air.",
+    "As he stood there, eyes blank, hands clutching his lapels, the broad-shouldered Flint hurried up with a gleam of excitement in his eyes."
+   ],
+   "mentions": [
+    "Doyle",
+    "Ellery",
+    "Flint",
+    "Inspector Queen",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mr. Queen",
+    "Velie"
    ]
   },
   {
@@ -307,6 +357,23 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6569,
+   "passages": [
+    "Before opening the green-speckled door marked “Manager’s Office,” he turned to survey the scene behind him.",
+    "But after the first intermission, when the curtain went up on Act II, things got slack and it was a good chance to sit next to him.",
+    "“Very kind of you to allow me these liberties, Mr. Morgan,” he said as he hastily scribbled a note on a pad which he took from his pocket."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Ellery",
+    "Inspector Queen",
+    "Inspector Richard",
+    "Johnson",
+    "Monte Field",
+    "Mr. Panzer",
+    "Parson",
+    "Velie"
    ]
   },
   {
@@ -348,6 +415,26 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3220,
+   "passages": [
+    "Abstemious except for his one mild dissipation, the Inspector reached for his snuff-box with a sigh and sniffed freely....",
+    "“I don’t know what you’re celebrating, but count me in,” said Sampson and the three men fell to with enthusiasm.",
+    "Then he met Ben Morgan—a solid man with a spotless record and a good reputation, although perhaps lacking the vital spark which makes the great lawyer."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Dr. Prouty",
+    "Elinor",
+    "Ellery",
+    "Frances",
+    "Inspector Queen",
+    "Inspector Richard",
+    "Jess Lynch",
+    "Miss Ives-Pope",
+    "Monte Field",
+    "Mr. Panzer",
+    "Velie"
    ]
   },
   {
@@ -382,6 +469,31 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3938,
+   "passages": [
+    "This was when the boy delivered a bottle of ginger ale to Field at the seat in which he was later found dead.",
+    "The murdered man was seen by Jess Lynch with the hat in his lap ten minutes after Act II began.",
+    "“That’s right; and I’ll have Velie down there in the morning to check up,” said the Inspector."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Doyle",
+    "Dr. Prouty",
+    "Elinor",
+    "Ellery",
+    "Flint",
+    "Frances",
+    "Hagstrom",
+    "Henry",
+    "Inspector Queen",
+    "Jess Lynch",
+    "Miss Ives-Pope",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mrs. Phillips",
+    "Parson",
+    "Velie"
    ]
   },
   {
@@ -427,6 +539,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5190,
+   "passages": [
+    "Between him and Ellery, too, there was a shy kinship which rarely found expression except in the boy’s passionate service.",
+    "The Inspector took a pinch of snuff, as if the woman’s reference to the vile weed had reminded him of his favorite vice.",
+    "They walked across the room to where Hagstrom and Piggott were rifling the desk."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Ellery",
+    "Hagstrom",
+    "Inspector Queen",
+    "Monte Field",
+    "Velie"
    ]
   },
   {
@@ -440,6 +566,21 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2170,
+   "passages": [
+    "Yet the old man sensed a metamorphosis; he glanced quickly at Ellery and saw a confirmation of his own thought in his son’s eyes.",
+    "“Tell me, Michaels,” he said, “what did you do last night after you left here—that is, after seven o’clock?”",
+    "“Michaels, dear man,” said Ellery with severity, “I detest raking up old coals, by why haven’t you told the Inspector about that time you were in jail?”"
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Detective Piggott",
+    "Ellery",
+    "Johnson",
+    "Monte Field",
+    "Mrs. Russo",
+    "Velie"
    ]
   },
   {
@@ -476,6 +617,24 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3815,
+   "passages": [
+    "It was deserted, and with a puzzled glance Inspector Queen pushed through the door, Ellery strolling behind, and went into the General Office.",
+    "Ellery draped himself over a chair and began to con the books on handwriting which he had filched from Field’s apartment and office.",
+    "He searched through the pile of stubs, referring to the lists, until he found the stub which had belonged to Frances Ives-Pope."
+   ],
+   "mentions": [
+    "Dr. Prouty",
+    "Ellery",
+    "Flint",
+    "Frances",
+    "Inspector Queen",
+    "Michaels",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mrs. Russo",
+    "Velie"
    ]
   },
   {
@@ -505,6 +664,26 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3889,
+   "passages": [
+    "The two Queens on the threshold saw a man, hands clasped behind his back, looking through the window on the uninteresting vista outside.",
+    "“Well, what do you think, Q?” asked Sampson, fidgeting in his swivel-chair.",
+    "“Everything went smoothly at first,” continued Morgan in the same low tone."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Ellery",
+    "Frances",
+    "Henry",
+    "Inspector Queen",
+    "Lewin",
+    "Michaels",
+    "Monte Field",
+    "Mr. Queen",
+    "Parson",
+    "Stephen Barry",
+    "Velie"
    ]
   },
   {
@@ -539,6 +718,33 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4684,
+   "passages": [
+    "Wednesday morning found Djuna pouring the coffee before a bemused Inspector and a chattering Ellery.",
+    "“She’ll explain all right, Inspector,” said Stephen Barry, his handsome face drawn into lines of fatigue.",
+    "“Which alley was it, Miss Frances—the one on the left or the one on the right?” he asked."
+   ],
+   "mentions": [
+    "District Attorney",
+    "Djuna",
+    "Ellery",
+    "Eve Ellis",
+    "Frances",
+    "Henry",
+    "Inspector Queen",
+    "Inspector Richard",
+    "Lewin",
+    "Lord Harry",
+    "Miss Ives-Pope",
+    "Monte Field",
+    "Mr. Ives-Pope",
+    "Mr. Panzer",
+    "Mr. Peale",
+    "Mr. Queen",
+    "Mr. Stoates",
+    "Mrs. Ives-Pope",
+    "Stephen Barry"
    ]
   },
   {
@@ -575,6 +781,30 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6318,
+   "passages": [
+    "Djuna marched back and returned with the Chief Assistant Medical Examiner and a tall, thin, emaciated man, entirely bald and wearing a closely clipped beard.",
+    "“I suppose it was administered in whiskey, eh, Doctor?” asked Queen abstractedly.",
+    "He took an enormous pinch of snuff, sneezing to the tune of Ellery’s sympathetic chuckles."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Djuna",
+    "Dr. Prouty",
+    "Ellery",
+    "Flint",
+    "Hagstrom",
+    "Inspector Queen",
+    "Jess Lynch",
+    "Lewin",
+    "Michaels",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mr. Pusak",
+    "Mrs. Russo",
+    "Parson",
+    "Velie"
    ]
   },
   {
@@ -602,6 +832,28 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4900,
+   "passages": [
+    "While they were munching at anæmic pancakes, the old man asked Djuna to get Louis Panzer on the telephone.",
+    "Father and son looked at each other blankly for an instant, then the old man laughed and plodded up the aisle in the direction of Panzer’s office.",
+    "“How could I have forgotten—!” said the Inspector without blinking, although this was the first time he had heard about the mythical decision."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "District Attorney",
+    "Djuna",
+    "Ellery",
+    "Flint",
+    "Hagstrom",
+    "Inspector Queen",
+    "Lewin",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mr. Queen",
+    "Mr. Stoates",
+    "Mrs. Phillips",
+    "Velie"
    ]
   },
   {
@@ -615,6 +867,48 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3476,
+   "passages": [
+    "If the truth were told Detective Hagstrom, a man of varied experience in the service of the police department, had never clamped his hand on the shoulder of a female with intent to arrest.",
+    "“Exactly,” said the Inspector, smiling again, as if this statement restored his faith in human nature.",
+    "He just said, ‘You can do as you please, Benjamin my friend, but I give you exactly three days to hand that money over."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Ellery",
+    "Hagstrom",
+    "Inspector Queen",
+    "Monte Field",
+    "Mr. Cop",
+    "Mr. Inspector",
+    "Mrs. Russo",
+    "Velie"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3860,
+   "passages": [
+    "“I couldn’t for the moment grasp the significance of her attitude,” said Inspector Queen.",
+    "“Had you verified from your cancelled vouchers the fact that some were missing?” asked the Inspector.",
+    "The Inspector heard a woman remark, in a fearful, fascinated voice, “They say he was standing right out here Monday night, buying an orange-drink!”"
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Ellery",
+    "Eve Ellis",
+    "Inspector Queen",
+    "Jess Lynch",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mr. Peale",
+    "Mrs. Russo",
+    "O’Connell",
+    "Stephen Barry",
+    "Velie"
    ]
   },
   {
@@ -628,6 +922,116 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 6003,
+   "passages": [
+    "Furthermore, in all Thomas’s scouting around, he found not the slightest indication of a possible hiding-place.",
+    "“Didn’t Field have the most adolescent yen for scribbling?” asked Ellery, staring fascinatedly at the penciled names.",
+    "The Inspector, mounting to the highest rung, found that his fingers were still short of touching the rod."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "Detective Piggott",
+    "District Attorney",
+    "Djuna",
+    "Ellery",
+    "Hagstrom",
+    "Henry",
+    "Inspector Queen",
+    "Michaels",
+    "Monte Field",
+    "Mr. Queen",
+    "Mr. Stoates",
+    "Mrs. Russo",
+    "Ritter",
+    "Tim Cronin",
+    "Velie"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2634,
+   "passages": [
+    "He took from his inner breast pocket a bulky envelope, sealed, and handed it to Djuna.",
+    "After interview, left house in company of Stephen Barry, Eve Ellis, James Peale, her brother Stanford.",
+    "“And get pneumonia, probably,” said the Inspector anxiously."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "District Attorney",
+    "District Attorney Sampson",
+    "Djuna",
+    "Dr. Prouty",
+    "Ellery",
+    "Eve Ellis",
+    "Frances",
+    "Inspector Queen",
+    "Lewin",
+    "Medical Examiner",
+    "Monte Field",
+    "Mr. Ives-Pope",
+    "Mr. Peale",
+    "Mr. Queen",
+    "Mr. Stoates",
+    "O’Connell",
+    "Parson",
+    "Stephen Barry",
+    "Velie",
+    "William Pusak"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3130,
+   "passages": [
+    "The old man’s moodiness was not due to the progress of the Field investigation, as Sampson worriedly thought.",
+    "“Don’t see why—” began Sampson worriedly, when Eve Ellis murmured “Shhh!” and they all became silent.",
+    "When the last man and woman had disappeared, the Inspector marched back up the aisle and stood gloomily staring at the little group who were left."
+   ],
+   "mentions": [
+    "District Attorney",
+    "District Attorney Sampson",
+    "Djuna",
+    "Ellery",
+    "Eve Ellis",
+    "Henry",
+    "Inspector Queen",
+    "Inspector Richard",
+    "Jess Lynch",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mr. Peale",
+    "Mr. Queen",
+    "O’Connell",
+    "Parson",
+    "Stephen Barry",
+    "Velie",
+    "William Pusak"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1134,
+   "passages": [
+    "“Well, I always said a man’s a fool to become a policeman,” chuckled Queen.",
+    "“You are going to take very good care of Mr. Michaels, Thomas,” said the Inspector genially.",
+    "If the papers you took from Field’s hat are still in existence, compare what you have with this one."
+   ],
+   "mentions": [
+    "Detective Piggott",
+    "Djuna",
+    "Inspector Queen",
+    "Johnson",
+    "Michaels",
+    "Monte Field",
+    "Ritter",
+    "Velie"
    ]
   },
   {
@@ -641,6 +1045,18 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1358,
+   "passages": [
+    "From somewhere in the Stygian recesses of the Park came a girl’s clear laugh—soft and far-off, but startlingly distinct.",
+    "The brief moment told him little—the occupant of the bench was as well-muffled and concealed as himself.",
+    "Inspector Richard Queen wriggled into the hard-breathing group and stood contemplatively above the writhing figure on the pavement."
+   ],
+   "mentions": [
+    "Inspector Queen",
+    "Inspector Richard",
+    "Stephen Barry",
+    "Velie"
    ]
   },
   {
@@ -654,6 +1070,35 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 9985,
+   "passages": [
+    "District Attorney Sampson and Timothy Cronin walked in—excited, happy, both talking at once.",
+    "This was later confirmed by Jess Lynch’s testimony to the effect that he saw Field pick up Frances’ bag.",
+    "That time he went to Elmira on the ‘petty larceny’ charge, it was through Field’s clever manipulations with the law."
+   ],
+   "mentions": [
+    "Benjamin Morgan",
+    "District Attorney",
+    "District Attorney Sampson",
+    "Djuna",
+    "Dr. Jones",
+    "Elinor",
+    "Ellery",
+    "Frances",
+    "Henry",
+    "Inspector Queen",
+    "Jess Lynch",
+    "Lewin",
+    "Michaels",
+    "Monte Field",
+    "Mr. Panzer",
+    "Mrs. Phillips",
+    "O’Connell",
+    "Ritter",
+    "Stephen Barry",
+    "Tim Cronin",
+    "Velie"
    ]
   }
  ]

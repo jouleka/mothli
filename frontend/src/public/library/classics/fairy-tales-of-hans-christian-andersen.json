@@ -1,7 +1,7 @@
 {
  "slug": "fairy-tales-of-hans-christian-andersen",
  "rank": 203,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 27200,
  "title": "Fairy Tales of Hans Christian Andersen",
  "author": "H. C. Andersen",
@@ -13,7 +13,7 @@
  ],
  "minutes": 1369,
  "short": "Fairy Tales of Hans Christian Andersen",
- "chapters": 197,
+ "chapters": 196,
  "cover": true,
  "authors": [
   {
@@ -38,6 +38,37 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 457,
+   "passages": [
+    "…Story By the Almshouse Window The Angel Anne Lisbeth The Conceited Apple-branch Beauty of Form and Beauty of Mind The Beetle who…"
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 2407,
+   "passages": [
+    "He said that all men were wicked, and God would punish them for their sins, and that the wicked, when they died, would be cast into hell, to burn for ever and ever.",
+    "\"Wicked Matz has become mad again!\" they said amongst themselves.",
+    "The pastor felt a kiss on his lips; a gleam of light surrounded him—God's bright sun shone into the room, and his wife, alive, sweet and full of love, awoke him from a dream which God had sent him!"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 956,
+   "passages": [
+    "\"Poor rose-bush!\" said the child, \"let us take it with us to heaven, that it may bloom above in God's garden.\"",
+    "\"We will take this with us,\" said the angel, \"I will tell you why as we fly along.\"",
+    "And it gladdened his eyes, and to the flower he turned, even in death, when the Lord called him."
+   ]
+  },
+  {
    "chapter": 4,
    "label": "Chapter 4",
    "people": [
@@ -48,6 +79,23 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4366,
+   "passages": [
+    "As years went on, Anne Lisbeth's child grew apace like weeds, although they said his growth had been stunted.",
+    "\"So they were drowned,\" repeated Anne Lisbeth; but she said no more, and the subject was dropped.",
+    "Yes, it fled away over the sea; it was the ocean spectre; and, exhausted and overpowered, Anne Lisbeth sunk to the ground, and her senses left her."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 1351,
+   "passages": [
+    "Under the little apple-tree, Spring seemed busy, and told his tale from one of the branches which hung fresh and blooming, and covered with delicate pink blossoms that were just ready to open.",
+    "They had been told by their grandmothers that who ever did so would be sure to have new clothes before the end of the year.",
+    "\"Do you see,\" said the sunbeam, \"do you see the beauty of these flowers? do you see their powers of giving pleasure?\""
    ]
   },
   {
@@ -77,6 +125,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2749,
+   "passages": [
+    "On his return, he went to visit one of the little towns in the island of Zealand.",
+    "\"You are a true successor of Thorwalsden,\" she said to Alfred; and it seemed to him as if, in this instance, mamma had said a clever thing.",
+    "There they sat, all three; and as for Alfred, a proverb may describe his position—he looked like a swan amongst the geese."
    ]
   },
   {
@@ -97,6 +151,23 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3004,
+   "passages": [
+    "\"Have you ever been in the Emperor's stable?\" asked the beetle.",
+    "Then he translated the beetle's name into Latin, and said a great deal upon the creature's nature and history.",
+    "Then he prowled about in the earth, and thought what a pleasant dream that was about the dying horse, and the golden shoes he had inherited."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 1961,
+   "passages": [
+    "The emperor of the country heard of it, and declared that he who would really find out where the sound came from should receive the title of \"Bellringer to the World,\" even if there was no bell at all.",
+    "The sun shone most brightly; and the sound of the great unknown bell was heard more distinctly than ever.",
+    "He who spoke was a king's son, and therefore the others said that such a one always wishes to be cleverer than other people."
    ]
   },
   {
@@ -124,6 +195,12 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1299,
+   "passages": [
+    "Once the Bell hung in the church tower; but now there is no trace left of the tower or of the church, which was called St. Alban's.",
+    "He looked out over it, and over the rampart, and over the nuns' hill opposite, where the convent lay, and the light gleamed forth from the nun's cell.",
+    "The throng in front of the church knew where they could hit the King, and one of them flung a stone through a pane of glass, and the King lay there dead!"
    ]
   },
   {
@@ -137,6 +214,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1198,
+   "passages": [
+    "The night is splendid in the gleam of the Northern Lights, and in the glitter of innumerable twinkling stars.",
+    "As these told their tales, there fluttered around them, with twittering and song, the Bird of Popular Song, who never dies so long as the earth has a hill upon which his foot may rest.",
+    "It is the Bird of Popular Song whom we hear."
    ]
   },
   {
@@ -157,6 +240,106 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 2486,
+   "passages": [
+    "We hear what is called the \"Wester-wow-wow\"—the peculiar roar of the North Sea as it breaks against the western coast of Jutland.",
+    "At Borglum it was warm and cheerful in the heated rooms, while cold winter raged without, when a piece of news was brought to the bishop.",
+    "It is heard in the dark night by the frightened husbandman, driving by in the heavy sandy road past the convent of Borglum."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 4378,
+   "passages": [
+    "Then the bottle neck related his history, which was really rather remarkable; he, in fact, related it to himself, or, at least, thought it in his own mind.",
+    "Those were happy days, and the bottle would sing when rubbed with a cork, and it was called a great lark, \"Peter Jensen's lark.\"",
+    "The bottle was taken from the garden, and again sent to a wine merchant, where it was once more filled with wine, and sold to an aeronaut, who was to make an ascent in his balloon on the following Sunday."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 642,
+   "passages": [
+    "But the buckwheat spread itself out with pride, and said, \"Stupid tree; he is so old that grass grows out of his body.\"",
+    "Proudly and boldly he looked up, while the lightning flashed across the sky as if the whole world were in flames."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 2540,
+   "passages": [
+    "The butterfly came also to Marguerite to inquire, but he did not pluck off her leaves; he pressed a kiss on each of them, for he thought there was always more to be done by kindness.",
+    "\"But it is not enough merely to exist,\" said he, \"I need freedom, sunshine, and a little flower for a companion.\"",
+    "The great poet Goethe concludes his Faust with the words, \"may be continued;\" so might our wanderings in the churchyard be continued."
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 21,
+   "passages": [
+    "\"The man with a cheerful temper.\" And this is my…"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1763,
+   "passages": [
+    "\"When God is so hard to me, how can I expect men to be better?\" she said with groans and tears.",
+    "She looked with earthly eyes, and could not see as the child saw,—he whom God has called to be with Himself.",
+    "She acknowledged the goodness of God, she acknowledged the duties she had to perform, and eagerly she returned home."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 830,
+   "passages": [
+    "Her father was groom of the Chambers, which is a high office at court, and she knew it.",
+    "He had really become something great, although his name ended in \"sen,\"—for it was Thorwaldsen."
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 855,
+   "passages": [
+    "The birds of passage had also paid the weather-cock a visit and told him of foreign countries, of airy caravans and robber stories that made one's hair stand on end.",
+    "\"What do you think of that crowing?\" said the yard cock to the hens and chickens."
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1456,
+   "passages": [
+    "The little daisy was as happy as if the day had been a great holiday, but it was only Monday.",
+    "The daisy was glad that it was outside, and only a small flower—it felt very grateful.",
+    "Then two little boys came out of the garden; one of them had a large sharp knife, like that with which the girl had cut the tulips."
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 1193,
+   "passages": [
+    "There was once a darning-needle who thought herself so fine that she fancied she must be fit for embroidery.",
+    "One day something lying close to the darning-needle glittered so splendidly that she thought it was a diamond; yet it was only a piece of broken bottle.",
+    "One day a couple of street boys were paddling in the gutter, for they sometimes found old nails, farthings, and other treasures."
    ]
   },
   {
@@ -173,6 +356,12 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1056,
+   "passages": [
+    "She was called Meta Mogen; she was the mistress of the house, to her belonged the castle.",
+    "There was an old mansion, it is still there; it did not belong to Mrs. Meta Mogen, it belonged to another old noble family.",
+    "\"I advise you to do what you think will turn out to your happiness,\" said the girl."
    ]
   },
   {
@@ -186,6 +375,11 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 592,
+   "passages": [
+    "Now, there once was an old man whom all the people called Kribble-Krabble, for that was his name.",
+    "\"Yes, if you can guess what it is,\" said Kribble-Krabble, \"I'll make you a present of it.\""
    ]
   },
   {
@@ -234,6 +428,12 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 7806,
+   "passages": [
+    "It still stands towering aloft on the heavy wagon which has brought it this morning a distance of several miles to Paris.",
+    "The Dryad felt how her tree was being lifted from the wagon to be placed in the spot where it was to stand.",
+    "\"They're going about with him still,\" said a hoary old maid of a Carp, who carried her misfortune about with her, so that she was quite hoarse."
    ]
   },
   {
@@ -254,6 +454,33 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1620,
+   "passages": [
+    "\"Well,\" quoth Jack the Dullard, \"If I can't have a horse, I'll take the Billy-goat, who belongs to me, and he can carry me very well!\"",
+    "\"Dullard!\" they cried, \"that is only an old wooden shoe, and the upper part is missing into the bargain; are you going to give that also to the Princess?\"",
+    "\"Oh, I have that in my pocket,\" said Jack; \"I have so much of it that I can afford to throw some away;\" and he poured some of the clay out of his pocket."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 700,
+   "passages": [
+    "In the high-road which led through a wood stood a solitary farm-house; the road, in fact, ran right through its yard.",
+    "Here is a foreign hothouse plant, too tender for the gardens of the North."
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 1990,
+   "passages": [
+    "He was as well formed and as beautiful as a little child could be, and had wings that reached from his shoulders to his feet.",
+    "He could feel through the leaf how hot the lips of the young man were, and the rose had opened, as if from the heat of the noonday sun.",
+    "And the queen bee hummed in the air, and sang of the revenge of the flowers, and of the elf of the rose and said that behind the smallest leaf dwells One, who can discover evil deeds, and punish them also."
    ]
   },
   {
@@ -267,6 +494,23 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 2500,
+   "passages": [
+    "There stood the old goblin from the Dovre mountains, with his crown of hardened ice and polished fir-cones.",
+    "\"Is that a hill?\" said the youngest of the boys, pointing to the elf hill, \"we should call it a hole in Norway.\"",
+    "\"I have learnt everything that is Norwegian,\" said she; \"and I will never marry, unless I can go to Norway.\""
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 1588,
+   "passages": [
+    "He did not care for his soldiers, and the theatre did not amuse him; the only thing, in fact, he thought anything of was to drive out and show a new suit of clothes.",
+    "\"Now, have you got nothing to say?\" said one of the swindlers, while he pretended to be busily weaving.",
+    "\"It is magnificent, beautiful, excellent,\" one heard them say; everybody seemed to be delighted, and the emperor appointed the two swindlers \"Imperial Court weavers.\""
    ]
   },
   {
@@ -280,6 +524,34 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3239,
+   "passages": [
+    "The tree was so discontented, that it took no pleasure in the warm sunshine, the birds, or the rosy clouds that floated over it morning and evening.",
+    "Then the old man told them the story of Humpty Dumpty, how he fell down stairs, and was raised up again, and married a princess.",
+    "But when he went on and related all about Christmas-eve, and how he had been dressed up with cakes and lights, the mice said, \"How happy you must have been, you old fir-tree.\""
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 1734,
+   "passages": [
+    "It was steeped, and roasted, and broken, and combed; indeed, it scarcely knew what was done to it.",
+    "Yet he who wrote all this has looked at me, as every word flowed from his pen upon my surface.",
+    "People said it could not be sold at the shop, to wrap up butter and sugar, because it had been written upon."
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 2197,
+   "passages": [
+    "Then she awoke, and was very much frightened; but he told her he was a Turkish angel, who had come down through the air to see her, which pleased her very much.",
+    "Then he flew away to the town and bought a new dressing-gown, and afterwards returned to the wood, where he composed a story, so as to be ready for Saturday, which was no easy matter.",
+    "The Turks, when they saw such a sight in the air, jumped so high that their slippers flew about their ears."
    ]
   },
   {
@@ -300,6 +572,15 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 3273,
+   "passages": [
+    "And the stag answered, 'The Turk has come to our city; he has wild dogs for the chase, a goodly pack.",
+    "The noise continued, and presently soldiers rushed into our hut, and took my mother and myself and Anastasia prisoners.",
+    "We knelt down together on the altar steps, and Anastasia drew near and stood beside us."
+   ],
+   "mentions": [
+    "Mary"
    ]
   },
   {
@@ -320,6 +601,23 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2456,
+   "passages": [
+    "When she had been there about a year, her patroness said to her, \"You ought to go, for once, and see your parents, Inge.\"",
+    "And Inge could hear all that was said about her in the world she had left, and every one seemed cruel to her.",
+    "But Inge knew right well that her mistress would never come to that dreadful place."
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 1541,
+   "passages": [
+    "The student nodded in return as he turned to leave, then suddenly stopped, and began reading the piece of paper in which the cheese was wrapped.",
+    "\"Now I shall go and tell the student,\" said the goblin; and with these words he went quietly up the back stairs to the garret where the student lived.",
+    "And when Christmas came again, and brought the dish of jam and the great lump of butter, he liked the huckster best of all."
    ]
   },
   {
@@ -354,6 +652,12 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 3085,
+   "passages": [
+    "The whole town, and the Drum too, called him Peter the drummer's boy with the red hair; but his mother kissed his red hair, and called him her golden treasure.",
+    "And the father dreamt that the war was over, that the soldiers had returned home, and that Peter wore a silver cross on his breast.",
+    "And he beat a thundering roll-call on the instrument, and the Drum felt so highly honored that the parchment burst with exultation."
    ]
   },
   {
@@ -374,6 +678,11 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 526,
+   "passages": [
+    "The counsellor considered the times of the Danish king, Hans, as the noblest and happiest.",
+    "The elder one, who was named Care, looked rather gloomy; she always goes about to perform her own business in person; for then she knows it is properly done."
    ]
   },
   {
@@ -394,6 +703,15 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 2171,
+   "passages": [
+    "While musing on this strange affair, and without looking to the right or left, he walked on through East Street and over Highbridge Place.",
+    "\"Is that to-day's number of the Day?\" he asked, quite mechanically, as he saw the woman putting by a large piece of paper.",
+    "\"This is surely,\" thought he, \"an old village schoolmaster, a perfect original, such as one meets with sometimes even in Jutland.\""
+   ],
+   "mentions": [
+    "Fortune"
    ]
   },
   {
@@ -407,6 +725,29 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 1799,
+   "passages": [
+    "The riches and the honor came for me; Yet still my greatest wealth was poverty: Ah, help and pity me!",
+    "He found himself on one of the circular range of mountains which we see represented in Dr. Madler's large map of the moon.",
+    "But now we will descend to East Street, and see what happened to the watchman's body."
+   ],
+   "mentions": [
+    "Fortune"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 1601,
+   "passages": [
+    "The goloshes of Fortune had placed him in this terrible position, and unfortunately it never occurred to him to wish himself free.",
+    "He started back, quite bewildered with the fright which the goloshes of Fortune had caused him.",
+    "The next heart was a complete cabinet of mirrors, such as can be seen in the Castle of Rosenberg."
+   ],
+   "mentions": [
+    "Fortune"
    ]
   },
   {
@@ -434,6 +775,30 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 2689,
+   "passages": [
+    "Then, as it was Sunday morning and the weather very fine, he said to himself, \"A walk to Fredericksburg will do me good:\" so away he went.",
+    "She was a good old maiden lady! she lived yonder, behind the Exchange.",
+    "These boys bought the bird for eightpence, and so the clerk returned to Copenhagen."
+   ],
+   "mentions": [
+    "Fortune"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 1518,
+   "passages": [
+    "In a moment he found himself in Switzerland, closely packed with eight others in the diligence.",
+    "The poor horses looked wretched; the flies settled on their backs in swarms, and they were only relieved when the coachmen got down and drove the creatures off.",
+    "\"Look!\" said Care; \"what happiness have your goloshes brought to mankind?\""
+   ],
+   "mentions": [
+    "Care",
+    "Fortune"
    ]
   },
   {
@@ -454,6 +819,22 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3018,
+   "passages": [
+    "He looked smart, for his shirt-frill, in which he had stuck a breast-pin, and his ruffles, were very fine.",
+    "The following Sunday I went to the house of God to pray for light to direct my path.",
+    "At Michaelmas we were married, and for the first year everything went well with us."
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 735,
+   "passages": [
+    "She had been sitting in her arm-chair, telling us a long, beautiful tale; and when it was finished, she said she was tired, and leaned her head back to sleep awhile.",
+    "But over the grave fresh roses bloom, the nightingale sings, and the organ sounds and there still lives a remembrance of old grandmother, with the loving, gentle eyes that always looked young."
    ]
   },
   {
@@ -474,6 +855,33 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 751,
+   "passages": [
+    "And she delivered her papers, and took Puggie upon her arm.",
+    "Many were noticed to go about on that afternoon with only one suspender; but then they had seen Puggie's grave, and the sight was worth much more."
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 1306,
+   "passages": [
+    "Here and there stood an apple or a plum-tree; but for this, nobody would have thought the place had ever been a garden.",
+    "\"Listen, what a drumming there is on the burdock-leaves; turn, turn, turn; turn, turn, turn,\" said the father-snail.",
+    "She took eight days to perform the journey; but that was just as it ought to be; for it showed her to be one of the right breeding."
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 1042,
+   "passages": [
+    "It immediately took root, sprouted, and sent out shoots among the other plants.",
+    "From its pages she heard the voice of God speaking to her, and telling her to remember what was said of Joseph's brethren when persons wished to injure her.",
+    "They read deep and learned books to him, and then the lightest and most trifling that could be found, but all to no purpose."
    ]
   },
   {
@@ -501,6 +909,16 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 1745,
+   "passages": [
+    "An old grandfather sat and told his little grandson all this about Holger Danske, and the boy knew that what his grandfather told him must be true.",
+    "In a peasant woman's humble room stood Frederick the Sixth, writing his name with chalk on the beam.",
+    "The bright morning light shone over Kronenburg, and the wind brought the sound of the hunting-horn across from the neighboring shores."
+   ],
+   "mentions": [
+    "King Canute",
+    "Norway"
    ]
   },
   {
@@ -521,6 +939,12 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 4741,
+   "passages": [
+    "Ib had never been on the heath where Christina's father lived, nor on the river; but at last came an opportunity.",
+    "In the wild wood-path they met a forester who knew Ib, and, by his help, Ib and Christina reached home, where they found every one had been very anxious about them.",
+    "He searched, and found a large golden armlet of superior workmanship, and it was evident that the plough had disturbed a Hun's grave."
    ]
   },
   {
@@ -548,6 +972,12 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 2430,
+   "passages": [
+    "But the boy, who was named Rudy, looked with still greater pleasure and longing at some old fire-arms which hung upon the rafters, under the ceiling of the room.",
+    "They brought him greetings from his grandfather's house, even from two hens, the only birds of the household; but Rudy was not intimate with them.",
+    "\"We must accomplish it,\" said the Ice Maiden; \"either you or I must; and I will—I will!\""
    ]
   },
   {
@@ -561,6 +991,31 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 1650,
+   "passages": [
+    "\"Your father was the postilion, and I was the postilion's dog,\" said Ajola.",
+    "The landscape was always changing, but ever above them towered the lofty snow-clad mountains, whose names not only Rudy but every other child knew—\"The Jungfrau,\" \"The Monk and the Eiger.\"",
+    "It seemed to come nearer and roar louder, till the men heard it also and listened in silence, till, at length, they told Rudy that he must not dare to sleep."
+   ],
+   "mentions": [
+    "Ice Maiden",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 1627,
+   "passages": [
+    "Over the door hung a painting of the Virgin Mary, fresh alpine roses and a burning lamp stood near it.",
+    "This was the first time Rudy had ever heard of France, or of Lyons, that great city on the Rhone where his uncle had once lived.",
+    "\"Now you must work for us,\" said his foster-mother; and Rudy very soon became the entire support of the house."
+   ],
+   "mentions": [
+    "Mary",
+    "Rudy"
    ]
   },
   {
@@ -581,6 +1036,45 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 3513,
+   "passages": [
+    "\"He kissed me in the dance,\" said Annette, the schoolmaster's daughter, to her dearest friend; but she ought not to have told this, even to her dearest friend.",
+    "He had just to return the way he came, through St. Maurice and Sion, to his home in the valley.",
+    "His broad, portly person, hid the slender, lovely Babette; but she came forward and glanced at him with her bright, dark eyes."
+   ],
+   "mentions": [
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 615,
+   "passages": [
+    "Suddenly there appeared, close by Rudy's side, a young maiden; he had not noticed her till she came quite near to him.",
+    "\"Hast thou a lover?\" asked Rudy; all his thoughts were naturally on love just then."
+   ],
+   "mentions": [
+    "Babette",
+    "Ice Maiden",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 1248,
+   "passages": [
+    "\"Well, in that I believe you are right,\" said he, as he thought of Babette.",
+    "The wine was passed round freely, and the conversation kept up pleasantly; but the evening seemed too short for Rudy, although it was midnight when he left the miller's house, after this his first visit.",
+    "Rudy came here this evening, and he and Babette had much whispering and secret conversation together."
+   ],
+   "mentions": [
+    "Babette",
+    "Rudy"
    ]
   },
   {
@@ -594,6 +1088,139 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 1161,
+   "passages": [
+    "\"No one falls, unless he is afraid,\" said Rudy.",
+    "It was even darker here, for the sides of the rocks almost met, and the light penetrated only through a small opening at the top.",
+    "It seemed a most dangerous undertaking to ascend it, but Rudy knew how to climb; he had learnt that from the cat, and he had no fear."
+   ],
+   "mentions": [
+    "Ice Maiden",
+    "Rudy",
+    "Vertigo"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 587,
+   "passages": [
+    "\"There is what you asked for,\" said Rudy, as he entered the miller's house at Bex, and placed on the floor a large basket.",
+    "Then Rudy had to describe his adventure, and the miller's eyes opened wide as he listened."
+   ],
+   "mentions": [
+    "Babette",
+    "Ice Maiden",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 641,
+   "passages": [
+    "And she raised her proud head, and looked around her with eyes that flashed death from their glance.",
+    "Just at this moment there came across the snow-field, where the Ice Maiden sat, a party of travellers."
+   ],
+   "mentions": [
+    "Babette",
+    "Ice Maiden",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 873,
+   "passages": [
+    "Here, under the walnut-trees, by the deep blue lake, sat Byron, and wrote his melodious verses about the prisoner confined in the gloomy castle of Chillon.",
+    "They walked down to Chillon, and went over the old castle on the rocky island."
+   ],
+   "mentions": [
+    "Babette",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 726,
+   "passages": [
+    "When Rudy went a few days after to pay a visit to the mill, he found the young Englishman there.",
+    "Babette opened the window in alarm, and called Rudy's name; she told him to go away, she did not wish him to remain there."
+   ],
+   "mentions": [
+    "Babette",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 1092,
+   "passages": [
+    "The Alpine roses grew near the snow, which lay in detached stripes, and looked like linen laid out to bleach.",
+    "Then the maiden went to fetch the wine, poured some into a wooden cup, and offered it to Rudy.",
+    "The Ice Maiden, for she it was, kissed him, and her kiss sent a chill as of ice through his whole frame."
+   ],
+   "mentions": [
+    "Annette",
+    "Babette",
+    "Ice Maiden",
+    "Rudy",
+    "Vertigo"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 747,
+   "passages": [
+    "Could he confess to Babette, indeed, every thought which in the hour of temptation might have led him to wrong doing?",
+    "He alone knew what the newly-married couple would receive from Babette's godmother, and he knew also that it was a wedding present well worth a concession."
+   ],
+   "mentions": [
+    "Babette",
+    "Rudy"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 686,
+   "passages": [
+    "They sailed in hosts before the Ice Maiden as she came out of her palace of ice.",
+    "They went out of the house and stepped downwards, always downwards, and it seemed to Babette as if she had a weight on her heart which continually grew heavier."
+   ],
+   "mentions": [
+    "Babette",
+    "Ice Maiden",
+    "Rudy",
+    "Vertigo"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 1856,
+   "passages": [
+    "It was early in the afternoon, and just at dinner-time, when the three joyous travellers reached Villeneuve.",
+    "\"Where can Rudy and Babette be in this awful weather?\" said the miller.",
+    "The railway is opened beyond Chillon, and goes far into the deep valley of the Rhone."
+   ],
+   "mentions": [
+    "Babette",
+    "Ice Maiden",
+    "Rudy"
    ]
   },
   {
@@ -621,6 +1248,12 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 1845,
+   "passages": [
+    "The teacher went to her father, and advised him to remove his daughter from the school, or to allow her to become a Christian.",
+    "Faithfully in her inmost thoughts had she kept the words of her father to her teacher when she left the school, and the vow he had made to her dying mother that she should never receive Christian baptism.",
+    "She took the book, and folded her hand over the Bible of the Christians, and at last opened it, and read to the sick woman."
    ]
   },
   {
@@ -648,6 +1281,11 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 670,
+   "passages": [
+    "\"Yes, I'll give my daughter to him who jumps highest,\" said the King, \"for it would be mean to let these people jump for nothing.\"",
+    "The Skipjack stood a long time considering; at last people thought that he could not jump at all."
    ]
   },
   {
@@ -661,6 +1299,23 @@
      "from": 66,
      "from_label": "Chapter 66"
     }
+   ],
+   "words": 2227,
+   "passages": [
+    "The same thing was continued through many generations of Ephemera; all of them felt equally merry and equally happy.",
+    "But now it was winter, the tree stood leafless, so that every one could see how crooked and bent were the branches that sprang forth from the trunk.",
+    "Such was the dream of the old oak: and while he dreamed, a mighty storm came rushing over land and sea, at the holy Christmas time."
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 951,
+   "passages": [
+    "All the good stars of life had brought their gifts to the newly born; here sparkled health, wealth, fortune, and love; in short, there seemed to be everything for which man could wish on earth.",
+    "In the centre of one of the rooms stood an open coffin, in which lay the body of a woman, still in the bloom of youth and very beautiful.",
+    "The pearl of Sorrow, the last, which must not be wanting, increases the lustre, and explains the meaning of all the other pearls."
    ]
   },
   {
@@ -676,6 +1331,12 @@
      "from": 68,
      "from_label": "Chapter 68"
     }
+   ],
+   "words": 4435,
+   "passages": [
+    "They looked at Little Claus ploughing with his five horses, and he was so proud that he smacked his whip, and said, \"Gee-up, my five horses.\"",
+    "\"Stop, I must ask the conjuror,\" said Little Claus; so he trod on the bag, and stooped his ear down to listen.",
+    "\"How did you get all this money?\" asked Great Claus, staring with wide open eyes at his neighbor's treasures."
    ]
   },
   {
@@ -689,6 +1350,17 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 2978,
+   "passages": [
+    "\"Will not one knock soon?\" asked the boy; and the mother smiled while she put elder-tree blossoms into the teapot and poured boiling water over them.",
+    "They walked about hand in hand, just as the old couple had done when they were little, but they did not go to the round tower nor to the Fredericksburg garden.",
+    "\"Here it is beautiful in autumn!\" said the little girl, and the atmosphere seemed twice as high and blue, while the wood shone with crimson, green, and gold."
+   ],
+   "mentions": [
+    "Dryad",
+    "Mary",
+    "Peter"
    ]
   },
   {
@@ -709,6 +1381,37 @@
      "from": 70,
      "from_label": "Chapter 70"
     }
+   ],
+   "words": 2948,
+   "passages": [
+    "\"But,\" said little Ida, \"is there no one there to hurt the flowers for dancing in the king's castle?\"",
+    "But the flowers appeared as if they did not understand, and not a leaf moved; still Ida felt quite sure she knew all about it.",
+    "Then Sophy was very happy, and said they might keep her bed; she did not mind lying in the drawer at all."
+   ],
+   "mentions": [
+    "Sophy"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 992,
+   "passages": [
+    "Lights were shining from every window, and there was a savory smell of roast goose, for it was New-year's eve—yes, she remembered that.",
+    "She lighted another match, and then she found herself sitting under a beautiful Christmas-tree.",
+    "The Christmas lights rose higher and higher, till they looked to her like the stars in the sky."
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 9183,
+   "passages": [
+    "And these things were never to be beautiful for them; for if the ship sank, the men were drowned, and their dead bodies alone reached the palace of the Sea King.",
+    "The sun rose up red and glowing from the water, and its beams brought back the hue of health to the prince's cheeks; but his eyes remained closed.",
+    "When the sun arose and shone over the sea, she recovered, and felt a sharp pain; but just before her stood the handsome young prince."
    ]
   },
   {
@@ -722,6 +1425,12 @@
      "from": 73,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 4335,
+   "passages": [
+    "She was scarcely half as long as a thumb, and they gave her the name of \"Thumbelina,\" or Tiny, because she was so small.",
+    "She felt dreadfully cold, for her clothes were torn, and she was herself so frail and delicate, that poor little Tiny was nearly frozen to death.",
+    "\"Tweet, tweet,\" sang the bird, as he flew out into the green woods, and Tiny felt very sad."
    ]
   },
   {
@@ -765,6 +1474,25 @@
      "from": 74,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 1585,
+   "passages": [
+    "Yes, they called him Little Tuk, but it was not his real name; he had called himself so before he could speak plainly, and he meant it for Charles.",
+    "But now little Tuk was no longer in bed; all in a moment he found himself on horseback.",
+    "And now there stood before him an old peasant woman, who had come from Soroe where the grass grows in the market-place."
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 826,
+   "passages": [
+    "It is not a rose from the coffin of Romeo and Juliet, or from the grave of Walburg, though these roses will live in everlasting song.",
+    "\"No; the loveliest rose in the world I saw at the Lord's table,\" said the good old bishop."
+   ],
+   "mentions": [
+    "Mother"
    ]
   },
   {
@@ -778,6 +1506,15 @@
      "from": 76,
      "from_label": "Chapter 76"
     }
+   ],
+   "words": 1631,
+   "passages": [
+    "\"Bump\"—an old pot was thrown at a neighbor's door; and \"bang, bang,\" went the guns; for they were greeting the New Year.",
+    "He looked a personification of fasting; but he carried his nose very high, for he was related to the \"forty (k)nights,\" and was a weather prophet.",
+    "There he stood with his color pot in his hand, and that was the whole of his luggage."
+   ],
+   "mentions": [
+    "Mother"
    ]
   },
   {
@@ -805,6 +1542,15 @@
      "from": 77,
      "from_label": "Chapter 77"
     }
+   ],
+   "words": 15282,
+   "passages": [
+    "The wanderer sank, and went down to the Marsh King, as he is named, who rules in the great moorland empire beneath.",
+    "And the Viking woman wrote Runic characters against sorcery and spells of sickness, and threw them over the wretched child; but they did no good.",
+    "It seemed to me as if I were again in the pyramids of Egypt, and yet the waving elder trunk that had frightened me on the moor stood ever before me."
+   ],
+   "mentions": [
+    "Himself"
    ]
   },
   {
@@ -825,6 +1571,41 @@
      "from": 78,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 4220,
+   "passages": [
+    "In the city of Florence, not far from the Piazza del Granduca, runs a little street called Porta Rosa.",
+    "They walked on till they reached the picture gallery, and mounted the same staircase up which he had ridden that night on the Metal Pig.",
+    "He looked down, and there was Bellissima, little smooth-shaven Bellissima, barking as if she would have said, \"Here I am too; why are you sitting there?\""
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 967,
+   "passages": [
+    "In a nursery where a number of toys lay scattered about, a money-box stood on the top of a very high wardrobe.",
+    "\"Each has its own value,\" said the wagon; \"we cannot all be noblemen; there must be some to do the work.\"",
+    "\"Yes, and a fine noise you make,\" thought the audience, as the play went on."
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 481,
+   "passages": [
+    "He was quite unchanged, the dear old Moon, and had the same face exactly that he used to show when he peered down upon me through the willow trees on the moor."
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [],
+   "words": 307,
+   "passages": [
+    "Near her in the grass lay a speckled snake, but she heeded it not—she thought only of Bramah and of her betrothed."
    ]
   },
   {
@@ -838,6 +1619,116 @@
      "from": 80,
      "from_label": "Chapter 80"
     }
+   ],
+   "words": 251,
+   "passages": [
+    "Then the girl's father came out and scolded her; and I glided away and thought no more of the matter."
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 428,
+   "passages": [
+    "There are tragedies in every-day life, and tonight I saw the last act of one."
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 318,
+   "passages": [
+    "\"This evening I saw a German play acted,\" said the Moon."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 508,
+   "passages": [
+    "My eye penetrated into an apartment of the Louvre.",
+    "The evening twilight faded and my light shone doubly vivid upon the rich velvet that covered the throne of France."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "Beneath me floated the waves, throwing long shadows on the so-called graves of Odin, Thor, and Friga."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 641,
+   "passages": [
+    "A Hun's Grave lies there, and the sloe and blackthorn grow luxuriantly among the stones.",
+    "'I should not dislike a walk here with the miller's Christine,' said one—and they flew past."
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 270,
+   "passages": [
+    "He saw the captive giant at St. Helena, looking from the lonely rock across the wide ocean, while great thoughts swept through his soul."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 560,
+   "passages": [
+    "Several evenings had passed, and the Moon was in the first quarter.",
+    "The rocks heaved, the glaciers melted, and great masses of ice and snow came crashing down, shivering to fragments as they fall; it was a glorious Greenland summer night."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 452,
+   "passages": [
+    "In her solitude my old maid was always busy at the window, which was adorned in summer with pretty flowers, and in winter with cress, grown upon felt."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 541,
+   "passages": [
+    "\"I will give you a picture of Pompeii,\" said the Moon.",
+    "Anon I thought of the mourning mother beneath the cross at Golgotha, so deep was the expression of pain."
+   ],
+   "mentions": [
+    "Moon"
    ]
   },
   {
@@ -851,6 +1742,140 @@
      "from": 92,
      "from_label": "Chapter 92"
     }
+   ],
+   "words": 585,
+   "passages": [
+    "\"I looked through the windows of an editor's house,\" said the Moon.",
+    "It was he who wrote that nice review of my 'Reflections on Domestic Life."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 382,
+   "passages": [
+    "It had been sawn off at the top, and a stork had built his nest upon it; and he stood in this nest clapping with his beak."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 376,
+   "passages": [
+    "\"I was gliding over the Luneburg Heath,\" the Moon said."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 581,
+   "passages": [
+    "When he was yet a little boy, playing about with other boys, he was already Punch.",
+    "As he sat with his chin on his hands, his eyes turned up towards me, he looked like a grotesque monument—a Punch on a grave—peculiar and whimsical!"
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 206,
+   "passages": [
+    "'To-morrow you shall go out in your new clothes,' said her mother; and the little one looked up at her hat, and down at her frock, and smiled brightly."
+   ],
+   "mentions": [
+    "Moon",
+    "Mother"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 513,
+   "passages": [
+    "She has never heard the rolling of wheels or the hoof-tread of horses in her streets, through which the fish swim, while the black gondola glides spectrally over the green water.",
+    "It looks as if Genius had followed the caprices of a child, in the adornment of these singular temples."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 414,
+   "passages": [
+    "\"I looked down upon a great theatre,\" said the Moon."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 452,
+   "passages": [
+    "An old woman and her little granddaughter live there: they rule now in the palace of the Caesars, and show to strangers the remains of its past glories.",
+    "She mounted the stairs; they were steep, having been made up of rough blocks of broken marble and the capital of a fallen pillar."
+   ],
+   "mentions": [
+    "Moon",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 493,
+   "passages": [
+    "It was more than a fortnight since the Moon had shone.",
+    "No hostile tribes met them in their pathless route, no storms arose, no columns of sand whirled destruction over the journeying caravan."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [],
+   "words": 345,
+   "passages": [
+    "The doll must certainly have been crying too, for she stretched out her arms among the green branches, and looked quite mournful."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 199,
+   "passages": [
+    "St. Florian was represented pouring water on the burning house, and the Lord hung bleeding on the great cross by the wayside."
+   ],
+   "mentions": [
+    "Moon"
    ]
   },
   {
@@ -864,6 +1889,87 @@
      "from": 103,
      "from_label": "Chapter 103"
     }
+   ],
+   "words": 744,
+   "passages": [
+    "'In Heaven's name!' she cried, and aroused her husband in a frightened way.",
+    "At the same moment I looked at the halls of the Vatican, where the marble gods are enthroned."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 330,
+   "passages": [
+    "\"I will now give you a picture from Frankfort,\" said the Moon."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 178,
+   "passages": [
+    "'Ya-hip! ya-hip' Yes, certainly that was a very different thing to creeping about in the dark narrow chimneys! the air blew so fresh, and he could look over the whole city towards the green wood."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 541,
+   "passages": [
+    "\"Last night I looked down upon a town in China,\" said the Moon.",
+    "Or was his sin so great that, if he dared utter it, the Celestial Empire would punish it with death?"
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [],
+   "words": 222,
+   "passages": [
+    "With outspread wings he sank slowly, as a soap bubble sinks in the still air, till he touched the water."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [],
+   "words": 243,
+   "passages": [
+    "\"I will give you another picture of Sweden,\" said the Moon."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "In the middle of the shed stood a travelling carriage; the proprietor was inside, fast asleep, while the horses were being watered."
+   ],
+   "mentions": [
+    "Moon"
    ]
   },
   {
@@ -877,6 +1983,48 @@
      "from": 110,
      "from_label": "Chapter 110"
     }
+   ],
+   "words": 378,
+   "passages": [
+    "In the taproom of the little inn sat the bear leader, eating his supper; the bear was tied up outside, behind the wood pile—poor Bruin, who did nobody any harm, though he looked grim enough."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 261,
+   "passages": [
+    "The wind blew stormy and cold, the clouds flew hurriedly past; only for a moment now and then did the Moon become visible."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 415,
+   "passages": [
+    "One of them hopped about on one leg in his long white nightgown, and the other stood on a chair surrounded by the clothes of all the children, and declared he was acting Grecian statues."
+   ],
+   "mentions": [
+    "Moon"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 3631,
+   "passages": [
+    "On Sundays the young wife came down early, plucked a handful of the most beautiful roses, and put them into a glass of water, which she placed upon the cupboard.",
+    "\"It's only a sparrow,\" they said; they did not, however, let her go, but took her home with them, and every time she cried they hit her on the beak.",
+    "Up on the roof stood a metal chariot drawn by metal horses, and the goddess of Victory, also of metal, was driving."
    ]
   },
   {
@@ -890,6 +2038,25 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 3539,
+   "passages": [
+    "In China, you know, the emperor is a Chinese, and all those about him are Chinamen also.",
+    "When they heard it they were like people intoxicated; however it must have been with drinking tea, which is quite a Chinese custom.",
+    "The poor emperor, finding he could scarcely breathe with a strange weight on his chest, opened his eyes, and saw Death sitting there."
+   ],
+   "mentions": [
+    "Emperor"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 849,
+   "passages": [
+    "\"That was a terrible affair!\" said a hen, and in a quarter of the town, too, where it had not taken place.",
+    "The family has sharp ears, and they all heard every word that their neighbour had said."
    ]
   },
   {
@@ -933,6 +2100,15 @@
      "from": 116,
      "from_label": "Chapter 116"
     }
+   ],
+   "words": 1141,
+   "passages": [
+    "Father, and mother, and brothers, and sisters, were gone to the play; only little Anna and her grandpapa were left at home.",
+    "\"But they ought to speak in verses,\" said Anna, \"for I've heard that's the most charming way of all.\"",
+    "\"Do you notice this, little Anna?\" asked grandpapa."
+   ],
+   "mentions": [
+    "Holger Danske"
    ]
   },
   {
@@ -974,6 +2150,40 @@
      "from": 117,
      "from_label": "Chapter 117"
     }
+   ],
+   "words": 5009,
+   "passages": [
+    "People knew that he came from Bremen; it was not exactly his home, although his master resided there.",
+    "It is called the \"Venus Mountain,\" and the story goes that the \"Lady Venus,\" one of the heathen goddesses, keeps house there.",
+    "The Venus mountain stood out gray and bare, overshadowing the valley beneath."
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 2061,
+   "passages": [
+    "The boy was at this time about six years old, and already knew a great many stories out of the Bible, and several religious psalms.",
+    "The boy never forgot what his mother told him, and the tones of the old bell reverberated in his heart till he reached manhood.",
+    "The old church bell had still some comfort; it stood in the shelter of the church wall in Marbach, once so elevated, now quite forgotten."
+   ],
+   "mentions": [
+    "Bell"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 1279,
+   "passages": [
+    "The old man who said this looked old enough to be the grandfather of all present in the room.",
+    "They were very good to the poor; they fed them and clothed them, and in their benevolence there was judgment as well as true Christianity.",
+    "Afterwards, when the same fate befell the convent church, and the graveyard was destroyed, the grave-stone of Preben and Martha, like everything else, was sold to whoever would buy it."
+   ],
+   "mentions": [
+    "Martha"
    ]
   },
   {
@@ -987,6 +2197,12 @@
      "from": 120,
      "from_label": "Chapter 120"
     }
+   ],
+   "words": 3092,
+   "passages": [
+    "\"Tanta-ra-ra, the little boy is coming; Tanta-ra-ra, the little boy is coming.\"",
+    "It was Sunday morning, and you children stood round the table, singing the hymn that you sing every morning.",
+    "Then the old man came in, with a box containing many curious things to show him."
    ]
   },
   {
@@ -1000,6 +2216,32 @@
      "from": 121,
      "from_label": "Chapter 121"
     }
+   ],
+   "words": 2083,
+   "passages": [
+    "Every time I thought of this story, it seemed to me more and more charming; for it is with stories as it is with many people—they become better as they grow older.",
+    "But, having made up his mind to go to the fair, he determined to do so, if only to have a look at it; so on he went to the town with his cow.",
+    "\"Well, your old woman will give it you well when you get home,\" said one of the Englishmen."
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 2826,
+   "passages": [
+    "Whatever might happen, one thing seemed certain, that he would be separated from the watchman and his wife, whose family he looked upon as his own.",
+    "The third was a glow-worm, and how he found his way there the lamp could not imagine, yet there he was, and could really give light as well as the others.",
+    "On the window seat stood two curious flower-pots which a sailor, named Christian, had brought over from the East or West Indies."
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "Now we shall hear how Ole-Luk-Oie came every night during a whole week to the little boy named Hjalmar, and what he told him."
    ]
   },
   {
@@ -1020,6 +2262,66 @@
      "from": 123,
      "from_label": "Chapter 123"
     }
+   ],
+   "words": 380,
+   "passages": [
+    "\"Now pay attention,\" said Ole-Luk-Oie, in the evening, when Hjalmar was in bed, \"and I will decorate the room.\""
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [],
+   "words": 604,
+   "passages": [
+    "As soon as Hjalmar was in bed, Ole-Luk-Oie touched, with his little magic wand, all the furniture in the room, which immediately began to chatter, and each article only talked of itself.",
+    "'Twas in my arms thy lisping tongue First spoke the half-remembered word, While o'er thy tottering steps I hung, My fond protection to afford."
+   ],
+   "mentions": [
+    "Hjalmar",
+    "Ole-Luk-Oie"
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 554,
+   "passages": [
+    "Hjalmar could hear it in his sleep; and when Ole-Luk-Oie opened the window, the water flowed quite up to the window-sill.",
+    "Then the stork told them all about warm Africa, of the pyramids, and of the ostrich, which, like a wild horse, runs across the desert."
+   ],
+   "mentions": [
+    "Hjalmar",
+    "Ole-Luk-Oie"
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 513,
+   "passages": [
+    "\"But how can I get through the little mouse-hole in the floor?\" asked Hjalmar.",
+    "On the right stood all the little lady-mice, whispering and giggling, as if they were making game of each other."
+   ],
+   "mentions": [
+    "Hjalmar",
+    "Ole-Luk-Oie"
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [],
+   "words": 744,
+   "passages": [
+    "Your sister's large doll, that is dressed like a man, and is called Herman, intends to marry the doll Bertha.",
+    "\"The hen is a sensible woman,\" said the doll Bertha."
+   ],
+   "mentions": [
+    "Hjalmar",
+    "Ole-Luk-Oie"
    ]
   },
   {
@@ -1040,6 +2342,29 @@
      "from": 129,
      "from_label": "Chapter 129"
     }
+   ],
+   "words": 382,
+   "passages": [
+    "\"Am I to hear any more stories?\" asked little Hjalmar, as soon as Ole-Luk-Oie had sent him to sleep."
+   ],
+   "mentions": [
+    "Hjalmar",
+    "Ole-Luk-Oie"
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [],
+   "words": 467,
+   "passages": [
+    "He is also called Ole-Luk-Oie but he never visits any one but once, and when he does come, he takes him away on his horse, and tells him stories as they ride along.",
+    "\"You need have no fear of him,\" said Ole-Luk-Oie, \"if you take care and keep a good conduct book.\""
+   ],
+   "mentions": [
+    "Death",
+    "Hjalmar",
+    "Ole-Luk-Oie"
    ]
   },
   {
@@ -1053,6 +2378,38 @@
      "from": 131,
      "from_label": "Chapter 131"
     }
+   ],
+   "words": 427,
+   "passages": [
+    "He loved neither the English governess novels nor the French ones, which he called a mixture of empty wind and raisin-stalks: he wanted biographies, and descriptions of the wonders of, the world."
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [],
+   "words": 1446,
+   "passages": [
+    "Among the books which I had lately lent Ole, was one which had greatly rejoiced and occupied him.",
+    "On last New Year's eve I was reading the book, and had lost myself in it so completely, that I forgot my usual New Year's diversion, namely, the wild hunt to Amack.",
+    "It fell, no doubt, on the hill by the Bay of Plensberg, where the Danebrog waves over the graves of Schleppegrell, Lasloes, and their comrades."
+   ],
+   "mentions": [
+    "Ole"
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 706,
+   "passages": [
+    "Ole spoke of the toasts that were drunk on the transition from the Old Year into the New—from one grave into the other, as he said.",
+    "\"That's the history of the glasses,\" said the tower-keeper Ole, \"and it can be told with lacquer or only with grease; but I give it you with both!\""
+   ],
+   "mentions": [
+    "Ole",
+    "Prince Carnival"
    ]
   },
   {
@@ -1066,6 +2423,16 @@
      "from": 134,
      "from_label": "Chapter 134"
     }
+   ],
+   "words": 1581,
+   "passages": [
+    "\"It was splendid!\" they said; but it was a little too strong for me, and besides, I was obliged to mount up on my visit to Ole.",
+    "Yes, Death is the omnibus conductor, and he is the passport writer, and he countersigns our service-book, and he is director of the savings bank of life.",
+    "There is certainly a talk about one who was not allowed to go—they call him the Wandering Jew: he has to ride behind the omnibus."
+   ],
+   "mentions": [
+    "Death",
+    "Ole"
    ]
   },
   {
@@ -1107,6 +2474,12 @@
      "from": 135,
      "from_label": "Chapter 135"
     }
+   ],
+   "words": 2297,
+   "passages": [
+    "She was an honorable matron; but Agent Fabs, whom she used to call \"Flabs,\" declared that our aunt was stage-struck.",
+    "\"But I was there seven-and-thirty times,\" said our aunt, \"and I shall always remember Mr. Sivertsen for that.\"",
+    "Let Herr Fabs see how he would get in himself; but what he said of the performers, tragedians and comedians, singers and dancers, that was the most rascally of all."
    ]
   },
   {
@@ -1120,6 +2493,41 @@
      "from": 136,
      "from_label": "Chapter 136"
     }
+   ],
+   "words": 5464,
+   "passages": [
+    "So the North Wind began to relate his adventures, whence he came, and where he had been for a whole month.",
+    "\"They will excuse you, as you were asleep,\" said the East Wind; and then they flew on faster than ever.",
+    "The East Wind gave her the palm-leaf, on which was written the history of the phoenix; and her eyes sparkled with joy."
+   ],
+   "mentions": [
+    "Death",
+    "Wind"
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [],
+   "words": 1317,
+   "passages": [
+    "\"All the world is turning yellow, I suppose,\" said they,—and perhaps they were right.",
+    "The moss closed itself round him, and there he lay, a captive indeed, but not unnoticed by God.",
+    "But the young maiden stood at the open garret window, with sparkling eyes and the rosy hue of health on her cheeks, she folded her thin hands over the pea-blossom, and thanked God for what He had done."
+   ],
+   "mentions": [
+    "Himself",
+    "Mother"
+   ]
+  },
+  {
+   "chapter": 138,
+   "label": "Chapter 138",
+   "people": [],
+   "words": 891,
+   "passages": [
+    "You are only a servant, and before you came I had many like you, some of the goose family, and others of English manufacture.",
+    "He wrote it in the form of a parable, and called it \"The Master and the Instruments.\""
    ]
   },
   {
@@ -1140,6 +2548,25 @@
      "from": 139,
      "from_label": "Chapter 139"
     }
+   ],
+   "words": 5677,
+   "passages": [
+    "Birds from the Polar regions came flying here, and of course the stork and the swallow were not absent.",
+    "\"I think the Seer has been badly served,\" said the second brother, \"but the Hearer may be more successful.\"",
+    "They came in clouds till the air became darkened with birds as it was with the cloud of locusts over the land of Egypt."
+   ],
+   "mentions": [
+    "Death"
+   ]
+  },
+  {
+   "chapter": 140,
+   "label": "Chapter 140",
+   "people": [],
+   "words": 502,
+   "passages": [
+    "In the Garden of Paradise, beneath the Tree of Knowledge, bloomed a rose bush.",
+    "He wings his way in the glimmer of the Northern Lights over the plains of Lapland, and hops among the yellow flowers in the short Greenland summer."
    ]
   },
   {
@@ -1153,6 +2580,12 @@
      "from": 141,
      "from_label": "Chapter 141"
     }
+   ],
+   "words": 2188,
+   "passages": [
+    "\"The Portuguese had certainly a great flow of language,\" they said to the little bird.",
+    "The witty little duck said of the Portuguese, that the old lady was getting quite a \"doting ducky,\" All the other ducks laughed at this.",
+    "The Portuguese did not listen to him, but began eating as fast as she could, and made a good meal."
    ]
   },
   {
@@ -1201,6 +2634,16 @@
      "from": 142,
      "from_label": "Chapter 142"
     }
+   ],
+   "words": 7032,
+   "passages": [
+    "One morning George was sent up to carry the General the letters and newspapers that had been delivered at the porter's room in the morning.",
+    "And George was fairly wild with delight yesterday at the good reception he met with at the Count's, and so am I to-day, after speaking to the great man.",
+    "He stepped backwards into his bed-room, locked the door behind him, and left Mr. George standing alone."
+   ],
+   "mentions": [
+    "Himself",
+    "Peter"
    ]
   },
   {
@@ -1319,6 +2762,25 @@
      "from": 143,
      "from_label": "Chapter 143"
     }
+   ],
+   "words": 5254,
+   "passages": [
+    "One heard the screaming into the poultry-house, where Poultry Meg sat with the ducklings running to and fro over her wooden shoes.",
+    "Marie Grubbe took her gun in her hand and went out to the heath, and shot hares and foxes, and whatever birds she could hit.",
+    "\"You have to work hard,\" said Holberg one day, when she was dipping clothes in the strong soapy water, and was obliged herself to split the logs for the fire."
+   ],
+   "mentions": [
+    "Mother",
+    "Norway"
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [],
+   "words": 384,
+   "passages": [
+    "So he came home again and was sad, for he would have liked very much to have a real princess."
    ]
   },
   {
@@ -1346,6 +2808,12 @@
      "from": 145,
      "from_label": "Chapter 145"
     }
+   ],
+   "words": 4695,
+   "passages": [
+    "It was the rich young Roman girl, the noble maiden; and for the first time he looked at his work with satisfaction.",
+    "Songs were sung and ditties were played on the guitar; presently the Salterello sounded, and the merry dance began.",
+    "The brothers came forward affectionately to welcome him, and his inauguration was as a Sunday feast."
    ]
   },
   {
@@ -1359,6 +2827,26 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 1663,
+   "passages": [
+    "His inborn cheerfulness, he said, had been tested by a member of the Polytechnic Institution, and the experiment had made him completely happy.",
+    "It is the same with people in the world; they are rubbed about on this spherical globe till the electric spark comes upon them, and then we have a Napoleon, or a Luther, or some one of the kind.",
+    "After a while I found myself lying on my bed in my room; but how I got there, or how I got away at all from the Polytechnic professor, he may perhaps know, I don't."
+   ],
+   "mentions": [
+    "Moses"
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [],
+   "words": 1201,
+   "passages": [
+    "The snail certainly took half a year to get over the threshold of the door; but he injured himself, and broke his collar-bone by the haste he made.",
+    "No; there is something else on which more stress should be laid, and which ought not be left unnoticed.",
+    "\"What is the first prize?\" asked the earthworm, who had overslept the time, and only now came up."
    ]
   },
   {
@@ -1372,6 +2860,43 @@
      "from": 148,
      "from_label": "Chapter 148"
     }
+   ],
+   "words": 2273,
+   "passages": [
+    "But the old lady knew nothing of their being red, for she would never have allowed Karen to be confirmed in red shoes, as she was now to be.",
+    "The sun was shining gloriously, so Karen and the old lady went along the footpath through the corn, where it was rather dusty.",
+    "Then she knew that she was forsaken by every one and damned by the angel of God."
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [],
+   "words": 3130,
+   "passages": [
+    "\"Everything in the right place!\" the pedlar said when he had at last safely got out of Sodom and Gomorrah, as he called it.",
+    "She had a healthy mind, noble in thought and deed, and with a heart full of love for everything that God had created.",
+    "My mother and the nobleman were alone in the room, when he suddenly noticed an old woman on crutches come limping into the courtyard; she came every Sunday to carry a gift away with her."
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 150",
+   "people": [],
+   "words": 493,
+   "passages": [
+    "Not far from Smyrna, where the merchant drives his loaded camels, proudly arching their long necks as they journey beneath the lofty pines over holy ground, I saw a hedge of roses.",
+    "The rose faded with grief, and lay between the leaves of the book, which he opened in his own home, saying, \"Here is a rose from the grave of Homer.\""
+   ]
+  },
+  {
+   "chapter": 151,
+   "label": "Chapter 151",
+   "people": [],
+   "words": 859,
+   "passages": [
+    "\"Only wait till my time comes,\" he said; \"I shall do more than grow roses, bear nuts, or give milk, like the hazel-bush, the cows and the sheep.\"",
+    "And the rose tree went on blooming in innocence, while the snail lay idling in his house—the world was nothing to him."
    ]
   },
   {
@@ -1464,6 +2989,40 @@
      "from": 152,
      "from_label": "Chapter 152"
     }
+   ],
+   "words": 13420,
+   "passages": [
+    "The wide sea is the highroad from nation to nation; journey in thought; then, to sunny Spain.",
+    "\"Ours are better,\" said the old fisherman, Jurgen's foster-father; \"these have no strength.\"",
+    "This boast cost him his life; for when he went home Niels followed him, and cut his throat, intending to rob the murdered man of the gold, which did not exist."
+   ],
+   "mentions": [
+    "Jewish",
+    "Karen",
+    "Martha",
+    "Mary",
+    "Norway"
+   ]
+  },
+  {
+   "chapter": 153,
+   "label": "Chapter 153",
+   "people": [],
+   "words": 765,
+   "passages": [
+    "\"There will not be a dry thread left on the poor people who are out in this weather,\" he said.",
+    "And all good children, both girls and boys, whom he told about this, were on their guard against wicked Cupid; but he deceives them all the same, for he is very deep."
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 154",
+   "people": [],
+   "words": 4936,
+   "passages": [
+    "The sun took away even what was left of it, and he saw nothing of it till the evening, after sunset.",
+    "As soon as you found that I have travelled enough to be trusted alone, I went my own way, and I am now in the most brilliant circumstances.",
+    "Being a princess, she was not obliged to stand upon much ceremony, so she said to him without hesitation, \"Your illness consists in not being able to cast a shadow.\""
    ]
   },
   {
@@ -1484,6 +3043,36 @@
      "from": 155,
      "from_label": "Chapter 155"
     }
+   ],
+   "words": 1774,
+   "passages": [
+    "\"Then you shall be the twelfth,\" said the old Chinaman.",
+    "\"The old Chinaman is coming,\" cried the little shepherdess in a fright, and down she fell on one knee.",
+    "The family had the Chinaman's back mended, and a strong rivet put through his neck; he looked as good as new, but he could no longer nod his head."
+   ],
+   "mentions": [
+    "Billy-goat"
+   ]
+  },
+  {
+   "chapter": 156,
+   "label": "Chapter 156",
+   "people": [],
+   "words": 1906,
+   "passages": [
+    "This gentleman was not aware that the shilling lay at the bottom of his purse when he started, till he one day found it between his fingers.",
+    "'I am positively obliged to pass this shilling to somebody,' said she; 'I cannot, with the best intentions, lay by a bad shilling.",
+    "The woman took me home again with her, and looking at me very earnestly, she said, 'No, I will not try to deceive any one with thee again."
+   ]
+  },
+  {
+   "chapter": 157,
+   "label": "Chapter 157",
+   "people": [],
+   "words": 932,
+   "passages": [
+    "The collar had become so old that he began to think about getting married; and one day he happened to find himself in the same washing-tub as a garter.",
+    "\"You might know I should think of it,\" answered the hair brush; \"I am engaged to the boot-jack.\""
    ]
   },
   {
@@ -1506,6 +3095,22 @@
      "from": 158,
      "from_label": "Chapter 158"
     }
+   ],
+   "words": 1966,
+   "passages": [
+    "\"There it comes again, from the other side,\" said the Snow Man, who supposed the sun was showing himself once more.",
+    "\"The cold is delightful,\" said the Snow Man; \"but do tell me tell me; only you must not clank your chain so; for it jars all through me when you do that.\"",
+    "\"I might as well go,\" said the Snow Man, \"for I think I am breaking up as it is.\""
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [],
+   "words": 521,
+   "passages": [
+    "The most lovely landscapes appeared like boiled spinach, and the people became hideous, and looked as if they stood on their heads and had no bodies.",
+    "They carried the glass about everywhere, till at last there was not a land nor a people who had not been looked at through this distorted mirror."
    ]
   },
   {
@@ -1526,6 +3131,61 @@
      "from": 161,
      "from_label": "Chapter 161"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "\"See there are the white bees swarming,\" said Kay's old grandmother one day when it was snowing.",
+    "Then the little ones held each other by the hand, and kissed the roses, and looked at the bright sunshine, and spoke to it as if the Christ-child were there.",
+    "\"Look in this glass, Gerda,\" said he; and she saw how every flake of snow was magnified, and looked like a beautiful flower or a glittering star."
+   ],
+   "mentions": [
+    "Snow Man"
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [],
+   "words": 2817,
+   "passages": [
+    "Nobody knew where it went; many tears were shed for him, and little Gerda wept bitterly for a long time.",
+    "On the table stood beautiful cherries, and Gerda had permission to eat as many as she would.",
+    "Then Gerda went to the buttercups that were glittering amongst the bright green leaves."
+   ],
+   "mentions": [
+    "Gerda",
+    "Kay"
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [],
+   "words": 2552,
+   "passages": [
+    "So then she told the crow the whole story of her life and adventures, and asked him if he had seen little Kay.",
+    "\"It must be Kay,\" said Gerda, \"I know he had new boots on, I have heard them creak in grandmother's room.\"",
+    "Then little Gerda wept and told her story, and all that the crows had done to help her."
+   ],
+   "mentions": [
+    "Gerda",
+    "Kay"
+   ]
+  },
+  {
+   "chapter": 164,
+   "label": "Chapter 164",
+   "people": [],
+   "words": 1630,
+   "passages": [
+    "She was a wild and naughty girl, and the mother called her an ugly thing, and had not time to kill Gerda.",
+    "So she took Gerda to a corner of the hall, where some straw and carpets were laid down.",
+    "But Gerda could not close her eyes at all; she knew not whether she was to live or die."
+   ],
+   "mentions": [
+    "Gerda",
+    "Kay",
+    "Snow Man"
    ]
   },
   {
@@ -1546,6 +3206,35 @@
      "from": 165,
      "from_label": "Chapter 165"
     }
+   ],
+   "words": 1214,
+   "passages": [
+    "So when Gerda was warmed, and had taken something to eat and drink, the woman wrote a few words on the dried fish, and told Gerda to take great care of it.",
+    "The reindeer told his own story first, and then little Gerda's, and the Finlander twinkled with her clever eyes, but she said nothing.",
+    "Their number continued to increase more and more; and by the time Gerda had finished her prayers, a whole legion stood round her."
+   ],
+   "mentions": [
+    "Gerda",
+    "Kay",
+    "Snow Man"
+   ]
+  },
+  {
+   "chapter": 166,
+   "label": "Chapter 166",
+   "people": [],
+   "words": 1614,
+   "passages": [
+    "She called the lake \"The Mirror of Reason,\" and said that it was the best, and indeed the only one in the world.",
+    "And he looked all around him, and said, \"How cold it is, and how large and empty it all looks,\" and he clung to Gerda, and she laughed and wept for joy.",
+    "She knew Gerda directly, and Gerda remembered her: it was a joyful meeting."
+   ],
+   "mentions": [
+    "Finland",
+    "Gerda",
+    "Kay",
+    "Lapland",
+    "Snow Man"
    ]
   },
   {
@@ -1566,6 +3255,15 @@
      "from": 167,
      "from_label": "Chapter 167"
     }
+   ],
+   "words": 1499,
+   "passages": [
+    "\"When will it be summer?\" asked the Flower, and she repeated this question each time a new sunbeam made its way down to her.",
+    "The Flower went forth on her journey, and lay in the post-bag, and was pressed and crushed, which was not at all pleasant; but that soon came to an end.",
+    "He took hold of the letter very roughly, and threw the verses away, so that the Flower fell on the ground."
+   ],
+   "mentions": [
+    "Wind"
    ]
   },
   {
@@ -1586,6 +3284,95 @@
      "from": 168,
      "from_label": "Chapter 168"
     }
+   ],
+   "words": 2779,
+   "passages": [
+    "The second brother of course knew better how to build than poor Margaret, for he served an apprenticeship to learn it.",
+    "And the old woman curtsied as well as she could; she thought it must be St. Peter himself who spoke to her.",
+    "The people came from the town, and walked upon it, and they say there were dancing and skating upon it, I believe, and a great feasting."
+   ],
+   "mentions": [
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [],
+   "words": 603,
+   "passages": [
+    "\"We had such an excellent dinner yesterday,\" said an old mouse of the female sex to another who had not been present at the feast.",
+    "They left home early in May, and none of them returned till the first of May in the following year, and then only three of them."
+   ]
+  },
+  {
+   "chapter": 170,
+   "label": "Chapter 170",
+   "people": [],
+   "words": 1843,
+   "passages": [
+    "There I found plenty of delicate food, but no opportunity for learning how to make soup from a sausage skewer.",
+    "They were as merry as ever at sunset and in the moonlight, but I took no part in the merry-making.",
+    "Then commenced such music that it sounded like a thousand glass bells, and was so full and strong that I thought it must be the song of the swans."
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 171",
+   "people": [],
+   "words": 1913,
+   "passages": [
+    "'Go to the ant and learn wisdom,' said the great Jewish king.",
+    "She said a great deal which was no doubt very clever; yet to me it sounded like nonsense.",
+    "Sit you down now under the green bindwood and pay attention, when Phantaesus comes I will find an opportunity to lay hold of his wing and to pull out one of the little feathers."
+   ],
+   "mentions": [
+    "Jewish"
+   ]
+  },
+  {
+   "chapter": 172,
+   "label": "Chapter 172",
+   "people": [],
+   "words": 996,
+   "passages": [
+    "There was a lamp burning, but the walls were so black that they only looked the blacker for it.",
+    "It grew dark, and as night was coming on I found a lodging in an old tower, where dwelt a watchman and an owl.",
+    "'Soup from a sausage skewer,' said she, 'is only a proverb amongst mankind, and may be understood in many ways."
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 173",
+   "people": [],
+   "words": 449,
+   "passages": [
+    "\"No,\" said the mouse; \"only in the tail of the mouse-king is this power contained.\""
+   ]
+  },
+  {
+   "chapter": 174,
+   "label": "Chapter 174",
+   "people": [],
+   "words": 1885,
+   "passages": [
+    "They will hang one, And fry another; They will shoot a third, And roast his brother.",
+    "\"I don't want to fly,\" said one of the young storks, creeping back into the nest.",
+    "So they all did what their mother had arranged, and from that day, even till now, all the storks have been called Peter."
+   ],
+   "mentions": [
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 175",
+   "people": [],
+   "words": 1634,
+   "passages": [
+    "And the people gave a cheer for the speech, but they shouted much louder for the Harlequin, when he appeared in front of the platform, and made a grimace at them.",
+    "\"One never forgets a feast like that, however old one may grow,\" said grandfather.",
+    "The weathercock flew to the opposite house, where he perched, looking the picture of malice—so the neighbors said."
    ]
   },
   {
@@ -1599,6 +3386,49 @@
      "from": 176,
      "from_label": "Chapter 176"
     }
+   ],
+   "words": 2037,
+   "passages": [
+    "And there were many songs, and yet even more tears; till at length Night said, \"Go to the right, into the dark forest of fir-trees; for I saw Death take that road with your little child.\"",
+    "\"He has not arrived here yet,\" said an old gray-haired woman, who was walking about, and watering Death's hothouse.",
+    "There rushed through the hothouse a chill of icy coldness, and the blind mother felt that Death had arrived."
+   ],
+   "mentions": [
+    "Death"
+   ]
+  },
+  {
+   "chapter": 177,
+   "label": "Chapter 177",
+   "people": [],
+   "words": 369,
+   "passages": [
+    "We look at the numerous ships, and at the Swedish coast on the opposite side of the sound, rising far above the surface of the waters which mirror the glow of the evening sky."
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [],
+   "words": 534,
+   "passages": [
+    "The heathens on the Pomerian coast bent the knee, and the Danish swans came with the banner of the Cross and with the drawn sword.",
+    "One let his pinions glide over the strings of the golden harp, and it resounded through the North."
+   ],
+   "mentions": [
+    "Emperor",
+    "Norway"
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 179",
+   "people": [],
+   "words": 1513,
+   "passages": [
+    "\"Superbe, charmant,\" said the ladies of the court, for they all prattled French, one worse than the other.",
+    "\"Good day, emperor,\" he said, \"could you not give me some employment at the court?\"",
+    "\"He will have a hundred kisses from the princess,\" said the lady, who had gone down to ask him."
    ]
   },
   {
@@ -1612,6 +3442,29 @@
      "from": 180,
      "from_label": "Chapter 180"
     }
+   ],
+   "words": 1440,
+   "passages": [
+    "But the young Scotch lady looked round, for a long time, in an undecided way.",
+    "And the Thistle pictured this to himself in such a lively manner, that at last he said, with full conviction, \"I am to be transplanted into a pot.\"",
+    "He became more and more thoughtful—kept on thinking and thinking till near Christmas, and then a flower of thought came forth."
+   ],
+   "mentions": [
+    "Sunbeam"
+   ]
+  },
+  {
+   "chapter": 181,
+   "label": "Chapter 181",
+   "people": [],
+   "words": 1587,
+   "passages": [
+    "The dead man is he whom they have been sent to seek—Firdusi—who has wandered the Thorny road of honor even to the end.",
+    "The discoverer of a world—he who lifted the American gold land from the sea, and gave it to his king—he is rewarded with iron chains.",
+    "We are in America, on the margin of one of the largest rivers; an innumerable crowd has gathered, for it is said that a ship is to sail against the wind and weather, bidding defiance to the elements."
+   ],
+   "mentions": [
+    "Denmark"
    ]
   },
   {
@@ -1625,6 +3478,37 @@
      "from": 181,
      "from_label": "Chapter 181"
     }
+   ],
+   "words": 735,
+   "passages": [
+    "It is the coast of Ireland that they see, but the passengers are still asleep; they will not be called till they are exactly over England.",
+    "The air steamboat flies over the country whence Columbus went forth, where Cortez was born, and where Calderon sang dramas in sounding verse."
+   ],
+   "mentions": [
+    "Norway",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 183",
+   "people": [],
+   "words": 1736,
+   "passages": [
+    "They shouldered arms and looked straight before them, and wore a splendid uniform, red and blue.",
+    "\"Tin soldier,\" said the goblin, \"don't wish for what does not belong to you.\"",
+    "Then he heard a roaring sound quite terrible enough to frighten the bravest man."
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 184",
+   "people": [],
+   "words": 2884,
+   "passages": [
+    "Then he closed the lid, seated the dog upon it again, and walked into another chamber, And, sure enough, there sat the dog with eyes as big as mill-wheels.",
+    "\"I tell you what,\" said the soldier, \"if you don't tell me what you are going to do with it, I will draw my sword and cut off your head.\"",
+    "Then she went home to bed, and the dog presently returned with the princess."
    ]
   },
   {
@@ -1687,6 +3571,22 @@
      "from": 185,
      "from_label": "Chapter 185"
     }
+   ],
+   "words": 2831,
+   "passages": [
+    "She certainly had not much to tell of the things up above, but she knew this, and all the Frogs knew it, that the well was not all the world.",
+    "\"Now I shall resume my journey,\" said the little Toad; for she always felt a longing for something better.",
+    "The one sang and wrote joyously of everything that God had created, and how it was mirrored in his heart."
+   ]
+  },
+  {
+   "chapter": 186,
+   "label": "Chapter 186",
+   "people": [],
+   "words": 900,
+   "passages": [
+    "Each time it came back, as it touched the earth, it gave a higher leap than before, either because it longed to fly upwards, or from having a Spanish cork in its body.",
+    "The top, also, was no longer young; but there came a day when he looked handsomer than ever; for he was gilded all over."
    ]
   },
   {
@@ -1700,6 +3600,49 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 7421,
+   "passages": [
+    "As the people went in, John followed them; he heard God's word, joined in singing the psalms, and listened to the preacher.",
+    "But after all the people were gone away, the stranger, who came with John, said that he could soon set her to rights.",
+    "The traveller then returned to the inn where John still slept, took off his wings and laid down on the bed, for he was very tired."
+   ]
+  },
+  {
+   "chapter": 188,
+   "label": "Chapter 188",
+   "people": [],
+   "words": 732,
+   "passages": [
+    "Their mother, too, had always spoken to them of right and justice, and exhorted them to keep to the truth, which she said was the countenance of the Lord in this world.",
+    "Their mother called them by their names: \"Anders Sandoe\" and \"Hans Christian.\""
+   ],
+   "mentions": [
+    "Denmark"
+   ]
+  },
+  {
+   "chapter": 189,
+   "label": "Chapter 189",
+   "people": [],
+   "words": 665,
+   "passages": [
+    "In the shed stood two Maidens of this kind.",
+    "\"I presume you have never heard of what is called 'European necessity?'\" observed the honest Measuring Tape."
+   ]
+  },
+  {
+   "chapter": 190,
+   "label": "Chapter 190",
+   "people": [],
+   "words": 3776,
+   "passages": [
+    "The stork walking about on his long red legs chattered in the Egyptian language, which he had learnt from his mother.",
+    "After he had been on the moor two days, there came two wild geese, or rather goslings, for they had not been out of the egg long, and were very saucy.",
+    "As they mounted higher and higher in the air, the ugly little duckling felt quite a strange sensation as he watched them."
+   ],
+   "mentions": [
+    "Egyptian"
    ]
   },
   {
@@ -1720,6 +3663,50 @@
      "from": 191,
      "from_label": "Chapter 191"
     }
+   ],
+   "words": 6266,
+   "passages": [
+    "When little Knud heard this dream, it seemed as if he could not bear the mocking and jeering again; how could he dare to go into the water now, after Joanna's dream!",
+    "All this Knud saw at a glance, and yet, in truth, he saw nothing but Joanna.",
+    "He saw but half the world around him; the other half he carried with him in his inward thoughts; and this is the condition in which he left Nuremberg."
+   ],
+   "mentions": [
+    "Copenhagen"
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 192",
+   "people": [],
+   "words": 912,
+   "passages": [
+    "The younger of these men had brought with him from home his best, his dearest treasure—a Bible, which his grandmother had given him on his departure.",
+    "That very morning the letter had arrived from the cold regions of the north; there, where the absent one was sweetly sleeping under the protecting hand of God."
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 193",
+   "people": [],
+   "words": 1271,
+   "passages": [
+    "He wanted to become one by Easter, and to marry, and to live by poetry.",
+    "\"We have also some near relations in the home of the potatoes, but higher towards the north than they grew,\" said the Sloes.",
+    "\"Why, then, you can't be a poet by Easter,\" said the wise woman."
+   ],
+   "mentions": [
+    "Norway"
+   ]
+  },
+  {
+   "chapter": 194,
+   "label": "Chapter 194",
+   "people": [],
+   "words": 981,
+   "passages": [
+    "He brought enormous wealth home from the conquered towns, and gradually accumulated in his residence riches which could nowhere be equalled.",
+    "Higher and higher rose the eagles up into the air; then God sent one of his numberless angels against the ship.",
+    "They entered the ships and the prince was approaching his own, when God sent a swarm of gnats—one swarm of little gnats."
    ]
   },
   {
@@ -1733,6 +3720,12 @@
      "from": 195,
      "from_label": "Chapter 195"
     }
+   ],
+   "words": 6350,
+   "passages": [
+    "Then poor Eliza wept, and thought of her eleven brothers, who were all away.",
+    "As the sun rose higher, Eliza saw before her, floating on the air, a range of mountains, with shining masses of ice on their summits.",
+    "When Eliza saw all these things which lay so near her heart, a smile played around her mouth, and the crimson blood rushed to her cheeks."
    ]
   },
   {
@@ -1753,6 +3746,18 @@
      "from": 196,
      "from_label": "Chapter 196"
     }
+   ],
+   "words": 4596,
+   "passages": [
+    "The Story that used to visit him of its own accord no longer came and knocked at his door.",
+    "And the man asked about the Story, and inquired if the Moor-woman had met it in her journeyings.",
+    "That was a great event in the marsh, and accordingly all the Will-o'-the-Wisps, male and female, went dancing like little lights across the moor."
+   ],
+   "mentions": [
+    "Dryad",
+    "Fortune",
+    "Holger Danske",
+    "King Waldemar"
    ]
   },
   {
@@ -1780,6 +3785,21 @@
      "from": 197,
      "from_label": "Chapter 197"
     }
+   ],
+   "words": 4318,
+   "passages": [
+    "Stranger guests came from far and near, music sounded, goblets clashed, and I,\" said the Wind, \"was not able to drown the noise.",
+    "But the great man's daughters are still young, and little Ida is a rose as fair to look upon as on the day when the shipbuilder first saw her.",
+    "Ida and Anna Dorothea wept bitterly, Joanna stood, pale and proud, biting her lips till the blood came; but what could that avail?"
+   ],
+   "mentions": [
+    "Anna",
+    "Egyptian",
+    "Fortune",
+    "Ida",
+    "Joanna",
+    "King Waldemar",
+    "Wind"
    ]
   }
  ]

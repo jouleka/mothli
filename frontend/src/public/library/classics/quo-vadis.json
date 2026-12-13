@@ -1,7 +1,7 @@
 {
  "slug": "quo-vadis",
  "rank": 214,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2853,
  "title": "Quo Vadis: A Narrative of the Time of Nero",
  "author": "Henryk Sienkiewicz",
@@ -135,6 +135,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4637,
+   "passages": [
+    "After that feast, at which he was bored by the jesting of Vatinius with Nero, Lucan, and Seneca, he took part in a diatribe as to whether woman has a soul.",
+    "“I understand him,” answered Vinicius; “but in his place I should have done something else.”",
+    "The mother died soon after, and Hister, not knowing what to do with the daughter, sent her to Pomponius, the governor of all Germany."
    ]
   },
   {
@@ -197,6 +203,22 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6769,
+   "passages": [
+    "The litter was waiting long since; hence they took their places, and Petronius gave command to bear them to the Vicus Patricius, to the house of Aulus.",
+    "But before he had begun, they turned in to the Vicus Patricius, and soon found themselves before the dwelling of Aulus.",
+    "“Vinicius is right,” thought he, “and my Chrysothemis is old, old!—as Troy!”"
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Cæsar",
+    "Ethiopians",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Rufinus"
    ]
   },
   {
@@ -217,6 +239,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 882,
+   "passages": [
+    "Let Pomponia meditate with Seneca or Cornutus over the question of what their great Logos is.",
+    "Chrysothemis seemed to me too a daughter of Jove, and still I did not marry her, just as Nero did not marry Acte, though they called her a daughter of King Attalus."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina"
    ]
   },
   {
@@ -230,6 +266,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2529,
+   "passages": [
+    "And he pushed her aside gently; but she said,—“God grant thy fate and mine to be one, O Aulus!”",
+    "And he went to the atrium quickly, so as not to let himself be conquered by emotion unworthy of a Roman and a general.",
+    "She wrote a few words also, committing care over Lygia to Nero’s freedwoman, Acte."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina"
    ]
   },
   {
@@ -243,6 +294,41 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1400,
+   "passages": [
+    "They told him that Cæsar was occupied in singing with the lute-player, Terpnos, and that in general he did not receive those whom he himself had not summoned.",
+    "Then he gave command to carry him to the house of Vinicius, whom he found at sword practice with his domestic trainer.",
+    "Finally, the thought was no little consolation to him, that should Lygia not be rescued she would be avenged and protected by death from disgrace."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1560,
+   "passages": [
+    "Vinicius looked for some time with astonished eyes on Petronius; then he said,—“Pardon me; I love her, and love is disturbing my faculties.”",
+    "She is a good soul, that Acte; hence I gave command to deliver Lygia to her.",
+    "To-day I must pour out a little wine to the shades of Protagoras, Prodicus, and Gorgias."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina"
    ]
   },
   {
@@ -328,6 +414,47 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 10118,
+   "passages": [
+    "But Acte, hearing of these hesitations, looked at her with astonishment as if the maiden were talking in a fever.",
+    "The sound of the music, the odor of flowers and of Arabian perfumes, began to daze her.",
+    "All knew that the divine poet and singer had composed a new hymn to Venus, compared with which Lucretius’s hymn was as the howl of a yearling wolf."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Circus",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Otho",
+    "Petronius",
+    "Pomponia Græcina",
+    "Seneca",
+    "Vespasian"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2447,
+   "passages": [
+    "In this way they went from the triclinium to the adjoining chamber, and thence to the gallery leading to Acte’s apartments.",
+    "She had heard of many miracles among Christians, and she thought now that everything said of them was true, since Lygia was praying.",
+    "When drunk, Vinicius had said that he would send his slaves for her in the evening."
+   ],
+   "mentions": [
+    "Acte",
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Ursus"
    ]
   },
   {
@@ -341,6 +468,24 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2575,
+   "passages": [
+    "She felt a certain delight even in the thought that she was sacrificing plenty and comfort for her Truth, and was entering on an unknown and wandering existence.",
+    "“That is thou, Acte?” said she at last, seeing in the darkness the face of the Greek.",
+    "With the eye of a critic she took in at once every part of Lygia’s form, estimated every detail of her face, and was frightened."
+   ],
+   "mentions": [
+    "Acte",
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Ursus"
    ]
   },
   {
@@ -361,6 +506,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1726,
+   "passages": [
+    "Chrysothemis looked involuntarily at her feet, on the toes of which diamonds were really glittering; and she and Petronius began to laugh.",
+    "The thought flashed on Atacinus to save Lygia and himself, above all, and leave the rest to their fate.",
+    "After a short deliberation they returned to the place of conflict, where they found a few corpses, and among them Atacinus."
+   ],
+   "mentions": [
+    "Circus",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Rufinus",
+    "Ursus"
    ]
   },
   {
@@ -374,6 +536,25 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4748,
+   "passages": [
+    "Passing next around the Capitol, he went to the island over the bridge of Fabricius; after that he passed through a part of the Trans-Tiber.",
+    "At moments the hope flashed on him that he might see Lygia also, and at that thought he began to tremble.",
+    "Instead of bowing before Aulus and Pomponia to get her, he took the child away from her parents by stratagem."
+   ],
+   "mentions": [
+    "Acte",
+    "Aulus Plautius",
+    "Calvia Crispinilla",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Venus"
    ]
   },
   {
@@ -394,6 +575,27 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2737,
+   "passages": [
+    "“I have given orders to send them to rural prisons,” said Vinicius, “but I will recall the orders at once, and let them go to the gates.”",
+    "“At Acte’s I met Pomponia, who said to me: ‘May God forgive thee the evil which thou hast done to us and to Lygia.’”",
+    "He looked then for a while on Eunice lying at his feet, and went in silence to the triclinium."
+   ],
+   "mentions": [
+    "Acte",
+    "Atacinus",
+    "Aulus Plautius",
+    "Chrysothemis",
+    "Cæsar",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Tiber",
+    "Ursus"
    ]
   },
   {
@@ -416,6 +618,27 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3150,
+   "passages": [
+    "“Eunice,” said he, “has the man come to Tiresias whom thou didst mention yesterday?”",
+    "Meanwhile Vinicius wrinkled his joined brows, and said,—“Wretch, in case thou deceive me for gain, I will give command to beat thee with clubs.”",
+    "“Thou wilt be the ass, then,” said Petronius, “to win the fortress with bags of gold?”"
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Circus",
+    "Cæsar",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Tiresias",
+    "Ursus",
+    "Venus"
    ]
   },
   {
@@ -436,6 +659,32 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4063,
+   "passages": [
+    "Vinicius, since he had learned from Acte that Lygia loved him, was a hundred times more eager to find her, and began himself to search.",
+    "Besides I have sent out special persons by all roads leading from Rome to inquire at every inn for the Lygian and the maiden.",
+    "The bounty of Vinicius will surpass thy expectations, but only when Lygia is found,—that is, when thou shalt indicate to us her hiding-place."
+   ],
+   "mentions": [
+    "Acte",
+    "Aulus Plautius",
+    "Calvia Crispinilla",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Eunice",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Musonius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Terpnos",
+    "Tiber"
    ]
   },
   {
@@ -449,6 +698,30 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1896,
+   "passages": [
+    "It is said that she has begged Poppæa to let her take the bath immediately after herself.",
+    "When they reached the place, I watched from a distance, hidden behind a portico pillar, and convinced myself that Euricius was not invented.",
+    "When Chilo discovers those places, I will go with him; and if the gods let me see Lygia, I swear to thee by Jupiter that she will not escape my hands this time."
+   ],
+   "mentions": [
+    "Augustians",
+    "Aulus Plautius",
+    "Calvia Crispinilla",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Eunice",
+    "Lucan",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Tiber",
+    "Tullius Senecio",
+    "Vitelius"
    ]
   },
   {
@@ -462,6 +735,23 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2500,
+   "passages": [
+    "His freedmen, persons of experience, whom he commanded to search independently, turned out a hundred times less expert than Chilo.",
+    "Chilo, who was a coward, looked at Vinicius, and in the twinkle of an eye understood that one more unguarded word and he was lost beyond redemption.",
+    "Vinicius remembered what Pomponia had said to him at Acte’s, and in general he listened to Chilo’s words with pleasure."
+   ],
+   "mentions": [
+    "Acte",
+    "Chilo Chilonides",
+    "Euricius",
+    "Glaucus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Seneca"
    ]
   },
   {
@@ -489,6 +779,24 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3216,
+   "passages": [
+    "When he saw him, therefore, in the house of prayer, he was in truth terrified, and at the first moment wished to discontinue the search for Lygia.",
+    "“I am curious about that Hercules who serves in a mill,” said he to himself, looking at the brightly shining moon.",
+    "“Father,” said he with a voice almost of entreaty, “dost thou take this deed on thy conscience, and hast thou thyself heard Glaucus betraying his brethren?”"
+   ],
+   "mentions": [
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Eunice",
+    "Euricius",
+    "Glaucus",
+    "Kos",
+    "Lygia",
+    "Marcus Vinicius",
+    "Petronius"
    ]
   },
   {
@@ -502,6 +810,24 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1756,
+   "passages": [
+    "If thou art capable of any thought, echoes of our life must strike thy ear, for surely Rome talks of naught else.",
+    "By Castor! this news at least must have reached thee, that he has appeared in public at Naples.",
+    "Poor Torquatus Silanus is now a shade; he opened his veins a few days since."
+   ],
+   "mentions": [
+    "Augustians",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Eunice",
+    "Lygia",
+    "Nero",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Ursus",
+    "Venus"
    ]
   },
   {
@@ -515,6 +841,57 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3605,
+   "passages": [
+    "“What dost thou mean?” asked Vinicius, springing from the table at which he was sitting.",
+    "Vinicius saw the perfect truth of what he said, and, recalling Petronius’s counsel, commanded his slaves to bring Croton.",
+    "“That is true,” said Vinicius; “I have not seen him, but they tell me that he can take a bull by the horns and drag him wherever he pleases.”"
+   ],
+   "mentions": [
+    "Acte",
+    "Atacinus",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Euricius",
+    "Glaucus",
+    "Hercules",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Tiber",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 4593,
+   "passages": [
+    "But Vinicius turned slight attention to the words, for it came to his head that one of those dark forms might be Lygia.",
+    "Meanwhile Peter began to speak, and he spoke from the beginning like a father instructing his children and teaching them how to live.",
+    "But John, being younger, arrived first; he saw the place empty, and dared not enter."
+   ],
+   "mentions": [
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Euricius",
+    "Glaucus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Seneca",
+    "Urban",
+    "Ursus",
+    "Venus"
    ]
   },
   {
@@ -528,6 +905,48 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3067,
+   "passages": [
+    "But there was no doubt,—he saw Lygia, and an interval of barely a few steps divided them.",
+    "But they had to wait long yet, and the cocks had begun to crow before dawn when they saw Ursus coming through the gate, and with him Lygia.",
+    "“I have a blow of the fist to be struck between the shoulders, which means that thou wilt perish,” said Croton."
+   ],
+   "mentions": [
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Hercules",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3093,
+   "passages": [
+    "It was evident that all were asleep in the house except those who had returned from Ostrianum.",
+    "When he saw them, he struck the head once more with his fist, and in the twinkle of an eye sprang toward Vinicius like a raging wild beast.",
+    "Petronius, who knew the affair from its inception, would believe in Chilo’s innocence more easily than would the prefects."
+   ],
+   "mentions": [
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Euricius",
+    "Glaucus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Petronius",
+    "Urban",
+    "Ursus"
    ]
   },
   {
@@ -541,6 +960,22 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2797,
+   "passages": [
+    "“Thou hast had more than one of the brotherhood in thy care,” added Crispus, “and hast the repute of a skilful physician; therefore I sent Ursus to bring thee.”",
+    "Ursus took the brass basin from Lygia’s hands; she brought a cup of water and wine which stood ready on the table, and put it to the wounded man’s lips.",
+    "Here he stopped, for breath failed in his breast, and Crispus said,—“We will use no force against thee, lord; we will only take away our own heads.”"
+   ],
+   "mentions": [
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Pomponia Græcina",
+    "Ursus"
    ]
   },
   {
@@ -564,6 +999,27 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3212,
+   "passages": [
+    "But considering things more soberly, he remembered what he had said of the Greek, and asked again that Chilo be brought to him.",
+    "He inquired also about Vinicius; but the Lygian answered his inquiries unwillingly, repeating that from Vinicius himself he would hear what he needed.",
+    "Thou wilt tell Demas from thyself that I went this morning, summoned by an urgent letter from Petronius."
+   ],
+   "mentions": [
+    "Chilo Chilonides",
+    "Crispus",
+    "Croton",
+    "Cæsar",
+    "Euricius",
+    "Glaucus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Urban",
+    "Ursus"
    ]
   },
   {
@@ -584,6 +1040,59 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2764,
+   "passages": [
+    "But their conduct with Chilo simply went beyond his understanding of man’s power of forgiveness.",
+    "It seemed to him that in some old, deserted cemetery stood a temple, in the form of a tower, in which Lygia was priestess.",
+    "After a while Peter took his palm from his forehead, and resumed the narrative."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Chilo Chilonides",
+    "Crispus",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Grecian",
+    "Lygia",
+    "Marcus Vinicius",
+    "Petronius",
+    "Saviour",
+    "Tiber",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 3901,
+   "passages": [
+    "It seemed to him that a whispered conversation had roused him; but when he opened his eyes, Lygia was not there.",
+    "He uttered not a word, therefore; and Ursus, sitting near his bed, took out the liquid with a small cup, and put it to his mouth.",
+    "Pomponia, at parting, told Petronius that God is one, all-mighty and all-merciful, but it did not even occur to us that Christ was thy God and hers."
+   ],
+   "mentions": [
+    "Acte",
+    "Atacinus",
+    "Atelius Hister",
+    "Augustians",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Suevi",
+    "Ursus",
+    "Vannius"
    ]
   },
   {
@@ -597,6 +1106,26 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3434,
+   "passages": [
+    "In this regard wonderful things took place in Vinicius.",
+    "He understood, finally, that nothing save that religion separated him from Lygia; and when he thought of this, he hated it with all the powers of his soul.",
+    "God saved thee by a miracle of His own hands, but thou hast opened thy heart to impure desire, and hast loved the son of darkness."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Crispus",
+    "Cæsar",
+    "Glaucus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Pomponia Græcina",
+    "Saviour",
+    "Ursus"
    ]
   },
   {
@@ -610,6 +1139,30 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3572,
+   "passages": [
+    "Couldst thou, like Julius, write Veni, vidi, vici (I came, I saw, I conquered), I might understand thy brevity.",
+    "And now I am breaking my head over these words, as if I had heard them from the mouth of the Pythoness at Delphi.",
+    "When I returned to my house from the Christians, no one was waiting for me."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Augustians",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Miriam",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Tarsus"
    ]
   },
   {
@@ -623,6 +1176,29 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4023,
+   "passages": [
+    "But Nero, having embarked with his court on ships at Misenum, returned slowly, disembarking at coast towns for rest, or exhibitions in theatres.",
+    "Nothing touched him, and he did not visit Petronius till the latter sent an invitation and his litter.",
+    "“Eunice,” said Petronius, “give command, thou divine one, to prepare garlands for our heads and a meal.”"
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Augustians",
+    "Chrysothemis",
+    "Crispus",
+    "Croton",
+    "Cæsar",
+    "Eunice",
+    "Glaucus",
+    "Grecian",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Tarsus",
+    "Ursus"
    ]
   },
   {
@@ -650,6 +1226,27 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2101,
+   "passages": [
+    "Cæsar, on returning to Rome, was angry because he had returned, and after some days was filled anew with a wish to visit Achæa.",
+    "“How is that maiden too narrow in the hips, with whom thou wert in love,” asked he after a while, “and whom I took from Aulus for thee?”",
+    "“Thou art afraid, it seems, lest I become a Christian,” said Vinicius, shrugging his shoulders."
+   ],
+   "mentions": [
+    "Augustians",
+    "Aulus Plautius",
+    "Croton",
+    "Cæsar",
+    "Domitius Afer",
+    "Eunice",
+    "Glaucus",
+    "Grecian",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Vitelius"
    ]
   },
   {
@@ -663,6 +1260,26 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2242,
+   "passages": [
+    "The borders of this raft were decked with splendid shells found in the Red Sea and the Indian Ocean, shells brilliant with the colors of pearls and the rainbow.",
+    "Cæsar gave the example, for, rising himself, he commanded Vinicius, who sat next to Rubria the vestal, to move.",
+    "All at once the heart sank in his bosom, for he thought that in that goddess, with the moon on her forehead, he recognized Lygia."
+   ],
+   "mentions": [
+    "Augustians",
+    "Cæsar",
+    "Grecian",
+    "Lucan",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Otho",
+    "Petronius",
+    "Poppæa",
+    "Tigellinus",
+    "Vesta"
    ]
   },
   {
@@ -683,6 +1300,35 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3999,
+   "passages": [
+    "After long meditation, he decided at last that it would be better and safer to send Vinicius from Rome on a journey.",
+    "One thought alone occupied him, an interview with Lygia; hence he began to think over methods.",
+    "That instant, disgust unspeakable took possession of Vinicius, and a wish to trample that former assistant of his, as he would a foul worm or venomous serpent."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Domitius Afer",
+    "Eunice",
+    "Glaucus",
+    "Hercules",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nero",
+    "Petronius",
+    "Poppæa",
+    "Rubria",
+    "Tiber",
+    "Tigellinus",
+    "Ursus",
+    "Vatinius",
+    "Venus"
    ]
   },
   {
@@ -710,6 +1356,26 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1861,
+   "passages": [
+    "Before the gate he met Nazarius, who was confused at sight of him; but greeting the lad cordially, he asked to be conducted to his mother’s lodgings.",
+    "Men tell me that in your religion there is no place for life, or human joy, or happiness, or law, or order, or authority, or Roman dominion.",
+    "The Apostle took him by the temples and said,—“Have no fear of Cæsar, for I tell thee that a hair will not fall from thy head.”"
+   ],
+   "mentions": [
+    "Acte",
+    "Apostle Peter",
+    "Crispus",
+    "Cæsar",
+    "Glaucus",
+    "Grecian",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nero",
+    "Petronius",
+    "Tarsus"
    ]
   },
   {
@@ -723,6 +1389,27 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1419,
+   "passages": [
+    "Then came Chilo, who discovered her dwelling, and advised him to seize her a second time; but he chose to punish Chilo, and go to the Apostles to ask for truth and for her.",
+    "In Ostrianum I listened to the Apostle with wonder, for I had never heard such words.",
+    "“But Pomponia will do as she likes,” answered Lygia, blushing still more deeply at mention of the pronuba."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Croton",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Petronius",
+    "Pomponia Græcina",
+    "Tarsus",
+    "Ursus"
    ]
   },
   {
@@ -736,6 +1423,34 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2797,
+   "passages": [
+    "“But is that the only talent possessed by our divine Cæsar?” asked Petronius, smiling.",
+    "Thus conversing, they entered the house of Vinicius, who called for supper joyously; then, turning to Petronius he said,—“No, my dear, society must be renewed.”",
+    "It lacked little of Nero’s marrying Acte, whom for his sake they represented as the descendant of a kingly line."
+   ],
+   "mentions": [
+    "Acte",
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Eunice",
+    "Hercules",
+    "Lygia",
+    "Marcus Vinicius",
+    "Musonius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Tarsus",
+    "Vatinius",
+    "Vesta"
    ]
   },
   {
@@ -749,6 +1464,36 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3616,
+   "passages": [
+    "Sailors and old soldiers narrated wonders which during distant campaigns they had heard about countries which a Roman foot had never touched.",
+    "The Lygian seized a stone to be used in building the temple, and brought it to the Apostle, so that by standing on it he might see better than others.",
+    "“Farewell, Marcus!” answered Lygia; then she added in a lower voice: “May Christ go with thee, and open thy soul to Paul’s word.”"
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Augustians",
+    "Circus",
+    "Cæsar",
+    "Domitius Afer",
+    "Grecian",
+    "Lucan",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Poppæa",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Ursus",
+    "Vatinius",
+    "Vespasian",
+    "Vestinius",
+    "Vitelius"
    ]
   },
   {
@@ -762,6 +1507,48 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1150,
+   "passages": [
+    "Otho owned here a lordly villa, which on a time he presented to Poppæa; and she, though divorced from him, saw fit to retain the magnificent present.",
+    "We saw a sail before us in the distance, and all at once a dispute rose as to whether it was a common fishing-boat or a great ship from Ostia.",
+    "Petronius knows that he is among my people, and wishes to see him, as does Seneca also, who heard of him from Gallo."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Cæsar",
+    "Lygia",
+    "Otho",
+    "Paul",
+    "Petronius",
+    "Poppæa",
+    "Seneca",
+    "Tarsus"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 843,
+   "passages": [
+    "He envied Priam, and called him happy just for this, that he saw the conflagration and ruin of his birthplace.",
+    "Is it not Rome that injures me; is it not the exhalations of the Subura and the Esquiline which add to my hoarseness?"
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Cæsar",
+    "Lygia",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Tarsus",
+    "Tigellinus",
+    "Ursus"
    ]
   },
   {
@@ -782,6 +1569,32 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3086,
+   "passages": [
+    "“May not some evil meet thee, Marcus, because thou hast left Antium without Cæsar’s knowledge?” asked Lygia.",
+    "Just see, thou hast said a moment since, ‘I love thee,’ and I could not have won these words from thy lips with all the might of Rome.",
+    "Feigning drowsiness, he went out, and when going added: ‘I prefer my Eunice, O little Jew, but I should not wish to struggle with thee on the platform."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Calvia Crispinilla",
+    "Cæsar",
+    "Eunice",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Saviour",
+    "Seneca",
+    "Terpnos",
+    "Ursus"
    ]
   },
   {
@@ -795,6 +1608,33 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2779,
+   "passages": [
+    "Even those who had shown dislike previously to the exquisite Epicurean, began now to crowd around him and vie for his favor.",
+    "“In such case let me send them to thee in a cylinder of my own invention,” answered Nero, embracing Petronius.",
+    "“This very day she asked me what I was doing in Rome, though my departure was secret.”"
+   ],
+   "mentions": [
+    "Antium",
+    "Augustians",
+    "Cæsar",
+    "Grecian",
+    "Jew",
+    "Lucan",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Tarsus",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Venus",
+    "Vitelius"
    ]
   },
   {
@@ -822,6 +1662,27 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2432,
+   "passages": [
+    "“Ye will go with me,” said he, turning to Petronius and Vinicius, who were sitting in a corner of the hall.",
+    "“He, too, has always been dear to me,” said Cæsar, “though he serves Mars, not the Muses.”",
+    "“The light of Aurora is playing in them,” answered Poppæa, convinced that the necklace was for her."
+   ],
+   "mentions": [
+    "Antium",
+    "Augusta",
+    "Circus",
+    "Cæsar",
+    "Linus",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Poppæa",
+    "Terpnos",
+    "Tigellinus",
+    "Tullius Senecio"
    ]
   },
   {
@@ -842,6 +1703,77 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 3296,
+   "passages": [
+    "That might be the dawn, for the hour was late, and in July daybreak came early.",
+    "Despair seized Vinicius anew, and terror began to raise the hair on his head.",
+    "The nearer acquaintance which during his illness he had formed with the Apostle heightened the impression, which was turned afterward into fixed faith."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Circus",
+    "Cæsar",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Paul",
+    "Tigellinus",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 3900,
+   "passages": [
+    "As Vinicius approached the walls, he found it easier to reach Rome than penetrate to the middle of the city.",
+    "But the wind caused by the conflagration blew it away again, and then Vinicius pushed forward farther toward the alley in which stood the house of Linus.",
+    "“I must seek them among the crowd beyond the gates of the city,” thought Vinicius."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Augusta",
+    "Augustians",
+    "Britons",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Otho",
+    "Paul",
+    "Poppæa",
+    "Quirites",
+    "Serapis",
+    "Tiber",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 1622,
+   "passages": [
+    "The mob, in which slaves were more numerous, cared nothing for the lordship of Rome.",
+    "People began to mention the name of Spartacus, but Spartacus was not alive.",
+    "But despair turned mainly against the old Roman gods, who, in the minds of the populace, were bound to watch over the city more carefully than others."
+   ],
+   "mentions": [
+    "Cæsar",
+    "Marcus Vinicius",
+    "Nero",
+    "Rubria",
+    "Serapis",
+    "Tiber",
+    "Vesta"
    ]
   },
   {
@@ -855,6 +1787,60 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3460,
+   "passages": [
+    "Thus they escaped the fire, which in general had not reached the other slope of the Esquiline.",
+    "“I saw them, O son of Venus; I saw the maiden, the good Lygian, holy Linus, and the Apostle Peter.”",
+    "But from side passages new forms appeared continually, so that after some time Vinicius and Chilo found themselves amid a whole assemblage of people."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Augusta",
+    "Chilo Chilonides",
+    "Circus",
+    "Crispus",
+    "Cæsar",
+    "Euricius",
+    "Hercules",
+    "Linus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Tiber",
+    "Ursus",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 3514,
+   "passages": [
+    "Only after the arrival of Tigellinus were proper orders sent to Ostia; but meanwhile the people had grown more threatening.",
+    "Tigellinus sent courier after courier to Antium, imploring Cæsar in each letter to come and calm the despairing people with his presence.",
+    "Nero, when he heard that cry from hundreds of thousands, turned to the Augustians with the sad, resigned smile of a man who is suffering from injustice."
+   ],
+   "mentions": [
+    "Antium",
+    "Apollo",
+    "Augustians",
+    "Circus",
+    "Cæsar",
+    "Hercules",
+    "Nero",
+    "Petronius",
+    "Quirites",
+    "Seneca",
+    "Terpnos",
+    "Tiber",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Vatinius",
+    "Vesta"
    ]
   },
   {
@@ -868,6 +1854,27 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2121,
+   "passages": [
+    "The Apostle, with Vinicius and Chilo, who followed him, left the excavation also.",
+    "Ursus bent to the Apostle’s feet; then, recognizing Vinicius, seized his hand by the wrist, and raised it to his lips.",
+    "Outside, from the direction of the Vatican Field, as if to confirm his fears, distant cries were heard full of rage and terror."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Lamb",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Pomponia Græcina",
+    "Ursus"
    ]
   },
   {
@@ -881,6 +1888,34 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 3628,
+   "passages": [
+    "Peacocks, flamingoes, swans, ostriches, gazelles, African antelopes, and deer, which had served as ornaments to those gardens, went under the knives of the rabble.",
+    "Petronius thought it best to leave troubles, go to Greece, thence to Egypt and Asia Minor.",
+    "But turning to Tigellinus, he measured him with a glance in which was that contempt for a ruffian which is felt by a great lord who is an exquisite."
+   ],
+   "mentions": [
+    "Antium",
+    "Apollo",
+    "Augusta",
+    "Augustians",
+    "Cæsar",
+    "Domitius Afer",
+    "Eunice",
+    "Hellas",
+    "Lucan",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Poppæa",
+    "Seneca",
+    "Tiber",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Vatinius",
+    "Vitelius"
    ]
   },
   {
@@ -901,6 +1936,68 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 1933,
+   "passages": [
+    "Nero and Tigellinus went to Poppæa’s atrium, where they were expected by people with whom the prefect had spoken already.",
+    "The first Christian whom evil fate brought near me was one Glaucus, a physician of Naples.",
+    "“It is thy wish to be a Stoic before a full plate,” said Nero."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Augusta",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Crispus",
+    "Croton",
+    "Cæsar",
+    "Glaucus",
+    "Hercules",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Musonius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Seneca",
+    "Tigellinus",
+    "Ursus",
+    "Vitelius"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 4920,
+   "passages": [
+    "For this cause other Augustians, who had lost their houses and in them vast wealth and many works of art, called Petronius fortunate.",
+    "Petronius extended his white hand lazily, took the tablet, and, casting his eye over it, gave it, in all calmness to Eunice.",
+    "“Mirmillon,” answered Petronius, quietly, “listen to good counsel; go thy way.”"
+   ],
+   "mentions": [
+    "Acte",
+    "Ahenobarbus",
+    "Antium",
+    "Apollo",
+    "Augusta",
+    "Augustians",
+    "Cæsar",
+    "Eunice",
+    "Linus",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Poppæa",
+    "Tarsus",
+    "Tigellinus",
+    "Ursus"
    ]
   },
   {
@@ -921,6 +2018,59 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 1658,
+   "passages": [
+    "Matrons made offerings to Juno; a whole procession of them went to the seashore to take water and sprinkle with it the statue of the goddess.",
+    "Terpnos and Diodorus took the money, and did nothing in return for it.",
+    "“Yes,” said Petronius, “I advise thee against this, because thou wouldst close all paths of rescue.”"
+   ],
+   "mentions": [
+    "Acte",
+    "Augusta",
+    "Augustians",
+    "Aulus Plautius",
+    "Chrysothemis",
+    "Cæsar",
+    "Diodorus",
+    "Domitius Afer",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Pythagoras",
+    "Seneca",
+    "Terpnos",
+    "Tigellinus",
+    "Vatinius",
+    "Vitelius"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 3296,
+   "passages": [
+    "He found the first husband of Poppæa, Rufus Crispinus, and obtained from him a letter.",
+    "God gave Himself to torture and death, and ye wish Him to shield you from the same.",
+    "From the Apostle’s eyes came a light ever increasing, power issued from him, majesty issued from him, and holiness."
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Crispus",
+    "Cæsar",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Otho",
+    "Petronius",
+    "Poppæa",
+    "Ursus"
    ]
   },
   {
@@ -941,6 +2091,32 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 2049,
+   "passages": [
+    "When he had said this, he bent and, in the twinkle of an eye, drew with his long Gallic sword on the flag stone the form of a fish.",
+    "At the house he found Petronius, who, making day out of night as usual, had returned not long before.",
+    "He himself was resting near Lygia; but between the tables walked lions from out whose yellow manes trickled blood."
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apostle Peter",
+    "Augusta",
+    "Augustians",
+    "Brutus",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Ursus",
+    "Vespasian",
+    "Vitelius"
    ]
   },
   {
@@ -954,6 +2130,30 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 1330,
+   "passages": [
+    "She knew that no one was permitted to enter the prison, and that she could see Vinicius only from the arena.",
+    "They took and tortured Linus, but, seeing that he was dying, they surrendered him.",
+    "“Christ will free her,” said Vinicius, looking at him with eyes in which fever was glittering."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Augusta",
+    "Aulus Plautius",
+    "Chrestos",
+    "Circus",
+    "Cæsar",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Petronius",
+    "Pomponia Græcina",
+    "Poppæa",
+    "Rufius",
+    "Tigellinus",
+    "Vatinius",
+    "Vesta"
    ]
   },
   {
@@ -981,6 +2181,34 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 8348,
+   "passages": [
+    "In fact, many detachments of Christians had been brought to the amphitheatre that night, and not from one place, as planned at first, but a few from each prison.",
+    "The sound of the teeth on the shield was heard repeatedly; but the Gaul did not quiver, giving proof by this of his gigantic strength.",
+    "The Numidians approached the railing, and, putting their arrows to the strings, began to shoot from their bows into the crowd of beasts."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Atlas",
+    "Augusta",
+    "Augustians",
+    "Chilo Chilonides",
+    "Circus",
+    "Crispus",
+    "Cæsar",
+    "Hercules",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Petronius",
+    "Rubria",
+    "Tiber",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Ursus",
+    "Vatinius",
+    "Vesta"
    ]
   },
   {
@@ -1008,6 +2236,91 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4808,
+   "passages": [
+    "Though the spectators had not spared plaudits at the end of the song, Nero was not satisfied; he had looked for enthusiasm touching on frenzy.",
+    "“The guards would consent to her flight; all the more will they let us bear her out as a corpse,” said Vinicius.",
+    "For Vinicius began a day filled with alarm, excitement, disquiet, and hope."
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apollo",
+    "Apostle Peter",
+    "Augusta",
+    "Augustians",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Domitius Afer",
+    "Eunice",
+    "Glaucus",
+    "Hercules",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nazarius",
+    "Nero",
+    "Petronius",
+    "Rubria",
+    "Rufius",
+    "Seneca",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Ursus",
+    "Vestinius"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 2524,
+   "passages": [
+    "In the next picture Chilo, whom Cæsar would not excuse from attendance, saw acquaintances.",
+    "“I have sinned in the hour of death,” answered Crispus, beating his breast.",
+    "At that moment Crispus, who was hanging opposite, and who, like a man in a faint or dying, had kept his eyes closed, opened them and looked at Cæsar."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Augustians",
+    "Chilo Chilonides",
+    "Circus",
+    "Crispus",
+    "Cæsar",
+    "Euricius",
+    "Hercules",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Quartus",
+    "Ursus",
+    "Vesta"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [],
+   "words": 1126,
+   "passages": [
+    "Then he frowned, but looked with inquiring glance at Chilo, as if expecting an answer, for he only feigned cool blood.",
+    "“I wish to drink,” said Chilo, stretching his trembling hand toward a goblet of wine; but he was unable to raise it to his lips.",
+    "“Thou hast said so thyself, and given them into the hands of Tigellinus.”"
+   ],
+   "mentions": [
+    "Apollo",
+    "Augustians",
+    "Chilo Chilonides",
+    "Crispus",
+    "Cæsar",
+    "Domitius Afer",
+    "Nero",
+    "Petronius",
+    "Stoic",
+    "Tigellinus",
+    "Vestinius"
    ]
   },
   {
@@ -1021,6 +2334,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2425,
+   "passages": [
+    "The overseer of the “Putrid Pits,” who had been bribed for an immense sum of money, admitted him at last among servants whom he sent nightly to prisons for corpses.",
+    "At the thought that Lygia was in the midst of this misery and misfortune, the hair rose on his head, and he stifled a cry of despair.",
+    "Ursus looked at Vinicius for a long time in silence, but at last he pulled his tunic."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Cæsar",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nazarius",
+    "Petronius",
+    "Tigellinus",
+    "Ursus"
    ]
   },
   {
@@ -1034,6 +2364,47 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 1088,
+   "passages": [
+    "Both changed by degrees into sad souls in love with each other and with Christ, and ready to fly away.",
+    "At times even he supposed that Vinicius had found some mode of rescue, and he was piqued because his nephew had not confided his hopes to him.",
+    "“Thou canst not admit me,” said Vinicius, “but let me stand here and look at those who are led forth.”"
+   ],
+   "mentions": [
+    "Cæsar",
+    "Glaucus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Petronius",
+    "Ursus"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [],
+   "words": 3583,
+   "passages": [
+    "Some victims, however, raising their faces toward the starry sky, began to sing, praising Christ.",
+    "Chilo stood up after a while with face so changed that to the Augustians he seemed another man.",
+    "“For me?” repeated Chilo; and he began to groan like a man who lacks strength to control his pain and suffering."
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apostle Peter",
+    "Augustians",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Glaucus",
+    "Himself",
+    "Nero",
+    "Paul",
+    "Scevinus",
+    "Tarsus",
+    "Tiber",
+    "Tigellinus"
    ]
   },
   {
@@ -1047,6 +2418,143 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 1450,
+   "passages": [
+    "“Your divorced women wished to ruin my wife, whose virtue they envy,” said Antistius Verus, with no less alarm.",
+    "“If thy head is not sufficient, thou hast another on thy cane,” said Petronius.",
+    "Cries were heard from Circus slaves urging on the bear, but the people were silent."
+   ],
+   "mentions": [
+    "Augustians",
+    "Chilo Chilonides",
+    "Circus",
+    "Crispus",
+    "Cæsar",
+    "Diana",
+    "Eprius Marcellus",
+    "Petronius",
+    "Pythagoras",
+    "Tigellinus",
+    "Vestinius",
+    "Vitelius"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [],
+   "words": 1509,
+   "passages": [
+    "The dead and the dying were given to their relatives, as Roman law took no vengeance on the dead.",
+    "He merely implored Christ to spare Lygia the torments of the Circus, and let her fall asleep calmly in prison; he felt with perfect certainty that he himself would die at the same time.",
+    "But this seemed a happiness so great that he hardly dared to pray for it, though he knew that in Rome even the worst criminals were crucified."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Chilo Chilonides",
+    "Circus",
+    "Cæsar",
+    "Lamb",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Tigellinus",
+    "Ursus",
+    "Vestinius"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [],
+   "words": 1408,
+   "passages": [
+    "He spoke so openly that Petronius, though his friend, began to be cautious.",
+    "He is burning for that journey; but also he trembles at thought of the cynical genius of the Greeks.",
+    "But Tigellinus came to the aid of his master: “She is in prison by the will of Cæsar; thou thyself hast said, O Petronius, that his sentences are unchangeable.”"
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apollo",
+    "Augustians",
+    "Aulus Plautius",
+    "Croton",
+    "Cæsar",
+    "Lucan",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Nerva",
+    "Petronius",
+    "Scevinus",
+    "Seneca",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Vestinius"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 3691,
+   "passages": [
+    "Those who had seen Lygia at the house of Plautius told wonders of her beauty.",
+    "In the Circus nothing was heard save the sound of flame in the lamps, and the crackle of bits of coal as they dropped from the torches.",
+    "Then he tore apart the tunic on his breast, laid bare the scars left by wounds received in the Armenian war, and stretched out his hands to the audience."
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apostle Peter",
+    "Augustians",
+    "Aulus Plautius",
+    "Circus",
+    "Croton",
+    "Cæsar",
+    "Hercules",
+    "Himself",
+    "Lamb",
+    "Lygia",
+    "Lygian",
+    "Marcus Vinicius",
+    "Nero",
+    "Nerva",
+    "Petronius",
+    "Saviour",
+    "Scevinus",
+    "Tigellinus",
+    "Tullius Senecio",
+    "Ursus",
+    "Vatinius",
+    "Vestinius"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 809,
+   "passages": [
+    "Vinicius and Ursus walked at her side, hurrying so as to give her into the hands of the Greek physician as quickly as possible.",
+    "Waking in the splendid chamber lighted by Corinthian lamps, amidst the odor of verbena and nard, she knew not where she was, or what was taking place with her."
+   ],
+   "mentions": [
+    "Antium",
+    "Circus",
+    "Eunice",
+    "Lamb",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Saviour",
+    "Tarsus",
+    "Ursus"
    ]
   },
   {
@@ -1060,6 +2568,27 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 1071,
+   "passages": [
+    "Vinicius smiled at him, and said: “She was on the horns of the wild bull; still Christ saved her.”",
+    "Then he left Vinicius to his happiness, but went himself to inquire of Theocles touching the life and health of Lygia.",
+    "The golden-haired Eunice who brought her flowers and rich stuffs to cover her feet was a divinity of Cyprus in comparison."
+   ],
+   "mentions": [
+    "Augustians",
+    "Aulus Plautius",
+    "Cæsar",
+    "Eunice",
+    "Himself",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nero",
+    "Petronius",
+    "Pomponia Græcina",
+    "Tigellinus",
+    "Ursus"
    ]
   },
   {
@@ -1073,6 +2602,94 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2190,
+   "passages": [
+    "Confessors came to look at her to whom Christ’s favor had been shown clearly.",
+    "Peter’s presence in Rome was known formerly to Tigellinus, but he thought that the Apostle had perished with thousands of other confessors.",
+    "“My children,” answered Peter, “who knows the time when the Lord will mark the end of his life?”"
+   ],
+   "mentions": [
+    "Antium",
+    "Apostle Peter",
+    "Cæsar",
+    "Himself",
+    "Linus",
+    "Lygia",
+    "Marcus Vinicius",
+    "Miriam",
+    "Nazarius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Pomponia Græcina",
+    "Tarsus",
+    "Tigellinus",
+    "Ursus",
+    "Vestinius"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter LXIX",
+   "people": [],
+   "words": 840,
+   "passages": [
+    "Then the east began to grow rosy and illuminate the Alban Hills, which seemed marvellously beautiful, lily-colored, as if formed of rays of light alone.",
+    "And that same evening he went to the Ostian cemetery to teach and baptize those who wished to bathe in the water of life."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Cæsar",
+    "Himself",
+    "Linus",
+    "Miriam",
+    "Nazarius",
+    "Paul"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter LXX",
+   "people": [],
+   "words": 1967,
+   "passages": [
+    "“See how a just man goes to death,—one who knew Christ and proclaimed love to the world.”",
+    "The Apostle, with his head in the sun-rays and golden light, turned for the last time toward the city.",
+    "The detachment left the main road at last, and turned toward the east on a narrow path leading to the Aquæ Salviæ."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Circus",
+    "Cæsar",
+    "Nero",
+    "Paul",
+    "Redeemer",
+    "Tarsus",
+    "Tiber"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter LXXI",
+   "people": [],
+   "words": 483,
+   "passages": [
+    "It seemed, at last, that Nero was exceeding every measure on purpose to convince himself of the degree in which men had grown abject, and how long they would endure bloody rule.",
+    "Senators, trembling in their souls, went to the Palatine to magnify the song of the “Periodonices,” and go wild with him amid orgies of naked bodies, wine, and flowers."
+   ],
+   "mentions": [
+    "Apostle Peter",
+    "Aulus Plautius",
+    "Crispus",
+    "Cæsar",
+    "Lucan",
+    "Nero",
+    "Poppæa",
+    "Rufius",
+    "Scevinus",
+    "Seneca",
+    "Tullius Senecio"
    ]
   },
   {
@@ -1114,6 +2731,33 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2491,
+   "passages": [
+    "On the road to Greece, Carinas was sent hither by Cæsar, who plundered cities and temples to fill the empty treasury.",
+    "Even when Petronius was silent, Nero saw blame in his silence; when the arbiter praised, he saw ridicule.",
+    "Prometheus is an invention of the poets apparently, while people worthy of credit have told me that they saw Christ with their own eyes."
+   ],
+   "mentions": [
+    "Ahenobarbus",
+    "Apostle Peter",
+    "Augustians",
+    "Aulus Plautius",
+    "Chilo Chilonides",
+    "Cæsar",
+    "Eunice",
+    "Himself",
+    "Lygia",
+    "Marcus Vinicius",
+    "Nero",
+    "Paul",
+    "Petronius",
+    "Saviour",
+    "Scevinus",
+    "Skopas",
+    "Tarsus",
+    "Tigellinus",
+    "Ursus"
    ]
   },
   {
@@ -1148,6 +2792,33 @@
      "from": 73,
      "from_label": "Chapter LXXIII"
     }
+   ],
+   "words": 4574,
+   "passages": [
+    "Two days later young Nerva, who had always been friendly and devoted, sent his freedman to Cumæ with news of what was happening at the court of Cæsar.",
+    "The skilled Greek in the twinkle of an eye opened the vein at the bend of the arm.",
+    "The mantle slipped from his head; a soldier recognized Nero, and, confused by the unexpected meeting, gave the military salute."
+   ],
+   "mentions": [
+    "Acte",
+    "Ahenobarbus",
+    "Apostle Peter",
+    "Augustians",
+    "Charon",
+    "Circus",
+    "Cæsar",
+    "Eunice",
+    "Grecian",
+    "Hercules",
+    "Kos",
+    "Nero",
+    "Nerva",
+    "Petronius",
+    "Phaon",
+    "Seneca",
+    "Thou",
+    "Tiber",
+    "Tigellinus"
    ]
   }
  ]

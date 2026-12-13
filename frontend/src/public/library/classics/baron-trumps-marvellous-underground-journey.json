@@ -1,7 +1,7 @@
 {
  "slug": "baron-trumps-marvellous-underground-journey",
  "rank": 220,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 57426,
  "title": "Baron Trump's Marvellous Underground Journey",
  "author": "Ingersoll Lockwood",
@@ -58,6 +58,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1987,
+   "passages": [
+    "There stood half a dozen mongrel curs belonging to the tenantry of the baronial lands, looking up to the window, and by their barking and antics endeavoring to entice Bulger out for a romp.",
+    "He was gone for several moments, and then returned bearing in his mouth a pair of Oriental shoes which he laid at my feet.",
+    "At these words Bulger, who had been listening to the conversation with pricked-up ears and glistening eyes, gave one long howl of joy, and then springing into my lap, covered my face with kisses."
    ]
   },
   {
@@ -71,6 +77,30 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2014,
+   "passages": [
+    "Our route lay almost directly to the northward for several days, at the end of which time we reached the shores of Lake Ladoga.",
+    "In spite of all I could do Bulger took a violent dislike to Ivan and Ivan to him; and if the bargain had not been made and the money paid over, I should have looked about me for another teamster.",
+    "Disobey me, and thou wilt find that this short arm may be stretched from Ilitch to Petersburg."
+   ],
+   "mentions": [
+    "Bulger"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1750,
+   "passages": [
+    "Save me—he will throw me down into the Giants’ Well!",
+    "Though entirely sobered by daybreak, yet Ivan went about the task of harnessing up with such an ill grace that I was obliged to reprove him several times before we had left the tavern yard.",
+    "As the peasants seized the animals by the heads and brought them to a standstill, I staggered to my feet, and threw my arms around my dear Bulger."
+   ],
+   "mentions": [
+    "Bulger",
+    "Ivan"
    ]
   },
   {
@@ -78,19 +108,59 @@
    "label": "Chapter IV",
    "people": [
     {
-     "name": "Baron Trump",
-     "also": [],
-     "line": "Know, then, thou seest before thee the world-renowned traveller, Wilhelm Heinrich Sebastian von Troomp, commonly called ‘Little Baron Trump,’ that though short of stature and frail of limb, yet what there is of me is of iron.",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
      "name": "Yuliana",
      "also": [],
      "line": "“Hearken, little master,” whispered Yuliana; such was the name of the old woman who had taken care of me, “thou art not what thou seemst.",
      "from": 4,
      "from_label": "Chapter IV"
+    },
+    {
+     "name": "Baron Trump",
+     "also": [],
+     "line": "Know, then, thou seest before thee the world-renowned traveller, Wilhelm Heinrich Sebastian von Troomp, commonly called ‘Little Baron Trump,’ that though short of stature and frail of limb, yet what there is of me is of iron.",
+     "from": 4,
+     "from_label": "Chapter IV"
     }
+   ],
+   "words": 1858,
+   "passages": [
+    "He had half a suspicion, I think, that that cruel blow from Ivan’s whip-handle had injured my reasoning powers, for at times he uttered a low, plaintive whine.",
+    "These words sent a thrill of joy through me, for now I felt that I was on the right road, that the words of the great master of all masters, Don Fum, had come true.",
+    "What I did do was to throw myself at full length on a bed of moss, call Bulger to my side, and close my eyes to the outer world."
+   ],
+   "mentions": [
+    "Bulger",
+    "Ivan"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1693,
+   "passages": [
+    "Once only they halted, and that was to slake their thirst at a mountain rill, Bulger and I following their example.",
+    "In the morning the cattle were nowhere to be seen, but I didn’t trouble myself about them, for I knew that old Yuliana would be sent up after them the moment they were missed.",
+    "Yes, there could be no doubt of it: I had reached the bottom of the Giants’ Well."
+   ],
+   "mentions": [
+    "Bulger",
+    "Yuliana"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2288,
+   "passages": [
+    "Or, thought I, may not the learned Master of Masters, Don Fum, have made an error himself in holding out the idea that the pipe of Polyphemus’ Funnel was large enough to admit the passage of a man’s body?",
+    "To this end I tied him up in my clothing, bag fashion, and began to lower away.",
+    "Yes, down, down, gently, slowly, noiselessly, I went slipping through the pipe to Polyphemus’ Funnel."
+   ],
+   "mentions": [
+    "Bulger",
+    "Yuliana"
    ]
   },
   {
@@ -125,6 +195,31 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2277,
+   "passages": [
+    "Whence came this flood of dazzling light which now caused the sides and arching roof to glow and sparkle as if we had suddenly entered one of Nature’s vast storehouses of polished gems?",
+    "As Bulger and I directed our steps toward one of the benches with the intention of taking a good rest, a low growl from him warned me to be on the alert.",
+    "As I sat gazing at this strange little being seated on the bench there beside me, I recalled a conversation which I had had with a learned Russian at Solvitchegodsk."
+   ],
+   "mentions": [
+    "Bulger"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1664,
+   "passages": [
+    "To my great wonder I now discovered that the world of the Mikkamenkies had its lakes and rivers like our own, only of course they were smaller and mirror-faced, being never visited by the faintest zephyr.",
+    "“From the quarries,” answered Master Cold Soul.",
+    "Master Cold Soul suddenly halted, and drawing forth a huge pocket-handkerchief, began to weep furiously."
+   ],
+   "mentions": [
+    "Bulger",
+    "Master Cold Soul",
+    "Queen Galaxa"
    ]
   },
   {
@@ -187,6 +282,69 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1596,
+   "passages": [
+    "And as we drew near, to Bulger’s but not to my amazement, her hair began to quiver and rustle and rise, until it buried her whole throne completely out of sight.",
+    "At a sign from me Bulger began to lick his fore-paws very carefully, and then having wiped them on the rug, sprang up the steps of the throne and placed his front feet upon Queen Galaxa’s lap.",
+    "Naturally, not only they, but all the Transparent Folk, felt a repugnance to have a perfect stranger look through them, and I couldn’t blame them for it either."
+   ],
+   "mentions": [
+    "Bulger",
+    "Mikkamenky",
+    "Queen Galaxa"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1394,
+   "passages": [
+    "Doctor Nebulosus gave me a very interesting account of the various ailments which the Mikkamenkies suffer from.",
+    "Do we shiver when we look upon the beauties of the River of Light, or listen to sweet music, or gaze upon the loving countenance of our gracious Queen Galaxa?",
+    "It is a very grave offence for one Mikkamenky to look through another without that one’s permission."
+   ],
+   "mentions": [
+    "Bulger",
+    "Doctor Nebulosus",
+    "Lord Cornucore",
+    "Master Cold Soul",
+    "Mikkamenky",
+    "Queen Galaxa",
+    "Sir Amber O’Pake"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1376,
+   "passages": [
+    "From now on Lord Bulger and I made ourselves perfectly at home among the Mikkamenkies.",
+    "While strolling through the royal gardens one day, Bulger suddenly gave a low cry and bounded on ahead, as if his eyes had fallen upon the familiar form of some dear friend.",
+    "But I said nothing save to reply that I was greatly pleased to see it and to add that where Bulger’s love went, mine was sure to follow."
+   ],
+   "mentions": [
+    "Bulger",
+    "Glow Stone"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1995,
+   "passages": [
+    "Each day when thou comest to us thou givest Glow Stone ten kisses and me but a single one.",
+    "At this sad outbreak Bulger whined piteously and licked the princess’s hands as he looked up at her with his dark eyes radiant with sympathy.",
+    "Perchance I may be able to sway them toward my views, and make them cry, ‘Long live princess Crystallina!’ but I can only promise thee to do my best."
+   ],
+   "mentions": [
+    "Bulger",
+    "Glow Stone",
+    "Princess Crystallina",
+    "Queen Galaxa"
    ]
   },
   {
@@ -207,6 +365,22 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1735,
+   "passages": [
+    "The first thing I did after the genuine princess Crystallina had left me was to seek out Doctor Nebulosus and learn from him the exact number of hours before the queen’s heart would run down.",
+    "“Forbid it, royal lady!” cried Sir Amber O’Pake savagely, at which Bulger gave a low growl and showed his teeth.",
+    "But suddenly the River of Light began to flicker and dim its flood of brilliant white rays."
+   ],
+   "mentions": [
+    "Baron Trump",
+    "Bulger",
+    "Doctor Nebulosus",
+    "Glow Stone",
+    "Lord Cornucore",
+    "Princess Crystallina",
+    "Queen Galaxa",
+    "Sir Amber O’Pake"
    ]
   },
   {
@@ -227,6 +401,33 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1737,
+   "passages": [
+    "But he halted at last, and, as I felt about me, I discovered that I was standing beside one of the richly carved seats that one so often meets with along the Marble Highway.",
+    "He gave a long, low, piteous cry, half-whine, half-howl, and then I listened for Crystallina’s voice.",
+    "Evidently Crystallina had heard me pleading with Bulger and had imagined that now I would waver and stand irresolute."
+   ],
+   "mentions": [
+    "Bulger",
+    "Light",
+    "Mikkamenky",
+    "Princess Crystallina"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1707,
+   "passages": [
+    "No sooner had I passed the gateway than three curious little beings of about my own height threw themselves swiftly and silently across the pathway.",
+    "With the quickness of thought the truth now burst upon me: The three brownie-like creatures in front of me were not only blind, but they were deaf and dumb.",
+    "Well, these curious beings whose city Bulger and I had entered are called by two different names in Don Fum’s wonderful book."
+   ],
+   "mentions": [
+    "Bulger",
+    "Sebastian"
    ]
   },
   {
@@ -247,6 +448,15 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1940,
+   "passages": [
+    "All this time I had been every now and then casting anxious glances on ahead of me, for I was dying of impatience to enter the marvellous city of the Ant People.",
+    "Long Thumbs, who was leading the way, and in whose large palm my little hand lay completely lost, suddenly turned to the right and led me up an arched way.",
+    "Long Thumbs made it known to two at the same time, and these two to four, and these four to eight, and these eight to sixteen, and so on."
+   ],
+   "mentions": [
+    "Bulger"
    ]
   },
   {
@@ -274,6 +484,53 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2735,
+   "passages": [
+    "We keep the time for our people by counting the swing of the pendulum in the Time House.",
+    "Bulger was also treated to a sponging and a rubbing—a luxury which he had not enjoyed since we had left Castle Trump.",
+    "Then, there is another thing, little baron,” continued the learned Barrel Brow, “which I wish to mention."
+   ],
+   "mentions": [
+    "Bulger",
+    "Formifolk",
+    "Long Thumbs"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2201,
+   "passages": [
+    "It was a very fair land, indeed, so fair that, in the words of the ancient chronicles, the sun looked in vain for a fairer.",
+    "Now, long periods of time went by, which, cut up into your months, would have made many, many years.",
+    "Our silent conversation had so wearied him that he had sailed off into the Land of Nod on the wings of a dream."
+   ],
+   "mentions": [
+    "Barrel Brow",
+    "Bulger",
+    "Formifolk",
+    "Soodopsies",
+    "Soodopsy"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2075,
+   "passages": [
+    "So it was with the Formifolk, having no sense of sight they knew no such thing as envy, and all hands were alike when reached out for a greeting.",
+    "Singing Fingers now drew near, and as her sweet face with its sightless eyes turned full upon me I could hardly keep back the tears.",
+    "When it becomes necessary in our nation we form the Great Circle for deliberation."
+   ],
+   "mentions": [
+    "Barrel Brow",
+    "Bulger",
+    "Formifolk",
+    "Soodopsies",
+    "Soodopsy"
    ]
   },
   {
@@ -287,6 +544,36 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3226,
+   "passages": [
+    "It was hours before the last squad had returned to the square and the Great Circle had been formed again.",
+    "But, as it was a rule of mine always to humor Bulger’s whims, I went patiently along.",
+    "At last the day came when I was to bid the gentle Soodopsies a long farewell."
+   ],
+   "mentions": [
+    "Barrel Brow",
+    "Bulger",
+    "Formifolk",
+    "Soodopsies",
+    "Soodopsy"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2817,
+   "passages": [
+    "From the brave manner in which Bulger was holding the madly swinging helm, I saw that he was determined not to surrender.",
+    "Well, anyway, I repeat that I rowed away for dear life, while Bulger held the tiller-ropes and kept our frail bark of polished shell in the middle of the stream.",
+    "Were my eyes weakened by my long sojourn in the World within a World, playing me cruel tricks?"
+   ],
+   "mentions": [
+    "Barrel Brow",
+    "Bulger",
+    "Formifolk",
+    "Soodopsies"
    ]
   },
   {
@@ -307,6 +594,17 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2421,
+   "passages": [
+    "But the one thought that oppressed me now was: Can this beautiful abode be without a tenant, without a living soul within its wonderful halls and chambers?",
+    "Possibly after thou hast been cooled off for a week or so, his frigid Majesty will be able to have thee about!",
+    "Like all his subjects, King Gelidus looked out through the round window of his fur hood, just as a big good-natured boy does through his skating-cap."
+   ],
+   "mentions": [
+    "Baron Trump",
+    "Bulger",
+    "Sebastian"
    ]
   },
   {
@@ -329,6 +627,34 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1747,
+   "passages": [
+    "King Gelidus, backed by the opinion of his favorites, still indulged the belief that he would be able in the end to refrigerate him.",
+    "For a man bred and born in so cold a country as the land of the Koltykwerps, Bullibrain had an extremely quick and active mind.",
+    "And I also knew that it must have been the Arctic Ocean which had been traversed by the ships of the Koltykwerps, who had then landed upon the, in those days, sunny shores of Northern Russia."
+   ],
+   "mentions": [
+    "Bulger",
+    "King Gelidus",
+    "Schneeboule"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1724,
+   "passages": [
+    "Hardly a day went by now that the princess of the Koltykwerps did not surprise either Bulger or me with some gift or other.",
+    "In a few moments we had reached the grotto and bounded into it with the Princess leading the way.",
+    "In a few moments Schneeboule took me by the hand and led me away from the great block of ice with its silent prisoner."
+   ],
+   "mentions": [
+    "Bulger",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule"
    ]
   },
   {
@@ -342,6 +668,18 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 1711,
+   "passages": [
+    "Not only had I been unable to sleep, but by my tossing about I had kept poor dear Bulger awake so that when morning came we both looked haggard enough.",
+    "No sooner had I proferred my request, than I noticed that the white face of the royal Gelidus parted with its smile and took on a terribly icy look.",
+    "In cold and frigid majesty, Gelidus walked out upon the platform and listened to the prayers of his people."
+   ],
+   "mentions": [
+    "Bulger",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule"
    ]
   },
   {
@@ -362,6 +700,20 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1700,
+   "passages": [
+    "We soon entered Schneeboule’s grotto, and the task was at once entered upon.",
+    "There sat Bulger on the fur-covered divan, beside the place where the Little Man with the Frozen Smile lay hidden under the pelt.",
+    "Bidding Bulger lie down again beside him and snuggle up as close as possible, I made haste to cover them both with the softest skins I could find."
+   ],
+   "mentions": [
+    "Bulger",
+    "Glacierbhoy",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule",
+    "Sebastian"
    ]
   },
   {
@@ -382,6 +734,40 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2256,
+   "passages": [
+    "Thwarted in their wild desire to get a peep at Fuffcoojah, the Koltykwerps now began to rail at me as I passed them by on my way to the ice palace.",
+    "And when King Gelidus and Schneeboule had heard me voice my fear that he would die rather than feed on meat, they both became very heavy-hearted.",
+    "But it seemed as if we were no sooner out of one trouble than we were plumped into another, for now Fuffcoojah began to object to the attendant selected to look after him by King Gelidus."
+   ],
+   "mentions": [
+    "Bulger",
+    "Frozen Smile",
+    "Glacierbhoy",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1984,
+   "passages": [
+    "But no, it knew full well that it must not ride me to the death, so when I was ready to drop, it threw off part of its weight to give me courage to begin again.",
+    "With Bulger at my heels, I turned and sprang up the staircase with the intention of seeking out King Gelidus, and explaining the matter to him.",
+    "Now nothing remained to make his cold heart crack with joy but to see his beloved child Schneeboule make choice of a husband."
+   ],
+   "mentions": [
+    "Bulger",
+    "Frozen Smile",
+    "Fuffcoojah",
+    "Glacierbhoy",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule"
    ]
   },
   {
@@ -395,6 +781,55 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1487,
+   "passages": [
+    "And Schneeboule herself by the dancing of her clear gray eyes gave me to understand that she, too, was hoping that I would make a mistake when I came to point out the door which I wanted opened.",
+    "And when Phrostyphiz and Glacierbhoy heard these words of mine uttered so loftily, their eyes gleamed cold as steel, and they followed the King in silence back to the palace of ice.",
+    "And that was the last I ever saw of the Koltykwerps save in day dream or night vision."
+   ],
+   "mentions": [
+    "Bulger",
+    "Glacierbhoy",
+    "King Gelidus",
+    "Koltykwerps",
+    "Lord Bullibrain",
+    "Schneeboule"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2094,
+   "passages": [
+    "Suddenly Bulger halted, gave a low whine of warning, and turned back.",
+    "Must he fly until he has ground his very body to such a thinness that the next obstruction will shatter it into ten thousand pieces, and hurl Bulger and me to death?",
+    "The moment Bulger’s nerves had recovered from the shock occasioned by my prolonged faint, I reached for my repeater and touched its spring."
+   ],
+   "mentions": [
+    "Bulger",
+    "King Gelidus",
+    "Koltykwerps",
+    "Schneeboule"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1606,
+   "passages": [
+    "And now the chilly breath of King Gelidus’ domain no longer filled the air.",
+    "Certainly he was plunged into such deep meditation that he either took or feigned to take no notice of my approach.",
+    "His head was bare, and so were his legs to the knees, his feet being shod with white metal sandals tied on with what looked like leathern thongs."
+   ],
+   "mentions": [
+    "Baron Sebastian von Troomp",
+    "Bulger",
+    "King Gelidus",
+    "Schneeboule",
+    "Sebastian"
    ]
   },
   {
@@ -407,66 +842,16 @@
      "line": "Yes, that was it; and now I felt sure that I was standing in the presence of one of the curious folk inhabiting the World within a World, to whom Don Fum had given the strange name of Rattlebrains, or Happy Forgetters.",
      "from": 31,
      "from_label": "Chapter XXXI"
-    },
-    {
-     "name": "Mr. Lockwood",
-     "also": [
-      "Mr. Ingersoll Lockwood",
-      "Mr. Ingersoll"
-     ],
-     "line": "He sees, says, and does queer things; accidents never heard of outside the lunatic asylums and Mr. Lockwood’s pages test his resources at every hand; to ‘grapple with an emergency’ is beneath him—he simply walks over it.",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Captain Doppelkop",
-     "also": [],
-     "line": "The idea of creating a character like that of Little Captain Doppelkop was a great stroke of genius.",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Mr. Edwards",
-     "also": [],
-     "line": "The pictures by Mr. Edwards are very comical, and as ingenious as they are quaint.",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Dr. Jekyll",
-     "also": [],
-     "line": "The boy, who was twins in himself, a sort of juvenile Dr. Jekyll and Mr. Hyde, has a lot of surprising and comical adventures that are narrated by himself—or perhaps we ought to say more truthfully, though ungrammatically, ‘themself’—with…",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Mr. Hyde",
-     "also": [],
-     "line": "The boy, who was twins in himself, a sort of juvenile Dr. Jekyll and Mr. Hyde, has a lot of surprising and comical adventures that are narrated by himself—or perhaps we ought to say more truthfully, though ungrammatically, ‘themself’—with…",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Queen Isabel",
-     "also": [],
-     "line": "…his raven, with the humorous account of Boab’s ancestors, his appearance in Queen Isabel’s court, his feats of strength, his exploits in the Spanish camp, together with all his subsequent journeyings, will be read and listened to and…",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Baron Munchausen",
-     "also": [],
-     "line": "Giant Boab is destined to be a formidable rival to Baron Munchausen himself.",
-     "from": 32,
-     "from_label": "Chapter XXXII"
-    },
-    {
-     "name": "Mr. Clifton Johnson",
-     "also": [],
-     "line": "Mr. Clifton Johnson has added a large number of illustrations admirably suited to the text.",
-     "from": 32,
-     "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2877,
+   "passages": [
+    "In the Land of the Happy Forgetters care never comes to trouble sleep, nor anxious thought to wear the dread mask of To-morrow!",
+    "It would have been useless, for was not the whole tribe of Rattlebrains there to lay hands upon me and thrust me in?",
+    "By the dim light of the luminous rootlets, I could see Bulger just ahead of me, and I was content."
+   ],
+   "mentions": [
+    "Bulger"
    ]
   }
  ]

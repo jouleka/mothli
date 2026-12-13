@@ -1,7 +1,7 @@
 {
  "slug": "oliver-twist",
  "rank": 88,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 730,
  "title": "Oliver Twist",
  "author": "Charles Dickens",
@@ -58,6 +58,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1095,
+   "passages": [
+    "The surgeon had been sitting with his face turned towards the fire: giving the palms of his hands a warm and a rub alternately.",
+    "“It’s all over, Mrs. Thingummy!” said the surgeon at last.",
+    "What an excellent example of the power of dress, young Oliver Twist was!"
    ]
   },
   {
@@ -87,6 +93,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3920,
+   "passages": [
+    "Oliver Twist’s ninth birthday found him a pale thin child, somewhat diminutive in stature, and decidedly small in circumference.",
+    "“Bless him!” interposed Mrs. Mann, inflaming her left eye with the corner of her apron.",
+    "“I hope you say your prayers every night,” said another gentleman in a gruff voice; “and pray for the people who feed you, and take care of you—like a Christian.”"
+   ],
+   "mentions": [
+    "Oliver Twist"
    ]
   },
   {
@@ -102,6 +117,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3061,
+   "passages": [
+    "“It’s a nasty trade,” said Mr. Limbkins, when Gamfield had again stated his wish.",
+    "Mr. Gamfield gave an arch look at the faces round the table, and, observing a smile on all of them, gradually broke into a smile himself.",
+    "The old gentleman stopped, laid down his pen, and looked from Oliver to Mr. Limbkins; who attempted to take snuff with a cheerful and unconcerned aspect."
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Mr. Limbkins",
+    "Oliver Twist"
    ]
   },
   {
@@ -122,6 +148,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2548,
+   "passages": [
+    "“I have taken the measure of the two women that died last night, Mr. Bumble,” said the undertaker.",
+    "“Juries,” said Mr. Bumble, grasping his cane tightly, as was his wont when working into a passion: “juries is ineddicated, vulgar, grovelling wretches.”",
+    "“Aha!” said the undertaker; looking up from the book, and pausing in the middle of a word; “is that you, Bumble?”"
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Oliver Twist"
    ]
   },
   {
@@ -147,6 +183,56 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3998,
+   "passages": [
+    "“I beg your pardon, sir,” said Oliver at length: seeing that no other visitor made his appearance; “did you knock?”",
+    "As Mrs. Sowerberry said this, she gave an hysterical laugh, which threatened violent consequences.",
+    "Mr. Bumble and Sowerberry walked at a good smart pace in front; and Oliver, whose legs were not so long as his master’s, ran by the side."
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Mr. Sowerberry",
+    "Mrs. Sowerberry",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1705,
+   "passages": [
+    "“Work’us,” said Noah, “how’s your mother?”",
+    "“Of a broken heart, some of our old nurses told me,” replied Oliver: more as if he were talking to himself, than answering Noah.",
+    "And between every syllable, Charlotte gave Oliver a blow with all her might: accompanying it with a scream, for the benefit of society."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Mr. Bumble",
+    "Mr. Sowerberry",
+    "Mrs. Sowerberry",
+    "Noah Claypole",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2310,
+   "passages": [
+    "Noah Claypole ran along the streets at his swiftest pace, and paused not once for breath, until he reached the workhouse-gate.",
+    "The angry flush had not disappeared, however; and when he was pulled out of his prison, he scowled boldly on Noah, and looked quite undismayed.",
+    "“Hush, Dick!” said Oliver, as the boy ran to the gate, and thrust his thin arm between the rails to greet him."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Mr. Bumble",
+    "Mr. Sowerberry",
+    "Mrs. Sowerberry",
+    "Noah Claypole",
+    "Oliver Twist"
    ]
   },
   {
@@ -174,6 +260,16 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3199,
+   "passages": [
+    "Early on the seventh morning after he had left his native place, Oliver limped slowly into the little town of Barnet.",
+    "“Going to London?” said the strange boy, when Oliver had at length concluded.",
+    "These all crowded about their associate as he whispered a few words to the Jew; and then turned round and grinned at Oliver."
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Oliver Twist"
    ]
   },
   {
@@ -217,6 +313,34 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2310,
+   "passages": [
+    "“Aha!” said the Jew, shrugging up his shoulders, and distorting every feature with a hideous grin.",
+    "“You were not awake an hour ago?” said the Jew, scowling fiercely on the boy.",
+    "“He is so jolly green!” said Charley when he recovered, as an apology to the company for his unpolite behaviour."
+   ],
+   "mentions": [
+    "Jew",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1785,
+   "passages": [
+    "The pace at which they went, was such a very lazy, ill-looking saunter, that Oliver soon began to think his companions were going to deceive the old gentleman, by not going to work at all.",
+    "In the very instant when Oliver began to run, the old gentleman, putting his hand to his pocket, and missing his handkerchief, turned sharp round.",
+    "He meant this to be ironical, but it was true besides; for the Dodger and Charley Bates had filed off down the first convenient court they came to."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Dodger",
+    "Jew",
+    "Master Bates",
+    "Oliver Twist"
    ]
   },
   {
@@ -239,6 +363,15 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2589,
+   "passages": [
+    "The old gentleman looked almost as rueful as Oliver when the key grated in the lock.",
+    "Saying this, Mr. Brownlow looked around the office as if in search of some person who would afford him the required information.",
+    "“I knew he was shamming,” said Fang, as if this were incontestable proof of the fact."
+   ],
+   "mentions": [
+    "Oliver Twist"
    ]
   },
   {
@@ -252,6 +385,22 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3393,
+   "passages": [
+    "Here, a bed was prepared, without loss of time, in which Mr. Brownlow saw his young charge carefully and comfortably deposited; and here, he was tended with a kindness and solicitude that knew no bounds.",
+    "It had been bright day, for hours, when Oliver opened his eyes; he felt cheerful and happy.",
+    "This sounded so like a falsehood, that the old gentleman looked somewhat sternly in Oliver’s face."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Master Bates",
+    "Mr. Brownlow",
+    "Mr. Dawkins",
+    "Oliver Twist"
    ]
   },
   {
@@ -296,6 +445,20 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2786,
+   "passages": [
+    "“What’s become of the boy?” said the Jew, seizing the Dodger tightly by the collar, and threatening him with horrid imprecations.",
+    "“I’m afraid,” said the Jew, “that he may say something which will get us into trouble.”",
+    "“She’s a honour to her sex,” said Mr. Sikes, filling his glass, and smiting the table with his enormous fist."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Mr. Fang",
+    "Oliver Twist"
    ]
   },
   {
@@ -311,6 +474,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3947,
+   "passages": [
+    "On Mr. Brownlow calling to him to come in, he found himself in a little back room, quite full of books, with a window, looking into some pleasant little gardens.",
+    "“This is young Oliver Twist, whom we were speaking about,” said Mr. Brownlow.",
+    "“I’ll answer for that boy’s truth with my life!” said Mr. Brownlow, knocking the table."
+   ],
+   "mentions": [
+    "Jew",
+    "Mr. Brownlow",
+    "Mr. Bumble",
+    "Mrs. Bedwin",
+    "Oliver Twist"
    ]
   },
   {
@@ -331,6 +507,23 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2326,
+   "passages": [
+    "“You would, would you?” said Sikes, seizing the poker in one hand, and deliberately opening with the other a large clasp-knife, which he drew from his pocket.",
+    "“You haven’t opened the parcel and swallowed one or two as you come along, have you?” inquired Sikes, suspiciously.",
+    "“Why, it’s Nancy!” exclaimed Oliver; who now saw her face for the first time; and started back, in irrepressible astonishment."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Fagin",
+    "Jew",
+    "Miss Nancy",
+    "Mr. Sikes",
+    "Mr. William Sikes",
+    "Mrs. Bedwin",
+    "Nancy",
+    "Oliver Twist"
    ]
   },
   {
@@ -351,6 +544,45 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3503,
+   "passages": [
+    "“He’s as willing as a Christian, strike me blind if he isn’t!” said Sikes, regarding the animal with a kind of grim and ferocious approval.",
+    "The receding footsteps of the speaker were heard; and, in another minute, the form of Mr. John Dawkins, otherwise the Artful Dodger, appeared.",
+    "“No, she hasn’t,” said Nancy, pale and breathless from the scuffle; “no, she hasn’t, Fagin; don’t think it.”"
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Master Bates",
+    "Miss Nancy",
+    "Mr. Brownlow",
+    "Mr. Sikes",
+    "Nancy",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3185,
+   "passages": [
+    "Mr. Bumble emerged at early morning from the workhouse-gate, and walked with portly carriage and commanding steps, up the High Street.",
+    "Such was the little being who stood trembling beneath Mr. Bumble’s glance; not daring to lift his eyes from the floor; and dreading even to hear the beadle’s voice.",
+    "“You don’t happen to know any good of him, do you?” said Mr. Grimwig, caustically; after an attentive perusal of Mr. Bumble’s features."
+   ],
+   "mentions": [
+    "Dick",
+    "Mr. Brownlow",
+    "Mr. Bumble",
+    "Mr. Grimwig",
+    "Mrs. Bedwin",
+    "Mrs. Mann",
+    "Oliver Twist"
    ]
   },
   {
@@ -371,6 +603,25 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2966,
+   "passages": [
+    "After the lapse of a week or so, the Jew left the room-door unlocked; and he was at liberty to wander about the house.",
+    "“Well, well,” said the Dodger, recurring to the point from which they had strayed: with that mindfulness of his profession which influenced all his proceedings.",
+    "“You’ve been brought up bad,” said the Dodger, surveying his boots with much satisfaction when Oliver had polished them."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Master Bates",
+    "Master Charles Bates",
+    "Miss Betsy",
+    "Mr. Dawkins",
+    "Mr. Sikes",
+    "Nancy",
+    "Oliver Twist"
    ]
   },
   {
@@ -386,6 +637,77 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3383,
+   "passages": [
+    "She took her feet off the fender, pushed back her chair, and bade Fagin draw up his, without saying more about it: for it was a cold night, and no mistake.",
+    "“He should have tried mustachios and a pair of military trousers, my dear,” said the Jew.",
+    "“No, no, my dear, I know you’re not,” said the Jew; “but—” and again the old man paused."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Miss Nancy",
+    "Mr. Sikes",
+    "Mr. William Sikes",
+    "Nancy",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2968,
+   "passages": [
+    "“I suppose,” said the Jew, fixing his eyes on Oliver, “you want to know what you’re going to Bill’s for—eh, my dear?”",
+    "Struck by the energy of her manner, Oliver looked up in her face with great surprise.",
+    "“So you’ve got the kid,” said Sikes when they had all reached the room: closing the door as he spoke."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Fagin",
+    "Jew",
+    "Mr. Sikes",
+    "Nancy",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2160,
+   "passages": [
+    "By the time they had turned into the Bethnal Green Road, the day had fairly begun to break.",
+    "They took no notice of Oliver; and very little of Sikes; and, as Sikes took very little notice of them, he and his young comrade sat in a corner by themselves, without being much troubled by their company.",
+    "On looking intently forward, Oliver saw that the water was just below them, and that they were coming to the foot of a bridge."
+   ],
+   "mentions": [
+    "Mr. Sikes",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2456,
+   "passages": [
+    "“Indeed,” said Oliver, looking piteously up into the man’s face; “indeed, I—”",
+    "With these words, he took a thick stick from Barney’s hands, who, having delivered another to Toby, busied himself in fastening on Oliver’s cape.",
+    "The aperture was so small, that the inmates had probably not thought it worth while to defend it more securely; but it was large enough to admit a boy of Oliver’s size, nevertheless."
+   ],
+   "mentions": [
+    "Barney",
+    "Bill Sikes",
+    "Fagin",
+    "Jew",
+    "Mr. Sikes",
+    "Oliver Twist",
+    "Toby Crackit"
    ]
   },
   {
@@ -413,6 +735,55 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2687,
+   "passages": [
+    "Except,” said Mrs. Corney, pausing, “except to a poor desolate creature like me.",
+    "Mr. Bumble instantaneously turned back his collar again; laid his hat and stick upon a chair; and drew another chair up to the table.",
+    "He fixed his eyes on Mrs. Corney as he said this; and if ever a beadle looked tender, Mr. Bumble was that beadle at that moment."
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1961,
+   "passages": [
+    "“Cold night, Mrs. Corney,” said this young gentleman, as the matron entered.",
+    "“Did she say any more, Anny dear, while I was gone?” inquired the messenger.",
+    "“They called him Oliver,” replied the woman, feebly."
+   ],
+   "mentions": [
+    "Mrs. Corney",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2222,
+   "passages": [
+    "“That’s two doubles and the rub,” said Mr. Chitling, with a very long face, as he drew half-a-crown from his waistcoat-pocket.",
+    "“You wouldn’t mind it again, Tom, would you,” asked the Dodger, winking upon Charley and the Jew, “if Bet was all right?”",
+    "At first, the Jew contented himself with patiently watching his countenance, as if to gain from its expression some clue to the intelligence he brought; but in vain."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Master Bates",
+    "Master Charles Bates",
+    "Mr. Chitling",
+    "Mr. Dawkins",
+    "Oliver Twist",
+    "Toby Crackit"
    ]
   },
   {
@@ -435,6 +806,23 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4478,
+   "passages": [
+    "The old man had gained the street corner, before he began to recover the effect of Toby Crackit’s intelligence.",
+    "“She has been drinking,” thought the Jew, cooly, “or perhaps she is only miserable.”",
+    "“I saw it was not easy to train him to the business,” replied the Jew; “he was not like other boys in the same circumstances.”"
+   ],
+   "mentions": [
+    "Barney",
+    "Bill Sikes",
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Mr. Sikes",
+    "Nancy",
+    "Toby Crackit"
    ]
   },
   {
@@ -448,6 +836,21 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2464,
+   "passages": [
+    "“I’m better now,” said Mrs. Corney, falling back, after drinking half of it.",
+    "Mrs. Corney, with great propriety, turned her head away, and released her hand to get at her pocket-handkerchief; but insensibly replaced it in that of Mr. Bumble.",
+    "Close beside him stood Charlotte, opening oysters from a barrel: which Mr. Claypole condescended to swallow, with remarkable avidity."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Mr. Bumble",
+    "Mrs. Corney",
+    "Mrs. Sowerberry",
+    "Noah Claypole",
+    "Oliver Twist",
+    "Toby Crackit"
    ]
   },
   {
@@ -470,6 +873,17 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3399,
+   "passages": [
+    "“I shouldn’t wish to appear ill-mannered, gentlemen,” said the third, who had called the dogs back, “Mr. Giles ought to know.”",
+    "But, Oliver felt it not, as it beat against him; for he still lay stretched, helpless and unconscious, on his bed of clay.",
+    "“I tossed off the clothes,” said Giles, throwing away the table-cloth, and looking very hard at the cook and housemaid, “got softly out of bed; drew on a pair of—”"
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Oliver Twist",
+    "Toby Crackit"
    ]
   },
   {
@@ -504,6 +918,35 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1360,
+   "passages": [
+    "“And Brittles has been gone upwards of an hour, has he?” asked the old lady, after a pause.",
+    "“My dear Mrs. Maylie—bless my soul—in the silence of the night, too—I never heard of such a thing!”",
+    "“This is a very extraordinary thing, Mrs. Maylie,” said the doctor, standing with his back to the door, as if to keep it shut."
+   ],
+   "mentions": [
+    "Brittles",
+    "Mr. Giles"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2328,
+   "passages": [
+    "“But, can you—oh! can you really believe that this delicate boy has been the voluntary associate of the worst outcasts of society?” said Rose.",
+    "“Then my aunt invests you with full power,” said Rose, smiling through her tears; “but pray don’t be harder upon the poor fellows than is indispensably necessary.”",
+    "Mr. Giles looked round with a patronising air, as much as to say that so long as they behaved properly, he would never desert them."
+   ],
+   "mentions": [
+    "Brittles",
+    "Miss Rose",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mrs. Maylie",
+    "Oliver Twist"
    ]
   },
   {
@@ -552,6 +995,19 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3927,
+   "passages": [
+    "“Open the door,” replied a man outside; “it’s the officers from Bow Street, as was sent to today.”",
+    "“Well, master,” said Blathers, entering the room followed by his colleague, and making the door fast, before he said any more.",
+    "Next morning, Spyers took his old place, and looked out, from behind the curtain, for a tall man with a black patch over his eye, till his own two eyes ached again."
+   ],
+   "mentions": [
+    "Brittles",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mrs. Maylie",
+    "Oliver Twist"
    ]
   },
   {
@@ -565,6 +1021,38 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3333,
+   "passages": [
+    "“To the kind gentleman, and the dear old nurse, who took so much care of me before,” rejoined Oliver.",
+    "“As soon as I think proper,” said Mr. Losberne, looking into the other parlour; which, like the first, bore no resemblance whatever to Oliver’s account of it.",
+    "She presently returned, and said, that Mr. Brownlow had sold off his goods, and gone to the West Indies, six weeks before."
+   ],
+   "mentions": [
+    "Fagin",
+    "Miss Rose",
+    "Mr. Brownlow",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mrs. Bedwin",
+    "Mrs. Maylie",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 3264,
+   "passages": [
+    "Mrs. Maylie being fatigued, they returned more slowly home.",
+    "“And consider, ma’am,” said Oliver, as the tears forced themselves into his eyes, despite of his efforts to the contrary.",
+    "When he reached home Mrs. Maylie was sitting in the little parlour."
+   ],
+   "mentions": [
+    "Mr. Losberne",
+    "Mrs. Maylie",
+    "Oliver Twist"
    ]
   },
   {
@@ -595,6 +1083,62 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3680,
+   "passages": [
+    "Then, the nightcap once again appeared: and the same voice called Oliver by his name.",
+    "“The boy is very well, sir,” said Mr. Giles, recovering his usual tone of patronage; “and sends his respectful duty, sir.”",
+    "Suddenly, the scene changed; the air became close and confined; and he thought, with a glow of terror, that he was in the Jew’s house again."
+   ],
+   "mentions": [
+    "Brittles",
+    "Jew",
+    "Miss Rose",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mrs. Maylie",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2790,
+   "passages": [
+    "“The very same man I told you of, who came so suddenly upon me at the inn,” said Oliver.",
+    "“A few—a very few—will suffice, Rose,” said the young man, drawing his chair towards her.",
+    "There was a pause, during which, Rose, who had covered her face with one hand, gave free vent to her tears."
+   ],
+   "mentions": [
+    "Harry Maylie",
+    "Jew",
+    "Mr. Blathers",
+    "Mr. Duff",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mr. Maylie",
+    "Mrs. Maylie",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 967,
+   "passages": [
+    "“And so you are resolved to be my travelling companion this morning; eh?” said the doctor, as Harry Maylie joined him and Oliver at the breakfast-table.",
+    "“Oliver,” said Harry Maylie, in a low voice, “let me speak a word with you.”",
+    "Mr. Maylie took leave of him, with many assurances of his regard and protection."
+   ],
+   "mentions": [
+    "Harry Maylie",
+    "Miss Maylie",
+    "Mr. Giles",
+    "Mr. Losberne",
+    "Mr. Maylie",
+    "Oliver Twist"
    ]
   },
   {
@@ -608,6 +1152,82 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 3568,
+   "passages": [
+    "Mr. Bumble was meditating; it might be that the insects brought to mind, some painful passage in his own past life.",
+    "“It’s very true, you’re matron here, my dear,” submitted Mr. Bumble; “but I thought you mightn’t be in the way just then.”",
+    "“Fill this glass again,” he said, handing Mr. Bumble’s empty tumbler to the landlord."
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Mr. Corney",
+    "Mr. Monks",
+    "Mrs. Corney",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 3562,
+   "passages": [
+    "“The place should be somewhere here,” said Bumble, consulting a scrap of paper he held in his hand.",
+    "“Who the devil can tell that, without knowing of what kind it is?” asked Monks.",
+    "“You may ask,” said Monks, with some show of surprise; “but whether I answer or not is another question.”"
+   ],
+   "mentions": [
+    "Mr. Bumble",
+    "Mr. Monks",
+    "Mrs. Bumble"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 5224,
+   "passages": [
+    "“Oh! you’ve thought better of it, have you?” growled Sikes, marking the tear which trembled in her eye.",
+    "“Wot a rum chap you are, Tom!” said Master Bates, highly amused by this declaration.",
+    "Fortifying himself with this assurance, Sikes drained the glass to the bottom, and then, with many grumbling oaths, called for his physic."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Master Bates",
+    "Master Charles Bates",
+    "Miss Maylie",
+    "Miss Nancy",
+    "Mr. Chitling",
+    "Mr. Dawkins",
+    "Mr. Monks",
+    "Mr. Sikes",
+    "Mr. William Sikes",
+    "Nancy",
+    "Toby Crackit"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2542,
+   "passages": [
+    "“Yes,” said Rose, recoiling a few steps, as if to be nearer assistance in case she should require it.",
+    "“You do not mean,” said Rose, turning very pale, “to tell me that this was said in earnest?”",
+    "“Every Sunday night, from eleven until the clock strikes twelve,” said the girl without hesitation, “I will walk on London Bridge if I am alive.”"
+   ],
+   "mentions": [
+    "Fagin",
+    "Jew",
+    "Mr. Monks",
+    "Nancy",
+    "Oliver Twist"
    ]
   },
   {
@@ -621,6 +1241,27 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 3561,
+   "passages": [
+    "And here Rose dropped the pen, and turned away, as though the very paper which was to be her messenger should not see her weep.",
+    "“Do not heed my friend, Miss Maylie,” said Mr. Brownlow; “he does not mean what he says.”",
+    "“Ah!” said Mr. Losberne, cooling himself with his pocket-handkerchief; “I almost forgot that.”"
+   ],
+   "mentions": [
+    "Harry Maylie",
+    "Miss Maylie",
+    "Mr. Blathers",
+    "Mr. Brownlow",
+    "Mr. Duff",
+    "Mr. Giles",
+    "Mr. Grimwig",
+    "Mr. Losberne",
+    "Mr. Monks",
+    "Mrs. Bedwin",
+    "Mrs. Maylie",
+    "Nancy",
+    "Oliver Twist"
    ]
   },
   {
@@ -643,6 +1284,21 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 3663,
+   "passages": [
+    "“Never mind whether they’re two mile off, or twenty,” said Noah Claypole; for he it was; “but get up and come on, or I’ll kick yer, and so I give yer notice.”",
+    "“There, that’ll do: don’t yer be too affectionate, in case I’m cross with yer,” said Noah, disengaging himself with great gravity.",
+    "“It couldn’t possibly be done without,” replied Fagin, in a most decided manner."
+   ],
+   "mentions": [
+    "Barney",
+    "Charlotte",
+    "Fagin",
+    "Jew",
+    "Mr. Sikes",
+    "Nancy",
+    "Noah Claypole"
    ]
   },
   {
@@ -656,6 +1312,136 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3726,
+   "passages": [
+    "“Number two, you mean,” said Mr. Bolter, who was largely endowed with the quality of selfishness.",
+    "“It’s all up, Fagin,” said Charley, when he and his new companion had been made known to each other.",
+    "Which so tickled the spectators, that they laughed almost as heartily as Master Bates could have done if he had heard the request."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jack Dawkins",
+    "Jew",
+    "Master Bates",
+    "Mr. Bolter",
+    "Mr. Dawkins",
+    "Noah Claypole"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 2337,
+   "passages": [
+    "“An hour this side of midnight,” said Sikes, raising the blind to look out and returning to his seat.",
+    "With a caution, backed by many oaths, to make no more efforts to go out that night, Sikes left her to recover at leisure and rejoined Fagin.",
+    "Whispering Sikes that there was no fear of her relapsing, Fagin took up his hat and bade him good-night."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Fagin",
+    "Jew",
+    "Nancy"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 1203,
+   "passages": [
+    "“Bolter,” said Fagin, drawing up a chair and seating himself opposite Morris Bolter.",
+    "“What’ll yer give me?” asked Noah, setting down his cup, and looking his employer, eagerly, in the face.",
+    "“I can’t see her face well,” whispered Noah."
+   ],
+   "mentions": [
+    "Barney",
+    "Charlotte",
+    "Fagin",
+    "Jew",
+    "Mr. Bolter",
+    "Noah Claypole"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 3547,
+   "passages": [
+    "Just below the end of the second, going down, the stone wall on the left terminates in an ornamental pilaster facing towards the Thames.",
+    "“Then,” said the gentleman, quickly, as if this had been the point he had been aiming to attain; “put Monks into my hands, and leave him to me to deal with.”",
+    "Peeping out, more than once, when he reached the top, to make sure that he was unobserved, Noah Claypole darted away at his utmost speed, and made for the Jew’s house as fast as his legs would carry him."
+   ],
+   "mentions": [
+    "Fagin",
+    "Jew",
+    "Mr. Brownlow",
+    "Mr. Monks",
+    "Nancy",
+    "Noah Claypole",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 2489,
+   "passages": [
+    "“Oh, you haven’t, haven’t you?” said Sikes, looking sternly at him, and ostentatiously passing a pistol into a more convenient pocket.",
+    "When his assumed name had been repeated several times, Noah rubbed his eyes, and, giving a heavy yawn, looked sleepily about him.",
+    "Sikes made no reply; but, pulling open the door, of which Fagin had turned the lock, dashed into the silent streets."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Charley Bates",
+    "Dodger",
+    "Fagin",
+    "Jew",
+    "Mr. Monks",
+    "Nancy",
+    "Noah Claypole"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 3395,
+   "passages": [
+    "Back he turned again, without the courage to purchase bit or drop, though he had tasted no food for many hours; and once more he lingered on the Heath, uncertain where to go.",
+    "“Anything new up in town, Ben?” asked the game-keeper, drawing back to the window-shutters, the better to admire the horses.",
+    "He took some bread and meat; and as he drank a draught of beer, heard the firemen, who were from London, talking about the murder."
+   ],
+   "mentions": [
+    "Fagin",
+    "Harry Maylie"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 3519,
+   "passages": [
+    "They walked in the same manner up the stairs without speaking, and Mr. Brownlow, preceding them, led the way into a back-room.",
+    "“Not I,” said Monks, turning away his eyes and beating his foot upon the ground, as a man who is determined to deny everything.",
+    "You had left it, months before, and were supposed to be in London, but no one could tell where."
+   ],
+   "mentions": [
+    "Fagin",
+    "Harry Maylie",
+    "Jew",
+    "Mr. Browlow",
+    "Mr. Brownlow",
+    "Mr. Losberne",
+    "Mr. Maylie",
+    "Mr. Monks"
    ]
   },
   {
@@ -671,6 +1457,18 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 4201,
+   "passages": [
+    "It is a creek or inlet from the Thames, and can always be filled at high water by opening the sluices at the Lead Mills from which it took its old name.",
+    "“Young Bates,” said Kags, looking angrily round, to check the fear he felt himself.",
+    "The murderer swung lifeless against the wall; and the boy, thrusting aside the dangling body which obscured his view, called to the people to come and take him out, for God’s sake."
+   ],
+   "mentions": [
+    "Charley Bates",
+    "Fagin",
+    "Mr. Chitling",
+    "Toby Crackit"
    ]
   },
   {
@@ -684,6 +1482,76 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 4774,
+   "passages": [
+    "Once, Mrs. Maylie was called away, and after being absent for nearly an hour, returned with eyes swollen with weeping.",
+    "There was a short silence here, until Mr. Brownlow took up the thread of the narrative.",
+    "“The same reasons which influenced me then, will influence me now,” said Rose firmly."
+   ],
+   "mentions": [
+    "Dick",
+    "Fagin",
+    "Harry Maylie",
+    "Jew",
+    "Mr. Brownlow",
+    "Mr. Bumble",
+    "Mr. Gamfield",
+    "Mr. Grimwig",
+    "Mr. Losberne",
+    "Mr. Monks",
+    "Mrs. Bedwin",
+    "Mrs. Bumble",
+    "Mrs. Maylie",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 3269,
+   "passages": [
+    "It was a peal of joy from the populace outside, greeting the news that he would die on Monday.",
+    "As it came on very dark, he began to think of all the men he had known who had died upon the scaffold; some of them through his means.",
+    "The jailer took the disengaged hand of Oliver; and, whispering him not to be alarmed, looked on without speaking."
+   ],
+   "mentions": [
+    "Bill Sikes",
+    "Charley Bates",
+    "Fagin",
+    "Jew",
+    "Mr. Brownlow",
+    "Mr. Monks",
+    "Oliver Twist"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [],
+   "words": 1544,
+   "passages": [
+    "As far from home, died the chief remaining members of his friend Fagin’s gang.",
+    "He is accordingly visited by Mr. Grimwig a great many times in the course of the year.",
+    "Mr. Bumble has been heard to say, that in this reverse and degradation, he has not even spirits to be thankful for being separated from his wife."
+   ],
+   "mentions": [
+    "Brittles",
+    "Charlotte",
+    "Fagin",
+    "Harry Maylie",
+    "Master Charles Bates",
+    "Mr. Brownlow",
+    "Mr. Bumble",
+    "Mr. Giles",
+    "Mr. Grimwig",
+    "Mr. Losberne",
+    "Mr. Monks",
+    "Mrs. Bumble",
+    "Mrs. Maylie",
+    "Noah Claypole",
+    "Oliver Twist"
    ]
   }
  ]

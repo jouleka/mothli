@@ -1,7 +1,7 @@
 {
  "slug": "the-loot-of-the-lazy-a",
  "rank": 59,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78028,
  "title": "The Loot of the Lazy A",
  "author": "W. C. Tuttle",
@@ -161,6 +161,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7277,
+   "passages": [
+    "He had told Mary Smith good-by, and had promised to join her as soon as possible to help carry out the deception.",
+    "“Well, yuh can’t hold us responsible for what Breen said, can yuh?” asked Pie Ide.",
+    "Idaho Breen and the disgruntled sheriff also saw them ride away, and breathed a sigh of relief."
    ]
   },
   {
@@ -188,6 +194,28 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6880,
+   "passages": [
+    "“The girl they stole,” said Idaho, not offering Cultus his hand, “was the new owner of the Lazy A outfit.”",
+    "Dude drew him outside the saloon and walked him a few steps up the sidewalk, where he braced Buck against the wall.",
+    "Jist a while ago I found a lot of Lazy A hides in a prospect hole about three miles from our ranch."
+   ],
+   "mentions": [
+    "Buck Wing",
+    "Cultus",
+    "Dude",
+    "Heinie",
+    "Idaho Breen",
+    "Joe Chevrier",
+    "Jud Ault",
+    "Klondike",
+    "Mary Ault",
+    "Miss Ault",
+    "Mr. Jones",
+    "Mr. Wheeler",
+    "Omaha",
+    "Pie Ide"
    ]
   },
   {
@@ -215,6 +243,25 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 7216,
+   "passages": [
+    "“I reckon it’s all right since Jud Ault died,” said Shif’less, before the old man could speak.",
+    "“What’s on your mind, Shif’less?” asked Lane, when Shif’less placed his rifle on the desk and drew out the clipping.",
+    "The lawyer took hold of Breen’s sleeve and drew him off the porch and around the corner."
+   ],
+   "mentions": [
+    "Cultus",
+    "Dude",
+    "Idaho Breen",
+    "Jud Ault",
+    "Mary Ault",
+    "Miss Ault",
+    "Mr. Breen",
+    "Mr. Jones",
+    "Mr. Wheeler",
+    "Pie Ide",
+    "Shif’less"
    ]
   }
  ]

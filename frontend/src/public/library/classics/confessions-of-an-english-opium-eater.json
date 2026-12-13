@@ -1,7 +1,7 @@
 {
  "slug": "confessions-of-an-english-opium-eater",
  "rank": 177,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2040,
  "title": "Confessions of an English Opium-Eater",
  "author": "Thomas De Quincey",
@@ -49,6 +49,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1372,
+   "passages": [
+    "Such a self-conquest may reasonably be set off in counterbalance to any kind or degree of self-indulgence.",
+    "The soundness of this inference, however, I doubted, until some facts became known to me which satisfied me that it was not incorrect.",
+    "That those eat now who never ate before; And those who always ate, now eat the more."
    ]
   },
   {
@@ -104,6 +110,40 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 12909,
+   "passages": [
+    "Accident, however, gave a different direction to my wanderings, and I bent my steps towards North Wales.",
+    "They spoke English, an accomplishment not often met with in so many members of one family, especially in villages remote from the high road.",
+    "Of the remainder I gave one quarter to Ann, meaning on my return to have divided with her whatever might remain."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 1023,
+   "passages": [
+    "Thus, however, with whatsoever alleviations, years that were far asunder were bound together by subtle links of suffering derived from a common root.",
+    "Thus I said, and thus I wished, in my blindness.",
+    "But these troubles are past; and thou wilt read records of a period so dolorous to us both as the legend of some hideous dream that can return no more."
+   ],
+   "mentions": [
+    "Ann"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 5208,
+   "passages": [
+    "My road homewards lay through Oxford Street; and near “the stately Pantheon” (as Mr. Wordsworth has obligingly called it) I saw a druggist’s shop.",
+    "In those days Grassini sang at the Opera, and her voice was delightful to me beyond all that I had ever heard.",
+    "For such a purpose, therefore, it was an advantage to me that I was a poor Italian scholar, reading it but little, and not speaking it at all, nor understanding a tenth part of what I heard spoken."
+   ],
+   "mentions": [
+    "Mr. Wordsworth"
    ]
   }
  ]

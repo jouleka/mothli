@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-roderick-random",
  "rank": 28,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 4085,
  "title": "The Adventures of Roderick Random",
  "author": "T. Smollett",
@@ -44,6 +44,28 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 1521,
+   "passages": [
+    "My father (his youngest son) falling in love with a poor relation, who lived with the old gentleman in quality of a housekeeper, espoused her privately; and I was the first fruit of that marriage.",
+    "The old gentleman, who kept all his passions, except one, in excellent order, heard him to an end with great temper, and then calmly asked, how he proposed to maintain himself and spouse?",
+    "How I understood the particulars of my birth will appear in the course of these memoirs."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1544,
+   "passages": [
+    "Another time, for having recovered of a bruise occasioned by a horse and cart running over me.",
+    "In short, whether I was guilty or unfortunate, the correction and sympathy of this arbitrary pedagogue were the same.",
+    "Our enemies were so harassed and interrupted by these alarms that they at last abandoned their conquest, and left us to the peaceable enjoyment of our own territories."
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter III",
    "people": [
@@ -54,6 +76,12 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1676,
+   "passages": [
+    "Meanwhile the people of the house being alarmed, one of my female cousins opened a window, and asked what was the matter.",
+    "My name is Tom Bowling, and this here boy, you look as if you did not know him neither; ’tis like you mayn’t.",
+    "By the Lord, if ever I come up with him, he had better be in Greenland, that’s all."
    ]
   },
   {
@@ -67,6 +95,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1268,
+   "passages": [
+    "What, man! don’t despair, you have been a great sinner, ’tis true,—what then?",
+    "Dost thou think his honour’s soul is in the possession of Satan?",
+    "Come, Rory,—about ship, my lad, we must steer another course, I think."
    ]
   },
   {
@@ -80,6 +114,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1971,
+   "passages": [
+    "God help thee, more sail than ballast, Rory.",
+    "Though I trembled all over like an aspen leaf, I knew there was no time to be lost, and accordingly got up, and summoned our associates to our assistance.",
+    "By this time we had dragged the criminal to a post, to which Bowling tied him with a rope he had provided on purpose; after having secured his hands and stripped his back."
+   ],
+   "mentions": [
+    "Mr. Bowling"
    ]
   },
   {
@@ -109,6 +152,15 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2502,
+   "passages": [
+    "‘To Roderick Random ‘Dear Rory, ‘Don’t be grieved at my misfortune, but mind your book, my lad.",
+    "Mr. Potion will take care of you for the love he bears to me, and let you want for nothing; and it shall go hard but I will see him one day repaid.",
+    "On my return, I met my comrade, Squire Gawky, whom his father had sent, some time ago, to town, for his improvement in writing, dancing, fencing, and other modish qualifications."
+   ],
+   "mentions": [
+    "Mr. Bowling"
    ]
   },
   {
@@ -132,6 +184,15 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2545,
+   "passages": [
+    "If you have no mind to embrace my courteous offer, you may let it alone, and be d—d.",
+    "And it was not long before I found out a strange peculiarity of humour which governed his behaviour towards all his dependents.",
+    "D—e! what’s to hinder you from profiting by the war which will certainly be declared in a short time against Spain?"
+   ],
+   "mentions": [
+    "Mr. Potion"
    ]
   },
   {
@@ -173,6 +234,12 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2783,
+   "passages": [
+    "His master, perceiving his disorder, bade another supply his place, and after the operation was performed, gave Strap leave to pass the rest of the day with me.",
+    "Mrs. Betty told him he need not be uneasy: there were only three poor travellers, who, missing the road, had taken up their lodgings in the house, and were asleep long ago.",
+    "“I’ll be hanged,” said she, “if Sawney Waddle, the pedlar, has not got up in a dream and done it, for I heard him very obstropulous in his sleep.—Sure I put a chamberpot under his bed!”"
    ]
   },
   {
@@ -200,6 +267,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2007,
+   "passages": [
+    "This holiday captain scampered up to me with great address, and asked who fired the pistol which he had heard.",
+    "He can loll in his elbow chair at home, indulge himself in the best of victuals and wine and enjoy the conversation of Betty, his housekeeper.",
+    "He picked up some scraps of learning while he served young Lord Trifte at the university."
+   ],
+   "mentions": [
+    "Rifle",
+    "Strap"
    ]
   },
   {
@@ -213,6 +290,16 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2164,
+   "passages": [
+    "As it approached, we could discern a man on horseback in the middle, with his hands tied behind him, whom we soon knew to be Rifle.",
+    "He was informed that the waggon from Newcastle to London had halted there two nights ago, and that it would be an easy matter to overtake it, if not the next day, at farthest, the day after the next.",
+    "Meanwhile, Biddy, having consulted a slate that hung in the corner, told us our reckoning came to 8s. 7d."
+   ],
+   "mentions": [
+    "Rifle",
+    "Strap"
    ]
   },
   {
@@ -263,6 +350,15 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2827,
+   "passages": [
+    "At these words my frighted comrade started up, and, at one spring, bounced against me with such force that I thought he was the supposed son of Anak, who intended to press me to death.",
+    "We were all assembled in the kitchen, when Captain Weazel (for that was his name) desired a room with a fire for himself and spouse, and told the landlord they would up by themselves.",
+    "At bedtime we were shown to our apartments; the old usurer, Strap, and I, to one room; the captain, his wife, and Miss Jenny, to another."
+   ],
+   "mentions": [
+    "Strap"
    ]
   },
   {
@@ -332,6 +428,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3001,
+   "passages": [
+    "This affair being ended without bloodshed, we went to breakfast, but missed two of our company, namely, Miss Jenny and the usurer.",
+    "In the afternoon, I chose to walk along with Joey, and Strap took my place.",
+    "“And what may his name be, coptain?” said Joey."
+   ],
+   "mentions": [
+    "Captain Weazel",
+    "Miss Jenny",
+    "Mrs. Weazel",
+    "Strap"
    ]
   },
   {
@@ -345,6 +453,17 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2853,
+   "passages": [
+    "Strap and I recommended ourselves to the protection of heaven with great devotion, and, when we no longer heard the noise, ventured to peep up and take breath.",
+    "It was a good while before I could recover myself so far as to speak; and, when at length I turned to Strap, I found him in a fit, which, however, did not last long.",
+    "We betook ourselves therefore to the street, where seeing a footman standing at the door, we made up to him, and asked if he knew where our patron lived?"
+   ],
+   "mentions": [
+    "Joey",
+    "Mr. Crab",
+    "Strap"
    ]
   },
   {
@@ -365,6 +484,18 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2478,
+   "passages": [
+    "And as we were going to pursue this advice, he called me back and bade me be sure to deliver my letter into Mr. Cringer’s own hand.",
+    "This eulogium of my native country gained my affections so strongly, that I believe I could have gone to death to serve the author; and Strap’s eyes swam in tears.",
+    "At last the inconstant goddess began to veer about, and we were very soon stripped of all our gains, and about forty shillings of our own money."
+   ],
+   "mentions": [
+    "Mr. Crab",
+    "Mr. Cringer",
+    "Scotchman",
+    "Strap"
    ]
   },
   {
@@ -399,6 +530,19 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2507,
+   "passages": [
+    "In our way to our lodging, after a profound silence on both sides, Strap, with a hideous groan, observed that we had brought our pigs to a fine market.",
+    "That he had gone on board, where he remained nine months, at the end of which the ship was put out of commission, and he said the company were to be paid off in Broad Street the very next day.",
+    "“However,” said he, “if you are sure he is a Scotchman, I believe you are safe.”"
+   ],
+   "mentions": [
+    "Mr. Crab",
+    "Mr. Cringer",
+    "Scotchman",
+    "Squire Gawky",
+    "Strap"
    ]
   },
   {
@@ -426,6 +570,17 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3480,
+   "passages": [
+    "At length I found myself at the Navy Office, which I entered, and saw crowds of young fellows walking below, many of whom made no better appearance than myself.",
+    "He no sooner perceived me than he got up and shook me by the hands saying, he was glad to see me, for he intended to have called at my lodgings in the afternoon.",
+    "Besides, I am told, he could neither read nor write; now you know I can do both, and moreover, speak Latin—but I will say no more, for I despise vanity—nothing is more vain than vanity."
+   ],
+   "mentions": [
+    "Board",
+    "Scotchman",
+    "Strap"
    ]
   },
   {
@@ -453,6 +608,17 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3225,
+   "passages": [
+    "This inuendo enraged the other so much, that he started up, and in a furious tone exclaimed: “What, Sir! do you question my knowledge in anatomy?”",
+    "Jackson told her he was robbed, and swore if she refused him satisfaction, he would have her and her female friends committed to Bridewell.",
+    "Here Mr. Jackson interposed, and told him I was a Scotchman lately come to town, descended of a good family, and that my name was Random."
+   ],
+   "mentions": [
+    "Mr. Jackson",
+    "Scotchman",
+    "Scotchmen"
    ]
   },
   {
@@ -480,6 +646,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2458,
+   "passages": [
+    "For which reason, each of them had provided a small purse; and I was asked what I proposed to give.",
+    "My pride took the alarm, and having no hopes of succeeding at the Navy Office, I came to a resolution of enlisting in the foot-guards next day, be the event what it would.",
+    "It was a mercy of God you did not knock your brains out against some post in your career."
+   ],
+   "mentions": [
+    "Mr. Crab",
+    "Mr. Random",
+    "Scotchman",
+    "Scotchmen",
+    "Strap"
    ]
   },
   {
@@ -500,6 +679,16 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1500,
+   "passages": [
+    "By the time I had turned about, she had perceived her mistake, and changed colour, but did not withdraw.",
+    "At length, her vanity coming to her assistance, she went away tittering, and I could hear her pronounce the word ‘creature!",
+    "At that instant a patient’s servant arrived with a prescription for a draught, which my master taking, went into the shop to make it up with his own hand."
+   ],
+   "mentions": [
+    "Mr. Lavement",
+    "Strap"
    ]
   },
   {
@@ -513,6 +702,17 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2136,
+   "passages": [
+    "This uncertainty I pretended, lest the captain, hearing from her that I knew the person who wounded me, might think proper to withdraw before I could be in a condition to requite him.",
+    "In two days I was up and able to do a little business, so that Mr. Lavement made shift to carry on his practice without hiring another journeyman in my room.",
+    "This letter was signed with the name of an apothecary’s wife who lived in Chelsea, of whom I had heard O’Donnell was an admirer."
+   ],
+   "mentions": [
+    "Captain O’Donnell",
+    "Mr. Lavement",
+    "Strap"
    ]
   },
   {
@@ -533,6 +733,31 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3529,
+   "passages": [
+    "Miss applauded the Captain’s generosity in pardoning one who had so villainously aspersed him, and I began to imagine her praise was not at all disinterested.",
+    "Then going down stairs, I met Lavement coming up trembling with the pestle in his hand, and Gawky behind armed with his sword, pushing him forward.",
+    "She knew me immediately; and, straining me gently in her arms, shed a torrent of tears, which I could not help increasing."
+   ],
+   "mentions": [
+    "Mr. Concordance",
+    "Mr. Lavement",
+    "Mr. Random",
+    "Scotchman",
+    "Squire Gawky",
+    "Strap"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 4265,
+   "passages": [
+    "During this struggle, another horseman came up, who, seeing a lady so unworthily used, dismounted, and flew to my assistance.",
+    "He seemed to acquiesce in my proposal, and left me on pretence of finding a proper clergyman to unite us in the bands of wedlock.",
+    "At length, Horatio (for so I shall call my new friend) returned, and telling me I had nothing to fear, delivered into my hands a billet containing these words."
    ]
   },
   {
@@ -567,6 +792,12 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4560,
+   "passages": [
+    "But when she acquainted him with her poverty, he swore he never gave credit, and ordered one of his myrmidons to call a coach, to carry her to the Marshalsea at once.",
+    "The messengers, seeing me disagreeable to their benefactors and employers, seldom troubled me with a call, and I began to find myself almost totally neglected.",
+    "This success alarmed the pride and jealousy of Mrs. Coupler, who could not bear the thoughts of being eclipsed: she therefore made a merit of her envy, and whispered among the customers that I was unsound."
    ]
   },
   {
@@ -605,6 +836,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3331,
+   "passages": [
+    "Ey, ey, had Ben been alive, Lieutenant Bowling would have had no occasion to skulk so long.",
+    "Honest Rattlin, as soon as he heard of my condition, came to me, and administered all the consolation he could, and then went to the surgeon in my behalf, who sent one of his mates to dress my wounds.",
+    "This (I learned of Mr. Thompson) was the ship’s steward, who sat there to distribute provision to the several messes, and to mark what each received."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Mr. Bowling"
    ]
   },
   {
@@ -627,6 +868,17 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1871,
+   "passages": [
+    "He was a short thick man, with a face garnished with pimples, a snub nose turned up at the end, an excessive wide mouth, and little fiery eyes, surrounded with skin puckered up in innumerable wrinkles.",
+    "And moreover, also, I am your senior, and your older, and your petter, Mr. Thompson.",
+    "Mr. Morgan himself enriched this mess with a lump of salt butter scooped from an old gallipot, and a handful of onions shorn, with some pounded pepper."
+   ],
+   "mentions": [
+    "Caesar",
+    "Jack Rattlin",
+    "Mr. Thompson"
    ]
   },
   {
@@ -640,6 +892,15 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1649,
+   "passages": [
+    "After having made an end of our ministry for that time, we descended to the cockpit, my friend comforting me for what had happened with a homely proverb, which I do not choose to repeat.",
+    "But I had no sooner swallowed a mouthful, than I thought my entrails were scorched, and endeavoured with a deluge of small-beer to allay the heat it occasioned."
+   ],
+   "mentions": [
+    "Mr. Morgan",
+    "Mr. Thompson"
    ]
   },
   {
@@ -674,6 +935,19 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2936,
+   "passages": [
+    "In the meantime, I could learn from his discourse that he did not intend to go to sea again with Captain Oakum, having, as he thought, been indifferently used by him during the last voyage.",
+    "This unexpected piece of assurance enraged him to such a degree, that he lent me a blow on the face, which I verily thought had demolished my cheek-bone.",
+    "The surgeon grinned approbation, and, taking the list, began to examine the complaints of each as they could crawl to the place appointed."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Caractacus",
+    "Doctor Atkins",
+    "Mr. Morgan",
+    "Mr. Thompson"
    ]
   },
   {
@@ -694,6 +968,94 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1941,
+   "passages": [
+    "But he would have been wiser in containing this sally, which his patient carefully laid up in his memory, to be taken notice of at a more fit season.",
+    "At length the mast of one of them gave way, and tumbled overboard with a hideous crash!",
+    "Mr. Random, won’t you lend a hand towards saving my precious limb!"
+   ],
+   "mentions": [
+    "Doctor Mackshane",
+    "Jack Rattlin",
+    "Lieutenant Bowling",
+    "Mr. Mackshane",
+    "Mr. Morgan",
+    "Mr. Random",
+    "Mr. Thompson",
+    "Surgeon",
+    "Welshman"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1966,
+   "passages": [
+    "The doctor left nothing unattempted towards the completion of his vengeance against the Welshman and me.",
+    "And looking at Thompson, who sat by us trembling, with a pale visage; told him there were two more rings for his feet, and he should be glad to find him in such good company.",
+    "My fellow-mates had no sooner despatched their business in the cock-pit, than, full of friendly concern, they came to visit me."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Mr. Morgan",
+    "Mr. Thompson",
+    "Surgeon",
+    "Welshman"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2999,
+   "passages": [
+    "The first declared, that Morgan as he descended the cockpit-ladder one day, cursed the captain, and called him a savage beast, saying, he ought to be hunted down as an enemy to mankind.",
+    "He then asked what religion I professed; and when I answered “the Protestant,” swore I was an arrant Roman as ever went to mass.",
+    "No, no, I will not give up my knowledge of the Greek for you, nor none that ever came from your country."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Doctor Mackshane",
+    "Jack Rattlin",
+    "Mr. Morgan",
+    "Mr. Thompson",
+    "Welshman"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1387,
+   "passages": [
+    "Meanwhile, a quarrel happening between the two modern Greeks, the one, to be revenged of the other, came and discovered to us the mystery of Mackshane’s dialogue, as I have explained it above.",
+    "At length we set sail, and arrived in a bay to the windward of Carthagena, where we came to an anchor, and lay at our ease ten days longer.",
+    "But surely our governors had their reasons for so doing, which possibly may be disclosed with other secrets of the deep."
+   ],
+   "mentions": [
+    "Caractacus",
+    "Mr. Morgan",
+    "Welshman"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1828,
+   "passages": [
+    "This was answered by our land-battery mounted with twenty-one cannon, two mortars, and twenty-four cohorns, and five great ships of seventy or eighty guns, that fired without intermission.",
+    "God help us!” continued he, “If your kinsman, Lieutenant Bowling, had been here, we should have had other guess work.",
+    "In the meantime, I was sent back to my station, and ordered to tell Mackshane, that the captain expected him immediately."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Jack Rattlin",
+    "Lieutenant Bowling",
+    "Mr. Morgan",
+    "Welshman"
    ]
   },
   {
@@ -707,6 +1069,12 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2208,
+   "passages": [
+    "This was put in execution, and succeeded accordingly; the enemy giving them such a hearty reception, that the greatest part of their detachment took up their everlasting residence on the spot.",
+    "Their wounds and stumps, being neglected, contracted filth and putrefaction, and millions of maggots were hatched amidst the corruption of their sores.",
+    "But this last conjecture soon appeared groundless, inasmuch as no ships of any kind whatever were afterwards employed on that service."
    ]
   },
   {
@@ -734,6 +1102,20 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3325,
+   "passages": [
+    "At this word the chaplain expressed great astonishment, and said, he could not comprehend how a presbyterian was entitled to any post under the English government.",
+    "This insinuation, terrible as it was, had not such an effect upon me as the fever, which, soon after he had left me, grew outrageous.",
+    "When I got up at first, and was just able to crawl about the deck with a staff in my hand, I met Doctor Mackshane, who passed by me with a disdainful look, and did not vouchsafe to honour me with one word."
+   ],
+   "mentions": [
+    "Captain Oakum",
+    "Caractacus",
+    "Doctor Mackshane",
+    "Mr. Morgan",
+    "Mr. Random",
+    "Welshman"
    ]
   },
   {
@@ -763,6 +1145,21 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2025,
+   "passages": [
+    "When I entered the room, I was ordered to stand by the door, until Captain Whiffle had reconnoitered me at a distance with a spy-glass.",
+    "What an unfortunate dog was I to come on board without my own surgeon, Mr. Simper.",
+    "With him I was sent to attend the wounded Spaniards as well as Englishmen, who amounted to sixteen, and to take care of them on shore in a house that was to be hired as an hospital."
+   ],
+   "mentions": [
+    "Captain Whiffle",
+    "Crampley",
+    "Indies",
+    "Jack Rattlin",
+    "Mr. Morgan",
+    "Spaniards",
+    "Welshman"
    ]
   },
   {
@@ -790,6 +1187,34 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2344,
+   "passages": [
+    "When we had walked about a mile by moonlight, we perceived a horseman behind us, who coming up, wished us good even, and asked which way we went?",
+    "It was some time ere I recovered the use of my reason, overpowered with this event, and longer still before I could speak.",
+    "My friend Brayl was also made an officer about the same time, after he had served in quality of a midshipman and mate for five and twenty years."
+   ],
+   "mentions": [
+    "Crampley",
+    "Mr. Morgan",
+    "Mr. Thompson",
+    "Mr. Tomlins"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 1768,
+   "passages": [
+    "For that very reason, Mr. Tomlins and I had no cause to rejoice at this event, fearing that the tyranny of our new commander would now be as unlimited as his power.",
+    "“Why, hell, I suppose,” replied the other, with great deliberation, while the purser fell on his knees, and begged of Heaven that we might not all perish for the sake of Jonas.",
+    "So saying, I leaped with my full exertion, and got on board of the boat with the loss of the skin of my shins."
+   ],
+   "mentions": [
+    "Crampley",
+    "Mr. Tomlins",
+    "Surgeon"
    ]
   },
   {
@@ -803,6 +1228,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2903,
+   "passages": [
+    "This scheme he accordingly executed, and was promised great things by the Admiralty for saving his Majesty’s ship: but I never heard he reaped the fruits of his expectation.",
+    "Well, my dear Betty, you must lay aside all thoughts of a coach, till I can procure the command of a regiment.",
+    "Before I took possession of my new place, she gave me a sketch of my mistress’s character, that I might know better how to regulate my conduct."
+   ],
+   "mentions": [
+    "Crampley"
    ]
   },
   {
@@ -839,6 +1273,26 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 2409,
+   "passages": [
+    "On this information she stared in my face for a considerable time, and then asked my name, which I thought proper to conceal under that of John Brown.",
+    "To which opinion Narcissa assented, with a compliment to my understanding, in the same language, that flattered my vanity extremely.",
+    "This information begat in me a mortal aversion to Sir Timothy, whom I looked upon as my rival, and cursed in my heart for his presumption."
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 1957,
+   "passages": [
+    "She asked if I was acquainted with the Latin and Greek?",
+    "When Sappho struck the quivering wire, The throbbing breast was all on fire: And when she raised the vocal lay, The captive soul was charm’d away.",
+    "For while I gaze my bosom glows, My blood in tides impetuous flows; Hope, fear, and joy alternate roll, And floods of transports ’whelm my soul!"
+   ],
+   "mentions": [
+    "Narcissa"
    ]
   },
   {
@@ -880,6 +1334,21 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 3460,
+   "passages": [
+    "But Heaven would not suffer so much goodness to be violated, and sent me, who, passing by accident near the place, was alarmed with her cries, for her succour.",
+    "My first care was to go and consult Mrs. Sagely, with whom I had entertained a friendly correspondence ever since I left her house.",
+    "He was wonderfully pleased with this piece of information, of which, however, he said he could not at present avail himself, for want of money to pay for his passage to London."
+   ],
+   "mentions": [
+    "Crampley",
+    "Indies",
+    "Lieutenant Bowling",
+    "Mr. Bowling",
+    "Mrs. Sagely",
+    "Narcissa",
+    "Sir Timothy"
    ]
   },
   {
@@ -893,6 +1362,18 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2578,
+   "passages": [
+    "When our repast was ended, we walked down to the harbour, where we found a cutter that was to sail for Deal in the evening, and Mr. Bowling agreed for his passage.",
+    "That I might not, however, neglect any probable reason, I got up in the morning, and went directly to the father, whose advice and assistance I implored.",
+    "We took up our lodging the first night at a peasant’s house not far from Abbeville, where we were entertained with an excellent ragout, cooked by our landlord’s daughters, one of whom was very handsome."
+   ],
+   "mentions": [
+    "Lieutenant Bowling",
+    "Mr. Bowling",
+    "Narcissa",
+    "Scotchman"
    ]
   },
   {
@@ -906,6 +1387,12 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2376,
+   "passages": [
+    "My companion had made free with my cash, and left me to seek my way to Paris by myself!",
+    "Here my rage forsook me: I began to feel the importunate cravings of nature, and relapsed into silent sorrow and melancholy reflection.",
+    "Having, therefore, maturely weighed the circumstances pro and con I signified my consent, and was admitted into the regiment of Picardy, said to be the oldest corps in Europe."
    ]
   },
   {
@@ -926,6 +1413,17 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 4287,
+   "passages": [
+    "This assurance was answered by a low bow of the person in black, who, turning to go away, discovered to me the individual countenance of my old friend and adherent Strap.",
+    "As soon, therefore, as I was relieved, I went to his lodging, according to a direction given me by the Swiss, and had the good fortune to find him at home.",
+    "Extravagant as this proposal was, I listened to it with pleasure, because it flattered my vanity, and indulged a ridiculous hope I began to entertain of inspiring Narcissa with a mutual flame."
+   ],
+   "mentions": [
+    "Mr. Random",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1018,6 +1516,20 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 5474,
+   "passages": [
+    "As no convenience appeared, I proposed to conduct her to a tavern, where we might stay a few minutes, until my servant could fetch a coach from the Strand.",
+    "Who would have thought that so much devilish malice and Billingsgate could lurk under so much sweetness of countenance and modesty of behaviour?",
+    "He told me it was utterly unknown to the ancients; and derived its name from an Arabian word, which I might easily perceive by the sound and termination."
+   ],
+   "mentions": [
+    "Biddy",
+    "Caesar",
+    "Mr. Bowling",
+    "Sir John",
+    "Spaniards",
+    "Strap"
    ]
   },
   {
@@ -1074,6 +1586,16 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4024,
+   "passages": [
+    "Mr. Slyboot, guessing I was a stranger, asked if I had been lately in France? and when I answered in the affirmative, inquired if I had seen the Luxembourg Gallery?",
+    "Yes, thou barbarian,” said she, turning to Wagtail, “thou tiger, thou succubus! too well thou knowest my situation.",
+    "He thought proper to ask a thousand pardons, and assure me he meant no offence; while Bragwell feigned himself asleep, that he might not be obliged to take notice of what passed."
+   ],
+   "mentions": [
+    "Doctor Wagtail",
+    "Mr. Random"
    ]
   },
   {
@@ -1094,6 +1616,36 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 3424,
+   "passages": [
+    "There I saw a very brilliant assembly, before whom I had the honour to walk a minuet with Melinda, who charmed me with her frank manner and easiness of behaviour.",
+    "Melinda, affected a sort of confusion, and pretended to wonder that Mr. Bragwell should give himself such liberties with regard to her, who had no manner of connection with the fellow.",
+    "While my meditation was busied in planning out my future conduct, Mr. Banter favoured me with a visit, and after breakfast asked how I had passed the preceding evening."
+   ],
+   "mentions": [
+    "Doctor Wagtail",
+    "Mr Chatter",
+    "Mr. Banter",
+    "Mr. Bragwell",
+    "Mr. Random",
+    "Strap"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 1571,
+   "passages": [
+    "Upon my soul, Mr. Medlar, you do generous things with the best taste of any man I know!",
+    "But indeed, Mr. Medlar, you should not sacrifice your constitution to your benevolence.",
+    "Dinner being ended, we came down stairs to the coffee room, and Banter went away to keep an appointment, saying, he supposed he should see Wagtail and me in the evening at the Bedford Coffee-house."
+   ],
+   "mentions": [
+    "Dr. Wagtail",
+    "Mr. Banter",
+    "Mr. Medlar"
    ]
   },
   {
@@ -1128,6 +1680,18 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 3008,
+   "passages": [
+    "However, this was no time for me to decline the defiance, because the success of my addresses in a great measure depended upon my behaviour in that affair.",
+    "When my arms were delivered up, and myself secured, Strap became a little more composed, and asked pardon for the liberty he had taken, which he hoped I would excuse, as it proceeded from his affection.",
+    "After tea, the cards were brought in according to custom, and it was my good fortune to have Melinda for my partner; by which means, instead of losing, I came off with five guineas clear gain."
+   ],
+   "mentions": [
+    "Melinda",
+    "Mr. Random",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1171,6 +1735,21 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 4074,
+   "passages": [
+    "He was immediately fitted with a tawdry suit of clothes belonging to Banter, and by him recommended to Chatter as a very pretty fellow, just returned from his travels.",
+    "When I had disengaged myself from him, whose conversation grew insipid to me, I went home, and made Strap acquainted with the fruit of my researches.",
+    "Heaven and earth! how shall I paint my situation, when I found Miss Sparkle converted into a wrinkled hag turned of seventy!"
+   ],
+   "mentions": [
+    "Biddy",
+    "Dr. Wagtail",
+    "Melinda",
+    "Mr. Banter",
+    "Narcissa",
+    "Sir John",
+    "Strap"
    ]
   },
   {
@@ -1186,6 +1765,17 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 3141,
+   "passages": [
+    "With the view of procuring which, I cultivated the acquaintance of Lords Straddle and Swillpot, whose fathers were men of interest at court.",
+    "“Sometimes sooner, sometimes later,” said he, closing the door upon me by degrees.",
+    "So saying, he put into my hand Petronius Arbiter, and asked my opinion of his wit and manner."
+   ],
+   "mentions": [
+    "Lord Straddle",
+    "Mr. Banter",
+    "Strap"
    ]
   },
   {
@@ -1227,6 +1817,20 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 3534,
+   "passages": [
+    "Though I could ill spare so much cash, my pride took the resolution of disbursing it.",
+    "My conductor told me this was the house of a worthy Scotch lord, who, using the privilege of his peerage, had set up public gaming tables, from the profits of which he drew a comfortable livelihood.",
+    "Surprised at this information, I made Strap show her up, and in less than a minute, saw a young woman of a shabby decayed appearance enter my room."
+   ],
+   "mentions": [
+    "Lord Strutwell",
+    "Mr. Banter",
+    "Mr. Concordance",
+    "Mr. Random",
+    "Mrs. Gawky",
+    "Strap"
    ]
   },
   {
@@ -1240,6 +1844,18 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 2183,
+   "passages": [
+    "Her father, who was a rich Turkey merchant, died about a year ago, and left her with a fortune of twenty thousand pounds, under the sole management of her mother, who is my kinswoman.",
+    "“By Gad, you’re a wit, madam,” cried the officer, “I wish I could with any justice return the compliment,” said the lady.",
+    "Miss Snapper ascribed it to the true cause, namely ignorance; and, when he asked her how she relished his music, answered that, in her opinion, the music and the words were much of a piece."
+   ],
+   "mentions": [
+    "Lord Stair",
+    "Lord Strutwell",
+    "Mr. Banter",
+    "Strap"
    ]
   },
   {
@@ -1260,6 +1876,17 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2875,
+   "passages": [
+    "Miss Snapper said, she was very glad to find herself in company with a man of so much courage, who, she did not doubt, would protect her from all the attempts of highwaymen during our journey.",
+    "The prude cast a disdainful look at Miss, and said that people, who have but little to lose, are sometimes the most solicitous about preserving it.",
+    "This last expression gave offence to the grave gentlewoman, who told him, if she was a man, she would make him repent of such obscenity, and thanked God she had never been in such company before."
+   ],
+   "mentions": [
+    "Dulcinea",
+    "Miss Snapper",
+    "Strap"
    ]
   },
   {
@@ -1280,6 +1907,22 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 3607,
+   "passages": [
+    "While we amused ourselves at this diversion, I understood from the gentlewoman, that there was to be an assembly next night at which I begged to have the honour of dancing with Miss.",
+    "All my powers being engrossed in this manner, it may easily be imagined how ill I entertained Miss Snapper on whom I could not now turn my eyes, without making comparisons very little to her advantage.",
+    "Surprised at this exclamation, I examined the countenance of the person who spoke, and immediately recognised my old sweetheart and fellow sufferer, Miss Williams."
+   ],
+   "mentions": [
+    "Dulcinea",
+    "Miss Snapper",
+    "Mr. Banter",
+    "Mr. Random",
+    "Mrs. Snapper",
+    "Narcissa",
+    "Sir Timothy",
+    "Strap"
    ]
   },
   {
@@ -1302,6 +1945,18 @@
      "from": 56,
      "from_label": "Chapter LVI"
     }
+   ],
+   "words": 3493,
+   "passages": [
+    "At last Mr. Freeman called at my lodgings in his way, and I accompanied him to the house where all my happiness was deposited.",
+    "Transported at this acknowledgment I threw myself at her feet, and begged she would regard my passion with a favourable eye.",
+    "Freeman’s eyes began to reel, and Bruin himself was elevated into a song, which he uttered with great vociferation."
+   ],
+   "mentions": [
+    "Mr. Banter",
+    "Mrs. Sagely",
+    "Narcissa",
+    "Sir Timothy"
    ]
   },
   {
@@ -1315,6 +1970,20 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 3096,
+   "passages": [
+    "Mr. Freeman, who was to be of the party, went, at my desire, to the squire, in order to engage him, while I took care to furnish myself for his reception.",
+    "This favourable accident, which alarmed my whole soul, disordered her also.",
+    "Mr. Randan,” cried the squire, “is she not a delicate piece of stuff? ’Sdeath!"
+   ],
+   "mentions": [
+    "Bruin",
+    "Melinda",
+    "Mr. Freeman",
+    "Mrs. Snapper",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1328,6 +1997,20 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "During this state of dejection, I was surprised with the appearance of Miss Williams, whom Strap, blubbering all the while, had conducted into the chamber without giving me previous notice of her approach.",
+    "She was extremely affected with my condition, which she had learned from him, begged me to moderate my passion, suspend my conjectures, and follow her to Narcissa, who desired to see me forthwith.",
+    "But I said nothing on this head, being impatient to know how Narcissa had been affected with the discovery."
+   ],
+   "mentions": [
+    "Lord Strutwell",
+    "Melinda",
+    "Mr. Banter",
+    "Mr. Freeman",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1341,6 +2024,39 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 2360,
+   "passages": [
+    "She received my token, gave me in return her picture in miniature, exquisitely drawn and set in gold; and, in the same posture, called Heaven to witness and to judge her flame.",
+    "He did the same, and making towards me with a contracted brow, said I was a villain, and had dishonoured Narcissa.",
+    "He thanked me with an air of sullen dignity: and whispering that I should hear from him soon, went away, leaning on his servant’s shoulder."
+   ],
+   "mentions": [
+    "Lord Quiverwit",
+    "Melinda",
+    "Narcissa",
+    "Strap"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 2466,
+   "passages": [
+    "While I remained in this place, I received a message from Lord Quiverwit, desiring, if I were not engaged, to see me at his house.",
+    "Without taking leave of my friends, I embarked, Strap having the good fortune to find a return horse, and arrived in town, without having met with anything remarkable on the road.",
+    "In his absence I was visited by Banter, who, being informed of my bad luck at play, told me that fortune would probably be one day weary of persecuting me."
+   ],
+   "mentions": [
+    "Lord Quiverwit",
+    "Melinda",
+    "Miss Snapper",
+    "Mr. Banter",
+    "Mr. Bowling",
+    "Mr. Freeman",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1354,6 +2070,19 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 2209,
+   "passages": [
+    "His voice assisted me in recollecting his person, whom I soon recognised to be my old acquaintance, Jackson, of whom mention is made in the first part of my memoirs.",
+    "They manifested, however, their admiration and esteem by voluntary contributions, which Jackson told me, one week with another, amounted to eighteen pence.",
+    "Monimia, give my soul her wonted rest;— Since first thy beauty fixed my roving eye, heart-gnawing cares corrode my pensive breast!"
+   ],
+   "mentions": [
+    "Mr. Banter",
+    "Mr. Bowling",
+    "Mr. Freeman",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1388,6 +2117,18 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 3491,
+   "passages": [
+    "At that instant Strap returned with a bundle of clothes, which I sent with my compliments to Mr. Melopoyn, as a small token of my regard, and desired the favour of his company to dinner.",
+    "He promised to use all his influence with his son Supple in my behalf, and to inform himself that very day at what time it was proper for me to wait upon him with the piece.",
+    "“Half-a-guinea!” cried he, staring at me; then paused a little, and said, he had no occasion for my service at present."
+   ],
+   "mentions": [
+    "Jack Rattlin",
+    "Mr. Melopoyn",
+    "Mr. Random",
+    "Strap"
    ]
   },
   {
@@ -1443,6 +2184,17 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 4829,
+   "passages": [
+    "But his lordship reprimanded me for my freedom, said Mr. Brayer was a man of honour, and imputed his behaviour with respect to me nothing else but forgetfulness.",
+    "He told me he was extremely busy at present, but he would peruse it as soon as possible, and bade me to call again in a week.",
+    "But it was not long before I found my friend very much wronged by my opinion."
+   ],
+   "mentions": [
+    "Mr. Melopoyn",
+    "Mr. Random",
+    "Mr. Supple"
    ]
   },
   {
@@ -1456,6 +2208,39 @@
      "from": 64,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 2826,
+   "passages": [
+    "And found to my infinite surprise my generous uncle, Mr. Bowling!",
+    "And he assured me that it was with the greatest difficulty he found me, in consequence of a direction left for him at his lodgings at Wapping.",
+    "Without meeting with any accident, we reached the Downs, where we were obliged to come to an anchor, and wait for an easterly wind to carry us out of the Channel."
+   ],
+   "mentions": [
+    "Board",
+    "Mr. Banter",
+    "Mr. Bowling",
+    "Mr. Melopoyn",
+    "Narcissa",
+    "Strap",
+    "Surgeon"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 3374,
+   "passages": [
+    "Here we left our horses tied to a tree, and went directly to the house of my old benefactress, Strap trembling all the way, and venting ejaculatory petitions to heaven for our safety.",
+    "Next day, a brisk easterly gale springing up, we set sail, and in eight and forty hours got clear of the Channel.",
+    "So now, you that are lazy, lubberly, cowardly dogs, get away and skulk in the hold and bread-room; and you, that are jolly boys, stand by me, and let us give one broadside for the honour of Old England."
+   ],
+   "mentions": [
+    "Captain Bowling",
+    "Mr. Random",
+    "Mrs. Sagely",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1504,6 +2289,20 @@
      "from": 66,
      "from_label": "Chapter LXVI"
     }
+   ],
+   "words": 3366,
+   "passages": [
+    "My uncle told him that we had sailed from the River Thames, and were bound for the same place by the way of Jamaica, where we intended to take in a lading of sugar.",
+    "Alas! unhappy Charlotte! but why should I repine? we shall meet again, never more to part!",
+    "He no sooner entered the grand apartment in which I was, and saw the magnificence of my apparel, than his speech was lost in amazement, and he gaped in silence at the objects that surrounded him."
+   ],
+   "mentions": [
+    "Captain Bowling",
+    "Indies",
+    "Narcissa",
+    "Roderick Random",
+    "Spaniards",
+    "Strap"
    ]
   },
   {
@@ -1517,6 +2316,30 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 3824,
+   "passages": [
+    "Everything being ready, we took our leave of our kind entertainers, and, going on board at Port Royal, set sail for England on the first day of June.",
+    "Rejoiced at this intelligence, I went to his shop as soon as it was open, and found my friend behind the counter, busy in preparing a clyster.",
+    "She blushed at this compliment, and, with eyes full of the softest languishment turned upon me, said, she should have been unworthy of Mr. Random’s attention, had she been blind to his extraordinary merit."
+   ],
+   "mentions": [
+    "Captain Bowling",
+    "Captain Oakum",
+    "Charlotte",
+    "Don Rodrigo",
+    "Dr. Mackshane",
+    "Indies",
+    "Jack Rattlin",
+    "Lord Quiverwit",
+    "Melinda",
+    "Mr. Morgan",
+    "Mr. Random",
+    "Mr. Thompson",
+    "Mrs. Sagely",
+    "Narcissa",
+    "Strap",
+    "Welshman"
    ]
   },
   {
@@ -1530,6 +2353,22 @@
      "from": 68,
      "from_label": "Chapter LXVIII"
     }
+   ],
+   "words": 2351,
+   "passages": [
+    "After having spent the evening to the satisfaction of all present, my father addressed himself thus to Narcissa.",
+    "After having kissed and gazed at her for some time, he turned to me, saying.",
+    "In less than an hour, Don Rodrigo led my wife into breakfast, where she received the compliments of the company on her looks, which, they said, if possible, were improved by matrimony."
+   ],
+   "mentions": [
+    "Captain Bowling",
+    "Don Rodrigo",
+    "Indies",
+    "Melinda",
+    "Mr. Banter",
+    "Mr. Random",
+    "Narcissa",
+    "Strap"
    ]
   },
   {
@@ -1543,6 +2382,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1603,
+   "passages": [
+    "In a few days after this bargain was made, we left Edinburgh, in order to go and take possession; and by the way halted one night in that town where I was educated.",
+    "My father had always been their favourite, and now that he appeared their master, after having been thought dead so long, their joy broke out into a thousand extravagances.",
+    "And none exerted themselves more than Strap’s father and relations, who looked upon the honest valet as the first gentleman of their race, and honoured his benefactors accordingly."
+   ],
+   "mentions": [
+    "Don Rodrigo",
+    "Mr. Crab",
+    "Mr. Potion",
+    "Mr. Syntax",
+    "Narcissa",
+    "Strap"
    ]
   }
  ]

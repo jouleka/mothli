@@ -1,7 +1,7 @@
 {
  "slug": "unnatural-death",
  "rank": 90,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 70008,
  "title": "Unnatural Death",
  "author": "Dorothy L. Sayers",
@@ -83,6 +83,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2842,
+   "passages": [
+    "If there had only been an inquest on Mrs. Taylor, Pritchard would probably have been frightened off and left his wife alone.",
+    "So she went back to X, and I was able to keep her going with visits for treatment at the nearest large town, where there is an excellent hospital.",
+    "The girl wasn’t satisfied, however, and on one occasion early in November sent for me hurriedly in the middle of the night because her aunt was dying."
    ]
   },
   {
@@ -120,6 +126,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2101,
+   "passages": [
+    "The port was brought in by an impressive man-servant and placed on a very beautiful little Chippendale table.",
+    "Presently I found my practice dropping away from me, and discovered I was getting known as ‘the man who practically accused that charming Miss So-and-so of murder.",
+    "“It’s very good of you,” replied the visitor, absently, taking his hat and stick from the man-servant, who had answered Wimsey’s ring."
+   ],
+   "mentions": [
+    "Charles",
+    "Peter"
    ]
   },
   {
@@ -168,6 +184,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3627,
+   "passages": [
+    "“What are you going to write?” asked Parker, looking over his shoulder with some amusement.",
+    "Mind you, Miss Climpson, when you get to wherever it is, you are not supposed ever to have heard a word of this tale before.",
+    "And then bright young men write nasty little patronising books called ‘Elderly Women,’ and ‘On the Edge of the Explosion’—and the drunkards make songs upon ’em, poor things."
+   ],
+   "mentions": [
+    "Charles",
+    "Lord Peter",
+    "Peter"
    ]
   },
   {
@@ -234,6 +261,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2877,
+   "passages": [
+    "My dear Lord Peter , You will be happy to hear, after my two previous bad shots (!), that I have found the right place at last.",
+    "Miss Whittaker said her aunt had taken this funny notion, and gave her all her meals herself.",
+    "Miss Whittaker said that her aunt had had an annoying communication from a solicitor."
+   ],
+   "mentions": [
+    "Detective-Inspector Parker",
+    "Lord Peter",
+    "Peter"
    ]
   },
   {
@@ -291,6 +329,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2922,
+   "passages": [
+    "Gossip “ With vollies of eternal babble. ” Butler, Hudibras “So you are thinking of coming to live in Leahampton,” said Miss Murgatroyd.",
+    "“There may be two opinions about that, Miss Murgatroyd,” said Mrs. Peasgood.",
+    "She had not yet been introduced to Miss Climpson and hardly knew how to refer to her before her face."
+   ],
+   "mentions": [
+    "Dr. Carr",
+    "Lord Peter",
+    "Miss Climpson",
+    "Miss Whittaker",
+    "Mrs. Budge",
+    "Nurse Philliter",
+    "Peter"
    ]
   },
   {
@@ -371,6 +424,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5086,
+   "passages": [
+    "Found Dead “ Blood, though it sleep a time, yet never dies. ” Chapman, The Widow’s Tears “You know, Wimsey, I think you’ve found a mare’s nest,” objected Mr. Parker.",
+    "It was quite by accident that she was found then at all; it’s quite an unfrequented part of the Forest.",
+    "“I imagine that only rich people—” “Only rich people or people who understand eating as a fine art,” said Wimsey."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Charles",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Parker",
+    "Nurse Philliter",
+    "Peter"
    ]
   },
   {
@@ -412,6 +483,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3246,
+   "passages": [
+    "The door of the flat in South Audley Street was opened by Mrs. Forrest in person.",
+    "Before he could speak, Wimsey broke in for the first time, in a high, petulant voice which quite took his friend aback.",
+    "My cousin is so frightfully upset, as I said, and that Evelyn girl is making trouble."
+   ],
+   "mentions": [
+    "Bertha Gotobed",
+    "Charles",
+    "Lord Peter",
+    "Mr. Parker",
+    "Peter"
    ]
   },
   {
@@ -435,6 +519,29 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2900,
+   "passages": [
+    "Clara Whittaker turned out to be a remarkably good business woman , and worked up a big connection among the hunting folk in those parts.",
+    "The only thing we know now is that Mary Whittaker’s father was annoyed about Miss Dawson’s getting his aunt’s money and thought it ought to have come to him.",
+    "“Well, anyhow, till you can think of one that defies analysis and doesn’t seem to need a motive, you haven’t found the right one,” said Parker, practically, rather revolted by this ghoulish conversation."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Bertha Gotobed",
+    "Charles",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Murgatroyd",
+    "Miss Whittaker",
+    "Mr. Parker",
+    "Mrs. Budge",
+    "Mrs. Forrest",
+    "Mrs. Gulliver",
+    "Nurse Philliter",
+    "Peter"
    ]
   },
   {
@@ -469,6 +576,22 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1856,
+   "passages": [
+    "“Well, y’know, I can’t say I was misled,” said Mr. Simms-Gaythorpe, dropping his walking-stick and retrieving it with an ingenuous laugh.",
+    "Nurse Forbes, who was a bony woman of about forty, saw the point perfectly, and was very sorry she really could not see her way to undertaking the work.",
+    "The lawyer came to draw up a power of attorney, so that Miss Whittaker could sign cheques and so on for her aunt."
+   ],
+   "mentions": [
+    "Dr. Carr",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Murgatroyd",
+    "Miss Whittaker",
+    "Mrs. Peasgood",
+    "Nurse Philliter",
+    "Peter"
    ]
   },
   {
@@ -496,6 +619,25 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4861,
+   "passages": [
+    "“Pleased to meet you,” said Mrs. Cropper, turning with the ready address derived from service in a big restaurant.",
+    "I’m Mother’s girl, they always said, and I don’t trust anybody further than I can see them.",
+    "So we went downstairs and met Nurse just coming in, and we told her Miss Dawson was took worse again, and she runs up quick without taking her things off."
+   ],
+   "mentions": [
+    "Bertha Gotobed",
+    "Lord Peter",
+    "Miss Evelyn",
+    "Miss Whittaker",
+    "Mr. Cropper",
+    "Mr. Murbles",
+    "Mrs. Cropper",
+    "Mrs. Forrest",
+    "Mrs. Gulliver",
+    "Nurse Philliter",
+    "Peter"
    ]
   },
   {
@@ -609,6 +751,29 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5127,
+   "passages": [
+    "The lady walked into the Station Hotel, which, as you know, has two entrances, one upon the platform, and the other upon the street.",
+    "“He would be, probably, if he’s Church of England,” said Lord Peter, dubiously, going in search of that valuable work of reference.",
+    "I’ve got some friends who knew Miss Dawson quite well—when she was living in Hampshire, you know."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Charles",
+    "Clara Whittaker",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Parker",
+    "Mrs. Budge",
+    "Mrs. Cropper",
+    "Mrs. Merdle",
+    "Nurse Forbes",
+    "Peter",
+    "Sir Andrew Mackenzie"
    ]
   },
   {
@@ -719,6 +884,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3262,
+   "passages": [
+    "He went in, and Lord Peter, by skilful and maddeningly slow degrees, began to work his way back to the history of the Dawson family.",
+    "Mr. Stephen—him as should have been the heir—ah, dear! only the trouble came and that killed his poor father and there was nothing left.",
+    "In fact—a gasp here, and a lowering of the voice—he had turned Papist and become—a monk!"
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Charles",
+    "Clara Whittaker",
+    "Cousin Hallelujah",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Whittaker",
+    "Mother",
+    "Mr. Parker",
+    "Peter"
    ]
   },
   {
@@ -746,6 +929,23 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2455,
+   "passages": [
+    "“I’ll tell Mr. Dawson you’re here,” said he, and vanished, with the volume of theology still clutched in his hand.",
+    "Presently a shuffling step was heard on the coconut matting, and Wimsey and Parker braced themselves to confront the villainous claimant.",
+    "When the Lord called me to feed His lambs among my own people, I was in quite good circumstances."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Charles",
+    "Cousin Hallelujah",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Whittaker",
+    "Mr. Probyn",
+    "Mrs. Merdle",
+    "Peter"
    ]
   },
   {
@@ -766,6 +966,24 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3630,
+   "passages": [
+    "“Why—why, yes, I suppose they would,” said Mr. Murbles, with less certainty, however.",
+    "“Towkington has some very excellent port,” said Mr. Murbles, in a cautious aside, and clapping his hand over the mouth-piece of the telephone.",
+    "At the time when Queen Victoria came to the throne, the word ‘issue’ had no legal meaning—no legal meaning at all."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Charles",
+    "Cousin Hallelujah",
+    "Inspector Parker",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Whittaker",
+    "Mr. Murbles",
+    "Mr. Probyn",
+    "Peter"
    ]
   },
   {
@@ -786,6 +1004,21 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2766,
+   "passages": [
+    "Housman, Prunella As Parker came out from the Chief Commissioner’s room, he was caught by an officer.",
+    "Mrs. Forrest took a sip or two of coffee as though to clear her recollection.",
+    "Never had he met a woman in whom “the great It,” eloquently hymned by Mrs. Elinor Glyn, was so completely lacking."
+   ],
+   "mentions": [
+    "Bertha Gotobed",
+    "Detective-Inspector Parker",
+    "Lord Peter",
+    "Mr. Parker",
+    "Mr. Templeton",
+    "Mrs. Forrest",
+    "Peter"
    ]
   },
   {
@@ -799,6 +1032,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2038,
+   "passages": [
+    "And besides this, Miss Climpson felt sure that Vera Findlater was being “preyed upon,” as she expressed it to herself, by the handsome Mary Whittaker.",
+    "Mary said in that quiet way of hers, ‘Oh, I think the subject is anything but dull, Mr. Markham.",
+    "He said that Milton’s remark about Eve—you know, ‘he for God only, she for God in him’—was not congruous with Catholic doctrine."
+   ],
+   "mentions": [
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Tredgold",
+    "Mrs. Cropper",
+    "Peter"
    ]
   },
   {
@@ -840,6 +1089,26 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3348,
+   "passages": [
+    "The most that I thought it proper to say was that if at any time Miss Dawson should express a wish to see me, I should like to be sent for without delay.",
+    "He sometimes felt that it was irritating of Wimsey to take this so much for granted.",
+    "If she asked him now, he would probably reply that Miss Dawson’s affairs were no longer in his hands, and refer her to Mr. Hodgson."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Detective-Inspector Parker",
+    "Inspector Parker",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Whittaker",
+    "Mr. Murbles",
+    "Mr. Parker",
+    "Mr. Probyn",
+    "Mr. Towkington",
+    "Mrs. Budge"
    ]
   },
   {
@@ -876,6 +1145,18 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3909,
+   "passages": [
+    "“Your recollection seems very clear,” said Parker.",
+    "It turned out to be a small house in a very isolated position on the Heath—in fact, there was no proper approach to it.",
+    "Mrs. Mead turned a little over upon the couch and peered at me intently, as it seemed, in the lamp-light."
+   ],
+   "mentions": [
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Mr. Parker",
+    "Mr. Trigg"
    ]
   },
   {
@@ -905,6 +1186,33 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4852,
+   "passages": [
+    "Parker ostentatiously took up the book which he had laid aside on Wimsey’s entrance.",
+    "They reached Leahampton without any incident to justify Lord Peter’s fears.",
+    "Lord Peter thought that Roaming Catholic was rather an appropriate name for the more ultramontane section of the High Church party."
+   ],
+   "mentions": [
+    "Agatha Dawson",
+    "Bertha Gotobed",
+    "Charles",
+    "Dr. Carr",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Probyn",
+    "Mr. Tredgold",
+    "Mr. Trigg",
+    "Mrs. Budge",
+    "Mrs. Cropper",
+    "Mrs. Forrest",
+    "Nurse Forbes",
+    "Nurse Philliter",
+    "Peter",
+    "Queen Victoria"
    ]
   },
   {
@@ -918,6 +1226,24 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2931,
+   "passages": [
+    "The Chief Constable held to his theory of an accident, and scouting parties were sent out.",
+    "The constable went off, taking Alf, who was torn between a desire to stay and do some more detecting, and the pride and glory of being first back with the news.",
+    "There was a clearing, with a little rivulet of water running through it, beside which stood the missing Austin."
+   ],
+   "mentions": [
+    "Charles",
+    "Chief Constable",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mrs. Budge",
+    "Peter",
+    "Sir Charles"
    ]
   },
   {
@@ -938,6 +1264,27 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4195,
+   "passages": [
+    "“I say,” he said, suddenly, “isn’t it rather odd—” “Here’s somebody coming,” broke in Parker.",
+    "As the sum was such a large one and the story of the disappearance was in Friday night’s paper, they asked him to call again.",
+    "“It struck even Sir Charles Pillington, who is none too bright,” said Parker."
+   ],
+   "mentions": [
+    "Charles",
+    "Chief Constable",
+    "Cousin Hallelujah",
+    "Inspector Parker",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mrs. Forrest",
+    "Peter",
+    "Sir Charles",
+    "Sir James Lubbock",
+    "Soho"
    ]
   },
   {
@@ -951,6 +1298,25 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 4993,
+   "passages": [
+    "Miss Climpson gave a little exclamation of wrath as she dived after them—and immediately repented this improper outburst of anger in a sacred place.",
+    "And probably some brutality of Mary’s had brought all the miserable suspicions boiling to the surface, vocal, reproachful and furious.",
+    "Not having Wimsey’s or Parker’s inside knowledge, she took the kidnapping story at its face value."
+   ],
+   "mentions": [
+    "Inspector Parker",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Parker",
+    "Mr. Tredgold",
+    "Mrs. Budge",
+    "Mrs. Forrest",
+    "Peter"
    ]
   },
   {
@@ -971,6 +1337,27 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2563,
+   "passages": [
+    "Time’s called at the Criminals’ Arms, and there isn’t a drink in the place.",
+    "“It’s probably something so simple and obvious that it’s never occurred to us,” said Parker.",
+    "And that, as Dr. Faulkner would say, was why Miss Climpson’s second letter was brought up from the police-station too late to catch him."
+   ],
+   "mentions": [
+    "Bertha Gotobed",
+    "Cousin Hallelujah",
+    "Dr. Faulkner",
+    "Lord Peter",
+    "Mary Whittaker",
+    "Miss Climpson",
+    "Miss Findlater",
+    "Miss Whittaker",
+    "Mr. Parker",
+    "Mr. Trigg",
+    "Mrs. Forrest",
+    "Mrs. Merdle",
+    "Peter"
    ]
   }
  ]

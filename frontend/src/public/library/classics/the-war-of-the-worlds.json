@@ -1,7 +1,7 @@
 {
  "slug": "the-war-of-the-worlds",
  "rank": 109,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 36,
  "title": "The War of the Worlds",
  "author": "H. G. Wells",
@@ -54,6 +54,12 @@
      "from": 1,
      "from_label": "Book One, Chapter I"
     }
+   ],
+   "words": 2214,
+   "passages": [
+    "At most terrestrial men fancied there might be other men upon Mars, perhaps inferior to themselves and ready to welcome a missionary enterprise.",
+    "English readers heard of it first in the issue of Nature dated August 2.",
+    "“The chances against anything manlike on Mars are a million to one,” he said."
    ]
   },
   {
@@ -67,6 +73,15 @@
      "from": 2,
      "from_label": "Book One, Chapter II"
     }
+   ],
+   "words": 1331,
+   "passages": [
+    "Many people in Berkshire, Surrey, and Middlesex must have seen the fall of it, and, at most, have thought that another meteorite had descended.",
+    "At that he stood irresolute for a moment, then turned, scrambled out of the pit, and set off running wildly into Woking.",
+    "That sobered him a little; and when he saw Henderson, the London journalist, in his garden, he called over the palings and made himself understood."
+   ],
+   "mentions": [
+    "Ogilvy"
    ]
   },
   {
@@ -80,6 +95,73 @@
      "from": 3,
      "from_label": "Book One, Chapter III"
     }
+   ],
+   "words": 1007,
+   "passages": [
+    "Most of them were staring quietly at the big table like end of the cylinder, which was still as Ogilvy and Henderson had left it.",
+    "About eleven, as nothing seemed happening, I walked back, full of such thought, to my home in Maybury.",
+    "An enterprising sweet-stuff dealer in the Chobham Road had sent up his son with a barrow-load of green apples and ginger beer."
+   ],
+   "mentions": [
+    "Henderson",
+    "Ogilvy"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Book One, Chapter IV",
+   "people": [],
+   "words": 1109,
+   "passages": [
+    "Scattered groups were hurrying from the direction of Woking, and one or two persons were returning.",
+    "Those who have never seen a living Martian can scarcely imagine the strange horror of its appearance.",
+    "And then, with a renewed horror, I saw a round, black object bobbing up and down on the edge of the pit."
+   ],
+   "mentions": [
+    "Ogilvy"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Book One, Chapter V",
+   "people": [],
+   "words": 1474,
+   "passages": [
+    "The crowd far away on the left, towards Woking, seemed to grow, and I heard now a faint murmur from it.",
+    "And far away towards Knaphill I saw the flashes of trees and hedges and wooden buildings suddenly set alight.",
+    "The tops of the pine trees and the roofs of Horsell came out sharp and black against the western afterglow."
+   ],
+   "mentions": [
+    "Henderson",
+    "Ogilvy"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Book One, Chapter VI",
+   "people": [],
+   "words": 831,
+   "passages": [
+    "The news of the massacre probably reached Chobham, Woking, and Ottershaw about the same time.",
+    "Only the fact that a hummock of heathery sand intercepted the lower part of the Heat-Ray saved them."
+   ],
+   "mentions": [
+    "Henderson",
+    "Ogilvy"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Book One, Chapter VII",
+   "people": [],
+   "words": 1313,
+   "passages": [
+    "Over the Maybury arch a train, a billowing tumult of white, firelit smoke, and a long caterpillar of lighted windows, went flying south—clatter, clatter, clap, rap, and it had gone.",
+    "“Haven’t you heard of the men from Mars?” said I; “the creatures from Mars?”",
+    "On the surface of the earth the force of gravity is three times what it is on the surface of Mars."
+   ],
+   "mentions": [
+    "Ogilvy"
    ]
   },
   {
@@ -93,6 +175,85 @@
      "from": 8,
      "from_label": "Book One, Chapter VIII"
     }
+   ],
+   "words": 968,
+   "passages": [
+    "Many people had heard of the cylinder, of course, and talked about it in their leisure, but it certainly did not make the sensation that an ultimatum to Germany would have done.",
+    "In the centre, sticking into the skin of our old planet Earth like a poisoned dart, was this cylinder.",
+    "About eleven a company of soldiers came through Horsell, and deployed along the edge of the common to form a cordon."
+   ],
+   "mentions": [
+    "Henderson"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Book One, Chapter IX",
+   "people": [],
+   "words": 2114,
+   "passages": [
+    "He told me that during the night the Martians had been surrounded by troops, and that guns were expected.",
+    "The Martians took as much notice of such advances as we should of the lowing of a cow.",
+    "“Stop here,” said I; “you are safe here;” and I started off at once for the Spotted Dog, for I knew the landlord had a horse and dog cart."
+   ],
+   "mentions": [
+    "Henderson",
+    "Ogilvy"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Book One, Chapter X",
+   "people": [],
+   "words": 2249,
+   "passages": [
+    "The heavy firing that had broken out while we were driving down Maybury Hill ceased as abruptly as it began, leaving the evening very peaceful and still.",
+    "In another moment the colossal mechanism went striding by me, and passed uphill towards Pyrford.",
+    "Down the road towards Maybury Bridge there were voices and the sound of feet, but I had not the courage to shout or to go to them."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Book One, Chapter XI",
+   "people": [],
+   "words": 2017,
+   "passages": [
+    "Later I saw against the light of Woking station a number of black figures hurrying one after the other across the line.",
+    "At that time firing was going on across the common, and it was said the first party of Martians were crawling slowly towards their second cylinder under cover of a metal shield.",
+    "The second monster followed the first, and at that the artilleryman began to crawl very cautiously across the hot heather ash towards Horsell."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Book One, Chapter XII",
+   "people": [],
+   "words": 3819,
+   "passages": [
+    "As the dawn grew brighter we withdrew from the window from which we had watched the Martians, and went very quietly downstairs.",
+    "We remained at Weybridge until midday, and at that hour we found ourselves at the place near Shepperton Lock where the Wey and Thames join.",
+    "The fallen Martian came into sight downstream, lying across the river, and for the most part submerged."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Book One, Chapter XIII",
+   "people": [],
+   "words": 1755,
+   "passages": [
+    "It is a curious thing that I felt angry with my wife; I cannot account for it, but my impotent desire to reach Leatherhead worried me excessively.",
+    "His eyes flamed, and he pointed a lean finger in the direction of Weybridge.",
+    "High in the west the crescent moon hung faint and pale above the smoke of Weybridge and Shepperton and the hot, still splendour of the sunset."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Book One, Chapter XIV",
+   "people": [],
+   "words": 3717,
+   "passages": [
+    "He was a medical student working for an imminent examination, and he heard nothing of the arrival until Saturday morning.",
+    "“There’s hosts of people driving into Kingston in traps and carts and things, with boxes of valuables and all that,” he said.",
+    "They seemed to increase as night drew on, until at last the roads, my brother said, were like Epsom High Street on a Derby Day."
    ]
   },
   {
@@ -113,6 +274,12 @@
      "from": 15,
      "from_label": "Book One, Chapter XV"
     }
+   ],
+   "words": 2797,
+   "passages": [
+    "It was this howling and firing of the guns at Ripley and St. George’s Hill that we had heard at Upper Halliford.",
+    "Far away to the southeast, marking the quiet, we heard the Martians hooting to one another, and then the air quivered again with the distant thud of their guns.",
+    "Some fired only one of these, some two—as in the case of the one we had seen; the one at Ripley is said to have discharged no fewer than five at that time."
    ]
   },
   {
@@ -140,6 +307,15 @@
      "from": 16,
      "from_label": "Book One, Chapter XVI"
     }
+   ],
+   "words": 4365,
+   "passages": [
+    "So he got out of the fury of the panic, and, skirting the Edgware Road, reached Edgware about seven, fasting and wearied, but well ahead of the crowd.",
+    "So, designing to cross the Great North Road, they went on towards Barnet, my brother leading the pony to save it as much as possible.",
+    "“Lord Garrick!” said my brother; “the Chief Justice?”"
+   ],
+   "mentions": [
+    "Martian"
    ]
   },
   {
@@ -153,6 +329,31 @@
      "from": 16,
      "from_label": "Book One, Chapter XVI"
     }
+   ],
+   "words": 3275,
+   "passages": [
+    "These were chiefly people from the northern suburbs, whose knowledge of the Black Smoke came by hearsay.",
+    "Near Tillingham they suddenly came in sight of the sea, and the most amazing crowd of shipping of all sorts that it is possible to imagine.",
+    "One shell, and they would have sent her to the bottom forthwith with the Heat-Ray."
+   ],
+   "mentions": [
+    "Martian",
+    "Miss Elphinstone",
+    "Mrs. Elphinstone"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Book Two, Chapter I",
+   "people": [],
+   "words": 2586,
+   "passages": [
+    "We went through Bushey Park, with its deer going to and fro under the chestnuts, and some men and women hurrying in the distance towards Hampton, and so we came to Twickenham.",
+    "We stood aghast at our danger, and had the Martian looked down we must immediately have perished.",
+    "As the dawn grew clearer, we saw through the gap in the wall the body of a Martian, standing sentinel, I suppose, over the still glowing cylinder."
+   ],
+   "mentions": [
+    "Martian"
    ]
   },
   {
@@ -166,6 +367,127 @@
      "from": 19,
      "from_label": "Book Two, Chapter II"
     }
+   ],
+   "words": 3285,
+   "passages": [
+    "It was still daylight, and I perceived him across the room, lying against the triangular hole that looked out upon the Martians.",
+    "Even as I saw these Martians for the first time they seemed to be endeavouring to raise themselves on these hands, but of course, with the increased weight of terrestrial conditions, this was impossible.",
+    "At any rate, the seeds which the Martians (intentionally or accidentally) brought with them gave rise in all cases to red-coloured growths."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Book Two, Chapter III",
+   "people": [],
+   "words": 1935,
+   "passages": [
+    "At Halliford I had already come to hate the curate’s trick of helpless exclamation, his stupid rigidity of mind.",
+    "And then began a shrieking and a sustained and cheerful hooting from the Martians.",
+    "It was the only occasion on which I actually saw the Martians feed."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Book Two, Chapter IV",
+   "people": [],
+   "words": 1597,
+   "passages": [
+    "It was on the sixth day of our imprisonment that I peeped for the last time, and presently found myself alone.",
+    "He perceived a hold on me—he threatened he would shout and bring the Martians upon us.",
+    "In the triangle of bright outer sunlight I saw the Martian, in its Briareus of a handling-machine, scrutinizing the curate’s head."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Book Two, Chapter V",
+   "people": [],
+   "words": 956,
+   "passages": [
+    "My first act before I went into the pantry was to fasten the door between the kitchen and the scullery.",
+    "Except in the corner, where a multitude of crows hopped and fought over the skeletons of the dead the Martians had consumed, there was not a living thing in the pit.",
+    "When I had last seen this part of Sheen in the daylight it had been a straggling street of comfortable white and red houses, interspersed with abundant shady trees."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Book Two, Chapter VI",
+   "people": [],
+   "words": 1240,
+   "passages": [
+    "Within that noisome den from which I had emerged I had thought with a narrow intensity only of our immediate security.",
+    "All this time I saw no human beings, and no signs of the Martians.",
+    "Hard by the top of Putney Hill I came upon another skeleton, with the arms dislocated and removed several yards from the rest of the body."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Book Two, Chapter VII",
+   "people": [],
+   "words": 5518,
+   "passages": [
+    "From the corner I went, under cover of a thicket of trees and bushes, to the edge of Wimbledon Common, stretching wide and far.",
+    "And I saw one, one day, out by Wandsworth, picking houses to pieces and routing among the wreckage.",
+    "The artilleryman began to tell me of the sort of people who still remained in London."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Book Two, Chapter VIII",
+   "people": [],
+   "words": 3083,
+   "passages": [
+    "After I had parted from the artilleryman, I went down the hill, and by the High Street across the bridge to Fulham.",
+    "Far away, through a gap in the trees, I saw a second Martian, as motionless as the first, standing in the park towards the Zoological Gardens, and silent.",
+    "But before the dawn my courage returned, and while the stars were still in the sky I turned once more towards Regent’s Park."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Book Two, Chapter IX",
+   "people": [],
+   "words": 1832,
+   "passages": [
+    "Already men, weeping with joy, as I have heard, shouting and staying their work to shake hands and shout, were making up trains, even as near as Crewe, to descend upon London.",
+    "The vestries were indiscriminately distributing bread sent us by the French government.",
+    "Then I returned through the pine wood, neck-high with red weed here and there, to find the landlord of the Spotted Dog had already found burial, and so came home past the College Arms."
+   ],
+   "mentions": [
+    "Martian"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Book Two, Chapter X",
+   "people": [],
+   "words": 1377,
+   "passages": [
+    "At any rate, in all the bodies of the Martians that were examined after the war, no bacteria except those already known as terrestrial species were found.",
+    "The results of an anatomical examination of the Martians, so far as the prowling dogs had left such an examination possible, I have already given.",
+    "It may be that across the immensity of space the Martians have watched the fate of these pioneers of theirs and learned their lesson, and that on the planet Venus they have found a securer settlement."
+   ],
+   "mentions": [
+    "Martian"
    ]
   }
  ]

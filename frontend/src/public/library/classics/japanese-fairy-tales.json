@@ -1,7 +1,7 @@
 {
  "slug": "japanese-fairy-tales",
  "rank": 289,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 4018,
  "title": "Japanese Fairy Tales",
  "author": "Yei Theodora Ozaki",
@@ -13,7 +13,7 @@
  ],
  "minutes": 269,
  "short": "Japanese Fairy Tales",
- "chapters": 23,
+ "chapters": 22,
  "cover": true,
  "authors": [
   {
@@ -77,6 +77,10 @@
      "from": 2,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 295,
+   "passages": [
+    "This collection of Japanese fairy tales is the outcome of a suggestion made to me indirectly through a friend by Mr. Andrew Lang."
    ]
   },
   {
@@ -97,6 +101,12 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2318,
+   "passages": [
+    "His true name was Fujiwara Hidesato, and there is a very interesting story of how he came to change his name.",
+    "Hidesato felt very sorry for the Dragon King on hearing his story, and readily promised to do what he could to help him.",
+    "When the Dragon King saw that even this brave warrior’s arrows were powerless to kill the centipede, he lost heart and began to tremble with fear."
    ]
   },
   {
@@ -124,6 +134,12 @@
      "from": 4,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3372,
+   "passages": [
+    "“What a dreadful misfortune for my poor Suzume San to lose her tongue!” he said to himself.",
+    "He told the Lady Sparrow that it was a great comfort and happiness to him to find her in such a beautiful home and to know that she wanted for nothing.",
+    "The Lady Sparrow, however, was a polite bird, and so she went out to greet the old woman, remembering that she had once been her mistress."
    ]
   },
   {
@@ -151,6 +167,23 @@
      "from": 5,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4228,
+   "passages": [
+    "Now Urashima felt very sorry for the poor tortoise and made up his mind to rescue it.",
+    "“Then we have at last come to the realm of the Sea King and to his Palace,” said Urashima.",
+    "He stepped on to the shore and looked about him while the tortoise rode away back to the Sea King’s realm."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 2404,
+   "passages": [
+    "The farmer’s trouble and patience was rewarded, for one fine day on going his rounds he found the badger caught in a hole he had dug for that purpose.",
+    "“Oh, that is nothing.” replied the rabbit; “I only said ‘Crack, crack’ because this mountain is called Crackling Mountain.”",
+    "The rabbit went away glad and smiling to think that the punishment upon the badger had already begun."
    ]
   },
   {
@@ -164,6 +197,12 @@
      "from": 7,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1188,
+   "passages": [
+    "Now long ago in China, there was a still more wonderful invention called the shinansha.",
+    "This river Kotei and his men found was swollen by the floods and impossible to cross.",
+    "Kotei now took his army across the river, and attacked Shiyu’s headquarters."
    ]
   },
   {
@@ -214,6 +253,12 @@
      "from": 8,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3126,
+   "passages": [
+    "By degrees they all grew quite tame and looked upon Kintaro as their master, and he used them as his servants and messengers.",
+    "“O, Kimbo!” said his mother with a bright smile, glad to see her boy home safe after the long day.",
+    "“And you, mother, have you no thought of taking your child to the Capital, and of teaching him to carry a sword as befits a samurai (a Japanese knight)?”"
    ]
   },
   {
@@ -271,6 +316,12 @@
      "from": 9,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3000,
+   "passages": [
+    "His wife was a noble, good, and beautiful woman called Princess Murasaki (Violet).",
+    "All this time she was anxiously watching the little Princess, but to her amazement no change whatever took place in the young girl’s face.",
+    "Prince Toyonari, after some weeks, came home, and was told by his wife that his daughter Hime had done something wrong and had run away for fear of being punished."
    ]
   },
   {
@@ -291,6 +342,15 @@
      "from": 10,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2613,
+   "passages": [
+    "When Shin-no-Shiko went to bed at night, when he rose in the morning, as he went through his day, the thought of death was always with him.",
+    "Now Sentaro began to look about him wonderingly, curious to see what the country of Perpetual Life was like.",
+    "Very much frightened at the thought of being drowned, he cried out loudly to Jofuku to save him."
+   ],
+   "mentions": [
+    "Emperor"
    ]
   },
   {
@@ -311,6 +371,40 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 5736,
+   "passages": [
+    "Sometimes they wrote letters to the Princess, but no answer was vouchsafed to them.",
+    "Every one whom he had asked declared that Mount Horai belonged to the land of fable and not to fact.",
+    "Then Princess Moonlight told the old man that if she was forced to go to the Palace in obedience to the Emperor’s order, she would vanish from the earth."
+   ],
+   "mentions": [
+    "Emperor"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 5259,
+   "passages": [
+    "There could not be found in the whole of the Island Empire a happier little family.",
+    "In the first days of her illness the father and daughter thought that it was only a cold, and were not particularly anxious.",
+    "Whenever she could she went to her room, and sliding the screens to, took out the mirror and gazed, as she thought, at her mother’s face."
+   ],
+   "mentions": [
+    "Emperor"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 1720,
+   "passages": [
+    "Long, long ago there was a large plain called Adachigahara, in the province of Mutsu in Japan.",
+    "The old woman then brought some sticks of wood and lit the fire, and bade her guest draw near and warm himself.",
+    "The priest now knew that he had met the Goblin of Adachigahara, the story of whom he had often heard but never believed to be true."
    ]
   },
   {
@@ -324,6 +418,11 @@
      "from": 14,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 937,
+   "passages": [
+    "Long, long ago, there lived in the province of Shinshin in Japan, a traveling monkey-man, who earned his living by taking round a monkey and showing off the animal’s tricks.",
+    "It seemed to him a very long time before his master’s wife began to move about and open the shutters to let in the light of day."
    ]
   },
   {
@@ -367,6 +466,12 @@
      "from": 15,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 6280,
+   "passages": [
+    "Because of his matchless skill as a hunter, he was called “Yama-sachi-hiko” or “The Happy Hunter of the Mountains.”",
+    "“Certainly,” said the Happy Hunter, “I am Hohodemi, the fourth Mikoto, also called in Japan, the Happy Hunter.”",
+    "He thanked Ryn Jin many times, his face beaming with gratitude, and said that he owed the happy ending of his quest to the Sea King’s wise authority and kindness."
    ]
   },
   {
@@ -387,6 +492,15 @@
      "from": 16,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2747,
+   "passages": [
+    "Then the old man said “Chin, chin!” and Shiro sat up and begged, and his master gave him the food.",
+    "He then took his spade and hastened to his own field, forcing the unwilling Shiro to follow him.",
+    "One day, soon after this, the old man heard some one knocking at his door, and going to the porch to see who it was he was surprised to see a Knight standing there."
+   ],
+   "mentions": [
+    "Knight"
    ]
   },
   {
@@ -414,6 +528,15 @@
      "from": 17,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 3198,
+   "passages": [
+    "At last they returned to the Palace bringing with them a lovely young dragon.",
+    "“I will do my best then,” said the jelly fish, and he swam away from the Palace and started off towards the Monkey Island.",
+    "“Now I have done as I was told, and as soon as we arrive at the Palace the doctor will want your liver, so I feel sorry for you!” said the silly jelly fish."
+   ],
+   "mentions": [
+    "Mr. Monkey"
    ]
   },
   {
@@ -427,6 +550,12 @@
      "from": 18,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 2685,
+   "passages": [
+    "Long, long ago, one bright autumn day in Japan, it happened, that a pink-faced monkey and a yellow crab were playing together along the bank of a river.",
+    "After talking for a long time as to the ways and means of carrying out their plans they separated, and Mr. Mortar went home with the young crab to help him bury his poor father.",
+    "Little did he know in his so-called “monkey’s wisdom” that this seeming unconcern was part of the young crab’s plan."
    ]
   },
   {
@@ -447,6 +576,15 @@
      "from": 19,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2140,
+   "passages": [
+    "Long, long ago, when all the animals could talk, there lived in the province of Inaba in Japan, a little white hare.",
+    "Thus the cunning hare walked right across to the mainland of Inaba.",
+    "They have heard of a beautiful Princess called Yakami who lives in this province of Inaba, and they are on their way to find her and to ask her to marry one of them."
+   ],
+   "mentions": [
+    "Mr. Hare"
    ]
   },
   {
@@ -520,6 +658,17 @@
      "from": 20,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 5301,
+   "passages": [
+    "The Princess his aunt came out to give him glad welcome, and congratulated him on being trusted with so great a mission by his father the King.",
+    "Here he met with another outlaw named Idzumo Takeru who he knew had done much harm in the land.",
+    "To this day there is a spot along the great Tokaido railway named Yaidzu, which is said to be the very place where this thrilling event took place."
+   ],
+   "mentions": [
+    "Dragon",
+    "Emperor",
+    "Rin Jin"
    ]
   },
   {
@@ -533,6 +682,16 @@
      "from": 21,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 4405,
+   "passages": [
+    "“Thank you, for all your kindness,” said Momotaro, who began to get ready to go that very day.",
+    "In silence the eyes of Momotaro and his parents met in farewell.",
+    "Hurrying on day after day they at last came out upon the shore of the North-Eastern Sea."
+   ],
+   "mentions": [
+    "Emperor",
+    "Japan"
    ]
   },
   {
@@ -553,6 +712,23 @@
      "from": 22,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 2223,
+   "passages": [
+    "“Have you all heard the rumor that every evening after sunset there comes an ogre to the Gate of Rashomon, and that he seizes all who pass by?”",
+    "At last the ogre, finding that he could neither frighten nor beat Watanabe and that he might himself be beaten, took to flight.",
+    "“I was very disappointed,” said Watanabe, “that I was not able take the monster captive, which was what I wished to do, instead of only cutting off an arm!”"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 2168,
+   "passages": [
+    "He consulted many doctors far and near, and took all kinds of medicines both internally and externally.",
+    "He was so interested and excited in watching all that the demons were doing, that he forgot himself and stepped out of the tree and stood looking on.",
+    "He was a pitiful sight, for his face, with the two large lumps, one on each side, looked just like a Japanese gourd."
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-air-pirate",
  "rank": 249,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 40361,
  "title": "The Air Pirate",
  "author": "Guy Thorne",
@@ -126,6 +126,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3325,
+   "passages": [
+    "My people at Whitehall, on night duty, thought it of sufficient importance to send on even at this hour.",
+    "All England knew that face in the days when little Connie sang and danced herself into the heart of the public, but none knew it as well as I.",
+    "\"There is absolutely no reason on earth why we should wait,\" I told her, in sublime ignorance of what the Fates had in store for both of us."
    ]
   },
   {
@@ -162,6 +168,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3313,
+   "passages": [
+    "No doubt my face showed something of what I felt, for Sir Joshua half apologized.",
+    "The ship lifted and went off in the dark at two hundred miles an hour, leaving the Albatros , helpless upon the water.",
+    "One clean spiral over Pinklecombe way, and then, as she mounted, she turned and was off over Rams Head like an arrow from a bow."
+   ],
+   "mentions": [
+    "Connie",
+    "Mr. Lashmar",
+    "Sir John",
+    "Sir Joshua"
    ]
   },
   {
@@ -182,6 +200,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3429,
+   "passages": [
+    "\"Oh, quite!\" said Mr. Van Adams, a fleshy man, with a watchful eye and a jaw like a pike.",
+    "Mr. Van Adams was going to use his word-of-all-work, I saw it coming, when he changed his mind.",
+    "At a quarter to nine I stood on the Hoe and watched the Atlantis start for America."
+   ],
+   "mentions": [
+    "Captain Pring",
+    "Captain Swainson",
+    "Connie",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Sir John",
+    "Sir Joshua"
    ]
   },
   {
@@ -244,6 +277,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2662,
+   "passages": [
+    "Thus you see me in London, two days after Thumbwood brought the terrible news to my bedroom in the hotel at Plymouth.",
+    "Shrewd young Bickenhall wouldn't have brought the unclean thing in if he hadn't thought it worth while.",
+    "You're up against it good and thick to-day, and no mistake, and Paul Pry\"—this was the signature of the tout who wrote the article—\"can't say he's very sorry for you."
+   ],
+   "mentions": [
+    "Captain Pring",
+    "Captain Swainson",
+    "Connie",
+    "Miss Constance Shepherd",
+    "Mr. Thumbwood",
+    "Sir John"
    ]
   },
   {
@@ -273,6 +320,23 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3460,
+   "passages": [
+    "The Home Secretary thought for a moment, and drummed with his fingers on the arm of his chair.",
+    "When he did speak the harsh voice was considerably modified, and no one whatever could have said that he was an American.",
+    "The Government would have let this man know all there was to be known upon his simple request."
+   ],
+   "mentions": [
+    "Captain Pring",
+    "Charles",
+    "Connie",
+    "Miss Constance Shepherd",
+    "Mr. Danjuro",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Sir John",
+    "Whitehall"
    ]
   },
   {
@@ -328,6 +392,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3368,
+   "passages": [
+    "As he did so the door opened and Thumbwood came in.",
+    "\"Out with it, Charles; you've done splendidly,\" I said.",
+    "After my visit to the Parthenon this morning I called upon an old acquaintance, the Honourable James Brookfield."
+   ],
+   "mentions": [
+    "Captain Pring",
+    "Charles",
+    "Connie",
+    "Miss Constance Shepherd",
+    "Mr. Danjuro",
+    "Mr. Rickaby",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Sir John",
+    "Whitehall"
    ]
   },
   {
@@ -364,6 +446,21 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2487,
+   "passages": [
+    "\"I left a black bag in the hall,\" Danjuro said politely when Thumbwood came in.",
+    "Most people know that expensive and luxurious home of epicures, with Nicholas, its stout and arrogant proprietor, and M. Dulac, its famous chef.",
+    "The hawk-faced man looked up with a scowl and said something just as the portly Nicholas and a waiter appeared in the background, as if passing casually by."
+   ],
+   "mentions": [
+    "Japanese",
+    "Major Helzephron",
+    "Miss Constance Shepherd",
+    "Mr. Danjuro",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Sir John"
    ]
   },
   {
@@ -377,6 +474,41 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3727,
+   "passages": [
+    "Connie—poor, lost Connie—had told me herself how the man had pestered her, and I had seen him at Paddington with my own eyes.",
+    "One is that I shall be able to purchase some local Cornish maps and a directory or two, which I need, and found no opportunity of procuring in London.",
+    "We sat down to lunch, and after a glass of Burgundy, I told Van Adams of all that had occurred, and also expressed my complete confidence in Danjuro."
+   ],
+   "mentions": [
+    "Captain Lashmar",
+    "Captain Swainson",
+    "Charles",
+    "Connie",
+    "Japanese",
+    "Mr. Danjuro",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Muir Lockhart",
+    "Sir John",
+    "Whitehall"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2194,
+   "passages": [
+    "You will remember that we both came to the conclusion that the Air Pirate could have obtained silent engines in no other way.",
+    "As I went, the warmth and colour, the riot of Nature all round, seemed as unreal as a dream.",
+    "We are mostly public-school and University men ourselves, and we often look in here of an evening after our day's work."
+   ],
+   "mentions": [
+    "Major Helzephron",
+    "Mr. Thumbwood",
+    "Sir John"
    ]
   },
   {
@@ -404,6 +536,40 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2698,
+   "passages": [
+    "\"And what would you be thinking of paying, zur?\" asked Mr. Trewhella.",
+    "\"Not that you'll see much or get close,\" said Mr. Trewhella.",
+    "The ocean was on my left; on the right the great hill, known as Carne Zerran, towered up, and the edge of the high moors cut the sky."
+   ],
+   "mentions": [
+    "Japanese",
+    "Major Helzephron",
+    "Mr. Ashton",
+    "Mr. Helzephron",
+    "Mr. Thumbwood",
+    "Nicholas",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 3319,
+   "passages": [
+    "And, as we flashed down the dark moor road to where the lights of the solitary inn showed yellow, I sent a wordless prayer to the Throne of Justice and Mercy.",
+    "\"You do see it too, zur?\" he replied, and then Danjuro touched my arm, and I turned to look again.",
+    "Although my sense of humour told me that I was like the White Knight in \"Alice in Wonderland,\" I did realize that I should be a terribly nasty customer to tackle, and I was grateful."
+   ],
+   "mentions": [
+    "Charles",
+    "Major Helzephron",
+    "Mr. Thumbwood",
+    "Mr. Trewhella",
+    "Mr. Vargus",
+    "Sir John"
    ]
   },
   {
@@ -417,6 +583,15 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2440,
+   "passages": [
+    "And strain my eyes as I would, there was no sign of the great Tibetan dogs.",
+    "Just as I did so there was a clash of prelude, and the pianist began the enchanted Third Ballade of Chopin.",
+    "\"And what would you do, my beefy friend?\" said Vargus, with his abominable smile."
+   ],
+   "mentions": [
+    "Connie"
    ]
   },
   {
@@ -430,6 +605,54 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2409,
+   "passages": [
+    "Even the two Tibetan mastiffs of which I had heard so much had disappeared.",
+    "In a lightning flash of realization I knew that I had penetrated to the heart of Helzephron's secret, even before my thoughts arranged themselves in sequence.",
+    "\"I heard you play the Third Ballade,\" I answered, and my voice was no longer firm."
+   ],
+   "mentions": [
+    "Connie",
+    "Government",
+    "Major Helzephron",
+    "Mr. Trewhella",
+    "Mr. Vargus"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 3393,
+   "passages": [
+    "\"How did this\"—I was kicked brutally in the side—\"get in, Chief?\" asked a voice.",
+    "And time ought \"—I said it with meaning—\"to be worth more to you now than all the valuables you picked from the pockets of the Atlantis passengers.",
+    "Then Vargus nodded with an air of triumphant comprehension, and left the room."
+   ],
+   "mentions": [
+    "Constance",
+    "Miss Constance Shepherd",
+    "Mr. Ashton",
+    "Mr. Helzephron",
+    "Mr. Vargus",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2822,
+   "passages": [
+    "During his absence Vargus peeped in once and looked at me.",
+    "\"You cannot do it, Constance,\" I said, with a careful tremor in my voice, trying to suggest a slight dawn of hope, and again I sent her a signal of caution.",
+    "In a few sentences I told her exactly how matters stood, and of my certainty that Helzephron's course was almost run."
+   ],
+   "mentions": [
+    "Connie",
+    "Constance",
+    "Sir John"
    ]
   },
   {
@@ -457,6 +680,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4473,
+   "passages": [
+    "Then Helzephron gave a short bark of laughter, and Vargus came round the chair.",
+    "But he shouted out at once that what Wilson said was true and we were saved.",
+    "\"I have always heard that Sir John Custance is a skilled pilot,\" he said with a bow."
+   ],
+   "mentions": [
+    "Charles",
+    "Connie",
+    "Constance",
+    "Japanese",
+    "Mr. Danjuro",
+    "Mr. Thumbwood",
+    "Mr. Vargus",
+    "Sir John"
    ]
   },
   {
@@ -477,6 +716,46 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3784,
+   "passages": [
+    "\"There is a part of the control mechanism of the airship missing,\" Danjuro said, with silky politeness.",
+    "Then, as the young man was falling forward, the left arm of the Japanese shot out under his captive's rigid right and the hand seized the lapel of Gascoigne's coat.",
+    "Looking to the right, I saw that Thumbwood had taken cover, and was lying on his stomach behind the barrier."
+   ],
+   "mentions": [
+    "Charles",
+    "Connie",
+    "Constance",
+    "Japanese",
+    "John",
+    "Mr. Thumbwood",
+    "Mr. Vargus",
+    "Sir John",
+    "Wilson"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2893,
+   "passages": [
+    "When I had finished, and as the message was necessarily rather a long one it took some time, Danjuro marched Gascoigne away to the rear cabin, where Vargus was lying.",
+    "The message came from Muir Lockhart, who was at Plymouth again, and was one shout of wonder and congratulation.",
+    "As we turned and entered Plymouth Sound, the others spread themselves out in a great wedge, of which I was leader, like a skein of wild geese upon the wing."
+   ],
+   "mentions": [
+    "Chief",
+    "Connie",
+    "Constance",
+    "Government",
+    "John",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Muir Lockhart",
+    "Sir John",
+    "Wilson"
    ]
   },
   {
@@ -491,34 +770,6 @@
      "from_label": "Chapter XI"
     },
     {
-     "name": "Princess Troubetzkoy",
-     "also": [],
-     "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Mr. Berry",
-     "also": [],
-     "line": "Mr. Berry's book deals with the last year or two of aviation, the present position and what may be expected in the future.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Countess Barcynska",
-     "also": [],
-     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Madame Albanesi",
-     "also": [],
-     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
      "name": "Inspector Johnson",
      "also": [],
      "line": "Inspector Johnson gave a quick gasp.",
@@ -531,70 +782,28 @@
      "line": "It was, moreover, always let in the time of the last owner, M. Visguis, of Nice.",
      "from": 19,
      "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Lady Catherine Milnes Gaskell",
-     "also": [],
-     "line": "Under a thin guise of fiction Lady Catherine Milnes Gaskell has written a most sympathetic and entertaining account of her experiences during the war, and those of her friends and neighbours.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Miss Peterson",
-     "also": [],
-     "line": "As in her last novel, \"The Sword Points of Love,\" Miss Peterson has chosen East Africa as the background for her new story.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Mrs. Dudeney",
-     "also": [],
-     "line": "…a duchess who has had to do the work of a cook, and Enoch Wood, the musician who demands fame above all things, and Juniper Sadgrove, with her glorious voice, are the characters whose interplay form the plot of Mrs. Dudeney's latest novel.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Miss Macnamara",
-     "also": [],
-     "line": "It is, as one expects from Miss Macnamara, unusually well written with excellent character drawing.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Master Mind",
-     "also": [],
-     "line": "The Master Mind By FERGUS HUME Author of \"The Mystery of A Hansom Cab,\" \"Heart of Ice.\" etc.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Mr. Douglas Newton",
-     "also": [],
-     "line": "Mr. Douglas Newton goes a long step forward with this novel, which reveals him in a new capacity.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Captain Hayes",
-     "also": [],
-     "line": "FRIEDBERGER & FROHNER'S VETERINARY PATHOLOGY Translated and Edited by Captain Hayes .",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Miss Mowbray",
-     "also": [],
-     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "M. Croker Red Bob",
-     "also": [],
-     "line": "M. Croker Red Bob of the Islands Beatrice Grimshaw Behold and See Lilith Hope Heart of Ice Fergus Hume The Hardy Norseman Edna Lyall Knight Errant Edna Lyall We Two Edna Lyall Won by Waiting Edna Lyall In the Golden Days Edna Lyall Donovan…",
-     "from": 19,
-     "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4719,
+   "passages": [
+    "The staff had been in communication with London all day upon this matter, but I had not heard the result.",
+    "Thumbwood went to the door and announced that Mr. Danjuro wished to see me.",
+    "The stone pines stood like silent sentinels, and the huge coronet of jewels—topaz against black velvet—that was Monte Carlo seemed a hundred miles away."
+   ],
+   "mentions": [
+    "Asiatic",
+    "Chief",
+    "Connie",
+    "Japanese",
+    "John",
+    "Mr. Danjuro",
+    "Mr. Thumbwood",
+    "Mr. Van Adams",
+    "Mr. Vargus",
+    "Muir Lockhart",
+    "Sir John",
+    "Whitehall",
+    "Wilson"
    ]
   }
  ]

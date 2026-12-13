@@ -2,6 +2,7 @@
  * they add to the book pages and the library's index: a book's byline linked to its author, and
  * where else to look. The book pages' own frame and covers (BookPage.tsx), drawn once at build time
  * into plain HTML (guides/render.tsx); nothing here runs in the browser. */
+import { startingPoints } from "./startingPoints";
 import { Frame, Out } from "../guides/GuidePage";
 import { Cover, FeaturedBooks, readingTime } from "./BookPage";
 import { LIBRARY_PATH, UNITS, bookPath, readHref, unitsOf, type Book } from "./model";
@@ -153,6 +154,30 @@ function genresOf(author: Author): string[] {
   return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3).map(([genre]) => genre.toLowerCase());
 }
 
+function StartingPoints({ shelf }: { shelf: Author | BuiltCollection }) {
+  const guide = startingPoints[shelf.slug];
+  if (!guide) return null;
+  return (
+    <section className="lb-picks" aria-labelledby="where-to-start">
+      <h2 id="where-to-start">{guide.heading}</h2>
+      <ul>
+        {guide.picks.map(([pg, mood, reason]) => {
+          const book = shelf.books.find(candidate => candidate.pg === pg);
+          if (!book) throw new Error(shelf.slug + ": missing recommendation " + pg);
+          return (
+            <li key={pg}>
+              <strong>{mood}</strong>
+              <a href={bookPath(book)}>{book.short}</a>
+              <p>{reason}</p>
+              <span>{readingTime(book.minutes)}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 export function AuthorPage({ author, authors = AUTHORS, collections = COLLECTIONS }: {
   author: Author; authors?: Author[]; collections?: BuiltCollection[];
 }) {
@@ -175,6 +200,7 @@ export function AuthorPage({ author, authors = AUTHORS, collections = COLLECTION
           </div>
           <FeaturedBooks books={author.books} />
         </header>
+        <StartingPoints shelf={author} />
         <p className="lb-index-more">
           {hours > 0 && <>Together they come to about {hours} hours of reading. </>}
           {genres.length > 0 && <>Project Gutenberg’s catalogue files them under {joinAnd(genres)}. </>}
@@ -287,6 +313,7 @@ export function CollectionPage({ collection, authors = AUTHORS, collections = CO
           </div>
           <FeaturedBooks books={collection.books} />
         </header>
+        <StartingPoints shelf={collection} />
         <p className="lb-index-more">
           {collection.basis} Each book is free to read in Mothli and comes with a character guide.
           {!collection.order && " Most read first."}

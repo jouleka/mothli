@@ -1,7 +1,7 @@
 {
  "slug": "the-turn-of-the-screw",
  "rank": 45,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 209,
  "title": "The Turn of the Screw",
  "author": "Henry James",
@@ -61,6 +61,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1710,
+   "passages": [
+    "This convenience, I was told, had been ordered, and I found, toward the close of the June afternoon, a commodious fly in waiting for me.",
+    "To watch, teach, “form” little Flora would too evidently be the making of a happy and useful life.",
+    "They had, as it were, an extent and mass for which I had not been prepared and in the presence of which I found myself, freshly, a little scared as well as a little proud."
    ]
   },
   {
@@ -76,6 +82,48 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1434,
+   "passages": [
+    "With no counsel to take, the next day, I was full of distress; and it finally got so the better of me that I determined to open myself at least to Mrs. Grose.",
+    "Mrs. Grose was aware, I could judge, of what she had produced in me, and she followed it up with assurance.",
+    "Mrs. Grose looked straight out of the window, but I felt that, hypothetically, I had a right to know what young persons engaged for Bly were expected to do."
+   ],
+   "mentions": [
+    "Flora",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2154,
+   "passages": [
+    "He was incredibly beautiful, and Mrs. Grose had put her finger on it: everything but a sort of passion of tenderness for him was swept away by his presence.",
+    "He did stand there!—but high up, beyond the lawn and at the very top of the tower to which, on that first morning, little Flora had conducted me.",
+    "There came to me thus a bewilderment of vision of which, after these years, there is no living view that I can hope to give."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2124,
+   "passages": [
+    "Was there a “secret” at Bly—a mystery of Udolpho or an insane, an unmentionable relative kept in unsuspected confinement?",
+    "Both the children had a gentleness (it was their only fault, and it never made Miles a muff) that kept them—how shall I express it?—almost impersonal and certainly quite unpunishable.",
+    "As if, at this moment, to show me exactly what his range had been, Mrs. Grose, as I had done for himself just before, came in from the hall."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
    ]
   },
   {
@@ -89,6 +137,31 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1226,
+   "passages": [
+    "Mrs. Grose’s eyes expressed plainly that she had no wish to be, yet also that she knew too well her place not to be ready to share with me any marked inconvenience.",
+    "Mrs. Grose looked round once more; she fixed her eyes on the duskier distance, then, pulling herself together, turned to me with abrupt inconsequence.",
+    "It was impossible to resemble one less, at least, than Mrs. Grose at that moment."
+   ],
+   "mentions": [
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2672,
+   "passages": [
+    "Perfectly can I recall now the particular way strength came to me before we separated for the night.",
+    "Much as we had discussed it that Sunday night, I was, in the immediate later hours in especial—for it may be imagined whether I slept—still haunted with the shadow of something she had not told me.",
+    "We were on the edge of the lake, and, as we had lately begun geography, the lake was the Sea of Azof."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
    ]
   },
   {
@@ -102,6 +175,16 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1396,
+   "passages": [
+    "Mrs. Grose took it as she might have taken a blow in the stomach.",
+    "Mrs. Grose, at this, fixed her eyes a minute on the ground; then at last raising them, “Tell me how you know,” she said.",
+    "“Oh, of their rank, their condition”—she brought it woefully out. “ She was a lady.”"
+   ],
+   "mentions": [
+    "Flora",
+    "Mrs. Grose"
    ]
   },
   {
@@ -115,6 +198,33 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2006,
+   "passages": [
+    "It was neither more nor less than the circumstance that for a period of several months Quint and the boy had been perpetually together.",
+    "Miss Jessel had, with a most strange manner, requested her to mind her business, and the good woman had, on this, directly approached little Miles.",
+    "Well,” I said in my torment, “you must put it to me again, but I shall not be able to tell you for some days."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1986,
+   "passages": [
+    "They not only popped out at me as tigers and as Romans, but as Shakespeareans, astronomers, and navigators.",
+    "Sometimes, indeed, when I dropped into coarseness, I perhaps came across traces of little understandings between them by which one of them should keep me occupied while the other slipped away.",
+    "My candle, under a bold flourish, went out, and I perceived, by the uncovered window, that the yielding dusk of earliest morning rendered it unnecessary."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles"
    ]
   },
   {
@@ -128,6 +238,244 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1749,
+   "passages": [
+    "She stood there in so much of her candor and so little of her nightgown, with her pink bare feet and the golden glow of her curls.",
+    "She absolutely declined to be puzzled; she turned her eyes to the flame of the candle as if the question were as irrelevant, or at any rate as impersonal, as Mrs. Marcet or nine-times-nine.",
+    "The presence on the lawn—I felt sick as I made it out—was poor little Miles himself."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1492,
+   "passages": [
+    "Mrs. Grose watched them with positive placidity; then I caught the suppressed intellectual creak with which she conscientiously turned to take from me a view of the back of the tapestry.",
+    "It would tax his invention, certainly, and I felt, this time, over his real embarrassment, a curious thrill of triumph.",
+    "“So she disturbed you, and, to see what she was looking at, you also looked—you saw.”"
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1150,
+   "passages": [
+    "Never , by a slip of the tongue, have they so much as alluded to either of their old friends, any more than Miles has alluded to his expulsion.",
+    "Mrs. Grose slowly got up, and I scrupulously added: “Unless, of course, we can prevent!”",
+    "Mrs. Grose considered, following the children again."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2037,
+   "passages": [
+    "The summer had turned, the summer had gone; the autumn had dropped upon Bly and had blown out half our lights.",
+    "Well, my eyes were sealed, it appeared, at present—a consummation for which it seemed blasphemous not to thank God.",
+    "“He” of course was their uncle in Harley Street; and we lived in much profusion of theory that he might at any moment arrive to mingle in our circle."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1353,
+   "passages": [
+    "Walking to church a certain Sunday morning, I had little Miles at my side and his sister, in advance of us and at Mrs. Grose’s, well in sight.",
+    "But, oh, how I felt that at present I must pick my own phrases!",
+    "Mrs. Grose and Flora had passed into the church, the other worshippers had followed, and we were, for the minute, alone among the old, thick graves."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1206,
+   "passages": [
+    "What I said to myself above all was that Miles had got something out of me and that the proof of it, for him, would be just this awkward collapse.",
+    "The Sunday stillness both of the approaches and of the interior, in which I met no one, fairly excited me with a sense of opportunity.",
+    "She looked at me as if she heard me, but I had recovered myself and cleared the air."
+   ],
+   "mentions": [
+    "Master Miles"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 964,
+   "passages": [
+    "Instead of gaily denouncing and caressing me, they made no allusion to my having failed them, and I was left, for the time, on perceiving that she too said nothing, to study Mrs. Grose’s odd face.",
+    "Mrs. Grose might, as I gave it to her, fairly have fallen away from me had I not been prepared.",
+    "After all,” I said, “it’s their uncle’s fault."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Flora",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1656,
+   "passages": [
+    "Finally I went out, taking a candle; I crossed the passage and listened a minute at Miles’s door.",
+    "Never, little Miles—no, never—have you given me an inkling of anything that may have happened there.",
+    "Dear little Miles”—oh, I brought it out now even if I should go too far—“I just want you to help me to save you!"
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1179,
+   "passages": [
+    "The next day, after lessons, Mrs. Grose found a moment to say to me quietly: “Have you written, miss?”",
+    "David playing to Saul could never have shown a finer sense of the occasion.",
+    "My view, I was myself aware—and therefore I suppose my tone—had never yet reached so calm an assurance."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1355,
+   "passages": [
+    "We went straight to the lake, as it was called at Bly, and I daresay rightly called, though I reflect that it may in fact have been a sheet of water less remarkable than it appeared to my untraveled eyes.",
+    "“But if the boat’s there, where on earth’s she? ” my colleague anxiously asked.",
+    "While this dumb convulsion lasted I could only watch it—which I did the more intently when I saw Flora’s face peep at me over our companion’s shoulder."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1809,
+   "passages": [
+    "Miss Jessel stood before us on the opposite bank exactly as she had stood the other time, and I remember, strangely, as the first feeling now produced in me, my thrill of joy at having brought on a proof.",
+    "When I reached the gate in the fence the boat, to my surprise, was gone, so that I had a fresh reflection to make on Flora’s extraordinary command of the situation.",
+    "On reaching the house I had never so much as looked for the boy; I had simply gone straight to my room to change what I was wearing and to take in, at a glance, much material testimony to Flora’s rupture."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2091,
+   "passages": [
+    "Before a new day, in my room, had fully broken, my eyes opened to Mrs. Grose, who had come to my bedside with worse news.",
+    "Then it came over me that, in spite of Flora’s presumable sequestration from the instant of her return from the pool, it might already be too late.",
+    "We could only exchange, on this, one of our deeper mutual soundings, and it was Mrs. Grose who first brought up the plumb with an almost elated “You see!”"
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Flora",
+    "Miss Jessel",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1455,
+   "passages": [
+    "If I had counted on what it would give me to find myself alone with Miles, I speedily perceived, at least, that it would give me a measure.",
+    "It was indeed as if he had found even now—as he had so often found at lessons—still some other delicate way to ease me off.",
+    "While this was done Miles stood again with his hands in his little pockets and his back to me—stood and looked out of the wide window through which, that other day, I had seen what pulled me up."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Mrs. Grose"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1407,
+   "passages": [
+    "He remained there awhile, with his forehead against the glass, in contemplation of the stupid shrubs I knew and the dull things of November.",
+    "He stood there smiling; then at last he put into two words—“Do you? ”—more discrimination than I had ever heard two words contain.",
+    "He looked round him uneasily, and I had the rare—oh, the queer!—impression of the very first symptom I had seen in him of the approach of immediate fear."
+   ],
+   "mentions": [
+    "Master Miles"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1923,
+   "passages": [
+    "The appearance was full upon us that I had already had to deal with here: Peter Quint had come into view like a sentinel before a prison.",
+    "“No; it was only to—” But he gave a sick little headshake.",
+    "Then as his strange “she” staggered me and, with a gasp, I echoed it, “Miss Jessel, Miss Jessel!” he with a sudden fury gave me back."
+   ],
+   "mentions": [
+    "Flora",
+    "Master Miles",
+    "Miss Jessel"
    ]
   }
  ]

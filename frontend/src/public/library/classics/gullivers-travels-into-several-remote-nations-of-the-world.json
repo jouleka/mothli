@@ -1,7 +1,7 @@
 {
  "slug": "gullivers-travels-into-several-remote-nations-of-the-world",
  "rank": 102,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 829,
  "title": "Gulliver's Travels into Several Remote Nations of the World",
  "author": "Jonathan Swift",
@@ -84,6 +84,23 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 4020,
+   "passages": [
+    "When I came back I resolved to settle in London; to which Mr. Bates, my master, encouraged me, and by him I was recommended to several patients.",
+    "When I had performed these wonders, they shouted for joy, and danced upon my breast, repeating several times as they did at first, Hekinah degul .",
+    "The shout I heard was upon the arrival of this engine, which, it seems, set out in four hours after my landing."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Part I, Chapter II",
+   "people": [],
+   "words": 3703,
+   "passages": [
+    "The emperor of Lilliput, attended by several of the nobility, comes to see the author in his confinement.",
+    "His imperial majesty spoke often to me, and I returned answers: but neither of us could understand a syllable.",
+    "He took them out of their cases, and told us, that in his own country his practice was to shave his beard with one of these, and cut his meat with the other."
    ]
   },
   {
@@ -97,6 +114,34 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 2811,
+   "passages": [
+    "The diversions of the court of Lilliput described.",
+    "My friend Reldresal, principal secretary for private affairs, is, in my opinion, if I am not partial, the second after the treasurer; the rest of the great officers are much upon a par.",
+    "These articles were brought to me by Skyresh Bolgolam in person attended by two under-secretaries, and several persons of distinction."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Part I, Chapter IV",
+   "people": [],
+   "words": 1868,
+   "passages": [
+    "Mildendo, the metropolis of Lilliput, described, together with the emperor’s palace.",
+    "One morning, about a fortnight after I had obtained my liberty, Reldresal, principal secretary (as they style him) for private affairs, came to my house attended only by one servant.",
+    "We compute the Tramecksan , or high heels, to exceed us in number; but the power is wholly on our side."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part I, Chapter V",
+   "people": [],
+   "words": 2452,
+   "passages": [
+    "The empire of Blefuscu is an island situated to the north-east of Lilliput, from which it is parted only by a channel of eight hundred yards wide.",
+    "The Blefuscudians, who had not the least imagination of what I intended, were at first confounded with astonishment.",
+    "And this was the first time I began to conceive some imperfect idea of courts and ministers."
    ]
   },
   {
@@ -110,6 +155,27 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 3710,
+   "passages": [
+    "Of the inhabitants of Lilliput; their learning, laws, and customs; the manner of educating their children.",
+    "Although we usually call reward and punishment the two hinges upon which all government turns, yet I could never observe this maxim to be put in practice by any nation except that of Lilliput.",
+    "They came accordingly, and I placed them in chairs of state, upon my table, just over against me, with their guards about them."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
+   "people": [],
+   "words": 2843,
+   "passages": [
+    "The author, being informed of a design to accuse him of high-treason, makes his escape to Blefuscu.",
+    "The general came into the same opinion; so that for a long time there was a majority against you; but his majesty resolving, if possible, to spare your life, at last brought off the chamberlain.",
+    "“I leave to your prudence what measures you will take; and to avoid suspicion, I must immediately return in as private a manner as I came.”"
+   ],
+   "mentions": [
+    "Reldresal",
+    "Skyresh Bolgolam"
    ]
   },
   {
@@ -130,6 +196,12 @@
      "from": 8,
      "from_label": "Part I, Chapter VIII"
     }
+   ],
+   "words": 2379,
+   "passages": [
+    "The emperor of Blefuscu, having taken three days to consult, returned an answer consisting of many civilities and excuses.",
+    "My intention was to reach, if possible, one of those islands which I had reason to believe lay to the north-east of Van Diemen’s Land.",
+    "The short time I continued in England, I made a considerable profit by showing my cattle to many persons of quality and others: and before I began my second voyage, I sold them for six hundred pounds."
    ]
   },
   {
@@ -143,6 +215,15 @@
      "from": 9,
      "from_label": "Part II, Chapter I"
     }
+   ],
+   "words": 4943,
+   "passages": [
+    "We thought it best to hold on the same course, rather than turn more northerly, which might have brought us to the north-west part of Great Tartary, and into the Frozen Sea.",
+    "There he called his wife, and showed me to her; but she screamed and ran back, as women in England do at the sight of a toad or a spider.",
+    "The father complied, and the lad took his seat again, whereupon I went to him, and kissed his hand, which my master took, and made him stroke me gently with it."
+   ],
+   "mentions": [
+    "John"
    ]
   },
   {
@@ -156,6 +237,82 @@
      "from": 10,
      "from_label": "Part II, Chapter II"
     }
+   ],
+   "words": 2235,
+   "passages": [
+    "She gave me the name of Grildrig , which the family took up, and afterwards the whole kingdom.",
+    "Our journey was somewhat farther than from London to St. Alban’s.",
+    "My master made his daughter Glumdalclitch ride behind him."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part II, Chapter III",
+   "people": [],
+   "words": 3894,
+   "passages": [
+    "The latter part was altogether framed in the style peculiar to that people, whereof I learned some phrases from Glumdalclitch, while she was carrying me to court.",
+    "The queen commanded her own cabinet-maker to contrive a box, that might serve me for a bedchamber, after the model that Glumdalclitch and I should agree upon.",
+    "This prince took a pleasure in conversing with me, inquiring into the manners, religion, laws, government, and learning of Europe; wherein I gave him the best account I was able."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Part II, Chapter IV",
+   "people": [],
+   "words": 1795,
+   "passages": [
+    "To satisfy my curious reader, it may be sufficient to describe Lorbrulgrud.",
+    "This city stands upon almost two equal parts, on each side the river that passes through.",
+    "The great oven is not so wide, by ten paces, as the cupola at St. Paul’s: for I measured the latter on purpose, after my return."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part II, Chapter V",
+   "people": [],
+   "words": 3807,
+   "passages": [
+    "Another day, Glumdalclitch left me on a smooth grass-plot to divert myself, while she walked at some distance with her governess.",
+    "But I was so much displeased, that I entreated Glumdalclitch to contrive some excuse for not seeing that young lady any more.",
+    "They alighted out of the coach near a small foot-path in a field, and Glumdalclitch setting down my travelling box, I went out of it to walk."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Part II, Chapter VI",
+   "people": [],
+   "words": 3176,
+   "passages": [
+    "The king inquires into the state of England, which the author relates to him.",
+    "And that these two bodies made up the most august assembly in Europe; to whom, in conjunction with the prince, the whole legislature is committed.",
+    "But, if what I told him were true, he was still at a loss how a kingdom could run out of its estate, like a private person."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Part II, Chapter VII",
+   "people": [],
+   "words": 2405,
+   "passages": [
+    "To confirm what I have now said, and further to show the miserable effects of a confined education, I shall here insert a passage, which will hardly obtain belief.",
+    "The king was struck with horror at the description I had given of those terrible engines, and the proposal I had made.",
+    "The queen’s joiner had contrived in one of Glumdalclitch’s rooms, a kind of wooden machine five-and-twenty feet high, formed like a standing ladder; the steps were each fifty feet long."
+   ],
+   "mentions": [
+    "Glumdalclitch"
    ]
   },
   {
@@ -169,6 +326,15 @@
      "from": 16,
      "from_label": "Part II, Chapter VIII"
     }
+   ],
+   "words": 4698,
+   "passages": [
+    "When we came to our journey’s end, the king thought proper to pass a few days at a palace he has near Flanflasnic, a city within eighteen English miles of the seaside.",
+    "This gave me some faint hopes of relief, although I was not able to imagine how it could be brought about.",
+    "We took a kind leave of each other, and I made him promise he would come to see me at my house in Redriff."
+   ],
+   "mentions": [
+    "Glumdalclitch"
    ]
   },
   {
@@ -189,6 +355,67 @@
      "from": 17,
      "from_label": "Part III, Chapter I"
     }
+   ],
+   "words": 2059,
+   "passages": [
+    "He knew us by our countenances to be Englishmen, and jabbering to us in his own language, swore we should be tied back to back and thrown into the sea.",
+    "My men were sent by an equal division into both the pirate ships, and my sloop new manned.",
+    "Those who stood nearest over against me, seemed to be persons of distinction, as I supposed by their habit."
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Part III, Chapter II",
+   "people": [],
+   "words": 3052,
+   "passages": [
+    "The humours and dispositions of the Laputians described.",
+    "The word, which I interpret the flying or floating island, is in the original Laputa , whereof I could never learn the true etymology.",
+    "This may perhaps pass with the reader rather for an European or English story, than for one of a country so remote."
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Part III, Chapter III",
+   "people": [],
+   "words": 2559,
+   "passages": [
+    "The Laputians’ great improvements in the latter.",
+    "In the middle of the concave side, there is a groove twelve inches deep, in which the extremities of the axle are lodged, and turned round as there is occasion.",
+    "It was eight months before the king had perfect notice that the Lindalinians were in rebellion."
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Part III, Chapter IV",
+   "people": [],
+   "words": 2137,
+   "passages": [
+    "The author leaves Laputa; is conveyed to Balnibarbi; arrives at the metropolis.",
+    "The continent, as far as it is subject to the monarch of the flying island, passes under the general name of Balnibarbi ; and the metropolis, as I said before, is called Lagado .",
+    "We came at length to the house, which was indeed a noble structure, built according to the best rules of ancient architecture."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Part III, Chapter V",
+   "people": [],
+   "words": 2586,
+   "passages": [
+    "He had a weekly allowance, from the society, of a vessel filled with human ordure, about the bigness of a Bristol barrel.",
+    "The dog died on the spot, and we left the doctor endeavouring to recover him, by the same operation.",
+    "We next went to the school of languages, where three professors sat in consultation upon improving that of their own country."
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Part III, Chapter VI",
+   "people": [],
+   "words": 1964,
+   "passages": [
+    "But, however, I shall so far do justice to this part of the Academy, as to acknowledge that all of them were not so visionary.",
+    "Let the occiputs, thus cut off, be interchanged, applying each to the head of his opposite party-man.",
+    "This I ventured to tell the author, and offered, if he pleased, to supply him with some additions."
    ]
   },
   {
@@ -202,6 +429,12 @@
      "from": 23,
      "from_label": "Part III, Chapter VII"
     }
+   ],
+   "words": 1471,
+   "passages": [
+    "When I arrived at the port of Maldonada (for so it is called) there was no ship in the harbour bound for Luggnagg, nor likely to be in some time.",
+    "It is about one third as large as the Isle of Wight, and extremely fruitful: it is governed by the head of a certain tribe, who are all magicians.",
+    "Alexander was called up into the room: it was with great difficulty that I understood his Greek, and had but little of my own."
    ]
   },
   {
@@ -215,6 +448,45 @@
      "from": 24,
      "from_label": "Part III, Chapter VIII"
     }
+   ],
+   "words": 2048,
+   "passages": [
+    "But Aristotle was out of all patience with the account I gave him of Scotus and Ramus, as I presented them to him; and he asked them, “whether the rest of the tribe were as great dunces as themselves?”",
+    "For, instead of a long train with royal diadems, I saw in one family two fiddlers, three spruce courtiers, and an Italian prelate.",
+    "Perjury, oppression, subornation, fraud, pandarism, and the like infirmities, were among the most excusable arts they had to mention; and for these I gave, as it was reasonable, great allowance."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Part III, Chapter IX",
+   "people": [],
+   "words": 1340,
+   "passages": [
+    "This officer spoke to me in the language of Balnibarbi, which, by the force of much commerce, is generally understood in that town, especially by seamen and those employed in the customs.",
+    "By his assistance, I was able to hold a conversation with those who came to visit me; but this consisted only of their questions, and my answers.",
+    "But I thought it more consistent with prudence and justice to pass the remainder of my days with my wife and family."
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Part III, Chapter X",
+   "people": [],
+   "words": 3037,
+   "passages": [
+    "In the pursuit of which, by thrift and management, I might reasonably expect, in about two hundred years, to be the wealthiest man in the kingdom.",
+    "Only in this island of Luggnagg the appetite for living was not so eager, from the continual example of the struldbrugs before their eyes.",
+    "The reader will easily believe, that from what I had heard and seen, my keen appetite for perpetuity of life was much abated."
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Part III, Chapter XI",
+   "people": [],
+   "words": 1280,
+   "passages": [
+    "In six days I found a vessel ready to carry me to Japan, and spent fifteen days in the voyage.",
+    "At landing, I showed the custom-house officers my letter from the king of Luggnagg to his imperial majesty.",
+    "For he assured me, that if the secret should be discovered by my countrymen the Dutch, they would cut my throat in the voyage."
    ]
   },
   {
@@ -228,6 +500,56 @@
      "from": 28,
      "from_label": "Part IV, Chapter I"
     }
+   ],
+   "words": 2638,
+   "passages": [
+    "Their design was to turn pirates, and plunder the Spaniards, which they could not do till they got more men.",
+    "Some of them coming forward near the place where I lay, gave me an opportunity of distinctly marking their form.",
+    "So that, thinking I had seen enough, full of contempt and aversion, I got up, and pursued the beaten road, hoping it might direct me to the cabin of some Indian."
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Part IV, Chapter II",
+   "people": [],
+   "words": 2248,
+   "passages": [
+    "The author conducted by a Houyhnhnm to his house.",
+    "This the master horse observed by my behaviour, and therefore sent the Yahoo back to his kennel.",
+    "The gray ordered me to stand by him; and much discourse passed between him and his friend concerning me, as I found by the stranger’s often looking on me, and the frequent repetition of the word Yahoo ."
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Part IV, Chapter III",
+   "people": [],
+   "words": 2152,
+   "passages": [
+    "The emperor Charles V. made almost the same observation, when he said “that if he were to speak to his horse, it should be in High-Dutch.”",
+    "To help my memory, I formed all I learned into the English alphabet, and writ the words down, with the translations.",
+    "The Houyhnhnms , who came to visit my master out of a design of seeing and talking with me, could hardly believe me to be a right Yahoo , because my body had a different covering from others of my kind."
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Part IV, Chapter IV",
+   "people": [],
+   "words": 1959,
+   "passages": [
+    "The Houyhnhnms’ notion of truth and falsehood.",
+    "This labour took up several days’ conversation, before he was able to comprehend me.",
+    "After which, like one whose imagination was struck with something never seen or heard of before, he would lift up his eyes with amazement and indignation."
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Part IV, Chapter V",
+   "people": [],
+   "words": 2330,
+   "passages": [
+    "The author at his master’s command, informs him of the state of England.",
+    "Then as to the claws upon your feet before and behind, they are so short and tender, that one of our Yahoos would drive a dozen of yours before him.",
+    "For example, if my neighbour has a mind to my cow, he has a lawyer to prove that he ought to have my cow from me."
    ]
   },
   {
@@ -241,6 +563,45 @@
      "from": 33,
      "from_label": "Part IV, Chapter VI"
     }
+   ],
+   "words": 2417,
+   "passages": [
+    "The character of a first minister of state in European courts.",
+    "But having here accidentally mentioned a minister of state, he commanded me, some time after, to inform him, “what species of Yahoo I particularly meant by that appellation.”",
+    "“He is usually governed by a decayed wench, or favourite footman, who are the tunnels through which all graces are conveyed, and may properly be called, in the last resort, the governors of the kingdom.”"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Part IV, Chapter VII",
+   "people": [],
+   "words": 2741,
+   "passages": [
+    "His master’s observations upon the constitution and administration of England, as described by the author, with parallel cases and comparisons.",
+    "But he now found he had been mistaken, and that the dissensions of those brutes in his country were owing to the same cause with ours, as I had described them.",
+    "My master likewise mentioned another quality which his servants had discovered in several Yahoos, and to him was wholly unaccountable."
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Part IV, Chapter VIII",
+   "people": [],
+   "words": 2171,
+   "passages": [
+    "By what I could discover, the Yahoos appear to be the most unteachable of all animals, their capacity never reaching higher than to draw or carry burdens.",
+    "For now I could no longer deny that I was a real Yahoo in every limb and feature, since the females had a natural propensity to me, as one of their own species.",
+    "But the race of inferior Houyhnhnms , bred up to be servants, is not so strictly limited upon this article: these are allowed to produce three of each sex, to be domestics in the noble families."
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part IV, Chapter IX",
+   "people": [],
+   "words": 1938,
+   "passages": [
+    "The reason of this assertion was, that he had now in his possession a certain wonderful Yahoo (meaning myself) which most of them had heard of, and many of them had seen.",
+    "The Houyhnhnms use the hollow part, between the pastern and the hoof of their fore-foot, as we do our hands, and this with greater dexterity than I could at first imagine.",
+    "For instance, hhnm Yahoo ; whnaholm Yahoo , ynlhmndwihlma Yahoo , and an ill-contrived house ynholmhnmrohlnw Yahoo ."
    ]
   },
   {
@@ -254,6 +615,12 @@
      "from": 30,
      "from_label": "Part IV, Chapter III"
     }
+   ],
+   "words": 2752,
+   "passages": [
+    "The author’s economy, and happy life among the Houyhnhnms.",
+    "Neither shall I disown, that in speaking I am apt to fall into the voice and manner of the Houyhnhnms , and hear myself ridiculed on that account, without the least mortification.",
+    "But, if these censurers were better acquainted with the noble and courteous disposition of the Houyhnhnms , they would soon change their opinion."
    ]
   },
   {
@@ -274,6 +641,15 @@
      "from": 38,
      "from_label": "Part IV, Chapter XI"
     }
+   ],
+   "words": 3075,
+   "passages": [
+    "One of the seamen, in Portuguese, bid me rise, and asked who I was.",
+    "This I would not be prevailed on to accept, abhorring to cover myself with any thing that had been on the back of a Yahoo .",
+    "And when I began to consider that, by copulating with one of the Yahoo species I had become a parent of more, it struck me with the utmost shame, confusion, and horror."
+   ],
+   "mentions": [
+    "Houyhnhnms"
    ]
   },
   {
@@ -287,6 +663,16 @@
      "from": 39,
      "from_label": "Part IV, Chapter XII"
     }
+   ],
+   "words": 2343,
+   "passages": [
+    "It is easy for us who travel into remote countries, which are seldom visited by Englishmen or other Europeans, to form descriptions of wonderful animals both at sea and land.",
+    "But I doubt whether our conquests in the countries I treat of would be as easy as those of Ferdinando Cortez over the naked Americans.",
+    "However, if those whom it more concerns think fit to be of another opinion, I am ready to depose, when I shall be lawfully called, that no European did ever visit those countries before me."
+   ],
+   "mentions": [
+    "Houyhnhnms",
+    "Yahoo"
    ]
   }
  ]

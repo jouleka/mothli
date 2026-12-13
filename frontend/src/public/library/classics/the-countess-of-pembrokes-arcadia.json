@@ -1,7 +1,7 @@
 {
  "slug": "the-countess-of-pembrokes-arcadia",
  "rank": 81,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 70854,
  "title": "The Countess of Pembroke's Arcadia",
  "author": "Philip Sidney",
@@ -155,6 +155,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 12574,
+   "passages": [
+    "Si meruit mortem, quia flammam accendit amoris; Mergi, non Uri debuit iste liber.",
+    "Hard by was a house of pleasure built for a summer-retiring place; whither Kalander leading him he found a square room full of delightful pictures made by the most excellent workmen of Greece.",
+    "But what in particular points the oracle was, in faith I know not, neither (as you may see by one place of Philanax’s letter) he himself distinctly knew."
    ]
   },
   {
@@ -219,6 +225,21 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 13959,
+   "passages": [
+    "Which conditions being heard and conceived by the Helots, Diaphantus persuaded them without delay to accept them.",
+    "But as soon as she was brought into the house, before she would rest her, she desired to speak with Argalus publicly, who she heard was in the house.",
+    "And first they went to Mantinea; whereof because Parthenia was, he suspected there might be some cause of his abode."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Clitophon",
+    "Daiphantus",
+    "Kalander",
+    "Musidorus",
+    "Palladius",
+    "Pyrocles"
    ]
   },
   {
@@ -288,6 +309,25 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 14374,
+   "passages": [
+    "O Amphialus, I would thou wert not so excellent, or I would I thought thee not so excellent, and yet would I not that I would so.",
+    "‘Yet will the best in this country,’ said Basilius, ‘suspect so excellent beauty being so weakly guarded.",
+    "Musidorus recommended to his best discourse, all which Pyrocles had told him."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Clitophon",
+    "Daiphantus",
+    "Dametas",
+    "Diaphantus",
+    "Kalander",
+    "Musidorus",
+    "Palladius",
+    "Parthenia",
+    "Philoclea",
+    "Pyrocles"
    ]
   },
   {
@@ -336,6 +376,33 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 12644,
+   "passages": [
+    "Sir,” said she, “here be some pictures which might better become the tombs of their mistresses than the triumph of Artesia.",
+    "“And even thanks to that beauty,” answered Zelmane, “which can give an edge to the bluntest swords.”",
+    "My son keep this, that my long toil hath laid to me: Love well thine own, methinks wool’s whiteness passeth all: I never found long love such wealth hath paid to me."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Artesia",
+    "Basilius",
+    "Cecropia",
+    "Clitophon",
+    "Daiphantus",
+    "Dametas",
+    "Eurileon",
+    "Gynecia",
+    "Helen",
+    "Kalander",
+    "Lord Argalus",
+    "Musidorus",
+    "Palladius",
+    "Parthenia",
+    "Philoclea",
+    "Princess Pamela",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -391,6 +458,25 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 11919,
+   "passages": [
+    "Great was the pleasure of Basilius, and greater would have been Gynecia’s but that she found too well it was intended to her daughter.",
+    "But fore-accounting oft makes builders miss: They found, they felt, they had no lease of bliss.",
+    "It ended, but the other woe began, Began at least to be conceiv’d as woe, For then wise Claius found no absence can Help him who can no more her sight forego."
+   ],
+   "mentions": [
+    "Basilius",
+    "Claius",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Nature",
+    "Philoclea",
+    "Pyrocles",
+    "Strephon",
+    "Urania",
+    "Zelmane"
    ]
   },
   {
@@ -418,6 +504,31 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 13719,
+   "passages": [
+    "Basilius and Gynecia, sitting in the one end, placed her at the other, with her left side to Philoclea.",
+    "And do I not see Zelmane, who doth not think a thought which is not first weighed by wisdom and virtue, doth not she vouchsafe to love me with like order?",
+    "And so, though with self-grieved mind, she comforted her sister, till sleep came to bathe himself in Pamela’s fair weeping eyes."
+   ],
+   "mentions": [
+    "Basilius",
+    "Claius",
+    "Clitophon",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Kalander",
+    "Lamon",
+    "Mantinea",
+    "Menalcas",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Philoclea",
+    "Pyrocles",
+    "Strephon",
+    "Zelmane"
    ]
   },
   {
@@ -466,6 +577,29 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 13393,
+   "passages": [
+    "Some indeed, as since was known, after long wandering, returned into Thessalia, others recovered Byzantium, and served Euarchus in his war.",
+    "He looked, and saw that Mopsa indeed sat swallowing the sleep with open mouth, making such a noise withal, as nobody could lay the stealing of a nap to her charge.",
+    "But back unto her back, my Muse, Where Leda’s swan his feathers mews, Along whose ridge such bones are met, Like comfits round in marchpane set."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Basilius",
+    "Dorus",
+    "Gynecia",
+    "Macedon",
+    "Miso",
+    "Mopsa",
+    "Muse",
+    "Musidorus",
+    "Nature",
+    "Phalantus",
+    "Philoclea",
+    "Plangus",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -523,6 +657,29 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 13047,
+   "passages": [
+    "Amphialus answered in honourable sort, but with such excusing himself, that more and more accused his love to Philoclea, and provoked more hate in Zelmane.",
+    "‘What,’ said he, ‘O Erona, and is thy love of Antiphilus come to that point, as thou dost now make it a question whether he shall die, or no?",
+    "Now seeming to fear himself, because, he said, Plangus loved none of them that were great about his father."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Basilius",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Ladon",
+    "Macedon",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Palladius",
+    "Philoclea",
+    "Plangus",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -575,6 +732,33 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 14184,
+   "passages": [
+    "Yet doubt would fain have played his part in her mind and called in question, how she should be assured that Zelmane was Pyrocles.",
+    "As for his daughter, the gentle Dido, she would also, but in my conscience with a far better mind, prolong the time of farewell, as long as he.",
+    "Me thought some staves he miss’d: if so, not much amiss; For where he most would hit, he ever yet did miss."
+   ],
+   "mentions": [
+    "Aeneas",
+    "Amphialus",
+    "Antiphilus",
+    "Artaxia",
+    "Diaphantus",
+    "Helen",
+    "Iberia",
+    "King Tiridates",
+    "Lycia",
+    "Macedon",
+    "Musidorus",
+    "Palladius",
+    "Philoclea",
+    "Philoxenus",
+    "Phrygia",
+    "Plangus",
+    "Pontus",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -588,6 +772,40 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 13536,
+   "passages": [
+    "But remembering herself, and seeing Basilius by (her guilty conscience more suspecting than being suspected) she turned her call, and called for Philoclea.",
+    "Many times was she about to satisfy the spite of her mind, and tell Basilius how she knew Zelmane to be far otherwise than the outward appearance.",
+    "But now perceiving the flood of their fury begun to ebb, he thought in policy to take the first of the tide, so that no man cried louder than he upon Basilius."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Antiphilus",
+    "Arcadians",
+    "Armenia",
+    "Artaxia",
+    "Basilius",
+    "Cecropia",
+    "Daiphantus",
+    "Dametas",
+    "Diaphantus",
+    "Dorus",
+    "Gynecia",
+    "Iberia",
+    "Leonatus",
+    "Lord Argalus",
+    "Lycia",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Palladius",
+    "Philoclea",
+    "Phrygia",
+    "Plangus",
+    "Pontus",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -629,6 +847,32 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 11690,
+   "passages": [
+    "But as he was thinking deeply of the matter, one of the shepherds told him that Philanax was already come with an hundred horse in his company.",
+    "Then cries to senseless things, which neither knows What aileth thee, and if they knew thy mind, Would scorn in man, their king, such feeble shows.",
+    "Thou heard’st even now a young man snub me sore, Because I read him, as I would my son."
+   ],
+   "mentions": [
+    "Antiphilus",
+    "Armenia",
+    "Artaxia",
+    "Basilius",
+    "Claius",
+    "Dorus",
+    "King Euarchus",
+    "King Tiridates",
+    "Lamon",
+    "Musidorus",
+    "Nature",
+    "Philoclea",
+    "Plangus",
+    "Pyrocles",
+    "Queen Andromana",
+    "Strephon",
+    "Within",
+    "Zelmane"
    ]
   },
   {
@@ -649,6 +893,27 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 12956,
+   "passages": [
+    "If that love be a fault, more fault, more fault in you to be lovely: Love never had me oppressed, but that I saw to be lov’d.",
+    "But at the castle-gate their faces were discovered, and there were met with a great number of torches, after whom the sisters knew their aunt-in-law Cecropia.",
+    "So they called Clinias and some other of their council, advised upon their present affairs."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Artesia",
+    "Basilius",
+    "Cecropia",
+    "Dorus",
+    "Gynecia",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Philanax",
+    "Philisides",
+    "Philoclea",
+    "Zelmane"
    ]
   },
   {
@@ -697,6 +962,27 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 13243,
+   "passages": [
+    "But as he looked down upon him with that thought, he espied where his brother lay dead, and his friend Leontius by him, even almost under the squire’s feet.",
+    "Those names abash’d me much, when those great names I heard: Although their fame (meseem’d) from truth had greatly jarr’d.",
+    "“If he be peevish,” said Pamela, “yet he is my father; and how beautiful soever I be, I am his daughter: so that God claims at my hands obedience, and makes me no judge of his imperfections.”"
+   ],
+   "mentions": [
+    "Amphialus",
+    "Artesia",
+    "Basilius",
+    "Cecropia",
+    "Clinias",
+    "Gynecia",
+    "Ismenus",
+    "Miso",
+    "Musidorus",
+    "Phalantus",
+    "Philanax",
+    "Philoclea",
+    "Zelmane"
    ]
   },
   {
@@ -724,6 +1010,32 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 13614,
+   "passages": [
+    "But as soon as Amphialus landed, he sent his squire to Phalantus to tell him that there was the knight ready to know whether he had anything to say to him.",
+    "They could scarcely understand the last words: for death began to seize himself of his heart, neither could Parthenia make answer, so full was her breast of anguish.",
+    "And having reposed himself, Amphialus asked him whether he would visit the young princesses."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Anaxius",
+    "Artesia",
+    "Basilius",
+    "Cecropia",
+    "Clinias",
+    "Dametas",
+    "Gynecia",
+    "Ismenus",
+    "Lord Argalus",
+    "Miso",
+    "Mopsa",
+    "Parthenia",
+    "Phalantus",
+    "Philanax",
+    "Philoclea",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -737,6 +1049,31 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 13532,
+   "passages": [
+    "And Amphialus used the favour of occasion, redoubling his blows: but the horse, weary to be beaten, as well as the master, carried his master away, till he came unto himself.",
+    "Only the two brothers, with some of the bravest of them, carrying away the body of Amphialus, which they would rather have died, than have left behind them.",
+    "But if ever the beams of perfection shined through the clouds of affliction, if ever virtue took a body to show his (else-unconceivable) beauty, it was in Pamela."
+   ],
+   "mentions": [
+    "Aeneas",
+    "Amphialus",
+    "Anaxius",
+    "Basilius",
+    "Cecropia",
+    "Diana",
+    "Gynecia",
+    "Helen",
+    "Kalander",
+    "Lord Argalus",
+    "Musidorus",
+    "Parthenia",
+    "Philanax",
+    "Philoclea",
+    "Philoxenus",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -771,6 +1108,62 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 14070,
+   "passages": [
+    "And so having leave, I came stealing into your chamber: where, O Lord, what a joy it was unto me, to hear you solemnize the funerals of the poor Philoclea.",
+    "Pamela nobly, Philoclea sweetly, and Zelmane sadly and desperately; none of them entertaining sleep, which they thought should shortly begin never to awake.",
+    "Anaxius gravely allowed the probability of his conjecture; and therefore sent him away, promising him he should have the bringing up of his second son by Pamela."
+   ],
+   "mentions": [
+    "Amphialians",
+    "Amphialus",
+    "Anaxius",
+    "Artesia",
+    "Basilius",
+    "Cecropia",
+    "Euardes",
+    "Helen",
+    "Ismenus",
+    "Musidorus",
+    "Parthenia",
+    "Philanax",
+    "Philoclea",
+    "Philoxenus",
+    "Pyrocles",
+    "Zelmane"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 12968,
+   "passages": [
+    "And no wonder though all thought so: the two swords of Zelmane being riotous in their charges, were so covetous to extend their confines.",
+    "Then Philoclea, having found her, could hardly restrain the violence of a just laughter.",
+    "With that Basilius took out of his bosom certain verses he had written, and kneeling down, presented them to her."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Anaxius",
+    "Basilius",
+    "Daiphantus",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Iberia",
+    "Mantinea",
+    "Mars",
+    "Mopsa",
+    "Musidorus",
+    "Palladius",
+    "Philanax",
+    "Philisides",
+    "Philoclea",
+    "Pyrocles",
+    "Queen Andromana",
+    "Zelmane"
    ]
   },
   {
@@ -791,6 +1184,26 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 13333,
+   "passages": [
+    "And as her mind ran still upon Zelmane, her piercing lover’s eye had soon found it was she.",
+    "But young mistress Mopsa, who could open her eyes upon nothing that did not all to be-wonder her, he thought curiosity the fittest bait for her.",
+    "Thus much she said, and withal led Gynecia out of the cave, for well she saw the boiling mind of Gynecia did easily apprehend the fitness of that lonely place."
+   ],
+   "mentions": [
+    "Basilius",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Jupiter",
+    "Mantinea",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Philoclea",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -825,6 +1238,30 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 13506,
+   "passages": [
+    "Thus, with a great deal of pain, did Basilius go to her whom he fled, and with much cunning left the person for whom he had employed all his cunning.",
+    "But thou, sure hope, tickle my leaping heart: Comfort, step thou in place of wonted sadness, Fore-felt desire, begin to favour part Of coming gladness.",
+    "For to the court her man was called by name; Whither he needs must go for fear of blame."
+   ],
+   "mentions": [
+    "Aeneas",
+    "Basilius",
+    "Claius",
+    "Dametas",
+    "Diana",
+    "Dorus",
+    "Gynecia",
+    "King Euarchus",
+    "Macedon",
+    "Musidorus",
+    "Pas",
+    "Philisides",
+    "Philoclea",
+    "Pyrocles",
+    "Strephon",
+    "Zelmane"
    ]
   },
   {
@@ -852,6 +1289,34 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 13852,
+   "passages": [
+    "Only the owl still warn’d them not to seech So hastily that which they would repent; But saw they would, and he to deserts went.",
+    "This was yet a new burden to poor Dametas, who thought all the world was conspiring against him, and therefore with a silly choler he began another tune.",
+    "The king dead at the cave’s mouth; the queen, as he thought, absent; Pamela fled away with Dorus; his wife and Mopsa in divers frenzies."
+   ],
+   "mentions": [
+    "Apollo",
+    "Arcadia",
+    "Arcadians",
+    "Basilius",
+    "Charita",
+    "Dametas",
+    "Dorus",
+    "Gynecia",
+    "Jove",
+    "Jupiter",
+    "Kala",
+    "Mantinea",
+    "Miso",
+    "Mopsa",
+    "Nature",
+    "Philanax",
+    "Philisides",
+    "Philoclea",
+    "Pyrocles",
+    "Zelmane"
    ]
   },
   {
@@ -865,6 +1330,36 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 14808,
+   "passages": [
+    "“And upon that word of yours I yield,” said the poor Pyrocles, deceived by him that meant not to deceive him.",
+    "But when they came nearer, they perceived the one was a lady, and the Lady Pamela.",
+    "But Philanax, where he went found them all in an uproar, which thus was fallen out."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Arcadia",
+    "Arcadians",
+    "Basilius",
+    "Daiphantus",
+    "Dametas",
+    "Geron",
+    "Gynecia",
+    "Iberia",
+    "Kalander",
+    "Lady Pamela",
+    "Lycia",
+    "Mars",
+    "Muse",
+    "Musidorus",
+    "Palladius",
+    "Philanax",
+    "Philoclea",
+    "Princess Pamela",
+    "Pyrocles",
+    "Within",
+    "Zelmane"
    ]
   },
   {
@@ -885,6 +1380,35 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 14031,
+   "passages": [
+    "For what place now is left for our affection, Now that of purest lamp is quench’d the light.",
+    "As he had ended his speech, Musidorus looking with a heavenly joy upon him, sang this song unto him he had made before love turned his muse to another subject.",
+    "That eased Musidorus’s heart of his most vehement care, when he found his beloved lady to be out of danger."
+   ],
+   "mentions": [
+    "Arcadia",
+    "Arcadians",
+    "Artaxia",
+    "Basilius",
+    "Daiphantus",
+    "Dametas",
+    "Erona",
+    "Gynecia",
+    "Kalander",
+    "King Euarchus",
+    "Macedon",
+    "Mantinea",
+    "Musidorus",
+    "Palladius",
+    "Philanax",
+    "Philoclea",
+    "Plangus",
+    "Princess Pamela",
+    "Pyrocles",
+    "Timautus",
+    "Zelmane"
    ]
   },
   {
@@ -905,6 +1429,47 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 13481,
+   "passages": [
+    "Philanax thus being ready to speak, the two princes were commanded to tell their names, who answered, according to their agreements, that they were Daiphantus of Lycia, and Palladius Prince of Iberia.",
+    "But Euarchus made answer, since bodily strength is but a servant to the mind, it were very barbarous and preposterous that force should be made judge over reason.",
+    "This said, he turned himself to Philanax, and two of the other noblemen, commanding them to see the judgment presently performed."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Arcadia",
+    "Arcadians",
+    "Artaxia",
+    "Basilius",
+    "Claius",
+    "Clitophon",
+    "Daiphantus",
+    "Dametas",
+    "Diana",
+    "Dorus",
+    "Erona",
+    "Gynecia",
+    "Helen",
+    "Iberia",
+    "Kalander",
+    "King Euarchus",
+    "Lycia",
+    "Macedon",
+    "Mantinea",
+    "Menalcas",
+    "Miso",
+    "Mopsa",
+    "Musidorus",
+    "Palladius",
+    "Philanax",
+    "Philisides",
+    "Philoclea",
+    "Plangus",
+    "Princess Pamela",
+    "Pyrocles",
+    "Strephon",
+    "Zelmane"
    ]
   },
   {
@@ -974,6 +1539,40 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 13015,
+   "passages": [
+    "But Helen, not able longer to restrain the overflow of her panting heart, began to cry out, ‘Unkind Amphialus!",
+    "“Stay, virtuous Queen,” replied the naked knight, and lifting up his beaver, “receive,” said he, “thou best of women! the overjoyed Amphialus.”",
+    "At which time this Fluento, whose happy hand hath done us both right, came to my father’s court."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Anaxius",
+    "Apollo",
+    "Arcadia",
+    "Argos",
+    "Basilius",
+    "Cecropia",
+    "Delphos",
+    "Dido",
+    "Gynecia",
+    "Helen",
+    "King Euarchus",
+    "Leonatus",
+    "Lydia",
+    "Macedon",
+    "Mantinea",
+    "Musidorus",
+    "Parthenia",
+    "Philanax",
+    "Philoclea",
+    "Philoxenus",
+    "Pontus",
+    "Pyrocles",
+    "Sir Philip Sidney",
+    "Thessalia",
+    "Zelmane"
    ]
   },
   {
@@ -1029,6 +1628,48 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 9504,
+   "passages": [
+    "Whereat Mermidon, because this answer came unexpected, was so much the more amazed.",
+    "When they ended, Musidorus (in whose memory their courtesy to him, had engraven a beholdingness) forgot not to approve what they had said.",
+    "But your old age is gone too far before, Time beats you on, and you’ll return no more."
+   ],
+   "mentions": [
+    "Amphialus",
+    "Antiphilus",
+    "Arcadia",
+    "Argos",
+    "Armenia",
+    "Artaxia",
+    "Basilius",
+    "Claius",
+    "Count Brunio",
+    "Diana",
+    "Erona",
+    "Gynecia",
+    "Helen",
+    "Iberia",
+    "Kalodulus",
+    "King Euarchus",
+    "Leonatus",
+    "Lycia",
+    "Macedon",
+    "Mantinea",
+    "Menalcas",
+    "Musidorus",
+    "Nature",
+    "Pan",
+    "Philisides",
+    "Philoclea",
+    "Plangus",
+    "Pyrocles",
+    "Satibarsis",
+    "Strephon",
+    "Telenor",
+    "Urania",
+    "Within",
+    "Zelmane"
    ]
   }
  ]

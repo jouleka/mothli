@@ -1,7 +1,7 @@
 {
  "slug": "the-mystery-of-the-blue-train",
  "rank": 95,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 72824,
  "title": "The Mystery of the Blue Train",
  "author": "Agatha Christie",
@@ -66,6 +66,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1354,
+   "passages": [
+    "He came to the Seine, crossed it, and entered one of the less reputable quarters of Paris.",
+    "\"The American is punctual,\" said Olga, with a glance at the clock.",
+    "\"A man who has made as much money as he has could not possibly be a fool,\" said Olga."
    ]
   },
   {
@@ -86,6 +92,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1231,
+   "passages": [
+    "Presently he crossed the Seine and came into the richer areas of the city.",
+    "The man who gave his name as M. le Marquis had shielded his face with his hand as he spoke.",
+    "M. Papopolous remained in thought for a moment stroking his venerable white beard, and then moved across to a second door which opened inwards."
    ]
   },
   {
@@ -124,6 +136,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1249,
+   "passages": [
+    "Heart of Fire Rufus Van Aldin passed through the revolving doors of the Savoy, and walked to the reception desk.",
+    "As he read it his face darkened, his mouth set grimly in the line which Wall Street knew so well, and his brows knit themselves ominously.",
+    "\"If Colton's people ring up—\" \"Tell them to go to the devil,\" said Van Aldin."
    ]
   },
   {
@@ -155,6 +173,17 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1855,
+   "passages": [
+    "The butler who opened the door recognized Rufus Van Aldin at once and permitted himself a discreet smile of greeting.",
+    "\"I hope you'll think so,\" said Van Aldin, smiling.",
+    "\"Heart of Fire,\" like all famous stones, had left behind it a trail of tragedy and violence."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Major Knighton",
+    "Van Aldin"
    ]
   },
   {
@@ -168,6 +197,20 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2749,
+   "passages": [
+    "Mr. Goby transferred his gaze from the radiator to the left-hand drawer of the desk, and permitted a deprecating smile to pass over his face.",
+    "\"I have no doubt at all that you married Ruth for her money,\" said Van Aldin unemotionally.",
+    "He went first to the City, where he had two interviews which added to his satisfaction."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Lord Leconbury",
+    "Major Knighton",
+    "Rufus Van Aldin",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -188,6 +231,17 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1743,
+   "passages": [
+    "He had a solitary lunch, and after it, frowning to himself a little, he went around to the sumptuous flat that housed the lady known as Mirelle.",
+    "\"I am afraid that's not going to be actually in the sphere of practical politics,\" said Derek drily.",
+    "My wife is an extremely healthy person.\" \" Eh, bien! \" said Mirelle; \"there are accidents."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -266,6 +320,12 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2315,
+   "passages": [
+    "She came of good family, but her father had lost all his money, and Katherine had had to work for her living from an early age.",
+    "Mrs. Harrison gave an exasperated sigh, and the doctor rose preparatory to starting on his rounds.",
+    "Katherine went to say good-bye to old Miss Viner before leaving the village."
    ]
   },
   {
@@ -307,6 +367,50 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2210,
+   "passages": [
+    "Charming as she looked, Lady Tamplin was, for once, not thinking of herself.",
+    "\"The dear thing,\" said Lady Tamplin, looking affectionately after her husband.",
+    "\"That is the prettiest of all,\" said Katherine, as she surveyed the exquisite draperies of mauve and grey and blue."
+   ],
+   "mentions": [
+    "Katherine Grey",
+    "Mrs. Harfield"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 1592,
+   "passages": [
+    "It might have been said of Derek Kettering that he was less of a fool than he looked.",
+    "The clerk nodded, finished writing it down, wished Derek good morning politely, and turned his attention to the next client.",
+    "\"I would take your message back to Mr. Van Aldin,\" said Knighton unemotionally."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Major Knighton",
+    "Mirelle",
+    "Rufus Van Aldin",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 3442,
+   "passages": [
+    "She found her seat, and Van Aldin deposited various papers and magazines on the table in front of her.",
+    "After disembarking at Calais and settling herself down with her maid in her double compartment in the Blue Train, she went along to the luncheon car.",
+    "They had reached Paris, and the slow journey round the ceinture , with its interminable stops and waits, was very wearisome."
+   ],
+   "mentions": [
+    "Katherine Grey",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -350,6 +454,16 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3377,
+   "passages": [
+    "When they arrived at Cannes, Katherine got out and walked up and down the platform.",
+    "They went out into the corridor, and M. Caux unlocked the door of the dead woman's compartment.",
+    "She said to me that she had been obliged to leave her maid behind in Paris, so that I need make up only one berth."
+   ],
+   "mentions": [
+    "Katherine Grey",
+    "Lady Tamplin"
    ]
   },
   {
@@ -363,6 +477,20 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2234,
+   "passages": [
+    "At the Villa Marguerite \"Then you were really in the thick of it all!\" said Lady Tamplin enviously.",
+    "\"It is of no importance at all what you call her, Chubby,\" said Lady Tamplin.",
+    "Chubby rushed up to Katherine, pressed a cocktail upon her, and took her under his wing."
+   ],
+   "mentions": [
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "Lord Leconbury",
+    "Mr. Evans",
+    "Ruth Kettering"
    ]
   },
   {
@@ -376,6 +504,20 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1285,
+   "passages": [
+    "At the reception desk I saw a woman whom I was quite sure was Mrs. Kettering's maid.",
+    "He had already felt hurt by Ruth's lack of frankness, and this chance information which had come to him did nothing to allay his misgivings.",
+    "\"Mademoiselle Mirelle, the dancer from the Parthenon, went by the same train.\""
+   ],
+   "mentions": [
+    "Major Knighton",
+    "Mirelle",
+    "Mr. Goby",
+    "Rufus Van Aldin",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -396,6 +538,19 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1501,
+   "passages": [
+    "\"Pleased to meet you, M. Poirot,\" said Van Aldin, falling back mechanically on a formula that he had discarded some years ago.",
+    "\"Ada Beatrice I was christened, sir,\" said Mason primly.",
+    "It expressed far more clearly than words could have done, that Mason's mistress had been a lady who took her own way."
+   ],
+   "mentions": [
+    "Commissary",
+    "Hercule Poirot",
+    "M. Caux",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -411,6 +566,44 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1924,
+   "passages": [
+    "The Commissary gave a sigh of relief, and the Examining Magistrate leaned back in his chair and adjusted a pince-nez on his long thin nose.",
+    "Van Aldin looked at him sharply, and then went on.",
+    "But for the letter found in Madame's bag, the Comte would not have been mentioned."
+   ],
+   "mentions": [
+    "Commissary",
+    "Hercule Poirot",
+    "M. Carrège",
+    "M. Caux",
+    "Mason",
+    "Ruth Kettering",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1798,
+   "passages": [
+    "M. Carrège and the Commissary looked at each other and nodded as though confirming some previous conversation.",
+    "The Magistrate brought the tips of his fingers together, and half closed his eyes.",
+    "\"How do you suppose I should know that?\" asked Van Aldin, after a very brief hesitation."
+   ],
+   "mentions": [
+    "Commissary",
+    "Derek Kettering",
+    "Examining Magistrate",
+    "Hercule Poirot",
+    "M. Carrège",
+    "M. Caux",
+    "Major Knighton",
+    "Mirelle",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -431,6 +624,42 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 2417,
+   "passages": [
+    "An Aristocratic Gentleman \"You have been to the Riviera before, Georges?\" said Poirot to his valet the following morning.",
+    "\"You met her in Paris and travelled down with her, I believe?\" said M. Carrège.",
+    "\"We naturally thought, Monsieur, that you would like to be informed of the progress of the case,\" said the Magistrate severely."
+   ],
+   "mentions": [
+    "Commissary",
+    "Derek Kettering",
+    "Examining Magistrate",
+    "Hercule Poirot",
+    "M. Carrège",
+    "M. Caux",
+    "Mademoiselle Mirelle",
+    "Mason",
+    "Mirelle",
+    "Ruth Kettering",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 870,
+   "passages": [
+    "Ah! mais c'est inoui! \" \"My dear girl,\" said Derek, \"I really don't know what you are talking about.",
+    "You met me at Lady Tamplin's, if you remember."
+   ],
+   "mentions": [
+    "Dereek",
+    "Derek Kettering",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Mirelle"
    ]
   },
   {
@@ -444,6 +673,16 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2098,
+   "passages": [
+    "Passing through on to the terrace, the Comte looked out on the Mediterranean with an unseeing eye.",
+    "Nevertheless, there was one thing that the Comte could recognize infallibly when he saw it.",
+    "He went into the house and questioned Hippolyte closely once more as to whether any strangers had been to the house."
+   ],
+   "mentions": [
+    "Mademoiselle Mirelle",
+    "Mirelle"
    ]
   },
   {
@@ -457,6 +696,24 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1724,
+   "passages": [
+    "But for Lenox, Katherine would have found life at the Villa Marguerite quite intolerable.",
+    "Katherine reflected for a moment, but she decided that for Van Aldin to come to the Villa Marguerite would be both painful and unnecessary.",
+    "Poirot and Knighton retired discreetly into the other room, and Katherine and Van Aldin were left alone together."
+   ],
+   "mentions": [
+    "Chubby",
+    "Comte",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "Major Knighton",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -477,6 +734,25 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 2787,
+   "passages": [
+    "Katherine had been for a walk by herself one morning, and came back to find Lenox grinning at her expectantly.",
+    "\"I should have thought myself that it would not have been a bad plan,\" observed Knighton.",
+    "\"And during that time you think he concealed something by the roadside?\" asked Van Aldin, keenly interested."
+   ],
+   "mentions": [
+    "Comte",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "M. Carrège",
+    "M. Papopolous",
+    "Major Knighton",
+    "Rufus Van Aldin",
+    "Van Aldin"
    ]
   },
   {
@@ -504,6 +780,37 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1534,
+   "passages": [
+    "There was a knock at the sitting-room door, and a chasseur entered with a card which he brought to Mr. Papopolous.",
+    "Then Poirot went on speaking very slowly, and obviously picking his words with care.",
+    "\"Under certain circumstances I might be,\" said Poirot, eyeing him steadily."
+   ],
+   "mentions": [
+    "Comte",
+    "Hercule Poirot",
+    "M. Papopolous",
+    "Van Aldin",
+    "Zia"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 1053,
+   "passages": [
+    "\"You are punctual, M. Poirot,\" he said, with a smile, as he rose to greet the detective.",
+    "Now, Mademoiselle, you have been in the service of Madame Kettering two months, you say.",
+    "No one knew better than Hercule Poirot that the class to which Mason belongs cannot be hurried."
+   ],
+   "mentions": [
+    "Comte",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Mason",
+    "Van Aldin"
    ]
   },
   {
@@ -531,6 +838,68 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1801,
+   "passages": [
+    "Poirot Gives Advice It took the millionaire some few minutes to take the thing in.",
+    "He gave a sudden impatient gesture of the shoulders, sighed deeply, and turned to find Hercule Poirot standing at his elbow.",
+    "Derek Kettering stared at him, then he swung round on his heel and went up to the waiting car."
+   ],
+   "mentions": [
+    "Comte",
+    "Derek Kettering",
+    "George",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Major Knighton",
+    "Mason",
+    "Mirelle",
+    "Ruth Kettering",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 1840,
+   "passages": [
+    "As it chanced, Derek had seen the Comte de la Roche only once, but found no difficulty in recognizing that aristocratic nobleman, and he frowned angrily.",
+    "\"I will send my friends to you, Monsieur, if that is what you desire,\" he said haughtily.",
+    "\"Apparently—for blackmail,\" said Derek grimly."
+   ],
+   "mentions": [
+    "Comte",
+    "Dereek",
+    "Derek Kettering",
+    "M. Carrège",
+    "Mademoiselle Mirelle",
+    "Mirelle",
+    "Ruth Kettering"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 2278,
+   "passages": [
+    "Knighton had thrown a couple of glances back over his shoulder, and Poirot's eyes twinkled a little as he saw them.",
+    "Derek Kettering, coming out of the Casino into the sunshine, saw her sitting alone on the bench and joined her.",
+    "Mirelle had told me that my wife was meeting the Comte de la Roche in Paris."
+   ],
+   "mentions": [
+    "Comte",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lord Leconbury",
+    "Major Knighton",
+    "Mirelle",
+    "Rufus Van Aldin",
+    "Ruth Kettering",
+    "Van Aldin"
    ]
   },
   {
@@ -551,6 +920,56 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 3211,
+   "passages": [
+    "As Knighton joined him, the number thirty-three turned up, and Poirot's stake was swept away.",
+    "\"And still—you did not go to the police, Mademoiselle,\" said the Commissary mildly.",
+    "\"The case against him seems quite clear,\" said the Commissary, sighing; \"it is a thousand pities,\" he murmured."
+   ],
+   "mentions": [
+    "Commissary",
+    "Comte",
+    "Dereek",
+    "Derek Kettering",
+    "Examining Magistrate",
+    "George",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "M. Carrège",
+    "M. Caux",
+    "Mademoiselle Mirelle",
+    "Major Knighton",
+    "Mirelle",
+    "Nice",
+    "Papopolous",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 2870,
+   "passages": [
+    "The car took him, not straight to Monte Carlo, but to Lady Tamplin's house at Cap Martin, where he asked for Miss Grey.",
+    "He was a few minutes late at the rendezvous, and found that M. Papopolous and his daughter had arrived before him.",
+    "You were very delicious, very charming, Mademoiselle Zia; others thought so too, without doubt."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "M. Papopolous",
+    "Mademoiselle Mirelle",
+    "Mademoiselle Zia",
+    "Mirelle",
+    "Nice",
+    "Papopolous",
+    "Zia"
    ]
   },
   {
@@ -578,6 +997,29 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 2786,
+   "passages": [
+    "\"Nothing,\" said Katherine, grabbing up Miss Viner's letter and thrusting it into her handbag.",
+    "Poirot saw him go with a satisfied nod of the head, and then joined Lenox and the American.",
+    "Monsieur le Comte left Paris on Monday night—\" \"True,\" said Poirot—\"by the Rapide."
+   ],
+   "mentions": [
+    "Comte",
+    "Cousin Jane",
+    "Dereek",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lenox",
+    "Mademoiselle Mirelle",
+    "Major Knighton",
+    "Marie",
+    "Mirelle",
+    "Miss Viner",
+    "Mother",
+    "Nice",
+    "Van Aldin"
    ]
   },
   {
@@ -619,6 +1061,22 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 2402,
+   "passages": [
+    "Miss Viner Gives Judgment Katherine looked out of Miss Viner's bedroom window.",
+    "\"That is the one I wanted,\" said Miss Viner.",
+    "Pleased as Punch he was with it, and he said to my mother, 'Now, Mary, you bring me your jewels in their case every night and I will lock them away for you."
+   ],
+   "mentions": [
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "Major Knighton",
+    "Miss Viner",
+    "Nice",
+    "Van Aldin"
    ]
   },
   {
@@ -653,6 +1111,18 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 1083,
+   "passages": [
+    "He took a long draught from his tankard, set it down with a sigh, wiped the froth from his lips, and beamed across the table at his host, Monsieur Hercule Poirot.",
+    "\"A woman should be calm and sympathetic, and a good cook,\" said Mr. Aarons.",
+    "\"No,\" said Poirot gently; \"no—somehow I do not think it is coloured glass.\""
+   ],
+   "mentions": [
+    "Hercule Poirot",
+    "Mademoiselle Mirelle",
+    "Mirelle",
+    "Riviera"
    ]
   },
   {
@@ -666,6 +1136,96 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 1476,
+   "passages": [
+    "Katherine and Poirot Compare Notes \"You have changed, Mademoiselle,\" said Poirot suddenly.",
+    "Again he fell silent, and Katherine did not interrupt his train of thought.",
+    "\"The Russian Embassy,\" said Katherine, frowning."
+   ],
+   "mentions": [
+    "Comte",
+    "Derek Kettering",
+    "Examining Magistrate",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lenox",
+    "Major Knighton",
+    "Nice",
+    "Riviera",
+    "Roche",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 884,
+   "passages": [
+    "\"It is a thousand pities that she should have buried herself once more in St. Mary Mead,\" said Poirot.",
+    "\"The thing is not proved,\" said Poirot quietly."
+   ],
+   "mentions": [
+    "Belgian",
+    "Comte",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Major Knighton",
+    "Roche",
+    "Ruth Kettering",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 1360,
+   "passages": [
+    "The Blue Train Again \"The Millionaire's Train,\" as it is sometimes called, swung round a curve of line at what seemed a dangerous speed.",
+    "Van Aldin said nothing, but he was clearly disgusted at Poirot's extraordinary conduct.",
+    "\"If it wasn't Derek—if your new theory is correct, it is here that the man left the train?\" he asked over his shoulder."
+   ],
+   "mentions": [
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Major Knighton",
+    "Mason",
+    "Ruth Kettering",
+    "Van Aldin"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 3153,
+   "passages": [
+    "The cigarette case found in the railway carriage and which she told us was one which Mrs. Kettering had given to her husband.",
+    "But the woman who told him that she had left her maid in Paris was not Mrs. Kettering.",
+    "Your secretary has a decided limp—the result of a wound that he received in the War."
+   ],
+   "mentions": [
+    "Comte",
+    "Derek Kettering",
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "Mademoiselle Mirelle",
+    "Mademoiselle Zia",
+    "Major Knighton",
+    "Mason",
+    "Mirelle",
+    "Nice",
+    "Papopolous",
+    "Roche",
+    "Ruth Kettering",
+    "Van Aldin",
+    "Zia"
    ]
   },
   {
@@ -679,6 +1239,20 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 541,
+   "passages": [
+    "There were pink geraniums twining along the balustrade of Lady Tamplin's villa, and masses of carnations below sent up a sweet, heavy perfume.",
+    "There was a long silence, then Lenox turned to him quickly and impulsively."
+   ],
+   "mentions": [
+    "Hercule Poirot",
+    "Katherine Grey",
+    "Lady Tamplin",
+    "Lenox",
+    "Major Knighton",
+    "Nice",
+    "Van Aldin"
    ]
   }
  ]

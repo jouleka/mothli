@@ -1,7 +1,7 @@
 {
  "slug": "the-old-lady-flies",
  "rank": 75,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78035,
  "title": "The Old Lady Flies",
  "author": "Raoul Whitfield",
@@ -62,6 +62,26 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 955,
+   "passages": [
+    "She hadn’t been flown at all, and Russ had worked with her ever since that time.",
+    "She was slow, of course—powered by an old Hall-Scott engine, and sluggish on the controls, compared to the new ships.",
+    "We stayed around Los Angeles, picking up a few movie jobs, and looking at the mountains and the Pacific from the air until the boys came out of the hospital."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 894,
+   "passages": [
+    "“I think a lot of Russ Healy,” Brooks went on, looking at each one of us in turn.",
+    "There was only one ship out of the canvas hangars, and it was the Old Lady, the Jenny."
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Russ Healy"
    ]
   },
   {
@@ -75,6 +95,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 775,
+   "passages": [
+    "When that fellow Donnelly, who made a living by pulling off crashes for the film gang, got his, did they do any prolonged weeping?",
+    "“Unless we wreck things generally,” I thought to myself, “the Old Lady flies!”"
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Duke Conroy",
+    "Russ Healy"
    ]
   },
   {
@@ -88,6 +118,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 660,
+   "passages": [
+    "Ed Seeley had one of those, but he wasn’t doing any crash stuff with it, I knew that.",
+    "“With his best pair of pliers,” he said cheerfully, and I saw Russ Healy straighten up and his face get hard."
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Russ Healy"
    ]
   },
   {
@@ -101,6 +140,47 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 746,
+   "passages": [
+    "“I’ll ride back with Russ, Mac,” the boss told me.",
+    "I’d heard a lot about this fellow Conant, and I knew a lot about Russ Healy."
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Conant",
+    "Mac",
+    "Russ Healy"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 772,
+   "passages": [
+    "All of a sudden the Old Lady stood right up on her tail in a sweet zoom—and laid over on her back!",
+    "When Bob Brooks had said he’d fly back with Russ he’d played right into that pilot’s hands."
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Conant",
+    "Russ Healy"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 355,
+   "passages": [
+    "Bob Brooks was limping around, trying out his left leg, and muttering to himself."
+   ],
+   "mentions": [
+    "Bob Brooks",
+    "Conant",
+    "Mac",
+    "Russ Healy"
    ]
   }
  ]

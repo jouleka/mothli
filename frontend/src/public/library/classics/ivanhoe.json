@@ -1,7 +1,7 @@
 {
  "slug": "ivanhoe",
  "rank": 258,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 82,
  "title": "Ivanhoe: A Romance",
  "author": "Walter Scott",
@@ -130,6 +130,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4253,
+   "passages": [
+    "The Kendal green, though its date is more ancient, ought surely to be as dear to our feelings, as the variegated tartans of the north.",
+    "But permit me to say, my dear Doctor, that this objection is rather formal than substantial.",
+    "Talking of the latter, I suppose you have long since heard the news, that a sulky churlish boor has destroyed the ancient statue, or rather bas-relief, popularly called Robin of Redesdale."
    ]
   },
   {
@@ -171,6 +177,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3524,
+   "passages": [
+    "In short, French was the language of honour, of chivalry, and even of justice, while the far more manly and expressive Anglo-Saxon was abandoned to the use of rustics and hinds, who knew no other.",
+    "“The swine turned Normans to my comfort!” quoth Gurth; “expound that to me, Wamba, for my brain is too dull, and my mind too vexed, to read riddles.”",
+    "“And swine is good Saxon,” said the Jester; “but how call you the sow when she is flayed, and drawn, and quartered, and hung up by the heels, like a traitor?”"
    ]
   },
   {
@@ -202,6 +214,17 @@
      "from": 3,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4921,
+   "passages": [
+    "His mantle and hood were of the best Flanders cloth, and fell in ample, and not ungraceful folds, around a handsome, though somewhat corpulent person.",
+    "He was generous; and charity, as it is well known, covereth a multitude of sins, in another sense than that in which it is said to do so in Scripture.",
+    "“Ay, but he held his sword in his left hand, and so pointed across his body with it,” said the Templar."
+   ],
+   "mentions": [
+    "Gurth",
+    "Jester",
+    "Wamba"
    ]
   },
   {
@@ -215,6 +238,19 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3022,
+   "passages": [
+    "Then (sad relief!) from the bleak coast that hears The German Ocean roar, deep-blooming, strong, And yellow hair’d, the blue-eyed Saxon came.",
+    "The Lady Rowena, who had been absent to attend an evening mass at a distant church, had but just returned, and was changing her garments, which had been wetted by the storm.",
+    "“To the gate, knaves!” said the Saxon, hastily, as soon as the tumult was so much appeased that the dependants could hear his voice."
+   ],
+   "mentions": [
+    "Brian",
+    "Gurth",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Wamba"
    ]
   },
   {
@@ -265,6 +301,21 @@
      "from": 5,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2911,
+   "passages": [
+    "“Send these loitering knaves up hither,” said the Saxon, impatiently.",
+    "“First let your wisdom tell me,” said Wamba, “is it just and reasonable to punish one person for the fault of another?”",
+    "“Sir Templar,” said he, “the cheeks of our Saxon maidens have seen too little of the sun to enable them to bear the fixed glance of a crusader.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Gurth",
+    "Jester",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -366,6 +417,24 @@
      "from": 6,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3385,
+   "passages": [
+    "“Let Gurth do thine office, Oswald,” said Wamba with his usual effrontery; “the swineherd will be a fit usher to the Jew.”",
+    "“To the Knights Hospitallers,” said the Abbot; “I have a brother of their order.”",
+    "“A goodly security!” said the Knight Templar; “and what do you proffer as a pledge?”"
+   ],
+   "mentions": [
+    "Brian",
+    "Duke William",
+    "Gurth",
+    "King Richard",
+    "Lady Rowena",
+    "Oswald",
+    "Prior Aymer",
+    "Saxon",
+    "Sir Templar",
+    "Wamba"
    ]
   },
   {
@@ -409,6 +478,25 @@
      "from": 7,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5278,
+   "passages": [
+    "“That vow,” said Wamba to the cupbearer, “would scarce suit a serving-man.”",
+    "He then started up, and after repeating his matins, and adjusting his dress, he left it, and entered that of Isaac the Jew, lifting the latch as gently as he could.",
+    "“Be it so,” said the Palmer; “at Sheffield then we part, and half-an-hour’s riding will bring us in sight of that town.”"
+   ],
+   "mentions": [
+    "Gurth",
+    "Jester",
+    "Jew",
+    "Lady Rowena",
+    "Oswald",
+    "Philip de Malvoisin",
+    "Pilgrim",
+    "Prior Aymer",
+    "Saxon",
+    "Sir Palmer",
+    "Wamba"
    ]
   },
   {
@@ -457,6 +545,22 @@
      "from": 8,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4919,
+   "passages": [
+    "Ralph de Vipont, a knight of St John of Jerusalem, who had some ancient possessions at a place called Heather, near Ashby-de-la-Zouche, occupied the fifth pavilion.",
+    "But Isaac, though we have seen him sufficiently timid on other occasions, knew well that at present he had nothing to fear.",
+    "“Sayst thou?” answered the Prince; “then thou canst hit the white thyself, I’ll warrant.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Father Abraham",
+    "Jester",
+    "Jew",
+    "King Richard",
+    "Prior Aymer",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -504,6 +608,23 @@
      "from": 3,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4339,
+   "passages": [
+    "“This passes a jest, my lord,” said De Bracy; “no knight here will lay lance in rest if such an insult is attempted.”",
+    "“The day is against England, my lord,” said Cedric, in a marked tone; “are you not tempted to take the lance?”",
+    "“We shall meet again, I trust,” said the Templar, casting a resentful glance at his antagonist; “and where there are none to separate us.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Jester",
+    "Jew",
+    "John",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Rebecca",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -540,6 +661,27 @@
      "from": 10,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3698,
+   "passages": [
+    "“It may be the Earl of Salisbury,” said De Bracy; “he is about the same pitch.”",
+    "“If he risks his own person and limbs, father,” said Rebecca, “in doing such a dreadful battle, he can scarce be expected to spare his horse and armour.”",
+    "“What says he?” said Prince John, affecting not to understand the Saxon language, in which, however, he was well skilled."
+   ],
+   "mentions": [
+    "De Bracy",
+    "Disinherited Knight",
+    "Father Abraham",
+    "Jew",
+    "John",
+    "King Richard",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Waldemar Fitzurse"
    ]
   },
   {
@@ -567,6 +709,26 @@
      "from": 11,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3846,
+   "passages": [
+    "The other squires repeated nearly the same formula, and then stood to await the decision of the Disinherited Knight.",
+    "“See him contented, however, thou stubborn varlet,” said the Disinherited Knight.",
+    "“Nay, nay!” said Isaac; “lay down the talents—the shekels—the eighty zecchins, and thou shalt see I will consider thee liberally.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Disinherited Knight",
+    "Father Abraham",
+    "Gurth",
+    "Israelite",
+    "Jester",
+    "Jew",
+    "John",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -580,6 +742,45 @@
      "from": 12,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2923,
+   "passages": [
+    "All these sounds, intimating the disorderly state of the town, crowded with military nobles and their dissolute attendants, gave Gurth some uneasiness.",
+    "“It is his pleasure,” answered Gurth, “that they be concealed; and from me, assuredly, you will learn nought of them.”",
+    "“I think,” said Gurth, “thou shouldst be best able to reply to that question.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Disinherited Knight",
+    "Gurth",
+    "Israelite",
+    "Jew",
+    "Jewess",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 4525,
+   "passages": [
+    "The heralds left their pricking up and down, Now ringen trumpets loud and clarion.",
+    "Turning their horses, therefore, at the same moment, the Norman spurred against the Disinherited Knight on the one side, and the Saxon on the other.",
+    "The Templars horse had bled much, and gave way under the shock of the Disinherited Knight’s charge."
+   ],
+   "mentions": [
+    "Brian",
+    "De Bracy",
+    "Disinherited Knight",
+    "John",
+    "Knight Templar",
+    "Lady Rowena",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight"
    ]
   },
   {
@@ -600,6 +801,24 @@
      "from": 14,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3578,
+   "passages": [
+    "It was not long ere it reached the circle of the Prince, whose brow darkened as he heard the news.",
+    "“A man can do but his best,” answered Hubert; “but my grandsire drew a good long bow at Hastings, and I trust not to dishonour his memory.”",
+    "“By the light of heaven!” said Prince John to Hubert, “an thou suffer that runagate knave to overcome thee, thou art worthy of the gallows!”"
+   ],
+   "mentions": [
+    "De Bracy",
+    "Jerusalem",
+    "Jew",
+    "John",
+    "King Richard",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Waldemar Fitzurse"
    ]
   },
   {
@@ -643,6 +862,24 @@
      "from": 15,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3394,
+   "passages": [
+    "The castle and town of Ashby, at this time, belonged to Roger de Quincy, Earl of Winchester, who, during the period of our history, was absent in the Holy Land.",
+    "“I think,” said he, after a moment’s pause, “that my brother proposed to confer upon his favourite the rich manor of Ivanhoe.”",
+    "“By the bones of St Thomas,” said Prince John, as they retreated, “the Saxon churls have borne off the best of the day, and have retreated with triumph!”"
+   ],
+   "mentions": [
+    "Brian",
+    "De Bracy",
+    "John",
+    "King Richard",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Waldemar Fitzurse"
    ]
   },
   {
@@ -663,6 +900,25 @@
      "from": 16,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2188,
+   "passages": [
+    "No spider ever took more pains to repair the shattered meshes of his web, than did Waldemar Fitzurse to reunite and combine the scattered members of Prince John’s cabal.",
+    "“I have been attending to mine own business,” answered De Bracy calmly, “as you, Fitzurse, have been minding yours.”",
+    "“To get me a wife,” answered De Bracy coolly, “after the manner of the tribe of Benjamin.”"
+   ],
+   "mentions": [
+    "Brian",
+    "De Bracy",
+    "Ivanhoe",
+    "John",
+    "King Richard",
+    "Lady Rowena",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Wilfred",
+    "Waldemar Fitzurse"
    ]
   },
   {
@@ -699,6 +955,16 @@
      "from": 17,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4756,
+   "passages": [
+    "Yet his purpose was baffled by the devious paths through which he rode, so that when evening closed upon him, he only found himself on the frontiers of the West Riding of Yorkshire.",
+    "“Holy father,” said the knight, “upon whose countenance it hath pleased Heaven to work such a miracle, permit a sinful layman to crave thy name?”",
+    "“‘Drink hael’, Holy Clerk of Copmanhurst!” answered the warrior, and did his host reason in a similar brimmer."
+   ],
+   "mentions": [
+    "Saxon",
+    "Sir Knight"
    ]
   },
   {
@@ -714,6 +980,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "So saying, he took off his cup with much gravity, at the same time shaking his head at the intemperance of the Scottish harper.",
+    "High deeds achieved of knightly fame, From Palestine the champion came; The cross upon his shoulders borne, Battle and blast had dimm’d and torn.",
+    "Your knight for his lady pricks forth in career, And is brought home at even-song prick’d through with a spear; I confess him in haste—for his lady desires No comfort on earth save the Barefooted Friar’s."
+   ],
+   "mentions": [
+    "Saxon",
+    "Sir Clerk",
+    "Sir Knight"
    ]
   },
   {
@@ -727,6 +1004,48 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3167,
+   "passages": [
+    "The noble Saxon had returned from the banquet, as we have seen, in no very placid humour, and wanted but a pretext for wreaking his anger upon some one.",
+    "The travellers, however, used such speed as to reach the convent of St Withold’s before the apprehended evil took place.",
+    "The opinions which she felt strongly, she avowed boldly; and Cedric, who could not free himself from his habitual deference to her opinions, felt totally at a loss how to enforce his authority of guardian."
+   ],
+   "mentions": [
+    "Elgitha",
+    "Gurth",
+    "Ivanhoe",
+    "Jester",
+    "John",
+    "Lady Rowena",
+    "Oswald",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Wilfred",
+    "Wamba"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2860,
+   "passages": [
+    "The noble and solemn air with which Rebecca made this appeal, gave it double weight with the fair Saxon.",
+    "“Gurth!” answered Wamba, with the same caution, and the swineherd immediately stood before him.",
+    "“Our heads are in the lion’s mouth,” said Wamba, in a whisper to Gurth, “get them out how we can.”"
+   ],
+   "mentions": [
+    "Fangs",
+    "Gurth",
+    "Jester",
+    "Jew",
+    "Lady Rowena",
+    "Locksley",
+    "Oswald",
+    "Rebecca",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -761,6 +1080,27 @@
      "from": 21,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2649,
+   "passages": [
+    "Devotion borrows Music’s tone, And Music took Devotion’s wing; And, like the bird that hails the sun, They soar to heaven, and soaring sing.",
+    "“His name,” said the hermit—“his name is Sir Anthony of Scrabelstone—as if I would drink with a man, and did not know his name!”",
+    "“Amen!” answered the Jester; “a broadcloth penitent should have a sackcloth confessor, and your frock may absolve my motley doublet into the bargain.”"
+   ],
+   "mentions": [
+    "Gurth",
+    "Jester",
+    "Lady Rowena",
+    "Locksley",
+    "Miller",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Clerk",
+    "Sir Knight",
+    "Sir Sluggard",
+    "Wamba"
    ]
   },
   {
@@ -799,6 +1139,25 @@
      "from": 22,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3366,
+   "passages": [
+    "“Or the leader of a Free Company,” answered the Templar, “from dreading at the hands of a comrade and friend, the injustice he does to all mankind.”",
+    "The prisoners were compelled by their guards to alight, and were conducted to an apartment where a hasty repast was offered them, of which none but Athelstane felt any inclination to partake.",
+    "It was in this hall that Harold returned the magnanimous answer to the ambassador of his rebel brother."
+   ],
+   "mentions": [
+    "De Bracy",
+    "Elgitha",
+    "Jew",
+    "Jewess",
+    "Knight Templar",
+    "Lady Rowena",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Sir Templar"
    ]
   },
   {
@@ -812,6 +1171,23 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3509,
+   "passages": [
+    "The Jew remained, without altering his position, for nearly three hours, at the expiry of which steps were heard on the dungeon stair.",
+    "“In these very scales shalt thou weigh me out,” said the relentless Baron, “a thousand silver pounds, after the just measure and weight of the Tower of London.”",
+    "The Jew then looked at the glowing furnace, over which he was presently to be stretched, and seeing no chance of his tormentor’s relenting, his resolution gave way."
+   ],
+   "mentions": [
+    "Brian",
+    "Father Abraham",
+    "Israelite",
+    "Jew",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Zion"
    ]
   },
   {
@@ -832,6 +1208,25 @@
      "from": 24,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3096,
+   "passages": [
+    "The interval had not entirely been bestowed in holding council with his confederates, for De Bracy had found leisure to decorate his person with all the foppery of the times.",
+    "“Wilfred here?” said Rowena, in disdain; “that is as true as that Front-de-Bœuf is his rival.”",
+    "“Cedric’s fate also depends upon thy determination,” said De Bracy; “and I leave thee to form it.”"
+   ],
+   "mentions": [
+    "De Bracy",
+    "Ivanhoe",
+    "Jew",
+    "John",
+    "Lady Rowena",
+    "Maurice de Bracy",
+    "Norman",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Sir Wilfred"
    ]
   },
   {
@@ -847,6 +1242,25 @@
      "from": 25,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4453,
+   "passages": [
+    "Such usage shalt thou have as was once thought good enough for a noble Saxon maiden.",
+    "“Darest thou appeal to it,” said Rebecca, “on an occasion like the present?”",
+    "“Peace, if thou wilt,” answered Rebecca—“Peace—but with this space between.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Father Abraham",
+    "Jew",
+    "Jewess",
+    "Lady Rowena",
+    "Norman",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Knight",
+    "Zion"
    ]
   },
   {
@@ -860,6 +1274,33 @@
      "from": 26,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3065,
+   "passages": [
+    "When the Templar reached the hall of the castle, he found De Bracy already there.",
+    "“Enough, and too much,” said De Bracy; “I should only be ashamed to couch lance against them.”",
+    "He then gave the letter to Gurth, who shook his head gruffly, and passed it to Wamba."
+   ],
+   "mentions": [
+    "Black Knight",
+    "Brian",
+    "Dame Urfried",
+    "De Bracy",
+    "Gurth",
+    "Jester",
+    "Jew",
+    "Jewess",
+    "Lady Rowena",
+    "Locksley",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Clerk",
+    "Sir Knight",
+    "Sir Templar",
+    "Wamba",
+    "Witless"
    ]
   },
   {
@@ -887,6 +1328,29 @@
      "from": 27,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2526,
+   "passages": [
+    "“Ay, right,” answered Front-de-Bœuf; “and canst thou tell me, holy father, the number of those banditti?”",
+    "“Enter freely,” answered Cedric to the supposed friar; “with what intent art thou come hither?”",
+    "“Farewell, noble Cedric,” said Athelstane; “remember it is the true part of a friar to accept refreshment, if you are offered any.”"
+   ],
+   "mentions": [
+    "Dame Urfried",
+    "De Bracy",
+    "Fangs",
+    "Gurth",
+    "Ivanhoe",
+    "Jester",
+    "Jewess",
+    "Lady Rowena",
+    "Norman",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saint Dunstan",
+    "Saxon",
+    "Wamba",
+    "Witless"
    ]
   },
   {
@@ -939,6 +1403,30 @@
      "from": 28,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 6691,
+   "passages": [
+    "“Thou the daughter of Torquil Wolfganger!” said Cedric, receding as he spoke; “thou—thou—the daughter of that noble Saxon, my father’s friend and companion in arms!”",
+    "“Not a jot I,” answered Cedric, “save on my breviary; and then I know the characters, because I have the holy service by heart, praised be Our Lady and St Withold!”",
+    "“Nor to the Jew Isaac’s daughter,” said the Templar, who had now joined them."
+   ],
+   "mentions": [
+    "Brian",
+    "Dame Urfried",
+    "De Bracy",
+    "Jester",
+    "Jew",
+    "John",
+    "Knight Templar",
+    "Lady Rowena",
+    "Maurice de Bracy",
+    "Norman",
+    "Philip de Malvoisin",
+    "Prior Aymer",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Wamba"
    ]
   },
   {
@@ -959,6 +1447,64 @@
      "from": 20,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 5156,
+   "passages": [
+    "“Nay, let them place him in my litter,” said Rebecca; “I will mount one of the palfreys.”",
+    "“Noble damsel,”—again the Knight of Ivanhoe began; and again Rebecca hastened to interrupt him.",
+    "“Speak not of that,” said Rebecca, blushing deeply; “I see how easy it is for the tongue to betray what the heart would gladly conceal.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Dame Urfried",
+    "De Bracy",
+    "Father Abraham",
+    "Gurth",
+    "Israelite",
+    "Ivanhoe",
+    "Jester",
+    "Jew",
+    "Jewess",
+    "John",
+    "Knight Templar",
+    "Lady Rowena",
+    "Norman",
+    "Oswald",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Rotherwood",
+    "Saxon",
+    "Sir Knight",
+    "Sir Wilfred",
+    "Ulrica",
+    "Wamba"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 4172,
+   "passages": [
+    "“Fret not thyself, noble knight,” answered Rebecca, “the sounds have ceased of a sudden—it may be they join not battle.”",
+    "“A knight, clad in sable armour, is the most conspicuous,” said the Jewess; “he alone is armed from head to heel, and seems to assume the direction of all around him.”",
+    "“Think not of that,” said Ivanhoe; “this is no time for such thoughts—Who yield?—who push their way?”"
+   ],
+   "mentions": [
+    "Black Knight",
+    "Dame Urfried",
+    "De Bracy",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "John",
+    "Lady Rowena",
+    "Norman",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Sir Knight",
+    "Sir Wilfred",
+    "Zion"
    ]
   },
   {
@@ -972,6 +1518,25 @@
      "from": 28,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3365,
+   "passages": [
+    "“Where is Front-de-Bœuf?” said the latter, who had superintended the defence of the fortress on the other side; “men say he hath been slain.”",
+    "“To the walls!” answered the Templar; and they both ascended the battlements to do all that skill could dictate, and manhood accomplish, in defence of the place.",
+    "So saying, she left the apartment; and Front-de-Bœuf could hear the crash of the ponderous key, as she locked and double-locked the door behind her, thus cutting off the most slender chance of escape."
+   ],
+   "mentions": [
+    "Brian",
+    "De Bracy",
+    "Jerusalem",
+    "Jew",
+    "John",
+    "Maurice de Bracy",
+    "Reginald Front-de-Bœuf",
+    "Saxon",
+    "Sir Templar",
+    "Ulrica",
+    "Zion"
    ]
   },
   {
@@ -985,6 +1550,38 @@
      "from": 21,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 5246,
+   "passages": [
+    "“Yet, bethink thee, noble Saxon,” said the knight, “thou hast neither hauberk, nor corslet, nor aught but that light helmet, target, and sword.”",
+    "“Ascend yonder winding stair,” said De Bracy; “it leads to his apartment—Wilt thou not accept my guidance?” he added, in a submissive voice.",
+    "“By the soul of Saint Edward,” he said, “I will rescue her from yonder over-proud knight, and he shall die by my hand!”"
+   ],
+   "mentions": [
+    "Black Knight",
+    "Brian",
+    "De Bracy",
+    "Edward",
+    "Gurth",
+    "Ivanhoe",
+    "Jester",
+    "Jew",
+    "Jewess",
+    "Lady Rowena",
+    "Locksley",
+    "Maurice de Bracy",
+    "Norman",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Clerk",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Wilfred",
+    "Ulrica",
+    "Wamba",
+    "Zion"
    ]
   },
   {
@@ -1012,6 +1609,38 @@
      "from": 28,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 5326,
+   "passages": [
+    "He assigned to the Black Knight a seat at his right hand, and to Cedric a place upon his left.",
+    "“He threatens safely who threatens a prisoner,” said De Bracy; “but when had a Saxon any touch of courtesy?”",
+    "“Nay, we will have no profanation, mad Priest,” said Locksley; “let us rather hear where you found this prisoner of thine.”"
+   ],
+   "mentions": [
+    "Black Champion",
+    "Black Knight",
+    "De Bracy",
+    "Fangs",
+    "Father Abraham",
+    "Gurth",
+    "Ivanhoe",
+    "Jester",
+    "Jew",
+    "Lady Rowena",
+    "Locksley",
+    "Maurice de Bracy",
+    "Miller",
+    "Norman",
+    "Prior Aymer",
+    "Reginald Front-de-Bœuf",
+    "Rotherwood",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Clerk",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Priest",
+    "Wamba"
    ]
   },
   {
@@ -1046,6 +1675,27 @@
      "from": 34,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 5012,
+   "passages": [
+    "“Holy Father,” said the chief Outlaw, “it grieves me to think that you have met with such usage from any of my followers, as calls for your fatherly reprehension.”",
+    "“He shall grant thee whatever thou dost list, Isaac,” said the Captain; “and thou shalt lay down the redemption money for Prior Aymer as well as for thyself.”",
+    "“Do not thou interrupt me with thine ill-timed avarice,” said the Outlaw, “and I will deal with him in thy behalf.”"
+   ],
+   "mentions": [
+    "Black Knight",
+    "Brian",
+    "Father Aymer",
+    "Hubert",
+    "Israelite",
+    "Jew",
+    "Locksley",
+    "Prior Aymer",
+    "Rebecca",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Priest",
+    "York"
    ]
   },
   {
@@ -1094,6 +1744,27 @@
      "from": 35,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3208,
+   "passages": [
+    "“The unprincipled marauders,” he said—“were I ever to become monarch of England, I would hang such transgressors over the drawbridges of their own castles.”",
+    "Prince John turned pale, tottered, and caught at the back of an oaken bench to support himself—much like to a man who receives an arrow in his bosom.",
+    "“Ye have sufficient ruffians of your own,” said De Bracy; “not one of mine shall budge on such an errand.”"
+   ],
+   "mentions": [
+    "Brian",
+    "De Bracy",
+    "Israelite",
+    "Jew",
+    "John",
+    "King Richard",
+    "Maurice de Bracy",
+    "Reginald Front-de-Bœuf",
+    "Richard Cœur-de-Lion",
+    "Saxon",
+    "Sir Knight",
+    "Waldemar Fitzurse",
+    "York"
    ]
   },
   {
@@ -1175,6 +1846,23 @@
      "from": 36,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4883,
+   "passages": [
+    "“I know it well,” said Nathan; “but wottest thou that Lucas de Beaumanoir, the chief of their Order, and whom they term Grand Master, is now himself at Templestowe?”",
+    "“It is but true,” answered Conrade Mont-Fitchet; “it is but too true; and the irregularities of our brethren in England are even more gross than those in France.”",
+    "“Back, dog!” said the Grand Master; “I touch not misbelievers, save with the sword.—Conrade, take thou the letter from the Jew, and give it to me.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Israel",
+    "Jew",
+    "Outlaw",
+    "Prior Aymer",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "York",
+    "Zion"
    ]
   },
   {
@@ -1188,6 +1876,29 @@
      "from": 25,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3112,
+   "passages": [
+    "“Surely, most reverend father,” answered the Preceptor, “I have not risen to this office in the Order, being ignorant of one of its most important prohibitions.”",
+    "It was not long ere he found him, foaming with indignation at a repulse he had anew sustained from the fair Jewess.",
+    "“Thou speakest the truth, Malvoisin,” said Brian de Bois-Guilbert, after a moment’s reflection."
+   ],
+   "mentions": [
+    "Brian",
+    "Chief",
+    "Conrade Mont-Fitchet",
+    "Father Abraham",
+    "Grand",
+    "Jew",
+    "Jewess",
+    "Lucas Beaumanoir",
+    "Order",
+    "Philip Malvoisin",
+    "Philip de Malvoisin",
+    "Preceptor",
+    "Rebecca",
+    "Reginald Front-de-Bœuf",
+    "York"
    ]
   },
   {
@@ -1217,6 +1928,31 @@
      "from": 38,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 5097,
+   "passages": [
+    "Behind them, but still upon the dais or elevated portion of the hall, stood the esquires of the Order, in white dresses of an inferior quality.",
+    "Bois-Guilbert turned his head towards the Grand Master when thus addressed, and remained silent.",
+    "But Higg, the son of Snell, felt most deeply the effect produced by the sight of the countenance of his benefactress."
+   ],
+   "mentions": [
+    "Brian",
+    "Conrade Mont-Fitchet",
+    "De Bois-Guilbert",
+    "Grand",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "Knight Templar",
+    "Lucas Beaumanoir",
+    "Nathan",
+    "Order",
+    "Preceptor",
+    "Preceptory",
+    "Rebecca",
+    "Saint Bernard",
+    "Saxon",
+    "York"
    ]
   },
   {
@@ -1244,6 +1980,30 @@
      "from": 39,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3507,
+   "passages": [
+    "“Let our chaplain,” said Beaumanoir, “stand forth, and tell this obstinate infidel—”",
+    "“We may not extend it,” answered the Grand Master; “the field must be foughten in our own presence, and divers weighty causes call us on the fourth day from hence.”",
+    "“Yet read the scroll,” said the Rabbi; “peradventure it may be that we may yet find out a way of deliverance.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Brother Albert",
+    "Grand",
+    "Israel",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "Lucas Beaumanoir",
+    "Order",
+    "Preceptor",
+    "Preceptory",
+    "Rebecca",
+    "Reverend Father",
+    "Sir Wilfred",
+    "York",
+    "Zion"
    ]
   },
   {
@@ -1264,6 +2024,32 @@
      "from": 39,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 4770,
+   "passages": [
+    "It was in the twilight of the day when her trial, if it could be called such, had taken place, that a low knock was heard at the door of Rebecca’s prison-chamber.",
+    "That scroll which warned thee to demand a champion, from whom couldst thou think it came, if not from Bois-Guilbert?",
+    "“None whatever,” said Malvoisin; “no more than the armed image of Saint George when it makes part of a procession.”"
+   ],
+   "mentions": [
+    "Brian",
+    "Brother Albert",
+    "Conrade Mont-Fitchet",
+    "Grand",
+    "Israel",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "John",
+    "Lucas Beaumanoir",
+    "Order",
+    "Preceptor",
+    "Preceptory",
+    "Queen Mother",
+    "Rebecca",
+    "Richard Cœur-de-Lion",
+    "Sir Knight",
+    "Zion"
    ]
   },
   {
@@ -1298,6 +2084,38 @@
      "from": 41,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 6698,
+   "passages": [
+    "So saying, he took an affectionate farewell of Ivanhoe, who expressed an anxious desire to attend upon his deliverer.",
+    "“You hold our friends for robbers, then?” said the Knight of the Fetterlock.",
+    "“Come, valiant sir,” said Wamba, “I must be your armourer as well as your equerry—I have dismounted you, and now I will unhelm you.”"
+   ],
+   "mentions": [
+    "Black Champion",
+    "Black Knight",
+    "Edward",
+    "Gurth",
+    "Ivanhoe",
+    "Jester",
+    "Jew",
+    "John",
+    "King Richard",
+    "Locksley",
+    "Norman",
+    "Outlaw",
+    "Prior Aymer",
+    "Robin Hood",
+    "Saint Dunstan",
+    "Saint Nicholas",
+    "Saxon",
+    "Sir Clerk",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Priest",
+    "Sir Wilfred",
+    "Waldemar Fitzurse",
+    "Wamba"
    ]
   },
   {
@@ -1311,6 +2129,30 @@
      "from": 41,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3485,
+   "passages": [
+    "As the flagon went round, the rough foresters soon lost their awe for the presence of Majesty.",
+    "“It must be by your management then, gallant yeoman,” said Ivanhoe; “for each hint I have essayed to give him serves only to induce him to prolong it.”",
+    "One sent forth the praises of Athelstane in a doleful panegyric; another, in a Saxon genealogical poem, rehearsed the uncouth and harsh names of his noble ancestry."
+   ],
+   "mentions": [
+    "Black Knight",
+    "Gurth",
+    "Ivanhoe",
+    "John",
+    "King John",
+    "Miller",
+    "Norman",
+    "Outlaw",
+    "Prior Aymer",
+    "Richard Cœur-de-Lion",
+    "Robin Hood",
+    "Saxon",
+    "Sir Friar",
+    "Sir Wilfred",
+    "Wamba",
+    "York"
    ]
   },
   {
@@ -1345,6 +2187,31 @@
      "from": 43,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 5106,
+   "passages": [
+    "When they entered, they found themselves in the presence of about twenty matrons and maidens of distinguished Saxon lineage.",
+    "He assured them of every accommodation, and was about to withdraw when the Black Knight took his hand.",
+    "They went, however, and I waited long for food—no wonder—the gouty Sacristan was even too busy with his own provender to mind mine."
+   ],
+   "mentions": [
+    "Black Knight",
+    "Father Abbot",
+    "Fetterlock",
+    "Gurth",
+    "Ivanhoe",
+    "Jew",
+    "King Richard",
+    "Lady Rowena",
+    "Monarch",
+    "Norman",
+    "Reginald Front-de-Bœuf",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Wilfred",
+    "Wamba"
    ]
   },
   {
@@ -1374,6 +2241,35 @@
      "from": 44,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 4552,
+   "passages": [
+    "Over these floated the sacred standard, called “Le Beau-seant”, which was the ensign, as its name was the battle-cry, of the Templars.",
+    "“By Saint Hubert,” said the Minstrel, “but it is a wondrous tale, and fit to be put in metre to the ancient tune, ‘Sorrow came to the old Friar.’”",
+    "“False villain! what meanest thou by thy hand on my rein?” said Sir Brian, angrily."
+   ],
+   "mentions": [
+    "Brian",
+    "Brother Albert",
+    "Conrade Mont-Fitchet",
+    "Grand",
+    "Hubert",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "Lucas Beaumanoir",
+    "Order",
+    "Preceptor",
+    "Preceptory",
+    "Rebecca",
+    "Rotherwood",
+    "Saint Dunstan",
+    "Saxon",
+    "Sir Friar",
+    "Sir Knight",
+    "Sir Wilfred",
+    "York",
+    "Zion"
    ]
   },
   {
@@ -1403,6 +2299,49 @@
      "from": 45,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 4320,
+   "passages": [
+    "A Knight stepped forward from the King’s attendants, and, laying his hand on the shoulder of Albert de Malvoisin, said, “I arrest thee of High Treason.”",
+    "“And what news from York, brave Earl?” said Ivanhoe; “will the rebels bide us there?”",
+    "“Nothing,” said Rebecca, calmly, “unless you will transmit to him my grateful farewell.”"
+   ],
+   "mentions": [
+    "Black Knight",
+    "Brother Albert",
+    "Conrade Mont-Fitchet",
+    "Edith",
+    "Edward",
+    "Elgitha",
+    "Father Abraham",
+    "Grand",
+    "Gurth",
+    "Israel",
+    "Ivanhoe",
+    "Jew",
+    "Jewess",
+    "John",
+    "King Richard",
+    "Lady Rowena",
+    "Lucas Beaumanoir",
+    "Maurice de Bracy",
+    "Nathan",
+    "Norman",
+    "Order",
+    "Philip de Malvoisin",
+    "Preceptor",
+    "Preceptory",
+    "Rabbi",
+    "Rebecca",
+    "Richard Plantagenet",
+    "Saxon",
+    "Sir Wilfred",
+    "Temple",
+    "Waldemar Fitzurse",
+    "Wamba",
+    "Wardour Manuscript",
+    "York",
+    "Zion"
    ]
   },
   {
@@ -1416,6 +2355,56 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 274,
+   "passages": [
+    "“Amongst the ruins of the church The midnight raven found a perch, A melancholy place; The ruthless Conqueror cast down, Woe worth the deed, that little town, To lengthen out his chase.”"
+   ],
+   "mentions": [
+    "Conqueror",
+    "John",
+    "King John",
+    "Norman",
+    "Saxon"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 358,
+   "passages": [
+    "The severe accuracy of some critics has objected to the complexion of the slaves of Brian de Bois-Guilbert, as being totally out of costume and propriety."
+   ],
+   "mentions": [
+    "Brian",
+    "John"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "The poets of the former race were called “Minstrels”, and their poems “Lays”: those of the latter were termed “Troubadours”, and their compositions called “sirventes”, and other names."
+   ],
+   "mentions": [
+    "Norman"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 327,
+   "passages": [
+    "One Norwegian long defended it by his single arm, and was at length pierced with a spear thrust through the planks of the bridge from a boat beneath."
+   ],
+   "mentions": [
+    "King Harold",
+    "Norwegian",
+    "York"
    ]
   },
   {
@@ -1466,6 +2455,66 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 2593,
+   "passages": [
+    "But, in fact, an instance of similar barbarity is to be found nearer home, and occurs in the annals of Queen Mary’s time, containing so many other examples of atrocity.",
+    "The Abbot answered, ‘Would you, my lord, that I should make a manifest lie for your pleasure?",
+    "The doom of the Regent and Council shows singularly the total interruption of justice at this calamitous period, even in the most clamant cases of oppression."
+   ],
+   "mentions": [
+    "John",
+    "Lord Earl",
+    "Prior Aymer"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 292,
+   "passages": [
+    "Those who think otherwise must suppose that the Goddess of “Armoirers”, like the Goddess of Arms, sprung into the world completely equipped in all the gaudy trappings of the department she presides over."
+   ],
+   "mentions": [
+    "Jerusalem"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 99,
+   "passages": [
+    "“Stern to inflict, and stubborn to endure, Who smiled in death.”"
+   ],
+   "mentions": [
+    "Ulrica"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 151,
+   "passages": [
+    "The King stood forth like a true man, and received a blow which staggered him."
+   ],
+   "mentions": [
+    "Richard Cœur-de-Lion"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 218,
+   "passages": [
+    "Hence the fighting parson in the old play of Sir John Oldcastle, and the famous friar of Robin Hood’s band."
+   ],
+   "mentions": [
+    "John",
+    "Robin Hood"
    ]
   },
   {
@@ -1486,6 +2535,18 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 2006,
+   "passages": [
+    "Such is the general architecture of that very early period when the Northmen swept the seas, and brought to their rude houses, such as I have described them, the plunder of polished nations.",
+    "The Conqueror bestowed it on William de Warren, with all its privileges and jurisdiction, which are said to have extended over twenty-eight towns.",
+    "Mr. King imagines this a Saxon castle of the first ages of the Heptarchy."
+   ],
+   "mentions": [
+    "Conqueror",
+    "King Harold",
+    "Norman",
+    "Saxon"
    ]
   }
  ]

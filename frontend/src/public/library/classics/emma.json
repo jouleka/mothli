@@ -1,7 +1,7 @@
 {
  "slug": "emma",
  "rank": 71,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 158,
  "title": "Emma",
  "author": "Jane Austen",
@@ -123,6 +123,12 @@
      "from": 1,
      "from_label": "Volume I, Chapter I"
     }
+   ],
+   "words": 3275,
+   "passages": [
+    "Sorrow came—a gentle sorrow—but not at all in the shape of any disagreeable consciousness.—Miss Taylor married.",
+    "He had returned to a late dinner, after some days’ absence, and now walked up to Hartfield to say that all were well in Brunswick Square.",
+    "“It is impossible that Emma should not miss such a companion,” said Mr. Knightley."
    ]
   },
   {
@@ -180,6 +186,20 @@
      "from": 2,
      "from_label": "Volume I, Chapter II"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "Mr. Weston was a native of Highbury, and born of a respectable family, which for the last two or three generations had been rising into gentility and property.",
+    "He saw his son every year in London, and was proud of him; and his fond report of him as a very fine young man had made Highbury feel a sort of pride in him too.",
+    "There was no recovering Miss Taylor—nor much likelihood of ceasing to pity her; but a few weeks brought some alleviation to Mr. Woodhouse."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Highbury",
+    "Miss Taylor",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
    ]
   },
   {
@@ -207,6 +227,23 @@
      "from": 3,
      "from_label": "Volume I, Chapter III"
     }
+   ],
+   "words": 1845,
+   "passages": [
+    "Fortunately for him, Highbury, including Randalls in the same parish, and Donwell Abbey in the parish adjoining, the seat of Mr. Knightley, comprehended many such.",
+    "She had no visible friends but what had been acquired at Highbury, and was now just returned from a long visit in the country to some young ladies who had been at school there with her.",
+    "Upon such occasions poor Mr. Woodhouse’s feelings were in sad warfare."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Highbury",
+    "James",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
    ]
   },
   {
@@ -259,6 +296,110 @@
      "from": 4,
      "from_label": "Volume I, Chapter IV"
     }
+   ],
+   "words": 3494,
+   "passages": [
+    "She had been satisfied to hear and believe just what Mrs. Goddard chose to tell her; and looked no farther.",
+    "But sometimes of an evening, before we went to cards, he would read something aloud out of the Elegant Extracts, very entertaining.",
+    "“To be sure,” said Harriet, in a mortified voice, “he is not so genteel as real gentlemen.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Highbury",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mrs. Goddard",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Volume I, Chapter V",
+   "people": [],
+   "words": 1975,
+   "passages": [
+    "“I do not know what your opinion may be, Mrs. Weston,” said Mr. Knightley, “of this great intimacy between Emma and Harriet Smith, but I think it a bad thing.”",
+    "“There is hardly any desiring to refresh such a memory as that ,”—said Mr. Knightley, feelingly; and for a moment or two he had done.",
+    "“So do I,” said Mrs. Weston gently, “very much.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Miss Taylor",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Volume I, Chapter VI",
+   "people": [],
+   "words": 2729,
+   "passages": [
+    "“Did you ever have your likeness taken, Harriet?” said she: “did you ever sit for your picture?”",
+    "“No great variety of faces for you,” said Emma.",
+    "Every body who saw it was pleased, but Mr. Elton was in continual raptures, and defended it through every criticism."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Isabella",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Volume I, Chapter VII",
+   "people": [],
+   "words": 2378,
+   "passages": [
+    "“I had no notion that he liked me so very much,” said Harriet, contemplating the letter.",
+    "If you prefer Mr. Martin to every other person; if you think him the most agreeable man you have ever been in company with, why should you hesitate?",
+    "“I shall never be invited to Abbey-Mill again,” was said in rather a sorrowful tone."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Nash",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mrs. Goddard",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Volume I, Chapter VIII",
+   "people": [],
+   "words": 4272,
+   "passages": [
+    "He began speaking of Harriet, and speaking of her with more voluntary praise than Emma had ever heard before.",
+    "Robert Martin would never have proceeded so far, if he had not felt persuaded of her not being disinclined to him.",
+    "The possibility of the young man’s coming to Mrs. Goddard’s that morning, and meeting with Harriet and pleading his own cause, gave alarming ideas."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Nash",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Woodhouse",
+    "Mrs. Goddard",
+    "Robert Martin"
    ]
   },
   {
@@ -281,6 +422,49 @@
      "from": 6,
      "from_label": "Volume I, Chapter VI"
     }
+   ],
+   "words": 4699,
+   "passages": [
+    "He was so much displeased, that it was longer than usual before he came to Hartfield again; and when they did meet, his grave looks shewed that she was not forgiven.",
+    "You and Mr. Elton are by situation called together; you belong to one another by every circumstance of your respective homes.",
+    "Kitty, a fair but frozen maid, Kindled a flame I yet deplore, The hood-wink’d boy I called to aid, Though of his near approach afraid, So fatal to my suit before."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Miss Nash",
+    "Miss Smith",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Mrs. Goddard",
+    "Mrs. Weston",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Volume I, Chapter X",
+   "people": [],
+   "words": 2606,
+   "passages": [
+    "“Oh, what a sweet house!—How very beautiful!—There are the yellow curtains that Miss Nash admires so much.”",
+    "Heaven forbid! at least, that I should ever bore people half so much about all the Knightleys together, as she does about Jane Fairfax.",
+    "She was obliged to leave the door ajar as she found it; but she fully intended that Mr. Elton should close it."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Bates",
+    "Miss Nash",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton"
    ]
   },
   {
@@ -294,6 +478,23 @@
      "from": 11,
      "from_label": "Volume I, Chapter XI"
     }
+   ],
+   "words": 2117,
+   "passages": [
+    "She was quick in feeling the little injuries to Isabella, which Isabella never felt herself.",
+    "Mr. John Knightley here asked Emma quietly whether there were any doubts of the air of Randalls.",
+    "However, it was an exceeding good, pretty letter, and gave Mr. and Mrs. Weston a great deal of pleasure."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Henry",
+    "Isabella",
+    "Miss Taylor",
+    "Mr. Elton",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
    ]
   },
   {
@@ -328,6 +529,102 @@
      "from": 12,
      "from_label": "Volume I, Chapter XII"
     }
+   ],
+   "words": 3189,
+   "passages": [
+    "Mr. Knightley was to dine with them—rather against the inclination of Mr. Woodhouse, who did not like that any one should share with him in Isabella’s first day.",
+    "“You seem to me to have forgotten Mrs. and Miss Bates,” said Emma, “I have not heard one inquiry after them.”",
+    "You make the best of it—but after you have been a week at Hartfield, you are all of you different creatures; you do not look like the same."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Miss Bates",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Wingfield",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Perry",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Volume I, Chapter XIII",
+   "people": [],
+   "words": 2960,
+   "passages": [
+    "Emma called on her the next day, and found her doom already signed with regard to Randalls.",
+    "They arrived, the carriage turned, the step was let down, and Mr. Elton, spruce, black, and smiling, was with them instantly.",
+    "“Yes,” said John Knightley, “and I think we shall have a good deal of it.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Miss Smith",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Goddard",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Volume I, Chapter XIV",
+   "people": [],
+   "words": 2410,
+   "passages": [
+    "Some change of countenance was necessary for each gentleman as they walked into Mrs. Weston’s drawing-room;—Mr. Elton must compose his joyous looks, and Mr. John Knightley disperse his ill-humour.",
+    "“What a very great pleasure it will be to you! and Mrs. Weston is so anxious to be acquainted with him, that she must be almost as happy as yourself.”",
+    "Even if this family, the Braithwaites, are put off, I am still afraid that some excuse may be found for disappointing us."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Isabella",
+    "James",
+    "Miss Smith",
+    "Miss Taylor",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Churchill",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Volume I, Chapter XV",
+   "people": [],
+   "words": 3269,
+   "passages": [
+    "Mr. Weston was chatty and convivial, and no friend to early separations of any sort; but at last the drawing-room party did receive an augmentation.",
+    "She believed he had been drinking too much of Mr. Weston’s good wine, and felt sure that he would want to be talking nonsense.",
+    "It would be impossible to say what Emma felt, on hearing this—which of all her unpleasant sensations was uppermost."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "James",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Goddard",
+    "Mrs. Weston"
    ]
   },
   {
@@ -341,6 +638,63 @@
      "from": 16,
      "from_label": "Volume I, Chapter XVI"
     }
+   ],
+   "words": 1862,
+   "passages": [
+    "How she could have been so deceived!—He protested that he had never thought seriously of Harriet—never!",
+    "He must know that the Woodhouses had been settled for several generations at Hartfield, the younger branch of a very ancient family—and that the Eltons were nobody.",
+    "Oh! that I had been satisfied with persuading her not to accept young Martin."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Volume I, Chapter XVII",
+   "people": [],
+   "words": 1152,
+   "passages": [
+    "It did, however.—Her father was quite taken up with the surprize of so sudden a journey, and his fears that Mr. Elton might never get safely to the end of it, and saw nothing extraordinary in his language.",
+    "Mr. Woodhouse talked over his alarms, and Emma was in spirits to persuade them away with all her usual promptitude.",
+    "Where the wound had been given, there must the cure be found if anywhere; and Emma felt that, till she saw her in the way of cure, there could be no true peace for herself."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Woodhouse",
+    "Mrs. Goddard"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Volume I, Chapter XVIII",
+   "people": [],
+   "words": 2526,
+   "passages": [
+    "“The Churchills are very likely in fault,” said Mr. Knightley, coolly; “but I dare say he might come if he would.”",
+    "We ought to be acquainted with Enscombe, and with Mrs. Churchill’s temper, before we pretend to decide upon what her nephew can do.",
+    "It is on her account that attention to Randalls is doubly due, and she must doubly feel the omission."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Highbury",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mrs. Churchill",
+    "Mrs. Weston"
    ]
   },
   {
@@ -391,6 +745,50 @@
      "from": 19,
      "from_label": "Volume II, Chapter I"
     }
+   ],
+   "words": 2992,
+   "passages": [
+    "There was intimacy between them, and Mr. Cole had heard from Mr. Elton since his going away.",
+    "But it is very remarkable that she should always hear Jane better than she does me.",
+    "The expense shall not be thought of; and though he is so liberal, and so fond of Jane that I dare say he would not mean to charge any thing for attendance, we could not suffer it to be so, you know."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Campbell"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Volume II, Chapter II",
+   "people": [],
+   "words": 2357,
+   "passages": [
+    "Jane Fairfax was an orphan, the only child of Mrs. Bates’s youngest daughter.",
+    "With regard to her not accompanying them to Ireland, her account to her aunt contained nothing but truth, though there might be some truths not told.",
+    "If any thing could be more, where all was most, she was more reserved on the subject of Weymouth and the Dixons than any thing."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Campbell",
+    "Mr. Dixon",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mrs. Bates",
+    "Mrs. Campbell"
    ]
   },
   {
@@ -404,6 +802,34 @@
      "from": 21,
      "from_label": "Volume II, Chapter III"
     }
+   ],
+   "words": 3848,
+   "passages": [
+    "“I am happy you approved,” said Emma, smiling; “but I hope I am not often deficient in what is due to guests at Hartfield.”",
+    "He is the very best young man—But, my dear Jane, if you remember, I told you yesterday he was precisely the height of Mr. Perry.",
+    "“My dear, you said that Miss Campbell would not allow him to be plain, and that you yourself—”"
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Campbell",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Dixon",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Cole",
+    "Mrs. Goddard",
+    "Mrs. Perry",
+    "Robert Martin"
    ]
   },
   {
@@ -438,6 +864,25 @@
      "from": 22,
      "from_label": "Volume II, Chapter IV"
     }
+   ],
+   "words": 1620,
+   "passages": [
+    "He came back gay and self-satisfied, eager and busy, caring nothing for Miss Woodhouse, and defying Miss Smith.",
+    "As to connexion, there Emma was perfectly easy; persuaded, that after all his own vaunted claims and disdain of Harriet, he had done nothing.",
+    "And now, poor girl! she was considerably worse from this reappearance of Mr. Elton."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Miss Hawkins",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mrs. Cole",
+    "Mrs. Goddard",
+    "Robert Martin"
    ]
   },
   {
@@ -458,6 +903,86 @@
      "from": 23,
      "from_label": "Volume II, Chapter V"
     }
+   ],
+   "words": 3273,
+   "passages": [
+    "She went on herself, to give that portion of time to an old servant who was married, and settled in Donwell.",
+    "The worn-out past was sunk in the freshness of what was coming; and in the rapidity of half a moment’s thought, she hoped Mr. Elton would now be talked of no more.",
+    "He did not advance a word of praise beyond what she knew to be thoroughly deserved by Mrs. Weston; but, undoubtedly he could know very little of the matter."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "James",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Goddard",
+    "Mrs. Weston",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Volume II, Chapter VI",
+   "people": [],
+   "words": 2963,
+   "passages": [
+    "He came with Mrs. Weston, to whom and to Highbury he seemed to take very cordially.",
+    "Emma would not agree to this, and began a warm defence of Miss Fairfax’s complexion.",
+    "When the gloves were bought, and they had quitted the shop again, “Did you ever hear the young lady we were speaking of, play?” said Frank Churchill."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Highbury",
+    "Miss Campbell",
+    "Miss Woodhouse",
+    "Mr. Dixon",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Campbell",
+    "Mrs. Dixon",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Volume II, Chapter VII",
+   "people": [],
+   "words": 2317,
+   "passages": [
+    "With the exception of this little blot, Emma found that his visit hitherto had given her friend only good ideas of him.",
+    "They had been speaking of it as they walked about Highbury the day before, and Frank Churchill had most earnestly lamented her absence.",
+    "“And no great harm if it does,” said Mr. Woodhouse."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "James",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Cole",
+    "Mrs. Goddard",
+    "Mrs. Weston"
    ]
   },
   {
@@ -471,6 +996,38 @@
      "from": 26,
      "from_label": "Volume II, Chapter VIII"
     }
+   ],
+   "words": 6397,
+   "passages": [
+    "The first remote sound to which she felt herself obliged to attend, was the name of Jane Fairfax.",
+    "At first, while I supposed you satisfied that Colonel Campbell was the giver, I saw it only as paternal kindness, and thought it the most natural thing in the world.",
+    "“Well,” said Mrs. Weston, laughing, “perhaps the greatest good he could do them, would be to give Jane such a respectable home.”"
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "Highbury",
+    "Isabella",
+    "James",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Dixon",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Churchill",
+    "Mrs. Cole",
+    "Mrs. Dixon",
+    "Mrs. Goddard",
+    "Mrs. Weston"
    ]
   },
   {
@@ -507,6 +1064,33 @@
      "from": 27,
      "from_label": "Volume II, Chapter IX"
     }
+   ],
+   "words": 3144,
+   "passages": [
+    "She must have delighted the Coles—worthy people, who deserved to be made happy!—And left a name behind her that would not soon die away.",
+    "“And while Mrs. Weston pays her visit, I may be allowed, I hope,” said Frank Churchill, “to join your party and wait for her at Hartfield—if you are going home.”",
+    "Only three of us.—besides dear Jane at present—and she really eats nothing—makes such a shocking breakfast, you would be quite frightened if you saw it."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Nash",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Goddard",
+    "Mrs. Weston",
+    "Robert Martin"
    ]
   },
   {
@@ -520,6 +1104,28 @@
      "from": 28,
      "from_label": "Volume II, Chapter X"
     }
+   ],
+   "words": 1983,
+   "passages": [
+    "“What!” said Mrs. Weston, “have not you finished it yet? you would not earn a very good livelihood as a working silversmith at this rate.”",
+    "Very thoughtful of Colonel Campbell, was not it?—He knew Miss Fairfax could have no music here.",
+    "“Yes,” said Jane, “we heard his kind offers, we heard every thing.”"
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mrs. Bates",
+    "Mrs. Cole",
+    "Mrs. Hodges",
+    "Mrs. Weston",
+    "William Larkins"
    ]
   },
   {
@@ -540,6 +1146,80 @@
      "from": 29,
      "from_label": "Volume II, Chapter XI"
     }
+   ],
+   "words": 3219,
+   "passages": [
+    "Somebody said that Miss Gilbert was expected at her brother’s, and must be invited with the rest.",
+    "Do not you remember what Mr. Perry said, so many years ago, when I had the measles?",
+    "“Well—if you please,” said Mrs. Weston rather hesitating, “if you think she will be of any use.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "James",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Volume II, Chapter XII",
+   "people": [],
+   "words": 2113,
+   "passages": [
+    "This Emma felt was aimed at her; and it made her quite angry.",
+    "He thought principally of Mrs. Churchill’s illness, and wanted to know how she was treated; and as for the ball, it was shocking to have dear Emma disappointed; but they would all be safer at home.",
+    "It was some days before she saw Jane Fairfax, to judge of her honest regret in this woeful change; but when they did meet, her composure was odious."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Churchill",
+    "Mrs. Weston",
+    "William Larkins"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Volume II, Chapter XIII",
+   "people": [],
+   "words": 1934,
+   "passages": [
+    "Could he have thought himself encouraged, his looks and language at parting would have been different.—Still, however, I must be on my guard.",
+    "His recollection of Harriet, and the words which clothed it, the “beautiful little friend,” suggested to her the idea of Harriet’s succeeding her in his affections.",
+    "Dear Harriet!—I would not change you for the clearest-headed, longest-sighted, best-judging female breathing."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Weston",
+    "Mrs. Churchill",
+    "Mrs. Weston"
    ]
   },
   {
@@ -595,6 +1275,90 @@
      "from": 32,
      "from_label": "Volume II, Chapter XIV"
     }
+   ],
+   "words": 3770,
+   "passages": [
+    "“I dare say,” returned Harriet, sighing again, “I dare say she was very much attached to him.”",
+    "Many a time has Selina said, when she has been going to Bristol, ‘I really cannot get this girl to move from the house.",
+    "And the same may be said of Mrs. Jeffereys—Clara Partridge, that was—and of the two Milmans, now Mrs. Bird and Mrs. James Cooper; and of more than I can enumerate."
+   ],
+   "mentions": [
+    "Bristol",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "James",
+    "Miss Hawkins",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Volume II, Chapter XV",
+   "people": [],
+   "words": 2908,
+   "passages": [
+    "Such as Mrs. Elton appeared to her on this second interview, such she appeared whenever they met again,—self-important, presuming, familiar, ignorant, and ill-bred.",
+    "She heard of her walking with the Eltons, sitting with the Eltons, spending a day with the Eltons!",
+    "He stopped.—Emma felt her foot pressed by Mrs. Weston, and did not herself know what to think."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Hawkins",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Dixon",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Suckling",
+    "Mrs. Campbell",
+    "Mrs. Dixon",
+    "Mrs. Elton",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Volume II, Chapter XVI",
+   "people": [],
+   "words": 3051,
+   "passages": [
+    "He had said that Jane Fairfax received attentions from Mrs. Elton which nobody else paid her.",
+    "By this time, the walk in the rain had reached Mrs. Elton, and her remonstrances now opened upon Jane.",
+    "Jane looked as if she did not mean to be conquered; but instead of answering, she began speaking again to Mr. John Knightley."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Elton",
+    "Mrs. Goddard",
+    "Mrs. Perry",
+    "Mrs. Weston"
    ]
   },
   {
@@ -608,6 +1372,26 @@
      "from": 35,
      "from_label": "Volume II, Chapter XVII"
     }
+   ],
+   "words": 2189,
+   "passages": [
+    "“But I have never fixed on June or any other month—merely looked forward to the summer in general.”",
+    "But this good old Mr. Woodhouse, I wish you had heard his gallant speeches to me at dinner.",
+    "“Read it, read it,” said he, “it will give you pleasure; only a few lines—will not take you long; read it to Emma.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Jane Fairfax",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Suckling",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Campbell",
+    "Mrs. Elton",
+    "Mrs. Partridge",
+    "Mrs. Weston",
+    "Selina"
    ]
   },
   {
@@ -628,6 +1412,51 @@
      "from": 36,
      "from_label": "Volume II, Chapter XVIII"
     }
+   ],
+   "words": 2782,
+   "passages": [
+    "“I hope I shall soon have the pleasure of introducing my son to you,” said Mr. Weston.",
+    "You cannot be ignorant, Mrs. Elton, of my connexion with the family, nor of the treatment I have met with; and, between ourselves, the whole blame of it is to be laid to her.",
+    "They came from Birmingham, which is not a place to promise much, you know, Mr. Weston."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Henry",
+    "Highbury",
+    "Isabella",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Suckling",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Churchill",
+    "Mrs. Elton",
+    "Mrs. Weston",
+    "Selina"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Volume III, Chapter I",
+   "people": [],
+   "words": 1264,
+   "passages": [
+    "It was not very long, though rather longer than Mr. Weston had foreseen, before she had the power of forming some opinion of Frank Churchill’s feelings.",
+    "That she was really ill was very certain; he had declared himself convinced of it, at Randalls.",
+    "One good thing was immediately brought to a certainty by this removal,—the ball at the Crown."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Henry",
+    "Highbury",
+    "James",
+    "Mr. Frank Churchill",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Churchill"
    ]
   },
   {
@@ -700,6 +1529,36 @@
      "from": 38,
      "from_label": "Volume III, Chapter II"
     }
+   ],
+   "words": 4318,
+   "passages": [
+    "Emma found that it was not Mr. Weston’s fault that the number of privy councillors was not yet larger.",
+    "“Oh! you have found us out at last, have you, in our seclusion?—I was this moment telling Jane, I thought you would begin to be impatient for tidings of us.”",
+    "He did not omit being sometimes directly before Miss Smith, or speaking to those who were close to her.—Emma saw it."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "George",
+    "Harriet",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Dixon",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Suckling",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Dixon",
+    "Mrs. Elton",
+    "Mrs. Stokes",
+    "Mrs. Weston",
+    "Selina",
+    "William Larkins"
    ]
   },
   {
@@ -713,6 +1572,73 @@
      "from": 39,
      "from_label": "Volume III, Chapter III"
     }
+   ],
+   "words": 1687,
+   "passages": [
+    "This little explanation with Mr. Knightley gave Emma considerable pleasure.",
+    "It was his idea to bring her to Hartfield: he had thought of no other place.",
+    "Poor Mr. Woodhouse trembled as he sat, and, as Emma had foreseen, would scarcely be satisfied without their promising never to go beyond the shrubbery again."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "Highbury",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Mrs. Goddard"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Volume III, Chapter IV",
+   "people": [],
+   "words": 2036,
+   "passages": [
+    "“Now,” said Harriet, “you must recollect.”",
+    "“My poor dear Harriet! and have you actually found happiness in treasuring up these things?”",
+    "After another short hesitation, “I hope it does not proceed from—I hope it is not in compliment to Mr. Elton?”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Volume III, Chapter V",
+   "people": [],
+   "words": 2925,
+   "passages": [
+    "In this state of schemes, and hopes, and connivance, June opened upon Hartfield.",
+    "Mrs. Perry was very anxious that he should have a carriage, and came to my mother in great spirits one morning because she thought she had prevailed.",
+    "He saw a short word prepared for Emma, and given to her with a look sly and demure."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Perry",
+    "Mrs. Weston"
    ]
   },
   {
@@ -733,6 +1659,58 @@
      "from": 42,
      "from_label": "Volume III, Chapter VI"
     }
+   ],
+   "words": 5012,
+   "passages": [
+    "“I hope you will bring Elton,” said he: “but I will not trouble you to give any other invitations.”",
+    "He wished to persuade Mr. Woodhouse, as well as Emma, to join the party; and he knew that to have any of them sitting down out of doors to eat would inevitably make him ill.",
+    "“Such a home, indeed! such an aunt!” said Emma, as she turned back into the hall again."
+   ],
+   "mentions": [
+    "Bristol",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bragge",
+    "Mrs. Churchill",
+    "Mrs. Cole",
+    "Mrs. Elton",
+    "Mrs. Hodges",
+    "Mrs. Weston",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Volume III, Chapter VII",
+   "people": [],
+   "words": 3271,
+   "passages": [
+    "Emma and Harriet went together; Miss Bates and her niece, with the Eltons; the gentlemen on horseback.",
+    "“I doubt its being very clever myself,” said Mr. Weston.",
+    "“Now, ma’am,” said Jane to her aunt, “shall we join Mrs. Elton?”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Weston"
    ]
   },
   {
@@ -746,6 +1724,158 @@
      "from": 44,
      "from_label": "Volume III, Chapter VIII"
     }
+   ],
+   "words": 2728,
+   "passages": [
+    "It was not unlikely, she thought, that she might see Mr. Knightley in her way; or, perhaps, he might come in while she were paying her visit.",
+    "Miss Woodhouse, how kind you are!—I suppose you have heard—and are come to give us joy.",
+    "Mr. Elton was called out of the room before tea, old John Abdy’s son wanted to speak with him."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mrs. Bates",
+    "Mrs. Bragge",
+    "Mrs. Campbell",
+    "Mrs. Churchill",
+    "Mrs. Cole",
+    "Mrs. Dixon",
+    "Mrs. Elton",
+    "Mrs. Suckling"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Volume III, Chapter IX",
+   "people": [],
+   "words": 2434,
+   "passages": [
+    "Dear Emma has been to call on Mrs. and Miss Bates, Mr. Knightley, as I told you before.",
+    "Mrs. Churchill, after being disliked at least twenty-five years, was now spoken of with compassionate allowances.",
+    "Emma, on reaching home, called the housekeeper directly, to an examination of her stores; and some arrowroot of very superior quality was speedily despatched to Miss Bates with a most friendly note."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Taylor",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mrs. Bates",
+    "Mrs. Churchill",
+    "Mrs. Cole",
+    "Mrs. Elton",
+    "Mrs. Perry",
+    "Mrs. Smallridge"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Volume III, Chapter X",
+   "people": [],
+   "words": 3080,
+   "passages": [
+    "“Now,”—said Emma, when they were fairly beyond the sweep gates,—“now Mr. Weston, do let me know what has happened.”",
+    "Mrs. Weston looked up, afraid to believe; but Emma’s countenance was as steady as her words.",
+    "“Ah!” thought Emma, “he would have done as much for Harriet.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Jane Fairfax",
+    "Mr. Frank Churchill",
+    "Mr. Weston",
+    "Mrs. Churchill",
+    "Mrs. Smallridge",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Volume III, Chapter XI",
+   "people": [],
+   "words": 4137,
+   "passages": [
+    "Her heart beat quick on hearing Harriet’s footstep and voice; so, she supposed, had poor Mrs. Weston felt when she was approaching Randalls.",
+    "Harriet, who was standing at some distance, and with face turned from her, did not immediately say any thing; and when she did speak, it was in a voice nearly as agitated as Emma’s.",
+    "The superior degree of confidence towards Harriet, which this one article marked, gave her severe pain."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Weston",
+    "Robert Martin"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Volume III, Chapter XII",
+   "people": [],
+   "words": 2937,
+   "passages": [
+    "She would not marry, even if she were asked by Mr. Knightley.",
+    "“I am afraid,” returned Emma, sighing, “that I must often have contributed to make her unhappy.”",
+    "It reminded her of their first forlorn tête-à-tête, on the evening of Mrs. Weston’s wedding-day; but Mr. Knightley had walked in then, soon after tea, and dissipated every melancholy fancy."
+   ],
+   "mentions": [
+    "Colonel Campbell",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Mr. Dixon",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Volume III, Chapter XIII",
+   "people": [],
+   "words": 3282,
+   "passages": [
+    "“I had a few lines on parish business from Mr. Weston this morning, and at the end of them he gave me a brief account of what had happened.”",
+    "“I have no doubt of their being happy together,” said Emma; “I believe them to be very mutually and very sincerely attached.”",
+    "She felt for Harriet, with pain and with contrition; but no flight of generosity run mad, opposing all that could be probable or reasonable, entered her brain."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Isabella",
+    "Jane Fairfax",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mrs. Goddard"
    ]
   },
   {
@@ -759,6 +1889,87 @@
      "from": 50,
      "from_label": "Volume III, Chapter XIV"
     }
+   ],
+   "words": 3582,
+   "passages": [
+    "She opened the packet; it was too surely so;—a note from Mrs. Weston to herself, ushered in the letter from Frank to Mrs. Weston.",
+    "While you considered me as having sinned against Emma Woodhouse, I could deserve nothing from either.",
+    "And here I can admit, that my manners to Miss W., in being unpleasant to Miss F., were highly blameable."
+   ],
+   "mentions": [
+    "Bristol",
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Volume III, Chapter XV",
+   "people": [],
+   "words": 2316,
+   "passages": [
+    "She thought so well of the letter, that when Mr. Knightley came again, she desired him to read it.",
+    "Emma knew that he was now getting to the Box Hill party, and grew uncomfortable.",
+    "Of their all removing to Donwell, Emma had already had her own passing thoughts."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Smallridge",
+    "Mrs. Weston",
+    "William Larkins"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Volume III, Chapter XVI",
+   "people": [],
+   "words": 3199,
+   "passages": [
+    "Emma could have wished Mrs. Elton elsewhere; but she was in a humour to have patience with every body; and as Mrs. Elton met her with unusual graciousness, she hoped the rencontre would do them no harm.",
+    "Emma would not have smiled for the world, and only said, “Is Mr. Elton gone on foot to Donwell?—He will have a hot walk.”",
+    "“Nothing can be actually settled yet, perhaps,” replied Emma, smiling—“but, excuse me, it must be thought of.”"
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Woodhouse",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Wingfield",
+    "Mr. Woodhouse",
+    "Mrs. Bates",
+    "Mrs. Bragge",
+    "Mrs. Campbell",
+    "Mrs. Elton",
+    "Mrs. Goddard",
+    "Mrs. Hodges",
+    "Mrs. Weston",
+    "William Larkins"
    ]
   },
   {
@@ -779,6 +1990,87 @@
      "from": 53,
      "from_label": "Volume III, Chapter XVII"
     }
+   ],
+   "words": 3080,
+   "passages": [
+    "She had been decided in wishing for a Miss Weston.",
+    "“John does not even mention your friend,” said Mr. Knightley.",
+    "She knew a family near Maple Grove who had tried it, and been obliged to separate before the end of the first quarter."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "George",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Bates",
+    "Miss Taylor",
+    "Mr. Cole",
+    "Mr. Elton",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Cole",
+    "Mrs. Elton",
+    "Mrs. Perry",
+    "Mrs. Weston"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Volume III, Chapter XVIII",
+   "people": [],
+   "words": 3613,
+   "passages": [
+    "“I am afraid,” said he, composing his features, “I am very much afraid, my dear Emma, that you will not smile when you hear it.”",
+    "He knew of no one but Mrs. Goddard to whom he could apply for information of her relations or friends.",
+    "“Perry!” said he to Emma, and trying, as he spoke, to catch Miss Fairfax’s eye."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Henry",
+    "James",
+    "Jane Fairfax",
+    "Miss Smith",
+    "Miss Woodhouse",
+    "Mr. Frank Churchill",
+    "Mr. Knightley",
+    "Mr. Perry",
+    "Mr. Weston",
+    "Mr. Woodhouse",
+    "Mrs. Goddard",
+    "Mrs. Weston",
+    "Robert Martin",
+    "William Larkins"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Volume III, Chapter XIX",
+   "people": [],
+   "words": 1176,
+   "passages": [
+    "She had no doubt of Harriet’s happiness with any good-tempered man; but with him, and in the home he offered, there would be the hope of more, of security, stability, and improvement.",
+    "But Mr. Woodhouse—how was Mr. Woodhouse to be induced to consent?—he, who had never yet alluded to their marriage but as a distant event.",
+    "The strength, resolution, and presence of mind of the Mr. Knightleys, commanded his fullest dependence."
+   ],
+   "mentions": [
+    "Emma Woodhouse",
+    "Harriet",
+    "Highbury",
+    "Isabella",
+    "Jane Fairfax",
+    "Miss Woodhouse",
+    "Mr. Elton",
+    "Mr. Knightley",
+    "Mr. Woodhouse",
+    "Mrs. Elton",
+    "Mrs. Weston",
+    "Robert Martin",
+    "Selina"
    ]
   }
  ]

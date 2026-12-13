@@ -1,9 +1,9 @@
 {
  "slug": "the-dryad",
  "rank": 303,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76442,
- "title": "The Dryad : $b a Novel",
+ "title": "The Dryad: a Novel",
  "author": "Justin H. McCarthy",
  "blurb": "\"The dryad : a novel\" by Justin H. McCarthy is a novel written in the early 20th century. Set amid medieval Frankish-ruled Greece, it weaves chivalric romance with lingering Greek pagan enchantment as a rough soldier of fortune, a high-minded young prince, and an immortal forest nymph collide.",
  "genres": [
@@ -84,6 +84,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2660,
+   "passages": [
+    "Simon of Rouen—Simon, the soldier of fortune—trampled the grass of the Eleusinian wood with a heart as light as his wallet.",
+    "The French masters of Attica, taking everything they could take from their Athenian subjects, took their superstitions as well and gave the wood a wide berth.",
+    "He that called himself Captain Fox snarled with lips that were as leathern and teeth that were as yellow as his jerkin."
    ]
   },
   {
@@ -139,6 +145,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2801,
+   "passages": [
+    "The studious young knight lay for some little while in the pleasing shadow where Simon had left him, busy with his book.",
+    "Rainouart paid no heed to her passing; he knew only three services in life—his service to God, his service to his king, and his service to his mother.",
+    "He knew little more than honest Simon or than any other French adventurer, gentle or simple, then in Greece, of the ancient days and the ancient fame."
    ]
   },
   {
@@ -166,6 +178,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3920,
+   "passages": [
+    "\"Long ago,\" the girl answered, gravely, \"when the old gods still dwelt in Hellas.\"",
+    "\"Excuse me,\" Simon interpolated; for Simon was thirty years old, and hoped to live to ninety, but the dryad took no heed of his interruption.",
+    "\"There is nothing to wonder at,\" Argathona answered, gravely."
    ]
   },
   {
@@ -186,6 +204,77 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1234,
+   "passages": [
+    "For he, like the teller of the tale, seemed to wake from sleep on a May morning and to stray into the meadows to hearken to the matins of the birds.",
+    "His dream spirit, following fast on the dainty heels of Idleness, came to where apple-faced Mirth and his jolly company, fair men and fair women, entertained themselves with song and dance.",
+    "And he thought that Venus led him by the hand till he was close to the flower, and gave him leave to kiss it, and he stooped and kissed the rose, and his blood ran fire and his spirit was sanctified."
+   ],
+   "mentions": [
+    "Athens"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 2328,
+   "passages": [
+    "Probably he had never heard of Medusa or he might have believed that he beheld her.",
+    "When he reached her side Simon, bending by her, peered into the rigid face of the fallen fighter.",
+    "The dryad looked up imploringly at Simon with clasped hands and face strained with sorrow."
+   ],
+   "mentions": [
+    "Argathona"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1544,
+   "passages": [
+    "But Argathona gently laid a hand upon his breast, and for all his strength he could not resist that pressure, and she kept him pillowed on her knee.",
+    "He had clean forgotten how he came there, he had clean forgotten Athens, forgotten everything except the glorious certainty that he had found the rose of the world.",
+    "It was strangely sweet to lie there supported by this woman's arms; but Rainouart was a man and a knight, and must not presume on a fair lady's patience."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1818,
+   "passages": [
+    "The beautiful gods her babehood knew had journeyed to the sunless land, and her mother had told her how a great voice, louder than all the winds that fill the sky, had cried abroad that great Pan was dead.",
+    "She knew now how her mother felt when the Greek youth wooed her in the days before the heroes sailed to Troy.",
+    "What was there in all Athens to be set against a moment of Argathona's love?"
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Rock"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1212,
+   "passages": [
+    "At last Simon found his profitable lair and lay hunched up in the darkness with his chin propped on his fists, watching the boy and girl.",
+    "He looked down upon the young, still face of Rainouart, rubbing his russet chin thoughtfully as he shrugged his shoulders in astonishment.",
+    "\"It is but jamming this to the hilt,\" he thought, \"in that quiet, white flesh, and the Duchy of Athens were sadly lacking an heir, and my white witch were sadly in want of a lover.\""
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Fair"
    ]
   },
   {
@@ -227,6 +316,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4364,
+   "passages": [
+    "\"What is the matter, Bohemond?\" she asked, in a voice that was wont to govern those who heard it with the sensuous charm of strange music chanted at sunset.",
+    "The ring that she had taken from Simon she placed deliberately on her left hand.",
+    "Esclaramonde took the cup and held it while Bohemond poured out red wine that glowed like dragon's blood in the moonlight."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Duke Baldwin",
+    "Fair",
+    "King Philip"
    ]
   },
   {
@@ -247,6 +349,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4328,
+   "passages": [
+    "But if their attentions called for a brave display of philosophy, this was all in the part of one who carried the lantern of Diogenes.",
+    "If one of the trees round about him had taken unto itself a vegetable voice, and told him as much of its intended travels in speech familiar to his French ears, he could scarcely have been more gravelled.",
+    "\"I doubt if you would know the God of Love in some of his changes,\" he said at last."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athenian",
+    "Athens",
+    "Love",
+    "Thebes"
    ]
   },
   {
@@ -267,6 +382,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3278,
+   "passages": [
+    "Their commerce flourished, their port was populous with ships, their influence was felt, and their strength unquestioned all along the Greek littoral.",
+    "But Duke Baldwin was a man of resource, and he saw that there was a valuable alliance at hand.",
+    "Fernand Ximenes was captain of the Catalan Grand Company, so far as the Catalan Grand Company could be said to have any single captain."
+   ],
+   "mentions": [
+    "Athenian",
+    "Athens",
+    "Duke Baldwin",
+    "Rock",
+    "Thebes"
    ]
   },
   {
@@ -327,6 +455,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2623,
+   "passages": [
+    "The two who walked and talked together in the shade, talking very surely of women and deeds of war, were Sir Ambrose of Blois and Sir Raymond of Provence.",
+    "\"Suave Sir Jaufre,\" he said; \"smooth Sir Jaufre, by that count you should write red ballads of battles.\"",
+    "Sir Jaufre propped his hand on his chin for a moment as one drowned in deep thought."
+   ],
+   "mentions": [
+    "Athens",
+    "Captain Badger",
+    "Captain Bat",
+    "Captain Chanticleer",
+    "Captain Fox",
+    "Captain Gander",
+    "Captain Rat",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Thebes"
    ]
   },
   {
@@ -340,6 +486,66 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3165,
+   "passages": [
+    "But the glamour of the woodland shone from Argathona's eyes, and the knights in the yard and the ladies on the gallery saw nothing but the simple shepherd.",
+    "\"I thank your valiancy,\" Argathona said; and Jaufre, turning from her, rejoined his companions.",
+    "Argathona caught Count Ernault by the arm as he turned away with the others."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Count Ernault",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Greece",
+    "Jaufre de Brabant",
+    "Lady Esclaramonde",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Rainouart",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2296,
+   "passages": [
+    "She thought as well of Ximenes as it was possible for her to think well of any one, and she knew that she held her betrothed by lies and guile.",
+    "The place was swiftly quiet that had been so lively, and for the moment Esclaramonde and Rainouart were left alone.",
+    "\"I will watch your triumph from the gallery,\" Esclaramonde said, and he turned and left her with no other word, and went down the stairway into the court-yard."
+   ],
+   "mentions": [
+    "Athens",
+    "Count Ernault",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "Lady Esclaramonde",
+    "Sir Guy",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1239,
+   "passages": [
+    "He went as he always went after parting with Esclaramonde in these few fantastic hours—like one in a feverish day-dream who found himself unfamiliar amid familiar surroundings.",
+    "The bearer of the name of Prince of Eleusis came a little nearer to Rainouart, and her voice was as plaintive as summer rain on forest leaves.",
+    "He turned from her with a courteous salutation and went towards his tent, and Argathona went her way to her own pavilion and made an end of her arming, thinking upon many things."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Count Ernault",
+    "Lady Esclaramonde",
+    "Thebes"
    ]
   },
   {
@@ -367,6 +573,32 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2385,
+   "passages": [
+    "Captain Fox, who had a persuasive tongue, went as a mendicant friar and vended relics.",
+    "The golden stag at gaze on a green field stands for Sir Raymond of Provence.",
+    "Inside the lists the noble lords and ladies chattered and gabbled, too, until, as Simon said to himself, it seemed as if the world might very well fear to be talked out of existence."
+   ],
+   "mentions": [
+    "Athenian",
+    "Athens",
+    "Blois",
+    "Captain Badger",
+    "Captain Bat",
+    "Captain Chanticleer",
+    "Captain Fox",
+    "Captain Gander",
+    "Captain Rat",
+    "Count Ernault",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Raymond",
+    "Thebes"
    ]
   },
   {
@@ -380,6 +612,31 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2068,
+   "passages": [
+    "As for Rainouart, he thought not of her; his thoughts were only of the joy of strife and the delight of victory.",
+    "Duke Baldwin called to Count Ernault, who approached his throne.",
+    "The moment the duchess had taken the wreath, Argathona turned her horse's head in the direction of her pavilion."
+   ],
+   "mentions": [
+    "Andronicus Palæologus",
+    "Argathona",
+    "Athenian",
+    "Athens",
+    "Blois",
+    "Catalans",
+    "Count Ernault",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Greece",
+    "Jaufre de Brabant",
+    "Lady Esclaramonde",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Raymond",
+    "Thebes"
    ]
   },
   {
@@ -393,6 +650,22 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1258,
+   "passages": [
+    "Following the lord-marshal, Argathona came to the silken tent which sheltered the Lady Esclaramonde.",
+    "\"I ride from Athens to-morrow,\" she began, slowly; then swiftly, with the imperiousness of victory, she ended, \"Give me to-night.\"",
+    "This was the globe Paris gave to Venus and set Troy burning."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Count Ernault",
+    "Duke Baldwin",
+    "Eleusis",
+    "Lady Esclaramonde",
+    "Love",
+    "Thebes"
    ]
   },
   {
@@ -406,6 +679,46 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1642,
+   "passages": [
+    "When Duke Baldwin, leaving the gallery in no good-humor with the world to ask after his vanquished son, entered the field, he found that his son had arisen and gone to his tent.",
+    "\"Harald Haraldson,\" he said, \"here is a strange soldier who thinks he may prove as strong as you.\"",
+    "Duke Baldwin, seeing the two men quiet and silent, waiting to begin, felt some uneasiness of mind."
+   ],
+   "mentions": [
+    "Argathona",
+    "Captain Badger",
+    "Captain Bat",
+    "Captain Chanticleer",
+    "Captain Fox",
+    "Captain Gander",
+    "Captain Rat",
+    "Count Ernault",
+    "Duke Baldwin",
+    "Eleusis",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1502,
+   "passages": [
+    "When Simon of Rouen saw Argathona speeding towards him across the meadow, he stopped counting his gold pieces and turned to counting his heart-beats.",
+    "Simon returned to the tent and delivered Rainouart's message, whereupon Argathona bade admit him, and Simon brought Rainouart to her and left her with the young man.",
+    "He felt that he must obey, he felt that Esclaramonde had someway ensnared him."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Duke Baldwin",
+    "Eleusis",
+    "Fair",
+    "Lady Esclaramonde",
+    "Rouen",
+    "Sir Rainouart"
    ]
   },
   {
@@ -440,6 +753,74 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2825,
+   "passages": [
+    "Money that would have paid twice over the outstanding demands of the Catalan Grand Company had been squandered with a free hand to make a fitting background for the imperious beauty of the lady of Thebes.",
+    "Indeed, Rainouart thought of a rose as he looked at her: his thoughts had been all of roses since he saw her so clad at the ducal banquet, and because of the rose his heart was full of care and travail.",
+    "He carried the cup to the open window and looked out over the wide plain of Attica."
+   ],
+   "mentions": [
+    "Andronicus Palæologus",
+    "Athenian",
+    "Athens",
+    "Blois",
+    "Count Ernault",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Eleusis",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "Lady Esclaramonde",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Rainouart",
+    "Sir Raymond",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2752,
+   "passages": [
+    "She entered so quietly that Esclaramonde did not know of her coming till she turned in her pacing of the floor and saw the slender, beautiful figure facing her.",
+    "\"I am content,\" Argathona answered, and tossed the golden apple to Esclaramonde, who caught it in the cup of her joined hands joyously.",
+    "It was to Rainouart as if a curtain had been drawn aside and he looked through an open window on the rose-garden of his dreams."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Love",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3244,
+   "passages": [
+    "\"I have sworn to serve you and stay with you—\" Simon began, but Argathona stopped him.",
+    "\"Silence, lady,\" Baldwin ordered, not uncivilly; then he turned again to Argathona: \"Boy, woman, witch,\" he demanded, \"whatever you be, what is your story?\"",
+    "He tried to speak, but the words choked in his throat, and he glared inarticulate at Fernand Ximenes, who went on with his speech in perfect composure."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athenian",
+    "Athens",
+    "Count Ernault",
+    "Duchess Esclaramonde",
+    "Duke Baldwin",
+    "Eleusis",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "Rock",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Raymond",
+    "Thebes"
    ]
   },
   {
@@ -453,6 +834,55 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2784,
+   "passages": [
+    "The duke was volatile for all his obstinacy, and already the thought of a bout with Simon had dissipated much of his chagrin at preceding discomfitures.",
+    "The duke bade Simon stay where he was and went into the next room, where he found Rainouart stretched upon what should have been his marriage bed.",
+    "Again Duke Baldwin shook his head, and again Duke Baldwin answered as before."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Duke Baldwin",
+    "Eleusis",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "King Philip",
+    "Rock",
+    "Rouen",
+    "Sir Ambrose",
+    "Sir Guy",
+    "Sir Raymond",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 4585,
+   "passages": [
+    "The dawn was as pink as a peach, and through the pellucid air the city of Athens looked her fairest.",
+    "It looked as if none might survive the skirmish to mount the gibbets which Duke Baldwin so uncompromisingly promised to the rebels.",
+    "\"Few men have called me coward with comfort to themselves,\" Simon grumbled, inwardly."
+   ],
+   "mentions": [
+    "Andronicus Palæologus",
+    "Argathona",
+    "Athenian",
+    "Athens",
+    "Catalans",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Greece",
+    "Jaufre de Brabant",
+    "Rouen",
+    "Sir Ambrose",
+    "Sir Gaston",
+    "Sir Guy",
+    "Sir Raymond",
+    "Thebes"
    ]
   },
   {
@@ -466,6 +896,20 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3488,
+   "passages": [
+    "In a waste and desolate place of the Eleusinian wood, aloof alike from highway and byway, there stood a little shrine, with a little hut hard by it.",
+    "The old man turned, and, going towards the shrine, knelt for a moment before the image of the Redeemer.",
+    "So she rose and went her way up the mountain path into the forest, and the old pope knelt at the feet of the Crucified and prayed."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Duke Baldwin",
+    "Fair",
+    "Jaufre de Brabant",
+    "Rouen"
    ]
   },
   {
@@ -479,6 +923,62 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2782,
+   "passages": [
+    "When Argathona left the ancient and pursued her homeward path, the fervor of the day was on the wane, and the sky flamed as with the conflagration of a hero's funeral pyre.",
+    "And now she thought as she lay there, sleeping yet waking, that the eyes of all the Olympians, and the eyes of the myriads beyond, were fixed upon her with a look of entreaty and a look of grief.",
+    "He piped till his piping came to a burden, and the burden of his piping seemed to be, \"Keep the Faith.\""
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Fair",
+    "Greece",
+    "Love"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2492,
+   "passages": [
+    "After a little while Rainouart began to show signs of returning consciousness.",
+    "Rainouart was silent a little space as the memory of the morning's business came back to him, and he mused on Simon's words and found them honest.",
+    "They broke their fast with a bite of bread apiece and a few drops from the flagon, which Simon husbanded scrupulously till supply came his way."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athenian",
+    "Athens",
+    "Duke Baldwin",
+    "Fair",
+    "Jaufre de Brabant",
+    "Love",
+    "Sir Guy",
+    "Thebes"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2090,
+   "passages": [
+    "But the horse stood still and allowed him to come close, and when he was hard by Simon caught at the bridle with a gentle firmness to stay the animal from stirring.",
+    "Simon would willingly have left Bohemond behind, thinking him too pretty a stripling to be of grave use in a scuffle.",
+    "Wrenching his weapon free, Simon turned to where Bohemond was being pressed by the two remaining rogues, who, finding only a lad at their heels, had turned to tackle him."
+   ],
+   "mentions": [
+    "Argathona",
+    "Athens",
+    "Captain Fox",
+    "Count Ernault",
+    "Duke Baldwin",
+    "Fernand Ximenes",
+    "Jaufre de Brabant",
+    "Thebes"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "tales-of-terror-and-mystery",
  "rank": 111,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 537,
  "title": "Tales of Terror and Mystery",
  "author": "Arthur Conan Doyle",
@@ -96,6 +96,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7800,
+   "passages": [
+    "\"Well, we have that small consolation,\" said Dacre, wrapping his dressing-gown round him and crouching closer to the fire.",
+    "\"Look here, Burger,\" said Kennedy, \"I do wish that you would confide in me.\"",
+    "The cold, clear air was filled with the musical chimes from that city of clocks as Burger, wrapped in an Italian overcoat, with a lantern hanging from his hand, walked up to the rendezvous."
    ]
   },
   {
@@ -137,6 +143,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3762,
+   "passages": [
+    "And then there came his sudden mad passion for Lady Sannox, when a single interview with two challenging glances and a whispered word set him ablaze.",
+    "Douglas Stone took his case of bistouries from a drawer, and placed it with a roll of bandage and a compress of lint in his pocket.",
+    "But the Turk has his own fashion of talk and of thought, and there was no time for wrangling."
    ]
   },
   {
@@ -189,6 +201,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 7117,
+   "passages": [
+    "The Romans, with that extraordinary instinct of theirs, discovered that it was to be found in this valley, and sank a horizontal shaft deep into the mountain side.",
+    "He left his moorland cottage early on Wednesday night and has never been heard of since.",
+    "All down the winding valley I could see the scattered lights of the farm-houses, and the church clock of Chapel-le-Dale tolling the hours came faintly to my ears."
+   ],
+   "mentions": [
+    "Englishman"
    ]
   },
   {
@@ -246,6 +267,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 8026,
+   "passages": [
+    "Neither my uncle nor the State took the slightest notice of me, or showed any interest in my career.",
+    "It was no joke bringing him over from the centre of South America; but here he is safe and sound—and, as I have said, far the most perfect specimen in Europe.",
+    "She came across to me, and as she bent her sallow face I saw by the faint gleam of the night-light that it was the Brazilian woman whom my cousin had married."
    ]
   },
   {
@@ -311,6 +338,15 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 6955,
+   "passages": [
+    "Mr. Horace Moore left the station in great distress, after learning that his only course was to take the ordinary slow train which leaves Liverpool at six o'clock.",
+    "However, this may be, it is certain that he neither wrote nor came, and the women were eventually compelled to return to Liverpool.",
+    "John Slater, the engine-driver, had been approached, but had been found to be obstinate and dangerous, so we desisted."
+   ],
+   "mentions": [
+    "Summers"
    ]
   },
   {
@@ -347,6 +383,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 6136,
+   "passages": [
+    "The street has been renumbered since then, but it was in the only house which has a bow-window, upon the left-hand side as you go down from the Metropolitan Station.",
+    "You may imagine that I had plenty to think of from the time that I left Brook Street until I set out to meet Lord Linchmere at Paddington.",
+    "\"And for God's sake don't go to sleep,\" said he, and so, taking off only his coat, he threw the coverlet over him and settled down for the night."
    ]
   },
   {
@@ -391,6 +433,15 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 6990,
+   "passages": [
+    "They walked swiftly down the line of carriages, glancing in at the windows, until the guard, John Palmer, overtook them.",
+    "There was a letter in the Daily Gazette, over the signature of a well-known criminal investigator, which gave rise to considerable discussion at the time.",
+    "They told me that he and a tall gentleman (whom I recognized as MacCoy) had gone off together, and that he had left the lodgings and taken his things with him."
+   ],
+   "mentions": [
+    "Englishman"
    ]
   },
   {
@@ -460,6 +511,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 4857,
+   "passages": [
+    "But I am glad that I went to Thorpe Place, for I gained—well, as I tell you the story you will learn what I gained.",
+    "Sir John Bollamore's wrath was enduring as well as fiery, for from that day Mrs. Brown, the charwoman, vanished from our ken, and Thorpe Place knew her no more.",
+    "Sir John took no steps to repair the damage, and I never had an opportunity of searching for that secret passage, the existence of which I had surmised."
    ]
   },
   {
@@ -556,6 +613,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 7192,
+   "passages": [
+    "She met Dr. Lana at a garden-party, and a friendship, which quickly ripened into love, sprang up between them.",
+    "The portrait of Miss Morton, which had always stood upon the side-table, had been taken from its frame, and carried off.",
+    "The Judge: But you appear, Mr. Humphrey, to have left matters in a very unsatisfactory state."
+   ],
+   "mentions": [
+    "Edward"
    ]
   },
   {
@@ -617,6 +683,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 7441,
+   "passages": [
+    "\"This is no novelty to an expert like yourself, Mr. Mortimer,\" said he; \"but I daresay that your friend, Mr. Jackson, will be interested to see it.\"",
+    "Leaving the police to continue their fruitless researches, he asked me to accompany him that afternoon in a visit to Professor Andreas.",
+    "Professor Andreas saw him also, and stopped running, with a gesture of despair."
    ]
   }
  ]

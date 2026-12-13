@@ -1,7 +1,7 @@
 {
  "slug": "the-man-who-was-thursday",
  "rank": 52,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1695,
  "title": "The Man Who Was Thursday: A Nightmare",
  "author": "G. K. Chesterton",
@@ -86,6 +86,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3543,
+   "passages": [
+    "So all the Saffron Parkers looked at him as if he had that moment fallen out of that impossible sky.",
+    "“Nonsense!” said Gregory, who was very rational when anyone else attempted paradox.",
+    "When Syme went out into the starlit street, he found it for the moment empty."
    ]
   },
   {
@@ -108,6 +114,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2864,
+   "passages": [
+    "“Excuse me if I enjoy myself rather obviously!” he said to Gregory, smiling.",
+    "“I must ask you to forgive me all these formalities,” said Gregory; “we have to be very strict here.”",
+    "It was repeated twice and thrice, and then thirty times, and the crowd of Joseph Chamberlains (a solemn thought) could be heard trampling down the corridor."
+   ],
+   "mentions": [
+    "Mr. Lucian Gregory",
+    "Mr. Syme"
    ]
   },
   {
@@ -151,6 +167,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3704,
+   "passages": [
+    "“I don’t believe in immortality,” he said at last, “but if, after all this, you were to break your word, God would make a hell only for you, to howl in for ever.”",
+    "“Before I put the matter to the vote,” said the chairman, “I will call on Comrade Gregory to make a statement.”",
+    "Comrade Gregory has told us (apologetically again) that we are not murderers."
+   ],
+   "mentions": [
+    "Mr. Lucian Gregory"
    ]
   },
   {
@@ -164,6 +189,15 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3471,
+   "passages": [
+    "Being surrounded with every conceivable kind of revolt from infancy, Gabriel had to revolt into something, so he revolted into the only thing left—sanity.",
+    "“Do you mean,” asked Syme, “that there is really as much connection between crime and the modern intellect as all that?”",
+    "“No one has any experience,” said the other, “of the Battle of Armageddon.”"
+   ],
+   "mentions": [
+    "Mr. Lucian Gregory"
    ]
   },
   {
@@ -193,6 +227,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3166,
+   "passages": [
+    "At first an instinct had told Syme that this was the man whom he was meant to meet.",
+    "Then, as Syme continued to stare at them, he saw something that he had not seen before.",
+    "He had thought at first that they were all of common stature and costume, with the evident exception of the hairy Gogol."
    ]
   },
   {
@@ -229,6 +269,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2944,
+   "passages": [
+    "He had hardly the shred of a doubt that in some silent and extraordinary way Sunday had found out that he was a spy.",
+    "Yet continually, when he had swallowed a dozen crumpets or drunk a quart of coffee, he would be found with his great head on one side staring at Syme.",
+    "“I see, I see,” said the President, nodding kindly as he seated himself at the top of a long table."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Mr. Lucian Gregory",
+    "President"
    ]
   },
   {
@@ -242,6 +293,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3195,
+   "passages": [
+    "“Sit down!” said Sunday in a voice that he used once or twice in his life, a voice that made men drop drawn swords.",
+    "He strolled away through the dancing snow, turned up two or three streets, down through two or three others, and entered a small Soho restaurant for lunch.",
+    "He came out into what seemed the vast and void of Ludgate Circus, and saw St. Paul’s Cathedral sitting in the sky."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Mr. Lucian Gregory",
+    "Pole",
+    "President",
+    "Secretary"
    ]
   },
   {
@@ -255,6 +319,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4224,
+   "passages": [
+    "“Did I take a policeman’s hat by mistake out of the restaurant?” asked Syme, smiling wildly.",
+    "“I knew no more than the dead,” replied the man who called himself de Worms.",
+    "Consequently it was to meet the glare of the company and my own lifted eyebrows and freezing eyes that the real Professor came into the room."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Dr. Bull",
+    "Marquis",
+    "Mr. Lucian Gregory",
+    "President",
+    "Professor de Worms"
    ]
   },
   {
@@ -268,6 +346,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5290,
+   "passages": [
+    "“Burgundy is a jolly thing,” said the Professor sadly, as he set his glass down.",
+    "He looked up and smiled brightly enough as the men came in, and rose with the resilient rapidity of which the Professor had spoken.",
+    "They said my very walk was respectable, and that seen from behind I looked like the British Constitution."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Dr. Bull",
+    "Marquis",
+    "President",
+    "Secretary"
    ]
   },
   {
@@ -302,6 +393,38 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5431,
+   "passages": [
+    "Just so, Syme thought, would the brown-gold face of such a tyrant have shown against the dark green olives and the burning blue.",
+    "Colonel Ducroix knelt down and unlocked the case, taking out a pair of twin swords, which took the sunlight and turned to two streaks of white fire.",
+    "Walking in a world he half understood, he took two paces forward and seized the Roman nose of this remarkable nobleman."
+   ],
+   "mentions": [
+    "Dr. Bull",
+    "Marquis",
+    "Mr. Syme",
+    "President",
+    "Secretary"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2982,
+   "passages": [
+    "“But surely they are right away on the horizon,” said the bewildered Colonel, blinking and but half recovered from Bull’s hasty though polite explanation.",
+    "“As a lecture on English history for the little ones,” said Syme, “this is all very nice; but I have not yet grasped its application.”",
+    "“My other reason for coming here,” said Ducroix soberly, “is that it is just as well to see a good man or two when one is possibly near to death.”"
+   ],
+   "mentions": [
+    "Colonel Ducroix",
+    "Dr. Bull",
+    "Marquis",
+    "Mr. Syme",
+    "President",
+    "Secretary"
    ]
   },
   {
@@ -336,6 +459,56 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5414,
+   "passages": [
+    "“Yes,” said Syme, “if we ride on fast we must leave them behind, for they are on foot.”",
+    "As the car sped on it left a floating patch of white smoke behind it, and Syme had heard a shot shriek past his ear.",
+    "Foremost among the men on the beach Syme saw the peasant who had driven their cart."
+   ],
+   "mentions": [
+    "Colonel Ducroix",
+    "Dr. Bull",
+    "Inspector Ratcliffe",
+    "Mr. Syme",
+    "Secretary"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3900,
+   "passages": [
+    "“I can’t make head or tail of old Sunday’s little game any more than you can,” he said.",
+    "All this had its influence upon the President’s cabman, who began to look dubious, and to slow down to a trot.",
+    "As they raced along to the gate out of which the elephant had vanished, Syme felt a glaring panorama of the strange animals in the cages which they passed."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Central Anarchist Council",
+    "Dr. Bull",
+    "Inspector Ratcliffe",
+    "President",
+    "Secretary"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 4131,
+   "passages": [
+    "Those green hills of Surrey saw the final collapse and tragedy of the admirable light grey suit in which Syme had set out from Saffron Park.",
+    "Well, Sunday’s face escaped me; it ran away to right and left, as such chance pictures run away.",
+    "“Who is your master?” asked Syme, standing quite still."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Dr. Bull",
+    "Inspector Ratcliffe",
+    "President",
+    "Secretary"
    ]
   },
   {
@@ -349,6 +522,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3049,
+   "passages": [
+    "As Syme strode along the corridor he saw the Secretary standing at the top of a great flight of stairs.",
+    "Sunday answered not a word, but very slowly he turned his face of stone upon Syme as if asking a question.",
+    "He had turned his eyes so as to see suddenly the great face of Sunday, which wore a strange smile."
+   ],
+   "mentions": [
+    "Brother Gogol",
+    "Dr. Bull",
+    "Mr. Lucian Gregory",
+    "Secretary"
    ]
   }
  ]

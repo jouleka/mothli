@@ -1,7 +1,7 @@
 {
  "slug": "anabasis",
  "rank": 157,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1170,
  "title": "Anabasis",
  "author": "Xenophon",
@@ -48,6 +48,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 965,
+   "passages": [
+    "Now, as Darius lay sick and felt that the end of life drew near, he wished both his sons to be with him.",
+    "Lastly, he began collecting his Hellenic armament, but with the utmost secrecy, so that he might take the king as far as might be at unawares.",
+    "He was also a lover of Menon, whom he appears to have sent on this expedition instead of himself."
    ]
   },
   {
@@ -75,6 +81,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2143,
+   "passages": [
+    "The king, on his side, had no sooner heard from Tissaphernes of Cyrus's great armament, than he began to make counter-preparations.",
+    "Thence a march of three stages—thirty parasangs—brought him to Caystru-pedion (8), a populous city.",
+    "At this point Cyrus sent back the Cilician queen to her own country by the quickest route; and to escort her he sent the soldiers of Menon, and Menon himself."
+   ],
+   "mentions": [
+    "Cyrus"
    ]
   },
   {
@@ -88,6 +103,15 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1718,
+   "passages": [
+    "Never shall it be said of me by any one that, having led Greek troops against the barbarians (1), I betrayed the Hellenes, and chose the friendship of the barbarian.",
+    "But Cyrus, in despair and vexation at this turn of affairs, sent for Clearchus.",
+    "This resolution was carried, and they chose and sent a deputation with Clearchus, who put to Cyrus the questions which had been agreed upon by the army."
+   ],
+   "mentions": [
+    "Cyrus"
    ]
   },
   {
@@ -101,6 +125,49 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1663,
+   "passages": [
+    "There were thirty-five ships from Peloponnesus, with the Lacedaemonian admiral Pythagoras on board.",
+    "Here stood the palace of Belesys, the ruler of Syria, with its park—which was a very large and beautiful one, and full of the products of all the seasons in their course.",
+    "Thus the passage was looked upon as a thing miraculous; the river had manifestly retired before the face of Cyrus, like a courtier bowing to his future king."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Clearchus",
+    "Cyrus",
+    "Menon"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1364,
+   "passages": [
+    "As the army wended its way through this region, they reached the river Mascas, which is one hundred feet in breadth.",
+    "As they seemed to be slow about the business, he turned round angrily to the Persian nobles and bade them lend a hand to force the wagons out.",
+    "At these words Clearchus came to his senses."
+   ],
+   "mentions": [
+    "Clearchus",
+    "Cyrus",
+    "Menon"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 965,
+   "passages": [
+    "As they advanced from this point (opposite Charmande), they came upon the hoof-prints and dung of horses at frequent intervals.",
+    "Then Cyrus summoned to his tent seven of the noblest Persians among his personal attendants, and sent orders to the Hellenic generals to bring up a body of hoplites.",
+    "After that,\" and at this point Cyrus turned to Orontas, and addressed him personally—\"after that, did I do you any wrong?"
+   ],
+   "mentions": [
+    "Clearchus",
+    "Cyrus"
    ]
   },
   {
@@ -114,6 +181,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1333,
+   "passages": [
+    "He gave orders to Clearchus to take command of the right wing, and to Menon the Thessalian of the left, while he himself undertook to the disposition of his own forces in person.",
+    "Such was the information brought to Cyrus by deserters who came in from the king's army before the battle, and it was corroborated after the battle by those of the enemy who were taken prisoners.",
+    "Through this narrow passage then Cyrus and his army passed, and found themselves safe inside the trench."
+   ],
+   "mentions": [
+    "Abrocomas",
+    "Clearchus",
+    "Cyrus",
+    "Menon"
    ]
   },
   {
@@ -127,6 +206,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1775,
+   "passages": [
+    "Clearchus held the right wing resting on the Euphrates, Proxenus was next, and after him the rest, while Menon with his troops held the Hellenic left.",
+    "On being told it was \"Zeus our Saviour and Victory,\" he replied, \"I accept it; so let it be,\" and with that remark rode away to his own position.",
+    "The king, he knew, held the centre of the Persian army."
+   ],
+   "mentions": [
+    "Clearchus",
+    "Cyrus",
+    "Menon"
    ]
   },
   {
@@ -147,6 +237,15 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1737,
+   "passages": [
+    "For the sons of the noblest Persians, it must be known, are brought up, one and all, at the king's portals.",
+    "And so Cyrus could always command the service of the best assistants, it was said, whatever the work might be.",
+    "So that, for myself, and from all that I can hear, I should be disposed to say that no one, Greek or barbarian, was ever so beloved."
+   ],
+   "mentions": [
+    "Cyrus"
    ]
   },
   {
@@ -167,6 +266,17 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1136,
+   "passages": [
+    "So the king and those with him fell to ravaging right and left, and amongst other spoil he captured the Phocaean woman, who was a concubine of Cyrus, witty and beautiful, if fame speaks correctly.",
+    "Episthenes of Amphipolis was in command of the peltasts, and he showed himself a sensible man, it was said.",
+    "There the Hellenes halted; they grounded arms and rested, marvelling the while that Cyrus was not anywhere to be seen, and that no messenger had come from him."
+   ],
+   "mentions": [
+    "Ariaeus",
+    "Clearchus",
+    "Cyrus"
    ]
   },
   {
@@ -194,6 +304,40 @@
      "from": 11,
      "from_label": "Book II, Chapter I"
     }
+   ],
+   "words": 1696,
+   "passages": [
+    "With the break of day the generals met, and were surprised that Cyrus should not have appeared himself, or at any rate have sent some one to tell them what to do.",
+    "There were arrows and wicker shields also, and the huge wooden shields of the Egyptians.",
+    "Just then Clearchus returned, and wished to know what answer they had given."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Ariaeus",
+    "Clearchus",
+    "Cyrus",
+    "Menon",
+    "Proxenus",
+    "Thessalian"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Book II, Chapter II",
+   "people": [],
+   "words": 1359,
+   "passages": [
+    "They grounded arms just as they stood in rank, and the generals and officers of the Hellenes met in the tent of Ariaeus.",
+    "The Asiatics further solemnly pledged themselves by oath to lead the way without treachery.",
+    "At break of day Clearchus gave the order to the Hellenes to get under arms in line of battle, and take up exactly the same position as they held on the day of the battle."
+   ],
+   "mentions": [
+    "Ariaeus",
+    "Clearchus",
+    "Cyrus",
+    "Menon",
+    "Persians",
+    "Phalinus"
    ]
   },
   {
@@ -207,6 +351,17 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1674,
+   "passages": [
+    "The guard reported their arrival; and Clearchus, who was busy inspecting the ranks, sent back word to the heralds that they must await his leisure.",
+    "The men told off for the business were the men of thirty years of age; but even the elder men, when they saw the energy of Clearchus, could not resist lending their aid also.",
+    "Thereupon the Hellenes retired and took counsel."
+   ],
+   "mentions": [
+    "Clearchus",
+    "Cyrus",
+    "Persians"
    ]
   },
   {
@@ -220,6 +375,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1725,
+   "passages": [
+    "Meanwhile Tissaphernes came back, apparently ready to return home; he had his own force with him, and so had Orontas, who was also present, his.",
+    "Three stages they had accomplished ere they reached the wall of Media, as it is called, and passed within it.",
+    "On hearing this they took the man to Clearchus and acquainted him with his statement."
+   ],
+   "mentions": [
+    "Ariaeus",
+    "Artaxerxes",
+    "Clearchus",
+    "Cyrus",
+    "Menon",
+    "Persians",
+    "Proxenus",
+    "Tissaphernes"
    ]
   },
   {
@@ -254,6 +425,25 @@
      "from": 14,
      "from_label": "Book II, Chapter IV"
     }
+   ],
+   "words": 2338,
+   "passages": [
+    "After this they reached the river Zapatas (1), which is four hundred feet broad, and here they halted three days.",
+    "This applies to the Pisidians also; and I am told there are many other such tribes besides.",
+    "These were Cleanor the Orchomenian (3), and Sophaenetus the Stymphalion, attended by Xenophon the Athenian, who went to learn news of Proxenus."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Ariaeus",
+    "Clearchus",
+    "Cyrus",
+    "Hellene",
+    "Menon",
+    "Orontas",
+    "Persians",
+    "Proxenus",
+    "Thessalian",
+    "Tissaphernes"
    ]
   },
   {
@@ -267,6 +457,23 @@
      "from": 16,
      "from_label": "Book II, Chapter VI"
     }
+   ],
+   "words": 1976,
+   "passages": [
+    "Thereupon he refused further obedience, and went off with sails set for the Hellespont.",
+    "In obedience to this passionate desire it was, that he paid his fee to Gorgias of Leontini (1).",
+    "As to Menon the Thessalian (3), the mainspring of his action was obvious; what he sought after insatiably was wealth."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Ariaeus",
+    "Boeotian",
+    "Clearchus",
+    "Cyrus",
+    "Menon",
+    "Proxenus",
+    "Thessalian",
+    "Tissaphernes"
    ]
   },
   {
@@ -301,6 +508,24 @@
      "from": 17,
      "from_label": "Book III, Chapter I"
     }
+   ],
+   "words": 2979,
+   "passages": [
+    "Betrayed even by the Asiatics, at whose side they had marched with Cyrus to the attack, they were left in isolation.",
+    "As soon as he was fully awake, the first clear thought which came into his head was, Why am I lying here?",
+    "But when we, instead of giving up our arms, put them on and went and pitched our camp near him, his manner changed."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Athenian",
+    "Boeotian",
+    "Clearchus",
+    "Cyrus",
+    "Hellene",
+    "Menon",
+    "Proxenus",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -321,6 +546,23 @@
      "from": 18,
      "from_label": "Book III, Chapter II"
     }
+   ],
+   "words": 3227,
+   "passages": [
+    "He had no reverence even for Zeus, the god of strangers; but, after entertaining Clearchus at his own board as a friend, he used his hospitality to delude and decoy his victims.",
+    "It appears again fifty years later in the author's pamphlet \"On Revenues,\" chapters i. and vi.",
+    "So the enemy will be mightily deceived; for on this day they will behold ten thousand Clearchuses instead of one, who will not suffer one man to play the coward."
+   ],
+   "mentions": [
+    "Ariaeus",
+    "Athenian",
+    "Cheirisophus",
+    "Clearchus",
+    "Cyrus",
+    "Grote",
+    "Persians",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -334,6 +576,22 @@
      "from": 15,
      "from_label": "Book II, Chapter V"
     }
+   ],
+   "words": 1206,
+   "passages": [
+    "Thereat Mithridates set himself to prove to them that their deliverance, except with the king's good pleasure, was hopeless.",
+    "He was an agent in disguise; in fact, a relation of Tissaphernes was in attendance to keep a check on his loyalty.",
+    "There are horses in the army I know; some few with myself, others belonging to Clearchus's stud, and a good many others captured from the enemy, used for carrying baggage."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Athenian",
+    "Cheirisophus",
+    "Clearchus",
+    "Cyrus",
+    "Persians",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -354,6 +612,22 @@
      "from": 20,
      "from_label": "Book III, Chapter IV"
     }
+   ],
+   "words": 3173,
+   "passages": [
+    "So fared the foe and so fell back; but the Hellenes, continuing their march in safety for the rest of that day, reached the river Tigris.",
+    "The police at Athens were technically so called, as being composed of Scythian slaves.",
+    "But when Cheirisophus saw that this ridge was occupied, he summoned Xenophon from the rear, bidding him at the same time to bring up peltasts to the front."
+   ],
+   "mentions": [
+    "Cheirisophus",
+    "Cyrus",
+    "Grote",
+    "Mithridates",
+    "Orontas",
+    "Persians",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -367,6 +641,20 @@
      "from": 21,
      "from_label": "Book III, Chapter V"
     }
+   ],
+   "words": 1460,
+   "passages": [
+    "There and then the barbarians turned and fled as best they might, and the Hellenes held the summit, while the troops with Tissaphernes and Ariaeus turned aside and disappeared by another road.",
+    "When they had got back to the villages, while the rest were busy about provisions, the generals and officers met: and here there was deep despondency.",
+    "Report further said that the sources of the Euphrates also were not far from those of the Tigris, and this is actually the case."
+   ],
+   "mentions": [
+    "Ariaeus",
+    "Cheirisophus",
+    "Cyrus",
+    "Orontas",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -387,6 +675,34 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1319,
+   "passages": [
+    "But with the dawn the generals and officers of the Hellenes met and resolved to proceed, taking only the necessary number of stout baggage animals, and leaving the weaklings behind.",
+    "Cheirisophus was as usual leading in front, while Xenophon headed the rearguard, when the enemy began a violent and sustained attack.",
+    "Aristeas, a Chian, who on several occasions proved his usefulness to the army on such service, volunteered."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Cheirisophus",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Book IV, Chapter II",
+   "people": [],
+   "words": 1596,
+   "passages": [
+    "As a matter of fact they were not, for above them lay a breast-like hill (2) skirted by the narrow road on which they had found the guards seated.",
+    "No sooner, however, were the Hellenes safely past this crest, than they came in sight of another in front of them, also occupied, and deemed it advisable to storm it also.",
+    "They reached the summit of the mamelon from which Xenophon was descending, and began rolling down crags."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Athenian",
+    "Cheirisophus",
+    "Xenophon"
    ]
   },
   {
@@ -400,6 +716,51 @@
      "from": 19,
      "from_label": "Book III, Chapter III"
     }
+   ],
+   "words": 2128,
+   "passages": [
+    "The last of the three, the Chaldaeans, were said to be a free and brave set of people.",
+    "It is obvious to Xenophon that the dream is sent from Heaven.",
+    "The baggage animals of the Hellenes and the mob of non-combatants were just about to cross, when Xenonphon turned his troops right about to face the Carduchians."
+   ],
+   "mentions": [
+    "Carduchians",
+    "Cheirisophus",
+    "Grote",
+    "Orontas",
+    "Tissaphernes",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Book IV, Chapter IV",
+   "people": [],
+   "words": 1154,
+   "passages": [
+    "The lieutenant-governor of it was Tiribazus, the king's friend, and whenever the latter paid a visit, he alone had the privilege of mounting the king upon his horse.",
+    "Presently they reached a palace with villages clustered round about it, which were full of supplies in great variety.",
+    "From this place one night they sent off a party under Democrates, a Temenite (2), up into the mountains, where the stragglers reported having seen watchfires."
+   ],
+   "mentions": [
+    "Carduchians",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Book IV, Chapter V",
+   "people": [],
+   "words": 2102,
+   "passages": [
+    "On and on they marched, and about dusk Cheirisophus reached a village, and surprised some women and girls who had come from the village to fetch water at the fountain outside the stockade.",
+    "But as soon as it drew towards day, Xenophon despatched the youngest of his men to the sick folk behind, with orders to make them get up and force them to proceed.",
+    "\"Is the land of the Chalybes,\" he said; and he described the road which led to it."
+   ],
+   "mentions": [
+    "Athenian",
+    "Cheirisophus",
+    "Xenophon"
    ]
   },
   {
@@ -413,6 +774,16 @@
      "from": 15,
      "from_label": "Book II, Chapter V"
     }
+   ],
+   "words": 1441,
+   "passages": [
+    "When they had reached the third stage Cheirisophus flew into a rage with him, because he had not brought them to any villages.",
+    "As to the boy, Episthenes conceived a passion for him, and took him home with him, and found in him the most faithful of friends.",
+    "Before the main bodies had time to draw together, the detachment on the height came to close quarters, and the Hellenes were victorious and gave chase."
+   ],
+   "mentions": [
+    "Cheirisophus",
+    "Xenophon"
    ]
   },
   {
@@ -433,6 +804,18 @@
      "from": 28,
      "from_label": "Book IV, Chapter VII"
     }
+   ],
+   "words": 1736,
+   "passages": [
+    "After this they marched into the country of the Taochians five stages—thirty parasangs—and provisions failed; for the Taochians lived in strong places, into which they had carried up all their stores.",
+    "From this place they marched through the Chalybes (1) seven stages, fifty parasangs.",
+    "After this the Hellenes reached the river Harpasus, which was four hundred feet broad."
+   ],
+   "mentions": [
+    "Cheirisophus",
+    "Grote",
+    "Lycius",
+    "Xenophon"
    ]
   },
   {
@@ -460,6 +843,84 @@
      "from": 29,
      "from_label": "Book IV, Chapter VIII"
     }
+   ],
+   "words": 1974,
+   "passages": [
+    "As soon as they came up to them, the Hellenes proceeded to cut them down in their haste to get out of the place as soon as possible.",
+    "Then Xenophon, returning from the right wing to the left, addressed the soldiers.",
+    "The men of Trapezus supplied the army with a market, entertained them, and gave them, as gifts of hospitality, oxen and wheat and wine."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Cheirisophus",
+    "Cleanor",
+    "Cyrus",
+    "Grote",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Book V, Chapter I",
+   "people": [],
+   "words": 1144,
+   "passages": [
+    "The soldiers were delighted at these words, and voted that Cheirisophus should set sail on his mission without delay.",
+    "This last proposal was met by loud cries and protestations against the idea of going by land at all.",
+    "They further got a fifty-oared galley from the Trapezuntines, and gave the command of it to Dexippus, a Laconian, one of the perioeci (1)."
+   ],
+   "mentions": [
+    "Athenian",
+    "Cheirisophus",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Book V, Chapter II",
+   "people": [],
+   "words": 1731,
+   "passages": [
+    "In consequence of this, Xenophon took some guides from the Trapezuntines and led half the army out against the Drilae, leaving the other half to guard the camp.",
+    "So outside the citadel everything was sacked and pillaged by the Hellenes, and the heavy infantry took up their position, some about the stockades, others along the road leading up to the citadel.",
+    "But as soon as they began to retreat, out rushed upon them from within a host of fellows, armed with wicker shields and lances, greaves and Paphlagonian helmets."
+   ],
+   "mentions": [
+    "Colchians",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Book V, Chapter III",
+   "people": [],
+   "words": 1095,
+   "passages": [
+    "Continuing their march that day and the next, on the third they reached Cerasus, a Hellenic city on the sea, and a colony of Sinope, in the country of the Colchians.",
+    "He left it behind in charge of Megabyzus, the sacristan of the goddess, thinking that the voyage on which he was starting was fraught with danger.",
+    "The plot, it so happened, had its own Selinus river flowing through it, just as at Ephesus the river Selinus flows past the temple of Artemis, and in both streams fish and mussels are to be found."
+   ],
+   "mentions": [
+    "Apollo",
+    "Cheirisophus",
+    "Clearchus",
+    "Colchians",
+    "Proxenus",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Book V, Chapter IV",
+   "people": [],
+   "words": 1777,
+   "passages": [
+    "So Timesitheus was sent, and came back with their chiefs.",
+    "It was situated in front of the city, or mother city, as it is called, which latter contains the high citadel of the Mossynoecians.",
+    "But when the Hellenes, instead of giving way, kept massing together more thickly, the barbarians fled from this place also, and in a body deserted the fortress."
+   ],
+   "mentions": [
+    "Xenophon"
    ]
   },
   {
@@ -480,6 +941,16 @@
      "from": 34,
      "from_label": "Book V, Chapter V"
     }
+   ],
+   "words": 1453,
+   "passages": [
+    "Through this country, friendly or hostile as the chance might be, the Hellenes marched, eight stages in all, and reached the Chalybes.",
+    "At Trapezus they gave us a market, and we paid for our provisions at a fair market price.",
+    "Their fellow-citizens and the state of Trapezus, for friendship's sake, have sent them with us to act as our guides."
+   ],
+   "mentions": [
+    "Carduchians",
+    "Xenophon"
    ]
   },
   {
@@ -493,6 +964,55 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2781,
+   "passages": [
+    "Hecatonymus rose and wished at once to offer an apology with regard to what he had said about the possibility of making friends with the Paphlagonians.",
+    "So when it reached the ears of the men of Sinope and the Heracleots, they sent to Timasion and pressed him to accept of a gratuity, in return for which he was to arrange for the departure of the troops.",
+    "They all held them up; only Silanus began shouting and vainly striving to maintain the right of departure for all who liked to depart."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Athenian",
+    "Boeotian",
+    "Cheirisophus",
+    "Clearchus",
+    "Cyrus",
+    "Hecatonymus",
+    "Hellene",
+    "Timasion",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Book V, Chapter VII",
+   "people": [],
+   "words": 2230,
+   "passages": [
+    "The words have a poetical ring about them: \"When Borrhas blows, fair voyages to Hellas.\"",
+    "After this, according to what the Cerasuntines state, there arrived three inhabitants of the place which had been attacked; three elderly men, seeking an interview with our public assembly.",
+    "The Cerasuntines, naturally enough, considering the incident they had lately witnessed, retired in terror to their vessels, and, upon my word, some of us did not feel too comfortable."
+   ],
+   "mentions": [
+    "Colchians",
+    "Cyrus",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Book V, Chapter VIII",
+   "people": [],
+   "words": 1575,
+   "passages": [
+    "Against Xenophon a charge was brought by certain people, who asserted that they had been beaten by him, and framed the indictment as one of personal outrage with violence (1).",
+    "Your remark was: 'Alive or not as he likes, I am not going to carry him' Then I struck you.",
+    "But if you really believe that these acts are the outcome of wanton insolence, I beg you to observe that although to-day, thank God!"
+   ],
+   "mentions": [
+    "Thessalian",
+    "Xenophon"
    ]
   },
   {
@@ -520,6 +1040,21 @@
      "from": 35,
      "from_label": "Book V, Chapter VI"
     }
+   ],
+   "words": 2341,
+   "passages": [
+    "After this some Aenianians (2) and Magnesians got up and fell to dancing the Carpaea, as it is called, under arms.",
+    "After him the Mantineans stepped upon the stage, and some other Arcadians also stood up; they had accoutred themselves in all their warlike finery.",
+    "Thus Xenophon sacrificed, and the god as plainly as might be gave him a sign, neither to demand the generalship, nor, if chosen, to accept the office."
+   ],
+   "mentions": [
+    "Cheirisophus",
+    "Clearchus",
+    "Cyrus",
+    "Menon",
+    "Thessalian",
+    "Timasion",
+    "Xenophon"
    ]
   },
   {
@@ -547,6 +1082,19 @@
      "from": 35,
      "from_label": "Book V, Chapter VI"
     }
+   ],
+   "words": 1342,
+   "passages": [
+    "Coasting past (the latter), they reached Heraclea (2), a Hellenic city and a colony of the Megarians, situated in the territory of the Mariandynians.",
+    "So, since these two appeared to be backward, the soldiers sent Lycon the Achaean, Callimachus the Parrhasian, and Agasias the Stymphalian.",
+    "As for Cheirisophus, he was at once so out of heart at the turn things had taken, and soured with the whole army, that he left it to his subordinate, Neon, to do just what he liked."
+   ],
+   "mentions": [
+    "Athenian",
+    "Cheirisophus",
+    "Clearchus",
+    "Thracians",
+    "Xenophon"
    ]
   },
   {
@@ -560,6 +1108,59 @@
      "from": 40,
      "from_label": "Book VI, Chapter III"
     }
+   ],
+   "words": 1471,
+   "passages": [
+    "As to Cheirisophus, that general prosecuted his march along the seaboard, and without check reached Calpe Haven.",
+    "As long as we are marching, let Timasion, with the cavalry, gallop on in front, but without losing sight of us; and let him examine all closely in front, so that nothing may escape our observation.",
+    "Timasion and the cavalry, who had the guides with them, and were moving on briskly in front, found themselves without knowing it at the very knoll upon which the Hellenes had been beleaguered."
+   ],
+   "mentions": [
+    "Achaeans",
+    "Arcadian",
+    "Cheirisophus",
+    "Hellene",
+    "Thracians",
+    "Timasion",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Book VI, Chapter IV",
+   "people": [],
+   "words": 1730,
+   "passages": [
+    "Other people with Cyrus won great success, they were told (1); why should it not be so with them?",
+    "Did Cheirisophus conceivably die of fever brought on by some poisonous draught? or did he take poison whilst suffering from fever? or did he die under treatment?",
+    "Things had now reached such a pass that the men actually came to Xenophon's tent to proclaim that they had no provisions."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Cheirisophus",
+    "Cleanor",
+    "Cyrus",
+    "Silanus",
+    "Thracians",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Book VI, Chapter V",
+   "people": [],
+   "words": 1845,
+   "passages": [
+    "It was Spithridates and Rhathines, sent by Pharnabazus with their force at their backs.",
+    "The last was posted on the left, with Phrasias, an Athenian, in command.",
+    "The latter, on their side, came forward eagerly to meet the charge, both the cavalry and the mass of the Bithynians; and these turned the peltasts."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Athenian",
+    "Hellene",
+    "Timasion",
+    "Xenophon"
    ]
   },
   {
@@ -580,6 +1181,17 @@
      "from": 28,
      "from_label": "Book IV, Chapter VII"
     }
+   ],
+   "words": 2597,
+   "passages": [
+    "Even the hostile tribes dwelling in the neighbourhood presently began to send envoys to Xenophon.",
+    "As to ourselves, as far as he could, he has ruined us; for, like the rest of us, he had heard how all but impossible it was for us to retreat by foot across the rivers and to reach Hellas in safety.",
+    "In answer to that Cleander said: \"Very well, if that is your disposition you can stay behind too, and we will take your case into consideration also.\""
+   ],
+   "mentions": [
+    "Cyrus",
+    "Lacedaemonian",
+    "Xenophon"
    ]
   },
   {
@@ -600,6 +1212,21 @@
      "from": 11,
      "from_label": "Book II, Chapter I"
     }
+   ],
+   "words": 2462,
+   "passages": [
+    "Now Seuthes the Thracian sent Medosades and begged Xenophon to use his influence to get the army across.",
+    "The Thracian Square, as it is called, is a fine site for manouvering, being bare of buildings and level.",
+    "This resolution was passed, and they sent Hieronymus an Eleian, with two others, Eurylochus an Arcadian and Philesius an Achaean, to deliver the message."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Asiatics",
+    "Cleander",
+    "Cleanor",
+    "Timasion",
+    "Tissaphernes",
+    "Xenophon"
    ]
   },
   {
@@ -634,6 +1261,21 @@
      "from": 45,
      "from_label": "Book VII, Chapter II"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "Meanwhile Anaxibius, on his coasting voyage, reached Parium, and, according to the terms of their agreement, he sent to Pharnabazus.",
+    "On hearing this Xenophon sent forward the rest of the party, but for himself pleaded that there was a sacrifice which he wished to offer.",
+    "On the first occasion you sent Medosades yonder, to Chalcedon, and you begged me to use my influence in favour of the army crossing over from Asia."
+   ],
+   "mentions": [
+    "Athenian",
+    "Cleander",
+    "Cleanor",
+    "Pharnabazus",
+    "Thracians",
+    "Timasion",
+    "Xenophon"
    ]
   },
   {
@@ -654,6 +1296,23 @@
      "from": 45,
      "from_label": "Book VII, Chapter II"
     }
+   ],
+   "words": 3216,
+   "passages": [
+    "In full conclave the soldiers met, with the exception of Neon's men, who remained about ten furlongs off.",
+    "When they were at the doors, and on the point of stepping in to dinner, they were met by a certain Heracleides, of Maronea (1).",
+    "Thereupon Seuthes went off, and Timasion with him, taking the Hellene squadron of something like forty troopers."
+   ],
+   "mentions": [
+    "Arcadian",
+    "Aristarchus",
+    "Athenian",
+    "Cleanor",
+    "Hellene",
+    "Seuthes",
+    "Thracians",
+    "Timasion",
+    "Xenophon"
    ]
   },
   {
@@ -667,6 +1326,18 @@
      "from": 47,
      "from_label": "Book VII, Chapter IV"
     }
+   ],
+   "words": 1443,
+   "passages": [
+    "As to the booty, he sent off Heracliedes to Perinthus to dispose of it, with a view to future pay for the soldiers.",
+    "After this, not many days had idly slipt away before the Thracians from the mountains came down and wished to arrange with Seuthes for terms of truce and hostages.",
+    "The Thracians took to their heels, according to their custom, swinging their light shields round their backs."
+   ],
+   "mentions": [
+    "Seuthes",
+    "Silanus",
+    "Thracians",
+    "Xenophon"
    ]
   },
   {
@@ -680,6 +1351,20 @@
      "from": 46,
      "from_label": "Book VII, Chapter III"
     }
+   ],
+   "words": 969,
+   "passages": [
+    "Crossing over in the direction of the Thracians above Byzantium, they reached the Delta, as it is called.",
+    "What he said annoyed Heracleides, who was afraid of being ousted from the friendship of Seuthes, and from that day forward he did his best to calumniate Xenophon before Seuthes.",
+    "Keeping the Pontus on their right, they passed through the millet-eating (3) Thracians, as they are called, and reached Salmydessus."
+   ],
+   "mentions": [
+    "Cleanor",
+    "Dardanian",
+    "Seuthes",
+    "Thracians",
+    "Timasion",
+    "Xenophon"
    ]
   },
   {
@@ -700,6 +1385,45 @@
      "from": 49,
      "from_label": "Book VII, Chapter VI"
     }
+   ],
+   "words": 2866,
+   "passages": [
+    "He stood within ear shot, and his interpreter by his side; not but what he could understand most of what was said in Greek himself.",
+    "If, indeed, since the time when Seuthes began to tell lies and cheat us about the pay, I have supported him in this, you may justly find fault with me and hate me.",
+    "When Polynicus and I asked Seuthes, what sort of a man he was?"
+   ],
+   "mentions": [
+    "Arcadian",
+    "Aristarchus",
+    "Athenian",
+    "Hellene",
+    "Heracleides",
+    "Lacedaemonian",
+    "Seuthes",
+    "Thracians",
+    "Tissaphernes",
+    "Xenophon"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Book VII, Chapter VII",
+   "people": [],
+   "words": 3186,
+   "passages": [
+    "Presently you made friends with us, and, thanks to us, by God's help you have won this country, out of which to-day you seek to drive us; a country which we held by our own strength and gave to you.",
+    "Of course to the mind of Heracleides this is all silly talk; since the one great object is to keep money by whatever means.",
+    "So for the moment he stayed there, but the next day Seuthes gave up to them what he had promised, and sent an escort to drive the cattle."
+   ],
+   "mentions": [
+    "Heracleides",
+    "Medocus",
+    "Medosades",
+    "Polynicus",
+    "Seuthes",
+    "Thibron",
+    "Thracians",
+    "Xenophon"
    ]
   },
   {
@@ -713,6 +1437,27 @@
      "from": 26,
      "from_label": "Book IV, Chapter V"
     }
+   ],
+   "words": 1625,
+   "passages": [
+    "From this place they sailed across to Lampsacus, and here Xenophon was met by Eucleides the soothsayer, a Phliasian, the son of Cleagoras, who painted \"the dreams (1)\" in the Lycium.",
+    "They are the Scirites of the Assyrian army who came over to Cyrus after the first battle.",
+    "As soon as Gongylus espied how few the Hellenes were and how large the attacking party, out he came himself, in spite of his mother, with his private force, wishing to share in the action."
+   ],
+   "mentions": [
+    "Agasias",
+    "Apollo",
+    "Carduchians",
+    "Colchians",
+    "Corylas",
+    "Cyrus",
+    "Mithridates",
+    "Pharnabazus",
+    "Seuthes",
+    "Thibron",
+    "Thracians",
+    "Tissaphernes",
+    "Xenophon"
    ]
   }
  ]

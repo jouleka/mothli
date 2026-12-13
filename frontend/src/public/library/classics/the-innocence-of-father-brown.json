@@ -1,7 +1,7 @@
 {
  "slug": "the-innocence-of-father-brown",
  "rank": 55,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 204,
  "title": "The Innocence of Father Brown",
  "author": "G. K. Chesterton",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7473,
+   "passages": [
+    "His lean face was dark by contrast, and ended in a curt black beard that looked Spanish and suggested an Elizabethan ruff.",
+    "M. Valentin looked at these two placards and fancied he had met this highly subtle form of humour before, and that somewhat recently.",
+    "But when Valentin thought of all that had happened in between, of all that had led him to his triumph, he racked his brains for the smallest rhyme or reason in it."
    ]
   },
   {
@@ -186,6 +192,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 7504,
+   "passages": [
+    "Aristide Valentin, Chief of the Paris Police, was late for his dinner, and some of his guests began to arrive before him.",
+    "Dr. Simon went through to the armoury and routed out Ivan, the public detective’s private detective.",
+    "Father Brown, who did not seem to share O’Brien’s sensibilities in the least, went up to the second head and examined it with his blinking care."
+   ],
+   "mentions": [
+    "Essex",
+    "Father Brown",
+    "M. Valentin"
    ]
   },
   {
@@ -231,6 +248,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 7622,
+   "passages": [
+    "The Vernon Hotel stood, as if by accident, in the corner of a square in Belgravia.",
+    "Father Brown took the paper without a word, and obediently went to look for the coat; it was not the first menial work he had done in his life.",
+    "He began to tell the story as easily as if he were telling it to an old friend by a Christmas fire."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -326,6 +353,16 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 5323,
+   "passages": [
+    "“Oh, don’t jump, Mr. Crook,” she called out in some alarm; “it’s much too high.”",
+    "“I will be pantaloon, if you like,” said Colonel Adams, taking his cigar out of his mouth, and speaking for the first and last time.",
+    "“Nothing of the sort shall be suggested,” said Colonel Adams, with a firm look at Fischer, which rather implied that some such thing had been suggested."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -385,6 +422,16 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 6474,
+   "passages": [
+    "“Mr. Angus,” she said steadily, “before there is a minute more of this nonsense I must tell you something about myself as shortly as I can.’”",
+    "Mr. Smythe, however, made no allusion to the ultimate ground of their antagonism, but said simply and explosively, “Has Miss Hope seen that thing on the window?”",
+    "The others all looked down also; and Flambeau used a fierce exclamation and a French gesture."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -419,6 +466,16 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 5624,
+   "passages": [
+    "For Scotland has a double dose of the poison called heredity; the sense of blood in the aristocrat, and the sense of doom in the Calvinist.",
+    "“My friend,” said Flambeau, turning in a kind of fury, “what does all that snuff mean?”",
+    "“Father,” said Flambeau in that infantile and heavy voice he used very seldom, “what are we to do?”"
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -462,6 +519,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 6952,
+   "passages": [
+    "The first of these two rooms was the study in which the celebrated Mr. Quinton wrote his wild Oriental poems and romances.",
+    "“That woman’s over-driven,” said Father Brown; “that’s the kind of woman that does her duty for twenty years, and then does something dreadful.”",
+    "Meanwhile Father Brown had made his way into the house, and now went to break the news to the wife of the dead man."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -503,6 +570,16 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 7403,
+   "passages": [
+    "When Flambeau took his month’s holiday from his office in Westminster he took it in a small sailing-boat, so small that it passed much of its time as a rowing-boat.",
+    "“I mean that we here are on the wrong side of the tapestry,” answered Father Brown.",
+    "The dizzy fight was balanced so long that hope began to revive in the protesting priest; by all common probability Paul must soon come back with the police."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -602,6 +679,16 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 6379,
+   "passages": [
+    "“I mean,” said Wilfred, without looking up, “do you ever think that God might strike you in the street?”",
+    "“No; he is in neither of those places,” said a small and colourless voice, which came from the little Roman priest who had joined the group.",
+    "“Do you mean to say, Barnes,” came the sharp voice of the cobbler, “that the hammer jumped up of itself and knocked the man down?”"
+   ],
+   "mentions": [
+    "Catholic",
+    "Father Brown"
    ]
   },
   {
@@ -648,6 +735,18 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 6184,
+   "passages": [
+    "“If a man were really healthy,” said Father Brown, “he would not bother to stare at it.”",
+    "Father Brown found Flambeau and some six other people standing round the enclosed space into which the lift commonly descended.",
+    "“There is a paper over here,” said the grim Miss Joan, in a somewhat singular voice."
+   ],
+   "mentions": [
+    "Catholic",
+    "Father Brown",
+    "Flambeau",
+    "Yankee"
    ]
   },
   {
@@ -712,6 +811,18 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 6899,
+   "passages": [
+    "The black hollows between the trunks of the trees looked like bottomless, black caverns of that Scandinavian hell, a hell of incalculable cold.",
+    "He was a well-known figure both here and on the Continent, a Spaniard named Espado; I knew him myself, a yellow-faced old dandy, with a hooked nose.",
+    "Of course, he found in the Old Testament anything that he wanted—lust, tyranny, treason."
+   ],
+   "mentions": [
+    "Catholic",
+    "Father Brown",
+    "Flambeau",
+    "Irishman"
    ]
   }
  ]

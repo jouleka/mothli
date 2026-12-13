@@ -1,7 +1,7 @@
 {
  "slug": "adventures-of-huckleberry-finn",
  "rank": 34,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76,
  "title": "Adventures of Huckleberry Finn",
  "author": "Mark Twain",
@@ -81,6 +81,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1412,
+   "passages": [
+    "Now the way that the book winds up is this: Tom and me found the money that the robbers hid in the cave, and it made us rich.",
+    "Her sister, Miss Watson, a tolerable slim old maid, with goggles on, had just come to live with her, and took a set at me now with a spelling-book.",
+    "Then I slipped down to the ground and crawled in among the trees, and, sure enough, there was Tom Sawyer waiting for me."
    ]
   },
   {
@@ -110,6 +116,47 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2372,
+   "passages": [
+    "Then Tom said he hadn’t got candles enough, and he would slip in the kitchen and get some more.",
+    "Tom said he slipped Jim’s hat off of his head and hung it on a limb right over him, and Jim stirred a little, but he didn’t wake.",
+    "But Tom give him five cents to keep quiet, and said we would all go home and meet next week, and rob somebody and kill some people."
+   ],
+   "mentions": [
+    "Miss Watson"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1682,
+   "passages": [
+    "Then Miss Watson she took me in the closet and prayed, but nothing come of it.",
+    "Well, about this time he was found in the river drownded, about twelve mile above town, so people said.",
+    "He said if I warn’t so ignorant, but had read a book called Don Quixote, I would know without asking."
+   ],
+   "mentions": [
+    "Ben Rogers",
+    "Miss Watson",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1374,
+   "passages": [
+    "The widow said I was coming along slow but sure, and doing very satisfactory.",
+    "Miss Watson’s nigger, Jim, had a hair-ball as big as your fist, which had been took out of the fourth stomach of an ox, and he used to do magic with it.",
+    "So the hair-ball talked to Jim, and Jim told it to me."
+   ],
+   "mentions": [
+    "Jim",
+    "Judge Thatcher",
+    "Miss Watson"
    ]
   },
   {
@@ -123,6 +170,44 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1621,
+   "passages": [
+    "“The widow, hey?—and who told the widow she could put in her shovel about a thing that ain’t none of her business?”",
+    "Next day he was drunk, and he went to Judge Thatcher’s and bullyragged him, and tried to make him give up the money; but he couldn’t, and then he swore he’d make the law force him.",
+    "He said he’d cowhide me till I was black and blue if I didn’t raise some money for him."
+   ],
+   "mentions": [
+    "Judge Thatcher"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2949,
+   "passages": [
+    "Well, pretty soon the old man was up and around again, and then he went for Judge Thatcher in the courts to make him give up that money, and he went for me, too, for not stopping school.",
+    "Yes, and I told ’em so; I told old Thatcher so to his face.",
+    "Why, they said he couldn’t be sold till he’d been in the State six months, and he hadn’t been there that long yet."
+   ],
+   "mentions": [
+    "Judge Thatcher",
+    "Miss Watson"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2681,
+   "passages": [
+    "He abused me a little for being so slow; but I told him I fell in the river, and that was what made me so long.",
+    "So he locked me in and took the skiff, and started off towing the raft about half-past three.",
+    "Jackson’s Island is good enough for me; I know that island pretty well, and nobody ever comes there."
+   ],
+   "mentions": [
+    "Tom Sawyer"
    ]
   },
   {
@@ -136,6 +221,48 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4501,
+   "passages": [
+    "They turned around the foot of the island and started up the channel on the Missouri side, under steam, and booming once in a while as they went.",
+    "“But mind, you said you wouldn’ tell—you know you said you wouldn’ tell, Huck.”",
+    "And Jim said you mustn’t count the things you are going to cook for dinner, because that would bring bad luck."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Jim",
+    "Judge Thatcher",
+    "Miss Watson",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1602,
+   "passages": [
+    "We tramped and clumb around all over it, and by-and-by found a good big cavern in the rock, most up to the top on the side towards Illinois.",
+    "The water was three or four foot deep on the island in the low places and on the Illinois bottom.",
+    "There was something laying on the floor in the far corner that looked like a man."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1438,
+   "passages": [
+    "After breakfast I wanted to talk about the dead man and guess out how he come to be killed, but Jim didn’t want to.",
+    "Then I slid out quiet and throwed the snakes clear away amongst the bushes; for I warn’t going to let Jim find out it was all my fault, not if I could help it.",
+    "It was as big a fish as was ever catched in the Mississippi, I reckon."
+   ],
+   "mentions": [
+    "Jim"
    ]
   },
   {
@@ -156,6 +283,18 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2884,
+   "passages": [
+    "So then they put it on him, you see; and while they was full of it, next day, back comes old Finn, and went boo-hooing to Judge Thatcher to get money to hunt for the nigger all over Illinois with.",
+    "Somehow it didn’t seem to me that I said it was Mary before, so I didn’t look up—seemed to me I said it was Sarah; so I felt sort of cornered, and was afeared maybe I was looking it, too.",
+    "Don’t forget and tell me it’s Elexander before you go, and then get out by saying it’s George Elexander when I catch you."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Judge Thatcher",
+    "Tom Sawyer"
    ]
   },
   {
@@ -176,6 +315,16 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2858,
+   "passages": [
+    "If the men went to the island I just expect they found the camp fire I built, and watched it all night for Jim to come.",
+    "The fifth night below St. Louis we had a big storm after midnight, with a power of thunder and lightning, and the rain poured down in a solid sheet.",
+    "The man on the floor would shrivel up and say, “Oh, please don’t, Bill; I hain’t ever goin’ to tell.”"
+   ],
+   "mentions": [
+    "Jim",
+    "Tom Sawyer"
    ]
   },
   {
@@ -203,6 +352,18 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2009,
+   "passages": [
+    "So we went a-quaking and shaking down the stabboard side, and slow work it was, too—seemed a week before we got to the stern.",
+    "Then Jim manned the oars, and we took out after our raft.",
+    "It did seem a powerful long time before Jim’s light showed up; and when it did show, it looked like it was a thousand mile off."
+   ],
+   "mentions": [
+    "Bill",
+    "Jim",
+    "Packard",
+    "Tom Sawyer"
    ]
   },
   {
@@ -216,6 +377,32 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1523,
+   "passages": [
+    "We skipped out and looked; but it warn’t nothing but the flutter of a steamboat’s wheel away down, coming around the point; so we come back.",
+    "Dah’s de stump, dah—dat’s one er de women; heah’s you—dat’s de yuther one; I’s Sollermun; en dish yer dollar bill’s de chile.",
+    "So I went to talking about other kings, and let Solomon slide."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Miss Watson"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2432,
+   "passages": [
+    "We judged that three nights more would fetch us to Cairo, at the bottom of Illinois, where the Ohio River comes in, and that was what we was after.",
+    "When I got to it Jim was setting there with his head down between his knees, asleep, with his right arm hanging over the steering-oar.",
+    "So Jim went to work and told me the whole thing right through, just as it happened, only he painted it up considerable."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim"
    ]
   },
   {
@@ -229,6 +416,17 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3399,
+   "passages": [
+    "It was Jack-o’-lanterns, or lightning bugs; so he set down again, and went to watching, same as before.",
+    "Then I thought a minute, and says to myself, hold on; s’pose you’d a done right and give Jim up, would you felt better than what you do now?",
+    "Jim was awful disappointed, but I said never mind, Cairo would be the next place, I reckoned."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Miss Watson"
    ]
   },
   {
@@ -263,6 +461,16 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3323,
+   "passages": [
+    "“Why, bless you, Saul, the poor thing’s as wet as he can be; and don’t you reckon it may be he’s hungry?”",
+    "Then it was most daylight and everybody went to bed, and I went to bed with Buck, and when I waked up in the morning, drat it all, I had forgot what my name was.",
+    "The old lady took care of the room herself, though there was plenty of niggers, and she sewed there a good deal and read her Bible there mostly."
+   ],
+   "mentions": [
+    "Bill",
+    "Tom Sawyer"
    ]
   },
   {
@@ -304,6 +512,34 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4740,
+   "passages": [
+    "One day Buck and me was away out in the woods hunting, and heard a horse coming.",
+    "Him and his horse both went home pretty leaky and crippled, but the Grangerfords had to be fetched home—and one of ’em was dead, and another died the next day.",
+    "Buck said his father and brothers ought to waited for their relations—the Shepherdsons was too strong for them."
+   ],
+   "mentions": [
+    "Bob",
+    "Buck",
+    "Huck",
+    "Jim",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3288,
+   "passages": [
+    "Two or three days and nights went by; I reckon I might say they swum by, they slid along so quiet and smooth and lovely.",
+    "So I told you I was expecting trouble myself, and would scatter out with you.",
+    "Well, he cried and took on so that me and Jim didn’t know hardly what to do, we was so sorry—and so glad and proud we’d got him with us, too."
+   ],
+   "mentions": [
+    "Buck",
+    "Jim"
    ]
   },
   {
@@ -331,6 +567,16 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3530,
+   "passages": [
+    "Pa was pretty poor, and had some debts; so when he’d squared up there warn’t nothing left but sixteen dollars and our nigger, Jim.",
+    "So the duke he told him all about who Romeo was and who Juliet was, and said he was used to being Romeo, so the king could be Juliet.",
+    "It said he run away from St. Jacques’ plantation, forty mile below New Orleans, last winter, and likely went north, and whoever would catch him and send him back he could have the reward and expenses."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim"
    ]
   },
   {
@@ -365,6 +611,46 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3528,
+   "passages": [
+    "Some of the fences had been whitewashed, some time or another, but the duke said it was in Clumbus’s time, like enough.",
+    "All the loafers looked glad; I reckoned they was used to having fun out of Boggs.",
+    "Colonel Sherburn he tossed his pistol onto the ground, and turned around on his heels and walked off."
+   ],
+   "mentions": [
+    "Bill",
+    "Buck",
+    "Jim"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2030,
+   "passages": [
+    "They swarmed up in front of Sherburn’s palings as thick as they could jam together, and you couldn’t hear yourself think for the noise.",
+    "You brought part of a man—Buck Harkness, there—and if you hadn’t had him to start you, you’d a taken it out in blowing.",
+    "So the duke said these Arkansaw lunkheads couldn’t come up to Shakespeare; what they wanted was low comedy—and maybe something ruther worse than low comedy, he reckoned."
+   ],
+   "mentions": [
+    "Buck"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2239,
+   "passages": [
+    "Them rapscallions took in four hundred and sixty-five dollars in that three nights.",
+    "“But, Huck, dese kings o’ ourn is reglar rapscallions; dat’s jist what dey is; dey’s reglar rapscallions.”",
+    "That’s the kind of a bug Henry was; and if we’d a had him along ’stead of our kings he’d a fooled that town a heap worse than ourn done."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim"
    ]
   },
   {
@@ -409,6 +695,15 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2317,
+   "passages": [
+    "So the duke said it was kind of hard to have to lay roped all day, and he’d cipher out some way to get around it.",
+    "Peter and George were the only ones that come out here; George was the married brother; him and his wife both died last year.",
+    "And all the time he was a-doing it he tried to talk like an Englishman; and he done it pretty well, too, for a slouch."
+   ],
+   "mentions": [
+    "Jim"
    ]
   },
   {
@@ -443,6 +738,17 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2832,
+   "passages": [
+    "Then Mary Jane she fetched the letter her father left behind, and the king he read it out loud and cried over it.",
+    "“Blest if the old Nonesuch ain’t a heppin’ us out agin,” and he begun to haul out yaller-jackets and stack them up.",
+    "Mary Jane she went for him, Susan and the hare-lip went for the duke, and then such another hugging and kissing I never see yet."
+   ],
+   "mentions": [
+    "Dr. Robinson",
+    "Mr. Wilks",
+    "William"
    ]
   },
   {
@@ -472,6 +778,16 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2899,
+   "passages": [
+    "So Mary Jane took us up, and she showed them their rooms, which was plain but nice.",
+    "Then Mary Jane she took another inning, and went in sweet and lovely again—which was her way; but when she got done there warn’t hardly anything left o’ poor Hare-lip.",
+    "The duke he grumbled; said the bag of gold was enough, and he didn’t want to go no deeper—didn’t want to rob a lot of orphans of everything they had."
+   ],
+   "mentions": [
+    "Joe",
+    "William"
    ]
   },
   {
@@ -485,6 +801,17 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2639,
+   "passages": [
+    "There warn’t nobody around but the family and the widow Bartley and our tribe.",
+    "So, says I, s’pose somebody has hogged that bag on the sly?—now how do I know whether to write to Mary Jane or not?",
+    "Both of them gave a little jump, and looked like they hadn’t ever expected it, and then like they had ."
+   ],
+   "mentions": [
+    "Mary Jane",
+    "Mr. Wilks",
+    "William"
    ]
   },
   {
@@ -519,6 +846,53 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3581,
+   "passages": [
+    "“Miss Mary Jane, is there any place out of town a little ways where you could go and stay three or four days?”",
+    "She had the grit to pray for Judus if she took the notion—there warn’t no back-down to her, I judge.",
+    "Hain’t your uncles obleegd to get along home to England as fast as they can?"
+   ],
+   "mentions": [
+    "Jim",
+    "Mary Jane",
+    "Mr. Wilks",
+    "Tom Sawyer",
+    "Uncle Harvey",
+    "William"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 3703,
+   "passages": [
+    "Pretty soon he begun to speak, and I see straight off he pronounced like an Englishman—not the king’s way, though the king’s was pretty good for an imitation.",
+    "If they have, won’t the complices get away with that bag of gold Peter Wilks left?",
+    "As we went by our house I wished I hadn’t sent Mary Jane out of town; because now if I could tip her the wink she’d light out and save me, and blow on our dead-beats."
+   ],
+   "mentions": [
+    "Jim",
+    "King Lear",
+    "Mary Jane",
+    "Mr. Wilks",
+    "Uncle Harvey",
+    "William"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1204,
+   "passages": [
+    "Jim said it was so; and the king told him to shut up, and said, “Oh, yes, it’s mighty likely!” and shook me up again, and said he reckoned he’d drownd me.",
+    "For if it hadn’t been for that, they’d a jailed us till them Englishmen’s baggage come—and then—the penitentiary, you bet!",
+    "Of course when they got to snoring we had a long gabble, and I told Jim everything."
+   ],
+   "mentions": [
+    "Jim"
    ]
   },
   {
@@ -539,6 +913,18 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3692,
+   "passages": [
+    "We begun to come to trees with Spanish moss on them, hanging down from the limbs like long, gray beards.",
+    "Miss Watson, your runaway nigger Jim is down here two mile below Pikesville, and Mr. Phelps has got him and he will give him up for the reward if you send.",
+    "Maybe you can get him to believe that Jim is your nigger—some idiots don’t require documents—leastways I’ve heard there’s such down South here."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Miss Watson",
+    "Tom Sawyer"
    ]
   },
   {
@@ -566,6 +952,15 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2265,
+   "passages": [
+    "But I go a good deal on instinct; and my instinct said she would be coming up—from down towards Orleans.",
+    "But I couldn’t get no show, Mrs. Phelps kept it up and run on so.",
+    "And I explained all about how we blowed out a cylinder-head at the mouth of White River, and it took us three days to fix it."
+   ],
+   "mentions": [
+    "Tom Sawyer"
    ]
   },
   {
@@ -586,6 +981,37 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2628,
+   "passages": [
+    "It was the most astonishing speech I ever heard—and I’m bound to say Tom Sawyer fell considerable in my estimation.",
+    "There was plenty other farmer-preachers like that, and done the same way, down South.",
+    "Uncle Silas he asked a pretty long blessing over it, but it was worth it; and it didn’t cool it a bit, neither, the way I’ve seen them kind of interruptions do lots of times."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Jim",
+    "Miss Watson",
+    "Silas",
+    "Tom Sawyer",
+    "William"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2171,
+   "passages": [
+    "He told me what it was, and I see in a minute it was worth fifteen of mine for style, and would make Jim just as free a man as mine would, and maybe get us all killed besides.",
+    "It warn’t no use to say any more; because when he said he’d do a thing, he always done it.",
+    "“No, sah,” says Jim; “ I hain’t said nothing, sah.”"
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Silas",
+    "Tom Sawyer"
    ]
   },
   {
@@ -599,6 +1025,55 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2661,
+   "passages": [
+    "And there’s Jim chained by one leg, with a ten-foot chain, to the leg of his bed: why, all you got to do is to lift up the bedstead and slip off the chain.",
+    "“Why, Tom Sawyer, how you talk,” I says; “Jim ain’t got no use for a rope ladder.”",
+    "He said if I’d a wanted it to hide a knife in, and smuggle it to Jim to kill the seneskal with, it would a been all right."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Huck",
+    "Jim",
+    "Silas",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2155,
+   "passages": [
+    "When I got up stairs I looked out at the window and see Tom doing his level best with the lightning-rod, but he couldn’t come it, his hands was so sore.",
+    "That night we went down the lightning-rod a little after ten, and took one of the candles along, and listened under the window-hole, and heard Jim snoring; so we pitched it in, and it didn’t wake him.",
+    "In the morning we went out to the woodpile and chopped up the brass candlestick into handy sizes, and Tom put them and the pewter spoon in his pocket."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Huck",
+    "Jim",
+    "Silas",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 2568,
+   "passages": [
+    "“Well, Sally, I’m in fault, and I acknowledge it; I’ve been remiss; but I won’t let to-morrow go by without stopping up them holes.”",
+    "I’d a heard her if she’d a said it to herself, let alone speaking it out; and I’d a got up and obeyed her if I’d a been dead.",
+    "“Hang the troublesome rubbage, ther’s ten now!” and she looked huffy and bothered both."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Jim",
+    "Silas",
+    "Tom Sawyer",
+    "William"
    ]
   },
   {
@@ -612,6 +1087,50 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 2510,
+   "passages": [
+    "Making them pens was a distressid tough job, and so was the saw; and Jim allowed the inscription was going to be the toughest of all.",
+    "Our hole was pretty big, but it warn’t big enough to get the grindstone through; but Jim he took the pick and soon made it big enough.",
+    "But he studied it over, and then said Jim would have to worry along the best he could with an onion."
+   ],
+   "mentions": [
+    "Huck",
+    "Jim",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 2117,
+   "passages": [
+    "But we got them laid in, and all the other things; and you never see a cabin as blithesome as Jim’s was when they’d all swarm out for music and go for him.",
+    "It was the most undigestible sawdust I ever see; and Tom said the same.",
+    "So Tom he wrote the nonnamous letter, and I smouched the yaller wench’s frock that night, and put it on, and shoved it under the front door, the way Tom told me to."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Jim",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2304,
+   "passages": [
+    "“I hain’t been doing a single thing, Aunt Sally, I hope to gracious if I have.”",
+    "But we got under all right, and out through the hole, swift but soft—Jim first, me next, and Tom last, which was according to Tom’s orders.",
+    "So I said I would, and left, and Jim was to hide in the woods when he see the doctor coming till he was gone again."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Huck",
+    "Jim",
+    "Tom Sawyer"
    ]
   },
   {
@@ -681,6 +1200,39 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 2657,
+   "passages": [
+    "So away I shoved, and turned the corner, and nearly rammed my head into Uncle Silas’s stomach!",
+    "“An’ look at that-air ladder made out’n rags, Sister Hotchkiss,” says old Mrs. Damrell; “what in the name o’ goodness could he ever want of—”",
+    "Laws knows I wanted to go bad enough to see about Tom, and was all intending to go; but after that I wouldn’t a went, not for kingdoms."
+   ],
+   "mentions": [
+    "Aunt Sally",
+    "Silas",
+    "Tom Sawyer"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 3800,
+   "passages": [
+    "Then they all agreed that Jim had acted very well, and was deserving to have some notice took of it, and reward.",
+    "In about half an hour Aunt Sally comes gliding in, and there I was, up a stump again!",
+    "Aunt Sally she was one of the mixed-upest-looking persons I ever see—except one, and that was Uncle Silas, when he come in and they told it all to him."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Aunt Sally",
+    "Huck",
+    "Jim",
+    "Judge Thatcher",
+    "Miss Watson",
+    "Mrs. Phelps",
+    "Silas",
+    "Tom Sawyer"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "a-portrait-of-the-artist-as-a-young-man",
  "rank": 140,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 4217,
  "title": "A Portrait of the Artist as a Young Man",
  "author": "James Joyce",
@@ -155,6 +155,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 17702,
+   "passages": [
+    "The moocow came down the road where Betty Byrne lived: she sold lemon platt.",
+    "Brother Michael was standing at the door of the infirmary and from the door of the dark cabinet on his right came a smell like medicine.",
+    "But there was no play on the football grounds for cricket was coming: and some said that Barnes would be prof and some said it would be Flowers."
    ]
   },
   {
@@ -224,6 +230,21 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 14647,
+   "passages": [
+    "On Sundays Stephen with his father and his granduncle took their constitutional.",
+    "Two boys were standing in the shelter of a doorway, smoking, and before he reached them he had recognised Heron by his voice.",
+    "During these halts Stephen stood awkwardly behind the two men, weary of the subject and waiting restlessly for the slow march to begin again."
+   ],
+   "mentions": [
+    "Dante",
+    "Eileen",
+    "Father Dolan",
+    "Mr Dedalus",
+    "Mrs Dedalus",
+    "Stephen",
+    "Uncle Charles"
    ]
   },
   {
@@ -244,6 +265,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 16566,
+   "passages": [
+    "The music came nearer and he recalled the words, the words of Shelley’s fragment upon the moon wandering companionless, pale for weariness.",
+    "But he imagined that he stood near Emma in a wide land and, humbly and in tears, bent and kissed the elbow of her sleeve.",
+    "He had sinned so deeply against heaven and before God that he was not worthy to be called God’s child."
+   ],
+   "mentions": [
+    "Brother Michael",
+    "Father Arnall",
+    "Heron",
+    "Mr Tate",
+    "Stephen"
    ]
   },
   {
@@ -313,6 +347,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 9560,
+   "passages": [
+    "Gradually, as his soul was enriched with spiritual knowledge, he saw the whole world forming one vast symmetrical expression of God’s power and love.",
+    "But you must be quite sure, Stephen, that you have a vocation because it would be terrible if you found afterwards that you had none.",
+    "He turned seaward from the road at Dollymount and as he passed on to the thin wooden bridge he felt the planks shaking with the tramp of heavily shod feet."
+   ],
+   "mentions": [
+    "Mary",
+    "Stephen"
    ]
   },
   {
@@ -433,6 +477,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 26369,
+   "passages": [
+    "The yellow dripping had been scooped out like a boghole and the pool under it brought back to his memory the dark turfcoloured water of the bath in Clongowes.",
+    "In reply to a question of Stephen’s his eyes and his voice came forth again from their lurkingplaces.",
+    "He walked on across the hall with Dixon, leaving Cranly to take leave elaborately of the dwarf."
+   ],
+   "mentions": [
+    "Blessed Virgin",
+    "Dante",
+    "Mary",
+    "Mr Dedalus",
+    "Nash",
+    "Stephen"
    ]
   }
  ]

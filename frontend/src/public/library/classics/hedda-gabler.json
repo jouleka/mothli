@@ -1,7 +1,7 @@
 {
  "slug": "hedda-gabler",
  "rank": 242,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 4093,
  "title": "Hedda Gabler",
  "author": "Henrik Ibsen",
@@ -94,6 +94,12 @@
      "from": 1,
      "from_label": "Act I"
     }
+   ],
+   "words": 8799,
+   "passages": [
+    "Well, fortunately, Judge Brack has secured the most favourable terms for me, so he said in a letter to Hedda.",
+    "Aunt Julia must have brought them for you.",
+    "And besides, you said so yourself, to Tesman."
    ]
   },
   {
@@ -109,6 +115,59 @@
      "from": 2,
      "from_label": "Act II"
     }
+   ],
+   "words": 7577,
+   "passages": [
+    "It was more than my other adorers were prepared to do for me, my dear Judge.",
+    "Uh—the rooms all seem to smell of lavender and dried rose-leaves.—But perhaps it's Aunt Julia that has brought that scent with her.",
+    "Yes, Hedda, and when I made my confessions to you—told you about myself, things that at that time no one else knew!"
+   ],
+   "mentions": [
+    "Berta",
+    "Brack",
+    "Hedda",
+    "Miss Tesman",
+    "Mrs. Elvsted",
+    "Tesman"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act III",
+   "people": [],
+   "words": 5148,
+   "passages": [
+    "We broke up—the last of us at any rate—all together; and Brack came with us to get a breath of fresh air.",
+    "But I thought that, as a friend of the family, it was my duty to supply you and Tesman with a full account of his nocturnal exploits.",
+    "Yes, I gathered that you had had an exceedingly jolly evening at Judge Brack's."
+   ],
+   "mentions": [
+    "Brack",
+    "Hedda",
+    "Lovborg",
+    "Miss Tesman",
+    "Mrs. Elvsted",
+    "Tesman"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act IV",
+   "people": [],
+   "words": 4353,
+   "passages": [
+    "Yes, Hedda, here I am, in mourning and forlorn; for now my poor sister has at last found peace.",
+    "No. And the people knew nothing about him.",
+    "For I must tell you—Eilert Lovborg was found shot in—in Mademoiselle Diana's boudoir."
+   ],
+   "mentions": [
+    "Berta",
+    "Brack",
+    "Hedda",
+    "Lovborg",
+    "Miss Tesman",
+    "Mrs. Elvsted",
+    "Tesman"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-lost-continent",
  "rank": 229,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 149,
  "title": "The Lost Continent",
  "author": "Edgar Rice Burroughs",
@@ -74,6 +74,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 6030,
+   "passages": [
+    "Then came the fruition of that historic propaganda which is best described by its own slogan: “The East for the East—the West for the West,” and all further intercourse was stopped by statute.",
+    "It was about six bells of the forenoon watch that Johnson returned to the bridge after an absence of some thirty minutes.",
+    "We all looked on in the direction he had indicated, and there, a short distance above the horizon, we saw the outlines of the Coldwater silhouetted against the sky."
    ]
   },
   {
@@ -94,6 +100,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2116,
+   "passages": [
+    "“You are going to try to make Europe, sir?” asked Taylor, the young man who had last spoken.",
+    "It was not until the third day that we raised land, dead ahead, which I took, from my map, to be the isles of Scilly.",
+    "Delcarte we had left in charge of the boat; but Snider and Taylor were with me, and following my example, each engaged in the fascinating sport of prospecting for antiques."
+   ],
+   "mentions": [
+    "Lieutenant Alvarez"
    ]
   },
   {
@@ -121,6 +136,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3310,
+   "passages": [
+    "As we came in sight of it we saw Delcarte a hundred yards inland from the launch, leaning over something which lay upon the ground.",
+    "We entered the Solent about ten o’clock one morning, and I must confess that my heart sank as we came close to shore.",
+    "He had never heard of it, or of the Atlantic Ocean which I told him separated his country from mine."
+   ],
+   "mentions": [
+    "Delcarte",
+    "Taylor"
    ]
   },
   {
@@ -141,6 +166,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 8724,
+   "passages": [
+    "But we have a legend—a very old, old legend, that once the men from there came across to Grabritin.",
+    "The fact that Buckingham stood within a pace of us and was an interested listener appeared not to temper her expressions in the slightest.",
+    "We heard them coming down the trench, and I bade Mary hide in a corner, lest she be discovered and punished."
+   ],
+   "mentions": [
+    "Delcarte",
+    "Snider",
+    "Taylor",
+    "Wight"
    ]
   },
   {
@@ -168,6 +205,12 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3915,
+   "passages": [
+    "Contrary to our expectations, we found little indication that lions in any great numbers laired in this part of ancient London.",
+    "But at last it gave, and just as another lion mounted to the top of the stairway it swung in, and I pushed Victory across the threshold.",
+    "Following, came others, while Victory and I crouched in hiding behind a clump of bushes close to the bank of the river."
    ]
   },
   {
@@ -181,6 +224,37 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3943,
+   "passages": [
+    "Then I introduced them to Victory, and told them that she was queen of England.",
+    "Taking the antelope with us, we all returned to the launch, where we found Taylor as delighted to see me alive again as Delcarte had been.",
+    "Running toward it, I saw that it was Thirty-six, and as I stopped and raised the Grabritinl’s head in my arms, I heard a faint moan break from his lips."
+   ],
+   "mentions": [
+    "Delcarte",
+    "Snider",
+    "Taylor",
+    "Victory",
+    "Victoryl"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1675,
+   "passages": [
+    "Every time this vision presented itself I felt myself turn cold with rage and hate against Snider.",
+    "We had shot a deer just before our halt, and, as Taylor and Delcarte were preparing it, I walked down to the water to fill our canteens.",
+    "They say that dead men tell no tales, but Snider told the story of his end as clearly as though the dead lips had parted and poured forth the truth."
+   ],
+   "mentions": [
+    "Delcarte",
+    "Snider",
+    "Taylor",
+    "Victory",
+    "Victoryl"
    ]
   },
   {
@@ -215,6 +289,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4336,
+   "passages": [
+    "Delcarte and Taylor were now in mid-stream, coming toward us, and I called to them to keep aloof until I knew whether the intentions of my captors were friendly or otherwise.",
+    "These men are recruited, so the colonel told me, from among the conquered tribes of Africa.",
+    "She answered him in Abyssinian, but brokenly and with an accent that betrayed how recently she had acquired her slight knowledge of the tongue."
+   ],
+   "mentions": [
+    "Delcarte",
+    "Snider",
+    "Taylor",
+    "Victory"
    ]
   },
   {
@@ -228,6 +314,22 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3724,
+   "passages": [
+    "He staggered back, dropping Victory to the floor, and then he cried aloud for the guard, and came at me.",
+    "And I approached her, a greater gladness in my heart than I had felt since the moment that I knew the Coldwater must be swept beyond thirty.",
+    "We marched for many days—so many that I lost count of them—and at last we came to another city—a Chinese city this time—which stands upon the site of ancient Moscow."
+   ],
+   "mentions": [
+    "Abyssinian",
+    "Delcarte",
+    "Lieutenant Alvarez",
+    "Menelek",
+    "Snider",
+    "Taylor",
+    "Victory",
+    "Victoryl"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-gay-adventure",
  "rank": 201,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 33823,
  "title": "The Gay Adventure: A Romance",
  "author": "Richard Bird",
@@ -60,6 +60,12 @@
      "from": 1,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2511,
+   "passages": [
+    "At eleven-thirty Lionel found himself enjoying a tête-à-tête supper in a Bloomsbury flat.",
+    "He knew that he would be in love with her if Lukos were dead.",
+    "\"Breakfast is at half past nine,\" said Mizzi, as she drew a curtain."
    ]
   },
   {
@@ -80,6 +86,16 @@
      "from": 2,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3028,
+   "passages": [
+    "So when Mizzi hoped that monsieur had slept well, he said gravely, \"Perfectly, ma p'tite ,\" and asked for the morning's newspaper.",
+    "One lay at that moment in the office of Ashford Billing, a prominent manager; she knew him, and promised to spur him to read Lionel's play himself.",
+    "\"But why hasn't Mizzi set supper?\" asked Beatrice, pausing in the act of taking off her hat."
+   ],
+   "mentions": [
+    "Lionel",
+    "Mizzi"
    ]
   },
   {
@@ -97,6 +113,12 @@
      "from": 3,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3571,
+   "passages": [
+    "Mr. Brown went about the business with a methodical earnestness, buying in the first instance a new lounge suit and an appropriate tie.",
+    "She came again a fortnight later on a similar errand, and this time Mr. Brown dared to unbend from his official attitude and remark that it was fine weather.",
+    "Henry Brown, a whirl of conflicting emotions, looked gaily out into the street."
    ]
   },
   {
@@ -140,6 +162,12 @@
      "from": 4,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2323,
+   "passages": [
+    "As the uncongenial task went on, Robert reflected disconsolately that his bid for freedom had not met with much success.",
+    "As Robert knew nothing of flowers, he employed a man to do what was necessary in the way of digging and planting.",
+    "His misgivings had a solid foundation; and with a dismal determination Robert cautiously got out of bed."
    ]
   },
   {
@@ -153,6 +181,21 @@
      "from": 5,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2889,
+   "passages": [
+    "At Robert's command he turned with a violent start: the lady started, too, but in a moment recovered her composure and laughed.",
+    "\"What the——\" \"Oh, do wait !\" said Beatrice pettishly; and he collapsed, as was only fitting.",
+    "\"Yes,\" answered Mrs. Hedderwick, divided between resentment and a thirst for knowledge."
+   ],
+   "mentions": [
+    "Alicia",
+    "Beatrice",
+    "Lionel",
+    "Mizzi",
+    "Mr. Hedderwick",
+    "Mrs. Hedderwick",
+    "Robert Hedderwick"
    ]
   },
   {
@@ -168,6 +211,12 @@
      "from": 6,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2724,
+   "passages": [
+    "Dinner at his club had failed to produce any congenial spirits, and in desperation he went to the Tivoli.",
+    "It is enough to say that at four o'clock he found himself, still wakeful, in Covent Garden, watching the market-men at work.",
+    "But they found a bond of union in a Pepysian interest in the novel and unusual, though each approached it from a different standpoint."
    ]
   },
   {
@@ -181,6 +230,17 @@
      "from": 7,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2295,
+   "passages": [
+    "The little man considered a moment, and then—— \"My name is Hedderwick,\" he said frankly.",
+    "He meant it as a joke, and trembled as he saw Tony's face light up with amusement.",
+    "They walked in silence till they were clear of the crowd, and then Robert paused."
+   ],
+   "mentions": [
+    "Mr. Hedderwick",
+    "Robert Hedderwick",
+    "Tony Wild"
    ]
   },
   {
@@ -201,6 +261,41 @@
      "from": 8,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3261,
+   "passages": [
+    "The said guest had arrived two days before with a view to golf, for the Shereling links were well known.",
+    "By taking a cab he reached Euston in time, and at last was established in the train.",
+    "He knew no one of the name of Arkwright, nor had he ever claimed acquaintance with a twin."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Mizzi",
+    "Mr. Hedderwick",
+    "Robert Hedderwick",
+    "Tony Wild"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2924,
+   "passages": [
+    "Regardless of Mrs. Peters' late instructions, the odd-job man dropped a generous portion of grass and stood transfixed.",
+    "The footsteps passed, but before they began to grow fainter Henry Brown repeated the salutation.",
+    "Surely not, as the stranger is Tony Wild, who has left Mr. Hedderwick exhausted at The Happy Heart, while he strolls out to examine the lie of the land."
+   ],
+   "mentions": [
+    "Alicia",
+    "Beatrice",
+    "Henry Brown",
+    "Lionel",
+    "Miss Arkwright",
+    "Mizzi",
+    "Mr. Hedderwick",
+    "Tony Wild"
    ]
   },
   {
@@ -216,6 +311,19 @@
      "from": 2,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3003,
+   "passages": [
+    "After Beatrice had bidden Lionel good-by in the early dawn she did the most sensible thing possible: she went to bed.",
+    "\"Husband\" brought a smile, a blush and a frown to the face of Beatrice, and it is to be hoped that the shade of Lukos noticed the blush as well as the smile.",
+    "Billing, who had had the kudos of giving Beatrice her first chance, felt his heart sink."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Blair",
+    "Mizzi",
+    "Mr. Mortimer"
    ]
   },
   {
@@ -252,6 +360,23 @@
      "from": 11,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3139,
+   "passages": [
+    "Last, but not least, she persuaded her husband to have the inn called The Happy Heart, instead of The Bull and Dog.",
+    "Robert did the same, for in the porch they heard the voice of Lionel—or \"Billy,\" as they had named their anonymous friend—in conversation with the landlord.",
+    "It was no time for half measures, and Tony felt obliged to be as realistic as possible in the interests of his friend."
+   ],
+   "mentions": [
+    "Alicia",
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Mizzi",
+    "Mr. Hedderwick",
+    "Mrs. Hedderwick",
+    "Robert Hedderwick",
+    "Tony Wild"
    ]
   },
   {
@@ -272,6 +397,39 @@
      "from": 12,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2628,
+   "passages": [
+    "He smote again and a shower of stinging sand whipped sharply in his face. \" Whee! \" he said distinctly, and Lionel's cheek tingled in sympathy.",
+    "Had he waited till the other had done a hole in three, or at least made one good approach, Lionel might have found him good-humored, conversational, entertaining.",
+    "\"It was a revival of the play,\" she said with a blush, and Lionel was glad to notice that she had at least one human trait."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Miss Blair",
+    "Mizzi",
+    "Mr. Mortimer"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2685,
+   "passages": [
+    "Do not be discouraged that you have not seen Mizzi yet, and that you have been unable to approach the ambassador again.",
+    "\"In some things I am a faddist,\" Miss Arkwright had said the morning after his arrival.",
+    "They were talking one afternoon of Christian Science, and Lionel asked her if she really believed there was no such thing as pain."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Mizzi",
+    "Mr. Mortimer",
+    "Mrs. Wetherby"
    ]
   },
   {
@@ -285,6 +443,40 @@
      "from": 14,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3419,
+   "passages": [
+    "Lionel, you may be sure, did not offer to go: he was obeying Beatrice (who had not written again, though he sent a daily bulletin to London), and was in no hurry to study fresh characters.",
+    "You who condemn the road of Lionel are asked to remember the stony paths he had trodden without complaint.",
+    "\"Not a bit,\" said the vicar, the sole possessor of a telephone in Shereling."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Mr. Bangs",
+    "Mr. Wild",
+    "Robert Hedderwick",
+    "Tony Wild"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2466,
+   "passages": [
+    "\"Thank Heaven I have no daughter in the house!\" thought Mrs. Peters in a paroxysm of resentful propriety.",
+    "\"Done?\" he asked laconically, and Henry Brown smiled with content.",
+    "Mrs. Peters suddenly assumed so dreadful an aspect that he shrank aghast and began to fumble for excuses."
+   ],
+   "mentions": [
+    "Alicia",
+    "Henry Brown",
+    "Mr. Bangs",
+    "Mr. Wild",
+    "Robert Hedderwick",
+    "Tony Wild"
    ]
   },
   {
@@ -298,6 +490,20 @@
      "from": 13,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3220,
+   "passages": [
+    "There was still no word from Beatrice, and the watching brief he held began to look like a permanency.",
+    "He felt rather a fool, but was pleased to note that Miss Arkwright looked neither ill-at-ease nor disappointed.",
+    "She—but Beatrice had warned him—unnecessarily, had been his foolish thought—against the wiles of Winifred."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Mizzi",
+    "Mr. Beckett",
+    "Mr. Mortimer"
    ]
   },
   {
@@ -339,6 +545,43 @@
      "from": 17,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2992,
+   "passages": [
+    "She was breathing a little quickly from the capture; but Lionel noticed that she was as charming as ever, and his heart harbored a rebellious thought.",
+    "She looked at him with a lazy amusement. \" Herr Gott! \" she said with a scorn that seared his unbelief forever.",
+    "M. Kindly note hours of consultation.'—Hello!\" he said aloud; \"is anybody there?"
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Miss Blair",
+    "Mizzi",
+    "Mr. Mortimer",
+    "Mrs. Wetherby",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 3231,
+   "passages": [
+    "\"To put the moths in, Mr. Glew,\" he said brightly by way of explanation. \" To put the morths in! \" repeated Glew in a dazed fashion.",
+    "It was in a bridle-path that they found themselves, about eighty yards from the main road that ran through Shereling.",
+    "Tony nearly whistled when he saw this ominous contrivance, and Robert quivered with a satisfying impatience for the coming drama."
+   ],
+   "mentions": [
+    "Lionel",
+    "Miss Arkwright",
+    "Mr. Bangs",
+    "Mr. Glew",
+    "Mr. Hedderwick",
+    "Mr. Wild",
+    "Robert Hedderwick",
+    "Tony Wild"
    ]
   },
   {
@@ -373,6 +616,24 @@
      "from": 19,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3035,
+   "passages": [
+    "\"And it's my business to give a clip 'side o' the 'ed,\" said Jones, riposting.",
+    "Miss Arkwright had asked him to repeat his explanation of Mizzi's presence in his bedroom, and this he had done cheerfully enough.",
+    "She saw he was a gentleman, and suspected him of being an interesting addition to The Quiet House."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Mizzi",
+    "Mr. Bangs",
+    "Mr. Glew",
+    "Mr. Mortimer",
+    "Robert Hedderwick",
+    "Tony Wild",
+    "Winifred"
    ]
   },
   {
@@ -393,6 +654,45 @@
      "from": 20,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3125,
+   "passages": [
+    "With a glance of triumphant contempt at the bladder she had pricked so easily, Mrs. Peters turned to her husband.",
+    "\"I suppose that you are looking forward to—a reunion—a——\" \"I am,\" said Mrs. Hedderwick with a vindictive quietness.",
+    "\"But he's gorn, I tell you, ma'am,\" said the voice of Mr. Glew despairingly."
+   ],
+   "mentions": [
+    "Charles",
+    "Clara",
+    "Henry Brown",
+    "Mizzi",
+    "Mr. Bangs",
+    "Mr. Glew",
+    "Mr. Hedderwick",
+    "Mr. Wild",
+    "Mrs. Hedderwick",
+    "Robert Hedderwick"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2957,
+   "passages": [
+    "As she wondered and smiled, Forbes came across the lawn and handed the morning's letters on a tray.",
+    "He found Miss Arkwright in the library and told her of her sister's intention to come down to The Quiet House.",
+    "Knowing nothing of Tony, he felt nevertheless an attraction and a mutual bond."
+   ],
+   "mentions": [
+    "Beatrice",
+    "Lionel",
+    "Miss Arkwright",
+    "Miss Blair",
+    "Mizzi",
+    "Mr. Mortimer",
+    "Tony Wild",
+    "Winifred"
    ]
   },
   {
@@ -420,6 +720,51 @@
      "from": 22,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 4143,
+   "passages": [
+    "\"If she has said 'No' she will stick to it,\" said Beatrice, digging her parasol into the lawn.",
+    "Then, being in a hurry——\" \"Wanted to try to persuade her to sign a new contract,\" said the irrepressible Billing, \"but she won't.",
+    "\"Quiet House,\" said the guileless lad without hesitation, and pocketed the coin."
+   ],
+   "mentions": [
+    "Alicia",
+    "Ashford Billing",
+    "Beatrice",
+    "Lionel",
+    "Master Glew",
+    "Miss Blair",
+    "Mr. Bangs",
+    "Mr. Glew",
+    "Mr. Hedderwick",
+    "Mr. Mortimer",
+    "Mr. Wild",
+    "Mrs. Hedderwick",
+    "Robert Hedderwick",
+    "Tony Wild",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2381,
+   "passages": [
+    "Though this interview with Miss Arkwright in the afternoon had opened his eyes, he was not so hard hit as the air-man: things had not had time to go so far.",
+    "At last Beatrice said, \"Let us go into the garden,\" and he rose briskly at the command.",
+    "\"We must earn it, Lal!\" she said with a wise smile."
+   ],
+   "mentions": [
+    "Ashford Billing",
+    "Beatrice",
+    "Forbes",
+    "Lionel",
+    "Miss Arkwright",
+    "Miss Blair",
+    "Mizzi",
+    "Mr. Hedderwick",
+    "Tony Wild"
    ]
   }
  ]

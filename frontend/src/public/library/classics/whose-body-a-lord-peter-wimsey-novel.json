@@ -1,7 +1,7 @@
 {
  "slug": "whose-body-a-lord-peter-wimsey-novel",
  "rank": 49,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 58820,
  "title": "Whose Body? A Lord Peter Wimsey Novel",
  "author": "Dorothy L. Sayers",
@@ -99,6 +99,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3597,
+   "passages": [
+    "“I’m afraid it’s an awkward place to turn in,” said Lord Peter, answering the thought rather than the words.",
+    "But the police-inspector—Inspector Sugg, they called him, from the Yard—he was very sharp with her, poor girl.",
+    "So Inspector Sugg went round to see Sir Julian this morning to ask if there was a body missing."
    ]
   },
   {
@@ -158,6 +164,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4749,
+   "passages": [
+    "“Excellent, Bunter,” said Lord Peter, sinking with a sigh into a luxurious armchair.",
+    "On the other hand, some of the maids had been given leave to go to the theatre, and Sir Reuben may quite conceivably have left the door open under the impression they had not come in.",
+    "“Sugg and I explored the ground at the back of the building,” went on Parker, “but there wasn’t a trace.”"
+   ],
+   "mentions": [
+    "Inspector Sugg",
+    "Lord Peter",
+    "Mr. Thipps",
+    "Queen Caroline Mansions"
    ]
   },
   {
@@ -234,6 +252,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3755,
+   "passages": [
+    "Was it brought in at the door, as Sugg of our heart suggests? or through the window, as we think, on the not very adequate testimony of a smudge on the window-sill?",
+    "“It’s my duty to keep out the public,” said Inspector Sugg, morosely, “and it’s going to stay out.”",
+    "‘I’ve got to go and see a man, my dear,’ was how she said he put it, and he walked on up Alexandra Avenue towards Prince of Wales Road."
+   ],
+   "mentions": [
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Thipps",
+    "Queen Caroline Mansions",
+    "Sir Reuben"
    ]
   },
   {
@@ -310,6 +344,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6295,
+   "passages": [
+    "“I don’t know whether to call it anything or not, my lord,” said Bunter, dubiously.",
+    "“Do I understand your lordship to be asking which hat Sir Reuben wore when he went out on Monday night, your lordship?”",
+    "“Cursed if I know,” said the Honourable Freddy; “knocked on the head by the bears, I should think.”"
+   ],
+   "mentions": [
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Peter",
+    "Queen Caroline Mansions",
+    "Sir Reuben"
    ]
   },
   {
@@ -395,6 +445,26 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6775,
+   "passages": [
+    "“I have looked over the other papers,” pursued Mr. Bunter, indicating a formidable pile, “and marked your lordship’s after-breakfast reading.”",
+    "I’m not clear which is which, but I saw the youth with the chewing-gum hand the card to the secretary, and when I got into the inner shrine I saw John P.",
+    "Then suddenly, under the date October 5th, Lord Peter found what he was looking for: “Goldberg, Skriner and Milligan to dinner.”"
+   ],
+   "mentions": [
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Bunter",
+    "Mr. Milligan",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Appledore",
+    "Mrs. Thipps",
+    "Peter",
+    "Sir Julian",
+    "Sir Reuben"
    ]
   },
   {
@@ -440,6 +510,28 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 7805,
+   "passages": [
+    "Parker began to explain, and the Coroner glanced irritably in their direction.",
+    "Mr. Williams ’ad met ’er and brought ’er back. ’E could testify to where she’d been and that there wasn’t no ’arm in it.",
+    "William Watts, called, confirmed the evidence of Sir Julian Freke with regard to dissecting-room subjects."
+   ],
+   "mentions": [
+    "Denver",
+    "Dowager",
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Crimplesham",
+    "Mr. Levy",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Thipps",
+    "Peter",
+    "Queen Caroline Mansions",
+    "Sir Julian",
+    "Sir Reuben"
    ]
   },
   {
@@ -481,6 +573,29 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4804,
+   "passages": [
+    "“Lady Swaffham rang up, my lord, and said she hoped your lordship had not forgotten you were lunching with her.”",
+    "“It’s as much yours as anybody’s,” said Parker; “it’s no better to do it for money than to do it for nothing.”",
+    "“You do Sugg an injustice,” said Lord Peter; “if there had been any signs of Thipps’s complicity in the crime, Sugg would have found them.”"
+   ],
+   "mentions": [
+    "Denver",
+    "Dowager",
+    "Gladys Horrocks",
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Bunter",
+    "Mr. Coroner",
+    "Mr. Crimplesham",
+    "Mr. Milligan",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Thipps",
+    "Peter",
+    "Sir Reuben"
    ]
   },
   {
@@ -508,6 +623,23 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2002,
+   "passages": [
+    "Lord Peter reached home about midnight, feeling extraordinarily wakeful and alert.",
+    "Lord Peter Wimsey was not a young man who habitually took himself very seriously, but this time he was frankly appalled.",
+    "“Safe as houses, sir,” said Mr. Bunter, tucking his master’s arm under his and walking him off to his bedroom."
+   ],
+   "mentions": [
+    "Denver",
+    "Dr. Grimbold",
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Bunter",
+    "Mr. Thipps",
+    "Peter",
+    "Sir Julian"
    ]
   },
   {
@@ -544,6 +676,24 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3606,
+   "passages": [
+    "“Sorry you’ve been having a bad turn, old man,” said Parker, vaguely sympathetic; “you’re looking a bit seedy.”",
+    "Not that he came late, but he stayed about an hour, and may have put Sir Julian behindhand.",
+    "“Sorry, Gerald,” said the other; “I know I’m a beastly blot on the ’scutcheon.”"
+   ],
+   "mentions": [
+    "Denver",
+    "Dowager",
+    "Lord Peter",
+    "Mr. Arbuthnot",
+    "Mr. Bunter",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Thipps",
+    "Peter",
+    "Sir Julian"
    ]
   },
   {
@@ -575,6 +725,23 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4831,
+   "passages": [
+    "The man called Parker, whom he had happened to run across the evening before in the public-house at the corner of Prince of Wales Road, seemed to be a good sort.",
+    "“Well, why can’t you?” said Lord Peter, standing on the hearthrug and smiling down at his guest.",
+    "“Anyway,” went on Wimsey, “Freke expected him, and made arrangements to let him in himself, so that Cummings shouldn’t see who the caller was.”"
+   ],
+   "mentions": [
+    "Denver",
+    "Lord Peter",
+    "Mr. Crimplesham",
+    "Mr. Cummings",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Peter",
+    "Queen Caroline Mansions",
+    "Sir Julian"
    ]
   },
   {
@@ -588,6 +755,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2494,
+   "passages": [
+    "“A regular pea-souper, by Jove,” said Lord Peter.",
+    "“Sir Julian can spare you a few minutes, my lord, if you will come in now,” said the servant.",
+    "Sir Julian got up and went into a small surgery leading out of the consulting-room."
+   ],
+   "mentions": [
+    "Lord Attenbury",
+    "Lord Peter",
+    "Mr. Parker",
+    "Peter",
+    "Sir Julian"
    ]
   },
   {
@@ -615,6 +795,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1744,
+   "passages": [
+    "“It’s all in the day’s work,” said Mr. Levett, hoarsely.",
+    "Yes, but there are reasons why Sir Julian can’t be present; I’m asking you , Dr. Colegrove.",
+    "There was a pause, while the two women went out, Parker, collected and helpful, escorting them to their waiting car."
+   ],
+   "mentions": [
+    "Denver",
+    "Dr. Grimbold",
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Peter",
+    "Sir Julian"
    ]
   },
   {
@@ -628,6 +825,26 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 5888,
+   "passages": [
+    "If all had turned out as I had planned, I should have deposited a sealed account of my experiment with the Bank of England, instructing my executors to publish it after my death.",
+    "In the bedroom I took off Levy’s gloves and put on a surgical pair, so as to leave no tell-tale finger-prints.",
+    "Afterwards I went round with him to Thipps’s and was able to satisfy myself that my pauper looked very convincing."
+   ],
+   "mentions": [
+    "Denver",
+    "Inspector Sugg",
+    "Lady Levy",
+    "Lord Peter",
+    "Mr. Crimplesham",
+    "Mr. Parker",
+    "Mr. Thipps",
+    "Mrs. Thipps",
+    "Peter",
+    "Queen Caroline Mansions",
+    "Sir Reuben",
+    "Stock Exchange"
    ]
   }
  ]

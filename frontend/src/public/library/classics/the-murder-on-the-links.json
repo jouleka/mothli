@@ -1,7 +1,7 @@
 {
  "slug": "the-murder-on-the-links",
  "rank": 44,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 58866,
  "title": "The Murder on the Links",
  "author": "Agatha Christie",
@@ -37,6 +37,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1679,
+   "passages": [
+    "Only the lady who gave utterance to the exclamation was not a Duchess!",
+    "He’s set up as a private detective in London, and he’s doing extraordinarily well.",
+    "In fact, we were so absorbed that the train drew into Calais station before we realized it."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter 2",
    "people": [
@@ -70,6 +81,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3260,
+   "passages": [
+    "My friend Poirot, exact to the minute as usual, was just tapping the shell of his second egg.",
+    "Eleven o’clock saw our departure from Victoria on our way to Dover.",
+    "And a few minutes later saw us creaking and jolting along, in the most ramshackle of automobiles that ever plied for hire, in the direction of Merlinville."
    ]
   },
   {
@@ -143,6 +160,17 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2787,
+   "passages": [
+    "The commissary and I bowed to each other ceremoniously, then M. Bex turned once more to Poirot.",
+    "Then there is the chauffeur whom M. Renauld brought over from England with him, but he is away on a holiday.",
+    "“But Françoise has just told us that Madame Daubreuil was here last night?”"
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Renauld"
    ]
   },
   {
@@ -163,6 +191,22 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2305,
+   "passages": [
+    "“This letter, M. Poirot, we found in the pocket of the dead man’s overcoat.”",
+    "“The former, I fancy,” said Poirot, “for, if I am not mistaken, the handwriting is that of M. Renauld.”",
+    "M. Bex took us out by the back of the house to where there was a small shed leaning against the house."
+   ],
+   "mentions": [
+    "Denise",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Hautet",
+    "M. Renauld",
+    "Madame Daubreuil",
+    "Madame Renauld"
    ]
   },
   {
@@ -183,6 +227,40 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2510,
+   "passages": [
+    "We found M. Hautet awaiting us in the hall, and we all proceeded upstairs together, Françoise marching ahead to show us the way.",
+    "But Poirot, deft as ever, took the broken trinket from the startled commissary, and held it to his ear.",
+    "He had sent him on business to Paris, but yesterday he discovered that it would be necessary for him to proceed without delay to South America."
+   ],
+   "mentions": [
+    "Dr. Durand",
+    "Françoise",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Hautet",
+    "M. Renauld",
+    "Madame Daubreuil",
+    "Madame Renauld"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1936,
+   "passages": [
+    "As Bex had said, the mould was perfectly smooth.",
+    "Instead of following the drive down to the gate, M. Bex turned up a path that branched off at right angles.",
+    "“I, on the contrary, find it very interesting,” said Poirot sweetly."
+   ],
+   "mentions": [
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Renauld"
    ]
   },
   {
@@ -196,6 +274,22 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3224,
+   "passages": [
+    "The last thing we observed, as we left the spot, was Giraud, crawling about on all fours, with a thoroughness in his search that I could not but admire.",
+    "“M. Giraud has shown clearly that he prefers to conduct the case in his own way,” said M. Hautet dryly.",
+    "Suddenly he came out of his reverie with a start, and inquired of M. Hautet if there was a good hotel near at hand."
+   ],
+   "mentions": [
+    "Françoise",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Renauld",
+    "Madame Daubreuil",
+    "Madame Renauld"
    ]
   },
   {
@@ -209,6 +303,21 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2713,
+   "passages": [
+    "If Giraud were still on the spot, I wanted to observe his methods before he knew of my presence.",
+    "“We all have our disappointments,” said Miss Cinderella sententiously.",
+    "And, as I did so, it came upon me suddenly that though Cinderella had given me her address I still did not know her name."
+   ],
+   "mentions": [
+    "Françoise",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Jack Renauld",
+    "Monsieur Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -222,6 +331,88 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2049,
+   "passages": [
+    "In the Salon I found the examining magistrate busily interrogating the old gardener Auguste.",
+    "To Giraud, all examining magistrates were fools, and to M. Hautet who took himself seriously, the casual manner of the Paris detective could not fail to give offence.",
+    "He took two strides towards his tormentor, but at that moment the salon door was opened, and Marchaud announced."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Daubreuil",
+    "Madame Renauld"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1847,
+   "passages": [
+    "When I knew him better I realized that Gabriel Stonor was quite an unusual personality.",
+    "“M. Stonor, have you ever heard the name of Duveen in connection with M. Renauld?”",
+    "We waited some minutes, and then, to our surprise, the door opened, and Mrs. Renauld, deathly pale in her heavy mourning, entered the room."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Renauld",
+    "M. Stonor",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Mr. Renauld",
+    "Mr. Stonor",
+    "Mrs. Renauld"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 3238,
+   "passages": [
+    "He went straight to Mrs. Renauld with an impetuosity that took no heed of the presence of others.",
+    "Jack Renauld took the letter, and read it through, the colour mounting in his face as he did so.",
+    "“Admirable, M. Giraud?” asked the magistrate, studying him cautiously out of the corner of his eye."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Renauld",
+    "Mademoiselle Daubreuil",
+    "Mr. Stonor",
+    "Mrs. Renauld"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 2525,
+   "passages": [
+    "“You remember, Mrs. Renauld told us that she heard the clock strike while the men were in the room.”",
+    "“The last train left Merlinville at seventeen minutes past twelve.”",
+    "Is it not possible, then, that Mr. Renauld left the house to keep an appointment—possibly with the murderer—leaving the front door open for his return."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Renauld",
+    "Madame Renauld",
+    "Mr. Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -235,6 +426,20 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2729,
+   "passages": [
+    "“Mademoiselle Cinderella is staying at the Hôtel d’Angleterre you told me, did you not?”",
+    "Throw together a boy young Renauld and a beautiful girl like Mademoiselle Marthe, and the result is almost inevitable.",
+    "The whole affair was profoundly unsatisfactory, and I went up to the Villa Geneviève in a condition of distinct ill humour."
+   ],
+   "mentions": [
+    "Françoise",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Renauld",
+    "Mademoiselle Daubreuil"
    ]
   },
   {
@@ -248,6 +453,20 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1835,
+   "passages": [
+    "“There he is,” said Giraud, flashing his torch to the far corner.",
+    "Drawing nearer, a little of the colour creeping back to her face, Madame Daubreuil looked down at the victim with a certain amount of interest and curiosity.",
+    "The doctor knelt down by the dead man, and Giraud turned to the examining magistrate."
+   ],
+   "mentions": [
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Hautet",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -261,6 +480,23 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2140,
+   "passages": [
+    "“You mean,” I said, my heart beating a little, “that M. Jack Renauld arrived at Merlinville that evening?”",
+    "We found all our friends there and, after an interchange of polite amenities, Poirot began his task.",
+    "And, stilling the clamour of voices that arose with a wave of his hand, Poirot turned to Giraud and added, “M. Giraud agrees with me, do you not, monsieur?”"
+   ],
+   "mentions": [
+    "Dr. Durand",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Bex",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Daubreuil"
    ]
   },
   {
@@ -290,6 +526,15 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1695,
+   "passages": [
+    "When the Beroldys had been in Paris about three months, another personage came upon the scene.",
+    "The motive for the murder was found in Mr. Hiram P.",
+    "And then, towards the close of the trial, a letter, posted in Paris, was sent to the Public Prosecutor."
+   ],
+   "mentions": [
+    "Madame Beroldy"
    ]
   },
   {
@@ -303,6 +548,26 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 1968,
+   "passages": [
+    "The remarkable way in which this discovery justified Poirot’s point of view struck me at once.",
+    "“But, Poirot, I thought you said the man in the shed had died a natural death?”",
+    "But when Poirot saw that he took the turning to the station, he checked himself."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Beroldy",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Mademoiselle Daubreuil",
+    "Mr. Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -323,6 +588,44 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1778,
+   "passages": [
+    "Arrived at the Villa, Poirot led the way up to the shed where the second body had been discovered.",
+    "“Mademoiselle,” said Poirot observing her keenly, “is there not something that you are keeping back that you could tell us?”",
+    "When I asked her if she knew that Jack Renauld was here that night, she answered ‘He told me."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Daubreuil"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1530,
+   "passages": [
+    "He arrived at the front door, in an automobile which had brought him straight from Calais.",
+    "Jack Renauld still stood in the hall, with a white dumb face, but as we came out of the salon, he looked up sharply.",
+    "This was what I called one of Poirot’s irritating answers."
+   ],
+   "mentions": [
+    "Denise",
+    "Françoise",
+    "Georges Conneau",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Jack Renauld",
+    "M. Stonor",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -343,6 +646,26 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 2827,
+   "passages": [
+    "“My theory is the truth,” said Poirot quietly.",
+    "Now the story told by Madame Beroldy in court as to the ‘Russians’ was admittedly a fabrication.",
+    "“Georges Conneau,” I said doubtfully, eyeing Poirot warily."
+   ],
+   "mentions": [
+    "Françoise",
+    "Georges Conneau",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Beroldy",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Marthe",
+    "Mr. Renauld",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -356,6 +679,24 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 2245,
+   "passages": [
+    "Masters was sent off, a telegram despatched to Jack, Buenos Ayres being selected to give credence to the story that Renauld had decided upon.",
+    "The first crime, the crime that M. Renauld, in his arrogance, asked us to investigate (ah, but he made a famous mistake there!",
+    "And he brought out the photograph I had seen him take from Jack Renauld’s drawer."
+   ],
+   "mentions": [
+    "Georges Conneau",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Hautet",
+    "M. Renauld",
+    "M. Stonor",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Masters",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -390,6 +731,58 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2920,
+   "passages": [
+    "If she had dined in Calais, and then taken a train out to Merlinville, she would have arrived at the Villa Geneviève just about the time that Françoise said.",
+    "“Eh bien, M. Aarons, I desire to find a young girl called Bella Duveen.”",
+    "If you have any idea that she was concerned in the crime, or was the mysterious lady who called upon Mr. Renauld that night, you are wrong."
+   ],
+   "mentions": [
+    "Françoise",
+    "Hastings",
+    "Hercule Poirot",
+    "Marthe",
+    "Mr. Renauld"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 1475,
+   "passages": [
+    "No, I was still satisfied with my idea—had not even Poirot admitted that it defeated him?",
+    "But I am not of those who enjoy rushing up and down a country seeking a needle in a haystack, as you English say.",
+    "Jack Renauld might, and probably would, be acquitted without any intervention on her part."
+   ],
+   "mentions": [
+    "Cinderella",
+    "Hastings",
+    "Hercule Poirot",
+    "Mr. Renauld"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 2188,
+   "passages": [
+    "We crossed from England by the evening boat, and the following morning saw us in Saint-Omer, whither Jack Renauld had been taken.",
+    "We were just leaving the building when we came face to face with Giraud, looking more dandified than ever, and thoroughly pleased with himself.",
+    "“Can you arrange for word to be sent to me at once should Madame Renauld recover consciousness?”"
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Giraud",
+    "M. Hautet",
+    "M. Renauld",
+    "M. Stonor",
+    "Madame Renauld",
+    "Marthe",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -403,6 +796,36 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 1171,
+   "passages": [
+    "“Renauld,” began the magistrate, “do you deny that you were in Merlinville on the night of the crime?”",
+    "But Jack Renauld had no consideration for the feelings of the wretched Grosíer.",
+    "On the other hand, now that I saw her without the fair wig she had worn on the stage, I recognized her as the girl of the photograph in Jack Renauld’s room."
+   ],
+   "mentions": [
+    "Cinderella",
+    "Hercule Poirot",
+    "M. Hautet",
+    "M. Jack Renauld",
+    "Madame Renauld",
+    "Mr. Renauld"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 1346,
+   "passages": [
+    "She was just desperate about Jack Renauld, she’d have lain down on the ground for him to walk on, and when he began to change, and to stop writing so often, she began getting in a state.",
+    "When I saw the dead man, looking so like Jack, and wearing Jack’s fancy overcoat, I knew!",
+    "“You were rather high-handed in your methods, mon ami,” said Poirot dryly."
+   ],
+   "mentions": [
+    "Cinderella",
+    "Hastings",
+    "Hercule Poirot"
    ]
   },
   {
@@ -416,6 +839,27 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 3347,
+   "passages": [
+    "“Congratulations, M. Jack,” said Poirot, wringing the lad warmly by the hand.",
+    "“I would hardly have credited it,” said Poirot thoughtfully, “but women are very unexpected.”",
+    "“I hope we have not deranged you, madame,” said Poirot politely as she opened the door for us to pass out."
+   ],
+   "mentions": [
+    "Cinderella",
+    "Françoise",
+    "Georges Conneau",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "M. Stonor",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Marthe",
+    "Maître Grosíer",
+    "Mrs. Renauld"
    ]
   },
   {
@@ -429,6 +873,30 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 3113,
+   "passages": [
+    "He was engaged in overwhelming Françoise with reproaches for not having told him of Mrs. Renauld’s change of sleeping quarters.",
+    "One he gave to his mother, one to Bella Duveen; was it not highly probable that he had given the third one to Marthe Daubreuil?",
+    "So far we have looked upon Bella Duveen as a siren, and Marthe Daubreuil as the girl he really loved."
+   ],
+   "mentions": [
+    "Cinderella",
+    "Denise",
+    "Françoise",
+    "Georges Conneau",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Hautet",
+    "M. Jack Renauld",
+    "M. Renauld",
+    "Madame Beroldy",
+    "Madame Daubreuil",
+    "Madame Renauld",
+    "Marthe",
+    "Miss Robinson",
+    "Mr. Renauld",
+    "Mrs. Renauld"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "flatland",
  "rank": 276,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 201,
  "title": "Flatland: A Romance of Many Dimensions",
  "author": "Edwin Abbott Abbott",
@@ -151,6 +151,12 @@
      "from": 1,
      "from_label": "Part I"
     }
+   ],
+   "words": 15920,
+   "passages": [
+    "With us, as with you, these Triangles are distinguished from others by being called Isosceles; and by this name I shall refer to them in the following pages.",
+    "It is essential for the safety of the Feeler that the Felt should stand perfectly still.",
+    "Many of them, he said, were on the point of being admitted to the class of the Regular Triangles; others anticipated for their children a distinction they could not hope for themselves."
    ]
   },
   {
@@ -255,6 +261,22 @@
      "from": 2,
      "from_label": "Part II"
     }
+   ],
+   "words": 16250,
+   "passages": [
+    "Approaching one of the largest of what I thought to be Women, I accosted her, but received no answer.",
+    "There stood before me, visibly incorporate, all that I had before inferred, conjectured, dreamed, of perfect Circular beauty.",
+    "Let me continue to the end, as I began, without further digressions or anticipations, pursuing the plain path of dispassionate History."
+   ],
+   "mentions": [
+    "Circle",
+    "Irregular",
+    "Isosceles",
+    "Nature",
+    "Pentagon",
+    "Spaceland",
+    "Woman",
+    "Women"
    ]
   }
  ]

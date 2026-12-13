@@ -1,7 +1,7 @@
 {
  "slug": "the-amazing-adventures-of-letitia-carberry",
  "rank": 285,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75922,
  "title": "The Amazing Adventures of Letitia Carberry",
  "author": "Mary Roberts Rinehart",
@@ -123,6 +123,12 @@
      "from": 1,
      "from_label": "Part One, Chapter I"
     }
+   ],
+   "words": 3270,
+   "passages": [
+    "“Would you like some buttermilk?” asked Miss Lewis again, beginning to draw on her kimono.",
+    "“What enrages me,” Miss Lewis burst out, glaring at the group through her glasses, “is why Linda Smith left her there alone.”",
+    "And then it was, I believe, that heavy steps were heard on the staircase, and it proved to be Jacobs, the night watchman."
    ]
   },
   {
@@ -180,6 +186,20 @@
      "from": 2,
      "from_label": "Part One, Chapter II"
     }
+   ],
+   "words": 1648,
+   "passages": [
+    "“She’s been walking on it,” said Miss Lewis sourly, and giving the knee an extra jab.",
+    "As Tish said, if you could only have heard her and not seen her, nobody would have believed what had happened.",
+    "Aggie was sniveling, and wiping her eyes, and Tish turned on her in a rage."
+   ],
+   "mentions": [
+    "Aggie",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Tish"
    ]
   },
   {
@@ -193,6 +213,26 @@
      "from": 3,
      "from_label": "Part One, Chapter III"
     }
+   ],
+   "words": 1466,
+   "passages": [
+    "So after Tommy had gone, she got into her roller chair and asked me to ring for Miss Lewis.",
+    "“In the first place,” Tish asked, getting a pencil and sheet of letter paper from the table, “has any investigation been begun?”",
+    "“Oh, you needn’t worry about that,” Miss Smith said cheerfully, getting up to go."
+   ],
+   "mentions": [
+    "Aggie",
+    "Doctor Grimm",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Carberry",
+    "Miss Lewis",
+    "Miss Pilkington",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -208,6 +248,17 @@
      "from": 4,
      "from_label": "Part One, Chapter IV"
     }
+   ],
+   "words": 1117,
+   "passages": [
+    "The room had evidently not been disturbed since Johnson had been found there.",
+    "“Look at that!” said Tish, pointing her cane.",
+    "“You know, Lizzie,” she said, clutching my arm, “if there were a fourth dimension, we could walk up walls easily.”"
+   ],
+   "mentions": [
+    "Lizzie",
+    "Mr. Johnson",
+    "Tish"
    ]
   },
   {
@@ -221,6 +272,47 @@
      "from": 5,
      "from_label": "Part One, Chapter V"
     }
+   ],
+   "words": 1467,
+   "passages": [
+    "As I left the elevator at Tish’s door, I met Miss Linda Smith and stopped her.",
+    "Tommy Andrews came back late that night to see Aggie, but she had stopped sneezing and dropped into a doze.",
+    "As we reached the hall, a nurse was running toward us, and the stillness in Aggie’s room was horrible."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Aggie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Miss Lizzie",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part One, Chapter VI",
+   "people": [],
+   "words": 1353,
+   "passages": [
+    "“If that’s the way you feel,” Tommy said, from the bed, holding his empty cup ready for the tea.",
+    "“I’d feel better with some sort of weapon, Tish,” I protested, as we started up, but Tish only looked at me in the darkness and shook her head.",
+    "It was a candle, and Miss Blake was carrying it!"
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Mr. Johnson",
+    "Mr. Wiggins",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -234,6 +326,48 @@
      "from": 1,
      "from_label": "Part One, Chapter I"
     }
+   ],
+   "words": 1507,
+   "passages": [
+    "The hall nurse and Miss Lewis exchanged glances, and the hall nurse looked at me and smiled.",
+    "“Tommy,” Tish said suddenly, “the shoulder of your coat is soaked with blood!”",
+    "T. and something else, which I learned later was the bandage Linda Smith had found in the upper hall, and identified as the one that had tied Johnson’s hands."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Carberry",
+    "Miss Lewis",
+    "Miss Lizzie",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Part One, Chapter VIII",
+   "people": [],
+   "words": 1473,
+   "passages": [
+    "Well, we kept the knowledge of what had happened to Tommy from her, and left her sitting up in bed using a nasal spray.",
+    "“Well,” said Miss Linda Smith, in her cheerful way, “well, how’s the knee this morning, Miss Carberry?”",
+    "“I give you my word, Aunt Tish,” he said, “I haven’t any idea how I got over that fence and through that skylight.”"
+   ],
+   "mentions": [
+    "Aggie",
+    "Jacobs",
+    "Lewis",
+    "Linda Smith",
+    "Miss Blake",
+    "Miss Carberry",
+    "Miss Lewis",
+    "Mr. Harrison",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -256,6 +390,21 @@
      "from": 9,
      "from_label": "Part One, Chapter IX"
     }
+   ],
+   "words": 1516,
+   "passages": [
+    "But Briggs was on night duty, and went to bed after carrying the breakfast trays on our floor.",
+    "Anyhow, Marshall uncovered his face and looked at him, and he said, ‘Johnson, now’s your time to make good.",
+    "“And now, Bates, is it correct that Miss Durand, the night nurse, left her ward for fifty minutes, knowing that Johnson was dying?”"
+   ],
+   "mentions": [
+    "Jacobs",
+    "Linda Smith",
+    "Miss Durand",
+    "Mr. Harrison",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -278,6 +427,51 @@
      "from": 10,
      "from_label": "Part One, Chapter X"
     }
+   ],
+   "words": 2537,
+   "passages": [
+    "“I can not ,” said Miss Lewis, glaring back at Tish, her thumbs inside her apron belt.",
+    "It was a knife, Tish says, with a short, thin blade that looked as sharp as a razor.",
+    "Doctor Grimm, who was the surgical interne, met us as we were crossing the yard, and volunteered to let us in."
+   ],
+   "mentions": [
+    "Aggie",
+    "Doctor Grimm",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Mr. Briggs",
+    "Mr. Harrison",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part One, Chapter XI",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "In the first place, Tish felt so sure that everything was cleared up that she told Aggie the whole story, ending with the suicide at the Zoo.",
+    "“You know,” said Tommy, “she may get tired and go to sleep, or something like that.”",
+    "“That’s all very well, Tish,” said Aggie, turning on all the lights and getting into bed, “but that hand was not hairy.”"
+   ],
+   "mentions": [
+    "Aggie",
+    "Bates",
+    "Charlie Sands",
+    "Doctor Grimm",
+    "Jacobs",
+    "Lewis",
+    "Miss Aggie",
+    "Miss Blake",
+    "Miss Durand",
+    "Miss Lewis",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -298,6 +492,100 @@
      "from": 12,
      "from_label": "Part One, Chapter XII"
     }
+   ],
+   "words": 1869,
+   "passages": [
+    "To Tish’s assurance that the trouble was over, that the death of Hero, the ape, meant the end of the disturbance, Tommy turned a tolerant smile and a deaf ear.",
+    "Could it be, we wondered, that Miss Lewis knew the meaning of the three letters?",
+    "On the other, Miss Lewis stood, as if frozen, with one hand turning down the covering sheet."
+   ],
+   "mentions": [
+    "Aggie",
+    "Charlie Sands",
+    "Doctor Andrews",
+    "Jacobs",
+    "Lewis",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Mr. Briggs",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part One, Chapter XIII",
+   "people": [],
+   "words": 1371,
+   "passages": [
+    "Near the top floor the cage began to vibrate wildly and Briggs had been obliged to steady the wheeled table containing the corpse.",
+    "Then Briggs asked him to lower the cage until he could see the top, but there was nothing there.",
+    "He and the laundry man were talking when Miss Lewis came down to the empty ward across from them, and turning on the lights, went in search of something she needed."
+   ],
+   "mentions": [
+    "Aggie",
+    "Hicks",
+    "Jacobs",
+    "Lewis",
+    "Lizzie",
+    "Miss Aggie",
+    "Miss Blake",
+    "Miss Lewis",
+    "Miss Lizzie",
+    "Mr. Briggs",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Part One, Chapter XIV",
+   "people": [],
+   "words": 1575,
+   "passages": [
+    "“Don’t be any more of a fool than you can help, Aggie,” she said, and shut the drawer.",
+    "Miss Durand was clearly not in Miss Blake’s class: seen in the morning light, her face looked hard as well as tired.",
+    "“Don’t know,” snapped Miss Durand, and for all I didn’t like her, I thought she was telling the truth."
+   ],
+   "mentions": [
+    "Aggie",
+    "Bates",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Carberry",
+    "Miss Durand",
+    "Mr. Briggs",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Part One, Chapter XV",
+   "people": [],
+   "words": 1392,
+   "passages": [
+    "In the first place, Miss Lewis came in from breakfast looking a little bit better, and insisted on giving Tish’s knee its massage, as usual.",
+    "“Very well!” said Tish, and getting a pair of scissors, she was about to cut off eight inches of her best French gown, when I weakened and got the safety pins.",
+    "That is generally known now, although that Tish went in her nightgown is here for the first time set forth."
+   ],
+   "mentions": [
+    "Aggie",
+    "Bates",
+    "Charlie Sands",
+    "Jacobs",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Lewis",
+    "Miss Pilkington",
+    "Tish"
    ]
   },
   {
@@ -311,6 +599,47 @@
      "from": 16,
      "from_label": "Part One, Chapter XVI"
     }
+   ],
+   "words": 1345,
+   "passages": [
+    "“I can not tell you, because I do not know, Mr. Bates,” I said.",
+    "Tommy walked back with me to Tish’s room, but at first he said nothing, and neither did I.",
+    "“I wanted to ask you for the key to the mortuary linen closet, Mrs. Jenkins,” said Tish."
+   ],
+   "mentions": [
+    "Aggie",
+    "Bates",
+    "Doctor Andrews",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Blake",
+    "Miss Carberry",
+    "Miss Lewis",
+    "Mr. Briggs",
+    "Tish",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Part One, Chapter XVII",
+   "people": [],
+   "words": 1339,
+   "passages": [
+    "WE came back in an hour to find Tish waiting with her bonnet still on, and in a more agreeable frame of mind.",
+    "But going down was different from going up, and I guess we were both relieved when Tommy said there was a staircase.",
+    "Some sort of inward excitement was stimulating her like a fever, and knowing Tish, I felt she would cave in like a pricked balloon when it was over."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Miss Blake",
+    "Miss Lewis",
+    "Mr. Briggs",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -340,6 +669,24 @@
      "from": 18,
      "from_label": "Part One, Chapter XVIII"
     }
+   ],
+   "words": 992,
+   "passages": [
+    "“I can’t say I do,” said the Chief of Police, and picked up one of the towels.",
+    "That put Barker out of the case, apparently, but I sent for Jacobs and asked him how easily a man could get into the building at night.",
+    "“Given the same clues,” Tish persisted, “you’d have reached the same result?”"
+   ],
+   "mentions": [
+    "Aggie",
+    "Bates",
+    "Jacobs",
+    "Lewis",
+    "Linda Smith",
+    "Miss Blake",
+    "Miss Lewis",
+    "Mr. Johnson",
+    "Tish",
+    "Tommy"
    ]
   },
   {
@@ -353,6 +700,31 @@
      "from": 19,
      "from_label": "Part One, Chapter XIX"
     }
+   ],
+   "words": 2646,
+   "passages": [
+    "Linda Smith went down the fire-escape to the courtyard, and found the gate man staring through the bars at the river.",
+    "Remember, they both thought Barker was dead, and Linda Smith threatened in case of discovery, to throw herself off the roof.",
+    "She did not see anything of Barker, however, and went back to the roof, where she sat huddled until dawn, waiting for Barker to appear again."
+   ],
+   "mentions": [
+    "Aggie",
+    "Aunt Letitia",
+    "Bates",
+    "Hicks",
+    "Jacobs",
+    "Lewis",
+    "Linda Smith",
+    "Lizzie",
+    "Miss Aggie",
+    "Miss Blake",
+    "Miss Durand",
+    "Miss Lewis",
+    "Miss Lizzie",
+    "Mr. Briggs",
+    "Mr. Harrison",
+    "Mr. Johnson",
+    "Wesley Barker"
    ]
   },
   {
@@ -396,6 +768,21 @@
      "from": 20,
      "from_label": "Part Two, Chapter I"
     }
+   ],
+   "words": 1945,
+   "passages": [
+    "IT was three o’clock in the morning when we got back to the lake, and it was twenty minutes before Carpenter heard us and started the ferry across.",
+    "Then Tish looked across the moonlit lake to where the cushions of the machine floated in a nest of stars at the end of the ferry-dock.",
+    "Now that we knew they were safely married—Mrs. Ostermaier turned and started back."
+   ],
+   "mentions": [
+    "Aggie",
+    "Charlie Sands",
+    "Lewis",
+    "Lizzie",
+    "Miss Carberry",
+    "Miss Lizzie",
+    "Tish"
    ]
   },
   {
@@ -409,6 +796,19 @@
      "from": 20,
      "from_label": "Part Two, Chapter I"
     }
+   ],
+   "words": 3449,
+   "passages": [
+    "It was just the same the time her niece, Maria Lee, went to Europe for the whole summer and offered Tish her motor-boat.",
+    "“Only the grace of God took you into that ditch and out again, Tish Carberry,” I snapped.",
+    "“You’ll fix that automobile before I’m through with you!” said Tish, pointing at the thing, which looked like a horse sitting down in a gutter."
+   ],
+   "mentions": [
+    "Aggie",
+    "Miss Tish",
+    "Mr. Carpenter",
+    "Mr. Wiggins",
+    "Tish"
    ]
   },
   {
@@ -436,6 +836,18 @@
      "from": 21,
      "from_label": "Part Two, Chapter II"
     }
+   ],
+   "words": 1389,
+   "passages": [
+    "“It does not matter whether you approve or not, Charlie,” she said loftily, “as long as our consciences approve.”",
+    "“We haven’t any rags,” said Aggie, “and it isn’t a puncture.”",
+    "From behind, the three of us shoved, and Aggie said between gasps that if anything gave way her niece was to have her amethyst pin."
+   ],
+   "mentions": [
+    "Aggie",
+    "Charlie Sands",
+    "Lewis",
+    "Tish"
    ]
   },
   {
@@ -456,6 +868,35 @@
      "from": 23,
      "from_label": "Part Two, Chapter IV"
     }
+   ],
+   "words": 1778,
+   "passages": [
+    "“I thank Heaven I never had a husband,” I replied, and with that she looked uncomfortable and drew her hand away.",
+    "The last things I remember are our shaking hands with Mr. Lewis, and that Tish tried to get into the elevator before the door was opened.",
+    "“I didn’t say anything, Lizzie, but while we were eating supper down-stairs I distinctly saw the piano move out six feet from the wall and go back again.”"
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Lizzie",
+    "Tish"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Part Two, Chapter V",
+   "people": [],
+   "words": 1067,
+   "passages": [
+    "She says she never will forget how she felt when she saw me prostrate and Tish holding a chair aloft and begging the bureau to come out so she could brain it.",
+    "As Tish said afterward, fifty years of respectable living would not have prevented the tongue of scandal licking up such a spicy morsel as that compromising situation.",
+    "“The girl’s a fool and so are you,” said Tish, beginning to take the counterpane off the reporter."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lewis",
+    "Lizzie",
+    "Tish"
    ]
   },
   {
@@ -476,6 +917,23 @@
      "from": 25,
      "from_label": "Part Two, Chapter VI"
     }
+   ],
+   "words": 2423,
+   "passages": [
+    "Out of the corner of her eye Tish saw Aggie make a clutch at her neck, and she threw her a warning glance.",
+    "The next thing we knew we were down in the empty lobby, and Tish had forgotten the spark plugs!",
+    "She got out of the machine and went up into the vestibule, and a minute later, against the hall light, we saw the girl’s head on Aggie’s shoulder."
+   ],
+   "mentions": [
+    "Aggie",
+    "Anne",
+    "Charlie Sands",
+    "Lewis",
+    "Miss Anne",
+    "Mr. Carpenter",
+    "Mr. Ostermaier",
+    "Mrs. Ostermaier",
+    "Tish"
    ]
   },
   {
@@ -491,6 +949,55 @@
      "from": 26,
      "from_label": "Part Three, Chapter I"
     }
+   ],
+   "words": 1621,
+   "passages": [
+    "He brought it up the next morning, hanging over his arm, and asked Letitia for the trousers and shirt!",
+    "Carpenter had come up and stood respectfully by, listening, and to my horror I saw that he held the other half of Aggie’s broken oar.",
+    "“Thirtainly not,” Aggie said with injured dignity, “I can’t thwim a thtroke.”"
+   ],
+   "mentions": [
+    "Aggie",
+    "Lizzie",
+    "Miss Aggie",
+    "Miss Lizzie",
+    "Miss Tish",
+    "Mr. Carpenter",
+    "Tish"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Part Three, Chapter II",
+   "people": [],
+   "words": 1464,
+   "passages": [
+    "Carpenter was not in sight, and from down the beach came the yells and splashes that told that the college boys at the Watermelon Camp were bathing.",
+    "He had chewed almost through the guest room door before Aggie called him off with the chops for supper.",
+    "“I’ve thwallowed—” She clapped her hands to her mouth, and we knew at once."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lizzie",
+    "Mr. Carpenter",
+    "Tish"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Part Three, Chapter III",
+   "people": [],
+   "words": 2020,
+   "passages": [
+    "The night was very black, but a light on the boat-landing at Sunset Island gave us our direction.",
+    "“We are going to Thunthet Island,” Aggie lisped, encouraged by his good humor.",
+    "“There’th a quart bottle of cleaning fluid—” Aggie began, but Tish interrupted her."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lizzie",
+    "Mr. Carpenter",
+    "Tish"
    ]
   },
   {
@@ -525,6 +1032,18 @@
      "from": 29,
      "from_label": "Part Three, Chapter IV"
     }
+   ],
+   "words": 1704,
+   "passages": [
+    "The first thing Tish said was that, man or no man, her shoes were going to come off, and while Aggie was wringing alternately her hands and her petticoats, I happened to notice the Shawl Man.",
+    "And then, when he finally gave up, he declared he was going to swim after the canoe and kill Carleton for stealing the girl and throwing his clothes overboard.",
+    "“If you could see yourself, Lizzie, I might understand your mirth,” Tish said scathingly."
+   ],
+   "mentions": [
+    "Aggie",
+    "Lizzie",
+    "Mr. Carleton",
+    "Tish"
    ]
   },
   {
@@ -545,6 +1064,36 @@
      "from": 30,
      "from_label": "Part Three, Chapter V"
     }
+   ],
+   "words": 1565,
+   "passages": [
+    "For when Mr. Mansfield offered to take us home, before starting on his pursuit of the motor canoe, we refused to go.",
+    "Luckily he did not see Aggie’s oar, and to his everlasting honor be it said, he went dauntlessly into the battle with his bare hands.",
+    "“You coward!” said Mr. Carleton from the stern of the canoe."
+   ],
+   "mentions": [
+    "Aggie",
+    "Mr. Carleton",
+    "Mr. Mansfield",
+    "Tish"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Part Three, Chapter VI",
+   "people": [],
+   "words": 1204,
+   "passages": [
+    "“Surely, Lillian,” he said, steadying himself by the awning frame, “you—you don’t intend to let that—”",
+    "Then the girl, looking very pretty, but slim and slinky in her wet things, went over to the Mansfield man and put her hand on his shoulder.",
+    "For now you can understand why Tish dropped the bowl when the young man brought her kimono back from the Watermelon Camp and asked for Mr. Carleton’s trousers!"
+   ],
+   "mentions": [
+    "Aggie",
+    "Miss Carberry",
+    "Mr. Carleton",
+    "Mr. Mansfield",
+    "Tish"
    ]
   }
  ]

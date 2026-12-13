@@ -1,7 +1,7 @@
 {
  "slug": "sense-and-sensibility",
  "rank": 31,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 161,
  "title": "Sense and Sensibility",
  "author": "Jane Austen",
@@ -91,6 +91,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1546,
+   "passages": [
+    "In the society of his nephew and niece, and their children, the old Gentleman’s days were comfortably spent.",
+    "His son was sent for as soon as his danger was known, and to him Mr. Dashwood recommended, with all the strength and urgency which illness could command, the interest of his mother-in-law and sisters.",
+    "Elinor saw, with concern, the excess of her sister’s sensibility; but by Mrs. Dashwood it was valued and cherished."
    ]
   },
   {
@@ -111,6 +117,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1954,
+   "passages": [
+    "Mrs. John Dashwood now installed herself mistress of Norland; and her mother and sisters-in-law were degraded to the condition of visitors.",
+    "The time may come when Harry will regret that so large a sum was parted with.",
+    "When your father and mother moved to Norland, though the furniture of Stanhill was sold, all the china, plate, and linen was saved, and is now left to your mother."
+   ],
+   "mentions": [
+    "Mr. Dashwood",
+    "Mrs. Dashwood",
+    "Mrs. John Dashwood"
    ]
   },
   {
@@ -131,6 +148,17 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1526,
+   "passages": [
+    "Mrs. Dashwood had been informed by her husband of the solemn promise on the part of his son in their favour, which gave comfort to his last earthly reflections.",
+    "She was first called to observe and approve him farther, by a reflection which Elinor chanced one day to make on the difference between him and his sister.",
+    "Music seems scarcely to attract him, and though he admires Elinor’s drawings very much, it is not the admiration of a person who can understand their worth."
+   ],
+   "mentions": [
+    "Fanny",
+    "Mrs. Dashwood",
+    "Mrs. John Dashwood"
    ]
   },
   {
@@ -158,6 +186,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1939,
+   "passages": [
+    "“What a pity it is, Elinor,” said Marianne, “that Edward should have no taste for drawing.”",
+    "She knew that what Marianne and her mother conjectured one moment, they believed the next—that with them, to wish was to hope, and to hope was to expect.",
+    "Elinor had always thought it would be more prudent for them to settle at some distance from Norland, than immediately amongst their present acquaintance."
+   ],
+   "mentions": [
+    "Elinor",
+    "Fanny",
+    "Marianne",
+    "Mrs. Dashwood"
    ]
   },
   {
@@ -178,6 +218,41 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1009,
+   "passages": [
+    "Mrs. John Dashwood said nothing; but her husband civilly hoped that she would not be settled far from Norland.",
+    "Mrs. Dashwood took the house for a twelvemonth; it was ready furnished, and she might have immediate possession.",
+    "Her wisdom too limited the number of their servants to three; two maids and a man, with whom they were speedily provided from amongst those who had formed their establishment at Norland."
+   ],
+   "mentions": [
+    "Elinor",
+    "Marianne",
+    "Mr. John Dashwood",
+    "Mrs. Dashwood",
+    "Mrs. John Dashwood",
+    "Sir John",
+    "Sir John Middleton"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1343,
+   "passages": [
+    "In comparison of Norland, it was poor and small indeed!—but the tears which recollection called forth as they entered the house were soon dried away.",
+    "The village of Barton was chiefly on one of these hills, and formed a pleasant view from the cottage windows.",
+    "He had formerly visited at Stanhill, but it was too long for his young cousins to remember him."
+   ],
+   "mentions": [
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Mrs. Dashwood",
+    "Norland",
+    "Sir John",
+    "Sir John Middleton"
    ]
   },
   {
@@ -198,6 +273,39 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1282,
+   "passages": [
+    "Continual engagements at home and abroad, however, supplied all the deficiencies of nature and education; supported the good spirits of Sir John, and gave exercise to the good breeding of his wife.",
+    "Lady Middleton piqued herself upon the elegance of her table, and of all her domestic arrangements; and from this kind of vanity was her greatest enjoyment in any of their parties.",
+    "Colonel Brandon alone, of all the party, heard her without being in raptures."
+   ],
+   "mentions": [
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Mrs. Dashwood",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1250,
+   "passages": [
+    "Mrs. Jennings was a widow with an ample jointure.",
+    "“My dearest child,” said her mother, laughing, “at this rate you must be in continual terror of my decay; and it must seem to you a miracle that my life has been extended to the advanced age of forty.”",
+    "In Edward’s farewell there was no distinction between Elinor and me: it was the good wishes of an affectionate brother to both."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Marianne",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -227,6 +335,42 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1859,
+   "passages": [
+    "“Is there a felicity in the world,” said Marianne, “superior to this?—Margaret, we will walk here at least two hours.”",
+    "Mrs. Dashwood then begged to know to whom she was obliged.",
+    "But Marianne could no more satisfy him as to the colour of Mr. Willoughby’s pointer, than he could describe to her the shades of his mind."
+   ],
+   "mentions": [
+    "Elinor",
+    "Marianne",
+    "Mrs. Dashwood",
+    "Norland",
+    "Sir John",
+    "Sir John Middleton"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2045,
+   "passages": [
+    "Marianne’s preserver, as Margaret, with more elegance than precision, styled Willoughby, called at the cottage early the next morning to make his personal enquiries.",
+    "Willoughby, on his side, gave every proof of his pleasure in their acquaintance, which an evident wish of improving it could offer.",
+    "“That is to say,” cried Marianne contemptuously, “he has told you, that in the East Indies the climate is hot, and the mosquitoes are troublesome.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Sir John"
    ]
   },
   {
@@ -240,6 +384,24 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1430,
+   "passages": [
+    "The private balls at the park then began; and parties on the water were made and accomplished as often as a showery October would allow.",
+    "They afforded her no companion that could make amends for what she had left behind, nor that could teach her to think of Norland with less regret than ever.",
+    "His eyes were fixed on Marianne, and, after a silence of some minutes, he said, with a faint smile, “Your sister, I understand, does not approve of second attachments.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -267,6 +429,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1670,
+   "passages": [
+    "Marianne told her, with the greatest delight, that Willoughby had given her a horse, one that he had bred himself on his estate in Somersetshire, and which was exactly calculated to carry a woman.",
+    "For such particulars, stated on such authority, Elinor could not withhold her credit; nor was she disposed to it, for the circumstance was in perfect unison with what she had heard and seen herself.",
+    "“I never had any conjectures about it,” replied Margaret; “it was you who told me of it yourself.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -301,6 +481,67 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2097,
+   "passages": [
+    "Their intended excursion to Whitwell turned out very different from what Elinor had expected.",
+    "“You would not be six hours later,” said Willoughby, “if you were to defer your journey till our return.”",
+    "Then, lowering her voice a little, she said to Elinor, “She is his natural daughter.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Fanny",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1505,
+   "passages": [
+    "The estate at Delaford was never reckoned more than two thousand a year, and his brother left everything sadly involved.",
+    "“Do not be alarmed,” said Miss Dashwood, “nothing of the kind will be done; for my mother will never have money enough to attempt it.”",
+    "Mrs. Dashwood looked with pleasure at Marianne, whose fine eyes were fixed so expressively on Willoughby, as plainly denoted how well she understood him."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. Smith",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2504,
+   "passages": [
+    "He turned round on their coming in, and his countenance showed that he strongly partook of the emotion which over-powered Marianne.",
+    "“I want no proof of their affection,” said Elinor; “but of their engagement I do.”",
+    "They saw nothing of Marianne till dinner time, when she entered the room and took her place at the table without saying a word."
+   ],
+   "mentions": [
+    "Elinor",
+    "Lady Middleton",
+    "Margaret",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Smith"
    ]
   },
   {
@@ -314,6 +555,21 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1975,
+   "passages": [
+    "Marianne would have thought herself very inexcusable had she been able to sleep at all the first night after parting from Willoughby.",
+    "He dismounted, and giving his horse to his servant, walked back with them to Barton, whither he was purposely coming to visit them.",
+    "He looked rather distressed as he added, that he had been staying with some friends near Plymouth."
+   ],
+   "mentions": [
+    "Elinor",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -327,6 +583,44 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1614,
+   "passages": [
+    "“Grandeur has but little,” said Elinor, “but wealth has much to do with it.”",
+    "“I wish,” said Margaret, striking out a novel thought, “that somebody would give us all a large fortune apiece!”",
+    "“Marianne is as steadfast as ever, you see,” said Elinor, “she is not at all altered.”"
+   ],
+   "mentions": [
+    "Elinor",
+    "Margaret",
+    "Marianne",
+    "Miss Dashwood",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1504,
+   "passages": [
+    "But before she was half way upstairs she heard the parlour door open, and, turning round, was astonished to see Edward himself come out.",
+    "Sir John never came to the Dashwoods without either inviting them to dine at the park the next day, or to drink tea with them that evening.",
+    "“Who! why yourselves, and the Careys, and Whitakers to be sure.—What! you thought nobody could dance because a certain person that shall be nameless is gone!”"
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Margaret",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Sir John"
    ]
   },
   {
@@ -347,6 +641,26 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2919,
+   "passages": [
+    "He had no pleasure at Norland; he detested being in town; but either to Norland or London, he must go.",
+    "They were now joined by Mrs. Jennings, who had not patience enough to wait till the door was opened before she told her story.",
+    "Mrs. Jennings asked her, as soon as she appeared, if she had not been to Allenham; and Mrs. Palmer laughed so heartily at the question, as to show she understood it."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Margaret",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -367,6 +681,27 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2424,
+   "passages": [
+    "“I am afraid, Miss Marianne,” said Sir John, “you have not been able to take your usual walk to Allenham today.”",
+    "“Certainly,” he replied, with a sneer—“I came into Devonshire with no other view.”",
+    "She began by inquiring if they saw much of Mr. Willoughby at Cleveland, and whether they were intimately acquainted with him."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Brandon",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Sir John"
    ]
   },
   {
@@ -396,6 +731,26 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2925,
+   "passages": [
+    "The Palmers returned to Cleveland the next day, and the two families at Barton were again left to entertain each other.",
+    "She did her best when thus called on, by speaking of Lady Middleton with more warmth than she felt, though with far less than Miss Lucy.",
+    "“But why should you think,” said Lucy, looking ashamed of her sister, “that there are not as many genteel young men in Devonshire as Sussex?”"
+   ],
+   "mentions": [
+    "Charlotte",
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Ferrars",
+    "Mr. Palmer",
+    "Mrs. Jennings",
+    "Norland",
+    "Sir John",
+    "Sir John Middleton"
    ]
   },
   {
@@ -423,6 +778,23 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2808,
+   "passages": [
+    "Elinor did think the question a very odd one, and her countenance expressed it, as she answered that she had never seen Mrs. Ferrars.",
+    "“It is strange,” replied Elinor, in a most painful perplexity, “that I should never have heard him even mention your name.”",
+    "“I did,” said Elinor, with a composure of voice, under which was concealed an emotion and distress beyond any thing she had ever felt before."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Ferrars",
+    "Mrs. Ferrars",
+    "Mrs. John Dashwood",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -436,6 +808,162 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2376,
+   "passages": [
+    "He had been blamable, highly blamable, in remaining at Norland after he first felt her influence over him to be more than it ought to be.",
+    "Much as she had suffered from her first conversation with Lucy on the subject, she soon felt an earnest wish of renewing it; and this for more reasons than one.",
+    "The card-table was then placed, and Elinor began to wonder at herself for having ever entertained a hope of finding time for conversation at the park."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Lady Middleton",
+    "Lucy Steele",
+    "Margaret",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Pratt",
+    "Norland",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2109,
+   "passages": [
+    "Lucy here looked up; but Elinor was careful in guarding her countenance from every expression that could give her words a suspicious tendency.",
+    "Lucy looked at Elinor again, and was silent.",
+    "“Shall you be in town this winter, Miss Dashwood?” said she with all her accustomary complacency."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Ferrars",
+    "Mr. Robert Ferrars",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. John Dashwood",
+    "Norland",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1936,
+   "passages": [
+    "Towards this home, she began on the approach of January to turn her thoughts, and thither she one day abruptly, and very unexpectedly by them, asked the elder Misses Dashwood to accompany her.",
+    "Lord bless me! how do you think I can live poking by myself, I who have been always used till this winter to have Charlotte with me.",
+    "Their departure took place in the first week in January."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Margaret",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2525,
+   "passages": [
+    "In a few moments Marianne did the same. “ I am writing home, Marianne,” said Elinor; “had not you better defer your letter for a day or two?”",
+    "Well, Colonel, I have brought two young ladies with me, you see—that is, you see but one of them now, but there is another somewhere.",
+    "Elinor now began to make the tea, and Marianne was obliged to appear again."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Elinor",
+    "Mama",
+    "Marianne",
+    "Miss Marianne",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Mrs. Palmer"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2478,
+   "passages": [
+    "“At any rate,” said Elinor, wishing to prevent Mrs. Jennings from seeing her sister’s thoughts as clearly as she did, “I dare say we shall have Sir John and Lady Middleton in town by the end of next week.”",
+    "“You are expecting a letter, then?” said Elinor, unable to be longer silent.",
+    "“It cannot be generally known,” returned Elinor, “for her own family do not know it.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1439,
+   "passages": [
+    "Nothing occurred during the next three or four days, to make Elinor regret what she had done, in applying to her mother; for Willoughby neither came nor wrote.",
+    "“But have you not received my notes?” cried Marianne in the wildest anxiety.",
+    "She was soon undressed and in bed, and as she seemed desirous of being alone, her sister then left her, and while she waited the return of Mrs. Jennings, had leisure enough for thinking over the past."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 3804,
+   "passages": [
+    "Did not I see them together in Devonshire every day, and all day long; and did not I know that your sister came to town with me on purpose to buy wedding clothes?",
+    "That such letters, so full of affection and confidence, could have been so answered, Elinor, for Willoughby’s sake, would have been unwilling to believe.",
+    "Some lavender drops, however, which she was at length persuaded to take, were of use; and from that time till Mrs. Jennings returned, she continued on the bed quiet and motionless."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Willoughby",
+    "Mrs. Jennings"
    ]
   },
   {
@@ -470,6 +998,24 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3054,
+   "passages": [
+    "“How do you do my dear?”—said she in a voice of great compassion to Marianne, who turned away her face without attempting to answer.",
+    "If I had my senses about me I might have called in Conduit Street in my way home, and told them of it.",
+    "But have you likewise heard that Miss Grey has fifty thousand pounds?"
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Sir John"
    ]
   },
   {
@@ -490,6 +1036,20 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3766,
+   "passages": [
+    "In one thing, however, she was uniform, when it came to the point, in avoiding, where it was possible, the presence of Mrs. Jennings, and in a determined silence when obliged to endure it.",
+    "Hers, for me, was, I believe, fervent as the attachment of your sister to Mr. Willoughby and it was, though from a different cause, no less unfortunate.",
+    "“Such,” said Colonel Brandon, after a pause, “has been the unhappy resemblance between the fate of mother and daughter! and so imperfectly have I discharged my trust!”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Willoughby",
+    "Mrs. Jennings"
    ]
   },
   {
@@ -510,6 +1070,27 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2590,
+   "passages": [
+    "Sir John, could not have thought it possible.",
+    "Their presence always gave her pain, and she hardly knew how to make a very gracious return to the overpowering delight of Lucy in finding her still in town.",
+    "‘Lord! here comes your beau, Nancy,’ my cousin said t’other day, when she saw him crossing the street to the house."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Grey",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Sir John"
    ]
   },
   {
@@ -544,6 +1125,28 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3044,
+   "passages": [
+    "After staying with them half an hour, he asked Elinor to walk with him to Conduit Street, and introduce him to Sir John and Lady Middleton.",
+    "“Is Mr. Edward Ferrars,” said Elinor, with resolution, “going to be married?”",
+    "“Certainly,” said Elinor; “and assisted by her liberality, I hope you may yet live to be in easy circumstances.”"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Harry",
+    "Lady Middleton",
+    "Marianne",
+    "Mr. Dashwood",
+    "Mr. Edward Ferrars",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. John Dashwood",
+    "Norland",
+    "Sir John"
    ]
   },
   {
@@ -557,6 +1160,56 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2600,
+   "passages": [
+    "Lucy came very shortly to claim Elinor’s compassion on being unable to see Edward, though he had arrived in town with Mr. and Mrs. Dashwood.",
+    "The important Tuesday came that was to introduce the two young ladies to this formidable mother-in-law.",
+    "“Hum”—said Mrs. Ferrars—“very pretty,”—and without regarding them at all, returned them to her daughter."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Dr. Davies",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Harry",
+    "Lady Middleton",
+    "Lord Morton",
+    "Lucy Steele",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Morton",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. John Dashwood",
+    "Norland",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2313,
+   "passages": [
+    "The chance proved a lucky one, for a message from Mrs. Palmer soon after she arrived, carried Mrs. Jennings away.",
+    "They all looked exceedingly foolish; and Edward seemed to have as great an inclination to walk out of the room again, as to advance farther into it.",
+    "“Do you like London?” said Edward, willing to say any thing that might introduce another subject."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Mr. Ferrars",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. Palmer"
    ]
   },
   {
@@ -591,6 +1244,31 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 3084,
+   "passages": [
+    "Their hours were therefore made over to Lady Middleton and the two Miss Steeles, by whom their company, in fact was as little valued, as it was professedly sought.",
+    "If you had only sent him to Westminster as well as myself, instead of sending him to Mr. Pratt’s, all this would have been prevented.",
+    "The Miss Steeles removed to Harley Street, and all that reached Elinor of their influence there, strengthened her expectation of the event."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Harry",
+    "Lady Middleton",
+    "Marianne",
+    "Mr. Dashwood",
+    "Mr. Palmer",
+    "Mr. Pratt",
+    "Mr. Robert Ferrars",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. John Dashwood",
+    "Sir John"
    ]
   },
   {
@@ -611,6 +1289,30 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 4458,
+   "passages": [
+    "When I got to Mr. Palmer’s, I found Charlotte quite in a fuss about the child.",
+    "These were great concessions; but where Marianne felt that she had injured, no reparation could be too much for her to make.",
+    "If she suspected any prepossession elsewhere, it could not be in that quarter. ‘ There , to be sure,’ said she, ‘I might have thought myself safe."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Lucy Steele",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Morton",
+    "Mr. Dashwood",
+    "Mr. Edward Ferrars",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. Palmer"
    ]
   },
   {
@@ -659,6 +1361,72 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3149,
+   "passages": [
+    "Nothing new was heard by them, for a day or two afterwards, of affairs in Harley Street, or Bartlett’s Buildings.",
+    "“I never heard any thing of the kind hinted at before, I assure you,” said Elinor.",
+    "The next morning brought Elinor a letter by the two-penny post from Lucy herself."
+   ],
+   "mentions": [
+    "Edward",
+    "Elinor",
+    "Lady Middleton",
+    "Lucy Steele",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Miss Morton",
+    "Mr. Ferrars",
+    "Mr. Palmer",
+    "Mr. Pratt",
+    "Mrs. Jennings",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 1980,
+   "passages": [
+    "When she told Marianne what she had done, however, her first reply was not very auspicious.",
+    "Mrs. Jennings was so far from being weary of her guests, that she pressed them very earnestly to return with her again from Cleveland.",
+    "Edward, she believed, was still in town, and fortunately she had heard his address from Miss Steele."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Ferrars",
+    "Mr. Palmer",
+    "Mrs. Ferrars",
+    "Mrs. Jennings"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2605,
+   "passages": [
+    "“You mean to go to Delaford after them I suppose,” said Elinor, with a faint smile.",
+    "“Certainly, ma’am,” replied Elinor, not hearing much of what she said, and more anxious to be alone, than to be mistress of the subject.",
+    "What Edward felt, as he could not say it himself, it cannot be expected that any one else should say for him."
+   ],
+   "mentions": [
+    "Betty",
+    "Charlotte",
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Ferrars",
+    "Mrs. Jennings"
    ]
   },
   {
@@ -672,6 +1440,55 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2585,
+   "passages": [
+    "Mrs. Dashwood was denied; but before the carriage could turn from the house, her husband accidentally came out.",
+    "Elinor,” said John, “your reasoning is very good, but it is founded on ignorance of human nature.",
+    "Poor Edward! he has done for himself completely,—shut himself out for ever from all decent society!"
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Morton",
+    "Mr. Dashwood",
+    "Mr. Ferrars",
+    "Mr. Robert Ferrars",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. John Dashwood"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1791,
+   "passages": [
+    "Nor could she leave the place in which Willoughby remained, busy in new engagements, and new schemes, in which she could have no share, without shedding many tears.",
+    "The morning was fine and dry, and Marianne, in her plan of employment abroad, had not calculated for any change of weather during their stay at Cleveland.",
+    "Elinor had seen so little of Mr. Palmer, and in that little had seen so much variety in his address to her sister and herself, that she knew not what to expect to find him in his own family."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Dorsetshire",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Lady Middleton",
+    "Marianne",
+    "Mr. Ferrars",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Norland"
    ]
   },
   {
@@ -685,6 +1502,122 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 3362,
+   "passages": [
+    "She knew not that she had been the means of sending the owners of Cleveland away, in about seven days from the time of their arrival.",
+    "With strong concern, and with many reproaches for not being called to their aid, did Mrs. Jennings hear in the morning of what had passed.",
+    "Never in her life had Elinor found it so difficult to be calm, as at that moment."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Colonel Brandon",
+    "Elinor",
+    "Marianne",
+    "Miss Dashwood",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. Palmer"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 5389,
+   "passages": [
+    "The possibility of Colonel Brandon’s arriving and finding her there, came across her.",
+    "To see Marianne, I felt, would be dreadful, and I even doubted whether I could see her again, and keep to my resolution.",
+    "Well, married we were, and came down to Combe Magna to be happy, and afterwards returned to town to be gay."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Eliza",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Grey",
+    "Mr. Palmer",
+    "Mr. Willoughby",
+    "Mrs. Jennings",
+    "Mrs. Smith",
+    "Mrs. Willoughby",
+    "Sir John",
+    "Sir John Middleton"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2091,
+   "passages": [
+    "When at last she returned to the unconscious Marianne, she found her just awaking, refreshed by so long and sweet a sleep to the extent of her hopes.",
+    "“Colonel Brandon’s character,” said Elinor, “as an excellent man, is well established.”",
+    "Time, a very little time, I tell him, will do everything; Marianne’s heart is not to be wasted for ever on such a man as Willoughby."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Margaret",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. Willoughby"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 2861,
+   "passages": [
+    "“There, exactly there,”—pointing with one hand, “on that projecting mound,—there I fell; and there I first saw Willoughby.”",
+    "Do not, my dearest Elinor, let your kindness defend what I know your judgment must censure.",
+    "As soon as they entered the house, Marianne with a kiss of gratitude and these two words just articulate through her tears, “Tell mama,” withdrew from her sister and walked slowly up stairs."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Elinor",
+    "Eliza",
+    "Fanny",
+    "Margaret",
+    "Marianne",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Jennings",
+    "Mrs. Palmer",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 2306,
+   "passages": [
+    "But it was neither in Elinor’s power, nor in her wish, to rouse such feelings in another, by her retailed explanation, as had at first been called forth in herself.",
+    "“I have not a doubt of it,” said Marianne; “and I have nothing to regret—nothing but my own folly.”",
+    "Elinor’s heart could easily account for his not putting himself forward; and Mrs. Dashwood probably found the same explanation."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Eliza",
+    "Lucy Steele",
+    "Margaret",
+    "Marianne",
+    "Miss Marianne",
+    "Mr. Ferrars",
+    "Mr. Pratt",
+    "Mr. Willoughby",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars"
    ]
   },
   {
@@ -705,6 +1638,25 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 1281,
+   "passages": [
+    "But she soon saw how likely it was that Lucy, in her self-provident care, in her haste to secure him, should overlook every thing but the risk of delay.",
+    "She saw her mother and Marianne change colour; saw them look at herself, and whisper a few sentences to each other.",
+    "When Elinor had ceased to rejoice in the dryness of the season, a very awful pause took place."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Lucy Steele",
+    "Margaret",
+    "Marianne",
+    "Mr. Pratt",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Robert"
    ]
   },
   {
@@ -718,6 +1670,62 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 4205,
+   "passages": [
+    "Elinor remembered what Robert had told her in Harley Street, of his opinion of what his own mediation in his brother’s affairs might have done, if applied to in time.",
+    "In what state the affair stood at present between them, Edward knew not, for no communication with any of his family had yet been attempted by him.",
+    "No rumour of Lucy’s marriage had yet reached him:—he knew nothing of what had passed; and the first hours of his visit were consequently spent in hearing and in wondering."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Lucy Steele",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Marianne",
+    "Miss Morton",
+    "Mr. Dashwood",
+    "Mr. Ferrars",
+    "Mr. Pratt",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Nancy",
+    "Norland",
+    "Robert"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 2453,
+   "passages": [
+    "Mrs. Ferrars came to inspect the happiness which she was almost ashamed of having authorised; and even the Dashwoods were at the expense of a journey from Sussex to do them honour.",
+    "And his woods,—I have not seen such timber any where in Dorsetshire, as there is now standing in Delaford Hanger!",
+    "They each felt his sorrows, and their own obligations, and Marianne, by general consent, was to be the reward of all."
+   ],
+   "mentions": [
+    "Colonel Brandon",
+    "Dorsetshire",
+    "Edward",
+    "Elinor",
+    "Fanny",
+    "Margaret",
+    "Marianne",
+    "Miss Dashwood",
+    "Miss Morton",
+    "Mr. Willoughby",
+    "Mrs. Brandon",
+    "Mrs. Dashwood",
+    "Mrs. Ferrars",
+    "Mrs. Jennings",
+    "Mrs. Smith",
+    "Robert",
+    "Sir John"
    ]
   }
  ]

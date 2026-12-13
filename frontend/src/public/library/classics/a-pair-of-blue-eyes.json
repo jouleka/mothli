@@ -1,7 +1,7 @@
 {
  "slug": "a-pair-of-blue-eyes",
  "rank": 120,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 224,
  "title": "A Pair of Blue Eyes",
  "author": "Thomas Hardy",
@@ -48,6 +48,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1041,
+   "passages": [
+    "These eyes were blue; blue as autumn distance—blue as the blue we see between the retreating mouldings of hills and woody slopes on a sunny September morning.",
+    "After finishing her household supervisions Elfride became restless, and several times left the room, ascended the staircase, and knocked at her father’s chamber-door.",
+    "You will find the copy of my letter to Mr. Hewby, and his answer, upon the table in the study."
    ]
   },
   {
@@ -114,6 +120,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2418,
+   "passages": [
+    "“Yes, that’s Lord Luxellian’s,” he said yet again after a while, as he still looked in the same direction.",
+    "‘Yes,’ said a young feller standing by like a common man, only he had a crown on, ‘my name is Charles the Third.",
+    "Elfride hastened to say she was sorry to tell him that Mr. Swancourt was not able to receive him that evening, and gave the reason why."
    ]
   },
   {
@@ -127,6 +139,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2428,
+   "passages": [
+    "That first repast in Endelstow Vicarage was a very agreeable one to young Stephen Smith.",
+    "Here the vicar began a series of small private laughs, and Stephen looked inquiry.",
+    "“Yes, I do much,” said Stephen—words he would have uttered, and sincerely, to anything on earth, from glee to requiem, that she might have chosen."
+   ],
+   "mentions": [
+    "Elfride",
+    "Lord Luxellian",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -175,6 +200,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3590,
+   "passages": [
+    "“What’s the matter?” said the vicar, as William Worm appeared; when the remarks were repeated to him.",
+    "“Now, Worm!” said Mr. Swancourt sharply; and Worm started into an attitude of attention at once to receive orders.",
+    "“And when I am up there I’ll wave my handkerchief to you, Miss Swancourt,” said Stephen."
+   ],
+   "mentions": [
+    "Elfride",
+    "Lord Luxellian",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -195,6 +233,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3278,
+   "passages": [
+    "Mr. Swancourt had said simultaneously with her words.",
+    "“I’ll give him something, poor little fellow,” said Elfride, pulling out her purse and hastily opening it.",
+    "The prisoners were then led off, Elfride again turning her attention to her guest, whom she had left standing at the remote end of the gallery."
+   ],
+   "mentions": [
+    "Elfride",
+    "Lord Luxellian",
+    "Miss Swancourt",
+    "Mr. Hewby",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -208,6 +260,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2058,
+   "passages": [
+    "Simultaneously with the conclusion of Stephen’s remark, the sound of the closing of an external door in their immediate neighbourhood reached Elfride’s ears.",
+    "It was, however, rather to the vicar’s astonishment, that he saw Elfride walk in to the breakfast-table, candle in hand.",
+    "“Well, good-bye,” he said suddenly; “I must never see you again, I suppose, Miss Swancourt, in spite of invitations.”"
+   ],
+   "mentions": [
+    "Elfride",
+    "Lord Luxellian",
+    "Miss Elfride",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith",
+    "William Worm"
    ]
   },
   {
@@ -249,6 +316,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 6301,
+   "passages": [
+    "“The oddest thing ever I heard of!” said Mr. Swancourt, starting with astonishment.",
+    "“Once ’twas in the lane that I found one of them,” pursued Elfride reflectively.",
+    "It comes to this sole simple thing: That at one time I had never seen you, and I didn’t love you; that then I saw you, and I did love you."
+   ],
+   "mentions": [
+    "Elfride",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith",
+    "William Worm"
    ]
   },
   {
@@ -262,6 +342,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3565,
+   "passages": [
+    "The mists were creeping out of pools and swamps for their pilgrimages of the night when Stephen came up to the front door of the vicarage.",
+    "Had no enigma ever been connected with her lover by his hints and absences, Elfride would never have thought of admitting into her mind a suspicion that he might be concerned in the foregoing enactment.",
+    "There I stayed till six months ago, when I obtained a situation as improver, as it is called, in a London office."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Lord Luxellian",
+    "Mr. Swancourt",
+    "Stephen Smith",
+    "Unity"
    ]
   },
   {
@@ -291,6 +385,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3260,
+   "passages": [
+    "Oppressed, in spite of themselves, by a foresight of impending complications, Elfride and Stephen returned down the hill hand in hand.",
+    "“I have to go now,” said Stephen, with an agitated bearing, and a movement as if he scarcely knew whether he ought to run off or stay longer.",
+    "‘My assistant, Mr. Stephen Smith,’—assistant, you see he called him, and naturally I understood him to mean a sort of partner."
+   ],
+   "mentions": [
+    "Elfride",
+    "Mr. Hewby",
+    "Mr. Swancourt",
+    "Stephen Smith",
+    "Unity"
    ]
   },
   {
@@ -304,6 +411,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4419,
+   "passages": [
+    "The story at last came to an end, as the longest will, and Stephen directed the conversation into another channel.",
+    "“But you said just now, dear mother——” retorted Stephen, unable to resist the temptation of showing his mother her inconsistency.",
+    "“No; I won’t think of him so,” said Stephen."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "John Smith",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -324,6 +444,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4589,
+   "passages": [
+    "There being some time upon his hands he left his luggage at the cloak-room, and went on foot along Bedford Street to the nearest church.",
+    "Her father had been on a journey to Stratleigh, and returned in unusual buoyancy of spirit.",
+    "Sitting at ease upon Pansy, in her orthodox riding-habit and nondescript hat, she looked what she felt."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Lord Luxellian",
+    "Miss Elfride",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -344,6 +479,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5071,
+   "passages": [
+    "“Yes, darling,” said Stephen in a tone of assurance he was far from feeling.",
+    "She saw the rocks and sea in the neighbourhood of Endelstow, and heaved a sigh of relief.",
+    "“And you never said a word to me,” replied Elfride, not reproachfully either in tone or thought."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Lady Luxellian",
+    "Miss Elfride",
+    "Mr. Swancourt",
+    "Mrs. Jethway",
+    "Mrs. Troyton",
+    "Stephen Smith",
+    "Unity",
+    "William Worm"
    ]
   },
   {
@@ -357,6 +510,18 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2864,
+   "passages": [
+    "“Ah, my dear fellow, I knew ’twas you,” said Knight, looking up with a smile, and holding out his hand.",
+    "But seeing that Stephen looked rather distressed, he changed to a kindly tone.",
+    "Knight then went to the middle of the room and flung open his portmanteau, and Stephen drew near the window."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Mr. Hewby",
+    "Stephen Smith"
    ]
   },
   {
@@ -377,6 +542,22 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3296,
+   "passages": [
+    "Elfride had never told her father of the four-and-twenty-hours’ escapade with Stephen, nor had it, to her knowledge, come to his ears by any other route.",
+    "“Really, Charlotte,” said the vicar, “you see as much in faces as Mr. Puff saw in Lord Burleigh’s nod.”",
+    "“And do oblige me in a little matter now, Elfride,” said Lord Luxellian warmly, and looking as if he were sorry he had brought news that disturbed her."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Mrs. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -390,6 +571,36 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1138,
+   "passages": [
+    "On the evening of the day succeeding that of the meeting in the Park, Elfride and Mrs. Swancourt were engaged in conversation in the dressing-room of the latter.",
+    "“Never mind, my child,” said Mrs. Swancourt after a careful perusal of the matter indicated.",
+    "Well, that long-winded effusion doesn’t refer to you at all, Elfride, merely something put in to fill up."
+   ],
+   "mentions": [
+    "Elfride",
+    "Mrs. Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1781,
+   "passages": [
+    "“I would as soon write to him as look at him, for the matter of that,” said Mr. Swancourt.",
+    "“If you really want to send such a thing it can easily be done,” said Mrs. Swancourt, coming to her step-daughter’s rescue.",
+    "“He thinks you are in a frightful temper,” said Mr. Swancourt, chuckling in undertones."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Mrs. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -403,6 +614,20 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2588,
+   "passages": [
+    "When they had reached a point precisely opposite that in which Mrs. and Miss Swancourt lay in ambush, Knight stopped and turned round.",
+    "Elfride began to recover herself now, and to look into Knight’s face.",
+    "And that evening she went to bed for the first time without thinking of Stephen at all."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Mrs. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -423,6 +648,60 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5557,
+   "passages": [
+    "The old tower of West Endelstow Church had reached the last weeks of its existence.",
+    "“You look pale, Elfride,” said Mrs. Swancourt the next morning at breakfast.",
+    "He went out alone, and for almost the first time failed to recognize that holding converse with Nature’s charms was not solitude."
+   ],
+   "mentions": [
+    "Elfride",
+    "Miss Swancourt",
+    "Mr. Hewby",
+    "Mr. Swancourt",
+    "Mrs. Swancourt",
+    "Stephen Smith",
+    "Unity"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3289,
+   "passages": [
+    "As matters stood, Stephen’s admiration might have its root in a blindness the result of passion.",
+    "Mr. and Mrs. Swancourt went off in the carriage, Knight and Elfride preferring to walk, as the skilful old matchmaker had imagined.",
+    "“I am afraid I have been very harsh and rude,” said Knight, with a look of regret at seeing how disturbed she was."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Miss Elfie",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Mrs. Jethway",
+    "Mrs. Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 5533,
+   "passages": [
+    "Knight turned his back upon the parish of Endelstow, and crossed over to Cork.",
+    "“No kindness at all,” said Mr. Knight, brought to a full stop at this unexpected turn of events.",
+    "The smallest piece of mat is the bed of the Oriental, and yesterday I saw a native perform the very action, which reminded me to mention it."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Miss Swancourt",
+    "Mrs. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -436,6 +715,35 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3079,
+   "passages": [
+    "During the afternoon a thought occurred to Elfride, that from any cliff along the shore it would be possible to see the steamer some hours before its arrival.",
+    "“Heavens, what an altitude!” said Knight between his pants, and looking far over the sea.",
+    "“This piece of quartz, supporting my feet, is on the very nose of the cliff,” said Knight, breaking the silence after his rigid stoical meditation."
+   ],
+   "mentions": [
+    "Elfride",
+    "Miss Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3641,
+   "passages": [
+    "Their summits are not safe places for scientific experiment on the principles of air-currents, as Knight had now found, to his dismay.",
+    "Knight gave up thoughts of life utterly and entirely, and turned to contemplate the Dark Valley and the unknown future beyond.",
+    "Some such sensation as this, though it was not recognized as a finished thought, raced along the impressionable soul of Elfride."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Miss Swancourt",
+    "Nature",
+    "Stephen Smith"
    ]
   },
   {
@@ -485,6 +793,25 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4431,
+   "passages": [
+    "“All right, my sonny; and glad I be for’t!” returned John Smith, overjoyed to see the young man.",
+    "When John wanted to use it about the garden, ’a said, ‘Nation seize them Jacob’s ladders of yours, Maria!",
+    "“I don’t doubt it, Master Lickpan,” answered Martin, in a tone expressing that his convictions, no less than good manners, demanded the reply."
+   ],
+   "mentions": [
+    "Elfride",
+    "John Smith",
+    "Lord Luxellian",
+    "Miss Elfride",
+    "Miss Swancourt",
+    "Mr. Cannister",
+    "Mr. Swancourt",
+    "Mrs. Smith",
+    "Mrs. Swancourt",
+    "Stephen Smith",
+    "William Worm"
    ]
   },
   {
@@ -498,6 +825,40 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1221,
+   "passages": [
+    "It was the hour Elfride had herself named as the most convenient for meeting him.",
+    "Among all these soft sounds came not the only soft sound he cared to hear—the footfall of Elfride.",
+    "This act of patience was in keeping only with the nature of a man precisely of Stephen’s constitution."
+   ],
+   "mentions": [
+    "Elfride",
+    "John Smith",
+    "Martin Cannister",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 3064,
+   "passages": [
+    "By the time he took his return journey at the week’s end, Stephen had very nearly worked himself up to an intention to call and see her face to face.",
+    "The face of Elfride was more womanly than when she had called herself his, but as clear and healthy as ever.",
+    "But Stephen had left Bombay long before that letter arrived."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Jethway",
+    "Lord Luxellian",
+    "Martin Cannister",
+    "Mrs. Jethway",
+    "Mrs. Swancourt",
+    "Nature",
+    "Stephen Smith"
    ]
   },
   {
@@ -539,6 +900,45 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2266,
+   "passages": [
+    "All eyes were turned to the entrance as Stephen spoke, and the ancient-mannered conclave scrutinized him inquiringly.",
+    "“Ay, ’tis a thought to look at, too, that I can say ‘Hullo!’ close to fiery Lord George, and ’a can’t hear me.”",
+    "“Simeon, I suppose you can mind poor Lady Elfride, and how she ran away with the actor?” said John Smith, after awhile."
+   ],
+   "mentions": [
+    "Elfride",
+    "John Smith",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Martin Cannister",
+    "Master Smith",
+    "Miss Elfride",
+    "Stephen Smith",
+    "William Worm"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 5354,
+   "passages": [
+    "On reaching home after the perilous adventure by the sea-shore, Knight had felt unwell, and retired almost immediately.",
+    "When Elfride met him, it was with a much greater lightness of heart; things were more straightforward now.",
+    "“One’s mind gets thronged with thoughts while standing so solemnly here,” Knight said, in a measured quiet voice."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "John Smith",
+    "Lady Elfride",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Miss Swancourt",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -559,6 +959,21 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3693,
+   "passages": [
+    "But Knight, being in an exceptionally genial mood, merely saw this distressful exclamation as modesty.",
+    "And her voice trembled greatly as she saw through the leaves the beloved form of Knight coming from the door with her hat in his hand.",
+    "Without saying more on the subject of their marriage, Knight held her at arm’s length, as if she had been a large bouquet, and looked at her with critical affection."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Jethway",
+    "Miss Elfride",
+    "Miss Swancourt",
+    "Mrs. Jethway",
+    "Stephen Smith"
    ]
   },
   {
@@ -572,6 +987,22 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 6025,
+   "passages": [
+    "He then passed through Normandy, and returned to London also, his arrival there having been two days later than that of Elfride and her parents.",
+    "All the carnation Mrs. Swancourt had complimented her step-daughter upon possessing left Elfride’s cheeks, and she trembled visibly.",
+    "That’s a light-ship on the dangerous shoal called the Shambles, where many a good vessel has gone to pieces."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Jethway",
+    "Lord Luxellian",
+    "Mr. Swancourt",
+    "Mrs. Jethway",
+    "Mrs. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -585,6 +1016,53 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3646,
+   "passages": [
+    "She looked wistfully at the plant, and a sense of fairness to Smith’s memory caused her a pang of regret that Knight should have asked for that very one.",
+    "“You don’t mind, Harry, do you?” she said anxiously, nestling close to him, and watching his face.",
+    "Then advancing to the foot of the staircase she called distinctly, but somewhat fearfully, “Mrs. Jethway!”"
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Jethway",
+    "Mrs. Jethway",
+    "Mrs. Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 2606,
+   "passages": [
+    "One day the reviewer said, “Let us go to the cliffs again, Elfride;” and, without consulting her wishes, he moved as if to start at once.",
+    "“How much I have made of you, Elfride, and how I have kept aloof!” said Knight in deep and shaken tones.",
+    "“The strong tower moves,” said Knight, with surprise."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Mr. Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 2489,
+   "passages": [
+    "Knight, still alive on the subject of Elfride’s secret, thought of her words concerning the kiss that it once had occurred on a tomb in this churchyard.",
+    "“Now, don’t be a silly woman with your supposing—I hate all that,” said Knight contemptuously almost.",
+    "“Well, never mind,” said Knight; and he turned to go."
+   ],
+   "mentions": [
+    "Elfride",
+    "Jethway",
+    "Nature"
    ]
   },
   {
@@ -612,6 +1090,55 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2530,
+   "passages": [
+    "When he had helped her over the stile, she said gently, “If you wish to take your usual turn on the hill, Harry, I can run down to the house alone.”",
+    "“There has been an accident at the church,” said Knight, without preface.",
+    "They deposited their still burden on an old-fashioned couch which stood against the wall, and Knight searched about for a lamp or candle."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Jethway",
+    "Lord Luxellian",
+    "Mr. Hewby",
+    "Mrs. Jethway",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2760,
+   "passages": [
+    "The ground rose rapidly on nearing the shrubbery in which he stood, raising it almost to a level with the first floor of The Crags.",
+    "He handed her the letter she had written and left on the table at Mrs. Jethway’s.",
+    "Elfride, docile as ever, had hardly moved a step, for he had said, Remain."
+   ],
+   "mentions": [
+    "Elfride",
+    "Jethway",
+    "Mr. Swancourt",
+    "Mrs. Jethway",
+    "Mrs. Swancourt"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2051,
+   "passages": [
+    "Finding it repeated Knight crossed the lobby, crowded with books and rubbish, and opened the door.",
+    "Glancing over and past Knight with silent indignation, he turned to the trembling girl.",
+    "His instinct, emotion, affectiveness—or whatever it may be called—urged him to stand forward, seize upon Elfride, and be her cherisher and protector through life."
+   ],
+   "mentions": [
+    "Elfride",
+    "Henry Knight",
+    "Mr. Swancourt"
    ]
   },
   {
@@ -639,6 +1166,71 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1602,
+   "passages": [
+    "I’d no sooner got to market than Mrs. Joakes rushed up to me in the eyes of the town and said, ‘My dear Mrs. Smith, now you must be tired with your walk!",
+    "Yes, and we could stay in no longer; and I took Mrs. Trewen upon my arm directly we’d had a cup of tea, and out we came.",
+    "“It must be a proud moment for you, I am sure, Mr. and Mrs. Smith, to have a son so celebrated,” said the bank-manager advancing."
+   ],
+   "mentions": [
+    "Elfride",
+    "John Smith",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Mrs. Smith",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 1626,
+   "passages": [
+    "Then he went to Chartres, and examined its scaly spires and quaint carving then he idled about Coutances.",
+    "Stephen Smith then asked a question, adopting a certain recklessness of manner and tone to hide, if possible, the fact that the subject was a much greater one to him than his friend had ever supposed.",
+    "“Yesterday I came home,” continued Knight, “without having, to the best of my belief, imbibed half-a-dozen ideas worth retaining.”"
+   ],
+   "mentions": [
+    "Elfride",
+    "Miss Swancourt",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 3647,
+   "passages": [
+    "Stephen the ingenuous boy, though now obliterated externally by Stephen the contriving man, returned to Knight’s memory vividly that afternoon.",
+    "“But I am quite certain you misapprehend something most grievously,” said Stephen, shaken to the bottom of his heart.",
+    "If all the world had known it, Elfride would still have remained the only one who thought her action a sin."
+   ],
+   "mentions": [
+    "Elfride",
+    "Jethway",
+    "Mrs. Jethway",
+    "Stephen Smith"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 3053,
+   "passages": [
+    "“I don’t intend to leave for St. Launce’s till to-morrow, as you know,” he said to Knight at the end of the meal.",
+    "“You are going on, I suppose?” said Knight, turning to Stephen, after idly looking at the same object.",
+    "It was the brightest of bright mornings at East Endelstow Church, and you and I stood by the font."
+   ],
+   "mentions": [
+    "Elfride",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Mr. Swancourt",
+    "Stephen Smith"
    ]
   },
   {
@@ -652,6 +1244,25 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2876,
+   "passages": [
+    "“You have an idea that Elfride died for you, no doubt,” said Knight, with a mournful sarcasm too nerveless to support itself.",
+    "They began to bend their steps towards Castle Boterel, whither they had sent their bags from Camelton.",
+    "Well, people say that the little girls asked their father to let Miss Elfride come and live with them, and that he said perhaps he would if they were good children."
+   ],
+   "mentions": [
+    "Elfie",
+    "Elfride",
+    "Henry Knight",
+    "Lady Luxellian",
+    "Lord Luxellian",
+    "Martin Cannister",
+    "Miss Elfie",
+    "Miss Elfride",
+    "Mrs. Swancourt",
+    "Stephen Smith",
+    "Unity"
    ]
   }
  ]

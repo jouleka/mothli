@@ -1,7 +1,7 @@
 {
  "slug": "around-the-world-in-eighty-days",
  "rank": 93,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 103,
  "title": "Around the World in Eighty Days",
  "author": "Jules Verne",
@@ -67,6 +67,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1457,
+   "passages": [
+    "People said that he resembled Byron—at least that his head was Byronic; but he was a bearded, tranquil Byron, who might live on a thousand years without growing old.",
+    "It was at least certain that Phileas Fogg had not absented himself from London for many years.",
+    "“You are a Frenchman, I believe,” asked Phileas Fogg, “and your name is John?”"
    ]
   },
   {
@@ -87,6 +93,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1114,
+   "passages": [
+    "Madame Tussaud’s “people,” let it be said, are of wax, and are much visited in London; speech is all that is wanting to make them human.",
+    "At half-past eleven, then, Passepartout found himself alone in the house in Saville Row.",
+    "When Passepartout reached the second story he recognised at once the room which he was to inhabit, and he was well satisfied with it."
+   ],
+   "mentions": [
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -132,6 +148,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1995,
+   "passages": [
+    "Half an hour later several members of the Reform came in and drew up to the fireplace, where a coal fire was steadily burning.",
+    "“I maintain,” said Stuart, “that the chances are in favour of the thief, who must be a shrewd fellow.”",
+    "“Well, Mr. Fogg,” said he, “it shall be so: I will wager the four thousand on it.”"
+   ],
+   "mentions": [
+    "Phileas Fogg"
    ]
   },
   {
@@ -145,6 +170,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 942,
+   "passages": [
+    "Having won twenty guineas at whist, and taken leave of his friends, Phileas Fogg, at twenty-five minutes past seven, left the Reform Club.",
+    "He took the carpet-bag, opened it, and slipped into it a goodly roll of Bank of England notes, which would pass wherever he might go.",
+    "“Very well, young man,” returned Mr. Fogg, coolly; “it will burn—at your expense.”"
+   ],
+   "mentions": [
+    "Gauthier Ralph",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -158,6 +194,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 946,
+   "passages": [
+    "People in general thought him a lunatic, and blamed his Reform Club friends for having accepted a wager which betrayed the mental aberration of its proposer.",
+    "Everybody knows that England is the world of betting men, who are of a higher class than mere gamblers; to bet is in the English temperament.",
+    "But five days after the article in the bulletin of the Geographical Society appeared, the demand began to subside: “Phileas Fogg” declined."
+   ],
+   "mentions": [
+    "Daily Telegraph",
+    "Phileas Fogg"
    ]
   },
   {
@@ -185,6 +231,47 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1300,
+   "passages": [
+    "“So you say, consul,” asked he for the twentieth time, “that this steamer is never behind time?”",
+    "If he had indeed left London intending to reach the New World, he would naturally take the route viâ India, which was less watched and more difficult to watch than that of the Atlantic.",
+    "“There, on the corner of the square,” said Fix, pointing to a house two hundred steps off."
+   ],
+   "mentions": [
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 766,
+   "passages": [
+    "The consul took the document and carefully read it, whilst Fix observed, or rather devoured, the stranger with his eyes from a corner of the room.",
+    "Mr. Fogg paid the customary fee, coldly bowed, and went out, followed by his servant."
+   ],
+   "mentions": [
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1078,
+   "passages": [
+    "And they walked off together, Passepartout chatting volubly as they went along.",
+    "After a few minutes silence, Fix resumed: “You left London hastily, then?”",
+    "Fix felt sure that Phileas Fogg would not land at Suez, but was really going on to Bombay."
+   ],
+   "mentions": [
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
    ]
   },
   {
@@ -212,6 +299,33 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1546,
+   "passages": [
+    "When the wind came from the African or Asian coast the “Mongolia,” with her long hull, rolled fearfully.",
+    "He was pleased, on the day after leaving Suez, to find on deck the obliging person with whom he had walked and chatted on the quays.",
+    "Mr. Fogg and his servant went ashore at Aden to have the passport again visaed; Fix, unobserved, followed them."
+   ],
+   "mentions": [
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1553,
+   "passages": [
+    "The passengers of the “Mongolia” went ashore at half-past four p.m.; at exactly eight the train would start for Calcutta.",
+    "He made himself known as a London detective, told his business at Bombay, and the position of affairs relative to the supposed robber, and nervously asked if a warrant had arrived from London.",
+    "It may be said here that the wise policy of the British Government severely punishes a disregard of the practices of the native religions."
+   ],
+   "mentions": [
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
    ]
   },
   {
@@ -234,6 +348,16 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2531,
+   "passages": [
+    "Among the passengers were a number of officers, Government officials, and opium and indigo merchants, whose business called them to the eastern coast.",
+    "The next day Sir Francis Cromarty asked Passepartout what time it was; to which, on consulting his watch, he replied that it was three in the morning.",
+    "An Indian came out of the hut, and, at their request, conducted them within the enclosure."
+   ],
+   "mentions": [
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -254,6 +378,36 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2085,
+   "passages": [
+    "The travellers several times saw bands of ferocious Indians, who, when they perceived the elephant striding across-country, made angry and threatening motions.",
+    "“I don’t know, officer,” replied the Parsee, listening attentively to a confused murmur which came through the thick branches.",
+    "Sir Francis watched the procession with a sad countenance, and, turning to the guide, said, “A suttee.”"
+   ],
+   "mentions": [
+    "Parsee",
+    "Passepartout",
+    "Phileas Fogg",
+    "Sir Francis"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2035,
+   "passages": [
+    "But he did not hesitate, and he found in Sir Francis Cromarty an enthusiastic ally.",
+    "Phileas Fogg and Sir Francis Cromarty also saw that nothing could be attempted in that direction.",
+    "Sir Francis’s heart throbbed; and, convulsively seizing Mr. Fogg’s hand, found in it an open knife."
+   ],
+   "mentions": [
+    "Indians",
+    "Parsee",
+    "Passepartout",
+    "Phileas Fogg",
+    "Sir Francis"
    ]
   },
   {
@@ -274,6 +428,20 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1924,
+   "passages": [
+    "He told Phileas Fogg that, should Aouda remain in India, she would inevitably fall again into the hands of her executioners.",
+    "And, going up to the elephant, he gave him several lumps of sugar, saying, “Here, Kiouni, here, here.”",
+    "Mr. Fogg said nothing; while Passepartout, abashed, kept repeating that “it wasn’t worth telling.”"
+   ],
+   "mentions": [
+    "Indians",
+    "Kiouni",
+    "Parsee",
+    "Passepartout",
+    "Phileas Fogg",
+    "Sir Francis"
    ]
   },
   {
@@ -301,6 +469,18 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1829,
+   "passages": [
+    "Just as he was leaving the station a policeman came up to him, and said, “Mr. Phileas Fogg?”",
+    "“You have been looked for, prisoners, for two days on the trains from Bombay.”",
+    "He hastened for a policeman; and this was how the party came to be arrested and brought before Judge Obadiah."
+   ],
+   "mentions": [
+    "Aouda",
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
    ]
   },
   {
@@ -314,6 +494,38 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "During the first days of the journey Aouda became better acquainted with her protector, and constantly gave evidence of her deep gratitude for what he had done.",
+    "It would have been difficult to explain why he was on board without awakening Passepartout’s suspicions, who thought him still at Bombay.",
+    "Fix decided that he must warn the English authorities, and signal the “Rangoon” before her arrival."
+   ],
+   "mentions": [
+    "Aouda",
+    "Monsieur Fix",
+    "Parsee",
+    "Passepartout",
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1718,
+   "passages": [
+    "Passepartout began very seriously to conjecture what strange chance kept Fix still on the route that his master was pursuing.",
+    "Perhaps the thought of the gas, which was remorselessly burning at his expense in Saville Row, had something to do with his hot impatience.",
+    "He was evidently suspected; somehow or other the Frenchman had found out that he was a detective."
+   ],
+   "mentions": [
+    "Aouda",
+    "Indians",
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg",
+    "Suez"
    ]
   },
   {
@@ -327,6 +539,18 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1340,
+   "passages": [
+    "The steamer was forced to proceed slowly, and the captain estimated that she would reach Hong Kong twenty hours behind time, and more if the storm lasted.",
+    "The pilot went on board at six, and took his place on the bridge, to guide the “Rangoon” through the channels to the port of Hong Kong.",
+    "He found himself, then, about twenty-four hours behind-hand, thirty-five days after leaving London."
+   ],
+   "mentions": [
+    "Aouda",
+    "Parsee",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -340,6 +564,37 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2062,
+   "passages": [
+    "“Well, Monsieur Fix,” said Passepartout, “have you decided to go with us so far as America?”",
+    "It was in one of these dens that Fix and Passepartout, in search of a friendly glass, found themselves.",
+    "“I am a police detective, sent out here by the London office.”"
+   ],
+   "mentions": [
+    "Aouda",
+    "Europeans",
+    "Monsieur Fix",
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1741,
+   "passages": [
+    "Mr. Fogg and Aouda got into the palanquin, their luggage being brought after on a wheelbarrow, and half an hour later stepped upon the quay whence they were to embark.",
+    "Mr. Fogg turned to Aouda and asked her, “You would not be afraid, would you, madam?”",
+    "Phileas Fogg there gave Passepartout’s description, and left a sum of money to be spent in the search for him."
+   ],
+   "mentions": [
+    "Aouda",
+    "Frenchman",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -353,6 +608,34 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2568,
+   "passages": [
+    "“I do not need, pilot,” said Phileas Fogg, when they got into the open sea, “to advise you to use all possible speed.”",
+    "At last he said in a low voice to Mr. Fogg, “Shall I speak out to your honour?”",
+    "John Bunsby saw the approach of darkness and the rising of the storm with dark misgivings."
+   ],
+   "mentions": [
+    "Aouda",
+    "Passepartout",
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2071,
+   "passages": [
+    "He began to collect his sense, which he found a difficult task; but at last he recalled the events of the evening before, Fix’s revelation, and the opium-house.",
+    "He now saw the detective’s trick; and at this moment Mr. Fogg was certainly ruined, his bet was lost, and he himself perhaps arrested and imprisoned!",
+    "He helped himself as generously as if Japan were a desert, where nothing to eat was to be looked for."
+   ],
+   "mentions": [
+    "Aouda",
+    "Frenchman",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -373,6 +656,19 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1932,
+   "passages": [
+    "The next morning poor, jaded, famished Passepartout said to himself that he must get something to eat at all hazards, and the sooner he did so the better.",
+    "He followed the clown, and soon found himself once more in the Japanese quarter.",
+    "He went upon the stage, and took his place beside the rest who were to compose the base of the Car of Juggernaut."
+   ],
+   "mentions": [
+    "Aouda",
+    "Europeans",
+    "Frenchman",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -393,6 +689,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1948,
+   "passages": [
+    "What happened when the pilot-boat came in sight of Shanghai will be easily guessed.",
+    "Mr. Fogg had, it is true, exhausted fifty-two of the eighty days in which he was to complete the tour, and there were only twenty-eight left.",
+    "His course decided on, he went on board the “General Grant,” and was there when Mr. Fogg and Aouda arrived."
+   ],
+   "mentions": [
+    "Aouda",
+    "Frenchman",
+    "Mr. Batulcar",
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -422,6 +732,21 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2003,
+   "passages": [
+    "When Passepartout reached the International Hotel, it did not seem to him as if he had left England at all.",
+    "Aouda, leaning upon Mr. Fogg’s arm, observed the tumultuous scene with surprise, while Fix asked a man near him what the cause of it all was.",
+    "“Thanks,” said Mr. Fogg to the detective, as soon as they were out of the crowd."
+   ],
+   "mentions": [
+    "Americans",
+    "Aouda",
+    "Englishmen",
+    "Europeans",
+    "Indians",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -435,6 +760,18 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1605,
+   "passages": [
+    "The work was at once commenced, and pursued with true American energy; nor did the rapidity with which it went on injuriously affect its good execution.",
+    "The train left Oakland station at six o’clock.",
+    "The train entered the State of Nevada through the Carson Valley about nine o’clock, going always northeasterly; and at midday reached Reno, where there was a delay of twenty minutes for breakfast."
+   ],
+   "mentions": [
+    "Americans",
+    "Indians",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -464,6 +801,17 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 1947,
+   "passages": [
+    "He knew nothing of Mormonism except the custom of polygamy, which is its foundation.",
+    "During the lecture the train had been making good progress, and towards half-past twelve it reached the northwest border of the Great Salt Lake.",
+    "He felt decidedly repelled from such a vocation, and he imagined—perhaps he was mistaken—that the fair ones of Salt Lake City cast rather alarming glances on his person."
+   ],
+   "mentions": [
+    "Congress",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -477,6 +825,21 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2442,
+   "passages": [
+    "From this point it took an easterly direction towards the jagged Wahsatch Mountains.",
+    "After a comfortable breakfast, served in the car, Mr. Fogg and his partners had just resumed whist, when a violent whistling was heard, and the train stopped.",
+    "Passepartout was astounded, and, though ready to attempt anything to get over Medicine Creek, thought the experiment proposed a little too American."
+   ],
+   "mentions": [
+    "Americans",
+    "Aouda",
+    "Colonel Proctor",
+    "Frenchman",
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -490,6 +853,40 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2126,
+   "passages": [
+    "Fort McPherson was left behind at eight in the morning, and three hundred and fifty-seven miles had yet to be traversed before reaching Omaha.",
+    "Phileas Fogg left the car, and the American followed him upon the platform.",
+    "Indeed, it was all so simple that Fix and Passepartout felt their hearts beating as if they would crack."
+   ],
+   "mentions": [
+    "Aouda",
+    "Colonel Proctor",
+    "Frenchman",
+    "Indians",
+    "Mr. Fix",
+    "Passepartout",
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2132,
+   "passages": [
+    "But Passepartout was not to be found, and tears coursed down Aouda’s cheeks.",
+    "He thought of pursuing Fogg across the vast white plains; it did not seem impossible that he might overtake him.",
+    "Had they found the Indians, and were they having a conflict with them, or were they still wandering amid the mist?"
+   ],
+   "mentions": [
+    "Aouda",
+    "Colonel Proctor",
+    "Frenchman",
+    "Indians",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -503,6 +900,18 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1843,
+   "passages": [
+    "Phileas Fogg did not reply at once; but Fix, having pointed out the man, who was walking up and down in front of the station, Mr. Fogg went up to him.",
+    "Passepartout even felt a strong desire to grasp his ally, Fix, by the hand.",
+    "He said nothing, but he felt certain that he was now within twenty miles of Omaha."
+   ],
+   "mentions": [
+    "Aouda",
+    "Indians",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -516,6 +925,17 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 1050,
+   "passages": [
+    "Mr. Fogg learned all this in consulting his “Bradshaw,” which gave him the daily movements of the transatlantic steamers.",
+    "Phileas Fogg hailed a boat, got into it, and soon found himself on board the “Henrietta,” iron-hulled, wood-built above.",
+    "It seemed that Phileas Fogg had an idea, for he said to the captain, “Well, will you carry me to Bordeaux?”"
+   ],
+   "mentions": [
+    "Aouda",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -536,6 +956,34 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "An hour after, the “Henrietta” passed the lighthouse which marks the entrance of the Hudson, turned the point of Sandy Hook, and put to sea.",
+    "But Phileas Fogg was a bold mariner, and knew how to maintain headway against the sea; and he kept on his course, without even decreasing his steam.",
+    "Nearly twenty thousand pounds had been expended, and Fogg left the hull and engine to the captain, that is, near the whole value of the craft!"
+   ],
+   "mentions": [
+    "Aouda",
+    "Captain Speedy",
+    "Passepartout",
+    "Phileas Fogg"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 978,
+   "passages": [
+    "Passepartout, when he saw his master arrested, would have fallen upon Fix had he not been held back by some policemen.",
+    "However that may have been, Mr. Fogg carefully put his watch upon the table, and observed its advancing hands.",
+    "The door swung open, and he saw Passepartout, Aouda, and Fix, who hurried towards him."
+   ],
+   "mentions": [
+    "Aouda",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -549,6 +997,18 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1574,
+   "passages": [
+    "The dwellers in Saville Row would have been surprised the next day, if they had been told that Phileas Fogg had returned home.",
+    "Passepartout left the room, and went to find Aouda, to whom he delivered his master’s message.",
+    "“So, Mr. Fogg,” resumed Aouda, “not content with rescuing me from a terrible death, you thought yourself bound to secure my comfort in a foreign land?”"
+   ],
+   "mentions": [
+    "Aouda",
+    "Englishmen",
+    "Passepartout",
+    "Phileas Fogg"
    ]
   },
   {
@@ -576,6 +1036,36 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1058,
+   "passages": [
+    "Telegrams were sent to America and Asia for news of Phileas Fogg.",
+    "The five antagonists of Phileas Fogg had met in the great saloon of the club.",
+    "“I wouldn’t give up my four thousand of the bet,” said Andrew Stuart, as he took his seat, “for three thousand nine hundred and ninety-nine.”"
+   ],
+   "mentions": [
+    "Gauthier Ralph",
+    "John Sullivan",
+    "Lord Albemarle",
+    "Phileas Fogg",
+    "Thomas Flanagan"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 944,
+   "passages": [
+    "In three minutes he was in Saville Row again, and staggered back into Mr. Fogg’s room.",
+    "This is why they awaited him at the Reform Club on Saturday, and not Sunday, as Mr. Fogg thought.",
+    "Mr. Fogg opened it, and asked, “What’s the matter, Passepartout?”"
+   ],
+   "mentions": [
+    "Aouda",
+    "Passepartout",
+    "Phileas Fogg",
+    "Reverend Samuel Wilson"
    ]
   }
  ]

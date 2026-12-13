@@ -1,7 +1,7 @@
 {
  "slug": "the-dangerous-game",
  "rank": 58,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78029,
  "title": "The Dangerous Game",
  "author": "William Le Queux",
@@ -88,6 +88,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2962,
+   "passages": [
+    "The British Prime Minister had once said of him that he knew more of the underworld of Europe than any living Englishman.",
+    "He was aroused from his reverie by a page-boy who brought his letters, which had arrived by that day’s mail-boat from the mainland at Brindisi.",
+    "She told him that very frequently her husband journeyed to and fro across Europe to one or other of the capitals on business."
    ]
   },
   {
@@ -108,6 +114,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2499,
+   "passages": [
+    "“My dear Joan,” he said; for he was now sufficiently intimate to call her by her Christian name.",
+    "“Well—if you knew the truth, Seton,” she answered, her voice low and trembling.",
+    "“When do you think war will break out?” asked Seton Darville, with a somewhat disinterested air."
+   ],
+   "mentions": [
+    "Joan Caborn",
+    "Mrs. Caborn",
+    "Seton Darville"
    ]
   },
   {
@@ -142,6 +159,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2848,
+   "passages": [
+    "It was Greek brandy, hence none too good, but he swallowed it as soon as it was brought, and took two or three turns around the room.",
+    "“Then madame has evidently gone to Trieste,” Darville said, angered that she should thus have slipped away in that manner.",
+    "“It is imperative—absolutely imperative, captain, that I get to Trieste before the mail-boat,” Darville said presently."
+   ],
+   "mentions": [
+    "Joan Caborn",
+    "Mrs. Caborn",
+    "Seton Darville"
    ]
   },
   {
@@ -171,6 +199,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2190,
+   "passages": [
+    "“We’ll have to make some good excuse for our distress signals,” he remarked to Darville, who stood at his elbow.",
+    "“You have no idea where this lady is staying, I suppose,” he asked of the young Italian clerk.",
+    "“Is the affair really very serious, Mr. Darville?” asked the well-known police-officer, whose duties lay in the detection of political conspiracies in Great Britain."
+   ],
+   "mentions": [
+    "Joan Caborn",
+    "Madame Caborn",
+    "Seton Darville"
    ]
   },
   {
@@ -205,6 +244,18 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2632,
+   "passages": [
+    "Though he wrote for the English public, he was a thorough-going cosmopolitan, and preferred to live his wandering life in foreign hotels.",
+    "You recollect, sir, that you sent Mabelle to Cairo three months ago, and gave her very definite instructions.",
+    "Next morning Bennett called for it, and at eleven Darville went out to his club."
+   ],
+   "mentions": [
+    "Joan Caborn",
+    "Mr. Alexander Paton",
+    "Mrs. Caborn",
+    "Seton Darville"
    ]
   },
   {
@@ -218,6 +269,41 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2822,
+   "passages": [
+    "“But the parcel is addressed care of Mr. Peke O’Brien,” Paton said, glancing at the label.",
+    "Several Cabinet Ministers, who knew that the honor had been offered and declined, dubbed him a fool, when so many men were elbowing their way into notoriety by the unseemly scrambling for knighthoods.",
+    "“That’s why you are always so successful,” said the man who moved his secret agents about Europe like pawns upon a chess-board."
+   ],
+   "mentions": [
+    "Bennett",
+    "Joan Caborn",
+    "Mr. Alexander Paton",
+    "Mr. Peke O’Brien",
+    "Mrs. Caborn",
+    "Sandy",
+    "Seton Darville"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2333,
+   "passages": [
+    "No telegrams or letters were ever delivered at those offices, but were sent to several entirely unsuspicious addresses in London and in the provinces.",
+    "He felt that Mr. Peke O’Brien, whoever he might be, would be too loyal to his lady friend to give her address.",
+    "Three minutes later he met Darville, who came forward from the shadow at the end of the road."
+   ],
+   "mentions": [
+    "Bennett",
+    "Joan Caborn",
+    "Mr. Alexander Paton",
+    "Mr. Peke O’Brien",
+    "Mrs. Caborn",
+    "Sandy",
+    "Seton Darville"
    ]
   },
   {
@@ -231,6 +317,19 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2700,
+   "passages": [
+    "He knew that a Sunday was the worst day on which to attempt to keep observation upon any house.",
+    "“Well, now take us to your garage,” said Darville, and they both entered the taxi, which started out along the Portobello Road.",
+    "The constable returned, crossed again to the broken car, and chatted to Darville, who was kneeling beside it pretending to tighten up a nut."
+   ],
+   "mentions": [
+    "Adriatic",
+    "Joan Caborn",
+    "Mr. Alexander Paton",
+    "Sandy",
+    "Seton Darville"
    ]
   },
   {
@@ -265,6 +364,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2491,
+   "passages": [
+    "Nothing had happened, so the detective, directed by Darville, went off to get something to eat.",
+    "“They’ve been round to see those friends to whom Caborn paid a visit this morning,” Paton said.",
+    "“All right, Drew,” his master almost snapped, and then, throwing off his coat, he went to the telephone."
+   ],
+   "mentions": [
+    "Adriatic",
+    "Bennett",
+    "Joan Caborn",
+    "McLay",
+    "Mr. Alexander Paton",
+    "Seton Darville"
    ]
   },
   {
@@ -285,6 +398,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2666,
+   "passages": [
+    "He addressed it to her at the Berkeley Hotel, and then sent Drew round with it into Piccadilly immediately.",
+    "“Bless my soul!” cried the Prime Minister, his face suddenly paler when he heard the astounding facts.",
+    "Then, on Friday morning, he left again for King’s Cross, and late that night, after crossing London, arrived in Hove."
+   ],
+   "mentions": [
+    "Joan Caborn",
+    "Miss Temperley",
+    "Mr. Alexander Paton",
+    "Seton Darville"
    ]
   },
   {
@@ -305,6 +430,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2650,
+   "passages": [
+    "As she entered, Seton Darville took her gloved hand in his and, bending gallantly, kissed it with that innate politeness he always showed towards women.",
+    "He had sought the society of other women he knew in London and in foreign capitals in the hope of forgetting her, but it had all been useless.",
+    "Constantly within him there had arisen thoughts of Edris, until he felt himself impelled to see her."
+   ],
+   "mentions": [
+    "Adriatic",
+    "Seton Darville"
    ]
   },
   {
@@ -332,6 +467,51 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2594,
+   "passages": [
+    "Seton Darville strode across to the long window, his brows knit in thought.",
+    "She very often asked after Lionel, but I was compelled to make excuses why he did not visit us.",
+    "“No, no, Edris,” said the man, walking to her and placing his hand tenderly upon her bowed head."
+   ],
+   "mentions": [
+    "Lord Simba",
+    "Seton Darville"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2826,
+   "passages": [
+    "“But you’ll have to promise before I go home on Monday,” said the girl decisively.",
+    "She saw the look of inexpressible sadness in them, and jumped to the natural conclusion that he was thinking of Elaine.",
+    "He thought he heard a sound in Edris’s room, and noiselessly passed into the sitting-room, where he stood listening."
+   ],
+   "mentions": [
+    "Edris",
+    "Lionel",
+    "Seton Darville"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2604,
+   "passages": [
+    "He went to Hove for quiet and rest, hence his refusal to instal an instrument.",
+    "But, as he strolled at the side of Edris, he found himself greatly interested because of the interest which she herself displayed.",
+    "“Winter sports, as usual?” asked the clean-shaven, Secret Service official."
+   ],
+   "mentions": [
+    "Bennett",
+    "Edris",
+    "Mr. Alexander Paton",
+    "Prime Minister",
+    "Sandy",
+    "Seton Darville"
    ]
   },
   {
@@ -347,6 +527,36 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2307,
+   "passages": [
+    "“As you know, I went up the Kander Valley to Kandersteg, and to Abelboden, and on to Brigue.”",
+    "Her attitude was, he knew, due to her knowledge of his parting with Elaine.",
+    "She had liked him ever since that day in Wengen when he had so frankly told her of his friendship with Elaine, and she had somehow felt that the liking was mutual."
+   ],
+   "mentions": [
+    "Bennett",
+    "Bundle",
+    "Edris",
+    "Lionel",
+    "Seton Darville"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2631,
+   "passages": [
+    "In India and on the decks of liners, at dances, she had been courted by men, all of whom she had flouted until Lionel came into her life.",
+    "One of his secrets was that for twenty years he had supported a poor bedridden woman whom he had found, with her little child, selling matches on the Embankment.",
+    "“I never dreamed that you cared for me so much, Seton,” she said, turning her pale face again to his."
+   ],
+   "mentions": [
+    "Edris",
+    "Lionel",
+    "Rene",
+    "Seton Darville"
    ]
   },
   {
@@ -367,6 +577,19 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2363,
+   "passages": [
+    "Daily they walked together by the wintry sea, Bundle being carefully led by Darville.",
+    "He told her of his past life, and confessed much to her, while she, on her part, laid bare the secret of her flirtations with other men before she had met Lionel.",
+    "When Edris had shown him to his room, and he began to dress for dinner he wondered what the girl’s parents would say if they knew their secret."
+   ],
+   "mentions": [
+    "Bundle",
+    "Edris",
+    "Lionel",
+    "Lord Simba",
+    "Seton Darville"
    ]
   },
   {
@@ -450,6 +673,18 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2832,
+   "passages": [
+    "They met in due course at Victoria five days before Christmas, and, as he had to go to his club for letters, they took a taxi to St. James’s Street.",
+    "While Darville was chatting with his friends, Haller and Reichel, Edris stood in the corridor talking to Karl Weiss.",
+    "Müller left to go home as Darville crossed the road and passed along to the railway office."
+   ],
+   "mentions": [
+    "Edris",
+    "Miss Temperley",
+    "Mr. Gale",
+    "Seton Darville"
    ]
   },
   {
@@ -463,6 +698,18 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2151,
+   "passages": [
+    "Presently, with a bevy of girls and three or four young men, all on skis, Edris returned flushed and laughing, declaring that they had enjoyed a heavenly run.",
+    "Her days were, he knew, very dull in Leicestershire, and he decided that, of all the women he had met, he had least cause to distrust her.",
+    "Everyone wore fancy costume, and at midnight Darville stopped the dancing, and brought up the judges to decide upon the best and most original dresses."
+   ],
+   "mentions": [
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Seton Darville"
    ]
   },
   {
@@ -476,6 +723,19 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2782,
+   "passages": [
+    "Seton had breakfasted with the pair, after which Edris made excuse to go upstairs, and at once went to Darville’s room.",
+    "He went back to his room determined that what Edris had vowed before leaving was honestly meant.",
+    "“We had better go at once”; and he took up his ice-ax, while John settled his rucksack and threw the coil of rope over his shoulder."
+   ],
+   "mentions": [
+    "Edris",
+    "Herr Weiss",
+    "Karl",
+    "Miss Temperley",
+    "Seton Darville"
    ]
   },
   {
@@ -496,6 +756,62 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2627,
+   "passages": [
+    "“But you told me in England that only silly fools were jealous, and that happily you would never know what jealousy is!” she retorted.",
+    "He had left London bright and buoyant, in confidence that Edris loved him to distraction.",
+    "“No. You will come with me, Edris, back to England,” he said firmly, placing his hand upon her shoulder."
+   ],
+   "mentions": [
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Seton Darville",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3099,
+   "passages": [
+    "“Had a good journey?” asked Darville, taking one of the reports which his secretary handed him.",
+    "That glorious moonlight night Darville, whose great devoted passion Edris had cast down and spurned, looked on at the village feast with stony eyes.",
+    "The only thing that marred her bliss was the dreadful uncertainty of how much Seton knew."
+   ],
+   "mentions": [
+    "Bennett",
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Mr. Haller",
+    "Mr. Müller",
+    "Mr. Reichel",
+    "Seti",
+    "Seton Darville",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2115,
+   "passages": [
+    "“Good-evening, Webster,” Darville said, sinking into the chair behind his big writing-table.",
+    "After a further chat Darville wished the assistant secretary good-night, and went out.",
+    "Seton Darville drew her to him and kissed her tenderly as tears came into his eyes—tears of joy that all his suspicions were ungrounded."
+   ],
+   "mentions": [
+    "Bennett",
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Seti",
+    "Seton Darville",
+    "Swiss"
    ]
   },
   {
@@ -509,6 +825,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3651,
+   "passages": [
+    "His age was different from hers, and, after all, had he not told her that he wished her to have an enjoyable time in Wengen?",
+    "He went down to Hove, and shut himself up in his flat with his unbearable grief.",
+    "“You love Edris Temperley—or is it a mere passing infatuation, Seton, eh?” and she took his hand in hers."
+   ],
+   "mentions": [
+    "Bennett",
+    "Edris",
+    "General Temperley",
+    "Interlaken",
+    "Karl",
+    "Lord Simba",
+    "Mrs. Temperley",
+    "Seti",
+    "Seton Darville"
    ]
   },
   {
@@ -522,6 +855,85 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2167,
+   "passages": [
+    "Edris’s letter breathed an undying devotion, and told her lover that, to her delight, Darville was leaving Stagsden.",
+    "He smiled within himself when he thought how quickly and secretly his hidden hand would send his rival to his doom in Russia.",
+    "He was coming to London where, all unconscious of the fate in store for him, he would be sent to his doom."
+   ],
+   "mentions": [
+    "Bennett",
+    "Edris",
+    "Elaine",
+    "Interlaken",
+    "Karl",
+    "Seti",
+    "Seton Darville",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1671,
+   "passages": [
+    "She began to wonder why she had ever become infatuated with Karl.",
+    "She knew that it was true that he had more fear and jealousy of Karl Weiss than of any other man living.",
+    "Next morning he accepted Mrs. Temperley’s pressing invitation to remain until Edris returned from meeting Karl."
+   ],
+   "mentions": [
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Mrs. Temperley",
+    "Seti",
+    "Seton Darville"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2387,
+   "passages": [
+    "“That is so,” replied the young man, who looked every inch a German officer.",
+    "He told her that he possessed her, and he openly threatened Darville, if he dared to interfere.",
+    "“You cannot want my love, Edris, when you are engaged to that man,” he said, with a hard, serious expression."
+   ],
+   "mentions": [
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Lord Simba",
+    "Mr. Weiss",
+    "Seti",
+    "Seton Darville",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1606,
+   "passages": [
+    "“I believe you, Carina,” Darville said at last, stroking her hair tenderly.",
+    "Let us return to Stagsden, and to that complete happiness and bliss that was ours before we went to Switzerland.",
+    "He drew her into his arms, and Edris put hers round his neck and clung tightly to him, and there, at last, she found the peace that she had always longed for, but until then had never gained."
+   ],
+   "mentions": [
+    "Edris",
+    "Interlaken",
+    "Karl",
+    "Lionel",
+    "Lord Simba",
+    "Mrs. Caborn",
+    "Mrs. Temperley",
+    "Seti",
+    "Seton Darville",
+    "Swiss"
    ]
   }
  ]

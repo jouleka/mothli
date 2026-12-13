@@ -1,7 +1,7 @@
 {
  "slug": "little-women",
  "rank": 12,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 37106,
  "title": "Little Women; Or, Meg, Jo, Beth, and Amy",
  "author": "Louisa May Alcott",
@@ -69,6 +69,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4229,
+   "passages": [
+    "\"We've got father and mother and each other,\" said Beth contentedly, from her corner.",
+    "\"I'll get a little bottle of cologne; she likes it, and it won't cost much, so I'll have some left to buy my pencils,\" added Amy.",
+    "\"I think it was so splendid in father to go as a chaplain when he was too old to be drafted, and not strong enough for a soldier,\" said Meg warmly."
    ]
   },
   {
@@ -117,6 +123,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4079,
+   "passages": [
+    "\"Where is mother?\" asked Meg, as she and Jo ran down to thank her for their gifts, half an hour later.",
+    "Mrs. March gave the mother tea and gruel, and comforted her with promises of help, while she dressed the little baby as tenderly as if it had been her own.",
+    "Act fourth displayed the despairing Roderigo on the point of stabbing himself, because he has been told that Zara has deserted him."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Meg"
    ]
   },
   {
@@ -172,6 +189,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3930,
+   "passages": [
+    "\"Your hands are bigger than mine, and you will stretch my glove dreadfully,\" began Meg, whose gloves were a tender point with her.",
+    "She telegraphed her wish to Meg, but the eyebrows went up so alarmingly that she dared not stir.",
+    "\"I'll ask Laurie; he will go,\" said Jo, looking relieved as the idea occurred to her."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Meg",
+    "Mr. Laurence"
    ]
   },
   {
@@ -220,6 +250,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4805,
+   "passages": [
+    "\"I wish it was Christmas or New-Year all the time; wouldn't it be fun?\" answered Jo, yawning dismally.",
+    "Nobody did, however, and nobody saw Beth wipe the tears off the yellow keys, that wouldn't keep in tune, when she was all alone.",
+    "Aunt woke up; and, being more good-natured after her nap, told me to read a bit, and show what frivolous work I preferred to the worthy and instructive Belsham."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Margaret",
+    "Meg",
+    "Mr. Laurence"
    ]
   },
   {
@@ -247,6 +291,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4453,
+   "passages": [
+    "The snow was light, and with her broom she soon swept a path all round the garden, for Beth to walk in when the sun came out; and the invalid dolls needed air.",
+    "\"Thank you; I've read all those, and if you don't mind, I'd rather talk,\" answered Laurie.",
+    "\"Doing nicely, sir;\" and off went Jo, talking very fast, as she told all about the Hummels, in whom her mother had interested richer friends than they were."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Laurie",
+    "Meg",
+    "Miss Jo",
+    "Mr. Laurence"
    ]
   },
   {
@@ -260,6 +318,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2729,
+   "passages": [
+    "The big house did prove a Palace Beautiful, though it took some time for all to get in, and Beth found it very hard to pass the lions.",
+    "Here he rose, as if going, and Beth made up her mind to speak, for that last arrangement left nothing to be desired.",
+    "Then she wrote a very short, simple note, and, with Laurie's help, got them smuggled on to the study-table one morning before the old gentleman was up."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence"
    ]
   },
   {
@@ -280,6 +353,40 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2634,
+   "passages": [
+    "The Cyclops \"That boy is a perfect Cyclops, isn't he?\" said Amy, one day, as Laurie clattered by on horseback, with a flourish of his whip as he passed.",
+    "Amy hastily shook out half a dozen, and laid the rest down before Mr. Davis, feeling that any man possessing a human heart would relent when that delicious perfume met his nose.",
+    "\"You can go, Miss March,\" said Mr. Davis, looking, as he felt, uncomfortable."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Marmee",
+    "Meg",
+    "Mr. Davis"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 4283,
+   "passages": [
+    "Amy held her tongue, but used her eyes, and saw Meg slip a fan into her pocket.",
+    "The storm cleared up below, for Mrs. March came home, and, having heard the story, soon brought Amy to a sense of the wrong she had done her sister.",
+    "As if she heard, Amy opened her eyes, and held out her arms, with a smile that went straight to Jo's heart."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Marmee",
+    "Meg"
    ]
   },
   {
@@ -349,6 +456,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6332,
+   "passages": [
+    "\"I wonder if I shall ever be happy enough to have real lace on my clothes, and bows on my caps?\" said Meg impatiently.",
+    "\"Nearly seventy, I believe,\" answered Meg, counting stitches, to hide the merriment in her eyes.",
+    "\"Laurie, I want you to do me a favor; will you?\" said Meg, as he stood fanning her, when her breath gave out, which it did very soon, though she would not own why."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Marmee",
+    "Meg",
+    "Mr. Laurence",
+    "Sallie"
    ]
   },
   {
@@ -440,6 +564,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3337,
+   "passages": [
+    "Gondola after gondola swept up to the marble steps, and left its lovely load to swell the brilliant throng that filled the stately halls of Count de Adelon.",
+    "One day in October, when they were ripe, he picked one and took it to market.",
+    "Jo's sudden change of tone made the girls laugh; but all looked rather anxious, and no one said a word, as Snodgrass took his seat."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Meg"
    ]
   },
   {
@@ -474,6 +611,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4258,
+   "passages": [
+    "\"Poor old Jo! she came in looking as if bears were after her,\" said Beth, as she cuddled her sister's feet with a motherly air.",
+    "\"You'd better see what you have got before you think of having company,\" said Meg, when informed of the hospitable but rash act.",
+    "So Meg gave her the easy-chair, and tried to entertain her, while she asked questions, criticised everything, and told stories of the people whom she knew."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Marmee",
+    "Meg",
+    "Sallie"
    ]
   },
   {
@@ -566,6 +719,47 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 7413,
+   "passages": [
+    "One July day she came in with her hands full, and went about the house leaving letters and parcels, like the penny post.",
+    "Now, Miss Jo, I'll settle you \"You pushed it; I saw you; it's my turn now,\" said Jo sharply.",
+    "\"What silly questions you ask!\" and Jo gave a disdainful shrug as the rest laughed at Laurie's matter-of-fact tone."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Doctor Jo",
+    "Joanna",
+    "Laurie",
+    "Margaret",
+    "Marmee",
+    "Meg",
+    "Miss Jo",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Sallie"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3572,
+   "passages": [
+    "Peeping through the meshes of the hammock, he saw the Marches coming out, as if bound on some expedition.",
+    "\"Go on, please,\" said Laurie, as Jo became absorbed in her work, looking a trifle displeased.",
+    "\"Bless me! how old I shall be,—twenty-seven!\" exclaimed Meg who felt grown up already, having just reached seventeen."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence"
    ]
   },
   {
@@ -586,6 +780,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3351,
+   "passages": [
+    "Jo was very busy in the garret, for the October days began to grow chilly, and the afternoons were short.",
+    "\"Is that all?\" said Jo, looking disappointed, as Laurie nodded and twinkled, with a face full of mysterious intelligence.",
+    "\"Because if you care much about riches, you will never go and marry a poor man,\" said Jo, frowning at Laurie, who was mutely warning her to mind what she said."
+   ],
+   "mentions": [
+    "Amy",
+    "Belle",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Miss Josephine",
+    "Mr. Brooke",
+    "Mr. King",
+    "Mr. Ned",
+    "Sallie"
    ]
   },
   {
@@ -606,6 +820,24 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3340,
+   "passages": [
+    "\"If something very pleasant should happen now, we should think it a delightful month,\" said Beth, who took a hopeful view of everything, even November.",
+    "They began to get anxious; and Laurie went off to find her, for no one ever knew what freak Jo might take into her head.",
+    "\"You needn't feel wicked, my child: you had no winter things, and got the simplest with your own hard earnings,\" said Mrs. March, with a look that warmed Jo's heart."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Marmee",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Mrs. King"
    ]
   },
   {
@@ -640,6 +872,24 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2904,
+   "passages": [
+    "Breakfast at that early hour seemed odd, and even Hannah's familiar face looked unnatural as she flew about her kitchen with her night-cap on.",
+    "The girls couldn't help laughing, and felt better for it, though Meg shook her head at the young lady who could find consolation in a sugar-bowl.",
+    "He didn't come; and just at night I remembered what you said when Amy fell into the river."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Marmee",
+    "Meg",
+    "Miss Meg",
+    "Mr. Brooke",
+    "Mr. Laurence"
    ]
   },
   {
@@ -674,6 +924,19 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2661,
+   "passages": [
+    "\"Meg, I wish you'd go and see the Hummels; you know mother told us not to forget them,\" said Beth, ten days after Mrs. March's departure.",
+    "He said it was dead, and looked at Heinrich and Minna, who have got sore throats.",
+    "\"How is the little dear?\" asked Laurie; for Beth was his especial pet, and he felt more anxious about her than he liked to show."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Meg"
    ]
   },
   {
@@ -694,6 +957,24 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3285,
+   "passages": [
+    "Dr. Bangs came twice a day, Hannah sat up at night, Meg kept a telegram in her desk all ready to send off at any minute, and Jo never stirred from Beth's side.",
+    "Laurie spoke very fast, and turned red and excited all in a minute, for he had kept his plot a secret, for fear of disappointing the girls or harming Beth.",
+    "\"If God spares Beth I'll try to love and serve Him all my life,\" answered Jo, with equal fervor."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Dr. Bangs",
+    "Hannah",
+    "Joanna",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Laurence",
+    "Mrs. Hummel"
    ]
   },
   {
@@ -714,6 +995,45 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3287,
+   "passages": [
+    "Laurie came every day, and wheedled Aunt March, till Amy was allowed to go out with him, when they walked and rode, and had capital times.",
+    "She took a fancy to Mademoiselle, and amused her very much, with odd stories of her life in France, when Amy sat with her while she got up Madame's laces.",
+    "As it was a rainy day, she went upstairs to amuse herself in one of the large chambers, and took Polly with her for company."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Friend",
+    "Hannah",
+    "Joanna",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Laurence",
+    "Polly"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2759,
+   "passages": [
+    "Even Polly seemed impressed, for he called her \"good girl,\" blessed her buttons, and begged her to \"come and take a walk, dear,\" in his most affable tone.",
+    "\"What is it, deary?\" asked Mrs. March, holding out her hand, with a face which invited confidence.",
+    "\"What's that about flat-irons and cats?\" asked Meg, as she crept into the room, with the finished letter in her hand."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Polly"
    ]
   },
   {
@@ -727,6 +1047,22 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4481,
+   "passages": [
+    "This left Jo to her own devices; for Mrs. March had taken her place as nurse, and bade her rest, exercise, and amuse herself after her long confinement.",
+    "The instant Laurie's step was heard in the hall, Meg fled into the study, and Mrs. March received the culprit alone.",
+    "\"Hold your tongue!\" cried Jo, covering her ears \"I know Meg would wet-blanket such a proposal, but I thought you had more spirit,\" began Laurie insinuatingly."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Washington"
    ]
   },
   {
@@ -747,6 +1083,23 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2526,
+   "passages": [
+    "The invalids improved rapidly, and Mr. March began to talk of returning early in the new year.",
+    "Two easy-chairs stood side by side at the head of the table, in which sat Beth and her father, feasting modestly on chicken and a little fruit.",
+    "If Meg had wanted a reward for hours of patient labor, she received it in the hearty pressure of her father's hand and the approving smile he gave her."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Joanna",
+    "Laurie",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Washington"
    ]
   },
   {
@@ -767,6 +1120,24 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4354,
+   "passages": [
+    "Mr. and Mrs. March looked at one another with an anxious expression, as their eyes followed Meg.",
+    "\"I shall marry whom I please, Aunt March, and you can leave your money to any one you like,\" she said, nodding her head with a resolute air.",
+    "Mr. and Mrs. March left the room with speed; and, casting herself upon the bed, Jo cried and scolded tempestuously as she told the awful news to Beth and Amy."
+   ],
+   "mentions": [
+    "Amy",
+    "Annie",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Mrs. John Brooke"
    ]
   },
   {
@@ -815,6 +1186,25 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4399,
+   "passages": [
+    "John Brooke did his duty manfully for a year, got wounded, was sent home, and not allowed to return.",
+    "\"Yes, mother, perfectly satisfied, thanks to you all, and so happy that I can't talk about it,\" answered Meg, with a look that was better than words.",
+    "\"More cruel than ever; don't you see how I'm pining away?\" and Laurie gave his broad chest a sounding slap and heaved a melodramatic sigh."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Mr. Ned",
+    "Mrs. John Brooke",
+    "Sallie"
    ]
   },
   {
@@ -828,6 +1218,26 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2491,
+   "passages": [
+    "Her sisters braided up her pretty hair, and the only ornaments she wore were the lilies of the valley, which \"her John\" liked best of all the flowers that grew.",
+    "Amy's nose still afflicted her, for it never would grow Grecian; so did her mouth, being too wide, and having a decided chin.",
+    "Mr. and Mrs. March, Aunt and Uncle Carrol, began it; others rapidly joined in; even Sallie Moffat, after a moment's hesitation, threw her train over her arm, and whisked Ned into the ring."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Marmee",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Laurence",
+    "Mr. Ned",
+    "Mrs. Moffat",
+    "Sallie"
    ]
   },
   {
@@ -862,6 +1272,20 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3937,
+   "passages": [
+    "\"I want to ask a favor of you, mamma,\" Amy said, coming in, with an important air, one day.",
+    "\"Thanks, mother; you are always so kind;\" and away went Amy to lay her plan before her sisters.",
+    "\"Then I must have a lobster, for tongue alone won't do,\" said Amy decidedly."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Laurie",
+    "Meg",
+    "Mr. Laurence"
    ]
   },
   {
@@ -889,6 +1313,19 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3030,
+   "passages": [
+    "On her left were two matrons, with massive foreheads, and bonnets to match, discussing Woman's Rights and making tatting.",
+    "\"Send Beth and mother to the seaside for a month or two,\" answered Jo promptly.",
+    "So, with Spartan firmness, the young authoress laid her first-born on her table, and chopped it up as ruthlessly as any ogre."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Marmee",
+    "Meg",
+    "Miss Crocker"
    ]
   },
   {
@@ -923,6 +1360,24 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 5768,
+   "passages": [
+    "Like most other young matrons, Meg began her married life with the determination to be a model housekeeper.",
+    "But John was angry, though he did not show it; he felt that Meg had got him into a scrape, and then deserted him in his hour of need.",
+    "\"Oh, what will he say when he comes to that awful fifty dollars!\" thought Meg, with a shiver."
+   ],
+   "mentions": [
+    "Amy",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Margaret",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Ned",
+    "Mrs. Moffat",
+    "Sallie"
    ]
   },
   {
@@ -971,6 +1426,25 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 4885,
+   "passages": [
+    "Jo laughed noiselessly all through the hall, but Amy looked disgusted at the failure of her instructions, and very naturally laid the blame upon Jo.",
+    "\"Well, I call that plucky!\" and young Mr. Lamb turned an approving glance upon Amy, wondering what his mother could be saying to make the girl look so red and uncomfortable.",
+    "\"Why do you always avoid Mr. Tudor?\" asked Amy, wisely refraining from any comment upon Jo's dilapidated appearance."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Esther",
+    "Frenchwoman",
+    "Hannah",
+    "Laurie",
+    "Meg",
+    "Mrs. Carrol",
+    "Polly",
+    "Sallie",
+    "Tudor"
    ]
   },
   {
@@ -984,6 +1458,24 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 4435,
+   "passages": [
+    "They dropped their voices, but Amy knew they were speaking of her, hearing one side of the story, and judging accordingly.",
+    "Much gratified, Jo rushed back to tell the good news; and Amy looked both touched and surprised by the report of May's words and manner.",
+    "That satisfied Amy; and when she got home she found the vases paraded on the parlor chimney-piece, with a great bouquet in each."
+   ],
+   "mentions": [
+    "Amy",
+    "Aunt Carrol",
+    "Beth",
+    "Laurie",
+    "Marmee",
+    "Miss Jo",
+    "Mr. Laurence",
+    "Mrs. Chester",
+    "Parker",
+    "Tudor"
    ]
   },
   {
@@ -1018,6 +1510,23 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3955,
+   "passages": [
+    "This is the way we went on: Amy, flying up,—'Oh, that must be Kenilworth, that gray place among the trees!",
+    "It was so droll! for when we were shut in by the wooden apron, the man drove so fast that Flo was frightened, and told me to stop him.",
+    "At Coblentz we had a lovely time, for some students from Bonn, with whom Fred got acquainted on the boat, gave us a serenade."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Frank",
+    "Fred",
+    "Kate",
+    "Laurie",
+    "Marmee",
+    "Mary",
+    "Meg"
    ]
   },
   {
@@ -1031,6 +1540,22 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4414,
+   "passages": [
+    "\"Mercy on me, Beth loves Laurie!\" she said, sitting down in her own room, pale with the shock of the discovery which she believed she had just made.",
+    "\"You really advise it?\" and Laurie looked at her with an odd mixture of anxiety and merriment in his face.",
+    "You know Mrs. Kirke wrote to you for some respectable young person to teach her children and sew."
+   ],
+   "mentions": [
+    "Amy",
+    "Annie",
+    "Beth",
+    "Laurie",
+    "Marmee",
+    "Meg",
+    "Miss Randal",
+    "Mrs. Moffat"
    ]
   },
   {
@@ -1093,6 +1618,23 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 5065,
+   "passages": [
+    "After luncheon, the girl took them out for a walk, and I went to my needle-work, like little Mabel, 'with a willing mind.",
+    "She put it as a favor, but I'm sure Mrs. Kirke has told her about us, and she does it out of kindness to me.",
+    "I'll be sure and wear the nice flannels you sent, Marmee, and read carefully the books father has marked."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Frenchwoman",
+    "Friend",
+    "Hannah",
+    "Laurie",
+    "Marmee",
+    "Meg",
+    "Mrs. Kirke"
    ]
   },
   {
@@ -1127,6 +1669,62 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 5941,
+   "passages": [
+    "She took to writing sensation stories; for in those dark ages, even all-perfect America read rubbish.",
+    "From her Jo learned it, and liked it all the better because Mr. Bhaer had never told it.",
+    "She had betrayed herself, however, by a look and a blush; for, though an absent man, the Professor saw a good deal more than people fancied."
+   ],
+   "mentions": [
+    "Beth",
+    "Friedrich Bhaer",
+    "Friend",
+    "Hannah",
+    "Laurie",
+    "Miss Norton",
+    "Mr. Bhaer",
+    "Mrs. Kirke",
+    "Professor Bhaer",
+    "Tina"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 4063,
+   "passages": [
+    "They say No when they mean Yes, and drive a man out of his wits just for the fun of it,\" returned Laurie, entrenching himself behind an undeniable fact. \" I don't.",
+    "\"Anything more?\" asked Laurie, finding it hard to listen patiently to this prophetic burst.",
+    "\"Not quite; I want to say one thing, and then there shall be an end of it,\" returned Mr. Laurence, with unusual mildness."
+   ],
+   "mentions": [
+    "Beth",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Meg",
+    "Mr. Laurence"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2240,
+   "passages": [
+    "When Jo came home that spring, she had been struck with the change in Beth.",
+    "It would have been selfish to frighten you all when Marmee was so anxious about Meg, and Amy away, and you so happy with Laurie,—at least, I thought so then.",
+    "\"If I can; but, Beth, I don't give up yet; I'm going to believe that it is a sick fancy, and not let you think it's true,\" said Jo, trying to speak cheerfully."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "John",
+    "Laurie",
+    "Marmee",
+    "Meg"
    ]
   },
   {
@@ -1161,6 +1759,23 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 4215,
+   "passages": [
+    "Along this walk, on Christmas Day, a tall young man walked slowly, with his hands behind him, and a somewhat absent expression of countenance.",
+    "\"What Jo would give for a sight of that famous speck!\" said Amy, feeling in good spirits, and anxious to see him so also.",
+    "Any young girl can imagine Amy's state of mind when she \"took the stage\" that night, leaning on Laurie's arm."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Flo",
+    "Frenchwoman",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Mr. Pickwick",
+    "Mrs. Carrol"
    ]
   },
   {
@@ -1183,6 +1798,22 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 4822,
+   "passages": [
+    "Meg rather approved of the new arrangement at first, and found it a relief to know that John was having a good time instead of dozing in the parlor, or tramping about the house and waking the children.",
+    "\"Will Demi lie still like a good boy, while mamma runs down and gives poor papa his tea?\" asked Meg, as the hall-door softly closed, and the well-known step went tiptoeing into the dining-room.",
+    "\"Iss!\" said Demi the perjured, blissfully sucking his sugar, and regarding his first attempt as eminently successful."
+   ],
+   "mentions": [
+    "Hannah",
+    "John",
+    "Kitty",
+    "Marmee",
+    "Meg",
+    "Mr. Brooke",
+    "Mr. Ned",
+    "Sallie"
    ]
   },
   {
@@ -1203,6 +1834,83 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 5108,
+   "passages": [
+    "\"No, nor felt such thorns,\" returned Laurie, with his thumb in his mouth, after a vain attempt to capture a solitary scarlet flower that grew just beyond his reach.",
+    "\"You are not engaged, I hope?\" and Laurie looked very elder-brotherly and grave all of a sudden.",
+    "The hard, bitter look came back again as he said that, and it troubled Amy, for she did not know what balm to apply."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Flo",
+    "Fred",
+    "Frenchwoman",
+    "Laurie",
+    "Meg",
+    "Miss Randal"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2083,
+   "passages": [
+    "Father's best books found their way there, mother's easy-chair, Jo's desk, Amy's finest sketches; and every day Meg brought her babies on a loving pilgrimage, to make sunshine for Aunty Beth.",
+    "Earthly joys and hopes and sorrows Break like ripples on the strand Of the deep and solemn river Where her willing feet now stand.",
+    "\"O Beth, so much, so much!\" and Jo's head went down upon the pillow, beside her sister's."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "John",
+    "Meg"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 4930,
+   "passages": [
+    "That music has taken the vanity out of me as Rome took it out of her, and I won't be a humbug any longer.",
+    "Laurie sold his busts, made allumettes of his opera, and went back to Paris, hoping somebody would arrive before long.",
+    "He stood a minute, looking at her with new eyes, seeing what no one had ever seen before,—the tender side of Amy's character."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Flo",
+    "Fred",
+    "Frenchman",
+    "Laurie",
+    "Mrs. Carrol",
+    "Mrs. Grundy"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 3164,
+   "passages": [
+    "We don't say much, but we see it, and the Lord will bless you for't, see ef He don't.",
+    "Still another was given her, and she took it, not as a reward, but as a comfort, as Christian took the refreshment afforded by the little arbor where he rested, as he climbed the hill called Difficulty.",
+    "\"I do;\" and Mrs. March smiled her wise smile, as Jo turned back the leaves to read what Amy said of Laurie."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Fred",
+    "Hannah",
+    "Laurie",
+    "Marmee",
+    "Master Demi",
+    "Meg",
+    "Mrs. Kirke"
    ]
   },
   {
@@ -1244,6 +1952,27 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 6228,
+   "passages": [
+    "\"A characteristic, but not exactly complimentary, congratulation,\" returned Laurie, still in an abject attitude, but beaming with satisfaction.",
+    "Demi paused to consider the new relationship before he compromised himself by the rash acceptance of a bribe, which took the tempting form of a family of wooden bears from Berne.",
+    "\"Now, we must finish with Mignon's song; for Mr. Bhaer sings that,\" said Jo, before the pause grew painful."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "John",
+    "Laurie",
+    "Master Demi",
+    "Meg",
+    "Miss Amy",
+    "Mr. Bhaer",
+    "Mr. Laurence",
+    "Mrs. Carrol",
+    "Mrs. Moffat",
+    "Professor Bhaer"
    ]
   },
   {
@@ -1257,6 +1986,20 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 1944,
+   "passages": [
+    "\"What are you going to do with yourselves after you get settled?\" asked Jo, buttoning Amy's cloak as she used to button her pinafores.",
+    "If my memory serves me, you once thought it your duty to make a rich match; that accounts, perhaps, for your marrying a good-for-nothing like me.",
+    "\"And so you shall, like an angel as you are!\" cried Laurie, resolving, with a glow of philanthropic zeal, to found and endow an institution for the express benefit of young women with artistic tendencies."
+   ],
+   "mentions": [
+    "Amy",
+    "Laurie",
+    "Madam Mother",
+    "Mr. Bhaer",
+    "Mrs. Laurence",
+    "Professor Bhaer"
    ]
   },
   {
@@ -1277,6 +2020,45 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2217,
+   "passages": [
+    "If there ever were a pair of twins in danger of being utterly spoilt by adoration, it was these prattling Brookes.",
+    "\"Does I?\" and Demi's brown eyes grew big and bright as he took in the new thought.",
+    "Aunt Dodo was chief playmate and confidante of both children, and the trio turned the little house topsy-turvy."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Hannah",
+    "Mary",
+    "Master Demi",
+    "Meg",
+    "Mr. Bhaer",
+    "Washington"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 5083,
+   "passages": [
+    "The fact that a somewhat dilapidated blue one remained stationary above the unprotected bonnet, attracted her attention; and, looking up, she saw Mr. Bhaer looking down.",
+    "\"Miss Marsch, I haf a great favor to ask of you,\" began the Professor, after a moist promenade of half a block.",
+    "\"This;\" and Mr. Bhaer took a little worn paper out of his waistcoat-pocket."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Laurie",
+    "Marmee",
+    "Meg",
+    "Minna",
+    "Miss Marsch",
+    "Mr. Bhaer",
+    "Professor Bhaer",
+    "Tina"
    ]
   },
   {
@@ -1297,6 +2079,21 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 2521,
+   "passages": [
+    "The second year began rather soberly, for their prospects did not brighten, and Aunt March died suddenly.",
+    "\"She is putting on airs already,\" said Laurie, who regarded the idea in the light of a capital joke.",
+    "Almost before she knew where she was, Jo found herself married and settled at Plumfield."
+   ],
+   "mentions": [
+    "Amy",
+    "Beth",
+    "Daisy",
+    "John",
+    "Laurie",
+    "Meg",
+    "Mr. Laurence"
    ]
   }
  ]

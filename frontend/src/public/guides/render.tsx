@@ -18,6 +18,8 @@ import {
   FRONT_DESCRIPTION, SITE_ORIGIN, absolute, bookStructuredData, breadcrumbData, escapeAttribute, guideStructuredData,
   headTags, type HeadOf,
 } from "../seo";
+import { EDITORIAL_DATE } from "../library/editorial";
+import { startingPoints } from "../library/startingPoints";
 import { BookPage, LibraryPage, crumbsOfBook } from "../library/BookPage";
 import {
   BOOKS, LIBRARY_PATH, LIBRARY_TITLE, bookDescription, bookPath, bookSearchTitle, checkBooks, coverPath, firstAuthor,
@@ -147,7 +149,9 @@ export const LIBRARY_DESCRIPTION =
 // First release of the new chapter picker, book recommendations and searchable shelves.
 // Keep this fixed on rebuilds. Later catalogue edits take precedence.
 const PUBLIC_REVISION = "2026-12-12";
-const bookModified = (book: Book) => book.built > PUBLIC_REVISION ? book.built : PUBLIC_REVISION;
+const catalogueDate = (book: Book) => book.built > PUBLIC_REVISION ? book.built : PUBLIC_REVISION;
+// All book pages gained a related reading shelf with this revision.
+const bookModified = (book: Book) => book.built > EDITORIAL_DATE ? book.built : EDITORIAL_DATE;
 
 /** The free library's book pages and their index, by their file under dist/. */
 export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<string, string> {
@@ -318,7 +322,10 @@ export function shelfFiles(shell: string, authors: Author[] = AUTHORS, collectio
 const xml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** The day the newest of these books' data last changed. */
-const latest = (books: Book[]) => books.map(bookModified).sort().at(-1)!;
+function shelfModified(shelf: Author | BuiltCollection) {
+  const date = shelf.books.map(catalogueDate).sort().at(-1)!;
+  return startingPoints[shelf.slug] && EDITORIAL_DATE > date ? EDITORIAL_DATE : date;
+}
 
 /** Every public address: the front page, the guides and their indexes, the free library's book
  * pages, and the small print. */
@@ -330,9 +337,9 @@ export function sitemap(): string {
     { path: LIBRARY_PATH, modified: PUBLIC_REVISION, priority: "0.7" },
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: bookModified(book), priority: "0.6" })),
     { path: AUTHORS_PATH, modified: PUBLIC_REVISION, priority: "0.6" },
-    ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: latest(author.books), priority: "0.6" })),
+    ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: shelfModified(author), priority: "0.6" })),
     { path: COLLECTIONS_PATH, modified: PUBLIC_REVISION, priority: "0.6" },
-    ...COLLECTIONS.map((collection) => ({ path: collectionPath(collection), modified: latest(collection.books), priority: "0.6" })),
+    ...COLLECTIONS.map((collection) => ({ path: collectionPath(collection), modified: shelfModified(collection), priority: "0.6" })),
     ...Object.values(PAGE_PATHS).map((path) => ({ path, priority: "0.3" })),
   ];
   // Include a date only where the content carries one. A rebuild can leave a page unchanged.

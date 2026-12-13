@@ -1,7 +1,7 @@
 {
  "slug": "flower-fruit-and-thorn-pieces",
  "rank": 69,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 36164,
  "title": "Flower, Fruit, and Thorn Pieces; Or, the Wedded Life, Death, and Marriage of Firmian Stanislaus Siebenkaes, Parish Advocate in the Burgh of Kuhschnappel.",
  "author": "Jean Paul",
@@ -58,6 +58,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 6733,
+   "passages": [
+    "Indeed, Siebenkæs even said (and on one occasion he did it) that we ought sometimes to put on the beggar’s scrip in jest, simply to accustom the back to it against more serious times.",
+    "While the deacon was laying his hands on the pair, Leibgeber came down and stood at the red velvet steps of the altar.",
+    "The two friends looked for some time at each other with embarrassed smiles, and Lenette looked at the ground."
    ]
   },
   {
@@ -112,6 +118,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 10377,
+   "passages": [
+    "On the Sunday morning they went to make a friendly call on the Heimlicher during the church service; unfortunately he was at church, however.",
+    "“All very well,” answered Blasius, more inflatedly, “but your own changes of ground must show you the necessity for a proper legal investigation.”",
+    "“Are you sure you feel quite well after being so much vexed?” said Siebenkæs."
+   ],
+   "mentions": [
+    "Lenette",
+    "Siebenkæs"
    ]
   },
   {
@@ -167,6 +183,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 14160,
+   "passages": [
+    "“But I’ll give you certainly three dollars for it, if you like to ask it,” said Stiefel.",
+    "Your seething foam of pleasure may soon drop down and disappear—as it did that Saturday when the cards were left.",
+    "By heaven! it was better even than he had thought; he swore it would suit Madame von Blaise quite as well, as she was just the same height as Lenette."
+   ],
+   "mentions": [
+    "Heimlicher von Blaise",
+    "Lenette",
+    "Schulrath",
+    "Siebenkæs"
    ]
   },
   {
@@ -222,6 +250,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 13600,
+   "passages": [
+    "Furboots came, as if he had been sent for, on the Saturday evening, like a Jewish Sabbath.",
+    "“Ah!” (he thought) “can it be that she does really love him?” ( i. e. the Schulrath).",
+    "Without this clear, distinct consciousness of one’s Ego, there can be no freedom, and no calm equanimity amid the crowding elbowing tumult of the world."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Lenette",
+    "Madame Siebenkæs",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner"
    ]
   },
   {
@@ -249,6 +293,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 12599,
+   "passages": [
+    "He set to work again, and gaily took up the threads of his fourth satire, “Concerning the five Monsters and their receptacles, whereon I at first intended to subsist.”",
+    "So the Saxon came to the grandee of his house, to the “Lord of Ducats” as he styled the advocate.",
+    "He then moved these disbanded soldiers to the sitting-room, and went and called Lenette, who was in the bookbinder’s room."
+   ],
+   "mentions": [
+    "Dr. Frank",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Lenette",
+    "Madame Siebenkæs",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -297,6 +357,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 15320,
+   "passages": [
+    "And Siebenkæs fired off various queries out of the said bomb-mortar in parabolic curves.",
+    "When his old, kind friend was leaving, Siebenkæs gave him a hearty, grateful kiss for his cheering visit, Lenette standing by, with the candle in her hand.",
+    "Upon that, she went out delighted, and quickly, to old Sabel, but came back again immediately."
+   ],
+   "mentions": [
+    "Dr. Frank",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Kuhschnappel",
+    "Lenette",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner"
    ]
   },
   {
@@ -345,6 +422,29 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 12951,
+   "passages": [
+    "His short boots looked very nice, indeed; they were made both in the old fashion and in the new, and, like man, had put on the new (short) Adam over the old one.",
+    "The faces of all beholders were now turned towards this Keblah of a bird, like those of the Jews towards their ruined Jerusalem.",
+    "On which he took his departure, not, however, without making his bow, which Lenette, all hurt and offended as she was, ceremoniously returned."
+   ],
+   "mentions": [
+    "Fecht",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Kuhschnappel",
+    "Law",
+    "Lenette",
+    "Madame Siebenkæs",
+    "Mr. Everard Rosa von Meyern",
+    "Mr. Leibgeber",
+    "Pliny",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner",
+    "Vienna"
    ]
   },
   {
@@ -388,6 +488,23 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 10968,
+   "passages": [
+    "The two men carried on a conversation befitting the sublimity of the night; Lenette said nothing.",
+    "It was only now that she told him that Rosa had some time since returned the pawned wreath to her.",
+    "And as she spake it, lo! the angel of Death stood close behind her, and with closing eyes she sank upon his bosom, which was cold as polar ice."
+   ],
+   "mentions": [
+    "Firmian",
+    "Kuhschnappel",
+    "Lenette",
+    "Nature",
+    "Saxon",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner"
    ]
   },
   {
@@ -422,6 +539,29 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 16263,
+   "passages": [
+    "Alas! the market-value of the shares, and the state of the treasury of the said theatre are well-known to everybody—from Hamburg to Ofen.",
+    "How the coffee gave warmth to this December festival may be imagined, but not described.",
+    "He left Lenette a very grave subject for cogitation, however,—the stag’s horns and his word of honour."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Jew",
+    "Kuhschnappel",
+    "Lenette",
+    "Mrs. Siebenkæs",
+    "Nature",
+    "Peltzstiefel",
+    "Professor Lang",
+    "Rath",
+    "Schulrath",
+    "Siebenkæs",
+    "State",
+    "Stiefel",
+    "Venner"
    ]
   },
   {
@@ -442,6 +582,25 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 9257,
+   "passages": [
+    "He awoke, feeling; much cooler towards Lenette than he had done when he went to bed.",
+    "Firmian cast everything to the winds, and went to his old friend, Stiefel, that he might comfort himself and tell all the story.",
+    "Firmian met a pair of eyes in Lenette’s face, from which, even at that early hour, there had fallen a warm blood-rain of tears, on this first of her days."
+   ],
+   "mentions": [
+    "Epictetus",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Kuhschnappel",
+    "Lenette",
+    "Nature",
+    "Peltzstiefel",
+    "Rath",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -462,6 +621,25 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4474,
+   "passages": [
+    "You might travel in company with a certain Kuhschnappler, of the name of Rosa, who is coming to Bayreuth to fetch his bride home.",
+    "Lenette’s trembling petition that her husband would pardon her, was but the forced hot-bed fruit of Zichen’s earth-shaking prophecy.",
+    "He grew poorer and weaker, and more miserable—both outwardly and inwardly—as the days went by, and gave up all hope of ever seeing the First of May and Bayreuth."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Jean Paul",
+    "Kuhschnappel",
+    "Lenette",
+    "Peltzstiefel",
+    "Schulrath",
+    "Siebenkæs",
+    "State",
+    "Stiefel",
+    "Themis"
    ]
   },
   {
@@ -503,6 +681,48 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 12502,
+   "passages": [
+    "Firmian acknowledged the receipt of fifty dollars, while Lenette asked the postman who had sent them, and where they came from.",
+    "My mother, a native of Gascony, was on her way to Holland, by sea, from London, where she had left my father as diocesan of a German community.",
+    "The idea of a divorce terrified Siebenkæs, although he saw very clearly that it was the only possible breaking-point for the storm-clouds of his life."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Kuhschnappel",
+    "Lenette",
+    "Nature",
+    "Peltzstiefel",
+    "Rosa",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 4508,
+   "passages": [
+    "From the front room I was able to see all the market-place and the palace buildings, while my back room looked into the Botanical Gardens.",
+    "In the afternoon Leibgeber took Siebenkæs to her as a sort of syllogistic figure in support of his argument, or set of rationes decidendi (for the Venner was a collection of rationes dubitandi ).",
+    "It was the Venner, floundering as a pike does in the net he has been brought to market in."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Heinrich",
+    "Lady Craven",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Rosa",
+    "Siebenkæs",
+    "Venner"
    ]
   },
   {
@@ -551,6 +771,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 15933,
+   "passages": [
+    "Do not take pains to point out every pock-pit which Fate has left upon my inner soul to him—spare me for this once.",
+    "These recollections, with all their tears, brought back the belief that he was soon to die; and this he must tell Nathalie.",
+    "Just as I was going to fix the Piqueur on to this lance-shaft by way of point, the cold dinner was brought, and the Professor’s wife went to fetch her children."
+   ],
+   "mentions": [
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Heinrich",
+    "Jean Paul",
+    "Kuhschnappel",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Rosa",
+    "Siebenkæs",
+    "Venner",
+    "Vienna"
    ]
   },
   {
@@ -585,6 +825,50 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 7031,
+   "passages": [
+    "He said, “It is the bullet-screw of their real hearts,—the button on their fanfoil; and, to me , it is a poison bolus , a pitch-ball for the Bel of Babel.”",
+    "But (if I may go so far afield for a comparison), my heart, like Cranmer’s, is left for those I love, unconsumed amid the ashes of my funereal pyre.",
+    "At the same time, he felt he could not visit either of Bayreuth’s pleasure-places, Eremitage or Fantaisie, which were Herculaneum and Portici to him now."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Heinrich",
+    "Kuhschnappel",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Rosa",
+    "Siebenkæs",
+    "State",
+    "Venner"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2523,
+   "passages": [
+    "Several Bayreuthians who were standing by thought this was a miserable satire.",
+    "Just as if the concentric magic circles which surrounded Nathalie and Leibgeber reached no further than the little Valley of Longing on the Jaxt, and could include nothing beyond it.",
+    "He opened the door of the sitting-room gently; he saw no one in it, but heard Lenette making the bed in the bed-room."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Fecht",
+    "Firmian",
+    "Henry",
+    "Kuhschnappel",
+    "Lenette",
+    "Mr. Feldmann",
+    "Nathalie",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -612,6 +896,49 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1864,
+   "passages": [
+    "Herr Schulrath, be that poor lady’s true knight and champion, and run this wretched abortion of a lie through and through wherever you came across it.",
+    "At last Firmian, with his battle-telescope, saw hostile movements of all kinds going on in her heart; he made a playful diversion, and said, “Herr Schulrath, when did you come to see Lenette?”",
+    "Therefore every woman takes the same vow concerning these vice-queens of this earth that Hannibal took concerning the Romans, and keeps it just as religiously."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Lenette",
+    "Mary",
+    "Nathalie",
+    "Rosa",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Venner"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3201,
+   "passages": [
+    "At the same time it was a great piece of good luck that it was only Becker’s ‘Gazette’ that found out about Nathalie’s straw-widowhood, and not Lenette!",
+    "He dare not allow himself more than an occasional word about Bayreuth, scarce so much as the name of it; for if he did, she knew whom he was thinking of.",
+    "And upon one particular, unusually lovely, August evening he was so, more than ever before."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Firmian",
+    "Henry",
+    "Kuhschnappel",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Rosa",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -625,6 +952,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4924,
+   "passages": [
+    "One night, at about eleven o’clock, a tremendous blow was heard to strike the roof-tree, as if two or three hundredweights of Alps had come down upon it.",
+    "“Of what dangerous malady do you think you would prefer to give up the ghost,” said Henry, commencing the medical consultation.",
+    "“There may be another advantage in this short reprieve, too,” said Leibgeber."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Fecht",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Henry",
+    "Kuhschnappel",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -703,6 +1049,30 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 8009,
+   "passages": [
+    "Scarcely had the sick man swallowed the powder, than, to the astonishment of the Death-Assurance Association in his bedroom, he found himself able to speak, intelligibly, if not very loud.",
+    "“Are you a regular practitioner, Sir?” asked the Councillor of the Supreme Board of Health, with contempt.",
+    "But Henry told the Schulrath (confidentially) to take hold of her, and support her, and get her away out of the room."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Cato",
+    "Fecht",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Heinrich",
+    "Henry",
+    "Jew",
+    "Kuhschnappel",
+    "Lenette",
+    "Mr. Leibgeber",
+    "Nature",
+    "Peltzstiefel",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -725,6 +1095,25 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4095,
+   "passages": [
+    "The bonnet-block, which he had struck on the day of the thunder-storm, had to be put away in a corner out of his sight, because he said it made Gorgon faces at him.",
+    "Even the ancients sheared off the latter for the altars of the subterranean gods; so Meerbitzer crept on tiptoe into the room, and opened his scissor-feelers.",
+    "There fell upon Henry’s breast strong splinters of the fallen mountain whose crash he heard."
+   ],
+   "mentions": [
+    "Dr. Œlhafen",
+    "Firmian",
+    "Henry",
+    "Law",
+    "Lenette",
+    "Nathalie",
+    "Nature",
+    "Peltzstiefel",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -745,6 +1134,25 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 6892,
+   "passages": [
+    "At length he came to the Fantaisie of Bayreuth, on a morning when the whole world gleamed and glittered from the drops of dew up to the little silver cloudlets.",
+    "Then he went on in a merrier tone, with the view of cheering Firmian (who was not much cheered by what he said, nevertheless), leading him to the window.",
+    "But Henry tore himself away, made a sign with his hand as if to say all was over, and took his flight down the hill."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Count von Vaduz",
+    "Firmian",
+    "Henry",
+    "Kuhschnappel",
+    "Lavater",
+    "Love",
+    "Mr. Leibgeber",
+    "Nathalie",
+    "Nature",
+    "Siebenkæs"
    ]
   },
   {
@@ -758,6 +1166,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3494,
+   "passages": [
+    "In brief, the Count could not but believe what he was told; who would think of such an absurd story as the one I am telling here?",
+    "Living so far away, and so wholly outside the elliptical vault, he could hear as little of Kuhschnappel as of Schraplau—of Lenette and Nathalie not a word.",
+    "Love, all gleam and bloom, hangs on the morning sky of life, like some great rose-red Aurora in the heavens."
+   ],
+   "mentions": [
+    "Firmian",
+    "Henry",
+    "Kuhschnappel",
+    "Lenette",
+    "Love",
+    "Nathalie",
+    "Siebenkæs"
    ]
   },
   {
@@ -785,6 +1208,29 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3871,
+   "passages": [
+    "She weeps for him every Sunday as she goes through the churchyard, but at the same time she confesses that she is happier now than in former times.",
+    "No, no (he said); Time will, by slow degrees, lay dust upon my pale image in Nathalie’s kind heart, and draw the colours out of it.",
+    "“In that case why should I not?” answered the Count, to whom the discovery of a secret was as the clearing away of a thick woodland before a fine view."
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Heinrich",
+    "Henry",
+    "Herr von Meyern",
+    "Kuhschnappel",
+    "Lenette",
+    "Love",
+    "Mrs. Siebenkæs",
+    "Nathalie",
+    "Rousseau",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel"
    ]
   },
   {
@@ -798,6 +1244,28 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 8219,
+   "passages": [
+    "Up to this point, the reader and I have been labouring together with the sole object of finishing this Book, and now that we see the shore, and have all but reached it, we are both sorry for it.",
+    "The Friseur knew in a moment, from the lameness, that he could be nobody but the Vaduz Inspector, Leibgeber.",
+    "She tried to rise, but her friend held her, with his hand all thorns and blood, and said, “ Can you leave me, Nathalie?”"
+   ],
+   "mentions": [
+    "Bayreuth",
+    "Eve",
+    "Firmian",
+    "Heimlicher von Blaise",
+    "Lenette",
+    "Luna",
+    "Nathalie",
+    "Nature",
+    "New Year",
+    "Rosa",
+    "Schulrath",
+    "Siebenkæs",
+    "Stiefel",
+    "Vienna"
    ]
   }
  ]

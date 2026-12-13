@@ -1,7 +1,7 @@
 {
  "slug": "room-13",
  "rank": 306,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76168,
  "title": "Room 13",
  "author": "Edgar Wallace",
@@ -73,6 +73,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2267,
+   "passages": [
+    "“If they lumbered you with the crime, it was because you was a mug,” said old Lal complacently.",
+    "“You’ve never met young Jeff?” stated rather than asked Lal, smoothing a dab of mortar with a leisurely touch.",
+    "“As to Jeff Legge, I know little about him, though I’ve done some fairly fluent guessing and I’ve heard a lot.”"
    ]
   },
   {
@@ -112,6 +118,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2504,
+   "passages": [
+    "Two days later, Johnny Gray was summoned to the Governor’s office and heard the momentous news.",
+    "“Not so great a liberty as I have had taken with me during the past year and nine months,” said Johnny.",
+    "Peter took his arm and led him to a chair beneath the big Japanese umbrella planted on the lawn."
+   ],
+   "mentions": [
+    "Johnny Gray",
+    "Peter Kane"
    ]
   },
   {
@@ -149,6 +165,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1979,
+   "passages": [
+    "“I’m not going to be sorry for myself,” he said with a smile, and stretching out his hand, gripped Kane’s arm.",
+    "“I’ve motored through,” said Peter coolly, deliberately, and knew that he had touched a raw place before the lips of the man curled back in a snarl.",
+    "“Don’t come back, Emanuel,” he said, and did not stop to listen to the reply."
+   ],
+   "mentions": [
+    "Jeff Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Major Floyd",
+    "Peter Kane"
    ]
   },
   {
@@ -162,6 +191,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1157,
+   "passages": [
+    "“I want you to meet Captain Gray, a very old friend of mine,” she said with a catch in her voice.",
+    "My people were habitant and went west in the ’sixties—to Alberta and Saskatchewan, long before the railway came.",
+    "“No lions in Canada, tame or wild,” said Jeff, regarding him from under his drooped eyelids."
+   ],
+   "mentions": [
+    "Barney",
+    "Emanuel Legge",
+    "Jeff Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Major Floyd",
+    "Mrs. Floyd",
+    "Peter Kane"
    ]
   },
   {
@@ -189,6 +234,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1446,
+   "passages": [
+    "“Mr. Kane says, would you care to be in the group that is being photographed, Captain Gray?” she asked.",
+    "“I think you and I ought to get better acquainted, Lila,” he said, and took her unresisting hand.",
+    "And you can’t tell Jeff, because there’d be a case for a jury, and when Jeff came out you’d be an old woman."
+   ],
+   "mentions": [
+    "Barney",
+    "Captain Gray",
+    "Jeff Legge",
+    "Johnny Gray",
+    "Major Floyd",
+    "Peter Kane"
    ]
   },
   {
@@ -216,6 +275,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1959,
+   "passages": [
+    "The marble bench was less than six feet from the bush where Peter Kane stood.",
+    "“What sort of time did you have—in the country?” asked Craig, and his companion grinned.",
+    "“He knows Jeff—recognised him first pop,” said the girl inelegantly, and Emanuel Legge whistled."
+   ],
+   "mentions": [
+    "Barney",
+    "Emanuel Legge",
+    "Jeff Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Lila",
+    "Peter Kane"
    ]
   },
   {
@@ -232,6 +306,23 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1998,
+   "passages": [
+    "“Either of you boys know Johnny Gray?” he asked.",
+    "Here he found a Ford cab and reached the station in time to see the train pull out.",
+    "Craig knows he’s the Big Printer; he told me so at lunch."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Jeff Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Lila",
+    "Marney",
+    "Miss Marney",
+    "Peter Kane"
    ]
   },
   {
@@ -254,6 +345,58 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1005,
+   "passages": [
+    "His heart was pounding furiously; he felt a soreness working through the numb overlay of shock.",
+    "And then came a blessed sportsman on his way back from Gatwick Races, and he was alone in his car.",
+    "When he came from his bath, the masseur whom Parker had summoned was waiting, and for half an hour he groaned under the kneading hands."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Johnny Gray",
+    "Marney",
+    "Parker"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1424,
+   "passages": [
+    "“I thought you were staying in town for a week, Jeff,” she asked, trouble in her eyes.",
+    "She sat down and covered her face with her hands, and Jeffrey, watching her, thought at first that she was crying.",
+    "All that she said was so obviously, so patently logical, and instinctively he looked round as though he expected to find Johnny Gray at his elbow."
+   ],
+   "mentions": [
+    "Craig",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Peter Kane"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2138,
+   "passages": [
+    "For a moment Jeff Legge stood, helpless with rage.",
+    "Toward dinner-time he heard voices in Marney’s bedroom, and, creeping to the door, listened.",
+    "He took up the telephone and again called his father, and in a few words conveyed the story which Lila had brought."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Marney",
+    "Mr. Reeder",
+    "Peter Kane"
    ]
   },
   {
@@ -267,6 +410,40 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2107,
+   "passages": [
+    "“Mr. Reeder is engaged,” she said, “and he doesn’t want to see any visitors.”",
+    "“I had a little piece of information I thought I’d bring to you, Mr. Reeder,” he said.",
+    "“If a man is broke,” said Legge emphatically, “I don’t care who he is or what he is, I say: ‘Is a thousand or two thousand any good to you?’——”"
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Jeffrey Legge",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2493,
+   "passages": [
+    "“Let me see the engagement book,” said the other, and the man produced from beneath the ledge of his desk a small, red book, and Emanuel turned the pages.",
+    "It was half-past eight; the glow was dying in the sky, and the lights were beginning to twinkle in the streets, as Emanuel walked steadily toward Shaftesbury Avenue.",
+    "Emanuel had been very confident that Johnny presented no danger, and it rather looked as though Emanuel’s view was right."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Major Floyd",
+    "Marney",
+    "Mr. Legge",
+    "Mr. Reeder",
+    "Peter Kane"
    ]
   },
   {
@@ -294,6 +471,22 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1516,
+   "passages": [
+    "“Parker,” said Johnny, as he began to dress leisurely, “have you ever killed a man?”",
+    "Just at that moment it would have been rather embarrassing for Johnny to have met the man.",
+    "“I shouldn’t think so, either,” said Johnny."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Jeff Legge",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Legge",
+    "Mr. Reeder",
+    "Parker"
    ]
   },
   {
@@ -307,6 +500,16 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 548,
+   "passages": [
+    "“Not staying, Captain?” asked the porter in surprise.",
+    "He took his pencil and wrote, on the line where Johnny Gray’s name should have been, “Mr. William Brown of Toronto.”"
+   ],
+   "mentions": [
+    "Captain Gray",
+    "Highlow",
+    "Johnny Gray"
    ]
   },
   {
@@ -320,6 +523,26 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1882,
+   "passages": [
+    "Then one night they brought Peter along and kidded him into thinking that Jeff was a sucker in the hands of the boys.",
+    "When I heard about the marriage, I thought Peter must have known.",
+    "“I had a chat with Captain Gray,” said the porter, after a second’s hesitation."
+   ],
+   "mentions": [
+    "Captain Gray",
+    "Craig",
+    "Emanuel Legge",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Major Floyd",
+    "Mr. William Brown",
+    "Mrs. Floyd",
+    "Peter Kane"
    ]
   },
   {
@@ -335,6 +558,26 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2210,
+   "passages": [
+    "Calling up the house at Horsham he learnt, what he already knew, that Peter was away from home.",
+    "She got me out of the hotel, and then we walked down the Duke of York steps into the Mall.",
+    "“I have too much to thank God for to-day, for this terrible thing to be true,” she said in a low voice."
+   ],
+   "mentions": [
+    "Barney",
+    "Craig",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Lila",
+    "Major Floyd",
+    "Marney",
+    "Mrs. Floyd",
+    "Peter Kane"
    ]
   },
   {
@@ -348,6 +591,21 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 939,
+   "passages": [
+    "He took a step toward him, and gently Johnny disengaged the girl from his arms.",
+    "“No, I am the gentleman who was arrested and sent to Dartmoor—my double stops short of these unpleasant experiences, and I can’t say that I blame him.”",
+    "The biggest surprise of the evening came when a sleepy voice, undeniably Flaherty’s, answered him."
+   ],
+   "mentions": [
+    "Barney",
+    "Craig",
+    "Johnny Gray",
+    "Marney",
+    "Parker",
+    "Peter Kane",
+    "Stevens"
    ]
   },
   {
@@ -361,6 +619,24 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1906,
+   "passages": [
+    "Jeff Legge reclined in a long cane chair on a lawn which stretched to the edge of a cliff.",
+    "“That’s the man the bank are running—or maybe it’s the Government—to trail me,” he said in a low tone.",
+    "“I am neither a rabbit, nor a chicken, nor a fox, nor a skylark,” said Jeffrey."
+   ],
+   "mentions": [
+    "Craig",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Marney",
+    "Mr. Legge",
+    "Mr. Reeder",
+    "Peter Kane",
+    "Stevens"
    ]
   },
   {
@@ -374,6 +650,21 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1328,
+   "passages": [
+    "When Emanuel returned, as he did soon after, Lila met him at the gate and told him of Reeder’s visit.",
+    "He says there’s another man started in the north of England, and he’s turning out pretty good material.",
+    "“Suppose Peter was the Big Printer?” said Emanuel, speaking in a tone that was little above a whisper."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Mr. Reeder",
+    "Peter Kane"
    ]
   },
   {
@@ -387,6 +678,69 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1510,
+   "passages": [
+    "Walking down Regent Street one morning, Johnny Gray saw a familiar face—a man standing on the kerb selling penny trinkets.",
+    "“Rotten,” said the other laconically, and Johnny slipped a couple of Treasury notes on to the tray.",
+    "“You’ve guessed right,” said Johnny, and advanced no information, knowing that, if Craig continued his walk, he would sooner or later see the toy pedlar."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2770,
+   "passages": [
+    "Peter was in his snuggery, smoking a meditative cigar, when Barney came in with the news.",
+    "“You must have heard, in the course of your travels, a great deal about Mr. Legge?” he suggested.",
+    "“You’re a bold man to carry all that money about with you, Mr. Reeder,” he said."
+   ],
+   "mentions": [
+    "Barney",
+    "Craig",
+    "Emanuel Legge",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Gray",
+    "Mr. Legge",
+    "Mr. Reeder",
+    "Peter Kane"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1367,
+   "passages": [
+    "Peter was as cool as ice when he came into the drawing-room and found Emanuel examining the pictures on the wall with the air of a connoisseur.",
+    "“Perhaps it was the vanity of the registrar who signed their marriage certificate, and the vanity of the people who witnessed the marriage,” said Peter.",
+    "This time Peter stood by the door, and the jerk of his head told Emanuel Legge that the moment for persiflage had passed."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Marney",
+    "Mr. Reeder",
+    "Peter Kane"
    ]
   },
   {
@@ -409,6 +763,46 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1789,
+   "passages": [
+    "“Benny squeaked on me,” said Stevens briefly, “and I’m not going to have a squeaker round.”",
+    "“There’s a house in Berkeley Square,” said Emanuel quickly, and gave the number.",
+    "“It may be that the jewellery is not there at all,” went on Emanuel frankly."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Fenner",
+    "Highlow",
+    "Johnny Gray",
+    "Mr. Legge",
+    "Stevens"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1779,
+   "passages": [
+    "“That’s the answer I’ve been waiting for; it is the most intelligent thing you’ve said this morning,” said Johnny.",
+    "“He went to ‘knock off’ some silver from a house in Berkeley Square, and Shilto was waiting in the hall for him.”",
+    "Its value was something under a pound; to Johnny, all the millions in the world would not have given him the joy that its appearance upon her finger gave him now."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Fenner",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Gray",
+    "Parker",
+    "Peter Kane",
+    "Sergeant Shilto"
    ]
   },
   {
@@ -436,6 +830,23 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1668,
+   "passages": [
+    "“No, I don’t think she’ll be dining with us to-night,” said Emanuel carefully.",
+    "“Got the furnace going, eh, Pietro?” said Emanuel mildly, taking off his spectacles to wipe the moisture which had condensed upon the lenses.",
+    "His brief inspection of the room satisfied him, and he returned, not to his office but to Stevens, the porter."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Highlow",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Major Floyd",
+    "Mr. Legge",
+    "Peter Kane",
+    "Stevens"
    ]
   },
   {
@@ -449,6 +860,113 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3290,
+   "passages": [
+    "“Any man who has been in prison is, ex officio , one of the Ancient Order of Muggery,” said Johnny, adjusting his bow in the mirror by the porter’s desk.",
+    "His right hand reached for the gun that he carried under his armpit: a little Browning, but a favourite one of Johnny’s in such crises as these.",
+    "“The point is——” said Emanuel, and at that moment Johnny took a long sip from the glass."
+   ],
+   "mentions": [
+    "Barney",
+    "Emanuel Legge",
+    "Fernando",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Lila",
+    "Major Floyd",
+    "Marney",
+    "Mr. Reeder",
+    "Peter Kane",
+    "Pietro",
+    "Stevens"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1740,
+   "passages": [
+    "As if he divined the thought that was passing through Legge’s mind, Mr. Reeder answered the unspoken question.",
+    "Of course,” Mr. Reeder went on, “one can have friends there; one can even have relations there.",
+    "“Nobody has ever seen you come in, but lots of people see you go out,” said Reeder good-humouredly."
+   ],
+   "mentions": [
+    "Emanuel Legge",
+    "Fernando",
+    "John Gray",
+    "Johnny Gray",
+    "Mr. Gray",
+    "Mr. Legge",
+    "Mr. Reeder",
+    "Peter Kane",
+    "Pietro",
+    "Stevens"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2251,
+   "passages": [
+    "“The poker came from—where?” mused Mr. Reeder, examining the weapon thoughtfully.",
+    "“We may not have found the Big Printer, but we’ve certainly found the Big Engraver,” he said.",
+    "“Now, Kane, you’ve got to tell me all you know about Legge,” said Reeder kindly."
+   ],
+   "mentions": [
+    "Barney",
+    "Emanuel Legge",
+    "Fenner",
+    "Highlow",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Gray",
+    "Mr. Reeder",
+    "Parker",
+    "Peter Kane",
+    "Pietro",
+    "Stevens"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1900,
+   "passages": [
+    "It was five minutes past two in the morning when Marney, sitting in the drawing-room at the front of the house, heard the sound of an auto stop before the house.",
+    "In the dim light of a carbon lamp she saw the almost indistinguishable words: “His Majesty’s Prison, Keytown,” and beneath, row after row of closely set regulations.",
+    "For half an hour she waited at the window, but now the daylight had come, and evidently Johnny thought it was too dangerous to make any further communications."
+   ],
+   "mentions": [
+    "Barney",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Peter Kane"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1261,
+   "passages": [
+    "“Anyway, Jeff, we’re getting near the end, and it seems to me that it’s the time for all sensible men to find a little home on the other side of the water.”",
+    "The proposal did not find universal favour, but they stood in such awe of the Big Printer that, though they demurred, they obeyed.",
+    "“I want you, Jeffrey Legge,” said a voice—the voice of Johnny Gray."
+   ],
+   "mentions": [
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Peter Kane"
    ]
   },
   {
@@ -462,6 +980,21 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2036,
+   "passages": [
+    "He heard the answering tap which came feebly, and when he signalled again he knew that whoever was in the cell below had no knowledge of the Morse code.",
+    "“No poison in this, Bill?” he asked pleasantly as he took the bread and cheese from the man’s hand.",
+    "He saw Jeffrey stop, heard the too-familiar grind of the lock, and his enemy disappeared, leaving the second man on guard outside."
+   ],
+   "mentions": [
+    "Fenner",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Parker",
+    "Peter Kane"
    ]
   },
   {
@@ -475,6 +1008,24 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 1637,
+   "passages": [
+    "The search of Johnny’s clothing had been of a perfunctory nature, but he had thought that it was impossible that any kind of weapon could have been concealed.",
+    "When, in the early hours of the morning, he saw the patient figure of Bill, he realised the extent of the impossibility.",
+    "“Get in and stay,” he said, and locked the door, and for the second time, Bill (his other name, Johnny never discovered, was Holliss) was a prisoner."
+   ],
+   "mentions": [
+    "Bill",
+    "Browning",
+    "Fenner",
+    "Jeff Legge",
+    "Jeffrey Legge",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Gray",
+    "Mr. Reeder",
+    "Peter Kane"
    ]
   },
   {
@@ -495,6 +1046,28 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 1300,
+   "passages": [
+    "“It’s a cop, Craig,” he said, for the inspector in charge was that redoubtable thief-catcher.",
+    "“Johnny, you’ve had a narrow squeak,” said Craig, as he shook the man’s hand, “and there’s some talk about you being in this slush business, but I’ll not believe it till I get proof.”",
+    "Two happy people drove home together in the car which had brought Marney to Keytown."
+   ],
+   "mentions": [
+    "Craig",
+    "Emanuel Legge",
+    "Fenner",
+    "Highlow",
+    "Jeffrey Legge",
+    "John Gray",
+    "Johnny Gray",
+    "Marney",
+    "Mr. Golden",
+    "Mr. Gray",
+    "Mr. Reeder",
+    "Parker",
+    "Peter Kane",
+    "Stevens"
    ]
   }
  ]

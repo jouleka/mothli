@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-sherlock-holmes",
  "rank": 5,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1661,
  "title": "The Adventures of Sherlock Holmes",
  "author": "Arthur Conan Doyle",
@@ -102,6 +102,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 8528,
+   "passages": [
+    "“I think, Watson, that you have put on seven and a half pounds since I saw you.”",
+    "The King took a heavy chamois leather bag from under his cloak and laid it on the table.",
+    "He walked swiftly and in silence for some few minutes until we had turned down one of the quiet streets which lead towards the Edgeware Road."
    ]
   },
   {
@@ -179,6 +185,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 9117,
+   "passages": [
+    "“You could not possibly have come at a better time, my dear Watson,” he said cordially.",
+    "By degrees Mr. Duncan Ross took to coming in only once of a morning, and then, after a time, he did not come in at all.",
+    "Sherlock Holmes was not very communicative during the long drive and lay back in the cab humming the tunes which he had heard in the afternoon."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -224,6 +240,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 6984,
+   "passages": [
+    "“Indeed, your example is an unfortunate one for your argument,” said Holmes, taking the paper and glancing his eye down it.",
+    "“It seems to me that you have been very shamefully treated,” said Holmes.",
+    "The question was hardly out of my mouth, and Holmes had not yet opened his lips to reply, when we heard a heavy footfall in the passage and a tap at the door."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Irene Adler",
+    "Miss Mary Sutherland",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -298,6 +326,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 9625,
+   "passages": [
+    "We had the carriage to ourselves save for an immense litter of papers which Holmes had brought with him.",
+    "“I am ashamed of you, Holmes,” said Lestrade with dignity after a few minutes’ silence.",
+    "Having left Lestrade at his rooms, we drove to our hotel, where we found lunch upon the table."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -355,6 +393,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 7324,
+   "passages": [
+    "Sherlock Holmes was wrong in his conjecture, however, for there came a step in the passage and a tapping at the door.",
+    "“Thank you!” said Holmes, folding up the paper and returning it to our visitor.",
+    "“Have you never—” said Sherlock Holmes, bending forward and sinking his voice—“have you never heard of the Ku Klux Klan?”"
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "James",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -407,6 +456,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 9213,
+   "passages": [
+    "There he was to be found, she was sure of it, at the Bar of Gold, in Upper Swandam Lane.",
+    "Some little distance down Threadneedle Street, upon the left-hand side, there is, as you may have remarked, a small angle in the wall.",
+    "“It has been in some points a singular case,” said Holmes, flicking the horse on into a gallop."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Elias",
+    "James",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -485,6 +546,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 7828,
+   "passages": [
+    "As he reached the corner of Goodge Street, a row broke out between this stranger and a little knot of roughs.",
+    "Just as I arrived the door was opened, and we were shown up together to Holmes’ room.",
+    "You knew that this man Horner, the plumber, had been concerned in some such matter before, and that suspicion would rest the more readily upon him."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Inspector Bradstreet",
+    "Irene Adler",
+    "James",
+    "Miss Mary Sutherland",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -551,6 +626,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 9813,
+   "passages": [
+    "But I have heard, Mr. Holmes, that you can see deeply into the manifold wickedness of the human heart.",
+    "It was nearly one o’clock when Sherlock Holmes returned from his excursion.",
+    "“I believe, Mr. Holmes, that you have already made up your mind,” said Miss Stoner, laying her hand upon my companion’s sleeve."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mrs. Hudson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -611,6 +697,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 8293,
+   "passages": [
+    "“It is easy to see that your experience has been no common one, Mr. Hatherley,” said he.",
+    "However, I was in time for the last train to Eyford, and I reached the little dim-lit station after eleven o’clock.",
+    "“A house on fire?” asked Bradstreet as the train steamed off again on its way."
+   ],
+   "mentions": [
+    "Inspector Bradstreet",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -723,6 +819,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 8126,
+   "passages": [
+    "“You can understand,” said Holmes suavely, “that I extend to the affairs of my other clients the same secrecy which I promise to you in yours.”",
+    "“But this maid, Alice, as I understand, deposes that she went to her room, covered her bride’s dress with a long ulster, put on a bonnet, and went out.”",
+    "“It was a slight, sir, a public slight,” said Lord St. Simon, tapping his fingers upon the table."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr. Watson",
+    "Mr. Lestrade",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -768,6 +876,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 9687,
+   "passages": [
+    "“Pray compose yourself, sir,” said Holmes, “and let me have a clear account of who you are and what it is that has befallen you.”",
+    "So long was he that Mr. Holder and I went into the dining-room and waited by the fire until he should return.",
+    "“I think that I have seen now all that there is to see, Mr. Holder,” said he; “I can serve you best by returning to my rooms.”"
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -842,6 +960,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 9955,
+   "passages": [
+    "As I came in he gave quite a jump in his chair and turned quickly to Miss Stoper.",
+    "The Black Swan is an inn of repute in the High Street, at no distance from the station, and there we found the young lady waiting for us.",
+    "As to who this prisoner is, I have no doubt that it is the daughter, Miss Alice Rucastle, if I remember right, who was said to have gone to America."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr. Watson",
+    "Mary",
+    "Miss Mary Sutherland",
+    "Sherlock Holmes"
    ]
   }
  ]

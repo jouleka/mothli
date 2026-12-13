@@ -1,7 +1,7 @@
 {
  "slug": "persuasion",
  "rank": 103,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 105,
  "title": "Persuasion",
  "author": "Jane Austen",
@@ -105,6 +105,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2609,
+   "passages": [
+    "“Heir presumptive, William Walter Elliot, Esq., great grandson of the second Sir Walter.”",
+    "He was at that time a very young man, just engaged in the study of the law; and Elizabeth found him extremely agreeable, and every plan in his favour was confirmed.",
+    "She knew, that when he now took up the Baronetage, it was to drive the heavy bills of his tradespeople, and the unwelcome hints of Mr Shepherd, his agent, from his thoughts."
    ]
   },
   {
@@ -125,6 +131,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1968,
+   "passages": [
+    "Lady Russell was most anxiously zealous on the subject, and gave it much serious consideration.",
+    "Sir Walter had at first thought more of London; but Mr Shepherd felt that he could not be trusted in London, and had been skilful enough to dissuade him from it, and make Bath preferred.",
+    "Anne herself would have found the mortifications of it more than she foresaw, and to Sir Walter’s feelings they must have been dreadful."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Lady Russell",
+    "Miss Elliot",
+    "Mr Shepherd",
+    "Sir Walter"
    ]
   },
   {
@@ -170,6 +189,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2827,
+   "passages": [
+    "Could not be a better time, Sir Walter, for having a choice of tenants, very responsible tenants.",
+    "‘In the name of heaven, who is that old fellow?’ said I to a friend of mine who was standing near, (Sir Basil Morley).",
+    "“You mean Mr Wentworth, I suppose?” said Anne."
+   ],
+   "mentions": [
+    "Anne",
+    "Elizabeth",
+    "Miss Elliot",
+    "Mr Shepherd",
+    "Mrs Clay",
+    "Sir Walter"
    ]
   },
   {
@@ -192,6 +225,23 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1795,
+   "passages": [
+    "He thought it a very degrading alliance; and Lady Russell, though with more tempered and pardonable pride, received it as a most unfortunate one.",
+    "Such confidence, powerful in its own warmth, and bewitching in the wit which often expressed it, must have been enough for Anne; but Lady Russell saw it very differently.",
+    "No one had ever come within the Kellynch circle, who could bear a comparison with Frederick Wentworth, as he stood in her memory."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Charles Musgrove",
+    "Elizabeth",
+    "Lady Russell",
+    "Mr Wentworth",
+    "Mrs Croft",
+    "Sir Walter",
+    "Somersetshire"
    ]
   },
   {
@@ -212,6 +262,24 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3292,
+   "passages": [
+    "Anne herself was become hardened to such affronts; but she felt the imprudence of the arrangement quite as keenly as Lady Russell.",
+    "“Oh! well!” and after a moment’s pause, “but you have never asked me one word about our dinner at the Pooles yesterday.”",
+    "Nothing seemed amiss on the side of the Great House family, which was generally, as Anne very well knew, the least to blame."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Elizabeth",
+    "Lady Russell",
+    "Mary",
+    "Miss Elliot",
+    "Mr Shepherd",
+    "Mrs Clay",
+    "Mrs Croft",
+    "Sir Walter"
    ]
   },
   {
@@ -255,6 +323,26 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3795,
+   "passages": [
+    "Miss Anne, I cannot help wishing Mrs Charles had a little of your method with those children.",
+    "The Crofts took possession with true naval alertness, and were to be visited.",
+    "Mrs Croft, though neither tall nor fat, had a squareness, uprightness, and vigour of form, which gave importance to her person."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Bath",
+    "Captain Wentworth",
+    "Charles Musgrove",
+    "Elizabeth",
+    "Lady Russell",
+    "Mary",
+    "Mr Musgrove",
+    "Mr Wentworth",
+    "Mrs Croft",
+    "Sir Walter"
    ]
   },
   {
@@ -275,6 +363,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3431,
+   "passages": [
+    "Mary knew, from Charles’s manner of speaking, that he was quite determined on going, and that it would be of no use to teaze him.",
+    "An excellent thought of yours, indeed, Anne.",
+    "He had a heart for either of the Miss Musgroves, if they could catch it; a heart, in short, for any pleasing young woman who came in his way, excepting Anne Elliot."
+   ],
+   "mentions": [
+    "Anne",
+    "Captain Wentworth",
+    "Charles Musgrove",
+    "Mary",
+    "Mr Musgrove",
+    "Mrs Charles"
    ]
   },
   {
@@ -316,6 +418,24 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3338,
+   "passages": [
+    "“I felt my luck, Admiral, I assure you;” replied Captain Wentworth, seriously.",
+    "Charles, my dear,” (beckoning him to her), “do ask Captain Wentworth where it was he first met with your poor brother.",
+    "“What a great traveller you must have been, ma’am!” said Mrs Musgrove to Mrs Croft."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Captain Wentworth",
+    "Dick Musgrove",
+    "Henrietta",
+    "Mary",
+    "Miss Elliot",
+    "Mr Musgrove",
+    "Mrs Croft",
+    "Richard"
    ]
   },
   {
@@ -371,6 +491,50 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2861,
+   "passages": [
+    "Henrietta fully thought so herself, before Captain Wentworth came; but from that time Cousin Charles had been very much forgotten.",
+    "She had thought only of avoiding Captain Wentworth; but an escape from being appealed to as umpire was now added to the advantages of a quiet evening.",
+    "Charles Hayter had met with much to disquiet and mortify him in his cousin’s behaviour."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Captain Wentworth",
+    "Frederick",
+    "Henrietta",
+    "Louisa",
+    "Mary",
+    "Miss Musgrove",
+    "Mr Musgrove",
+    "Mrs Croft"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3850,
+   "passages": [
+    "He had, probably, never heard, and never thought of any claims of Charles Hayter.",
+    "She received no other answer, than an artificial, assenting smile, followed by a contemptuous glance, as he turned away, which Anne perfectly knew the meaning of.",
+    "Charles and Henrietta returned, bringing, as may be conjectured, Charles Hayter with them."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Charles Musgrove",
+    "Frederick",
+    "Henrietta",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Elliot",
+    "Mr Musgrove",
+    "Mrs Croft"
    ]
   },
   {
@@ -395,6 +559,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2997,
+   "passages": [
+    "These points formed her chief solicitude in anticipating her removal from Uppercross, where she felt she had been stationed quite long enough.",
+    "Captain Wentworth turned in to call on his friend; the others walked on, and he was to join them on the Cobb.",
+    "Captain Benwick looked, and was, the youngest of the three, and, compared with either of them, a little man."
+   ],
+   "mentions": [
+    "Anne",
+    "Captain Wentworth",
+    "Henrietta",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Mr Musgrove",
+    "Mrs Harville"
    ]
   },
   {
@@ -422,6 +602,33 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5528,
+   "passages": [
+    "He declares himself, that coming to Lyme for a month, did him more good than all the medicine he took; and that being by the sea always makes him feel young again.",
+    "Mary never wrote to Bath herself; all the toil of keeping up a slow and unsatisfactory correspondence with Elizabeth fell on Anne.",
+    "The plan had reached this point, when Anne, coming quietly down from Louisa’s room, could not but hear what followed, for the parlour door was open."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Musgrove",
+    "Dr Shirley",
+    "Elizabeth",
+    "Henrietta",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Elliot",
+    "Miss Musgrove",
+    "Mr Elliot",
+    "Mr Musgrove",
+    "Mrs Charles",
+    "Mrs Harville",
+    "Sir Walter"
    ]
   },
   {
@@ -435,6 +642,32 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2740,
+   "passages": [
+    "When he came away, she was going to walk out with Captain Benwick, which, he hoped, would do her good.",
+    "She knew who had been frequenting Uppercross.",
+    "He had enquired after her, she found, particularly; had expressed his hope of Miss Elliot’s not being the worse for her exertions, and had spoken of those exertions as great."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Henrietta",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Elliot",
+    "Miss Musgrove",
+    "Mr Shepherd",
+    "Mrs Clay",
+    "Mrs Croft",
+    "Mrs Harville",
+    "Sir Walter"
    ]
   },
   {
@@ -448,6 +681,29 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2522,
+   "passages": [
+    "Now Mary, I declare it was so, I heard it myself, and you were in the other room.",
+    "Lady Russell began talking of something else.",
+    "The Harvilles had promised to come with her and stay at Uppercross, whenever she returned."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Elizabeth",
+    "Henrietta",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mr Musgrove",
+    "Mrs Harville"
    ]
   },
   {
@@ -468,6 +724,22 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2807,
+   "passages": [
+    "They had the pleasure of assuring her that Bath more than answered their expectations in every respect.",
+    "Sir Walter thought much of Mrs Wallis; she was said to be an excessively pretty woman, beautiful.",
+    "When he questioned, Sir Walter and Elizabeth began to question also, but the difference in their manner of doing it could not be unfelt."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Elizabeth",
+    "Lady Russell",
+    "Mary",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Sir Walter"
    ]
   },
   {
@@ -488,6 +760,25 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2406,
+   "passages": [
+    "He spoke and looked so much in earnest, that Anne was not surprised to see Mrs Clay stealing a glance at Elizabeth and herself.",
+    "Lady Russell listened, and looked, and made only this cautious reply:—“Elizabeth! very well; time will explain.”",
+    "Sir Walter, however, would choose his own means, and at last wrote a very fine letter of ample explanation, regret, and entreaty, to his right honourable cousin."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Colonel Wallis",
+    "Elizabeth",
+    "Lady Elliot",
+    "Lady Russell",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Mrs Wallis",
+    "Sir Walter"
    ]
   },
   {
@@ -522,6 +813,26 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3483,
+   "passages": [
+    "Their mutual friend answered for the satisfaction which a visit from Miss Elliot would give Mrs Smith, and Anne therefore lost no time in going.",
+    "Anne had called several times on her friend, before the existence of such a person was known in Camden Place.",
+    "“Mr Elliot is an exceedingly agreeable man, and in many respects I think highly of him,” said Anne; “but we should not suit.”"
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Colonel Wallis",
+    "Elizabeth",
+    "Lady Dalrymple",
+    "Lady Elliot",
+    "Lady Russell",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Mrs Wallis",
+    "Sir Walter"
    ]
   },
   {
@@ -551,6 +862,40 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4123,
+   "passages": [
+    "Anne could listen no longer; she could not even have told how the poor Admiral’s complexion escaped; her letter engrossed her.",
+    "Perhaps he had quitted the field, had given Louisa up, had ceased to love, had found he did not love her.",
+    "Instead of staying at Lyme, he went off to Plymouth, and then he went off to see Edward."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Charles Musgrove",
+    "Edward",
+    "Elizabeth",
+    "Frederick",
+    "Henrietta",
+    "Lady Dalrymple",
+    "Lady Russell",
+    "Lord Byron",
+    "Louisa",
+    "Mary",
+    "Miss Elliot",
+    "Miss Musgrove",
+    "Mr Elliot",
+    "Mr Musgrove",
+    "Mrs Charles",
+    "Mrs Clay",
+    "Mrs Croft",
+    "Mrs Harville",
+    "Sir Walter"
    ]
   },
   {
@@ -578,6 +923,29 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2390,
+   "passages": [
+    "Before Mrs Croft had written, he was arrived, and the very next time Anne walked out, she saw him.",
+    "Lady Dalrymple’s carriage, for which Miss Elliot was growing very impatient, now drew up; the servant came in to announce it.",
+    "Anne would have been particularly obliged to her cousin, if he would have walked by her side all the way to Camden Place, without saying a word."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Wentworth",
+    "Elizabeth",
+    "Lady Dalrymple",
+    "Lady Russell",
+    "Louisa",
+    "Miss Carteret",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Mrs Croft",
+    "Mrs Smith"
    ]
   },
   {
@@ -591,6 +959,31 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3490,
+   "passages": [
+    "But hardly were they so settled, when the door opened again, and Captain Wentworth walked in alone.",
+    "“Perhaps,” said Mr Elliot, speaking low, “I have had a longer acquaintance with your character than you are aware of.”",
+    "“Is not this song worth staying for?” said Anne, suddenly struck by an idea which made her yet more anxious to be encouraging."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Colonel Wallis",
+    "Elizabeth",
+    "Lady Dalrymple",
+    "Lady Russell",
+    "Louisa",
+    "Miss Carteret",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mr Wentworth",
+    "Mrs Clay",
+    "Sir Walter",
+    "Somersetshire"
    ]
   },
   {
@@ -625,6 +1018,125 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 6989,
+   "passages": [
+    "“Yes; I did not see them myself, but I heard Mr Elliot say they were in the room.”",
+    "“This accounts for something which Mr Elliot said last night,” cried Anne.",
+    "He had seen you indeed, before he came to Bath, and admired you, but without knowing it to be you."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Wentworth",
+    "Colonel Wallis",
+    "Lady Dalrymple",
+    "Lady Elliot",
+    "Lady Russell",
+    "Mary",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Mrs Rooke",
+    "Mrs Smith",
+    "Mrs Wallis",
+    "Sir Walter"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 5865,
+   "passages": [
+    "“I had not the smallest intention of asking him,” said Elizabeth, with affected carelessness, “but he gave so many hints; so Mrs Clay says, at least.”",
+    "They found Mrs Musgrove and her daughter within, and by themselves, and Anne had the kindest welcome from each.",
+    "“You have not been long enough in Bath,” said he, “to enjoy the evening parties of the place.”"
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Charles Musgrove",
+    "Elizabeth",
+    "Henrietta",
+    "Lady Alicia",
+    "Lady Dalrymple",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Carteret",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mr Musgrove",
+    "Mrs Charles",
+    "Mrs Clay",
+    "Mrs Harville",
+    "Mrs Smith",
+    "Sir Walter"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 6561,
+   "passages": [
+    "When she reached the White Hart, and made her way to the proper apartment, she found herself neither arriving quite in time, nor the first to arrive.",
+    "And before she was beyond the first stage of full sensation, Charles, Mary, and Henrietta all came in.",
+    "Within the first five minutes I said, ‘I will be at Bath on Wednesday,’ and I was."
+   ],
+   "mentions": [
+    "Admiral Croft",
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Harville",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Edward",
+    "Frederick",
+    "Henrietta",
+    "Lady Dalrymple",
+    "Lady Russell",
+    "Louisa",
+    "Mary",
+    "Miss Carteret",
+    "Miss Elliot",
+    "Mr Elliot",
+    "Mr Musgrove",
+    "Mrs Clay",
+    "Mrs Croft",
+    "Mrs Smith"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1578,
+   "passages": [
+    "Anne knew that Lady Russell must be suffering some pain in understanding and relinquishing Mr Elliot, and be making some struggles to become truly acquainted with, and do justice to Captain Wentworth.",
+    "Of all the family, Mary was probably the one most immediately gratified by the circumstance.",
+    "She had but two friends in the world to add to his list, Lady Russell and Mrs Smith."
+   ],
+   "mentions": [
+    "Anne",
+    "Bath",
+    "Captain Benwick",
+    "Captain Wentworth",
+    "Charles Hayter",
+    "Elizabeth",
+    "Lady Russell",
+    "Mary",
+    "Mr Elliot",
+    "Mrs Clay",
+    "Mrs Smith",
+    "Sir Walter",
+    "Sir William"
    ]
   }
  ]

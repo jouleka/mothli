@@ -1,7 +1,7 @@
 {
  "slug": "uncle-toms-cabin",
  "rank": 132,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 203,
  "title": "Uncle Tom's Cabin",
  "author": "Harriet Beecher Stowe",
@@ -86,6 +86,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4093,
+   "passages": [
+    "“I can’t make trade that way—I positively can’t, Mr. Shelby,” said the other, holding up a glass of wine between his eye and the light.",
+    "“Well, Eliza?” said her master, as she stopped and looked hesitatingly at him.",
+    "“And do you find your ways of managing do the business better than Tom’s?” said Mr. Shelby."
    ]
   },
   {
@@ -113,6 +119,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1238,
+   "passages": [
+    "Eliza, such as we have described her, is not a fancy sketch, but taken from remembrance, as we saw her, years ago, in Kentucky.",
+    "This same gentleman, having heard of the fame of George’s invention, took a ride over to the factory, to see what this intelligent chattel had been about.",
+    "It was during the happy period of his employment in the factory that George had seen and married his wife."
+   ],
+   "mentions": [
+    "Eliza",
+    "Mrs. Shelby"
    ]
   },
   {
@@ -126,6 +142,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2104,
+   "passages": [
+    "Mrs. Shelby had gone on her visit, and Eliza stood in the verandah, rather dejectedly looking after the retreating carriage, when a hand was laid on her shoulder.",
+    "“Well,” said Eliza, mournfully, “I always thought that I must obey my master and mistress, or I couldn’t be a Christian.”",
+    "“So, Eliza, my girl,” said the husband, mournfully, “bear up, now; and good-by, for I’m going.”"
+   ],
+   "mentions": [
+    "Eliza",
+    "Harry",
+    "Mr. Shelby",
+    "Mrs. Shelby"
    ]
   },
   {
@@ -221,6 +249,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4670,
+   "passages": [
+    "“Not that way, Uncle Tom,—not that way,” said he, briskly, as Uncle Tom laboriously brought up the tail of his g the wrong side out; “that makes a q , you see.”",
+    "“I’m sure, Aunt Chloe, I understand all my pie and pudding privileges,” said George.",
+    "“Mother’s bar’ls is like dat ar widder’s, Mas’r George was reading ’bout, in de good book,—dey never fails,” said Mose, aside to Pete."
+   ],
+   "mentions": [
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mrs. Shelby"
    ]
   },
   {
@@ -234,6 +273,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3558,
+   "passages": [
+    "“Haley is his name,” said Shelby, turning himself rather uneasily in his chair, and continuing with his eyes fixed on a letter.",
+    "“Poor boy! poor fellow!” said Eliza; “they have sold you! but your mother will save you yet!”",
+    "“Good Lord! what’s that?” said Aunt Chloe, starting up and hastily drawing the curtain."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Eliza",
+    "Harry",
+    "Mas’r George",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "Tom Loker"
    ]
   },
   {
@@ -268,6 +323,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3619,
+   "passages": [
+    "“I wonder what keeps Eliza,” said Mrs. Shelby, after giving her bell repeated pulls, to no purpose.",
+    "“You teach your granny!” said Sam, with infinite contempt; “knowed it a heap sight sooner than you did; this nigger an’t so green, now!”",
+    "“Not a bit of him, Mas’r!” said Sam, putting Haley’s rein in his hand, and holding his stirrup, while Andy was untying the other two horses."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Eliza",
+    "Mas’r George",
+    "Missis",
+    "Mose",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "Tom Loker"
    ]
   },
   {
@@ -288,6 +360,27 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5282,
+   "passages": [
+    "It is impossible to conceive of a human creature more wholly desolate and forlorn than Eliza, when she turned her footsteps from Uncle Tom’s cabin.",
+    "It was Uncle Tom, who had come in, and stood listening to the conversation at the door.",
+    "Sam knew this fact perfectly well,—indeed, the road had been so long closed up, that Andy had never heard of it."
+   ],
+   "mentions": [
+    "Andy",
+    "Aunt Chloe",
+    "Eliza",
+    "Harry",
+    "Jerry",
+    "Mas’r George",
+    "Missis",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mr. Symmes",
+    "Mrs. Shelby",
+    "Sam",
+    "Tom Loker"
    ]
   },
   {
@@ -322,6 +415,24 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 6420,
+   "passages": [
+    "“By the land! if this yer an’t the nearest, now, to what I’ve heard folks call Providence,” said Haley.",
+    "You oughter see, now,” said Marks, in a glow of professional pride, “how I can tone it off.",
+    "“Why, Sam, what do you mean?” said Mrs. Shelby, breathless, and almost faint, as the possible meaning of these words came over her."
+   ],
+   "mentions": [
+    "Andy",
+    "Aunt Chloe",
+    "Eliza",
+    "Mas’r George",
+    "Missis",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "Sam",
+    "Tom Loker"
    ]
   },
   {
@@ -374,6 +485,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6698,
+   "passages": [
+    "Mrs. Bird cast a glance at a camphor-bottle, which stood in the half-open closet, and appeared to meditate an approach to it, but her husband interposed.",
+    "At this instant, Dinah looked in to say that the woman was awake, and wanted to see Missis.",
+    "We have reason to know, in Kentucky, as in Mississippi, are noble and generous hearts, to whom never was tale of suffering told in vain."
+   ],
+   "mentions": [
+    "Eliza",
+    "Harry",
+    "Mas’r George",
+    "Missis",
+    "Tom Loker"
    ]
   },
   {
@@ -387,6 +511,24 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4034,
+   "passages": [
+    "The February morning looked gray and drizzling through the window of Uncle Tom’s cabin.",
+    "“Wal, I can’t help it,” said Aunt Chloe, hiding her face in her apron; “I ’s so tossed about, it makes me act ugly.”",
+    "“These yer ’s a little too small for his build,” said Haley, showing the fetters, and pointing out to Tom."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Master George",
+    "Mas’r George",
+    "Missis",
+    "Mose",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "Pete",
+    "Tom Loker"
    ]
   },
   {
@@ -421,6 +563,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5606,
+   "passages": [
+    "Why, my boys have been to Cincinnati, with five hundred dollars’ worth of colts, and brought me back the money, all straight, time and agin.",
+    "“Mr. Wilson, I think,” said he, in a tone of recognition, and extending his hand.",
+    "“Kind families get in debt, and the laws of our country allow them to sell the child out of its mother’s bosom to pay its master’s debts,” said George, bitterly."
+   ],
+   "mentions": [
+    "Henry",
+    "John Bunyan",
+    "Kentuckian",
+    "Mas’r George",
+    "Mr. Harris"
    ]
   },
   {
@@ -441,6 +596,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 6792,
+   "passages": [
+    "“In Ramah there was a voice heard,—weeping, and lamentation, and great mourning; Rachel weeping for her children, and would not be comforted.”",
+    "“Wal, it seems quite as plain a text, stranger,” said John the drover, “to poor fellows like us, now;” and John smoked on like a volcano.",
+    "“Now, I’ll tell ye what I will do,” said Haley, spitting again, with renewed decision."
+   ],
+   "mentions": [
+    "John Bunyan",
+    "Mas’r George",
+    "Mr. Haley",
+    "Mrs. Stowe",
+    "Tom Loker"
    ]
   },
   {
@@ -470,6 +638,17 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3524,
+   "passages": [
+    "“And so thee still thinks of going to Canada, Eliza?” she said, as she was quietly looking over her peaches.",
+    "“How is thee, Ruth?” he said, warmly, as he spread his broad open hand for her little fat palm; “and how is John?”",
+    "When she awoke, she found herself snugly tucked up on the bed, with a blanket over her, and little Ruth rubbing her hands with camphor."
+   ],
+   "mentions": [
+    "Eliza",
+    "Harry",
+    "John Bunyan"
    ]
   },
   {
@@ -497,6 +676,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4104,
+   "passages": [
+    "Often and often she walked mournfully round the place where Haley’s gang of men and women sat in their chains.",
+    "“What’s little missy’s name?” said Tom, at last, when he thought matters were ripe to push such an inquiry.",
+    "Here the trader handed up a certificate, signed by Mr. Shelby, which the young man took with the tips of his long fingers, and glanced over carelessly."
+   ],
+   "mentions": [
+    "Master George",
+    "Mas’r George",
+    "Mr. Haley",
+    "Mr. Shelby",
+    "Tom Loker"
    ]
   },
   {
@@ -570,6 +762,19 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 6479,
+   "passages": [
+    "As, of course, all family arrangements fell into the hands of servants, St. Clare found his menage anything but comfortable.",
+    "“Why, aunty, what’ll you do now?” said Eva; “that trunk is too full to be shut down.”",
+    "“Mamma!” said Eva, in a sort of a rapture, throwing herself on her neck, and embracing her over and over again."
+   ],
+   "mentions": [
+    "Eva",
+    "Mas’r George",
+    "Missis",
+    "New Orleans",
+    "Tom Loker"
    ]
   },
   {
@@ -604,6 +809,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 7487,
+   "passages": [
+    "“I’m sure she’s welcome,” said Marie, leaning her head languidly on her hand.",
+    "“I don’t know anything about it, and I thank the Lord that I don’t!” said Miss Ophelia, shortly.",
+    "“Do hear the darlin talk!” said Mammy, as Eva thrust it into her bosom, and kissing her, ran down stairs to her mother."
+   ],
+   "mentions": [
+    "Aunt Dinah",
+    "Clare",
+    "Cousin Vermont",
+    "Eva",
+    "Marie",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Tom Loker"
    ]
   },
   {
@@ -631,6 +852,25 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6966,
+   "passages": [
+    "“But yet we are not quite out of danger,” said Eliza; “we are not yet in Canada.”",
+    "And now Rachel took Eliza’s hand kindly, and led the way to the supper-table.",
+    "“I know very well that you’ve got the law on your side, and the power,” said George, bitterly."
+   ],
+   "mentions": [
+    "Eliza",
+    "Harry",
+    "Jim",
+    "John Bunyan",
+    "Marks",
+    "Mr. Harris",
+    "New Orleans",
+    "Rachel Halliday",
+    "Ruth",
+    "Simeon",
+    "Tom Loker"
    ]
   },
   {
@@ -693,6 +933,30 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 6366,
+   "passages": [
+    "“Well, Tom, what are you waiting for?” said St. Clare, the next day, as he sat in his library, in dressing-gown and slippers.",
+    "“This is perfectly horrible!” said Miss Ophelia; “you ought to be ashamed of yourselves!”",
+    "“You are very wicked and very foolish,” said Miss Ophelia, “to steal your master’s money to make yourself a brute with.”"
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Aunt Dinah",
+    "Clare",
+    "Cousin Vermont",
+    "Eva",
+    "Jake",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Adolph",
+    "Mrs. Shelby",
+    "New Orleans",
+    "Sam",
+    "Tom Loker"
    ]
   },
   {
@@ -741,6 +1005,30 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 8219,
+   "passages": [
+    "“These things sink into my heart, Tom,” said Eva,—“they sink into my heart,” she repeated, earnestly.",
+    "But mother did; and so, when I had quarreled with Alfred, and father looked sternly on me, I used to go off to mother’s room, and sit by her.",
+    "“Why didn’t you?” said Miss Ophelia;—“you ought not to put your hand to the plough, and look back.”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Aunt Dinah",
+    "Clare",
+    "Cousin Ophelia",
+    "Cousin Vermont",
+    "Eva",
+    "Jane",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Adolph",
+    "New Orleans",
+    "Rosa",
+    "Tom Loker"
    ]
   },
   {
@@ -775,6 +1063,27 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 5825,
+   "passages": [
+    "One morning, while Miss Ophelia was busy in some of her domestic cares, St. Clare’s voice was heard, calling her at the foot of the stairs.",
+    "“But the upper sheet,” said Miss Ophelia, “must be brought down in this way, and tucked under firm and smooth at the foot,—so,—the narrow hem at the foot.”",
+    "“Well, your children needn’t,” said St. Clare, “but mine may; if Eva could have been spoiled, it would have been done years ago.”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Aunt Dinah",
+    "Clare",
+    "Eva",
+    "Jane",
+    "Jim",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Miss Rosa",
+    "Missis",
+    "Prue",
+    "Rosa"
    ]
   },
   {
@@ -788,6 +1097,49 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1838,
+   "passages": [
+    "“He has been bought by a very fine family, I should think,” said Mrs. Shelby,—“is kindly treated, and has not much to do.”",
+    "“Well, you are always heroic and transcendental,” said Mr. Shelby, “but I think you had better think before you undertake such a piece of Quixotism.”",
+    "“Law sakes! who’s afeard?—it’s down river, somer near my old man, perhaps?” said Chloe, speaking the last in the tone of a question, and looking at Mrs. Shelby."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Emily",
+    "Mas’r George",
+    "Missis",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "Sam",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2751,
+   "passages": [
+    "Tom’s cabin was shut up for the present; but George expatiated brilliantly on ornaments and additions to be made to it when Tom came back.",
+    "If Eva had told him she had been to heaven, he would have thought it entirely probable.",
+    "“I’d teach them to read their own Bible, and write their own letters, and read letters that are written to them,” said Eva, steadily."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "Clare",
+    "Eliza",
+    "Eva",
+    "Jane",
+    "Mammy",
+    "Marie",
+    "Master George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Mose",
+    "Pete",
+    "Tom Loker",
+    "Topsy"
    ]
   },
   {
@@ -822,6 +1174,46 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2926,
+   "passages": [
+    "“You rascal, shut your mouth!” said Henrique, violently raising his riding-whip.",
+    "“There’s a picayune for you to buy candy with, Dodo,” said Henrique; “go get some.”",
+    "“It’s true, Christian-like or not; and is about as Christian-like as most other things in the world,” said Alfred."
+   ],
+   "mentions": [
+    "Alf",
+    "Alfred",
+    "Augustine",
+    "Clare",
+    "Eva",
+    "Mas’r George",
+    "Miss Eva",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2566,
+   "passages": [
+    "But, for a day or two, Eva was so unwell as to be confined to the house; and the doctor was called.",
+    "Miss Ophelia and the physician alone felt no encouragement from this illusive truce.",
+    "“There, there, darling,” said St. Clare, soothingly; “only don’t distress yourself, don’t talk of dying, and I will do anything you wish.”"
+   ],
+   "mentions": [
+    "Alfred",
+    "Augustine",
+    "Clare",
+    "Eva",
+    "Mammy",
+    "Marie",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Missis",
+    "Prue",
+    "Tom Loker"
    ]
   },
   {
@@ -835,6 +1227,110 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1903,
+   "passages": [
+    "“I say, Augustine,” said Marie after dozing a while, “I must send to the city after my old Doctor Posey; I’m sure I’ve got the complaint of the heart.”",
+    "“What makes you behave so?” said St. Clare, who could not help being amused with the child’s expression.",
+    "“Couldn’t never be nothin’ but a nigger, if I was ever so good,” said Topsy."
+   ],
+   "mentions": [
+    "Augustine",
+    "Clare",
+    "Eva",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Feely",
+    "Miss Ophelia",
+    "Missis",
+    "Tom Loker",
+    "Topsy"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 5141,
+   "passages": [
+    "“Law, Missis! they ’s for Miss Eva,” she heard a voice say, which she knew belonged to Topsy.",
+    "“My child, I am willing!” said St. Clare, covering his eyes with one hand, and holding up Eva’s hand with the other.",
+    "“Indeed, my dear,” said St. Clare, “I thought our cousin relieved you of that.”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Clare",
+    "Eva",
+    "Henrique",
+    "Mammy",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Feely",
+    "Miss Ophelia",
+    "Missis",
+    "Tom Loker",
+    "Topsy"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2955,
+   "passages": [
+    "Even now, while St. Clare stood there thinking, little Rosa tripped softly into the chamber with a basket of white flowers.",
+    "“O, my Eva, whose little hour on earth did so much of good,” thought St. Clare, “what account have I to give for my long years?”",
+    "“Tom, I don’t believe,—I can’t believe,—I’ve got the habit of doubting,” said St. Clare."
+   ],
+   "mentions": [
+    "Augustine",
+    "Clare",
+    "Eva",
+    "John Bunyan",
+    "Mammy",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Adolph",
+    "New Orleans",
+    "Rosa",
+    "Tom Loker",
+    "Topsy"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 5749,
+   "passages": [
+    "“You haven’t had such very bad times here, that you need be in such a rapture, Tom,” he said drily.",
+    "“I have great hopes of her; but, Augustine,” she said, laying her hand on his arm, “one thing I want to ask; whose is this child to be?—yours or mine?”",
+    "“Dear little Eva,—poor child!” said St. Clare, “she had set her little simple soul on a good work for me.”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Clare",
+    "Cousin Vermont",
+    "Eva",
+    "Jane",
+    "Mammy",
+    "Marie",
+    "Mas’r George",
+    "Miss Eva",
+    "Miss Ophelia",
+    "Miss Rosa",
+    "Miss Vermont",
+    "Mr. Adolph",
+    "Mrs. Stowe",
+    "New Orleans",
+    "Rosa",
+    "Tom Loker",
+    "Topsy"
    ]
   },
   {
@@ -848,6 +1344,30 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2995,
+   "passages": [
+    "When St. Clare breathed his last, terror and consternation took hold of all his household.",
+    "She had known it before; but hitherto she had never realized it, till she saw the slender form of Rosa almost convulsed with distress.",
+    "“I’ll speak for you, Tom, and do my best,” said Miss Ophelia; “but, if it depends on Mrs. St. Clare, I can’t hope much for you;—nevertheless, I will try.”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Clare",
+    "Eva",
+    "Jane",
+    "Mammy",
+    "Marie",
+    "Mas’r George",
+    "Miss Feeley",
+    "Miss Feely",
+    "Miss Marie",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Adolph",
+    "Mrs. Shelby",
+    "Rosa",
+    "Tom Loker"
    ]
   },
   {
@@ -896,6 +1416,24 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3987,
+   "passages": [
+    "“What dat ar nigger doin here?” said Sambo, coming up to Tom, after Mr. Skeggs had left the room.",
+    "Brother B., being, as we have said, a Christian man, and a resident in a free State, felt some uneasiness on the subject.",
+    "From the moment that Tom saw him approaching, he felt an immediate and revolting horror at him, that increased as he came near."
+   ],
+   "mentions": [
+    "Alf",
+    "Clare",
+    "Marie",
+    "Mary",
+    "Mas’r George",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Adolph",
+    "New Orleans",
+    "Tom Loker"
    ]
   },
   {
@@ -916,6 +1454,21 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2411,
+   "passages": [
+    "Tom’s Methodist hymn-book, which, in his hurry, he had forgotten, he now held up and turned over.",
+    "And you, you old yellow poco moonshine!” he said, giving a shove to the mulatto woman to whom Emmeline was chained, “don’t you carry that sort of face!",
+    "“You must not take that fellow to be any specimen of Southern planters,” said he."
+   ],
+   "mentions": [
+    "Clare",
+    "Emmeline",
+    "Eva",
+    "Mas’r George",
+    "Mr. Legree",
+    "New Orleans",
+    "Tom Loker"
    ]
   },
   {
@@ -929,6 +1482,42 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3322,
+   "passages": [
+    "“Well, my little dear,” said he, turning to Emmeline, and laying his hand on her shoulder, “we’re almost home!”",
+    "“Ye see what ye’d get!” said Legree, caressing the dogs with grim satisfaction, and turning to Tom and his companions.",
+    "“Ho yo!” said Sambo, coming to the mulatto woman, and throwing down a bag of corn before her; “what a cuss yo name?”"
+   ],
+   "mentions": [
+    "Augustine",
+    "Emmeline",
+    "Eva",
+    "Mas’r George",
+    "Missis",
+    "New Orleans",
+    "Sambo",
+    "Simon",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2883,
+   "passages": [
+    "It took but a short time to familiarize Tom with all that was to be hoped or feared in his new way of life.",
+    "At the risk of all that he might suffer, Tom came forward again, and put all the cotton in his sack into the woman’s.",
+    "“She’s got ’em all in her, I believe!” said Legree; and, growling a brutal oath, he proceeded to the weighing-room."
+   ],
+   "mentions": [
+    "Mas’r George",
+    "Missis",
+    "Quimbo",
+    "Sam",
+    "Sambo",
+    "Tom Loker"
    ]
   },
   {
@@ -956,6 +1545,41 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 4700,
+   "passages": [
+    "The woman Cassy—for it was she,—set down her lantern, and, pouring water from a bottle, raised his head, and gave him drink.",
+    "But he convinced me that it would be impossible; and he told me that, if we were only faithful to each other, it was marriage before God.",
+    "He went to the hotel where my Henry was; they told him he had been sold to a planter up on Pearl River; that was the last that I ever heard."
+   ],
+   "mentions": [
+    "Emmeline",
+    "Henry",
+    "Mas’r George",
+    "Missis",
+    "New Orleans",
+    "Sambo",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2475,
+   "passages": [
+    "“Simon Legree, take care!” said the woman, with a sharp flash of her eye, a glance so wild and insane in its light as to be almost appalling.",
+    "That was Legree’s day of grace; then good angels called him; then he was almost persuaded, and mercy held him by the hand.",
+    "The next Legree heard of his mother was, when, one night, as he was carousing among drunken companions, a letter was put into his hand."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "Mas’r George",
+    "Quimbo",
+    "Sambo",
+    "Simon",
+    "Tom Loker"
    ]
   },
   {
@@ -969,6 +1593,19 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2551,
+   "passages": [
+    "Cassy entered the room, and found Emmeline sitting, pale with fear, in the furthest corner of it.",
+    "“I’ve had a h—l of a night!” he said to Cassy, who just then entered from an opposite door.",
+    "“D—n you!” said Legree, as with one blow of his fist he felled Tom to the earth."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "Mas’r George",
+    "Simon",
+    "Tom Loker"
    ]
   },
   {
@@ -991,6 +1628,80 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2501,
+   "passages": [
+    "“I tell you, granny, if you bottle a fellow up too tight, I shall split,” said Tom.",
+    "“What does make you so sober?” said Eliza, kneeling on one knee, and laying her hand on his.",
+    "The two young men, as they appeared, walked up the plank into the boat, Eliza gallantly giving her arm to Mrs. Smyth, and George attending to their baggage."
+   ],
+   "mentions": [
+    "Eliza",
+    "Harry",
+    "Jim",
+    "John Bunyan",
+    "Marks",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 4028,
+   "passages": [
+    "He thought of Miss Ophelia’s letter to his Kentucky friends, and would pray earnestly that God would send him deliverance.",
+    "“Like to see him try that,” said Legree, with a savage grin, “wouldn’t we, Sambo?”",
+    "“Ay, but you may have it tonight,” said Cassy, with a flash of sudden energy."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "Mas’r George",
+    "Miss Ophelia",
+    "Quimbo",
+    "Sambo",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 3861,
+   "passages": [
+    "The under-servants, who were called on to effect this movement, were running and bustling about with great zeal and confusion, when Legree returned from a ride.",
+    "“O, no,—of course not,—did I say they did?” said Cassy, with a smile of chilling derision.",
+    "As Cassy expected, when quite near the verge of the swamps that encircled the plantation, they heard a voice calling to them to stop."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "Mas’r George",
+    "Quimbo",
+    "Sambo",
+    "Simon",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 2653,
+   "passages": [
+    "When Legree returned, baffled and disappointed, all the long-working hatred of his soul towards his slave began to gather in a deadly and desperate form.",
+    "“Don’t!” said Cassy, trying to draw it away; “you’ll get me to loving you; and I never mean to love anything, again!”",
+    "Like his Master, he knew that, if he saved others, himself he could not save; nor could utmost extremity wring from him words, save of prayers and holy trust."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "John Bunyan",
+    "Mas’r George",
+    "Quimbo",
+    "Sambo",
+    "Tom Loker"
    ]
   },
   {
@@ -1006,6 +1717,24 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 2453,
+   "passages": [
+    "It was George Shelby; and, to show how he came to be there, we must go back in our story.",
+    "And tell her the Lord’s stood by me everywhere and al’ays, and made everything light and easy.",
+    "“Shall we take off the cloak, Mas’r?” said the negroes, when the grave was ready."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emmeline",
+    "Master George",
+    "Mas’r George",
+    "Miss Ophelia",
+    "Missis",
+    "Mr. Shelby",
+    "Mrs. Shelby",
+    "New Orleans",
+    "Tom Loker"
    ]
   },
   {
@@ -1019,6 +1748,64 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2490,
+   "passages": [
+    "It was his mother’s shroud, he thought; but Cassy had it, holding it up, and showing it to him.",
+    "Madame de Thoux was very minute in her inquiries as to Kentucky, where she said she had resided in a former period of her life.",
+    "“He is a large slave-owner, I believe,” said Madame de Thoux, with a manner which seemed to betray more interest than she was exactly willing to show."
+   ],
+   "mentions": [
+    "Cassy",
+    "Emily",
+    "Emmeline",
+    "George Shelby",
+    "Kentuckian",
+    "Mr. Shelby",
+    "New Orleans",
+    "Tom Loker"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 3259,
+   "passages": [
+    "At Amherstberg they found the missionary with whom George and Eliza had taken shelter, on their first arrival in Canada; and through him were enabled to trace the family to Montreal.",
+    "After a day or two, Madame de Thoux told her brother more particularly of her affairs.",
+    "During my stay in France, I have followed up, with intense interest, the history of my people in America."
+   ],
+   "mentions": [
+    "Cassy",
+    "Cousin Vermont",
+    "Eliza",
+    "Emily",
+    "Emmeline",
+    "George Shelby",
+    "Harry",
+    "Miss Ophelia",
+    "New Orleans",
+    "Topsy"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 1426,
+   "passages": [
+    "“Didn’t say nothin’ ’bout my old man, s’pose?” said Chloe, still fidgeting with the tea-cups.",
+    "Mrs. Shelby sighed, and felt a heavy weight on her heart, at this allusion.",
+    "Mrs. Shelby followed her softly, and took one of her hands, drew her down into a chair, and sat down by her."
+   ],
+   "mentions": [
+    "Aunt Chloe",
+    "George Shelby",
+    "Mas’r George",
+    "Missis",
+    "Mrs. Shelby",
+    "Tom Loker"
    ]
   },
   {
@@ -1046,6 +1833,24 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 3795,
+   "passages": [
+    "When about to be sent to the same market, an older sister went to the shambles, to plead with the wretch who owned them, for the love of God, to spare his victims.",
+    "“No, Mas’r,” said Nathan; “you’ve always been good to me.”",
+    "Does not every American Christian owe to the African race some effort at reparation for the wrongs that the American nation has brought upon them?"
+   ],
+   "mentions": [
+    "Cassy",
+    "Clare",
+    "Cousin Vermont",
+    "Eliza",
+    "Emmeline",
+    "Mas’r George",
+    "New Orleans",
+    "New York",
+    "Prue",
+    "Tom Loker"
    ]
   }
  ]

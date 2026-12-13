@@ -1,7 +1,7 @@
 {
  "slug": "the-mystery-of-the-missing-eyebrows",
  "rank": 300,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76914,
  "title": "The Mystery of the Missing Eyebrows",
  "author": "Stephen Rudd",
@@ -76,6 +76,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2096,
+   "passages": [
+    "With a last look at the pile of frozen rabbits Renfro walked slowly away down toward the road which led back to town.",
+    "And did Captain Pete really live in the shack now or had that been merely a story he had told to take Renfro’s attention away from the quails?",
+    "The report card Renfro had brought home a few days before had been almost perfect."
    ]
   },
   {
@@ -96,6 +102,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1590,
+   "passages": [
+    "Could he have been mistaken about the time he saw Captain Pete in the woods?",
+    "And with sinking heart Renfro left the room, wandered thru the library and dragged his feet up the stair way to his own room.",
+    "“I want to talk about a job, Dad,” he said."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Clint",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Pete"
    ]
   },
   {
@@ -137,6 +156,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1919,
+   "passages": [
+    "“Mr. Bruce doesn’t see applicants for routes” he had been told exactly seven times.",
+    "When Renfro came back from the telephone Morrison had completed his survey of him.",
+    "He had remembered very few houses at which Andy had left the Evening Globe."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Clint",
+    "Miss Newell",
+    "Mr. Horn",
+    "Pete"
    ]
   },
   {
@@ -157,6 +189,38 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1669,
+   "passages": [
+    "As soon as he had finished the street and incidentally his route, Renfro walked back to Washington Avenue and down it toward the Hall house.",
+    "Just as Renfro had about decided to canvas here the next Saturday, the street car slowed to let off a passenger.",
+    "Mr. Horn looked over the top of his paper, first at Renfro and then at Mary."
+   ],
+   "mentions": [
+    "Andy",
+    "Captain Pete",
+    "Clint",
+    "Judge Wier",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1721,
+   "passages": [
+    "However, as he and Renfro walked down the street together, respectively toward school and office, he gave his son some warnings.",
+    "But Renfro persisted, and before he left her door had her subscription and a week’s payment in advance.",
+    "Then Renfro went back to the kitchen and Mary with a determination in his mind."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Judge Wier",
+    "Mr. Horn",
+    "Pete"
    ]
   },
   {
@@ -191,6 +255,39 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1837,
+   "passages": [
+    "Before Renfro Horn had been awake three minutes the next morning he heard sounds of great confusion coming up from downstairs.",
+    "“But are you working on some clues, Ren—Hooch?” she asked.",
+    "That afternoon the chief of detectives, having heard of Miss Turpin’s suggestion telephoned the Grant building for her to come to his office after school."
+   ],
+   "mentions": [
+    "Judge Wier",
+    "Morrison",
+    "Mr. Bruce",
+    "Mr. Horn"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1580,
+   "passages": [
+    "The desire to journey out to the big Hall house was almost overpowering him.",
+    "“But detectives could follow a clue mighty well,” Renfro turned in at his own walk, and patted his chest, “only right now they haven’t any clue.”",
+    "In a low, guarded tone he told Mary of the man who had crouched at Judge Wier’s window, of his trying to follow him and of the finding of the eyebrows."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Judge Wier",
+    "Mary",
+    "Miss Turpin",
+    "Morrison",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Pete"
    ]
   },
   {
@@ -206,6 +303,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1744,
+   "passages": [
+    "But in Miss Turpin’s class a late comer to school brought more news.",
+    "Then he saw Renfro, “Hello, Hooch Horn,” he said genially, “How can I help you, old man?”",
+    "The street lights were dim tonight and there was almost no one out on East Washington."
+   ],
+   "mentions": [
+    "Andy",
+    "Captain Pete",
+    "Judge Wier",
+    "Lang Tammy",
+    "Mary",
+    "Miss Turpin",
+    "Morrison",
+    "Mrs. Horn",
+    "Mrs. Wier",
+    "Pete"
    ]
   },
   {
@@ -221,6 +336,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1893,
+   "passages": [
+    "But before they exchanged spoken greetings Renfro saw the squad of khaki clad boys who were following Jimmie more than a half square away.",
+    "Renfro listened, answering the questions Jimmie asked but taking great care not to show unusual interest sufficient to arouse Jimmie’s suspicions.",
+    "Helen Wier’s kidnapers might have brought her to this cabin the night they took her."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Judge Wier",
+    "Pete"
    ]
   },
   {
@@ -234,6 +361,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1681,
+   "passages": [
+    "He felt that an answer was due Jimmie, “Yes, I saw them,” he said, “And they are sure big ones.”",
+    "“I’m in favor of investigating them,” Renfro began, turned away from the window, struck the bench with his foot and fell headlong to the floor.",
+    "He asked Renfro if he had enjoyed his trip and then gave him a telephone number which had been left for him the night before."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Jimmie Noel",
+    "Morrison",
+    "Pete"
    ]
   },
   {
@@ -254,6 +393,17 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1793,
+   "passages": [
+    "As he studied he decided that like Morrison, he was going to like this boy.",
+    "“I suppose you were going to say mine is to pay you on time too,” the woman was still surly though she saw Renfro’s logic before he had time to utter it all.",
+    "“Means more money for you,” Renfro gave the best reason first, the one which he knew would appeal to a boy needing money."
+   ],
+   "mentions": [
+    "Helen Wier",
+    "Judge Wier",
+    "Morrison"
    ]
   },
   {
@@ -267,6 +417,22 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1799,
+   "passages": [
+    "“I crawled backwards when I heard you comin’ and Glory be, I got clean thru the dining room without knockin’ anything over.”",
+    "“If she knew I was working for Thanksgiving turkeys she would die,” Renfro laughed to himself.",
+    "“I told him you would,” Mary was hunting Renfro’s heaviest coat."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Jimmie Noel",
+    "Judge Wier",
+    "Mary",
+    "Mr. Horn",
+    "Mrs. Wier",
+    "Pete"
    ]
   },
   {
@@ -287,6 +453,40 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1777,
+   "passages": [
+    "“Then gimme me half of them,” Mary held out her hands on which were gray cotton gloves and which looked like veritable apparitions in the darkness.",
+    "Fortunately it was on the opposite side of the fence she had landed and when Renfro scrambled over and stood beside her she was on her feet again.",
+    "When he went to wrap the rabbits in an old newspaper he muttered something about being short on paper and Renfro brought his two extra papers out of his bag."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Lang Tammy",
+    "Mary",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1884,
+   "passages": [
+    "Mary was the first one to speak and then it was to reassure Renfro, “You needn’t worry about your folks askin’ any questions,” she told him.",
+    "He looked back over his shoulder, and saw the light in the windows of Mary’s church even down to the basement.",
+    "The man quieted him with a hoarse growl, took Renfro’s order and filled it all the time frowning sullenly as if he considered a customer an insult."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Hooch",
+    "Judge Wier",
+    "Lang Tammy",
+    "Mary",
+    "Morrison",
+    "Pete"
    ]
   },
   {
@@ -321,6 +521,64 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1682,
+   "passages": [
+    "He knew that Morrison would tell him how many subscriptions had been paid in advance.",
+    "Mrs. Wier had given up hope of ever seeing her daughter again but the Judge with his grim determination still believed that she would be found.",
+    "Mr. Bruce had given directions that each boy, on whose route there came any complaint of a missing paper, was to see that that paper was properly delivered."
+   ],
+   "mentions": [
+    "Helen Wier",
+    "Hooch",
+    "Judge Wier",
+    "Mary",
+    "Morrison",
+    "Mr. Bruce",
+    "Mrs. Wier"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1661,
+   "passages": [
+    "Twenty-four hours passed and Mary Dugan knew nothing about the winning of the turkeys.",
+    "Mr. Bruce called Renfro into his office, and to him and Morrison, Renfro told the story of his business deal with the minister, and of its success.",
+    "Jimmy Noel called in a rush to be ready to offer first aid and have a chance to win more merit badges, and after him a little colored boy who had been playing in the alley back of the Globe office."
+   ],
+   "mentions": [
+    "Bill",
+    "Helen Wier",
+    "Hooch",
+    "Mary",
+    "Morrison",
+    "Mr. Bottleman",
+    "Mr. Bruce",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Mrs. Wier"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1415,
+   "passages": [
+    "The bowl went into the kitchen table, and Mary Dugan out thru the back door, across the porch, and right into the midst of the group.",
+    "The afternoon papers had said that Mrs. Wier was very despondent again.",
+    "Something sounded like the thwack of a fist on a table and then Renfro walked to the cabin door."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Judge Wier",
+    "Lang Tammy",
+    "Mary",
+    "Mrs. Wier",
+    "Pete"
    ]
   },
   {
@@ -341,21 +599,160 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1739,
+   "passages": [
+    "Renfro listened, heard Captain Pete tell the other man to call his dog back, that the boy was a friend of his and was not to be harmed.",
+    "He stopped—it might be Helen Wier shut in that little room, left alone in the big house while her captor visited at the cabin.",
+    "Mrs. Willis, the wittiest woman in the community, he often said, and the wife of his best friend was on the porch."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Lang Tammy",
+    "Mary",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1710,
+   "passages": [
+    "“Now allus before he’s come here when he had even a rabbit left,” Mary was convinced.",
+    "If he did happen to find the place where Helen Wier was being kept then they too would be glad they had his picture.",
+    "If once she conferred with Mr. Bruce who had offered him such a route, Renfro knew it would be very hard for him to continue with Old Grief."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Hooch",
+    "Judge Wier",
+    "Mary",
+    "Morrison",
+    "Mr. Bruce",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1554,
+   "passages": [
+    "Instinct, more than anything else, told him that they turned off at the second lane of the first on the Hall place.",
+    "The old man told Maggie to get some food at a bin, but she replied that she couldn’t find it by just feeling around.",
+    "She looked down at Renfro and he saw that her eyes were not half as hard and sour looking as her face."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Judge Wier",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1317,
+   "passages": [
+    "To force an issue the old fellow was tempted to use gruffness but a look deep into Renfro’s steely blue eyes told him that would be a waste of time.",
+    "Then Bart threw another cover on Renfro, took the coal oil stove in one hand, the lantern in the other and followed her through the door.",
+    "Then Bruce and Morrison departed to their individual homes and went to bed."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Judge Wier",
+    "Lang Tammy",
+    "Mary",
+    "Morrison",
+    "Mr. Horn",
+    "Mrs. Horn",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1569,
+   "passages": [
+    "“He taught me how to do it,” Merle had told Jimmie Noel on his way to the office.",
+    "“And we’re not to tell a word we heard,” Jimmie caught Merle’s arm and shook him.",
+    "He had been told before Jimmie left not to dare leave the cabin but just stay there and watch."
+   ],
+   "mentions": [
+    "Helen Wier",
+    "Hooch",
+    "Jimmie Noel",
+    "Mary",
+    "Merle",
+    "Morrison",
+    "Mr. Horn"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1653,
+   "passages": [
+    "He decided while he lay alone in the dark that when Bart or Maggie came in he would ask them to ease the cords a bit.",
+    "Renfro knew from their attitude that they did not want to hurt or punish him—but merely to keep him shut up until they had made some plans concerning Helen Wier.",
+    "“Maggie told me all this,” Helen put her lips close to the key hole for her throat was getting tired through talking so loud."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Judge Wier",
+    "Lang Tammy",
+    "Lindendale",
+    "Mary",
+    "Pete"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1639,
+   "passages": [
+    "Old Bart, true to his promise, brought Renfro a book and the lantern to furnish him light for the reading.",
+    "This time he left the door slightly ajar and while he was at work Renfro saw a big form slip in, crawl into the farthest corner and lay there.",
+    "Figg came out of the cubby hole which bore the name Sporting Editor—big, burly and aggressive in every step and gesture."
+   ],
+   "mentions": [
+    "Captain Pete",
+    "Helen Wier",
+    "Hooch",
+    "Lang Tammy",
+    "Morrison",
+    "Pete"
    ]
   },
   {
    "chapter": 25,
    "label": "Chapter XXV",
-   "people": [
-    {
-     "name": "Mrs. Laidlaw Garth",
-     "also": [
-      "Mrs. Garth"
-     ],
-     "line": "The jewels of Mrs. Laidlaw Garth have mysteriously disappeared.",
-     "from": 25,
-     "from_label": "Chapter XXV"
-    }
+   "people": [],
+   "words": 1575,
+   "passages": [
+    "Not until the taxicab turned into Elm Street back in town once more did Helen Wier speak.",
+    "“The paper’s off the press,” the reporter nearest the chute yelled and North turned to Helen, “Get ready to go home,” he said kindly, “I’ll telephone your mother.”",
+    "Her hand reached out and grasped Renfro’s with all the force a man gives an obstinate pump handle."
+   ],
+   "mentions": [
+    "Helen Wier",
+    "Hooch",
+    "Judge Wier",
+    "Lang Tammy",
+    "Mary",
+    "Morrison",
+    "Mr. Horn",
+    "Mrs. Wier"
    ]
   }
  ]

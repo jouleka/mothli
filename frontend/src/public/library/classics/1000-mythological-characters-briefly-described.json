@@ -1,7 +1,7 @@
 {
  "slug": "1000-mythological-characters-briefly-described",
  "rank": 297,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 42474,
  "title": "1000 Mythological Characters Briefly Described: Adapted to Private Schools, High Schools and Academies",
  "author": "Edward Sylvester Ellis",
@@ -85,6 +85,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4043,
+   "passages": [
+    "That goddess gave him three golden apples, one of which he dropped whenever Atalanta caught up to him in the race.",
+    "Calisto (Calis′to), an Arcadian nymph, who was turned into a she-bear by Jupiter.",
+    "Coelus (Coe′lus), also called Uranus (or Heaven), was the most ancient of the gods."
    ]
   },
   {
@@ -168,6 +174,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4133,
+   "passages": [
+    "Their names were Clotho, who held the distaff; Lachesis, who turned the spindle; and Atropos, who cut the thread with the fatal shears.",
+    "Perseus conquered them, and cut off the head of Medusa, which was placed on the shield of Minerva, and all who fixed their eyes thereon were turned into stone.",
+    "The Grecian sun-god, or charioteer of the sun, who went home every evening in a golden boat which had wings."
+   ],
+   "mentions": [
+    "Fates",
+    "Jupiter",
+    "Vulcan"
    ]
   },
   {
@@ -286,6 +303,23 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4401,
+   "passages": [
+    "One of the fifty daughters of Danaus, who were collectively called the Danaides.",
+    "The Africans called him Ammon; the Babylonians, Belus; and the Egyptians, Osiris (see Jove).",
+    "In the Trojan War Mars took the part of the Trojans, but was defeated by Diomedes."
+   ],
+   "mentions": [
+    "Bacchus",
+    "Cybele",
+    "Hercules",
+    "Jupiter",
+    "King Aeetes",
+    "Lord Roscommon",
+    "Phryxus",
+    "Venus",
+    "Vulcan"
    ]
   },
   {
@@ -404,6 +438,33 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4676,
+   "passages": [
+    "The Romans always sacrificed to this goddess before they went to war, because they wished to signify that they never took up arms but in the cause of justice.",
+    "Several mythological rivers were called his sons, as Alpheus, Peneus, etc., and his daughters were called the Oceanides.",
+    "Venus gave her beauty; and the art of captivating was bestowed upon her by the Graces."
+   ],
+   "mentions": [
+    "Apollo",
+    "Bacchus",
+    "Cybele",
+    "Deianira",
+    "Fates",
+    "Hecuba",
+    "Helen",
+    "Hercules",
+    "Juno",
+    "Jupiter",
+    "Neptune",
+    "Nereides",
+    "Orpheus",
+    "Perseus",
+    "Procne",
+    "Tereus",
+    "Thebes",
+    "Venus",
+    "Vulcan"
    ]
   },
   {
@@ -522,6 +583,40 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3998,
+   "passages": [
+    "Polydectes (Polydec′tes) was turned into stone when Perseus showed him Medusa’s head.",
+    "Janus was sometimes depicted with four faces instead of the usual two, and he was then called Janus Quadrifrons.",
+    "When the Sphinx found her riddle solved she destroyed herself."
+   ],
+   "mentions": [
+    "Apollo",
+    "Athens",
+    "Bacchus",
+    "Centaurs",
+    "Chiron",
+    "Cybele",
+    "Daedalus",
+    "Electra",
+    "Greeks",
+    "Harpies",
+    "Hecuba",
+    "Hercules",
+    "Jove",
+    "Juno",
+    "Jupiter",
+    "Neptune",
+    "Orestes",
+    "Perseus",
+    "Phryxus",
+    "Pluto",
+    "Procne",
+    "Scylla",
+    "Tereus",
+    "Thebes",
+    "Thessaly",
+    "Venus"
    ]
   },
   {
@@ -591,6 +686,43 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 5114,
+   "passages": [
+    "When Procne heard of her husband’s unfaithfulness she took a terrible revenge (see Itys).",
+    "After this she left Olympus and fell in love with Adonis, a beautiful youth, who was killed when hunting a wild boar.",
+    "History is told here with Maeterlinck’s charm of style; scenes are painted with the power and beauty of Hearn; philosophy is unconsciously brought forth from events."
+   ],
+   "mentions": [
+    "Apollo",
+    "Athens",
+    "Bacchus",
+    "Cybele",
+    "Deianira",
+    "Fates",
+    "Greeks",
+    "Harpies",
+    "Helen",
+    "Hercules",
+    "Jove",
+    "Juno",
+    "Jupiter",
+    "Mars",
+    "Milton",
+    "Muse",
+    "Neptune",
+    "Orpheus",
+    "Pandora",
+    "Pluto",
+    "Procne",
+    "Rhodes",
+    "Tereus",
+    "Thessaly",
+    "Thrace",
+    "Trojans",
+    "Ulysses",
+    "Venus",
+    "Vulcan"
    ]
   }
  ]

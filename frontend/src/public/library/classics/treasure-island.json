@@ -1,7 +1,7 @@
 {
  "slug": "treasure-island",
  "rank": 40,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 120,
  "title": "Treasure Island",
  "author": "Robert Louis Stevenson",
@@ -151,6 +151,12 @@
      "from": 1,
      "from_label": "Part One"
     }
+   ],
+   "words": 12576,
+   "passages": [
+    "The voices stopped at once, all but Dr. Livesey’s; he went on as before speaking clear and kind and drawing briskly at his pipe between every word or two.",
+    "He gave it me at Savannah, when he lay a-dying, like as if I was to now, you see.",
+    "At this Pew saw his error, turned with a scream, and ran straight for the ditch, into which he rolled."
    ]
   },
   {
@@ -248,6 +254,20 @@
      "from": 2,
      "from_label": "Part Two"
     }
+   ],
+   "words": 11171,
+   "passages": [
+    "Blandly himself found the Hispaniola , and by the most admirable management got her for the merest trifle.",
+    "“Trelawney,” said the doctor, “contrary to all my notions, I believed you have managed to get two honest men on board with you—that man and John Silver.”",
+    "Old Pew, as had lost his sight, and might have thought shame, spends twelve hundred pound in a year, like a lord in Parliament."
+   ],
+   "mentions": [
+    "Black Dog",
+    "Dr. Livesey",
+    "Jim Hawkins",
+    "Master Pew",
+    "Mr. Trelawney",
+    "Squire Trelawney"
    ]
   },
   {
@@ -263,6 +283,18 @@
      "from": 2,
      "from_label": "Part Two"
     }
+   ],
+   "words": 5949,
+   "passages": [
+    "He knew the passage like the palm of his hand, and though the man in the chains got everywhere more water than was down in the chart, John never hesitated once.",
+    "“That?” returned Silver, smiling away, but warier than ever, his eye a mere pin-point in his big face, but gleaming like a crumb of glass.",
+    "“Ben Gunn,” he answered, and his voice sounded hoarse and awkward, like a rusty lock."
+   ],
+   "mentions": [
+    "Hands",
+    "Jim Hawkins",
+    "Long John",
+    "Tom Redruth"
    ]
   },
   {
@@ -297,6 +329,25 @@
      "from": 4,
      "from_label": "Part Four"
     }
+   ],
+   "words": 10539,
+   "passages": [
+    "It was about half past one—three bells in the sea phrase—that the two boats went ashore from the Hispaniola .",
+    "The captain and Gray were already examining him, and I saw with half an eye that all was over.",
+    "All that Silver said was a riddle to him, but you would never have guessed it from his tone."
+   ],
+   "mentions": [
+    "Ben Gunn",
+    "Captain Smollett",
+    "Dr. Livesey",
+    "Hands",
+    "Israel",
+    "Jim Hawkins",
+    "Long John",
+    "Mr. Blandly",
+    "Mr. Smollett",
+    "Mr. Trelawney",
+    "Tom Redruth"
    ]
   },
   {
@@ -324,6 +375,26 @@
      "from": 5,
      "from_label": "Part Five"
     }
+   ],
+   "words": 12469,
+   "passages": [
+    "“Well, shipmate,” said Gray, “mad he may not be; but if he’s not, you mark my words, I am.”",
+    "“Well,” said I, “I’ve come aboard to take possession of this ship, Mr. Hands; and you’ll please regard me as your captain until further notice.”",
+    "This brought me near to where I had encountered Ben Gunn, the maroon; and I walked more circumspectly, keeping an eye on every side."
+   ],
+   "mentions": [
+    "Ben Gunn",
+    "Captain Flint",
+    "Captain Smollett",
+    "Dick",
+    "Doctor Livesey",
+    "Dr. Livesey",
+    "Gray",
+    "Hands",
+    "Hunter",
+    "Israel",
+    "Jim Hawkins",
+    "Tom Redruth"
    ]
   },
   {
@@ -337,6 +408,30 @@
      "from": 6,
      "from_label": "Part Six"
     }
+   ],
+   "words": 13372,
+   "passages": [
+    "And so with one remark or another all marched out and left Silver and me alone with the torch.",
+    "“It’ll do to kiss the book on still, won’t it?” growled Dick, who was evidently uneasy at the curse he had brought upon himself.",
+    "The colour went from their six faces like enchantment; some leaped to their feet, some clawed hold of others; Morgan grovelled on the ground."
+   ],
+   "mentions": [
+    "Ben Gunn",
+    "Black Dog",
+    "Captain Flint",
+    "Captain Smollett",
+    "Dick",
+    "Doctor Livesey",
+    "Dr. Livesey",
+    "Gray",
+    "Hands",
+    "Hispaniola",
+    "Jim Hawkins",
+    "King George",
+    "Long John",
+    "Morgan",
+    "Mr. Silver",
+    "Tom Redruth"
    ]
   }
  ]

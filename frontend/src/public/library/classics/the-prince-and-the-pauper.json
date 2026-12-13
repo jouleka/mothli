@@ -1,7 +1,7 @@
 {
  "slug": "the-prince-and-the-pauper",
  "rank": 145,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1837,
  "title": "The Prince and the Pauper",
  "author": "Mark Twain",
@@ -86,6 +86,26 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2176,
+   "passages": [
+    "By-and-by he found himself at Temple Bar, the farthest from home he had ever travelled in that direction.",
+    "The next instant one of the soldiers snatched him rudely away, and sent him spinning among the gaping crowd of country gawks and London idlers.",
+    "The Greek is harder; but neither these nor any tongues else, I think, are hard to the Lady Elizabeth and my cousin."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1245,
+   "passages": [
+    "He was within the city of London—that was all he knew.",
+    "Then followed such a thing as England had never seen before—the sacred person of the heir to the throne rudely buffeted by plebeian hands, and set upon and torn by dogs.",
+    "As night drew to a close that day, the prince found himself far down in the close-built portion of the city."
+   ],
+   "mentions": [
+    "Tom Canty"
    ]
   },
   {
@@ -101,6 +121,16 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2380,
+   "passages": [
+    "Tom Canty, left alone in the prince’s cabinet, made good use of his opportunity.",
+    "Presently Tom found himself in a noble apartment of the palace and heard the door close behind him.",
+    "“The King’s will is law;” and, rising, returned to his former place."
+   ],
+   "mentions": [
+    "Lady Jane Grey",
+    "Tom Canty"
    ]
   },
   {
@@ -151,6 +181,18 @@
      "from": 4,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2574,
+   "passages": [
+    "Tom’s face showed inquiring surprise; and a blush followed when he saw Lord St. John’s eyes bent sorrowfully upon him.",
+    "“Thou’rt a gentle comforter, sweet lady,” said Tom, gratefully, “and my heart moveth me to thank thee for’t, an’ I may be so bold.”",
+    "The King is near his end; my nephew is mad—mad will mount the throne, and mad remain."
+   ],
+   "mentions": [
+    "Lady Elizabeth",
+    "Lady Jane Grey",
+    "Lord Hertford",
+    "Tom Canty"
    ]
   },
   {
@@ -178,6 +220,15 @@
      "from": 5,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1223,
+   "passages": [
+    "The Lord Chief Butler was there, and stood behind Tom’s chair, overseeing the solemnities, under command of the Lord Great Steward and the Lord Head Cook, who stood near.",
+    "The Hereditary Diaperer took it away with reverent manner, and without word or protest of any sort.",
+    "The Master of Ceremonies was not present: there was no one who felt safe to venture upon this uncharted sea, or risk the attempt to solve this solemn problem."
+   ],
+   "mentions": [
+    "Tom Canty"
    ]
   },
   {
@@ -193,6 +244,15 @@
      "from": 6,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 852,
+   "passages": [
+    "His attendants perceiving that he was awake, one of them asked his pleasure concerning the Lord Chancellor, who was waiting without.",
+    "Lord Hertford flew to Tom, but returned to the King before very long, troubled and empty-handed."
+   ],
+   "mentions": [
+    "Lord Hertford",
+    "Tom Canty"
    ]
   },
   {
@@ -206,6 +266,16 @@
      "from": 7,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 899,
+   "passages": [
+    "At nine in the evening the whole vast river-front of the palace was blazing with light.",
+    "Filing off on the right and left, they formed two long lines, extending from the gateway of the palace to the water’s edge.",
+    "Following these came several great English nobles with their attendants.’"
+   ],
+   "mentions": [
+    "Lord Chancellor",
+    "Tom Canty"
    ]
   },
   {
@@ -233,6 +303,18 @@
      "from": 8,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2925,
+   "passages": [
+    "We left John Canty dragging the rightful prince into Offal Court, with a noisy and delighted mob at his heels.",
+    "As she lay thinking and mourning, the suggestion began to creep into her mind that there was an undefinable something about this boy that was lacking in Tom Canty, mad or sane.",
+    "“Mine affairs are mine own, they concern thee not,” answered Canty, roughly; “take away thy hand and let me pass.”"
+   ],
+   "mentions": [
+    "Father Andrew",
+    "John Canty",
+    "Sir William Herbert",
+    "Tom Canty"
    ]
   },
   {
@@ -246,6 +328,19 @@
      "from": 9,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1583,
+   "passages": [
+    "The royal barge, attended by its gorgeous fleet, took its stately way down the Thames through the wilderness of illuminated boats.",
+    "The torchbearers, which were about an hundred, were appareled in crimson satin and green, like Moors, their faces black.",
+    "The speaker was a sort of Don Caesar de Bazan in dress, aspect, and bearing."
+   ],
+   "mentions": [
+    "Lady Jane Grey",
+    "Lord Hertford",
+    "Lord Mayor",
+    "Princess Elizabeth",
+    "Tom Canty"
    ]
   },
   {
@@ -299,6 +394,29 @@
      "from": 10,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3890,
+   "passages": [
+    "It looked upon the two neighbours which it linked together—London and Southwark—as being well enough as suburbs, but not otherwise particularly important.",
+    "In his diseased ravings he called himself the Prince of Wales, and bravely doth he keep up the character.",
+    "While the King ate, the rigour of his royal dignity relaxed a little, and with his growing contentment came a desire to talk."
+   ],
+   "mentions": [
+    "John Canty"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1420,
+   "passages": [
+    "The King awoke, just as he had completed his work, complained of the cold, and asked what he was doing.",
+    "He succeeded at last, and took up the garment that had lain waiting, meantime, across his lap, and began his work.",
+    "“When he came, none came with him; but now I remember me that as the two stepped into the throng of the Bridge, a ruffian-looking man plunged out from some near place; and just as he was joining them—”"
+   ],
+   "mentions": [
+    "Miles Hendon"
    ]
   },
   {
@@ -403,6 +521,23 @@
      "from": 12,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3798,
+   "passages": [
+    "Toward daylight of the same morning, Tom Canty stirred out of a heavy sleep and opened his eyes in the dark.",
+    "His ‘uncle,’ Lord Hertford, took his stand by the throne, to assist the royal mind with wise counsel.",
+    "“Whip thee !” said Tom, astonished out of his presence of mind."
+   ],
+   "mentions": [
+    "Bet",
+    "John Canty",
+    "Lady Elizabeth",
+    "Lady Jane Grey",
+    "Lord Chancellor",
+    "Lord Hertford",
+    "Lord High Admiral",
+    "Nan",
+    "Tom Canty"
    ]
   },
   {
@@ -423,6 +558,31 @@
      "from": 13,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3586,
+   "passages": [
+    "The next day the foreign ambassadors came, with their gorgeous trains; and Tom, throned in awful state, received them.",
+    "“If ever thou shouldst know misfortune—which God forefend!—may thy goodness to me this day be remembered and requited!”",
+    "“By the law of England may a child enter into covenant and sell itself, my lord?” asked Tom, turning to a learned judge."
+   ],
+   "mentions": [
+    "Lord Hertford",
+    "Tom Canty"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 952,
+   "passages": [
+    "The dinner hour drew near—yet strangely enough, the thought brought but slight discomfort to Tom, and hardly any terror.",
+    "In the centre of the room, upon a raised platform, is Tom’s table.",
+    "Tom remembered his instructions, and acknowledged his greeting with a slight inclination of his plumed head, and a courteous “I thank ye, my good people.”"
+   ],
+   "mentions": [
+    "Lord Chancellor",
+    "Tom Canty"
    ]
   },
   {
@@ -443,6 +603,16 @@
      "from": 15,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3479,
+   "passages": [
+    "He would strike for Hendon Hall, that is what he would do, for he knew Hendon was homeward bound and there he might expect to find him.",
+    "“Have any others of our friends fared hardly?” asked Hobbs.",
+    "Drink ye all again to the merciful English law!—for its lash drank deep of my Mary’s blood and its blessed deliverance came quick."
+   ],
+   "mentions": [
+    "John Canty",
+    "Miles Hendon"
    ]
   },
   {
@@ -456,6 +626,16 @@
      "from": 15,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2823,
+   "passages": [
+    "An hour was allowed for rest, then the crew scattered themselves abroad to enter the village at different points to ply their various trades—‘Jack’ was sent with Hugo.",
+    "“I am not his brother,” said the King, interrupting.",
+    "Then, just as he was on the point of losing himself wholly, he distinctly felt something touch him!"
+   ],
+   "mentions": [
+    "John Canty",
+    "Ruffler"
    ]
   },
   {
@@ -469,6 +649,43 @@
      "from": 17,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1969,
+   "passages": [
+    "It was a good tight argument, without a leak in it anywhere; and it left Prissy’s half-doubts not a leg to stand on.",
+    "Ah, now I see! ragged outcast as he is, he must have served in the palace before his reason went astray; yes, he must have helped in the very kitchen of the King himself!",
+    "When breakfast was over, the housewife told the King to wash up the dishes."
+   ],
+   "mentions": [
+    "Hugo",
+    "John Canty"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2219,
+   "passages": [
+    "The gloom began to thicken, by-and-by, and the King realised that the night was coming on.",
+    "For I have walked in the golden courts; I have seen the Deity face to face!",
+    "His voice softened, he came down out of his clouds, and fell to prattling along so simply and so humanly, that he soon won the King’s heart completely."
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1448,
+   "passages": [
+    "Oh, this was the blessedest sound that had ever made music in the King’s ears; for it was Miles Hendon’s voice!",
+    "If such as you take an interest in such as he, know, then, that I have sent him of an errand.",
+    "The King heard the two pass out, talking; heard their footsteps die quickly away—then he was alone with a boding, brooding, awful silence."
+   ],
+   "mentions": [
+    "Hugo",
+    "John Canty",
+    "Miles Hendon"
    ]
   },
   {
@@ -482,6 +699,116 @@
      "from": 20,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 1964,
+   "passages": [
+    "None but Canty and Hugo really disliked him.",
+    "The morning after that combat, Hugo got up with a heart filled with vengeful purposes against the King.",
+    "The King’s heart was filled with joy—he could make his escape, now, if Hugo’s quest only carried him far enough away."
+   ],
+   "mentions": [
+    "Hugo",
+    "Miles Hendon",
+    "Ruffler"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1121,
+   "passages": [
+    "The officer led, with the woman and her bundle; Miles and the King followed after, with the crowd at their heels.",
+    "The little King started, wide-eyed with consternation, but controlled himself and held his peace; but not so the woman.",
+    "The woman went off crying: Hendon slipped back into the court room, and the constable presently followed, after hiding his prize in some convenient place."
+   ],
+   "mentions": [
+    "Miles Hendon"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 929,
+   "passages": [
+    "Edward the Sixth wondered if the spectacle of a king on his way to jail had ever encountered such marvellous indifference before.",
+    "“Bide a moment, good sir, there is none in hearing, and I would say a word to thee.”",
+    "“It is my destruction!” said the constable despairingly."
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2349,
+   "passages": [
+    "When he and the King had journeyed about ten miles, they reached a considerable village, and halted there for the night, at a good inn.",
+    "The next moment Hendon sprang to the ground before the great door, helped the King down, then took him by the hand and rushed within.",
+    "“I do not doubt thee,” said the King, with a childlike simplicity and faith."
+   ],
+   "mentions": [
+    "Arthur",
+    "Hugh",
+    "Lady Edith",
+    "Miles Hendon"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1375,
+   "passages": [
+    "Give it to none but my uncle, the Lord Hertford; when he shall see it, he will know and say I wrote it.",
+    "He stepped eagerly toward the door; at that moment it opened, and the Lady Edith entered.",
+    "At that moment the officers burst into the room, and a violent struggle began; but Hendon was soon overpowered and dragged away."
+   ],
+   "mentions": [
+    "Arthur",
+    "Lady Edith",
+    "Lord Hertford",
+    "Miles Hendon",
+    "Sir Richard"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 3354,
+   "passages": [
+    "The King chafed bitterly over the stupendous indignity thus put upon his royalty, but Hendon was moody and taciturn.",
+    "“What doth the lad mean?” said Andrews, surprised at this brisk assault from such an unexpected quarter.",
+    "The King now heard talking, back and forth, as if questions were being asked and answered, but he could not make out what was said."
+   ],
+   "mentions": [
+    "Arthur",
+    "Earl",
+    "Hugh",
+    "King Edward",
+    "Lady Edith",
+    "Lord Chancellor",
+    "Lord Hertford",
+    "Lord Protector",
+    "Miles Hendon",
+    "Sir Richard"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1244,
+   "passages": [
+    "He was in a fine fury when he found himself described as a ‘sturdy vagabond’ and sentenced to sit two hours in the stocks for bearing that character and for assaulting the master of Hendon Hall.",
+    "“Marry, a good thought—and thanks for it,” said Sir Hugh, his face lighting with a sardonic satisfaction.",
+    "The stillness that pervaded the place, when Hendon found himself once more in the stocks, was in strong contrast with the insulting clamour which had prevailed there so little a while before."
+   ],
+   "mentions": [
+    "Earl",
+    "Hugh",
+    "Miles Hendon"
    ]
   },
   {
@@ -497,6 +824,33 @@
      "from": 27,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 716,
+   "passages": [
+    "He remembered what old Andrews had said about the young King’s goodness and his generous championship of the wronged and unfortunate.",
+    "The King was jogging along in his wake, with his head bowed; for he, too, was deep in plans and thinkings."
+   ],
+   "mentions": [
+    "Humphrey",
+    "Miles Hendon"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 866,
+   "passages": [
+    "When we saw him last, royalty was just beginning to have a bright side for him.",
+    "He liked to hear the bugles sounding down the long corridors, and the distant voices responding, “Way for the King!”",
+    "Did Tom Canty never feel troubled about the poor little rightful prince who had treated him so kindly, and flown out with such hot zeal to avenge him upon the insolent sentinel at the palace-gate?"
+   ],
+   "mentions": [
+    "Lady Elizabeth",
+    "Lady Jane Grey",
+    "Lady Mary",
+    "Lord Protector",
+    "Tom Canty"
    ]
   },
   {
@@ -510,6 +864,36 @@
      "from": 12,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2077,
+   "passages": [
+    "In Fenchurch Street a ‘fair child, in costly apparel,’ stood on a stage to welcome his Majesty to the city.",
+    "Whithersoever Tom turned his happy young face, the people recognised the exactness of his effigy’s likeness to himself, the flesh and blood counterpart; and new whirlwinds of applause burst forth.",
+    "So saying, the Duke scattered a handful of coins to right and left, then retired to his place."
+   ],
+   "mentions": [
+    "Lord Protector",
+    "Tom Canty"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 4019,
+   "passages": [
+    "The time drifted along—one hour—two hours—two hours and a half; then the deep booming of artillery told that the King and his grand procession had arrived at last; so the waiting multitude rejoiced.",
+    "The Lord Protector’s eye fell sternly upon the new-comer’s face; but straightway the sternness vanished away, and gave place to an expression of wondering surprise.",
+    "The King turned to Tom, and said kindly—“My poor boy, how was it that you could remember where I hid the Seal when I could not remember it myself?”"
+   ],
+   "mentions": [
+    "Bet",
+    "Canterbury",
+    "John Canty",
+    "Lord Protector",
+    "Nan",
+    "Protector",
+    "Tom Canty"
    ]
   },
   {
@@ -551,6 +935,30 @@
      "from": 31,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 5802,
+   "passages": [
+    "So he said to Miles, “Step in there a moment, good sir, and wait till I bring you word.”",
+    "“God of his mercy grant that they find somewhat,” said poor Miles; “I have searched enow, and failed, yet is my need greater than theirs.”",
+    "The House of Peers, without examining the prisoner, without trial or evidence, passed a Bill of Attainder against him and sent it down to the Commons . . ."
+   ],
+   "mentions": [
+    "Bet",
+    "Earl",
+    "Hugh",
+    "Humphrey",
+    "King Edward",
+    "Lady Edith",
+    "Lord Chancellor",
+    "Lord Hertford",
+    "Lord Mayor",
+    "Miles Hendon",
+    "Nan",
+    "Protector",
+    "Ruffler",
+    "Sir Humphrey Marlow",
+    "Sir Richard",
+    "Tom Canty"
    ]
   }
  ]

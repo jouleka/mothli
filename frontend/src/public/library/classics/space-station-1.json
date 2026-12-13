@@ -1,7 +1,7 @@
 {
  "slug": "space-station-1",
  "rank": 252,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 50290,
  "title": "Space Station 1",
  "author": "Frank Belknap Long",
@@ -57,6 +57,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2041,
+   "passages": [
+    "He had a knife and he was using it, slashing at Corriston when Corriston came close, then leaping back and lashing out with a hard-knuckled fist.",
+    "\"I wasn't looking for a deal,\" Corriston said.",
+    "\"They said a space station that size could never be built,\" David Corriston said, leaning abruptly forward in his chair."
    ]
   },
   {
@@ -79,6 +85,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2331,
+   "passages": [
+    "\"This gentleman hasn't told me his name—\" \"Lieutenant David Corriston,\" Corriston said quickly.",
+    "Corriston found himself staring at it as his mind dwelt on the startling implications of Clakey's almost unbelievable statement.",
+    "He stood very still, watching Clakey lose all control over his legs."
+   ],
+   "mentions": [
+    "Corriston",
+    "Miss Ramsey"
    ]
   },
   {
@@ -92,6 +108,49 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2930,
+   "passages": [
+    "He was quite sure in his own mind that Clakey would not need the assistance of a doctor.",
+    "Then began the struggle which had almost robbed Corriston of his life, the cruel, one-sided, impossible-to-win struggle in total darkness.",
+    "It was anybody's guess where the captain had gone or when he would be returning, and Corriston decided not to wait."
+   ],
+   "mentions": [
+    "Corriston",
+    "Miss Ramsey",
+    "Mr. Clakey"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1473,
+   "passages": [
+    "\"Tell me about it,\" said the recruit in the bunk opposite Corriston.",
+    "She didn't even tell you she was Ramsey's daughter; Clakey told you.",
+    "\"No one knows exactly what is happening,\" Corriston said."
+   ],
+   "mentions": [
+    "Corriston",
+    "Miss Ramsey",
+    "Mr. Clakey"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 1834,
+   "passages": [
+    "But Corriston knew that if he tried to mingle with officers of his own rank on the upper levels, he'd quickly enough find himself drinking alone.",
+    "On Earth you could dodge into a narrow alley between tall buildings or lean on a stroller platform and be carried underground so fast that your pursuers would be left blank-faced.",
+    "At first he thought that a gigantic meteor had appeared suddenly out of the stellar dark and was rushing straight toward the Station with a velocity so great as to be almost unimaginable."
+   ],
+   "mentions": [
+    "Corriston",
+    "Miss Ramsey",
+    "Mr. Clakey"
    ]
   },
   {
@@ -105,6 +164,30 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2955,
+   "passages": [
+    "It never even began to decelerate. \" \" How do you know? \" \" I asked one of the officers—that gray-haired man over there.",
+    "Corriston wondered if she knew that the Selector functioned on thirty-two separate kinds of automatic controls.",
+    "Confined to a psycho-ward, he had simply walked out, eluded a killer, and watched a ship explode on the green hills of Earth."
+   ],
+   "mentions": [
+    "Corriston"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 2653,
+   "passages": [
+    "It was a very peculiar sound, three or four times repeated, and he heard it clearly above the low drone of the Selector's automatic controls.",
+    "Twice he heard Helen Ramsey cry out again, and her screams became a goad that turned his wrists to steel.",
+    "Not quite, though; Helen Ramsey's face was sharper, more distinct—all of the features stood out more clearly."
+   ],
+   "mentions": [
+    "Corriston",
+    "Master Sequence Selector"
    ]
   },
   {
@@ -120,6 +203,31 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1760,
+   "passages": [
+    "Had Corriston been less agitated he would have felt a little sorry for the officer who had admitted him.",
+    "Commander Clement walked to the door, threw it open and spoke to the executive officer who was stationed outside.",
+    "Corriston felt bewildered, unable to quite believe that Clement was really back."
+   ],
+   "mentions": [
+    "Corriston",
+    "Miss Ramsey"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 3007,
+   "passages": [
+    "Corriston tried to remember exactly what the Commander had said over the speaking tube.",
+    "His gun remained on his hip as he walked up to Corriston and stood directly facing him, well within grappling range.",
+    "Far down on the Security Guard's throat, just above his breastbone, were a row of small hooks partly embedded in his flesh."
+   ],
+   "mentions": [
+    "Commander Clement",
+    "Corriston"
    ]
   },
   {
@@ -154,6 +262,65 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 2317,
+   "passages": [
+    "He knew there was a killer loose on the Station, the same one who had been loose on the ship that had taken him to the Station.",
+    "They had all been sent up by step rockets into the same narrow orbit around Earth.",
+    "And to hasten his immediate profit that someone apparently found it to his advantage to trigger a little of the shipment into highly fissionable material on Mars."
+   ],
+   "mentions": [
+    "Commander Clement",
+    "Corriston"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2020,
+   "passages": [
+    "And then that single question began to gnaw at Corriston like some rat feeding on his flesh: Where was the real Clement now?",
+    "So the executive officers went right on talking for an instant, half to themselves and half to the commander, just as if Corriston had not been present at all.",
+    "\"We're going to like it,\" the commander said, coming around in front of Corriston."
+   ],
+   "mentions": [
+    "Commander Clement",
+    "Corriston",
+    "Helen Ramsey"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 2670,
+   "passages": [
+    "Finally I made up my mind that I would be better off if I went on to Mars alone.",
+    "\"And someone followed you,\" Corriston said.",
+    "And Corriston not only saw the bursts of flame, he felt the blasts in his eardrums, his brain and the soles of his feet."
+   ],
+   "mentions": [
+    "Corriston",
+    "Helen Ramsey",
+    "Mr. Clakey",
+    "Stephen Ramsey"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 1082,
+   "passages": [
+    "She ought not even to suspect the commander unless— Corriston had no time to finish the thought.",
+    "There were steps on the ramp, but Corriston knew that when the structure was drawn back into the ship it would collapse like a house of cards, folded back upon itself.",
+    "He came slowly up the ramp, and for the first time Corriston saw his face."
+   ],
+   "mentions": [
+    "Corriston",
+    "Helen Ramsey",
+    "Stephen Ramsey"
    ]
   },
   {
@@ -167,6 +334,17 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2855,
+   "passages": [
+    "\"You'll be taking a chance, all right,\" Corriston said.",
+    "\"Maybe they wouldn't be in back of you if they knew what a scoundrel you are,\" Corriston said.",
+    "He saw only Henley, heard only the deep drone of the engines, and at times, when he was close to despair, the dull, steady beating of his own heart."
+   ],
+   "mentions": [
+    "Commander Clement",
+    "Corriston",
+    "Helen Ramsey"
    ]
   },
   {
@@ -180,6 +358,47 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 3290,
+   "passages": [
+    "Then Stone's voice came back loud and clear.",
+    "It wasn't a pleasant thought, and the flicker of a match between Stone's cupped hands did nothing to dispel Corriston's uneasiness.",
+    "\"You'll find all the equipment you need at the end of this passageway,\" Stone said."
+   ],
+   "mentions": [
+    "Corriston",
+    "Helen Ramsey",
+    "Henley"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1055,
+   "passages": [
+    "The fires of their hatred for Ramsey gave them the basic energy to go on existing.",
+    "They'd make short shift of him if they thought he was on Ramsey's side.",
+    "He looked at the faces about him and was astonished by their impassivity."
+   ],
+   "mentions": [
+    "Corriston",
+    "Henley"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1387,
+   "passages": [
+    "From the first minute I saw Henley I knew he was a scoundrel.",
+    "There were still doubters, still arguments going on, still a hatred for Ramsey that overflowed and made a mockery of the few voices raised in his defense.",
+    "For a moment she seemed like an impossible ballet figure in a danse macabre , pivoting about on her toes as a caterpillar tractor came rushing toward her through the thin air of Mars."
+   ],
+   "mentions": [
+    "Corriston",
+    "Henley"
    ]
   },
   {
@@ -193,6 +412,15 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 794,
+   "passages": [
+    "\"I don't know a single one of these men, Dr. Tomlinson,\" he said.",
+    "\"Sure,\" Corriston said, settling down at the side of a big, awkward-looking man with red hair."
+   ],
+   "mentions": [
+    "Corriston",
+    "Henley"
    ]
   },
   {
@@ -215,6 +443,34 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1097,
+   "passages": [
+    "That was always the first thing to remember when you woke up from a brief, twenty-minute sleep on Mars.",
+    "The three men who had been discussing Dr. Drever's son stood by the smoldering embers of a burnt out campfire.",
+    "Corriston had no way of knowing that on Earth, shoulder to shoulder with other schoolboys, Freddy had never thought of himself as particularly small."
+   ],
+   "mentions": [
+    "Corriston"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 1971,
+   "passages": [
+    "\"All right,\" Corriston said, a little of his raw-nerve exasperation returning.",
+    "But Corriston knew that it was a common enough occurrence, not to be in any way coincidental.",
+    "Corriston bent then, and gripped Stone firmly by the shoulders and shook him until a look of desperate pleading came into his eyes."
+   ],
+   "mentions": [
+    "Corriston",
+    "Dr. Drever",
+    "Freddy",
+    "Helen Ramsey",
+    "Henley",
+    "Stone"
    ]
   },
   {
@@ -228,6 +484,38 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 2775,
+   "passages": [
+    "Then he caught the name of Helen Ramsey and his mouth went dry and for an instant he couldn't seem to breathe.",
+    "It went on for so long that Corriston could not shake off a numbing sense of unreality.",
+    "There was a swaying and a creaking all about them, the slow, steady rumble of caterpillar treads, and Drever had almost to shout to make himself heard."
+   ],
+   "mentions": [
+    "Corriston",
+    "Dr. Drever",
+    "Freddy",
+    "Helen Ramsey",
+    "Henley",
+    "Stone"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 5167,
+   "passages": [
+    "With a quick pretense of anger Corriston jerked his arm free and looked the guard up and down.",
+    "He stood very quietly staring at Corriston, breathing heavily, a strange, withdrawn look in his eyes.",
+    "It didn't make any kind of sense, but when Corriston went down the wide central staircase he wasn't thinking about the colonists at all."
+   ],
+   "mentions": [
+    "Corriston",
+    "Freddy",
+    "Helen Ramsey",
+    "Henley",
+    "Stone"
    ]
   }
  ]

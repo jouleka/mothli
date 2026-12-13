@@ -1,9 +1,9 @@
 {
  "slug": "slighted-love",
  "rank": 301,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76413,
- "title": "Slighted Love : $b Or, At Her Heart's Expense",
+ "title": "Slighted Love: Or, At Her Heart's Expense",
  "author": "Alex. McVeigh Miller, Mrs.",
  "blurb": "\"Slighted love : or, At her heart's expense\" by Mrs. Alex. McVeigh Miller is a novel written in the late 19th century. It follows Italy Vale, a striking young woman determined to clear her mother’s name after her father’s murder, as she enters her wealthy kinsman’s New England home and confronts…",
  "genres": [
@@ -62,6 +62,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1744,
+   "passages": [
+    "“And you have not deserved that the winds of Fate should blow roughly upon you, my dearest one.”",
+    "“Oh, Italy, I, your mother, his cherished wife, was accused of my husband’s murder, and tried for my life!”",
+    "She roused herself from a fanciful retrospection, and asked for Francis Murray, the master of the house."
    ]
   },
   {
@@ -98,6 +104,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2234,
+   "passages": [
+    "They stood face to face, the pair, and just for a moment Italy’s eyes sank to the cool, blue-tiled floor, with its litter of white fur rugs.",
+    "To Francis Murray, the man who possessed such a peculiar interest for Italy, she was almost as much a stranger as on the first day she came.",
+    "“He is coming here, then?” she asked, without much interest in the subject, so dull are we when Fate knocks at our doors."
+   ],
+   "mentions": [
+    "Mr. Murray",
+    "Mrs. Vale",
+    "Ralph Allen"
    ]
   },
   {
@@ -113,6 +130,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2183,
+   "passages": [
+    "“Miss Vale, what motive was it that dominated you in your sleep, and sent you upon that fruitless quest?”",
+    "Had a yawning chasm opened at her very feet, Italy Vale could scarcely have been more startled and alarmed than she was at the bold accusation of Francis Murray.",
+    "Francis Murray remained some time where she had left him, with a very grave expression on his fair, handsome face."
+   ],
+   "mentions": [
+    "Francis Murray",
+    "Miss Vale",
+    "Mrs. Murray",
+    "Mrs. Vale"
    ]
   },
   {
@@ -140,6 +169,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2433,
+   "passages": [
+    "She had never known Mr. Gardner, but she felt she had a right to claim her mother’s friend as her own.",
+    "“You will wait here just one moment, while I bring Mr. Gardner from his study to welcome you,” Craig Severn said, disappearing.",
+    "Above it Italy saw gleaming a wild, white, anguished face, a woman’s face—one that she knew, one that she had seen only that forenoon, bright, insolent, smiling."
+   ],
+   "mentions": [
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Murray",
+    "Mrs. Murray",
+    "Ronald Vale"
    ]
   },
   {
@@ -197,6 +239,23 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3071,
+   "passages": [
+    "“I was beginning to love her,” said Alexie, unmindful of her sister’s frown.",
+    "Francis Murray, with all his years and experience, was stumbling blindly forward on a road that he called Duty.",
+    "He was tall, slender, elegant, and Italy looked up eagerly to meet her father’s dearest friend."
+   ],
+   "mentions": [
+    "Craig Severn",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Dunn",
+    "Mrs. Murray",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -226,6 +285,139 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2422,
+   "passages": [
+    "“Miss Vale, I hope you did not conceive an aversion for me the day you fainted so tragically at my feet,” said Percy Seabright.",
+    "She remembered suddenly what Emmett Harlow had once told her about Mrs. Dunn’s love for Percy Seabright.",
+    "Emmett Harlow was on the other side of her, and his expression of profound melancholy told the story of his disappointment without words."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Aunt Ione",
+    "Miss Vale",
+    "Mr. Murray",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3144,
+   "passages": [
+    "With gentle force he released Ralph, and, taking Italy into his own charge, turned toward the sail-boat that now approached near enough to throw a rope.",
+    "The excursion came to a premature end, for Italy had to be taken back at once to change her wet clothes.",
+    "She opened them again and looked at Mrs. Dunn, with her smiling face uplifted to her lover’s gaze."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Craig Severn",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Harlow",
+    "Mr. Murray",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Mrs. Murray",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2516,
+   "passages": [
+    "“I feel happy to-night, knowing that Percy does not love Italy,” she thought.",
+    "“I do not want to be unkind to Italy Vale,” she said.",
+    "Then he turned away, and Italy closed the door and turned up the light—her brain whirling."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Murray",
+    "Mrs. Dunn",
+    "Mrs. Murray",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3457,
+   "passages": [
+    "“I should fancy so,” she answered, in that quiet way she always had with Francis Murray.",
+    "Italy did not know how it happened, but she found Francis Murray by her side as she stood gazing delightedly at the full moon rising as if from a bed in the sea.",
+    "Some others of the party came up just then, and they all agreed that Ralph’s idea was the correct one, and that there was no cause for anxiety."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Murray",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1229,
+   "passages": [
+    "The young people fell in with his infectious gaiety and took his bright view of the situation, all but Ralph and Alexie.",
+    "He knew that the worst had happened, that the dory had been run into and destroyed by some monster steamer—but—where was Francis Murray?",
+    "Mrs. Dunn and Alys said nothing, but they wished in their hearts that Italy had perished and Francis Murray escaped."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Francis Murray",
+    "Miss Vale",
+    "Mrs. Dunn",
+    "Mrs. Murray",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1644,
+   "passages": [
+    "Mrs. Murray had been kind to her when she first came to Winthrop.",
+    "Mrs. Murray remained cold and unrelenting to the last, and returned no reply to the brief note of thanks and farewell that Italy sent to her by her maid.",
+    "She thought of the bereaved mother, alone and lonely in the splendid home at Winthrop, and her heart yearned over her."
+   ],
+   "mentions": [
+    "Alexie",
+    "Francis Murray",
+    "Mr. Murray",
+    "Mrs. Dunn",
+    "Mrs. Murray",
+    "Ronald Vale"
    ]
   },
   {
@@ -253,6 +445,64 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1865,
+   "passages": [
+    "As Italy crouched there, weeping in wild abandon, she heard a door open, lower down the hall, then footsteps coming along, accompanied by the crying of an infant.",
+    "She went away with the sleeping babe, and then Italy fell into a long sleep that lasted until she was aroused by the breakfast-bell.",
+    "“Miss Vale,” began Mrs. Severn, and Italy came back to the present with a dreadful start, and looked into the big, solemn black eyes opposite."
+   ],
+   "mentions": [
+    "Alexie",
+    "Craig Severn",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1648,
+   "passages": [
+    "Severn’s back was toward her, and in the dim light he looked so exactly like Percy Seabright, that she had no doubt of his identity with her lover.",
+    "Then she began to wonder what Mrs. Severn would think of her wild exit from the room.",
+    "“Ah, I thought you had a frightened look!” cried Mrs. Severn."
+   ],
+   "mentions": [
+    "Craig Severn",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mrs. Dunn",
+    "Mrs. Mays",
+    "Mrs. Severn",
+    "Percy Seabright",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2163,
+   "passages": [
+    "Mr. Seabright had been absent from Boston nearly six weeks, visiting a brother out West, he said, and Italy had not thought of him during his absence.",
+    "“So you will not forgive me?” he said regretfully; “and yet you have no call to take Mrs. Dunn’s part; she has always openly hated you.”",
+    "“Now that we are good friends again, let us return to the subject on which we were interrupted in August, and to resume which I came here this morning.”"
+   ],
+   "mentions": [
+    "Alexie",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Percy Seabright",
+    "Ronald Vale"
    ]
   },
   {
@@ -266,6 +516,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2998,
+   "passages": [
+    "Italy had made up her mind by the next day, and a brief note to Lawyer Gardner brought him quickly to her side.",
+    "“Those are the precise acts that were submitted to the jury,” Mr. Gardner answered.",
+    "“No living person, Miss Vale, for the only man who knew the name and the story is believed to be dead.”"
+   ],
+   "mentions": [
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Ronald Vale"
    ]
   },
   {
@@ -286,6 +551,65 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2220,
+   "passages": [
+    "Ralph Allen was painting their portraits, and they went together each morning for alternate sittings.",
+    "“Thank you,” she answered gratefully, and just then Ralph released his pretty model for that day, and the conversation became general.",
+    "Then one day there came shambling up the steps at The Lodge a rollicking-looking fellow in sailor garb, not too clean or tidy, and with a rough, hairy face, not too frank or honest in expression."
+   ],
+   "mentions": [
+    "Alexie",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mr. Seabright",
+    "Mrs. Murray",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2568,
+   "passages": [
+    "“Miss Vale,” said the kindly landlady, “there is a messenger-boy below from a law-office wishing to see you.”",
+    "The letter fell from Italy’s shaking hand, and she turned a face of wild despair upon the kindly landlady.",
+    "They had never looked on each other’s faces since the day when Mrs. Murray had forbidden Italy to go to the moonlight party."
+   ],
+   "mentions": [
+    "Emmett Harlow",
+    "Francis Murray",
+    "Isabel",
+    "Miss Audenreid",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mrs. Dunn",
+    "Mrs. Mays",
+    "Mrs. Murray",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1687,
+   "passages": [
+    "She sat like one turned to stone with her staring eyes fixed on that name—that name written with a trembling, dying hand, yet unmistakably the chirography of Francis Murray.",
+    "She rose from the bed unaided—she who just now felt too weak to raise her hands—she fell on her knees and clasped Italy Vale with adoring arms, lifting to her a face radiant with joy.",
+    "And I—I loved Mr. Murray, although I did not realize it until he was dead, as I feared."
+   ],
+   "mentions": [
+    "Francis Murray",
+    "Mr. Murray",
+    "Mrs. Murray",
+    "Mrs. Vale",
+    "Ronald Vale"
    ]
   },
   {
@@ -313,6 +637,22 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2718,
+   "passages": [
+    "She had never heard before of this mysterious persecution of Ronald Vale’s widow.",
+    "While journeying on the storied Rhine he met up with some American friends, a gay party, from whom he gleaned all the news from Boston, and heard for the first time of the supposed death of Francis Murray.",
+    "In October he found himself in a quaint little French town on the coast, and something quite startling happened."
+   ],
+   "mentions": [
+    "Alys Audenreid",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mr. Harlow",
+    "Mrs. Murray",
+    "Mrs. Vale",
+    "Ronald Vale"
    ]
   },
   {
@@ -333,6 +673,25 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1886,
+   "passages": [
+    "Mrs. Murray began to open her letters and Italy took up one of the morning papers, a leading daily.",
+    "They returned sadly enough to Winthrop, and waited eagerly for the next day’s paper with its promised vindication of their beloved one.",
+    "“I will do what I can, Italy,” he answered, and she thanked him with a burst of grateful tears."
+   ],
+   "mentions": [
+    "Alexie",
+    "Aunt Ione",
+    "Francis Murray",
+    "Isabel",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Murray",
+    "Mrs. Vale",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -346,6 +705,21 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1593,
+   "passages": [
+    "Alone in her room at night Italy Vale wrote long, long letters that were always blotted by her tears.",
+    "Mr. Murray decided that it was best to go without first writing to apprise his mother.",
+    "Francis Murray and Emmett Harlow looked at each other with pale faces and startled eyes."
+   ],
+   "mentions": [
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Murray",
+    "Mrs. Vale",
+    "Ronald Vale"
    ]
   },
   {
@@ -359,6 +733,25 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2281,
+   "passages": [
+    "Mrs. Vale was not yet forty, and looked much younger in spite of the trials she had borne.",
+    "Then Italy remembered suddenly that she had never heard Percy Seabright express one kindly feeling toward her mother.",
+    "He was in New York that night, and—he reached home—only in time for the funeral."
+   ],
+   "mentions": [
+    "Alexie",
+    "Aunt Ione",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mr. Seabright",
+    "Mrs. Murray",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -372,6 +765,30 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1569,
+   "passages": [
+    "Emmett had returned three weeks previous, and had made his first call ten days ago, so Italy was not surprised to see him.",
+    "With these rushing thoughts came the memory of the portrait of Percy Seabright that she had seen on the wall.",
+    "Even when the curtain rose, and the peerless Bernhardt came on the stage again, her glance would wander to him."
+   ],
+   "mentions": [
+    "Alexie",
+    "Aunt Ione",
+    "Craig Severn",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Isabel",
+    "Miss Vale",
+    "Mr. Harlow",
+    "Mr. Murray",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Mrs. Severn",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -385,6 +802,23 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1507,
+   "passages": [
+    "Professor Doepkin opened the door of the box, and paused, his heart throbbing in a fashion quite strange for a staid German devoted to scientific researches.",
+    "She turned her dark-blue eyes on him and replied to him very pleasantly, for somehow she had been favorably impressed at first sight with Professor Doepkin.",
+    "He turned the corner toward Mrs. Vale’s house, then suddenly he saw that the whole neighborhood was illuminated by a glare of light as bright as noonday."
+   ],
+   "mentions": [
+    "Emmett Harlow",
+    "Francis Murray",
+    "Miss Vale",
+    "Mr. Harlow",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -405,6 +839,26 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2345,
+   "passages": [
+    "The next day found Mrs. Vale and Italy tenderly cared for at the home of good Mrs. Mays.",
+    "The affair went on until Freda’s friends began to disapprove of it, and tried to break off the romantic, girlish intimacy.",
+    "“Mrs. Vale did not tell me any of these facts,” he said, with a sudden frown."
+   ],
+   "mentions": [
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mr. Seabright",
+    "Mrs. Dunn",
+    "Mrs. Mays",
+    "Mrs. Severn",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   },
   {
@@ -418,6 +872,18 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1808,
+   "passages": [
+    "They had decided that they did not care to cross the ocean in January, and a Southern town was decided on instead.",
+    "The bridal-party returned to Mrs. Dunn’s house for a short reception, and then traveling-dresses were donned and the carriages were driven away amid a shower of rice and good wishes.",
+    "In Boston she called herself a widow, and here she after a while became acquainted with Percy Seabright."
+   ],
+   "mentions": [
+    "Alexie",
+    "Mrs. Dunn",
+    "Percy Seabright",
+    "Ralph Allen"
    ]
   },
   {
@@ -431,6 +897,127 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2215,
+   "passages": [
+    "“Willingly,” replied Emmett, who knew much more than she supposed of the affair which was taking her to the lawyer.",
+    "Thus equipped, they entered the house when the door was opened to them at Mr. Gardner’s summons with the bell.",
+    "But the woman looked her vast surprise as Italy’s veiled figure rose up to follow."
+   ],
+   "mentions": [
+    "Alexie",
+    "Emmett Harlow",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Harlow",
+    "Mr. Seabright",
+    "Mr. Severn",
+    "Mrs. Dunn",
+    "Mrs. Gardner",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 3166,
+   "passages": [
+    "“Come, then,” she said abruptly, and, after returning a moment to her friends in the parlor, Italy followed her up-stairs to her own room.",
+    "In fact, a very beautiful young girl told me recently that she detested Mr. Seabright from the first minute she saw him, and that he made her think of a serpent.",
+    "Emmett Harlow and Mr. Gardner also flew to the rescue, while the maids left their task of wiping the blood from Mrs. Smith’s lips to shriek aloud in consternation."
+   ],
+   "mentions": [
+    "Alys Audenreid",
+    "Aunt Ione",
+    "Emmett Harlow",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Seabright",
+    "Mrs. Gardner",
+    "Mrs. Smith",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1094,
+   "passages": [
+    "It had been postponed that long on account of the serious illness of Mrs. Smith, who was expected to be one of the principal witnesses for the defense, as they had decided to set up insanity as their plea.",
+    "At that moment the door opened softly, and Emmett Harlow entered the parlor.",
+    "“No, Emmett, I was glad, for I can never love you except as a friend, and I thought she would make you a charming wife, she is so sweet and good and lovely.”"
+   ],
+   "mentions": [
+    "Emmett Harlow",
+    "Isabel",
+    "Mrs. Dunn",
+    "Mrs. Mays",
+    "Mrs. Smith",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2522,
+   "passages": [
+    "Mrs. Mays and the German professor kindly took her home, left her in Mrs. Severn’s care, and went back to the trial.",
+    "“Do you mean that you have changed, that Emmett has won you after all?” returned Mrs. Murray, in a reproachful undertone.",
+    "He came here to tell me; he is waiting now to identify you— you —Italy Vale!—as the girl whom I believe to be concerned in the killing of my husband."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Craig Severn",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Isabel",
+    "Miss Vale",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Dunn",
+    "Mrs. Mays",
+    "Mrs. Murray",
+    "Mrs. Severn",
+    "Mrs. Smith",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ronald Vale"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1771,
+   "passages": [
+    "It was no wonder that the sailor who had carried to Mrs. Murray the news of her son’s death could never be found.",
+    "Her humiliation at the hands of her beloved Percy had turned her love to hate, so she was rather glad than otherwise to learn of his disasters at home.",
+    "Professor Doepkin had been sitting very close to Mrs. Murray—perhaps by design—and he turned very quietly and took her in his arms."
+   ],
+   "mentions": [
+    "Doctor Loring",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Mr. Gardner",
+    "Mrs. Murray",
+    "Mrs. Seabright",
+    "Mrs. Smith",
+    "Mrs. Vale",
+    "Percy Seabright",
+    "Professor Doepkin",
+    "Ronald Vale"
    ]
   },
   {
@@ -444,6 +1031,27 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2380,
+   "passages": [
+    "The morning after the end of the famous trial Mrs. Murray came with her son to call on the Vales.",
+    "Certainly Emmett began to wear a happier look, and could meet Italy more cordially than of yore.",
+    "But Emmett told me lately you had rejected him again, and he was learning to care for Isabel."
+   ],
+   "mentions": [
+    "Alexie",
+    "Alys Audenreid",
+    "Emmett Harlow",
+    "Francis Murray",
+    "Isabel",
+    "Mr. Gardner",
+    "Mr. Murray",
+    "Mrs. Murray",
+    "Mrs. Severn",
+    "Mrs. Vale",
+    "Professor Doepkin",
+    "Ralph Allen",
+    "Ronald Vale"
    ]
   }
  ]

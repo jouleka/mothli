@@ -1,7 +1,7 @@
 {
  "slug": "we",
  "rank": 267,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 61963,
  "title": "We",
  "author": "Evgenii Ivanovich Zamiatin",
@@ -37,6 +37,27 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 515,
+   "passages": [
+    "The great historic hour is near, when the first Integral will rise into the limitless space of the universe.",
+    "For the United State is a straight line, a great, divine, precise, wise line, the wisest of lines!"
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 1714,
+   "passages": [
+    "From behind the Green Wall from some unknown plains the wind brings to us the yellow honeyed pollen of flowers.",
+    "As always the big Musical Tower was playing with all its pipes, the March of the United State.",
+    "At the end of the avenue the big bell of the Accumulating Tower resounded seventeen."
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter 3",
    "people": [
@@ -47,6 +68,79 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1500,
+   "passages": [
+    "Involuntarily I am reminded of the thing which was called by the ancients, “Sainted Image,” and I feel a desire to compose verses, or prayers which are the same.",
+    "Oh, why am not I a poet, so as to be able properly to glorify the Tables, the heart and pulse of the United State!",
+    "Further, is it not absurd that their State (they called it State!) left sexual life absolutely without control?"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1245,
+   "passages": [
+    "We stood up, sang the Hymn of the United State, and our clever phono-lecturer appeared on the platform with a sparkling golden megaphone.",
+    "This black box,” (a curtain parted on the platform, and we saw an ancient instrument) “this box they called the ‘Royal Grand.",
+    "The beautiful texture of the spectrum of planets, dissected by Frauenhofer lines ... what magnificent, what perfect regularity!"
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 958,
+   "passages": [
+    "But for you they are perhaps more mysterious and hard to understand than the binom of Newton.",
+    "What sense would the innumerable sacrifices of the Two Hundred Years’ War have for us if a reason were left in our life for jealousy?",
+    "Some of them wrote for contemporaries, some for the future generations but none of them ever wrote for their ancestors, or beings like their primitive, distant ancestors."
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1972,
+   "passages": [
+    "Already we saw in the distance the hazy green spots on the other side of the Wall.",
+    "She opened a heavy, squeaking, opaque door and we found ourselves in a sombre disorderly space (they called it an “apartment”).",
+    "From a shelf on the wall there looked straight into my face, somewhat smiling, a snub-nosed, asymmetrical physiognomy of one of the ancient poets; I think it was Pushkin."
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1766,
+   "passages": [
+    "Suddenly it lifted the brass eyelids and sap began to flow from it, from Buddha.",
+    "“I went yesterday to the Ancient House ...” my voice was strange, husky, flat,—I tried to cough.",
+    "And I went to the Botanical Garden and brought you a branch of lily-of-the-valley...."
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 1672,
+   "passages": [
+    "Today, for instance, at exactly sixteen-ten I stood before the glittering Glass Wall.",
+    "In R-’s room everything seems like mine; the Tables, the glass of the chairs, the table, the closet, the bed.",
+    "“Fortunately the antediluvian time of those Shakespeares and Dostoyevskis (or what were their names?) is past,” I said in a voice deliberately loud."
    ]
   },
   {
@@ -60,6 +154,87 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1248,
+   "passages": [
+    "Their god did not invent anything cleverer than sacrificing oneself, nobody knows what for; we bring to our god, The United State, a quiet, rational, carefully thought-out sacrifice.",
+    "They told about an unheard-of crime, about sacrilegious poems in which the Well-Doer was called....",
+    "Heavy, stony like fate, the Well-Doer went around the machine, put his enormous hand on the lever...."
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 2605,
+   "passages": [
+    "Downstairs in the hall the controller sat at a small table, constantly looking at her watch and recording the Numbers who were leaving.",
+    "Like lightning there came to memory what I saw yesterday: the stony hand of the Well-Doer, the unbearable blade of the electric ray; there on the Cube, the head thrown backward, the stretched-out body!",
+    "You would never think of going to the Bureau and reporting that I drink liqueurs and smoke."
+   ],
+   "mentions": [
+    "Guardians",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 1565,
+   "passages": [
+    "The ancients “knew” that the greatest, bored skeptic—their God, lived there.",
+    "We returned to the simple-mindedness and innocence of Adam and Eve.",
+    "At the door he turned around like a little black ball, came back to the table and put a book upon it."
+   ],
+   "mentions": [
+    "Guardians",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 1263,
+   "passages": [
+    "America existed before Columbus for ages, but only Columbus found it.",
+    "At that moment again I felt (first near the back of my head, then on my left ear) the warm, tender breath of the Guardian-Angel.",
+    "Now poetry is no longer the unpardonable whistling of nightingales but a State Service!"
+   ],
+   "mentions": [
+    "Guardians",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 1788,
+   "passages": [
+    "Every fibre of my nervous system told me this, every hair on my head, every painfully sweet heartbeat.",
+    "Formerly I knew everything was revolving around the Sun.",
+    "Blue and saffron-yellow lights, dark green morocco leather, the golden smile of Buddha, a wide mahogany bed, a glimmer of mirrors...."
+   ],
+   "mentions": [
+    "Number"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 897,
+   "passages": [
+    "In the room to the left the curtains were lowered, and in the room to the right my neighbor was sitting over a book.",
+    "Penetrated by the cold and torpid, I went out into the hall."
+   ],
+   "mentions": [
+    "Guardians"
    ]
   },
   {
@@ -73,6 +248,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1515,
+   "passages": [
+    "They took him to the Operation Department.",
+    "The body of the Integral is almost ready; it is an exquisite, oblong ellipsoid, made of our glass, which is everlasting like gold and flexible like steel.",
+    "It was the Second Builder yelling directly into my ear; he must have been yelling that way for quite a while."
    ]
   },
   {
@@ -86,6 +267,60 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2122,
+   "passages": [
+    "Since that time I have seen her only once, during the hour for the Walk, two, three, four days ago, I do not remember exactly.",
+    "Suddenly I heard the silence; suddenly I heard the Musical Tower silenced, and I understood!",
+    "It would be invaluable to the United State; it might help us to prevent an epidemic."
+   ],
+   "mentions": [
+    "Guardians",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 2147,
+   "passages": [
+    "Soon I reached the road running along the Green Wall.",
+    "Like a wind something red passed my eyes, something green, and the yellow Buddha.",
+    "For a moment I thought of the underground caves where they say many tried to save themselves during the Two Hundred Years’ War."
+   ],
+   "mentions": [
+    "Integral"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 2092,
+   "passages": [
+    "And automatically then, keeping time, I went downstairs and put my name down in the book for the outgoing Numbers,—as everyone did.",
+    "We are brought up by the United State; consequently we have reached the highest summits attainable by man.",
+    "She took a letter from the heaps of envelopes covered with pink dust and handed it to me."
+   ],
+   "mentions": [
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1985,
+   "passages": [
+    "At the time of the first explosion about a dozen loafing Numbers from the docks stood near the main tube—and nothing was left of them save a few crumbs and a little soot.",
+    "It was a woman’s voice and I seemed to have a vision of the woman: a little hook-like old woman, like the one of the Ancient House.",
+    "When I came into my room and turned on the light, I could not believe my eyes!"
+   ],
+   "mentions": [
+    "Integral",
+    "Number",
+    "Well-Doer"
    ]
   },
   {
@@ -99,6 +334,297 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1033,
+   "passages": [
+    "And if there in the Operation Department she should give my name,—I do not care.",
+    "We on the other hand (Glory to the Well-Doer!), we are adults and we have no need of toys.",
+    "You Uranians, morose and as black as the ancient Spaniards, who were wise in knowing so well how to burn at the stake, you are silent; I think you agree with me."
+   ],
+   "mentions": [
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 1880,
+   "passages": [
+    "Thus, guided by what seems to me simply my duty as an author, I took an aero today at sixteen o’clock and went to the Ancient House.",
+    "The Same Evening I took up my pen just now in order to write upon these pages a few thoughts which, it seems to me, will prove useful for you, my readers.",
+    "She glanced around and said in a very low voice: “Have you heard, they say that on the Day of Unanimity—” I sprang to my feet."
+   ],
+   "mentions": [
+    "Guardians",
+    "Venerians"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 1255,
+   "passages": [
+    "It was just as weird and unnatural when everything became confused and our regular walk which is prescribed by the Tables, suddenly came to an end.",
+    "She was no Number any longer; she was only a human being and she existed for us only as a substantiation of the insult which she cast upon the United State.",
+    "They knew that resignation is virtue, and pride—a vice; that “We” is from God, “I” from the devil."
+   ],
+   "mentions": [
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 1428,
+   "passages": [
+    "U- took the pink stub from me while the blue, aromatic moon, hanging from an unseen branch, shone through the glass of the wall and over the head of U-.",
+    "In absurd, confused, overflowing words I attempted to tell her that I was a crystal and that there was a door in me, and that I felt how happy the armchair was.",
+    "And for some reason those cawing birds over the Green Wall came to my mind."
+   ],
+   "mentions": [
+    "Integral",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 1256,
+   "passages": [
+    "Let me tell you about the Day of Unanimity, about that Great Day.",
+    "Tomorrow we shall again hand over to our Well-Doer the keys to the impregnable fortress of our happiness.",
+    "All that I wrote about Unanimity is of no value; it is not what I want; I have a desire to cross it out, to tear it to pieces and throw it away."
+   ],
+   "mentions": [
+    "Guardians",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 2214,
+   "passages": [
+    "The brassy Hymn came to silence; all sat down.",
+    "But now, to my horror again I heard a rustle; light as a sigh, yet it was more distinct even than the brass tube of the Hymn.",
+    "Is it possible that the strong, salutary, centuries-old walls of the United State have fallen?"
+   ],
+   "mentions": [
+    "Guardians",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 1229,
+   "passages": [
+    "The same Well-Doer who so often proved his unshakeable wisdom, was unanimously re-elected for the forty-eighth time.",
+    "In the passage to the underground railway, under our feet on the clean glass of the steps again a white sheet: Mephi .",
+    "To my left another Number was reading a paper, his eyes fixed always on the same line; the paper perceptibly trembled in his hands."
+   ],
+   "mentions": [
+    "Guardians",
+    "Integral",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 2028,
+   "passages": [
+    "For a second I was my former self, horrified at the thought that the door might open.",
+    "And you know also that the day has come for us to destroy that Wall and all other walls, so that the green wind may blow all over the earth, from end to end.",
+    "How could it ever enter the heads of those within the Wall that we are here?"
+   ],
+   "mentions": [
+    "Integral",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 2562,
+   "passages": [
+    "For you must understand that no one has ever gone beyond the Green Wall since the Two Hundred Years’ War, as I already have told you.",
+    "At first, I remember, she told me about the Two Hundred Years’ War.",
+    "The same evening I learned that they led away three Numbers, although nobody speaks out loud about that, or about anything that happened."
+   ],
+   "mentions": [
+    "Guardians",
+    "Integral",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 920,
+   "passages": [
+    "There are thin, incomprehensible, almost invisible threads in the air; every autumn they are brought here from beyond the Wall.",
+    "To the left the cloudy green glass of the Wall."
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 1137,
+   "passages": [
+    "The Integral in our hands will be a tool that will help to put an end to everything at once without pain....",
+    "They did one wrong thing, however; later they began to believe that they were the last number , a number that does not exist in nature.",
+    "Somewhere behind me I heard the chattering of birds beyond the Wall."
+   ],
+   "mentions": [
+    "Integral",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 2220,
+   "passages": [
+    "This is approximately what I felt, when I read the State Journal this morning.",
+    "If only he knew that but for the Operation tomorrow at twelve he would be locked-up in a glass cage, would be tossing about, trying to climb the walls!",
+    "She smoothed out the grayish-blue fold of the unif that fell between her knees, swiftly pasted her smiles all over me and went out."
+   ],
+   "mentions": [
+    "Guardians",
+    "Integral",
+    "Number",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 2011,
+   "passages": [
+    "The peak of the Tower reached into the very clouds;—dull, blue, groaning in a subdued way, sucking electricity from the clouds.",
+    "Like a little bundle she crumpled below me on the cold door-step, and I stood over her, stroking her head, her face,—my hands were wet.",
+    "He, for instance, is trying to assure me that he himself saw a naked man covered with hair near the Ancient House...."
+   ],
+   "mentions": [
+    "Integral"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "Then for a minute or two I stood and waited for some miracle to happen; perhaps the telephone would ring, perhaps she would say that...."
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 2619,
+   "passages": [
+    "If only I actually had found myself with her in some place beyond the Wall, among beasts showing their yellow tusks; if only I actually had never returned here!",
+    "For some reason a thought passed through my head: it would be better if all this took place not here but somewhere below, nearer to earth.",
+    "The machine-heart of the Integral stopped; we were falling; my heart could not catch up and would remain behind and rise higher and higher into my throat...."
+   ],
+   "mentions": [
+    "Guardians",
+    "Integral",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 1940,
+   "passages": [
+    "And I am busy with the same thought, always the same thought in my riveted circle: to kill U-.",
+    "The tentacles suddenly let me go; I threw myself towards the place she was speaking from; but at that very moment everything was brought to confusion.",
+    "Evidently she felt and understood what was coming for she rushed to the door."
+   ],
+   "mentions": [
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 1322,
+   "passages": [
+    "When I came to, I found myself standing before Him; I feared to raise my eyes,—I saw only His enormous cast-iron hands upon His knees.",
+    "True, they were hissed by the dark crowd but for that the author of the tragedy, God, should have remunerated them the more liberally, should he not?",
+    "A Socrates-like, bald-headed man was sitting before me; and small drops of sweat dotted the bald surface of his cranium."
+   ],
+   "mentions": [
+    "Integral",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 1219,
+   "passages": [
+    "And the disorderly fragments of the Machine which was once perfect and great, fell down in all directions,—down the elevators, down the stairs....",
+    "Through the glass of the walls in quite a few houses (this cut into my mind) I saw male and female Numbers in shameless embraces—without curtains lowered, without pink checks, in the middle of the day!...",
+    "The old man turned around, waved his hand in despair and stumbled farther away...."
+   ],
+   "mentions": [
+    "Guardians",
+    "Number"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 821,
+   "passages": [
+    "Those ten or fifteen minutes are already behind me, cruelly twisted into a very firm spring.",
+    "Only for some reason, what I don’t know—(no, it is not true, I know the reason) I was silent about one thing: His assertion at the end that they needed me only in order...."
+   ],
+   "mentions": [
+    "Integral",
+    "Well-Doer"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 1699,
+   "passages": [
+    "All this was like the last crystal of salt thrown into a saturated solution; quickly, needle-like crystals began to appear, to grow more substantial and solid.",
+    "But they were not pink as usual; they were purplish red; his Adam’s apple was tossing about as though ready to tear the covering....",
+    "For example, you enumerated everything you saw beyond the Wall but you failed to mention one thing."
+   ],
+   "mentions": [
+    "Guardians",
+    "Well-Doer"
    ]
   }
  ]

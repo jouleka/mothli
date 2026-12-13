@@ -1,7 +1,7 @@
 {
  "slug": "household-tales-by-brothers-grimm",
  "rank": 206,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 5314,
  "title": "Household Tales by Brothers Grimm",
  "author": "Jacob Grimm, Wilhelm Grimm",
@@ -45,6 +45,28 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1416,
+   "passages": [
+    "The King’s daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen.",
+    "The King’s daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed.",
+    "And when they had driven a part of the way the King’s son heard a cracking behind him as if something had broken."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 981,
+   "passages": [
+    "“What does it signify,” said the cat, “it is no worse than Crumb-stealer, as your god-children are called.”",
+    "“Nothing ever seems so good as what one keeps to oneself,” said she, and was quite satisfied with her day’s work.",
+    "“When everything is eaten up one has some peace,” said she to herself, and well filled and fat she did not return home till night."
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter 3",
    "people": [
@@ -57,6 +79,34 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1903,
+   "passages": [
+    "The wood-cutter obeyed, brought his child, and gave her to the Virgin Mary, who took her up to heaven with her.",
+    "Then said the Virgin Mary, “Thou hast not obeyed me, and besides that thou hast lied, thou art no longer worthy to be in heaven.”",
+    "Next morning when the child was not to be found, it was whispered among the people that the Queen was a man-eater, and had killed her own child."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 3814,
+   "passages": [
+    "The father sighed, and answered him “thou shalt soon learn what it is to shudder, but thou wilt not earn thy bread by that.”",
+    "Then the youth went next morning to the King and said if he were allowed he would watch three nights in the haunted castle.",
+    "Next morning the King came to inquire after him."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 1115,
+   "passages": [
+    "Then the wolf went away to a shopkeeper and bought himself a great lump of chalk, ate this and made his voice soft with it.",
+    "But the wolf found them all, and used no great ceremony; one after the other he swallowed them down his throat.",
+    "She took the kid out, and it told her that the wolf had come and had eaten all the others."
    ]
   },
   {
@@ -70,6 +120,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3131,
+   "passages": [
+    "Faithful John was his favourite servant, and was so called, because he had for his whole life long been so true to him.",
+    "When the princess of the Golden Dwelling heard that, she was comforted, and her heart was inclined unto him, so that she willingly consented to be his wife.",
+    "But the young King said, “Who knows what good he may have done, leave him alone, he is my most faithful John.”"
    ]
   },
   {
@@ -90,6 +146,23 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 1713,
+   "passages": [
+    "And he took his money out of his pocket and counted out the seven thalers, always reckoning four and twenty groschen to a thaler.",
+    "He was led before the King, who sat there with his daughter, and asked him what injury he had suffered.",
+    "When the King heard of the peasant’s words he fell into a passion, and commanded the Jew to go and bring the offender to him."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 1066,
+   "passages": [
+    "Then he took his fiddle from his back, and played so that it echoed through the trees.",
+    "“Little fox,” said he, “now reach me thy right paw” and he tied it to the right bough.",
+    "The wolf drew down the little tree, bit the cord in two, and freed the fox, who went with him to take revenge on the musician."
    ]
   },
   {
@@ -103,6 +176,33 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1979,
+   "passages": [
+    "When eleven days had passed and the turn came to Benjamin, he saw that a flag was being raised.",
+    "Then said he, “Our sister is here,” and he lifted up the tub, and the King’s daughter came forth in her royal garments with the golden star on her forehead, and she was beautiful, delicate and fair.",
+    "And now as she dared to open her mouth and speak, she told the King why she had been dumb, and had never laughed."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 817,
+   "passages": [
+    "Then they went away to the hill, and on it was a bright day they stayed till evening.",
+    "After this he went into the kitchen and wanted to light a pipe, but when he came to the hearth the egg-shell darted into his eyes."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2426,
+   "passages": [
+    "But it happened that the King of the country held a great hunt in the forest.",
+    "When the King and his huntsmen again saw the young roebuck with the golden collar, they all chased him, but he was too quick and nimble for them.",
+    "She gave her too the shape and the look of the Queen, only she could not make good the lost eye."
    ]
   },
   {
@@ -123,6 +223,33 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1435,
+   "passages": [
+    "At length the woman hoped that God was about to grant her desire.",
+    "After a year or two, it came to pass that the King’s son rode through the forest and went by the tower.",
+    "And she was so pitiless that she took poor Rapunzel into a desert where she had to live in great grief and misery."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 2043,
+   "passages": [
+    "The girls were acquainted with each other, and went out walking together, and afterwards came to the woman in her house.",
+    "Then the maiden was obedient, and put on the paper frock, and went out with the basket.",
+    "She was obedient, went thither and cut a hole in the ice; and while she was in the midst of her cutting, a splendid carriage came driving up, in which sat the King."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 911,
+   "passages": [
+    "The mother was heartily satisfied with this, and the Queen took the girl with her.",
+    "The girl concealed the three spinners from the Queen, and showed her whenever she came the great quantity of spun thread, until the latter could not praise her enough."
    ]
   },
   {
@@ -143,6 +270,44 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2950,
+   "passages": [
+    "Then he went back and said to Grethel, “Be comforted, dear little sister, and sleep in peace, God will not forsake us,” and he lay down again in his bed.",
+    "Nevertheless he comforted his little sister, and said, “Do not cry, Grethel, go to sleep quietly, the good God will help us.”",
+    "Then Grethel gave her a push that drove her far into it, and shut the iron door, and fastened the bolt."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1441,
+   "passages": [
+    "At this time the King of a mighty empire was at war, and the youth took service with him, and with him went out to fight.",
+    "The King had placed sentries at all the gates, and it was not possible to avoid his fate.",
+    "The King came down himself and opened the door, and there he found both strong and well, and rejoiced with them that now all sorrow was over."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1605,
+   "passages": [
+    "It was covered, however, and even the servant did not know what was in it, neither did anyone know, for the King never took off the cover to eat of it until he was quite alone.",
+    "So he cut off her head, and as she was being dressed for the spit, the Queen’s ring was found inside her.",
+    "Full of joy he took it to the King, and expected that he would grant him the promised reward."
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 512,
+   "passages": [
+    "Soon, however, they came to a little brook, and as there was no bridge or foot-plank, they did not know how they were to get over it.",
+    "But when she had reached the middle, and heard the water rushing beneath her, she was, after all, afraid, and stood still, and ventured no farther."
    ]
   },
   {
@@ -163,6 +328,54 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 3067,
+   "passages": [
+    "There was once on a time a Fisherman who lived with his wife in a miserable hovel close by the sea, and every day he went out fishing.",
+    "“Well, what does she want, then?” said the Flounder."
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 3350,
+   "passages": [
+    "The flies, however, who understood no German, would not be turned away, but came back again in ever-increasing companies.",
+    "The counsel pleased the King, and he sent one of his courtiers to the little tailor to offer him military service when he awoke.",
+    "The hero, however went to the King, who was now, whether he liked it or not, obliged to keep his promise, and gave him his daughter and the half of his kingdom."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 2634,
+   "passages": [
+    "And as on that account she always looked dusty and dirty, they called her Cinderella.",
+    "On this she turned her back on Cinderella, and hurried away with her two proud daughters.",
+    "The King’s son danced with her only, and if any one invited her to dance, he said, “She is my partner.”"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 1150,
+   "passages": [
+    "There was once a King’s son who was seized with a desire to travel about the world, and took no one with him but a faithful servant.",
+    "But the King’s son said she might keep everything, he would have none of it, and rode onwards with his servant.",
+    "Next morning, the King’s daughter announced that she had guessed the riddle, and sent for the twelve judges and expounded it before them."
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 637,
+   "passages": [
+    "One day, therefore, the bird met with another bird, on the way, to whom it related its excellent circumstances and boasted of them.",
+    "Not far off, however, it met a dog on the road who had fallen on the poor sausage as lawful booty, and had seized and swallowed it."
    ]
   },
   {
@@ -176,6 +389,22 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1197,
+   "passages": [
+    "But she was much fonder of the ugly and idle one, because she was her own daughter; and the other, who was a step-daughter, was obliged to do all the work, and be the Cinderella of the house.",
+    "“You shall have that because you have been so industrious,” said Mother Holle, and at the same time she gave her back the shuttle which she had let fall into the well.",
+    "When she came to Mother Holle’s house she was not afraid, for she had already heard of her big teeth, and she hired herself to her immediately."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 948,
+   "passages": [
+    "The parents now dared keep the secret no longer, but said that what had befallen her brothers was the will of Heaven, and that her birth had only been the innocent cause.",
+    "The maiden took the drumstick, wrapped it carefully in a cloth, and went onwards again until she came to the Glass mountain."
    ]
   },
   {
@@ -189,6 +418,54 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 1386,
+   "passages": [
+    "Once she gave her a little cap of red velvet, which suited her so well that she would never wear anything else; so she was always called “Little Red-Cap.”",
+    "“Lift the latch,” called out the grandmother, “I am too weak, and cannot get up.”",
+    "And scarcely had the wolf said this, than with one bound he was out of bed and swallowed up Red-Cap."
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 1267,
+   "passages": [
+    "Then his master began to consider how he might best save his keep; but the donkey, seeing that no good wind was blowing, ran away and set out on the road to Bremen.",
+    "They could not, however, reach the city of Bremen in one day, and in the evening they came to a forest where they meant to pass the night.",
+    "After this the robbers did not trust themselves in the house again; but it suited the four musicians of Bremen so well that they did not care to leave it any more."
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 742,
+   "passages": [
+    "At last the King gave notice that whosoever should capture or kill the wild boar should have his only daughter to wife.",
+    "He buried him beneath the bridge, took the boar, and carried it to the King, pretending that he had killed it; whereupon he obtained the King’s daughter in marriage."
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 2547,
+   "passages": [
+    "And it floated to within two miles of the King’s chief city, where there was a mill, and it came to a stand-still at the mill-dam.",
+    "But the luck-child answered, “I will fetch the golden hairs, I am not afraid of the Devil;” thereupon he took leave of them and began his journey.",
+    "“Can I too fetch some of it?” said the King; and he was quite eager about it."
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 461,
+   "passages": [
+    "“The little louse has burnt herself, The little flea is weeping, The little door is creaking.”",
+    "“The little louse has burnt herself, The little flea is weeping, The little door is creaking, The little broom is sweeping, The little cart is running.”"
    ]
   },
   {
@@ -202,6 +479,15 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 2337,
+   "passages": [
+    "When therefore the time was over, and the day came when the Evil-one was to fetch her, she washed herself clean, and made a circle round herself with chalk.",
+    "When it grew dark the King came into the garden and brought a priest with him, who was to speak to the spirit.",
+    "At last the King came home again from the war, and his first wish was to see his wife and the child."
+   ],
+   "mentions": [
+    "Lord King"
    ]
   },
   {
@@ -215,6 +501,25 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 896,
+   "passages": [
+    "Hans takes the needle, sticks it into a hay-cart, and follows the cart home.",
+    "Grethel presents Hans with a piece of bacon.",
+    "Hans went into the stable, cut out all the calves’ and sheep’s eyes, and threw them in Grethel’s face."
+   ],
+   "mentions": [
+    "Grethel"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 950,
+   "passages": [
+    "An aged count once lived in Switzerland, who had an only son, but he was stupid, and could learn nothing.",
+    "After some time he took it into his head that he would travel to Rome."
    ]
   },
   {
@@ -230,6 +535,15 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1335,
+   "passages": [
+    "At length a man came from a distance and wooed her, who was called Hans; but he stipulated that Clever Elsie should be really wise.",
+    "Then said the maid, “What a clever Elsie we have!” and sat down beside her and began loudly to weep over the misfortune.",
+    "After Hans had gone away, she cooked herself some good broth and took it into the field with her."
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -245,6 +559,11 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 779,
+   "passages": [
+    "The Lord had commanded him to let no one in during his absence, so Peter stood by the door and kept watch.",
+    "Then the Lord had the tailor brought before him, and asked him if he had taken away the stool, and where he had put it?"
    ]
   },
   {
@@ -258,6 +577,12 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 3826,
+   "passages": [
+    "Once the eldest took her to the churchyard, where the finest herbs were to be found, and let her eat and run about there.",
+    "Next morning, the joiner paid for his bed, took up his table, never thinking that he had got a false one, and went his way.",
+    "As soon as they were assembled, the miller bade them make way, spread out his cloth, and brought the ass into the room."
    ]
   },
   {
@@ -271,6 +596,12 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 2218,
+   "passages": [
+    "Then said they, “It is as we wished it to be, and it shall be our dear child;” and because of its size, they called it Thumbling.",
+    "They stood still listening, and Thumbling spoke again, and said, “Take me with you, and I’ll help you.”",
+    "Said the father, full of joy, “Thank God, our dear child has found us again,” and bade the woman take away her scythe, that Thumbling might not be hurt with it."
    ]
   },
   {
@@ -312,6 +643,33 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 793,
+   "passages": [
+    "Mrs. Fox went up to her room, shut herself in, and her maid, Miss Cat, sat by the fire, and did the cooking.",
+    "When old Mr. Fox was dead, the wolf came as a wooer, and knocked at the door, and the cat who was servant to Mrs. Fox, opened it for him."
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 1176,
+   "passages": [
+    "So in the evening, he cut out the shoes which he wished to begin to make the next morning, and as he had a good conscience, he lay down quietly in his bed, commended himself to God, and fell asleep.",
+    "“Now we are boys so fine to see, Why should we longer cobblers be?”",
+    "The girl stood as godmother, and then wanted to go home again, but the little elves urgently entreated her to stay three days with them."
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 1388,
+   "passages": [
+    "When Sunday came, and the maiden had to set out on her way, she became very uneasy, she herself knew not exactly why, and to mark her way she filled both her pockets full of peas and lentils.",
+    "At last she came to the the cellar, and there sat an extremely aged woman, whose head shook constantly.",
+    "When the day came when the wedding was to be celebrated, the bridegroom appeared, and the Miller had invited all his relations and friends."
    ]
   },
   {
@@ -325,6 +683,20 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 394,
+   "passages": [
+    "When, however, they reached the house of Herr Korbes, Herr Korbes was not there."
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 629,
+   "passages": [
+    "He knew not what to do, and, in his perplexity, he lay down and fell asleep.",
+    "On the fourth flight, he saw fishes on the fire, which frizzled in the pans and baked themselves."
    ]
   },
   {
@@ -338,6 +710,10 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 304,
+   "passages": [
+    "But the maiden did not let herself be turned aside by her parent’s prohibition, and still went to Frau Trude."
    ]
   },
   {
@@ -351,6 +727,12 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 1227,
+   "passages": [
+    "He turned therefore away from the Lord, and went farther.",
+    "But when he came to the bed, Death was standing by the feet of the sick man, and the herb did not grow which could save him.",
+    "Immediately the physician fell on the ground, and now he himself was in the hands of Death."
    ]
   },
   {
@@ -364,6 +746,27 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 1618,
+   "passages": [
+    "The little tailor journeyed on and came to a great forest, and there he fell in with a band of robbers who had a design to steal the King’s treasure.",
+    "When the little tailor was in the full swing of his work, he heard the King coming to inspect his treasure-chamber, and crept hastily into a hiding-place.",
+    "“In the black one,” answered Thumbling, but the master did not understand what that meant, and went out."
+   ],
+   "mentions": [
+    "Mr. Fox",
+    "Thumbling"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 1407,
+   "passages": [
+    "There was once a wizard who used to take the form of a poor man, and went to houses and begged, and caught pretty girls.",
+    "It was not long before the man came back from his journey, and the first things which he asked for were the key and the egg.",
+    "“From cellar to garret she’s swept all clean, And now from the window she’s peeping, I ween.”"
    ]
   },
   {
@@ -377,6 +780,12 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 3079,
+   "passages": [
+    "Then the little boy came in at the door, and the Devil made her say to him kindly, “My son, wilt thou have an apple?” and she looked wickedly at him.",
+    "Then the juniper-tree began to stir itself, and the branches parted asunder, and moved together again, just as if some one was rejoicing and clapping his hands.",
+    "“Ah,” said Marlinchen, “I too will go out and see if the bird will give me anything,” and she went out."
    ]
   },
   {
@@ -390,6 +799,36 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 867,
+   "passages": [
+    "One day the farmer was standing with his wife before the house-door, and said, “To-morrow I intend to shoot Old Sultan, he is no longer of any use.”",
+    "But the farmer, to whom the faithful Sultan had told the wolf’s plan, caught him and dressed his hide soundly with the flail."
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 1991,
+   "passages": [
+    "After he had taken the maiden up on his horse, the old woman showed him the way, and the King reached his royal palace again, where the wedding was celebrated.",
+    "Next day the King went to visit his children, but he found no one but the little girl.",
+    "The huntsmen, however, did not let themselves be turned aside by that, but climbed the tree and fetched the maiden down and led her before the King."
+   ],
+   "mentions": [
+    "Lord King"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 1320,
+   "passages": [
+    "What the frog had said came true, and the Queen had a little girl who was so pretty that the King could not contain himself for joy, and ordered a great feast.",
+    "And this sleep extended over the whole palace; the King and Queen who had just come home, and had entered the great hall, began to go to sleep, and the whole of the court with them.",
+    "He went on farther, and in the great hall he saw the whole of the court lying asleep, and up by the throne lay the King and Queen."
    ]
   },
   {
@@ -410,6 +849,12 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 959,
+   "passages": [
+    "The one, however, which he had found on a tree was called Fundevogel, because a bird had carried it away.",
+    "When the water in the kettle was boiling, the cook went into the bed-room to fetch Fundevogel and throw him into it.",
+    "So when the three servants came, nothing was there but a church, with a chandelier in it."
    ]
   },
   {
@@ -423,6 +868,12 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 1644,
+   "passages": [
+    "Then the King’s daughter was led through the ranks, but to every one she had some objection to make; one was too fat, “The wine-cask,” she said.",
+    "But the King’s daughter knew nothing about lighting fires or cooking, and the beggar-man had to lend a hand himself to get anything fairly done.",
+    "It happened that the wedding of the King’s eldest son was to be celebrated, so the poor woman went up and placed herself by the door of the hall to look on."
    ]
   },
   {
@@ -436,6 +887,26 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 3105,
+   "passages": [
+    "From that hour, whenever she looked at Snow-white, her heart heaved in her breast, she hated the girl so much.",
+    "When it was morning little Snow-white awoke, and was frightened when she saw the seven dwarfs.",
+    "The dwarfs, when they came home in the evening, found Snow-white lying upon the ground; she breathed no longer and was dead."
+   ],
+   "mentions": [
+    "Lady Queen"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 2332,
+   "passages": [
+    "They therefore set out, and had already walked over many a long road and many a blade of grass, but had not yet met with good luck.",
+    "When he had walked a while, he wished to make a trial of the magical powers of his knapsack and tapped it.",
+    "The King said, “This vagabond is not brought to order yet,” and next day sent a still larger troop against him, but they could do even less."
    ]
   },
   {
@@ -456,6 +927,12 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 1086,
+   "passages": [
+    "By daybreak the King was already there, and when he saw the gold he was astonished and delighted, but his heart became only more greedy.",
+    "And when the King came in the morning, and found all as he had wished, he took her in marriage, and the pretty miller’s daughter became a Queen.",
+    "“Perhaps your name is Shortribs, or Sheepshanks, or Laceleg?” but he always answered, “That is not my name.”"
    ]
   },
   {
@@ -469,6 +946,12 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 1482,
+   "passages": [
+    "When she had gone away, the girl got up and went to her sweetheart, who was called Roland, and knocked at his door.",
+    "On this the girl and her sweetheart Roland resumed their natural shapes again, and they walked on the whole night until daybreak.",
+    "Then the faithful maiden held her wedding with her sweetheart Roland, and grief came to an end and joy began."
    ]
   },
   {
@@ -489,6 +972,23 @@
      "from": 57,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 3085,
+   "passages": [
+    "This was told to the King, and he ordered that a watch should be kept every night beneath the tree.",
+    "Then the Fox stretched out his tail, the King’s son seated himself upon it, and away he went over stock and stone until his hair whistled in the wind.",
+    "So the two set forth together, and it was not long before the trusty Fox came up with them."
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 1206,
+   "passages": [
+    "Whilst he lay sleeping there, a waggoner came driving by, who had a cart with three horses, laden with two barrels of wine.",
+    "But once when he was looking behind him he saw that the cart was dripping, and looked at the barrels and saw that one of them was empty.",
+    "The driver had to leave the waggon standing, and full of anger and vexation went home."
    ]
   },
   {
@@ -523,6 +1023,26 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 2577,
+   "passages": [
+    "There was once on a time a man who was called Frederick and a woman called Catherine, who had married each other and lived together as young married folks.",
+    "Catherine went on and found Frederick, who was standing waiting for her because he wanted something to eat.",
+    "Then Catherine ate and eating made her sleepy, and she began to cut, and half in a dream cut all her clothes to pieces, her apron, her gown, and her shift."
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 8572,
+   "passages": [
+    "The father feared the Evil One, and painful as it was to him, he nevertheless led the twins forth into the forest, and with a sad heart left them there.",
+    "The King and courtiers returned home full of grief; the King’s marshal, however, was to stand still, and see all from a distance.",
+    "The lion first drew half a measure and tried the wine, and then he said, That may possibly be the right sort, and bade the cup-bearer fill six bottles of it."
+   ],
+   "mentions": [
+    "Lord King"
    ]
   },
   {
@@ -536,6 +1056,12 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "There was a certain village wherein no one lived but really rich peasants, and just one poor one, whom they called the little peasant.",
+    "The miller said, “The Devil must go out,” and opened the house-door; then the woman was forced to give up the keys, and the peasant unlocked the cupboard.",
+    "Then the small peasant was brought before the Mayor, and bidden to say from whence his wealth came."
    ]
   },
   {
@@ -556,6 +1082,25 @@
      "from": 62,
      "from_label": "Chapter 62"
     }
+   ],
+   "words": 812,
+   "passages": [
+    "Two kings’ sons once went out in search of adventures, and fell into a wild, disorderly way of living, so that they never came home again.",
+    "When Simpleton came to the lake, the ducks which he had saved, swam up to him, dived down, and brought the key out of the water."
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 1020,
+   "passages": [
+    "There was once on a time a King who had three sons, of whom two were clever and wise, but the third did not speak much, and was simple, and was called the Simpleton.",
+    "Those of the two eldest again went east and west, and Simpleton’s feather flew straight up, and fell down near the door into the earth.",
+    "So he kissed her, and drove off quickly with the horses, and took her to the King."
+   ],
+   "mentions": [
+    "Simpleton"
    ]
   },
   {
@@ -569,6 +1114,57 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 1092,
+   "passages": [
+    "There was a man who had three sons, the youngest of whom was called Dummling, and was despised, mocked, and put down on every occasion.",
+    "The eldest thought, “I shall soon find an opportunity of pulling out a feather,” and as soon as Dummling had gone out she seized the goose by the wing, but her finger and hand remained sticking fast to it.",
+    "The next morning Dummling took the goose under his arm and set out, without troubling himself about the three girls who were hanging on to it."
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 2178,
+   "passages": [
+    "There was once on a time a King who had a wife with golden hair, and she was so beautiful that her equal was not to be found on earth.",
+    "When the dance was over she curtsied, and when the King looked round again she had vanished, and none knew whither.",
+    "But when it was ended, she again disappeared so quickly that the King could not observe where she went."
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 487,
+   "passages": [
+    "There was once a woman and her daughter who lived in a pretty garden with cabbages; and a little hare came into it, and during the winter time ate all the cabbages.",
+    "They were all hares, and the crow was there as parson to marry the bride and bridegroom, and the fox as clerk, and the altar was under the rainbow."
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 1088,
+   "passages": [
+    "He said to him, “Dear son, I wished to see thee once again before my end, promise me to marry as I wish,” and he named a certain King’s daughter who was to be his wife.",
+    "The King, however, had a lion which was a wondrous animal, for he knew all concealed and secret things.",
+    "And next morning when the King had his twelve huntsmen summoned, they went through the ante-chamber, and never once looked at the spinning wheels."
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 805,
+   "passages": [
+    "Hans wished to put his son to learn a trade, so he went into the church and prayed to our Lord God to know which would be most advantageous for him.",
+    "“There on the cross-beam is a basket, out of which a little bird is peeping, and that is your son.”"
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -589,6 +1185,55 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 941,
+   "passages": [
+    "Now, there was once a maiden who was called Jorinda, who was fairer than all other girls.",
+    "He fell on his knees before the woman and begged that she would give him back his Jorinda, but she said that he should never have her again, and went away."
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 988,
+   "passages": [
+    "At last, however, it happened that he came to an island where the people knew nothing about cocks, and did not even understand how to divide their time.",
+    "At last, however, he chanced upon an island where the people knew nothing of scythes.",
+    "But now the cat began her chase, and soon cleared a couple of rooms, and the people begged the King to buy the wonderful beast for the country."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 2080,
+   "passages": [
+    "Now the six came to a town where the King had proclaimed that whosoever ran a race with his daughter and won the victory, should be her husband, but whosoever lost it, must lose his head.",
+    "Then the runner awoke, leapt up, and saw that his pitcher was empty, and that the King’s daughter was already far in advance.",
+    "Then the King saw that a fierce fire was burning under the iron room, and perceived that there was no getting the better of the six in this way."
+   ],
+   "mentions": [
+    "Lord King"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 412,
+   "passages": [
+    "The wolf presented himself betimes, and the fox took him out on the road by which the huntsmen went daily."
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [],
+   "words": 723,
+   "passages": [
+    "That suited the wolf, and they went thither, and the fox stole the little lamb, took it to the wolf, and went away.",
+    "“I am willing,” said the fox, and showed him the by-paths and ways by which at length they reached the cellar."
    ]
   },
   {
@@ -609,6 +1254,81 @@
      "from": 74,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 380,
+   "passages": [
+    "Then the fox cried to her, “Farewell, dear Mistress Gossip, may the roasting you have had do you good,” laughed heartily at her, and bounded off."
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 294,
+   "passages": [
+    "“Open your sack, Mr. Fox, open your sack,” cried the cat to him, but the dogs had already seized him, and were holding him fast."
+   ],
+   "mentions": [
+    "Mr. Fox"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 1803,
+   "passages": [
+    "Every morning she went into the garden and prayed to God in heaven to bestow on her a son or a daughter.",
+    "The thought, however, occurred to him that the King’s son might some day wish to be with his father, and thus bring him into great peril.",
+    "Now the King felt great joy at this, and commanded that his entire household should eat with him next day, and made a great feast."
+   ],
+   "mentions": [
+    "Lady Queen",
+    "Lord King"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 922,
+   "passages": [
+    "She ran down, set a jug, said, “God bless it to thy use, Grethel,” and took a good drink, and took yet another hearty draught.",
+    "“Yes, sir, I will soon serve up,” answered Grethel."
+   ],
+   "mentions": [
+    "Grethel"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground."
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 304,
+   "passages": [
+    "Then at last the children became so impatient, that they waited until one Sunday, when the nix was at church, and ran away."
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 675,
+   "passages": [
+    "Then the hen found a large, large nut, but said nothing about it, intending to eat the kernel herself.",
+    "But when the six mice came to the bridge, the straw slipped and fell into the water, and the six mice all fell in and were drowned."
+   ],
+   "mentions": [
+    "Death"
    ]
   },
   {
@@ -622,6 +1342,100 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 4145,
+   "passages": [
+    "St. Peter had, however, placed himself in his way in the shape of a poor beggar, and when Brother Lustig came up, he begged alms of him.",
+    "Then they went to the royal palace, where every one was in great grief, but St. Peter told the King that he would restore his daughter to life.",
+    "Brother Lustig went his way and came to a place where there was a magnificent castle, and not far from it a wretched inn."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 984,
+   "passages": [
+    "Now the very day before his creditors were to take his house from him, came the Lord and St. Peter, and asked him to give them shelter for the night.",
+    "Early next day our Lord told Gambling Hansel that he might beg three favours.",
+    "But Gambling Hansel instantly began to play again, and there was such a noise and confusion that there was no hearing what they themselves were saying."
+   ],
+   "mentions": [
+    "Death",
+    "Hansel",
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 2051,
+   "passages": [
+    "The master answered, “You have served me faithfully and honestly; as the service was so shall the reward be;” and he gave Hans a piece of gold as big as his head.",
+    "They said good morning to each other, and Hans began to tell of his good luck, and how he had always made such good bargains.",
+    "The good Hans, free from care, went homewards with the goose under his arm."
+   ],
+   "mentions": [
+    "Hans",
+    "Mayor"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 446,
+   "passages": [
+    "There was once upon a time a young peasant named Hans, whose uncle wanted to find him a rich wife."
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 1931,
+   "passages": [
+    "But it came to pass one day when the man was sitting by the water-side, and casting his net, that he drew out a fish entirely of gold.",
+    "So they rode forth and came to an inn, in which were many people, and when they perceived the gold-children they began to laugh, and jeer.",
+    "Then the father said wrathfully, “A vagabond shall never have my daughter!” and was about to kill him."
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 235,
+   "passages": [
+    "The geese cackled with terror, sprang up, and began to wail and beg piteously for their lives."
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 1737,
+   "passages": [
+    "So the Lord turned his back on the rich man, and went across to the small house and knocked.",
+    "And the Lord fulfilled his wish, and changed their old house into a new one, again gave them his blessing, and went on.",
+    "“I have still two wishes left,” said he, and comforted himself with that thought."
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 2343,
+   "passages": [
+    "There was once on a time a man who was about to set out on a long journey, and on parting he asked his three daughters what he should bring back with him for them.",
+    "She said, “Yes, I should very much like to see my father again,” and went thither, accompanied by the lions.",
+    "There stood the poor maiden who had wandered so far and was again forsaken."
    ]
   },
   {
@@ -642,6 +1456,106 @@
      "from": 89,
      "from_label": "Chapter 89"
     }
+   ],
+   "words": 2215,
+   "passages": [
+    "But the King’s daughter was humble, said nothing, and mounted her horse again.",
+    "And there came such a violent wind that it blew Conrad’s hat far away across country, and he was forced to run after it.",
+    "The aged King, however, was standing outside by the pipe of the stove, and was listening to what she said, and heard it."
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 3095,
+   "passages": [
+    "Then Thumbling began to cry, and for the sake of peace his father put him in his pocket, and took him with him.",
+    "The father then harnessed four horses, and brought a bar which was so long and thick, that the four horses could only just drag it.",
+    "So he served the bailiff for a year, and when that was over, and the other servants were getting their wages, he said it was time for him to take his too."
+   ],
+   "mentions": [
+    "Thumbling"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 1857,
+   "passages": [
+    "When mid-day came, the King wished to call them to come to dinner, but they were nowhere to be found.",
+    "And the elf said that he knew well that the companions Hans had with him did not intend to deal honourably with him, therefore if he wished to deliver the King’s children, he must do it alone.",
+    "Hereupon the King was angry, and ordered him to be put in prison at once, because he thought he must have done some injury to the children."
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 2436,
+   "passages": [
+    "Then the merchant told him that all he possessed had gone to the bottom of the sea, and that he had nothing left but this field.",
+    "Then he told them that he was King of the Golden Mountain, and a king’s daughter was his wife, and that they had a fine son of seven years old.",
+    "When they saw him passing by, they called to him and said little men had quick wits, and that he was to divide their inheritance for them."
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 2264,
+   "passages": [
+    "There was once upon a time a Queen who had a little daughter who was still so young that she had to be carried.",
+    "So he arose and went away, intending to go to the golden castle of Stromberg, but he did not know where it was.",
+    "When the brother came home they inquired about the golden castle of Stromberg."
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 1430,
+   "passages": [
+    "When the King heard of their poverty, he presented them with a piece of land, which she and her father dug up, and intended to sow with a little corn and grain of that kind.",
+    "And when she arrived in that fashion, the King said she had guessed the riddle and fulfilled all the conditions.",
+    "When the King passed by, and saw that, he sent his messenger to ask what the stupid man was about?"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 1326,
+   "passages": [
+    "“I will manage it,” said the woman promptly.",
+    "The woman had already had nearly everything killed that was in the farmyard, and had made pancakes, and the parson was there, and had brought his fiddle with him.",
+    "“I’ve sent my husband away from me To the Göckerli hill in Italy.”"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 1445,
+   "passages": [
+    "This they would not tell him, so the King asked the eldest if she really would take him for her husband?",
+    "“May God help you with your fishing,” said the maiden.",
+    "The King was hunting too, and heard that and went thither, and when he met the youth, he said, “Who has given thee leave to hunt here?”"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 2324,
+   "passages": [
+    "The eldest said, “I will manage to find it,” and went to the sick King, and begged to be allowed to go forth in search of the water of life, for that alone could save him.",
+    "After that they rode on together, and chanced upon a land where war and famine reigned, and the King already thought he must perish, for the scarcity was so great.",
+    "The old King was angry with his youngest son, and thought he had plotted against his life."
    ]
   },
   {
@@ -676,6 +1590,36 @@
      "from": 98,
      "from_label": "Chapter 98"
     }
+   ],
+   "words": 774,
+   "passages": [
+    "There was once on a time a poor peasant called Crabb, who drove with two oxen a load of wood to the town, and sold it to a doctor for two thalers.",
+    "The Doctor, however, sat still and opened his A B C book, turned the pages backwards and forwards, and looked for the cock."
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 1792,
+   "passages": [
+    "Then the boy went to a High School and learned diligently so that his masters praised him, and he remained there a long time.",
+    "He looked around, but could discover nothing; nevertheless, he fancied that the voice came out of the ground.",
+    "But with the money that was left, he went back to the High School and went on learning more, and as he could heal all wounds with his plaster, he became the most famous doctor in the whole world."
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 1268,
+   "passages": [
+    "So he went out into the forest and when he had walked for a short time, he met a little man who was, however, the Devil.",
+    "The soldier held his peace, and did as the Devil bade him, but he was not at all satisfied with his wages.",
+    "The landlord was standing in front of the inn, and when he saw the soldier approaching, he was terrified, because Hans looked so horrible, worse than a scare-crow."
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -689,6 +1633,70 @@
      "from": 101,
      "from_label": "Chapter 101"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "But as Bearskin thrust his hand into his pocket and pulled out a handful of ducats, the host let himself be persuaded and gave him a room in an outhouse.",
+    "It was a pity that Bearskin’s face was covered with dirt and with hair, for if not they might have seen how delighted he was when he heard these words.",
+    "It was not long before the wind whistled, and the Devil stood before him and looked angrily at him; then he threw Bearskin his old coat, and asked for his own green one back."
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 919,
+   "passages": [
+    "Soon afterwards, the Queen arrived with some food in her beak, and the lord King came too, and they began to feed their young ones.",
+    "When the time came for the war to begin, the willow-wren sent out spies to discover who was the enemy’s commander-in-chief."
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 248,
+   "passages": [
+    "The girl took the pot home to her mother, and now they were freed from their poverty and hunger, and ate sweet porridge as often as they chose."
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 1585,
+   "passages": [
+    "Next morning the cattle-dealer came, and the woman had no need to say many words to him.",
+    "There is no tailor there, for Saint Peter won’t let any of them in, as you know by the story.",
+    "“Have you seen the man who has fallen down from Heaven?” cried the youth to him."
+   ],
+   "mentions": [
+    "Hans",
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 522,
+   "passages": [
+    "“Snake, snake, come swiftly Hither come, thou tiny thing, Thou shalt have thy crumbs of bread, Thou shalt refresh thyself with milk.”",
+    "An orphan child was sitting on the town walls spinning, when she saw a snake coming out of a hole low down in the wall."
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 1406,
+   "passages": [
+    "The two sharp ones waited until Hans had fallen asleep, then they got up, and went away leaving him where he was.",
+    "Then Hans built the small house, and said that he had now done everything, and still he had no horse.",
+    "And a magnificent princess alighted from the coach and went into the mill, and this princess was the little tabby-cat whom poor Hans had served for seven years."
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -709,6 +1717,15 @@
      "from": 107,
      "from_label": "Chapter 107"
     }
+   ],
+   "words": 4180,
+   "passages": [
+    "The shoemaker, however, who had driven God out of his heart, took the knife and put out his left eye.",
+    "He threw himself on his knees, thanked God for the mercy he had shown him, and said his morning prayer.",
+    "The bees came flying out, and the Queen-bee asked him if he had a stiff neck, since he held his head so awry?"
+   ],
+   "mentions": [
+    "Lord King"
    ]
   },
   {
@@ -722,6 +1739,124 @@
      "from": 108,
      "from_label": "Chapter 108"
     }
+   ],
+   "words": 2122,
+   "passages": [
+    "The woman said, “And we cannot call him anything else but Hans the Hedgehog.”",
+    "Thereupon the princess was glad, and said he had done well, for she never would have gone away with the Hedgehog.",
+    "Then the King began to speak his daughter fair, and to beg her to go away with Hans in order to save her own life and her father’s."
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "Now it so happened that he suddenly became ill, and God took him to himself; and for this the mother could not be comforted, and wept both day and night."
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [],
+   "words": 1797,
+   "passages": [
+    "And as the servant had a good heart, and felt pity for the old man, he gave him the three farthings, saying, “Take them in the name of Heaven, I shall not be any the worse for it.”",
+    "Soon afterwards he met a Jew with a long goat’s-beard, who was standing listening to the song of a bird which was sitting up at the top of a tree.",
+    "Then the Jew cried, “Oh! woe’s me! tie me, tie me fast!” while the good servant took his fiddle from his neck, and made ready."
+   ],
+   "mentions": [
+    "Jew"
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [],
+   "words": 2353,
+   "passages": [
+    "There was once a young fellow who had learnt the trade of locksmith, and told his father he would now go out into the world and seek his fortune.",
+    "But when the King in the castle awoke, he saw the three giants lying there dead.",
+    "When therefore the King’s daughter had placed her stall in the street, by came the carts, and broke all she had into tiny fragments."
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 401,
+   "passages": [
+    "The peasant now went home, and carried the measure of turnip-seed to him on his back."
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 3423,
+   "passages": [
+    "In the forest, the King’s son was separated from the others, and all at once he saw a great stag which he wanted to shoot, but could not hit.",
+    "And when he arose next morning the King gave him a glass axe and a glass gimlet with him, and he was to have all done by six o’clock.",
+    "When the King’s son was about to get in, his mother gave him a kiss, and he forgot everything which had happened, and also what he was about to do."
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 1221,
+   "passages": [
+    "If a wooer came she gave him some riddle to guess, and if he could not find it out, he was sent contemptuously away.",
+    "Then quite composedly, and as if he had not an anxiety in the world, he took some nuts out of his pocket, cracked them, and ate the kernels.",
+    "In the morning she arose careless and happy, but when she peeped into the stable, the tailor stood gaily before her, and was as healthy as a fish in water."
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 549,
+   "passages": [
+    "And when the Jew was dying, the last words he said were, “The bright sun will bring it to light,” and thereupon he died.",
+    "But she said, “If thou lovest me, thou must tell me,” and used her most affectionate words, and said that no one should ever know it, and left him no rest."
+   ],
+   "mentions": [
+    "Jew"
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 1754,
+   "passages": [
+    "There was once on a time a soldier who for many years had served the King faithfully, but when the war came to an end could serve no longer because of the many wounds which he had received.",
+    "“This shall be my last pleasure,” thought he, pulled it out, lit it at the blue light and began to smoke.",
+    "But unseen by the King, the mannikin was standing beside him when he said that, and heard all."
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [],
+   "words": 146,
+   "passages": [
+    "For this reason God had no pleasure in her, and let her become ill, and no doctor could do her any good, and in a short time she lay on her death-bed."
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 1091,
+   "passages": [
+    "The girl opened the cupboard and brought him some food, and in her love forgot to shut the cupboard-door again; She seated herself at the table by her lover, and they chattered away together.",
+    "Then the girl gave him a sharp knife, and he went and cut the poor sinner’s right hand off, and brought it to her.",
+    "Then with difficulty they travelled on till evening, when they reached another inn."
    ]
   },
   {
@@ -742,6 +1877,122 @@
      "from": 119,
      "from_label": "Chapter 119"
     }
+   ],
+   "words": 1025,
+   "passages": [
+    "This spear all seven of them took in their hands at once; in front walked the boldest and bravest, and that was Master Schulz; all the others followed in a row, and Veitli was the last.",
+    "“Thunder and lightning, it’s fine to prate, But for dragon-hunting thou’rt aye too late.”",
+    "When Master Schulz saw her thus flying from the field of battle, he cried in his joy."
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 1169,
+   "passages": [
+    "As they were now secure, they consented, and the Devil told them what he wanted.",
+    "They went to it, and the innkeeper came to meet them, and asked if they wished for anything to eat?",
+    "Then said the Devil to the three, “Now I have got the soul which I wanted to have, and you are free, and have money for the rest of your lives.”"
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [],
+   "words": 2145,
+   "passages": [
+    "“What dost thou want with it?” said the King’s son.",
+    "The King’s son, who knew nothing of falsehood, went with him to the water, and pulled off with his clothes the ring also from his arm, and sprang into the river.",
+    "They fell on the King’s son, and beat him much more severely than the night before, until his body was covered with wounds."
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 2637,
+   "passages": [
+    "The huntsman had compassion on the poor old creature, felt in his pocket, and gave her what he could afford.",
+    "With that he drew her under his mantle, wished himself on the Garnet Mountain, and in the twinkling of an eye they were sitting on it together.",
+    "Then he took the cabbages with him, climbed over the wall, and went forth to seek for the castle of his sweetheart."
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 923,
+   "passages": [
+    "When it was evening she seated herself under a tree, gave herself into God’s keeping, and resolved to sit waiting there and not go away, let what might happen.",
+    "And he led them forth to his kingdom, for he was a King’s son, and they married, and lived happily."
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [],
+   "words": 663,
+   "passages": [
+    "They fixed a time when they should all come home again, and then each went his way.",
+    "As they were sitting thus, all at once a hare came running across the field."
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "There was a great war, and the King had many soldiers, but gave them small pay, so small that they could not live upon it, so three of them agreed among themselves to desert.",
+    "In the little house, however, a very aged woman was sitting, who was the Devil’s grandmother, and asked the soldier where he came from, and what he wanted there?",
+    "He told them how the Devil had been overreached by the old grandmother, and how he had learned the answer to the riddle from him."
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 1995,
+   "passages": [
+    "When they all got to the church together, the beggar was already there, and he gave the child the name of Ferdinand the Faithful.",
+    "She fell in love with Ferdinand the Faithful because he was a handsome man, and she asked him whither he was going.",
+    "“Peace, peace, my dear little birds, I have had thought of ye, Something I have brought for ye;”"
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 2205,
+   "passages": [
+    "Then a King’s daughter came into the forest, who had lost herself, and could not find her father’s kingdom again.",
+    "After this they gave her meat and drink, and took her to a well-made bed, which felt like silk and velvet, and she laid herself therein, in God’s name, and slept.",
+    "But, already the King’s son had another maiden by his side whom he wanted to marry, for he thought that she had long been dead."
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [],
+   "words": 771,
+   "passages": [
+    "“He who cuts wood for reels shall die, And he who winds, shall perish.”",
+    "The woman was again distressed; She certainly said, “Yes, we will boil it next morning early.” but she was secretly contriving another trick."
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 1668,
+   "passages": [
+    "So the four brothers took their sticks, bade their father farewell, and went through the town-gate together.",
+    "The King was full of trouble about it, both by day and night, and caused it to be proclaimed that whosoever brought her back should have her to wife.",
+    "Then he went to the King, and asked for a ship for himself and his brothers, and sailed with them over the sea until they came to the rock."
    ]
   },
   {
@@ -769,6 +2020,12 @@
      "from": 130,
      "from_label": "Chapter 130"
     }
+   ],
+   "words": 2646,
+   "passages": [
+    "However, as Two-eyes saw just as other human beings did, her sisters and her mother could not endure her.",
+    "When Two-eyes saw that, she went out full of trouble, seated herself on the ridge of grass at the edge of the field, and wept bitter tears.",
+    "One-eye and Three-eyes answered that they had another sister, who was not allowed to show herself, for she had only two eyes like any common person."
    ]
   },
   {
@@ -796,6 +2053,33 @@
      "from": 131,
      "from_label": "Chapter 131"
     }
+   ],
+   "words": 309,
+   "passages": [
+    "“Oh, yes, if Mother Malcho (Milch-cow), Brother High-and-Mighty, Sister Käsetraut, and fair Katrinelje are willing, you can have her.”"
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [],
+   "words": 487,
+   "passages": [
+    "The horse was sad, and went to the forest to seek a little protection there from the weather."
+   ],
+   "mentions": [
+    "Horse"
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 1472,
+   "passages": [
+    "They all slept together in one chamber, in which their beds stood side by side, and every night when they were in them the King locked the door, and bolted it.",
+    "When the soldier had received this good advice, he went into the thing in earnest, took heart, went to the King, and announced himself as a suitor.",
+    "When the hour had arrived for him to give his answer, he took the three twigs and the cup, and went to the King, but the twelve stood behind the door, and listened for what he was going to say."
    ]
   },
   {
@@ -823,6 +2107,12 @@
      "from": 134,
      "from_label": "Chapter 134"
     }
+   ],
+   "words": 2710,
+   "passages": [
+    "So the Stout One followed the prince, and after a while they found another man who was lying on the ground with his ear laid to the turf.",
+    "And now the King’s son and his six servants came to the town where the aged Queen dwelt.",
+    "The Tall One immediately took the bandage from the other’s eyes, and he did but look round, and the rock shivered into a thousand pieces."
    ]
   },
   {
@@ -836,6 +2126,12 @@
      "from": 135,
      "from_label": "Chapter 135"
     }
+   ],
+   "words": 1553,
+   "passages": [
+    "Then God was angry with the mother and daughter, and turned his back on them, and wished that they should become as black as night and as ugly as sin.",
+    "Then he took the black maiden to the King as his sister, and thought she really was so, because his eyes were dim, and he saw the golden garments glittering.",
+    "Then the kitchen-boy could bear it no longer, and went to the King and discovered all to him."
    ]
   },
   {
@@ -849,6 +2145,12 @@
      "from": 136,
      "from_label": "Chapter 136"
     }
+   ],
+   "words": 3224,
+   "passages": [
+    "“Perhaps some accident has befallen him,” said the King, and the next day he sent out two more huntsmen who were to search for him, but they too stayed away.",
+    "Then the King’s son left the forest, and walked by beaten and unbeaten paths ever onwards until at length he reached a great city.",
+    "When he came to the outskirts, he called “Iron John,” three times so loudly that it echoed through the trees."
    ]
   },
   {
@@ -862,6 +2164,35 @@
      "from": 137,
      "from_label": "Chapter 137"
     }
+   ],
+   "words": 715,
+   "passages": [
+    "East India was besieged by an enemy who would not retire until he had received six hundred dollars.",
+    "When he had been there for a long while he said he should like to go to his father, and they told him he might go."
+   ],
+   "mentions": [
+    "Fisherman"
+   ]
+  },
+  {
+   "chapter": 138,
+   "label": "Chapter 138",
+   "people": [],
+   "words": 158,
+   "passages": [
+    "Between Werrel and Soist there lived a man whose name was Knoist, and he had three sons."
+   ]
+  },
+  {
+   "chapter": 139,
+   "label": "Chapter 139",
+   "people": [],
+   "words": 138,
+   "passages": [
+    "The maiden thought that the child Mary who stood by her mother Anne had called out that to her, and was angry, and cried, “Fiddle de dee, conceited thing, hold your tongue, and let your mother speak!”"
+   ],
+   "mentions": [
+    "Virgin Mary"
    ]
   },
   {
@@ -875,6 +2206,222 @@
      "from": 140,
      "from_label": "Chapter 140"
     }
+   ],
+   "words": 150,
+   "passages": [
+    "“My cradle Hippodadle, my child Wild, thy child Wild, my man Cham, thy man Cham; I to Walpe, thou to Walpe, so, so, together we’ll go.”"
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 141",
+   "people": [],
+   "words": 647,
+   "passages": [
+    "The little bird, it straw shall seek, The straw I’ll give to the cow to eat.",
+    "“Ah, little sister, up on high How sad is my poor heart While in this pond I lie.”"
+   ]
+  },
+  {
+   "chapter": 142,
+   "label": "Chapter 142",
+   "people": [],
+   "words": 854,
+   "passages": [
+    "So he went up to it and said, “Semsi mountain, Semsi mountain, open,” and the mountain opened to him also.",
+    "Then he thought of a cunning trick, and covered the bottom of the measure with pitch, and when he got the measure back a piece of money was sticking in it."
+   ],
+   "mentions": [
+    "Bird"
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 143",
+   "people": [],
+   "words": 427,
+   "passages": [
+    "Then said the son, “I will manage very well for myself; I will always say, Not much, not much, not much.”"
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [],
+   "words": 1299,
+   "passages": [
+    "At last God gave her her wish, but when the child came into the world, it did not look like a human child, but was a little donkey.",
+    "“Well, then, thou shalt sit next her too,” said the King.",
+    "The King was surprised, but the servant who had concealed himself came and revealed everything to him."
+   ]
+  },
+  {
+   "chapter": 145,
+   "label": "Chapter 145",
+   "people": [],
+   "words": 172,
+   "passages": [
+    "Then the man saw that his aged father was coming, and hastily took the chicken and hid it, for he would not permit him to have any of it."
+   ]
+  },
+  {
+   "chapter": 146,
+   "label": "Chapter 146",
+   "people": [],
+   "words": 1158,
+   "passages": [
+    "So he placed it on a cart, harnessed two oxen, took it to the palace, and presented it to the King.",
+    "The King accepted his present, and said he had nothing to give him in return that was more rare and excellent than the great turnip.",
+    "The student looked round on every side, but did not know whence the voice came."
+   ],
+   "mentions": [
+    "Lord King"
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [],
+   "words": 550,
+   "passages": [
+    "In the time when our Lord still walked this earth, he and St. Peter stopped one evening at a smith’s and received free quarters.",
+    "He answered that he had never felt more comfortable, and that he had sat in the red heat as if he had been in cool dew."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 148,
+   "label": "Chapter 148",
+   "people": [],
+   "words": 372,
+   "passages": [
+    "Then the Devil made ready and began to create also, and created goats with fine long tails."
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [],
+   "words": 285,
+   "passages": [
+    "He had a cock brought in, which lifted a heavy beam and carried it as if it were as light as a feather."
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 150",
+   "people": [],
+   "words": 168,
+   "passages": [
+    "The beggar-woman came to a door, and there by the fire a friendly rogue of a boy was standing warming himself."
+   ]
+  },
+  {
+   "chapter": 151,
+   "label": "Chapter 151",
+   "people": [],
+   "words": 228,
+   "passages": [
+    "When the father heard that, he said, “Thou hast carried it the farthest, and shalt be King.”"
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [],
+   "words": 1117,
+   "passages": [
+    "If the master call, I do exactly as if I had not heard him, and if he call for the second time, I wait awhile before I get up, and go to him very slowly.",
+    "It began to rain a little, but why should I get up?",
+    "Moreover a jug stood by it, but it was so big and heavy that I did not like to lift it up, and preferred bearing thirst."
+   ]
+  },
+  {
+   "chapter": 153,
+   "label": "Chapter 153",
+   "people": [],
+   "words": 367,
+   "passages": [
+    "The King of the country heard of it likewise, but did not believe it, and sent for the boy."
+   ],
+   "mentions": [
+    "Lord King"
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 154",
+   "people": [],
+   "words": 340,
+   "passages": [
+    "And as she was thus forsaken by all the world, she went forth into the open country, trusting in the good God."
+   ]
+  },
+  {
+   "chapter": 155,
+   "label": "Chapter 155",
+   "people": [],
+   "words": 354,
+   "passages": [
+    "And as they thus sat, and it was striking twelve o’clock, the stranger saw the door open, and a very pale child dressed in snow-white clothes came in."
+   ]
+  },
+  {
+   "chapter": 156,
+   "label": "Chapter 156",
+   "people": [],
+   "words": 160,
+   "passages": [
+    "This he did, and lived contentedly and happily with her."
+   ]
+  },
+  {
+   "chapter": 157,
+   "label": "Chapter 157",
+   "people": [],
+   "words": 209,
+   "passages": [
+    "Then she told him that the girl was wearing a dress make of the flax which she had thrown away."
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 158",
+   "people": [],
+   "words": 936,
+   "passages": [
+    "In the autumn a great many sparrows assembled together in a wheatfield, and there the old bird met his four children again, and full of joy took them home with him.",
+    "And then he asked the eldest where he had spent the summer, and how he had supported himself?",
+    "“He who to God commits his ways, In silence suffers, waits, and prays, Preserves his faith and conscience pure, He is of God’s protection sure.”"
+   ]
+  },
+  {
+   "chapter": 159,
+   "label": "Chapter 159",
+   "people": [],
+   "words": 339,
+   "passages": [
+    "In the time of Schlauraffen I went there, and saw Rome and the Lateran hanging by a small silken thread, and a man without feet who outran a swift horse, and a keen sharp sword that cut through a bridge."
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [],
+   "words": 215,
+   "passages": [
+    "Three fellows who wanted to catch a hare, went on crutches and stilts; one of them was deaf, the second blind, the third dumb, and the fourth could not stir a step."
+   ]
+  },
+  {
+   "chapter": 161,
+   "label": "Chapter 161",
+   "people": [],
+   "words": 135,
+   "passages": [
+    "Answer: as she was at her home during the night and not in the field, no dew fell on her as it did on the others, and by this her husband knew her."
    ]
   },
   {
@@ -895,6 +2442,38 @@
      "from": 162,
      "from_label": "Chapter 162"
     }
+   ],
+   "words": 2439,
+   "passages": [
+    "She had two children who were like the two rose-trees, and one was called Snow-white, and the other Rose-red.",
+    "“Don’t be impatient,” said Snow-white, “I will help you,” and she pulled her scissors out of her pocket, and cut off the end of the beard.",
+    "Snow-white was married to him, and Rose-red to his brother, and they divided between them the great treasure which the dwarf had gathered together in his cave."
+   ],
+   "mentions": [
+    "Snow-white"
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "“I see one of them, I hear the other, and I am running after the third,” answered the wise boy."
+   ],
+   "mentions": [
+    "Faithful John"
+   ]
+  },
+  {
+   "chapter": 164,
+   "label": "Chapter 164",
+   "people": [],
+   "words": 2376,
+   "passages": [
+    "Night fell, and nothing was left for him to do, but to seek a bed in this painful solitude.",
+    "Thou art the husband chosen for me by Heaven, and shalt pass thy life in unbroken joy, loved by me, and rich to overflowing in every earthly possession.",
+    "My parents died when I was still in my tender youth, and recommended me in their last will to my elder brother, by whom I was brought up."
    ]
   },
   {
@@ -915,6 +2494,12 @@
      "from": 104,
      "from_label": "Chapter 104"
     }
+   ],
+   "words": 999,
+   "passages": [
+    "Harry was lazy, and although he had nothing else to do but drive his goat daily to pasture, he nevertheless groaned when he went home after his day’s work was done.",
+    "He only went out with her now and then, and said, “I merely do it that I may afterwards enjoy rest more, otherwise one loses all feeling for it.”",
+    "Look, Harry,” cried she in her zeal, and seized the stick which she had to drive the mice away with, “Look, this is the way I will fall on him!"
    ]
   },
   {
@@ -942,6 +2527,15 @@
      "from": 166,
      "from_label": "Chapter 166"
     }
+   ],
+   "words": 2810,
+   "passages": [
+    "There was once upon a time a King, but where he reigned and what he was called, I do not know.",
+    "By evening Uele thought he had now made the boat, but when he wanted to get into it, he had nothing but wooden bowls.",
+    "“Yes,” said the woman, “one was here to-day, but he went away again;” and on that the Griffin said no more."
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -955,6 +2549,27 @@
      "from": 167,
      "from_label": "Chapter 167"
     }
+   ],
+   "words": 2635,
+   "passages": [
+    "It came to pass that the mother once went into the wood to gather branches of fir, and took with her little Hans, who was just two years old.",
+    "The fellow came down, and he was taller by a whole head than Hans, and Hans was not little.",
+    "Thereupon they took a basket and a rope, and all three went to the hole in the rock into which the dwarf had slipped, and let Hans and his club down in the basket."
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 168,
+   "label": "Chapter 168",
+   "people": [],
+   "words": 261,
+   "passages": [
+    "Then Saint Peter came with the key, and opened the door, and let the great man in, but apparently did not see the peasant, and shut the door again."
+   ],
+   "mentions": [
+    "Saint Peter"
    ]
   },
   {
@@ -968,6 +2583,109 @@
      "from": 169,
      "from_label": "Chapter 169"
     }
+   ],
+   "words": 461,
+   "passages": [
+    "Lean Lisa was of a very different way of thinking from lazy Harry and fat Trina, who never let anything disturb their peace."
+   ],
+   "mentions": [
+    "Harry",
+    "Trina"
+   ]
+  },
+  {
+   "chapter": 170,
+   "label": "Chapter 170",
+   "people": [],
+   "words": 1898,
+   "passages": [
+    "“Thou hast eaten with him, Thou hast drunk with him, Thou hast had no thought for us, So find out for thyself where thou canst pass the night.”",
+    "“Thou hast eaten with him, Thou hast drunk with him, Thou hast had no thought for us, To find out for thyself where thou canst pass the night.”",
+    "“Thou hast eaten with us, Thou hast drunk with us, Thou hast had kind thought for all of us, We wish thee good-night.”"
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 171",
+   "people": [],
+   "words": 382,
+   "passages": [
+    "As the authorities at last heard of it, they had him summoned, and put in prison in order to make him better."
+   ]
+  },
+  {
+   "chapter": 172,
+   "label": "Chapter 172",
+   "people": [],
+   "words": 1145,
+   "passages": [
+    "It came into the bird’s mind, however, that they would no longer be without a ruler, and would choose one of themselves to be their King.",
+    "And when he saw that the others could not get up to him, he thought, “Why shouldst thou fly still higher, thou art the King?” and began to let himself down again.",
+    "No one, however, was so happy as the lark at not having to obey the little King."
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 173",
+   "people": [],
+   "words": 243,
+   "passages": [
+    "They placed themselves in rank and file by the shore, and the pike gave the signal with his tail, on which they all started."
+   ]
+  },
+  {
+   "chapter": 174,
+   "label": "Chapter 174",
+   "people": [],
+   "words": 242,
+   "passages": [
+    "“Where do you like best to feed your flocks?” said a man to an old cow-herd."
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 175",
+   "people": [],
+   "words": 843,
+   "passages": [
+    "He had a ladder brought, and when he raised it, and made ready to climb up, they all cried out to him that he was to bear himself bravely, and commended him to St. George, who slew the dragon.",
+    "He certainly did plant his foot one rung higher on the ladder, but then he began to tremble, and half-fainting, went back again."
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 176",
+   "people": [],
+   "words": 782,
+   "passages": [
+    "The travellers stopped and asked a countryman who was driving past with his cart, what kind of a light that was.",
+    "The dwarfs came forth from their caves in the rocks, and the tiny elves in their little red coats danced in rings on the meadows."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 177,
+   "label": "Chapter 177",
+   "people": [],
+   "words": 581,
+   "passages": [
+    "“How long wouldst thou like to live?” said God to him.",
+    "“Thirty years shalt thou live,” said the Lord."
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [],
+   "words": 588,
+   "passages": [
+    "The giant went his way, and Death lay there conquered, and so weak that he could not get up again.",
+    "The man could make no answer; he yielded to his fate, and went away with Death."
+   ],
+   "mentions": [
+    "Death"
    ]
   },
   {
@@ -990,6 +2708,26 @@
      "from": 179,
      "from_label": "Chapter 179"
     }
+   ],
+   "words": 1445,
+   "passages": [
+    "Master Pfriem was a short, thin, but lively man, who never rested a moment.",
+    "The apostle Peter opened the door, and wanted to see who demanded admission so noisily.",
+    "“Did any one ever see such a piece of stupidity?” thought Master Pfriem; but he said nothing, and seemed satisfied with it."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 180,
+   "label": "Chapter 180",
+   "people": [],
+   "words": 3881,
+   "passages": [
+    "The waste was surrounded by a large forest, and every morning the old woman took her crutch and hobbled into it.",
+    "He then reached a large town, and as no one knew him, he was led into the royal palace, where the King and Queen were sitting on their throne.",
+    "The King and Queen looked in at the window, the old woman was sitting there quite quietly spinning, nodding her head and never looking round."
    ]
   },
   {
@@ -1003,6 +2741,131 @@
      "from": 181,
      "from_label": "Chapter 181"
     }
+   ],
+   "words": 681,
+   "passages": [
+    "Every year Eve brought a child into the world; but the children were unlike each other, some pretty, and some ugly.",
+    "Adam looked through a chink, and saw that it was the Lord."
+   ]
+  },
+  {
+   "chapter": 182,
+   "label": "Chapter 182",
+   "people": [],
+   "words": 2131,
+   "passages": [
+    "He soon saw that she was the Nix of the Mill-pond, and in his fright did not know whether he should run away or stay where he was.",
+    "When he had learnt everything, and had become an excellent huntsman, the lord of the village took him into his service.",
+    "At the same instant, a second wave came rushing up, and covered the man’s head."
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 183",
+   "people": [],
+   "words": 986,
+   "passages": [
+    "They sang to it most charmingly, and that was the music which the travellers had heard.",
+    "Both of them obeyed, although they did not know of what use the coals would be to them, and then they went on their way to seek a shelter for the night.",
+    "He was not slow about sticking as much into his bags as would go, went back quite delighted, and covered himself over with his coat."
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 184",
+   "people": [],
+   "words": 732,
+   "passages": [
+    "As soon as he could manage it, he left his workshop, and wandered on his way, over hill and dale, sometimes hither, sometimes thither, but ever on and on.",
+    "Be on thy guard, old Hans, this is no serving-man for thee!"
+   ],
+   "mentions": [
+    "Hans"
+   ]
+  },
+  {
+   "chapter": 185,
+   "label": "Chapter 185",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "It had not limped long before it began to stumble, and it had not stumbled long before it fell down and broke its leg."
+   ]
+  },
+  {
+   "chapter": 186,
+   "label": "Chapter 186",
+   "people": [],
+   "words": 1272,
+   "passages": [
+    "He thought he was doing a very wise thing when he tied them all together with a string, because then the hawk would not be able to steal any of them away from him.",
+    "The judge wrote a letter to the farmer, and asked for the same number of grapes again.",
+    "In the neighbourhood was an inn where a wedding was being kept; when he heard the music, he fancied he was already in Paradise, until at length he lost all consciousness."
+   ]
+  },
+  {
+   "chapter": 187,
+   "label": "Chapter 187",
+   "people": [],
+   "words": 2669,
+   "passages": [
+    "The maiden thanked God, and sat still till evening came, when the step-mother came in and marvelled to see the work completed.",
+    "At length the son of the King came and he knew how to touch her heart, and she betrothed herself to him.",
+    "The King’s son went to meet her, but he did not recognize her."
+   ]
+  },
+  {
+   "chapter": 188,
+   "label": "Chapter 188",
+   "people": [],
+   "words": 1366,
+   "passages": [
+    "The turnips were, in fact, close beside his house, and he and his family were accustomed to eat them, for which reason he looked upon them as his own.",
+    "He may be a great man, but he is a very silly fellow, and he shall pay for what he has said.",
+    "The hare counted, “Once, twice, thrice, and away!” and went off like a whirlwind down the field."
+   ],
+   "mentions": [
+    "Hedgehog"
+   ]
+  },
+  {
+   "chapter": 189,
+   "label": "Chapter 189",
+   "people": [],
+   "words": 1107,
+   "passages": [
+    "About this time, the son of the King was travelling about the country looking for a bride.",
+    "“Spindle, my spindle, haste, haste thee away, And here to my house bring the wooer, I pray.”",
+    "“Needle, my needle, sharp-pointed and fine, Prepare for a wooer this house of mine.”"
+   ]
+  },
+  {
+   "chapter": 190,
+   "label": "Chapter 190",
+   "people": [],
+   "words": 382,
+   "passages": [
+    "When the Devil came, he found nothing but the stubble, and went away in a fury down into a cleft in the rocks."
+   ]
+  },
+  {
+   "chapter": 191,
+   "label": "Chapter 191",
+   "people": [],
+   "words": 187,
+   "passages": [
+    "But the countryman let them have no peace until at last they went, and got on the table, and ate up the bread-crumbs with all their might."
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 192",
+   "people": [],
+   "words": 1313,
+   "passages": [
+    "The eldest believed he would be quite safe if he crept into a lime-pit, but she saw him from the first window, made him come out, and had his head cut off.",
+    "The King’s daughter looked through her windows, and even from the eleventh did not see him, and was alarmed; but at length from the twelfth she saw him.",
+    "At length the King’s daughter came likewise, and as she liked it very much, she bought it, and gave the merchant a good deal of money for it."
    ]
   },
   {
@@ -1016,6 +2879,46 @@
      "from": 193,
      "from_label": "Chapter 193"
     }
+   ],
+   "words": 3072,
+   "passages": [
+    "“Good God!” cried the old man, “Thou art really my son!” and love for his child stirred in his heart.",
+    "Then he filled a small cask with old Hungary wine in which was mixed a powerful sleeping-drink.",
+    "She would not gainsay the count, and although she did it unwillingly she drew the ring from her finger, and gave it to him."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 194,
+   "label": "Chapter 194",
+   "people": [],
+   "words": 3826,
+   "passages": [
+    "By daybreak the drummer arose, buckled on his drum, and went without fear straight into the forest.",
+    "She had spectacles on her long nose, and looked sharply at him; then she asked what he wanted.",
+    "But when he had given them the kiss on the right cheek, every thought of the King’s daughter vanished from him."
+   ]
+  },
+  {
+   "chapter": 195,
+   "label": "Chapter 195",
+   "people": [],
+   "words": 245,
+   "passages": [
+    "In former times, when God himself still walked the earth, the fruitfulness of the soil was much greater than it is now; then the ears of corn did not bear fifty or sixty, but four or five hundred-fold."
+   ]
+  },
+  {
+   "chapter": 196,
+   "label": "Chapter 196",
+   "people": [],
+   "words": 1486,
+   "passages": [
+    "Then he went into the stable, where were well-fed oxen, fat cows, and horses bright as looking-glass.",
+    "All was quiet until midnight, when suddenly a shrill whistling was heard in the air, and the two watchers perceived the Evil One standing bodily before them.",
+    "They both sat down and waited, and it was not long before the Devil returned with a small bag of gold in his hand."
    ]
   },
   {
@@ -1029,6 +2932,22 @@
      "from": 197,
      "from_label": "Chapter 197"
     }
+   ],
+   "words": 767,
+   "passages": [
+    "Then there was one who loved the King’s daughter, and he asked the King if he might have her.",
+    "The King rejoiced greatly, and her betrothed was still there, and they went and dug up the mountain, and found Old Rinkrank inside it with all his gold and silver."
+   ]
+  },
+  {
+   "chapter": 198,
+   "label": "Chapter 198",
+   "people": [],
+   "words": 1083,
+   "passages": [
+    "He had heard that a King’s daughter who was bewitched, was imprisoned in the Castle of the Golden Sun, and was waiting for deliverance.",
+    "He put it on and went away, and thought of the King’s daughter, forgot the giants, and walked continually onward.",
+    "The youth went down to the spring, where the bull snorted and bellowed at him."
    ]
   },
   {
@@ -1042,6 +2961,15 @@
      "from": 199,
      "from_label": "Chapter 199"
     }
+   ],
+   "words": 1980,
+   "passages": [
+    "There was once a King who had a son who asked in marriage the daughter of a mighty King; she was called Maid Maleen, and was very beautiful.",
+    "“What art thou saying?” asked the King’s son.",
+    "“But what didst thou say to the foot-bridge when we went over it?” asked the King’s son."
+   ],
+   "mentions": [
+    "Hans"
    ]
   },
   {
@@ -1062,6 +2990,21 @@
      "from": 200,
      "from_label": "Chapter 200"
     }
+   ],
+   "words": 1466,
+   "passages": [
+    "He had an old waterproof on his back, and a pair of riding-boots of buffalo-leather which were still left to him.",
+    "Scarcely were they in the corner before twelve robbers came bursting in, seated themselves at the table which was already laid, and vehemently demanded some food.",
+    "The huntsman, however, took one of the men aside and gave him another commission besides."
+   ]
+  },
+  {
+   "chapter": 201,
+   "label": "Chapter 201",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "So he scraped away the snow, and as he was thus clearing the ground, he found a tiny, gold key."
    ]
   },
   {
@@ -1075,6 +3018,12 @@
      "from": 202,
      "from_label": "Chapter 202"
     }
+   ],
+   "words": 1170,
+   "passages": [
+    "An old man, who had a snow-white beard and looked venerable, opened it for her; and he was no other than St. Joseph.",
+    "In the evening she came to St. Joseph’s little hut, who gave her roots for a thick soup.",
+    "Next morning when she awoke, St. Joseph was not to be found, but she did not trouble herself about that."
    ]
   },
   {
@@ -1088,6 +3037,82 @@
      "from": 203,
      "from_label": "Chapter 203"
     }
+   ],
+   "words": 410,
+   "passages": [
+    "The eldest was called Peter, and he went out and had already walked a long way, a whole day’s journey, when he came into a great forest."
+   ],
+   "mentions": [
+    "Saint Peter"
+   ]
+  },
+  {
+   "chapter": 204,
+   "label": "Chapter 204",
+   "people": [],
+   "words": 161,
+   "passages": [
+    "One morning her child could not get out of bed, the mother went to the bed and found her dead, but she lay looking very happy."
+   ]
+  },
+  {
+   "chapter": 205,
+   "label": "Chapter 205",
+   "people": [],
+   "words": 500,
+   "passages": [
+    "There was once a King’s son who went out into the world, and he was full of thought and sad.",
+    "So, out of pity, the Queen had a place under the stairs assigned to him, and food taken to him daily by two servants."
+   ]
+  },
+  {
+   "chapter": 206,
+   "label": "Chapter 206",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "The very rich sister was as hard as a stone, and said, “I myself have nothing in the house,” and drove away the poor creature with harsh words."
+   ]
+  },
+  {
+   "chapter": 207,
+   "label": "Chapter 207",
+   "people": [],
+   "words": 970,
+   "passages": [
+    "Then he was terrified, and searched his heart, and tried to think how he could have sinned, as God was so angry, but he did not discover it.",
+    "Then the woman began to weep and cried, “If the Lord thus punishes one single word, how will it fare with my sons when they appear before him in judgment?”"
+   ]
+  },
+  {
+   "chapter": 208,
+   "label": "Chapter 208",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "Then Our Lady plucked a little white flower with red stripes, called field bindweed, which looks very like a glass, and gave it to the waggoner."
+   ]
+  },
+  {
+   "chapter": 209,
+   "label": "Chapter 209",
+   "people": [],
+   "words": 346,
+   "passages": [
+    "The old woman went trembling home, and on her knees thanked God for having dealt with her more kindly than she had been able to understand, and on the third day she lay down and died."
+   ]
+  },
+  {
+   "chapter": 210,
+   "label": "Chapter 210",
+   "people": [],
+   "words": 522,
+   "passages": [
+    "At length his way led him into a great town, and into the midst of a church, where just at that time God’s service was being performed.",
+    "The priest also could not understand it, but stayed in the church, and followed the little boy about, and then he saw how he shared his food with the Virgin Mary, and how she accepted it."
+   ],
+   "mentions": [
+    "Virgin Mary"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-phantom-of-the-opera",
  "rank": 73,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 175,
  "title": "The Phantom of the Opera",
  "author": "Gaston Leroux",
@@ -94,6 +94,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2988,
+   "passages": [
+    "\"As plainly as I see you now!\" said little Jammes, whose legs were giving way beneath her, and she dropped with a moan into a chair.",
+    "Well, the moment the Persian appeared in the doorway, Gabriel gave one jump from his chair to the lock of the cupboard, so as to touch iron!",
+    "We were frightened out of our lives, but, all at once, he began to thank Providence that he had got off so cheaply."
    ]
   },
   {
@@ -185,6 +191,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3112,
+   "passages": [
+    "The Comte de Chagny, standing up in his box, listened to all this frenzy and took part in it by loudly applauding.",
+    "He took advantage of the young man's leave of absence to show him Paris, with all its luxurious and artistic delights.",
+    "Raoul thought that Daae might go to it and he waited in the silent solitude, even hiding in the favoring shadow of a doorway."
+   ],
+   "mentions": [
+    "La Sorelli",
+    "Meg Giry",
+    "Opera"
    ]
   },
   {
@@ -216,6 +233,22 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2527,
+   "passages": [
+    "Debienne and Poligny appeared on the steps of the foyer, when she was severely called to order by the impatient Sorelli.",
+    "\"He was found, this evening, hanging in the third cellar, between a farm-house and a scene from the Roi de Lahore.\"",
+    "Does he not want anything else?' asked Richard, with the greatest coolness."
+   ],
+   "mentions": [
+    "Jammes",
+    "Joseph Buquet",
+    "La Sorelli",
+    "M. Debienne",
+    "M. Moncharmin",
+    "M. Poligny",
+    "Meg Giry",
+    "Opera"
    ]
   },
   {
@@ -289,6 +322,24 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4033,
+   "passages": [
+    "\"They are keeping up the joke,\" said M. Richard, \"but I don't call it funny.\"",
+    "\"Send for the inspector,\" said Richard to his secretary, who had already read the report and marked it with blue pencil.",
+    "M. Maniera, who was big and strong, like you, M. Richard, gave two blows to M. Isidore Saack, who was small and weak like M. Moncharmin, saving his presence."
+   ],
+   "mentions": [
+    "Armand Moncharmin",
+    "Christine Daae",
+    "Firmin Richard",
+    "Jammes",
+    "La Sorelli",
+    "M. Debienne",
+    "M. Moncharmin",
+    "M. Poligny",
+    "Meg Giry",
+    "Opera"
    ]
   },
   {
@@ -330,6 +381,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5543,
+   "passages": [
+    "After the famous gala night, she sang once at the Duchess de Zurich's; but this was the last occasion on which she was heard in private.",
+    "No one ever sees the Angel; but he is heard by those who are meant to hear him.",
+    "The door of the sacristy opened in the middle of that bony structure, as is often seen in old Breton churches."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Comte de Chagny",
+    "M. Richard",
+    "Opera",
+    "Parisian",
+    "Raoul"
    ]
   },
   {
@@ -357,6 +422,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 882,
+   "passages": [
+    "We left M. Firmin Richard and M. Armand Moncharmin at the moment when they were deciding \"to look into that little matter of Box Five.\"",
+    "It may be that we were the sport of a kind of hallucination brought about by the semi-darkness of the theater and the partial gloom that filled Box Five."
+   ],
+   "mentions": [
+    "Armand Moncharmin",
+    "Firmin Richard",
+    "M. Debienne",
+    "M. Moncharmin",
+    "M. Poligny",
+    "M. Richard",
+    "Meg Giry",
+    "Mme. Giry",
+    "Opera"
    ]
   },
   {
@@ -384,6 +465,27 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4060,
+   "passages": [
+    "On the Saturday morning, on reaching their office, the joint managers found a letter from O.",
+    "\"We shall see,\" she said, adding a few oaths in her native Spanish with a very determined air.",
+    "The first thing they saw, on entering the box, was a box of English sweets on the little shelf of the ledge."
+   ],
+   "mentions": [
+    "Armand Moncharmin",
+    "Christine Daae",
+    "Comte de Chagny",
+    "Firmin Richard",
+    "La Carlotta",
+    "La Sorelli",
+    "M. Moncharmin",
+    "M. Richard",
+    "Meg Giry",
+    "Mme. Giry",
+    "Mr. Manager",
+    "Opera",
+    "Raoul"
    ]
   },
   {
@@ -404,6 +506,40 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2522,
+   "passages": [
+    "One afternoon he went to the managers' office to ask the reason of Christine's disappearance.",
+    "He asked in a low voice: \"What makes you think that Christine is fond of me, madame?\"",
+    "Alas, he was a very sorry guest and, leaving his brother early, found himself, by ten o'clock in the evening, in a cab, behind the Longchamp race-course."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Joseph Buquet",
+    "La Carlotta",
+    "Lotte",
+    "Meg Giry",
+    "Mme. Giry",
+    "Opera",
+    "Professor Valerius",
+    "Raoul"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3231,
+   "passages": [
+    "He no longer knew whether to pity Christine or to curse her; and he pitied and cursed her turn and turn about.",
+    "He burst into a mad laugh, while Christine gave a disconsolate moan behind her velvet mask.",
+    "It would have been quite natural if she had said, \"Poor Raoul,\" after what had happened between them."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Margarita",
+    "Opera",
+    "Raoul"
    ]
   },
   {
@@ -424,6 +560,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1682,
+   "passages": [
+    "But Raoul's stupefaction was so great that he stood there dumfounded, without a gesture, without a word.",
+    "She threw out her hands to emphasize her words and Raoul turned pale, not only because of the words which he had heard, but because he had caught sight of a plain gold ring on Christine's finger.",
+    "Thereupon, seeing the hostility with which her ward had addressed the viscount, Mamma Valerius suddenly took Christine's part."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Mme. Valerius",
+    "Raoul"
    ]
   },
   {
@@ -437,6 +584,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2453,
+   "passages": [
+    "He told her that the date of the Polar expedition had been put forward and that he would leave France in three weeks, or a month at latest.",
+    "Raoul thought that she would propose a stroll in the country, far from that building which he detested as a prison whose jailer he could feel walking within the walls ... the jailer Erik ...",
+    "As for Raoul, he saw nothing either; for, when he had Christine in front of him, nothing interested him that happened behind."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "La Carlotta",
+    "Mamma Valerius",
+    "Opera",
+    "Raoul"
    ]
   },
   {
@@ -471,6 +631,20 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 7200,
+   "passages": [
+    "\"Why?\" asked Raoul, really frightened at the aspect which this strange confidence was taking.",
+    "The shape was still holding me up and Cesar walked on, unled and sure-footed.",
+    "However, I ate a few prawns and the wing of a chicken and drank half a glass of tokay, which he had himself, he told me, brought from the Konigsberg cellars."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "La Carlotta",
+    "M. Raoul",
+    "Mamma Valerius",
+    "Opera",
+    "Raoul"
    ]
   },
   {
@@ -491,6 +665,24 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3385,
+   "passages": [
+    "\"Why do you think that you are safer in this room than on the stage?\" asked Raoul.",
+    "And, while footsteps came hurrying along the passages, Raoul sat up with outstretched arm, ready to fire again, if need be.",
+    "At nine o'clock, a sort of traveling-barouche with the curtains of its windows close-down, took its place in the rank on the Rotunda side."
+   ],
+   "mentions": [
+    "Apollo",
+    "Christine Daae",
+    "Count Philippe",
+    "Erik",
+    "La Carlotta",
+    "La Sorelli",
+    "Margarita",
+    "Opera",
+    "Raoul",
+    "Vicomte de Chagny"
    ]
   },
   {
@@ -527,6 +719,47 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1806,
+   "passages": [
+    "\"Did you shout that to them?\" asked Mercier, impatiently.",
+    "Rimy gave a grin, Mercier a sigh and seemed about to speak ... but, meeting Gabriel's eye, said nothing.",
+    "\"But what were our managers doing?\" asked Gabriel, putting on his most innocent air."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "La Carlotta",
+    "M. Moncharmin",
+    "M. Remy",
+    "M. Richard",
+    "Meg Giry",
+    "Opera",
+    "Raoul",
+    "Vicomte de Chagny"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "Raoul's first thought, after Christine Daae's fantastic disappearance, was to accuse Erik.",
+    "And, when he found that the key was no longer in the box, he nevertheless ran to the Rue Scribe.",
+    "He stopped, with his heart thumping in his chest: suppose Christine Daae had been found?"
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "Gabriel",
+    "M. Mercier",
+    "M. Mifroid",
+    "M. Remy",
+    "Meg Giry",
+    "Music",
+    "Opera",
+    "Raoul",
+    "Vicomte de Chagny"
    ]
   },
   {
@@ -575,6 +808,46 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3463,
+   "passages": [
+    "At first sight, Richard and Moncharmin thought that the notes were still there; but soon they perceived that they were not the same.",
+    "Well, it was in Box Five one evening, I found a letter addressed to myself, a sort of note written in red ink.",
+    "\"In any case,\" she yelped, \"you, M. Richard, ought to know better than I where the twenty thousand francs went to!\""
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Gabriel",
+    "M. Mercier",
+    "M. Poligny",
+    "M. Remy",
+    "M. Richard",
+    "Meg Giry",
+    "Mme. Giry",
+    "Mr. Manager",
+    "Opera"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1835,
+   "passages": [
+    "M. Richard went and placed himself at the identical spot where he had stood when he bowed to the under-secretary for fine arts.",
+    "Moncharmin shrugged his shoulders, as though to say that he did not wish to enter into details, and Richard began to think that Moncharmin was treating him in a very insupportable fashion.",
+    "\"You're quite right,\" said Moncharmin, who was really impressed."
+   ],
+   "mentions": [
+    "Joseph Buquet",
+    "M. Mercier",
+    "M. Moncharmin",
+    "M. Remy",
+    "M. Richard",
+    "Meg Giry",
+    "Mme. Giry",
+    "Music",
+    "Opera"
    ]
   },
   {
@@ -588,6 +861,25 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1602,
+   "passages": [
+    "\"M. le Commissaire, the angel is called Erik, he lives in the Opera and he is the Angel of Music!\"",
+    "As for Mifroid, he looked at the managers and at Raoul by turns and wondered whether he had strayed into a lunatic asylum.",
+    "\"Across Paris?\" asked poor Raoul, in a hoarse voice."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Comte de Chagny",
+    "Erik",
+    "La Carlotta",
+    "La Sorelli",
+    "M. Mifroid",
+    "M. Raoul",
+    "Music",
+    "Opera",
+    "Raoul",
+    "Vicomte de Chagny"
    ]
   },
   {
@@ -601,6 +893,80 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1951,
+   "passages": [
+    "\"I hope, M. de Chagny,\" he said, \"that you have not betrayed Erik's secret?\"",
+    "\"Sir,\" said the Persian, \"your tall hat will be in your way: you would do well to leave it in the dressing-room.\"",
+    "Raoul looked at him in amazement; but the Persian made a sign to him to be silent and pointed to the glass ..."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Count Philippe",
+    "Erik",
+    "Music",
+    "Opera",
+    "Raoul"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 5194,
+   "passages": [
+    "At last, the Persian decided to make a movement; and Raoul heard him slip on his knees and feel for something in the dark with his groping hands.",
+    "Telling Raoul to stay where he was, he ran up a few steps of the staircase which they had just left and then returned.",
+    "\"I ought to have remembered that Erik talked to me about the rat-catcher,\" said the Persian."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "Joseph Buquet",
+    "La Carlotta",
+    "M. Mifroid",
+    "M. Pedro Gailhard",
+    "Opera",
+    "Persian",
+    "Raoul"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 4640,
+   "passages": [
+    "One day, when I thought myself alone, I stepped into the boat and rowed toward that part of the wall through which I had seen Erik disappear.",
+    "Christine Daae left the house on the lake and returned to it several times, without, apparently, being forced to do so.",
+    "Christine Daae's abduction in the Prison Act, which naturally surprised everybody, found me prepared."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Count Philippe",
+    "Erik",
+    "Joseph Buquet",
+    "Opera",
+    "Persian",
+    "Raoul",
+    "Vicomte de Chagny"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2067,
+   "passages": [
+    "And we thought only of the possibility of warning Christine Daae of our presence, unknown to the monster.",
+    "When we heard this, M. de Chagny and I gave a yell of fury.",
+    "Suddenly, the organ and the voice ceased so suddenly that M. de Chagny sprang back, on the other side of the wall, with emotion."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "Raoul",
+    "Vicomte de Chagny"
    ]
   },
   {
@@ -614,6 +980,54 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1986,
+   "passages": [
+    "We heard hurried steps, Christine running back to the Louis-Philippe room, as though to seek shelter on the other side of our wall.",
+    "Erik, Erik, say you are only trying to frighten me! ...",
+    "It is in Carlotta's throat, in Carlotta's golden throat, in Carlotta's crystal throat, as I live!"
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "La Carlotta",
+    "Vicomte de Chagny"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 3654,
+   "passages": [
+    "But, though this outlet looked like an ordinary door on Christine's side, it was absolutely invisible to us.",
+    "At last, I saw M. de Chagny raise himself on his elbow and point to a spot on the horizon.",
+    "When we reached the mirror, M. de Chagny licked it ... and I also licked the glass."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "Joseph Buquet",
+    "Persian",
+    "Vicomte de Chagny"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2372,
+   "passages": [
+    "We were all to be blown up in the middle of the performance ... if Christine Daae said no!",
+    "The idea had come to me—for I knew my Erik—that the monster had perhaps deceived the girl once more.",
+    "The Vicomte de Chagny, realizing that there was nothing left to do but pray, went down on his knees and prayed."
+   ],
+   "mentions": [
+    "Christine Daae",
+    "Erik",
+    "Opera",
+    "Raoul",
+    "Vicomte de Chagny"
    ]
   },
   {
@@ -676,6 +1090,35 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 8040,
+   "passages": [
+    "When I went to see him, he was still living in his little flat in the Rue de Rivoli, opposite the Tuileries.",
+    "His heart was full of pity, but he took care to keep his eyes fixed on the trees in the Tuileries gardens, lest he should see the monster's face.",
+    "When the Shah-in-Shah found himself the possessor of this gem, he ordered Erik's yellow eyes to be put out."
+   ],
+   "mentions": [
+    "Apollo",
+    "Christine Daae",
+    "Comte de Chagny",
+    "Count Philippe",
+    "Erik",
+    "La Sorelli",
+    "M. Debienne",
+    "M. Faure",
+    "M. Mifroid",
+    "M. Moncharmin",
+    "M. Poligny",
+    "Mamma Valerius",
+    "Margarita",
+    "Meg Giry",
+    "Mme. Giry",
+    "Music",
+    "Opera",
+    "Persian",
+    "Raoul",
+    "Swedish",
+    "Vicomte de Chagny"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-insidious-dr-fu-manchu",
  "rank": 112,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 173,
  "title": "The Insidious Dr. Fu Manchu",
  "author": "Sax Rohmer",
@@ -77,6 +77,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2232,
+   "passages": [
+    "It was Nayland Smith—whom I had thought to be in Burma!",
+    "In the hall a man who unmistakably was a Scotland Yard official stood talking to a footman.",
+    "It was open for a minute or less about ten-twenty-five, when a message came for Sir Crichton."
    ]
   },
   {
@@ -104,6 +110,33 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2651,
+   "passages": [
+    "\"It was you who heard a cry of some kind at the rear of the house about the time of Sir Crichton's death?\"",
+    "By what agency had Sir Crichton met his death?",
+    "To our great good fortune, she has formed a sudden predilection, characteristically Oriental, for yourself."
+   ],
+   "mentions": [
+    "Inspector Weymouth",
+    "Mr. Burboyne",
+    "Sir Crichton"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2036,
+   "passages": [
+    "After at least one unsuccessful attempt to kill Sir Crichton—you recall that he thought there was something concealed in his study on a previous occasion?—Fu-Manchu hit upon the perfumed envelopes.",
+    "Fu-Manchu has dacoits in his train, and probably it is one who operates the Zayat Kiss, since it was a dacoit who watched the window of the study this evening.",
+    "As I turned and switched on the light Nayland Smith dropped limply into a chair, leaning his head upon his hands."
+   ],
+   "mentions": [
+    "Dr. Cleeve",
+    "Dr. Fu-Manchu",
+    "Sir Crichton"
    ]
   },
   {
@@ -149,6 +182,35 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3187,
+   "passages": [
+    "Of intent, I think, he avoided any reference to the circumstances which first had brought him in contact with the sinister genius of the Yellow Movement.",
+    "Mentally, I had looked again upon the dead Sir Crichton Davey, and with Smith had waited in the dark for the dreadful thing that had killed him.",
+    "Irreconcilable as the thing may be with Western ideas, Nayland Smith had really told me that he believed the girl to be a slave."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "Sir Crichton"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1805,
+   "passages": [
+    "\"Shen-Yan's is a dope-shop in one of the burrows off the old Ratcliff Highway,\" said Inspector Weymouth.",
+    "\"I don't,\" said Smith; \"but it is the first clew we have had pointing to one of his haunts, and time means precious lives where Dr. Fu-Manchu is concerned.\"",
+    "\"Only a gasworks,\" came Smith's voice, and I knew that he, too, had been watching those elfin fires."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Inspector Ryman",
+    "Inspector Weymouth",
+    "Mr. Cadby",
+    "Nayland Smith"
    ]
   },
   {
@@ -183,6 +245,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3436,
+   "passages": [
+    "\"Kop 'old o' that,\" he said, and thrust a coin into the Chinaman's yellow paw.",
+    "Footsteps on the stair, and the Chinaman reappeared, recrossed the floor, and went out.",
+    "Nayland Smith stood upon the lowest iron rung … supported by the hideous, crook-backed Chinaman, who stood upon the rung above!"
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Inspector Ryman",
+    "Inspector Weymouth",
+    "Mr. Cadby",
+    "Nayland Smith"
    ]
   },
   {
@@ -207,6 +282,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2614,
+   "passages": [
+    "\"Well,\" said Nayland Smith, joining me at the window, \"we had dared to hope him dead, but we know now that he lives!\"",
+    "My daughter, too, saw this prowling person, over by the Roman castrum, and described him as a yellow man.",
+    "\"I am sorry to have to press you, Mr. Eltham,\" he said, \"but what was the nature of the warning to which you referred, and from whom did it come?\""
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Petrie",
+    "Mr. Smith",
+    "Nayland Smith"
    ]
   },
   {
@@ -220,6 +307,19 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2305,
+   "passages": [
+    "But none was before me when I leaped over the threshold and saw Miss Eltham prone by the French windows.",
+    "There isn't a rathole left unaccounted for; and as for a tunnel under the moat, the house stands on a solid mass of Roman masonry, a former camp of Hadrian's time.",
+    "By the lawn edge we came upon Denby, half dressed; and almost immediately Edwards the gardener also appeared."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Petrie",
+    "Mr. Denby",
+    "Mr. Eltham",
+    "Nayland Smith"
    ]
   },
   {
@@ -240,6 +340,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2689,
+   "passages": [
+    "\"That line of speculation soon takes us out of our depth, Petrie,\" he said.",
+    "\"Bear more to the right, Edwards,\" I heard Nayland Smith cry directly ahead of me.",
+    "Mr. Eltham joined us, uttered one short, dry sob, and dropped upon his knees."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Miss Eltham",
+    "Mr. Denby",
+    "Mr. Eltham",
+    "Mr. Smith",
+    "Nayland Smith"
    ]
   },
   {
@@ -263,6 +378,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1843,
+   "passages": [
+    "The Assistant Crown Solicitor, who prosecuted, asked for a remand until Monday, which was granted.",
+    "Long ago we had placed the name of Sir Lionel Barton upon the list of those whose lives stood between Fu-Manchu and the attainment of his end.",
+    "\"I called at Scotland Yard and sent a man down to watch the house, but—\""
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Mr. Eltham",
+    "Nayland Smith",
+    "Sir Crichton"
    ]
   },
   {
@@ -304,6 +432,40 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3088,
+   "passages": [
+    "Stepping out before the porch of the long, squat building, I saw that it was banked in, as Smith had said, by trees and shrubs.",
+    "Smith sprang upright and turned with an extraordinary expression to Inspector Weymouth.",
+    "In brief terms Smith detailed the happenings of the night—or so much as he knew of them."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "Mr. Smith",
+    "Nayland Smith",
+    "Sir Lionel"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2492,
+   "passages": [
+    "\"It looks, on the face of it, more like a case for the Psychical Research people than for a plain Civil Servant, lately of Mandalay,\" he had said only that morning.",
+    "\"To-night I had no time to make myself an English miss,\" she said, wrapping her cloak quickly about her.",
+    "We entered my bedroom, and there, as I turned on the light, I saw that Smith's tanned face was unusually drawn, and touched with pallor."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "M. Page le Roi",
+    "Nayland Smith",
+    "Sir Lionel",
+    "Strozza"
    ]
   },
   {
@@ -319,6 +481,71 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2675,
+   "passages": [
+    "My veins were filled with liquid fire, and but that stygian darkness was about me, I told myself that I must have seen the smoke arising from my burning body.",
+    "The girl was gone, even as I told myself that she was an houri, and that I, though a Christian, had been consigned by some error to the paradise of Mohammed.",
+    "\"One of my pets, Mr. Smith,\" he said, suddenly opening his eyes fully so that they blazed like green lamps."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Mr. Smith",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2400,
+   "passages": [
+    "The scraping and clicking which told of Smith's efforts ceased.",
+    "Indeed, I began seriously to doubt if this stream whereon we floated, whose waters plashed and tinkled about us, were the Thames, the Tigris, or the Styx.",
+    "We had exactly fourteen minutes in which to catch the last train to Waterloo; and we caught it."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Englishman",
+    "Mr. Graham Guthrie",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2602,
+   "passages": [
+    "Then, going parallel with the Strand, but on the Embankment level, we ran round the back of the great hotel, and came to double doors which were open.",
+    "Some invisible herald went ahead of the dreadful Chinaman, proclaiming his coming to every nerve in one's body.",
+    "When, later, we stood looking down upon the mutilated thing which had been brought in from where it fell, Smith showed me a mark on the brow—close beside the wound where his bullet had entered."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "King Fear",
+    "Mr. Graham Guthrie",
+    "Mr. Smith",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3056,
+   "passages": [
+    "Thus far we had drawn blank, but the place for which Smith and I were making now came clearly into view: an old mansion situated in extensive walled grounds.",
+    "It was with an uncomfortable feeling that my phantom foe might be aiming a second knife at my back that I turned away and hastened towards Smith.",
+    "He murdered a fisherman thirty miles above Prome only a month before I left."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Nayland Smith",
+    "Sir Crichton"
    ]
   },
   {
@@ -332,6 +559,19 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3656,
+   "passages": [
+    "Ten minutes' steady tramping brought us within sight of the Thames.",
+    "We mounted the rising and dipping ladder, all reached the pier, and strode out across the flats, the Chinaman always under close cover of Smith's revolver.",
+    "That Smith had burst the latch I felt assured, but by some divine accident my weak hands found the bolt."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Mr. Smith",
+    "Nayland Smith"
    ]
   },
   {
@@ -352,6 +592,35 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3405,
+   "passages": [
+    "With the fading of the crescent of Islam I had thought such things to have passed.",
+    "Scarce heeding what course we followed, we had come now to Piccadilly Circus, and had walked out into the heart of the night's traffic.",
+    "He began restlessly pacing about the room, sometimes stopping before the locked safe and frequently glancing at Norris West."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "Mr. Smith",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1968,
+   "passages": [
+    "\"Every fact you can remember, Mr. West, please,\" he said tersely; \"and be as brief as you possibly can.\"",
+    "\"You gave away the secret of the lock combination!\" rapped Smith.",
+    "Only Fu-Manchu, I think, would have thought of employing Indian hemp."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Inspector Weymouth",
+    "Mr. Norris",
+    "Mr. Smith"
    ]
   },
   {
@@ -365,6 +634,18 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1546,
+   "passages": [
+    "\"They do,\" said Smith, glancing impatiently at his watch.",
+    "\"Then it has not dawned upon you?\" cried Smith excitedly, as the cab turned into the station.",
+    "Inspector Weymouth stood with us, a badly puzzled man."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "Nayland Smith"
    ]
   },
   {
@@ -401,6 +682,37 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3175,
+   "passages": [
+    "He had but recently returned from the East, and now, after a short illness, had died from some affection of the heart.",
+    "In the growing dark of an evening shortly following I stood idly turning over some of the works exposed for sale outside a second-hand bookseller's in New Oxford Street.",
+    "Then all the wonders I had heard of this man became possible, and with an awe which any other physician who had examined Aziz must have felt, I admitted him a miracle-worker."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Edwards",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 912,
+   "passages": [
+    "Nayland Smith began stuffing mixture into the hot pipe-bowl, and dropping an almost equal quantity on the floor.",
+    "Nayland Smith suddenly turned, and the expression upon his face amazed me.",
+    "Conversation lapsed, until, just as the cab turned into the station, Smith said: \"Should you consider Lord Southery to have been the first constructive engineer of his time, Petrie?\""
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Karamaneh",
+    "Lord Southery",
+    "Nayland Smith"
    ]
   },
   {
@@ -416,6 +728,21 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2264,
+   "passages": [
+    "The sleek little man in the dress suit, who looked like a head waiter (but was the trusted legal adviser of the house of Southery) puffed at his cigar indignantly.",
+    "\"God be my witness that I doubt it,\" replied Henderson, and opened the door.",
+    "Although I could not see my friend, I became aware that Nayland Smith had his revolver in his hand, and I reached into my pocket for mine."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Karamaneh",
+    "Lord Southery",
+    "Mr. Smith",
+    "Nayland Smith"
    ]
   },
   {
@@ -429,6 +756,21 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3085,
+   "passages": [
+    "These youthful and unbalanced reformers, in conjunction with older but no less ill-balanced provincial politicians, may be said to represent Young China.",
+    "Despite the girl's assurance, we knew that proximity to the sinister Chinaman must be fraught with danger.",
+    "Those glances sent my blood dancing; for Karamaneh was an Eastern jewel which any man of flesh and blood must have coveted had he known it to lie within his reach."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Lord Southery",
+    "Nayland Smith"
    ]
   },
   {
@@ -442,6 +784,63 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1759,
+   "passages": [
+    "And I found time to compare the strength of the little brown man with that of a Nile beetle, which can raise many times its own weight.",
+    "Now, holding a lantern above his head, the deviser of the trap whereinto we, mouselike, had blindly entered, came through the cellars, following the brown man who carried Weymouth.",
+    "You, in England, are familiar with the death of the common house-fly—which is found attached to the window-pane by a coating of white mold."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Mr. Commissioner Nayland Smith",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1537,
+   "passages": [
+    "He seemed to have formed the singular determination to smuggle me into China—but what did he purpose in the case of Weymouth, and in the case of Nayland Smith?",
+    "Mr. Smith, I fear you know more of my plans than I had deemed it possible for you to have learned, and I am anxious to know if you have a confidant.",
+    "Weymouth had one big hand at the Doctor's yellow throat; with his left he grasped the Chinaman's right."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Inspector Ryman",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Mr. Smith",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1844,
+   "passages": [
+    "Karamaneh, who nestled beside me like a frightened child, shivered; and I knew that the needle had done its work, despite Weymouth's giant strength.",
+    "Nayland Smith asked the girl on one occasion if the Chinaman had had a private sea-going vessel, and she replied in the affirmative.",
+    "The news of that tragic happening out in the mist upon the Thames had prostrated poor Mrs. Weymouth."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Inspector Ryman",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Mr. Weymouth",
+    "Nayland Smith",
+    "Shen-Yan"
    ]
   },
   {
@@ -471,6 +870,60 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2312,
+   "passages": [
+    "One afternoon we found ourselves at an exhibition of water colors in Bond Street.",
+    "Then, over the heads of a group of people who stood by the doorway, I saw Smith peering at someone—at someone who passed across the outer room.",
+    "When he was not in London—that is, during the greater part of each year—no one knew where he went."
+   ],
+   "mentions": [
+    "Aziz",
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Mr. Smith",
+    "Mr. Weymouth",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2073,
+   "passages": [
+    "Not another word did he speak, until we stood at the gate of Maple Cottage.",
+    "Nayland Smith stood upon the rug before the hearth, swinging from one foot to the other, in his nervously restless way.",
+    "Nayland Smith, gaunt and wild-eyed, and trembling yet with his tremendous exertions, turned to the man whom I knew to be the messenger from Scotland Yard."
+   ],
+   "mentions": [
+    "Dr. Fu-Manchu",
+    "Inspector Weymouth",
+    "Nayland Smith"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1982,
+   "passages": [
+    "\"We arrested Professor Jenner Monde as he came in, sir,\" reported the man who had opened the door.",
+    "\"The God of Cathay hear me,\" he said, with a deep, guttural note in his voice—\"I swear—\"",
+    "It has been asked of me: Was there no possibility of Fu-Manchu's having eluded us in the ensuing confusion?"
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Fu-Manchu",
+    "Dr. Petrie",
+    "Inspector Weymouth",
+    "Karamaneh",
+    "Mr. Smith",
+    "Nayland Smith",
+    "Professor Jenner Monde"
    ]
   }
  ]

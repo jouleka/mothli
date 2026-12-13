@@ -1,7 +1,7 @@
 {
  "slug": "what-men-live-by-and-other-tales",
  "rank": 274,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6157,
  "title": "What Men Live By, and Other Tales",
  "author": "Leo Tolstoy, graf",
@@ -11,7 +11,7 @@
  ],
  "minutes": 81,
  "short": "What Men Live By, and Other Tales",
- "chapters": 25,
+ "chapters": 24,
  "cover": true,
  "authors": [
   {
@@ -34,6 +34,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 557,
+   "passages": [
+    "By this time he had nearly reached the shrine at the bend of the road.",
+    "“What are you doing, Simon?” said he to himself."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter 2",
    "people": [
@@ -44,6 +54,11 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 612,
+   "passages": [
+    "As he stood there, Simon saw that his body was clean and in good condition, his hands and feet shapely, and his face good and kind.",
+    "So Simon walked towards his home, and the stranger kept up with him, walking at his side."
    ]
   },
   {
@@ -57,6 +72,41 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 954,
+   "passages": [
+    "“If Simon has had some dinner in town,” thought she, “and does not eat much for supper, the bread will last out another day.”",
+    "Having entered, he stood, neither moving, nor raising his eyes, and Matryona thought: “He must be a bad man—he’s afraid.”"
+   ],
+   "mentions": [
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 714,
+   "passages": [
+    "Angry words rose to Matryona’s lips, but she looked at the stranger and was silent.",
+    "And Matryona was touched with pity for the stranger, and began to feel fond of him."
+   ],
+   "mentions": [
+    "Matryona",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 303,
+   "passages": [
+    "This surprised Simon, but he said, “Men who want to learn can learn anything.”"
+   ],
+   "mentions": [
+    "Matryona",
+    "Simon"
    ]
   },
   {
@@ -70,6 +120,110 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 886,
+   "passages": [
+    "Up jumped Matryona and opened the door wide.",
+    "“Mind,” said the gentleman to Michael, “remember to make them so that they will last me a year.”"
+   ],
+   "mentions": [
+    "Matryona",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 583,
+   "passages": [
+    "Matryona was accustomed to seeing boots made, and she looked and saw that Michael was not cutting the leather for boots, but was cutting it round.",
+    "Hardly had he begun to rebuke Michael, when “rat-tat” went the iron ring that hung at the door."
+   ],
+   "mentions": [
+    "Matryona",
+    "Michael",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 655,
+   "passages": [
+    "He never now asked him where he came from, and only feared lest Michael should go away.",
+    "Simon glanced at Michael and saw that he had left his work and was sitting with his eyes fixed on the little girls."
+   ],
+   "mentions": [
+    "Matryona",
+    "Michael",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 573,
+   "passages": [
+    "They hardly got him home before his soul went to God; and that same week his wife gave birth to twins—these little girls.",
+    "And Matryona sighed, and said: “The proverb is true that says, ‘One may live without father or mother, but one cannot live without God.’”"
+   ],
+   "mentions": [
+    "Matryona",
+    "Michael"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 620,
+   "passages": [
+    "And I smiled three times, because God sent me to learn three truths, and I have learnt them.",
+    "When she saw me, she understood that God had sent me for her soul, and she wept and said: ‘Angel of God!"
+   ],
+   "mentions": [
+    "Michael",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 797,
+   "passages": [
+    "And Simon and Matryona understood who it was that had lived with them, and whom they had clothed and fed.",
+    "And when she brought me food and looked at me, I glanced at her and saw that death no longer dwelt in her; she had become alive, and in her, too, I saw God."
+   ],
+   "mentions": [
+    "Matryona",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 374,
+   "passages": [
+    "And when Simon came to himself the hut stood as before, and there was no one in it but his own family."
+   ],
+   "mentions": [
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 1570,
+   "passages": [
+    "And learned men came to the King, but they all answered his questions differently.",
+    "“You are tired,” said the King, “let me take the spade and work awhile for you.”",
+    "“Forgive me!” said the bearded man in a weak voice, when he saw that the King was awake and was looking at him."
    ]
   },
   {
@@ -104,6 +258,32 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2808,
+   "passages": [
+    "In the town of Surat, in India, was a coffee-house where many travellers and foreigners from all parts of the world met and conversed.",
+    "“Yes, yes,” said the rest, turning to the Chinaman, “let us hear what you think on the subject.”",
+    "And the Englishman took a stick and, drawing circles on the sand, tried to explain how the sun moves in the heavens and goes round the world."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 498,
+   "passages": [
+    "The younger sister was piqued, and in turn disparaged the life of a tradesman, and stood up for that of a peasant.",
+    "But the Devil had been sitting behind the oven, and had heard all that was said."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 697,
+   "passages": [
+    "All through that summer Pahom had much trouble because of this steward; and he was even glad when winter came and the cattle had to be stabled.",
+    "Having done this, Pahom chose out a farm of forty acres, some of it wooded, and went to the lady to bargain for it."
    ]
   },
   {
@@ -117,6 +297,40 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 881,
+   "passages": [
+    "After a time Pahom’s neighbours began to bear him a grudge for this, and would now and then let their cattle on his land on purpose.",
+    "The stranger answered that he came from beyond the Volga, where he had been working."
+   ],
+   "mentions": [
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 851,
+   "passages": [
+    "He stood treat to the Elders, and obtained the necessary documents.",
+    "“If it were my own land,” thought Pahom, “I should be independent, and there would not be all this unpleasantness.”"
+   ],
+   "mentions": [
+    "Pahom"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 583,
+   "passages": [
+    "On and on they went until they had gone more than three hundred miles, and on the seventh day they came to a place where the Bashkirs had pitched their tents.",
+    "They were quite ignorant, and knew no Russian, but were good-natured enough."
+   ],
+   "mentions": [
+    "Pahom"
    ]
   },
   {
@@ -130,6 +344,64 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 592,
+   "passages": [
+    "The interpreter said, “This is our Chief himself.”",
+    "“We do not know how to reckon it out,” said the Chief."
+   ],
+   "mentions": [
+    "Pahom"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 428,
+   "passages": [
+    "He wondered who it could be, and rose and went out, and he saw the Bashkir Chief sitting in front of the tent holding his side and rolling about with laughter."
+   ],
+   "mentions": [
+    "Chief",
+    "Pahom"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 948,
+   "passages": [
+    "They ascended a hillock (called by the Bashkirs a shikhan) and dismounting from their carts and their horses, gathered in one spot.",
+    "So Pahom hurriedly dug a hole, and turned straight towards the hillock."
+   ],
+   "mentions": [
+    "Chief",
+    "Pahom"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 669,
+   "passages": [
+    "Pahom went straight towards the hillock, but he now walked with difficulty.",
+    "And he ran on and on, and drew near and heard the Bashkirs yelling and shouting to him, and their cries inflamed his heart still more."
+   ],
+   "mentions": [
+    "Chief",
+    "Pahom"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 88,
+   "passages": [
+    "The brick oven in a Russian peasant’s hut is usually built so as to leave a flat top, large enough to lie on, for those who want to sleep in a warm place."
    ]
   }
  ]

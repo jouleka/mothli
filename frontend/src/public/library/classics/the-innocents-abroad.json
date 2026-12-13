@@ -1,7 +1,7 @@
 {
  "slug": "the-innocents-abroad",
  "rank": 197,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3176,
  "title": "The Innocents Abroad",
  "author": "Mark Twain",
@@ -68,6 +68,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2639,
+   "passages": [
+    "From Gibraltar, running along the coasts of Spain and France, Marseilles will be reached in three days.",
+    "Leaving Joppa, the next point of interest to visit will be Alexandria, which will be reached in twenty-four hours.",
+    "The “Drummer Boy of the Potomac” deserted, and lo, we had never a celebrity left!"
    ]
   },
   {
@@ -81,6 +87,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1340,
+   "passages": [
+    "If I met a dozen individuals during that month who were not going to Europe shortly, I have no distinct remembrance of it now.",
+    "Not any passenger that sailed in the Quaker City will withhold his endorsement of what I have just said.",
+    "We steamed down to the foot of the harbor and came to anchor."
    ]
   },
   {
@@ -108,6 +120,59 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1281,
+   "passages": [
+    "We could not properly begin a pleasure excursion on Sunday; we could not offer untried stomachs to so pitiless a sea as that.",
+    "He put his hand on his stomach and said, “Oh, my!” and then staggered away and fell over the coop of a skylight.",
+    "It was Captain Duncan, chief of the expedition."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2568,
+   "passages": [
+    "The devotions consisted only of two hymns from the Plymouth Collection and a short prayer, and seldom occupied more than fifteen minutes.",
+    "After prayers the Synagogue shortly took the semblance of a writing school.",
+    "It ain’t good sense, it ain’t good reason, it ain’t good Christianity, it ain’t common human charity."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 2212,
+   "passages": [
+    "It was becoming an old moon to the friends we had left behind us, but to us Joshuas it stood still in the same place and remained always the same.",
+    "Finally we stood to sea and bore away for San Miguel, and Flores shortly became a dome of mud again and sank down among the mists, and disappeared.",
+    "Here and there in the doorways we saw women with fashionable Portuguese hoods on."
+   ],
+   "mentions": [
+    "Mr. Blucher"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2212,
+   "passages": [
+    "The community is eminently Portuguese—that is to say, it is slow, poor, shiftless, sleepy, and lazy.",
+    "We visited a Jesuit cathedral nearly two hundred years old and found in it a piece of the veritable cross upon which our Saviour was crucified.",
+    "Every street in Horta is handsomely paved with the heavy Russ blocks, and the surface is neat and true as a floor—not marred by holes like Broadway."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 4320,
+   "passages": [
+    "Everybody was sent scampering to the deck at seven o’clock this lovely morning of the thirtieth of June with the glad news that land was in sight!",
+    "Gibraltar has stood several protracted sieges, one of them of nearly four years’ duration (it failed), and the English only captured it by stratagem.",
+    "He told one of them a couple of our gunboats could come here and knock Gibraltar into the Mediterranean Sea!"
    ]
   },
   {
@@ -121,6 +186,12 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "Let those who went up through Spain make the best of it—these dominions of the Emperor of Morocco suit our little party well enough.",
+    "Men who had seen the infant Saviour in the Virgin’s arms have stood upon it, maybe.",
+    "The stratagem was good while it was unsuspected, but after that the marauders simply gave the sagacious United States mail an emetic and sat down to wait."
    ]
   },
   {
@@ -134,6 +205,12 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2035,
+   "passages": [
+    "About the first adventure we had yesterday afternoon, after landing here, came near finishing that heedless Blucher.",
+    "The Muhammadans’ comes on Friday, the Jews’ on Saturday, and that of the Christian Consuls on Sunday.",
+    "But she never gave it up until the Spanish soldiers had eaten up all the cats."
    ]
   },
   {
@@ -154,6 +231,43 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2301,
+   "passages": [
+    "It was in all respects a characteristic Mediterranean day—faultlessly beautiful.",
+    "Captain Duncan made a good speech; he made the only good speech of the evening.",
+    "With winning French politeness the officers merely opened and closed our satchels, declined to examine our passports, and sent us on our way."
+   ],
+   "mentions": [
+    "Captain Duncan"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1879,
+   "passages": [
+    "They showed us a miniature cemetery there—a copy of the first graveyard that was ever in Marseilles, no doubt.",
+    "Romulus was here before he built Rome, and thought something of founding a city on this spot, but gave up the idea.",
+    "We hired a sailboat and a guide and made an excursion to one of the small islands in the harbor to visit the Castle d’If."
+   ],
+   "mentions": [
+    "Dan"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3702,
+   "passages": [
+    "We knew then what the poet meant when he sang of: “—thy cornfields green, and sunny vines, O pleasant land of France!”",
+    "“No blame attached to the officers”—that lying and disaster-breeding verdict so common to our softhearted juries is seldom rendered in France.",
+    "The truth is, as I believe I have since found out, that they have no barber shops worthy of the name in Paris—and no barbers, either, for that matter."
+   ],
+   "mentions": [
+    "Dan"
    ]
   },
   {
@@ -169,6 +283,30 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3217,
+   "passages": [
+    "He said the national Exposition had drawn such multitudes of Englishmen and Americans to Paris that it would be next to impossible to find a good guide unemployed.",
+    "One day Dan happened to mention that he thought of buying three or four silk dress patterns for presents.",
+    "We went there on our third day in Paris—and we stayed there nearly two hours."
+   ],
+   "mentions": [
+    "Dan"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2614,
+   "passages": [
+    "Next we went to visit the Morgue, that horrible receptacle for the dead who die mysteriously and leave the manner of their taking off a dismal secret.",
+    "Ferguson said an American—a New Yorker—kept the place, and was carrying on quite a stirring opposition to the Jardin Mabille.",
+    "We visited the Louvre, at a time when we had no silk purchases in view, and looked at its miles of paintings by the old masters."
+   ],
+   "mentions": [
+    "Dan",
+    "Mr. Ferguson"
    ]
   },
   {
@@ -212,6 +350,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3870,
+   "passages": [
+    "She spent the most of her childhood in the convent of Argenteuil—never heard of Argenteuil before, but suppose there was really such a place.",
+    "Abelard returned secretly and carried Heloise away to Palais, in Brittany, his native country.",
+    "We came near going to Geneva, but have concluded to return to Marseilles and go up through Italy from Genoa."
+   ],
+   "mentions": [
+    "George",
+    "Mr. Ferguson"
    ]
   },
   {
@@ -225,6 +373,34 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1693,
+   "passages": [
+    "He took a tract of land sixty miles in circumference and set to work to make this park and build this palace and a road to it from Paris.",
+    "In a room of the Petit Trianon stood the furniture, just as poor Marie Antoinette left it when the mob came and dragged her and the King to Paris, never to return.",
+    "It is these savage-looking ruffians who storm the splendid halls of the Tuileries occasionally, and swarm into Versailles when a king is to be called to account."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3392,
+   "passages": [
+    "The first night the sailors of a British ship, being happy with grog, came down on the pier and challenged our sailors to a free fight.",
+    "When we demanded an explanation of his conduct he only shrugged his shoulders and answered in barbarous Italian.",
+    "Their warehouses were the great distributing depots from whence the costly merchandise of the East was sent abroad over Europe."
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2971,
+   "passages": [
+    "Raphael, Angelo, Canova—giants like these gave birth to the designs, and their own pupils carved them.",
+    "We loitered about gazing aloft at the monster windows all aglow with brilliantly colored scenes in the lives of the Saviour and his followers.",
+    "Marco Compioni was the architect who designed the wonderful structure more than five hundred years ago, and it took him forty-six years to work out the plan and get it ready to hand over to the builders."
    ]
   },
   {
@@ -245,6 +421,27 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4576,
+   "passages": [
+    "That was what the guide asked when we were looking up at the bronze horses on the Arch of Peace.",
+    "But at the same time the thought will intrude itself upon me, How can they see what is not visible?",
+    "We took an open barouche and drove two miles out of Milan to “see ze echo,” as the guide expressed it."
+   ],
+   "mentions": [
+    "Dan",
+    "Frenchman"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2317,
+   "passages": [
+    "We lunched at the curious old town of Como, at the foot of the lake, and then took the small steamer and had an afternoon’s pleasure excursion to this place,—Bellaggio.",
+    "It is as crooked as any brook, and only from one-quarter to two-thirds as wide as the Mississippi.",
+    "It means grasshopper soup, the favorite dish of the Digger tribe,—and of the Pi-utes as well."
    ]
   },
   {
@@ -268,6 +465,15 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2552,
+   "passages": [
+    "They said it was two hours, by carriage to the ancient city of Bergamo, and that we would arrive there in good season for the railway train.",
+    "He plunged into the carnage of a hundred battles, but his good Excalibur always brought him out alive, albeit often sorely wounded.",
+    "Body of Bacchus! am I a dog that I am to be assailed with polysyllabled blasphemy like to this?"
+   ],
+   "mentions": [
+    "Dan"
    ]
   },
   {
@@ -281,6 +487,12 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3604,
+   "passages": [
+    "We reached Venice at eight in the evening, and entered a hearse belonging to the Grand Hotel d’Europe.",
+    "If the awful Three found no proof, ten to one they would drown him anyhow, because he was a deep rascal, since his plots were unsolvable.",
+    "It is built entirely of precious marbles, brought from the Orient--nothing in its composition is domestic."
    ]
   },
   {
@@ -294,6 +506,18 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4638,
+   "passages": [
+    "Human nature is very much the same all over the world; and it is so like my dear native home to see a Venetian lady go into a store and buy ten cents’ worth of blue ribbon and have it sent home in a scow.",
+    "We have seen Tintoretto’s monster picture, which is seventy-four feet long and I do not know how many feet high, and thought it a very commodious picture.",
+    "They came to Venice while he was an infant."
+   ],
+   "mentions": [
+    "Dan",
+    "Frenchman",
+    "George",
+    "Venice"
    ]
   },
   {
@@ -307,6 +531,15 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3281,
+   "passages": [
+    "Some of the Quaker City ’s passengers had arrived in Venice from Switzerland and other lands before we left there, and others were expected every day.",
+    "A Pisan antiquarian gave me an ancient tear-jug which he averred was full four thousand years old.",
+    "She has but one thing left to boast of, and that is not much, viz: she is the second city of Tuscany."
+   ],
+   "mentions": [
+    "Venice"
    ]
   },
   {
@@ -327,6 +560,16 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3260,
+   "passages": [
+    "She squandered millions of francs on a navy which she did not need, and the first time she took her new toy into action she got it knocked higher than Gilderoy’s kite--to use the language of the Pilgrims.",
+    "The expedition sent to Jerusalem to seize it got into trouble and could not accomplish the burglary, and so the centre of the mausoleum is vacant now.",
+    "This Civita Vecchia is the finest nest of dirt, vermin and ignorance we have found yet, except that African perdition they call Tangier, which is just like it."
+   ],
+   "mentions": [
+    "Mr. Ferguson",
+    "Venice"
    ]
   },
   {
@@ -347,6 +590,12 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 6405,
+   "passages": [
+    "Yet I knew it was a good deal more than half as high as Niagara Falls.",
+    "They have twelve small pillars, in St. Peter’s, which came from Solomon’s Temple.",
+    "Since it was necessary that the new sect called Christians should be exterminated, the people judged it wise to make this work profitable to the State at the same time, and entertaining to the public."
    ]
   },
   {
@@ -367,6 +616,19 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3939,
+   "passages": [
+    "He found that country, and our ways of life, there, in those early days, different from life in New England or Paris.",
+    "Guides know about enough English to tangle every thing up so that a man can make neither head or tail of it.",
+    "Under other circumstances I should have felt a curiosity to know what Philip had for dinner."
+   ],
+   "mentions": [
+    "Dan",
+    "Frenchman",
+    "George",
+    "Mr. Ferguson",
+    "Venice"
    ]
   },
   {
@@ -408,6 +670,27 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3082,
+   "passages": [
+    "Then he took a skull and held it in his hand, and looked reflectively upon it, after the manner of the grave-digger when he discourses of Yorick.",
+    "At this moment I saw that the old instinct was strong upon the boys, and I said we had better hurry to St. Peter’s.",
+    "Ferguson said, further, that the Pope permits no ancient work of this kind to leave his dominions."
+   ],
+   "mentions": [
+    "Deity",
+    "Mr. Ferguson"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1948,
+   "passages": [
+    "We were just about to go to bed early in the evening, and catch up on some of the sleep we had lost, when we heard of this Vesuvius expedition.",
+    "They said the theatre would be crammed, because Frezzolini was going to sing.",
+    "My observation persuades me (I do not like to venture beyond my own personal observation,) that the upper classes of Naples possess those traits of character."
    ]
   },
   {
@@ -428,6 +711,15 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3169,
+   "passages": [
+    "To see Naples as we saw it in the early dawn from far up on the side of Vesuvius, is to see a picture of wonderful beauty.",
+    "Then we went to Ischia, but I had already been to that island and tired myself to death “resting” a couple of days and studying human villainy, with the landlord of the Grande Sentinelle for a model.",
+    "So we went to Procida, and from thence to Pozzuoli, where St. Paul landed after he sailed from Samos."
+   ],
+   "mentions": [
+    "Dan"
    ]
   },
   {
@@ -441,6 +733,12 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3077,
+   "passages": [
+    "But no—the sun shines as brightly down on old Pompeii to-day as it did when Christ was born in Bethlehem, and its streets are cleaner a hundred times than ever Pompeiian saw them in her prime.",
+    "In one of these long Pompeiian halls the skeleton of a man was found, with ten pieces of gold in one hand and a large key in the other.",
+    "What may be left of General Grant’s great name forty centuries hence?"
    ]
   },
   {
@@ -454,6 +752,12 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4903,
+   "passages": [
+    "He said, in Rome, that the Pope was a noble-looking old man, but he never did think much of his Iliad.",
+    "We hurried across the ravine and up a winding road, and stood on the old Acropolis, with the prodigious walls of the citadel towering above our heads.",
+    "We climbed the stone steps St. Paul ascended, and stood in the square-cut place he stood in, and tried to recollect the Bible account of the matter—but for certain reasons, I could not recall the words."
    ]
   },
   {
@@ -495,6 +799,16 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3874,
+   "passages": [
+    "We saw where Agamemnon’s fleets rendezvoused, and away inland a mountain which the map said was Mount Ida.",
+    "The Turks sit cross-legged in them, and work and trade and smoke long pipes, and smell like—like Turks.",
+    "Its immense dome is said to be more wonderful than St. Peter’s, but its dirt is much more wonderful than its dome, though they never mention it."
+   ],
+   "mentions": [
+    "George",
+    "Lord Byron"
    ]
   },
   {
@@ -508,6 +822,17 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4370,
+   "passages": [
+    "It makes our cheeks burn with shame to see such a thing permitted here in Turkey.",
+    "The Turks have an innate antipathy to taking the life of any dumb animal, it is said.",
+    "Then he brought the world-renowned Turkish coffee that poets have sung so rapturously for many generations, and I seized upon it as the last hope that was left of my old dreams of Eastern luxury."
+   ],
+   "mentions": [
+    "Jack",
+    "Naples",
+    "Princes"
    ]
   },
   {
@@ -521,6 +846,28 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1745,
+   "passages": [
+    "We left a dozen passengers in Constantinople, and sailed through the beautiful Bosporus and far up into the Black Sea.",
+    "They said if we would go, they would not only telegraph the Emperor, but send a special courier overland to announce our coming.",
+    "They did go back; they took the Malakoff and retook it two or three times, but their desperate valor could not avail, and they had to give up at last."
+   ],
+   "mentions": [
+    "Heloise",
+    "Mr. Ferguson",
+    "Pierre Abelard"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 1036,
+   "passages": [
+    "We have got so far east, now—a hundred and fifty-five degrees of longitude from San Francisco—that my watch can not “keep the hang” of the time any more.",
+    "Look up the street or down the street, this way or that way, we saw only America!",
+    "It reminds me of what Robert Burns’ mother said when they erected a stately monument to his memory: “Ah, Robbie, ye asked them for bread and they hae gi’en ye a stane.”"
    ]
   },
   {
@@ -590,6 +937,15 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 4074,
+   "passages": [
+    "The Consul also said we ought to draft a little address to the Emperor, and present it to one of his aides-de-camp, who would forward it to him at the proper time.",
+    "The Grand Duke and his Duchess came out, and the presentation ceremonies were as simple as they had been at the Emperor’s.",
+    "When he went away, Blucher invited him to come again and fetch his carpet along."
+   ],
+   "mentions": [
+    "Princes"
    ]
   },
   {
@@ -603,6 +959,15 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 2734,
+   "passages": [
+    "We returned to Constantinople, and after a day or two spent in exhausting marches about the city and voyages up the Golden Horn in caiques, we steamed away again.",
+    "Hers was the only church against which no threats were implied in the Revelations, and the only one which survived.",
+    "Coming through the Dardanelles, we saw camel trains on shore with the glasses, but we were never close to one till we got to Smyrna."
+   ],
+   "mentions": [
+    "Grand"
    ]
   },
   {
@@ -623,6 +988,12 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 1673,
+   "passages": [
+    "We saw Polycarp’s tomb, and then hurried on.",
+    "If there ever was a restaurant there, it must have been in Smyrna’s palmy days, when the hills were covered with palaces.",
+    "Twenty-five years ago, a multitude of people in America put on their ascension robes, took a tearful leave of their friends, and made ready to fly up into heaven at the first blast of the trumpet."
    ]
   },
   {
@@ -650,6 +1021,17 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3229,
+   "passages": [
+    "We left the train and mounted the donkeys, along with our invited guests—pleasant young gentlemen from the officers’ list of an American man-of-war.",
+    "And so, whenever they did come upon a man who was alone, they said, Behold, this person hath the wherewithal—let us go through him.",
+    "And they said, with great excitement, while their hearts beat high, and the color in their faces came and went, Where is my father?"
+   ],
+   "mentions": [
+    "Apostle",
+    "Jack",
+    "Sultan"
    ]
   },
   {
@@ -663,6 +1045,15 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 2373,
+   "passages": [
+    "Ours is the only one, however, that is venturing on what is called “the long trip”—that is, out into Syria, by Baalbec to Damascus, and thence down through the full length of Palestine.",
+    "We had all intended to go by diligence to Damascus, and switch off to Baalbec as we went along—because we expected to rejoin the ship, go to Mount Carmel, and take to the woods from there.",
+    "They said we would lie as well as at a hotel."
+   ],
+   "mentions": [
+    "Ephesus"
    ]
   },
   {
@@ -676,6 +1067,32 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2121,
+   "passages": [
+    "We are camped near Temnin-el-Foka—a name which the boys have simplified a good deal, for the sake of convenience in spelling.",
+    "Then Joshua began his terrible raid, and from Jericho clear to this Baal-Gad, he swept the land like the Genius of Destruction.",
+    "The proof that this is the genuine spot where Noah was buried can only be doubted by uncommonly incredulous people."
+   ],
+   "mentions": [
+    "Noah",
+    "Sultan"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 2262,
+   "passages": [
+    "We saw rude piles of stones standing near the roadside, at intervals, and recognized the custom of marking boundaries which obtained in Jacob’s time.",
+    "And yet these sculptured blocks are trifles in size compared with the rough-hewn blocks that form the wide verandah or platform which surrounds the Great Temple.",
+    "We said the Saviour who pitied dumb beasts and taught that the ox must be rescued from the mire even on the Sabbath day, would not have counseled a forced march like this."
+   ],
+   "mentions": [
+    "George",
+    "Jack",
+    "Saviour"
    ]
   },
   {
@@ -703,6 +1120,18 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 3896,
+   "passages": [
+    "So he sat down there and feasted his eyes upon the earthly paradise of Damascus, and then went away without entering its gates.",
+    "In her old age she saw Rome built; she saw it overshadow the world with its power; she saw it perish.",
+    "We rode half through the city and through the famous “street which is called Straight” without seeing any thing, hardly."
+   ],
+   "mentions": [
+    "Ephesus",
+    "George",
+    "Jack",
+    "Noah"
    ]
   },
   {
@@ -730,6 +1159,21 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 4457,
+   "passages": [
+    "We left Damascus at noon and rode across the plain a couple of hours, and then the party stopped a while in the shade of some fig-trees to give me a chance to rest.",
+    "From these old towers we looked down upon a broad, far-reaching green plain, glittering with the pools and rivulets which are the sources of the sacred river Jordan.",
+    "The lame, the halt, the blind, the leprous—all the distempers that are bred of indolence, dirt, and iniquity—were represented in the Congress in ten minutes, and still they came!"
+   ],
+   "mentions": [
+    "Abana",
+    "Dan",
+    "Jack",
+    "Judas",
+    "Mr. Ferguson",
+    "Noah",
+    "Saviour"
    ]
   },
   {
@@ -757,6 +1201,17 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 3043,
+   "passages": [
+    "About an hour’s ride over a rough, rocky road, half flooded with water, and through a forest of oaks of Bashan, brought us to Dan.",
+    "We rested and lunched, and came on to this place, Ain Mellahah (the boys call it Baldwinsville.",
+    "Deborah, the prophetess, told Barak to take ten thousand men and sally forth against another King Jabin who had been doing something."
+   ],
+   "mentions": [
+    "Dan",
+    "Joshua",
+    "Sultan"
    ]
   },
   {
@@ -777,6 +1232,18 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 4747,
+   "passages": [
+    "Finally I said, This is a fraud—that is what it is, it is a fraud—and if I had had any sense I might have known a cursed mud-turtle couldn’t sing.",
+    "They battle here no more by sea, and the commercial marine of Galilee numbers only two small ships, just of a pattern with the little skiffs the disciples knew.",
+    "After his return he called Matthew from the receipt of customs, performed some cures, and created scandal by eating with publicans and sinners."
+   ],
+   "mentions": [
+    "Jack",
+    "Judas",
+    "Mr. Ferguson",
+    "Saviour"
    ]
   },
   {
@@ -797,6 +1264,17 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 3662,
+   "passages": [
+    "The streets of Magdala are any where from three to six feet wide, and reeking with uncleanliness.",
+    "It is one of the four holy cities of the Israelites, and is to them what Mecca is to the Mohammedan and Jerusalem to the Christian.",
+    "What they said when Genessaret burst upon their vision, charmed me with its grace."
+   ],
+   "mentions": [
+    "Dan",
+    "Jericho",
+    "Saviour"
    ]
   },
   {
@@ -831,6 +1309,19 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 3393,
+   "passages": [
+    "We took another swim in the Sea of Galilee at twilight yesterday, and another at sunrise this morning.",
+    "Here the peerless Saladin met the Christian host some seven hundred years ago, and broke their power in Palestine for all time to come.",
+    "We never saw a human being on the whole route, much less lawless hordes of Bedouins."
+   ],
+   "mentions": [
+    "Dan",
+    "Grand",
+    "Joshua",
+    "King Solomon",
+    "Sultan"
    ]
   },
   {
@@ -844,6 +1335,20 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 3593,
+   "passages": [
+    "They showed us a broken granite pillar, depending from the roof, which they said was hacked in two by the Moslem conquerors of Nazareth, in the vain hope of pulling down the sanctuary.",
+    "Another pilgrim came along presently and said: “Observe that tall, graceful girl; what queenly Madonna-like gracefulness of beauty is in her countenance.”",
+    "Riding toward Genessaret, they saw two Bedouins, and “we looked to our pistols and loosened them quietly in our shawls,” etc."
+   ],
+   "mentions": [
+    "Arab",
+    "Ephesus",
+    "Indians",
+    "Jericho",
+    "Mr. Grimes",
+    "Saviour"
    ]
   },
   {
@@ -885,6 +1390,21 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 4706,
+   "passages": [
+    "Arriving at the furthest verge of the Plain, we rode a little way up a hill and found ourselves at Endor, famous for its witch.",
+    "In an hour, we reached Nain, where Christ raised the widow’s son to life.",
+    "The King asked him for it, and when he would not give it, offered to buy it."
+   ],
+   "mentions": [
+    "Abraham",
+    "Arab",
+    "Indians",
+    "Mr. Ferguson",
+    "Mr. Grimes",
+    "Nazareth",
+    "Saviour"
    ]
   },
   {
@@ -898,6 +1418,19 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 2022,
+   "passages": [
+    "Its fame is somewhat dimmed in these latter days, because of the doubts so many authors of Palestine travels have felt themselves privileged to cast upon it.",
+    "We left Jacob’s Well and traveled till eight in the evening, but rather slowly, for we had been in the saddle nineteen hours, and the horses were cruelly tired.",
+    "After a while we came to a shapeless mass of ruins, which still bears the name of Bethel."
+   ],
+   "mentions": [
+    "Abraham",
+    "Arab",
+    "Deity",
+    "Joshua",
+    "Princes"
    ]
   },
   {
@@ -953,6 +1486,20 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 5399,
+   "passages": [
+    "Near by is a circular railing which marks the spot where the Virgin stood when the Lord’s body was anointed.",
+    "These things are called the “Bonds of Christ,” and the use they were once put to has given them the name they now bear.",
+    "Whenever the good old enthusiast found a thing mentioned in her Bible, Old or New, she would go and search for that thing, and never stop until she found it."
+   ],
+   "mentions": [
+    "Abraham",
+    "Dan",
+    "Joshua",
+    "King Solomon",
+    "Saladin",
+    "Saviour"
    ]
   },
   {
@@ -966,6 +1513,23 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 3957,
+   "passages": [
+    "We passed under the “Ecce Homo Arch,” and saw the very window from which Pilate’s wife warned her husband to have nothing to do with the persecution of the Just Man.",
+    "When the guide pointed out where the Wandering Jew had left his familiar mark upon a wall, I was filled with astonishment.",
+    "We visited the pool of Hezekiah, where David saw Uriah’s wife coming from the bath and fell in love with her."
+   ],
+   "mentions": [
+    "Abraham",
+    "Jerusalem",
+    "Judas",
+    "King Godfrey",
+    "King Solomon",
+    "Mahomet",
+    "Peter",
+    "Saviour",
+    "Tomb"
    ]
   },
   {
@@ -986,6 +1550,51 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 6173,
+   "passages": [
+    "We took candles and descended to the dismal cell-like chambers where Jesus sat at meat with Martha and Mary, and conversed with them about their brother.",
+    "We knew by our wading experience, however, that many streets in America are double as wide as the Jordan.",
+    "What a very heaven the messy towers and ramparts of vast Mars Saba looked to us when we caught a first glimpse of them!"
+   ],
+   "mentions": [
+    "Adam",
+    "Arab",
+    "Bedouins",
+    "Broadway",
+    "Elisha",
+    "Jack",
+    "Jericho",
+    "Jerusalem",
+    "Joshua",
+    "King Solomon",
+    "Nazareth",
+    "Peter",
+    "Saviour"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 1524,
+   "passages": [
+    "However, this was as good a road as we had found in Palestine, and possibly even the best, and so there was not much grumbling.",
+    "Peter saw the vision of the beasts let down in a sheet when he lay upon the roof of Simon the Tanner’s house.",
+    "Of all the lands there are for dismal scenery, I think Palestine must be the prince."
+   ],
+   "mentions": [
+    "Bedouins",
+    "Dan",
+    "Deity",
+    "Jack",
+    "Jericho",
+    "Jerusalem",
+    "Joshua",
+    "Nazareth",
+    "Peter",
+    "Saviour",
+    "Shechem"
    ]
   },
   {
@@ -999,6 +1608,18 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 2816,
+   "passages": [
+    "After a pleasant voyage and a good rest, we drew near to Egypt and out of the mellowest of sunsets we saw the domes and minarets of Alexandria rise into view.",
+    "But finally Jack found an ice-cream saloon, and that closed investigations for that evening.",
+    "We are stopping at Shepherd’s Hotel, which is the worst on earth except the one I stopped at once in a small town in the United States."
+   ],
+   "mentions": [
+    "Cleopatra",
+    "Egyptian",
+    "Jack",
+    "Mr. Ferguson"
    ]
   },
   {
@@ -1026,6 +1647,36 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 5247,
+   "passages": [
+    "When we turned into the broad avenue that leads out of the city toward Old Cairo, there was plenty of room.",
+    "For I knew that except these Mohammedans repented they would go straight to perdition some day.",
+    "While we stood looking, a wart, or an excrescence of some kind, appeared on the jaw of the Sphynx."
+   ],
+   "mentions": [
+    "Arab",
+    "Dan",
+    "Egyptian",
+    "Empress",
+    "Ephesus",
+    "Jack",
+    "Peter",
+    "Sultan"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 890,
+   "passages": [
+    "The cattle purchased at Alexandria for beef ought to be shingled.",
+    "They were afraid of Egyptian plague and cholera.",
+    "Shipped my newspaper correspondence, which they took with tongs, dipped it in sea water, clipped it full of holes, and then fumigated it with villainous vapors till it smelt like a Spaniard."
+   ],
+   "mentions": [
+    "Egyptian"
    ]
   },
   {
@@ -1039,6 +1690,15 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 1120,
+   "passages": [
+    "Ten or eleven o’clock found us coming down to breakfast one morning in Cadiz.",
+    "He went back and complained in a high-handed way to Capt. Duncan.",
+    "At last we anchored in the open roadstead of Funchal, in the beautiful islands we call the Madeiras."
+   ],
+   "mentions": [
+    "Captain Duncan"
    ]
   },
   {
@@ -1052,6 +1712,25 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3730,
+   "passages": [
+    "In this place I will print an article which I wrote for the New York Herald the night we arrived.",
+    "In Paris they just simply opened their eyes and stared when we spoke to them in French!",
+    "We never packed our trunks but twice—when we sailed from New York, and when we returned to it."
+   ],
+   "mentions": [
+    "Frenchman",
+    "Grand",
+    "Indians",
+    "Jehu",
+    "Jericho",
+    "Jerusalem",
+    "Naples",
+    "Nazareth",
+    "Noah",
+    "Peter",
+    "Venice"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-pickwick-papers",
  "rank": 171,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 580,
  "title": "The Pickwick Papers",
  "author": "Charles Dickens",
@@ -82,6 +82,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "‘That this Association has heard read, with feelings of unmingled satisfaction, and unqualified approval, the paper communicated by Samuel Pickwick, Esq., G.C.M.P.C.",
+    "Let that honourable Pickwickian who cried “No” so loudly come forward and deny it, if he could.",
+    "He begged it to be at once understood, that his own observations had been merely intended to bear a Pickwickian construction."
    ]
   },
   {
@@ -195,6 +201,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 9452,
+   "passages": [
+    "Mr. Pickwick looked very hard at the man’s face, but his features were immovable, so he noted down the fact forthwith.",
+    "‘I should be very happy to lend you a change of apparel for the purpose,’ said Mr. Tracy Tupman, ‘but you are rather slim, and I am—’",
+    "Mr. Snodgrass proposed a visit to the castle, and as Mr. Winkle was the only other member of the party disposed to walk, they went out together."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Pickwickian",
+    "Snodgrass"
    ]
   },
   {
@@ -229,6 +247,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4548,
+   "passages": [
+    "‘Lots of anecdote,’ said the green-coated stranger of the day before, advancing to Mr. Winkle and speaking in a low and confidential tone.",
+    "‘Oh!’ said Mr. Winkle, rising, ‘some friends of mine—show them in.",
+    "The little doctor looked wrathful, but confounded; and Mr. Payne gazed with a ferocious aspect on the beaming countenance of the unconscious Pickwick."
+   ],
+   "mentions": [
+    "Doctor Slammer",
+    "Lieutenant Tappleton",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Pickwickian",
+    "Snodgrass"
    ]
   },
   {
@@ -286,6 +319,38 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4519,
+   "passages": [
+    "Mr. Pickwick was, as our readers may have gathered from the slight extract we gave from his description of Chatham, an enthusiastic admirer of the army.",
+    "‘Well, and how are you, sir?’ said the stout gentleman, addressing Mr. Snodgrass with paternal anxiety.",
+    "‘Will you permit me?’ said Mr. Tupman, in his blandest manner, touching the enchanting Rachael’s wrist with one hand, and gently elevating the bottle with the other."
+   ],
+   "mentions": [
+    "Colonel Bulder",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Pickwickian",
+    "Snodgrass"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 3659,
+   "passages": [
+    "Mr. Pickwick found that his three companions had risen, and were waiting his arrival to commence breakfast, which was ready laid in tempting display.",
+    "An hostler stood near, holding by the bridle another immense horse—apparently a near relative of the animal in the chaise—ready saddled for Mr. Winkle.",
+    "‘We want to put this horse up here,’ said Mr. Pickwick; ‘I suppose we can, can’t we?’"
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Snodgrass"
    ]
   },
   {
@@ -313,6 +378,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5858,
+   "passages": [
+    "‘Grandma’s rather put out now,’ said Miss Isabella Wardle, in a low tone; ‘but she’ll talk to you presently.’",
+    "‘May I say that I should like to hear you repeat it, sir?’ said Mr. Snodgrass.",
+    "‘On a fine Sunday evening, in the month of August, John Edmunds set foot in the village he had left with shame and disgrace seventeen years before."
+   ],
+   "mentions": [
+    "Isabella",
+    "Miss Emily Wardle",
+    "Miss Isabella Wardle",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Snodgrass"
    ]
   },
   {
@@ -361,6 +443,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5177,
+   "passages": [
+    "‘Hollo!’ said Mr. Pickwick in his turn, seeing that his companion was armed with a gun, and that another lay ready on the grass; ‘what’s going forward?’",
+    "‘Why, what is the matter with the little old gentleman?’ said Isabella Wardle.",
+    "‘Well; and how came you here?’ said Mr. Pickwick, with a smile in which benevolence struggled with surprise."
+   ],
+   "mentions": [
+    "Isabella",
+    "Miss Emily Wardle",
+    "Mr. Jingle",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Snodgrass"
    ]
   },
   {
@@ -381,6 +479,46 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4510,
+   "passages": [
+    "‘Mr. Tupman,’ said the spinster aunt, with averted head, ‘I can hardly speak the words; but—but—you are not wholly indifferent to me.’",
+    "‘No living boy shall carry me,’ said Mr. Pickwick stoutly; and he went on smiling as before.",
+    "‘Mr. Jingle,’ said the aunt, ‘I entreat—I implore you, if there is any dreadful mystery connected with Mr. Tupman, reveal it.’"
+   ],
+   "mentions": [
+    "Isabella",
+    "Miss Emily Wardle",
+    "Miss Wardle",
+    "Mr. Jingle",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Pickwickian",
+    "Snodgrass"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3182,
+   "passages": [
+    "‘Never mind,’ said Wardle, after a short pause.",
+    "‘Pretty situation,’ thought Mr. Pickwick, when he had had a moment’s time for reflection.",
+    "‘Hold up!’ said the stout old Mr. Wardle, as Mr. Pickwick dived head foremost into his capacious waistcoat."
+   ],
+   "mentions": [
+    "Emma",
+    "Miss Emily Wardle",
+    "Mr. Jingle",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Rachael"
    ]
   },
   {
@@ -431,6 +569,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5101,
+   "passages": [
+    "‘Come, don’t be a fool, Sam,’ said the girl coaxingly, ‘the gentleman wants his boots directly.’",
+    "‘My eldest brother was troubled with that complaint,’ said Sam; ‘it may be catching—I used to sleep with him.’",
+    "‘I’ll suffer any, rather than submit to this disgrace, and let her, fool as she is, be made miserable for life,’ said Wardle."
+   ],
+   "mentions": [
+    "Boots",
+    "Miss Wardle",
+    "Mr. Jingle",
+    "Mr. Pickwick",
+    "Mr. Wardle",
+    "Rachael"
    ]
   },
   {
@@ -458,6 +610,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 7256,
+   "passages": [
+    "‘And how,’ said Mr. Pickwick, when he had grasped his followers by the hand, and exchanged warm salutations of welcome—‘how is Tupman?’",
+    "‘I’ll give you ten shillings for it, at once,’ said Mr. Pickwick, ‘if you would take it up for me.’",
+    "After a hearty breakfast, the four gentlemen sallied forth to walk to Gravesend, followed by a man bearing the stone in its deal box."
+   ],
+   "mentions": [
+    "Miss Emily Wardle",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Rachael",
+    "Snodgrass"
    ]
   },
   {
@@ -478,6 +647,21 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2138,
+   "passages": [
+    "‘Mrs. Bardell,’ said Mr. Pickwick, at last, as that amiable female approached the termination of a prolonged dusting of the apartment.",
+    "‘Mercy upon me,’ said Mr. Pickwick, struggling violently, ‘I hear somebody coming up the stairs.",
+    "‘Never mind that matter now,’ said Mr. Pickwick hastily; ‘I want to speak to you about something else."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -520,6 +704,21 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6900,
+   "passages": [
+    "As neither Mr. Pickwick nor his companions took any vital interest in the cause of either candidate, the question was rather a difficult one to answer.",
+    "Your conduct is most noble, Sir,’ said Mr. Pickwick; and he grasped the hand of the magnanimous Pott.",
+    "‘Why, he drove a coach down here once,’ said Sam; ‘’lection time came on, and he was engaged by vun party to bring down woters from London."
+   ],
+   "mentions": [
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -535,6 +734,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6733,
+   "passages": [
+    "‘There’s rummer things than women in this world though, mind you,’ said the man with the black eye, slowly filling a large Dutch pipe, with a most capacious bowl.",
+    "‘“I won’t look at it any more,” said Tom to himself, and he squeezed his eyelids together, and tried to persuade himself he was going to sleep again.",
+    "‘“Queer sort of thing, this,” said Tom Smart, looking first at the chair and then at the press, and then at the letter, and then at the chair again."
+   ],
+   "mentions": [
+    "Miss Emily Wardle",
+    "Mr. Pickwick",
+    "Mr. Pott",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Mrs. Pott",
+    "Snodgrass"
    ]
   },
   {
@@ -603,6 +817,22 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4989,
+   "passages": [
+    "‘He wants you partickler; and no one else ‘ll do, as the devil’s private secretary said ven he fetched avay Doctor Faustus,’ replied Mr. Weller.",
+    "‘Because, Sir,’ said Mr. Pickwick, considerably excited—‘because you are too old, Sir.’",
+    "‘You will have enough to do,’ said Mr. Pickwick smiling, ‘to gather all the materials you want in that time.’"
+   ],
+   "mentions": [
+    "Edmunds",
+    "Mr. Pickwick",
+    "Mr. Pott",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Mrs. Pott",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -648,6 +878,23 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 7050,
+   "passages": [
+    "‘I suppose you have hardly seen anything but chimney-pots and bricks and mortar all your life, Sam,’ said Mr. Pickwick, smiling.",
+    "‘There’s somethin’ in that,’ said Sam, ruminating; ‘there’s somethin’ in that.’",
+    "Now the door opened outwards; and as the door opened wider and wider, Mr. Pickwick receded behind it, more and more."
+   ],
+   "mentions": [
+    "Edmunds",
+    "Mr. Charles Fitz-Marshall",
+    "Mr. Jingle",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Sam"
    ]
   },
   {
@@ -692,6 +939,18 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3525,
+   "passages": [
+    "During the two days Mr. Pickwick was confined to bed, Sam was his constant attendant.",
+    "Old Lobbs gave it one tug, and open it flew, disclosing Nathaniel Pipkin standing bolt upright inside, and shaking with apprehension from head to foot.",
+    "Bless us! what an appalling look old Lobbs gave him, as he dragged him out by the collar, and held him at arm’s length."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Sam"
    ]
   },
   {
@@ -712,6 +971,29 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3749,
+   "passages": [
+    "‘Serpent, Sir,’ repeated Mr. Pott, raising his voice, and then suddenly depressing it: ‘I said, serpent, sir—make the most of it.’",
+    "‘And what steps, sir, do you mean to take to obtain redress?’ inquired Mr. Winkle, gaining courage as he saw Pott losing it.",
+    "‘Is it not a wonderful circumstance,’ said Mr. Pickwick, ‘that we seem destined to enter no man’s house without involving him in some degree of trouble?"
+   ],
+   "mentions": [
+    "Mr. Fizkin",
+    "Mr. Pickwick",
+    "Mr. Pott",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Mrs. Leo Hunter",
+    "Mrs. Pott",
+    "Pickwickian",
+    "Rachael",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -746,6 +1028,23 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 5162,
+   "passages": [
+    "‘Hi, Juno, lass-hi, old girl; down, Daph, down,’ said Wardle, caressing the dogs.",
+    "‘Sam,’ said Mr. Pickwick, compassionating his follower’s confusion and embarrassment.",
+    "‘And a wery good notion of a lunch it is, take it altogether,’ said Mr. Weller, surveying his arrangement of the repast with great satisfaction."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -818,6 +1117,20 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 6269,
+   "passages": [
+    "‘Mr. Dodson ain’t at home, and Mr. Fogg’s particularly engaged,’ said the man to whom the head belonged.",
+    "‘I believe Mrs. Bardell specially said, however,’ observed Fogg, glancing at Dodson, ‘that she would not compromise for a farthing less.’",
+    "‘Well done, father,’ said Sam, ‘take care, old fellow, or you’ll have a touch of your old complaint, the gout.’"
+   ],
+   "mentions": [
+    "Job Trotter",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mrs. Bardell",
+    "Sam",
+    "Tom Smart"
    ]
   },
   {
@@ -833,6 +1146,16 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 7224,
+   "passages": [
+    "How many vain pleaders for mercy, do you think, have turned away heart-sick from the lawyer’s office, to find a resting-place in the Thames, or a refuge in the jail?",
+    "‘“You shall not die, Mary, you shall not die;” said the husband, starting up.",
+    "‘At length late one night, Heyling, of whom nothing had been seen for many weeks before, appeared at his attorney’s private residence, and sent up word that a gentleman wished to see him instantly."
+   ],
+   "mentions": [
+    "Mr. Lowten",
+    "Mr. Pickwick"
    ]
   },
   {
@@ -855,6 +1178,42 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 6052,
+   "passages": [
+    "‘Goes and gets up a grand tea drinkin’ for a feller they calls their shepherd,’ said Mr. Weller.",
+    "‘What I mean, sir,’ said Sam, ‘is, that the poorer a place is, the greater call there seems to be for oysters.",
+    "‘No matter,’ said Mr. Pickwick, ‘I can undress myself just as well by the light of the fire.’"
+   ],
+   "mentions": [
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Sam",
+    "Snodgrass"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3226,
+   "passages": [
+    "We have said that Mr. Weller was engaged in preparing for his journey to London—he was taking sustenance, in fact.",
+    "With these affecting words, Mr. Weller looked steadfastly on his son, and turning slowly upon his heel, disappeared from his sight.",
+    "‘How,’ said Job Trotter, as they walked away, ‘how is your dear, good master?"
+   ],
+   "mentions": [
+    "Job Trotter",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Veller",
+    "Mr. Walker",
+    "Sam"
    ]
   },
   {
@@ -907,6 +1266,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 5684,
+   "passages": [
+    "‘And the waiter brought back word, that she would see me at eleven—at eleven, Sir; it only wants a quarter now.’",
+    "‘Cruel Mr. Magnus!’ said the middle-aged lady; here she wept very copiously indeed.",
+    "‘This is even more unconstitutional,’ said the magistrate; ‘this is even a greater breach of the peace, and a grosser infringement of his Majesty’s prerogative."
+   ],
+   "mentions": [
+    "Mr. Magnus",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -985,6 +1358,27 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 6945,
+   "passages": [
+    "Business first, pleasure arterwards, as King Richard the Third said when he stabbed the t’other king in the Tower, afore he smothered the babbies.’",
+    "The magistrate looked at Mr. Jinks; Mr. Jinks looked at the magistrate; the officers looked at each other in amazement.",
+    "‘Mary,’ said Mr. Muzzle to the pretty servant-girl, ‘this is Mr. Weller; a gentleman as master has sent down, to be made as comfortable as possible.’"
+   ],
+   "mentions": [
+    "Job Trotter",
+    "Miss Wardle",
+    "Mr. Grummer",
+    "Mr. Jingle",
+    "Mr. Jinks",
+    "Mr. Nupkins",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1005,6 +1399,25 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2388,
+   "passages": [
+    "‘Yes, sir,’ said Mr. Weller, stepping quickly back, and closing the door behind him.",
+    "‘She’s quite enough to worrit her, as it is, without you, Tommy,’ said Mrs. Cluppins, with sympathising resignation.",
+    "‘The action’s going on, and no mistake,’ thought Sam, as Mrs. Bardell re-entered with the receipt."
+   ],
+   "mentions": [
+    "Master Bardell",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mrs. Bardell",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1025,6 +1438,17 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3651,
+   "passages": [
+    "‘I am very glad to see that you have so high a sense of your duties as a son, Sam,’ said Mr. Pickwick.",
+    "At this inquiry, Mrs. Weller raised her hands, and turned up her eyes, as if the subject were too painful to be alluded to.",
+    "As Mr. Weller said this, he slowly recovered his former position, and winked at his first-born, in a profound manner."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mrs. Weller",
+    "Sam"
    ]
   },
   {
@@ -1045,6 +1469,26 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 8753,
+   "passages": [
+    "‘Yes, yes,’ said Mr. Pickwick hastily, for he remembered how they had travelled over nearly the same ground on a previous occasion.",
+    "‘Wardle,’ said Mr. Pickwick, almost as soon as they were all seated, ‘a glass of wine in honour of this happy occasion!’",
+    "‘What an extraordinary thing it is, Winkle,’ said Mr. Pickwick, rather pettishly, ‘that you couldn’t have taken your place before.’"
+   ],
+   "mentions": [
+    "Emma",
+    "Miss Emily Wardle",
+    "Mr. Miller",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1067,6 +1511,12 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 4141,
+   "passages": [
+    "‘“It was the echoes,” said Gabriel Grub, raising the bottle to his lips again.",
+    "‘“Who drinks Hollands alone, and in a churchyard, on such a night as this?” said the goblin.",
+    "‘“What do you think of that ?” said the goblin, turning his large face towards Gabriel Grub."
    ]
   },
   {
@@ -1122,6 +1572,22 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 4232,
+   "passages": [
+    "‘Fine time for them as is well wropped up, as the Polar bear said to himself, ven he was practising his skating,’ replied Mr. Weller.",
+    "‘Nothing like dissecting, to give one an appetite,’ said Mr. Bob Sawyer, looking round the table.",
+    "He beckoned to Mr. Weller, and said in a stern voice, ‘Take his skates off.’"
+   ],
+   "mentions": [
+    "Miss Emily Wardle",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Pickwickian",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1158,6 +1624,26 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 5941,
+   "passages": [
+    "‘Call Mr. Pickwick’s servant, Tom,’ said the barmaid of the George and Vulture.",
+    "‘You don’t mean to say he was burked, Sam?’ said Mr. Pickwick, looking hastily round.",
+    "‘I don’t think they could,’ said Mr. Pickwick, smiling, despite his vexation, at the idea of Sam’s appearance as a witness."
+   ],
+   "mentions": [
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jackson",
+    "Mr. Lowten",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Sam",
+    "Snodgrass",
+    "Tom Smart"
    ]
   },
   {
@@ -1234,6 +1720,22 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 5395,
+   "passages": [
+    "‘That’s her malevolence—that’s her malevolence,’ returned Mr. Bob Sawyer vehemently.",
+    "‘By the bye, Bob,’ said Hopkins, with a scarcely perceptible glance at Mr. Pickwick’s attentive face, ‘we had a curious accident last night.",
+    "‘Bring up the warm water instantly—instantly!’ said Mr. Bob Sawyer, with desperate sternness."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Snodgrass"
    ]
   },
   {
@@ -1305,6 +1807,25 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 6203,
+   "passages": [
+    "‘You’re a sharp boy, you are,’ said Mr. Weller; ‘only I wouldn’t show that wery fine edge too much, if I was you, in case anybody took it off.",
+    "‘Wot I like in that ‘ere style of writin’,’ said the elder Mr. Weller, ‘is, that there ain’t no callin’ names in it—no Wenuses, nor nothin’ o’ that kind.",
+    "Out came the pocket-handkerchiefs again, in greater force than ever; for Mr. Stiggins was excessively popular among the female constituency of Brick Lane."
+   ],
+   "mentions": [
+    "Betsy",
+    "Mary",
+    "Mr. Nupkins",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Stiggins",
+    "Mrs. Bardell",
+    "Sam",
+    "Tom Smart"
    ]
   },
   {
@@ -1397,6 +1918,31 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 9332,
+   "passages": [
+    "‘Bless my heart,’ said Mr. Pickwick, looking very blank, ‘what do they do that for?’",
+    "‘Call Elizabeth Cluppins,’ said Serjeant Buzfuz, rising a minute afterwards, with renewed vigour.",
+    "Susannah Sanders was then called, and examined by Serjeant Buzfuz, and cross-examined by Serjeant Snubbin."
+   ],
+   "mentions": [
+    "Master Bardell",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jackson",
+    "Mr. Lowten",
+    "Mr. Mallard",
+    "Mr. Perker",
+    "Mr. Phunky",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Mrs. Cluppins",
+    "Mrs. Sanders",
+    "Sam",
+    "Serjeant Snubbin",
+    "Snodgrass"
    ]
   },
   {
@@ -1496,6 +2042,21 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 5864,
+   "passages": [
+    "‘Hooroar for the principle, as the money-lender said ven he vouldn’t renew the bill,’ observed Mr. Weller, who was clearing away the breakfast-things.",
+    "‘It’s odd enough, certainly, Sam,’ said Mr. Pickwick; ‘but if we stand talking here, we shall lose our places.’",
+    "‘I hope we shall meet again, Sir,’ said the powdered-headed footman, rubbing his hands, and following Sam out to the door-step."
+   ],
+   "mentions": [
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Veller",
+    "Mr. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1537,6 +2098,23 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 4548,
+   "passages": [
+    "Every morning, the regular water-drinkers, Mr. Pickwick among the number, met each other in the pump room, took their quarter of a pint, and walked constitutionally.",
+    "‘This answer no sooner reached Britain, than the whole nation was transported with joy.",
+    "‘Servants is in the arms o’ Porpus, I think,’ said the short chairman, warming his hands at the attendant link-boy’s torch."
+   ],
+   "mentions": [
+    "Dowager",
+    "Lady Snuphanuph",
+    "Lord Mutanhed",
+    "Mr. Crushton",
+    "Mr. Dowler",
+    "Mr. Pickwick",
+    "Mr. Winkle",
+    "Mrs. Colonel Wugsby",
+    "Mrs. Dowler"
    ]
   },
   {
@@ -1575,6 +2153,49 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 4981,
+   "passages": [
+    "Weller,’ said Mrs. Craddock, upon the morning of this very eventful day, ‘here’s a letter for you.’",
+    "‘By the bye,’ said Mr. Tuckle, ‘Smauker, my boy, you—’ The remainder of the sentence was forwarded into Mr. John Smauker’s ear, by whisper.",
+    "‘Wy, you don’t mean to say you’re a-goin’ old feller?’ said Sam Weller to his friend, Mr. John Smauker."
+   ],
+   "mentions": [
+    "Mr. Bantam",
+    "Mr. Dowler",
+    "Mr. Pickwick",
+    "Mr. Winkle",
+    "Mrs. Craddock",
+    "Sam"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 5286,
+   "passages": [
+    "‘I am sorry to trouble you, Sir,’ said Mr. Winkle, ‘but will you have the goodness to direct me to—’",
+    "‘Very,’ said Mr. Winkle, not much relishing this close connection of the two names.",
+    "Never!’ said Mr. Dowler, looking meeker than Mr. Winkle had expected in a gentleman of his ferocity."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "Miss Allen",
+    "Mr. Dodson",
+    "Mr. Dowler",
+    "Mr. Fogg",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Sawyer",
+    "Mr. Winkle",
+    "Mrs. Dowler",
+    "Sam",
+    "Tom Smart"
    ]
   },
   {
@@ -1611,6 +2232,25 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 5883,
+   "passages": [
+    "‘Serious, from my heart—from my soul!’ returned Mr. Winkle, with great energy.",
+    "Mr. Weller regaled himself with moderation at the nearest tavern until it was nearly dusk, and then returned to the lane without the thoroughfare.",
+    "‘It’s the most extraordinary lantern I ever met with, in all my life!’ exclaimed Mr. Pickwick, greatly bewildered by the effects he had so unintentionally produced."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Bob Sawyer",
+    "Mary",
+    "Miss Allen",
+    "Mr. Dowler",
+    "Mr. Muzzle",
+    "Mr. Nupkins",
+    "Mr. Pickwick",
+    "Mr. Winkle",
+    "Sam"
    ]
   },
   {
@@ -1656,6 +2296,18 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 4957,
+   "passages": [
+    "‘Only some insolence of this young man’s,’ said the principal, giving Sam another push.",
+    "Here he had the advantage of hearing Mrs. Namby’s performance on a square piano overhead, while the breakfast was getting ready; when it came, Mr. Perker came too.",
+    "‘Well, Sam,’ said Mr. Pickwick, ‘I suppose they are getting the Habeas-corpus ready?’"
+   ],
+   "mentions": [
+    "Mr. Lowten",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Sam"
    ]
   },
   {
@@ -1694,6 +2346,22 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 5119,
+   "passages": [
+    "‘This,’ said the gentleman, thrusting his hands into his pockets, and looking carelessly over his shoulder to Mr. Pickwick—‘this here is the hall flight.’",
+    "Mr. Pickwick’s heart was really too full to bear it, and he went upstairs to bed.",
+    "‘Now,’ said Mr. Pickwick, gasping no less from excitement than from the expenditure of so much energy, ‘come on—both of you—both of you!"
+   ],
+   "mentions": [
+    "Mary",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Sam",
+    "Tom Smart"
    ]
   },
   {
@@ -1723,6 +2391,23 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 5485,
+   "passages": [
+    "‘And there’s nothing I can send in my little box to the washer-woman’s, is there?’ said Smangle, turning from Sam to Mr. Pickwick, with an air of some discomfiture.",
+    "Having recorded their feelings in these very intelligible terms, they looked at Mr. Pickwick and each other in awkward silence.",
+    "‘You have forgotten your coat,’ said Mr. Pickwick, as they walked out to the staircase, and closed the door after them."
+   ],
+   "mentions": [
+    "Job Trotter",
+    "Mr. Jingle",
+    "Mr. Mivins",
+    "Mr. Pickwick",
+    "Mr. Roker",
+    "Mr. Smangle",
+    "Mr. Tracy Tupman",
+    "Sam",
+    "Tom Smart"
    ]
   },
   {
@@ -1774,6 +2459,21 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 4923,
+   "passages": [
+    "‘Certain sure,’ replied Pell; ‘but if he’d gone to any irregular practitioner, mind you, I wouldn’t have answered for the consequences.’",
+    "‘You’re a dutiful and affectionate little boy, you are, ain’t you,’ said Mr. Weller, ‘to come a-bonnetin’ your father in his old age?’",
+    "‘Just this here,’ said Sam, ‘that I’ll patronise the inwention, and go in, that vay."
+   ],
+   "mentions": [
+    "Benjamin Allen",
+    "Mr. Pickwick",
+    "Mr. Roker",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Neddy",
+    "Sam"
    ]
   },
   {
@@ -1787,6 +2487,51 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 5227,
+   "passages": [
+    "Here Mr. Pickwick, rubbing his nose with an air of some vexation, Mr. Weller thought it prudent to change the theme of the discourse.",
+    "After that, we went into Chancery, where we are still, and where I shall always be.",
+    "‘Bless you, my dear fellow!’ replied the warm-hearted Mr. Pickwick, as he returned the pressure of his young friend’s hand."
+   ],
+   "mentions": [
+    "Mr. Pickwick",
+    "Mr. Roker",
+    "Mr. Smangle",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Neddy",
+    "Sam",
+    "Snodgrass"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 6341,
+   "passages": [
+    "‘Aha!’ replied the old gentleman, ‘I began to be afeerd that you’d gone for a walk round the Regency Park, Sammy.’",
+    "‘I’m afeered, mum,’ said Sam, ‘that this here gen’l’m’n, with the twist in his countenance, feels rather thirsty, with the melancholy spectacle afore him.",
+    "‘I’m a-comin’, sir,’ replied Mr. Weller, mechanically following his master; and still he lifted not his eyes from Mr. Job Trotter, who walked at his side in silence."
+   ],
+   "mentions": [
+    "Job Trotter",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jingle",
+    "Mr. Pell",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Roker",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Smangle",
+    "Mr. Stiggins",
+    "Mrs. Bardell",
+    "Mrs. Weller",
+    "Sam",
+    "Sammy"
    ]
   },
   {
@@ -1807,6 +2552,29 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 3720,
+   "passages": [
+    "‘You ought to be ashamed of yourself, Raddle,’ said the other little woman, who was no other than Mrs. Cluppins.",
+    "All this, Mr. Raddle heard with great submission, and presently returned to the parlour in a most lamb-like manner.",
+    "‘But won’t you refresh yourself after your walk, Mr. Jackson?’ said Mrs. Bardell persuasively."
+   ],
+   "mentions": [
+    "Betsy",
+    "Job Trotter",
+    "Mary",
+    "Master Bardell",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jackson",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Raddle",
+    "Mrs. Bardell",
+    "Mrs. Cluppins",
+    "Mrs. Raddle",
+    "Mrs. Sanders",
+    "Sam"
    ]
   },
   {
@@ -1841,6 +2609,34 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 4596,
+   "passages": [
+    "‘Now, Lowten,’ said little Mr. Perker, shutting the door, ‘what’s the matter?",
+    "‘Yes; at least I have heard Sam’s account of the matter,’ said Mr. Pickwick, with affected carelessness.",
+    "‘Mary, my dear, sit down,’ said Mr. Pickwick, cutting short these compliments."
+   ],
+   "mentions": [
+    "Arabella",
+    "George",
+    "Job Trotter",
+    "Mary",
+    "Mr. Allen",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jingle",
+    "Mr. Lowten",
+    "Mr. Pell",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Sawyer",
+    "Mr. Tracy Tupman",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Sam",
+    "Snodgrass"
    ]
   },
   {
@@ -1854,6 +2650,45 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 4937,
+   "passages": [
+    "‘It’s wonderful how the poor people patronise me,’ said Mr. Bob Sawyer reflectively.",
+    "‘Stop a moment, ma’am,’ said Bob Sawyer; ‘I’m afraid I have not understood you.",
+    "‘Then it’s you, is it, Sir, who have encouraged and brought about this match?’ inquired Mr. Benjamin Allen at length."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "Mr. Allen",
+    "Mr. Martin",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Sawyer",
+    "Mr. Vinkle",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Mrs. Winkle",
+    "Sam",
+    "Tom Smart"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 7253,
+   "passages": [
+    "For he felt, gentlemen, that for a guard he didn’t know, to call him Jack Martin, was a liberty which the Post Office wouldn’t have sanctioned if they had known it.",
+    "As a commercial man, he felt that the mail-bags were not to be trifled with, and he resolved to memorialise the Post Office on the subject, the very instant he reached London.",
+    "‘“Confound his impudence!” said my uncle, bestowing a very contemptuous look on the dying heir of Filletoville."
+   ],
+   "mentions": [
+    "Mr. Martin",
+    "Tom Smart"
    ]
   },
   {
@@ -1874,6 +2709,26 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 5698,
+   "passages": [
+    "‘My dear Sir,’ said Mr. Pickwick, with some embarrassment, ‘I had no idea of your accompanying us.’",
+    "Ever willing to sacrifice his own feelings to the wishes of his friend, Mr. Pickwick at once took a pretty long taste.",
+    "‘There is not the least occasion for any apology, my dear,’ said Mr. Pickwick good-humouredly."
+   ],
+   "mentions": [
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "George",
+    "Mr. Allen",
+    "Mr. Pickwick",
+    "Mr. Robert Sawyer",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Sawyer",
+    "Mr. Winkle",
+    "Sam"
    ]
   },
   {
@@ -1889,6 +2744,50 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 5475,
+   "passages": [
+    "The breakfast was interrupted by very little conversation; even Mr. Bob Sawyer felt the influence of the weather, and the previous day’s excitement.",
+    "‘They appeared in the form of a copious review of a work on Chinese metaphysics, Sir,’ said Pott.",
+    "‘It wouldn’t be a bad notion to have a cigar by the kitchen fire, would it?’ said Bob Sawyer, still prompted by the demon aforesaid."
+   ],
+   "mentions": [
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "Mr. Pickwick",
+    "Mr. Pott",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mr. Vinkle",
+    "Mr. Winkle",
+    "Mrs. Pott",
+    "Sam",
+    "Samuel Slumkey"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 4524,
+   "passages": [
+    "‘I took care of it, for you, or I dare say it would have been lost long before this,’ replied Mary.",
+    "‘I’ve been a-callin’ to you half a dozen times,’ said Sam, hanging his hat on a peg, ‘but you didn’t hear me.’",
+    "You mean, they’re gen’ral favorites, and nobody takes adwantage on ‘em, p’raps?’ said Sam."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Bob Sawyer",
+    "George",
+    "Mary",
+    "Mr. Pickwick",
+    "Mr. Samuel",
+    "Mr. Stiggins",
+    "Mrs. Weller",
+    "Sam",
+    "Sammy"
    ]
   },
   {
@@ -1902,6 +2801,25 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 4683,
+   "passages": [
+    "‘Oh, my dear Mr. Pickwick,’ said Arabella, ‘what shall we do, if he continues to be angry with us?’",
+    "‘Thanks to you, sir—great change—Majesty’s Fleet—unwholesome place—very,’ said Jingle, shaking his head.",
+    "‘We shall make Mr. Pickwick pay for peeping,’ said Fogg, with considerable native humour, as he unfolded his papers."
+   ],
+   "mentions": [
+    "Arabella",
+    "Job Trotter",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jingle",
+    "Mr. Lowten",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Sir Thomas Blazo"
    ]
   },
   {
@@ -1922,6 +2840,27 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5708,
+   "passages": [
+    "They thought it such a much more dreadful thing that there should have been a wedding without bridesmaids, that I might as well have preached to Joe himself.’",
+    "‘She is at Osborne’s Hotel in the Adelphi at this moment, unless your enterprising friend has run away with her since I came out this morning.’",
+    "‘Oh, Ben, dear, how you do smell of tobacco,’ said Arabella, rather overcome by this mark of affection."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Benjamin Allen",
+    "George",
+    "Mary",
+    "Miss Emily Wardle",
+    "Miss Wardle",
+    "Mr. Lowten",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Snodgrass"
    ]
   },
   {
@@ -1956,6 +2895,23 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 4699,
+   "passages": [
+    "‘Then I’ll tell you wot it is,’ said Mr. Weller, after a short meditation, ‘this is a case for that ‘ere confidential pal o’ the Chancellorship’s.",
+    "‘Now, it’s curious,’ said Pell, looking round with a sorrowful smile; ‘Mrs. Pell was a widow.’",
+    "‘I’ll bet you ten guineas to five, he cuts his throat,’ said Wilkins Flasher, Esquire."
+   ],
+   "mentions": [
+    "George",
+    "Lord Chancellor",
+    "Mr. Pell",
+    "Mr. Samuel",
+    "Mr. Samuel Weller",
+    "Mrs. Weller",
+    "Sam",
+    "Sammy",
+    "Wilkins"
    ]
   },
   {
@@ -1969,6 +2925,23 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4476,
+   "passages": [
+    "Mr. Pickwick took two or three turns up and down the room; and, rubbing his chin with his left hand as he did so, appeared lost in thought.",
+    "‘Did you happen to see a young girl downstairs when you came in just now with your son?’ inquired Mr. Pickwick.",
+    "‘Mrs. Nathaniel Winkle, who married the son of the old man at Birmingham?’ said the stranger, eyeing Arabella with visible curiosity."
+   ],
+   "mentions": [
+    "Arabella",
+    "Joe",
+    "Mary",
+    "Miss Emily Wardle",
+    "Mr. Pickwick",
+    "Mr. Winkle",
+    "Mrs. Winkle",
+    "Sam",
+    "Sammy"
    ]
   },
   {
@@ -1989,6 +2962,35 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 2773,
+   "passages": [
+    "With this view, Mr. Wardle invited the full circle to dinner at the Adelphi; and the decanters having been thrice sent round, opened the business.",
+    "There were few preparatory arrangements to be made for the marriage of Mr. Snodgrass.",
+    "Mr. Tupman, when his friends married, and Mr. Pickwick settled, took lodgings at Richmond, where he has ever since resided."
+   ],
+   "mentions": [
+    "Arabella",
+    "Ben",
+    "Benjamin Allen",
+    "Bob Sawyer",
+    "Job Trotter",
+    "Lady Tollimglower",
+    "Mary",
+    "Miss Emily Wardle",
+    "Mr. Dodson",
+    "Mr. Fogg",
+    "Mr. Jingle",
+    "Mr. Perker",
+    "Mr. Pickwick",
+    "Mr. Tracy Tupman",
+    "Mr. Trundle",
+    "Mr. Wardle",
+    "Mr. Winkle",
+    "Mrs. Bardell",
+    "Mrs. Winkle",
+    "Sam",
+    "Snodgrass"
    ]
   }
  ]

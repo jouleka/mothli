@@ -1,7 +1,7 @@
 {
  "slug": "on-the-cross",
  "rank": 207,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 36725,
  "title": "On the Cross: A Romance of the Passion Play at Oberammergau",
  "author": "Wilhelmine von Hillern",
@@ -44,6 +44,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2401,
+   "passages": [
+    "It is an image of Christ carved in wood which, with uplifted hand, bids the new comers welcome.",
+    "The Countess and her companion alone have not yet reached their destination.",
+    "It is the simplicity of the lost Paradise to which you can never return."
    ]
   },
   {
@@ -73,6 +79,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5458,
+   "passages": [
+    "\"Why yes; but they are engaged for to-morrow,\" replied Andreas Gross, while the two sisters stood staring helplessly.",
+    "\"Then I beg Your Highness to discharge me, too,\" said the excited maid, thus betraying herself.",
+    "\"That is a good decision, Countess,\" said the prince."
+   ],
+   "mentions": [
+    "Countess Madeleine"
    ]
   },
   {
@@ -88,6 +103,12 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2634,
+   "passages": [
+    "The prince had gone and the Gross family came in to ask if she wanted anything more.",
+    "Ludwig Gross laid his hat and overcoat aside, took a chair, and sat down opposite to the lady.",
+    "\"Even five times,\" answered Ludwig, smiling."
    ]
   },
   {
@@ -110,6 +131,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4106,
+   "passages": [
+    "Will the moment come when I shall understand Thy language, infinite Spirit?",
+    "They turned into the main street of the village, where the Ammer flowed in its broad, deep channel like a Venetian lagoon.",
+    "\"She fell into error,\" said Gross, in reply to the lady's questioning glance."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Wildenau"
    ]
   },
   {
@@ -190,6 +221,37 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5576,
+   "passages": [
+    "\"Why, we are here, too,\" said Hohenheim, smiling. \" Mon Dieu , it must be seen once, if people are in the neighborhood,\" observed Cossigny.",
+    "\"What are you thinking of now, Prince?\" asked his companion, noticing his gloomy mood.",
+    "\"Oh, so that's the way the matter stands!\" said Her Excellency, drawing a long breath."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Madeleine",
+    "Countess Wildenau",
+    "Herr Gross",
+    "Josepha Freyer"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 4083,
+   "passages": [
+    "\"Beautiful hair and eyes appear to be a specialty among the Ammergau peasants,\" said the prince somewhat abruptly, interrupting the duchess.",
+    "\"Yes, if we watch with your deep, thoughtful eyes, my dear Countess!\" said the duchess, kissing the speaker's brow.",
+    "But, if we assail your dry logic, you are as unconquerable as Antæus so long as he stood upon the earth!"
+   ],
+   "mentions": [
+    "Countess Madeleine",
+    "Countess Wildenau",
+    "Josepha Freyer",
+    "Pilate",
+    "Prince Emil"
    ]
   },
   {
@@ -212,6 +274,44 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 9292,
+   "passages": [
+    "Aphrodite seemed to have bathed and left her veil in the foam of the wild mountain stream into which the penitent Magdalene had tried to throw herself.",
+    "But when Mary Magdalene touched and anointed Him she averted her eyes, for she grudged her the privilege and thought of her poor, beautiful penitent at home.",
+    "Simon of Cyrene took the cross from the sinking form to bear it for Him to Golgotha, and the women of Jerusalem wept."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Madeleine",
+    "Countess Wildenau",
+    "Herr Gross",
+    "Ludwig Gross",
+    "Pilate",
+    "Prince Emil"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 5988,
+   "passages": [
+    "\"Your Highness is--very kind,\" replied the countess, scarcely knowing what she answered.",
+    "She leaned heavily on Ludwig's arm, and he felt the violent throbbing of her heart.",
+    "Madeleine von Wildenau turned away, to give him time to regain his self-command."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Count Cossigny",
+    "Countess Wildenau",
+    "Herr Gross",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Pilate",
+    "Prince Emil",
+    "Prince Hohenheim",
+    "Wengenrode"
    ]
   },
   {
@@ -225,6 +325,35 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4123,
+   "passages": [
+    "The Gross family came to the window on their return home, and wondered to find the countess still in her room.",
+    "Surely not on account of a woman's face, though it may be passably fair, but because you felt that I perceived the Christ in you and that it was He for whom I came.",
+    "\"I shall eat nothing more to-night!\" said the countess in a curt, impatient tone, and Josepha timidly withdrew."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Wildenau",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Virgin Mary"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3837,
+   "passages": [
+    "Madeleine von Wildenau looked upward; there were huge cloud-shapes in the sky, but the sun was shining brightly in a broad expanse of blue.",
+    "When you have answered these questions, say to yourself: 'How that man must love his Saviour, if he buys with such sacrifices the right to wear His crown of thorns!",
+    "\"There are drops of cold perspiration on your brow,\" said Madeleine after a long silence."
+   ],
+   "mentions": [
+    "Countess Madeleine",
+    "Josepha Freyer",
+    "Virgin Mary"
    ]
   },
   {
@@ -245,6 +374,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6285,
+   "passages": [
+    "She had first entered into communication with the systematic order of divine thought in the hour when she saw Joseph Freyer on the cross.",
+    "\"I thank you, I have already breakfasted,\" said Ludwig, modestly, motioning to Sephi to be ready.",
+    "And as her love for the Christ was first awakened by her love for Joseph Freyer, her reverence for Mary was first felt when she thought of her as his mother!"
+   ],
+   "mentions": [
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Pilate",
+    "Virgin Mary"
    ]
   },
   {
@@ -272,6 +415,17 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4251,
+   "passages": [
+    "What is all the logic of reflecting reason compared with the gift of intuition, which enabled you to assume the part of a God?",
+    "\"The gods are averse to it,\" said Freyer, gloomily.",
+    "Madeleine von Wildenau embraced him with unspeakable tenderness, yet she felt the burden of a heavy responsibility resting upon her, for she now realized--that she was his destiny."
+   ],
+   "mentions": [
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Madeleine von Wildenau"
    ]
   },
   {
@@ -287,6 +441,31 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1267,
+   "passages": [
+    "The countess rested silently on Freyer's breast.",
+    "Do you believe that the Saviour Who came to bring redemption to the poor human race banished from Eden, will be angry with you if you represent with a happy loving heart the sacrifice by which He saved us?",
+    "\"Amen!\" said Freyer, clasping the beautiful woman who thus devoted her life to him in a long, silent embrace."
+   ],
+   "mentions": [
+    "Countess Wildenau"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2449,
+   "passages": [
+    "The Passion Theatre loomed like a vast shadow by the roadside, and both, as if moved by the same impulse, turned toward it.",
+    "Mary Magdalene was supporting his left hand, raising it slightly, while John stood at the Saviour's feet.",
+    "The Saviour's lips opened, then slowly closed, the kneeling woman touched the rigid limbs and laid her fevered fingers on the wounded breast."
+   ],
+   "mentions": [
+    "Joseph Freyer",
+    "Madeleine von Wildenau",
+    "Virgin Mary"
    ]
   },
   {
@@ -307,6 +486,24 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5496,
+   "passages": [
+    "He has sent me His image in you and given it to me in an attainable human form, that I may learn through it to do my duty to the prototype.",
+    "Could no cavalier be found to escort the Countess Wildenau that she must strike up an intimacy with one of the comedians in the Passion Play?",
+    "She felt that it was the Judas kiss of the world, not the caress of a father."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Judas",
+    "Ludwig Gross",
+    "Madeleine von Wildenau",
+    "Peter",
+    "Prince Emil"
    ]
   },
   {
@@ -320,6 +517,22 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3591,
+   "passages": [
+    "\"Where is your son?\" she asked Andreas Gross, who was just preparing to retire.",
+    "\"Nay, Countess, pray, speak!\" said Freyer, kindly.",
+    "\"Very well, then, for the sake of Christ's humility!\" he said, sadly, as if utterly crushed."
+   ],
+   "mentions": [
+    "Andreas Gross",
+    "Countess Wildenau",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Madeleine von Wildenau",
+    "Peter",
+    "Redeemer"
    ]
   },
   {
@@ -347,6 +560,24 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 5726,
+   "passages": [
+    "How could any one think of anything else--anything personal , especially the man who took the part of the Christ!",
+    "Ludwig Gross saw with terror that his eyes were glassy, his features changed.",
+    "They knew that they should meet again the next day--in the same garments--but no longer what they now were, Roman governor and high-priests, apostles and saints."
+   ],
+   "mentions": [
+    "Anastasia",
+    "Andreas Gross",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Judas",
+    "Ludwig Gross",
+    "Pilate",
+    "Virgin Mary"
    ]
   },
   {
@@ -381,6 +612,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4747,
+   "passages": [
+    "On a wooded height, hidden in the heart of the forests of the Bavarian highlands, stood an ancient hunting castle, the property of the Wildenau family.",
+    "\"It is really the Christ child in the Sistine Madonna--very exquisitely painted!\" said the prince.",
+    "She had played a farce with herself and Freyer, a farce in which, from her standpoint, she could not believe herself."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Prince Emil"
    ]
   },
   {
@@ -394,6 +638,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4602,
+   "passages": [
+    "Four horses drawing a small calash whose wheels were covered with rubber glided across the Griess as noiselessly as a spectral equipage.",
+    "\"Alas, your words are but too true,\" said Freyer, releasing her from his embrace.",
+    "\"See, the child feels our strife and suffers from it!\" said Freyer, and the unutterable pain in the words swept away all hardness, all defiance."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Redeemer"
    ]
   },
   {
@@ -407,6 +665,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5427,
+   "passages": [
+    "The countess, while in Jerusalem, took the name of Josepha Freyer--Josepha that of Countess Wildenau, and the child was baptized under the name of Freyer.",
+    "\"She cannot even give her child anything to drink,\" thought Josepha, as she moved about the room, putting it in order.",
+    "\"I will go and have the horses harnessed,\" said Freyer, and the countess entered the chamber."
+   ],
+   "mentions": [
+    "Countess Wildenau",
+    "Josepha Freyer",
+    "Madeleine von Wildenau"
    ]
   },
   {
@@ -420,6 +689,22 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3931,
+   "passages": [
+    "Yonder stood a Venus de Milo, revealing to the charming owner the majesty of her own beauty.",
+    "She had taken a perfumed bath, answered the royal letter, made several sketches for new court costumes and sent them to Paris.",
+    "She looked up--the eyes of the Christ in the Gothic niche were bent fixedly on her."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Count Wildenau",
+    "Countess Wildenau",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Madeleine von Wildenau",
+    "Prince Emil"
    ]
   },
   {
@@ -440,6 +725,23 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 8384,
+   "passages": [
+    "Josepha took care to torture the mother's heart by the reports sent from Italy.",
+    "\"Why, the horses shied at sight of Herr Freyer!\" said the coachman, as Freyer, with an iron hand, curbed the rearing animals.",
+    "\"We can feel more grief in one moment than pleasure in a thousand years!\" answered Freyer."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Herr Wildenau",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Prince Emil",
+    "Redeemer"
    ]
   },
   {
@@ -453,6 +755,35 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5013,
+   "passages": [
+    "Instead of the divine Kindergarten instructor, came the gloomy teacher death, forcing the attention of the refractory pupil by the first pitiless blow upon her own flesh and blood!",
+    "In a low, almost inaudible whisper he read the Latin text, which no one understood, but whose meaning every one knew, even the countess.",
+    "\"Oh, thank Heaven, that you are here--I have missed you sorely,\" she said from the depths of her soul."
+   ],
+   "mentions": [
+    "Countess Wildenau",
+    "Josepha Freyer",
+    "Judas",
+    "Madeleine von Wildenau",
+    "Prince Emil",
+    "Virgin Mary"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2930,
+   "passages": [
+    "\"So grave, Duke?\" asked a voice which sent the blood to his heart.",
+    "\"You are a noble woman, Madeleine!\" he said in a low tone.",
+    "Or do you believe that Freyer, if he had the choice, would not have pride enough to prefer the most cruel truth to a compassionate lie?"
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau"
    ]
   },
   {
@@ -480,6 +811,20 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3869,
+   "passages": [
+    "\"It is a great deal of honor for Josepha's child to be placed in the chapel of a noble family!\" thought the people.",
+    "The house-maid came in and asked if she could do anything, but Josepha wanted no assistance.",
+    "In Jerusalem, where the child was christened, a copy as they called it of the Infant Christ hung in the chapel over the baptismal font."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Count Wildenau",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Josepha Freyer"
    ]
   },
   {
@@ -493,6 +838,18 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2921,
+   "passages": [
+    "\"Is Your Highness going out?\" asked the footman, who could not understand the summons to Martin.",
+    "Something was said about the countess' favor and a crime, and Josepha was terribly excited.",
+    "Then I went to the Prince, and as I could learn nothing there, I knew of no other way than to write to Your Highness."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Josepha Freyer"
    ]
   },
   {
@@ -506,6 +863,60 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3360,
+   "passages": [
+    "There she stood, like Aphrodite, risen from the foam of the sea, and--she smiled bitterly--she could not even raise herself from the mire into which a single error had lured her.",
+    "\"I am once more the dry sceptic who so often angered you, am I not?\" said the Prince, whose keen observation let nothing escape.",
+    "Your situation is more imperilled by this tale of a secret marriage, which Josepha, in good faith, brought to the ears of the Wildenaus."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Herr Freyer",
+    "Josepha Freyer",
+    "Martin"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 4791,
+   "passages": [
+    "\"That will appear in due time, do not exalt yourself and do not blaspheme, God might punish your arrogance!\" she said faintly, slipping gently from his embrace.",
+    "While talking with the servant at the door, old Martin passed and told me that you were here.",
+    "All was still for a moment, then she heard a light step cross the soft carpet of the room--and when she looked up, the door had closed behind Joseph Freyer."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Martin",
+    "Passion Play",
+    "Redeemer"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 3430,
+   "passages": [
+    "But Madeleine von Wildenau was not asleep, she was merely exhausted, and, while her body rested, she constantly beheld one image, felt one grief.",
+    "\"I beg the countess' pardon--I did not expect Your Highness so late, I was in the stable unlocking the door,\" she said.",
+    "Against the wall beside the writing-table, stood a costly old armoire, richly ornamented, which had seen many generations of the Prankenbergs come and pass away."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Martin",
+    "Passion Play"
    ]
   },
   {
@@ -519,6 +930,17 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2852,
+   "passages": [
+    "He still had a few pennies in his pocket--the exact sum he possessed when he left Ammergau.",
+    "Opposite, \"on the Wies\" fifteen minutes walk from the \"Shield,\" a bell rang in the church where the pilgrims went.",
+    "Freyer flung into it the few coins which the innkeeper had disdained, because he looked like the Wiesherrle, now they should go to him."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Passion Play"
    ]
   },
   {
@@ -539,6 +961,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2376,
+   "passages": [
+    "Ten years ago when he left Ammergau, it was midsummer--now winter still reigned on the heights.",
+    "He must still live and suffer, for he knew that no one could play the Christus as he did, because no one bore the Redeemer's image in his heart like him.",
+    "He had had no communication with him, and only heard once through Josepha that old Andreas Gross was dead."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Andreas Gross",
+    "Joseph Freyer",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Passion Play",
+    "Redeemer",
+    "Wiesherrle"
    ]
   },
   {
@@ -552,6 +990,21 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2452,
+   "passages": [
+    "It seemed as if the attack brought on by Freyer's flight had given him his death-blow, he had never rallied from it.",
+    "And, in return, should we allow him to go with empty hands--like the poet in Schiller's division of the earth, because he came too late?",
+    "The burgomaster's youngest daughter, the predestined Mary of the future, came in from the shop."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Anastasia",
+    "Herr Freyer",
+    "Ludwig Gross",
+    "Passion Play",
+    "Pilate",
+    "Virgin Mary"
    ]
   },
   {
@@ -586,6 +1039,41 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 4067,
+   "passages": [
+    "All through the morning the street where Ludwig's house stood was crowded with people.",
+    "It seemed to me like a summons from Heaven and I knew at that moment where my place was allotted.",
+    "Just as Freyer reached the door, a man hurried in with a letter, Freyer recognized the large well-known chirography on the envelope as he passed--Countess Wildenau's handwriting."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Countess Wildenau",
+    "Herr Burgomaster",
+    "Herr Burgomaster--I",
+    "Herr Freyer",
+    "Josepha Freyer",
+    "Ludwig Gross",
+    "Passion Play"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2788,
+   "passages": [
+    "He gave to the people of Ammergau not only his life and powers--but also that which a man is most loth to resign--his fame.",
+    "And again it had rung solemnly and sweetly, when he saw the beautiful woman praying at dawn in the garden--to the imaginary God, which he was not .",
+    "For a time the couple stood beside Daisenberger's grave."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Anastasia",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Passion Play",
+    "Virgin Mary"
    ]
   },
   {
@@ -599,6 +1087,19 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2771,
+   "passages": [
+    "Three days had passed since the parting from Freyer, but she scarcely knew it!",
+    "When I think how I love you, though you have never been mine--and he once called you his--resigned you and went away, with death in his heart!",
+    "Aye--she was again, after the lapse of ten years, standing in the selfsame spot, seeking her God as in the days when she fancied she had found His footprints."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Herr Freyer",
+    "Madeleine Wildenau",
+    "Madeleine von Wildenau",
+    "Prince Hohenheim"
    ]
   },
   {
@@ -612,6 +1113,39 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2530,
+   "passages": [
+    "She left the duke to arrange the affair with the Wildenaus, which, a short time ago, she had considered of sufficient importance to sacrifice Freyer.",
+    "It was the child born on the consecrated soil of the burning East, which she had left to pine in the cold breath of the Western winter.",
+    "Then old Martin, as if intentionally, drove close to the sidewalk, where the people stood in line out to the street before those posters."
+   ],
+   "mentions": [
+    "Josepha Freyer",
+    "Madeleine von Wildenau",
+    "Martin",
+    "Passion Play",
+    "Redeemer"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 3385,
+   "passages": [
+    "But the maid noticed that she opened only the pages containing the reports from Oberammergau.",
+    "She did not speak, her voice failed, but she opened the door herself--Ludwig Gross stood before her.",
+    "\"The victoria with the pair of blacks must be ready at two,\" the head-groom said to old Martin."
+   ],
+   "mentions": [
+    "Ammergau",
+    "Herr Gross",
+    "Joseph Freyer",
+    "Ludwig Gross",
+    "Madeleine von Wildenau",
+    "Martin",
+    "Passion Play"
    ]
   },
   {
@@ -625,6 +1159,22 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3387,
+   "passages": [
+    "Now came the shouts of \"Hosanna!\"--yes, distinctly--that was the entry into Jerusalem, those were the exulting throngs who attended him.",
+    "She remembered how she had wept ten years ago in the Gross house, because she was left without a maid.",
+    "Simon of Cyrene took the cross on his shoulders, and now the Christ should have risen, but he still lay prostrate."
+   ],
+   "mentions": [
+    "Anastasia",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Judas",
+    "Ludwig Gross",
+    "Martin",
+    "Redeemer",
+    "Virgin Mary"
    ]
   },
   {
@@ -638,6 +1188,22 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 3569,
+   "passages": [
+    "\"The Countess!\" she suddenly heard a voice exclaim behind her--and when she glanced around, Ludwig Gross stood before her in speechless amazement.",
+    "You need a God, and your great heart will not rest until you have found Him.",
+    "Grateful eyes followed the countess and she felt their benediction with the joy of the saints when God lends their acts the power of divine grace."
+   ],
+   "mentions": [
+    "Anastasia",
+    "Countess Wildenau",
+    "Herr Freyer",
+    "Herr Gross",
+    "Joseph Freyer",
+    "Ludwig Gross",
+    "Thou",
+    "Virgin Mary"
    ]
   },
   {
@@ -658,6 +1224,23 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3113,
+   "passages": [
+    "From that hour Magdalena Freyer never left her husband's bedside.",
+    "\"I don't know, Herr Freyer, whether I can venture to discuss my important business with you,\" he began timidly.",
+    "\"Yes, and amen!\" said Freyer. * * * The ex-countess and the former Christus, both divested of their temporary dignity, verified his words, attaining in humility true dignity!"
+   ],
+   "mentions": [
+    "Ammergau",
+    "Anastasia",
+    "Countess Wildenau",
+    "Herr Burgomaster",
+    "Herr Freyer",
+    "Joseph Freyer",
+    "Ludwig Gross",
+    "Martin",
+    "Virgin Mary"
    ]
   }
  ]

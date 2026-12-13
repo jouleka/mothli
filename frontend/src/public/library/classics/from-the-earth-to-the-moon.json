@@ -1,7 +1,7 @@
 {
  "slug": "from-the-earth-to-the-moon",
  "rank": 215,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 83,
  "title": "From the Earth to the Moon; And, Round the Moon",
  "author": "Jules Verne",
@@ -66,6 +66,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1814,
+   "passages": [
+    "During the War of the Rebellion, a new and influential club was established in the city of Baltimore in the State of Maryland.",
+    "These inventions, in fact, left far in the rear the timid instruments of European artillery.",
+    "“Bah!” growled Bilsby between the four teeth which the war had left him; “that will never do!”"
    ]
   },
   {
@@ -86,6 +92,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2140,
+   "passages": [
+    "All the members of the association resident in Baltimore attended the invitation of their president.",
+    "At the same period Cyrano de Bergerac published that celebrated ‘Journeys in the Moon’ which met with such success in France.",
+    "“Cheers for Edgar Poe!” roared the assemblage, electrified by their president’s words."
    ]
   },
   {
@@ -99,6 +111,54 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 921,
+   "passages": [
+    "In America, all is easy, all is simple; and as for mechanical difficulties, they are overcome before they arise.",
+    "The Yankees all turned their gaze toward her resplendent orb, kissed their hands, called her by all kinds of endearing names.",
+    "From that day forward Impey Barbicane became one of the greatest citizens of the United States, a kind of Washington of science."
+   ],
+   "mentions": [
+    "Barbicane"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1559,
+   "passages": [
+    "His first care was to reassemble his colleagues in the board-room of the Gun Club.",
+    "At what precise moment will the moon present herself in the most favorable position to be reached by the projectile?",
+    "Now, by a fortunate circumstance, on the 4th of December in the ensuing year the moon will present these two conditions."
+   ],
+   "mentions": [
+    "Barbicane"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1345,
+   "passages": [
+    "Uranus has eight, Saturn eight, Jupiter four, Neptune possibly three, and the Earth one.",
+    "At the close of the eighteenth century Herschel, armed with a powerful telescope, considerably reduced the preceding measurements.",
+    "The Americans, among others, hoped one day or other to determine this geological question."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1432,
+   "passages": [
+    "The immediate result of Barbicane’s proposition was to place upon the orders of the day all the astronomical facts relative to the Queen of the Night.",
+    "Regarding the altitude which the moon attains above the horizon, the letter of the Cambridge Observatory had said all that was to be said in this respect.",
+    "They had heard it said that, according to observations made in the time of the Caliphs, her revolution had become accelerated in a certain degree."
+   ],
+   "mentions": [
+    "Barbicane"
    ]
   },
   {
@@ -123,6 +183,15 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1810,
+   "passages": [
+    "On the 8th of October the committee met at the house of President Barbicane, 3 Republican Street.",
+    "“Undoubtedly,” replied Barbicane composedly, “or our experiment would produce no result.”",
+    "“What is to be done, then?” said Elphinstone, with a puzzled air."
+   ],
+   "mentions": [
+    "Barbicane"
    ]
   },
   {
@@ -136,6 +205,34 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1217,
+   "passages": [
+    "The resolutions passed at the last meeting produced a great effect out of doors.",
+    "“But,” said Elphinstone, “what thickness must we give it?”",
+    "“Well, then,” said Morgan, “I propose the best alloy hitherto known, which consists of one hundred parts of copper, twelve of tin, and six of brass.”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "General Morgan",
+    "Major Elphinstone"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1528,
+   "passages": [
+    "It is generally asserted that gunpowder was invented in the fourteenth century by the monk Schwartz, who paid for his grand discovery with his life.",
+    "“Perfectly correct,” said Morgan; “but before deciding the quantity of powder necessary to give the impulse, I think it would be as well—”",
+    "“Nothing could be more simple,” said Morgan."
+   ],
+   "mentions": [
+    "Barbicane",
+    "General Morgan",
+    "Major Elphinstone",
+    "Maston"
    ]
   },
   {
@@ -156,6 +253,15 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1400,
+   "passages": [
+    "The American public took a lively interest in the smallest details of the enterprise of the Gun Club.",
+    "Matters were at this stage, and victory seemed to rest with the shot, when the war came to an end on the very day when Nicholl had completed a new armor-plate of wrought steel.",
+    "Barbicane returned for answer that, even if Captain Nicholl would be so good as to stand in front, he would not fire any more."
+   ],
+   "mentions": [
+    "Barbicane"
    ]
   },
   {
@@ -204,6 +310,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1419,
+   "passages": [
+    "It was, therefore, only those portions of Texas and Florida which were situated below this parallel which came within the prescribed conditions of latitude.",
+    "These personal demonstrations found a division in the newspapers of the different States.",
+    "As regarded the appropriation of the soil, the facility of communication, the rapidity of transport, the claims of both States were evenly balanced."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Union"
    ]
   },
   {
@@ -217,6 +333,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1555,
+   "passages": [
+    "The subscription opened at Baltimore extended properly to the whole world— Urbi et orbi .",
+    "France began by deriding the pretensions of the Americans.",
+    "At this intimation the Gun Club merely shrugged its shoulders and returned to its great work."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Florida",
+    "Union"
    ]
   },
   {
@@ -230,6 +358,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1385,
+   "passages": [
+    "Two days after starting, the Tampico , having made four hundred and eighty miles, came in sight of the coast of Florida.",
+    "“Gentlemen,” answered Barbicane, “I thank you for your kind attention; but it is time to be off.”",
+    "In fact, some Seminoles had just came in sight upon the horizon; they rode violently backward and forward on their fleet horses, brandishing their spears or discharging their guns with a dull report."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Major Elphinstone",
+    "Maston",
+    "Texas"
    ]
   },
   {
@@ -243,6 +384,71 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1448,
+   "passages": [
+    "The same evening Barbicane and his companions returned to Tampa Town; and Murchison, the engineer, re-embarked on board the Tampico for New Orleans.",
+    "After the sand appeared some compact white clay, resembling the chalk of Great Britain, which extended down to a depth of four feet.",
+    "During the month of February the workmen had to contend with a sheet of water which made its way right across the outer soil."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1412,
+   "passages": [
+    "It will be remembered that on their third meeting the committee had decided to use cast iron for the Columbiad, and in particular the white description.",
+    "This operation was completed on the 8th of July, and the run of the metal was fixed for the following day.",
+    "Twelve hundred melting-troughs were simultaneously opened and twelve hundred fiery serpents crept toward the central well, unrolling their incandescent curves."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Bilsby",
+    "Colonel Blomsberry",
+    "Florida",
+    "General Morgan",
+    "Major Elphinstone",
+    "Maston",
+    "Tom Hunter"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1331,
+   "passages": [
+    "The patience of the members of the Gun Club was sorely tried during this period of time.",
+    "But for the strong hand of Colonel Blomsberry, the worthy secretary, like a modern Erostratus, would have found his death in the depths of the Columbiad.",
+    "It is needless to say that the first visitors of the Columbiad were the members of the Gun Club."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Colonel Blomsberry",
+    "General Morgan",
+    "Major Elphinstone",
+    "Maston",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 217,
+   "passages": [
+    "The great works undertaken by the Gun Club had now virtually come to an end; and two months still remained before the day for the discharge of the shot to the moon."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida"
    ]
   },
   {
@@ -256,6 +462,34 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1682,
+   "passages": [
+    "This telegram might be a cover for some jest, especially as it came from a Frenchman.",
+    "That very evening he wrote to the house of Breadwill and Co., requesting them to suspend the casting of the projectile until the receipt of further orders.",
+    "“You are Barbicane, I suppose?” said Michel Ardan, in a tone of voice in which he would have addressed a friend of twenty years’ standing."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Maston",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2231,
+   "passages": [
+    "He was supported on his right by President Barbicane, and on his left by J.",
+    "The assembly, strongly predisposed as they were in favor of the French hero, were slightly staggered at this bold theory.",
+    "“For myself, I feel certain of it,” said Michel Ardan."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Maston",
+    "Michel Ardan"
    ]
   },
   {
@@ -269,6 +503,68 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2517,
+   "passages": [
+    "At this remark Ardan pushed up his shock of red hair; he saw that he was on the point of being involved in a struggle with this person upon the very gist of the whole question.",
+    "Hence it follows, by Hausen’s calculations, that its center of gravity is situated in the other hemisphere.",
+    "During this time a scene, short, grave, and decisive, took place between the mysterious personage and the president of the Gun Club."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2317,
+   "passages": [
+    "The worthy secretary of the Gun Club thought that his president must be known by all the world.",
+    "“But surely,” replied Michel Ardan, “since we entered the wood we should have heard!”",
+    "The same thought seemed to occur to Ardan; and both were casting inquiring glances on Nicholl, when suddenly Maston paused."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Maston",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1321,
+   "passages": [
+    "That same day all America heard of the affair of Captain Nicholl and President Barbicane, as well as its singular denouement .",
+    "As soon as he could withdraw from these somewhat embarrassing demonstrations, he went, accompanied by his friends, to pay a visit to the Columbiad.",
+    "Ardan, Barbicane, Maston, and Nicholl were present on board the boat, and assisted at the operation with an interest which may readily be comprehended."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Maston",
+    "Michel Ardan",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 972,
+   "passages": [
+    "The new plans had been sent to Breadwill and Co., of Albany, with the request for their speedy execution.",
+    "These scuttles then were protected against the shock of departure by plates let into solid grooves, which could easily be opened outward by unscrewing them from the inside.",
+    "Presently afterward the secretary of the Gun Club appeared at the top of the cone in a triumphant attitude."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Maston",
+    "Michel Ardan"
    ]
   },
   {
@@ -289,6 +585,99 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 907,
+   "passages": [
+    "At the period when the Gun Club essayed their great experiment, such instruments had reached a high degree of perfection, and produced some magnificent results.",
+    "All the necessary apparatus was consequently sent on to the summit of Long’s Peak, in the territory of Missouri.",
+    "And yet, notwithstanding these innumerable obstacles, American genius triumphed."
+   ],
+   "mentions": [
+    "Union"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1531,
+   "passages": [
+    "There were indeed dangers accruing as before from the carelessness of the Americans, but Barbicane had set his heart on success, and took all possible precautions.",
+    "“We cannot tell whom we shall have to deal with,” said Michel Ardan.",
+    "“I have lost,” said the captain, who forthwith paid President Barbicane the sum of three thousand dollars."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Maston",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1290,
+   "passages": [
+    "After dawn, an innumerable multitude covered the prairie which extends, as far as the eye can reach, round Stones Hill.",
+    "They were accompanied by the members of the Gun Club, and by deputations sent from all the European Observatories.",
+    "The mouth of the Columbiad, now completely disencumbered, was open entirely to the sky."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Maston",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 706,
+   "passages": [
+    "It was no longer to be seen, and they were obliged to wait for telegrams from Long’s Peak.",
+    "On the morrow the horizon was covered with clouds—a thick and impenetrable curtain between earth and sky, which unhappily extended as far as the Rocky Mountains."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Maston"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2198,
+   "passages": [
+    "The projectile had been detected, thanks to the gigantic reflector of Long’s Peak!",
+    "A Frenchman, an enthusiastic Parisian, as witty as he was bold, asked to be enclosed in the projectile, in order that he might reach the moon, and reconnoiter this terrestrial satellite.",
+    "That very night a telegram was sent from the station of Long’s Peak by Joseph T."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Florida",
+    "Major Elphinstone",
+    "Maston",
+    "Michel Ardan",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "First Part, Chapter I",
+   "people": [],
+   "words": 1618,
+   "passages": [
+    "As ten o’clock struck, Michel Ardan, Barbicane, and Nicholl, took leave of the numerous friends they were leaving on the earth.",
+    "“Well, twenty-four, if you like, my noble captain,” said Ardan; “twenty-four minutes in which to investigate—”",
+    "“If there are dogs in the moon,” said Barbicane."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
    ]
   },
   {
@@ -302,6 +691,18 @@
      "from": 30,
      "from_label": "First Part, Chapter II"
     }
+   ],
+   "words": 3595,
+   "passages": [
+    "This means, used with judgment, restored Nicholl, who opened his eyes, and instantly recovering his presence of mind, seized Ardan’s hand and looked around him.",
+    "“Let us first find out where we are,” said Barbicane, “and let down this panel.”",
+    "“I should think so,” replied Nicholl, consulting his chronometer; “it is eleven o’clock, and it is only thirteen minutes since we left the American continent.”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Florida",
+    "Maston",
+    "Michel Ardan"
    ]
   },
   {
@@ -322,6 +723,19 @@
      "from": 29,
      "from_label": "First Part, Chapter I"
     }
+   ],
+   "words": 2726,
+   "passages": [
+    "“By Jove!” said Michel Ardan, “I am really sorry that we did not start when the earth was full, that is to say, when our globe was in opposition to the sun.”",
+    "To the soup succeeded some beefsteaks, compressed by an hydraulic press, as tender and succulent as if brought straight from the kitchen of an English eating-house.",
+    "During this time Nicholl, the calculator, looked over the minutes of their passage, and worked out figures with unparalleled dexterity."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Florida",
+    "Maston",
+    "Michel Ardan"
    ]
   },
   {
@@ -335,6 +749,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1660,
+   "passages": [
+    "“So be it,” said Michel; “but, once more; how could they calculate the initiatory speed?”",
+    "“Then,” said Michel Ardan, in his sly tone, “mathematics have not said their last word?”",
+    "“That I admit,” answered Michel; “and I understand it, although your x’s and zero’s, and algebraic formula, are rattling in my head like nails in a bag.”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
    ]
   },
   {
@@ -348,6 +772,124 @@
      "from": 33,
      "from_label": "First Part, Chapter V"
     }
+   ],
+   "words": 2375,
+   "passages": [
+    "Suddenly a thought struck the captain, which he at once communicated to Barbicane.",
+    "“Ah!” said Michel Ardan, “in our discussion we have forgotten Diana and Satellite.”",
+    "“At how many degrees,” asked Nicholl, “is the temperature of the planetary spaces estimated?”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Cambridge Observatory",
+    "Diana",
+    "Michel Ardan",
+    "Satellite"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "First Part, Chapter VI",
+   "people": [],
+   "words": 2214,
+   "passages": [
+    "Each one brought forward his own contingent of particular facts; Barbicane and Nicholl always serious, Michel Ardan always enthusiastic.",
+    "“Then,” asked Nicholl, “what would happen if the earth’s motion were to stop suddenly?”",
+    "“None whatever,” said Barbicane, “and the proof is, that the moon has preserved no trace of the gaseous envelope which always accompanies comets.”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Diana",
+    "Michel Ardan",
+    "Satellite"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "First Part, Chapter VII",
+   "people": [],
+   "words": 2852,
+   "passages": [
+    "But Barbicane was preoccupied with one thought; but not wishing to make his companions uneasy, he kept silence on this subject.",
+    "In looking through the scuttle Barbicane saw the specter of the dog, and other divers objects which had been thrown from the projectile, obstinately following them.",
+    "“Now,” said Nicholl, in a short tone, “now that I do not know whether we shall ever return from the moon, I want to know what we are going to do there?”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Diana",
+    "Florida",
+    "Major Elphinstone",
+    "Maston",
+    "Michel Ardan",
+    "Satellite",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "First Part, Chapter VIII",
+   "people": [],
+   "words": 2653,
+   "passages": [
+    "“That is all very well, friend Michel,” said he, “but will you inform us where these chickens came from which have mixed themselves up in our concert?”",
+    "But while proceeding with this operation, Barbicane and his two companions had a most desired perception of a new phenomenon.",
+    "Suddenly Michel, taking a spring, left the floor and remained suspended in the air, like Murillo’s monk of the Cusine des Anges ."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Diana",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "First Part, Chapter IX",
+   "people": [],
+   "words": 1910,
+   "passages": [
+    "This answer brought Barbicane back to his preparations, and he occupied himself with placing the contrivances intended to break their descent.",
+    "“So we have become diverted from our route,” said Michel; “but why?”",
+    "“Might it not be an excess of speed?” answered Nicholl; “for we know now that its initial velocity was greater than they supposed.”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Cambridge Observatory",
+    "Captain Nicholl",
+    "Florida",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "First Part, Chapter X",
+   "people": [],
+   "words": 980,
+   "passages": [
+    "The eye caught the vast outline of those immense depressions inappropriately called “seas,” but they could not recognize their nature.",
+    "The oblique course of the projectile, from its very obliquity, gave Michel Ardan some hopes of striking the lunar disc at some point or other.",
+    "It is needless to say, that during the night of the 5th-6th of December, the travelers took not an instant’s rest."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Cambridge Observatory",
+    "Lord Rosse",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "First Part, Chapter XI",
+   "people": [],
+   "words": 956,
+   "passages": [
+    "These continents do not show such decided, clear, and regular boundary lines as South America, Africa, and the Indian peninsula.",
+    "To him it was a Grecian archipelago that he saw on the map.",
+    "Barbicane and Nicholl looked upon the lunar map from a very different point of view to that of their fantastic friend."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
    ]
   },
   {
@@ -361,6 +903,32 @@
      "from": 40,
      "from_label": "First Part, Chapter XII"
     }
+   ],
+   "words": 2107,
+   "passages": [
+    "The telescope of the Rocky Mountains brought the moon much nearer; but the terrestrial atmosphere singularly lessened its power.",
+    "“But why,” said Nicholl, “should not these rays be simply spurs of mountains which reflect more vividly the light of the sun?”",
+    "“Do you know, my friends, what that plain, seen from the height we are at, resembles?” said Michel."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "First Part, Chapter XIII",
+   "people": [],
+   "words": 2377,
+   "passages": [
+    "This, however, is an exact description of what Barbicane and his companions saw at this height.",
+    "“They are not furrows,” said Barbicane; “they are rifts .”",
+    "“Ah, indeed!” said Michel Ardan, a little out of countenance; “then you see no one?”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Lord Rosse",
+    "Michel Ardan"
    ]
   },
   {
@@ -374,6 +942,78 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2685,
+   "passages": [
+    "“Do not let us accuse the sun,” said Nicholl, “it is not his fault, but that of the moon, which has come and placed herself like a screen between us and it.”",
+    "“So,” said Nicholl, “there is a hemisphere, that invisible hemisphere which is very ill supplied, very ill treated, by nature.”",
+    "Through the scuttle rapidly opened, Nicholl threw out the instrument, which was held by a short cord, so that it might be more easily drawn up."
+   ],
+   "mentions": [
+    "Barbicane",
+    "M. Pouillet",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "First Part, Chapter XV",
+   "people": [],
+   "words": 2819,
+   "passages": [
+    "Where did they find themselves at this moment, at eight o’clock in the morning of the day called upon the earth the 6th of December?",
+    "“Well said, Nicholl,” replied Michel Ardan.",
+    "The forms of Barbicane, Nicholl, and Michel Ardan, bathed in its white sheets, assumed that livid spectral appearance which physicians produce with the fictitious light of alcohol impregnated with salt."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "First Part, Chapter XVI",
+   "people": [],
+   "words": 646,
+   "passages": [
+    "Who would have thought of such an encounter with meteors?",
+    "“Yes, in another manner, and much more pleasantly,” answered the careless Frenchman with his most amiable smile."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "First Part, Chapter XVII",
+   "people": [],
+   "words": 2307,
+   "passages": [
+    "“Yes,” replied Michel Ardan, “imbibing as it were the brilliant ether, light and heat, all life is contained in them.”",
+    "Michel Ardan, however, thought he recognized a heap of ruins, to which he drew Barbicane’s attention.",
+    "Michel Ardan used every metaphor that his imagination could supply to designate it by."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan",
+    "Selenites"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "First Part, Chapter XVIII",
+   "people": [],
+   "words": 2124,
+   "passages": [
+    "“And why not?” asked Nicholl of Barbicane, who was relating and rejecting these different opinions.",
+    "Michel Ardan persuaded his two friends to form an opinion, and asked them directly if they thought that men and animals were represented in the lunar world.",
+    "“At the terrestrial poles they last six months,” said Michel."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Michel Ardan",
+    "Selenites"
    ]
   },
   {
@@ -387,6 +1027,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2802,
+   "passages": [
+    "“And when arrived at this dead point, what will become of us?” asked Michel Ardan.",
+    "“We have not used this force yet,” said Barbicane, “it is true, but we will do so.”",
+    "They saw once more their friends of the Gun Club, and the dearest of all, J."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Maston",
+    "Michel Ardan",
+    "Selenites"
    ]
   },
   {
@@ -409,6 +1061,21 @@
      "from": 48,
      "from_label": "First Part, Chapter XX"
     }
+   ],
+   "words": 1604,
+   "passages": [
+    "“Certainly, Bronsfield, there is a great depression,” said Captain Blomsberry.",
+    "“Beg pardon, lieutenant,” said the midshipman, “but cannot President Barbicane write?”",
+    "“Oh! volunteers will not be wanting,” answered Bronsfield; “and if it were allowed, half of the earth’s inhabitants would emigrate to the moon!”"
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Colonel Blomsberry",
+    "Florida",
+    "Maston",
+    "Michel Ardan",
+    "Selenites"
    ]
   },
   {
@@ -429,6 +1096,40 @@
      "from": 49,
      "from_label": "First Part, Chapter XXI"
     }
+   ],
+   "words": 2067,
+   "passages": [
+    "Some degrees above opened the bay of San Francisco.",
+    "After casting anchor, Captain Blomsberry and Lieutenant Bronsfield entered an eight-pared cutter, which soon brought them to land.",
+    "What, then, was their delight when, after some days of waiting, on the night of the 5th of December, they saw the vehicle which was bearing their friends into space!"
+   ],
+   "mentions": [
+    "Bilsby",
+    "Cambridge Observatory",
+    "Captain Blomsberry",
+    "Lieutenant Bronsfield",
+    "Major Elphinstone",
+    "Maston",
+    "Michel Ardan",
+    "Union"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "First Part, Chapter XXII",
+   "people": [],
+   "words": 2252,
+   "passages": [
+    "The saving of Barbicane, Nicholl, and Michel Ardan was an international affair.",
+    "At twelve, Captain Blomsberry, assisted by his officers who superintended the observations, took the reckoning in the presence of the delegates of the Gun Club.",
+    "But Commander Blomsberry could no longer persist, and in spite of the exclamations of the worthy secretary, was obliged to give the order to sail."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Blomsberry",
+    "Maston",
+    "Michel Ardan",
+    "Union"
    ]
   },
   {
@@ -442,6 +1143,21 @@
      "from": 51,
      "from_label": "First Part, Chapter XXIII"
     }
+   ],
+   "words": 1079,
+   "passages": [
+    "Human creatures who had left the terrestrial sphere, and returned after this strange voyage into celestial space, could not fail to be received as the prophet Elias would be if he came back to earth.",
+    "The expedition of Barbicane and his friends round the moon had enabled them to correct the many admitted theories regarding the terrestrial satellite.",
+    "At the whistle of the driver, amid the hurrahs, and all the admiring vociferations of the American language, the train left the platform of Baltimore."
+   ],
+   "mentions": [
+    "Barbicane",
+    "Captain Nicholl",
+    "Florida",
+    "Maston",
+    "Michel Ardan",
+    "Texas",
+    "Union"
    ]
   }
  ]

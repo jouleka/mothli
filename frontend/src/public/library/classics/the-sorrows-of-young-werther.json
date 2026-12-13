@@ -1,7 +1,7 @@
 {
  "slug": "the-sorrows-of-young-werther",
  "rank": 107,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2527,
  "title": "The Sorrows of Young Werther",
  "author": "Johann Wolfgang von Goethe",
@@ -72,6 +72,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7795,
+   "passages": [
+    "It is said that the Bonona stone, when placed in the sun, attracts the rays, and for a time appears luminous in the dark.",
+    "There are moments, Wilhelm, when I could rise up and shake it all off, and when, if I only knew where to go, I could fly from this place.",
+    "Upon opening it, I found one of the pink ribbons which Charlotte wore in her dress the first time I saw her, and which I had several times asked her to give me."
    ]
   },
   {
@@ -85,6 +91,17 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 11641,
+   "passages": [
+    "We walked up and down together: and I conversed with him, and with Colonel B—, who joined us; and in this manner the hour for the assembly approached.",
+    "And, when Ulysses talks of the immeasurable sea and boundless earth, his epithets are true, natural, deeply felt, and mysterious.",
+    "Yes, I feel certain, Wilhelm, and every day I become more certain, that the existence of any being whatever is of very little consequence."
+   ],
+   "mentions": [
+    "Albert",
+    "Charlotte",
+    "Wilhelm"
    ]
   },
   {
@@ -105,6 +122,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 11607,
+   "passages": [
+    "Werther went for Charlotte the following morning, in order that, if Albert were absent, he might conduct her home.",
+    "She scarcely knew what she said or did; and sent for some friends, who, by their presence, might prevent her being left alone with Werther.",
+    "This thought, Charlotte, is without parallel; and yet it seems like a mysterious dream when I repeat—this is my last day!"
+   ],
+   "mentions": [
+    "Albert",
+    "Charlotte",
+    "Werther",
+    "Wilhelm"
    ]
   }
  ]

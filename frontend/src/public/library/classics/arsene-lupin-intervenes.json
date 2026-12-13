@@ -1,7 +1,7 @@
 {
  "slug": "arsene-lupin-intervenes",
  "rank": 281,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75896,
  "title": "Arsène Lupin Intervenes",
  "author": "Maurice Leblanc",
@@ -46,6 +46,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 896,
+   "passages": [
+    "Contrary, perhaps, to the opinion of the Bright Young People in our midst, the World-before-the-War was not by any means barren of adventure and excitement.",
+    "Be it said to Inspector Béchoux’s undying honor that he recognized Barnett’s gifts quite openly.",
+    "Yet all he knew of him was gleaned from the hours they spent together when Barnett intervened in one of his cases."
    ]
   },
   {
@@ -87,6 +93,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5974,
+   "passages": [
+    "The courtyard bell, on the ground floor of the Baronne Assermann’s imposing residence in the Faubourg St. Germain, rang loudly, and a moment later the maid brought in an envelope.",
+    "This “little guesswork,” as Jim Barnett termed it, seemed to appall the beautiful Valérie as he went on “supposing” step by step.",
+    "His sarcasm was obvious, and Valérie felt like a helpless animal trapped in his ruthless grasp."
+   ],
+   "mentions": [
+    "Inspector Béchoux"
    ]
   },
   {
@@ -150,6 +165,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5451,
+   "passages": [
+    "We could only make out the name of Leboc—he said it over several times—‘Monsieur Leboc, Monsieur Leboc …’ like that.",
+    "“On the other hand, an old woman, Mère Denise, who was out gathering firewood, states that she was talking with the men when they first heard the screams.”",
+    "Elizabeth Lovendale went on embellishing her statement with much unnecessary detail."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett"
    ]
   },
   {
@@ -216,6 +241,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5939,
+   "passages": [
+    "Jim Barnett, making his way out of Rouen railway station, was met by Inspector Béchoux, who clutched his arm and led him quickly away.",
+    "As I told you before, I am simply playing your hunch that Monsieur Fougeraie is innocent.",
+    "Barnett, turning to the three manufacturers who were talking together in low tones, went up to them and tapped Monsieur Auvard gently on the shoulder."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett",
+    "King George"
    ]
   },
   {
@@ -285,6 +321,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5700,
+   "passages": [
+    "Béchoux looked so crestfallen that Barnett made a valiant effort to restrain his own unseemly laughter.",
+    "Poor Monsieur Vernisson was mourning openly—partly no doubt for Angélique, and even more at the thought of his wife’s wrath.",
+    "“Have I got gold teeth?” demanded Barnett, and took from his mouth a small piece of gold paper, which still bore the imprint of two of his teeth."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett",
+    "Mr. Barnett"
    ]
   },
   {
@@ -352,6 +399,17 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 6861,
+   "passages": [
+    "Monsieur Gassire’s first waking thought that morning was for the safety of the bundle of securities which he had brought home the previous evening.",
+    "Every day Barnett came to the house, and after each flute lesson or shorthand séance, he would display his cardboard box.",
+    "Of course he had no doubt but that Barnett had stuffed the envelope into his pocket the moment he came into the Agency, while they were making up their differences."
+   ],
+   "mentions": [
+    "Baron de Gravières",
+    "Inspector Béchoux",
+    "Jim Barnett"
    ]
   },
   {
@@ -411,6 +469,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 6484,
+   "passages": [
+    "But Béchoux felt profoundly grateful to Barnett for having retrieved these African shares—his precious Twelve Little Nigger Boys.",
+    "Her grave, dark eyes searched the faces of the two men—she had already met Béchoux and presumed Barnett to be an assistant.",
+    "“You must forgive my asking you, madame, but you must tell us now whether you left the Villa at any time during Saturday night.”"
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett",
+    "Nigger Boys"
    ]
   },
   {
@@ -463,6 +532,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 7666,
+   "passages": [
+    "He left Paris on an evening train and spent the night at Guéret in central France.",
+    "“And what opinion has Inspector Béchoux formed as a result of his investigation?” asked Georges Cazévon, a shade eagerly.",
+    "Cazévon himself, pale and shaking, stood with clenched fists, impotent with fear and rage, glaring at the immovable Barnett."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett",
+    "Monsieur Béchoux",
+    "Thérèse Saint-Prix"
    ]
   },
   {
@@ -522,6 +603,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 7472,
+   "passages": [
+    "“What’s that?” said Olga, staring at this stranger to whom, up to now, she had paid but slight attention.",
+    "“One quality in her,” said Barnett, musing aloud, “pleases me more than all.”",
+    "Olga put out a hand towards Barnett as if to stop him from she hardly knew what."
+   ],
+   "mentions": [
+    "Georges Cazévon",
+    "Inspector Béchoux",
+    "Jim Barnett",
+    "Mr. Barnett"
    ]
   },
   {
@@ -584,6 +677,31 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 7712,
+   "passages": [
+    "Suddenly, unexpectedly, the fight between Barnett and Béchoux, which had dragged on so long under cover, had reached the last round—in the open!",
+    "In the past, Barnett had always met him openly, albeit under the guise of lending his aid.",
+    "With his left hand Barnett seized firm hold of the handle, circled with narrow grooves."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jean",
+    "Jim Barnett",
+    "Olga Vaubant"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 351,
+   "passages": [
+    "And Béchoux felt oddly pleased that his promotion, albeit well deserved, should have come through Barnett."
+   ],
+   "mentions": [
+    "Inspector Béchoux",
+    "Jim Barnett"
    ]
   }
  ]

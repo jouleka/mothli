@@ -1,7 +1,7 @@
 {
  "slug": "the-valley-of-eyes-unseen",
  "rank": 272,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76222,
  "title": "The Valley of Eyes Unseen",
  "author": "Gilbert Collins",
@@ -56,6 +56,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4819,
+   "passages": [
+    "The culminating point came when I published my best known and least conciliatory work under the title of Treasure of Asia .",
+    "Besides, the bottle man had edged round behind me, and there I stood, carrying a helpless stranger, midway between two of the ripest looking scoundrels in Asia.",
+    "Then we turned south, and in a few moments were spinning down the broad, bright-lit Nanking Road, with its queer blend of western paving with eastern shops and their garishly carved and gilded fronts."
    ]
   },
   {
@@ -72,6 +78,31 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4884,
+   "passages": [
+    "He took the long Chinese robe between his thumb and forefinger and gave it a shake.",
+    "He dived forward through the cabin and returned with a stout square board, which, with the help of Ah Sing, he wedged firmly athwart-ship behind our engine.",
+    "'That has balanced the account for the time being,' said Philipson, resuming the tiller himself."
+   ],
+   "mentions": [
+    "European",
+    "Mr. Ronald Mirlees"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 5106,
+   "passages": [
+    "'Fortunately,' said Philipson, 'this inn has been patronised by foreigners in the past, for whom the woman keeps a cellar.",
+    "'I pass over my escape back into China, which was a ghastly experience enough, and took months of forced marches.",
+    "'Plucky of you to volunteer, Mirlees,' he said at last, 'but if either of us is to go, I might every bit as well go myself."
+   ],
+   "mentions": [
+    "European",
+    "Saunders Philipson"
    ]
   },
   {
@@ -92,6 +123,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3242,
+   "passages": [
+    "Finding me silent, he made no advance from his side, but took a cigarette from his own case and lit it; and there we sat smoking in silence until Philipson returned.",
+    "'Lucid as Helicon itself,' said Poyning, removing his eyeglass and wiping it with a handkerchief of perfumed silk.",
+    "When Philipson withdrew to his bedroom some hours after I had left him, the noise he made was relatively deafening."
+   ],
+   "mentions": [
+    "European",
+    "Saunders Philipson"
    ]
   },
   {
@@ -112,6 +153,34 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3973,
+   "passages": [
+    "Like words spoken in a dream I heard Philipson demand what was up, and Ah Sing's quaint pidgin-English as he panted out his version of the story.",
+    "'I reached Shanghai North Station at about half-past seven yesterday morning,' began Poyning.",
+    "Please tell the Lao Yeh I did everything possible to protect his property, but they had lined the walls with kerosene, and all went up very swiftly."
+   ],
+   "mentions": [
+    "Cathay",
+    "Saunders Philipson",
+    "Stephen Poyning"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 5692,
+   "passages": [
+    "When Poyning came in to breakfast, much renovated, we sat down to one of the jolliest meals I ever remember.",
+    "There was a door at the head of these, upon which Philipson knocked softly, and I noticed that the signal he gave was his own peculiar five taps.",
+    "'Philipson tackled him while you were aswoon,' said Poyning at length, nodding to the boy, 'and gave him a cooling mixture which put him off at once."
+   ],
+   "mentions": [
+    "European",
+    "Saunders Philipson",
+    "Sing",
+    "Stephen Poyning"
    ]
   },
   {
@@ -125,6 +194,34 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6689,
+   "passages": [
+    "But most satisfactory of all was the thought that we were travelling with Saunders Philipson.",
+    "But when Ah Sing came to me a few minutes afterwards, there wasn't much of the bullying ganger about him.",
+    "Philipson, Poyning and myself got into the great woolly hide, turned inside out—it was ample to hold the three of us—and slept in fair warmth."
+   ],
+   "mentions": [
+    "European",
+    "Saunders Philipson",
+    "Sing"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 7043,
+   "passages": [
+    "'It appears,' said Philipson, in a queer, hollow voice, 'that we are going to see our goal before long.",
+    "Jolt after jolt shook us, and at each one I saw Poyning and Philipson swing to and from me, as if we were on elastic.",
+    "'I have told them we have comrades yet to pick up,' said Poyning, 'and I have given parole that we will not run away."
+   ],
+   "mentions": [
+    "Lo Eng",
+    "Saunders Philipson",
+    "Sing",
+    "Stephen Poyning"
    ]
   },
   {
@@ -138,6 +235,17 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4248,
+   "passages": [
+    "Two sandalled attendants appeared, crossing the marble floor with scarcely a sound, and to these Kalliboas turned us over with orders to see to our wants.",
+    "The old man saluted us with the stern courtesy he invariably showed, and began to talk to Poyning, slowly, in the language of the valley.",
+    "'How did your people come here in the first place?' asked Poyning at length."
+   ],
+   "mentions": [
+    "European",
+    "Saunders Philipson",
+    "Stephen Poyning"
    ]
   },
   {
@@ -151,6 +259,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 7105,
+   "passages": [
+    "This was unfortunate for our peace of mind, for when we reached the guest-house Kalliboas abruptly left us and we saw no more of him for several days.",
+    "The body of the dead youth was shrouded with a pall, and it may be that your historians record the truth, that no man ever saw the face of Alexander after his death.",
+    "'You have added enough to your knowledge of us for one day, strangers,' said Kalliboas, when at last we had reached the guest-house."
+   ],
+   "mentions": [
+    "Kalliboas",
+    "Lo Eng",
+    "Saunders Philipson",
+    "Sing"
    ]
   },
   {
@@ -164,6 +284,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 6037,
+   "passages": [
+    "Also, while I have written his words in fluent English, this was not how we heard them.",
+    "The day after our audience with Philipson, Kalliboas came to our quarters and bade us get ready to accompany him.",
+    "'Your people, then,' said Poyning, 'were looking for the return of the King."
+   ],
+   "mentions": [
+    "Kalliboas",
+    "Lo Eng",
+    "Saunders Philipson",
+    "Sing",
+    "Tibetan"
    ]
   },
   {
@@ -179,6 +312,17 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 6928,
+   "passages": [
+    "The names of the rest I never learned, though it is likely I saw and spoke to all before the end of my sojourn in Hellas.",
+    "This was the woman who had come to Poyning's help on the day of his accident, whom he called the Princess Helene, Philipson's plighted queen.",
+    "'You're a good fellow, Mirlees,' he said, 'and I've talked like a yahoo to-night."
+   ],
+   "mentions": [
+    "Kalliboas",
+    "Saunders Philipson",
+    "Stephen Poyning"
    ]
   },
   {
@@ -206,6 +350,21 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6035,
+   "passages": [
+    "For one instant I had a thought of trying to carry it off on an assumption of innocence, but Kalliboas very soon convinced me of the futility of that.",
+    "On the second night after my accident, Helene came to me in a dream so vivid—well, it seemed too vivid to be merely that.",
+    "The woman glided towards me, and stood so close that I had no difficulty in recognising her as the maiden of Poyning's adventure on the last night we spent together."
+   ],
+   "mentions": [
+    "Alexander",
+    "European",
+    "Kalliboas",
+    "Princess Helene",
+    "Saunders Philipson",
+    "Stephen Poyning",
+    "Tibetan"
    ]
   },
   {
@@ -225,21 +384,26 @@
      "line": "We know that the conqueror's features were remarkably like those of his friend Hephaistion, and from this may reasonably assume that his was a type of personal beauty not uncommon among the Macedonians who followed him into Asia.",
      "from": 14,
      "from_label": "Chapter XIV"
-    },
-    {
-     "name": "M. Ford",
-     "also": [],
-     "line": "M. Ford ( Ford Madox Hueffer )",
-     "from": 14,
-     "from_label": "Chapter XIV"
-    },
-    {
-     "name": "Lady Dorothy Mills",
-     "also": [],
-     "line": "THE ROAD By Lady Dorothy Mills",
-     "from": 14,
-     "from_label": "Chapter XIV"
     }
+   ],
+   "words": 10318,
+   "passages": [
+    "After Poyning and you broke into the tomb, Kalliboas went straight over to the party of Kalliphanes, and worked for the death of you both.",
+    "And then began a chase which, like so much more I experienced on this adventure, would need the pen of a Poe or a De Quincey to describe.",
+    "From En Chin I learned that only two days after we left for Kiai a Tibetan had come to him inquiring our whereabouts."
+   ],
+   "mentions": [
+    "Alexander",
+    "Cathay",
+    "European",
+    "Kalliboas",
+    "Lo Eng",
+    "Major Poyning",
+    "Princess Euphrosune",
+    "Saunders Philipson",
+    "Sing",
+    "Stephen Poyning",
+    "Tibetan"
    ]
   }
  ]

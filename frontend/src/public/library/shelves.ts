@@ -333,6 +333,8 @@ export const countWords = (count: number) => NUMBER_WORDS[count] ?? String(count
 
 /** The title in search results (before " · Mothli"), aimed at "[author] books" searches. */
 export function authorSearchTitle(author: Author): string {
+  if (author.slug === "agatha-christie") return author.books.length + " Free Agatha Christie Books and Where to Start";
+  if (author.slug === "alexandre-dumas") return "Alexandre Dumas Books to Read Free and Where to Start";
   for (const title of [
     `${author.name} Books: Read Free Online, with Who’s Who by Chapter`,
     `${author.name} Books: Read Free Online, Who’s Who by Chapter`,
@@ -345,6 +347,9 @@ export function authorSearchTitle(author: Author): string {
 /** The search result's description, under 160 characters: the books by name, then reading free. */
 export function authorDescription(author: Author): string {
   const count = author.books.length;
+  if (author.slug === "agatha-christie") {
+    return `Choose your first Agatha Christie mystery by mood and reading time. Read ${count} books free online with character lists that stop at your chapter.`;
+  }
   const titles = author.books.map((book) => book.short);
   for (let shown = Math.min(titles.length, 4); shown >= 1; shown -= 1) {
     const list = shown < titles.length ? `${titles.slice(0, shown).join(", ")} and more` : joinAnd(titles);

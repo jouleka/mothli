@@ -1,7 +1,7 @@
 {
  "slug": "frankenstein",
  "rank": 2,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 84,
  "title": "Frankenstein; Or, The Modern Prometheus",
  "author": "Mary Wollstonecraft Shelley",
@@ -71,6 +71,41 @@
      "from": 1,
      "from_label": "Letter 1"
     }
+   ],
+   "words": 1198,
+   "passages": [
+    "There, Margaret, the sun is for ever visible, its broad disk just skirting the horizon and diffusing a perpetual splendour.",
+    "Twice I actually hired myself as an under-mate in a Greenland whaler, and acquitted myself to admiration.",
+    "They fly quickly over the snow in their sledges; the motion is pleasant, and, in my opinion, far more agreeable than that of an English stagecoach."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Letter 2",
+   "people": [],
+   "words": 1309,
+   "passages": [
+    "Well, these are useless complaints; I shall certainly find no friend on the wide ocean, nor even here in Archangel, among merchants and seamen.",
+    "He is an Englishman, and in the midst of national and professional prejudices, unsoftened by cultivation, retains some of the noblest endowments of humanity.",
+    "Shall I meet you again, after having traversed immense seas, and returned by the most southern cape of Africa or America?"
+   ],
+   "mentions": [
+    "Margaret",
+    "Mrs. Saville",
+    "Uncle Thomas"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Letter 3",
+   "people": [],
+   "words": 298,
+   "passages": [
+    "This letter will reach England by a merchantman now on its homeward voyage from Archangel; more fortunate than I, who may not see my native land, perhaps, for many years."
+   ],
+   "mentions": [
+    "Margaret",
+    "Mrs. Saville"
    ]
   },
   {
@@ -84,6 +119,27 @@
      "from": 4,
      "from_label": "Letter 4"
     }
+   ],
+   "words": 2728,
+   "passages": [
+    "He was not, as the other traveller seemed to be, a savage inhabitant of some undiscovered island, but a European.",
+    "Once, however, the lieutenant asked why he had come so far upon the ice in so strange a vehicle.",
+    "As he said this his countenance became expressive of a calm, settled grief that touched me to the heart."
+   ],
+   "mentions": [
+    "Margaret",
+    "Mrs. Saville"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1764,
+   "passages": [
+    "He came like a protecting spirit to the poor girl, who committed herself to his care; and after the interment of his friend he conducted her to Geneva and placed her under the protection of a relation.",
+    "I, their eldest child, was born at Naples, and as an infant accompanied them in their rambles.",
+    "Whether he had died or still lingered in the dungeons of Austria was not known."
    ]
   },
   {
@@ -97,6 +153,12 @@
      "from": 5,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2204,
+   "passages": [
+    "We possessed a house in Geneva, and a campagne on Belrive, the eastern shore of the lake, at the distance of rather more than a league from the city.",
+    "When I returned home my first care was to procure the whole works of this author, and afterwards of Paracelsus and Albertus Magnus.",
+    "When I was about fifteen years old we had retired to our house near Belrive, when we witnessed a most violent and terrible thunderstorm."
    ]
   },
   {
@@ -124,6 +186,12 @@
      "from": 7,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2673,
+   "passages": [
+    "When I had attained the age of seventeen my parents resolved that I should become a student at the university of Ingolstadt.",
+    "M. Krempe was a little squat man with a gruff voice and a repulsive countenance; the teacher, therefore, did not prepossess me in favour of his pursuits.",
+    "But as the ensuing week commenced, I thought of the information which M. Krempe had given me concerning the lectures."
    ]
   },
   {
@@ -137,6 +205,16 @@
      "from": 8,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2533,
+   "passages": [
+    "Professor Krempe often asked me, with a sly smile, how Cornelius Agrippa went on, whilst M. Waldman expressed the most heartfelt exultation in my progress.",
+    "The astonishment which I had at first experienced on this discovery soon gave place to delight and rapture.",
+    "My father made no reproach in his letters and only took notice of my silence by inquiring into my occupations more particularly than before."
+   ],
+   "mentions": [
+    "M. Krempe",
+    "M. Waldman"
    ]
   },
   {
@@ -159,6 +237,16 @@
      "from": 7,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2356,
+   "passages": [
+    "It was on a dreary night of November that I beheld the accomplishment of my toils.",
+    "“It gives me the greatest delight to see you; but tell me how you left my father, brothers, and Elizabeth.”",
+    "We ascended into my room, and the servant presently brought breakfast; but I was unable to contain myself."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Victor"
    ]
   },
   {
@@ -216,6 +304,20 @@
      "from": 10,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2716,
+   "passages": [
+    "For a long time I have thought that each post would bring this line, and my persuasions have restrained my uncle from undertaking a journey to Ingolstadt.",
+    "Accordingly, a few months after your departure for Ingolstadt, Justine was called home by her repentant mother.",
+    "M. Krempe had now commenced an eulogy on himself, which happily turned the conversation from a subject that was so annoying to me."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Frankenstein",
+    "Henry Clerval",
+    "M. Krempe",
+    "M. Waldman",
+    "Victor"
    ]
   },
   {
@@ -236,6 +338,19 @@
      "from": 11,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3558,
+   "passages": [
+    "It was already dusk before we thought of returning; and then we discovered that William and Ernest, who had gone on before, were not to be found.",
+    "During this short voyage I saw the lightning playing on the summit of Mont Blanc in the most beautiful figures.",
+    "Below this picture was a miniature of William; and my tears flowed when I looked upon it."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Frankenstein",
+    "Henry Clerval",
+    "Justine Moritz",
+    "Victor"
    ]
   },
   {
@@ -249,6 +364,72 @@
      "from": 12,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3091,
+   "passages": [
+    "The trial began, and after the advocate against her had stated the charge, several witnesses were called.",
+    "She rose on seeing us enter, and when we were left alone with her, she threw herself at the feet of Elizabeth, weeping bitterly.",
+    "“No, Justine,” said Elizabeth; “he is more convinced of your innocence than I was, for even when he heard that you had confessed, he did not credit it.”"
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Frankenstein",
+    "Justine Moritz",
+    "Victor",
+    "William"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 2211,
+   "passages": [
+    "But I was restrained, when I thought of the heroic and suffering Elizabeth, whom I tenderly loved, and whose existence was bound up in mine.",
+    "William and Justine were assassinated, and the murderer escapes; he walks about the world free, and perhaps respected.",
+    "The weight upon my spirit was sensibly lightened as I plunged yet deeper in the ravine of Arve."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Justine Moritz",
+    "Victor",
+    "William"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 2357,
+   "passages": [
+    "My mule was brought to the door, and I resolved to ascend to the summit of Montanvert.",
+    "From the side where I now stood Montanvert was exactly opposite, at the distance of a league; and above it rose Mont Blanc, in awful majesty.",
+    "Believe me, Frankenstein, I was benevolent; my soul glowed with love and humanity; but am I not alone, miserably alone?"
+   ],
+   "mentions": [
+    "Frankenstein"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2905,
+   "passages": [
+    "This was the forest near Ingolstadt; and here I lay by the side of a brook resting from my fatigue, until I felt tormented by hunger and thirst.",
+    "When I found this, I resolved to quit the place that I had hitherto inhabited, to seek for one where the few wants I experienced would be more easily satisfied.",
+    "The girl was young and of gentle demeanour, unlike what I have since found cottagers and farmhouse servants to be."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 2070,
+   "passages": [
+    "The young man and his companion often went apart and appeared to weep.",
+    "The girl was called sister or Agatha, and the youth Felix, brother, or son .",
+    "When I returned, as often as it was necessary, I cleared their path from the snow and performed those offices that I had seen done by Felix."
    ]
   },
   {
@@ -269,6 +450,12 @@
      "from": 16,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2031,
+   "passages": [
+    "Agatha asked a question, to which the stranger only replied by pronouncing, in a sweet accent, the name of Felix.",
+    "When they separated Felix kissed the hand of the stranger and said, ‘Good night sweet Safie.",
+    "While I listened to the instructions which Felix bestowed upon the Arabian, the strange system of human society was explained to me."
    ]
   },
   {
@@ -282,6 +469,16 @@
      "from": 17,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1852,
+   "passages": [
+    "He was descended from a good family in France, where he had lived for many years in affluence, respected by his superiors and beloved by his equals.",
+    "The prospect of marrying a Christian and remaining in a country where women were allowed to take a rank in society was enchanting to her.",
+    "The generous nature of Safie was outraged by this command; she attempted to expostulate with her father, but he left her angrily, reiterating his tyrannical mandate."
+   ],
+   "mentions": [
+    "Agatha",
+    "Felix"
    ]
   },
   {
@@ -295,6 +492,80 @@
      "from": 18,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3016,
+   "passages": [
+    "But I thought Werter himself a more divine being than I had ever beheld or imagined; his character contained no pretension, but it sank deep.",
+    "The presence of Safie diffused happiness among its inhabitants, and I also found that a greater degree of plenty reigned there.",
+    "‘By your language, stranger, I suppose you are my countryman; are you French?’"
+   ],
+   "mentions": [
+    "Agatha",
+    "Felix",
+    "Safie"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 3197,
+   "passages": [
+    "When I thought of my friends, of the mild voice of De Lacey, the gentle eyes of Agatha, and the exquisite beauty of the Arabian, these thoughts vanished and a gush of tears somewhat soothed me.",
+    "You had mentioned Geneva as the name of your native town, and towards this place I resolved to proceed.",
+    "Thanks to the lessons of Felix and the sanguinary laws of man, I had learned now to work mischief."
+   ],
+   "mentions": [
+    "Agatha",
+    "De Lacey",
+    "Felix",
+    "Frankenstein",
+    "Safie"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1915,
+   "passages": [
+    "If any being felt emotions of benevolence towards me, I should return them a hundred and a hundredfold; for that one creature’s sake I would make peace with the whole kind!",
+    "It is true, we shall be monsters, cut off from all the world; but on that account we shall be more attached to one another.",
+    "Morning dawned before I arrived at the village of Chamounix; I took no rest, but returned immediately to Geneva."
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 2842,
+   "passages": [
+    "Day after day, week after week, passed away on my return to Geneva; and I could not collect the courage to recommence my work.",
+    "In truth, I was occupied by gloomy thoughts and neither saw the descent of the evening star nor the golden sunrise reflected in the Rhine.",
+    "He felt as if he had been transported to Fairy-land and enjoyed a happiness seldom tasted by man."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Frankenstein",
+    "Henry Clerval",
+    "Victor"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 2610,
+   "passages": [
+    "But in Clerval I saw the image of my former self; he was inquisitive and anxious to gain experience and instruction.",
+    "We left Oxford with regret and proceeded to Matlock, which was our next place of rest.",
+    "We left Edinburgh in a week, passing through Coupar, St. Andrew’s, and along the banks of the Tay, to Perth, where our friend expected us."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Henry Clerval",
+    "Justine Moritz",
+    "William"
    ]
   },
   {
@@ -308,6 +579,91 @@
      "from": 24,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 3521,
+   "passages": [
+    "As I looked on him, his countenance expressed the utmost extent of malice and treachery.",
+    "And then I thought again of his words—“ I will be with you on your wedding-night. ” That, then, was the period fixed for the fulfilment of my destiny.",
+    "“I do not know,” said the man, “what the custom of the English may be, but it is the custom of the Irish to hate villains.”"
+   ],
+   "mentions": [
+    "Elizabeth"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 3737,
+   "passages": [
+    "They put it into a bed and rubbed it, and Daniel went to the town for an apothecary, but life was quite gone.",
+    "Such were my thoughts when the door of my apartment was opened and Mr. Kirwin entered.",
+    "Mr. Kirwin came in and insisted that my strength should not be exhausted by too much exertion."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Ernest",
+    "Henry Clerval",
+    "Justine Moritz",
+    "Mr. Kirwin",
+    "William"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 3418,
+   "passages": [
+    "Justine, poor unhappy Justine, was as innocent as I, and she suffered the same charge; she died for it; and I am the cause of this—I murdered her.",
+    "In about a week after the arrival of Elizabeth’s letter we returned to Geneva.",
+    "But I concealed my feelings by an appearance of hilarity that brought smiles and joy to the countenance of my father, but hardly deceived the ever-watchful and nicer eye of Elizabeth."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Henry Clerval",
+    "Justine Moritz",
+    "Victor",
+    "William"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 2593,
+   "passages": [
+    "It came from the room into which Elizabeth had retired.",
+    "The rain had ceased for a moment, and I saw the fish play in the waters as they had done a few hours before; they had then been observed by Elizabeth.",
+    "Sometimes, indeed, I dreamt that I wandered in flowery meadows and pleasant vales with the friends of my youth, but I awoke and found myself in a dungeon."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Ernest",
+    "Justine Moritz",
+    "Victor",
+    "William"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 8237,
+   "passages": [
+    "As night approached I found myself at the entrance of the cemetery where William, Elizabeth, and my father reposed.",
+    "“They shout,” I said, “because they will soon return to England.”",
+    "Again there is a sound as of a human voice, but hoarser; it comes from the cabin where the remains of Frankenstein still lie."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Felix",
+    "Frankenstein",
+    "Justine Moritz",
+    "Margaret",
+    "Safie",
+    "Victor",
+    "William"
    ]
   }
  ]

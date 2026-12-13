@@ -1,7 +1,7 @@
 {
  "slug": "the-lock-and-key-library",
  "rank": 130,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2038,
  "title": "The Lock and Key Library: Classic Mystery and Detective Stories: Modern English",
  "author": "",
@@ -12,7 +12,7 @@
  ],
  "minutes": 477,
  "short": "The Lock and Key Library",
- "chapters": 55,
+ "chapters": 41,
  "cover": true,
  "authors": [],
  "subjects": [
@@ -71,6 +71,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 5136,
+   "passages": [
+    "The man who pretended to cut seals was the cleverest of them all—Bhagwan Dass only knew how to lie—except Janoo.",
+    "Janoo stooped to settle one of her anklets, while Azizun turned her face to the wall and took the terrier in her arms.",
+    "The Worm took the rest of the Mess to witness that the bet had been taken, and retired into a book with a sweet smile."
    ]
   },
   {
@@ -148,6 +154,27 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 6999,
+   "passages": [
+    "\"Indeed your example is an unfortunate one for your argument,\" said Holmes, taking the paper, and glancing his eye down it.",
+    "That was last Friday, Mr. Holmes, and I have never seen or heard anything since then to throw any light upon what became of him.",
+    "The question was hardly out of my mouth, and Holmes had not yet opened his lips to reply, when we heard a heavy footfall in the passage, and a tap at the door."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 3436,
+   "passages": [
+    "It is true that I had a country walk on Thursday and came home in a dreadful mess; but as I have changed my clothes, I can't imagine how you deduce it.",
+    "His dress was rich with a richness which would, in England, be looked upon as akin to bad taste.",
+    "In this case I found her biography sandwiched in between that of a Hebrew rabbi and that of a staff commander who had written a monograph upon the deep-sea fishes."
+   ],
+   "mentions": [
+    "Doctor Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -186,6 +213,30 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4019,
+   "passages": [
+    "II At three o'clock precisely I was at Baker Street, but Holmes had not yet returned.",
+    "He disappeared into his bedroom, and returned in a few minutes in the character of an amiable and simple-minded Nonconformist clergyman.",
+    "He walked swiftly and in silence for some few minutes, until we had turned down one of the quiet streets which led toward the Edgeware Road."
+   ],
+   "mentions": [
+    "Sherlock Holmes"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1082,
+   "passages": [
+    "The door of Briony Lodge was open, and an elderly woman stood upon the steps.",
+    "Then I, rather imprudently, wished you good night, and started for the Temple to see my husband.",
+    "\"From what I have seen of the lady, she seems indeed to be on a very different level to your majesty,\" said Holmes coldly."
+   ],
+   "mentions": [
+    "Irene Adler",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -263,6 +314,16 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 9127,
+   "passages": [
+    "\"You could not possibly have come at a better time, my dear Watson,\" he said, cordially.",
+    "By degrees Mr. Duncan Ross took to coming in only once of a morning, and then, after a time, he did not come in at all.",
+    "Sherlock Holmes was not very communicative during the long drive, and lay back in the cab humming the tunes which he had heard in the afternoon."
+   ],
+   "mentions": [
+    "Miss Sutherland",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -306,6 +367,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 8243,
+   "passages": [
+    "M. le Baron had the visit of his factor during the midday meal; had left the table hurriedly, and had not been seen since.",
+    "He ensconced me in an armchair, placed cigars of every description and a Turkish pipe ready to my hand, and a little table on which stood cut-glass flasks and beakers in tempting array.",
+    "But the reason why the Lord of Yany had turned man-hunter I was yet to learn."
    ]
   },
   {
@@ -349,6 +416,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 6121,
+   "passages": [
+    "\"Still, since I began to pass this way times have not been so bad with you, Simon,\" I would answer.",
+    "Ah, Sully, I would the old days were back when we had Nerac for our Paris, and knew the saddle better than the armchair!",
+    "On this Master Andrew rose, and I took his movement toward the door for a signal for us to retire."
    ]
   },
   {
@@ -362,6 +435,26 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2520,
+   "passages": [
+    "The mansion house of Graden stood in a bleak stretch of country some three miles from the shore of the German Ocean.",
+    "The pavilion—it had been built by the last proprietor, Northmour's uncle, a silly and prodigal virtuoso—presented little signs of age.",
+    "In the morning, I might either slip away before Northmour was abroad, or pay him as short a visit as I chose."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 2343,
+   "passages": [
+    "The deaf and silent old dame, who had nursed Northmour in his childhood, was his associate in this underhand affair.",
+    "My wife and I, a man and a woman, have often agreed to wonder how a person could be, at the same time, so handsome and so repulsive as Northmour.",
+    "But what was my astonishment to see Northmour slip at a bound into the pavilion, and hear him bar the door behind him with a clang of iron!"
+   ],
+   "mentions": [
+    "Northmour"
    ]
   },
   {
@@ -377,6 +470,15 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3017,
+   "passages": [
+    "On this occasion she was accompanied by Northmour, and they had been but a short while on the beach, when I saw him take forcible possession of her hand.",
+    "Tell him that my camp is in the Hemlock Den, and to-night he can stab me in safety while I sleep.",
+    "She came and called me down as on the day before, upbraided me for lingering at Graden, and, when she found I was still obdurate, began to ask me more particularly as to my arrival."
+   ],
+   "mentions": [
+    "Northmour"
    ]
   },
   {
@@ -392,6 +494,16 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2836,
+   "passages": [
+    "Her father, Bernard Huddlestone, had been a private banker in a very large way of business.",
+    "He said he had once seen some Norwegians, who had been shipwrecked on the other side of Graden Ness and rescued by the lifeboat from Cauldhaven.",
+    "Step by step I followed the prints; until, a quarter of a mile farther, I beheld them die away into the southeastern boundary of Graden Floe."
+   ],
+   "mentions": [
+    "Mr. Cassilis",
+    "Northmour"
    ]
   },
   {
@@ -419,6 +531,67 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "V With the first peep of day, I retired from the open to my old lair among the sand hills, there to await the coming of my wife.",
+    "He looked at her with a peculiar approval and admiration; then, turning to me, \"Do you think I would give her up without a struggle, Frank?\" said he.",
+    "\"And now let us go directly to the fort,\" said Northmour; and he began to lead the way through the rain."
+   ],
+   "mentions": [
+    "Mr. Cassilis",
+    "Mr. Huddlestone",
+    "Northmour"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 2028,
+   "passages": [
+    "\"Leave that to Clara,\" returned Northmour.",
+    "\"Come in, Northmour; come in, dear Mr. Cassilis,\" said a voice from within.",
+    "You forget, my dear, good boy, you forget I may be called this very night before my Maker."
+   ],
+   "mentions": [
+    "Clara",
+    "Mr. Cassilis",
+    "Mr. Huddlestone",
+    "Northmour"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 2159,
+   "passages": [
+    "We took it out, counted it, inclosed it once more in a dispatch box belonging to Northmour, and prepared a letter in Italian which he tied to the handle.",
+    "Ah, Frank, Frank, the one who loses his throw, be it you or me, he has my pity!",
+    "Mr. Huddlestone, in a long yellow dressing gown, took one end of the table, Clara the other; while Northmour and I faced each other from the sides."
+   ],
+   "mentions": [
+    "Clara",
+    "Mr. Cassilis",
+    "Mr. Huddlestone",
+    "Northmour"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 2341,
+   "passages": [
+    "His daughter opened his shirt and began to wet his head and bosom; while Northmour and I ran to the window.",
+    "\"Well, Huddlestone, what do you say to that?\" asked Northmour, turning to the bed.",
+    "They had set fire to the lean-to outhouse, where Northmour used to nurse his negatives."
+   ],
+   "mentions": [
+    "Clara",
+    "Mr. Huddlestone",
+    "Northmour"
    ]
   },
   {
@@ -432,6 +605,18 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1675,
+   "passages": [
+    "Why we should have made for my camp in the Hemlock Den, or how we reached it, are points lost forever to my recollection.",
+    "At some distance off I saw Northmour leaning against an elder; and, as soon as he perceived me, he began walking seaward.",
+    "In front of the pavilion I paused to see where Mr. Huddlestone had fallen; but there was no sign of him, nor so much as a trace of blood."
+   ],
+   "mentions": [
+    "Clara",
+    "Mr. Cassilis",
+    "Mr. Huddlestone",
+    "Northmour"
    ]
   },
   {
@@ -452,6 +637,12 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 1373,
+   "passages": [
+    "We live for the most part in France—at the country house in which my wife and I first met.",
+    "On the day of which I am now writing—destined to be a memorable day in our calendar—the hounds meet at Farleigh Hall.",
+    "Hard by the top of the hill, our melancholy procession passes a Somersetshire peasant at work in a field."
    ]
   },
   {
@@ -479,6 +670,15 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 2298,
+   "passages": [
+    "Mrs. Fairbank saunters gracefully down the length of the yard and does—what all women do, when they find themselves in a strange place.",
+    "We follow him to see how he will wake Francis Raven, and what will happen upon that.",
+    "Have you found out why Francis Raven was up all night?"
+   ],
+   "mentions": [
+    "Mrs. Fairbank"
    ]
   },
   {
@@ -499,6 +699,83 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1706,
+   "passages": [
+    "My aunt Chance had never been out of Scotland until she came to keep house with my mother after her husband's death.",
+    "Pet your trust in Proavidence—but dinna forget that your luck's in yer left hand!",
+    "At the other stood my aunt Chance, holding up the Queen of Spades by way of encouraging me at starting."
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 2217,
+   "passages": [
+    "At the very first trial of it, the prophecy of the cards turned out to be wrong.",
+    "Feeling strangely wakeful, I resolved to keep the candle alight until I began to grow sleepy.",
+    "My eyes were still looking for her over the right-hand side of the bed when the last flash of light came."
+   ],
+   "mentions": [
+    "Chance"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 424,
+   "passages": [
+    "Allowing for the time consumed in speaking to the landlord, and in getting on my clothes, I answered that I must have first seen the Woman at two o'clock in the morning."
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 815,
+   "passages": [
+    "In the Summer time of the year, the Wheel of Fortune turned the right way for me at last.",
+    "Certain matters of business to do for them detained me in London until the last day of the month."
+   ],
+   "mentions": [
+    "Chance"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 1405,
+   "passages": [
+    "The person who opened the door appeared within range of the light of the candle.",
+    "She put the money back in her pocket. \" You can't help me,\" she said, as quietly as ever.",
+    "\"You have given me a fancy for living, by speaking kindly to me,\" she said."
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 1119,
+   "passages": [
+    "My aunt Chance went back to her bed; and my mother and I were left alone.",
+    "Among the honest women in my own station in life, where could I have found the like of her ?",
+    "As for my aunt Chance, you can anticipate what she did, without being told."
+   ],
+   "mentions": [
+    "Chance"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 528,
+   "passages": [
+    "She walked forward a few steps, half smiling, half in tears—she looked Alicia full in the face—and suddenly stood still.",
+    "She looked at the paper—she looked in Alicia's face—she lifted the long, loose sleeve of her gown, and examined her hand and arm."
    ]
   },
   {
@@ -512,6 +789,30 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 1140,
+   "passages": [
+    "In three weeks from the day when my mother had identified her with the Woman of the Dream, I took Alicia Warlock to church, and made her my wife.",
+    "\"I am not long for this world, Francis,\" she said.",
+    "It was a relief to me when Alicia began to prepare the table for dinner."
+   ],
+   "mentions": [
+    "Chance",
+    "Mrs. Chance"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1903,
+   "passages": [
+    "When I came back, after laying my mother in the grave, I found her sitting by the bedside, very much altered in look and bearing, with a bundle on her lap.",
+    "And there stood, looking at me— The Dream Woman again?",
+    "Some months since—drifting here and there—I found my way to Underbridge."
+   ],
+   "mentions": [
+    "Alicia"
    ]
   },
   {
@@ -525,6 +826,15 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1294,
+   "passages": [
+    "The topic was \"The Hostler's Story\"; and the question in dispute between us turned on the measure of charitable duty that we owed to the hostler himself.",
+    "Listening, so far, with a very bewildered face, Francis started and changed color when my wife reached the end of her last sentence.",
+    "Leaving the surgeon to caution Mrs. Fairbank on the subject of Leap Year, I went to the stables to see Mr. Raven."
+   ],
+   "mentions": [
+    "Mrs. Fairbank"
    ]
   },
   {
@@ -545,6 +855,16 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 1872,
+   "passages": [
+    "In so doing, I took my first step blindfold toward the last act in the drama of the Hostler's Dream.",
+    "Toward midnight he and I left the smoking room, and repaired to Francis Raven's bedside.",
+    "When my father came home, and heard what had been done, he wrote at once to his agent in London to make inquiries, inclosing the address on the governess' letter."
+   ],
+   "mentions": [
+    "Alicia",
+    "Mrs. Fairbank"
    ]
   },
   {
@@ -558,6 +878,27 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 2836,
+   "passages": [
+    "Later in the day, to my unspeakable disgust, I found that I had not done with the Englishman yet.",
+    "When I told her of the accident which confined the Englishman to his bed, she sprang to her feet.",
+    "\"You have heard that Francis is just falling asleep,\" he said."
+   ],
+   "mentions": [
+    "Mrs. Fairbank"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "So—beginning in mystery, ending in mystery—the Dream Woman passes from your view."
+   ],
+   "mentions": [
+    "Alicia"
    ]
   },
   {
@@ -578,6 +919,12 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 2157,
+   "passages": [
+    "The duchess came out, got into the carriage, and Moysey shut the door, and her grace said, 'Home!' and yet when we got home she wasn't there.",
+    "Was it possible that a Duchess of Datchet could be kidnaped, in broad daylight, in the heart of London, and be sent home, as it were, in pieces?",
+    "She gave me that letter, and said, 'Give that to the Duke of Datchet at once—without a moment's delay!"
    ]
   },
   {
@@ -602,6 +949,28 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 2788,
+   "passages": [
+    "Mr. Dacre looked the Duke of Datchet up and down in that languid way he has.",
+    "\"I see nothing of your white-hatted and gardenia-buttonholed friend,\" said Ivor.",
+    "Everybody knows that nobody knows where Ivor Dacre gets his money from, so the allusion must have tickled him immensely."
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 2655,
+   "passages": [
+    "When the cab reached Datchet House his grace dashed up the steps three at a time.",
+    "He said that he thought it was a Pickford's van—was it a Pickford's van?",
+    "Then with funereal gravity he turned to Mr. Dacre."
+   ],
+   "mentions": [
+    "Barnes",
+    "Datchet",
+    "Ivor Dacre"
    ]
   },
   {
@@ -624,6 +993,12 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 2031,
+   "passages": [
+    "Properly speaking, it was not my turn; but, as my brother minor canons were either away from Marchbury or ill in bed, I was the only one left to perform the necessary duty.",
+    "You have of course heard of the world-renowned Poulter's Pills.",
+    "It describes the woes of a fond lover, or rather his physical ailments, until he went through a course of Poulter."
    ]
   },
   {
@@ -644,6 +1019,12 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 1039,
+   "passages": [
+    "The more especially as I was aware that to give presents was not exactly in Tress's line.",
+    "Not that I claim that it was beautiful, any more than I make such a claim for the carving on the box, but, as Tress said in his note, it was curious.",
+    "Ordinarily I use Birdseye, but on those very rare occasions on which I use a specimen I smoke Perique."
    ]
   },
   {
@@ -671,6 +1052,17 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 6229,
+   "passages": [
+    "Therefore I called to supply the slight omission.\" \" Slight omission, you call it!",
+    "But when I repeated Tress's words about its being haunted, and mentioned my own delusion about the creature moving, he took a more serious view of the case than I had expected he would do.",
+    "Lizard yarns no less sensational than this Mystery Story can be found between the covers of solemn, zoological textbooks."
+   ],
+   "mentions": [
+    "Martin",
+    "Sir Walter Raleigh",
+    "Tress"
    ]
   },
   {
@@ -684,6 +1076,31 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 7366,
+   "passages": [
+    "I Pugh came into my room holding something wrapped in a piece of brown paper.",
+    "Why, my dear Tress, I've breakfasted, read the papers and my letters, came all the way from my house here, and you're not up!",
+    "Of course, Pugh knew nothing of what I had discovered, and there was no reason why he should know."
+   ],
+   "mentions": [
+    "Bob",
+    "Brasher",
+    "Pugh",
+    "Sir Walter Raleigh",
+    "Tress"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "He had placed the diamond inside, and he had enjoyed, in anticipation and in imagination, the Alnaschar visions of the lucky finder."
+   ],
+   "mentions": [
+    "Pugh"
    ]
   },
   {
@@ -741,6 +1158,12 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 2841,
+   "passages": [
+    "In fact, I felt myself partly responsible for it, having engaged the new cook—a talented young Italian, pupil of the admirable old chef at my club.",
+    "At our end of the table one story after another went buzzing round— sotto voce , out of deference to Tom—but perfectly audible.",
+    "\"Uncle Paul,\" she began, \"I want you to go up to town at once, and stay away till I send for you.\""
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "pygmalion",
  "rank": 156,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3825,
  "title": "Pygmalion",
  "author": "Bernard Shaw",
@@ -13,7 +13,7 @@
  "kind": "play",
  "units": "act",
  "short": "Pygmalion",
- "chapters": 6,
+ "chapters": 5,
  "cover": true,
  "authors": [
   {
@@ -72,6 +72,12 @@
      "from": 1,
      "from_label": "Act I"
     }
+   ],
+   "words": 3521,
+   "passages": [
+    "If Freddy had a bit of gumption, he would have got one at the theatre door.",
+    "Yes: him over there: Took money off the gentleman, etc.",
+    "They want to drop Kentish Town; but they give themselves away every time they open their mouths."
    ]
   },
   {
@@ -105,6 +111,16 @@
      "from": 2,
      "from_label": "Act II"
     }
+   ],
+   "words": 8825,
+   "passages": [
+    "Nonsense, girl! what do you think a gentleman like Mr. Higgins cares what you came in?",
+    "Might she use some of those Japanese dresses you brought from abroad?",
+    "There won’t be a penny of it left by Monday: I’ll have to go to work same as if I’d never had it."
+   ],
+   "mentions": [
+    "Higgins",
+    "Pickering"
    ]
   },
   {
@@ -147,6 +163,56 @@
      "from": 3,
      "from_label": "Act III"
     }
+   ],
+   "words": 4679,
+   "passages": [
+    "Mrs. Higgins was brought up on Morris and Burne Jones; and her room, which is very unlike her son’s room in Wimpole Street, is not crowded with furniture and little tables and nicknacks.",
+    "He shakes Freddy’s hand, and almost slings him on the ottoman with his face to the windows; then comes round to the other side of it.",
+    "Oh, she’s jolly glad to get so much taken off her hands; for before Eliza came, she had to have to find things and remind me of my appointments."
+   ],
+   "mentions": [
+    "Doolittle",
+    "Freddy",
+    "Higgins",
+    "Mrs. Pearce",
+    "Pickering"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act IV",
+   "people": [],
+   "words": 2690,
+   "passages": [
+    "Presently Higgins and Pickering are heard on the stairs.",
+    "You thank God it’s all over, and that now you can throw me back again there, do you?",
+    "You see, Eliza, all men are not confirmed old bachelors like me and the Colonel."
+   ],
+   "mentions": [
+    "Higgins",
+    "Mrs. Pearce",
+    "Pickering"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Act V",
+   "people": [],
+   "words": 9297,
+   "passages": [
+    "If you had told me that Mr. Henry was not in a state it would have been more surprising.",
+    "Won’t you put on your hat, Liza, and come and see me turned off?",
+    "Now, the history of Eliza Doolittle, though called a romance because of the transfiguration it records seems exceedingly improbable, is common enough."
+   ],
+   "mentions": [
+    "Doolittle",
+    "Freddy",
+    "Higgins",
+    "Liza",
+    "Mrs. Eynsford Hill",
+    "Mrs. Higgins",
+    "Mrs. Pearce",
+    "Pickering"
    ]
   }
  ]

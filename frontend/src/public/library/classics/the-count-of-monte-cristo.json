@@ -1,7 +1,7 @@
 {
  "slug": "the-count-of-monte-cristo",
  "rank": 13,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1184,
  "title": "The Count of Monte Cristo",
  "author": "Alexandre Dumas, Auguste Maquet",
@@ -83,6 +83,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3138,
+   "passages": [
+    "After a long talk with the harbor-master, Captain Leclere left Naples greatly disturbed in mind.",
+    "“You see,” said Danglars, “he fancies himself captain already, upon my word.”",
+    "“My father is proud, sir, and if he had not a meal left, I doubt if he would have asked anything from anyone, except from Heaven.”"
    ]
   },
   {
@@ -96,6 +102,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2482,
+   "passages": [
+    "“What, no wine?” said Dantès, turning pale, and looking alternately at the hollow cheeks of the old man and the empty cupboards.",
+    "“What, is it you, Edmond, back again?” said he, with a broad Marseillaise accent, and a grin that displayed his ivory-white teeth.",
+    "“I will go directly,” was Edmond’s reply; and, embracing his father, and nodding to Caderousse, he left the apartment."
+   ],
+   "mentions": [
+    "Captain Leclere",
+    "Edmond Dantès",
+    "M. Morrel"
    ]
   },
   {
@@ -130,6 +147,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3873,
+   "passages": [
+    "“You see, Mercédès,” said the young man, “here is Easter come round again; tell me, is this the moment for a wedding?”",
+    "“Yes!” said Dantès, and without relinquishing Mercédès’ hand clasped in one of his own, he extended the other to the Catalan with a cordial air.",
+    "“No, but it will be,” said Caderousse, “as surely as Dantès will be captain of the Pharaon —eh, Danglars?”"
+   ],
+   "mentions": [
+    "Captain Leclere",
+    "Edmond Dantès",
+    "M. Danglars",
+    "M. Dantès"
    ]
   },
   {
@@ -143,6 +172,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2211,
+   "passages": [
+    "“Well, my dear sir,” said Danglars to Fernand, “here is a marriage which does not appear to make everybody happy.”",
+    "“Yes, yes, Dantès’ good health!” said Caderousse, emptying his glass, “here’s to his health! his health—hurrah!”",
+    "“Well!” resumed the Catalan, as he saw the final glimmer of Caderousse’s reason vanishing before the last glass of wine."
+   ],
+   "mentions": [
+    "Catalan",
+    "Edmond Dantès",
+    "Fernand",
+    "Mercédès"
    ]
   },
   {
@@ -156,6 +197,20 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 5517,
+   "passages": [
+    "Danglars looked towards Fernand, whose excitable nature received and betrayed each fresh impression.",
+    "“Nonsense,” returned Danglars, “I tell you again I have nothing whatever to do with it; besides, you know very well that I tore the paper to pieces.”",
+    "“Why, you know I told you,” replied Danglars, “that I considered the circumstance of his having anchored at the Island of Elba as a very suspicious circumstance.”"
+   ],
+   "mentions": [
+    "Captain Leclere",
+    "Edmond Dantès",
+    "Fernand",
+    "M. Morrel",
+    "Madame Dantès",
+    "Mercédès"
    ]
   },
   {
@@ -201,6 +256,49 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4177,
+   "passages": [
+    "“If the marquise will deign to repeat the words I but imperfectly caught, I shall be delighted to answer,” said M. de Villefort.",
+    "“Unfortunately, madame,” answered Villefort, “the strong arm of the law is not called upon to interfere until the evil has taken place.”",
+    "“Is it possible the king could have condescended so far as to express himself so favorably of me?” asked the enraptured Villefort."
+   ],
+   "mentions": [
+    "Edmond Dantès"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 3472,
+   "passages": [
+    "These considerations naturally gave Villefort a feeling of such complete felicity that his mind was fairly dazzled in its contemplation.",
+    "Full of this idea, Villefort’s face became so joyous, that when he turned to Dantès, the latter, who had watched the change on his physiognomy, was smiling also.",
+    "“It is a conspiracy, then?” asked Dantès, who after believing himself free, now began to feel a tenfold alarm."
+   ],
+   "mentions": [
+    "Captain Leclere",
+    "Edmond Dantès",
+    "M. Morrel",
+    "Mercédès",
+    "Renée",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 3173,
+   "passages": [
+    "The commissary took up an iron mallet and knocked thrice, every blow seeming to Dantès as if struck on his heart.",
+    "He remained silent, his eyes fixed upon the light; the boat went on, but the prisoner thought only of Mercédès.",
+    "With the first dawn of day the jailer returned, with orders to leave Dantès where he was."
+   ],
+   "mentions": [
+    "Edmond Dantès",
+    "Mercédès"
    ]
   },
   {
@@ -221,6 +319,21 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1819,
+   "passages": [
+    "“Well, Decapitator, Guardian of the State, Royalist, Brutus, what is the matter?” said one.",
+    "As the marquis had promised, Villefort found the marquise and Renée in waiting.",
+    "She loved Villefort, and he left her at the moment he was about to become her husband."
+   ],
+   "mentions": [
+    "Comte de Salvieux",
+    "Edmond Dantès",
+    "Fernand",
+    "M. Morrel",
+    "Mercédès",
+    "Renée",
+    "de Saint-Méran"
    ]
   },
   {
@@ -253,6 +366,16 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 2776,
+   "passages": [
+    "“My dear Blacas,” said the king, “you with your alarms prevent me from working.”",
+    "“And I, sire,” said M. de Blacas, “will go and find my messenger.”",
+    "M. de Blacas returned as speedily as he had departed, but in the antechamber he was forced to appeal to the king’s authority."
+   ],
+   "mentions": [
+    "Comte de Salvieux",
+    "de Saint-Méran"
    ]
   },
   {
@@ -275,6 +398,17 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 2892,
+   "passages": [
+    "Has your uneasiness anything to do with what M. de Blacas has told me, and M. de Villefort has just confirmed?",
+    "The look of the minister of police was turned with concentrated spite on Villefort, who bent his head in modest triumph.",
+    "“Sire,” said Villefort, “your majesty mistakes; this is an officer’s cross.”"
+   ],
+   "mentions": [
+    "Duc de Blacas",
+    "M. Dandré",
+    "Marseilles"
    ]
   },
   {
@@ -302,6 +436,18 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2541,
+   "passages": [
+    "“My dear father,” said Villefort, “I am, on the contrary, delighted; but I so little expected your visit, that it has somewhat overcome me.”",
+    "He came there, and the plan was unfolded to him for leaving Elba, the projected landing, etc.",
+    "“Ah, ha, that’s it, is it?” said Noirtier; “and why, then, have they not laid hands on him?”"
+   ],
+   "mentions": [
+    "Corsican",
+    "General Quesnel",
+    "King Louis",
+    "Marseilles"
    ]
   },
   {
@@ -315,6 +461,25 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2452,
+   "passages": [
+    "The deputy procureur was, therefore, the first magistrate of Marseilles, when one morning his door opened, and M. Morrel was announced.",
+    "“But,” said Morrel, “is there no way of expediting all these formalities—of releasing him from arrest?”",
+    "At last there was Waterloo, and Morrel came no more; he had done all that was in his power, and any fresh attempt would only compromise himself uselessly."
+   ],
+   "mentions": [
+    "Catalan",
+    "Duc de Blacas",
+    "Edmond Dantès",
+    "Fernand",
+    "Gérard",
+    "King Louis",
+    "M. Morrel",
+    "Marseilles",
+    "Mercédès",
+    "Noirtier",
+    "de Saint-Méran"
    ]
   },
   {
@@ -337,6 +502,33 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3098,
+   "passages": [
+    "He guessed something uncommon was passing among the living; but he had so long ceased to have any intercourse with the world, that he looked upon himself as dead.",
+    "The door closed; but this time a fresh inmate was left with Dantès—Hope.",
+    "“That proves,” returned the abbé, “that you are like those of Holy Writ, who having eyes see not, and having ears hear not.”"
+   ],
+   "mentions": [
+    "Edmond Dantès",
+    "King Louis",
+    "M. Villefort",
+    "Marseilles"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 5351,
+   "passages": [
+    "He told himself that it was the enmity of man, and not the vengeance of Heaven, that had thus plunged him into the deepest misery.",
+    "Full of hope, Edmond swallowed a few mouthfuls of bread and water, and, thanks to the vigor of his constitution, found himself well-nigh recovered.",
+    "The iron made no impression, but met with a smooth surface; Dantès touched it, and found that it was a beam."
+   ],
+   "mentions": [
+    "Edmond Dantès",
+    "Mercédès"
    ]
   },
   {
@@ -350,6 +542,40 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 4153,
+   "passages": [
+    "“That’s true,” said Dantès; “but the corridor you speak of only bounds one side of my cell; there are three others—do you know anything of their situation?”",
+    "“I did not like to say so,” answered Dantès, smiling.",
+    "“And have your notions changed?” asked Dantès with much surprise; “do you think yourself more guilty in making the attempt since you have encountered me?”"
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Duc de Blacas",
+    "Edmond Dantès",
+    "King Louis",
+    "Napoleon"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 7704,
+   "passages": [
+    "Instinctively Dantès turned round to observe by what watch or clock the abbé had been able so accurately to specify the hour.",
+    "“Besides,” said Dantès, “the various circumstances mentioned in the letter were wholly unknown to him.”",
+    "And as he spoke he seated himself near the bed beside Faria, and took his hands."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Captain Leclere",
+    "Catalan",
+    "Edmond Dantès",
+    "Fernand",
+    "Marseilles",
+    "Mercédès",
+    "Noirtier"
    ]
   },
   {
@@ -386,6 +612,49 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 4589,
+   "passages": [
+    "“Tomorrow, my dear friend,” said Edmond, desirous of not yielding to the old man’s madness.",
+    "He was not rich, although the wealth of his family had passed into a proverb, and I heard the phrase very often, ‘As rich as a Spada.",
+    "Then, compelled to quit Rome, he went and got himself obscurely killed in a night skirmish, scarcely noticed in history."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès",
+    "King Louis",
+    "Napoleon"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 3906,
+   "passages": [
+    "Dantès drew a plan of the island for Faria, and Faria gave Dantès advice as to the means he should employ to recover the treasure.",
+    "While the struggle between day and night lasted, Dantès still doubted; but as soon as the daylight gained the pre-eminence, he saw that he was alone with a corpse.",
+    "There was a moment of complete silence, during which Dantès, still listening, knew that the doctor was examining the corpse a second time."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Cæsar Borgia",
+    "Edmond Dantès"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 1943,
+   "passages": [
+    "Was not Faria’s fate the better, after all—to solve the problem of life at its source, even at the risk of horrible suffering?",
+    "Yet the hours passed on without any unusual disturbance, and Dantès knew that he had escaped the first peril.",
+    "The noise of the waves dashing against the rocks on which the château is built, reached Dantès’ ear distinctly as they went forward."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès"
    ]
   },
   {
@@ -399,6 +668,19 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 3699,
+   "passages": [
+    "At this moment he saw the light of Planier, gleaming in front of him like a star.",
+    "As he spoke, Dantès looked toward the spot where the fishing-vessel had been wrecked, and started.",
+    "“Yes,” said he, “I made a vow, to our Lady of the Grotto not to cut my hair or beard for ten years if I were saved in a moment of danger; but today the vow expires.”"
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès",
+    "Fernand",
+    "Marseilles",
+    "Mercédès"
    ]
   },
   {
@@ -412,6 +694,20 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2931,
+   "passages": [
+    "As he had twenty times touched at Leghorn, he remembered a barber in St. Ferdinand Street; he went there to have his beard and hair cut.",
+    "He left Gorgone on his right and La Pianosa on his left, and went towards the country of Paoli and Napoleon.",
+    "But this sufficed for Jacopo, who instinctively felt that Edmond had a right to superiority of position—a superiority which Edmond had concealed from all others."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Corsican",
+    "Edmond Dantès",
+    "Jacopo",
+    "Marseilles",
+    "Napoleon"
    ]
   },
   {
@@ -432,6 +728,34 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 3020,
+   "passages": [
+    "If he closed his eyes, he saw Cardinal Spada’s letter written on the wall in characters of flame—if he slept for a moment the wildest dreams haunted his brain.",
+    "“What, are there no grottos at Monte Cristo?” he asked.",
+    "But even while they watched his daring progress, Edmond’s foot slipped, and they saw him stagger on the edge of a rock and disappear."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès",
+    "Jacopo"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 3164,
+   "passages": [
+    "At every step that Edmond took he disturbed the lizards glittering with the hues of the emerald; afar off he saw the wild goats bounding from crag to crag.",
+    "“But what was the fate of the guards who thus possessed his secret?” asked Dantès of himself.",
+    "The time had at length arrived; two feet of earth removed, and Dantès’ fate would be decided."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Cæsar Borgia",
+    "Edmond Dantès",
+    "Jacopo"
    ]
   },
   {
@@ -452,6 +776,23 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 3142,
+   "passages": [
+    "The superior education of Dantès gave an air of such extreme probability to this statement that it never once occurred to Jacopo to doubt its accuracy.",
+    "Two of the men from Jacopo’s boat came on board the yacht to assist in navigating it, and he gave orders that she should be steered direct to Marseilles.",
+    "Giving the sailor a piece of money in return for his civility, Dantès proceeded onwards; but ere he had gone many steps he heard the man loudly calling him to stop."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Catalan",
+    "Edmond Dantès",
+    "Jacopo",
+    "King Louis",
+    "La Jeune Amélie",
+    "Marseilles",
+    "Mercédès",
+    "Napoleon"
    ]
   },
   {
@@ -479,6 +820,20 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 5518,
+   "passages": [
+    "For about seven or eight years the little tavern had been kept by a man and his wife, with two servants,—a chambermaid named Trinette, and a hostler called Pecaud.",
+    "“Then, I suppose,” asked Caderousse, with eager, glowing looks, “that it was a stone of immense value?”",
+    "Poor Edmond, he was cruelly deceived; but it was fortunate that he never knew, or he might have found it more difficult, when on his deathbed, to pardon his enemies."
+   ],
+   "mentions": [
+    "Catalan",
+    "Edmond Dantès",
+    "Englishman",
+    "Fernand",
+    "Marseilles",
+    "Mercédès"
    ]
   },
   {
@@ -492,6 +847,25 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 5104,
+   "passages": [
+    "“The history is a sad one, sir,” said Caderousse, shaking his head; “perhaps you know all the earlier part of it?”",
+    "“You have two or three times mentioned a M. Morrel,” he said; “who was he?”",
+    "Suddenly she heard a step she knew, turned anxiously around, the door opened, and Fernand, dressed in the uniform of a sub-lieutenant, stood before her."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Catalan",
+    "Edmond Dantès",
+    "Fernand",
+    "La Carconte",
+    "M. Morrel",
+    "Marseilles",
+    "Mercédès",
+    "Monsieur Morrel",
+    "Napoleon",
+    "de Saint-Méran"
    ]
   },
   {
@@ -507,6 +881,21 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 2312,
+   "passages": [
+    "The Englishman seemed to appreciate this extreme delicacy, made his bow and went away, proceeding with a characteristic British stride towards the street mentioned.",
+    "“May I ask what that was?” said the Englishman with an expression of curiosity, which a close observer would have been astonished at discovering in his phlegmatic countenance.",
+    "“So can I,” said the Englishman, and he laughed too; but he laughed as the English do, “at the end of his teeth.”"
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès",
+    "Englishman",
+    "M. Morrel",
+    "Marseilles",
+    "Napoleon",
+    "Noirtier"
    ]
   },
   {
@@ -569,6 +958,18 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 4303,
+   "passages": [
+    "But this vessel which, like the Pharaon , came from Calcutta, had been in for a fortnight, while no intelligence had been received of the Pharaon .",
+    "“Good-day, M. Morrel,” said he, as if he had just quitted Marseilles the previous evening, and had just returned from Aix or Toulon.",
+    "“Cocles, pay two hundred francs to each of these good fellows,” said Morrel."
+   ],
+   "mentions": [
+    "De Boville",
+    "Englishman",
+    "M. Morrel",
+    "Marseilles"
    ]
   },
   {
@@ -584,6 +985,27 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 5620,
+   "passages": [
+    "The same day he told his wife, Emmanuel, and his daughter all that had occurred; and a ray of hope, if not of tranquillity, returned to the family.",
+    "And she went out, but instead of going to her apartment she hastened to consult Emmanuel.",
+    "“And in half an hour,” said Maximilian in a gloomy voice, “our name is dishonored!”"
+   ],
+   "mentions": [
+    "Captain Gaumard",
+    "Cocles",
+    "De Boville",
+    "Emmanuel",
+    "Englishman",
+    "Jacopo",
+    "Julie",
+    "M. Morrel",
+    "Madame Morrel",
+    "Mademoiselle Julie",
+    "Marseilles",
+    "Monsieur Morrel",
+    "Penelon"
    ]
   },
   {
@@ -662,6 +1084,35 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 8600,
+   "passages": [
+    "They accepted his offer; but wishing to make the best use of the time that was left, Albert started for Naples.",
+    "As soon as Gaetano had transmitted this answer, the sentinel gave an order to one of the men seated round the fire, who rose and disappeared among the rocks.",
+    "The host gave Franz time to recover from his surprise, and, moreover, returned look for look, not even taking his eyes off him."
+   ],
+   "mentions": [
+    "Corsican",
+    "Napoleon"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 2262,
+   "passages": [
+    "After a second, a slight cloud of smoke was seen at the stern of the vessel, which rose gracefully as it expanded in the air, and then Franz heard a slight report.",
+    "Franz took the lamp, and entered the subterranean grotto, followed by Gaetano.",
+    "He set out, and on the Saturday evening reached the Place de la Douane by the mail-coach."
+   ],
+   "mentions": [
+    "Albert",
+    "Corsican",
+    "Franz",
+    "Gaetano",
+    "Signor Pastrini",
+    "Signor Sinbad"
    ]
   },
   {
@@ -727,6 +1178,21 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 10970,
+   "passages": [
+    "“Ah, that is something,” said Albert; “today is Thursday, and who knows what may arrive between this and Sunday?”",
+    "Thus, in all their dreams, their wishes, and their conversations, Vampa saw himself the captain of a vessel, general of an army, or governor of a province.",
+    "But Vampa raised his head proudly; as to Teresa, her eyes sparkled when she thought of all the fine gowns and gay jewellery she could buy with this purse of gold."
+   ],
+   "mentions": [
+    "Albert",
+    "Cocles",
+    "Cæsar Borgia",
+    "Franz",
+    "Napoleon",
+    "Signor Pastrini",
+    "Signor Sinbad"
    ]
   },
   {
@@ -761,6 +1227,21 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 10782,
+   "passages": [
+    "The next minute Franz heard himself called by Albert, who made the lofty building re-echo with the sound of his friend’s name.",
+    "Albert was soon deeply engrossed in discoursing upon Paris and Parisian matters, speaking to the countess of the various persons they both knew there.",
+    "“Well,” said Franz, “this time, M. Albert, I am bound to give you credit for having hit upon a most capital idea.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Corsican",
+    "Cæsar Borgia",
+    "Franz",
+    "Luigi Vampa",
+    "Signor Pastrini",
+    "Signor Sinbad"
    ]
   },
   {
@@ -795,6 +1276,38 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 5292,
+   "passages": [
+    "“Ah,” said the count negligently, looking attentively at Morcerf, “is there not something like an execution upon the Piazza del Popolo?”",
+    "Think what a figure you will make when you are asked, ‘How do they execute at Rome?’ and you reply, ‘I do not know!",
+    "He looked at Albert—he was as white as his shirt, and mechanically cast away his cigar, although he had not half smoked it."
+   ],
+   "mentions": [
+    "Albert",
+    "Cardinal Rospigliosi",
+    "Franz",
+    "Luigi Vampa",
+    "Peppino"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 6359,
+   "passages": [
+    "“How unfortunate that you were masked, Albert,” said Franz; “here was an opportunity of making up for past disappointments.”",
+    "“Well, we must put up with that,” said the countess, who was herself from one of the oldest Venetian families.",
+    "Signor Pastrini informed them that business had called him to Civita Vecchia."
+   ],
+   "mentions": [
+    "Albert",
+    "Andrea",
+    "Franz",
+    "Lord Ruthven",
+    "Peppino",
+    "Signor Pastrini"
    ]
   },
   {
@@ -829,6 +1342,24 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 5990,
+   "passages": [
+    "Dinner was waiting, but as Albert had told him that he should not return so soon, Franz sat down without him.",
+    "“A serious matter,” said the count, looking at Franz with the earnestness usual to him; “and what may it be?”",
+    "“Well,” said the count, turning towards Franz, “I told you there was some mistake in this.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Baron Franz",
+    "Cæsar Borgia",
+    "Franz",
+    "Luigi Vampa",
+    "Napoleon",
+    "Peppino",
+    "Signor Pastrini",
+    "Teresa"
    ]
   },
   {
@@ -856,6 +1387,21 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 3073,
+   "passages": [
+    "“I pledge you my honor,” returned the count, “that I mean to do as I have said; both inclination and positive necessity compel me to visit Paris.”",
+    "“What is the matter?” asked Albert of Franz, when they had returned to their own apartments; “you seem more than commonly thoughtful.”",
+    "“But,” said Franz, “the Corsican bandits that were among the crew of his vessel?”"
+   ],
+   "mentions": [
+    "Albert",
+    "Corsican",
+    "Franz",
+    "Luigi Vampa",
+    "M. Albert",
+    "Peppino",
+    "Viscount"
    ]
   },
   {
@@ -895,6 +1441,20 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 2727,
+   "passages": [
+    "This valet, whose name was Germain, and who enjoyed the entire confidence of his young master, held in one hand a number of papers, and in the other a packet of letters, which he gave to Albert.",
+    "“It is my duty as your host,” returned Albert, ringing the bell, while Lucien turned over, with his gold-mounted cane, the papers that lay on the table.",
+    "“My dear friend,” said Lucien with an air of sovereign contempt, “do I ever read the papers?”"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Germain",
+    "King Louis",
+    "M. Danglars",
+    "Napoleon"
    ]
   },
   {
@@ -959,6 +1519,37 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 8267,
+   "passages": [
+    "“Do not run down M. Danglars’ speeches,” said Debray; “he votes for you, for he belongs to the opposition.”",
+    "Franz went in with his eyes blindfolded, and was waited on by mutes and by women to whom Cleopatra was a painted strumpet.",
+    "Everyone looked at Monte Cristo with astonishment; he spoke with so much simplicity that it was evident he spoke the truth, or that he was mad."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Baron Danglars",
+    "Baron Franz",
+    "Corsican",
+    "Cæsar Borgia",
+    "Emmanuel",
+    "Franz",
+    "Germain",
+    "Lord Ruthven",
+    "Luigi Vampa",
+    "M. Beauchamp",
+    "M. Bertuccio",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "M. Morrel",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Napoleon",
+    "Penelon",
+    "Peppino",
+    "Signor Sinbad",
+    "Viscount"
    ]
   },
   {
@@ -986,6 +1577,22 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 5056,
+   "passages": [
+    "“It is not indiscreet,” returned Morcerf, with the simplicity of conviction.",
+    "As he said these words, the count of Morcerf pointed to a chair, while he seated himself in another opposite the window.",
+    "The count purchased an island in the Tuscan archipelago, and, as he told you today, has founded a commandery."
+   ],
+   "mentions": [
+    "Albert",
+    "Catalan",
+    "Franz",
+    "King Louis",
+    "M. Bertuccio",
+    "Mercédès",
+    "Monte Cristo",
+    "Signor Sinbad"
    ]
   },
   {
@@ -999,6 +1606,20 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 1584,
+   "passages": [
+    "“Thanks, M. Bertuccio,” said the count, springing lightly up the three steps of the portico; “and the notary?”",
+    "“Oh, no,” returned Monte Cristo negligently; “since I have this, I will keep it.”",
+    "“Monsieur Bertuccio,” said the count, “did you never tell me that you had travelled in France?”"
+   ],
+   "mentions": [
+    "Ali",
+    "Baron Danglars",
+    "King Louis",
+    "M. Bertuccio",
+    "Monsieur Bertuccio",
+    "Monte Cristo"
    ]
   },
   {
@@ -1012,6 +1633,20 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 2343,
+   "passages": [
+    "“And is not this daughter dead?” demanded Monte Cristo; “I fancy I have heard so.”",
+    "“Take one of the carriage-lamps, Bertuccio,” said the count, “and show me the apartments.”",
+    "“But, monsieur, it is very natural,” returned Bertuccio, “since it was in this house that my vengeance was accomplished.”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Corsican",
+    "M. Bertuccio",
+    "Monsieur Bertuccio",
+    "Monte Cristo",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1041,6 +1676,23 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 8345,
+   "passages": [
+    "“Where you please,” returned Monte Cristo, “since I know nothing at all of it.”",
+    "“Ah,” said Monte Cristo “it seems to me this was nothing but murder and robbery.”",
+    "“Yes,” said Monte Cristo “I perfectly recollect him; I think he was your colleague.”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Corsican",
+    "Edmond Dantès",
+    "Englishman",
+    "La Carconte",
+    "M. Bertuccio",
+    "Marseilles",
+    "Monte Cristo",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1061,6 +1713,23 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 5321,
+   "passages": [
+    "Caderousse’s hands still grasped the gold and bank-notes, and La Carconte called up her sweetest smiles while welcoming the reappearance of their guest.",
+    "My voluntary confession of the assassination at Auteuil proved to him that I had not committed that of which I stood accused.",
+    "That same evening, upon reaching his abode in the Champs-Élysées, the Count of Monte Cristo went over the whole building with the air of one long acquainted with each nook or corner."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Ali",
+    "Corsican",
+    "La Carconte",
+    "M. Joannes",
+    "Marseilles",
+    "Monsieur Bertuccio",
+    "Monte Cristo",
+    "Nîmes"
    ]
   },
   {
@@ -1102,6 +1771,24 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 5049,
+   "passages": [
+    "Then, throwing himself back in his carriage, Danglars called out to his coachman, in a voice that might be heard across the road, “To the Chamber of Deputies.”",
+    "As Bertuccio, with a respectful bow, was moving away, the count called him back.",
+    "“It seems, then, reserved for me,” said Monte Cristo coldly, “to be the first to do so.”"
+   ],
+   "mentions": [
+    "Ali",
+    "Baron Danglars",
+    "Franz",
+    "M. Bertuccio",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Marseilles",
+    "Monte Cristo",
+    "de Morcerf"
    ]
   },
   {
@@ -1129,6 +1816,47 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 5149,
+   "passages": [
+    "The decorations of the boudoir had then been left entirely to Madame Danglars and Lucien Debray.",
+    "Poor Danglars looked so crest-fallen and discomfited that Monte Cristo assumed a pitying air towards him.",
+    "“Will you permit me to inquire,” said Madame de Villefort, as she arose to take her leave, “whether you usually reside here?”"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Baron Danglars",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Eugénie Danglars",
+    "Monte Cristo",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 4502,
+   "passages": [
+    "Ordinarily M. de Villefort made and returned very few visits.",
+    "“Pray, sir, explain yourself,” said Villefort, more and more astonished, “I really do—not—understand you—perfectly.”",
+    "“No, no,—by no means,” said Villefort, who was afraid of seeming to abandon his ground."
+   ],
+   "mentions": [
+    "Ali",
+    "Edward",
+    "Frenchman",
+    "M. Villefort",
+    "Mademoiselle Renée",
+    "Marseilles",
+    "Monte Cristo",
+    "Noirtier",
+    "Renée",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1142,6 +1870,19 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 1894,
+   "passages": [
+    "The young Greek, as we have already said, occupied apartments wholly unconnected with those of the count.",
+    "Monte Cristo took the delicate hand of the young girl in his, and was about to raise it to his lips, when the simple child of nature hastily withdrew it, and presented her cheek.",
+    "The young girl raised her tearful eyes towards Monte Cristo as she said with touching earnestness, “Whether we return to the East, you mean to say, my lord, do you not?”"
+   ],
+   "mentions": [
+    "Ali",
+    "Emmanuel",
+    "Julie",
+    "Maximilian Morrel",
+    "Monte Cristo"
    ]
   },
   {
@@ -1164,6 +1905,31 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 3418,
+   "passages": [
+    "She uttered a cry of surprise at the sight of a stranger, and Maximilian began to laugh.",
+    "At last, one day, Emmanuel came to his wife, who had just finished making up the accounts.",
+    "“An Englishman,” said Monte Cristo, who grew uneasy at the attention with which Julie looked at him."
+   ],
+   "mentions": [
+    "Cocles",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Englishman",
+    "Germain",
+    "Julie",
+    "Lord Wilmore",
+    "M. Emmanuel",
+    "M. Morrel",
+    "Mademoiselle Julie",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Penelon",
+    "Sailor",
+    "Signor Sinbad",
+    "de Morcerf"
    ]
   },
   {
@@ -1184,6 +1950,25 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 4893,
+   "passages": [
+    "But what cared I for delays or difficulties, Valentine, as long as you confessed that you loved me, and took pity on me?",
+    "M. Franz is not expected to return home for a year to come, I am told; in that time many favorable and unforeseen chances may befriend us.",
+    "“Indeed,” answered Maximilian; “and what did your father say then, Valentine?”"
+   ],
+   "mentions": [
+    "Edward",
+    "Franz",
+    "King Louis",
+    "M. Danglars",
+    "M. Morrel",
+    "M. Villefort",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1246,6 +2031,18 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 6280,
+   "passages": [
+    "“Mademoiselle de Villefort, my step-daughter,” said Madame de Villefort to Monte Cristo, leaning back on her sofa and motioning towards Valentine with her hand.",
+    "“I have often read, and read again, the history of Mithridates,” said Madame de Villefort in a tone of reflection, “and had always considered it a fable.”",
+    "“By chemists and persons who have a taste for chemistry,” said Monte Cristo carelessly."
+   ],
+   "mentions": [
+    "Edward",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine"
    ]
   },
   {
@@ -1287,6 +2084,30 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 6110,
+   "passages": [
+    "“Surely,” said Albert, as the door of a box on the first circle opened, “that must be the Countess G——.”",
+    "“Perhaps you are right,” said Morcerf; “meanwhile, who is in the Russian ambassador’s box?”",
+    "Just as he was passing the count’s box, the door opened, and Monte Cristo came forth."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Eugénie",
+    "Franz",
+    "Frenchman",
+    "Haydée",
+    "Lord Ruthven",
+    "Luigi Vampa",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mercédès",
+    "Monte Cristo",
+    "de Morcerf"
    ]
   },
   {
@@ -1302,6 +2123,50 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 4068,
+   "passages": [
+    "“Ah,” said Monte Cristo “I did not expect that the affair would be so promptly concluded.”",
+    "“Because,” said Albert, laughing, “one piece of news follows another, and there is often great dissimilarity between them.”",
+    "“Well, listen, Baptistin, what did I tell you this morning when I called you into my laboratory?”"
+   ],
+   "mentions": [
+    "Albert",
+    "Andrea",
+    "Baron Danglars",
+    "Comte de Morcerf",
+    "Eugénie",
+    "Franz",
+    "M. Baptistin",
+    "M. Beauchamp",
+    "M. Bertuccio",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Monsieur Baptistin",
+    "Monsieur Bertuccio",
+    "Monte Cristo",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 3512,
+   "passages": [
+    "“Oh, no, never mind that,” said the Italian; “it is not worth the trouble.”",
+    "“Now,” said the count, “what will you take—a glass of sherry, port, or Alicante?”",
+    "“I do not at all wonder at it—one cannot think of everything; but, happily, the Abbé Busoni thought for you.”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Albert",
+    "Andrea",
+    "M. Bertuccio",
+    "Major Cavalcanti",
+    "Monte Cristo"
    ]
   },
   {
@@ -1322,6 +2187,51 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 4368,
+   "passages": [
+    "Your father did not hesitate an instant, and the sum was sent to the frontier of Piedmont, with a passport signed for Italy.",
+    "“Ah, my dear father!” said Andrea in a loud voice, in order that the count might hear him in the next room, “is it really you?”",
+    "“Well, marquis,” said Monte Cristo, “you appear to be in no way disappointed in the son whom your good fortune has restored to you.”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Andrea",
+    "Englishman",
+    "Lord Wilmore",
+    "M. Danglars",
+    "Major Cavalcanti",
+    "Monte Cristo",
+    "Sailor",
+    "Signor Sinbad"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 4392,
+   "passages": [
+    "In about half an hour the girls went away, and Maximilian understood that Mademoiselle Danglars’ visit had at last come to an end.",
+    "“He must be a prophet, then,” said Valentine, smiling.",
+    "“I see that you are right, logically speaking,” said Maximilian; “but the gentle voice which usually has such power over me fails to convince me today.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Edward",
+    "Eugénie",
+    "Franz",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mademoiselle Louise",
+    "Marquise de Saint-Méran",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1335,6 +2245,20 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 3280,
+   "passages": [
+    "Both of the visitors, after saluting the old man and speaking to Barrois, a faithful servant, who had been twenty-five years in his service, took their places on either side of the paralytic.",
+    "If he wanted Valentine, he closed his right eye only, and if Barrois, the left.",
+    "At these words there appeared in Noirtier’s eye an expression of such deep meaning that the young girl thought she could read these words there: “You are mistaken; I can still do much for you.”"
+   ],
+   "mentions": [
+    "Edward",
+    "Franz",
+    "Madame Danglars",
+    "Maximilian Morrel",
+    "Noirtier",
+    "Valentine"
    ]
   },
   {
@@ -1355,6 +2279,19 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 3031,
+   "passages": [
+    "Three-quarters of an hour after, Barrois returned, bringing the notary with him.",
+    "“Will,” said the notary; “it is very evident that M. Noirtier is desirous of making his will.”",
+    "“Ah, yes, most assuredly,” said the eyes of the paralytic, for he closed them with an expression which Valentine could not mistake."
+   ],
+   "mentions": [
+    "Barrois",
+    "Edward",
+    "Franz",
+    "Noirtier",
+    "Valentine"
    ]
   },
   {
@@ -1389,6 +2326,22 @@
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 3611,
+   "passages": [
+    "“Oh, no, monsieur,” said Villefort with a bitter smile; “it is only a loss of money which I have sustained—nothing worth mentioning, I assure you.”",
+    "“I believe I know M. Franz d’Épinay,” said the count; “is he not the son of General de Quesnel, who was created Baron d’Épinay by Charles X.?”",
+    "“And,” said Villefort, “is it at your house in the Champs-Élysées that you receive your visitors?”"
+   ],
+   "mentions": [
+    "Baron Franz",
+    "Edward",
+    "Franz",
+    "Monte Cristo",
+    "Napoleon",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1402,6 +2355,16 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 3025,
+   "passages": [
+    "It must be the son of Mère Simon who has stolen them; I saw him strolling about here this morning.",
+    "“Does it require much study to learn the art of telegraphing?” asked Monte Cristo.",
+    "Monte Cristo took a paper from his pocket, upon which were drawn three signs, with numbers to indicate the order in which they were to be worked."
+   ],
+   "mentions": [
+    "M. Lucien Debray",
+    "Monte Cristo"
    ]
   },
   {
@@ -1415,6 +2378,29 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 2870,
+   "passages": [
+    "Thus the house had become unrecognizable, and Bertuccio himself declared that he scarcely knew it, encircled as it was by a framework of trees.",
+    "Morrel smiled with an expression very like a grimace, and then turned round to Monte Cristo, as if to ask him to extricate him from his embarrassment.",
+    "Madame Danglars looked at her husband with an expression which, at any other time, would have indicated a storm, but for the second time she controlled herself."
+   ],
+   "mentions": [
+    "Ali",
+    "Andrea",
+    "Baroness Danglars",
+    "Duc de Blacas",
+    "Emmanuel",
+    "Julie",
+    "King Louis",
+    "M. Bertuccio",
+    "M. Lucien Debray",
+    "M. Morrel",
+    "Madame Danglars",
+    "Major Cavalcanti",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo"
    ]
   },
   {
@@ -1442,6 +2428,23 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 3375,
+   "passages": [
+    "Monte Cristo noticed the general astonishment, and began laughing and joking about it.",
+    "“Oh,” said Madame de Villefort, smiling, “are you courageous enough to sit down upon the very seat perhaps upon which the crime was committed?”",
+    "“Madame Danglars is ill,” said Villefort; “it would be better to take her to her carriage.”"
+   ],
+   "mentions": [
+    "Edward",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "M. Villefort",
+    "Madame Danglars",
+    "Major Cavalcanti",
+    "Monte Cristo",
+    "Valentine",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1469,6 +2472,21 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 3042,
+   "passages": [
+    "The young man turned round, thinking that Danglars or Monte Cristo had forgotten something they wished to tell him, and had returned just as they were starting.",
+    "“You should not speak so to an old friend like me, Caderousse, as you said just now; you are a native of Marseilles, I am——”",
+    "“I will do my best,” said the innkeeper of the Pont du Gard, shutting up his knife."
+   ],
+   "mentions": [
+    "Andrea",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Major Cavalcanti",
+    "Marseilles",
+    "Monte Cristo"
    ]
   },
   {
@@ -1503,6 +2521,21 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 3568,
+   "passages": [
+    "At the door of her apartment the baroness met Mademoiselle Cornélie, her confidential maid.",
+    "Assuming a dignified air, she turned round to Debray, without answering her husband.",
+    "You had dreamed that a ship had entered the harbor at Le Havre, that this ship brought news that a payment we had looked upon as lost was going to be made."
+   ],
+   "mentions": [
+    "Eugénie",
+    "King Louis",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mademoiselle Louise"
    ]
   },
   {
@@ -1523,6 +2556,50 @@
      "from": 66,
      "from_label": "Chapter 66"
     }
+   ],
+   "words": 3274,
+   "passages": [
+    "At this time, that is, about half-past twelve, Madame Danglars ordered her carriage, and went out.",
+    "“But that is not all,” continued Danglars; “he has opened an account with my house for his son.”",
+    "“Yes, yes,” said Danglars, laughing, “it would do her a great deal of good.”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Albert",
+    "Ali",
+    "Andrea",
+    "Fernand",
+    "Frenchman",
+    "Jacopo",
+    "M. Albert",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Major Cavalcanti",
+    "Monte Cristo",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 4221,
+   "passages": [
+    "We have said that at half-past twelve o’clock Madame Danglars had ordered her horses, and had left home in the carriage.",
+    "When I returned to Paris, I learned that you, the widow of M. de Nargonne, had married M. Danglars.",
+    "Madame Danglars had risen, and stood before the procureur, whose hands she wrung in her feeble grasp."
+   ],
+   "mentions": [
+    "Corsican",
+    "Germain",
+    "Hermine",
+    "M. Danglars",
+    "Madame Danglars",
+    "Marseilles",
+    "Monte Cristo",
+    "Nîmes"
    ]
   },
   {
@@ -1543,6 +2620,29 @@
      "from": 68,
      "from_label": "Chapter 68"
     }
+   ],
+   "words": 2206,
+   "passages": [
+    "In a moment the door was opened, and Madame de Morcerf alighted, leaning on her son’s arm.",
+    "Monte Cristo turned pale, and looked at Albert, while playing with some magnificent pistols.",
+    "“I have one thing to reproach myself with,” said he, stopping Albert on the steps."
+   ],
+   "mentions": [
+    "Albert",
+    "Andrea",
+    "Eugénie",
+    "Franz",
+    "Lord Ruthven",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Parisians",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1570,6 +2670,121 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 3098,
+   "passages": [
+    "At the appointed hour the same man returned in the same carriage, which, instead of stopping this time at the end of the Rue Férou, drove up to the green door.",
+    "The abbé once more bowed as he opened the door, the stranger bowed and took his leave, and the carriage conveyed him straight to the house of M. de Villefort.",
+    "After ten minutes’ expectation the clock struck ten; at the fifth stroke the door opened and Lord Wilmore appeared."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Andrea",
+    "De Boville",
+    "Englishman",
+    "Lord Wilmore",
+    "Madame Danglars",
+    "Monte Cristo"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 3041,
+   "passages": [
+    "Madame Danglars therefore came, not only beautiful in person, but radiant with splendor; she entered by one door at the time when Mercédès appeared at the door.",
+    "“Madame,” said Albert, “allow me to present to you M. Maximilian Morrel, captain of Spahis, one of our best, and, above all, of our bravest officers.”",
+    "Albert had left the count to speak to his mother, Danglars to converse with young Cavalcanti; Monte Cristo was for an instant alone."
+   ],
+   "mentions": [
+    "Albert",
+    "Franz",
+    "Madame Danglars",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Spahis",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 1321,
+   "passages": [
+    "The count looked at Mercédès as if to interrogate her, but she continued to walk on in silence, and he refrained from speaking.",
+    "The answer was so little like the one Mercédès desired, that she turned away to give vent to a sigh, which sounded more like a groan.",
+    "“And how was M. de Saint-Méran related to Mademoiselle de Villefort?” said the count."
+   ],
+   "mentions": [
+    "Albert",
+    "Franz",
+    "Mademoiselle Danglars",
+    "Marseilles",
+    "Mercédès",
+    "Monte Cristo",
+    "Sicily",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 4145,
+   "passages": [
+    "The story has been told by the Corsican to some priest, who in his turn has repeated it.",
+    "“No, my child, no,” said Madame de Saint-Méran; “but I was impatiently waiting for your arrival, that I might send for your father.”",
+    "M. de Villefort left the room, and Valentine seated herself at the bedside of her grandmother."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Albert",
+    "Barrois",
+    "Corsican",
+    "Franz",
+    "Lord Wilmore",
+    "M. Zaccone",
+    "Madame Villefort",
+    "Marquise de Saint-Méran",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Renée",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [],
+   "words": 9258,
+   "passages": [
+    "“This is, indeed, a house of mourning,” said Valentine; “speak, Maximilian, although the cup of sorrow seems already full.”",
+    "Then Morrel came out from his hiding-place with a beating heart, and looked through the small opening in the gate; there was yet no one to be seen.",
+    "“Alas,” said Morrel with a feeling of selfish joy; for he thought this death would cause the wedding to be postponed indefinitely."
+   ],
+   "mentions": [
+    "Albert",
+    "Baron Franz",
+    "Barrois",
+    "Franz",
+    "M. Deschamps",
+    "M. Villefort",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1583,6 +2798,34 @@
      "from": 74,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 3146,
+   "passages": [
+    "“Mademoiselle de Villefort is in deep sorrow, is she not?” said Debray to Franz.",
+    "He then returned to Paris, and although in the same carriage with Château-Renaud and Albert, he did not hear one word of their conversation.",
+    "“Are you M. Franz de Quesnel, baron d’Épinay?” asked he, although he knew it perfectly."
+   ],
+   "mentions": [
+    "Albert",
+    "Barrois",
+    "Death",
+    "Edward",
+    "Franz",
+    "King Charles",
+    "King Louis",
+    "M. Beauchamp",
+    "M. Deschamps",
+    "M. Lucien Debray",
+    "M. Morrel",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Napoleon",
+    "Noirtier",
+    "Parisians",
+    "Renée",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1603,6 +2846,22 @@
      "from": 75,
      "from_label": "Chapter 75"
     }
+   ],
+   "words": 3728,
+   "passages": [
+    "“Barrois,” said Valentine, “my grandfather has told me to open that drawer in the secretaire, but there is a secret spring in it, which you know—will you open it?”",
+    "General de Quesnel accepted the condition, and promised on his honor not to seek to discover the road they took.",
+    "Noirtier looked at Villefort with an almost sublime expression of contempt and pride."
+   ],
+   "mentions": [
+    "Barrois",
+    "Franz",
+    "King Louis",
+    "Marseilles",
+    "Napoleon",
+    "Noirtier",
+    "Valentine",
+    "Épinay"
    ]
   },
   {
@@ -1630,6 +2889,31 @@
      "from": 76,
      "from_label": "Chapter 76"
     }
+   ],
+   "words": 3378,
+   "passages": [
+    "Such was the state of society in Paris at the period we bring before our readers, when Monte Cristo went one evening to pay M. Danglars a visit.",
+    "“Stay,” said Monte Cristo, as though he had not observed her confusion, “I have heard of a lucky hit that was made yesterday on the Neapolitan bonds.”",
+    "“Ah, baron, baron,” said Albert, “you are not listening—what barbarism in a megalomaniac like you!”"
+   ],
+   "mentions": [
+    "Albert",
+    "Andrea",
+    "Corsican",
+    "Eugénie",
+    "Fernand",
+    "Franz",
+    "Frenchman",
+    "King Otho",
+    "M. Albert",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mademoiselle Louise",
+    "Mercédès",
+    "Monte Cristo",
+    "de Morcerf"
    ]
   },
   {
@@ -1692,6 +2976,29 @@
      "from": 77,
      "from_label": "Chapter 77"
     }
+   ],
+   "words": 8064,
+   "passages": [
+    "“But the father has the greatest regard possible for you,” said Monte Cristo.",
+    "The cups of coffee were all prepared, with the addition of sugar, which had been brought for Albert.",
+    "Monte Cristo looked at her with an indescribable expression of interest and pity."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Andrea",
+    "Comte de Morcerf",
+    "Eugénie",
+    "Frenchman",
+    "Haydée",
+    "M. Baptistin",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Mademoiselle Danglars",
+    "Monte Cristo",
+    "Parisians",
+    "Sultan",
+    "de Morcerf"
    ]
   },
   {
@@ -1715,6 +3022,31 @@
      "from": 78,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 7232,
+   "passages": [
+    "He had half guessed what was going on when he saw Franz quit the cemetery with M. de Villefort.",
+    "“My good friend,” said Albert, “I beg pardon for my intrusion, but I was anxious to know from your own mouth if your master was really out or not.”",
+    "He found his carriage at the door, and doing his utmost to restrain his anger he went at once to find Beauchamp, who was in his office."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Comte de Morcerf",
+    "Eugénie",
+    "Fernand",
+    "Franz",
+    "General de Quesnel",
+    "Haydée",
+    "M. Albert",
+    "M. Beauchamp",
+    "M. Danglars",
+    "Mademoiselle Eugénie Danglars",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf"
    ]
   },
   {
@@ -1735,6 +3067,22 @@
      "from": 79,
      "from_label": "Chapter 79"
     }
+   ],
+   "words": 4007,
+   "passages": [
+    "Valentine cast down her eyes; this was a good omen for Morrel, for he knew that nothing but happiness could have the power of thus overcoming Valentine.",
+    "“What is the matter?” said Madame de Villefort in a harsh and constrained tone.",
+    "“Here is a glass with one already prepared,” said Villefort, entering the room."
+   ],
+   "mentions": [
+    "Barrois",
+    "Edward",
+    "M. Morrel",
+    "Maximilian Morrel",
+    "Monsieur Morrel",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1748,6 +3096,18 @@
      "from": 72,
      "from_label": "Chapter 72"
     }
+   ],
+   "words": 1980,
+   "passages": [
+    "“M. d’Avrigny,” cried Villefort, “I cannot tell you all I feel at this moment,—terror, grief, madness.”",
+    "Mademoiselle herself packed all the medicines which were sent to M. de Saint-Méran; and M. de Saint-Méran is dead.",
+    "The doctor, without shaking hands with Villefort, without adding a word to what he had said, went out, amid the tears and lamentations of the whole household."
+   ],
+   "mentions": [
+    "Barrois",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1775,6 +3135,46 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 5629,
+   "passages": [
+    "“Indeed, sir,” said Andrea, “I assure you I have never given the subject a thought, but I suppose it must have been at least two millions.”",
+    "“Ah, mate,” said Caderousse, “you are getting on better terms with your old landlord!”",
+    "“It is not worthwhile to wait for that,” said Andrea; “money is as plentiful in that house as fruit in an orchard.”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Baron Danglars",
+    "M. Morrel",
+    "Mademoiselle Danglars",
+    "Monte Cristo"
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 4452,
+   "passages": [
+    "“That’s well,” said Monte Cristo; “I remain here a day or two—arrange accordingly.”",
+    "It was an order the count had just given, for immediately Ali went noiselessly, and returned, bearing a black dress and a three-cornered hat.",
+    "“What a wrist you have, reverend sir!” said Caderousse, stroking his arm, all bruised by the fleshy pincers which had held it; “what a wrist!”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Ali",
+    "Andrea",
+    "Baron Danglars",
+    "Corsican",
+    "Englishman",
+    "King Louis",
+    "La Carconte",
+    "Lord Wilmore",
+    "M. Baptistin",
+    "M. Caderousse",
+    "M. Danglars",
+    "Mademoiselle Danglars",
+    "Monte Cristo"
    ]
   },
   {
@@ -1788,6 +3188,49 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 1991,
+   "passages": [
+    "“Yes, yes,” said Caderousse; and his eyes glistened at the thought of this posthumous revenge.",
+    "“No; for I saw God’s justice placed in the hands of Benedetto, and should have thought it sacrilege to oppose the designs of Providence.”",
+    "“But who are you, then?” asked Caderousse, fixing his dying eyes on the count."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Ali",
+    "Andrea",
+    "Corsican",
+    "Englishman",
+    "La Carconte",
+    "Lord Wilmore",
+    "Monte Cristo"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 2085,
+   "passages": [
+    "Bertuccio alone turned pale whenever Benedetto’s name was mentioned in his presence, but there was no reason why anyone should notice his doing so.",
+    "“Albert,” said Beauchamp, with a look of sorrow which stupefied the young man, “let us first sit down and talk.”",
+    "“Take these,” said Beauchamp, presenting the papers to Albert."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Albert",
+    "Ali",
+    "Andrea",
+    "Englishman",
+    "Eugénie",
+    "Fernand",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Fernand Mondego",
+    "Madeleine",
+    "Mademoiselle Danglars",
+    "Mademoiselle Eugénie Danglars",
+    "Monte Cristo"
    ]
   },
   {
@@ -1808,6 +3251,28 @@
      "from": 85,
      "from_label": "Chapter 85"
     }
+   ],
+   "words": 3418,
+   "passages": [
+    "“Yes,” said Beauchamp; “the absurd reports have died away, and should they be renewed, I would be the first to oppose them; so let us speak no more of it.”",
+    "“Yes, I am aware you may go alone, since I once met you in Italy—but to accompany the mysterious Monte Cristo?”",
+    "There, as in every spot where Monte Cristo stopped, if but for two days, luxury abounded and life went on with the utmost ease."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Eugénie",
+    "Fernand",
+    "Haydée",
+    "M. Albert",
+    "M. Beauchamp",
+    "M. Bertuccio",
+    "M. Danglars",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Marseilles",
+    "Monte Cristo",
+    "de Morcerf"
    ]
   },
   {
@@ -1821,6 +3286,99 @@
      "from": 86,
      "from_label": "Chapter 86"
     }
+   ],
+   "words": 4517,
+   "passages": [
+    "“Ah, pardieu! ” said Beauchamp, “with the paper in your hand, my friend, I need not tell you the cause of my visit.”",
+    "“I acknowledge it affected me, and, indeed, all the committee also,” said Beauchamp.",
+    "‘Madame,’ said the president, ‘may reference be made to the Count of Monte Cristo, who is now, I believe, in Paris?’"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Comte de Morcerf",
+    "Fernand",
+    "Haydée",
+    "M. Beauchamp",
+    "M. Fernand Mondego",
+    "Monte Cristo",
+    "Selim",
+    "Vasiliki",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 2212,
+   "passages": [
+    "“Ah! parbleu! that’s good,” said Albert, with a gloomy tone.",
+    "Danglars turned pale; Cavalcanti moved a step forward, and Albert turned towards him.",
+    "“Sir,” said Beauchamp, who had not yet spoken, “you appear to accuse the count, who is absent from Paris at this moment, and cannot justify himself.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Andrea",
+    "Fernand",
+    "Haydée",
+    "M. Beauchamp",
+    "M. Danglars",
+    "Monte Cristo",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 3255,
+   "passages": [
+    "“Listen,” said he; “just now I told you it was of M. de Monte Cristo you must demand an explanation.”",
+    "Debray was not yet come, but Albert knew that he seldom lost a scene at the Opera.",
+    "Monte Cristo took up his glass again as if nothing had happened; his face was like marble, and his heart was like bronze."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Emmanuel",
+    "Franz",
+    "Haydée",
+    "Lord Ruthven",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Parisians",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 2977,
+   "passages": [
+    "Morrel took leave of him at the door, renewing his promise to be with him the next morning at seven o’clock, and to bring Emmanuel.",
+    "“How dreadful!” said Mercédès, passing her hand across her brow, moist with perspiration; “and that letter——”",
+    "“It will take place,” said Monte Cristo, in a most solemn tone; “but instead of your son’s blood to stain the ground, mine will flow.”"
+   ],
+   "mentions": [
+    "Ali",
+    "Catalane",
+    "De Boville",
+    "Death",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Fernand",
+    "Frenchman",
+    "Mercédès",
+    "Monte Cristo",
+    "Vasiliki",
+    "de Morcerf"
    ]
   },
   {
@@ -1834,6 +3392,54 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 4087,
+   "passages": [
+    "He arose, and quietly opening the door of the drawing-room, saw Haydée, who had fallen on a chair, with her arms hanging down and her beautiful head thrown back.",
+    "He examined the bullets with which Monte Cristo performed this dexterous feat, and saw that they were no larger than buckshot.",
+    "“Gentlemen,” said Château-Renaud, “it is not Morcerf coming in that carriage;—faith, it is Franz and Debray!”"
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Albert",
+    "Ali",
+    "Emmanuel",
+    "Fernand",
+    "Franz",
+    "Haydée",
+    "Julie",
+    "M. Beauchamp",
+    "M. Lucien Debray",
+    "M. Morrel",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Spahis",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 2223,
+   "passages": [
+    "“Good-bye, Albert,” said Beauchamp suddenly, carelessly extending his hand to the young man.",
+    "“Pardon me, sir,” replied the valet; “you had forbidden me to disturb you, but the Count of Morcerf has called me.”",
+    "As the carriage stopped at the door, and Albert was alighting, a man approached and gave him a letter."
+   ],
+   "mentions": [
+    "Albert",
+    "Emmanuel",
+    "Franz",
+    "M. Beauchamp",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Parisians",
+    "de Morcerf"
    ]
   },
   {
@@ -1847,6 +3453,54 @@
      "from": 92,
      "from_label": "Chapter 92"
     }
+   ],
+   "words": 3072,
+   "passages": [
+    "At the Barrière du Trône they met Bertuccio, who was waiting there, motionless as a sentinel at his post.",
+    "His eye, elate with happiness, was reading eagerly the tearful gaze of Haydée, when suddenly the door opened.",
+    "“It is true, sir,” said Monte Cristo with his dreadful calmness; “a secondary cause, but not the principal.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Fernand",
+    "Florentin",
+    "Haydée",
+    "M. Albert",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Sailor",
+    "Signor Sinbad",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 2548,
+   "passages": [
+    "He knew his time well—the hour when Valentine was giving Noirtier his breakfast, and was sure not to be disturbed in the performance of this pious duty.",
+    "Morrel watched her as she left the room; he heard her ascend the little staircase which led both to Madame de Villefort’s apartments and to hers.",
+    "“What is it?” said she, starting at Madame Danglars’ touch as she would have done from an electric shock."
+   ],
+   "mentions": [
+    "Albert",
+    "Barrois",
+    "Edward",
+    "Eugénie",
+    "M. Albert",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf"
    ]
   },
   {
@@ -1867,6 +3521,72 @@
      "from": 94,
      "from_label": "Chapter 94"
     }
+   ],
+   "words": 3872,
+   "passages": [
+    "Villefort sprang into the room, ran to Valentine, and took her in his arms.",
+    "“It has returned, count,” exclaimed Morrel; “that is why I hastened to you.”",
+    "“Sir,” said d’Avrigny to Villefort, “call Mademoiselle Valentine’s maid, if you please.”"
+   ],
+   "mentions": [
+    "Albert",
+    "Barrois",
+    "Death",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 3263,
+   "passages": [
+    "“Étienne,” said he, “see why Mademoiselle Eugénie has asked me to meet her in the drawing-room, and why she makes me wait so long.”",
+    "Eugénie looked at Danglars, much surprised that one flower of her crown of pride, with which she had so superbly decked herself, should be disputed.",
+    "“Then, as I said before, sir,—very well; I am ready to marry M. Cavalcanti.”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Baron Danglars",
+    "Eugénie",
+    "M. Danglars",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Monte Cristo",
+    "Parisians"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 3698,
+   "passages": [
+    "“Ah, M. Andrea,” said the latter, with his half-jesting tone; “how do you do?”",
+    "“In that case,” said Andrea, “everything is all right, excepting your refusal, which quite grieves me.”",
+    "“Indeed?” said M. Danglars, in the same tone in which he would have said, “Oh, well, what do I care?”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Andrea",
+    "Baron Danglars",
+    "Eugénie",
+    "Lord Wilmore",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mademoiselle Eugénie Danglars",
+    "Mademoiselle Louise",
+    "Monte Cristo",
+    "Toulon",
+    "Valentine"
    ]
   },
   {
@@ -1887,6 +3607,23 @@
      "from": 97,
      "from_label": "Chapter 97"
     }
+   ],
+   "words": 2158,
+   "passages": [
+    "“Well,” said Eugénie cheerfully, “we have then only to pack up our trunks; we shall start the evening of the signing of the contract, instead of the evening of the wedding—that is all.”",
+    "“Ah, you do well to ask,” said Eugénie, laughing; “I forgot that I was Hercules, and you only the pale Omphale!”",
+    "She returned to Louise, took up the portmanteau, which she had placed for a moment on the ground, and they reached the archway under the shadow of the wall."
+   ],
+   "mentions": [
+    "Andrea",
+    "Eugénie",
+    "Hercules",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Eugénie Danglars",
+    "Mademoiselle Louise",
+    "Monte Cristo"
    ]
   },
   {
@@ -1900,6 +3637,17 @@
      "from": 98,
      "from_label": "Chapter 98"
     }
+   ],
+   "words": 4420,
+   "passages": [
+    "“Forty,” said Andrea, after a moment’s hesitation, at the end of which he remembered that he might safely promise.",
+    "Now, here we are obliged to own that Andrea ought to have felt remorse, but that he did not.",
+    "“Well, be it so,” at length said Eugénie; “return by the same road you came, and we will say nothing about you, unhappy wretch.”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Eugénie",
+    "Mademoiselle Danglars"
    ]
   },
   {
@@ -1913,6 +3661,181 @@
      "from": 99,
      "from_label": "Chapter 99"
     }
+   ],
+   "words": 3409,
+   "passages": [
+    "At twenty minutes to twelve, Madame Danglars, tired of waiting, returned home.",
+    "But Villefort, raising his head, bowed down by grief, looked up at her with so sad a smile that her complaints died upon her lips.",
+    "“But”’ said Madame Danglars, resolving to make a last effort, “this young man, though a murderer, is an orphan, abandoned by everybody.”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Corsican",
+    "Eugénie",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Mercédès",
+    "Valentine"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 2424,
+   "passages": [
+    "Every morning Morrel called on Noirtier to receive news of Valentine, and, extraordinary as it seemed, each day found him less uneasy.",
+    "“But you say you have watched?” said Valentine uneasily; “where have you been?—I have not seen you.”",
+    "“Oh, Heaven,” said Valentine; “is this the reason why grandpapa has made me share all his beverages during the last month?”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Barrois",
+    "Edward",
+    "Eugénie",
+    "Madame Danglars",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [],
+   "words": 1902,
+   "passages": [
+    "Then everything was still, excepting that Valentine heard the almost noiseless sound of some liquid being poured into the glass she had just emptied.",
+    "Then she retired so gently that Valentine did not know she had left the room.",
+    "“My father is not engaged in this fearful plot, is he, sir?” asked Valentine, clasping her hands."
+   ],
+   "mentions": [
+    "Edward",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 1993,
+   "passages": [
+    "If anyone could have looked into the room just then he would have noticed the hesitation with which Madame de Villefort approached the bed and looked fixedly on Valentine.",
+    "But instead of obeying him, the servants stood watching M. d’Avrigny, who ran to Valentine, and raised her in his arms.",
+    "The two men turned round, and saw Morrel standing at the door, pale and terror-stricken."
+   ],
+   "mentions": [
+    "Edward",
+    "Germain",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine"
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 2975,
+   "passages": [
+    "“Go!—do you hear?” said Villefort, while d’Avrigny advanced to lead Morrel out.",
+    "Villefort hung his head, d’Avrigny approached nearer, and Noirtier said “Yes” with his eyes.",
+    "“Swear, then,” said Villefort, joining the hands of Morrel and d’Avrigny, “swear that you will spare the honor of my house, and leave me to avenge my child.”"
+   ],
+   "mentions": [
+    "M. Morrel",
+    "Maximilian Morrel",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 3515,
+   "passages": [
+    "The Abbé Busoni had watched till daylight, and then left without calling anyone.",
+    "There was a moment’s silence, during which the noise of the banker’s pen was alone heard, while Monte Cristo examined the gilt mouldings on the ceiling.",
+    "“Come,” said Boville, with a tone of entire incredulity, “five millions to that gentleman who just left, and who bowed to me as though he knew me?”"
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Baron Danglars",
+    "De Boville",
+    "Eugénie",
+    "M. Beauchamp",
+    "M. Danglars",
+    "M. Lucien Debray",
+    "M. Villefort",
+    "Madame Danglars",
+    "Mademoiselle Danglars",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 4462,
+   "passages": [
+    "M . de Boville had indeed met the funeral procession which was taking Valentine to her last home on earth.",
+    "Monte Cristo soon ran up the staircase conducting from the ground floor to Maximilian’s room; when he reached the landing he listened attentively, but all was still.",
+    "“Oh,” said Julie, pressing the purse to her heart, “no, no, I beseech you do not take it, for some unhappy day you will leave us, will you not?”"
+   ],
+   "mentions": [
+    "De Boville",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Haydée",
+    "Julie",
+    "M. Beauchamp",
+    "M. Lucien Debray",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Penelon",
+    "Renée",
+    "Valentine",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 5269,
+   "passages": [
+    "The day after Monte Cristo had called upon Danglars, the mysterious lodger entered at ten o’clock in the morning instead of four in the afternoon.",
+    "Madame Danglars mechanically took the check, the bond, and the heap of bank-notes.",
+    "And Albert, rising, kissed his mother on both cheeks, then stood looking at her."
+   ],
+   "mentions": [
+    "Albert",
+    "Baron Danglars",
+    "Catalane",
+    "M. Danglars",
+    "M. Dantès",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Madeleine",
+    "Mademoiselle Danglars",
+    "Marseilles",
+    "Mercédès",
+    "Monte Cristo",
+    "Spahis",
+    "de Morcerf"
    ]
   },
   {
@@ -1933,6 +3856,65 @@
      "from": 107,
      "from_label": "Chapter 107"
     }
+   ],
+   "words": 2616,
+   "passages": [
+    "“Come,” said Andrea, “you are a man void of compassion; I’ll have you turned out.”",
+    "“Silence,—be silent!” said Andrea, who knew the delicate sense of hearing possessed by the walls; “for Heaven’s sake, do not speak so loud!”",
+    "“Bah,” said Andrea, a little overcome, by the solemnity of Bertuccio’s manner, “why not?”"
+   ],
+   "mentions": [
+    "Andrea",
+    "Corsican",
+    "M. Beauchamp",
+    "M. Benedetto",
+    "M. Bertuccio",
+    "Monte Cristo"
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [],
+   "words": 3411,
+   "passages": [
+    "Madame de Villefort wiped his forehead, pressed her lips upon it, and sent him back with the ball in one hand and some bonbons in the other.",
+    "“Madame de Villefort wishes to remind you, sir,” he said, “that eleven o’clock has just struck, and that the trial commences at twelve.”",
+    "Madame de Villefort sighed; her nerves gave way, and she sunk on the carpet."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Barrois",
+    "Edward",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 1974,
+   "passages": [
+    "“Not so bad,” said Beauchamp; “still, I assure you, he passed very well with many people; I saw him at the ministers’ houses.”",
+    "“But,” said Debray to Beauchamp, “if I spoke to the president, you must have been with the procureur.”",
+    "You saw the child pass through the Rue Richelieu last year, who amused himself with killing his brothers and sisters by sticking pins in their ears while they slept."
+   ],
+   "mentions": [
+    "Andrea",
+    "Barrois",
+    "Edward",
+    "Eugénie",
+    "M. Beauchamp",
+    "M. Benedetto",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
    ]
   },
   {
@@ -1946,6 +3928,20 @@
      "from": 110,
      "from_label": "Chapter 110"
     }
+   ],
+   "words": 2576,
+   "passages": [
+    "At these words the public attention became more intense, and all eyes were turned towards the door through which Benedetto was to enter.",
+    "“Are you looking for anything, Mr. Procureur?” asked Benedetto, with his most ingratiating smile.",
+    "Notwithstanding his shattered nerves, the ringing sensation in his ears, and the madness which turned his brain, Villefort rose as he perceived her."
+   ],
+   "mentions": [
+    "Andrea",
+    "M. Beauchamp",
+    "M. Lucien Debray",
+    "Madame Danglars",
+    "Mr. President",
+    "de Morcerf"
    ]
   },
   {
@@ -1966,6 +3962,73 @@
      "from": 111,
      "from_label": "Chapter 111"
     }
+   ],
+   "words": 3049,
+   "passages": [
+    "It would be difficult to describe the state of stupor in which Villefort left the Palais.",
+    "“Where is my son?” asked Villefort; “let him be removed from the house, that he may not see——”",
+    "The old man appeared to be listening attentively and as affectionately as his infirmities would allow to the Abbé Busoni, who looked cold and calm, as usual."
+   ],
+   "mentions": [
+    "Abbé Busoni",
+    "Ali",
+    "Edmond Dantès",
+    "Edward",
+    "Haydée",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Valentine",
+    "de Saint-Méran"
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 5172,
+   "passages": [
+    "“What dreadful sufferings!” said Julie, remembering Valentine, but whom, with a delicacy natural to women, she did not name before her brother.",
+    "“If I thought happiness might await you in Paris, Morrel, I would have left you there.”",
+    "The count looked up and fixed his eyes on Mercédès, who arose partly from her seat and extended both her hands towards him."
+   ],
+   "mentions": [
+    "Albert",
+    "Ali",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Julie",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo",
+    "Noirtier",
+    "Sailor",
+    "Signor Sinbad",
+    "Valentine",
+    "de Morcerf"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 4220,
+   "passages": [
+    "Monte Cristo called the owner, who immediately rowed up to him with the eagerness of a boatman hoping for a good fare.",
+    "“Wait,” said Monte Cristo, “I wish to take one final glance around this room.”",
+    "As he repassed the Catalans, the count turned around and burying his head in his cloak murmured the name of a woman."
+   ],
+   "mentions": [
+    "Abbé Faria",
+    "Edmond Dantès",
+    "Edward",
+    "Haydée",
+    "Marseilles",
+    "Maximilian Morrel",
+    "Mercédès",
+    "Monte Cristo"
    ]
   },
   {
@@ -1979,6 +4042,26 @@
      "from": 114,
      "from_label": "Chapter 114"
     }
+   ],
+   "words": 3741,
+   "passages": [
+    "The carriage entered by the Porta del Popolo, turned to the left, and stopped at the Hôtel d’Espagne.",
+    "The next morning Danglars awoke late, though he went to bed so early; he had not slept well for five or six nights, even if he had slept at all.",
+    "“Is this the man?” asked the captain, who was attentively reading Plutarch’s Life of Alexander ."
+   ],
+   "mentions": [
+    "Albert",
+    "Arabs",
+    "Baron Danglars",
+    "Cæsar Borgia",
+    "Englishman",
+    "Eugénie",
+    "Frenchman",
+    "Luigi Vampa",
+    "Monte Cristo",
+    "Peppino",
+    "Signor Pastrini",
+    "de Morcerf"
    ]
   },
   {
@@ -1992,6 +4075,18 @@
      "from": 115,
      "from_label": "Chapter 115"
     }
+   ],
+   "words": 2145,
+   "passages": [
+    "“Come, come,” said Danglars, tapping his fingers against the door, “I think it is quite time to think of giving me something to eat!”",
+    "“Here, excellency,” said Peppino, offering him a little blunt knife and a boxwood fork.",
+    "Danglars threw himself upon his goat-skin, and Peppino, reclosing the door, again began eating his peas and bacon."
+   ],
+   "mentions": [
+    "Albert",
+    "Peppino",
+    "Signor Pastrini",
+    "de Morcerf"
    ]
   },
   {
@@ -2005,6 +4100,18 @@
      "from": 114,
      "from_label": "Chapter 114"
     }
+   ],
+   "words": 1699,
+   "passages": [
+    "He thought it would be better to transact business with his old acquaintance, so he sent for Peppino.",
+    "“But when I have no more money left to pay you?” asked the infuriated Danglars.",
+    "“Do you repent?” asked a deep, solemn voice, which caused Danglars’ hair to stand on end."
+   ],
+   "mentions": [
+    "Edmond Dantès",
+    "Luigi Vampa",
+    "Monte Cristo",
+    "Peppino"
    ]
   },
   {
@@ -2018,6 +4125,26 @@
      "from": 117,
      "from_label": "Chapter 117"
     }
+   ],
+   "words": 4907,
+   "passages": [
+    "“Is that Monte Cristo?” asked the traveller, to whose orders the yacht was for the time submitted, in a melancholy voice.",
+    "“Count,” said Morrel, “you are the epitome of all human knowledge, and you seem like a being descended from a wiser and more advanced world than ours.”",
+    "“You then love Haydée?” asked Monte Cristo with an emotion he in vain endeavored to dissimulate."
+   ],
+   "mentions": [
+    "Ali",
+    "Catalan",
+    "Edmond Dantès",
+    "Emmanuel",
+    "Haydée",
+    "Jacopo",
+    "Julie",
+    "Maximilian Morrel",
+    "Monte Cristo",
+    "Noirtier",
+    "Romans",
+    "Valentine"
    ]
   }
  ]

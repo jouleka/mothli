@@ -1,7 +1,7 @@
 {
  "slug": "just-so-stories",
  "rank": 190,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2781,
  "title": "Just So Stories",
  "author": "Rudyard Kipling",
@@ -67,6 +67,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1231,
+   "passages": [
+    "I Keep six honest serving-men: (They taught me all I knew) Their names are What and Where and When And How and Why and Who.",
+    "Now, there wasn’t any bridge, and there wasn’t any ferry-boat, and Kangaroo didn’t know how to get over; so he stood on his legs and hopped.",
+    "Down sat Kangaroo—Old Man Kangaroo—stuck out his tail like a milking-stool behind him, and said, ‘Thank goodness that’s finished!’"
    ]
   },
   {
@@ -114,6 +120,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2596,
+   "passages": [
+    "Perhaps she said that when you uncoil a Tortoise you must shell him out the water with a scoop, and when you paw a Hedgehog you must drop him on the shell.’",
+    "They could hear Painted Jaguar roaring up and down among the trees and the bushes by the side of the turbid Amazon, till his Mummy came.",
+    "‘Stickly-Prickly,’ said Tortoise after breakfast, ‘I am not what I was yesterday; but I think that I may yet amuse Painted Jaguar."
    ]
   },
   {
@@ -178,6 +190,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3309,
+   "passages": [
+    "One day Tegumai Bopsulai went down through the beaver-swamp to the Wagai river to spear carp-fish for dinner, and Taffy went too.",
+    "The Stranger-man (and he was a Tewara) thought, ‘This is a very, very, very wonderful child.",
+    "First of all walked Teshumai Tewindrow and the Neolithic ladies, tightly holding on to the Stranger-man, whose hair was full of mud (although he was a Tewara)."
    ]
   },
   {
@@ -191,6 +209,22 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3166,
+   "passages": [
+    "Presently she began to giggle, and her Daddy said, ‘Don’t be silly, child.’",
+    "Yo, bad water,’ said Taffy. ‘’Course I wouldn’t drink that water because I’d know you said it was bad.’",
+    "If I’d only thought of that instead of drawing silly beaver pictures for the Stranger!’"
+   ],
+   "mentions": [
+    "Head Chief",
+    "Mummy",
+    "Neolithic",
+    "Stranger-man",
+    "Taffy",
+    "Tegumai",
+    "Teshumai Tewindrow",
+    "Tribe"
    ]
   },
   {
@@ -297,6 +331,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3556,
+   "passages": [
+    "First he got the Earth ready; then he got the Sea ready; and then he told all the Animals that they could come out and play.",
+    "And the Eldest Magician said, ‘How wise are little children who see and are silent!",
+    "If she had spoken then, the Eldest Magician would have called me back, and all this would never have happened."
    ]
   },
   {
@@ -354,6 +394,16 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4029,
+   "passages": [
+    "He didn’t even begin to be tame till he met the Woman, and she told him that she did not like living in his wild ways.",
+    "And he went back through the Wet Wild Woods, waving his wild tail and walking by his wild lone.",
+    "The Woman was very angry, and shut her lips tight and took up her spinning-wheel and began to spin."
+   ],
+   "mentions": [
+    "Magic",
+    "Man"
    ]
   },
   {
@@ -411,6 +461,12 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3249,
+   "passages": [
+    "It is not the story of the Lapwing who found the Water; or the Hoopoe who shaded Suleimanbin-Daoud from the heat.",
+    "‘One must keep them in order somehow, said the Butterfly, and she has been quarrelling with me all the morning.",
+    "‘Yes, give him back his Palace,’ said the Butterfly’s Wife, still flying about in the dark like a moth."
    ]
   }
  ]

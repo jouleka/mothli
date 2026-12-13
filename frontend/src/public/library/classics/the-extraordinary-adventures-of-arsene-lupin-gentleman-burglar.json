@@ -1,7 +1,7 @@
 {
  "slug": "the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar",
  "rank": 154,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6133,
  "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
  "author": "Maurice Leblanc",
@@ -91,6 +91,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4245,
+   "passages": [
+    "Of the name under which Arsène Lupin was concealing himself, we knew only the initial.",
+    "Of course, all the passengers instantly reached the same conclusion; it was the work of Arsène Lupin.",
+    "Thanks to him, I could now indulge in delicious dreams of love and happiness—dreams that, I felt, were not unwelcome to Miss Nelly."
    ]
   },
   {
@@ -113,6 +119,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 6018,
+   "passages": [
+    "Of course, he knew that Lupin had been arrested in America by his enemy Ganimard and was at present incarcerated in the Prison de la Santé.",
+    "“I believe you told me, Monsieur le Baron, that this tunnel is the only subterranean entrance to the castle and that it has been closed up for time immemorial?”",
+    "“The editor will announce in the ‘Réveil’ the presence in Caudebec of said detective.”"
+   ],
+   "mentions": [
+    "Arsène Lupin"
    ]
   },
   {
@@ -163,6 +178,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 6767,
+   "passages": [
+    "Dudouis returned to the prison in the evening, accompanied by Inspector Dieuzy.",
+    "It may be that the man called Rostat who, eight years ago, worked with Dickson, the prestidigitator, was none other than Arsène Lupin.",
+    "One foggy morning in January the prison gates opened and Baudru Désiré stepped forth—a free man."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Ganimard"
    ]
   },
   {
@@ -199,6 +224,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5144,
+   "passages": [
+    "The evening before, I had sent my automobile to Rouen by the highway.",
+    "Saint Etienne!....At that moment, the man arose and took two steps toward us, which caused the lady to utter a cry of alarm and fall into a genuine swoon.",
+    "Pronounced by her, the wife of an influential official, the name of Berlat became really my own, and gave me an identity that no mere suspicion could affect."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Mon"
    ]
   },
   {
@@ -254,6 +289,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5289,
+   "passages": [
+    "This was a double triumph, and the Count de Dreux was highly elated when they returned to their chamber in the old house of the faubourg Saint-Germain.",
+    "The inquiries especially concerned Henriette, for, in spite of everything, they always turned in her direction.",
+    "Four days later, the countess de Dreux found upon the table in her chamber a red leather case bearing the cardinal’s arms."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Mon"
    ]
   },
   {
@@ -297,6 +342,17 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 10303,
+   "passages": [
+    "Unless I could consider this as a discovery: Under a small Persian rug, I found a card—an ordinary playing card.",
+    "But Jean Daspry, whom I frequently met at that period, became more and more interested in it each day.",
+    "And the last night I ever saw Louis Lacombe, when I parted with him at my door, I saw two men slinking away in the shadows of the trees."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Mon",
+    "Sûreté"
    ]
   },
   {
@@ -319,6 +375,16 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3691,
+   "passages": [
+    "Whether the fortune came to them from old Brawford, as they pretend, or from some other source, I do not care.",
+    "During the first two months, he had only four important letters to recopy, and was called only once to Mon.",
+    "Then Arsène went to his own room, removed the rope, and all other traces of his clandestine work."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Mon"
    ]
   },
   {
@@ -367,6 +433,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4615,
+   "passages": [
+    "So, Arsène Lupin quickly brought his lantern into use.",
+    "It was said that she wore upon her shoulders the capital of several banking houses and the gold mines of numerous Australian companies.",
+    "After he had finished his soup, he turned his eyes on Danègre, and gazed at him intently."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Ganimard",
+    "Mon"
    ]
   },
   {
@@ -448,6 +525,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 7704,
+   "passages": [
+    "“Exactly; and so I decided to ask the assistance of Sherlock Holmes, who replied that he was ready and anxious to enter the lists with Arsène Lupin.”",
+    "Devanne was informed of the pillage of his castle, he said to himself: It was Velmont who did it, and Velmont is Arsène Lupin.",
+    "Lupin went toward the railway station, and Sherlock Holmes continued on his way to the castle."
+   ],
+   "mentions": [
+    "Arsène Lupin",
+    "Baron Cahorn",
+    "Miss Nelly",
+    "Mon"
    ]
   }
  ]

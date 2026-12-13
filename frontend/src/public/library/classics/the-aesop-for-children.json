@@ -1,7 +1,7 @@
 {
  "slug": "the-aesop-for-children",
  "rank": 199,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 19994,
  "title": "The Aesop for Children: With Pictures by Milo Winter",
  "author": "Aesop",
@@ -12,7 +12,7 @@
  ],
  "minutes": 115,
  "short": "The Aesop for Children",
- "chapters": 136,
+ "chapters": 135,
  "cover": true,
  "authors": [
   {
@@ -48,6 +48,20 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 491,
+   "passages": [
+    "The Kid was browsing near the edge of the roof, when he spied a Wolf and began to jeer at him, making faces and abusing him to his heart's content.",
+    "So the next day when the Town Mouse asked the Country Mouse to go home with her to the city, she gladly said yes."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 165,
+   "passages": [
+    "The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them."
    ]
   },
   {
@@ -61,6 +75,10 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 198,
+   "passages": [
+    "Then handing the bundle to each of his Sons in turn he told them to try to break it."
    ]
   },
   {
@@ -74,6 +92,19 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 193,
+   "passages": [
+    "But she was grasping in nature, so she did what the Wolf asked her to do."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 163,
+   "passages": [
+    "Just as he was about to leap over, his master caught him by the tail and tried to pull him back, but the stubborn Ass would not yield and pulled with all his might."
    ]
   },
   {
@@ -87,6 +118,22 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 151,
+   "passages": [
+    "Though the task they had to do was very light compared with that of the Oxen, they creaked and groaned at every turn."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 203,
+   "passages": [
+    "The Mouse knew the voice and quickly found the Lion struggling in the net."
+   ],
+   "mentions": [
+    "Town Mouse"
    ]
   },
   {
@@ -100,6 +147,10 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 298,
+   "passages": [
+    "One day as he sat watching the Sheep and the quiet forest, and thinking what he would do should he see a Wolf, he thought of a plan to amuse himself."
    ]
   },
   {
@@ -113,6 +164,19 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 122,
+   "passages": [
+    "But before he left he begged the Bull's pardon for having used his horn for a resting place."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 102,
+   "passages": [
+    "As they lay looking up among the pleasant leaves, they saw that it was a Plane Tree."
    ]
   },
   {
@@ -126,6 +190,10 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 132,
+   "passages": [
+    "But the party ended dismally with all the birds entangled in the meshes of the Farmer's net."
    ]
   },
   {
@@ -139,6 +207,28 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 204,
+   "passages": [
+    "You would have thought, to hear the loud squealing, that the Pig was being cruelly hurt."
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 191,
+   "passages": [
+    "Just then they heard a shout of \"Stop, thief!\" and looking around, saw a mob of people armed with clubs coming down the road."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 81,
+   "passages": [
+    "But when he turned his head and saw who had spoken, he walked quietly on."
    ]
   },
   {
@@ -166,6 +256,13 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 300,
+   "passages": [
+    "To teach the Frogs a lesson the ruler of the gods now sent a Crane to be king of Frogland."
+   ],
+   "mentions": [
+    "Crane"
    ]
   },
   {
@@ -193,6 +290,19 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 406,
+   "passages": [
+    "One warm summer afternoon as she dozed away in her den in the old oak tree, a Grasshopper nearby began a joyous but very raspy song."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "Just then an immense shadow blotted him out entirely, and the next instant a Lion struck him down with a single blow."
    ]
   },
   {
@@ -213,6 +323,10 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 201,
+   "passages": [
+    "When the wind blew, the great Oak stood proudly upright with its hundred arms uplifted to the sky."
    ]
   },
   {
@@ -228,6 +342,31 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 205,
+   "passages": [
+    "As Mr. Rat walked along—he kept mostly to the ditch—he noticed a great commotion up the road, and soon a grand procession came in view."
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "The Boys amused themselves by throwing stones into the pond so as to make them skip on top of the water."
+   ],
+   "mentions": [
+    "Frogs"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 124,
+   "passages": [
+    "But the pitcher was high and had a narrow neck, and no matter how he tried, the Crow could not reach the water."
    ]
   },
   {
@@ -241,6 +380,13 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 149,
+   "passages": [
+    "And they turned their backs on the Grasshopper and went on with their work."
+   ],
+   "mentions": [
+    "Grasshopper"
    ]
   },
   {
@@ -254,6 +400,40 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 155,
+   "passages": [
+    "As the Ass walked along, the people bowed their heads reverently or fell on their knees, and the Ass thought the honor was being paid to himself."
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 145,
+   "passages": [
+    "The foolish bird got the idea that if he lived like the Swan, swimming and diving all day long and eating the weeds and plants that grow in the water, his feathers would turn white like the Swan's."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 138,
+   "passages": [
+    "The trunk of a fallen tree formed the only means of crossing the chasm, and on this not even two squirrels could have passed each other in safety."
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 206,
+   "passages": [
+    "The angry Merchant immediately turned about and drove the Ass back to the seashore, where he loaded him with two great baskets of sponges."
+   ],
+   "mentions": [
+    "Ass"
    ]
   },
   {
@@ -267,6 +447,19 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 193,
+   "passages": [
+    "At last, worn out with rage and covered with wounds that his own teeth and claws had made, the Lion gave up the fight."
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 119,
+   "passages": [
+    "One of the feats he told about was a leap he had made in a city Called Rhodes."
    ]
   },
   {
@@ -280,6 +473,22 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 92,
+   "passages": [
+    "But as for me, I would choose a single grain of barleycorn before all the jewels in the world."
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 194,
+   "passages": [
+    "He was very sure that he could dance quite as well as the Monkey, if not better, so he pushed his way into the crowd that was gathered around the Monkey, and rising on his hind legs, began to dance."
+   ],
+   "mentions": [
+    "Lion"
    ]
   },
   {
@@ -293,6 +502,23 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 139,
+   "passages": [
+    "\"Why are you doing that?\" asked the Fox at last with a grin."
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 208,
+   "passages": [
+    "But when the Lion saw that the Ass was his for the taking, he first of all struck down the traitor Fox."
+   ],
+   "mentions": [
+    "Ass",
+    "Lion"
    ]
   },
   {
@@ -306,6 +532,26 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 206,
+   "passages": [
+    "It is said the quarrel grew out of the persecution the race of Geese suffered at the teeth of the Fox family."
+   ],
+   "mentions": [
+    "Owl",
+    "Town Mouse"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 117,
+   "passages": [
+    "Just then a Fox dashed up, and seizing the kid, made off with it as fast as he could go, while the Lion and the Bear looked on in helpless rage."
+   ],
+   "mentions": [
+    "Lion"
    ]
   },
   {
@@ -326,6 +572,10 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 264,
+   "passages": [
+    "That very same morning a hungry Wolf came by farther up the stream, hunting for something to eat."
    ]
   },
   {
@@ -339,6 +589,22 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 107,
+   "passages": [
+    "A Sheep passed by near his hiding place, and the Wolf called to him."
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 134,
+   "passages": [
+    "On the way they passed a pond where a family of Frogs was sitting among the reeds on the bank."
+   ],
+   "mentions": [
+    "Frogs"
    ]
   },
   {
@@ -352,6 +618,50 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 269,
+   "passages": [
+    "\"You must come and dine with me today,\" he said to the Stork, smiling to himself at the trick he was going to play."
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "Both Travelers rushed to the beach, but there they found nothing but a water-soaked log."
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "But his plans were very much changed when he met a Lion, who, without making any excuses, took the Lamb away from him."
+   ],
+   "mentions": [
+    "Lamb",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 140,
+   "passages": [
+    "But as he ran his wide-spreading antlers caught in the branches of the trees, and soon the Panther overtook him."
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "Presently the Peacock saw an Eagle soaring high up in the blue sky and felt a desire to fly, as he had been accustomed to do."
    ]
   },
   {
@@ -365,6 +675,13 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 215,
+   "passages": [
+    "In despair the Mice called a council, and there it was decided that the Mouse army was always beaten because it had no leaders."
+   ],
+   "mentions": [
+    "Town Mouse"
    ]
   },
   {
@@ -387,6 +704,47 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 305,
+   "passages": [
+    "It happened to be a very lean and bony Dog, and Master Wolf would have turned up his nose at such meager fare had he not been more hungry than usual."
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 101,
+   "passages": [
+    "The second time the Fox saw the Lion he stopped behind a tree to look at him a moment before slinking away."
+   ],
+   "mentions": [
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 158,
+   "passages": [
+    "In their search for game the hunters saw a number of Wild Goats run into a cave, and laid plans to catch them."
+   ],
+   "mentions": [
+    "Ass",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 149,
+   "passages": [
+    "Then one day all the Dogs in the neighborhood got together and met him on his way with the basket."
+   ],
+   "mentions": [
+    "House Dog"
    ]
   },
   {
@@ -400,6 +758,10 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 198,
+   "passages": [
+    "There he saw with much wonder and envy a flock of royal Peacocks in all the glory of their splendid plumage."
    ]
   },
   {
@@ -413,6 +775,22 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 258,
+   "passages": [
+    "But the Dolphins took the shipwrecked people on their backs and swam with them to shore."
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 211,
+   "passages": [
+    "He easily guessed what the Wolf had in mind, and thought of a plan to save himself."
+   ],
+   "mentions": [
+    "Ass"
    ]
   },
   {
@@ -433,6 +811,34 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 240,
+   "passages": [
+    "Now the master came in, and away scampered the rascals, Mistress Cat with a burnt paw and no chestnuts."
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 75,
+   "passages": [
+    "A Fox chanced to see them and laughed scornfully."
+   ],
+   "mentions": [
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "So they held a council and decided that the very best thing to do was to drink up the river."
+   ],
+   "mentions": [
+    "House Dog"
    ]
   },
   {
@@ -446,6 +852,10 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 168,
+   "passages": [
+    "But he forgot to latch the door of his house and while he was gone a Weasel walked in and calmly made himself at home."
    ]
   },
   {
@@ -459,6 +869,19 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 163,
+   "passages": [
+    "The Bear began to nose around the log very carefully to find out if the Bees were at home."
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 179,
+   "passages": [
+    "The Leopard was very proud of his glossy, spotted coat and made disdainful remarks about the Fox, whose appearance he declared was quite ordinary."
    ]
   },
   {
@@ -474,6 +897,10 @@
      "from": 57,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 157,
+   "passages": [
+    "The Heron saw no more fish, and very glad was he at last to breakfast on a tiny Snail."
    ]
   },
   {
@@ -487,6 +914,58 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 319,
+   "passages": [
+    "\"Have you heard the wonderful news?\" cried the Fox in a very joyful and excited manner."
+   ],
+   "mentions": [
+    "Cock"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 140,
+   "passages": [
+    "When he saw how the Dog was acting, he seized a stick and drove him out of the stable with many a blow for his selfish behavior."
+   ],
+   "mentions": [
+    "House Dog"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "\"That is a very dangerous place for you,\" he called out, pretending to be very anxious about the Goat's safety."
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 141,
+   "passages": [
+    "He listened with a great deal of admiration to the song of the Grasshoppers."
+   ],
+   "mentions": [
+    "Ass"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 79,
+   "passages": [
+    "\"My father certainly was a full-blooded racer,\" he said."
+   ],
+   "mentions": [
+    "Ass"
    ]
   },
   {
@@ -500,6 +979,151 @@
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 193,
+   "passages": [
+    "The Goat thought the Fox had gone down to drink, and so he asked if the water was good."
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 375,
+   "passages": [
+    "Can you guess who it was that our young Mouse was trying to describe to his mother?"
+   ],
+   "mentions": [
+    "Cock",
+    "Town Mouse"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 135,
+   "passages": [
+    "One day he even went so far as to leave his flock in the Wolf's care while he went on an errand."
+   ],
+   "mentions": [
+    "Lamb",
+    "Sheep"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 115,
+   "passages": [
+    "But the Peacock stood where he was among the birds of the barnyard, while the Crane soared in freedom far up into the blue sky."
+   ],
+   "mentions": [
+    "Crane"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 241,
+   "passages": [
+    "So, as soon as the Farmer had finished planting and had gone home, down they flew to the field, and began to eat as fast as they could."
+   ],
+   "mentions": [
+    "Farmer"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 203,
+   "passages": [
+    "Do not on any account part with the estate that has belonged to our family for so many generations."
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 194,
+   "passages": [
+    "One day the Brass Pot proposed to the Earthen Pot that they go out into the world together."
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 157,
+   "passages": [
+    "But it was not long before he grew impatient with the Goose because she gave him only a single golden egg a day."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 126,
+   "passages": [
+    "\"What are you afraid of?\" asked a young Frog."
+   ],
+   "mentions": [
+    "Bull",
+    "Frogs"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 195,
+   "passages": [
+    "But the corn was tempting and the Mouse was determined to get in."
+   ],
+   "mentions": [
+    "Town Mouse"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [],
+   "words": 109,
+   "passages": [
+    "The Farmer knew how deadly the Snake could be, and yet he picked it up and put it in his bosom to warm it back to life."
+   ],
+   "mentions": [
+    "Farmer"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 87,
+   "passages": [
+    "The Animals heard about the Stag's illness and came to ask after his health."
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 152,
+   "passages": [
+    "The Shepherd wanted to make the Wild Goats part of his flock; so he fed them well."
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 168,
+   "passages": [
+    "Then one fine day in early spring he found himself with not a penny left, and no property save the clothes he wore."
    ]
   },
   {
@@ -520,6 +1144,43 @@
      "from": 77,
      "from_label": "Chapter 77"
     }
+   ],
+   "words": 117,
+   "passages": [
+    "One day he heard that some Birds in the neighborhood were ailing and needed a doctor."
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 97,
+   "passages": [
+    "One day the Dog wandered down to the seashore."
+   ],
+   "mentions": [
+    "House Dog"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 212,
+   "passages": [
+    "He called himself an Astrologer, and spent his time at night gazing at the sky."
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 173,
+   "passages": [
+    "The Lion had little hope of eating them, for he was no match for three strong Bullocks with their sharp horns and hoofs."
+   ],
+   "mentions": [
+    "Lion"
    ]
   },
   {
@@ -540,6 +1201,31 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 443,
+   "passages": [
+    "As he stood wringing his hands and weeping, the god Mercury suddenly appeared and asked what the trouble was."
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 235,
+   "passages": [
+    "But before he could untie the reed that bound him to the dead Mouse, a Hawk came sailing over the pond."
+   ],
+   "mentions": [
+    "Town Mouse"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 72,
+   "passages": [
+    "But there a hungry Fox spied him, and in a twinkling, ate him up, both shell and claw."
    ]
   },
   {
@@ -553,6 +1239,118 @@
      "from": 70,
      "from_label": "Chapter 70"
     }
+   ],
+   "words": 191,
+   "passages": [
+    "Sweeping down, the Eagle seized the poisoned horn from out his savior's hands, and flew away with it to hide it where it could never be found."
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 129,
+   "passages": [
+    "But it happened that the Shepherd took a fancy for mutton broth that very evening, and, picking up a knife, went to the fold."
+   ],
+   "mentions": [
+    "Lamb",
+    "Sheep"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 130,
+   "passages": [
+    "It happened that one of the Goats had been left behind, and the Bull had no sooner got inside than this Goat lowered his head and made a rush at him, butting him with his horns."
+   ],
+   "mentions": [
+    "Bull",
+    "Goat",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 218,
+   "passages": [
+    "The Eagle's grief and anger knew no bounds, but who had done the cruel deed she did not know."
+   ],
+   "mentions": [
+    "Jupiter"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 188,
+   "passages": [
+    "The Lion replied that he was very ill indeed, and asked the Fox to step in for a moment."
+   ],
+   "mentions": [
+    "Lion",
+    "Master Fox"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 128,
+   "passages": [
+    "It was a representation of Heracles in the act of tearing the jaws of the Nemean Lion."
+   ],
+   "mentions": [
+    "Beasts",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 320,
+   "passages": [
+    "Though he was well fed, he had much work to do; besides, the Master hardly ever took any notice of him."
+   ],
+   "mentions": [
+    "Ass",
+    "House Dog"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 218,
+   "passages": [
+    "Then when May day comes I will sell them, and with the money I'll buy a lovely new dress to wear to the fair."
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 66,
+   "passages": [
+    "Men often condemn others for what they see no wrong in doing themselves."
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 76,
+   "passages": [
+    "The Goatherd tried to call it back, but in vain."
+   ],
+   "mentions": [
+    "Goat"
    ]
   },
   {
@@ -566,6 +1364,31 @@
      "from": 94,
      "from_label": "Chapter 94"
     }
+   ],
+   "words": 221,
+   "passages": [
+    "When the Miser discovered his loss, he was overcome with grief and despair."
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 352,
+   "passages": [
+    "The Wolf would gladly have eaten him then and there, but the House Dog looked strong enough to leave his marks should he try it."
+   ],
+   "mentions": [
+    "House Dog"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 118,
+   "passages": [
+    "If you drive them away, another greedy swarm will come and take the little blood I have left."
    ]
   },
   {
@@ -586,6 +1409,15 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 199,
+   "passages": [
+    "But a few days later, the foolish Bat went blindly into the nest of another Weasel."
+   ],
+   "mentions": [
+    "Birds",
+    "Mice",
+    "Town Mouse"
    ]
   },
   {
@@ -599,6 +1431,34 @@
      "from": 98,
      "from_label": "Chapter 98"
     }
+   ],
+   "words": 103,
+   "passages": [
+    "The Fox heard the news and hurried to see the Toad."
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 316,
+   "passages": [
+    "For a long time he kept away from the other Foxes, for he knew well enough that they would all make fun of him and crack jokes and laugh behind his back."
+   ],
+   "mentions": [
+    "Master Fox"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 104,
+   "passages": [
+    "But the Dog seemed to be very proud of the clog and dragged it about noisily as if he wished to attract everybody's attention."
+   ],
+   "mentions": [
+    "House Dog"
    ]
   },
   {
@@ -633,6 +1493,19 @@
      "from": 101,
      "from_label": "Chapter 101"
     }
+   ],
+   "words": 199,
+   "passages": [
+    "After much pretty love-making and many whispered vows of constancy, the Butterfly took a tender leave of his sweetheart."
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 228,
+   "passages": [
+    "\"You think you are extremely clever, don't you?\" said the Fox."
    ]
   },
   {
@@ -646,6 +1519,50 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 63,
+   "passages": [
+    "…Boy, stung by a Nettle, ran home crying, to get his mother to blow on the hurt and kiss it. \"Son,\" said…"
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 102,
+   "passages": [
+    "His limbs could no longer bear him, and the King of Beasts was very pitiful indeed as he lay gasping on the ground, about to die."
+   ],
+   "mentions": [
+    "Ass",
+    "Beasts",
+    "Boar",
+    "Bull",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 223,
+   "passages": [
+    "The sly Fox soon found a bright patch of moonlight, where the Pheasants could see him clearly; there he raised himself up on his hind legs, and began a wild dance."
+   ],
+   "mentions": [
+    "Master Fox"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [],
+   "words": 165,
+   "passages": [
+    "It must have been true, for the Bear snuffed at the Man's head awhile, and then, seeming to be satisfied that he was dead, walked away."
+   ],
+   "mentions": [
+    "Bear"
    ]
   },
   {
@@ -659,6 +1576,10 @@
      "from": 107,
      "from_label": "Chapter 107"
     }
+   ],
+   "words": 119,
+   "passages": [
+    "He asked them to let him share the cave with them, and the Snakes kindly consented."
    ]
   },
   {
@@ -679,6 +1600,28 @@
      "from": 108,
      "from_label": "Chapter 108"
     }
+   ],
+   "words": 193,
+   "passages": [
+    "Hurrying to King Monkey, he told him he had found a rich treasure, which he had not touched because it belonged by right to his majesty the Monkey."
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 184,
+   "passages": [
+    "Then, toward nightfall, he heard the Mother's voice again as she sat down near the window to sing and rock her baby to sleep."
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [],
+   "words": 107,
+   "passages": [
+    "The sweet smell of the honey soon brought a large number of Flies buzzing around."
    ]
   },
   {
@@ -699,6 +1642,14 @@
      "from": 111,
      "from_label": "Chapter 111"
     }
+   ],
+   "words": 182,
+   "passages": [
+    "But after the wedding, when the Kite flew away to find something to eat for his bride, all he had when he returned, was a tiny Mouse."
+   ],
+   "mentions": [
+    "Oak",
+    "Town Mouse"
    ]
   },
   {
@@ -712,6 +1663,13 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 147,
+   "passages": [
+    "The Sheep knew him for a very swift runner, who could easily take himself out of reach, were he so inclined."
+   ],
+   "mentions": [
+    "Sheep"
    ]
   },
   {
@@ -725,6 +1683,43 @@
      "from": 113,
      "from_label": "Chapter 113"
     }
+   ],
+   "words": 451,
+   "passages": [
+    "At last the Lion decided to call a council."
+   ],
+   "mentions": [
+    "Ass",
+    "Bear",
+    "Lion",
+    "Master Fox"
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 205,
+   "passages": [
+    "The Shepherd suspected a Wolf of the deed and so set out toward a rocky region among the hills, where there were caves infested by Wolves."
+   ],
+   "mentions": [
+    "Bull",
+    "Jupiter",
+    "Lion",
+    "Sheep"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 149,
+   "passages": [
+    "But the greedy Dog thought he saw a real Dog carrying a bone much bigger than his own."
+   ],
+   "mentions": [
+    "House Dog"
    ]
   },
   {
@@ -738,6 +1733,10 @@
      "from": 116,
      "from_label": "Chapter 116"
     }
+   ],
+   "words": 211,
+   "passages": [
+    "The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed."
    ]
   },
   {
@@ -758,6 +1757,10 @@
      "from": 117,
      "from_label": "Chapter 117"
     }
+   ],
+   "words": 317,
+   "passages": [
+    "So they brought the case before the Hornet, justice of the peace in that part of the woods."
    ]
   },
   {
@@ -771,6 +1774,52 @@
      "from": 118,
      "from_label": "Chapter 118"
     }
+   ],
+   "words": 316,
+   "passages": [
+    "Then one day, when the ripe golden grain waved in the breeze, the Farmer and his son came into the field."
+   ],
+   "mentions": [
+    "Farmer"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 346,
+   "passages": [
+    "At last the Mice kept so closely to their dens, that the Cat saw he would have to use his wits well to catch one."
+   ],
+   "mentions": [
+    "Mice",
+    "Mr. Rat",
+    "Town Mouse"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 291,
+   "passages": [
+    "So she opened her beak wide to utter her loudest caw, and down fell the cheese straight into the Fox's open mouth."
+   ],
+   "mentions": [
+    "Birds",
+    "Master Fox"
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [],
+   "words": 176,
+   "passages": [
+    "The owner of the Ass went with the Traveler, walking beside him to drive the Ass and point out the way."
+   ],
+   "mentions": [
+    "Ass"
    ]
   },
   {
@@ -784,6 +1833,23 @@
      "from": 122,
      "from_label": "Chapter 122"
     }
+   ],
+   "words": 440,
+   "passages": [
+    "The Miller did not like to be laughed at, so he told his son to climb up and ride."
+   ],
+   "mentions": [
+    "Ass",
+    "Boy"
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 114,
+   "passages": [
+    "Soon after, the Ant saw a man getting ready to kill the Dove with a stone."
    ]
   },
   {
@@ -804,6 +1870,10 @@
      "from": 124,
      "from_label": "Chapter 124"
     }
+   ],
+   "words": 190,
+   "passages": [
+    "But one cold winter evening, as they were walking homeward, the Satyr saw the Man blow on his fingers."
    ]
   },
   {
@@ -817,6 +1887,14 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 212,
+   "passages": [
+    "\"Take good care of the house, my son,\" she said to the Kid, as she carefully latched the door."
+   ],
+   "mentions": [
+    "Goat",
+    "Master Wolf"
    ]
   },
   {
@@ -830,6 +1908,10 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 83,
+   "passages": [
+    "Your black stiff quills are not worth having."
    ]
   },
   {
@@ -843,6 +1925,40 @@
      "from": 127,
      "from_label": "Chapter 127"
     }
+   ],
+   "words": 105,
+   "passages": [
+    "As you can imagine, there was quite a laugh when the Animals saw the ugly flat-nosed, hairless, pop-eyed little creature."
+   ],
+   "mentions": [
+    "Animals",
+    "Jupiter"
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [],
+   "words": 177,
+   "passages": [
+    "The Fox was well satisfied, but the Lion flew into a great rage over it, and with one stroke of his huge paw, he added the Ass to the pile of slain."
+   ],
+   "mentions": [
+    "Ass",
+    "Lion"
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 191,
+   "passages": [
+    "One day the Wolf ran down a Stag and immediately called his comrades to divide the spoil."
+   ],
+   "mentions": [
+    "Lion",
+    "Stag"
    ]
   },
   {
@@ -856,6 +1972,10 @@
      "from": 130,
      "from_label": "Chapter 130"
     }
+   ],
+   "words": 103,
+   "passages": [
+    "Mother Mole saw she would have to get such conceit out of his head."
    ]
   },
   {
@@ -869,6 +1989,10 @@
      "from": 66,
      "from_label": "Chapter 66"
     }
+   ],
+   "words": 230,
+   "passages": [
+    "\"Very well,\" growled the North Wind, and at once sent a cold, howling blast against the Traveler."
    ]
   },
   {
@@ -882,6 +2006,14 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 199,
+   "passages": [
+    "Even the Hare, who, as you know, has no horns and so had nothing to fear, passed a very restless night, dreaming awful dreams about the fearful Lion."
+   ],
+   "mentions": [
+    "Goat",
+    "Lion"
    ]
   },
   {
@@ -895,6 +2027,13 @@
      "from": 114,
      "from_label": "Chapter 114"
     }
+   ],
+   "words": 119,
+   "passages": [
+    "But now the Wolves thought of a plan to trick the Sheep."
+   ],
+   "mentions": [
+    "Sheep"
    ]
   },
   {
@@ -908,6 +2047,27 @@
      "from": 134,
      "from_label": "Chapter 134"
     }
+   ],
+   "words": 165,
+   "passages": [
+    "He knew the Fox could not get at him, so he went a little closer to get a good look at his enemy."
+   ],
+   "mentions": [
+    "Cock",
+    "Farmer"
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [],
+   "words": 159,
+   "passages": [
+    "A Fox, who ran with the rest, stopped short as soon as he heard the voice."
+   ],
+   "mentions": [
+    "Ass",
+    "Lion"
    ]
   }
  ]

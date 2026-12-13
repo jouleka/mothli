@@ -1,7 +1,7 @@
 {
  "slug": "sir-gawayne-and-the-green-knight",
  "rank": 251,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 14568,
  "title": "Sir Gawayne and the Green Knight: An Alliterative Romance-Poem (c. 1360 A.D.)",
  "author": "",
@@ -13,7 +13,7 @@
  ],
  "minutes": 176,
  "short": "Sir Gawayne and the Green Knight",
- "chapters": 206,
+ "chapters": 100,
  "cover": true,
  "authors": [],
  "subjects": [
@@ -32,6 +32,24 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 402,
+   "passages": [
+    "Of all Britain's kings Arthur was the noblest."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 251,
+   "passages": [
+    "Hit were 1 now gret nye to neue n So hardy a here o n hille. 1 MS. werere."
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter 3",
    "people": [
@@ -42,6 +60,100 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 278,
+   "passages": [
+    "Þe best burne ay abof, as hit best semed; Queen Guenever appears gaily dressed."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 261,
+   "passages": [
+    "Much mirthe he mas w i t h alle. 1 Of of, in MS."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 261,
+   "passages": [
+    "…The king talks with his knights.…"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "…There was no want of anything. Now wyl I of hor seruise say yow no more, For vch wyȝe may wel wit…"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 316,
+   "passages": [
+    "Heme wel haled, hose of þat same grene, His spurs were of bright gold."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 283,
+   "passages": [
+    "Fayre fannand fax vmbe-foldes his schulderes; His great beard, like a bush, hung on his breast."
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 377,
+   "passages": [
+    "Quo walt þer most renou n . 1 looks like graco n s in MS ."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 212,
+   "passages": [
+    "Al studied þat þ er stod, & stalked hy m nerre, Never before had they seen such a sight as this."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 365,
+   "passages": [
+    "Arthur assures him that he shall not fail to find an opponent worthy of him."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "…seek no fight,\" says the knight. \"Nay, frayst I no fy3t, i n fayth I þe telle, \"'Here are only beardless children.'…"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 288,
+   "passages": [
+    "Forsooth the renown of the Round Table is overturned 'with a word of one man's speech."
    ]
   },
   {
@@ -57,6 +169,22 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 249,
+   "passages": [
+    "Herre þen ani in þe ho us by þe hede & more; The knight, stroking his beard, awaits the blow, and with a \"dry countenance\" draws down his coat."
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 291,
+   "passages": [
+    "Ne bett er bodyes on bent, þer baret is rered; Although the weakest, he is quite ready to meet the Green Knight."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   },
   {
@@ -70,6 +198,13 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 307,
+   "passages": [
+    "Sir Gawayne tells him his name, and declares that he is willing to give and receive a blow."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   },
   {
@@ -83,6 +218,637 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 407,
+   "passages": [
+    "As þ o u deles me to day, bifore þis douþe ryche."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 356,
+   "passages": [
+    "Þat þe bit of þe brou n stel bot on þe grou n de."
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 324,
+   "passages": [
+    "…For þe hede in his honde he halde3 vp euen, The head lifts up its eyelids, To-ward þe derrest on þe dece…"
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 300,
+   "passages": [
+    "Now beware, Sir Gawayne, lest thou fail to seek the adventure that thou hast taken in hand."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 302,
+   "passages": [
+    "This marvel serves to keep up a brisk conversation in Court."
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 232,
+   "passages": [
+    "Wela-wy n ne is þe wort þat woxes þer-oute."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 377,
+   "passages": [
+    "…On All-hallows day Arthur makes a feast for his…"
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "Þat tyde; Over all this is placed the coat armour."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 344,
+   "passages": [
+    "As mony burde þer aboute had be n seue n wynt er i n tou n e; The circle around the helmet was decked with diamonds."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "He ber i n schelde & cote, a knight the truest of speech and the fairest of form."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 365,
+   "passages": [
+    "Where-eu er þe gomen bygan, or glod to an ende. therefore was the endless knot fastened on his shield."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 282,
+   "passages": [
+    "Þat þ o u, leude, schal be lost, þat art of lyf noble!"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 299,
+   "passages": [
+    "Now rides the knight through the realms of England."
+   ],
+   "mentions": [
+    "Green Knight"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 364,
+   "passages": [
+    "Thus in peril he travels till Christmas-eve."
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 273,
+   "passages": [
+    "…On the morn Sir Gawayne finds himself in a deep…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 258,
+   "passages": [
+    "Of mony borelych bole, aboute bi þe diches; the comeliest castle that knight ever owned."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 278,
+   "passages": [
+    "He thinks it fair enough if he might only come within the cloister."
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 429,
+   "passages": [
+    "For to bry n g þis burne 3 wyth blys i n -to halle; Many a one hastens to take his helmet and sword."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 428,
+   "passages": [
+    "The lord leads Gawayne to a chamber, and assigns him a page to wait upon him."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 351,
+   "passages": [
+    "…A chair is placed for Sir Gawayne before the…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 339,
+   "passages": [
+    "Wich spede is i n speche, vnspurd may we lerne, for we have amongst us the 'father of nurture."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 528,
+   "passages": [
+    "His wife, accompanied by her maids, leaves her seat."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 333,
+   "passages": [
+    "Þay tan hy m bytwene hem, wyth talky n g hy m leden To chamber all go, To chambre, to chemné, & chefly þay asken where spices and wine are served."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 302,
+   "passages": [
+    "Þe lorde lufly her by lent, as I trowe; Gawayne sits by the wife of his host."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 337,
+   "passages": [
+    "He endeavours to keep the knight at his court."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 470,
+   "passages": [
+    "He desires to know what had driven Sir Gawayne from Arthur's court before the end of the Christmas holidays."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "…Þe n ne wat3 Gawan ful glad, & gomenly he la3ed,—…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [],
+   "words": 246,
+   "passages": [
+    "…\"Whatsoever,\" says the host, \"I win in the wood shall be yours, \"3et firre,\" q uod þe freke, \"a forwarde we make;…"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "Then the hounds are called out and coupled."
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 365,
+   "passages": [
+    "Þ a t þ er schulde no mon mene 1 to þe male dere. but the hinds and does are driven back to the shades."
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 360,
+   "passages": [
+    "…All this time Gawayne lies a-bed. Þ us layke3 þis lorde by lynde wode3 eue3, & G. þe god mon, i n…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 501,
+   "passages": [
+    "Now ar 3e tan astyt, bot t r ue v us may schape, I shall bind you in your bed, of that be ye sure."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 287,
+   "passages": [
+    "…\"In god fayth,\" q uod Gawayn, \"gay n hit me þynkke3, \"I am unworthy,\" says Sir Gawayne, \"to reach to such reverence…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 371,
+   "passages": [
+    "Gawayne tells her that he prefers her conversation before that of all others."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 403,
+   "passages": [
+    "Much solace set þay same. 1 fere (?). 2 fo, in MS. 3 Was (?"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 471,
+   "passages": [
+    "Syþe n þay slyt þe slot, sesed þe erber, They afterwards rip the four limbs and rend off the hide."
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 217,
+   "passages": [
+    "Þe lord is comen þ er -tylle, Gawayne goes out to meet his host."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 445,
+   "passages": [
+    "Wyth dayntes nwe i n -nowe. 1 And = an. 2 ho, in MS. 3 your (?)."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 242,
+   "passages": [
+    "And syþen by þe chymné i n chamber þay seten."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 407,
+   "passages": [
+    "…The hunters cheer on the hounds, Sone þay calle of a quest i n aker syde, Þe hu n t re-hayted þe…"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "Whyle oure luflych lede lys i n his bedde, All this time Gawayne lies a-bed."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 442,
+   "passages": [
+    "Of druryes greme & g ra ce. 1 sayde (?). 2 de vaye, in MS."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 351,
+   "passages": [
+    "Oþ er elles 3e demen me to dille, yo ur dalyau n ce to herken?"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 302,
+   "passages": [
+    "Hit were a fole fele-folde, my fre, by my trawþe."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 333,
+   "passages": [
+    "Gawayne rises, hears mass, and then dines."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "Set sadly þe scharp i n þe slot euen, wounds him in the pit of the stomach."
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 292,
+   "passages": [
+    "One wise in woodcraft begins to unlace the boar."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 326,
+   "passages": [
+    "…The lord of the land is well pleased when he sees Sir Gawayne, Þe lorde ful lowde w i t h lote,…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 250,
+   "passages": [
+    "Such semblau n t to þat segge semly ho made, who does all she can to please her companion."
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 282,
+   "passages": [
+    "…There they drank and discoursed.…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 437,
+   "passages": [
+    "After mass, a morsel he take with his men."
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 426,
+   "passages": [
+    "On þis man er bi þe mou n tes, quyle myd, ou er , vnder, Meanwhile the knight at home soundly sleeps within his comely curtains."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 229,
+   "passages": [
+    "The knight was then dreaming of his forthcoming adventure at the Green Chapel."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 266,
+   "passages": [
+    "For þat prynce of pris de-presed hy m so þikke."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 341,
+   "passages": [
+    "Þe leuest þi n g for þy luf, þat I in londe welde, Gawayne tells her that she is worthy of a better gift than he can bestow."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 369,
+   "passages": [
+    "To acheue to þe chau n ce þat he hade chosen þere."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   },
   {
@@ -96,6 +862,34 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 342,
+   "passages": [
+    "When he acheued to þe chapel, his chek forto fech; The lady presses him to accept the lace."
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 305,
+   "passages": [
+    "Rises, & riches hy m i n araye noble, and conceals the love-lace about his person."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 384,
+   "passages": [
+    "The lord takes him out of the hound's mouth."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   },
   {
@@ -109,6 +903,282 @@
      "from": 76,
      "from_label": "Chapter 76"
     }
+   ],
+   "words": 391,
+   "passages": [
+    "…The hunters then hasten home. & þe n ne þay helden to home, for hit wat3 nie3 ny3t, Strakande ful stoutly i…"
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 354,
+   "passages": [
+    "…With much mirth and minstrelsy they made merry,…"
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "…kissing them sorrowfully.…"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 331,
+   "passages": [
+    "Wypped ful wel & wlonk; The knight then calls for his steed."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "…While he clothed himself in his rich weeds, Whyle þe wlonkest wedes he warp on hy m -seluen; His cote, wyth be…"
+   ],
+   "mentions": [
+    "Bot"
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [],
+   "words": 283,
+   "passages": [
+    "…The n ne wat3 Gryngolet grayþe, þat gret wat3 & huge,…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 244,
+   "passages": [
+    "…The gates are soon opened. The brygge wat3 brayde dou n , & þe brode 3ate3 Vnbarred, & born open, vpon boþe…"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 374,
+   "passages": [
+    "Þe place þat 3e prece to, ful perelo us is halden; The lord of that 'waste' is stiff and stern."
+   ],
+   "mentions": [
+    "Bot"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 324,
+   "passages": [
+    "Wherefore, good Sir Gawayne, let this man alone."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 307,
+   "passages": [
+    "…\"Mary!\" quoth the other, \"since it pleases thee…"
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 404,
+   "passages": [
+    "…Then he pursues his journey,…"
+   ],
+   "mentions": [
+    "Bot"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 310,
+   "passages": [
+    "As one vpon a gryndelston hade grou n den a syþe; It whirred like a mill-stream."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 355,
+   "passages": [
+    "He hears a voice commanding him to abide where he is."
+   ],
+   "mentions": [
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 294,
+   "passages": [
+    "For drede he wolde not dare. 1 welcon, in MS. 2 t ru ee in MS. 3 MS. þy þy."
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 375,
+   "passages": [
+    "Then the man in green seizes his grim tool."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 356,
+   "passages": [
+    "Then the Green Knight makes ready to strike."
+   ],
+   "mentions": [
+    "Bot",
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 290,
+   "passages": [
+    "Þat þe schene blod ov er his schulderes schot to þe erþe."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 401,
+   "passages": [
+    "Al þe gayne þow me gef, as god mon shulde; Another I aimed at thee because thou kissedst my wife."
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 394,
+   "passages": [
+    "So agreued for greme he gryed w i t h -i n ne, Gawayne stands confounded."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "Amo n g prynces of prys, & þis a pure token as a token of thy adventure at the Green Chapel."
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 309,
+   "passages": [
+    "With 2 wy m men þat þay vsed, Though I be now beguiled, methinks I should be excused."
+   ],
+   "mentions": [
+    "Bot",
+    "Sir Gawayne"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 349,
+   "passages": [
+    "Þer-fore hit is hir name; She can tame even the haughtiest."
+   ],
+   "mentions": [
+    "Bot",
+    "Green Knight"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 296,
+   "passages": [
+    "As any gome vnder God, for þy grete trauþe."
+   ],
+   "mentions": [
+    "Green Knight",
+    "Sir Gawayne"
    ]
   },
   {
@@ -117,13 +1187,18 @@
    "people": [
     {
      "name": "King Arthur",
-     "also": [
-      "Arthur"
-     ],
-     "line": "Of all Britain's kings Arthur was the noblest.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "also": [],
+     "line": "Loken vnder his lyfte arme, þe lace, w i t h a knot, in token of his fault. 2488 I n tokeny n g he wat3 tane i n tech of a faute; Thus he comes to the Court of King Arthur. & þ us he co m mes to þe co u rt, kny3t al i n sou n de.",
+     "from": 99,
+     "from_label": "Chapter 99"
     }
+   ],
+   "words": 370,
+   "passages": [
+    "Þe nirt i n þe nek he naked hem schewed, He showed them the cut in his neck."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   },
   {
@@ -137,52 +1212,15 @@
      "from": 100,
      "from_label": "Chapter 100"
     }
-   ]
-  },
-  {
-   "chapter": 105,
-   "label": "Chapter 105",
-   "people": [
-    {
-     "name": "Mary",
-     "also": [],
-     "line": "To Mary made his mone.",
-     "from": 30,
-     "from_label": "Chapter 30"
-    },
-    {
-     "name": "Merlin",
-     "also": [],
-     "line": "Much has she learnt of Merlin, who knows all your knights at home.",
-     "from": 105,
-     "from_label": "Chapter 105"
-    }
-   ]
-  },
-  {
-   "chapter": 137,
-   "label": "Chapter 137",
-   "people": [
-    {
-     "name": "Blessing",
-     "also": [],
-     "line": "He rode i n his prayere, 760 & cryed for his mysdede, Blessing himself, he says, \"Cross of Christ, speed me!",
-     "from": 31,
-     "from_label": "Chapter 31"
-    }
-   ]
-  },
-  {
-   "chapter": 206,
-   "label": "Chapter 206",
-   "people": [
-    {
-     "name": "Lancaster",
-     "also": [],
-     "line": "The gorger or wimple is stated first to have appeared in Edward the First's reign, and an example is found on the monument of Aveline, Countess of Lancaster, who died in 1269.",
-     "from": 100,
-     "from_label": "Chapter 100"
-    }
+   ],
+   "words": 1820,
+   "passages": [
+    "Camalot , in Malory's \"Morte Arthure,\" is said to be the same as Winchester.",
+    "Madden leaves the word nayted unexplained in his Glossary to \"Syr Gawayne.\"",
+    "Sometimes the Christmas festivities were prolonged to New Year's Day (Sir F."
+   ],
+   "mentions": [
+    "Sir Gawayne"
    ]
   }
  ]

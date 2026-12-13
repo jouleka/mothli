@@ -1,7 +1,7 @@
 {
  "slug": "linnet",
  "rank": 231,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 48296,
  "title": "Linnet: A Romance",
  "author": "Grant Allen",
@@ -60,6 +60,12 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3360,
+   "passages": [
+    "Next morning early, aroused by the cloister bell, Will Deverill rose, and looked out of his window.",
+    "“What’s she doing up here alone?” he asked at last, turning curiously to Will, as the girl still smiled at him.",
+    "This was Arcadian simplicity, he felt, with quite too much of the bloom off."
    ]
   },
   {
@@ -73,6 +79,16 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2507,
+   "passages": [
+    "“My father was a guide,” the girl answered, slowly, making a pause at each word, and picking her way with difficulty through the insidious pit-falls of British pronunciation.",
+    "My right name is called in German, Lina; but the gentleman, says he, that I sing like a bird.",
+    "“Why not?” she said, brightly, in German, with no little suppressed merriment at his astonished face."
+   ],
+   "mentions": [
+    "Deverill",
+    "Herr Hausberger"
    ]
   },
   {
@@ -88,6 +104,34 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2175,
+   "passages": [
+    "In the evening, while they dined, the landlord came in to see how they fared, and wish them good appetite: ’tis the custom with distinguished guests in the Tyrol.",
+    "It was a way of Florian’s to be bland when he saw he was getting the worst of an argument.",
+    "“Sing to the gentlemen,” Andreas Hausberger said, calmly, in a tone of command."
+   ],
+   "mentions": [
+    "Deverill",
+    "Herr Hausberger",
+    "Linnet"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2997,
+   "passages": [
+    "It was a well-known rarity; all botanists who came to the Zillerthal, he said, were sure to go in search of it.",
+    "Florian gazed at her curiously; Will stood by expectant, in a reverent and mutely sympathetic attitude.",
+    "But Linnet, unabashed, answered him back once or twice in the same uncouth dialect."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Herr Hausberger",
+    "Linnet"
    ]
   },
   {
@@ -110,6 +154,17 @@
      "from": 5,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2846,
+   "passages": [
+    "Every Tyrolese is, or has been, or wishes to be thought, a mountain hunter.",
+    "As he turned to impart his conjecture to Florian, Linnet caught his eye mutely from a corner by the mantelpiece.",
+    "He had never before seen them so untrammelled in their play; he stood here face to face with Homeric simplicity."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Linnet"
    ]
   },
   {
@@ -123,6 +178,19 @@
      "from": 6,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2245,
+   "passages": [
+    "“Oh, no; I do not mean that,” Linnet answered in haste, laying her hand on her bosom.",
+    "The girl was so beautiful, so simple-hearted, so young, and Heaven only knew to what point of success that voice might lead her.",
+    "But what would the Herr Vicar say if he heard me talking like this with the foreign gentlefolk?"
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Deverill",
+    "Herr Vicar",
+    "Linnet"
    ]
   },
   {
@@ -143,6 +211,17 @@
      "from": 7,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2511,
+   "passages": [
+    "But in this particular case he felt he had a positive Duty to perform.",
+    "“Not one other night,” Florian answered, severely.",
+    "But he thought all the more on Florian’s counsel."
+   ],
+   "mentions": [
+    "Deverill",
+    "Herr Hausberger",
+    "Linnet"
    ]
   },
   {
@@ -184,6 +263,17 @@
      "from": 8,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3295,
+   "passages": [
+    "And next morning, indeed, saw them safe at Innsbruck. ’Twas a pull to get away; Will frankly admitted to his own soul he felt it so.",
+    "The drawing-room door opened, and through its portal a Vision of Beauty in an evening dress floated, Hellenic goddess-wise, into the salle-à-manger .",
+    "They were the only three places a self-respecting American could admit she came from without shipwreck of her dignity."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Linnet"
    ]
   },
   {
@@ -220,6 +310,19 @@
      "from": 9,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2768,
+   "passages": [
+    "Florian had said at St Valentin that Will needed change of air, change of scene, change of company.",
+    "“I gave her nothing before I came away,” he said, turning to Florian, and only indicating by that very indefinite pronoun, the intended recipient of his beautiful gift.",
+    "“Well, of course she is,” Miss Beard answered, with a sharp little snap, as though every one knew that."
+   ],
+   "mentions": [
+    "Beauty",
+    "Deverill",
+    "Linnet",
+    "Mrs Palmer",
+    "Vision"
    ]
   },
   {
@@ -240,6 +343,23 @@
      "from": 10,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2996,
+   "passages": [
+    "Three days after Will Deverill’s departure from St Valentin, he called up Linnet to his office suddenly.",
+    "And in England, she thought to herself once or twice with a little thrill, who could tell but peradventure she might meet . . .",
+    "“But I can’t call you so,” Mrs Palmer answered, recovering herself, with a merry little laugh."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Beauty",
+    "Cousin Fridolin",
+    "Deverill",
+    "Gwyn",
+    "Linnet",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Vision"
    ]
   },
   {
@@ -284,6 +404,20 @@
      "from": 11,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3171,
+   "passages": [
+    "And the blessed Madonna, in Britannia metal, on an oval pendant, gave her courage for the trial.",
+    "Florian in return opened his eyes very wide, leaned back in his seat with a sudden smile of recognition, and stared hard at Will, with a certain amused indulgence.",
+    "Her hearers would gladly have made it six; but Andreas Hausberger knew his trade, and stuck firm to his programme."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Herr Florian",
+    "Linnet",
+    "Mr Palmer",
+    "Mrs Palmer"
    ]
   },
   {
@@ -311,6 +445,59 @@
      "from": 12,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2751,
+   "passages": [
+    "I’ve said so to Rue, and Rue fully agrees with me.",
+    "She took it for granted the end must be either Linnet’s ruin or Linnet’s desertion.",
+    "Meran was the prettiest place in South Tyrol, she said; the pleasantest climate for the autumn months, the loveliest scenery."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Linnet"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2445,
+   "passages": [
+    "Franz Lindner asked dubiously, much crestfallen at his own comparative failure with the public of Innsbruck.",
+    "One of the smaller hotels, bien entendu , for Andreas knew well the money value of mere gossip as a means of advertisement.",
+    "Hot in the face, and ill at ease, Linnet walked round the room in a maze of confusion, with her little silver salver."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Engländer",
+    "Franz Lindner",
+    "Linnet",
+    "Meran",
+    "Philippina",
+    "Rue"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3539,
+   "passages": [
+    "They rose by slow degrees till they reached the long hog’s back which separated the wild Passer glen from the wider and more luxuriant Adige valley.",
+    "The only thing left for a wise man like me⁠—⁠is just to walk on in front and take a German lesson from Fräulein Philippina.",
+    "“You can see why the counts who lived here spread their power and their name by slow degrees over the whole of this country,” Will said, as they gazed down on it."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Engländer",
+    "Herr Florian",
+    "Linnet",
+    "Meran",
+    "Philippina",
+    "Rue"
    ]
   },
   {
@@ -324,6 +511,47 @@
      "from": 15,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3285,
+   "passages": [
+    "So, day after day, during the next few weeks, Will went up on the hills to walk and talk with Linnet.",
+    "He was a poet, Herr Will, in his own tongue and land; she knew now what that meant⁠—⁠he could make up such lovely things as he read from the book to her.",
+    "But since he came to Meran he had learned some new ways: such were not, he now knew, the manners of civilisation."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Engländer",
+    "Franz Lindner",
+    "Herr Florian",
+    "Herr Vicar",
+    "Linnet",
+    "Meran",
+    "Mr Palmer",
+    "Philippina",
+    "Rue"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2528,
+   "passages": [
+    "Will Deverill was dangerous; he saw so much at a glance; and all the more dangerous in that he made his advances to the girl clandestinely.",
+    "Meanwhile, he pushed on all the legal formalities for marrying Linnet himself, as soon as he thought it well to disclose his matured plans to her.",
+    "Yet he wasn’t the least surprised when Linnet, growing pale, and with quivering lips, hid her face in her hands at last and began to cry bitterly."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Engländer",
+    "Franz Lindner",
+    "Herr Vicar",
+    "Linnet",
+    "Meran",
+    "Philippina",
+    "Rue"
    ]
   },
   {
@@ -337,6 +565,20 @@
      "from": 17,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2677,
+   "passages": [
+    "For a minute or two, Linnet was so utterly taken aback at this unexpected portent that she hardly knew how to comport herself under such novel circumstances.",
+    "He poured out upon her trembling head all the thunders of the Church against unholy love, or, what came to the same thing, against an uncatholic union.",
+    "“Will you come back to St Valentin to-morrow?” he asked, with two uplifted fingers poised half-doubtful in air, as if waiting to bless her."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Engländer",
+    "Franz Lindner",
+    "Herr Vicar",
+    "Linnet",
+    "Meran"
    ]
   },
   {
@@ -350,6 +592,19 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2443,
+   "passages": [
+    "In spite of the lateness of the season, and Will’s preoccupation, that visit to the Dolomites turned out a complete success.",
+    "He acknowledged he was going just where Florian had said he would go.",
+    "That’s how it’ll be with you, my dear fellow: you’ll go back to Meran and, by Jingo, to-morrow, you’ll go straight up the hill, and ask the cow-girl to marry you."
+   ],
+   "mentions": [
+    "Deverill",
+    "Linnet",
+    "Meran",
+    "Mrs Grundy",
+    "Rue"
    ]
   },
   {
@@ -370,6 +625,22 @@
      "from": 7,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2406,
+   "passages": [
+    "He couldn’t feel reassured till he stood once more face to face with Linnet.",
+    "“He gave me the slip on Wednesday morning,” he answered, with a resounding German oath.",
+    "“He didn’t exactly force her,” Franz answered, tilting his hat still more angrily on one side of his head."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Deverill",
+    "Franz Lindner",
+    "Herr Vicar",
+    "Linnet",
+    "Meran",
+    "Philippina"
    ]
   },
   {
@@ -397,6 +668,22 @@
      "from": 20,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3004,
+   "passages": [
+    "He knew himself too well, he knew Linnet too well, too, to cheat himself with false ideas of mere friendship in future.",
+    "Old Miss Beard, indeed, when she arrived at the Langham Hotel early in May, and found Rue in quiet possession of the Very Best Houses, was positively scandalised.",
+    "In other words, if it turned out well, he stood to win all; while if it turned out ill, it was Rue who stood to lose whatever was lost upon it."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Englishman",
+    "Linnet",
+    "Miss Beard",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
    ]
   },
   {
@@ -468,6 +755,79 @@
      "from": 21,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3805,
+   "passages": [
+    "Rue gave an At Home one night early in March, to which Florian and Will Deverill were invited.",
+    "Then, by the Seer’s direction, they folded the slips in two and placed them in their envelopes, each bearing outside the name of the person who wrote it.",
+    "The Seer stood still for a second, and fronted him."
+   ],
+   "mentions": [
+    "Deverill",
+    "Englishman",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2879,
+   "passages": [
+    "He knew he was detected; but he wasn’t going to give up the game so soon, without seeing how much Florian really understood of his secret and his methods.",
+    "But mind you”⁠—⁠and he looked very wise and cunning⁠—⁠“I didn’t pass my finger over the cards at Mrs Palmer’s.",
+    "The Seer stretched out his legs with a self-satisfied smirk, and took a pull at his whiskey."
+   ],
+   "mentions": [
+    "Colorado Seer",
+    "Joaquin Holmes",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Sir Henry"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1947,
+   "passages": [
+    "She said as much to Rue, while Will, trembling with excitement from head to foot, slipped off to make his expected bow before the curtain.",
+    "Rue more than half-suspected that obvious explanation⁠—⁠for Honeysuckle was Linnet⁠—⁠and the thought disquieted her.",
+    "After supper, Will Deverill and the Sartorises went home in a party."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Deverill",
+    "Joaquin Holmes",
+    "Linnet",
+    "Maud",
+    "Meran",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2295,
+   "passages": [
+    "Thus, during the next few years, as things turned out, Will’s position and prospects improved very rapidly.",
+    "In spite of Linnet, I’d have asked you long ago to be my wife⁠—⁠if I hadn’t respected and admired you so deeply.",
+    "With her fingers on the handle, Rue paused, and looked round again."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Linnet",
+    "Mr Blades",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
    ]
   },
   {
@@ -502,6 +862,21 @@
      "from": 25,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2605,
+   "passages": [
+    "In his Tyrolese costume, with his rifle in his hand, and his cartridges at his side, Franz Lindner had looked and moved of yore a typical Alpine jäger .",
+    "You mustn’t sink much of what a young man did in ze days before he knew how Society is managed.",
+    "Franz stalked along Piccadilly, and strode airily into the Criterion like one who knew his way well about the London restaurants."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Englishman",
+    "Franz Lindner",
+    "Linnet",
+    "Meran",
+    "Robbler"
    ]
   },
   {
@@ -550,6 +925,23 @@
      "from": 26,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2494,
+   "passages": [
+    "Florian Wood went about, indeed, boasting in clubs and drawing-rooms that ’twas he who had discovered and brought out Will Deverill.",
+    "Will asked with languid interest, for he had no great faith in the Seer’s musical ear and critical acumen.",
+    "And he turned, self-applausive of his own cleverness, to Rue, who sat beside him."
+   ],
+   "mentions": [
+    "Colorado Seer",
+    "Deverill",
+    "Joaquin Holmes",
+    "Linnet",
+    "Maud",
+    "Mr Florian",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
    ]
   },
   {
@@ -563,6 +955,22 @@
      "from": 7,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3095,
+   "passages": [
+    "So Linnet went her way, undeterred by her husband, and educated herself in general culture at the same time that she received her strict musical training.",
+    "As spring returned, they went northward through Lombardy and the Brenner once more on their way to Munich.",
+    "Not in deed alone, but in thought and in word, as Our Dear Frau knew, she strove hard to be faithful."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Englishman",
+    "Herr Florian",
+    "Linnet",
+    "Meran",
+    "Nature",
+    "Romeo"
    ]
   },
   {
@@ -576,6 +984,54 @@
      "from": 28,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2533,
+   "passages": [
+    "Surely she had much to be grateful for that night; surely the Blessed Madonna in heaven above had stood by her well through that trying ordeal!",
+    "Mrs Palmer⁠—⁠the lady we met at Innsbruck, you know⁠—⁠wants to see you in her box.",
+    "Rue sent Florian down with a message to ask their friend the manager not to turn his gas off while the party remained there."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Deverill",
+    "Franz Lindner",
+    "Frau Hausberger",
+    "Herr Hausberger",
+    "Herr Vicar",
+    "Innsbruck",
+    "Joaquin Holmes",
+    "Linnet",
+    "Maud",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue",
+    "Signor Francesco"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 2798,
+   "passages": [
+    "As he gazed and paused, all that Franz had said to him at the Criterion bar a year before recurred to his mind vividly.",
+    "Franz Lindner’s blood boiled; dazed and startled as he was, more than ever now he felt in his heart of how great a prize Andreas Hausberger had defrauded him.",
+    "You saved his life; and when I looked at yourself, and Linnet standing by, I thought at the time what a bad turn you had done⁠——” “For her ?"
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Franz Lindner",
+    "Herr Hausberger",
+    "Innsbruck",
+    "Linnet",
+    "Meran",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Robbler",
+    "Rue",
+    "Tyroler"
    ]
   },
   {
@@ -603,6 +1059,40 @@
      "from": 30,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2749,
+   "passages": [
+    "Every day, the prima donna drove out in the Park, and then walked for exercise a full hour in Kensington Gardens.",
+    "When we saw Linnet first in the Tyrol, long ago, why, the girl was a cow-girl; a cow-girl she was, and a cow-girl I called her.",
+    "But she thought involuntarily of how kind Will had been, and how nicely he had spoken to her."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Linnet",
+    "Mr Florian"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2877,
+   "passages": [
+    "They saw but little of one another, to be sure, and that little by chance; though Andreas Hausberger, at least, made no effort to keep them apart.",
+    "The little oval Madonna, which kept its place still round her neck amid all her new magnificence, felt another hard grip on its sorely tried margin.",
+    "“I might think about it,” Will answered, after a brief pause, half-alarmed at her eagerness."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Engländer",
+    "Franz Lindner",
+    "Frau Hausberger",
+    "Herr Hausberger",
+    "Herr Vicar",
+    "Linnet",
+    "Madonna"
    ]
   },
   {
@@ -623,6 +1113,40 @@
      "from": 32,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2677,
+   "passages": [
+    "He knew Linnet was still very fond of Will Deverill⁠—⁠and, being a practical man, he was perfectly ready to make capital out of her fondness.",
+    "Linnet had studied her part, indeed, in Paris beforehand, till she knew every line, every word, every note of it.",
+    "However, for the moment, and for Linnet’s sake, he said nothing against it."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Frau Hausberger",
+    "Linnet",
+    "Meran",
+    "Philippina"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2490,
+   "passages": [
+    "He knew now he had done wrong; he ought to have stabbed Andreas Hausberger, then and there, as he intended.",
+    "At the Circus, he met a friend, an English betting man, who was a constant patron of the London Pavilion.",
+    "Franz inquired, eagerly; for a Plan was rising up in indefinite outline before his mind’s eye as they stood there."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Briton",
+    "Deverill",
+    "Franz Lindner",
+    "Linnet",
+    "Robbler",
+    "Signor Francesco"
    ]
   },
   {
@@ -652,6 +1176,23 @@
      "from": 34,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2814,
+   "passages": [
+    "It was the singer, not the woman, Andreas guarded so close⁠—⁠the singer herself, and the money she brought him.",
+    "What was odder still, the good-looking American on his side returned the feeling with interest.",
+    "Two or three weeks passed away in this undecided fashion, and still Florian called almost daily, and still the Archbishop hummed and hawed and shilly-shallied."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Deverill",
+    "Englishman",
+    "Franz Lindner",
+    "Linnet",
+    "Meran",
+    "Philippina",
+    "Rue"
    ]
   },
   {
@@ -679,6 +1220,21 @@
      "from": 35,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2383,
+   "passages": [
+    "Just six weeks later, Will Deverill had called round one afternoon at Florian’s rooms in Grosvenor Gardens.",
+    "They drove off together in a cab to Westminster; but Linnet went back by herself to St John’s Wood.",
+    "But Linnet brushed past him, and went up to her own room without answering a word."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Archbishop",
+    "Deverill",
+    "Herr Florian",
+    "Linnet",
+    "Madonna",
+    "Philippina"
    ]
   },
   {
@@ -699,6 +1255,22 @@
      "from": 36,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 2158,
+   "passages": [
+    "Before they went away, however, he and Linnet had another slight difference of opinion about Will Deverill.",
+    "Early in April, with the swallows and sand-martins, they returned to England.",
+    "Though she had spoken up so bravely to Andreas to his face, she knew well in her heart this was the end of everything."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Frau Hausberger",
+    "Herr Florian",
+    "Herr Hausberger",
+    "Linnet",
+    "Madonna",
+    "Philippina"
    ]
   },
   {
@@ -719,6 +1291,22 @@
      "from": 31,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3176,
+   "passages": [
+    "He was an engaging man, and when he flooded Philippina with the light of his great eyes she thought him really as nice as anybody on earth, except Herr Andreas.",
+    "“Now, don’t be a fool, Philippina,” he said, taking hold of her by those plump round arms of hers, and pushing her back with conspicuous calmness into an easy-chair.",
+    "“That’s a lie!” the Seer answered, catching her hands with a hasty dash, and trying to force her on her knees."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Deverill",
+    "Joaquin Holmes",
+    "Linnet",
+    "Mrs Theodore Livingstone",
+    "Philippina",
+    "Signora"
    ]
   },
   {
@@ -732,6 +1320,82 @@
      "from": 27,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2324,
+   "passages": [
+    "But Andreas knew that simple loyal nature too well to doubt her relations with anyone⁠—⁠except Will Deverill.",
+    "“He said I could get a divorce with it,” Linnet answered simply.",
+    "If he came in, as things stood, and found her in her present mood, Andreas felt he himself couldn’t answer for the consequences."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Deverill",
+    "Joaquin Holmes",
+    "Linnet",
+    "Philippina",
+    "Signora",
+    "Theodore",
+    "Tyroler"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 3092,
+   "passages": [
+    "“Thank you, dear,” Linnet said, much touched; for to her, even her servants were perfectly human.",
+    "Thereat, Linnet, holding his hand hard, and looking deep into his eyes, yet crimson for very shame, began in her own tongue the story of their interview.",
+    "But he remembered what she had said to him in Philippina’s trouble, and began to understand now in what manner she regarded it."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Innsbruck",
+    "Joaquin Holmes",
+    "Linnet",
+    "Mr Hausberger",
+    "Philippina",
+    "Signora"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 2368,
+   "passages": [
+    "But he saw it was no use talking to her from the standpoint he would have adopted with most ordinary Englishwomen.",
+    "You have done quite right to come away from Andreas⁠—⁠instantly, the very moment you discovered this letter⁠—⁠the very moment he offered you such unmanly violence.",
+    "Just consider this; how foolish it would be for me to let you be seen with me, to-night, on foot or in a cab, in the streets of London."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Linnet",
+    "Nature",
+    "Signora"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 2641,
+   "passages": [
+    "Will, with heart on fire, much perturbed on Linnet’s account, walked alone into the drawing-room, to await his sister’s coming.",
+    "Could Will have found out, she asked herself with a flutter, as she put on her tea-gown, that he loved her at last, better even than Linnet?",
+    "Then he went on to explain, in very different words from those he had used to Maud, all that had happened that day to himself and to Linnet."
+   ],
+   "mentions": [
+    "Deverill",
+    "Linnet",
+    "Maud",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Philippina",
+    "Rue",
+    "Signora"
    ]
   },
   {
@@ -752,6 +1416,40 @@
      "from": 42,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2541,
+   "passages": [
+    "Perhaps it was desirable for the next few days, till the talk blew over, to go, as Will said, under some married woman’s protection.",
+    "But Ellen, with feminine quickness, saw the error of the man’s clumsy male intelligence.",
+    "“Her husband’s chaplain at Dinan,” he went on, with his bland smile, romancing readily."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Linnet",
+    "Maud",
+    "Philippina",
+    "Signora"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2832,
+   "passages": [
+    "Florian rose, a little abashed⁠—⁠though, to be sure, it took a good deal to abash Florian.",
+    "It didn’t escape her notice, however, that, as she stepped in, Andreas Hausberger stood behind, with his hand on the door of their own hired brougham.",
+    "For the first time in her life, the gentle-hearted American felt herself on the side of the sinners."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Deverill",
+    "Herr Hausberger",
+    "Linnet",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Rue"
    ]
   },
   {
@@ -765,6 +1463,27 @@
      "from": 19,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2783,
+   "passages": [
+    "The moment he knew Linnet had left his house, he realised forthwith that the one great danger to his interests lay in the chance of her obtaining a divorce, and marrying Will Deverill.",
+    "His brougham was at the door; he had sent their luggage on to Charing Cross before him.",
+    "She sat there⁠—⁠and thought of Will⁠—⁠and obeyed the Church⁠—⁠and followed Andreas."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Deverill",
+    "Franz Lindner",
+    "Frau Hausberger",
+    "Herr Hausberger",
+    "Herr Vicar",
+    "Innsbruck",
+    "Linnet",
+    "Nature",
+    "Philippina",
+    "Signora",
+    "Wirth"
    ]
   },
   {
@@ -778,6 +1497,23 @@
      "from": 45,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 3725,
+   "passages": [
+    "He was working out by degrees his own scheme in life for making himself rich, and so, as he thought, acceptable to Linnet.",
+    "But presently the sequence of numbers and colours on the board reached a point which appeared to him specially favourable for his System.",
+    "When he saw the croupier pay out seventy-two good gold coins on top of his own piece, Franz was almost beside himself."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Colorado Seer",
+    "Fatherland",
+    "Franz Lindner",
+    "Joaquin Holmes",
+    "Linnet",
+    "Mr Wells",
+    "Nature",
+    "Tyroler"
    ]
   },
   {
@@ -791,6 +1527,19 @@
      "from": 21,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3286,
+   "passages": [
+    "When Franz arrived at the hotel, he called for more champagne, to celebrate his victory; and, failing other friends, shared drinks with the waiter.",
+    "Step by step the clever American unravelled before his eyes all the tangled mass of false assumptions and baseless conclusions Franz called his System.",
+    "What a pity the man was so shy of tempting fate, Franz thought; though, to be sure, it was no wonder."
+   ],
+   "mentions": [
+    "Colorado Seer",
+    "Franz Lindner",
+    "Joaquin Holmes",
+    "Robbler",
+    "Tyroler"
    ]
   },
   {
@@ -804,6 +1553,49 @@
      "from": 47,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2773,
+   "passages": [
+    "He returned in a carriage with the two jolly young Englishmen.",
+    "At San Pier d’Arena, the junction-station, he took his portmanteau in his hand, and re-booked for Milan.",
+    "As they parted for the night, Franz turned to Cousin Fridolin, who alone in the village had yet seen or spoken with him."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Englishman",
+    "Franz Lindner",
+    "Herr Karl von Forstemann",
+    "Herr Vicar",
+    "Innsbruck",
+    "Joaquin Holmes",
+    "Linnet",
+    "Meran",
+    "Robbler",
+    "Tyroler"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter L",
+   "people": [],
+   "words": 2072,
+   "passages": [
+    "Early next morning, with the restlessness of a hunted man, he rose betimes, and went down to the wonted breakfast of the inn with Cousin Fridolin.",
+    "What did he care whether they were rich enough to buy up the whole parish, as Fridolin asserted, and have money left over?",
+    "You remember that first night when I saw you in London, in Mrs Palmer’s box at the Harmony Theatre?"
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Deverill",
+    "Franz Lindner",
+    "Innsbruck",
+    "Joaquin Holmes",
+    "Linnet",
+    "Mr Palmer",
+    "Mrs Palmer",
+    "Robbler"
    ]
   },
   {
@@ -826,6 +1618,21 @@
      "from": 49,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 1984,
+   "passages": [
+    "Fridolin hurried off as he was bid, rousing the house as he went with a loud cry of alarm to come and look after Linnet.",
+    "“And, in the name of the Emperor-King, you shall run for it, by Our Blessed Frau,” he answered, contemptuously.",
+    "Then Ludwig Dangl, mustering up courage to take the first step, stood forward and laid hands on him."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Cousin Fridolin",
+    "Deverill",
+    "Franz Lindner",
+    "Herr Vicar",
+    "Linnet",
+    "Robbler"
    ]
   },
   {
@@ -839,6 +1646,26 @@
      "from": 26,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2280,
+   "passages": [
+    "“No, dear,” Rue answered, in her tenderest tone, laying one soft hand soothingly on the pale cheek as she answered.",
+    "The Herr Vicar, too, was richer by many masses for the repose of the unworthy soul which Linnet felt sure had now much need of his orisons.",
+    "Your marriage with Andreas, were it twenty times blessed by priest or by Pope, was from the very first moment an unholy and unnatural one."
+   ],
+   "mentions": [
+    "Andreas Hausberger",
+    "Archbishop",
+    "Cousin Fridolin",
+    "Deverill",
+    "Franz Lindner",
+    "Frau Hausberger",
+    "Herr Vicar",
+    "Innsbruck",
+    "Linnet",
+    "Madonna",
+    "Philippina",
+    "Rue"
    ]
   }
  ]

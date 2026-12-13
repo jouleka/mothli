@@ -1,7 +1,7 @@
 {
  "slug": "the-blue-castle",
  "rank": 9,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 67979,
  "title": "The Blue Castle: a Novel",
  "author": "L. M. Montgomery",
@@ -157,6 +157,31 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3360,
+   "passages": [
+    "After all, she thought, being an old maid couldn’t possibly be as dreadful as being married to an Uncle Wellington or an Uncle Benjamin, or even an Uncle Herbert.",
+    "They never knew that Valancy had two homes—the ugly red brick box of a home, on Elm Street, and the Blue Castle in Spain.",
+    "Oh, yes, Valancy knew exactly what the picnic would be like and she blessed the rain that had saved her from it."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1075,
+   "passages": [
+    "On the twenty-first of October Mrs. Frederick began cooking over the kitchen range and lighted a fire in the sitting-room stove in the evenings.",
+    "Pompadours had long gone out of fashion, but they had been in when Valancy first put her hair up and Aunt Wellington had decided that she must always wear her hair so.",
+    "There was not a gleam of beauty anywhere—“exactly like my life,” thought Valancy drearily."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Aunt Wellington",
+    "Cousin Stickles",
+    "Mrs. Stirling",
+    "Uncle Benjamin",
+    "Uncle James"
    ]
   },
   {
@@ -170,6 +195,16 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1592,
+   "passages": [
+    "Mrs. Frederick thought two teaspoonfuls extravagant—but that did not matter to Valancy, who hated marmalade, too.",
+    "She had been told that her maternal grandfather, old Amos Wansbarra, had chosen the name for her.",
+    "At least, Mrs. Frederick and Cousin Stickles would have called it idleness."
+   ],
+   "mentions": [
+    "Cousin Stickles",
+    "Doss"
    ]
   },
   {
@@ -183,6 +218,16 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 714,
+   "passages": [
+    "Christine Stickles had never once forgotten to ask that question when Valancy went out on a damp day.",
+    "And the nicest little Wedgwood teacups—Valancy had seen them; an open fireplace, and monogrammed linen; hemstitched tablecloths, and china-closets."
+   ],
+   "mentions": [
+    "Cousin Stickles",
+    "Doss",
+    "Port Lawrence"
    ]
   },
   {
@@ -210,6 +255,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1322,
+   "passages": [
+    "To cover his confusion, he asked another conundrum as he tied up her beans—Cousin Stickles had remembered at the last moment that they must have beans.",
+    "She felt sure that Rev. Dr. Stalling, who passed her at this moment, read her thoughts and disapproved of them thoroughly.",
+    "Nobody knew why—Mrs. Frederick again bemoaned herself of her delicate child."
+   ],
+   "mentions": [
+    "Cousin Gladys",
+    "Cousin Stickles",
+    "Doss",
+    "Dr. Trent",
+    "John Foster",
+    "Mrs. Stirling",
+    "Uncle Benjamin",
+    "Uncle James"
    ]
   },
   {
@@ -258,6 +319,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1627,
+   "passages": [
+    "Dr. Trent opened his mouth—but before he could speak the telephone at his elbow rang sharply.",
+    "She met Connie Hale and Kate Bayley, in new pink organdy dresses with flowers stuck coquettishly in their glossy, bare hair.",
+    "“There have not—fortunately—been many old maids in our connection,” said Mrs. Frederick bitterly."
+   ],
+   "mentions": [
+    "Cousin Stickles",
+    "Dr. Trent",
+    "John Foster",
+    "Uncle James",
+    "Valancy Stirling"
    ]
   },
   {
@@ -299,6 +373,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2037,
+   "passages": [
+    "Mrs. Frederick was one of those women who can make their anger felt all over a house.",
+    "She got Cousin Stickles’ bottle of bitters and then she went to the post-office and asked for her mail at the General Delivery.",
+    "When the gong rang for supper Valancy got up and went downstairs mechanically, from force of habit."
+   ],
+   "mentions": [
+    "Cousin Georgiana",
+    "Cousin Stickles",
+    "Doss",
+    "Dr. Trent",
+    "Uncle Benjamin",
+    "Valancy Stirling"
    ]
   },
   {
@@ -319,6 +407,26 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3029,
+   "passages": [
+    "“It is not ladylike to have feelings,” Cousin Stickles had once told her disapprovingly.",
+    "“You were very selfish,” said her mother coldly, when Valancy told her about it at night.",
+    "Valancy couldn’t guess why, but long after her secret tears of disappointment had been dried Olive told her."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Aunt Wellington",
+    "Cousin Stickles",
+    "Doss",
+    "Dr. Stalling",
+    "Dr. Trent",
+    "Olive",
+    "Port Lawrence",
+    "Uncle Benjamin",
+    "Uncle Herbert",
+    "Uncle James",
+    "Valancy Stirling"
    ]
   },
   {
@@ -332,6 +440,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1380,
+   "passages": [
+    "Not for worlds would any of the Stirlings have said out and out at first that Valancy had gone mildly insane or even that her mind was slightly deranged.",
+    "Even Mrs. Frederick gave a dinner party on her wedding anniversary and Cousin Stickles had friends in to supper on her birthday.",
+    "“He’ll be picked up dead some morning—he’ll fall under his horse’s hoofs and be trampled to death,” said Cousin Stickles reassuringly."
+   ],
+   "mentions": [
+    "Aunt Alberta",
+    "Aunt Isabel",
+    "Cousin Stickles",
+    "Doss",
+    "Mrs. Stirling",
+    "Uncle Benjamin",
+    "Uncle Herbert"
    ]
   },
   {
@@ -345,6 +468,27 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1825,
+   "passages": [
+    "“B less this food to our use and consecrate our lives to Thy service,” said Uncle Herbert briskly.",
+    "So proper that she blushed when she saw the advertisement picture of a corset and had put a dress on her Venus de Milo statuette which made it look “real tasty.”",
+    "“A woman with dimples always gets her own way,” thought Valancy, in a recurring spasm of bitterness at the fate which had denied her even one dimple."
+   ],
+   "mentions": [
+    "Aunt Alberta",
+    "Aunt Isabel",
+    "Aunt Mildred",
+    "Aunt Wellington",
+    "Cousin Georgiana",
+    "Cousin Gladys",
+    "Doss",
+    "Olive",
+    "Port Lawrence",
+    "Uncle Benjamin",
+    "Uncle Herbert",
+    "Uncle James",
+    "Uncle Wellington"
    ]
   },
   {
@@ -393,6 +537,30 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3833,
+   "passages": [
+    "Aunt Mildred told the same old story of once finding a lost ring in a turkey’s crop.",
+    "Aunt Alberta’s maid came in to remove the salad plates and bring in the dessert.",
+    "“Valancy, your poor father would turn over in his grave if he could hear you,” said Mrs. Frederick."
+   ],
+   "mentions": [
+    "Aunt Alberta",
+    "Aunt Isabel",
+    "Aunt Mildred",
+    "Aunt Wellington",
+    "Cousin Georgiana",
+    "Cousin Gladys",
+    "Cousin Sarah Taylor",
+    "Cousin Stickles",
+    "Deerwood",
+    "Doss",
+    "Olive",
+    "Port Lawrence",
+    "Uncle Benjamin",
+    "Uncle Herbert",
+    "Uncle James",
+    "Uncle Wellington"
    ]
   },
   {
@@ -406,6 +574,38 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 506,
+   "passages": [
+    "Why did the thought of Barney Snaith come into her mind?",
+    "Far beyond the station were the shadowy, purple-hooded woods around Lake Mistawis."
+   ],
+   "mentions": [
+    "Cousin Stickles",
+    "Dr. Trent",
+    "Olive",
+    "Uncle Benjamin"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 760,
+   "passages": [
+    "“Doss,” said Uncle Benjamin, solemnly and helplessly, “you are not—like yourself.”",
+    "Indeed, Mother, all the time I was talking to her she gave me the impression of not really listening."
+   ],
+   "mentions": [
+    "Aunt Wellington",
+    "Cousin Gladys",
+    "Cousin Stickles",
+    "Deerwood",
+    "Doss",
+    "Dr. Ambrose Marsh",
+    "Olive",
+    "Uncle Benjamin",
+    "Uncle James"
    ]
   },
   {
@@ -444,6 +644,17 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2152,
+   "passages": [
+    "But she liked Abel and she liked his vivid, eloquent talk, and after she washed the dinner dishes she went out and sat on the steps and talked to him.",
+    "He told Mr. Bently that he was a sound Presbyterian and sure of his election.",
+    "Mr. Bently had gone once, when he knew Abel was away, but the dreadful old creature who was scrubbing the kitchen floor told him Cissy wouldn’t see any one."
+   ],
+   "mentions": [
+    "Aunt Isabel",
+    "Cousin Stickles",
+    "Deerwood"
    ]
   },
   {
@@ -457,6 +668,53 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 961,
+   "passages": [
+    "It seems she packed the big valise and sent it away with Roaring Abel when he went home after supper, while Christine and I were out in the kitchen.",
+    "And she said, ‘I don’t believe Cissy was a bad girl, but I don’t care if she was.",
+    "“She said”—Cousin Stickles’ voice was little more than a whisper—“she said— ‘Oh, darn!’ ”"
+   ],
+   "mentions": [
+    "Cissy Gay",
+    "Cousin Stickles",
+    "Doss",
+    "Roaring Abel",
+    "Uncle Benjamin",
+    "Uncle James"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 763,
+   "passages": [
+    "Big cars went purring past in the violet dusk—the stream of summer tourists to Muskoka had already begun—but Valancy did not envy any of their occupants.",
+    "If Cousin Stickles had heard this she would have been certain that Valancy’s doom, earthly and unearthly, was sealed."
+   ],
+   "mentions": [
+    "Cecilia Gay",
+    "Cissy Gay",
+    "Cousin Stickles",
+    "Roaring Abel"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1164,
+   "passages": [
+    "Sometimes of an afternoon, when Cissy was strong enough, the two girls went into the barrens and looked at the wood-flowers.",
+    "The first night they heard him come howling into the yard, Cissy had told Valancy not to be afraid.",
+    "For a few weeks after Valancy’s coming she seemed so much better that Valancy began to hope she might get well."
+   ],
+   "mentions": [
+    "Cissy Gay",
+    "Doss",
+    "John Foster",
+    "Roaring Abel"
    ]
   },
   {
@@ -493,6 +751,20 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1874,
+   "passages": [
+    "She had never looked up, though Barney had gone racketting past every evening since she had been at Roaring Abel’s.",
+    "“All the money in the world couldn’t buy what you’re doing for Cissy Gay,” said Barney.",
+    "“You don’t know what Barney has been to me, these past two years,” Cissy had said simply. “ Everything would have been unbearable without him.”"
+   ],
+   "mentions": [
+    "Cissy Gay",
+    "John Foster",
+    "Miss Stirling",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Valancy Stirling"
    ]
   },
   {
@@ -506,6 +778,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1928,
+   "passages": [
+    "“But why ?” said Valancy, not ceasing to scour her porridge pot decently.",
+    "Dr. Stalling had eventually found his way home, but he had never hankered to encounter Abel Gay again.",
+    "Dr. Stalling felt that he was very broad-minded indeed—especially as in his secret soul he did not believe Valancy’s motive was commendable."
+   ],
+   "mentions": [
+    "Cissy Gay",
+    "Cousin Georgiana",
+    "Deerwood",
+    "Doss",
+    "Dr. Stalling",
+    "Miss Stirling",
+    "Mr. Gay",
+    "Roaring Abel",
+    "Uncle Benjamin",
+    "Uncle James",
+    "Valancy Stirling"
    ]
   },
   {
@@ -526,6 +817,23 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2857,
+   "passages": [
+    "She passed the house on Elm Street twice—Valancy never even thought about it as “home”—but saw no one.",
+    "She knew much better than Valancy what a party “up back” might be like if there should be liquor.",
+    "She was ashamed of the whole affair—ashamed of her folly in going—ashamed of being found in such a place by Barney Snaith."
+   ],
+   "mentions": [
+    "Aunt Wellington",
+    "Barney Snaith",
+    "Cissy Gay",
+    "Deerwood",
+    "John Foster",
+    "Lady Jane",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Uncle Benjamin"
    ]
   },
   {
@@ -539,6 +847,64 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2055,
+   "passages": [
+    "And then she told him a little of her existence before she came to Roaring Abel’s.",
+    "Barney reached back into the innards of Lady Jane and clawed up an old, tobacco-scented overcoat.",
+    "The two men went to the rear of the Stirling car and began manipulating the tap."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cissy Gay",
+    "Deerwood",
+    "Doss",
+    "John Foster",
+    "Lady Jane",
+    "Mr. Gay",
+    "Olive",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Uncle Wellington",
+    "Valancy Stirling"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 643,
+   "passages": [
+    "Barney had come along in Lady Jane one dim twilight and told Valancy unceremoniously if she wanted a drive to hop in.",
+    "She knew quite well that Barney had asked her to go on the impulse of the moment—an impulse born of a feeling of pity for her and her starved little dreams."
+   ],
+   "mentions": [
+    "Aunt Wellington",
+    "Barney Snaith",
+    "Cousin Stickles",
+    "Deerwood",
+    "Lady Jane",
+    "Olive",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Uncle Benjamin"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1016,
+   "passages": [
+    "An inglorious gibbous moon was hanging over the wooded hills and in its spectral light Cissy looked frail and lovely and incredibly young.",
+    "When he died, oh, Valancy, I thought I must die too—I didn’t see how anybody could endure such anguish and live.",
+    "“She has always been a good little girl,” said Valancy."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cissy Gay",
+    "John Foster",
+    "Roaring Abel"
    ]
   },
   {
@@ -559,6 +925,27 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 923,
+   "passages": [
+    "Mr. Bradly gave a very beautiful funeral address.",
+    "No beauty—but a fifty-year-old widower, Mr. Beck told himself very reasonably, couldn’t expect everything.",
+    "Valancy knew, if the Stirlings and Edward Beck didn’t, exactly what she intended to do then."
+   ],
+   "mentions": [
+    "Amelia",
+    "Barney Snaith",
+    "Cecilia Gay",
+    "Cissy Gay",
+    "Cousin Gladys",
+    "Cousin Stickles",
+    "Deerwood",
+    "Free Methodist",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Uncle Benjamin",
+    "Uncle James",
+    "Uncle Wellington"
    ]
   },
   {
@@ -572,6 +959,44 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1329,
+   "passages": [
+    "“I may go home tomorrow,” said Valancy, “but I’m not going back to Deerwood.”",
+    "“I thought I’d run down and ask if there was anything I could do for you,” said Barney.",
+    "“If we are going to get married,” said Barney, speaking suddenly in a casual, matter-of-fact voice, “some things must be understood.”"
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cissy Gay",
+    "Deerwood",
+    "Dr. Stalling",
+    "Dr. Trent",
+    "Lady Jane",
+    "Miss Stirling",
+    "Mr. Gay",
+    "Mr. Towers",
+    "Roaring Abel"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1548,
+   "passages": [
+    "She saw nothing of Barney, though she expected he must go rattling past on his way to the Port for a license.",
+    "Valancy lifted her eyes and saw herself and Barney in the little, slanting, distorting mirror over the mantelpiece.",
+    "“I thought you hadn’t gone at all—that you had changed your mind,” admitted Valancy."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Deerwood",
+    "Lady Jane",
+    "Mr. Towers",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Valancy Stirling"
    ]
   },
   {
@@ -585,6 +1010,33 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3361,
+   "passages": [
+    "Valancy, who had been living for four days on her enchanted island, had decided that she might as well go in to Deerwood and tell her relatives that she was married.",
+    "When they turned in at the Stirling gate Valancy gave an exclamation of surprise.",
+    "“He was seen drunk in Port Lawrence—pickled to the gills,” said Uncle Benjamin."
+   ],
+   "mentions": [
+    "Amelia",
+    "Aunt Mildred",
+    "Aunt Wellington",
+    "Barney Snaith",
+    "Cousin Georgiana",
+    "Cousin Gladys",
+    "Cousin Stickles",
+    "Deerwood",
+    "Doss",
+    "Free Methodist",
+    "Mr. Beck",
+    "Mr. Towers",
+    "Olive",
+    "Port Lawrence",
+    "Roaring Abel",
+    "Uncle Benjamin",
+    "Uncle James",
+    "Uncle Wellington",
+    "Valancy Stirling"
    ]
   },
   {
@@ -598,6 +1050,51 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1200,
+   "passages": [
+    "But the third time he told Barney he was a scoundrel who should be hung for luring an unfortunate, weak-minded girl away from her home and friends.",
+    "“And you are really happy, dear?” asked Cousin Georgiana wistfully.",
+    "When Mrs. Frederick heard of it she almost decided to erase Valancy’s name from the family Bible."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Georgiana",
+    "Deerwood",
+    "Dr. Trent",
+    "Uncle Benjamin",
+    "Uncle James"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1347,
+   "passages": [
+    "Clustering in the pines until a wind shook them out and pursued them over Mistawis.",
+    "There was one little group of islets far off to the west which they called the Fortunate Isles.",
+    "The sweetest sound she had ever heard was Lady Jane’s clatter through the woods when Barney returned."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Stickles",
+    "Lady Jane"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1160,
+   "passages": [
+    "Barney knew the woods as a book and he taught their lore and craft to Valancy.",
+    "Days when showers drifted across Mistawis like pale ghosts of rain and they never thought of staying in because of it.",
+    "“I understand now what it means to be born again,” she told Barney."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Free Methodist"
    ]
   },
   {
@@ -611,6 +1108,22 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2081,
+   "passages": [
+    "They left the doors open, and Banjo and Good Luck came and went at pleasure.",
+    "“And to think no human eyes save ours have seen or will see it,” breathed Valancy, who felt at times as if she were living in a book by John Foster.",
+    "Uncle Benjamin had once promised her a pair of skates for Christmas, but when Christmas came he had given her rubbers instead."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Georgiana",
+    "Cousin Stickles",
+    "Deerwood",
+    "John Foster",
+    "Lady Jane",
+    "Roaring Abel",
+    "Uncle Benjamin"
    ]
   },
   {
@@ -624,6 +1137,52 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1474,
+   "passages": [
+    "He generally brought his fiddle and played for them, to the delight of all except Banjo, who would go temporarily insane and retreat under Valancy’s bed.",
+    "She had found in one of Barney’s books an old clipping cut from a Montreal paper in which a vanished, defaulting cashier was described.",
+    "It came in late March when most of the snow had gone and Nip and Tuck had returned."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Georgiana",
+    "Doss",
+    "Roaring Abel"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 676,
+   "passages": [
+    "“Think how many thousands of springs have been here on Mistawis—and all of them beautiful,” said Valancy.",
+    "Barney put her on roads that no other car would look at, and they went through Deerwood in mud to the axles."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Stickles",
+    "Deerwood",
+    "John Foster",
+    "Lady Jane",
+    "Uncle Benjamin"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 1090,
+   "passages": [
+    "One day, coming home through the woods, with her arms full of trailing arbutus and creeping spruce, she met a man who she knew must be Allan Tierney.",
+    "“Well, I don’t want to be painted,” said Valancy.",
+    "“Why can’t I die now—this very minute—when I am so happy!” thought Valancy."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Dr. Trent",
+    "Olive"
    ]
   },
   {
@@ -637,6 +1196,34 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1290,
+   "passages": [
+    "She had not found it any too easy walking up through the woods in them, and Barney guyed her unmercifully about them.",
+    "Her mind was full of the hideous thought that Barney was going to be killed.",
+    "She looked at Barney, hunched up beside her."
+   ],
+   "mentions": [
+    "Banjo",
+    "Barney Snaith",
+    "Dr. Trent",
+    "Port Lawrence"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 510,
+   "passages": [
+    "There could be nothing seriously wrong with her heart, no matter what Dr. Trent had said.",
+    "Valancy knew, as people sometimes know things—inescapably, without being told—that he was not in the house or in Bluebeard’s Chamber either."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Deerwood",
+    "Dr. Trent",
+    "Lady Jane"
    ]
   },
   {
@@ -657,6 +1244,20 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 1004,
+   "passages": [
+    "Dr. Trent took it out—unfolded it—glanced over it.",
+    "She remembered the marvellous feeling of re-creation she had had when she saw Barney coming home safe after the storm.",
+    "Valancy smiled a tortured smile as she thought of all the happiness Dr. Trent’s mistake had bought her."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Deerwood",
+    "Dr. Trent",
+    "Miss Sterling",
+    "Port Lawrence",
+    "Valancy Stirling"
    ]
   },
   {
@@ -684,6 +1285,61 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3259,
+   "passages": [
+    "When Valancy reached the pines by the lake she was brought out of her daze of pain by a startling sight.",
+    "She waved Dr. Redfern curtly into the boat and took him over to the Blue Castle.",
+    "The cloud had reached the sun and a great, chill, purple shadow came swiftly over Mistawis."
+   ],
+   "mentions": [
+    "Banjo",
+    "Barney Snaith",
+    "Dr. Redfern",
+    "Dr. Trent",
+    "Lady Jane",
+    "Port Lawrence"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 1061,
+   "passages": [
+    "Valancy had never written anything since she had come to the Blue Castle, save memoranda of household necessaries for Barney.",
+    "The book Barney had given her had been one of the author’s complimentary copies, sent in advance.",
+    "“I shall never again hear the wind crying over Mistawis at night,” thought Valancy."
+   ],
+   "mentions": [
+    "Banjo",
+    "Barney Snaith",
+    "Dr. Trent",
+    "John Foster",
+    "Port Lawrence"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 1970,
+   "passages": [
+    "“I wonder if the Prodigal Son ever felt really at home again,” she thought.",
+    "“My home, as I told you, is always open to you,” said Mrs. Frederick stonily, “but I can never forgive you.”",
+    "Amelia, I’ve always believed there was more in Doss than most people thought."
+   ],
+   "mentions": [
+    "Amelia",
+    "Barney Snaith",
+    "Cousin Stickles",
+    "Doss",
+    "Dr. Redfern",
+    "Dr. Trent",
+    "John Foster",
+    "Mr. Redfern",
+    "Port Lawrence",
+    "Uncle Benjamin"
    ]
   },
   {
@@ -697,6 +1353,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 626,
+   "passages": [
+    "There was Queen Louise everlastingly coming down the stairway, and nobody had let the forlorn puppy in out of the rain.",
+    "Valancy had wondered what tone Barney would say “I love you” in—how his dark-blue eyes would look when he said it."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Roaring Abel"
    ]
   },
   {
@@ -724,6 +1389,22 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2906,
+   "passages": [
+    "“Valancy dear,” said Mrs. Frederick tenderly, “your husband is in the parlour, asking for you.”",
+    "It’s always been a hard thing for me to tell things, Valancy—anything that went deep.",
+    "“You don’t want to believe it,” said Barney in the silk-smooth voice of ultimate rage."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Cousin Stickles",
+    "Doss",
+    "Dr. Trent",
+    "John Foster",
+    "Mistawis",
+    "Mr. Redfern",
+    "Uncle Benjamin"
    ]
   },
   {
@@ -737,6 +1418,15 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 448,
+   "passages": [
+    "“B ut, Barney,” protested Valancy after a few minutes, “your father—somehow—gave me to understand that you still loved her .”",
+    "“Will you promise me one thing?” asked Valancy solemnly."
+   ],
+   "mentions": [
+    "Barney Snaith",
+    "Mistawis"
    ]
   },
   {
@@ -764,6 +1454,37 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 319,
+   "passages": [
+    "Or perhaps Snaith or Redfern or whatever his name really is fed Purple Pills to her, back in that Mistawis hut and cured her."
+   ],
+   "mentions": [
+    "Amelia",
+    "Doc Redfern",
+    "Doss",
+    "John Foster",
+    "Mistawis",
+    "Olive",
+    "Uncle Ben",
+    "Uncle James"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 191,
+   "passages": [
+    "Cousin Georgiana was going to take care of them until Barney and Valancy came back."
+   ],
+   "mentions": [
+    "Aunt Alberta",
+    "Aunt Wellington",
+    "Banjo",
+    "Barney Snaith",
+    "Cousin Georgiana",
+    "Mistawis"
    ]
   }
  ]

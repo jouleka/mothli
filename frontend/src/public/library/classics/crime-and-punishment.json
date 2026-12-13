@@ -1,7 +1,7 @@
 {
  "slug": "crime-and-punishment",
  "rank": 10,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2554,
  "title": "Crime and Punishment",
  "author": "Fyodor Dostoyevsky",
@@ -42,6 +42,17 @@
   "Russian Literature"
  ],
  "cast": [
+  {
+   "chapter": 1,
+   "label": "Part I, Chapter I",
+   "people": [],
+   "words": 3327,
+   "passages": [
+    "On an exceptionally hot evening early in July a young man came out of the garret in which he lodged in S.",
+    "He knew that the flat had been occupied by a German clerk in the civil service, and his family.",
+    "Without stopping to think, Raskolnikov went down the steps at once."
+   ]
+  },
   {
    "chapter": 2,
    "label": "Part I, Chapter II",
@@ -88,6 +99,12 @@
      "from": 2,
      "from_label": "Part I, Chapter II"
     }
+   ],
+   "words": 7281,
+   "passages": [
+    "Such was the impression made on Raskolnikov by the person sitting a little distance from him, who looked like a retired clerk.",
+    "‘And why not?’ said Katerina Ivanovna with a jeer, ‘you are something mighty precious to be so careful of!",
+    "There was nothing in the room except two chairs and a sofa covered with American leather, full of holes, before which stood an old deal kitchen-table, unpainted and uncovered."
    ]
   },
   {
@@ -129,6 +146,12 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 5540,
+   "passages": [
+    "When the soup had been brought, and he had begun upon it, Nastasya sat down beside him on the sofa and began chatting.",
+    "And a heavy shower of rain came on, too, and Dounia, insulted and put to shame, had to drive with a peasant in an open cart all the seventeen versts into town.",
+    "But Dounia was vexed, and answered that ‘words are not deeds,’ and that, of course, is perfectly true."
    ]
   },
   {
@@ -144,6 +167,21 @@
      "from": 4,
      "from_label": "Part I, Chapter IV"
     }
+   ],
+   "words": 5094,
+   "passages": [
+    "Is she counting on what is left of her hundred and twenty roubles of pension when Afanasy Ivanovitch’s debt is paid?",
+    "He, too, had probably seen her in the distance and had followed her, but found Raskolnikov in his way.",
+    "“It’s a difficult job,” the policeman said to Raskolnikov, and as he did so, he looked him up and down in a rapid glance."
+   ],
+   "mentions": [
+    "Dounia",
+    "Marfa Petrovna",
+    "Marmeladov",
+    "Mr. Svidrigaïlov",
+    "Pyotr Petrovitch",
+    "Rodya",
+    "Sonia"
    ]
   },
   {
@@ -173,6 +211,12 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 4201,
+   "passages": [
+    "“Could I have expected to set it all straight and to find a way out by means of Razumihin alone?” he asked himself in perplexity.",
+    "“It’s my property,” shouted Mikolka and brought the shaft down with a swinging blow.",
+    "“Thank God, that was only a dream,” he said, sitting down under a tree and drawing deep breaths."
    ]
   },
   {
@@ -186,6 +230,16 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 5026,
+   "passages": [
+    "All at once he heard the student mention to the officer the pawnbroker Alyona Ivanovna and give him her address.",
+    "Supposing he returned an hour later to put it back, and Nastasya had come back and was on the spot.",
+    "Then his own walks through the Hay Market came back to his mind, and for a moment he waked up to reality."
+   ],
+   "mentions": [
+    "Alyona Ivanovna",
+    "Lizaveta Ivanovna"
    ]
   },
   {
@@ -199,6 +253,16 @@
      "from": 7,
      "from_label": "Part I, Chapter VII"
     }
+   ],
+   "words": 4885,
+   "passages": [
+    "“Good evening, Alyona Ivanovna,” he began, trying to speak easily, but his voice would not obey him, it broke and shook.",
+    "“He must be a big, fat man,” thought Raskolnikov, squeezing the axe in his hand.",
+    "“From his voice he must be quite young,” thought Raskolnikov."
+   ],
+   "mentions": [
+    "Alyona Ivanovna",
+    "Lizaveta Ivanovna"
    ]
   },
   {
@@ -233,6 +297,16 @@
      "from": 8,
      "from_label": "Part II, Chapter I"
     }
+   ],
+   "words": 6720,
+   "passages": [
+    "“Don’t you get up then,” Nastasya went on compassionately, seeing that he was letting his feet down from the sofa.",
+    "“There would be no getting anything out of him, because he has no interest in anything,” thought Raskolnikov.",
+    "And then I called the porter, and Karl came, and he took Karl and hit him in the eye; and he hit Henriette in the eye, too, and gave me five slaps on the cheek."
+   ],
+   "mentions": [
+    "Koch",
+    "Nastasya"
    ]
   },
   {
@@ -246,6 +320,16 @@
      "from": 4,
      "from_label": "Part I, Chapter IV"
     }
+   ],
+   "words": 4158,
+   "passages": [
+    "He walked towards the Neva along V—— Prospect, but on the way another idea struck him.",
+    "And when he had sunk down on the American leather sofa, which was in even worse condition than his own, Razumihin saw at once that his visitor was ill.",
+    "All at once Raskolnikov trembled; he recognised the voice—it was the voice of Ilya Petrovitch."
+   ],
+   "mentions": [
+    "Ilya Petrovitch",
+    "Nastasya"
    ]
   },
   {
@@ -268,6 +352,20 @@
      "from": 10,
      "from_label": "Part II, Chapter III"
     }
+   ],
+   "words": 5282,
+   "passages": [
+    "But at that moment the door was flung open, and, stooping a little, as he was so tall, Razumihin came in.",
+    "“And where is she to get raspberries for you?” asked Nastasya, balancing a saucer on her five outspread fingers and sipping tea through a lump of sugar.",
+    "He opened his eyes and saw Razumihin standing in the doorway, uncertain whether to come in or not."
+   ],
+   "mentions": [
+    "Ilya Petrovitch",
+    "Mr. Tchebarov",
+    "Nastasya",
+    "Nikodim Fomitch",
+    "Razumihin",
+    "Rodya"
    ]
   },
   {
@@ -302,6 +400,21 @@
      "from": 11,
      "from_label": "Part II, Chapter IV"
     }
+   ],
+   "words": 4067,
+   "passages": [
+    "“I see, I see; and how do we feel now, eh?” said Zossimov to Raskolnikov, watching him carefully and, sitting down at the foot of the sofa, he settled himself as comfortably as he could.",
+    "And though Nikolay is not a drunkard, he drinks, and I knew he had a job in that house, painting, working with Dmitri, who comes from the same village, too.",
+    "The first I heard of it was from Afanasy Pavlovitch the day before yesterday."
+   ],
+   "mentions": [
+    "Alyona Ivanovna",
+    "Koch",
+    "Lizaveta Ivanovna",
+    "Mr. Zametov",
+    "Nastasya",
+    "Razumihin",
+    "Rodya"
    ]
   },
   {
@@ -322,6 +435,44 @@
      "from": 12,
      "from_label": "Part II, Chapter V"
     }
+   ],
+   "words": 3974,
+   "passages": [
+    "Zossimov made a slight movement, and would have answered, had not Razumihin anticipated him.",
+    "“There are two storeys of rooms, let by a merchant called Yushin; I’ve been there.”",
+    "Raskolnikov, left alone, looked with impatience and misery at Nastasya, but she still lingered."
+   ],
+   "mentions": [
+    "Koch",
+    "Mr. Luzhin",
+    "Nastasya",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya",
+    "Zossimov"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part II, Chapter VI",
+   "people": [],
+   "words": 7508,
+   "passages": [
+    "But as soon as she went out, he got up, latched the door, undid the parcel which Razumihin had brought in that evening and had tied up again, and began dressing.",
+    "“You are a madman,” said Zametov, and for some reason he too spoke in a whisper, and moved away from Raskolnikov, whose eyes were glittering.",
+    "With a curse he returned with rapid steps to the Palais de Cristal to question Zametov."
+   ],
+   "mentions": [
+    "Dmitri",
+    "Ilya Petrovitch",
+    "Lizaveta Ivanovna",
+    "Mr. Luzhin",
+    "Mr. Zametov",
+    "Nastasya",
+    "Nikolay",
+    "Razumihin",
+    "Rodya",
+    "Zossimov"
    ]
   },
   {
@@ -356,6 +507,27 @@
      "from": 14,
      "from_label": "Part II, Chapter VII"
     }
+   ],
+   "words": 6923,
+   "passages": [
+    "Raskolnikov walked behind, carefully holding Marmeladov’s head and showing the way.",
+    "The injured man opened his eyes and without recognition or understanding gazed at Raskolnikov who was bending over him.",
+    "“Mamma sent me, too... when sister Sonia was sending me, mamma came up, too, and said ‘Run fast, Polenka.’”"
+   ],
+   "mentions": [
+    "Dounia",
+    "Ilya Petrovitch",
+    "Katerina Ivanovna",
+    "Madame Lippevechsel",
+    "Marmeladov",
+    "Mr. Lebeziatnikov",
+    "Mr. Zametov",
+    "Nastasya",
+    "Nikodim Fomitch",
+    "Razumihin",
+    "Rodya",
+    "Sonia",
+    "Zossimov"
    ]
   },
   {
@@ -376,6 +548,22 @@
      "from": 15,
      "from_label": "Part III, Chapter I"
     }
+   ],
+   "words": 5079,
+   "passages": [
+    "Both of them had heard of the quarrel from Nastasya, so far as she had succeeded in understanding and reporting it, and were in painful perplexity and suspense.",
+    "“Good heavens, Dounia, what is going to happen?” said Pulcheria Alexandrovna, addressing her daughter with anxiety and dismay.",
+    "Besides, as chance would have it, he saw Dounia for the first time transfigured by her love for her brother and her joy at meeting him."
+   ],
+   "mentions": [
+    "Dounia",
+    "Mr. Luzhin",
+    "Mr. Zametov",
+    "Nastasya",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya",
+    "Zossimov"
    ]
   },
   {
@@ -396,6 +584,26 @@
      "from": 10,
      "from_label": "Part II, Chapter III"
     }
+   ],
+   "words": 4425,
+   "passages": [
+    "He was engaged in such monologues when Zossimov, who had spent the night in Praskovya Pavlovna’s parlour, came in.",
+    "At nine o’clock precisely Razumihin reached the lodgings at Bakaleyev’s house.",
+    "“What am I to do now, Dmitri Prokofitch?” began Pulcheria Alexandrovna, almost weeping."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Mr. Zametov",
+    "Nastasya",
+    "Pulcheria Alexandrovna",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya",
+    "Zossimov"
    ]
   },
   {
@@ -409,6 +617,24 @@
      "from": 17,
      "from_label": "Part III, Chapter III"
     }
+   ],
+   "words": 4988,
+   "passages": [
+    "“Yes, I see myself now that I am almost well,” said Raskolnikov, giving his mother and sister a kiss of welcome which made Pulcheria Alexandrovna radiant at once.",
+    "“That’s enough, Rodya, I am sure that everything you do is very good,” said his mother, delighted.",
+    "He took it with great interest, but, before opening it, he suddenly looked with a sort of wonder at Dounia."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dounia",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Nastasya",
+    "Pulcheria Alexandrovna",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya",
+    "Zossimov"
    ]
   },
   {
@@ -436,6 +662,29 @@
      "from": 18,
      "from_label": "Part III, Chapter IV"
     }
+   ],
+   "words": 4178,
+   "passages": [
+    "“Oh... it’s you!” said Raskolnikov, extremely astonished, and he, too, was confused.",
+    "Pulcheria Alexandrovna meant to greet Sonia, too; but it somehow failed to come off, and she went in a flutter out of the room.",
+    "He was waiting for Sonia; he saw that they were parting, and that Sonia was going home."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Marmeladov",
+    "Mr. Luzhin",
+    "Mr. Zametov",
+    "Nastasya",
+    "Polenka",
+    "Pulcheria Alexandrovna",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya",
+    "Sonia",
+    "Zossimov"
    ]
   },
   {
@@ -465,6 +714,46 @@
      "from": 19,
      "from_label": "Part III, Chapter V"
     }
+   ],
+   "words": 7012,
+   "passages": [
+    "Raskolnikov, not waiting for an introduction, bowed to Porfiry Petrovitch, who stood in the middle of the room looking inquiringly at them.",
+    "“You are wrong there,” cried Porfiry Petrovitch; he was noticeably animated and kept laughing as he looked at Razumihin, which made him more excited than ever.",
+    "“I do,” Raskolnikov answered firmly; as he said these words and during the whole preceding tirade he kept his eyes on one spot on the carpet."
+   ],
+   "mentions": [
+    "Alyona Ivanovna",
+    "Dmitri",
+    "Mr. Zametov",
+    "Nikodim Fomitch",
+    "Nikolay",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Rodya",
+    "Zossimov"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Part III, Chapter VI",
+   "people": [],
+   "words": 4278,
+   "passages": [
+    "“Don’t believe it, then!” answered Raskolnikov, with a cold, careless smile.",
+    "The man raised his eyes this time and turned a gloomy sinister look at Raskolnikov.",
+    "“It’s the moon that makes it so still, weaving some mystery,” thought Raskolnikov."
+   ],
+   "mentions": [
+    "Dounia",
+    "Lizaveta Ivanovna",
+    "Mr. Zametov",
+    "Nastasya",
+    "Nikolay",
+    "Porfiry Petrovitch",
+    "Pulcheria Alexandrovna",
+    "Razumihin",
+    "Rodya",
+    "Sonia"
    ]
   },
   {
@@ -485,6 +774,20 @@
      "from": 21,
      "from_label": "Part IV, Chapter I"
     }
+   ],
+   "words": 4936,
+   "passages": [
+    "At one time Raskolnikov thought of getting up and walking out and so finishing the interview.",
+    "“But as for these clubs, Dussauts, parades, or progress, indeed, maybe—well, all that can go on without me,” he went on, again without noticing the question.",
+    "“I rarely lie,” answered Svidrigaïlov thoughtfully, apparently not noticing the rudeness of the question."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch"
    ]
   },
   {
@@ -505,6 +808,49 @@
      "from": 22,
      "from_label": "Part IV, Chapter II"
     }
+   ],
+   "words": 4534,
+   "passages": [
+    "Through his persecuting her with his attentions, she was turned out by his wife, Marfa Petrovna.",
+    "“Marfa Petrovna is dead, have you heard?” she began having recourse to her leading item of conversation.",
+    "Your son,” he turned to Pulcheria Alexandrovna, “yesterday in the presence of Mr. Razsudkin (or..."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Mr. Svidrigaïlov",
+    "Mr. Zametov",
+    "Porfiry Petrovitch",
+    "Pulcheria Alexandrovna",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Rodya"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Part IV, Chapter III",
+   "people": [],
+   "words": 3027,
+   "passages": [
+    "Yet he still thought highly of his own resolution in lifting Dounia to his level and regarded it as something heroic.",
+    "“What answer did you give him?” asked Dounia.",
+    "In fact from that evening Razumihin took his place with them as a son and a brother."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Pulcheria Alexandrovna",
+    "Pyotr Petrovitch",
+    "Razumihin",
+    "Rodya"
    ]
   },
   {
@@ -518,6 +864,22 @@
      "from": 24,
      "from_label": "Part IV, Chapter IV"
     }
+   ],
+   "words": 6100,
+   "passages": [
+    "Raskolnikov went straight to the house on the canal bank where Sonia lived.",
+    "“Katerina Ivanovna is in consumption, rapid consumption; she will soon die,” said Raskolnikov after a pause, without answering her question.",
+    "Sonia heard Raskolnikov’s request distrustfully and moved hesitating to the table."
+   ],
+   "mentions": [
+    "Andrey Semyonovitch Lebeziatnikov",
+    "Katerina Ivanovna",
+    "Lida",
+    "Lizaveta Ivanovna",
+    "Madame Resslich",
+    "Mr. Svidrigaïlov",
+    "Polenka",
+    "Sonia"
    ]
   },
   {
@@ -531,6 +893,40 @@
      "from": 25,
      "from_label": "Part IV, Chapter V"
     }
+   ],
+   "words": 7003,
+   "passages": [
+    "In the next room which looked like an office, several clerks were sitting writing and obviously they had no notion who or what Raskolnikov might be.",
+    "“Porfiry Petrovitch,” he began, speaking loudly and distinctly, though his legs trembled and he could scarcely stand.",
+    "Porfiry Petrovitch’s alarm and sympathy were so natural that Raskolnikov was silent and began looking at him with wild curiosity."
+   ],
+   "mentions": [
+    "Dmitri",
+    "Lizaveta Ivanovna",
+    "Mr. Zametov",
+    "Porfiry Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Part IV, Chapter VI",
+   "people": [],
+   "words": 2739,
+   "passages": [
+    "Porfiry Petrovitch stood for some moments as though meditating, but suddenly roused himself and waved back the uninvited spectators.",
+    "“I don’t know what to wish you,” said Raskolnikov, who had begun to descend the stairs, but looked back again.",
+    "The man stood in the doorway, looked at Raskolnikov without speaking, and took a step forward into the room."
+   ],
+   "mentions": [
+    "Alyona Ivanovna",
+    "Katerina Ivanovna",
+    "Lizaveta Ivanovna",
+    "Nikolay",
+    "Porfiry Petrovitch",
+    "Rodion Romanovitch",
+    "Sonia"
    ]
   },
   {
@@ -551,6 +947,23 @@
      "from": 27,
      "from_label": "Part V, Chapter I"
     }
+   ],
+   "words": 6133,
+   "passages": [
+    "The morning that followed the fateful interview with Dounia and her mother brought sobering influences to bear on Pyotr Petrovitch.",
+    "“I don’t intend to go either,” said Lebeziatnikov.",
+    "Sonia sat down, looked about her—at Lebeziatnikov, at the notes lying on the table and then again at Pyotr Petrovitch and her eyes remained riveted on him."
+   ],
+   "mentions": [
+    "Andrey Semyonovitch Lebeziatnikov",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Madame Lippevechsel",
+    "Mr. Lebeziatnikov",
+    "Mr. Luzhin",
+    "Pyotr Petrovitch",
+    "Sofya Semyonovna",
+    "Sonia"
    ]
   },
   {
@@ -564,6 +977,24 @@
      "from": 21,
      "from_label": "Part IV, Chapter I"
     }
+   ],
+   "words": 4926,
+   "passages": [
+    "It was one of Katerina Ivanovna’s characteristics to paint everyone she met in the most glowing colours.",
+    "Sonia knew that this would comfort Katerina Ivanovna, would flatter her and gratify her pride.",
+    "“No doubt you think, like everyone, that I was too severe with him,” she went on, addressing Raskolnikov."
+   ],
+   "mentions": [
+    "Amalia Ivanovna",
+    "Katerina Ivanovna",
+    "Lida",
+    "Madame Lippevechsel",
+    "Marmeladov",
+    "Mr. Luzhin",
+    "Polenka",
+    "Pyotr Petrovitch",
+    "Rodion Romanovitch",
+    "Sonia"
    ]
   },
   {
@@ -584,6 +1015,48 @@
      "from": 29,
      "from_label": "Part V, Chapter III"
     }
+   ],
+   "words": 5522,
+   "passages": [
+    "Pyotr Petrovitch, edging by her, went to the opposite corner where Sonia was.",
+    "And may this disgrace be a lesson to you for the future,” he said, addressing Sonia, “and I will carry the matter no further.",
+    "“Now I can explain it all to myself,” said Raskolnikov, addressing Lebeziatnikov."
+   ],
+   "mentions": [
+    "Amalia Ivanovna",
+    "Avdotya Romanovna",
+    "Katerina Ivanovna",
+    "Marmeladov",
+    "Mr. Lebeziatnikov",
+    "Mr. Luzhin",
+    "Polenka",
+    "Pyotr Petrovitch",
+    "Rodion Romanovitch",
+    "Sofya Semyonovna",
+    "Sonia"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Part V, Chapter IV",
+   "people": [],
+   "words": 6582,
+   "passages": [
+    "He was agitated too, especially at some moments, by the thought of his approaching interview with Sonia: he had to tell her who had killed Lizaveta.",
+    "“Then you won’t leave me, Sonia?” he said, looking at her almost with hope.",
+    "If Nastasya brought me anything, I ate it, if she didn’t, I went all day without; I wouldn’t ask, on purpose, from sulkiness!"
+   ],
+   "mentions": [
+    "Amalia Ivanovna",
+    "Katerina Ivanovna",
+    "Lizaveta Ivanovna",
+    "Mr. Lebeziatnikov",
+    "Mr. Luzhin",
+    "Nastasya",
+    "Polenka",
+    "Razumihin",
+    "Sofya Semyonovna",
+    "Sonia"
    ]
   },
   {
@@ -604,6 +1077,71 @@
      "from": 31,
      "from_label": "Part V, Chapter V"
     }
+   ],
+   "words": 5055,
+   "passages": [
+    "“She has certainly gone mad!” he said to Raskolnikov, as they went out into the street.",
+    "The hoarse broken voice of Katerina Ivanovna could be heard from the bridge, and it certainly was a strange spectacle likely to attract a street crowd.",
+    "The official whispered to Raskolnikov that he thought it was too late now for the doctor, but he ordered him to be sent for."
+   ],
+   "mentions": [
+    "Amalia Ivanovna",
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Lida",
+    "Madame Resslich",
+    "Marmeladov",
+    "Mr. Luzhin",
+    "Polenka",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Sofya Semyonovna",
+    "Sonia"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Part VI, Chapter I",
+   "people": [],
+   "words": 3794,
+   "passages": [
+    "He was particularly worried about Svidrigaïlov, he might be said to be permanently thinking of Svidrigaïlov.",
+    "The thought of Dounia and his mother suddenly reduced him almost to a panic.",
+    "“He’s a political conspirator, there’s not a doubt about it,” Razumihin decided, as he slowly descended the stairs."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Nastasya",
+    "Nikolay",
+    "Polenka",
+    "Porfiry Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Rodya",
+    "Sofya Semyonovna",
+    "Sonia"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Part VI, Chapter II",
+   "people": [],
+   "words": 5558,
+   "passages": [
+    "“Why, he’s playing his professional tricks again,” Raskolnikov thought with disgust.",
+    "It was in a kitchen garden, you told Zametov and afterwards you repeated that in my office?",
+    "“No!” he said, apparently abandoning all attempt to keep up appearances with Porfiry, “it’s not worth it, I don’t care about lessening the sentence!”"
+   ],
+   "mentions": [
+    "Mr. Zametov",
+    "Nikolay",
+    "Porfiry Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch"
    ]
   },
   {
@@ -624,6 +1162,24 @@
      "from": 34,
      "from_label": "Part VI, Chapter III"
     }
+   ],
+   "words": 3788,
+   "passages": [
+    "He pondered again and again, went over Porfiry’s visit; no, he hadn’t been, of course he hadn’t.",
+    "On the table before Svidrigaïlov stood an open bottle and a glass half full of champagne.",
+    "“Have I got to bother myself about you, too, now?” said Raskolnikov suddenly, coming with nervous impatience straight to the point."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Philip",
+    "Porfiry Petrovitch",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Sonia"
    ]
   },
   {
@@ -637,6 +1193,48 @@
      "from": 35,
      "from_label": "Part VI, Chapter IV"
     }
+   ],
+   "words": 4388,
+   "passages": [
+    "Perhaps you have already heard a great deal that was ridiculous and absurd about Marfa Petrovna.",
+    "“That’s all nonsense!” said Svidrigaïlov, wetting a towel and putting it to his head.",
+    "Do you know, when I was with Marfa Petrovna in the country, I was haunted by the thought of these places where anyone who knows his way about can find a great deal."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dounia",
+    "Jews",
+    "Katerina Ivanovna",
+    "Madame Resslich",
+    "Marfa Petrovna",
+    "Mr. Luzhin",
+    "Petersburg",
+    "Philip",
+    "Razumihin",
+    "Rodion Romanovitch"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part VI, Chapter V",
+   "people": [],
+   "words": 5516,
+   "passages": [
+    "If he had only turned round on his way he might have seen Svidrigaïlov get out not a hundred paces off, dismiss the cab and walk along the pavement.",
+    "Dounia stopped in the doorway, not knowing what she was called to look upon, but Svidrigaïlov hastened to explain.",
+    "Dounia lowered the revolver and looked at Svidrigaïlov not so much in terror as in a sort of wild amazement."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Lizaveta Ivanovna",
+    "Madame Resslich",
+    "Marfa Petrovna",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Sofya Semyonovna",
+    "Sonia"
    ]
   },
   {
@@ -650,6 +1248,78 @@
      "from": 37,
      "from_label": "Part VI, Chapter VI"
     }
+   ],
+   "words": 5401,
+   "passages": [
+    "“I am so much indebted to you, and so are the children and my stepmother,” said Sonia hurriedly, “and if I’ve said so little... please don’t consider...”",
+    "After gazing attentively at this, Svidrigaïlov turned away indifferently and sat down on the bed.",
+    "She did not seem afraid of Svidrigaïlov, but looked at him with blank amazement out of her big black eyes."
+   ],
+   "mentions": [
+    "Amalia Ivanovna",
+    "Dounia",
+    "Katerina Ivanovna",
+    "Katia",
+    "Madame Resslich",
+    "Marfa Petrovna",
+    "Petersburg",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Sofya Semyonovna",
+    "Sonia"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part VI, Chapter VII",
+   "people": [],
+   "words": 3570,
+   "passages": [
+    "At first Pulcheria Alexandrovna was speechless with joy and surprise; then she took him by the hand and drew him into the room.",
+    "You see, sister, I wanted to make up my mind once for all, and several times I walked by the Neva, I remember that I wanted to end it all there, but...",
+    "For a minute he gazed at the delicate expressive face of his betrothed, kissed the portrait and gave it to Dounia."
+   ],
+   "mentions": [
+    "Dmitri",
+    "Dounia",
+    "Nastasya",
+    "Porfiry Petrovitch",
+    "Pulcheria Alexandrovna",
+    "Razumihin",
+    "Rodya",
+    "Sofya Semyonovna"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Part VI, Chapter VIII",
+   "people": [],
+   "words": 10250,
+   "passages": [
+    "She had come to her that morning, remembering Svidrigaïlov’s words that Sonia knew.",
+    "He ended by indicating the stone in the yard off the Voznesensky Prospect under which the purse and the trinkets were found.",
+    "They simply looked down upon all the rest as ignorant churls; but Raskolnikov could not look upon them like that."
+   ],
+   "mentions": [
+    "Avdotya Romanovna",
+    "Dmitri",
+    "Dounia",
+    "Ilya Petrovitch",
+    "Koch",
+    "Lizaveta Ivanovna",
+    "Marmeladov",
+    "Mr. Zametov",
+    "Nikodim Fomitch",
+    "Nikolay",
+    "Petersburg",
+    "Porfiry Petrovitch",
+    "Pulcheria Alexandrovna",
+    "Razumihin",
+    "Rodion Romanovitch",
+    "Rodya",
+    "Sofya Semyonovna",
+    "Sonia",
+    "Zossimov"
    ]
   }
  ]

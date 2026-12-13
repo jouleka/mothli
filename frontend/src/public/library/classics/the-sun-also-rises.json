@@ -1,7 +1,7 @@
 {
  "slug": "the-sun-also-rises",
  "rank": 283,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 67138,
  "title": "The Sun Also Rises",
  "author": "Ernest Hemingway",
@@ -59,6 +59,26 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1349,
+   "passages": [
+    "This increased Cohn’s distaste for boxing, but it gave him a certain satisfaction of some strange sort, and it certainly improved his nose.",
+    "He took it out in boxing, and he came out of Princeton with painful self-consciousness and the flattened nose, and was married by the first girl who was nice to him.",
+    "We had dined at l’Avenue’s and afterward went to the Café de Versailles for coffee."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 1510,
+   "passages": [
+    "That winter Robert Cohn went over to America with his novel, and it was accepted by a fairly good publisher.",
+    "Cohn, I believe, took every word of “The Purple Land” as literally as though it had been an R.",
+    "We went out to the Café Napolitain to have an apéritif and watch the evening crowd on the Boulevard."
+   ],
+   "mentions": [
+    "Robert Cohn"
    ]
   },
   {
@@ -125,6 +145,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2818,
+   "passages": [
+    "We turned off the Avenue up the Rue des Pyramides, through the traffic of the Rue de Rivoli, and through a dark gate into the Tuileries.",
+    "She turned to Frances, sitting smiling, her hands folded, her head poised on her long neck, her lips pursed ready to start talking again.",
+    "“Your fiancée is having a great success,” Mrs. Braddocks looked out on the floor where Georgette was dancing in the arms of the tall, dark one, called Lett."
+   ],
+   "mentions": [
+    "Robert Cohn"
    ]
   },
   {
@@ -166,6 +195,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2913,
+   "passages": [
+    "“Well, does your Ladyship have a good time here in Paris?” asked Count Mippipopolous, who wore an elk’s tooth on his watch-chain.",
+    "Mr. and Mrs. Aloysius Kirby announce the marriage of their daughter Katherine—I knew neither the girl nor the man she was marrying.",
+    "Then I couldn’t keep away from it, and I started to think about Brett and all the rest of it went away."
+   ],
+   "mentions": [
+    "Brett",
+    "Frances Clyne",
+    "Georgette",
+    "Robert Cohn"
    ]
   },
   {
@@ -186,6 +227,18 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1302,
+   "passages": [
+    "In the morning I walked down the Boulevard to the rue Soufflot for coffee and brioche.",
+    "“What do you do nights, Jake?” asked Krum.",
+    "After we finished the lunch we walked up to the Café de la Paix and had coffee."
+   ],
+   "mentions": [
+    "Brett",
+    "Frances Clyne",
+    "Lady Brett",
+    "Robert Cohn"
    ]
   },
   {
@@ -201,6 +254,17 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3378,
+   "passages": [
+    "Brett did not turn up, so about quarter to six I went down to the bar and had a Jack Rose with George the barman.",
+    "The reason is that until he fell in love with Brett, I never heard him make one remark that would, in any way, detach him from other people.",
+    "So I made him get rid of her, and he had brought her to Provincetown from Carmel when he moved the magazine, and he didn’t even pay her fare back to the coast."
+   ],
+   "mentions": [
+    "Brett",
+    "Frances Clyne",
+    "Robert Cohn"
    ]
   },
   {
@@ -214,6 +278,19 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3547,
+   "passages": [
+    "The only trouble was that people who did not fall into any of those three categories were very liable to be told there was no one home, chez Barnes.",
+    "“Put two bottles in it, Henry,” the count called.",
+    "“He’s a great friend of mine,” Brett said."
+   ],
+   "mentions": [
+    "Brett",
+    "Count Mippipopolous",
+    "Monsieur Barnes",
+    "Mr. Barnes",
+    "Zizi"
    ]
   },
   {
@@ -264,6 +341,19 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3026,
+   "passages": [
+    "Bill Gorton arrived, put up a couple of days at the flat and went off to Vienna.",
+    "Sitting out on the terraces of the Lilas Brett ordered a whiskey and soda, I took one, too, and Bill took another pernod.",
+    "It was steep walking, and we went all the way up to the Place Contrescarpe."
+   ],
+   "mentions": [
+    "Brett",
+    "Frances Clyne",
+    "Harvey Stone",
+    "Monsieur Barnes",
+    "Robert Cohn"
    ]
   },
   {
@@ -284,6 +374,37 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2291,
+   "passages": [
+    "“I suppose if I’d given you five francs you would have advised us to jump off the train.” “ Comment? ” “Go to hell!” said Bill.",
+    "One of the waiters said something to us in French, and then they just sent three of them back.",
+    "The train stopped for half an hour at Bordeaux and we went out through the station for a little walk."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Michael",
+    "Mike",
+    "Robert Cohn"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 4335,
+   "passages": [
+    "Then we went up past the old fort and out to the local Syndicat d’Initiative office, where the bus was supposed to start from.",
+    "He did not know whether we knew Brett had been with him at San Sebastian, and it made him rather awkward.",
+    "There were only two trains up from San Sebastian, an early morning train and the one we had just met."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Mike",
+    "Robert Cohn"
    ]
   },
   {
@@ -297,6 +418,16 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 2558,
+   "passages": [
+    "It was baking hot in the square when we came out after lunch with our bags and the rod-case to go to Burguete.",
+    "Two of our Basques came in and insisted on buying a drink.",
+    "There was an upright piano in the far corner of the room beyond the wooden tables and Bill went over and started to play."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Robert Cohn"
    ]
   },
   {
@@ -317,6 +448,19 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3950,
+   "passages": [
+    "“Ask her if she’s got any jam,” Bill said.",
+    "Looking back we saw Burguete, white houses and red roofs, and the white road with a truck going along it and the dust rising.",
+    "“You’re right there, old classmate,” Bill said."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Mike",
+    "Robert Cohn"
    ]
   },
   {
@@ -337,6 +481,60 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 5868,
+   "passages": [
+    "One morning I went down to breakfast and the Englishman, Harris, was already at the table.",
+    "We went down the stairs and out of the door and walked across the square toward the Café Iruña.",
+    "You came down to San Sebastian where you weren’t wanted, and followed Brett around like a bloody steer."
+   ],
+   "mentions": [
+    "Basque",
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Michael",
+    "Mike",
+    "Mr. Campbell",
+    "Robert Cohn"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 1457,
+   "passages": [
+    "In five years, I thought, it will seem just as silly as all the other fine philosophies I’ve had.",
+    "When you were with English you got into the habit of using English expressions in your thinking.",
+    "During the morning I usually sat in the café and read the Madrid papers and then walked in the town or out into the country."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Harris",
+    "Mike",
+    "Robert Cohn"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 5306,
+   "passages": [
+    "“He must be the village idiot,” Bill said.",
+    "As he said Anis del Mono one of the men at the table looked up, brought out a bottle from inside his smock, and handed it to me.",
+    "One of three men who had been sitting on the beds came up and asked us if we spoke French."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Michael",
+    "Mike",
+    "Montoya",
+    "Robert Cohn"
    ]
   },
   {
@@ -352,6 +550,22 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 4730,
+   "passages": [
+    "Bootblacks opened the street door and each one Bill called over and started to work on Mike.",
+    "But it went off all right, and Pedro Romero shook hands with every one and he and the critic went out together.",
+    "When I came back and looked in the café, twenty minutes later, Brett and Pedro Romero were gone."
+   ],
+   "mentions": [
+    "Basque",
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Michael",
+    "Mike",
+    "Montoya",
+    "Robert Cohn"
    ]
   },
   {
@@ -365,6 +579,21 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 4871,
+   "passages": [
+    "At the Café Suizo we had just sat down and ordered Fundador when Robert Cohn came up.",
+    "Later in the day we learned that the man who was killed was named Vicente Girones, and came from near Tafalla.",
+    "He said if Cohn helped him he’d kill him, and he’d kill him anyway this morning if Cohn wasn’t out of town."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Mike",
+    "Montoya",
+    "Pedro Romero",
+    "Robert Cohn"
    ]
   },
   {
@@ -378,6 +607,24 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 6171,
+   "passages": [
+    "After a little I felt Brett stiffen beside me, and saw she was looking straight ahead.",
+    "The President came in; there was handclapping above us in the grand stand, and I handed the glasses to Brett.",
+    "After the first two passes with the cape Romero knew exactly how bad the vision was impaired."
+   ],
+   "mentions": [
+    "Bill Gorton",
+    "Brett",
+    "Edna",
+    "Frances Clyne",
+    "Jake",
+    "Michael",
+    "Mike",
+    "Montoya",
+    "Pedro Romero",
+    "Robert Cohn"
    ]
   },
   {
@@ -391,6 +638,21 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 6324,
+   "passages": [
+    "The car went out of the square, along through the side streets, out under the trees and down the hill and away from Pamplona.",
+    "Next morning I tipped every one a little too much at the hotel to make more friends, and left on the morning train for San Sebastian.",
+    "The maid came in and said that the female English wanted to see the male English now, at once."
+   ],
+   "mentions": [
+    "Basque",
+    "Bill Gorton",
+    "Brett",
+    "Jake",
+    "Mike",
+    "Montoya",
+    "Robert Cohn"
    ]
   }
  ]

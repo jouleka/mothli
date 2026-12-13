@@ -1,7 +1,7 @@
 {
  "slug": "the-mysterious-affair-at-styles",
  "rank": 56,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 863,
  "title": "The Mysterious Affair at Styles",
  "author": "Agatha Christie",
@@ -159,6 +159,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4002,
+   "passages": [
+    "He turned up from nowhere, on the pretext of being a second cousin or something of Evie’s, though she didn’t seem particularly keen to acknowledge the relationship.",
+    "Mrs. Cavendish gave me some tea, and her few quiet remarks heightened my first impression of her as a thoroughly fascinating woman.",
+    "Finally John Cavendish, finding his persuasions of no avail, went off to look up the trains."
    ]
   },
   {
@@ -216,6 +222,23 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2616,
+   "passages": [
+    "After tea, Mrs. Inglethorp went to lie down to rest before her efforts in the evening and I challenged Mary Cavendish to a single at tennis.",
+    "The little nurse withdrew, and Cynthia promptly took a jar from the shelf, refilled the bottle, and placed it on the table outside the door.",
+    "“Well, Bauerstein, you are in a plight,” said John, strolling in from the hall."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Cynthia",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lady Tadminster",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Mrs. Raikes"
    ]
   },
   {
@@ -236,6 +259,24 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2158,
+   "passages": [
+    "Turning to Annie, one of the housemaids, he sent her downstairs to the dining-room for brandy.",
+    "“Poor Cynthia is quite frightened,” said Mrs. Cavendish in a low clear voice.",
+    "“I should like to speak to you in private,” said Dr. Bauerstein."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Cynthia",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lawrence",
+    "Mary Cavendish",
+    "Miss Cynthia",
+    "Mr. Cavendish",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -258,6 +299,29 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6062,
+   "passages": [
+    "“You have not told me if Mrs. Inglethorp ate well last night.”",
+    "We went out through that door, locking both it and that of Mrs. Inglethorp’s room as before.",
+    "“It does not matter,” said Poirot, not betraying any sign of disappointment."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lawrence",
+    "Mary Cavendish",
+    "Miss Cynthia",
+    "Miss Howard",
+    "Monsieur Poirot",
+    "Mr. Cavendish",
+    "Mr. Hastings",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -278,6 +342,32 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 7959,
+   "passages": [
+    "Then she came across to the window where you sat with Mademoiselle Cynthia.",
+    "Manning came slowly and hesitatingly through the French window, and stood as near it as he could.",
+    "As I saw a faint smile gather on Mrs. Cavendish’s expressive mouth, I endeavoured to try and turn the conversation by saying: “They haven’t met yet, have they?”"
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Evie",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Monsieur Poirot",
+    "Mr. Cavendish",
+    "Mr. Hastings",
+    "Mr. Wells",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -298,6 +388,30 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3631,
+   "passages": [
+    "Evelyn Howard had been right then, and I experienced a sharp twinge of disgust, as I thought of Alfred Inglethorp’s liberality with another woman’s money.",
+    "But Dorcas, who was the next witness called, dispelled even that possibility.",
+    "Every eye turned simultaneously to where Alfred Inglethorp was sitting, impassive and wooden."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Dr. Wilkins",
+    "John Cavendish",
+    "Lawrence",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Miss Murdoch",
+    "Mr. Cavendish",
+    "Mr. Mace",
+    "Mr. Wells",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -320,6 +434,29 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3572,
+   "passages": [
+    "As we came out of the Stylites Arms, Poirot drew me aside by a gentle pressure of the arm.",
+    "“Perhaps,” I said doubtfully, for I was really quite indifferent to the fate of Alfred Inglethorp, and thought that a good fright would do him no harm.",
+    "The well-known glib phraseology passed rapidly through my mind in the interval before Poirot opened the proceedings."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Coroner",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lawrence",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Miss Murdoch",
+    "Monsieur Lawrence",
+    "Mr. Poirot",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Mrs. Raikes"
    ]
   },
   {
@@ -335,6 +472,34 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4977,
+   "passages": [
+    "As they all went out of the room, Poirot turned and made me a sign to follow him upstairs.",
+    "The Scotland Yard men came and went, examining, questioning, lynx-eyed and reserved of tongue.",
+    "“So Dorcas knows nothing about that black beard,” said Poirot thoughtfully, as we walked out into the hall again."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Belgian",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Cynthia",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Monsieur Poirot",
+    "Mr. Cavendish",
+    "Mr. Poirot",
+    "Mr. Wells",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Mrs. Raikes"
    ]
   },
   {
@@ -348,6 +513,29 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3951,
+   "passages": [
+    "Poirot had been asked by John to remain to lunch, and was already seated at the table.",
+    "“Perhaps,” she said; and then swiftly passed out of the little glade, leaving John standing there as though he had been turned to stone.",
+    "“There’s another thing,” said John suddenly, and the unexpected sound of his voice made me start guiltily."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Evelyn Howard",
+    "Evie",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Mr. Hastings",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -361,6 +549,29 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4658,
+   "passages": [
+    "To my extreme annoyance, Poirot was not in, and the old Belgian who answered my knock informed me that he believed he had gone to London.",
+    "“What is your remarkable little friend doing?” asked a voice behind me, and I turned to find Mary Cavendish at my elbow.",
+    "After lunch, Lawrence drew me aside, and asked if I was going down to see him."
+   ],
+   "mentions": [
+    "Belgian",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Monsieur Poirot",
+    "Mr. Cavendish",
+    "Mr. Hastings",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp"
    ]
   },
   {
@@ -384,6 +595,33 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5355,
+   "passages": [
+    "The trial of John Cavendish for the murder of his stepmother took place two months later.",
+    "Mrs. Cavendish, of course, could not be called upon to give evidence against her husband.",
+    "The hand-writing experts were called upon for their opinion of the signature of “Alfred Inglethorp” in the chemist’s poison register."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Aunt Emily",
+    "Belgian",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Evelyn Howard",
+    "John Cavendish",
+    "Lawrence",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Monsieur Poirot",
+    "Mr. Cavendish",
+    "Mr. Hastings",
+    "Mr. Mace",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Mrs. Raikes",
+    "Superintendent Summerhaye"
    ]
   },
   {
@@ -404,6 +642,59 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3413,
+   "passages": [
+    "Also, at the inquest, Mrs. Cavendish declared that she had heard, from her own room, the fall of the table by the bed.",
+    "The moment I heard of a fire being lighted in Mrs. Inglethorp’s room, I leaped to the conclusion that it was to destroy some important document—possibly a will.",
+    "Coffee had been brought in for seven persons, not six, for Dr. Bauerstein had been there that evening."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Dr. Wilkins",
+    "Evelyn Howard",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Monsieur Poirot",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Superintendent Summerhaye"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 4157,
+   "passages": [
+    "If I had told you my ideas, the very first time you saw Mr. Alfred Inglethorp that astute gentleman would have—in your so expressive idiom—‘smelt a rat’!",
+    "“When I discovered that she had told a lie at the inquest about the letter she had received from Mrs. Inglethorp.”",
+    "It was in my mind when I asked Mr. Wells that first question about the will."
+   ],
+   "mentions": [
+    "Alfred Inglethorp",
+    "Cynthia",
+    "Dorcas",
+    "Dr. Bauerstein",
+    "Evelyn Howard",
+    "John Cavendish",
+    "Lawrence",
+    "Mademoiselle Cynthia",
+    "Mary Cavendish",
+    "Miss Howard",
+    "Monsieur Lawrence",
+    "Mr. Wells",
+    "Mrs. Cavendish",
+    "Mrs. Inglethorp",
+    "Mrs. Raikes",
+    "Styles"
    ]
   }
  ]
