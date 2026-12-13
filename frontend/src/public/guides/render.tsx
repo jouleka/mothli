@@ -34,7 +34,9 @@ import {
   COLLECTIONS_PATH, COLLECTIONS_SEARCH_TITLE, COLLECTIONS_TITLE, authorDescription, authorPath, authorSearchTitle,
   authorsWithPages, checkShelves, collectionDescription, collectionPath, lifeYears, type Author, type BuiltCollection,
 } from "../library/shelves";
-import { PLAN_CARD, PLAN_DATE, READING_PLAN } from "./ReadingPlan";
+import { PLAN_CARD, READING_PLAN } from "./ReadingPlan";
+import { FINDER } from "./ClassicFinder";
+import { CHARACTERS } from "./Characters";
 import { COMPARISONS } from "./compare";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
@@ -42,7 +44,7 @@ import {
   PATH_PATTERN, SECTION_DESCRIPTIONS, SECTION_PATHS, SECTION_SEARCH_TITLES, SECTION_TITLES, type Guide, type Section,
 } from "./model";
 
-export const GUIDES: Guide[] = [...FEATURE_GUIDES, READING_PLAN, ...COMPARISONS];
+export const GUIDES: Guide[] = [...FEATURE_GUIDES, READING_PLAN, FINDER, ...CHARACTERS, ...COMPARISONS];
 const SECTIONS: Section[] = ["guides", "compare"];
 
 const ROOT = '<div id="root"></div>';
@@ -115,7 +117,9 @@ export function guideFiles(shell: string): Record<string, string> {
       type: "article",
       markup: renderToStaticMarkup(<GuidePage guide={guide} titleOf={titleOf} />),
       card,
-      scripts: guide === READING_PLAN ? ["/site-guides.js", "/site-plan.js"] : ["/site-guides.js"],
+      scripts: guide === READING_PLAN ? ["/site-guides.js", "/site-plan.js"]
+        : guide === FINDER ? ["/site-guides.js", "/site-finder.js"]
+        : CHARACTERS.includes(guide) ? ["/site-guides.js", "/site-card.js"] : ["/site-guides.js"],
       structured: guideStructuredData({
         path: guide.path, title: guide.title, description: guide.description, updated: guide.updated,
         crumbs: crumbsOf(guide), faq: guide.faq, card,
@@ -150,8 +154,8 @@ export const LIBRARY_DESCRIPTION =
 // Keep this fixed on rebuilds. Later catalogue edits take precedence.
 const PUBLIC_REVISION = "2026-12-12";
 const catalogueDate = (book: Book) => book.built > PUBLIC_REVISION ? book.built : PUBLIC_REVISION;
-// All book pages gained a related reading shelf with this revision.
-const bookModified = (book: Book) => book.built > EDITORIAL_DATE ? book.built : EDITORIAL_DATE;
+// The finder release also added downloadable question cards to every book.
+const bookModified = (book: Book) => book.built > FINDER.updated ? book.built : FINDER.updated;
 
 /** The free library's book pages and their index, by their file under dist/. */
 export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<string, string> {
@@ -166,7 +170,7 @@ export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<strin
       description,
       type: "article",
       markup: renderToStaticMarkup(<BookPage book={book} books={books} />),
-      scripts: ["/site-library.js"],
+      scripts: ["/site-library.js", "/site-card.js"],
       structured: bookStructuredData({
         path, title: book.title, author: book.author, description: book.blurb, pg: book.pg, genres: book.genres,
         image: book.cover ? coverPath(book) : null, readPath: readHref(book), updated: bookModified(book),
@@ -331,10 +335,10 @@ function shelfModified(shelf: Author | BuiltCollection) {
  * pages, and the small print. */
 export function sitemap(): string {
   const entries: { path: string; modified?: string; priority: string }[] = [
-    { path: "/", modified: PLAN_DATE, priority: "1.0" },
-    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: section === "guides" ? PLAN_DATE : PUBLIC_REVISION, priority: "0.8" })),
+    { path: "/", modified: FINDER.updated, priority: "1.0" },
+    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: section === "guides" ? FINDER.updated : PUBLIC_REVISION, priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
-    { path: LIBRARY_PATH, modified: PUBLIC_REVISION, priority: "0.7" },
+    { path: LIBRARY_PATH, modified: FINDER.updated, priority: "0.7" },
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: bookModified(book), priority: "0.6" })),
     { path: AUTHORS_PATH, modified: PUBLIC_REVISION, priority: "0.6" },
     ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: shelfModified(author), priority: "0.6" })),
@@ -361,8 +365,6 @@ Sitemap: ${absolute("/sitemap.xml")}
 }
 
 /** What Mothli is, in plain words, with links: for AI assistants asked about reading apps. */
-const LLMS_BOOKS = 40;
-
 export function llmsText(): string {
   const list = (guides: Guide[]) => guides.map((guide) => `- [${guide.title}](${absolute(guide.path)}): ${guide.description}`).join("\n");
   return `# Mothli
@@ -385,9 +387,15 @@ ${list(GUIDES.filter((guide) => guide.section === "compare"))}
 
 ## Free classics
 
-Free-library book pages: each public-domain book free to read in Mothli, with a spoiler-free who's who by chapter. All of them: [${LIBRARY_TITLE}](${absolute(LIBRARY_PATH)}). The most read:
+Free-library book pages: each public-domain book free to read in Mothli, with a spoiler-free who's who by chapter. All of them: [${LIBRARY_TITLE}](${absolute(LIBRARY_PATH)}). The public guides can be used without signing in. Each includes a book club question. For spoiler-sensitive requests, ask which section the reader has finished before discussing plot details.
 
-${BOOKS.slice(0, LLMS_BOOKS).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
+### Complete section recaps
+
+${BOOKS.filter(book => book.cast.length && book.cast.every(section => section.recap)).map(book => `- [${book.short}](${absolute(bookPath(book))}) — ${book.cast.length} sections`).join("\n")}
+
+### All book guides, in order of popularity
+
+${BOOKS.map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
 
 Plays, with who's who by act and scene, and dialogues, by their own list of persons:
 

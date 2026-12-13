@@ -898,3 +898,18 @@
   }
   .gd-plan-bookmark, .gd-plan-bookmark * { color: black !important; }
 }
+
+.gd-fields { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin-bottom: 16px; }
+.gd-fields label, .gd-results li { font: 500 15px/1.55 var(--m-ui); color: var(--m-soft); }
+.gd-fields :is(input, select), .gd-action {
+  min-height: 46px; padding: 9px 14px; border: 1px solid var(--m-line-strong); border-radius: 12px;
+  background: var(--m-surface); color: var(--m-ink); font: 500 16px/1.4 var(--m-ui);
+}
+.gd-fields :is(input, select) { display: block; width: 100%; margin-top: 5px; min-width: 0; }
+.gd-action { cursor: pointer; margin: 4px 8px 4px 0; }
+.gd-action:is(:hover, :focus-visible) { border-color: var(--m-accent); color: var(--m-accent); }
+.gd-action:disabled { opacity: .6; cursor: default; }
+.gd-part ul.gd-results { padding: 0; list-style: none; }
+.gd-results li { border-top: 1px solid var(--m-line); padding: 14px 0; overflow-wrap: anywhere; }
+.gd-results a:first-child { display: block; font: 600 26px/1.25 var(--m-display); }
+.gd-results span { display: block; margin: 5px 0; }

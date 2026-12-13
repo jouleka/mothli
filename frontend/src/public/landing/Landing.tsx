@@ -129,7 +129,7 @@ export function Landing({ door, signIn, more, notes, site }: {
             <p className="lp-eyebrow">The story so far</p>
             <h2 id="lp-return-title" className="lp-heading">A week away? <em>Or a year?</em></h2>
             <p className="lp-lede">Open the book on any device and pick up where you left off. Get a quick recap of the story up to your bookmark, with the names and events you need to get going again.</p>
-            <p className="lp-read-more">Read a <a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a> or <a href="/guides/reading-plan-calculator">make a free reading plan</a> →</p>
+            <p className="lp-read-more"><a href="/guides/free-book-finder">Find a classic by reading time</a>, read a <a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a> or <a href="/guides/reading-plan-calculator">make a free reading plan</a> →</p>
           </div>
         </section>
 
