@@ -116,6 +116,18 @@ class SessionIn(BaseModel):
     confirm_ticket: str | None = Field(default=None, min_length=43, max_length=43)
 
 
+# A separate, email-less identity in a namespace no OIDC issuer can use. Only an
+# operator can provision it. The client never supplies an account, issuer or plan.
+DEMO_READER = IdentityClaims(issuer="urn:mothli:demo", subject="demo|play",
+                             display_name="Demo Reader", email=None, email_verified=False)
+
+
+class DemoIn(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    passcode: str = Field(pattern=r"^[0-9a-f]{32}$", repr=False)
+    device_id: uuid.UUID
+
+
 class CreateIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
     create_ticket: str = Field(min_length=43, max_length=43)
@@ -345,6 +357,38 @@ async def start(request: Request) -> JSONResponse:
                            max_age=body.max_age, session_id=session_id)
     return JSONResponse({"attempt": attempt, "nonce": nonce, "expires_in": ATTEMPT_SECONDS},
                         headers=_NO_STORE)
+
+
+@router.post("/demo", openapi_extra=_documented(DemoIn),
+             responses={status: NATIVE_RESPONSES[status] for status in (200, 401)})
+async def demo(request: Request) -> JSONResponse:
+    """Redeem a private demo pass for a normal Android reader session.
+
+    This never creates or links identities, and cannot prove recent authentication
+    for account changes. A subscription, if any, is granted separately by the operator.
+    """
+    expected = request.app.state.settings.android_demo_pass_sha256
+    client = parse_client_header(request.headers)
+    if (not expected or client is None or client.platform != "android"
+            or "authorization" in request.headers or SESSION_COOKIE in request.cookies):
+        return _failed("client")
+    raw = await _capped_body(request, _CREATE_MAX_BYTES)
+    if raw is None:
+        return _too_large()
+    try:
+        body = DemoIn.model_validate_json(raw)
+    except ValidationError:
+        return _failed("body")
+    if not secrets.compare_digest(digest_token(body.passcode).hex(), expected):
+        return _failed("body")
+    now = _now(request)
+    identity = await request.app.state.auth_repository.find_identity(DEMO_READER, now=now)
+    if identity is None:
+        return _failed("inactive")
+    owner, identity_id = identity
+    return await _issue(request, client=client, owner_id=owner, identity_id=identity_id,
+                        device_id=body.device_id, claims=DEMO_READER,
+                        authenticated_at=None, now=now)
 
 
 @router.post("/session", openapi_extra=_documented(SessionIn), responses=NATIVE_RESPONSES)

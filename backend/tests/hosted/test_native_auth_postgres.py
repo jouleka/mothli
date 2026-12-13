@@ -801,3 +801,45 @@ def test_an_old_build_can_sign_in_again_and_delete_but_nothing_else(
         # Creating an account is not something an old build may do.
         assert old.client.post("/api/auth/native/create", json={},
                                headers={"X-Mothli-Client": old.header}).status_code == 426
+
+
+def test_demo_pass_only_opens_the_provisioned_android_reader(database, roles, tmp_path, caplog):
+    from app.hosted.auth.native import DEMO_READER
+
+    code = uuid.uuid4().hex
+    url = "/api/auth/native/demo"
+    headers = {"X-Mothli-Client": ANDROID}
+    data = {"passcode": code, "device_id": str(uuid.uuid4())}
+    app = App(database, roles, tmp_path, android_demo_pass_sha256=digest_token(code).hex())
+    with app.client() as client:
+        assert client.get("/api/client/config").json()["android"]["demo_pass"] is True
+        before = _count(database, "SELECT count(*) FROM users")
+        assert client.post(url, headers=headers, json=data).status_code == 401
+        assert _count(database, "SELECT count(*) FROM users") == before
+        owner, _ = client.portal.call(
+            lambda: app.app.state.auth_repository.create_identity_account(DEMO_READER, now=app.clock()))
+        for extra, fields in [
+            ({"X-Mothli-Client": IOS}, {}),
+            ({"Authorization": "Bearer other"}, {}),
+            ({"Cookie": SESSION_COOKIE + "=other"}, {}),
+            ({}, {"owner_id": str(uuid.uuid4())}),
+            ({}, {"passcode": uuid.uuid4().hex}),
+            ({}, {"passcode": ""}),
+        ]:
+            denied = client.post(url, headers=headers | extra, json=data | fields)
+            assert denied.status_code == 401 and code not in denied.text
+        assert client.post(url, headers=headers, content=b"x" * 9000).status_code == 413
+        assert _count(database, "SELECT count(*) FROM sessions") == 0
+        response = client.post(url, headers=headers, json=data)
+        assert response.status_code == 200
+        assert "no-store" in response.headers["cache-control"]
+        assert response.json()["user"]["id"] == str(owner)
+        auth = headers | {"Authorization": "Bearer " + response.json()["token"]}
+        assert client.get("/api/auth/session", headers=auth).json()["authenticated_at"] is None
+        assert client.get("/api/books", headers=auth).status_code == 200
+        assert client.post("/api/account/delete", headers=auth).status_code == 403
+        assert client.post(url, headers=headers, json=data).json()["token"] != response.json()["token"]
+        assert code not in caplog.text
+    with App(database, roles, tmp_path).client() as disabled:
+        assert disabled.post(url, headers=headers, json=data).status_code == 401
+        assert disabled.get("/api/auth/session", headers=auth).status_code == 401
