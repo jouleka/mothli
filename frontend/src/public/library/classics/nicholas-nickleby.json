@@ -1,7 +1,7 @@
 {
  "slug": "nicholas-nickleby",
  "rank": 248,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 967,
  "title": "Nicholas Nickleby",
  "author": "Charles Dickens",
@@ -84,6 +84,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "Mr. Nickleby’s income, at the period of his marriage, fluctuated between sixty and eighty pounds per annum .",
+    "So, Mr. Ralph Nickleby shrugged his shoulders, and said things were better as they were.",
+    "The run of luck went against Mr. Nickleby."
    ]
   },
   {
@@ -120,6 +126,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4627,
+   "passages": [
+    "Mr. Ralph Nickleby was not, strictly speaking, what you would call a merchant, neither was he a banker, nor an attorney, nor a special pleader, nor a notary.",
+    "‘Was that half-past twelve, Noggs?’ said Mr. Nickleby, in a sharp and grating voice.",
+    "He is a little mad, I think,’ said Mr. Nickleby, calling up a charitable look, ‘but he is useful enough, poor creature—useful enough.’"
+   ],
+   "mentions": [
+    "Mr. Nickleby",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -154,6 +170,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4179,
+   "passages": [
+    "‘It is as I expected, Newman,’ said Mr. Nickleby, while he was thus engaged.",
+    "‘I know her circumstances intimately, ma’am,’ said Ralph; ‘in fact, I am a relation of the family; and I should recommend you not to keep them here, ma’am.’",
+    "‘Well, well,’ said Ralph, a little softened, either by his niece’s beauty or her distress (stretch a point, and say the latter)."
+   ],
+   "mentions": [
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -181,6 +209,37 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4679,
+   "passages": [
+    "Much vexed by this reflection, Mr. Squeers looked at the little boy to see whether he was doing anything he could beat him for.",
+    "‘I should wish their morals to be particularly attended to,’ said Mr Snawley.",
+    "‘I am afraid,’ said Squeers, perplexed with such an application from a youth of Nicholas’s figure, ‘I am afraid the young man won’t suit me.’"
+   ],
+   "mentions": [
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 4247,
+   "passages": [
+    "‘It is I, Miss La Creevy,’ said Nicholas, putting down the box and looking in.",
+    "Nicholas did not see that anybody was breakfasting, except Mr. Squeers; but he bowed with all becoming reverence, and looked as cheerful as he could.",
+    "With these hasty adieux, Nicholas mounted nimbly to his seat, and waved his hand as gallantly as if his heart went with it."
+   ],
+   "mentions": [
+    "Kate",
+    "Miss La Creevy",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -238,6 +297,16 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 9051,
+   "passages": [
+    "‘Well, Mr. Nickleby,’ said Squeers, insinuating himself into the warmest corner, ‘you did very right to catch hold of them horses.",
+    "With a reverence to the friar, the lady rose and walked towards the house, hand in hand with Alice; the other sisters followed.",
+    "‘The four-and-twenty Lincoln greens turned pale, with the exception of their four-and-twenty noses, which were unchangeable."
+   ],
+   "mentions": [
+    "Mr. Nickleby",
+    "Mrs. Nickleby"
    ]
   },
   {
@@ -258,6 +327,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3110,
+   "passages": [
+    "‘Put the boys and the boxes into the cart,’ said Squeers, rubbing his hands; ‘and this young man and me will go on in the chaise.",
+    "‘He’ll take a meal with us tonight,’ said Squeers, ‘and go among the boys tomorrow morning.",
+    "‘Uncommon juicy steak that,’ said Squeers, as he laid down his knife and fork, after plying it, in silence, for some time."
+   ],
+   "mentions": [
+    "Mrs. Nickleby",
+    "Newman Noggs"
    ]
   },
   {
@@ -292,6 +371,18 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 5054,
+   "passages": [
+    "‘A most invaluable woman, that, Nickleby,’ said Squeers when his consort had hurried away, pushing the drudge before her.",
+    "‘This is the first class in English spelling and philosophy, Nickleby,’ said Squeers, beckoning Nicholas to stand beside him.",
+    "‘There,’ said Squeers, when he had quite done; ‘rub away as hard as you like, you won’t rub that off in a hurry."
+   ],
+   "mentions": [
+    "Kate",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Smike"
    ]
   },
   {
@@ -333,6 +424,17 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 5980,
+   "passages": [
+    "Miss Squeers had been spending a few days with a neighbouring friend, and had only just returned to the parental roof.",
+    "‘Really,’ said Miss Squeers; ‘so embarrassing that I scarcely know what I—very sorry to give you so much trouble.’",
+    "‘There are only four of us, ‘Tilda,’ said Miss Squeers, looking slyly at Nicholas; ‘so we had better go partners, two against two.’"
+   ],
+   "mentions": [
+    "Bolder",
+    "Mr. Nickleby",
+    "Mrs. Nickleby"
    ]
   },
   {
@@ -362,6 +464,42 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 5303,
+   "passages": [
+    "‘They must be, I have no doubt,’ said Kate, humouring her good-natured little friend.",
+    "‘Let me proceed, ma’am, pray,’ said Ralph, interrupting his sister-in-law in the full torrent of her discourse.",
+    "‘Sit down, my dear,’ said the gentleman: first staring Miss Nickleby out of countenance, and then grinning in delight at the achievement."
+   ],
+   "mentions": [
+    "Kate",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2060,
+   "passages": [
+    "‘I don’t know how that may have been,’ returned Mrs. Nickleby: ‘but I know she had a very red face, so your argument goes for nothing.’",
+    "Newman darted a meaning glance at Kate, and replied with a strong emphasis on the last word of his answer, that Mr. Ralph Nickleby was well, and sent his love .",
+    "‘This house depresses and chills one,’ said Kate, ‘and seems as if some blight had fallen on it."
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Mantalini",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -375,6 +513,19 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 4416,
+   "passages": [
+    "‘Well, I couldn’t help saying, miss, if you was to kill me for it,’ said the attendant, ‘that I never see nobody look so vulgar as Miss Price this night.’",
+    "‘But come now, Fanny,’ said Miss Price, ‘I want to have a word or two with you about young Mr. Nickleby.’",
+    "‘Delightful embarrassment,’ thought Miss Squeers, ‘I have brought him to it, at last."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Miss Price",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Smike"
    ]
   },
   {
@@ -395,6 +546,18 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 5386,
+   "passages": [
+    "‘Come,’ said Squeers, evidently frightened, though he endeavoured to look otherwise, ‘you won’t save him this way.",
+    "‘If I catch him,’ said Squeers, ‘I’ll only stop short of flaying him alive.",
+    "He looked anxiously round for Smike, as he left the room, but he was nowhere to be seen."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Mrs. Nickleby",
+    "Smike",
+    "Yorkshireman"
    ]
   },
   {
@@ -473,6 +636,38 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 4578,
+   "passages": [
+    "‘A nasty night, Mr. Noggs!’ said the man in the nightcap, stepping in to light his candle.",
+    "‘Where will you sit, uncle?’ said Mrs. Kenwigs, in the full glow of family pride, which the appearance of her distinguished relation occasioned.",
+    "‘You know,’ said Miss Petowker, reproachfully, ‘that I dislike doing anything professional in private parties.’"
+   ],
+   "mentions": [
+    "Newman Noggs"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 5088,
+   "passages": [
+    "In the present instance, the pantomime consisted of a nod, and not a shake; so Nicholas took the answer as a favourable one.",
+    "‘Now, be advised by me,’ said Newman, speaking for the moment, in his earnestness, like any other man—‘make no effort to see even them, till he comes home.",
+    "‘I heard her cries,’ continued Nicholas, ‘and ran down, in time to prevent her setting fire to anything else."
+   ],
+   "mentions": [
+    "Miss Petowker",
+    "Mr. Crowl",
+    "Mr. Kenwigs",
+    "Mr. Lillyvick",
+    "Mrs. Kenwigs",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Smike",
+    "Wackford"
    ]
   },
   {
@@ -551,6 +746,23 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 7594,
+   "passages": [
+    "Into Manchester Buildings Nicholas turned, with the address of the great Mr. Gregsbury in his hand.",
+    "‘Have you any explanation to offer with reference to that question, sir?’ asked Mr. Pugstyles.",
+    "‘That is as much as to say that you had rather not accept the place, and that you consider fifteen shillings a week too little,’ said Mr. Gregsbury, ringing."
+   ],
+   "mentions": [
+    "Miss Petowker",
+    "Mr. Kenwigs",
+    "Mr. Lillyvick",
+    "Mr. Nickleby",
+    "Mrs. Kenwigs",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Smike"
    ]
   },
   {
@@ -585,6 +797,20 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3626,
+   "passages": [
+    "‘I came by her own appointment,’ said Kate; ‘I am—I am—to be employed here.’",
+    "‘We must have some more,’ said Mantalini; ‘we must have some discount out of old Nickleby to carry on the war with, demmit.’",
+    "‘Her father, eh?’ said Miss Knag, without the slightest depression of her voice."
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Miss Nickleby",
+    "Mr. Mantalini",
+    "Mrs. Nickleby"
    ]
   },
   {
@@ -614,6 +840,20 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 5319,
+   "passages": [
+    "‘Oh, dear!’ said Miss Knag; ‘but you must allow a great deal for inexperience, you know.’",
+    "‘Kate has improved even in this little time, I have no doubt,’ said Mrs Nickleby, glancing proudly at her daughter.",
+    "‘I beg your pardon, Madame Mantalini, what did you say last?’ asked Miss Knag, trembling."
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Miss Nickleby",
+    "Mr. Mantalini",
+    "Mrs. Nickleby"
    ]
   },
   {
@@ -671,6 +911,45 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 6252,
+   "passages": [
+    "‘Indeed!’ replied Kate, shrinking, though she scarce knew why, from her uncle’s cold glistening eye.",
+    "‘Oh, you’ve found your way into our neighbourhood, have you?’ said Sir Mulberry as his lordship sat down.",
+    "‘No, don’t,’ said Sir Mulberry, folding his crushed hat to lay his elbow on, and bringing himself still closer to the young lady; ‘upon my life, you oughtn’t to."
+   ],
+   "mentions": [
+    "Kate",
+    "Miss Knag",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 4678,
+   "passages": [
+    "‘So far as I am concerned,’ said Miss Knag, when the message had been delivered, with many ornaments of speech; ‘I could spare Miss Nickleby for evermore.’",
+    "Kate beckoned her not to retire, and Miss La Creevy took a seat in silence.",
+    "‘Why do you say “ if Nicholas has done what they say he has,” mama?’ asked Kate, with honest anger."
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Mantalini",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Smike"
    ]
   },
   {
@@ -730,6 +1009,22 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 4989,
+   "passages": [
+    "‘Well, Miss Nickleby, child,’ said Madame Mantalini, when Kate presented herself; ‘are you quite well again?’",
+    "‘My cup of happiness’s sweetener,’ said Mantalini, approaching his wife with a penitent air; ‘will you listen to me for two minutes?’",
+    "‘You are a good temper?’ asked Mrs. Wititterly, opening her eyes for an instant, and shutting them again."
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Miss Nickleby",
+    "Mr. Mantalini",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Tom"
    ]
   },
   {
@@ -745,6 +1040,18 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 6102,
+   "passages": [
+    "He looked again, and felt, for the moment, almost vexed that Kate was not there to exchange one word at parting.",
+    "To Godalming they came at last, and here they bargained for two humble beds, and slept soundly.",
+    "‘Poor fellow!’ said Nicholas, with a half-smile, ‘I wish it were a little more plump, and less haggard.’"
+   ],
+   "mentions": [
+    "Kate",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Smike"
    ]
   },
   {
@@ -860,6 +1167,20 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 4920,
+   "passages": [
+    "‘Many and many is the circuit this pony has gone,’ said Mr. Crummles, flicking him skilfully on the eyelid for old acquaintance’ sake.",
+    "‘Did you ever see such a set-out as that?’ whispered the actor, drawing him away, as Crummles left them to speak to his wife.",
+    "‘Very good,’ said the manager, opening the table drawer, and giving a roll of paper from it to Nicholas."
+   ],
+   "mentions": [
+    "Mr. Crummles",
+    "Mr. Johnson",
+    "Mrs. Kenwigs",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Smike"
    ]
   },
   {
@@ -908,6 +1229,27 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 6511,
+   "passages": [
+    "‘Confound these fellows!’ thought Nicholas; ‘they have come to breakfast, I suppose.",
+    "Her benefit night, when her friends and patrons bespeak the play,’ said Mr. Crummles.",
+    "‘Quite a new one,’ said Miss Snevellicci, ‘of which this gentleman is the author, and in which he plays; being his first appearance on any stage."
+   ],
+   "mentions": [
+    "Master Crummles",
+    "Miss Belvawney",
+    "Miss Bravassa",
+    "Miss Snevellicci",
+    "Mr. Crummles",
+    "Mr. Folair",
+    "Mr. Johnson",
+    "Mr. Lenville",
+    "Mrs Crummles",
+    "Mrs. Grudden",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tommy"
    ]
   },
   {
@@ -935,6 +1277,30 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 5106,
+   "passages": [
+    "‘I’ve got another novelty, Johnson,’ said Mr. Crummles one morning in great glee.",
+    "‘You ought to know, certainly,’ thought Nicholas; ‘but whether you do or not, is another question.’",
+    "‘Of course he knows it, love, and will never forget it,’ said Miss Ledrook."
+   ],
+   "mentions": [
+    "Led",
+    "Miss Bravassa",
+    "Miss Crummles",
+    "Miss Ledrook",
+    "Miss Petowker",
+    "Miss Snevellicci",
+    "Mr. Crummles",
+    "Mr. Curdle",
+    "Mr. Folair",
+    "Mr. Johnson",
+    "Mr. Lillyvick",
+    "Mrs Crummles",
+    "Mrs. Grudden",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Smike"
    ]
   },
   {
@@ -948,6 +1314,22 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 4190,
+   "passages": [
+    "‘Suppose,’ said Sir Mulberry, pausing with a morsel on the point of his fork, ‘suppose we go back to the subject of little Nickleby, eh?’",
+    "‘Well,’ he said, ‘p’raps you’re a little right, and p’raps you’re a little wrong—a little of both, Nickleby.",
+    "‘She is quite well, I’m obliged to you, my lord,’ returned Mrs. Nickleby, recovering."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Frederick",
+    "Miss Nickleby",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry"
    ]
   },
   {
@@ -968,6 +1350,26 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 5649,
+   "passages": [
+    "‘We have regretted it very often, I believe, Pyke?’ said the first gentleman.",
+    "And little Miss La Creevy had brought it home for inspection only two nights before.",
+    "‘I take an interest, my lord,’ said Mrs. Wititterly, with a faint smile, ‘such an interest in the drama.’"
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Frederick",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Nickleby",
+    "Mr. Pluck",
+    "Mr. Pyke",
+    "Mr. Wititterly",
+    "Mrs. Nickleby",
+    "Mrs. Wititterly",
+    "Ralph Nickleby",
+    "Sir Mulberry"
    ]
   },
   {
@@ -995,6 +1397,54 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 6583,
+   "passages": [
+    "‘And I never,’ added Mrs Nickleby, ‘was more delighted in my life than to observe last night, my dear, that your good sense had already told you this.",
+    "‘Not that ,’ said Mr. Wititterly, looking about him with a serious countenance.",
+    "‘Well,’ said Ralph, roughly enough; but still with something more of kindness in his manner than he would have exhibited towards anybody else."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Frederick",
+    "Miss Nickleby",
+    "Mr. Pluck",
+    "Mr. Pyke",
+    "Mr. Wititterly",
+    "Mrs. Nickleby",
+    "Mrs. Wititterly",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Sir Tumley Snuffim"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 3602,
+   "passages": [
+    "‘You are out of spirits,’ said Smike, on the night after the letter had been dispatched.",
+    "Mr. Folair turned his head—now ornamented with several fragments of the note—towards Nicholas, and with the same imperturbable dignity, briefly replied ‘No.’",
+    "‘Slave!’ returned Mr. Lenville, flourishing his right arm, and approaching Nicholas with a theatrical stride."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Kate",
+    "Miss Belvawney",
+    "Miss Bravassa",
+    "Miss Snevellicci",
+    "Mr. Crummles",
+    "Mr. Folair",
+    "Mr. Johnson",
+    "Mr. Lenville",
+    "Mrs. Grudden",
+    "Mrs. Lenville",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Smike"
    ]
   },
   {
@@ -1029,6 +1479,33 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 6155,
+   "passages": [
+    "‘Let me see,’ said Mr. Crummles, taking off his outlaw’s wig, the better to arrive at a cool-headed view of the whole case.",
+    "‘He is,’ said Mr. Snevellicci, ‘but he isn’t in Westminster Abbey, more’s the shame.",
+    "Mr. Lillyvick left his chair, walked straight up to the other end of the table, and fell upon him—literally fell upon him—instantaneously."
+   ],
+   "mentions": [
+    "Led",
+    "Master Crummles",
+    "Miss Bravassa",
+    "Miss Crummles",
+    "Miss Ledrook",
+    "Miss Petowker",
+    "Miss Snevellicci",
+    "Mr. Bulph",
+    "Mr. Crummles",
+    "Mr. Folair",
+    "Mr. Johnson",
+    "Mr. Lenville",
+    "Mr. Lillyvick",
+    "Mrs Crummles",
+    "Mrs. Grudden",
+    "Mrs. Lillyvick",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Smike"
    ]
   },
   {
@@ -1042,6 +1519,47 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 3033,
+   "passages": [
+    "Newman answered the summons, and Ralph raised his eyes stealthily to his face, as if he almost feared to read there, a knowledge of his recent thoughts.",
+    "‘Why, the truth is, Mr. Noggs,’ said Miss La Creevy, ‘that I have been out on a visit—the first visit I have made for fifteen years.’",
+    "‘I never thought of that,’ rejoined Newman, his countenance falling more and more."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Kate",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 4104,
+   "passages": [
+    "‘And yet you came along at a tidy pace too,’ observed the coachman, looking over his shoulder at Nicholas with no very pleasant expression of countenance.",
+    "‘It is remarkable too,’ thought Nicholas: ‘if it had been “Kate” or “Kate Nickleby,” I should not have been so much surprised: but “little Kate Nickleby!”’",
+    "‘You are a base and spiritless scoundrel!’ said Nicholas, ‘and shall be proclaimed so to the world."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Frederick",
+    "Madame Mantalini",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Crowl",
+    "Mr. Johnson",
+    "Mr. Mantalini",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Smike"
    ]
   },
   {
@@ -1055,6 +1573,52 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2834,
+   "passages": [
+    "At length a coach was heard to stop, and Newman ran out to light Nicholas up the stairs.",
+    "‘I will leave you nowhere,’ answered Nicholas—‘never again, Kate,’ he cried, moved in spite of himself as he folded her to his heart.",
+    "With which expressions of sorrow, Mrs. Nickleby gave fresh vent to her grief, and wept piteously."
+   ],
+   "mentions": [
+    "Kate",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Pluck",
+    "Mr. Pyke",
+    "Mr. Wititterly",
+    "Mrs. Nickleby",
+    "Mrs. Wititterly",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Sir Tumley Snuffim",
+    "Smike"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 6183,
+   "passages": [
+    "‘Then you are most immensely and outr-i-geously deaf,’ said Mr. Mantalini, ‘as deaf as a demnition post.’",
+    "‘If you have nothing more to say, my dear, to Mr. Nickleby,’ said Madame Mantalini, ‘we will take our leaves.",
+    "‘Ay, was I,’ rejoined Squeers, ‘and a precious bill the medical attendant brought in too; but I paid it though.’"
+   ],
+   "mentions": [
+    "Kate",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Mr. Mantalini",
+    "Mr. Nickleby",
+    "Mr. Pyke",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Tom",
+    "Wackford"
    ]
   },
   {
@@ -1135,6 +1699,23 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 6751,
+   "passages": [
+    "He was sure of Kate, but he knew his mother’s peculiarities, and was not quite so certain that Smike would find favour in the eyes of Mrs. Nickleby.",
+    "Still, the old gentleman stood there, glancing from placard to placard, and Nicholas could not forbear raising his eyes to his face again.",
+    "‘Brother Ned,’ said Nicholas’s friend, closing the room-door, ‘here is a young friend of mine whom we must assist."
+   ],
+   "mentions": [
+    "Kate",
+    "Miss La Creevy",
+    "Mr. Crummles",
+    "Mr. Pyke",
+    "Mrs. Grudden",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Sir Mulberry",
+    "Smike"
    ]
   },
   {
@@ -1162,6 +1743,19 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 3258,
+   "passages": [
+    "‘I’m not quite certain neither,’ said Mr. Kenwigs, arranging his shirt-collar, and walking slowly upstairs, ‘whether, as it’s a boy, I won’t have it in the papers.’",
+    "‘Why, ma’am,’ said Mr. Kenwigs, ‘it’s not exactly for me to say what they may be, or what they may not be.",
+    "Mr. Kenwigs looked a little curious too, but quite comfortable and unsuspecting."
+   ],
+   "mentions": [
+    "Miss Petowker",
+    "Mr. Kenwigs",
+    "Mr. Lillyvick",
+    "Mrs. Kenwigs",
+    "Mrs. Nickleby"
    ]
   },
   {
@@ -1203,6 +1797,23 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 7018,
+   "passages": [
+    "Tim Linkinwater turned pale, and tilting up his stool on the two legs nearest Nicholas, looked over his shoulder in breathless anxiety.",
+    "‘I wrote the entry in the cellar-book myself, sir, if you please,’ said David, in the tone of a man, quite confident in the strength of his facts.",
+    "‘I should suppose that the gentleman in the next house has as little to do with us,’ returned Nicholas."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Brother Ned",
+    "Kate",
+    "Mr. Linkinwater",
+    "Mr. Nickleby",
+    "Mr. Timothy Linkinwater",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater"
    ]
   },
   {
@@ -1216,6 +1827,27 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 6036,
+   "passages": [
+    "‘You never bestowed one thought upon yourself, I believe,’ returned Kate, smiling.",
+    "‘He’ll need the most he has, when I am well again,’ said Sir Mulberry Hawk, ‘let him fly where he will.’",
+    "The man looked from Squeers to Smike; but such mental faculties as the poor fellow possessed, had utterly deserted him."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Frederick",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Nickleby",
+    "Mr. Pluck",
+    "Mr. Pyke",
+    "Mr. Snawley",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Smike",
+    "Wackford"
    ]
   },
   {
@@ -1236,6 +1868,20 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 3464,
+   "passages": [
+    "‘Don’t deny it, ‘Tilda,’ said Miss Squeers, impressively, ‘because you have, and it’s no use to go attempting to say you haven’t.",
+    "‘And I stond threat for a soight o’ Lunnun, schoolmeasther,’ said John, vigorously attacking the pie.",
+    "‘Help thee!’ replied John, stopping his mouth again, the instant he had said this much."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Miss Price",
+    "Mr. Snawley",
+    "Smike",
+    "Wackford",
+    "Yorkshireman"
    ]
   },
   {
@@ -1258,6 +1904,27 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 6781,
+   "passages": [
+    "But of these he asked his way from time to time, and by dint of repeated inquiries, he at length reached the dwelling of Newman Noggs.",
+    "‘I’ll take this letter to him at once,’ said Nicholas, ‘if that’s the case.",
+    "‘I know she is; I know she must be, Newman!’ said Nicholas, wringing his hand."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Brother Ned",
+    "Charles",
+    "John Browdie",
+    "Kate",
+    "Miss Nickleby",
+    "Mr. Cheeryble",
+    "Mr. Linkinwater",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Smike",
+    "Tim Linkinwater"
    ]
   },
   {
@@ -1285,6 +1952,19 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 5004,
+   "passages": [
+    "She might have felt that it was the act of a good Christian to show by all means in her power, that the abused gentleman was neither the one nor the other.",
+    "What do you want, sir?’ said Mrs. Nickleby, addressing the intruder with a sort of simpering displeasure.",
+    "‘Why then, I just tell you this, Kate,’ returned Mrs. Nickleby, ‘that, he is nothing of the kind, and I am surprised you can be so imposed upon."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Mayor",
+    "Mrs. Nickleby",
+    "Smike",
+    "Venus"
    ]
   },
   {
@@ -1298,6 +1978,21 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4460,
+   "passages": [
+    "‘Tilly!’ said John to his lady, who was reclining half awake and half asleep upon a sofa.",
+    "‘He’s a bad ‘un,’ said John, wiping his eyes; ‘a very bad ‘un, is schoolmeasther.’",
+    "‘You, Mr. Browdie,’ said Miss Squeers, taking him up very quickly, ‘I pity."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Miss Price",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Smike",
+    "Wackford",
+    "Yorkshireman"
    ]
   },
   {
@@ -1327,6 +2022,27 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 5850,
+   "passages": [
+    "‘Why, what’s the matter?’ said Nicholas, moving hastily towards the door.",
+    "‘But it’s a most extraordinary thing about that register-office fellow!’ thought Nicholas.",
+    "‘Oh! if you don’t dispute it,’ said Tim, quite satisfied, ‘that’s another thing."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Brother Ned",
+    "Charles",
+    "John Browdie",
+    "Kate",
+    "Mr. Cheeryble",
+    "Mr. Nickleby",
+    "Mr. Timothy Linkinwater",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater",
+    "Tom",
+    "Yorkshireman"
    ]
   },
   {
@@ -1342,6 +2058,23 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 5957,
+   "passages": [
+    "And if there’s another man with him, as there will be—perhaps,’ said Ralph, checking himself, ‘let him wait too.’",
+    "‘I am obliged to wait here till the rain holds a little,’ said Ralph, looking abroad.",
+    "‘I tell my money pretty accurately, and generally keep it in my own custody,’ said Ralph."
+   ],
+   "mentions": [
+    "Lord Frederick",
+    "Madame Mantalini",
+    "Miss Knag",
+    "Mr. Mantalini",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry"
    ]
   },
   {
@@ -1355,6 +2088,24 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 5151,
+   "passages": [
+    "So said John Browdie, rubbing his hands with great joyousness, and looking round him with a ruddy shining face, quite in keeping with the declaration.",
+    "‘You bear upon your body certain marks I gave you,’ said Nicholas, looking quietly away, ‘and may talk in acknowledgment of them as much as you please.",
+    "‘You have shown your regard for her feelings well,’ said Nicholas, drawing his sister towards him."
+   ],
+   "mentions": [
+    "John Browdie",
+    "Kate",
+    "Miss La Creevy",
+    "Mr. Linkinwater",
+    "Mr. Snawley",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Smike",
+    "Wackford",
+    "Yorkshireman"
    ]
   },
   {
@@ -1389,6 +2140,22 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 5761,
+   "passages": [
+    "‘So deeply rooted does this horror of the man appear to be,’ said Nicholas, ‘that I can hardly believe he really is his son.",
+    "‘True kindness, considerate self-denying kindness, is not in his nature,’ returned Mr. Cheeryble.",
+    "She was so busily employed in arranging the pillows that Nicholas could not see her face, but as she stooped he thought he saw a tear fall."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Brother Ned",
+    "Charles",
+    "Mr. Cheeryble",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater"
    ]
   },
   {
@@ -1406,6 +2173,21 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 6344,
+   "passages": [
+    "‘I don’t believe he ever had an appetite,’ said Newman, ‘except for pounds, shillings, and pence, and with them he’s as greedy as a wolf.",
+    "‘Now,’ said Gride, ‘for the little plan I have in my mind to bring this about; because, I haven’t offered myself even to the father yet, I should have told you.",
+    "‘True,’ said Ralph, emphatically; ‘but you have still the power to advise; to state the reasons for and against; to hint a wish.’"
+   ],
+   "mentions": [
+    "Friend",
+    "Madeline",
+    "Mr. Bray",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -1442,6 +2224,30 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 4512,
+   "passages": [
+    "‘I will keep my word, as I have pledged it to her,’ said Nicholas, manfully.",
+    "‘I thought such a child as the Phenomenon must have been a closer; but it seems we are to have another.",
+    "‘I am happy to know a gentleman of such great distinction,’ said Nicholas, politely."
+   ],
+   "mentions": [
+    "Cheeryble Brothers",
+    "Frank",
+    "Madeline",
+    "Master Crummles",
+    "Miss Snevellicci",
+    "Mr. Crummles",
+    "Mr. Frank",
+    "Mr. Johnson",
+    "Mr. Lillyvick",
+    "Mrs Crummles",
+    "Mrs. Grudden",
+    "Mrs. Lillyvick",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater",
+    "Tom"
    ]
   },
   {
@@ -1462,6 +2268,27 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 6393,
+   "passages": [
+    "‘It wasn’t fancy, Kate, my dear, I’m certain of that,’ returned her mother.",
+    "‘Oh! yes, yes,’ said Kate, directly the whole figure of this singular visitor appeared in this abrupt manner.",
+    "This affording Mrs. Nickleby a favourable opportunity of explanation, she went about it straight."
+   ],
+   "mentions": [
+    "Charles",
+    "Frank",
+    "Kate",
+    "Madeline",
+    "Miss La Creevy",
+    "Miss Nickleby",
+    "Mr. Cheeryble",
+    "Mr. Frank",
+    "Mr. Linkinwater",
+    "Mr. Snawley",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater"
    ]
   },
   {
@@ -1484,6 +2311,21 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 5761,
+   "passages": [
+    "Sir Mulberry, in the same tone, bade the proprietor go to the devil, and turned to speak with his friends.",
+    "‘What have you to say to me, that you could not say yonder as well as here?’ returned his Mentor, disengaging his arm.",
+    "Captain Adams,’ said the young lord, looking hurriedly about him, and addressing one of those who had interposed, ‘let me speak with you, I beg.’"
+   ],
+   "mentions": [
+    "Colonel Chowser",
+    "Lord Frederick",
+    "Miss Nickleby",
+    "Mr. Pluck",
+    "Mr. Pyke",
+    "Mrs. Nickleby",
+    "Sir Mulberry"
    ]
   },
   {
@@ -1513,6 +2355,88 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 4425,
+   "passages": [
+    "‘Me, Peg, me,’ said Arthur Gride, tapping himself on the breast to render the reply more intelligible.",
+    "‘She’s half a witch, I think,’ said Arthur Gride, when he found himself again alone.",
+    "When he was released at night, he proceeded, with all the expedition he could use, to the city, and took up his old position behind the pump, to watch for Nicholas."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Friend",
+    "Madeline",
+    "Miss Cecilia Bobster",
+    "Mr. Brooker",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 5059,
+   "passages": [
+    "‘Then,’ said Nicholas, pressing onward, ‘I will act upon my first impulse, and go straight to Ralph Nickleby.’",
+    "‘He’s a violent youth at times,’ said Newman, looking after him; ‘and yet I like him for it.",
+    "‘Yes; uncle Lillyvick, I would,’ returned Miss Morleena, with the energy of both her parents combined; ‘but not aunt Lillyvick."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Madeline",
+    "Miss Morleena Kenwigs",
+    "Miss Petowker",
+    "Morleena",
+    "Mr. Kenwigs",
+    "Mr. Lillyvick",
+    "Mrs. Kenwigs",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 6780,
+   "passages": [
+    "‘Miss Bray expects an inclosure perhaps,’ said Nicholas, speaking very distinctly, and with an emphasis she could scarcely misunderstand.",
+    "Long before Nicholas ceased to speak, the young lady buried her face in her hands, and gave her tears free way.",
+    "‘There’s a change come over you, Mrs. Peg,’ said Arthur, following her out with his eyes."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Madeline",
+    "Miss Bray",
+    "Mr. Bray",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Peg Sliderskew",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 4751,
+   "passages": [
+    "‘Faugh!’ said Peg, grubbing, in the discharge of her domestic functions, among a scanty heap of ashes in the rusty grate.",
+    "‘You see what a dry, shrivelled, withered old chip it is,’ returned Ralph, when the other was at length silent.",
+    "‘You will remain, girl, will you?’ said Ralph, turning upon Kate again, ‘to be hauled downstairs like a drunken drab, as I swear you shall if you stop here?"
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Kate",
+    "Madeline",
+    "Mr. Bray",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Peg Sliderskew",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -1526,6 +2450,84 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 5119,
+   "passages": [
+    "‘I know you have had great experience, dear mama,’ said Kate; ‘I mean that perhaps you don’t quite understand all the circumstances in this instance.",
+    "‘Upon my word, mother,’ said Nicholas, laughing, ‘as well as I remember, I should call it a kind of Composite, or mixed nose.",
+    "‘I am very much disturbed by what you tell me,’ said Nicholas, after a little reflection, ‘though I yet hope you may be mistaken.’"
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Brother Ned",
+    "Charles",
+    "Frank",
+    "Kate",
+    "Lord Chancellor",
+    "Madeline",
+    "Miss Bray",
+    "Mr. Frank",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 5077,
+   "passages": [
+    "‘The coach,’ said Ralph after a time, during which he had struggled like some strong man against a fit.",
+    "‘Well, Mr. Squeers,’ he said, welcoming that worthy with his accustomed smile, of which a sharp look and a thoughtful frown were part and parcel: ‘how do you do?’",
+    "‘How often have I told you,’ said Ralph, ‘and how often am I to tell you, that you run no risk?"
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Peg Sliderskew",
+    "Ralph Nickleby",
+    "Smike"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 4369,
+   "passages": [
+    "‘The pigs is well,’ said Mr. Squeers, ‘the cows is well, and the boys is bobbish.",
+    "‘What’s the reason,’ said Mr. Squeers, deriving fresh facetiousness from the bottle; ‘what’s the reason of rheumatics?",
+    "‘There!’ said Squeers; ‘you poke the pieces between the bars, and make up a good fire, and I’ll read the while."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Cobbey",
+    "Frank",
+    "Madeline",
+    "Mrs Sliderskew",
+    "Newman Noggs",
+    "Peg Sliderskew",
+    "Ralph Nickleby"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 2483,
+   "passages": [
+    "Once, Kate was lost, and after an hour of fruitless search, they found her, fast asleep, under that tree which shades my father’s grave.",
+    "‘Do you remember,’ said Smike, in a low voice, and glancing fearfully round, ‘do you remember my telling you of the man who first took me to the school?’",
+    "‘You say well,’ returned Nicholas at length, ‘and comfort me very much, dear fellow."
+   ],
+   "mentions": [
+    "Kate",
+    "Mrs. Nickleby",
+    "Smike"
    ]
   },
   {
@@ -1539,6 +2541,54 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 6130,
+   "passages": [
+    "After waiting for another half-hour, he dispatched the woman who kept his house to Newman’s lodging, to inquire if he were ill, and why he had not come or sent.",
+    "‘Tell him that I saw him through the window-blind above, as I crossed the road just now, and that I would speak to him on business,’ said Ralph.",
+    "‘As nobody bids me to a seat,’ said Ralph, looking round, ‘I’ll take one, for I am fatigued with walking."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Brother Charles",
+    "Brother Ned",
+    "Charles",
+    "Cheeryble Brothers",
+    "Frank",
+    "Madeline",
+    "Mr. Cheeryble",
+    "Mr. Nickleby",
+    "Mr. Snawley",
+    "Mrs. Nickleby",
+    "Mrs. Snawley",
+    "Newman Noggs",
+    "Peg Sliderskew",
+    "Ralph Nickleby",
+    "Smike",
+    "Tim Linkinwater"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 4903,
+   "passages": [
+    "‘You have been drinking,’ said Ralph, ‘and have not yet slept yourself sober.’",
+    "‘Mr. Nickleby, there is terrible news for you, and I am sent to beg you will come with me directly,’ said a voice he seemed to recognise.",
+    "He started back, for he found that he confronted—not Nicholas, as he had supposed, but Brooker."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Charles",
+    "Madeline",
+    "Mr. Brooker",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Smike",
+    "Tim Linkinwater",
+    "Wackford"
    ]
   },
   {
@@ -1552,6 +2602,50 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 4269,
+   "passages": [
+    "When he awoke, he found Kate sitting by his bedside, who, seeing that he had opened his eyes, stooped down to kiss him.",
+    "‘N—n—no,’ said Kate timidly, tracing some pattern upon the ground with her little foot.",
+    "‘Gone out with Mr. Trimmers, about getting that unfortunate man into the hospital, and sending a nurse to his children,’ said Tim."
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Charles",
+    "Cheeryble Brothers",
+    "Dick",
+    "Frank",
+    "Kate",
+    "Madeline",
+    "Miss Bray",
+    "Miss La Creevy",
+    "Mr. Brooker",
+    "Mr. Cheeryble",
+    "Mr. Frank",
+    "Mr. Linkinwater",
+    "Mr. Ned",
+    "Mr. Nickleby",
+    "Mr. Trimmers",
+    "Mrs. Nickleby",
+    "Ralph Nickleby",
+    "Tim Linkinwater"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 2439,
+   "passages": [
+    "As he passed here, Ralph called to mind that he had been one of a jury, long before, on the body of a man who had cut his throat; and that he was buried in this place.",
+    "Dying beside Nicholas, loving him, and looking upon him as something like an angel.",
+    "It was not like it; but it was Ralph who spoke, and so he said."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Ralph Nickleby"
    ]
   },
   {
@@ -1565,6 +2659,29 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 4211,
+   "passages": [
+    "‘Now, my dears,’ said Mrs. Nickleby, when they had rendered becoming honour to the bidding, and Tim had taken his departure, ‘what does this mean?’",
+    "‘Now, Frank,’ said the old gentleman, ‘you were the immediate means of recovering this deed.",
+    "Why on earth should Miss La Creevy and Tim Linkinwater have said all this in a whisper?"
+   ],
+   "mentions": [
+    "Brother Charles",
+    "Charles",
+    "Cheeryble Brothers",
+    "Dick",
+    "Frank",
+    "Kate",
+    "Madeline",
+    "Miss La Creevy",
+    "Mr. Cheeryble",
+    "Mr. Frank",
+    "Mr. Linkinwater",
+    "Mr. Nickleby",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Tim Linkinwater"
    ]
   },
   {
@@ -1578,6 +2695,26 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 3715,
+   "passages": [
+    "Drawing her after him, Nicholas crept down the steps and looked into a small boarded cellar.",
+    "‘I might ha’ knowa’d,’ said John, ‘that nobody but thou would ha’ coom wi’ sike a knock as you.",
+    "‘I must return tomorrow,’ said Nicholas, ‘but I mean to dine with you today, and if Mrs. Browdie can give me a bed—’"
+   ],
+   "mentions": [
+    "Fanny",
+    "Frank",
+    "John Browdie",
+    "Kate",
+    "Madame Mantalini",
+    "Madeline",
+    "Mr. Mantalini",
+    "Mrs. Nickleby",
+    "Smike",
+    "Tim Linkinwater",
+    "Wackford",
+    "Yorkshireman"
    ]
   },
   {
@@ -1598,6 +2735,27 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 1070,
+   "passages": [
+    "Before many years elapsed, the business began to be carried on in the names of ‘Cheeryble and Nickleby,’ so that Mrs. Nickleby’s prophetic anticipations were realised at last.",
+    "Mrs. Sliderskew went beyond the seas at nearly the same time as Mr. Squeers, and in the course of nature never returned.",
+    "The first act of Nicholas, when he became a rich and prosperous merchant, was to buy his father’s old house."
+   ],
+   "mentions": [
+    "Arthur Gride",
+    "Cheeryble Brothers",
+    "Dick",
+    "Frank",
+    "Kate",
+    "Madeline",
+    "Miss La Creevy",
+    "Mr. Brooker",
+    "Mrs. Nickleby",
+    "Newman Noggs",
+    "Ralph Nickleby",
+    "Sir Mulberry",
+    "Tim Linkinwater"
    ]
   }
  ]

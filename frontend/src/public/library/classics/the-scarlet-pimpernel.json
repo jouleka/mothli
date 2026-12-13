@@ -1,7 +1,7 @@
 {
  "slug": "the-scarlet-pimpernel",
  "rank": 244,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 60,
  "title": "The Scarlet Pimpernel",
  "author": "Emmuska Orczy Orczy, Baroness",
@@ -78,6 +78,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2748,
+   "passages": [
+    "Sergeant Grospierre had been sent to the guillotine for allowing a whole family of aristos to slip out of the North Gate under his very nose.",
+    "“Grospierre was at the gate, keeping good watch,” began Bibot, pompously, as the crowd closed in round him, listening eagerly to his narrative.",
+    "“Hé! la mère!” said Bibot to one of these horrible hags, “what have you got there?”"
    ]
   },
   {
@@ -177,6 +183,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3098,
+   "passages": [
+    "As Sally came in, laughing through her frowns, and displaying a row of dazzling white teeth, she was greeted with shouts and chorus of applause.",
+    "“I don’t ’xpect nothing, Mr. Jellyband,” he said.",
+    "“Well, Mr. Jellyband,” said Mr. Hempseed, sententiously, “you know what the Scriptures say: ‘Let ’im ’oo stands take ’eed lest ’e fall.’”"
+   ],
+   "mentions": [
+    "Englishman"
    ]
   },
   {
@@ -215,6 +230,23 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2534,
+   "passages": [
+    "“I think I see’d my Lord Antony’s horse out in the yard, father,” she said, as she ran across the coffee-room.",
+    "“You need have no fear of that, my lord,” said Sally, who all this while had been busy setting the table for supper.",
+    "She looked a very dainty picture of English rural life, and no wonder that the susceptible young Frenchman could scarce take his eyes off her pretty face."
+   ],
+   "mentions": [
+    "Englishman",
+    "Miss Sally",
+    "Mr. Fox",
+    "Mr. Harry Waite",
+    "Mr. Hempseed",
+    "Mr. Jellyband",
+    "Mr. Pitt",
+    "Sally",
+    "Sir Andrew Ffoulkes"
    ]
   },
   {
@@ -249,6 +281,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2536,
+   "passages": [
+    "“Ah, Monsieur,” said the Comtesse, as with a slightly trembling hand she conveyed her glass to her lips, “I scarcely dare to hope.”",
+    "Lord Antony and Sir Andrew had said nothing to interrupt the Comtesse whilst she was speaking.",
+    "“The women even, in France, have been more bitter against us aristocrats than the men,” said the Vicomte, with a sigh."
+   ],
+   "mentions": [
+    "Englishman",
+    "Lady Blakeney",
+    "Lord Antony",
+    "Mr. Jellyband",
+    "Sally",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
    ]
   },
   {
@@ -271,6 +318,23 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1749,
+   "passages": [
+    "“Suzanne, come with me at once—I wish it,” said the Comtesse, peremptorily.",
+    "“Hello! my Lord Tony, why—what are you doing here in Dover?” she said merrily.",
+    "Sir Andrew’s eyes followed the pretty little figure, until it had quite disappeared, then they met Lady Blakeney’s with unassumed merriment."
+   ],
+   "mentions": [
+    "Lady Blakeney",
+    "Lord Antony",
+    "Lord Tony",
+    "Mr. Jellyband",
+    "Sally",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne",
+    "Vicomte"
    ]
   },
   {
@@ -293,6 +357,64 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3295,
+   "passages": [
+    "Those friends who knew, laughed to scorn the idea that Marguerite St. Just had married a fool for the sake of the worldly advantages with which he might endow her.",
+    "“Lud, Sir Andrew,” said Marguerite, with one of her merry infectious laughs, “look on that pretty picture—the English turkey and the French bantam.”",
+    "“Demmed smart that now, wasn’t it?” he said, turning pleasantly to the Vicomte."
+   ],
+   "mentions": [
+    "Englishman",
+    "Lady Blakeney",
+    "Lord Antony",
+    "Lord Tony",
+    "Marguerite Blakeney",
+    "Mr. Jellyband",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne",
+    "Vicomte"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2058,
+   "passages": [
+    "“Armand!” said Marguerite Blakeney, as soon as she saw him approaching from the distance, and a happy smile shone on her sweet face, even through the tears.",
+    "“Hush!—” said Armand, instinctively, as he threw a quick, apprehensive glance around him.",
+    "And Marguerite could not speak to her brother about the secrets of her heart; she hardly understood them herself, she only knew that, in the midst of luxury, she felt lonely and unhappy."
+   ],
+   "mentions": [
+    "Armand",
+    "Lady Blakeney",
+    "Marguerite Blakeney",
+    "Sir Percy"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3778,
+   "passages": [
+    "St. Cyr and his kind had found their masters, in those same plebeians whom they had despised.",
+    "She had resumed her walk towards the inn, and Chauvelin turned and walked beside her.",
+    "Listen!—I have been sent over here by the Republican Government as its representative: I present my credentials to Mr. Pitt in London to-morrow."
+   ],
+   "mentions": [
+    "Armand",
+    "Englishman",
+    "Lady Blakeney",
+    "Lord Tony",
+    "Marguerite Blakeney",
+    "Mr. Jellyband",
+    "Mr. Pitt",
+    "Sally",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
    ]
   },
   {
@@ -306,6 +428,24 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2180,
+   "passages": [
+    "“I say, Jelly, has everyone gone?” asked Lord Tony, as the worthy landlord still busied himself clearing away glasses and mugs.",
+    "“Then here’s to her very good health,” said jovial Lord Tony.",
+    "“You are to read these instructions and commit them to memory,” said Sir Andrew, “then destroy them.”"
+   ],
+   "mentions": [
+    "Armand",
+    "Lady Blakeney",
+    "Lord Antony",
+    "Lord Tony",
+    "Marguerite Blakeney",
+    "Mr. Jellyband",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne",
+    "Vicomte"
    ]
   },
   {
@@ -347,6 +487,24 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4920,
+   "passages": [
+    "Pale and tearful, the Comtesse was leaning back in her chair, listening horror-struck to this brief and graphic account of what went on in her own misguided country.",
+    "He felt, though Marguerite still held her head steadily averted from him, that her every nerve was strained to hear what he had to say.",
+    "But having found this tiny scrap of paper, my intention was that they should be in London, in time to attend my Lord Grenville’s ball."
+   ],
+   "mentions": [
+    "Armand",
+    "Lady Blakeney",
+    "Lord Antony",
+    "Marguerite Blakeney",
+    "Mr. Pitt",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne",
+    "Vicomte",
+    "la Comtesse"
    ]
   },
   {
@@ -360,6 +518,64 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2033,
+   "passages": [
+    "But Chauvelin was not the man to trouble himself about these social amenities, which he called mere incidents in his diplomatic career.",
+    "He bowed very low, whilst the Prince returned his salute with a curt nod of the head.",
+    "Then, indicating her daughter, who stood timidly by her side: “My daughter Suzanne, Monseigneur,” she said."
+   ],
+   "mentions": [
+    "Englishman",
+    "King Louis",
+    "Lady Blakeney",
+    "Lord Grenville",
+    "M. Chauvelin",
+    "Marguerite Blakeney",
+    "Monsieur Chauvelin",
+    "Mr. Pitt",
+    "Sir Percy",
+    "Suzanne",
+    "Vicomte",
+    "la Comtesse"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2854,
+   "passages": [
+    "He had set a price upon Armand’s head, and left it to her to pay or not, as she chose.",
+    "Sir Andrew was standing with his back to her and close to a table upon which stood a massive silver candelabra.",
+    "“You will forgive me, Lady Blakeney,” said Sir Andrew, now as calm as she was herself, “if I resume the interesting occupation which you had interrupted?”"
+   ],
+   "mentions": [
+    "Armand",
+    "Lady Blakeney",
+    "Lord Antony",
+    "Lord Hastings",
+    "Marguerite Blakeney",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 815,
+   "passages": [
+    "The few words which Marguerite Blakeney had managed to read on the half-scorched piece of paper, seemed literally to be the words of Fate.",
+    "When the minuet was over, she asked Sir Andrew to take her into the next room."
+   ],
+   "mentions": [
+    "Armand",
+    "Lady Blakeney",
+    "Marguerite Blakeney",
+    "Sir Andrew Ffoulkes",
+    "Suzanne"
    ]
   },
   {
@@ -396,6 +612,65 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2651,
+   "passages": [
+    "Escorted by a Cabinet Minister, she had once more found her way to the tiny boudoir, still the most deserted among all the rooms.",
+    "The moment he had disappeared, Chauvelin slipped into the room, and the next instant stood calm and impassive by her side.",
+    "When we all came upstairs again, Lady Portarles buttonholed him and started on the subject of pretty Mlle. Suzanne de Tournay."
+   ],
+   "mentions": [
+    "Armand",
+    "Englishman",
+    "Lady Blakeney",
+    "Lady Portarles",
+    "Lord Grenville",
+    "Marguerite Blakeney",
+    "Mlle. Suzanne",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1734,
+   "passages": [
+    "“Will your ladyship honour me with the contredanse until your coach is ready?” asked Lord Fancourt.",
+    "“Only the agent of the French Government, M. Chauvelin, equally fast asleep in another corner,” he said.",
+    "“I remember my promise,” he said quietly; “the day that the Scarlet Pimpernel and I meet on French soil, St. Just will be in the arms of his charming sister.”"
+   ],
+   "mentions": [
+    "Armand",
+    "Cabinet Minister",
+    "Lady Blakeney",
+    "Lord Fancourt",
+    "Lord Grenville",
+    "M. Chauvelin",
+    "Marguerite Blakeney",
+    "Scarlet Pimpernel",
+    "Sir Percy"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 5029,
+   "passages": [
+    "Soon London houses were left behind, and rattling over old Hammersmith Bridge, Sir Percy was driving his bays rapidly towards Richmond.",
+    "“I’ faith, Madame,” he said, “then you will pardon me, if my dull wits cannot accompany you there.”",
+    "“I pray you, Madame,” he said, whilst his voice shook almost as much as hers, “in what way can I serve you?”"
+   ],
+   "mentions": [
+    "Armand",
+    "Lord Grenville",
+    "M. Chauvelin",
+    "Marguerite Blakeney",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
    ]
   },
   {
@@ -409,6 +684,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2452,
+   "passages": [
+    "When Marguerite reached her room, she found her maid terribly anxious about her.",
+    "It certainly was not there when she came upstairs; had Louise dropped it? or was some tantalising spook at play, showing her fairy letters where none existed?",
+    "She stood on one side whilst he jumped on to Sultan’s back, then, as he galloped out of the gates, she waved him a final “Adieu.”"
+   ],
+   "mentions": [
+    "Armand",
+    "Lord Fancourt",
+    "Marguerite Blakeney",
+    "Scarlet Pimpernel",
+    "Sir Percy"
    ]
   },
   {
@@ -429,6 +717,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1554,
+   "passages": [
+    "In answer to her eager inquiries, Louise brought back the news that the groom had come home with Sultan, having left Sir Percy in London.",
+    "Marguerite thought of all this on this bright October morning as she glanced along the corridor.",
+    "Marguerite knew very little about her, except that she had died abroad, ailing in body as well as in mind, when Percy was still a lad."
+   ],
+   "mentions": [
+    "Armand",
+    "Lord Grenville",
+    "Marguerite Blakeney",
+    "Sir Percy",
+    "Suzanne"
    ]
   },
   {
@@ -449,6 +750,48 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3220,
+   "passages": [
+    "At what particular moment the strange doubt first crept into Marguerite’s mind, she could not herself afterwards have said.",
+    "In betraying a nameless stranger to his fate in order to save her brother, had Marguerite Blakeney sent her husband to his death?",
+    "This she meant to do, if God gave her wits and strength."
+   ],
+   "mentions": [
+    "Armand",
+    "Lord Grenville",
+    "Lord Hastings",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2367,
+   "passages": [
+    "Among all Percy’s friends who were enrolled under his daring banner, she felt that she would prefer to confide in Sir Andrew Ffoulkes.",
+    "“God forbid, Lady Blakeney,” said the young man at last, “that I should attribute such evil motives to you, but . . .”",
+    "If you will not help me, Sir Andrew, I would still strive to save my husband."
+   ],
+   "mentions": [
+    "Armand",
+    "King George",
+    "Lady Blakeney",
+    "Lord Hastings",
+    "Lord Tony",
+    "M. Chauvelin",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne"
    ]
   },
   {
@@ -462,6 +805,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2708,
+   "passages": [
+    "She knew that Sir Andrew—who would have to provide himself with clothes befitting a lacquey—could not possibly reach Dover for at least a couple of hours.",
+    "For some time now, she had realised that the beautiful warm October’s day, so happily begun, had turned into a rough and cold night.",
+    "“Now tell me,” she said eagerly, as soon as Jellyband had gone from the room, “tell me all your news.”"
+   ],
+   "mentions": [
+    "Comtesse de Tournay",
+    "Frenchman",
+    "Lady Blakeney",
+    "Marguerite Blakeney",
+    "Miss Sally",
+    "Mr. Jellyband",
+    "Percy",
+    "Sally",
+    "Scarlet Pimpernel",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
    ]
   },
   {
@@ -475,6 +837,43 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3253,
+   "passages": [
+    "When she came downstairs, she found Sir Andrew Ffoulkes sitting in the coffee-room.",
+    "Sir Andrew evidently knew the road, for he had walked unerringly in the dark, and had not asked his way from anyone.",
+    "“I pray you,” said Marguerite, “keep the creature in a good temper, so that he may answer the questions we must put to him.”"
+   ],
+   "mentions": [
+    "Englishman",
+    "Marguerite Blakeney",
+    "Percy",
+    "Sally",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2346,
+   "passages": [
+    "“Hush!” he said in genuine alarm, for she had talked quite loudly, in the fulness of her glee, “the very walls have ears in France, these days.”",
+    "“Silent again, Sir Andrew?” she said with some impatience.",
+    "“Nothing could be better,” said Marguerite in English; she at once realised the advantages such a position hidden from view would give her."
+   ],
+   "mentions": [
+    "Armand",
+    "Brogard",
+    "Englishman",
+    "Lord Grenville",
+    "Lord Tony",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy"
    ]
   },
   {
@@ -495,6 +894,19 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2305,
+   "passages": [
+    "It was because she watched these preparations that Marguerite found the time slipping by more pleasantly.",
+    "She heard Brogard’s shuffling footsteps, as he came out of the inner room, muttering his usual string of oaths.",
+    "Chauvelin wished that the fugitives should be left in false security waiting in their hidden retreat until Percy joined them."
+   ],
+   "mentions": [
+    "Brogard",
+    "Englishman",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel"
    ]
   },
   {
@@ -508,6 +920,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2864,
+   "passages": [
+    "He wore the magnificent coat and riding-suit which he had on when Marguerite last saw him at Richmond, so many hours ago.",
+    "“La!” said Sir Percy, with a good-humoured grin, “it did that quite, didn’t it—er—M.—er—Chaubertin?”",
+    "You are in a hurry, sir,” he added, as Chauvelin once again took out his watch; “an appointment, perhaps. . . ."
+   ],
+   "mentions": [
+    "Brogard",
+    "Captain Jutley",
+    "Desgas",
+    "Englishman",
+    "Frenchman",
+    "Lady Blakeney",
+    "M. Chauvelin",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel",
+    "Sir Percy"
    ]
   },
   {
@@ -521,6 +952,104 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3052,
+   "passages": [
+    "He managed to reach the door just as Desgas’ knock was heard on the outside.",
+    "Desgas had left Chauvelin moodily pacing up and down the room, whilst he himself waited outside for the return of the man whom he had sent in search of Reuben.",
+    "“On the road which the Englishman took, Miquelon is the nearest village, not two leagues from here.”"
+   ],
+   "mentions": [
+    "Brogard",
+    "Captain Jutley",
+    "Desgas",
+    "Englishman",
+    "Frenchman",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2584,
+   "passages": [
+    "Then a few minutes later, she heard the Jew’s husky voice again, evidently shouting to his nag, then the rumble of wheels, and noise of a rickety cart bumping over the rough road.",
+    "“Are we a long way yet from Miquelon?” asked Chauvelin from time to time.",
+    "“You have seen the stranger?” asked Chauvelin, eagerly."
+   ],
+   "mentions": [
+    "Armand",
+    "Brogard",
+    "Desgas",
+    "Englishman",
+    "Jew",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 3191,
+   "passages": [
+    "Chauvelin and Desgas, followed by the soldiers, had turned off sharply to the right of the road, apparently on to the footpath, which led to the cliffs.",
+    "“There is no question of ‘but’ or of any argument,” said Chauvelin, in a tone that made the timid old man tremble from head to foot.",
+    "She heard nothing save the soft and measured footsteps of Percy’s enemies on in front; she saw nothing but—in her mind’s eye—that wooden hut, and he, her husband, walking blindly to his doom."
+   ],
+   "mentions": [
+    "Desgas",
+    "Englishman",
+    "Jew",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1523,
+   "passages": [
+    "Desgas evidently obeyed, for Marguerite heard him creeping away along the stony cliff, then she felt that a pair of warm, thin, talon-like hands took hold of both her own, and held them in a grip of steel.",
+    "“What I want you to do to ensure Armand’s safety is a very simple thing, dear lady.”",
+    "Suddenly from somewhere, not very far away, a cheerful, strong voice was heard singing “God save the King!”"
+   ],
+   "mentions": [
+    "Armand",
+    "Desgas",
+    "Englishman",
+    "Jew",
+    "Marguerite Blakeney",
+    "Scarlet Pimpernel",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 4238,
+   "passages": [
+    "“You think?—You? . . .” said Chauvelin, almost choking with fury, “and you let them go . . .”",
+    "“Yes,” said Chauvelin, with eager impatience, “she had shoved off some time ago, you said, and the nearest creek is a mile further on.”",
+    "The howls of the Jew behind him, undergoing his punishment, sent a balm through his heart, overburdened as it was with revengeful malice."
+   ],
+   "mentions": [
+    "Armand",
+    "Desgas",
+    "Englishman",
+    "Jew",
+    "Lady Blakeney",
+    "Marguerite Blakeney",
+    "Percy",
+    "Scarlet Pimpernel",
+    "Sir Percy"
    ]
   },
   {
@@ -541,6 +1070,28 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3880,
+   "passages": [
+    "Suddenly . . . a sound . . . the strangest, undoubtedly, that these lonely cliffs of France had ever heard, broke the silent solemnity of the shore.",
+    "Chauvelin had ordered them on pain of death not to stir until the tall Englishman came.",
+    "I’ll bear it,” said Sir Andrew, with a merry laugh, “seeing that you are alive to give it. . . ."
+   ],
+   "mentions": [
+    "Armand",
+    "Desgas",
+    "Englishman",
+    "Jew",
+    "Lady Blakeney",
+    "Lord Grenville",
+    "M. Chauvelin",
+    "Margot",
+    "Marguerite Blakeney",
+    "Mlle. Suzanne",
+    "Percy",
+    "Sir Andrew Ffoulkes",
+    "Sir Percy",
+    "Suzanne"
    ]
   }
  ]

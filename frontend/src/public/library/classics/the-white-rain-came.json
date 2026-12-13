@@ -1,7 +1,7 @@
 {
  "slug": "the-white-rain-came",
  "rank": 70,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 78055,
  "title": "The White Rain Came",
  "author": "Sam Merwin, Jr.",
@@ -58,6 +58,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2874,
+   "passages": [
+    "Standing before the altar, directly in back of her twin, Revere Fenlay, and his bride, Lao Mei-O’Connell, she felt acutely homesick for Earth.",
+    "“Come on, vinral ,” said Rolf, using the Martian term of endearment as he gathered her in with his huge left hand.",
+    "“Radioactive?” said Lynne, wondering why she hadn’t heard of such a deposit."
    ]
   },
   {
@@ -85,6 +91,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2502,
+   "passages": [
+    "Moving uneasily in her seat as she smoked a cigarette of excellent canalside leaf, Lynne felt her homesickness vanish.",
+    "It was, Lynne decided, the most frighteningly disheartening of vicious cycles.",
+    "Involuntarily Lynne began to shake her head in refusal, telling herself that Tony had chosen a very poor time to urge indulgence in lichenwasser."
+   ],
+   "mentions": [
+    "Joanna",
+    "Lynne",
+    "Rolf"
    ]
   },
   {
@@ -105,6 +122,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2529,
+   "passages": [
+    "Lynne and Tony Willis were still discussing the problem when a somewhat haggard Rolf Marcein came in.",
+    "Lynne glanced at Rolf, and saw that beads of sweat were studding his brow as he pondered the visual-grid.",
+    "She turned away, shuddering, from the screen, only to be recalled by an urgent thought-summons from Rolf."
+   ],
+   "mentions": [
+    "Earthmen",
+    "Juan",
+    "Lynne",
+    "Rana",
+    "Rolf"
    ]
   },
   {
@@ -141,6 +171,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3290,
+   "passages": [
+    "“I’m going to land right beside those other ships—if I don’t go crazy first,” said Rolf.",
+    "Again Lynne’s nose itched infuriatingly, but this time she soon forgot her discomfort and she and Rolf linked minds and began sending to Nampura Depot.",
+    "Finally, when Lynne found herself able to move objects about in the control cabin, abetted by Rolf’s mind-power, she said, “Well, what do you think?”"
+   ],
+   "mentions": [
+    "Earthmen",
+    "Lynne",
+    "Revere",
+    "Rolf"
    ]
   },
   {
@@ -163,6 +205,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2460,
+   "passages": [
+    "Officially, you violated a security regulation, but since you saved what was left of Callisto Mission, they’re going to slip you a citation under the table.",
+    "Resentfully, Lynne thought she might as well have gotten herself married to the legendary old-fashioned country general practitioner of nineteenth century America.",
+    "Then Rolf and a couple of Station hands, leaving all electronic gadgets turned off, approached via tracto-scooter and went down the shaft."
+   ],
+   "mentions": [
+    "Joanna",
+    "Juan",
+    "Lieutenant Patrick Suzuki",
+    "Lynne",
+    "Rana",
+    "Revere",
+    "Rolf"
    ]
   },
   {
@@ -176,6 +233,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2757,
+   "passages": [
+    "Rana, looking scared in retrospect, nodded slowly, and Revere said, “It’s on the record.”",
+    "“By using the same techniques used to harness electricity on Earth,” said Lynne.",
+    "And then came the thunderclaps, rolling like drumfire over the flat Martian plain."
+   ],
+   "mentions": [
+    "Goldberg",
+    "Juan",
+    "Lynne",
+    "Mr. Radchev",
+    "Rana",
+    "Revere",
+    "Rolf",
+    "Tony"
    ]
   }
  ]

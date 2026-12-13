@@ -233,7 +233,18 @@
 .lb-cast { margin-top: clamp(26px, 3vw, 38px); }
 .pp-article .lb-cast-head h2 { margin: 0; }
 .lb-cast-head h2:focus { outline-offset: 4px; }
-.lb-cast-how { margin: 0; font: 400 18px/1.5 var(--m-book); color: var(--m-body); }
+/* The native list stays usable if the enhancement fails. Match the height of
+ * the picker before it mounts, even when the list has thousands of entries. */
+.lb-fallback > summary {
+  box-sizing: border-box;
+  min-height: 96px;
+  padding: 28px 0;
+  margin-top: 6px;
+  cursor: pointer;
+  color: var(--m-mothli-ink);
+  font: 600 18px/1.5 var(--m-ui);
+}
+.lb-fallback > summary:focus-visible { outline: 2px solid var(--m-accent); }
 
 /* the picker: "I've read up to", sticky under the header while the cast scrolls by */
 .lb-picker {
@@ -716,7 +727,7 @@
   .pp-article .lb-hero .lb-button { padding: 10px 16px; min-height: 48px; font-size: 15px; }
   .lb-hero-detail .lb-cta { gap: 0 14px; }
   .pp-article .lb-skip { font-size: 14px; }
-  .lb-picker { margin-top: 8px; }
+  .lb-picker, .lb-fallback > summary { margin-top: 8px; }
   .lb-step { width: 52px; min-height: 56px; }
   .lb-tools { margin: 14px 0; }
   .lb-find { width: 100%; }
@@ -830,3 +841,15 @@
 .pp-article .lb-recap > p { max-width: 65ch; margin: 0 0 18px; font: 400 20px/1.45 var(--m-book); }
 .pp-article .lb-recap .lb-discuss { border-top: 1px solid var(--m-line); padding-top: 14px; }
 .lb-discuss strong { display: block; font: 600 22px/1.25 var(--m-hand); color: var(--m-mothli-ink); }
+
+.pp-article .lb-recap .lb-duration { font: 500 14px/1.4 var(--m-ui); color: var(--m-soft); }
+.pp-article .lb-extracts { margin: 0 0 20px; padding: 0 0 0 18px; border-left: 2px solid var(--m-gold); }
+.pp-article .lb-extracts p, .pp-article .lb-question p {
+  max-width: 62ch;
+  margin: 0;
+  font: 400 20px/1.5 var(--m-book);
+  overflow-wrap: anywhere;
+}
+.pp-article .lb-extracts p + p { margin-top: 14px; }
+.pp-article .lb-question { margin: 18px 0 26px; }
+.pp-article .lb-question h3 { margin: 0 0 6px; color: var(--m-mothli-ink); font: 600 24px/1.25 var(--m-hand); }

@@ -1,7 +1,7 @@
 {
  "slug": "the-four-million",
  "rank": 193,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2776,
  "title": "The Four Million",
  "author": "O. Henry",
@@ -51,6 +51,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2879,
+   "passages": [
+    "Tobin and me, the two of us, went down to Coney one day, for there was four dollars between us, and Tobin had need of distractions.",
+    "The way Tobin put it, it did seem to corroborate the art of prediction, though it looked to me that these accidents could happen to any one at Coney without the implication of palmistry.",
+    "And, though ye’ve got the crookedest nose in New York City, I misdoubt that all the fortune-tellers doing business could milk good luck from ye."
    ]
   },
   {
@@ -99,6 +105,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "Now, there were two possessions of the James Dillingham Youngs in which they both took a mighty pride.",
+    "When Della reached home her intoxication gave way a little to prudence and reason.",
+    "“You’ve cut off your hair?” asked Jim, laboriously, as if he had not arrived at that patent fact yet even after the hardest mental labor."
    ]
   },
   {
@@ -126,6 +138,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1980,
+   "passages": [
+    "Rushmore Coglan prattled of this little planet I thought with glee of a great almost-cosmopolite who wrote for the whole world and dedicated himself to Bombay.",
+    "Your manicure will lisp softly that your left forefinger reminds her so much of a gentleman’s in Richmond, Va.",
+    "“Originally from Mattawamkeag, Maine, he said,” continued McCarthy, “and he wouldn’t stand for no knockin’ the place.”"
    ]
   },
   {
@@ -202,6 +220,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2029,
+   "passages": [
+    "“Pig’s face, is it?” said Mrs. McCaskey, and hurled a stewpan full of bacon and turnips at her lord.",
+    "Mr. Toomey, an insurance solicitor by birth and an investigator by profession, went inside to analyse the scream.",
+    "In the second floor front Mr. and Mrs. McCaskey came to the window to recover their second wind."
    ]
   },
   {
@@ -281,6 +305,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2273,
+   "passages": [
+    "“But I am neither a doctor nor a dentist,” said Miss Leeson, with a shiver.",
+    "But Miss Longnecker, the tall blonde who taught in a public school and said, “Well, really!” to everything you said, sat on the top step and sniffed.",
+    "There came an evening when she wearily climbed Mrs. Parker’s stoop at the hour when she always returned from her dinner at the restaurant."
    ]
   },
   {
@@ -345,6 +375,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2082,
+   "passages": [
+    "Joe Larrabee came out of the post-oak flats of the Middle West pulsing with a genius for pictorial art.",
+    "So, Delia said she must give music lessons to keep the chafing dish bubbling.",
+    "He saw the sketch in Tinkle’s window and thought it was a windmill at first."
    ]
   },
   {
@@ -403,6 +439,15 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2501,
+   "passages": [
+    "Every Saturday night the Clover Leaf Social Club gave a hop in the hall of the Give and Take Athletic Association on the East Side.",
+    "“Big Mike” looked carefully at the dancers, smiled, shook his head and departed.",
+    "Dempsey nodded at Andy and William McMahan, the secretary of the club, and walked rapidly toward a door at the rear of the hall."
+   ],
+   "mentions": [
+    "Mike"
    ]
   },
   {
@@ -416,6 +461,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1727,
+   "passages": [
+    "But the canvas of my imagination, when it came to limning the Man About Town, was blank.",
+    "“Would you mind telling me,” I asked her, “if you ever meet with the character commonly denominated as ‘A Man About Town’ during your daily wanderings?”",
+    "In his wake spring up wine agents and cloak models; and the orchestra plays ‘Let’s All Go Up to Maud’s’ for him, by request, instead of Händel."
    ]
   },
   {
@@ -429,6 +480,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2269,
+   "passages": [
+    "Soapy, having decided to go to the Island, at once set about accomplishing his desire.",
+    "“Don’t you figure out that I might have had something to do with it?” said Soapy, not without sarcasm, but friendly, as one greets good fortune.",
+    "At length Soapy reached one of the avenues to the east where the glitter and turmoil was but faint."
+   ],
+   "mentions": [
+    "Mike"
    ]
   },
   {
@@ -449,6 +509,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1868,
+   "passages": [
+    "Three years ago Kraft, Bill Judkins (a poet), and I took our meals at Cypher’s, on Eighth Avenue.",
+    "“There is a certain fate hanging over Milly,” said Kraft, “and if it overtakes her she is lost to Cypher’s and to us.”",
+    "And then he strewed the table with the nuggets, stuffed ptarmigans, bead work and seal pelts of the returned Klondiker, and began to prate to us of his millions."
    ]
   },
   {
@@ -462,6 +528,15 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1779,
+   "passages": [
+    "She thought that the two primeval pups that Noah chased into the ark were but a collateral branch of my ancestors.",
+    "You don’t have to sit on her lap and listen to talk that would make the book of a musical comedy sound like the maxims of Epictetus.",
+    "But he kind of got a grip on the Hot Scotches, and stood still for a minute, thinking."
+   ],
+   "mentions": [
+    "Mr. Kipling"
    ]
   },
   {
@@ -505,6 +580,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1734,
+   "passages": [
+    "The Blue Light Drug Store is downtown, between the Bowery and First Avenue, where the distance between the two streets is the shortest.",
+    "“I don’t see then yet,” said Ikey, shortly, “what makes it that you talk of drugs, or what I can be doing about it.”",
+    "He sent a messenger for Mr. Riddle and disclosed the plans of Mr. McGowan for eloping with Rosy."
    ]
   },
   {
@@ -570,6 +651,15 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2298,
+   "passages": [
+    "Old Anthony Rockwall, retired manufacturer and proprietor of Rockwall’s Eureka Soap, looked out the library window of his Fifth Avenue mansion and grinned.",
+    "At eight o’clock the next evening Aunt Ellen took a quaint old gold ring from a moth-eaten case and gave it to Richard.",
+    "Somebody was Aunt Ellen, looking like a grey-haired angel that had been left on earth by mistake."
+   ],
+   "mentions": [
+    "Mike"
    ]
   },
   {
@@ -592,6 +682,12 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2183,
+   "passages": [
+    "Before Sarah left him she had him willingly committed to an agreement.",
+    "They were to marry in the spring—at the very first signs of spring, Walter said.",
+    "But soon she came swiftly back to the rock-bound lanes of Manhattan, and the typewriter began to rattle and jump like a strike-breaker’s motor car."
    ]
   },
   {
@@ -612,6 +708,12 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2737,
+   "passages": [
+    "And then Rudolf saw, three steps in front of him, a man throw down the card the negro had given him as he passed.",
+    "After concluding his survey Rudolf walked briskly up the high flight of stone steps into the house.",
+    "Looking the way he pointed Rudolf saw above the entrance to a theatre the blazing electric sign of its new play, “The Green Door.”"
    ]
   },
   {
@@ -632,6 +734,12 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1713,
+   "passages": [
+    "Night-hawk was Jerry called; but no more lustrous or cleaner hansom than his ever closed its doors upon point lace and November violets.",
+    "When they reached Fifty-ninth street Jerry’s head was bobbing and his reins were slack.",
+    "Twice the long hands of the clocks went round, Royalties thinned from their al fresco thrones, and buzzed or clattered away in their vehicles of state."
    ]
   },
   {
@@ -673,6 +781,15 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 2314,
+   "passages": [
+    "He took Blanche up to the Hoffman House one evening, where they have swell music, and you see a lot of swells.",
+    "Dulcie went up to her room—the third floor back in a West Side brownstone-front.",
+    "She knew that General Kitchener was away over in Japan, leading his army against the savage Turks; and he would never step out of his gilt frame for her."
+   ],
+   "mentions": [
+    "New Yorker"
    ]
   },
   {
@@ -686,6 +803,15 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2234,
+   "passages": [
+    "By and by came a young man in evening clothes and sat upon the third bench from the Prince.",
+    "“I know human nature as I do the trees and grass,” said the Prince, with earnest dignity.",
+    "“You will find me in this park on any evening when the weather is suitable,” said the Prince, sleepily."
+   ],
+   "mentions": [
+    "Mike"
    ]
   },
   {
@@ -716,6 +842,15 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 2154,
+   "passages": [
+    "But all these instances set forth only slow and groping interchange of sympathy and thought beside one other instance which the Rubberneck coach shall disclose.",
+    "And now in the broad, quiet avenue in front of the Rubberneck car a man in dark clothes stood with uplifted hand.",
+    "“My name is James Williams, of Cloverdale, Missouri,” he said kindly, so that they would not be too greatly mortified."
+   ],
+   "mentions": [
+    "Jim"
    ]
   },
   {
@@ -747,6 +882,27 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1374,
+   "passages": [
+    "“Mr. Pitcher,” she said to the confidential clerk, “did Mr. Maxwell say anything yesterday about engaging another stenographer?”",
+    "“Lady from the Stenographer’s Agency to see about the position,” said Pitcher.",
+    "His window was open, for the beloved janitress Spring had turned on a little warmth through the waking registers of the earth."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 1264,
+   "passages": [
+    "You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth.",
+    "“Did pretty well out West, didn’t you?” asked the policeman.",
+    "When you struck the match to light your cigar I saw it was the face of the man wanted in Chicago."
+   ],
+   "mentions": [
+    "Jimmy",
+    "Joe"
    ]
   },
   {
@@ -777,6 +933,15 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2336,
+   "passages": [
+    "To the society bud comes but one début; it stands alone sweet in her memory when her hair has whitened; but to Chandler each ten weeks brought a joy as keen, as thrilling, as new as the first had been.",
+    "“But, dear me!” said the girl, with a glance at Chandler’s faultless attire.",
+    "It was Chandler’s short little day, and he was wringing from it the best that could be had, as he saw it."
+   ],
+   "mentions": [
+    "Father Time"
    ]
   },
   {
@@ -804,6 +969,12 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 1419,
+   "passages": [
+    "Tell her I am on my way to the station, to leave for San Francisco, where I shall join that Alaska moose-hunting expedition.",
+    "Tell him I saw him and Miss Ashburton beneath the pink oleander.",
+    "The young man gave a low whistle and his eyes flashed with a sudden thought."
    ]
   },
   {
@@ -849,6 +1020,12 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 2454,
+   "passages": [
+    "Miss B’retta Sprowls—you may have heard of her—Oh, that was just the stage names—right there over the dresser is where the marriage certificate hung, framed.",
+    "The mantel’s chastely severe outline was ingloriously veiled behind some pert drapery drawn rakishly askew like the sashes of the Amazonian ballet.",
+    "“I rented out my third floor, back, this evening,” said Mrs. Purdy, across a fine circle of foam."
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "bushy",
  "rank": 68,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78043,
- "title": "Bushy : $b a Romance Founded on Fact",
+ "title": "Bushy: a Romance Founded on Fact",
  "author": "Cynthia May Westover Alden",
  "blurb": "\"Bushy\" by Cynthia May Westover Alden is a novel written in the late 19th century. It follows Bushy Sukolt, a miner’s daughter growing up in a Rocky Mountain camp, whose courage and practical sense are tested by frontier dangers, mining hazards, and encounters with wildlife and hostile forces.",
  "genres": [
@@ -72,6 +72,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "The office of Mr. Block was in the town and Mr. Sukolt’s headquarters were at the foundry, and in this way the partners saw very little of each other.",
+    "He looked at Bushy, at the wagon, at the house, and again at Bushy; then he seemed to gaze off into the unexplored regions of the Rockies.",
+    "“I pray the Lord my soul to teep away from all the bad sings what Tommy Tiddles said would eat me up—the bears, and—and—sings like dat.”"
    ]
   },
   {
@@ -101,6 +107,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2671,
+   "passages": [
+    "It was a Maltese, with the softest fur, and large eyes that Bushy said looked like stars in the night.",
+    "The story must be told by and by how Bushy’s love for Pete made her disobey her father.",
+    "All the danger that her father saw in Pete’s going was that he might mew, and she intended that he should not."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Mrs. Golden"
    ]
   },
   {
@@ -114,6 +131,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1501,
+   "passages": [
+    "On this particular morning Mr. Sukolt had ordered the men to do an extra day’s work, because a certain amount of ore was to be sent down the mountain that night.",
+    "Walt had been at work near Bushy clearing up, but was called away by Tom to eat his dinner.",
+    "The candle reached the scaffolding and went zigzagging on, the broad boards making its fatal arrival in the keg of powder right under Bushy seem inevitable."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Tom Cole"
    ]
   },
   {
@@ -134,6 +162,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1700,
+   "passages": [
+    "Just think of Bushy as she grew older as a very little girl with fluffy hair that stood on end all the time.",
+    "“I like you,” said Bushy, as Mac carefully lifted her out of the bucket for the twentieth time.",
+    "When Bushy saw the rope go over the branch she knew what that meant, for six months before she and her father had come across a man near the blacksmith’s who had been lynched for stealing horses."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Tom Cole"
    ]
   },
   {
@@ -147,6 +187,55 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1814,
+   "passages": [
+    "Bushy sleepily turned over in her little bed, which was just then shared with Rover, to see Tom, with an anxious face, bending over her.",
+    "Ned stood by and neighed every time Bushy spoke to her father.",
+    "Next day Mr. Robinson, whose camp she had gone to, told her father all about it."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1441,
+   "passages": [
+    "“You are no company at all,” she added, but Rover did not mind, and this time he was too lazy to wink, but closed his eyes and went sound asleep.",
+    "“Howl away!” answered Bushy, as she tucked her pink dress up high about her waist and waded still farther.",
+    "He wiped the mud from her face, and again asked: “Tell me, Bushy, did you fall to the bottom?”"
+   ],
+   "mentions": [
+    "Bushy",
+    "Rover",
+    "Shanks"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1390,
+   "passages": [
+    "“Padre, now my hair is short, I’m going to play boy,” said Bushy a month after Rover had pulled her from the pond.",
+    "He picked up an old guitar that stood in one corner, and then to a real jig tune, Bushy danced all the steps the miners had taught her.",
+    "“Lie close and cling tight,” cried Mr. Sukolt, just as he, too, went out of sight."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -160,6 +249,35 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1632,
+   "passages": [
+    "“Padre, I am going out to try and catch a prairie-dog to-day!” called out Bushy to her father one bright Fall morning just after he had started for the mine.",
+    "Their little heads popped out when Bushy arrived, and each one stood up and barked a “how de do” as best he could.",
+    "Understanding so well the movements of the snake, Bushy knew that it was quite ready to spring, and would, should she change her position or make a move in either direction."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Rover",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1219,
+   "passages": [
+    "“You don’t think I will turn all black and blue, do you, Padre?” she asked as she jumped on Ned and rode on ahead of the load of ore.",
+    "“Ah, there they are,” exclaimed Mr. Sukolt an hour later, when the two horseback riders came in sight of a large herd of bison.",
+    "“Had no idea a living soul but ourselves was in the vicinity,” said one old trapper as he rode up to Mr. Sukolt."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Tom Cole"
    ]
   },
   {
@@ -173,6 +291,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2054,
+   "passages": [
+    "I’ll bet you that mountain sheep’s head I brought in last week that you will find the Padre with me when you get back.",
+    "Ned stood on his hind legs for a moment; then the three went flying up Stone Path to render greater assistance than any of them thought.",
+    "Mr. Sukolt, expecting Bushy, and knowing nothing of the Indian trouble had not thought it strange to hear a horse coming."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -186,6 +318,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2082,
+   "passages": [
+    "Mr. Sukolt was then called south to Cross Roads, a settlement composed of miners only.",
+    "“Well, we will soon find out what is there,” said Mr. Sukolt, firmly tying all the bundles on to the pack-horse and mounting his own.",
+    "“You were going fast to your death, young man,” said Mr. Sukolt, as he raised the man to a sitting position."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Rover",
+    "Tom Cole"
    ]
   },
   {
@@ -201,6 +346,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2276,
+   "passages": [
+    "She found Tom feeding the horses, and they started to make the promised morning calls.",
+    "One who was particularly pleased that Bushy could read, gave her a part of a slate to write her lessons on.",
+    "“It’s not stretchin’ a p’int to say that the gal is amazing bright,” said a toothless old man who wanted to say something complimentary of Bushy to Mr. Sukolt."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -214,6 +371,55 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1656,
+   "passages": [
+    "Bushy was back at Great Pine Mine three weeks after Christmas and was settling down to every-day housekeeping again.",
+    "“I can saddle Ned myself,” and, giving one tearful look at her father, she took from the wall Ned’s bridle and went out.",
+    "The greedy animals, imagining that something, perhaps Bushy herself, had tumbled off for their hungry mouths to devour, made a decided halt."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2364,
+   "passages": [
+    "Mr. Sukolt had a watch, but he took that with him, and Bushy could only guess at the time by the shadows.",
+    "What Bushy called the oven was an iron arrangement something like a skillet, but larger and with a heavy iron cover.",
+    "Bushy had forgotten all about her white face, and, not knowing just how funny she looked, was inclined to be offended, when Tom burst out in roars of laughter."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1951,
+   "passages": [
+    "It was a great surprise to Tom and Bushy to hear a shot early in the morning, and on going to the door to get an arrow so close that it went through Tom’s hat.",
+    "“I’ll go to him and pull that old Indian off him,” said Bushy, pushing aside the tree, but jumping immediately back out of sight.",
+    "“I did mind you, Tom,” said Bushy one day, when he was pulling his cap down to cover his bald head."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Pete",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -234,6 +440,38 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1833,
+   "passages": [
+    "“All right,” cried Tom, and he called out to Shanks and Mr. Sukolt that they must be witnesses to the bet.",
+    "Bushy’s eyes danced, for she thought she could climb behind one of the bowlders and while Tom was searching below, perhaps head off the herd and get a good shot.",
+    "The bullet went straight, and the poor fellow fell not far from where Tom and Rover stood watching below."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1551,
+   "passages": [
+    "“It might be,” said Shanks, “that the Indians have overtaken the freight teams, killed the teamsters and carried off the mules and supplies.”",
+    "“Now, Bushy, you stay here by Ned and pick in this patch, and Tom and I will go farther up,” said Mr. Sukolt, as he handed her two small tin pails.",
+    "The bear had reached him, and there ensued a sight that Bushy will never forget to her dying day."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Ned",
+    "Padre",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -254,6 +492,118 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1490,
+   "passages": [
+    "You can’t imagine the wonderful things that Ned took me through.",
+    "Bushy anxiously reached out her hand and twisted Jip’s head about so she could look into his large, intelligent eyes.",
+    "You broke the strap and bounded up to me just as if you thought I was the Indian Princess—poor Jip!"
+   ],
+   "mentions": [
+    "Bushy",
+    "Ned",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Spott",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2535,
+   "passages": [
+    "“Jip would not be of much account to pull a wagon, would he?” said Bushy, looking at his trim body and slender legs; but Tom had great faith in Jip.",
+    "“Where are we going, Padre?” asked Bushy one morning, after they had been some weeks on the way.",
+    "“Where is Bushy?” exclaimed both Shanks and Tom, as they took up their places behind the wheels and arranged their revolvers and extra ammunition for use."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Ned",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1321,
+   "passages": [
+    "“Dear Rover, I thought you were killed sure,” said Bushy, hugging him and crying with delight.",
+    "“I’ll lie down flat,” said Bushy to herself, “and be ready to fire if any Indian comes on my side of the wagon.”",
+    "“Bushy!” called Mr. Sukolt, and a loud bark from Rover proved him still under the pile of hams and bacon."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1746,
+   "passages": [
+    "To his surprise the very first object that came in sight was Bushy crawling to him.",
+    "She then tried to climb on Jip’s back, turned, and thus faced the Indian who had been carrying her off.",
+    "Thus Bushy and the dead Indian who had held on to the blanket-swing in which she was bound were the only beings left on the field of battle."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2112,
+   "passages": [
+    "The glaring eyes of the Indian and the hot breath of what she had thought a panther seemed to be ever in her mind.",
+    "Off they went again, right down toward the valley; at least, that is what Bushy thought.",
+    "She gave Bushy a drink, and reassured her as much as she could."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Pete",
+    "Rover",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1641,
+   "passages": [
+    "“She is going to wake up, and she will murder me sure for trying to run off,” Bushy thought, pressing herself closely to the ground.",
+    "In the white moonlight, as Jip’s hoofs sank deep in the moss, they looked like spectres moving noiselessly about at midnight.",
+    "“Thank you,” said Mr. Sukolt, his voice full of gratitude, and they were soon on their way."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre"
    ]
   },
   {
@@ -274,6 +624,63 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1922,
+   "passages": [
+    "After a warm farewell from the kind captain and the soldiers, they left; Bushy riding Jip and waving her calico handkerchief till they were out of sight.",
+    "She started to climb down from the wagon when she saw Willie’s mother smiling at her.",
+    "“Ugh!” grunted the Indian angrily, and he gave her a blow with his tomahawk that stretched her at his feet."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1738,
+   "passages": [
+    "“They did not get me and my mamma, did they, Bushy?” laughed Willie as he felt for the tender spot on his head where the cruel knife had slashed through the skin.",
+    "“I’ll go pull him away; he must not stay there,” thought Bushy as she started up the mountain-side.",
+    "“Hush, Rover, you make me want to cry,” said Bushy, as Rover set up another series of mournful whines."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole",
+    "Willie"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1644,
+   "passages": [
+    "“Jip, if you don’t keep still I will come out and whip you,” called Bushy next morning about four o’clock.",
+    "“We are going to take to the water,” called Mr. Sukolt, as one of the miners came back for a last look at the cabins, now deserted.",
+    "“Here we are at last,” joyfully called Bushy, pointing to a place where the water spread out like a fan."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Goodwin",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole",
+    "Willie"
    ]
   },
   {
@@ -287,6 +694,23 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2101,
+   "passages": [
+    "Mrs. Goodwin and Willie had been carried back around a turn in the tunnel where the flames could not reach them, but they came very near suffocating.",
+    "She set Rover free; he was out of the wagon as quick as she was, then she began to examine carefully the imprints in the ground.",
+    "“I can shoot,” cried Bushy once, when she thought the man looked as if he were going to try and run."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Goodwin",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole",
+    "Willie"
    ]
   },
   {
@@ -300,6 +724,22 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2244,
+   "passages": [
+    "“You don’t think they are mountain sheep, do you, Puss?” said Shanks, with a wink.",
+    "“I think he will,” answered the shoeman; “for I am sure he did not expect you to buy kid boots to wear in the Rocky Mountains.”",
+    "The game began and the game ended, and Bushy had stolen five out of the six sticks that the girls had added to their six in store."
+   ],
+   "mentions": [
+    "Bill",
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -320,6 +760,22 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2642,
+   "passages": [
+    "“This is the school-house,” said Mr. Sukolt, as he and Bushy neared a low, long building situated in the thickest part of Central City.",
+    "When I went back to the stool the teacher looked sorry, and all the children laughed because I held Billy’s nose.",
+    "Before I knew what had happened, Bushy had thrown her slate on the floor, and grabbed a coat belonging to one of the big boys that hung on a nail near the window."
+   ],
+   "mentions": [
+    "Billy",
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -340,6 +796,22 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2461,
+   "passages": [
+    "Mr. Sukolt was serious, and his face looked troubled and sad.",
+    "Margarette, for that was the little one’s name, hid her face in Bushy’s lap and began to cry.",
+    "All this now came to Bushy, and she eyed the two boys for a second, and in the next, both of the strapping fellows lay sprawling on the floor."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mike",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -353,6 +825,21 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2660,
+   "passages": [
+    "“I declare, Bushy, I have not heard a word the old fellow has said,” answered Tom, with a start.",
+    "It was given up as a bad job, but Bushy asked them to try once more.",
+    "“Can you stick it out till she gets tired, do you think?” asked Tom when he got near again."
+   ],
+   "mentions": [
+    "Bushy",
+    "Jip",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -401,6 +888,19 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2224,
+   "passages": [
+    "“What good would a rich find do us if a storm came and caught us without a house, and any of the four should get sick and die?” said Mr. Sukolt.",
+    "Then came curses and growlings in a man’s voice, followed by sharp cries from Johnny.",
+    "“Hold up, Mr. Delaney, and let me help you!” called Bushy, and she slyly slipped near the frightened colt and scared the animal farther away."
+   ],
+   "mentions": [
+    "Bill",
+    "Bushy",
+    "Mr. Sukolt",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -421,6 +921,67 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2919,
+   "passages": [
+    "“Good-morning,” said Miner Bob to Bushy, as she opened the cabin door the next day.",
+    "“I don’t think it a wise thing to have her so tempted,” said Mr. Sukolt, and his face looked troubled.",
+    "Bob trembled so that when he handed the paper to Bushy, she took his hand as well as the paper, and held it fast."
+   ],
+   "mentions": [
+    "Bill",
+    "Bushy",
+    "Johnny",
+    "Mollie",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole",
+    "White Face"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 1339,
+   "passages": [
+    "“What is it?” asked Bushy of her father, who was reading attentively a letter that had come to him by the last mail-wagon.",
+    "She checked Jip and sat like one entranced, watching the play of the two clouds in the sky to the left of her.",
+    "“If it comes any farther this way, Jip, old fellow, we are in for it,” said Bushy, looking back anxiously for the appearance of the two wagons."
+   ],
+   "mentions": [
+    "Belle",
+    "Bill",
+    "Bushy",
+    "Jip",
+    "Mollie",
+    "Mr. Hogan",
+    "Mr. Sukolt",
+    "Padre",
+    "Shanks",
+    "Tom Cole"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 1600,
+   "passages": [
+    "One day, not long after their arrival, Bushy decided to carry out a pet ambition, and that was to climb to the top of Bald Mountain.",
+    "“Oh, you will, will you?” thought Bushy, as she slipped down softly, and again taking hold of Rover’s collar, said: “To the Padre, Rover, for he is in danger.”",
+    "“Sh!” said Tom, who kept going from one porthole to another, trying in vain to see something through the darkness."
+   ],
+   "mentions": [
+    "Bill",
+    "Bushy",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -436,6 +997,20 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1076,
+   "passages": [
+    "“Do you know,” said the chief, as he lay stretched out full length on the stone floor, “do you know, Mr. Sukolt, that you have a very fine girl?”",
+    "“Bushy’s action scarcely merits your exhibition of feeling; any one would have done the same in similar circumstances,” said Mr. Sukolt.",
+    "Something in her father’s face told Bushy that Mr. Hamilton’s visit had a serious meaning."
+   ],
+   "mentions": [
+    "Bushy",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   },
   {
@@ -456,6 +1031,23 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2149,
+   "passages": [
+    "Then, dear,” said Mr. Sukolt as he put his arm about her waist, “you need not feel so bad about it; you are going to have Jip and Rover.",
+    "Mr. Sukolt suddenly called out: “Take your partners for a quadrille,” and the whirl was ended.",
+    "“Allaymantle-left!” shouted Tom, and his fiddle gave out an extra squeak of delight as the hands of the dancers got wofully mixed up in the change."
+   ],
+   "mentions": [
+    "Bill",
+    "Bushy",
+    "Jip",
+    "Mr. Hamilton",
+    "Mr. Sukolt",
+    "Padre",
+    "Rover",
+    "Shanks",
+    "Tom Cole"
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "the-unknown-seven",
  "rank": 67,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78010,
- "title": "The Unknown Seven : $b A Detective Story",
+ "title": "The Unknown Seven: A Detective Story",
  "author": "Herman Landon",
  "blurb": "\"The unknown seven\" by Herman Landon is a detective novel written in the early 20th century. It centers on criminologist Kingdon Cole, who is drawn into a shadowy conspiracy tied to a missing man, Malcolm Reeves, an enigmatic scientist named Professor Carmody, and a secret council of seven masked…",
  "genres": [
@@ -54,6 +54,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2815,
+   "passages": [
+    "The car began to move, crawling, snaillike and silent toward the point where Cole stood.",
+    "She picked up the speaking tube and, turning her head away from Cole, said something which he could not hear.",
+    "He caught only a blurred view of his surroundings, but he thought they were traversing one of the cavernlike streets near the southern tip of Manhattan Island."
    ]
   },
   {
@@ -67,6 +73,31 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3991,
+   "passages": [
+    "The room in which he stood, bordered by walls of paneled walnut, was worthy of a Fifth Avenue mansion.",
+    "“So I gathered from what the bewitching Miss—Brown told me.”",
+    "With a shrug and an indistinct mutter he once more opened the drawer, but Cole laid a detaining hand on his sleeve."
+   ],
+   "mentions": [
+    "Mr. Cole",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2530,
+   "passages": [
+    "The suspended sentence and the words she had left unspoken impressed Cole grimly.",
+    "Now a little thud signified that the intruder had walked up against the circular table, so he could be no more than a few feet from where Cole stood.",
+    "He remembered, as he was picked up and carried, that Miss Brown had said something about a fate worse than a hundred deaths."
+   ],
+   "mentions": [
+    "Miss Brown",
+    "Mr. Cole"
    ]
   },
   {
@@ -80,6 +111,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3171,
+   "passages": [
+    "Not much imagination was required to guess that the men who had brought about his own plight were also responsible for the condition of Malcolm Reeves.",
+    "Time and again the picture of Reeves’ fatuously grinning face came back to him, causing him to writhe in mental torment.",
+    "They lay there in plain view, so close to Cole that if his hands had been free he could have reached out and touched them."
+   ],
+   "mentions": [
+    "Mr. Cole",
+    "Professor Carmody"
    ]
   },
   {
@@ -96,6 +137,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3823,
+   "passages": [
+    "The black-bearded man was still occupied with Reeves and stood with his back turned to the cot.",
+    "“Will you kindly step this way, Mr. Cole?” he asked in the courteous tones of a well-trained servant.",
+    "“Forget?” asked Cole incredulously, feeling as though the episode he had just passed through would live in his memory till his dying day."
+   ],
+   "mentions": [
+    "Mr. Cole",
+    "Professor Carmody"
    ]
   },
   {
@@ -109,6 +160,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2982,
+   "passages": [
+    "The nerve-racking agony, which Cole had undergone while lying on the cot, had left marks which seven hours of sound sleep had not removed.",
+    "He closed the book, gave Toots another mildly reproachful look, and went out to lunch.",
+    "“That’s it exactly,” said Cole, thrilling inwardly as he saw his chance to pitch Reeves’ name into the conversation."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Mr. Cole"
    ]
   },
   {
@@ -124,6 +185,119 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2252,
+   "passages": [
+    "Beyond doubt Reeves had thought that he recognized the man who was responsible for his pitiful state.",
+    "As he retraced his steps across the park and turned north on Fifth Avenue he wondered how much it would be advisable to tell.",
+    "“Just one thing more, Mr. Cole,” said Englebreth as he placed his hand on the knob."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Mr. Cole",
+    "Mr. Reeves",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3092,
+   "passages": [
+    "His “hello” was answered by the rich soprano voice of the woman who called herself Miss Brown, but somehow it sounded different.",
+    "“There is the Carmody case, for instance,” the other went on, without answering Cole’s question directly.",
+    "Then a glaring light shattered the dusk, and Cole looked in astonishment at the unveiled faces."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brown",
+    "Mr. Cole",
+    "Mr. Reeves",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2687,
+   "passages": [
+    "Miss Brown’s reference to a red light seemed to have turned them against him in a twinkling.",
+    "For a thief to sneak into an establishment of this kind looked like a piece of foolhardy daring to Cole.",
+    "He looked sharply at Cole just then, as if trying to measure the effect of his words, but Cole’s face showed nothing but deep thought."
+   ],
+   "mentions": [
+    "Miss Brown",
+    "Mr. Cole",
+    "Mr. Reeves",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2183,
+   "passages": [
+    "The cry had told him only too eloquently that Reeves was beyond help.",
+    "As Cole reached the lower steps he saw a long open space in front of him, and at its farther end he caught a glimpse of the hunchback, slipping out through the door.",
+    "“Sure,” said Cole easily, though not altogether unmindful of the slender roll in his pocket."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brown",
+    "Mr. Cole"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1668,
+   "passages": [
+    "In this connection Professor Carmody’s visit to the doctor’s house yesterday was a highly interesting circumstance.",
+    "“A hunchback,” Cole went on, guessing that the doctor had carefully hidden the fellow, while Cole had been kept waiting outside the door.",
+    "“Doctor Latham,” he asked quickly, “do you deny that there is a hunchbacked fellow in the house?”"
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Mr. Cole",
+    "Mr. Stone",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2260,
+   "passages": [
+    "As Cole opened the door, a diffident look came into his face.",
+    "“I know a doctor who lives not far from here,” said Cole absently, while he hastily turned the pages of the book.",
+    "“None is needed,” said Cole easily, though he perceived that the conversation was taking a dangerous turn."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Mr. Cole",
+    "Mr. Stone"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3112,
+   "passages": [
+    "He turned from the window as Toots, with a plaintive “meow,” rubbed her curled back against his leg.",
+    "The prim type and the severe plainness of the engraved name and address in the upper left-hand corner seemed to convey a breath of the heavy, tomblike atmosphere that pervaded the Englebreth house.",
+    "“Good morning, Mr. Englebreth,” said Cole genially, and he drew up a chair and sat down."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brown",
+    "Mr. Cole",
+    "Mr. Englebreth"
    ]
   },
   {
@@ -146,6 +320,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4574,
+   "passages": [
+    "“Security Building” it said at the top, and the very name smacked of conservatism, stability, and decorum.",
+    "They entered a room, and Cole saw the hunchback stretched out on the operating table and sound asleep.",
+    "How do you explain that, after entering, he walked straight to the room where Reeves was?"
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brown",
+    "Mr. Cole",
+    "Mr. Englebreth",
+    "Professor Carmody"
    ]
   },
   {
@@ -168,6 +355,19 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3783,
+   "passages": [
+    "The lawyer ran on with the dogged air of a soldier obeying orders that he doesn’t understand; but Cole heard no more.",
+    "The lawyer told him that he had called up Cole’s landlady, but no messages had been received for him.",
+    "Carlin, seated at his right, looked nervous, and Miss Brownell’s usually vivacious manner seemed somewhat dampened."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brown",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Professor Carmody"
    ]
   },
   {
@@ -188,6 +388,79 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3755,
+   "passages": [
+    "Doctor Ballinger approached him after he had retired into a corner, and gave him a vigorous slap on the shoulder.",
+    "He wrote a book entitled ‘An Account of Some Experiments,’ but it has been out of print a long time and copies are hard to obtain.",
+    "Cole went farther down the corridor and rapped on the door to Miss Brownell’s private room."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 4057,
+   "passages": [
+    "“Shot through the head,” muttered Cole, noticing a crimson stain just above the left temple.",
+    "For all Cole knew, the young operative might have continued his search farther down.",
+    "In the light that suddenly appeared, Cole saw that he had identified the footfalls accurately."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Mr. Englebreth",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2890,
+   "passages": [
+    "Once before in the past forty-eight hours he had looked into the muzzle of a pistol, but that one had been in Doctor Latham’s hand.",
+    "For the crafty professor he felt an unwilling admiration, but he was also determined not to let Carmody have the last laugh.",
+    "“You make me dizzy,” said Cole with a chuckle, and then he turned abruptly and walked into his private office."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Mr. Englebreth",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2722,
+   "passages": [
+    "For a moment Cole thought he had been discovered, but the doctor took only half a dozen steps down the hall.",
+    "It took him several moments to realize that Latham was being garroted by the man who had found refuge in his house after murdering Malcolm Reeves.",
+    "Despite the doctor’s light tone and airy gestures, the real Dickson Latham stood revealed before him."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Professor Carmody"
    ]
   },
   {
@@ -208,6 +481,166 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4427,
+   "passages": [
+    "The situation, as far as Miss Brownell was concerned, looked critical enough.",
+    "“They’ll probably wait till after dark,” he told himself after Fessenden had finished.",
+    "When I arrived he told me that Malcolm Reeves, who was visiting him that evening, had stumbled and fallen down the stairs."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Mrs. Armstrong",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2268,
+   "passages": [
+    "“Only a signal, I think,” said Cole, after waiting tensely for a few moments.",
+    "“Sorry, old top, but it had to be done,” Cole told the insensible man, as he opened the door which the fellow had been guarding.",
+    "“For the sake of safety in minting and circulating it, I suppose,” said Cole thoughtfully."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Malcolm Reeves",
+    "Miss Brownell",
+    "Mr. Cole"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1397,
+   "passages": [
+    "She took her cue with a comprehending nod, and Cole hastened back to the door.",
+    "With a fragmentary cry the man went lurching to the floor, and in almost the same instant Cole whirled round and struck his companion a vigorous blow with the butt of his pistol.",
+    "An involuntary moan of pain told that Miss Brownell was suffering intensely."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Cole"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2148,
+   "passages": [
+    "In front of him stood Doctor Latham, a humorously sympathetic look on his face.",
+    "The question remained unanswered, for just then the door opened, and the gaunt, frock-coated figure of Professor Carmody strutted into the room.",
+    "“I am not in the habit of making claims,” said the doctor modestly, with an air of mysteriousness that was well calculated to impress Carmody."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Doctor Price",
+    "Miss Brownell",
+    "Mr. Cole",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1997,
+   "passages": [
+    "“Oh, we will cross that bridge when we come to it,” said Latham with an air of profound assurance.",
+    "What he had to propose was not made clear, for the door opened, and with his usual stiff and dignified gait Professor Carmody walked once more into the room.",
+    "Miss Brownell straightened a little in her chair, her face turned a shade paler, but there was no fear in the eyes she leveled at the professor."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Doctor Price",
+    "Miss Brownell",
+    "Mr. Cole",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2755,
+   "passages": [
+    "They began when I saw you enter the offices of the Bureau of Civic Research.",
+    "Again he looked deep into Englebreth’s eyes and saw the smoldering fires of the fever of gold.",
+    "His trembling hand went up and made a signal to his men just as Cole was about to call time."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Mr. Englebreth",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2394,
+   "passages": [
+    "The vibrant murmurs, edged with a triumphant and sinister note, echoed in Cole’s ears as he opened his eyes.",
+    "He paused, looked stonily at Doctor Latham, as if waiting for his last words to produce their utmost effect.",
+    "And he knew that, even if the seventh ingredient had been a reality, Latham’s submission would not have altered their situation."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Malcolm Reeves",
+    "Miss Brownell",
+    "Mr. Cole",
+    "Mr. Englebreth",
+    "Professor Carmody"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1229,
+   "passages": [
+    "Latham appeared to have shaken off all external cares the moment he saw that Miss Brownell was no longer in immediate danger.",
+    "If we went out now, we would doubtless run into one of Englebreth’s sluggers.",
+    "“Isn’t it about time to make a move?” asked Latham suddenly."
+   ],
+   "mentions": [
+    "Doctor Latham",
+    "Miss Brownell",
+    "Mr. Cole",
+    "Mr. Englebreth"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1809,
+   "passages": [
+    "The murderous glance Englebreth had thrown over his shoulder as he left them a few hours ago had left an ominous imprint on Cole’s mind.",
+    "The door before which Cole now stood was the one that had so abruptly opened while he was on the point of telephoning Carlin.",
+    "The cripple whirled round in his swivel chair, a look of utter consternation flooding his white face as he saw Cole, standing calmly a foot away, a leveled automatic in each hand."
+   ],
+   "mentions": [
+    "Doctor Ballinger",
+    "Doctor Latham",
+    "Mr. Carlin",
+    "Mr. Cole",
+    "Mr. Englebreth"
    ]
   }
  ]

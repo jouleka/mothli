@@ -1,7 +1,7 @@
 {
  "slug": "the-big-four",
  "rank": 83,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 70114,
  "title": "The Big Four",
  "author": "Agatha Christie",
@@ -79,6 +79,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2751,
+   "passages": [
+    "He aimed more and more, as time went on, at being considered a \"consulting detective\"—as much a specialist as a Harley Street physician.",
+    "\"What is it you want, monsieur?\" said Poirot.",
+    "Come now, Hastings, you cannot say that I have left you with nothing to do."
    ]
   },
   {
@@ -94,6 +100,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1461,
+   "passages": [
+    "Brushing aside her ecstasies of astonishment on beholding Poirot, we asked for information.",
+    "\"It all fits in,\" said Poirot, when Japp had taken his leave, \"except for the fact that he seems to have died a natural death.\"",
+    "\"The last two years he's been in the Asylum,\" I said."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "Mrs. Pearson"
    ]
   },
   {
@@ -139,6 +156,17 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3417,
+   "passages": [
+    "He might, I thought, return and try to remove the body, but Poirot scoffed at my reasoning.",
+    "One wrote an article, and mentioned Li Chang Yen's name in connection with the riots in Pekin, and within two days he was stabbed in the street.",
+    "\"I suppose, Inspector,\" said Mr. Ingles, \"that the bruise on the head was inflicted before death?\""
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "Inspector Japp"
    ]
   },
   {
@@ -152,6 +180,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2300,
+   "passages": [
+    "We went into the living-room, and the sound of the Inspector's footsteps died away outside.",
+    "\"I must appreciate your thousand politenesses, Inspector,\" said Poirot, as we were walking down the village street again.",
+    "After a word or two to the Inspector, the three of us went to the White Hart and discussed eggs and bacon and Devonshire cider."
+   ],
+   "mentions": [
+    "Grant",
+    "Hastings",
+    "Hercule Poirot",
+    "Mr. Whalley"
    ]
   },
   {
@@ -214,6 +254,19 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2138,
+   "passages": [
+    "Captain Kent was a tall, lean American, with a singularly impassive face which looked as though it had been carved out of wood.",
+    "\"The truth of the matter is,\" said Japp, shortly, \"Halliday's disappeared.\"",
+    "He lunched alone at the Café Royal, went for a walk in the Bois, and then visited Madame Olivier at her house at Passy."
+   ],
+   "mentions": [
+    "Grant",
+    "Hastings",
+    "Inspector Japp",
+    "Inspector Meadows",
+    "Mr. Whalley"
    ]
   },
   {
@@ -255,6 +308,21 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2507,
+   "passages": [
+    "We hurried back to London, and the following day saw us en route for the Continent.",
+    "She ran quickly up the stairs, and I was left with an impression of the heavy mourning that denotes a French widow.",
+    "On the right is the garden of Madame Olivier's villa, on the left the garden of another villa—and from that garden, mark you, the tree fell—so nearly on us."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "M. Poirot",
+    "Madame Olivier",
+    "Mr. Halliday",
+    "Mrs. Halliday",
+    "Professor Bourgoneau"
    ]
   },
   {
@@ -268,6 +336,24 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3607,
+   "passages": [
+    "On the night of his release, Halliday slept in the room next to ours at the hotel, and all night long I heard him moaning and protesting in his sleep.",
+    "Pierre Combeau, an old crony of Poirot's, and who evidently knew my little friend's methods pretty well, fell in with the arrangements.",
+    "\"M. Poirot,\" she said, in a low mocking tone."
+   ],
+   "mentions": [
+    "Countess Rossakoff",
+    "Hastings",
+    "Hercule Poirot",
+    "M. Halliday",
+    "M. Poirot",
+    "Madame Olivier",
+    "Madame Veroneau",
+    "Mademoiselle Claude",
+    "Monsieur Henri",
+    "Monsieur Poirot"
    ]
   },
   {
@@ -305,6 +391,19 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3964,
+   "passages": [
+    "After our adventure in the villa at Passy we returned post haste to London.",
+    "\"Do you know, Major Neville,\" she said, \"I am really thinking of resigning my post here.\"",
+    "Then I felt a ring of cold steel on the back of my neck, and Ryland lowered his own automatic."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "Inspector Japp",
+    "M. Poirot",
+    "Mayerling"
    ]
   },
   {
@@ -353,6 +452,38 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2193,
+   "passages": [
+    "It was all very well for Poirot to say that we were acquiring information all the time and gaining an insight into our adversaries' minds—I felt myself that I required some more tangible success than this.",
+    "Dr. Bolitho had attended him for some time, but when Dr. Quentin first saw his patient, he was mystified by some of the symptoms.",
+    "\"And your conclusions, Hastings?\" asked Poirot quietly."
+   ],
+   "mentions": [
+    "Hastings",
+    "Inspector Japp",
+    "Mr. Ryland"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 2588,
+   "passages": [
+    "The Chinaman was sent for and appeared, shuffling along, with his eyes cast down, and his pigtail swinging.",
+    "Japp departed in search of young Paynter, and Poirot and I were left alone together.",
+    "When I descended to the sitting-room reserved for us, I found Poirot already there, pacing up and down, his face contorted with agony."
+   ],
+   "mentions": [
+    "Dr. Bolitho",
+    "Dr. Quentin",
+    "Gerald Paynter",
+    "Hastings",
+    "Inspector Japp",
+    "M. Poirot",
+    "Mr. Paynter",
+    "Mr. Poirot"
    ]
   },
   {
@@ -408,6 +539,17 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 4610,
+   "passages": [
+    "It was Inspector Japp, and as there was room at our table, he came and joined us.",
+    "He saw me as a child, and not since till I came to live with him here in London.",
+    "It took me some time to ferret it out, but I found it at last, and brought it to Poirot, who sank down in a chair and started reading it with the greatest attention."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "Inspector Japp"
    ]
   },
   {
@@ -449,6 +591,39 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2659,
+   "passages": [
+    "You remember I thought once I had Ryland successfully cornered?",
+    "As I did so, I thought of confiding in Mrs. Pearson, at any rate as far as Cinderella's disappearance went.",
+    "\"Be seated, I pray you, Captain Hastings,\" he said, with a wave of his hand."
+   ],
+   "mentions": [
+    "Hastings",
+    "Hercule Poirot",
+    "Madame Olivier",
+    "Mr. Ryland",
+    "Mrs. Pearson"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 2574,
+   "passages": [
+    "A Chinaman came this afternoon and lured me down here with a bogus message.",
+    "The acknowledgment that the Chinaman who had called that afternoon had endeavoured to \"lure me away\" discounted any good I might have done by leaving my \"sign\" of four books.",
+    "'That friend of yours, that Hastings, he has not the great brain, is it not so?"
+   ],
+   "mentions": [
+    "Chinaman",
+    "Cinderella",
+    "Hastings",
+    "Hercule Poirot",
+    "Inspector Japp",
+    "Li Chang Yen",
+    "M. Poirot"
    ]
   },
   {
@@ -488,6 +663,22 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 4408,
+   "passages": [
+    "A Chinese gentleman had hired them for service in the house by the waterside, and they knew nothing whatever of his private affairs.",
+    "\"M. Poirot, this is Miss—er—-Monro, who has very kindly called to give us some information.\"",
+    "Two men were to go to the address he gave, and, in general terms, were to watch over the safety of Miss Monro."
+   ],
+   "mentions": [
+    "Belgian",
+    "Chinaman",
+    "Hastings",
+    "Inspector Japp",
+    "Li Chang Yen",
+    "M. Poirot",
+    "Monsieur Poirot",
+    "Mr. Poirot"
    ]
   },
   {
@@ -564,6 +755,25 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 4026,
+   "passages": [
+    "It was after the tragic death of Miss Flossie Monro that I began to be aware of a change in Poirot.",
+    "\"You mean—?\" asked Crowther, impressed in spite of himself by the gravity of Poirot's tone.",
+    "However, he soon elicited the information that a nurse of the name of Mabel Palmer was a member of the Lark Institute and had been sent to the case in question."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Dr. Ridgeway",
+    "Flossie Monro",
+    "Hastings",
+    "Hercule Poirot",
+    "Li Chang Yen",
+    "M. Poirot",
+    "Madame Olivier",
+    "Mr. Ingles",
+    "Mr. Ryland",
+    "Mrs. Pearson"
    ]
   },
   {
@@ -577,6 +787,23 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 4178,
+   "passages": [
+    "It was, as Doctor Ridgeway said, a perfect miracle that I had not been killed, but had escaped with a slight concussion.",
+    "St. Giles' Hospital was, I knew, down by the docks, and it occurred to me that the Chinaman might have just come off some ship.",
+    "Or, to go further still, Li Chang Yen might command a little band of fanatics who would welcome death itself if it came at the command of their master."
+   ],
+   "mentions": [
+    "Belgian",
+    "Chinaman",
+    "Dr. Ridgeway",
+    "Hastings",
+    "Hercule Poirot",
+    "Home Secretary",
+    "Li Chang Yen",
+    "Mr. Crowther",
+    "Mr. Ingles"
    ]
   },
   {
@@ -599,6 +826,21 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3162,
+   "passages": [
+    "\"First of all he made a reference to Handel's Largo, and then he said something that sounded like ' carrozzo '—that's a carriage, isn't it?\"",
+    "During Harvey's absence from our carriage I took the opportunity of asking Poirot why he had said that the discovery of the rendezvous was my work.",
+    "Madame Olivier and Abe Ryland lunched here to-day, and it is thought that they went to Cortina."
+   ],
+   "mentions": [
+    "Chinaman",
+    "Flossie Monro",
+    "Hastings",
+    "Hercule Poirot",
+    "Li Chang Yen",
+    "Madame Olivier",
+    "Mr. Ryland"
    ]
   },
   {
@@ -622,6 +864,22 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 3016,
+   "passages": [
+    "\"Welcome to the headquarters of the Big Four, M. Hercule Poirot,\" said Number Four in a mocking tone.",
+    "But the man I will still refer to as Poirot had turned to me encouragingly.",
+    "When she said, 'You are very clever, M. Achille Poirot,' I knew that she had guessed the truth."
+   ],
+   "mentions": [
+    "Captain Harvey",
+    "Countess Rossakoff",
+    "Hastings",
+    "Hercule Poirot",
+    "Li Chang Yen",
+    "M. Poirot",
+    "Madame Olivier",
+    "Mr. Ryland"
    ]
   }
  ]

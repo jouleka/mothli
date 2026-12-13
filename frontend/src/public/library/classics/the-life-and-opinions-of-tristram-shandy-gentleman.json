@@ -1,7 +1,7 @@
 {
  "slug": "the-life-and-opinions-of-tristram-shandy-gentleman",
  "rank": 176,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1079,
  "title": "The Life and Opinions of Tristram Shandy, Gentleman",
  "author": "Laurence Sterne",
@@ -12,7 +12,7 @@
  ],
  "minutes": 743,
  "short": "The Life and Opinions of Tristram Shandy, Gentleman",
- "chapters": 4,
+ "chapters": 3,
  "cover": true,
  "authors": [
   {
@@ -160,6 +160,12 @@
      "from": 2,
      "from_label": "Volume the Second"
     }
+   ],
+   "words": 47037,
+   "passages": [
+    "When therefore my uncle Toby sat down before the mistress—corporal Trim incontinently took ground before the maid.",
+    "The more curious and intimate inquirers after nature and her doings, though they went hand in hand a good way together, yet they all divided about the nose at last, almost as much as the Faculty itself.",
+    "Every body knows of the grand system of Universal Monarchy, wrote by order of Mons."
    ]
   },
   {
@@ -282,6 +288,26 @@
      "from": 3,
      "from_label": "Volume the Third"
     }
+   ],
+   "words": 46231,
+   "passages": [
+    "I I F it had not been for those two mettlesome tits, and that madcap of a postillion who drove them from Stilton to Stamford, the thought had never entered my head.",
+    "Nothing in the world, Trim , said my uncle Toby , blowing his nose,—but that thou art a good-natured fellow.",
+    "In less than two minutes, my uncle Toby took the pipe from the corporal again, and raised it half way to his mouth——then hastily gave it back a second time."
+   ],
+   "mentions": [
+    "Bobby",
+    "Dinah",
+    "Dr. Slop",
+    "Eugenius",
+    "Jenny",
+    "Mr. Shandy",
+    "Mr. Yorick",
+    "Mrs. Bridget",
+    "Mrs. Shandy",
+    "Obadiah",
+    "Susannah",
+    "Tom"
    ]
   },
   {
@@ -400,6 +426,34 @@
      "from": 4,
      "from_label": "Volume the Fourth"
     }
+   ],
+   "words": 42398,
+   "passages": [
+    "Quicker still—God preserve me; said the abbess—They do not understand us, cried Margarita —But the Devil does, said the abbess of Andoüillets.",
+    "Now widow Wadman , as I told you before, would do neither the one or the other.",
+    "He was an honest, light-hearted lad, an’ please your honour, as ever blood warm’d—— ——Then he resembled thee, Trim , said my uncle Toby , rapidly."
+   ],
+   "mentions": [
+    "Dinah",
+    "Doctor Slop",
+    "Dr. Slop",
+    "Eugenius",
+    "Jenny",
+    "Jew",
+    "King William",
+    "Le Fever",
+    "Mons",
+    "Mr. Shandy",
+    "Mr. Trim",
+    "Mr. Yorick",
+    "Mrs. Bridget",
+    "Mrs. Wadman",
+    "Obadiah",
+    "Rabelais",
+    "Socrates",
+    "Susannah",
+    "Tom",
+    "Tristram"
    ]
   }
  ]

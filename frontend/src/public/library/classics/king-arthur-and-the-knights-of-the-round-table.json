@@ -1,7 +1,7 @@
 {
  "slug": "king-arthur-and-the-knights-of-the-round-table",
  "rank": 170,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 36462,
  "title": "King Arthur and the Knights of the Round Table",
  "author": "Thomas Malory, Sir",
@@ -14,7 +14,7 @@
  ],
  "minutes": 370,
  "short": "King Arthur and the Knights of the Round Table",
- "chapters": 15,
+ "chapters": 12,
  "cover": true,
  "authors": [
   {
@@ -154,6 +154,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4981,
+   "passages": [
+    "But now came forty noble knights out of King Arthur's host, and prayed that he would suffer them to break the enemy.",
+    "And when they left him all alone came Merlin, disguised as a child of fourteen years of age, and saluted the king, and asked him why he was so pensive and heavy.",
+    "And as the king rode at a soft pace he saw suddenly three villains chasing Merlin and making to attack and slay him."
    ]
   },
   {
@@ -218,6 +224,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3865,
+   "passages": [
+    "The King of Ireland also he took prisoner, and forced all earls and barons to pay him homage.",
+    "But while he was preparing to collect more forces from the neighboring countries, King Arthur came upon him unawares; and besieged him in the town.",
+    "Then the messenger departed, and Arthur, looking round upon his knights, demanded of them if any there knew this King Ryence."
+   ],
+   "mentions": [
+    "Hoel",
+    "King Arthur"
    ]
   },
   {
@@ -300,6 +316,21 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4438,
+   "passages": [
+    "In the meantime came Merlin, and was told of this adventure of the sword and lady of the lake.",
+    "Anon, he and the hermit buried the good knight Sir Perin, and rode on with the damsel till they came to a great castle, whereinto they were about to enter.",
+    "\"I thank thee, sir,\" said Balin, and took the unknown shield and left his own, and so rode forth, and put himself and horse into a boat and came to the island."
+   ],
+   "mentions": [
+    "Balin",
+    "King Arthur",
+    "King Lot",
+    "King Pellinore",
+    "King Ryence",
+    "Merlin",
+    "Sir Balin"
    ]
   },
   {
@@ -394,6 +425,20 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 5439,
+   "passages": [
+    "This Merlin said, knowing the misery that should hereafter happen from this marriage.",
+    "\"I will not fail for that,\" said Sir Gawain; and swam his horse across the stream.",
+    "\"I shall cheerfully abide whatsoever adventure cometh, by the grace of God,\" said Sir Tor; and so mounted his horse and began to ride back on his way."
+   ],
+   "mentions": [
+    "King Arthur",
+    "King Leodegrance",
+    "King Lot",
+    "King Pellinore",
+    "King Ryence",
+    "Merlin"
    ]
   },
   {
@@ -428,6 +473,16 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3931,
+   "passages": [
+    "And Damas hath agreed to find some champion, but never yet hath found a knight to take his evil cause in hand, or wager battle for him.",
+    "With that there came to him a dwarf with a great mouth, and a flat nose, and saluted him, saying that he came from Queen Morgan le Fay.",
+    "\"It would have been sore treason of thee to destroy thy lord,\" said Arthur."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Queen Morgan le Fay"
    ]
   },
   {
@@ -548,6 +603,18 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3950,
+   "passages": [
+    "Then Sir Gawain and Sir Bors rode forward, leaving the other two behind in ambush, and gave King Arthur's message.",
+    "When the Emperor Lucius heard of that discomfiture he arose, with all his army, to crush King Arthur, and met him in the vale of Soissons.",
+    "Thus was the battle quickly ended, and a great host of high lords and knights of Lombardy and Saracens left dead upon the field."
+   ],
+   "mentions": [
+    "Guinevere",
+    "King Arthur",
+    "Sir Gawain",
+    "Sir Lancelot"
    ]
   },
   {
@@ -582,6 +649,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 4200,
+   "passages": [
+    "Below, in the meadow, they saw the arms of Sir Gawain, and at first thought that there were two knights, because two shields hung from the tree.",
+    "So for that night they separated and those who had sallied forth returned to the castle, followed by Sir Gawain.",
+    "All alone she went to the house where Sir Gawain lodged, but, early though it was, the knights had risen and gone to the monastery to hear mass sung."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Sir Gawain"
    ]
   },
   {
@@ -708,6 +785,23 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 7531,
+   "passages": [
+    "And ever since he first had gone to bring her to King Arthur, had Lancelot thought on her as fairest of all ladies, and done his best to win her grace.",
+    "So Sir Lancelot went to the knight and prayed him for the loan of his horse.",
+    "And as Sir Lancelot rode still in the forest, he saw a black bloodhound, running with its head towards the ground, as if it tracked a deer."
+   ],
+   "mentions": [
+    "Brittany",
+    "Guinevere",
+    "King Arthur",
+    "Queen Morgan le Fay",
+    "Sir Ewaine",
+    "Sir Gawain",
+    "Sir Key",
+    "Sir Lancelot",
+    "Sir Lionel"
    ]
   },
   {
@@ -828,6 +922,36 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 10828,
+   "passages": [
+    "The tyrant that besiegeth her and wasteth her lands is called the Red Knight of the Redlands.",
+    "So they rested that night; and on the morrow, the damsel and Sir Beaumains rose, and heard mass.",
+    "But none among them knew Sir Gareth, for he took no more upon him than any mean person."
+   ],
+   "mentions": [
+    "Belisent",
+    "Gaheris",
+    "Guinevere",
+    "King Anguish",
+    "King Arthur",
+    "King Bagdemagus",
+    "King Lot",
+    "King Urience",
+    "Northumberland",
+    "Orkney",
+    "Sir Bedivere",
+    "Sir Bors",
+    "Sir Carados",
+    "Sir Ector",
+    "Sir Ewaine",
+    "Sir Gawain",
+    "Sir Key",
+    "Sir Lancelot",
+    "Sir Lionel",
+    "Sir Sagramour",
+    "Sir Tor",
+    "Sir Tristram"
    ]
   },
   {
@@ -952,6 +1076,34 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 12058,
+   "passages": [
+    "Anon he saw Sir Lancelot and a crowd of knights coming through the doors and leading in their midst the mighty knight, Sir Tristram.",
+    "Soon he saw before him in a valley Sir Bleoberis with Sir Segwarides' wife riding behind his squire upon a palfrey.",
+    "At that Sir Dinadan took courage, and assailed the others with him, till they turned and fled."
+   ],
+   "mentions": [
+    "Brittany",
+    "Gaheris",
+    "Guinevere",
+    "King Anguish",
+    "King Arthur",
+    "King Mark",
+    "Merlin",
+    "Queen Morgan le Fay",
+    "Round Table",
+    "Sir Bleoberis",
+    "Sir Bors",
+    "Sir Ector",
+    "Sir Gawain",
+    "Sir Key",
+    "Sir Lamoracke",
+    "Sir Lancelot",
+    "Sir Marhaus",
+    "Sir Palomedes",
+    "Sir Sagramour",
+    "Sir Tristram"
    ]
   },
   {
@@ -1037,6 +1189,30 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 14699,
+   "passages": [
+    "\"I will go with thee gladly,\" said Sir Lancelot, and bade his squire straightway saddle his horse and bring his armor.",
+    "He came with Joseph to this land, and ever desired greatly to see the Sangreal; so on a time he came nigh thereto, and was struck almost blind.",
+    "\"In the name of God,\" said Sir Percival, \"I shall assay to handle this sword\"; and set his hand to it, but could not grasp it."
+   ],
+   "mentions": [
+    "Balin",
+    "Guinevere",
+    "King Arthur",
+    "King Bagdemagus",
+    "King Pelles",
+    "King Pellinore",
+    "Merlin",
+    "Round Table",
+    "Sir Balan",
+    "Sir Balin",
+    "Sir Bors",
+    "Sir Galahad",
+    "Sir Gawain",
+    "Sir Key",
+    "Sir Lancelot",
+    "Sir Lionel"
    ]
   },
   {
@@ -1101,6 +1277,31 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 6620,
+   "passages": [
+    "So Sir Lancelot departed in heaviness of heart, and calling Sir Bors, Sir Ector, and Sir Lionel, he told them how the queen had dealt with him.",
+    "And by the way he lodged in a town called Astolat, and lay that night in the castle.",
+    "So she told him how Sir Gawain had lodged with Sir Bernard, and knew Sir Lancelot's shield."
+   ],
+   "mentions": [
+    "Gaheris",
+    "Guinevere",
+    "King Anguish",
+    "King Arthur",
+    "Northumberland",
+    "Round Table",
+    "Sir Bleoberis",
+    "Sir Bors",
+    "Sir Ector",
+    "Sir Galahaut",
+    "Sir Gareth",
+    "Sir Gawain",
+    "Sir Lancelot",
+    "Sir Lionel",
+    "Sir Mador",
+    "Sir Modred",
+    "Sir Palomedes"
    ]
   }
  ]

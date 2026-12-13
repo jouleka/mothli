@@ -1,7 +1,7 @@
 {
  "slug": "only-seven-were-hanged",
  "rank": 291,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76200,
  "title": "Only Seven Were Hanged",
  "author": "Stuart Martin",
@@ -53,6 +53,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5945,
+   "passages": [
+    "The chairman of the Clue Club called for silence.",
+    "During the reign of one king—Henry Eighth—no fewer than seventy thousand men, women, and children went to the scaffold.",
+    "The president of the Clue Club, who had almost given himself up for lost and was about to throw himself on the waiter, breathed heavily."
    ]
   },
   {
@@ -104,6 +110,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5443,
+   "passages": [
+    "On the other hand, it was proved that John Hamlin, the innocent victim of this savage attack, knew nothing of Ammar Baddan.",
+    "The result was that as soon as they could make the necessary arrangements Ammar and his wife came to England.",
+    "He may have said a word—\"Hindu swine,\" as the barmaid heard—and in a moment the blaze of the Eastern hot blood flew to Ammar Baddan's head."
    ]
   },
   {
@@ -126,6 +138,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4032,
+   "passages": [
+    "He was found guilty, sentenced to be hanged, then reprieved and spent more than eighteen years in prison at Peterhead before his innocence was established.",
+    "It would be delicious, he thought, to observe Black's face when he came up to him in the darkness.",
+    "That night Davis told the boarding-house keeper that he was leaving next day."
+   ],
+   "mentions": [
+    "Ammar Baddan"
    ]
   },
   {
@@ -146,6 +167,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6211,
+   "passages": [
+    "They did not leave the box, but found Lammie guilty without a second's hesitation.",
+    "And look here, if anybody asks where you got it, say Braid, the 'fence,' gave it you.",
+    "The receiver twirled his hands more than ever as he saw The Mole's brows drawn down."
    ]
   },
   {
@@ -194,6 +221,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6464,
+   "passages": [
+    "\"I am not concerned with Chinese beliefs,\" said the judge.",
+    "\"I never heard of anybody, except maybe a raving lunatic like Jack the Ripper, who wanted to commit more'n one murder,\" replied George.",
+    "Peering through the grasses he saw, on the edge of the inlet, the figure of the man called George."
+   ],
+   "mentions": [
+    "Abe"
    ]
   },
   {
@@ -237,6 +273,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 7180,
+   "passages": [
+    "If I turned my back to you it is possible that you would have a temptation to do what Connolly was tempted to do to the man called George.",
+    "He went after glittering prizes, and when the news of the find of a great diamond in the South African fields came to be known it attracted him.",
+    "The liner on which you went out to Madeira had it from Scotland Yard that you probably were aboard."
+   ],
+   "mentions": [
+    "Abe",
+    "Connolly",
+    "George",
+    "Mole"
    ]
   },
   {
@@ -271,6 +319,16 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5806,
+   "passages": [
+    "Walter Seale thereupon took Adam Jelks into his employ as valet in the small bachelor flat he rented in the West End.",
+    "One afternoon, when Jelks was engaged in polishing the silver in his kitchenette, Walter Seale called to him to come at once.",
+    "He knew the movements of the woman's husband and was aware that he would not return from the City until late in the evening."
+   ],
+   "mentions": [
+    "Mole",
+    "Nathaniel Gore"
    ]
   },
   {
@@ -341,6 +399,66 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 7585,
+   "passages": [
+    "\"You said the words when you claimed to be Lorry Black,\" he murmured in a dazed way.",
+    "The reason Goff's head is thrown back as you see is because he looked up from his desk just in time to receive the bullet in his forehead.",
+    "Not one of them had heard anything, or knew anything, until they were awakened by Williams, who told them of the tragedy."
+   ],
+   "mentions": [
+    "Black",
+    "Jelks",
+    "Lombroso",
+    "Nathaniel Gore",
+    "Walter Seale"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 4526,
+   "passages": [
+    "That was a letter which had been sent to Goff informing him of the past convictions which had sent Williams to prison.",
+    "He was questioned by the governor, who sent a report to the State Department; and the State Department pigeonholed it, being unable to lift a hand against Finn.",
+    "And around the table sprawled the members of the Clue Club entirely unconscious of the situation."
+   ],
+   "mentions": [
+    "John Williams",
+    "Mr. Goff",
+    "Mr. Jacob Finn",
+    "Mr. Philip Oakland",
+    "Mr. Ralph Brunner"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 7052,
+   "passages": [
+    "Until later than the Norman Conquest it was customary to levy a fine on any district where a stranger was found murdered, provided the killer was not discovered.",
+    "He went to the doorway leading to the street, stayed there a few moments, and returned on tiptoe, hoping that his mother was asleep.",
+    "Verdict of the coroner's jury: Death caused by the self-administration of poison while of unsound mind!"
+   ],
+   "mentions": [
+    "Abe",
+    "Ammar Baddan",
+    "Black",
+    "Connolly",
+    "Nathaniel Gore",
+    "Walter Seale"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 827,
+   "passages": [
+    "But he knew his objective: it was some distance outside the city, a house near the river.",
+    "As he ploughed his way through the snow he remembered every item of that escape, he went over every point."
    ]
   }
  ]

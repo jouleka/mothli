@@ -1,7 +1,7 @@
 {
  "slug": "the-land-that-time-forgot",
  "rank": 221,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 551,
  "title": "The Land That Time Forgot",
  "author": "Edgar Rice Burroughs",
@@ -57,6 +57,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3383,
+   "passages": [
+    "Bits of surf-harried beach clove the worn granite, or whatever the rocks of Cape Farewell may be composed of, and as I followed the ebbing tide down one of these soft stretches, I saw the thing.",
+    "When I came up, the first thing I saw was Nobs swimming about in a bewildered sort of way a few yards from me.",
+    "And I held her tightly while I called Nobs and bade him lie down at her back."
    ]
   },
   {
@@ -86,6 +92,15 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3703,
+   "passages": [
+    "They brought us hot soup and coffee, and then those who were not on duty sat around and helped me damn the Kaiser and his brood.",
+    "The first thing I heard was Nobs barking furiously; evidently he had missed me and was searching.",
+    "Questioning the Germans, I found that all except the commander were willing to resume their posts and aid in bringing the vessel into an English port."
+   ],
+   "mentions": [
+    "Nobs"
    ]
   },
   {
@@ -106,6 +121,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 5072,
+   "passages": [
+    "Nothing of much moment occurred for a while after we left British waters behind us.",
+    "Now, too, we knew definitely where we were, and I determined to make for Georgetown, British Guiana—but I was destined to again suffer bitter disappointment.",
+    "Some one yelled back to those who had not yet reached the level of the deck: “It’s the raider, the German raider Geier! ”"
+   ],
+   "mentions": [
+    "Baron Friedrich von Schoenvorts",
+    "Bradley",
+    "Nobs",
+    "Olson"
    ]
   },
   {
@@ -119,6 +146,20 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 7062,
+   "passages": [
+    "Up this I scrambled, as fast as I could go; but Benson had the cover tight before I reached it.",
+    "To enjoy Caprona’s romantic suggestions we must have water, and so we came in close, always sounding, and skirted the shore.",
+    "“You might as well call our attention to the fact, sir,” he said, “that science has indicated that there is fresh water and vegetation on Mars.”"
+   ],
+   "mentions": [
+    "Baron Friedrich von Schoenvorts",
+    "Benson",
+    "Bradley",
+    "Miss La Rue",
+    "Nobs",
+    "Olson"
    ]
   },
   {
@@ -132,6 +173,19 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3619,
+   "passages": [
+    "And so at last we turned into our narrow bunks, hopeful, happy and at peace with ourselves, our lives and our God, to awaken the following morning refreshed and still optimistic.",
+    "Whitely looked at me, and I looked at Whitely, and then we both looked back in the direction of the deer.",
+    "That they saw all that had happened was evidenced by the fact that they now rose and ran toward us, and at their head leaped Nobs."
+   ],
+   "mentions": [
+    "Baron Friedrich von Schoenvorts",
+    "Bradley",
+    "Germans",
+    "Nobs",
+    "Olson"
    ]
   },
   {
@@ -145,6 +199,20 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3728,
+   "passages": [
+    "There was one among the lot, evidently the leader of them, who bore a close resemblance to the so-called Neanderthal man of La Chapelle-aux-Saints.",
+    "After dinner we all went on deck and watched the unfamiliar scenes of a Capronian night—that is, all but von Schoenvorts.",
+    "They marched about twenty-five miles due west, encountering many terrible beasts and reptiles and not a few manlike creatures whom Ahm sent away."
+   ],
+   "mentions": [
+    "Baron Friedrich von Schoenvorts",
+    "Bradley",
+    "Germans",
+    "Miss La Rue",
+    "Olson",
+    "Whitely"
    ]
   },
   {
@@ -172,6 +240,38 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1848,
+   "passages": [
+    "Lys came with us, and we took a number of things which von Schoenvorts wanted for the purpose of erecting a crude refinery.",
+    "She told me that she had loved me from the first, and that she never had loved von Schoenvorts, their engagement having been arranged by her aunt for social reasons.",
+    "Then we began to speculate as to whether it had been an ape-man or a Prussian that had abducted Lys."
+   ],
+   "mentions": [
+    "Baron Friedrich von Schoenvorts",
+    "Bradley",
+    "Germans",
+    "Miss La Rue",
+    "Nobs",
+    "Olson",
+    "Whitely"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 3886,
+   "passages": [
+    "“I do,” I said in the language of Ahm, and I stepped out into the firelight before them.",
+    "“You saw how Tsa fared when he would have kept my she,” I replied in his own tongue.",
+    "Many times now had we heard this reference to becoming Galus."
+   ],
+   "mentions": [
+    "Ahm",
+    "Bradley",
+    "Lys",
+    "Nobs"
    ]
   },
   {
@@ -206,6 +306,32 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3022,
+   "passages": [
+    "The two dead men they left where they had fallen, nor gave them a second glance—thus cheap is life upon Caspak.",
+    "Below these in the scale of evolution came the Bo-lu, or club-men, and then the Alus, who had no weapons and no language.",
+    "On the sixth day I came to the cliffs of the Sto-lu, and my heart beat fast as I approached them, for here was Lys."
+   ],
+   "mentions": [
+    "Ahm",
+    "Lys"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1893,
+   "passages": [
+    "It was a week ago that I wrote the preceding paragraph, which I thought would end the written record of my life upon Caprona.",
+    "He recognized me, and with a low growl he threw Lys aside and came for me.",
+    "She told me of Kho’s desire for her, since all his females had been stolen and of how her life had been a constant nightmare of terror as she sought by night and by day to elude the great brute."
+   ],
+   "mentions": [
+    "Caspak",
+    "Lys",
+    "Nobs"
    ]
   }
  ]

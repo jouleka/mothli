@@ -1,7 +1,7 @@
 {
  "slug": "minute-mysteries-detectograms",
  "rank": 269,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 50603,
  "title": "Minute Mysteries [Detectograms]",
  "author": "H. A. Ripley",
@@ -12,7 +12,7 @@
  ],
  "minutes": 128,
  "short": "Minute Mysteries [Detectograms]",
- "chapters": 134,
+ "chapters": 71,
  "cover": true,
  "authors": [
   {
@@ -36,497 +36,1030 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Case 1",
    "people": [
     {
      "name": "Professor Fordney",
      "also": [],
-     "line": "9 They Usually Forget Something ‘Here is a good illustration of the old bromide that the smartest criminal leaves some clue in even the most carefully planned crime,’ mused Professor Fordney.",
+     "line": "Professor Fordney was hunting in the Rockies when informed of a tragedy at one of the camps.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Case 1"
+    },
+    {
+     "name": "Butler",
+     "also": [],
+     "line": "Thinking he might be of some help, he went over, and, after introducing himself, Butler, the victim’s companion, told him of the accident.",
+     "from": 1,
+     "from_label": "Case 1"
     }
+   ],
+   "words": 269,
+   "passages": [
+    "Thinking he might be of some help, he went over, and, after introducing himself, Butler, the victim’s companion, told him of the accident."
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Case 2",
+   "people": [
+    {
+     "name": "George Collins",
+     "also": [
+      "Collins"
+     ],
+     "line": "‘I couldn’t wait to be announced,’ said George Collins, Florida’s foremost prohibition agent, and a great wit, as he stepped into the Professor’s office.",
+     "from": 2,
+     "from_label": "Case 2"
+    }
+   ],
+   "words": 246,
+   "passages": [
+    "‘I couldn’t wait to be announced,’ said George Collins, Florida’s foremost prohibition agent, and a great wit, as he stepped into the Professor’s office."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Case 3",
+   "people": [
+    {
+     "name": "Mr. Crowley",
+     "also": [],
+     "line": "Very sparing of words, was Mr. Crowley.",
+     "from": 3,
+     "from_label": "Case 3"
+    }
+   ],
+   "words": 262,
+   "passages": [
+    "‘When he was found dead last December, I took a personal interest in the case."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Case 4",
+   "people": [
+    {
+     "name": "Bob",
+     "also": [],
+     "line": "‘For years,’ replied Bob, his head buried in his hands.",
+     "from": 4,
+     "from_label": "Case 4"
+    },
+    {
+     "name": "Uncle John",
+     "also": [],
+     "line": "Uncle John meant more to me than all the money in the world.’",
+     "from": 4,
+     "from_label": "Case 4"
+    },
+    {
+     "name": "Mr. Kewley",
+     "also": [],
+     "line": "‘After ordering coffee, Mr. Kewley locked himself in his library an hour ago, sir.",
+     "from": 4,
+     "from_label": "Case 4"
+    }
+   ],
+   "words": 232,
+   "passages": [
+    "‘I’m going to the theater now,’ Bob Kewley told Professor Fordney at their club."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Case 5",
+   "people": [
+    {
+     "name": "Johnson",
+     "also": [],
+     "line": "‘I haven’t the faintest idea why I was kidnaped,’ said Johnson to Professor Fordney, an hour after he returned home.",
+     "from": 5,
+     "from_label": "Case 5"
+    }
+   ],
+   "words": 343,
+   "passages": [
+    "‘I haven’t the faintest idea why I was kidnaped,’ said Johnson to Professor Fordney, an hour after he returned home."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Case 6",
+   "people": [
+    {
+     "name": "Hyde",
+     "also": [],
+     "line": "‘I had just stepped behind that screen near the door to wash my hands when a man, gun in hand, entered the room and stood motionless for a few seconds,’ said Hyde.",
+     "from": 6,
+     "from_label": "Case 6"
+    }
+   ],
+   "words": 337,
+   "passages": [
+    "‘I had just stepped behind that screen near the door to wash my hands when a man, gun in hand, entered the room and stood motionless for a few seconds,’ said Hyde."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Case 7",
+   "people": [
+    {
+     "name": "Dr. Bridewell",
+     "also": [],
+     "line": "‘A peculiar circumstance is that, while her body was bruised and twisted, there were no marks on her throat to indicate strangulation, yet Dr. Bridewell says that was the cause of death.",
+     "from": 7,
+     "from_label": "Case 7"
+    }
+   ],
+   "words": 267,
+   "passages": [
+    "The body of Irene Greer, lying on the railroad right-of-way, was found half a mile from here by a fishing party at 6 A.M. day before yesterday."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Case 8",
+   "people": [],
+   "words": 239,
+   "passages": [
+    "When Professor Fordney reached Gifford’s office, he found a policeman already there."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Case 9",
+   "people": [],
+   "words": 195,
+   "passages": [
+    "‘While in Colshire, a beautiful little English village, I was asked by the local police to assist them in a rather puzzling affair."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Case 10",
    "people": [
     {
      "name": "Inspector Kelley",
      "also": [
       "Kelley"
      ],
-     "line": "10 The Professor Gives a Lesson ‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class. ‘“I want to speak to you alone, Chief,” he said, eyeing me with frank suspicion. ‘“It’s all right.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "line": "‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class.",
+     "from": 10,
+     "from_label": "Case 10"
     },
     {
      "name": "Cardoni",
      "also": [],
-     "line": "10 The Professor Gives a Lesson ‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class. ‘“I want to speak to you alone, Chief,” he said, eyeing me with frank suspicion. ‘“It’s all right.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Professor Gives",
-     "also": [],
-     "line": "10 The Professor Gives a Lesson ‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class. ‘“I want to speak to you alone, Chief,” he said, eyeing me with frank suspicion. ‘“It’s all right.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "line": "‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class.",
+     "from": 10,
+     "from_label": "Case 10"
     }
+   ],
+   "words": 256,
+   "passages": [
+    "‘Cardoni came into Inspector Kelley’s office yesterday,’ said Fordney to his Criminology Class."
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 5",
+   "chapter": 11,
+   "label": "Case 11",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "‘Let’s hear your story,’ said Inspector Kelley to Policeman Kirk, as Fordney dropped into a comfortable chair at Headquarters."
+   ],
+   "mentions": [
+    "Inspector Kelley"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Case 12",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "‘Baklioff, in person, combined with “Grand Hotel,” had packed the Paramount,’ said the Professor."
+   ],
+   "mentions": [
+    "Inspector Kelley"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Case 13",
    "people": [
     {
      "name": "Smith",
      "also": [],
-     "line": "13 A Hot Pursuit ‘Hello, Smith,’ said Professor Fordney as he opened the door.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "I heard the shot when I was in Smith’s cigar store.",
+     "from": 8,
+     "from_label": "Case 8"
     },
     {
      "name": "Uncle Fred",
      "also": [],
-     "line": "I don’t know what Uncle Fred will say when he gets back.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "I don’t know what Uncle Fred will say when he gets back.’",
+     "from": 13,
+     "from_label": "Case 13"
     }
+   ],
+   "words": 254,
+   "passages": [
+    "He had some negotiable bonds in the library safe and told me to stick close to home until he returned from New York.’"
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 6",
+   "chapter": 14,
+   "label": "Case 14",
    "people": [
     {
      "name": "Mrs. Yelpir",
      "also": [],
      "line": "‘Diana Lane, a house guest of Mrs. Yelpir at the time of the murder, was questioned, and she appeared nervous.",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 14,
+     "from_label": "Case 14"
     }
+   ],
+   "words": 266,
+   "passages": [
+    "‘Professor,’ said Patrie, ‘tell us something about that Yelpir murder case you were working on.’"
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 8",
+   "chapter": 15,
+   "label": "Case 15",
+   "people": [],
+   "words": 311,
+   "passages": [
+    "‘I’ve often remarked,’ said Professor Fordney, in an expansive mood, ‘how very difficult it is to fake an alibi without someone’s assistance."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Case 16",
    "people": [
     {
      "name": "Jasper",
      "also": [],
      "line": "‘It seems strange, Jasper,’ remarked the Professor, ‘that you can give such a good description of this woman’s companion on two previous rides when you just “happened” to notice him jump off.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 16,
+     "from_label": "Case 16"
     }
+   ],
+   "words": 258,
+   "passages": [
+    "‘The doctor said she had been stabbed through the heart and had died instantly?’ queried Professor Fordney."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 10",
+   "chapter": 17,
+   "label": "Case 17",
+   "people": [],
+   "words": 257,
+   "passages": [
+    "‘Receiving no reply to my ring and finding the door unlocked, I went in,’ said Albert Lynch."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Case 18",
    "people": [
     {
      "name": "Sergeant Reynolds",
      "also": [
       "Reynolds"
      ],
-     "line": "18 Bloody Murder ‘A bad mess, this,’ said Professor Fordney to Sergeant Reynolds, as they viewed the bloody scene.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "line": "‘A bad mess, this,’ said Professor Fordney to Sergeant Reynolds, as they viewed the bloody scene.",
+     "from": 18,
+     "from_label": "Case 18"
     },
     {
      "name": "Mr. Thompson",
      "also": [],
      "line": "‘Mr. Thompson stepped out for a few minutes.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 18,
+     "from_label": "Case 18"
     }
+   ],
+   "words": 272,
+   "passages": [
+    "‘A bad mess, this,’ said Professor Fordney to Sergeant Reynolds, as they viewed the bloody scene."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 12",
+   "chapter": 19,
+   "label": "Case 19",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "Gosh, Fordney, there’s two rocks she didn’t sell,’ he exclaimed, pointing to a large emerald on her left hand and a diamond on her right."
+   ],
+   "mentions": [
+    "Professor Fordney",
+    "Sergeant Reynolds"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Case 20",
    "people": [
     {
      "name": "Mr. Fellows",
      "also": [
       "Fellows"
      ],
-     "line": "20 An Easy Combination ‘I was working late, preparing an advertising campaign,’ continued Fellows whom Professor Fordney had been questioning.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "line": "‘I was working late, preparing an advertising campaign,’ continued Fellows whom Professor Fordney had been questioning.",
+     "from": 20,
+     "from_label": "Case 20"
     }
+   ],
+   "words": 260,
+   "passages": [
+    "‘As he focused his flashlight on the combination and bent over, I saw the mask,’ returned Fellows belligerently."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 14",
+   "chapter": 21,
+   "label": "Case 21",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "Rocca then admitted Chase had been shot with the gun found in his own hand, but stubbornly refused to say anything more."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Case 22",
    "people": [
     {
      "name": "Owings",
      "also": [],
      "line": "‘That’s right,’ Owings corroborated, as the two men sat in Fordney’s study.",
-     "from": 14,
-     "from_label": "Chapter 14"
+     "from": 22,
+     "from_label": "Case 22"
     }
+   ],
+   "words": 263,
+   "passages": [
+    "‘You say that as your butler called for help, a stranger, by the name of Dudley, was passing the house and rushed in?’"
    ]
   },
   {
-   "chapter": 15,
-   "label": "Chapter 15",
+   "chapter": 23,
+   "label": "Case 23",
    "people": [
     {
      "name": "Curry",
      "also": [],
      "line": "‘I know he got that bruise on the rocks,’ stated Curry emphatically.",
-     "from": 15,
-     "from_label": "Chapter 15"
+     "from": 23,
+     "from_label": "Case 23"
     }
+   ],
+   "words": 259,
+   "passages": [
+    "About fifty yards below the bridge, I looked up and saw Scott and Dawson going across it in opposite directions."
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 16",
+   "chapter": 24,
+   "label": "Case 24",
    "people": [
     {
      "name": "Baldwin",
      "also": [],
-     "line": "24 The Fifth Avenue Hold-Up ‘What’s the hurry?’ asked Professor Fordney, as Baldwin collided with him in the doorway of the office at the back of the exclusive Cross Jewelry Store.",
-     "from": 16,
-     "from_label": "Chapter 16"
+     "line": "‘What’s the hurry?’ asked Professor Fordney, as Baldwin collided with him in the doorway of the office at the back of the exclusive Cross Jewelry Store.",
+     "from": 24,
+     "from_label": "Case 24"
     },
     {
      "name": "Dr. Lyman",
      "also": [],
      "line": "‘Well, tell me what happened first,’ said Fordney, as Dr. Lyman, police surgeon, knelt beside Mr. Cross.",
-     "from": 16,
-     "from_label": "Chapter 16"
+     "from": 24,
+     "from_label": "Case 24"
     }
+   ],
+   "words": 256,
+   "passages": [
+    "‘What’s the hurry?’ asked Professor Fordney, as Baldwin collided with him in the doorway of the office at the back of the exclusive Cross Jewelry Store."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 17,
-   "label": "Chapter 17",
+   "chapter": 25,
+   "label": "Case 25",
    "people": [
     {
      "name": "Watkins",
      "also": [],
-     "line": "25 Behind Locked Doors At the Collingham home Professor Fordney found Clive Kingston, the Judge’s nephew, and Watkins, the butler, greatly excited.",
-     "from": 17,
-     "from_label": "Chapter 17"
+     "line": "At the Collingham home Professor Fordney found Clive Kingston, the Judge’s nephew, and Watkins, the butler, greatly excited.",
+     "from": 25,
+     "from_label": "Case 25"
     },
     {
      "name": "Kingston",
      "also": [],
      "line": "‘He’s all right,’ said Kingston, as he and Fordney halted over the threshold.",
-     "from": 17,
-     "from_label": "Chapter 17"
+     "from": 25,
+     "from_label": "Case 25"
     }
+   ],
+   "words": 265,
+   "passages": [
+    "At the Collingham home Professor Fordney found Clive Kingston, the Judge’s nephew, and Watkins, the butler, greatly excited."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 18",
+   "chapter": 26,
+   "label": "Case 26",
    "people": [
     {
      "name": "Mrs. Rollins",
      "also": [],
-     "line": "26 Lost at Sea ‘Tell us exactly what happened,’ said Professor Fordney as he sat in his study with Mrs. Rollins.",
-     "from": 18,
-     "from_label": "Chapter 18"
+     "line": "‘Tell us exactly what happened,’ said Professor Fordney as he sat in his study with Mrs. Rollins.",
+     "from": 26,
+     "from_label": "Case 26"
     }
+   ],
+   "words": 269,
+   "passages": [
+    "‘Tell us exactly what happened,’ said Professor Fordney as he sat in his study with Mrs. Rollins."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 19,
-   "label": "Chapter 19",
+   "chapter": 27,
+   "label": "Case 27",
    "people": [
     {
      "name": "Taylor",
      "also": [],
      "line": "The show was just letting out, so I suppose he mingled with the crowd and escaped,’ Taylor concluded.",
-     "from": 19,
-     "from_label": "Chapter 19"
+     "from": 27,
+     "from_label": "Case 27"
     }
+   ],
+   "words": 261,
+   "passages": [
+    "‘Can you describe this fellow?’ asked Professor Fordney of Henry Taylor, manager of the National Theater."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 21,
-   "label": "Chapter 21",
+   "chapter": 28,
+   "label": "Case 28",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "The Professor was pondering this when the policeman handed him his report of accidental death, saying, ‘Is that how you see it, sir?’"
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Case 29",
    "people": [
     {
      "name": "Mr. Walker",
      "also": [],
-     "line": "29 Easy Money ‘Mr. Walker hurried into the kitchen,’ said the valet to Professor Fordney, ‘and told me he was called away unexpectedly and that I was to go to his library and take the money he had won last night to the bank.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "line": "‘Mr. Walker hurried into the kitchen,’ said the valet to Professor Fordney, ‘and told me he was called away unexpectedly and that I was to go to his library and take the money he had won last night to the bank.",
+     "from": 29,
+     "from_label": "Case 29"
     }
+   ],
+   "words": 258,
+   "passages": [
+    "‘Humph,’ said Fordney, as he pointed to a bill on the floor, ‘the thief dropped one."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter 22",
+   "chapter": 30,
+   "label": "Case 30",
    "people": [
     {
      "name": "Lawson",
      "also": [],
      "line": "‘Found anything?’ asked Lawson nervously as he entered his drawing-room.",
-     "from": 22,
-     "from_label": "Chapter 22"
+     "from": 30,
+     "from_label": "Case 30"
     },
     {
      "name": "M. Fordney",
      "also": [],
      "line": "At 3.20 P.M. Fordney noticed Jones, the gardener, working at the edge of a flower-bed.",
-     "from": 22,
-     "from_label": "Chapter 22"
+     "from": 30,
+     "from_label": "Case 30"
     }
+   ],
+   "words": 247,
+   "passages": [
+    "Fordney, following, reached the dock just as John guided his motor-boat in."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 24,
-   "label": "Chapter 24",
+   "chapter": 31,
+   "label": "Case 31",
+   "people": [],
+   "words": 268,
+   "passages": [
+    "‘No, Your Honor; we’ve been unable to trace them, although the conductor gave a good description,’ replied counsel."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Case 32",
    "people": [
     {
      "name": "Graves",
      "also": [],
-     "line": "32 Death Attends the Party ‘He had a big party last night,’ said Graves, the valet.",
-     "from": 24,
-     "from_label": "Chapter 24"
+     "line": "‘He had a big party last night,’ said Graves, the valet.",
+     "from": 32,
+     "from_label": "Case 32"
     }
+   ],
+   "words": 247,
+   "passages": [
+    "‘He had a big party last night,’ said Graves, the valet."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 26,
-   "label": "Chapter 26",
+   "chapter": 33,
+   "label": "Case 33",
+   "people": [],
+   "words": 263,
+   "passages": [
+    "The only other furniture consisted of the chair in which Paul Morrow had been found with his throat cut, a bed, and a highly ornate and apparently brand-new waste-basket."
+   ],
+   "mentions": [
+    "Inspector Kelley"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Case 34",
    "people": [
     {
      "name": "Day",
      "also": [],
-     "line": "As Fordney picked up an earring from the floor, Day exclaimed: ‘Why, that belongs to his fiancée.",
-     "from": 26,
-     "from_label": "Chapter 26"
+     "line": "As Fordney picked up an earring from the floor, Day exclaimed: ‘Why, that belongs to his fiancée.’",
+     "from": 34,
+     "from_label": "Case 34"
     }
+   ],
+   "words": 267,
+   "passages": [
+    "‘Those your things on the bed?’ asked Kelley, indicating a blood-stained muffler, a hat, gloves, and cane."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 27,
-   "label": "Chapter 27",
+   "chapter": 35,
+   "label": "Case 35",
    "people": [
     {
      "name": "Sullivan",
      "also": [],
      "line": "‘With a warnin’ that, if I moved before I could count twenty, my wife would be a widow, he beat it,’ concluded Sullivan.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "from": 35,
+     "from_label": "Case 35"
     }
+   ],
+   "words": 274,
+   "passages": [
+    "‘Well,’ said Fordney, ‘if your whiskey isn’t any better than your attempt at a fake hold-up, I’ll have ginger ale.’"
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 28,
-   "label": "Chapter 28",
+   "chapter": 36,
+   "label": "Case 36",
    "people": [
     {
      "name": "Morton",
      "also": [],
      "line": "‘Well,’ replied Morton, the engineer, ‘I was running twelve minutes late when I hit him.",
-     "from": 28,
-     "from_label": "Chapter 28"
+     "from": 36,
+     "from_label": "Case 36"
     }
+   ],
+   "words": 267,
+   "passages": [
+    "‘Well,’ said Fordney, ‘I don’t know your object in telling such a story, or how you hoped to get away with it—you won’t.’"
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 30,
-   "label": "Chapter 30",
+   "chapter": 37,
+   "label": "Case 37",
+   "people": [],
+   "words": 280,
+   "passages": [
+    "‘What time did you retire?’ he asked Molly Fleming, in whose bedroom he was seated."
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Case 38",
    "people": [
     {
      "name": "Mr. Cannon",
      "also": [
       "Cannon"
      ],
-     "line": "‘I heard the scream from upstairs,’ volunteered Cannon, owner of the house, ‘and ran in here right behind Wilkins.",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "line": "‘I heard the scream from upstairs,’ volunteered Cannon, owner of the house, ‘and ran in here right behind Wilkins.’",
+     "from": 38,
+     "from_label": "Case 38"
     },
     {
      "name": "Mr. White",
      "also": [],
-     "line": "scream, dashed in, and found Mr. White here gasping his last breath.",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "line": "‘Yes, sir, I was returning from posting a letter about thirty minutes ago and, just as I was coming up the path of the front door, I heard a scream, dashed in, and found Mr. White here gasping his last breath.’",
+     "from": 38,
+     "from_label": "Case 38"
     }
+   ],
+   "words": 270,
+   "passages": [
+    "‘I heard the scream from upstairs,’ volunteered Cannon, owner of the house, ‘and ran in here right behind Wilkins.’"
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 33",
+   "chapter": 39,
+   "label": "Case 39",
+   "people": [],
+   "words": 258,
+   "passages": [
+    "‘On which side of the dock did you find it?’ asked Fordney."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Case 40",
+   "people": [],
+   "words": 254,
+   "passages": [
+    "Bullet-hole in right temple,’ said Sergeant Reynolds, as he knelt by a man lying face down, a revolver clutched in his right hand."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney",
+    "Sergeant Reynolds"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Case 41",
    "people": [
     {
      "name": "Delavin",
      "also": [],
-     "line": "41 The Professor Listens ‘Why the rush to get back to New York?’ inquired Fordney, a few minutes after Delavin stepped from the plane.",
-     "from": 33,
-     "from_label": "Chapter 33"
-    },
-    {
-     "name": "Professor Listens",
-     "also": [],
-     "line": "41 The Professor Listens ‘Why the rush to get back to New York?’ inquired Fordney, a few minutes after Delavin stepped from the plane.",
-     "from": 33,
-     "from_label": "Chapter 33"
+     "line": "‘Why the rush to get back to New York?’ inquired Fordney, a few minutes after Delavin stepped from the plane.",
+     "from": 41,
+     "from_label": "Case 41"
     }
+   ],
+   "words": 269,
+   "passages": [
+    "When the District Attorney heard you were on your way here, he asked me to meet you."
    ]
   },
   {
-   "chapter": 36,
-   "label": "Chapter 36",
+   "chapter": 42,
+   "label": "Case 42",
+   "people": [],
+   "words": 250,
+   "passages": [
+    "‘Well,’ returned the Professor, again glancing dubiously at the clock, ‘if it’s important, I’ll be round."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Case 43",
+   "people": [],
+   "words": 262,
+   "passages": [
+    "His partner even took a shot at me,’ said Sullivan, whom Professor Fordney was questioning."
+   ],
+   "mentions": [
+    "Professor Fordney",
+    "Sullivan"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Case 44",
    "people": [
     {
      "name": "Vi",
      "also": [],
      "line": "‘I was restless all night,’ said Vi, as Fordney knelt beside a deep impression of a man’s right shoe.",
-     "from": 36,
-     "from_label": "Chapter 36"
+     "from": 44,
+     "from_label": "Case 44"
     },
     {
      "name": "Mrs. De Forest",
      "also": [],
-     "line": "‘I had worn them to Mrs. De Forest’s party.",
-     "from": 36,
-     "from_label": "Chapter 36"
+     "line": "‘I had worn them to Mrs. De Forest’s party.’",
+     "from": 44,
+     "from_label": "Case 44"
     },
     {
      "name": "Mr. Nelson",
      "also": [],
      "line": "Mr. Nelson, who brought me home last night.",
-     "from": 36,
-     "from_label": "Chapter 36"
+     "from": 44,
+     "from_label": "Case 44"
     }
+   ],
+   "words": 259,
+   "passages": [
+    "‘I was restless all night,’ said Vi, as Fordney knelt beside a deep impression of a man’s right shoe."
    ]
   },
   {
-   "chapter": 38,
-   "label": "Chapter 38",
+   "chapter": 45,
+   "label": "Case 45",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "They strolled leisurely to the corner and reached the Belmont just in time for the curtain."
+   ],
+   "mentions": [
+    "Professor Fordney",
+    "Sergeant Reynolds"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Case 46",
    "people": [
-    {
-     "name": "Rice",
-     "also": [],
-     "line": "Garden remained behind while Rice and Johnson set off hiking in opposite directions.",
-     "from": 38,
-     "from_label": "Chapter 38"
-    },
     {
      "name": "Garden",
      "also": [],
      "line": "There he found Johnson with blood on his hands bending over Garden, who had been shot through the heart.",
-     "from": 38,
-     "from_label": "Chapter 38"
+     "from": 46,
+     "from_label": "Case 46"
     },
     {
-     "name": "Johnson",
+     "name": "Rice",
      "also": [],
      "line": "Garden remained behind while Rice and Johnson set off hiking in opposite directions.",
-     "from": 38,
-     "from_label": "Chapter 38"
+     "from": 46,
+     "from_label": "Case 46"
     }
+   ],
+   "words": 260,
+   "passages": [
+    "There he found Johnson with blood on his hands bending over Garden, who had been shot through the heart."
+   ],
+   "mentions": [
+    "Johnson"
    ]
   },
   {
-   "chapter": 39,
-   "label": "Chapter 39",
-   "people": [
-    {
-     "name": "Professor Studies",
-     "also": [],
-     "line": "47 The Professor Studies a Coat ‘They covered us with a gun, and when the cashier tried to give an alarm, they shot him.",
-     "from": 39,
-     "from_label": "Chapter 39"
-    }
+   "chapter": 47,
+   "label": "Case 47",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "‘Two fellows who robbed the bank just now,’ explained the excited narrator, who had rushed into Fordney’s cottage at Lakeview."
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 40",
+   "chapter": 48,
+   "label": "Case 48",
    "people": [
     {
      "name": "Palmer",
      "also": [],
      "line": "‘Well,’ continued Palmer, ‘Frank has been despondent and talked of suicide for some time.",
-     "from": 40,
-     "from_label": "Chapter 40"
+     "from": 48,
+     "from_label": "Case 48"
     }
+   ],
+   "words": 267,
+   "passages": [
+    "‘Perhaps you’d better tell me exactly what happened,’ said Professor Fordney kindly to the agitated man."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 44,
-   "label": "Chapter 44",
+   "chapter": 49,
+   "label": "Case 49",
+   "people": [],
+   "words": 253,
+   "passages": [
+    "The only identification was a small scrap of paper in his pocket with the name Tabor."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney",
+    "Sergeant Reynolds"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Case 50",
+   "people": [],
+   "words": 277,
+   "passages": [
+    "‘I went to the office Thursday to do some work,’ Shaeffer related."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Case 51",
+   "people": [],
+   "words": 262,
+   "passages": [
+    "‘His suicide will be a blow to the oil industry,’ Kelley mused, as Fordney sat down at the desk and began to write with Smith’s fountain pen."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney",
+    "Smith"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Case 52",
    "people": [
     {
      "name": "Jones",
      "also": [],
      "line": "At 3.20 P.M. Fordney noticed Jones, the gardener, working at the edge of a flower-bed.",
-     "from": 22,
-     "from_label": "Chapter 22"
+     "from": 30,
+     "from_label": "Case 30"
     },
     {
      "name": "Weeds",
      "also": [],
-     "line": "‘I was trying to stop the flow with this, Professor,’ said Weeds, the butler, indicating a blood-covered towel he had just removed from the bed, ‘when Jones struck at me and I dropped it.",
-     "from": 44,
-     "from_label": "Chapter 44"
+     "line": "‘I was trying to stop the flow with this, Professor,’ said Weeds, the butler, indicating a blood-covered towel he had just removed from the bed, ‘when Jones struck at me and I dropped it.’",
+     "from": 52,
+     "from_label": "Case 52"
     }
+   ],
+   "words": 260,
+   "passages": [
+    "The spread hasn’t a wrinkle in it,’ said Fordney, noting the immaculate coverlet of pink lace, the edge caught under the girl’s body."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 45,
-   "label": "Chapter 45",
-   "people": [
-    {
-     "name": "Bob",
-     "also": [],
-     "line": "I was on the porch when Barton left,’ said Bob, as he trudged along.",
-     "from": 45,
-     "from_label": "Chapter 45"
-    }
+   "chapter": 53,
+   "label": "Case 53",
+   "people": [],
+   "words": 242,
+   "passages": [
+    "‘We’d better walk along the edge,’ said Professor Fordney, as they started down the only path leading through the swamp."
+   ],
+   "mentions": [
+    "Bob",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 46,
-   "label": "Chapter 46",
+   "chapter": 54,
+   "label": "Case 54",
    "people": [
     {
      "name": "Carroll",
      "also": [],
-     "line": "54 Death by Drowning ‘We were just getting into our boat,’ said the elder Carroll brother, ‘when we happened to notice Ridge out there in the middle of the river, opposite Wolf’s old abandoned dock, acting very queerly.",
-     "from": 46,
-     "from_label": "Chapter 46"
+     "line": "‘We were just getting into our boat,’ said the elder Carroll brother, ‘when we happened to notice Ridge out there in the middle of the river, opposite Wolf’s old abandoned dock, acting very queerly.",
+     "from": 54,
+     "from_label": "Case 54"
     },
     {
      "name": "Riley",
      "also": [],
      "line": "‘We found the oar all right, in the weeds at Wolf’s dock,’ interjected Riley, of the River Patrol.",
-     "from": 46,
-     "from_label": "Chapter 46"
+     "from": 54,
+     "from_label": "Case 54"
     }
+   ],
+   "words": 259,
+   "passages": [
+    "‘We found the oar all right, in the weeds at Wolf’s dock,’ interjected Riley, of the River Patrol."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 47,
-   "label": "Chapter 47",
+   "chapter": 55,
+   "label": "Case 55",
    "people": [
     {
      "name": "Pollert",
      "also": [],
      "line": "In Hurlenson’s room he found the police, the doctor, and Pollert, an influential delegate, who had discovered him.",
-     "from": 47,
-     "from_label": "Chapter 47"
+     "from": 55,
+     "from_label": "Case 55"
     }
+   ],
+   "words": 240,
+   "passages": [
+    "Professor Fordney, a guest at the Convention, went immediately to the hotel."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 48,
-   "label": "Chapter 48",
+   "chapter": 56,
+   "label": "Case 56",
    "people": [
     {
      "name": "Mr. Tracy",
@@ -534,14 +1067,30 @@
       "Tracy"
      ],
      "line": "Going into the house, Fordney first questioned Withers, who had discovered the body of Lane, Tracy’s uncle.",
-     "from": 48,
-     "from_label": "Chapter 48"
+     "from": 56,
+     "from_label": "Case 56"
     }
+   ],
+   "words": 260,
+   "passages": [
+    "As Fordney walked over to the ladder standing two feet from the back of the house, he knelt down and carefully studied the heavy footprints around it."
    ]
   },
   {
-   "chapter": 50,
-   "label": "Chapter 50",
+   "chapter": 57,
+   "label": "Case 57",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "Professor Fordney turned in his place directly behind the plate to look at the excited man in the next box, waving an empty pop-bottle."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Case 58",
    "people": [
     {
      "name": "Mr. Hamilton",
@@ -549,215 +1098,256 @@
       "Hamilton"
      ],
      "line": "Mr. Hamilton, no doubt, told you I went to the Congo with Father when I was three.",
-     "from": 50,
-     "from_label": "Chapter 50"
+     "from": 58,
+     "from_label": "Case 58"
     }
+   ],
+   "words": 258,
+   "passages": [
+    "Mr. Hamilton, no doubt, told you I went to the Congo with Father when I was three."
    ]
   },
   {
-   "chapter": 51,
-   "label": "Chapter 51",
+   "chapter": 59,
+   "label": "Case 59",
    "people": [
     {
      "name": "Mr. Farrell",
      "also": [],
      "line": "As I was halfway through the hall, a big guy steps out of a room and says, ‘Ah, there, Mr. Farrell, just in time!",
-     "from": 51,
-     "from_label": "Chapter 51"
+     "from": 59,
+     "from_label": "Case 59"
     }
+   ],
+   "words": 385,
+   "passages": [
+    "You didn’t do so well with your last lesson,’ said Professor Fordney, addressing his class."
+   ],
+   "mentions": [
+    "Inspector Kelley",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 53,
-   "label": "Chapter 53",
+   "chapter": 60,
+   "label": "Case 60",
+   "people": [],
+   "words": 255,
+   "passages": [
+    "‘Tell your story to Professor Fordney,’ said the superintendent, introducing the conductor."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Case 61",
    "people": [
     {
      "name": "Mr. Mead",
      "also": [],
      "line": "‘I see you are left-handed, Mr. Mead,’ he said, in an effort to appear interested in such an important personage.",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 61,
+     "from_label": "Case 61"
     }
+   ],
+   "words": 280,
+   "passages": [
+    "‘Can it be possible that this has happened to me!’ thought Everett Taber, as he stood in the National Bank of New York ready to deposit his fortune."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 55,
-   "label": "Chapter 55",
+   "chapter": 62,
+   "label": "Case 62",
+   "people": [],
+   "words": 275,
+   "passages": [
+    "‘Professor Fordney,’ said Sheriff Brown, of Lake Dalton, ‘I came to New York to ask your help in clearing up the murder of Horace Perkins at Luckley Lodge.’"
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Case 63",
    "people": [
     {
      "name": "Jud",
      "also": [],
-     "line": "63 A Knight of the Bath ‘You’ve heard me speak of my eccentric friend, Joe Leimert, haven’t you, Professor?’ inquired Jud.",
-     "from": 55,
-     "from_label": "Chapter 55"
+     "line": "‘You’ve heard me speak of my eccentric friend, Joe Leimert, haven’t you, Professor?’ inquired Jud.",
+     "from": 63,
+     "from_label": "Case 63"
     },
     {
      "name": "Joe",
      "also": [],
      "line": "His costly new Los Angeles penthouse is the despair of architects, but it reflects Joe, who cares little for the opinions of others.",
-     "from": 55,
-     "from_label": "Chapter 55"
+     "from": 63,
+     "from_label": "Case 63"
     }
+   ],
+   "words": 249,
+   "passages": [
+    "‘You’ve heard me speak of my eccentric friend, Joe Leimert, haven’t you, Professor?’ inquired Jud."
    ]
   },
   {
-   "chapter": 57,
-   "label": "Chapter 57",
+   "chapter": 64,
+   "label": "Case 64",
+   "people": [],
+   "words": 239,
+   "passages": [
+    "‘Well, Inspector, we have your man,’ said Fordney as he walked into the office."
+   ],
+   "mentions": [
+    "Inspector Kelley"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Case 65",
    "people": [
     {
      "name": "Stone",
      "also": [],
      "line": "I had information that Jack Carroll was infatuated with Stone’s wife.",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 65,
+     "from_label": "Case 65"
     },
     {
      "name": "Mrs. Stone",
      "also": [],
      "line": "‘Mrs. Stone, when questioned, said she and her husband had not been on particularly friendly terms recently and that the last she saw of him was when he left for White Plains to see about the position.",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 65,
+     "from_label": "Case 65"
     },
     {
      "name": "Mr. Gills",
      "also": [],
      "line": "They remembered it because Mr. Gills had telephoned asking if there were any replies to his ad.",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 65,
+     "from_label": "Case 65"
     }
+   ],
+   "words": 277,
+   "passages": [
+    "‘One runs into unique conspiracies in my work,’ said Professor Fordney over his after-dinner coffee."
+   ],
+   "mentions": [
+    "Carroll",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 58,
-   "label": "Chapter 58",
+   "chapter": 66,
+   "label": "Case 66",
    "people": [
     {
      "name": "Jean",
      "also": [],
-     "line": "66 A Rum Regatta ‘Here’s a story that should amuse you, Jean,’ said Professor Fordney to his efficient and charming secretary.",
-     "from": 58,
-     "from_label": "Chapter 58"
+     "line": "‘Here’s a story that should amuse you, Jean,’ said Professor Fordney to his efficient and charming secretary.",
+     "from": 66,
+     "from_label": "Case 66"
     }
+   ],
+   "words": 265,
+   "passages": [
+    "‘Here’s a story that should amuse you, Jean,’ said Professor Fordney to his efficient and charming secretary."
+   ],
+   "mentions": [
+    "George Collins",
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 59,
-   "label": "Chapter 59",
+   "chapter": 67,
+   "label": "Case 67",
    "people": [
     {
      "name": "Mr. Morgan",
      "also": [],
      "line": "He afterward remarked how worried Mr. Morgan appeared at the time.",
-     "from": 59,
-     "from_label": "Chapter 59"
+     "from": 67,
+     "from_label": "Case 67"
     }
+   ],
+   "words": 320,
+   "passages": [
+    "‘At two o’clock in the morning a repetition of the Paris occurrence took place."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 60,
-   "label": "Chapter 60",
+   "chapter": 68,
+   "label": "Case 68",
    "people": [
     {
      "name": "Mundy",
      "also": [],
      "line": "Between eleven and twelve o’clock that night, John Skidder was murdered, and the only thing missing from his house was a note for ten thousand dollars signed by Mundy.",
-     "from": 60,
-     "from_label": "Chapter 60"
-    },
-    {
-     "name": "Professor Stops",
-     "also": [],
-     "line": "68 The Professor Stops a Blunder At four o’clock Thursday afternoon, Louis Mundy unexpectedly received a telegram requesting him to return home immediately, as his brother was ill.",
-     "from": 60,
-     "from_label": "Chapter 60"
+     "from": 68,
+     "from_label": "Case 68"
     }
+   ],
+   "words": 296,
+   "passages": [
+    "Mundy declared he saw or passed no one on his hike, but under severe questioning admitted having been near Skidder’s house shortly after eleven o’clock."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 62,
-   "label": "Chapter 62",
+   "chapter": 69,
+   "label": "Case 69",
+   "people": [],
+   "words": 340,
+   "passages": [
+    "Learning its occupants had left town, he arrayed himself in a business suit of conservative cut, flung a light topcoat over his arm, picked up a Gladstone bag, covered with foreign labels, and set out."
+   ],
+   "mentions": [
+    "Professor Fordney"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Case 70",
    "people": [
     {
      "name": "Mr. Hawkins",
      "also": [
       "Hawkins"
      ],
-     "line": "70 The Professor Sees Through It ‘Let’s go in to dinner—it’s twenty minutes after six, and I’m starved,’ said Hawkins.",
-     "from": 62,
-     "from_label": "Chapter 62"
-    },
-    {
-     "name": "Professor Sees Through",
-     "also": [],
-     "line": "70 The Professor Sees Through It ‘Let’s go in to dinner—it’s twenty minutes after six, and I’m starved,’ said Hawkins.",
-     "from": 62,
-     "from_label": "Chapter 62"
+     "line": "‘Let’s go in to dinner—it’s twenty minutes after six, and I’m starved,’ said Hawkins.",
+     "from": 70,
+     "from_label": "Case 70"
     }
+   ],
+   "words": 246,
+   "passages": [
+    "‘Let’s go in to dinner—it’s twenty minutes after six, and I’m starved,’ said Hawkins."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   },
   {
-   "chapter": 78,
-   "label": "Chapter 78",
-   "people": [
-    {
-     "name": "Picus",
-     "also": [],
-     "line": "‘I didn’t definitely suspect Picus when I happened to bump into him at the Fourth-of-July parade, the morning after an acquaintance of his had been found dead under suspicious circumstances.",
-     "from": 7,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 100,
-   "label": "Chapter 100",
-   "people": [
-    {
-     "name": "Molly",
-     "also": [],
-     "line": "Why was the Professor practically certain Molly was involved in this horrible murder?",
-     "from": 29,
-     "from_label": "Chapter 29"
-    }
-   ]
-  },
-  {
-   "chapter": 113,
-   "label": "Chapter 113",
-   "people": [
-    {
-     "name": "Sir Philip Sidney",
-     "also": [],
-     "line": "Sir Philip Sidney.",
-     "from": 113,
-     "from_label": "Chapter 113"
-    }
-   ]
-  },
-  {
-   "chapter": 119,
-   "label": "Chapter 119",
-   "people": [
-    {
-     "name": "Lord Lytton",
-     "also": [],
-     "line": "Lord Lytton.",
-     "from": 119,
-     "from_label": "Chapter 119"
-    }
-   ]
-  },
-  {
-   "chapter": 130,
-   "label": "Chapter 130",
-   "people": [
-    {
-     "name": "John Morgan",
-     "also": [],
-     "line": "‘As the Île de France slipped from her berth, Europe-bound, John Morgan, the brother of New York’s largest theatrical producer, waved good-bye to his family on the dock,’ said Professor Fordney.",
-     "from": 59,
-     "from_label": "Chapter 59"
-    }
+   "chapter": 71,
+   "label": "Case 71",
+   "people": [],
+   "words": 200,
+   "passages": [
+    "After ten minutes of deep silence on Jim’s part, he said, ‘I can’t figure it out, Professor."
+   ],
+   "mentions": [
+    "Professor Fordney"
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "dr-mabuse-master-of-mystery",
  "rank": 277,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75967,
- "title": "Dr. Mabuse, Master of Mystery : $b a Novel",
+ "title": "Dr. Mabuse, Master of Mystery: a Novel",
  "author": "Norbert Jacques",
  "blurb": "\"Dr. Mabuse, Master of Mystery: A Novel\" by Norbert Jacques is a crime and psychological thriller novel written in the early 20th century. The story centers around a mysterious, manipulative criminal mastermind known as Dr.",
  "genres": [
@@ -71,6 +71,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2893,
+   "passages": [
+    "He had been brought to the club by young Hull, the heir to an industrial concern worth millions, into which his father allowed him to dip freely.",
+    "“I am ready to give you your revenge, Herr von Hull,” said Balling, as he rose.",
+    "Herr Balling was there, he was told, and requested the gentleman to send up his card."
    ]
   },
   {
@@ -84,6 +90,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3574,
+   "passages": [
+    "His astonishment was all the greater, therefore, when a certain Herr von Wenk was announced and the story of that night’s escapade was brought up once more.",
+    "Then the Minister, who felt his position somewhat insecure and was willing to try anything that might lead to stability, yielded the point, and created a new post, which Wenk at once took over.",
+    "But Hull found in himself no trace of such individuality as might have saved the situation, and he dismissed these ideas from his mind."
+   ],
+   "mentions": [
+    "Herr Balling",
+    "Karstens"
    ]
   },
   {
@@ -104,6 +120,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3286,
+   "passages": [
+    "Wenk gave a nod of assent, and the head-waiter rapidly preceded him to the back, Wenk following more leisurely.",
+    "Basch had brought him to Schramm’s, and the first evening they had gone away together.",
+    "“It cannot be anything else,” said the lady, smiling, “than an unusual evidence of secret sympathy between me and a State official!”"
+   ],
+   "mentions": [
+    "Herr Balling",
+    "State Attorney"
    ]
   },
   {
@@ -124,6 +150,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3587,
+   "passages": [
+    "He thought that thus he might entice the gambler from Schramm’s and others bent on plunder, that his wealth would be the candle to these night moths.",
+    "The Professor, who sat opposite him, nodded to him and said in a firm voice, which he had not expected to hear from so aged a mouth, “They are from Tsi-nan-fu!”",
+    "The Professor’s car stopped in front of it, and before Wenk’s car came to a standstill he saw the other enter the vestibule hastily."
+   ],
+   "mentions": [
+    "Herr Balling",
+    "Karstens"
    ]
   },
   {
@@ -160,6 +196,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6755,
+   "passages": [
+    "The man in the shop took up his parcel and turned to the door, but the face he disclosed to Wenk was one he had never seen before.",
+    "But the war had driven him out of his Paradise and sent him back to the despised continent of Europe.",
+    "“How much a year do you earn in my service, that makes you take such care of me?” said Mabuse spitefully."
+   ],
+   "mentions": [
+    "Cara",
+    "Herr Hull",
+    "State Attorney"
    ]
   },
   {
@@ -187,6 +234,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4432,
+   "passages": [
+    "Thinking thus, Wenk reached the highroad, only half-conscious of his resolve to proceed to Munich on foot.",
+    "The first evening, when you came with Hull, you took part in the game, but you were not really playing.",
+    "But the decorations of the house had made Wenk feel unsympathetic, and before he answered he cast a hasty glance at the walls of the room."
+   ],
+   "mentions": [
+    "Basch",
+    "Cara",
+    "Herr Balling",
+    "Karstens"
    ]
   },
   {
@@ -235,6 +294,39 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5716,
+   "passages": [
+    "“This is lively,” said Cara, “but just wait a moment!”",
+    "“Here a mark is worth less than seven centimes,” said Wenk, downcast and depressed.",
+    "They went off quickly in the direction of the Ludwigstrasse, and the policeman and I were about three houses away in the other direction."
+   ],
+   "mentions": [
+    "Cara",
+    "George",
+    "Herr Hull",
+    "Herr von Wenk",
+    "Karstens",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3065,
+   "passages": [
+    "“And what about Cara Carozza?” he said to himself.",
+    "“He couldn’t have heard properly, for my name, as you know, isn’t George,” she said, with an air of indifference.",
+    "She does not know you as Countess Told, but as a lady who frequents her own circles."
+   ],
+   "mentions": [
+    "Cara",
+    "Countess Told",
+    "George",
+    "Herr Balling",
+    "Herr Wenk",
+    "Karstens"
    ]
   },
   {
@@ -269,6 +361,38 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4144,
+   "passages": [
+    "Some had heard a noise in the night, but they did not consider that anything unusual, and in the houses themselves, as they told Wenk, they had heard nothing.",
+    "Possibly the direction Hinrichsen had taken in departure also agreed with this, for Constance lay near Ravensburg, and Switzerland could be reached from there.",
+    "“One’s all I can spare at the moment,” said Wenk, pulling a fifty-mark note out of his waistcoat-pocket."
+   ],
+   "mentions": [
+    "Cara",
+    "Dr. Mabuse",
+    "George",
+    "Herr von Wenk",
+    "Spoerri",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2690,
+   "passages": [
+    "At length came the day when Countess Told should enter upon her prison experiences.",
+    "“Why did he forsake you?” asked the Countess shyly.",
+    "“Just like the man I have been thinking of,” reflected the Countess, but an instant later she did not know whether she had not spoken her thought aloud."
+   ],
+   "mentions": [
+    "Basch",
+    "Cara",
+    "Countess Told",
+    "Dr. Mabuse",
+    "Dr. Wenk"
    ]
   },
   {
@@ -305,6 +429,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4485,
+   "passages": [
+    "To-day was Monday, and at four o’clock in any case he would hear whether any explanation might be looked for from Cara Carozza.",
+    "Then the Countess felt that she hated the man who sat beside her in his sullen mood while her husband’s attitude was thus bordering on the ridiculous.",
+    "After a short time had passed thus, he rose and went to the group wherein Dr. Mabuse was standing, saying, “We were going to play baccarat!”"
+   ],
+   "mentions": [
+    "Cara",
+    "Count Told",
+    "Countess Told",
+    "Dr. Mabuse",
+    "Herr von Wenk",
+    "Karstens",
+    "State Attorney"
    ]
   },
   {
@@ -325,6 +464,34 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3371,
+   "passages": [
+    "His car stood before the door, and the chauffeur was about to start the engine when the Count made a gesture of denial, saying, “Wait for the Countess!”",
+    "Count Told’s life hitherto had been irreproachable.",
+    "Wenk then asked the Count whether he would not spend the night with him, as it was now so late."
+   ],
+   "mentions": [
+    "Cara",
+    "Count Told",
+    "Dr. Mabuse",
+    "Dr. Wenk",
+    "Privy Councillor",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1795,
+   "passages": [
+    "The Countess opened her eyes on something black, intersected with red circles and rays.",
+    "After a time she answered, “You cannot keep me as your prisoner in Munich.”",
+    "“No one!” said the Countess, under the secret dominion of the dream which had so rapidly begun its twofold play in her spirit."
+   ],
+   "mentions": [
+    "Dr. Mabuse"
    ]
   },
   {
@@ -347,6 +514,106 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3303,
+   "passages": [
+    "When he re-entered his house he went straight to the room in which the Countess was confined.",
+    "“Why did you not tell me the steam-roller was here?” he asked George imperiously.",
+    "“What have you noticed now?” asked Wenk of Schmied, as the road-engine moved backwards and forwards."
+   ],
+   "mentions": [
+    "Count Told",
+    "Dr. Mabuse",
+    "George",
+    "Poldringer",
+    "Spoerri",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 5081,
+   "passages": [
+    "“Your wife did not want to live with you any more—never any more!” went on the Doctor harshly.",
+    "The large letters could be seen through the dusty pane, and the words “Lucky Chance” stood out.",
+    "Mabuse went on thinking, and came to the conclusion that mere chance had put Wenk on this track, some faint resemblance or recollection, some movement or action...."
+   ],
+   "mentions": [
+    "Cara",
+    "Dr. Mabuse",
+    "Dr. Wenk",
+    "Edgar Hull",
+    "Karstens",
+    "Poldringer",
+    "Privy Councillor",
+    "Privy Councillor Wendel",
+    "Schachen",
+    "Spoerri",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 5242,
+   "passages": [
+    "He had desired him to drink, and for some days now Told had been drinking, in passionate abandonment.",
+    "Then Wenk asked the police inspector who had engaged him for the road-engine, to come to town.",
+    "It did not interfere with his scheme, but, on the contrary, it showed that Mabuse felt himself secure."
+   ],
+   "mentions": [
+    "Cara",
+    "Count Told",
+    "Dr. Mabuse",
+    "Herr Hull",
+    "Herr Wendel",
+    "Herr von Wenk",
+    "Poldringer",
+    "Privy Councillor",
+    "Privy Councillor Wendel",
+    "Schachen",
+    "Spoerri",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2477,
+   "passages": [
+    "Close behind the first of the police who entered through the shattered door came Wenk, a heavy revolver in his hand.",
+    "“I am going for reinforcements,” said Mabuse as he approached them; “he has entrenched himself in the bathroom....”",
+    "From Obergünzburg he had the announcement of both cars in the one communication, for the second went through just as the official had informed him about the first."
+   ],
+   "mentions": [
+    "Dr. Mabuse",
+    "George",
+    "Schachen",
+    "Spoerri",
+    "State Attorney"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3025,
+   "passages": [
+    "Where the road to Wangen diverged from the Lindau road, the large car ahead came to a standstill, and the little car drove close up.",
+    "The boat which was astern only went so slowly now because it was solely concerned with keeping them under view and cutting off their retreat to the German shore.",
+    "“What is that?” she asked Mabuse, who was standing near, planted firmly on the deck with his back to the engine and appearing entirely at ease."
+   ],
+   "mentions": [
+    "Dr. Ebenhügel",
+    "Dr. Mabuse",
+    "George",
+    "Poldringer",
+    "Schachen",
+    "Spoerri"
    ]
   },
   {
@@ -360,6 +627,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4022,
+   "passages": [
+    "“We have had an accident,” said Mabuse, and then seated himself at the window to watch the approach.",
+    "Wenk went hither and thither, not doubting in his own mind that he was indeed on the track of Mabuse.",
+    "Wenk went on without vouchsafing a reply, and he noticed that the man followed him, but when he came to the busy Friedrichstrasse he lost sight of him."
+   ],
+   "mentions": [
+    "Dr. Ebenhügel",
+    "Dr. Mabuse",
+    "George",
+    "Schachen",
+    "Spoerri",
+    "State Attorney"
    ]
   },
   {
@@ -401,6 +682,37 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4698,
+   "passages": [
+    "“Now I must tell you something about our host and my fellow-countrymen out there by the Lake,” he said directly the car started.",
+    "Then she wrote down, “The amethyst colour of Herr von Wenk’s ring,” and handed the piece of paper to Wenk.",
+    "Weltmann looked down at Wenk, and the latter knew without a doubt that he was Mabuse."
+   ],
+   "mentions": [
+    "Count Told",
+    "Dr. Mabuse",
+    "Herr von Wenk",
+    "Munich",
+    "Privy Councillor",
+    "Privy Councillor Wendel"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 3161,
+   "passages": [
+    "The sound of the motor echoed through the forest, and Wenk heard it.",
+    "Then the other came to look at him, and he too was a complete stranger to Wenk.",
+    "Wenk saw her eyes, fluttering like birds shot down in the clear blue ether, glance for a moment beyond and above Mabuse’s eager bent head...."
+   ],
+   "mentions": [
+    "Count Told",
+    "Countess Told",
+    "Dr. Mabuse",
+    "Munich"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-republic",
  "rank": 50,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1497,
  "title": "The Republic",
  "author": "Plato",
@@ -14,7 +14,7 @@
  "kind": "dialogue",
  "units": "book",
  "short": "The Republic",
- "chapters": 18,
+ "chapters": 10,
  "cover": true,
  "authors": [
   {
@@ -100,6 +100,162 @@
      "from": 9,
      "from_label": "Book I"
     }
+   ],
+   "words": 12320,
+   "passages": [
+    "The servant took hold of me by the cloak behind, and said: Polemarchus desires you to wait.",
+    "But you have, Socrates, said Glaucon: and you, Thrasymachus, need be under no anxiety about money, for we will all make a contribution for Socrates.",
+    "Well, then, Thrasymachus, I said, suppose you begin at the beginning and answer me."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Book II",
+   "people": [],
+   "words": 11538,
+   "passages": [
+    "So he said to me: Socrates, do you wish really to persuade us, or only to seem to have persuaded us, that to be just is always better than to be unjust?",
+    "But, said Glaucon, interposing, you have not given them a relish to their meal.",
+    "Those, I said, which are narrated by Homer and Hesiod, and the rest of the poets, who have ever been the great story-tellers of mankind."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Socrates",
+    "Thrasymachus"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Book III",
+   "people": [],
+   "words": 13899,
+   "passages": [
+    "‘Inextinguishable laughter arose among the blessed gods, when they saw Hephaestus bustling about the mansion.’",
+    "Quite the reverse, he replied; and if so the Dorian and the Phrygian are the only ones which you have left.",
+    "Then you never heard of the saying of Phocylides, that as soon as a man has a livelihood he should practise virtue?"
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Socrates"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Book IV",
+   "people": [],
+   "words": 11405,
+   "passages": [
+    "Here then, I said, is another order which will have to be conveyed to our guardians: Let our city be accounted neither large nor small, but one and self-sufficing.",
+    "The State which we have been describing is said to be wise as being good in counsel?",
+    "Certainly, he said, that is the true account of temperance whether in the State or individual."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Polemarchus",
+    "Socrates"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Book V",
+   "people": [],
+   "words": 13908,
+   "passages": [
+    "And without more ado, said Thrasymachus, you may consider us all to be equally agreed.",
+    "It will now be time, I said, for us to return to our State and see whether this or some other form is most in accordance with these fundamental principles.",
+    "The more appeals of this sort which you make, he said, the more determined are we that you shall tell us how such a State is possible: speak out and at once."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Polemarchus",
+    "Socrates",
+    "Thrasymachus"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Book VI",
+   "people": [],
+   "words": 11830,
+   "passages": [
+    "And to men like him, I said, when perfected by years and education, and to these only you will entrust the State.",
+    "No, he said; there you are wrong, for I was going to ask another question—whether it is the State of which we are the founders and inventors, or some other?",
+    "Yes, I said; and there cannot be any worse fault in a guardian of the State and of the laws."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Socrates",
+    "Thrasymachus"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Book VII",
+   "people": [],
+   "words": 11526,
+   "passages": [
+    "And another consideration has just occurred to me: You will remember that our young men are to be warrior athletes?",
+    "That is true, Socrates; but so little seems to be known as yet about these subjects.",
+    "And so, Glaucon, I said, we have at last arrived at the hymn of dialectic."
+   ],
+   "mentions": [
+    "Glaucon",
+    "Socrates"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Book VIII",
+   "people": [],
+   "words": 11293,
+   "passages": [
+    "But these are nondescripts and may be found equally among Hellenes and among barbarians.",
+    "Yes, he said; at any rate the individual out of whom he came is like the State out of which oligarchy came.",
+    "Clearly when he does what the man is said to do in the tale of the Arcadian temple of Lycaean Zeus."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Polemarchus",
+    "Socrates",
+    "Thrasymachus"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Book IX",
+   "people": [],
+   "words": 8933,
+   "passages": [
+    "That is certain, said Glaucon, taking his turn to answer.",
+    "Then this, I said, will be our first proof; and there is another, which may also have some weight.",
+    "Verily, Socrates, said Glaucon, you describe the life of the many like an oracle."
+   ],
+   "mentions": [
+    "Adeimantus",
+    "Glaucon",
+    "Socrates",
+    "Thrasymachus"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Book X",
+   "people": [],
+   "words": 11632,
+   "passages": [
+    "Of the many excellences which I perceive in the order of our State, there is none which upon reflection pleases me better than the rule about poetry.",
+    "Yes, I said, my dear Glaucon, for great is the issue at stake, greater than appears, whether a man is to be good or bad.",
+    "He mentioned that he was present when one of the spirits asked another, ‘Where is Ardiaeus the Great?"
+   ],
+   "mentions": [
+    "Glaucon",
+    "Socrates"
    ]
   }
  ]

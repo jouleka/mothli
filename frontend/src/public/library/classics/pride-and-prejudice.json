@@ -1,7 +1,7 @@
 {
  "slug": "pride-and-prejudice",
  "rank": 1,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1342,
  "title": "Pride and Prejudice",
  "author": "Jane Austen",
@@ -98,6 +98,11 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 885,
+   "passages": [
+    "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last? ” Mr. Bennet replied that he had not.",
+    "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers."
    ]
   },
   {
@@ -125,6 +130,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 811,
+   "passages": [
+    "Mrs. Bennet deigned not to make any reply; but, unable to contain herself, began scolding one of her daughters.",
+    "“Now, Kitty, you may cough as much as you choose,” said Mr. Bennet; and, as he spoke, he left the room, fatigued with the raptures of his wife."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mrs. Long"
    ]
   },
   {
@@ -187,6 +203,40 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1727,
+   "passages": [
+    "In a few days Mr. Bingley returned Mr. Bennet’s visit, and sat about ten minutes with him in his library.",
+    "Mr. Darcy walked off; and Elizabeth remained with no very cordial feelings towards him.",
+    "They returned, therefore, in good spirits to Longbourn, the village where they lived, and of which they were the principal inhabitants."
+   ],
+   "mentions": [
+    "Lady Lucas",
+    "Lizzy",
+    "Lydia",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mrs. Bennet",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1062,
+   "passages": [
+    "He could not help seeing that you were about five times as pretty as every other woman in the room.",
+    "Miss Bingley is to live with her brother, and keep his house; and I am much mistaken if we shall not find a very charming neighbour in her.",
+    "Miss Bennet was therefore established as a sweet girl; and their brother felt authorized by such commendation to think of her as he chose."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Lizzy",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mrs. Hurst"
    ]
   },
   {
@@ -221,6 +271,25 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 975,
+   "passages": [
+    "By nature inoffensive, friendly, and obliging, his presentation at St. James’s had made him courteous.",
+    "To be sure that did seem as if he admired her—indeed, I rather believe he did —I heard something about it—but I hardly know what—something about Mr. Robinson.",
+    "One cannot wonder that so very fine a young man, with family, fortune, everything in his favour, should think highly of himself."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Lady Lucas",
+    "Lizzy",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Lucas",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Long",
+    "Sir William"
    ]
   },
   {
@@ -248,6 +317,26 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2361,
+   "passages": [
+    "She danced four dances with him at Meryton; she saw him one morning at his own house, and has since dined in company with him four times.",
+    "Mr. Darcy had at first scarcely allowed her to be pretty: he had looked at her without admiration at the ball; and when they next met, he looked at her only to criticise.",
+    "“Mr. Darcy is all politeness,” said Elizabeth, smiling."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Lucas",
+    "Mary",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Lucas",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Hurst",
+    "Sir William"
    ]
   },
   {
@@ -296,6 +385,29 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2000,
+   "passages": [
+    "Her father had been an attorney in Meryton, and had left her four thousand pounds.",
+    "Her hopes were answered; Jane had not been gone long before it rained hard.",
+    "When the clock struck three, Elizabeth felt that she must go, and very unwillingly said so."
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Hurst",
+    "Mrs. Bennet",
+    "Mrs. Hurst",
+    "Sir William"
    ]
   },
   {
@@ -316,6 +428,53 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1940,
+   "passages": [
+    "When dinner was over, she returned directly to Jane, and Miss Bingley began abusing her as soon as she was out of the room.",
+    "To this speech Bingley made no answer; but his sisters gave it their hearty assent, and indulged their mirth for some time at the expense of their dear friend’s vulgar relations.",
+    "As all conversation was thereby at an end, Elizabeth soon afterwards left the room."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Eliza",
+    "Miss Elizabeth Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Hurst",
+    "Mr. Jones",
+    "Mrs. Hurst"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1734,
+   "passages": [
+    "In spite of this amendment, however, she requested to have a note sent to Longbourn, desiring her mother to visit Jane, and form her own judgment of her situation.",
+    "Everybody was surprised; and Darcy, after looking at her for a moment, turned silently away.",
+    "“She seems a very pleasant young woman,” said Bingley."
+   ],
+   "mentions": [
+    "Captain Carter",
+    "Charlotte",
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Lady Lucas",
+    "Lizzy",
+    "Lydia",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Jones",
+    "Mrs. Bennet",
+    "Sir William"
    ]
   },
   {
@@ -329,6 +488,25 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2226,
+   "passages": [
+    "Elizabeth took up some needlework, and was sufficiently amused in attending to what passed between Darcy and his companion.",
+    "Mr. Darcy smiled; but Elizabeth thought she could perceive that he was rather offended, and therefore checked her laugh.",
+    "At that moment they were met from another walk by Mrs. Hurst and Elizabeth herself."
+   ],
+   "mentions": [
+    "Charles",
+    "Elizabeth",
+    "Jane",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Hurst",
+    "Mrs. Bennet",
+    "Mrs. Hurst"
    ]
   },
   {
@@ -342,6 +520,47 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1602,
+   "passages": [
+    "She had obtained private intelligence that Mr. Darcy did not wish for cards, and Mr. Hurst soon found even his open petition rejected.",
+    "Miss Bingley made no answer, and soon afterwards got up and walked about the room.",
+    "Her sister made not the smallest objection, and the pianoforte was opened; and Darcy, after a few moments’ recollection, was not sorry for it."
+   ],
+   "mentions": [
+    "Charles",
+    "Elizabeth",
+    "Jane",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Eliza",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Hurst",
+    "Mrs. Hurst"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 675,
+   "passages": [
+    "On Sunday, after morning service, the separation, so agreeable to almost all, took place.",
+    "Mrs. Bennet wondered at their coming, and thought them very wrong to give so much trouble, and was sure Jane would have caught cold again."
+   ],
+   "mentions": [
+    "Catherine",
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -371,6 +590,23 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1691,
+   "passages": [
+    "“At four o’clock, therefore, we may expect this peace-making gentleman,” said Mr. Bennet, as he folded up the letter.",
+    "Mr. Bennet indeed said little; but the ladies were ready enough to talk, and Mr. Collins seemed neither in need of encouragement, nor inclined to be silent himself.",
+    "They were not the only objects of Mr. Collins’s admiration."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lydia",
+    "Mary",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -384,6 +620,23 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1126,
+   "passages": [
+    "She had also asked him twice to dine at Rosings, and had sent for him only the Saturday before, to make up her pool of quadrille in the evening.",
+    "These are the kind of little things which please her Ladyship, and it is a sort of attention which I conceive myself peculiarly bound to pay.",
+    "Mr. Bennet’s expectations were fully answered."
+   ],
+   "mentions": [
+    "Catherine",
+    "Colonel Forster",
+    "Elizabeth",
+    "Kitty",
+    "Lady Catherine",
+    "Lydia",
+    "Mr. Bennet",
+    "Mr. Collins",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -404,6 +657,31 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1692,
+   "passages": [
+    "Mr. Collins had only to change from Jane to Elizabeth—and it was soon done—done while Mrs. Bennet was stirring the fire.",
+    "The officer was the very Mr. Denny concerning whose return from London Lydia came to inquire, and he bowed as they passed.",
+    "In another minute Mr. Bingley, but without seeming to have noticed what passed, took leave and rode on with his friend."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Denny",
+    "Mr. Jones",
+    "Mr. Philips",
+    "Mrs. Bennet",
+    "Mrs. Philips"
    ]
   },
   {
@@ -417,6 +695,54 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3390,
+   "passages": [
+    "He inquired how far Netherfield was from Meryton; and, after receiving her answer, asked in a hesitating manner how long Mr. Darcy had been staying there.",
+    "He was most highly esteemed by Mr. Darcy, a most intimate, confidential friend.",
+    "This information made Elizabeth smile, as she thought of poor Miss Bingley."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Lady Catherine",
+    "Lydia",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Philips",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Philips"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1278,
+   "passages": [
+    "My dearest Lizzy, do but consider in what a disgraceful light it places Mr. Darcy, to be treating his father’s favourite in such a manner,—one whom his father had promised to provide for.",
+    "They were soon gone again, rising from their seats with an activity which took their brother by surprise, and hurrying off as if eager to escape from Mrs. Bennet’s civilities.",
+    "She had fully proposed being engaged by Wickham for those very dances; and to have Mr. Collins instead!—her liveliness had been never worse timed."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -430,6 +756,35 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5203,
+   "passages": [
+    "He walked away again immediately, and she was left to fret over her own want of presence of mind: Charlotte tried to console her.",
+    "Who would have thought of my meeting with—perhaps—a nephew of Lady Catherine de Bourgh in this assembly!",
+    "She looked at Jane to see how she bore it; but Jane was very composedly talking to Bingley."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Lady Lucas",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Eliza",
+    "Miss Lucas",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Denny",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Hurst",
+    "Sir William"
    ]
   },
   {
@@ -443,6 +798,22 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1912,
+   "passages": [
+    "T HE next day opened a new scene at Longbourn.",
+    "Nay, were your friend Lady Catherine to know me, I am persuaded she would find me in every respect ill qualified for the situation.",
+    "In making me the offer, you must have satisfied the delicacy of your feelings with regard to my family, and may take possession of Longbourn estate whenever it falls, without any self-reproach."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Miss De Bourgh",
+    "Mr. Collins",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -456,6 +827,24 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1656,
+   "passages": [
+    "“Sir, you quite misunderstand me,” said Mrs. Bennet, alarmed.",
+    "Not yet, however, in spite of her disappointment in her husband, did Mrs. Bennet give up the point.",
+    "While the family were in this confusion, Charlotte Lucas came to spend the day with them."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Miss Lucas",
+    "Mr. Bennet",
+    "Mr. Collins",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -469,6 +858,29 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2020,
+   "passages": [
+    "After breakfast, the girls walked to Meryton, to inquire if Mr. Wickham were returned, and to lament over his absence from the Netherfield ball.",
+    "The whole party have left Netherfield by this time, and are on their way to town; and without any intention of coming back again.",
+    "Miss Bingley sees that her brother is in love with you and wants him to marry Miss Darcy."
+   ],
+   "mentions": [
+    "Caroline",
+    "Charles",
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Miss Lucas",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Hurst",
+    "Mr. Wickham",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -482,6 +894,81 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1752,
+   "passages": [
+    "Miss Lucas perceived him from an upper window as he walked towards the house, and instantly set out to meet him accidentally in the lane.",
+    "She resolved to give her the information herself; and therefore charged Mr. Collins, when he returned to Longbourn to dinner, to drop no hint of what had passed before any of the family.",
+    "Mrs. Bennet wished to understand by it that he thought of paying his addresses to one of her younger girls, and Mary might have been prevailed on to accept him."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Lady Catherine",
+    "Lady Lucas",
+    "Mary",
+    "Miss Lucas",
+    "Mr. Bennet",
+    "Mr. Collins",
+    "Mrs. Bennet",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1621,
+   "passages": [
+    "Mrs. Bennet was, in fact, too much overpowered to say a great deal while Sir William remained; but no sooner had he left them than her feelings found a rapid vent.",
+    "Such were the gentle murmurs of Mrs. Bennet, and they gave way only to the greater distress of Mr. Bingley’s continued absence.",
+    "This was not very consoling to Mrs. Bennet; and, therefore, instead of making any answer, she went on as before."
+   ],
+   "mentions": [
+    "Caroline",
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lady Lucas",
+    "Lizzy",
+    "Lydia",
+    "Miss Darcy",
+    "Miss Lucas",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mrs. Bennet",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1928,
+   "passages": [
+    "Elizabeth, to whom Jane very soon communicated the chief of all this, heard it in silent indignation.",
+    "Consider Mr. Collins’s respectability, and Charlotte’s prudent, steady character.",
+    "Elizabeth could not oppose such a wish; and from this time Mr. Bingley’s name was scarcely ever mentioned between them."
+   ],
+   "mentions": [
+    "Caroline",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Miss Bennet",
+    "Miss Darcy",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -502,6 +989,62 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1538,
+   "passages": [
+    "On the following Monday, Mrs. Bennet had the pleasure of receiving her brother and his wife, who came, as usual, to spend the Christmas at Longbourn.",
+    "“It seems likely to have been a desirable match for Jane,” said she.",
+    "It was possible, and sometimes she thought it probable, that his affection might be re-animated, and the influence of his friends successfully combated by the more natural influence of Jane’s attractions."
+   ],
+   "mentions": [
+    "Caroline",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Lucas",
+    "Lizzy",
+    "Miss Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Philips"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2338,
+   "passages": [
+    "At present I am not in love with Mr. Wickham; no, I certainly am not.",
+    "The wedding took place: the bride and bridegroom set off for Kent from the church door, and everybody had as much to say or to hear on the subject as usual.",
+    "Miss Bingley said something of his never returning to Netherfield again, of giving up the house, but not with any certainty."
+   ],
+   "mentions": [
+    "Caroline",
+    "Catherine",
+    "Charlotte",
+    "Eliza",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Lydia",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Miss King",
+    "Miss Lucas",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Gardiner",
+    "Mrs. Hurst",
+    "Sir William"
    ]
   },
   {
@@ -517,6 +1060,28 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1261,
+   "passages": [
+    "Everything, however, went on smoothly, and was finally settled according to Charlotte’s first sketch.",
+    "It was a journey of only twenty-four miles, and they began it so early as to be in Gracechurch Street by noon.",
+    "If she does not object to it, why should we ?” “ Her not objecting does not justify him ."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Lizzy",
+    "Miss Bingley",
+    "Miss King",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Gardiner",
+    "Sir William"
    ]
   },
   {
@@ -530,6 +1095,24 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1471,
+   "passages": [
+    "When they left the high road for the lane to Hunsford, every eye was in search of the Parsonage, and every turning expected to bring it in view.",
+    "It was rather small, but well built and convenient; and everything was fitted up and arranged with a neatness and consistency, of which Elizabeth gave Charlotte all the credit.",
+    "“I like her appearance,” said Elizabeth, struck with other ideas."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Eliza",
+    "Elizabeth",
+    "Lady Catherine",
+    "Maria Lucas",
+    "Miss De Bourgh",
+    "Mr. Collins",
+    "Mrs. Jenkinson",
+    "Sir William"
    ]
   },
   {
@@ -557,6 +1140,56 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2384,
+   "passages": [
+    "But Lady Catherine seemed gratified by their excessive admiration, and gave most gracious smiles, especially when any dish on the table proved a novelty to them.",
+    "It was not thought necessary in Sir Lewis de Bourgh’s family.",
+    "Mr. Collins was employed in agreeing to everything her Ladyship said, thanking her for every fish he won, and apologizing if he thought he won too many."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Lady Catherine",
+    "Maria Lucas",
+    "Miss Bennet",
+    "Miss De Bourgh",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Collins",
+    "Mrs. Jenkinson",
+    "Sir Lewis de Bourgh",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1248,
+   "passages": [
+    "She not unfrequently stopped at the Parsonage, and had a few minutes’ conversation with Charlotte, but was scarcely ever prevailed on to get out.",
+    "Easter was approaching, and the week preceding it was to bring an addition to the family at Rosings, which in so small a circle must be important.",
+    "Colonel Fitzwilliam, who led the way, was about thirty, not handsome, but in person and address most truly the gentleman."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Eliza",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss De Bourgh",
+    "Miss Lucas",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Collins",
+    "Sir William"
    ]
   },
   {
@@ -570,6 +1203,96 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1555,
+   "passages": [
+    "Colonel Fitzwilliam had called at the Parsonage more than once during the time, but Mr. Darcy they had only seen at church.",
+    "Mr. Darcy looked a little ashamed of his aunt’s ill-breeding, and made no answer.",
+    "Here they were interrupted by Lady Catherine, who called out to know what they were talking of."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Lady Catherine",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss De Bourgh",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Collins",
+    "Mrs. Jenkinson"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1510,
+   "passages": [
+    "It must have been a most agreeable surprise to Mr. Bingley to see you all after him so soon; for, if I recollect right, he went but the day before.",
+    "Lady Catherine, I believe, did a great deal to it when Mr. Collins first came to Hunsford.",
+    "Mr. Darcy related the mistake which had occasioned his intruding on Miss Bennet, and, after sitting a few minutes longer, without saying much to anybody, went away."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Eliza",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Lady Catherine",
+    "Maria Lucas",
+    "Miss Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Collins"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 1858,
+   "passages": [
+    "And accordingly she did turn, and they walked towards the Parsonage together.",
+    "From something that he told me in our journey hither, I have reason to think Bingley very much indebted to him.",
+    "After watching her a little, Fitzwilliam asked her why she was so thoughtful."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Lady Catherine",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Collins",
+    "Mrs. Hurst"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2104,
+   "passages": [
+    "Mr. Darcy’s shameful boast of what misery he had been able to inflict gave her a keener sense of her sister’s sufferings.",
+    "Mr. Darcy, who was leaning against the mantel-piece with his eyes fixed on her face, seemed to catch her words with no less resentment than surprise.",
+    "“You take an eager interest in that gentleman’s concerns,” said Darcy, in a less tranquil tone, and with a heightened colour."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Lady Catherine",
+    "Mr. Darcy",
+    "Mr. Wickham"
    ]
   },
   {
@@ -590,6 +1313,22 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2997,
+   "passages": [
+    "She had turned away; but on hearing herself called, though in a voice which proved it to be Mr. Darcy, she moved again towards the gate.",
+    "He left Netherfield for London on the day following, as you, I am certain, remember, with the design of soon returning.",
+    "My sister, who is more than ten years my junior, was left to the guardianship of my mother’s nephew, Colonel Fitzwilliam, and myself."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Fitzwilliam",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Sir William"
    ]
   },
   {
@@ -603,6 +1342,24 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2013,
+   "passages": [
+    "With a strong prejudice against everything he might say, she began his account of what had happened at Netherfield.",
+    "She perfectly remembered everything that had passed in conversation between Wickham and herself in their first evening at Mr. Philips’s.",
+    "From herself to Jane, from Jane to Bingley, her thoughts were in a line which soon brought to her recollection that Mr. Darcy’s explanation there had appeared very insufficient; and she read it again."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Miss Darcy",
+    "Miss King",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Philips",
+    "Mr. Wickham"
    ]
   },
   {
@@ -616,6 +1373,52 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1383,
+   "passages": [
+    "The dear Colonel rallied his spirits tolerably till just at last; but Darcy seemed to feel it most acutely—more, I think, than last year.",
+    "When my niece Georgiana went to Ramsgate last summer, I made a point of her having two men-servants go with her.",
+    "While there was an officer in Meryton, they would flirt with him; and while Meryton was within a walk of Longbourn, they would be going there for ever."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Lydia",
+    "Maria Lucas",
+    "Miss Bennet",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Collins"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 1052,
+   "passages": [
+    "She had spent six weeks with great enjoyment; and the pleasure of being with Charlotte, and the kind attention she had received, must make her feel the obliged.",
+    "Only let me assure you, my dear Miss Elizabeth, that I can from my heart most cordially wish you equal felicity in marriage.",
+    "Jane looked well, and Elizabeth had little opportunity of studying her spirits, amidst the various engagements which the kindness of her aunt had reserved for them."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Maria Lucas",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mrs. Collins",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -629,6 +1432,26 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 1635,
+   "passages": [
+    "Besides, it will not much signify what one wears this summer, after the ——shire have left Meryton, and they are going in a fortnight.",
+    "When Denny, and Wickham, and Pratt, and two or three more of the men came in, they did not know him in the least.",
+    "In the afternoon Lydia was urgent with the rest of the girls to walk to Meryton, and see how everybody went on; but Elizabeth steadily opposed the scheme."
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Lucas",
+    "Lizzy",
+    "Lydia",
+    "Maria Lucas",
+    "Mary",
+    "Mr. Bennet",
+    "Mr. Collins",
+    "Mrs. Bennet"
    ]
   },
   {
@@ -642,6 +1465,72 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 1695,
+   "passages": [
+    "Nor was Darcy’s vindication, though grateful to her feelings, capable of consoling her for such discovery.",
+    "And with no one to speak to of what I felt, no Jane to comfort me, and say that I had not been so very weak, and vain, and nonsensical, as I knew I had!",
+    "But I cannot find out that Jane saw anything of him in London."
+   ],
+   "mentions": [
+    "Charlotte",
+    "Elizabeth",
+    "George Wickham",
+    "Jane",
+    "Lizzy",
+    "Miss Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 2283,
+   "passages": [
+    "She felt anew the justice of Mr. Darcy’s objections; and never had she before been so much disposed to pardon his interference in the views of his friend.",
+    "With this answer Elizabeth was forced to be content; but her own opinion continued the same, and she left him disappointed and sorry.",
+    "While she spoke, Wickham looked as if scarcely knowing whether to rejoice over her words or to distrust their meaning."
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Colonel Miller",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Forster"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1830,
+   "passages": [
+    "When Elizabeth had rejoiced over Wickham’s departure, she found little other cause for satisfaction in the loss of the regiment.",
+    "Elizabeth was excessively disappointed: she had set her heart on seeing the Lakes; and still thought there might have been time enough.",
+    "She felt that she had no business at Pemberley, and was obliged to assume a disinclination for seeing it."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lydia",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mrs. Bennet",
+    "Mrs. Forster",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -655,6 +1544,44 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 4853,
+   "passages": [
+    "They were all of them warm in their admiration; and at that moment she felt that to be mistress of Pemberley might be something!",
+    "“He is certainly a good brother,” said Elizabeth, as she walked towards one of the windows.",
+    "Mrs. Gardiner was standing a little behind; and on her pausing, he asked her if she would do him the honour of introducing him to her friends."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Lizzy",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Gardiner"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 2352,
+   "passages": [
+    "But her conclusion was false; for on the very morning after their own arrival at Lambton these visitors came.",
+    "Elizabeth was pleased to find his memory so exact; and he afterwards took occasion to ask her, when unattended to by any of the rest, whether all her sisters were at Longbourn.",
+    "Of Mr. Darcy it was now a matter of anxiety to think well; and, as far as their acquaintance reached, there was no fault to find."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Georgiana",
+    "Jane",
+    "Miss Bennet",
+    "Miss Darcy",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -668,6 +1595,51 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 1732,
+   "passages": [
+    "Miss Darcy looked as if she wished for courage enough to join in it; and sometimes did venture a short sentence, when there was least danger of its being heard.",
+    "When Darcy returned to the saloon, Miss Bingley could not help repeating to him some part of what she had been saying to his sister.",
+    "He then went away, and Miss Bingley was left to all the satisfaction of having forced him to say what gave no one any pain but herself."
+   ],
+   "mentions": [
+    "Eliza",
+    "Elizabeth",
+    "Georgiana",
+    "Louisa",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Miss Eliza",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mrs. Gardiner",
+    "Mrs. Hurst"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 3025,
+   "passages": [
+    "Colonel Forster came yesterday, having left Brighton the day before, not many hours after the express.",
+    "My youngest sister has left all her friends—has eloped; has thrown herself into the power of—of Mr. Wickham.",
+    "Would to Heaven that anything could be either said or done on my part, that might offer consolation to such distress!"
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Miss Darcy",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -688,6 +1660,59 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 4085,
+   "passages": [
+    "From what he said of Miss Darcy, I was thoroughly prepared to see a proud, reserved, disagreeable girl.",
+    "They travelled as expeditiously as possible; and sleeping one night on the road, reached Longbourn by dinnertime the next day.",
+    "My aunt Philips came to Longbourn on Tuesday, after my father went away; and was so good as to stay till Thursday with me."
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Elizabeth",
+    "Fitzwilliam",
+    "Jane",
+    "Kitty",
+    "Lady Lucas",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Darcy",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mrs. Bennet",
+    "Mrs. Forster",
+    "Mrs. Gardiner"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 2270,
+   "passages": [
+    "T HE whole party were in hopes of a letter from Mr. Bennet the next morning, but the post came in without bringing a single line from him.",
+    "Mr. Gardiner did not attempt to conceal these particulars from the Longbourn family; Jane heard them with horror.",
+    "Mrs. Gardiner went away in all the perplexity about Elizabeth and her Derbyshire friend, that had attended her from that part of the world."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Lydia",
+    "Miss Bennet",
+    "Mr. Bennet",
+    "Mr. Collins",
+    "Mr. Gardiner",
+    "Mrs. Bennet",
+    "Mrs. Collins",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -701,6 +1726,53 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2263,
+   "passages": [
+    "Soon after you left me on Saturday, I was fortunate enough to find out in what part of London they were.",
+    "Mr. Bennet made no answer; and each of them, deep in thought, continued silent till they reached the house.",
+    "My dear Hill, have you heard the good news?"
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Lucas",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Lydia",
+    "Mr. Bennet",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Long"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 2206,
+   "passages": [
+    "It was a fortnight since Mrs. Bennet had been down stairs, but on this happy day she again took her seat at the head of her table, and in spirits oppressively high.",
+    "The wish of procuring her regard, which she had assured herself of his feeling in Derbyshire, could not in rational expectation survive such a blow as this.",
+    "Mr. Bennet and his daughters saw all the advantages of Wickham’s removal from the ——shire, as clearly as Mr. Gardiner could do."
+   ],
+   "mentions": [
+    "Colonel Forster",
+    "Elizabeth",
+    "Jane",
+    "Lydia",
+    "Miss Lydia",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Forster",
+    "Mrs. Gardiner"
    ]
   },
   {
@@ -714,6 +1786,25 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 2079,
+   "passages": [
+    "Smiles decked the face of Mrs. Bennet, as the carriage drove up to the door; her husband looked impenetrably grave; her daughters, alarmed, anxious, uneasy.",
+    "Mr. Wickham had received his commission before he left London, and he was to join his regiment at the end of a fortnight.",
+    "However, I did not hear above one word in ten, for I was thinking, you may suppose, of my dear Wickham."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Lydia",
+    "Miss Bennet",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Philips",
+    "Mrs. Wickham"
    ]
   },
   {
@@ -727,6 +1818,25 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 3043,
+   "passages": [
+    "From what I can collect, he left Derbyshire only one day after ourselves, and came to town with the resolution of hunting for them.",
+    "But he found, in reply to this question, that Wickham still cherished the hope of more effectually making his fortune by marriage, in some other country.",
+    "“Perhaps preparing for his marriage with Miss de Bourgh,” said Elizabeth."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Lydia",
+    "Miss Darcy",
+    "Mr. Bennet",
+    "Mr. Darcy",
+    "Mr. Gardiner",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Younge"
    ]
   },
   {
@@ -747,6 +1857,214 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 2947,
+   "passages": [
+    "“This is the consequence, you see, madam, of marrying a daughter,” said Elizabeth.",
+    "As the day of his arrival drew near,— “I begin to be sorry that he comes at all,” said Jane to her sister.",
+    "It was only said, ‘Lately, George Wickham, Esq., to Miss Lydia Bennet,’ without there being a syllable said of her father, or the place where she lived, or anything."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "George Wickham",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Miss Bennet",
+    "Miss Lucas",
+    "Miss Lydia",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Wickham",
+    "Mrs. Bennet",
+    "Mrs. Gardiner",
+    "Mrs. Long",
+    "Mrs. Philips",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [],
+   "words": 1613,
+   "passages": [
+    "On entering the room, he seemed to hesitate; but Jane happened to look round, and happened to smile: it was decided.",
+    "It gave her all the animation that her spirits could boast; for she was in no cheerful humour.",
+    "He stood by her, however, for some minutes, in silence; and, at last, on the young lady’s whispering to Elizabeth again, he walked away."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Lizzy",
+    "Miss Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Annesley",
+    "Mrs. Bennet",
+    "Mrs. Long"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [],
+   "words": 2330,
+   "passages": [
+    "His friend had left him that morning for London, but was to return home in ten days’ time.",
+    "Bingley of course returned with him to dinner; and in the evening Mrs. Bennet’s invention was again at work to get everybody away from him and her daughter.",
+    "Mary petitioned for the use of the library at Netherfield; and Kitty begged very hard for a few balls there every winter."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Miss Bingley",
+    "Miss Lizzy",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Philips"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 2754,
+   "passages": [
+    "Her carriage remained at the door, and Elizabeth saw that her waiting-woman was in it.",
+    "You are to understand, Miss Bennet, that I came here with the determined resolution of carrying my purpose; nor will I be dissuaded from it.",
+    "Elizabeth made no answer; and without attempting to persuade her Ladyship to return into the house, walked quietly into it herself."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Miss Bennet",
+    "Miss Elizabeth Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Collins",
+    "Sir William"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 1664,
+   "passages": [
+    "Lady Catherine, it appeared, had actually taken the trouble of this journey from Rosings for the sole purpose of breaking off her supposed engagement with Mr. Darcy.",
+    "Mr. Darcy, who never looks at any woman but to see a blemish, and who probably never looked at you in his life!",
+    "And pray, Lizzy, what said Lady Catherine about this report?"
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Lizzy",
+    "Lydia",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Collins"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [],
+   "words": 2444,
+   "passages": [
+    "Very little was said by either; Kitty was too much afraid of him to talk; Elizabeth was secretly forming a desperate resolution; and, perhaps, he might be doing the same.",
+    "“We will not quarrel for the greater share of blame annexed to that evening,” said Elizabeth.",
+    "In anticipating the happiness of Bingley, which of course was to be inferior only to his own, he continued the conversation till they reached the house."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Georgiana",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lydia",
+    "Maria Lucas",
+    "Mary",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Gardiner"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 2477,
+   "passages": [
+    "Though suspicion was very far from Miss Bennet’s general habits, she was absolutely incredulous here.",
+    "In the evening, soon after Mr. Bennet withdrew to the library, she saw Mr. Darcy rise also and follow him, and her agitation on seeing it was extreme.",
+    "To complete the favourable impression, she then told him what Mr. Darcy had voluntarily done for Lydia."
+   ],
+   "mentions": [
+    "Elizabeth",
+    "Jane",
+    "Kitty",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Miss Bennet",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Bennet"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 1591,
+   "passages": [
+    "My resolution of thanking you for your kindness to Lydia had certainly great effect.",
+    "Mr. Darcy’s letter to Lady Catherine was in a different style, and still different from either was what Mr. Bennet sent to Mr. Collins, in return for his last.",
+    "She wrote even to Jane on the occasion, to express her delight, and repeat all her former professions of regard."
+   ],
+   "mentions": [
+    "Catherine",
+    "Charlotte",
+    "Elizabeth",
+    "Jane",
+    "Lady Catherine",
+    "Lydia",
+    "Miss Bingley",
+    "Miss Darcy",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Collins",
+    "Mr. Darcy",
+    "Mrs. Gardiner",
+    "Mrs. Philips",
+    "Sir William"
    ]
   },
   {
@@ -767,6 +2085,29 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 1248,
+   "passages": [
+    "With what delighted pride she afterwards visited Mrs. Bingley, and talked of Mrs. Darcy, may be guessed.",
+    "As for Wickham and Lydia, their characters suffered no revolution from the marriage of her sisters.",
+    "By Elizabeth’s instructions she began to comprehend that a woman may take liberties with her husband, which a brother will not always allow in a sister more than ten years younger than himself."
+   ],
+   "mentions": [
+    "Catherine",
+    "Elizabeth",
+    "Georgiana",
+    "Jane",
+    "Kitty",
+    "Lady Catherine",
+    "Lizzy",
+    "Lydia",
+    "Mary",
+    "Miss Bingley",
+    "Mr. Bennet",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Bennet",
+    "Mrs. Wickham"
    ]
   }
  ]

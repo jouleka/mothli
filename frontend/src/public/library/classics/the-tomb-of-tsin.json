@@ -1,7 +1,7 @@
 {
  "slug": "the-tomb-of-tsin",
  "rank": 268,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76418,
  "title": "The Tomb of Ts'in",
  "author": "Edgar Wallace",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2924,
+   "passages": [
+    "He bowed, a little slyly, and glanced at the three Chinamen, who now stood a dozen paces away, as though uncertain as to what was the next best move.",
+    "Captain Talham held out the palm of his hand and the other impressed upon it the tiny Chinese character which stood for his name.",
+    "She extracted a card from her bag, and he looked at it and read: Miss Yvonne Yale ."
    ]
   },
   {
@@ -123,6 +129,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2550,
+   "passages": [
+    "“Excellent Highness,” said the Mongolian in the livery of the Embassy, “I placed the distinguished stranger in the red room.”",
+    "“You suggest that the thieves were seeking information which they knew I would publish, and which is to be found in every historical text-book on China.”",
+    "“We will go quickly, brother,” said the first man, “else these people will know that we are not in the Tao-ae’s service.”"
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinamen"
    ]
   },
   {
@@ -136,6 +152,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1651,
+   "passages": [
+    "He walked back the way the car had come, turned into Scotland Yard without hesitation, and found the constable on duty very ready to carry a message to Tillizinni.",
+    "He knew something of this man, who was educated at Oxford, rented the most expensive of Piccadilly flats, and was reputedly wealthy.",
+    "Again he knocked, and again the door was opened by a Chinaman in his shirt-sleeves."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Captain Talham",
+    "Chinamen",
+    "Mr. Tillizinni",
+    "Oriental"
    ]
   },
   {
@@ -170,6 +199,36 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2497,
+   "passages": [
+    "Mr. Raymond de Costa put down his paper, and looked thoughtfully at his son who sat opposite to him at the breakfast-table.",
+    "“By the way,” he said carelessly, “Miss Yale has something which I should very much like to possess.”",
+    "“Captain Talham will give you what you desire,” she said coldly; then, to the tall man: “Will you please give this gentleman the bracelet I gave you yesterday?”"
+   ],
+   "mentions": [
+    "Ambassador",
+    "Captain Talham",
+    "Chinaman",
+    "De Costa",
+    "Miss Yvonne Yale"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1473,
+   "passages": [
+    "“Well,” asked Mr. de Costa, blotting a letter he had written, “what is the news?”",
+    "“This is celluloid,” said the calm Soo, “cleverly copied and possibly weighted to give it the appearance of jade.”",
+    "“I am going to recover the bracelet,” said Soo, and there was that in his eyes which made the older man quail."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Captain Talham",
+    "Chinaman",
+    "De Costa"
    ]
   },
   {
@@ -183,6 +242,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2313,
+   "passages": [
+    "For all he knew De Costa may have had alarms fixed; but no bell or buzzer woke the stillness of the night.",
+    "“I am Captain Talham,” he said with ridiculous pride, and took off his mask; “though why you should know me I fail to understand.”",
+    "“But suppose when you opened the tomb you found nothing?” asked Tillizinni."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "De Costa",
+    "Mr. Tillizinni",
+    "Signor Tillizinni"
    ]
   },
   {
@@ -210,6 +281,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3157,
+   "passages": [
+    "Indeed, from time to time, she found many startling phases of resemblance between herself and various members of the Royal Family.",
+    "She said this with a gentle note of mockery, but as usual Talham took her very seriously.",
+    "“It is more than a pleasure to again meet you, Miss Yale,” he began, in his oratorical manner."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Gregory",
+    "Miss Yvonne Yale",
+    "Mrs. Yale"
    ]
   },
   {
@@ -223,6 +306,53 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1188,
+   "passages": [
+    "Fortunately Mr. Soo has a perfect command of English, and the interpreter which our representative brought with him was unnecessary.",
+    "“Lord,” gasped the man on the bed, “I have told you everything; by my Father’s grace I have nothing more to say.”",
+    "“You shall tell me,” said Soo monotonously, “why you came, who sent you here, and your business.”"
+   ],
+   "mentions": [
+    "Ambassador",
+    "Chinaman",
+    "T’si Soo"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1882,
+   "passages": [
+    "She was dismayed when she realised that Talham’s deception had been discovered, and she felt herself a guilty party to the deception.",
+    "“Captain Talham has it,” she said, before she realised that she was betraying the strange man.",
+    "At this point a policeman appeared, and Tillizinni gave him an order that set the man running back to the house in Curzon Street."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Chinamen",
+    "De Costa",
+    "Miss Yvonne Yale",
+    "Mrs. Yale"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1992,
+   "passages": [
+    "It continued until it came to a street which ran parallel with the north bank of the Surrey Canal, and into this it turned.",
+    "She found herself thinking more of Talham than she could have thought possible.",
+    "She was soon to learn, for the door opened, and Soo came in, followed by four Chinamen."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Chinamen",
+    "Miss Yvonne Yale"
    ]
   },
   {
@@ -243,6 +373,41 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3106,
+   "passages": [
+    "He heard fleet footsteps coming after him, and looking over his shoulder he saw the tall form of Talham silhouetted in the doorway of the warehouse.",
+    "“What was the ruse?” asked Tillizinni; but the other seemed disinclined to go on.",
+    "“What would you call the act of running guns for half-breed Philippians?” asked Captain Talham."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinamen",
+    "De Costa",
+    "Emperor",
+    "Gregory",
+    "Miss Yvonne Yale",
+    "Mrs. Yale"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3936,
+   "passages": [
+    "“A common thief—a burglar—who ransacked my house a fortnight ago,” said De Costa.",
+    "The Empire as we know it to-day had no existence until he brought the provinces together into a united whole.",
+    "In a rear carriage as it went past me, gathering speed at every second, I saw a man whom I’ll swear was Soo, with a perfectly fitting beard."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Chinamen",
+    "De Costa",
+    "Emperor",
+    "Miss Yvonne Yale",
+    "Signor Tillizinni"
    ]
   },
   {
@@ -256,6 +421,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2944,
+   "passages": [
+    "“Remember,” said Talham, solemnly, “that it is only Miss Yvonne that I wish to see.”",
+    "She walked to the French windows and, opening them, stepped out on to the little stone balcony.",
+    "“I told him particularly not to sell Long Island Gas until it reached eighty-four—and here he has sold it at eighty-one!”"
+   ],
+   "mentions": [
+    "Captain Talham",
+    "De Costa",
+    "Emperor",
+    "Miss Yvonne Yale",
+    "Mrs. Yale"
    ]
   },
   {
@@ -269,6 +447,38 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2842,
+   "passages": [
+    "“He called at five this morning,” said the girl, “as Martha Ann will tell you, if you have any doubts.”",
+    "“By hook or by crook, I am going to learn what you have to tell,” said De Costa savagely.",
+    "“There is a law in England,” she went on again, “that a wife cannot testify against her husband.”"
+   ],
+   "mentions": [
+    "Captain Talham",
+    "De Costa",
+    "Martha",
+    "Miss Yvonne Yale",
+    "Mr. Raymond de Costa",
+    "Mrs. Yale"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2456,
+   "passages": [
+    "When De Costa went back to his house he was determined at all costs to revenge himself upon the man who had slighted him, and who had brought such misery to his son.",
+    "He picked up some newspaper cuttings dealing with Soo, and smiled, as again and again he came across the phrase which spoke of the “bottling up” of the fugitive.",
+    "They had escaped Soo, that was something, for Soo would make short work of them if he knew how grossly he had been betrayed."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Chinaman",
+    "De Costa",
+    "Emperor",
+    "Gregory"
    ]
   },
   {
@@ -282,6 +492,56 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2379,
+   "passages": [
+    "They were both dressed in the conventional costume of China—thick felt shoes and white stockings, wadded silk coats and padded skirts.",
+    "“Lord, it was a slip of my tongue,” he said naïvely, “as we used to speak of foreigners in the days of Ihoch’uan.”",
+    "He had sent messengers ahead a week before to collect as many of the soldiers who had served in his regiment as could be found, to meet him at Hoo Sin."
+   ],
+   "mentions": [
+    "Chinamen",
+    "Emperor",
+    "Miss Yvonne Yale",
+    "Oriental"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3089,
+   "passages": [
+    "Some news of this must have come to the Mandarin, for he sent a hurried message demanding Talham’s presence.",
+    "On the third day Talham went out to make an inspection of the problematic Mount Li.",
+    "“Seize that man,” he said in Chinese, and the guard obeyed the order reluctantly."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Chinamen",
+    "Emperor",
+    "Mandarin",
+    "Miss Yvonne Yale",
+    "Mrs. Yale"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2326,
+   "passages": [
+    "“I shall send to Tai Pan,” said Talham, and took his leave with a little ceremony.",
+    "Half way to the bottom were two little niches on which stood carved representations of two of the earlier Chinese deities.",
+    "“It was from this step, you may be sure, that the Second Emperor took his last view of his father,” said Tillizinni."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinamen",
+    "Emperor",
+    "Mandarin",
+    "Miss Yvonne Yale"
    ]
   },
   {
@@ -295,6 +555,40 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3029,
+   "passages": [
+    "She had made her hurried toilet, and was wondering exactly how she could summon the attendant, when the door opened and a Chinaman walked into the room.",
+    "He made a few enquiries as to whether she was comfortable, and left her, having first brought into the room a Chinese girl who was to act as her servant.",
+    "“I do not doubt,” he said, “that you expected sooner or later that your lover would learn of your unhappy plight and come hastening across China like a modern knight-errant to your rescue.”"
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Emperor",
+    "Mandarin",
+    "Miss Yvonne Yale",
+    "Oriental"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2548,
+   "passages": [
+    "“Leave it alone,” said Talham roughly, “there is only one thing in the world that counts.”",
+    "Neither had the other, a fact easily explained as they stood in the shadow cast by the two great War Gods which towered left and right of the tomb’s entrance.",
+    "“I am quite prepared to stand my trial before the Imperial Court for anything I have done,” he said."
+   ],
+   "mentions": [
+    "Captain Talham",
+    "Chinaman",
+    "Emperor",
+    "Mandarin",
+    "Miss Yvonne Yale",
+    "Mrs. Yale",
+    "Soo T’si"
    ]
   }
  ]

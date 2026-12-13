@@ -1,7 +1,7 @@
 {
  "slug": "all-quiet-on-the-western-front",
  "rank": 255,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75011,
  "title": "All Quiet on the Western Front",
  "author": "Erich Maria Remarque",
@@ -68,6 +68,28 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3861,
+   "passages": [
+    "But on the last day an astonishing number of English field-guns opened up on us with high-explosive, drumming ceaselessly on our position, so that we suffered heavily and came back only eighty strong.",
+    "During drill-time Kantorek gave us long lectures until the whole of our class went under his shepherding to the District Commandant and volunteered.",
+    "Then she caught sight of me and took hold of my arm again and again, and implored me to look after Franz out there."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 3273,
+   "passages": [
+    "Kropp, Müller, Kemmerich, and I went to No. 9 platoon under Corporal Himmelstoss.",
+    "One Sunday as Kropp and I were lugging a latrine-bucket on a pole across the barrack-yard, Himmelstoss came by, all polished up and spry for going out.",
+    "When bathing Franz Kemmerich looked as slight and frail as a child."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Kemmerich",
+    "Müller"
    ]
   },
   {
@@ -81,6 +103,34 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3227,
+   "passages": [
+    "It's a good thing to be friends with him, as Kropp and I are, and Haie Westhus too, more or less.",
+    "Give 'em all the same grub and all the same pay And the war would be over and done in a day.",
+    "Haie squatted down, laid the cushion on his knees, felt where Himmelstoss's head was and pressed it down on the pillow."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Katczinsky"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 5223,
+   "passages": [
+    "The gun-emplacements are camouflaged with bushes against aerial observation, and look like a kind of military Feast of the Tabernacles.",
+    "Smooth skin:—it lasts only a second, then I recognize the silhouette of Katczinsky.",
+    "Like lightning the thought comes to me: Don't faint, sink down in the black broth and immediately come up to the top again."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Kat",
+    "Katczinsky",
+    "Kemmerich",
+    "Müller"
    ]
   },
   {
@@ -108,6 +158,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4628,
+   "passages": [
+    "He suggests that he brought them back with him from the hospital at Thourhout, where they attended personally on a surgeon-general.",
+    "He goes off with Haie and Leer so that they won't find him in the first flush of the excitement.",
+    "The goose is dead, Kat saw to that in a moment."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Kat",
+    "Müller"
    ]
   },
   {
@@ -135,6 +196,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 8566,
+   "passages": [
+    "Besides these they have brought up a number of those little French beasts with instantaneous fuses.",
+    "Haie throws seventy-five yards, Kropp sixty, it has been measured, the distance is important.",
+    "At first he called only for help—the second night he must have some delirium, he talks with his wife and his children, we often detect the name Elise."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Haie",
+    "Kat",
+    "Müller"
    ]
   },
   {
@@ -155,6 +228,32 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 10966,
+   "passages": [
+    "But he is won over, too, when Himmelstoss tells us that he is taking the place of the sergeant-cook who has gone on leave.",
+    "It is the kitchen door that was opened, they are cooking potato-cakes, the house reeks of it, and to-day of course is Saturday; that will be my sister leaning over.",
+    "He tells me Kantorek has been called up as a territorial."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Haie",
+    "Kantorek",
+    "Kat",
+    "Kemmerich",
+    "Leer",
+    "Müller"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2529,
+   "passages": [
+    "It was here that Himmelstoss gave Tjaden his education.",
+    "But most of the Russians have long since parted with whatever things they had.",
+    "There is a musician amongst them, he says he used to be a violinist in Berlin."
    ]
   },
   {
@@ -175,6 +274,21 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6928,
+   "passages": [
+    "\"But what I would like to know,\" says Albert, \"is whether there would not have been a war if the Kaiser had said No.\"",
+    "\"But don't get tender-hearted,\" says Tjaden.",
+    "This dying man has time with him, he has an invisible dagger with which he stabs me: Time and my thoughts."
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Detering",
+    "Haie",
+    "Kantorek",
+    "Kat",
+    "Kemmerich",
+    "Müller"
    ]
   },
   {
@@ -223,6 +337,23 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 8483,
+   "passages": [
+    "We are just the right people for that;—Kat, Albert, Müller, Tjaden, Detering, our whole gang is there.",
+    "If only the train left one day later Kat would be sure to find us and bring us the stuff.",
+    "He cries out feebly with his shattered lung: \"I won't go to the Dying Room.\""
+   ],
+   "mentions": [
+    "Albert Kropp",
+    "Death",
+    "Detering",
+    "Haie",
+    "Kat",
+    "Kemmerich",
+    "Leer",
+    "Müller",
+    "Tjaden"
    ]
   },
   {
@@ -236,6 +367,31 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4495,
+   "passages": [
+    "He made out it was nothing, and I said to him: \"Don't do anything silly, Detering.\"",
+    "It will be enough to tell how Berger met his end.",
+    "When Kat is taken away I will not have one friend left."
+   ],
+   "mentions": [
+    "Detering",
+    "Kat",
+    "Katczinsky",
+    "Kemmerich",
+    "Leer",
+    "Müller",
+    "Tjaden"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 586,
+   "passages": [
+    "If it again proves an illusion, then they will break up; hope is high, it cannot be taken away again without an upheaval.",
+    "Turning him over one saw that he could not have suffered long; his face had an expression of calm, as though almost glad the end had come."
    ]
   }
  ]

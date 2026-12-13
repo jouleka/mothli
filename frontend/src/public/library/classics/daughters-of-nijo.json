@@ -1,7 +1,7 @@
 {
  "slug": "daughters-of-nijo",
  "rank": 104,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 57763,
  "title": "Daughters of Nijo: A Romance of Japan",
  "author": "Onoto Watanna",
@@ -68,6 +68,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2053,
+   "passages": [
+    "He found her in the person of little Ohano, the daughter of a neighboring farmer.",
+    "They looked out now over the heads of the retainers, upward toward the small bluff upon which stood Ohano.",
+    "She began to sob weakly, and through her childish brain just then filtered the vague thought of Kwacho."
    ]
   },
   {
@@ -102,6 +108,28 @@
      "from": 2,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1993,
+   "passages": [
+    "She was called Sado-ko, after her mother, who had died in giving her birth.",
+    "There was none left to share companionship with the old Empress, until the little Sado-ko had come.",
+    "There were cherry stains, too, on his face, particularly in the region of his laughing mouth, through which Sado-ko saw the whitest of teeth gleaming."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1322,
+   "passages": [
+    "That night messengers went in haste to the capital, and the following morning brought to the bedside of the dying Empress her son, the Emperor, and his consort.",
+    "After her obeisance she went nearer to Sado-ko, and spoke with the familiarity which years in the child’s service had allowed her.",
+    "But no cry escaped her lips, for well had she been bred as a Daughter of the Sun-god by the old Empress Dowager."
+   ],
+   "mentions": [
+    "Dowager Empress",
+    "Empress Dowager",
+    "Princess Sado-ko"
    ]
   },
   {
@@ -122,6 +150,17 @@
      "from": 2,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1990,
+   "passages": [
+    "Now, while Kwacho was still in the prime of life, he found himself richer in worldly wealth than his former master the Lord of Echizen even in his best days.",
+    "When Masago had reached her seventeenth year, she expressed her first independent wish to her family.",
+    "“There will be no trouble as to that,” said Ohano, with conviction, and lying down drew the quilt over her."
+   ],
+   "mentions": [
+    "Echizen",
+    "Ohano",
+    "Yamada Kwacho"
    ]
   },
   {
@@ -144,6 +183,20 @@
      "from": 5,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1322,
+   "passages": [
+    "The family were at breakfast, but as the messenger came from the elder Kamura’s old Echizen friend, Yamada Kwacho, it was opened and read at once.",
+    "“The Restoration was right and just,” said Junzo, and smoothed out the frown from his patrician face.",
+    "This was when Junzo had told his father-in-law to be, of a prospective visit to court to make a statue of a national hero."
+   ],
+   "mentions": [
+    "Echizen",
+    "Masago",
+    "Mikado",
+    "Ohano",
+    "Tokyo",
+    "Yamada Kwacho"
    ]
   },
   {
@@ -189,6 +242,36 @@
      "from": 6,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1172,
+   "passages": [
+    "“You appear to have the confidence of the diplomats, O Lady Fuji-no,” said she.",
+    "“If her Royal Highness were not so augustly eccentric, she might set the example,” said the Countess Matsuka, thoughtfully.",
+    "“Well, we have not solved the question yet,” said the anxious little Countess Matsuka."
+   ],
+   "mentions": [
+    "Kamura Junzo",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1682,
+   "passages": [
+    "Now he knew also that Komatzu was an orphan without sisters, and that his cousin Sado-ko was the only lady who ever occupied this portion of the palace.",
+    "It was Masago who stood before him, he felt sure; but some one other than Masago had once looked up into his face in the same startled fashion.",
+    "Junzo recalled the report of her betrothal to the Prince Komatzu, and he turned a trifle pale."
+   ],
+   "mentions": [
+    "Kamura Junzo",
+    "Masago",
+    "Prince Komatzu",
+    "Princess Sado-ko"
    ]
   },
   {
@@ -202,6 +285,21 @@
      "from": 8,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1330,
+   "passages": [
+    "“Ah, it is the honorable whim of the artist, ladies,” said the little Countess Matsuka.",
+    "The very sight of his despair had a moving effect upon all, save the Lady Fuji-no, who began to laugh very softly.",
+    "“It is one that only the artist himself can solve,” said Aoi, looking toward him obliquely."
+   ],
+   "mentions": [
+    "Countess Matsuka",
+    "Duchess Aoi",
+    "Lady Fuji",
+    "Lady Fuji-no",
+    "Madame Bara",
+    "Prince Komatzu",
+    "Princess Sado-ko"
    ]
   },
   {
@@ -215,6 +313,16 @@
      "from": 8,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1535,
+   "passages": [
+    "Then Sado-ko, turning slowly toward the artist, began to laugh in a strangely quivering, and subdued fashion.",
+    "She took her fan from Natsu-no, and arising crossed the room until she stood before the easel.",
+    "“I am quite satisfied,” said Sado-ko, and rested her head contentedly against the artist’s arm."
+   ],
+   "mentions": [
+    "Princess Sado-ko",
+    "Sir Artist"
    ]
   },
   {
@@ -228,6 +336,23 @@
      "from": 10,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2446,
+   "passages": [
+    "Yet the gentlemen and ladies of the court glided and tripped back and forth within, and thought that they were dancing quite in the style of the fashionable Westerners.",
+    "Again she saw the anxious glance upward toward the hills, and in the darkness the Lady Fuji smiled behind her opened fan.",
+    "But the maid Onatsu-no, who had rushed by them so swiftly through the grove, came up toward these two by the gate, and prostrated herself before them."
+   ],
+   "mentions": [
+    "Duchess Aoi",
+    "Lady Fuji",
+    "Lady Fuji-no",
+    "Masago",
+    "Natsu-no",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Sir Artist",
+    "Tokyo"
    ]
   },
   {
@@ -262,6 +387,22 @@
      "from": 11,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1824,
+   "passages": [
+    "When she was gone and the Princess Sado-ko should have breathed more freely, a reaction came.",
+    "“I was thinking it an ideal spot for loitering, princess.” “’Tis dark,” said Sado-ko, still hastening blindly on.",
+    "He told me of his world,—the great world without, Komatzu, where men were men, not puppets."
+   ],
+   "mentions": [
+    "Duchess Aoi",
+    "Echizen",
+    "Masago",
+    "Natsu-no",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo",
+    "Yamada Kwacho"
    ]
   },
   {
@@ -282,6 +423,20 @@
      "from": 12,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1268,
+   "passages": [
+    "“Go now to your deserved sleep, good maid,” said Sado-ko, indicating the chamber beyond.",
+    "Together they crouched beside it, while Sado-ko gave the picture into the hands of Natsu-no.",
+    "“Perhaps it was the gods, O Natsu-no,” she said, as silently she put the picture in her sleeve."
+   ],
+   "mentions": [
+    "Madame Bara",
+    "Natsu-no",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo"
    ]
   },
   {
@@ -302,6 +457,78 @@
      "from": 13,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1480,
+   "passages": [
+    "Almost beyond sight of the village, above the heads of the sloping hills, the lordly castle Aoyama looked over the mists of the valley at Fuji in the sky distance.",
+    "She knew that on the morrow this Princess Sado-ko would resume her journey to the city of Tokyo.",
+    "She heard dim voices whispering in the corridor; then suddenly the loud, shrill cry of a runner outside the house and the sing-song, mellow answer of the guide Oka."
+   ],
+   "mentions": [
+    "Kamura Junzo",
+    "Lady Fuji",
+    "Masago",
+    "Nijo",
+    "Ohano",
+    "Princess Sado-ko",
+    "Tokyo"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1061,
+   "passages": [
+    "For Masago almost thought she dreamed, and that she stood before a magic mirror wherein she saw reflected her own beauteous image, clad as only in dreams.",
+    "She looked the Princess Sado-ko in the eyes, with conscious equality.",
+    "With a sudden movement the Princess Sado-ko bent forward and looked into the averted face of the maid Masago."
+   ],
+   "mentions": [
+    "Masago",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1222,
+   "passages": [
+    "“There is, alas! none for mine,” said Masago, and sullenly wiped away the tears.",
+    "Slowly the girl turned her face and looked into the pleading eyes of Sado-ko.",
+    "The princess placed her hands on the shoulders of Masago, and brought her face close to hers."
+   ],
+   "mentions": [
+    "Kamura Junzo",
+    "Masago",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1861,
+   "passages": [
+    "“We have once more mistaken our names,” said she who was the Princess Sado-ko.",
+    "“What more?” asked Masago, surveying with delight the width and beauty of her obi.",
+    "“Oh, none,” said Masago, then hesitated a moment."
+   ],
+   "mentions": [
+    "Madame Bara",
+    "Masago",
+    "Natsu-no",
+    "Nijo",
+    "Oka",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo",
+    "Yamada Kwacho"
    ]
   },
   {
@@ -329,6 +556,59 @@
      "from": 17,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1637,
+   "passages": [
+    "After the usual exchange of salutations, Madame Kamura and her young daughter, Haru-no, brought tea and tobacco for the men.",
+    "Yamada Kwacho contracted his brows, as he looked uneasily at the darkened sky.",
+    "Although Junzo had not returned, no words escaped her careful lips of that which wrenched her mother-heart."
+   ],
+   "mentions": [
+    "Japan",
+    "Kamura Junzo",
+    "Masago",
+    "Ohano",
+    "Princess Sado-ko",
+    "Tokyo",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1526,
+   "passages": [
+    "The Princess Sado-ko opened her eyes, looked half dazedly, half wonderingly, a moment at the unfamiliar ceiling overhead, then sat up on the mattress.",
+    "Last night I thought you more than usually impatient, Masago.",
+    "Now the princess stood hesitating, fearfully, before the little army of Masago’s brothers, five in all."
+   ],
+   "mentions": [
+    "Japanese",
+    "Masago",
+    "Natsu-no",
+    "Nijo",
+    "Ohano",
+    "Princess Sado-ko",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1392,
+   "passages": [
+    "When she entered Masago’s room without knocking, as was her custom, she was astonished at the sudden start the girl gave.",
+    "With a half-stifled cry the princess sprang to her feet, and stood before Ohano trembling in agitation.",
+    "“The gods are good,” said Sado-ko, with divine faith; “he must return to me.”"
+   ],
+   "mentions": [
+    "Masago",
+    "Ohano",
+    "Princess Sado-ko",
+    "Tokyo",
+    "Yamada Kwacho"
    ]
   },
   {
@@ -342,6 +622,183 @@
      "from": 20,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1974,
+   "passages": [
+    "It was late afternoon when he walked with down-bent head along the broad and gravelled pathway which led to the green lawn of the palace Nijo.",
+    "It was said that you had gone to Kamakura, and would not come to Tokyo.",
+    "There will be a special ball within the palace, for his Majesty has sent his son, the young Crown Prince, but lately come of age, as guest to Nijo."
+   ],
+   "mentions": [
+    "Japan",
+    "Japanese",
+    "Lady Fuji",
+    "Lady Fuji-no",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Sir Artist",
+    "Tokyo"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1811,
+   "passages": [
+    "“It is the Prince of Nijo’s palace; I am well aware that customs are changed here,” he said.",
+    "Through his bewildered mind he thought he heard the mocking laughter of the Lady Fuji-no.",
+    "Lady Fuji-no suppressed a yawn behind her fan, then turned impatiently toward the balcony whence came the ceaseless sound of the bird’s movement."
+   ],
+   "mentions": [
+    "Countess Matsuka",
+    "Duchess Aoi",
+    "Lady Fuji",
+    "Lady Fuji-no",
+    "Natsu-no",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Sir Artist"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1820,
+   "passages": [
+    "Too close they seemed just then to Junzo, as they came along the broad, white path with slow and loitering steps.",
+    "Then, somehow, when you came back from the palace Aoyama, a something in your eyes seemed to beckon me to you and force the words of love to overrun my lips.",
+    "As Fuji sought to draw the artist away, the movement of her effort reached the ears of her mistress."
+   ],
+   "mentions": [
+    "Empress Dowager",
+    "Japan",
+    "Japanese",
+    "Kamura Junzo",
+    "Lady Fuji",
+    "Lady Fuji-no",
+    "Masago",
+    "Nijo",
+    "Princess Sado-ko",
+    "Tokyo"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1521,
+   "passages": [
+    "When they insisted that their son was surely ill, Kwacho said at once he would go to Tokyo and personally seek the young man in the capital.",
+    "He stumbled here and there across the fields and up and down the hills, and finally we reached the walls of Aoyama.",
+    "“Junzo, do you know your brother?” asked the youth Okido, stepping to his side."
+   ],
+   "mentions": [
+    "Haru-no",
+    "Kamura Junzo",
+    "Masago",
+    "Oka",
+    "Okido",
+    "Tokyo",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1428,
+   "passages": [
+    "As Junzo’s thoughts became clear, this was his solution of what he termed his recent madness: He had loved Masago from the first, he told himself.",
+    "In her constant presence Junzo thought darkly of the falsity of Sado-ko, and with ecstasy of the charming simplicity of this girl of lowly birth.",
+    "“Yes,” said he, “Masago is your name, and it is sweeter, simpler, lovelier far than—” She drew her hands from his with passionate petulance."
+   ],
+   "mentions": [
+    "Haru-no",
+    "Kamura Junzo",
+    "Masago",
+    "Princess Sado-ko"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1407,
+   "passages": [
+    "IN the palace Nijo the latest royal proclamation came like an earthquake shock.",
+    "Even the thought of Kwacho, grave yet always just and kind, despite his narrow prejudices, awoke a vague tenderness.",
+    "He wondered whether her allusion to Kamakura had to do with the famous artist there, of whom the young prince had heard."
+   ],
+   "mentions": [
+    "Japan",
+    "Masago",
+    "Natsu-no",
+    "Nijo",
+    "Ohano",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1299,
+   "passages": [
+    "The glorious chrysanthemum, queen of all the flowers in Japan, lent golden color to the landscape.",
+    "“I have been there in fancy, Junzo, or perhaps it was in dreams,” was her reply.",
+    "There was a pleading quality in her voice:— “Junzo, do not think or speak unkindly of poor Sado-ko,” she said."
+   ],
+   "mentions": [
+    "Japan",
+    "Kamura Junzo",
+    "Masago",
+    "Princess Sado-ko",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1946,
+   "passages": [
+    "Upon a sudden impulse Junzo strode toward the doors and opened them.",
+    "“I am the maid Masago, with whom you exchanged your state, Princess Sado-ko,” she said.",
+    "The artist did not move, but his eyes met those of the royal Prince Komatzu."
+   ],
+   "mentions": [
+    "Masago",
+    "Nijo",
+    "Ohano",
+    "Onatsu-no",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Yamada Kwacho"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1067,
+   "passages": [
+    "Soon her voice, raised and mechanical, answered the impatient query of Masago.",
+    "Princess, I ask an explanation of your Highness.",
+    "When Komatzu had left her, Masago stood for some time looking from the casement of the palace."
+   ],
+   "mentions": [
+    "Madame Bara",
+    "Masago",
+    "Natsu-no",
+    "Princess Sado-ko",
+    "Tokyo"
    ]
   },
   {
@@ -355,6 +812,23 @@
      "from": 29,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1908,
+   "passages": [
+    "IT wanted but a few hours before the noon wedding when Sado-ko, appearing on her balcony, looked down into the garden, where her lover waited.",
+    "Why, there is no doubt, if this were told, the maid Masago would be punished by the government so cruelly she would not have the strength to live.",
+    "“Hark, listen!” said Sado-ko, her eyes gleaming."
+   ],
+   "mentions": [
+    "Japan",
+    "Japanese",
+    "Masago",
+    "Natsu",
+    "Natsu-no",
+    "Nijo",
+    "Prince Komatzu",
+    "Princess Sado-ko",
+    "Tokyo"
    ]
   }
  ]

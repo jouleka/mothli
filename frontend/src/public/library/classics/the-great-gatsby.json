@@ -1,7 +1,7 @@
 {
  "slug": "the-great-gatsby",
  "rank": 17,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 64317,
  "title": "The Great Gatsby",
  "author": "F. Scott Fitzgerald",
@@ -87,6 +87,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5896,
+   "passages": [
+    "Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe—so I decided to go East and learn the bond business.",
+    "“Oh, I’ll stay in the East, don’t you worry,” he said, glancing at Daisy and then back at me, as if he were alert for something more.",
+    "“But we heard it,” insisted Daisy, surprising me by opening up again in a flower-like way."
    ]
   },
   {
@@ -145,6 +151,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4286,
+   "passages": [
+    "There is always a halt there of at least a minute, and it was because of this that I first met Tom Buchanan’s mistress.",
+    "Throwing a regal homecoming glance around the neighbourhood, Mrs. Wilson gathered up her dog and her other purchases, and went haughtily in.",
+    "“Chester, I think you could do something with her ,” she broke out, but Mr. McKee only nodded in a bored way, and turned his attention to Tom."
+   ],
+   "mentions": [
+    "Daisy",
+    "Mr. Gatsby",
+    "Tom Buchanan"
    ]
   },
   {
@@ -197,6 +214,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5732,
+   "passages": [
+    "Sometimes they came and went without having met Gatsby at all, came for the party with a simplicity of heart that was its own ticket of admission.",
+    "It was on the tip of my tongue to ask his name when Jordan looked around and smiled.",
+    "In the ditch beside the road, right side up, but violently shorn of one wheel, rested a new coupé which had left Gatsby’s drive not two minutes before."
+   ],
+   "mentions": [
+    "Daisy",
+    "Miss Baker",
+    "Mr. Gatsby"
    ]
   },
   {
@@ -280,6 +308,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5455,
+   "passages": [
+    "IV On Sunday morning while church bells rang in the villages alongshore, the world and its mistress returned to Gatsby’s house and twinkled hilariously on his lawn.",
+    "Then the valley of ashes opened out on both sides of us, and I had a glimpse of Mrs. Wilson straining at the garage pump with panting vitality as we went by.",
+    "They shook hands briefly, and a strained, unfamiliar look of embarrassment came over Gatsby’s face."
+   ],
+   "mentions": [
+    "Daisy",
+    "Jordan Baker",
+    "Miss Baker",
+    "Mr. Carraway",
+    "Mr. Gatsby",
+    "Mrs. Wilson",
+    "Myrtle Wilson",
+    "Tom Buchanan"
    ]
   },
   {
@@ -300,6 +344,18 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4230,
+   "passages": [
+    "V When I came home to West Egg that night I was afraid for a moment that my house was on fire.",
+    "“We haven’t met for many years,” said Daisy, her voice as matter-of-fact as it could ever be.",
+    "As Gatsby closed the door of “the Merton College Library” I could have sworn I heard the owl-eyed man break into ghostly laughter."
+   ],
+   "mentions": [
+    "Daisy",
+    "Miss Baker",
+    "Mr. Gatsby",
+    "Tom Buchanan"
    ]
   },
   {
@@ -334,6 +390,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4034,
+   "passages": [
+    "VI About this time an ambitious young reporter from New York arrived one morning at Gatsby’s door and asked him if he had anything to say.",
+    "The rest of us walked out on the porch, where Sloane and the lady began an impassioned conversation aside.",
+    "“Did you notice Daisy’s face when that girl asked her to put her under a cold shower?”"
+   ],
+   "mentions": [
+    "Daisy",
+    "Jordan Baker",
+    "Mr. Buchanan",
+    "Mr. Gatsby",
+    "Tom Buchanan"
    ]
   },
   {
@@ -354,6 +423,23 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 8776,
+   "passages": [
+    "As he left the room again she got up and went over to Gatsby and pulled his face down, kissing him on the mouth.",
+    "With an effort Wilson left the shade and support of the doorway and, breathing hard, unscrewed the cap of the tank.",
+    "It passed, and he began to talk excitedly to Daisy, denying everything, defending his name against accusations that had not been made."
+   ],
+   "mentions": [
+    "Daisy",
+    "Jordan Baker",
+    "Miss Baker",
+    "Mr. Carraway",
+    "Mr. Gatsby",
+    "Mrs. Wilson",
+    "Myrtle Wilson",
+    "New Haven",
+    "Tom Buchanan"
    ]
   },
   {
@@ -367,6 +453,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4523,
+   "passages": [
+    "He went to her house, at first with other officers from Camp Taylor, then alone.",
+    "The gardener, the last one of Gatsby’s former servants, came to the foot of the steps.",
+    "Michaelis didn’t see anything odd in that, and he gave Wilson a dozen reasons why his wife might have bought the dog-leash."
+   ],
+   "mentions": [
+    "Catherine",
+    "Daisy",
+    "Jordan Baker",
+    "Michaelis",
+    "Mr. Gatsby",
+    "Mrs. Wilson",
+    "Myrtle Wilson",
+    "Tom Buchanan"
    ]
   },
   {
@@ -394,6 +496,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5214,
+   "passages": [
+    "The butler gave me his office address on Broadway, and I called Information, but by the time I had the number it was long after five, and no one answered the phone.",
+    "At this moment a voice, unmistakably Wolfshiem’s, called “Stella!” from the other side of the door.",
+    "The rain poured down his thick glasses, and he took them off and wiped them to see the protecting canvas unrolled from Gatsby’s grave."
+   ],
+   "mentions": [
+    "Catherine",
+    "Daisy",
+    "Jordan Baker",
+    "Michaelis",
+    "Mr. Carraway",
+    "Mr. Gatsby",
+    "Mr. Wolfshiem",
+    "Myrtle Wilson",
+    "Tom Buchanan"
    ]
   }
  ]

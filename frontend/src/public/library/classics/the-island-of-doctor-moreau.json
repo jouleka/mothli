@@ -1,7 +1,7 @@
 {
  "slug": "the-island-of-doctor-moreau",
  "rank": 204,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 159,
  "title": "The Island of Doctor Moreau",
  "author": "H. G. Wells",
@@ -59,6 +59,26 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1035,
+   "passages": [
+    "As everyone knows, she collided with a derelict when ten days out from Callao.",
+    "The water ended on the fourth day, and we were already thinking strange things and saying them with our eyes; but it was, I think, the sixth before Helmar gave voice to the thing we had all been thinking.",
+    "The lot fell upon the sailor; but he was the strongest of us and would not abide by it, and attacked Helmar with his hands."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1013,
+   "passages": [
+    "Then just overhead came a sound like an iron bedstead being knocked about, and the low angry growling of some large animal.",
+    "He began to question me closely about Tottenham Court Road and Gower Street.",
+    "He said the ship was bound to Hawaii, but that it had to land him first."
+   ],
+   "mentions": [
+    "Lady Vain"
    ]
   },
   {
@@ -72,6 +92,26 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1674,
+   "passages": [
+    "“Won’t have you forward!” said Montgomery, in a menacing voice.",
+    "“It looks like it, doesn’t it?” said Montgomery, and turned towards the wake again.",
+    "“Wha’ won’t do?” he said, and added, after looking sleepily into Montgomery’s face for a minute, “Blasted Sawbones!”"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1119,
+   "passages": [
+    "He talked to me of London in a tone of half-painful reminiscence, asking all kinds of questions about changes that had taken place.",
+    "Towards midnight our talk of London died away, and we stood side by side leaning over the bulwarks and staring dreamily over the silent, starlit sea, each pursuing his own thoughts.",
+    "An uncouth black figure of a man, a figure of no particular import, hung over the taffrail against the starlight, and I found Montgomery was speaking to me."
+   ],
+   "mentions": [
+    "Montgomery"
    ]
   },
   {
@@ -87,6 +127,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1275,
+   "passages": [
+    "“Hullo!” said he, stupidly; and then with a light coming into his eyes, “Why, it’s Mister—Mister?”",
+    "Neither Montgomery nor his companion took the slightest notice of me, but busied themselves in assisting and directing the four or five sailors who were unloading the goods.",
+    "So I waited passively upon fate; and the work of transferring Montgomery’s possessions to the launch went on as if I did not exist."
+   ],
+   "mentions": [
+    "Lady Vain",
+    "Montgomery"
    ]
   },
   {
@@ -100,6 +150,58 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1695,
+   "passages": [
+    "She was heavily laden, and I could make out as she drew nearer Montgomery’s white-haired, broad-shouldered companion sitting cramped up with the dogs and several packing-cases in the stern sheets.",
+    "He was dressed like Montgomery and his white-haired companion, in jacket and trousers of blue serge.",
+    "“That alters the case a little, Mr. Prendick,” he said, with a trifle more respect in his manner."
+   ],
+   "mentions": [
+    "Montgomery"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1579,
+   "passages": [
+    "“That’s it,” said the elder man, promptly, looking at Montgomery; and all three of us went towards the enclosure.",
+    "“We usually have our meals in here,” said Montgomery, and then, as if in doubt, went out after the other.",
+    "On the day of its publication a wretched dog, flayed and otherwise mutilated, escaped from Moreau’s house."
+   ],
+   "mentions": [
+    "Montgomery",
+    "Mr. Prendick"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 960,
+   "passages": [
+    "Montgomery said he would lunch with me, but that Moreau was too preoccupied with some work to come.",
+    "“Excellent fellows, aren’t they?” said he, absentmindedly, knitting his brows as the animal yelled out sharply.",
+    "Presently our meal came to an end; the misshapen monster with the pointed ears cleared the remains away, and Montgomery left me alone in the room again."
+   ],
+   "mentions": [
+    "Montgomery"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3332,
+   "passages": [
+    "Then with a rustle a rabbit emerged, and went scampering up the slope before me.",
+    "The speaker’s words came thick and sloppy, and though I could hear them distinctly I could not distinguish what he said.",
+    "As I turned, the Thing, which had been running on all-fours, rose to its feet, and the missile fell fair on its left temple."
+   ],
+   "mentions": [
+    "Montgomery"
    ]
   },
   {
@@ -113,6 +215,30 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1185,
+   "passages": [
+    "“I’m damned,” said he, “if this place is not as bad as Gower Street, with its cats.”",
+    "Presently the door behind me—the door inward towards the yard of the enclosure—opened.",
+    "Then I heard the key turn in the lock, and Montgomery’s voice in expostulation."
+   ],
+   "mentions": [
+    "Montgomery"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1855,
+   "passages": [
+    "After about an hour I heard Montgomery shouting my name, far away to the north.",
+    "He was a man, then,—at least as much of a man as Montgomery’s attendant,—for he could talk.",
+    "“How long?” he asked; and after having the question repeated, he held up three fingers."
+   ],
+   "mentions": [
+    "Montgomery",
+    "Moreau"
    ]
   },
   {
@@ -133,6 +259,33 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2731,
+   "passages": [
+    "“Say the words,” said the Ape-man, repeating, and the figures in the doorway echoed this, with a threat in the tone of their voices.",
+    "And incontinently he began again the strange litany of the Law, and again I and all these creatures began singing and swaying.",
+    "He was holding the leaping staghound back, and close behind him came Montgomery revolver in hand."
+   ],
+   "mentions": [
+    "Montgomery",
+    "Moreau"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1436,
+   "passages": [
+    "The two Beast Men came running forward to cut me off from the undergrowth, inland.",
+    "Farther up, in the shadow of the trees, I saw my little Ape-man, and behind him some other dim figures.",
+    "“Can’t do that,” said Montgomery, with an explanatory nod over his shoulder."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
    ]
   },
   {
@@ -146,6 +299,16 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3825,
+   "passages": [
+    "“And now, Prendick, I will explain,” said Doctor Moreau, so soon as we had eaten and drunk.",
+    "This store which men and women set on pleasure and pain, Prendick, is the mark of the beast upon them,—the mark of the beast from which they came!",
+    "“What became of the other one?” said I, sharply,—“the other Kanaka who was killed?”"
+   ],
+   "mentions": [
+    "Montgomery",
+    "Moreau"
    ]
   },
   {
@@ -159,6 +322,18 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1789,
+   "passages": [
+    "This Law they were ever repeating, I found, and ever breaking.",
+    "Altogether he had made nearly a hundred and twenty; but many had died, and others—like the writhing Footless Thing of which he had told me—had come by violent ends.",
+    "He hardly met the finest type of mankind in that seafaring village of Spanish mongrels."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
    ]
   },
   {
@@ -179,6 +354,85 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4054,
+   "passages": [
+    "He told me they were creatures made of the offspring of the Beast People, that Moreau had invented.",
+    "In the afternoon, Moreau, Montgomery, myself, and M’ling went across the island to the huts in the ravine.",
+    "Then came Moreau in a cluster of the Beast People, his wide-brimmed straw hat blown off, his revolver in hand, and his lank white hair streaming out."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1632,
+   "passages": [
+    "Scarcely six weeks passed before I had lost every feeling but dislike and abhorrence for this infamous experiment of Moreau’s.",
+    "Then I went to the corner of the enclosure and stared inland at the green bush that had swallowed up Moreau and Montgomery.",
+    "Two Beast Men came crouching and peering at them through the undergrowth, with gestures and a furtive carriage that alarmed Montgomery by their strangeness."
+   ],
+   "mentions": [
+    "Beast People",
+    "Montgomery",
+    "Moreau"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1220,
+   "passages": [
+    "When I saw Montgomery swallow a third dose of brandy, I took it upon myself to interfere.",
+    "“He is great, he is good,” said the Ape-man, peering fearfully upward among the dense trees.",
+    "“He sends the Fire that kills,” said he, in his deep voice, repeating part of the Ritual."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2482,
+   "passages": [
+    "When this was accomplished, and we had washed and eaten, Montgomery and I went into my little room and seriously discussed our position for the first time.",
+    "Presently I heard Montgomery’s voice shouting, “Right turn!” and they passed with their shouts and howls into the blackness of the landward trees.",
+    "The wounded creature by the fire—it was a Wolf-brute with a bearded grey face—lay, I found, with the fore part of its body upon the still glowing timber."
+   ],
+   "mentions": [
+    "Beast Folk",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1739,
+   "passages": [
+    "“They broke the Law,” said I, putting my foot on the Sayer of the Law.",
+    "They knew now that we of the Whips could be killed even as they themselves were killed.",
+    "Had I kept my courage up to the level of the dawn, had I not allowed it to ebb away in solitary thought, I might have grasped the vacant sceptre of Moreau and ruled over the Beast People."
+   ],
+   "mentions": [
+    "Beast Folk",
+    "Beast People",
+    "Montgomery",
+    "Moreau"
    ]
   },
   {
@@ -192,6 +446,38 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4146,
+   "passages": [
+    "“What the Master wishes to kill, the Master kills,” said the Dog-man with a certain satisfaction in his voice.",
+    "He called it “Big Thinks” to distinguish it from “Little Thinks,” the sane every-day interests of life.",
+    "Now and then some Beast-creature would watch me, and go leaping off when I called to it."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast Folk",
+    "Beast People",
+    "Leopard-man",
+    "Moreau",
+    "Satyr"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1095,
+   "passages": [
+    "No one would believe me; I was almost as queer to men as I had been to the Beast People.",
+    "When I lived in London the horror was well-nigh insupportable.",
+    "This is a mood, however, that comes to me now, I thank God, more rarely."
+   ],
+   "mentions": [
+    "Ape-man",
+    "Beast Folk",
+    "Beast People",
+    "Lady Vain",
+    "Moreau"
    ]
   }
  ]

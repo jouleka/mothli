@@ -1,7 +1,7 @@
 {
  "slug": "i-am-a-woman",
  "rank": 108,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76178,
  "title": "I Am a Woman",
  "author": "Ann Bannon",
@@ -102,6 +102,12 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 4217,
+   "passages": [
+    "Left him high, dry, and sputtering in his plush Chicago apartment with only his job to console him.",
+    "“You might make yourself indispensable, you know,” Jean said.",
+    "“Oh,” Laura said softly, almost sympathetically, as if Marcie had announced his demise."
    ]
   },
   {
@@ -115,6 +121,34 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 2153,
+   "passages": [
+    "April came, and Jean left on her European tour.",
+    "“I—I think I’ll turn in,” Laura said softly and hurried toward the door.",
+    "Laura shut the door on them as he took Marcie, still resisting, in his arms."
+   ],
+   "mentions": [
+    "Jean",
+    "Laura",
+    "Marcie"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter Three",
+   "people": [],
+   "words": 1765,
+   "passages": [
+    "“You probably wonder why we keep seeing each other when we fight like this,” Marcie said to her one night.",
+    "She rinsed her face slowly and careful in water from the groaning tap, and still Marcie stood there talking.",
+    "She had no courage, except what Beth gave her; no strength except through Beth; no will but Beth’s."
+   ],
+   "mentions": [
+    "Burr",
+    "Dr. Carstens",
+    "Laura",
+    "Marcie"
    ]
   },
   {
@@ -128,6 +162,34 @@
      "from": 4,
      "from_label": "Chapter Four"
     }
+   ],
+   "words": 4304,
+   "passages": [
+    "She was just putting a record on when the bedroom door opened and Marcie slipped out in her bathrobe.",
+    "Burr, who was walking ahead of them with Marcie, turned around to demand, “Somebody tell me where I’m going.”",
+    "We all look tired and silly , Laura thought, and I wish we were anywhere but the middle of Greenwich Village flipping over a taxi ride ."
+   ],
+   "mentions": [
+    "Burr",
+    "Laura",
+    "Marcie"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter Five",
+   "people": [],
+   "words": 1240,
+   "passages": [
+    "After a little while she heard her turn the light off and cuddle the covers around herself.",
+    "But her voice dwindled to a whisper as Marcie took her face in her hands, and she was powerless to resist.",
+    "“Mean what?” said Laura looking at the faint moonlit curve of Marcie’s leg."
+   ],
+   "mentions": [
+    "Burr",
+    "Jack",
+    "Laura",
+    "Marcie"
    ]
   },
   {
@@ -141,6 +203,19 @@
      "from": 6,
      "from_label": "Chapter Six"
     }
+   ],
+   "words": 5107,
+   "passages": [
+    "Even people who knew him fairly well, like Burr and Marcie, never saw beneath this facade of witticism.",
+    "She realized now that he had called her Laura when he said it: You’re gay, Laura .",
+    "“Don’t talk about Marcie as if she didn’t have a brain in her head,” Laura said."
+   ],
+   "mentions": [
+    "Burr",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Laura",
+    "Marcie"
    ]
   },
   {
@@ -161,6 +236,20 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 3804,
+   "passages": [
+    "Dr. Carstens came in to tell her a story about one of his woman patients, and she was frankly irritated.",
+    "She looked up at the sudden sight of Laura’s own face, pale and compelling.",
+    "He nodded at the vacant space where the plate was, and then looked at Laura."
+   ],
+   "mentions": [
+    "Burr",
+    "Dr. Carstens",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Mr. Marquardt"
    ]
   },
   {
@@ -181,6 +270,41 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 11659,
+   "passages": [
+    "She should have said something terrible, something intimate, if Dr. Hollingsworth hadn’t come in early.",
+    "She wouldn’t care what Beebo said, she wouldn’t look at her, she wouldn’t answer her.",
+    "An elusive feeling of shame slipped through Laura, disappeared, came back again, faded, came back."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Jean",
+    "Laura",
+    "Marcie",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter Nine",
+   "people": [],
+   "words": 1873,
+   "passages": [
+    "She looked so disheartened that Laura had to smile at her a little.",
+    "She was afraid to try to comfort Marcie, for the very act of soothing her brought Laura’s own emotions to a boil.",
+    "Instinctively Laura knew she had to play hard to get, and she liked to play that way for once."
+   ],
+   "mentions": [
+    "Burr",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Mr. Marquardt"
    ]
   },
   {
@@ -203,6 +327,64 @@
      "from": 10,
      "from_label": "Chapter Ten"
     }
+   ],
+   "words": 4631,
+   "passages": [
+    "He disappeared briefly and Laura looked around the lobby, her hand partially covering her face.",
+    "They walked over to a small bar she hadn’t seen before called Mac’s Alley, without speaking to each other.",
+    "She walked for four blocks, seething with a renewed fury at Merrill Landon."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter Eleven",
+   "people": [],
+   "words": 7710,
+   "passages": [
+    "She pulled out the phone book and looked up the number of the McAlton Hotel.",
+    "She walked in quickly when she reached The Cellar, with no hesitation, and made for the bar.",
+    "And then Laura turned away to hide the surprise she always felt when the passion in her burst to the surface."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Jean",
+    "Laura",
+    "Marcie",
+    "Nix",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter Twelve",
+   "people": [],
+   "words": 7254,
+   "passages": [
+    "“Marcie,” she said, trying to control her voice, and not sure when she started talking what she was going to say, “Marcie, I didn’t sleep with Jack.”",
+    "He almost wept when he said it, and Laura instinctively put a hand to her throat as if to protect herself.",
+    "For a split second Laura didn’t believe it; thought he didn’t really see her and was just looking that way."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Dr. Hagstrom",
+    "Jack",
+    "Jean",
+    "Laura",
+    "Marcie",
+    "Mr. Marquardt",
+    "Sarah"
    ]
   },
   {
@@ -216,6 +398,82 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 6926,
+   "passages": [
+    "He told them a joke, he made them laugh, and then he said he had a meeting the next day up in Albany.",
+    "On Monday Laura went to the bank before she went to the office and withdrew one hundred and ninety-two dollars.",
+    "On Sunday night, Laura went out and looked at the city while Marcie talked."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Dr. Hagstrom",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Jean",
+    "Laura",
+    "Marcie",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter Fourteen",
+   "people": [],
+   "words": 4834,
+   "passages": [
+    "She was so anxious, so eager for conciliation, so disgusted with what she had done, that Laura felt a momentary relenting and looked shyly at her.",
+    "Then she said softly, “If you’re going to beat me, Father, do it now and let’s get it over with.”",
+    "He crushed out his cigarette in the heavy ashtray with an expression of contempt on his face, “You women are all alike, I swear to God.” he said."
+   ],
+   "mentions": [
+    "Beebo",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter Fifteen",
+   "people": [],
+   "words": 2834,
+   "passages": [
+    "She knew well how passionately Laura could respond, how intensely she could feel.",
+    "And he turned around and walked into the bathroom and left Terry staring after him.",
+    "He went to the bedroom and grabbed a sweater, but when he reached the front door he turned and found that Jack wasn’t even looking at him."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Sarah",
+    "Terry"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter Sixteen",
+   "people": [],
+   "words": 3563,
+   "passages": [
+    "“Where’s Jack?” she said, and suddenly clutched Terry’s sleeve.",
+    "Her eyes went wide again with fear and she looked at Jack, but he shook his head with a little smile.",
+    "He looked up at Terry and found the boy staring at him, his eyes full."
+   ],
+   "mentions": [
+    "Beebo",
+    "Burr",
+    "Dr. Hollingsworth",
+    "Jack",
+    "Laura",
+    "Marcie",
+    "Sarah",
+    "Terry"
    ]
   },
   {
@@ -229,6 +487,15 @@
      "from": 17,
      "from_label": "Chapter Seventeen"
     }
+   ],
+   "words": 778,
+   "passages": [
+    "For a while she was tortured to see Beebo chatting with other women; young pretty girls, like the two high-schoolers Laura had met with her one night.",
+    "Beebo walked out into the night, and Laura followed her, coming just a little closer, until she was about five feet behind her."
+   ],
+   "mentions": [
+    "Beebo",
+    "Laura"
    ]
   }
  ]

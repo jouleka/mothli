@@ -1,7 +1,7 @@
 {
  "slug": "the-murder-of-roger-ackroyd",
  "rank": 42,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 69087,
  "title": "The Murder of Roger Ackroyd",
  "author": "Agatha Christie",
@@ -76,6 +76,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1424,
+   "passages": [
+    "From the dining-room on my left there came the rattle of tea-cups and the short, dry cough of my sister Caroline.",
+    "As I stood hesitating in the hall, with all this passing through my mind, Caroline’s voice came again, with a sharper note in it.",
+    "“Nonsense,” said Caroline, in reply to my strictures."
    ]
   },
   {
@@ -140,6 +146,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2362,
+   "passages": [
+    "Before I proceed further with what I said to Caroline and what Caroline said to me, it might be as well to give some idea of what I should describe as our local geography.",
+    "The Ferrars only came to live here just over a year ago, but a halo of gossip has surrounded Ackroyd for many years past.",
+    "They were saying too that Mr. Ackroyd had found out about it, and had broken off the engagement—because there was an engagement."
+   ],
+   "mentions": [
+    "Caroline",
+    "Mrs. Ferrars"
    ]
   },
   {
@@ -178,6 +194,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3252,
+   "passages": [
+    "“I believe,” said Caroline, “that he’s got one of those new vacuum cleaners——”",
+    "“I thought of them, as a matter of fact, but in the end I plumped for a gold mine in Western Australia.”",
+    "The girl said something—I didn’t quite catch what it was, and Ralph answered."
+   ],
+   "mentions": [
+    "Caroline",
+    "Miss Ganett",
+    "Mr. Ackroyd"
    ]
   },
   {
@@ -215,6 +242,24 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4545,
+   "passages": [
+    "The pen that George Eliot wrote The Mill on the Floss with—that sort of thing—well, it’s only just a pen after all.",
+    "“I told Raymond to see to it that we shouldn’t be interrupted.”",
+    "The door opened noiselessly and Parker entered with a salver on which were some letters."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Miss Flora",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars",
+    "Ralph Paton",
+    "Roger Ackroyd"
    ]
   },
   {
@@ -237,6 +282,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3473,
+   "passages": [
+    "Then I heard the rattle of the chain and Parker, his impassivity of countenance quite unmoved, stood in the open doorway.",
+    "Well, you got up here, broke in the door, and found poor Mr. Ackroyd like this.",
+    "“You’d already been told that Mr. Ackroyd didn’t want to be disturbed, hadn’t you?”"
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Flora",
+    "Hector Blunt",
+    "Miss Flora",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars"
    ]
   },
   {
@@ -259,6 +319,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2357,
+   "passages": [
+    "“If Parker heard anything about blackmail,” I said slowly, “he must have been listening outside this door with his ear glued against the keyhole.”",
+    "Locking the outer door behind us again, we made our way to the billiard room, where we found Geoffrey Raymond.",
+    "“Rather a Tartar, I should fancy, eh?” said the inspector, looking after her."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Parker"
    ]
   },
   {
@@ -288,6 +363,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3770,
+   "passages": [
+    "“I’m rather an old fogey, as Caroline tells me,” I said, “but I have just heard of him.”",
+    "“You went to this inn—this Three Boars—last night on your way home?” asked Poirot, as I brought my tale to a close.",
+    "“Would you like to go with the inspector, M. Poirot?” asked the chief constable, “or would you prefer to examine the study?”"
+   ],
+   "mentions": [
+    "Caroline",
+    "Colonel Melrose",
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Inspector Davis",
+    "Miss Flora",
+    "Mr. Ackroyd",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -322,6 +416,26 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3005,
+   "passages": [
+    "“You say it was nine o’clock, Dr. Sheppard, when you met this stranger outside the gate?”",
+    "“Private secretaries haven’t much time for that sort of thing,” said Colonel Melrose, smiling.",
+    "“Surely a great many people wear shoes with rubber studs in them?” asked Poirot."
+   ],
+   "mentions": [
+    "Colonel Melrose",
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Inspector Raglan",
+    "Miss Flora",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -335,6 +449,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2533,
+   "passages": [
+    "Instead of pursuing the path to the end, Poirot took another which wound up the side of a wooded slope.",
+    "Her voice had lowered itself, and I saw Blunt turn and look at her, bringing his eyes back from (apparently) the coast of Africa to do so.",
+    "He was not looking at Blunt, but I was, and to my intense surprise, I saw the latter flush."
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Mr. Ackroyd",
+    "Mr. Hammond",
+    "Ralph Paton"
    ]
   },
   {
@@ -357,6 +488,29 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3923,
+   "passages": [
+    "“You are acting on behalf of Captain Ralph Paton, I understand,” said the lawyer cautiously.",
+    "The inspector drew the curtains, letting in the sunlight, and Geoffrey Raymond went to the top drawer of a rosewood bureau.",
+    "“It was yesterday afternoon that Mr. Ackroyd dismissed you—or you dismissed yourself, was it not?” he asked."
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Miss Flora",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mr. Hammond",
+    "Mrs. Ackroyd",
+    "Mrs. Cecil Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -377,6 +531,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2084,
+   "passages": [
+    "Was it because, as in the case of questioning Major Blunt, he wished to remain in the background?",
+    "He thought it very important that Ralph should be found as soon as possible, and induced to come forward and give an account of himself.",
+    "She sat back in her chair and looked at me meaningly, and when Caroline looks at you meaningly, it is impossible to miss it."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Miss Ganett",
+    "Miss Russell",
+    "Mrs. Ackroyd",
+    "Mrs. Folliott",
+    "Ralph Paton"
    ]
   },
   {
@@ -390,6 +561,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2505,
+   "passages": [
+    "“Come now,” he said at last, annoyed by Poirot’s detached manner, “you’ve got to admit that those prints were made by some one who was in the house that night?”",
+    "The “little reunion,” as Poirot called it, took place about half an hour later.",
+    "His idea was, I think, to loosen the tension, but Mrs. Ackroyd threw him a glance of reproach and took out her handkerchief."
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Ralph Paton"
    ]
   },
   {
@@ -403,6 +591,25 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1920,
+   "passages": [
+    "That evening, at Poirot’s request, I went over to his house after dinner.",
+    "“I told you so,” I began again, but Poirot interrupted me with a gesture of impatience.",
+    "Remember, as far as Hammond knew, Ralph Paton had not applied to his uncle for help of late."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Miss Ganett",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -423,6 +630,28 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3133,
+   "passages": [
+    "She sent for me early on Tuesday morning, and since the summons sounded an urgent one, I hastened there, expecting to find her in extremis .",
+    "“If I were you, Mrs. Ackroyd,” I said brusquely, “I should make a clean breast of things.”",
+    "Whether her designs upon Ackroyd’s silver had been strictly honorable I neither knew nor cared."
+   ],
+   "mentions": [
+    "Annie",
+    "Belgian",
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Miss Ganett",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mr. Hammond",
+    "Mrs. Ackroyd",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -436,6 +665,27 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2537,
+   "passages": [
+    "That afternoon when I returned from seeing my patients, Caroline told me that Geoffrey Raymond had just left.",
+    "“You are a very wise young man,” said Poirot, nodding at him with approval.",
+    "Presently we heard a chink in the outer hall, and Parker appeared in the doorway carrying a tray with a siphon, a decanter of whisky, and two glasses on it."
+   ],
+   "mentions": [
+    "Annie",
+    "Caroline",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Miss Flora",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mr. Ferrars",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
    ]
   },
   {
@@ -463,6 +713,25 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2678,
+   "passages": [
+    "“Very cold evening, eh, Sheppard?” said Colonel Carter, standing with his back to the fire.",
+    "It was Caroline who brought the colonel’s story to a close by fortunately going Mah Jong.",
+    "“Why, dear me,” said Miss Ganett suddenly, “I’m Mah Jong all the time, and I never noticed it.”"
+   ],
+   "mentions": [
+    "Annie",
+    "Caroline",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Miss Flora",
+    "Miss Ganett",
+    "Miss Russell",
+    "Mrs. Ferrars",
+    "Ralph Paton",
+    "Roger Ackroyd"
    ]
   },
   {
@@ -490,6 +759,28 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3605,
+   "passages": [
+    "On the other hand, he had said nothing about it whilst at Fernly, and as far as I knew, I was the only person aware that it had been found.",
+    "“I fall into the bad habit of leaving my sentences unfinished this morning,” said Poirot apologetically.",
+    "“I thought, perhaps, you’d found him in Cranchester,” said Caroline, with intense meaning in her tone."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Miss Flora",
+    "Mr. Ackroyd",
+    "Mr. Hammond",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton",
+    "Roger Ackroyd"
    ]
   },
   {
@@ -503,6 +794,98 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1728,
+   "passages": [
+    "Half an hour later saw Poirot, myself, and Inspector Raglan in the train on the way to Liverpool.",
+    "“I doubt if it would be wise at the present juncture,” said Poirot primly, and I bit my lips to prevent a smile.",
+    "“Under certain circumstances, I can imagine he might be,” said Poirot very deliberately."
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Inspector Raglan",
+    "Mr. Ackroyd",
+    "Ralph Paton"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2738,
+   "passages": [
+    "It was just a quarter to ten when he came into the bar, and the Dog and Whistle is well over a mile from Fernly Park.",
+    "“A test for Parker, you said it was,” I remarked bitterly.",
+    "“I’m not in the least anxious for your opinion, thank you,” said Blunt coldly."
+   ],
+   "mentions": [
+    "Belgian",
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Miss Flora",
+    "Miss Sheppard",
+    "Mr. Ackroyd",
+    "Papa Poirot",
+    "Parker",
+    "Ralph Paton",
+    "Roger Ackroyd"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2927,
+   "passages": [
+    "Inspector Raglan, who had only had the idea presented to him a short half-hour ago, looked at Poirot unhappily, and went on with his discoveries.",
+    "But at that moment it came to me—the resemblance that had haunted me all along, something familiar in the defiance of Charles Kent’s manner.",
+    "He never touched a hair of old Ackroyd’s head—he never went near the study."
+   ],
+   "mentions": [
+    "Annie",
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "James",
+    "Mademoiselle Caroline",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Ralph Paton"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2047,
+   "passages": [
+    "Her point of view was that she knew what Miss Russell had really come for and that I didn’t.",
+    "“Quite an old friend of yours, so somebody told me,” said Caroline, making one last valiant effort.",
+    "Brute of a man—he terrified Flora into saying she took that money from poor Roger’s room."
+   ],
+   "mentions": [
+    "Caroline",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hastings",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "James",
+    "Miss Caroline",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Ralph Paton",
+    "Roger Ackroyd"
    ]
   },
   {
@@ -523,6 +906,54 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2207,
+   "passages": [
+    "“Because I don’t believe that Ralph did it,” said the girl in a very low voice.",
+    "His was not a nature to envisage the future, but I gather that he saw vaguely the engagement with Flora being broken off after a decent interval had elapsed.",
+    "That same evening Ursula met Ralph by appointment in the small summer-house, stealing out from the house by the side door in order to do so."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "James",
+    "Mr. Ackroyd",
+    "Ralph Paton",
+    "Roger Ackroyd"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3496,
+   "passages": [
+    "“I hope, James,” said my sister, “that you’ve been careful in what you say about me in it?”",
+    "“You needn’t worry about that,” said Flora, giving her arm a consoling little pat.",
+    "“You have all forgotten one thing,” said Poirot softly: “the stranger who called at the house the preceding Wednesday.”"
+   ],
+   "mentions": [
+    "Belgian",
+    "Caroline",
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hastings",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "James",
+    "Mademoiselle Caroline",
+    "Miss Flora",
+    "Miss Russell",
+    "Mr. Ackroyd",
+    "Mrs. Ackroyd",
+    "Parker",
+    "Ralph Paton",
+    "Ursula"
    ]
   },
   {
@@ -536,6 +967,88 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1147,
+   "passages": [
+    "“Have I not told you at least thirty-six times that it is useless to conceal things from Hercule Poirot?” he demanded.",
+    "“Let us get back to the culpable conduct of Dr. Sheppard,” said Poirot dryly.",
+    "“Now we can have your story of what happened that night,” said Raymond impatiently."
+   ],
+   "mentions": [
+    "Caroline",
+    "Dr. Sheppard",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Mr. Ackroyd",
+    "Ralph Paton",
+    "Ursula"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2167,
+   "passages": [
+    "Then Poirot tossed the stump of his cigarette into the grate and began to speak in a quiet, reflective tone.",
+    "No, mon ami —but remember that just in front of the window there stood a table with books and magazines upon it.",
+    "You take it for granted that what was heard at nine-thirty was Mr. Ackroyd’s voice speaking into a dictaphone."
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Flora",
+    "Geoffrey Raymond",
+    "Hector Blunt",
+    "Inspector Raglan",
+    "Miss Flora",
+    "Mr. Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1051,
+   "passages": [
+    "But you left the house at ten minutes to nine—both by your own statement and that of Parker, and yet it was nine o’clock as you passed through the lodge gates.",
+    "You lost most of it in speculation—then you put the screw on too hard, and Mrs. Ferrars took a way out that you had not expected.",
+    "“My dear Poirot,” I said, smiling a little, “whatever else I may be, I am not a fool.”"
+   ],
+   "mentions": [
+    "Dr. Sheppard",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "M. Ackroyd",
+    "Miss Russell",
+    "Mr. Ferrars",
+    "Mrs. Ackroyd",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 873,
+   "passages": [
+    "All along I’ve had a premonition of disaster, from the moment I saw Ralph Paton and Mrs. Ferrars with their heads together.",
+    "When I have finished writing, I shall enclose this whole manuscript in an envelope and address it to Poirot."
+   ],
+   "mentions": [
+    "Caroline",
+    "Flora",
+    "Hercule Poirot",
+    "Inspector Raglan",
+    "Mrs. Ferrars",
+    "Parker",
+    "Ralph Paton"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "cameron-of-lochiel",
  "rank": 236,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 53154,
  "title": "Cameron of Lochiel",
  "author": "Philippe Aubert de Gaspé",
@@ -103,6 +103,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3464,
+   "passages": [
+    "Give me, oh! give me back the days When I—I too—was young, And felt, as they now feel, each coming hour, New consciousness of power....",
+    "\"But you have a way out of your difficulties,\" answered Jules.",
+    "It was an addled egg found by Chavigny in a nest which the hen had probably abandoned a month before."
    ]
   },
   {
@@ -144,6 +150,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4069,
+   "passages": [
+    "We were laughing because you thought there were horses in Scotland.",
+    "While Jules was shaking his head, with no answer ready, José took up the word.",
+    "All things considered, however, as he said to himself, Christians should be ready to help each other; perhaps the poor creature was wanting his prayers."
+   ],
+   "mentions": [
+    "Archie",
+    "Jules D'Haberville",
+    "Lochiel"
    ]
   },
   {
@@ -164,6 +181,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3216,
+   "passages": [
+    "\"Oh, gentlemen,\" said José, \"I know my place too well—\" \"Come now, no affectations,\" said Jules.",
+    "\"The cloud has passed over, and I resume my argument,\" said Lochiel, repressing his emotion.",
+    "\"'My dear Francis,' said La Corriveau, 'do me the pleasure of taking me to dance with my friends of Isle d'Orléans?' \"'Oh, you devil's wench!' cried my late father."
+   ],
+   "mentions": [
+    "Archie",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel"
    ]
   },
   {
@@ -200,6 +229,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6149,
+   "passages": [
+    "It would take the pen of a Cooper or a Chateaubriand to paint the scene that met their eyes on the bank of South River.",
+    "It wheeled upon the little island and came in contact with the ancient cedar, the only barrier between Dumais and the abyss.",
+    "Wild with grief, he was on the point of springing into the river, when he felt himself imprisoned by the iron arms of José."
+   ],
+   "mentions": [
+    "Archie",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel"
    ]
   },
   {
@@ -283,6 +324,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 7041,
+   "passages": [
+    "\"Captain, you have a refined and aristocratic taste which does you much honor,\" said Jules.",
+    "On my return from Martinique last year, I met monsieur one morning in Quebec Lower Town as he was on the point of crossing the river to return home for his vacation.",
+    "\"Having spoken thus, he disappeared around the foot of a little hill. \"'That's queer now,' thought Davy."
+   ],
+   "mentions": [
+    "Archie",
+    "Captain Marcheterre",
+    "Dumais",
+    "José",
+    "Jules D'Haberville",
+    "La Corriveau",
+    "Lochiel",
+    "Scotchman"
    ]
   },
   {
@@ -355,6 +412,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4686,
+   "passages": [
+    "He returned Jules's caresses with a howling half joyous, half plaintive, which expressed his love as well as words could have done.",
+    "Lieutenant Raoul D'Haberville, or rather the Chevalier D'Haberville, whom everybody called Uncle Raoul, was a younger brother of the captain by two years.",
+    "\"I should have thought that the May-pole might safely have been left to guard itself,\" said Jules."
+   ],
+   "mentions": [
+    "Archie",
+    "Captain D'Haberville",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel"
    ]
   },
   {
@@ -382,6 +452,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2243,
+   "passages": [
+    "Then he turned over and was preparing to go to sleep again, when Jules snatched off all the bed-clothes.",
+    "Uncle Raoul, erect and leaning upon his sword, stood immediately behind this first group, between Blanche and Madame de Beaumont who were seated.",
+    "The second table in the adjoining room, where Uncle Raoul presided, was supplied as would have been that of a rich habitant on a similar occasion."
+   ],
+   "mentions": [
+    "Archie",
+    "Father Chouinard",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Uncle Raoul"
    ]
   },
   {
@@ -395,6 +479,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3818,
+   "passages": [
+    "Thus by the twenty-third day of June, the eve of the feast, every house was thronged with pilgrims from the manor and the presbytery down.",
+    "\"I have always forgotten to ask why she was called the witch of the manor,\" said Archie.",
+    "\"Because she has established herself in this wood, which formerly belonged to the D'Haberville estate,\" said Uncle Raoul."
+   ],
+   "mentions": [
+    "Archie",
+    "Blanche",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Uncle Raoul"
    ]
   },
   {
@@ -415,6 +513,39 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5204,
+   "passages": [
+    "M. d'Egmont, whom everybody called \"the good gentleman,\" dwelt in a cottage on the Trois Saumons River, about three quarters of a league from the manor house.",
+    "Like you, in my childhood I would not willingly injure the most insignificant of God's creatures, and to the beggar child I gave the very clothes I wore.",
+    "Well, Jules, this same property, which brought hardly enough to cover costs of sale, sold ten years later for a sum which would have covered all my debts and more."
+   ],
+   "mentions": [
+    "Captain D'Haberville",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Scotchman"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3665,
+   "passages": [
+    "All was silence and gloom at D'Haberville Manor; the very servants went about their work with a spiritless air, far unlike their usual gayety.",
+    "In vain did M. d'Egmont, the priest, and Uncle Raoul endeavor to refer the phenomenon to ordinary causes; they could not remove the painful impression it had left.",
+    "It is not for us to question the decrees of Him who took the worlds into his hand and launched them into space."
+   ],
+   "mentions": [
+    "Archie",
+    "Blanche",
+    "Captain D'Haberville",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Madame D'Haberville",
+    "Uncle Raoul",
+    "Virgil"
    ]
   },
   {
@@ -465,6 +596,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3867,
+   "passages": [
+    "They came upon us in the night, And brake my bower and slew my knight: My servant a' for life did flee And left us in the extremitie.",
+    "Anne and St. Roch, along the edge of the St. Lawrence, were by this time in ashes, yet there came no order to cease from the work of destruction.",
+    "It was old Niger, who lifted his head toward the bluff and began howling piteously."
+   ],
+   "mentions": [
+    "Archie",
+    "Blanche",
+    "Captain D'Haberville",
+    "Francis",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Niger",
+    "Scotchman"
    ]
   },
   {
@@ -479,18 +626,18 @@
      "from_label": "Chapter V"
     },
     {
-     "name": "Indians",
-     "also": [],
-     "line": "…room he and his companion laid down two bundles of merchandise of great value—the richest furs, moccasins splendidly embroidered with porcupine quills, and exquisite pieces of work in birch bark, such as the Indians alone know how to make.",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "Grand-Loutre",
      "also": [],
      "line": "\"What does the dog want?\" said Grand-Loutre to his companion.",
      "from": 12,
      "from_label": "Chapter XII"
+    },
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "…room he and his companion laid down two bundles of merchandise of great value—the richest furs, moccasins splendidly embroidered with porcupine quills, and exquisite pieces of work in birch bark, such as the Indians alone know how to make.",
+     "from": 9,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Talamousse",
@@ -520,6 +667,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5312,
+   "passages": [
+    "The Great Spirit made him so sick that he thought he was going to visit the country of souls.",
+    "At this news a cry of rage and grief went up from all the mountains of Scotland.",
+    "When he saw the angry gleam in the Canadian's eyes, when he saw him grasp his tomahawk, he was on the point of crying not to strike."
+   ],
+   "mentions": [
+    "Abénaquis",
+    "Archie",
+    "Captain D'Haberville",
+    "Dumais",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Major Montgomery",
+    "Scotchman",
+    "Seigneur de Beaumont",
+    "Uncle Raoul"
    ]
   },
   {
@@ -563,6 +728,24 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4554,
+   "passages": [
+    "After the capitulation the English left nothing undone to secure themselves in the possession of a place so important.",
+    "On hearing these insulting words, Archie felt nothing but tenderest loving pity for the friend of his youth.",
+    "The good woman had heard Archie's story with ever-increasing emotion."
+   ],
+   "mentions": [
+    "Abénaquis",
+    "Archie",
+    "Canadian",
+    "Captain D'Haberville",
+    "General Wolfe",
+    "Highlanders",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Major Montgomery",
+    "Scotchman"
    ]
   },
   {
@@ -583,6 +766,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4424,
+   "passages": [
+    "When Captain D'Haberville returned to his seigneurie he was utterly ruined, having saved nothing but the family plate.",
+    "These Indians did not recognize me at first, so much was I changed by what I had gone through, and by the long beard which had covered my face.",
+    "It had been thought that Murray's unreasoning bitterness was due to the fact that he could not forget his defeat of the previous year."
+   ],
+   "mentions": [
+    "André",
+    "Archie",
+    "Blanche",
+    "Captain D'Haberville",
+    "General Murray",
+    "Indians",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Madame D'Haberville",
+    "Major Montgomery",
+    "Scotchman",
+    "Uncle Raoul"
    ]
   },
   {
@@ -631,6 +834,26 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 8063,
+   "passages": [
+    "Farewell, Captain D'Haberville; farewell forever to him whom I once called my father, if he will no longer regard me as a son.",
+    "It is necessary to add that when prosperity returned to the family Lisette became as willful as before.",
+    "The vessel which had brought Lochiel weighed anchor at once, and M. D'Haberville instructed José to convey his young friend to Quebec."
+   ],
+   "mentions": [
+    "Archie",
+    "Blanche",
+    "Canadian",
+    "Captain D'Haberville",
+    "Frenchman",
+    "Indians",
+    "José",
+    "Jules D'Haberville",
+    "La Corriveau",
+    "Lochiel",
+    "Saint-Luc",
+    "Uncle Raoul"
    ]
   },
   {
@@ -665,47 +888,33 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4348,
+   "passages": [
+    "\"I should have been much grieved if you had treated me otherwise than as a child of the family,\" answered Archie.",
+    "He heaped Nadeau's family with benefits, and adopted his two little orphan daughters, whom he took with him to England.",
+    "It was not without deliberate purpose that Jules, who still felt the pinch Elise had given him, proposed a game by which he hoped to get his revenge."
+   ],
+   "mentions": [
+    "Archie",
+    "Blanche",
+    "Canadian",
+    "Captain D'Haberville",
+    "General Murray",
+    "Indians",
+    "José",
+    "Jules D'Haberville",
+    "Lisette",
+    "Lochiel",
+    "Madame D'Haberville",
+    "Niger",
+    "Uncle Raoul"
    ]
   },
   {
    "chapter": 17,
    "label": "Chapter XVII",
    "people": [
-    {
-     "name": "Mr. Stephens",
-     "also": [],
-     "line": "Mr. Stephens's novels all bear the hall-mark of success, for his men are always live, his women are always worthy of their cavaliers, and his adventures are of the sort to stir the most sluggish blood without overstepping the bounds of…",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mr. Roberts",
-     "also": [],
-     "line": "Mr. Roberts's reputation as a scientifically accurate writer, whose literary skill transforms his animal stories into masterpieces, stands unrivalled in his particular field.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mrs. Jim",
-     "also": [],
-     "line": "This new book is in a sense a sequel to \"The Second Mrs. Jim,\" since it gives further glimpses of that delightful step-mother and her philosophy.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Lady Penelope",
-     "also": [],
-     "line": "Lady Penelope is quite the most up-to-date young lady imaginable and equally charming.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mr. LeGallienne",
-     "also": [],
-     "line": "The theme of Mr. LeGallienne's new romance deals with the instinct of wildness in human nature,—the wander spirit and impatience of tame domesticity, the preference for wild flowers and fruits, and the glee in summer storms and elemental…",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
     {
      "name": "Francœur",
      "also": [],
@@ -726,63 +935,26 @@
      "line": "Lochiel continued to chat with Madame Dumais till the latter heard her husband's voice at the barn.",
      "from": 17,
      "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mrs. Jimmie",
-     "also": [],
-     "line": "Mrs. Jim and Mrs. Jimmie By Stephen Conrad , author of \"The Second Mrs. Jim.\"",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Hiram",
-     "also": [],
-     "line": "Merodach, the Assyrian, Tanith, the daughter of the richest merchant of Tyre, Miriam, her Hebrew slave, and the dwarf Hiram, who was the greatest artist of his day, are a quartette of characters hard to surpass in individuality.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Professor Roberts",
-     "also": [],
-     "line": "This interesting and valuable romance is fortunate in having for its translator Professor Roberts, who has caught perfectly the spirit of the original.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mr. Flower",
-     "also": [],
-     "line": "Another striking book by Mr. Flower, whose work is already so well known, both through his long stories and his contributions to Collier's , the Saturday Evening Post , etc.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Captain Ravenshaw",
-     "also": [],
-     "line": "…the roisterer and the rake, the fop and the maid, are all here: foremost among them Captain Ravenshaw himself, soldier of fortune and adventurer, who, after escapades of binding interest, finally wins a way to fame and to matrimony.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Prince Charlie",
-     "also": [],
-     "line": "The career of \"Bonnie Prince Charlie\" was full of romance, intrigue, and adventure; his life was a series of episodes to delight the soul of a reader of fiction, and Mr. Stephens is to be congratulated for his selection of such a promising…",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mr. Bull",
-     "also": [],
-     "line": "Mr. Bull, as usual, fits his pictures to the text as hand to glove, and the ensemble becomes a book as near perfection as it is possible to attain.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Miss MacGowan",
-     "also": [],
-     "line": "A new romance, undoubtedly the best work yet done by Miss MacGowan and Mrs. Cooke.",
-     "from": 17,
-     "from_label": "Chapter XVII"
     }
+   ],
+   "words": 5574,
+   "passages": [
+    "They would say, as I told Archie, that the proud Briton, after having vanquished and ruined the father, had purchased with his gold the poor Canadian girl!",
+    "The refusal of Blanche changed his first intentions and left him more latitude; for he now resolved upon a life of celibacy.",
+    "\"Give the good old fellow, ma'am, his morning glass, it will revive him,\" said Archie."
+   ],
+   "mentions": [
+    "André",
+    "Archie",
+    "Blanche",
+    "Canadian",
+    "Dumais",
+    "Germain",
+    "José",
+    "Jules D'Haberville",
+    "Lochiel",
+    "Madame D'Haberville",
+    "Uncle Raoul"
    ]
   }
  ]

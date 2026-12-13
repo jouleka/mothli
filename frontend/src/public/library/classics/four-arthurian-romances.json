@@ -1,7 +1,7 @@
 {
  "slug": "four-arthurian-romances",
  "rank": 84,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 831,
  "title": "Four Arthurian Romances",
  "author": "de Troyes Chrétien, active 12th century",
@@ -164,6 +164,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 15255,
+   "passages": [
+    "Taking his dwarf and his damsel, they traversed the woods and the plain, going on straight until they came to Cardigan.",
+    "The Count of Treverain came, too, with a hundred of his knights, and Count Godegrain with as many more.",
+    "But he missed Erec, while Erec used him hard; for he knew well the right attack."
    ]
   },
   {
@@ -205,6 +211,20 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 14295,
+   "passages": [
+    "But the Count in this was ill advised when he came with only shield and lance.",
+    "Even the King comes forth from his pavilion, and they met Erec near at band.",
+    "Count Oringle of Limors had found them both, and had caused the corpse to be borne away, and wished himself to espouse the lady; but she refused him."
+   ],
+   "mentions": [
+    "Enide",
+    "Erec",
+    "Gawain",
+    "Kay",
+    "King Arthur",
+    "King Lac"
    ]
   },
   {
@@ -323,6 +343,23 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 10979,
+   "passages": [
+    "In the morning, when it was daylight, Erec, who was on the watch, saw the clear dawn and the sun, and quickly rising, clothed himself.",
+    "The Count, your uncle, was at war, and to him there came to fight for pay knights of many lands.",
+    "When they came to the palace, King Arthur came quickly toward them, and courteously seated Enide beside Erec; for he wished to do her great honour."
+   ],
+   "mentions": [
+    "Count Oringle",
+    "Enide",
+    "Erec",
+    "Gawain",
+    "Guivret",
+    "Kay",
+    "King Arthur",
+    "King Evrain",
+    "King Lac"
    ]
   },
   {
@@ -371,6 +408,20 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 13396,
+   "passages": [
+    "He was so bold and so ambitious that he left Greece and went to England, which was called Britain in those days, in order to win fame and renown.",
+    "He will surely guess the truth, I think, if ever he has had commerce with Love, or has heard of it by word of mouth.",
+    "She turns this thought over in her mind until the Queen returns from the King who had summoned her."
+   ],
+   "mentions": [
+    "Alexander",
+    "Enide",
+    "Erec",
+    "Gawain",
+    "King Arthur",
+    "King Mark"
    ]
   },
   {
@@ -419,6 +470,23 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 13865,
+   "passages": [
+    "The Queen went to greet him, and, without his having confided in her, she had already read his thoughts, and knew what was passing in his mind.",
+    "But youth and thirst for daring deeds made Cligés defy him in combat as he left.",
+    "The other missed his blow, while Cligés struck him with such force that horse and rider went down together in one heap."
+   ],
+   "mentions": [
+    "Alexander",
+    "Death",
+    "Gawain",
+    "King Arthur",
+    "King Mark",
+    "Love",
+    "Nature",
+    "Soredamors",
+    "Tristan"
    ]
   },
   {
@@ -439,6 +507,23 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 13985,
+   "passages": [
+    "But he who gave him this advice to go and dwell in Britain could not have smitten me more effectively.",
+    "As soon as he can, he comes to court; but first, he completely changed his gear, and came dressed in the style of the French.",
+    "So to the court they take their way, where there was such a noise and cry that you could not have heard God's thunder crash."
+   ],
+   "mentions": [
+    "Cligés",
+    "Death",
+    "Fenice",
+    "Gawain",
+    "King Arthur",
+    "Love",
+    "Nature",
+    "Thessala",
+    "Tristan"
    ]
   },
   {
@@ -508,6 +593,31 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 11010,
+   "passages": [
+    "At that very moment John came in, as he was often wont to do, and Cligés spoke to him of what Fenice desired.",
+    "No names are given except that of Cligés himself; the version owes nothing to Chrétien's poem, and seems to rest upon a story which the author may have heard orally.",
+    "But God gave me such comfort that the storm did not continue long, and all the winds died down again."
+   ],
+   "mentions": [
+    "Alexander",
+    "Cligés",
+    "Enide",
+    "Erec",
+    "Fenice",
+    "Gawain",
+    "John",
+    "Kay",
+    "King Arthur",
+    "King Mark",
+    "Love",
+    "Nature",
+    "Prof. Foerster",
+    "Solomon",
+    "Soredamors",
+    "Thessala",
+    "Tristan"
    ]
   },
   {
@@ -542,6 +652,20 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 14652,
+   "passages": [
+    "My lord Yvain heard the cries and the grief that can never be described, for no one could describe it, nor was such ever set down in a book.",
+    "And my lord Yvain's mastery is more complete than could be told or described; for the lady leads him away to the hall, which was full of her knights and men-at-arms.",
+    "And the Lady came forth, dressed in imperial garb a robe of fresh ermine—and upon her head she wore a diadem all ornamented with rubies."
+   ],
+   "mentions": [
+    "Gawain",
+    "John",
+    "Kay",
+    "King Arthur",
+    "Love",
+    "Nature"
    ]
   },
   {
@@ -562,6 +686,44 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 14655,
+   "passages": [
+    "He stayed there until, upon a Tuesday, Count Alier came to the town with his men and knights, who started fires and took plunder.",
+    "When the room was thrown open he got up and heard Mass, and then, because of the promise he had made, he waited until the hour of prime.",
+    "But within this time it came about that my lord of Noire Espine had a struggle with Death, and so fierce was Death's attack that he was forced to die."
+   ],
+   "mentions": [
+    "Count Alier",
+    "Death",
+    "Gawain",
+    "Kay",
+    "King Arthur",
+    "King Urien",
+    "Yvain"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 9835,
+   "passages": [
+    "They heard Mass in a chapel, where it was promptly said for them in honour of the Holy Spirit.",
+    "But when she heard news of the arrival of the maiden and of the Knight with the Lion.",
+    "I, Gawain, who am your nephew, did not recognise this companion of mine, my lord Yvain, until he fortunately, by the will of God, asked me my name."
+   ],
+   "mentions": [
+    "Chrétien",
+    "Gawain",
+    "King Arthur",
+    "King Lot",
+    "Lion",
+    "Love",
+    "Lunete",
+    "Prof. Foerster",
+    "Queen Guinevere",
+    "Yvain"
    ]
   },
   {
@@ -589,6 +751,25 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 12090,
+   "passages": [
+    "This practice of boasting was called indulging in \"gabs\" (=Eng. \"gab\"), a good instance of which will be found in \"Le Voyage de Charlemagne a Jeruslaem\" (ed.",
+    "The damsel came to another window close by, and there my lord Gawain conversed with her privately for a while about something, I know not what.",
+    "As I understand the case, he has on hand a more perilous and grave affair than any ever undertaken by a knight; and may God grant that he succeed in it."
+   ],
+   "mentions": [
+    "Chrétien",
+    "Enide",
+    "Erec",
+    "Gawain",
+    "Kay",
+    "King Arthur",
+    "Love",
+    "M. Johnston",
+    "Queen Guinevere",
+    "Tristan",
+    "Yvain"
    ]
   },
   {
@@ -625,6 +806,20 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 14480,
+   "passages": [
+    "The knight was both courteous and wise to enter the church on foot and make his prayer to God, while the damsel held his horse for him until he returned.",
+    "Meleagant's colour changed with the rage and displeasure he felt; for he knows now that he will be challenged for the Queen; but his character was such that he feared no man, however strong or formidable.",
+    "You will have no cause to fear any one excepting him who brought the Queen here."
+   ],
+   "mentions": [
+    "Gawain",
+    "Kay",
+    "King Arthur",
+    "Love",
+    "Queen Guinevere",
+    "Yvain"
    ]
   },
   {
@@ -645,6 +840,45 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 14416,
+   "passages": [
+    "When the Queen saw the king holding Lancelot by the hand, she rose before the king, but she looked displeased with clouded brow, and she spoke not a word.",
+    "Now Meleagant, as soon as he was dressed and ready, went to the room where the Queen lay.",
+    "The news travelled in this kingdom until it came to a seneschal of the faithless Meleagant may an evil fire burn him!"
+   ],
+   "mentions": [
+    "Death",
+    "Gawain",
+    "John",
+    "Kay",
+    "King Arthur",
+    "King Bademagu",
+    "Lancelot",
+    "Meleagant"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 6803,
+   "passages": [
+    "Then Meleagant left the royal court and journeyed until he found his father, King Bademagu.",
+    "Then the daughter of Bademagu sought and found a strong, stout, sharp pick, which she handed to him.",
+    "Though Chrétien refers to the expression as a current proverb, only two other examples of its use have been found."
+   ],
+   "mentions": [
+    "Alexander",
+    "Chrétien",
+    "Cligés",
+    "Gawain",
+    "Kay",
+    "King Arthur",
+    "King Bademagu",
+    "Lancelot",
+    "Meleagant",
+    "Prof. Foerster"
    ]
   }
  ]

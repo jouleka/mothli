@@ -1,9 +1,9 @@
 {
  "slug": "the-trouble-at-pinelands",
  "rank": 63,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78103,
- "title": "The Trouble at Pinelands : $b A Detective Story",
+ "title": "The Trouble at Pinelands: A Detective Story",
  "author": "Ernest M. Poate",
  "blurb": "The Trouble at Pinelands by Ernest M. Poate is a detective novel written in the early 20th century. Set in a small North Carolina town, it follows elderly bachelor George Uhlman as he keeps watch over Dorothy McGregor, her exacting invalid aunt Mary, and their sleepy nurse in a gloomy, possibly…",
  "genres": [
@@ -86,6 +86,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2877,
+   "passages": [
+    "Only women were left in the old stone mansion; the McGregors called it “Fort House,” because it had something of the grim, forbidding look of an old fort.",
+    "Then I heard a faint stir in the room beyond mine, where Dorothy McGregor slept; the tiniest of frightened sobs.",
+    "She wrote to some learned society about it, and they said it was a Poltergeist, a little, malicious ghost that plays tricks like that."
    ]
   },
   {
@@ -113,6 +119,20 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3668,
+   "passages": [
+    "As I may have said, Fort House stood apart and alone in its grove of pines, and wild quail might well nest in the tangle of scrub oaks behind it.",
+    "Then I, too, heard the creak of her wheel chair, and presently Aunt Mary appeared in the door, riding in the invalid’s chair in which she spent all her waking hours.",
+    "Upon the little hush came the sound of the doorbell, and Dorothy flew to answer it, her face brightening beautifully."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -142,6 +162,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2442,
+   "passages": [
+    "The grounds of Fort House took in an entire block; and in its center one might well have fancied himself in the heart of the wilderness.",
+    "Dorothy, white-faced, stood at one side, wringing her hands; the nurse, Miss Christie, was behind the chair, bathing the old lady’s forehead.",
+    "Aunt Mary opened one eye to shoot a curiously vindictive glance at him, then she groaned aloud and let her head drop limply forward again."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Parker",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Miss Dor’thy",
+    "Uncle George"
    ]
   },
   {
@@ -155,6 +190,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1605,
+   "passages": [
+    "Then Lewis appeared, and I went out with him, my own mind considerably unsettled by doubts.",
+    "“You better just ask him about it; likely Satterfield told him you’d stopped coming.”",
+    "And, when Satterfield had been brought before him, charged with bootlegging, Gaskell had given the countryman thirty days on the roads."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Uncle George"
    ]
   },
   {
@@ -177,6 +226,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2271,
+   "passages": [
+    "Miss Christie, whom I had supposed asleep, as usual, had leaped up from her couch and stood facing me, half crouched.",
+    "The front door opened, and Miss Christie reappeared, rather out of breath, but sleepily calm as ever.",
+    "Then Aunt Mary McGregor came along, wearing roller skates, and explained that she could get around better that way than in the wheel chair, and so she had given the latter to Dorothy."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Miss Dor’thy",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -199,6 +264,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3034,
+   "passages": [
+    "Here I found Lewis and the constable, side by side, staring silently at nothing.",
+    "But there our courthouse stood, alone in the wilderness, and I know of one other similar case in North Carolina.",
+    "“How come?” asked one man of the constable, who stood beside Lewis, still rubbing his chin with unsteady fingers."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Olsen",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -228,6 +310,24 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2407,
+   "passages": [
+    "“I found him!” answered Lewis and the constable, almost together.",
+    "Though they had never met, the sheriff knew Dorothy, as did every one else in town.",
+    "Doctor Burgess looked down his nose, tugging reflectively at his heavy beard."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Miss Dorothy",
+    "Mrs. Gaskell",
+    "Olsen",
+    "Uncle George"
    ]
   },
   {
@@ -241,6 +341,73 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2275,
+   "passages": [
+    "If you saw nothing, heard nothing, not even a fall, it may have been because Gaskell had already fallen.",
+    "He was awfully decent; neither he nor the sheriff believes Lewis knew the fellow was there.",
+    "These had been extracted from the wound, and he gave it as his opinion, as he had to us yesterday, that Gaskell might have been lying there dead before Lewis shot."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Burgess",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Dorothy",
+    "Mr. Redden",
+    "Mr. Wakefield",
+    "Olsen",
+    "Peter McGregor",
+    "Sheriff Redden",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2123,
+   "passages": [
+    "Then the jurymen all nodded, and the foreman rose and turned toward Doctor Burgess.",
+    "“I’m sure you didn’t, Lewis,” the boy went on, emboldened by my nephew’s interest.",
+    "“Don’t be a fool, Lewis,” I said, fairly shaking him in my anxiety."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Burgess",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Olsen",
+    "Peter McGregor",
+    "Sheriff Redden",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1825,
+   "passages": [
+    "Only one vestibule was opened, for this was the through train for Florida, and in summer it rarely left a passenger at Pinelands.",
+    "Luckily Dorothy had not yet heard of the fire at the jail; she had been spared that further alarm.",
+    "Doctor Somers looked from Dorothy to me and back again, with that curious suggestion of a sardonic grin behind his sober face."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Parker",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -254,6 +421,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1373,
+   "passages": [
+    "My nephew’s car still stood in front of the house; we piled in and drove toward Main Street.",
+    "Reluctantly Peter went, after leaving Doctor Somers and me in front of the lockup.",
+    "“Make yourself comfortable, Uhlman,” said he."
+   ],
+   "mentions": [
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -274,6 +454,22 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3231,
+   "passages": [
+    "And always Floyd Somers sat there on the step, long legs curled grotesquely under him, and wrote and wrote.",
+    "It was plain that many in the crowd had found means of circumventing the Eighteenth Amendment.",
+    "“And, sir—and you boys, too,” Somers went on, grinning, “now that we’re all good friends—”"
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -287,6 +483,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2170,
+   "passages": [
+    "Then he turned and opened the jail door with the key Satterfield had given him.",
+    "It was a clear, starlit night, and at my urging Peter left the flivver outside.",
+    "“But it’s all right now; and Somers can prove he couldn’t have killed Gaskell anyhow—that the body was cold before he came out.”"
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Miss Dorothy",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -300,6 +514,67 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2277,
+   "passages": [
+    "That did not aid me in fixing the time, for in North Carolina the cocks crow all night; but now I saw that the east was faintly gray, and I heard the first shrill whistle of an early-rising quail.",
+    "One of the many things I found to admire in Dorothy McGregor was this: that she was always good-natured, even in the morning.",
+    "Doctor Somers came to the rescue with a deft question, and presently Aunt Mary was beaming upon him, discussing her symptoms with infinite relish."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Aunt Mary’ll",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Peter McGregor",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1744,
+   "passages": [
+    "She trotted about the house, busily ordering the fat Rosina here and there, and presently she called us to her aid.",
+    "Aunt Mary always resented the suggestion that any one else was not well; she felt that she had a monopoly of invalidism for the McGregor family.",
+    "“She does carry herself well,” said Peter critically."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Wakefield",
+    "Olsen",
+    "Peter McGregor",
+    "Rufe",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1537,
+   "passages": [
+    "And what can you say, Uhlman, except that you didn’t think of it until I asked you about it?",
+    "Tulliver has a phone; about four o’clock somebody called Satterfield up there, and he went out in a great hurry, saying he’d be back in an hour.",
+    "What’s more, he went out the back door, and Tulliver’s shotgun stood right beside it."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Dorothy",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Olsen",
+    "Peter McGregor",
+    "Rufe",
+    "Uncle George"
    ]
   },
   {
@@ -334,6 +609,25 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2264,
+   "passages": [
+    "And Aunt Mary’s been so upset, getting ready for the house guests, and there’d be that to go through with again.",
+    "Then Somers, shrugging resignedly, opened the big door, which he had locked again after Peter’s exit.",
+    "“Whose jail is this, anyhow?” asked Lewis of me, being very careful, however, to keep his voice down."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Redden",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Rufe",
+    "Sheriff Redden",
+    "Uncle George"
    ]
   },
   {
@@ -361,6 +655,25 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2194,
+   "passages": [
+    "On my final trip I found Somers in the heart of the throng, hail-fellow-well-met with them all, passing rude jests back and forth.",
+    "At last Dorothy concealed her finery under a coat and went out to the flivver, her little nose pink with weeping.",
+    "Poor Dorothy rose, her face deadly white with disgust, and swept into the house."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Duncan",
+    "Peter McGregor",
+    "Rosina",
+    "Sheriff Redden",
+    "Uncle George"
    ]
   },
   {
@@ -374,6 +687,25 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1821,
+   "passages": [
+    "And, when they all left, after Satterfield got back, the gun stood in its place again.",
+    "And it was Minnie who called him up at four in the morning; he let that out to me, talking about the affair.",
+    "He paused, fingering his chin, and looked half humorously, half apprehensively, at the new Mrs. C."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Wakefield",
+    "Mrs. Parker",
+    "Olsen",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -389,6 +721,65 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2342,
+   "passages": [
+    "“Who’s going with you?” asked Dorothy curiously.",
+    "Indeed the old lady seemed much changed of late; the cloud of trouble, which had settled over Fort House had left its mark upon her, also.",
+    "He left the flivver at the curb, climbed the broad steps wearily and entered the big sitting room, where I sat with Dorothy and Peter."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Minnie",
+    "Miss Christie",
+    "Mr. Wakefield",
+    "Mrs. Parker",
+    "Peter McGregor",
+    "Rosina",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1760,
+   "passages": [
+    "Somers accepted my company rather ungraciously, commandeered the field glasses, which Peter had brought back from France, and his army automatic.",
+    "And the last time I saw him, the only time I ever saw him, was on Doctor Gaskell’s front porch, the day before the murder.",
+    "Then I wasn’t sure but the booze would come out that road we took, and they’d find the flivver; in which case, Peter, your pistol might have been useful."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Minnie",
+    "Peter McGregor",
+    "Pinelands",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2203,
+   "passages": [
+    "He rattled off in a cloud of dust and evil-smelling smoke, while Peter and I went into the house.",
+    "Now, Satterfield, we know all about your bootlegging business; where the liquor comes from, who makes it, how it’s brought to Pinelands, and where it goes from here.",
+    "“You seem as much frightened of this man you saw waiting for Gaskell as you do of the leader of your gang,” declared Somers at last."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Dorothy",
+    "Lewis Parker",
+    "Miss Christie",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Pinelands"
    ]
   },
   {
@@ -402,6 +793,19 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3070,
+   "passages": [
+    "“You won’t mind?” she asked again, eyes wistfully fixed upon Doctor Somers.",
+    "After all she’d told me about my kind, gentle father, to marry Roaring Lafe Rutledge!",
+    "The girl’s first name came from his lips unhesitatingly, as if he thought of her thus, and not as Miss Christie."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Floyd Somers",
+    "Miss Christie",
+    "Pinelands",
+    "Uncle George"
    ]
   },
   {
@@ -415,6 +819,22 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1577,
+   "passages": [
+    "It began to snow while I was climbing down toward Asheville, and I was so glad!",
+    "And I got clear away, somehow, and bought a veil to put over my face; then I took the train and came right here to Pinelands; I didn’t know what else to do.",
+    "Satterfield admitted that Doctor Gaskell had found out about their whisky-smuggling business; he said his mysterious chieftain had ordered Gaskell killed for that."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Floyd Somers",
+    "Lafe Rutledge",
+    "Miss Christie",
+    "Pinelands",
+    "Uncle George"
    ]
   },
   {
@@ -428,6 +848,42 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1837,
+   "passages": [
+    "Satterfield won’t testify; he wouldn’t even admit to me that Rutledge was the man whom he saw.",
+    "One would have thought that we had planned Doctor Gaskell’s death, with malice aforethought.",
+    "“Humph!” said Somers calmly, brushing bits of glass from his lap."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Peter McGregor",
+    "Pinelands",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2278,
+   "passages": [
+    "It was Ralph Satterfield, all right, and no doubt he thought we were on our way to Raleigh to see the collector.",
+    "I’ll tell him Satterfield has admitted that he saw Gaskell shot, and that Rutledge did it—and see what happens.",
+    "Dusk came on, and then darkness, and still we rode, Somers scowling uncertainly."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Floyd Somers",
+    "Lafe Rutledge",
+    "Peter McGregor",
+    "Uncle George"
    ]
   },
   {
@@ -455,6 +911,167 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 1235,
+   "passages": [
+    "“Doctor Major, down in the city, said you were the man to see,” replied Somers coolly.",
+    "“W’y, wa’n’t you-all a-wishin’ an’ a-honin’ fer to find Roarin’ Lafe?” he asked.",
+    "We whipped out the pistols, which Rutledge’s contemptuous confidence had left us, and stood with backs to the wall."
+   ],
+   "mentions": [
+    "Lafe Rutledge",
+    "Peter McGregor"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2290,
+   "passages": [
+    "“Well, dog my cats!” exclaimed the man called Hank.",
+    "He did not reply to the government man’s remark, but the fellow called Cal Col laughed jeeringly.",
+    "“I’m talking about the murder of Doctor Gaskell,” said Somers impatiently."
+   ],
+   "mentions": [
+    "Cal",
+    "Doctor Gaskell",
+    "Floyd Somers",
+    "Lafe Rutledge",
+    "Lewis Parker",
+    "Peter McGregor",
+    "Pinelands"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1109,
+   "passages": [
+    "“All we really know, up to date,” said I, “is that Gaskell left his house, and was killed an hour before Lewis came out there.”",
+    "But he might have gone out there at four o’clock; it was quite light, even at that time, and he might have met Gaskell and shot him.",
+    "“I sure do hope you’re right, unk,” said Peter heavily."
+   ],
+   "mentions": [
+    "Doctor Gaskell",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Pinelands"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1783,
+   "passages": [
+    "First, let us assure you, Miss McGregor, that you won’t be annoyed because we came back.",
+    "Perhaps this Poltergeist isn’t as harmless as you said, when I first came down here.",
+    "“Who—who spoiled my wedding dress?” asked Dorothy, a little thrill in her voice."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Miss Christie",
+    "Peter McGregor",
+    "Pinelands",
+    "Rosina",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1864,
+   "passages": [
+    "If I shot Gaskell at all, it was just as I told you: at five o’clock, and by accident.",
+    "After a few minutes we returned to Fort House, Somers holding in the crook of one long arm a dilapidated double-barreled shotgun.",
+    "“Do you think I’d sp-spoil my own wedding dress, even if I was asleep?” asked Dorothy indignantly."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Pinelands",
+    "Rosina",
+    "Rufe",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 2175,
+   "passages": [
+    "I—I feel as sleepy and as stupid as I ever did before I began taking Doctor Somers’ tablets.",
+    "“I’m going to sit up,” said Somers, and Dorothy, somewhat reassured, turned to her bed as we went out.",
+    "And I saw the edge of Anne Christie’s bed in the inner room, and a long braid of blond hair hung over it toward the floor."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Miss Christie",
+    "Peter McGregor"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 3600,
+   "passages": [
+    "Aunt Mary turned at our entry, her thin eyebrows raised, as for a patient rebuke at this disturbance.",
+    "So as soon as I heard of the Poltergeist, I began to look for an hysterical, and that led straight to Aunt Mary; she had all the earmarks.",
+    "The idea never entered my head until ‘Roaring Lafe’ Rutledge told us about the ‘ha’nt’ he saw."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Doctor Parker",
+    "Dorothy",
+    "Floyd Somers",
+    "Lewis Parker",
+    "Mr. Wakefield",
+    "Peter McGregor",
+    "Uncle George"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 1626,
+   "passages": [
+    "Somers and I went to the State solicitor, Toby Vanbrugh, with our tale, and he marked Lewis Parker’s indictment, “ nolle pros ,” with a very bad grace.",
+    "That was Doctor Somers’ brusque voice; it sounded rather less than pleased.",
+    "He died in prison of some heart condition, brought on, Doctor Somers says, by excessive drinking."
+   ],
+   "mentions": [
+    "Aunt Mary",
+    "Doctor Gaskell",
+    "Dorothy",
+    "Floyd Somers",
+    "Lafe Rutledge",
+    "Lewis Parker",
+    "Miss Christie",
+    "Peter McGregor",
+    "Pinelands",
+    "Rosina"
    ]
   }
  ]

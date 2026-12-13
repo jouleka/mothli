@@ -1,7 +1,7 @@
 {
  "slug": "the-marvellous-land-of-snergs",
  "rank": 57,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78120,
  "title": "The Marvellous Land of Snergs",
  "author": "E. A. Wyke-Smith",
@@ -120,6 +120,12 @@
      "from": 1,
      "from_label": "Part I"
     }
+   ],
+   "words": 14406,
+   "passages": [
+    "At length Miss Watkyns decided that only those who showed perfect behaviour for a month could have one, and that limited the number right enough.",
+    "“Oh, Joe,” she said in the low voice of pity, “are you very beastly lonely up there?”",
+    "“And what,” he asked at length, turning to Joe, “will Miss Watkyns (on whom be peace) think of these thy wanderings?”"
    ]
   },
   {
@@ -217,6 +223,22 @@
      "from": 2,
      "from_label": "Part II"
     }
+   ],
+   "words": 20181,
+   "passages": [
+    "The King next went over to see Vanderdecken and had a long conference with him, and then returned across the forest with his retinue.",
+    "“There!” said Golithos proudly, resting on his hay-fork, “There’s a bed for you!”",
+    "Suddenly, on the completion of a series of backward somersaults, I found myself face to face with the King himself."
+   ],
+   "mentions": [
+    "Gorbo",
+    "Master Joe",
+    "Miss Gribblestone",
+    "Miss Scadging",
+    "Miss Watkyns",
+    "Norah",
+    "Snerg",
+    "Sylvia"
    ]
   },
   {
@@ -279,6 +301,28 @@
      "from": 3,
      "from_label": "Part III"
     }
+   ],
+   "words": 20553,
+   "passages": [
+    "But Vanderdecken asked him to step out on the ground what he thought would be about the distance across, and when this was done he nodded in a satisfied way.",
+    "It reminded the children of a picture of a mediæval town on a coloured calendar that Miss Scadging had brought from London last year.",
+    "“You were clever to get them, the way you did,” said Golithos, to put her in a good humour."
+   ],
+   "mentions": [
+    "Baldry",
+    "Golithos",
+    "Gorbo",
+    "King Kul",
+    "King Merse",
+    "Master Joe",
+    "Miss Scadging",
+    "Miss Watkyns",
+    "Mother Meldrum",
+    "Sir Percival",
+    "Snerg",
+    "Sylvia",
+    "Tiger",
+    "Vanderdecken"
    ]
   }
  ]

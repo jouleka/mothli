@@ -1,7 +1,7 @@
 {
  "slug": "candide",
  "rank": 123,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 19942,
  "title": "Candide",
  "author": "Voltaire",
@@ -47,6 +47,11 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 550,
+   "passages": [
+    "This Issachar was the most choleric Hebrew that had ever been seen in Israel since the Captivity in Babylon.",
+    "He entered, and saw the whipped Candide, sword in hand, a dead man upon the floor, Cunegonde aghast, and the old woman giving counsel."
    ]
   },
   {
@@ -67,6 +72,14 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 659,
+   "passages": [
+    "\"Who was it that robbed me of my money and jewels?\" said Cunegonde, all bathed in tears.",
+    "Candide, Cunegonde, and the old woman, having passed through Lucena, Chillas, and Lebrixa, arrived at length at Cadiz."
+   ],
+   "mentions": [
+    "Cunegonde"
    ]
   },
   {
@@ -80,6 +93,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1155,
+   "passages": [
+    "We embarked on board a galley of the country which was gilded like the great altar of St. Peter's at Rome.",
+    "My mother was still very handsome; our maids of honour, and even our waiting women, had more charms than are to be found in all Africa.",
+    "At length I saw all our Italian women, and my mother herself, torn, mangled, massacred, by the monsters who disputed over them."
    ]
   },
   {
@@ -100,6 +119,17 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1311,
+   "passages": [
+    "Scarcely was I sold, than the plague which had made the tour of Africa, Asia, and Europe, broke out with great malignancy in Algiers.",
+    "The twenty Janissaries had sworn they would never surrender.",
+    "The Iman applied the same balsam to us, as he does to children after circumcision; and we all nearly died."
+   ],
+   "mentions": [
+    "Cunegonde",
+    "Miss Cunegonde",
+    "Palestrina"
    ]
   },
   {
@@ -120,6 +150,16 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 767,
+   "passages": [
+    "The beautiful Cunegonde having heard the old woman's history, paid her all the civilities due to a person of her rank and merit.",
+    "The Friar wanted to sell some of the diamonds to a jeweller; the jeweller knew them to be the Grand Inquisitor's."
+   ],
+   "mentions": [
+    "Cunegonde",
+    "Grey Friar",
+    "Miss Cunegonde"
    ]
   },
   {
@@ -163,6 +203,16 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1147,
+   "passages": [
+    "Candide had brought such a valet with him from Cadiz, as one often meets with on the coasts of Spain and in the American colonies.",
+    "As soon as they reached the first barrier, Cacambo told the advanced guard that a captain wanted to speak with my lord the Commandant.",
+    "The Commandant sent away the negro slaves and the Paraguayans, who served them with liquors in goblets of rock-crystal."
+   ],
+   "mentions": [
+    "Cunegonde",
+    "Governor"
    ]
   },
   {
@@ -197,6 +247,17 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 720,
+   "passages": [
+    "A Jesuit sprinkled us with some holy water; it was horribly salt; a few drops of it fell into my eyes; the father perceived that my eyelids stirred a little; he put his hand upon my heart and felt it beat.",
+    "The Baron could not refrain from embracing Candide; he called him his brother, his saviour."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Jesuit"
    ]
   },
   {
@@ -210,6 +271,37 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1236,
+   "passages": [
+    "He took up his double-barrelled Spanish fusil, let it off, and killed the two monkeys.",
+    "My dear Cacambo, I have rescued those two poor creatures from a most perilous situation.",
+    "The Oreillons found this speech very reasonable."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Jesuit",
+    "Master Pangloss",
+    "Miss Cunegonde"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 1179,
+   "passages": [
+    "It was not easy to get to Cayenne; they knew vaguely in which direction to go, but rivers, precipices, robbers, savages, obstructed them all the way.",
+    "The schoolmaster, smiling, flung them upon the ground; then, looking at Candide with a good deal of surprise, went about his business.",
+    "Cacambo went up to the door and heard they were talking Peruvian; it was his mother tongue, for it is well known that Cacambo was born in Tucuman, in a village where no other language was spoken."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Master Pangloss",
+    "Oreillons"
    ]
   },
   {
@@ -223,6 +315,18 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1868,
+   "passages": [
+    "\"Do you worship but one God?\" said Cacambo, who still acted as interpreter in representing Candide's doubts.",
+    "Candide and Cacambo got into the coach, the six sheep flew, and in less than four hours they reached the King's palace situated at the extremity of the capital.",
+    "The mathematicians took their leave after conveying them to a place of safety, and Candide had no other desire, no other aim, than to present his sheep to Miss Cunegonde."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Miss Cunegonde"
    ]
   },
   {
@@ -250,6 +354,18 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1727,
+   "passages": [
+    "\"I am waiting for my master, Mynheer Vanderdendur, the famous merchant,\" answered the negro.",
+    "Candide, who had his heart upon his lips, told the Spaniard all his adventures, and avowed that he intended to elope with Miss Cunegonde.",
+    "He had just been deprived of a small employment, on which he subsisted; and he was persecuted by the preachers of Surinam, who took him for a Socinian."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Miss Cunegonde"
    ]
   },
   {
@@ -265,6 +381,32 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 831,
+   "passages": [
+    "The wind brought both so near to the French vessel that our travellers had the pleasure of seeing the fight at their ease.",
+    "The French captain soon saw that the captain of the victorious vessel was a Spaniard, and that the other was a Dutch pirate, and the very same one who had robbed Candide."
+   ],
+   "mentions": [
+    "Cunegonde",
+    "Miss Cunegonde",
+    "Surinam"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 546,
+   "passages": [
+    "\"Were you ever in France, Mr. Martin?\" said Candide.",
+    "\"Oh!\" said Candide, \"there is a vast deal of difference, for free will——\" And reasoning thus they arrived at Bordeaux."
+   ],
+   "mentions": [
+    "Cunegonde",
+    "Miss Cunegonde",
+    "Mr. Martin",
+    "Oreillons"
    ]
   },
   {
@@ -308,6 +450,34 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3447,
+   "passages": [
+    "This general eagerness at length gave him, too, a desire to see this capital; and it was not so very great a détour from the road to Venice.",
+    "The Perigordian Abbé, Candide and Martin entered; no one rose, no one saluted them, no one looked at them; all were profoundly occupied with their cards.",
+    "Divided between those two passions, he took his gold and his diamonds and hurried away, with Martin, to the hotel where Miss Cunegonde was lodged."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Miss Cunegonde",
+    "Mr. Martin"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 446,
+   "passages": [
+    "He gave battle to a French Admiral; and it has been proved that he was not near enough to him."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Mr. Martin",
+    "Surinam"
    ]
   },
   {
@@ -349,6 +519,20 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1624,
+   "passages": [
+    "Upon their arrival at Venice, Candide went to search for Cacambo at every inn and coffee-house, and among all the ladies of pleasure, but to no purpose.",
+    "\"Alas! it was I, sir, indeed,\" answered Paquette.",
+    "Candide gave two thousand piastres to Paquette, and one thousand to Friar Giroflée."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Grey Friar",
+    "Mr. Martin",
+    "Perigordian Abbé",
+    "Surinam"
    ]
   },
   {
@@ -383,6 +567,19 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1812,
+   "passages": [
+    "Candide and Martin went in a gondola on the Brenta, and arrived at the palace of the noble Signor Pococurante.",
+    "\"It is not mine,\" answered Pococurante coolly.",
+    "Candide, observing a Milton, asked whether he did not look upon this author as a great man."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Friar Giroflée",
+    "Mr. Martin",
+    "Paquette"
    ]
   },
   {
@@ -403,6 +600,17 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 1122,
+   "passages": [
+    "Nothing but the sight of Cunegonde could have astonished and delighted him more.",
+    "Candide and Martin did not doubt that this was a masquerade of the Carnival.",
+    "Each of them gave twenty sequins to King Theodore to buy him clothes and linen; and Candide made him a present of a diamond worth two thousand sequins."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Mr. Martin"
    ]
   },
   {
@@ -423,6 +631,23 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1257,
+   "passages": [
+    "They both embarked after having made their obeisance to his miserable Highness.",
+    "In a few days they reached the Bosphorus, and Candide began by paying a very high ransom for Cacambo.",
+    "Candide sent directly for two Jews and sold them some more diamonds, and then they all set out together in another galley to deliver Cunegonde from slavery."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Governor",
+    "Jesuit",
+    "Jews",
+    "King Charles Edward",
+    "Master Pangloss",
+    "Miss Cunegonde",
+    "Mr. Martin"
    ]
   },
   {
@@ -457,6 +682,26 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 947,
+   "passages": [
+    "But I should be glad to know how my sister came to be scullion to a Transylvanian prince who has taken shelter among the Turks.",
+    "When they came to themselves a little, I heard the wife say to her husband: 'My dear, how could you take it into your head to dissect a heretic?",
+    "One day I took it into my head to step into a mosque, where I saw an old Iman and a very pretty young devotee who was saying her paternosters."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 373,
+   "passages": [
+    "The first objects which met their sight were Cunegonde and the old woman hanging towels out to dry."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Mr. Martin"
    ]
   },
   {
@@ -505,6 +750,22 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1553,
+   "passages": [
+    "Cacambo, who worked in the garden, and took vegetables for sale to Constantinople, was fatigued with hard work, and cursed his destiny.",
+    "In the neighbourhood there lived a very famous Dervish who was esteemed the best philosopher in all Turkey, and they went to consult him.",
+    "Pangloss, Candide, and Martin, returning to the little farm, saw a good old man taking the fresh air at his door under an orange bower."
+   ],
+   "mentions": [
+    "Cacambo",
+    "Cunegonde",
+    "Friar Giroflée",
+    "Jesuit",
+    "Jews",
+    "Miss Cunegonde",
+    "Mr. Martin",
+    "Paquette"
    ]
   }
  ]

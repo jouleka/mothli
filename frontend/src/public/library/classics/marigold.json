@@ -1,9 +1,9 @@
 {
  "slug": "marigold",
  "rank": 308,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76409,
- "title": "Marigold : $b A Story",
+ "title": "Marigold: A Story",
  "author": "Edith Allonby",
  "blurb": "\"Marigold : A story by Edith Allonby\" by Edith Allonby is a fantastical allegorical novel written in the early 20th century. Set in Lucifram—a contrarian shadow-world near Hell—the tale blends satire of religion and power with a fairy-tale sensibility.",
  "genres": [
@@ -34,6 +34,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 910,
+   "passages": [
+    "The Princess of Ellel looked out of a window, and plucked some cherries off a tree and ate them with the appetite of youth.",
+    "“What did they teach you at that big Board-School you say you one time went to?”"
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter II",
    "people": [
@@ -51,6 +61,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1350,
+   "passages": [
+    "“There are no mice in the cottage, Princess, and cockroach powder has been laid night and morning for the last month in preparation for your coming.”",
+    "Then a pause followed, and at last the smaller door was again flung open, and this time the High Priest came out, followed by those personally attached to him.",
+    "Thus adjured, Alphonso stood and looked at her—the hard, disappointed eyes into the enigmatical eyes of youth."
    ]
   },
   {
@@ -64,6 +80,15 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 986,
+   "passages": [
+    "She threw herself in the easy-chair that Alice had enjoyed so lately, and sighed and laughed in a breath.",
+    "“I was born to feel, and I pray God the Serpent, that as soon as I cease to feel I may die.”",
+    "“Then I hope the great High Priest, through the Holy Serpent, will teach you differently.”"
+   ],
+   "mentions": [
+    "Chaplain"
    ]
   },
   {
@@ -77,6 +102,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1441,
+   "passages": [
+    "After breakfast both she and Alice put on plain jackets and hats and went into the shady, silent grounds of the Temple.",
+    "They were scarcely a hundred yards from where they lived, and Alice, well accustomed to the city, soon led her there.",
+    "“Let him laugh,” answered Alice sturdily, now that the eyes had gone recovering somewhat her customary sturdiness."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -90,6 +124,32 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2159,
+   "passages": [
+    "Thus the first course passed, untouched by Marigold, who every moment began to feel greater distaste and in an utterly false position.",
+    "“There is a little girl I met last night,” said the High Priest in a lower voice to his companion, presuming that Marigold, being poor, could not understand.",
+    "And here Alphonso looked at her, and his face took on the hard look that was habitual to it, and with much excuse."
+   ],
+   "mentions": [
+    "Marigold"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 961,
+   "passages": [
+    "And Alice appeared at the head of the narrow stairway and came accordingly.",
+    "“Then you have promised to reform?” said Alice, much sat on, and but imperfectly understanding.",
+    "And Alice looked as self-consciously proud as if she had been paid the greatest compliment."
+   ],
+   "mentions": [
+    "Alice",
+    "Chaplain",
+    "High Priest",
+    "Marigold"
    ]
   },
   {
@@ -103,6 +163,16 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1545,
+   "passages": [
+    "That night it was as usual near to midnight when the High Priest finished his daily routine of work.",
+    "Yet he attended the Temple regularly, and gave large donations often privately.",
+    "But then Marble House is cursed, you know."
+   ],
+   "mentions": [
+    "High Priest",
+    "Mr Barringcourt"
    ]
   },
   {
@@ -116,6 +186,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2289,
+   "passages": [
+    "“In the dark, sounds like that are more distressing,” said Alice sympathetically.",
+    "“I’m not very fond of quacks,” said Marigold seriously.",
+    "It was Monday morning he told me of it all, and I felt that I was getting better."
+   ],
+   "mentions": [
+    "Alice",
+    "High Priest",
+    "Marigold"
    ]
   },
   {
@@ -129,6 +210,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "Now St Armand knew this, so half-past seven saw him wandering through the cloisters.",
+    "And the other was that of Barringcourt, and there came the rub.",
+    "“If you mean I have given my life to the Serpent, you are right; but I have not felt the fleshly sacrifice such a great strain upon me.”"
+   ],
+   "mentions": [
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt"
    ]
   },
   {
@@ -149,6 +242,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2068,
+   "passages": [
+    "And suddenly Marigold felt something drop into her hair, but was too tactful to look up, and a tear gathered in her own eyes.",
+    "“And he says you’re Dr Quack, and I’ve christened him Patches, to make us a trio,” and she looked up at him roguishly, innocence and fun shining in her eyes.",
+    "“You like her, don’t you, Dr Quack?” he asked again, this time sitting up and looking at him intently."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt"
    ]
   },
   {
@@ -162,6 +268,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2242,
+   "passages": [
+    "St Armand also went, and walked through the city first, entering the Temple just as the service was beginning.",
+    "It was opened by Alice, peering out into the darkness, not recognising who it was who stood there.",
+    "“I wanted to come to the Palace to see what it was like, and they said you couldn’t come unless you were poor and had a lot of children, so I made the tale up to get there—and—and—and I got.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Armand",
+    "Chaplain",
+    "Dr Quack",
+    "High Priest",
+    "Marigold"
    ]
   },
   {
@@ -175,6 +295,79 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 920,
+   "passages": [
+    "“I hear you walked home from the Temple,” St Armand remarked lightly.",
+    "St Armand asked the question thoughtfully, as if taking it quite for granted he must see her soon.",
+    "And then they blame a woman—her beauty or her fascination—and God, the Afterthought, stands silent."
+   ],
+   "mentions": [
+    "Armand",
+    "Father Confessor",
+    "High Priest"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2126,
+   "passages": [
+    "Marigold was not interested in this, so she turned to the High Priest, and smiled a little more sweetly, and certainly a little more shyly, than at St Armand.",
+    "And St Armand sketched them as they stood there, so oblivious were they of his presence—sketched them, laughing the while.",
+    "And next she heard Mr Barringcourt’s voice speaking easily and unconcernedly to the High Priest, and therein to her came the greater punishment."
+   ],
+   "mentions": [
+    "Alice",
+    "Alphonso",
+    "Armand",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Miss Rags",
+    "Mr Barringcourt",
+    "Patches",
+    "Tim"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1786,
+   "passages": [
+    "“Don’t, Alice; he takes everybody from me—and now I believe he’s even taking you,” and she pushed her chair back and went and stood over by the fireplace.",
+    "But it was some time before Marigold came down again—for every struggling passion, good and evil, seemed let loose in her.",
+    "“I expect it will all depend on him,” said Patches."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Miss Rags",
+    "Mr Barringcourt",
+    "Patches"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1116,
+   "passages": [
+    "“Your dream was true enough, Alphonso,” said he presently.",
+    "He laughed so long and so genuinely, that the High Priest began to feel uncomfortable, and thought over what he had said once more, but could find no fault with it.",
+    "She is mine, since I looked into her eyes in the Temple close this morning."
+   ],
+   "mentions": [
+    "Alice",
+    "Alphonso",
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt"
    ]
   },
   {
@@ -188,6 +381,21 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1914,
+   "passages": [
+    "Next morning, Marigold, in the patchwork gown and a pretty muslin apron, went in very early to take Patches his breakfast.",
+    "“They called him the Son of the Serpent, and some people said he came from Hell.”",
+    "Yet, when he went away, he seemed more cold and distant than ever, so Marigold thought, though to Patches he was just the same."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Miss Rags",
+    "Mr Barringcourt",
+    "Patches"
    ]
   },
   {
@@ -201,6 +409,188 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "This little boy was sent by Heaven to take her mind off the High Priest and her infatuation.",
+    "So Marigold passed through the first great fire—the first passion of unrequited love—and came out partly purified.",
+    "But all that day he fretted, and twice Marigold found him with big tears in his eyes."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Miss Rags",
+    "Mr Barringcourt",
+    "Patches"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1762,
+   "passages": [
+    "So did Marigold pass through the second fire, and came out partly purified.",
+    "It was that dangerous light that brought no fear to Marigold, only a throbbing pleasure, seeing that she loved him.",
+    "And then at last a little smile lit up the wan face, and he turned, with the last faint yearning of a child’s love, towards the Master."
+   ],
+   "mentions": [
+    "Alice",
+    "Marigold",
+    "Patches",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 598,
+   "passages": [
+    "But Marigold shivered, and then looked towards the bed, and Alice thought she would have fainted again.",
+    "When Alice returned, nearly an hour later, she found her mistress exhausted, yet feverish and restless, with flushed cheeks and burning eyes."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "Marigold",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1687,
+   "passages": [
+    "But as Alice went up the many steps towards the gloomy entrance, she felt unaccountably somewhat less assured.",
+    "Then again the door to the west wing opened, and out came Mr Barringcourt, followed by the servant.",
+    "And Marigold heard her get out of the conveyance and sob loudly as she entered the house, where a neighbour was now awaiting."
+   ],
+   "mentions": [
+    "Alice",
+    "Armand",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1650,
+   "passages": [
+    "When Alice left him she hurried home, conscious of being much later than she had any excuse for being.",
+    "“Will you be ordering a wreath for Timothy?” asked Alice later, as she ate the tea that Marigold could scarcely touch.",
+    "And that night, when everything was silent, St Armand took his usual midnight stroll, calling upon his neighbours."
+   ],
+   "mentions": [
+    "Alice",
+    "Alphonso",
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Patches",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1513,
+   "passages": [
+    "So the next day Marigold and Alice returned to the Palace in the suburbs, which had been rented from a Duke whose pockets were always empty.",
+    "So she wrote a plain letter to the address that he had given her—the High Priest’s Palace—and asked for his advice.",
+    "“I don’t think I do,” said Marigold sweetly and earnestly, shaking her lily head, as if these baser passions were rather big enigmas to her."
+   ],
+   "mentions": [
+    "Alice",
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1549,
+   "passages": [
+    "The next day being Sunday, Marigold went to the Temple for the morning service.",
+    "“You do not know Mr Barringcourt,” said he, keeping all the maliciousness out of his voice, and speaking only with politeness.",
+    "So they went back to Marble House together—these two so friendly on all points but one."
+   ],
+   "mentions": [
+    "Alice",
+    "Alphonso",
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2657,
+   "passages": [
+    "“It is ages and ages since I saw a clergyman except in Church.”",
+    "Again he had no words, but Marigold knew that she was not distasteful to him.",
+    "And somehow in the glance the Master gave to Marigold he detected something the jealous lover, though a slave, might take amiss."
+   ],
+   "mentions": [
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1671,
+   "passages": [
+    "Early next morning the Princess went out to gather roses for a table decoration, and Mr Barringcourt paid an unusually early and very unexpected call.",
+    "But he was nowhere, neither near nor far, and Marigold’s face was white with disappointment, and grey with the long strain.",
+    "And then life went on evenly again, though Marigold passed over the rough stones bare-foot."
+   ],
+   "mentions": [
+    "Alice",
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1276,
+   "passages": [
+    "Thus also he found Marigold, sitting alone upon a couch drawn near to a window, leaning against the cushions.",
+    "“I got mine through little Patches,” she answered softly.",
+    "And suddenly Marigold drew herself out of his arms, and stood up laughing."
+   ],
+   "mentions": [
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches",
+    "Timothy"
    ]
   },
   {
@@ -214,130 +604,79 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2756,
+   "passages": [
+    "St Armand said nothing about Marigold’s approaching visit, for, like all immortals, he had great faith in the unexpected.",
+    "And, as she did so, she looked up sideways at the Master, her vivid eyes gleaming.",
+    "She crawled along through grounds and park, till she came to the Temple close—then towards a side door used only by those in authority, and thus into the Temple."
+   ],
+   "mentions": [
+    "Armand",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1612,
+   "passages": [
+    "It was thus that two hours later the Master found her, the moonbeams streaming down upon the golden Serpent, and thus directly down upon the golden hair.",
+    "And the Master looked at her with tolerant good-nature; for, when the mask was laid aside, he had sympathy and kindness too.",
+    "And she rested her forehead on her hands, whilst Alice removed the tray and began to prepare for dressing."
+   ],
+   "mentions": [
+    "Alice",
+    "Dr Quack",
+    "Marigold",
+    "Mr Barringcourt",
+    "Timothy"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2271,
+   "passages": [
+    "The old feeling returned of familiarity with her surroundings, and Mr Barringcourt, all anxiety banished from his face, seemed to bring back still more remembrances.",
+    "Had I met you as the Lady of Ellel, I should have been prepared for you, and all would have been smooth sailing from the first.",
+    "“Oh yes,” said Marigold rather shyly, and moving back a step or two, “you’ve kissed me many times.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Armand",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches"
    ]
   },
   {
    "chapter": 30,
    "label": "Chapter XXX",
-   "people": [
-    {
-     "name": "Mr Turner",
-     "also": [
-      "Mr. Reginald Turner"
-     ],
-     "line": "Mr Turner has here something to say, and says it well.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Ranger-Gull",
-     "also": [],
-     "line": "Standard. —“Mr. Ranger-Gull is very clever.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Dr. Butler",
-     "also": [
-      "Butler"
-     ],
-     "line": "By Dr. Butler .",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Lady Sothern",
-     "also": [],
-     "line": "Lady Sothern is an artistically drawn character, full of life and force.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr Thorne",
-     "also": [],
-     "line": "Mr Thorne is always reverent, and is touched with the dignity of the amazing scenes which he has invented....",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Edgar Saltus",
-     "also": [
-      "Mr. Saltus"
-     ],
-     "line": "The Queen. —“Mr. Edgar Saltus, the famous New York novelist, has never received his due in this country; Qua style there are few writers who are his equals; he is so well read, so witty, so absolutely free from verbiage.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Miss Bayliss",
-     "also": [],
-     "line": "The toils into which this deceit led him, and his ultimate confession, are extremely well told by Miss Bayliss, who has contrived a most ingenious tale with these somewhat slight materials.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Dickens",
-     "also": [],
-     "line": "Liverpool Daily Courier. —“Might have been penned by Dickens himself.”",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Craven",
-     "also": [],
-     "line": "Those who care for the Yorkshire people will find much to interest and delight them, and all to whom simplicity, naturalness, and shrewdness of character appeal will find pleasure in Mr. Craven’s Idylls.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Scott",
-     "also": [],
-     "line": "Lloyds’ Weekly. —“Mr. Scott in this story has quite caught the vein of old-fashioned romance.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Incoul",
-     "also": [],
-     "line": "Mr. Incoul’s Misadventure.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Lord Lansdowne",
-     "also": [],
-     "line": "…as well as the individuals connected with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of…",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Lord Stanhope",
-     "also": [],
-     "line": "…individuals connected with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of the great…",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Lady Hayter",
-     "also": [],
-     "line": "…with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of the great newspapers, London and…",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Lady Windermere",
-     "also": [],
-     "line": "‘The Pomps of Satan,’ his new work, is not a novel, but a volume of essays bursting with point, as clever as ‘Lady Windermere’s Fan.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Nott",
-     "also": [],
-     "line": "Lloyds. —“Mr. Nott has a fantastic and, now and again, a very weird imagination, which he expresses in excellent verse.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    }
+   "people": [],
+   "words": 1627,
+   "passages": [
+    "That afternoon the great High Priest had taken worse, and, as the evening set in, all knew certainly that he had little time to live.",
+    "But St Armand, curiously callous, after glancing once round at him, went abruptly from the room.",
+    "That done, the Master left the High Priest’s Palace, and took the direct path to where he had fixed to meet Marigold."
+   ],
+   "mentions": [
+    "Alice",
+    "Alphonso",
+    "Armand",
+    "Dr Quack",
+    "High Priest",
+    "Marigold",
+    "Mr Barringcourt",
+    "Patches"
    ]
   }
  ]

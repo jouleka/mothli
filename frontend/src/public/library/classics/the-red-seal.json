@@ -1,7 +1,7 @@
 {
  "slug": "the-red-seal",
  "rank": 180,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1747,
  "title": "The Red Seal",
  "author": "Natalie Sumner Lincoln",
@@ -123,6 +123,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2124,
+   "passages": [
+    "“You may retire, sir,” and, as Clymer turned to vacate the witness box, he addressed the presiding judge.",
+    "At a sign from the lawyer, he left the witness stand, and Rochester addressed the Judge.",
+    "Looking up his eyes met Clymer's, and the latter came swiftly into the cage, followed by Rochester, and the deputy marshal slammed the door shut behind them."
    ]
   },
   {
@@ -161,6 +167,20 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1709,
+   "passages": [
+    "Benjamin Clymer, who had been gazing alternately at the dead man and vaguely about the room, looked startled at the abrupt question.",
+    "“The Misses McIntyre,” answered the deputy marshal, to whom the question was addressed.",
+    "“I knew he had heart trouble, but—” She stepped toward Turnbull and her voice quivered with feeling."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Miss McIntyre",
+    "Officer O'Ryan",
+    "Philip Rochester"
    ]
   },
   {
@@ -190,6 +210,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2126,
+   "passages": [
+    "As she turned to go back to her chair Dr. Stone was ushered into the library by the footman.",
+    "Mrs. Brewster's pretty color faded and the glance she turned on her cousin was sharp.",
+    "“I thought it was clearly established that Jimmie died from angina pectoris?”"
+   ],
+   "mentions": [
+    "Barbara",
+    "Dr. Stone",
+    "Helen",
+    "Mr. Turnbull",
+    "Philip Rochester"
    ]
   },
   {
@@ -217,6 +250,25 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3559,
+   "passages": [
+    "“Mr. Rochester left this for you, Mr. Kent, before his departure last night.”",
+    "So buried was Kent in his thoughts that he never heard Sylvester's knock, and it was not until the clerk stood at his elbow that he awoke from his absorption.",
+    "“My advice to you is to wait until you hear the result of the post-mortem from Coroner Penfield,” he said gravely."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Colonel Charles McIntyre",
+    "Dr. Penfield",
+    "Helen",
+    "Judge Hildebrand",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Officer O'Ryan",
+    "Philip Rochester"
    ]
   },
   {
@@ -244,6 +296,25 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2844,
+   "passages": [
+    "Startled as he was, Kent retained enough presence of mind to grasp the hand tightly; the next second a man hurled himself upon him and he gave back.",
+    "“Good night,” called Kent, and he accompanied Ferguson as far as the bathroom door, then returned to his inspection of Rochester's table.",
+    "“I saw Mr. Clymer, president of Turnbull's bank this afternoon, and he paid a fine tribute to his dead cashier.”"
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Penfield",
+    "Dr. Stone",
+    "Ferguson",
+    "Helen",
+    "Miss Helen McIntyre",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Philip Rochester"
    ]
   },
   {
@@ -278,6 +349,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3004,
+   "passages": [
+    "“Do you mean to say, Helen, that you decline to go to the supper to-night on account of the death of Jimmie 'Turnbull?” he asked.",
+    "Barbara, who had left the library through one of its seven doors, had failed to see Mrs. Brewster by the slightest margin; she was intent only on being with Helen.",
+    "Abruptly he turned to Clymer, whose prominent position in the financial world made him a familiar figure to all Washingtonians."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Helen",
+    "Miss McIntyre",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester",
+    "Washington"
    ]
   },
   {
@@ -305,6 +393,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2889,
+   "passages": [
+    "Convinced that they were really alone, she took from her leather hand-bag a white envelope and handed it to Kent.",
+    "“Babs told you that I suspected Jimmie did not die from angina pectoris—” She spoke with an effort.",
+    "“Did you search Turnbull's apartment last night as you spoke of doing?” asked McIntyre."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Penfield",
+    "Ferguson",
+    "Helen",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Parker",
+    "Philip Rochester"
    ]
   },
   {
@@ -332,6 +438,28 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3106,
+   "passages": [
+    "“Where were you on Tuesday morning at about five o'clock?” asked Penfield, first consulting some memoranda on his desk.",
+    "At its end he threw down his pencil and spoke briefly to the deputy coroner, who had been busily engaged in taking notes of the inquest, and then he turned to Helen.",
+    "“I have no further questions, Miss McIntyre,” he said, and turned to the morgue master."
+   ],
+   "mentions": [
+    "Barbara",
+    "Colonel Charles McIntyre",
+    "Dr. Penfield",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Miss Barbara",
+    "Miss Helen McIntyre",
+    "Miss McIntyre",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Officer O'Ryan",
+    "Philip Rochester",
+    "Washington"
    ]
   },
   {
@@ -359,6 +487,55 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3442,
+   "passages": [
+    "“Mr. Turnbull called twice, after a long time in the drawing room, he went away taking the police dogs with him, and later called to bring them back.”",
+    "“I have been a resident of Washington for about five years,” he said in answer to the coroner's question.",
+    "“Did the prisoner show any symptoms of illness before his heart attack?” asked Penfield."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Mayo",
+    "Dr. McLane",
+    "Dr. Penfield",
+    "Dr. Stone",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Miss Barbara",
+    "Miss McIntyre",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester",
+    "Thomas",
+    "Washington"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2615,
+   "passages": [
+    "“Until they fell in love with the same girl,” answered Ferguson succinctly, taking possession of the only other chair the porch boasted.",
+    "“I size it up this way,” he began with a resentful glance at Kent who had dropped back in his chair again.",
+    "“I thought it just possible I might find some paper which would give me a clew to Rochester's hiding place, so I went through the safe.”"
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Ferguson",
+    "Helen",
+    "Miss Helen McIntyre",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester",
+    "Sylvester",
+    "Washington"
    ]
   },
   {
@@ -372,6 +549,47 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2187,
+   "passages": [
+    "Kent gave up further pursuit of the detective, he could find him later at Headquarters.",
+    "“Neither did the envelope,” retorted Kent, and as his companions looked at him, he added.",
+    "“You haven't answered my question as to who stood nearest the porch table, Ferguson.”"
+   ],
+   "mentions": [
+    "Babs",
+    "Barbara",
+    "Benjamin Clymer",
+    "Ferguson",
+    "Helen",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2081,
+   "passages": [
+    "“Went to bed early,” answered Barbara with brevity.",
+    "“Early this morning, miss; and he so upset Thomas, miss, that he gave notice.”",
+    "“Either go to Atlantic City with us, Helen, or resume your normal, everyday life,” he said shortly."
+   ],
+   "mentions": [
+    "Barbara",
+    "Dr. Stone",
+    "Grimes",
+    "Helen",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Mrs. Sylvester",
+    "Philip Rochester",
+    "Sylvester",
+    "Thomas"
    ]
   },
   {
@@ -399,6 +617,27 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2736,
+   "passages": [
+    "As his arms closed around her and their lips met in a tender kiss she added fervently, “Oh, Harry, why didn't you make me marry you in the happy bygone days?”",
+    "“But who could have an object in sending such a telegram?” asked Barbara slowly.",
+    "“Mr. Black called, also Colonel Thorne, Senator Harris, and Mrs. Brewster.”"
+   ],
+   "mentions": [
+    "Babs",
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Mrs. Sylvester",
+    "Philip Rochester",
+    "Sylvester"
    ]
   },
   {
@@ -428,6 +667,96 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1538,
+   "passages": [
+    "She had been gone a bare five minutes when Kent reached the window and pushed several checks toward the teller.",
+    "Harding's only rejoinder was a skeptical smile as he turned to address Clymer.",
+    "“Could it be that Turnbull found out that Rochester was passing forged checks, and Rochester insured his silence by poisoning him?” he asked."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Ferguson",
+    "Jimmie",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester",
+    "Washington"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2580,
+   "passages": [
+    "The city lights were springing up block after block along Pennsylvania Avenue as Detective Ferguson left that busy thoroughfare and hurried to the Saratoga.",
+    "“I can best answer your question by telling you that the day after Jimmie Turnbull died Mr. Clymer sent for me,” he began.",
+    "The light was still burning in the corridor, though not very brightly, and he saw Kent hand the grinning messenger boy a shiny quarter."
+   ],
+   "mentions": [
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Ferguson",
+    "Jimmie",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Philip Rochester"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2828,
+   "passages": [
+    "“Are you quite sure, Helen, that father had the envelope in his pocket this morning?” she asked for the third time since the search began.",
+    "“He went to a stag supper at the Willard,” chimed in Barbara, stopping her aimless walk about the library.",
+    "“I'll give it to her and this also,” Barbara took the envelope and a small ice pitcher and glass."
+   ],
+   "mentions": [
+    "Babs",
+    "Barbara",
+    "Dr. Stone",
+    "Grimes",
+    "Helen",
+    "Mr. McDonald",
+    "Mr. Turnbull",
+    "Mrs. Brewster"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3357,
+   "passages": [
+    "“May I use your telephone?” she asked Mr. Clymer's secretary, and the young man rose with alacrity from his desk.",
+    "“My handkerchief, please,” the widow held out her hand, and after a moment's hesitation, Kent gave it to her.",
+    "“I dunno, sir; it came like a clap o' thunder,” Grimes tried to lift his head, but gave over the attempt as excruciating pain followed the effort."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Jimmie",
+    "Miss Barbara",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. McDonald",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Mrs. Sylvester",
+    "Officer O'Ryan",
+    "Philip Rochester",
+    "Sylvester",
+    "Washington"
    ]
   },
   {
@@ -441,6 +770,75 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3258,
+   "passages": [
+    "“Haven't I seen that letter 'B' design on your stationery, Colonel?” he asked.",
+    "Kent found the operative from Detective Headquarters sitting on duty in Rochester's living room when he entered that apartment a quarter of an hour later.",
+    "“And concluded they were what remained of the aconitine pills which Grimes, the McIntyre butler, said he left on the hall table Sunday afternoon.”"
+   ],
+   "mentions": [
+    "Barbara",
+    "Dr. Stone",
+    "Ferguson",
+    "Grimes",
+    "Jimmie",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Philip Rochester",
+    "Sylvester"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2440,
+   "passages": [
+    "Miss Barbara McIntyre called immediately afterwards, but would not wait more than five minutes.",
+    "The coat and stick were still there; so Rochester had come to the office immediately after leaving him, and carelessly left the safe open!",
+    "“I—I think that was it, I am not quite sure,” she spoke with uncertainty, and Kent knew that she lied."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Dr. Stone",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Jimmie",
+    "Miss Barbara",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Officer O'Ryan",
+    "Philip Rochester",
+    "Sylvester"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 914,
+   "passages": [
+    "“Ah, you term it a farce—is that why you laughed in court?” asked Kent quickly.",
+    "Kent looked perplexed as he gazed first at the widow and then at Helen, who had sunk back in her chair.",
+    "“Suppose I tell it for Colonel McIntyre,” Rochester advanced as the door opened and Sylvester ushered in Benjamin Clymer."
+   ],
+   "mentions": [
+    "Barbara",
+    "Benjamin Clymer",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Jimmie",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Officer O'Ryan",
+    "Philip Rochester",
+    "Sylvester"
    ]
   },
   {
@@ -461,6 +859,30 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3713,
+   "passages": [
+    "“My next step, now that suspicion was directed against Sylvester, was to make personal inquiries regarding him,” went on Kent.",
+    "“I tried to get it from there,” volunteered Sylvester, “for I overheard Turnbull's plan, before I left by the reception room window.”",
+    "“I thought it best to disappear for a few days down in Virginia, where I could think things over in peace.”"
+   ],
+   "mentions": [
+    "Babs",
+    "Barbara",
+    "Benjamin Clymer",
+    "Ferguson",
+    "Grimes",
+    "Helen",
+    "Jimmie",
+    "Judge Hildebrand",
+    "Miss McIntyre",
+    "Mr. Kent",
+    "Mr. Turnbull",
+    "Mrs. Brewster",
+    "Officer O'Ryan",
+    "Philip Rochester",
+    "Sylvester",
+    "Washington"
    ]
   }
  ]

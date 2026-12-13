@@ -1,7 +1,7 @@
 {
  "slug": "the-treasure-of-pearls",
  "rank": 219,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 46276,
  "title": "The Treasure of Pearls: A Romance of Adventures in California",
  "author": "Gustave Aimard",
@@ -48,6 +48,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2277,
+   "passages": [
+    "This mounted Mexican took a line, not so straight as the footmen were pursuing, which would bring him to the spot whither they were converging.",
+    "That is what detained Fracasador (the Breaker into Bits).",
+    "She was graceful and dainty as an Andalusian."
    ]
   },
   {
@@ -75,6 +81,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3067,
+   "passages": [
+    "La Paz he knew well, and the Isles of Pearls were familiar in every cranny.",
+    "Don José felt the caution more painfully, as his sister had plainly let him know that the famous don Aníbal was not so much her worshipper as her niece's.",
+    "When Benito reopened his eyes he believed all had been a dream, but, on gazing anxiously about him, he saw the dead Indian by his side."
+   ],
+   "mentions": [
+    "Benito"
    ]
   },
   {
@@ -123,6 +138,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2688,
+   "passages": [
+    "The Englishman saw there was a flutter of a woman's dress that appealed to his gallantry, the blood splashes from don José on the stump, and the valiant but weak port of don Benito.",
+    "The Mexican picked up the weapons of the Indian, said: \"A lone Chiricahua Apache!\" as he spurned the body out of wantonness, and returned to his comrades.",
+    "\"One good turn,\" said he, sententiously, as becomes a Spaniard, but prudently setting his foot on the gun of which the captive was despoiled."
+   ],
+   "mentions": [
+    "Benito",
+    "Dolores"
    ]
   },
   {
@@ -136,6 +161,34 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 929,
+   "passages": [
+    "\"I give you my word, as an English gentleman,\" said he, obstinately.",
+    "The next thing is, where shall I find your brother Ignacio and the rest of the family, Master Pepillo Santamaria?",
+    "When he looked on Pepillo again, he was dead."
+   ],
+   "mentions": [
+    "Dolores",
+    "Englishman",
+    "Mexican",
+    "Pepillo"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1953,
+   "passages": [
+    "All the earth left over is carried to a running water, or scattered to the four winds, so as to make the least evidences of the concealment vanish.",
+    "\"At least, here I dig a grave for don José, and my poor love,\" he said wildly.",
+    "But what was his pain when he saw no trace of Dolores but the same fragment of her dress which Gladsden was, soon after, also to behold!"
+   ],
+   "mentions": [
+    "Benito",
+    "Dolores",
+    "Mexican"
    ]
   },
   {
@@ -156,6 +209,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "Already the material man triumphed over the romantic one, and our Englishman thought considerably better of a solid refuge from the tempest than to come up with the abductor of the Mexican girl.",
+    "Convinced that he was, for the time being, the sole tenant, Gladsden resolved, however, to explore the portion unrevealed.",
+    "Cruel of eye, malignant and ferocious, he judged it highly imprudent to make their acquaintance, unless Ignacio was the introducer."
+   ],
+   "mentions": [
+    "Englishman",
+    "Mexican",
+    "Pepillo"
    ]
   },
   {
@@ -169,6 +233,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3101,
+   "passages": [
+    "There the Indian had sent an arrow through don José, and there the unknown had sent a heavy bullet through him.",
+    "\"The old tower holds firm,\" said Ignacio, his mouth full of beef, as he plied a needle and fine deer's sinew for thread in the reparation of his leggings.",
+    "\"You devil!\" returned Gladsden, in English, for in such critical moments a man does not display his linguistical acquirements."
+   ],
+   "mentions": [
+    "Englishman",
+    "Farruco",
+    "Ignacio",
+    "Mexican",
+    "Pepillo"
    ]
   },
   {
@@ -182,6 +259,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1890,
+   "passages": [
+    "He heard at the Heaven-and-Liberty Tavern that she was consigned to don Stefano Garcia, kinsman of the general Garcia, mixed up with the intrigues of Santa Anna, a rich merchant-banker, and hide dealer.",
+    "Other friends of don Stefano had dropped in, so that the Englishman found more than a corporal's guard arrayed against him.",
+    "Captain de Luna also bowed, but to his opponent, took the cards, shuffled them, and presented them with grace."
+   ],
+   "mentions": [
+    "Englishman",
+    "Mr. Gladsden",
+    "Pepillo"
    ]
   },
   {
@@ -195,6 +283,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "\"Cinco de Basto!\" exclaimed all the lookers-on in the one voice.",
+    "Don Stefano began a courteous remonstrance, but the Englishman, after having stood undaunted among a score of bandits, was not going to be prevailed on by one single opponent.",
+    "You will surely be killed even running the gauntlet, though we believed you would be stifled in your own bedroom at don Stefano's, but you shall not be harmed now!"
+   ],
+   "mentions": [
+    "Englishman",
+    "Ignacio",
+    "Mr. Gladsden",
+    "Pepillo",
+    "Ricardo"
    ]
   },
   {
@@ -215,6 +316,21 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2577,
+   "passages": [
+    "Rather taken aback by this abrupt intrusion, the Englishman took a long stare at the speaker, who did not show in the least that the attention was burdensome.",
+    "To proceed,\" went on Benito; \"I found Dolores sheltered from the rain in a hollow tree.",
+    "\"Señor Benito Vázquez de Bustamente,\" said Gladsden, rising and gravely holding out his hand."
+   ],
+   "mentions": [
+    "Benito",
+    "Dolores",
+    "Englishman",
+    "European",
+    "Ignacio",
+    "Mexican",
+    "Pepillo"
    ]
   },
   {
@@ -249,6 +365,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2322,
+   "passages": [
+    "In Benito's absence, captain Gladsden took further precautions.",
+    "\"Glad to see you, Mr. Lyons,\" said Gladsden, receiving the deputy-consul, warmly.",
+    "When this precious pair came in upon the deck of the Little Joker , the armed men attempted to follow."
+   ],
+   "mentions": [
+    "Benito",
+    "Dolores",
+    "Englishman",
+    "Ignacio",
+    "Mexican",
+    "Pepillo"
    ]
   },
   {
@@ -269,6 +399,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1689,
+   "passages": [
+    "The boatmen, whom he knew something of, and who might have numbered more than one of the former crew of the Little Joker , could be relied on to back up the musketeers, he believed.",
+    "\"Suppose you are good enough to let me inspect this warrant, madam?\" said Mr. Lyons, quietly.",
+    "We shall meet again, you puppy; come, Don Aníbal Cristobal de Luna y Pizarro y Amalgro de Cortes, follow me."
+   ],
+   "mentions": [
+    "Benito",
+    "Burlonilla",
+    "Colonel Fontoro",
+    "Dolores",
+    "Englishman",
+    "Ignacio",
+    "Mexican",
+    "Mr. Gladsden",
+    "Mr. Lyons"
    ]
   },
   {
@@ -282,6 +429,22 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2240,
+   "passages": [
+    "The good mission priests might protest, but the laws of the Medes and Persians are easily effaceable as compared with a name down on a sea chart.",
+    "Those worth a couple of thousand dollars are found on the South American coast, and still more seldom in \"the Sea of Cortes,\" where we now are.",
+    "They knew it not, but it was Matasiete, after a search of San Luis Gonzales Bay by daytime, pushing the steamer into the shoals around the Islands of San Luis and Cantador."
+   ],
+   "mentions": [
+    "Benito",
+    "Burlonilla",
+    "Dolores",
+    "Englishman",
+    "Ignacio",
+    "Mexican",
+    "Mr. Holdfast",
+    "Pepillo"
    ]
   },
   {
@@ -302,6 +465,22 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2572,
+   "passages": [
+    "They slipped over the low board unnoticed, opposite the Casta Susana , and as silently took to the water and swam away.",
+    "The Englishman took the only course, however risky, towards desperadoes who might not appreciate humanity.",
+    "The young Mexican heard his name behind him in a faint voice, and renouncing vengeance at the appeal of love, went quickly to his wife."
+   ],
+   "mentions": [
+    "Benito",
+    "Burlonilla",
+    "Dolores",
+    "Englishman",
+    "Ignacio",
+    "Mexican",
+    "Mr. Lyons",
+    "Pepillo"
    ]
   },
   {
@@ -324,6 +503,18 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4539,
+   "passages": [
+    "Mr. Gladsden went to England to imitate his friend and comrade by sacrificing to Hymen.",
+    "The least imprudence will send us, hoss and cavalyers, rolling along like Canady thistle balls in a breeze.",
+    "\"But I take it, we do part friends as we have journeyed, eh?\" asked Mr. Gladsden, offering his hand with unhesitating trustfulness."
+   ],
+   "mentions": [
+    "Benito",
+    "Englishman",
+    "Mexican",
+    "Mr. Gladsden"
    ]
   },
   {
@@ -351,6 +542,19 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4219,
+   "passages": [
+    "Soon the chaparral began to \"hedge\" away on both sides, and a rather large building gladdened the sight of the Englishman.",
+    "Gentlemen, I never knew of greater impudence than for you to present yourselves, after having murdered my brother-in-arms La Gallina.",
+    "\"They see the tables are turned indeed!\" observed Mr. Gladsden."
+   ],
+   "mentions": [
+    "Englishman",
+    "European",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver"
    ]
   },
   {
@@ -392,6 +596,22 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4865,
+   "passages": [
+    "At the words, the American ranger started slightly, opened his eyes fully, and in a measure made a nod of courtesy.",
+    "Did I not know you and your cavalyada were down to'rds the Smoking Mountain, and have I not heard the amble of those mules out thar, a-toting a litter between them?",
+    "Two Apaches appeared at the doorway and gave an alarm to the chiefs, who had pricked up their cars, but only then deigned to rise at full length."
+   ],
+   "mentions": [
+    "Benito",
+    "Dolores",
+    "Englishman",
+    "European",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver",
+    "States"
    ]
   },
   {
@@ -421,6 +641,24 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3283,
+   "passages": [
+    "\"Oh, One-leg Pete,\" said the hunter, with as much scorn as they displayed apprehension and respect.",
+    "He said this so naturally that Gladsden knew he was not threatening wantonly, and so firmly that he forbore to argue with him.",
+    "In fact a volley and the hustling of darts and arrows passed the very door, followed by a rush of softly shod feet as the Apaches at last charged the Mexicans."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Camote",
+    "Englishman",
+    "Indians",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver",
+    "Oregonian",
+    "Tiger Cat"
    ]
   },
   {
@@ -443,6 +681,24 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3773,
+   "passages": [
+    "They talked even of attacking Ures, and said all the Indians in the pueblos would join them.",
+    "\"I'll show you the way!\" said Father Serafino, smiting his mule with his slipper.",
+    "The door opened, and don Benito, showing himself, made way courteously for Oliver to precede him."
+   ],
+   "mentions": [
+    "Benito",
+    "Captain Pedrillo",
+    "Dolores",
+    "Englishman",
+    "European",
+    "Father Serafino",
+    "Indians",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver"
    ]
   },
   {
@@ -463,6 +719,24 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2227,
+   "passages": [
+    "\"Conduct the reverend Father Serafino hither,\" he said to a servant.",
+    "In plain words, the pair looked a handsome and portentous couple in their metamorphosis into Mexican officers.",
+    "\"Follow!\" said the American, curtly, between this hunter and Gladsden, \"By threes, follow!\""
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Dolores",
+    "Englishman",
+    "European",
+    "Father Serafino",
+    "Indians",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver"
    ]
   },
   {
@@ -483,6 +757,48 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 2512,
+   "passages": [
+    "\"Three leagues from the farm,\" answered Oliver, after the Tigrero had given him a clue.",
+    "The rest were divided into two troops, of which the American and Gladsden took the leadership.",
+    "Oliver had a devoted following now, for these Mexicans are too unused to easy triumphs not to idolise the commander who gluts them with such a feast of vanity."
+   ],
+   "mentions": [
+    "Captain Pedrillo",
+    "Englishman",
+    "Indians",
+    "Mexican",
+    "Oregon Oliver"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2842,
+   "passages": [
+    "At last, seeing that his Old Man of the Sea was doomed to be his destruction, Garcia made an effort, gave the robber a large sum of money once for all, and started him for the northern interior.",
+    "Instantly, in a majestic manner, several chiefs came forward towards him, a movement imitated by Pedrillo and his subleaders, and soon the two groups were facing one another.",
+    "The pipe of council went twice around the ring, till Pedrillo spoke again from his elevated perch on the horse, the others squatting in the Indian fashion."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Camote",
+    "Captain Pedrillo",
+    "Dolores",
+    "Don Aníbal",
+    "El Manco",
+    "Englishman",
+    "Father Serafino",
+    "Indians",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver",
+    "States",
+    "Tiger Cat",
+    "Uncle Sweet Potato"
    ]
   },
   {
@@ -498,6 +814,25 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2917,
+   "passages": [
+    "Long and patiently had the environed garrison been awaiting the token of well faring with the adventurers who had so daringly left that shelter.",
+    "At his suggestion, the Englishman left his arms free and disguised his fairness of hue in the same manner.",
+    "Seeing that the piece would surely be in place, Captain Pedrillo, Iron Shirt, and the Apache subchiefs went into a large tent on the brow of the hill."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Captain Pedrillo",
+    "Englishman",
+    "Indians",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Ol",
+    "Oregon Oliver",
+    "Oregonian",
+    "Silvano"
    ]
   },
   {
@@ -525,6 +860,21 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2003,
+   "passages": [
+    "\"You hear?\" said the Mexican, complacently.",
+    "\"And I will manage the great gun,\" said Pedrillo, pleased at how patly things were falling.",
+    "He looked to a brace of revolvers in his sword belt, to the sabre that it should play freely, put on a poncho , lined with India-rubber against the rain, and hobbled altogether from the tent."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Captain Pedrillo",
+    "El Manco",
+    "Indians",
+    "Lieutenant Garcia",
+    "Mexican"
    ]
   },
   {
@@ -545,6 +895,93 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3171,
+   "passages": [
+    "The Mayo had already groped along the corral, and unexpectedly the gate was opened by him.",
+    "\"By the cursedest treachery,\" returned Pedrillo, bitterly and really burning with indignation.",
+    "\"This is the first time I have ever been hand in hand with them,\" went on Pedrillo, pleading direct to the third Mexican whom he knew to be a rich proprietor."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Captain Pedrillo",
+    "Diego",
+    "El Manco",
+    "Father Serafino",
+    "Indians",
+    "Iron Shirt",
+    "Mexican",
+    "Mr. Gladsden"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 3482,
+   "passages": [
+    "The Englishman gave him a fusee out of his cigar lights box, and kindled one himself simultaneously.",
+    "And, though Gladsden parried it partially with his knife, the glancing blade cleft his left shoulder.",
+    "\"Something's coming, my cahooter (partner),\" said Oliver, redoubling his gigantic sweeps of the buffalo-butchering knife."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Captain Pedrillo",
+    "Englishman",
+    "European",
+    "Father Serafino",
+    "Indians",
+    "Iron Shirt",
+    "Jorge",
+    "Lieutenant Garcia",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver",
+    "Oregonian",
+    "Yaqui"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 672,
+   "passages": [
+    "Sad and silent, don Jorge, Oliver, and the English gentleman, the latter's arm in a sling, and both the paler from profuse bloodletting, stood by the bedside.",
+    "This day, the Giver of all those boons calleth me unto Him."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Dolores",
+    "Father Serafino",
+    "Jorge",
+    "Oregon Oliver"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2242,
+   "passages": [
+    "It might be a jaguar or a grizzly only that they scented, if not a hostile man, but, in any case, don Jorge took his safeguards.",
+    "The emboldened Apaches, at a signal from Iron Shirt, who formed the point of the angle of which they were the opening ends, and of which the hunted white marked the closing base's centre, began closing in.",
+    "\"You are going to get a licking, chief,\" said Oliver, grimly, as he pulled out a corncob pipe, filled it and lit it with unshaking fingers."
+   ],
+   "mentions": [
+    "Apache",
+    "Benito",
+    "Englishman",
+    "Indians",
+    "Iron Shirt",
+    "Jorge",
+    "Mexican",
+    "Mr. Gladsden",
+    "Oregon Oliver",
+    "Yaqui"
    ]
   }
  ]

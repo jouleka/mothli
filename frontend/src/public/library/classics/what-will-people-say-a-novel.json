@@ -1,7 +1,7 @@
 {
  "slug": "what-will-people-say-a-novel",
  "rank": 198,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 38311,
  "title": "What Will People Say? A Novel",
  "author": "Rupert Hughes",
@@ -60,6 +60,48 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1727,
+   "passages": [
+    "The young army officer just home-come from the Philippines felt that he was in a sense a policeman himself, for he had spent his last few years keeping savage tribes in outward peace.",
+    "And to Forbes' eye, unused to city standards, almost all the women were princesses.",
+    "She had plainly seen that there was a policeless space ahead of her, for the driver put on such speed that he soon left Forbes and his stage far in the rear."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1124,
+   "passages": [
+    "The plume went very respectably across the Plaza, for policemen were there on fixed post; but, once beyond, the feather diminished into nothingness with the uncanny speed of a shooting-star.",
+    "The stage was turning out of Fifth Avenue, to cross over to Broadway and Riverside Drive.",
+    "He had dwelt for years among half-clad barbarians, unashamed Igorrotes; but these women looked nakeder than those."
+   ],
+   "mentions": [
+    "Lieutenant Forbes"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1178,
+   "passages": [
+    "Every one of them was a Lorelei singing to him from her fatal cliff, and his heart turned from the next to the next like a little rudderless boat.",
+    "The woman of the bird-of-paradise feather was buried in Forbes' mind as deeply as if a balcony full of matinée girls had collapsed upon her.",
+    "It is such fates as theirs that make the human soul cry aloud for a God to give it understanding, to give it another chance in a better world."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2698,
+   "passages": [
+    "At the western end of Forty-second Street stood a space of sunset like a scarlet canvas on exhibition.",
+    "At the height of the outcry of militant innocence Forbes heard the susurrus of robes and turned to see a small group of later comers than himself.",
+    "And now, at last, Forbes saw the face he had watched for with such impatience."
    ]
   },
   {
@@ -87,6 +129,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1919,
+   "passages": [
+    "He was puffing a cigarette, and met Forbes' eager glance with such blank indifference that Forbes' words of greeting stopped in his throat.",
+    "Ten Eyck gave Forbes a glowing advertisement as a brilliant soldier and a life-saver, and offered him his own chair next to Persis.",
+    "\"It's all we do do,\" said the lady of the embonpoint, whose first name by now he had gleaned as Winifred."
+   ],
+   "mentions": [
+    "Mr. Forbes"
    ]
   },
   {
@@ -130,6 +181,93 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2805,
+   "passages": [
+    "He heard people whispering with a shrillness that Persis had evidently grown accustomed to, for she could not have helped hearing, yet showed no sign.",
+    "Suddenly they whirled off Broadway, and, describing a short curve, came to a stop.",
+    "\"Somebody was telling me he actually makes fifteen hundred to two thousand dollars a week,\" said Mrs. Neff."
+   ],
+   "mentions": [
+    "Persis",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1430,
+   "passages": [
+    "The words of the song were too innocent, and not important enough to detain Persis, who felt herself drawn by the distant music of a turkey-trot in the farthest room.",
+    "\"Only one thing worries me,\" said Winifred, as she peeled her gloves from her great arms and her tiny hands.",
+    "Meanwhile Willie Enslee studied the menu and gave his orders to the waiter."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1663,
+   "passages": [
+    "\"The devil has had those tunes long enough,\" said John Wesley, as he turned the ribald street ballads into hymns.",
+    "He found himself indignant at Ten Eyck's intimacy with the wonderful girl.",
+    "Bob Fielding lifted Mrs. Neff to her feet and haled her away, and Persis was left to Forbes."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1910,
+   "passages": [
+    "Offhand, one would have said that Bob was an incessant drinker and a terrific smoker.",
+    "Forbes longed to exchange partners with Willie, for he felt that he and Winifred were equally ludicrous.",
+    "Her brow was just at the level of his lips, and he began to wish to press his lips there."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1230,
+   "passages": [
+    "Willie Enslee first insinuated, then declared that he had had enough.",
+    "He began to wish very earnestly that Persis were not there.",
+    "But she did not resent his presumption as she did Willie's equal anxiety."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -143,6 +281,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1784,
+   "passages": [
+    "Forbes was startled to realize that he was included in the diatribe, and that those ferocious words were applied to Persis, too.",
+    "He strolled through the Zoo; the animals were up and about—the bison and deer, the fumbling polar bears.",
+    "Wish I could ask you to take breakfast with me at the Club, but I was booked up before I met you."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -163,6 +314,21 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2203,
+   "passages": [
+    "On his way to New York he had asked advice on the important question of a bank, and had been recommended to an institution of fabulous strength.",
+    "He sent it to the post at Governor's Island, so that in case a war broke out unexpectedly, an anxious nation might know where to find him.",
+    "They reached the restaurant, and, finding that Persis had not arrived, stood on the sidewalk waiting for her."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Miss Cabot",
+    "Mr. Forbes",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -204,6 +370,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1769,
+   "passages": [
+    "He was shaking hands with Ten Eyck, and brought him along.",
+    "\"I know she is,\" said Forbes, with a quiet conviction that was almost more noisy than the violent emphasis of Alice.",
+    "\"You can have him!\" snapped Alice, with a flare of temper that she regretted instantly, and the more sincerely since she knew that Winifred had long been angling vainly and desperately for the Senator."
+   ],
+   "mentions": [
+    "Eyck",
+    "Miss Cabot",
+    "Mr. Forbes",
+    "Persis",
+    "Winifred"
    ]
   },
   {
@@ -224,6 +403,43 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4019,
+   "passages": [
+    "Unconsciously Ten Eyck gave him this diploma also, though his motive was rather one of rebuke to Persis for her little tang of surprise.",
+    "The music began before she had finished it, and Forbes rose before Persis with an old-time formula.",
+    "Forbes took a gulp of a highball and sat staring at Persis."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Miss Cabot",
+    "Miss Mather",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 686,
+   "passages": [
+    "And now Forbes appeared from the wilderness and strange influences began to work upon her.",
+    "As the landaulet sped toward Fifth Avenue all he saw of her was the fluttering white interrogation-mark."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -244,6 +460,40 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2074,
+   "passages": [
+    "Forbes knew nothing of the music except a vague echo of the ridicule on which Wagner had ridden to the clouds.",
+    "Willie annexed the chair behind Persis, Bob Fleming took that aft of Winifred, and motioned Forbes to the center chair.",
+    "Mrs. Neff and Winifred turned in amazement at hearing such a sound at such a time, and the women in the next box craned their necks to inflict a punitive glare."
+   ],
+   "mentions": [
+    "Bob",
+    "Miss Cabot",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1571,
+   "passages": [
+    "To these Ten Eyck presented Forbes with flourish as an eminent military expert called home from the Philippines to help fortify New York against foreign attack.",
+    "He felt a little ashamed that he had never been able to love as Romeo or Tristan loved, and yet he thanked his stars that he had been spared that fatal power.",
+    "She glanced to see that the others were busy with their wraps, then she held her hand out where Forbes could see it; and gave him a look of pouting reproach."
+   ],
+   "mentions": [
+    "Bob",
+    "Eyck",
+    "Isolde",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -257,6 +507,81 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3518,
+   "passages": [
+    "While Forbes was waiting for Mrs. Neff, he saw Persis arrive with her entourage.",
+    "When Enslee left Persis and entered the men's coat-room, Forbes' eyes followed him balefully.",
+    "Persis seized upon one of the small tables, and stood guard over it while she despatched Forbes to round up Mrs. Neff and Willie and Bob and Winifred, and Ten Eyck and a débutante he was rushing."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Isolde",
+    "Miss Cabot",
+    "Mr. Enslee",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 991,
+   "passages": [
+    "The next dance, however, brought him back to Persis.",
+    "Forbes determined to learn how her affairs stood with Enslee.",
+    "\"Because if you are not—\" The music was the most inconsequential jig, and their feet were frolic, but his voice was solemn as a prayer."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mr. Enslee",
+    "Mr. Forbes",
+    "Persis",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1921,
+   "passages": [
+    "Once before Forbes had apologized to Persis for an excess of enthusiasm, and her forgiveness had brought back her cordiality with perfect elasticity.",
+    "Determined to have those hats that day or die, Persis had ridden all the way to her father's office in Broad Street to ask him to buy them.",
+    "Now that she had accepted Willie, it was certain that she was not to have love in her life unless she took it outside."
+   ],
+   "mentions": [
+    "Isolde",
+    "Mr. Forbes",
+    "Persis",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1231,
+   "passages": [
+    "Equally, the romance would have ended before it began if Forbes had told Persis that he was not rich, as Ten Eyck had carelessly assumed.",
+    "\"May I ask her to order the luncheon, too?\" said Forbes, with dwindled enthusiasm.",
+    "Mrs. Neff was flattered immeasurably, and asked if she could bring Alice along."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -270,6 +595,21 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 991,
+   "passages": [
+    "Ten Eyck went exploring, and found him in retirement clutching a big highball glass with his little raccoon-like fingers, and blinking his little raccoon-like eyes.",
+    "Forbes was horrified at the thought of Persis under such escort; but she seemed to ignore Willie's temper, and Forbes dared not intervene.",
+    "The noise woke Forbes, and to his unspeakable disappointment he found himself in a bachelor bed at a hotel, with Times Square furnishing a roaring offertory."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -283,6 +623,20 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1091,
+   "passages": [
+    "He rode like a centaur, though with the military and not the park seat, and he had expected his horsemanship to commend him to Persis.",
+    "Here he learned only that Mr. Cabot had left the office, and it was contrary to orders to give his house number.",
+    "Forbes was dumfounded to learn that the modern Babylon plus Nineveh, New York, could be sent to bed at one o'clock and forbidden to dance by daylight."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Winifred"
    ]
   },
   {
@@ -296,6 +650,42 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3010,
+   "passages": [
+    "He drew the money, strolled to the hotel, asked for Fernand, and found him at a glass screen in a superb room that ran from street to street.",
+    "When Forbes returned to the Ritz-Carlton he found his guests already gathering in the lounge.",
+    "He had just gone when a page came to Persis with the word that her father wanted to speak to her on the telephone."
+   ],
+   "mentions": [
+    "Eyck",
+    "Miss Cabot",
+    "Mr. Enslee",
+    "Mr. Ward",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1597,
+   "passages": [
+    "While Persis waited for a taxicab Forbes tried to shelter her with his body.",
+    "It was as if a brief tropical flood had burst upon New York.",
+    "As it passed the house again, Forbes saw another car stop at the curb."
+   ],
+   "mentions": [
+    "Alice",
+    "Isolde",
+    "Mr. Enslee",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -346,6 +736,55 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4016,
+   "passages": [
+    "Or, rather, it was Forbes that was the rival, since Enslee's infatuation for Persis was generally known long before Forbes reached New York.",
+    "In the houses lights began to pink the dark with the trite but irresistible appeal of Christmas-card transparencies.",
+    "Persis strolled round to the divan, took Murray by the ear, and hoisted him from his place."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Miss Cabot",
+    "Mr. Enslee",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "\"Is this your first experience as your own man?\" said Forbes.",
+    "Ten Eyck took the great denial without emotion.",
+    "Then Ten Eyck yawned, and gripped Forbes' shoulder hard and went out, pausing to look at him sadly."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mrs. Neff",
+    "Persis"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1440,
+   "passages": [
+    "The scene was Alpine with the Alps removed, and the green herds of foothills left.",
+    "The vision he saw smote him with beauty like a thunderbolt, and knocked him Saul-wise backward off the high horse of jaunty resolution into a new religion.",
+    "But she smiled through like an Eskimo angel."
+   ],
+   "mentions": [
+    "Eyck",
+    "Persis"
    ]
   },
   {
@@ -359,6 +798,17 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2542,
+   "passages": [
+    "They cast about for fuel, and found that Prout had fetched kindling and coal the afternoon before.",
+    "The coffee was not good, really; but she found it amusing, and he thought it was ambrosia—Mars and Venus at breakfast in an Olympian dining-room.",
+    "Even Mr. Enslee's cook hardly knows it's here; he doesn't permit any of the servants except the house staff to come out front."
+   ],
+   "mentions": [
+    "Mr. Enslee",
+    "Persis",
+    "Prout"
    ]
   },
   {
@@ -379,6 +829,89 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3449,
+   "passages": [
+    "She had married a title and was unhappy; but for the matter of that, so were the wives of most of the stanch Americans she knew, rich and poor.",
+    "He found Persis drifting about in a lake of golden sunshine, distributing delicate chinas and looking like a moving figurine of bisque.",
+    "\"Winifred was born to be a poor man's wife,\" said Mrs. Neff, as she led Forbes across the lawn."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Miss Mather",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Prout",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3825,
+   "passages": [
+    "They were a relic of the days before the hunting fever left Westchester for Long Island.",
+    "This angelic melody floated on the air as if it came from nowhere and everywhere, and Forbes and Persis fell into the swift rhythm of it.",
+    "Constantly pausing to turn back, but finding it easier to drift on down than begin the upward climb, Persis went on and on, arm in arm with Forbes."
+   ],
+   "mentions": [
+    "Alice",
+    "Cupid",
+    "Eyck",
+    "Miss Cabot",
+    "Mr. Enslee",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Prout",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1595,
+   "passages": [
+    "He felt sure that it was not Ten Eyck's door that had thudded so slyly shut.",
+    "If Enslee knew that he was clandestine with Enslee's sweetheart, how could Enslee smile?",
+    "This last aloud for the benefit of Mrs. Neff, who came by and spoke with icy severity—was it ironical?"
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 1826,
+   "passages": [
+    "The animals lifted their hoofs well out of danger, but they came to earth again out of the cloud of dust, and Forbes dared to resume the business of breathing.",
+    "They said they'd try to keep off the busiest roads, and Willie has probably got himself lost somewhere in the twists and turns of Sleepy Hollow.",
+    "Thinking the pathway clear, Forbes mumbled \"Fore,\" and, picking the ball up neatly in his iron, sent it over the edge of the bunker with a hurdler's economy of gap."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -420,6 +953,114 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3321,
+   "passages": [
+    "Tait and Forbes strolled aside from the traffic of the golf-course and found a quiet seat in the shade.",
+    "Forbes knew what it means for a man to think of the death of his first great man, his father; and his hand wrung the Senator's.",
+    "\"The rich are no worse than anybody else as a class,\" said Tait."
+   ],
+   "mentions": [
+    "Alice",
+    "Miss Neff",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 2134,
+   "passages": [
+    "All this beauty Forbes saw also, and more, for he saw with the eyes of idolatry; and yet more again, for his beloved was in mortal danger.",
+    "\"Well, I'll go out and break a few bones if it would make you feel any easier,\" Persis answered.",
+    "\"I'll lead your horse back, unless—\" She hesitated and looked at Forbes, who leaped at the cue."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Harvey",
+    "Mildred",
+    "Mr. Enslee",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 5789,
+   "passages": [
+    "He thought the woman was Mrs. Neff or Winifred.",
+    "\"They say he's worth a hundred or two hundred million dollars,\" Persis called across to Forbes.",
+    "\"We're better paid than other armies,\" said Forbes."
+   ],
+   "mentions": [
+    "Eyck",
+    "Harvey",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 1288,
+   "passages": [
+    "You asked me to be your wife, and you are willing to divide up your pitiful little income with me.",
+    "Oh, I may be a bad one, Harvey, but it isn't my fault.",
+    "\"I reckon I could hardly accept that arrangement,\" Forbes said, as gently as he might."
+   ],
+   "mentions": [
+    "Harvey",
+    "Miss Cabot",
+    "Persis",
+    "Senator",
+    "Tait"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 1449,
+   "passages": [
+    "She could not get him into meter with himself or her, or with the horse that Forbes brought clattering alongside.",
+    "It was small wonder that Forbes felt the blight of her wrath when the very horses knew of it.",
+    "She would have put out her hand to comfort him, but she saw above them Willie Enslee leaning across the balustrade."
+   ],
+   "mentions": [
+    "Harvey",
+    "Miss Cabot",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 772,
+   "passages": [
+    "AS she mounted the steps with Willie, Persis felt something of Forbes' regret.",
+    "If—if you'll let the engagement stand I'll put your father on his feet again."
+   ],
+   "mentions": [
+    "Dad",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -454,6 +1095,83 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2358,
+   "passages": [
+    "\"Not in my dark!\" said Willie, sternly, with a calm incisiveness that surprised everybody and ended the project before it was begun.",
+    "\"It's the remorse and the atonement that make up the life,\" said Mrs. Neff.",
+    "He felt again what he had felt when he studied Fifth Avenue and its womankind; for every woman's finery some man pays."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Eyck",
+    "Miss Cabot",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 1330,
+   "passages": [
+    "He heard much noise, yet distinguished nothing till he seemed to wake suddenly at finding Willie Enslee smirking up at him.",
+    "For the second dance Forbes demanded Persis, and she granted him the privilege with some terror; the look on his face had alarmed her.",
+    "Forbes remembered his talk with Senator Tait, and, feeling that Alice was desperately in need of comfort, told her the whole conversation."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Harvey",
+    "Miss Cabot",
+    "Mr. Ward",
+    "Mr. Webb",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 2499,
+   "passages": [
+    "When good-nights were said, and Forbes had gone to his room, Ten Eyck came in to smoke a night-cap cigar.",
+    "She was so beautiful in Forbes' eyes that the very faults he had found in her seemed to enhance her.",
+    "And now gradually desire grew imperious, the angry, sullen desire of Tristan seeing his Isolde given to another man to wife."
+   ],
+   "mentions": [
+    "Eyck",
+    "Harvey",
+    "Isolde",
+    "Miss Cabot",
+    "Persis",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 847,
+   "passages": [
+    "Mysteriously the almost stifled cry released from the dungeon of Forbes' soul all the powers of decency; they took possession of him anew.",
+    "Persis went stealthily to the railing of the stairway, and, glancing down, beckoned to Forbes, who moved to her side and peered where she pointed."
+   ],
+   "mentions": [
+    "Harvey",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -481,6 +1199,27 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 3305,
+   "passages": [
+    "It seemed to nestle there, and he felt a lurch in his heart, as if Persis had just crept back into it and curled up to sleep.",
+    "But when it came to what Forbes called \"policing the camp,\" it was unanimously voted to leave that to the gardener and his wife, or to the caretaker on his return.",
+    "And next he met two officers he had known in West Point and in Cuba and at Manila."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Harvey",
+    "Mildred",
+    "Miss Cabot",
+    "Mr. Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -494,6 +1233,43 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2348,
+   "passages": [
+    "He crossed the Avenue to where the Metropolitan Club stood four square in its gray and white dignity.",
+    "From this height the hills and curving walks looked miniature as a Japanese garden.",
+    "He could have struck a younger man in Persis' defense, but he could only appeal to so old a man as Tait."
+   ],
+   "mentions": [
+    "Alice",
+    "Captain Forbes",
+    "Harvey",
+    "Mildred",
+    "Miss Cabot",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 2617,
+   "passages": [
+    "As Mrs. Enslee stared at her image in the looking-glass Willie's heavy breathing caught her ear, and she heard that he was asleep even before she saw him.",
+    "\"You're in one of your nasty moods, Willie,\" said Mrs. Enslee, retreating from this hateful situation.",
+    "Him he canceled at once from the list, because Forbes had met Persis only a week ago, and had never seen her alone, and had, furthermore, devoted himself to Mrs. Neff."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mrs. Enslee",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -514,6 +1290,45 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 2979,
+   "passages": [
+    "The present Mrs. Enslee felt now a sympathy for the old woman she had hated.",
+    "But he was in for it; yet he felt that, come what come would, he should henceforward lean comfortably on the Enslee Estates.",
+    "As she came down the steps of the quaintly colonial Colony Club she found no taxi in sight."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Harvey",
+    "Miss Cabot",
+    "Mr. Cabot",
+    "Mrs. Enslee",
+    "Mrs. Neff",
+    "Mrs. William",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 1127,
+   "passages": [
+    "Persis set Stowe on the small flap-seat and turned so that she could skewer him and Alice with one look.",
+    "\"You can do Wonders with a chafing-dish,\" said Alice.",
+    "Stowe Webb, in the depths of dejection, left the cab and stared after it with eyes of bitter reproach."
+   ],
+   "mentions": [
+    "Alice",
+    "Mr. Webb",
+    "Persis",
+    "Senator",
+    "Stowe"
    ]
   },
   {
@@ -527,6 +1342,78 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 1422,
+   "passages": [
+    "He hardly caught a glimpse of Persis all this while, and when he heard her voice on the telephone it was only to receive some new list of chores.",
+    "The incessant encounter with Persis' beauty in every newspaper, morning and evening and Sunday, and in the illustrated weeklies, kept Forbes' wound open.",
+    "She carried a cluster bouquet of white orchids, an ivory prayer-book that was also carried by her mother at her wedding, and a Valenciennes handkerchief."
+   ],
+   "mentions": [
+    "Eyck",
+    "Lady Maude Hadham",
+    "Mr. Enslee",
+    "Mrs. Enslee",
+    "Persis",
+    "Senator",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 1419,
+   "passages": [
+    "There was a certain distinction in being omitted, and she knew that he could not account it an oversight.",
+    "They whispered about her and called her \"Mrs. Enslee\" with immemorial mischief; but it was still Persis Cabot that slipped from the house and met Willie, still a bachelor.",
+    "At the door Nichette paused to stare through eyes of water, then ran back and clasped Persis and kissed her, and ran out and closed the door."
+   ],
+   "mentions": [
+    "Harvey",
+    "Mrs. Enslee",
+    "Persis",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [],
+   "words": 2330,
+   "passages": [
+    "She knew as much as Mildred Tait, and her talk was nearly as free, but always from the cynical, the flippant, or the shocked point of view.",
+    "And Persis felt sure that he had repented of his mercy and was ashamed of his asceticism.",
+    "It came over Persis with maddening vividness that she had made a ruin of her happiness."
+   ],
+   "mentions": [
+    "Isolde",
+    "Mildred",
+    "Miss Cabot",
+    "Persis",
+    "Tait",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 1414,
+   "passages": [
+    "But the comfort Persis took in finding that her husband was her messenger-boy ended as they came up the bay again.",
+    "Persis and Willie knew what he was thinking, and they were like a pair of youngsters caught spooning.",
+    "\"I think this age will go down in history as the return to nature,\" Ten Eyck said, struggling for some impersonal topic."
+   ],
+   "mentions": [
+    "Eyck",
+    "Mildred",
+    "Persis",
+    "Senator",
+    "Tait",
+    "Willie Enslee"
    ]
   },
   {
@@ -540,6 +1427,21 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 1484,
+   "passages": [
+    "You wouldn't like to cross in the yacht?\" he asked, haughtily. \" Isolde's all right in the ugliest weather.",
+    "He and Alice had met clandestinely a few times at the houses of friends, but both were young and both were timid, and their friends were cynical with discouragement.",
+    "At the Royal Ascot the Queen sent a duke to fetch Persis to the royal box, and spoke amiably of her sister."
+   ],
+   "mentions": [
+    "Alice",
+    "Eyck",
+    "Isolde",
+    "Mrs. Neff",
+    "Persis",
+    "Stowe",
+    "Willie Enslee"
    ]
   },
   {
@@ -553,6 +1455,26 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2647,
+   "passages": [
+    "For military attaché he had brought Forbes, whose thoughts flew backward to the past instead of scouting ahead.",
+    "And she took Mrs. Neff's sharp elbow in her fat hand, and led her in the wrong direction.",
+    "They walked into the garden filled with soft lantern lights like luminous flowers, the moon over all and the strangely zestful air of Paris like an intoxicant."
+   ],
+   "mentions": [
+    "Alice",
+    "Bob",
+    "Harvey",
+    "Mildred",
+    "Mrs. Enslee",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -566,6 +1488,63 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 1556,
+   "passages": [
+    "By the way, wasn't that tall fella in the uniform the same Lieutenant What's-his-name that was honeying around Mrs. Neff?",
+    "When I took you to the Royal Ascot you yawned as the horses came down the stretch.",
+    "She sent for Willie, and he came with a slight elevation of manner which showed that he had found some one to arrange him at least one Scotch-and-soda."
+   ],
+   "mentions": [
+    "Alice",
+    "Mrs. Neff",
+    "Persis",
+    "Senator",
+    "Stowe",
+    "Tait",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 1363,
+   "passages": [
+    "As she held the cap in her hand she thought of Forbes; and the remembrance was so joyous that she vowed to brave the world to get back to him.",
+    "Everybody said that the world had not seen such undressing in public since the Grecian revival at the time of the Directoire.",
+    "And then the Enslees came to Paris in an unusual snow-storm, and winter set in about the old man's overworked, undermined heart."
+   ],
+   "mentions": [
+    "Harvey",
+    "Mildred",
+    "Persis",
+    "Tait",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 4568,
+   "passages": [
+    "When five o'clock came round Persis carelessly remembered the half-promise to Mrs. Mather Edgecumbe.",
+    "His aloofness of manner gave Persis a sense of loneliness, and she wailed to him as from afar, though she sank down close to him.",
+    "\"But—I—I—\" Tait fumbled for a word; then, somewhat angered by his discomfort, met a woman's directness with a man's bluntness."
+   ],
+   "mentions": [
+    "Captain Forbes",
+    "Harvey",
+    "Mr. Enslee",
+    "Mr. Forbes",
+    "Mr. Ward",
+    "Mrs. Enslee",
+    "Mrs. Mather Edgecumbe",
+    "Persis",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -579,6 +1558,45 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2184,
+   "passages": [
+    "He nodded and left her as Forbes appeared at the door.",
+    "Only the old Ambassador, who had hovered near to shield their farewell, saw them.",
+    "Persis re turned to Forbes' side, and, bending close, heard the old man speaking thickly as his hands fluttered feebly about Forbes' arm."
+   ],
+   "mentions": [
+    "Captain Forbes",
+    "Harvey",
+    "Isolde",
+    "Mr. Enslee",
+    "Mrs. Enslee",
+    "Mrs. Mather Edgecumbe",
+    "Persis",
+    "Tait",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 1733,
+   "passages": [
+    "IN the exceeding industry of the days following the death of Ambassador Tait, Captain Forbes found no chance to see Mrs. Enslee.",
+    "Had Persis seen her in his arms she might have felt a jealousy; but not if she could have seen Forbes' heart.",
+    "The thought of Persis came to him now with the charm of all three—honey, truancy to duty, and danger."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Captain Forbes",
+    "Mildred",
+    "Mr. Enslee",
+    "Mrs. Enslee",
+    "Persis",
+    "Tait",
+    "Willie Enslee"
    ]
   },
   {
@@ -606,6 +1624,43 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 2283,
+   "passages": [
+    "She left him a moment, then came back and rattled off a string of French, from which he gleaned that he was voulez-vous'd to seat himself and attend a little moment.",
+    "She told Forbes where Willie's cigars were kept, but he made a punctilio of not smoking them, though he had none of his own and would not order any from the hotel.",
+    "She was afraid that Forbes might despise her; but she felt also the barbaric primeval perfection of the triumph of nature."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Harvey",
+    "Mildred",
+    "Persis",
+    "Willie Enslee"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [],
+   "words": 3053,
+   "passages": [
+    "But Mildred, on her first day of calm, reverted to habit and began to take thought of the welfare of others.",
+    "As they came up the Bay on a home-bound liner her heart was beating as if she were entering a dark room full of ghosts.",
+    "She felt a little extra effort at impassivity in his manner, and was sure that he suspected her of more than a hospitable interest in Forbes."
+   ],
+   "mentions": [
+    "Alice",
+    "Ambassador",
+    "Cupid",
+    "Eyck",
+    "Mildred",
+    "Mrs. Neff",
+    "Nichette",
+    "Persis",
+    "Stowe",
+    "Tait",
+    "Willie Enslee"
    ]
   },
   {
@@ -619,6 +1674,22 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 1653,
+   "passages": [
+    "They were bound together in a kind of secret wedlock, what Tibullus called the furtivi foedera lecti .",
+    "Eventually people began to say that somebody must tell Willie, and some day somebody might.",
+    "The thought came to Forbes that there was but one way to make their life livable—to make it frank and public."
+   ],
+   "mentions": [
+    "Captain Forbes",
+    "Eyck",
+    "Harvey",
+    "Mrs. Enslee",
+    "Mrs. Neff",
+    "Mrs. Tom Corliss",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -632,6 +1703,18 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 1677,
+   "passages": [
+    "She was about to rend the tardy footman to pieces when the door was opened by Crofts, the superannuated butler, an heirloom from Enslee's father.",
+    "He vouchsafed his mother a casual \"Oh, hello, madre mia ,\" then turned to Persis.",
+    "\"But hang it all—\" Willie began, and checked himself, for Crofts shuffled through the room."
+   ],
+   "mentions": [
+    "Mrs. Enslee",
+    "Nichette",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -645,6 +1728,21 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 1148,
+   "passages": [
+    "\"But I said I was out to every one except—\" Crofts was in despair at his blunder.",
+    "It was only the last thirteen words that Persis overheard as she came down to the drawing-room, never dreaming that Mrs. Neff had not gone or that Winifred had come.",
+    "Then he saw Winifred and Mrs. Neff, and there was no mistaking his confusion, though he tried to put on a smile of delight at the sight of them."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Bob",
+    "Captain Forbes",
+    "Mrs. Neff",
+    "Persis",
+    "Willie Enslee",
+    "Winifred"
    ]
   },
   {
@@ -658,6 +1756,38 @@
      "from": 65,
      "from_label": "Chapter LXV"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "He was hardly gone before Alice came running, crying, \"Oh, here you are,\" and seizing the hand that Persis thrust at her absent-mindedly.",
+    "\"That is for you to decide, Persis,\" Forbes said.",
+    "And Forbes could descry the muffled outlines of fingers clutching the heavy fabric."
+   ],
+   "mentions": [
+    "Alice",
+    "Crofts",
+    "Harvey",
+    "Mrs. Neff",
+    "Nichette",
+    "Persis",
+    "Stowe",
+    "Willie Enslee",
+    "Winifred"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 806,
+   "passages": [
+    "One quick motion and he had struck Enslee's wrist aside and down, and clamped it to the table with his left hand.",
+    "She raised herself to her feet to set out in pursuit of him, but just as she reached the door she was confronted by Crofts, who bowed once and walked away."
+   ],
+   "mentions": [
+    "Crofts",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -671,6 +1801,23 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 5228,
+   "passages": [
+    "Crofts had kept them at their tasks and at a distance, and Crofts either had not heard or would not have told if one of them had presumed to ask him.",
+    "And when he took the plate from Roake's tray and set it before Enslee his hand trembled perilously.",
+    "We tried marriage without love, for you knew I didn't really love you, Willie."
+   ],
+   "mentions": [
+    "Bob",
+    "Captain Forbes",
+    "Crofts",
+    "Mr. Enslee",
+    "Mrs. Enslee",
+    "Mrs. Neff",
+    "Mrs. Tom Corliss",
+    "Persis",
+    "Willie Enslee"
    ]
   },
   {
@@ -707,6 +1854,27 @@
      "from": 68,
      "from_label": "Chapter LXVIII"
     }
+   ],
+   "words": 8587,
+   "passages": [
+    "Chedsey was in the cellar with Crofts and heard no sound, but Roake was in the pantry.",
+    "The maid felt that she had a clue now to Mr. Hallard's profession: from his cheerful reception of such news he must be an undertaker.",
+    "To Forbes, who had not slept all night and had sent down for the papers soon after daybreak, the stories were inconceivably cruel, ghoulish, fiendishly ingenious."
+   ],
+   "mentions": [
+    "Ambassador",
+    "Captain Forbes",
+    "Crofts",
+    "Eyck",
+    "Harvey",
+    "Mr. Enslee",
+    "Mrs. Enslee",
+    "Mrs. William",
+    "Mrs. William Enslee",
+    "Nichette",
+    "Persis",
+    "Tait",
+    "Willie Enslee"
    ]
   }
  ]

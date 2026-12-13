@@ -1,7 +1,7 @@
 {
  "slug": "kate-plus-10",
  "rank": 305,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76212,
  "title": "Kate Plus 10",
  "author": "Edgar Wallace",
@@ -156,6 +156,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4385,
+   "passages": [
+    "This was the uncharitable view of truer Feltons who stood, however, more remotely in the line of succession.",
+    "“She works well and quickly, and she can read French beautifully—I was very fortunate,” said Moya carelessly.",
+    "“And I do hope, Michael,” said the girl severely, “that when Miss Tenby is here you will not make such extravagant comments as you did before Martin.”"
    ]
   },
   {
@@ -176,6 +182,18 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2263,
+   "passages": [
+    "He stood outside Felton House with the girl whose belongings in one small Gladstone bag had been deposited on the curb, pending the arrival of a taxi-cab.",
+    "Michael Pretherston stood for fully five minutes on the edge of the pavement, meditating upon what the girl had said.",
+    "“You can forget those,” interrupted Michael testily; “the gentleman who wrote them lives at No. 9, Crime Street and his name is Millet.”"
+   ],
+   "mentions": [
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Miss Tenby",
+    "Moya"
    ]
   },
   {
@@ -237,6 +255,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2432,
+   "passages": [
+    "“She didn’t give me that impression this afternoon,” said Michael sadly.",
+    "Number Six has been left to the last, for this was the most important house in Crime Street.",
+    "“I shouldn’t come here for trouble,” he said; “this is the most law-abiding spot in London.”"
+   ],
+   "mentions": [
+    "Colonel Westhanger",
+    "Kate",
+    "Michael Pretherston",
+    "Mr. Pretherston"
    ]
   },
   {
@@ -257,6 +287,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3025,
+   "passages": [
+    "“He went to Millet,” said the Colonel, throwing himself down to a divan and biting off the end of a fresh cigar.",
+    "“That Madrid affair didn’t go off as well as it might,” said the Colonel, avoiding her eye.",
+    "“What would induce you to forsake your career and apply your undoubted talents, as the assize judge said to poor dear Mr. Mulberry, to better purpose?”"
+   ],
+   "mentions": [
+    "Colonel Westhanger",
+    "Kate",
+    "Mike",
+    "Mr. Mulberry"
    ]
   },
   {
@@ -296,6 +338,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2243,
+   "passages": [
+    "“If you were an hour late or five hours late or a day late,” said the young man with gentle ecstasy, “I should be content to wait, Miss Flemming.”",
+    "All that he did was to sign a few cheques, liquidate a few debts, see a few “fellows” about “things” and “there you are,” said Reggie.",
+    "“D’you know,” said Mr. Boltover, suddenly, “when I came round to the stage door that night I never expected to meet you?”"
+   ],
+   "mentions": [
+    "Kate",
+    "Michael Pretherston"
    ]
   },
   {
@@ -309,6 +361,24 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4644,
+   "passages": [
+    "By good fortune he met that brilliant man coming into Scotland House as Michael was going out.",
+    "He reached his home a little before 8 o’clock and was astonished as he came through the lobby of the flat to meet Beston, his man-servant, clad in fine raiment and going forth.",
+    "“I thought you were with the loquacious Mr. Boltover for a special reason of your own,” he said slowly."
+   ],
+   "mentions": [
+    "Colonel Westhanger",
+    "Kate",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Mike",
+    "Mr. Boltover",
+    "Mr. Pretherston",
+    "Mr. Reginald Boltover",
+    "Reggie Boltover",
+    "Vera Flemming"
    ]
   },
   {
@@ -336,6 +406,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2303,
+   "passages": [
+    "“It’s a rum idea of yours, going into the police, Pretherston,” said Sir Ralph with that air of patronage which he reserved for people poorer than himself.",
+    "“You ought to take care of Moya, Flanborough,” he said to his host at parting, “she’s not at all well.”",
+    "“Oh, yes, at the Opera, of course,” said Sir Ralph who, amongst other things, was a patron of the Arts."
+   ],
+   "mentions": [
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Moya",
+    "Mr. Reginald Boltover",
+    "Sir Ralph Sapson"
    ]
   },
   {
@@ -370,6 +453,19 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2833,
+   "passages": [
+    "The longer he looked at the “Blue Wind on the Green Hill” the more morose and unhappy did he appear.",
+    "“Here is an Evangeline whom I thought was an Emma; and here are my Emmas that I thought were Evangelines,” he said despairingly.",
+    "“Oh, your fiancée,” said the girl, “isn’t it a bore being in London incognito; I should so much like to have met her.”"
+   ],
+   "mentions": [
+    "Lady Moya",
+    "Lady Moya Felton",
+    "Michael Pretherston",
+    "Moya",
+    "Sir Ralph Sapson"
    ]
   },
   {
@@ -399,6 +495,26 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2485,
+   "passages": [
+    "Presently there was a slight sound in the hall below and the Colonel went to the door of the room.",
+    "“I am sorry to disturb the harmony,” said Michael Pretherston from the doorway.",
+    "You sent me to that hell at Wandsworth and I am going to get back on you, you and all people like you."
+   ],
+   "mentions": [
+    "Colling Jacques",
+    "Colonel Westhanger",
+    "Dr. Garon",
+    "Gregori",
+    "Kate",
+    "Michael Pretherston",
+    "Mike",
+    "Miss Westhanger",
+    "Mr. Cunningham",
+    "Mr. Millet",
+    "Mr. Mulberry",
+    "Mr. Pretherston"
    ]
   },
   {
@@ -412,6 +528,21 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1917,
+   "passages": [
+    "“As long as it isn’t to take me out to lunch, I don’t care,” said Michael with a laugh.",
+    "“Ah, this is where the story begins,” said Michael; “when did she remind you of the fact?”",
+    "“And not only that, but the honour of somebody we both admire,” said Sir Ralph awkwardly."
+   ],
+   "mentions": [
+    "Kate",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Moya",
+    "Princess Bacheffski",
+    "Ralph",
+    "Sir Ralph Sapson"
    ]
   },
   {
@@ -432,6 +563,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 4033,
+   "passages": [
+    "The guard was closing the doors of the carriages and the collector was preparing to shut the gate, when Moya came flying breathlessly through the barrier.",
+    "“It is rather awkward,” said Sir Ralph thoughtfully as he hung up the receiver; “my ‘special’ driver is also the driver of the gold special.”",
+    "You want to know why I went to Flanborough’s, why I made up to that unspeakable person, Ralph Sapson?"
+   ],
+   "mentions": [
+    "Gregori",
+    "Kate",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Mike",
+    "Moya",
+    "Princess Bacheffski",
+    "Ralph",
+    "Sir Ralph Sapson"
    ]
   },
   {
@@ -452,6 +600,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2601,
+   "passages": [
+    "They reached the top of a particularly trying hill and Alphonso stopped the car and got down.",
+    "“Let us go and look at them,” said Lord Flanborough and stepped down to the permanent way.",
+    "“I married,” said Lord Flanborough virtuously, “in accordance with the wishes of my parents.”"
+   ],
+   "mentions": [
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Moya",
+    "Ralph"
    ]
   },
   {
@@ -465,6 +625,22 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2538,
+   "passages": [
+    "Brown, came to her moorings in E-basin, No. 3 Quay of the Seahampton Docks.",
+    "Sir Ralph was one of the party that went down to Catford Bridge and a very distressed and worried man he was.",
+    "He found with the assistant commissioner Sir Ralph whose agitation was pathetic."
+   ],
+   "mentions": [
+    "Fonso",
+    "Kate",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Mike",
+    "Moya",
+    "Ralph",
+    "Sir Ralph Sapson"
    ]
   },
   {
@@ -478,6 +654,47 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2686,
+   "passages": [
+    "“Not yet,” said Michael, “but I have an idea he will say exactly what the man at Stanborn said.”",
+    "“With the greatest pleasure in life, with every happiness,” said Reggie earnestly, “with the greatest alacrity!”",
+    "He now left the rail and began moving round in a wide semi-circle that would bring him to a low neck in the hill."
+   ],
+   "mentions": [
+    "Fonso",
+    "Gregori",
+    "Kate",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Miss Tenby",
+    "Mr. Boltover",
+    "Mr. Reginald Boltover",
+    "Princess Bacheffski",
+    "Ralph",
+    "Reggie Boltover",
+    "Vera Flemming"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1988,
+   "passages": [
+    "“Have you notified the chief constables of Hampshire, Sussex and Surrey?” asked T.B.",
+    "“Everything can be discussed in a quiet business-like way,” said Lord Flanborough.",
+    "“Oh, nonsense, there is some mistake,” said Lord Flanborough."
+   ],
+   "mentions": [
+    "Lady Moya",
+    "Lady Moya Felton",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Moya",
+    "Mr. Pretherston",
+    "Ralph",
+    "Sibble"
    ]
   },
   {
@@ -491,6 +708,65 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "“We have made a big haul and it will take us a year to get rid of it,” Gregori went on, “but when we have got rid of it, we shall have enough to settle down.”",
+    "“What have you been telling Michael Pretherston?” asked Gregori suspiciously.",
+    "“I don’t think you would do anything so treacherous,” said Mr. Cunningham; “naturally, we would not take that sort of thing lying down.”"
+   ],
+   "mentions": [
+    "Colling Jacques",
+    "Colonel Westhanger",
+    "Gregori",
+    "Kate",
+    "Michael Pretherston",
+    "Mr. Cunningham",
+    "Mr. Mulberry",
+    "Mr. Stockmar"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1940,
+   "passages": [
+    "“Now then, wake up,” said Gregori’s voice roughly, “let’s have a look at you.”",
+    "She looked at Michael: that little smile of his still played about the corners of his mouth and the eyes that were lifted to Colling Jacques were full of good humor.",
+    "“It will be loaded on to the trucks to-morrow morning,” said Gregori, “and we had better keep this fellow alive until it is gone.”"
+   ],
+   "mentions": [
+    "Colling Jacques",
+    "Colonel Westhanger",
+    "Dr. Garon",
+    "Gregori",
+    "Kate",
+    "Michael Pretherston",
+    "Mr. Stockmar"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1995,
+   "passages": [
+    "“I will pay you in advance,” said Mr. Mulberry beaming benevolently and producing a wad of notes from his pocket book.",
+    "“Now I think you had better go,” said Kate, “before you receive any fresh instructions.”",
+    "“Why, I think you will kill me, too,” she said with a serenity which to Michael was wonderful, “because I have betrayed you all.”"
+   ],
+   "mentions": [
+    "Colonel Westhanger",
+    "Gregori",
+    "Kate",
+    "Lady Moya",
+    "Lady Moya Felton",
+    "Lord Flanborough",
+    "Michael Pretherston",
+    "Moya",
+    "Mr. Mulberry",
+    "Mr. Stockmar"
    ]
   },
   {
@@ -504,6 +780,26 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2251,
+   "passages": [
+    "“But it would be just the same if it were any other person,” she said, “wouldn’t it, Mike?”",
+    "“It is a fortunate thing you are dying young, Kate,” he said; “you have a criminal mind.”",
+    "In the dim light offered by an oil flare he saw Mulberry and Stockmar hoisting the inanimate figure of Dr. Garon to the cab of the engine."
+   ],
+   "mentions": [
+    "Dr. Garon",
+    "Fonso",
+    "Gregori",
+    "Kate",
+    "Lady Moya",
+    "Lady Moya Felton",
+    "Michael Pretherston",
+    "Mike",
+    "Moya",
+    "Mr. Mulberry",
+    "Mr. Stockmar",
+    "Ralph"
    ]
   }
  ]

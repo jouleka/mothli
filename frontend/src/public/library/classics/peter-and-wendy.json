@@ -1,7 +1,7 @@
 {
  "slug": "peter-and-wendy",
  "rank": 286,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 26654,
  "title": "Peter and Wendy",
  "author": "J. M. Barrie",
@@ -100,6 +100,12 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4130,
+   "passages": [
+    "For a moment after Mr. and Mrs. Darling left the house the night-lights by the beds of the three children continued to burn clearly.",
+    "Really, he thought they had now talked enough about fairies, and it struck him that Tinker Bell was keeping very quiet.",
+    "'If you like,' he said indifferently; and she ran to John and Michael and shook them."
    ]
   },
   {
@@ -113,6 +119,20 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2883,
+   "passages": [
+    "They were flying over the sea before this thought began to disturb Wendy seriously.",
+    "Tinker Bell had been asleep on his shoulder, but now he wakened her and sent her on in front.",
+    "'She tells me,' he said, 'that the pirates sighted us before the darkness came, and got Long Tom out."
+   ],
+   "mentions": [
+    "John",
+    "Nana",
+    "Peter Pan",
+    "Tink",
+    "Tinker Bell",
+    "Wendy"
    ]
   },
   {
@@ -154,6 +174,18 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3564,
+   "passages": [
+    "In the midst of them, the blackest and largest jewel in that dark setting, reclined James Hook, or as he wrote himself, Jas.",
+    "'I do wish Peter would come back,' every one of them said nervously, though in height and still more in breadth they were all larger than their captain.",
+    "It was a high compliment to Peter that at that dire moment their thoughts turned to him."
+   ],
+   "mentions": [
+    "Peter Pan",
+    "Tink",
+    "Tinker Bell",
+    "Wendy"
    ]
   },
   {
@@ -174,6 +206,23 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2485,
+   "passages": [
+    "They had crowded round Wendy, and as they looked a terrible silence fell upon the wood.",
+    "'Curly,' said Peter in his most captainy voice, 'see that these boys help in the building of the house.",
+    "To this she answered rather greedily: 'Oh, really next I think I'll have Gay windows all about, With roses peeping in, you know, And babies peeping out."
+   ],
+   "mentions": [
+    "John",
+    "Michael",
+    "Nana",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Tink",
+    "Tinker Bell",
+    "Wendy"
    ]
   },
   {
@@ -187,6 +236,24 @@
      "from": 5,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2394,
+   "passages": [
+    "The couch, as she always called it, was a genuine Queen Mab, with club legs; and she varied the bedspreads according to what fruit-blossom was in season.",
+    "They were just everyday questions like these, and when you could not answer them you were told to make a cross; and it was really dreadful what a number of crosses even John made.",
+    "Sometimes he came home with his head bandaged, and then Wendy cooed over him and bathed it in lukewarm water, while he told a dazzling tale."
+   ],
+   "mentions": [
+    "Hook",
+    "John",
+    "Michael",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Tink",
+    "Tinker Bell",
+    "Tootles",
+    "Wendy"
    ]
   },
   {
@@ -200,6 +267,63 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3922,
+   "passages": [
+    "There crowded upon her all the stories she had been told of Marooners' Rock, so called because evil captains put sailors on it and leave them there to drown.",
+    "Wendy was so shocked that she exclaimed, 'He doesn't know!' and always after this she felt that if you could have a pet pirate Smee would be her one.",
+    "Quick as thought he snatched a knife from Hook's belt and was about to drive it home, when he saw that he was higher up the rock than his foe."
+   ],
+   "mentions": [
+    "Curly",
+    "Hook",
+    "John",
+    "Michael",
+    "Peter Pan",
+    "Slightly",
+    "Smee",
+    "Tootles",
+    "Wendy"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1050,
+   "passages": [
+    "The last sounds Peter heard before he was quite alone were the mermaids retiring one by one to their bedchambers under the sea.",
+    "The stave was still there, and on it Starkey had hung his hat, a deep tarpaulin, watertight, with a broad brim.",
+    "The Never bird saw at once what he was up to, and screamed her admiration of him; and, alas, Peter crowed his agreement with her."
+   ],
+   "mentions": [
+    "Mrs. Darling",
+    "Peter Pan",
+    "Starkey",
+    "Wendy"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1942,
+   "passages": [
+    "They called Peter the Great White Father, prostrating themselves before him; and he liked this tremendously, so that it was not really good for him.",
+    "'As I can't be father,' he said heavily, 'I don't suppose, Michael, you would let me be baby?",
+    "'You are so queer,' he said, frankly puzzled, 'and Tiger Lily is just the same."
+   ],
+   "mentions": [
+    "Curly",
+    "John",
+    "Michael",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Tink",
+    "Tinker Bell",
+    "Tootles",
+    "Wendy"
    ]
   },
   {
@@ -213,6 +337,26 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2313,
+   "passages": [
+    "'There was once a gentleman——' 'I had rather he had been a lady,' Curly said.",
+    "'At once,' Wendy replied resolutely, for the horrible thought had come to her: 'Perhaps mother is in half mourning by this time.",
+    "'Oh no,' said Wendy, rapidly thinking it out, 'it will only mean having a few beds in the drawing-room; they can be hidden behind screens on first Thursdays."
+   ],
+   "mentions": [
+    "Curly",
+    "John",
+    "Michael",
+    "Mr. Darling",
+    "Mrs. Darling",
+    "Nana",
+    "Nibs",
+    "Peter Pan",
+    "Tink",
+    "Tinker Bell",
+    "Tootles",
+    "Wendy"
    ]
   },
   {
@@ -226,6 +370,18 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1633,
+   "passages": [
+    "They found only one hillock with a stream at its base, so that Hook had no choice; here he must establish himself and wait for just before the dawn.",
+    "Not all unavenged did they die, for with Lean Wolf fell Alf Mason, to disturb the Spanish Main no more; and among others who bit the dust were Geo.",
+    "While Peter lived, the tortured man felt that he was a lion in a cage into which a sparrow had come."
+   ],
+   "mentions": [
+    "Hook",
+    "Peter Pan",
+    "Smee",
+    "Wendy"
    ]
   },
   {
@@ -239,6 +395,24 @@
      "from": 11,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2865,
+   "passages": [
+    "Slightly, white to the gills, knew that Hook had surprised his secret, which was this, that no boy so blown out could use a tree wherein an average man need stick.",
+    "'Out with it!' he shouted; and in one ungrammatical sentence, as long as the ribbons conjurers pull from their mouths, she told of the capture of Wendy and the boys.",
+    "'No!' shrieked Tinker Bell, who had heard Hook muttering about his deed as he sped through the forest."
+   ],
+   "mentions": [
+    "Bill Jukes",
+    "Curly",
+    "Hook",
+    "Peter Pan",
+    "Slightly",
+    "Smee",
+    "Starkey",
+    "Tink",
+    "Tinker Bell",
+    "Wendy"
    ]
   },
   {
@@ -252,6 +426,25 @@
      "from": 12,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2300,
+   "passages": [
+    "'Barbecue, Flint—what house?' came the cutting retort.",
+    "He winked at Slightly, who said mournfully, 'I don't think so,' as if he wished things had been otherwise.",
+    "'So, my beauty,' said Hook, as if he spoke in syrup, 'you are to see your children walk the plank."
+   ],
+   "mentions": [
+    "Cecco",
+    "Curly",
+    "Hook",
+    "John",
+    "Michael",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Smee",
+    "Tootles",
+    "Wendy"
    ]
   },
   {
@@ -279,6 +472,25 @@
      "from": 3,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3162,
+   "passages": [
+    "It was at this moment that Ed Teynte the quartermaster emerged from the forecastle and came along the deck.",
+    "He wetted his lips to be ready, but Hook came staggering out, without his lantern.",
+    "For long the two enemies looked at one another; Hook shuddering slightly, and Peter with the strange smile upon his face."
+   ],
+   "mentions": [
+    "Bill Jukes",
+    "Cecco",
+    "Flint",
+    "Hook",
+    "John",
+    "Michael",
+    "Peter Pan",
+    "Slightly",
+    "Smee",
+    "Starkey",
+    "Wendy"
    ]
   },
   {
@@ -299,6 +511,27 @@
      "from": 14,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2961,
+   "passages": [
+    "It would be the moral lesson they have been in need of ever since we met them; but if we contrived things in this way Mrs. Darling would never forgive us.",
+    "He gave his hat to Liza, who took it scornfully; for she had no imagination, and was quite incapable of understanding the motives of such a man.",
+    "Thus Wendy and John and Michael found the window open for them after all, which of course was more than they deserved."
+   ],
+   "mentions": [
+    "Hook",
+    "John",
+    "Michael",
+    "Mr. Darling",
+    "Mrs. Darling",
+    "Nana",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Tink",
+    "Tinker Bell",
+    "Tootles",
+    "Wendy"
    ]
   },
   {
@@ -312,6 +545,28 @@
      "from": 15,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3159,
+   "passages": [
+    "They were waiting below to give Wendy time to explain about them; and when they had counted five hundred they went up.",
+    "Michael believed longer than the other boys, though they jeered at him; so he was with Wendy when Peter came for her at the end of the first year.",
+    "'No, it wasn't,' Jane said gravely, 'it was like this'; and she did it ever so much better than her mother."
+   ],
+   "mentions": [
+    "Curly",
+    "Hook",
+    "John",
+    "Michael",
+    "Mr. Darling",
+    "Mrs. Darling",
+    "Nana",
+    "Nibs",
+    "Peter Pan",
+    "Slightly",
+    "Tink",
+    "Tinker Bell",
+    "Tootles",
+    "Wendy"
    ]
   }
  ]

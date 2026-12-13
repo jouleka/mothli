@@ -1,7 +1,7 @@
 {
  "slug": "gorgias",
  "rank": 186,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1672,
  "title": "Gorgias",
  "author": "Plato",
@@ -14,7 +14,7 @@
  "kind": "dialogue",
  "units": "part",
  "short": "Gorgias",
- "chapters": 5,
+ "chapters": 4,
  "cover": true,
  "authors": [
   {
@@ -82,6 +82,64 @@
      "from": 2,
      "from_label": "Part 1"
     }
+   ],
+   "words": 9361,
+   "passages": [
+    "Now I want you, Gorgias, to imagine that this question is asked of you by them and by me; What is that which, as you say, is the greatest good of man, and of which you are the creator?",
+    "When the assembly meets to elect a physician or a shipwright or any other craftsman, will the rhetorician be taken into counsel?",
+    "By heavens, Gorgias, I wish that you would reveal to me the power of rhetoric, as you were saying that you would."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Part 2",
+   "people": [],
+   "words": 9643,
+   "passages": [
+    "Suppose that I go into a crowded Agora, and take a dagger under my arm.",
+    "But if we, Polus, are right, do you see what follows, or shall we draw out the consequences in form?",
+    "But you have all the qualities in which these others are deficient, having received an excellent education; to this many Athenians can testify."
+   ],
+   "mentions": [
+    "Callicles",
+    "Chaerephon",
+    "Gorgias",
+    "Polus",
+    "Socrates"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Part 3",
+   "people": [],
+   "words": 9760,
+   "passages": [
+    "Your reputation, Callicles, is not at stake.",
+    "Does not that appear to be an art which seeks only pleasure, Callicles, and thinks of nothing else?",
+    "Such a one is the friend neither of God nor man, for he is incapable of communion, and he who is incapable of communion is also incapable of friendship."
+   ],
+   "mentions": [
+    "Callicles",
+    "Gorgias",
+    "Polus",
+    "Socrates"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part 4",
+   "people": [],
+   "words": 7008,
+   "passages": [
+    "Was there ever a man who was once vicious, or unjust, or intemperate, or foolish, and became by the help of Callicles good and noble?",
+    "Then Pluto and the authorities from the Islands of the Blessed came to Zeus, and said that the souls found their way to the wrong places.",
+    "And among them, as I confidently affirm, will be found Archelaus, if Polus truly reports of him, and any other tyrant who is like him."
+   ],
+   "mentions": [
+    "Callicles",
+    "Gorgias",
+    "Polus",
+    "Socrates"
    ]
   }
  ]

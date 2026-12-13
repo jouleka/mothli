@@ -1,7 +1,7 @@
 {
  "slug": "that-which-hath-wings",
  "rank": 222,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 51428,
  "title": "That Which Hath Wings: A Novel of the Day",
  "author": "Richard Dehan",
@@ -34,6 +34,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 1376,
+   "passages": [
+    "When even these figures became rare, it was borne in upon Franky that he and Margot were not upon a path that led to the Grounds of the Polo Club.",
+    "A Republican Guard, a good-looking sous-officier , had spoken, comprehending the tone rather than the English words.",
+    "Takes me for a German soger-orficer I shouldn't wonder!—lots of 'em get their clothes cut in Bond Street."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter V",
    "people": [
@@ -51,6 +62,12 @@
      "from": 2,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1029,
+   "passages": [
+    "The speaker looked back at Margot as he focussed his binoculars.",
+    "If the English inventor-fellow has done that, his goods are worth buying, I should say!",
+    "If the English inventor had not solved the baffling Problem of Stability, he had come uncommonly near it, by the Great Brass Hat!"
    ]
   },
   {
@@ -71,6 +88,15 @@
      "from": 3,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1808,
+   "passages": [
+    "\"Not much wrong,\" he said to himself, and straightened his back, and in the act of throwing a leg over the saddle, felt Franky's restraining grip upon his arm.",
+    "He sent a French flying officer to look me up at Hendon, who got me in touch with the Inventions Bureau of their Service Aëronautique ....",
+    "Thus Franky, relieved from duty, presently found himself, in company with a cigar, strolling bachelor-fashion through the streets of Paris."
+   ],
+   "mentions": [
+    "Margot"
    ]
   },
   {
@@ -84,6 +110,12 @@
      "from": 1,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "And at the feet of the Virgin, outstretched amidst the scattered petals of some fallen roses, you saw the nude, beautiful body of a male child of some three years old.",
+    "Thus, at the cost of a heightened complexion and an occasional stammer, Franky explained himself.",
+    "\"My dear sir, you're off the bull—completely off!\" protested Franky—Franky whose second sister was married to a Frenchman, Franky who knew Paris as well as the inside of his week-end suit-case, by Jove!"
    ]
   },
   {
@@ -141,6 +173,16 @@
      "from": 5,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 895,
+   "passages": [
+    "The flashing glance took in Franky from the top of his sleek bewildered head to the tips of his beautiful patent-leathers.",
+    "And he went back to the Spitz through the boulevards that were surging with the afternoon life of Paris, and heard from Pauline that Miladi had retired to bed.",
+    "Why hadn't Jobling answered his master's bell?"
+   ],
+   "mentions": [
+    "Franky",
+    "Margot"
    ]
   },
   {
@@ -217,6 +259,20 @@
      "from": 6,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2921,
+   "passages": [
+    "Walked in the Bois, and got a touch of the sun, I fancy!",
+    "He had spoken with perfect gravity, and the Englishmen who heard him stared before they grinned.",
+    "Thus adjured, the big German solemnly extended his left hand for general inspection."
+   ],
+   "mentions": [
+    "Franky",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Lady Wathe",
+    "Margot",
+    "Sir Brayham"
    ]
   },
   {
@@ -272,6 +328,21 @@
      "from": 7,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2909,
+   "passages": [
+    "\"I guess he must have been real upset!\" \" Ja, ja, gewiss ,\" returned von Herrnung, slightly shrugging his broad, square shoulders.",
+    "So when my brother fell in the charge,\" continued von Herrnung, with perfect seriousness, \"he opened for me the gates of Heaven.",
+    "As von Herrnung spoke with a calculated roughness that he had found useful in dealing with many women, he took the cigarette-case from her, momentarily covering her hand with his own."
+   ],
+   "mentions": [
+    "Franky",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Lady Wathe",
+    "Lord Beauvayse",
+    "Lord Norwater",
+    "Sir Brayham"
    ]
   },
   {
@@ -310,6 +381,21 @@
      "from": 8,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1548,
+   "passages": [
+    "What a voice the creature had! thought von Herrnung.",
+    "In vain; it took her as a sudden gale takes a pennant at the masthead—seized and shook her—as von Herrnung could have shaken her had they been alone.",
+    "\"You think not?\" asked von Herrnung, with coolest insolence."
+   ],
+   "mentions": [
+    "Courtley",
+    "Franky",
+    "Lady Wathe",
+    "Lord Norwater",
+    "Margot",
+    "Miss Saxham",
+    "Sir Brayham"
    ]
   },
   {
@@ -330,6 +416,18 @@
      "from": 9,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 869,
+   "passages": [
+    "A French Jury won't guillotine a woman—you said they wouldn't, Sir Thomas, from the beginning.",
+    "Lady Wathe's vivacious gestures provoked astounding coruscations from her panoply of jewels.",
+    "The Press had attacked or defended, lauded or vilified the chief personages of the drama with tireless energy for weeks."
+   ],
+   "mentions": [
+    "Count Tido",
+    "Kaiser",
+    "Lady Wathe",
+    "Sir Brayham"
    ]
   },
   {
@@ -343,6 +441,23 @@
      "from": 10,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2142,
+   "passages": [
+    "An attendant deftly hung von Herrnung's thin black, sleeveless garment over his broad shoulders, and gave him his white silk wrap and soft crush felt.",
+    "The Archduke Franz Ferdinand, Kronprinz of the Imperial House of Austria, and his wife; you have heard of the Gräfin Sophie Chotek, created Duchess of Hohenberg?",
+    "But they have turned-up noses, not Egyptian and beautiful like yours!"
+   ],
+   "mentions": [
+    "Courtley",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Lady Wathe",
+    "Lord Norwater",
+    "M. Spitz",
+    "Miss Saxham",
+    "Patrine Saxham",
+    "Sir Brayham"
    ]
   },
   {
@@ -393,6 +508,22 @@
      "from": 11,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3343,
+   "passages": [
+    "Nou-Nou has brought him to hear La Colette.",
+    "John Bull turned the globe to the United Kingdom, and tapped the big black patch in East Middlesex.",
+    "How often, since her own eyes had been opened to the fact of their existence, had she not screened David's vices from strangers' eyes."
+   ],
+   "mentions": [
+    "Kaiser",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Lady Wathe",
+    "Lord Beauvayse",
+    "Mademoiselle Nou-Nou",
+    "Miss Saxham",
+    "Patrine Saxham"
    ]
   },
   {
@@ -406,6 +537,18 @@
      "from": 12,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2463,
+   "passages": [
+    "For you would be Isis then—you would be the Sphinx-woman of whom La Forgue wrote and Colette has sung to us.",
+    "Then, because a scene was quite out of the question, she went forward with head held high, and resentment heaving her broad bosom, to meet Lady Beauvayse.",
+    "And the three couples from São Paulo had reached the culminating point of a uniquely curious and exotic figure."
+   ],
+   "mentions": [
+    "Courtley",
+    "Lady Beauvayse",
+    "Miss Saxham",
+    "Patrine Saxham"
    ]
   },
   {
@@ -426,6 +569,18 @@
      "from": 3,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3067,
+   "passages": [
+    "Patrine heard the protest, saw it driven home by swift expressive Gallic gestures, caught a gleam of mirth in the eyes of the oddly-garbed intruder, and the quirk of a smile at the corners of his mouth.",
+    "The Briton, thus invited to retire, looked at Patrine.",
+    "But later still, or earlier, when, after a brief interval of silence, the traffic of Paris began to roll over the asphalt, principle yielded to impulse."
+   ],
+   "mentions": [
+    "Courtley",
+    "Lady Beauvayse",
+    "Miss Saxham",
+    "Patrine Saxham"
    ]
   },
   {
@@ -481,6 +636,17 @@
      "from": 14,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2855,
+   "passages": [
+    "Your boy was with them, jumping out of his skin over Naumann's bowling for Oxford.",
+    "It seemed to the silent man who heard, that Mildred offended against decency.",
+    "For since they came back from Paris together the Count has been taking Patrine about everywhere."
+   ],
+   "mentions": [
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Patrine Saxham"
    ]
   },
   {
@@ -494,6 +660,17 @@
      "from": 15,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1226,
+   "passages": [
+    "Ah! if the truth were told, not all of us find solace in the thought that in the niches of Heaven are safely stored our ancient idols.",
+    "He left the Court without a stain on his professional reputation, but socially and financially a ruined man.",
+    "Divine Grace has reached and saved the sinner."
+   ],
+   "mentions": [
+    "David",
+    "Mildred",
+    "Owen"
    ]
   },
   {
@@ -548,6 +725,17 @@
      "from": 16,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1911,
+   "passages": [
+    "The salute formally acknowledged, he came straight to the table and stood at his father's elbow, waiting, as Saxham feigned to blot a written line.",
+    "Our Scoutmaster gave it to me after parade to-day.",
+    "His lips were still moving when he looked up and made the Sign so well known to many of us upon his forehead and breast."
+   ],
+   "mentions": [
+    "Bawne",
+    "Hendon",
+    "Patrine Saxham"
    ]
   },
   {
@@ -561,6 +749,15 @@
      "from": 17,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1070,
+   "passages": [
+    "Would the Doctor prescribe a little tonic to buck them, or the surgeon alleviate a little trouble of the local kind?",
+    "With other remedies hideously akin to the hell-brews that whipped the sated desires of Tiberius and Nero....",
+    "The dying world is in the scales to-day, thought Saxham, bitterly and sorrowfully."
+   ],
+   "mentions": [
+    "Flying Man"
    ]
   },
   {
@@ -574,6 +771,17 @@
      "from": 18,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3177,
+   "passages": [
+    "Of course, Dr. Saxham knew all about the wonderful experiments of German gynæwhatdoyoucall'ems.",
+    "With infinite tact he began to win yet another woman to drain out her chalice of Motherhood, untinctured with the druggist's nepenthe,—to gain for the race yet another babe unmarred before its birth.",
+    "The Doctor replaced the threefold frame and turned his regard back upon his visitor."
+   ],
+   "mentions": [
+    "Franky",
+    "Lord Norwater",
+    "Margot"
    ]
   },
   {
@@ -601,6 +809,18 @@
      "from": 19,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 1828,
+   "passages": [
+    "Before Franky knew it, Margot had plucked him down the steps, pulled him into the car, and given the chauffeur the signal.",
+    "Just look me in the face like the little sport you are, Margot, and tell me that you're playing square with me.",
+    "French and German troops left off mugging at one another across the frontiers."
+   ],
+   "mentions": [
+    "Courtley",
+    "Franky",
+    "Kaiser",
+    "Margot"
    ]
   },
   {
@@ -663,6 +883,23 @@
      "from": 20,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 5438,
+   "passages": [
+    "Perhaps in those prehistoric days before the War, you knew the big, cool, ground-floor dining-room of the \"Ladies' Social\" Club.",
+    "He rose with his air of exaggerated courtesy as the tall figure of Patrine Saxham returned through the swing-doors and re-crossed the room.",
+    "Patrine, silent in her settee-corner, wondered whether Trixie Wastwood and Cynthia Charterhouse knew that he was insulting them?"
+   ],
+   "mentions": [
+    "Courtley",
+    "Cousin Pat",
+    "Franky",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Margot",
+    "Miss Saxham",
+    "Patrine Saxham",
+    "Yankee"
    ]
   },
   {
@@ -697,6 +934,21 @@
      "from": 21,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3379,
+   "passages": [
+    "Began shrieking like Jimmy O! the moment they were brought into the dock by the warders and wardresses.",
+    "Her nimble glance left Patrine's face, and darted in the direction of von Herrnung.",
+    "He glanced at her ringed hand, then transferred his regard to his own left hand, the glove upon which he had retained at the Club."
+   ],
+   "mentions": [
+    "Hendon",
+    "Lady Wathe",
+    "Margot",
+    "Mrs. Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -710,6 +962,15 @@
      "from": 22,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1132,
+   "passages": [
+    "When the yellow Darracq car turned in under the archway that advertised Fanshaw's Flying School in three-foot capitals, the name revived no associations in the mind of Patrine.",
+    "From a rival establishment came the brazen strains of a German band in a death-wrestle with ragtime.",
+    "She had bitten deep into the apple of Knowledge, and found bitterness and ashes at the core."
+   ],
+   "mentions": [
+    "Patrine Saxham"
    ]
   },
   {
@@ -739,6 +1000,25 @@
      "from": 23,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2356,
+   "passages": [
+    "He had asked Pat if it were not made of the twinkly stuff with which they covered the Bobby-dazzlers on Christmas trees?",
+    "The Calais-Dover steamer-crossing's nothing to it sometimes—the Instructor told me.",
+    "\"Talk,\" Patrine said, clinging to Bawne, her slender plank in moral shipwreck."
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Cousin Pat",
+    "Flying Man",
+    "Irma",
+    "Mildred",
+    "Mother",
+    "Mr. Sherbrand",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -759,6 +1039,19 @@
      "from": 24,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2470,
+   "passages": [
+    "To-day, their hazel brightness undiminished, they looked at Life from a network of fine criss-crossed lines.",
+    "It makes me understand how near old Coleridge got to the live heart of things when he wrote the Ancient Mariner .",
+    "He took a shine to the aërial stabiliser and got his Chiefs to give it a trial."
+   ],
+   "mentions": [
+    "Chief Scout",
+    "Franz Ferdinand",
+    "Kaiser",
+    "Patrine Saxham",
+    "Raymond"
    ]
   },
   {
@@ -800,6 +1093,24 @@
      "from": 25,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3294,
+   "passages": [
+    "He was addressing the stout, bearded Frenchman who, accompanied by the thinner man who had timed Sherbrand by the stop-watch, now walked across the turf to shake the aviator's hand.",
+    "Patrine heard the straw-hatted, bearded gentleman say in English, pronounced with a strong French accent.",
+    "He went on: \"But I think it takes more than—that kind of being clever—to make a famous man.\" \" Nicht so schlimm! \" Von Herrnung nodded."
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Flying Man",
+    "Kaiser",
+    "Lady Beauvayse",
+    "Miss Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Prince Henry",
+    "Uncle Owen"
    ]
   },
   {
@@ -829,6 +1140,42 @@
      "from": 26,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 4910,
+   "passages": [
+    "\"It has only turned the corner of the café-restaurant,\" the Chief said in his quiet tones.",
+    "The sufferer's plaint came from the Collingwood Avenue, on the other side of the fence.",
+    "\"How much petrol has been used?\" he asked hastily of Davis, going over to the Bird and mounting on the landing-carriage to look at the gauges."
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Davis",
+    "Englishmen",
+    "Flying Man",
+    "M. Jourdain",
+    "Mr. Sherbrand"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2581,
+   "passages": [
+    "She answered, forcing the lips to smile, compelling her eyes to meet Saxham's.",
+    "But at the thought of the dreadful avowal to which such an utterance might lead, Patrine was stricken dumb.",
+    "One walked perilously, as amongst pebbles, holding a watch-glass of High Explosive in one's hand."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "Davis",
+    "Mr. Sherbrand",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -842,6 +1189,52 @@
      "from": 28,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1941,
+   "passages": [
+    "In three days from now, you will get an envelope at your Club with plenty of money.",
+    "Next, she was aware of the pleasant voice of Sherbrand calling, and saw von Herrnung imperiously beckoning.",
+    "Sherbrand's hand felt over Bawne's belts and bucklings before his head and shoulders vanished."
+   ],
+   "mentions": [
+    "Bawne",
+    "Cousin Pat",
+    "Davis",
+    "Mother",
+    "Mr. Sherbrand",
+    "Patrine Saxham"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 2318,
+   "passages": [
+    "The red-moustached mouth opened, and von Herrnung shouted something.",
+    "The brusque gesture answered Bawne's first question, bidding him look and see.",
+    "And by the queer sensation in his empty stomach, Bawne knew that he too was ravenous."
+   ],
+   "mentions": [
+    "Bawne",
+    "Mother"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 924,
+   "passages": [
+    "Something in the blood of the child answered to the call of the Ancient Mother.",
+    "He turned his head and met the hard unflinching stare of von Herrnung, who held in the hand with which he had rapped a bitten piece of chocolate.",
+    "He told himself she was one of the Elbe Company's big bluff-bowed liners making from Newcastle for Hamburg Docks."
+   ],
+   "mentions": [
+    "Bawne",
+    "Davis",
+    "Mother",
+    "Patrine Saxham"
    ]
   },
   {
@@ -869,6 +1262,15 @@
      "from": 31,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 1939,
+   "passages": [
+    "Much to be locked in an Imperial messenger's letter-bag, thought von Herrnung, greedily.",
+    "The altimeter, illuminated by the electric bulb, gave an altitude of six hundred, as von Herrnung snatched the pistol, and fired, aiming towards the sky.",
+    "The incautious reference to the Emperor electrified those who heard, squatting on the little folding bunks, or kneeling on the palpitating deck of the little officer's cabin, into desperate activity."
+   ],
+   "mentions": [
+    "Kaiser"
    ]
   },
   {
@@ -889,6 +1291,20 @@
      "from": 32,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2025,
+   "passages": [
+    "Bawne was questioned, but nothing could be got out of him just then, except North Sea, so they wrapped him in a blue Navy blanket, and left him in charge of Petty Officer Stoll.",
+    "You will convey the satchel to Nordeich and deliver it to His Majesty's hands.",
+    "Less than an hour after you took flight from Hendon, London was alive and buzzing with the tale! ..."
+   ],
+   "mentions": [
+    "Bawne",
+    "Commander",
+    "Hendon",
+    "Kaiser",
+    "Lieutenant Commander Luttha",
+    "Whitehall"
    ]
   },
   {
@@ -909,6 +1325,26 @@
      "from": 33,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 3576,
+   "passages": [
+    "But the face that had looked into his that night in Paris was somehow softer, younger....",
+    "But until I left the ground an hour ago I did not know of the theft of the Clanronald Plan.",
+    "Saxham's stern face rose up in Sherbrand's thought, stamped with that look, and his throat contracted chokingly."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Chief Scout",
+    "Davis",
+    "Kaiser",
+    "Miss Saxham",
+    "Mr. Macrombie",
+    "Mr. Sherbrand",
+    "Owen",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Uncle Owen"
    ]
   },
   {
@@ -922,6 +1358,25 @@
      "from": 34,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 1378,
+   "passages": [
+    "\"Take mine!\" said Saxham, thrusting the large-sized square of cambric upon her.",
+    "\"You are too sensible to be bowled over if there happens to be no news,\" said the Doctor's voice.",
+    "How could I bear it, if she were ever to know——\" Saxham said harshly: \"She shall not know!"
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "David",
+    "Flying Man",
+    "Miss Saxham",
+    "Mr. Sherbrand",
+    "Owen",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Uncle Owen"
    ]
   },
   {
@@ -935,6 +1390,24 @@
      "from": 35,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 1720,
+   "passages": [
+    "\"Wives had their feelings, it was only to be expected,\" said Mrs. Durrant.",
+    "Ellen Agnes not appearing to recognise any connecting link between the nude pose and the pneumonia, Patrine suppressed the obvious suggestion.",
+    "He beckoned the pallid Ellen Agnes, asked for the bill, slipped his hand into a breast-pocket and drew from it a tiny white silk purse."
+   ],
+   "mentions": [
+    "Bawne",
+    "Davis",
+    "Flying Man",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Mr. Sherbrand",
+    "Mrs. Durrant",
+    "Opera",
+    "Patrine Saxham",
+    "Yankee"
    ]
   },
   {
@@ -948,6 +1421,21 @@
      "from": 7,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2654,
+   "passages": [
+    "\"I'm no goddess, God knows!\" said Patrine, sorrowfully and sincerely.",
+    "He knew a thousand times better than von Herrnung how a girl should be courted and wooed.",
+    "She banished the hateful, knowing faces with a gallant effort and turned to Sherbrand, asking whether he had been an Eton, or Rugby, or Harrow boy?"
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Eve",
+    "Flying Man",
+    "Miss Saxham",
+    "Mrs. Saxham",
+    "Patrine Saxham"
    ]
   },
   {
@@ -961,6 +1449,25 @@
      "from": 37,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 1761,
+   "passages": [
+    "Tall, lithe, vigorous, masterful, they confronted each other across the gulf that suddenly opened between them—the bottomless chasm that yawns between Faith and Unbelief.",
+    "It had been sent on to Sir Roland from the Admiralty!—I will not puzzle you with technical details.",
+    "Na, na, my bonny leddy!\" said Macrombie, \"ye can never lippen to the promises o' a drunkard."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "Enemy",
+    "Lady Beauvayse",
+    "Mr. Macrombie",
+    "Mr. Sherbrand",
+    "Owen",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Uncle Owen"
    ]
   },
   {
@@ -995,6 +1502,25 @@
      "from": 38,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 1236,
+   "passages": [
+    "God help me!\" said the Dop Doctor; \"I told her I had stayed on here with Bawne to give him the treat of seeing a night-flying display.",
+    "\"We shall leave here now in a few minutes,\" went on the Doctor, glowering at his chronometer.",
+    "Patrine called good-bye and rang off, turning with the smile upon her lips to see Sherbrand standing behind her with a long white coat upon his arm."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "Franky",
+    "Lady Beauvayse",
+    "Lady Norwater",
+    "Margot",
+    "Miss Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Sir Roland"
    ]
   },
   {
@@ -1022,6 +1548,24 @@
      "from": 39,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2939,
+   "passages": [
+    "Her wide bright glance went past the tall wrapped-up figure of Patrine to the taller shape that bulked behind her.",
+    "Lynette Saxham looked at her husband earnestly, and the change wrought in her by the long night's vigil of sorrow sent a pang through the man's heart.",
+    "If the same voice that spoke to me had virtually said to you: ' Here stands your only son, a child in years and yet a man for England!"
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "David",
+    "Hohenzollern",
+    "Mother",
+    "Mrs. Keyse",
+    "Mrs. Saxham",
+    "Owen",
+    "Patrine Saxham"
    ]
   },
   {
@@ -1042,6 +1586,20 @@
      "from": 40,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 1160,
+   "passages": [
+    "You shall see under the only leaf of my heart, Owen, that has ever been folded down over a secret kept from you.",
+    "There is a prayer at the end that, in His goodness, God might give me in my boy a man like you!",
+    "Immense flights of birds not usually migratory, partridges, pheasants, grouse, plover, wild-doves and water-fowl went South with the animals."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Dop",
+    "Flying Man",
+    "Hohenzollern",
+    "Owen"
    ]
   },
   {
@@ -1055,6 +1613,29 @@
      "from": 23,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2666,
+   "passages": [
+    "She petitioned that darling Bawne might be quickly found and brought back, and that if he were not, Lynette might not die.",
+    "You had only to know Tango and the thing came easily—or you imagined it did, after so much champagne.",
+    "She stooped down and took the hem of Mrs. Saxham's gown and kissed it, and rose up looking wonderfully big and stately, and extraordinarily tall."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "David",
+    "Flying Man",
+    "Hendon",
+    "Irma",
+    "Lady Beau",
+    "Lady Beauvayse",
+    "Margot",
+    "Mildred",
+    "Mother",
+    "Mrs. Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -1117,6 +1698,24 @@
      "from": 42,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 4481,
+   "passages": [
+    "\"War with Russia means war with France!\" the other returned in the same key.",
+    "But it may be recovered,\" said the Minister, \"with the body of von Herrnung.",
+    "He was squatting on his bunk with a brace of loaded revolvers and a Winchester repeating-rifle, when the intruders opened his cabin door!"
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Commander",
+    "Dop",
+    "General Staff",
+    "Hendon",
+    "Mr. Sherbrand",
+    "Owen",
+    "Sir Roland",
+    "Whitehall"
    ]
   },
   {
@@ -1130,6 +1729,34 @@
      "from": 43,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 2794,
+   "passages": [
+    "Von Herrnung followed, dough-pale, and wearing an old Navy cap in place of his goggled helmet, and a junior officer came after.",
+    "The officer said something harshly, making an imperious gesture with his drawn sword, and von Herrnung saluted and fell silently into place between the grey files.",
+    "It was as though two Brobdingnagian spiders had spun there a pair of webs of incredible size."
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Commander",
+    "Enemy",
+    "Somebody",
+    "Whitehall"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 1167,
+   "passages": [
+    "And then a voice said something shrilly and harshly—and Saxham's son found himself looking into a pair of steel-blue, shining, flickering eyes, with whites curiously veined with red.",
+    "Five out of the six wore the Service dress of grey-green serge, with spiked helmets covered with the same material.",
+    "Bawne saw a large Maltese Cross eight-pointed and blue-enamelled, having a black eagle, with outspread wings, between each arm."
+   ],
+   "mentions": [
+    "Bawne"
    ]
   },
   {
@@ -1152,6 +1779,28 @@
      "from": 45,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 2122,
+   "passages": [
+    "Good old England wasn't going to toddle into any European War in a hurry, decided Margot.",
+    "\"Uncle Owen and Lynette won't believe that the darling's drowned,\" Patrine went on.",
+    "Love is good while it lasts,\" Kittums said from the summit of a pedestal of experience, \"but if I could change back to Margot St. John again——\" \"You wouldn't!"
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Chief Scout",
+    "Cousin Pat",
+    "Flying Man",
+    "Franky",
+    "Irma",
+    "Kaiser",
+    "Lady Norwater",
+    "Margot",
+    "Miss Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -1200,6 +1849,26 @@
      "from": 46,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2496,
+   "passages": [
+    "Patrine kissed her friend again, and went, leaving Kittums in a whirl of astonishment.",
+    "She would steal that march on Franky, she told herself, to-morrow, or at the latest, the day after.",
+    "Then, amidst increasing, deepening excitement, the Prime Minister read the appeal of the King of the Belgians, and told of Great Britain's ultimatum to Germany...."
+   ],
+   "mentions": [
+    "Cousin Pat",
+    "Eve",
+    "Flying Man",
+    "Franky",
+    "Jobling",
+    "Kaiser",
+    "Kittums",
+    "Margot",
+    "Minister",
+    "Patrine Saxham",
+    "Pauline",
+    "Whitehall"
    ]
   },
   {
@@ -1308,6 +1977,36 @@
      "from": 47,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 6034,
+   "passages": [
+    "The daily papers she left untouched, knowing that War would leap out from the huge capitals heading the columns and strike her in the eyes.",
+    "Then—— \"Now we know who footed the bill,\" said Cynthia Charterhouse in dove-like accents.",
+    "\"So you're firm on joinin' the Flying Corps...\" he went on, feeling for the moustache which had been reduced to Regulation toothbrush size."
+   ],
+   "mentions": [
+    "Command",
+    "Count Tido",
+    "Cousin Pat",
+    "Flying Man",
+    "Franky",
+    "Goblin",
+    "Jobling",
+    "Kaiser",
+    "Kittums",
+    "Lady Beauvayse",
+    "Lady Norwater",
+    "Lady Wastwood",
+    "Lady Wathe",
+    "Lord Norwater",
+    "Margot",
+    "Miss Saxham",
+    "Mr. Sherbrand",
+    "Mrs. Charterhouse",
+    "Patrine Saxham",
+    "Pauline",
+    "Sir Brayham",
+    "War"
    ]
   },
   {
@@ -1321,6 +2020,20 @@
      "from": 48,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 4246,
+   "passages": [
+    "Turning her head to follow him with her eyes, Patrine saw that the large dark church was not as empty as she had supposed.",
+    "Oh God! when Sherbrand had said in that tone of triumph: \" I come to you clean! \" How inexpressibly one had abominated oneself.",
+    "Call my three candles a reminder that I have asked Our Lady's help and protection and guidance for three dear people."
+   ],
+   "mentions": [
+    "Cousin Pat",
+    "Enemy",
+    "Flying Man",
+    "Mother",
+    "Mrs. Mallison",
+    "Patrine Saxham"
    ]
   },
   {
@@ -1341,6 +2054,32 @@
      "from": 49,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 880,
+   "passages": [
+    "Sickly the hot flush of things so new with the pale dread of ruin, the ugly rumours of Invasion.",
+    "Prince Cheraowski, Representative of Germany, having had his passports handed him, shrugged the shrug of a disgruntled man, lighted a cigarette, and took a farewell constitutional through St. James's Park.",
+    "And, on the Declaration of War with Austria-Hungary a few days later, Count Lensdorff received his walking-ticket, and gracefully vanished from the scene."
+   ],
+   "mentions": [
+    "Englishmen",
+    "War",
+    "Whitehall"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter LIII",
+   "people": [],
+   "words": 724,
+   "passages": [
+    "With the First Infantry Brigade of the First British Expeditionary Force went the First Battalion of the Bearskins Plain.",
+    "Then with: \"Good-night and God bless you!\" he went quietly out of the room."
+   ],
+   "mentions": [
+    "Franky",
+    "Kittums",
+    "Margot"
    ]
   },
   {
@@ -1354,6 +2093,25 @@
      "from": 51,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2225,
+   "passages": [
+    "The Specie Scare came next, rousing the most phlegmatic to frenzied indignation.",
+    "The sedate face of the respectable Williams looked over the last Brobdingnagian parcel transferred to his embrace.",
+    "She was twittering and chirping in the gay little voice Franky knew so well, as Williams, the respectable, turned smoothly into Short Street."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Cousin Pat",
+    "Flying Man",
+    "Franky",
+    "Kaiser",
+    "Kittums",
+    "Lady Norwater",
+    "Margot",
+    "Owen",
+    "Patrine Saxham",
+    "Uncle Owen"
    ]
   },
   {
@@ -1416,6 +2174,31 @@
      "from": 52,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 4909,
+   "passages": [
+    "The Crown and winged double-thunderbolt must have nerved the arm they came back to.",
+    "So I left him at Dover and—with a pilot mechanic from the Air Station, completed my passage, descending at Brooklands at twelve demie .",
+    "To the devil with this smug young British tradesman! thought Raymond behind his knitted brows."
+   ],
+   "mentions": [
+    "Bawne",
+    "Commander",
+    "Cousin Pat",
+    "Eve",
+    "Flying Man",
+    "Flying Officer",
+    "Frenchman",
+    "Hendon",
+    "Lady Norwater",
+    "M. Jourdain",
+    "Margot",
+    "Mr. Macrombie",
+    "Patrine Saxham",
+    "Raymond",
+    "Sir Roland",
+    "War",
+    "Whitehall"
    ]
   },
   {
@@ -1436,6 +2219,48 @@
      "from": 53,
      "from_label": "Chapter LVI"
     }
+   ],
+   "words": 2434,
+   "passages": [
+    "Franky and I came across that French officer who was with him, last June, in Paris.",
+    "Because these most unhappy fugitives believe that salvation and safety may be found in England, from whence come those strong brown English soldiers who are fighting in Belgium now.",
+    "As he moved beside her, courteously replying, she saw the crimson and green enamelled, purple-ribboned Cross of the Belgian Order of Leopold shining upon the dark blue tunic-breast."
+   ],
+   "mentions": [
+    "Cousin Pat",
+    "Cynthia Charterhouse",
+    "Flying Man",
+    "Franky",
+    "General Staff",
+    "Goblin",
+    "Kittums",
+    "Lady Beauvayse",
+    "Margot",
+    "Minister",
+    "Mrs. Saxham",
+    "Patrine Saxham",
+    "Raymond",
+    "Sir Brayham",
+    "Somebody",
+    "Trixie Wastwood",
+    "War"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 923,
+   "passages": [
+    "A Walloon peasant from a village near Jodoigne where she and her husband had worked upon a tiny farm.",
+    "Now she lifted her empty expressionless eyes, and hoarsely iterated her parrot-cry.",
+    "And sobs and weeping broke out around her, as though that little handless arm had been a veritable rod of Moses bringing water from the living rock."
+   ],
+   "mentions": [
+    "Flying Man",
+    "Hohenzollern",
+    "Lady Wastwood",
+    "Mrs. Charterhouse"
    ]
   },
   {
@@ -1456,6 +2281,24 @@
      "from": 27,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "Excitement seethed as Patrine escaped out of the crush in the drawing-room and returned to the vestibule.",
+    "Ever since there were any Sherbrands—going by the portraits in the gallery at Whins—where my father lived when he was a boy.",
+    "He nodded, smiling, as she bent her face over it, kissed the tissue paper reverently, stuck the Licence back in its compartment, and gave him back the case."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "Hendon",
+    "Mrs. Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "Raymond",
+    "Uncle Owen",
+    "War"
    ]
   },
   {
@@ -1504,6 +2347,28 @@
      "from": 56,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 2882,
+   "passages": [
+    "She cried out in her thick Flemish tongue and was answered, and rose up, the children clinging to her.",
+    "And then the shells began to fall ... among the waggons and on the Convent!",
+    "Why, that's the woman who came with us on the boat from Ostend!"
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Count Tido",
+    "Cynthia Charterhouse",
+    "Goblin",
+    "Lady Beauvayse",
+    "Lady Wathe",
+    "Margot",
+    "Miss Helvellyn",
+    "Mother",
+    "Mrs. Charterhouse",
+    "Mrs. Saxham",
+    "Rhona",
+    "Trixie Wastwood",
+    "War"
    ]
   },
   {
@@ -1559,6 +2424,21 @@
      "from": 57,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 3753,
+   "passages": [
+    "\"By the Great Brass Hat! so I have, but I'd forgotten all about it,\" said Franky, surveying the carnage in the golden sunlight of the newly-minted day.",
+    "\"Possibly, sir, but at any rate we've wiped out a lot of these Boche beggars,\" said the Battery Commander, optimistically.",
+    "For Pussy had walked, loudly purring, on to the chest that heaved so painfully, and proceeded to knead the surface scientifically, preparatory to curling down."
+   ],
+   "mentions": [
+    "Commander",
+    "Death",
+    "Englishmen",
+    "Flying Man",
+    "Franky",
+    "Kaiser",
+    "Margot"
    ]
   },
   {
@@ -1602,6 +2482,32 @@
      "from": 58,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 3698,
+   "passages": [
+    "He turned, and with a shock of unutterable rapture Lynette was looking in the face of her lost boy.",
+    "Ah, now I know why all these days I have felt Franky near me, and seen his eyes looking at me out of every stranger's face.",
+    "And Lynette went with a happier look than she had worn since the crushing blow fell."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Brenda",
+    "Cousin Pat",
+    "David",
+    "Death",
+    "Dop",
+    "Enemy",
+    "Franky",
+    "Lady Norwater",
+    "Lord Norwater",
+    "Margot",
+    "Mildred",
+    "Mother",
+    "Mrs. Saxham",
+    "Owen",
+    "Patrine Saxham",
+    "War"
    ]
   },
   {
@@ -1636,6 +2542,24 @@
      "from": 59,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 2935,
+   "passages": [
+    "Not only the cases from the Base Hospitals, but those casualties they've sent us direct from the trenches....",
+    "It was the Chaplain, waiting in readiness to be called to administer Holy Unction and Viaticum to some Catholic soul about to depart.",
+    "\"Nothing worse, thank God!—than what I know already,\" Saxham commented when she had told."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "David",
+    "Dop",
+    "Mildred",
+    "Owen",
+    "Patrine Saxham",
+    "Sisters",
+    "Uncle Owen",
+    "War"
    ]
   },
   {
@@ -1712,6 +2636,30 @@
      "from": 60,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 5739,
+   "passages": [
+    "That was done at the big Wireless Station—Nordeich, they called it——\" \"Nordeich....",
+    "He said I must not be an obstinate boy, for in another few days there would be War.",
+    "He had grown more and more peeved as he went about his business, Bawne could not tell why but Franky understood quite well."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Chief Scout",
+    "Crucifix",
+    "Death",
+    "Enemy",
+    "Flying Man",
+    "Franky",
+    "General Headquarters",
+    "Hendon",
+    "Margot",
+    "Minister",
+    "Mother",
+    "Mr. Sherbrand",
+    "Somebody",
+    "War"
    ]
   },
   {
@@ -1732,6 +2680,47 @@
      "from": 61,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 2176,
+   "passages": [
+    "It's a Wireless came this morning—from your—from a great friend of yours.",
+    "The Petty Officer who had rung the bell exchanged a brief word with the Territorial, and went back to the hangars from whence he had emerged.",
+    "A Clery's signalling-pistol had cracked and been answered from the Air-Station."
+   ],
+   "mentions": [
+    "Eve",
+    "Flying Man",
+    "Maxim",
+    "Miss Saxham",
+    "Mr. Sherbrand",
+    "Patrine Saxham",
+    "Voice",
+    "War"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 2691,
+   "passages": [
+    "And Transport and Supply-columns jumbled with bits of R.G.A. batteries and R.F.A.—three dying horses to a howitzer, and one gunner left out of six!",
+    "Is there—any danger——\" She said in a level voice, looking at him steadily: \"I have deserved it—but I think God is going to be kinder to me than to—punish me in that way.",
+    "But—\" She had whispered it in a kiss of fire—\"I will give you—what that other man took!"
+   ],
+   "mentions": [
+    "Bawne",
+    "Commandant",
+    "Cousin Pat",
+    "Davis",
+    "Englishmen",
+    "Flying Man",
+    "Hendon",
+    "Kaiser",
+    "Maxim",
+    "Patrine Saxham",
+    "Raymond",
+    "War"
    ]
   },
   {
@@ -1794,6 +2783,67 @@
      "from": 63,
      "from_label": "Chapter LXVI"
     }
+   ],
+   "words": 3808,
+   "passages": [
+    "\"So, there you are, little English pig-dog,\" he said in German, as the blue eyes met his own and fell away before them and the colour sank out of the young face.",
+    "\"I am hellishly sorry, I assure you, Norwater,\" he said, adopting a bluff and hearty manner as he sucked the stump of the nearly finished cigar.",
+    "He stepped ashore—dropping the great black mantle—turned and faced them, spreading out His Arms."
+   ],
+   "mentions": [
+    "Bawne",
+    "Emperor",
+    "Englishmen",
+    "Franky",
+    "Kaiser",
+    "Lady Wathe",
+    "Margot",
+    "Sir Brayham",
+    "Sisters",
+    "War"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXVII",
+   "people": [],
+   "words": 1856,
+   "passages": [
+    "She had been willing to sin for Sherbrand, and said so in her hour of madness.",
+    "Little wonder then that Pressmen, sensing the imminence of riot, had turned out in their shabbiest tweeds and left their watches and tie-pins at home.",
+    "Quietly as the vast Atlantic flows into and fills a labyrinth of empty, echoing, rock-caverns, the vast body of unemployed women took the places of the male workers called away to the Front."
+   ],
+   "mentions": [
+    "Crucifix",
+    "Death",
+    "Flying Man",
+    "Keyse",
+    "Mrs. Keyse",
+    "Mrs. Petrell",
+    "Patrine Saxham",
+    "War"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXVIII",
+   "people": [],
+   "words": 2743,
+   "passages": [
+    "As he ceased to climb and brought down the nose of the Taube to the level, he realised that he was dizzy, and that at the pit of his stomach squatted the aviator's deadly foe, the demon of nausea.",
+    "The Enemy had cut out the hovering-gear when he had dropped the devil-egg, and the thrust of the tractor had sent the Taube rushing on.",
+    "\"There goes a Hun somebody's shrapbozzled!\" said the pilot of a R.A.F.B.E., shutting off to speak to his observer."
+   ],
+   "mentions": [
+    "Bawne",
+    "Chief Scout",
+    "Death",
+    "Emperor",
+    "Enemy",
+    "Englishmen",
+    "Flying Man",
+    "Kaiser",
+    "War"
    ]
   },
   {
@@ -1814,6 +2864,31 @@
      "from": 29,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3824,
+   "passages": [
+    "The slow dropping of water on the carpet and the sweet, heavy fragrance of roses, brings me back as it brought Patrine.",
+    "Mean, base, said her pride, to kneel and entreat Him whom you have neglected and insulted.",
+    "The little clumping brogues had stopped before Patrine's bedroom door. \" Mother! \" His voice called, and his well-known thump came on the door-panel."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Cousin Pat",
+    "Crucifix",
+    "Death",
+    "Flying Man",
+    "Hendon",
+    "Hohenzollern",
+    "Keyse",
+    "Maxim",
+    "Miss Pat",
+    "Mother",
+    "Mrs. Keyse",
+    "Mrs. Saxham",
+    "Patrine Saxham",
+    "Sir Roland",
+    "War"
    ]
   },
   {
@@ -1855,6 +2930,28 @@
      "from": 67,
      "from_label": "Chapter LXX"
     }
+   ],
+   "words": 2424,
+   "passages": [
+    "While Patrine looked eagerly about her, listening to the hum of the vast human beehive.",
+    "'A deplorable example of the perversion of Die Wissenschaft at the murderous hands of English military chemists,' they called it.",
+    "She was going to Sherbrand—her Flying Man—who had been supposed to be dead and found to be living,—and who had written to say that he did not want Patrine."
+   ],
+   "mentions": [
+    "Angel",
+    "Arctic",
+    "Belgian",
+    "Commandant",
+    "Crucifix",
+    "Death",
+    "Flying Man",
+    "Lord Roberts",
+    "Miss Saxham",
+    "Mother",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Sisters",
+    "War"
    ]
   },
   {
@@ -1910,6 +3007,62 @@
      "from": 68,
      "from_label": "Chapter LXXI"
     }
+   ],
+   "words": 3688,
+   "passages": [
+    "She had discovered that one who kneels down to thank God for a boon so marvellous, has no words left to offer Him, nor even tears and sighs.",
+    "We heard him raving of perfidy, the folly of his agents—the injustice of his Emperor—the revenge upon the Englishwoman that he would never have now! ...",
+    "\"You think, then, that—he killed himself?\" asked Monseigneur with directness."
+   ],
+   "mentions": [
+    "Belgian",
+    "Commandant",
+    "Crucifix",
+    "Emperor",
+    "Flying Man",
+    "Guards",
+    "Herr Hauptmann",
+    "Kaiser",
+    "Mother",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Sister Superintendent",
+    "Sisters",
+    "War"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter LXXII",
+   "people": [],
+   "words": 6060,
+   "passages": [
+    "Now the pride of Flandre Occident stood as it stands to-day, like the heart of a martyr calcined but unconsumed in the cold ashes of the pyre.",
+    "The Caudron wheeled and circled beautifully, and the trac-trac of its mitraille answered the machine-gun, and spent bullets began to patter on the Plaine far below.",
+    "But now I've found out what it means to be a pup of the old bull-mother,—I'd meet Death jumping—rather than fail cf doing my bit."
+   ],
+   "mentions": [
+    "Aunt Lynette",
+    "Bawne",
+    "Belgian",
+    "Chaplain",
+    "Chief Scout",
+    "Cousin Pat",
+    "Death",
+    "Englishman",
+    "Eve",
+    "Flying Man",
+    "Franky",
+    "Frenchman",
+    "Kaiser",
+    "Margot",
+    "Monseigneur",
+    "Owen",
+    "Patrine Saxham",
+    "Sir Roland",
+    "Uncle Derek",
+    "Uncle Owen",
+    "War"
    ]
   }
  ]

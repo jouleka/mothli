@@ -1,7 +1,7 @@
 {
  "slug": "lysistrata",
  "rank": 185,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 7700,
  "title": "Lysistrata",
  "author": "Aristophanes",
@@ -16,7 +16,7 @@
  "kind": "play",
  "units": "play",
  "short": "Lysistrata",
- "chapters": 3,
+ "chapters": 1,
  "cover": true,
  "authors": [
   {
@@ -177,6 +177,12 @@
      "from": 1,
      "from_label": "the play"
     }
+   ],
+   "words": 9792,
+   "passages": [
+    "There's only left then, in Pherecrates' phrase, To flay a skinned dog --flay more our flayed desires.",
+    "Now be careful, don't arouse my spite, Or with my slipper I'll take you napping, faces slapping Left and right.",
+    "But though he reared this hate for men, He loved the women even then, And never thought them enemies."
    ]
   }
  ]

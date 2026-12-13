@@ -1,9 +1,9 @@
 {
  "slug": "karl-grier",
  "rank": 295,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76603,
- "title": "Karl Grier : $b The Strange Story of a Man with a Sixth Sense",
+ "title": "Karl Grier: The Strange Story of a Man with a Sixth Sense",
  "author": "Louis Tracy",
  "blurb": "\"Karl Grier : The strange story of a man with a sixth sense\" by Louis Tracy is a novel written in the early 20th century.",
  "genres": [
@@ -101,6 +101,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2520,
+   "passages": [
+    "We lived then in India, where my father grew tea on a Darjeeling plantation.",
+    "Being a “brither Scot,” he called on the Griers, left his wife there for a gossip, and his little daughter, Maggie, for a romp with Karl.",
+    "They said they were going to kill Mr. Hutchinson to-night, and steal his money."
    ]
   },
   {
@@ -135,6 +141,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2486,
+   "passages": [
+    "The doctor came, a hard-headed Scot—they thrive in India, those Scotsmen—and heard the story.",
+    "“It provides a most interesting study,” said Dr. Macpherson, with a grim glee.",
+    "“I never heard of Jupiter before, but I have often seen the three moons,” was the amazing answer."
+   ],
+   "mentions": [
+    "Karl",
+    "Mr. Grier",
+    "Mrs. Grier"
    ]
   },
   {
@@ -187,6 +204,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2768,
+   "passages": [
+    "The boy looked unerringly towards the north, where Darjeeling lay, eight hundred miles distant.",
+    "The first sniff of the closely packed laager of caravans brought to Grier’s mind a series of vivid pictures of early days in the Himalayan foot-hills.",
+    "That night Karl found he could not sleep, so he rose and threw wide a window."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Grier",
+    "Mrs. Grier",
+    "Mrs. Hutchinson"
    ]
   },
   {
@@ -207,6 +237,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2488,
+   "passages": [
+    "“Nor have I, to my present knowledge,” said Karl with a smile.",
+    "“Unless I am greatly mistaken, you are expounding a new thesis of life, Grier,” said the American.",
+    "Last night, allowing for a difference of five hours, you actually saw people dining and listening to the band at Manhattan Beach."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Grier",
+    "Sir William Macpherson"
    ]
   },
   {
@@ -241,6 +283,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2614,
+   "passages": [
+    "“Are you speaking of the evolution of matter in general, or of mankind in particular?” asked Grier.",
+    "He put away his note-book and viciously bit the end off a green cigar, a feat by no means so easy as the smokers of British dry weeds may imagine.",
+    "That was the great miracle of nature, and Hooper asked himself what phase of her manifold powers was now unfolding itself before his intent yet uncomprehending eyes."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Sir William Macpherson"
    ]
   },
   {
@@ -256,6 +311,40 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2456,
+   "passages": [
+    "So he passed behind Constantine’s companion, looked over his shoulder, and read what he had written.",
+    "The words “Margaret Hutchinson” stood out clearly from a jumble of nonsense.",
+    "Rhythm, singing, those inarticulate sounds which Noiré calls clamor concomitans , were the first utterances of primitive man when working in concert."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Miss Margaret",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Sir William Macpherson"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2468,
+   "passages": [
+    "He mopped his dripping face with a serviette, apologized to the astounded manager and those diners seated near, and went out, followed by Steindal.",
+    "Early in life, journalism had taken me to India, where I met Karl’s father.",
+    "At first I candidly admit that I was certain Grier had found a hole in the carpet which coincided with a crack in the flooring."
+   ],
+   "mentions": [
+    "Frank",
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Sir William Macpherson"
    ]
   },
   {
@@ -269,6 +358,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2317,
+   "passages": [
+    "Put baldly, what would Karl say to Miss Margaret Hutchinson, who was presumably accompanied by her mother, if he went to meet the Merlin at Liverpool?",
+    "“I suppose you are right,” said Karl, submissively.",
+    "“I read Plato a good deal,” said Hooper, “and there are times when I more than half suspect him of asking a question akin to that with his tongue in his check.”"
+   ],
+   "mentions": [
+    "Frank",
+    "Karl",
+    "Maggie",
+    "Miss Margaret",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Hutchinson"
    ]
   },
   {
@@ -291,6 +396,41 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2783,
+   "passages": [
+    "“The Merlin is not in yet,” said the hotel clerk, in the curt, off-hand manner which the Londoner is beginning to learn from his American fellow-official.",
+    "No sooner had Grier heard the unexpected fact of the steamer’s non-arrival than he, quite carelessly, “sent out,” as he phrased it, to find Maggie and the ship.",
+    "But, as Hooper said about the wheel and the use of fire, we soon become surfeited with wonders."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Grier",
+    "Mrs. Hutchinson"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2313,
+   "passages": [
+    "“Eh, but it’s a cure for sair e’en to see you, honey,” she cried, when she had assured herself that this six-footer was really the young Grier whom she had heard so much about of late.",
+    "This is not my love story, but, as the astute reader must have perceived long since, Maggie’s and Karl’s.",
+    "“Mother has left out what you might call a predisposing influence,” she said, smiling, and she spoke to me, not to Karl."
+   ],
+   "mentions": [
+    "Dame Nature",
+    "Karl",
+    "Maggie",
+    "Miss Margaret",
+    "Mr. Grier",
+    "Mrs. Grier",
+    "Mrs. Hutchinson"
    ]
   },
   {
@@ -304,6 +444,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2343,
+   "passages": [
+    "“Were they Wilhelm Steindal and Paul Constantine?” said Karl, eagerly.",
+    "And what an amazing thing it was that Maggie heard but did not see , when one remembered that music broke the seal of Karl’s spiritual hearing!",
+    "But even Mrs. Hutchinson was compelled to retreat from this logical fortress when Karl asked me to tell his old friends all that had taken place at Oxford."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Miss Margaret",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Hutchinson",
+    "Signor Bocci"
    ]
   },
   {
@@ -317,6 +473,58 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2657,
+   "passages": [
+    "We reached the hotel at six o’clock, and there was Signor Bocci impatiently awaiting the return of Mrs. Hutchinson and her violin-playing daughter.",
+    "Certainly his words were justified to outward seeming, though the very hyalescence of Steindal’s undertaking should have warned us that things were not so clear as they looked.",
+    "Looking them up afterwards, in Santley’s translation, I found them curiously à propos of the strange, all-surmounting force which was in our minds at the moment."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Hutchinson",
+    "Signor Bocci"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2896,
+   "passages": [
+    "To deceive the curious, in case we were being watched, I lit a cigarette, strolled towards the orchestra, and asked the leader, whom I knew, to play a favorite waltz, one of Waldteufel’s.",
+    "There was a pause, and some one, Steindal I expect, told him that Karl Grier was with me in London, and that I was unwilling to sign the contract offered by Bocci.",
+    "It was not Constantine but we who were liable to be treated as lunatics if we told our story to any self-respecting policeman."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Hutchinson"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2548,
+   "passages": [
+    "Away out in mid-stream of the Mersey I saw the Cunarder stop; a tug in attendance reversed engines and dropped astern.",
+    "Luckily, he was discovered by a Liverpool merchant whom he knew, and we parted with a promise to meet in London.",
+    "As I expected, Karl was in a very distressed state, and I was called on to deride in him the foolish conceit which had shaken my very soul at the docks."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mrs. Grier"
    ]
   },
   {
@@ -330,6 +538,21 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2607,
+   "passages": [
+    "Now, I had no knowledge of the torture Karl had undergone until he turned towards me again, and I found a gravity in his face which had not been there before.",
+    "Indeed, I have thought better of the Armenian ever since I heard of that clause in the will.",
+    "“The sure thing is that Maggie has vacated the Castello Rondo,” said I to my better half."
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Grier",
+    "Mrs. Hutchinson"
    ]
   },
   {
@@ -343,6 +566,37 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2660,
+   "passages": [
+    "Nevertheless , there must be some more convincing explanation of the telegram which brought me from Heidelberg than Karl’s matrimonial intentions.",
+    "Of course, I last saw Karl in the heyday of youth and physical perfection, when face and figure might have served Phidias as model for the sculpture of Helios, the sungod.",
+    "Sir Harley Dresser did the same thing when, to please my father, I went to him."
+   ],
+   "mentions": [
+    "Karl",
+    "Lord Sandilands",
+    "Miss Margaret",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mrs. Grier"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2647,
+   "passages": [
+    "“This is the most glorious day of my life,” said the crippled Girondist, Sillery, when sentenced to death.",
+    "Had he fired at Jules with an air-gun that ponderous person could not have wheeled round more readily.",
+    "Odi profanum vulgus et arceo : “I hate the common rabble and keep it at a distance,” wrote Horace, who must have lived in the Berkeley Square of Old Rome."
+   ],
+   "mentions": [
+    "Karl",
+    "Lord Sandilands",
+    "Maggie",
+    "Mr. Constantine"
    ]
   },
   {
@@ -356,6 +610,20 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3171,
+   "passages": [
+    "“What would you have said,” he fiercely demanded, “if the Prime Minister told you that your latest volume of poems was a collection of turgid nonsense?”",
+    "“Are you hungry?” asked Miss Cazenove, guiding me skilfully through the crowded suite of rooms.",
+    "“I expected to find you here, Nora,” he said."
+   ],
+   "mentions": [
+    "Karl",
+    "Lord Sandilands",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mrs. Grundy"
    ]
   },
   {
@@ -383,6 +651,20 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3138,
+   "passages": [
+    "Now, I had seen Nora Cazenove surrounded with a halo, and Maggie Hutchinson on her knees crying, within the space of six and seven short strides.",
+    "Piccadilly and the Burlington absorbed the morning comfortably; half-past two o’clock found me loitering, like any young sprig awaiting his best girl, in front of the flower-beds at Stanhope Gate.",
+    "“Heaps,” I said, “or so many hoodlums would not have blown into the States.”"
+   ],
+   "mentions": [
+    "Frank",
+    "Karl",
+    "Maggie",
+    "Miss Cazenove",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal"
    ]
   },
   {
@@ -417,6 +699,38 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2806,
+   "passages": [
+    "Steindal, who had drawn somewhat apart in earnest conversation with his friend from Capel Court, came back to us.",
+    "“That is your cue, Mephisto,” he said, his low-pitched voice vibrating with intense energy.",
+    "“And now,” said Karl, with an air of placid relief, “now that I have made that self-satisfied little wretch the laughing-stock of London, let us have some dinner.”"
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Wilhelm Steindal"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 3163,
+   "passages": [
+    "Hooper, I knew, was consumed with impatience, but he preserved the outward demeanor of a North American Indian.",
+    "“Go!” said Karl, sternly, and, to my utter surprise, the other man turned and quitted the room.",
+    "“Do you think we can regard Steindal as a negligible quantity?” he asked, halting in front of me and piercing me with his large earnest eyes."
+   ],
+   "mentions": [
+    "Karl",
+    "Lord Sandilands",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Nora"
    ]
   },
   {
@@ -437,6 +751,21 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3470,
+   "passages": [
+    "After ten years’ separation she met him, under very peculiar conditions, for a few hours in a London hotel.",
+    "Examining events in critical review afterwards, I saw that a host of things which might have occurred were diverted from their obvious channels by Mrs. Grier’s interference at that moment.",
+    "Strange, was it not, that Hooper should use such a simile after what Karl had said?"
+   ],
+   "mentions": [
+    "Karl",
+    "Maggie",
+    "Miss Cazenove",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mrs. Grier",
+    "Nora"
    ]
   },
   {
@@ -450,6 +779,23 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3396,
+   "passages": [
+    "Lille, Douai, St. Quentin, Laon—how the old cities of French Flanders and Picardy brought the ghosts of past years trooping before me.",
+    "“I regret to say Miss Hutchinson is indisposed,” he said in excellent English.",
+    "You are a woman to-day, not the timid girl who first saw visions on board the Merlin , and you have all a woman’s capacity for boundless love."
+   ],
+   "mentions": [
+    "Frank",
+    "Karl",
+    "Maggie",
+    "Miss Margaret",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Grier",
+    "Nora"
    ]
   },
   {
@@ -463,6 +809,25 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3443,
+   "passages": [
+    "He asked himself how Hooper and I were speeding on our missions, because, by this time, he knew what Frank was doing.",
+    "But the horse knew better than that, and swerved into the open space in front of the Duke of York’s column.",
+    "The light was dim, yet I distinctly caught the unspoken question on Maggie’s lips as she turned and looked at the surgeon."
+   ],
+   "mentions": [
+    "Frank",
+    "Jew",
+    "Karl",
+    "Maggie",
+    "Mr. Constantine",
+    "Mr. Grier",
+    "Mr. Hooper",
+    "Mr. Wilhelm Steindal",
+    "Mrs. Grier",
+    "Nora",
+    "Sir William Macpherson"
    ]
   }
  ]

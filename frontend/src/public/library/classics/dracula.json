@@ -1,7 +1,7 @@
 {
  "slug": "dracula",
  "rank": 6,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 345,
  "title": "Dracula",
  "author": "Bram Stoker",
@@ -73,6 +73,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5706,
+   "passages": [
+    "This may be so, for when the Magyars conquered the country in the eleventh century they found the Huns settled in it.",
+    "This state of excitement kept on for some little time; and at last we saw before us the Pass opening out on the eastern side.",
+    "“Give me the Herr’s luggage,” said the driver; and with exceeding alacrity my bags were handed out and put in the calèche."
    ]
   },
   {
@@ -93,6 +99,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5477,
+   "passages": [
+    "Was this a customary incident in the life of a solicitor’s clerk sent out to explain the purchase of a London estate to a foreigner?",
+    "In the library I found, to my great delight, a vast number of English books, whole shelves full of them, and bound volumes of magazines and newspapers.",
+    "One was an atlas, which I found opened naturally at England, as if that map had been much used."
+   ],
+   "mentions": [
+    "Count Dracula"
    ]
   },
   {
@@ -113,6 +128,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5706,
+   "passages": [
+    "This gave me a fright, for if there is no one else in the castle, it must have been the Count himself who was the driver of the coach that brought me here.",
+    "When I had written my two letters I sat quiet, reading a book whilst the Count wrote several notes, referring as he wrote them to some books on his table.",
+    "The Count’s warning came into my mind, but I took a pleasure in disobeying it."
+   ],
+   "mentions": [
+    "Count Dracula",
+    "Peter Hawkins"
    ]
   },
   {
@@ -133,6 +158,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5837,
+   "passages": [
+    "When, an hour or two after, the Count came quietly into the room, his coming awakened me, for I had gone to sleep on the sofa.",
+    "Somewhere high overhead, probably on the tower, I heard the voice of the Count calling in his harsh, metallic whisper.",
+    "But still the door continued slowly to open, and only the Count’s body stood in the gap."
+   ],
+   "mentions": [
+    "Count Dracula",
+    "Peter Hawkins",
+    "Slovaks"
    ]
   },
   {
@@ -192,6 +228,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3566,
+   "passages": [
+    "We met some time ago a man that would just do for you , if you were not already engaged to Jonathan.",
+    "No, I don’t, for there was Mr. Morris telling us his stories, and Arthur never told any, and yet—— My dear, I am somewhat previous.",
+    "My dear, I’m going to have a pretty lonely walk between this and Kingdom Come."
+   ],
+   "mentions": [
+    "Transylvania"
    ]
   },
   {
@@ -240,6 +285,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5665,
+   "passages": [
+    "Whitby. —Lucy met me at the station, looking sweeter and lovelier than ever, and we drove up to the house at the Crescent in which they have rooms.",
+    "Lucy and I sat awhile, and it was all so beautiful before us that we took hands as we sat; and she told me all over again about Arthur and their coming marriage.",
+    "Mr. Holmwood has been suddenly called to Ring to see his father, who has been taken seriously ill."
+   ],
+   "mentions": [
+    "Arthur",
+    "Dr. Seward",
+    "Mina",
+    "Mr. Holmwood"
    ]
   },
   {
@@ -253,6 +310,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5590,
+   "passages": [
+    "It is a good way round from the West Cliff by the Drawbridge to Tate Hill Pier, but your correspondent is a fairly good runner, and came well ahead of the crowd.",
+    "Took larboard watch eight bells last night; was relieved by Abramoff, but did not go to bunk.",
+    "Somehow I felt glad that Jonathan was not on the sea last night, but on land."
+   ],
+   "mentions": [
+    "Lucy",
+    "Mina",
+    "Mr. Swales"
    ]
   },
   {
@@ -280,6 +348,24 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 6292,
+   "passages": [
+    "The young curate came in, however, and Mrs. Westenra asked him to stay for supper.",
+    "In the evening we strolled in the Casino Terrace, and heard some good music by Spohr and Mackenzie, and went to bed early.",
+    "He came in the train from Klausenburg, and the guard was told by the station-master there that he rushed into the station shouting for a ticket for home."
+   ],
+   "mentions": [
+    "Arthur",
+    "Dr. Seward",
+    "Geordie",
+    "Jonathan Harker",
+    "Lucy",
+    "Mina",
+    "Mr. Holmwood",
+    "Mr. Swales",
+    "Mrs. Westenra",
+    "Peter Hawkins"
    ]
   },
   {
@@ -316,6 +402,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5942,
+   "passages": [
+    "Well, my dear, I got to Hull all right, and caught the boat to Hamburg, and then the train on here.",
+    "When Arthur came to lunch he looked quite grieved when he saw me, and I hadn’t the spirit to try to be cheerful.",
+    "So I told him I would simply write an account of our visit, just as if I were doing a descriptive special article for The Daily Telegraph ."
+   ],
+   "mentions": [
+    "Arthur",
+    "Dr. Seward",
+    "Lucy",
+    "Mina",
+    "Mrs. Westenra",
+    "Sister Agatha"
    ]
   },
   {
@@ -329,6 +429,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5941,
+   "passages": [
+    "When I described Lucy’s symptoms—the same as before, but infinitely more marked—he looked very grave, but said nothing.",
+    "When the Professor was satisfied he called Arthur into the room, and bade him strip off his coat.",
+    "The blind was down, and I went over to raise it gently, whilst Van Helsing stepped, with his soft, cat-like tread, over to the bed."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Lucy",
+    "Miss Lucy",
+    "Mrs. Westenra",
+    "Van Helsing"
    ]
   },
   {
@@ -349,6 +465,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5130,
+   "passages": [
+    "As she had spoken, I watched the Professor’s face, and saw it turn ashen grey.",
+    "Thomas Bilder lives in one of the cottages in the enclosure behind the elephant-house, and was just sitting down to his tea when I found him.",
+    "When they were there I remembered what Dr. Van Helsing had told me, but I didn’t like to remove them, and, besides, I would have some of the servants to sit up with me now."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Arthur",
+    "Dr. Seward",
+    "Lucy",
+    "Mina",
+    "Mrs. Westenra",
+    "Van Helsing"
    ]
   },
   {
@@ -362,6 +493,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 7297,
+   "passages": [
+    "They stopped at the gate, and a few seconds later I met Van Helsing running up the avenue.",
+    "Van Helsing seemed surprised, and his brows gathered as if in thought, but he said nothing.",
+    "Arthur went off with him, casting back a longing look on Lucy’s face, which lay in her pillow, almost whiter than the lawn."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Lucy",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Holmwood",
+    "Mr. Morris",
+    "Mrs. Westenra",
+    "Van Helsing"
    ]
   },
   {
@@ -389,6 +538,26 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6577,
+   "passages": [
+    "Under the circumstances, Van Helsing and I took it upon ourselves to examine papers, etc.",
+    "He did not remain long, but said he would look in later in the day and see Lord Godalming.",
+    "Arthur was saying that he felt since then as if they two had been really married and that she was his wife in the sight of God."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Jack",
+    "Lord Godalming",
+    "Lucy",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Mrs. Westenra",
+    "Van Helsing"
    ]
   },
   {
@@ -416,6 +585,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 6432,
+   "passages": [
+    "“Oh, Madam Mina, I knew that the friend of that poor lily girl must be good, but I had yet to learn——” He finished his speech with a courtly bow.",
+    "Madam”—he said this very solemnly—“if ever Abraham Van Helsing can do anything for you or yours, I trust you will let me know.",
+    "His eyes suddenly seemed to catch something in one of them, “The Westminster Gazette”—I knew it by the colour—and he grew quite white."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Arthur",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Mrs. Westenra",
+    "Transylvania",
+    "Van Helsing"
    ]
   },
   {
@@ -429,6 +618,42 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5811,
+   "passages": [
+    "The Professor had evidently noted the road we were to go, for he went on unhesitatingly; but, as for me, I was in quite a mixup as to locality.",
+    "“We shall see,” said the Professor, and with one impulse we took our way out of the churchyard, he carrying the sleeping child.",
+    "So we locked the tomb and came away, and got over the wall of the churchyard, which was not much of a task, and drove back to Piccadilly."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Arthur",
+    "Dr. Seward",
+    "Jack",
+    "Lord Godalming",
+    "Lucy",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 4562,
+   "passages": [
+    "Van Helsing forced back the leaden flange, and we all looked in and recoiled.",
+    "Lucy’s eyes in form and colour; but Lucy’s eyes unclean and full of hell-fire, instead of the pure, gentle orbs we knew.",
+    "Van Helsing opened his missal and began to read, and Quincey and I followed as well as we could."
+   ],
+   "mentions": [
+    "Amsterdam",
+    "Arthur",
+    "Lucy",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Van Helsing"
    ]
   },
   {
@@ -449,6 +674,26 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 5570,
+   "passages": [
+    "“I knew you from the description of poor dear Lucy; but——” She stopped suddenly, and a quick blush overspread her face.",
+    "Later. —After lunch Harker and his wife went back to their own room, and as I passed a while ago I heard the click of the typewriter.",
+    "From thence I went on to Carter Paterson’s central office, where I met with the utmost courtesy."
+   ],
+   "mentions": [
+    "Art",
+    "Count Dracula",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Transylvania",
+    "Van Helsing"
    ]
   },
   {
@@ -476,6 +721,52 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 6912,
+   "passages": [
+    "Harker had not yet returned from his visit to the carriers’ men, of whom Dr. Hennessey had written to me.",
+    "When the Professor had done speaking my husband looked in my eyes, and I in his; there was no need for speaking between us.",
+    "Whilst they were talking Mr. Morris was looking steadily at the window, and he now got up quietly, and went out of the room."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 5675,
+   "passages": [
+    "Besides, he called the Count ‘lord and master,’ and he may want to get out to help him in some diabolical way.",
+    "For a moment or two we stood appalled, all save Lord Godalming, who was seemingly prepared for such an emergency.",
+    "He spoke to me before he went out, never more sweetly or tenderly, but he never mentioned a word of what had happened in the visit to the Count’s house."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Jack",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Mr. Renfield",
+    "Mrs. Harker",
+    "Transylvania",
+    "Van Helsing"
    ]
   },
   {
@@ -506,6 +797,47 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 5895,
+   "passages": [
+    "So off I drove to Walworth, and found Mr. Joseph Smollet at home and in his shirtsleeves, taking a late tea out of a saucer.",
+    "Lord Godalming’s brows contracted, and he stood up and walked about the room.",
+    "‘Rats and mice and such small deer,’ as Shakespeare has it, ‘chicken-feed of the larder’ they might be called."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Lord Godalming",
+    "Mina",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 6175,
+   "passages": [
+    "When I came to Renfield’s room I found him lying on the floor on his left side in a glittering pool of blood.",
+    "We all hurried and took from our rooms the same things that we had when we entered the Count’s house.",
+    "Then she raised her head proudly, and held out one hand to Van Helsing who took it in his, and, after stooping and kissing it reverently, held it fast."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Mr. Renfield",
+    "Mrs. Harker",
+    "Van Helsing"
    ]
   },
   {
@@ -519,6 +851,76 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5449,
+   "passages": [
+    "When Dr. Van Helsing and Dr. Seward had come back from seeing poor Renfield, we went gravely into what was to be done.",
+    "So I said farewell to Mina, a parting which neither of us shall forget to our dying day; and we set out.",
+    "One by one we treated in the same way each of the great boxes, and left them as we had found them to all appearance; but in each was a portion of the Host."
+   ],
+   "mentions": [
+    "Arthur",
+    "Dr. Seward",
+    "Jack",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Transylvania",
+    "Un-Dead",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 5660,
+   "passages": [
+    "We all moved out to the hall with one impulse, and Van Helsing, holding up his hand to us to keep silence, stepped to the door and opened it.",
+    "The slow, careful steps came along the hall; the Count was evidently prepared for some surprise—at least he feared it.",
+    "All we knew was that one earth-box remained, and that the Count alone knew where it was."
+   ],
+   "mentions": [
+    "Arthur",
+    "Death",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 6315,
+   "passages": [
+    "It was his last hope, save that he might hide in the tomb that he think poor Miss Lucy, being as he thought like him, keep open to him.",
+    "When Dr. Van Helsing had done speaking, I asked him if he were certain that the Count had remained on board the ship.",
+    "The Professor and I looked at each other for an instant, and somehow we both seemed relieved."
+   ],
+   "mentions": [
+    "Art",
+    "Count Dracula",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Transylvania",
+    "Un-Dead",
+    "Van Helsing"
    ]
   },
   {
@@ -546,6 +948,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 6265,
+   "passages": [
+    "“And I!” said Lord Godalming, each of them in turn kneeling to her to take the oath.",
+    "It would break poor Harker’s heart—certainly his nerve—if he knew that we had even a suspicion on the subject.",
+    "Mrs. Harker grew ghastly white, so that the scar on her forehead seemed to burn, but she folded her hands meekly and looked up in prayer."
+   ],
+   "mentions": [
+    "Art",
+    "Arthur",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Van Helsing"
    ]
   },
   {
@@ -573,6 +994,50 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 7160,
+   "passages": [
+    "Quincey raised his eyebrows slightly and looked at her intently, whilst Harker’s hand instinctively closed round the hilt of his Kukri.",
+    "The proof of this, is the letter of instructions sent to Immanuel Hildesheim to clear and take away the box before sunrise .",
+    "You have told us of their gloating lips; you heard their ribald laugh as they clutched the moving bag that the Count threw to them."
+   ],
+   "mentions": [
+    "Art",
+    "Count Dracula",
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Madam Mina",
+    "Mina",
+    "Mr. Morris",
+    "Mrs. Harker",
+    "Slovaks",
+    "Szgany",
+    "Van Helsing"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 7585,
+   "passages": [
+    "At dawn Van Helsing hypnotised me; he says I answered “darkness, creaking wood and roaring water,” so the river is changing as they ascend.",
+    "Did I not, I would soon have learned, for the wheeling figures of mist and snow came closer, but keeping ever without the Holy circle.",
+    "In fear I turned to the Professor; to my consternation, however, he was not there."
+   ],
+   "mentions": [
+    "Dr. Seward",
+    "Jonathan Harker",
+    "Lord Godalming",
+    "Lucy",
+    "Madam Mina",
+    "Mina",
+    "Miss Lucy",
+    "Mr. Morris",
+    "Szgany",
+    "Un-Dead",
+    "Van Helsing"
    ]
   }
  ]

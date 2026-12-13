@@ -1,7 +1,7 @@
 {
  "slug": "the-king-in-yellow",
  "rank": 37,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 8492,
  "title": "The King in Yellow",
  "author": "Robert W. Chambers",
@@ -128,6 +128,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3255,
+   "passages": [
+    "The Cuban and Hawaiian investments had paid one hundred per cent and the territory of Samoa was well worth its cost as a coaling station.",
+    "But I knew in my heart that all would come right, and that I should arrange their future as I expected to arrange that of my kind doctor, John Archer.",
+    "“Did you see your cousin, Mr. Castaigne, there?” she asked, with the slightest tremor of her soft eyelashes."
    ]
   },
   {
@@ -155,6 +161,20 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4107,
+   "passages": [
+    "Mr. Wilde had climbed into his high chair, and, after studying my face, picked up a dog’s-eared ledger and opened it.",
+    "Mr. Wilde, who had mounted a chair by the window, saw him too, but said nothing.",
+    "Constance tipped her sunshade to shield her eyes, and she and Louis began a murmuring conversation which was impossible to catch."
+   ],
+   "mentions": [
+    "Constance",
+    "Dr. Archer",
+    "Hawberk",
+    "Louis",
+    "Mr. Castaigne",
+    "Mr. Wilde"
    ]
   },
   {
@@ -175,6 +195,22 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4915,
+   "passages": [
+    "But I controlled myself and asked him why he thought The King in Yellow dangerous.",
+    "At the sound of his name, the man on the floor raised his head and turned a convulsed face to Mr. Wilde.",
+    "When he came to the end and read the signature of Mr. Wilde, he folded the paper carefully and returned it to me."
+   ],
+   "mentions": [
+    "Avonshire",
+    "Constance",
+    "Doctor Archer",
+    "Dr. Archer",
+    "Hawberk",
+    "Louis",
+    "Mr. Castaigne",
+    "Mr. Wilde"
    ]
   },
   {
@@ -190,6 +226,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1542,
+   "passages": [
+    "He picked up an Easter lily which Geneviève had brought that morning from Notre Dame, and dropped it into the basin.",
+    "But after all was settled, and she had told me with tears in her eyes that it was Boris whom she loved, I went over to his house and congratulated him.",
+    "The light glinted along the soft curves of her fair hair as she turned her cheek to Boris; then she saw me and returned my greeting."
    ]
   },
   {
@@ -203,6 +245,15 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1180,
+   "passages": [
+    "II Some work that I was doing about this time on the decorations for Geneviève’s boudoir kept me constantly at the quaint little hotel in the Rue Sainte-Cécile.",
+    "It was a Renaissance screen, which Boris wanted me to paint for Geneviève’s boudoir.",
+    "“I can’t find Boris nor any of the servants,” I said."
+   ],
+   "mentions": [
+    "Boris Yvain"
    ]
   },
   {
@@ -225,6 +276,42 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2563,
+   "passages": [
+    "But Jack Scott came in and entered into the “game,” as he called it, with ardour.",
+    "The last thing I recollect with any distinctness was hearing Jack say, “For Heaven’s sake, doctor, what ails him, to wear a face like that?” and I thought of The King in Yellow and the Pallid Mask.",
+    "There was wood in the fireplace, so I built a fire, and breaking the locks of Boris’ cabinet I burnt every paper, notebook and letter that I found there."
+   ],
+   "mentions": [
+    "Boris Yvain"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1312,
+   "passages": [
+    "IV The same evening I took the keys and went into the house I had known so well.",
+    "We stayed in Paris together a week, and then I went for a week to Ept with him, but first of all we went to the cemetery at Sèvres, where Boris lay.",
+    "It was from Jack, but so incoherent that I thought he must have lost his reason."
+   ],
+   "mentions": [
+    "Boris Yvain",
+    "Geneviève",
+    "Jack Scott"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 3406,
+   "passages": [
+    "In the Church of St. Barnabé vespers were over; the clergy left the altar; the little choir-boys flocked across the chancel and settled in the stalls.",
+    "On one corner stood a barrow full of yellow jonquils, pale violets from the Riviera, dark Russian violets, and white Roman hyacinths in a golden cloud of mimosa.",
+    "There had been time before I passed under the Dragon’s wings to meet my enemy over and over again, but I never saw him once, and now refuge was close at hand."
    ]
   },
   {
@@ -238,6 +325,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1847,
+   "passages": [
+    "Why should the Mass of Sainte Cécile bend my thoughts wandering among caverns whose walls blaze with ragged masses of virgin silver?",
+    "“It’s after six, I know,” said Tessie, adjusting her hat before the mirror.",
+    "Then drawing on her gloves she offered me her hand, with a frank, “Good-night, Mr. Scott,” and walked out."
+   ],
+   "mentions": [
+    "Mr. Scott"
    ]
   },
   {
@@ -265,6 +361,41 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3938,
+   "passages": [
+    "II The next morning, Thomas, the bell-boy, brought me the Herald and a bit of news.",
+    "That evening I took my usual walk in Washington Park, pondering over the occurrences of the day.",
+    "If I went away she might either fall ill, recover, and marry some Eddie Burke, or she might recklessly or deliberately go and do something foolish."
+   ],
+   "mentions": [
+    "Mr. Scott",
+    "Tessie"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 1618,
+   "passages": [
+    "If I ever had had any curiosity to read it, the awful tragedy of young Castaigne, whom I knew, prevented me from exploring its wicked pages.",
+    "When, faint with excess of my emotions, I dropped the volume and leaned wearily back against the sofa, Tessie opened her eyes and looked at me.",
+    "The gate below opened and shut, and I crept shaking to my door and bolted it, but I knew no bolts, no locks, could keep that creature out who was coming for the Yellow Sign."
+   ],
+   "mentions": [
+    "Tessie"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 2465,
+   "passages": [
+    "If I could only find the ocean again all would be clear, for I knew one could see the island of Groix from the cliffs.",
+    "Without a glance at me she walked up to the falcon, and passing her gloved hand under its breast, raised it from the quarry.",
+    "She caressed and quieted them with her gloved hand, speaking to them in quaint terms which I remembered to have seen in old French manuscripts."
    ]
   },
   {
@@ -292,6 +423,51 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 3361,
+   "passages": [
+    "She looked up at me when I appeared, and, smiling frankly, wished me health in the Breton language, to which I laughingly replied in French.",
+    "She did not know how she had heard of Kerselec; perhaps the falconers had spoken of it.",
+    "Then the Demoiselle d’Ys held up one rosy-tipped finger and began very gravely."
+   ],
+   "mentions": [
+    "Louis"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 233,
+   "passages": [
+    "Footsteps, a voice, and a song in the street below, and I knew the song but neither the steps nor the voice."
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 79,
+   "passages": [
+    "The Phantom of the Past would go no further."
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 117,
+   "passages": [
+    "Far afield I followed, and on the jar I read a thousand names, while from within the fresh blood bubbled to the brim."
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 98,
+   "passages": [
+    "Idly I stood and counted them, until, wearied of their noise and lamentations, I came again to the bridge which few may pass."
    ]
   },
   {
@@ -305,6 +481,19 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 164,
+   "passages": [
+    "“If he is an honest thief,” cried Truth, “Pierrot shall find him with this mirror!” but he only grinned, dusting the chalk from my black cloak."
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 175,
+   "passages": [
+    "Think how he wandered, for her sake, year after year, through hostile lands, yearning for kith and kin, yearning for her!"
    ]
   },
   {
@@ -325,6 +514,10 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 72,
+   "passages": [
+    "“You are very beautiful,” sighed the Clown, turning his powdered face from the mirror."
    ]
   },
   {
@@ -338,6 +531,10 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 131,
+   "passages": [
+    "If it is true that you love,” said Love, “then wait no longer."
    ]
   },
   {
@@ -351,6 +548,12 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1062,
+   "passages": [
+    "I The animal paused on the threshold, interrogative, alert, ready for flight if necessary.",
+    "For the clasp is silver; I can see the mint mark on the edge, as is prescribed by the law of the French Republic.",
+    "The cat, too, was asleep, her cheek turned up upon her wasted flank, her paws relaxed and limp."
    ]
   },
   {
@@ -364,6 +567,15 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 1259,
+   "passages": [
+    "The butcher on the rue de Seine, where I bought your meat, knows you, and old Cabane the baker identified you with needless sarcasm.",
+    "Cabane said, ‘Into this cursed Street of the Four Winds, the four winds blow all things evil.",
+    "Yet in the darkness and filth of poorer Paris, in the sad shadows of this ancient house, these names are very pleasant to me."
+   ],
+   "mentions": [
+    "Severn"
    ]
   },
   {
@@ -407,6 +619,16 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 2401,
+   "passages": [
+    "The high roofs opposite cut off what little remained of the December daylight.",
+    "Monsieur Jack! this was left by Monsieur Fallowby!",
+    "Braith, looking a little ashamed, began, “Oh, it’s one of West’s exploits,” but was cut short by West, who said he would tell the story himself."
+   ],
+   "mentions": [
+    "Jack Scott",
+    "Louis"
    ]
   },
   {
@@ -462,6 +684,18 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 4471,
+   "passages": [
+    "He said he didn’t care whether Hartman liked it or not; he was telling him, not arguing with him.",
+    "He turned again into the rue de Seine, that sad abandoned street, with its rows of closed shutters and desolate ranks of unlighted lamps.",
+    "For an instant he looked at Sylvia and thought he had never seen her so beautiful."
+   ],
+   "mentions": [
+    "Braith",
+    "Jack Scott",
+    "Monsieur Fallowby",
+    "Trent"
    ]
   },
   {
@@ -489,6 +723,37 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 3270,
+   "passages": [
+    "Their hands met in a warm clasp, and then Captain Southwark climbed into the carriage, motioning Trent to follow; but he shook his head saying, “Good-bye!” and the carriage rolled away.",
+    "“I wish to volunteer in place of a comrade,” said Trent, and the officer shrugged his shoulders and passed on.",
+    "Trent looked for his wounded comrade from the Beaux Arts."
+   ],
+   "mentions": [
+    "Beaux Arts",
+    "Hartman",
+    "Sylvia",
+    "Trent"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 1746,
+   "passages": [
+    "At that instant, Braith, glancing behind him, gave a startled cry, and pushing the two before him into the cellar, jumped down after them and slammed the iron door.",
+    "“Here,” said West, seizing Colette by the wrist, “you follow me, Braith!” and he ran swiftly toward a circular spot of light at the further end of the cellar.",
+    "Then a figure sprang from the shadowy ranks and called West’s name, and when he saw it was Trent he cried out."
+   ],
+   "mentions": [
+    "Braith",
+    "Colette",
+    "Hartman",
+    "Jack Scott",
+    "Sylvia",
+    "Trent"
    ]
   },
   {
@@ -525,6 +790,12 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 969,
+   "passages": [
+    "To Hastings the street looked pleasant in the bright June weather, and he had begun to hope for its selection when the Reverend Byram shied violently at the cross on the Convent opposite.",
+    "Here all spik Angleesh, c’est à dire, ze personnel; ze sairvants do spik, plus ou moins, a little.",
+    "Then they went upstairs to examine Hastings’ future quarters, test the bed-springs and arrange for the weekly towel allowance."
    ]
   },
   {
@@ -569,6 +840,15 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 1189,
+   "passages": [
+    "II “An’ you are pleas wiz Paris, Monsieur’ Astang?” demanded Madame Marotte the next morning as Hastings came into the breakfast-room of the pension, rosy from his plunge in the limited bath above.",
+    "To this Mr. Bladen smiled and said, “They’ve had their day,” in a tone which implied that he was now having his.",
+    "Hastings swallowed the lump in his throat, for the song of the birds and the ripple of water in a Paris gutter brought back to him the sunny meadows of Millbrook."
+   ],
+   "mentions": [
+    "Madame Marotte"
    ]
   },
   {
@@ -631,6 +911,16 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 2458,
+   "passages": [
+    "“Why are you not at Versailles?” she said, with an almost imperceptible acknowledgment of Hastings’ presence.",
+    "Hastings, wondering at her acquaintance with the great Bouguereau, looked at her with respect.",
+    "“It is the custom in the Latin Quarter,” she said with a queer light in her eyes."
+   ],
+   "mentions": [
+    "Dr. Byram",
+    "Love"
    ]
   },
   {
@@ -709,6 +999,19 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 4455,
+   "passages": [
+    "And when Hastings left his easel and came around, he nodded toward the astonished Laffat.",
+    "From the end of the long walk by the northern façade of the Palace came the noise of omnibuses and the cries of the street.",
+    "Then the sentinels began the monotonous cry: “On ferme! on ferme!” and the bugle blew from the barracks in the rue de Tournon."
+   ],
+   "mentions": [
+    "Colette",
+    "Miss Byng",
+    "Monsieur Clifford",
+    "Monsieur Hastings",
+    "Severn"
    ]
   },
   {
@@ -738,6 +1041,19 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 1445,
+   "passages": [
+    "V The month passed quickly for Hastings, and left few definite impressions after it.",
+    "But Cécile, doubtless fascinated by the gaudy flies in Clifford’s book, decided to accept lessons from him in the true art, and presently disappeared up the Ept with Clifford in tow.",
+    "Colette caught another gudgeon and awoke Elliott, who protested and gazed about for the lunch baskets, as Clifford and Cécile came up demanding instant refreshment."
+   ],
+   "mentions": [
+    "Colette",
+    "Elliott",
+    "Miss Byng",
+    "Mr. Bladen",
+    "Valentine"
    ]
   },
   {
@@ -758,6 +1074,17 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2474,
+   "passages": [
+    "VI It was with another quick heart-beat that he awoke next morning, for his first thought was of Valentine.",
+    "Then they rose, and she took his arm with a bright nod to Mile.",
+    "“There are but these things in the world— Thy mouth of fire, Thy breasts, thy hands, thy hair upcurled And my desire.”"
+   ],
+   "mentions": [
+    "Elliott",
+    "Monsieur Clifford",
+    "Valentine"
    ]
   },
   {
@@ -785,6 +1112,17 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1533,
+   "passages": [
+    "I One morning at Julian’s, a student said to Selby, “That is Foxhall Clifford,” pointing with his brushes at a young man who sat before an easel, doing nothing.",
+    "Clifford, open-mouthed, followed her with his eyes; then he looked after Selby, who had turned into the Boulevard St. Germain toward the rue de Seine.",
+    "The bells of St. Sulpice struck the hour, and the Palace of the Luxembourg answered chime on chime."
+   ],
+   "mentions": [
+    "Elliott",
+    "Monsieur Clifford",
+    "Monsieur Rowden"
    ]
   },
   {
@@ -800,6 +1138,33 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1115,
+   "passages": [
+    "Sunday morning, apropos of nothing at all, he thought of Rue Barrée, and ten seconds afterwards he saw her.",
+    "At first he was hardly conscious that he had stopped, then he was scarcely conscious why he had stopped, then he thought he would move on, then he thought he wouldn’t, then he looked at Rue Barrée.",
+    "Then Selby looked at the tips of his boots, the gardener looked at him and the policeman slouched on."
+   ],
+   "mentions": [
+    "Selby"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 972,
+   "passages": [
+    "Then the gardener came in, hat in hand, and a few minutes later Selby stood in the middle of his room, his coat off, his shirt-sleeves rolled up.",
+    "Clifford tried to pretend that he had not heard, while Selby paid bill and tribute without a murmur.",
+    "Selby looked at Clifford with a hunted expression which touched that young man’s heart."
+   ],
+   "mentions": [
+    "Colette",
+    "Elliott",
+    "Monsieur Rowden",
+    "Rue Barrée",
+    "Selby"
    ]
   },
   {
@@ -813,6 +1178,36 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 1917,
+   "passages": [
+    "Bang! went an easel. “ Nom de Dieu !” in French,—“Where in h—l are you goin’!” in English.",
+    "The latter, moodily aware of this, said nothing, but leading the way into the Luxembourg Gardens installed himself upon a bench by the northern terrace and surveyed the landscape with disfavour.",
+    "She turned again and looked at Paris, brilliant, fair, in the sunshine of a perfect day."
+   ],
+   "mentions": [
+    "Colette",
+    "Elliott",
+    "Luxembourg",
+    "Monsieur Julian",
+    "Mr. Clifford",
+    "Rue Barrée"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 2295,
+   "passages": [
+    "But he never found out anything, and finally gave it up as beyond his comprehension, merely qualifying Clifford as an idiot and reserving his opinion of Rue Barrée.",
+    "He turned sharply to the right and crossing the bridge passed the Palais Bourbon at a trot and wheeled into the Boulevard St. Germain.",
+    "For a moment he leaned breathless against the railing—then the window was slowly opened from within."
+   ],
+   "mentions": [
+    "Elliott",
+    "Rue Barrée",
+    "Selby"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "english-fairy-tales",
  "rank": 232,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 7439,
  "title": "English Fairy Tales",
  "author": "",
@@ -12,7 +12,7 @@
  ],
  "minutes": 237,
  "short": "English Fairy Tales",
- "chapters": 88,
+ "chapters": 43,
  "cover": true,
  "authors": [],
  "subjects": [
@@ -31,6 +31,36 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 957,
+   "passages": [
+    "She gave her the money; and the little girl went, bought the candles, and started on her return.",
+    "The bird perched on a tree and sang: “My wicked mother slew me, My dear father ate me, My little brother whom I love Sits below, and I sing above Stick!”"
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 693,
+   "passages": [
+    "An old woman was sweeping her house, and she found a little crooked sixpence.",
+    "So away went the old woman to the haystack and she brought the hay to the cow."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 646,
+   "passages": [
+    "“Where are you going, Jack?” said the cat.",
+    "About this time they came in sight of a house, and Jack told them to keep still while he went up and looked in through the window."
+   ]
+  },
+  {
    "chapter": 4,
    "label": "Chapter 4",
    "people": [
@@ -48,6 +78,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1117,
+   "passages": [
+    "“Here, Jack,” said one, “here's five pounds for you; here, Bill, here's ten pounds for you; here, Bob, here's three pounds for you.”",
+    "Mrs. Vinegar got down as fast as she could, and when she saw the money she jumped for joy.",
+    "Poor Mr. Vinegar, his fingers grew very cold, and, just as he was leaving the town, he met a man with a fine thick pair of gloves."
    ]
   },
   {
@@ -61,6 +97,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1890,
+   "passages": [
+    "She told him that she had not given the child any name, but just Nix Nought Nothing, until he should come home again himself.",
+    "The giant said: “I've got the right one now;” and took Nix Nought Nothing to his own house and brought him up till he was a man.",
+    "Now she knew Nix Nought Nothing in a moment, and hated him because he was the cause of her son's death."
    ]
   },
   {
@@ -74,6 +116,11 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 681,
+   "passages": [
+    "It was not long that Jack waited after receiving the money; he went off as fast as he could walk.",
+    "The wife told him that she had sent it by a soldier to her former husband in Paradise, to buy him leather for cobbling the shoes of the saints and angels of Heaven."
    ]
   },
   {
@@ -87,6 +134,20 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 772,
+   "passages": [
+    "And Sir William came wooing the eldest and won her love and plighted troth with glove and with ring.",
+    "And as she lay there in her beauty a famous harper passed by the mill-dam of Binnorie, and saw her sweet pale face."
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 312,
+   "passages": [
+    "The Mouse went to visit the Cat, and found her sitting behind the hall door, spinning."
    ]
   },
   {
@@ -100,6 +161,32 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1361,
+   "passages": [
+    "But before the dance was done Cap o' Rushes slipt off, and away she went home.",
+    "But, come the evening, Cap o' Rushes said she was too tired to go with them.",
+    "Well, the cook wouldn't at first, but at last she said yes, and Cap o' Rushes made the gruel."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 331,
+   "passages": [
+    "Now, one day this teeny-tiny woman put on her teeny-tiny bonnet, and went out of her teeny-tiny house to take a teeny-tiny walk."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2435,
+   "passages": [
+    "“We've tried that before, and nobody would take you,” said his mother; “we must sell Milky-white and with the money do something, start shop, or something.”",
+    "So Jack climbed and he climbed and he climbed and he climbed and he climbed and he climbed and he climbed till at last he reached the sky.",
+    "But that was all Jack heard, for he rushed off to the beanstalk and climbed down like a house on fire."
    ]
   },
   {
@@ -113,6 +200,11 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 970,
+   "passages": [
+    "There was an old sow with three little pigs, and as she had not enough to keep them, she sent them out to seek their fortune.",
+    "“Oh, in Mr. Smith's Home-field, and if you will be ready tomorrow morning I will call for you, and we will go together, and get some for dinner.”"
    ]
   },
   {
@@ -126,6 +218,11 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 791,
+   "passages": [
+    "It was the demon Beelzebub, whom he had called up to serve him.",
+    "It mounted to his waist, and Beelzebub still kept on bringing barrels full."
    ]
   },
   {
@@ -141,6 +238,22 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 753,
+   "passages": [
+    "But when Titty went to put hers in, the pot tumbled over, and scalded her to death.",
+    "“Oh!” said the window, “Titty's dead, and Tatty weeps, and the stool hops, and the broom sweeps, the door jars, and so I creak.”"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 3556,
+   "passages": [
+    "By this time Jack dressed himself, and said his prayers, and came down laughing; for he was proud, he was, because the thing was done so well.",
+    "This one sent another with him to show him the place; and when the King saw him, he called him in.",
+    "They killed a thief, and sent the best part of it to feed the eagle on his journey over the seas, and had to carry Jack on his back."
    ]
   },
   {
@@ -168,6 +281,12 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 1862,
+   "passages": [
+    "So the little old Woman opened the door, and went in; and well pleased she was when she saw the porridge on the table.",
+    "By this time the Three Bears thought their porridge would be cool enough; so they came home to breakfast.",
+    "But when she heard the little, small, wee voice of the Little, Small, Wee Bear, it was so sharp, and so shrill, that it awakened her at once."
    ]
   },
   {
@@ -181,6 +300,15 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3464,
+   "passages": [
+    "While he was sleeping, the giant, coming there for water, discovered him, and knew him to be the far-famed Jack the Giant-killer by the lines written on the belt.",
+    "The prince went to bed in great sorrow, but Jack's cap of knowledge informed him how it was to be obtained.",
+    "This done, Jack cut off the giant's head, and sent it, with his brother's also, to King Arthur, by a waggoner he hired for that purpose."
+   ],
+   "mentions": [
+    "King Arthur"
    ]
   },
   {
@@ -229,6 +357,11 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 669,
+   "passages": [
+    "“Goodness gracious me!” said Henny-penny; “the sky's a-going to fall; I must go and tell the king.”",
+    "“Oh! we're going to tell the king the sky's a-falling,” said Henny-penny, Cocky-locky, Ducky-daddles and Goosey-poosey."
    ]
   },
   {
@@ -236,16 +369,16 @@
    "label": "Chapter 19",
    "people": [
     {
-     "name": "Childe Rowland",
+     "name": "Burd Ellen",
      "also": [],
-     "line": "And when they had waited and waited a good long time, Childe Rowland, the youngest of Burd Ellen's brothers, wished to go, and went to his mother, the good queen, to ask her to let him go.",
+     "line": "Childe Rowland and his brothers twain Were playing at the ball, And there was their sister Burd Ellen In the midst, among them all.",
      "from": 19,
      "from_label": "Chapter 19"
     },
     {
-     "name": "Burd Ellen",
+     "name": "Childe Rowland",
      "also": [],
-     "line": "Childe Rowland and his brothers twain Were playing at the ball, And there was their sister Burd Ellen In the midst, among them all.",
+     "line": "And when they had waited and waited a good long time, Childe Rowland, the youngest of Burd Ellen's brothers, wished to go, and went to his mother, the good queen, to ask her to let him go.",
      "from": 19,
      "from_label": "Chapter 19"
     },
@@ -256,6 +389,12 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1877,
+   "passages": [
+    "Burd Ellen round about the aisle To seek the ball is gone, But long they waited, and longer still, And she came not back again.",
+    "So Childe Rowland said the two things over and over again, till he knew them by heart, and he thanked the Warlock Merlin and went on his way.",
+    "Burd Ellen looked at Childe Rowland sadly, and shook her head, but she was under a spell, and could not warn him."
    ]
   },
   {
@@ -269,6 +408,12 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1391,
+   "passages": [
+    "The youngest of the three strange lassies was called Molly Whuppie, and she was very clever.",
+    "It turned out to be a king's house: so Molly went in, and told her story to the king.",
+    "The giant's wife begged that Molly would take her up into the sack till she would see what Molly saw."
    ]
   },
   {
@@ -289,6 +434,12 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1945,
+   "passages": [
+    "The lad not being able to answer one of these questions, the Red Ettin took a mallet and knocked him on the head, and turned him into a pillar of stone.",
+    "The monster soon came in, saying: “Snouk but and snouk ben, I find the smell of an earthly man; Be he living, or be he dead, His heart shall be kitchen to my bread.”",
+    "She also took him down into a low room, and there stood a stone pillar, that he had only to touch with his wand, when his brother started into life."
    ]
   },
   {
@@ -337,6 +488,62 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2070,
+   "passages": [
+    "In the days of the great Prince Arthur, there lived a mighty magician, called Merlin, the most learned and skilful enchanter the world has ever seen.",
+    "The cow soon observed Tom's oak-leaf hat, and liking the appearance of it, took poor Tom and the thistle at one mouthful.",
+    "The queen was so enraged at the honours conferred on Sir Thomas that she resolved to ruin him, and told the king that the little knight had been saucy to her."
+   ],
+   "mentions": [
+    "King Arthur"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 32,
+   "passages": [
+    "…But as the gate was open, she went through it, and found no one there. So…"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 447,
+   "passages": [
+    "But Lady Mary was a brave one, she was, and she opened the door, and what do you think she saw?"
+   ],
+   "mentions": [
+    "Lady Mary",
+    "Mr. Fox"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 28,
+   "passages": [
+    "…“But it is not so, nor it was not so,” said Mr. Fox. “And…"
+   ],
+   "mentions": [
+    "Mr. Fox"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 334,
+   "passages": [
+    "“It is not so, nor it was not so,” said Mr. Fox."
+   ],
+   "mentions": [
+    "Lady Mary",
+    "Mr. Fox"
    ]
   },
   {
@@ -350,6 +557,11 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 703,
+   "passages": [
+    "On Wednesday, Jack went out again and hired himself to a cow-keeper, who gave him a jar of milk for his day's work.",
+    "On the next Monday, Lazy Jack went once more, and hired himself to a cattle-keeper, who gave him a donkey for his trouble."
    ]
   },
   {
@@ -363,6 +575,11 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 829,
+   "passages": [
+    "On went Johnny-cake, and by-and-by he came to two well-diggers who looked up from their work and called out: “Where ye going, Johnny-cake?”",
+    "And he set into a gallop after Johnny-cake, who went on and on so fast that the wolf too saw there was no hope of overtaking him, and he too lay down to rest."
    ]
   },
   {
@@ -392,6 +609,12 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1092,
+   "passages": [
+    "One fine summer's day Earl Mar's daughter went into the castle garden, dancing and tripping along.",
+    "So they were married in secret and lived happily in the castle and no one knew that every night Coo-my-dove became Prince Florentine.",
+    "And away she hurries to the cave of Ostree, and after a while comes out as white as white can be and muttering over some burning herbs she brought out of the cave."
    ]
   },
   {
@@ -412,6 +635,14 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 641,
+   "passages": [
+    "When Mr. Miacca got Tommy inside, he pulled him out of the bag and set him down, and felt his arms and legs.",
+    "“Now, that's a thoughtful boy,” said Mrs. Miacca, “only don't be long and be sure to be back for supper.”"
+   ],
+   "mentions": [
+    "Tommy"
    ]
   },
   {
@@ -476,6 +707,22 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 3205,
+   "passages": [
+    "He thought that this waggon must be going to the fine town of London; so he took courage, and asked the waggoner to let him walk with him by the side of the waggon.",
+    "All the company laughed at Dick's odd venture; and Miss Alice, who felt pity for him, gave him some money to buy another cat.",
+    "However, when the captain stroked the cat and called: “Pussy, pussy,” the queen also touched her and cried: “Putty, putty,” for she had not learned English."
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 529,
+   "passages": [
+    "In came a huge huge head, and sat down on the small small neck.",
+    "“How did you get such broad broad feet?” quoth the woman."
    ]
   },
   {
@@ -503,6 +750,41 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1284,
+   "passages": [
+    "Childe Wynd went forth to seek his fortune, and soon after he had gone the queen his mother died.",
+    "But when Childe Wynd heard the news, he swore a mighty oath to rescue his sister and revenge her on her cruel stepmother.",
+    "Then Childe Wynd ordered the ship to be put about, and the witch-queen thought he had given up the attempt."
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 394,
+   "passages": [
+    "“Yes,” says the baker, “I'll give you some bread, But if you eat my meal, I'll cut off your head.”"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 1193,
+   "passages": [
+    "Once upon a time, there was a mighty baron in the North Countrie who was a great magician that knew everything that would come to pass.",
+    "So she went on to the Baron's brother at Scarborough, a noble knight, with whom the Baron's son was staying.",
+    "Then she washed and tidied herself and put the Baron's gold ring on her thumb and went up into the hall."
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 412,
+   "passages": [
+    "Well, then Madge Magpie took some feathers and stuff and lined the nest very comfortably with it."
    ]
   },
   {
@@ -516,6 +798,12 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 1221,
+   "passages": [
+    "So Anne set out, but as she passed through the kitchen she saw a crust, and she took and munched it as she went along.",
+    "The prince went to the stable, saddled his horse, called his hound, jumped into the saddle, and Kate leapt lightly up behind him.",
+    "When the morning sun rose they came in and found Kate sitting down by the fire and cracking her nuts."
    ]
   },
   {
@@ -529,6 +817,21 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 433,
+   "passages": [
+    "At Hilton Hall, long years ago, there lived a Brownie that was the contrariest Brownie you ever knew."
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 1195,
+   "passages": [
+    "The host had watched all this through a crack in the door, and when night came on he put an ass of his own for the precious Neddy of the poor youth.",
+    "That night he fetched down from his attic a table very like that of Jack, and exchanged the two.",
+    "It was soon known through the town that Jack had returned rolling in wealth, and accordingly all the girls in the place set their caps at him."
    ]
   },
   {
@@ -542,6 +845,31 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 806,
+   "passages": [
+    "Dame Goody didn't like the look of the old fellow, but business is business; so she popped on her things, and went down to him.",
+    "In fact, they were up to all kinds of mischief; and Dame Goody knew that she had got into a house of pixies."
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 1116,
+   "passages": [
+    "For she thought she would never be able to find the Well of the World's End, and, if she did, how could she bring home a sieve full of water?",
+    "So the girl agreed, and then the frog said: “Stop it with moss and daub it with clay, And then it will carry the water away;”",
+    "So the girl went and opened the door, and there was the frog from the Well of the World's End."
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 298,
+   "passages": [
+    "At last a funny-looking old gentleman engaged her, and took her home to his house."
    ]
   },
   {
@@ -555,398 +883,12 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
-   ]
-  },
-  {
-   "chapter": 46,
-   "label": "Chapter 46",
-   "people": [
-    {
-     "name": "Mr. Andrew Lang",
-     "also": [],
-     "line": "The “name-guessing wager” is also found in “Peerifool”, printed by Mr. Andrew Lang in Longman's Magazine , July 1889, also Folk-Lore , September, 1890.",
-     "from": 46,
-     "from_label": "Chapter 46"
-    },
-    {
-     "name": "Mr. Clodd",
-     "also": [],
-     "line": "It is clearly the same as Grimm's “Rumpelstiltskin” (No. 14); for other Continental parallels see Mr. Clodd's article, and Cosquin, Contes pop. de Lorraine , i. 269 seq .",
-     "from": 46,
-     "from_label": "Chapter 46"
-    }
-   ]
-  },
-  {
-   "chapter": 47,
-   "label": "Chapter 47",
-   "people": [
-    {
-     "name": "Mr. Clouston",
-     "also": [],
-     "line": "Mr. Clouston devotes the seventh chapter of his Book of Noodles to the Quest of the Three Noodles.",
-     "from": 47,
-     "from_label": "Chapter 47"
-    },
-    {
-     "name": "Prof. Stephens",
-     "also": [],
-     "line": "Parallels .—Prof. Stephens gave a variant from his own memory in Folk-Lore Record , iii. 155, as told in Essex at the beginning of the century.",
-     "from": 47,
-     "from_label": "Chapter 47"
-    }
-   ]
-  },
-  {
-   "chapter": 48,
-   "label": "Chapter 48",
-   "people": [
-    {
-     "name": "Mr. Jones Gives",
-     "also": [],
-     "line": "Mr. Jones Gives part of it in Folk Tales of the Magyars , 418-20, and another version occurs in 4 Notes and Queries , vi. 496.",
-     "from": 48,
-     "from_label": "Chapter 48"
-    }
-   ]
-  },
-  {
-   "chapter": 49,
-   "label": "Chapter 49",
-   "people": [
-    {
-     "name": "Miss Burne",
-     "also": [],
-     "line": "Miss Burne, Shropshire Folk-Lore , 529; also No. xxxiv. infra (“Cat and Mouse”).",
-     "from": 49,
-     "from_label": "Chapter 49"
-    }
-   ]
-  },
-  {
-   "chapter": 51,
-   "label": "Chapter 51",
-   "people": [
-    {
-     "name": "M. Cosquin",
-     "also": [],
-     "line": "Other variants are given by M. Cosquin, Contes pop. de Lorraine , i. 241.",
-     "from": 51,
-     "from_label": "Chapter 51"
-    }
-   ]
-  },
-  {
-   "chapter": 54,
-   "label": "Chapter 54",
-   "people": [
-    {
-     "name": "Prof. Child",
-     "also": [],
-     "line": "For numerous variants in Ballads and Folk Tales, see Prof. Child's English and Scotch Ballads (ed. 1886), i. 125, 493; iii. 499.",
-     "from": 54,
-     "from_label": "Chapter 54"
-    },
-    {
-     "name": "Mr. Allingham",
-     "also": [],
-     "line": "I have used the longer version in Roberts's Legendary Ballads , with one or two touches from Mr. Allingham's shorter and more powerful variant in The Ballad Book .",
-     "from": 54,
-     "from_label": "Chapter 54"
-    }
-   ]
-  },
-  {
-   "chapter": 56,
-   "label": "Chapter 56",
-   "people": [
-    {
-     "name": "King Lear",
-     "also": [],
-     "line": "Parallels .—The beginning recalls “King Lear.",
-     "from": 56,
-     "from_label": "Chapter 56"
-    },
-    {
-     "name": "Mr. Burchell",
-     "also": [],
-     "line": "“Catskin” was told by Mr. Burchell to the young Primroses in “The Vicar of Wakefield,'” and has been elaborately studied by the late H.",
-     "from": 56,
-     "from_label": "Chapter 56"
-    }
-   ]
-  },
-  {
-   "chapter": 60,
-   "label": "Chapter 60",
-   "people": [
-    {
-     "name": "Mr. Batten",
-     "also": [],
-     "line": "The rhymes on the open book have been supplied by Mr. Batten, in whose family, if I understand him rightly, they have been long used for raising the——; something similar occurs in Halliwell, p. 243, as a riddle rhyme.",
-     "from": 60,
-     "from_label": "Chapter 60"
-    },
-    {
-     "name": "Master Virgil",
-     "also": [],
-     "line": "Tunison, Master Virgil , Cincinnati, 1888, p. 30).",
-     "from": 60,
-     "from_label": "Chapter 60"
-    }
-   ]
-  },
-  {
-   "chapter": 61,
-   "label": "Chapter 61",
-   "people": [
-    {
-     "name": "Prof. Müller",
-     "also": [],
-     "line": "No one is likely to contend with Prof. Müller and Sir George Cox, that we have here the detritus of archaic Aryan mythology, a parody of a sun-myth.",
-     "from": 61,
-     "from_label": "Chapter 61"
-    },
-    {
-     "name": "Sir George Cox",
-     "also": [],
-     "line": "No one is likely to contend with Prof. Müller and Sir George Cox, that we have here the detritus of archaic Aryan mythology, a parody of a sun-myth.",
-     "from": 61,
-     "from_label": "Chapter 61"
-    },
-    {
-     "name": "Dr. Tylor",
-     "also": [],
-     "line": "There is little that is savage and archaic to attract the school of Dr. Tylor, beyond the speaking powers of animals and inanimates.",
-     "from": 61,
-     "from_label": "Chapter 61"
-    }
-   ]
-  },
-  {
-   "chapter": 63,
-   "label": "Chapter 63",
-   "people": [
-    {
-     "name": "Mrs. Valentine",
-     "also": [],
-     "line": "Mrs. Valentine!).",
-     "from": 63,
-     "from_label": "Chapter 63"
-    },
-    {
-     "name": "Prof. Dowden",
-     "also": [],
-     "line": "After all, as Prof. Dowden remarks, Southey's memory is kept alive more by “The Three Bears” than anything else, and the text of such a nursery classic should be retained in all its purity.",
-     "from": 63,
-     "from_label": "Chapter 63"
-    }
-   ]
-  },
-  {
-   "chapter": 64,
-   "label": "Chapter 64",
-   "people": [
-    {
-     "name": "Sir Henry Cole",
-     "also": [],
-     "line": "I have taken some hints from “Felix Summerly's” (Sir Henry Cole's) version, 1845.",
-     "from": 64,
-     "from_label": "Chapter 64"
-    }
-   ]
-  },
-  {
-   "chapter": 66,
-   "label": "Chapter 66",
-   "people": [
-    {
-     "name": "Mr. MacRitchie",
-     "also": [],
-     "line": "By the kindness of Mr. MacRitchie, I am enabled to give the reader illustrations of one of the most interesting of these, the Maes-How of Orkney.",
-     "from": 66,
-     "from_label": "Chapter 66"
-    },
-    {
-     "name": "Queen Guinevere",
-     "also": [],
-     "line": "I should add that, on the strength of the reference to Merlin, Jamieson calls Childe Rowland's mother, Queen Guinevere, and introduces references to King Arthur and his Court.",
-     "from": 66,
-     "from_label": "Chapter 66"
-    },
-    {
-     "name": "Prince Prigio",
-     "also": [],
-     "line": "The formula “youngest best,” in which the youngest of three brothers succeeds after the others have failed, is one of the most familiar in folk-tales amusingly parodied by Mr. Lang in his Prince Prigio .",
-     "from": 66,
-     "from_label": "Chapter 66"
-    },
-    {
-     "name": "Mr. Wegg",
-     "also": [],
-     "line": "This begins with verse, then turns to prose, and throughout drops again at intervals into poetry in a friendly way like Mr. Wegg.",
-     "from": 66,
-     "from_label": "Chapter 66"
-    },
-    {
-     "name": "Mr. Gomme",
-     "also": [],
-     "line": "By Mr. Gomme's kindness I am enabled to give an illustration of this.",
-     "from": 66,
-     "from_label": "Chapter 66"
-    }
-   ]
-  },
-  {
-   "chapter": 67,
-   "label": "Chapter 67",
-   "people": [
-    {
-     "name": "Rev. Walter Gregor",
-     "also": [],
-     "line": "Source .— Folk-Lore Journal , ii. p. 68, forwarded by Rev. Walter Gregor.",
-     "from": 67,
-     "from_label": "Chapter 67"
-    }
-   ]
-  },
-  {
-   "chapter": 69,
-   "label": "Chapter 69",
-   "people": [
-    {
-     "name": "Mrs. Hunt",
-     "also": [],
-     "line": "Parallels .—The first fragment at the end of Grimm (ii. 467, of Mrs. Hunt's translation), tells of an innkeeper's wife who had used the liver of a man hanging on the gallows, whose ghost comes to her and tells her what has become of his…",
-     "from": 69,
-     "from_label": "Chapter 69"
-    },
-    {
-     "name": "Mr. Burne-Jones",
-     "also": [],
-     "line": "Mr. Burne-Jones remembers hearing it in his youth in Warwickshire.",
-     "from": 69,
-     "from_label": "Chapter 69"
-    }
-   ]
-  },
-  {
-   "chapter": 70,
-   "label": "Chapter 70",
-   "people": [
-    {
-     "name": "Mr. Hartland",
-     "also": [],
-     "line": "Source .—From the chap-book contained in Halliwell, p. 199, and Mr. Hartland's English Folk and Fairy Tales .",
-     "from": 70,
-     "from_label": "Chapter 70"
-    },
-    {
-     "name": "M. Gaston",
-     "also": [],
-     "line": "M. Gaston Paris has a monograph on “Tom Thumb.”",
-     "from": 70,
-     "from_label": "Chapter 70"
-    }
-   ]
-  },
-  {
-   "chapter": 73,
-   "label": "Chapter 73",
-   "people": [
-    {
-     "name": "Uncle Remus",
-     "also": [],
-     "line": "“The Fate of Mr. Jack Sparrow” in Uncle Remus is similar to that of Johnny-Cake.",
-     "from": 73,
-     "from_label": "Chapter 73"
-    },
-    {
-     "name": "Mr. Jack Sparrow",
-     "also": [],
-     "line": "“The Fate of Mr. Jack Sparrow” in Uncle Remus is similar to that of Johnny-Cake.",
-     "from": 73,
-     "from_label": "Chapter 73"
-    }
-   ]
-  },
-  {
-   "chapter": 75,
-   "label": "Chapter 75",
-   "people": [
-    {
-     "name": "Mrs. Abrahams",
-     "also": [],
-     "line": "Mrs. Abrahams remembers one occasion well when she nearly caught sight of Mr. Miacca, just after he had left her a gift; she saw his shadow in the shape of a bright light passing down the garden.",
-     "from": 75,
-     "from_label": "Chapter 75"
-    }
-   ]
-  },
-  {
-   "chapter": 80,
-   "label": "Chapter 80",
-   "people": [
-    {
-     "name": "Mr. Baring-Gould",
-     "also": [],
-     "line": "Mr. Baring-Gould, who was one of the pioneers of the study of folk-tales in this country, has given a large number of instances of “the pre-ordained marriage” in folk-tales in Henderson, l.c.",
-     "from": 80,
-     "from_label": "Chapter 80"
-    },
-    {
-     "name": "Prof. Köhler",
-     "also": [],
-     "line": "“Letters to kill bearer” have been traced from Homer downwards by Prof. Köhler on Gonzenbach, ii. 220, and “the substituted letter” by the same authority in Occ. u.",
-     "from": 80,
-     "from_label": "Chapter 80"
-    }
-   ]
-  },
-  {
-   "chapter": 81,
-   "label": "Chapter 81",
-   "people": [
-    {
-     "name": "Mr. Swainson",
-     "also": [],
-     "line": "….—English popular tradition is curiously at variance about the magpie's nidificatory powers, for another legend given by Mr. Swainson represents her as refusing to be instructed by the birds and that is why she does not make a good nest.",
-     "from": 81,
-     "from_label": "Chapter 81"
-    }
-   ]
-  },
-  {
-   "chapter": 85,
-   "label": "Chapter 85",
-   "people": [
-    {
-     "name": "Mrs. Bray",
-     "also": [],
-     "line": "Source .—Mrs. Bray, The Tamar and the Tavy , i. 174 (letters to Southey), as quoted by Mr. Hartland in Folk-Lore , i. 207-8.",
-     "from": 85,
-     "from_label": "Chapter 85"
-    },
-    {
-     "name": "M. Sebillot",
-     "also": [],
-     "line": "…in Folk-Lore , i. 209, seq. ; the most interesting of these is from Gervase of Tilbury (xiii. cent.), Otia Imper. , iii. 85, and three Breton tales given by M. Sebillot ( Contes , ii. 42; Litt. orale , 23; Trad. et Superst. , i. 109).",
-     "from": 85,
-     "from_label": "Chapter 85"
-    }
-   ]
-  },
-  {
-   "chapter": 88,
-   "label": "Chapter 88",
-   "people": [
-    {
-     "name": "Frau Holle",
-     "also": [],
-     "line": "The contrasted fates of two step-sisters, is the Frau Holle (Grimm, No. 24) type of Folk-tale studied by Cosquin, i. 250, seq.",
-     "from": 88,
-     "from_label": "Chapter 88"
-    }
+   ],
+   "words": 1404,
+   "passages": [
+    "Long before Arthur and the Knights of the Round Table, there reigned in the eastern part of England a king who kept his Court at Colchester.",
+    "This king finding that she was the King of Colchester's daughter, ordered some chariots to be got ready, that he might pay the king, his father-in-law, a visit.",
+    "“I am,” said she, “the King of Colchester's daughter-in-law.”"
    ]
   }
  ]

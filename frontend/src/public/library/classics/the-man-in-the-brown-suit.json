@@ -1,7 +1,7 @@
 {
  "slug": "the-man-in-the-brown-suit",
  "rank": 46,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 61168,
  "title": "The Man in the Brown Suit",
  "author": "Agatha Christie",
@@ -95,6 +95,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1706,
+   "passages": [
+    "Papa did not care for modern man—even Neolithic Man he despised as a mere herder of cattle, and he did not rise to enthusiasm until he reached the Mousterian period.",
+    "That enterprising newspaper, the Daily Budget, being hard up for something spicy, immediately brought itself out with large headlines.",
+    "It is possible that there are many people in the world who have never heard of the finding of an antique skull at the Broken Hill Mine in Northern Rhodesia."
    ]
   },
   {
@@ -122,6 +128,32 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1842,
+   "passages": [
+    "And it hurt me that Papa should have died just when the interest of life was at its height for him.",
+    "“Who would not be kind to one so young and charming?” said Mr. Flemming gallantly.",
+    "“Anna the Adventuress,” I said aloud, nodding at my reflection."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Professor Peterson"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1769,
+   "passages": [
+    "The Riviera was all right, of course, because one met all one’s friends there.",
+    "And yet most men begin to wear their winter overcoats before January, and consequently by this time the smell ought to have worn off.",
+    "That seemed to me to make my duty clear, and when Mr. Flemming heard my story he quite agreed with me."
+   ],
+   "mentions": [
+    "Mr. Flemming",
+    "Mrs. Flemming",
+    "Sir Eustace Pedler"
    ]
   },
   {
@@ -149,6 +181,15 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1601,
+   "passages": [
+    "She produced an order from the house-agents, and, as was the usual custom, Mrs. James gave her the keys of the house.",
+    "My request took some time to understand, as I had inadvertently selected the department for lost umbrellas, but eventually I was ushered into a small room and presented to Detective Inspector Meadows.",
+    "I’ve worked in Hospital during the war, and I’ve seen doctors handle bodies."
+   ],
+   "mentions": [
+    "Sir Eustace Pedler"
    ]
   },
   {
@@ -162,6 +203,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 978,
+   "passages": [
+    "Without giving myself time to reflect, I walked straight to the house of Lord Nasby.",
+    "“If you’ve found ‘The Man in the Brown Suit,’ write to the Editor,” he interrupted hastily.",
+    "They persisted in regarding the whole thing as having nothing to do with the Marlow affair, so I thought that in the circumstances I was justified in retaining the paper."
+   ],
+   "mentions": [
+    "Lord Nasby",
+    "Miss Beddingfeld"
    ]
   },
   {
@@ -182,6 +233,33 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1896,
+   "passages": [
+    "Who’s Who , Whitaker, a Gazetteer, a History of Scotch Ancestral Homes, and Somebody or other’s British Isles.",
+    "“Well, of course there’s Sir Eustace Pedler’s place,” said the man doubtfully.",
+    "The victim of the accident (the Moth Ball man, as I called him to myself) and the foreign woman, Mrs. de Castina, or whatever her real name was, had had an assignation to meet at the Mill House."
+   ],
+   "mentions": [
+    "Lord Nasby",
+    "Mrs. James",
+    "Sir Eustace Pedler"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1269,
+   "passages": [
+    "It was likely that the police would be reticent on the subject if he had, but on consideration I decided it was unlikely.",
+    "Very elated, I left the house, returned the keys to Mrs. James and made my way as quickly as possible to the station.",
+    "All Carton’s effects had been gone over very carefully in the hopes of finding something that might throw light upon his state of mind."
+   ],
+   "mentions": [
+    "Mr. Flemming",
+    "Mrs. James",
+    "Sir Eustace Pedler"
    ]
   },
   {
@@ -211,6 +289,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1996,
+   "passages": [
+    "All this because Guy Pagett came into my bedroom this morning with a telegram in his hand and a face as long as a mute at a funeral.",
+    "To begin with, I met Augustus Milray, the most perfect example of an old ass the present Government has produced.",
+    "You have large interests in Rhodesia, I know, and the question of Rhodesia joining in the Union is one in which you have a vital interest."
+   ],
+   "mentions": [
+    "Sir Eustace Pedler"
    ]
   },
   {
@@ -254,6 +341,54 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3247,
+   "passages": [
+    "There was, I said, a great demand for parlourmaids in South Africa.",
+    "The following morning, to my surprise, after taking a few turns round the deck with her attentive companion, Mrs. Blair came to a halt by my chair.",
+    "“That’s just what I say, Sir Eustace, we must have somewhere to work——” Here I parted company from them, and went below to see if my removal was in progress."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Miss Beddingfeld",
+    "Mr. Pagett",
+    "Mrs. Flemming",
+    "Sir Eustace Pedler"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1411,
+   "passages": [
+    "Thus attired I felt that I could spring up and take an active part in anything that happened.",
+    "Then I saw something that made me catch my breath, a small scarlet spot on the floor.",
+    "“I wish to God you hadn’t!” he said explosively."
+   ],
+   "mentions": [
+    "Mr. Pagett"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2165,
+   "passages": [
+    "“Here’s your Colonel,” I said, as the tall soldierly figure of Colonel Race appeared on the deck.",
+    "After lunch, when I came up to the lounge for coffee, I noticed Sir Eustace and Pagett sitting with Mrs. Blair and Colonel Race.",
+    "“He’s been with you some time, hasn’t he, Sir Eustace?” asked Colonel Race."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Beddingfeld",
+    "Mr. Chichester",
+    "Mr. Pagett",
+    "Mrs. Blair",
+    "Rev. Edward Chichester",
+    "Sir Eustace Pedler"
    ]
   },
   {
@@ -267,6 +402,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1860,
+   "passages": [
+    "Guy Pagett struggled up on deck after we left Madeira and began babbling in a hollow voice about work.",
+    "“I’m sorry the Captain didn’t turn out for you this time,” I said sarcastically.",
+    "“Surely you will not go in fancy dress?” said Pagett, in tones of horror."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Beddingfeld",
+    "Mr. Chichester",
+    "Mrs. Blair"
    ]
   },
   {
@@ -298,6 +446,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1894,
+   "passages": [
+    "Anne Beddingfeld had concocted a gipsy costume for herself, and looked extraordinarily well.",
+    "“Ah, South Africa,” I said sentimentally, and began to quote from a recent speech of mine at the Colonial Institute.",
+    "At the same time a sensational robbery was found to have taken place at De Beers."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "John",
+    "Miss Beddingfeld",
+    "Mrs. Blair"
    ]
   },
   {
@@ -325,6 +486,82 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2265,
+   "passages": [
+    "It was on the night of the Fancy Dress dance that I decided that the time had come for me to confide in some one.",
+    "You say that in Sir Eustace’s secretary—not that long-faced Pagett, the other one—you recognized the man who was stabbed and came into your cabin for shelter?",
+    "The purser expressed his regrets that she wasn’t on board in a most heart-felt fashion when he gave me her cabin, and then Colonel Race told me a lot about her."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Mr. Pagett",
+    "Mrs. Blair",
+    "Mrs. Flemming",
+    "Rev. Edward Chichester"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1660,
+   "passages": [
+    "Was it Sir Eustace who had been subjected to a test, or had the story been told for my benefit?",
+    "Cable to Lord Nasby that you have found ‘The Man in the Brown Suit,’ and your fortune’s made, Anne!",
+    "“You’re very un-English, Gipsy girl,” she said at last."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Lord Nasby",
+    "Lucas",
+    "Mr. Rayburn",
+    "Sir Eustace Pedler",
+    "Sir Laurence Eardsley",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2887,
+   "passages": [
+    "But more than ever I wondered how much Colonel Race knew.",
+    "“That’s settled,” said Suzanne at last, getting up and stretching herself with a big yawn.",
+    "Anyway, Chichester was a flabby creature who might use a knife at a pinch, but who would have little strength in his bare hands."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Lucas",
+    "Miss Beddingfeld",
+    "Mr. Chichester",
+    "Mr. Pagett",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1629,
+   "passages": [
+    "To put the lid on everything, Guy Pagett must needs engage in a drunken brawl the last night.",
+    "Why I ever let that bleating old fool Milray embroil me in the matter I can’t think.",
+    "He bustled out to the police station, sent innumerable cables, and brought a herd of English and Dutch officials to drink whiskies and sodas at my expense."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Beddingfeld",
+    "Mr. Milray",
+    "Mr. Rayburn",
+    "Mrs. Blair"
    ]
   },
   {
@@ -345,6 +582,21 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2308,
+   "passages": [
+    "I’m not very good at expressing these things, but I knew well enough that I had found, if only for a fleeting moment, the thing that I had been looking for ever since I left Little Hampsly.",
+    "When I thought of Little Hampsly in January, the mud knee-deep, and the sure-to-be-falling rain, I hugged myself with delight.",
+    "He went on to say that his wife would be delighted if I would come out and have tea with them that afternoon at their Villa at Muizenberg."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Miss Beddingfeld",
+    "Mr. Pagett",
+    "Mr. Rayburn",
+    "Professor Beddingfeld",
+    "Rev. Edward Chichester",
+    "Suzanne"
    ]
   },
   {
@@ -358,6 +610,18 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2426,
+   "passages": [
+    "All the things that Rayburn had said that morning came back to me with unpleasant distinctness.",
+    "One of them was that of my Dutch friend, the other I could not for the moment recognize, though it seemed vaguely familiar.",
+    "“Good,” said Chichester, and there was a sound as though he pushed back his chair."
+   ],
+   "mentions": [
+    "Mr. Chichester",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Suzanne"
    ]
   },
   {
@@ -371,6 +635,41 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3107,
+   "passages": [
+    "“Do you feel that you would really recognize Chichester again—in any other disguise, I mean?” asked Suzanne.",
+    "Sir Eustace looked at me, sighed deeply, then opened the door of the adjoining room and called to Pagett.",
+    "“He must be a very handsome fellow,” said Sir Eustace plaintively."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Beddingfeld",
+    "Mr. Pagett",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2298,
+   "passages": [
+    "My victory over Guy Pagett took on another aspect.",
+    "Once Harry Rayburn had saved me, once I had saved myself—but I felt suddenly that the odds were heavily against me.",
+    "It was just on eleven, and at eleven the mail train left for Rhodesia bearing with it the influential friends who might otherwise come to my rescue."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Pettigrew",
+    "Mr. Pagett",
+    "Mr. Rayburn",
+    "Sir Eustace Pedler",
+    "Suzanne"
    ]
   },
   {
@@ -384,6 +683,38 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1592,
+   "passages": [
+    "She jumped on board the train at the last minute, puffing like a steam-engine for all the world as though she’d been running a race—and yet Pagett told me that he’d seen her off to Durban last night!",
+    "“I’m glad I changed my mind,” said Anne, sighing contentedly, and looking round.",
+    "To judge by the jabbering that went on nearly all night in Mrs. Blair’s cabin, she must have been reading aloud all her special articles for years to come."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Pettigrew",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Sir Eustace Pedler"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1439,
+   "passages": [
+    "South African trains don’t hoot or get excited when they are going to start off again.",
+    "“I’ve always heard that he made his money in some way he isn’t anxious to talk about,” said Suzanne thoughtfully.",
+    "With Suzanne’s full approval, I sent a long cable from De Aar."
+   ],
+   "mentions": [
+    "Colonel Race",
+    "Lord Nasby",
+    "Mr. Rayburn",
+    "Sir Eustace Pedler",
+    "Suzanne"
    ]
   },
   {
@@ -397,6 +728,22 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3699,
+   "passages": [
+    "To return to our expedition, after Sir Eustace had backed out, Miss Pettigrew said she would remain at home in case he might want her.",
+    "She agreed doubtfully, but said we would discuss it again when we got to the Falls.",
+    "Just before half-past two, Colonel Race called me out from the “office” and pointed to a bouquet-shaped white mist that hovered over one portion of the bush."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Miss Beddingfeld",
+    "Miss Pettigrew",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Papa",
+    "Suzanne"
    ]
   },
   {
@@ -410,6 +757,22 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2965,
+   "passages": [
+    "In the end I took the boat and came ashore and tramped down towards the Falls.",
+    "They’re only acquaintances really—even Suzanne.",
+    "“You look like a witch, Anne,” he said at last, and there was something in his voice that had never been there before."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Falls",
+    "Lucas",
+    "Miss Beddingfeld",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Suzanne"
    ]
   },
   {
@@ -425,6 +788,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3041,
+   "passages": [
+    "The result was, as you know, that those two young men went off to South America together, prospecting for diamonds.",
+    "Carton now proposed that I should make a bargain with Anita Grünberg, or Nadina, as she now called herself.",
+    "Then suddenly in walked Anita Grünberg, Nadina—whatever you like to call her."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Falls",
+    "Harry",
+    "Lucas",
+    "Mr. Rayburn",
+    "Sir Eustace Pedler",
+    "Sir Laurence Eardsley"
    ]
   },
   {
@@ -445,6 +824,101 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2369,
+   "passages": [
+    "You saw Pagett left behind at Cape Town—by no possible means could he have arrived here before the following Wednesday.",
+    "“We’ll take the canoe, not the motor-boat——” Harry began, when suddenly he stopped dead and held up his hand.",
+    "That was the way I came into Livingstone, slung across his shoulder like a sack of coals."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Dutchman",
+    "Harry",
+    "Miss Pettigrew",
+    "Mr. Carton",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1607,
+   "passages": [
+    "At 3 a.m. an exquisitely dressed young man looking like a musical-comedy hero of the Wild West entered my compartment and asked where I was going.",
+    "At any rate, I had been partly right— he had been out for a stroll, but he hadn’t taken Anne with him.",
+    "If I were this young fellow, I should certainly kick Race off the island if he came asking questions about my love affairs."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Falls",
+    "Miss Pettigrew",
+    "Mrs. Blair"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2137,
+   "passages": [
+    "When I went to the Assembly before leaving Cape Town, I listened to a gray-haired gentleman with a drooping moustache who looked exactly like the Mock Turtle in Alice in Wonderland.",
+    "Admire the architecture of the Union buildings and listen to the echoes of the shooting round Johannesburg?",
+    "Without stopping to reflect that Anne might have excellent reasons for her misleading statements, I gave myself up to the pleasure of scoring off Race."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Falls",
+    "Harry",
+    "Johannesburg",
+    "Lucas",
+    "Miss Beddingfeld",
+    "Miss Pettigrew",
+    "Mr. Rayburn",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1548,
+   "passages": [
+    "“You always did suspect Colonel Race,” she said thoughtfully, when I had finished.",
+    "You see, as soon as I began to suspect Colonel Race, I was terribly upset about the diamonds.",
+    "His mind detached itself from the peculiarities of Sir Eustace and his own justification and came to rest on me."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Falls",
+    "Harry",
+    "Johannesburg",
+    "Miss Beddingfeld",
+    "Mr. Pagett",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1668,
+   "passages": [
+    "He next proceeded to bore me with a long pointless story about the Kilmorden.",
+    "“He and Miss Pettigrew went into that corner curio-shop——” I uttered an involuntary exclamation.",
+    "You went to Florence——” “Then you don’t know after all—and you didn’t recognize me!"
+   ],
+   "mentions": [
+    "Johannesburg",
+    "Miss Beddingfeld",
+    "Miss Pettigrew",
+    "Mr. Rayburn",
+    "Mrs. Blair"
    ]
   },
   {
@@ -465,6 +939,75 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3664,
+   "passages": [
+    "Then, by the time the murder was discovered, I was back again in Cannes, with nobody dreaming that I’d ever left the Riviera.",
+    "“That’s just it,” said Sir Eustace softly.",
+    "“May I ask you a few questions, Sir Eustace,” I said, after a minute or two of silence."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Dutchman",
+    "Falls",
+    "General Smuts",
+    "Harry",
+    "Johannesburg",
+    "John",
+    "Kafir",
+    "Miss Beddingfeld",
+    "Miss Pettigrew",
+    "Mr. Carton",
+    "Mr. Chichester",
+    "Mr. Pagett",
+    "Mr. Rayburn",
+    "Sir Eustace Pedler",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2109,
+   "passages": [
+    "But, my dear Anne, the diamonds have been in my possession ever since I left the Falls—though I only discovered the fact yesterday.",
+    "Sir Eustace uttered a sigh of relief and wiped his forehead with a handkerchief.",
+    "It means that when your tool, Madame Nadina, turned against you, you planned to do away with her—and at last we shall be able to bring the crime home to you."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Falls",
+    "Harry",
+    "Johannesburg",
+    "Lady Pedler",
+    "Madame Nadina",
+    "Miss Pettigrew",
+    "Mr. Rayburn",
+    "Mrs. Blair",
+    "Rev. Edward Chichester",
+    "Suzanne"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 1168,
+   "passages": [
+    "Our place of refuge was a farm some twenty miles or so from Johannesburg—right out on the veld.",
+    "It was not until he said “Good morning, Anne,” that I became aware of his presence.",
+    "Then Colonel Race asked suddenly for Harry."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Harry",
+    "Johannesburg",
+    "John",
+    "Lucas"
    ]
   },
   {
@@ -478,6 +1021,21 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1087,
+   "passages": [
+    "With his last words Colonel Race had swung away and left us.",
+    "There Suzanne was waiting to greet me, and we disembowelled the big giraffe together.",
+    "And, oh, Harry, you never asked me, but I’m not making a sacrifice at all!"
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Falls",
+    "Harry",
+    "Lucas",
+    "Mr. Carton",
+    "Suzanne"
    ]
   },
   {
@@ -498,6 +1056,19 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1040,
+   "passages": [
+    "Before me, on the rough wooden table, is the letter that Suzanne wrote me.",
+    "Our friend Race wasn’t quite as clever as he thought himself, was he?",
+    "She pointed out to me that Sir Eustace’s whole life was actuated by a desire to be safe and comfortable."
+   ],
+   "mentions": [
+    "Anne Beddingfeld",
+    "Colonel Race",
+    "Harry",
+    "Papa",
+    "Suzanne"
    ]
   }
  ]

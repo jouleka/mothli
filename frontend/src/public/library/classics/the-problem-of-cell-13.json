@@ -1,7 +1,7 @@
 {
  "slug": "the-problem-of-cell-13",
  "rank": 48,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 57669,
  "title": "The Problem of Cell 13",
  "author": "Jacques Futrelle",
@@ -74,6 +74,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 7407,
+   "passages": [
+    "\"Joseph Ballard,\" said one of the jailers.",
+    "While Dr. Ransome and Mr. Fielding sat waiting the guard at the outer gate came in with a special delivery letter.",
+    "So I wrote a note on a piece of linen I tore from my shirt, addressed it to Dr. Ransome, tied a five-dollar bill around it and threw it out the window."
    ]
   },
   {
@@ -159,6 +165,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6538,
+   "passages": [
+    "\"When Henley took the suite he requested that all the electric lighting apparatus be removed from his apartments,\" he went on.",
+    "\"You are in the engine room or near it all night every night?\" began The Thinking Machine.",
+    "Perplexed by his instructions, but confident of results, Hatch left The Thinking Machine."
+   ],
+   "mentions": [
+    "Mr. Hatch",
+    "Professor Van Dusen"
    ]
   },
   {
@@ -186,6 +202,24 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 6353,
+   "passages": [
+    "The Thinking Machine stared steadily into the eager, exultant eyes of the newspaper man until Hatch at last began to fear that he had been precipitate.",
+    "The Thinking Machine had stepped in front of him, and now stood there with his back to the door.",
+    "Mr. Hatch had reason to believe he knew her because of his actions when informed of her death."
+   ],
+   "mentions": [
+    "Miss Austin",
+    "Miss Lipscomb",
+    "Miss Regnier",
+    "Mr. Cabell",
+    "Mr. Hatch",
+    "Mr. Henley",
+    "Mr. Mallory",
+    "Professor Van Dusen",
+    "Southerner",
+    "Thinking Machine"
    ]
   },
   {
@@ -231,6 +265,19 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 5007,
+   "passages": [
+    "When John Doane of Nowhere--to all practical purposes--left the home of The Thinking Machine he bore instructions of divers kinds.",
+    "The flash of realization which had been on Doane's face passed, and there came infinite weariness--the weariness of one who is ill.",
+    "When the waiter had gone, Hatch leaned over and looked Doane straight in the eyes."
+   ],
+   "mentions": [
+    "Bill",
+    "Detective Mallory",
+    "Mr. Hatch",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   },
   {
@@ -290,6 +337,21 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 5893,
+   "passages": [
+    "The Thinking Machine received the telegram, and the man, who gave to Martha the name of Manning, was announced.",
+    "Then, still seeking a man who knew Bell personally, I sent him out walking with Hatch.",
+    "\"A man who is frantically in love with Marguerite,\" said Reid, with a smile."
+   ],
+   "mentions": [
+    "Detective Mallory",
+    "Mr. Hatch",
+    "Mr. Mallory",
+    "Mr. Manning",
+    "Mrs. Preston Bell",
+    "Pittsburg",
+    "Thinking Machine"
    ]
   },
   {
@@ -338,6 +400,23 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 5993,
+   "passages": [
+    "Reid said he, too, had stepped out of the automobile, and after exchanging a few words with Miss Melrose went into the inn.",
+    "For fifteen minutes Hatch silently looked on as The Thinking Machine worked over the unconscious man.",
+    "\"It's a most extraordinary case,\" The Thinking Machine said, \"much more extraordinary than you can imagine.\""
+   ],
+   "mentions": [
+    "Charles Reid",
+    "Detective Mallory",
+    "Dr. Leonard",
+    "Miss Dow",
+    "Miss Melrose",
+    "Mr. Hatch",
+    "Mr. Mallory",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   },
   {
@@ -409,6 +488,26 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 6381,
+   "passages": [
+    "He had hoped for a moment that The Thinking Machine had asked the question as a preliminary to something else, but that was apparently all.",
+    "There was a little pause as Reid and Curtis came face to face, but neither spoke.",
+    "Hutchinson Hatch, reporter, stood beside the City Editor's desk, smoking and waiting patiently for that energetic gentleman to dispose of several matters in hand."
+   ],
+   "mentions": [
+    "Charles Reid",
+    "Detective Mallory",
+    "Dr. Leonard",
+    "Hutchinson Hatch",
+    "Jack Curtis",
+    "Miss Dow",
+    "Miss Melrose",
+    "Mr. Curtis",
+    "Mr. Hatch",
+    "Mr. Mallory",
+    "Mr. Reid",
+    "Thinking Machine"
    ]
   },
   {
@@ -438,6 +537,20 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 6409,
+   "passages": [
+    "It was ten o'clock that morning when Hutchinson Hatch called on Professor Augustus S.",
+    "\"It is reasonable to suppose, then, that there was a third man and that he got away with the jewels?\" asked Ernest Weston.",
+    "He found a wooden box, about eight inches square, and handed it to The Thinking Machine."
+   ],
+   "mentions": [
+    "Hutchinson Hatch",
+    "Miss Katherine Everard",
+    "Mr. Hatch",
+    "Mr. Weston",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   },
   {
@@ -493,6 +606,22 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 7221,
+   "passages": [
+    "\"Mr. Weston got him all right,\" said the constable, and there was satisfaction in his tone.",
+    "The cashier thrust the sheet of paper on which he had been working into his pocket and took the memorandum which Dunston offered.",
+    "He thrust the handkerchief at Hatch, took his own handkerchief, briskly scrubbed his hands with it, and also passed that to Hatch."
+   ],
+   "mentions": [
+    "Detective Mallory",
+    "Ernest Weston",
+    "George Weston",
+    "Hutchinson Hatch",
+    "Mr. Hatch",
+    "Mr. Weston",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   },
   {
@@ -527,6 +656,25 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 7236,
+   "passages": [
+    "Immediately after The Thinking Machine left the bank Hatch appeared and inquired for him.",
+    "\"Then Charles Burton,\" the inexorable voice went on, calmly; as if in mere discussion of a problem of mathematics.",
+    "Miss Clarke sat sobbing, while Dunston stood near her studying the toe of his shoe."
+   ],
+   "mentions": [
+    "Detective Mallory",
+    "Dunston",
+    "George Weston",
+    "Hutchinson Hatch",
+    "Miss Clarke",
+    "Miss Willis",
+    "Mr. Fraser",
+    "Mr. Hatch",
+    "President Fraser",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   },
   {
@@ -554,6 +702,24 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 7685,
+   "passages": [
+    "First he saw the bank clerk, Victor Willis, who Miss Stanford had said loved Grace Field, and whom Hatch suspected Miss Stanford loved.",
+    "On the following morning when Hatch arose he picked up a paper and went to breakfast.",
+    "The Thinking Machine went on into the little bedroom which Hatch had searched."
+   ],
+   "mentions": [
+    "Detective Mallory",
+    "George Weston",
+    "Hutchinson Hatch",
+    "Miss Field",
+    "Miss Stanford",
+    "Mr. Hatch",
+    "Mr. Mallory",
+    "Mr. Willis",
+    "Professor Van Dusen",
+    "Thinking Machine"
    ]
   }
  ]

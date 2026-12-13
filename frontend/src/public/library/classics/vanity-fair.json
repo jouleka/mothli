@@ -1,7 +1,7 @@
 {
  "slug": "vanity-fair",
  "rank": 172,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 599,
  "title": "Vanity Fair",
  "author": "William Makepeace Thackeray",
@@ -168,6 +168,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2667,
+   "passages": [
+    "\"It is Mrs. Sedley's coach, sister,\" said Miss Jemima.",
+    "\"For Becky Sharp,\" answered Jemima, trembling very much, and blushing over her withered face and neck, as she turned her back on her sister.",
+    "\"Heaven bless you, my child,\" said she, embracing Amelia, and scowling the while over the girl's shoulder at Miss Sharp."
    ]
   },
   {
@@ -271,6 +277,22 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3862,
+   "passages": [
+    "If the Doctor, with a large birch, had appeared bodily to him, even at the age of threescore and eight, and had said in awful voice, \"Boy, take down your pant—\"?",
+    "By the side of many tall and bouncing young ladies in the establishment, Rebecca Sharp looked like a child.",
+    "And when at length home was reached, Miss Amelia Sedley skipped out on Sambo's arm, as happy and as handsome a girl as any in the whole big city of London."
+   ],
+   "mentions": [
+    "Becky",
+    "Jemima",
+    "Minerva",
+    "Miss Pinkerton",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Miss Swartz",
+    "Mr. Sambo"
    ]
   },
   {
@@ -305,6 +327,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2920,
+   "passages": [
+    "\"It's only your sister, Joseph,\" said Amelia, laughing and shaking the two fingers which he held out.",
+    "Before he went to India he was too young to partake of the delightful pleasures of a man about town, and plunged into them on his return with considerable assiduity.",
+    "\"Oh, excellent!\" said Rebecca, who was suffering tortures with the cayenne pepper."
+   ],
+   "mentions": [
+    "Joseph Sedley",
+    "Miss Pinkerton",
+    "Miss Sharp",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Sedley",
+    "Rebecca Sharp"
    ]
   },
   {
@@ -412,6 +449,23 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5171,
+   "passages": [
+    "Nor was it with the chiefs of the family alone that Miss Sharp found favour.",
+    "At this, I don't know in the least for what reason, Mrs. Sedley looked at her husband and laughed.",
+    "\"You would not have listened to me,\" she said to Mr. Osborne (though she knew she was telling a fib), \"had you heard Rebecca first.\""
+   ],
+   "mentions": [
+    "Joe",
+    "Joseph Sedley",
+    "Miss Pinkerton",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Sedley",
+    "Rebecca Sharp"
    ]
   },
   {
@@ -510,6 +564,24 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4335,
+   "passages": [
+    "\"Your father's only a merchant, Osborne,\" Dobbin said in private to the little boy who had brought down the storm upon him.",
+    "\"What a licking I shall get when it's over,\" young Osborne thought, picking up his man.",
+    "\"Modesty! pooh,\" said the stout gentleman, casting a vainqueur look at Miss Sharp."
+   ],
+   "mentions": [
+    "Dr. Swishtail",
+    "Emmy",
+    "George Osborne",
+    "Jos Sedley",
+    "Miss Cutler",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Osborne",
+    "Mrs. Sedley",
+    "Papa"
    ]
   },
   {
@@ -572,6 +644,28 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5062,
+   "passages": [
+    "The argument stands thus—Osborne, in love with Amelia, has asked an old friend to dinner and to Vauxhall—Jos Sedley is in love with Rebecca.",
+    "That next morning, which Rebecca thought was to dawn upon her fortune, found Sedley groaning in agonies which the pen refuses to describe.",
+    "Osborne said to his friend's remonstrances, when they quitted the invalid, leaving him under the hands of Doctor Gollop."
+   ],
+   "mentions": [
+    "Emmy",
+    "George Osborne",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Osborne",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Blenkinsop",
+    "Mrs. Sedley",
+    "Papa",
+    "Rebecca Sharp",
+    "William Dobbin"
    ]
   },
   {
@@ -690,6 +784,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3182,
+   "passages": [
+    "\"Take this basket and shawl, if you please, and open the door,\" said Miss Sharp, and descended from the carriage in much indignation.",
+    "\"And like me none the worse, Miss Sharp,\" said the old gentleman, with an air almost of politeness.",
+    "\"I shouldn't like to sleep in this yeer bed without a good conscience, Miss,\" said the old woman."
+   ],
+   "mentions": [
+    "Joe",
+    "Miss Sharp",
+    "Mr. Sedley",
+    "Rebecca Sharp",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -807,6 +914,26 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3816,
+   "passages": [
+    "\"But won't I flog 'em on to Squashmore, when I take the ribbons?\" said the young Cantab.",
+    "\"This is the new governess, Mr. Crawley,\" said Lady Crawley, coming forward and taking my hand.",
+    "While we were enjoying our repast, Sir Pitt took occasion to ask what had become of the shoulders of the mutton."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Cambridge",
+    "Lady Crawley",
+    "Miss Pinkerton",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Queen Bess",
+    "Queen Elizabeth",
+    "Rebecca Sharp",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -904,6 +1031,26 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2965,
+   "passages": [
+    "Sir Pitt Crawley was a philosopher with a taste for what is called low life.",
+    "Mr. Pitt took after the noble Binkies, from whom he was descended, and was a very polite and proper gentleman.",
+    "As he would not pay honest agents at his granite quarry, he had the satisfaction of finding that four overseers ran away, and took fortunes with them to America."
+   ],
+   "mentions": [
+    "Baronet",
+    "Lady Crawley",
+    "Lord Binkie",
+    "Miss Crawley",
+    "Miss Sharp",
+    "Mr. Crawley",
+    "Mr. Pitt",
+    "Mudbury",
+    "Rawdon Crawley",
+    "Rebecca Sharp",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -973,6 +1120,26 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2471,
+   "passages": [
+    "\"I must be my own mamma,\" said Rebecca; not without a tingling consciousness of defeat, as she thought over her little misadventure with Jos Sedley.",
+    "She read over, with indefatigable patience, all those law papers, with which, before she came to Queen's Crawley, he had promised to entertain her.",
+    "\"Shut up your sarmons, Pitt, when Miss Crawley comes down,\" said his father; \"she has written to say that she won't stand the preachifying.\""
+   ],
+   "mentions": [
+    "Baronet",
+    "Cambridge",
+    "Jos Sedley",
+    "Lady Crawley",
+    "Lady Jane Sheepshanks",
+    "Miss Crawley",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Crawley",
+    "Mr. Horrocks",
+    "Rawdon Crawley",
+    "Sir Pitt"
    ]
   },
   {
@@ -1093,6 +1260,36 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6067,
+   "passages": [
+    "Mrs. Crawley, the rector's wife, was a smart little body, who wrote this worthy divine's sermons.",
+    "All he said was, \"I'll serve you out, Miss, when your aunt's gone,\" and laughed off the accident as quite trivial.",
+    "Taking her accustomed drive, one day, she thought fit to order that \"that little governess\" should accompany her to Mudbury."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Cambridge",
+    "Lady Crawley",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Pinkerton",
+    "Miss Rose",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Crawley",
+    "Mr. Horrocks",
+    "Mr. Pitt",
+    "Mudbury",
+    "Rawdon Crawley",
+    "Rebecca Sharp",
+    "Rector",
+    "Reverend Bute Crawley",
+    "Sir Giles Wapshot",
+    "Sir Huddleston Fuddleston",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -1211,6 +1408,32 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3475,
+   "passages": [
+    "Miss Osborne and Miss Maria Osborne, and Miss Wirt, the vestal governess, asked each other with increased wonder, \"What could George find in that creature?\"",
+    "Old Sedley once or twice came home with a very grave face; and no wonder, when such news as this was agitating all the hearts and all the Stocks of Europe.",
+    "The other day I saw Miss Trotter (that was), arrayed in them, trip into the travelling carriage at St. George's, Hanover Square, and Lord Methuselah hobbled in after."
+   ],
+   "mentions": [
+    "Becky",
+    "Emmy",
+    "George Osborne",
+    "Jos Sedley",
+    "Laura Martin",
+    "Lieutenant Osborne",
+    "Mamma",
+    "Miss Becky",
+    "Miss Pinkerton",
+    "Miss Saltire",
+    "Miss Sedley",
+    "Miss Swartz",
+    "Mr. Osborne",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Sedley",
+    "Papa",
+    "William Dobbin"
    ]
   },
   {
@@ -1315,6 +1538,26 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4874,
+   "passages": [
+    "\"Good God, you don't mean to say you want to break off?\" asked Dobbin, starting up.",
+    "Some cynical Frenchman has said that there are two parties to a love-transaction: the one who loves and the other who condescends to be so treated.",
+    "\"I think, sir, it is not hard to see,\" George said, with a self-satisfied grin."
+   ],
+   "mentions": [
+    "Captain Cannon",
+    "Emmy",
+    "George Osborne",
+    "Lieutenant Osborne",
+    "Miss Sedley",
+    "Miss Wirt",
+    "Mr. George",
+    "Mr. Osborne",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Papa",
+    "William Dobbin"
    ]
   },
   {
@@ -1372,6 +1615,42 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 7397,
+   "passages": [
+    "\"Had you not better give Miss Briggs a glass of wine?\" said the person to Mr. Bowls, the large confidential man.",
+    "Rawdon saw there was a manifest intention on Mrs. Bute's part to captivate him with Rebecca.",
+    "\"That is, if you're not on duty to that pretty Miss Sedley,\" Crawley said, with a knowing wink."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Captain Rawdon",
+    "George Osborne",
+    "Joe",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Lady Crawley",
+    "Lady Jane Sheepshanks",
+    "Lieutenant Osborne",
+    "Miss Becky",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Miss Wirt",
+    "Mr. Crawley",
+    "Mr. Horrocks",
+    "Mr. Osborne",
+    "Mr. Sambo",
+    "Mrs. Firkin",
+    "Mudbury",
+    "Rawdon Crawley",
+    "Rebecca Sharp",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "William Dobbin"
    ]
   },
   {
@@ -1434,6 +1713,30 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3473,
+   "passages": [
+    "\"The feller has left you, has he?\" the Baronet said, beginning, as he fancied, to comprehend.",
+    "\"You poor friendless creatures are always having some foolish tendre,\" Miss Crawley said.",
+    "What, I asked in my own mind, can cause this obsequiousness on the part of Miss Toady; has Briefless got a county court, or has his wife had a fortune left her?"
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Captain Rawdon",
+    "Firkin",
+    "Lady Crawley",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Pitt",
+    "Mrs. Firkin",
+    "Prince Regent",
+    "Rawdon Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -1468,6 +1771,30 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3488,
+   "passages": [
+    "Rebecca easily found a means to get rid of Briggs, her companion, and met her faithful friend in \"the usual place\" on the next day.",
+    "That night Rebecca sang more sweetly and talked more pleasantly than she had ever been heard to do in Park Lane.",
+    "\"And she refused Sir Pitt, my dear, dear Miss Crawley, prepare yourself for it,\" Mrs. Bute said, \"because—because she couldn't help herself.\""
+   ],
+   "mentions": [
+    "Becky",
+    "Briggs",
+    "Captain Rawdon",
+    "Firkin",
+    "Lady Crawley",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Horrocks",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Mr. Bowls",
+    "Mrs. Crawley",
+    "Mrs. Firkin",
+    "Rawdon Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -1574,6 +1901,28 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3406,
+   "passages": [
+    "Mr. Osborne's butler came to buy some of the famous port wine to transfer to the cellars over the way.",
+    "This done, Jos went on at the boarding-house at Cheltenham pretty much as before.",
+    "They asked about him once or twice at his clubs, but did not miss him much: in those booths of Vanity Fair people seldom do miss each other."
+   ],
+   "mentions": [
+    "Becky",
+    "Brompton",
+    "George Osborne",
+    "Jos Sedley",
+    "Miss Crawley",
+    "Mr. Bowls",
+    "Mr. George",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Mrs. Crawley",
+    "Mrs. Sedley",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -1638,6 +1987,30 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5030,
+   "passages": [
+    "Her heart tried to persist in asserting that George Osborne was worthy and faithful to her, though she knew otherwise.",
+    "Whenever old John Sedley thought of the affair between George and Amelia, or alluded to it, it was with bitterness almost as great as Mr. Osborne himself had shown.",
+    "\"It is a mercy, Mamma, that the regiment is ordered abroad,\" the girls said."
+   ],
+   "mentions": [
+    "Emmy",
+    "George Osborne",
+    "John Osborne",
+    "Jos Sedley",
+    "Mamma",
+    "Miss Emmy",
+    "Miss Jane",
+    "Miss Sedley",
+    "Mr. Osborne",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Blenkinsop",
+    "Mrs. Major O'Dowd",
+    "Mrs. Sedley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -1695,6 +2068,34 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4337,
+   "passages": [
+    "As Collingwood never saw a vacant place in his estate but he took an acorn out of his pocket and popped it in; so deal with your compliments through life.",
+    "Rebecca, too, being now a relative, came in for the fullest share of Mrs. Bute's kind inquiries.",
+    "\"That Hampshire woman will kill her in two months, Clump, my boy, if she stops about her,\" Dr. Squills said."
+   ],
+   "mentions": [
+    "Briggs",
+    "Captain Marker",
+    "Captain Rawdon",
+    "Chiswick",
+    "Firkin",
+    "Jemima",
+    "Jim",
+    "Lord Dovedale",
+    "Minerva",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Pinkerton",
+    "Miss Sharp",
+    "Mr. Bowls",
+    "Mrs. Crawley",
+    "Mrs. Firkin",
+    "Queen Elizabeth",
+    "Rawdon Crawley",
+    "Rector",
+    "Vanity Fair"
    ]
   },
   {
@@ -1731,6 +2132,38 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4149,
+   "passages": [
+    "Without knowing how, Captain William Dobbin found himself the great promoter, arranger, and manager of the match between George Osborne and Amelia.",
+    "\"I have heard something of this, sir, from my friend George,\" Dobbin said, anxious to come to his point.",
+    "\"My sisters say she has diamonds as big as pigeons' eggs,\" George said, laughing."
+   ],
+   "mentions": [
+    "Captain Rawdon",
+    "Collector",
+    "Emmy",
+    "George Osborne",
+    "James",
+    "John Sedley",
+    "Jos Sedley",
+    "Lord Binkie",
+    "Miss Crawley",
+    "Miss Emmy",
+    "Miss Pinkerton",
+    "Miss Sedley",
+    "Miss Sharp",
+    "Miss Swartz",
+    "Miss Wirt",
+    "Misses Osborne",
+    "Mr. Crawley",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Sedley",
+    "Prince Regent",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -1765,6 +2198,29 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3817,
+   "passages": [
+    "There is little doubt that old Osborne believed all he said, and that the girls were quite earnest in their protestations of affection for Miss Swartz.",
+    "\"O, 'Fleuve du Tage,'\" Miss Maria cried; \"we have the song,\" and went off to fetch the book in which it was.",
+    "\"I say,\" George said fiercely, \"I thank everybody who loves Amelia Sed—\" He stopped."
+   ],
+   "mentions": [
+    "Captain Osborne",
+    "Emmy",
+    "George Osborne",
+    "Miss Maria",
+    "Miss Maria Osborne",
+    "Miss Sedley",
+    "Miss Swartz",
+    "Miss Wirt",
+    "Misses Osborne",
+    "Mr. Bullock",
+    "Mr. Chopper",
+    "Mr. Osborne",
+    "Mrs. Haggistoun",
+    "Papa",
+    "Vanity Fair"
    ]
   },
   {
@@ -1799,6 +2255,29 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3619,
+   "passages": [
+    "Some one inquired at the Slaughters' regarding him, where it was said that he and his friend Captain Dobbin had left town.",
+    "Emmy's response came fluttering up to her lips from her heart, but was scarcely heard by anybody except Captain Dobbin.",
+    "This advice prevailing over the stables and the jelly, they turned towards the coach-office to witness the Lightning's arrival."
+   ],
+   "mentions": [
+    "Becky",
+    "Brompton",
+    "Captain Osborne",
+    "Emmy",
+    "George Osborne",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Miss Crawley",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Mrs. Crawley",
+    "Mrs. Sedley",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -1833,6 +2312,29 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2591,
+   "passages": [
+    "\"One of our young men is just married,\" Dobbin said, now coming to the point.",
+    "\"But it's not about marriage that I came to speak—that is that marriage—that is—no, I mean—my dear Miss Osborne, it's about our dear friend George,\" Dobbin said.",
+    "And as the omnibus drove off I saw Peggy with the infantine procession at her tail, marching with great dignity towards the stall of a neighbouring lollipop-woman."
+   ],
+   "mentions": [
+    "George Osborne",
+    "Jane",
+    "Jos Sedley",
+    "Miss Jane",
+    "Miss Maria",
+    "Miss Osborne",
+    "Miss Sedley",
+    "Miss Wirt",
+    "Misses Osborne",
+    "Mr. Bullock",
+    "Mr. George",
+    "Mr. Osborne",
+    "Mrs. Major O'Dowd",
+    "Papa",
+    "William Dobbin"
    ]
   },
   {
@@ -1916,6 +2418,32 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 5644,
+   "passages": [
+    "Mr. Chopper winked and nodded and pointed his pen towards his patron's door, and said, \"You'll find the governor all right,\" with the most provoking good humour.",
+    "\"Sir,\" said Dobbin, starting up in undisguised anger; \"no man shall abuse that lady in my hearing, and you least of all.\"",
+    "Then he opened the book-case, and took down the great red Bible we have spoken of a pompous book, seldom looked at, and shining all over with gold."
+   ],
+   "mentions": [
+    "Boney",
+    "Captain Osborne",
+    "George Osborne",
+    "James",
+    "Jane",
+    "Miss Jane",
+    "Miss Maria",
+    "Miss Osborne",
+    "Miss Sedley",
+    "Miss Wirt",
+    "Mr. Bullock",
+    "Mr. Chopper",
+    "Mr. Frederick Bullock",
+    "Mr. George",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Prince Regent",
+    "William Dobbin"
    ]
   },
   {
@@ -2001,6 +2529,43 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 8066,
+   "passages": [
+    "\"A pretty way you have managed the affair,\" said George, looking savagely at William Dobbin.",
+    "\"What vexes me, my poor Emmy, is not my misfortune, but yours,\" George said.",
+    "So Rawdon sate down, and wrote off, \"Brighton, Thursday,\" and \"My dear Aunt,\" with great rapidity: but there the gallant officer's imagination failed him."
+   ],
+   "mentions": [
+    "Becky",
+    "Briggs",
+    "Brompton",
+    "Captain Rawdon",
+    "Emmy",
+    "Firkin",
+    "George Osborne",
+    "Jane",
+    "Jos Sedley",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Jane",
+    "Miss Maria",
+    "Miss Pinkerton",
+    "Miss Smith",
+    "Mr. Bowls",
+    "Mr. Osborne",
+    "Mrs. Crawley",
+    "Mrs. Firkin",
+    "Mrs. George",
+    "Mrs. Major O'Dowd",
+    "Mrs. Osborne",
+    "Mrs. Sedley",
+    "Papa",
+    "Rawdon Crawley",
+    "Reverend Bute Crawley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -2035,6 +2600,28 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3284,
+   "passages": [
+    "Dobbin walked home to his old quarters and the Slaughters', thinking very likely that it would be delightful to be in that hackney-coach, along with Mrs. Osborne.",
+    "For the next day, George had more important \"business\" to transact than that which took him to see Mr. Kean in Shylock.",
+    "And then another case was called, and Mr. George Osborne thenceforth dismissed from these worthy gentlemen's memory."
+   ],
+   "mentions": [
+    "Captain Osborne",
+    "George Osborne",
+    "Jos Sedley",
+    "Mr. Clapp",
+    "Mr. George",
+    "Mr. Higgs",
+    "Mr. Kean",
+    "Mr. Sedley",
+    "Mrs. Clapp",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Mrs. Sedley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -2152,6 +2739,25 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2663,
+   "passages": [
+    "Dobbin took most kindly to Mr. Stubble from that day, and encouraged him to talk about Amelia in their private walks, and at each other's quarters.",
+    "\"'Twas there ye coorted me, Meejor dear,\" the lady said; and the Major assented to this as to every other proposition which was made generally in company.",
+    "Of this incongruous family our astonished Amelia found herself all of a sudden a member: with Mrs. O'Dowd as an elder sister."
+   ],
+   "mentions": [
+    "Captain Osborne",
+    "Collector",
+    "Emmy",
+    "Ensign Stubble",
+    "Jos Sedley",
+    "Mr. Sedley",
+    "Mr. Stubble",
+    "Mrs. Major O'Dowd",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "William Dobbin"
    ]
   },
   {
@@ -2218,6 +2824,31 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3883,
+   "passages": [
+    "But it may be said as a rule, that every Englishman in the Duke of Wellington's army paid his way.",
+    "The greatest folks of England walked in the Park—there was a perpetual military festival.",
+    "He called upon the ladies the next day; he rode by their side in the Park; he asked their party to a great dinner at a restaurateur's, and was quite wild with exultation when they agreed to come."
+   ],
+   "mentions": [
+    "Boney",
+    "Captain Osborne",
+    "Collector",
+    "Emmy",
+    "General Tufto",
+    "Glorvina",
+    "Jos Sedley",
+    "Major O'Dowd",
+    "Mamma",
+    "Mr. Sedley",
+    "Mrs. Major O'Dowd",
+    "Mrs. O'Dowd",
+    "Mrs. Sedley",
+    "Papa",
+    "Rose",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -2238,6 +2869,38 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 5521,
+   "passages": [
+    "Crawley told George where they were stopping with General Tufto at the Hotel du Parc, and George made his friend promise to come speedily to Osborne's own residence.",
+    "Even the O'Dowd was silent and subdued after Becky's brilliant apparition, and scarcely said a word more about Glenmalony all the evening.",
+    "George danced with Rebecca twice or thrice—how many times Amelia scarcely knew."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Captain George",
+    "Captain Osborne",
+    "Emmy",
+    "General Tufto",
+    "Jos Sedley",
+    "Lady Bareacres",
+    "Lady Blanche",
+    "Lord Bareacres",
+    "Major O'Dowd",
+    "Miss Cutler",
+    "Miss Pinkerton",
+    "Mr. Osborne",
+    "Mr. Pitt",
+    "Mr. Sedley",
+    "Mrs. Crawley",
+    "Mrs. Major O'Dowd",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -2251,6 +2914,32 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 4112,
+   "passages": [
+    "\"I'd like ye wake me about half an hour before the assembly beats,\" the Major said to his lady.",
+    "Well, I shan't take either of my horses, but shall ride the General's grey charger: it's cheaper, and I told him mine was lame.",
+    "\"Very kind of you,\" said Jos, yawning, and wishing the Captain at the deuce."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Marker",
+    "Captain Osborne",
+    "Captain Rawdon",
+    "Emmy",
+    "General Tufto",
+    "George Osborne",
+    "James",
+    "Jos Sedley",
+    "Major O'Dowd",
+    "Mick",
+    "Miss Crawley",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "Mrs. Rebecca",
+    "Peggy O'Dowd",
+    "Vanity Fair",
+    "William Dobbin"
    ]
   },
   {
@@ -2294,6 +2983,28 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 4847,
+   "passages": [
+    "\"HE won't be troubling me this morning,\" Jos thought, \"with his dandified airs and his impudence.\"",
+    "But besides these doubts he felt flattered at the idea Rebecca expressed of his courage.",
+    "Who sent you to separate those whom God joined, and take my darling's heart from me—my own husband?"
+   ],
+   "mentions": [
+    "Becky",
+    "Boney",
+    "Emmy",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Mick",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Mrs. Crawley",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "Mrs. Rawdon",
+    "Peggy O'Dowd",
+    "Rawdon Crawley"
    ]
   },
   {
@@ -2314,6 +3025,37 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 6873,
+   "passages": [
+    "Each man asked his neighbour for news; and even great English lords and ladies condescended to speak to persons whom they did not know.",
+    "He made Isidor inquire of scores of persons, whether they had any to lend or sell, and his heart sank within him, at the negative answers returned everywhere.",
+    "At the conclusion of the engagement, a place had been found for the poor boy in a cart, and he had been brought back to Brussels."
+   ],
+   "mentions": [
+    "Becky",
+    "Belgian",
+    "Captain Osborne",
+    "Earl",
+    "Emmy",
+    "General Tufto",
+    "Joe",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Lady Bareacres",
+    "Lady Blanche",
+    "Lord Bareacres",
+    "Major O'Dowd",
+    "Mamma",
+    "Mick",
+    "Monsieur Isidor",
+    "Mr. Sedley",
+    "Mrs. Captain Osborne",
+    "Mrs. Crawley",
+    "Mrs. Major O'Dowd",
+    "Mrs. O'Dowd",
+    "Prussians",
+    "William Dobbin"
    ]
   },
   {
@@ -2425,6 +3167,43 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 4324,
+   "passages": [
+    "She had ruled over Miss Crawley's household utterly and completely, to be utterly and completely routed when a favourable opportunity for rebellion came.",
+    "Sir Pitt went about tippling at his tenants' houses; and drank rum-and-water with the farmers at Mudbury and the neighbouring places on market-days.",
+    "\"I will certainly call,\" said Lady Southdown then, in reply to the exhortation of her daughter's pretendu, Mr. Pitt Crawley—\"Who is Miss Crawley's medical man?\""
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Earl",
+    "James",
+    "Jane",
+    "Lady Emily",
+    "Lady Jane Sheepshanks",
+    "Lord Southdown",
+    "Mamma",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Horrocks",
+    "Mr. Bowls",
+    "Mr. Crawley",
+    "Mr. Creamer",
+    "Mr. Pitt",
+    "Mr. Pitt Crawley",
+    "Mr. Wilberforce",
+    "Mrs. Rawdon",
+    "Mudbury",
+    "Queen Charlotte",
+    "Rawdon Crawley",
+    "Rector",
+    "Reverend Silas Hornblower",
+    "Sir Pitt",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -2526,6 +3305,48 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 7059,
+   "passages": [
+    "A Countess's card left personally too for her, Briggs, was not a little pleasing to the poor friendless companion.",
+    "Pitt was in the room with Miss Crawley when the lad was announced, and looked very blank when his name was mentioned.",
+    "The pipe of tobacco finished the business: and the Bute-Crawleys never knew how many thousand pounds it cost them."
+   ],
+   "mentions": [
+    "Becky",
+    "Bishop",
+    "Briggs",
+    "Cambridge",
+    "Captain Marker",
+    "Earl",
+    "Firkin",
+    "James",
+    "Jane",
+    "Jim",
+    "Jos Sedley",
+    "Lady Bareacres",
+    "Lady Jane",
+    "Lady Southdown",
+    "Lord Southdown",
+    "Mamma",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Mr. Bowls",
+    "Mr. Crawley",
+    "Mr. Creamer",
+    "Mr. Fox",
+    "Mr. Pitt",
+    "Mr. Pitt Crawley",
+    "Mrs. Crawley",
+    "Mrs. Firkin",
+    "Mrs. Rawdon",
+    "Mrs. Tufto",
+    "Prussians",
+    "Rawdon Crawley",
+    "Rector",
+    "Reverend Bartholomew Irons",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -2560,6 +3381,28 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4639,
+   "passages": [
+    "The news of the great fights of Quatre Bras and Waterloo reached England at the same time.",
+    "\"Will he forgive Mrs. George?\" the girls said to themselves as soon as their ebullition of grief was over.",
+    "Suppose some twelve months after the above conversation took place to have passed in the life of our poor Amelia."
+   ],
+   "mentions": [
+    "Captain Osborne",
+    "George Osborne",
+    "Jos Sedley",
+    "Lady Dobbin",
+    "Miss Maria",
+    "Mr. Bullock",
+    "Mr. Clapp",
+    "Mr. Osborne",
+    "Mrs. George",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "Vanity Fair",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -2664,6 +3507,29 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 3573,
+   "passages": [
+    "He left Rebecca presently to frequent these parties alone, resuming his own simple pursuits and amusements amongst the amiable friends of his own choice.",
+    "Mrs. Crawley and her child would remain behind until he came to reclaim them.",
+    "She went off in one of his carriages; her French bonne with her; the child by her side; the admirable landlord and landlady smiling farewell to her from the gate."
+   ],
+   "mentions": [
+    "Becky",
+    "Belgian",
+    "Captain Marker",
+    "Colonel Crawley",
+    "General Tufto",
+    "Miss Crawley",
+    "Mr. Davids",
+    "Mr. Lewis",
+    "Mr. Moss",
+    "Mrs. Crawley",
+    "Mrs. O'Dowd",
+    "Mrs. Tufto",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -2742,6 +3608,43 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 6275,
+   "passages": [
+    "Indeed Raggles thought there was no such palace in all the world, and no such august family.",
+    "\"Dear little innocent lamb, you want one,\" said the marquis; and his jaw thrust out, and he began to grin hideously, his little eyes leering towards Rebecca.",
+    "She came like a vivified figure out of the Magasin des Modes—blandly smiling in the most beautiful new clothes and little gloves and boots."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Captain George",
+    "Colonel Crawley",
+    "Dr. Swishtail",
+    "Frederick",
+    "George Osborne",
+    "Georgy",
+    "Jane",
+    "Lady Bareacres",
+    "Lady Jane",
+    "Lord Southdown",
+    "Mamma",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Mr. Bowls",
+    "Mr. Crawley",
+    "Mr. Fox",
+    "Mr. Pitt",
+    "Mr. Sedley",
+    "Mrs. Blenkinsop",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Sir Walpole Crawley",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -2853,6 +3756,42 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 6162,
+   "passages": [
+    "Our worthy fat friend Joseph Sedley returned to India not long after his escape from Brussels.",
+    "She asked her daughter to see and satisfy herself that there was no poison prepared in the little daily messes that were concocted for Georgy.",
+    "One of these papers was sent to Major Dobbin,—Regt., care of Messrs. Cox and Greenwood; but the Major being in Madras at the time, had no particular call for coals."
+   ],
+   "mentions": [
+    "Belgian",
+    "Brompton",
+    "Captain Cupid",
+    "Captain Osborne",
+    "Collector",
+    "Earl",
+    "Emmy",
+    "George Osborne",
+    "Georgy",
+    "Glorvina",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Mamma",
+    "Mary",
+    "Master George",
+    "Minerva",
+    "Monsieur Isidor",
+    "Mr. Clapp",
+    "Mr. Sambo",
+    "Mr. Sedley",
+    "Mrs. Clapp",
+    "Mrs. Osborne",
+    "Mrs. Rougemont",
+    "Mrs. Sedley",
+    "Papa",
+    "Vanity Fair",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -2901,6 +3840,43 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 3842,
+   "passages": [
+    "Mrs. Bute never knew, or at least never acknowledged, how far her own tyrannous behaviour had tended to ruin her husband.",
+    "\"Lady Jane can play, sir, at the game to which you state that you are so partial,\" Pitt said haughtily.",
+    "Mrs. Bute at the parsonage nightly looked out to see if the sky was red over the elms behind which the Hall stood, and the mansion was on fire."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Countess Southdown",
+    "James",
+    "Jane",
+    "Jim",
+    "Lady Binkie",
+    "Lady Crawley",
+    "Lady Jane",
+    "Lady Southdown",
+    "Madame Crawley",
+    "Mamma",
+    "Matilda",
+    "Miss Crawley",
+    "Miss Horrocks",
+    "Mr. Crawley",
+    "Mr. Horrocks",
+    "Mr. James",
+    "Mr. Pitt",
+    "Mr. Pitt Crawley",
+    "Mrs. Brown",
+    "Mudbury",
+    "Papa",
+    "Rector",
+    "Rectory",
+    "Reverend Bute Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Vanity Fair"
    ]
   },
   {
@@ -2956,6 +3932,43 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3569,
+   "passages": [
+    "The heir of Crawley arrived at home, in due time, after this catastrophe, and henceforth may be said to have reigned in Queen's Crawley.",
+    "\"Shall I write to your brother—or will you?\" asked Lady Jane of her husband, Sir Pitt.",
+    "\"Hurray?\" said Rawdon, wondering at the little figure capering about in a streaming flannel dressing-gown, with tawny locks dishevelled."
+   ],
+   "mentions": [
+    "Arms",
+    "Baronet",
+    "Becky",
+    "Betsy",
+    "Briggs",
+    "Firkin",
+    "Hester",
+    "Jane",
+    "Lady Crawley",
+    "Lady Jane",
+    "Lady Southdown",
+    "Lord Steyne",
+    "Mamma",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Mr. Bowls",
+    "Mr. Crawley",
+    "Mr. Horrocks",
+    "Mr. Pitt",
+    "Mr. Raggles",
+    "Mrs. Rawdon",
+    "Mudbury",
+    "Papa",
+    "Rawdon Crawley",
+    "Rector",
+    "Rectory",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -2999,6 +4012,45 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 4950,
+   "passages": [
+    "It was a bottle of cherry brandy he broke which we went to fetch for your aunt from Southampton.",
+    "\"She's hardly changed since eight years,\" said Miss Rosalind to Miss Violet, as they were preparing for dinner.",
+    "The young ladies took exercise on the pianoforte every morning after breakfast, Rebecca giving them the benefit of her instruction."
+   ],
+   "mentions": [
+    "Arms",
+    "Baronet",
+    "Becky",
+    "Bishop",
+    "Briggs",
+    "Cambridge",
+    "Colonel Crawley",
+    "Earl",
+    "Emily",
+    "Jane",
+    "Joe",
+    "Lady Crawley",
+    "Lady Emily",
+    "Lady Jane",
+    "Lady Macbeth",
+    "Lady Southdown",
+    "Lord Steyne",
+    "Mamma",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Miss Pinkerton",
+    "Miss Violet",
+    "Mr. Crawley",
+    "Mrs. Rawdon",
+    "Mudbury",
+    "Rectory",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Sir Walpole Crawley",
+    "Vanity Fair"
    ]
   },
   {
@@ -3120,6 +4172,34 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 3131,
+   "passages": [
+    "Osborne said Fred had agreed to take his daughter with twenty thousand, and he should bind himself to no more.",
+    "\"That's more than any of your Lords will give, I'LL warrant,\" he said and refused to attend at the ceremony.",
+    "The Misses Dobbin, who drove often to Brompton to see our dear Amelia, came sometimes to Russell Square too, to pay a visit to their old acquaintance Miss Osborne."
+   ],
+   "mentions": [
+    "Brompton",
+    "Captain Cupid",
+    "Captain Osborne",
+    "Earl",
+    "Frederick",
+    "Georgy",
+    "Glorvina",
+    "James",
+    "Jane",
+    "Lady Mary Mango",
+    "Lady O'Dowd",
+    "Mary",
+    "Miss Osborne",
+    "Miss Swartz",
+    "Miss Wirt",
+    "Misses Dobbin",
+    "Mr. Bullock",
+    "Mr. Frederick",
+    "Mr. Osborne",
+    "Mrs. George"
    ]
   },
   {
@@ -3203,6 +4283,31 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 3986,
+   "passages": [
+    "Mrs. O'Dowd knew the Major's expectations and appreciated his good qualities and the high character which he enjoyed in his profession.",
+    "Sick and sorry felt poor William; more than ever wretched and lonely.",
+    "\"Heavens, Meejor!\" said Glorvina of the curl-papers, putting out her head too, from her window."
+   ],
+   "mentions": [
+    "Brompton",
+    "George Osborne",
+    "Georgy",
+    "Glorvina",
+    "Lady O'Dowd",
+    "Mamma",
+    "Mick",
+    "Miss Glorvina O'Dowd",
+    "Misses Dobbin",
+    "Mr. Binny",
+    "Mr. Osborne",
+    "Mrs. Kirk",
+    "Mrs. O'Dowd",
+    "Mrs. Osborne",
+    "Peggy O'Dowd",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -3216,6 +4321,33 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 4359,
+   "passages": [
+    "\"I wish you could have got a little money out of him,\" Rawdon said to his wife moodily when the Baronet was gone.",
+    "So, in a word, Pitt Crawley thought he would do something for his brother, and then thought that he would think about it some other time.",
+    "\"I like to dine here,\" said Rawdon Minor, looking up at his relation's kind face."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Jane",
+    "Lady Jane",
+    "Lady Southdown",
+    "Lord Southdown",
+    "Lord Steyne",
+    "Matilda",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Mr. Raggles",
+    "Mrs. Lock",
+    "Mrs. Rawdon",
+    "Mudbury",
+    "Rawdon Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Vanity Fair"
    ]
   },
   {
@@ -3259,6 +4391,36 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 3805,
+   "passages": [
+    "What pangs must have been those of Lady Southdown, and what an utter castaway she must have thought her son-in-law for permitting such a godless diversion!",
+    "For Rebecca, seeing that tenderness was the fashion, called Rawdon to her one evening and stooped down and kissed him in the presence of all the ladies.",
+    "Lady Jane's sweetness and kindness had inspired Rebecca with such a contempt for her ladyship as the little woman found no small difficulty in concealing."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Bishop",
+    "Colonel Crawley",
+    "James",
+    "Jane",
+    "Jim",
+    "Lady Crawley",
+    "Lady Jane",
+    "Lady Southdown",
+    "Lord Steyne",
+    "Mamma",
+    "Matilda",
+    "Mr. James",
+    "Mrs. Becky",
+    "Mrs. Rawdon",
+    "Mudbury",
+    "Rector",
+    "Rectory",
+    "Reverend Bute Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley"
    ]
   },
   {
@@ -3293,6 +4455,39 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 3514,
+   "passages": [
+    "He thought Miss 'Melia's playing the divinest music ever performed, and her the finest lady.",
+    "The poor widow in the little cottage at Brompton, guarding her treasure there, little knew how eagerly some people coveted it.",
+    "The remittances had not arrived from India, Mr. Sedley told his wife with a disturbed face."
+   ],
+   "mentions": [
+    "Brompton",
+    "Emmy",
+    "Frederick",
+    "George Osborne",
+    "Georgy",
+    "Jane",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Maria",
+    "Miss Emmy",
+    "Miss Osborne",
+    "Misses Dobbin",
+    "Mr. Binny",
+    "Mr. Bullock",
+    "Mr. Clapp",
+    "Mr. Osborne",
+    "Mr. Poe",
+    "Mr. Sedley",
+    "Mrs. Clapp",
+    "Mrs. Frederick Bullock",
+    "Mrs. George",
+    "Mrs. Sedley",
+    "Papa",
+    "Rhoda",
+    "William Dobbin"
    ]
   },
   {
@@ -3416,6 +4611,28 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 3630,
+   "passages": [
+    "But many a little close carriage has stopped at that door, as my informant (little Tom Eaves, who knows everything, and who showed me the place) told me.",
+    "He went to a ball at the hotel of the Bavarian envoy, the Count de Springbock-Hohenlaufen, with his head shaved and dressed as a Capuchin friar.",
+    "Sometimes he knew her and Father Mole, her director and companion; oftener he forgot her, as he had done wife, children, love, ambition, vanity."
+   ],
+   "mentions": [
+    "Baronet",
+    "Bishop",
+    "Earl",
+    "European",
+    "James",
+    "Jane",
+    "Lady Blanche",
+    "Lady Steyne",
+    "Lord Southdown",
+    "Lord Steyne",
+    "Mary",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Vanity Fair"
    ]
   },
   {
@@ -3457,6 +4674,40 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 4775,
+   "passages": [
+    "Sir Pitt, in a glittering uniform, descended and went into Curzon Street, his sword between his legs.",
+    "This may be said, that in all London there was no more loyal heart than Becky's after this interview.",
+    "Briggs looked up from the work-table at which she was seated in the farther room and gave a deep sigh as she heard the great Marquis speak so lightly of her sex."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Camelot",
+    "Castlemouldy",
+    "Doctor Johnson",
+    "Frederick",
+    "James",
+    "Jane",
+    "Lady Bareacres",
+    "Lady Crackenbury",
+    "Lady Gaunt",
+    "Lady Jane",
+    "Lady Macbeth",
+    "Lady Steyne",
+    "Lord Steyne",
+    "Miss Briggs",
+    "Mr. Raggles",
+    "Mr. Rawdon",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Queen Charlotte",
+    "Rawdon Crawley",
+    "Sir Pitt",
+    "Vanity Fair"
    ]
   },
   {
@@ -3521,6 +4772,36 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 3133,
+   "passages": [
+    "\"My Lady Steyne,\" he said, \"I want to see the list for your dinner on Friday; and I want you, if you please, to write a card for Colonel and Mrs. Crawley.\"",
+    "The ladies of Gaunt House called Lady Bareacres in to their aid, in order to repulse the common enemy.",
+    "\"I had the pleasure of making your Ladyship's acquaintance at Brussels, ten years ago,\" Becky said in the most winning manner."
+   ],
+   "mentions": [
+    "Becky",
+    "Colonel Crawley",
+    "Earl",
+    "Father Mole",
+    "Frederick",
+    "George Gaunt",
+    "James",
+    "Jane",
+    "Lady Bareacres",
+    "Lady Blanche",
+    "Lady Gaunt",
+    "Lady Jane",
+    "Lady Steyne",
+    "Lord Southdown",
+    "Lord Steyne",
+    "Master George",
+    "Mrs. Crawley",
+    "Mrs. Frederick Bullock",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -3578,6 +4859,29 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 3824,
+   "passages": [
+    "He thought Amelia's ghastly and terrified look, when, with a trembling, miserable voice he made the confession, conveyed reproaches to him for his concealment.",
+    "She must give him up, and then—and then she would go to George, and they would watch over the child and wait for him until he came to them in Heaven.",
+    "She was trying the separation—as that poor gentle Lady Jane Grey felt the edge of the axe that was to come down and sever her slender life."
+   ],
+   "mentions": [
+    "Brompton",
+    "Emmy",
+    "Georgy",
+    "Jane",
+    "John Sedley",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Lady Jane",
+    "Mamma",
+    "Miss Osborne",
+    "Mr. Osborne",
+    "Mrs. Clapp",
+    "Mrs. Sedley",
+    "Papa",
+    "Vanity Fair"
    ]
   },
   {
@@ -3700,6 +5004,40 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 7598,
+   "passages": [
+    "What would not your grandmothers have given to be asked to Lady Hester's parties in that now decayed mansion?",
+    "Lord Southdown, it was said, had been induced to give many hundreds through these pathetic representations.",
+    "Little Becky's soul swelled with pride and delight at these honours; she saw fortune, fame, fashion before her."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Bishop",
+    "Briggs",
+    "Colonel Crawley",
+    "Earl",
+    "Hester",
+    "Jane",
+    "Lady Gaunt",
+    "Lady Jane",
+    "Lady Jane Crawley",
+    "Lady Steyne",
+    "Lord Southdown",
+    "Lord Steyne",
+    "Madame Crawley",
+    "Mamma",
+    "Marchioness",
+    "Marquis",
+    "Mr. Moss",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Vanity Fair",
+    "Wales"
    ]
   },
   {
@@ -3727,6 +5065,32 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 4285,
+   "passages": [
+    "His lordship was one of the governors of that famous old collegiate institution called the Whitefriars.",
+    "When free, Rawdon would take him to the play, or send him thither with the footman; and on Sundays he went to church with Briggs and Lady Jane and his cousins.",
+    "He told little Southdown what Lord Steyne had done, and the young man eyed Crawley with an air which surprised the latter."
+   ],
+   "mentions": [
+    "Becky",
+    "Briggs",
+    "City",
+    "Colonel Crawley",
+    "Jane",
+    "Lady Jane",
+    "Lord Steyne",
+    "Marquis",
+    "Master Rawdon",
+    "Miss Briggs",
+    "Miss Crawley",
+    "Mr. Crawley",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Rector",
+    "Sir Pitt"
    ]
   },
   {
@@ -3789,6 +5153,31 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 3717,
+   "passages": [
+    "\"I'll ring when I want anything,\" said Rawdon and went quietly to his bedroom.",
+    "\"It is I, Rawdon,\" she said in a timid voice, which she strove to render cheerful.",
+    "The French maid found her in this position—sitting in the midst of her miserable ruins with clasped hands and dry eyes."
+   ],
+   "mentions": [
+    "Becky",
+    "Briggs",
+    "Colonel Crawley",
+    "Jane",
+    "Lady Crawley",
+    "Lord Southdown",
+    "Lord Steyne",
+    "Mr. Crawley",
+    "Mr. Moss",
+    "Mr. Wenham",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Peer",
+    "Rawdon Crawley",
+    "Rawdy",
+    "Sir Pitt",
+    "Vanity Fair"
    ]
   },
   {
@@ -3823,6 +5212,34 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 3726,
+   "passages": [
+    "Poor Rawdon took up the paper and began to try and read it until his brother should arrive.",
+    "Then Rawdon took out of his pocket the little pocket-book which he had discovered in Becky's desk, and from which he drew a bundle of the notes which it contained.",
+    "\"What the devil do you mean?\" roared out Rawdon; \"do you mean that you ever heard a fellow doubt about my wife and didn't tell me, Mac?\""
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Briggs",
+    "Brompton",
+    "Captain Marker",
+    "Colonel Crawley",
+    "James",
+    "Jane",
+    "Lady Jane",
+    "Lord Steyne",
+    "Marquis",
+    "Miss Crawley",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Rawdon Crawley",
+    "Silenus",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Tutbury Pet",
+    "Waterloo"
    ]
   },
   {
@@ -3915,6 +5332,44 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 6319,
+   "passages": [
+    "The truth is, she had quitted the premises for many hours, and upon that permission which is called French leave among us.",
+    "\"I am surprised that woman has the audacity to enter this house,\" Lady Jane said, trembling in every limb and turning quite pale.",
+    "\"I believe that Mrs. Crawley is as innocent as my wife, Mrs. Wenham,\" Mr. Wenham said with great energy."
+   ],
+   "mentions": [
+    "Baronet",
+    "Beauty",
+    "Becky",
+    "Bishop",
+    "Captain Macmurdo",
+    "Colonel Crawley",
+    "James",
+    "Jane",
+    "Lady Jane",
+    "Lady Jane Crawley",
+    "Lady Southdown",
+    "Lord Steyne",
+    "Mac",
+    "Marquis",
+    "Miss Crawley",
+    "Mr. Brown",
+    "Mr. Macmurdo",
+    "Mr. Raggles",
+    "Mr. Wagg",
+    "Mr. Wenham",
+    "Mrs. Crawley",
+    "Mrs. Raggles",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Sir Huddlestone",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Tutbury Pet",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -4033,6 +5488,36 @@
      "from": 56,
      "from_label": "Chapter LVI"
     }
+   ],
+   "words": 5055,
+   "passages": [
+    "He saw him in his mind's eye, a collegian, a Parliament man, a Baronet, perhaps.",
+    "It gave Mr. Justice Coffin no pleasure to hear Georgy cut into the conversation and spoil his stories.",
+    "He growled and swore at Miss Osborne as usual, and would smile when George came down late for breakfast."
+   ],
+   "mentions": [
+    "Baronet",
+    "Brompton",
+    "City",
+    "Earl",
+    "Frederick",
+    "George Osborne",
+    "Georgy",
+    "Jemima",
+    "John Sedley",
+    "Mac",
+    "Mamma",
+    "Maria",
+    "Master George",
+    "Miss Maria",
+    "Miss Osborne",
+    "Mr. Osborne",
+    "Mr. Smee",
+    "Mr. Woolsey",
+    "Mrs. Frederick Bullock",
+    "Mrs. Osborne",
+    "Mrs. Sedley",
+    "Vanity Fair"
    ]
   },
   {
@@ -4060,6 +5545,27 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 3559,
+   "passages": [
+    "So I must own that, without much repining, on the contrary with something akin to gratitude, Amelia took the crumbs that her father-in-law let drop now and then, and with them fed her own parent.",
+    "Perhaps the ingenious reader has guessed who was the stout gentleman who called upon Georgy at his school in company with our old friend Major Dobbin.",
+    "He took breakfast in his cabin and dressed as solemnly to appear on the quarter-deck as if he were going to turn out for Bond Street, or the Course at Calcutta."
+   ],
+   "mentions": [
+    "Brompton",
+    "Emily",
+    "George Osborne",
+    "Georgy",
+    "Glorvina",
+    "John Sedley",
+    "Jos Sedley",
+    "Lady Emily",
+    "Lord Dives",
+    "Mr. Sedley",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Waterloo"
    ]
   },
   {
@@ -4094,6 +5600,38 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 4849,
+   "passages": [
+    "The landlord said it did his eyes good to see Mr. Sedley take off his first pint of porter.",
+    "The Major thought he recognized the piano, though, with the picture over it, as it used to be in former days, and his perturbations were renewed.",
+    "Then he stepped forward and made an old-fashioned bow to the Major, whom he called Mr. Dobbin, and hoped his worthy father, Sir William, was quite well."
+   ],
+   "mentions": [
+    "Brompton",
+    "Captain Bragg",
+    "Captain Osborne",
+    "Doctor Johnson",
+    "Emmy",
+    "Georgy",
+    "Jos Sedley",
+    "Major Sugarplums",
+    "Mary",
+    "Miss Clapp",
+    "Miss Grits",
+    "Miss Pinkerton",
+    "Mr. Binny",
+    "Mr. Clapp",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Mr. Veal",
+    "Mrs. Clapp",
+    "Mrs. Osborne",
+    "Mrs. Sedley",
+    "Papa",
+    "Reverend Lawrence Veal",
+    "Sir William",
+    "William Dobbin"
    ]
   },
   {
@@ -4156,6 +5694,38 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 4598,
+   "passages": [
+    "The Major's visit left old John Sedley in a great state of agitation and excitement.",
+    "Not that Emmy, being made aware of the honest Major's passion, rebuffed him in any way, or felt displeased with him.",
+    "When the men appeared then bearing this old music-box, and Amelia gave orders that it should be placed in the chamber aforesaid, Dobbin was quite elated."
+   ],
+   "mentions": [
+    "Bishop",
+    "Brompton",
+    "Colonel O'Dowd",
+    "Emmy",
+    "European",
+    "George Osborne",
+    "Joe",
+    "John Sedley",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Mary",
+    "Miss Binny",
+    "Miss Clapp",
+    "Miss Osborne",
+    "Miss Polly",
+    "Mr. Binny",
+    "Mr. Sedley",
+    "Mrs. Clapp",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Papa",
+    "Sir William",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -4234,6 +5804,39 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 2479,
+   "passages": [
+    "Scape, ruined, honest, and broken-hearted at sixty-five years of age, went out to Calcutta to wind up the affairs of the house.",
+    "When George was more than usually pert and conceited, the Major made jokes at him, which Mrs. Osborne thought very cruel.",
+    "Any person who appreciated her paid a compliment to the Major's good judgement—that is, if a man may be said to have good judgement who is under the influence of Love's delusion."
+   ],
+   "mentions": [
+    "Becky",
+    "Brompton",
+    "Collector",
+    "Dob",
+    "Emmy",
+    "Georgy",
+    "Guard",
+    "James",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Lady Dobbin",
+    "Mamma",
+    "Miss Ann",
+    "Miss Osborne",
+    "Mr. Brown",
+    "Mr. Sedley",
+    "Mr. Trotter",
+    "Mr. Wenham",
+    "Mrs. Becky",
+    "Mrs. Brown",
+    "Mrs. Osborne",
+    "Papa",
+    "Sir William",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -4317,6 +5920,44 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 5893,
+   "passages": [
+    "\"Oh, Emmy, I've been thinking we were very unkind and unjust to you,\" he said and put out his cold and feeble hand to her.",
+    "Old Sedley's quavering voice from the next room at this moment weakly called for Amelia, and the laughing ended.",
+    "When Amelia heard that her father-in-law was reconciled to her, her heart melted, and she was grateful for the fortune left to her."
+   ],
+   "mentions": [
+    "Brompton",
+    "Captain George",
+    "City",
+    "Colonel Buckler",
+    "Commander-in-Chief",
+    "Dob",
+    "Emmy",
+    "Fred",
+    "Frederick",
+    "George Osborne",
+    "Georgy",
+    "John Sedley",
+    "Jos Sedley",
+    "Major William",
+    "Miss Osborne",
+    "Miss Swartz",
+    "Mr. Bullock",
+    "Mr. Clapp",
+    "Mr. Osborne",
+    "Mr. Sedley",
+    "Mr. Veal",
+    "Mrs. Frederick Bullock",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Mrs. Sedley",
+    "Peer",
+    "Sir William",
+    "Vanity Fair",
+    "Waterloo",
+    "William Dobbin"
    ]
   },
   {
@@ -4414,6 +6055,33 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 4393,
+   "passages": [
+    "They knew what money his Lordship had in his pocket at that instant, and what interest he paid for it, and who gave it him.",
+    "Here it was that Emmy found her delight, and was introduced for the first time to the wonders of Mozart and Cimarosa.",
+    "The next day they gave another piece of Beethoven, Die Schlacht bei Vittoria."
+   ],
+   "mentions": [
+    "Brompton",
+    "Cambridge",
+    "City",
+    "Colonel Dobbin",
+    "Earl",
+    "Emmy",
+    "George Osborne",
+    "Georgy",
+    "Jos Sedley",
+    "Lady Bareacres",
+    "Lord Bareacres",
+    "Lord Methuselah",
+    "Mr. Sedley",
+    "Mrs. Dobbin",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Waterloo"
    ]
   },
   {
@@ -4485,6 +6153,30 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 4914,
+   "passages": [
+    "He left Emmy under the persuasion that she was slain by his wit and attractions and went home to his lodgings to write a pretty little note to her.",
+    "Before the winter was far advanced, it is actually on record that Emmy took a night and received company with great propriety and modesty.",
+    "Then, looking round the room, he saw Kirsch employed as we have said, and going up to him, asked how he dared to bring Mr. George to such a place."
+   ],
+   "mentions": [
+    "Barbara",
+    "Bath",
+    "Commander-in-Chief",
+    "Dob",
+    "Earl",
+    "Emmy",
+    "Georgy",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Marquis",
+    "Mr. George",
+    "Mr. Kirsch",
+    "Mr. Sedley",
+    "Mrs. Crawley",
+    "Mrs. Osborne",
+    "Secretary"
    ]
   },
   {
@@ -4605,6 +6297,48 @@
      "from": 64,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 6803,
+   "passages": [
+    "And so, when Becky is out of the way, be sure that she is not particularly well employed, and that the less that is said about her doings is in fact the better.",
+    "Mrs. Hook Eagles took her up at one of these places—a woman without a blemish in her character and a house in Portman Square.",
+    "Lord Steyne was talking and laughing with a great and illustrious lady at his side, when he looked up and saw Becky."
+   ],
+   "mentions": [
+    "Baronet",
+    "Becky",
+    "Blanche",
+    "Cambridge",
+    "Captain Cupid",
+    "Dr. Swishtail",
+    "Earl",
+    "Emmy",
+    "Frederick",
+    "George Osborne",
+    "Jane",
+    "Lady Jane",
+    "Lady Slingstone",
+    "Lord Steyne",
+    "Madame Crawley",
+    "Marquis",
+    "Mr. Deuceace",
+    "Mr. Eaves",
+    "Mr. Fiche",
+    "Mr. Frederick",
+    "Mr. Wagg",
+    "Mr. Wenham",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Mrs. Rawdon",
+    "Mrs. Rebecca",
+    "Mrs. White",
+    "Rawdon Crawley",
+    "Sir John",
+    "Sir Pitt",
+    "Sir Pitt Crawley",
+    "Turkish",
+    "Vanity Fair",
+    "Waterloo"
    ]
   },
   {
@@ -4632,6 +6366,27 @@
      "from": 65,
      "from_label": "Chapter LXV"
     }
+   ],
+   "words": 3334,
+   "passages": [
+    "\"Newmero kattervang dooze, si vous plait,\" Jos said in his grandest manner, when he was able to speak.",
+    "\"That little devil brings mischief wherever she goes,\" the Major said disrespectfully.",
+    "\"It is a woman whom I dislike very much,\" said the Major, doggedly, \"and whom you have no cause to love.\""
+   ],
+   "mentions": [
+    "Becky",
+    "Chiswick",
+    "Colonel Crawley",
+    "Emmy",
+    "George Osborne",
+    "Georgy",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Madame Strumpff",
+    "Mrs. Becky",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Waterloo"
    ]
   },
   {
@@ -4666,6 +6421,37 @@
      "from": 65,
      "from_label": "Chapter LXV"
     }
+   ],
+   "words": 6382,
+   "passages": [
+    "She returned Emmy's caresses and kind speeches with something very like gratitude, and an emotion which, if it was not lasting, for a moment was almost genuine.",
+    "Georgy came in from the fetes for dinner-time and found four covers laid as usual; but one of the places was occupied by a lady, instead of by Major Dobbin.",
+    "\"Upon my honour it is not about you that I am going to speak,\" Dobbin said."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Osborne",
+    "Dob",
+    "Elephant",
+    "Emmy",
+    "Georgy",
+    "Jos Sedley",
+    "Lady Gaunt",
+    "Lord Tapeworm",
+    "Major William",
+    "Mamma",
+    "Marquis",
+    "Mr. Kirsch",
+    "Mr. Sedley",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Mrs. George",
+    "Mrs. Osborne",
+    "Mrs. Rawdon",
+    "Rawdon Crawley",
+    "Rose",
+    "Secretary",
+    "Waterloo"
    ]
   },
   {
@@ -4714,6 +6500,42 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 5519,
+   "passages": [
+    "As for Jos, even in that little interview in the garret at the Elephant Inn, she had found means to win back a great deal of his good-will.",
+    "He made the above speech, whereof Francis only heard the last two lines, pacing up and down the Boompjes at Rotterdam.",
+    "Her head fell to her bosom, and her hands went up to her eyes; and there for a while, she gave way to her emotions, as Becky stood on and regarded her."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Rook",
+    "Dob",
+    "Elephant",
+    "Emmy",
+    "Francis",
+    "Georgy",
+    "Glorvina",
+    "Guard",
+    "Jos Sedley",
+    "Joseph Sedley",
+    "Lady O'Dowd",
+    "Lord Tapeworm",
+    "Major Loder",
+    "Major William",
+    "Mamma",
+    "Miss Glorvina O'Dowd",
+    "Mr. Sedley",
+    "Mrs. Becky",
+    "Mrs. Crawley",
+    "Mrs. Osborne",
+    "Mrs. Rawdon",
+    "Papa",
+    "Posky",
+    "Queen Elizabeth",
+    "Rawdon Crawley",
+    "Waterloo",
+    "William Dobbin"
    ]
   }
  ]

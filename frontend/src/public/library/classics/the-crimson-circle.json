@@ -1,7 +1,7 @@
 {
  "slug": "the-crimson-circle",
  "rank": 287,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76257,
  "title": "The Crimson Circle",
  "author": "Edgar Wallace",
@@ -47,6 +47,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1107,
+   "passages": [
+    "After a moment’s hesitation the waiting man stepped to the car, opened the door, and got in.",
+    "“You are of the Crimson Circle,” said the other carefully.",
+    "Stronger men than he had grown stiff with fear at the menace of the Crimson Circle."
    ]
   },
   {
@@ -79,6 +85,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1378,
+   "passages": [
+    "And then one morning there came to the breakfast table of James Beardmore, a square envelope containing a card, on which was stamped a Crimson Circle.",
+    "Jack saw that it bore French postage stamps and wondered who was the correspondent.",
+    "“Jane Higgins was the servant who laid the table,” he said."
    ]
   },
   {
@@ -96,6 +108,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1105,
+   "passages": [
+    "The Girl Who Was Indifferent A heavy weight lay on Jack Beardmore’s mind as he walked slowly across the meadows that morning.",
+    "“I thought you were doing the house accounts, Miss Drummond,” he said with asperity.",
+    "“Don’t occupy that girl’s time, Beardmore, don’t, please,” said Froyant testily."
+   ],
+   "mentions": [
+    "Jack Beardmore",
+    "Miss Drummond"
    ]
   },
   {
@@ -116,6 +138,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1132,
+   "passages": [
+    "“They told me there was a short cut from the railway station, but it is not so short as they promised,” said Mr. Marl, breathing stertorously.",
+    "“I can’t tell you,” he said, before Jack had framed his question, and then, seeing the look of astonishment on his face, he laughed.",
+    "He rose abruptly and began pacing the flagged walk, and Jack, after waiting a little while, left him to his meditations."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Jack Beardmore",
+    "Mr. Felix Marl"
    ]
   },
   {
@@ -136,6 +170,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 752,
+   "passages": [
+    "“Was that the large-sized gentleman I saw yesterday?” asked Derrick Yale.",
+    "“I worked with him during the last Circle murder,” Derrick Yale went on, “and he struck me——”"
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant"
    ]
   },
   {
@@ -163,6 +206,67 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1710,
+   "passages": [
+    "“Thalia Drummond is a Crook” The Commissioner looked down at the newspaper cutting before him and tugged at his grey moustache.",
+    "“Colonel,” he said, “I’m going to tell you something,” and he was so earnest, so unlike his usual self, that the Commissioner could only look at him in amazement.",
+    "We shall probably hear the same story as we heard before, that he was in low water and that the chief of the Crimson Circle induced him to commit the act."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 707,
+   "passages": [
+    "“I intend discovering what she has been doing in the pawnbroker’s,” said the stolid Parr.",
+    "“It was he who saw her first,” said Yale, and dropped his hand upon the young man’s shoulder."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 576,
+   "passages": [
+    "He knew him by sight and had met him in connection with the Beardmore tragedy.",
+    "“The Buddha was the only thing I took, and it was an ugly little beast, anyway.”"
+   ],
+   "mentions": [
+    "Harvey Froyant",
+    "Miss Drummond",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1434,
+   "passages": [
+    "He looked from the unemotional Mr. Parr who stood on the witness-stand, to the girl in the steel pen, and she was almost as cool and as self-controlled as the police witness.",
+    "To Parr, who followed him out of the court, he expressed his disappointment that the girl had not been sent to prison.",
+    "“You may be able to undeceive Mr. Beardmore,” she said."
+   ],
+   "mentions": [
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Miss Drummond",
+    "Mr. Parr"
    ]
   },
   {
@@ -176,6 +280,17 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1048,
+   "passages": [
+    "Jack Beardmore… she frowned as though at a distasteful thought, and tried to dismiss him from her mind.",
+    "Unconscious of the criticism, Thalia boarded a bus which took her into the city.",
+    "“Say it on the mat,” said Thalia, and closed the door in the choleric lady’s face."
+   ],
+   "mentions": [
+    "Harvey Froyant",
+    "Jack Beardmore",
+    "Miss Drummond"
    ]
   },
   {
@@ -191,6 +306,37 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2076,
+   "passages": [
+    "The Confession At three minutes to ten the following night, a closed car drove slowly into Steyne Square and came to a halt at the corner of Clarges Street.",
+    "“Why—why, Mr. Parr,” he said, with ill-affected geniality, “whoever thought of seeing you in this part of the world?”",
+    "Killed him and chucked his body overboard, I did, over the question of a woman that we met at Newport News, which is in America."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1575,
+   "passages": [
+    "The man handed him the card, and Mr. Marl reading it, jumped and turned a sickly yellow.",
+    "“And the cause of your agitation was just a heart attack, Mr. Marl?” asked the inspector.",
+    "He stood so long, looking down at the carpet, that Mr. Marl, in spite of his fear, became impatient."
+   ],
+   "mentions": [
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Felix Marl",
+    "Mr. Marl",
+    "Mr. Parr"
    ]
   },
   {
@@ -211,6 +357,21 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1136,
+   "passages": [
+    "Mr. Marl Squeezes a Little More Another agent of the Crimson Circle found her lines cast in pleasant places.",
+    "Mr. Brabazon’s white fingers played a tune on the edge of his desk.",
+    "At Brabazon’s “Come in,” the door opened to admit one whose appearance put all other matters out of the visitor’s head."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Marl"
    ]
   },
   {
@@ -227,6 +388,17 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1409,
+   "passages": [
+    "Thalia Drummond looked up from her desk to see the big smiling face of a man looking down at her.",
+    "“Do you remember the money that went out by registered post last Friday to the Sellinger Corporation?”",
+    "“Another admirer?” asked Thalia Drummond with a lift of her perfect eyebrows, and Macroy’s face darkened."
+   ],
+   "mentions": [
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Marl"
    ]
   },
   {
@@ -242,6 +414,132 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2279,
+   "passages": [
+    "Presently her eyes lighted upon Milly waiting a few yards up the street, and she walked toward her.",
+    "He told me he was closing Marl’s account, and that he was not the kind of man he wanted as a client.",
+    "“Or for a good share of sixty thousand as for a miserable couple of hundred, eh?” said Barnet jovially, and beckoned the waiter."
+   ],
+   "mentions": [
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Milly Macroy",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1959,
+   "passages": [
+    "“You thought I’d turn up in one of Morne & Gillingsworth’s six guinea models, eh?” she laughed as she lit the cigarette.",
+    "He knew what it was—he had dabbled in army supplies and had seen many Mills bombs.",
+    "“Go down and see if you can find a hatchet, we’ll break open the door,” said Parr."
+   ],
+   "mentions": [
+    "Inspector Parr",
+    "Mr. Barnet",
+    "Mr. Felix Marl",
+    "Mr. Marl",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1743,
+   "passages": [
+    "“But why didn’t you tell me?” asked Derrick a little reproachfully, and then laughed.",
+    "“Is he solvent?” asked Derrick Yale bluntly, and the inspector raised his dull eyes slowly until they were on a level with the other’s.",
+    "“A new way of committing a murder, my dear Mr. Parr,” he said airily, “now let us go into the room.”"
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Barnet",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1042,
+   "passages": [
+    "“Why did you light a fire in the library?” asked Parr unexpectedly, and “Flush” Barnet started.",
+    "He left the prisoner in a state of mental prostration, and when he returned in the early hours of the morning to renew his inquisition, “Flush” Barnet told him all.",
+    "By the side of the bed there was a telephone, and Parr called the exchange."
+   ],
+   "mentions": [
+    "Inspector Parr",
+    "Milly Macroy",
+    "Mr. Barnet",
+    "Mr. Brabazon",
+    "Mr. Marl",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1423,
+   "passages": [
+    "“Only the fact that I saw you come out of Marl’s house and saw him close the door on you, saves you from a serious charge,” he said.",
+    "His mind strayed to Parr, that unhappy individual whom he knew was in disgrace.",
+    "“Mr. Froyant has decided to pay,” were the words which greeted the inspector."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Milly Macroy",
+    "Miss Drummond",
+    "Mr. Barnet",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1462,
+   "passages": [
+    "Mr. Parr’s way to head-quarters took him past the big house where Jack Beardmore was living in solitude.",
+    "“He ought to be at head-quarters, a lot of people think,” said Jack, and realised that he had made a faux pas before the words were out.",
+    "“This is the one, I think, Miss Drummond,” he said, handing the key to her."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 768,
+   "passages": [
+    "River House Thalia went straight back to the office and found Derrick Yale sitting in his room reading through a heap of unanswered correspondence.",
+    "“There is a garret here,” said Yale, pointing to a flight of steps that led to a trap-door in the ceiling of the upper floor."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Mr. Brabazon",
+    "Mr. Parr"
    ]
   },
   {
@@ -262,6 +560,40 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1524,
+   "passages": [
+    "Mr. Froyant was in his most savage mood, and the neat stack of bank-notes which stood upon his desk supplied the reason.",
+    "He walked to the window, looked out, and waved a handkerchief, and Yale smiled approvingly.",
+    "“I don’t pretend to be psychometrical,” said the detective slowly, “but I’ve an idea you’re thinking about Thalia Drummond.”"
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1054,
+   "passages": [
+    "The Woman in the Cupboard Parr bent down, and snatched the saturated towel from the detective’s face, and he opened his eyes, and stared around.",
+    "“I said it was clever, and it was clever,” said Mr. Parr stolidly, “and now I think I’ll go down, and interview the officers I left on duty in the hall.”",
+    "And with these brusque instructions, he sent them to rejoin Jack, who was waiting in the street outside."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Mr. Parr"
    ]
   },
   {
@@ -282,6 +614,94 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1370,
+   "passages": [
+    "The name of Heggitt was not one which was universally respected, nor did lawyers, when they met, speak of it with affection or regard.",
+    "In some mysterious way Heggitts’ could always place their finger upon a “gentleman” who had “heard” of the property which was lost, and, in the majority of cases, the missing article was restored.",
+    "Mr. Froyant had not heard of “Flush” Barnet, but he knew Marl, and Marl interested him almost as much as the Crimson Circle interested the lawyer."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Mr. Barnet",
+    "Mr. Brabazon",
+    "Mr. Marl"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1930,
+   "passages": [
+    "The Tenant of River House Mr. Brabazon sat in a chill upper room of River House, eating slowly a large portion of bread and cheese.",
+    "The stranger had not exaggerated when he said that the bag contained all that Brabazon required.",
+    "And nobody knew about the money that he had tricked from Felix Marl’s estate."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Mr. Brabazon"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1063,
+   "passages": [
+    "“Why this is a palace, kid,” she said, and regarded Thalia with reluctant admiration.",
+    "“You can go to Inspector Parr and tell him the old, old story,” said Macroy.",
+    "“Thank you,” said Miss Macroy, a little more graciously, and proceeded to admire the flat in conventional language."
+   ],
+   "mentions": [
+    "Derrick Yale",
+    "Inspector Parr",
+    "Milly Macroy",
+    "Mr. Barnet",
+    "Mr. Brabazon"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1237,
+   "passages": [
+    "Mr. Parr’s Mother Jack Beardmore had heard of Brabazon’s arrest, and went straight to police head-quarters to see Mr. Parr.",
+    "“Don’t let me interrupt you, Mr. Parr, only I was rather interested to hear that you had caught Brabazon, and I thought I’d come along.”",
+    "“The Crimson Circle is such a complicated business that I suspect every new agent to be the central figure,” he said."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1256,
+   "passages": [
+    "“She must be a wonderful old lady,” he said, “and I suppose she’d even be interested in the Crimson Circle.”",
+    "“I’m glad he didn’t use an automatic,” he said, and then, seeing the blank amazement on Jack’s face, he grinned.",
+    "“Thank you,” said Parr, who was gingerly fixing a lint pad over his bruised chest."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Inspector Parr",
+    "Miss Drummond",
+    "Mr. Parr"
    ]
   },
   {
@@ -309,6 +729,104 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1282,
+   "passages": [
+    "Two nights after the shooting of Inspector Parr the little lawyer called on his employer, and he was all a-quiver with excitement.",
+    "He took up his own case with alacrity, and informed neither Yale nor Parr of his intentions.",
+    "“What terrible incident?” asked Mr. Froyant curiously."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "James Beardmore",
+    "Mr. Brabazon"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2717,
+   "passages": [
+    "I, on the contrary, have known of its existence for a long time, and every message which has been sent to the Crimson Circle has been read by me.",
+    "“I have just called up the Chief Commissioner, Parr,” he said, peering up at the stout detective.",
+    "“Will you ask him if he wants us, Steere?” he said, but the butler shook his head."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Johnson",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1525,
+   "passages": [
+    "“You aren’t a particular admirer of police methods, are you, Miss Drummond?” he asked.",
+    "“The Commissioner has asked for my resignation,” he said, and to the other’s surprise, his voice was almost cheerful.",
+    "“The latest news,” said Mr. Parr slowly, “is that all correspondence addressed to the Crimson Circle of Mildred Street must in future be sent elsewhere.”"
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Miss Drummond",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1425,
+   "passages": [
+    "He asked for, and was granted, leave to make enquiries in France.",
+    "The Commissioner opened a folder and selected from many documents a sheet of foolscap.",
+    "One afternoon he met Jack Beardmore by accident in the park, and Jack was struck by the stout little man’s good spirits."
+   ],
+   "mentions": [
+    "Colonel Morton",
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "James Beardmore",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2101,
+   "passages": [
+    "“I’m getting almost as good a guesser as Yale,” said the detective good-humouredly.",
+    "Mr. Parr succeeded only by turning on his side and staring out of the nearest window, which he had opened a little.",
+    "“I thought you wanted to go to the station gate—the way Marl came to the house that morning?”"
+   ],
+   "mentions": [
+    "Colonel Morton",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Inspector Parr",
+    "James Beardmore",
+    "Mr. Parr"
    ]
   },
   {
@@ -343,6 +861,21 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 1963,
+   "passages": [
+    "Blackmailing a Government When they reached London the evening newspapers were filled with the new sensation.",
+    "“I suppose,” said the Prime Minister, “there is no doubt that this unfortunate man, Heggitt, has been killed.”",
+    "“I think you should be very grateful that Mr. Johnson, of Mildred Street, no longer receives your interesting communications,” he said, and she was silent."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Miss Drummond",
+    "Mr. Johnson",
+    "Mr. Parr"
    ]
   },
   {
@@ -372,6 +905,60 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2070,
+   "passages": [
+    "He commented on the fact as he came into the office which he and Inspector Parr jointly occupied.",
+    "You quite understand,” he went on quickly, “that I should not hesitate to accuse Parr if my discoveries took me in that direction.",
+    "There might be something behind that beyond the revelation of the fact that he knew she was associated with the Crimson Circle, and he wanted her to know he knew."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Government",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "James Beardmore",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Parr"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2274,
+   "passages": [
+    "Though he was still in the early forties, he had pushed himself into Cabinet rank by the sheer force of his character.",
+    "Presently the man who had admitted her came into the church and walked to the altar rails, and at the first words she knew that the servants of the Crimson Circle sat in the presence of their master.",
+    "She saw Jack leave the club without a look in her direction, and she felt absurdly miserable."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Government",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Willings"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 1051,
+   "passages": [
+    "“I Will See You—If You Are Alive” Jack Beardmore went home savage and sick at heart.",
+    "It was a woman—instinct told him that it was Thalia Drummond.",
+    "“And write on it on the top left-hand corner, ‘From John Beardmore,’ and put after that ‘Photograph, very urgent.’ ”"
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Inspector Parr",
+    "Jack Beardmore"
    ]
   },
   {
@@ -392,6 +979,41 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 1797,
+   "passages": [
+    "When Thalia came she was admitted by a foreign-looking footman and remembered that Raphael Willings had only Italian servants in the house.",
+    "“Well, you can say anything you wish, my dear,” said the amorous Willings, holding her tightly, and looking into her unflinching eyes.",
+    "Raphael Willings’s car was drawn up some distance from the front of the house, and the chauffeur had left it unattended."
+   ],
+   "mentions": [
+    "Crimson Circle",
+    "Derrick Yale",
+    "Government",
+    "Miss Drummond",
+    "Mr. Barnet",
+    "Mr. Willings"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 1693,
+   "passages": [
+    "Mr. Parr was so absorbed in his meditation that his companion thought he had gone to sleep.",
+    "“Don’t talk of poisoners and Thalia Drummond in the same breath,” he said testily.",
+    "“But so many promising young emissaries of the Crimson Circle have met with an untimely end through interviewing policemen in their cells.”"
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Mr. Parr",
+    "Mr. Willings",
+    "Prime Minister"
    ]
   },
   {
@@ -405,6 +1027,73 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 1368,
+   "passages": [
+    "Mr. Parr learnt how profound was the concern when he returned to head-quarters.",
+    "Young Beardmore had a photograph that he found in his father’s papers and this was posted to me.",
+    "And yet the wardress unlocking the door of Thalia Drummond’s cell in the morning found it empty."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Government",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Lightman",
+    "Mr. Parr",
+    "Mr. Willings",
+    "Prime Minister",
+    "Raphael"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 2079,
+   "passages": [
+    "There was a tiny cupboard, which only an expert could have found, and here Derrick Yale had kept the more intimate documents connected with the Crimson Circle case.",
+    "It was exactly six when Derrick Yale came in to find the place in darkness.",
+    "“Have you any idea what sort of a lecture Parr is going to give?” he said, a little impatiently."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Felix",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "James Beardmore",
+    "Lightman",
+    "Mr. Brabazon",
+    "Mr. Parr",
+    "Prime Minister"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1545,
+   "passages": [
+    "“Perhaps the inspector will lunch with us,” said the Premier, and his Commissioner accepted on Parr’s behalf.",
+    "“I’m certain of that,” said the inspector; “but, lord bless you, Mr. Beardmore, why trouble your head about Thalia Drummond?”",
+    "Daddy has a lot of enemies at head-quarters, and our Commissioner asked him not to take the case, knowing how difficult it was going to be."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Felix",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "Jack Beardmore",
+    "Lightman",
+    "Mr. Barnet",
+    "Mr. Brabazon",
+    "Prime Minister"
    ]
   },
   {
@@ -425,6 +1114,27 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 2163,
+   "passages": [
+    "The Story Continued Jack went to the luncheon party the next day and so, too, did Thalia, who had played such a part, and was the public heroine of the hour.",
+    "As Marl came toward the house the last person in the world he expected to see was his fellow criminal of Toulouse Gaol, a man whom he had betrayed to his death.",
+    "“I didn’t even tell him,” she said, looking at Jack wonderingly."
+   ],
+   "mentions": [
+    "Commissioner",
+    "Crimson Circle",
+    "Derrick Yale",
+    "Harvey Froyant",
+    "Inspector Parr",
+    "James Beardmore",
+    "Lightman",
+    "Miss Drummond",
+    "Mr. Brabazon",
+    "Mr. Parr",
+    "Mr. Willings",
+    "Prime Minister",
+    "Raphael"
    ]
   }
  ]

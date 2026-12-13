@@ -1,7 +1,7 @@
 {
  "slug": "the-hero-of-the-people",
  "rank": 218,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 42681,
  "title": "The Hero of the People: A Historical Romance of Love, Liberty and Loyalty",
  "author": "Alexandre Dumas",
@@ -54,6 +54,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1942,
+   "passages": [
+    "Within his reach was a richly gold-inlaid double-barrelled fowling piece, branded with the name of Leclere, the fashionable gunsmith of Paris.",
+    "“So, it was on a pressing job that you went back to Paris?” he only inquired.",
+    "They took me out and up ten steps of a flight of stairs into a vestibule, where I found a German servant who said to the others: ‘Goot! make scarce of yourseluffs; no longer want we you."
    ]
   },
   {
@@ -99,6 +105,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2534,
+   "passages": [
+    "Once in the forge, when he has the anvil to the fore, and the leathern apron tied on, none would ever take him for the Son of St. Louis, as he is called.",
+    "‘That is all I carry with me, my poor Gamain,’ he said with a kind of groan, ‘and I am ashamed to do so little.",
+    "“Lord save us, I seem to know that woman, from having met her before,” said Gamain."
+   ],
+   "mentions": [
+    "Versailles"
    ]
   },
   {
@@ -200,6 +215,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2633,
+   "passages": [
+    "In the royal coach were the Queen, her son, her daughter, called Madam Royale though a child, Count Provence, the King’s brother.",
+    "Could the King have read his heart, he might not have felt any gratitude to him for what he pledged in the way of devotion.",
+    "They are singing that the Baker’s Wife has plenty of money which it gave her no trouble to get."
+   ],
+   "mentions": [
+    "General Lafayette",
+    "Master Gamain",
+    "Queen Marie Antoinette",
+    "Versailles"
    ]
   },
   {
@@ -264,6 +291,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3573,
+   "passages": [
+    "We have the King of Denmark, who began by killing his doctor Struensee, and who, at seventeen, the precocious philosopher, said: ‘Voltaire made a man of me for he taught me to think.",
+    "It is the brain of the Old World, and must think freely so that the world will be the happier for its thought.",
+    "“Well?” queried Gilbert as the marquis bowed again and went into the parlor."
+   ],
+   "mentions": [
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "General Lafayette",
+    "Master Gamain",
+    "Rousseau",
+    "Versailles"
    ]
   },
   {
@@ -284,6 +325,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1684,
+   "passages": [
+    "There was no want of bread as many of the pikes and bayonets were holding up loaves and the Queen would have asked Gilbert to get one, if he had been by.",
+    "The latter shuddered at this for she thought of the count being with his wife, and Andrea saw the emotion .",
+    "At this appeal the door opened and Andrea, white and silent in her night-wrapper appeared like a ghost on the sill."
+   ],
+   "mentions": [
+    "Baron Balsamo",
+    "Count Cagliostro",
+    "Count Provence",
+    "Countess Andrea",
+    "Countess Charny",
+    "Versailles"
    ]
   },
   {
@@ -321,6 +376,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2202,
+   "passages": [
+    "For those inquisitive in political matters, he told the news, inventing what he had not heard, Paris having a knack that way which he had picked up.",
+    "“It is poor Pitou,” he said in accomplishing this act of nepotism.",
+    "She sprang upon Pitou and snatched the lightened platter from his hand, with an oath which would not have been out of place in the mouth of an old soldier."
+   ],
+   "mentions": [
+    "Dr. Gilbert",
+    "General Lafayette"
    ]
   },
   {
@@ -415,6 +480,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3100,
+   "passages": [
+    "As he looked round him, seeking someone, Mistress Billet smiled, divining who he was after.",
+    "“Pitou, I did not think you were so bloodthirsty when you started for Paris,” said Catherine with sombre energy.",
+    "When he was roused by hearing the horse’s hoofs going away, he looked out and saw Catherine riding by a side path towards the highway."
+   ],
+   "mentions": [
+    "Dr. Gilbert",
+    "Father Fortier",
+    "General Lafayette",
+    "Sebastian Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -442,6 +520,20 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1882,
+   "passages": [
+    "Pitou had studied a little; he had heard Paris speechifying inexhaustibly; there was a space between him and General Lafayette as there is between Paris and Haramont, mentally speaking.",
+    "This gave him the cue to call the Haramontese to arms after the example of revolted Paris.",
+    "“And you shall have the glory of contributing to deliver the country of the oppressors,” said Pitou, who took a backward step."
+   ],
+   "mentions": [
+    "Dr. Gilbert",
+    "Father Fortier",
+    "General Lafayette",
+    "Isidore",
+    "Master Isidore",
+    "Sebastian Gilbert"
    ]
   },
   {
@@ -464,6 +556,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2276,
+   "passages": [
+    "There were still left some people in France who would call this the high-handed outrage of brigands.",
+    "Accompanied by the two, Captain Pitou proceeded once more to Villers Cotterets where he went straight to the mayor to be still farther supported in his demand.",
+    "He called on old Clovis at a lucky moment as the old hunter was saddened by his gun having burst."
+   ],
+   "mentions": [
+    "Ange",
+    "Dr. Gilbert",
+    "Empress Catherine",
+    "Father Fortier",
+    "General Lafayette",
+    "Master Billet",
+    "Miss Catherine",
+    "Mistress Billet",
+    "Sebastian Gilbert"
    ]
   },
   {
@@ -491,6 +600,23 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2896,
+   "passages": [
+    "What would Father Billet say if he knew how his friends are thus cast off, and his business neglected?",
+    "“Why have you kept aloof from the farm so long?” began Catherine when they were beneath the hoary oaks.",
+    "He started through the woods for the Billet Farm, slashing the bushes with his stick—which blows the shrubs returned with usury."
+   ],
+   "mentions": [
+    "Ange",
+    "Captain Pitou",
+    "Empress Catherine",
+    "General Lafayette",
+    "Isidore",
+    "Master Billet",
+    "Master Isidore",
+    "Mother Billet",
+    "Versailles"
    ]
   },
   {
@@ -525,6 +651,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1386,
+   "passages": [
+    "Sebastian Gilbert had disappeared about six o’clock and had not been found up to midnight by the most active search.",
+    "He went by the starlight at first till he struck through byways the main road at Vauciennes.",
+    "“Oh, I am so sorry,” said the youth, holding out his hand to the speaker, which the latter took and squeezed."
+   ],
+   "mentions": [
+    "Ange",
+    "Aunt Angelique",
+    "Empress Catherine",
+    "Father Fortier",
+    "Isidore",
+    "Sebastian Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -538,6 +679,20 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2539,
+   "passages": [
+    "A T five next afternoon, Viscount Charny and Sebastian reached the Tuileries Palace gates.",
+    "This little residence, bought by the late Baron Taverney, served as lodging for his son when he came to town, which was rarely, and for Andrea, when she slept in town.",
+    "“My mother,” repeated Sebastian, as if to console her for not having heard the welcome title for so long."
+   ],
+   "mentions": [
+    "Baron Taverney",
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "Father Fortier",
+    "Isidore",
+    "Sebastian Gilbert"
    ]
   },
   {
@@ -567,6 +722,21 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3102,
+   "passages": [
+    "As you say, a terrible loss for me, but you cannot appreciate the young man, as you little knew poor Valence, happily.",
+    "He added that it would be cruel for the Queen to require my being sent away from you at present.",
+    "My happiest days were those spent as a girl at Taverney and in the convent of St. Denis with the noble princess of the House of France, the Lady Louise."
+   ],
+   "mentions": [
+    "Count Cagliostro",
+    "Countess Andrea",
+    "Isidore",
+    "Lord Charny",
+    "Sebastian Gilbert",
+    "Valence",
+    "Versailles"
    ]
   },
   {
@@ -580,6 +750,23 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1921,
+   "passages": [
+    "After half an hour, the latter came forth and went into the Queen’s ante-chamber, where he saw Isidore.",
+    "In the garden nothing obstructed him, and thus he reached the window of Andrea’s Bedroom.",
+    "“Am I to put forth all my will power or will you answer voluntarily?” asked Gilbert when she was under control."
+   ],
+   "mentions": [
+    "Baron Taverney",
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "General Lafayette",
+    "Isidore",
+    "Louis",
+    "Rousseau",
+    "Sebastian Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -623,6 +810,29 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3115,
+   "passages": [
+    "You were but a boy whom Rousseau brought to me, wounded and crushed almost to death, and I bled you on a board amid the dead and the cut-off limbs.",
+    "Turning, Gilbert indeed saw that Sebastian lay on the mattress absolutely bare, but he had fallen asleep, overcome with pain and fatigue.",
+    "Though tranquil about Sebastian, Pitou, when sent to bed had his budget to unfold to the farmer."
+   ],
+   "mentions": [
+    "Caesar",
+    "Count Artois",
+    "Count Cagliostro",
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "Empress Catherine",
+    "General Lafayette",
+    "Isidore",
+    "Louis",
+    "Master Billet",
+    "Mother Billet",
+    "Prince Royal",
+    "Rousseau",
+    "Sebastian Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -680,6 +890,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1896,
+   "passages": [
+    "The Assembly had been frightened, too, and saw that it depended on the King.",
+    "The picture was packed away in the lumber room of Versailles and I never thought about it.",
+    "“I will talk this over with the Queen, sir,” said the monarch, having turned pale and hesitatingly glanced at the royal portrait."
+   ],
+   "mentions": [
+    "Count Artois",
+    "Count Cagliostro",
+    "Count Provence",
+    "Empress Catherine",
+    "General Lafayette",
+    "Louis",
+    "National Assembly",
+    "Versailles"
    ]
   },
   {
@@ -693,6 +919,15 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 776,
+   "passages": [
+    "He reflected all the night and at breakfast called for Count Charny.",
+    "“Say no more on this head; I will talk it over with the Queen during your absence,” said Louis, rising."
+   ],
+   "mentions": [
+    "Louis",
+    "Marquis Favras"
    ]
   },
   {
@@ -734,6 +969,37 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1968,
+   "passages": [
+    "What do you think of the situation and what would be your means to relieve me, if you were my Premier?",
+    "“Just what Dr. Gilbert says,” muttered the hearer as though speaking to himself.",
+    "This is not the plot of Austria but of the fugitive princes and peers. ” “But why should not your Majesty’s brother go with you? why would he remain?"
+   ],
+   "mentions": [
+    "Austrian",
+    "Dr. Gilbert",
+    "General Lafayette",
+    "Lord Charny",
+    "Louis",
+    "Marquis Favras",
+    "Versailles"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1128,
+   "passages": [
+    "The more Charny felt guilty towards his master, the more ready he was to devote himself to him.",
+    "The Queen wished to see him forthwith, and there is no eluding the wishes of crowned heads in their palace.",
+    "The Queen uttered a sob which seemed to tear out her heart; and she said with a hand on her throat as if to keep down her gorge."
+   ],
+   "mentions": [
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -754,6 +1020,23 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2836,
+   "passages": [
+    "But while waiting, he wrote a farewell to Andrea which the servant who took his horses home, carried to her.",
+    "While thinking she had reproaches to cast on her friend, the Queen felt under a debt to her.",
+    "Your heart is the noblest of boons and it will value aright the present I offer. ‘ Marie Antoinette. '” “Forgive me, Andrea, I thought that he loved you."
+   ],
+   "mentions": [
+    "Baker",
+    "Count Provence",
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "Louis",
+    "Marquis Favras",
+    "National Assembly",
+    "Valence",
+    "Versailles"
    ]
   },
   {
@@ -795,6 +1078,27 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4798,
+   "passages": [
+    "But the most precious orders had been sent out by the King and the court; under no pretext must Benzenval be punished.",
+    "Cagliostro looked at him like Mephistopheles regarding Faust in his brown studies.",
+    "“You know that men do not use the same means to accomplish a like work,” said Cagliostro, animated as by inspiration."
+   ],
+   "mentions": [
+    "Caesar",
+    "Count Cagliostro",
+    "Count Provence",
+    "Countess Andrea",
+    "Dr. Gilbert",
+    "General Lafayette",
+    "Lady Elizabeth",
+    "Louis",
+    "Marquis Favras",
+    "National Assembly",
+    "Orleans",
+    "Sebastian Gilbert",
+    "Versailles"
    ]
   },
   {
@@ -818,6 +1122,20 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 996,
+   "passages": [
+    "A S Cagliostro had said and Mirabeau surmised, the King had upset the scheme.",
+    "The Queen looked at him with her clear, searching eye.",
+    "An old man of one hundred and twenty was brought to the bar by five generations of descendants to thank the Representatives for having made him free."
+   ],
+   "mentions": [
+    "Count Cagliostro",
+    "General Lafayette",
+    "Louis",
+    "Marquis Favras",
+    "National Assembly",
+    "Versailles"
    ]
   },
   {
@@ -831,6 +1149,22 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1378,
+   "passages": [
+    "A S the King had undertaken a very important piece of locksmith work, he sent his valet Hue to beg General Lafayette to come into his smithy.",
+    "The words “at any hour” meant that Lafayette had the public and private entry to the King.",
+    "As for traveling, that is another matter; the last trip from Versailles to Paris cured me of the desire to travel, in such a large party at all events."
+   ],
+   "mentions": [
+    "Count Louis",
+    "Count Louis Bouille",
+    "General Lafayette",
+    "Louis",
+    "Marat",
+    "Master Gamain",
+    "Rousseau",
+    "Versailles"
    ]
   },
   {
@@ -881,6 +1215,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4835,
+   "passages": [
+    "“The matter is a genuine louis of gold, worth full value of twenty-four livres,” said Beausire, skillfully obtaining the piece.",
+    "Not having seen Beausire’s disappearing trick, he began to look all round for the louis.",
+    "Meanwhile Cagliostro looked at the cards and the one by which tally was kept."
+   ],
+   "mentions": [
+    "Chief",
+    "Count Cagliostro",
+    "Marquis Favras",
+    "Nicole",
+    "Queen Marie Antoinette",
+    "Voltaire"
    ]
   },
   {
@@ -929,6 +1277,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2068,
+   "passages": [
+    "“I am glad it is you,” said the man in the French Guards sergeant dress, breathing as if his heart were relieved of great weight.",
+    "Then there would be your comrade Tourcaty, an old recruiting officer who is charged to raise the Brabant Legion?",
+    "Two hundred horsemen are gathered at Versailles ready to start at the appointed hour: they can arrive in three columns at Paris by two in the morning."
+   ],
+   "mentions": [
+    "Baron Zannone",
+    "Captain Beausire",
+    "Chief",
+    "Count Cagliostro",
+    "Count Louis",
+    "General Lafayette",
+    "Louis",
+    "Marquis Favras",
+    "National Assembly",
+    "Sire",
+    "Versailles"
    ]
   },
   {
@@ -942,6 +1309,21 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1835,
+   "passages": [
+    "“No, nor mine in passing the examination you put me through to be convinced I came from the King,” replied the young man, laughing.",
+    "They went by a secret stairway into the royal study, where a table was covered by a large map of France, showing the King had been studying the route of the flight.",
+    "“At the meet moment the King has but to issue the orders to have them executed,” he said."
+   ],
+   "mentions": [
+    "Count Louis Bouille",
+    "General Lafayette",
+    "Louis",
+    "Master Gamain",
+    "National Assembly",
+    "Sire",
+    "Versailles"
    ]
   },
   {
@@ -969,6 +1351,19 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 4532,
+   "passages": [
+    "With a sigh, much resembling a groan, he seemed decided to sleep for this night on the bosom of our common Mother Earth.",
+    "“No, thank ’ee, I have had enough of that remedy,” said Gamain, stretching his arms out.",
+    "“But in short what did you do when you got to the King’s?” asked the other, bringing the man to the point most interesting to him."
+   ],
+   "mentions": [
+    "Count Louis",
+    "Count Louis Bouille",
+    "Louis",
+    "Master Gamain",
+    "Versailles"
    ]
   },
   {
@@ -1010,6 +1405,38 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 5651,
+   "passages": [
+    "Isidore Charny had returned from Italy that morning and he had found King and Queen very kind to him.",
+    "As the news of Favras’ arrest had circulated over the palace in a few seconds, Count Provence went to his brother.",
+    "He had seen that Pitou would be the best confidant to place before his patient’s eyes as soon as they opened to life and reason."
+   ],
+   "mentions": [
+    "Abbé Fortier",
+    "Ange",
+    "Aunt Angelique",
+    "Count Cagliostro",
+    "Count Louis",
+    "Count Louis Bouille",
+    "Count Louis Narbonne",
+    "Count Provence",
+    "Dr. Gilbert",
+    "Empress Catherine",
+    "Father Fortier",
+    "General Lafayette",
+    "Isidore",
+    "Lady Elizabeth",
+    "Lord Charny",
+    "Louis",
+    "Man",
+    "Marquis Favras",
+    "Mrs. Billet",
+    "National Assembly",
+    "Princess Lamballe",
+    "Sire",
+    "Valence",
+    "Versailles"
    ]
   },
   {
@@ -1017,68 +1444,30 @@
    "label": "Chapter XXX",
    "people": [
     {
-     "name": "Bony",
-     "also": [],
-     "line": "Lean People. —It also gives directions, the following of which will enable Lean, Angular, Bony or Sharp Visaged People, to be Plump and Rosy Skinned.",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
      "name": "Father Clovis",
      "also": [],
      "line": "“Father Clovis,” he was hailed by the master.",
      "from": 29,
      "from_label": "Chapter XXX"
-    },
-    {
-     "name": "M. Brown",
-     "also": [],
-     "line": "DIARY OF A MINISTER’S WIFE. —By Almedia M. Brown.",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mrs. Lemcke",
-     "also": [],
-     "line": "Hats off to Mrs. Lemcke!",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mrs. Minnie Hardscrabble",
-     "also": [],
-     "line": "…bound in cloth, with fine full-page illustrations, including portraits of Mrs. Minnie Hardscrabble, the minister’s wife, from the facts and incidents in whose life the story was written; also Rev. John Hardscrabble, with three other…",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Rev. John Hardscrabble",
-     "also": [],
-     "line": "…of Mrs. Minnie Hardscrabble, the minister’s wife, from the facts and incidents in whose life the story was written; also Rev. John Hardscrabble, with three other characteristic engravings, which will amuse and interest every reader.",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Professor Wood",
-     "also": [],
-     "line": "…Restorative for the Hair, Chevalier’s Life for the Hair, Ayer’s Hair Vigor, Professor Wood’s Hair Restorative, Hair Restorer America, Gray’s Hair Restorative, Phalon’s Vitalia, Ring’s Vegetable Ambrosia, Mrs. Allen’s World’s Hair…",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mrs. Allen",
-     "also": [],
-     "line": "…America, Gray’s Hair Restorative, Phalon’s Vitalia, Ring’s Vegetable Ambrosia, Mrs. Allen’s World’s Hair Restorer, Hall’s Vegetable Sicilian Hair Renewer, Martha Washington Hair Restorative, etc., etc. (no room for more), showing how the…",
-     "from": 29,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "M. Sonini",
-     "also": [],
-     "line": "It is the only authentic and complete copy extant, being translated into English from a German translation of an ancient Egyptian manuscript found in the year 1801 by M. Sonini, in one of the royal tombs near Mount Libycus, in Upper Egypt.",
-     "from": 29,
-     "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1991,
+   "passages": [
+    "Though his face had a little softened toward her, Catherine felt that paternal distrust hovered over her.",
+    "Had Pitou looked from them to Catherine he would have seen that she nearly swooned.",
+    "She saw all and cried: “Up, it is my father!” she almost dragged Charny in at the casement."
+   ],
+   "mentions": [
+    "Ange",
+    "Austrian",
+    "Count Cagliostro",
+    "Dr. Raynal",
+    "Empress Catherine",
+    "Isidore",
+    "Master Pitou",
+    "Miss Catherine",
+    "Mother Billet",
+    "National Assembly"
    ]
   }
  ]

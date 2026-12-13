@@ -1,7 +1,7 @@
 {
  "slug": "gullivers-travels-into-several-remote-regions-of-the-world",
  "rank": 307,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 17157,
  "title": "Gulliver's Travels into Several Remote Regions of the World",
  "author": "Jonathan Swift",
@@ -85,6 +85,23 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 3982,
+   "passages": [
+    "When I came back I resolved to settle in London; to which Mr. Bates, my master, encouraged me, and by him I was recommended to several patients.",
+    "When I had performed these wonders, they shouted for joy, and danced upon my breast, repeating, several times, as they did at first, Hekinah degul .",
+    "The shout I heard was upon the arrival of this engine, which, it seems, set out in four hours after my landing."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Part I, Chapter II",
+   "people": [],
+   "words": 3420,
+   "passages": [
+    "When I found myself on my feet, I looked about me, and must confess I never beheld a more entertaining prospect.",
+    "In the left pocket, we saw a huge silver chest, with a cover of the same metal, which we the searchers were not able to lift.",
+    "He took them out of their cases, and told us that in his own country his practice was to shave his beard with one of these, and to cut his meat with the other."
    ]
   },
   {
@@ -98,6 +115,59 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 2726,
+   "passages": [
+    "My friend Reldresal, principal secretary for private affairs, is, in my opinion, if I am not partial, the second after the treasurer; the rest of the great officers are much upon a par.",
+    "His majesty approved of the proposal, and I took them up one by one in my hands, ready mounted and armed, with the proper officers to exercise them.",
+    "These articles were brought to me by Skyrris Bolgolam in person, attended by two under-secretaries, and several persons of distinction."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Part I, Chapter IV",
+   "people": [],
+   "words": 1896,
+   "passages": [
+    "The garret-windows and tops of houses were so crowded with spectators, that I thought in all my travels I had not seen a more populous place.",
+    "One morning, about a fortnight after I had obtained my liberty, Reldresal, principal secretary (as they style him) for private affairs, came to my house, attended only by one servant.",
+    "We compute the Tramecksan , or high heels, to exceed us in number; but the power is wholly on our side."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part I, Chapter V",
+   "people": [],
+   "words": 2363,
+   "passages": [
+    "The empire of Blefuscu is an island, situate to the north northeast of Lilliput, from whence it is parted only by a channel of eight hundred yards wide.",
+    "They saw the ships move forward in a large half-moon, but could not discern me, who was up to my breast in water.",
+    "And this was the first time I began to conceive some imperfect idea of courts and ministers."
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part I, Chapter VI",
+   "people": [],
+   "words": 3101,
+   "passages": [
+    "Although we usually call reward and punishment the two hinges upon which all government turns, yet I could never observe this maxim to be put in practice by any nation except that of Lilliput.",
+    "For the Lilliputians think nothing can be more unjust than for people to leave the burden of supporting their children on the public.",
+    "They came accordingly, and I placed them in chairs of state upon my table, just over against me, with their guards about them."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
+   "people": [],
+   "words": 2825,
+   "passages": [
+    "There are some other articles, but these are the most important, of which I have read you an abstract.",
+    "The general came into the same opinion; so that for a long time there was a majority against you: but his majesty resolving, if possible, to spare your life, at last brought off the chamberlain.",
+    "He showed to what straits his majesty's revenue was reduced, by the charge of maintaining you, which would soon grow insupportable."
+   ],
+   "mentions": [
+    "Skyrris Bolgolam"
    ]
   },
   {
@@ -125,6 +195,27 @@
      "from": 8,
      "from_label": "Part I, Chapter VIII"
     }
+   ],
+   "words": 2427,
+   "passages": [
+    "The emperor of Blefuscu, having taken three days to consult, returned an answer consisting of many civilities and excuses.",
+    "In about a month, when all was prepared, I sent to receive his majesty's commands, and to take my leave.",
+    "There were about fifty men in the ship; and here I met an old comrade of mine, one Peter Williams, who gave me a good character to the captain."
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Part II, Chapter I",
+   "people": [],
+   "words": 4619,
+   "passages": [
+    "We thought it best to hold on the same course, rather than turn more northerly, which might have brought us to the northwest parts of Great Tartary, and into the Frozen Sea.",
+    "There he called his wife, and showed me to her; but she screamed and ran back, as women in England do at the sight of a toad or a spider.",
+    "The father complied, and the lad took his seat again; whereupon I went to him and kissed his hand, which my master took, and made him stroke me gently with it."
+   ],
+   "mentions": [
+    "Captain John Nicholas",
+    "John"
    ]
   },
   {
@@ -138,6 +229,82 @@
      "from": 10,
      "from_label": "Part II, Chapter II"
     }
+   ],
+   "words": 2192,
+   "passages": [
+    "She gave me the name of Grildrig, which the family took up, and afterwards the whole kingdom.",
+    "But the next morning, Glumdalclitch, my little nurse, told me the whole matter, which she had cunningly picked out from her mother.",
+    "On the twenty-sixth of October we arrived at the metropolis, called in their language, Lorbrulgrud , or Pride of the Universe."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part II, Chapter III",
+   "people": [],
+   "words": 3831,
+   "passages": [
+    "She made me some general questions about my country, and my travels, which I answered as distinctly, and in as few words, as I could.",
+    "The queen commanded her own cabinet-maker to contrive a box, that might serve me for a bed-chamber, after the model that Glumdalclitch and I should agree upon.",
+    "This prince took a pleasure in conversing with me, inquiring into the manners, religion, taws, government, and learning of Europe; wherein I gave him the best account I was able."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Part II, Chapter IV",
+   "people": [],
+   "words": 1600,
+   "passages": [
+    "For the queen, whom I always attended, never went farther when she accompanied the king in his progresses, and there staid till his majesty returned from viewing his frontiers.",
+    "To satisfy my curious reader, it may be sufficient to describe Lorbrulgrud.",
+    "The great oven is not so wide by ten paces as the cupola at St. Paul's, for I measured the latter on purpose after my return."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part II, Chapter V",
+   "people": [],
+   "words": 3057,
+   "passages": [
+    "Another day, Glumdalclitch left me on a smooth grass-plot to divert myself, while she walked at some distance with her governess.",
+    "When I had done, Glumdalclitch always carried back my boat, into her closet, and hung it oh a nail to dry.",
+    "They alighted out of the coach near a small footpath in a field, and, Glumdalclitch setting down my travelling-box, I went out of it to walk."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Part II, Chapter VI",
+   "people": [],
+   "words": 3171,
+   "passages": [
+    "And that these two bodies made up the most august assembly in Europe, to whom, in conjunction with the prince, the whole legislature is committed.",
+    "He asked what time was usually spent in determining between right and wrong, and what degree of expense?",
+    "But if what I told him were true, he was still at a loss how a kingdom could run out of its estate like a private person."
+   ],
+   "mentions": [
+    "Glumdalclitch"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Part II, Chapter VII",
+   "people": [],
+   "words": 2414,
+   "passages": [
+    "To confirm what I have now said, and farther to show the miserable effects of a confined education, I shall here insert a passage which will hardly obtain belief.",
+    "He professed both to abominate and despise all mystery, refinement, and intrigue, either in a prince or a minister.",
+    "They were in all not above twenty-five thousand foot, and six thousand horse: but it was impossible for me to compute their number, considering the space of ground they took up."
+   ],
+   "mentions": [
+    "Glumdalclitch"
    ]
   },
   {
@@ -179,6 +346,15 @@
      "from": 16,
      "from_label": "Part II, Chapter VIII"
     }
+   ],
+   "words": 5825,
+   "passages": [
+    "How often did I then wish myself with my dear Glumdalchtch, from whom one single hour had so far divided me.",
+    "The captain was very well satisfied with this plain relation I had given him, and said he hoped when we returned to England I would oblige the world by putting it on paper, and making it public.",
+    "We took a kind leave of each other, and I made him promise he would come to see me at my house in Redriff."
+   ],
+   "mentions": [
+    "Glumdalclitch"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-passionate-elopement",
  "rank": 209,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 38177,
  "title": "The Passionate Elopement",
  "author": "Compton MacKenzie",
@@ -142,6 +142,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3018,
+   "passages": [
+    "Follow the guidance of my Muses and you will see hero and heroine, comedian, villain, and chorus stripped of all outward aids to beauty.",
+    "There stood Beau Ripple dancing and d—g, while a monologue with appropriate action went somehow like this: Beau.",
+    "Down the Crescent is heard the opening of many doors."
    ]
   },
   {
@@ -245,6 +251,21 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3293,
+   "passages": [
+    "Mr. Oboe the Physician opened the lid of an enormous watch attached to a red silk fob and regarded the dial with an expression of great intentness.",
+    "Half-past nine o'clock struck, and the promenaders all turned on their heels to hear Mr. Ripple divulge the gaiety of the day.",
+    "As her ladyship showed no signs of a guilty conscience, the Earl took a second pinch and muttered \"devilish young cubs\" under his breath."
+   ],
+   "mentions": [
+    "Betty",
+    "Man",
+    "Miss Courteen",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -351,6 +372,22 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4397,
+   "passages": [
+    "\"Tes a Valentoine surely,\" she thought, and held the envelope between her and the discoverer sun.",
+    "\"Han't seen him, y'r honour,\" answered one of the workers. \"'Es that Mr. Clare?\" asked the other.",
+    "\"Good G——!\" said Mr. Ripple who was approaching the archway from the other side."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Exquisite Mob",
+    "Miss Courteen",
+    "Miss Morton",
+    "Miss Sukey Morton",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Sir Jeremy Dummer"
    ]
   },
   {
@@ -392,6 +429,26 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4216,
+   "passages": [
+    "\"Well! ’tes to kneel very obstreperous.\" \"'Tis no such a thing,\" said Phyllida, stamping on the pavement.",
+    "\"My charmer takes the sun like a flower,\" said Mr. Vernon, bending over her hand.",
+    "It won't be near so diverting then as 'twould be now—if you came to the Assemblies."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Exquisite Mob",
+    "Major Tarry",
+    "Miss Courteen",
+    "Mr. Charles Lovely",
+    "Mr. Lovely",
+    "Mr. Thomas",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -421,6 +478,35 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 772,
+   "passages": [
+    "There were to be no cannon eternally belching forth stony smoke, no image or superscription of Mars or Bellona.",
+    "Her far-away look might be attributed to an effort at ascertaining what a small Æsculapius was doing to a serpent on the summit of a diminutive Pelion."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Sir Jeremy Dummer"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 373,
+   "passages": [
+    "Beau Ripple in damson-coloured velvet coat and breeches, with waistcoat of old rose sattin trimmed with silver and rose silk stockings clocked with the same."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Charles",
+    "Major Tarry",
+    "Mr. Anthony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Oboe",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Sir Jeremy Dummer"
    ]
   },
   {
@@ -491,6 +577,30 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3224,
+   "passages": [
+    "\"I shouldn't leave my hat an' cane here if I was you, Sir Jermy,\" said the Mayor.",
+    "This request was readily granted and presently Mr. Harthe-Brusshe found himself surrounded by half-a-dozen portions.",
+    "Curtain Wells knew when to borrow from military manners."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Charles",
+    "Curtain Wells",
+    "Lord Cinderton",
+    "Lord Vanity",
+    "Man",
+    "Miss Courteen",
+    "Miss Sukey Morton",
+    "Mr. Anthony Clare",
+    "Mr. Daish",
+    "Mr. Lovely",
+    "Mr. Mayor",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Phyllida",
+    "Sir Jeremy Dummer"
    ]
   },
   {
@@ -567,6 +677,23 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 4400,
+   "passages": [
+    "This ride to Baverstock was presumably an expedition of gallantry, and yet he had felt it unwise to obtrude a jest appropriate to the occasion.",
+    "In the outburst of laughter which hailed the climax of the story, Vernon asked with much interest what the young woman's dowry was worth.",
+    "Somebody called on Charles for a song and he gave them one of his own which everybody agreed was much too serious for so jolly an occasion."
+   ],
+   "mentions": [
+    "Charles",
+    "Curtain Wells",
+    "Miss Page",
+    "Mr. Anthony Clare",
+    "Mr. Clare",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Peter Wingfield",
+    "Phyllida"
    ]
   },
   {
@@ -601,6 +728,47 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2246,
+   "passages": [
+    "The Sabbath wrote itself in the devout wrinkles of Mr. Moon's domed forehead and expressed itself in the stiff curls of the Major's military wig.",
+    "The Major marched upon her left and the Justice upon her right, and Thomas marched in front.",
+    "The apparent carelessness of the unknown tyrannicide had its effect; a suspicion began to creep in that Mr. Ripple's domination was based on insecurity."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Curtain Wells",
+    "Madam Betty",
+    "Major Tarry",
+    "Miss Courteen",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mrs. Courteen",
+    "Phyllida"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1156,
+   "passages": [
+    "They knew that like the late King of France he could say L'état, c'est moi , and what shopkeeper, innkeeper, or porter, would be brave enough to defy him?",
+    "It was soon announced in every drawing-room that Sir Jeremy Dummer had died of an apoplexy brought on by the sight of the rebel abstainers from morning Chalybeate.",
+    "There were no chairmen, there were no chairs, there were no coaches, there was no Assembly."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Curtain Wells",
+    "Justice",
+    "Lord Cinderton",
+    "Lord Vanity",
+    "Man",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Sir Jeremy Dummer"
    ]
   },
   {
@@ -677,6 +845,69 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 5875,
+   "passages": [
+    "\"The Major spoils my rose lustring and my orange sack makes the Justice look——\" \"Like suet,\" said Betty.",
+    "\"Can't you?\" said Charles very earnestly, so earnestly that Phyllida thought the air was turning chill and that they ought to go back to the ballroom.",
+    "\"Why aren't you a soldier, Mr. Lovely?\" asked Miss Morton in a wondering voice."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "General Morton",
+    "Health",
+    "Justice",
+    "Lady Bunbutter",
+    "Lady Jane Vane",
+    "Lieutenant Blewforth",
+    "Lord Cinderton",
+    "Lord Vanity",
+    "Major Tarry",
+    "Man",
+    "Margery",
+    "Miss Courteen",
+    "Miss Morton",
+    "Miss Sukey Morton",
+    "Mr. Blewforth",
+    "Mr. Charles Lovely",
+    "Mr. Clare",
+    "Mr. Golightly",
+    "Mr. Harthe-Brusshe",
+    "Mr. Lovely",
+    "Mr. Mayor",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Peter Wingfield",
+    "Phyllida",
+    "Sir Jeremy Dummer",
+    "Tom Chalkley"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 1472,
+   "passages": [
+    "The latter noticed that Clare frowned slightly when he saw him, and explained, almost apologetically, that he had moved thither from his lodgings in the Crescent.",
+    "How sombre-suited went the Queen of Spades, how pensive seemed her consort, while the savage Ace was hung with garlands of mourning and sable flowers of Proserpine.",
+    "\"We have still a grey hour for the dice,\" said Charles."
+   ],
+   "mentions": [
+    "Charles",
+    "Mr. Antony Clare",
+    "Mr. Clare",
+    "Mr. Daish",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Tony"
    ]
   },
   {
@@ -711,6 +942,22 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 1629,
+   "passages": [
+    "He saw the great London road like a tape-measure unfolded from the gilded case that was London.",
+    "Then he heard a sigh and was told to ask Mrs. Gruffle, the landlady, for the brass bed-chamber candlesticks.",
+    "\"I wish I had known her then,\" said Charles."
+   ],
+   "mentions": [
+    "Charles",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Miss Courteen",
+    "Mr. Charles Lovely",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Phyllida"
    ]
   },
   {
@@ -745,6 +992,24 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1147,
+   "passages": [
+    "The Exquisite Mob returned from the Pump Room remarkably depressed in spirit.",
+    "Mrs. Courteen hurriedly assured Major Tarry that she for one had positively never heard it.",
+    "\"Well, Madam, here are Thistleton's Dragoons,\" and he gave a twist to the chair as he spoke."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "Justice",
+    "Major Tarry",
+    "Mr. Charles Lovely",
+    "Mr. Moon",
+    "Mrs. Courteen"
    ]
   },
   {
@@ -814,6 +1079,25 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2798,
+   "passages": [
+    "The Great little Man was pacing the carpet of the front parlour, but at the widow's entrance he turned on his heels with a low bow.",
+    "The widow curtsied the Beau out of the room, and, having heard the front door closed, she watched in prim disgust for the entrance of Betty.",
+    "Mrs. Courteen dismissed the subject and turned to survey the ravages of emotion on her own face."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Curtain Wells",
+    "Justice",
+    "Major Tarry",
+    "Man",
+    "Miss Courteen",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -841,6 +1125,25 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 2485,
+   "passages": [
+    "Finally Phyllida, turning out of the tenth shop, heard St. Simon's clock strike eleven.",
+    "At last, Phyllida, whose whole body was beginning to tingle with the effort of waiting in such breathless quiet, heard some one coming upstairs.",
+    "The idea of eloping had never yet entered that dainty head of glistening chestnut curls; but from that moment Phyllida began to play with the notion."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Curtain Wells",
+    "Man",
+    "Miss Courteen",
+    "Miss Sukey Morton",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -928,6 +1231,61 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3556,
+   "passages": [
+    "He also saw the great stone swan over the vast fireplace, with the motto of his house, Sum decorus .",
+    "Presently he passed by the lodgings of Mrs. Courteen as the door was being opened to let out the satellite Moon and the appropriately named Tarry.",
+    "\"Who was the purchaser,\" said Charles with affectation of great indifference."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "George Harthe-Brusshe",
+    "Lady Bunbutter",
+    "Lieutenant Blewforth",
+    "Major Tarry",
+    "Miss Kitcat",
+    "Mr. Anthony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Clare",
+    "Mr. Daish",
+    "Mr. Golightly",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Mrs. Lovely",
+    "Peter Wingfield",
+    "Sir George Repington",
+    "Tom Chalkley"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 3384,
+   "passages": [
+    "The crashing cymbals of Thrace found a thin echo in the delicate tinkle of tea-spoons and frail sounds of porcelain.",
+    "In the crush, Phyllida, who was wearing a gown faint blue like the March sky, felt her sleeve pulled gently by a tall mask in tawny raiment.",
+    "Mr. Ripple, observing that Mr. Lovely looked somewhat melancholy, patted him on the shoulder."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "Man",
+    "Miss Courteen",
+    "Mr. Charles Lovely",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Phyllida"
    ]
   },
   {
@@ -955,6 +1313,29 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 2619,
+   "passages": [
+    "\"I think so,\" said Mr. Lovely as he cast a quick eye in the direction of every entrance in turn.",
+    "Then came Harlequin, dancing almost more beautifully than Pierrot, and a quiet murder was done in the laurel shadows round the house.",
+    "\"Indeed,\" said Vernon, rising from his knees, not at all perturbed apparently by the accusation."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "Man",
+    "Miss Courteen",
+    "Mr. Charles Lovely",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Phyllida",
+    "Sir Roger",
+    "Sir Roger de Coverley"
    ]
   },
   {
@@ -996,6 +1377,24 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1791,
+   "passages": [
+    "\"When you have undressed my mamma, Betty, come to my chamber, I have a thousand things to tell you,\" Phyllida whispered as they went up the narrow stairs.",
+    "Presently came Betty with a soft knock and Phyllida, starting away from the host of childish memories that assailed her, sprang up as the maid came in on tiptoe.",
+    "We have put her away in an old chest with hoops and tie-wigs and gibbets and pirates and Newgate ordinaries and rotten boroughs and watchet ribbands."
+   ],
+   "mentions": [
+    "Amor",
+    "Betty",
+    "Justice",
+    "Major Tarry",
+    "Miss Courteen",
+    "Mr. Moon",
+    "Mr. Thomas",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -1030,6 +1429,26 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 2792,
+   "passages": [
+    "Come, come, this history is not the Newgate Calendar—you must search that bloody register.",
+    "\"I can discuss that with Moll herself,\" said Vernon.",
+    "At last the White Pile, blinded in one eye, began to retreat before the Knowsley."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Charles",
+    "Curtain Wells",
+    "Lieutenant Blewforth",
+    "Mr. Anthony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Clare",
+    "Mr. Golightly",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Peter Wingfield",
+    "Tom Chalkley"
    ]
   },
   {
@@ -1071,6 +1490,25 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1177,
+   "passages": [
+    "In despair, he took to drinking the waters with the rest of the Exquisite Mob, and earned a few golden glances from Beau Ripple, but nothing more tangible.",
+    "February faded into March, and in accordance with the season everything began to grow.",
+    "White violets scented equinoctial dusks, and in every window of the Wells big daffodils hung down their golden ruffs."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Exquisite Mob",
+    "Major Tarry",
+    "Mr. Lovely",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mr. Vernon",
+    "Mr. Virgin",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -1112,6 +1550,33 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2540,
+   "passages": [
+    "\"Yes, but listen to this,\" said the Justice treading heavily in a puddle as he spoke.",
+    "The King of Fashion looked very small as he stood in the middle of an Aubusson rug, yet I think he never looked more truly a monarch than at this moment.",
+    "\"A gamester!\" said Miss Phyllida, who, with the injustice of her age and sex, neglected to see that her lover was as much to blame in this particular as Lovely."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Captain Mann",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Justice",
+    "Lady Bunbutter",
+    "Major Tarry",
+    "Man",
+    "Miss Kitcat",
+    "Mr. Daish",
+    "Mr. Lovely",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -1160,6 +1625,23 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1604,
+   "passages": [
+    "\"I wrote this—this d——d vile verse, this—\" and Charles read aloud the lines that so dismayed our heroine.",
+    "\"I don't——\" \"What!\" and the—th volume of the Gentleman's Magazine , newly arrived from the binder, winged its way in the direction of the quivering bookseller.",
+    "You thought that he was going to turn out poor humanity after bullying Mr. Virgin so heroically?"
+   ],
+   "mentions": [
+    "Amor",
+    "Charles",
+    "Exquisite Mob",
+    "Mr. Antony Clare",
+    "Mr. Daish",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Mr. Virgin",
+    "Sir Roger"
    ]
   },
   {
@@ -1208,6 +1690,34 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 3302,
+   "passages": [
+    "Mrs. Courteen also neglected to remember that so far as ridicule went, she had brought enough of that upon her own head.",
+    "They went up to bed just as Charles, having finished his third bottle of Burgundy, knocked with vinous assurance at the door of the Great House.",
+    "But I've found, I've found the author, and I'll walk with him in Curtain Mead—in Curtain Mead by moonlight, eh? and by the powers, you shall act for me."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Burgundy",
+    "Captain Mann",
+    "Charles",
+    "Curtain Wells",
+    "Lady Jane Vane",
+    "Major Tarry",
+    "Man",
+    "Miss Courteen",
+    "Miss Kitcat",
+    "Miss Morton",
+    "Mr. Lovely",
+    "Mr. Lovely Senior",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -1263,6 +1773,34 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 2385,
+   "passages": [
+    "For a moment, amid the bleak utility of the stores, I half fancied the swish of a broidered petticoat and the whisper of a painted fan, smelt Eau de Chypre and heard the Minuet in Ariadne .",
+    "Yet so tremulous were the lips that asked it, lips frail as rose-leaves and, withal, ardent as wine, that Vernon shuddered.",
+    "Miss Sukey Morton began to talk to her of young Tom Chalkley."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Captain Mann",
+    "Curtain Wells",
+    "General Morton",
+    "Hurricane",
+    "Lady Bunbutter",
+    "Major Tarry",
+    "Miss Courteen",
+    "Miss Kitcat",
+    "Miss Morton",
+    "Miss Sukey Morton",
+    "Mr. Daish",
+    "Mr. Harthe-Brusshe",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Phyllida",
+    "Tom Chalkley"
    ]
   },
   {
@@ -1325,6 +1863,43 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 4574,
+   "passages": [
+    "It was Mr. Vernon's note of invitation to the last which had caused him to d—— Vernon's hazel eyes, in the taproom of the World turned Upside Down .",
+    "\"My belief is,\" said Lieutenant Blewforth loudly, and moving as he spoke in the direction of the fireplace.",
+    "The latter stepped back and with a well-aimed blow sent Charles flying backwards over two chairs. \"'Slife, Charles,\" said Mr. Golightly very stiffly."
+   ],
+   "mentions": [
+    "Burgundy",
+    "Captain Mann",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "George Harthe-Brusshe",
+    "Hurricane",
+    "King George",
+    "Lady Bunbutter",
+    "Lady Jane Vane",
+    "Lieutenant Blewforth",
+    "Lord Augustus Wind",
+    "Lord Cinderton",
+    "Miss Courteen",
+    "Mr. Anthony Clare",
+    "Mr. Antony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Daish",
+    "Mr. Golightly",
+    "Mr. Harthe-Brusshe",
+    "Mr. Lovely",
+    "Mr. Mayor",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mr. Vernon",
+    "Peter Wingfield",
+    "Phyllida",
+    "Tom Chalkley",
+    "Tony"
    ]
   },
   {
@@ -1345,6 +1920,22 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 1511,
+   "passages": [
+    "Then he crammed his gold-laced Kevenhuller hat on his head and went out to interview Mr. Horace Ripple.",
+    "He found the Beau seated among the roses of his wide-winged armchair sipping what looked uncommonly like a cordial physick.",
+    "With a very grand bow, Mr. Lovely took his leave of the Great little Man."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Burgundy",
+    "Charles",
+    "Man",
+    "Mr. Clare",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Tony"
    ]
   },
   {
@@ -1407,6 +1998,32 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "He walked down the Colonnade where Miss Morton lived and, as he passed the house, thought with half a smile of Valentine Day.",
+    "He had asked about her as they drove home to the lodgings, and he remembered his mother's warning finger, while his father laughed over Lord B—— and Mrs. D——.",
+    "Charles was enraptured with the idea, so deeply enraptured that he saw no absurdity in grave Mr. Anthony Clare setting out upon such a career of folly."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Burgundy",
+    "Charles",
+    "Curtain Wells",
+    "Lord Cinderton",
+    "Margery",
+    "Miss Courteen",
+    "Miss Morton",
+    "Miss Sukey Morton",
+    "Mr. Anthony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Clare",
+    "Mr. Thomas",
+    "Phyllida",
+    "Sukey",
+    "Tony"
    ]
   },
   {
@@ -1434,6 +2051,30 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 2489,
+   "passages": [
+    "This was why the inhabitants of the Wells saw a veteran of the Low Countries shaken up like a cherry in a basket.",
+    "The Beau found the publicity of such an exit unendurable to his polite soul.",
+    "Very pleasant it was, though the sight brought a slight lump in her throat, as she thought how often she had done the same thing with Dick Combleton the Squire's youngest son."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Blue Boar",
+    "Charles",
+    "Curtain Wells",
+    "Grey Dragoons",
+    "Major Tarry",
+    "Man",
+    "Mr. Clare",
+    "Mr. Daish",
+    "Mr. Golightly",
+    "Mr. Lovely",
+    "Mr. Mayor",
+    "Mr. Ripple",
+    "Mr. Thomas",
+    "Mrs. Courteen",
+    "Phyllida"
    ]
   },
   {
@@ -1463,6 +2104,22 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 3130,
+   "passages": [
+    "Here at the date of this tale stood the Basket of Roses Inn, a mile or so away from a small village.",
+    "\"Aye, 'tis a main ugly night,\" said Mrs. Dorothy Tabrum, who was laying the shining silver about the snowy tablecloth.",
+    "\"And it vouldn't be amiss if ve could 'ave a little piece of gold as 'ud varm us wiv its shining,\" said Dicky."
+   ],
+   "mentions": [
+    "Amor",
+    "Beauty",
+    "Charles",
+    "Curtain Wells",
+    "Margery",
+    "Miss Courteen",
+    "Mr. Vernon",
+    "Phyllida"
    ]
   },
   {
@@ -1506,6 +2163,28 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 2469,
+   "passages": [
+    "\"You observe, Madam, the resemblance to yourself?\" said the elderly gentleman.",
+    "\"A morsel of cheese is all that I require, thank'ee,\" said Sir George to this information.",
+    "\"You've no brother and your father is dead?\" went on Sir George, fixing the abashed young woman with his sharp eyes."
+   ],
+   "mentions": [
+    "Amor",
+    "Charles",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Major Tarry",
+    "Miss Courteen",
+    "Mr. Charles Lovely",
+    "Mr. Lovely",
+    "Mr. Moon",
+    "Mrs. Courteen",
+    "Mrs. Tabrum",
+    "Phyllida",
+    "Polly Patch",
+    "Sir George Repington"
    ]
   },
   {
@@ -1533,6 +2212,23 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 1364,
+   "passages": [
+    "Sir George sighed at the pleasant memories as he sipped his glass of Port wine.",
+    "The old man—for, with the progress of his tale, such the elderly gentleman seemed to become—took a longer sip at his glass of Port as if to brace himself for the climax of the narrative.",
+    "And now Sir George did what most Englishmen would have done under the circumstances—he walked out of the room in a very stately way."
+   ],
+   "mentions": [
+    "Amor",
+    "George Harthe-Brusshe",
+    "Major Tarry",
+    "Man",
+    "Miss Courteen",
+    "Mr. Vernon",
+    "Phyllida",
+    "Sir George",
+    "Sir George Repington"
    ]
   },
   {
@@ -1613,6 +2309,31 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 4222,
+   "passages": [
+    "At the turnpike Mr. Ripple asked the keeper whether a post-chariot had lately come under his jurisdiction.",
+    "Mr. Upex looked surprized, that is to say the mouth of Mr. Upex remained fixed in a cavernous gape.",
+    "My own maid Betty, who was privy to the whole unhappy intrigue, was truly frightened when she found how far ignorance and wilfulness had taken her."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Joan",
+    "Justice",
+    "King George",
+    "Man",
+    "Miss Kitcat",
+    "Mr. Moon",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Mrs. Dudding",
+    "Phyllida",
+    "Sir George",
+    "Sir George Repington"
    ]
   },
   {
@@ -1717,6 +2438,38 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 3026,
+   "passages": [
+    "Then somebody remembered the codicil to Squire Courteen's will, and the story of young Mr. Standish who left the neighbourhood in such a hurry.",
+    "The horses were saddled and ready; and by the greatest good fortune when Charles looked out into the inn-yard, there was not a snuff-coloured soul in sight.",
+    "When they reached the foot of Long Hill, they could see the lights of the chaise once again."
+   ],
+   "mentions": [
+    "Amor",
+    "Beau Ripple",
+    "Betty",
+    "Blue Boar",
+    "Charles",
+    "Curtain Wells",
+    "Lieutenant Blewforth",
+    "Miss Courteen",
+    "Mr. Blewforth",
+    "Mr. Canticle",
+    "Mr. Charles Lovely",
+    "Mr. Daish",
+    "Mr. Lovely",
+    "Mr. Pridgeon",
+    "Mr. Ripple",
+    "Mr. Standish",
+    "Mr. Vernon",
+    "Mrs. Courteen",
+    "Mrs. Tabby",
+    "Peter Wingfield",
+    "Phyllida",
+    "Squire Courteen",
+    "Susan",
+    "Tony"
    ]
   },
   {
@@ -1744,6 +2497,57 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 3727,
+   "passages": [
+    "Charles reached the Basket of Roses not long after the departure of the lovers, and on hearing the news immediately spurred his grey horse to pursuit.",
+    "Mrs. Tabrum came in to say the widow would not take supper with the gentlemen.",
+    "He stood once more in peach-coloured velvet coat, staring up to a balcony over whose railing dimpled the most enchanting face in England."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Belladine",
+    "Charles",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Joan",
+    "Man",
+    "Miss Courteen",
+    "Mr. Anthony Clare",
+    "Mr. Clare",
+    "Mr. Lovely",
+    "Mr. Ripple",
+    "Mr. Standish",
+    "Mrs. Courteen",
+    "Mrs. Tabrum",
+    "Phyllida",
+    "Sir George",
+    "Sir George Repington",
+    "Squire Courteen",
+    "Tony"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 2086,
+   "passages": [
+    "\"I have had a great influence upon the political situation, more than once,\" said Sir George proudly.",
+    "\"You did, William, you did,\" said Sir George, setting his shoulders back at the proud thought of a great victory won.",
+    "\"I suppose that is true,\" said Sir George rather sadly."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Belladine",
+    "Charles",
+    "Curtain Wells",
+    "George Harthe-Brusshe",
+    "Mr. Ripple",
+    "Mrs. Tabrum",
+    "Sir George",
+    "Sir George Repington",
+    "William"
    ]
   },
   {
@@ -1757,6 +2561,25 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 4943,
+   "passages": [
+    "He thought with anguish of the dead Summers he had known and wondered with a great dread whether they would come again.",
+    "But the masked face did not pursue them and, after a mile or so of noisy swaying progress, Vernon began to consider the possibility of stopping the carriage.",
+    "It is characteristick of the latter's new-found consideration that his first action was to warn them with a gesture of Phyllida's presence fast asleep inside."
+   ],
+   "mentions": [
+    "Amor",
+    "Charles",
+    "Curtain Wells",
+    "Miss Courteen",
+    "Mr. Anthony Clare",
+    "Mr. Charles Lovely",
+    "Mr. Clare",
+    "Mr. Lovely",
+    "Mr. Vernon",
+    "Phyllida",
+    "Tony"
    ]
   },
   {
@@ -1770,6 +2593,37 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 1988,
+   "passages": [
+    "\"Charles made up his mind and did no good,\" said Mr. Ripple.",
+    "You will remember that when, it seems an age ago, we first saw Beau Ripple and the Exquisite Mob, we also met Mr. Vernon and Miss Phyllida Courteen.",
+    "The cuckoo will call in the green wood and the nightingale thrill the moonshine with her passionate song, but Phyllida will stare into the sun."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Curtain Wells",
+    "Exquisite Mob",
+    "George Harthe-Brusshe",
+    "Justice",
+    "Magog",
+    "Major Tarry",
+    "Man",
+    "Miss Courteen",
+    "Mr. Lovely",
+    "Mr. Mink",
+    "Mr. Moon",
+    "Mr. Oboe",
+    "Mr. Ripple",
+    "Mr. Vernon",
+    "Mrs. Binn",
+    "Mrs. Courteen",
+    "Phyllida",
+    "Sir George",
+    "Sir George Repington",
+    "Squire Courteen"
    ]
   },
   {
@@ -1797,6 +2651,25 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1205,
+   "passages": [
+    "Before Clare left Charles had received a letter from Beau Ripple inviting him to reside once more at Curtain Wells.",
+    "Charles was very lonely in Paris after Tony had gone, and when war broke out again, he decided to go back to England.",
+    "All these tales only added to his prestige, while his wealth and amiability gave him a reputation second to none of the Beaux of the past."
+   ],
+   "mentions": [
+    "Beau Ripple",
+    "Betty",
+    "Charles",
+    "Curtain Wells",
+    "Dr. Johnson",
+    "George Harthe-Brusshe",
+    "Mr. Ripple",
+    "Phyllida",
+    "Sir George",
+    "Sir George Repington",
+    "Tony"
    ]
   }
  ]

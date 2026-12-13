@@ -1,7 +1,7 @@
 {
  "slug": "the-seven-dials-mystery",
  "rank": 101,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75288,
  "title": "The Seven Dials Mystery",
  "author": "Agatha Christie",
@@ -147,6 +147,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3092,
+   "passages": [
+    "That amiable youth, Jimmy Thesiger, came racing down the big staircase at Chimneys two steps at a time.",
+    "Rupert Bateman, who was Sir Oswald's private secretary, went out the other way, through the window where Jimmy Thesiger was still lounging amiably.",
+    "It was decided that Lady Coote must be approached and instructed to hold him in play."
    ]
   },
   {
@@ -160,6 +166,23 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1535,
+   "passages": [
+    "\"I've sometimes thought that—well, that it isn't possible for anyone to be quite the ass old Gerry makes himself out to be.\"",
+    "\"Lucky,\" murmured Gerald Wade, as he pushed back his chair and came over to the fireplace to join the others.",
+    "Ronny Devereux, who had the room next door to Gerald Wade's, was told off to report progress."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Gerald Wade",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Mr. Murgatroyd",
+    "Ronny Devereux",
+    "Rupert Bateman",
+    "Sir Oswald",
+    "Socks"
    ]
   },
   {
@@ -203,6 +226,25 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2563,
+   "passages": [
+    "\"Probably thought he heard the telephone in the distance and rolled over and went to sleep again,\" suggested Helen (or possibly Nancy).",
+    "\"Mr. Wade not having yet come down, sir, I took the liberty of sending Williams up to his room.\"",
+    "He knew why Helen and Nancy and Socks were just \"girls\" to him and nothing more."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Gerald Wade",
+    "Helen",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Mr. Murgatroyd",
+    "Nancy",
+    "Ronny Devereux",
+    "Rupert Bateman",
+    "Sir Oswald",
+    "Socks"
    ]
   },
   {
@@ -244,6 +286,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2071,
+   "passages": [
+    "\"A cheerful inefficient wouldn't have been able to pay you the price you asked for this old mausoleum,\" Bundle reminded him.",
+    "\"Tredwell told me something else rather odd about the clocks,\" continued Lord Caterham, who was now quite enjoying himself.",
+    "Look here, do forget what I said about that Seven Dials business."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Gerry",
+    "Lady Coote",
+    "Lord Caterham",
+    "MacDonald",
+    "Tredwell"
    ]
   },
   {
@@ -264,6 +320,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1628,
+   "passages": [
+    "The sharp tang of the air brought the blood to Bundle's cheeks and filled her with the zest of living.",
+    "In the meantime, it was a lovely morning and she felt particularly well and the Hispano was running like a dream.",
+    "She brought the Hispano as close as possible, and then, exerting all her strength, she dragged and pulled the inanimate figure into it."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerald Wade",
+    "Jimmy Thesiger",
+    "Lord Caterham",
+    "Tredwell"
    ]
   },
   {
@@ -291,6 +361,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1747,
+   "passages": [
+    "He was somewhat overawed by Bundle's name and address when she gave it to him, and he took down her statement with great care.",
+    "\"You shouldn't shoot people,\" said Lord Caterham in a tone of mild remonstrance.",
+    "\"Tell me,\" she said, \"was Codders interested at all in Gerald Wade's death?\""
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerald Wade",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Lord Caterham",
+    "Ronny Devereux",
+    "Tredwell"
    ]
   },
   {
@@ -311,6 +397,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1405,
+   "passages": [
+    "All of which suggestions Bundle turned down as made.",
+    "\"Well, tell me about it to-morrow,\" said Bundle, cutting him short rather unkindly.",
+    "\"I motored up from the country this morning,\" said Bundle, plunging once more into speech."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Ronny Devereux"
    ]
   },
   {
@@ -324,6 +423,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1748,
+   "passages": [
+    "Stevens re-entered with fresh tea, and as Jimmy sipped it he felt a pleasurable curiosity.",
+    "\"Oh! rather, of course I have,\" said Jimmy, endeavouring to cope with the situation.",
+    "It is possible that Loraine did, for she suddenly blushed, and to cover her confusion began to talk nervously."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Lady Eileen Brent",
+    "Loraine",
+    "Ronny Devereux"
    ]
   },
   {
@@ -344,6 +458,25 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "\"What I like about you,\" said Bundle sarcastically, \"is your cheerful and optimistic disposition.\"",
+    "\"That's a wonderful man,\" said Jimmy, as he returned, heaving a sigh of relief.",
+    "\"No,\" said Loraine, after thinking a minute or two."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerry",
+    "Helen",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Nancy",
+    "Ronny Devereux",
+    "Sir Oswald",
+    "Socks"
    ]
   },
   {
@@ -374,6 +507,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1555,
+   "passages": [
+    "And Bundle herself had a fully-fledged plan which she proposed to put into immediate execution and which she had said nothing whatever about.",
+    "But Bundle could have sworn that just for a moment his eyelids flickered and he looked taken aback.",
+    "She sat in silence till a man came in with a typewritten sheet of paper, which he handed to the Superintendent."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerald Wade",
+    "Jimmy Thesiger",
+    "Loraine",
+    "Mr. Ronald Devereux"
    ]
   },
   {
@@ -415,6 +562,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2029,
+   "passages": [
+    "The grievances of Bill's lady friends were always interminable—they went on and on and there was no stemming them.",
+    "I've been twice told off to take him out to lunch, and I can tell you, Bundle, it was no joke.",
+    "She thought he started slightly when he saw her, but he greeted Bill with respectful recognition."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Mr. Eversleigh",
+    "Sir Oswald"
    ]
   },
   {
@@ -495,6 +656,29 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2771,
+   "passages": [
+    "\"Well, you know,\" said Lord Caterham apologetically, \"Melrose is a bit old-fashioned.\"",
+    "On the other hand, he had always looked upon Henry's early death as a merciful release.",
+    "\"It is true that you are still very young,\" said Lady Caterham thoughtfully."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerald Wade",
+    "Gerry",
+    "Herr Eberhard",
+    "Hispano",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Lord Caterham",
+    "Mr. Thesiger",
+    "Mrs. Macatta",
+    "Ronny Devereux",
+    "Sir Oswald",
+    "Tredwell"
    ]
   },
   {
@@ -522,6 +706,16 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2128,
+   "passages": [
+    "\"But nothing compromising was found, owing to the neatness of Mr. Mosgorovsky's arrangements.\"",
+    "\"Alfred,\" said Bundle, \"you've got to find me a place in this room where I can hide.\"",
+    "\"They won't open the door,\" said Bundle, \"because you are going to lock it and take the key away.\""
+   ],
+   "mentions": [
+    "Bundle",
+    "Tredwell"
    ]
   },
   {
@@ -551,6 +745,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2018,
+   "passages": [
+    "Mosgorovsky strode across to where Bundle knew was the other cupboard door.",
+    "Until he spoke, she had thought he might be French, but the accent was not a French one.",
+    "By the way, I hear something about a letter of Gerald Wade's that has been found—a letter that mentions this organization."
+   ],
+   "mentions": [
+    "Alfred",
+    "Bundle",
+    "Gerald Wade",
+    "Herr Eberhard",
+    "Lady Coote",
+    "Lady Eileen Brent",
+    "Lord Caterham",
+    "Mr. Eversleigh",
+    "Mr. Mosgorovsky",
+    "Mrs. Macatta",
+    "Sir Oswald",
+    "Sir Stanley Digby"
    ]
   },
   {
@@ -564,6 +778,22 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1868,
+   "passages": [
+    "Bundle reached home about 6 A.M. She was up and dressed by half-past nine, and rang up Jimmy Thesiger on the telephone.",
+    "\"Yes, that's when the American—it was him, not the Russian—said they needn't worry—you were only the usual kind of ass.\"",
+    "\"Take George Lomax, for instance, can you imagine him being amorous with beautiful foreign women?\" said Bundle with a laugh."
+   ],
+   "mentions": [
+    "Bundle",
+    "Colonel Melrose",
+    "George Lomax",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Loraine",
+    "Ronny Devereux",
+    "Sir Oswald"
    ]
   },
   {
@@ -584,6 +814,97 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2133,
+   "passages": [
+    "\"Look here,\" said Jimmy in a low hurried voice, as George temporarily withdrew.",
+    "Herr Eberhard, she heard, had arrived, but was lying down with a nervous headache.",
+    "\"She's a Hungarian, isn't she?\" said Bundle, who was curious about the Countess."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "George Lomax",
+    "Gerry",
+    "Herr Eberhard",
+    "Jimmy Thesiger",
+    "Lady Caterham",
+    "Lady Coote",
+    "Lady Eileen Brent",
+    "Lord Caterham",
+    "Mr. Lomax",
+    "Mr. Thesiger",
+    "Mrs. Macatta",
+    "Pongo",
+    "Ronny Devereux",
+    "Sir Oswald",
+    "Sir Stanley Digby",
+    "Superintendent Battle"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1682,
+   "passages": [
+    "\"The days are drawing in,\" said Lady Coote, and drew a flowered atrocity of a scarf closer about her ample shoulders.",
+    "\"Tell me, Lady Eileen,\" she said, \"do you like that head gardener of yours?\"",
+    "\"I hope we shan't go and shoot the wrong person,\" said Bill with some anxiety."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "MacDonald",
+    "Mr. Thesiger",
+    "Mrs. Macatta",
+    "Ronny Devereux",
+    "Sir Oswald",
+    "Sir Stanley Digby"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1282,
+   "passages": [
+    "\"Don't forget,\" said Bill, \"3 A.M. If you're still alive, that is,\" he added kindly.",
+    "\"Well, night-night,\" said Bill for the fourteenth time, and this time really did depart.",
+    "If he hadn't believed Bundle to be essentially truthful—well, he would have thought she had invented the whole thing."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Gerald Wade",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Ronny Devereux",
+    "Sir Stanley Digby",
+    "Terence O'Rourke"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1446,
+   "passages": [
+    "She had no fault to find with Bill's and Jimmy's arrangements as far as they went.",
+    "She knew that the rooms occupied by the Air Minister and his secretary were in the west wing; that was the opposite side of the house from where Bundle was now standing.",
+    "And to remain quiescent when something daring and exciting might be going on was a sheer impossibility to Bundle."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "Jimmy Thesiger",
+    "Superintendent Battle",
+    "Terence O'Rourke"
    ]
   },
   {
@@ -597,6 +918,25 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1596,
+   "passages": [
+    "\"Quiet, Lurcher,\" said Loraine, and the big animal put his head down again obediently, watching her from between his shaggy eyelashes.",
+    "On the threshold of the window lay Jimmy Thesiger in what looked like a pool of blood.",
+    "The efficient Mr. Rupert Bateman said to George: \"Shall we get rid of some of these people, sir?\""
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "George Lomax",
+    "Herr Eberhard",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Mr. Thesiger",
+    "Rupert Bateman",
+    "Sir Stanley Digby",
+    "Superintendent Battle"
    ]
   },
   {
@@ -610,6 +950,108 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2163,
+   "passages": [
+    "He experienced that sense of complete trust in Mr. Bateman's efficiency which came to all those who encountered that excellent young man.",
+    "He took the pistol from the other, handling it with equal care, and laid it down on the table beside Jimmy's Colt.",
+    "\"When you rang up and said there might be danger, I was more determined than ever,\" went on Loraine."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Dr. Cartwright",
+    "Eileen",
+    "George Lomax",
+    "Gerald Wade",
+    "Herr Eberhard",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Maria",
+    "Miss Wade",
+    "Mr. Lomax",
+    "Mr. Thesiger",
+    "Pongo",
+    "Rupert Bateman",
+    "Sir Oswald",
+    "Sir Stanley Digby",
+    "Superintendent Battle"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2541,
+   "passages": [
+    "\"We were hoping you might be able to tell us that,\" said Superintendent Battle.",
+    "There was a moment's silence whilst everybody looked at Superintendent Battle.",
+    "But as she stood watching the Countess's graceful form, supported by Bill, slowly mounting the stairway, she stiffened suddenly to acute attention."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Dr. Cartwright",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Leopold",
+    "Loraine",
+    "Miss Wade",
+    "Mr. Eversleigh",
+    "Mr. Thesiger",
+    "Sir Stanley Digby",
+    "Superintendent Battle"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2152,
+   "passages": [
+    "\"He'll take a lot of catching, he will,\" said the Superintendent easily.",
+    "Nobody else had heard a sound, but Battle was proved right, for Lady Coote stood outside, a medicine glass in her hand.",
+    "\"Yes, my dear Eileen?\" said George encouragingly, perceiving that there was more to come."
+   ],
+   "mentions": [
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Leopold",
+    "Maria",
+    "Miss Wade",
+    "Mr. Lomax",
+    "Mr. Thesiger",
+    "Sir Oswald",
+    "Superintendent Battle"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1897,
+   "passages": [
+    "\"I say, Bundle,\" said Jimmy anxiously, \"you haven't been reading too much sensational literature, have you?\"",
+    "\"I'm sorry,\" said Bundle, \"but I cling passionately to a mysterious No. 7 being a member of the house-party.\"",
+    "And with a determined look on his face, Superintendent Battle came out and joined them, shutting the door behind him."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Lady Caterham",
+    "Mr. Lomax",
+    "Pongo",
+    "Sir Oswald",
+    "Sir Stanley Digby",
+    "Superintendent Battle"
    ]
   },
   {
@@ -623,6 +1065,178 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2441,
+   "passages": [
+    "Why, this morning Bill was talking to me when Mr. Lomax came out and sat down by Bundle.",
+    "\"And now,\" said Jimmy, \"I think a few words with Lady Coote would be advisable.\"",
+    "\"That was one of his worst characteristics years ago,\" said Jimmy feelingly."
+   ],
+   "mentions": [
+    "Aunt Selina",
+    "Bill Eversleigh",
+    "Bundle",
+    "George Lomax",
+    "Gerry",
+    "Jimmy Thesiger",
+    "Johnny",
+    "Lady Coote",
+    "Loraine",
+    "Maria",
+    "Mr. Lomax",
+    "Mr. Thesiger",
+    "Sir Oswald",
+    "Socks"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1201,
+   "passages": [
+    "Lord Caterham took another careless swing and removed an immense chunk of turf.",
+    "\"I suppose he's a man who likes to be sure,\" said Bundle.",
+    "After a few polite nothings to Lady Coote, you and Loraine are to get hold of Pongo and O'Rourke by hook or by crook and keep them occupied till lunch time."
+   ],
+   "mentions": [
+    "Bundle",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Lord Caterham",
+    "MacDonald",
+    "Mr. Thesiger",
+    "Pongo",
+    "Sir Oswald",
+    "Socks",
+    "Terence O'Rourke",
+    "Tredwell"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1534,
+   "passages": [
+    "Aware of the keen match-making eye of Lady Coote upon him, Jimmy took pains to make himself extremely agreeable to Socks Daventry.",
+    "\"It would be a grand thing now in a Government department,\" observed Mr. O'Rourke, \"if one could keep the right hand from knowing what the left hand was doing.\"",
+    "Mr. Bateman strode across the room, opened the biscuit box and stared at its emptiness."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "George Lomax",
+    "Herr Eberhard",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Maria",
+    "Mr. Lomax",
+    "Pongo",
+    "Rupert Bateman",
+    "Sir Oswald",
+    "Socks"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1812,
+   "passages": [
+    "It was just on the appointed hour of twelve o'clock that Bundle and Loraine entered the park gates, having left the Hispano at an adjacent garage.",
+    "After lunch they took a polite leave of Lady Coote, and Jimmy volunteered to run them down to the garage in his car.",
+    "\"Where did you find it?\" asked Bundle sharply."
+   ],
+   "mentions": [
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Gerry",
+    "Hispano",
+    "Jimmy Thesiger",
+    "Lady Coote",
+    "Loraine",
+    "Miss Wade",
+    "Mr. Thesiger",
+    "Pongo",
+    "Rupert Bateman",
+    "Sir Oswald",
+    "Socks",
+    "Superintendent Battle",
+    "Terence O'Rourke"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2156,
+   "passages": [
+    "Lord Caterham started violently, for, absorbed in the intricacies of what not to do with the left wrist, he had not heard the butler approach over the soft turf.",
+    "Look here, if you want to do a good turn, hurry into the drawing-room and tell him the Cabinet have called an immediate meeting, or get him away somehow.",
+    "\"Unfortunately modern civilization rules that out,\" said Lord Caterham regretfully."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Loraine",
+    "Lord Caterham",
+    "Miss Wade",
+    "Mr. Eversleigh",
+    "Mr. Lomax",
+    "Ronny Devereux",
+    "Tredwell"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2295,
+   "passages": [
+    "You should have heard the drivel George talked about my girlish mind and the pleasure it would be to form it.",
+    "But Bill has been round to see me with the most amazing story you ever heard.",
+    "They got him safely on to the sofa and Bundle knelt down beside him and took his limp wrist in her hand."
+   ],
+   "mentions": [
+    "Alfred",
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Hispano",
+    "Jimmy Thesiger",
+    "Loraine",
+    "Lord Caterham",
+    "Mr. Lomax",
+    "Mr. Mosgorovsky",
+    "Tredwell"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1605,
+   "passages": [
+    "\"And do you really love me,\" said Bill, incredulously, for the twentieth time as he at last released her.",
+    "\"You would not coerce me against my will, I hope,\" said Bundle grandiloquently.",
+    "Bundle's watch had stopped, but she judged that over an hour had passed since the Russian had brought her here."
+   ],
+   "mentions": [
+    "Alfred",
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "George Lomax",
+    "Jimmy Thesiger",
+    "Lady Eileen Brent",
+    "Mr. Mosgorovsky",
+    "Superintendent Battle"
    ]
   },
   {
@@ -643,6 +1257,25 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 972,
+   "passages": [
+    "\"That's right,\" said Battle, as Mosgorovsky leapt up and came round to Bundle.",
+    "The last to do so, No. 1, removed her mask, and Bundle looked without surprise into the beautiful, dark face of Countess Radzky.",
+    "\"That's so,\" said Miss St. Maur in pure transatlantic nasal."
+   ],
+   "mentions": [
+    "Babe",
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "Gerald Wade",
+    "Jimmy Thesiger",
+    "Mr. Eversleigh",
+    "Mr. Mosgorovsky",
+    "Mr. Ronald Devereux",
+    "Ronny Devereux",
+    "Superintendent Battle"
    ]
   },
   {
@@ -656,6 +1289,44 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3423,
+   "passages": [
+    "The first hint of it I had was when I heard what Mr. Devereux's last words had been.",
+    "She was on guard at the library window when she heard Mr. Thesiger coming and had to dart behind the screen.",
+    "\"I suspected Sir Oswald,\" said Bundle, \"especially when he came in from the garden that night.\""
+   ],
+   "mentions": [
+    "Alfred",
+    "Bill Eversleigh",
+    "Bundle",
+    "Eileen",
+    "Gerry",
+    "Herr Eberhard",
+    "Jimmy Thesiger",
+    "Loraine",
+    "Miss Wade",
+    "Mr. Eversleigh",
+    "Mr. Lomax",
+    "Mr. Thesiger",
+    "Pongo",
+    "Sir Oswald",
+    "Superintendent Battle"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 430,
+   "passages": [
+    "\"I'm going to be married to someone a hundred times nicer than George,\" said Bundle."
+   ],
+   "mentions": [
+    "Bill Eversleigh",
+    "Bundle",
+    "George Lomax",
+    "Lord Caterham"
    ]
   }
  ]

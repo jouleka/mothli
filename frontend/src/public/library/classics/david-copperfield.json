@@ -1,7 +1,7 @@
 {
  "slug": "david-copperfield",
  "rank": 116,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 766,
  "title": "David Copperfield",
  "author": "Charles Dickens",
@@ -71,6 +71,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4537,
+   "passages": [
+    "She gave my mother such a turn, that I have always been convinced I am indebted to Miss Betsey for having been born on a Friday.",
+    "‘We thought—Mr. Copperfield thought—it was quite a large rookery; but the nests were very old ones, and the birds have deserted them a long while.’",
+    "‘Mr. Copperfield,’ said my mother, answering with some difficulty, ‘was so considerate and good as to secure the reversion of a part of it to me.’"
    ]
   },
   {
@@ -142,6 +148,15 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6125,
+   "passages": [
+    "‘You an’t cross, I suppose, Peggotty, are you?’ said I, after sitting quiet for a minute.",
+    "When I half awoke from this uncomfortable doze, I found Peggotty and my mother both in tears, and both talking.",
+    "They both rolled on to their feet in an untidy sort of manner, when we came in, and said, ‘Halloa, Murdstone!"
+   ],
+   "mentions": [
+    "Mr. Chillip"
    ]
   },
   {
@@ -199,6 +214,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 6338,
+   "passages": [
+    "All this I saw in the first glance after I crossed the threshold—child-like, according to my theory—and then Peggotty opened a little door and showed me my bedroom.",
+    "‘I am a lone lorn creetur’,’ were Mrs. Gummidge’s words, when that unpleasant occurrence took place, ‘and everythink goes contrary with me.’",
+    "We all said something, or looked something, to welcome him, except Mrs. Gummidge, who only shook her head over her knitting."
+   ],
+   "mentions": [
+    "Master Davy",
+    "Mr. Murdstone"
    ]
   },
   {
@@ -242,6 +267,21 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 7834,
+   "passages": [
+    "‘She has been my mistress a long time, sir,’ answered Peggotty, ‘I ought to know it.",
+    "‘When Jane Murdstone meets, I say,’ he went on, after waiting until my mother was silent, ‘with a base return, that feeling of mine is chilled and altered.’",
+    "‘Now, David,’ he said—and I saw that cast again as he said it—‘you must be far more careful today than usual."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Em’ly",
+    "Ham Peggotty",
+    "Master Davy",
+    "Mr. Murdstone",
+    "Mr. Peggotty",
+    "Mrs. Gummidge"
    ]
   },
   {
@@ -306,6 +346,20 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 7553,
+   "passages": [
+    "Looking out to ascertain for what, I saw, to My amazement, Peggotty burst from a hedge and climb into the cart.",
+    "Finding him so very friendly and companionable, it was then that I asked for the pen and ink and paper, to write to Peggotty.",
+    "When I seemed to have been dozing a long while, the Master at Salem House unscrewed his flute into the three pieces, put them up as before, and took me away."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Em’ly",
+    "Master Davy",
+    "Miss Murdstone",
+    "Mr. Murdstone",
+    "Mr. Peggotty"
    ]
   },
   {
@@ -354,6 +408,17 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3022,
+   "passages": [
+    "‘I’ll tell you what I am,’ whispered Mr. Creakle, letting it go at last, with a screw at parting that brought the water into my eyes.",
+    "Mr. Mell took his meals with the boys, but Mr. Sharp dined and supped at Mr. Creakle’s table.",
+    "‘And another shilling or so in biscuits, and another in fruit, eh?’ said Steerforth."
+   ],
+   "mentions": [
+    "Miss Creakle",
+    "Mr. Creakle",
+    "Mr. Mell"
    ]
   },
   {
@@ -381,6 +446,27 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 7364,
+   "passages": [
+    "He suffered for this on several occasions; and particularly once, when Steerforth laughed in church, and the Beadle thought it was Traddles, and took him out.",
+    "It was the day of the week on which Mr. Sharp went out to get his wig curled; so Mr. Mell, who always did the drudgery, whatever it was, kept school by himself.",
+    "Poor Traddles, who had passed the stage of lying with his head upon the desk, and was relieving himself as usual with a burst of skeletons, said he didn’t care."
+   ],
+   "mentions": [
+    "Em’ly",
+    "Ham Peggotty",
+    "Master Davy",
+    "Miss Creakle",
+    "Miss Murdstone",
+    "Mr. Creakle",
+    "Mr. Mell",
+    "Mr. Peggotty",
+    "Mr. Sharp",
+    "Mrs. Gummidge",
+    "Steerforth",
+    "Tommy Traddles",
+    "Tungay"
    ]
   },
   {
@@ -408,6 +494,23 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 6008,
+   "passages": [
+    "‘You look very well, Mr. Barkis,’ I said, thinking he would like to know it.",
+    "‘I wonder,’ said Peggotty, who was sometimes seized with a fit of wondering on some most unexpected topic, ‘what’s become of Davy’s great-aunt?",
+    "‘Clara!’ said Miss Murdstone, rising angrily, ‘you are a positive fool sometimes.’"
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "David Copperfield",
+    "Jane Murdstone",
+    "Master Davy",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Creakle",
+    "Mr. Murdstone",
+    "Steerforth"
    ]
   },
   {
@@ -442,6 +545,25 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4902,
+   "passages": [
+    "‘David Copperfield,’ said Mrs. Creakle, leading me to a sofa, and sitting down beside me.",
+    "‘And by that sort of thing we very often lose a little mint of money,’ said Mr. Omer.",
+    "‘“It’s off my mind now, Peggotty,” she told me, when I laid her in her bed that night."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Master Copperfield",
+    "Master Davy",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Chillip",
+    "Mr. Creakle",
+    "Mr. Murdstone",
+    "Mr. Sharp",
+    "Mrs. Creakle",
+    "Steerforth"
    ]
   },
   {
@@ -455,6 +577,28 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 8296,
+   "passages": [
+    "‘Peggotty,’ I said in a thoughtful whisper, one evening, when I was warming my hands at the kitchen fire, ‘Mr. Murdstone likes me less than he used to.",
+    "But there was no little Em’ly to be seen, so I asked Mr. Peggotty where she was.",
+    "Mr. Barkis and Peggotty were a good while in the church, but came out at last, and then we drove away into the country."
+   ],
+   "mentions": [
+    "Clara",
+    "David Copperfield",
+    "Em’ly",
+    "Ham Peggotty",
+    "Jane Murdstone",
+    "Master Davy",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Chillip",
+    "Mr. Murdstone",
+    "Mr. Peggotty",
+    "Mr. Quinion",
+    "Mrs. Gummidge",
+    "Steerforth"
    ]
   },
   {
@@ -510,6 +654,19 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 6898,
+   "passages": [
+    "They are all before me, just as they were in the evil hour when I went among them for the first time, with my trembling hand in Mr. Quinion’s.",
+    "‘Master Copperfield,’ said Mrs. Micawber, ‘I make no stranger of you, and therefore do not hesitate to say that Mr. Micawber’s difficulties are coming to a crisis.’",
+    "Mr. Micawber had a few books on a little chiffonier, which he called the library; and those went first."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Master Copperfield",
+    "Mr. Murdstone",
+    "Mr. Quinion",
+    "Steerforth"
    ]
   },
   {
@@ -530,6 +687,24 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3917,
+   "passages": [
+    "‘My mama departed this life,’ said Mrs. Micawber, ‘before Mr. Micawber’s difficulties commenced, or at least before they became pressing.",
+    "They took a lodging in the house where I lived, for a week; at the expiration of which time they were to start for Plymouth.",
+    "‘My other piece of advice, Copperfield,’ said Mr. Micawber, ‘you know."
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "David Copperfield",
+    "Master Copperfield",
+    "Mealy",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Micawber",
+    "Mr. Murdstone",
+    "Mr. Quinion",
+    "Mrs. Micawber"
    ]
   },
   {
@@ -559,6 +734,19 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 8425,
+   "passages": [
+    "If I could have hoped that Steerforth was there, I would have lurked about until he came out alone; but I knew he must have left long since.",
+    "My money was all gone, I had nothing left to dispose of; I was hungry, thirsty, and worn out; and seemed as distant from my end as if I had remained in London.",
+    "‘David Copperfield?’ said Mr. Dick, who did not appear to me to remember much about it."
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "David Copperfield",
+    "Mr. Creakle",
+    "Mrs. Micawber",
+    "Steerforth"
    ]
   },
   {
@@ -593,6 +781,21 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 6315,
+   "passages": [
+    "‘I suppose,’ said my aunt, eyeing me as narrowly as she had eyed the needle in threading it, ‘you think Mr. Dick a short name, eh?’",
+    "At length the reply from Mr. Murdstone came, and my aunt informed me, to my infinite terror, that he was coming to speak to her herself on the next day.",
+    "‘It had been left to her, unconditionally, by her first husband,’ Mr. Murdstone began, when my aunt caught him up with the greatest irascibility and impatience."
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "Clara",
+    "David Copperfield",
+    "Jane Murdstone",
+    "Miss Murdstone",
+    "Mr. Dick",
+    "Mr. Murdstone"
    ]
   },
   {
@@ -629,6 +832,17 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 3975,
+   "passages": [
+    "Mr. Dick and I soon became the best of friends, and very often, when his day’s work was done, went out together to fly the great kite.",
+    "‘Before I can advise you properly,’ said Mr. Wickfield—‘the old question, you know.",
+    "Mr. Wickfield tapped at a door in a corner of the panelled wall, and a girl of about my own age came quickly out and kissed him."
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "King Charles",
+    "Mr. Dick"
    ]
   },
   {
@@ -705,6 +919,22 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 8887,
+   "passages": [
+    "‘By the by, Wickfield,’ he said, stopping in a passage with his hand on my shoulder; ‘you have not found any suitable provision for my wife’s cousin yet?’",
+    "‘Stay with us, Trotwood, eh?’ he said in his usual manner, and as if he were answering something I had just said.",
+    "What I am saying, is what I said when you first overpowered me with surprise—you remember how surprised I was?—by proposing for Annie."
+   ],
+   "mentions": [
+    "Agnes",
+    "Em’ly",
+    "Master Copperfield",
+    "Mealy",
+    "Mr. Creakle",
+    "Mr. Peggotty",
+    "Mr. Wickfield",
+    "Uriah Heep"
    ]
   },
   {
@@ -725,6 +955,31 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 7098,
+   "passages": [
+    "On my being settled at Doctor Strong’s I wrote to her again, detailing my happy condition and prospects.",
+    "‘Oh, Master Copperfield,’ he said, with an air of self-denial, ‘my reading is hardly to be called study.",
+    "‘I thought you were at Plymouth, ma’am,’ I said to Mrs. Micawber, as he went out."
+   ],
+   "mentions": [
+    "Agnes",
+    "Betsey Trotwood",
+    "Doctor Strong",
+    "Em’ly",
+    "Ham Peggotty",
+    "King Charles",
+    "Master Copperfield",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mr. Peggotty",
+    "Mr. Tidd",
+    "Mr. Wickfield",
+    "Mrs. Gummidge",
+    "Mrs. Micawber",
+    "Uriah Heep"
    ]
   },
   {
@@ -780,6 +1035,19 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 3073,
+   "passages": [
+    "What are my agony and indignation next day, when I hear a flying rumour that the Misses Nettingall have stood Miss Shepherd in the stocks for turning in her toes!",
+    "Adams has left the school so long, that when he comes back, on a visit to Doctor Strong, there are not many there, besides myself, who know him.",
+    "But after I have stood in the doorway for some time, and feasted my eyes upon the goddess of my heart, she approaches me—she, the eldest Miss Larkins!—and asks me pleasantly, if I dance?"
+   ],
+   "mentions": [
+    "Agnes",
+    "Doctor Strong",
+    "Mr. Dick",
+    "Mr. Wickfield",
+    "Steerforth"
    ]
   },
   {
@@ -800,6 +1068,30 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 6726,
+   "passages": [
+    "‘Your sister, Betsey Trotwood,’ said my aunt, ‘would have been as natural and rational a girl as ever breathed.",
+    "Do not be alarmed by what I say, Agnes, but in this state I saw him, only the other evening, lay down his head upon his desk, and shed tears like a child.’",
+    "‘Yes, William,’ I said, condescendingly (I knew him); ‘I am going to London."
+   ],
+   "mentions": [
+    "Agnes",
+    "Annie",
+    "Betsey Trotwood",
+    "David Copperfield",
+    "Doctor Strong",
+    "Jack Maldon",
+    "Master Davy",
+    "Miss Larkins",
+    "Mr. Creakle",
+    "Mr. Dick",
+    "Mr. Wickfield",
+    "Mrs. Markleham",
+    "Mrs. Strong",
+    "Soldier",
+    "Steerforth",
+    "Uriah Heep"
    ]
   },
   {
@@ -830,6 +1122,18 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 3609,
+   "passages": [
+    "‘Now, Copperfield,’ said Steerforth, when we were alone, ‘I should like to hear what you are doing, and where you are going, and all about you.",
+    "‘Why, there’s a pretty wide separation between them and us,’ said Steerforth, with indifference.",
+    "‘My son informs me, Mr. Copperfield, that you were quite devoted to him, and that when you met yesterday you made yourself known to him with tears of joy."
+   ],
+   "mentions": [
+    "King Charles",
+    "Mr. Creakle",
+    "Mr. Peggotty",
+    "Steerforth"
    ]
   },
   {
@@ -843,6 +1147,29 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 8089,
+   "passages": [
+    "Even the fact that no one knew his Christian name, seemed to form a part of his respectability.",
+    "‘I believe my breath will get long next, my memory’s getting so much so,’ said Mr. Omer.",
+    "‘If you two gent’lmen—gent’lmen growed now, and such gent’lmen—’ said Mr. Peggotty."
+   ],
+   "mentions": [
+    "Daisy",
+    "David Copperfield",
+    "Em’ly",
+    "Ham Peggotty",
+    "Joram",
+    "Master Davy",
+    "Minnie",
+    "Miss Dartle",
+    "Mr. Barkis",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Barkis",
+    "Mrs. Gummidge",
+    "Mrs. Steerforth",
+    "Steerforth"
    ]
   },
   {
@@ -898,6 +1225,30 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 9095,
+   "passages": [
+    "Mr. Peggotty’s house being on that waste-place, and not a hundred yards out of my track, I always looked in as I went by.",
+    "‘Then you shall know her,’ said Steerforth, ‘for she is one of the seven wonders of the world.",
+    "‘Have it carried half a quarter of an inch towards the temple,’ said Miss Mowcher."
+   ],
+   "mentions": [
+    "Daisy",
+    "David Copperfield",
+    "Em’ly",
+    "Ham Peggotty",
+    "Joram",
+    "Master Davy",
+    "Miss Dartle",
+    "Mr. Barkis",
+    "Mr. Chillip",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Barkis",
+    "Mrs. Grayper",
+    "Mrs. Gummidge",
+    "Mrs. Steerforth",
+    "Steerforth"
    ]
   },
   {
@@ -939,6 +1290,28 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 5962,
+   "passages": [
+    "When I awoke in the morning I thought very much of little Em’ly, and her emotion last night, after Martha had left.",
+    "‘I have thought a good deal about it, my dear aunt, and I have talked a good deal about it with Steerforth.",
+    "‘Mr. Spenlow’s in Court, ma’am,’ said the dry man; ‘it’s an Arches day; but it’s close by, and I’ll send for him directly.’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Betsey Trotwood",
+    "Daisy",
+    "David Copperfield",
+    "Em’ly",
+    "Jane Murdstone",
+    "Joram",
+    "Martha",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Dick",
+    "Mr. Peggotty",
+    "Mr. Wickfield",
+    "Steerforth"
    ]
   },
   {
@@ -952,6 +1325,22 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 3487,
+   "passages": [
+    "Steerforth not yet appearing, which induced me to apprehend that he must be ill, I left the Commons early on the third day, and walked out to Highgate.",
+    "‘A man might get on very well here, Mr. Copperfield,’ said Markham—meaning himself.",
+    "Steerforth then said, ‘You are all right, Copperfield, are you not?’ and I told him, ‘Neverberrer.’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Betsey Trotwood",
+    "Daisy",
+    "Miss Dartle",
+    "Mrs. Crupp",
+    "Mrs. Steerforth",
+    "Robinson Crusoe",
+    "Steerforth"
    ]
   },
   {
@@ -1016,6 +1405,28 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 8062,
+   "passages": [
+    "Copperfield, Esquire,’ said the ticket-porter, touching his hat with his little cane.",
+    "But there was one who attracted my attention before he came in, on account of my hearing him announced as Mr. Traddles!",
+    "You have heard something, I des-say, of a change in my expectations, Master Copperfield,—I should say, Mister Copperfield?’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Doctors",
+    "Markham",
+    "Master Copperfield",
+    "Miss Agnes",
+    "Miss Dartle",
+    "Miss Larkins",
+    "Mr. Heep",
+    "Mr. Wickfield",
+    "Mrs. Crupp",
+    "Mrs. Steerforth",
+    "Papa",
+    "Steerforth",
+    "Uriah Heep"
    ]
   },
   {
@@ -1064,6 +1475,48 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 6447,
+   "passages": [
+    "In the state of trouble into which his disclosure by my fire had thrown me, I had thought very much of the words Agnes had used in reference to the partnership.",
+    "My impression is, that I dined off Dora, entirely, and sent away half-a-dozen plates untouched.",
+    "We mean to bestow our confidence where we like, and to find out our own friends, instead of having them found out for us—don’t we, Jip?’"
+   ],
+   "mentions": [
+    "Agnes",
+    "David Copperfield",
+    "Doctors",
+    "Em’ly",
+    "Miss Murdstone",
+    "Mr. Murdstone",
+    "Mr. Spenlow",
+    "Mrs. Crupp",
+    "Papa",
+    "Robinson Crusoe",
+    "Steerforth",
+    "Uriah Heep"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 3808,
+   "passages": [
+    "Happening to arrive at the door as it was opened to the afternoon milkman, I was reminded of Mr. and Mrs. Micawber more forcibly yet.",
+    "‘He was a brute to you, Traddles,’ said I, indignantly; for his good humour made me feel as if I had seen him beaten but yesterday.",
+    "‘It’s not a great deal towards the furnishing,’ said Traddles, ‘but it’s something."
+   ],
+   "mentions": [
+    "Dora",
+    "Miss Micawber",
+    "Mr. Mell",
+    "Mr. Micawber",
+    "Mr. Spenlow",
+    "Mr. Traddles",
+    "Mr. Waterbrook",
+    "Mrs. Crupp",
+    "Mrs. Micawber"
    ]
   },
   {
@@ -1077,6 +1530,25 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 7766,
+   "passages": [
+    "Until the day arrived on which I was to entertain my newly-found old friends, I lived principally on Dora and coffee.",
+    "‘I will not conceal from you, my dear Mr. Copperfield,’ said Mrs. Micawber, ‘that I have long felt the Brewing business to be particularly adapted to Mr. Micawber.",
+    "‘I was so surprised at first,’ said I, giving him welcome with all the cordiality I felt, ‘that I had hardly breath to greet you with, Steerforth.’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Daisy",
+    "Doctors",
+    "Dora",
+    "Miss Dartle",
+    "Mr. Barkis",
+    "Mr. Micawber",
+    "Mr. Traddles",
+    "Mrs. Crupp",
+    "Mrs. Micawber",
+    "Steerforth"
    ]
   },
   {
@@ -1090,6 +1562,46 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 2998,
+   "passages": [
+    "If I talked to Steerforth in his room, I heard her dress rustle in the little gallery outside.",
+    "‘Do I constantly entreat you,’ said Mrs. Steerforth, ‘to speak plainly, in your own natural manner?’",
+    "‘She has been an angel, mother,’ returned Steerforth, ‘for a little while; and has run into the opposite extreme, since, by way of compensation.’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Daisy",
+    "Miss Dartle",
+    "Miss Spenlow",
+    "Mr. Spenlow",
+    "Mrs. Steerforth",
+    "Steerforth"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 3267,
+   "passages": [
+    "When I came to Omer and Joram’s, I found the shutters up, but the shop door standing open.",
+    "You must always recollect of Em’ly,’ said Mr. Omer, shaking his head gently, ‘that she’s a most extraordinary affectionate little thing.",
+    "‘It’s getting late, my dear,’ said Mr. Peggotty, ‘and here’s Ham come fur to take you home."
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Joram",
+    "Martha",
+    "Master Davy",
+    "Minnie",
+    "Mr. Barkis",
+    "Mr. Chillip",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Joram"
    ]
   },
   {
@@ -1103,6 +1615,24 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 3723,
+   "passages": [
+    "All the rest he died possessed of, he bequeathed to Peggotty; whom he left residuary legatee, and sole executrix of that his last will and testament.",
+    "‘Why, how should I ever spend it without you?’ said Mr. Peggotty, with an air of serious remonstrance.",
+    "‘A strange chay and hosses was outside town, this morning, on the Norwich road, a’most afore the day broke,’ Ham went on."
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Master Davy",
+    "Mr. Barkis",
+    "Mr. Chillip",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Gummidge",
+    "Steerforth"
    ]
   },
   {
@@ -1123,6 +1653,31 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 7845,
+   "passages": [
+    "They looked worn; and I thought Mr. Peggotty’s head was bowed in one night more than in all the years I had known him.",
+    "Miss Mowcher sat down on the fender again, and took out her handkerchief, and wiped her eyes.",
+    "‘Miss Dartle,’ I returned, ‘you are surely not so unjust as to condemn ME!’"
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "James",
+    "Joram",
+    "Master Davy",
+    "Minnie",
+    "Miss Dartle",
+    "Miss Mowcher",
+    "Mr. Barkis",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Crupp",
+    "Mrs. Gummidge",
+    "Mrs. Joram",
+    "Mrs. Steerforth",
+    "Steerforth"
    ]
   },
   {
@@ -1164,6 +1719,24 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 6921,
+   "passages": [
+    "Therefore I hinted to Peggotty that she would find Mr. Spenlow much recovered from the shock of Mr. Barkis’s decease; and indeed he came in like a bridegroom.",
+    "He considered it the principle of a gentleman to take things as he found them; and he had no doubt the Prerogative Office would last our time.",
+    "But, much too soon, we heard the others laughing and talking, and calling ‘where’s Dora?"
+   ],
+   "mentions": [
+    "Dora",
+    "Jip",
+    "Miss Murdstone",
+    "Mr. Barkis",
+    "Mr. Blackboy",
+    "Mr. Jorkins",
+    "Mr. Murdstone",
+    "Mr. Spenlow",
+    "Mr. Tiffey",
+    "Mrs. Crupp"
    ]
   },
   {
@@ -1177,6 +1750,61 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 3385,
+   "passages": [
+    "While I had been away from home lately, Traddles had called twice or thrice.",
+    "‘Not that her happiness was of long duration,’ pursued Traddles, ‘for, unfortunately, within a week another execution came in.",
+    "Encouraged by these gracious words, and by my aunt’s extending her hand, Barkis came forward, and took the hand, and curtseyed her acknowledgements."
+   ],
+   "mentions": [
+    "Agnes",
+    "Betsey Trotwood",
+    "Dora",
+    "Emily",
+    "Mr. Barkis",
+    "Mr. Copperfull",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mrs. Crupp",
+    "Mrs. Micawber",
+    "Robinson Crusoe",
+    "Steerforth",
+    "Trot"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 8368,
+   "passages": [
+    "She was extremely gracious to Peggotty, except when I inadvertently called her by that name; and, strange as I knew she felt in London, appeared quite at home.",
+    "‘You have mentioned this to Mr. Spenlow, I suppose?’ said Mr. Jorkins; when he had heard me, very restlessly, to an end.",
+    "‘I have been thinking, Trotwood,’ said Agnes, diffidently, ‘that if you had time—’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Baby",
+    "Betsey Trotwood",
+    "Doctor Strong",
+    "Doctors",
+    "Dora",
+    "Emily",
+    "Master Copperfield",
+    "Miss Agnes",
+    "Mr. Barkis",
+    "Mr. Dick",
+    "Mr. Heep",
+    "Mr. Jorkins",
+    "Mr. Peggotty",
+    "Mr. Spenlow",
+    "Mr. Wickfield",
+    "Mrs. Crupp",
+    "Mrs. Heep",
+    "Papa",
+    "Trot",
+    "Uriah Heep"
    ]
   },
   {
@@ -1213,6 +1841,36 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 6835,
+   "passages": [
+    "What I had to do, was, to take my woodman’s axe in my hand, and clear my own way through the forest of difficulty, by cutting down the trees until I came to Dora.",
+    "We had not been seated long, when I saw an approaching arrival in Mrs. Strong’s face, before I heard any sound of it.",
+    "‘My dear Mr. Copperfield,’ said Mrs. Micawber, ‘of your friendly interest in all our affairs, I am well assured."
+   ],
+   "mentions": [
+    "Agnes",
+    "Annie",
+    "Doctor Strong",
+    "Doctors",
+    "Dora",
+    "Jack Maldon",
+    "Jip",
+    "King Charles",
+    "Master Micawber",
+    "Miss Dartle",
+    "Miss Micawber",
+    "Miss Mills",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mr. Traddles",
+    "Mrs. Markleham",
+    "Mrs. Micawber",
+    "Mrs. Steerforth",
+    "Mrs. Strong",
+    "Soldier",
+    "Steerforth",
+    "Uriah Heep"
    ]
   },
   {
@@ -1240,6 +1898,25 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 3270,
+   "passages": [
+    "Next to accepting a large sum on the spot, I believe this gave Peggotty more comfort than anything I could have done.",
+    "‘Don’t talk about being poor, and working hard!’ said Dora, nestling closer to me.",
+    "In the ensuing interval, I told Miss Mills that she was evermore my friend, and that my heart must cease to vibrate ere I could forget her sympathy."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Dora",
+    "Ham Peggotty",
+    "Jip",
+    "Julia",
+    "Master Davy",
+    "Miss Mills",
+    "Mr. Barkis",
+    "Mr. Dick",
+    "Mr. Mills",
+    "Mrs. Crupp"
    ]
   },
   {
@@ -1288,6 +1965,27 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 6725,
+   "passages": [
+    "One day, when I went to the Commons as usual, I found Mr. Spenlow in the doorway looking extremely grave, and talking to himself.",
+    "‘Very well, Mr. Copperfield,’ said Mr. Spenlow, ‘I must try my influence with my daughter.’",
+    "How I felt as if its might would push me from my ground in Dora’s thoughts."
+   ],
+   "mentions": [
+    "David Copperfield",
+    "Dora",
+    "Jip",
+    "Julia",
+    "Miss Mills",
+    "Miss Murdstone",
+    "Miss Spenlow",
+    "Mr. Dick",
+    "Mr. Jorkins",
+    "Mr. Micawber",
+    "Mr. Mills",
+    "Mr. Spenlow",
+    "Mr. Tiffey"
    ]
   },
   {
@@ -1308,6 +2006,30 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 7748,
+   "passages": [
+    "Janet was drafted into the service of Mrs. Strong, where I saw her every day.",
+    "‘But if they were to frighten Dora again, Agnes, by speaking to her,’ said I.",
+    "‘When I was quite a young boy,’ said Uriah, ‘I got to know what umbleness did, and I took to it."
+   ],
+   "mentions": [
+    "Agnes",
+    "Doctors",
+    "Dora",
+    "Jack Maldon",
+    "Master Copperfield",
+    "Miss Mills",
+    "Mr. Dick",
+    "Mr. Jorkins",
+    "Mr. Micawber",
+    "Mr. Spenlow",
+    "Mr. Wickfield",
+    "Mrs. Heep",
+    "Mrs. Micawber",
+    "Mrs. Strong",
+    "Papa",
+    "Uriah Heep"
    ]
   },
   {
@@ -1321,6 +2043,22 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 3679,
+   "passages": [
+    "When my aunt and I were left to ourselves by Mr. Dick’s going out to bed, I sat down to write my letter to the two old ladies.",
+    "‘I found out an English gen’leman as was in authority,’ said Mr. Peggotty, ‘and told him I was a-going to seek my niece.",
+    "‘Missis Gummidge,’ he returned, ‘not being a good scholar, sir, Ham kindly drawed it out, and she made a copy on it."
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Martha",
+    "Master Davy",
+    "Mr. Dick",
+    "Mr. Peggotty",
+    "Trot"
    ]
   },
   {
@@ -1396,6 +2134,91 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 6320,
+   "passages": [
+    "‘My dear Copperfield,’ said Traddles, lifting off his hat, and rubbing his hair all kinds of ways, ‘nothing would give me greater pleasure.",
+    "‘Sister Lavinia,’ said Miss Clarissa, having now relieved her mind, ‘you can go on, my dear.’",
+    "‘In the course of the week,’ said Miss Clarissa, ‘we shall be happy to see Mr. Copperfield to tea."
+   ],
+   "mentions": [
+    "Agnes",
+    "Beauty",
+    "Commons",
+    "David Copperfield",
+    "Doctors",
+    "Dora",
+    "Jip",
+    "Julia",
+    "Miss Mills",
+    "Mr. Dick",
+    "Mr. Mills",
+    "Mr. Spenlow",
+    "Mr. Traddles"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 8209,
+   "passages": [
+    "Neither was I surprised when, on the very next day, Uriah, like a dutiful son, brought his worthy mother to take possession.",
+    "When we had again alighted, and were walking in the starlight along the quiet road that led to the Doctor’s house, I told Agnes it was her doing.",
+    "Without interchanging a word they went slowly out of the room together, Uriah looking after them."
+   ],
+   "mentions": [
+    "Agnes",
+    "Annie",
+    "Doctor Strong",
+    "Dora",
+    "Jack Maldon",
+    "Jip",
+    "Julia",
+    "King Charles",
+    "Master Copperfield",
+    "Miss Agnes",
+    "Miss Clarissa",
+    "Miss Lavinia",
+    "Miss Mills",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mr. Wickfield",
+    "Mrs. Heep",
+    "Mrs. Markleham",
+    "Mrs. Micawber",
+    "Mrs. Strong",
+    "Sister Clarissa",
+    "Sister Lavinia",
+    "Trot",
+    "Uriah Heep"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 3314,
+   "passages": [
+    "He is called to the bar; and with admirable industry and self-denial has scraped another hundred pounds together, to fee a Conveyancer whose chambers he attends.",
+    "‘At seven,’ says Traddles, looking at his plain old silver watch—the very watch he once took a wheel out of, at school, to make a water-mill.",
+    "When we stop a little way short of the church, to put down Peggotty, whom we have brought on the box, she gives it a squeeze, and me a kiss."
+   ],
+   "mentions": [
+    "Agnes",
+    "Baby",
+    "Commons",
+    "David Copperfield",
+    "Dora",
+    "Jip",
+    "Miss Clarissa",
+    "Miss Dora",
+    "Miss Lavinia",
+    "Miss Wickfield",
+    "Mr. Dick",
+    "Sister Clarissa",
+    "Sister Lavinia",
+    "Trot"
    ]
   },
   {
@@ -1423,6 +2246,21 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 6206,
+   "passages": [
+    "She had a cousin in the Life-Guards, with such long legs that he looked like the afternoon shadow of somebody else.",
+    "‘I assure you, aunt,’ said I, ‘I have been quite unhappy myself all night, to think of Dora’s being so.",
+    "‘I think she might have improved me, and I think I might have learned from her,’ said Dora."
+   ],
+   "mentions": [
+    "Agnes",
+    "Betsey Trotwood",
+    "Cookery",
+    "Dora",
+    "Jip",
+    "Mrs. Crupp",
+    "Trot"
    ]
   },
   {
@@ -1443,6 +2281,89 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 6230,
+   "passages": [
+    "‘My dear soul,’ she said to him one day when I was present, ‘you know there is no doubt it would be a little pokey for Annie to be always shut up here.’",
+    "It was fortunate he had proceeded so far with his mystery, for we heard the coach stop at the little garden gate, which brought my aunt and Dora home.",
+    "‘No one but my husband can judge of that, mama,’ said Annie without removing her eyes from his face, ‘and he will hear me."
+   ],
+   "mentions": [
+    "Annie",
+    "David Copperfield",
+    "Doctor Strong",
+    "Dora",
+    "Jack Maldon",
+    "Mr. Dick",
+    "Mr. Wickfield",
+    "Mrs. Markleham",
+    "Mrs. Strong",
+    "Soldier",
+    "Trot",
+    "Uriah Heep"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 5450,
+   "passages": [
+    "Miss Dartle saw you pass a night or two ago; and I was to sit at work on the staircase, and when I saw you pass again, to ask you to step in and speak to her.’",
+    "With that, he made a polite bow; and, with another to Miss Dartle, went away through the arch in the wall of holly by which he had come.",
+    "‘But you don’t know,’ said I, ‘that Emily was charitable to her, with Ham’s help, long before she fled from home."
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "James",
+    "Littimer",
+    "Martha",
+    "Master Davy",
+    "Miss Dartle",
+    "Mr. Peggotty",
+    "Mrs. Steerforth",
+    "Steerforth"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 4516,
+   "passages": [
+    "‘Are you composed enough,’ said I, ‘to speak on the subject which so interested you—I hope Heaven may remember it!—that snowy night?’",
+    "‘I have heerd her tell,’ said Mr. Peggotty, ‘as you was early left fatherless and motherless, with no friend fur to take, in a rough seafaring-way, their place.",
+    "He being of the same mind, and equally reliant on her, we suffered her to take her own road, and took ours, which was towards Highgate."
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "Martha",
+    "Master Davy",
+    "Mr. Dick",
+    "Mr. Peggotty",
+    "Trot"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 4654,
+   "passages": [
+    "‘You have been silent for a long time, and now you are going to be cross!’ said Dora.",
+    "Julia would be glad to see her, and would not call her a transported page; Julia never had called her anything of the sort.",
+    "‘When I can run about again, as I used to do, aunt,’ said Dora, ‘I shall make Jip race."
+   ],
+   "mentions": [
+    "Agnes",
+    "Dora",
+    "Jip",
+    "Julia",
+    "Lord Mayor",
+    "Mr. Dick",
+    "Mrs. Strong"
    ]
   },
   {
@@ -1456,6 +2377,45 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 4668,
+   "passages": [
+    "‘What do you think of that letter?’ said Traddles, casting his eyes upon me, when I had read it twice.",
+    "Although we appeared at the stipulated place a quarter of an hour before the time, we found Mr. Micawber already there.",
+    "We went to my aunt’s house rather than to mine, because of Dora’s not being well."
+   ],
+   "mentions": [
+    "Commons",
+    "Dora",
+    "Miss Wickfield",
+    "Mr. Dick",
+    "Mr. Heep",
+    "Mr. Micawber",
+    "Mr. Traddles",
+    "Mrs. Micawber",
+    "Uriah Heep"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 4112,
+   "passages": [
+    "Nothing had come of her zealous intervention; nor could I infer, from what he told me, that any clue had been obtained, for a moment, to Emily’s fate.",
+    "‘It matters little to me her not being at home,’ said Rosa Dartle haughtily, ‘I know nothing of her.",
+    "‘I am of a strange nature, perhaps,’ Rosa Dartle went on; ‘but I can’t breathe freely in the air you breathe."
+   ],
+   "mentions": [
+    "Dora",
+    "Emily",
+    "James",
+    "Martha",
+    "Master Davy",
+    "Miss Dartle",
+    "Mr. Micawber",
+    "Mr. Peggotty",
+    "Steerforth"
    ]
   },
   {
@@ -1476,6 +2436,31 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 7352,
+   "passages": [
+    "‘I’ll go in now, Trot,’ said my aunt, ‘and look after Little Blossom, who will be getting up presently.’",
+    "‘You have quite made up your mind,’ said I to Mr. Peggotty, ‘as to the future, good friend?",
+    "‘There’s Em’ly’s cousin, him that she was to have been married to,’ said Mr. Omer, rubbing his hands feebly, ‘as fine a fellow as there is in Yarmouth!"
+   ],
+   "mentions": [
+    "Betsey Trotwood",
+    "Dora",
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Joram",
+    "Lord Mayor",
+    "Martha",
+    "Master Davy",
+    "Minnie",
+    "Mr. Barkis",
+    "Mr. Dick",
+    "Mr. Omer",
+    "Mr. Peggotty",
+    "Mrs. Gummidge",
+    "Steerforth",
+    "Trot"
    ]
   },
   {
@@ -1489,6 +2474,157 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 9264,
+   "passages": [
+    "Besides,’ said Dora, putting back her hair, and looking wonderingly at my aunt and me, ‘why shouldn’t you both go?",
+    "In the meanwhile, some slight sign passed between Mr. Micawber and Traddles; and Traddles, unobserved except by me, went out.",
+    "‘Then,’ said Traddles, ‘you must prepare to disgorge all that your rapacity has become possessed of, and to make restoration to the last farthing."
+   ],
+   "mentions": [
+    "Agnes",
+    "Beauty",
+    "Blossom",
+    "David Copperfield",
+    "Dora",
+    "Emma",
+    "Jip",
+    "Master Micawber",
+    "Miss Agnes",
+    "Miss Micawber",
+    "Miss Wickfield",
+    "Mr. Dick",
+    "Mr. Heep",
+    "Mr. Micawber",
+    "Mr. Traddles",
+    "Mr. What’s-your-name",
+    "Mr. Wickfield",
+    "Mrs. Heep",
+    "Mrs. Micawber",
+    "Trot",
+    "Uriah Heep",
+    "Wilkins Micawber"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 1966,
+   "passages": [
+    "‘That was on the day when you were painting the flowers I had given you, Dora, and when I told you how much in love I was.’",
+    "‘Only give Agnes my dear love, and tell her that I want very, very, much to see her; and I have nothing left to wish for.’",
+    "When you go downstairs, tell Agnes so, and send her up to me; and while I speak to her, let no one come—not even aunt."
+   ],
+   "mentions": [
+    "Agnes",
+    "Blossom",
+    "Dora",
+    "Jip",
+    "Mr. Wickfield"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 5896,
+   "passages": [
+    "The spirit of Agnes so pervaded all we thought, and said, and did, in that time of sorrow, that I assume I may refer the project to her influence.",
+    "‘I am happy to hear you say so,’ answered Agnes, steadily, ‘for it gives me hope, almost assurance, that we think alike.",
+    "Those I.O.U.’s, and so forth, which Mr. Micawber gave him for the advances he had—’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Emma",
+    "Miss Wickfield",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mr. Peggotty",
+    "Mr. Traddles",
+    "Mr. Wickfield",
+    "Mrs. Micawber",
+    "Trot",
+    "Uriah Heep",
+    "Wilkins Micawber"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 5008,
+   "passages": [
+    "The time drawing on rapidly for the sailing of the emigrant-ship, my good old nurse (almost broken-hearted for me, when we first met) came up to London.",
+    "Thus, if I had gone out into the town, I should not have been surprised, I think, to encounter someone who I knew must be then in London.",
+    "‘Mas’r Davy,’ he said, cheerily grasping me by both hands, ‘if my time is come, ‘tis come."
+   ],
+   "mentions": [
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Master Davy",
+    "Mr. Peggotty",
+    "Trot"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 2483,
+   "passages": [
+    "They carried him through the wild roar, a hush in the midst of all the tumult; and took him to the cottage where Death was already.",
+    "‘When I was last here,’ I faltered, ‘Miss Dartle told me he was sailing here and there.",
+    "‘Miss Dartle,’ said I, ‘if you can be so obdurate as not to feel for this afflicted mother—’"
+   ],
+   "mentions": [
+    "James",
+    "Joram",
+    "Miss Dartle",
+    "Mrs. Steerforth",
+    "Steerforth"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 4203,
+   "passages": [
+    "‘If it penetrates to him, sir,’ said Mr. Micawber, striking himself on the breast, ‘it shall first pass through this body!’",
+    "‘I have still a presentiment,’ said Mrs. Micawber, pensively shaking her head, ‘that my family will appear on board, before we finally depart.’",
+    "‘I wish Mr. Micawber, if I make myself understood,’ said Mrs. Micawber, in her argumentative tone, ‘to be the Caesar of his own fortunes."
+   ],
+   "mentions": [
+    "Agnes",
+    "Emily",
+    "Emma",
+    "Martha",
+    "Master Davy",
+    "Master Micawber",
+    "Miss Micawber",
+    "Miss Wickfield",
+    "Mr. Micawber",
+    "Mr. Peggotty",
+    "Mrs. Gummidge",
+    "Mrs. Micawber",
+    "Wilkins Micawber"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 2716,
+   "passages": [
+    "Let me look up from it—as at last I did, thank Heaven!—and from its long, sad, wretched dream, to dawn.",
+    "All at once, in this serenity, great Nature spoke to me; and soothed me to lay down my weary head upon the grass, and weep as I had not wept yet, since Dora died!",
+    "My health, severely impaired when I left England, was quite restored."
+   ],
+   "mentions": [
+    "Agnes",
+    "Dora"
    ]
   },
   {
@@ -1551,6 +2687,51 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 6477,
+   "passages": [
+    "He had chambers in Gray’s Inn, now; and had told me, in his last letters, that he was not without hopes of being soon united to the dearest girl in the world.",
+    "‘Thank you, my dear Copperfield,’ said Traddles, as we shook hands once more.",
+    "We are not ignorant, sir,’ said Mr. Chillip, slowly shaking his little head again, ‘down in our part of the country, of your fame."
+   ],
+   "mentions": [
+    "Agnes",
+    "Beauty",
+    "Miss Murdstone",
+    "Monster",
+    "Mr. Chillip",
+    "Mr. Dick",
+    "Mr. Murdstone",
+    "Mr. Traddles",
+    "Mrs. Crewler",
+    "Mrs. Traddles",
+    "Reverend Horace"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 3494,
+   "passages": [
+    "‘And when, Trot,’ said my aunt, patting the back of my hand, as we sat in our old way before the fire, ‘when are you going over to Canterbury?’",
+    "‘You will wait and see papa,’ said Agnes, cheerfully, ‘and pass the day with us?",
+    "She left me Agnes, two weeks old; and the grey hair that you recollect me with, when you first came."
+   ],
+   "mentions": [
+    "Agnes",
+    "Dora",
+    "Emily",
+    "King Charles",
+    "Miss Larkins",
+    "Miss Shepherd",
+    "Miss Wickfield",
+    "Mr. Dick",
+    "Mr. Micawber",
+    "Mr. Wickfield",
+    "Papa",
+    "Trot",
+    "Uriah Heep"
    ]
   },
   {
@@ -1564,6 +2745,43 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 4770,
+   "passages": [
+    "Occasionally, I went to London; to lose myself in the swarm of life there, or to consult with Traddles on some business point.",
+    "We arranged the time of our visit, and I wrote accordingly to Mr. Creakle that evening.",
+    "‘I have no doubt, Twenty Eight,’ returned the questioner, ‘that the gentleman you refer to feels very strongly—as we all must—what you have so properly said."
+   ],
+   "mentions": [
+    "Commons",
+    "Littimer",
+    "Lord Chancellor",
+    "Miss Mowcher",
+    "Mowcher",
+    "Mr. Creakle",
+    "Mr. Traddles",
+    "Sophy",
+    "Uriah Heep"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 3317,
+   "passages": [
+    "The year came round to Christmas-time, and I had been at home above two months.",
+    "‘Do you remember that I tried to tell you, when I came home, what a debt of gratitude I owed you, dearest Agnes, and how fervently I felt towards you?’",
+    "We stood together in the same old-fashioned window at night, when the moon was shining; Agnes with her quiet eyes raised up to it; I following her glance."
+   ],
+   "mentions": [
+    "Agnes",
+    "Blossom",
+    "Dora",
+    "Mr. Dick",
+    "Mrs. Strong",
+    "Sophy",
+    "Trot"
    ]
   },
   {
@@ -1584,6 +2802,26 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 3006,
+   "passages": [
+    "‘It’s a mort of water,’ said Mr. Peggotty, ‘fur to come across, and on’y stay a matter of fower weeks.",
+    "Theer’s been kiender a blessing fell upon us,’ said Mr. Peggotty, reverentially inclining his head, ‘and we’ve done nowt but prosper.",
+    "He lived with us during the whole term of his stay,—which, I think, was something less than a month,—and his sister and my aunt came to London to see him."
+   ],
+   "mentions": [
+    "Agnes",
+    "Emily",
+    "Em’ly",
+    "Ham Peggotty",
+    "Martha",
+    "Master Davy",
+    "Miss Micawber",
+    "Mr. Mell",
+    "Mr. Micawber",
+    "Mr. Peggotty",
+    "Mrs. Gummidge",
+    "Wilkins Micawber"
    ]
   },
   {
@@ -1597,6 +2835,26 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 1610,
+   "passages": [
+    "She is godmother to a real living Betsey Trotwood; and Dora (the next in order) says she spoils her.",
+    "What Julia calls ‘society’, I see; among it Mr. Jack Maldon, from his Patent Place, sneering at the hand that gave it him, and speaking to me of the Doctor as ‘so charmingly antique’.",
+    "‘At all events,’ says Traddles, ‘if I ever am one—’ ‘Why, you know you will be.’"
+   ],
+   "mentions": [
+    "Agnes",
+    "Beauty",
+    "Betsey Trotwood",
+    "Dora",
+    "Jack Maldon",
+    "Julia",
+    "Miss Dartle",
+    "Mrs. Crewler",
+    "Patent",
+    "Reverend Horace",
+    "Soldier",
+    "Sophy"
    ]
   }
  ]

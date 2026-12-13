@@ -1,7 +1,7 @@
 {
  "slug": "great-expectations",
  "rank": 27,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1400,
  "title": "Great Expectations",
  "author": "Charles Dickens",
@@ -54,6 +54,37 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1818,
+   "passages": [
+    "So, I called myself Pip, and came to be called Pip.",
+    "“My sister, sir,—Mrs. Joe Gargery,—wife of Joe Gargery, the blacksmith, sir.”",
+    "“Say Lord strike you dead if you don’t!” said the man."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 3411,
+   "passages": [
+    "“Yes, Pip,” said Joe; “and what’s worse, she’s got Tickler with her.”",
+    "“If you can cough any trifle on it up, Pip, I’d recommend you to do it,” said Joe, all aghast.",
+    "“Hark!” said I, when I had done my stirring, and was taking a final warm in the chimney corner before being sent up to bed; “was that great guns, Joe?”"
+   ],
+   "mentions": [
+    "Joe Gargery"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 1948,
+   "passages": [
+    "Then, as I looked up at it, while it dripped, it seemed to my oppressed conscience like a phantom devoting me to the Hulks.",
+    "“I am afraid you won’t leave any of it for him,” said I, timidly; after a silence during which I had hesitated as to the politeness of making the remark.",
+    "Why, if I see one pursuing party last night—coming up in order, Damn ’em, with their tramp, tramp—I see a hundred."
    ]
   },
   {
@@ -95,6 +126,42 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "“Perhaps if I warn’t a blacksmith’s wife, and (what’s the same thing) a slave with her apron never off, I should have been to hear the Carols,” said Mrs. Joe.",
+    "“Especially,” said Mr. Pumblechook, “be grateful, boy, to them which brought you up by hand.”",
+    "“He was a world of trouble to you, ma’am,” said Mrs. Hubble, commiserating my sister."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 4166,
+   "passages": [
+    "The sergeant and I were in the kitchen when Mrs. Joe stood staring; at which crisis I partially recovered the use of my senses.",
+    "With my heart thumping like a blacksmith at Joe’s broad shoulder, I looked all about for any sign of the convicts.",
+    "Mr. Wopsle had been for going back, but Joe was resolved to see it out, so we went on with the party."
+   ],
+   "mentions": [
+    "Mr. Hubble",
+    "Mr. Pumblechook",
+    "Mr. Wopsle"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 776,
+   "passages": [
+    "It was much upon my mind (particularly when I first saw him looking about for his file) that I ought to tell Joe the whole truth.",
+    "As I was sleepy before we were far away from the prison-ship, Joe took me on his back again and carried me home."
+   ],
+   "mentions": [
+    "Mr. Pumblechook",
+    "Mr. Wopsle"
    ]
   },
   {
@@ -108,6 +175,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4007,
+   "passages": [
+    "Give me,” said Joe, “a good book, or a good newspaper, and sit me down afore a good fire, and I ask no better.",
+    "Not exactly relishing this, I said, “Never mind me, Joe.”",
+    "And couldn’t she then ask Uncle Pumblechook if he knew of a boy to go and play there?"
+   ],
+   "mentions": [
+    "Mr. Pumblechook",
+    "Mr. Wopsle",
+    "Uncle Pumblechook"
    ]
   },
   {
@@ -121,6 +199,16 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4717,
+   "passages": [
+    "Within a quarter of an hour we came to Miss Havisham’s house, which was of old brick, and dismal, and had a great many iron bars to it.",
+    "Miss Havisham beckoned her to come close, and took up a jewel from the table, and tried its effect upon her fair young bosom and against her pretty brown hair.",
+    "Saving for the one weird smile at first, I should have felt almost sure that Miss Havisham’s face could not smile."
+   ],
+   "mentions": [
+    "Miss Havisham",
+    "Mr. Pumblechook"
    ]
   },
   {
@@ -134,6 +222,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2600,
+   "passages": [
+    "“Well, boy,” Uncle Pumblechook began, as soon as he was seated in the chair of honour by the fire.",
+    "The subject still held them when Joe came in from his work to have a cup of tea.",
+    "“Joe,” said I, taking hold of his rolled-up shirt sleeve, and twisting it between my finger and thumb, “you remember all that about Miss Havisham’s?”"
+   ],
+   "mentions": [
+    "Estella",
+    "Miss Havisham",
+    "Mr. Pumblechook",
+    "Uncle Pumblechook"
    ]
   },
   {
@@ -154,6 +254,16 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2496,
+   "passages": [
+    "As soon as this volume began to circulate, Mr. Wopsle’s great-aunt fell into a state of coma, arising either from sleep or a rheumatic paroxysm.",
+    "“You was saying,” said the strange man, turning to Joe, “that you was a blacksmith.”",
+    "The half-hour and the rum and water running out together, Joe got up to go, and took me by the hand."
+   ],
+   "mentions": [
+    "Miss Havisham",
+    "Mr. Wopsle"
    ]
   },
   {
@@ -192,6 +302,35 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5304,
+   "passages": [
+    "Indeed, when I knew her better I began to think it was a Mercy she had any features at all, so very blank and high was the dead wall of her face.",
+    "“Since this house strikes you old and grave, boy,” said Miss Havisham, impatiently, “and you are unwilling to play, are you willing to work?”",
+    "While Estella was away lighting them down, Miss Havisham still walked with her hand on my shoulder, but more and more slowly."
+   ],
+   "mentions": [
+    "Estella",
+    "Miss Estella",
+    "Miss Havisham",
+    "Mr. Pumblechook"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2217,
+   "passages": [
+    "As we began to be more used to one another, Miss Havisham talked more to me, and asked me such questions as what had I learnt and what was I going to be?",
+    "This was not a very ceremonious way of rendering homage to a patron saint, but I believe Old Clem stood in that relation towards smiths.",
+    "When I got home at night, and delivered this message for Joe, my sister “went on the Rampage,” in a more alarming degree than at any previous period."
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Joe Gargery",
+    "Miss Havisham"
    ]
   },
   {
@@ -212,6 +351,34 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2812,
+   "passages": [
+    "When I looked back at Joe in the long passage, he was still weighing his hat with the greatest care, and was coming after us in long strides on the tips of his toes.",
+    "My sister looked at Pumblechook: who smoothed the elbows of his wooden arm-chair, and nodded at her and at the fire, as if he had known all about it beforehand.",
+    "“Then to make an end of it,” said Joe, delightedly handing the bag to my sister; “it’s five-and-twenty pound.”"
+   ],
+   "mentions": [
+    "Estella",
+    "Miss Havisham",
+    "Mr. Gargery",
+    "Mr. Pumblechook",
+    "Mr. Wopsle",
+    "Uncle Pumblechook"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 829,
+   "passages": [
+    "Now it was all coarse and common, and I would not have had Miss Havisham and Estella see it on any account.",
+    "It was not because I was faithful, but because Joe was faithful, that I never ran away and went for a soldier or a sailor."
+   ],
+   "mentions": [
+    "Estella",
+    "Miss Havisham"
    ]
   },
   {
@@ -234,6 +401,58 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4224,
+   "passages": [
+    "Not, however, until Biddy had imparted to me everything she knew, from the little catalogue of prices, to a comic song she had once bought for a half-penny.",
+    "“Then, as in general you stick to your work as well as most men,” said Joe, “let it be a half-holiday for all.”",
+    "When Barnwell began to go wrong, I declare that I felt positively apologetic, Pumblechook’s indignant stare so taxed me with it."
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Joe Gargery",
+    "Miss Havisham",
+    "Mr. Wopsle",
+    "Pip",
+    "Sarah Pocket"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1919,
+   "passages": [
+    "When Joe went home at five minutes before ten, he found her struck down on the floor, and promptly called in assistance.",
+    "As she was (very bad handwriting apart) a more than indifferent speller, and as Joe was a more than indifferent reader, extraordinary complications arose between them which I was always called in to solve.",
+    "When my sister found that Biddy was very quick to understand her, this mysterious sign reappeared on the slate."
+   ],
+   "mentions": [
+    "Biddy",
+    "Mr. Orlick",
+    "Mr. Wopsle",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3344,
+   "passages": [
+    "“I suppose I must catch it like a cough,” said Biddy, quietly; and went on with her sewing.",
+    "“It may be all quite true,” said I to Biddy, “but I admire her dreadfully.”",
+    "“No,” said Biddy, glancing over her shoulder again, “he never told me so; but he dances at me, whenever he can catch my eye.”"
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Miss Havisham",
+    "Mr. Orlick",
+    "Mr. Wopsle",
+    "Pip",
+    "Sarah Pocket"
    ]
   },
   {
@@ -261,6 +480,23 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5019,
+   "passages": [
+    "“Well!” said the stranger to Mr. Wopsle, when the reading was done, “you have settled it all to your own satisfaction, I have no doubt?”",
+    "“Lord forbid that I should want anything for not standing in Pip’s way,” said Joe, staring.",
+    "“But what,” said Mr. Jaggers, swinging his purse,—“what if it was in my instructions to make you a present, as compensation?”"
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Miss Havisham",
+    "Mr. Gargery",
+    "Mr. Pumblechook",
+    "Mr. Wopsle",
+    "Mrs. Camilla",
+    "Mrs. Hubble",
+    "Pip"
    ]
   },
   {
@@ -276,6 +512,21 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 5703,
+   "passages": [
+    "After breakfast, Joe brought out my indentures from the press in the best parlour, and we put them in the fire, and I felt that I was free.",
+    "“My dear young friend,” said Mr. Pumblechook; “if you will allow me to call you so—”",
+    "Sarah Pocket came to the gate, and positively reeled back when she saw me so changed; her walnut-shell countenance likewise turned from brown to green and yellow."
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Pumblechook",
+    "Pip",
+    "Sarah Pocket"
    ]
   },
   {
@@ -310,6 +561,16 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3134,
+   "passages": [
+    "When I told the clerk that I would take a turn in the air while I waited, he advised me to go round the corner and I should come into Smithfield.",
+    "“Now, I have nothing to say to you ,” said Mr. Jaggers, throwing his finger at them.",
+    "“Here’s Mike,” said the clerk, getting down from his stool, and approaching Mr. Jaggers confidentially."
+   ],
+   "mentions": [
+    "Mr. Jaggers",
+    "Pip"
    ]
   },
   {
@@ -332,6 +593,19 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1761,
+   "passages": [
+    "We had got to the top of Holborn Hill before I knew that it was merely a mechanical appearance, and that he was not smiling at all.",
+    "So imperfect was this realisation of the first of my great expectations, that I looked in dismay at Mr. Wemmick.",
+    "My father thought you would get on more agreeably through to-morrow with me than with him, and might like to take a walk about London."
+   ],
+   "mentions": [
+    "Matthew",
+    "Mr. Jaggers",
+    "Mr. Matthew Pocket",
+    "Mr. Pocket",
+    "Pip"
    ]
   },
   {
@@ -404,6 +678,23 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 4901,
+   "passages": [
+    "“You hadn’t come into your good fortune at that time?” said Herbert Pocket.",
+    "“He may have been married already, and her cruel mortification may have been a part of her half-brother’s scheme,” said Herbert.",
+    "On a moderate computation, it was many months, that Sunday, since I had left Joe and Biddy."
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Matthew",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Pumblechook",
+    "Mr. Trabb",
+    "Pip"
    ]
   },
   {
@@ -438,6 +729,40 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3168,
+   "passages": [
+    "Mr. Pocket had invested the Prince’s treasure in the ways of the world ever since, and it was supposed to have brought him in but indifferent interest.",
+    "Thus advised, Mrs. Pocket took it the other way, and got its head upon the table; which was announced to all present by a prodigious concussion.",
+    "And it gained its point after all, for I saw it through the window within a few minutes, being nursed by little Jane."
+   ],
+   "mentions": [
+    "Flopson",
+    "Herbert Pocket",
+    "Matthew",
+    "Millers",
+    "Miss Jane",
+    "Mr. Pocket",
+    "Mrs. Pocket",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2274,
+   "passages": [
+    "“Four times five will do handsomely, will it?” said Mr. Jaggers, knitting his brows.",
+    "As he happened to go out now, and as Wemmick was brisk and talkative, I said to Wemmick that I hardly knew what to make of Mr. Jaggers’s manner.",
+    "You were a gentlemanly Cove, though” (Mr. Wemmick was again apostrophising), “and you said you could write Greek."
+   ],
+   "mentions": [
+    "Herbert Pocket",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Wemmick",
+    "Pip"
    ]
   },
   {
@@ -451,6 +776,42 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2935,
+   "passages": [
+    "He came of rich people down in Somersetshire, who had nursed this combination of qualities until they made the discovery that it was just of age and a blockhead.",
+    "Although I was not in the habit of counting Drummle as one of my intimate associates, I answered, “Yes.”",
+    "“Getting near gun-fire,” said Wemmick then, as he laid down his pipe; “it’s the Aged’s treat.”"
+   ],
+   "mentions": [
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Wemmick",
+    "Mrs. Camilla",
+    "Mrs. Pocket",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2839,
+   "passages": [
+    "He immediately began to talk to Drummle: not at all deterred by his replying in his heavy reticent way, but apparently led on by it to screw discourse out of him.",
+    "When she held her hands out she took her eyes from Mr. Jaggers, and turned them watchfully on every one of the rest of us in succession.",
+    "Hereupon Startop took him in hand, though with a much better grace than I had shown, and exhorted him to be a little more agreeable."
+   ],
+   "mentions": [
+    "Herbert Pocket",
+    "Mr. Drummle",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Wemmick",
+    "Mrs. Pocket",
+    "Pip"
    ]
   },
   {
@@ -464,6 +825,42 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2993,
+   "passages": [
+    "Let me confess exactly with what feelings I looked forward to Joe’s coming.",
+    "“Do you take tea, or coffee, Mr. Gargery?” asked Herbert, who always presided of a morning.",
+    "“Next day, sir,” said Joe, looking at me as if I were a long way off, “having cleaned myself, I go and I see Miss A.”"
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Gargery",
+    "Mr. Wopsle",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2426,
+   "passages": [
+    "On the other hand, Trabb’s boy might worm himself into his intimacy and tell him things; or, reckless and desperate wretch as I knew he could be, might hoot him in the High Street.",
+    "There stood the man whom I had seen on the settle at the Three Jolly Bargemen on a Saturday night, and who had brought me down with his invisible gun!",
+    "The coffee-room at the Blue Boar was empty, and I had not only ordered my dinner there, but had sat down to it, before the waiter knew me."
+   ],
+   "mentions": [
+    "Avenger",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Pocket",
+    "Mr. Pumblechook",
+    "Mr. Trabb",
+    "Pip"
    ]
   },
   {
@@ -477,6 +874,48 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4893,
+   "passages": [
+    "The unqualified truth is, that when I loved Estella with the love of a man, I loved her simply because I found her irresistible.",
+    "“Since your change of fortune and prospects, you have changed your companions,” said Estella.",
+    "The time so melted away, that our early dinner-hour drew close at hand, and Estella left us to prepare herself."
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Matthew",
+    "Miss Estella",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Orlick",
+    "Mr. Pocket",
+    "Pip",
+    "Sarah Pocket"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 3308,
+   "passages": [
+    "The coach, with Mr. Jaggers inside, came up in due time, and I took my box-seat again, and arrived in London safe,—but not sound, for my heart was gone.",
+    "Didn’t you tell me that your guardian, Mr. Jaggers, told you in the beginning, that you were not endowed with expectations only?",
+    "“I know it, Herbert,” said I, with my head still turned away, “but I can’t help it.”"
+   ],
+   "mentions": [
+    "Avenger",
+    "Estella",
+    "Handel",
+    "Herbert Pocket",
+    "Jane",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Orlick",
+    "Mr. Trabb",
+    "Mr. Wopsle",
+    "Pip"
    ]
   },
   {
@@ -490,6 +929,19 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2130,
+   "passages": [
+    "It was this, I conceive, which led to the Shade’s being advised by the gallery to “turn over!”—a recommendation which it took extremely ill.",
+    "When the tragedy was over, and he had been called for and hooted, I said to Herbert, “Let us go at once, or perhaps we shall meet him.”",
+    "“How did you like my reading of the character, gentlemen?” said Mr. Waldengarver, almost, if not quite, with patronage."
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Wopsle",
+    "Pip"
    ]
   },
   {
@@ -505,6 +957,107 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2213,
+   "passages": [
+    "It struck me that Wemmick walked among the prisoners much as a gardener might walk among his plants.",
+    "“I am glad to have the chance of bidding you good-bye, Mr. Wemmick,” said the man, stretching out his hand between two bars.",
+    "“Is this young gentleman one of the ’prentices or articled ones of your office?” asked the turnkey, with a grin at Mr. Wemmick’s humour."
+   ],
+   "mentions": [
+    "Estella",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Wemmick",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2693,
+   "passages": [
+    "Her manner was more winning than she had cared to let it be to me before, and I thought I saw Miss Havisham’s influence in the change.",
+    "“Now,” said Estella, gliding away the instant I touched her cheek, “you are to take care that I have some tea, and you are to take me to Richmond.”",
+    "But happening to look up at Mrs. Pocket as she sat reading her book of dignities after prescribing Bed as a sovereign remedy for baby, I thought—Well—No, I wouldn’t."
+   ],
+   "mentions": [
+    "Estella",
+    "Flopson",
+    "Jane",
+    "Matthew",
+    "Millers",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Matthew Pocket",
+    "Mr. Pocket",
+    "Mrs. Pocket",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2312,
+   "passages": [
+    "But here I anticipate a little, for I was not a Finch, and could not be, according to the sacred laws of the society, until I came of age.",
+    "Every morning, with an air ever new, Herbert went into the City to look about him.",
+    "Then I did the same for Herbert (who modestly said he had not my administrative genius), and felt that I had brought his affairs into a focus for him."
+   ],
+   "mentions": [
+    "Avenger",
+    "Biddy",
+    "Estella",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Pocket",
+    "Mr. Trabb",
+    "Mrs. Pocket",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 3064,
+   "passages": [
+    "But they returned with a gentle tone upon them that softened even the edge of Tickler.",
+    "When the shadows of evening were closing in, I took an opportunity of getting into the garden with Biddy for a little talk.",
+    "“O dear me!” said I, as if I found myself compelled to give up Biddy in despair."
+   ],
+   "mentions": [
+    "Biddy",
+    "Georgiana",
+    "Mr. Gargery",
+    "Mr. Hubble",
+    "Mr. Orlick",
+    "Mr. Trabb",
+    "Mrs. Hubble",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2515,
+   "passages": [
+    "This reply seemed agreeable to Mr. Jaggers, who said, “I thought so!” and blew his nose with an air of satisfaction.",
+    "“Is it likely,” I said, after hesitating, “that my patron, the fountain-head you have spoken of, Mr. Jaggers, will soon—” there I delicately stopped.",
+    "“Ah!” said I, pressing him, for I thought I saw him near a loophole here; “but would that be your opinion at Walworth?”"
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Pip"
    ]
   },
   {
@@ -525,6 +1078,21 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2820,
+   "passages": [
+    "“Which makes it more surprising in my son,” said the old man, “for he was not brought up to the Law, but to the Wine-Coopering.”",
+    "After a little further conversation to the same effect, we returned into the Castle where we found Miss Skiffins preparing tea.",
+    "After an interval of suspense on my part that was quite enthralling and almost painful, I saw his hand appear on the other side of Miss Skiffins."
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Mr. Wopsle",
+    "Pip"
    ]
   },
   {
@@ -552,6 +1120,41 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 4847,
+   "passages": [
+    "“Pip, Pip,” she said one evening, coming to such a check, when we sat apart at a darkening window of the house in Richmond; “will you never take warning?”",
+    "Miss Havisham, with her head in her hands, sat making a low moaning, and swaying herself on her chair, but gave no answer.",
+    "“Of Richmond, gentlemen,” said Drummle, putting me out of the question, “and a peerless beauty.”"
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Drummle",
+    "Mr. Jaggers",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 4852,
+   "passages": [
+    "We had left Barnard’s Inn more than a year, and lived in the Temple.",
+    "Why, I wrote from Portsmouth to a person in London, for particulars of your address.",
+    "All on you owns stock and land; which on you owns a brought-up London gentleman?"
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Pocket",
+    "Mr. Wemmick",
+    "Pip"
    ]
   },
   {
@@ -572,6 +1175,37 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 5193,
+   "passages": [
+    "“When you came into the Temple last night—” said I, pausing to wonder whether that could really have been last night, which seemed so long ago.",
+    "“You take it smoothly now,” said I, “but you were very serious last night, when you swore it was Death.”",
+    "“As you say, Pip,” returned Mr. Jaggers, turning his eyes upon me coolly, and taking a bite at his forefinger, “I am not at all responsible for that.”"
+   ],
+   "mentions": [
+    "Avenger",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 2157,
+   "passages": [
+    "Enough, that I saw my own feelings reflected in Herbert’s face, and not least among them, my repugnance towards the man who had done so much for me.",
+    "“What,” said I to Herbert, when he was safe in another chair,—“what is to be done?”",
+    "“There, again!” said I, stopping before Herbert, with my open hands held out, as if they contained the desperation of the case."
+   ],
+   "mentions": [
+    "Handel",
+    "Herbert Pocket",
+    "Pip"
    ]
   },
   {
@@ -592,6 +1226,37 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2976,
+   "passages": [
+    "That’s my life pretty much, down to such times as I got shipped off, arter Pip stood my friend.",
+    "‘Go up alonger this drivelling sick man,’ he says to his wife, ‘and Magwitch, lend her a hand, will you?",
+    "And when I says to Compeyson, ‘Once out of this court, I’ll smash that face of yourn!’ ain’t it Compeyson as prays the Judge to be protected, and gets two turnkeys stood betwixt us?"
+   ],
+   "mentions": [
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 1944,
+   "passages": [
+    "But, I said to Herbert that, before I could go abroad, I must see both Estella and Miss Havisham.",
+    "“You have just come down?” said Mr. Drummle, edging me a little away with his shoulder.",
+    "Mr. Drummle looked at me, and then at my boots, and then said, “Oh!” and laughed."
+   ],
+   "mentions": [
+    "Compeyson",
+    "Estella",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Drummle",
+    "Mr. Orlick",
+    "Mrs. Brandley"
    ]
   },
   {
@@ -612,6 +1277,45 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2884,
+   "passages": [
+    "“Miss Havisham,” said I, “I went to Richmond yesterday, to speak to Estella; and finding that some wind had blown her here, I followed.”",
+    "“Is it not true,” said I, “that Bentley Drummle is in town here, and pursuing you?”",
+    "When I raised my face again, there was such a ghastly look upon Miss Havisham’s, that it impressed me, even in my passionate hurry and grief."
+   ],
+   "mentions": [
+    "Estella",
+    "Georgiana",
+    "Herbert Pocket",
+    "Matthew",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Matthew Pocket",
+    "Mr. Wemmick",
+    "Pip",
+    "Sarah Pocket"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2943,
+   "passages": [
+    "When I had got into bed, and lay there footsore, weary, and wretched, I found that I could no more close my own eyes than I could close the eyes of this foolish Argus.",
+    "From which,” said Wemmick, “conjectures had been raised and theories formed.",
+    "Without going near it yourself, you could always hear of the safety of Tom, Jack, or Richard, through Mr. Herbert."
+   ],
+   "mentions": [
+    "Aged",
+    "Captain Tom",
+    "Compeyson",
+    "Estella",
+    "Herbert Pocket",
+    "Miss Skiffins",
+    "Mr. Wemmick",
+    "Pip"
    ]
   },
   {
@@ -667,6 +1371,39 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 2953,
+   "passages": [
+    "It was called Mill Pond Bank, Chinks’s Basin; and I had no other guide to Chinks’s Basin than the Old Green Copper Rope-walk.",
+    "In his two cabin rooms at the top of the house, which were fresh and airy, and in which Mr. Barley was less audible than below, I found Provis comfortably settled.",
+    "When we got to the foot of the stairs, I asked Herbert whether he had preserved the name of Provis."
+   ],
+   "mentions": [
+    "Compeyson",
+    "Estella",
+    "Handel",
+    "Herbert Pocket",
+    "Mr. Wemmick"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 2553,
+   "passages": [
+    "One afternoon, late in the month of February, I came ashore at the wharf at dusk.",
+    "He had been ominously heard of, through the play-bills, as a faithful Black, in connection with a little girl of noble birth, and a monkey.",
+    "It was between twelve and one o’clock when I reached the Temple, and the gates were shut."
+   ],
+   "mentions": [
+    "Compeyson",
+    "Estella",
+    "Herbert Pocket",
+    "Lord Mayor",
+    "Mr. Wemmick",
+    "Mr. Wopsle",
+    "Pip"
    ]
   },
   {
@@ -680,6 +1417,81 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 2692,
+   "passages": [
+    "We went to Gerrard Street, all three together, in a hackney-coach: And, as soon as we got there, dinner was served.",
+    "“Either beats or cringes,” said Wemmick, not at all addressing himself to me.",
+    "“Wemmick,” said I, “do you remember telling me, before I first went to Mr. Jaggers’s private house, to notice that housekeeper?”"
+   ],
+   "mentions": [
+    "Aged",
+    "Estella",
+    "Miss Havisham",
+    "Miss Skiffins",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 3603,
+   "passages": [
+    "But I alighted at the Halfway House, and breakfasted there, and walked the rest of the distance; for I sought to get into the town quietly by the unfrequented ways, and to leave it in the same manner.",
+    "With that, Miss Havisham looked distractedly at me for a while, and then burst out again, What had she done!",
+    "Miss Havisham’s family I took upon myself; intending to communicate with Mr. Matthew Pocket only, and leave him to do as he liked about informing the rest."
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Matthew",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Matthew Pocket",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 1501,
+   "passages": [
+    "When Herbert had been down to Hammersmith and seen his father, he came back to me at our chambers, and devoted the day to attending on me.",
+    "But then, as Herbert changed the bandages, more by the light of the fire than by the outer light, he went back to it spontaneously.",
+    "“Why, of course, my dear boy,” returned Herbert, in a tone of surprise, and again bending forward to get a nearer look at me."
+   ],
+   "mentions": [
+    "Clara",
+    "Compeyson",
+    "Estella",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Jaggers"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [],
+   "words": 2973,
+   "passages": [
+    "There were periodical occasions when Mr. Jaggers and Wemmick went over the office accounts, and checked off the vouchers, and put all things straight.",
+    "“Did she?” said Mr. Jaggers, bending forward to look at his boots and then straightening himself.",
+    "“Now, Wemmick,” said the latter then, resuming his usual manner, “what item was it you were at when Mr. Pip came in?”"
+   ],
+   "mentions": [
+    "Estella",
+    "Herbert Pocket",
+    "Mike",
+    "Miss Havisham",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Pip"
    ]
   },
   {
@@ -693,6 +1505,21 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 2024,
+   "passages": [
+    "Early in the week, or say Wednesday, you might do what you know of, if you felt disposed to try it.",
+    "That, coming on Wemmick’s letter and the morning’s busy preparation, turned the scale.",
+    "While it was preparing, I went to Satis House and inquired for Miss Havisham; she was still very ill, though considered something better."
+   ],
+   "mentions": [
+    "Biddy",
+    "Clara",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Miss Skiffins",
+    "Mr. Pumblechook",
+    "Mr. Wemmick"
    ]
   },
   {
@@ -706,6 +1533,23 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 5189,
+   "passages": [
+    "My back was turned towards the distant Hulks as I walked on, and, though I could see the old lights away on the spits of sand, I saw them over my shoulder.",
+    "Mill Pond Bank, and Chinks’s Basin, and the Old Green Copper Rope-walk, all so clear and plain!",
+    "“I think he’s all right!” said Trabb’s boy, in a sober voice; “but ain’t he just pale though!”"
+   ],
+   "mentions": [
+    "Biddy",
+    "Clara",
+    "Compeyson",
+    "Estella",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Havisham",
+    "Mr. Orlick",
+    "Mr. Trabb"
    ]
   },
   {
@@ -726,6 +1570,18 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 5702,
+   "passages": [
+    "We loitered down to the Temple stairs, and stood loitering there, as if we were not quite decided to go upon the water at all.",
+    "“They must ha’ thought better on’t for some reason or another,” said the Jack, “and gone down.”",
+    "As they were coming on at full speed, we got the two bags ready, and took that opportunity of saying good-bye to Herbert and Startop."
+   ],
+   "mentions": [
+    "Compeyson",
+    "Herbert Pocket",
+    "Mr. Wemmick",
+    "Startop"
    ]
   },
   {
@@ -739,6 +1595,38 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 2840,
+   "passages": [
+    "Both these heads of information were in a list that Magwitch, while in prison, gave to Mr. Jaggers, of the possessions he supposed I should inherit.",
+    "“But if you thought, Herbert, that you could, without doing any injury to your business, leave the question open for a little while—”",
+    "We went in, Wemmick leaving his fishing-rod in the porch, and looked all round."
+   ],
+   "mentions": [
+    "Aged",
+    "Clara",
+    "Compeyson",
+    "Handel",
+    "Herbert Pocket",
+    "Miss Skiffins",
+    "Mr. Jaggers",
+    "Mr. Wemmick",
+    "Mrs. Whimple",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 2182,
+   "passages": [
+    "When the Sessions came round, Mr. Jaggers caused an application to be made for the postponement of his trial until the following Sessions.",
+    "But nothing could unsay the fact that he had returned, and was there in presence of the Judge and Jury.",
+    "The number of the days had risen to ten, when I saw a greater change in him than I had seen yet."
+   ],
+   "mentions": [
+    "Mr. Jaggers"
    ]
   },
   {
@@ -752,6 +1640,26 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 4878,
+   "passages": [
+    "For Joe had actually laid his head down on the pillow at my side, and put his arm round my neck, in his joy that I knew him.",
+    "But she had wrote out a little coddleshell in her own hand a day or two afore the accident, leaving a cool four thousand to Mr. Matthew Pocket.",
+    "Both of which,” said Joe, quite charmed with his logical arrangement, “being done, now this to you a true friend, say."
+   ],
+   "mentions": [
+    "Biddy",
+    "Estella",
+    "Georgiana",
+    "Herbert Pocket",
+    "Matthew",
+    "Miss Estella",
+    "Miss Georgiana",
+    "Miss Havisham",
+    "Mr. Matthew Pocket",
+    "Mr. Orlick",
+    "Pip",
+    "Sarah Pocket"
    ]
   },
   {
@@ -765,6 +1673,39 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 3071,
+   "passages": [
+    "When I got back to my breakfast in the Boar’s coffee-room, I found Mr. Pumblechook conversing with the landlord.",
+    "The schoolhouse where Biddy was mistress I had never seen; but, the little roundabout lane by which I entered the village, for quietness’ sake, took me past it.",
+    "At first Biddy gave a cry, as if she thought it was my apparition, but in another moment she was in my embrace."
+   ],
+   "mentions": [
+    "Biddy",
+    "Clara",
+    "Georgiana",
+    "Herbert Pocket",
+    "Mr. Pumblechook",
+    "Pip"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 1458,
+   "passages": [
+    "The early dinner hour at Joe’s, left me abundance of time, without hurrying my talk with Biddy, to walk over to the old spot before dark.",
+    "The moon began to rise, and I thought of the placid look at the white ceiling, which had passed away.",
+    "“I have often thought of you,” said Estella."
+   ],
+   "mentions": [
+    "Biddy",
+    "Clara",
+    "Estella",
+    "Georgiana",
+    "Herbert Pocket",
+    "Pip"
    ]
   }
  ]

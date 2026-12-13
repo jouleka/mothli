@@ -1,7 +1,7 @@
 {
  "slug": "off-on-a-comet-a-journey-through-planetary-space",
  "rank": 246,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1353,
  "title": "Off on a Comet! a Journey Through Planetary Space",
  "author": "Jules Verne",
@@ -61,6 +61,12 @@
      "from": 1,
      "from_label": "Book I, Chapter I"
     }
+   ],
+   "words": 1535,
+   "passages": [
+    "“I am quite content,” answered Servadac, with a smile; and with another low bow they parted.",
+    "The scene, as here depicted, took place upon the extremity of a little cape on the Algerian coast, between Mostaganem and Tenes, about two miles from the mouth of the Shelif.",
+    "“No, captain,” answered the man promptly: “I have never made any verses, but I have seen them made fast enough at a booth during the fete of Montmartre.”"
    ]
   },
   {
@@ -74,6 +80,16 @@
      "from": 2,
      "from_label": "Book I, Chapter II"
     }
+   ],
+   "words": 1484,
+   "passages": [
+    "Hector Servadac was thirty years of age, an orphan without lineage and almost without means.",
+    "It was on one of these occasions that he had first met Madame de L——, the lady to whom he was desirous of dedicating the rondo, the first four lines of which had just seen the light.",
+    "His name might seem to imply that he was a native of Algeria; but such was by no means the case."
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac"
    ]
   },
   {
@@ -87,6 +103,70 @@
      "from": 2,
      "from_label": "Book I, Chapter II"
     }
+   ],
+   "words": 913,
+   "passages": [
+    "Captain Servadac turned out into the open air to smoke his pipe upon the edge of the cliff.",
+    "But, by all the powers! it shan’t be said that a French officer cannot cope with a piece of poetry.",
+    "“Well, to be sure, he is at his everlasting verses again!” said Ben Zoof to himself, as he roused himself in his corner."
+   ],
+   "mentions": [
+    "Hector Servadac"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Book I, Chapter IV",
+   "people": [],
+   "words": 245,
+   "passages": [
+    "Whence came it that the Mediterranean, one instant emptied of its waters, was the next flooded with a foaming surge?"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Book I, Chapter V",
+   "people": [],
+   "words": 3128,
+   "passages": [
+    "“It must be eight o’clock, at least,” said Ben Zoof, looking at the sun, which was a considerable height above the horizon.",
+    "“What do you mean?” asked Servadac, looking at his watch, which he had set as nearly as possible by the sun before leaving the gourbi; “it is not nine o’clock yet.”",
+    "“We will make our way to the river, and get over into Mostaganem,” said the captain."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Book I, Chapter VI",
+   "people": [],
+   "words": 2610,
+   "passages": [
+    "Hector Servadac was not the man to remain long unnerved by any untoward event.",
+    "On consulting his watch, Servadac found that night had lasted precisely six hours.",
+    "“I had quite reckoned upon a supper and a bed at Orleansville to-night,” said Servadac, as, full of despondency, he surveyed the waste of water."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Hector Servadac"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Book I, Chapter VII",
+   "people": [],
+   "words": 2612,
+   "passages": [
+    "“Take my advice, Ben Zoof,” he said; “leave your eggs in the saucepan a good quarter of an hour.”",
+    "“But do you suppose that any of our friends are still alive?” asked Ben Zoof.",
+    "By a natural impulse, Servadac’s first thought was to observe the position of the pole-star."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Hector Servadac"
    ]
   },
   {
@@ -107,6 +187,33 @@
      "from": 8,
      "from_label": "Book I, Chapter VIII"
     }
+   ],
+   "words": 2425,
+   "passages": [
+    "In spite, however, of the profuse perspirations from which he suffered, Ben Zoof, constant to his principles, expressed no surprise at the unwonted heat.",
+    "“And a very safe distance, too,” said Ben Zoof, when his master told him the conclusion at which he had arrived.",
+    "Ben Zoof gave a sigh of relief when the captain communicated the glad intelligence."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Hector Servadac"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Book I, Chapter IX",
+   "people": [],
+   "words": 1939,
+   "passages": [
+    "Servadac took it for granted that the Dobryna was endeavoring to put in.",
+    "“Are you certain that this is the Mediterranean?” asked the count significantly, and added, “I have discovered no sign of land.”",
+    "“A tour round the Mediterranean will suffice for the present, I think,” said the captain, smiling."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Venus"
    ]
   },
   {
@@ -129,6 +236,51 @@
      "from": 10,
      "from_label": "Book I, Chapter X"
     }
+   ],
+   "words": 1969,
+   "passages": [
+    "He had an excellent crew, consisting of Tiglew the engineer, four sailors named Niegoch, Tolstoy, Etkef, and Panofka, and Mochel the cook.",
+    "“No doubt about that,” said Servadac; “and I suppose that, having crossed the orbit of Venus, we have a good chance of running into the orbit of Mercury.”",
+    "Astounding as it seemed, what alternative was left but to suppose that the Algerian capital had been completely leveled by the flood?"
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Book I, Chapter XI",
+   "people": [],
+   "words": 1991,
+   "passages": [
+    "Not a vestige of it all remained; from Cape Matafuz to Tunis it had all gone, as though it had never been.",
+    "“Whatever it is, in another hour we shall know all about it,” said Servadac.",
+    "Nevertheless, it was undeniable that there was a stone building situated on the top of the rock, and that this building had much the character of an Arabian mosque."
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Book I, Chapter XII",
+   "people": [],
+   "words": 2562,
+   "passages": [
+    "“How strange,” exclaimed Hector Servadac, “that after sailing all this time over sea where we expected to find land, we have at last come upon land where we thought to find sea!”",
+    "But after sailing two hundred and forty miles, the progress of the Dobryna was suddenly arrested.",
+    "“All over with us, sir!” said Procope to the count."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Venus"
    ]
   },
   {
@@ -165,6 +317,48 @@
      "from": 13,
      "from_label": "Book I, Chapter XIII"
     }
+   ],
+   "words": 2622,
+   "passages": [
+    "“Then I take your bishop, major,” said Colonel Murphy, as he made a move that he had taken since the previous evening to consider.",
+    "“And now, corporal, what is your business with me?” asked Major Oliphant.",
+    "“I knew our country would not forsake us; it is an English ship, no doubt.”"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Book I, Chapter XIV",
+   "people": [],
+   "words": 2399,
+   "passages": [
+    "Colonel Heneage Finch Murphy and Major Sir John Temple Oliphant stood, grave and prim, formally awaiting the arrival of their visitors.",
+    "Proof against all interruption, Count Timascheff, as if he had not heard it, went on without pausing.",
+    "“Whether England is still in existence or not, I suppose,” said Servadac, in a tone of irony."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Colonel Murphy",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Major Oliphant",
+    "Pim",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Book I, Chapter XV",
+   "people": [],
+   "words": 2865,
+   "passages": [
+    "Why, Gibraltar had been reached as if it had been just at Corfu, and some three hundred and thirty degrees of the earth’s circuit had vanished utterly.",
+    "Here the sea made a decided indentation on the coast; it ran up in an acute-angled triangle till its apex coincided with the very spot upon which Madrid had stood.",
+    "“What can be the meaning of all that cluster of interrogations after Gallia?” asked Servadac."
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope"
    ]
   },
   {
@@ -178,6 +372,34 @@
      "from": 16,
      "from_label": "Book I, Chapter XVI"
     }
+   ],
+   "words": 1956,
+   "passages": [
+    "By Heaven, I adjure you, let us disembark, and mount the summit and explore!",
+    "“Here is a trace of fresh water, the first that Gallia has exhibited,” said the count to his companions, as they toiled up the precipitous path.",
+    "Count Timascheff laid his hand kindly on the captain’s shoulder, and said, “My friend, do you not remember the motto of the old Hope family?”"
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Book I, Chapter XVII",
+   "people": [],
+   "words": 3094,
+   "passages": [
+    "“Come,” said Servadac; “let us see where it will lead us; it is more than probable it is not alone.”",
+    "The count knew that Madalena was close to Caprera, to the north of Sardinia, which had entirely disappeared in the disaster.",
+    "“As the writer adheres to the appellation of Gallia, do you not think,” asked the count, “that we might call these new waters the Gallian Sea?”"
+   ],
+   "mentions": [
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope"
    ]
   },
   {
@@ -198,6 +420,18 @@
      "from": 18,
      "from_label": "Book I, Chapter XVIII"
     }
+   ],
+   "words": 3405,
+   "passages": [
+    "“As far as I can tell you,” answered the captain, “they are all in Africa still; only Africa isn’t by any means where we expected to find it.”",
+    "“I confess,” said Lieutenant Procope, “we do not seem to have noticed that.”",
+    "When the Jew had retired, Count Timascheff asked, “But how in the world can you ever make those fellows pay anything?”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope"
    ]
   },
   {
@@ -221,6 +455,39 @@
      "from": 18,
      "from_label": "Book I, Chapter XVIII"
     }
+   ],
+   "words": 2475,
+   "passages": [
+    "They all received Captain Servadac, whom Ben Zoof introduced as the governor general, with due respect, and returned quickly to their separate tasks.",
+    "Leaving the children to entertain each other, Captain Servadac began his address.",
+    "“Silence, Mordecai, you fool!” shouted Ben Zoof, who was accustomed to call the Jew by any Hebrew name that came uppermost to his memory."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Nina",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Book I, Chapter XX",
+   "people": [],
+   "words": 2800,
+   "passages": [
+    "On the following day, without giving himself any further concern about the Jew’s incredulity, the captain gave orders for the Hansa to be shifted round to the harbor of the Shelif.",
+    "Scarcely a yard of ground was left unexplored, the horses clearing every obstacle as if they were, like Pegasus, furnished with wings.",
+    "“The volcano!” he cried; “may it not be the volcano that we saw, whilst we were on board the Dobryna? ”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Lieutenant Procope",
+    "Spaniards"
    ]
   },
   {
@@ -234,6 +501,41 @@
      "from": 18,
      "from_label": "Book I, Chapter XVIII"
     }
+   ],
+   "words": 2711,
+   "passages": [
+    "The Spaniards and the Russian sailors took up their sleeping-quarters in the adjacent galleries, and found the temperature quite comfortable.",
+    "“God of Israel!” he said in an undertone, “they have made no charge; the idiots have piloted me here for nothing.”",
+    "The health of the governor general was drunk, as well as the toast “Success to his council,” to which Ben Zoof was called upon to return thanks."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Lieutenant Procope",
+    "Negrete",
+    "Nina",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Book I, Chapter XXII",
+   "people": [],
+   "words": 2075,
+   "passages": [
+    "“Impossible!” said Lieutenant Procope; “the earth is millions and millions of leagues away, and it is not probable that the moon has ceased to revolve about her.”",
+    "Telescopes were brought, and it was very soon ascertained, beyond a question, that the new luminary was not the well-known Phoebe of terrestrial nights; it had no feature in common with the moon.",
+    "It had occurred to Servadac that if some communication could be opened with Gourbi Island, there would be a fine scope for hunting expeditions."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Nina",
+    "Spaniards"
    ]
   },
   {
@@ -247,6 +549,41 @@
      "from": 20,
      "from_label": "Book I, Chapter XX"
     }
+   ],
+   "words": 2106,
+   "passages": [
+    "With dogged obstinacy, Isaac Hakkabut refused to take any share either in the labors or the amusements of the colony.",
+    "At length, emboldened by hunger, several hundred birds ventured through the tunnel, and took up their quarters actually in Nina’s Hive.",
+    "“Tell me, Nina, what is this?” he asked as soon as the tumult had subsided."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Lieutenant Procope",
+    "Nina",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Book I, Chapter XXIV",
+   "people": [],
+   "words": 3039,
+   "passages": [
+    "“Why, on skates of course; no difficulty in that, I should imagine,” answered Servadac, and he appealed to the count for confirmation of his opinion.",
+    "“Are we not considerably to the west of Formentera?” asked Servadac, after examining the chart.",
+    "“Where have I seen this man?” thought Servadac to himself; “his face is strangely familiar to me.”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallian",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Nina",
+    "Spaniards"
    ]
   },
   {
@@ -269,6 +606,40 @@
      "from": 25,
      "from_label": "Book II, Chapter I"
     }
+   ],
+   "words": 2153,
+   "passages": [
+    "Two years after Servadac left the Lycee, Professor Rosette had thrown up all educational employment in order that he might devote himself entirely to the study of astronomy.",
+    "When next he opened his eyes, Captain Servadac happened to be bending down closely over him, examining his features with curious scrutiny.",
+    "“I wonder whether these calculations were made before or after the 1st of January; it makes all the difference,” said Lieutenant Procope."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallian",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Negrete",
+    "Observatory"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Book II, Chapter II",
+   "people": [],
+   "words": 1874,
+   "passages": [
+    "In a few moments Servadac approached, and the Jew began to overwhelm him with the most obsequious epithets.",
+    "Ben Zoof left to go into the kitchen, and Servadac approached the professor in order to assist him in rising to a sitting posture.",
+    "After a moment or two’s reflection, he turned to Servadac and asked him whether it was not the middle of April."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Nina",
+    "Spaniards"
    ]
   },
   {
@@ -289,6 +660,46 @@
      "from": 27,
      "from_label": "Book II, Chapter III"
     }
+   ],
+   "words": 3103,
+   "passages": [
+    "But for a considerable while, Servadac, the count, and the lieutenant remained silent and sunk in thought.",
+    "What retarded the work was the dense fog which, it has been already mentioned, at that time enveloped not only that part of Europe, but almost the entire world.",
+    "The professor looked angry, and Servadac having imposed silence upon his orderly, explained the worthy soldier’s sensitiveness on all that concerned Montmartre."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Professor Rosette",
+    "Spaniards",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Book II, Chapter IV",
+   "people": [],
+   "words": 3216,
+   "passages": [
+    "Food was both wholesome and abundant, and besides the furs brought from the Dobryna’s stores, fresh skins could very easily be procured and made up into wearing apparel.",
+    "“No doubt you are right, professor,” said Count Timascheff; “but do you not think that the use of a new calendar such as this would practically be very troublesome?”",
+    "Addressing the captain, he said, “Now, Servadac, take your paper and a pen, and find me the surface of Gallia.”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Professor Rosette"
    ]
   },
   {
@@ -309,6 +720,66 @@
      "from": 19,
      "from_label": "Book I, Chapter XIX"
     }
+   ],
+   "words": 2162,
+   "passages": [
+    "“No more have I,” said the boy, “I used to run along by the side of the diligences when I was in Spain.”",
+    "The audience looked at one another, and then at Ben Zoof, who was thoroughly acquainted with all their resources.",
+    "At the sound of his voice, the cabin door opened, and the Jew’s head and shoulders protruded onto the deck."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Negrete",
+    "Nina",
+    "Professor Rosette"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Book II, Chapter VI",
+   "people": [],
+   "words": 2079,
+   "passages": [
+    "“Hakkabut! do you take us for thieves?” asked Servadac, in tones of stern displeasure.",
+    "“The fellow knows how to make a good bargain,” said Servadac, as Isaac, after casting a distrustful look around, went out of the cabin.",
+    "And, turning to Rosette, the captain said, “If, sir, I understand right, you require some silver five-franc pieces for your operation?”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Professor Rosette"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Book II, Chapter VII",
+   "people": [],
+   "words": 1857,
+   "passages": [
+    "“Now, gentlemen,” said Professor Rosette, “we are in a position to complete our calculation; we can now arrive at Gallia’s attraction, density, and mass.”",
+    "“Our curiosity will be gratified,” said Servadac, “if you will enlighten our ignorance.”",
+    "“And what, I wonder, is the use of all these big figures?” said Ben Zoof to his master, when next day they were alone together."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Gallia",
+    "Hector Servadac",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Professor Rosette",
+    "Venus"
    ]
   },
   {
@@ -322,6 +793,42 @@
      "from": 7,
      "from_label": "Book I, Chapter VII"
     }
+   ],
+   "words": 2653,
+   "passages": [
+    "“I forget my astronomy, lieutenant,” said Servadac.",
+    "“I only hope that we are not destined to make a fifth hand,” answered Servadac.",
+    "“Ben Zoof,” said Servadac, his laughter exchanged for a look of stern displeasure, “touch that telescope, and you shall swing for it!”"
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Nina",
+    "Professor Rosette",
+    "Venus"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Book II, Chapter IX",
+   "people": [],
+   "words": 2032,
+   "passages": [
+    "The time came, however, when various circumstances prompted him to think he must renew his intercourse with the inhabitants of the Hive.",
+    "“Well?” said Servadac, waiting, but inclined to kick the old rascal out of his sight.",
+    "“Come, I say, old Jedediah, you are a long while making up what’s short,” said Ben Zoof, while the Jew was still stammering on."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Gallia",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Jupiter",
+    "Nina"
    ]
   },
   {
@@ -335,6 +842,71 @@
      "from": 34,
      "from_label": "Book II, Chapter X"
     }
+   ],
+   "words": 2110,
+   "passages": [
+    "Why should Gallia be exempt from the destiny that seemed to await every other heavenly body?",
+    "Although the light received from the sun is comparatively feeble, the nights upon Saturn must be splendid.",
+    "The stars, fixed and immovable in name, are all of them in motion, and Gallia might have followed them in their un-tracked way."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Gallia",
+    "Hector Servadac",
+    "Jew",
+    "Jupiter",
+    "Nina",
+    "Professor Rosette"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Book II, Chapter XI",
+   "people": [],
+   "words": 2394,
+   "passages": [
+    "Consequently, Servadac and the count took it for granted that Palmyrin Rosette declined their invitation.",
+    "Full of spirits, the party left the Hive, and chattering and singing as they went, made their way down to the frozen shore, where they fastened on their skates.",
+    "All at once, Ben Zoof uttered a startled cry, and pointed with bewildered excitement towards the mountain."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Negrete",
+    "Nina",
+    "Pablo",
+    "Professor Rosette",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Book II, Chapter XII",
+   "people": [],
+   "words": 2896,
+   "passages": [
+    "“If we fail in our object, and cannot get to the depths of the mountain, our little colony is doomed,” said Count Timascheff.",
+    "Restless and agitated, Professor Rosette, if he took any interest in these discussions, certainly took no share in them.",
+    "After all, they said, they should hardly be much worse off than thousands who annually winter in Arctic regions."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Pablo",
+    "Professor Rosette"
    ]
   },
   {
@@ -348,6 +920,48 @@
      "from": 13,
      "from_label": "Book I, Chapter XIII"
     }
+   ],
+   "words": 2576,
+   "passages": [
+    "Except the thirteen Englishmen who had been left at Gibraltar, every living creature had taken refuge in the dark abyss of the volcano’s crater.",
+    "“I will, as I promised, do all I can,” answered Servadac.",
+    "“I can’t believe that yonder little speck of light contains my mountain of Montmartre,” said Ben Zoof, one night, after he had been gazing long and steadily at the far-off world."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Colonel Murphy",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jupiter",
+    "Lieutenant Procope",
+    "Major Oliphant",
+    "Nina",
+    "Pablo",
+    "Professor Rosette",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Book II, Chapter XIV",
+   "people": [],
+   "words": 2542,
+   "passages": [
+    "“A wretched time we have had for the last seven months,” said the orderly one day to his master; “but what a comfort little Nina has been to us all!”",
+    "It was not long, however, before Hakkabut was to be called upon to apply his money to a purpose for which he had not reckoned.",
+    "“There is nothing else to weigh it with; you know that well enough, old Shechem,” said Ben Zoof."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallia",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina"
    ]
   },
   {
@@ -361,6 +975,75 @@
      "from": 13,
      "from_label": "Book I, Chapter XIII"
     }
+   ],
+   "words": 3122,
+   "passages": [
+    "It was about this time that the question began to be mooted whether it would not be right to reopen some communication with the Englishmen at Gibraltar.",
+    "“Yes, it is only too clear; they have already occupied it, and established their communications,” said Servadac.",
+    "It had become clear to his mind what had been the object of that secret visit to Ceuta which he had heard of as being made by the two English officers."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Colonel Murphy",
+    "Count Timascheff",
+    "Englishmen",
+    "Gallia",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jupiter",
+    "Major Oliphant",
+    "Negrete",
+    "Nina",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Book II, Chapter XVI",
+   "people": [],
+   "words": 3123,
+   "passages": [
+    "“One great use of learning,” said Count Timascheff with a smile, “is to make us know our own ignorance.”",
+    "“Regular mincemeat!” said Ben Zoof, whom no admonitions could quite reduce to silence.",
+    "Isaac Hakkabut and the professor were the only two members of the community who took no part in this somewhat tedious proceeding."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Englishmen",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Professor Rosette",
+    "Spaniards"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Book II, Chapter XVII",
+   "people": [],
+   "words": 2565,
+   "passages": [
+    "“I shouldn’t think it would be an easy matter to find saints enough for such a calendar as that!” said Ben Zoof.",
+    "Every one looked forward to spending New Year’s Day in another sphere altogether, and Ben Zoof had already promised Pablo and Nina all sorts of New Year’s gifts.",
+    "“It’s only my little bit of money, your Excellency; my modest little fortune—a mere bagatelle,” said the Jew."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Count Timascheff",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Jew",
+    "Lieutenant Procope",
+    "Nina",
+    "Pablo",
+    "Spaniards"
    ]
   },
   {
@@ -374,6 +1057,42 @@
      "from": 20,
      "from_label": "Book I, Chapter XX"
     }
+   ],
+   "words": 1624,
+   "passages": [
+    "Ceuta and Gibraltar, which might have been expected in the west, had utterly disappeared.",
+    "The only individual whose soul seemed unstirred by the approaching earth was Palmyrin Rosette.",
+    "The deviation, however, was not great; it did not justify any anticipation that Gallia would merely graze the earth, as it had done before; it left it certain that the two bodies would inevitably impinge."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Gallia",
+    "Gallian",
+    "Hector Servadac",
+    "Lieutenant Procope",
+    "Nina"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Book II, Chapter XIX",
+   "people": [],
+   "words": 1254,
+   "passages": [
+    "“No, indeed,” answered Ben Zoof, with a sigh; he was manifestly disappointed that his return to Mostaganem was not welcomed with a triumphal reception.",
+    "“You would never believe me, colonel,” answered Servadac, “if I were to tell you; so on that point I had better hold my tongue.”",
+    "But however great was the reserve which Captain Servadac might make on his part, nothing could induce Professor Rosette to conceal his experiences."
+   ],
+   "mentions": [
+    "Ben Zoof",
+    "Englishmen",
+    "Gallia",
+    "Hector Servadac",
+    "Isaac Hakkabut",
+    "Nina",
+    "Pablo",
+    "Professor Rosette",
+    "Spaniards"
    ]
   }
  ]

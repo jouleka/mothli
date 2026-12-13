@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-ferdinand-count-fathom",
  "rank": 26,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6761,
  "title": "The Adventures of Ferdinand Count Fathom — Complete",
  "author": "T. Smollett",
@@ -13,7 +13,7 @@
  ],
  "minutes": 663,
  "short": "The Adventures of Ferdinand Count Fathom",
- "chapters": 69,
+ "chapters": 67,
  "cover": true,
  "authors": [
   {
@@ -39,14 +39,31 @@
   {
    "chapter": 1,
    "label": "Chapter 1",
+   "people": [],
+   "words": 1497,
+   "passages": [
+    "This, however, is a requisite that, I am afraid, would be very rarely found among the number of those who exhibit their own portraits to the public.",
+    "He was heir to no visible patrimony, unless we reckon a robust constitution, a tolerable appearance, and an uncommon capacity, as the advantages of inheritance.",
+    "Must the public be again disgusted with the grovelling adventures of a waggon?"
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
    "people": [
     {
-     "name": "Count Fathom",
+     "name": "Ferdinand",
      "also": [],
-     "line": "…with which they are continually surrounded in the paths of life; while those who hesitate on the brink of iniquity may be terrified from plunging into that irremediable gulf, by surveying the deplorable fate of Ferdinand Count Fathom.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "It was by this communication that the English tongue became vernacular to young Ferdinand, who, without such opportunity, would have been a stranger to the language of his forefathers, in spite of all his mother’s loquacity and elocution…",
+     "from": 2,
+     "from_label": "Chapter 2"
     }
+   ],
+   "words": 991,
+   "passages": [
+    "Thus determined, ere he was yet twelve days old, she enclosed him in a canvas knapsack, which being adjusted to her neck, fell down upon her back, and balanced the cargo that rested on her bosom.",
+    "We therefore conclude that the use of this potation was more restrained, and that it was with simple element diluted into a composition adapted to his taste and years.",
+    "Meanwhile, Ferdinand improved apace in the accomplishments of infancy; his beauty was conspicuous, and his vigour so uncommon, that he was with justice likened unto Hercules in the cradle."
    ]
   },
   {
@@ -54,32 +71,94 @@
    "label": "Chapter 3",
    "people": [
     {
-     "name": "Ferdinand",
-     "also": [],
-     "line": "It was by this communication that the English tongue became vernacular to young Ferdinand, who, without such opportunity, would have been a stranger to the language of his forefathers, in spite of all his mother’s loquacity and elocution…",
-     "from": 3,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 4",
-   "people": [
-    {
      "name": "Count Melvil",
      "also": [],
      "line": "…distress, with regard to her temporal concerns, by leaving her unprotected in the midst of strangers, had not she been thus providentially supplied with an effectual patron in the colonel, who was known by the appellation of Count Melvil.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter 3"
     },
     {
      "name": "Prince Eugene",
      "also": [],
      "line": "…his family in person; and, before that occasion offered, two whole years elapsed, during which the illustrious Prince Eugene gained the celebrated battle of Belgrade, and afterwards made himself master of that important frontier.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter 3"
     }
+   ],
+   "words": 1143,
+   "passages": [
+    "His father-in-law was engaged, and his mother would not be idle on this occasion.",
+    "She was a perfect mistress of all the camp qualifications, and thought it a duty incumbent on her to contribute all that lay in her power towards distressing the enemy.",
+    "Perceiving him faint and exhausted with loss of blood, she raised up his head, and treated him with that cordial which was her constant companion."
+   ],
+   "mentions": [
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1832,
+   "passages": [
+    "The shades of death encompassed him, his life-blood issued at the wound, he fell prone upon the earth, he bit the dust, and having thrice invoked the name of Allah! straight expired.",
+    "The Imperialists, observing the confusion of the enemy, redoubled their fire; and, raising a dreadful shout, advanced in order to improve the advantage they had gained.",
+    "The conference reached the ears of Fathom, who was at the other end of the tent, and had perceived the eager looks with which they considered some parts of the furniture."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 2177,
+   "passages": [
+    "Nothing could have more seasonably happened to confirm the good opinion which the colonel entertained of Ferdinand’s principles.",
+    "Accordingly the young Count went to work, and performed the undertaking with great elegance and despatch.",
+    "The young Count subjected himself to such misinterpretation, among those who observed the increased warmth of civility and complaisance in his behaviour to Ferdinand."
+   ],
+   "mentions": [
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1511,
+   "passages": [
+    "He regaled her with all the entertaining stories he could learn or invent, particularly such as he thought would justify and recommend the levelling power of love, that knows no distinctions of fortune.",
+    "One day, while he accompanied Mademoiselle in her exercise of music, he pretended all of a sudden to be taken ill, and counterfeited a swoon in her apartment.",
+    "He was immediately visited by the old Count and his lady, who expressed the utmost concern at his distemper, ordered him to be carefully attended, and sent for a physician without loss of time."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Teresa",
+     "also": [],
+     "line": "…be impossible to execute his aims upon the Count’s daughter under the eye of Teresa, whose natural discernment would be whetted with jealousy, and who would watch his conduct, and thwart his progress with all the vigilance and spite of…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ],
+   "words": 1751,
+   "passages": [
+    "These circumstances being premised, the reader will not be surprised to find her smitten by those uncommon qualifications which we have celebrated in young Fathom.",
+    "Teresa, instead of disapproving, relished the plan in general, with demonstrations of singular satisfaction.",
+    "She foresaw, that, in case Ferdinand should obtain possession of the prize, he might, with great ease, deny their contract, and disavow her claim of participation."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
@@ -87,12 +166,22 @@
    "label": "Chapter 8",
    "people": [
     {
-     "name": "Teresa",
+     "name": "Mr. Fathom",
      "also": [],
-     "line": "…be impossible to execute his aims upon the Count’s daughter under the eye of Teresa, whose natural discernment would be whetted with jealousy, and who would watch his conduct, and thwart his progress with all the vigilance and spite of…",
+     "line": "His supposed enemy did not fail to make a report of her success, and to magnify every advantage they had gained; believing, in good earnest, that her lady’s warmth was the effect of a real passion for the fortunate Mr. Fathom.",
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1738,
+   "passages": [
+    "That young lady’s love for truth was offended at the calumnies that were vented against Ferdinand in his absence.",
+    "This presage, founded upon that principle of self-respect, without which no individual exists, may certainly be justified by manifold occurrences in life.",
+    "Meanwhile, Ferdinand seconded these endeavours with his whole industry and address."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Teresa"
    ]
   },
   {
@@ -100,25 +189,62 @@
    "label": "Chapter 9",
    "people": [
     {
-     "name": "Mr. Fathom",
+     "name": "Miss Melvil",
      "also": [],
-     "line": "His supposed enemy did not fail to make a report of her success, and to magnify every advantage they had gained; believing, in good earnest, that her lady’s warmth was the effect of a real passion for the fortunate Mr. Fathom.",
+     "line": "Miss Melvil reprimanded her sharply for her unmannerly zeal; and Ferdinand eyeing her with a look of disdain, “Madam,” said he, “I approve of your proposal; but, before I undergo such mortification, I would advise Mademoiselle to subject…",
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1335,
+   "passages": [
+    "Ferdinand had, in his heart, espoused the quarrel of his associate, and longed for an occasion to deliver her from the malicious observance of such an antagonist.",
+    "He traced her to her own apartment, whither she immediately retreated with great trepidation, and then communicated the discovery to Teresa, together with instructions how to behave in the sequel.",
+    "She said, it could not possibly be lost; entreated her to search her escritoir, while she herself ran about the room, prying into every corner, with all the symptoms of fear and distraction."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Mr. Fathom",
+    "Teresa"
    ]
   },
   {
    "chapter": 10,
    "label": "Chapter 10",
+   "people": [],
+   "words": 1356,
+   "passages": [
+    "Under this secure cover, Teresa levied contributions upon her mistress with great success.",
+    "She asked, if her daughter had reason to suspect any individual in the family, and if she was perfectly confident of her own woman’s integrity?",
+    "This last was the department of life for which he found himself best qualified by nature and inclination; and he accordingly resolved that his talent should not rust in his possession."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Miss Melvil",
+    "Teresa"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
    "people": [
     {
-     "name": "Miss Melvil",
+     "name": "Renaldo",
      "also": [],
-     "line": "Miss Melvil reprimanded her sharply for her unmannerly zeal; and Ferdinand eyeing her with a look of disdain, “Madam,” said he, “I approve of your proposal; but, before I undergo such mortification, I would advise Mademoiselle to subject…",
+     "line": "…could not fail of being advantageous to a youth of Ferdinand’s specious accomplishments; for he was considered as the young Count’s companion, admitted into his parties, and included in all the entertainments to which Renaldo was invited.",
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1183,
+   "passages": [
+    "Thus connected, they began to hunt in couples; and Fathom, in order to profit by the alliance with a good grace, contrived a small scheme that succeeded to his wish.",
+    "In the course of these operations, Fathom was a very useful correspondent.",
+    "He instructed the Tyrolese in the peculiarities of Renaldo’s disposition, and made him acquainted with the proper seasons for profiting by his dexterity."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand"
    ]
   },
   {
@@ -126,12 +252,21 @@
    "label": "Chapter 12",
    "people": [
     {
-     "name": "Renaldo",
+     "name": "Mademoiselle Wilhelmina",
      "also": [],
-     "line": "…could not fail of being advantageous to a youth of Ferdinand’s specious accomplishments; for he was considered as the young Count’s companion, admitted into his parties, and included in all the entertainments to which Renaldo was invited.",
-     "from": 11,
-     "from_label": "Chapter 11"
+     "line": "…degree of her lover; and in that belief resolved to play the same game with Mademoiselle Wilhelmina, whose complexion was very much akin to that of her stepmother; indeed they resembled each other too much to live upon any terms of…",
+     "from": 12,
+     "from_label": "Chapter 12"
     }
+   ],
+   "words": 1843,
+   "passages": [
+    "It was not long before Ferdinand had reason to congratulate himself on the footing he had gained in this society.",
+    "Ferdinand was not a man to let such a favourable conjuncture pass unregarded.",
+    "Grant me, kind Heaven, a more propitious boon; direct her genial regards to one whose love is without example, and whose constancy is unparalleled."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
@@ -139,52 +274,149 @@
    "label": "Chapter 13",
    "people": [
     {
-     "name": "Mademoiselle Wilhelmina",
+     "name": "Wilhelmina",
      "also": [],
-     "line": "…degree of her lover; and in that belief resolved to play the same game with Mademoiselle Wilhelmina, whose complexion was very much akin to that of her stepmother; indeed they resembled each other too much to live upon any terms of…",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "line": "…consoled our gallant for the mishap of which he complained, representing Wilhelmina (that was the daughter’s name) as a pert, illiterate, envious baggage, of whose disgust he ought to make no consideration; then she recounted many…",
+     "from": 12,
+     "from_label": "Chapter 12"
     }
+   ],
+   "words": 1788,
+   "passages": [
+    "Our adventurer, who overheard the conversation, was immediately seized with a palsy of fear.",
+    "Indeed, the reader may easily conceive his disorder, when he heard the key turning in the lock, and the German swearing that he would make him food for the beasts of the field and the fowls of the air.",
+    "Wilhelmina, lifting up her eyes, and seeing this sable apparition, which she mistook for Satan in propria persona, instantly screamed, and began to repeat her pater-noster with an audible voice."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
    "chapter": 14,
    "label": "Chapter 14",
-   "people": [
-    {
-     "name": "Wilhelmina",
-     "also": [],
-     "line": "…consoled our gallant for the mishap of which he complained, representing Wilhelmina (that was the daughter’s name) as a pert, illiterate, envious baggage, of whose disgust he ought to make no consideration; then she recounted many…",
-     "from": 13,
-     "from_label": "Chapter 13"
-    }
+   "people": [],
+   "words": 1300,
+   "passages": [
+    "Nor was his whole care and attention engrossed by the execution of this scheme upon the daughter.",
+    "The passions of the jeweller’s wife were in such a state of exaltation, as exempted our hero from the repulses and fatigue attending a long siege.",
+    "“That press,” said he, with great vociferation, “may, for aught I know, be the receptacle of some ruffian.”"
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Wilhelmina"
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 16",
+   "chapter": 15,
+   "label": "Chapter 15",
    "people": [
     {
      "name": "Tyrolese",
      "also": [],
      "line": "…having moralised upon the subject with great sagacity, and sharply inveighed against the Tyrolese, for the unfair advantage he had taken, retired to his closet, and wrote the following billet, which was immediately sent to his ally:—",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter 11"
     },
     {
      "name": "Count de Melvil",
      "also": [],
      "line": "…of all his ready money, and obtained from him an obligation for two hundred florins, which he could not possibly pay without having recourse to his relation the Count de Melvil, who would have just cause to be incensed at his extravagance.",
-     "from": 16,
-     "from_label": "Chapter 16"
+     "from": 15,
+     "from_label": "Chapter 15"
     },
     {
      "name": "Dulcinea",
      "also": [],
      "line": "…and was rewarded for his compliance with the most endearing caresses of his Dulcinea, who, amidst the tumults of her joy, ejaculated a thousand acknowledgments to Heaven for having blessed her with the affection of such a man, whose…",
-     "from": 16,
-     "from_label": "Chapter 16"
+     "from": 15,
+     "from_label": "Chapter 15"
     }
+   ],
+   "words": 2130,
+   "passages": [
+    "In other words, he used them as ministers and purveyors to his avarice and fraud.",
+    "Such a dreadful resolution could not fail to operate upon the tender passions of his Dulcinea; she was instantly seized with an agony of fear and distraction.",
+    "Upon whom can I more properly bestow it, than him who is already master of my heart!"
+   ],
+   "mentions": [
+    "Wilhelmina"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 2249,
+   "passages": [
+    "Accordingly, when the time of this festival revolved, he, as usual, ordered Wilhelmina to surrender it for the day.",
+    "While the husband exercised his reflection in this manner, his innocent mate did not allow the powers of her imagination to rest in idleness and sloth.",
+    "Her observations touching the loss of the chain were such as a suspicious woman, biassed by hatred and envy, would naturally make."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Dulcinea",
+    "Ferdinand",
+    "Wilhelmina"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 2701,
+   "passages": [
+    "That same dialogue in Wilhelmina’s apartment, far from allaying, rather inflamed her suspicion; because, in the like emergency, she herself had once profited by the same, or nearly the same contrivance.",
+    "The she-dragon employed by her mother, in obedience to the sign which was displayed from the window immediately put on her veil, and followed Wilhelmina at a distance, until she saw her fairly housed.",
+    "Nor was her surprise so much the effect of his dissimulation, as of his want of taste and discernment."
+   ],
+   "mentions": [
+    "Dulcinea",
+    "Ferdinand",
+    "Mr. Fathom",
+    "Wilhelmina"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1478,
+   "passages": [
+    "These two knights-errant renewed their former correspondence, and, as all soldiers are addicted to gaming, levied contributions upon all those officers who had money to lose, and temerity to play.",
+    "If the suspension of play was displeasing to our hero, the expectation of being besieged was by no means more agreeable.",
+    "He knew the excellence of the French engineers, the power of their artillery, and the perseverance of their general."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Count de Melvil",
+    "Ferdinand",
+    "Mr. Fathom",
+    "Renaldo",
+    "Teresa",
+    "Tyrolese"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Count Coigny",
+     "also": [],
+     "line": "…they found a serjeant’s party, from which, at their request, they were transmitted to the officer of the grand guard, and by him next morning introduced to Count Coigny, who very politely received them as volunteers in the army of France.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ],
+   "words": 1823,
+   "passages": [
+    "Nothing else of moment was transacted during that campaign; and in the winter our adventurer, with the young Count, and his friend…"
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand",
+    "Renaldo",
+    "Tyrolese"
    ]
   },
   {
@@ -192,25 +424,89 @@
    "label": "Chapter 20",
    "people": [
     {
-     "name": "Count Coigny",
+     "name": "Mademoiselle Melvil",
      "also": [],
-     "line": "…they found a serjeant’s party, from which, at their request, they were transmitted to the officer of the grand guard, and by him next morning introduced to Count Coigny, who very politely received them as volunteers in the army of France.",
+     "line": "…the repository, and, O reader! what were his reflections, when, in lieu of Mademoiselle Melvil’s ear-rings and necklace, the German’s golden chain, divers jewels of considerable value, the spoils of sundry dupes, and about two hundred…",
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 2043,
+   "passages": [
+    "It is not to be supposed our adventurer made this discovery without emotion.",
+    "Immediately after dinner, he availed himself of his knowledge, and, betaking himself to a remote part of the town, set out in a post-chaise for Luneville, while our hero was meditating his own escape.",
+    "Accordingly, the heavens contracted a more dreary aspect, the lightning began to gleam, and the thunder to roll, and the tempest, raising its voice to a tremendous roar, descended in a torrent of rain."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Tyrolese"
    ]
   },
   {
    "chapter": 21,
    "label": "Chapter 21",
+   "people": [],
+   "words": 1628,
+   "passages": [
+    "In the first transports of his dread, he ran to the window, with a view to escape by that outlet, and found his flight effectually obstructed by divers strong bars of iron.",
+    "They accordingly departed, after having laid strong injunctions upon the old woman to keep the door fast locked during their absence; and Ferdinand took his resolution without farther delay.",
+    "At last he found himself clear of the forest, and was blessed with the distant view of an inhabited place."
+   ],
+   "mentions": [
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
    "people": [
     {
-     "name": "Mademoiselle Melvil",
+     "name": "Count Fathom",
      "also": [],
-     "line": "…the repository, and, O reader! what were his reflections, when, in lieu of Mademoiselle Melvil’s ear-rings and necklace, the German’s golden chain, divers jewels of considerable value, the spoils of sundry dupes, and about two hundred…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "line": "He accordingly hired an occasional domestic, and under the denomination of Count Fathom, which he had retained since his elopement from Renaldo, repaired to dinner at an ordinary, to which he was directed as a reputable place, frequented…",
+     "from": 22,
+     "from_label": "Chapter 22"
     }
+   ],
+   "words": 1586,
+   "passages": [
+    "A French abbe, in a provincial dialect, complimented him upon his retaining that purity in pronunciation, which is not to be found in the speech of a Parisian.",
+    "The galleys of France abound with abbes; and many templars may be found in our American plantations; not to mention those who have made a public exit nearer home.",
+    "He listened to Ferdinand with uncommon regard; he was even heard to commend his remarks, and at length drank to their better acquaintance."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Renaldo"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…he conceived to be the best method of acquiring his good opinion; because the Englishman would naturally conclude he was a person who could have no sinister views upon his fortune, else he would have chosen quite a different manner of…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Westphalian",
+     "also": [],
+     "line": "…own qualifications, took his place at one of the three long tables, betwixt a Westphalian count and a Bolognian marquis, insinuated himself into the conversation with his usual address, and in less than half an hour, found means to…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ],
+   "words": 3203,
+   "passages": [
+    "When he was provided, the others began to pair themselves, and, unhappily, the German count chanced to pitch upon the same nymph who had captivated the desires of the British knight.",
+    "The German, enraged at this comparison, was quite abandoned by his patience and discretion.",
+    "Then they condoled him upon the evil plight of his nose, and seeing some marks upon his shirt, asked with seeming concern, if he had lost any blood in the fray?"
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Ferdinand"
    ]
   },
   {
@@ -218,33 +514,13 @@
    "label": "Chapter 24",
    "people": [
     {
-     "name": "Englishman",
-     "also": [],
-     "line": "…he conceived to be the best method of acquiring his good opinion; because the Englishman would naturally conclude he was a person who could have no sinister views upon his fortune, else he would have chosen quite a different manner of…",
-     "from": 23,
-     "from_label": "Chapter 23"
-    },
-    {
-     "name": "Westphalian",
-     "also": [],
-     "line": "…own qualifications, took his place at one of the three long tables, betwixt a Westphalian count and a Bolognian marquis, insinuated himself into the conversation with his usual address, and in less than half an hour, found means to…",
-     "from": 23,
-     "from_label": "Chapter 23"
-    }
-   ]
-  },
-  {
-   "chapter": 25,
-   "label": "Chapter 25",
-   "people": [
-    {
      "name": "Sir Stentor",
      "also": [
       "Sir Stentor Stile"
      ],
      "line": "Sir Stentor, who expected to meet with you in Paris?",
-     "from": 25,
-     "from_label": "Chapter 25"
+     "from": 24,
+     "from_label": "Chapter 24"
     },
     {
      "name": "Sir Giles Squirrel",
@@ -252,23 +528,102 @@
       "Sir Giles"
      ],
      "line": "Upon which, the other eyeing him very earnestly, “Odds heartlikins!” cried he, “my neighbour, Sir Giles Squirrel, as I am a living soul!",
-     "from": 25,
-     "from_label": "Chapter 25"
+     "from": 24,
+     "from_label": "Chapter 24"
     },
     {
      "name": "Briton",
      "also": [],
      "line": "…of threats, to consider Fathom as the object of his peculiar regard; to respect him as the son of the Count’s preserver, as a Briton, a stranger, and, above all, an helpless orphan, to whom the rights of hospitality were doubly due.",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter 5"
     },
     {
      "name": "Squire Snaffle",
      "also": [],
      "line": "…him to understand, that he had come to France, in consequence of a wager with Squire Snaffle, who had laid a thousand pounds, that he, Sir Stentor, would not travel to Paris by himself, and for a whole month appear every day at a certain…",
-     "from": 25,
-     "from_label": "Chapter 25"
+     "from": 24,
+     "from_label": "Chapter 24"
     }
+   ],
+   "words": 3037,
+   "passages": [
+    "This was no other than a person habited in the exact uniform of an English jockey.",
+    "Odds heart! a true-born Englishman needs not be ashamed to show his face, nor his backside neither, with the best Frenchman that ever trod the ground.",
+    "He was immediately carried to bed by the direction of Ferdinand, who now saw himself in a manner possessor of that mine to which he had made such eager and artful advances."
+   ],
+   "mentions": [
+    "Englishman",
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 1514,
+   "passages": [
+    "It was in one of those assemblies he had the pleasure of seeing his friend Sir Stentor, dressed in the most fashionable manner, and behaving with all the overstrained politesse of a native Frenchman.",
+    "He seemed to be about the age of fifty, wore the Persian habit, and there was a remarkable severity in his aspect and demeanour.",
+    "Having, therefore, secured the chamber door one night, while all the rest of the family were asleep, the unfortunate Ali disclosed himself in these words."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Sir Stentor"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Serafina",
+     "also": [],
+     "line": "Serafina, accomplished as she was, could not fail to make conquests among the Spanish cavaliers, who are famous for sensibility in love.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Antonia",
+     "also": [],
+     "line": "…was equally glorious and interesting; for my thoughts upon the road were engrossed by the hope of seeing Don Orgullo’s daughter and heiress Antonia, who was reported to be a young lady of great beauty, and the most amiable accomplishments.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Don Diego de Zelos",
+     "also": [],
+     "line": "…I recapitulate these particulars out of ostentation, does wrong to the unhappy Don Diego de Zelos, who, in having performed these little acts of gallantry, thinks he has done nothing, but simply approved himself worthy of being called a…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Don Gonzales",
+     "also": [],
+     "line": "Don Gonzales, who acted as brigadier in another wing, being informed of our fate, and dreading the disgrace of his corps, which had never turned back to the enemy, put spurs to his horse, and, riding across the field at full speed, rallied…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Don Manuel",
+     "also": [],
+     "line": "…conviction of her having hitherto been deaf to the voice of love; and this piece of information, together with my own sentiments in his favour, I communicated to Don Manuel, who heard these tidings with transports of gratitude and joy.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Estifania",
+     "also": [],
+     "line": "Meanwhile, I desire you will still add one obligation to the debt which I have already incurred, and carry this billet in person to my Estifania, who, from the news of this fatal overthrow must be in despair upon my account.”",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ],
+   "words": 7102,
+   "passages": [
+    "He then turned the conversation upon Antonia, and hinted his intention of giving her in marriage to a young cavalier, for whom he had a particular friendship.",
+    "She was the only pledge of our love, she was presumptive heiress to a large fortune, and likely to be the sole representative of two noble Castilian families.",
+    "Such an order, with a minute description of my person, was at the same time despatched to all the seaports and frontier places in Spain."
    ]
   },
   {
@@ -276,47 +631,32 @@
    "label": "Chapter 27",
    "people": [
     {
-     "name": "Serafina",
+     "name": "Don Diego",
      "also": [],
-     "line": "Serafina, accomplished as she was, could not fail to make conquests among the Spanish cavaliers, who are famous for sensibility in love.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "line": "Yes, Don Diego, your virtue hath triumphed over that enmity I bore your house, and I upbraid myself with the ungenerous treatment you have suffered under my command.",
+     "from": 26,
+     "from_label": "Chapter 26"
     },
     {
-     "name": "Antonia",
+     "name": "Kent",
      "also": [],
-     "line": "…was equally glorious and interesting; for my thoughts upon the road were engrossed by the hope of seeing Don Orgullo’s daughter and heiress Antonia, who was reported to be a young lady of great beauty, and the most amiable accomplishments.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Don Diego de Zelos",
-     "also": [],
-     "line": "…I recapitulate these particulars out of ostentation, does wrong to the unhappy Don Diego de Zelos, who, in having performed these little acts of gallantry, thinks he has done nothing, but simply approved himself worthy of being called a…",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Don Gonzales",
-     "also": [],
-     "line": "Don Gonzales, who acted as brigadier in another wing, being informed of our fate, and dreading the disgrace of his corps, which had never turned back to the enemy, put spurs to his horse, and, riding across the field at full speed, rallied…",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Don Manuel",
-     "also": [],
-     "line": "…conviction of her having hitherto been deaf to the voice of love; and this piece of information, together with my own sentiments in his favour, I communicated to Don Manuel, who heard these tidings with transports of gratitude and joy.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Estifania",
-     "also": [],
-     "line": "Meanwhile, I desire you will still add one obligation to the debt which I have already incurred, and carry this billet in person to my Estifania, who, from the news of this fatal overthrow must be in despair upon my account.”",
+     "line": "In a word, he viewed the wide-extended plains of Kent with a lover’s eye, and, his ambition becoming romantic, could not help fancying himself another conqueror of the isle.",
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 1511,
+   "passages": [
+    "When he beheld the white cliffs of Albion, his heart throbbed with all the joy of a beloved son, who, after a tedious and fatiguing voyage, reviews the chimneys of his father’s house.",
+    "In a word, he viewed the wide-extended plains of Kent with a lover’s eye, and, his ambition becoming romantic, could not help fancying himself another conqueror of the isle.",
+    "He had studied mankind with incredible diligence, and knew perfectly well how far he could depend on the passions and foibles of human nature."
+   ],
+   "mentions": [
+    "Antonia",
+    "Count Fathom",
+    "Don Diego de Zelos",
+    "Ferdinand",
+    "Serafina"
    ]
   },
   {
@@ -324,19 +664,32 @@
    "label": "Chapter 28",
    "people": [
     {
-     "name": "Don Diego",
+     "name": "Obadiah",
      "also": [],
-     "line": "Yes, Don Diego, your virtue hath triumphed over that enmity I bore your house, and I upbraid myself with the ungenerous treatment you have suffered under my command.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "line": "“Yes, verily,” replied Obadiah, who was a wag in his way, “but the swine’s fat will be all on one side.”—“So much the better for you,” cried mine hostess, “for that side is all your own.",
+     "from": 28,
+     "from_label": "Chapter 28"
     },
     {
-     "name": "Kent",
+     "name": "Mr. Goosecap",
      "also": [],
-     "line": "In a word, he viewed the wide-extended plains of Kent with a lover’s eye, and, his ambition becoming romantic, could not help fancying himself another conqueror of the isle.",
+     "line": "Marry come up, Mr. Goosecap, I have got children that are as good men as you, or any hypocritical trembler in England.”",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr. Yellowchaps",
+     "also": [],
+     "line": "“Flesh!” cried she, with all the ferocity of an enraged Thalestris; “none of your names, Mr. Yellowchaps.",
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 1335,
+   "passages": [
+    "The plump gentlewoman took umbrage at this last expression, which she considered as a double reproach, and repeated the words, “Children of vanity!” with an emphasis of resentment.",
+    "By this remonstrance he relieved Obadiah from the satire of this female orator, and brought the whole vengeance of her elocution upon his own head.",
+    "The quaker was a London merchant, who had been at Deal superintending the repairs of a ship which had suffered by a storm in the Downs."
    ]
   },
   {
@@ -344,26 +697,42 @@
    "label": "Chapter 29",
    "people": [
     {
-     "name": "Obadiah",
+     "name": "Maurice",
      "also": [],
-     "line": "“Yes, verily,” replied Obadiah, who was a wag in his way, “but the swine’s fat will be all on one side.”—“So much the better for you,” cried mine hostess, “for that side is all your own.",
+     "line": "This new domestic, whose name was Maurice, underwent, with great applause, the examination of our hero, who perceived in him a fund of sagacity and presence of mind, by which he was excellently qualified for being the valet of an…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Pretender",
+     "also": [],
+     "line": "…pride, and obstinacy of this country justice, approached his worship, and in a whisper which was overheard by all the company, assured him he had indubitable reason to believe the foreigner was no other than the Pretender’s eldest son.",
      "from": 29,
      "from_label": "Chapter 29"
     },
     {
-     "name": "Mr. Goosecap",
+     "name": "Chevalier",
      "also": [],
-     "line": "Marry come up, Mr. Goosecap, I have got children that are as good men as you, or any hypocritical trembler in England.”",
+     "line": "…his authority in sundry foreign lingos, which he apprehended was an additional proof of his being the Chevalier’s son, inasmuch as no person would take the pains to learn such a variety of gibberish, except with some sinister intent.",
      "from": 29,
      "from_label": "Chapter 29"
     },
     {
-     "name": "Mr. Yellowchaps",
+     "name": "King George",
      "also": [],
-     "line": "“Flesh!” cried she, with all the ferocity of an enraged Thalestris; “none of your names, Mr. Yellowchaps.",
+     "line": "The justice dropped his pipe, recoiled upon his chair, and, looking most ridiculously aghast, exclaimed, “Seize him, in the name of God and his Majesty King George!",
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 2676,
+   "passages": [
+    "At mention of this formidable name, every individual of the audience started, with signs of terror and amazement.",
+    "This request was interpreted by the accuser, who, at the same time, laid claim to the booty.",
+    "But this was not the only triumph our hero obtained over the wine merchant."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
@@ -371,46 +740,73 @@
    "label": "Chapter 30",
    "people": [
     {
-     "name": "Maurice",
+     "name": "Elenor",
      "also": [],
-     "line": "This new domestic, whose name was Maurice, underwent, with great applause, the examination of our hero, who perceived in him a fund of sagacity and presence of mind, by which he was excellently qualified for being the valet of an…",
-     "from": 28,
-     "from_label": "Chapter 28"
-    },
-    {
-     "name": "Pretender",
-     "also": [],
-     "line": "…pride, and obstinacy of this country justice, approached his worship, and in a whisper which was overheard by all the company, assured him he had indubitable reason to believe the foreigner was no other than the Pretender’s eldest son.",
-     "from": 30,
-     "from_label": "Chapter 30"
-    },
-    {
-     "name": "Chevalier",
-     "also": [],
-     "line": "…his authority in sundry foreign lingos, which he apprehended was an additional proof of his being the Chevalier’s son, inasmuch as no person would take the pains to learn such a variety of gibberish, except with some sinister intent.",
-     "from": 30,
-     "from_label": "Chapter 30"
-    },
-    {
-     "name": "King George",
-     "also": [],
-     "line": "The justice dropped his pipe, recoiled upon his chair, and, looking most ridiculously aghast, exclaimed, “Seize him, in the name of God and his Majesty King George!",
+     "line": "…he for the first time found himself alone with his Amanda, whose name was Elenor, their fellow-travellers being elsewhere employed about their own concerns; and, unwilling to lose the precious opportunity, he began to act the part of…",
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1610,
+   "passages": [
+    "Among those who felicitated Fathom upon the issue of this adventure, the young maiden seemed to express the most sensible pleasure at that event.",
+    "This is a season, which of all others is most propitious to the attempts of an artful lover; and justifies the metaphorical maxim of fishing in troubled waters.",
+    "She knew herself in a strange place, destitute of all resource but in his generosity."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Ferdinand",
+    "Maurice",
+    "Obadiah"
    ]
   },
   {
    "chapter": 31,
    "label": "Chapter 31",
+   "people": [],
+   "words": 2025,
+   "passages": [
+    "For my own part, as my judgment is ripened by experience, so are my sentiments changed since our last association.",
+    "There is a variety of shapes in which we the knights of industry make our appearance in London.",
+    "Not to mention those inferior projectors, who assume the characters of dancers, fencing-masters, and French ushers, or, by renouncing their religion, seek to obtain a provision for life."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Elenor",
+    "Englishman",
+    "Ferdinand",
+    "Mr. Fathom",
+    "Tyrolese"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
    "people": [
     {
-     "name": "Elenor",
+     "name": "Ratchcali",
      "also": [],
-     "line": "…he for the first time found himself alone with his Amanda, whose name was Elenor, their fellow-travellers being elsewhere employed about their own concerns; and, unwilling to lose the precious opportunity, he began to act the part of…",
+     "line": "The Tyrolese, whose name was Ratchcali, pleased with his reception, proposed they should adjourn to the next tavern, in which they had no sooner taken possession of an apartment, than he addressed himself to his old companion in these…",
      "from": 31,
      "from_label": "Chapter 31"
+    },
+    {
+     "name": "Sir Isaac Newton",
+     "also": [],
+     "line": "…to declare, in the midst of a mathematical assembly, that he intended to gratify the public with a full confutation of Sir Isaac Newton’s philosophy, to the nature of which he was as much a stranger as the most savage Hottentot in Africa.",
+     "from": 32,
+     "from_label": "Chapter 32"
     }
+   ],
+   "words": 2060,
+   "passages": [
+    "Among politicians, he settled the balance of power upon a certain footing, by dint of ingenious schemes, which he had contrived for the welfare of Europe.",
+    "In a word, he, with the assistance of Ratchcali, carried on a traffic, which yielded great profits, without subjecting the trader to the least loss or inconvenience.",
+    "By these means of introduction, the Tyrolese soon monopolised the custom of a great many noble families, upon which he levied large contributions, without incurring the least suspicion of deceit."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Tyrolese"
    ]
   },
   {
@@ -418,19 +814,24 @@
    "label": "Chapter 33",
    "people": [
     {
-     "name": "Ratchcali",
+     "name": "Swiss",
      "also": [],
-     "line": "The Tyrolese, whose name was Ratchcali, pleased with his reception, proposed they should adjourn to the next tavern, in which they had no sooner taken possession of an apartment, than he addressed himself to his old companion in these…",
-     "from": 32,
-     "from_label": "Chapter 32"
-    },
-    {
-     "name": "Sir Isaac Newton",
-     "also": [],
-     "line": "…to declare, in the midst of a mathematical assembly, that he intended to gratify the public with a full confutation of Sir Isaac Newton’s philosophy, to the nature of which he was as much a stranger as the most savage Hottentot in Africa.",
+     "line": "…choice of the person who should execute their plan; and the lot falling upon a Swiss, who, from the station of a foot soldier in the Dutch service, out of which he had been drummed for theft, had erected himself into the rank of a…",
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2211,
+   "passages": [
+    "“And a bad citizen,” said Fathom, “cannot, if he would, provided he has met with his deserts; a sharper may as well forget the shape of a die, or a discarded soldier the sound of a drum.”",
+    "“Else what follows?” answered Ferdinand, with a cool and temperate voice.",
+    "He considered Fathom as a devil incarnate, and went into the coach as a malefactor bound for Tyburn."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Ferdinand",
+    "Maurice",
+    "Ratchcali"
    ]
   },
   {
@@ -438,38 +839,194 @@
    "label": "Chapter 34",
    "people": [
     {
-     "name": "Swiss",
+     "name": "Celinda",
      "also": [],
-     "line": "…choice of the person who should execute their plan; and the lot falling upon a Swiss, who, from the station of a foot soldier in the Dutch service, out of which he had been drummed for theft, had erected himself into the rank of a…",
+     "line": "This circumstance was not unknown to his lady, by whose express approbation he had bestowed particular attention upon the education of the child, whom we shall distinguish by the name of Celinda.",
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 3480,
+   "passages": [
+    "This circumstance was not unknown to his lady, by whose express approbation he had bestowed particular attention upon the education of the child, whom we shall distinguish by the name of Celinda.",
+    "Such a commerce between two such persons of a different sex could not possibly be long carried on, without degenerating from the Platonic system of sentimental love.",
+    "Fathom, though possessed of the spoils of poor Celinda’s honour, did not enjoy his success with tranquillity."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Maurice"
    ]
   },
   {
    "chapter": 35,
    "label": "Chapter 35",
-   "people": [
-    {
-     "name": "Celinda",
-     "also": [],
-     "line": "This circumstance was not unknown to his lady, by whose express approbation he had bestowed particular attention upon the education of the child, whom we shall distinguish by the name of Celinda.",
-     "from": 35,
-     "from_label": "Chapter 35"
-    }
+   "people": [],
+   "words": 1205,
+   "passages": [
+    "In a word, he regulated their diversions, and the master of the ceremonies never would allow the ball to be begun till the Count was seated.",
+    "On the whole, it became the fashion to consult the Count in all distempers, and his reputation would have had its run, though the death of every patient had given the lie to his pretensions.",
+    "Though no person would presume to affront this noble graduate with a fee, they did not fail to manifest their gratitude by some more valuable present."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
-   "chapter": 37,
-   "label": "Chapter 37",
+   "chapter": 36,
+   "label": "Chapter 36",
    "people": [
     {
      "name": "Mrs. Trapwell",
      "also": [],
      "line": "The pupil, whose name was Mrs. Trapwell, though low in stature, was finely shaped, her countenance engaging, though her complexion was brown, her hair in colour rivalled the raven’s back, and her eyes emulated the lustre of the diamond.",
-     "from": 37,
-     "from_label": "Chapter 37"
+     "from": 36,
+     "from_label": "Chapter 36"
     }
+   ],
+   "words": 1725,
+   "passages": [
+    "This intercourse effectually answered the purpose of the husband, who had been decoyed into matrimony by the cunning of his spouse, whom he had privately kept as a concubine before marriage.",
+    "Indeed, in this case, money was but a secondary consideration with Trapwell, whose chief aim was to be legally divorced from a woman he detested.",
+    "He found himself reduced to the bitter alternative of procuring immediate bail, or going directly to Newgate."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Ratchcali",
+    "Tyrolese"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 2625,
+   "passages": [
+    "When a man’s reputation is once brought in question, every trifle is, by the malevolence of mankind, magnified into a strong presumption against the culprit.",
+    "He was not so much surprised as afflicted at this decision, because he saw it gradually approaching from the examination of the first evidence.",
+    "But a man of Count Fathom’s figure and address can never be puzzled for the want of such a paltry sum."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Ferdinand",
+    "Maurice",
+    "Ratchcali",
+    "Sir Giles Squirrel",
+    "Sir Stentor",
+    "Tyrolese"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1531,
+   "passages": [
+    "Upon this intimation, I came directly hither, to give you timely notice, that you may without delay take measures for your own security.",
+    "To be sure, the job will be expensive; and all these runners must be paid beforehand.",
+    "By this time, Fathom’s first transport being overblown, he summoned up his whole resolution, and reflected upon his own ruin with that fortitude which had never failed him in the emergencies of his fate."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Kent",
+    "Ratchcali",
+    "Tyrolese"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Captain Minikin",
+     "also": [],
+     "line": "Our hero could not politely dispense with this instance of civility, and their ambassador being instantly introduced by the name of Captain Minikin, saluted him with great solemnity.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mrs. Minikin",
+     "also": [],
+     "line": "Besides, I will venture to recommend Mrs. Minikin as a woman of tolerable breeding and capacity, who, I hope, will not be found altogether deficient in the accomplishments of the sex.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "General Macleaver",
+     "also": [],
+     "line": "…consisting of the enemy, whom they represented by grey peas; and accordingly General Macleaver, perceiving the said grey peas marching along shore to attack his forces before they could be drawn up in battalia, thus addressed himself to…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Major Macleaver",
+     "also": [],
+     "line": "And, d’ye hear, send Ragged-head with five pounds of potatoes for Major Macleaver’s supper, and let him have what drink he wants; the fat widow gentlewoman from Pimlico has promised to quit his score.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Sir Mungo Barebones",
+     "also": [],
+     "line": "“The next is Sir Mungo Barebones, the representative of a very ancient family in the north; his affairs are very much deranged, but he is a gentleman of great probity and learning, and at present engaged in a very grand scheme, which, if…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Shakespeare",
+     "also": [],
+     "line": "…this uncomfortable place; but, nevertheless, here are some, who, as my friend Shakespeare has it, have seen better days, and have with holy bell been knolled to church; and sat at good men’s feasts, and wiped their eyes of drops that…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Lady Frail",
+     "also": [],
+     "line": "…our modern authors that are worth reading, such as the Adventures of Loveill, Lady Frail, George Edwards, Joe Thompson, Bampfylde Moore Carew, Young Scarron, and Miss Betsy Thoughtless; and if you have a taste for drawing, I can…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Miss Betsy Thoughtless",
+     "also": [],
+     "line": "…the Adventures of Loveill, Lady Frail, George Edwards, Joe Thompson, Bampfylde Moore Carew, Young Scarron, and Miss Betsy Thoughtless; and if you have a taste for drawing, I can entertain you with a parcel of prints by the best masters.”",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ],
+   "words": 2562,
+   "passages": [
+    "I’ll teach him to draw his sword upon the governor of an English county jail.",
+    "Besides, I will venture to recommend Mrs. Minikin as a woman of tolerable breeding and capacity, who, I hope, will not be found altogether deficient in the accomplishments of the sex.",
+    "Before Fathom had time to make any sort of reply, he took notice of his hat and pumps; the first of which, he said, was too narrow in the brims, and the last an inch too low in the heels."
+   ],
+   "mentions": [
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Belisarius",
+     "also": [],
+     "line": "His fall was even greater than that of Belisarius, who, after having obtained many glorious victories over the enemies of his country, is said to have been reduced to such extremity of indigence, that, in his old age, when he was deprived…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ],
+   "words": 1661,
+   "passages": [
+    "Very gracious was the reception he met with from his majesty, who, with a most princely demeanour, welcomed him to court, and even seated him on his right hand, in token of particular regard.",
+    "This was the most remarkable object which had hitherto presented itself to the eyes of Fathom.",
+    "Though his age did not exceed thirty years, his beard, which was of a brindled hue, flowed down, like Aaron’s, to his middle."
+   ],
+   "mentions": [
+    "Captain Minikin",
+    "Count Fathom",
+    "Ferdinand",
+    "General Macleaver",
+    "Sir Mungo Barebones"
    ]
   },
   {
@@ -477,61 +1034,26 @@
    "label": "Chapter 41",
    "people": [
     {
-     "name": "Captain Minikin",
+     "name": "Mr. Minikin",
      "also": [],
-     "line": "Our hero could not politely dispense with this instance of civility, and their ambassador being instantly introduced by the name of Captain Minikin, saluted him with great solemnity.",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Mrs. Minikin",
-     "also": [],
-     "line": "Besides, I will venture to recommend Mrs. Minikin as a woman of tolerable breeding and capacity, who, I hope, will not be found altogether deficient in the accomplishments of the sex.",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "General Macleaver",
-     "also": [],
-     "line": "…consisting of the enemy, whom they represented by grey peas; and accordingly General Macleaver, perceiving the said grey peas marching along shore to attack his forces before they could be drawn up in battalia, thus addressed himself to…",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Major Macleaver",
-     "also": [],
-     "line": "And, d’ye hear, send Ragged-head with five pounds of potatoes for Major Macleaver’s supper, and let him have what drink he wants; the fat widow gentlewoman from Pimlico has promised to quit his score.",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Sir Mungo Barebones",
-     "also": [],
-     "line": "“The next is Sir Mungo Barebones, the representative of a very ancient family in the north; his affairs are very much deranged, but he is a gentleman of great probity and learning, and at present engaged in a very grand scheme, which, if…",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Shakespeare",
-     "also": [],
-     "line": "…this uncomfortable place; but, nevertheless, here are some, who, as my friend Shakespeare has it, have seen better days, and have with holy bell been knolled to church; and sat at good men’s feasts, and wiped their eyes of drops that…",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Lady Frail",
-     "also": [],
-     "line": "…our modern authors that are worth reading, such as the Adventures of Loveill, Lady Frail, George Edwards, Joe Thompson, Bampfylde Moore Carew, Young Scarron, and Miss Betsy Thoughtless; and if you have a taste for drawing, I can…",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Miss Betsy Thoughtless",
-     "also": [],
-     "line": "…the Adventures of Loveill, Lady Frail, George Edwards, Joe Thompson, Bampfylde Moore Carew, Young Scarron, and Miss Betsy Thoughtless; and if you have a taste for drawing, I can entertain you with a parcel of prints by the best masters.”",
+     "line": "Now, if Mr. Minikin thinks proper to put the affair upon the same issue, I will smoke a pipe of brimstone with him to-morrow morning, and if I cry out first, I will be after asking pardon for this supposed affront.”",
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 2150,
+   "passages": [
+    "Among other topics of conversation that were discussed at this genial meeting, Sir Mungo’s scheme was brought upon the carpet by his majesty, who was graciously pleased to ask how his subscription filled?",
+    "‘Arra, for what?’ said I; ‘here are no weapons that a gentleman can use, and you would not be such a negro as to box like an English carman.",
+    "The combatants, being locked up together, began to ply their engines with great fury, and it was not long before Captain Minikin perceived he had a manifest advantage over his antagonist."
+   ],
+   "mentions": [
+    "Captain Minikin",
+    "Count Fathom",
+    "Ferdinand",
+    "General Macleaver",
+    "Major Macleaver",
+    "Mrs. Minikin"
    ]
   },
   {
@@ -539,25 +1061,47 @@
    "label": "Chapter 42",
    "people": [
     {
-     "name": "Belisarius",
+     "name": "Count Trebasi",
      "also": [],
-     "line": "His fall was even greater than that of Belisarius, who, after having obtained many glorious victories over the enemies of his country, is said to have been reduced to such extremity of indigence, that, in his old age, when he was deprived…",
+     "line": "Be that as it will, my mother has again given her hand in wedlock to Count Trebasi; by whom I have the mortification to be informed that I am totally excluded from my father’s succession; and I learn from other quarters, that my sister is…",
      "from": 42,
      "from_label": "Chapter 42"
+    },
+    {
+     "name": "Trapwell",
+     "also": [],
+     "line": "At first Trapwell breathed nothing but implacable revenge, but, by the persuasion of his friends, after he had sent home his wife in a chair, he was prevailed upon to hear the proposals of the delinquent, who having assured him, by way of…",
+     "from": 36,
+     "from_label": "Chapter 36"
     }
+   ],
+   "words": 1946,
+   "passages": [
+    "What were the emotions of his soul, when he saw that young gentleman enter the prison, and advance towards him, after having spoke to the jailor!",
+    "Nay, with the utmost warmth of friendship, he undertook to wait upon Trapwell, and endeavour to soften him into some reasonable terms of composition.",
+    "So saying, his cheeks glowed, and his eyes lightened with resentment."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Count Melvil",
+    "Count de Melvil",
+    "Ferdinand",
+    "Renaldo"
    ]
   },
   {
    "chapter": 43,
    "label": "Chapter 43",
-   "people": [
-    {
-     "name": "Mr. Minikin",
-     "also": [],
-     "line": "Now, if Mr. Minikin thinks proper to put the affair upon the same issue, I will smoke a pipe of brimstone with him to-morrow morning, and if I cry out first, I will be after asking pardon for this supposed affront.”",
-     "from": 43,
-     "from_label": "Chapter 43"
-    }
+   "people": [],
+   "words": 1277,
+   "passages": [
+    "It was not without reason he had expatiated upon the personal attractions of this young lady, whom, for the present, we shall call Monimia, a name that implies her orphan situation.",
+    "But, for once, he erred in his calculation; Monimia’s soul was perfect, her virtue impregnable.",
+    "She not only regarded him as the confidant of her lover, but admired him as a person whose attachment did honour to Count Melvil’s choice."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Renaldo"
    ]
   },
   {
@@ -565,32 +1109,61 @@
    "label": "Chapter 44",
    "people": [
     {
-     "name": "Count Trebasi",
+     "name": "Mr. Ferret",
      "also": [],
-     "line": "Be that as it will, my mother has again given her hand in wedlock to Count Trebasi; by whom I have the mortification to be informed that I am totally excluded from my father’s succession; and I learn from other quarters, that my sister is…",
+     "line": "…in this quarter, the young gentleman would not despair; but forthwith employed Mr. Ferret in an application to another of the society; who, after having heard the terms of his commission, desired him to tell his principal, that he could…",
      "from": 44,
      "from_label": "Chapter 44"
-    },
-    {
-     "name": "Trapwell",
-     "also": [],
-     "line": "At first Trapwell breathed nothing but implacable revenge, but, by the persuasion of his friends, after he had sent home his wife in a chair, he was prevailed upon to hear the proposals of the delinquent, who having assured him, by way of…",
-     "from": 37,
-     "from_label": "Chapter 37"
     }
+   ],
+   "words": 2498,
+   "passages": [
+    "These expostulations did not even respect the beauteous, the accomplished, the gentle-hearted, the orphan Monimia.",
+    "He had some trinkets left; the pawnbroker’s shop was still open; and hitherto he made shift to conceal from Monimia the extent of his affliction.",
+    "Thus the forlorn Renaldo tried every experiment without success, and now saw the last ray of hope extinguished."
+   ],
+   "mentions": [
+    "Renaldo"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Monimia",
+     "also": [],
+     "line": "It was not without reason he had expatiated upon the personal attractions of this young lady, whom, for the present, we shall call Monimia, a name that implies her orphan situation.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ],
+   "words": 1853,
+   "passages": [
+    "Such aggravated misfortune could not fail to affect his temper and deportment.",
+    "His behaviour on this occasion confirmed her fatal conjecture; and she conjured him, in the most pathetic manner, to tell her if he thought Renaldo’s heart had contracted any new engagement.",
+    "At other times, when he found her melted into silent sorrow, he affected to excuse the conduct of his friend."
+   ],
+   "mentions": [
+    "Ferdinand",
+    "Renaldo"
    ]
   },
   {
    "chapter": 46,
    "label": "Chapter 46",
-   "people": [
-    {
-     "name": "Mr. Ferret",
-     "also": [],
-     "line": "…in this quarter, the young gentleman would not despair; but forthwith employed Mr. Ferret in an application to another of the society; who, after having heard the terms of his commission, desired him to tell his principal, that he could…",
-     "from": 46,
-     "from_label": "Chapter 46"
-    }
+   "people": [],
+   "words": 4316,
+   "passages": [
+    "Yet this melancholy comfort she could not obtain without the advice and mediation of Fathom, whom she therefore still continued to see and consult.",
+    "By Heaven! she shall not ’scape, she shall not triumph in her levity, she shall not exult in my distress; no!",
+    "So saying, he sunk upon that couch on which Monimia had oft reposed, and abandoned himself to all the excess of grief and despondence."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand",
+    "Monimia",
+    "Renaldo"
    ]
   },
   {
@@ -598,12 +1171,57 @@
    "label": "Chapter 47",
    "people": [
     {
-     "name": "Monimia",
+     "name": "Jew",
      "also": [],
-     "line": "It was not without reason he had expatiated upon the personal attractions of this young lady, whom, for the present, we shall call Monimia, a name that implies her orphan situation.",
-     "from": 45,
-     "from_label": "Chapter 45"
+     "line": "…upon the children of Israel, they betook themselves to the house of a rich Jew, whose wealth they considered as a proof of his rapaciousness; and, being admitted into his counting-house, they found him in the midst of half a dozen…",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Hungarian",
+     "also": [],
+     "line": "The Countess, who was an Hungarian, received him with great kindness and affability, and her son was ravished with the prospect of enjoying such a companion.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Israelite",
+     "also": [],
+     "line": "Melvil, having signified his request, “Young gentleman,” said the Israelite, with a most discordant voice, “what in the name of goodness could induce you to come to me upon such an errand?",
+     "from": 47,
+     "from_label": "Chapter 47"
     }
+   ],
+   "words": 2926,
+   "passages": [
+    "A London factor sends a cargo of goods to market, and if he gets two hundred per cent upon the sale, he is commended for industry and address.",
+    "This was a very disagreeable declaration to Renaldo, who candidly owned, that, as his concerns lay upon the Continent, his purpose was to leave England without delay.",
+    "As for Fathom, his sentiments took a different turn; and he scrupled not to impute all this kindness to some deep-laid interested scheme, the scope of which he could not at present comprehend."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Count de Melvil",
+    "Ferdinand",
+    "Monimia",
+    "Renaldo"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 1931,
+   "passages": [
+    "Such were the reasons he alleged for refusing to attend his benefactor, who was himself eagerly desirous of attaining a settlement in the island of Great Britain.",
+    "Then, rising from her seat, with all the dignity of displeasure, “Perhaps,” added she, “you have forgot who was the father of the once happy Monimia.”",
+    "While this auxiliary plied the disconsolate Monimia on one hand, Fathom was not remiss on the other."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand",
+    "Monimia",
+    "Mr. Fathom",
+    "Renaldo"
    ]
   },
   {
@@ -611,38 +1229,11 @@
    "label": "Chapter 49",
    "people": [
     {
-     "name": "Jew",
-     "also": [],
-     "line": "…upon the children of Israel, they betook themselves to the house of a rich Jew, whose wealth they considered as a proof of his rapaciousness; and, being admitted into his counting-house, they found him in the midst of half a dozen…",
-     "from": 49,
-     "from_label": "Chapter 49"
-    },
-    {
-     "name": "Hungarian",
-     "also": [],
-     "line": "The Countess, who was an Hungarian, received him with great kindness and affability, and her son was ravished with the prospect of enjoying such a companion.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Israelite",
-     "also": [],
-     "line": "Melvil, having signified his request, “Young gentleman,” said the Israelite, with a most discordant voice, “what in the name of goodness could induce you to come to me upon such an errand?",
-     "from": 49,
-     "from_label": "Chapter 49"
-    }
-   ]
-  },
-  {
-   "chapter": 51,
-   "label": "Chapter 51",
-   "people": [
-    {
      "name": "Madam Clement",
      "also": [],
      "line": "This was a species of eloquence which did not pass unregarded by Madam Clement, who, while her own eyes were bedewed with the drops of sympathy and compassion, took the lovely orphan by the hand, and led her, without further ceremony, to…",
-     "from": 51,
-     "from_label": "Chapter 51"
+     "from": 49,
+     "from_label": "Chapter 49"
     },
     {
      "name": "la Mer",
@@ -650,56 +1241,176 @@
       "Mer"
      ],
      "line": "…her composure; and in a little time he ushered her into the house of Madam la Mer, by whom she was received with great cordiality, and conducted to her apartment, with which she found no other fault than that of its being too good for…",
-     "from": 48,
-     "from_label": "Chapter 48"
+     "from": 46,
+     "from_label": "Chapter 46"
     }
+   ],
+   "words": 3192,
+   "passages": [
+    "She encouraged no discourse but that which turned upon the concerns of her immortal part.",
+    "Meanwhile the agitation of Monimia, at this providential deliverance, was such as had well-nigh destroyed her tender frame.",
+    "He also thanked Madam Clement for her charity and benevolence towards a stranger, and took his leave with many polite professions of gratitude and esteem."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Ferdinand",
+    "Jew",
+    "Monimia",
+    "Mr. Fathom",
+    "Renaldo"
    ]
   },
   {
-   "chapter": 52,
-   "label": "Chapter 52",
+   "chapter": 50,
+   "label": "Chapter 50",
    "people": [
     {
      "name": "Doctor Fathom",
      "also": [],
      "line": "…provided he could once wriggle himself into practice; and insinuated, that, although he was restricted by certain engagements with other persons of the faculty, he should be glad of an opportunity to show his regard for Doctor Fathom.",
-     "from": 52,
-     "from_label": "Chapter 52"
+     "from": 50,
+     "from_label": "Chapter 50"
     }
+   ],
+   "words": 3096,
+   "passages": [
+    "For, by this time, the few that remembered him knew from what retirement he now emerged, and avoided him accordingly as the jail infection.",
+    "This was a very effectual method which our hero took to intimate his new character to the public.",
+    "In spite of the arrows that were levelled against his reputation from every tea-table at Tunbridge, he made his party good among almost all the gay young gentlemen that frequented the place."
+   ],
+   "mentions": [
+    "Ferdinand"
    ]
   },
   {
-   "chapter": 53,
-   "label": "Chapter 53",
+   "chapter": 51,
+   "label": "Chapter 51",
    "people": [
     {
      "name": "Miss Biddy",
      "also": [],
      "line": "Instead of complying with this proposal, he seated himself in a chair, with his back to our adventurer, and, while he examined Miss Biddy’s pulse, gave him to understand, that he should not consult with him about the matter.",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 51,
+     "from_label": "Chapter 51"
     },
     {
      "name": "Biddy",
      "also": [],
      "line": "…replied the mother, a little confounded at being thus taken by surprise, “Biddy has been taken dangerously ill, and lain seven or eight hours in a severe fit, from which I am confident she would never have recovered without the help…",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 51,
+     "from_label": "Chapter 51"
     },
     {
      "name": "Doctor Looby",
      "also": [],
      "line": "“You are in the right,” answered Doctor Looby; “that is one of many reasons I have to decline the consultation.”",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 51,
+     "from_label": "Chapter 51"
     },
     {
      "name": "Squire Stub",
      "also": [],
      "line": "…not only considered him as the restorer of her health, and angel of her good fortune, but also began to discover an uncommon relish for his conversation; so that he was struck with the prospect of succeeding Squire Stub in her affection.",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 51,
+     "from_label": "Chapter 51"
     }
+   ],
+   "words": 3195,
+   "passages": [
+    "“You are in the right,” answered Doctor Looby; “that is one of many reasons I have to decline the consultation.”",
+    "Looby’s face grew pale, and his nether lip began to tremble.",
+    "He was not slow in obeying the call, but hastening to the scene of action, was not a little surprised to find Looby still in the apartment."
+   ],
+   "mentions": [
+    "Doctor Fathom",
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 2176,
+   "passages": [
+    "An apothecary’s horses take fright, and run away with his chariot, which is heard of no more.",
+    "The apothecary being summoned, finds her ladyship in such a delicate situation, that he declines prescribing, and advises her to send for a physician without delay.",
+    "The nomination of course falls to him, and the doctor being called, declares the necessity of immediate venesection, which is accordingly performed by a surgeon of the association."
+   ],
+   "mentions": [
+    "Biddy",
+    "Doctor Fathom",
+    "Miss Biddy"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 2015,
+   "passages": [
+    "For, in consequence of her invectives, he was, in a few days, called to the wife of a merchant, who piously hoped, that his practice would not give Miss Biddy the lie.",
+    "He was, in a few days, called to another lady, labouring under the same disorder he had so successfully dispelled, and she thought herself benefited by his advice.",
+    "The Spectator taught her to be a critic and philosopher; from plays she learned poetry and wit, and derived her knowledge of life from books of history and adventures."
+   ],
+   "mentions": [
+    "Biddy",
+    "Doctor Fathom",
+    "Miss Biddy",
+    "Shakespeare"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Indies",
+     "also": [],
+     "line": "…to have equalled the rash enthusiasm of the inhabitants of Malacca in the East Indies, who are so possessed with that pernicious spirit, that they sacrifice to it not only their fortunes, but also their wives and children; and then…",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ],
+   "words": 2033,
+   "passages": [
+    "All these mishaps, treading upon the heels of one another, had a very mortifying effect upon his practice.",
+    "Fathom, finding himself descending the hill of fortune with an acquired gravitation, strove to catch at every twig, in order to stop or retard his descent.",
+    "To this benefactor Fathom applied for a reinforcement of twenty guineas, which he solicited with the more confidence, as that sum would certainly enable him to repay all other obligations."
+   ],
+   "mentions": [
+    "Ferdinand"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mrs. Fathom",
+     "also": [],
+     "line": "…the loss of her watch; upon which she was condoled by her landlady, who seemed to doubt the integrity of the maid, and even proposed that Mrs. Fathom should apply to some justice of the peace for a warrant to search the servant’s trunk.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mrs. Muddy",
+     "also": [],
+     "line": "The time had been when Mr. Fathom would have allowed Mrs. Muddy to refine at her leisure, and blessed God for his happy deliverance; but at present the case was quite altered.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ],
+   "words": 2884,
+   "passages": [
+    "He then showed the warrant he had obtained against her, and asked if she had anything to offer why the constable should not do his duty?",
+    "The time had been when Mr. Fathom would have allowed Mrs. Muddy to refine at her leisure, and blessed God for his happy deliverance; but at present the case was quite altered.",
+    "Mrs. Muddy had been beforehand with him, and had proved the better orator of the two; for she had assailed this honest couple with such tropes and figures of eloquence, as were altogether irresistible."
+   ],
+   "mentions": [
+    "Doctor Fathom",
+    "Dulcinea",
+    "Ferdinand",
+    "Mr. Fathom"
    ]
   },
   {
@@ -707,12 +1418,24 @@
    "label": "Chapter 56",
    "people": [
     {
-     "name": "Indies",
+     "name": "Doctor Buffalo",
      "also": [],
-     "line": "…to have equalled the rash enthusiasm of the inhabitants of Malacca in the East Indies, who are so possessed with that pernicious spirit, that they sacrifice to it not only their fortunes, but also their wives and children; and then…",
-     "from": 52,
-     "from_label": "Chapter 52"
+     "line": "…billet arrived from a certain attorney, giving him to understand, that he had orders from Doctor Buffalo, the quack, to sue him for the payment of several notes, unless he would take them up in three days from the date of this letter.",
+     "from": 56,
+     "from_label": "Chapter 56"
     }
+   ],
+   "words": 1692,
+   "passages": [
+    "All his fortitude was insufficient to bear him up against this torrent of misfortunes; his resources were all dried up, his invention failed, and his reflection began to take a new turn.",
+    "Whereas I am, after a vicissitude of disappointments, dangers, and fatigues, reduced to misery and shame, aggravated by a conscience loaded with treachery and guilt.",
+    "It were an imputation upon Providence to suppose it!"
+   ],
+   "mentions": [
+    "Doctor Fathom",
+    "Ferdinand",
+    "Mrs. Fathom",
+    "Renaldo"
    ]
   },
   {
@@ -720,19 +1443,33 @@
    "label": "Chapter 57",
    "people": [
     {
-     "name": "Mrs. Fathom",
+     "name": "Hibernian",
      "also": [],
-     "line": "…the loss of her watch; upon which she was condoled by her landlady, who seemed to doubt the integrity of the maid, and even proposed that Mrs. Fathom should apply to some justice of the peace for a warrant to search the servant’s trunk.",
+     "line": "Renaldo was not slow in making his acknowledgments to this generous Hibernian, whom he informed of his scheme, recounting to him his uncommon transaction with the benevolent Jew, and communicating the letters of recommendation he had…",
      "from": 57,
      "from_label": "Chapter 57"
     },
     {
-     "name": "Mrs. Muddy",
+     "name": "Major Farrel",
      "also": [],
-     "line": "The time had been when Mr. Fathom would have allowed Mrs. Muddy to refine at her leisure, and blessed God for his happy deliverance; but at present the case was quite altered.",
+     "line": "During their journey to Austria, Major Farrel, (that was the name of his fellow-traveller,) informed him of many circumstances touching his father’s house, to which himself was an utter stranger.",
      "from": 57,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 1857,
+   "passages": [
+    "Never man indulged a more melancholy train of ideas than that which accompanied him in his journey to the Imperial court.",
+    "He thanked Heaven for having blessed him with a friend to detect her perfidy and ingratitude; and then ardently wished he had still continued under the influence of her delusion.",
+    "First of all, deliver your credentials at court, and let us join our endeavours to raise an interest strong enough to counterbalance that of Trebasi."
+   ],
+   "mentions": [
+    "Count Trebasi",
+    "Count de Melvil",
+    "Hungarian",
+    "Jew",
+    "Monimia",
+    "Renaldo"
    ]
   },
   {
@@ -740,32 +1477,45 @@
    "label": "Chapter 58",
    "people": [
     {
-     "name": "Doctor Buffalo",
+     "name": "Madam Catherina",
      "also": [],
-     "line": "…billet arrived from a certain attorney, giving him to understand, that he had orders from Doctor Buffalo, the quack, to sue him for the payment of several notes, unless he would take them up in three days from the date of this letter.",
+     "line": "…a paltry viol, approached the castle gate, and proclaimed his show so naturally in a yell, partaking of the scream of Savoy and the howl of Ireland, that one would have imagined he had been conductor to Madam Catherina from his cradle.",
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 2624,
+   "passages": [
+    "When he therefore found himself in this dilemma, he was not at all easy in his own mind.",
+    "Every circumstance of this transaction was observed by the servants of Count Trebasi, who immediately despatched a messenger to their lord, with an account of what had happened.",
+    "The Count had so often escaped unhurt, in the course of his campaigns, that he looked upon himself as invulnerable, and set all danger at defiance."
+   ],
+   "mentions": [
+    "Count Melvil",
+    "Count Trebasi",
+    "Count de Melvil",
+    "Hibernian",
+    "Renaldo"
    ]
   },
   {
    "chapter": 59,
    "label": "Chapter 59",
-   "people": [
-    {
-     "name": "Hibernian",
-     "also": [],
-     "line": "Renaldo was not slow in making his acknowledgments to this generous Hibernian, whom he informed of his scheme, recounting to him his uncommon transaction with the benevolent Jew, and communicating the letters of recommendation he had…",
-     "from": 59,
-     "from_label": "Chapter 59"
-    },
-    {
-     "name": "Major Farrel",
-     "also": [],
-     "line": "During their journey to Austria, Major Farrel, (that was the name of his fellow-traveller,) informed him of many circumstances touching his father’s house, to which himself was an utter stranger.",
-     "from": 59,
-     "from_label": "Chapter 59"
-    }
+   "people": [],
+   "words": 2660,
+   "passages": [
+    "You have been a dupe, dear brother, not to the finesse of Fathom, but to the sincerity of your own heart.",
+    "The German was soon apprised of his wife’s frailty, and considered the two females of his house as a couple of devils incarnate, sent from hell to exercise his patience.",
+    "He now wished to find Fathom as black as he had been exhibited, that Monimia’s apostasy might be numbered among the misrepresentations of his treachery and fraud."
+   ],
+   "mentions": [
+    "Count Trebasi",
+    "Hibernian",
+    "Jew",
+    "Monimia",
+    "Renaldo",
+    "Teresa",
+    "Wilhelmina"
    ]
   },
   {
@@ -773,12 +1523,55 @@
    "label": "Chapter 60",
    "people": [
     {
-     "name": "Madam Catherina",
+     "name": "Mrs. Farrel",
      "also": [],
-     "line": "…a paltry viol, approached the castle gate, and proclaimed his show so naturally in a yell, partaking of the scream of Savoy and the howl of Ireland, that one would have imagined he had been conductor to Madam Catherina from his cradle.",
+     "line": "The Countess and Mrs. Farrel were no sooner informed of his case than they hastened to the melancholy scene, where they found Renaldo deprived of his senses, panting under the rage of an exasperated disease.",
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 3518,
+   "passages": [
+    "Of those ladies with whom I think I have any chance of succeeding, Mademoiselle de Melvil seems the best qualified to render my situation happy in all respects.",
+    "Though the Major had never heard him mention the name of this beauty, he had received such hints from his own wife, as enabled him to comprehend the whole of the Count’s disaster.",
+    "Unutterable was the joy that took possession of his mother and sister when Farrel flew into her apartment to intimate this happy turn."
+   ],
+   "mentions": [
+    "Count Trebasi",
+    "Count de Melvil",
+    "Monimia",
+    "Renaldo",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Castilian",
+     "also": [],
+     "line": "I had once the honour to own myself a Castilian, and was, under the appellation of Don Diego de Zelos, respected as the head of one of the most ancient families of that kingdom.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ],
+   "words": 2381,
+   "passages": [
+    "He explained the nature of the robbery which was supposed to have been done by the Count’s valet, together with the manner of their desertion.",
+    "He described his separation from Fathom, their meeting at London, the traffic they carried on in copartnership; and the misfortune that reduced Ferdinand to the condition in which he was found by Melvil.",
+    "Everybody in the apartment was affected by this exclamation; and Melvil, above all the rest, felt such emotions as he could scarcely restrain."
+   ],
+   "mentions": [
+    "Count Fathom",
+    "Count de Melvil",
+    "Don Diego",
+    "Don Diego de Zelos",
+    "Ferdinand",
+    "Hungarian",
+    "Maurice",
+    "Ratchcali",
+    "Renaldo"
    ]
   },
   {
@@ -786,12 +1579,27 @@
    "label": "Chapter 62",
    "people": [
     {
-     "name": "Mrs. Farrel",
+     "name": "Spaniard",
      "also": [],
-     "line": "The Countess and Mrs. Farrel were no sooner informed of his case than they hastened to the melancholy scene, where they found Renaldo deprived of his senses, panting under the rage of an exasperated disease.",
-     "from": 62,
-     "from_label": "Chapter 62"
+     "line": "Judge, then, how severe that distress must be, which compels a Spaniard to renounce his country, his honours, and his name.",
+     "from": 26,
+     "from_label": "Chapter 26"
     }
+   ],
+   "words": 3351,
+   "passages": [
+    "So saying, he smote his breast in all the agony of woe, and besought the Spaniard to relate the steps he took in consequence of this disaster.",
+    "Sacred Heaven! he smote Don Diego de Zelos, in presence of his whole household.",
+    "When Fathom’s behaviour was described, he trembled with fierce agitation, started from his chair, pronouncing, “Monster! fiend! but we shall one day meet.”"
+   ],
+   "mentions": [
+    "Castilian",
+    "Count de Melvil",
+    "Don Diego",
+    "Don Diego de Zelos",
+    "Jew",
+    "Monimia",
+    "Renaldo"
    ]
   },
   {
@@ -799,12 +1607,29 @@
    "label": "Chapter 63",
    "people": [
     {
-     "name": "Castilian",
+     "name": "Joshua",
      "also": [],
-     "line": "I had once the honour to own myself a Castilian, and was, under the appellation of Don Diego de Zelos, respected as the head of one of the most ancient families of that kingdom.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "line": "By that letter, which you committed to the charge of my worthy friend Joshua, the fatal veil was removed from my eyes, which had been so long darkened by the artifices of incredible deceit, and my own incurable misery fully presented to my…",
+     "from": 62,
+     "from_label": "Chapter 62"
     }
+   ],
+   "words": 3098,
+   "passages": [
+    "The whole mystery of Monimia’s behaviour, which he could not before explain, now stood disclosed before him.",
+    "He heard the voice of his Monimia call Renaldo!",
+    "So entirely were the faculties of Renaldo engrossed in the contemplation of his restored Monimia, that he saw not the rest of the company, who wept with transport over this affecting scene."
+   ],
+   "mentions": [
+    "Castilian",
+    "Count de Melvil",
+    "Don Diego",
+    "Don Diego de Zelos",
+    "Jew",
+    "Madam Clement",
+    "Monimia",
+    "Renaldo",
+    "Spaniard"
    ]
   },
   {
@@ -812,12 +1637,34 @@
    "label": "Chapter 64",
    "people": [
     {
-     "name": "Spaniard",
+     "name": "Orlando",
      "also": [],
-     "line": "Judge, then, how severe that distress must be, which compels a Spaniard to renounce his country, his honours, and his name.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "line": "O my dear lord! my husband, and my lover! how are our promised joys at once cut off! here, strike, my father! complete your barbarous sacrifice! the spirit of the murdered Orlando still hovers for his wife.",
+     "from": 26,
+     "from_label": "Chapter 26"
     }
+   ],
+   "words": 3328,
+   "passages": [
+    "As for Renaldo, his rapture was still mixed with apprehension, that all he had seen and heard was no more than an unsubstantial vision, raised by some gay delirium of a disordered imagination.",
+    "Monimia lives!—the fair, the tender, the virtuous Monimia lives, and smiles upon my vows!",
+    "His heart had been incessantly torn with anguish and remorse, upbraiding him as the murderer of Serafina."
+   ],
+   "mentions": [
+    "Castilian",
+    "Count Melvil",
+    "Count Trebasi",
+    "Count de Melvil",
+    "Don Diego",
+    "Hungarian",
+    "Israelite",
+    "Jew",
+    "Joshua",
+    "Madam Clement",
+    "Monimia",
+    "Renaldo",
+    "Serafina",
+    "Spaniard"
    ]
   },
   {
@@ -825,12 +1672,47 @@
    "label": "Chapter 65",
    "people": [
     {
-     "name": "Joshua",
+     "name": "Seville",
      "also": [],
-     "line": "By that letter, which you committed to the charge of my worthy friend Joshua, the fatal veil was removed from my eyes, which had been so long darkened by the artifices of incredible deceit, and my own incurable misery fully presented to my…",
-     "from": 64,
-     "from_label": "Chapter 64"
+     "line": "…heart of my Antonia, that I took the first opportunity of removing her from a place in which every object served to cherish her grief, to a pleasant villa near the city of Seville, which I purchased on account of its agreeable situation.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Madrid",
+     "also": [],
+     "line": "…the Jew interposing, presented to him a letter from a person of consequence at Madrid, whom Joshua had interested in the cause of Don Diego; that nobleman had already found means to represent the case of Zelos to his Majesty, who had…",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Isabella",
+     "also": [],
+     "line": "…of reflection, than they gave signs of equal sorrow and amazement, and earnestly called for Isabella, who was privy to our design, and who, after a very minute inquiry, was found in a lone and solitary chamber, where she had been confined.",
+     "from": 65,
+     "from_label": "Chapter 65"
     }
+   ],
+   "words": 2920,
+   "passages": [
+    "Regardless of my own situation, I alarmed the family, called for assistance, and requested the servants to summon Don Diego to the dismal scene.",
+    "About four o’clock in the afternoon, Serafina began to stir, and, at five, she and her mother were perfectly awake.",
+    "At the same time Don Diego was summoned to present himself before the King within a limited time, to answer to the charge which Mendoza had brought against him."
+   ],
+   "mentions": [
+    "Antonia",
+    "Castilian",
+    "Don Diego",
+    "Don Manuel",
+    "Hungarian",
+    "Jew",
+    "Joshua",
+    "Madam Clement",
+    "Monimia",
+    "Orlando",
+    "Renaldo",
+    "Serafina",
+    "Spaniard"
    ]
   },
   {
@@ -838,12 +1720,45 @@
    "label": "Chapter 66",
    "people": [
     {
-     "name": "Orlando",
+     "name": "Hebrew",
      "also": [],
-     "line": "O my dear lord! my husband, and my lover! how are our promised joys at once cut off! here, strike, my father! complete your barbarous sacrifice! the spirit of the murdered Orlando still hovers for his wife.",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "line": "…these suggestions, which were not at all mitigated by the forbidding aspect of the Hebrew, he demanded a private audience; and, being ushered into another apartment, he explained his business with manifest marks of disorder and affliction.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "Charlotte, who wanted neither beauty nor understanding, assured him that her lover’s character was, in all respects, unblemished, for the truth of which assertion she appealed to her papa, who owned, with reluctance, that the young man was…",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Valentine",
+     "also": [],
+     "line": "…and, in conclusion related the story of Don Diego and his daughter, which when the merchant heard, he started up with marks of terror in his countenance, and, throwing up the casement, called upon Valentine with great vociferation.",
+     "from": 66,
+     "from_label": "Chapter 66"
     }
+   ],
+   "words": 4736,
+   "passages": [
+    "Don Diego and the physician took the same road, while the real clergyman and Joshua tarried with the ladies, who were, by this time, very much interested in the event.",
+    "The old gentleman, Joshua, and Renaldo accompanied the prisoner to the house of the justice, where he was immediately admitted to bail.",
+    "After supper Don Diego walked a minuet with Madam Clement; for whom, by this time, he had contracted an extraordinary degree of affection."
+   ],
+   "mentions": [
+    "Antonia",
+    "Castilian",
+    "Count de Melvil",
+    "Don Diego",
+    "Israelite",
+    "Jew",
+    "Joshua",
+    "Madam Clement",
+    "Renaldo",
+    "Serafina",
+    "Spaniard"
    ]
   },
   {
@@ -851,66 +1766,40 @@
    "label": "Chapter 67",
    "people": [
     {
-     "name": "Seville",
-     "also": [],
-     "line": "…heart of my Antonia, that I took the first opportunity of removing her from a place in which every object served to cherish her grief, to a pleasant villa near the city of Seville, which I purchased on account of its agreeable situation.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Madrid",
-     "also": [],
-     "line": "…the Jew interposing, presented to him a letter from a person of consequence at Madrid, whom Joshua had interested in the cause of Don Diego; that nobleman had already found means to represent the case of Zelos to his Majesty, who had…",
-     "from": 67,
-     "from_label": "Chapter 67"
-    },
-    {
-     "name": "Isabella",
-     "also": [],
-     "line": "…of reflection, than they gave signs of equal sorrow and amazement, and earnestly called for Isabella, who was privy to our design, and who, after a very minute inquiry, was found in a lone and solitary chamber, where she had been confined.",
-     "from": 67,
-     "from_label": "Chapter 67"
-    }
-   ]
-  },
-  {
-   "chapter": 68,
-   "label": "Chapter 68",
-   "people": [
-    {
-     "name": "Hebrew",
-     "also": [],
-     "line": "…these suggestions, which were not at all mitigated by the forbidding aspect of the Hebrew, he demanded a private audience; and, being ushered into another apartment, he explained his business with manifest marks of disorder and affliction.",
-     "from": 49,
-     "from_label": "Chapter 49"
-    },
-    {
-     "name": "Charlotte",
-     "also": [],
-     "line": "Charlotte, who wanted neither beauty nor understanding, assured him that her lover’s character was, in all respects, unblemished, for the truth of which assertion she appealed to her papa, who owned, with reluctance, that the young man was…",
-     "from": 68,
-     "from_label": "Chapter 68"
-    },
-    {
-     "name": "Valentine",
-     "also": [],
-     "line": "…and, in conclusion related the story of Don Diego and his daughter, which when the merchant heard, he started up with marks of terror in his countenance, and, throwing up the casement, called upon Valentine with great vociferation.",
-     "from": 68,
-     "from_label": "Chapter 68"
-    }
-   ]
-  },
-  {
-   "chapter": 69,
-   "label": "Chapter 69",
-   "people": [
-    {
      "name": "Mr. Joshua Manesseh",
      "also": [],
      "line": "…he had kept in that position for several days, he drew nearer the wretched couch, and was not a little surprised to see it addressed to the Right Honourable Renaldo Count de Melvil, to the care of Mr. Joshua Manesseh, merchant in London.",
-     "from": 69,
-     "from_label": "Chapter 69"
+     "from": 67,
+     "from_label": "Chapter 67"
     }
+   ],
+   "words": 6326,
+   "passages": [
+    "He beheld the condition of the writer, which put all his humane passions in commotion; so that he remembered nothing of Fathom but his present distress.",
+    "Don Diego said, it would ill become a transgressor like him to withhold his forgiveness from a sinner who had wronged him.",
+    "While Elenor shed a flood of tears in silence, unable to give utterance to her grateful thought; Melvil’s bounty having so far transcended her most sanguine hope."
+   ],
+   "mentions": [
+    "Antonia",
+    "Castilian",
+    "Count Melvil",
+    "Count de Melvil",
+    "Don Diego",
+    "Don Diego de Zelos",
+    "Don Manuel",
+    "Elenor",
+    "Ferdinand",
+    "Jew",
+    "Joshua",
+    "Madam Clement",
+    "Madrid",
+    "Monimia",
+    "Mr. Fathom",
+    "Mrs. Farrel",
+    "Mrs. Fathom",
+    "Renaldo",
+    "Serafina",
+    "Spaniard"
    ]
   }
  ]

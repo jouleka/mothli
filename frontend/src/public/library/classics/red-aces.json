@@ -1,9 +1,9 @@
 {
  "slug": "red-aces",
  "rank": 298,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76541,
- "title": "Red Aces : $b Being Three Cases of Mr. Reeder",
+ "title": "Red Aces: Being Three Cases of Mr. Reeder",
  "author": "Edgar Wallace",
  "blurb": "\"Red aces: Being three cases of Mr. Reeder\" by Edgar Wallace is a collection of detective stories written in the early 20th century. It follows the mild, methodical investigator J.G. Reeder as he untangles coolly executed crimes rooted in money, fraud, and murder around London.",
  "genres": [
@@ -12,7 +12,7 @@
  ],
  "minutes": 281,
  "short": "Red Aces",
- "chapters": 27,
+ "chapters": 26,
  "cover": true,
  "authors": [
   {
@@ -80,6 +80,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1773,
+   "passages": [
+    "Kenneth went over to Beaconsfield every morning on his noisy motor-bicycle and came back every night, sometimes very late, because Margot lived in London.",
+    "Margot told me that she couldn’t come to us—I asked her to lunch with us at Marlow—because she was going out of London.",
+    "Kenneth took a letter out of his pocket and passed it across to his friend, and Mr. Machfield opened and read it."
    ]
   },
   {
@@ -118,6 +124,31 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2206,
+   "passages": [
+    "“You know Mr. Wentford—he has told me about you.”",
+    "“Going towards you… on horseback… a mounted policeman,” said Mr. Enward rapidly.",
+    "“Dear me!” said Mr. Reeder, as though this were the most striking news he had heard that evening."
+   ],
+   "mentions": [
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 1723,
+   "passages": [
+    "The machine skidded and slithered forward, and presently Mr. Reeder, following in its wake, heard the sound of the running engine.",
+    "No answer came to his knocking, and Mr. Reeder heaved a deep sigh.",
+    "“H’m!” said Mr. Reeder, and pushed the shelves back into their original position."
+   ],
+   "mentions": [
+    "Mr. Enward",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -138,6 +169,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2281,
+   "passages": [
+    "“Lie down, my dear, and keep quiet,” said Mr. Reeder, and she obeyed meekly.",
+    "“She could throw no light on any business,” said Mr. Reeder, very firmly for him.",
+    "“I seldom read magazine stories,” said Mr. Reeder between yawns, “but these cards were put up after the murder.”"
+   ],
+   "mentions": [
+    "Henry",
+    "Mr. Enward",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -151,6 +194,17 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1401,
+   "passages": [
+    "“Harm me?” said Gaylor indignantly, but Reeder took no notice of the interruption.",
+    "He stood with one hand on the knob, and Gaylor saw that in the other was a Browning pistol.",
+    "They did not reach that place for two hours, for on their way they came upon a little knot of policemen and farm labourers looking sombrely at the body of Constable Verity."
+   ],
+   "mentions": [
+    "Miss Lynn",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -187,6 +241,41 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3011,
+   "passages": [
+    "It is believed Mr. Wentford intended making a will, though no documents were found in the house to support this supposition.",
+    "Mr. Reeder saw the young man through a window in the manager’s office and thought that he did not look well.",
+    "He made a few enquiries in Beaconsfield and the neighbourhood and went on to Wentford’s house, where Gaylor had arranged to meet him."
+   ],
+   "mentions": [
+    "Henry",
+    "Ken",
+    "Kenneth McKay",
+    "Miss Lynn",
+    "Mr. Enward",
+    "Mr. Gaylor",
+    "Mr. Machfield",
+    "Mr. Reeder",
+    "Mr. Wentford"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 1881,
+   "passages": [
+    "Before the fire, in a shallow basket lined with red silk, a Pekingese dog opened his weary eyes to survey the newcomer, and instantly closed them again.",
+    "Mr. Kingfether came back to his office to find only a junior in charge.",
+    "Kenneth reached Marlow just before the dinner hour, and he came into the study where old George McKay was usually to be found, working out his eternal combinations."
+   ],
+   "mentions": [
+    "Kenneth McKay",
+    "Mr. Kingfether",
+    "Mr. McKay",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -200,6 +289,20 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1687,
+   "passages": [
+    "Then she got up, dressed quickly, and, going into Gower Street, found a cab.",
+    "When she reached the gaming room, Ena found Mr. Reeder was sitting opposite the croupier.",
+    "“No—if you could drop me at the corner of Bruton Street and Berkeley Square—I don’t live far from there,” she said modestly."
+   ],
+   "mentions": [
+    "Inspector Gaylor",
+    "Kenneth McKay",
+    "Mr. Gaylor",
+    "Mr. Machfield",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -234,6 +337,22 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2423,
+   "passages": [
+    "She offered the woman tea, and Mrs. Grible, who said very little, embarrassed her by making it.",
+    "“There is one point we ought to clear up, my dear young friend,” said Mr. Reeder in a hushed voice.",
+    "“Tell me about this forgery——” began Margot, and then her visitor remembered her errand."
+   ],
+   "mentions": [
+    "Ken",
+    "Kenneth McKay",
+    "Miss Lynn",
+    "Mr. Enward",
+    "Mr. Gaylor",
+    "Mr. Kingfether",
+    "Mr. Reeder",
+    "Mr. Wentford"
    ]
   },
   {
@@ -249,6 +368,41 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2910,
+   "passages": [
+    "He looked at his watch; his appointment with Ena was at midnight, but she had promised to ’phone through before then.",
+    "Mr. Machfield might have added that nobody came to that place unless they had a certain amount of surplus wealth, or the means by which easy money could be acquired.",
+    "“I told him a lie,” said Mr. Reeder in a hushed tone, as though the enormity of his offence had temporarily overcome him."
+   ],
+   "mentions": [
+    "Ena",
+    "Kenneth McKay",
+    "Mr. Gaylor",
+    "Mr. Kingfether",
+    "Mr. Machfield",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 1894,
+   "passages": [
+    "At the Majestic Hotel he had met with Charles or Walter Lynn, an adventurer who had also “operated” the ships on the North Atlantic.",
+    "They knew Mr. McKay would bid for the bank, but they would bid higher, and Lynn then took the bank with a capital of a million francs.",
+    "At seven o’clock Constable Verity left the station and proceeded on his patrol."
+   ],
+   "mentions": [
+    "Margot",
+    "Monsieur Lamontaine",
+    "Mr. Enward",
+    "Mr. George McKay",
+    "Mr. McKay",
+    "Mr. Reeder",
+    "Mr. Wentford",
+    "Rufus"
    ]
   },
   {
@@ -283,6 +437,17 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1701,
+   "passages": [
+    "Chief Inspector Gaylor, who was waiting in the corridor to give evidence on a much more serious charge, saw him pass and returned his smile good-humouredly.",
+    "To Jake came a letter from one who had been recently discharged from the hospitality of H.M. Prison at Princeton.",
+    "He saw the Russian swaying on his feet, his head bent as though he were listening… he was fumbling at his waistcoat with both hands."
+   ],
+   "mentions": [
+    "Inspector Gaylor",
+    "Mr. Gaylor",
+    "Mr. Reeder"
    ]
   },
   {
@@ -370,6 +535,18 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 7625,
+   "passages": [
+    "There were moments when he saw himself walking into the next room and addressing Miss Gillette in firm but fatherly tones.",
+    "Mr. Reeder ushered the visitor to the door and went back to his desk, and for five minutes scribbled aimlessly on his blotting pad.",
+    "Mr. Reeder was interested mainly because the only address which the police knew in connection with Litnoff was his lodging in Pimlico."
+   ],
+   "mentions": [
+    "Inspector Gaylor",
+    "Jake",
+    "Mr. Reeder",
+    "Vladimir"
    ]
   },
   {
@@ -385,6 +562,22 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2273,
+   "passages": [
+    "Miss Gillette had hardly left before the first of Mr. Reeder’s visitors came.",
+    "His right-hand man Kennedy was last heard of in California twelve years ago, believed to be reformed character.",
+    "It hardly seemed worth a committee meeting, thought Mr. Reeder, but he avoided trouble by refraining from making such provocative comment."
+   ],
+   "mentions": [
+    "Dr. Ingham",
+    "Inspector Gaylor",
+    "Joan",
+    "Miss Gillette",
+    "Miss Ralph",
+    "Mr. Ralph",
+    "Mr. Reeder",
+    "Mr. Seafield"
    ]
   },
   {
@@ -408,6 +601,15 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2935,
+   "passages": [
+    "Again he found the lounger in a yellow oilskin coat standing at the corner of Brockley Road, and another idler pacing leisurely up and down.",
+    "He had neither collar nor tie, and as he stood, his soaked clothes formed an ever growing pool upon Mr. Reeder’s shabby carpet.",
+    "He went out first, but there was no need of his caution, less need for the Colt automatic that he held in his pocket."
+   ],
+   "mentions": [
+    "Mr. Reeder"
    ]
   },
   {
@@ -456,6 +658,25 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 7336,
+   "passages": [
+    "“He’s been attacked—somebody tried to break into his house last night,” said Miss Gillette.",
+    "The other was still in Miss Gillette’s room—Mr. Reeder suspected that he was asleep, for it was some time before he opened the door to him.",
+    "As the footman placed a cup of soup before him, and the tall butler poured him out a glass of wine, Mr. Reeder looked at the glass, held it up to the light."
+   ],
+   "mentions": [
+    "Dr. Ingham",
+    "Inspector Gaylor",
+    "Jake",
+    "Joan",
+    "Miss Gillette",
+    "Mr. Benny Edelsheim",
+    "Mr. Gelpin",
+    "Mr. Ralph",
+    "Mr. Reeder",
+    "Mr. Seafield",
+    "Tommy"
    ]
   },
   {
@@ -494,6 +715,17 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1985,
+   "passages": [
+    "The boy was called aft to take charge of the engine, and Ligsey took the tiller.",
+    "Through the weather-beaten gate which opened at intervals to admit the builders’ carts was Shadwick Lane.",
+    "Mr. Reeder was an authority on poultry; he knew exactly why hens droop and cockerels’ combs go pink."
+   ],
+   "mentions": [
+    "Inspector Gaylor",
+    "Mr. Reeder",
+    "Public Prosecutor"
    ]
   },
   {
@@ -508,13 +740,6 @@
      "from_label": "Chapter 17"
     },
     {
-     "name": "Joe Attymar",
-     "also": [],
-     "line": "Joe Attymar’s house did not properly stand in the lane at all, and Shadwick Lane was only remotely interested in the barge-master, for the curious reason that he could reach his house and yard by Shadwick Passage, a tortuous alley that…",
-     "from": 17,
-     "from_label": "Chapter 17"
-    },
-    {
      "name": "Mr. Southers",
      "also": [
       "Mr. John Southers"
@@ -522,7 +747,25 @@
      "line": "It was then that Mr. Reeder saw that one of the contestants was Mr. John Southers.",
      "from": 18,
      "from_label": "Chapter 18"
+    },
+    {
+     "name": "Joe Attymar",
+     "also": [],
+     "line": "Joe Attymar’s house did not properly stand in the lane at all, and Shadwick Lane was only remotely interested in the barge-master, for the curious reason that he could reach his house and yard by Shadwick Passage, a tortuous alley that…",
+     "from": 17,
+     "from_label": "Chapter 17"
     }
+   ],
+   "words": 2044,
+   "passages": [
+    "Nevertheless, Mr. Reeder hardly felt it was the occasion to act either as mediator or timekeeper.",
+    "Joe Attymar brought bricks up the river—had been bringing them for many years—at a price slightly lower than his competitors.",
+    "He took from his pocket-book a card and handed it almost timorously to Ligsey."
+   ],
+   "mentions": [
+    "Johnny Southers",
+    "Mr. Desboyne",
+    "Mr. Reeder"
    ]
   },
   {
@@ -552,6 +795,59 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 2666,
+   "passages": [
+    "He turned in a short report to Scotland Yard, and went home to Brockley Road, overtaking Johnny Southers as he turned from Lewisham High Road.",
+    "Judges and certain barristers knew that he was at the call of the Public Prosecutor’s Department.",
+    "And it’s a bigger hole than I knew, because I’m terribly fond of Anna Welford, and she’s terribly unfond of me!"
+   ],
+   "mentions": [
+    "Joe Attymar",
+    "Johnny Southers",
+    "Ligsey",
+    "Mr. Desboyne",
+    "Mr. Reeder",
+    "Mr. Southers",
+    "Public Prosecutor"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 1649,
+   "passages": [
+    "It was not a pleasant sight that met Mr. Reeder’s eyes, though he was a man not easily sickened.",
+    "“I have not pinched Ligsey,” said Mr. Reeder, patting the boy gently on the back.",
+    "“Extraordinary,” said Mr. Reeder, and the mildness of the comment evidently irritated Inspector Gaylor."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Inspector Gaylor",
+    "Johnny Southers",
+    "Ligsey",
+    "Mr. Desboyne",
+    "Mr. Reeder",
+    "Mr. Southers"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 2039,
+   "passages": [
+    "Mr. Reeder pulled at his long nose and said he thought it was rather unpleasant.",
+    "Later came Gaylor, in a hurry to show him over the other rooms of the house.",
+    "“Nothing makes me laugh except the detectives in pictures,” said Mr. Reeder calmly."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Ligsey",
+    "Mr. Desboyne",
+    "Mr. Gaylor",
+    "Mr. Reeder"
    ]
   },
   {
@@ -588,6 +884,22 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 3016,
+   "passages": [
+    "He says Attymar kept him waiting for some time before he opened the door, and then only allowed him to come into the lobby.",
+    "After Anna had left, he went to Southers’ house and interviewed Johnny’s father.",
+    "“I haven’t told the press yet,” said Rosie, who had a surprisingly shrill voice for one so equipped by nature for the deeper tones."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Captain Attymar",
+    "Johnny Southers",
+    "Ligsey",
+    "Mr. Desboyne",
+    "Mr. Reeder",
+    "Mr. Southers",
+    "Public Prosecutor"
    ]
   },
   {
@@ -608,6 +920,22 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 3309,
+   "passages": [
+    "Clive Desboyne’s own study had, however, been left untouched by the decorators.",
+    "“I think I know His Highness,” said Mr. Reeder, who was a little ruffled that Gaylor should find it necessary to warn him against over-smearing fingerprints.",
+    "Mr. Reeder slipped his hand in his pocket and went cautiously along the length of the boat."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Inspector Gaylor",
+    "Ligsey",
+    "Mason",
+    "Mr. Desboyne",
+    "Mr. Gaylor",
+    "Mr. Reeder",
+    "Public Prosecutor"
    ]
   },
   {
@@ -635,19 +963,56 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 3527,
+   "passages": [
+    "“I’m afraid I haven’t that pleasure,” said Mr. Reeder, and the man chuckled.",
+    "And that, Mr. Reeder thought, would be very unfortunate.",
+    "Rain had fallen in the night: he made this interesting discovery before Desboyne returned."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Chief Constable",
+    "Johnny Southers",
+    "Ligsey",
+    "Mr. Desboyne",
+    "Mr. Reeder",
+    "Mr. Southers"
    ]
   },
   {
-   "chapter": 27,
-   "label": "Chapter 27",
-   "people": [
-    {
-     "name": "Mr. Reader",
-     "also": [],
-     "line": "Change (“I seldom read magazine stories,” said Mr. Reader ) to Reeder .",
-     "from": 27,
-     "from_label": "Chapter 27"
-    }
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 464,
+   "passages": [
+    "Mr. Reeder opened the wicket and Clive Desboyne stepped in.",
+    "Mr. Reeder took a step towards the window and cautiously craned his neck forward."
+   ],
+   "mentions": [
+    "Captain Attymar",
+    "Mr. Desboyne",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 2288,
+   "passages": [
+    "Personally, I believe that Ligsey knew very little, and could have told us very little.",
+    "“Where is Johnny?” she asked, almost before she was within talking distance, and he was amused.",
+    "She had a glimpse of the sheen of a stagnant backwater on her left, and then the car drew up before a forbidding looking door, and, stepping down, Clive Desboyne opened the door with his key."
+   ],
+   "mentions": [
+    "Anna Welford",
+    "Johnny Southers",
+    "Ligsey",
+    "Marlow",
+    "Mason",
+    "Mr. Desboyne",
+    "Mr. Reeder"
    ]
   }
  ]

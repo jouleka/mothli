@@ -1,7 +1,7 @@
 {
  "slug": "terror-keep",
  "rank": 294,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75949,
  "title": "Terror Keep",
  "author": "Edgar Wallace",
@@ -96,6 +96,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2520,
+   "passages": [
+    "“That is good news,” said Mr. Reeder, and added some banality about the value of periodical changes of air and the beauty of getting near to nature.",
+    "The faded eyes scarcely looked at Margaret as she stood meekly waiting whilst Mr. Daver spoke.",
+    "“It’s a beautiful room,” she said, and Mrs. Burton cast an apathetic eye round the apartment."
    ]
   },
   {
@@ -123,6 +129,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1326,
+   "passages": [
+    "And the smile was justified, for George knew most of the things that were happening in London or likely to happen.",
+    "“I want to tell the next policeman we meet,” she said, and Mr. Ravini, not unaccustomed to such threats, was amused.",
+    "Not that George examined these details with any care: they were rather familiar to him, for he knew Mr. J."
+   ],
+   "mentions": [
+    "Margaret Belman",
+    "Mr. Reeder"
    ]
   },
   {
@@ -164,6 +180,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2804,
+   "passages": [
+    "“It is very beautiful,” she said, without enthusiasm, “but it is rather far away from London.”",
+    "“I don’t think, my dear—Miss—um—Margaret, that I wish to look ten years younger,” said Mr. Reeder.",
+    "Olga Crewe she had not seen, and now she would have turned away, but the girl moved across to intercept her."
+   ],
+   "mentions": [
+    "George",
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Ravini",
+    "Mr. Reeder",
+    "Mrs. Burton"
    ]
   },
   {
@@ -200,6 +230,15 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2091,
+   "passages": [
+    "The policeman who stood on the corner where Bennett Street meets Hyde Lane had the world to himself.",
+    "There is a lady over there—Mrs. Fornese… alone… heard somebody in the house.",
+    "Wondering, the officer obeyed, and came back, handing a long cherrywood stick with a crooked handle to Mr. Reeder, who examined it in the light of his lamp."
+   ],
+   "mentions": [
+    "Mr. Reeder"
    ]
   },
   {
@@ -213,6 +252,41 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2225,
+   "passages": [
+    "“You think, then,” said the puzzled Simpson, “that the people, whoever they were, rented the house——”",
+    "“If that old So-and-so knew half he pretends to know, I’d be taking the first train to Bordighera,” he said.",
+    "Presently he heard a step on the flagged floor and rose to meet the eyes of Margaret Belman."
+   ],
+   "mentions": [
+    "George",
+    "Georgio",
+    "Inspector Simpson",
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Ravini",
+    "Mr. Reeder",
+    "Mr. Simpson",
+    "Mrs. Burton"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1118,
+   "passages": [
+    "Margaret saw them in the evening, leaning over the cliff wall, and George Ravini seemed remarkably pleased with himself.",
+    "He smoothed back his dark hair and she saw his hand trembling so much that the Luck Stones flickered and flashed like fire.",
+    "If Ravini was not leaving that morning, or Mr. Daver would not ask him to go, she would leave for London that night."
+   ],
+   "mentions": [
+    "George",
+    "Margaret Belman",
+    "Miss Olga Crewe",
+    "Mr. Daver",
+    "Mr. Ravini"
    ]
   },
   {
@@ -226,6 +300,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1844,
+   "passages": [
+    "A City policeman saw the cars depart, but accepted the presence of the uniformed men and did not challenge the drivers.",
+    "For example, Mr. Simpson, when I think of you, I have an instinctive, shadowy thought of a prize ring where I first had the pleasure of seeing you.",
+    "For somehow he knew that if the Flack gang were after this shipment to Australia, it was necessary that the gold should be carried in one vehicle."
+   ],
+   "mentions": [
+    "Margaret Belman",
+    "Mr. Flack",
+    "Mr. Ravini",
+    "Mr. Reeder",
+    "Mr. Simpson"
    ]
   },
   {
@@ -239,6 +326,23 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2854,
+   "passages": [
+    "London heard the news of John Flack’s escape and grew fearful or indignant according to its several temperaments.",
+    "The operator of the office exchange told him that there was a call from Horsham.",
+    "“Forgive me if I seem to repeat myself, but I would again remind you that Mr. Flack’s specialty is bullion, if I remember aright,” he said."
+   ],
+   "mentions": [
+    "George",
+    "Georgio",
+    "Inspector Simpson",
+    "Lew",
+    "Mr. Daver",
+    "Mr. Flack",
+    "Mr. Ravini",
+    "Mr. Reeder",
+    "Mr. Simpson"
    ]
   },
   {
@@ -280,6 +384,38 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6016,
+   "passages": [
+    "“He looks old,” said Mr. Daver, and Margaret had to agree that the newspaper portrait was not a very flattering one.",
+    "At the head of the stairs they came to a broad corridor; Daver, stopping before the door of No. 7, inserted a key.",
+    "“I shall now write steadily till two o’clock,” said Mr. Reeder, glancing at his watch."
+   ],
+   "mentions": [
+    "George",
+    "Margaret Belman",
+    "Miss Olga Crewe",
+    "Mr. Daver",
+    "Mr. Ravini",
+    "Mr. Reeder",
+    "Mrs. Burton"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1338,
+   "passages": [
+    "The arm fascinated Mr. Reeder: he scarcely looked at anything else.",
+    "Mr. Reeder went back to the far side of his bed, pulled up a chair and sat down.",
+    "“I don’t know, but I have an uncomfortable feeling that somebody has been trying to break into this house,” said Mr. Daver."
+   ],
+   "mentions": [
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Reeder",
+    "Mrs. Burton"
    ]
   },
   {
@@ -300,6 +436,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6236,
+   "passages": [
+    "If Larmes Keep was the headquarters of the Flack gang, in what manner and for what reason had Olga Crewe been brought into the confederation?",
+    "“Hum!” said Mr. Reeder, searched in his pockets, brought out a two-shilling piece, poised the silver coin carefully and let it drop.",
+    "Mr. Reeder did not ask the name of the bridegroom, nor was he mentioned, for he was pretty certain that he knew that fortunate man."
+   ],
+   "mentions": [
+    "Inspector Simpson",
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Reeder",
+    "Mrs. Burton"
    ]
   },
   {
@@ -313,6 +463,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3231,
+   "passages": [
+    "Five minutes later Mr. Reeder locked the door of his room and went downstairs to the waiting party.",
+    "The Rev. Mr. Dean got up from the table, put his hand in his pocket and took out some money.",
+    "“I am rather glad,” said Mr. Reeder, speaking his thoughts aloud, “that Miss—um—Margaret is on her way to London!”"
+   ],
+   "mentions": [
+    "Big Bill",
+    "Colonel Hothling",
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Dean",
+    "Mr. Flack",
+    "Mr. Reeder",
+    "Mrs. Burton"
    ]
   },
   {
@@ -340,6 +507,16 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1776,
+   "passages": [
+    "Each of the eight men guarding this treasure was passed under review by a high officer of Scotland Yard who knew every one personally.",
+    "“I am afraid it is,” said Mr. Reeder, and inspected the worn hose leading from its iron spindles.",
+    "“Now I think I will go and interview Miss Belman and set her mind at rest,” he said."
+   ],
+   "mentions": [
+    "Mr. Reeder",
+    "Mr. Simpson"
    ]
   },
   {
@@ -360,6 +537,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2781,
+   "passages": [
+    "“I don’t know, miss,” said Gray diplomatically.",
+    "Margaret Belman did not realise how near to death she had been till the dawn came up.",
+    "Across the shoulder of rock running to the sea she saw the white houses of Siltbury, and the sight gave her courage."
+   ],
+   "mentions": [
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Reeder",
+    "Mr. Simpson",
+    "Yard"
    ]
   },
   {
@@ -373,6 +563,69 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2062,
+   "passages": [
+    "It was the hour after lunch, and Daver was sitting at his desk, twiddling his thumbs, when the door was pushed open unceremoniously and Mr. Reeder came in.",
+    "By the time Reeder had kicked an overturned chair from his path and opened the door, Daver had disappeared.",
+    "It came from the direction of the room he had left, and he recognised Daver’s voice."
+   ],
+   "mentions": [
+    "Inspector Simpson",
+    "Margaret Belman",
+    "Mr. Daver",
+    "Mr. Reeder",
+    "Mr. Simpson",
+    "Mrs. Burton"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1196,
+   "passages": [
+    "When Margaret Belman recovered consciousness she was in the open air, lying in a little recess, effectively hidden from the mouth of the cave.",
+    "“Do you know what has happened to Mr. Ravini?” she asked, and he shook his head.",
+    "Night after night as I lay in bed in that dreadful place I said to myself: ‘I must go out and settle Olga’s future."
+   ],
+   "mentions": [
+    "Margaret Belman",
+    "Mr. Ravini",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3973,
+   "passages": [
+    "Apparently this curious gallery led back to the far end of the cave, but before they reached the opening Brill signalled her to halt.",
+    "She woke heavily and found Brill shaking her shoulder.",
+    "In the darkness she passed it, and she was soon a considerable distance beyond the place where Brill had left her."
+   ],
+   "mentions": [
+    "Margaret Belman",
+    "Mr. Reeder",
+    "Mrs. Burton"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2661,
+   "passages": [
+    "It came through as Reeder entered the room, and he took the instrument from his subordinate’s hand.",
+    "Then Olga said something that he could not hear, and Mrs. Burton’s voice took on her old whine of complaint.",
+    "By the time he came to the end of the passage overlooking the great cave, the two women and Flack had disappeared."
+   ],
+   "mentions": [
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Reeder",
+    "Mrs. Burton"
    ]
   },
   {
@@ -400,6 +653,18 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2529,
+   "passages": [
+    "“Let me down: I can walk,” said the husky voice of Olga Crewe, and Reeder lowered her gently to her feet.",
+    "“Fix your belt to the rod, hold fast to the nearest rung, and I will climb up over you,” said Mr. Reeder.",
+    "The dust had been washed from her face, and she was conscious, but still in that half-bemused condition in which Reeder had found her."
+   ],
+   "mentions": [
+    "Big Bill",
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Reeder"
    ]
   },
   {
@@ -413,6 +678,34 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1053,
+   "passages": [
+    "He came to Larmes Keep because he”—she hesitated—“well, he was rather fond of Miss Belman.",
+    "And of course I was horrified, for I knew why Daver had allowed him to come.",
+    "Naturally, Ravini, being what he was, saw another reason for the invitation."
+   ],
+   "mentions": [
+    "Larmes Keep",
+    "Margaret Belman",
+    "Mr. Reeder"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1106,
+   "passages": [
+    "Miss Margaret Belman decided to take a holiday in the only pleasure resort that seemed worth while or endurable.",
+    "He took her hand with great gentleness as though he were handling a rare objet d’art , and played with her fingers awkwardly.",
+    "“Dear me!” said Mr. Reeder breathlessly, a few seconds later."
+   ],
+   "mentions": [
+    "Lew",
+    "Margaret Belman",
+    "Mr. Ravini",
+    "Mr. Reeder"
    ]
   }
  ]

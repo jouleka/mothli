@@ -1,7 +1,7 @@
 {
  "slug": "kidnapped",
  "rank": 169,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 421,
  "title": "Kidnapped",
  "author": "Robert Louis Stevenson",
@@ -62,6 +62,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1756,
+   "passages": [
+    "“Are ye sorry to leave Essendean?” said he, after awhile.",
+    "“Be soople, Davie, in things immaterial,” said he.",
+    "That which he had called cubical, I had never had much doubt of; sure enough it was a little Bible, to carry in a plaid-neuk."
    ]
   },
   {
@@ -91,6 +97,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1956,
+   "passages": [
+    "But after two, or maybe three, had given me the same look and the same answer, I began to take it in my head there was something strange about the Shaws itself.",
+    "The nearer I got to the house the drearier it appeared The nearer I got to that, the drearier it appeared.",
+    "Why, in my father’s house on Essen-Waterside, the fire and the bright lights would show a mile away, and the door open to a beggar’s knock!"
+   ],
+   "mentions": [
+    "Mr. Campbell"
    ]
   },
   {
@@ -111,6 +126,30 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2682,
+   "passages": [
+    "Half-a-dozen dishes stood upon the shelves; the table was laid for supper with a bowl of porridge, a horn spoon, and a cup of small beer.",
+    "“Hoot-toot!” said Uncle Ebenezer, “there’s a fine moon.”",
+    "“This is no the way,” he said, looking wickedly at a corner of the floor—“this is no the way to win my favour, David.”"
+   ],
+   "mentions": [
+    "Mr. Balfour"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 3000,
+   "passages": [
+    "In a room next door to the kitchen, where he suffered me to go, I found a great number of books, both Latin and English, in which I took great pleasure all the afternoon.",
+    "The wind was still moaning in the distance, though never a breath of it came near the house of Shaws.",
+    "Now, whether my uncle thought the crash to be the sound of my fall, or whether he heard in it God’s voice denouncing murder, I will leave you to guess."
+   ],
+   "mentions": [
+    "Davie",
+    "Ebenezer"
    ]
   },
   {
@@ -156,6 +195,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2433,
+   "passages": [
+    "All aglow from my bath, I sat down once more beside the fire, which I replenished, and began gravely to consider my position.",
+    "I’ve brought a letter from old Heasyoasy to Mr. Belflower.",
+    "He told me his name was Ransome, and that he had followed the sea since he was nine, but could not say how old he was, as he had lost his reckoning."
+   ],
+   "mentions": [
+    "Davie",
+    "Ebenezer"
    ]
   },
   {
@@ -176,6 +225,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1896,
+   "passages": [
+    "“Captain Hoseason,” returned my uncle, “you keep your room unco hot.”",
+    "This threw me back on Ransome, who seemed the least wicked of that gang, and who soon came out of the inn and ran to me, crying for a bowl of punch.",
+    "“Ay,” said Hoseason, with a sudden grimness, “that’s the point.”"
+   ],
+   "mentions": [
+    "Captain Hoseason",
+    "Covenant",
+    "Ebenezer",
+    "Mr. Balfour",
+    "Mr. Rankeillor"
    ]
   },
   {
@@ -198,6 +260,37 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2736,
+   "passages": [
+    "Neither said a word; but the first set to and examined me, and dressed my wound as before, while Hoseason looked me in my face with an odd, black look.",
+    "“It seems it is the talk that you can understand,” said Mr. Riach, looking him steadily in the face.",
+    "Indeed, I found there was a strange peculiarity about our two mates: that Mr. Riach was sullen, unkind, and harsh when he was sober, and Mr. Shuan would not hurt a fly except when he was drinking."
+   ],
+   "mentions": [
+    "Captain Hoseason",
+    "Covenant",
+    "Mr. Campbell",
+    "Mr. Rankeillor",
+    "Mr. Shuan",
+    "Ransome"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1942,
+   "passages": [
+    "For my part, who had been so long shut in the dark and knew nothing of head-winds, I thought we might be half-way or more across the Atlantic.",
+    "Mr. Shuan was on his feet in a trice; he still looked dazed, but he meant murder, ay, and would have done it, for the second time that night, had not the captain stepped in between him and his victim.",
+    "As for Mr. Shuan, the drink or his crime, or the two together, had certainly troubled his mind."
+   ],
+   "mentions": [
+    "Captain Hoseason",
+    "Mr. Riach",
+    "Mr. Shuan",
+    "Ransome"
    ]
   },
   {
@@ -246,6 +339,54 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "Maybe about ten at night, I was serving Mr. Riach and the captain at their supper, when the ship struck something with a great sound, and we heard voices singing out.",
+    "“Little enough, to be sure,” said Hoseason; and then, “if they knew,” he added, drily.",
+    "“David Balfour,” said I; and then, thinking that a man with so fine a coat must like fine people, I added for the first time, “of Shaws.”"
+   ],
+   "mentions": [
+    "Captain Hoseason",
+    "Covenant",
+    "David Balfour",
+    "Mr. Campbell",
+    "Mr. Riach",
+    "Ransome"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2577,
+   "passages": [
+    "The captain said nothing to Alan, but he looked over at me with an ugly look.",
+    "“There’s one of your Whigs for ye!” cried Alan; and then turning to me, he asked if I had done much execution.",
+    "Mr. Shuan and five more were either killed outright or thoroughly disabled; but of these, two fell by my hand, the two that came by the skylight."
+   ],
+   "mentions": [
+    "Alan",
+    "Mr. Riach",
+    "Mr. Shuan"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1606,
+   "passages": [
+    "“He means none, David,” returned Mr. Riach, “and if he did, I’ll tell ye the honest truth, we couldnae get the men to follow.”",
+    "Unless there’s naebody speaks English in that town, I have a bonny tale for them.",
+    "“But see, sir, where we lie, we are but a few hours’ sail from Ardnamurchan,” said Hoseason."
+   ],
+   "mentions": [
+    "Alan",
+    "Captain Hoseason",
+    "Davie",
+    "Mr. Riach",
+    "Mr. Shuan"
    ]
   },
   {
@@ -266,6 +407,49 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3290,
+   "passages": [
+    "All day the breeze held in the same point, and rather freshened than died down; and towards afternoon, a swell began to set in from round the outer Hebrides.",
+    "“Ay, but Ardshiel is the captain of the clan,” said he, which scarcely cleared my mind.",
+    "“Opinion here or opinion there,” said I, “it’s a kent thing that Christianity forbids revenge.”"
+   ],
+   "mentions": [
+    "Alan",
+    "King George",
+    "Mr. Campbell"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2171,
+   "passages": [
+    "“Truly, sir, I am nae pilot,” said Alan; “but it sticks in my mind there are ten miles of them.”",
+    "As we got nearer to the turn of the land the reefs began to be sown here and there on our very path; and Mr. Riach sometimes cried down to us to change the course.",
+    "Presently I observed Mr. Riach and the seamen busy round the skiff, and, still in the same blank, ran over to assist them; and as soon as I set my hand to work, my mind came clear again."
+   ],
+   "mentions": [
+    "Alan",
+    "Captain Hoseason",
+    "Covenant",
+    "Mr. Riach",
+    "Ransome"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 3546,
+   "passages": [
+    "But not three yards from shore, I plumped in head over ears; and if ever I was heard of more, it was rather by God’s grace than my own prudence.",
+    "And on the other hand, over the low country of the Ross, I saw smoke go up, morning and evening, as if from a homestead in a hollow of the land.",
+    "“Yes, yes—yes, yes,” says he, and then he looked at the other men, as much as to say, “I told you I spoke English,” and began again as hard as ever in the Gaelic."
+   ],
+   "mentions": [
+    "Alan"
    ]
   },
   {
@@ -286,6 +470,16 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3062,
+   "passages": [
+    "With what little English he had, he gave me to understand that my shipmates had got safe ashore, and had broken bread in that very house on the day after.",
+    "But these Highland beggars stood on their dignity, asked alms only to buy snuff (by their account) and would give no change.",
+    "Would ye believe me now, that before the Act came out, and when there were weepons in this country, I could shoot?"
+   ],
+   "mentions": [
+    "Alan",
+    "Jacobite"
    ]
   },
   {
@@ -315,6 +509,20 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2799,
+   "passages": [
+    "The men gave way, however, with a good will, the passengers taking spells to help them, and the whole company giving the time in Gaelic boat-songs.",
+    "On his part, he told me much of his work and the people he worked among, the hiding priests and Jacobites, the Disarming Act, the dress, and many other curiosities of the time and place.",
+    "Accordingly we shook hands upon the bargain, and came in the afternoon to a small house, standing alone by the shore of the Linnhe Loch."
+   ],
+   "mentions": [
+    "Alan",
+    "Covenant",
+    "Highlanders",
+    "Jacobite",
+    "Mr. Balfour",
+    "Mr. Campbell"
    ]
   },
   {
@@ -337,6 +545,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2144,
+   "passages": [
+    "At last we came so near the point of land at the entering in of Loch Leven that I begged to be set on shore.",
+    "“And what seek ye in Aucharn?” said Colin Roy Campbell of Glenure, him they called the Red Fox; for he it was that I had stopped.",
+    "Just inside the shelter of the trees I found Alan Breck standing, with a fishing-rod."
+   ],
+   "mentions": [
+    "Alan",
+    "King George",
+    "Mr. Campbell",
+    "Mr. Henderland"
    ]
   },
   {
@@ -350,6 +570,23 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3041,
+   "passages": [
+    "“I will hardly twine from ye, David, without some kind of reason for the same,” said Alan, mighty gravely.",
+    "Mr. Henderland’s words came back to me: that we ourselves might take a lesson by these wild Highlanders.",
+    "It was seven against one; in that part of the shore there was no rock that Alan could set his back to; and the sailors began to spread out and come behind him."
+   ],
+   "mentions": [
+    "Alan",
+    "Captain Hoseason",
+    "Covenant",
+    "Glenure",
+    "Highlanders",
+    "James Stewart",
+    "Mr. Balfour",
+    "Mr. Henderland",
+    "Mr. Riach"
    ]
   },
   {
@@ -363,6 +600,17 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2413,
+   "passages": [
+    "The way we went was over rough mountainsides; and though Alan pushed on with an assured manner, I could by no means see how he directed himself.",
+    "By the time I came back Alan must have told his story; for it seemed understood that I was to fly with him, and they were all busy upon our equipment.",
+    "“This is unco hard on me that brought him here, James,” said he, throwing his head back."
+   ],
+   "mentions": [
+    "Alan",
+    "James Stewart",
+    "King George"
    ]
   },
   {
@@ -376,6 +624,52 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3349,
+   "passages": [
+    "The next minute Alan had set the brandy bottle to my lips, and forced me to drink about a gill, which sent the blood into my head again.",
+    "All this while Alan had not said a word, and had run and climbed with such a savage, silent frenzy of hurry, that I knew that he was in mortal fear of some miscarriage.",
+    "“As well one death as another,” said Alan, and slipped over the edge and dropped on the ground on the shadowy side."
+   ],
+   "mentions": [
+    "Alan",
+    "David Balfour",
+    "Davie",
+    "Ransome"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2772,
+   "passages": [
+    "“It will be many a long day,” Alan said to me on our first morning, “before the red-coats think upon seeking Corrynakiegh; so now we must get word sent to James, and he must find the siller for us.”",
+    "So he will say to himsel’, The clan is not to rise, but there is something .",
+    "Lastly, the bouman took himself off by one way; and Alan and I (getting our chattels together) struck into another to resume our flight."
+   ],
+   "mentions": [
+    "Alan",
+    "Duncan Stewart",
+    "James Stewart",
+    "Mr. Balfour",
+    "Mrs. Stewart"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2973,
+   "passages": [
+    "To the south it’s all Campbells, and no to be thought of.",
+    "“But, Alan,” cried I, “that will take us across the very coming of the soldiers!”",
+    "He gave me one look as much as to say, “Well done, David!” and off he set again at his top speed."
+   ],
+   "mentions": [
+    "Alan",
+    "David Balfour",
+    "King George"
    ]
   },
   {
@@ -396,6 +690,19 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3148,
+   "passages": [
+    "“Well, Mr. Stewart, come awa’, sir!” said he, “and bring in your friend that as yet I dinna ken the name of.”",
+    "“Sir,” said I, “I am very wearied, as Alan says; and what’s more, as you are a man that likely has sons of your own, I may tell you it was a promise to my father.”",
+    "When I returned, he and Alan had laid the cards aside, and were questioning a gillie; and the chief turned about and spoke to me in the Gaelic."
+   ],
+   "mentions": [
+    "Alan",
+    "David Balfour",
+    "King George",
+    "Mr. Balfour",
+    "Mr. Stewart"
    ]
   },
   {
@@ -409,6 +716,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3821,
+   "passages": [
+    "At last, upon the other side of Loch Errocht, going over a smooth, rushy place, where the walking was easy, he could bear it no longer, and came close to me.",
+    "“Ye had better let me take your pack,” said he, for perhaps the ninth time since we had parted from the scout beside Loch Rannoch.",
+    "He listened, smiling evilly, as I could see by the starlight; and when I had done he began to whistle a Jacobite air."
+   ],
+   "mentions": [
+    "Alan",
+    "Cluny",
+    "Davie",
+    "Jacobite",
+    "Mr. Stewart",
+    "Ransome"
    ]
   },
   {
@@ -443,6 +764,18 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2547,
+   "passages": [
+    "Here were Stewarts and Maclarens, which came to the same thing, for the Maclarens followed Alan’s chief in war, and made but one clan with Appin.",
+    "Just in the door, he met Alan coming in; and the two drew back and looked at each other like strange dogs.",
+    "“I have made bolder words good before now,” returned Robin, “and that against better adversaries.”"
+   ],
+   "mentions": [
+    "Alan",
+    "David Balfour",
+    "James Stewart",
+    "Mr. Stewart"
    ]
   },
   {
@@ -463,6 +796,20 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3985,
+   "passages": [
+    "Our money was now run to so low an ebb that we must think first of all on speed; for if we came not soon to Mr. Rankeillor’s, or if when we came there he should fail to help me, we must surely starve.",
+    "As we went, I kept looking across the water and sighing to myself; and though I took no heed of it, Alan had fallen into a muse.",
+    "Alan in high good humour at the furthering of his schemes, and I in bitter dudgeon at being called a Jacobite and treated like a child."
+   ],
+   "mentions": [
+    "Alan",
+    "David Balfour",
+    "Davie",
+    "Jacobite",
+    "King George",
+    "Mr. Rankeillor"
    ]
   },
   {
@@ -490,6 +837,25 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2879,
+   "passages": [
+    "“And where have you come from, Mr. David Balfour?” he asked, looking me pretty drily in the face.",
+    "“Did you ever meet a man of the name of Hoseason?” asked Mr. Rankeillor.",
+    "Even strange outlandish Gaelic names, heard for that time only, he remembered and would remind me of, years after."
+   ],
+   "mentions": [
+    "Alan",
+    "Captain Hoseason",
+    "Cluny",
+    "David Balfour",
+    "Ebenezer",
+    "Highlanders",
+    "James Stewart",
+    "Mr. Balfour",
+    "Mr. Campbell",
+    "Mr. Ebenezer",
+    "Mr. Rankeillor"
    ]
   },
   {
@@ -510,6 +876,23 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2764,
+   "passages": [
+    "Mr. Ebenezer, who was the admired and the beloved, and the spoiled one, made, no doubt, mighty certain of the victory; and when he found he had deceived himself, screamed like a peacock.",
+    "Anyhow, this piece of Quixotry on your father’s part, as it was unjust in itself, has brought forth a monstrous family of injustices.",
+    "At last we were clear of the houses, and began to go along the side of the haven and towards the Hawes Inn and the Ferry pier, the scene of my misfortune."
+   ],
+   "mentions": [
+    "Alan",
+    "Covenant",
+    "David Balfour",
+    "Ebenezer",
+    "Mr. Balfour",
+    "Mr. Ebenezer",
+    "Mr. Rankeillor",
+    "Mr. Thomson",
+    "Ransome"
    ]
   },
   {
@@ -523,6 +906,23 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2420,
+   "passages": [
+    "“Is that yoursel’, Mr. Balfour?” returned Alan, stepping back and looking up into the darkness.",
+    "“Ay, ay,” said Alan, “I see what ye would be at: pretending ye don’t care, to make the ransom smaller.”",
+    "“That’s no fault of mine nor yet of yours,” said Alan; “nor yet of Hoseason’s, if he’s a man that can be trusted.”"
+   ],
+   "mentions": [
+    "Alan",
+    "Captain Hoseason",
+    "Ebenezer",
+    "James Stewart",
+    "Mr. Balfour",
+    "Mr. Ebenezer",
+    "Mr. Rankeillor",
+    "Mr. Thomson",
+    "Torrance"
    ]
   },
   {
@@ -538,6 +938,21 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1421,
+   "passages": [
+    "The D. of A. is doubtless an excellent nobleman; but, Mr. David, timeo qui nocuere deos .",
+    "Thereupon he took his farewell, and set out with Torrance for the Ferry, while Alan and I turned our faces for the city of Edinburgh.",
+    "Well, good-by, said Alan, and held out his left hand “Good-bye,” said I, and gave the hand a little grasp, and went off down hill."
+   ],
+   "mentions": [
+    "Alan",
+    "Argyle",
+    "James Stewart",
+    "Mr. Balfour",
+    "Mr. Rankeillor",
+    "Mr. Thomson",
+    "Torrance"
    ]
   }
  ]

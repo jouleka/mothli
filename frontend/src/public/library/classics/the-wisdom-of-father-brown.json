@@ -1,7 +1,7 @@
 {
  "slug": "the-wisdom-of-father-brown",
  "rank": 80,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 223,
  "title": "The Wisdom of Father Brown",
  "author": "G. K. Chesterton",
@@ -138,6 +138,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 8386,
+   "passages": [
+    "The priest sat down within a yard or two, and Muscari turned his aquiline nose on him in an instantaneous irritation.",
+    "Maurice Brun cleared his throat and said: “Of course we must help the master in every way, but—”",
+    "“I don’t know that either,” answered Brown, with a face of blank bewilderment."
    ]
   },
   {
@@ -223,6 +229,15 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6421,
+   "passages": [
+    "The covered passage opened at one end on one of the steep streets of the Adelphi, and at the other on a terrace overlooking the sunset-coloured river.",
+    "“I must show this stupid man where to go,” said Aurora in a whisper to Seymour, and ran out to the threshold to speed the parting guest.",
+    "Sir Wilson Seymour gave evidence as he did everything else that he did at all—not only well, but perfectly."
+   ],
+   "mentions": [
+    "Father Brown"
    ]
   },
   {
@@ -283,6 +298,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 5946,
+   "passages": [
+    "Lord Falconroy’s travels began before his ancient feudal title was resurrected, he was in the Republic in his youth, and fashion murmurs a sly reason for his return.",
+    "Let us suppose, then, that our friend with the cropped hair came to kill Falconroy and not Todd.",
+    "Mr Usher prided himself on having seen most of the roughest specimens in the State, but he thought he had never seen such a baboon dressed as a scarecrow as this."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -338,6 +363,16 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 6216,
+   "passages": [
+    "“The wax always spots like that just a little in this weather,” answered Father Brown with entire simplicity.",
+    "Poor Giles was the same; and I think the atmosphere of coins might count in excuse for him; though he really did wrong and nearly went to prison.",
+    "With my fear and courage re-awakened together, I rushed at the window and then recoiled with a strangled scream that any man but Arthur must have heard."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -418,6 +453,16 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 5409,
+   "passages": [
+    "Another tradition says that Cavaliers just after James I began to wear their hair long only to cover the ear of the first Lord Exmoor.",
+    "Now Dr Mull told his story with rather wild theatrical gestures, and with a passion I think at least partisan.",
+    "The Duke came round the corner and resumed his seat at the head of the table with all his native dignity."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Simon"
    ]
   },
   {
@@ -471,6 +516,17 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 7415,
+   "passages": [
+    "When Flambeau pointed out a rock shaped like a dragon, he looked at it and thought it very like a dragon.",
+    "“But it seems rather odd,” said Flambeau, “that it should exactly confirm the old legend.”",
+    "“The sign of the flaming tower,” said Father Brown, and sent the driving water from his hose into the heart of the red patch."
+   ],
+   "mentions": [
+    "Arthur",
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -500,6 +556,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 5808,
+   "passages": [
+    "“I suppose,” said Father Brown, turning up his coat-collar and drawing a woollen scarf rather closer round his neck, “that we are approaching a pleasure resort.”",
+    "“Sometimes,” said Flambeau, looking after him, “I’m not surprised that they lynch them.”",
+    "“I say there will be one thousand nine-hundred and ninety-nine of them left alive when they have seen it,” said Father Brown."
+   ],
+   "mentions": [
+    "Father Brown",
+    "Flambeau"
    ]
   },
   {
@@ -549,6 +615,15 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 5274,
+   "passages": [
+    "“Yes,” answered Father Brown; “I thought I had better look in, in case anything was the matter.”",
+    "The only other person he even admitted to be a judge of an omelette was his friend Cray—and as Brown remembered this, he turned to look for the other officer.",
+    "“Has Major Putnam,” he asked, “got any Eastern curios, idols, weapons and so on, from which one might get a hint?”"
+   ],
+   "mentions": [
+    "Father Brown"
    ]
   },
   {
@@ -621,6 +696,15 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4999,
+   "passages": [
+    "He was the emissary in England of the colossal American daily called the Western Sun—also humorously described as the “Rising Sunset”.",
+    "The moonlight discoloured everything, against Dalroy’s red hair his wan face looked not so much white as pale green.",
+    "Then he looked at her and immediately said: “I see you know about Sir Claude.”"
+   ],
+   "mentions": [
+    "Father Brown"
    ]
   }
  ]

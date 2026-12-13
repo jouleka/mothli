@@ -1,7 +1,7 @@
 {
  "slug": "the-first-book-of-adam-and-eve",
  "rank": 256,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 398,
  "title": "The First Book of Adam and Eve",
  "author": "Rutherford Hayes Platt",
@@ -46,6 +46,35 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 436,
+   "passages": [
+    "Among them are righteous ones who will die, whose souls God would raise at the last day; when all of them will return to their flesh, bathe in the water of that sea, and repent of their sins."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 192,
+   "passages": [
+    "- Adam and Eve faint when they leave the Garden. God sends His Word to encourage them. 1 But when our father…"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 545,
+   "passages": [
+    "So they fell on their faces, trembled with fear.",
+    "For He had told him how He would save him."
+   ],
+   "mentions": [
+    "Adam"
    ]
   },
   {
@@ -59,6 +88,26 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 309,
+   "passages": [
+    "And they walked and went gently down into the Cave of Treasures."
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 433,
+   "passages": [
+    "This prevented him from seeing either heaven or God's creatures."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
    ]
   },
   {
@@ -72,6 +121,105 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 330,
+   "passages": [
+    "But after they had sorely roused My anger, I punished them with grievous plagues, until they repent."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 364,
+   "passages": [
+    "- The beasts are appeased. 1 When Adam and Eve heard these words from God, they cried and sobbed yet more; but…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 160,
+   "passages": [
+    "- The \"Bright Nature\" of man is taken away.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 322,
+   "passages": [
+    "- Water from the Tree of Life. Adam and Eve near drowning.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 251,
+   "passages": [
+    "- Their bodies need water after they leave the garden.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 301,
+   "passages": [
+    "Neither could she see Adam, but heard the noise he made."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "Yet now since we came into this cave, darkness has covered us, and separated us from each other, so that I do not see her, and she does not see me."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 682,
+   "passages": [
+    "But, O Adam, I have made the day, and have placed the sun in it to give light; in order that you and your children should do your work.",
+    "Yet I knew that Satan, who deceived himself, would also deceive you."
+   ],
+   "mentions": [
+    "Adam"
    ]
   },
   {
@@ -85,6 +233,607 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 249,
+   "passages": [
+    "- The earliest prophesy of the coming of Christ.…"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 62,
+   "passages": [
+    "- Adam and Eve grieve over the suffering of God to save them from their sins.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 352,
+   "passages": [
+    "He thought God meant to plague him therewith all the days He had decreed for him."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 246,
+   "passages": [
+    "Instead of feeding on the best food, now it turned to eat the dust."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 273,
+   "passages": [
+    "Then with its great strength, it threw down Adam and Eve and squeezed them, and tried to kill them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 196,
+   "passages": [
+    "- Beasts made subject to Adam.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 118,
+   "passages": [
+    "- Adam wishes to protect Eve.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 207,
+   "passages": [
+    "- Adam and Eve attempt suicide.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 253,
+   "passages": [
+    "- Adam in a gracious mood.…"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 405,
+   "passages": [
+    "The Holy Men of old said remit and forgive unto all men whatsoever they have done unto me."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "But He wondered at them; and accepted their offerings."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 242,
+   "passages": [
+    "- God represented as merciful and loving. The establishing of worship.…"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 648,
+   "passages": [
+    "But when they got closer to it and saw it from a distance, heavy sorrow fell on Adam and Eve when they looked at it.",
+    "They returned into the cave after their custom, while tears flowed from their eyes, sorrow and wailing came from their hearts, and they wished their soul would leave their body."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 667,
+   "passages": [
+    "And he shed light into the cave, until the cave glistened over Adam and Eve; while his hosts began to sing praises.",
+    "This is Satan and his hosts; he wishes to deceive you as he deceived you at first."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 337,
+   "passages": [
+    "- The Devil pretends to lead Adam and Eve to the water to bathe.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 262,
+   "passages": [
+    "But they saw none of the host which time after time were by them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 344,
+   "passages": [
+    "The incense was from the eastern border of the garden; and the myrrh from the western border, from where bitterness came over Adam."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 471,
+   "passages": [
+    "He and Eve worshipped Him and gave Him thanks, because He had dealt mercifully with them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 275,
+   "passages": [
+    "Adam also went down into the water; and they stood praying; and besought the Lord to forgive them their offense, and to restore them to their former state."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 518,
+   "passages": [
+    "God is favorable to you, and He sent me to Adam.",
+    "Then Satan hid himself from her, and she saw him no more."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 945,
+   "passages": [
+    "Their bodies were lean, and they were parched from hunger and thirst, from fasting and praying, and from their heavy sorrow on account of their transgression.",
+    "But You gave me understanding and knowledge, and a pure heart and a right mind from you, that I should name them after Thine own mind regarding the naming of them."
+   ],
+   "mentions": [
+    "Adam",
+    "Creator",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 76,
+   "passages": [
+    "…Then God looked again at Adam and his crying and groaning, and the Word of God came to him, and said to…"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 247,
+   "passages": [
+    "But now Adam trembled before the angels and was afraid of them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 353,
+   "passages": [
+    "O God, we transgressed against You one hour, and all these trials and sorrows have come over us until this day."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 157,
+   "passages": [
+    "At that time I will give you fruit from the Tree of Life, and you will eat, and live forever, you, and Eve, and your righteous descendants."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 162,
+   "passages": [
+    "- Adam is cautious—but too late.…"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 82,
+   "passages": [
+    "And why didn't you have this fear before you transgressed?"
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 438,
+   "passages": [
+    "There we will pray to God, and ask Him to give us some of the Water of Life to drink."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 459,
+   "passages": [
+    "This is believed to be a reference to the cross whereby Christ bled profusely above the people below."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 611,
+   "passages": [
+    "And where shall we flee from before the face of the Lord?",
+    "Or where God will prevent us from beholding Him, because we have transgressed His commandment, and because we have made requests of Him at all times?"
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 373,
+   "passages": [
+    "But the fire went on burning around the cave like a coal-fire the whole day; which was the forty-sixth day Adam and Eve had spent since they came out of the garden."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 490,
+   "passages": [
+    "Then God called with His Word to the fire that burned around the cave, that it split itself in half, until Adam had gone through it."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 411,
+   "passages": [
+    "But as to the Godhead he cannot give it to you, neither fulfil his speech to you."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 327,
+   "passages": [
+    "For it was in their thoughts, that they never should enter it, when they saw the fire around it."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 642,
+   "passages": [
+    "But as the rock fell down from the mountain toward Adam and Eve, God commanded the rock to become a dome over them*, that did them no harm.",
+    "And Adam stood praying like that until the morning."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 381,
+   "passages": [
+    "It is he who threw down this rock to kill you under it, and Eve with you, and thus to prevent you from living on the earth."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 264,
+   "passages": [
+    "There you will find skins of sheep that were left after lions ate the carcasses."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [],
+   "words": 359,
+   "passages": [
+    "See his evil works and then look at Me; at Me, your Creator, and at the good deeds I do you."
+   ],
+   "mentions": [
+    "Adam",
+    "Creator",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 408,
+   "passages": [
+    "Then Adam went out, and brought some, as the angel had commanded him."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [],
+   "words": 286,
+   "passages": [
+    "But their flesh was dried up, and they were weak from fasting and praying, and from the sorrow they felt at having trespassed against God."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [],
+   "words": 495,
+   "passages": [
+    "And when the sun was risen they both went out of the cave; their heads were wandering from heaviness of sorrow and they didn't know where they were going.",
+    "And the cherub turned around, as if to put them to death; according to the commandment God had given him."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [],
+   "words": 635,
+   "passages": [
+    "Do you intend to go into the garden, from which I brought you out?",
+    "And if it had not been for God's strength that was with us, we could not have prevailed against him to hurl him from heaven."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 472,
+   "passages": [
+    "There the angels began to comfort and to strengthen them, and then departed from them towards heaven, to their Creator, who had sent them."
+   ],
+   "mentions": [
+    "Adam",
+    "Creator",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 445,
+   "passages": [
+    "Or can you clothe me in the same bright nature in which God had clothed me?"
+   ],
+   "mentions": [
+    "Adam",
+    "Again",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [],
+   "words": 207,
+   "passages": [
+    "Come, let us get up, and ask God to forgive us the sins we have committed; and we will not come out until the end of the day next to the fortieth."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 512,
+   "passages": [
+    "For he called to his hosts, and they came, all of them.",
+    "And his hosts said to him, \"Power is thine, O our lord, to do what you list.\""
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
    ]
   },
   {
@@ -98,6 +847,203 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 1084,
+   "passages": [
+    "And I remained there according to His Word, neither did I transgress His commandment.",
+    "But grieve not over them, nor repent of that which has come over them.",
+    "God's promise to Adam, as rendered in the King James version of the Bible, was to give him an help meet for him (that is, a helper fit for him)."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [],
+   "words": 586,
+   "passages": [
+    "This happened in the evening of the thirty-ninth day.",
+    "But they watched the whole of that night praying, until morning."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXII",
+   "people": [],
+   "words": 220,
+   "passages": [
+    "For Satan had buried them on the eastern side of it."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [],
+   "words": 590,
+   "passages": [
+    "It seems to me that the enemy wishes to lead us the wrong way.",
+    "And Eve said, \"I, for my part, do not know.\""
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [],
+   "words": 352,
+   "passages": [
+    "Then they put aside what was left; but by the power of God, the figs became whole again, because God blessed them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 463,
+   "passages": [
+    "That night Adam and Eve spent in the cave, where they slept heavily by reason of the food they had eaten."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 473,
+   "passages": [
+    "And they stood on the bank, and prayed to God that He would command them to drink of the water."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter LXVII",
+   "people": [],
+   "words": 485,
+   "passages": [
+    "So they readied themselves, and began to pull up the wheat by hand, until it was all done."
+   ],
+   "mentions": [
+    "Adam",
+    "Again",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter LXVIII",
+   "people": [],
+   "words": 985,
+   "passages": [
+    "And You have sent Your angels, who have caused us to lose our way from the corn field.",
+    "And on the first day, which is the fiftieth, Adam made an offering as he was accustomed, and he and Eve took it and came to the altar before God, as He had taught them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter LXIX",
+   "people": [],
+   "words": 420,
+   "passages": [
+    "He then sent His Word, and raised him up and said to him, \"Fulfil your offering, for indeed, Adam, it is worth much, and there is no shortcoming in it.\""
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter LXX",
+   "people": [],
+   "words": 616,
+   "passages": [
+    "For he did not know it was Satan; therefore he received them with joy and consorted with them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter LXXI",
+   "people": [],
+   "words": 462,
+   "passages": [
+    "And he and Eve got up, and returned to the Cave of Treasures, and went into it."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter LXXII",
+   "people": [],
+   "words": 894,
+   "passages": [
+    "Then they came to Adam and Eve, and greeted them; and stood wondering at them.",
+    "But he restrained himself, fearing that if he followed this advice of Satan, God would put him to death."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter LXXIII",
+   "people": [],
+   "words": 323,
+   "passages": [
+    "And from the time Adam left the garden until he wedded Eve, were two hundred and twenty-three days, that is seven months and thirteen days."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter LXXIV",
+   "people": [],
+   "words": 394,
+   "passages": [
+    "Let us instead go to the sheltering rock cave that was formed by the command of God when Satan threw a big rock down on us in an attempt to kill us with it."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
    ]
   },
   {
@@ -111,6 +1057,15 @@
      "from": 74,
      "from_label": "Chapter LXXIV"
     }
+   ],
+   "words": 479,
+   "passages": [
+    "Adam and Eve waited until the daughter was eighty days old, then Adam prepared an offering and took it to Eve and to the children.",
+    "Adam washed his body and Eve hers also clean, after the suffering and distress that had come over them."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
    ]
   },
   {
@@ -124,6 +1079,15 @@
      "from": 76,
      "from_label": "Chapter LXXVI"
     }
+   ],
+   "words": 483,
+   "passages": [
+    "After hearing that, Abel remained behind after his father left and stayed the whole of that night in the Cave of Treasures.",
+    "But the devil remained behind in Cain's heart, and frequently aspired to kill his brother."
+   ],
+   "mentions": [
+    "Adam",
+    "Eve"
    ]
   }
  ]

@@ -1,6 +1,7 @@
 /** Reviewed against the matching Project Gutenberg edition, at the END of the named section.
  * Keep these edits outside classics/ so a catalogue rebuild cannot overwrite them. A note or
  * alias must be true at its own stop, even if an earlier card refers to the same person. */
+import { chapterNotes } from "./chapterNotes";
 import type { Book, Person } from "./model";
 
 export const EDITORIAL_DATE = "2026-12-13";
@@ -22,6 +23,224 @@ type Review = {
 };
 
 const reviews: Record<number, Review> = {
+  11: {
+    description: "Follow Alice and the White Rabbit through all 12 chapters of Wonderland. Look up the characters, catch up on a chapter or take a question to your book club.",
+    stops: {
+      1: {
+        label: "Chapter I",
+        people: { Alice: "A girl bored with her sister’s book. She follows an unusually well-dressed rabbit underground." },
+        add: [["White Rabbit", "…when suddenly a White Rabbit with pink eyes ran close by her.", "The anxious owner of a waistcoat and a watch. Alice hears him worrying about being late.", "Rabbit"]],
+      },
+      2: { label: "Chapter II", people: { Mouse: "Alice’s swimming companion. Even the mention of a cat upsets him." } },
+      3: { label: "Chapter III", people: {
+        Dodo: "The bird who devises a Caucus-race to dry everyone off.",
+        Dinah: "Alice’s cat at home. The other animals would rather not hear about her hunting skills.",
+        Lory: "A bird who claims to know better than Alice on grounds of age.",
+        Duck: "One of the wet birds. The Duck wants to know exactly what the Mouse means by ‘it’.",
+        Eaglet: "The young eagle who asks the Dodo to speak plain English.",
+      } },
+      4: {
+        label: "Chapter IV", people: { "White Rabbit": null, "Miss Alice": null },
+        add: [["Bill", "The first thing she heard was a general chorus of “There goes Bill!”", "The little lizard sent to investigate the Rabbit’s chimney.", "Lizard"]],
+      },
+      5: { label: "Chapter V", people: {
+        Caterpillar: "The hookah smoker on the mushroom who asks Alice who she is.",
+        Pigeon: "A mother guarding her eggs. Alice’s long neck alarms her.",
+        "Father William": "The surprisingly agile old man in the poem Alice tries to recite.",
+      } },
+      6: {
+        label: "Chapter VI", people: {
+          Cat: { role: "The grinning guide who directs Alice towards the Hatter and the March Hare.", also: ["Cheshire Cat"] },
+          Footman: null,
+        },
+        add: [["Duchess", "…the Duchess was sitting on a three-legged stool in the middle, nursing a baby…", "The recipient of an invitation to play croquet. Alice finds her in a very smoky kitchen."]],
+      },
+      7: { label: "Chapter VII", people: {
+        Hatter: "The tea drinker with an unanswered riddle and a quarrel with Time.",
+        Dormouse: "A drowsy guest who tells the story of three sisters at the bottom of a well.",
+        Hare: { role: "The host who offers Alice wine at a table set only for tea.", also: ["March Hare"] },
+      } },
+      8: {
+        label: "Chapter VIII", people: { Hearts: null },
+        add: [
+          ["Queen", "“I heard the Queen say only yesterday you deserved to be beheaded!”", "The impatient ruler of the croquet ground. She keeps ordering executions.", "Queen of Hearts"],
+          ["King", "The King laid his hand upon her arm, and timidly said “Consider, my dear: she is only a child!”", "The Queen’s husband. He intervenes when Alice talks back.", "King of Hearts"],
+          ["Knave of Hearts", "Then followed the Knave of Hearts, carrying the King’s crown on a crimson velvet cushion…", "The courtier who carries the crown in the royal procession.", "Knave"],
+        ],
+      },
+      9: { label: "Chapter IX", people: {
+        Gryphon: "The creature the Queen orders to escort Alice to the Mock Turtle.",
+        "Mock Turtle": "A melancholy storyteller who remembers his schooldays under the sea.",
+      } },
+      11: { label: "Chapter XI", people: { Lizard: null } },
+      12: { label: "Chapter XII", people: { Bill: null, Knave: null } },
+    },
+  },
+  24022: {
+    description: "Meet Scrooge, Marley and the Cratchits in A Christmas Carol. Read a short recap of each of the five staves with a question to discuss after each one.",
+    stops: {
+      1: {
+        label: "Stave One",
+        people: {
+          Ghost: null, "Lord Mayor": null,
+          "Mr. Scrooge": { role: "The owner of a cold counting-house who would rather work than celebrate Christmas.", also: ["Ebenezer", "Scrooge"] },
+          "Mr. Marley": { role: "Scrooge’s dead business partner. He comes to warn Scrooge about the chain he is making.", also: ["Jacob", "Marley"] },
+        },
+        add: [["Bob Cratchit", "Bob Cratchit went down a slide on Cornhill, at the end of a lane of boys…", "Scrooge’s clerk. He has to ask for Christmas Day off.", "Bob"]],
+      },
+      2: { label: "Stave Two", people: {
+        Spirit: { role: "The first of the three visitors Marley promised. It takes Scrooge back to his youth.", also: ["Ghost of Christmas Past"] },
+        Fezziwig: "The generous employer who taught Scrooge his trade and threw a memorable party.",
+        "Mrs. Fezziwig": "The hostess who dances with her husband at the warehouse party.",
+        "Master Scrooge": null, Fan: "Scrooge’s younger sister. She comes to bring him home from school.",
+        "Sir Roger de Coverley": null,
+      } },
+      3: { label: "Stave Three", people: {
+        "Bob Cratchit": null, "Tiny Tim": "Bob’s youngest son. He rides home on his father’s shoulder after church.",
+        "Mrs. Cratchit": "Bob’s wife. She has strong feelings about toasting his employer.",
+        Peter: "The Cratchit son dressed for dinner in his father’s best shirt collar.",
+        Fred: "Scrooge’s nephew. He still hopes to persuade his uncle to join the festivities.",
+        Day: null, "Jacob Marley": null, "Master Peter": null, "Uncle Scrooge": null,
+        Topper: "A guest at Fred’s party who plays a suspiciously successful game of blind man’s buff.",
+        Martha: "The eldest Cratchit daughter. She has been working late at the milliner’s.",
+        "Miss Belinda": "The Cratchits’ second daughter, busy helping with Christmas dinner.",
+      } },
+      4: { label: "Stave Four", people: {
+        Joe: "The dealer who buys a dead man’s belongings in the back of his shop.",
+        "Mrs. Dilber": "The laundress who brings a bundle of possessions to Joe.", "Mr. Cratchit": null,
+      } },
+    },
+  },
+  844: {
+    description: "Keep Jack, Algernon and their invented names straight in The Importance of Being Earnest. Revisit each of the three acts with a recap and a discussion question.",
+    stops: {
+      1: { label: "Act I", people: {
+        Algernon: "A London bachelor with a convenient invalid friend called Bunbury.",
+        Lane: "Algernon’s manservant. He can explain the absence of the cucumber sandwiches.",
+        Jack: "Algernon’s friend, known in London as Ernest. He wants to marry Gwendolen.",
+        "Lady Bracknell": "Gwendolen’s mother. She interviews potential sons-in-law with a notebook at the ready.",
+        Gwendolen: "Algernon’s cousin. She has very definite ideas about her future husband’s first name.",
+      } },
+      2: { label: "Act II", people: {
+        "Miss Prism": "Cecily’s governess. She has strong opinions on fiction and a fondness for the rector.",
+        Cecily: "Jack’s ward. She keeps a diary and has a lively interest in her guardian’s brother.",
+        Chasuble: "The local rector. Two men suddenly want to engage his services for a christening.",
+        Merriman: "The butler at Jack’s country house who serves tea during a tense exchange.",
+      } },
+    },
+  },
+  60976: {
+    description: "Catch up on Rip Van Winkle with a story recap, character guide and discussion question. Read Washington Irving’s story free in Mothli.",
+    stops: {
+      1: { label: "The story", people: {
+        "Rip Van Winkle": "A helpful neighbour who will gladly work on almost any farm except his own.",
+        "Dame Van Winkle": "Rip’s wife. She is tired of the state of their household.",
+        Wolf: "Rip’s dog and companion on his walk into the mountains.",
+        "Nicholas Vedder": "The innkeeper who presides over the village gatherings.",
+        "King George": "The British monarch whose portrait Rip remembers on the inn sign.",
+        "General Washington": "The figure on the changed sign when Rip comes back to the village.",
+        "Mr. Doolittle": null,
+      } },
+    },
+  },
+  1184: {
+    description: "Follow Edmond Dantès through all 117 chapters of The Count of Monte Cristo. Look up names as you read, starting with a recap of the arrival in Marseille.",
+    stops: {
+      1: {
+        label: "Chapter 1",
+        recap: "The Pharaon returns to Marseille without her captain. Edmond explains the stop at Elba to the shipowner, who tells him he may soon have command of the ship. Danglars watches the conversation.",
+        question: "How does Danglars make the same stop at Elba sound different from Edmond’s account?",
+        people: {
+          "Edmond Dantès": { role: "The young sailor who brings the Pharaon into port after the captain dies.", line: "…there was a great difference in the expression of the two men who thus followed the movements of Edmond Dantès." },
+          "M. Morrel": "The shipowner who comes out to meet the Pharaon before she docks.",
+          "M. Danglars": "The ship’s supercargo. He draws Morrel’s attention to a delay on the voyage.",
+          "Captain Leclere": "The late captain of the Pharaon. Edmond followed his last orders.",
+        },
+      },
+      2: { label: "Chapter 2", people: { "M. Dantès": "Edmond’s father. He has been living on very little while his son was at sea." } },
+      3: { label: "Chapter 3", people: {
+        "Mercédès": "The young woman Edmond wants to marry. She lives in the Catalan village near Marseille.",
+        Fernand: "Mercédès’s cousin. He wants her to give up waiting for Edmond.", Catalan: null, "Madame Dantès": null,
+      } },
+      4: { label: "Chapter 4", people: { "Mademoiselle Mercédès": null } },
+    },
+  },
+  12: {
+    description: "Follow Alice through the looking-glass with character notes, recaps and discussion questions for all 12 chapters, including Shaking and Waking.",
+    stops: {
+      1: { label: "Chapter I", people: {
+        Alice: "The girl who steps through the drawing-room mirror and tries to help the chess pieces.",
+        Lily: "The White Queen’s little daughter, crying on the table.",
+      } },
+      2: { label: "Chapter II", people: {
+        Red: null, "Tiger-lily": "The first flower to answer Alice in the garden.",
+        Rose: "A flower with strong opinions about Alice’s appearance.",
+      } },
+      3: { label: "Chapter III", people: {
+        Gnat: "The insect who talks with Alice about the names of Looking-Glass creatures.",
+        Fawn: "Alice’s walking companion in the wood where things have no names.",
+        Guard: "The man on the train who wants to see Alice’s ticket.",
+      } },
+      4: { label: "Chapter IV", people: {
+        Tweedledum: "One of the two brothers. He wants satisfaction for a broken rattle.",
+        Tweedledee: "The brother who recites the poem about the Walrus and the Carpenter.",
+        Walrus: "A persuasive host who invites the oysters to take a walk.",
+        Carpenter: "The Walrus’s companion on the beach.", Oysters: null,
+      } },
+      5: { label: "Chapter V", people: { Sheep: "The knitting shopkeeper who hands Alice a pair of needles." } },
+      6: { label: "Chapter VI", people: { "Humpty Dumpty": "An egg on a wall who insists he can make words mean exactly what he chooses." } },
+      7: { label: "Chapter VII", people: {
+        Unicorn: "The Lion’s opponent, who has always thought children were fabulous monsters.",
+        Lion: "The Unicorn’s rival for the White King’s crown.", Messenger: null,
+        Haigha: "One of the White King’s messengers. Alice notices his extraordinary way of moving.",
+        Hatta: "The messenger who has just come out of prison.",
+      } },
+      8: { label: "Chapter VIII", people: { "White Knight": "An inventor and uncertain horseman who accompanies Alice to the last brook." } },
+      9: { label: "Chapter IX", people: { Queens: null, Nobody: null, Frog: "An old Frog who takes Alice’s questions about the door very literally." } },
+    },
+  },
+  1524: {
+    description: "Follow Hamlet, Ophelia and the court at Elsinore through all 20 scenes. Choose an act and scene for a cast list, a recap and a question for discussion.",
+    stops: {
+      1: { label: "Act I, Scene I", people: {
+        Barnardo: "A guard arriving for the night watch. He wants Horatio to see what he saw.",
+        Francisco: "The sentry Barnardo relieves at midnight.",
+        Horatio: "Hamlet’s friend and a scholar. The guards ask him to address the apparition.",
+        Marcellus: "An officer on the watch who has brought Horatio along to witness the strange sight.",
+      } },
+      2: { label: "Act I, Scene II", people: {
+        Claudius: "The new king of Denmark. He has married his late brother’s widow.",
+        Hamlet: "Son of the late king. He is still in mourning and wants to return to Wittenberg.",
+        Gertrude: "Hamlet’s mother, the queen. She asks him to stay at court.",
+        Laertes: "Polonius’s son. He asks the king’s permission to return to France.",
+        Polonius: "Laertes’s father, who has reluctantly agreed to his son’s departure.",
+        Cornelius: "An envoy sent to the king of Norway with Voltemand.",
+        Voltemand: "Cornelius’s fellow envoy. Claudius gives them written instructions for Norway.",
+      } },
+    },
+  },
+  1661: {
+    description: "Revisit all 12 stories in The Adventures of Sherlock Holmes. Pick a finished case for the characters, a short recap and a question about the clues.",
+    stops: {
+      1: { label: "Chapter I", people: {
+        "Sherlock Holmes": "The Baker Street detective. He takes a royal commission to recover a photograph.",
+        "Dr. Watson": "The doctor who tells the story. A call on an old friend draws him into the case.",
+        "Irene Adler": "A retired opera singer who possesses a photograph the king wants back.",
+        "Count Von Kramm": "The name the masked visitor gives when he arrives at Baker Street.",
+        "Mr. Godfrey Norton": "A lawyer who visits Irene Adler frequently.",
+      } },
+      2: { label: "Chapter II", people: {
+        "Mr. Wilson": "A pawnbroker with striking red hair. His second job has abruptly disappeared.",
+        "Vincent Spaulding": "Wilson’s assistant. He drew his employer’s attention to a newspaper advertisement.",
+      } },
+      8: { label: "Chapter VIII", people: {
+        "Miss Stoner": "Helen, the visitor who comes to Baker Street early in the morning in fear for her life.",
+        Julia: "Helen’s twin sister. Her final words have stayed with Helen for two years.",
+        "Dr. Roylott": "The sisters’ stepfather. He lives at Stoke Moran.",
+      } },
+      9: { label: "Chapter IX", people: { Berkshire: null } },
+    },
+  },
   64317: {
     description: "Look up Nick, Daisy, Tom and Gatsby by chapter. Get a short recap and a book club question for each of the nine chapters, with later events hidden.",
     stops: {
@@ -341,7 +560,7 @@ const reviews: Record<number, Review> = {
     },
   },
   2542: {
-    description: "Meet Nora, Torvald, Mrs Linde and the visitors to the Helmer home in Act I of A Doll’s House. Includes a first-act recap and a discussion question.",
+    description: "Meet Nora, Torvald, Mrs Linde and the visitors to the Helmer home in A Doll’s House. Includes recaps and discussion questions for all three acts.",
     stops: {
       1: {
         label: "Act I",
@@ -360,7 +579,7 @@ const reviews: Record<number, Review> = {
     },
   },
   3825: {
-    description: "Meet the flower seller, the note taker and the people sheltering in Covent Garden. Follow the names in Pygmalion by act with a question for each opening act.",
+    description: "Follow Eliza Doolittle, Higgins and Pickering in Pygmalion. Read recaps and book club questions for all five acts.",
     stops: {
       1: {
         label: "Act I",
@@ -386,7 +605,7 @@ const reviews: Record<number, Review> = {
     },
   },
   43: {
-    description: "Follow Utterson’s investigation in Dr Jekyll and Mr Hyde. Check the cast, the story of the door and the terms of the will without reading ahead.",
+    description: "Follow Utterson’s investigation in Dr Jekyll and Mr Hyde. Find characters, short recaps and book club questions for all ten chapters.",
     stops: {
       1: {
         label: "Chapter 1",
@@ -415,7 +634,7 @@ const reviews: Record<number, Review> = {
     },
   },
   69087: {
-    description: "Keep the residents of King’s Abbot straight in The Murder of Roger Ackroyd. Look up a name and revisit the opening clues without revealing the solution.",
+    description: "Follow The Murder of Roger Ackroyd through all 27 chapters. Revisit each chapter’s clues, cast and discussion question without seeing later answers.",
     stops: {
       1: {
         label: "Chapter I",
@@ -492,7 +711,10 @@ const reviews: Record<number, Review> = {
  * silently attaching an explanation to the wrong part of a book. */
 export function applyReview(book: Book): Book {
   const review = reviews[book.pg];
-  if (!review) return book;
+  if (!review) {
+    if (chapterNotes[book.pg]) throw new Error(book.slug + ": missing edition review");
+    return book;
+  }
   const chapters = new Map(book.cast.map(section => [section.chapter, section]));
   for (const [key, stop] of Object.entries(review.stops)) {
     const chapter = Number(key);
@@ -514,9 +736,17 @@ export function applyReview(book: Book): Book {
       if (people.some(p => p.name === name)) throw new Error(where + ": duplicate " + name);
       people.push({ name, line, role, also, from: chapter, from_label: stop.label });
     }
-    if (!people.length && !stop.recap) chapters.delete(chapter);
-    else chapters.set(chapter, { ...source, people, recap: stop.recap, question: stop.question });
+    chapters.set(chapter, { ...source, people, recap: stop.recap, question: stop.question });
   }
+  const notes = new Map(Object.entries(chapterNotes[book.pg] ?? {}));
+  for (const section of chapters.values()) {
+    const note = notes.get(section.label);
+    if (!note) continue;
+    if (section.recap) throw new Error(book.slug + ": two recaps for " + section.label);
+    chapters.set(section.chapter, { ...section, recap: note[0], question: note[1] });
+    notes.delete(section.label);
+  }
+  if (notes.size) throw new Error(book.slug + ": missing stops " + [...notes.keys()].join(", "));
   // Carry earlier spellings forward into search, never later spellings back.
   const active = new Map<string, Person>();
   for (const section of chapters.values()) {

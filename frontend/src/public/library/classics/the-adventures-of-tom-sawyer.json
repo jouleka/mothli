@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-tom-sawyer",
  "rank": 23,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 74,
  "title": "The Adventures of Tom Sawyer, Complete",
  "author": "Mark Twain",
@@ -65,6 +65,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2398,
+   "passages": [
+    "His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
+    "While Tom was eating his supper, and stealing sugar as opportunity offered, Aunt Polly asked him questions that were full of guile, and very deep—for she wanted to trap him into damaging revealments.",
+    "The more Tom stared at the splendid marvel, the higher he turned up his nose at his finery and the shabbier and shabbier his own outfit seemed to him to grow."
    ]
   },
   {
@@ -87,6 +93,31 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1860,
+   "passages": [
+    "Jim came skipping out at the gate with a tin pail, and singing Buffalo Gals.",
+    "Ben Rogers hove in sight presently—the very boy, of all boys, whose ridicule he had been dreading.",
+    "And when the middle of the afternoon came, from being a poor poverty-stricken boy in the morning, Tom was literally rolling in wealth."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2265,
+   "passages": [
+    "She had thought that of course Tom had deserted long ago, and she wondered at seeing him place himself in her power again in this intrepid way.",
+    "He took a good scolding about clodding Sid, and did not seem to mind it in the least.",
+    "Tom turned in without the added vexation of prayers, and Sid made mental note of the omission."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Tom"
    ]
   },
   {
@@ -121,6 +152,17 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3397,
+   "passages": [
+    "Tom contrived to scarify the cupboard with it, and was arranging to begin on the bureau, when he was called off to dress for Sunday-school.",
+    "Jeff Thatcher immediately went forward, to be familiar with the great man and be envied by the school.",
+    "And now at this moment, when hope was dead, Tom Sawyer came forward with nine yellow tickets, nine red tickets, and ten blue ones, and demanded a Bible."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Jim",
+    "Tom"
    ]
   },
   {
@@ -134,6 +176,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1925,
+   "passages": [
+    "Aunt Polly came, and Tom and Sid and Mary sat with her—Tom being placed next the aisle, in order that he might be as far away from the open window and the seductive outside summer scenes as possible.",
+    "As indeed it was; for as sorely as Tom’s hands itched to grab for it they did not dare—he believed his soul would be instantly destroyed if he did such a thing while the prayer was going on.",
+    "The neighboring spectators shook with a gentle inward joy, several faces went behind fans and hand-kerchiefs, and Tom was entirely happy."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Mary",
+    "Tom"
    ]
   },
   {
@@ -154,6 +207,34 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3511,
+   "passages": [
+    "Sid yawned, stretched, then brought himself up on his elbow with a snort, and began to stare at Tom.",
+    "Shortly Tom came upon the juvenile pariah of the village, Huckleberry Finn, son of the town drunkard.",
+    "Now Tom began to scrawl something on the slate, hiding the words from the girl."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Ben Rogers",
+    "Jim",
+    "Mary",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1917,
+   "passages": [
+    "Soon Tom said that they were interfering with each other, and neither getting the fullest benefit of the tick.",
+    "Then they sat together, with a slate before them, and Tom gave Becky the pencil and held her hand in his, guiding it, and so created another surprising house.",
+    "Then she sprang away and ran around and around the desks and benches, with Tom after her, and took refuge in a corner at last, with her little white apron to her face."
+   ],
+   "mentions": [
+    "Ben Rogers",
+    "Tom"
    ]
   },
   {
@@ -167,6 +248,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1748,
+   "passages": [
+    "If he only had a clean Sunday-school record he could be willing to go, and be done with it all.",
+    "He went to a rotten log near at hand and began to dig under one end of it with his Barlow knife.",
+    "“Dares to hold such language,” said Tom, prompting—for they talked “by the book,” from memory."
+   ],
+   "mentions": [
+    "Tom"
    ]
   },
   {
@@ -201,6 +291,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2143,
+   "passages": [
+    "At half-past nine, that night, Tom and Sid were sent to bed, as usual.",
+    "“Here it is,” said the third voice; and the owner of it held the lantern up and revealed the face of young Doctor Robinson.",
+    "“Yes, and you done more than that,” said Injun Joe, approaching the doctor, who was now standing."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Huckleberry",
+    "Sid",
+    "Tom"
    ]
   },
   {
@@ -214,6 +316,56 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2049,
+   "passages": [
+    "“If we can only get to the old tannery before we break down!” whispered Tom, in short catches between breaths.",
+    "“Tom,” whispered Huckleberry, “does this keep us from ever telling— always ?”",
+    "They turned and saw the strange dog standing within a few feet of where Potter was lying, and facing Potter, with his nose pointing heavenward."
+   ],
+   "mentions": [
+    "Doctor Robinson",
+    "Huckleberry",
+    "Injun Joe",
+    "Potter",
+    "Sid",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1476,
+   "passages": [
+    "This was the drift of remark; and the minister said, “It was a judgment; His hand is here.”",
+    "People in the branches of the trees over Tom’s head said he wasn’t trying to get away—he only looked doubtful and perplexed.",
+    "There is no telling what might have happened, now, but luckily the concern passed out of Aunt Polly’s face and she came to Tom’s relief without knowing it."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Huckleberry",
+    "Injun Joe",
+    "Mary",
+    "Potter",
+    "Sid",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1685,
+   "passages": [
+    "One of the reasons why Tom’s mind had drifted away from its secret troubles was, that it had found a new and weighty matter to interest itself about.",
+    "She gave Tom a teaspoonful and watched with the deepest anxiety for the result.",
+    "Presently Jeff Thatcher hove in sight, and Tom’s face lighted; he gazed a moment, and then turned sorrowfully away."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Sid",
+    "Tom"
    ]
   },
   {
@@ -234,6 +386,32 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2459,
+   "passages": [
+    "Just at this point he met his soul’s sworn comrade, Joe Harper—hard-eyed, and with evidently a great and dismal purpose in his heart.",
+    "The Terror of the Seas had brought a side of bacon, and had about worn himself out with getting it there.",
+    "“And they carry the women to the island,” said Joe; “they don’t kill the women.”"
+   ],
+   "mentions": [
+    "Huckleberry",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2076,
+   "passages": [
+    "They lay around in the shade, after breakfast, while Huck had a smoke, and then went off through the woods on an exploring expedition.",
+    "Even Finn the Red-Handed was dreaming of his doorsteps and empty hogsheads.",
+    "“Oh, it ain’t the bread, so much,” said Tom; “I reckon it’s mostly what they say over it before they start it out.”"
+   ],
+   "mentions": [
+    "Huck",
+    "Huckleberry",
+    "Tom"
    ]
   },
   {
@@ -254,6 +432,52 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1689,
+   "passages": [
+    "“What makes the candle blow so?” said Aunt Polly.",
+    "“I hope Tom’s better off where he is,” said Sid, “but if he’d been better in some ways—”",
+    "He knows that would be a disgrace to a pirate, and Tom’s too proud for that sort of thing."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Huck",
+    "Mary",
+    "Sid",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3180,
+   "passages": [
+    "Presently, without a parting word, Joe began to wade off toward the Illinois shore.",
+    "The lads came gayly back and went at their sports again with a will, chattering all the time about Tom’s stupendous plan and admiring the genius of it.",
+    "This was to knock off being pirates, for a while, and be Indians for a change."
+   ],
+   "mentions": [
+    "Huck",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1125,
+   "passages": [
+    "In the afternoon Becky Thatcher found herself moping about the deserted schoolhouse yard, and feeling very melancholy.",
+    "When the Sunday-school hour was finished, the next morning, the bell began to toll, instead of ringing in the usual way.",
+    "As the “sold” congregation trooped out they said they would almost be willing to be made ridiculous again to hear Old Hundred sung like that once more."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Huck",
+    "Mary",
+    "Sid",
+    "Tom"
    ]
   },
   {
@@ -288,6 +512,33 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2898,
+   "passages": [
+    "“Yes, you could have done that, Tom,” said Mary; “and I believe you would if you had thought of it.”",
+    "Here’s a big Milum apple I’ve been saving for you, Tom, if you was ever found again—now go ’long to school.",
+    "He began to hate himself for throwing away the chance Becky had offered for a reconciliation."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Joe Harper",
+    "Mary",
+    "Mrs. Harper",
+    "Sid",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 782,
+   "passages": [
+    "“Tom, Tom, I would be the thankfullest soul in this world if I could believe you ever had as good a thought as that, but you know you never did—and I know it, Tom.”",
+    "“Kiss me again, Tom!—and be off with you to school, now, and don’t bother me any more.”"
+   ],
+   "mentions": [
+    "Tom"
    ]
   },
   {
@@ -322,6 +573,34 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1683,
+   "passages": [
+    "The master, Mr. Dobbins, had reached middle age with an unsatisfied ambition.",
+    "“Tom Sawyer, you are just as mean as you can be, to sneak up on a person and look at what they’re looking at.”",
+    "By and by, Mr. Dobbins straightened himself up, yawned, then unlocked his desk, and reached for his book, but seemed undecided whether to take it out or leave it."
+   ],
+   "mentions": [
+    "Alfred",
+    "Aunt Polly",
+    "Becky",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2166,
+   "passages": [
+    "As the great day approached, all the tyranny that was in him came to the surface; he seemed to take a vindictive pleasure in punishing the least shortcomings.",
+    "“The Boy Stood on the Burning Deck” followed; also “The Assyrian Came Down,” and other declamatory gems.",
+    "Now the master, mellow almost to the verge of geniality, put his chair aside, turned his back to the audience, and began to draw a map of America on the blackboard, to exercise the geography class upon."
+   ],
+   "mentions": [
+    "Mary",
+    "Mr. Dobbins",
+    "Tom"
    ]
   },
   {
@@ -342,6 +621,103 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 1013,
+   "passages": [
+    "During three days Tom was deeply concerned about the Judge’s condition and hungry for news of it.",
+    "He found Joe Harper studying a Testament, and turned sadly away from the depressing spectacle.",
+    "He sought Ben Rogers, and found him visiting the poor with a basket of tracts."
+   ],
+   "mentions": [
+    "Becky",
+    "Ben Rogers",
+    "Huck",
+    "Huckleberry",
+    "Jim",
+    "Joe Harper",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1923,
+   "passages": [
+    "The boys did as they had often done before—went to the cell grating and gave Potter some tobacco and matches.",
+    "Tom kept his ears open when idlers sauntered out of the courtroom, but invariably heard distressing news—the toils were closing more and more relentlessly around poor Potter.",
+    "Several witnesses deposed concerning Potter’s guilty behavior when brought to the scene of the murder."
+   ],
+   "mentions": [
+    "Huck",
+    "Injun Joe",
+    "Potter",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 412,
+   "passages": [
+    "As usual, the fickle, unreasoning world took Muff Potter to its bosom and fondled him as lavishly as it had abused him before."
+   ],
+   "mentions": [
+    "Huck",
+    "Injun Joe",
+    "Potter",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2060,
+   "passages": [
+    "This desire suddenly came upon Tom one day.",
+    "“Say, Huck, if we find a treasure here, what you going to do with your share?”",
+    "By and by they judged that twelve had come; they marked where the shadow fell, and began to dig."
+   ],
+   "mentions": [
+    "Ben Rogers",
+    "Huck",
+    "Joe Harper",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2591,
+   "passages": [
+    "Each boy said to himself: “There’s the old deaf and dumb Spaniard that’s been about town once or twice lately—never saw t’other man before.”",
+    "“Those infernal boys” quaked again under the inspiration of this remark, and thought how lucky it was that they had remembered it was Friday and concluded to wait a day.",
+    "Injun Joe took the pick, looked it over critically, shook his head, muttered something to himself, and then began to use it."
+   ],
+   "mentions": [
+    "Huck",
+    "Injun Joe",
+    "Robin Hood",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 961,
+   "passages": [
+    "The adventure of the day mightily tormented Tom’s dreams that night.",
+    "“Well, so’d I; but I’d like to see him, anyway—and track him out—to his Number Two.”",
+    "And mind you, keep a lookout for Injun Joe, because he said he was going to drop into town and spy around once more for a chance to get his revenge."
+   ],
+   "mentions": [
+    "Huck",
+    "Injun Joe",
+    "Tom"
    ]
   },
   {
@@ -355,6 +731,18 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1092,
+   "passages": [
+    "Nobody entered the alley or left it; nobody resembling the Spaniard entered or left the tavern door.",
+    "He began to wish he could see a flash from the lantern—it would frighten him, but it would at least tell him that Tom was alive yet.",
+    "Well, without noticing what I was doing, I took hold of the knob, and open comes the door!"
+   ],
+   "mentions": [
+    "Ben Rogers",
+    "Huck",
+    "Injun Joe",
+    "Tom"
    ]
   },
   {
@@ -375,6 +763,23 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2553,
+   "passages": [
+    "The first thing Tom heard on Friday morning was a glad piece of news—Judge Thatcher’s family had come back to town the night before.",
+    "They went straight ahead, then, until they came to the path that led up Cardiff Hill; this they took.",
+    "He knew he was within five steps of the stile leading into Widow Douglas’ grounds."
+   ],
+   "mentions": [
+    "Becky",
+    "Huck",
+    "Huckleberry",
+    "Injun Joe",
+    "Joe Harper",
+    "Judge Thatcher",
+    "Mary",
+    "Sid",
+    "Tom"
    ]
   },
   {
@@ -388,6 +793,61 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 3014,
+   "passages": [
+    "As the earliest suspicion of dawn appeared on Sunday morning, Huck came groping up the hill and rapped gently at the old Welshman’s door.",
+    "Mrs. Thatcher turned pale, and sank into a pew, just as Aunt Polly, talking briskly with a friend, passed by.",
+    "Judge Thatcher sent messages of hope and encouragement from the cave, but they conveyed no real cheer."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Becky",
+    "Huck",
+    "Injun Joe",
+    "Joe Harper",
+    "Judge Thatcher",
+    "Mrs. Harper",
+    "Mrs. Thatcher",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3002,
+   "passages": [
+    "“Oh, don’t do it again, Tom, it is too horrid,” said Becky.",
+    "She knew that Tom had a whole candle and three or four pieces in his pockets—yet he must economize.",
+    "Instantly Tom answered it, and leading Becky by the hand, started groping down the corridor in its direction."
+   ],
+   "mentions": [
+    "Becky",
+    "Injun Joe",
+    "Mrs. Harper",
+    "Mrs. Thatcher",
+    "Tom"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1027,
+   "passages": [
+    "The village went to its rest on Tuesday night, sad and forlorn.",
+    "He told how he went back for Becky and broke the good news and she told him not to fret her with such stuff, for she was tired, and knew she was going to die, and wanted to.",
+    "Tom learned of Huck’s sickness and went to see him on Friday, but could not be admitted to the bedroom; neither could he on Saturday or Sunday."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Becky",
+    "Huck",
+    "Injun Joe",
+    "Judge Thatcher",
+    "Mrs. Thatcher",
+    "Tom"
    ]
   },
   {
@@ -408,6 +868,25 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3334,
+   "passages": [
+    "The morning after the funeral Tom took Huck to a private place to have an important talk.",
+    "“That ain’t no bad notion, Tom!” said Huck with animation.",
+    "He followed its winding course, first to the right, then to the left, Huck at his heels."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Becky",
+    "Ben Rogers",
+    "Huck",
+    "Injun Joe",
+    "Joe Harper",
+    "Judge Thatcher",
+    "Mary",
+    "Sid",
+    "Tom",
+    "Welshman"
    ]
   },
   {
@@ -421,6 +900,38 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 870,
+   "passages": [
+    "If you had been in Huck’s place you’d ’a’ sneaked down the hill and never told anybody on the robbers.",
+    "The company looked at each other with a perplexed interest—and inquiringly at Huck, who was tongue-tied."
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Huck",
+    "Mary",
+    "Mr. Jones",
+    "Sid",
+    "Tom",
+    "Welshman"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 1891,
+   "passages": [
+    "She went straight off and told Tom about it.",
+    "Early the third morning Tom Sawyer wisely went poking among some old empty hogsheads down behind the abandoned slaughter-house, and in one of them he found the refugee.",
+    "“Oh, Huck, you know I can’t do that. ’Tain’t fair; and besides if you’ll try this thing just a while longer you’ll come to like it.”"
+   ],
+   "mentions": [
+    "Aunt Polly",
+    "Becky",
+    "Huck",
+    "Judge Thatcher",
+    "Tom"
    ]
   }
  ]

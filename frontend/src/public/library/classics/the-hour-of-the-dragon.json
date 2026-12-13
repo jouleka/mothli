@@ -1,7 +1,7 @@
 {
  "slug": "the-hour-of-the-dragon",
  "rank": 275,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 42243,
  "title": "The Hour of the Dragon",
  "author": "Robert E. Howard",
@@ -71,6 +71,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3037,
+   "passages": [
+    "'How went the battle, my fair lord?' spoke an eager voice, in the Nemedian tongue.",
+    "It took no wizardry to predict that Pallantides would send another man out in your harness.",
+    "'I do not doubt it, if I were fool enough to give you the opportunity,' answered Xaltotun, clapping his hands."
    ]
   },
   {
@@ -84,6 +90,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3154,
+   "passages": [
+    "The Haunter of the Pits Conan lay still, enduring the weight of his chains and the despair of his position with the stoicism of the wilds that had bred him.",
+    "And I have loved you, King Conan, ever since I saw you riding at the head of your knights along the streets of Belverus when you visited King Nimed, years ago.",
+    "Now he knew why Tarascus had come so subtly to his door, and later had fled so swiftly."
+   ],
+   "mentions": [
+    "King Conan",
+    "King Tarascus",
+    "Xaltotun"
    ]
   },
   {
@@ -125,6 +142,17 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4149,
+   "passages": [
+    "Only these of all the servants knew it was King Conan that Xaltotun brought a prisoner in his chariot.",
+    "'Whatever debt you may feel you owe me,' answered Tarascus, 'will be paid when you have hurled this thing into the sea.",
+    "'Then you do not know that Xaltotun brought the king of Aquilonia a captive to this palace?"
+   ],
+   "mentions": [
+    "King Conan",
+    "King Tarascus",
+    "Xaltotun"
    ]
   },
   {
@@ -145,6 +173,20 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 4632,
+   "passages": [
+    "The girl knew weapons and horses, and, Conan reflected with some satisfaction, she knew men.",
+    "Absently she laid her hand upon its mighty neck, and so the two stood regarding the king of Aquilonia.",
+    "As if dispelled by his violence, the smoke faded, and he saw Zelata's black eyes gleaming at him through the mist."
+   ],
+   "mentions": [
+    "Count Trocero",
+    "King Conan",
+    "King Tarascus",
+    "Nemedia",
+    "Nemedian",
+    "Xaltotun"
    ]
   },
   {
@@ -174,6 +216,20 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3192,
+   "passages": [
+    "Men said you died at Valkia, crushed under a million tons of earth and broken granite.",
+    "They said—truthfully—that the barons would not rally to Trocero, but that many would accept Valerius.",
+    "Sorcery brought the news to Tarantia, for that very night men were shouting of it in the streets."
+   ],
+   "mentions": [
+    "Amalric",
+    "Count Trocero",
+    "King Conan",
+    "Nemedia",
+    "Nemedian",
+    "Orastes"
    ]
   },
   {
@@ -187,6 +243,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 3475,
+   "passages": [
+    "His feet felt stone steps leading downward into what he knew was a narrow tunnel that ran straight toward the foundations of the Iron Tower, three streets away.",
+    "'Our merciful sovereign offers you one more chance, Countess,' said the tallest of the three, and he spoke Aquilonian without an accent.",
+    "As if sensing his doubt, the leader touched his arm lightly and said: 'Fear not, King Conan; we are your loyal subjects."
+   ],
+   "mentions": [
+    "Countess Albiona",
+    "King Conan",
+    "Nemedian",
+    "Valerius"
    ]
   },
   {
@@ -214,6 +282,46 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3870,
+   "passages": [
+    "When the door closed, Conan saw only one man standing before him—a slim figure, masked in a black cloak with a hood.",
+    "'Is there no wizard in the world who could make magic to fight Xaltotun's magic?' he asked at last.",
+    "'Yet your words echo the thought of Zelata, and all else she said was truth."
+   ],
+   "mentions": [
+    "Aquilonian",
+    "Countess Albiona",
+    "King Conan",
+    "King Tarascus",
+    "Nemedia",
+    "Nemedian",
+    "Servius",
+    "Valerius",
+    "Xaltotun",
+    "Zelata"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 2903,
+   "passages": [
+    "From the cabin he brought forth a suit of Aquilonian ring-mail which Hadrathus had procured for him, and his sword.",
+    "'Is Poitain in revolt then,' asked Conan, watching the other closely, 'that a man in Aquilonian harness is halted and questioned like a foreigner?",
+    "'You were not in my tent before Valkia,' answered Conan grimly, involuntarily glancing at his right wrist, on which blue marks still showed faintly."
+   ],
+   "mentions": [
+    "Acheron",
+    "Aquilonian",
+    "Count Trocero",
+    "Countess Albiona",
+    "Hadrathus",
+    "King Conan",
+    "King Tarascus",
+    "Valerius",
+    "Xaltotun"
    ]
   },
   {
@@ -248,6 +356,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4470,
+   "passages": [
+    "But now these found it wiser to follow the road that led east through Poitain, and then turned south down across Argos.",
+    "Catching up a vessel of wine that stood near by, Conan placed the rim to the wretch's lips.",
+    "At first Conan doubted his consciousness, thought it was but a figment of delirium."
+   ],
+   "mentions": [
+    "King Conan"
    ]
   },
   {
@@ -275,6 +392,16 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2748,
+   "passages": [
+    "And if the man lived, Conan felt certain that he was riding along the road somewhere ahead of him.",
+    "As the Cimmerian entered, the merchant looked up with a gesture of annoyance.",
+    "But when he returned to Conan a short time later, bearing in his own hands a platter of fruit and meats, he presented a placid face to his unwelcome guest."
+   ],
+   "mentions": [
+    "Beloso",
+    "King Conan"
    ]
   },
   {
@@ -295,6 +422,19 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2894,
+   "passages": [
+    "He took up his cloak and flung it over his shoulders, then donned a helmet Publio had procured for him.",
+    "In thick darkness Conan came upon the strand, straining his eyes out across the black restless water.",
+    "The four Khitans came from behind the arras."
+   ],
+   "mentions": [
+    "Argos",
+    "Beloso",
+    "King Conan",
+    "Publio",
+    "Zingaran"
    ]
   },
   {
@@ -308,6 +448,16 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "The sailor who had drenched him stood grinning, the empty bucket still poised in his hand, and Conan cursed him with venom, instinctively reaching for his hilt.",
+    "You'll work your way aboard this galley—' 'I'll buy your ship—' began Conan, before he remembered that he was a penniless wanderer.",
+    "Men were racing frantically along the bridge above, and all hell and bedlam broke loose on the Venturer ."
+   ],
+   "mentions": [
+    "King Conan",
+    "Stygian"
    ]
   },
   {
@@ -335,6 +485,19 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1655,
+   "passages": [
+    "The men of the southern isles knew no other trade; and the Kushites of the crew joined whole-heartedly in the prospect of looting their own people, with the callousness of their race.",
+    "Far to the eastward, Conan knew, the meadowlands gave way to desert, where there were no cities and the nomadic tribes roamed unhindered.",
+    "They brought him to the deck of the Venturer —a tall, dark, rangily built man, ashy with fear of his captors, who were ogres of that coast."
+   ],
+   "mentions": [
+    "Acheron",
+    "Argos",
+    "King Conan",
+    "Shemites",
+    "Stygian"
    ]
   },
   {
@@ -362,6 +525,18 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2756,
+   "passages": [
+    "Strangers were not welcome in the cities of Stygia; tolerated only when they came as ambassadors or licensed traders.",
+    "The Cimmerian recoiled, remembering tales he had heard—serpents were sacred to Set, god of Stygia, who men said was himself a serpent.",
+    "The Cimmerian took an uncertain step out from the door, then shrank back suddenly, not into the room he had just quitted, but into a velvet-curtained recess."
+   ],
+   "mentions": [
+    "Cimmerian",
+    "King Conan",
+    "Stygian",
+    "Thutothmes"
    ]
   },
   {
@@ -375,6 +550,43 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2838,
+   "passages": [
+    "The leader of the band made straight for the doorway, in the deep well of which Conan saw a shadowy figure.",
+    "'Her only sin was that she loved life and all the meanings of life,' said the Stygian girl.",
+    "Behind him and about him he heard faint slitherings and glidings, and once the echo of that sweet, hellish laughter he had heard in the chamber of Akivasha."
+   ],
+   "mentions": [
+    "Cimmerian",
+    "King Conan",
+    "Set",
+    "Stygia",
+    "Stygian",
+    "Thutothmes"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 2920,
+   "passages": [
+    "Of this group ten were priests, and though they had discarded their masks Conan knew they were the priests he had accompanied to the pyramid.",
+    "'He is not here,' answered Thutothmes, shaking back his mantle from his right hand with a curious menacing gesture, like a panther unsheathing his talons.",
+    "We lost it in Zingara, but we found your helmet in the forest below the border hills, where you had fought with the ghouls of the forests."
+   ],
+   "mentions": [
+    "Acheron",
+    "Argos",
+    "Cimmerian",
+    "Khitan",
+    "King Conan",
+    "Set",
+    "Stygia",
+    "Thoth-Amon",
+    "Thutothmes",
+    "Valerius"
    ]
   },
   {
@@ -388,6 +600,25 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3377,
+   "passages": [
+    "For the throne of an emperor was Amalric's ultimate ambition, and Valerius knew it.",
+    "They had not sent for Xaltotun, immersed in his cryptic studies in the Nemedian hills.",
+    "'The Aquilonians have risen in the west,' answered Amalric, recovering from the grisly jolt the death of Orastes had given him."
+   ],
+   "mentions": [
+    "Acheron",
+    "Amalric",
+    "Argos",
+    "Arideus",
+    "King Conan",
+    "King Tarascus",
+    "Nemedia",
+    "Nemedian",
+    "Orastes",
+    "Valerius",
+    "Xaltotun"
    ]
   },
   {
@@ -408,6 +639,27 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 4589,
+   "passages": [
+    "Apparently he had turned westward through the wild, thinly settled hill country, and entered the Bossonian marches, gathering recruits as he went.",
+    "But when the scouts met the column it was with the news that Conan had crossed the river!",
+    "The baron knew that Conan was like a wounded lion that rends and tears even in his death-throes."
+   ],
+   "mentions": [
+    "Acheron",
+    "Amalric",
+    "Aquilonian",
+    "Asura",
+    "Cimmerian",
+    "King Conan",
+    "King Tarascus",
+    "Nemedia",
+    "Nemedian",
+    "Orastes",
+    "Set",
+    "Valerius",
+    "Xaltotun"
    ]
   },
   {
@@ -428,6 +680,29 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4310,
+   "passages": [
+    "His flanks could not be turned, for that would mean climbing the steep, wooded hills in the teeth of the arrows and swords of the Bossonians.",
+    "Out of the narrow gorge of the upper valley, behind the Poitanians, a horseman came flying, whirling something about his head that flashed in the sun.",
+    "The ranks of the Gundermen rolled back to right and left like a parting curtain."
+   ],
+   "mentions": [
+    "Acheron",
+    "Amalric",
+    "Aquilonian",
+    "Asura",
+    "Cimmerian",
+    "Hadrathus",
+    "King Conan",
+    "King Tarascus",
+    "Nemedia",
+    "Nemedian",
+    "Servius",
+    "Set",
+    "Valerius",
+    "Xaltotun",
+    "Zelata"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-moonstone",
  "rank": 86,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 155,
  "title": "The Moonstone",
  "author": "Wilkie Collins",
@@ -51,6 +51,10 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 171,
+   "passages": [
+    "My object is to explain the motive which has induced me to refuse the right hand of friendship to my cousin, John Herncastle."
    ]
   },
   {
@@ -71,6 +75,11 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 733,
+   "passages": [
+    "One of the wildest of these stories related to a Yellow Diamond—a famous gem in the native annals of India.",
+    "One age followed another until the first years of the eighteenth Christian century saw the reign of Aurungzebe, Emperor of the Moguls."
    ]
   },
   {
@@ -84,6 +93,15 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 873,
+   "passages": [
+    "He declared, in his boastful way, that we should see the Diamond on his finger, if the English army took Seringapatam.",
+    "All sorts of rough jests and catchwords were bandied about among them; and the story of the Diamond turned up again unexpectedly, in the form of a mischievous joke."
+   ],
+   "mentions": [
+    "General Baird",
+    "Seringapatam"
    ]
   },
   {
@@ -217,6 +235,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 189397,
+   "passages": [
+    "“Now I saw, though too late, the Folly of beginning a Work before we count the Cost, and before we judge rightly of our own Strength to go through with it.”",
+    "The Sergeant stood with his face set towards a gap in the trees, commanding a view of one of the windings of the drive which led from the house.",
+    "To run my hand along the Chain, when found, until I come to the part of it which stretches over the edge of the rocks, down into the quicksand."
+   ],
+   "mentions": [
+    "John Herncastle",
+    "Seringapatam"
    ]
   }
  ]

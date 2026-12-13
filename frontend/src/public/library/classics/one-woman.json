@@ -1,7 +1,7 @@
 {
  "slug": "one-woman",
  "rank": 87,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 57641,
  "title": "One Woman: Being the Second Part of a Romance of Sussex",
  "author": "Alfred Ollivant",
@@ -93,6 +93,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2684,
+   "passages": [
+    "\"Can you hear him growling, Bess?\" he asked his companion once.",
+    "His chance came when Colonel Lewknor and his wife crossed his path on retirement from the Sendee.",
+    "What he saw seemed to amuse him, and his amusement seemed to re-act in its turn on Mr. Trupp."
    ]
   },
   {
@@ -159,6 +165,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2576,
+   "passages": [
+    "\"D'you remember that first time ever we rode up to Old Town together tarp o the bus?\" asked Ernie of his bride, one evening as they passed the great doctor's house on the way to Beau-nez.",
+    "Everybody knew the story, especially of course the neighbours she would least wish to know it—the Archdeacon and Lady Augusta in the Rectory across the way.",
+    "Certainly after the battle and conflict of the last two years Ruth felt spiritually lazy."
+   ],
+   "mentions": [
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Trupp"
    ]
   },
   {
@@ -186,6 +203,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1578,
+   "passages": [
+    "Quietly she came and stood beside him, about her shoulders the scarlet cape a Rajput Princess had given her after Lord Curzon's durbar.",
+    "Two figures topped the brow of Warren Hill in front and came swiftly over the short turf towards them.",
+    "Ruth's Miss Caryll had told her friend of it long ago when the girl was in her service at the Dower-house, Aldwoldston."
+   ],
+   "mentions": [
+    "Alice",
+    "Colonel Lewknor",
+    "Ernie",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -206,6 +238,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1825,
+   "passages": [
+    "When Ruth's time came, Ernie sat in the kitchen, shaken to the soul, and listening to the feet in the room above.",
+    "\"It's that different to last time,\" she said, and nodded at little Alice playing with her beads at the foot of the bed.",
+    "\"You can't do that,\" answered Ruth gravely."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Ernie",
+    "Lord Ravensrood",
+    "Mr. Trupp",
+    "Mrs. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -254,6 +301,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1946,
+   "passages": [
+    "One evening at the club, Mr. Trupp asked the Colonel what had happened to Captain Royal.",
+    "\"You've got your work cut out, my Jocko,\" she said.",
+    "The Working Man, who would have to bear the brunt of it when the trouble came...."
+   ],
+   "mentions": [
+    "Ern",
+    "Ernie",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Ruth"
    ]
   },
   {
@@ -288,6 +348,27 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1509,
+   "passages": [
+    "\"I've got a first-rate secretary as a start,\" he told the Colonel importantly.",
+    "Then the Colonel went on up the hill, the eyes of the child still haunting him.",
+    "The word Hohenzollern had, she saw, unlocked the door of the mystery for him."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Beachbourne",
+    "Bess",
+    "Captain Royal",
+    "Ern",
+    "Ernie",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Reverend Spink",
+    "Ruth"
    ]
   },
   {
@@ -308,6 +389,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1803,
+   "passages": [
+    "\"It's the Democratic wing of the National Service League,\" the engineer answered in broad Lancashire—\"Workers' Education Association.\"",
+    "Burt was the first man of his type the old soldier, who had done most of his service in India, had met.",
+    "On one of his visits the Colonel found Ernie Caspar in the engineer's room standing before the book-shelf, handling the books."
+   ],
+   "mentions": [
+    "Beachbourne",
+    "Ern",
+    "Ernie",
+    "Mr. Geddes",
+    "Mrs. Lewknor"
    ]
   },
   {
@@ -351,6 +445,26 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1334,
+   "passages": [
+    "Ruth, moreover, called herself a church-woman, and was sedately proud of it, though the Church had no apparent influence upon her life, and though she never attended services.",
+    "She seemed quite casual about the danger that threatened her, Bobby noticed; even, he thought, quietly enjoying it.",
+    "Then Ruth's face peeped round her door, amused and malicious, to catch his dark head bobbing back into covert as he saw her."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Bess",
+    "Ern",
+    "Ernie",
+    "Miss Trupp",
+    "Mr. Chislehurst",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Reverend Spink",
+    "Ruth"
    ]
   },
   {
@@ -367,6 +481,28 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1473,
+   "passages": [
+    "The old Nonconformist met the advances of his erstwhile pupil with genial brutality.",
+    "\"How can you employ a man like that, William?\" she said, grave and grieved.",
+    "Not for the first time she asked herself the question as she turned out of the Moot into Borough Lane."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Beachbourne",
+    "Bess",
+    "Bobby",
+    "Captain Royal",
+    "Ernie",
+    "Joe Burt",
+    "Lord Roberts",
+    "Mr. Chislehurst",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -408,6 +544,49 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1910,
+   "passages": [
+    "The Committee took the Town Hall for the occasion, and arranged for the meeting to be at eight in the evening so that Labour might attend if it would.",
+    "The Colonel introduced Mr. Geddes, and left the two together while he edged his way down to Joe Burt.",
+    "\"Germany won't interfere with you if you don't interfere with her, I reckon,\" Ruth answered calmly."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Beachbourne",
+    "Bobby",
+    "Captain Royal",
+    "Colonel Lewknor",
+    "Ernie",
+    "Joe Burt",
+    "Lord Roberts",
+    "Mr. Burt",
+    "Mr. Chislehurst",
+    "Mr. Geddes",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Reverend Spink",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1494,
+   "passages": [
+    "\"Thoo can fend for self,\" his step-mother told him straightway, with the fine directness of the North.",
+    "His Society recognised his work and sent him in the early years of our century to Ruskin College, Oxford.",
+    "The Movement, as he always called it, was well ablaze by the second decade of the century in the Midlands and the North, but in the South it still only smouldered."
+   ],
+   "mentions": [
+    "Beachbourne",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Burt",
+    "Ruth"
    ]
   },
   {
@@ -421,6 +600,48 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1472,
+   "passages": [
+    "\"O, it's all right,\" answered Ernie, wagging his head.",
+    "Ern went to the window and looked out on the square tower of the old church on the Kneb above him.",
+    "He gave her a hand, and they went out together into Motcombe Garden: for they were the best of friends."
+   ],
+   "mentions": [
+    "Alice",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2440,
+   "passages": [
+    "Mr. Trupp looked at the windy sky, torn to shreds and tatters by the Sou-west wind above the tower of the parish-church.",
+    "And it was well he was present to introduce the leaven of humour into the dough of controversy, for Mrs. Lewknor found the engineer a maddening opponent.",
+    "Then the child stirred, opened her eyes, saw Ernie at the foot of the bed, and smiled."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Beachbourne",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Lord Roberts",
+    "Mr. Geddes",
+    "Mr. Glynde",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Stanley Bessemere"
    ]
   },
   {
@@ -441,6 +662,27 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1659,
+   "passages": [
+    "\"Touch and go,\" said Mr. Trupp, who felt like a man coming to the surface after a deep plunge.",
+    "Joe, aware that he had gone too far, and glad of the interruption, stepped up to Ruth and took the baby from her arms.",
+    "In it the Colonel saw a lean woman with eyes the blue of steel, fierce black brows, and snow-white hair."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Beachbourne",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Caspar",
+    "Mr. Geddes",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Caspar",
+    "Ruth",
+    "Stanley Bessemere"
    ]
   },
   {
@@ -475,6 +717,27 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2294,
+   "passages": [
+    "The pair had been married four years now; and Ruth knew that her house was built on sand.",
+    "Then one Monday morning, the rent-collector making his weekly call, little brown book in hand, gave her a shock.",
+    "The entrance cleared, Alf went out, but as he passed on the pavement outside he beat a rat-tan on the window with insolent knuckles."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Archdeacon",
+    "Captain Royal",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Burt",
+    "Mr. Caspar",
+    "Mr. Chislehurst",
+    "Mr. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -488,6 +751,66 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2027,
+   "passages": [
+    "Ruth and her mother-in-law frequently met in the steep and curling streets of Old Town as they went about their business.",
+    "When the old man said good-bye to Ruth ten minutes later he kissed her for the first time.",
+    "\"Alf's going up, Ern's going down,\" she said, nodding with grim relish. \" Good -night, old dad.\""
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mrs. Trupp",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2364,
+   "passages": [
+    "\"I forgive you Mr. Chislehurst, because I know you don't know what you're doing,\" he once said, gravely.",
+    "There were four of them now; and they were growing, while Ernie's wages were standing still.",
+    "\"I ask your pardon if I was rough with you this evening, Ruth,\" he said."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Bobby",
+    "Cherub",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Chislehurst",
+    "Mrs. Trupp",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2381,
+   "passages": [
+    "\"I've no one to blame only meself,\" he said, disarming her, as he disarmed everyone by his Christian quality.",
+    "Her and her brats , as he said last night at the Institute.",
+    "In the kitchen he found Ruth, a row of tin-tacks studding her lips, soling Alice's boots."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Bess",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Chislehurst",
+    "Ruth"
    ]
   },
   {
@@ -501,6 +824,91 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1648,
+   "passages": [
+    "Mrs. Trupp, on hearing her husband's report, went down at once to see Ruth and point out the extraordinary unwisdom of her action.",
+    "She took it without a word, and wrapping it up in a little bit of paper, left it at the Manor-house.",
+    "That evening, when Ern entered, heavy once again with defeat, she told him the news."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Bess",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Burt",
+    "Mr. Goldmann",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Pigott",
+    "Mrs. Trupp",
+    "Reverend Spink",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2769,
+   "passages": [
+    "When Colonel and Mrs. Lewknor called at the Manor-house a few days later, Mrs. Trupp told them what had happened.",
+    "Inherently spiritual as she was, Ruth gave ear to it, putting forth the whole of her strength to meet the enemy, who was too much her friend, and overthrow him.",
+    "When Ernie was within a hundred yards of him Royal, all unconscious of the presence of his enemy, swung out of the garage and walked off in his rapid, resolute way."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Anne Caspar",
+    "Beachbourne",
+    "Bess",
+    "Captain Royal",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Caspar",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Ruth",
+    "Syndicate"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2230,
+   "passages": [
+    "\"You were watching the football; and yet you saw Caspar coming down Church Street?\"",
+    "Mottled and sour of eye, he stood before the Archdeacon who flicked the lid of his snuff-box, and asked whether he had indeed made the remark attributed to him.",
+    "\"Is that what they teach you in the Church of England, then, Alfred Caspar?\" he asked."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Archdeacon",
+    "Bobby",
+    "Cherub",
+    "Colonel Lewknor",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Geddes",
+    "Mr. Pigott",
+    "Mr. Spink",
+    "Mr. Trupp",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Ruth",
+    "Syndicate"
    ]
   },
   {
@@ -521,6 +929,24 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2000,
+   "passages": [
+    "\"The Tory Reds have lit such a candle by God's grace in England as'll never be put out,\" he said to Ernie.",
+    "She found Joe sitting up against the wall, dazed; and Ernie kneeling beside him and having words with Stanley Bessemere, who was strolling towards the door.",
+    "He tried to withdraw, but Ruth stood between him and the door, twice his size, and with glittering eyes."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Geddes",
+    "Mr. Trupp",
+    "Mrs. Ticehurst",
+    "Ruth",
+    "Stanley Bessemere"
    ]
   },
   {
@@ -555,6 +981,53 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2879,
+   "passages": [
+    "\"If you said they were undermining the foundations of Society I'd agree,\" the other answered.",
+    "\"It's all very well, Mr. Trupp,\" said Mr. Glynde, the senior member for the Borough, who was present.",
+    "Then she saw Mr. Chislehurst cross the road to his cousin, and she was comforted."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Archdeacon",
+    "Beachbourne",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Chislehurst",
+    "Mr. Geddes",
+    "Mr. Glynde",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Stanley Bessemere"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2029,
+   "passages": [
+    "\"I'm the Managing Director of Caspar's Touring Syndicate, I am, and don't you forget it!\" she said with a smirk.",
+    "\"We hope it will do ourselves some good anyhow,\" Joe answered in fine fighting mood.",
+    "Just then Alf, who had left his car and followed the Colonel, put a question."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Beachbourne",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Lord Roberts",
+    "Mr. Geddes",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Syndicate"
    ]
   },
   {
@@ -582,6 +1055,53 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2081,
+   "passages": [
+    "He had moreover finished his education at Berlin University, and had, as the Colonel knew, ever since his student days maintained touch with his German friends.",
+    "They turned off into the yard where Mrs. Lewknor was erecting a garage, now nearly finished.",
+    "Mrs. Lewknor, aware that negotiations had not opened auspiciously, now broached her project."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Bobby",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Burt",
+    "Mr. Caspar",
+    "Mr. Geddes",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Syndicate"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2063,
+   "passages": [
+    "\"And I bet he knows,\" ended the old surgeon, as he said good-bye on the steps of the Manor-house.",
+    "\"She and me used to lay there week-ends when first we married,\" Ern said dreamily, nodding towards the gorse he had just left.",
+    "Suddenly the Colonel saw him pause, creep to the cliff-edge, and peep over."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Anne Caspar",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Geddes",
+    "Mr. Trupp",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Stanley Bessemere",
+    "Syndicate"
    ]
   },
   {
@@ -609,6 +1129,26 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2871,
+   "passages": [
+    "The police and a company of King's Own Scottish Borderers met the party and blocked the way.",
+    "Few suffered more than the Colonel; none but his wife knew the agony of his doubt.",
+    "Two hours later, as he left the house, Ernie Caspar turned the corner of Borough Lane, and came towards him, lost in dreams."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Beachbourne",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Ruth",
+    "Stanley Bessemere",
+    "Syndicate"
    ]
   },
   {
@@ -622,6 +1162,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2381,
+   "passages": [
+    "The Colonel waited on the cliff for his paper, which brought the expected news.",
+    "Directly he saw the Colonel he roused to new and hectic life, crossing to him, entirely forgetful of their meeting on the previous evening.",
+    "\"We shall if we go this pace,\" muttered the Colonel, pretending to pant as they turned into the Moot."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Archdeacon",
+    "Bess",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Caspar",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -635,6 +1195,19 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1683,
+   "passages": [
+    "A Labour M.P. and stalwart of the Independent Labour Party, it was often said that he was destined to be the Robespierre of the new movement.",
+    "The Colonel felt it: the man with the closed eyelids in the chair on the platform felt it too.",
+    "\"Aye, that's Joe,\" came the deep voice beside him."
+   ],
+   "mentions": [
+    "Alice",
+    "Beachbourne",
+    "Ernie",
+    "Joe Burt",
+    "Ruth"
    ]
   },
   {
@@ -648,6 +1221,28 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2336,
+   "passages": [
+    "By the time he had reached the Star he was au courant with all the happenings, local and general.",
+    "The Colonel walked on to the East-end, his eyes about him, and heart rising.",
+    "Just then he heard the sound of a horn and looking back saw one of the new motor-char-a-bancs of the Touring Syndicate returning crowded to the brim."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Archdeacon",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Geddes",
+    "Mr. Trupp",
+    "Ned",
+    "Ruth",
+    "Stanley Bessemere",
+    "Syndicate",
+    "Wish"
    ]
   },
   {
@@ -661,6 +1256,19 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1217,
+   "passages": [
+    "All day long the Colonel never left his garden, hovering round the telephone.",
+    "\"That little turn-up with Alf in the road yesterday, sir,\" he said confidentially.",
+    "Her boy was in India with the second battalion; but she knew very well that now the crash had come every battalion in the Service would be flung into the furnace."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Beachbourne",
+    "Ernie",
+    "Joe Burt",
+    "Ruth"
    ]
   },
   {
@@ -674,6 +1282,25 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "Clem it was true, spoke of his call as Christ; to Ernie it went by the name of country.",
+    "As though the news, if it reached the Kaiser, would profoundly affect the movements of the German armies.",
+    "\"If he's dropped thousands a few shillings more or less won't help him,\" said Ernie curtly."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Anne Caspar",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Burt",
+    "Mr. Trupp",
+    "Mrs. Trupp",
+    "Ned",
+    "Ruth",
+    "Syndicate"
    ]
   },
   {
@@ -687,6 +1314,24 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1912,
+   "passages": [
+    "Ern went out, found little Alice once again in the door, her pinafore still to her eyes, took her up in his arms and put her in her mother's lap.",
+    "\"Ern,\" she said with a little sob, \"will you take me up along to the Ambush—our last night and all?\"",
+    "\"What-ever's that?\" she asked, laying a hand on Ernie."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Captain Royal",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Moot",
+    "Mr. Chislehurst",
+    "Ruth",
+    "Syndicate"
    ]
   },
   {
@@ -707,6 +1352,82 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2518,
+   "passages": [
+    "After dinner he kissed Susie and Jenny, gave them each a penny, and despatched them to play.",
+    "Just outside the yard of the Transport Company his mates, who had been waiting him, came out and shook him by the hand.",
+    "The Colonel, giving his shoulder to the engineer, turned to the tall minister, who was stiff, a little self-conscious, and very grave."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Archdeacon",
+    "Beachbourne",
+    "Bobby",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Moot",
+    "Mr. Caspar",
+    "Mr. Geddes",
+    "Mr. Glynde",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Ruth",
+    "Stanley Bessemere"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 1698,
+   "passages": [
+    "The Archdeacon and his sidesman walked back to Old Town from the station together.",
+    "On his way up to Old Town that evening he met the Reverend Spink and asked him how long the Franco-Prussian war had lasted.",
+    "There's an old saying these paarts you may have heard— When there isn't a Deadman in Lewes Gaol you may knaw the end o't world's at hand ."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Anne Caspar",
+    "Archdeacon",
+    "Borough",
+    "Captain Royal",
+    "Ern",
+    "Joe Burt",
+    "Lady Augusta",
+    "Managing Director",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Reverend Spink",
+    "Ruth",
+    "Syndicate"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 1715,
+   "passages": [
+    "Two nights after Ernie's departure, Alf came round for his back-rent.",
+    "\"They're passin some law to protect the women and children of them that's joined up,\" Ruth answered.",
+    "Now he came striding towards her, blowing into her life with the vigour of Kingsley's wild Nor'-easter."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Moot",
+    "Mr. Pigott",
+    "Mr. Trupp",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Ruth"
    ]
   },
   {
@@ -736,6 +1457,76 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 2941,
+   "passages": [
+    "Then a voice from Lancashire, resonant and jarring, came burring across the hall.",
+    "He wrote a cheque then and there, and made it out to Alfred Caspar, who was forthwith called in.",
+    "\"I think that'll be all right now, Ruth,\" she said with a re-assuring look."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alfred Caspar",
+    "Alice",
+    "Archdeacon",
+    "Beachbourne",
+    "Bobby",
+    "Colonel Lewknor",
+    "Joe Burt",
+    "Lady Augusta",
+    "Mr. Spink",
+    "Mr. Trupp",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Reverend Spink",
+    "Ruth",
+    "Syndicate",
+    "Undercliff"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 1555,
+   "passages": [
+    "\"That you, Mrs. Caspar?\" she said, and looked away a sour smirk on her face.",
+    "\"We'll leave the door open so we can hear,\" answered Ruth, remarking even then the child's thoughtfulness.",
+    "All that afternoon Ruth waited behind locked doors—she did not know what for; she only knew that They were prowling about watching their chance."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Beachbourne",
+    "Ernie",
+    "Joe Burt",
+    "Lady Augusta",
+    "Mr. Caspar",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Ruth"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 1571,
+   "passages": [
+    "\"Then it's goodbye, Joe,\" she said in a voice so small that she hardly recognised it herself.",
+    "Then little Alice entered and went to Joe, who put a sheltering arm about her.",
+    "Are you for it?—Was a time A thought nowt o women: now A think o nought but the One Woman...."
+   ],
+   "mentions": [
+    "Alice",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Mr. Spink",
+    "Ruth"
    ]
   },
   {
@@ -756,6 +1547,37 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3514,
+   "passages": [
+    "And he walked away down the street after Mr. Spink who was retiring discreetly round the corner.",
+    "\"Who is the Director of Recruiting here?\" he asked Mr. Trupp a few minutes later.",
+    "He looked, Ruth noticed at once, less harassed than he had done since the outbreak of war."
+   ],
+   "mentions": [
+    "Alf Caspar",
+    "Alice",
+    "Anne Caspar",
+    "Archdeacon",
+    "Beachbourne",
+    "Bobby",
+    "Colonel Lewknor",
+    "Ern",
+    "Ernie",
+    "Joe Burt",
+    "Moot",
+    "Mr. Caspar",
+    "Mr. Chislehurst",
+    "Mr. Pigott",
+    "Mr. Spink",
+    "Mr. Trupp",
+    "Mrs. Caspar",
+    "Mrs. Lewknor",
+    "Mrs. Trupp",
+    "Reverend Spink",
+    "Ruth",
+    "Sir Edward Carson",
+    "Stanley Bessemere"
    ]
   }
  ]

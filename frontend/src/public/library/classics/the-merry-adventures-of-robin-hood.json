@@ -1,7 +1,7 @@
 {
  "slug": "the-merry-adventures-of-robin-hood",
  "rank": 265,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 10148,
  "title": "The Merry Adventures of Robin Hood",
  "author": "Howard Pyle",
@@ -15,7 +15,7 @@
  ],
  "minutes": 414,
  "short": "The Merry Adventures of Robin Hood",
- "chapters": 23,
+ "chapters": 22,
  "cover": true,
  "authors": [
   {
@@ -76,6 +76,12 @@
      "from": 2,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 4536,
+   "passages": [
+    "And now I will tell how it came about that Robin Hood fell afoul of the law.",
+    "But the stranger turned the blow right deftly and in return gave one as stout, which Robin also turned as the stranger had done.",
+    "Then Robin Hood and all his band laughed aloud until the stranger began to grow angry."
    ]
   },
   {
@@ -119,6 +125,17 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4550,
+   "passages": [
+    "Thus a fortnight passed, in which time none came forward to do the Sheriff's business.",
+    "\"Much like myself,\" said Robin, laughing, \"and in height and build and age nigh the same; and he hath blue eyes, too.\"",
+    "The Tinker said nothing at first but stood looking at Robin with a grim face."
+   ],
+   "mentions": [
+    "King Harry",
+    "Robin Hood",
+    "Stutely"
    ]
   },
   {
@@ -160,6 +177,18 @@
      "from": 4,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 4253,
+   "passages": [
+    "At last he thought of the daring soul of jolly Robin and how, as he the Sheriff knew, he often came even within the walls of Nottingham.",
+    "\"Now,\" quoth the Sheriff to a man-at-arms who stood near him, \"seest thou Robin Hood among those ten?\"",
+    "This time Gilbert took great heed to his aim, keenly measuring the distance and shooting with shrewdest care."
+   ],
+   "mentions": [
+    "King Henry",
+    "Robin Hood",
+    "Stutely",
+    "Tinker"
    ]
   },
   {
@@ -194,6 +223,17 @@
      "from": 5,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 3926,
+   "passages": [
+    "But they said nothing aloud, swallowing their words and doing as Robin bade them.",
+    "\"Will Stutely hath been taken,\" cried they, when they had come to where he stood.",
+    "But they left ten of the Sheriff's men lying along the ground wounded—some more, some less—yet no one knew who smote them down."
+   ],
+   "mentions": [
+    "John",
+    "Robin Hood",
+    "Stutely"
    ]
   },
   {
@@ -214,6 +254,20 @@
      "from": 6,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4191,
+   "passages": [
+    "For when Robin Hood caught a baron or a squire, or a fat abbot or bishop, he brought them to the greenwood tree and feasted them before he lightened their purses.",
+    "At this the Sheriff looked grave and all the guild of butchers too, so that none laughed but Robin, only some winked slyly at each other.",
+    "All this time nothing had been said of the Sheriff's money, so presently he began to pluck up heart."
+   ],
+   "mentions": [
+    "John",
+    "Master Sheriff",
+    "Robin Hood",
+    "Sir Sheriff",
+    "Stutely",
+    "Tinker"
    ]
   },
   {
@@ -234,6 +288,18 @@
      "from": 7,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2631,
+   "passages": [
+    "With October had come the time for holding the great Fair which was celebrated every five years at Nottingham Town, to which folk came from far and near throughout the country.",
+    "Then those that stood around saw the stoutest game of quarterstaff that e'er Nottingham Town beheld.",
+    "Thus the people talked among themselves, until at last it reached even the Sheriff's ears."
+   ],
+   "mentions": [
+    "Doncaster",
+    "John",
+    "Robin Hood",
+    "Stutely"
    ]
   },
   {
@@ -270,6 +336,22 @@
      "from": 8,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 4423,
+   "passages": [
+    "Thus things floated easily along with the tide, until one day when the Sheriff went a-hunting, there happened that which broke the smooth surface of things.",
+    "At this speech the Cook looked up and down, scratching his head in doubt, for he loved good feasting.",
+    "And the Cook seemed lost in amazement, and looked upon his companion with open eyes."
+   ],
+   "mentions": [
+    "Doncaster",
+    "John",
+    "King Arthur",
+    "Lincoln",
+    "Master Sheriff",
+    "Reynold Greenleaf",
+    "Robin Hood",
+    "Stutely"
    ]
   },
   {
@@ -283,6 +365,19 @@
      "from": 9,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3836,
+   "passages": [
+    "Little John heard them singing from afar, as he walked through the hush of the mellow twilight that was now falling over hill and dale.",
+    "So, quitting the highroad, he also entered the thickets, and began spying around after stout Arthur a Bland.",
+    "\"Yea, truly, and a murrain seize thee!\" said Little John, the first aloud and the last to his beard."
+   ],
+   "mentions": [
+    "John",
+    "King Arthur",
+    "King Harry",
+    "Lincoln",
+    "Robin Hood"
    ]
   },
   {
@@ -303,6 +398,19 @@
      "from": 10,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3671,
+   "passages": [
+    "\"I feared the rain that threatened,\" said Little John in a sullen tone, for he was vexed at being so chaffed by Robin with what had happened to him.",
+    "Whatever Robin Hood thought, he stood his ground, and now he and the stranger in scarlet stood face to face.",
+    "\"Nay, good Little John,\" quoth Robin gently, for he liked ill to have such a jest told of him."
+   ],
+   "mentions": [
+    "John",
+    "King Arthur",
+    "Robin Hood",
+    "Swanthold",
+    "Tanner"
    ]
   },
   {
@@ -351,6 +459,22 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 4296,
+   "passages": [
+    "\"I think that six broad pennies will buy food enow for a dozen men,\" said the Tanner.",
+    "\"I saw him crack Ned o' Bradford's crown about a fortnight since, and never saw I hair lifted more neatly in all my life before.\"",
+    "Then catching up his great crabstaff, the Miller began laying about him as though he were clean gone mad."
+   ],
+   "mentions": [
+    "Doncaster",
+    "John",
+    "King Arthur",
+    "King Harry",
+    "Robin Hood",
+    "Stutely",
+    "Swanthold",
+    "Tanner"
    ]
   },
   {
@@ -392,6 +516,19 @@
      "from": 12,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 4455,
+   "passages": [
+    "So next we will tell how they made up for those ill happenings by a good action that came about not without some small pain to Robin.",
+    "\"Nay, good master,\" answered Will Stutely, grinning, \"he is no guest of mine; it was Will Scarlet that brought him thither.\"",
+    "So simple were the poor boy's words, and so deep his sorrow, that even Little John felt a certain knotty lump rise in his throat."
+   ],
+   "mentions": [
+    "John",
+    "King Arthur",
+    "Miller",
+    "Robin Hood",
+    "Stutely"
    ]
   },
   {
@@ -408,6 +545,23 @@
      "from": 13,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 5457,
+   "passages": [
+    "So, having arrayed himself, he and the four yeomen set forth upon their way, Will Scarlet taking the lead, for he knew better than the others whither to go.",
+    "For never is a blossom in the field so rare, But others are found that are just as fair.",
+    "Meantime, after much splashing, Robin had gotten to his feet and stood gazing about him all bewildered, the water running from him in pretty little rills."
+   ],
+   "mentions": [
+    "David",
+    "Doncaster",
+    "Gamwell",
+    "John",
+    "King Arthur",
+    "Lincoln",
+    "Robin Hood",
+    "Scarlet",
+    "Stutely"
    ]
   },
   {
@@ -437,6 +591,25 @@
      "from": 14,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 4318,
+   "passages": [
+    "Besides Little John and Will Stutely were nigh all those famous lads of whom I have already told you.",
+    "Robin sat him down on a bench beside the door, but Little John, carrying the two bags of gold, went within, as did Will Stutely.",
+    "In his hand he bore Robin Hood's good stout trusty bow of yew, and this he gave to him, kneeling the while upon one knee."
+   ],
+   "mentions": [
+    "Allan",
+    "David",
+    "Doncaster",
+    "Ellen",
+    "Friar Tuck",
+    "John",
+    "Lincoln",
+    "Robin Hood",
+    "Scarlet",
+    "Sir Stephen",
+    "Stutely"
    ]
   },
   {
@@ -457,6 +630,25 @@
      "from": 15,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 5938,
+   "passages": [
+    "Passing by fair Mansfield Town, with its towers and battlements and spires all smiling in the sun, they came at last out of the forest lands.",
+    "So it came that I had to pawn my lands to the Priory of Emmet for more money, and a hard bargain they drove with me in my hour of need.",
+    "So the list was gone through with, and the goods adjudged according to what Robin thought most fit."
+   ],
+   "mentions": [
+    "Allan",
+    "Friar Tuck",
+    "Hereford",
+    "John",
+    "Lord Bishop",
+    "Miller",
+    "Robin Hood",
+    "Scarlet",
+    "Sir Knight",
+    "Stutely",
+    "Swanthold"
    ]
   },
   {
@@ -480,6 +672,23 @@
      "from": 16,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 5707,
+   "passages": [
+    "On either side were dikes full of water bordered by osiers, and far away in the distance stood the towers of Emmet Priory with tall poplar trees around.",
+    "\"Thou knowest, Sir Prior, that it is as easy for me to pay four hundred pounds as three hundred,\" said Sir Richard.",
+    "But in the meantime three men had come forward and lifted stout William from the ground and found that he was not dead, though badly shaken by his heavy fall."
+   ],
+   "mentions": [
+    "David",
+    "Doncaster",
+    "John",
+    "Lincoln",
+    "Reynold Greenleaf",
+    "Robin Hood",
+    "Sir Knight",
+    "Sir Richard",
+    "Sir Sheriff"
    ]
   },
   {
@@ -514,6 +723,22 @@
      "from": 17,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 5394,
+   "passages": [
+    "Thereupon Little John and Friar Tuck went to the storehouse of the band, and there chose for the yeoman the robe of a Gray Friar.",
+    "\"They are a merry couple,\" said the Tinker, \"for one is as lean as an old wife's spindle, and the other as fat as a suet pudding.\"",
+    "\"Alas,\" said Little John, with not so much as a catch in his breath, \"I did sadly fear that the roughness of this pace would shake thy poor old fat paunch.\""
+   ],
+   "mentions": [
+    "Allan",
+    "Friar Tuck",
+    "John",
+    "Lincoln",
+    "Robin Hood",
+    "Stutely",
+    "Swanthold",
+    "Tinker"
    ]
   },
   {
@@ -555,6 +780,22 @@
      "from": 18,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 7033,
+   "passages": [
+    "\"Why, mayhap there is some other cold fare therein,\" said the Beggar slyly.",
+    "Robin listened till the song ended in the distance, then he also crossed the stile into the road, but turned his toes away from where the Beggar had gone.",
+    "\"Who art thou, fellow, that doth dare to stop me thus upon the King's highway?\" said the lean man, in a dry, sour voice."
+   ],
+   "mentions": [
+    "Friar Tuck",
+    "John",
+    "King Harry",
+    "Lincoln",
+    "Prior Vincent",
+    "Robin Hood",
+    "Stutely",
+    "Swanthold"
    ]
   },
   {
@@ -584,6 +825,29 @@
      "from": 19,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 7290,
+   "passages": [
+    "Here he drew rein and called loudly for a pottle of Rhenish wine to be brought him, for stout country ale was too coarse a drink for this young gentleman.",
+    "So they came in orderly fashion and stood in front of the dais where King Henry and his Queen sat.",
+    "Then the three archers of the King turned and went back to their booths, and Robin and his men went to their places at the mark from which they were to shoot."
+   ],
+   "mentions": [
+    "Allan",
+    "Egbert",
+    "Hereford",
+    "John",
+    "King Henry",
+    "Lincoln",
+    "Lord Bishop",
+    "Queen Eleanor",
+    "Robin Hood",
+    "Scarlet",
+    "Sir Hugh",
+    "Sir Richard",
+    "Sir Robert",
+    "Stutely",
+    "Swanthold"
    ]
   },
   {
@@ -625,6 +889,27 @@
      "from": 20,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 7423,
+   "passages": [
+    "So Robin arose quickly, and, bidding the landlord not to follow him, left the others gazing at one another, and wondering what was about to happen.",
+    "Betwixt midnight and dawn another band came to the town, and with them came the Bishop of Hereford.",
+    "So the night passed comfortably enough, but at the first dawn of day Robin opened his eyes and turned his head upon the pillow."
+   ],
+   "mentions": [
+    "Allan",
+    "Hereford",
+    "John",
+    "Lincoln",
+    "Lord Bishop",
+    "Malmsey",
+    "Partington",
+    "Queen Eleanor",
+    "Robin Hood",
+    "Scarlet",
+    "Sir Page",
+    "Sir Richard",
+    "Sir Robert"
    ]
   },
   {
@@ -645,6 +930,23 @@
      "from": 21,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 6951,
+   "passages": [
+    "So loud was their singing that it awakened Robin Hood where he lay sleeping, so that he stirred, and turned, and arose.",
+    "And now came the fiercest fight that ever Sherwood saw; for each man knew that either he or the other must die, and that no mercy was to be had in this battle.",
+    "But when the Sheriff saw his enemy thus slipping betwixt his fingers he grew mad with his rage, so that his head swam and he knew not what he did."
+   ],
+   "mentions": [
+    "John",
+    "King Henry",
+    "Lincoln",
+    "Lord Bishop",
+    "Nottingham",
+    "Robin Hood",
+    "Sir Robert",
+    "Sir Sheriff",
+    "Stutely"
    ]
   },
   {
@@ -665,6 +967,32 @@
      "from": 22,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 6395,
+   "passages": [
+    "\"Peace, Tuck,\" said he, \"didst thou not promise me, ere thou camest here, that thou wouldst put a check upon thy tongue?\"",
+    "\"Nay,\" said the King, drawing back, \"I may not put back my cowl, for we seven have vowed that we will not show our faces for four and twenty hours.\"",
+    "Down went Robin headlong upon the grass, for the stroke would have felled a stone wall."
+   ],
+   "mentions": [
+    "Allan",
+    "David",
+    "Doncaster",
+    "Friar Tuck",
+    "Gisbourne",
+    "Hereford",
+    "John",
+    "Lincoln",
+    "Lord Bishop",
+    "Miller",
+    "Nottingham",
+    "Robin Hood",
+    "Scarlet",
+    "Sir Richard",
+    "Sir Sheriff",
+    "Stutely",
+    "Swanthold",
+    "Tinker"
    ]
   },
   {
@@ -687,6 +1015,22 @@
      "from": 23,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 3862,
+   "passages": [
+    "Will Scarlet after a time came back to his own home, whence he had been driven by his unlucky killing of his father's steward.",
+    "Likewise the King gave Sir William his signet ring to show to the Sheriff, that he might raise all his armed men to aid the others in their chase of Robin.",
+    "Little John took three steps forward, and, bending his back, heaved the stone mortar up from where it stood deeply rooted."
+   ],
+   "mentions": [
+    "Allan",
+    "Ellen",
+    "John",
+    "Miller",
+    "Nottingham",
+    "Robin Hood",
+    "Scarlet",
+    "Stutely"
    ]
   }
  ]

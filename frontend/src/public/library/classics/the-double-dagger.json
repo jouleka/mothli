@@ -1,9 +1,9 @@
 {
  "slug": "the-double-dagger",
  "rank": 290,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75909,
- "title": "The Double Dagger : $b Or, Nat Ridley's Mexican Trail",
+ "title": "The Double Dagger: Or, Nat Ridley's Mexican Trail",
  "author": "Nat Ridley",
  "blurb": "\"The Double Dagger: or, Nat Ridley's Mexican Trail\" by Nat Ridley, Jr. is a detective novel written in the mid-1920s. The story centers on Nat Ridley, a well-known detective in New York, who is drawn into a dangerous mystery involving the notorious Tola society, a secretive and deadly group linked…",
  "genres": [
@@ -56,6 +56,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1801,
+   "passages": [
+    "He swung around in his swivel chair and looked out of the window of his Times Square office at the hurrying throngs converging at Broadway and Seventh Avenue.",
+    "\"He isn't exactly squealing, Berry,\" said Nat slowly, as he rose from his chair, pushed it back, and began nervously to pace the small private office.",
+    "\"Serves him right!\" muttered Berry as he went out."
    ]
   },
   {
@@ -78,6 +84,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1737,
+   "passages": [
+    "To Nat's ears came the voice of Berry Todd in the latter's office near the entrance to the sleuth's suite.",
+    "\"You may not know it,\" went on Lemberg, \"but I am in the oil-well business.\"",
+    "He reached forward to pick up the murderous little implement, but Lemberg caught his hand."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Nat Ridley"
    ]
   },
   {
@@ -116,6 +132,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2065,
+   "passages": [
+    "\"But I never,\" declared Nat, telling of the matter later to his two assistants, Berry Todd and Baldy Stoler, \"saw a man in such a state of fear as Lemberg was.\"",
+    "\"What's it all about, Chief?\" asked Baldy, with the freedom of an old retainer.",
+    "He spread out on a desk the various reports Dan Steele had sent in from Rolamotaza, the town nearest the Mexican oil wells."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Carl Lemberg",
+    "Nat Ridley"
    ]
   },
   {
@@ -152,6 +179,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2143,
+   "passages": [
+    "\"Look after matters here until I get back, Berry,\" called Nat to his assistant.",
+    "\"What's the joke?\" asked Nat, as he lighted one of his strong, black cigars and passed one like it to the appreciative officer.",
+    "\"Well, I guess the regular police detectives will find out about it,\" went on Duffy with the ordinary policeman's faith in the wisdom of the sleuths."
+   ],
+   "mentions": [
+    "Baldy Stoler",
+    "Berry Todd",
+    "Carl Lemberg",
+    "Nat Ridley"
    ]
   },
   {
@@ -179,6 +218,70 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1898,
+   "passages": [
+    "He cared little for what the public thought or said, did Nat Ridley.",
+    "\"This is what I want to know,\" said Nat as he slipped the young fellow a two-dollar bill.",
+    "However, she and Miss Anna brought out some papers from the desk of the dead detective, and Nat delved into them."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Carl Lemberg",
+    "Dan Steele",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1610,
+   "passages": [
+    "\"The knife—pronto!\" exclaimed another, and Nat knew they meant to kill him as Lemberg had been killed—even as Steele and the others had been murdered.",
+    "As Nat looked toward the entrance he saw, outlined against the background of light, a figure rushing toward him.",
+    "He decided not to go to his apartment or to the office, and to carry out a plan he hastily made he went to the Herald Square Hotel, where he engaged a room."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Carl Lemberg",
+    "Mr. Ridley",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1914,
+   "passages": [
+    "\"They were evidently out to do you,\" declared Berry, when Nat had told of the episode in the dark alley.",
+    "As he watched he saw, coming from a washroom along the corridor, a small, dark man who glided like a snake into the elevator behind Berry.",
+    "Before entering, Nat had observed the two foreigners, one of whom walked with a limp, entering after Berry, who was still Nat Ridley, in disguise at least."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Carl Lemberg",
+    "Dan Steele",
+    "Mr. Ridley",
+    "Mrs. Lemberg",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1913,
+   "passages": [
+    "At the same moment Nat reached out with his hand and caught hold of a figure passing in front of him.",
+    "As Nat was wondering what was happening to Berry, the detective felt a man bump into him on the right side, and, at the same moment, one came at him from the left.",
+    "Nat reached out to grab the fellow's other hand, but the Mexican gave a squirm like an eel."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Dan Steele",
+    "Nat Ridley"
    ]
   },
   {
@@ -192,6 +295,37 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1637,
+   "passages": [
+    "\"Surely there is!\" declared Berry, who looked enough like Nat in that sleuth's regulation guise to be the latter's twin brother.",
+    "The inside pocket was richer in material to work on, for Nat brought out two rather worn letters in their original envelopes.",
+    "Nat referred to his colored servant who looked after the Central Park West apartment."
+   ],
+   "mentions": [
+    "Baldy Stoler",
+    "Berry Todd",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2059,
+   "passages": [
+    "\"He walked along the coping here like a human fly and got into the next office,\" decided Nat.",
+    "\"That spy window cleaner wasn't as smart as he thought himself,\" chuckled Nat as he prepared to go out to arrange about transportation to Paloma.",
+    "From her apartment Nat went to a railroad office where he bought a ticket and berth for Paloma."
+   ],
+   "mentions": [
+    "Berry Todd",
+    "Carl Lemberg",
+    "Dan Steele",
+    "Mr. Ridley",
+    "Mrs. Lemberg",
+    "Nat Ridley",
+    "Toodles"
    ]
   },
   {
@@ -212,6 +346,16 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1689,
+   "passages": [
+    "For perhaps ten seconds Nat Ridley stood in the aisle of the sleeper, looking at the man who confronted him from the upper berth.",
+    "Then Nat went to sleep, first having taken the precaution of slipping his automatic under his pillow where it was ready to his hand.",
+    "\"He must be a free spender,\" one of the crowd remarked as they all gave their names to \"Bill Brice\" in return for his own."
+   ],
+   "mentions": [
+    "Carl Lemberg",
+    "Nat Ridley"
    ]
   },
   {
@@ -248,6 +392,33 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "One of the Mexicans, who had said he ran a moving picture theater in Paloma, noticed this and remarked on it.",
+    "At once a wild desire to see that note took possession of Nat Ridley, and he made up his mind he would get it.",
+    "\"The fat's in the fire!\" was the thought that rushed into Nat Ridley's mind."
+   ],
+   "mentions": [
+    "Carl Lemberg",
+    "Mexican",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1691,
+   "passages": [
+    "\"I wish I knew more Spanish,\" mused Nat, who was by this time at the head of the cellar steps.",
+    "\"I don't believe I care to mingle with them,\" thought Nat.",
+    "\"I haven't any appointment to dine here with a lady,\" said Nat, with a grim smile."
+   ],
+   "mentions": [
+    "El Capitan",
+    "Mexican",
+    "Nat Ridley"
    ]
   },
   {
@@ -277,6 +448,38 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2539,
+   "passages": [
+    "\"Stop!\" cried Nat Ridley in a ringing voice as he leaped forward and stood in the circle of light cast by an electric bulb suspended from the ceiling.",
+    "\"Now tell me,\" went on Nat, \"and I must know in order to decide in what way to act, how did you happen to come here?\"",
+    "They put the Negress over me as a guard, and yesterday they gave me what they said was the last warning."
+   ],
+   "mentions": [
+    "Carl Lemberg",
+    "Dan Steele",
+    "Henry",
+    "Mexican",
+    "Mr. Steele",
+    "Nat Ridley"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1488,
+   "passages": [
+    "\"Then how did I get here?\" asked Nat, for he looked about him and saw that he was lying in a sort of tunnel of stone, with open country just beyond.",
+    "\"That will need to be considered,\" returned Nat.",
+    "With this he returned to find Cora anxiously waiting for him."
+   ],
+   "mentions": [
+    "Cora Ardell",
+    "El Capitan",
+    "Mexican",
+    "Nat Ridley",
+    "Negro"
    ]
   },
   {
@@ -297,6 +500,21 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2083,
+   "passages": [
+    "They listened anxiously and heard voices talking in Spanish.",
+    "They talked over their plans, and Cora told more, as she remembered it, about the Tola gang.",
+    "In a flash, all of Nat's suspicions returned, and he hurried to the head of the stairs."
+   ],
+   "mentions": [
+    "Baldy Stoler",
+    "Berry Todd",
+    "Carl Lemberg",
+    "Cora Ardell",
+    "El Capitan",
+    "Mexican",
+    "Nat Ridley"
    ]
   },
   {
@@ -330,6 +548,52 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1849,
+   "passages": [
+    "The advancing Mexican peon stopped as he saw the cowboy pulling rein and made a greeting in Spanish.",
+    "\"Paloma, and looking for a corral,\" answered Pocus Pete, as he gave his name.",
+    "\"Where are you going?\" asked Pocus Pete as he allowed himself to be urged out of the place between Lazy Ike and Slim Jim."
+   ],
+   "mentions": [
+    "Cora Ardell",
+    "Mexican"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1622,
+   "passages": [
+    "There's some wells here owned by a party out your way—in the East, I mean—N' York, I heard.",
+    "\"They passes out—sudden like,\" answered Slim and he made a motion as if sticking a knife into someone.",
+    "\"Well, if I hadn't butted in on that card game when I saw Slim being double-crossed——\""
+   ],
+   "mentions": [
+    "Lazy Ike",
+    "Mexican",
+    "Pocus Pete",
+    "Slim Jim"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1225,
+   "passages": [
+    "\"No, we ain't got no more of a claim than anybody else,\" said Ike.",
+    "\"I say let's head there, if we can shake these fellows off,\" said Pocus Pete with a look back.",
+    "\"Then you're the sheriff after all?\" and Ike and his chum looked a bit reproachfully at their companion."
+   ],
+   "mentions": [
+    "Dan Steele",
+    "Lazy Ike",
+    "Mexican",
+    "Nat Ridley",
+    "Pocus Pete",
+    "Slim Jim"
    ]
   },
   {
@@ -343,6 +607,62 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "\"Then they want you more than they do us?\" asked Ike as he urged his well-going pony to a faster pace.",
+    "Then when they had been allowed to slake their thirst and the three were resting, Nat Ridley told a little more about himself and his mission in Mexico.",
+    "\"What's to the north?\" asked Nat, as they prepared to camp for the night in a little grove of trees."
+   ],
+   "mentions": [
+    "Carl Lemberg",
+    "Cora Ardell",
+    "Dan Steele",
+    "El Capitan",
+    "Lazy Ike",
+    "Mexican",
+    "Mr. Ridley",
+    "Nat Ridley",
+    "Negress",
+    "Slim Jim"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1568,
+   "passages": [
+    "\"Are you ready?\" asked Nat as he saw Jim, who had been kneeling beside his chum, arise.",
+    "Then he sent several shots into the ranks of the Mexicans, making a hit with each report.",
+    "They found another Mexican farmer who supplied them with food, and at night they reached a small village where they stayed for the night in an unoccupied adobe hut."
+   ],
+   "mentions": [
+    "Cora Ardell",
+    "Lazy Ike",
+    "Mexican",
+    "Mr. Ridley",
+    "Nat Ridley",
+    "Slim Jim"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1647,
+   "passages": [
+    "But if the detective and the cowboys with him thought they could silence this raging Mexican with one shot, they were soon to find out to the contrary.",
+    "\"The blades appear and disappear by pressure on a spring hidden here,\" Nat said, indicating where, amid the carving on the handle, a little head of a grinning Aztec god appeared.",
+    "All the men rushed out and I was left alone with an old Mexican and his wife."
+   ],
+   "mentions": [
+    "Cora Ardell",
+    "Lazy Ike",
+    "Mexican",
+    "Mr. Ridley",
+    "Nat Ridley",
+    "Slim Jim"
    ]
   },
   {
@@ -370,6 +690,20 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1590,
+   "passages": [
+    "\"We can't be too careful,\" whispered Nat, and so the low talk went on.",
+    "He bowed humbly as he advanced and seemed eager to please as he stood before El Capitan.",
+    "\"You forget, El Capitan,\" said Don Castro, gently, \"that he cannot hear you.\""
+   ],
+   "mentions": [
+    "Cora Ardell",
+    "El Capitan",
+    "Lazy Ike",
+    "Mexican",
+    "Nat Ridley",
+    "Slim Jim"
    ]
   },
   {
@@ -383,6 +717,47 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1709,
+   "passages": [
+    "They were given money by El Capitan and then they went out into the gray and reddening dawn to where their horses awaited.",
+    "Then, with a shrug of his shoulders he added: \"But El Capitan said he was one of us, and El Capitan should know.\"",
+    "\"And when Nat telephoned Baldy and me to come here,\" said Berry, \"and when we met you two cowboys, you said this was the best place for the trick.\""
+   ],
+   "mentions": [
+    "Baldy Stoler",
+    "Berry Todd",
+    "Carl Lemberg",
+    "Don Castro",
+    "El Capitan",
+    "Lazy Ike",
+    "Mexican",
+    "Nat Ridley",
+    "Slim Jim",
+    "Tola"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1020,
+   "passages": [
+    "As he glided from the grasp of the Mexican, the latter gave a cry of dismay.",
+    "Don Castro went down, the bullet striking him in the mouth as he opened it to yell his defiance.",
+    "\"Dan Steele is avenged,\" said Nat when, having resumed his own character, he was ready to go back to New York with Berry and Baldy."
+   ],
+   "mentions": [
+    "Baldy Stoler",
+    "Berry Todd",
+    "Cora Ardell",
+    "Dan Steele",
+    "Don Castro",
+    "El Capitan",
+    "Mexican",
+    "Nat Ridley",
+    "Slim Jim",
+    "Tola"
    ]
   }
  ]

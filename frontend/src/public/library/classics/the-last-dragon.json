@@ -1,7 +1,7 @@
 {
  "slug": "the-last-dragon",
  "rank": 228,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76411,
  "title": "The Last Dragon",
  "author": "Dan Totheroh",
@@ -108,6 +108,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1766,
+   "passages": [
+    "Then Janet Jane, who stood rooted to the spot with astonishment, declared that the two pixies began to sing, one in tenor and one in bass.",
+    "Stooping to pick up her spilled mushroom basket, Janet Jane heard the rude fellows laughing at her—Oh, high, shrill laughter like a tree-squirrel’s bark.",
+    "King Arthur took his seat on a bench covered with a piece of red, white and blue bunting, and his queen sat down beside him."
    ]
   },
   {
@@ -121,6 +127,19 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1110,
+   "passages": [
+    "With a sturdy lunge of his wooden sword, Peter unhorsed Billy Rose who executed a trick fall and lay on his back, legs and arms in the air like some huge beetle turned over on its shell.",
+    "He thought of the black cave and of what Johnathan had told him about the strange something around the first bend.",
+    "Before Peter even had time to think, the deep, deep sigh ended in the most entrancing little chuckle, and two fiery eyes blazed in the hole."
+   ],
+   "mentions": [
+    "Johnathan",
+    "King Arthur",
+    "Peter",
+    "Sir Galahad",
+    "Sir Launcelot"
    ]
   },
   {
@@ -148,6 +167,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2079,
+   "passages": [
+    "“I don’t know,” said Johnathan, remembering the strange something he had sensed behind the bend in the black cave.",
+    "Finally they were all introduced, even Nap and Jerry, and right away questions began to fly.",
+    "“But—but mother says we can’t have any more pets,” said Janet Jane, sadly, “Jerry was the last.”"
+   ],
+   "mentions": [
+    "Billy Rose",
+    "Janet Jane",
+    "Johnathan",
+    "King Arthur",
+    "Peter",
+    "Queen Guinevere",
+    "Sir Launcelot"
    ]
   },
   {
@@ -161,6 +195,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "He looked up at the window and his blue eyes twinkled, and he said to Peter who stood by his ear.",
+    "“Seems to me,” said Johnathan, pondering, “that I read some place where dragons could turn themselves into any size they wished.”",
+    "“That nanny goat wasn’t vicious,” returned Grandma with dignity."
+   ],
+   "mentions": [
+    "Billy Rose",
+    "Janet Jane",
+    "Johnathan",
+    "Mr. Dragon",
+    "Mr. Dwagon",
+    "Mrs. Baxter",
+    "Peter",
+    "Polly"
    ]
   },
   {
@@ -174,6 +224,58 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1198,
+   "passages": [
+    "When his drooping head passed Mrs. Baxter’s skirts, he raised his big blue eyes and looked at her so sweetly, but Mrs. Baxter, poor Mrs. Baxter, could only see his ugly, ugly nose and his big white teeth.",
+    "When he saw the group standing in the doorway, strangely agitated, he rushed up to Mrs. Baxter and demanded to know what had happened.",
+    "Even the thought of Sulphur Springs and Indian Rocks could not cheer them up."
+   ],
+   "mentions": [
+    "Billy Rose",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Mr. Dragon",
+    "Mrs. Baxter",
+    "Peter",
+    "Polly"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1757,
+   "passages": [
+    "Up in the nursery the children slept, if you could really call it sleeping—Peter, Johnathan and Janet Jane.",
+    "“Will you come with me?” the dragon asked, and the children answered in a chorus, “Yes, Dragon, because we love you.”",
+    "Well, that was the way Grandma’s head bobbed up over the window sill after the windows had opened very wide."
+   ],
+   "mentions": [
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Mr. Dragon",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1730,
+   "passages": [
+    "“He looks just like that tin-type in the brown-plush album,” said Johnathan.",
+    "“We’ll probably go as far back as the days of the dragon,” Grandma answered.",
+    "“It looks like a knight’s helmet with a black plume, from here,” said Johnathan who could always see things like that."
+   ],
+   "mentions": [
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Mr. Dragon",
+    "Peter"
    ]
   },
   {
@@ -194,6 +296,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2027,
+   "passages": [
+    "The three rooms were big enough to accommodate all the Baxter house and leave room to spare for a garage and a back yard; and yet the dragon said it was considered a modest dwelling.",
+    "“Oh, yes,” said Crubby, sarcastically, the most knowing expression on his old, old face, “you always were ahead of your time.”",
+    "“Oh, a terrible thing,” said Crubby, “and it’s all your fault for delving into the future.”"
+   ],
+   "mentions": [
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Peter"
    ]
   },
   {
@@ -214,6 +328,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2255,
+   "passages": [
+    "“If it was running through his courtyard it must have been quick silver, wasn’t it?” asked Johnathan, receiving a scowl from Grams.",
+    "Then she opened an iron chest, all wrapped in cobwebs, and dressed the sleeping Silver Toes in a red robe encrusted with magic moonstones.",
+    "Then Crubby returned, wearing a little coat of chain-mail, and it didn’t take more than one word from the tiny mite to make the dragon quiet down."
+   ],
+   "mentions": [
+    "Crubby",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Peter",
+    "Princess Silver Toes"
    ]
   },
   {
@@ -227,6 +355,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 946,
+   "passages": [
+    "He wore a big ruby in the very tip of his long hooked nose, and he thought it looked very beautiful there.",
+    "He pulled the children about as if they had no feelings at all, as he fitted them, but when it came to pulling Grandma about, that was a different story.",
+    "“Come, come, children,” said Grandma, “obey at once!”"
+   ],
+   "mentions": [
+    "Crubby",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Peter"
    ]
   },
   {
@@ -240,6 +381,21 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1632,
+   "passages": [
+    "Janet Jane, who knew the names of almost all the wild flowers in the meadow and the woodlot and up on the little hills beyond, couldn’t recognize any of these.",
+    "Finally a black spot did come into sight and Peter took heart, although when the spot came nearer and took on form, he could see it was not the dragon.",
+    "“I—I was going to kill the Iwish Dwagon,” Peter said in answer to the mountebank’s question, “but—but I fell off.”"
+   ],
+   "mentions": [
+    "Crubby",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Mr. Dwagon",
+    "Peter",
+    "Sir Launcelot"
    ]
   },
   {
@@ -253,6 +409,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1908,
+   "passages": [
+    "They climbed a little hill and Peter found himself looking down on a tiny hamlet with a gray church and little nudging houses with roofs of red, red tiles.",
+    "He stopped mumbling when he saw Peter and he said, quickly: “How would you like to see a princess with toes of silver?”",
+    "“Why, no—I’ll be back in a jiffy,” said Peter, and he ran around the tent and found himself in the middle of the square again."
+   ],
+   "mentions": [
+    "Allan",
+    "Janet Jane",
+    "Johnathan",
+    "Peter"
    ]
   },
   {
@@ -280,6 +448,17 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2476,
+   "passages": [
+    "“How would you like to see”—he began to whisper, but recognizing Peter he said, “Well, did you find a golden ducat?”",
+    "Peter looked at Riggy and Riggy looked at Peter, and they both understood each other, right away.",
+    "“She is dying of a breaking heart,” Riggy said, tearfully, “and you must save her!”"
+   ],
+   "mentions": [
+    "Johnathan",
+    "Peter",
+    "Princess Silver Toes"
    ]
   },
   {
@@ -293,6 +472,91 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1319,
+   "passages": [
+    "“No, I’m still here,” said Peter, jumping up, “but I haven’t thought of a way yet, have you?”",
+    "“Well, there’s lots of them to be done around here,” said Peter, “but you better find yourself a sword first.”",
+    "“I—I was standing close by when you told Riggy to go and—and so I thought—”"
+   ],
+   "mentions": [
+    "Mig",
+    "Peter",
+    "Riggy",
+    "Sir Knight"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 887,
+   "passages": [
+    "At last, when it certainly should have been close to morning, Peter heard Mig snoring on the front seat.",
+    "Nothing but blackness as if he were plunging down a long black hole, just like Alice down the rabbit’s hole, thought Peter."
+   ],
+   "mentions": [
+    "Mig",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 571,
+   "passages": [
+    "“That’s rather the way my dwagon felt when I first found him,” Peter started to explain.",
+    "“Has he now?” said Dallahan, with a brief return of his old spirit and he stretched almost two feet."
+   ],
+   "mentions": [
+    "Dallahan",
+    "Mig",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1848,
+   "passages": [
+    "“Golly, this sounds hopeless,” thought Peter, looking up and down the broad road, and then he said aloud, “What road is this we’re on now?”",
+    "Everybody was talking at once and Peter was trying to answer all their questions at once, too, when suddenly the dragons were heard exchanging words together.",
+    "Dallahan looked at the cave dragon and the cave dragon looked at Dallahan and slowly both creatures nodded their great heads."
+   ],
+   "mentions": [
+    "Crubby",
+    "Dallahan",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "Mig",
+    "Peter",
+    "Princess Silver Toes",
+    "Riggy"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 1000,
+   "passages": [
+    "And then he said farewell to the princess and apologized to her for having stolen her, and then he hugged Peter and told him he would always, always remember him.",
+    "“No,” said Grandma, after a short pause, “we’ll take them back to the nursery.”",
+    "When they returned to the cave, the dragon turned and winked at Grandma before plunging in, and Grandma winked back at the dragon."
+   ],
+   "mentions": [
+    "Crubby",
+    "Dallahan",
+    "Grandma",
+    "Janet Jane",
+    "Johnathan",
+    "King Arthur",
+    "Mig",
+    "Peter",
+    "Princess Silver Toes"
    ]
   }
  ]

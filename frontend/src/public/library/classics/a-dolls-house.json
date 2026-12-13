@@ -1,7 +1,7 @@
 {
  "slug": "a-dolls-house",
  "rank": 38,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2542,
  "title": "A Doll's House : a Play",
  "author": "Henrik Ibsen",
@@ -14,7 +14,7 @@
  "kind": "play",
  "units": "act",
  "short": "A Doll's House",
- "chapters": 4,
+ "chapters": 3,
  "cover": true,
  "authors": [
   {
@@ -106,6 +106,49 @@
      "from": 1,
      "from_label": "Act I"
     }
+   ],
+   "words": 10536,
+   "passages": [
+    "At the back, a door to the right leads to the entrance-hall, another to the left leads to Helmer’s study.",
+    "He suffers from a diseased moral character, Mrs Helmer; but even he began talking of its being highly important that he should live.",
+    "If you hadn’t been so busy I should have asked you a tremendously big favour, Torvald."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act II",
+   "people": [],
+   "words": 7983,
+   "passages": [
+    "Certainly Torvald does understand how to make a house dainty and attractive.",
+    "My little Nora, there is an important difference between your father and me.",
+    "You are a nice sort of man, Doctor Rank!—don’t you feel ashamed of yourself, now the lamp has come?"
+   ],
+   "mentions": [
+    "Helmer",
+    "Krogstad",
+    "Mrs Linde",
+    "Nora",
+    "Nurse",
+    "Rank"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act III",
+   "people": [],
+   "words": 8134,
+   "passages": [
+    "Mrs Linde is sitting at the table idly turning over the leaves of a book; she tries to read, but does not seem able to collect her thoughts.",
+    "Doctor Rank, you must have been occupied with some scientific investigation today.",
+    "Tomorrow, after I have left her, Christine will come here and pack up my own things that I brought with me from home."
+   ],
+   "mentions": [
+    "Helmer",
+    "Krogstad",
+    "Mrs Linde",
+    "Nora",
+    "Rank"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "twenty-thousand-leagues-under-the-sea",
  "rank": 124,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 164,
  "title": "Twenty Thousand Leagues Under the Sea",
  "author": "Jules Verne",
@@ -80,6 +80,23 @@
      "from": 1,
      "from_label": "Part One, Chapter I"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "Light-thinking people jested upon the phenomenon, but grave practical countries, such as England, America, and Germany, treated the matter more seriously.",
+    "The bearings of the place were taken exactly, and the Moravian continued its route without apparent damage.",
+    "Captain Anderson ordered the engines to be stopped at once, and one of the men went down to ascertain the extent of the injury."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Part One, Chapter II",
+   "people": [],
+   "words": 1674,
+   "passages": [
+    "At the period when these events took place, I had just returned from a scientific research in the disagreeable territory of Nebraska, in the United States.",
+    "And even “the Honourable Pierre Aronnax, Professor in the Museum of Paris,” was called upon by the New York Herald to express a definite opinion of some sort.",
+    "The arsenals were opened to Commander Farragut, who hastened the arming of his frigate; but, as it always happens, the moment it was decided to pursue the monster, the monster did not appear."
    ]
   },
   {
@@ -114,6 +131,12 @@
      "from": 3,
      "from_label": "Part One, Chapter III"
     }
+   ],
+   "words": 1356,
+   "passages": [
+    "Hobson’s letter, I no more thought of pursuing the unicorn than of attempting the passage of the North Sea.",
+    "“We are not returning to Paris, then?” said Conseil.",
+    "“As well, by your honour’s leave, as a hermit-crab in the shell of a whelk,” said Conseil."
    ]
   },
   {
@@ -143,6 +166,68 @@
      "from": 4,
      "from_label": "Part One, Chapter IV"
     }
+   ],
+   "words": 1930,
+   "passages": [
+    "The frigate might have been called the Argus , for a hundred reasons.",
+    "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation.",
+    "The harpooner looked at me fixedly for some moments before answering, struck his broad forehead with his hand (a habit of his), as if to collect himself, and said at last, “Perhaps I have, M. Aronnax.”"
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Conseil"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part One, Chapter V",
+   "people": [],
+   "words": 1689,
+   "passages": [
+    "Commander Farragut, desirous of seeing Ned Land at work, gave him permission to go on board the Monroe .",
+    "This passed, the frigate took a more decided westerly direction, and scoured the central waters of the Pacific.",
+    "“Come, Conseil,” said I, “this is the last chance of pocketing the two thousand dollars.”"
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Captain Farragut",
+    "Commander Farragut",
+    "Conseil",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part One, Chapter VI",
+   "people": [],
+   "words": 2400,
+   "passages": [
+    "The darkness was then profound, and however good the Canadian’s eyes were, I asked myself how he had managed to see, and what he had been able to see.",
+    "The Abraham Lincoln , propelled by her wonderful screw, went straight at the animal.",
+    "However, it must be said in praise of the Abraham Lincoln , that she struggled on indefatigably."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Part One, Chapter VII",
+   "people": [],
+   "words": 1968,
+   "passages": [
+    "We then decided that, as our only chance of safety was being picked up by the Abraham Lincoln’s boats, we ought to manage so as to wait for them as long as possible.",
+    "It might be only a singing in the ear, but it seemed to me as if a cry answered the cry from Conseil.",
+    "“Yes, Professor; but more fortunate than you, I was able to find a footing almost directly upon a floating island.”"
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Conseil",
+    "Ned Land"
    ]
   },
   {
@@ -156,6 +241,17 @@
      "from": 8,
      "from_label": "Part One, Chapter VIII"
     }
+   ],
+   "words": 1987,
+   "passages": [
+    "Meanwhile, Ned Land, furious at these proceedings, gave free vent to his indignation.",
+    "This faculty—(I verified it later)—gave him a range of vision far superior to Ned Land’s.",
+    "“There is the disadvantage of not knowing all languages,” said Conseil, “or the disadvantage of not having one universal language.”"
+   ],
+   "mentions": [
+    "Canadian",
+    "Conseil",
+    "Ned Land"
    ]
   },
   {
@@ -169,6 +265,17 @@
      "from": 9,
      "from_label": "Part One, Chapter IX"
     }
+   ],
+   "words": 874,
+   "passages": [
+    "“Good!” said he; “that accounts for those roarings we heard, when the supposed narwhal sighted the Abraham Lincoln .”",
+    "“So,” said Conseil, “we have slept twenty-four hours?”"
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Conseil",
+    "Ned Land"
    ]
   },
   {
@@ -189,6 +296,69 @@
      "from": 10,
      "from_label": "Part One, Chapter X"
     }
+   ],
+   "words": 4718,
+   "passages": [
+    "“M. Aronnax,” he replied, “dare you affirm that your frigate would not as soon have pursued and cannonaded a submarine boat as a monster?”",
+    "“I did not ask you for your word of honour, Master Land,” answered the commander, coldly.",
+    "“Now, Professor,” said he, “if you wish to go over the Nautilus , I am at your service.”"
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Captain Farragut",
+    "Conseil",
+    "Master Land",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part One, Chapter XI",
+   "people": [],
+   "words": 1613,
+   "passages": [
+    "“We have not finished, M. Aronnax,” said Captain Nemo, rising.",
+    "After having passed by the cage of the staircase that led to the platform, I saw a cabin six feet long, in which Conseil and Ned Land, enchanted with their repast, were devouring it with avidity.",
+    "But the door was shut, and I could not see the management of it, which might have given me an idea of the number of men employed on board the Nautilus ."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Part One, Chapter XII",
+   "people": [],
+   "words": 1866,
+   "passages": [
+    "The Captain showed me a sketch that gave the plan, section, and elevation of the Nautilus .",
+    "“That electricity alone can give,” said the Captain, hastily.",
+    "There my workmen, that is to say, the brave men that I instructed and educated, and myself have put together our Nautilus ."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Captain Nemo"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part One, Chapter XIII",
+   "people": [],
+   "words": 2012,
+   "passages": [
+    "The pumps began to drive the water from the tanks; the needle of the manometer marked by a different pressure the ascent of the Nautilus , then it stopped.",
+    "“My friends,” I answered, making a sign for them to enter, “you are not in Canada, but on board the Nautilus , fifty yards below the level of the sea.”",
+    "Ned Land and Conseil returned to their cabin, and I retired to my chamber."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
    ]
   },
   {
@@ -202,6 +372,19 @@
      "from": 14,
      "from_label": "Part One, Chapter XIV"
     }
+   ],
+   "words": 2325,
+   "passages": [
+    "He had left his friend the Canadian sleeping like a man who had never done anything else all his life.",
+    "“If Captain Nemo does sometimes go on dry ground,” said I, “he at least chooses desert islands.”",
+    "“I have no further objections to make,” I answered; “I will only ask you one thing, Captain—how can you light your road at the bottom of the sea?”"
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land",
+    "Professor Aronnax"
    ]
   },
   {
@@ -215,6 +398,50 @@
      "from": 2,
      "from_label": "Part One, Chapter II"
     }
+   ],
+   "words": 1845,
+   "passages": [
+    "But before proceeding to this operation, I asked the Captain’s permission to examine the guns we were to carry.",
+    "As soon as it was in position, the Rouquayrol apparatus on our backs began to act; and, for my part, I could breathe with ease.",
+    "For aught I knew, Captain Nemo and his companion might be able to exchange thoughts by means of signs previously agreed upon."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Part One, Chapter XVI",
+   "people": [],
+   "words": 2298,
+   "passages": [
+    "In about an hour Captain Nemo gave the signal to halt.",
+    "Captain Nemo had already risen, and I was beginning to stretch my limbs, when an unexpected apparition brought me briskly to my feet.",
+    "Captain Nemo’s companion took the beast, threw it over his shoulder, and we continued our journey."
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Conseil"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Part One, Chapter XVII",
+   "people": [],
+   "words": 1660,
+   "passages": [
+    "In the meantime, a number of the sailors of the Nautilus , all strong and healthy men, had come up onto the platform.",
+    "Having said this, Captain Nemo went towards the panel, and disappeared down the ladder.",
+    "However, the Nautilus , turning, went round the submerged vessel, and in one instant I read on the stern—“The Florida, Sunderland.”"
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
    ]
   },
   {
@@ -258,6 +485,53 @@
      "from": 18,
      "from_label": "Part One, Chapter XVIII"
     }
+   ],
+   "words": 2512,
+   "passages": [
+    "We passed tolerably near to the Island of Aurou, that at noon looked like a mass of green woods, surmounted by a peak of great height.",
+    "The Nautilus , having passed the outer belt of rocks by a narrow strait, found itself among breakers where the sea was from thirty to forty fathoms deep.",
+    "“So,” he said, “no one knows now where the third vessel perished that was constructed by the castaways on the island of Vanikoro?”"
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Part One, Chapter XIX",
+   "people": [],
+   "words": 2030,
+   "passages": [
+    "The Nautilus , floating betwixt wind and water, went at a moderate pace.",
+    "It bore more northwards, coasted the Islands of Murray, and came back to the south-west towards Cumberland Passage.",
+    "“Well, sir?” said Ned Land, who came up to me after the departure of the Captain."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Part One, Chapter XX",
+   "people": [],
+   "words": 2562,
+   "passages": [
+    "“And I do not think,” said the Canadian, “that he would object to our introducing a cargo of coco-nuts on board.”",
+    "“Friend Conseil,” said Ned, gravely, “the parrot is like pheasant to those who have nothing else.”",
+    "This bird belonged to the most beautiful of the eight species that are found in Papua and in the neighbouring islands."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Ned Land"
    ]
   },
   {
@@ -271,6 +545,19 @@
      "from": 21,
      "from_label": "Part One, Chapter XXI"
     }
+   ],
+   "words": 3088,
+   "passages": [
+    "We looked at the edge of the forest without rising, my hand stopping in the action of putting it to my mouth, Ned Land’s completing its office.",
+    "“Yes, Conseil; but, instead of being rolled from right to left, this olive turns from left to right.”",
+    "Then the conversation turned on various subjects, and, without being more communicative, Captain Nemo showed himself more amiable."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Ned Land"
    ]
   },
   {
@@ -284,6 +571,36 @@
      "from": 10,
      "from_label": "Part One, Chapter X"
     }
+   ],
+   "words": 2183,
+   "passages": [
+    "From this point the direction of the Nautilus inclined towards the south-west.",
+    "Almost directly, I saw Captain Nemo appear with a glass, looking towards the horizon.",
+    "“M. Aronnax,” he said, in rather an imperious tone, “I require you to keep one of the conditions that bind you to me.”"
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Part One, Chapter XXIII",
+   "people": [],
+   "words": 2122,
+   "passages": [
+    "About two o’clock, I was in the drawing-room, busied in arranging my notes, when the Captain opened the door and appeared.",
+    "Captain Nemo’s hand contracted, and some tears glistened in his eyes, which I thought incapable of shedding any.",
+    "Upon a sign from Captain Nemo one of the men advanced; and at some feet from the cross he began to dig a hole with a pickaxe that he took from his belt."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -304,6 +621,55 @@
      "from": 24,
      "from_label": "Part Two, Chapter I"
     }
+   ],
+   "words": 2490,
+   "passages": [
+    "When the Nautilus was ready to continue its submarine journey, I went down to the saloon.",
+    "In that way we went about two miles, but without ever obtaining the greatest depths of the Indian Sea, which soundings of seven thousand fathoms have never reached.",
+    "But the Nautilus , accelerating her speed, easily left the most rapid of them behind."
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Part Two, Chapter II",
+   "people": [],
+   "words": 1501,
+   "passages": [
+    "On taking the bearings, I knew that we were nearing the island of Ceylon, the pearl which hangs from the lobe of the Indian Peninsula.",
+    "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him!—has just made us a very pleasant offer.”",
+    "“What does one risk in such a calling?” said Ned Land, “the swallowing of some mouthfuls of sea-water?”"
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Part Two, Chapter III",
+   "people": [],
+   "words": 3227,
+   "passages": [
+    "Captain Nemo, Ned Land, Conseil, and I took our places in the stern of the boat.",
+    "Then, following the Captain’s example, I allowed myself to be dressed in the heavy copper helmet, and our reservoirs of air were at once in activity.",
+    "Happily, with the Captain’s and Conseil’s sharp friction, I saw consciousness return by degrees."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -324,6 +690,38 @@
      "from": 27,
      "from_label": "Part Two, Chapter IV"
     }
+   ],
+   "words": 3104,
+   "passages": [
+    "This, however, did not satisfy the Canadian, who that day came to me asking where we were going.",
+    "“As you spoke a while ago of the passage of the Israelites and of the catastrophe to the Egyptians, I will ask whether you have met with the traces under the water of this great historical fact?”",
+    "This canal answered all commercial purposes to the age of Antonius, when it was abandoned and blocked up with sand."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Part Two, Chapter V",
+   "people": [],
+   "words": 2257,
+   "passages": [
+    "Soon Djeddah was shut out from view by the shadows of night, and the Nautilus found herself under water slightly phosphorescent.",
+    "The boat came up with it, took it in tow, and made straight for the Nautilus .",
+    "It was Mount Horeb, that Sinai at the top of which Moses saw God face to face."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -337,6 +735,21 @@
      "from": 29,
      "from_label": "Part Two, Chapter VI"
     }
+   ],
+   "words": 2868,
+   "passages": [
+    "“Well, Sir Naturalist,” said the Canadian, in a slightly jovial tone, “and the Mediterranean?”",
+    "Upon taking the course of the Nautilus , I found that we were going towards Candia, the ancient Isle of Crete.",
+    "Soon, I felt by certain movements of pitching and tossing that the Nautilus was leaving the depths and returning to the surface."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -350,6 +763,74 @@
      "from": 15,
      "from_label": "Part One, Chapter XV"
     }
+   ],
+   "words": 1044,
+   "passages": [
+    "Here he had no longer that independence and that liberty of gait which he had when in the open seas, and his Nautilus felt itself cramped between the close shores of Africa and Europe.",
+    "To quit the Nautilus under such conditions would be as bad as jumping from a train going at full speed—an imprudent thing, to say the least of it.",
+    "“Then,” said Conseil, “we shall have time to finish our journey—that is, if Ned Land does not interfere with it.”"
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Conseil",
+    "M. Lesseps",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Part Two, Chapter VIII",
+   "people": [],
+   "words": 3096,
+   "passages": [
+    "Ned Land still looked at me fixedly; at length his fixed lips parted, and he said, “It is for to-night.”",
+    "In passing through the saloon, I came near the door let into the angle which opened into the Captain’s room.",
+    "Laden with their precious booty, the men returned to the Nautilus , disposed of their burden, and went back to this inexhaustible fishery of gold and silver."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Part Two, Chapter IX",
+   "people": [],
+   "words": 2779,
+   "passages": [
+    "“Yes; that Captain must needs stop exactly at the hour we intended leaving his vessel.”",
+    "In turning round, I could still see the whitish lantern of the Nautilus beginning to pale in the distance.",
+    "We descended the mountain rapidly, and, the mineral forest once passed, I saw the lantern of the Nautilus shining like a star."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Hercules",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Part Two, Chapter X",
+   "people": [],
+   "words": 2581,
+   "passages": [
+    "It told me that the Nautilus was floating on the surface of the ocean.",
+    "But Ned Land thought of nothing but finding whether the cavern had any exit.",
+    "The crew had just finished loading the sodium, and the Nautilus could have left that instant."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -377,6 +858,127 @@
      "from": 34,
      "from_label": "Part Two, Chapter XI"
     }
+   ],
+   "words": 1609,
+   "passages": [
+    "After leaving the Gulf of Florida, we went in the direction of Spitzbergen.",
+    "Had he not himself said from the beginning, in the firmest manner, that the secret of his life exacted from him our lasting imprisonment on board the Nautilus?",
+    "Sometimes I heard the melancholy tones of his organ; but only at night, in the midst of the deepest obscurity, when the Nautilus slept upon the deserted ocean."
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Part Two, Chapter XII",
+   "people": [],
+   "words": 2768,
+   "passages": [
+    "When he met the Captain, his eyes lit up with suppressed anger; and I feared that his natural violence would lead him into some extreme.",
+    "“Ah!” exclaimed the Canadian, whose eyes had never left the ocean, “they are coming nearer; they are in the same water as the Nautilus .”",
+    "But his anger was turned by the sight of a whale which the Nautilus had just come up with."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part Two, Chapter XIII",
+   "people": [],
+   "words": 3004,
+   "passages": [
+    "But, seeking carefully, Captain Nemo soon found a narrow opening, through which he boldly slipped, knowing, however, that it would close behind him.",
+    "It then came into my head to ask Captain Nemo if he had ever discovered that pole which had never yet been trodden by a human creature?",
+    "But the Nautilus went lower still—it went to the depth of four hundred fathoms."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Part Two, Chapter XIV",
+   "people": [],
+   "words": 3348,
+   "passages": [
+    "“Sir,” said I to Captain Nemo, “to you belongs the honour of first setting foot on this land.”",
+    "“Till to-morrow,” said the Captain, quietly, and we returned to the Nautilus amid these atmospheric disturbances.",
+    "Then I went to bed, not, however, without invoking, like the Indian, the favour of the radiant orb."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Maury",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part Two, Chapter XV",
+   "people": [],
+   "words": 2002,
+   "passages": [
+    "“I came to ask you, sir,” replied Conseil.",
+    "Captain Nemo never took his eyes off the manometer.",
+    "It was then five in the morning; and at that moment a shock was felt at the bows of the Nautilus ."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Part Two, Chapter XVI",
+   "people": [],
+   "words": 3211,
+   "passages": [
+    "Some instants after, we saw a dozen of the crew set foot on the bank of ice, and among them Ned Land, easily known by his stature.",
+    "Captain Nemo took me to the galleys, where the vast distillatory machines stood that furnished the drinkable water by evaporation.",
+    "Notwithstanding the buzzing in my head, I soon heard the humming sound under the hull of the Nautilus ."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Part Two, Chapter XVII",
+   "people": [],
+   "words": 2306,
+   "passages": [
+    "Ned Land did not speak, but he opened his jaws wide enough to frighten a shark.",
+    "Captain Nemo, to Ned Land’s great displeasure, did not like the neighbourhood of the inhabited coasts of Brazil, for we went at a giddy speed.",
+    "The Canadian and I took him up, and rubbed his contracted arms till he became sensible."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -404,6 +1006,78 @@
      "from": 41,
      "from_label": "Part Two, Chapter XVIII"
     }
+   ],
+   "words": 2329,
+   "passages": [
+    "“What!” said Conseil; “cuttlefish, real cuttlefish of the cephalopod class?”",
+    "One of my friends, Captain Paul Bos of Havre, has often affirmed that he met one of these monsters of colossal dimensions in the Indian seas.",
+    "“We will follow you,” I said, and, following Captain Nemo, we went towards the central staircase."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Master Land",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Part Two, Chapter XIX",
+   "people": [],
+   "words": 2601,
+   "passages": [
+    "Captain Nemo entered his room, and I saw him no more for some time.",
+    "“Well, sir?” said Ned, seeing I did not reply.",
+    "One would have thought that Captain Nemo was courting a death worthy of himself, a death by lightning."
+   ],
+   "mentions": [
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Part Two, Chapter XX",
+   "people": [],
+   "words": 1880,
+   "passages": [
+    "Cyrus Field, the bold promoter of the enterprise, as he had sunk all his own fortune, set a new subscription on foot, which was at once answered, and another cable was constructed on better principles.",
+    "At noon, Captain Nemo himself came to work the ship’s log.",
+    "Some minutes before the sun passed the meridian, Captain Nemo took his sextant, and watched with great attention."
+   ],
+   "mentions": [
+    "Americans",
+    "Canadian",
+    "Captain Anderson",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Part Two, Chapter XXI",
+   "people": [],
+   "words": 2875,
+   "passages": [
+    "“Sir,” said Ned Land, “if that vessel passes within a mile of us I shall throw myself into the sea, and I should advise you to do the same.”",
+    "As I thought of the deep calm of these elements, compared with all those passions brooding imperceptibly within the Nautilus , I shuddered.",
+    "At five o’clock, the log showed that the speed of the Nautilus was slackening, and I knew that it was allowing them to draw nearer."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Captain Nemo",
+    "Commander Farragut",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
    ]
   },
   {
@@ -417,6 +1091,36 @@
      "from": 7,
      "from_label": "Part One, Chapter VII"
     }
+   ],
+   "words": 2313,
+   "passages": [
+    "The panels had closed on this dreadful vision, but light had not returned to the saloon: all was silence and darkness within the Nautilus .",
+    "The Canadian went out without giving me time to answer.",
+    "The Canadian began to loosen the bolts which still held us to the submarine boat."
+   ],
+   "mentions": [
+    "Abraham Lincoln",
+    "Canadian",
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land",
+    "Unknown"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Part Two, Chapter XXIII",
+   "people": [],
+   "words": 445,
+   "passages": [
+    "What passed during that night—how the boat escaped from the eddies of the maelstrom—how Ned Land, Conseil, and myself ever came out of the gulf, I cannot tell."
+   ],
+   "mentions": [
+    "Captain Nemo",
+    "Conseil",
+    "Nautilus",
+    "Ned Land"
    ]
   }
  ]

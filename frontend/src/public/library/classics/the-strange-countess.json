@@ -1,7 +1,7 @@
 {
  "slug": "the-strange-countess",
  "rank": 296,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75858,
  "title": "The Strange Countess",
  "author": "Edgar Wallace",
@@ -80,6 +80,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1635,
+   "passages": [
+    "“Well, you can’t say that I haven’t looked after you,” said Lizzy with satisfaction.",
+    "“Anyway, the countess will like your classy talk,” said Lizzy, as the radiant girl came into the kitchen.",
+    "“Thank you, thank you very much, Miss Reddle,” he said eagerly, as he took the cup from her hand."
    ]
   },
   {
@@ -117,6 +123,17 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1876,
+   "passages": [
+    "“About that scar on your arm,” said Lizzy, when they were crossing Theobalds Road.",
+    "The car stood at the door, as Mr. Shaddles had suggested, an ancient and ugly machine.",
+    "Michael Dorn fiddled with the steering wheel, momentarily speechless."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle",
+    "Mr. Dorn"
    ]
   },
   {
@@ -151,6 +168,31 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1914,
+   "passages": [
+    "There was a snap of a lock, and a young wardress in neat blue uniform came in and greeted Lois with a cheery nod.",
+    "The circle had nearly passed in hideous completeness when Lois saw a tall figure that seemed to stand out from that ground of horror.",
+    "Seeing one of the room doors open, she looked in and found, to her horror, Mrs. Curtain lying on the floor, apparently in a fit."
+   ],
+   "mentions": [
+    "Miss Reddle"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1159,
+   "passages": [
+    "And then she came back to sanity with a gasp, and allowed herself to be led back to the governor’s room.",
+    "There must be other children in the world called “Lois Margeritta” than she, and it was possible that some had been branded in babyhood.",
+    "“You’ve been awfully kind to me, Mr. Dorn,” she said."
+   ],
+   "mentions": [
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mr. Shaddles"
    ]
   },
   {
@@ -173,6 +215,53 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1543,
+   "passages": [
+    "“Didn’t he tell you his name was Mike?” asked Lizzy contemptuously.",
+    "“May I introduce my son, the Earl of Moron?” said her ladyship, and Lois bowed.",
+    "“If there is any damage, I will pay for it, Mr. Shaddles,” said the girl, and was glad to make her escape."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Shaddles"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1537,
+   "passages": [
+    "In another second the car had passed, speeding towards Fitzroy Square, its rear light dark, its number invisible.",
+    "“Chocolates?” said Lois incredulously, and lifted the cover, displaying the most gorgeous selection of confectionery that had ever come her way.",
+    "In the centre of the circle was the little old man, Mackenzie, his fiddle cuddled under his chin, and he was playing a vulgar tune she had heard Lizzy whistle."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mr. Mackenzie",
+    "Mr. Shaddles"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 2041,
+   "passages": [
+    "She heard the creak and rumble of Lizzy’s bed, the scratch of a match, and saw the white gleam of the gas as it was lit.",
+    "To her surprise, however, her finger was hardly off the bell-push before the door opened and Michael Dorn confronted her.",
+    "When the door had closed behind his servitor Michael Dorn took several sheets of paper from the stationery rack and for half an hour was writing rapidly."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mr. Mackenzie"
    ]
   },
   {
@@ -198,6 +287,19 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1669,
+   "passages": [
+    "She went out with Lizzy to lunch at a neighbouring restaurant, and this was usually the meal of the day.",
+    "“The maid will show you your room, Miss Reddle,” said the Countess in her deliberate way.",
+    "“No, I haven’t,” she said, with a faint smile, as she recalled old Mackenzie’s warning."
+   ],
+   "mentions": [
+    "Lady Moron",
+    "Lizzy",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mr. Mackenzie"
    ]
   },
   {
@@ -213,6 +315,19 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 2003,
+   "passages": [
+    "“That fellow’s got the nerve of the devil,” he said, unconsciously echoing Elizabetta Smith.",
+    "When Chesney Praye left the house in Chester Square he looked left and right, and presently saw what he sought.",
+    "“There are several other laws, including the very excellent criminal law,” said Dorn."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Elizabetta",
+    "Lady Moron",
+    "Lord Moron",
+    "Miss Reddle"
    ]
   },
   {
@@ -226,6 +341,20 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1915,
+   "passages": [
+    "“You don’t like Braime, Miss Reddle?” asked the countess, when the man was momentarily absent from the room.",
+    "Lois saw, though it was only a bust photograph, that the young man wore the uniform of a Highland regiment, and she tried to recall the badge.",
+    "“Lizzy, I’m going to tell you something,” she said, and the interest of Miss Elizabetta Smith quickened."
+   ],
+   "mentions": [
+    "Elizabetta",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Mr. Dorn"
    ]
   },
   {
@@ -246,6 +375,19 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1705,
+   "passages": [
+    "“The officer wishes to see the balcony,” said Braime, and opened the door for the policeman’s inspection.",
+    "“It was here this afternoon; I did not notice it before I went down to dinner, Lady Moron,” said Lois.",
+    "When Lois had finished her work and brought the last letter for her employer’s signature, the countess looked up."
+   ],
+   "mentions": [
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Miss Smith"
    ]
   },
   {
@@ -273,6 +415,61 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1324,
+   "passages": [
+    "Leaving the car in Parliament Street, she walked down Whitehall to the Home Office building, and, filling in a blank, took her place in the waiting-room.",
+    "When she had told him the means by which she had identified herself with Lois Margeritta, Mrs. Pinder’s daughter, he agreed.",
+    "She went back to Chester Square with a sense of accomplishment, and arrived in time to witness perhaps the strangest incident that mortal eye had seen."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Lady Moron",
+    "Lord Moron",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mrs. Pinder"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 1438,
+   "passages": [
+    "The new bed had been erected, and as the hour approached for Lizzy’s arrival, the uneasy qualms which Lois had been feeling all day began to dissipate.",
+    "Nice weather we’re having,” he said, and to Lois: “Her ladyship’s gone, I suppose?",
+    "“What do you think of Lord Moron?” asked Lois, anxious to turn the conversation to pleasanter channels."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Earl",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 1158,
+   "passages": [
+    "“Can I get it for you?” asked Lois, now at the door.",
+    "There came the sound of a knock and then the voice of Braime spoke very faintly.",
+    "Lady Moron was puzzled as to how her son knew so much."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Mr. Mackenzie"
    ]
   },
   {
@@ -286,6 +483,81 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2259,
+   "passages": [
+    "Her large hand patted the girl gently on the shoulder, and Lois went meekly up the stairs and into her room.",
+    "On one point she was determined, and she had confided her intention to Lizzy that morning whilst they were dressing, before they came down to breakfast.",
+    "“There is very little difference between the wines of Vougeot and Vosne,” said the connoisseur."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Jean",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 1938,
+   "passages": [
+    "Lady Moron was deep in conversation with her visitor, but at the sight of the girl she came hurriedly across the room.",
+    "The countess waited until he was out of sight, and then came back to the little party that was watching Michael Dorn and his seemingly futile efforts.",
+    "“You have quite a lot of accidents in this house, don’t you, Miss Reddle?” he asked pleasantly."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Jean",
+    "Lady Moron",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Selwyn"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1918,
+   "passages": [
+    "He went down the steps, mounted his car, and she stood watching him until he was one with the traffic in Theobalds Road.",
+    "Old Mackenzie saw them through the window of his room and came down to greet them in the passage.",
+    "The evening passed all too quickly, and at ten o’clock Lois looked at her watch and the two girls exchanged glances."
+   ],
+   "mentions": [
+    "Braime",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mr. Mackenzie",
+    "Mr. Shaddles",
+    "Selwyn"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1463,
+   "passages": [
+    "“I am sorry to trouble you, madam,” said the prisoner nervously, “but I wondered if they had forgotten, if——” Her voice shook and she found it difficult to speak.",
+    "“You’re the only prisoner I’ve ever known that I had any faith in, Mrs. Pinder,” she said.",
+    "Then, swinging into the driver’s seat, he closed both doors and sent the car spinning along the London road."
+   ],
+   "mentions": [
+    "Miss Reddle",
+    "Mrs. Pinder",
+    "Under-Secretary"
    ]
   },
   {
@@ -306,6 +578,21 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 953,
+   "passages": [
+    "“What Mike said means nothing to me—if by ‘Mike’ you mean Michael Dorn,” said Lois quietly.",
+    "They got out of the ’bus near Victoria, and, as they hurried across the road, Lois saw that the cab had stopped and the man was getting out.",
+    "“You are returning to Charlotte Street to-night,” he said, almost harshly, and she stiffened."
+   ],
+   "mentions": [
+    "Braime",
+    "Lady Moron",
+    "Lizzy",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Selwyn"
    ]
   },
   {
@@ -319,6 +606,18 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 1639,
+   "passages": [
+    "The cab stopped before Hiles Mansions, and the lift-man took them up to Michael’s cosy flat.",
+    "At the junction of the Telsbury by-road was a filling station, and he knew that an attendant slept upon the premises.",
+    "At four o’clock in the morning a weary man brought his machine to a standstill before the Chelsea police station and went slowly up the steps into the charge-room."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Mr. Dorn",
+    "Mrs. Pinder"
    ]
   },
   {
@@ -332,6 +631,20 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1937,
+   "passages": [
+    "She was uninterested in the identity of the driver, but, as he turned his head to answer her, she saw that it was the red-faced man, Chesney Praye.",
+    "“This is not on Lady Moron’s estate?” she asked.",
+    "“But I’m not tired, Mr. Praye; in fact, I was never so wide awake, and I’d rather stay up, if I could have some tea?”"
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Lady Moron",
+    "Miss Reddle",
+    "Mr. Dorn"
    ]
   },
   {
@@ -345,6 +658,79 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1128,
+   "passages": [
+    "But had he known something of old Mackenzie’s habits, he would not have been surprised at the promptitude with which his signal was answered.",
+    "“But, Mr. Dorn, this is a terrible thing you say; that any person should conspire against the life of that innocent lassie!” said old Mackenzie, horrified.",
+    "“You could rest in patience because she knew that Lois wasn’t going back to Chester Square!” he said grimly."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Elizabetta",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Elizabetta Smith",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Mr. Mackenzie"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 1768,
+   "passages": [
+    "“Why, Selwyn,” she said in a milder voice, “that is not the tone to adopt towards your mother!”",
+    "“Sergeant Braime is much better,” said Michael, and saw that he had got beneath her guard.",
+    "You suspected Braime, and left a little notebook around carelessly in your bedroom, in which you made reference to the Life of Washington ."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Criminal Investigation Department",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Mrs. Pinder",
+    "Selwyn"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 1461,
+   "passages": [
+    "“Please do not lock the door again,” said Lois, as she surveyed the very plain fare with some appreciation.",
+    "Her situation was a dangerous one, and she began to understand dimly the reason for Dorn’s drastic action.",
+    "“I am not afraid of dogs,” said Lois steadily, and walked to the door."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 1029,
+   "passages": [
+    "When the woman brought her supper, Lois was outwardly calm, recognising the futility of questioning her.",
+    "Always her thoughts came back to Michael Dorn.",
+    "Suddenly Lois felt the handkerchief against her mouth."
+   ],
+   "mentions": [
+    "Lizzy",
+    "Miss Reddle"
    ]
   },
   {
@@ -358,6 +744,32 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 1618,
+   "passages": [
+    "She had left in the car for an unknown destination, and at eight o’clock—six hours later—Chesney Praye had wired him from Paris.",
+    "There was a telephone on the table; Michael took it up and gave the number of the nearest police station.",
+    "“I think you’d better let me in, my sister,” he said, and he spoke in Hindustani."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Lady Moron",
+    "Miss Reddle"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 2669,
+   "passages": [
+    "Beside him was a half-filled tumbler of whisky, and he was gazing into the fire, which was lit for him summer and winter since he had left India.",
+    "“I can’t resist you, Dorn,” he said, and waved his hand to the open door of the house.",
+    "Slowly Michael took a gold case from his pocket, selected a cigarette and lit it, throwing the match towards the dogs, an act which angered them to madness."
+   ],
+   "mentions": [
+    "Dr. Tappatt",
+    "Miss Reddle"
    ]
   },
   {
@@ -371,6 +783,15 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 1705,
+   "passages": [
+    "It was a curious fact that, until Dorn’s jesting remark, he had not thought of drugs.",
+    "“You were rather unkind about the airiness of this admirable place of detention,” said Tappatt.",
+    "The machinery of the law moved slowly, and nowadays a man who took forethought might go from one end of Europe to the other between sunrise and sunrise."
+   ],
+   "mentions": [
+    "Dr. Tappatt"
    ]
   },
   {
@@ -400,6 +821,29 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 2948,
+   "passages": [
+    "The news was too vital to be kept to herself, and she took the letter down to old Mr. Mackenzie, and found him engaged in fitting a new string to his violin.",
+    "She did not answer the clerk whom she passed on the stairs, and had not wholly recovered by the time she reached Hiles Mansions.",
+    "“I say, what an awfully jolly kitchen!” he said, looking round at a room of which even Lizzy was not particularly proud."
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Elizabetta",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Mike",
+    "Miss Lizzy Smith",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Mr. Mackenzie",
+    "Mr. Shaddles",
+    "Selwyn"
    ]
   },
   {
@@ -413,6 +857,35 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1851,
+   "passages": [
+    "Although her voice was steady and her attitude one of sublime confidence, Lois was inwardly quaking.",
+    "Something dropped with a thud on the passage, and for a second Lois’ heart came into her mouth.",
+    "She guessed that she was being asked if she spoke or understood Hindustani."
+   ],
+   "mentions": [
+    "Dr. Tappatt",
+    "Miss Reddle",
+    "Mr. Dorn"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 1076,
+   "passages": [
+    "Mrs. Rooks was not disposed for further conversation and as the day progressed she grew more taciturn and irritable.",
+    "As they mounted the last gentle slope, the long wall of Gallows Farm came into view.",
+    "“Where is Mr. Dorn?” she asked as he was leaving the room."
+   ],
+   "mentions": [
+    "Dr. Tappatt",
+    "Lady Moron",
+    "Miss Reddle",
+    "Mr. Dorn",
+    "Mrs. Rooks"
    ]
   },
   {
@@ -426,6 +899,39 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 1363,
+   "passages": [
+    "The Countess told him, concealing nothing, and when she had finished, he sat back in his chair, hot and limp.",
+    "Moron went down to the nearest branch office and enquired for a telegram, but none had been received; nor were they able to get into communication with Mr. Wills.",
+    "The exact situation of the farm was difficult to locate, and it was only when they reached Whitcomb village that they were able to take the road with any certainty."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Mr. Wills",
+    "Selwyn"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 1314,
+   "passages": [
+    "Briefly the doctor related the cause of his excursion and Chesney looked serious.",
+    "“I had better bring Reddle down,” said the doctor, rising and going to the door, but Praye beckoned him back.",
+    "When the door opened, Lois Reddle stood framed against the dark background of the passage."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Lady Moron",
+    "Miss Reddle",
+    "Mr. Shaddles",
+    "Mrs. Pinder"
    ]
   },
   {
@@ -439,6 +945,26 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 2769,
+   "passages": [
+    "Then Mrs. Pinder held the girl at arm’s length and looked into her tear-stained face.",
+    "And there came to the frightened ears of the girl the sound of the door being wrenched open, the scurry of footsteps, and Chesney’s voice was silent.",
+    "“I know one person who will be happy to-night,” said Michael, as the car sped up the Bayswater Road."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Lady Moron",
+    "Lizzy",
+    "Lord Moron",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Mr. Mackenzie",
+    "Mr. Shaddles",
+    "Mrs. Pinder",
+    "Mrs. Reddle"
    ]
   },
   {
@@ -452,6 +978,23 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1793,
+   "passages": [
+    "Peeping round the back of the machine, Lizzy saw the cause of the delay.",
+    "Up this he went, with Lizzy, feeling like a conspirator, at his heels.",
+    "And then Mrs. Pinder began to speak, and as she went on, Lizzy gripped the hand of the man at her side, and laid her face against his arm."
+   ],
+   "mentions": [
+    "Chesney Praye",
+    "Dr. Tappatt",
+    "Lady Moron",
+    "Leonora",
+    "Lizzy",
+    "Miss Reddle",
+    "Mr. Shaddles",
+    "Mrs. Pinder",
+    "Selwyn"
    ]
   },
   {
@@ -465,6 +1008,29 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 2220,
+   "passages": [
+    "Lady Moron felt no resentment against any save the weakling son she had hated from his birth.",
+    "Here, she thought, was an opportunity of removing for ever a possible claimant to the Moron estate.",
+    "“An excellent story,” said Lady Moron, “and in confirmation——”"
+   ],
+   "mentions": [
+    "Braime",
+    "Chesney Praye",
+    "Earl",
+    "Lady Moron",
+    "Leonora",
+    "Lizzy",
+    "Lord Moron",
+    "Mary Pinder",
+    "Miss Reddle",
+    "Miss Smith",
+    "Mr. Dorn",
+    "Mr. Mackenzie",
+    "Mr. Shaddles",
+    "Mrs. Pinder",
+    "Selwyn"
    ]
   }
  ]

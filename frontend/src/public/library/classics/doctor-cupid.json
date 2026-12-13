@@ -1,7 +1,7 @@
 {
  "slug": "doctor-cupid",
  "rank": 205,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 35548,
  "title": "Doctor Cupid: A Novel",
  "author": "Rhoda Broughton",
@@ -72,6 +72,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1662,
+   "passages": [
+    "'I have left out an item, I see,' says Margaret, running her eye once again over her work; 'an unlimited quantity of the society of Freddy Ducane, when nothing better turns up for him!",
+    "'I looked very plain, I believe,' replies Peggy sedately.",
+    "'I could not see the third person distinctly,' continues Prue narratively; 'but I think it was the man whom Lady Betty brought with her last year."
    ]
   },
   {
@@ -115,6 +121,40 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1580,
+   "passages": [
+    "'And that one night Mr. Harborough scolded her, and you saw her making a face at him behind his back.",
+    "Peggy assents, and, as she does so, a trivial unbelieving wonder crosses her mind as to what the alternative 'toilette,' which Mrs. Evans implies, but upon which the eye of man has never looked, may be.",
+    "'Do you know what she is asking me?' cries Lady Betty, bursting into a fit of laughter."
+   ],
+   "mentions": [
+    "Lady Betty",
+    "Margaret",
+    "Mr. Harborough",
+    "Mrs. Evans",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 3103,
+   "passages": [
+    "John Talbot, the man whose name she has never heard except in connection with that of another man's wife!",
+    "Did not Lady Betty, without leave asked or given, eat all the mulberries that were ripe on Peggy's one tree?",
+    "She never can help smiling at the thought of Mrs. Evans's wedding-dress, any more than Charles Lamb's Cheshire cats can help laughing when they think of Cheshire being a County Palatine."
+   ],
+   "mentions": [
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mr. Evans",
+    "Mr. Talbot",
+    "Mrs. Evans",
+    "Prue"
    ]
   },
   {
@@ -142,6 +182,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3094,
+   "passages": [
+    "'She was so amusing; she told us such funny stories about Mr. Harborough—no harm, you know, but rather making game of him.",
+    "For the second time this evening Margaret has found herself in error. ' You? ' she says, in a tone of rather vexed surprise.",
+    "'I am not your pretty Peg; and I have told you several times that I will not be called \"Peg.\"' ' Peggy , then."
+   ],
+   "mentions": [
+    "Freddy Ducane",
+    "Lady Betty",
+    "Margaret",
+    "Mr. Evans",
+    "Mr. Harborough",
+    "Mrs. Evans",
+    "Prue"
    ]
   },
   {
@@ -169,6 +224,40 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2586,
+   "passages": [
+    "He took the water-can and emptied it over Nanny's skirt!",
+    "Not one of them is found to take up the cudgels for poor Margaret.",
+    "This time it is Margaret; Margaret nearly as breathless, as scarlet, as tearful as Prue."
+   ],
+   "mentions": [
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mr. Harborough",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1765,
+   "passages": [
+    "It just crosses Talbot's mind how exceedingly unpleasant it will be, if, in these very close quarters, the companion of his tête-à-tête makes for his nose.",
+    "Here, Prue! take this little villain home, and shut him up, and let us hear no more about him!",
+    "'We did not exactly choose him,' replies Margaret gravely; 'he was sent to us; all the rest of the litter were killed."
+   ],
+   "mentions": [
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -189,6 +278,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2812,
+   "passages": [
+    "'The day that comes between A Saturday and Monday,' as the pretty old song obliquely puts it.",
+    "They are not kept waiting at the door at all to-day, but are at once ushered through the house into the garden, where they are told that they will find Miss Lambton.",
+    "'We have been quarrelling,' cries Betty, with a sprightly candour which grates horribly upon Talbot, 'and we have come to you to help us to keep the peace."
+   ],
+   "mentions": [
+    "Franky",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Margaret",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mr. Evans",
+    "Mr. Harborough",
+    "Mr. Talbot",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -209,6 +317,69 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2605,
+   "passages": [
+    "She is too excited to settle to anything more solid than jumping over the garden-beds and the tennis-net, to and fro with Mink.",
+    "The reason why I came here—it is very inhospitable of you to insist upon my giving a reason—was to say'—sighing profoundly—'that I fear dear little Prue and I shall have to give up our ride this afternoon.",
+    "'I said that there was no harm in it,' explains Peggy hurriedly; 'there is no harm in praying for any one."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2967,
+   "passages": [
+    "It has been the one thought that has filled her mind during the three hours of Margaret's absence.",
+    "'I thought that probably Lady Roupell had asked you to leave a message with me about it.",
+    "'Why should not I mow?' asks he at last. ' You? ' 'Yes, I; and you lead the pony."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Lady Roupell",
+    "Margaret",
+    "Mink",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2460,
+   "passages": [
+    "For an instant Margaret hesitates; then, with a slight though perceptible effort over herself, she says: 'I suppose he thought so; for he has offered to come again to-morrow to finish it.",
+    "It would have been so humiliating to have had her strongest taste degraded by a community with painted, posturing Betty.",
+    "'It is what you do not often do,' replies Betty drily; '\"out of the abundance of the heart the mouth speaketh,\" cannot be said of you."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "Margaret",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -224,6 +395,46 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2085,
+   "passages": [
+    "'But mammy told me to come,' urges Lily in eager self-defence; 'she told me to run fast that I might be sure to overtake you!",
+    "'Mammy had a Yorkshire terrier once,' says Miss Harborough thoughtfully—'John Talbot gave it her—but he died.",
+    "'She does not care really about the garden,' answers Margaret, forgetting herself, and using the singular pronoun which she might have employed all along."
+   ],
+   "mentions": [
+    "Franky",
+    "Margaret",
+    "Mink",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Miss Lily",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3575,
+   "passages": [
+    "To the house which comes next in the Harboroughs' autumn programme John Talbot has, by some strange oversight, not been asked.",
+    "'I asked Julie how often you had been to inquire after me,' continues she, turning her eyes, innocent to-day of their usual black smouches, interrogatively upon him; 'she said she could not remember.",
+    "At that he unwisely abandons his fortress of silence, and speaks: 'You had better ask Lily; you have set her on more than once as a spy."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Roupell",
+    "Mink",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mr. Harborough",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -237,6 +448,63 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2421,
+   "passages": [
+    "As soon as dinner is announced, and Freddy has walked off with his allotted lady, she turns with an easy smile to her company, and says: 'Will everybody take in somebody, please?",
+    "In the ordinary course of things she is aware that it is improbable that Talbot would be her portion.",
+    "She has reached the third verse— 'Oh! who will squeeze that little waist When I am far away?"
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Miss Prue",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2192,
+   "passages": [
+    "'Whilst she was here Methought the beams of light that did appear Were shot from her; methought the moon gave none But what it had from her.",
+    "'Well, I daresay that they might have made shift until Wednesday,' returns she.",
+    "'Are you going by an early train?' continues she; 'because, if not, I might send up Alfred with it in the morning, if you really cared to have it."
+   ],
+   "mentions": [
+    "Betty",
+    "John Talbot",
+    "Margaret",
+    "Mink",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2333,
+   "passages": [
+    "'Prue!' cries her sister from under the Judas-tree, where she is sitting, for a wonder, unoccupied.",
+    "'You must have noticed how kind she was to me last night,' continues Prue, thinking it wiser to appear not to have heard this last thrust.",
+    "'And I have always told you,' with an air of candid admission, 'that I am fond of Betty!"
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mink",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -264,6 +532,28 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4175,
+   "passages": [
+    "She is not, however, left long to her own reflections, for scarcely is young Ducane out of sight before Prue reappears.",
+    "However that may be, he has gone, having deferred his going no later than the day but one after that which saw the Harboroughs' exodus.",
+    "Her aimless walk has brought her, when the afternoon is already advanced, to the gate of the Vicarage."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mink",
+    "Miss Harborough",
+    "Miss Prue",
+    "Mr. Evans",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -284,6 +574,29 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3625,
+   "passages": [
+    "On the evening of the day of Margaret's visit to the Vicarage Freddy Ducane had unexpectedly returned to the Manor.",
+    "Mrs. Evans said that the next child who shook the table so as to upset anything should have no tea!",
+    "She will explain neither why Lady Clanranald took flight nor why Betty is an ass."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Clanranald",
+    "Lady Roupell",
+    "Margaret",
+    "Master Harborough",
+    "Mink",
+    "Miss Lambton",
+    "Mr. Evans",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -304,6 +617,27 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4008,
+   "passages": [
+    "'Oh, by the bye,' says she, 'I heard this morning from Freddy; I came away in such a hurry that I had not half time to read it.",
+    "If I had been a little farther off the Vicar,' laughing, 'I would have read it during the sermon.",
+    "Margaret searches for the Bradshaw , which apparently Sarah has tidied away."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mink",
+    "Miss Lambton",
+    "Miss Prue",
+    "Mr. Harborough",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -317,6 +651,22 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4058,
+   "passages": [
+    "'I think they may have been going to the meadows, ma'am; they went out by the Hall.",
+    "There is a painful irksomeness in her company that makes Peggy prefer to it even a silent and solitary march up and down the platform, each footstep beating time to some heavy thought.",
+    "'Oh, Peggy, where have you been?' cries the young girl, throwing her arms almost hysterically round her sister's neck; 'I thought you were never coming!"
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Margaret",
+    "Mink",
+    "Peg",
+    "Peggy",
+    "Prue",
+    "Sarah"
    ]
   },
   {
@@ -330,6 +680,22 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3584,
+   "passages": [
+    "Certainly quite without his consent, the thought darts across him that he has never given Peggy a present.",
+    "He has reached Downing Street before any solution of the problem has occurred to him.",
+    "In the mouth and from the hand of any one save Betty, they would certainly imply some grave crisis—some imminent or already fallen catastrophe."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Margaret",
+    "Mink",
+    "Mr. Harborough",
+    "Peggy"
    ]
   },
   {
@@ -350,6 +716,35 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4430,
+   "passages": [
+    "Sir Andrew Clark and Dr. Ridge Jones came down yesterday to see him, and he was hardly expected to live through the night.",
+    "'I was at the House till two in the morning; I never received it until I got home to Bury Street; I came by the very next train.",
+    "O God! he thinks I can help him, and that I don't!"
+   ],
+   "mentions": [
+    "Betty",
+    "Lady Betty",
+    "Master Harborough",
+    "Mr. Harborough",
+    "Mr. Talbot"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3330,
+   "passages": [
+    "Here again, he had groaned under the thought of having, within five days, to pass a second time this way in order to spend his compulsory Christmas with her.",
+    "'Oh! you have heard of our trouble about him?' returns Harborough cheerfully.",
+    "He has been so long a bondman, the irons have cut so deeply into his flesh, that on first coming out into God's good light he staggers blindly as one drunk."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Mr. Harborough"
    ]
   },
   {
@@ -363,6 +758,46 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3098,
+   "passages": [
+    "Christmas had brought her love to Prue, and the mumps to the Evanses; and both events have supplied Peggy with plenty of work.",
+    "'Oh, but she does,' replies Freddy confidently; 'to her' (beginning to laugh) 'I am still the lisping little innocent whom she took to her arms eighteen years ago.",
+    "Freddy has said many a charming thing about the pear-blossom; about nature's awakening; about the hymeneal birds—things that, as Prue says, are almost poetry just as he speaks them, without any alteration."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Margaret",
+    "Mr. Evans",
+    "Peg",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 4722,
+   "passages": [
+    "As to that, Talbot is not long left in doubt.",
+    "Freddy was very anxious that we should come, and so Lady Roupell brought us.",
+    "She has not had many love-tales told her; not many more perhaps, or of much better quality, than those with which Lady Betty had spitefully credited her."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Jacob",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mink",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -383,6 +818,23 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2360,
+   "passages": [
+    "Oh, by the bye,' with a change to an alerter key, 'from what she told me, I suppose that Lady Betty Harborough is expected at the Manor.",
+    "'No; it has nothing to say to the children,' rejoins the Vicar's wife cheerfully; 'and I cannot say that I have heard in so many words that she is coming.",
+    "He must have reached the Roupell Arms by now."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Mr. Evans",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue",
+    "Vicar"
    ]
   },
   {
@@ -403,6 +855,29 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4361,
+   "passages": [
+    "'Did you see that he was in church?' cries Mrs. Evans, hurrying breathlessly out after Peggy, and joining her before she has reached the lych-gate.",
+    "Oh, Peggy, Peggy! do you think that I came down from London to talk to Lily Harborough?",
+    "'It was only that she asked us not to sit under the Judas-tree; she cannot bear any one to sit there—any one else."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "Jacob",
+    "John Talbot",
+    "Margaret",
+    "Mink",
+    "Miss Harborough",
+    "Miss Lambton",
+    "Mr. Evans",
+    "Mr. Talbot",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue",
+    "Sarah"
    ]
   },
   {
@@ -416,6 +891,106 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4437,
+   "passages": [
+    "'Have you told Prue?' asks Talbot, when he has enough got over the ecstasy of that new morning meeting, to speak connectedly.",
+    "It is oftener than once or twice that he has found Peggy looking at him in a pained astonishment, at his having suddenly broken off in the middle of some fond phrase.",
+    "Prue makes no pretence of pleasure in the prospect of his brotherhood; and to Prue he is sacrificed oftener than he thinks just."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Jacob",
+    "John Talbot",
+    "Margaret",
+    "Master Harborough",
+    "Minky",
+    "Mr. Talbot",
+    "Peggy",
+    "Prue",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 5609,
+   "passages": [
+    "Peggy has vanished upstairs to her sister, and Talbot is left to employ the hours of his last evening as he best may.",
+    "But it is nevertheless Gospel truth that I was such a greenhorn as to be almost as sorry for you as I was for myself.",
+    "'I thought you meant it,' he says miserably; 'before God, I thought you meant it!"
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "John Talbot",
+    "Margaret",
+    "Peggy",
+    "Prue",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 3932,
+   "passages": [
+    "So Talbot thinks, as he takes his way next morning to his love's little russet-coloured home.",
+    "But at least he thanks God that she does not treat him to such mirth as Betty's.",
+    "Can it be she herself—she that had thought to have loved him so kindly—who has scored these new deep lines on brow and cheek?"
+   ],
+   "mentions": [
+    "Betty",
+    "Mink",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 3585,
+   "passages": [
+    "Poor Peggy has once again stood all day on her ladder, and decked aisle and chancel and font and altar with the manifold roses and the May lilies that by Trinity Sunday are bountifully ready to her hand.",
+    "'He might have told you before,' says Peggy indignantly, when one morning the news of this defalcation is brought her by a trembling-lipped pale Prue.",
+    "'The banns?' repeats Peggy, a flush of pleasure spreading over her face; 'then he has told you!"
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Jacob",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mr. Ducane",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue",
+    "Vicar"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 2471,
+   "passages": [
+    "'I should have thought that the information would have come more gracefully from you,' continues Peggy coldly.",
+    "Probably her thought translates itself into her sad eyes; for Freddy fidgets uneasily under them, slashes at a tree-bough with his bamboo, shifts from foot to foot.",
+    "'I have often thought how terribly insipid he must find me,' pursues Prue, with a painful humility."
+   ],
+   "mentions": [
+    "Freddy Ducane",
+    "Margaret",
+    "Miss Hartley",
+    "Mr. Ducane",
+    "Peg",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -443,6 +1018,28 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2793,
+   "passages": [
+    "'Oh, Miss Lambton!' she says rather affectedly, obviously borrowing a phrase she has heard employed by her mother, 'how fortunate I am to find you!",
+    "It runs thus: ' Dear Peggy , 'This woman has asked me to forward you the enclosed.",
+    "For the next four weeks the Hartley card of invitation remains enthroned in the place of honour on Peggy's chimney-piece."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Master Harborough",
+    "Miss Lambton",
+    "Miss Lily",
+    "Mr. Ducane",
+    "Nanny",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -463,6 +1060,25 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2630,
+   "passages": [
+    "It is the Hartley coup d'essai in hospitality in the county, and there is a widespread interest manifested as to how they will do it.",
+    "Although she has been expecting it—although she has told herself that to hear it is among the most probable of the evening's chances, yet, at the sound of that clear thin voice, Peggy turns extremely cold.",
+    "She has turned away, and is addressing Mr. Hartley in an altered and hurried key."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Lady Roupell",
+    "Miss Hartley",
+    "Mr. Ducane",
+    "Mr. Hartley",
+    "Mrs. Hartley",
+    "Peggy",
+    "Prue"
    ]
   },
   {
@@ -490,6 +1106,74 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3270,
+   "passages": [
+    "The Hartleys are wise enough to avoid the error so common amongst amateur actors and managers, of prolonging their treat until pleasure is turned into weariness.",
+    "In point of fact she had not heard one word of the jocose ditty alluded to; as, during the whole of it, she had been keeping up a conversation in heart-broken whispers with Peggy.",
+    "'By the bye, some one was telling me to-night that Freddy Ducane is to be of the party."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Miss Hartley",
+    "Mr. Ducane",
+    "Mr. Evans",
+    "Mrs. Evans",
+    "Mrs. Hartley",
+    "Peg",
+    "Peggy",
+    "Prue"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 3377,
+   "passages": [
+    "But the execution of Mr. Ducane's duty-dances is apparently no short task, nor one lightly or quickly accomplished.",
+    "He does not require to be told this twice, and by the alacrity with which he obeys the command, Peggy knows that it comes at this moment most welcome.",
+    "The curtains are drawn back, and the blind pulled up to the top; and Prue, sitting up in bed, with blotting-book and ink-bottle before her, is rapidly writing."
+   ],
+   "mentions": [
+    "Betty",
+    "Freddy Ducane",
+    "Lady Betty",
+    "Lady Roupell",
+    "Margaret",
+    "Mr. Ducane",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue",
+    "Sarah",
+    "Vicar"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 3009,
+   "passages": [
+    "She sheds no tears, gives no sign of depression; indeed, she laughs many times at recollected absurdities told her by Freddy.",
+    "Away, at ease; all her sorrows sponged out, for God has sent her His lovely angel—sleep.",
+    "'I will go back to bed now,' says Prue restlessly; but oh, with how different a restlessness from that of three hours ago!"
+   ],
+   "mentions": [
+    "Freddy Ducane",
+    "Jacob",
+    "Margaret",
+    "Miss Hartley",
+    "Miss Prue",
+    "Mr. Ducane",
+    "Peg",
+    "Peggy",
+    "Prue",
+    "Sarah"
    ]
   },
   {
@@ -503,6 +1187,71 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 3249,
+   "passages": [
+    "'Weep with me, all you that read This little story, And know, for whom a tear you shed, Death's self is sorry.",
+    "Minky does not ask her with the terrible point-blankness of childhood, 'Is Prue going to die?",
+    "With a great dry sob, she is in the act of dashing down the journal, when her glance is arrested by the letters of a familiar name, Harborough ."
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "Jacob",
+    "Margaret",
+    "Minky",
+    "Miss Hartley",
+    "Miss Lambton",
+    "Miss Prue",
+    "Mr. Evans",
+    "Mrs. Evans",
+    "Peggy",
+    "Prue",
+    "Vicar"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 3222,
+   "passages": [
+    "This dreary thought is passing through Peggy's mind, as she nods drowsily over the fire.",
+    "He said he should not want it any more; it was quite true,' her eye wandering round the room, and speaking as if to herself, as if having forgotten Peggy's presence—'he will never want anything any more!",
+    "Is it—is it—— 'I suppose,' continues Lady Betty, in the same level, even, absolutely colourless voice as before, 'that you thought we met by appointment?"
+   ],
+   "mentions": [
+    "Betty",
+    "Franky",
+    "Freddy Ducane",
+    "John Talbot",
+    "Lady Betty",
+    "Margaret",
+    "Miss Prue",
+    "Peggy",
+    "Prue",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 2761,
+   "passages": [
+    "She is gone—passed out into the blackness of the winter evening—gone before Peggy, paralysed, half-stunned as she is, can arrest her.",
+    "But when Peggy's strong and tender arms have propped her up, when Peggy's fond hand has put the pen into hers it escapes from her disobedient fingers.",
+    "The only difference is that God took the others, and she herself has thrown him away."
+   ],
+   "mentions": [
+    "Franky",
+    "Freddy Ducane",
+    "Margaret",
+    "Miss Prue",
+    "Peggy",
+    "Prue",
+    "Sarah"
    ]
   }
  ]

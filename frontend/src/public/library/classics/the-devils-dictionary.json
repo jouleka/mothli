@@ -1,7 +1,7 @@
 {
  "slug": "the-devils-dictionary",
  "rank": 239,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 972,
  "title": "The Devil's Dictionary",
  "author": "Ambrose Bierce",
@@ -62,6 +62,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2821,
+   "passages": [
+    "For that performance 'twere unfair to scold her: She wisely left a throne too hot to hold her.",
+    "O, Stay thou, my sweetheart, and do never go, But heed the warning words the sage hath said: A woman absent is a woman dead.",
+    "In Virginia City, Nevada, he is called the Washoe Canary, in Dakota, the Senator, and everywhere the Donkey."
    ]
   },
   {
@@ -75,6 +81,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1907,
+   "passages": [
+    "And so I have pondered This thing, and thought may be 'T were better that Baby The First had been eagled or condored.",
+    "Pray remember, sacred Savior, Whose the thoughtless hand that gave your Death-blow.",
+    "Philippe of Orleans wishing to appoint one of his favorites, a dissolute nobleman, to a high office, asked him what security he would be able to give."
    ]
   },
   {
@@ -102,6 +114,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3056,
+   "passages": [
+    "When Zeno was told that one of his enemies was no more he was observed to be deeply moved.",
+    "Then saw I gazing thoughtfully below, With tranquil face, upon that holy show A tall, spare figure in a robe of white, Whose eyes diffused a melancholy light.",
+    "Fame from her height looked down upon the brawl And said: \"He hadn't very far to fall.\""
+   ],
+   "mentions": [
+    "Father Gassalasca Jape"
    ]
   },
   {
@@ -143,6 +164,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2565,
+   "passages": [
+    "Done with the work of breathing; done With all the world; the mad race run Through to the end; the golden goal Attained and found to be a hole!",
+    "Were it not for thee The world turned topsy-turvy we should see; For Vice, respectable with cleanly fancies, Would fly abandoned Virtue's gross advances.",
+    "It looks as if to challenge me they came, Jauntily marching with brass bands and banners!"
    ]
   },
   {
@@ -177,6 +204,15 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2709,
+   "passages": [
+    "\"I was in the drawing-room, enjoying my dinner,\" said Brillat-Savarin, beginning an anecdote.",
+    "He was a slave: at word he went and came; His iron collar cut him to the bone.",
+    "So wide his erudition's mighty span, He knew Creation's origin and plan And only came by accident to grief— He thought, poor man, 'twas right to be a thief."
+   ],
+   "mentions": [
+    "Dr. Jamrach Holobom"
    ]
   },
   {
@@ -211,6 +247,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3181,
+   "passages": [
+    "\"No matter,\" Satan cried; \"with speed I'll fetch the very hearts they need\"— So flew away and soon brought back The number needed, in a sack.",
+    "The boy said naught but thought instead, Remembering his pounded head: \"Force is not might but must!\"",
+    "So all poor Adam's motions coldly were denied: He went away—as he had come—nonsuited."
    ]
   },
   {
@@ -231,6 +273,12 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2327,
+   "passages": [
+    "Before he'd time to stop and fly, An earthquake trifled with the eye That saw a ghost.",
+    "The Gorgon was a maiden bold Who turned to stone the Greeks of old That looked upon her awful brow.",
+    "\"That,\" said the surveyor, carelessly glancing at the phenomenon and again centering his attention upon his instrument, \"is the Meridian of Washington.\""
    ]
   },
   {
@@ -302,6 +350,18 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3038,
+   "passages": [
+    "\"O bury the hatchet, irascible Red, For peace is a blessing,\" the White Man said.",
+    "According to Professor Howison, of the California State University, Hebrews are heathens.",
+    "Twaddle had a hovel, Twiddle had a palace; Twaddle said: \"I'll grovel Or he'll think I bear him malice\"— A sentiment as novel As a castor on a chalice."
+   ],
+   "mentions": [
+    "Adam",
+    "Death",
+    "Pharaoh",
+    "State"
    ]
   },
   {
@@ -364,6 +424,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 5010,
+   "passages": [
+    "Fair Venus, speared by Diomed, Restrained the raging chief and said: \"Behold, rash mortal, whom you've bled— Your soul's stained white with ichorshed!\"",
+    "The holy man said they must feel his brow for horns; but Hugo is ungallant enough to hint a doubt of the efficacy of the test.",
+    "\"His care,\" the gnat said, \"even the insects follows: For us He has provided wrens and swallows.\""
+   ],
+   "mentions": [
+    "Adam"
    ]
   },
   {
@@ -377,6 +446,14 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 460,
+   "passages": [
+    "The widow-queen of Portugal Had an audacious jester Who entered the confessional Disguised, and there confessed her.",
+    "\"Father,\" she said, \"thine ear bend down— My sins are more than scarlet: I love my fool—blaspheming clown, And common, base-born varlet.\""
+   ],
+   "mentions": [
+    "State"
    ]
   },
   {
@@ -397,6 +474,11 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 891,
+   "passages": [
+    "\"The reason, Sire, that you would thrive,\" The fool said—\"if you'll hear it— Is that of all the fools alive Who own you for their sovereign, I've The most forgiving spirit.\"",
+    "Once a warrior gentle of birth, Then a person of civic worth, Now a fellow to move our mirth."
    ]
   },
   {
@@ -508,6 +590,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3753,
+   "passages": [
+    "Leonine verses are so called in honor of a poet named Leo, whom prosodists appear to find a pleasure in believing to have been the first to discover that a rhyming couplet could be run into a single line.",
+    "God said: \"Let Spirit perish into Form,\" And lexicographers arose, a swarm!",
+    "The King of Manchuria had a magic looking-glass, whereon whoso looked saw, not his own image, but only that of the king."
    ]
   },
   {
@@ -521,6 +609,22 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3777,
+   "passages": [
+    "The jokes were fine and funny, The statesmen honest in their views, And in their lives, as well, And when you heard a bit of news 'Twas true enough to tell.",
+    "There was a youth (you've heard before, This woeful tale, may be), Who bought a meerschaum pipe and swore That color it would he!",
+    "Jakak-Zotp, the historian, the only Otumwump whose writings have descended to us, says that these martyrs met their death with little dignity and much exertion."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 725,
+   "passages": [
+    "The secret of its preparation is lost, but the modern Kentuckians believe that they come pretty near to a knowledge of its chief ingredient.",
+    "\"Denied,\" Said the Judge: \"the defendant prefixion, Whate'er it portend, Appears to transcend The bounds of this court's jurisdiction.\""
    ]
   },
   {
@@ -548,6 +652,12 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 1984,
+   "passages": [
+    "In law, a solemn appeal to the Deity, made binding upon the conscience by a penalty for perjury.",
+    "\"Ah, you wish me to restore your hope and cheerfulness,\" said God.",
+    "\"The world is all created,\" said God, \"but you have overlooked something—the mortality of the optimist.\""
    ]
   },
   {
@@ -568,6 +678,30 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 3873,
+   "passages": [
+    "The residence of a high dignitary of the Christian Church is called a palace; that of the Founder of his religion was known as a field, or wayside.",
+    "One of a tribe of very small men found by ancient travelers in many parts of the world, but by modern in Central Africa only.",
+    "One who holds the conviction that the government authorities of the Church should be called presbyters."
+   ],
+   "mentions": [
+    "Nature",
+    "Pharaoh",
+    "Shakespeare",
+    "State"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 301,
+   "passages": [
+    "This use of the quill is now obsolete, but its modern equivalent, the steel pen, is wielded by the same everlasting Presence."
+   ],
+   "mentions": [
+    "Roman"
    ]
   },
   {
@@ -616,6 +750,17 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 4624,
+   "passages": [
+    "\"Because,\" 'twas answered, \"others lack His skill to scratch the royal back.\"",
+    "This unseemly levity so raged the diocesan that the offender was publicly anathematized, thrown into the Stour and replaced by another head of Saint Dennis, brought from Rome.",
+    "It is said to be rich in both obtundite and lethargine, and is brewed in a midnight fog by a fat witch of the Dismal Swamp."
+   ],
+   "mentions": [
+    "Adam",
+    "Father Gassalasca Jape",
+    "Moses"
    ]
   },
   {
@@ -719,6 +864,19 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 6249,
+   "passages": [
+    "None is worser to be dreaded That I ever have heard tell Than the gent's who there was spreaded In that elevator-well.",
+    "\"To what regiment of executioners does the black-boweled caitiff belong?\" asked the Mikado.",
+    "He is said in the Scripture to 'make a god of his belly' —why, then, should he not be pious, having ever his Deity with him to freshen his faith?"
+   ],
+   "mentions": [
+    "Adam",
+    "Archbishop",
+    "Father Gassalasca Jape",
+    "Milton",
+    "State"
    ]
   },
   {
@@ -797,6 +955,17 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 2815,
+   "passages": [
+    "T, the twentieth letter of the English alphabet, was by the Greeks absurdly called tau .",
+    "'Tis lucky that he so is planned That breath he draws not with his hand, For if he did, so great his greed He'd draw his last with eager speed.",
+    "Moses Mendlessohn having fallen ill sent for a Christian physician, who at once diagnosed the philosopher's disorder as trichinosis, but tactfully gave it another name."
+   ],
+   "mentions": [
+    "Adam",
+    "Moses",
+    "State"
    ]
   },
   {
@@ -824,6 +993,53 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 706,
+   "passages": [
+    "Having received an ultimatum from Austria, the Turkish Ministry met to consider it.",
+    "His understanding was so keen That all things which he'd felt, heard, seen, He could interpret without fail If he was in or out of jail."
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 223,
+   "passages": [
+    "\"Why have you halted?\" roared the commander of a division and Chickamauga, who had ordered a charge; \"move forward, sir, at once.\""
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 1829,
+   "passages": [
+    "They took away his vote and gave instead The right, when he had earned, to eat his bread.",
+    "While I looked he reared him solemnly, that incandescent youth, From the coals that he'd preferred to the advantages of truth.",
+    "The woman is lithe and graceful in its movement, especially the American variety ( felis pugnans ), is omnivorous and can be taught not to talk."
+   ],
+   "mentions": [
+    "David",
+    "Roman"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 122,
+   "passages": [
+    "If it represented a cross it would stand for St. Andrew, who \"testified\" upon one of that shape."
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 297,
+   "passages": [
+    "It is said that in his last illness the poet Arnegriff was attended at different times by seven doctors."
    ]
   }
  ]

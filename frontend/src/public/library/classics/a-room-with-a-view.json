@@ -1,7 +1,7 @@
 {
  "slug": "a-room-with-a-view",
  "rank": 14,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2641,
  "title": "A Room with a View",
  "author": "E. M. Forster",
@@ -85,6 +85,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3848,
+   "passages": [
+    "“And a Cockney, besides!” said Lucy, who had been further saddened by the Signora’s unexpected accent.",
+    "He asked the girl whether she knew Florence well, and was informed at some length that she had never been there before.",
+    "She raised her voice as she spoke; it was heard all over the drawing-room, and silenced the Guelfs and the Ghibellines."
    ]
   },
   {
@@ -182,6 +188,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4894,
+   "passages": [
+    "Miss Bartlett was, after all, a wee bit tired, and thought they had better spend the morning settling in; unless Lucy would at all like to go out?",
+    "Tears of indignation came to Lucy’s eyes partly because Miss Lavish had jilted her, partly because she had taken her Baedeker.",
+    "Soon the lecturer could be heard in the next chapel, describing the life of St. Francis."
+   ],
+   "mentions": [
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Mr. Emerson",
+    "Rev. Cuthbert Eager"
    ]
   },
   {
@@ -244,6 +263,44 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3395,
+   "passages": [
+    "It so happened that Lucy, who found daily life rather chaotic, entered a more solid world when she opened the piano.",
+    "She opened the window to inspect, and a cold blast entered the room, drawing a plaintive cry from Miss Catharine Alan, who entered at the same moment by the door.",
+    "First she tried Perugia for an inspiration, then she came here—this must on no account get round."
+   ],
+   "mentions": [
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Emerson"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2065,
+   "passages": [
+    "She felt a little calmer then, and bought Fra Angelico’s “Coronation,” Giotto’s “Ascension of St. John,” some Della Robbia babies, and some Guido Reni Madonnas.",
+    "As soon as he had turned his back, Lucy arose with the running of a maniac and stole down the arcade towards the Arno.",
+    "She rose without his assistance, and though wings seemed to flutter inside her, she walked firmly enough towards the Arno."
+   ],
+   "mentions": [
+    "Charlotte",
+    "George",
+    "Italians",
+    "Lucy",
+    "Miss Alan",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Mr. Beebe",
+    "Mr. Emerson",
+    "Mrs. Honeychurch"
    ]
   },
   {
@@ -278,6 +335,24 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3869,
+   "passages": [
+    "“Very well, dear,” said Miss Bartlett, with a faint flush of pleasure that called forth a deep flush of shame on the cheeks of Lucy.",
+    "She told me also that she has a high opinion of the destiny of woman—Mr. Eager!",
+    "“Lucy, dear—” said Miss Bartlett, gently reproving her cousin’s penetration."
+   ],
+   "mentions": [
+    "Charlotte",
+    "George",
+    "Italians",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Sir Harry Otway"
    ]
   },
   {
@@ -326,6 +401,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3602,
+   "passages": [
+    "Mr. Eager, who sat with his back to the horses, saw nothing of the indecorous proceeding, and continued his conversation with Lucy.",
+    "And Miss Lavish, though unwilling to ally him, felt bound to support the cause of Bohemianism.",
+    "As her time at Florence drew to its close she was only at ease amongst those to whom she felt indifferent."
+   ],
+   "mentions": [
+    "Charlotte",
+    "George",
+    "Italians",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Miss Lucy",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Emerson"
    ]
   },
   {
@@ -339,6 +433,26 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3595,
+   "passages": [
+    "Mr. Beebe had lost everyone, and had consumed in solitude the tea-basket which he had brought up as a pleasant surprise.",
+    "An idea rushed across Lucy’s brain, which, had she thought of it sooner and made it part of her, might have proved victorious.",
+    "“We must face that,” said Miss Bartlett, not liking to say that she had given notice already."
+   ],
+   "mentions": [
+    "Charlotte",
+    "George",
+    "Lucy",
+    "Miss Alan",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Emerson",
+    "Persephone",
+    "Phaethon"
    ]
   },
   {
@@ -373,6 +487,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4653,
+   "passages": [
+    "Mrs. Honeychurch left her letter on the writing table and moved towards her young acquaintance.",
+    "“Welcome as one of the family!” said Mrs. Honeychurch, waving her hand at the furniture.",
+    "“No. I mightn’t have seen Miss Honeychurch rise, but I should certainly have heard Miss Bartlett fall.”"
+   ],
+   "mentions": [
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Mr. Beebe",
+    "Mrs. Honeychurch",
+    "Mrs. Vyse",
+    "Sir Harry Otway"
    ]
   },
   {
@@ -414,6 +543,26 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4141,
+   "passages": [
+    "“Plenty of society,” said Mrs. Honeychurch, who was trying to remember the hang of one of the dresses.",
+    "Not till Mrs. Flack had laid the foundation stone, and the apparition of red and cream brick began to rise did he take alarm.",
+    "“I’d rather go through the wood,” said Cecil, with that subdued irritation that she had noticed in him all the afternoon."
+   ],
+   "mentions": [
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "Lucy",
+    "Miss Catharine Alan",
+    "Miss Teresa",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Flack",
+    "Mr. Vyse",
+    "Mrs. Honeychurch",
+    "Sir Harry Otway"
    ]
   },
   {
@@ -427,6 +576,26 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2751,
+   "passages": [
+    "Up in the house Cecil heard them, and, though he was full of entertaining news, he did not come down to impart it, in case he got hurt.",
+    "Mr. Beebe, whose opinion of her rose daily, whispered to his niece that that was the proper way to behave if any little thing went wrong.",
+    "George Meredith’s right—the cause of Comedy and the cause of Truth are really the same; and I, even I, have found tenants for the distressful Cissie Villa."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Honeychurch",
+    "Miss Teresa",
+    "Mr. Beebe",
+    "Mr. Vyse",
+    "Mrs. Honeychurch",
+    "Sir Harry Otway"
    ]
   },
   {
@@ -440,6 +609,54 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1728,
+   "passages": [
+    "Sir Harry Otway signed the agreement, met Mr. Emerson, who was duly disillusioned.",
+    "When Mr. Emerson forgot himself on the mountain, you made me promise not to tell mother, because you said she would blame you for not being always with me.",
+    "“Now some Beethoven” called Cecil, when the querulous beauty of the music had died."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Emerson",
+    "Mr. Vyse",
+    "Mrs. Honeychurch",
+    "Mrs. Vyse",
+    "Sir Harry Otway"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 2878,
+   "passages": [
+    "But Freddy was his mother’s son and felt that one ought not to go on spoiling the furniture.",
+    "He met us by chance in the National Gallery, and arranged everything about this delightful house.",
+    "“Water’s not so bad,” said George, reappearing from his plunge, and sputtering at the sun."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Emerson",
+    "Mr. Honeychurch",
+    "Mr. Vyse",
+    "Mrs. Butterworth",
+    "Mrs. Honeychurch",
+    "Sir Harry Otway"
    ]
   },
   {
@@ -453,6 +670,26 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2504,
+   "passages": [
+    "“Lucy,” said her mother, when they got home, “is anything the matter with Cecil?”",
+    "She remained in much embarrassment, while Mrs. Honeychurch changed her frock for dinner; and every now and then she said a word, and made things no better.",
+    "“One thing and another,” said Lucy, wondering whether she would get through the meal without a lie."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Bartlett",
+    "Mr. Beebe",
+    "Mr. Emerson",
+    "Mr. Harris",
+    "Mrs. Butterworth",
+    "Mrs. Honeychurch"
    ]
   },
   {
@@ -482,6 +719,26 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1949,
+   "passages": [
+    "When she talked to George—they met again almost immediately at the Rectory—his voice moved her deeply, and she wished to remain near him.",
+    "Miss Bartlett accepted their moneys and then said: “But who am I to give the sovereign to?”",
+    "Through the window she saw Cecil himself, turning over the pages of a novel."
+   ],
+   "mentions": [
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Mr. Beebe",
+    "Mr. Emerson",
+    "Mr. Floyd",
+    "Mr. Vyse",
+    "Mrs. Honeychurch"
    ]
   },
   {
@@ -495,6 +752,75 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4284,
+   "passages": [
+    "It was dreadful how little she knew, and even when she thought she knew a thing, like the Italian painters, she found she had forgotten it.",
+    "She turned to George: “And then he wants to give up his house to the Miss Alans.”",
+    "The hills stood out above its radiance, as Fiesole stands above the Tuscan Plain, and the South Downs, if one chose, were the mountains of Carrara."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucia",
+    "Lucy",
+    "Minnie Beebe",
+    "Miss Bartlett",
+    "Miss Catharine Alan",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Emerson",
+    "Mr. Floyd",
+    "Mr. Vyse",
+    "Mrs. Honeychurch",
+    "Phaethon"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2625,
+   "passages": [
+    "She said to Cecil, “I am not coming in to tea—tell mother—I must write some letters,” and went up to her room.",
+    "They had gathered round George, who beckoned, she felt, over the rubbish, the sloppy thoughts, the furtive yearnings that were beginning to cumber her soul.",
+    "So it was at the Rectory, when I met you both again; so it has been the whole of this afternoon."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucia",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Lavish",
+    "Mr. Emerson",
+    "Mr. Vyse"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1981,
+   "passages": [
+    "“I knew you wouldn’t understand,” said Lucy quite crossly.",
+    "But to Cecil, now that he was about to lose her, she seemed each moment more desirable.",
+    "“Of course I will,” said Lucy, twisting up her other hand in the curtains."
+   ],
+   "mentions": [
+    "Cecil",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Bartlett",
+    "Mr. Floyd"
    ]
   },
   {
@@ -508,6 +834,29 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5073,
+   "passages": [
+    "On either side of it was a shallow ravine, filled with ferns and pine-trees, and down the ravine on the left ran the highway into the Weald.",
+    "“How delicate those Sonatas are!” said Mr. Beebe, though at the bottom of his heart, he thought them silly little things.",
+    "“Very well,” said Charlotte, with a choky abruptness that was new to him, though familiar to Lucy."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Minnie Beebe",
+    "Miss Alan",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Lavish",
+    "Mr. Beebe",
+    "Mr. Honeychurch",
+    "Mr. Vyse",
+    "Mrs. Honeychurch"
    ]
   },
   {
@@ -521,6 +870,27 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4990,
+   "passages": [
+    "The Miss Alans were found in their beloved temperance hotel near Bloomsbury—a clean, airless establishment much patronized by provincial England.",
+    "Miss Bartlett at once came forward, and after a long preamble asked a great favour: might she go to church?",
+    "Ah, dear, if I were George, and gave you one kiss, it would make you brave."
+   ],
+   "mentions": [
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Bartlett",
+    "Miss Honeychurch",
+    "Miss Teresa",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Mr. Emerson",
+    "Mr. Vyse",
+    "Mrs. Honeychurch"
    ]
   },
   {
@@ -534,6 +904,24 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1533,
+   "passages": [
+    "Then, threatened again with rheumatism, he strolled to the window, opened it (as the English will), and leant out.",
+    "All the fighting that mattered had been done by others—by Italy, by his father, by his wife.",
+    "She was upstairs with old Mrs. Beebe, don’t you remember, and then went straight to the church."
+   ],
+   "mentions": [
+    "Bertolini",
+    "Cecil",
+    "Charlotte",
+    "Freddy",
+    "George",
+    "Lucy",
+    "Miss Bartlett",
+    "Mr. Beebe",
+    "Mr. Eager",
+    "Phaethon"
    ]
   }
  ]

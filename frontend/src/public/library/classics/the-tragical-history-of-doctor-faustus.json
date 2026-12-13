@@ -1,7 +1,7 @@
 {
  "slug": "the-tragical-history-of-doctor-faustus",
  "rank": 148,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 779,
  "title": "The Tragical History of Doctor Faustus: From the Quarto of 1604",
  "author": "Christopher Marlowe",
@@ -14,7 +14,7 @@
  "kind": "play",
  "units": "play",
  "short": "The Tragical History of Doctor Faustus",
- "chapters": 5,
+ "chapters": 1,
  "cover": true,
  "authors": [
   {
@@ -251,6 +251,12 @@
      "from": 1,
      "from_label": "the play"
     }
+   ],
+   "words": 12470,
+   "passages": [
+    "Now is he born, his parents base of stock, In Germany, within a town call’d Rhodes: Of riper years, to Wertenberg he went, Whereas 4 his kinsmen chiefly brought him up.",
+    "How now! who’s that which snatched the meat from me? will no man look?—My lord, this dish was sent me from the Cardinal of Florence.",
+    "No, sir; but, when Actaeon died, he left the horns for you.—Mephistophilis, be gone."
    ]
   }
  ]

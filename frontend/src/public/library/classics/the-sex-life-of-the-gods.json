@@ -1,7 +1,7 @@
 {
  "slug": "the-sex-life-of-the-gods",
  "rank": 162,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 40284,
  "title": "The Sex Life of the Gods",
  "author": "M. E. Knerr",
@@ -38,6 +38,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter One",
+   "people": [],
+   "words": 1891,
+   "passages": [
+    "One was a portrait of her, inscribed, “love, Beth”, which told him that she was either a girlfriend or his wife.",
+    "In the daylight, the picture of Beth that had looked pretty in the flame of the lighter, became beautiful.",
+    "He pulled a Pennsylvania map - not entirely sure he was in Pennsylvania - from the rack inside the door and, unfolding it, found Everett."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter Two",
    "people": [
@@ -58,6 +69,12 @@
      "from": 2,
      "from_label": "Chapter Two"
     }
+   ],
+   "words": 1225,
+   "passages": [
+    "The tears were close again, but Brice hadn’t seen them fall over Nick for a long while.",
+    "If Nick Danson were alive, it’d be different; but dead, and that was an almost sure thing, he felt cheated.",
+    "We checked the observation posts around Everett and found that nothing was seen."
    ]
   },
   {
@@ -71,6 +88,30 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 2912,
+   "passages": [
+    "Andy, shaking his shoulder, woke him about sundown and Nick swung his legs off the cot and stood up.",
+    "As they approached Everett, in the gathering twilight, Andy turned to him.",
+    "When she realized that he knew nothing of the man, Nick could see her starting to cry."
+   ],
+   "mentions": [
+    "Lieutenant Brice"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter Four",
+   "people": [],
+   "words": 2702,
+   "passages": [
+    "Since just before dawn, he felt as though he had been on a fantastic merry-go-round.",
+    "He came leaping over the ground and up the hill of tumbled rocks in fiendish rage, his grey antennae pointed directly at Firstspacer Lors.",
+    "The downstairs light snapped off and a moment later Beth came into the room."
+   ],
+   "mentions": [
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -84,6 +125,17 @@
      "from": 5,
      "from_label": "Chapter Five"
     }
+   ],
+   "words": 1526,
+   "passages": [
+    "Stunned and puzzled, Brice dropped the watch into his pocket and decided not to say anything to Cartwell and Morgan.",
+    "Of course, Nick could have hocked the damned thing in some town when he needed money, and by some quirk of fate it had been brought back to the same area it had left over a year before.",
+    "“It’s the children that suffer...” she said softly and allowed the rest of what she was about to say trail off as Dickson came in."
+   ],
+   "mentions": [
+    "Cartwell",
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -104,6 +156,16 @@
      "from": 6,
      "from_label": "Chapter Six"
     }
+   ],
+   "words": 2106,
+   "passages": [
+    "Finally, at five forty, Beth drove up to the house and came through the door.",
+    "Suppose he, Nick, had left something at the scene ... a fraternity pin, a slip of paper ... anything that would link the crash to the fact that he was alive and in Everett.",
+    "He walked to the kitchen, without turning on a light, and poured himself a glass of water."
+   ],
+   "mentions": [
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -117,6 +179,16 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 1342,
+   "passages": [
+    "The garage had a door that led into the kitchen, and Nick had laid on the back seat floorboards until they were in the country.",
+    "They went back out into the front room and, while Beth found some kindling, Nick wadded up some newspapers and stuffed them in the fireplace.",
+    "Then they too were a thing of the past, and Beth was smiling down at him, passion spearing from her eyes."
+   ],
+   "mentions": [
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -130,6 +202,17 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 1426,
+   "passages": [
+    "Sometime near midnight, Beth took the car and went home.",
+    "He looked around anxiously for Beth, but the silence of the room reminded him that she had gone back to the city and her job.",
+    "Where the hill rose sharply for a small distance behind the house, Nick found a good area where he could test his marksmanship."
+   ],
+   "mentions": [
+    "Beth",
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -173,6 +256,36 @@
      "from": 9,
      "from_label": "Chapter Nine"
     }
+   ],
+   "words": 1965,
+   "passages": [
+    "While the Federal cop talked about nuclear power and fantastic speeds, all Brice could think of was the watch he’d found at the scene.",
+    "He knew nothing of Russian, Chinese or Arabic, but he knew what Chinese characters looked like.",
+    "They went back to their cars and Nolan Brice wedged himself behind the wheel but he didn’t start the engine."
+   ],
+   "mentions": [
+    "Beth",
+    "Cartwell",
+    "Danson",
+    "Lieutenant Brice",
+    "Nick"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter Ten",
+   "people": [],
+   "words": 1992,
+   "passages": [
+    "Lying there beside her relaxed nakedness, Nick Danson felt like another man - a tired one.",
+    "He was almost finished, when Nolan caught onto the maneuver and decided to come in closer.",
+    "He vanished ... honest to God, I never even came close to hitting him."
+   ],
+   "mentions": [
+    "Beth",
+    "Danson",
+    "Lieutenant Brice",
+    "Nick"
    ]
   },
   {
@@ -200,6 +313,17 @@
      "from": 11,
      "from_label": "Chapter Eleven"
     }
+   ],
+   "words": 1449,
+   "passages": [
+    "Firstspacer Narvi punched him playfully on the arm and left the compartment.",
+    "He looked at Narvi and the memories, at least a few of them, came fluttering into place.",
+    "When you cracked up, a blow on the head, or something, must have created a temporary amnesia and you thought you were Danson."
+   ],
+   "mentions": [
+    "Beth",
+    "Danson",
+    "Nick"
    ]
   },
   {
@@ -216,6 +340,20 @@
      "from": 11,
      "from_label": "Chapter Eleven"
     }
+   ],
+   "words": 2064,
+   "passages": [
+    "Terran Command on the collar, the patch of rank on his left shoulder sleeve.",
+    "Terran Command, and he felt his heart thrill to the knowledge of who he was and where he was.",
+    "As much as I hate the thought, it would be best to kill both of them and send you back to the Terran woman."
+   ],
+   "mentions": [
+    "Beth",
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Narvi",
+    "Thesa"
    ]
   },
   {
@@ -236,6 +374,58 @@
      "from": 4,
      "from_label": "Chapter Four"
     }
+   ],
+   "words": 1507,
+   "passages": [
+    "Outside, in the corridor, Lors nodded to the guards and began walking toward Thesa’s quarters.",
+    "“Hello, Danson,” Lors said, in English, and to his acute surprise, the Terran answered in Lors’ tongue.",
+    "“I’ll be back, probably,” he said and went out into the corridor, leaving the Terran to ponder on what he had said."
+   ],
+   "mentions": [
+    "Beth",
+    "Commander Zark",
+    "Danson",
+    "Lors",
+    "Nick",
+    "Thesa"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter Fourteen",
+   "people": [],
+   "words": 1289,
+   "passages": [
+    "She wore the odd toga-like dress that had recently become popular among the women on the home planet; it was a white color, trimmed in a pale blue that went well with her hair, but Lors hardly noticed it.",
+    "Her hand reached behind him, her fingers finding the light button and suddenly the room was sheathed in the soft cloak of darkness.",
+    "It would be difficult, if not impossible, and he knew that Zark would never listen to him, never allow him to carry it out."
+   ],
+   "mentions": [
+    "Beth",
+    "Commander Zark",
+    "Lors",
+    "Terran"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter Fifteen",
+   "people": [],
+   "words": 1134,
+   "passages": [
+    "Lors reached into Danson’s shirt pocket, found the pack of cigarettes and filched one.",
+    "Both Beth and I thought I was you and she was trying to help me figure out what I’d been doing for thirteen months.",
+    "What’s so important about Brice and Danson?"
+   ],
+   "mentions": [
+    "Beth",
+    "Commander Zark",
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Narvi",
+    "Nick",
+    "Terran"
    ]
   },
   {
@@ -249,6 +439,79 @@
      "from": 16,
      "from_label": "Chapter Sixteen"
     }
+   ],
+   "words": 1403,
+   "passages": [
+    "Lors left the wardroom and walked along the hollow, brightly lighted corridors toward the hospital where Detective Nolan Brice was being kept a prisoner.",
+    "In a sense, I suppose I’m to blame for having brought Brice up here.",
+    "The guard swung to look at Brice and, as his head turned, Lors brought the butt of the pistol down hard."
+   ],
+   "mentions": [
+    "Beth",
+    "Commander Zark",
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Terran"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter Seventeen",
+   "people": [],
+   "words": 1497,
+   "passages": [
+    "“Crazy fool,” Lors said aloud and slammed the door as he dashed into the corridor.",
+    "He had no idea how long it would be until it was discovered that Narvi had let Danson out, but he knew the escape would not remain unnoticed for long.",
+    "His left fist dug into Nick’s stomach and, when he bent with the blow, Lors brought his right fist up from the floor and felt it smash into Danson’s face."
+   ],
+   "mentions": [
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Narvi",
+    "Nick",
+    "Spacer",
+    "Terran"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter Eighteen",
+   "people": [],
+   "words": 1099,
+   "passages": [
+    "Beside him, on the seat, Nick Danson’s head rolled from side to side as the ship streaked toward the earth.",
+    "He streaked off toward the Azores Islands, slicing into the atmosphere viciously, while he watched the other ships whirling off to come back at him.",
+    "He had started to pull off Danson’s borrowed uniform when he heard the footstep."
+   ],
+   "mentions": [
+    "Beth",
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Nick",
+    "Terran"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter Nineteen",
+   "people": [],
+   "words": 978,
+   "passages": [
+    "“I brought him back,” Lors began and felt silly.",
+    "When I tried to get Brice out of the hospital, he went berserk and began shooting things up.",
+    "He grinned at Cartwell and led her outside into the afternoon sunlight."
+   ],
+   "mentions": [
+    "Beth",
+    "Cartwell",
+    "Commander Zark",
+    "Danson",
+    "Lieutenant Brice",
+    "Lors",
+    "Terran"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "under-the-red-dragon",
  "rank": 233,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 53874,
  "title": "Under the Red Dragon: A Novel",
  "author": "James Grant",
@@ -78,6 +78,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2132,
+   "passages": [
+    "\"Been jilted, had a bill returned, or what?\" suggested Gwynne.",
+    "\"Kindly written, and so like the jolly style of the old Baronet,\" said Gwynne.",
+    "Lady--\" \"Sir Madoc,\" said I hastily, \"is an old friend of my family, and having known me from infancy, he almost views me as a son."
    ]
   },
   {
@@ -136,6 +142,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2375,
+   "passages": [
+    "Our army was in the East, I have said, encamped in the vale of Aladdyn, between Varna and the sea.",
+    "And so, as I brooded over these things, some very levelling and rather democratic, if not entirely Communal, ideas began to occur to me.",
+    "But how about this Mr. Hawkesby Guilfoyle? was my next thought."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Lady Estelle Cressingham",
+    "Sir Madoc"
    ]
   },
   {
@@ -188,6 +205,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2205,
+   "passages": [
+    "Coventry next, where of course we laughed as we thought of \"peeping Tom\" and Earl Leofric's pretty countess, when we saw its beautiful and tapering spires rise over the dark and narrow streets below.",
+    "On its summit are the ruins of an ancient British fort, wherein Sir Jorwerth Goch ( i. e .",
+    "\"I think, papa, you would be more surprised if you found him a curly-pated boy still,\" said Miss Lloyd."
+   ],
+   "mentions": [
+    "Dora",
+    "Miss Lloyd",
+    "Sir Madoc"
    ]
   },
   {
@@ -217,6 +245,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2394,
+   "passages": [
+    "\"Then, in about a fortnight after, we shall be blazing at the partridges,\" resumed Sir Madoc, to tempt us.",
+    "And Bob Spurrit the groom has broken a new pad expressly for her, by riding it for weeks with a skirt.",
+    "\"And she has actually promised to have one round dance with Lord Pottersleigh,\" said Winny, laughing heartily."
+   ],
+   "mentions": [
+    "Dora",
+    "Hawkesby Guilfoyle",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Mr. Hardinge",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -265,6 +309,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2617,
+   "passages": [
+    "The origin of the legend, as told to me by Winifred Lloyd, referred to a period rather remote in history, and was to the following effect.",
+    "\"Heaven pity the harper who is abroad to-night!\" said Gwerfyl, clasping her white hands.",
+    "North Wales is the most primitive portion of the country, and it is there that such fancies and memories still linger longest; and such was the little family legend told me by Winifred Lloyd."
+   ],
+   "mentions": [
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -336,6 +390,26 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4801,
+   "passages": [
+    "Already having met and been welcomed by my host and his daughters, my first glances round the room were in search of Lady Estelle and her mother.",
+    "\"When men risked their lives so, love must have been very earnest in those days,\" said Lady Estelle.",
+    "She was well rouged, rather décolletée , had a roguish kissing-patch in the corner of her mouth, and looked very like Dora indeed."
+   ],
+   "mentions": [
+    "Dora",
+    "Englishman",
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -356,6 +430,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4023,
+   "passages": [
+    "Finding that his daughter lingered ere she began, and half suspecting the cause, Sir Madoc threatened to send for Owen Gwyllim, the butler, with his harp.",
+    "\"Do you admire Mr. Guilfoyle's singing?\" she asked, after a little pause, to change the subject probably.",
+    "Familiar though I was with my old friend, I felt that I could not, without a violation of good taste, ask a question about a guest, especially one introduced by the Cressinghams."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -385,6 +478,25 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2596,
+   "passages": [
+    "In other places I saw the more humble, but curious Welsh mode of commemorating the dead, by hanging up a coffin-plate, inscribed with their names, in the pews where they were wont to sit.",
+    "\"Look!\" said Winifred Lloyd, in an excited whisper, as she lightly touched my hand.",
+    "\"Yes, but romance still exists, Mr. Guilfoyle,\" said Winifred, whose face was bright with smiles."
+   ],
+   "mentions": [
+    "Dora",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Mr. Caradoc",
+    "Mr. Hardinge",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Sir Jorwerth",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -405,6 +517,26 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2383,
+   "passages": [
+    "\"Why did he write to her about this, and not to Sir Madoc or Miss Lloyd?\" thought I.",
+    "He fidgeted, and ultimately left for the stables, where he and Bob Spurrit had to hold a grave consultation on certain equine ailments.",
+    "\"Who is so innocent by nature, Mr. Guilfoyle,\" said I, in a tone of undisguised sternness."
+   ],
+   "mentions": [
+    "Britons",
+    "Dora",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mademoiselle Babette",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -427,6 +559,24 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2747,
+   "passages": [
+    "Winifred Lloyd was, as Caradoc had said, a very complete and perfect creature.",
+    "\"Remember that oft-quoted line in the song of Montrose,\" said she, pretty pointedly.",
+    "\"My old favourite will know the black ladders of Carneydd Llewellyn no more,\" said she, stooping over the goat caressingly to hide her confusion."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Owen Gwyllim",
+    "Price",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -461,6 +611,46 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3024,
+   "passages": [
+    "The day of Dora's fête proved a lovely one.",
+    "As I looked around me, I could not but feel how England is pre-eminently, beyond all others, the land of fair women and of beauty.",
+    "She seemed to be looking intently at the shifting crowd; yet she heard him, for a slight colour crossed her cheek."
+   ],
+   "mentions": [
+    "Dora",
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Owen Gwyllim",
+    "Sir Madoc",
+    "Viscount Pottersleigh",
+    "Winifred Lloyd"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1489,
+   "passages": [
+    "And then, as Welsh airs predominate, one could scarcely waltz to the Noble Race of Shenkin.",
+    "\"As a boy I have gone there often, in search of puffins' nests; but remember that Lady Estelle--\" \"Is not a Welsh girl of course,\" said Dora.",
+    "\"Well, let us make the essay at once, nor lose time, ere we be missed,\" said the other, her mind no doubt reverting to mamma and Lord Pottersleigh."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mr. Hardinge",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -481,6 +671,64 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2535,
+   "passages": [
+    "Pottersleigh gave the speaker a quiet stare, and then, as if disliking this style of comment, turned to Lady Naseby for the remainder of the repast.",
+    "After a little pause-- \"May I speak to Sir Madoc on the subject?\" he asked.",
+    "\"Find who?\" asked Lord Pottersleigh, opening his snuffbox as he shambled forward."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Phil Caradoc",
+    "Price",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2069,
+   "passages": [
+    "There a little rhaidr or cascade came plashing down a fissure in the limestone rocks, and fell into a pool, where a pointed pleasure-boat, named the Winifred, was moored.",
+    "And all this has been brought about by the heedless suggestions of Dora Lloyd--by her folly and impulsiveness!",
+    "The red sunset was fading fast on distant Orme's Head, where myriads of sea-birds are ever revolving, like gnats in the light amid its grand and inaccessible crags."
+   ],
+   "mentions": [
+    "Dora",
+    "Lady Naseby",
+    "Mr. Hardinge",
+    "Winifred Lloyd"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2896,
+   "passages": [
+    "Their tidings were all the same; nothing had been seen or heard of the boat, of Lady Estelle, or of her companion.",
+    "While Estelle loved me, I felt that I did not care very much for the dowager's views of the matter, especially at that precise moment.",
+    "It has grown out of his dangling after me and mamma's wish, as I won't have my cousin Naseby."
+   ],
+   "mentions": [
+    "Dora",
+    "Guilfoyle--who",
+    "Harry Hardinge",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mr. Hardinge",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -494,6 +742,19 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2048,
+   "passages": [
+    "He knew me--in fact, he had known me since boyhood, having caught me many a time in his orchard at Craig Eryri--and thought he recognized the lady.",
+    "\"Better an arm than if my heart had been broken by your means, Estelle,\" said I, in a low voice.",
+    "Even the misshapen garments of Mrs. Evan Rhuddlan could not quite disfigure her."
+   ],
+   "mentions": [
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Mr. Caradoc",
+    "Sir Madoc"
    ]
   },
   {
@@ -521,6 +782,29 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2666,
+   "passages": [
+    "To expatiate upon the joy of all when we found ourselves safe in Craigaderyn Court again were a needless task.",
+    "\"Wish you every joy,\" said the latter, in a low tone, as we met in the billiard-room, where he was practising strokes with Sir Madoc.",
+    "\"Do not speak thus, Mr. Caradoc, I implore you!\" said Winifred, looking down on her horse's mane."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mademoiselle Babette",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Mr. Clavell",
+    "Mr. Hardinge",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -548,6 +832,22 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2118,
+   "passages": [
+    "We frequently laughed at all this even when he was present; for by a glance rather than a word, Estelle could convey to me all she thought and felt.",
+    "As Sir Madoc looked at the speaker his eyes sparkled, for the remark was a singularly gratuitous one.",
+    "There was particularly one poor fellow of ours whom he rooked at Hamburg of every sixpence, and who was afterwards found drowned in the Alster."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Owen Gwyllim",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -563,6 +863,27 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3359,
+   "passages": [
+    "\"We can but wait and hope, Harry--wait and hope!\" said she, while her head drooped on my shoulder, and my arm went round her.",
+    "Moments there were when I felt blindly desperate, and with my arms round Estelle.",
+    "\"I hope to see you yet ere you leave England, my boy, and such hopes always take the sting from an adieu,\" said he, with a voice that quivered nevertheless."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Dora",
+    "Harry Hardinge",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Viscount Pottersleigh",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -590,6 +911,23 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 4650,
+   "passages": [
+    "Fully a fortnight, and neither letter nor card of invitation, though they knew that I was in Winchester!",
+    "There were lights in several of the windows, and I knew that my Estelle must be in one of those rooms--but which?",
+    "\"You reside at Whitchurch?\" said I, as we proceeded slowly together, occasionally treading the fallen apples under foot among the long grass."
+   ],
+   "mentions": [
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mr. Sharpus",
+    "Phil Caradoc",
+    "Price",
+    "Sir Madoc",
+    "Viscount Pottersleigh"
    ]
   },
   {
@@ -610,6 +948,21 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1812,
+   "passages": [
+    "She may not have recognised me, I thought: the twilight, the shade, the place might have concealed my identity; but if not, they were all the more against me.",
+    "\"Lady Estelle is very lovely, as I could see,\" said my companion.",
+    "\"He has the family solicitor with him at Walcot Park, I understand,\" said I."
+   ],
+   "mentions": [
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mademoiselle Babette",
+    "Mr. Sharpus",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -660,6 +1013,38 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 3766,
+   "passages": [
+    "George Franklin was not a misanthrope; far from it; but he lived very much alone in the old house.",
+    "\"Old moth--Mrs. Wynne can do all that; at least, until we return,\" said he, almost impatiently.",
+    "We had not been a fortnight at Madeira when we heard that the vessel, on board of which we were married, had perished at sea with all on board, including her temporary chaplain."
+   ],
+   "mentions": [
+    "Guilfoyle--who",
+    "Hawkesby Guilfoyle"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1828,
+   "passages": [
+    "But Guilfoyle, who read her eyes and heart, and knew her secret thoughts, gloated on the pain she was enduring.",
+    "\"More, perhaps, than you care to admit,\" said he, in a low voice, as the Countess rose to place Tiny in his mother-of-pearl basket.",
+    "Lady Estelle was quite calm now in her demeanour, and she surveyed the locket with a contemptuous smile; but her face was as white as marble."
+   ],
+   "mentions": [
+    "Dora",
+    "Georgette Franklin",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Mr. Hardinge",
+    "Mr. Sharpus",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -727,6 +1112,23 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3815,
+   "passages": [
+    "More than one of my mess-room friends had received cards of invitation from Lady Naseby; why then was I, whom she had met so recently, apparently forgotten?",
+    "A July evening was closing in Altona, when I found myself in the garden of Rainville's Hotel, which overlooks the Elbe.",
+    "\"Now, Herr Graf, we fight till one, at least, is killed,\" said Schwartz, grimly."
+   ],
+   "mentions": [
+    "Englishman",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Mr. Hardinge",
+    "Mrs. Guilfoyle",
+    "Phil Caradoc",
+    "Price",
+    "Sir Madoc",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -742,6 +1144,23 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1903,
+   "passages": [
+    "Lady Naseby-- \"She knows nothing of the secret engagement?\" said I, hurriedly and anxiously.",
+    "You are to ride over with me to Walcot Park, where I have left Winifred, as she refused flatly to come to Winchester--why, I know not.",
+    "'Probably,' said I; 'but I never liked that fellow Sharpus; he always looked like a man who has done something of which he is ashamed, and that is not the usual expression of a legal face."
+   ],
+   "mentions": [
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Mr. Sharpus",
+    "Price",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -762,6 +1181,58 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2262,
+   "passages": [
+    "\"And the ring given you by--by the King of Bavaria?\" said Sharpus, with a sickly smile.",
+    "\"Meaning Lady Naseby?\" said Sharpus, with surprise.",
+    "\"How?\" asked Sharpus, eagerly and incredulously, with a dreary and bewildered air."
+   ],
+   "mentions": [
+    "Georgette Franklin",
+    "Hawkesby Guilfoyle",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Aberdeen",
+    "Miss Franklin",
+    "Mr. Sharpus"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1583,
+   "passages": [
+    "\"Where is Lady Estelle?\" he asked of another valet, to whom I gave my sword in the hall.",
+    "\"Because you are in undress uniform, of course,\" said she, almost petulantly.",
+    "\"You never wrote to me, Estelle,\" said I, softly, yet reproachfully."
+   ],
+   "mentions": [
+    "Harry Hardinge",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Hardinge",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1284,
+   "passages": [
+    "Some of my brother officers were glad enough, glory apart, to be leaving Jews and lawyers, \"shent. per shent.\" and legal roguery, behind them.",
+    "And then something of sadness and silence seemed to steal over the once noisy groups, as they gathered by the starboard side, when we cleared the Isle of Wight.",
+    "The white cliffs had melted into the world of waters, and we had bidden a long good-night to dear old England."
+   ],
+   "mentions": [
+    "Harry Hardinge",
+    "Price",
+    "Royal Welsh"
    ]
   },
   {
@@ -796,6 +1267,15 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1065,
+   "passages": [
+    "To attempt a memoir of the regiment would be to compile a history of all the wars of Britain since the Revolution.",
+    "There are few battlefields honourable to Britain where the Welsh Fusileers have not left their bones.",
+    "On their colours are the two badges of Edward the Black Prince--the Rising Sun and the Red Dragon; \"a dragon addorsed gules, passant, on a mountain vert,\" as the heralds have it."
+   ],
+   "mentions": [
+    "Winny"
    ]
   },
   {
@@ -839,6 +1319,20 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1976,
+   "passages": [
+    "This celebrated isle, the master-key of the Mediterranean, the link that connects us with Egypt and India, was a new scene to me.",
+    "We heard how Colonel Chesters of ours, and eight of his officers, fell dead at the same moment, and that Charley Gwynne, Phil Caradoc, and many more were wounded.",
+    "Why was I now seated amid the splendour and luxury of a mess in the Auberge de Bavière?"
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Phil Caradoc",
+    "Price",
+    "Royal Welsh",
+    "Toby Purcell",
+    "Tom Clavell"
    ]
   },
   {
@@ -859,6 +1353,21 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3880,
+   "passages": [
+    "The 4th of October found me with my regiment (my detachment \"handed over,\" and responsibility, so far as it was concerned, past) before Sebastopol, which our army had now environed, on one side at least.",
+    "Then there came high winds, which blew every night, whistling over the hill-tops, singing amongst the tent-ropes, and bellowing down the valley of Inkermann.",
+    "\"Well, something deuced like it,\" said Tom, testily, as he stroked the place where his moustache was to be."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Harry Hardinge",
+    "Phil Caradoc",
+    "Price",
+    "Tom Clavell",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -897,6 +1406,21 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 2143,
+   "passages": [
+    "All of them, even such boys as Tom Clavell, had been front to front with death, again and again.",
+    "\"Potted, by Jove!\" exclaimed Hugh, as he restored the rifle to Sergeant Rhuddlan, and quietly resumed his cigar.",
+    "\"You are to go to the officer in command of that bastion on the Russian left,\" said the major."
+   ],
+   "mentions": [
+    "Colonel Chesters",
+    "Harry Hardinge",
+    "Lord Raglan",
+    "Price",
+    "Prince Menschikoff",
+    "Toby Purcell",
+    "Tom Clavell"
    ]
   },
   {
@@ -910,6 +1434,22 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2875,
+   "passages": [
+    "In the rifle-pits many of our men lay dead or dying, and a few paces beyond them brought me among Russians in the same pitiable condition.",
+    "We saw a tall and handsome Russian officer, of imposing appearance, enter the room.",
+    "If traces of him are found, dead or alive, a message to that effect shall at once be sent to my Lord Raglan."
+   ],
+   "mentions": [
+    "Count Volhonski",
+    "Dicky Roll",
+    "Englishman",
+    "Guards",
+    "Lord Raglan",
+    "Major MacG",
+    "Price",
+    "Prince Menschikoff"
    ]
   },
   {
@@ -923,6 +1463,17 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 1039,
+   "passages": [
+    "Quietly and before day dawned the trench-guards were relieved, and we marched wearily back towards the camp.",
+    "\"Can you direct me to the commissariat quarter of the Second Division?\" asked the singer, a little pompously.",
+    "And with his old mocking laugh, he galloped after his wagon, as he turned back in his saddle, \"Compliments to old Taffy Lloyd, when you write--may leave him my brilliant in my will if he behaves himself.\""
+   ],
+   "mentions": [
+    "Catzenelnbogen",
+    "Georgette Franklin",
+    "Hawkesby Guilfoyle"
    ]
   },
   {
@@ -952,6 +1503,29 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2770,
+   "passages": [
+    "\"I gave her my solemn word that while I lived no man should look upon it, Harry,\" said Phil, whose colour deepened.",
+    "You will probably have heard much of this kind of gossip from Lady Estelle herself.",
+    "Why did Winny refuse so excellent an offer as that of Sir Watkins, whom I knew to be a wealthy and good-looking young baronet?"
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Lady Naseby",
+    "Lord Aberdeen",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Raymond Mostyn",
+    "Sir De Lacy Evans",
+    "Sir Madoc",
+    "Viscount Pottersleigh",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -986,6 +1560,39 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2731,
+   "passages": [
+    "In this quarter were but twelve thousand British, to oppose the mighty force of Osten-Sacken.",
+    "Poor Hugh Price fell near me, shot through the chest, and was afterwards found, like many others, with his brains dashed out.",
+    "\"Allow me, if taken, to preserve my sword,\" said he, in somewhat broken English."
+   ],
+   "mentions": [
+    "Count Volhonski",
+    "Guards",
+    "Lord Raglan",
+    "Price"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 2040,
+   "passages": [
+    "When consciousness returned, I found the dull red evening sun shining down the long valley of Inkermann, and that, save moans and cries for aid and water, all seemed terribly still now.",
+    "\"Where?\" asked a mounted officer in the blue cloak and cap of the Land Transport Corps.",
+    "\"Captain Hardinge! are you wounded, sir?\" asked the little drummer, stooping in commiseration over me."
+   ],
+   "mentions": [
+    "Count Volhonski",
+    "Dicky Roll",
+    "Dora",
+    "Hawkesby Guilfoyle",
+    "Russians",
+    "Sir De Lacy Evans",
+    "Sir George Cathcart",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -1006,6 +1613,24 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 2088,
+   "passages": [
+    "\"I was first knocked over by Cathcart's riderless horse--\" \"Poor old Cathcart--a Waterloo man!\" said Gwynne, parenthetically.",
+    "And this I resolved to do so soon as I was sufficiently recovered to write, or to visit Lord Raglan in person.",
+    "And with the endurance of all this bodily misery, I had the additional grief that no letters ever came from Estelle for me."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Count Volhonski",
+    "Dora",
+    "Guards",
+    "Hawkesby Guilfoyle",
+    "Lord Raglan",
+    "Phil Caradoc",
+    "Price",
+    "Russians",
+    "Tom Clavell"
    ]
   },
   {
@@ -1019,6 +1644,25 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 2641,
+   "passages": [
+    "\"Pottersleigh,\" said he, placing in my hand the paper, which was a Morning Post .",
+    "Don't mix it with the waters of Marah, the springs of bitterness, but take a good caulker neat, and keep up your heart.",
+    "She was engaged to Lord Pottersleigh before she came here, it would seem, and matters were brought to an issue soon after your transport sailed."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Lady Estelle Cressingham",
+    "Lady Naseby",
+    "Lord Pottersleigh",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Phil Caradoc",
+    "Sir De Lacy Evans",
+    "Sir Watkins",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -1053,6 +1697,19 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2340,
+   "passages": [
+    "At this precise time, the Marshal is at a Tartar village on the road to Kokoz.",
+    "\"Take mine--I have a spare one,\" said the chief of the staff, who was then a major-general and C.B.",
+    "Keep up your heart and remember all I have said to you,\" were Phil's parting words, \"and together we shall sing and be merry."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Highlanders",
+    "Lord Raglan",
+    "Phil Caradoc",
+    "Toby Purcell"
    ]
   },
   {
@@ -1110,6 +1767,35 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 3223,
+   "passages": [
+    "Around me were the mountains of Yaila, rising in peaks and cliffs of every imaginable form, and fragments of rock like inverted stalactites started up here and there amidst the star-lighted scenery.",
+    "On inquiring if I was on the right road for Kokoz, the host of the establishment shook his head, and informed me that I was several versts to the left of it.",
+    "Not contented with this, she resolved still farther to be revenged upon her husband the Pasha when he returned to dinner."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Cossacks",
+    "Russians"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 2891,
+   "passages": [
+    "It was a strange and humble repast, but proved quite Apician to me after our mode of messing before Sebastopol.",
+    "Phil Caradoc was right in all he urged upon me.",
+    "Uttering an exulting cry, he raised himself in his stirrups, and savagely launched at me with all his force the Cossack spear."
+   ],
+   "mentions": [
+    "Circassian",
+    "Cossacks",
+    "Count Volhonski",
+    "Phil Caradoc",
+    "Stamboul Hadji"
    ]
   },
   {
@@ -1137,6 +1823,27 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 3640,
+   "passages": [
+    "\"Here comes Sir Watkins, to make himself useful, at last!\" said Dora, clapping her hands, as she infinitely preferred the fox-hunter to the parson.",
+    "\"It is one of the oldest of our Welsh superstitions,\" said Winifred, somewhat piqued by his tone.",
+    "If so, by Jove, there was a chance for him yet, thought the good-natured fellow."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Miss Lloyd",
+    "Mr. Clavell",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Royal Welsh",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Tom Clavell",
+    "Welshman",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -1171,6 +1878,20 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2866,
+   "passages": [
+    "This was, perhaps, fortunate for me, as the Cossacks saw it drifting in the moonlight, and continued to fire at it with their carbines, leaving me to scramble quietly ashore unnoticed and unseen.",
+    "\"How come you to be here, as you have no troops in this quarter?\" asked the young lady, to my surprise and pleasure, in English, which she spoke fluently, but with a pretty foreign accent.",
+    "He jabbered a great deal in Russ, of which I knew not a word, but first he gave me a large goblet of golden Crimskoi, the wine of the district."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Cossacks",
+    "Count Volhonski",
+    "Lord Raglan",
+    "Phil Caradoc",
+    "Russians"
    ]
   },
   {
@@ -1200,6 +1921,20 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2350,
+   "passages": [
+    "Her excellent English she accounted for by telling me that in her girlhood she had an English governess.",
+    "At this name both ladies started and changed colour, though the younger alone understood me. \" Whom did you say?\" she asked, in a voice of terror, while trembling violently.",
+    "\"What fresh evil tidings,\" thought I, \"does this old Muscovite bring us now?\""
+   ],
+   "mentions": [
+    "Cossacks",
+    "Count Volhonski",
+    "Emperor",
+    "Madame Tolstoff",
+    "Prince Menschikoff",
+    "Russians"
    ]
   },
   {
@@ -1234,6 +1969,20 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 2229,
+   "passages": [
+    "Wholly occupied by his beautiful sister, to whom he was tenderly attached, fully a minute elapsed before he turned to address Madame Tolstoff and then me.",
+    "\"I am thinking of no such thing, and did but jest, Valerie,\" said her brother, gravely, while he caressed her splendid hair.",
+    "The more I saw of Valerie Volhonski, the more she dazzled, charmed, and--must I admit it?--consoled me for the loss I had sustained in England far away."
+   ],
+   "mentions": [
+    "Cossacks",
+    "Count Volhonski",
+    "Emperor",
+    "Madame Tolstoff",
+    "Russians",
+    "Tartar"
    ]
   },
   {
@@ -1247,6 +1996,20 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 2456,
+   "passages": [
+    "Or how was it, that whenever I grew tender with Valerie, the image of Estelle came revengefully, yet sadly, to memory, as of an idol shattered, but certainly not by me?",
+    "When turning the leaves for her, the pearl ring of Estelle--a ring so evidently that of a lady--caught her attention, and I saw Valerie's colour heighten as she did so.",
+    "\"This is more like the inflated flattery of a Frenchman than the speech of a sober Briton,\" said Valerie, a little disdainfully."
+   ],
+   "mentions": [
+    "Cossacks",
+    "Count Volhonski",
+    "Emperor",
+    "Madame Tolstoff",
+    "Prince Menschikoff",
+    "Valerie"
    ]
   },
   {
@@ -1267,6 +2030,25 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3460,
+   "passages": [
+    "It was not without emotions of undefined anxiety that on the following day I heard from Ivan Yourivitch that Colonel Tolstoff had arrived, and would meet me at dinner.",
+    "\"They, and your infantry, too, found us pretty well prepared on that misty morning at Inkermann,\" said I, growing more and more displeased by his tone and manner.",
+    "\"I quite agree with you, and feel it most keenly; but I gave my parole of honour to Valerie,\" I added, gaily and unwisely, for again the face of Tolstoff lowered."
+   ],
+   "mentions": [
+    "Cossacks",
+    "Count Volhonski",
+    "Emperor",
+    "Hawkesby Guilfoyle",
+    "Herr Captain",
+    "Lord Raglan",
+    "Madame Tolstoff",
+    "Prince Woronzow",
+    "Russians",
+    "Sir Madoc",
+    "Valerie"
    ]
   },
   {
@@ -1280,6 +2062,18 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 1295,
+   "passages": [
+    "The snow had entirely departed from the vicinity of Yalta, though its white mantle still covered all the peaks of the Yaila range of mountains.",
+    "\"I would speak with you,\" said she, in a half whisper.",
+    "\"I don't quite understand all this--nor should I listen to it,\" said she, looking me fully in the face, with calm confidence and something of sadness; too."
+   ],
+   "mentions": [
+    "Colonel Tolstoff",
+    "Count Volhonski",
+    "Madame Tolstoff",
+    "Valerie"
    ]
   },
   {
@@ -1307,6 +2101,22 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 1672,
+   "passages": [
+    "He bowed politely, however, and said something in Russian, of which he had picked up a few words, and then smiled blandly.",
+    "\"So you are a prisoner of war?\" said he, after a brief pause, during which he had drained a great goblet of the Crimskoi--a kind of imitation champagne.",
+    "He stood behind me, grim and stern as Ajax, and was gazing at Guilfoyle with eyes that, under their bristling brows, glittered like those of a basilisk, and seemed to fascinate him."
+   ],
+   "mentions": [
+    "Colonel Tolstoff",
+    "Cossacks",
+    "Count Tolstoff",
+    "Count Volhonski",
+    "Georgette Franklin",
+    "Hawkesby Guilfoyle",
+    "Lord Pottersleigh",
+    "Valerie"
    ]
   },
   {
@@ -1327,6 +2137,20 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 1762,
+   "passages": [
+    "\"You speak thus--you so young?\" said Valerie, reproachfully yet softly, as she suddenly laid a hand on my shoulder, while her bright eyes beamed into mine--eyes that could excite emotion by emitting it.",
+    "Thrice has that ship been there for the same purpose; and I was watching for her when you came to me on the terrace, as I heard of her being off Alupka this morning.",
+    "\"Lieutenant Jekyll, sir,\" said the seaman, saluting now, when he saw me fully in the moonlight."
+   ],
+   "mentions": [
+    "Cossacks",
+    "Count Volhonski",
+    "Hawkesby Guilfoyle",
+    "Ivan Yourivitch",
+    "Prince Woronzow",
+    "Valerie"
    ]
   },
   {
@@ -1347,6 +2171,30 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "Many came, I have said, to welcome me; but I missed many a familiar face, especially from among my own company, as the Fusileers had more than once been severely engaged in the trenches.",
+    "\"And so she was engaged to be married to that Russian bear, Tolstoff,\" he added, after I had told him the whole of my affair with Valerie.",
+    "Soon after this, on the 2nd of April, a working party of ours suffered severely in the trenches, and Major Bell, who commanded, was thanked in general orders for his distinguished conduct on that occasion."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Cossacks",
+    "Dicky Roll",
+    "Guards",
+    "Harry Hardinge",
+    "Major Bell",
+    "Miss Lloyd",
+    "Phil Caradoc",
+    "Price",
+    "Russians",
+    "Sergeant Rhuddlan",
+    "Sir De Lacy Evans",
+    "Sir Madoc",
+    "Tartar",
+    "Tom Clavell",
+    "Valerie"
    ]
   },
   {
@@ -1374,6 +2222,30 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 2763,
+   "passages": [
+    "How true Phil was to her! and yet she knew it not, and as far as we knew, recked but little of the faith he bore her.",
+    "\"From Craigaderyn!\" said I, on seeing the seal--Sir Madoc's antique oval--with the lion's head erased , as the heralds have it.",
+    "One knew Volhonski, and all seemed to know Valerie, and had probably danced--perhaps flirted--with her, for they had met at balls in St. Petersburg."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Count Volhonski",
+    "Dora",
+    "Englishman",
+    "Harry Hardinge",
+    "Highlanders",
+    "Phil Caradoc",
+    "Price",
+    "Royal Welsh",
+    "Russians",
+    "Sergeant Rhuddlan",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Valerie",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -1415,6 +2287,22 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2196,
+   "passages": [
+    "Ere another hour, I might be lying dead before the Redan, and there forget them all!",
+    "Brigadier Shirley, who was to command the whole, had been ill on board-ship; but the moment the gallant fellow heard that an assault was resolved on, he hastened to join us.",
+    "The moment the French standard fluttered out above the blue smoke and grimy dust of the tower, a vibration seemed to pass along all our ranks."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Guards",
+    "Lord Raglan",
+    "Phil Caradoc",
+    "Royal Welsh",
+    "Russians",
+    "Valerie",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -1470,6 +2358,26 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 2163,
+   "passages": [
+    "Just as we reached our shelter, there to breathe, re-form, and await supports, I saw poor Phil Caradoc reel wildly and fall, somewhat in a heap, at the foot of the gabions.",
+    "Sergeant Rhuddlan of ours now levelled his rifle over the bank of earth which protected the parallel, took a steady aim, and fired.",
+    "He then wheeled round, and fell heavily backward into the ditch--which was twenty feet broad and ten feet deep--dead; at least, I never saw or heard of him again."
+   ],
+   "mentions": [
+    "Charley Gwynne",
+    "Colonel Windham",
+    "Dora",
+    "Dyneley",
+    "Guards",
+    "Harry Hardinge",
+    "Highlanders",
+    "Phil Caradoc",
+    "Royal Welsh",
+    "Russians",
+    "Sergeant Rhuddlan",
+    "Sir Charles Napier"
    ]
   },
   {
@@ -1497,6 +2405,21 @@
      "from": 56,
      "from_label": "Chapter LVI"
     }
+   ],
+   "words": 2340,
+   "passages": [
+    "Many of our officers were afterwards found therein, each with a hand clutching a dead Russian's throat, or coat, or belt, their fingers stiffened in death--man grasping man in a fierce and last embrace.",
+    "He had strayed hither somehow from the Malakoff, and was mortally wounded, as the surgeon said, and dying.",
+    "It was Sunday morning now, and the gray light of the September dawn was stealing over the waters of the Euxine, and up the valley of Inkermann."
+   ],
+   "mentions": [
+    "Highlanders",
+    "Phil Caradoc",
+    "Raymond Mostyn",
+    "Russians",
+    "Tartar",
+    "Valerie",
+    "Winifred Lloyd"
    ]
   },
   {
@@ -1531,6 +2454,25 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 2907,
+   "passages": [
+    "Gone, and near me stood Corporal Mulligan coolly wiping the fat little surgeon's instruments for the next case.",
+    "The inspector of hospitals had informed me that, so soon as I could travel, sick leave would be granted me, that I might proceed to England; but I heard him with somewhat of indifference.",
+    "\"I fear I am a very discontented dog,\" thought I, while turning to the letter, which proved to be from kind old Sir Madoc Lloyd."
+   ],
+   "mentions": [
+    "Count Volhonski",
+    "Dicky Roll",
+    "Dora",
+    "Harry Hardinge",
+    "Phil Caradoc",
+    "Sergeant Rhuddlan",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Valerie",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -1558,6 +2500,26 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 1474,
+   "passages": [
+    "He had breakfasted two hours before--country time--and had a canter round the Park.",
+    "\"Now that I think of it, I had an idea of taking a run down to Lewes in Sussex,\" said I.",
+    "\"Where are the young ladies?\" asked Sir Madoc, impatiently glancing up at all the windows."
+   ],
+   "mentions": [
+    "Dora",
+    "Harry Hardinge",
+    "Miss Lloyd",
+    "Owen Gwyllim",
+    "Russians",
+    "Sir Jorwerth",
+    "Sir Jorwerth Du",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Winifred Lloyd",
+    "Winny",
+    "Zouave"
    ]
   },
   {
@@ -1571,6 +2533,51 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 1964,
+   "passages": [
+    "\"Dear Winifred, my appearance does not shock you, I hope?\" said I, clasping her hand tenderly, and perhaps with some of that energy peculiar to those who have but one.",
+    "\"His last thoughts and words were of you, Winny--amid the anguish of a mortal wound,\" said I; and then I told her the brief story of his death, and of his interment in the fifth parallel.",
+    "So the whole affair came about in the fashion I have narrated; yet but a day or two before, I had been affecting a desire to visit the Russian prisoners at Lewes!"
+   ],
+   "mentions": [
+    "Corporal Mulligan",
+    "Dora",
+    "Harry Hardinge",
+    "Hawkesby Guilfoyle",
+    "Miss Lloyd",
+    "Mr. Caradoc",
+    "Owen Gwyllim",
+    "Phil Caradoc",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Valerie",
+    "Winifred Lloyd",
+    "Winny"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 1767,
+   "passages": [
+    "After the stormy life I had led how sweet and blessed were home-rest with Winifred!",
+    "So he came to me gladly, while his Biddy and a chubby Pat, born under canvas among the tents of the Connaught Rangers, were snugly located in one of the gate-lodges at Craigaderyn.",
+    "\"You pet me too much, Harry, and I fear will quite spoil me,\" said she, laughing merrily again."
+   ],
+   "mentions": [
+    "Dora",
+    "Englishman",
+    "Guards",
+    "Harry Hardinge",
+    "Lady Aberconway",
+    "Mrs. Davis",
+    "Owen Gwyllim",
+    "Sir Madoc",
+    "Sir Watkins",
+    "Winifred Lloyd",
+    "Winny"
    ]
   },
   {
@@ -1654,6 +2661,27 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 2803,
+   "passages": [
+    "This veteran soldier, who had carried the colours of the 9th Regiment under Moore at Corunna, looked old now, worn, and service-stricken, yet he had the wars of the Indian Mutiny before him still.",
+    "Bills were dishonoured thick and threefold; cent. per cent., London, and Judea between them cleaned him out.",
+    "\"Do you see who is there, Harry?\" asked Winifred, with a rather agitated voice."
+   ],
+   "mentions": [
+    "Corporal Mulligan",
+    "Dora",
+    "Fusileer",
+    "Guards",
+    "Harry Hardinge",
+    "Highlanders",
+    "Lady Aberconway",
+    "Lady Naseby",
+    "Owen Gwyllim",
+    "Plunger",
+    "Sir Madoc",
+    "Winifred Lloyd",
+    "Winny"
    ]
   }
  ]

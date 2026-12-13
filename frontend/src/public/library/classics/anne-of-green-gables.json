@@ -1,7 +1,7 @@
 {
  "slug": "anne-of-green-gables",
  "rank": 41,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 45,
  "title": "Anne of Green Gables",
  "author": "L. M. Montgomery",
@@ -83,6 +83,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2836,
+   "passages": [
+    "Mrs. Rachel knew that he ought because she had heard him tell Peter Morrison the evening before in William J.",
+    "If Marilla had said that Matthew had gone to Bright River to meet a kangaroo from Australia Mrs. Rachel could not have been more astonished.",
+    "‘They may be all right—I’m not saying they’re not—but no London street Arabs for me,’ I said."
    ]
   },
   {
@@ -96,6 +102,50 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4907,
+   "passages": [
+    "“I don’t understand,” said Matthew helplessly, wishing that Marilla was at hand to cope with the situation.",
+    "I’ve always heard that Prince Edward Island was the prettiest place in the world, and I used to imagine I was living here, but I never really expected I would.",
+    "“Oh, Mr. Cuthbert,” she whispered, “that place we came through—that white place—what was it?”"
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Spencer",
+    "Rachel Lynde"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2154,
+   "passages": [
+    "“What difference does it make how it’s spelled?” asked Marilla with another rusty smile as she picked up the teapot.",
+    "“She—she’s just referring to some conversation we had on the road,” said Matthew hastily.",
+    "The whole apartment was of a rigidity not to be described in words, but which sent a shiver to the very marrow of Anne’s bones."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Spencer"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2274,
+   "passages": [
+    "“It’s a big tree,” said Marilla, “and it blooms great, but the fruit don’t amount to much never—small and wormy.”",
+    "“You’d better get dressed and come down-stairs and never mind your imaginings,” said Marilla as soon as she could get a word in edgewise.",
+    "But it was done somehow and smoothed down; and then Marilla, to get rid of her, told her she might go out-of-doors and amuse herself until dinnertime."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Spencer"
    ]
   },
   {
@@ -137,6 +187,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2101,
+   "passages": [
+    "D O you know,” said Anne confidentially, “I’ve made up my mind to enjoy this drive.",
+    "Mrs. Thomas said I was the homeliest baby she ever saw, I was so scrawny and tiny and nothing but eyes, but that mother thought I was perfectly beautiful.",
+    "“Were those women—Mrs. Thomas and Mrs. Hammond—good to you?” asked Marilla, looking at Anne out of the corner of her eye."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Spencer"
    ]
   },
   {
@@ -167,6 +228,33 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1926,
+   "passages": [
+    "Mrs. Spencer lived in a big yellow house at White Sands Cove, and she came to the door with surprise and welcome mingled on her benevolent face.",
+    "“It seems there’s been a mistake about this little girl, Mrs. Blewett,” she said.",
+    "“I’d rather go back to the asylum than go to live with her,” said Anne passionately."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Spencer"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1191,
+   "passages": [
+    "“I was so harrowed up in my mind last night that I didn’t think about my clothes at all,” said Anne.",
+    "Marilla decided that Anne’s religious training must be begun at once.",
+    "“I can say good night tonight with a clear conscience,” said Anne, cuddling luxuriously down among her pillows."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Thomas"
    ]
   },
   {
@@ -189,6 +277,53 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2895,
+   "passages": [
+    "“You haven’t scalded the dishcloth in clean hot water as I told you to do,” said Marilla immovably.",
+    "I’ve heard it before—I heard the superintendent of the asylum Sunday-school say it over once.",
+    "The night before I went to the asylum I said good-bye to Violetta, and oh, her good-bye came back to me in such sad, sad tones."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Cuthbert",
+    "Mr. Thomas",
+    "Mrs. Hammond",
+    "Mrs. Thomas"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2380,
+   "passages": [
+    "“I don’t suppose you are any more surprised than I am myself,” said Marilla.",
+    "“Anne go to your room and stay there until I come up,” said Marilla, recovering her powers of speech with difficulty.",
+    "No, some other method of punishment must be found to bring Anne to a proper realization of the enormity of her offense."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Thomas",
+    "Rachel Lynde"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 2450,
+   "passages": [
+    "Marilla told Matthew the whole story, taking pains to impress him with a due sense of the enormity of Anne’s behavior.",
+    "Before a word was spoken Anne suddenly went down on her knees before the astonished Mrs. Rachel and held out her hands beseechingly.",
+    "When Marilla went home Anne came out of the fragrant twilight of the orchard with a sheaf of white narcissi in her hands."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Rachel Lynde"
    ]
   },
   {
@@ -209,6 +344,15 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1762,
+   "passages": [
+    "“I’ll imagine that I like them,” said Anne soberly.",
+    "Nobody made any friendly advances, then or later on when the opening exercises were over and Anne found herself in Miss Rogerson’s class.",
+    "Well, Mr. Bell did get through at last and they told me to go into the classroom with Miss Rogerson’s class."
+   ],
+   "mentions": [
+    "Marilla"
    ]
   },
   {
@@ -231,6 +375,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2003,
+   "passages": [
+    "I T was not until the next Friday that Marilla heard the story of the flower-wreathed hat.",
+    "“I am well in body although considerable rumpled up in spirit, thank you ma’am,” said Anne gravely.",
+    "“Well, did you find Diana a kindred spirit?” asked Marilla as they went up through the garden of Green Gables."
+   ],
+   "mentions": [
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Barry",
+    "Rachel Lynde"
    ]
   },
   {
@@ -251,6 +407,38 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1827,
+   "passages": [
+    "“I do not like patchwork,” said Anne dolefully, hunting out her workbasket and sitting down before a little heap of red and white diamonds with a sigh.",
+    "It’s all full of rainbows—just little young rainbows that haven’t grown big yet—and Diana’s mother told her it was broken off a hanging lamp they once had.",
+    "“Anne, you have talked even on for ten minutes by the clock,” said Marilla."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Barry",
+    "Mr. William Bell",
+    "Rachel Lynde"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 3032,
+   "passages": [
+    "O N the Monday evening before the picnic Marilla came down from her room with a troubled face.",
+    "The child had evidently been crying and Marilla felt a pang of pity which she sternly repressed.",
+    "Here’s my brooch safe and sound that I thought was at the bottom of Barry’s pond."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Lady Cordelia Fitzgerald",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Harmon Andrews"
    ]
   },
   {
@@ -287,6 +475,20 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5250,
+   "passages": [
+    "Anne thought those walks to and from school with Diana couldn’t be improved upon even by imagination.",
+    "Four years ago his father was sick and had to go out to Alberta for his health and Gilbert went with him.",
+    "She would not go to school to Mr. Phillips again; she told Marilla so when she got home."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Barry",
+    "Mr. Bell",
+    "Rachel Lynde"
    ]
   },
   {
@@ -300,6 +502,40 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3981,
+   "passages": [
+    "“Messy things,” said Marilla, whose aesthetic sense was not noticeably developed.",
+    "“I should think Marilla’s raspberry cordial would prob’ly be much nicer than Mrs. Lynde’s,” said Anne loyally.",
+    "And at the same time Marilla recollected that she had put the bottle of raspberry cordial down in the cellar instead of in the pantry as she had told Anne."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Harmon Andrews",
+    "Mr. Phillips",
+    "Mrs. Barry",
+    "Mrs. Thomas",
+    "Ruby Gillis"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2018,
+   "passages": [
+    "“Ten minutes isn’t very long to say an eternal farewell in,” said Anne tearfully.",
+    "“I don’t think there is much fear of your dying of grief as long as you can talk, Anne,” said Marilla unsympathetically.",
+    "The first month Gilbert came out three marks ahead."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Marilla",
+    "Mr. Phillips",
+    "Mrs. Barry",
+    "Ruby Gillis"
    ]
   },
   {
@@ -350,6 +586,22 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3423,
+   "passages": [
+    "So she went to town and took her husband—Thomas would be useful in looking after the horse—and Marilla Cuthbert with her.",
+    "“Well now, I dunno but what I would,” said Matthew, who never ate russets but knew Anne’s weakness for them.",
+    "“Well now, I guess you’ll manage all right,” said Matthew, looking at Anne’s white little face and the dark shadows under her eyes."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Phillips",
+    "Mrs. Barry",
+    "Mrs. Hammond",
+    "Rachel Lynde",
+    "Ruby Gillis"
    ]
   },
   {
@@ -373,6 +625,21 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4008,
+   "passages": [
+    "“I don’t see what you want to be traipsing about after dark for,” said Marilla shortly.",
+    "Carrie Sloane cried into her grammar all the afternoon and felt that life was not worth living.",
+    "When she left Mrs. Lynde’s she took her way across the crusted fields to Orchard Slope."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Phillips",
+    "Mrs. Barry",
+    "Prissy Andrews"
    ]
   },
   {
@@ -393,6 +660,24 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2230,
+   "passages": [
+    "“I’m so sorry for people who live in lands where there are no Mayflowers,” said Anne.",
+    "At last it struck me that it would be splendid to call it Victoria Island because we found it on the Queen’s birthday.",
+    "Charlie Sloane says that his grandmother saw his grandfather driving home the cows one night after he’d been buried for a year."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Phillips",
+    "Mr. William Bell",
+    "Mrs. Barry",
+    "Mrs. Thomas",
+    "Prissy Andrews",
+    "Ruby Gillis"
    ]
   },
   {
@@ -457,6 +742,24 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3639,
+   "passages": [
+    "“I never thought you were so fond of Mr. Phillips that you’d require two handkerchiefs to dry your tears just because he was going away,” said Marilla.",
+    "“It’s very naughty of you to speak so about Mr. Bell,” said Marilla severely.",
+    "He never said a word to Mrs. Allan, but that perhaps was not to be expected."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Jane Andrews",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Cuthbert",
+    "Mr. Bell",
+    "Mr. Phillips",
+    "Mrs. Barry",
+    "Ruby Gillis"
    ]
   },
   {
@@ -470,6 +773,20 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 1483,
+   "passages": [
+    "“Mrs. Allan told me she meant to have all the members of her Sunday-school class to tea in turn,” said Marilla, regarding the wonderful event very coolly.",
+    "When I got there Mrs. Allan met me at the door.",
+    "Mrs. Lynde came to the manse just before I left, and what do you think, Marilla?"
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Allan",
+    "Mrs. Thomas"
    ]
   },
   {
@@ -499,6 +816,44 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2325,
+   "passages": [
+    "“I knew a girl in Marysville who could walk the ridgepole of a roof.”",
+    "But now she knew as she hurried wildly down the slope that Anne was dearer to her than anything else on earth.",
+    "Diana and Ruby Gillis and Jane Andrews are preparing a dialogue, called ‘A Morning Visit,’ for next Friday."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Jane Andrews",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Barry",
+    "Mrs. Allan",
+    "Mrs. Barry",
+    "Ruby Gillis"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1527,
+   "passages": [
+    "“Mrs. Lynde says it made her blood run cold to see the boys climbing to the very tops of those big trees on Bell’s hill after crows’ nests last Friday,” said Marilla.",
+    "“Promote fiddlesticks!” said Marilla, who honestly thought it was all nonsense.",
+    "That would have been ridiculous, for who ever heard of a fairy queen as fat as Josie?"
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Carrie Sloane",
+    "Diana Barry",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Ruby Gillis"
    ]
   },
   {
@@ -528,6 +883,21 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3448,
+   "passages": [
+    "Anne stood among them, bright eyed and animated as they; but Matthew suddenly became conscious that there was something about her different from her mates.",
+    "When he reached home he hid the rake in the tool house, but the sugar he carried in to Marilla.",
+    "Aunt Josephine sent us out a big box with ever so many things in it—and this is for you."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Mr. Allan",
+    "Ruby Gillis"
    ]
   },
   {
@@ -569,6 +939,25 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2651,
+   "passages": [
+    "Eventually, however, Avonlea school slipped back into its old groove and took up its old interests.",
+    "It’s about two beautiful maidens called Cordelia Montmorency and Geraldine Seymour who lived in the same village and were devotedly attached to each other.",
+    "Diana wrote her Aunt Josephine about our club and her Aunt Josephine wrote back that we were to send her some of our stories."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Charlie Sloane",
+    "Diana Barry",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Mr. Allan",
+    "Mrs. Allan",
+    "Ruby Gillis"
    ]
   },
   {
@@ -582,6 +971,21 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2524,
+   "passages": [
+    "Consequently, when Marilla entered her kitchen and found the fire black out, with no sign of Anne anywhere, she felt justly disappointed and irritated.",
+    "Accordingly, Marilla lifted her candle and looked scrutinizingly at Anne’s hair, flowing in heavy masses down her back.",
+    "People have pretty well forgotten my other mistakes—the liniment cake and setting Diana drunk and flying into a temper with Mrs. Lynde."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Allan",
+    "Rachel Lynde"
    ]
   },
   {
@@ -604,6 +1008,24 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2830,
+   "passages": [
+    "“Your complexion is just as fair as Ruby’s,” said Diana earnestly, “and your hair is ever so much darker than it used to be before you cut it.”",
+    "Ruby, Jane, and Diana, already awaiting it on the lower headland, saw it disappear before their very eyes and had not a doubt but that Anne had gone down with it.",
+    "“No,” she said coldly, “I shall never be friends with you, Gilbert Blythe; and I don’t want to be!”"
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Jane Andrews",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Barry",
+    "Mr. Bell",
+    "Mrs. Allan",
+    "Mrs. Barry",
+    "Ruby Gillis"
    ]
   },
   {
@@ -617,6 +1039,54 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 3202,
+   "passages": [
+    "That was what she said last week when Jane invited me to go with them in their double-seated buggy to the American concert at the White Sands Hotel.",
+    "Miss Barry’s house was furnished with “great magnificence,” as Anne told Marilla afterward.",
+    "Thursday the girls had a drive in the park, and in the evening Miss Barry took them to a concert in the Academy of Music, where a noted prima donna was to sing."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Moody Spurgeon",
+    "Mother",
+    "Mr. Barry",
+    "Mr. Bell",
+    "Mr. Harmon Andrews",
+    "Mrs. Allan",
+    "Ruby Gillis"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 4290,
+   "passages": [
+    "It was nearly dark, for the full November twilight had fallen around Green Gables, and the only light in the kitchen came from the dancing red flames in the stove.",
+    "But Miss Stacy said it was a very silly, unwholesome book, and she asked me not to read any more of it or any like it.",
+    "Moody Spurgeon had never been so carried away by his feelings before, and he blushed uncomfortably every time he thought about it for a week."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Charlie Sloane",
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Moody Spurgeon",
+    "Mr. Allan",
+    "Mr. Barry",
+    "Mrs. Allan",
+    "Rachel Lynde",
+    "Ruby Gillis"
    ]
   },
   {
@@ -630,6 +1100,50 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2263,
+   "passages": [
+    "As a result, Anne had the golden summer of her life as far as freedom and frolic went.",
+    "Miss Stacy came back to Avonlea school and found all her pupils eager for work once more.",
+    "There would be other springs, but if she did not succeed in passing the Entrance, Anne felt convinced that she would never recover sufficiently to enjoy them."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Moody Spurgeon",
+    "Mr. Allan",
+    "Mrs. Allan",
+    "Ruby Gillis"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 2686,
+   "passages": [
+    "“You oughtn’t to feel half as badly as I do,” said Anne, hunting vainly for a dry spot on her handkerchief.",
+    "The first person we saw was Moody Spurgeon sitting on the steps and muttering away to himself.",
+    "That, Anne felt, was something it would be foolish to hope for even in the wildest dreams."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Moody Spurgeon",
+    "Mr. Phillips",
+    "Mrs. Allan",
+    "Prissy Andrews",
+    "Rachel Lynde",
+    "Ruby Gillis"
    ]
   },
   {
@@ -650,6 +1164,22 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3308,
+   "passages": [
+    "As Anne would have said at one time, it was “an epoch in her life,” and she was deliciously athrill with the excitement of it.",
+    "Billy Andrews insisted that Anne should ride on the front seat with him, so she unwillingly climbed up.",
+    "Smiling, blushing, limpid eyed, Anne tripped back and gave a quaint, funny little selection that captivated her audience still further."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mrs. Allan"
    ]
   },
   {
@@ -663,6 +1193,25 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2484,
+   "passages": [
+    "Anne’s outfit was ample and pretty, for Matthew saw to that, and Marilla for once made no objections whatever to anything he purchased or suggested.",
+    "It was lonesomer still when Anne found herself alone in her hall bedroom that night at twilight.",
+    "It will restore my self-respect, for I was shedding tears freely before Ruby came along."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Moody Spurgeon",
+    "Mrs. Allan",
+    "Mrs. Spencer",
+    "Ruby Gillis"
    ]
   },
   {
@@ -683,6 +1232,22 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 1617,
+   "passages": [
+    "As long as the open weather lasted the Avonlea students went out to Carmody on the new branch railway every Friday night.",
+    "After the Christmas holidays the Avonlea students gave up going home on Fridays and settled down to hard work.",
+    "But in Charlottetown harassed Queen’s students thought and talked only of examinations."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Green Gables",
+    "Jane Andrews",
+    "Josie Pye",
+    "Miss Barry",
+    "Ruby Gillis"
    ]
   },
   {
@@ -710,6 +1275,51 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1915,
+   "passages": [
+    "O N the morning when the final results of all the examinations were to be posted on the bulletin board at Queen’s, Anne and Jane walked down the street together.",
+    "She had not been home since April and she felt that she could not wait another day.",
+    "Matthew walked slowly with bent head; Anne, tall and erect, suited her springing step to his."
+   ],
+   "mentions": [
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Green Gables",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Miss Barry",
+    "Moody Spurgeon",
+    "Mrs. Allan",
+    "Ruby Gillis"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 2309,
+   "passages": [
+    "They found Anne and Marilla distractedly trying to restore Matthew to consciousness.",
+    "But she went away kindly, leaving Anne alone to keep her first vigil with sorrow.",
+    "“She will be lonelier still, I fear, when you go away again to college,” said Mrs. Allan."
+   ],
+   "mentions": [
+    "Charlie Sloane",
+    "Diana Barry",
+    "Doctor Spencer",
+    "Gilbert Blythe",
+    "Green Gables",
+    "Jane Andrews",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Moody Spurgeon",
+    "Mrs. Allan",
+    "Mrs. Barry",
+    "Ruby Gillis"
    ]
   },
   {
@@ -737,6 +1347,24 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 2898,
+   "passages": [
+    "Anne had gone over to Orchard Slope with Diana and came back to find Marilla in the kitchen, sitting by the table with her head leaning on her hand.",
+    "When I left Queen’s my future seemed to stretch out before me like a straight road.",
+    "Anne went to the little Avonlea graveyard the next evening to put fresh flowers on Matthew’s grave and water the Scotch rosebush."
+   ],
+   "mentions": [
+    "Anne Shirley",
+    "Diana Barry",
+    "Gilbert Blythe",
+    "Green Gables",
+    "Josie Pye",
+    "Marilla",
+    "Matthew Cuthbert",
+    "Mr. Barry",
+    "Mrs. Allan",
+    "Rachel Lynde"
    ]
   }
  ]

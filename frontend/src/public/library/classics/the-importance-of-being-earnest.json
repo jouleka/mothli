@@ -1,7 +1,7 @@
 {
  "slug": "the-importance-of-being-earnest",
  "rank": 39,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 844,
  "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
  "author": "Oscar Wilde",
@@ -87,6 +87,12 @@
      "from": 1,
      "from_label": "Act I"
     }
+   ],
+   "words": 7372,
+   "passages": [
+    "Bring me that cigarette case Mr. Worthing left in the smoking-room the last time he dined here.",
+    "If I marry a charming girl like Gwendolen, and she is the only girl I ever saw in my life that I would marry, I certainly won’t want to know Bunbury.",
+    "Mr. Worthing, I confess I feel somewhat bewildered by what you have just told me."
    ]
   },
   {
@@ -129,6 +135,38 @@
      "from": 2,
      "from_label": "Act II"
     }
+   ],
+   "words": 8690,
+   "passages": [
+    "No, dear Miss Prism, I know that, but I felt instinctively that you had a headache.",
+    "Yes, he has told me all about poor Mr. Bunbury, and his terrible state of health.",
+    "Of course you are quite, quite sure that it is not Mr. Ernest Worthing who is your guardian?"
+   ],
+   "mentions": [
+    "Algernon",
+    "Gwendolen",
+    "Jack"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act III",
+   "people": [],
+   "words": 4643,
+   "passages": [
+    "The doctors found out that Bunbury could not live, that is what I mean—so Bunbury died.",
+    "Pretty child! your dress is sadly simple, and your hair seems almost as Nature might have left it.",
+    "At the time when Miss Prism left me in the hand-bag, had I been christened already?"
+   ],
+   "mentions": [
+    "Algernon",
+    "Cecily",
+    "Chasuble",
+    "Gwendolen",
+    "Jack",
+    "Lady Bracknell",
+    "Merriman",
+    "Miss Prism"
    ]
   }
  ]

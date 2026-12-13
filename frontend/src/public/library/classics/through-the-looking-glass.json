@@ -1,7 +1,7 @@
 {
  "slug": "through-the-looking-glass",
  "rank": 121,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 12,
  "title": "Through the Looking-Glass",
  "author": "Lewis Carroll",
@@ -13,7 +13,7 @@
  ],
  "minutes": 131,
  "short": "Through the Looking-Glass",
- "chapters": 13,
+ "chapters": 12,
  "cover": true,
  "authors": [
   {
@@ -42,195 +42,252 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 2",
-   "people": [
-    {
-     "name": "Queen Alice",
-     "also": [],
-     "line": "Queen Alice",
-     "from": 2,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
+   "chapter": 1,
    "label": "Chapter I",
    "people": [
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "“Oh, you wicked little thing!” cried Alice, catching up the kitten, and giving it a little kiss to make it understand that it was in disgrace.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
     {
      "name": "Lily",
      "also": [],
      "line": "Alice was very anxious to be of use, and, as the poor little Lily was nearly screaming herself into a fit, she hastily picked up the Queen and set her on the table by the side of her noisy little daughter.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3215,
+   "passages": [
+    "Now you can’t deny it, Kitty: I heard you!",
+    "Well, it was a nice check, Kitty, and really I might have won, if it hadn’t been for that nasty Knight, that came wiggling down among my pieces.",
+    "As soon as she had recovered her breath a little, she called out to the White King, who was sitting sulkily among the ashes, “Mind the volcano!”"
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Red",
      "also": [],
      "line": "And Alice got the Red Queen off the table, and set it up before the kitten as a model for it to imitate: however, the thing didn’t succeed, principally, Alice said, because the kitten wouldn’t fold its arms properly.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Tiger-lily",
      "also": [],
      "line": "At length, as the Tiger-lily only went on waving about, she spoke again, in a timid voice—almost in a whisper.",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Rose",
      "also": [],
      "line": "“It isn’t manners for us to begin, you know,” said the Rose, “and I really was wondering when you’d speak!",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2814,
+   "passages": [
+    "“It’s no use talking about it,” Alice said, looking up at the house and pretending it was arguing with her.",
+    "“It’s my opinion that you never think at all,” the Rose said in a rather severe tone.",
+    "For some minutes Alice stood without speaking, looking out in all directions over the country—and a most curious country it was."
+   ],
+   "mentions": [
+    "Alice",
+    "Lily"
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Gnat",
      "also": [],
      "line": "…seemed to melt away as she touched it, and she found herself sitting quietly under a tree—while the Gnat (for that was the insect she had been talking to) was balancing itself on a twig just over her head, and fanning her with its wings.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Fawn",
      "also": [],
      "line": "Just then a Fawn came wandering by: it looked at Alice with its large gentle eyes, but didn’t seem at all frightened.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Guard",
      "also": [],
      "line": "Show your ticket, child!” the Guard went on, looking angrily at Alice.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2878,
+   "passages": [
+    "“It’s something very like learning geography,” thought Alice, as she stood on tiptoe in hopes of being able to see a little further.",
+    "“What, then you don’t—” the little voice began, when it was drowned by a shrill scream from the engine, and everybody jumped up in alarm, Alice among the rest.",
+    "But the Gnat only sighed deeply, while two large tears came rolling down its cheeks."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Tweedledum",
      "also": [],
-     "line": "Tweedledum And Tweedledee",
+     "line": "Well, that square belongs to Tweedledum and Tweedledee—the Fifth is mostly water—the Sixth belongs to Humpty Dumpty—But you make no remark?”",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Tweedledee",
      "also": [],
      "line": "Well, that square belongs to Tweedledum and Tweedledee—the Fifth is mostly water—the Sixth belongs to Humpty Dumpty—But you make no remark?”",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Walrus",
      "also": [],
-     "line": "“‘ The Walrus and the Carpenter ’ is the longest,” Tweedledum replied, giving his brother an affectionate hug.",
-     "from": 6,
+     "line": "“‘The Walrus and the Carpenter’ is the longest,” Tweedledum replied, giving his brother an affectionate hug.",
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Carpenter",
      "also": [],
-     "line": "“‘ The Walrus and the Carpenter ’ is the longest,” Tweedledum replied, giving his brother an affectionate hug.",
-     "from": 6,
+     "line": "“‘The Walrus and the Carpenter’ is the longest,” Tweedledum replied, giving his brother an affectionate hug.",
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Oysters",
      "also": [],
      "line": "Four other Oysters followed them, And yet another four; And thick and fast they came at last, And more, and more, and more— All hopping through the frothy waves, And scrambling to the shore.",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2859,
+   "passages": [
+    "“I know what you’re thinking about,” said Tweedledum: “but it isn’t so, nohow.”",
+    "The Carpenter said nothing but ‘Cut us another slice: I wish you were not quite so deaf— I’ve had to ask you twice!",
+    "“I knew it was!” cried Tweedledum, beginning to stamp about wildly and tear his hair."
+   ],
+   "mentions": [
+    "Alice",
+    "Red"
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Sheep",
      "also": [],
      "line": "…of it: she was in a little dark shop, leaning with her elbows on the counter, and opposite to her was an old Sheep, sitting in an arm-chair knitting, and every now and then leaving off to look at her through a great pair of spectacles.",
-     "from": 7,
+     "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3107,
+   "passages": [
+    "“I’m very glad I happened to be in the way,” Alice said, as she helped her to put on her shawl again.",
+    "As she said the words the brooch flew open, and the Queen clutched wildly at it, and tried to clasp it again.",
+    "“You may look in front of you, and on both sides, if you like,” said the Sheep: “but you can’t look all round you—unless you’ve got eyes at the back of your head.”"
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Humpty Dumpty",
      "also": [],
-     "line": "Humpty Dumpty",
+     "line": "Well, that square belongs to Tweedledum and Tweedledee—the Fifth is mostly water—the Sixth belongs to Humpty Dumpty—But you make no remark?”",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
+   ],
+   "words": 2940,
+   "passages": [
+    "“It’s very provoking,” Humpty Dumpty said after a long silence, looking away from Alice as he spoke, “to be called an egg—Very!”",
+    "“I know it’s very ignorant of me,” Alice said, in so humble a tone that Humpty Dumpty relented.",
+    "“They are that,” said Humpty Dumpty: “also they make their nests under sun-dials—also they live on cheese.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Tweedledee"
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Unicorn",
      "also": [],
-     "line": "The Lion and the Unicorn",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "line": "Alice had no more breath for talking, so they trotted on in silence, till they came in sight of a great crowd, in the middle of which the Lion and Unicorn were fighting.",
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Lion",
      "also": [],
-     "line": "The Lion and the Unicorn",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "line": "Alice had no more breath for talking, so they trotted on in silence, till they came in sight of a great crowd, in the middle of which the Lion and Unicorn were fighting.",
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Messenger",
      "also": [],
      "line": "At this moment the Messenger arrived: he was far too much out of breath to say a word, and could only wave his hands about, and make the most fearful faces at the poor King.",
-     "from": 9,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Haigha",
      "also": [],
      "line": "His name is Haigha.",
-     "from": 9,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Hatta",
      "also": [],
      "line": "They placed themselves close to where Hatta, the other messenger, was standing watching the fight, with a cup of tea in one hand and a piece of bread-and-butter in the other.",
-     "from": 9,
+     "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2588,
+   "passages": [
+    "“I’ve sent them all!” the King cried in a tone of delight, on seeing Alice.",
+    "“It’s waiting for ’em now,” said Hatta: “this is a bit of it as I’m eating.”",
+    "“Come, fetch out the plum-cake, old man!” the Unicorn went on, turning from her to the King."
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
@@ -239,36 +296,100 @@
       "White"
      ],
      "line": "“It is the voice of my child!” the White Queen cried out as she rushed past the King, so violently that she knocked him over among the cinders.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4001,
+   "passages": [
+    "There was no one to be seen, and her first thought was that she must have been dreaming about the Lion and the Unicorn and those queer Anglo-Saxon Messengers.",
+    "The Knight looked very much surprised, and a little offended at the remark.",
+    "“Well, not the next course,” the Knight said in a slow thoughtful tone: “no, certainly not the next course.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Lion",
+    "Red",
+    "Unicorn"
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Queens",
      "also": [],
      "line": "She came flying out of the wood over yonder—How fast those Queens can run!”",
-     "from": 9,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Frog",
      "also": [],
      "line": "Alice knocked and rang in vain for a long time, but at last, a very old Frog, who was sitting under a tree, got up and hobbled slowly towards her: he was dressed in bright yellow, and had enormous boots on.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Nobody",
      "also": [],
      "line": "Alice said “Nobody can guess that.”",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4045,
+   "passages": [
+    "The two Queens looked at each other, and the Red Queen remarked, with a little shudder, “She says she only said ‘if’—”",
+    "But the Red Queen drew herself up rather stiffly, and said “Queens never make bargains.”",
+    "And the waiters set a leg of mutton before Alice, who looked at it rather anxiously, as she had never had to carve a joint before."
+   ],
+   "mentions": [
+    "Alice",
+    "Humpty Dumpty",
+    "Red",
+    "White Knight"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 55,
+   "passages": [
+    "She took her off the table as she spoke, and shook her backwards and forwards with all her might."
+   ],
+   "mentions": [
+    "Alice",
+    "Red"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 8,
+   "passages": [
+    "—and it really was a kitten, after all."
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 689,
+   "passages": [
+    "“Your majesty shouldn’t purr so loud,” Alice said, rubbing her eyes, and addressing the kitten, respectfully, yet with some severity.",
+    "All the time you’re eating your breakfast, I’ll repeat ‘The Walrus and the Carpenter’ to you; and then you can make believe it’s oysters, dear!"
+   ],
+   "mentions": [
+    "Alice",
+    "Carpenter",
+    "Humpty Dumpty",
+    "Red",
+    "Walrus",
+    "White Knight"
    ]
   }
  ]

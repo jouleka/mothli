@@ -1,7 +1,7 @@
 {
  "slug": "the-golden-bough",
  "rank": 253,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 3623,
  "title": "The Golden Bough: A Study of Magic and Religion",
  "author": "James George Frazer",
@@ -92,6 +92,26 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4486,
+   "passages": [
+    "On the northern shore of the lake, right under the precipitous cliffs on which the modern village of Nemi is perched, stood the sacred grove and sanctuary of Diana Nemorensis, or Diana of the Wood.",
+    "So while Hippolytus drove in a chariot by the shore of the Saronic Gulf, the sea-god sent a fierce bull forth from the waves.",
+    "WE can now perhaps understand why the ancients identified Hippolytus, the consort of Artemis, with Virbius, who, according to Servius, stood to Diana as Adonis to Venus, or Attis to the Mother of the Gods."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1047,
+   "passages": [
+    "In republican Athens the second annual magistrate of the state was called the King, and his wife the Queen; the functions of both were religious.",
+    "For in Sparta all state sacrifices were offered by the kings as descendants of the god.",
+    "When we have said that the ancient kings were commonly priests also, we are far from having exhausted the religious aspect of their office."
+   ],
+   "mentions": [
+    "Diana"
    ]
   },
   {
@@ -189,6 +209,12 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 21722,
+   "passages": [
+    "The former principle may be called the Law of Similarity, the latter the Law of Contact or Contagion.",
+    "Similarly, in ancient Mexico a festival was held in honour of the goddess of maize, or “the long-haired mother,” as she was called.",
+    "For example, in Germany it is said to be an almost universal maxim among the people that when you have had a tooth taken out you should insert it in a mouse’s hole."
    ]
   },
   {
@@ -202,6 +228,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6594,
+   "passages": [
+    "In other words, no man is religious who does not govern his conduct in some measure by the fear or love of God.",
+    "Instances of this fusion or confusion of magic with religion have already met us in the practices of Melanesians and of other peoples.",
+    "This universal faith, this truly Catholic creed, is a belief in the efficacy of magic."
    ]
   },
   {
@@ -236,6 +268,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 13278,
+   "passages": [
+    "When the rains do not come in due season the people of Central Angoniland repair to what is called the rain-temple.",
+    "Thus disguised she is called the Dodola, and goes through the village with a troop of girls.",
+    "The Spartans performed the sacrifice on the top of Mount Taygetus, the beautiful range behind which they saw the great luminary set every night."
+   ],
+   "mentions": [
+    "Central Australia",
+    "Greeks"
    ]
   },
   {
@@ -298,6 +340,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4411,
+   "passages": [
+    "The chiefs of the Wataturu, another people of East Africa, are said to be nothing but sorcerers destitute of any direct political influence.",
+    "The chief is also a medicine-man and a smith to boot; for the Fans esteem the smith’s craft sacred, and none but chiefs may meddle with it.",
+    "It is said that in the course of his reign Charles the Second touched near a hundred thousand persons for scrofula."
+   ],
+   "mentions": [
+    "Central Australia",
+    "Malay"
    ]
   },
   {
@@ -339,6 +391,15 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 8500,
+   "passages": [
+    "In India, for example, one human god started in life as a cotton-bleacher and another as the son of a carpenter.",
+    "Again, of the South Sea Islands in general we are told that each island had a man who represented or personified the divinity.",
+    "There is said to have been a sect in Orissa some years ago who worshipped the late Queen Victoria in her lifetime as their chief divinity."
+   ],
+   "mentions": [
+    "Brahman"
    ]
   },
   {
@@ -359,6 +420,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "If his predecessors had been kings in the ordinary sense, he would surely have been found residing, like the fallen kings of Rome and Athens, in the city of which the sceptre had passed from him.",
+    "Their fame is spread all over the south of the great Indo-Chinese peninsula; but only a faint echo of it has reached the West.",
+    "It is kept swathed in cotton and silk; and amongst the annual presents sent by the King of Cambodia were rich stuffs to wrap the sacred sword."
+   ],
+   "mentions": [
+    "European"
    ]
   },
   {
@@ -386,6 +456,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6335,
+   "passages": [
+    "In the forest of Arden it was said that down to modern times a squirrel might leap from tree to tree for nearly the whole length of Warwickshire.",
+    "It is said that in the Upper Palatinate also old woodmen still secretly ask a fine, sound tree to forgive them before they cut it down.",
+    "Again, in Northern India the coco-nut is esteemed one of the most sacred fruits, and is called Sriphala, or the fruit of Sri, the goddess of prosperity."
+   ],
+   "mentions": [
+    "Central Australia",
+    "European"
    ]
   },
   {
@@ -420,6 +500,15 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 8605,
+   "passages": [
+    "The tree stood on the village green the whole year through, until a fresh tree was brought in next May Day.",
+    "Again, we saw that in Russia at Whitsuntide a birch-tree is dressed in woman’s clothes and set up in the house.",
+    "If she married before next May Day, her authority was at an end, but her successor was not elected till that day came round."
+   ],
+   "mentions": [
+    "European"
    ]
   },
   {
@@ -433,6 +522,15 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2401,
+   "passages": [
+    "The object of the festival, we are told, is to procure rain, plenty of food and drink, abundance of cattle and children and riches from Grandfather Sun.",
+    "In some parts of Germany at harvest the men and women, who have reaped the corn, roll together on the field.",
+    "To this day some of the Indian tribes of Central America practise continence for the purpose of thereby promoting the growth of the crops."
+   ],
+   "mentions": [
+    "Germans"
    ]
   },
   {
@@ -495,6 +593,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3840,
+   "passages": [
+    "At Thebes in Egypt a woman slept in the temple of Ammon as the consort of the god, and, like the human wife of Bel at Babylon, she was said to have no commerce with a man.",
+    "Every few years the people of Plataea, in Boeotia, held a festival called the Little Daedala, at which they felled an oak-tree in an ancient oak forest.",
+    "The famous Arab traveller Ibn Batutah has described the custom and the manner in which it came to an end."
+   ],
+   "mentions": [
+    "Diana",
+    "Greeks",
+    "Servius",
+    "Virbius"
    ]
   },
   {
@@ -524,6 +634,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3022,
+   "passages": [
+    "Such a spring is said to have gushed from the foot of the great oak at Dodona, and from its murmurous flow the priestess drew oracles.",
+    "Latinus, the legendary ancestor of the dynasty, was said to have been changed into Latian Jupiter after vanishing from the world in the mysterious fashion characteristic of the old Latin kings.",
+    "Theophrastus has left us a description of the woods of Latium as they were in the fourth century before Christ."
+   ],
+   "mentions": [
+    "Artemis",
+    "Diana",
+    "Egeria",
+    "Egypt",
+    "Greeks",
+    "Hera",
+    "Plutarch"
    ]
   },
   {
@@ -551,6 +676,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3916,
+   "passages": [
+    "All these conclusions, which we have reached mainly by a consideration of the Roman evidence, may with great probability be applied to the other Latin communities.",
+    "Many Greek traditions relate how a prince left his native land, and going to a far country married the king’s daughter and succeeded to the kingdom.",
+    "Again, Tullus Hostilius, the successor of Numa, was commonly said to have been killed by lightning, but many held that he was murdered at the instigation of Ancus Marcius, who reigned after him."
+   ],
+   "mentions": [
+    "Diana",
+    "Egeria",
+    "Latian Jupiter",
+    "Plutarch",
+    "Servius"
    ]
   },
   {
@@ -564,6 +702,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1475,
+   "passages": [
+    "Further, spots which had been struck by lightning were regularly fenced in by the Greeks and consecrated to Zeus the Descender, that is, to the god who came down in the flash from heaven.",
+    "They personified him, apparently, just as the Italian kings personified Jupiter.",
+    "It is said that at Novgorod there used to stand an image of Perun in the likeness of a man with a thunder-stone in his hand."
+   ],
+   "mentions": [
+    "Germans",
+    "Greeks",
+    "Hera",
+    "Latian Jupiter"
    ]
   },
   {
@@ -591,6 +741,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3552,
+   "passages": [
+    "If the priest of Nemi posed not merely as a king, but as a god of the grove, we have still to ask, What deity in particular did he personate?",
+    "In the second place, the nymph Egeria at Nemi appears to have been merely a form of Diana, and Egeria is definitely said to have been a Dryad, a nymph of the oak.",
+    "Thus he not only served but embodied the great Aryan god of the oak; and as an oak-god he would mate with the oak-goddess, whether she went by the name of Egeria or Diana."
+   ],
+   "mentions": [
+    "Cambodia",
+    "Diana",
+    "Egeria",
+    "Juno",
+    "Latian Jupiter",
+    "Ovid",
+    "Virbius",
+    "Zeus"
    ]
   },
   {
@@ -632,6 +798,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 6030,
+   "passages": [
+    "Similar priestly or rather divine kings are found, at a lower level of barbarism, on the west coast of Africa.",
+    "Naked savage as he is, he yet exercises far more influence in the island than the Spanish governor at Santa Isabel.",
+    "In some parts of West Africa, when the king dies, a family council is secretly held to determine his successor."
+   ],
+   "mentions": [
+    "Cambodia",
+    "Egypt",
+    "European",
+    "Latian Jupiter",
+    "Slave Coast"
    ]
   },
   {
@@ -687,6 +866,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 9385,
+   "passages": [
+    "The Hurons thought that the soul had a head and body, arms and legs; in short, that it was a complete little model of the man himself.",
+    "Some of the Congo tribes believe that when a man is ill, his soul has left his body and is wandering at large.",
+    "After Sankara had destroyed the Buddhists in India, it is said that he journeyed to Nepaul, where he had some difference of opinion with the Grand Lama."
+   ],
+   "mentions": [
+    "Brahman",
+    "European",
+    "Grand Lama",
+    "Greeks",
+    "Malay"
    ]
   },
   {
@@ -714,6 +906,17 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4731,
+   "passages": [
+    "The Afghan Boundary Mission, in passing by villages in Afghanistan, was often met with fire and incense.",
+    "The rules observed by the neighbouring king of Cacongo were similar; it was thought that the king would die if any of his subjects were to see him drink.",
+    "The same custom of veiling the face as a mark of sovereignty is said to be observed in other parts of Central Africa."
+   ],
+   "mentions": [
+    "Dahomey",
+    "European",
+    "Slave Coast"
    ]
   },
   {
@@ -727,6 +930,19 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 12253,
+   "passages": [
+    "For instance, it once happened that a New Zealand chief of high rank and great sanctity had left the remains of his dinner by the wayside.",
+    "They became, in the irreverent language of Europeans who knew them in the old fighting days, “tabooed an inch thick”; and as for the leader of the expedition, he was quite unapproachable.",
+    "In the island of Mabuiag continence was imposed on the people both before they went to hunt the dugong and while the turtles were pairing."
+   ],
+   "mentions": [
+    "European",
+    "Greeks",
+    "Mikado",
+    "Nias",
+    "Orestes"
    ]
   },
   {
@@ -775,6 +991,24 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 12148,
+   "passages": [
+    "The same fear explains the curious duties discharged by a class of men called ramanga or “blue blood” among the Betsileo of Madagascar.",
+    "In Tahiti any one who stood over the king or queen, or passed his hand over their heads, might be put to death.",
+    "In the island of Salsette near Bombay, when a woman is in hard labour, all locks of doors or drawers are opened with a key to facilitate her delivery."
+   ],
+   "mentions": [
+    "Brahman",
+    "Buddha",
+    "Cambodia",
+    "Dr. Howitt",
+    "European",
+    "Gabriel",
+    "Germans",
+    "Jews",
+    "Latian Jupiter",
+    "Slave Coast"
    ]
   },
   {
@@ -809,6 +1043,31 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 10355,
+   "passages": [
+    "When an Ojebway is asked his name, he will look at some bystander and ask him to answer.",
+    "In Sunda it is thought that a particular crop would be spoilt if a man were to mention the names of his father and mother.",
+    "For example, the king is often called a lion; hence at the death of a king named Lion a new name for lions in general has to be coined."
+   ],
+   "mentions": [
+    "Brahman",
+    "Central Australia",
+    "Dahomey",
+    "Egypt",
+    "Malay",
+    "Nias"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1122,
+   "passages": [
+    "We have seen that in savage or barbarous society there are often found men to whom the superstition of their fellows ascribes a controlling influence over the general course of nature.",
+    "For his worshippers have far too great a stake in his life to allow him to play fast and loose with it.",
+    "Our gratitude is due to the nameless and forgotten toilers, whose patient thought and active exertions have largely made us what we are."
    ]
   },
   {
@@ -887,6 +1146,19 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 11124,
+   "passages": [
+    "Heitsi-eibib, a god or divine hero of the Hottentots, died several times and came to life again.",
+    "The same custom of king-killing is said to prevail at Quonde and Wukari as well as at Gatri.",
+    "The deputy bore the name of Odin, and reigned for nearly ten years, when he was driven from the throne, while the real Odin came to his own again."
+   ],
+   "mentions": [
+    "Cambodia",
+    "Dahomey",
+    "Egypt",
+    "Latian Jupiter",
+    "Zeus"
    ]
   },
   {
@@ -900,6 +1172,17 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3300,
+   "passages": [
+    "In his stead there reigned a temporary king called Sdach Méac, that is, King February.",
+    "With a wand of office in his hand and attended by men disguised as scribes, executioners, and so forth, he proceeds to the Governor’s house.",
+    "In Bilaspur it seems to be the custom, after the death of a Rajah, for a Brahman to eat rice out of the dead Rajah’s hand, and then to occupy the throne for a year."
+   ],
+   "mentions": [
+    "Brahman",
+    "Cambodia",
+    "Egypt"
    ]
   },
   {
@@ -957,6 +1240,19 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2170,
+   "passages": [
+    "When Xerxes was marching through Thessaly at the head of his mighty host to attack the Spartans at Thermopylae, he came to the town of Alus.",
+    "Here he was shown the sanctuary of Laphystian Zeus, about which his guides told him a strange tale.",
+    "The golden fleece itself he gave to his wife’s father, who nailed it to an oak tree, guarded by a sleepless dragon in a sacred grove of Ares."
+   ],
+   "mentions": [
+    "Cambodia",
+    "Greeks",
+    "Jews",
+    "Plutarch",
+    "Zeus"
    ]
   },
   {
@@ -972,6 +1268,16 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1414,
+   "passages": [
+    "In some parts of East Africa the proportion of infants massacred at birth is said to be the same.",
+    "Some time ago a small tribe named Uwet came down from the hill country, and settled on the left branch of the Calabar River in West Africa.",
+    "When the king dies his head is cut off and sent to his nominal suzerain, the Alafin of Oyo, the paramount king of Yoruba land; but his heart is eaten by his successor."
+   ],
+   "mentions": [
+    "European",
+    "Nias"
    ]
   },
   {
@@ -1034,6 +1340,18 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 15881,
+   "passages": [
+    "At Niederpöring, in Lower Bavaria, the Whitsuntide representative of the tree-spirit—the Pfingstl as he was called—was clad from top to toe in leaves and flowers.",
+    "At Vrigne-aux-Bois one of these harmless buffoons, named Thierry, was accidentally killed by a wad that had been left in a musket of the firing-party.",
+    "Boys and girls met on the afternoon of the first Sunday after Easter, and together fashioned a puppet of straw to represent Death."
+   ],
+   "mentions": [
+    "Central Australia",
+    "European",
+    "Orestes",
+    "Virbius"
    ]
   },
   {
@@ -1054,6 +1372,34 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1941,
+   "passages": [
+    "Accordingly they performed ceremonies and recited spells to make the rain to fall, the sun to shine, animals to multiply, and the fruits of the earth to grow.",
+    "Nowhere, apparently, have these rites been more widely and solemnly celebrated than in the lands which border the Eastern Mediterranean.",
+    "In his infancy the goddess hid him in a chest, which she gave in charge to Persephone, queen of the nether world."
+   ],
+   "mentions": [
+    "Aphrodite",
+    "Egypt",
+    "Greeks",
+    "Zeus"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 970,
+   "passages": [
+    "One of these was Byblus on the coast of Syria, the other was Paphos in Cyprus.",
+    "His legendary namesake Cinyras is said to have founded a sanctuary of Aphrodite, that is, of Astarte, at a place on Mount Lebanon, distant a day’s journey from the capital.",
+    "It was here that, according to the legend, Adonis met Aphrodite for the first or the last time, and here his mangled body was buried."
+   ],
+   "mentions": [
+    "Aphrodite",
+    "Greeks",
+    "Romans"
    ]
   },
   {
@@ -1109,6 +1455,18 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3306,
+   "passages": [
+    "Naturally the Semitic colonists brought their gods with them from the mother-land.",
+    "A Greek inscription found at Tralles in Lydia proves that the practice of religious prostitution survived in that country as late as the second century of our era.",
+    "Similarly, perhaps, among the Semites any man who sent his daughter to swell the royal harem may have been allowed to call himself “the father of the god.”"
+   ],
+   "mentions": [
+    "Aphrodite",
+    "Artemis",
+    "Egypt",
+    "Greeks"
    ]
   },
   {
@@ -1136,6 +1494,39 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3081,
+   "passages": [
+    "The circumstance cast a gloom over the sailing of the most splendid armament that Athens ever sent to sea.",
+    "This concentration, so to say, of the nature of Adonis upon the cereal crops is characteristic of the stage of culture reached by his worshippers in historical times.",
+    "The infinite charm of nature in the Lebanon, he thought, lends itself to religious emotions of this sensuous, visionary sort, hovering vaguely between pain and pleasure, between slumber and tears."
+   ],
+   "mentions": [
+    "Adonis",
+    "Aphrodite",
+    "Astarte",
+    "European",
+    "Lebanon",
+    "Tammuz"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 3462,
+   "passages": [
+    "At the spring ploughing in Prussia, when the ploughmen and sowers returned in the evening from their work in the fields, the farmer’s wife and the servants used to splash water over them.",
+    "At the end of May the girl makes a pot of the bark of the cork-tree, fills it with earth, and sows a handful of wheat and barley in it.",
+    "Though he does not expressly say so, Jerome seems to have thought that the grove of Adonis had been planted by the heathen after the birth of Christ for the purpose of defiling the sacred spot."
+   ],
+   "mentions": [
+    "Adonis",
+    "Astarte",
+    "Death",
+    "European",
+    "Lebanon",
+    "Tammuz"
    ]
   },
   {
@@ -1149,6 +1540,33 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2776,
+   "passages": [
+    "The story of his death by the boar may have been told to explain why his worshippers, especially the people of Pessinus, abstained from eating swine.",
+    "On the twenty-second day of March, a pine-tree was cut in the woods and brought into the sanctuary of Cybele, where it was treated as a great divinity.",
+    "At Rome, and probably elsewhere, the celebration took the form of a carnival."
+   ],
+   "mentions": [
+    "Adonis",
+    "Artemis",
+    "Astarte",
+    "Romans",
+    "Tammuz"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 706,
+   "passages": [
+    "Why the Phrygians should have worshipped the pine above other trees we can only guess.",
+    "Like tree-spirits in general, Attis was apparently thought to wield power over the fruits of the earth or even to be identical with the corn."
+   ],
+   "mentions": [
+    "Attis",
+    "Demeter"
    ]
   },
   {
@@ -1162,6 +1580,20 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1394,
+   "passages": [
+    "He was said to be a Phrygian satyr or Silenus, according to others a shepherd or herdsman, who played sweetly on the flute.",
+    "Hence Odin was called the Lord of the Gallows or the God of the Hanged, and he is represented sitting under a gallows tree.",
+    "Similarly, at Melite in Phthia, a story was told of a girl named Aspalis who hanged herself, but who appears to have been merely a form of Artemis."
+   ],
+   "mentions": [
+    "Adonis",
+    "Apollo",
+    "Artemis",
+    "Attis",
+    "Greeks",
+    "Lebanon"
    ]
   },
   {
@@ -1182,6 +1614,22 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 3286,
+   "passages": [
+    "In Greece, on the other hand, the bloody orgies of the Asiatic goddess and her consort appear to have found little favour.",
+    "The Egyptians even represented the new-born sun by the image of an infant which on his birthday, the winter solstice, they brought forth and exhibited to his worshippers.",
+    "But the resurrection of Attis, who combined in himself the characters of the divine Father and the divine Son, was officially celebrated at Rome on the same day."
+   ],
+   "mentions": [
+    "Adonis",
+    "Astarte",
+    "Attis",
+    "Diana",
+    "Egypt",
+    "European",
+    "Greeks",
+    "Romans"
    ]
   },
   {
@@ -1244,6 +1692,20 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3346,
+   "passages": [
+    "Some say that a certain Pamyles heard a voice from the temple at Thebes bidding him announce with a shout that a great king, the beneficent Osiris, was born.",
+    "The god hearkened to her and staid his bark in the sky, and sent down Thoth to teach her the spell by which she might restore her son to life.",
+    "Such is the myth or legend of Osiris, as told by Greek writers and eked out by more or less fragmentary notices or allusions in native Egyptian literature."
+   ],
+   "mentions": [
+    "Adonis",
+    "Attis",
+    "Egypt",
+    "Greeks",
+    "Plutarch",
+    "White Nile"
    ]
   },
   {
@@ -1271,6 +1733,24 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 5202,
+   "passages": [
+    "For about a month the flood remains nearly stationary, then sinks more and more rapidly, till by December or January the river has returned to its ordinary bed.",
+    "The invocation seems to have taken the form of a melancholy chant, to which the Greeks gave the name of Maneros.",
+    "Into this casket they poured fresh water, and thereupon the spectators raised a shout that Osiris was found."
+   ],
+   "mentions": [
+    "Anubis",
+    "Astarte",
+    "Demeter",
+    "Egypt",
+    "Greeks",
+    "Horus",
+    "Isis",
+    "Osiris",
+    "Plutarch",
+    "White Nile"
    ]
   },
   {
@@ -1284,6 +1764,45 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2570,
+   "passages": [
+    "Again, the legend that Osiris was the first to teach men the use of corn would be most naturally told of the corn-god himself.",
+    "The head was laid in a barrow at Steinn in Hringariki, and each party took away their own share and buried it.",
+    "Of that faith the corn-stuffed effigies of Osiris found in Egyptian tombs furnish an eloquent and un-equivocal testimony."
+   ],
+   "mentions": [
+    "Attis",
+    "Death",
+    "Egypt",
+    "Egyptians",
+    "Greeks",
+    "Isis",
+    "Osiris",
+    "Plutarch",
+    "Set",
+    "White Nile"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 978,
+   "passages": [
+    "For if her brother and husband Osiris was in one of his aspects the corn-god, as we have seen reason to believe, she must surely have been the corn-goddess.",
+    "This is confirmed by her epithet Sochit or Sochet, meaning “a corn-field,” a sense which the word still retains in Coptic.",
+    "They appealed therefore to gentle spirits, and above all to women, whom the bloody and licentious rites of other Oriental goddesses only shocked and repelled."
+   ],
+   "mentions": [
+    "Demeter",
+    "Egypt",
+    "Egyptians",
+    "Greeks",
+    "Horus",
+    "Isis",
+    "Osiris",
+    "Virgin"
    ]
   },
   {
@@ -1297,6 +1816,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 828,
+   "passages": [
+    "If we enquire on what evidence Osiris has been identified with the sun or the sun-god, it will be found on analysis to be minute in quantity and dubious, where it is not absolutely worthless, in quality.",
+    "Again, Plutarch, a very keen student of comparative religion, insists upon the detailed resemblance of the rites of Osiris to those of Dionysus."
+   ],
+   "mentions": [
+    "Adonis",
+    "Attis",
+    "Demeter",
+    "Egyptians",
+    "Greeks",
+    "Herodotus",
+    "Osiris",
+    "Plutarch"
    ]
   },
   {
@@ -1331,6 +1865,27 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 3948,
+   "passages": [
+    "At Magnesia on the Maeander an image of Dionysus is said to have been found in a plane-tree, which had been broken by the wind.",
+    "The guards referred to are the mythical Curetes who danced a war-dance round the infant Dionysus, as they are said to have done round the infant Zeus.",
+    "At Athens and at Hermion he was worshipped under the title of “the one of the Black Goatskin,” and a legend ran that on a certain occasion he had appeared clad in the skin from which he took the title."
+   ],
+   "mentions": [
+    "Adonis",
+    "Apollo",
+    "Attis",
+    "Cronus",
+    "Demeter",
+    "Egypt",
+    "Greeks",
+    "Hera",
+    "Juno",
+    "Latian Jupiter",
+    "Osiris",
+    "Plutarch",
+    "Zeus"
    ]
   },
   {
@@ -1372,6 +1927,42 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 3308,
+   "passages": [
+    "The grim lord of the Dead smiled and obeyed, but before he sent back his queen to the upper air on a golden car, he gave her the seed of a pomegranate to eat, which ensured that she would return to him.",
+    "This view of the original nature of Demeter has indeed been taken by some writers, both ancient and modern, and it is one which can be reasonably maintained.",
+    "Had Greek artists accepted that view of Demeter and Persephone, they could surely have devised types of them which would have brought out the deep distinction between the goddesses."
+   ],
+   "mentions": [
+    "Adonis",
+    "Aphrodite",
+    "Astarte",
+    "Attis",
+    "Demeter",
+    "Greeks",
+    "Isis",
+    "Osiris",
+    "Zeus"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 7522,
+   "passages": [
+    "In some parts of Holstein the last sheaf is dressed in woman’s clothes and called the Corn-mother.",
+    "At Itzgrund, in Saxe-Coburg, the last sheaf, called the Old Woman, is made large with the express intention of thereby securing a good crop next year.",
+    "In some districts of West Prussia the figure made out of the last sheaf is called the Bastard, and a boy is wrapt up in it."
+   ],
+   "mentions": [
+    "Aryans",
+    "Demeter",
+    "Dionysus",
+    "European",
+    "Greeks",
+    "Slavs"
    ]
   },
   {
@@ -1415,6 +2006,23 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 6714,
+   "passages": [
+    "The Peruvians, we are told, believed all useful plants to be animated by a divine being who causes their growth.",
+    "While the rice is growing, the particular plant which was thus treated as the Rice-mother is lost sight of; but before harvest another Rice-mother is found.",
+    "The Mandans and Minnitarees of North America used to hold a festival in spring which they called the corn-medicine festival of the women."
+   ],
+   "mentions": [
+    "Demeter",
+    "European",
+    "Greeks",
+    "Isis",
+    "Java",
+    "Malay",
+    "Osiris",
+    "Romans",
+    "Slavs"
    ]
   },
   {
@@ -1477,6 +2085,38 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 13145,
+   "passages": [
+    "This Phoenician song was called by the Greeks Linus or Ailinus and explained, like Maneros, as a lament for the death of a youth named Linus.",
+    "The sacrifice was believed to have been enjoined on them by the Morning Star, or by a certain bird which the Morning Star had sent to them as its messenger.",
+    "The other harvest songs of Western Asia and Egypt, to which attention has been called above, may now be dismissed much more briefly."
+   ],
+   "mentions": [
+    "Adonis",
+    "Attis",
+    "Benin",
+    "Brahman",
+    "Demeter",
+    "Diodorus",
+    "Dionysus",
+    "Earth",
+    "Egypt",
+    "Egyptians",
+    "European",
+    "Germans",
+    "Greeks",
+    "Hercules",
+    "Herodotus",
+    "Isis",
+    "Java",
+    "Malay",
+    "Osiris",
+    "Persephone",
+    "Romans",
+    "Tammuz",
+    "Woman",
+    "Zeus"
    ]
   },
   {
@@ -1497,6 +2137,22 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 10098,
+   "passages": [
+    "Even where the last sheaf is not made up in animal shape, it is often called the Rye-wolf, the Hare, Goat, and so forth.",
+    "Sometimes as a companion he has a man similarly dressed, who is called the (female) Cat.",
+    "In Canton Schaffhausen the man who threshes the last corn is called the Cow; in Canton Thurgau, the Corn-bull; in Canton Zurich, the Thresher-cow."
+   ],
+   "mentions": [
+    "Adonis",
+    "Attis",
+    "Demeter",
+    "Dionysus",
+    "Osiris",
+    "Shrove",
+    "Virbius",
+    "Woman"
    ]
   },
   {
@@ -1531,6 +2187,57 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 8742,
+   "passages": [
+    "May not this fact explain the relation in which certain animals stood to the ancient deities of vegetation, Dionysus, Demeter, Adonis, Attis, and Osiris?",
+    "To explain the rude and ancient ritual of the Thesmophoria the following legend was told.",
+    "The Syrians, in antiquity, who esteemed fish sacred, thought that if they ate fish their bodies would break out in ulcers, and their feet and stomach would swell up."
+   ],
+   "mentions": [
+    "Adonis",
+    "Ammon",
+    "Attis",
+    "Chinook Indians",
+    "Demeter",
+    "Dionysus",
+    "Egypt",
+    "Egyptians",
+    "European",
+    "Greeks",
+    "Horus",
+    "Jews",
+    "Khonds",
+    "Lebanon",
+    "Mannhardt",
+    "Osiris",
+    "Persephone",
+    "Plutarch",
+    "Set",
+    "Triptolemus",
+    "Virbius",
+    "White Nile",
+    "Woman",
+    "Zeus"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 8184,
+   "passages": [
+    "Among the Hindoos of Southern India the eating of the new rice is the occasion of a family festival called Pongol.",
+    "Before it took place, none of the Indians would eat or even handle any part of the new harvest.",
+    "At another festival the Mexicans made little images like men, which stood for the cloud-capped mountains."
+   ],
+   "mentions": [
+    "Aryans",
+    "Chinook Indians",
+    "European",
+    "Malay",
+    "Plutarch",
+    "Romans"
    ]
   },
   {
@@ -1544,6 +2251,19 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 2893,
+   "passages": [
+    "The Namaquas abstain from eating the flesh of hares, because they think it would make them faint-hearted as a hare.",
+    "Some of the natives of Northern Australia fancy that by eating the flesh of the kangaroo or emu they are enabled to jump or run faster than before.",
+    "The Kamilaroi of New South Wales ate the liver as well as the heart of a brave man to get his courage."
+   ],
+   "mentions": [
+    "Central Celebes",
+    "Charles",
+    "Chinook Indians",
+    "Dionysus",
+    "Java"
    ]
   },
   {
@@ -1615,6 +2335,20 @@
      "from": 52,
      "from_label": "Chapter LII"
     }
+   ],
+   "words": 11071,
+   "passages": [
+    "The Acagchemem tribe adored the great buzzard, and once a year they celebrated a great festival called Panes or bird-feast in its honour.",
+    "On entering the hut he found about thirty Aino present, men, women, and children, all dressed in their best.",
+    "Thus, for example, it is thought that if a Gilyak falls in combat with a bear, his soul transmigrates into the body of the beast."
+   ],
+   "mentions": [
+    "Ammon",
+    "Chinook Indians",
+    "Egypt",
+    "Egyptians",
+    "Hercules",
+    "Zeus"
    ]
   },
   {
@@ -1635,6 +2369,21 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 8095,
+   "passages": [
+    "In some parts of Western Africa if a negro kills a leopard he is bound fast and brought before the chiefs for having killed one of their peers.",
+    "He said that the chief reason why the sable hunt was now so unproductive was that some live sables had been sent to Moscow.",
+    "One of the Indians, called the Kareya or God-man, retires to the mountains and fasts for ten days."
+   ],
+   "mentions": [
+    "Aino",
+    "California",
+    "Cambodia",
+    "Central Celebes",
+    "Chinook Indians",
+    "European",
+    "Hurons"
    ]
   },
   {
@@ -1648,6 +2397,22 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 3771,
+   "passages": [
+    "Such family meals are found among various peoples, especially those of the Caucasus.",
+    "They take the animal into the dark recesses of the village wood, where it is killed with a club made from the sacred tree of the Todas (the Millingtonia).",
+    "Then they returned to the town in procession, headed by the King, who carried the wren on a pole."
+   ],
+   "mentions": [
+    "Aino",
+    "Chinook Indians",
+    "Egyptians",
+    "European",
+    "Germans",
+    "Greeks",
+    "Punjaub",
+    "Romans"
    ]
   },
   {
@@ -1661,6 +2426,16 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 4445,
+   "passages": [
+    "Amongst the Malagasy the vehicle for carrying away evils is called a faditra.",
+    "There their limbs were broken and they were left to die; for they were too crippled to crawl back to Uganda.",
+    "So in Vedic times the Hindoos of old sent consumption away with a blue jay."
+   ],
+   "mentions": [
+    "Brahman",
+    "Greeks"
    ]
   },
   {
@@ -1674,6 +2449,24 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 8817,
+   "passages": [
+    "When smallpox first appeared amongst the Kumis of South-Eastern India, they thought it was a devil come from Aracan.",
+    "In September the Incas of Peru celebrated a festival called Situa, the object of which was to banish from the capital and its vicinity all disease and trouble.",
+    "This is called “Shooting the Witches” and is supposed to frighten the witches away."
+   ],
+   "mentions": [
+    "Cambodia",
+    "Central Australia",
+    "Chinook Indians",
+    "Creator",
+    "Germans",
+    "Hurons",
+    "Java",
+    "Khonds",
+    "New Mexico",
+    "Nias"
    ]
   },
   {
@@ -1715,6 +2508,28 @@
      "from": 57,
      "from_label": "Chapter LVII"
     }
+   ],
+   "words": 8900,
+   "passages": [
+    "There the limbs of the victims were broken and they were left to die a lingering death in the enemy’s country, being too crippled to crawl back to Uganda.",
+    "Similar customs are said to be still secretly practised every year by many tribes in the delta of the Niger in spite of the vigilance of the British Government.",
+    "The successful bidder is called the Jalno, and he announces his accession to power in person, going through the streets of Lhasa with a silver stick in his hand."
+   ],
+   "mentions": [
+    "Apis",
+    "California",
+    "Cambodia",
+    "Chinook Indians",
+    "Death",
+    "Egypt",
+    "Egyptians",
+    "European",
+    "Grand Lama",
+    "Greeks",
+    "Isis",
+    "Malay",
+    "Punjaub",
+    "White Nile"
    ]
   },
   {
@@ -1753,6 +2568,23 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 5194,
+   "passages": [
+    "But in civilised Greece the custom of the scapegoat took darker forms than the innocent rite over which the amiable and pious Plutarch presided.",
+    "The Leucadian ceremony took place at the time of a sacrifice to Apollo, who had a temple or sanctuary on the spot.",
+    "The view here taken of the Greek scapegoat, if it is correct, obviates an objection which might otherwise be brought against the main argument of this book."
+   ],
+   "mentions": [
+    "Apollo",
+    "Athenians",
+    "Central Celebes",
+    "Chinook Indians",
+    "Death",
+    "Greeks",
+    "Mannhardt",
+    "Plutarch",
+    "Thrace"
    ]
   },
   {
@@ -1780,6 +2612,16 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 3043,
+   "passages": [
+    "More exactly he tells us that the sacrifice took place on the first day of the fifth Aztec month, which according to him began on the twenty-third or twenty-seventh day of April.",
+    "It was called the Mountain of Parting, because there his wives bade him a last farewell.",
+    "In the foregoing custom the identification of the young girl with the Maize Goddess appears to be complete."
+   ],
+   "mentions": [
+    "Jesuit",
+    "Spirit"
    ]
   },
   {
@@ -1800,6 +2642,24 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 9003,
+   "passages": [
+    "The Japanese would not allow that the Mikado should expose his sacred person to the open air, and the sun was not thought worthy to shine on his head.",
+    "Among the Yaraikanna tribe of Cape York Peninsula, in Northern Queensland, a girl at puberty is said to live by herself for a month or six weeks; no man may see her, though any woman may.",
+    "Among the Tiyans of Malabar a girl is thought to be polluted for four days from the beginning of her first menstruation."
+   ],
+   "mentions": [
+    "Bolivia",
+    "California",
+    "Cambodia",
+    "Central Australia",
+    "Chinook Indians",
+    "Earth",
+    "Inca",
+    "Lebanon",
+    "Mikado",
+    "Zeus"
    ]
   },
   {
@@ -1820,6 +2680,14 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 898,
+   "passages": [
+    "The story of his death, as it is told in the younger or prose Edda, runs thus.",
+    "So they sent for a giantess called Hyrrockin."
+   ],
+   "mentions": [
+    "European"
    ]
   },
   {
@@ -1882,6 +2750,23 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 18205,
+   "passages": [
+    "Thus in the Belgian Ardennes for a week or a fortnight before the “day of the great fire,” as it is called, children go about from farm to farm collecting fuel.",
+    "There was one particular piece which whoever got was called cailleach beal-tine—i.e., the Beltane carline, a term of great reproach.",
+    "This ceremony over, they returned to the house of the Green Wolf, where a supper, still of the most meagre fare, was set before them."
+   ],
+   "mentions": [
+    "Apollo",
+    "Baal",
+    "Death",
+    "European",
+    "Romans",
+    "Shrove",
+    "Slavs",
+    "Virgin",
+    "Woman"
    ]
   },
   {
@@ -1904,6 +2789,17 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 5019,
+   "passages": [
+    "But we naturally ask, How did it come about that benefits so great and manifold were supposed to be attained by means so simple?",
+    "It is still so procured in some places both at the Easter and the Midsummer festivals, and it is expressly said to have been formerly so procured at the Beltane celebration both in Scotland and Wales.",
+    "In Morocco the people think that childless couples can obtain offspring by leaping over the midsummer bonfire."
+   ],
+   "mentions": [
+    "European",
+    "Mannhardt",
+    "Slavs"
    ]
   },
   {
@@ -1917,6 +2813,22 @@
      "from": 64,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 4397,
+   "passages": [
+    "Thus in Aachen, as we saw, the man clad in peas-straw acts so cleverly that the children really believe he is being burned.",
+    "Condemned criminals were reserved by the Celts in order to be sacrificed to the gods at a great festival which took place once in every five years.",
+    "In Brie, Isle de France, a wicker-work giant, eighteen feet high, was annually burned on Midsummer Eve."
+   ],
+   "mentions": [
+    "Aryans",
+    "Celts",
+    "Death",
+    "Diodorus",
+    "European",
+    "Green Wolf",
+    "Mannhardt",
+    "Shrove"
    ]
   },
   {
@@ -1937,6 +2849,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5048,
+   "passages": [
+    "In this enquiry it may be convenient to begin with the mistletoe, the instrument of Balder’s death.",
+    "Whereas the Druids thought that mistletoe cured everything, modern doctors appear to think that it cures nothing.",
+    "But of all European trees none has such claims as the oak to be considered as pre-eminently the sacred tree of the Aryans."
+   ],
+   "mentions": [
+    "Aino",
+    "Aryans",
+    "Cambodia",
+    "Celts",
+    "European",
+    "Germans",
+    "Green Wolf",
+    "Norway",
+    "Slavs"
    ]
   },
   {
@@ -1957,6 +2886,17 @@
      "from": 66,
      "from_label": "Chapter LXVI"
     }
+   ],
+   "words": 6917,
+   "passages": [
+    "In the first place, the story of the external soul is told, in various forms, by all Aryan peoples from Hindoostan to the Hebrides.",
+    "In a tale told by the Saxons of Transylvania it is said that a young man shot at a witch again and again.",
+    "But the piebald horse and the black horse knew that the Swan-woman’s soul was not in her."
+   ],
+   "mentions": [
+    "Chinook Indians",
+    "Malay",
+    "Nias"
    ]
   },
   {
@@ -2033,6 +2973,20 @@
      "from": 67,
      "from_label": "Chapter LXVII"
     }
+   ],
+   "words": 12910,
+   "passages": [
+    "The emperor took the hint and removed the capital, and at the same hour, as the emperor learned by enquiry, Simeon died of heart disease in Bulgaria.",
+    "The Ualaroi of the Upper Darling River said that at initiation the boy met a ghost, who killed him and brought him to life again as a young man.",
+    "When the doctor’s fee has been paid, and money (goods) saved for a feast, the Ndembo people are brought to life."
+   ],
+   "mentions": [
+    "Central Australia",
+    "Chinook Indians",
+    "Miss Kingsley",
+    "Punchkin",
+    "Spaniards",
+    "Spirit"
    ]
   },
   {
@@ -2053,6 +3007,45 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 5668,
+   "passages": [
+    "The estate has been sold out of the family of Hay, and of course it is said that the fatal oak was cut down a short time before.",
+    "No wonder, then, that the mistletoe shone with a golden splendour, and was called the Golden Bough.",
+    "Now, too, we can conjecture why Virbius at Nemi came to be confounded with the sun."
+   ],
+   "mentions": [
+    "Aryans",
+    "Balder",
+    "California",
+    "Celts",
+    "Chinook Indians",
+    "Columbia",
+    "Diana",
+    "Druids",
+    "European",
+    "Germans",
+    "Greeks",
+    "Grimm",
+    "John",
+    "Latian Jupiter",
+    "Norway",
+    "Romans",
+    "Virbius"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter LXIX",
+   "people": [],
+   "words": 1780,
+   "passages": [
+    "The difference flows naturally from the different modes in which the two orders have been reached.",
+    "Brighter stars will rise on some voyager of the future—some great Ulysses of the realms of thought—than shine on us.",
+    "To keep up our parable, what will be the colour of the web which the Fates are now weaving on the humming loom of time? will it be white or red?"
+   ],
+   "mentions": [
+    "Diana"
    ]
   }
  ]

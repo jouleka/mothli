@@ -1,7 +1,7 @@
 {
  "slug": "the-garden-party-and-other-stories",
  "rank": 226,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1429,
  "title": "The Garden Party, and Other Stories",
  "author": "Katherine Mansfield",
@@ -52,6 +52,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1066,
+   "passages": [
+    "Round the corner of Crescent Bay, between the piled-up masses of broken rock, a flock of sheep came pattering.",
+    "It was the big gum-tree outside Mrs. Stubbs’ shop, and as they passed by there was a strong whiff of eucalyptus.",
+    "Then the first inhabitant appeared; it was the Burnells’ cat Florrie, sitting on the gatepost, far too early as usual, looking for their milk-girl."
    ]
   },
   {
@@ -67,6 +73,11 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 693,
+   "passages": [
+    "“Look here, Trout,” he said, “I’m in rather a hurry this morning.”",
+    "But now he was out of the water Jonathan turned blue with cold."
    ]
   },
   {
@@ -103,6 +114,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1113,
+   "passages": [
+    "Then she too looked up, and smiled at Stanley.",
+    "“You might cut me a slice of that bread, mother,” said Stanley.",
+    "“No, thank you, child,” said old Mrs. Fairfield, but the way at that moment she tossed the boy up and said “a-goos-a-goos-a-ga!” to him meant that she felt the same."
+   ],
+   "mentions": [
+    "Stanley Burnell"
    ]
   },
   {
@@ -137,6 +157,16 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 974,
+   "passages": [
+    "There was poor little Lottie, left behind again, because she found it so fearfully hard to get over the stile by herself.",
+    "The only time the Burnell children ever played with them Kezia had got a prize, and when she undid three bits of paper she found a very small rusty button-hook.",
+    "And good little Rags ran up and down, pouring in the water that turned brown like cocoa."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Isabel"
    ]
   },
   {
@@ -159,6 +189,37 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1440,
+   "passages": [
+    "“You look very pleased,” said Mrs. Harry Kember.",
+    "And Glad-eyes, a red bow in her hair instead of a cap, and white shoes, came running with an impudent smile.",
+    "And Beryl stepped out of her skirt and shed her jersey, and stood up in her short white petticoat, and her camisole with ribbon bows on the shoulders."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Isabel",
+    "Kezia",
+    "Lottie",
+    "Mrs. Fairfield",
+    "Pip",
+    "Rags"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 1198,
+   "passages": [
+    "But as soon as one paused to part the petals, to discover the under-side of the leaf, along came Life and one was swept away.",
+    "But the trouble was—here Linda felt almost inclined to laugh, though Heaven knows it was no laughing matter—she saw her Stanley so seldom.",
+    "As to the boy—well, thank Heaven, mother had taken him; he was mother’s, or Beryl’s, or anybody’s who wanted him."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Linda",
+    "Stanley Burnell"
    ]
   },
   {
@@ -172,6 +233,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 1119,
+   "passages": [
+    "The bush quivered in a haze of heat; the sandy road was empty except for the Trouts’ dog Snooker, who lay stretched in the very middle of it.",
+    "“He went to the mines, and he got a sunstroke there and died,” said old Mrs. Fairfield.",
+    "“Ah, Kezia”—her grandma looked up and smiled and shook her head—“don’t let’s talk about it.”"
+   ],
+   "mentions": [
+    "Kezia",
+    "Mrs. Fairfield"
    ]
   },
   {
@@ -185,6 +256,16 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1280,
+   "passages": [
+    "Alice was going to tea with Mrs Stubbs, who’d sent her an “invite” by the little boy who called for orders.",
+    "But the Primus stove roared so loudly that it was useless to try to talk above it.",
+    "On her right stood a Grecian pillar with a giant fern-tree on either side of it, and in the background towered a gaunt mountain, pale with snow."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Mrs. Stubbs"
    ]
   },
   {
@@ -200,6 +281,50 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1271,
+   "passages": [
+    "And he gave such a tremendous bellow—how did he make that noise?—that Lottie looked quite alarmed.",
+    "And Isabel, repentant, said exactly like a grown-up, “Watch me , Lottie, and you’ll soon learn.”",
+    "Suddenly Lottie gave such a piercing scream that all of them jumped off the forms, all of them screamed too."
+   ],
+   "mentions": [
+    "Isabel",
+    "Kezia",
+    "Lottie",
+    "Pip",
+    "Rags"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1382,
+   "passages": [
+    "But Jonathan only answered, “A little love, a little kindness;” and he walked by his sister-in-law’s side.",
+    "He rolled over on the grass and looked up at Linda.",
+    "“It’s all wrong, it’s all wrong,” came the shadowy voice of Jonathan."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Linda",
+    "Stanley Burnell",
+    "Uncle Jonathan"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 425,
+   "passages": [
+    "“Thank goodness, it’s getting late,” said Florrie."
+   ],
+   "mentions": [
+    "Florrie",
+    "Linda",
+    "Stanley Burnell"
    ]
   },
   {
@@ -213,6 +338,16 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1265,
+   "passages": [
+    "But, in spite of herself, Beryl saw so plainly two people standing in the middle of her room.",
+    "If I go on living here, thought Beryl, anything may happen to me.",
+    "How had she got here? the stern garden asked her as the gate pushed open, and quick as a cat Harry Kember came through and snatched her to him."
+   ],
+   "mentions": [
+    "Aunt Beryl",
+    "Mrs. Harry Kember"
    ]
   },
   {
@@ -303,6 +438,12 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 5321,
+   "passages": [
+    "When Laura saw that gesture she forgot all about the karakas in her wonder at him caring for things like that—caring for the smell of lavender.",
+    "She looked mournfully and enigmatically at her mother and Laura as they came in.",
+    "He was half-way upstairs, but when he turned round and saw Laura he suddenly puffed out his cheeks and goggled his eyes at her."
    ]
   },
   {
@@ -323,6 +464,11 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 698,
+   "passages": [
+    "Josephine thought of her dark-red slippers, which matched her dressing-gown, and of Constantia’s favourite indefinite green ones which went with hers.",
+    "“Have you got enough stamps?” came from Constantia."
    ]
   },
   {
@@ -343,6 +489,29 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 620,
+   "passages": [
+    "On the morning—well, on the last morning, when the doctor had gone, Josephine had said to Constantia, “Don’t you think it would be rather nice if we asked Nurse Andrews to stay on for a week as our guest?”",
+    "And proud young Kate, the enchanted princess, came in to see what the old tabbies wanted now."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 199,
+   "passages": [
+    "Indeed, both Constantia and Josephine felt privately she had rather overdone the not leaving him at the very last."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine",
+    "Nurse Andrews"
    ]
   },
   {
@@ -384,6 +553,57 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 477,
+   "passages": [
+    "IV It had made it very awkward for them when Mr. Farolles, of St. John’s, called the same afternoon.",
+    "And Kate would be sure to come bursting in and interrupt them, thought Josephine."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 346,
+   "passages": [
+    "And Constantia, pale as a lemon in all that blackness, said in a frightened whisper, “Done what, Jug?”"
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 929,
+   "passages": [
+    "Constantia’s eyes were enormous at the idea; Josephine felt weak in the knees.",
+    "“Why?” snapped Josephine, feeling, as usual, much better now that she knew for certain that Constantia was terrified.",
+    "“But—but it seems so weak,” said Josephine, breaking down."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 549,
+   "passages": [
+    "“She needn’t even put the jug on, need she?” said Constantia, as though Kate might very well complain if the jug had been there.",
+    "“And of course it isn’t as though it would be going—ticking, I mean,” said Constantia, who was still thinking of the native love of jewellery."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
    ]
   },
   {
@@ -404,6 +624,15 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 724,
+   "passages": [
+    "And it would be so nice for her and Constantia, when he came to tea, to know it was there.",
+    "Aunt Josephine went scarlet with pleasure; Auntie Con gave a deep, deep sigh."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
    ]
   },
   {
@@ -424,6 +653,17 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 471,
+   "passages": [
+    "“Good afternoon, grandfather,” said Cyril, trying to take his hand out of Aunt Josephine’s.",
+    "“It’s quite all right, dear boy,” said Aunt Josephine, as though he and she were at the dentist’s together."
+   ],
+   "mentions": [
+    "Auntie Con",
+    "Constantia",
+    "Cyril",
+    "Josephine"
    ]
   },
   {
@@ -444,6 +684,30 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 568,
+   "passages": [
+    "“Fried or boiled what, Kate?” asked Josephine, trying to begin to concentrate.",
+    "“And this time,” said Josephine firmly, “we must come to a definite decision.”"
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 257,
+   "passages": [
+    "Then again Constantia suspected, she was almost certain that Kate went to her chest of drawers when she and Josephine were out, not to take things but to spy."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine",
+    "Jug",
+    "Kate"
    ]
   },
   {
@@ -464,6 +728,17 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 1107,
+   "passages": [
+    "Never again would she and Constantia be told to make that monkey take his noise somewhere else.",
+    "Aunt Florence had lived with them until they had left school, and they had moved three times and had their yearly holiday and... and there’d been changes of servants, of course.",
+    "But by the time Connie had found it the steam had made the writing too faint to read; they couldn’t even make out to which of them it was addressed."
+   ],
+   "mentions": [
+    "Constantia",
+    "Josephine",
+    "Jug"
    ]
   },
   {
@@ -519,6 +794,12 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 3355,
+   "passages": [
+    "Mr. and Mrs. Dove Of course he knew—no man better—that he hadn’t a ghost of a chance, he hadn’t an earthly.",
+    "Only ever since the day they’d met, ever since that very first moment, for some strange reason that Reggie wished to God he understood, Anne had laughed at him.",
+    "“Awfully,” said Reggie, so fervently that as he opened the French window for her and stood to one side, Anne ran forward and laughed at the doves instead."
    ]
   },
   {
@@ -546,6 +827,12 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 2145,
+   "passages": [
+    "And now I’ve just met Mrs. MacEwen from New York, and she just won thirteen thousand in the Salle Privée —and she wants me to go back with her while the luck lasts.",
+    "But just as the waitress turned away she cried out carelessly, “Oh, you may as well bring me a chocolate, too.”",
+    "Hennie grinned at his friend the chauffeur. “ Allie veet! ” said he."
    ]
   },
   {
@@ -573,6 +860,15 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 2532,
+   "passages": [
+    "Life of Ma Parker When the literary gentleman, whose flat old Ma Parker cleaned every Tuesday, opened the door to her that morning, he asked after her grandson.",
+    "Would you believe it?—until she came to London she’d never seen a black beedle.",
+    "“Oh, by the way, Mrs. Parker,” said the literary gentleman quickly, “you didn’t throw away any cocoa last time you were here—did you?”"
+   ],
+   "mentions": [
+    "Alice"
    ]
   },
   {
@@ -620,6 +916,15 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3781,
+   "passages": [
+    "But that was what he had done for the past four Saturdays; their faces had fallen last time when they saw the same old boxes produced again.",
+    "William couldn’t help a grim smile as he thought of Isabel’s horror if she knew the full extent of his sentimentality.",
+    "Moira Morrison began wondering what colour one’s legs really were under water."
+   ],
+   "mentions": [
+    "Isabel"
    ]
   },
   {
@@ -654,6 +959,12 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 3138,
+   "passages": [
+    "“First whistle,” said her father briefly, and at that moment they came in sight of the Picton boat.",
+    "Then she turned round and took a long, mournful look at grandma’s blackness and at Fenella’s black coat and skirt, black blouse, and hat with a crape rose.",
+    "“It’s land, grandma,” said Fenella, wonderingly, as though they had been at sea for weeks together."
    ]
   },
   {
@@ -667,6 +978,12 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 1932,
+   "passages": [
+    "This was disappointing, for Miss Brill always looked forward to the conversation.",
+    "But as Miss Brill wondered, the ermine toque turned, raised her hand as though she’d seen some one else, much nicer, just over there, and pattered away.",
+    "And Miss Brill smoothed the newspaper as though it were the manuscript of her part and said gently; “Yes, I have been an actress for a long time.”"
    ]
   },
   {
@@ -701,6 +1018,17 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 2562,
+   "passages": [
+    "Her First Ball Exactly when the ball began Leila would have found it hard to say.",
+    "That was the great difference between dancing with girls and men, Leila decided.",
+    "His waistcoat was creased, there was a button off his glove, his coat looked as if it was dusty with French chalk."
+   ],
+   "mentions": [
+    "Jose",
+    "Laura",
+    "Laurie"
    ]
   },
   {
@@ -728,6 +1056,12 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2085,
+   "passages": [
+    "“Oh, not quite as bad as that,” said Miss Meadows, and she gave the Science Mistress, in exchange for her smile, a quick grimace and passed on....",
+    "“Quite good,” said Miss Meadows, but still in such a strange, stony tone that the younger girls began to feel positively frightened.",
+    "“Oh, if you please, Miss Meadows,” said the little girl, gasping, “Miss Wyatt wants to see you in the mistress’s room.”"
    ]
   },
   {
@@ -792,6 +1126,15 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 4429,
+   "passages": [
+    "They were, he decided, as decent a crowd of people—— Those old chaps over by the gangways, too—fine, solid old chaps.",
+    "“That’s the last, Mrs. Hammond,” said the stewardess, rising and pulling down her cuffs.",
+    "“I’ll just unpin my hat,” said Janey, and she went over to the dressing-table."
+   ],
+   "mentions": [
+    "Mrs. Scott"
    ]
   },
   {
@@ -805,6 +1148,12 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 1229,
+   "passages": [
+    "Bank Holiday A stout man with a pink face wears dingy white flannel trousers, a blue coat with a pink handkerchief showing, and a straw hat much too small for him, perched at the back of his head.",
+    "She stands beside the cage, a shrivelled ageless Italian, clasping and unclasping her dark claws.",
+    "Under a tree, Professor Leonard, in cap and gown, stands beside his banner."
    ]
   },
   {
@@ -846,6 +1195,12 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 2410,
+   "passages": [
+    "But it wasn’t only his family who spoiled Harold, he reflected, it was everybody; he had only to look and to smile, and down they went before him.",
+    "By this time he had walked the length of fashionable Harcourt Avenue; he had reached the corner house, their house.",
+    "Old Mr. Neave, forgotten, sank into the broad lap of his chair, and, dozing, heard them as though he dreamed."
    ]
   }
  ]

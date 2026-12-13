@@ -1,7 +1,7 @@
 {
  "slug": "catriona",
  "rank": 96,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 589,
  "title": "Catriona",
  "author": "Robert Louis Stevenson",
@@ -96,6 +96,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3243,
+   "passages": [
+    "And he proposed I should buy winter-hosen from a wife in the Cowgate-back, that was a cousin of his own, and made them “extraordinar endurable.”",
+    "“There is no harm done,” said she, with a pretty accent, most like the English (but more agreeable).",
+    "“You are to see me, then, so soon as what I have to do permits,” said I; and, the remembrance of Alan rolling in again upon my mind, I made haste to say farewell."
    ]
   },
   {
@@ -160,6 +166,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3007,
+   "passages": [
+    "“I have no great mind to it; but coming as you do with Alan’s button, the choice is scarcely left me,” said he.",
+    "“Well, and I’m pleased to see you’re cautious, too,” said the Writer.",
+    "“That was just what I forgot when ye came in, Mr. Balfour!” says the Writer."
+   ],
+   "mentions": [
+    "Lord Advocate",
+    "Mr. Balfour",
+    "Mr. Stewart"
    ]
   },
   {
@@ -189,6 +206,18 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2651,
+   "passages": [
+    "Here I got a fresh direction for Pilrig, my destination; and a little beyond, on the wayside, came by a gibbet and two men hanged in chains.",
+    "“I have Rankeillor’s word for it,” said Mr. Balfour, “and I count that a warran-dice against all deadly.”",
+    "“I understand that Rankeillor approved of what you have in mind?” he asked presently."
+   ],
+   "mentions": [
+    "King George",
+    "King James",
+    "Mr. Balfour",
+    "Mr. Stewart"
    ]
   },
   {
@@ -209,6 +238,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3812,
+   "passages": [
+    "“I am bearer of a letter from the laird of Pilrig to the Lord Advocate,” said I.",
+    "“It appears you were present, by the way, in the wood of Lettermore at the moment of the fatal shot,” he began.",
+    "“And I can just say plainly that the innocence of Alan and of James is what I am here to declare in private to your lordship, and what I am prepared to establish at the trial by my testimony,” said I."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "King George",
+    "King James",
+    "Lord Advocate",
+    "Mr. Balfour",
+    "Mr. Stewart"
    ]
   },
   {
@@ -245,6 +288,21 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2517,
+   "passages": [
+    "There came a kind of Highland snuffle out of the man that raised my dander strangely.",
+    "“In the year you refer to, Mr. Macgregor, I was getting skelped in the parish school,” said I.",
+    "“Now, girls,” said he, “I must take Mr. Balfour away again; but I hope you have been able to persuade him to return where I shall be always gratified to find him.”"
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "King James",
+    "Miss Drummond",
+    "Mr. Balfour",
+    "Mr. Campbell",
+    "Mr. Stewart"
    ]
   },
   {
@@ -275,6 +333,20 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2438,
+   "passages": [
+    "“It would not become me to prejudge,” said I, “but if the Advocate was your authority he is fully possessed of my opinions.”",
+    "Mr. David,” he went on, “I wish you to believe it was by no choice of mine you were subjected to this proof.",
+    "You must not bear any grudge upon my friend, Mr. Simon, who did but speak by his brief."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "King George",
+    "King James",
+    "Mr. Balfour",
+    "Mr. David"
    ]
   },
   {
@@ -311,6 +383,24 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4171,
+   "passages": [
+    "Of a sudden her face appeared in my memory, the way I had first seen it, with the parted lips; at that, weakness came in my bosom and strength into my legs; and I set resolutely forward on the way to Dean.",
+    "“I saw her again this morning from a window at Prestongrange’s.”",
+    "“I think here is a great deal of work, Mr. Balfour,” said she."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "King James",
+    "Miss Drummond",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Davie",
+    "Prestongrange",
+    "Simon"
    ]
   },
   {
@@ -340,6 +430,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3127,
+   "passages": [
+    "“My lord,” said I, “I give you my word I do not so much as guess where Alan is.”",
+    "“Before I went about to put affronts on gentlemen,” said I, “I think I would learn the English language first.”",
+    "For though he has sent me a gallant adversary for the first, the thought in Mr. Simon’s mind is merely murder."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Simon",
+    "Prestongrange",
+    "Simon"
    ]
   },
   {
@@ -353,6 +458,26 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2611,
+   "passages": [
+    "“We’ll have to sit upon the floor,” said he; “but we’re safe here for the time being, and I’ve been wearying to see ye, Mr. Balfour.”",
+    "“Yet I can tell you Prestongrange asked after Alan keenly,” said I; “though, when I come to think of it, he was something of the easiest put by.”",
+    "“You make me think,” said I, and told him of the whistle and the red-headed retainer, Neil."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "King George",
+    "King James",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Simon",
+    "Mr. Stewart",
+    "Prestongrange",
+    "Rob",
+    "Simon",
+    "Writer"
    ]
   },
   {
@@ -380,6 +505,44 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3380,
+   "passages": [
+    "After a while, a man went by that looked to be a Highlandman, but I had never seen him till that hour.",
+    "“This is my day for discovering I think,” said I, “for I always thought the name of it was Scotland.”",
+    "“By means of a magical talisman God gave to me when I was born, and the name they call it by is Common-sense,” said I."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "King James",
+    "Mr. David",
+    "Mrs. Ogilvy",
+    "Prestongrange",
+    "Rankeillor",
+    "Simon"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2449,
+   "passages": [
+    "Suppose by holding back Neil, the girl should have helped to hang her father, I thought she would never forgive herself this side of time.",
+    "If I left (as I could not very decently whistle to my spies to follow me) they might miss me in the dark and tack themselves to Alan by mistake.",
+    "“And I can see the marks of it upon ye constantly,” said Alan."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Catriona",
+    "King James",
+    "Mr. David",
+    "Mr. Davie",
+    "Mr. Stewart",
+    "Prestongrange",
+    "Robin",
+    "Simon",
+    "Writer"
    ]
   },
   {
@@ -421,6 +584,20 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3030,
+   "passages": [
+    "So we went east by the beach of the sea, towards where the salt-pans were smoking in by the Esk mouth.",
+    "“Well, then,” said I, “it only remains you should give me an address to write you at in France; and as soon as I am got to Leyden I will send you mine.”",
+    "“I’m saying, Luckie,” says he, when the goodwife returned, “have ye a back road out of this change house?”"
+   ],
+   "mentions": [
+    "Alan Breck",
+    "King Lewie",
+    "Lieutenant Hector Duncansby",
+    "Mr. Balfour",
+    "Mr. Davie",
+    "Mr. Stewart"
    ]
   },
   {
@@ -434,6 +611,18 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3360,
+   "passages": [
+    "We’re worth four hunner pound the pair of us: how if they took the guns to us, Davie!",
+    "“Freens o’mine,” says Alan, and began immediately to wade forth in the shallow water towards the boat.",
+    "“I could name one who would be very ill pleased with your day’s work, Neil Duncanson,” said I, when the rest had moved away."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "King James",
+    "Mr. Davie",
+    "Prestongrange"
    ]
   },
   {
@@ -463,6 +652,20 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3043,
+   "passages": [
+    "This was the dark man whom I have called hitherto the Lowlander; his name was Dale, ordinarily called Black Andie.",
+    "And presently after having got her boat again, she came before the wind and was headed directly for the Bass.",
+    "“Now then, Andie, you that kens the world, listen to me, and think while ye listen,” said I."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Catriona",
+    "King James",
+    "Mr. Stewart",
+    "Prestongrange",
+    "Rankeillor"
    ]
   },
   {
@@ -506,6 +709,18 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4109,
+   "passages": [
+    "It chanced one night I fell in a muse beside the fire and (that little air of Alan’s coming back to my memory) began to whistle.",
+    "Weel, they began to crack about the Bass and which of them twa was to get the warding o’t, and little by little cam to very ill words, and twined in anger.",
+    "There came some kind of a Gaelic oath from Neil, and the black knife was in his hand that moment."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Baith",
+    "King James",
+    "Mr. Andie"
    ]
   },
   {
@@ -519,6 +734,29 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3362,
+   "passages": [
+    "The thought of him waiting in the King’s Arms , and of what he would think, and what he would say when next we met, tormented and oppressed me.",
+    "If the Advocate knew of her and our acquaintance—if I should please him by some of that “discretion” at which his letter pointed—to what might not this lead!",
+    "We were in the Pool the next day long ere two; and there was nothing left for me but to sit and wait."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "Catriona",
+    "King James",
+    "Miss Grant",
+    "Mr. Andie",
+    "Mr. Balfour",
+    "Mr. Erskine",
+    "Mr. Stewart",
+    "Neil",
+    "Prestongrange",
+    "Rankeillor",
+    "Simon",
+    "Tam Dale",
+    "Writer"
    ]
   },
   {
@@ -571,6 +809,28 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4336,
+   "passages": [
+    "The panel kent it, ‘ Ye may do what ye will for me ,’ whispers he two days ago. ‘ Ye ken my fate by what the Duke of Argyle has just said to Mr. Macintosh .",
+    "“Ay, but it will hardly prove politics in your meaning, my friend,” said the gratified Miller.",
+    "“This is not so bad but what it might be worse,” said he; “though I am still likely to pay dear for my acquaintance with Mr. David Balfour.”"
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "King George",
+    "King James",
+    "Lord Advocate",
+    "Mr. Andie",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Simon",
+    "Mr. Stewart",
+    "Prestongrange",
+    "Rankeillor",
+    "Simon",
+    "Writer"
    ]
   },
   {
@@ -591,6 +851,24 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3387,
+   "passages": [
+    "On the morrow, from the justices’ private room, where none could see me, I heard the verdict given in and judgment rendered upon James.",
+    "Somewhile after I was called to Prestongrange, where he was sitting in his bedgown and nightcap, with his letters round him.",
+    "“I will go bail she thought she was flying straight into King George’s face.”"
+   ],
+   "mentions": [
+    "Advocate",
+    "Catriona",
+    "King George",
+    "King James",
+    "Miss Grant",
+    "Mr. Campbell",
+    "Mr. David",
+    "Mr. Davie",
+    "Mr. Stewart",
+    "Prestongrange"
    ]
   },
   {
@@ -613,6 +891,26 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3496,
+   "passages": [
+    "Him I found already at his desk and already bedabbled with maccabaw, in the same anteroom where I rencountered with James More.",
+    "As I knew no other quarter where I could push my inquiries, there was nothing left me but to return to the Advocate’s.",
+    "“Well, he was a good man to Katrine, and I was there to see to it,” said she."
+   ],
+   "mentions": [
+    "Advocate",
+    "Catriona",
+    "King James",
+    "Lady Allardyce",
+    "Miss Drummond",
+    "Miss Grant",
+    "Mistress Grant",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Davie",
+    "Prestongrange",
+    "Prince Charlie"
    ]
   },
   {
@@ -642,6 +940,29 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3757,
+   "passages": [
+    "The eldest daughter and the Advocate himself were thus my principal friends, and our familiarity was much increased by a pleasure that we took in common.",
+    "Here, upon some pretext, Miss Grant left me one day alone with Miss Ramsay.",
+    "He was hanged; and behold! when I met Mr. Simon in the causeway, I was fain to pull off my beaver to him like a good little boy before his dominie."
+   ],
+   "mentions": [
+    "Advocate",
+    "Catriona",
+    "King James",
+    "Lady Allardyce",
+    "Lieutenant Hector Duncansby",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Davie",
+    "Mr. Simon",
+    "Prestongrange",
+    "Queensferry",
+    "Rankeillor",
+    "Simon",
+    "Writer"
    ]
   },
   {
@@ -676,6 +997,26 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 4174,
+   "passages": [
+    "“And yet she cared no more for Alpin than what she did for a kale-stock,” said I.",
+    "Jean Kay was that woman’s name; and she had me in the room with her that night at Inversnaid, the night we took her from her friends in the old, ancient manner.",
+    "“I will advise you to say no more about that girl, at all events!” said Catriona."
+   ],
+   "mentions": [
+    "Catriona",
+    "King James",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. Campbell",
+    "Mr. David",
+    "Mr. Davie",
+    "Mr. Stewart",
+    "Prestongrange",
+    "Prince Charlie",
+    "Rob",
+    "Robin"
    ]
   },
   {
@@ -703,6 +1044,21 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2926,
+   "passages": [
+    "We came to an anchor about half-past eleven, outside the harbour of Helvoetsluys, in a place where the sea sometimes broke and the ship pitched outrageously.",
+    "She had asked of Captain Sang, she said, and the fare was but an English shilling.",
+    "Whereupon (I giving my arm to Catriona) we left the house of this unpalatable rascal."
+   ],
+   "mentions": [
+    "Captain Sang",
+    "Catriona",
+    "King James",
+    "Miss Drummond",
+    "Miss Grant",
+    "Mrs. Gebbie",
+    "Sandie"
    ]
   },
   {
@@ -723,6 +1079,21 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3824,
+   "passages": [
+    "By the course of these scattering thoughts I was brought suddenly face to face with a remembrance that, in the heat and haste of our departure, I had left Captain Sang to pay the ordinary.",
+    "As for talking of Miss Grant, I have no such a mind to it, and I believe it was yourself began it.",
+    "“And now, Davie,” said she, “what will you do with me at all events?”"
+   ],
+   "mentions": [
+    "Captain Sang",
+    "Catriona",
+    "Highland",
+    "King James",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. Davie"
    ]
   },
   {
@@ -736,6 +1107,59 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4203,
+   "passages": [
+    "The first thing in the morning I wrote word to Sprott to have her mails sent on, together with a line to Alan at his chief’s; and had the same despatched, and her breakfast ready, ere I waked her.",
+    "Out in the streets I felt more safe; I relaxed a little in my guardedness; and for one thing, there was no Heineccius.",
+    "Hard as I feigned to study, there was still some of my eyesight that spilled beyond the book upon Catriona."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Catriona",
+    "Miss Grant",
+    "Mr. Davie"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 2107,
+   "passages": [
+    "And offered me his large, fine hand, the which (recovering at the same time my post in the doorway, as if with some thought of resistance) I took him by doubtfully.",
+    "“But this is what I cannot understand the least,” said James.",
+    "“Why, very good,” said he, “and we shall make a man of you yet, Mr. David.”"
+   ],
+   "mentions": [
+    "Catriona",
+    "King James",
+    "Miss Drummond",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Drummond",
+    "Mr. Gebbie",
+    "Mr. Sprott",
+    "Prestongrange"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 3170,
+   "passages": [
+    "This was so done (I thought on purpose) that it was scarce possible there should be any parting salutation; but I observed she did not look at me, and set it down to terror of James More.",
+    "“Miss Drummond,” I said, and stuck, and made the same beginning once again, “I wish you could see into my heart,” I cried.",
+    "As for James, he paid not so much heed to us, or to anything in nature but his pocket, and his belly, and his own prating talk."
+   ],
+   "mentions": [
+    "Catriona",
+    "Highland",
+    "King James",
+    "Miss Drummond",
+    "Mr. David",
+    "Mr. Drummond"
    ]
   },
   {
@@ -749,6 +1173,44 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2418,
+   "passages": [
+    "Meanwhile, I had opened Miss Grant’s, and could not withhold an exclamation.",
+    "He reminded Catriona of an errand, and bid her attend to it.",
+    "“I was sure of it, I felt certain of you, David,” he cried, and reached out his hand to me."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Catriona",
+    "King James",
+    "Miss Drummond",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. David",
+    "Mr. Drummond",
+    "Mr. Stewart",
+    "Rankeillor"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 3446,
+   "passages": [
+    "She looked to James More, who nodded, and at that, like a trained soldier, she turned to go with me.",
+    "Come,” said I, “back to the house with us; let us be done with it, let me be done with the whole Hieland crew of you!",
+    "“By your leave, Miss Drummond,” said I, “I must speak to your father by myself.”"
+   ],
+   "mentions": [
+    "Catriona",
+    "David",
+    "King James",
+    "Miss Drummond",
+    "Mr. Balfour",
+    "Mr. Davie",
+    "Mr. Drummond"
    ]
   },
   {
@@ -769,6 +1231,20 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2689,
+   "passages": [
+    "This was to England and to see Lord Holderness; and it has always been a bitter thought that my good money helped to pay the charges of the same.",
+    "“You will now be enjoying the society of my old comrade Mr. Stewart,” he wrote.",
+    "But if that was like to be my part, I found that at least I was not alone in it; for, James More returning suddenly, the girl was changed into a piece of stone."
+   ],
+   "mentions": [
+    "Alan Breck",
+    "Catriona",
+    "David",
+    "King James",
+    "Mr. Davie",
+    "Mr. Stewart"
    ]
   },
   {
@@ -810,6 +1286,29 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 6135,
+   "passages": [
+    "Scarce any road came by there; but a number of footways travelled among the bents in all directions up to Mr. Bazin’s door.",
+    "The blood rose in her face; she came close up and pressed upon me, holding my hand: and it was so that we awaited Alan.",
+    "“My dear, I have done with him,” said Alan, and went, and sat on a table, with his arms crossed and the sword naked in his hand."
+   ],
+   "mentions": [
+    "Advocate",
+    "Alan Breck",
+    "Bazin",
+    "Captain Palliser",
+    "Catriona",
+    "David",
+    "Highland",
+    "King James",
+    "Lord Advocate",
+    "Miss Grant",
+    "Mr. Balfour",
+    "Mr. Davie",
+    "Mr. Drummond",
+    "Mr. Stewart",
+    "Rob"
    ]
   }
  ]

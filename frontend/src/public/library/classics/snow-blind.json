@@ -1,7 +1,7 @@
 {
  "slug": "snow-blind",
  "rank": 304,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76689,
  "title": "Snow-blind",
  "author": "Albert M. Treynor",
@@ -95,6 +95,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2355,
+   "passages": [
+    "One night, more than twelve years ago, Bill Tearl had walked out from a sub-post somewhere in the then-uncharted Vermilion River country, and was never seen nor heard of again.",
+    "The hearing of the name Tearl choked him with a surging of emotion such as he would have felt if his brother’s sinewy hand had been laid suddenly upon his shoulder.",
+    "One draft was sent from Portland, another from Sitka, one from St. Johns, Newfoundland, two from Quebec, one from Kamchatka, Siberia."
    ]
   },
   {
@@ -115,6 +121,18 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2839,
+   "passages": [
+    "When Kitchener Tearl left New York the city was basking in a spell of sultry, Indian Summer weather that had lingered into late October.",
+    "He would have said yesterday that he did not know a word of any Indian language.",
+    "To-night, after the long lapse of years, Kitchener had looked again at his father’s revolver, and another man was wearing it."
+   ],
+   "mentions": [
+    "Bill Tearl",
+    "Jane",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -128,6 +146,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2239,
+   "passages": [
+    "The leader, a red-furred Chinook cross called Buzz-saw, walked back through his team-mates and left them on their backs, howling.",
+    "By the time Kit had scrambled across the slide, he had straightened again and was ready to send his team onward.",
+    "At first Kitchener supposed that the man had decided to rid himself of his traveling mate and had sneaked away into the night."
+   ],
+   "mentions": [
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -148,6 +178,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2093,
+   "passages": [
+    "Jerry had matured since Kit last saw him, and seemingly had grown in stature and taken on several more inches of girth.",
+    "“Did you make the varsity squad, Cocky-bird?” he asked, as he prodded his brother’s wiry muscles.",
+    "An hour or so on the shadowy side of daybreak Jerry at last decided mercifully that they had come far enough."
+   ],
+   "mentions": [
+    "Dad",
+    "Jane",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -168,6 +212,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1716,
+   "passages": [
+    "“Certainly,” said Kit, who was beginning to win back his self-possession.",
+    "“She told me her last name was Durand,” put in Jerry.",
+    "“Tall, stoop-shouldered party with scars on his face and head?” questioned Kit."
+   ],
+   "mentions": [
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Ottawa",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -188,6 +245,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3029,
+   "passages": [
+    "Twelve years ago this December, Dad went out on an inspection patrol and paid a little visit to the Saut Sauvage boys.",
+    "“I have this part of the story from Inspector Bowman, who, twelve years ago, was the sergeant in command at Saut Sauvage ,” said Jerry.",
+    "Not twenty miles below the police post, at a place called Great Owl Run, he found the woman with the lovely hair."
+   ],
+   "mentions": [
+    "Bill Tearl",
+    "Dad",
+    "Inspector Bowman",
+    "Inspector Tearl",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -201,6 +274,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3004,
+   "passages": [
+    "“Well?” said Kit, and then caught his breath as he felt a peculiar significance in the other’s manner.",
+    "He looked around to make sure that nothing was forgotten, and then faced Kit with a troubled scowl.",
+    "It gave him a queer, uplifting sensation to have her think that he was an officer of the Royal Canadian Police."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Dad",
+    "Inspector Bowman",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -217,6 +306,22 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3959,
+   "passages": [
+    "As Kit turned the paper over his finger he was stricken by a sudden recollection.",
+    "Miss Durand left her place behind the sledge and came forward among the panting dogs.",
+    "Then with a faint, tired “good night” the girl crept into the tent. “’Night,” said Kit curtly."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl",
+    "Ottawa",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -230,6 +335,41 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3912,
+   "passages": [
+    "Diane Durand left her tent flap open to catch the rays of heat, and Kit snuggled down by the snoring dogs, where the reflected warmth reached the wall of rock.",
+    "Without thinking what he did, Kit’s arm slid around her waist, and she did not try to move.",
+    "In an access of horror Kit spread wide the garment and brought his lamp to bear."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Diane Durand",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 4195,
+   "passages": [
+    "The numbing realization left Kit without any sense of discretion.",
+    "There are no gentle disciples of Gautama left in the world to feed themselves to female tigers.",
+    "Without a backward glance Kit passed out of the cabin and strode off alone into the blustering night."
+   ],
+   "mentions": [
+    "Diane Durand",
+    "Inspector Tearl",
+    "Jane",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl"
    ]
   },
   {
@@ -273,6 +413,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2914,
+   "passages": [
+    "The Chippewyans called him Giffard Noondea , which in their language meant “the weasel,” and was not a complimentary nickname.",
+    "“No rabbits?” asked Devon with a suspicious glance towards the singing pot.",
+    "The word must have gone down the other direction through Fort Resolution and Simpson, and finally reached the inspector."
+   ],
+   "mentions": [
+    "Inspector Bowman",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -293,6 +443,47 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2357,
+   "passages": [
+    "“I’m looking for a man who calls himself Jim Durand,” he told his new fellows-at-arms.",
+    "But early this morning he suddenly turned east and entered that Yellow-Knife village by the long lake.",
+    "If the Indians knew they were the subject of conversation they gave no sign."
+   ],
+   "mentions": [
+    "Bent",
+    "Devon",
+    "Diane Durand",
+    "Inspector Bowman",
+    "Jean Bruyas",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl",
+    "Sergeant Buck Tearl"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2443,
+   "passages": [
+    "Great Owl Run stood at the head of one of these last-stand outposts of the great forests.",
+    "He knew now that Hell Bent was equipped with an extra, unidentified pair of raquettes.",
+    "The genial-featured Kit magically was gone, and in his place stood a hard-jawed, stern-eyed man, cool and nerveless and dangerous."
+   ],
+   "mentions": [
+    "Bent",
+    "Diane Durand",
+    "Giffard",
+    "Indians",
+    "Jean Bruyas",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Runt",
+    "Yellow Knife"
    ]
   },
   {
@@ -322,6 +513,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2539,
+   "passages": [
+    "How he guessed it Kit could not have said, but by some occult system of identification he discovered that one was a man and the other a woman.",
+    "“I can at least promise that I’ll investigate thoroughly before I—” Kit checked himself and looked out through the open door of the cabin.",
+    "He was aware of a light footstep behind him, and without looking around he knew it was Diane Durand standing at his elbow, one small hand firmly touching his back."
+   ],
+   "mentions": [
+    "Diane Durand",
+    "Giffard",
+    "Indians",
+    "Inspector Bowman",
+    "Kit",
+    "Kitchener Tearl"
    ]
   },
   {
@@ -335,6 +540,119 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2873,
+   "passages": [
+    "He not only admitted killing the Yellow-Knife brave, but he told all about it in picturesque detail.",
+    "So he sat tensely now and waited, and Kit knew by the look of him that anything that happened to the occupants of the cabin would be all right with Giffard.",
+    "For a few seconds the Indians seemed to stop breathing, and they looked at Kit like so many petrified men."
+   ],
+   "mentions": [
+    "Diane Durand",
+    "Giffard",
+    "Indians",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Runt",
+    "Tom Salmonfish",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 3833,
+   "passages": [
+    "In spite of himself he secretly felt the same sympathy and liking for Oogly that Diane Durand frankly expressed.",
+    "Kitchener reached forward suddenly, and with the point of his knife cut two narrow slits in the Esquimau’s skin shirt.",
+    "She knew perfectly well that his staying had nothing to do with the dead Yellow Knife."
+   ],
+   "mentions": [
+    "Diane Durand",
+    "Esquimau",
+    "Giffard",
+    "Indians",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Yellow Knife",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1814,
+   "passages": [
+    "For the first time Kit was brought to a full appreciation of his own danger.",
+    "He thought of Jerry and Bill Tearl and Hell Bent and his heart was hardened.",
+    "He heard voices talking by the still-smoldering fireplace—Diane and Oogly, and then Mayauk’s drowsy greeting."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Diane Durand",
+    "Esquimau",
+    "Indians",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Yellow Knife",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3721,
+   "passages": [
+    "Kitchener seldom left the Great Owl woods in the daylight, and he never showed himself in the open.",
+    "Without thought or actual intention Kit took one of them into his, and doubled her fingers under his warm palm.",
+    "And then, just as he finally dropped off into a doze, Oogly came back from his night’s fishing."
+   ],
+   "mentions": [
+    "Bent",
+    "Devon",
+    "Diane Durand",
+    "Esquimau",
+    "Giffard",
+    "Indians",
+    "Jean Bruyas",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2933,
+   "passages": [
+    "Scarcely realizing what he was doing, Kit ducked under the water and came up with a bulging, slimy sack in his hand.",
+    "Kit took his leave without any misgivings, confident that the Esquimau would never fail him.",
+    "The rear storeroom, with its cots for guests, was turned over to Diane and Mayauk."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Devon",
+    "Diane Durand",
+    "Esquimau",
+    "Indians",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Sergeant Buck Tearl",
+    "Yellow Knives"
    ]
   },
   {
@@ -355,6 +673,23 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2731,
+   "passages": [
+    "He saw the half-tone photo in the upper corner, the strong-jawed, bold-eyed likeness of his brother Jerry.",
+    "“I’ll take him down,” said Devon, whose seniority gave him a slight advantage.",
+    "His slyly puckered eyes brought their message for Kit alone."
+   ],
+   "mentions": [
+    "Devon",
+    "Diane Durand",
+    "Esquimau",
+    "Jane",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Sergeant Buck Tearl"
    ]
   },
   {
@@ -368,6 +703,90 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4111,
+   "passages": [
+    "While he didn’t precisely approve of Oogly’s methods, he at least saw no reason to be stupidly quixotic over fortune’s sending.",
+    "And it was decided that Mayauk and Uttaktuak should remain behind under the protection of the police.",
+    "The Great Owl forest had been left so far in the rear that not even a smudge of color showed against the field of snow."
+   ],
+   "mentions": [
+    "Bent",
+    "Devon",
+    "Diane Durand",
+    "Esquimau",
+    "Indians",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Mayauk",
+    "Oogly",
+    "Yellow Knife",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3087,
+   "passages": [
+    "The sound of that one shot, out of all the pistol shots Kit had ever heard, lingered in his head with a reëchoing of horror.",
+    "Then, with Diane’s note buttoned in his shirt pocket, he crept back into his fur pouch and went to sleep.",
+    "One went above him, turning end over end, buzzing like a June-bug."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Diane Durand",
+    "Esquimau",
+    "Indians",
+    "Kit",
+    "Oogly",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 1829,
+   "passages": [
+    "“Who the hell did you think it was?” asked the bright, mocking voice that Kit would have known anywhere, anytime, in any world or state of existence.",
+    "“Bent’s square-meshed tracks went to the cabin,” Kit ruminated.",
+    "And Bent came and settled it for keeps by killing this other chap when he was asleep."
+   ],
+   "mentions": [
+    "Bent",
+    "Dad",
+    "Esquimau",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1747,
+   "passages": [
+    "“I found him on Queen Maud Sea, sitting by a seal hole with a spear in his hand,” said Jerry.",
+    "It’s the old six shooter your men gave you when you left to take command of the outpost at Saut Sauvage .",
+    "He heard the clean report of a small-caliber rifle whip back above the line of sledges, and at the same instant he heard Jerry’s anguished cry."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Dad",
+    "Esquimau",
+    "Inspector Tearl",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Yellow Knives"
    ]
   },
   {
@@ -381,6 +800,125 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1576,
+   "passages": [
+    "They rushed the sledge up the terrace, lifted it with its baggage, and stood it on top of Kit’s sledge.",
+    "He was no Esquimau, either in thought or in speech, but a determined white man at bay, fighting for his life.",
+    "Inspector Bill Tearl tried to advance on his weaving legs, and then toppled and went down slowly and solemnly as a crumbling tree-trunk, and lay still with his face towards the midmost sledge."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Dad",
+    "Diane Durand",
+    "Esquimau",
+    "Giffard",
+    "Jean Bruyas",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2493,
+   "passages": [
+    "They must have been a couple of the guides that came back from the musk-ox country, along with Hell Bent.",
+    "“The man I met down at the Chippewyan village, weeks and weeks ago!” burst out Kit.",
+    "“The man who disposed of Durand took the gun and his snowshoes,” Kit ruminated."
+   ],
+   "mentions": [
+    "Bent",
+    "Dad",
+    "Diane Durand",
+    "Giffard",
+    "Jean Bruyas",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2573,
+   "passages": [
+    "Evidently it was the white man who had incited the Yellow Knives to the pitch of daring that brought them out from their cover.",
+    "And at Kit’s back stood the hard-jowled Jerry, whose potentialities as a fighter still must be reckoned with.",
+    "The Yellow Knives, with cynical unconcern, had left their white companion as he had fallen."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Dad",
+    "Devon",
+    "Diane Durand",
+    "Giffard",
+    "Indians",
+    "Inspector Tearl",
+    "Jean Bruyas",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Sergeant Buck Tearl",
+    "Tom Salmonfish",
+    "Yellow Knife",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 3093,
+   "passages": [
+    "Kit knew now that the stranger he had met at the police shack was Hell Bent.",
+    "He ought to have asked Jerry before he left.",
+    "He no longer heard Shedim, but there was something else—not far away—rhythmic thuds of chopping, an ax blade ringing in wood."
+   ],
+   "mentions": [
+    "Bent",
+    "Diane Durand",
+    "Indians",
+    "Jerry",
+    "Kit",
+    "Kitchener Tearl",
+    "Yellow Knives"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1890,
+   "passages": [
+    "“He was chopping down the door of the cabin,” Diane told him, and shivered.",
+    "It was he who put me up to the masquerading business, and sent me on the trail of Jim Durand, mistaking him for Hell Bent.",
+    "He didn’t want to tell her now of the body that Jerry had found in the river."
+   ],
+   "mentions": [
+    "Bent",
+    "Bill Tearl",
+    "Dad",
+    "Devon",
+    "Diane Durand",
+    "Jerry",
+    "Jim",
+    "Kit",
+    "Kitchener Tearl",
+    "Oogly",
+    "Ottawa",
+    "Pettijohn",
+    "Sergeant Buck Tearl"
    ]
   }
  ]

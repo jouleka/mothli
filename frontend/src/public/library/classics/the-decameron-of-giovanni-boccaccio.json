@@ -1,7 +1,7 @@
 {
  "slug": "the-decameron-of-giovanni-boccaccio",
  "rank": 208,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 23700,
  "title": "The Decameron of Giovanni Boccaccio",
  "author": "Giovanni Boccaccio",
@@ -83,6 +83,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 8647,
+   "passages": [
+    "If it happen thus (as God grant it may) let them render thanks therefor to Love, who, by loosing me from his bonds, hath vouchsafed me the power of applying myself to the service of their pleasures.",
+    "Why are we more sluggish and slower to provide for our safety than all the rest of the townsfolk?",
+    "Wherefore, if they be disposed to come, verily we may say with Pampinea that fortune is favourable to our going."
    ]
   },
   {
@@ -121,6 +127,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 5073,
+   "passages": [
+    "'Then,' said Master Ciappelletto, 'since you certify me of this, I will tell you; I am yet a virgin, even as I came forth of my mother's body.",
+    "'Alack, sir,' answered the sick man, 'you, who seem to me a man of God, how can you say such words?",
+    "Then said the friar, 'Tell it me in all assurance, for I promise thee to pray God for thee."
    ]
   },
   {
@@ -155,6 +167,15 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1685,
+   "passages": [
+    "As I have heard tell, gracious ladies, there was once in Paris a great merchant and a very loyal and upright man, whose name was Jehannot de Chevigné and who was of great traffic in silks and stuffs.",
+    "Bethink thee that the prelates there are even such as those thou mayst have seen here, and indeed so much the better as they are nearer unto the Chief Pastor.",
+    "Then, after Abraham had rested some days, Jehannot asked him how himseemed of the Holy Father and of the cardinals and others of his court."
+   ],
+   "mentions": [
+    "Pamfilo"
    ]
   },
   {
@@ -168,6 +189,33 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1117,
+   "passages": [
+    "He to whom the ring was left by him held a like course with his own descendants and did even as his father had done."
+   ],
+   "mentions": [
+    "Filomena",
+    "Jew",
+    "Neifile"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 1466,
+   "passages": [
+    "This is a handsome wench and is here unknown of any in the world.",
+    "If I can bring her to do my pleasure, I know not why I should not do it.",
+    "Accordingly, coming forth of his hiding-place, he stealthily betook himself to a crevice, through which he both heard and saw all that the abbot did and said."
+   ],
+   "mentions": [
+    "Abraham",
+    "Dioneo",
+    "Filomena",
+    "Jehannot",
+    "Melchizedek"
    ]
   },
   {
@@ -188,6 +236,27 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1095,
+   "passages": [
+    "The king came at the appointed time and was received by the lady with great honour and rejoicing."
+   ],
+   "mentions": [
+    "Dioneo"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 985,
+   "passages": [
+    "The friar asked him if he had heard mass that morning, whereto he promptly answered, 'Ay have I, sir.",
+    "'Certes,' replied the good man, 'I doubt not of aught that I heard, but do firmly believe all to be true.",
+    "'And what was it that moved thee to such compassion of us?' asked the inquisitor."
+   ],
+   "mentions": [
+    "Fiammetta"
    ]
   },
   {
@@ -215,6 +284,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1805,
+   "passages": [
+    "But Messer Cane had taken it into his mind that what thing soever he might give him were far worse bestowed than if it had been thrown into the fire, nor of this did he bespeak him or let tell him aught.",
+    "It was answered him that he was then at a place of his maybe half a dozen miles thence; wherefore Primasso thought to be there at dinner-time, by starting in the morning betimes.",
+    "Accordingly, the seneschal, having set the tables, let tell the Abbot that, whenas it pleased him, the meat was ready."
    ]
   },
   {
@@ -235,6 +310,24 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 901,
+   "passages": [
+    "Quoth Messer Ermino, not looking for such an answer as he got, 'I pray you tell me what it is.",
+    "Whereto Guglielmo promptly replied, 'Cause Liberality to be here depictured."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 430,
+   "passages": [
+    "…Day the First THE KING OF CYPRUS, TOUCHED TO THE QUICK BY A GASCON LADY, FROM A MEAN-SPIRITED PRINCE BECOMETH A MAN…"
+   ],
+   "mentions": [
+    "Elisa",
+    "Lauretta"
    ]
   },
   {
@@ -255,6 +348,20 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 2711,
+   "passages": [
+    "It is not many years since there lived (and belike yet liveth) at Bologna a very great and famous physician, known by manifest renown to well nigh all the world.",
+    "In which case, I should be the one chosen of you and the others would be turned away.",
+    "Supper ended, the queen called for instruments of music and bade Lauretta lead up a dance, whilst Emilia sang a song, to the accompaniment of Dioneo's lute."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Elisa",
+    "Filomena",
+    "Lauretta",
+    "Neifile",
+    "Pampinea"
    ]
   },
   {
@@ -303,6 +410,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1897,
+   "passages": [
+    "The device pleased Marchese and Stecchi and they went forth of the inn without delay, all three.",
+    "Which when the people saw, they set up such an outcry in praise of Saint Arrigo as would have drowned the very thunder.",
+    "So saying, they laid hold of Martellino and pulled him down from the place where he lay."
    ]
   },
   {
@@ -337,6 +450,16 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2476,
+   "passages": [
+    "True, I use, instead thereof, the Dirupisti or the Intemerata or the De Profundis , the which, according to that which a grandmother of mine used to tell me, are of singular virtue.",
+    "The maid went thither and aided by the clearness of the air, saw Rinaldo in his shirt and barefoot, sitting there, as hath been said, and trembling sore; whereupon she asked him who he was.",
+    "Then, the table being laid, Rinaldo, at the lady's instance, washed his hands and sat down with her to supper."
+   ],
+   "mentions": [
+    "Martellino",
+    "Neifile"
    ]
   },
   {
@@ -359,6 +482,18 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3318,
+   "passages": [
+    "Nor yet (though this was said half aside) was the lady reputed foolish, who had known how to take the good God had sent her in her own house.",
+    "As thou mayst see, I am a woman and not a man, and having left home a maid, I was on my way to the Pope, that he might marry me.",
+    "Then, glad beyond measure, he took to the road again with the abbot and his company and came after many days to Rome."
+   ],
+   "mentions": [
+    "Filostrato",
+    "Julian",
+    "Pampinea",
+    "Rinaldo"
    ]
   },
   {
@@ -372,6 +507,18 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "This man, then, having, after the usance of merchants, laid his plans, bought a great ship and freighting it all of his own monies with divers merchandise, repaired therewith to Cyprus.",
+    "He had not lain there long when two great Genoese carracks, coming from Constantinople, made their way with great difficulty into the little harbour, to avoid that from which himself had fled.",
+    "He had some knowledge of these matters and seeing them, knew them to be of great value; wherefore he praised God, who had not yet forsaken him, and was altogether comforted."
+   ],
+   "mentions": [
+    "Count Alessandro",
+    "Genoese",
+    "Lauretta",
+    "Pampinea"
    ]
   },
   {
@@ -413,6 +560,17 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 5061,
+   "passages": [
+    "He arrived there one Sunday evening, towards vespers, and having taken counsel with his host, sallied forth next morning to the market, where he saw great plenty of horses.",
+    "Whereupon Andreuccio, in his desperation, answered that he was ready.",
+    "What became of Andreuccio, when he found himself in this plight, you may all imagine for yourselves."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Landolfo",
+    "Lauretta"
    ]
   },
   {
@@ -481,6 +639,18 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 5246,
+   "passages": [
+    "Madam Beritola, going up, like the rest, into the island and finding a remote and solitary place, addressed herself to make moan for her Arrighetto, all alone there.",
+    "Accordingly, the two boys and their nurse abode patiently in Messer Guasparrino's house several years, ill-clad and worse shod and employed about the meanest offices.",
+    "'My father's name,' answered Giannotto, 'I may now safely make known, since I find myself in the peril whereof I was in fear, an I discovered it."
+   ],
+   "mentions": [
+    "Andreuccio",
+    "Fiammetta",
+    "King Charles",
+    "Sicilian"
    ]
   },
   {
@@ -578,6 +748,17 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 8453,
+   "passages": [
+    "Pericone had a brother by name Marato, five-and-twenty years of age and fair and fresh as a rose, who saw her and she pleased him mightily.",
+    "Some, who, taking the alert, had run to arms, he slew and having burnt the whole place, carried the booty and captives on board the ships and returned to Smyrna.",
+    "If aught remain to be said, let Antigonus, who hath ofttimes heard from me these adventures, recount it."
+   ],
+   "mentions": [
+    "Genoese",
+    "Madam Beritola",
+    "Pamfilo"
    ]
   },
   {
@@ -612,6 +793,17 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 6204,
+   "passages": [
+    "But, leaving that be for the present, after they had laughed at Pamfilo's last words, the queen, seeing his story ended, turned to Elisa and bade her follow on with one of hers.",
+    "This, in brief, is what came of the two innocent children of the Count of Antwerp, left by him for lost.",
+    "Jamy, hearing first what the count said and after seeing what Perrot did, was overcome at once with such wonderment and such gladness that he scarce knew what he should do."
+   ],
+   "mentions": [
+    "Alatiel",
+    "Elisa",
+    "Pamfilo"
    ]
   },
   {
@@ -660,6 +852,19 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 5045,
+   "passages": [
+    "Bernabo, some little nettled, replied that not the emperor, but God, who could somewhat more than the emperor, had vouchsafed him the favour in question.",
+    "The lady, seeing the knife and hearing these words, was all dismayed and said, 'Mercy, for God's sake!",
+    "'Sir,' answered Ambrogiuolo, 'I laugh not at that; nay, but at the way I came by them."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Elisa",
+    "Filomena",
+    "Genoese",
+    "Soldan"
    ]
   },
   {
@@ -682,6 +887,21 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 5062,
+   "passages": [
+    "Accordingly he set out by sea and coming to Monaco, there both saw and was seen of the lady, who told it to Paganino that same evening and acquainted him with her intent.",
+    "Messer Ricciardo, hearing these words, was distressed beyond endurance and said, whenas he saw she had made an end of speaking.",
+    "Whereupon let each think to tell somewhat that may be useful or at least entertaining to the company, saving always Dioneo his privilege."
+   ],
+   "mentions": [
+    "Ambrogiuolo",
+    "Bernabo",
+    "Dioneo",
+    "Filostrato",
+    "Love",
+    "Neifile",
+    "Pampinea"
    ]
   },
   {
@@ -695,6 +915,12 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2647,
+   "passages": [
+    "However, foreseeing that he would fail of his purpose, if he discovered aught thereof to Nuto, he said to the latter, 'Egad, thou didst well to come away.",
+    "'Speak in all assurance,' answered the other, 'for certes I will never tell it to any.",
+    "'Oh, as for that,' answered the first, 'how many things are promised Him all day long, whereof not one is fulfilled unto Him!"
    ]
   },
   {
@@ -708,6 +934,32 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2057,
+   "passages": [
+    "You left me but now, after having taken pleasure of me beyond your wont, and do you return so soon?",
+    "Quoth Agilulf, 'And it pleaseth me to follow your counsel, wherefore for the nonce I will get me gone again, without giving you more annoy.",
+    "Agilulf, then, having examined many and found none whom he judged to be he of whom he was in quest, came presently to the horsekeeper and feeling his heart beat high, said in himself, 'This is the man."
+   ],
+   "mentions": [
+    "Filostrato",
+    "Masetto",
+    "Pampinea"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 3741,
+   "passages": [
+    "Quoth the lady, 'I beseech you thereof for God's sake, and should he deny, prithee scruple not to tell him that it was I who told you this and complained to you thereof.",
+    "See, here they are, for she herself brought them to me, weeping; look if thou knowest them.",
+    "'I know not,' answered the gentleman; 'but wherever it was, the news thereof hath reached you mighty early."
+   ],
+   "mentions": [
+    "Filomena",
+    "Pampinea"
    ]
   },
   {
@@ -742,6 +994,17 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 2030,
+   "passages": [
+    "Whereupon quoth the monk, 'Since thou promisest me this, I will e'en discover it to thee.",
+    "Accordingly, having by this said an hundred of his Paternosters, he made a stop there and without moving, called to his wife to know what she did.",
+    "The lady, who was of a waggish turn and was then belike astride of San Benedetto his beast or that of San Giovanni Gualberto, answered, 'I' faith, husband mine, I toss as most I may."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Filomena",
+    "Pamfilo"
    ]
   },
   {
@@ -762,6 +1025,18 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 2352,
+   "passages": [
+    "Accordingly, moved by covetise, Messer Francesco let call Il Zima to him and sought of him his palfrey by way of sale, so he should proffer it to him as a gift.",
+    "'Nay, sir' answered Il Zima; 'for you promised to let me speak with your lady and you have caused me speak with a marble statue.",
+    "The lady, left free in her house, called to mind Il Zima's words and the love he bore her and the palfrey given for her sake and seeing him pass often by the house, said in herself, 'What do I?"
+   ],
+   "mentions": [
+    "Elisa",
+    "Fra Puccio",
+    "Messer Ricciardo",
+    "Pamfilo"
    ]
   },
   {
@@ -775,6 +1050,20 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 3363,
+   "passages": [
+    "The ladies and Catella fell to rallying him upon his new love, and he, feigning himself sore inflamed therewith, gave them the more occasion for discourse.",
+    "Catella, who went seeking that which she would fain not have found, caused herself to be brought to the chamber where Ricciardo was and entering with covered head, locked herself in.",
+    "Am I not as fair as Ricciardo's wife, thou villain?"
+   ],
+   "mentions": [
+    "Elisa",
+    "Fiammetta",
+    "Il Zima",
+    "Love",
+    "Messer Ricciardo",
+    "Naples"
    ]
   },
   {
@@ -811,6 +1100,16 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 6466,
+   "passages": [
+    "'Madam,' answered Tedaldo, 'I am of Constantinople and am but now come hither, being sent of God to turn your tears into laughter and to deliver your husband from death.",
+    "Moreover, I acknowledge my default without doubt to have been great in that which I wrought against Tedaldo; and an I might, I would gladly amend it on such wise as you have said; but how may this be done?",
+    "As soon as she saw it, she recognized it and answered, 'Ay, sir; I gave it to Tedaldo aforetime."
+   ],
+   "mentions": [
+    "Cyprus",
+    "Fiammetta"
    ]
   },
   {
@@ -824,6 +1123,16 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3868,
+   "passages": [
+    "But for this, speaking briefly, I see neither counsel nor remedy save one, the which is that Ferondo be cured of this jealousy.",
+    "Presently the monk brought him somewhat of meat and drink, which Ferondo seeing, 'What!' cried he.",
+    "'Sir,' replied Ferondo, 'so hath it indeed been said to me; only leave me do; for, as soon as I find her, I shall buss her, such goodwill do I bear her."
+   ],
+   "mentions": [
+    "Emilia",
+    "Lauretta"
    ]
   },
   {
@@ -860,6 +1169,16 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 3701,
+   "passages": [
+    "The said count had one little son, and no more, hight Bertrand, who was exceeding handsome and agreeable, and with him other children of his own age were brought up.",
+    "'And who is the damsel, my lord?' asked Bertrand; to which the king answered, 'It is she who hath with her medicines restored to us our health.",
+    "'Madam,' answered the gentlewoman, 'if the count love my daughter I know not; indeed he maketh a great show thereof."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Lauretta"
    ]
   },
   {
@@ -894,6 +1213,24 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 6561,
+   "passages": [
+    "She replied that, being inspired of God, she went seeking to enter into His service and was now in quest of one who should teach her how it behoved to serve Him.",
+    "Accordingly, she came ofttimes to Rustico and said to him, 'Father mine, I came here to serve God and not to abide idle; let us go put the devil in hell.",
+    "And he understood incontinent that nature was stronger than his wit and repented him of having brought the youth to Florence."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Fiammetta",
+    "Filomena",
+    "Filostrato",
+    "Florentine",
+    "Lauretta",
+    "Love",
+    "Masetto",
+    "Neifile",
+    "Pamfilo"
    ]
   },
   {
@@ -921,6 +1258,15 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 4082,
+   "passages": [
+    "At last, he gave her to wife to a son of the Duke of Capua, with whom having abidden a little while, she was left a widow and returned to her father.",
+    "Would God, an thou must needs stoop to such wantonness, thou hadst taken a man sortable to thy quality!",
+    "The agony of his grief suffered not the prince to reply; whereupon the young lady, feeling herself come to her end, strained the dead heart to her breast and said, 'Abide ye with God, for I go hence."
+   ],
+   "mentions": [
+    "Love"
    ]
   },
   {
@@ -985,6 +1331,19 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 3924,
+   "passages": [
+    "\"Who, then, are you?\" asked I; and he replied that he was the angel Gabriel.",
+    "Then said Fra Alberto, 'Madam, you speak sagely and I will without fail take order with him of that which you tell me.",
+    "Then, after much prating, the lady returned home and Fra Alberto paid her many visits in angel-form, without suffering any hindrance."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Filostrato",
+    "Ghismonda",
+    "Guiscardo",
+    "Pampinea"
    ]
   },
   {
@@ -1012,6 +1371,17 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 2671,
+   "passages": [
+    "The names of the two elder were the one Ninetta and the other Maddalena and the third called Bertella.",
+    "Restagnone, noting this (it having been shown him of Ninetta), bethought himself that he might make shift to supply his own lack by means of the newcomers' love.",
+    "Meanwhile, Ninetta, who well enough knew her sisters' mind, with soft words inflamed them with such a liking for the venture that themseemed they might not live to see the thing accomplished."
+   ],
+   "mentions": [
+    "Filostrato",
+    "Lauretta",
+    "Pampinea"
    ]
   },
   {
@@ -1046,6 +1416,18 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 1951,
+   "passages": [
+    "Guglielmo, the Second, King of Sicily, had (as the Sicilians pretend) two children, a son called Ruggieri and a daughter called Costanza.",
+    "Her messenger did his errand excellent well and returned to Tunis, whilst Gerbino, hearing this and knowing that his grandfather had given the King of Tunis assurance, knew not what to do.",
+    "At last, Gerbino, seeing that he did little to the purpose, took a little vessel he had brought with him out of Sardinia and setting fire therein, thrust it with both the galleys aboard the ship."
+   ],
+   "mentions": [
+    "Elisa",
+    "Lauretta",
+    "Love",
+    "Ninetta"
    ]
   },
   {
@@ -1059,6 +1441,18 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 1477,
+   "passages": [
+    "An thou question of him with Lorenzo, that thou askest thus more, we will make thee such answer as thou deservest.",
+    "Then, having discovered to her the place where they had buried him, he charged her no more call him nor expect him and disappeared; whereupon she awoke and giving faith to the vision, wept bitterly.",
+    "Accordingly, turning out the earth, they found the cloth and therein the head, not yet so rotted but they might know it, by the curled hair, to be that of Lorenzo."
+   ],
+   "mentions": [
+    "Elisa",
+    "Filomena",
+    "Gerbino",
+    "Naples"
    ]
   },
   {
@@ -1079,6 +1473,16 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 2907,
+   "passages": [
+    "Presently, as they abode thus, Gabriotto heaved a great sigh and embracing her said, 'Alas, my soul, help me, for I die!",
+    "The young lady, seeing this, drew him up into her lap and said, well nigh weeping, 'Alack, sweet my lord, what aileth thee?",
+    "Then, turning to his sons and his kinsfolk, he commanded that great and honourable obsequies should be prepared for Gabriotto."
+   ],
+   "mentions": [
+    "Filomena",
+    "Pamfilo"
    ]
   },
   {
@@ -1120,6 +1524,32 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 1573,
+   "passages": [
+    "Making a great outcry, he was heard of many who dwelt near the garden and who, running to the clamour, found Pasquino dead and swollen.",
+    "Happier yet, an ye went together to one same place!",
+    "But, so it may not avail to offend on this wise against any other, be it cut down even to the roots and cast into the fire."
+   ],
+   "mentions": [
+    "Emilia",
+    "Love",
+    "Pamfilo"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 2146,
+   "passages": [
+    "The youth hearkened diligently and answered curtly that he was nowise disposed to do this, for that he believed himself able to fare as well at Florence as another.",
+    "The girl, who was awake, would have cried out; but he said hastily, 'For God's sake, cry not, for I am thy Girolamo.",
+    "After a while the young woman, marvelling at his continence and fearing lest her husband should awake, began to say, 'Alack, Girolamo, why dost thou not get thee gone?"
+   ],
+   "mentions": [
+    "Emilia",
+    "Neifile"
    ]
   },
   {
@@ -1140,6 +1570,17 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1334,
+   "passages": [
+    "Then, commanding that none should dare make words of the matter, he remounted, it being now night, and returned to his castle.",
+    "When it was time, Sir Guillaume sat down to table with his wife and the viands came; but he ate little, being hindered in thought for the ill deed he had committed.",
+    "But God forfend that ever other victual should follow upon such noble meat the heart of so valiant and so courteous a gentleman as was Sir Guillaume de Guardestaing!"
+   ],
+   "mentions": [
+    "Dioneo",
+    "Neifile",
+    "Roussillon"
    ]
   },
   {
@@ -1162,6 +1603,20 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 4892,
+   "passages": [
+    "Quoth the lady, 'And where can we put him, so it may not be suspected, whenas he shall be seen to-morrow morning, that he hath been brought out hence?",
+    "On this wise, as you may see, I conclude that Ruggieri was transported whereas he was found; but how he came to life again I cannot divine.",
+    "'In what?' asked the doctor, and she, never giving over weeping, answered, 'Sir, you know what manner young man is Ruggieri da Jeroli."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Fiammetta",
+    "Filomena",
+    "Filostrato",
+    "Love",
+    "Pamfilo"
    ]
   },
   {
@@ -1217,6 +1672,16 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 4309,
+   "passages": [
+    "The time coming the covenanted nuptials of Iphigenia and the bridegroom having sent for her, Cimon said to himself, 'Now, O Iphigenia, is the time to prove how much thou are beloved of me.",
+    "The bride, after much honour done of her father to the bridegroom's friends, took ship with the latter, who turned their prow towards Rhodes and departed.",
+    "Ultimately, however, after long deliberation, honour gave place to love and he determined, come what might of it, to carry off Cassandra."
+   ],
+   "mentions": [
+    "Cyprus",
+    "Love"
    ]
   },
   {
@@ -1258,6 +1723,18 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 2448,
+   "passages": [
+    "You must know, then, dainty dames, that near unto Sicily is an islet called Lipari, wherein, no great while agone, was a very fair damsel called Costanza, born of a very considerable family there.",
+    "The king, who was a wise prince, was pleased with Martuccio's counsel and punctually following it, found himself thereby to have won his war.",
+    "Martuccio, seeing his mistress, abode awhile dumb for amazement, then said sighing, 'O my Costanza, art thou then yet alive?"
+   ],
+   "mentions": [
+    "Emilia",
+    "Pamfilo",
+    "Sicily",
+    "Tunis"
    ]
   },
   {
@@ -1271,6 +1748,16 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 2835,
+   "passages": [
+    "'Daughter mine,' answered the good man, 'this is not the way to go to Anagni; it is more than a dozen miles hence.",
+    "Then said the damsel, 'Since I can go no otherwhere, will it please you harbour me here to-night for the love of God?",
+    "Meanwhile Pietro abode, as woebegone as could be, in the oak, and towards the season of the first sleep, he saw a good score of wolves appear, which came all about his hackney, as soon as they saw him."
+   ],
+   "mentions": [
+    "Elisa",
+    "Emilia"
    ]
   },
   {
@@ -1298,6 +1785,17 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 2061,
+   "passages": [
+    "The damsel presently became aware thereof and without anywise seeking to shun the stroke, began on like wise to love him; whereat Ricciardo was mightily rejoiced.",
+    "Messer Lizio hearing all this from his wife, said, for that he was an old man and maybe therefore somewhat cross-grained, 'What nightingale is this to whose song she would sleep?",
+    "Whereupon Messer Lizio came forward and lifting the curtain, answered, 'We shall do well."
+   ],
+   "mentions": [
+    "Elisa",
+    "Filostrato",
+    "Messer Ricciardo"
    ]
   },
   {
@@ -1332,6 +1830,17 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 2202,
+   "passages": [
+    "Minghino, with his troop took up his quarters in the house of a friend of his, a neighbour of the young lady's; whilst Giannole and his friends stationed themselves at a little distance from the house.",
+    "And so neither could make other avoid the place; but Crivello, seeing the hour come that he had appointed with Giannole said in himself, 'What reck I of her?",
+    "But, before the fray was over, up came the town-captain's officers and arrested many of them; and amongst the rest Minghino and Giannole and Crivello were taken and carried off to prison."
+   ],
+   "mentions": [
+    "Emperor",
+    "Filostrato",
+    "Neifile"
    ]
   },
   {
@@ -1345,6 +1854,22 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 2217,
+   "passages": [
+    "Accordingly, they took her, for all she made a great outcry, and carrying her aboard the pinnace, made the best of their way to Calabria, where they fell to disputing of whose she should be.",
+    "Accordingly, he betook himself privily to La Cuba with certain of his servants and entering the pavilion, caused softly open the chamber wherein he knew the girl slept.",
+    "'With all my heart,' answered Ruggieri, laughing; 'I will do on such wise that thou shalt yet see her till thou grow weary of her sight."
+   ],
+   "mentions": [
+    "Landolfo",
+    "Love",
+    "Naples",
+    "Neifile",
+    "Pampinea",
+    "Ruggieri",
+    "Sicilian",
+    "Sicily"
    ]
   },
   {
@@ -1386,6 +1911,22 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 2788,
+   "passages": [
+    "Therewithal, Pietro, fearing for his life, bethought himself to flee and told her, to which she answered, 'An thou de part, I will without fail kill myself.",
+    "Violante, in order that no harm might come to Pietro, told her a story of her own devising, disguising the truth in other forms.",
+    "They had been much honoured by the noblemen of Trapani and especially by Messer Amerigo, and hearing those pass who led Pietro, they came to a window to see."
+   ],
+   "mentions": [
+    "Currado",
+    "Genoese",
+    "Lauretta",
+    "Love",
+    "Pampinea",
+    "Pietro",
+    "Sicily",
+    "Turks"
    ]
   },
   {
@@ -1399,6 +1940,16 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 2338,
+   "passages": [
+    "When the latter saw this, he cried out to him from afar off, saying, 'Nastagio, meddle not; suffer the dogs and myself to do that which this wicked woman hath merited.",
+    "Wherefore leave me to carry the justice of God into effect and seek not to oppose that which thou mayst not avail to hinder.",
+    "Meanwhile, Nastagio let make ready a magnificent banquet and caused set the tables under the pines round about the place where he had witnessed the slaughter of the cruel lady."
+   ],
+   "mentions": [
+    "Filomena",
+    "Lauretta"
    ]
   },
   {
@@ -1426,6 +1977,17 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 2518,
+   "passages": [
+    "The lad, having heard these offers many times repeated, said, 'Mother mine, an you could procure me to have Federigo's falcon, methinketh I should soon be whole.",
+    "Accordingly, the lady and her friend, arising, betook themselves to table and in company with Federigo, who served them with the utmost diligence, ate the good falcon, unknowing what they did.",
+    "Whereupon her brothers, making mock of her, said 'Silly woman that thou art, what is this thou sayest?"
+   ],
+   "mentions": [
+    "Dioneo",
+    "Filippo",
+    "Filomena"
    ]
   },
   {
@@ -1467,6 +2029,23 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 5231,
+   "passages": [
+    "He knew that I was a woman; why, then, did he take me to wife, if women were not to his mind?",
+    "The latter, knowing him for one whom he had long pursued for his lewd ends, asked him what he did there, whereto he answered him nothing, but prayed him for the love of God do him no harm.",
+    "'Go, then,' rejoined Pietro, 'contrive that we may sup, and after I will order this matter on such wise that thou shalt have no cause to complain."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Elisa",
+    "Emilia",
+    "Federigo",
+    "Filomena",
+    "Lauretta",
+    "Love",
+    "Pietro",
+    "Simona"
    ]
   },
   {
@@ -1480,6 +2059,15 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 625,
+   "passages": [
+    "She was called, then, Madam Oretta and was the wife of Messer Geri Spina.",
+    "'Nay, sir,' answered the lady, 'I pray you instantly thereof; indeed, it will be most agreeable to me."
+   ],
+   "mentions": [
+    "Pampinea",
+    "Spina"
    ]
   },
   {
@@ -1493,6 +2081,17 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 1349,
+   "passages": [
+    "Messer Geri, having seen him do thus one and two mornings, said on the third, 'How now, Cisti?",
+    "The man avouched again and again that he had, but, getting none other answer, returned to Messer Geri and reported it to him.",
+    "Then, that same day, he let fill a little cask with the like wine and causing carry it softly to Messer Geri's house, went presently thither and finding him there, said to him, 'Sir."
+   ],
+   "mentions": [
+    "Madam Oretta",
+    "Pampinea",
+    "Spina"
    ]
   },
   {
@@ -1513,6 +2112,19 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 711,
+   "passages": [
+    "The right mean in this was excellently well hit both by Madam Oretta's speech and Cisti's reply.",
+    "The thing after coming to be known everywhere, the sordid wretch of a husband reaped both loss and scorn, but the bishop, like a discreet man as he was, affected to know nothing of the matter."
+   ],
+   "mentions": [
+    "Cisti",
+    "Filomena",
+    "Florentine",
+    "Lauretta",
+    "Madam Oretta",
+    "Pampinea"
    ]
   },
   {
@@ -1540,6 +2152,17 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 940,
+   "passages": [
+    "He answered her, singing, and said, 'Thou shalt not have it from me, Mistress Brunetta, thou shalt not have it from me.",
+    "Whereat she, being vexed, said to him, 'By God His faith, an thou give it me not, thou shalt never have of me aught that shall pleasure thee.",
+    "This reply so tickled Currado that all his wrath was changed into mirth and laughter and he said, 'Chichibio, thou art in the right; indeed, I should have done it."
+   ],
+   "mentions": [
+    "Currado",
+    "Lauretta",
+    "Neifile"
    ]
   },
   {
@@ -1553,6 +2176,17 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 772,
+   "passages": [
+    "Yet, great as was his skill, he was not therefore anywise goodlier of person or better favoured than Messer Forese.",
+    "'Ay, sir,' answered Giotto forthright, 'methinketh he might e'en believe it whenas, looking upon you, he should believe that you knew your A B C."
+   ],
+   "mentions": [
+    "Chichibio",
+    "Neifile",
+    "Pamfilo",
+    "Pampinea"
    ]
   },
   {
@@ -1580,6 +2214,16 @@
      "from": 57,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 866,
+   "passages": [
+    "Piero, who was a discreet young man, having first heard Neri's argument, turned to Scalza and said to him, 'And thou, how canst thou prove this that thou affirmest?",
+    "You must know, then, that the Cadgers were made by God the Lord in the days when He first began to learn to draw; but the rest of mankind were made after He knew how to draw."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Giotto",
+    "Pamfilo"
    ]
   },
   {
@@ -1593,6 +2237,18 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 1065,
+   "passages": [
+    "However, he forbore from this, but could not refrain from seeking of the law of Prato that which it was not permitted him to accomplish with his own hand, to wit, the death of his wife.",
+    "Was it not far better to gratify withal a gentleman who loveth me more than himself, than to leave it waste or spoil?",
+    "Moreover, ere they departed thence, at the instance of the provost, they modified the cruel statute and left it to apply to those women only who should for money make default to their husbands."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Filostrato",
+    "Rinaldo",
+    "Scalza"
    ]
   },
   {
@@ -1606,6 +2262,14 @@
      "from": 59,
      "from_label": "Chapter 59"
     }
+   ],
+   "words": 567,
+   "passages": [
+    "…Day the Sixth FRESCO EXHORTETH HIS NIECE NOT TO MIRROR HERSELF IN THE GLASS, IF, AS SHE SAITH, IT IRKETH HER TO…"
+   ],
+   "mentions": [
+    "Emilia",
+    "Filostrato"
    ]
   },
   {
@@ -1619,6 +2283,14 @@
      "from": 60,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 852,
+   "passages": [
+    "But Messer Betto turned to them and said, 'It is you who are the crackbrains, if you have not apprehended him."
+   ],
+   "mentions": [
+    "Emilia",
+    "Florence"
    ]
   },
   {
@@ -1639,6 +2311,26 @@
      "from": 61,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 6060,
+   "passages": [
+    "Nevertheless, without changing colour, he raised his eyes and hands to heaven and said, so as to be heard of all, 'O God, praised be still thy puissance!",
+    "This story afforded unto all the company alike the utmost pleasure and solace, and it was much laughed of all at Fra Cipolla, and particularly of his pilgrimage and the relics seen and brought back by him.",
+    "They reached the palace betimes and there found the young men yet at play where they had left them; to whom quoth Pampinea, laughing."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Elisa",
+    "Emilia",
+    "Fiammetta",
+    "Florence",
+    "Gabriel",
+    "Guido",
+    "Licisca",
+    "Love",
+    "Pamfilo",
+    "Pampinea",
+    "Tuscany"
    ]
   },
   {
@@ -1659,6 +2351,18 @@
      "from": 62,
      "from_label": "Chapter 62"
     }
+   ],
+   "words": 1769,
+   "passages": [
+    "After waiting a little, Federigo knocked a second time, whereupon Gianni, marvelling, nudged his wife somewhat and said, 'Tessa, hearest thou what I hear?",
+    "'I say,' answered Gianni, 'that meseemeth there is a knocking at our door.",
+    "When they came thither, the lady said to Gianni, 'Do thou spit, whenas I shall bid thee."
+   ],
+   "mentions": [
+    "Federigo",
+    "Florence",
+    "Gianni",
+    "Neri"
    ]
   },
   {
@@ -1679,6 +2383,17 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 1774,
+   "passages": [
+    "Peronella, knowing her husband by his way of knocking, said to her lover, 'Alack, Giannello mine, I am a dead woman!",
+    "'Good lack, wife,' answered the husband, 'fret not thyself, for God's sake; thou shouldst be assured that I know what manner of woman thou art, and indeed this morning I have in part had proof thereof.",
+    "'Good,' replied the other and went his way; whereupon quoth Peronella to her husband, 'Since thou art here, come up and settle with him thyself."
+   ],
+   "mentions": [
+    "Emilia",
+    "Filostrato",
+    "Naples"
    ]
   },
   {
@@ -1699,6 +2414,19 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 2080,
+   "passages": [
+    "For which things, as well as for the souls of the simpletons who nourish them, there is need that God provide.",
+    "'Then,' said Fra Rinaldo, 'I, who am less akin to your child than is your husband, may lie with you even as doth he.",
+    "'Ay, sir,' answered the simpleton; whereupon, 'Then,' said the other, 'come hither."
+   ],
+   "mentions": [
+    "Cyprus",
+    "Elisa",
+    "Emilia",
+    "Filostrato",
+    "Rinaldo"
    ]
   },
   {
@@ -1719,6 +2447,34 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 1707,
+   "passages": [
+    "There was once, then, in Arezzo, a rich man called Tofano and he was given to wife a very fair lady, by name Madam Ghita, of whom, without knowing why, he quickly waxed jealous.",
+    "Tofano, on his side, flying into a rage, began to rail at her and bawl; whereupon the neighbours, hearing the clamour, arose, both men and women, and coming to the windows, asked what was to do.",
+    "Then, entering the house, they took the lady's gear and carried her off home with them, threatening Tofano with worse."
+   ],
+   "mentions": [
+    "Elisa",
+    "Lauretta",
+    "Love",
+    "Mistress Tessa"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 3217,
+   "passages": [
+    "Herseemed she half apprehended his meaning; but without saying otherwhat, she answered that she would do as he said.",
+    "The lady answered, 'It is well,' and betaking herself, as soon as she had leisure, to the hole in the wall, she made the wonted signal, which when Filippo heard, he came to her forthright.",
+    "She answered that she would not tell him, for that it was neither a just thing nor a seemly; whereupon, 'Vile woman that thou art!' cried he."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Filippo",
+    "Lauretta"
    ]
   },
   {
@@ -1739,6 +2495,17 @@
      "from": 67,
      "from_label": "Chapter 67"
     }
+   ],
+   "words": 1441,
+   "passages": [
+    "Meanwhile Messer Lambertuccio, hearing that her husband was gone abroad, took horse and repairing, all alone, to her house, knocked at the door.",
+    "Messer Lambertuccio putting his foot in the stirrup and mounting to horse, said nought but, 'Cock's body, I shall find him again otherwhere,' and made off.",
+    "The lady, withdrawing towards the chamber where Leonetto was, so he might hear her, answered, 'Sir, never had I the like of this fright."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Florence",
+    "Pampinea"
    ]
   },
   {
@@ -1773,6 +2540,18 @@
      "from": 68,
      "from_label": "Chapter 68"
     }
+   ],
+   "words": 2349,
+   "passages": [
+    "You must know, then, that there was once in Paris a Florentine gentleman, who was for poverty turned merchant and had thriven so well in commerce that he was grown thereby very rich.",
+    "Presently, Egano returned from fowling and being weary, betook himself to bed, as soon as he had supper, and after him the lady, who left the chamber-door open, as she had promised.",
+    "Then said the lady, 'Praised be God that he hath tried me with words and thee with deeds!"
+   ],
+   "mentions": [
+    "Filomena",
+    "Florentine",
+    "Madam Isabella",
+    "Pampinea"
    ]
   },
   {
@@ -1800,6 +2579,19 @@
      "from": 69,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 3138,
+   "passages": [
+    "When they came to Arriguccio's house, they entered and proceeded to mount the stair, whereupon Madam Sismonda, hearing them come, said, 'Who is there?",
+    "Her brothers told her briefly what they had heard from Arriguccio, twine and beating and all, whereupon she turned to him and said, 'Alack, husband mine, what is this I hear?",
+    "Her mother and brothers, seeing and hearing all this, turned upon her husband and said to him, 'What meanest thou, Arriguccio?"
+   ],
+   "mentions": [
+    "Anichino",
+    "Filomena",
+    "Florence",
+    "Madam Beatrice",
+    "Neifile"
    ]
   },
   {
@@ -1834,6 +2626,17 @@
      "from": 70,
      "from_label": "Chapter 70"
     }
+   ],
+   "words": 4262,
+   "passages": [
+    "Among his other servants he had a young man called Pyrrhus, who was sprightly and well bred and comely of his person and adroit in all that he had a mind to do, and him he loved and trusted over all else.",
+    "The lady turned to her husband and said, 'What saith Pyrrhus?",
+    "As for Nicostratus, he marvelled sore and said, 'Verily, Pyrrhus, methinketh thou dreamest."
+   ],
+   "mentions": [
+    "Love",
+    "Neifile",
+    "Pamfilo"
    ]
   },
   {
@@ -1861,6 +2664,21 @@
      "from": 71,
      "from_label": "Chapter 71"
     }
+   ],
+   "words": 2614,
+   "passages": [
+    "Whereto he answered, 'I am Tingoccio, who, according to the promise which I made thee, am come back to thee to give thee news of the other world.",
+    "This said and the day drawing near, 'Meuccio,' quoth he, 'abide with God, for I may no longer be with thee,' and was suddenly gone.",
+    "Quick, to thy bosom come me strain; The sheer thought bids me sing like lark at morn."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Elisa",
+    "Fiammetta",
+    "Filomena",
+    "Lauretta",
+    "Neifile",
+    "Rinaldo"
    ]
   },
   {
@@ -1874,6 +2692,17 @@
      "from": 72,
      "from_label": "Chapter 72"
     }
+   ],
+   "words": 1101,
+   "passages": [
+    "The other replied that he would well and straightway counted out to him the money.",
+    "Accordingly, I brought them presently back to thy lady here and gave them to her; wherefore look thou cancel my account.",
+    "Whereupon quoth Guasparruolo, 'Gulfardo, I am satisfied; get you gone and God go with you: I will settle your account aright."
+   ],
+   "mentions": [
+    "Filostrato",
+    "Love",
+    "Madam Filippa"
    ]
   },
   {
@@ -1903,6 +2732,17 @@
      "from": 73,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 2136,
+   "passages": [
+    "'So God give me good luck,' answered he, 'I came to abide with thee awhile, for that I met thy man going to town.",
+    "'Ay,' said Belcolore, 'you are all like this, great promisers, and after perform nothing to any.",
+    "'So God be mine aid, I had never thought it."
+   ],
+   "mentions": [
+    "Florence",
+    "Pamfilo",
+    "Soldan"
    ]
   },
   {
@@ -1937,6 +2777,19 @@
      "from": 74,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 3265,
+   "passages": [
+    "'And how many miles is it distant hence?' asked Calandrino; and Maso, 'How many? a million or more; you might count them all night and not know.",
+    "'I warrant you he is presently at home at dinner and hath left us to play the fool here, seeking black stones down the Mugnone.",
+    "Marry, who but we had been simple enough to believe that a stone of such virtue was to be found in the Mugnone?"
+   ],
+   "mentions": [
+    "Elisa",
+    "Florence",
+    "Mistress Tessa",
+    "Pamfilo",
+    "Soldan"
    ]
   },
   {
@@ -1957,6 +2810,16 @@
      "from": 75,
      "from_label": "Chapter 75"
     }
+   ],
+   "words": 2063,
+   "passages": [
+    "As all of you know, Fiesole, whose hill we can see hence, was once a very great and ancient city, nor, albeit it is nowadays all undone, hath it ever ceased to be, as it is yet, the seat of a bishop.",
+    "'Madam,' answered the rector, 'this shall not hinder us for a night or two, against I bethink me where we may foregather more at ease.",
+    "The lady called her and said to her, 'Harkye, Ciutazza, an thou wilt do me a service this night."
+   ],
+   "mentions": [
+    "Elisa",
+    "Emilia"
    ]
   },
   {
@@ -1970,6 +2833,40 @@
      "from": 76,
      "from_label": "Chapter 76"
     }
+   ],
+   "words": 1276,
+   "passages": [
+    "Maso on the other hand suffered not Ribi to speak, but bawled his loudest, whereupon the other but shouted the more.",
+    "So saying, they held him fast by the clothes on such wise that all who were in the court perceived that his breeches had been pulled down.",
+    "Whilst Maso, on his part, let go the mantle and said, 'Nay, I will e'en come hither again and again until such time as I find you not hindered as you seem to be this morning."
+   ],
+   "mentions": [
+    "Elisa",
+    "Emilia",
+    "Filostrato",
+    "Florence",
+    "Maso"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 2391,
+   "passages": [
+    "Now Calandrino had that very morning killed the pig and seeing them with the priest, called to them saying, 'You are welcome.",
+    "Whereupon Bruno came up to him and said softly, 'It is a marvel that thou hast been wise for once.",
+    "'Marry, then,' said Bruno, 'I am ready to go to Florence, to oblige thee, for the things aforesaid, so thou wilt give me the money."
+   ],
+   "mentions": [
+    "Bruno",
+    "Buffalmacco",
+    "Calandrino",
+    "Filomena",
+    "Filostrato",
+    "Florence",
+    "Maso",
+    "Mistress Tessa"
    ]
   },
   {
@@ -1990,6 +2887,18 @@
      "from": 78,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 9636,
+   "passages": [
+    "The maid promised freely and told the lady, who hearkened with the heartiest laughter in the world and said, 'Seest thou where yonder man cometh to lose the wit he hath brought back from Paris?",
+    "The maid did her errand well and diligently, which when the scholar heard, he was overjoyed and said in himself, 'Praised be Thou, my God!",
+    "The lady knew her husbandman's voice and calling him by name, said to him, 'For God's sake, fetch me my maid and contrive so she may come up hither to me."
+   ],
+   "mentions": [
+    "Calandrino",
+    "Florence",
+    "Love",
+    "Pampinea"
    ]
   },
   {
@@ -2010,6 +2919,16 @@
      "from": 79,
      "from_label": "Chapter 79"
     }
+   ],
+   "words": 1639,
+   "passages": [
+    "And Zeppa answered, 'Ay, indeed, I have seen more than I could wish.",
+    "The lady, fearing for herself and grown therefor mighty obedient, did as he bade her and Spinelloccio's wife, being much pressed by her and hearing that her own husband was to dine abroad, came hither.",
+    "Accordingly she opened it and therein Zeppa showed the lady her husband, saying, 'Here is the jewel I promised thee."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Pampinea"
    ]
   },
   {
@@ -2025,6 +2944,23 @@
      "from": 80,
      "from_label": "Chapter 80"
     }
+   ],
+   "words": 6606,
+   "passages": [
+    "Now Spinelloccio deserved it, and I mean to tell you of one who went seeking it for himself.",
+    "Here the physician took the words out of his mouth and breaking in, said to Bruno, 'What a thing it is to talk and consort with learned men!",
+    "Master Simone, who was all a-tremble for fear, knew not what to do, whether to mount or abide where he was."
+   ],
+   "mentions": [
+    "Bruno",
+    "Buffalmacco",
+    "Dioneo",
+    "Florence",
+    "Jew",
+    "Pampinea",
+    "Soldan",
+    "Spinelloccio",
+    "Zeppa"
    ]
   },
   {
@@ -2052,6 +2988,27 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 5797,
+   "passages": [
+    "The messenger returned to her mistress with this answer and it was appointed Salabaetto out of hand at what bagnio he should expect her on the ensuing day after vespers.",
+    "If I had the monies, God knoweth I would lend them to thee incontinent; but I have them not.",
+    "Yet am I so content, All speech were halt and feeble, did I try The least thereof with words to signify."
+   ],
+   "mentions": [
+    "Cyprus",
+    "Dioneo",
+    "Emilia",
+    "Filomena",
+    "Florence",
+    "Florentine",
+    "Lauretta",
+    "Love",
+    "Naples",
+    "Pamfilo",
+    "Pietro",
+    "Sicilian",
+    "Sicily"
    ]
   },
   {
@@ -2079,6 +3036,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2308,
+   "passages": [
+    "The maid carried their reply to the lady and she waited to see if they would be mad enough to do it.",
+    "Or what know I but maybe some enemy of mine hath procured me this, whom she belike loveth and seeketh to oblige therein?",
+    "Accordingly, he went on and presently coming to the sepulchre, opened it easily; which Alessandro hearing, abode still, albeit he was in great fear."
+   ],
+   "mentions": [
+    "Count Alessandro",
+    "Florence"
    ]
   },
   {
@@ -2092,6 +3059,17 @@
      "from": 83,
      "from_label": "Chapter 83"
     }
+   ],
+   "words": 1207,
+   "passages": [
+    "But, this continuing, it chanced one night that he was, without the knowledge of himself or his mistress, seen of one of the ladies of the convent to take leave of Isabetta and go his ways.",
+    "The young lady, shamefast and fearful, as feeling herself guilty, knew not what to answer and keeping silence, possessed the other nuns with compassion for her.",
+    "'Prithee, madam,' answered Isabetta, 'tie up your coif and after say what you will to me."
+   ],
+   "mentions": [
+    "Elisa",
+    "Filomena",
+    "Madam Francesca"
    ]
   },
   {
@@ -2119,6 +3097,21 @@
      "from": 84,
      "from_label": "Chapter 84"
     }
+   ],
+   "words": 1612,
+   "passages": [
+    "'Egad,' answered Nello, 'as for that I can't say; but thou seemest to me all changed; belike it is nothing.",
+    "Quoth Calandrino, 'I know not; nay, Nello told me but now that I seemed to him all changed.",
+    "When Calandrino heard this, he fell a-roaring for dolour and said, 'Woe's me!"
+   ],
+   "mentions": [
+    "Bruno",
+    "Buffalmacco",
+    "Calandrino",
+    "Elisa",
+    "Filostrato",
+    "Florence",
+    "Master Simone"
    ]
   },
   {
@@ -2139,6 +3132,18 @@
      "from": 85,
      "from_label": "Chapter 85"
     }
+   ],
+   "words": 1610,
+   "passages": [
+    "There were, then, in Siena, not many years ago, two (as far as age went) full-grown men, each of whom was called Cecco.",
+    "However, Fortarrigo still stood to it, as it were not spoken to him and said, 'Ecod, why wilt thou not better me these three shillings?",
+    "We shall yet reach Torrenieri betimes this evening."
+   ],
+   "mentions": [
+    "Ancona",
+    "Calandrino",
+    "Filostrato",
+    "Neifile"
    ]
   },
   {
@@ -2152,6 +3157,24 @@
      "from": 86,
      "from_label": "Chapter 86"
     }
+   ],
+   "words": 3216,
+   "passages": [
+    "'Comrade,' answered Calandrino, 'had I but some one to help me, I should fare well.",
+    "Presently, supper-time being come, the painters left work and went down into the courtyard, where they found Filippo and Niccolosa and tarried there awhile, to oblige Calandrino.",
+    "Calandrino, who could scarce stir, said, 'For God's sake, sweet my soul, let me buss thee."
+   ],
+   "mentions": [
+    "Bruno",
+    "Buffalmacco",
+    "Calandrino",
+    "Dame Tessa",
+    "Fiammetta",
+    "Filippo",
+    "Filostrato",
+    "Florence",
+    "Neifile",
+    "Nello"
    ]
   },
   {
@@ -2172,6 +3195,32 @@
      "from": 87,
      "from_label": "Chapter 87"
     }
+   ],
+   "words": 1874,
+   "passages": [
+    "The host, being very familiar with both of them, promptly opened the door and Pinuccio said to him, 'Look you, thou must needs harbour us this night.",
+    "Pinuccio, deeming himself beside Adriano, said, 'I tell thee there never was so sweet a creature as is Niccolosa.",
+    "He answered, 'Hearest thou not what he saith he hath done this night unto Niccolosa?"
+   ],
+   "mentions": [
+    "Calandrino",
+    "Florence",
+    "Niccolosa",
+    "Pamfilo"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 837,
+   "passages": [
+    "The lady shook her head and said, 'Who willeth thee ill, dreameth thee ill.",
+    "Marry, it were fine eating for him with blind folk and I should be a right simpleton an I saw not his drift and if I believed him!"
+   ],
+   "mentions": [
+    "Pamfilo",
+    "Pampinea"
    ]
   },
   {
@@ -2194,6 +3243,18 @@
      "from": 89,
      "from_label": "Chapter 89"
     }
+   ],
+   "words": 1377,
+   "passages": [
+    "'Have I aught else to say,' asked the huckster; and Ciacco answered, 'No; do but go and say this and after come back to me here with the flask and I will pay thee.",
+    "Ciacco, well pleased, paid him and rested not till he found Biondello, to whom quoth he, 'Hast thou been late at the Cavicciuoli Gallery?",
+    "'Even as thou of Messer Corso's lampreys,' replied the other; and Ciacco said, 'The thing resteth with thee henceforth."
+   ],
+   "mentions": [
+    "Filippo",
+    "Florence",
+    "Lauretta",
+    "Pampinea"
    ]
   },
   {
@@ -2221,6 +3282,56 @@
      "from": 88,
      "from_label": "Chapter 88"
     }
+   ],
+   "words": 2003,
+   "passages": [
+    "Solomon answered him, 'Love'; and this said, Melisso was straightway put forth and Giosefo told that for which he was there.",
+    "Then, the two young men being now about to depart, Giosefo asked a poor man, who sat at the bridge-head, how the place was called, and he answered, 'Sir, this is called Goosebridge.",
+    "This done, he returned to his friend and said to him, 'To-morrow we shall see what will be the issue of the counsel to go to Goosebridge."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Jerusalem",
+    "Love",
+    "Pampinea",
+    "Sir Biondello"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 2382,
+   "passages": [
+    "Pietro, who was somewhat dull of wit, believed what she said and falling in with her counsel, began, as best he knew, to importune Dom Gianni to teach him the trick.",
+    "Pietro, who had thitherto watched everything intently, seeing this last proceeding and himseeming it was ill done, said, 'Ho there, Dom Gianni, I won't have a tail there, I won't have a tail there!",
+    "'Because,' answered Dom Gianni, 'thou hadst not known for the first time to set it on so well as I."
+   ],
+   "mentions": [
+    "Dioneo",
+    "Emilia",
+    "Fiammetta",
+    "Filomena",
+    "Gianni",
+    "Love",
+    "Neifile",
+    "Pamfilo",
+    "Pietro"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 1182,
+   "passages": [
+    "The latter granted him the leave he sought and gave him one of the best and finest mules that ever was ridden, the which, for the long journey he had to make, was very acceptable to Messer Ruggieri.",
+    "Next morning, they being mounted and Ruggieri offering to ride towards Tuscany, the squire imparted to him the king's commandment, whereupon he incontinent turned back.",
+    "'My lord,' replied Ruggieri, 'I was not chagrined because I have gotten no largesse of you, for that I desire not to be richer than I am, but because you have on no wise borne witness to my merit."
+   ],
+   "mentions": [
+    "Ruggieri",
+    "Tuscany"
    ]
   },
   {
@@ -2248,6 +3359,17 @@
      "from": 93,
      "from_label": "Chapter 93"
     }
+   ],
+   "words": 1887,
+   "passages": [
+    "The abbot, hearing this, answered furiously that he would nowise do it, having nought to do with Ghino, but that he would fare on and would fain see who should forbid his passage.",
+    "The latter, hearing this talk, let part of it pass as idle and answered the rest very courteously, avouching that Ghino would visit him as quickliest he might.",
+    "Then, letting take of his many goods but a very few necessary things, and the like of his horses, he left all the rest to Ghino and returned to Rome."
+   ],
+   "mentions": [
+    "Abbot",
+    "Elisa",
+    "Florentine"
    ]
   },
   {
@@ -2268,6 +3390,18 @@
      "from": 94,
      "from_label": "Chapter 94"
     }
+   ],
+   "words": 2686,
+   "passages": [
+    "Accordingly, rising upon that motion, he took horse with a small company, without communicating his design to any, and came after three days whereas Nathan abode.",
+    "Meanwhile, Mithridanes arose and taking his bow and his sword, for other arms he had not, mounted to horse and made for the coppice, where he saw Nathan from afar go walking all alone.",
+    "'Then,' said Nathan, 'thou must do as I shall bid thee."
+   ],
+   "mentions": [
+    "Abbot",
+    "Cluny",
+    "Filostrato",
+    "Genoese"
    ]
   },
   {
@@ -2288,6 +3422,18 @@
      "from": 95,
      "from_label": "Chapter 95"
     }
+   ],
+   "words": 2855,
+   "passages": [
+    "Accordingly, overcome with this desire, he put his hand into her bosom and holding it there awhile, himseemed he felt her heart beat somewhat.",
+    "Messer Gentile took order that all things needful should be forthcoming and that she should be tended as she were his proper wife and presently returned in secret to Modona.",
+    "Another asked her if the child was hers and a third if she were Messer Gentile's wife or anywise akin to him; but she made them no reply."
+   ],
+   "mentions": [
+    "Abbot",
+    "Cluny",
+    "Lauretta",
+    "Nathan"
    ]
   },
   {
@@ -2308,6 +3454,16 @@
      "from": 96,
      "from_label": "Chapter 96"
     }
+   ],
+   "words": 1822,
+   "passages": [
+    "The lady's charm procured her to be passionately loved of a noble and great baron by name Messer Ansaldo Gradense, a man of high condition and everywhere renowned for prowess and courtesy.",
+    "The lady, seeing the fruits and flowers and having already from many heard tell of the miraculous garden, began to repent of her promise.",
+    "Accordingly, next morning, at daybreak, the lady, without overmuch adorning herself, repaired to Messer Ansaldo's house, with two of her serving-men before and a chamberwoman after her."
+   ],
+   "mentions": [
+    "Emilia",
+    "Messer Gentile"
    ]
   },
   {
@@ -2323,6 +3479,24 @@
      "from": 97,
      "from_label": "Chapter 97"
     }
+   ],
+   "words": 2399,
+   "passages": [
+    "Meanwhile, one of Messer Neri's servants deftly kindled fire under the trivet and setting the pan thereon, poured therein oil and waited for the damsels to throw him fish.",
+    "The supper being now at an end, the king remounted to horse with his company and leaving Messer Neri, returned to the royal lodging, devising of one thing and an other.",
+    "Again, hath it so soon dropped your memory that it was the violences done of Manfred to women that opened you the entry into this kingdom?"
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Florence",
+    "Gilberto",
+    "Ginevra",
+    "King Charles",
+    "King Manfred",
+    "Love",
+    "Madam Dianora",
+    "Naples",
+    "Neri"
    ]
   },
   {
@@ -2352,6 +3526,21 @@
      "from": 98,
      "from_label": "Chapter 98"
     }
+   ],
+   "words": 2801,
+   "passages": [
+    "Love, with clasped hands I cry thee mercy, so Thou mayst betake thee where my lord doth dwell.",
+    "The king asked for whom it had been made; and Minuccio answered, 'I dare not discover it save to you alone.",
+    "Natheless, of such graciousness as hath been yours towards me and that of our lady the queen here God render you for me both thanks and recompense, for I have not the wherewithal."
+   ],
+   "mentions": [
+    "Fiammetta",
+    "Florentine",
+    "King Charles",
+    "King Pedro",
+    "Love",
+    "Pampinea",
+    "Sicily"
    ]
   },
   {
@@ -2400,6 +3589,20 @@
      "from": 99,
      "from_label": "Chapter 99"
     }
+   ],
+   "words": 7256,
+   "passages": [
+    "These things said, 'Titus,' quoth Gisippus, 'in this matter, an we would have it take effect, meseemeth this course is to be held.",
+    "She, thinking him to be Gisippus, answered, 'Yes'; whereupon he set a goodly and rich ring on her finger, saying, 'And I choose to be thy husband.",
+    "By this Octavianus had notice of the matter and causing all three be brought before him, desired to hear what cause had moved each of them to seek to be the condemned man."
+   ],
+   "mentions": [
+    "Aristippus",
+    "Athens",
+    "Fiammetta",
+    "King Pedro",
+    "Love",
+    "Pampinea"
    ]
   },
   {
@@ -2443,6 +3646,25 @@
      "from": 100,
      "from_label": "Chapter 100"
     }
+   ],
+   "words": 6962,
+   "passages": [
+    "'Then,' said Saladin, 'may it please you acquaint us (for that we are strangers) where we may best lodge the night.",
+    "Torello took the ring and mounted to horse; then, bidding all his people adieu, he set out on his journey and came presently with his company to Genoa.",
+    "The other barons then all took leave of him and followed the Soldan into the hall where he had caused make ready the bed."
+   ],
+   "mentions": [
+    "Abbot",
+    "Cyprus",
+    "Dioneo",
+    "Emperor",
+    "Filomena",
+    "Genoese",
+    "Pietro",
+    "Saracens",
+    "Sicily",
+    "Soldan",
+    "Titus"
    ]
   },
   {
@@ -2484,6 +3706,20 @@
      "from": 101,
      "from_label": "Chapter 101"
     }
+   ],
+   "words": 7329,
+   "passages": [
+    "When the marquess saw her, he called her by name, to wit, Griselda, and asked her where her father was; to which she answered bashfully, 'My lord, he is within the house.",
+    "What books, what words, what letters are holier, worthier, more venerable than those of the Divine Scriptures?",
+    "And you, charming ladies, abide you in peace with His favour, remembering you of me, if perchance it profit any of you aught to have read these stories."
+   ],
+   "mentions": [
+    "Athens",
+    "Dioneo",
+    "Fiammetta",
+    "Florence",
+    "Lauretta",
+    "Messer Torello"
    ]
   },
   {
@@ -2560,6 +3796,55 @@
      "from": 102,
      "from_label": "Chapter 102"
     }
+   ],
+   "words": 9358,
+   "passages": [
+    "It need hardly be noted that the Babylon of the Bible was the city of that name on the Euphrates, the ancient capital of Chaldæa (Irak Babili).",
+    "The meaning of the word cassesi is unknown and we can only guess it to be a dialectic (probably Venetian) corruption of the word casisti (casuists).",
+    "Fivescore gold crowns, that in my pouch have I, I'd proffer him full fain, And eke a kiss, if so it liked the swain."
+   ],
+   "mentions": [
+    "Alatiel",
+    "Arrigo",
+    "Arriguccio",
+    "Bruno",
+    "Buffalmacco",
+    "Carapresa",
+    "Dioneo",
+    "Elisa",
+    "Emilia",
+    "Emperor",
+    "Ferondo",
+    "Fiammetta",
+    "Filomena",
+    "Filostrato",
+    "Florence",
+    "Florentine",
+    "Gabriel",
+    "Genoese",
+    "Gianni",
+    "Guiscardo",
+    "Italians",
+    "Jerusalem",
+    "King Manfred",
+    "Lauretta",
+    "Lombard",
+    "Messer Ricciardo",
+    "Morea",
+    "Naples",
+    "Neifile",
+    "Nicostratus",
+    "Paganino",
+    "Pamfilo",
+    "Pampinea",
+    "Pietro",
+    "Rinieri",
+    "Scalza",
+    "Scannadio",
+    "Sicilian",
+    "Sicily",
+    "Sicurano",
+    "Venetian"
    ]
   }
  ]

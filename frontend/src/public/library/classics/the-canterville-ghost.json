@@ -1,7 +1,7 @@
 {
  "slug": "the-canterville-ghost",
  "rank": 184,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 14522,
  "title": "The Canterville Ghost",
  "author": "Oscar Wilde",
@@ -106,6 +106,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1533,
+   "passages": [
+    "Otis, the American Minister, bought Canterville Chase, every one told him he was doing a very foolish thing, as there was no doubt at all that the place was haunted.",
+    "After Virginia came the twins, who were usually called \"The Star and Stripes,\" as they were always getting swished.",
+    "Here they found tea laid out for them, and, after taking off their wraps, they sat down and began to look round, while Mrs. Umney waited on them."
    ]
   },
   {
@@ -142,6 +148,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1195,
+   "passages": [
+    "II The storm raged fiercely all that night, but nothing of particular note occurred.",
+    "No mention at all was made of the supernatural, nor was Sir Simon de Canterville alluded to in any way.",
+    "With these words the United States Minister laid the bottle down on a marble table, and, closing his door, retired to rest."
+   ],
+   "mentions": [
+    "Lord Canterville",
+    "Minister",
+    "Mr. Otis",
+    "Mrs. Otis",
+    "Sir Simon"
    ]
   },
   {
@@ -169,6 +188,20 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2302,
+   "passages": [
+    "It was said to have turned Lord Raker's wig grey in a single night, and had certainly made three of Lady Canterville's French governesses give warning before their month was up.",
+    "Finally he reached the corner of the passage that led to luckless Washington's room.",
+    "There he consulted several books of ancient chivalry, of which he was exceedingly fond, and found that, on every occasion on which this oath had been used, Chanticleer had always crowed a second time."
+   ],
+   "mentions": [
+    "Lady Canterville",
+    "Lord Canterville",
+    "Minister",
+    "Mr. Otis",
+    "Mrs. Otis",
+    "Washington Otis"
    ]
   },
   {
@@ -233,6 +266,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1754,
+   "passages": [
+    "For the next three Saturdays, accordingly, he traversed the corridor as usual between midnight and three o'clock, taking every possible precaution against being either heard or seen.",
+    "On reaching the room occupied by the twins, which I should mention was called the Blue Bed Chamber, on account of the colour of its hangings, he found the door just ajar.",
+    "At the last moment, however, his terror of the twins prevented his leaving his room, and the little Duke slept in peace under the great feathered canopy in the Royal Bedchamber, and dreamed of Virginia."
+   ],
+   "mentions": [
+    "Lord Canterville",
+    "Minister",
+    "Mr. Otis",
+    "Mrs. Otis",
+    "Virginia",
+    "Washington Otis"
    ]
   },
   {
@@ -255,6 +302,38 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1700,
+   "passages": [
+    "Mrs. Umney told us, the first day we arrived here, that you had killed your wife.",
+    "She came towards him, and kneeling down at his side, looked up into his old withered face.",
+    "His fingers were as cold as ice, and his lips burned like fire, but Virginia did not falter, as he led her across the dusky room."
+   ],
+   "mentions": [
+    "Mrs. Umney",
+    "Sir Simon",
+    "Virginia"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1564,
+   "passages": [
+    "VI About ten minutes later, the bell rang for tea, and, as Virginia did not come down, Mrs. Otis sent up one of the footmen to tell her.",
+    "They found Washington and the twins waiting for them at the gate-house with lanterns, as the avenue was very dark.",
+    "When Virginia touched it, it swung back on its heavy hinges, and they found themselves in a little low room, with a vaulted ceiling, and one tiny grated window."
+   ],
+   "mentions": [
+    "Cheshire",
+    "Minister",
+    "Miss Virginia",
+    "Mr. Ghost",
+    "Mr. Otis",
+    "Mrs. Otis",
+    "Virginia",
+    "Washington Otis"
    ]
   },
   {
@@ -268,6 +347,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1515,
+   "passages": [
+    "Then came the United States Minister and his wife, then Washington and the three boys, and in the last carriage was Mrs. Umney.",
+    "For Virginia received the coronet, which is the reward of all good little American girls, and was married to her boy-lover as soon as he came of age.",
+    "The Duke and Duchess, after the honeymoon was over, went down to Canterville Chase, and on the day after their arrival they walked over in the afternoon to the lonely churchyard by the pine-woods."
+   ],
+   "mentions": [
+    "Cheshire",
+    "Lord Canterville",
+    "Minister",
+    "Miss Virginia",
+    "Mr. Otis",
+    "Mrs. Otis",
+    "Mrs. Umney",
+    "Rev. Augustus Dampier",
+    "Sir Simon",
+    "Virginia",
+    "Washington Otis"
    ]
   }
  ]

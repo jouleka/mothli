@@ -1,7 +1,7 @@
 {
  "slug": "the-valley-of-fear",
  "rank": 250,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3289,
  "title": "The Valley of Fear",
  "author": "Arthur Conan Doyle",
@@ -88,6 +88,12 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 2969,
+   "passages": [
+    "“The same writing,” remarked Holmes, as he opened the envelope, “and actually signed,” he added in an exultant voice as he unfolded the epistle.",
+    "When you have one of the first brains of Europe up against you, and all the powers of darkness at his back, there are infinite possibilities.",
+    "“If you said ‘hope’ instead of ‘fear,’ it would be nearer the truth, I’m thinking, Mr. Holmes,” the inspector answered, with a knowing grin."
    ]
   },
   {
@@ -101,6 +107,19 @@
      "from": 2,
      "from_label": "Part I, Chapter II"
     }
+   ],
+   "words": 2687,
+   "passages": [
+    "“I was going down to Birlstone this morning,” said he.",
+    "Now his practical Scotch intelligence brought him back with a snap to the matter in hand.",
+    "“And ample for us both,” said Holmes, as he sprang up and hastened to change from his dressing gown to his coat."
+   ],
+   "mentions": [
+    "Inspector MacDonald",
+    "Mr. Douglas",
+    "Mr. Mac",
+    "Professor Moriarty",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -144,6 +163,15 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 3333,
+   "passages": [
+    "The Manor House, with its many gables and its small diamond-paned windows, was still much as the builder had left it in the early seventeenth century.",
+    "On reaching the Manor House, the sergeant had found the drawbridge down, the windows lighted up, and the whole household in a state of wild confusion and alarm.",
+    "“I don’t profess to know the meaning of it,” said Cecil Barker; “but I have seen the mark on Douglas many times this last ten years.”"
+   ],
+   "mentions": [
+    "Mr. Douglas"
    ]
   },
   {
@@ -173,6 +201,44 @@
      "from": 4,
      "from_label": "Part I, Chapter IV"
     }
+   ],
+   "words": 3771,
+   "passages": [
+    "By the five-forty train in the morning he had sent his message to Scotland Yard, and he was at the Birlstone station at twelve o’clock to welcome us.",
+    "“I am sure we are honoured by your presence and to show you all we know,” said White Mason cordially.",
+    "Then either in cold blood or in the course of a struggle—Douglas may have gripped the hammer that was found upon the mat—he shot Douglas in this horrible way."
+   ],
+   "mentions": [
+    "Ames",
+    "Cecil Barker",
+    "Dr. Watson",
+    "Inspector MacDonald",
+    "Mr. Douglas",
+    "Mr. Mac",
+    "Mrs. Douglas",
+    "Sergeant Wilson",
+    "Sherlock Holmes"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part I, Chapter V",
+   "people": [],
+   "words": 4087,
+   "passages": [
+    "“Have you seen all you want of the study?” asked White Mason as we reentered the house.",
+    "He had prospered well, and Barker had first met him in California, where they had become partners in a successful mining claim at a place called Benito Canyon.",
+    "“We have heard from Mr. Cecil Barker that you did not actually see—that you were never in the room where the tragedy occurred?”"
+   ],
+   "mentions": [
+    "Ames",
+    "Cecil Barker",
+    "Inspector MacDonald",
+    "Mr. Douglas",
+    "Mrs. Allen",
+    "Mrs. Douglas",
+    "Sherlock Holmes",
+    "White Mason"
    ]
   },
   {
@@ -193,6 +259,46 @@
      "from": 6,
      "from_label": "Part I, Chapter VI"
     }
+   ],
+   "words": 4609,
+   "passages": [
+    "“I wish none of their confidences,” said Holmes, when I reported to him what had occurred.",
+    "We are in the presence, therefore, of a deliberate conspiracy upon the part of the two people who heard the gunshot—of the man Barker and of the woman Douglas.",
+    "“Well, bar the expression, that might almost be a description of Douglas himself,” said Holmes."
+   ],
+   "mentions": [
+    "Ames",
+    "Cecil Barker",
+    "Dr. Watson",
+    "Inspector MacDonald",
+    "Mr. Douglas",
+    "Mr. Mac",
+    "Mrs. Allen",
+    "Mrs. Douglas",
+    "Sherlock Holmes",
+    "White Mason"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
+   "people": [],
+   "words": 5876,
+   "passages": [
+    "Next morning, after breakfast, we found Inspector MacDonald and White Mason seated in close consultation in the small parlour of the local police sergeant.",
+    "“I have no more notion than you how long it is to last,” Holmes answered with some asperity.",
+    "“And how long have you been playing this trick upon us, Mr. Holmes?” said the inspector angrily."
+   ],
+   "mentions": [
+    "Ames",
+    "Cecil Barker",
+    "Dr. Watson",
+    "Inspector MacDonald",
+    "Mr. Douglas",
+    "Mr. Mac",
+    "Mrs. Douglas",
+    "Sherlock Holmes",
+    "White Mason"
    ]
   },
   {
@@ -229,6 +335,12 @@
      "from": 8,
      "from_label": "Part II, Chapter I"
     }
+   ],
+   "words": 3006,
+   "passages": [
+    "It had been a severe winter, and the snow lay deep in the gorges of the Gilmerton Mountains.",
+    "You won’t find the order more flourishing anywhere in the States than right here in Vermissa Valley.",
+    "“By Gar, mate! you know how to speak to the cops,” he said in a voice of awe."
    ]
   },
   {
@@ -293,6 +405,16 @@
      "from": 9,
      "from_label": "Part II, Chapter II"
     }
+   ],
+   "words": 5466,
+   "passages": [
+    "This kept him out most of the day, and he had not found occasion yet to report himself to the head of the lodge of the Eminent Order of Freemen.",
+    "“I think, Ettie, that if you were to leave us alone we could get this thing settled,” said McMurdo quietly.",
+    "“This is a strange welcome,” McMurdo answered with some dignity, “for the Bodymaster of a lodge of Freemen to give to a stranger brother.”"
+   ],
+   "mentions": [
+    "Brother Scanlan",
+    "Mr. Shafter"
    ]
   },
   {
@@ -369,6 +491,17 @@
      "from": 10,
      "from_label": "Part II, Chapter III"
     }
+   ],
+   "words": 5573,
+   "passages": [
+    "He had drunk off his glass and had turned to go, when his eyes fell upon the face of Jack McMurdo, who was scowling at his elbow.",
+    "“Any reward this time?” asked Cormac, a thick-set, dark-faced, brutal-looking young man, whose ferocity had earned him the nickname of “Tiger.”",
+    "“I protest against that,” said Brother Morris, the man of the good brow and shaved face."
+   ],
+   "mentions": [
+    "Boss McGinty",
+    "Brother Baldwin",
+    "Brother Scanlan"
    ]
   },
   {
@@ -389,6 +522,20 @@
      "from": 11,
      "from_label": "Part II, Chapter IV"
     }
+   ],
+   "words": 3676,
+   "passages": [
+    "When he turned his face McMurdo saw that it was Brother Morris, he who had incurred the anger of the Bodymaster the night before.",
+    "“I’m proud to see you here, Councillor,” McMurdo answered heartily, bringing his whisky bottle out of the cupboard.",
+    "“I’d like to know,” said McMurdo, “how you ever came to learn that I had spoken with Morris at all?”"
+   ],
+   "mentions": [
+    "Bodymaster",
+    "Boss McGinty",
+    "Brother Morris",
+    "Captain Marvin",
+    "Mr. McGinty",
+    "Mr. McMurdo"
    ]
   },
   {
@@ -423,6 +570,20 @@
      "from": 12,
      "from_label": "Part II, Chapter V"
     }
+   ],
+   "words": 4699,
+   "passages": [
+    "‘McMurdo the Scowrer,’ that’s what one of our boarders called you yesterday.",
+    "“Sure, we are all in it together,” said Scanlan, McMurdo’s mate, as the four sat together at supper.",
+    "None of them knew the man; but there is eternal drama in a killing, and they had shown the Scowrers of Gilmerton that the Vermissa men were to be relied upon."
+   ],
+   "mentions": [
+    "Bodymaster",
+    "Boss McGinty",
+    "Brother Morris",
+    "Brother Scanlan",
+    "Jack McMurdo",
+    "Ted Baldwin"
    ]
   },
   {
@@ -436,6 +597,21 @@
      "from": 13,
      "from_label": "Part II, Chapter VI"
     }
+   ],
+   "words": 3431,
+   "passages": [
+    "Rumours had reached the lodge of secret gatherings in the Herald office and of distribution of firearms among the law-abiding people.",
+    "The house was forbidden him; but when he tapped at the window Ettie came out to him.",
+    "Wanted to know all he could about the Scowrers and what he called ‘the outrages’ for a New York paper."
+   ],
+   "mentions": [
+    "Bodymaster",
+    "Boss McGinty",
+    "Brother Baldwin",
+    "Brother Morris",
+    "Brother Scanlan",
+    "Ettie",
+    "Mr. McMurdo"
    ]
   },
   {
@@ -467,6 +643,25 @@
      "from": 14,
      "from_label": "Part II, Chapter VII"
     }
+   ],
+   "words": 4408,
+   "passages": [
+    "He was back from his mission in the afternoon, and saw McGinty at the Union House.",
+    "Baldwin and Cormac were already half-drunk, and the liquor had brought out all their ferocity.",
+    "Scanlan had been given a sealed note to be left at the address of Miss Ettie Shafter, a mission which he had accepted with a wink and a knowing smile."
+   ],
+   "mentions": [
+    "Boss McGinty",
+    "Brother Scanlan",
+    "Captain Marvin",
+    "Cecil Barker",
+    "Dr. Watson",
+    "Ettie",
+    "Miss Ettie Shafter",
+    "Mr. Douglas",
+    "Mrs. Douglas",
+    "Sherlock Holmes",
+    "Ted Baldwin"
    ]
   }
  ]

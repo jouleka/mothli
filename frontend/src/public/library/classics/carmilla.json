@@ -1,7 +1,7 @@
 {
  "slug": "carmilla",
  "rank": 76,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 10007,
  "title": "Carmilla",
  "author": "Joseph Sheridan Le Fanu",
@@ -64,6 +64,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1715,
+   "passages": [
+    "My father is English, and I bear an English name, although I never saw England.",
+    "The nearest inhabited schloss of any historic associations, is that of old General Spielsdorf, nearly twenty miles away to the right.",
+    "The nursery, as it was called, though I had it all to myself, was a large room in the upper story of the castle, with a steep oak roof."
    ]
   },
   {
@@ -84,6 +90,32 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2571,
+   "passages": [
+    "“General Spielsdorf cannot come to us so soon as I had hoped,” said my father, as we pursued our walk.",
+    "The sun had now set, and it was twilight by the time I had returned the General’s letter to my father.",
+    "Two or three minutes at most I think she remained thus employed, then she turned, and a few steps brought her to where her daughter lay, supported by Madame Perrodon."
+   ],
+   "mentions": [
+    "General Spielsdorf",
+    "Madame Perrodon",
+    "Mademoiselle De Lafontaine"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2489,
+   "passages": [
+    "Our good Madame Perrodon answered tenderly, and added some comfortable assurances.",
+    "“I dare say they are worn out with too long traveling,” said Madame.",
+    "“Twelve years ago, I saw your face in a dream, and it has haunted me ever since.”"
+   ],
+   "mentions": [
+    "Madame Perrodon",
+    "Mademoiselle De Lafontaine"
    ]
   },
   {
@@ -104,6 +136,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3513,
+   "passages": [
+    "Why would she not believe me when I assured her, so solemnly, that I would not divulge one syllable of what she told me to any mortal breathing.",
+    "“You pierce my ears,” said Carmilla, almost angrily, and stopping her ears with her tiny fingers.",
+    "“But that very circumstance frightens one horribly,” said Carmilla."
    ]
   },
   {
@@ -117,6 +155,59 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1296,
+   "passages": [
+    "My mother was of an old Hungarian family, and most of these pictures, which were about to be restored to their places, had come to us through her.",
+    "The name is Mircalla, Countess Karnstein, and this is a little coronet over and underneath A.D.",
+    "But there occurred that night an event which gave my thoughts quite a new turn, and seemed to startle even Carmilla’s languid nature into momentary energy."
+   ],
+   "mentions": [
+    "Carmilla"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1475,
+   "passages": [
+    "When the game was over he sat down beside Carmilla on the sofa, and asked her, a little anxiously, whether she had heard from her mother since her arrival.",
+    "“Now, Carmilla, you are going to talk your wild nonsense again,” I said hastily.",
+    "My first thought was that Carmilla had been playing me a trick, and that I had forgotten to secure my door."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Mademoiselle De Lafontaine"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1924,
+   "passages": [
+    "“By-the-by,” said Mademoiselle, laughing, “the long lime tree walk, behind Carmilla’s bedroom window, is haunted!”",
+    "It was very near the turning point from which began the descent of Avernus.",
+    "Madame and Mademoiselle came scurrying out of their rooms in alarm; a lamp burned always on the lobby, and seeing me, they soon learned the cause of my terror."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Madame Perrodon"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1204,
+   "passages": [
+    "Had Carmilla discovered one of those secret passages which the old housekeeper said were known to exist in the schloss, although the tradition of their exact situation had been lost?",
+    "By this time, Madame, Mademoiselle, my father, and a number of the servants were in the room.",
+    "Carmilla was leaning on her hand dejectedly; Madame and I were listening breathlessly."
+   ],
+   "mentions": [
+    "Carmilla"
    ]
   },
   {
@@ -144,6 +235,27 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1747,
+   "passages": [
+    "The room is very large, and I and Madame stood together, burning with curiosity, at the farther end.",
+    "Nearly at the same time I saw the man arrive from Dranfield with the letters, and dismount and hand the bag to my father.",
+    "On the contrary, he looked as if he wished him at the bottom of the Red Sea."
+   ],
+   "mentions": [
+    "Carmilla",
+    "General Spielsdorf"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1002,
+   "passages": [
+    "“I should tell you all with pleasure,” said the General, “but you would not believe me.”",
+    "My father looked at him again, but this time not with a glance of suspicion—with an eye, rather, of keen intelligence and alarm.",
+    "By this time we had reached the point at which the Drunstall road, by which the General had come, diverges from the road which we were traveling to Karnstein."
    ]
   },
   {
@@ -164,6 +276,12 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1503,
+   "passages": [
+    "The finest instrumental band, perhaps, in the world, and the finest singers who could be collected from all the great operas in Europe.",
+    "She referred to many scenes where she had met me—at Court, and at distinguished houses.",
+    "They then walked away slowly together in the crowd, and I lost them for some minutes."
    ]
   },
   {
@@ -177,6 +295,12 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1601,
+   "passages": [
+    "We came here, in consequence, by very easy stages—hardly six leagues a day.",
+    "At the same moment, by a fatality that seems to have predetermined all that happened, my poor child came to my side, and, in an undertone, besought me to invite her new friend, Millarca, to pay us a visit.",
+    "It pleased the Grand Duke to dance till then, so loyal people could not go away, or think of bed."
    ]
   },
   {
@@ -199,6 +323,17 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1649,
+   "passages": [
+    "You may suppose, also, how I felt as I heard him detail habits and mysterious peculiarities which were, in fact, those of our beautiful guest, Carmilla!",
+    "“We have a portrait, at home, of Mircalla, the Countess Karnstein; should you like to see it?” asked my father.",
+    "“How came the village to be deserted?” asked the General."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Countess Karnstein",
+    "Millarca"
    ]
   },
   {
@@ -212,6 +347,34 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1536,
+   "passages": [
+    "I, from the adjoining room, where I awaited their summons, heard these two gentlemen’s voices raised in something sharper than a strictly philosophical discussion.",
+    "The old General’s eyes were fixed on the ground, as he leaned with his hand upon the basement of a shattered monument.",
+    "That is the same person who long ago was called Mircalla, Countess Karnstein."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Countess Karnstein",
+    "Countess Mircalla",
+    "Millarca"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1199,
+   "passages": [
+    "He signed to my father, who had by this time returned, and leading the fantastic old gentleman, whom he called the Baron to meet him.",
+    "“Tomorrow,” I heard him say; “the commissioner will be here, and the Inquisition will be held according to law.”",
+    "The grave of the Countess Mircalla was opened; and the General and my father recognized each his perfidious and beautiful guest, in the face now disclosed to view."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Countess Karnstein",
+    "Countess Mircalla"
    ]
   },
   {
@@ -224,14 +387,20 @@
      "line": "My father related to the Baron Vordenburg, who remained with us for two or three weeks after the expulsion of Carmilla, the story about the Moravian nobleman and the vampire at Karnstein churchyard, and then he asked the Baron how he had…",
      "from": 16,
      "from_label": "Chapter XVI"
-    },
-    {
-     "name": "Madam Growl",
-     "also": [],
-     "line": "…Purcell Papers The Watcher and Other Weird Stories A Chronicle of Golden Friars and Other Stories Madam Growl’s Ghost and Other Tales of Mystery Green Tea and Other Stories Sheridan LeFanu: The Diabolic Genius Best Ghost Stories of J.S.",
-     "from": 16,
-     "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1218,
+   "passages": [
+    "Let me add a word or two about that quaint Baron Vordenburg, to whose curious lore we were indebted for the discovery of the Countess Mircalla’s grave.",
+    "The Baron’s grotesque features puckered up into a mysterious smile; he looked down, still smiling on his worn spectacle case and fumbled with it.",
+    "The following Spring my father took me a tour through Italy."
+   ],
+   "mentions": [
+    "Carmilla",
+    "Countess Karnstein",
+    "Countess Mircalla",
+    "Millarca",
+    "Moravian"
    ]
   }
  ]

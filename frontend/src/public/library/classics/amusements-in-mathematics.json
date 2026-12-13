@@ -1,7 +1,7 @@
 {
  "slug": "amusements-in-mathematics",
  "rank": 234,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 16713,
  "title": "Amusements in Mathematics",
  "author": "Henry Ernest Dudeney",
@@ -11,7 +11,7 @@
  ],
  "minutes": 662,
  "short": "Amusements in Mathematics",
- "chapters": 33,
+ "chapters": 29,
  "cover": true,
  "authors": [
   {
@@ -73,13 +73,6 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Mrs. Perkins",
-     "also": [],
-     "line": "Yes; the answer can certainly be given from the figures contained in Mrs. Perkins's letter.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
      "name": "Mr. Waterson",
      "also": [],
      "line": "Mr. Stubbs got up from his chair to reach the matches, Mr. Packhurst proceeded to wind up his watch, and Mr. Waterson took up the poker to attend to the fire.",
@@ -87,16 +80,16 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Parson",
+     "name": "Mrs. Perkins",
      "also": [],
-     "line": "\"And this reminds me,\" went on the Parson, \"of a man in my parish who married the sister of his widow.",
+     "line": "Yes; the answer can certainly be given from the figures contained in Mrs. Perkins's letter.",
      "from": 1,
      "from_label": "Chapter 1"
     },
     {
-     "name": "Mrs. Timpkins",
+     "name": "Parson",
      "also": [],
-     "line": "Angelina: \"Then how old was Mrs. Timpkins on the wedding day?\"",
+     "line": "\"And this reminds me,\" went on the Parson, \"of a man in my parish who married the sister of his widow.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -111,6 +104,13 @@
      "name": "Gertrude",
      "also": [],
      "line": "First came Billie and little Gertrude, and the uncle was informed that the boy was exactly twice as old as the girl.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Timpkins",
+     "also": [],
+     "line": "Angelina: \"Then how old was Mrs. Timpkins on the wedding day?\"",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -149,21 +149,18 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 5825,
+   "passages": [
+    "An Englishman went into a shop in New York and bought goods at a cost of thirty-four cents.",
+    "When the Smileys recently received a visit from the favourite uncle, the fond parents had all the five children brought into his presence.",
+    "\"Speaking of perplexities——\" said Mr. Wilson, throwing down a magazine on the table in the commercial room of the Railway Hotel."
    ]
   },
   {
    "chapter": 2,
    "label": "Chapter 2",
    "people": [
-    {
-     "name": "Sir Edwyn",
-     "also": [
-      "Sir Edwyn de Tudor"
-     ],
-     "line": "In the illustration we have a sketch of Sir Edwyn de Tudor going to rescue his lady-love, the fair Isabella, who was held a captive by a neighbouring wicked baron.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
     {
      "name": "Mr. Dobson",
      "also": [],
@@ -182,6 +179,15 @@
      "name": "Bob",
      "also": [],
      "line": "Now the fun began in real earnest, for Andrew and Charlie jointly set upon Bob, who stumbled against the fender and dropped half of all that he had, which were equally picked up by David and Edgar, who had crawled under a table and were…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Edwyn de Tudor",
+     "also": [
+      "Sir Edwyn"
+     ],
+     "line": "In the illustration we have a sketch of Sir Edwyn de Tudor going to rescue his lady-love, the fair Isabella, who was held a captive by a neighbouring wicked baron.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -214,16 +220,16 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Mr. Gubbins",
+     "name": "Uncle Walter",
      "also": [],
-     "line": "Mr. Gubbins, a diligent man of business, was much inconvenienced by a London fog.",
+     "line": "At this point Uncle Walter suggested that they might let the matter rest.",
      "from": 2,
      "from_label": "Chapter 2"
     },
     {
-     "name": "Uncle Walter",
+     "name": "Mr. Gubbins",
      "also": [],
-     "line": "At this point Uncle Walter suggested that they might let the matter rest.",
+     "line": "Mr. Gubbins, a diligent man of business, was much inconvenienced by a London fog.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -248,6 +254,16 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6467,
+   "passages": [
+    "All the town turned out to see the flight of the wonderful hydroplane, and, of course, Dobson and his family were there.",
+    "A London policeman one night saw two cabs drive off in opposite directions under suspicious circumstances.",
+    "Farmer Tompkins had five trusses of hay, which he told his man Hodge to weigh before delivering them to a customer."
+   ],
+   "mentions": [
+    "Mr. Wilson",
+    "Tommy"
    ]
   },
   {
@@ -331,6 +347,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 6572,
+   "passages": [
+    "We are not told how long the game went on, or how many times the coin was tossed, but this we know, that the number of times that Crooks lost was exactly equal to the number of times that he won.",
+    "Six of the party spent exactly half a sovereign each, but Bill Harris was more extravagant.",
+    "Four married couples went into their village on a recent Saturday night to do a little marketing."
+   ],
+   "mentions": [
+    "Ann",
+    "Bob",
+    "Parson",
+    "Professor Rackbrane"
    ]
   },
   {
@@ -338,16 +366,16 @@
    "label": "Chapter 4",
    "people": [
     {
-     "name": "Mrs. Hobson",
+     "name": "Professor Wilson",
      "also": [],
-     "line": "Mrs. Hobson's boy had an accident when playing with the fire, and burnt two of the corners of a pretty hearthrug.",
+     "line": "Professor Wilson's work gives some four hundred illustrations of this curious sign as found in the Aztec mounds of Mexico, the pyramids of Egypt, the ruins of Troy, and the ancient lore of India and China.",
      "from": 4,
      "from_label": "Chapter 4"
     },
     {
-     "name": "Professor Wilson",
+     "name": "Mrs. Hobson",
      "also": [],
-     "line": "Professor Wilson's work gives some four hundred illustrations of this curious sign as found in the Aztec mounds of Mexico, the pyramids of Egypt, the ruins of Troy, and the ancient lore of India and China.",
+     "line": "Mrs. Hobson's boy had an accident when playing with the fire, and burnt two of the corners of a pretty hearthrug.",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -358,6 +386,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 6099,
+   "passages": [
+    "If, however, the reader will look at the solution in Figs. 3 and 4, he will see that no such fault can be found with it.",
+    "Now try to discover how to cut this triangle into four pieces that will form a Greek cross.",
+    "In conclusion of this particular subject I will give four Greek cross puzzles, with detached solutions."
    ]
   },
   {
@@ -365,16 +399,16 @@
    "label": "Chapter 5",
    "people": [
     {
-     "name": "Lady Belinda",
+     "name": "Philadelphia",
      "also": [],
-     "line": "Who, for example, can look for a few minutes at Lady Belinda (11) and the Dutch girl (12) without soon feeling the haughty expression in the one case and the arch look in the other?",
+     "line": "A correspondent asked me to supply him with the solution to an old puzzle that is attributed to a certain Betsy Ross, of Philadelphia, who showed it to George Washington.",
      "from": 5,
      "from_label": "Chapter 5"
     },
     {
-     "name": "Philadelphia",
+     "name": "Lady Belinda",
      "also": [],
-     "line": "A correspondent asked me to supply him with the solution to an old puzzle that is attributed to a certain Betsy Ross, of Philadelphia, who showed it to George Washington.",
+     "line": "Who, for example, can look for a few minutes at Lady Belinda (11) and the Dutch girl (12) without soon feeling the haughty expression in the one case and the arch look in the other?",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -391,13 +425,6 @@
      "name": "New York",
      "also": [],
      "line": "The late Mr. Sam Loyd, of New York, who published a small book of very ingenious designs, possessed the manuscripts of the late Mr. Challenor, who made a long and close study of Tangrams.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mrs. Smiley",
-     "also": [],
-     "line": "Mrs. Smiley's expression of pleasure was sincere when her six granddaughters sent to her, as a Christmas present, a very pretty patchwork quilt, which they had made with their own hands.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -430,12 +457,25 @@
      "from_label": "Chapter 5"
     },
     {
+     "name": "Mrs. Smiley",
+     "also": [],
+     "line": "Mrs. Smiley's expression of pleasure was sincere when her six granddaughters sent to her, as a Christmas present, a very pretty patchwork quilt, which they had made with their own hands.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
      "name": "Professor Rackbrain",
      "also": [],
      "line": "Professor Rackbrain tells me that he was recently smoking a friendly pipe under a tree in the garden of a country acquaintance.",
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 5287,
+   "passages": [
+    "It is the sign of Deity and eternity, while the two parts into which the circle is divided are called the Yin and the Yan—the male and female forces of nature.",
+    "\"Speaking of Christmas puddings,\" said the host, as he glanced at the imposing delicacy at the other end of the table.",
+    "Mrs. Smiley's expression of pleasure was sincere when her six granddaughters sent to her, as a Christmas present, a very pretty patchwork quilt, which they had made with their own hands."
    ]
   },
   {
@@ -477,6 +517,15 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 4995,
+   "passages": [
+    "At a celebration of the national festival of St. George's Day I was contemplating the familiar banner of the patron saint of our country.",
+    "What are known as \"Points and Lines\" puzzles are found very interesting by many people.",
+    "It was found on an old Roman tile discovered during the excavations at Silchester, and cut upon the steps of the Acropolis at Athens."
+   ],
+   "mentions": [
+    "Lady Belinda"
    ]
   },
   {
@@ -490,6 +539,16 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 5267,
+   "passages": [
+    "When seated opposite to a lady in a railway carriage at the time of Queen Victoria's Diamond Jubilee, my attention was attracted to a brooch that she was wearing.",
+    "Leaving circle 8 blank, we are required to write in the name of a seven-lettered port in the United Kingdom in this manner.",
+    "Try it with counters of two colours or with coins, and remember that the two empty pegs must be left at one end of the row."
+   ],
+   "mentions": [
+    "Mr. Dobson",
+    "Parson"
    ]
   },
   {
@@ -497,18 +556,18 @@
    "label": "Chapter 8",
    "people": [
     {
-     "name": "King Arthur",
-     "also": [],
-     "line": "King Arthur sat at the Round Table on three successive evenings with his knights—Beleobus, Caradoc, Driam, Eric, Floll, and Galahad—but on no occasion did any person have as his neighbour one who had before sat next to him.",
-     "from": 8,
-     "from_label": "Chapter 8"
-    },
-    {
      "name": "Joe",
      "also": [],
      "line": "In the case of the Jupps, however, Julia was one year older than her brother Joe, whereas Sophy Simkin was two years older than her brother Sammy.",
      "from": 1,
      "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "King Arthur sat at the Round Table on three successive evenings with his knights—Beleobus, Caradoc, Driam, Eric, Floll, and Galahad—but on no occasion did any person have as his neighbour one who had before sat next to him.",
+     "from": 8,
+     "from_label": "Chapter 8"
     },
     {
      "name": "Mr. Maggs",
@@ -524,6 +583,18 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 4923,
+   "passages": [
+    "The icosahedron is another of the five regular, or Platonic, bodies having all their sides, angles, and planes similar and equal.",
+    "The following method, by Lucas, will show the remarkable way in which chessboard analysis may be applied to the solution of a circular problem of this kind.",
+    "\"The first thing,\" said Mr. Waterson, \"is to see in how many different ways the eight hats could be taken.\""
+   ],
+   "mentions": [
+    "Mr. Packhurst",
+    "Mr. Stubbs",
+    "Mr. Waterson",
+    "Mr. Wilson"
    ]
   },
   {
@@ -553,6 +624,12 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 5203,
+   "passages": [
+    "On Tuesday she found that five times as many slept on the south side as on each of the other sides.",
+    "But let us assume that a good English word can be found for every case.",
+    "Suddenly he called for Father John, and that venerable monk was soon at the bedside."
    ]
   },
   {
@@ -566,6 +643,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 4994,
+   "passages": [
+    "Only a person who is familiar with the \"Eight Queens\" problem could hope to solve it.",
+    "When Philip of Macedon, the father of Alexander the Great, found himself confronted with great difficulties in the siege of Byzantium, he set his men to undermine the walls.",
+    "We should not be satisfied with a personally conducted holiday tour that ended by leaving us, say, in the middle of the Sahara."
    ]
   },
   {
@@ -593,6 +676,12 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 4819,
+   "passages": [
+    "There is no Queen's Tour in fourteen moves (remember a tour must be re-entrant) that may start from a G, I, or J.",
+    "The following puzzle has an added interest from the circumstance that a correct solution of it secured for a certain young Chinaman the hand of his charming bride.",
+    "Mr. White accepted, but to his dismay found it utterly impossible to win the game under such conditions."
    ]
   },
   {
@@ -676,6 +765,16 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 6654,
+   "passages": [
+    "\"Mrs. Spooner called this morning,\" said the honest grocer to his assistant.",
+    "During a country ramble Mr. and Mrs. Softleigh found themselves in a pretty little dilemma.",
+    "Mr. Dumkins and Mr. Podder were at the wickets, when the wary Dumkins made a splendid late cut, and Mr. Podder called on him to run."
+   ],
+   "mentions": [
+    "Lord Abbot",
+    "Turks"
    ]
   },
   {
@@ -724,6 +823,16 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 5602,
+   "passages": [
+    "Mr. Stubbs pulled a small table between himself and his friend, Mr. Wilson, and took a box of matches, from which he counted out thirty.",
+    "Not fifty miles from Cadiz stood in the middle ages a castle, all traces of which have for centuries disappeared.",
+    "The Old English word \"maze,\" signifying a labyrinth, probably comes from the Scandinavian, but its origin is somewhat uncertain."
+   ],
+   "mentions": [
+    "Mr. Stubbs",
+    "Mr. Wilson"
    ]
   },
   {
@@ -830,6 +939,17 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 6855,
+   "passages": [
+    "Common as these mazes were upon the Continent, it is probable that no example is to be found in any English church; at least I am not aware of the existence of any.",
+    "\"It is a wonderful age!\" said Mr. Allgood, and everybody at the table turned towards him and assumed an attitude of expectancy.",
+    "Mr. Smoothly, the curate, at the end of the table, said at this point that he had a little question to ask."
+   ],
+   "mentions": [
+    "Mrs. Perkins",
+    "Philadelphia",
+    "Queen Victoria"
    ]
   },
   {
@@ -843,6 +963,22 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 6710,
+   "passages": [
+    "\"It seems to be like the other old chessboard fallacy, and perhaps the explanation is the same,\" said Reginald—\"that the pieces do not exactly fit.\"",
+    "Christians the week's first day for Sabbath hold; The Jews the seventh , as they did of old; The Turks the sixth , as we have oft been told.",
+    "Of course the date on a penny is on the same side as Britannia—the \"tail\" side."
+   ],
+   "mentions": [
+    "George",
+    "Hodge",
+    "Mr. Sam Loyd",
+    "Professor Rackbrane",
+    "Reginald",
+    "Tommy",
+    "Turks",
+    "Uncle John"
    ]
   },
   {
@@ -933,6 +1069,43 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 4943,
+   "passages": [
+    "Mrs. Perkins says, \"We have spent a third of his yearly income in rent,\" etc., etc.—that is, in two years they have spent an amount in rent, etc., equal to one-third of his yearly income.",
+    "It will be found that when Herbert takes twelve, Robert and Christopher will take nine and fourteen respectively, and that they will have together taken thirty-five nuts.",
+    "The day of the week on which the conversation took place was Sunday."
+   ],
+   "mentions": [
+    "Ann",
+    "Gertrude",
+    "Joe",
+    "Mildred",
+    "Miss Ada Jorkins",
+    "Mr. Tompkins",
+    "Mrs. Perkins",
+    "Mrs. Timpkins",
+    "Sir Edwyn de Tudor",
+    "Tommy"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 6430,
+   "passages": [
+    "Whichever digit shown here in the upper line we omit, the sum of the digits in the total will be found beneath it.",
+    "These cases, as I have said, are all obvious to every reader.",
+    "But a little thought will show that the words could only mean \"one-fifth of five-eighths\", the fraction last mentioned—that is, one-eighth of the three-quarters that Bob and Andrew had last acquired."
+   ],
+   "mentions": [
+    "Alfred",
+    "Bob",
+    "Edgar",
+    "Mr. Jasper Bullyon",
+    "Pat",
+    "Tim"
    ]
   },
   {
@@ -955,6 +1128,20 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 6198,
+   "passages": [
+    "Still, out in Iowa, where my correspondent resides, they do these things on a very big scale.",
+    "The germ of the idea is to be found in the works of Diophantus of Alexandria, who wrote about the beginning of the fourth century.",
+    "The girls' names were Ada Smith, Annie Brown, Emily Jones, Mary Robinson, and Bessie Evans."
+   ],
+   "mentions": [
+    "Harold",
+    "Jane",
+    "Kate",
+    "Mary",
+    "Mr. Potts",
+    "Mrs. Potts"
    ]
   },
   {
@@ -968,6 +1155,71 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 5001,
+   "passages": [
+    "We will assume that we have already found this, and the question then becomes, How are we to cut up one of these into pieces that will form the other?",
+    "Hitherto the best answer has been in seven pieces—the solution produced some years ago by a foreign mathematician, Paul Busschop.",
+    "As a matter of fact, it is a puzzle based on the principle contained in that curious Chinese symbol the Monad."
+   ],
+   "mentions": [
+    "Edgar"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 5663,
+   "passages": [
+    "The pieces fit together as in Diagram 1, Diagrams 2 and 3 showing how the two original squares are to be cut.",
+    "The answer given in all the old books is that shown in Fig. 1, where the curved wall shuts out the cottages from access to the lake.",
+    "But if you mark a point B on the circumference of the flange of a locomotive-wheel, the curve will be a curtate cycloid, as in Fig. 2, terminating in nodes."
+   ],
+   "mentions": [
+    "Lady Belinda",
+    "Pappus"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 4973,
+   "passages": [
+    "These, for the sake of convenience, I named some years ago the Star, the Dart, the Compasses, the Funnel, the Scissors, and the Nail.",
+    "Play the counters in the following order: K C E K W T C E H M K W T A N C E H M I K C E H M T, and there you are, at Twickenham.",
+    "The engine and 7 proceed towards D, and black train backs, leaves 8 on loop, and takes up position in Fig. 3 (first reversal)."
+   ],
+   "mentions": [
+    "Mr. Dobson",
+    "Turks"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 5495,
+   "passages": [
+    "It will be noticed that I have made him end his travels at S, the South Pole, but this is not imperative.",
+    "If you look at Fig. 1, you will see that it is a simplified version of the map.",
+    "The point M represents the Monk, the point I the Island, and the point Y the Monastery."
+   ],
+   "mentions": [
+    "King Arthur",
+    "Mr. Maggs"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 4890,
+   "passages": [
+    "If we went by the dictionary only in a case of this kind, we should find ourselves involved in prefixes, contractions, and such absurdities as I.O.U., which Nuttall actually gives as a word.",
+    "One way is to place the numbers nought to 9 one at a time in the top left-hand corner, and then consider each case in turn.",
+    "Now, if we take any four colours (say red, blue, green, and yellow), they may be applied in only 2 distinctive ways, as shown in Figs, 1 and 2."
    ]
   },
   {
@@ -981,6 +1233,41 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 4317,
+   "passages": [
+    "Every way must involve one of the five cuts shown in Diagrams A, B, C, D, and E.",
+    "It will be found that no queen attacks another, and also that no three queens are in a straight line in any oblique direction.",
+    "If we superimpose or combine these two squares, we get the arrangement of Diagram 3, which is one solution."
+   ],
+   "mentions": [
+    "Father John",
+    "Lord Abbot"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 4690,
+   "passages": [
+    "But I have since found the accompanying solution with three queens, a rook, and a bishop, though the pieces do not protect one another.",
+    "The Queen's Tour previously given may be similarly broken at three different places, but I seized the opportunity of exhibiting a second tour.",
+    "Diagram A shows the old way of presenting Guarini's puzzle, the point being to make the white knights change places with the black ones."
+   ],
+   "mentions": [
+    "George"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 3917,
+   "passages": [
+    "Mr Black left his king on his queen's knight's 7th, and no matter what piece White chooses for his pawn, Black cannot be checkmated.",
+    "The Black king cannot be left on any other square without a checkmate being possible.",
+    "If when the surface of the water reached the lip a it had risen to the point c in Fig. 2, then it would be more than half full."
    ]
   },
   {
@@ -994,6 +1281,18 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 4867,
+   "passages": [
+    "First, the two sons cross, and one returns Then the man crosses and the other son returns.",
+    "For example, on the left-hand side the string of dominoes from 2—2 down to 3—2 may be reversed, or from 2—6 to 3—2, or from 3—0 to 5—3.",
+    "As I have said, the Britisher never need make more than seventeen moves in all, and may win in fewer moves if the enemy plays badly."
+   ],
+   "mentions": [
+    "Mr. Dumkins",
+    "Mr. Luffey",
+    "Mr. Podder",
+    "Mr. Struggles"
    ]
   },
   {
@@ -1028,6 +1327,16 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 5225,
+   "passages": [
+    "The first and second solutions produce Diagram A; the second and third produce Diagram B.",
+    "Biggs, who saw the smoke, would be first; Carpenter, who saw the bullet strike the water, would be second; and Anderson, who heard the report, would be last of all.",
+    "The first day of a century can never fall on a Sunday; nor on a Wednesday or a Friday."
+   ],
+   "mentions": [
+    "Edgar",
+    "Lady Littlewood"
    ]
   },
   {
@@ -1041,6 +1350,12 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 2300,
+   "passages": [
+    "Here is the solution of the difficulty that was sent to the vicar of Chumpley St. Winifred.",
+    "The moral of this puzzle is twofold: (1) Never take things for granted in attempting to solve puzzles; (2) always remember All Fools' Day when it comes round.",
+    "But every lady is provided with a parasol, except No. 3; therefore No. 3 may be safely said to be the wife of No. 8."
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "hamlet",
  "rank": 159,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1524,
  "title": "Hamlet",
  "author": "William Shakespeare",
@@ -14,7 +14,7 @@
  "kind": "play",
  "units": "scene",
  "short": "Hamlet",
- "chapters": 21,
+ "chapters": 20,
  "cover": true,
  "authors": [
   {
@@ -85,6 +85,12 @@
      "from": 1,
      "from_label": "Act I, Scene I"
     }
+   ],
+   "words": 1423,
+   "passages": [
+    "If you do meet Horatio and Marcellus, The rivals of my watch, bid them make haste.",
+    "In what particular thought to work I know not; But in the gross and scope of my opinion, This bodes some strange eruption to our state.",
+    "If there be any good thing to be done, That may to thee do ease, and grace to me, Speak to me."
    ]
   },
   {
@@ -158,6 +164,17 @@
      "from": 2,
      "from_label": "Act I, Scene II"
     }
+   ],
+   "words": 2167,
+   "passages": [
+    "Enter Claudius King of Denmark, Gertrude the Queen, Hamlet, Polonius, Laertes, Voltemand, Cornelius, Lords and Attendant .",
+    "Within a month, Ere yet the salt of most unrighteous tears Had left the flushing in her galled eyes, She married.",
+    "Would I had met my dearest foe in heaven Or ever I had seen that day, Horatio."
+   ],
+   "mentions": [
+    "Barnardo",
+    "Horatio",
+    "Marcellus"
    ]
   },
   {
@@ -173,6 +190,33 @@
      "from": 3,
      "from_label": "Act I, Scene III"
     }
+   ],
+   "words": 1124,
+   "passages": [
+    "Give thy thoughts no tongue, Nor any unproportion’d thought his act.",
+    "Marry, well bethought: ’Tis told me he hath very oft of late Given private time to you; and you yourself Have of your audience been most free and bounteous.",
+    "Marry, I’ll teach you; think yourself a baby; That you have ta’en these tenders for true pay, Which are not sterling."
+   ],
+   "mentions": [
+    "Hamlet",
+    "Laertes",
+    "Polonius"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act I, Scene IV",
+   "people": [],
+   "words": 788,
+   "passages": [
+    "Ay marry is’t; And to my mind, though I am native here, And to the manner born, it is a custom More honour’d in the breach than the observance.",
+    "The very place puts toys of desperation, Without more motive, into every brain That looks so many fathoms to the sea And hears it roar beneath."
+   ],
+   "mentions": [
+    "Claudius",
+    "Hamlet",
+    "Horatio",
+    "Marcellus"
    ]
   },
   {
@@ -188,6 +232,17 @@
      "from": 5,
      "from_label": "Act I, Scene V"
     }
+   ],
+   "words": 1559,
+   "passages": [
+    "My hour is almost come, When I to sulph’rous and tormenting flames Must render up myself.",
+    "The glow-worm shows the matin to be near, And ’gins to pale his uneffectual fire.",
+    "And now, good friends, As you are friends, scholars, and soldiers, Give me one poor request."
+   ],
+   "mentions": [
+    "Hamlet",
+    "Horatio",
+    "Marcellus"
    ]
   },
   {
@@ -203,6 +258,18 @@
      "from": 6,
      "from_label": "Act II, Scene I"
     }
+   ],
+   "words": 1004,
+   "passages": [
+    "You shall do marvellous wisely, good Reynaldo, Before you visit him, to make inquiry Of his behaviour.",
+    "Marry, sir, here’s my drift, And I believe it is a fetch of warrant.",
+    "He took me by the wrist and held me hard; Then goes he to the length of all his arm; And with his other hand thus o’er his brow, He falls to such perusal of my face As he would draw it."
+   ],
+   "mentions": [
+    "Claudius",
+    "Hamlet",
+    "Ophelia",
+    "Polonius"
    ]
   },
   {
@@ -236,6 +303,41 @@
      "from": 7,
      "from_label": "Act II, Scene II"
     }
+   ],
+   "words": 4961,
+   "passages": [
+    "Something have you heard Of Hamlet’s transformation; so I call it, Since nor th’exterior nor the inward man Resembles that it was.",
+    "Happy in that we are not over-happy; On Fortune’s cap we are not the very button.",
+    "Why, As by lot, God wot, and then, you know, It came to pass, as most like it was."
+   ],
+   "mentions": [
+    "Claudius",
+    "Cornelius",
+    "Gertrude",
+    "Hamlet",
+    "Ophelia",
+    "Polonius",
+    "Voltemand"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Act III, Scene I",
+   "people": [],
+   "words": 1602,
+   "passages": [
+    "Of these we told him, And there did seem in him a kind of joy To hear of it.",
+    "The harlot’s cheek, beautied with plastering art, Is not more ugly to the thing that helps it Than is my deed to my most painted word.",
+    "You need not tell us what Lord Hamlet said, We heard it all."
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Guildenstern",
+    "Hamlet",
+    "Ophelia",
+    "Polonius",
+    "Rosencrantz"
    ]
   },
   {
@@ -260,6 +362,106 @@
      "from": 9,
      "from_label": "Act III, Scene II"
     }
+   ],
+   "words": 3336,
+   "passages": [
+    "One scene of it comes near the circumstance Which I have told thee, of my father’s death.",
+    "This world is not for aye; nor ’tis not strange That even our loves should with our fortunes change, For ’tis a question left us yet to prove, Whether love lead fortune, or else fortune love.",
+    "The Queen your mother, in most great affliction of spirit, hath sent me to you."
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Guildenstern",
+    "Hamlet",
+    "Horatio",
+    "Ophelia",
+    "Polonius",
+    "Rosencrantz"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Act III, Scene III",
+   "people": [],
+   "words": 842,
+   "passages": [
+    "I’ll warrant she’ll tax him home, And as you said, and wisely was it said, ’Tis meet that some more audience than a mother, Since nature makes them partial, should o’erhear The speech of vantage.",
+    "He took my father grossly, full of bread, With all his crimes broad blown, as flush as May; And how his audit stands, who knows save heaven?"
+   ],
+   "mentions": [
+    "Claudius",
+    "Guildenstern",
+    "Hamlet",
+    "Polonius",
+    "Rosencrantz"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Act III, Scene IV",
+   "people": [],
+   "words": 1878,
+   "passages": [
+    "Look you lay home to him, Tell him his pranks have been too broad to bear with, And that your Grace hath screen’d and stood between Much heat and him.",
+    "Eyes without feeling, feeling without sight, Ears without hands or eyes, smelling sans all, Or but a sickly part of one true sense Could not so mope.",
+    "Be thou assur’d, if words be made of breath, And breath of life, I have no life to breathe What thou hast said to me."
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Ghost",
+    "Hamlet",
+    "Polonius"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Act IV, Scene I",
+   "people": [],
+   "words": 399,
+   "passages": [
+    "In his lawless fit Behind the arras hearing something stir, Whips out his rapier, cries ‘A rat, a rat!"
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Guildenstern",
+    "Hamlet",
+    "Polonius",
+    "Rosencrantz"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Act IV, Scene II",
+   "people": [],
+   "words": 259,
+   "passages": [
+    "Ay, sir; that soaks up the King’s countenance, his rewards, his authorities."
+   ],
+   "mentions": [
+    "Claudius",
+    "Guildenstern",
+    "Hamlet",
+    "Rosencrantz"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Act IV, Scene III",
+   "people": [],
+   "words": 589,
+   "passages": [
+    "To bear all smooth and even, This sudden sending him away must seem Deliberate pause.",
+    "Hamlet, this deed, for thine especial safety,— Which we do tender, as we dearly grieve For that which thou hast done,—must send thee hence With fiery quickness."
+   ],
+   "mentions": [
+    "Claudius",
+    "Guildenstern",
+    "Hamlet",
+    "Polonius",
+    "Rosencrantz"
    ]
   },
   {
@@ -284,6 +486,16 @@
      "from": 15,
      "from_label": "Act IV, Scene IV"
     }
+   ],
+   "words": 559,
+   "passages": [
+    "Tell him that by his license, Fortinbras Craves the conveyance of a promis’d march Over his kingdom.",
+    "Sure he that made us with such large discourse, Looking before and after, gave us not That capability and godlike reason To fust in us unus’d."
+   ],
+   "mentions": [
+    "Guildenstern",
+    "Hamlet",
+    "Rosencrantz"
    ]
   },
   {
@@ -299,6 +511,54 @@
      "from": 16,
      "from_label": "Act IV, Scene V"
     }
+   ],
+   "words": 1742,
+   "passages": [
+    "To my sick soul, as sin’s true nature is, Each toy seems prologue to some great amiss.",
+    "The ocean, overpeering of his list, Eats not the flats with more impetuous haste Than young Laertes, in a riotous head, O’erbears your offices.",
+    "Thought and affliction, passion, hell itself She turns to favour and to prettiness."
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Horatio",
+    "Laertes",
+    "Ophelia",
+    "Polonius"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Act IV, Scene VI",
+   "people": [],
+   "words": 319,
+   "passages": [
+    "Let the King have the letters I have sent, and repair thou to me with as much haste as thou wouldst fly death."
+   ],
+   "mentions": [
+    "Claudius",
+    "Guildenstern",
+    "Hamlet",
+    "Horatio",
+    "Rosencrantz"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Act IV, Scene VII",
+   "people": [],
+   "words": 1652,
+   "passages": [
+    "Now must your conscience my acquittance seal, And you must put me in your heart for friend, Sith you have heard, and with a knowing ear, That he which hath your noble father slain Pursu’d my life.",
+    "He grew unto his seat, And to such wondrous doing brought his horse, As had he been incorps’d and demi-natur’d With the brave beast.",
+    "I’ll touch my point With this contagion, that if I gall him slightly, It may be death."
+   ],
+   "mentions": [
+    "Claudius",
+    "Gertrude",
+    "Hamlet",
+    "Laertes",
+    "Ophelia"
    ]
   },
   {
@@ -323,6 +583,21 @@
      "from": 19,
      "from_label": "Act V, Scene I"
     }
+   ],
+   "words": 2530,
+   "passages": [
+    "Is she to be buried in Christian burial, when she wilfully seeks her own salvation?",
+    "Of all the days i’ th’ year, I came to’t that day that our last King Hamlet o’ercame Fortinbras.",
+    "Dost thou think Alexander looked o’ this fashion i’ th’earth?"
+   ],
+   "mentions": [
+    "Claudius",
+    "Fortinbras",
+    "Gertrude",
+    "Hamlet",
+    "Horatio",
+    "Laertes",
+    "Ophelia"
    ]
   },
   {
@@ -338,6 +613,22 @@
      "from": 20,
      "from_label": "Act V, Scene II"
     }
+   ],
+   "words": 3448,
+   "passages": [
+    "Wilt thou know The effect of what I wrote?",
+    "This presence knows, and you must needs have heard, How I am punish’d with sore distraction.",
+    "But till that time I do receive your offer’d love like love, And will not wrong it."
+   ],
+   "mentions": [
+    "Claudius",
+    "Fortinbras",
+    "Gertrude",
+    "Guildenstern",
+    "Hamlet",
+    "Horatio",
+    "Laertes",
+    "Rosencrantz"
    ]
   }
  ]

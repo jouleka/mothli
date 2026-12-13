@@ -1,7 +1,7 @@
 {
  "slug": "the-adventures-of-pinocchio",
  "rank": 153,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 500,
  "title": "The Adventures of Pinocchio",
  "author": "Carlo Collodi",
@@ -48,6 +48,11 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 675,
+   "passages": [
+    "How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child.",
+    "Mastro Cherry grew dumb, his eyes popped out of his head, his mouth opened wide, and his tongue hung down on his chin."
    ]
   },
   {
@@ -68,6 +73,14 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 676,
+   "passages": [
+    "“Bravo, Polendina!” cried the same tiny voice which came from no one knew where.",
+    "“Well then, Mastro Geppetto,” said the carpenter, to show he bore him no ill will, “what is it you want?”"
+   ],
+   "mentions": [
+    "Mastro Cherry"
    ]
   },
   {
@@ -81,6 +94,15 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1055,
+   "passages": [
+    "As soon as he reached home, Geppetto took his tools and began to cut and shape the wood into a Marionette.",
+    "“Stop laughing!” said Geppetto angrily; but he might as well have spoken to the wall.",
+    "But the people in the street, seeing a wooden Marionette running like the wind, stood still to stare and to laugh until they cried."
+   ],
+   "mentions": [
+    "Geppetto"
    ]
   },
   {
@@ -103,6 +125,89 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 612,
+   "passages": [
+    "“Today, however, this room is mine,” said the Marionette, “and if you wish to do me a favor, get out now, and don’t turn around even once.”",
+    "“Shall I tell you something?” asked Pinocchio, who was beginning to lose patience."
+   ],
+   "mentions": [
+    "Geppetto",
+    "Marionette"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 657,
+   "passages": [
+    "For, as night came on, a queer, empty feeling at the pit of his stomach reminded the Marionette that he had eaten nothing as yet.",
+    "The poor Marionette stood as if turned to stone, with wide eyes, open mouth, and the empty halves of the egg-shell in his hands."
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 439,
+   "passages": [
+    "Pinocchio was greatly afraid of thunder and lightning, but the hunger he felt was far greater than his fear."
+   ],
+   "mentions": [
+    "Geppetto",
+    "Pinocchio"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 811,
+   "passages": [
+    "The poor Marionette, who was still half asleep, had not yet found out that his two feet were burned and gone.",
+    "And good old Geppetto took out a knife, peeled the three pears, and put the skins in a row on the table."
+   ],
+   "mentions": [
+    "Geppetto",
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 621,
+   "passages": [
+    "“I promise you,” answered the Marionette, sobbing, “that from now on I’ll be good—”",
+    "As soon as the Marionette felt his new feet, he gave one leap from the table and started to skip and jump around, as if he had lost his head from very joy."
+   ],
+   "mentions": [
+    "Geppetto",
+    "Marionette",
+    "Pinocchio"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 643,
+   "passages": [
+    "See Pinocchio hurrying off to school with his new A-B-C book under his arm!",
+    "“I am a boy and I buy nothing from boys,” said the little fellow with far more common sense than the Marionette."
+   ],
+   "mentions": [
+    "Geppetto",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -123,6 +228,15 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 625,
+   "passages": [
+    "At such a loving invitation, Pinocchio, with one leap from the back of the orchestra, found himself in the front rows.",
+    "“Why have you brought such excitement into my theater;” the huge fellow asked Pinocchio with the voice of an ogre suffering with a cold."
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -136,6 +250,16 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 785,
+   "passages": [
+    "Fire Eater (this was really his name) was very ugly, but he was far from being as bad as he looked.",
+    "These brave words, said in a piercing voice, made all the other Marionettes cry."
+   ],
+   "mentions": [
+    "Harlequin",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -170,6 +294,19 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1104,
+   "passages": [
+    "He had gone barely half a mile when he met a lame Fox and a blind Cat, walking together like two good friends.",
+    "“First of all,” answered the Marionette, “I want to buy a fine new coat for my father, a coat of gold and silver with diamond buttons; after that, I’ll buy an A-B-C book for myself.”",
+    "“Well, then,” said the Fox, “if you really want to go home, go ahead, but you’ll be sorry.”"
+   ],
+   "mentions": [
+    "Fire Eater",
+    "Geppetto",
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
    ]
   },
   {
@@ -183,6 +320,33 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 880,
+   "passages": [
+    "At last, toward evening, dead tired, they came to the Inn of the Red Lobster.",
+    "As he walked, Pinocchio noticed a tiny insect glimmering on the trunk of a tree, a small being that glowed with a pale, soft light."
+   ],
+   "mentions": [
+    "Cat",
+    "Fox",
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 883,
+   "passages": [
+    "When I come to think of it,” said the Marionette to himself, as he once more set out on his journey, “we boys are really very unlucky.",
+    "Not wishing to end his days as a roasted Marionette, he jumped quickly to the ground and off he went, the Assassins close to him, as before."
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
    ]
   },
   {
@@ -196,6 +360,15 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 707,
+   "passages": [
+    "As he ran, the Marionette felt more and more certain that he would have to give himself up into the hands of his pursuers.",
+    "The Assassins looked at each other in dismay, holding the handles of the knives in their hands."
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -230,6 +403,57 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 923,
+   "passages": [
+    "Luckily for him, the Lovely Maiden with Azure Hair once again looked out of her window.",
+    "One after another the doctors came, a Crow, and Owl, and a Talking Cricket."
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1280,
+   "passages": [
+    "As soon as the three doctors had left the room, the Fairy went to Pinocchio’s bed and, touching him on the forehead, noticed that he was burning with fever.",
+    "At that moment, the door of the room flew open and in came four Rabbits as black as ink, carrying a small black coffin on their shoulders.",
+    "“I lost them,” answered Pinocchio, but he told a lie, for he had them in his pocket."
+   ],
+   "mentions": [
+    "Assassins",
+    "Cat",
+    "Fairy",
+    "Fire Eater",
+    "Fox",
+    "Marionette",
+    "Pinocchio"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1242,
+   "passages": [
+    "“How good you are, my Fairy,” said Pinocchio, drying his eyes, “and how much I love you!”",
+    "“But I began to run,” continued the Marionette, “and they after me, until they overtook me and hanged me to the limb of that oak.”",
+    "They walked and walked for a half a day at least and at last they came to the town called the City of Simple Simons."
+   ],
+   "mentions": [
+    "Assassins",
+    "Cat",
+    "Fairy",
+    "Fox",
+    "Geppetto",
+    "Marionette",
+    "Pinocchio",
+    "Talking Cricket"
    ]
   },
   {
@@ -252,6 +476,18 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 944,
+   "passages": [
+    "If the Marionette had been told to wait a day instead of twenty minutes, the time could not have seemed longer to him.",
+    "“I don’t know what you are talking about,” said the Marionette, who was beginning to tremble with fear.",
+    "Taking off his cap, he bowed low and opened the door of the prison, and Pinocchio ran out and away, with never a look backward."
+   ],
+   "mentions": [
+    "Cat",
+    "Fox",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -267,6 +503,16 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 740,
+   "passages": [
+    "Freed from prison, Pinocchio sets out to return to the Fairy; but on the way he meets a Serpent and later is caught in a trap.",
+    "“Is he dead, I wonder?” said Pinocchio, rubbing his hands together happily."
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -287,6 +533,30 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 662,
+   "passages": [
+    "Pinocchio is caught by a Farmer, who uses him as a watchdog for his chicken coop.",
+    "Great was his surprise when, on holding up his lantern, he saw that, instead of a Weasel, he had caught a boy!"
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 869,
+   "passages": [
+    "As soon as the four Weasels had talked things over, they went straight to the chicken coop which stood close to the doghouse.",
+    "The Farmer heard the loud barks and jumped out of bed."
+   ],
+   "mentions": [
+    "Farmer",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -300,6 +570,21 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 1284,
+   "passages": [
+    "Pinocchio weeps upon learning that the Lovely Maiden with Azure Hair is dead.",
+    "“Tell me,” asked the Pigeon, “do you by chance know of a Marionette, Pinocchio by name?”",
+    "It looked as if Geppetto, though far away from the shore, recognized his son, for he took off his cap and waved also."
+   ],
+   "mentions": [
+    "Assassins",
+    "Cat",
+    "Fairy",
+    "Fox",
+    "Geppetto",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -334,6 +619,32 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1521,
+   "passages": [
+    "“Even two, if you want,” answered the fish, who happened to be a very polite Dolphin.",
+    "“In the storm of last night,” answered the Dolphin, “the little boat must have been swamped.”",
+    "“But the plaster is heavy,” answered Pinocchio, “and the work too hard for me.”"
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 765,
+   "passages": [
+    "If Pinocchio cried much longer, the little woman thought he would melt away, so she finally admitted that she was the little Fairy with Azure Hair.",
+    "“Beginning tomorrow,” said the Fairy, “you’ll go to school every day.”"
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -347,6 +658,16 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 676,
+   "passages": [
+    "Imagine what the boys said when they saw a Marionette enter the classroom!",
+    "“There’s no such danger,” answered the Marionette, shrugging his shoulders and pointing to his forehead as if to say, “I’m too wise.”"
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -367,6 +688,17 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1580,
+   "passages": [
+    "Going like the wind, Pinocchio took but a very short time to reach the shore.",
+    "Thinking it would make a fine missile, one of the boys took hold of it and threw it with all his strength at Pinocchio’s head.",
+    "“Not I,” stammered the Marionette, who had hardly a breath left in his whole body."
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -389,6 +721,16 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 1385,
+   "passages": [
+    "During that wild chase, Pinocchio lived through a terrible moment when he almost gave himself up as lost.",
+    "His mind made up, Pinocchio swam to the rocks, but as he started to climb, he felt something under him lifting him up higher and higher.",
+    "“It’s true,” answered the Fisherman; “but since I see that you are a fish, well able to talk and think as I do, I’ll treat you with all due respect.”"
+   ],
+   "mentions": [
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -402,6 +744,20 @@
      "from": 29,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 1882,
+   "passages": [
+    "Mindful of what the Fisherman had said, Pinocchio knew that all hope of being saved had gone.",
+    "As he was telling all these enormous lies about himself, Pinocchio touched his nose and found it twice as long as it should be.",
+    "“What are you doing with your foot through the door?” she asked the Marionette, laughing."
+   ],
+   "mentions": [
+    "Dog",
+    "Eugene",
+    "Fairy",
+    "Green Fisherman",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -415,6 +771,17 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1228,
+   "passages": [
+    "Coming at last out of the surprise into which the Fairy’s words had thrown him, Pinocchio asked for permission to give out the invitations.",
+    "“H’m—!” said Pinocchio, nodding his wooden head, as if to say, “It’s the kind of life which would agree with me perfectly.”",
+    "“What a great land!” said Pinocchio, feeling his mouth water."
+   ],
+   "mentions": [
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -428,6 +795,18 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 1689,
+   "passages": [
+    "No sooner had the wagon stopped than the little fat man turned to Lamp-Wick.",
+    "But the little animal turned suddenly and gave him such a terrible kick in the stomach that Pinocchio was thrown to the ground and fell with his legs in the air.",
+    "“Oh, what a beautiful life this is!” said Pinocchio each time that, by chance, he met his friend Lamp-Wick."
+   ],
+   "mentions": [
+    "Fairy",
+    "Lamp-Wick",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -441,6 +820,18 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 1486,
+   "passages": [
+    "At those piercing shrieks, a Dormouse came into the room, a fat little Dormouse, who lived upstairs.",
+    "“I don’t know anything about that fever,” answered the Marionette, beginning to understand even too well what was happening to him.",
+    "“I can’t either,” cried Pinocchio; and his laughter turned to tears as he stumbled about helplessly."
+   ],
+   "mentions": [
+    "Fairy",
+    "Lamp-Wick",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -461,6 +852,18 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2079,
+   "passages": [
+    "Outside the room, the Little Man grew more and more impatient, and finally gave the door such a violent kick that it flew open.",
+    "Next morning, when he awoke, Pinocchio looked in the manger for more hay, but it was all gone.",
+    "And what was his grief when on looking up toward the boxes, he saw that the Fairy had disappeared!"
+   ],
+   "mentions": [
+    "Fairy",
+    "Lamp-Wick",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -488,6 +891,18 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1936,
+   "passages": [
+    "He pulled the rope which he had tied to Pinocchio’s leg—pulled and pulled and pulled and, at last, he saw appear on the surface of the water—Can you guess what?",
+    "One would have thought that Pinocchio had turned into a porpoise playing in the sun.",
+    "“Neither do I,” said the Tunny, “but I am wise enough to think that if one is born a fish, it is more dignified to die under the water than in the frying pan.”"
+   ],
+   "mentions": [
+    "Donkey",
+    "Fairy",
+    "Marionette",
+    "Pinocchio"
    ]
   },
   {
@@ -501,6 +916,53 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 1615,
+   "passages": [
+    "As he walked his feet splashed in a pool of greasy and slippery water, which had such a heavy smell of fish fried in oil that Pinocchio thought it was Lent.",
+    "And then I went with the Fox and the Cat to the Field of Wonders to bury the gold pieces.",
+    "They walked a long distance through the stomach and the whole body of the Shark."
+   ],
+   "mentions": [
+    "Assassins",
+    "Cat",
+    "Fairy",
+    "Farmer",
+    "Fox",
+    "Geppetto",
+    "Marionette",
+    "Mr. Parrot",
+    "Mr. Serpent",
+    "Pigeon",
+    "Pinocchio",
+    "Tunny"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 2592,
+   "passages": [
+    "As soon as they reached the shore, Pinocchio was the first to jump to the ground to help his old father.",
+    "“A poor father and a poorer son, without food and with no roof to cover them,” answered the Marionette.",
+    "The Marionette, ashamed and hurt by those words, did not answer, but taking his glass of milk returned to his father."
+   ],
+   "mentions": [
+    "Cat",
+    "Donkey",
+    "Fairy",
+    "Farmer",
+    "Fox",
+    "Geppetto",
+    "Goat",
+    "Lamp-Wick",
+    "Marionette",
+    "Pinocchio",
+    "Shark",
+    "Snail",
+    "Talking Cricket",
+    "Tunny"
    ]
   }
  ]

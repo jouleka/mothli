@@ -1,7 +1,7 @@
 {
  "slug": "mansfield-park",
  "rank": 183,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 141,
  "title": "Mansfield Park",
  "author": "Jane Austen",
@@ -119,6 +119,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3108,
+   "passages": [
+    "To save herself from useless remonstrance, Mrs. Price never wrote to her family on the subject till actually married.",
+    "Suppose her a pretty girl, and seen by Tom or Edmund for the first time seven years hence, and I dare say there would be mischief.",
+    "Sir Thomas heard with some surprise that it would be totally out of Mrs. Norris’s power to take any share in the personal charge of her."
    ]
   },
   {
@@ -146,6 +152,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3670,
+   "passages": [
+    "“This is not a very promising beginning,” said Mrs. Norris, when Fanny had left the room.",
+    "He wrote with his own hand his love to his cousin William, and sent him half a guinea under the seal.",
+    "There was no positive ill-nature in Maria or Julia; and though Fanny was often mortified by their treatment of her, she thought too lowly of her own claims to feel injured by it."
+   ],
+   "mentions": [
+    "Lady Bertram",
+    "Miss Lee",
+    "Mrs. Norris",
+    "Mrs. Price",
+    "Sir Thomas"
    ]
   },
   {
@@ -180,6 +199,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3750,
+   "passages": [
+    "“I hope I am not ungrateful, aunt,” said Fanny modestly.",
+    "Mrs. Norris is much better fitted than my mother for having the charge of you now.",
+    "Mrs. Norris took possession of the White House, the Grants arrived at the Parsonage, and these events over, everything at Mansfield went on for some time as usual."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Miss Lee",
+    "Mr. Norris",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -228,6 +263,26 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3440,
+   "passages": [
+    "Upon the whole, it was a comfortable winter to her; for though it brought no William to England, the never-failing hope of his arrival was worth much.",
+    "He wrote in April, and had strong hopes of settling everything to his entire satisfaction, and leaving Antigua before the end of the summer.",
+    "Mary Crawford was remarkably pretty; Henry, though not handsome, had air and countenance; the manners of both were lively and pleasant, and Mrs. Grant immediately gave them credit for everything else."
+   ],
+   "mentions": [
+    "Antigua",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Miss Bertram",
+    "Miss Lee",
+    "Mr. Bertram",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -283,6 +338,25 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2862,
+   "passages": [
+    "“But do you really? for Miss Bertram is in general thought the handsomest.”",
+    "Few young ladies of eighteen could be less called on to speak their opinion than Fanny.",
+    "“Those who are showing the world what female manners should be,” said Mr. Bertram gallantly, “are doing a great deal to set them right.”"
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Sir Thomas"
    ]
   },
   {
@@ -319,6 +393,31 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3838,
+   "passages": [
+    "“Your best friend upon such an occasion,” said Miss Bertram calmly, “would be Mr. Repton, I imagine.”",
+    "He smiled as he answered, “I am afraid the avenue stands a bad chance, Fanny.”",
+    "Now, Mr. Bertram, if you write to your brother, I entreat you to tell him that my harp is come: he heard so much of my misery about it."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Norris",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -339,6 +438,60 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4249,
+   "passages": [
+    "“Well, Fanny, and how do you like Miss Crawford now ?” said Edmund the next day, after thinking some time on the subject himself.",
+    "Very different from you, miss, when you first began, six years ago come next Easter.",
+    "“Fanny,” said Edmund, after looking at her attentively, “I am sure you have the headache.”"
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Crawford",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2823,
+   "passages": [
+    "“There is no hardship, I suppose, nothing unpleasant,” said Edmund, “in going on the barouche box.”",
+    "“It seems very odd,” said Maria, “that you should be staying at home instead of Fanny.”",
+    "When they came within the influence of Sotherton associations, it was better for Miss Bertram, who might be said to have two strings to her bow."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas"
    ]
   },
   {
@@ -359,6 +512,27 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4477,
+   "passages": [
+    "In the drawing-room they were met with equal cordiality by the mother, and Miss Bertram had all the distinction with each that she could wish.",
+    "“Suppose we turn down here for the present,” said Mrs. Rushworth, civilly taking the hint and following them.",
+    "She took it, however, as she spoke, and the gratification of having her do so, of feeling such a connexion for the first time, made him a little forgetful of Fanny."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Maria",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Norris",
+    "Mrs. Rushworth"
    ]
   },
   {
@@ -379,6 +553,54 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3337,
+   "passages": [
+    "“It is undoubtedly the best thing we can do now, as we are so far from the house already,” said Mr. Crawford, when he was gone.",
+    "She could almost have thought that Edmund and Miss Crawford had left it, but that it was impossible for Edmund to forget her so entirely.",
+    "She felt, as she looked at Julia and Mr. Rushworth, that hers was not the only dissatisfied bosom amongst them: there was gloom on the face of each."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Maria",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Miss Ward",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Norris",
+    "Mrs. Rushworth"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2410,
+   "passages": [
+    "Sir Thomas wrote of it with as much decision as experience and anxiety could authorise.",
+    "“But the motives of a man who takes orders with the certainty of preferment may be fairly suspected, you think?” said Edmund.",
+    "“I think the man who could often quarrel with Fanny,” said Edmund affectionately, “must be beyond the reach of any sermons.”"
+   ],
+   "mentions": [
+    "Antigua",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Maria",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Rushworth",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -394,6 +616,28 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2257,
+   "passages": [
+    "The season and duties which brought Mr. Bertram back to Mansfield took Mr. Crawford into Norfolk.",
+    "How she had looked before, Fanny could not recollect, for she had been dancing with Edmund herself, and had not thought about her.",
+    "If you look at them you may see they are so many couple of lovers—all but Yates and Mrs. Grant—and, between ourselves, she, poor woman, must want a lover as much as any one of them."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Julia",
+    "Maria",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas"
    ]
   },
   {
@@ -430,6 +674,27 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3157,
+   "passages": [
+    "Sir Henry thought the duke not equal to Frederick, but that was because Sir Henry wanted the part himself; whereas it was certainly in the best hands of the two.",
+    "“You are not serious, Tom, in meaning to act?” said Edmund, in a low voice, as his brother approached the fire.",
+    "“For everything of that nature I will be answerable,” said Tom, in a decided tone."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "Tom Bertram"
    ]
   },
   {
@@ -478,6 +743,29 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2628,
+   "passages": [
+    "If I must give my opinion, I have always thought it the most insipid play in the English language.",
+    "Each sister looked anxious; for each felt the best claim to Agatha, and was hoping to have it pressed on her by the rest.",
+    "She stopped—Henry Crawford looked rather foolish, and as if he did not know what to say."
+   ],
+   "mentions": [
+    "Count Cassel",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lord Ravenshaw",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Norris",
+    "Tom Bertram"
    ]
   },
   {
@@ -493,6 +781,34 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3934,
+   "passages": [
+    "Fanny’s eyes followed Edmund, and her heart beat for him as she heard this speech, and saw his look, and felt what his sensations must be.",
+    "“I am convinced, madam,” said Edmund, preventing Fanny, “that Sir Thomas would not like it.”",
+    "“Your brother should take the part,” said Mr. Yates, in a low voice."
+   ],
+   "mentions": [
+    "Cottager",
+    "Count Cassel",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Lady Ravenshaw",
+    "Maria",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram"
    ]
   },
   {
@@ -506,6 +822,86 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2480,
+   "passages": [
+    "It had been their school-room; so called till the Miss Bertrams would not allow it to be called so any longer, and inhabited as such to a later period.",
+    "“No,” said Fanny slowly, “not immediately, but—”",
+    "He went; but there was no reading, no China, no composure for Fanny."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Julia",
+    "Maria",
+    "Miss Crawford",
+    "Miss Lee",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "Tom Bertram",
+    "William"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1925,
+   "passages": [
+    "And not another word was said; but Fanny felt herself again in danger, and her indifference to the danger was beginning to fail her already.",
+    "Miss Crawford came with looks of gaiety which seemed an insult, with friendly expressions towards herself which she could hardly answer calmly.",
+    "Fanny saw and pitied much of this in Julia; but there was no outward fellowship between them."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 3121,
+   "passages": [
+    "The morrow came, the plan for the evening continued, and Fanny’s consideration of it did not become less agitated.",
+    "By the bye, I looked in upon them five minutes ago, and it happened to be exactly at one of the times when they were trying not to embrace, and Mr. Rushworth was with me.",
+    "In watching them she forgot herself; and, agitated by the increasing spirit of Edmund’s manner, had once closed the page and turned away exactly as he wanted help."
+   ],
+   "mentions": [
+    "Cottager",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram"
    ]
   },
   {
@@ -519,6 +915,87 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4162,
+   "passages": [
+    "Fanny was left with only the Crawfords and Mr. Yates.",
+    "We have had such incessant rains almost since October began, that we have been nearly confined to the house for days together.",
+    "“This was, in fact, the origin of our acting,” said Tom, after a moment’s thought."
+   ],
+   "mentions": [
+    "Antigua",
+    "Baron Wildenheim",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram",
+    "William"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2917,
+   "passages": [
+    "She took to herself all the credit of bringing Mr. Rushworth’s admiration of Maria to any effect.",
+    "Four-and-twenty hours had never passed before, since August began, without bringing them together in some way or other.",
+    "His presence was beginning to be odious to her; and if Maria gained him not, she was now cool enough to dispense with any other revenge."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2962,
+   "passages": [
+    "They had not been here a twelvemonth when he left England.",
+    "Miss Crawford’s kind opinion of herself deserved at least a grateful forbearance, and she began to talk of something else.",
+    "Independence was more needful than ever; the want of it at Mansfield more sensibly felt."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Maria",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Parsonage",
+    "Sir Thomas",
+    "Tom Bertram"
    ]
   },
   {
@@ -553,6 +1030,57 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 4028,
+   "passages": [
+    "She played till Fanny’s eyes, straying to the window on the weather’s being evidently fair, spoke what she felt must be done.",
+    "“Perhaps I might have scolded,” said Edmund, “if either of you had been sitting down alone; but while you do wrong together, I can overlook a great deal.”",
+    "But I have long thought Mr. Bertram one of the worst subjects to work on, in any little manoeuvre against common sense, that a woman could be plagued with."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Norris",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Rushworth",
+    "Parsonage"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 4006,
+   "passages": [
+    "Her tone of calm languor, for she never took the trouble of raising her voice, was always heard and attended to; and Sir Thomas came back.",
+    "Mrs. Norris fetched breath, and went on again.",
+    "“I shall keep clear of you, Crawford, as long as I can,” said Edmund; “for you would be more likely to disconcert me, and I should be more sorry to see you trying at it than almost any other man.”"
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Parsonage",
+    "Sir Thomas"
    ]
   },
   {
@@ -573,6 +1101,24 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3160,
+   "passages": [
+    "This is only because there were no tall women to compare her with, and because she has got a new gown, and you never saw her so well dressed before.",
+    "William, her brother, the so long absent and dearly loved brother, was in England again.",
+    "To Henry Crawford they gave a different feeling."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -586,6 +1132,58 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 4878,
+   "passages": [
+    "“It sounds like it,” said Edmund; “but which way did you turn after passing Sewell’s farm?”",
+    "“And Fanny had much rather it were William’s,” said Edmund, smiling at her.",
+    "But I believe” (seeing Fanny looked distressed) “it must be at some other time."
+   ],
+   "mentions": [
+    "Antigua",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 3088,
+   "passages": [
+    "The hope of an opportunity, which Sir Thomas had then given, was not given to be thought of no more.",
+    "The preparations meanwhile went on, and Lady Bertram continued to sit on her sofa without any inconvenience from them.",
+    "Miss Crawford smiled her perfect approbation; and hastened to complete the gift by putting the necklace round her, and making her see how well it looked."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -599,6 +1197,52 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3912,
+   "passages": [
+    "It was her intention, as she felt it to be her duty, to try to overcome all that was excessive, all that bordered on selfishness, in her affection for Edmund.",
+    "Never were such characters cut by any other human being as Edmund’s commonest handwriting gave!",
+    "And he looked so conscious, that Fanny could think but of one errand, which turned her too sick for speech."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 3334,
+   "passages": [
+    "Her uncle and both her aunts were in the drawing-room when Fanny went down.",
+    "In a few minutes Sir Thomas came to her, and asked if she were engaged; and the “Yes, sir; to Mr. Crawford,” was exactly what he had intended to hear.",
+    "“So soon! my good friend,” said Sir Thomas, producing his watch with all necessary caution; “it is three o’clock, and your sister is not used to these sort of hours.”"
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -626,6 +1270,54 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2899,
+   "passages": [
+    "“I cannot think what is the matter with me,” said Lady Bertram, when the tea-things were removed.",
+    "He should not have planned such an absence—he should not have left home for a week, when her own departure from Mansfield was so near.",
+    "“No, I do not,” said Fanny softly, hoping she did not err either in the belief or the acknowledgment of it."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mary",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2484,
+   "passages": [
+    "The Admiral hated marriage, and thought it never pardonable in a young man of independent fortune.",
+    "That Mansfield should have done so much for—that you should have found your fate in Mansfield!",
+    "Well might his sister, believing as she really did that his opinion of Fanny Price was scarcely beyond her merits, rejoice in her prospects."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Mrs. Crawford",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas"
    ]
   },
   {
@@ -653,6 +1345,122 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3721,
+   "passages": [
+    "She had burst away from him, and at that moment Sir Thomas was heard speaking to a servant in his way towards the room they were in.",
+    "She would hardly join even when William was the subject, for his commission came all from the right hand too, and there was pain in the connexion.",
+    "The conclusion was scarcely intelligible from increasing fright, for she found that Mr. Crawford, under pretence of receiving the note, was coming towards her."
+   ],
+   "mentions": [
+    "Fanny",
+    "Henry Crawford",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 5135,
+   "passages": [
+    "That was what she most earnestly desired: go and take his sister with him, as he was to do, and as he returned to Mansfield on purpose to do.",
+    "It was gently, but it was calmly said, and Sir Thomas was easy on the score of the cousins.",
+    "This was an order to be most joyfully obeyed; this was an act of kindness which Fanny felt at her heart."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Julia",
+    "Maria",
+    "Miss Crawford",
+    "Miss Price",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Norris",
+    "Nanny",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2808,
+   "passages": [
+    "To Fanny, however, who had known too much opposition all her life to find any charm in it, all this was unintelligible.",
+    "He then saw Mr. Crawford, and received his account.",
+    "Sir Thomas gave her more credit for discretion on the occasion than she deserved; and Fanny could have blessed her for allowing her only to see her displeasure, and not to hear it."
+   ],
+   "mentions": [
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Maria",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Norris",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 3905,
+   "passages": [
+    "Meanwhile, he saw enough of Fanny’s embarrassment to make him scrupulously guard against exciting it a second time, by any word, or look, or movement.",
+    "And he looked at Fanny with an expressive smile, which evidently meant, “That lady will never allow a theatre at Everingham.”",
+    "“Perhaps, sir,” said Fanny, wearied at last into speaking—“perhaps, sir, I thought it was a pity you did not always know yourself as well as you seemed to do at that moment.”"
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Lady Bertram",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 3717,
+   "passages": [
+    "“I am come to walk with you, Fanny,” said he.",
+    "“As a bystander,” said Fanny, “perhaps I saw more than you did; and I do think that Mr. Rushworth was sometimes very jealous.”",
+    "“Yes, when I reached the house I found the two sisters together by themselves; and when once we had begun, we had not done with you, Fanny, till Crawford and Dr. Grant came in.”"
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Maria",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -687,6 +1495,52 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 3534,
+   "passages": [
+    "The promised visit from “her friend,” as Edmund called Miss Crawford, was a formidable threat to Fanny, and she lived in continual terror of it.",
+    "Oh! that I could transport you for a short time into our circle in town, that you might understand how your power over Henry is thought of there!",
+    "But, dear Fanny, you must allow that you were not so absolutely unprepared to have the question asked as your cousin fancies."
+   ],
+   "mentions": [
+    "Admiral",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mrs. Grant",
+    "Parsonage",
+    "Sir Thomas",
+    "William"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 3186,
+   "passages": [
+    "He did not understand her: he felt that he did not; and therefore applied to Edmund to tell him how she stood affected on the present occasion, and whether she were more or less happy than she had been.",
+    "This scheme was that she should accompany her brother back to Portsmouth, and spend a little time with her own family.",
+    "So her poor dear sister Price was left to all the disappointment of her missing such an opportunity, and another twenty years’ absence, perhaps, begun."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Mrs. Price",
+    "Sir Thomas",
+    "William"
    ]
   },
   {
@@ -742,6 +1596,26 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 4766,
+   "passages": [
+    "It was a correspondence which Fanny found quite as unpleasant as she had feared.",
+    "But old Scholey was saying, just now, that he thought you would be sent first to the Texel.",
+    "Fanny in those early days had preferred her to Susan; and when the news of her death had at last reached Mansfield, had for a short time been quite afflicted."
+   ],
+   "mentions": [
+    "Admiral",
+    "Edmund",
+    "Fanny",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Price",
+    "Mrs. Norris",
+    "Mrs. Price",
+    "Sir Thomas",
+    "Tom Bertram",
+    "William"
    ]
   },
   {
@@ -755,6 +1629,25 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 1592,
+   "passages": [
+    "Could he have seen only half that she felt before the end of a week, he would have thought Mr. Crawford sure of her, and been delighted with his own sagacity.",
+    "The instinct of nature was soon satisfied, and Mrs. Price’s attachment had no other source.",
+    "Every afternoon brought a return of their riotous games all over the house; and she very early learned to sigh at the approach of Saturday’s constant half-holiday."
+   ],
+   "mentions": [
+    "Betsey",
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Mr. Crawford",
+    "Mrs. Norris",
+    "Mrs. Price",
+    "Sir Thomas",
+    "Susan",
+    "Tom Bertram",
+    "William"
    ]
   },
   {
@@ -768,6 +1661,24 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2225,
+   "passages": [
+    "C. in the world, for Henry is in Norfolk; business called him to Everingham ten days ago, or perhaps he only pretended the call, for the sake of being travelling at the same time that you were.",
+    "From all that I hear and guess, Baron Wildenheim’s attentions to Julia continue, but I do not know that he has any serious encouragement.",
+    "The deed thoroughly answered: a source of domestic altercation was entirely done away, and it was the means of opening Susan’s heart to her, and giving her something more to love and be interested in."
+   ],
+   "mentions": [
+    "Baron Wildenheim",
+    "Betsey",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Mary",
+    "Miss Crawford",
+    "Mrs. Rushworth",
+    "Susan"
    ]
   },
   {
@@ -788,6 +1699,165 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 2966,
+   "passages": [
+    "It was a gentleman’s voice; it was a voice that Fanny was just turning pale about, when Mr. Crawford walked into the room.",
+    "He stopt; and, ungentlemanlike as he looked, Fanny was obliged to introduce him to Mr. Crawford.",
+    "He perceived that enough had been said of Everingham, and that it would be as well to talk of something else, and turned to Mansfield."
+   ],
+   "mentions": [
+    "Betsey",
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Price",
+    "Mrs. Price",
+    "Susan",
+    "William"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 2215,
+   "passages": [
+    "Sunday always brought this comfort to Fanny, and on this Sunday she felt it more than ever.",
+    "“I did not arrive here till Tuesday evening.”",
+    "Though tolerably secure of not seeing Mr. Crawford again, she could not help being low."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Lady Bertram",
+    "Mansfield",
+    "Mary",
+    "Mr. Crawford",
+    "Mrs. Price",
+    "Sir Thomas",
+    "Susan"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 1770,
+   "passages": [
+    "My poor aunt always felt affected if within ten miles of the sea, which the Admiral of course never believed, but I know it was so.",
+    "The value of a man like Henry, on such an occasion, is what you can have no conception of; so you must take it upon my word to be inestimable.",
+    "What Fanny told her of former times dwelt more on her mind than the pages of Goldsmith; and she paid her sister the compliment of preferring her style to that of any printed author."
+   ],
+   "mentions": [
+    "Admiral",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Lady Stornaway",
+    "Mansfield",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Price",
+    "Mrs. Fraser",
+    "Mrs. Rushworth",
+    "Northamptonshire",
+    "Susan"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 3246,
+   "passages": [
+    "Crawford told me that you were wishing to hear from me, but I found it impossible to write from London, and persuaded myself that you would understand my silence.",
+    "The last time I saw Crawford was at Mrs. Fraser’s party.",
+    "Then a letter which she had been previously preparing for Fanny was finished in a different style, in the language of real feeling and alarm; then she wrote as she might have spoken."
+   ],
+   "mentions": [
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Julia",
+    "Lady Bertram",
+    "Lady Stornaway",
+    "Mansfield",
+    "Maria",
+    "Mary",
+    "Miss Bertram",
+    "Miss Crawford",
+    "Mrs. Fraser",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Price",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "Susan",
+    "Tom Bertram",
+    "William"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2907,
+   "passages": [
+    "His aunt worried him by her cares, and Sir Thomas knew not how to bring down his conversation or his voice to the level of irritation and feebleness.",
+    "She had not known before what pleasures she had to lose in passing March and April in a town.",
+    "Mrs. R. knows a decline is apprehended; he saw her this morning: she returns to Wimpole Street to-day; the old lady is come."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mansfield",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mrs. Rushworth",
+    "Northamptonshire",
+    "Parsonage",
+    "Sir Edmund",
+    "Sir Thomas",
+    "Tom Bertram"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 3660,
+   "passages": [
+    "Very uncomfortable she was, and must continue, till she heard from Miss Crawford again.",
+    "You may not have heard of the last blow—Julia’s elopement; she is gone to Scotland with Yates.",
+    "The first division of their journey occupied a long day, and brought them, almost knocked up, to Oxford; but the second was over at a much earlier hour."
+   ],
+   "mentions": [
+    "Betsey",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mansfield",
+    "Maria",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Price",
+    "Mr. Yates",
+    "Mrs. Price",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "Susan",
+    "Tom Bertram"
    ]
   },
   {
@@ -801,6 +1871,68 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 4536,
+   "passages": [
+    "His having been in the same neighbourhood Fanny already knew.",
+    "She was mistaken, however, in supposing that Edmund gave his father no present pain.",
+    "And such was Fanny’s dependence on his words, that for five minutes she thought they had done."
+   ],
+   "mentions": [
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Lady Stornaway",
+    "Mansfield",
+    "Maria",
+    "Miss Crawford",
+    "Mr. Bertram",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Sir Thomas",
+    "Susan",
+    "Tom Bertram"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 4505,
+   "passages": [
+    "My Fanny, indeed, at this very time, I have the satisfaction of knowing, must have been happy in spite of everything.",
+    "Had he done as he intended, and as he knew he ought, by going down to Everingham after his return from Portsmouth, he might have been deciding his own happy destiny.",
+    "Secrecy could not have been more desirable for Mrs. Rushworth’s credit than he felt it for his own."
+   ],
+   "mentions": [
+    "Antigua",
+    "Dr. Grant",
+    "Edmund",
+    "Fanny",
+    "Henry Crawford",
+    "Julia",
+    "Lady Bertram",
+    "Mansfield",
+    "Maria",
+    "Mary",
+    "Miss Crawford",
+    "Mr. Crawford",
+    "Mr. Rushworth",
+    "Mr. Yates",
+    "Mrs. Fraser",
+    "Mrs. Grant",
+    "Mrs. Norris",
+    "Mrs. Rushworth",
+    "Parsonage",
+    "Sir Thomas",
+    "Susan",
+    "Tom Bertram",
+    "William"
    ]
   }
  ]

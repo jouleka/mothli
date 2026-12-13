@@ -1,7 +1,7 @@
 {
  "slug": "the-lady-with-the-dog-and-other-stories",
  "rank": 179,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 13415,
  "title": "The Lady with the Dog and Other Stories",
  "author": "Anton Pavlovich Chekhov",
@@ -34,6 +34,17 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1145,
+   "passages": [
+    "Sitting in Verney's pavilion, he saw, walking on the sea-front, a fair-haired young lady of medium height, wearing a béret ; a white Pomeranian dog was running behind her.",
+    "He beckoned coaxingly to the Pomeranian, and when the dog came up to him he shook his finger at it.",
+    "Gurov told her that he came from Moscow, that he had taken his degree in Arts, but had a post in a bank; that he had trained as an opera-singer, but had given it up, that he owned two houses in Moscow...."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter 2",
    "people": [
@@ -51,6 +62,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2007,
+   "passages": [
+    "It was a thirsty day, and Gurov often went into the pavilion, and pressed Anna Sergeyevna to have syrup and water or an ice.",
+    "\"I found out your surname in the hall just now: it was written on the board—Von Diderits,\" said Gurov.",
+    "They saw a steamer come from Theodosia, with its lights out in the glow of dawn."
    ]
   },
   {
@@ -64,6 +81,31 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2325,
+   "passages": [
+    "When he shut his eyes he saw her as though she were living before him, and she seemed to him lovelier, younger, tenderer than she was; and he imagined himself finer than he had been in Yalta.",
+    "\"One would run away from a fence like that,\" thought Gurov, looking from the fence to the windows of the house and back again.",
+    "And at that instant he recalled how when he had seen Anna Sergeyevna off at the station he had thought that everything was over and they would never meet again."
+   ],
+   "mentions": [
+    "Anna Sergeyevna",
+    "Gurov"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 1137,
+   "passages": [
+    "In Moscow she stayed at the Slaviansky Bazaar hotel, and at once sent a man in a red cap to Gurov.",
+    "Anna Sergeyevna, wearing his favourite grey dress, exhausted by the journey and the suspense, had been expecting him since the evening before.",
+    "He went up to her and took her by the shoulders to say something affectionate and cheering, and at that moment he saw himself in the looking-glass."
+   ],
+   "mentions": [
+    "Anna Sergeyevna",
+    "Gurov"
    ]
   },
   {
@@ -98,6 +140,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4393,
+   "passages": [
+    "And the Professor did not go himself, but sent instead his assistant, Korolyov.",
+    "They are very much attached to us, and when they heard that Lizanka was worse they had a service sung for her.",
+    "So thought Korolyov, sitting on the planks, and little by little he was possessed by a feeling that this unknown and mysterious force was really close by and looking at him."
    ]
   },
   {
@@ -139,6 +187,15 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2719,
+   "passages": [
+    "\"Madame Kushkin is in a fit, most likely, or else she has quarrelled with her husband,\" thought Mashenka.",
+    "\"I will go to all the courts and all the lawyers,\" Mashenka thought, trembling.",
+    "\"May I come in?\" asked Nikolay Sergeitch at the door; he had come up noiselessly to the door, and spoke in a soft, subdued voice."
+   ],
+   "mentions": [
+    "Liza"
    ]
   },
   {
@@ -180,6 +237,15 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 1651,
+   "passages": [
+    "\"How do you do, if you please?\" said Ivan Petrovitch, meeting him on the steps.",
+    "\"And now, Kitten, you play something,\" Ivan Petrovitch said to his daughter.",
+    "\"Well, Kitten, you have played as never before,\" said Ivan Petrovitch, with tears in his eyes, when his daughter had finished and stood up."
+   ],
+   "mentions": [
+    "Governor"
    ]
   },
   {
@@ -193,6 +259,69 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 1589,
+   "passages": [
+    "Vera Iosifovna wrote him a touching letter in which she begged him to come and relieve her sufferings.",
+    "\"What do you want?\" said Ekaterina Ivanovna drily, in a matter-of-fact tone.",
+    "\"I am tired; I can scarcely stand on my legs,\" he said to Panteleimon."
+   ],
+   "mentions": [
+    "Ekaterina Ivanovna",
+    "Ivan Petrovitch",
+    "Startsev",
+    "Vera Iosifovna"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 1094,
+   "passages": [
+    "But it turned out to be an inconvenient moment, as Ekaterina Ivanovna was in her own room having her hair done by a hair-dresser.",
+    "\"I stand upright; you lie down right; he lies all right,\" said Ivan Petrovitch as he put his daughter into the carriage.",
+    "Dmitri Ionitch\" (she faintly smiled as she pronounced his name; she thought of \"Alexey Feofilaktitch\")—\"Dmitri Ionitch, you are a good, clever, honourable man; you are better than any one...."
+   ],
+   "mentions": [
+    "Ekaterina Ivanovna",
+    "Ivan Petrovitch",
+    "Kitten",
+    "Startsev"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1999,
+   "passages": [
+    "Every morning he hurriedly saw his patients at Dyalizh, then he drove in to see his town patients.",
+    "\"I feel so excited!\" said Ekaterina Ivanovna, and she hid her face in her hands.",
+    "And of course I didn't understand you then, but afterwards in Moscow I often thought of you."
+   ],
+   "mentions": [
+    "Ekaterina Ivanovna",
+    "Ivan Petrovitch",
+    "Kitten",
+    "Startsev",
+    "Vera Iosifovna"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 629,
+   "passages": [
+    "Startsev has grown stouter still, has grown corpulent, breathes heavily, and already walks with his head thrown back.",
+    "During all the years he had lived at Dyalizh his love for Kitten had been his one joy, and probably his last."
+   ],
+   "mentions": [
+    "Ivan Petrovitch",
+    "Kitten",
+    "Startsev",
+    "Vera Iosifovna"
    ]
   },
   {
@@ -220,6 +349,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 1462,
+   "passages": [
+    "\"That's Anfissa, the midwife who brought our Fedya into the world,\" answers his wife.",
+    "You, for instance, are satisfied with the behaviour of this boy\" (Zhilin with a tragic gesture points to his son Fedya); \"you are delighted with him, while I ...",
+    "That's how it is, Anfissa Ivanovna; no one likes to hear the truth nowadays...."
    ]
   },
   {
@@ -247,6 +382,28 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2147,
+   "passages": [
+    "Very opportunely a long letter came from Tanya Pesotsky, who asked him to come and stay with them at Borissovka.",
+    "Tell me, Andryusha, honestly,\" she began eagerly, looking him in the face: \"do you feel strange with us now?",
+    "Yegor Semyonitch was a tall, broad-shouldered, corpulent man, and he suffered from asthma, yet he walked so fast that it was hard work to hurry after him."
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 1260,
+   "passages": [
+    "He read and wrote a great deal, he studied Italian, and when he was out for a walk, thought with pleasure that he would soon sit down to work again.",
+    "Letting Tanya go back to her visitors, he went out of the house, and, lost in meditation, walked by the flower-beds.",
+    "\"How open, how free, how still it is here!\" thought Kovrin, walking along the path."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
    ]
   },
   {
@@ -260,6 +417,63 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 1514,
+   "passages": [
+    "\"Here, Andryusha; read father's articles,\" she said, giving him a bundle of pamphlets and proofs.",
+    "But if, which God forbid, she should marry,\" Yegor Semyonitch whispered, and looked with a frightened look at Kovrin, \"that's just it.",
+    "When he heard the footsteps of Yegor Semyonitch going out into the garden, Kovrin rang the bell and asked the footman to bring him some wine."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 766,
+   "passages": [
+    "IV Yegor Semyonitch and Tanya often quarrelled and said nasty things to each other.",
+    "\"There, there,\" said Kovrin, smoothing her hair."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 1425,
+   "passages": [
+    "V Glad that he had been so successful in the part of peacemaker, Kovrin went into the park.",
+    "\"If only you knew how pleasant it is to hear you!\" said Kovrin, rubbing his hands with satisfaction.",
+    "\"Come,\" said Tanya, and tried to laugh again, but the laugh would not come, and patches of colour came into her face."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1201,
+   "passages": [
+    "Then came the fuss and worry of the trousseau, to which the Pesotskys attached a good deal of importance.",
+    "Tanya felt that love and happiness had taken her unawares, though she had, since she was fourteen, for some reason been convinced that Kovrin would marry her and no one else.",
+    "After every talk with Tanya he went to his room, happy and triumphant, took up his book or his manuscript with the same passion with which he had just kissed Tanya and told her of his love."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
    ]
   },
   {
@@ -273,6 +487,34 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 925,
+   "passages": [
+    "Kovrin put out the light and lay down to sleep, lay for a long time with his eyes closed, but could not get to sleep because, as he fancied, the room was very hot and Tanya talked in her sleep.",
+    "Meanwhile Tanya woke up and looked with amazement and horror at her husband.",
+    "There they found Yegor Semyonitch standing in his dressing-gown and with a candle in his hand."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 1432,
+   "passages": [
+    "When the deacon was handing the priest the censer the immense old room smelt like a graveyard, and Kovrin felt bored.",
+    "\"How fortunate Buddha, Mahomed, and Shakespeare were that their kind relations and doctors did not cure them of their ecstasy and their inspiration,\" said Kovrin.",
+    "\"Because he is antipathetic to me, that's all,\" said Kovrin carelessly; and he shrugged his shoulders."
+   ],
+   "mentions": [
+    "Andryusha",
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
    ]
   },
   {
@@ -286,6 +528,17 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 1884,
+   "passages": [
+    "By now he was living not with Tanya, but with another woman, who was two years older than he was, and who looked after him as though he were a baby.",
+    "He took from his red portfolio a manuscript containing a sketch of a small work of the nature of a compilation, which he had planned in case he should find it dull in the Crimea without work.",
+    "\"Why did you not believe me?\" he asked reproachfully, looking affectionately at Kovrin."
+   ],
+   "mentions": [
+    "Kovrin",
+    "Tanya",
+    "Yegor Semyonitch"
    ]
   },
   {
@@ -341,6 +594,12 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 4970,
+   "passages": [
+    "It seemed to him that Madame Shumihin looked upon him and his maman as poor relations and dependents, that they laughed at his maman and did not respect her.",
+    "When he told me he was in love with me, there was something brutal in his face, like a Circassian.",
+    "How unseemly her long hair, her loose wrap, her steps, her voice seemed to Volodya now!... \"'Ugly duckling' ...\" he thought after she had gone away."
    ]
   },
   {
@@ -368,6 +627,26 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 1631,
+   "passages": [
+    "He was about five and thirty, and was called Georgy* Ivanitch. *Both g's hard, as in \"Gorgon\"; e like ai in rain .",
+    "That may be true, but it was absolutely impossible to judge of Orlov by what he read.",
+    "But first ask the porter whether her husband —that is, Mr. Krasnovsky—has returned yet."
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 725,
+   "passages": [
+    "II And so my relations with my employer were quiet and peaceful, but still the unclean and degrading element which I so dreaded on becoming a footman was conspicuous and made itself felt every day.",
+    "When Orlov did not want to keep an appointment with Zinaida Fyodorovna, or when he forgot that he had promised to go and see her, I drove to Znamensky Street, put a letter into her hands and told a lie."
+   ],
+   "mentions": [
+    "Orlov",
+    "Polya"
    ]
   },
   {
@@ -388,6 +667,31 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 2202,
+   "passages": [
+    "To tell the truth, this spurt of activity came as a pleasant change in our idle life, and Thursdays were for us the most interesting days.",
+    "He flattered Orlov and Pekarsky from cowardice, because he thought they were powerful; he flattered Polya and me because we were in the service of a powerful man.",
+    "It usually began by Orlov's speaking with laughing eyes of some acquaintance, of some book he had lately been reading, of a new appointment or Government scheme."
+   ],
+   "mentions": [
+    "Orlov",
+    "Polya"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 2020,
+   "passages": [
+    "When I went in to Orlov with his clothes and his boots, he was sitting on the bed with his feet on the bearskin rug.",
+    "Her cheeks glowed and she was a little embarrassed by it, and she looked in confusion at Polya and me.",
+    "At one o'clock she changed her dress in the room next to the study, which from that time she called hers, and she went off with Orlov to lunch."
+   ],
+   "mentions": [
+    "Orlov",
+    "Polya"
    ]
   },
   {
@@ -415,6 +719,17 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 2234,
+   "passages": [
+    "\"I have the honour to congratulate you,\" he said to Orlov, shaking all over with ingratiating, obsequious laughter.",
+    "\"What Turgenev has got to do with it I don't understand,\" said Gruzin softly, and he shrugged his shoulders.",
+    "He went into the study, and Gruzin slouched in, too, dragging his rug after him."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Orlov",
+    "Pekarsky"
    ]
   },
   {
@@ -428,6 +743,94 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 2872,
+   "passages": [
+    "Only three days afterwards Zinaida Fyodorovna, on coming in, left her purse in the hall.",
+    "\"Why are you staying?\" said Zinaida Fyodorovna, with a show of vexation, though at the same time she was radiant with delight.",
+    "\"Why do you speak to me like that?\" said Zinaida Fyodorovna, stepping back as though in horror."
+   ],
+   "mentions": [
+    "George",
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Pekarsky",
+    "Polya"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 1221,
+   "passages": [
+    "In my quiet, modest feeling akin to ordinary affection, there was no jealousy of Orlov or even envy of him, since I realised that for a wreck like me happiness was only to be found in dreams.",
+    "And it seemed strange to me that Zinaida Fyodorovna was not conscious of it; it vexed me.",
+    "To crown it all, in Orlov's absence, Kukushkin began calling at the flat in the evening."
+   ],
+   "mentions": [
+    "George",
+    "Kukushkin",
+    "Orlov",
+    "Polya",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 1088,
+   "passages": [
+    "On New Year's Eve Orlov unexpectedly announced at breakfast that he was being sent to assist a senator who was on a revising commission in a certain province.",
+    "To-day in the midst of this splendour I saw Gruzin, Kukushkin, and, after a minute, Orlov.",
+    "When I reached home Zinaida Fyodorovna was lying on the sofa in the drawing-room, eating a pear."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Pekarsky",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 1285,
+   "passages": [
+    "On the day after New Year's Day, Zinaida Fyodorovna summoned me to her room and told me in a low voice that she missed her black dress.",
+    "If he were too much engrossed with cards or had been attracted by some other woman, I thought that both Gruzin and Kukushkin would remind him of us.",
+    "The hall porter brought up the portmanteaus; Polya's cheerful voice was heard."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Polya",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 1916,
+   "passages": [
+    "\"I see you want to shock me by your cynicism today,\" said Zinaida Fyodorovna, walking about the drawing-room in great emotion.",
+    "\"How base you are!\" said Zinaida Fyodorovna, wringing her hands in despair.",
+    "\"You go off on a tour of inspection in the provinces,\" said Kukushkin, laughing."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Pekarsky",
+    "Polya",
+    "Turgenev",
+    "Zinaida Fyodorovna"
    ]
   },
   {
@@ -441,6 +844,20 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2428,
+   "passages": [
+    "When Zinaida Fyodorovna came in, I rushed to open the door for her, and with peculiar tenderness took off her fur coat.",
+    "\"To your health, my dear,\" he said to Zinaida Fyodorovna, and he tossed off a glass of vodka.",
+    "Zinaida Fyodorovna still walked about the room in her excitement."
+   ],
+   "mentions": [
+    "George",
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Polya",
+    "Zinaida Fyodorovna"
    ]
   },
   {
@@ -454,6 +871,95 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1555,
+   "passages": [
+    "But before going I hurriedly sat down and began writing to Orlov: \"I leave you my false passport,\" I began.",
+    "You are afraid of life—as afraid of it as an Oriental who sits all day on a cushion smoking his hookah.",
+    "Zinaida Fyodorovna began playing the piano in the drawing-room, trying to recall the song of Saint Saëns that Gruzin had played."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Orlov",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 1112,
+   "passages": [
+    "Zinaida Fyodorovna was lying on the couch, and raising herself on her elbow, she looked towards me.",
+    "In January, just as now, he did not go away, but stayed at Pekarsky's, and I saw him every day and took part in the deception.",
+    "When I went back to the drawing-room, Zinaida Fyodorovna, pale as death, was standing in the middle of the room, looking towards me with big eyes."
+   ],
+   "mentions": [
+    "Kukushkin",
+    "Orlov",
+    "Pekarsky",
+    "Polya",
+    "Turgenev",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 1284,
+   "passages": [
+    "When Gruzin was here to-day, I felt that he was lying and concealing something.",
+    "\"What am I now?\" said Zinaida Fyodorovna, in a voice husky with the cold and the damp.",
+    "Zinaida Fyodorovna began, but she did not finish."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Orlov",
+    "Pekarsky",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 1718,
+   "passages": [
+    "Every morning while I was ill Zinaida Fyodorovna came from her room to drink coffee with me, and afterwards read aloud to me French and Russian books, of which we had bought a number at Vienna.",
+    "Zinaida Fyodorovna, pale, with a grave, almost stern face, was sitting beside me, compressing her lips and clenching her hands.",
+    "\"I don't know,\" she answered with a laugh and a graceful movement of her head."
+   ],
+   "mentions": [
+    "Orlov",
+    "Polya",
+    "Zinaida Fyodorovna"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 573,
+   "passages": [
+    "One morning when I went into her room she was sitting on a low chair, bent together and huddled up, with her legs crossed and her face hidden in her hands.",
+    "My accursed Petersburg mood came back, and all my dreams were crushed and crumpled up like leaves by the heat."
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 2357,
+   "passages": [
+    "\"I beg you to answer me honestly, Vladimir Ivanitch,\" she said, and her face looked angry.",
+    "Had you said from the beginning what ideas exactly led you to drag me from Petersburg, I should have known.",
+    "He deceived me and left me to take my chance in Petersburg, and you have deceived me and abandoned me here."
+   ],
+   "mentions": [
+    "Orlov",
+    "Polya",
+    "Zinaida Fyodorovna"
    ]
   },
   {
@@ -467,6 +973,20 @@
      "from": 40,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 1801,
+   "passages": [
+    "The door was opened to me by a stout old fellow with red whiskers and no moustache, who looked like a German.",
+    "\"But, excuse me, I don't see what Krasnovsky has got to do with it,\" I said, also getting up and walking to a picture at the other end of the room.",
+    "\"We've only been sitting here half an hour, and how many questions we have settled, when you come to think of it!\" said Orlov, seeing me into the hall."
+   ],
+   "mentions": [
+    "Gruzin",
+    "Kukushkin",
+    "Orlov",
+    "Pekarsky",
+    "Polya",
+    "Zinaida Fyodorovna"
    ]
   },
   {
@@ -487,6 +1007,12 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 1835,
+   "passages": [
+    "He stood leaning against the doorpost, his eyes fixed on his wife, Anna Pavlovna, a little brunette of thirty, with a long nose and a pointed chin.",
+    "Anna Pavlovna was so lost in the dance that she did not once glance at her husband.",
+    "Anna Pavlovna was not afraid of her husband, but she felt ashamed on account of her partner, who was looking at her husband with surprise and amusement."
    ]
   }
  ]

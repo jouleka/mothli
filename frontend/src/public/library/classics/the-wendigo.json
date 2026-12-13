@@ -1,7 +1,7 @@
 {
  "slug": "the-wendigo",
  "rank": 260,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 10897,
  "title": "The Wendigo",
  "author": "Algernon Blackwood",
@@ -70,6 +70,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2545,
+   "passages": [
+    "Dr. Cathcart, among others, came back without a trophy; but he brought instead the memory of an experience which he declares was worth all the bull moose that had ever been shot.",
+    "\"He funked for some reason, I thought,\" Simpson said afterwards in the tent he shared with his uncle.",
+    "But an hour later, when all slept like the dead, old Punk crept from his blankets and went down to the shore of the lake like a shadow—silently, as only Indian blood can move."
    ]
   },
   {
@@ -85,6 +91,134 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4170,
+   "passages": [
+    "\"Wind's shifted!\" cried Hank vigorously, watching Simpson and his guide already loading the small canoe.",
+    "It was in the middle of the third verse that Simpson noticed something unusual—something that brought his thoughts back with a rush from faraway scenes.",
+    "The commonplace question, Simpson realized, veiled a dreadfully serious thought in his mind."
+   ],
+   "mentions": [
+    "Dr. Cathcart",
+    "Hank",
+    "Mr. Simpson",
+    "Punk"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 558,
+   "passages": [
+    "This intimate, human sound, heard amid the desolation about them, woke pity.",
+    "One or two tentative questions he ventured softly, but though he waited for several minutes there came no reply, nor any sign of movement."
+   ],
+   "mentions": [
+    "Monsieur Défago"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2796,
+   "passages": [
+    "At first, indeed, he was not sure where he was—whether in one of the earlier camps, or at home in his bed at Aberdeen.",
+    "For he felt about the whole affair the touch somewhere of a great Outer Horror ... and his scattered powers had not as yet had time to collect themselves into a definite attitude of fighting self-control.",
+    "With the persistence of true pluck, however, Simpson went forward, following the tracks as best he could, smothering these ugly emotions that sought to weaken his will."
+   ],
+   "mentions": [
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1626,
+   "passages": [
+    "Both tracks, he saw, had undergone a change, and this change, so far as it concerned the footsteps of the man, was in some undecipherable manner—appalling.",
+    "For the Panic of the Wilderness had called to him in that far voice—the Power of untamed Distance—the Enticement of the Desolation that destroys.",
+    "He went stealthily, trying to hide where possible, and making as little sound as he could."
+   ],
+   "mentions": [
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson",
+    "Punk"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 2369,
+   "passages": [
+    "Dr. Cathcart observing the lad's condition more shrewdly than his patient knew, gave him a very slight injection of morphine.",
+    "\"And where your excitement overcame you to the point of producing illusions,\" added Dr. Cathcart under his breath, yet not so low that his nephew did not hear it.",
+    "\"But Défago surely had already told you all these details of the Wendigo legend, my dear fellow,\" insisted the doctor."
+   ],
+   "mentions": [
+    "Dr. Cathcart",
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson",
+    "Punk"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1291,
+   "passages": [
+    "Then Dr. Cathcart came back to the forbidden subject with a rush that made the others jump.",
+    "Hank's face was ghastly, but Cathcart's showed a sudden weakness—a loosening of all his faculties, as it were.",
+    "White to the very edge of his shirt, Hank looked stupidly about him like a child."
+   ],
+   "mentions": [
+    "Dr. Cathcart",
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2113,
+   "passages": [
+    "Défago advanced, his tread faltering and uncertain; he made his way straight up to them as a group first, then turned sharply and peered close into the face of Simpson.",
+    "It was Hank, though all distraught and shaking with a tearing volume of emotion he could neither handle nor understand, who brought things to a head without much ado.",
+    "Till the first signs of daylight came, soon after five o'clock, Dr. Cathcart kept his vigil."
+   ],
+   "mentions": [
+    "Dr. Cathcart",
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 949,
+   "passages": [
+    "In Dr. Cathcart \"civilization\" championed his forces against an attack singular enough.",
+    "Exhausted to the point of emaciation, the French Canadian—what was left of him, that is—fumbled among the ashes, trying to make a fire.",
+    "And what Punk was able to contribute to the story throws no further light upon it."
+   ],
+   "mentions": [
+    "Dr. Cathcart",
+    "Hank",
+    "Monsieur Défago",
+    "Mr. Simpson",
+    "Punk"
    ]
   }
  ]

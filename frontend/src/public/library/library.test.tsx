@@ -174,7 +174,7 @@ describe("the who's who keeps to its chapters", () => {
       const sections = [...document.matchAll(/<details class="lb-chapter"([^>]*)>\s*<summary>([\s\S]*?)<\/summary>/g)];
       expect(sections).toHaveLength(book.cast.length);
       sections.forEach(([, attributes, summary], index) => {
-        expect(attributes, book.slug).not.toContain("open");
+        expect(attributes, book.slug).not.toMatch(/\sopen(?:=|\s|$)/);
         for (const person of book.cast[index].people) expect(summary).not.toContain(`>${person.name}<`);
       });
     }
@@ -410,25 +410,77 @@ describe("the picker", () => {
     expect(view.textContent).not.toMatch(/James Gatz|Myrtle|waiting for a call/);
   });
 
-  test("opening notes stay with their chapters and the first act works without a picker", () => {
+  test("opening notes stay with their chapters and a play includes acts with no new speakers", () => {
     const book = BOOKS.find(b => b.pg === 2542)!;
     const { container } = render(<BookPage book={book} books={[book]} />);
     enhance();
     vi.spyOn(window, "scrollTo").mockImplementation(() => {});
     expect(container.querySelector("[data-view]")!.textContent).toBe("");
-    fireEvent.click(container.querySelector("[data-open-cast]")!);
+    expect(book.cast.map(s => s.label)).toEqual(["Act I", "Act II", "Act III"]);
+    fireEvent.change(container.querySelector("[data-upto]")!, { target: { value: "0" } });
     expect(container.querySelector("[data-view] .lb-recap:not([open])")?.textContent).toContain("macaroons");
     expect(container.querySelector("[data-view] .lb-person-role")?.textContent).toContain("Torvald");
     for (const reviewed of BOOKS.filter(b => b.intro)) {
-      expect(reviewed.cast[0].people[0].role, reviewed.short).toBeTruthy();
+      expect(reviewed.cast.find(s => s.people.length)?.people[0].role, reviewed.short).toBeTruthy();
       for (const section of reviewed.cast) {
         expect(!!section.question).toBe(!!section.recap);
-        expect(section.people.length || section.recap).toBeTruthy();
+        expect(section.people.length || section.recap || section.words).toBeTruthy();
       }
     }
     const dracula = BOOKS.find(b => b.pg === 345)!;
     expect(dracula.cast[0].people.map(p => p.name)).toEqual(["Count Dracula", "Jonathan Harker", "Mina"]);
     expect(JSON.stringify(dracula.cast[0])).not.toMatch(/fiancée|Slovaks|Renfield/);
+  });
+
+  test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
+    expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
+    for (const book of BOOKS) {
+      const html = files[`library/${book.slug}.html`];
+      expect(book.readingQuestion, book.slug).toBeTruthy();
+      expect(html).toContain("data-guarded");
+      expect(html).toContain("A question for your book club");
+      expect(book.cast.length).toBe(book.chapters);
+      expect(new Set(book.cast.map(s => s.label)).size).toBe(book.cast.length);
+      expect(book.cast.every(s => s.words && s.words > 0 && (s.passages?.length ?? 0) <= 3)).toBe(true);
+      expect(book.cast.every(s => s.recap || s.passages?.length), book.slug).toBe(true);
+    }
+  });
+
+  test("the printed order survives contents, omitted final chapters, short chapters and publisher notes", () => {
+    for (const [pg, count] of [[12, 12], [43, 10], [135, 365], [65238, 31], [18857, 44], [50603, 71], [4300, 18], [1524, 20]]) {
+      expect(BOOKS.find(b => b.pg === pg)?.cast, String(pg)).toHaveLength(count);
+    }
+    const first = BOOKS.find(b => b.pg === 65238)!.cast[0];
+    expect(first.label).toBe("Chapter 1");
+    expect(first.people.map(p => p.name)).not.toContain("King Victor");
+  });
+
+  test("a saved ordinal from a superseded edition cannot unlock passages or names", () => {
+    const book = BOOKS.find(b => b.pg === 1524)!;
+    localStorage.setItem("mothli.whoswho." + book.slug, "chapter-20");
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    enhance();
+    const select = container.querySelector<HTMLSelectElement>("[data-upto]")!;
+    const view = container.querySelector("[data-view]")!;
+    expect(select.value).toBe("-1");
+    expect(view.textContent).toBe("");
+    fireEvent.change(select, { target: { value: "3" } });
+    expect(view.textContent).toContain("Names mentioned again");
+    expect(view.textContent).toContain("Horatio");
+    expect(view.textContent).not.toContain("Ophelia’s grave");
+    fireEvent.change(select, { target: { value: "-1" } });
+    expect(view.textContent).toBe("");
+  });
+
+  test("the complete short story is opt-in too", () => {
+    const book = BOOKS.find(b => b.pg === 60976)!;
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    enhance();
+    expect(container.querySelector("[data-view]")!.textContent).toBe("");
+    fireEvent.click(container.querySelector("[data-open-cast]")!);
+    expect(container.querySelector("[data-view] .lb-recap:not([open])")?.textContent).toContain("bowlers");
   });
 
   test("with the script, only people met by the chosen chapter are shown, newest first", () => {
@@ -491,6 +543,16 @@ describe("the picker", () => {
     expect(again.container.querySelector<HTMLSelectElement>("[data-upto]")!.value).toBe("0");
     expect(localStorage.getItem("mothli.whoswho.three-chapters")).toBe("chapter-4");
     history.replaceState(null, "", "#");
+  });
+
+  test("the full recaps filter only includes editions with questions at every stop", () => {
+    const sample = BOOKS.filter(book => [11, 1342, 1524, 345, 69087].includes(book.pg));
+    const { container } = render(<LibraryPage books={sample} />);
+    enhance();
+    fireEvent.click(container.querySelector("[data-filter='recaps']")!);
+    const visible = [...container.querySelectorAll("[data-books] > li:not([hidden]) a")];
+    expect(visible.map(a => a.getAttribute("href"))).toEqual(
+      sample.filter(book => [11, 1524, 69087].includes(book.pg)).map(bookPath));
   });
 
   test("surprise me chooses from matching books, skips repeats and clears stale suggestions", () => {

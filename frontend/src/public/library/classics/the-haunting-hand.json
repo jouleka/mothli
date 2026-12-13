@@ -1,7 +1,7 @@
 {
  "slug": "the-haunting-hand",
  "rank": 65,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78094,
  "title": "The Haunting Hand",
  "author": "Walter Adolphe Roberts",
@@ -82,6 +82,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5173,
+   "passages": [
+    "Margot stood on the diminutive roof-garden of her New York home, watching the moon rise over the house-tops.",
+    "He glanced at the divan without interest, turned his gaze back to Margot, and seeing her mouth droop in disappointment, he made an effort to smile approval.",
+    "She decided hastily to make conversation of a kind that would entertain the crowd, and avoid personalities, and danger of sword crossing between Gene and Stoner."
    ]
   },
   {
@@ -95,6 +101,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2740,
+   "passages": [
+    "One more round of drinks, mutual toasts and eager congratulations to Margot for the success of her party, then the girls began to fumble with their wraps.",
+    "I’m indebted for that to the women who occupied this room after Stella Ball left.",
+    "Surely no New York burglar would hide in a house for hours where all the rooms were occupied!"
+   ],
+   "mentions": [
+    "Gene",
+    "Margot",
+    "Mr. Stoner"
    ]
   },
   {
@@ -136,6 +153,18 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5538,
+   "passages": [
+    "She could never have left the bed and gone to the door, even to open it for Gene.",
+    "She stood up, staring at Gene with a dazed expression, and still innocently unconscious of her attire.",
+    "Gene, not wishing to dominate the situation, unless Margot wished him to, looked at her enquiringly."
+   ],
+   "mentions": [
+    "Gene",
+    "Margot",
+    "Mrs. Bellew",
+    "Murchison"
    ]
   },
   {
@@ -149,6 +178,22 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4942,
+   "passages": [
+    "Margot gave a low chuckle as she heard the disgust and scorn in Quinlan’s voice.",
+    "He stood only a few feet away, but he approached nearer, where she stood next to Lulu Leinster.",
+    "The simple truth, so she felt, was that Stoner was indulging unreasoning and petty jealousy of Gene."
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Murchison",
+    "Quinlan"
    ]
   },
   {
@@ -162,6 +207,21 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3849,
+   "passages": [
+    "In Margot’s room they found Quinlan and Boyle, both on guard, with the landlady hovering about, babbling theories that no one was interested in.",
+    "Gene looked as if Stoner as a subject for conversation might be improved upon.",
+    "Margot told of being escorted by Sam—together with Lulu—to the stage where a close-up of some scene was being registered."
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Quinlan"
    ]
   },
   {
@@ -192,6 +252,39 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2096,
+   "passages": [
+    "No reason whatever, Quinlan being so decent, but she felt nervous, and would Mrs. Bellew mind going up with her?",
+    "Margot was conscious of it, and sudden pity gave her the impulse to ask Quinlan to release the girl.",
+    "Stella’s eyes opened and stared in a surprise that struck Margot as strangely genuine."
+   ],
+   "mentions": [
+    "Boyle",
+    "Margot",
+    "Miss Anstruther",
+    "Mrs. Bellew",
+    "Quinlan"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2620,
+   "passages": [
+    "Another sleepless night would play the mischief with her looks, but Margot found sleep an impossibility.",
+    "Dining with Gene, she gave him a detailed description of what had occurred the night before, but she omitted all comment as to her impressions or deductions.",
+    "Granted that you and then Boyle saw a human hand and arm, how do you explain the way it vanished both times?"
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Quinlan",
+    "Stella Ball"
    ]
   },
   {
@@ -212,6 +305,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3294,
+   "passages": [
+    "Margot had no idea what Corinne had said about her; she heard only her name, but forthwith she determined to know what further the star intended to say about her.",
+    "Margot smiled, an enigmatic smile that brought an angry flush to Stoner’s face.",
+    "There seemed to be no place for a visitor to sit, so Margot stood, in graceful and well-bred disregard of having to stand."
+   ],
+   "mentions": [
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Miss Delamar",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Stella Ball"
    ]
   },
   {
@@ -232,6 +340,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3399,
+   "passages": [
+    "She decided to ask Stoner to come into the room, but the landlady must come also.",
+    "“Yes,” said Margot, vaguely, standing behind him.",
+    "“Well,” she said slowly, “I’ve still got a little theory of my own about Stella Ball being in some way connected with what I saw.”"
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Lulu",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Quinlan",
+    "Stella Ball"
    ]
   },
   {
@@ -247,6 +372,133 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3159,
+   "passages": [
+    "As she heard Gene’s voice over the wire, she wondered if it were a case of thought transference.",
+    "“I believe you,” he said sullenly, “but if Stoner and I had to meet very often, with you between, something would break sooner or later.”",
+    "She could not suppress a smile at thought of Stoner in the rôle of private detective."
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Stoner",
+    "Quinlan",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2634,
+   "passages": [
+    "Hart turned a sudden look upon Margot, a look of penetrating suspicion, that made Gene frown angrily, taking a step forward and holding firmly to Margot’s arm.",
+    "He stood up finally and spoke with respect for Margot’s mystery, for the first time since he had come on the case.",
+    "He stared ahead of him, at nothing apparently, then he met Margot’s intense scrutiny."
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Hart",
+    "Mrs. Bellew",
+    "Quinlan",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3428,
+   "passages": [
+    "They spent only a half hour in the little restaurant, then walked quickly over to Eighth Avenue, where they found seats in a small theater for The Masque of Life .",
+    "Margot found Boyle and another man standing solemnly on guard in the room where so many fateful things had occurred.",
+    "Hart spoke rapidly, then turned to Margot with a slight inclination of his head."
+   ],
+   "mentions": [
+    "Boyle",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Hart",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Murchison",
+    "Quinlan",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3447,
+   "passages": [
+    "But the one Boyle saw was of a very different character—a most singular character, in fact.",
+    "Mrs. Bellew, up to that moment obediently silent and motionless in her corner, came across the room with dilated eyes.",
+    "You’re wondering if I have the least idea, or rather an opinion , as to who the man was who came with Murchison the night Stella was injured."
+   ],
+   "mentions": [
+    "Boyle",
+    "Corinne",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Hart",
+    "Mr. Stoner",
+    "Mrs. Bellew",
+    "Murchison",
+    "Quinlan",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1753,
+   "passages": [
+    "It was almost as exciting, she told him sweetly, as if she had been present at the pursuit, discovery and final capture of Murchison.",
+    "Margot and Gene took bets as to what Stoner would do on reading the news about Murchison and the stolen radium.",
+    "Surprised, then suddenly angry at his impatience and failure to respond to her mood, Margot spoke coldly."
+   ],
+   "mentions": [
+    "Corinne",
+    "Gene",
+    "Margot",
+    "Miss Anstruther",
+    "Mr. Hart",
+    "Mr. Stoner",
+    "Murchison",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 3415,
+   "passages": [
+    "Corinne stood in the small doorway looking at Margot with curious but not antagonistic eyes.",
+    "Margot gave a short laugh, a hard little laugh, recalling Stoner’s contemptible treatment of her and of Gene.",
+    "She knew that what she saw, Corinne must also see, but she would not shift her glance from Stoner’s self-accusing face."
+   ],
+   "mentions": [
+    "Corinne",
+    "Fred",
+    "Gene",
+    "Lulu",
+    "Margot",
+    "Miss Anstruther",
+    "Miss Delamar",
+    "Mr. Stoner",
+    "Murchison",
+    "Stella Ball"
    ]
   },
   {
@@ -274,6 +526,41 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 5319,
+   "passages": [
+    "Not that Corinne so described the meeting, but Margot knew her well enough by this time, to be sure of the strategy implied.",
+    "As for you, Miss Anstruther, I believe you’ll do exactly what you said you would—give me a chance to get out, and drop the case against me.",
+    "The men bowed to Margot, who gave to each of them a frank, personal smile of acknowledgment, and a slight inclination of her head."
+   ],
+   "mentions": [
+    "Corinne",
+    "Gene",
+    "Lulu",
+    "Margot",
+    "Miss Anstruther",
+    "Miss Delamar",
+    "Mr. Stoner",
+    "Murchison",
+    "Stella Ball"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1764,
+   "passages": [
+    "The door of Margot’s room shut out the rest of the world, and she and Gene stood looking at each other.",
+    "Gene gave a sudden laugh. “ Ask her,” he said briefly.",
+    "And Gene’s reply, swift and silent, far better than a brotherly kiss, was more eloquent than any words could have been."
+   ],
+   "mentions": [
+    "Corinne",
+    "Gene",
+    "Lulu",
+    "Margot",
+    "Mr. Stoner"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "don-quixote",
  "rank": 92,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 996,
  "title": "Don Quixote",
  "author": "Miguel de Cervantes Saavedra",
@@ -55,6 +55,12 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 2026,
+   "passages": [
+    "An olla of rather more beef than mutton, a salad on most nights, scraps on Saturdays, lentils on Fridays, and a pigeon or so extra on Sundays, made away with three-quarters of his income.",
+    "He thought more of Bernardo del Carpio because at Roncesvalles he slew Roland in spite of enchantments, availing himself of the artifice of Hercules when he strangled Antæus the son of Terra in his arms.",
+    "Oh, how our good gentleman enjoyed the delivery of this speech, especially when he had thought of someone to call his Lady!"
    ]
   },
   {
@@ -84,6 +90,15 @@
      "from": 2,
      "from_label": "Part I, Chapter II"
     }
+   ],
+   "words": 2363,
+   "passages": [
+    "But scarcely did he find himself upon the open plain, when a terrible thought struck him, one all but enough to make him abandon the enterprise at the very outset.",
+    "The girls, who were not used to hearing rhetoric of this sort, had nothing to say in reply; they only asked him if he wanted anything to eat.",
+    "But whatever it be let it come quickly, for the burden and pressure of arms cannot be borne without support to the inside."
+   ],
+   "mentions": [
+    "La Mancha"
    ]
   },
   {
@@ -97,6 +112,15 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 2518,
+   "passages": [
+    "He asked if he had any money with him, to which Don Quixote replied that he had not a farthing, as in the histories of knights-errant he had never read of any of them carrying any.",
+    "This done, he picked up his armour and returned to his beat with the same serenity as before.",
+    "Don Quixote said in reply that she would do him a favour if thenceforward she assumed the “Don” and called herself Doña Tolosa."
+   ],
+   "mentions": [
+    "Don Quixote"
    ]
   },
   {
@@ -119,6 +143,18 @@
      "from": 4,
      "from_label": "Part I, Chapter IV"
     }
+   ],
+   "words": 2604,
+   "passages": [
+    "The farmer hung his head, and without a word untied his servant, of whom Don Quixote asked how much his master owed him.",
+    "Don Quixote added it up, found that it came to sixty-three reals, and told the farmer to pay it down immediately, if he did not want to die for it.",
+    "After he had gone about two miles Don Quixote perceived a large party of people, who, as afterwards appeared, were some Toledo traders, on their way to buy silk at Murcia."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Toledo"
    ]
   },
   {
@@ -139,6 +175,18 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 1714,
+   "passages": [
+    "But to all questions the other only went on with his ballad.",
+    "“Hold!” said he, “for I am badly wounded through my horse’s fault; carry me to bed, and if possible send for the wise Urganda to cure and see to my wounds.”",
+    "They did so, and the curate questioned the peasant at great length as to how he had found Don Quixote."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Master Nicholas"
    ]
   },
   {
@@ -159,6 +207,15 @@
      "from": 6,
      "from_label": "Part I, Chapter VI"
     }
+   ],
+   "words": 2771,
+   "passages": [
+    "“It is,” said the barber, “the ‘Sergas de Esplandian,’ the lawful son of Amadis of Gaul.”",
+    "Another book was opened, and they saw it was entitled, “The Knight of the Cross.”",
+    "“This book,” said the barber, opening another, “is the ten books of the ‘Fortune of Love,’ written by Antonio de Lofraso, a Sardinian poet.”"
+   ],
+   "mentions": [
+    "Master Nicholas"
    ]
   },
   {
@@ -174,6 +231,16 @@
      "from": 7,
      "from_label": "Part I, Chapter VII"
     }
+   ],
+   "words": 2031,
+   "passages": [
+    "“I don’t know whether he called himself Friston or Friton,” said the housekeeper, “I only know that his name ended with ‘ton.’”",
+    "On these and the like promises Sancho Panza (for so the labourer was called) left wife and children, and engaged himself as esquire to his neighbour.",
+    "And now said Sancho Panza to his master, “Your worship will take care, Señor Knight-errant, not to forget about the island you have promised me, for be it ever so big I’ll be equal to governing it.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Emperor"
    ]
   },
   {
@@ -194,6 +261,37 @@
      "from": 7,
      "from_label": "Part I, Chapter VII"
     }
+   ],
+   "words": 3102,
+   "passages": [
+    "Sancho hastened to his assistance as fast as his ass could go, and when he came up found him unable to move, with such a shock had Rocinante fallen with him.",
+    "Don Quixote did not care to break his fast, for, as has been already said, he confined himself to savoury recollections for nourishment.",
+    "Sancho Panza, when he saw the friar on the ground, dismounting briskly from his ass, rushed towards him and began to strip off his gown."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Part I, Chapter IX",
+   "people": [],
+   "words": 2124,
+   "passages": [
+    "When I heard Dulcinea del Toboso named, I was struck with surprise and amazement, for it occurred to me at once that these pamphlets contained the history of Don Quixote.",
+    "In this I know will be found all that can be desired in the pleasantest, and if it be wanting in any good quality, I maintain it is the fault of its hound of an author and not the fault of the subject.",
+    "Who is there that could properly describe the rage that filled the heart of our Manchegan when he saw himself dealt with in this fashion?"
+   ],
+   "mentions": [
+    "Biscayan",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Sancho Panza",
+    "Toledo"
    ]
   },
   {
@@ -207,6 +305,18 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 2097,
+   "passages": [
+    "Sancho followed him at his ass’s best trot, but Rocinante stepped out so that, seeing himself left behind, he was forced to call to his master to wait for him.",
+    "“With less than three reals, six quarts of it may be made,” said Don Quixote.",
+    "“I have here an onion and a little cheese and a few scraps of bread,” said Sancho, “but they are not victuals fit for a valiant knight like your worship.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Mantua",
+    "Sancho Panza"
    ]
   },
   {
@@ -220,6 +330,16 @@
      "from": 11,
      "from_label": "Part I, Chapter XI"
     }
+   ],
+   "words": 2213,
+   "passages": [
+    "“For all that,” said Don Quixote, “thou must seat thyself, because him who humbleth himself God exalteth;” and seizing him by the arm he forced him to sit down beside himself.",
+    "Thou dost love me well, Olalla; Well I know it, even though Love’s mute tongues, thine eyes, have never By their glances told me so.",
+    "Or of how I roundly swore it That there’s none so fair as thou; True it is, but as I said it, By the girls I’m hated now."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Sancho Panza"
    ]
   },
   {
@@ -268,6 +388,16 @@
      "from": 12,
      "from_label": "Part I, Chapter XII"
     }
+   ],
+   "words": 2462,
+   "passages": [
+    "“For all that, we thank thee,” answered Pedro.",
+    "“Say Sarra,” said Don Quixote, unable to endure the goatherd’s confusion of words.",
+    "All that I have told you being such well-established truth, I am persuaded that what they say of the cause of Chrysostom’s death, as our lad told us, is the same."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Sancho Panza"
    ]
   },
   {
@@ -309,6 +439,22 @@
      "from": 13,
      "from_label": "Part I, Chapter XIII"
     }
+   ],
+   "words": 3647,
+   "passages": [
+    "Don Quixote asked them what it was they had heard of Marcela and Chrysostom.",
+    "This conversation dropped, and another was commenced by him who was called Vivaldo asking Don Quixote what was the reason that led him to go armed in that fashion in a country so peaceful.",
+    "Vivaldo, who was eager to see what the papers contained, opened one of them at once, and saw that its title was “Lay of Despair.”"
+   ],
+   "mentions": [
+    "Ambrosio",
+    "Chrysostom",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Marcela",
+    "Pedro",
+    "Sancho Panza"
    ]
   },
   {
@@ -322,6 +468,20 @@
      "from": 14,
      "from_label": "Part I, Chapter XIV"
     }
+   ],
+   "words": 3043,
+   "passages": [
+    "But I, by some strange miracle, live on A prey to absence, jealousy, disdain; Racked by suspicion as by certainty; Forgotten, left to feed my flame alone.",
+    "Lay of despair, grieve not when thou art gone Forth from this sorrowing heart: my misery Brings fortune to the cause that gave thee birth; Then banish sadness even in the tomb.",
+    "They then strewed upon the grave a profusion of flowers and branches, and all expressing their condolence with his friend Ambrosio, took their leave."
+   ],
+   "mentions": [
+    "Ambrosio",
+    "Chrysostom",
+    "Don Quixote",
+    "Love",
+    "Marcela",
+    "Vivaldo"
    ]
   },
   {
@@ -342,6 +502,19 @@
      "from": 15,
      "from_label": "Part I, Chapter XV"
     }
+   ],
+   "words": 2978,
+   "passages": [
+    "“What the devil vengeance can we take,” answered Sancho, “if they are more than twenty, and we no more than two, or, indeed, perhaps not more than one and a half?”",
+    "“What wouldst thou, brother Sancho?” answered Don Quixote in the same feeble suffering tone as Sancho.",
+    "“For all that let me tell thee, brother Panza,” said Don Quixote, “that there is no recollection which time does not put an end to, and no pain which death does not remove.”"
+   ],
+   "mentions": [
+    "Biscayan",
+    "Chrysostom",
+    "Don Quixote",
+    "Marcela",
+    "Sancho Panza"
    ]
   },
   {
@@ -362,6 +535,39 @@
      "from": 16,
      "from_label": "Part I, Chapter XVI"
     }
+   ],
+   "words": 3001,
+   "passages": [
+    "The innkeeper, seeing Don Quixote slung across the ass, asked Sancho what was amiss with him.",
+    "“I did not fall,” said Sancho Panza, “but from the shock I got at seeing my master fall, my body aches so that I feel as if I had had a thousand thwacks.”",
+    "To proceed, then: after having paid a visit to his team and given them their second feed, the carrier stretched himself on his pack-saddles and lay waiting for his conscientious Maritornes."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Sancho Panza",
+    "Toledo"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Part I, Chapter XVII",
+   "people": [],
+   "words": 3471,
+   "passages": [
+    "“How can I sleep, curses on it!” returned Sancho discontentedly and bitterly, “when it is plain that all the devils have been at me this night?”",
+    "“Be not distressed, friend,” said Don Quixote, “for I will now make the precious balsam with which we shall cure ourselves in the twinkling of an eye.”",
+    "“If your worship knew that,” returned Sancho—“woe betide me and all my kindred!—why did you let me taste it?”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Maritornes",
+    "Moor",
+    "Rocinante",
+    "Sancho Panza",
+    "Sir Knight"
    ]
   },
   {
@@ -389,6 +595,19 @@
      "from": 18,
      "from_label": "Part I, Chapter XVIII"
     }
+   ],
+   "words": 4125,
+   "passages": [
+    "“Fear not that, Sancho,” said Don Quixote: “Heaven will deal better by thee.”",
+    "“How canst thou say that!” answered Don Quixote; “dost thou not hear the neighing of the steeds, the braying of the trumpets, the roll of the drums?”",
+    "“Your worship would make a better preacher than knight-errant,” said Sancho."
+   ],
+   "mentions": [
+    "Biscayan",
+    "Don Quixote",
+    "Pedro",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -402,6 +621,20 @@
      "from": 19,
      "from_label": "Part I, Chapter XIX"
     }
+   ],
+   "words": 2987,
+   "passages": [
+    "“Unlucky me!” answered Sancho; “if this adventure happens to be one of phantoms, as I am beginning to think it is, where shall I find the ribs to bear it?”",
+    "And as the encamisados came along they muttered to themselves in a low plaintive tone.",
+    "“Then what the devil brought you here, being a churchman?” said Don Quixote."
+   ],
+   "mentions": [
+    "Burning Sword",
+    "Don Quixote",
+    "La Mancha",
+    "Moor",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -415,6 +648,33 @@
      "from": 20,
      "from_label": "Part I, Chapter XX"
     }
+   ],
+   "words": 5364,
+   "passages": [
+    "So he said to him, “As it is so, Sancho, and as Rocinante cannot move, I am content to wait till dawn smiles upon us, even though I weep while it delays its coming.”",
+    "“There it is,” said Sancho, “what I told you, that you must keep a good count; well then, by God, there is an end of the story, for there is no going any farther.”",
+    "Don Quixote, then, observing that Rocinante could move, took it as a good sign and a signal that he should attempt the dread adventure."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Rocinante",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Part I, Chapter XXI",
+   "people": [],
+   "words": 4758,
+   "passages": [
+    "“The devil take thee, man,” said Don Quixote; “what has a helmet to do with fulling mills?”",
+    "When Sancho heard him call the basin a headpiece he was unable to restrain his laughter, but remembering his master’s wrath he checked himself in the midst of it.",
+    "“Then since that may be,” said Sancho, “there is nothing for it but to commend ourselves to God, and let fortune take what course it will.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -440,6 +700,20 @@
      "from": 22,
      "from_label": "Part I, Chapter XXII"
     }
+   ],
+   "words": 4360,
+   "passages": [
+    "“How by force?” asked Don Quixote; “is it possible that the king uses force against anyone?”",
+    "“On the contrary, I have heard say,” said Don Quixote, “that he who sings scares away his woes.”",
+    "“And I mean to take it out of pawn,” said Gines, “though it were in for two hundred ducats.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Rocinante",
+    "Sancho Panza",
+    "Toledo"
    ]
   },
   {
@@ -453,6 +727,21 @@
      "from": 19,
      "from_label": "Part I, Chapter XIX"
     }
+   ],
+   "words": 4788,
+   "passages": [
+    "Sancho took comfort at this, dried his tears, suppressed his sobs, and returned thanks for the kindness shown him by Don Quixote.",
+    "“There is nothing to be learned from that rhyme,” said Sancho, “unless by that clue there’s in it, one may draw out the ball of the whole matter.”",
+    "Don Quixote called aloud to him and begged him to come down to where they stood."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Gines de Pasamonte",
+    "Holy Brotherhood",
+    "Love",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -489,6 +778,18 @@
      "from": 24,
      "from_label": "Part I, Chapter XXIV"
     }
+   ],
+   "words": 3646,
+   "passages": [
+    "This Luscinda I loved, worshipped, and adored from my earliest and tenderest years, and she loved me in all the innocence and sincerity of childhood.",
+    "To my sorrow I told the story of it to Don Fernando, for I thought that in virtue of the great friendship he bore me I was bound to conceal nothing from him.",
+    "“That is true,” said Don Quixote, “but I know that he is not to blame for what has happened.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sir Knight"
    ]
   },
   {
@@ -530,6 +831,25 @@
      "from": 25,
      "from_label": "Part I, Chapter XXV"
     }
+   ],
+   "words": 6775,
+   "passages": [
+    "Don Quixote took leave of the goatherd, and once more mounting Rocinante bade Sancho follow him, which he having no ass, did very discontentedly.",
+    "“Purgatory dost thou call it, Sancho?” said Don Quixote, “rather call it hell, or even worse if there be anything worse.”",
+    "“In faith, Sancho,” said Don Quixote, “to all appearance thou art no sounder in thy wits than I.”"
+   ],
+   "mentions": [
+    "Ambrosio",
+    "Biscayan",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Master Elisabad",
+    "Moor",
+    "Queen Madasima",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sir Knight"
    ]
   },
   {
@@ -550,6 +870,23 @@
      "from": 25,
      "from_label": "Part I, Chapter XXV"
     }
+   ],
+   "words": 3192,
+   "passages": [
+    "Though cunning devices did not avail him against Bernardo del Carpio, who knew all about them, and strangled him in his arms at Roncesvalles.",
+    "As for him, coming out upon the high road, he made for El Toboso, and the next day reached the inn where the mishap of the blanket had befallen him.",
+    "“Repeat it then, Sancho,” said the barber, “and we will write it down afterwards.”"
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Love",
+    "Moor",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza"
    ]
   },
   {
@@ -577,6 +914,22 @@
      "from": 24,
      "from_label": "Part I, Chapter XXIV"
     }
+   ],
+   "words": 6834,
+   "passages": [
+    "They approved of what Sancho proposed, and resolved to wait for him until he brought back word of having found his master.",
+    "To all this Don Fernando answered that he would take it upon himself to speak to my father, and persuade him to speak to Luscinda’s father.",
+    "Soon afterwards Luscinda came out from an antechamber, attended by her mother and two of her damsels, arrayed and adorned as became her rank and beauty, and in full festival and ceremonial attire."
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Duke Ricardo",
+    "Lady Luscinda",
+    "Love",
+    "Maritornes",
+    "Master Elisabad",
+    "Sancho Panza"
    ]
   },
   {
@@ -590,6 +943,20 @@
      "from": 28,
      "from_label": "Part I, Chapter XXVIII"
     }
+   ],
+   "words": 6047,
+   "passages": [
+    "“As this is not Luscinda, it is no human creature but a divine being.”",
+    "But to shorten the long recital of my woes, I will pass over in silence all the artifices employed by Don Fernando for declaring his passion for me.",
+    "Cardenio heard the name of Luscinda, but he only shrugged his shoulders, bit his lips, bent his brows, and before long two streams of tears escaped from his eyes."
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "La Mancha",
+    "Lady Luscinda",
+    "Sierra"
    ]
   },
   {
@@ -610,6 +977,27 @@
      "from": 29,
      "from_label": "Part I, Chapter XXIX"
     }
+   ],
+   "words": 4850,
+   "passages": [
+    "At this moment they heard a shout, and recognised it as coming from Sancho Panza, who, not finding them where he had left them, was calling aloud to them.",
+    "“I grant and accord it,” said Don Quixote, “provided without detriment or prejudice to my king, my country, or her who holds the key of my heart and freedom, it may be complied with.”",
+    "“These, then,” said the curate, “were they who robbed us; and God in his mercy pardon him who would not let them go to the punishment they deserved.”"
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "Dorothea",
+    "Holy Brotherhood",
+    "La Mancha",
+    "Lady Luscinda",
+    "Master Nicholas",
+    "Moor",
+    "Pedro",
+    "Rocinante",
+    "Sancho Panza",
+    "Sierra"
    ]
   },
   {
@@ -630,6 +1018,47 @@
      "from": 30,
      "from_label": "Part I, Chapter XXX"
     }
+   ],
+   "words": 4168,
+   "passages": [
+    "“‘Don Quixote,’ he must have said, señora,” observed Sancho at this, “otherwise called the Knight of the Rueful Countenance.”",
+    "“How! never seen her, blasphemous traitor!” exclaimed Don Quixote; “hast thou not just now brought me a message from her?”",
+    "“For all that, Sancho,” said Don Quixote, “take heed of what thou sayest, for the pitcher goes so often to the well—I need say no more to thee.”"
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Quixote",
+    "Dorothea",
+    "Gines de Pasamonte",
+    "La Mancha",
+    "Micomicon",
+    "Princess Micomicona",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sir Knight"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Part I, Chapter XXXI",
+   "people": [],
+   "words": 3828,
+   "passages": [
+    "“I did not,” said Sancho, “but I found her winnowing two bushels of wheat in the yard of her house.”",
+    "“That must have been it,” said Sancho, “for indeed Rocinante went like a gipsy’s ass with quicksilver in his ears.”",
+    "“How! the opposite?” said Don Quixote; “did not the clown pay thee then?”"
+   ],
+   "mentions": [
+    "Biscayan",
+    "Cardenio",
+    "Don Quixote",
+    "Dorothea",
+    "Dulcinea del Toboso",
+    "Master Andres",
+    "Master Nicholas",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza"
    ]
   },
   {
@@ -643,6 +1072,20 @@
      "from": 32,
      "from_label": "Part I, Chapter XXXII"
     }
+   ],
+   "words": 2738,
+   "passages": [
+    "Don Quixote said he would, so they made up a tolerable one for him in the same garret as before; and he lay down at once, being sorely shaken and in want of sleep.",
+    "“Only these two,” said the curate, “Don Cirongilio, and Felixmarte.”",
+    "Hearing this Dorothea said in a whisper to Cardenio, “Our landlord is almost fit to play a second part to Don Quixote.”"
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Quixote",
+    "Dorothea",
+    "Maritornes",
+    "Master Nicholas",
+    "Sancho Panza"
    ]
   },
   {
@@ -677,6 +1120,12 @@
      "from": 12,
      "from_label": "Part I, Chapter XII"
     }
+   ],
+   "words": 7920,
+   "passages": [
+    "But where is such a friend to be found as Lothario would have, so judicious, so loyal, and so true?",
+    "That night, however, he thought of a plan by which he might deceive Anselmo without any injury to Camilla.",
+    "At the same time he bade Camilla not to leave Lothario alone until he came back."
    ]
   },
   {
@@ -704,6 +1153,17 @@
      "from": 34,
      "from_label": "Part I, Chapter XXXIV"
     }
+   ],
+   "words": 7740,
+   "passages": [
+    "He went at once to see Lothario, and found him at home; they embraced each other, and Anselmo asked for the tidings of his life or his death.",
+    "The sonnet pleased Camilla, and still more Anselmo, for he praised it and said the lady was excessively cruel who made no return for sincerity so manifest.",
+    "And so Anselmo was left the most charmingly hoodwinked man there could be in the world."
+   ],
+   "mentions": [
+    "Anselmo",
+    "Camilla",
+    "Lothario"
    ]
   },
   {
@@ -717,6 +1177,85 @@
      "from": 35,
      "from_label": "Part I, Chapter XXXV"
     }
+   ],
+   "words": 3587,
+   "passages": [
+    "“What blood and fountains are you talking about, enemy of God and his saints?” said the landlord.",
+    "He returned, uneasy, to tell Camilla, but not finding her in bed or anywhere in the house he was lost in amazement.",
+    "So far Anselmo had written, and thus it was plain that at this point, before he could finish what he had to say, his life came to an end."
+   ],
+   "mentions": [
+    "Anselmo",
+    "Camilla",
+    "Cardenio",
+    "Don Quixote",
+    "Dorothea",
+    "Leonela",
+    "Lothario",
+    "Maritornes",
+    "Micomicon",
+    "Princess Micomicona",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part I, Chapter XXXVI",
+   "people": [],
+   "words": 3894,
+   "passages": [
+    "“So near,” answered the landlord, “that here they come.”",
+    "Don Fernando, too, knew Cardenio at once; and all three, Luscinda, Cardenio, and Dorothea, stood in silent amazement scarcely knowing what had happened to them.",
+    "All this and more the injured Dorothea delivered with such earnest feeling and such tears that all present, even those who came with Don Fernando, were constrained to join her in them."
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "Dorothea",
+    "Lady Luscinda",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Part I, Chapter XXXVII",
+   "people": [],
+   "words": 4238,
+   "passages": [
+    "“What art thou talking about, fool?” said Don Quixote; “art thou in thy senses?”",
+    "“I tell thee again, Sancho, thou art a fool,” said Don Quixote; “forgive me, and that will do.”",
+    "Luscinda and Zoraida took their places next her, opposite to them were Don Fernando and Cardenio, and next the captive and the other gentlemen, and by the side of the ladies, the curate and the barber."
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "Dorothea",
+    "Lady Luscinda",
+    "Maritornes",
+    "Moor",
+    "Princess Micomicona",
+    "Rueful Countenance",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part I, Chapter XXXVIII",
+   "people": [],
+   "words": 1635,
+   "passages": [
+    "For tell me, sirs, if you have ever reflected upon it, by how much do those who have gained by war fall short of the number of those who have perished in it?",
+    "And then it is plain that whatever costs most is valued and deserves to be valued most.",
+    "The curate told him he was quite right in all he had said in favour of arms, and that he himself, though a man of letters and a graduate, was of the same opinion."
+   ],
+   "mentions": [
+    "Don Fernando",
+    "Don Quixote",
+    "La Mancha",
+    "Maritornes",
+    "Sancho Panza"
    ]
   },
   {
@@ -751,6 +1290,17 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 3287,
+   "passages": [
+    "My second brother having made the same proposal, decided upon going to the Indies, embarking the portion that fell to him in trade.",
+    "The youngest, and in my opinion the wisest, said he would rather follow the church, or go to complete his studies at Salamanca.",
+    "They also took the commandant of the fort, Gabrio Cerbellon by name, a Milanese gentleman, a great engineer and a very brave soldier."
+   ],
+   "mentions": [
+    "Don Fernando",
+    "Moor",
+    "Pedro"
    ]
   },
   {
@@ -780,6 +1330,17 @@
      "from": 39,
      "from_label": "Part I, Chapter XXXIX"
     }
+   ],
+   "words": 5127,
+   "passages": [
+    "The onslaught of the foeman to repel By might of arm all vainly did they try, And when at length ’twas left them but to die, Wearied and few the last defenders fell.",
+    "Others, however, there are who procure these papers and make use of them honestly, and remain on Christian soil.",
+    "On my own part, and on that of all these Christians who are with me, I promise to do all that we can for thee, even to death."
+   ],
+   "mentions": [
+    "Goletta",
+    "Moor",
+    "Turk"
    ]
   },
   {
@@ -807,6 +1368,18 @@
      "from": 41,
      "from_label": "Part I, Chapter XLI"
     }
+   ],
+   "words": 8234,
+   "passages": [
+    "As she approached her father told her in his own language that I was a captive belonging to his friend the Arnaut Mami, and that I had come for salad.",
+    "The renegade asked her in the Morisco language if her father was in the house.",
+    "Our renegade took the trunk containing Zoraida’s wealth and dropped it into the sea without anyone perceiving what he did."
+   ],
+   "mentions": [
+    "Lela Marien",
+    "Moor",
+    "Pedro",
+    "Turk"
    ]
   },
   {
@@ -820,6 +1393,24 @@
      "from": 42,
      "from_label": "Part I, Chapter XLII"
     }
+   ],
+   "words": 2962,
+   "passages": [
+    "“Still, for all that,” said one of those who had entered on horseback, “room must be found for his lordship the Judge here.”",
+    "“And how was the captain called, señor?” asked the Judge.",
+    "Those who understood him returned him thanks for this service, and they gave the Judge an account of his extraordinary humour, with which he was not a little amused."
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "Dorothea",
+    "Frenchmen",
+    "Goletta",
+    "Lady Luscinda",
+    "Moor",
+    "Sancho Panza",
+    "Zoraida"
    ]
   },
   {
@@ -842,6 +1433,24 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 3950,
+   "passages": [
+    "“What art thou talking about, child?” said Dorothea.",
+    "“Let us go to sleep now, señora,” said she, “for the little of the night that I fancy is left to us: God will soon send us daylight, and we will set all to rights, or it will go hard with me.”",
+    "Don Quixote had got so far in his pathetic speech when the landlady’s daughter began to signal to him, saying, “Señor, come over here, please.”"
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Dorothea",
+    "Dulcinea del Toboso",
+    "Lady Luscinda",
+    "Love",
+    "Maritornes",
+    "Moor",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -855,6 +1464,23 @@
      "from": 44,
      "from_label": "Part I, Chapter XLIV"
     }
+   ],
+   "words": 3525,
+   "passages": [
+    "“But how did my father know that I had gone this road and in this dress?” said Don Luis.",
+    "“Sinner that I am,” exclaimed Maritornes, who stood by; “before you have got your permission my master will be in the other world.”",
+    "“You lie,” said Sancho, “I am no highwayman; it was in fair war my master Don Quixote won these spoils.”"
+   ],
+   "mentions": [
+    "Cardenio",
+    "Don Fernando",
+    "Don Quixote",
+    "Dorothea",
+    "Doña Clara",
+    "Maritornes",
+    "Princess Micomicona",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -875,6 +1501,26 @@
      "from": 45,
      "from_label": "Part I, Chapter XLV"
     }
+   ],
+   "words": 3122,
+   "passages": [
+    "“And whoever says the contrary,” said Don Quixote, “I will let him know he lies if he is a knight, and if he is a squire that he lies again a thousand times.”",
+    "“There is no more to be done now than for each to take what belongs to him, and to whom God has given it, may St. Peter add his blessing.”",
+    "Come now; band, not of officers, but of thieves; footpads with the licence of the Holy Brotherhood; tell me who was the ignoramus who signed a warrant of arrest against such a knight as I am?"
+   ],
+   "mentions": [
+    "Andalusia",
+    "Cardenio",
+    "Don Fernando",
+    "Don Luis",
+    "Don Quixote",
+    "Dorothea",
+    "Doña Clara",
+    "Holy Brotherhood",
+    "Lady Luscinda",
+    "Maritornes",
+    "Moor",
+    "Sancho Panza"
    ]
   },
   {
@@ -888,6 +1534,57 @@
      "from": 46,
      "from_label": "Part I, Chapter XLVI"
     }
+   ],
+   "words": 3319,
+   "passages": [
+    "“What mischief can there be in any village, or in all the cities of the world, you booby, that can hurt my reputation?” said Don Quixote.",
+    "Good God, what was the indignation of Don Quixote when he heard the audacious words of his squire!",
+    "“So it is, I believe,” said Sancho, “except the affair of the blanket, which came to pass in reality by ordinary means.”"
+   ],
+   "mentions": [
+    "Don Fernando",
+    "Don Luis",
+    "Don Quixote",
+    "Dorothea",
+    "Doña Clara",
+    "Dulcinea del Toboso",
+    "Holy Brotherhood",
+    "La Mancha",
+    "Micomicon",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sir Knight",
+    "Zoraida"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Part I, Chapter XLVII",
+   "people": [],
+   "words": 3995,
+   "passages": [
+    "Sancho was here speaking of Don Fernando, who, like a gentleman of his rank, was very likely perfumed as Sancho said.",
+    "For I have heard many a one say that enchanted people neither eat, nor sleep, nor talk; and my master, if you don’t stop him, will talk more than thirty lawyers.",
+    "By God, I begin to see that you will have to keep him company in the cage, and be enchanted like him for having caught some of his humour and chivalry."
+   ],
+   "mentions": [
+    "Alexander",
+    "Cardenio",
+    "Don Fernando",
+    "Don Luis",
+    "Don Quixote",
+    "Dorothea",
+    "Holy Brotherhood",
+    "La Mancha",
+    "Lady Luscinda",
+    "Maritornes",
+    "Princess Micomicona",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Toledo",
+    "Zoraida"
    ]
   },
   {
@@ -901,6 +1598,18 @@
      "from": 48,
      "from_label": "Part I, Chapter XLVIII"
     }
+   ],
+   "words": 3116,
+   "passages": [
+    "And the worst of it is, there are ignorant people who say that this is perfection, and that anything beyond this is affected refinement.",
+    "“Leave off conjuring me,” said Don Quixote, “and ask what thou wouldst know; I have already told thee I will answer with all possible precision.”",
+    "“I do not understand ‘going anywhere,’” said Don Quixote; “explain thyself more clearly, Sancho, if thou wouldst have me give an answer to the point.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Emperor",
+    "Sancho Panza",
+    "Turk"
    ]
   },
   {
@@ -944,6 +1653,41 @@
      "from": 49,
      "from_label": "Part I, Chapter XLIX"
     }
+   ],
+   "words": 2809,
+   "passages": [
+    "“I will answer for his not running away,” said Sancho.",
+    "“And I also,” said the canon, “especially if he gives me his word as a knight not to leave us without our consent.”",
+    "And so saying, accompanied by Sancho, he withdrew to a retired spot, from which he came back much relieved and more eager than ever to put his squire’s scheme into execution."
+   ],
+   "mentions": [
+    "Alexander",
+    "Amadis",
+    "Andalusia",
+    "Bernardo del Carpio",
+    "Don Fernando",
+    "Don Quixote",
+    "La Mancha",
+    "Pedro",
+    "Rocinante",
+    "Sancho Panza",
+    "Toledo"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Part I, Chapter L",
+   "people": [],
+   "words": 2635,
+   "passages": [
+    "“A good joke, that!” returned Don Quixote.",
+    "“That is not bad philosophy thou art talking, Sancho,” said the canon; “but for all that there is a good deal to be said on this matter of counties.”",
+    "“That I can well believe,” said the curate, “for I know already by experience that the woods breed men of learning, and shepherds’ huts harbour philosophers.”"
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Sancho Panza"
    ]
   },
   {
@@ -957,6 +1701,16 @@
      "from": 51,
      "from_label": "Part I, Chapter LI"
     }
+   ],
+   "words": 2194,
+   "passages": [
+    "About this time there arrived in our town one Vicente de la Roca, the son of a poor peasant of the same town, the said Vicente having returned from service as a soldier in Italy and divers other parts.",
+    "On the other hand he showed marks of wounds, which, though they could not be made out, he said were gunshot wounds received in divers encounters and actions.",
+    "This soldier, then, that I have described, this Vicente de la Roca, this bravo, gallant, musician, poet, was often seen and watched by Leandra from a window of her house which looked out on the plaza."
+   ],
+   "mentions": [
+    "Anselmo",
+    "Holy Brotherhood"
    ]
   },
   {
@@ -977,6 +1731,23 @@
      "from": 52,
      "from_label": "Part I, Chapter LII"
     }
+   ],
+   "words": 6169,
+   "passages": [
+    "“Thou art right, Sancho,” returned Don Quixote; “It will be wise to let the malign influence of the stars which now prevails pass off.”",
+    "While this conversation passed between Sancho Panza and his wife, Don Quixote’s housekeeper and niece took him in and undressed him and laid him in his old bed.",
+    "And he who has shown the greatest longing for him has been the great Emperor of China, who wrote me a letter in Chinese a month ago and sent it by a special courier."
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Emperor",
+    "Holy Brotherhood",
+    "La Mancha",
+    "Leandra",
+    "Rocinante",
+    "Sancho Panza",
+    "Toledo"
    ]
   },
   {
@@ -1011,6 +1782,40 @@
      "from": 53,
      "from_label": "Volume II, Chapter I"
     }
+   ],
+   "words": 4346,
+   "passages": [
+    "“Mine, master shaver,” said Don Quixote, “will not be impertinent, but, on the contrary, pertinent.”",
+    "The licentiate answered, ‘It is I, brother, who am going; I have now no need to remain here any longer, for which I return infinite thanks to Heaven that has had so great mercy upon me.’",
+    "“Indeed, Señor Don Quixote,” said the barber, “I did not mean it in that way, and, so help me God, my intention was good, and your worship ought not to be vexed.”"
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "King Sobrino",
+    "Moor",
+    "Seville",
+    "Toledo",
+    "Turk"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Volume II, Chapter II",
+   "people": [],
+   "words": 1852,
+   "passages": [
+    "“Thou art mistaken, Sancho,” said Don Quixote, “according to the maxim quando caput dolet , etc.”",
+    "“I will not be vexed at all,” returned Don Quixote; “thou mayest speak freely, Sancho, and without any beating about the bush.”",
+    "“I promise thee, Sancho,” said Don Quixote, “the author of our history will be some sage enchanter; for to such nothing that they choose to write about is hidden.”"
+   ],
+   "mentions": [
+    "Alexander",
+    "Amadis",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Gaul",
+    "Sancho Panza"
    ]
   },
   {
@@ -1026,6 +1831,22 @@
      "from": 55,
      "from_label": "Volume II, Chapter III"
     }
+   ],
+   "words": 3028,
+   "passages": [
+    "Absorbed and wrapped up in these and divers other cogitations, he was found by Sancho and Carrasco, whom Don Quixote received with great courtesy.",
+    "“You are a sly dog, Sancho,” said Don Quixote; “i’ faith, you have no want of memory when you choose to remember.”",
+    "“I will bet the son of a dog has mixed the cabbages and the baskets,” said Sancho."
+   ],
+   "mentions": [
+    "Biscayan",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Moor",
+    "Rocinante",
+    "Sancho Panza",
+    "Sierra"
    ]
   },
   {
@@ -1039,6 +1860,26 @@
      "from": 56,
      "from_label": "Volume II, Chapter IV"
     }
+   ],
+   "words": 2112,
+   "passages": [
+    "“That is not where the mistake is,” replied Samson; “it is, that before the ass has turned up, the author speaks of Sancho as being mounted on it.”",
+    "“Does the author promise a second part at all?” said Don Quixote.",
+    "“Take care, Sancho,” said Samson; “honours change manners, and perhaps when you find yourself a governor you won’t know the mother that bore you.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Eve",
+    "Gines de Pasamonte",
+    "Holy Brotherhood",
+    "Master Nicholas",
+    "Moor",
+    "Princess Micomicona",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Sierra"
    ]
   },
   {
@@ -1059,6 +1900,16 @@
      "from": 57,
      "from_label": "Volume II, Chapter V"
     }
+   ],
+   "words": 2608,
+   "passages": [
+    "“Look here, Sancho,” said Teresa; “ever since you joined on to a knight-errant you talk in such a roundabout way that there is no understanding you.”",
+    "“I declare thou hast a devil of some sort in thy body!” said Sancho.",
+    "“You send the money,” said Teresa, “and I’ll dress him up for you as fine as you please.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Sancho Panza"
    ]
   },
   {
@@ -1072,6 +1923,125 @@
      "from": 58,
      "from_label": "Volume II, Chapter VI"
     }
+   ],
+   "words": 2185,
+   "passages": [
+    "Whereupon the housekeeper said, “Tell us, señor, at his Majesty’s court are there no knights?”",
+    "What would Señor Amadis say if he heard of such a thing?",
+    "At this moment there came a knocking at the door, and when they asked who was there, Sancho Panza made answer that it was he."
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Mars",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Volume II, Chapter VII",
+   "people": [],
+   "words": 2778,
+   "passages": [
+    "“Nothing, Señor Samson,” said she, “only that my master is breaking out, plainly breaking out.”",
+    "“Well, if you can’t understand me,” said Sancho, “I don’t know how to put it; I know no more, God help me.”",
+    "“I see,” said Sancho; “I’ll bet I ought to have said proportion, and not promotion; but it is no matter, as your worship has understood me.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Samson"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Volume II, Chapter VIII",
+   "people": [],
+   "words": 2894,
+   "passages": [
+    "“It might have been all that,” returned Sancho, “but to me it looked like a wall, unless I am short of memory.”",
+    "“Solve, thou meanest, Sancho,” said Don Quixote; “say on, in God’s name, and I will answer as well as I can.”",
+    "“That’s the point I’m coming to,” said Sancho; “and now tell me, which is the greater work, to bring a dead man to life or to kill a giant?”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Sierra"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Volume II, Chapter IX",
+   "people": [],
+   "words": 1547,
+   "passages": [
+    "All over the place nothing was to be heard except the barking of dogs, which deafened the ears of Don Quixote and troubled the heart of Sancho.",
+    "“The curse of God on thee for a blockhead!” said Don Quixote; “where hast thou ever heard of castles and royal palaces being built in alleys without an outlet?”",
+    "“That cannot be,” said Don Quixote, “for, at any rate, thou saidst, on bringing back the answer to the letter I sent by thee, that thou sawest her sifting wheat.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Sancho Panza",
+    "Sierra"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Volume II, Chapter X",
+   "people": [],
+   "words": 3590,
+   "passages": [
+    "“Verily, Sancho,” said Don Quixote, “thou dost always bring in thy proverbs happily, whatever we deal with; may God give me better luck in what I am anxious about.”",
+    "“I’ll take the foals,” said Sancho; “for it is not quite certain that the spoils of the first adventure will be good ones.”",
+    "“And that I could not see all this, Sancho!” said Don Quixote; “once more I say, and will say a thousand times, I am the most unfortunate of men.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Volume II, Chapter XI",
+   "people": [],
+   "words": 2466,
+   "passages": [
+    "“So say I,” returned Sancho; “his heart rend in twain, I trow, who saw her once, to see her now.”",
+    "Don Quixote was about to reply to Sancho Panza, but he was prevented by a cart crossing the road full of the most diverse and strange personages and figures that could be imagined.",
+    "“For all that,” said Don Quixote, “it will be well to visit the discourtesy of that devil upon some of those in the cart, even if it were the emperor himself.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Rocinante",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Volume II, Chapter XII",
+   "people": [],
+   "words": 2454,
+   "passages": [
+    "“The sceptres and crowns of those play-actor emperors,” said Sancho, “were never yet pure gold, but only brass foil or tin.”",
+    "“That he will,” returned Sancho, “for he seems in a mood to bewail himself for a month at a stretch.”",
+    "“That is true,” returned he of the Grove, “if scorn did not unsettle our reason and understanding, for if it be excessive it looks like revenge.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "La Mancha",
+    "Love",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -1092,6 +2062,18 @@
      "from": 65,
      "from_label": "Volume II, Chapter XIII"
     }
+   ],
+   "words": 2457,
+   "passages": [
+    "“I,” said he of the Grove, “shall be satisfied with a canonry for my services, and my master has already assigned me one.”",
+    "“Those are gifts to fit her to be not only a countess but a nymph of the greenwood,” said he of the Grove; “whoreson strumpet! what pith the rogue must have!”",
+    "“Until my master reaches Saragossa,” said Sancho, “I’ll remain in his service; after that we’ll see.”"
+   ],
+   "mentions": [
+    "La Mancha",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sierra"
    ]
   },
   {
@@ -1105,6 +2087,23 @@
      "from": 66,
      "from_label": "Volume II, Chapter XIV"
     }
+   ],
+   "words": 4474,
+   "passages": [
+    "“If that’s the way, so be it with all my heart,” said Sancho, “for that sort of battle will serve to knock the dust out of us instead of hurting us.”",
+    "“Still,” returned he of the Grove, “we must fight, if it be only for half an hour.”",
+    "“To tell the truth,” returned Sancho, “the monstrous nose of that squire has filled me with fear and terror, and I dare not stay near him.”"
+   ],
+   "mentions": [
+    "Andalusia",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Grove",
+    "La Mancha",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Seville"
    ]
   },
   {
@@ -1118,6 +2117,40 @@
      "from": 66,
      "from_label": "Volume II, Chapter XIV"
     }
+   ],
+   "words": 825,
+   "passages": [
+    "Don Quixote a madman, and we sane; he goes off laughing, safe, and sound, and you are left sore and sorry!",
+    "Thus discoursing, the pair proceeded until they reached a town where it was their good luck to find a bone-setter, with whose help the unfortunate Samson was cured."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Mirrors",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Samson"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Volume II, Chapter XVI",
+   "people": [],
+   "words": 3834,
+   "passages": [
+    "“And dost thou, then, believe, Sancho,” said Don Quixote, “that the Knight of the Mirrors was the bachelor Carrasco, and his squire Tom Cecial thy gossip?”",
+    "“There is a good deal to be said on that point,” said Don Quixote, “as to whether the histories of the knights-errant are fiction or not.”",
+    "He of the green gaban was filled with astonishment at Don Quixote’s argument, so much so that he began to abandon the notion he had taken up about his being crazy."
+   ],
+   "mentions": [
+    "Biscayan",
+    "Don Quixote",
+    "La Mancha",
+    "Mirrors",
+    "Rueful Countenance",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Sir Knight",
+    "Tom Cecial"
    ]
   },
   {
@@ -1131,6 +2164,20 @@
      "from": 68,
      "from_label": "Volume II, Chapter XVI"
     }
+   ],
+   "words": 4092,
+   "passages": [
+    "Sancho held his tongue, and gave him a cloth, and gave thanks to God at the same time that his master had not found out what was the matter.",
+    "“He is not mad,” said Sancho, “but he is venturesome.”",
+    "The cart went its way, and Don Quixote, Sancho, and he of the green gaban went theirs."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza"
    ]
   },
   {
@@ -1151,6 +2198,20 @@
      "from": 70,
      "from_label": "Volume II, Chapter XVIII"
     }
+   ],
+   "words": 3171,
+   "passages": [
+    "Almost the same civilities were exchanged between him and the student, who listening to Don Quixote, took him to be a sensible, clear-headed person.",
+    "He must be a theologian, so as to be able to give a clear and distinctive reason for the Christian faith he professes, wherever it may be asked of him.",
+    "Don Lorenzo gave a proof of it, for he complied with Don Quixote’s request and entreaty, and repeated to him this sonnet on the fable or story of Pyramus and Thisbe."
+   ],
+   "mentions": [
+    "Don Diego",
+    "Don Quixote",
+    "La Mancha",
+    "Love",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -1185,6 +2246,21 @@
      "from": 71,
      "from_label": "Volume II, Chapter XIX"
     }
+   ],
+   "words": 2964,
+   "passages": [
+    "He informed them that his own name was Don Quixote of La Mancha, and that he was called, by way of surname, the Knight of the Lions.",
+    "“Cavilling, not gravelling,” said Don Quixote, “thou prevaricator of honest language, God confound thee!”",
+    "The cuts, thrusts, down strokes, back strokes and doubles, that Corchuelo delivered were past counting, and came thicker than hops or hail."
+   ],
+   "mentions": [
+    "Don Diego",
+    "Don Quixote",
+    "La Mancha",
+    "Love",
+    "Queen Guinevere",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -1212,6 +2288,40 @@
      "from": 72,
      "from_label": "Volume II, Chapter XX"
     }
+   ],
+   "words": 3314,
+   "passages": [
+    "“Have done, thou glutton,” said Don Quixote; “come, let us go and witness this bridal, and see what the rejected Basilio does.”",
+    "“Well then,” said the cook, “take spoon and all; for Camacho’s wealth and happiness furnish everything.”",
+    "Don Quixote asked one of the nymphs who it was that had composed and arranged it."
+   ],
+   "mentions": [
+    "Basilio",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Love",
+    "Quiteria",
+    "Rocinante",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Volume II, Chapter XXI",
+   "people": [],
+   "words": 2503,
+   "passages": [
+    "Don Quixote laughed at Sancho’s boorish eulogies and thought that, saving his lady Dulcinea del Toboso, he had never seen a more beautiful woman.",
+    "At these words all turned round, and perceived that the speaker was a man clad in what seemed to be a loose black coat garnished with crimson patches like flames.",
+    "“Yes, I give it,” said Basilio, “not agitated or distracted, but with unclouded reason that heaven is pleased to grant me, thus do I give myself to be thy husband.”"
+   ],
+   "mentions": [
+    "Basilio",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Quiteria",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -1232,6 +2342,23 @@
      "from": 74,
      "from_label": "Volume II, Chapter XXII"
     }
+   ],
+   "words": 3111,
+   "passages": [
+    "Sancho muttered this somewhat aloud, and his master overheard him, and asked, “What art thou muttering there, Sancho?”",
+    "“So I think,” said Sancho; “but now tell me, who was the first tumbler in the world?”",
+    "But Don Quixote answered not a word, and drawing him out entirely they perceived he had his eyes shut and every appearance of being fast asleep."
+   ],
+   "mentions": [
+    "Basilio",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Quiteria",
+    "Rocinante",
+    "Sancho Panza",
+    "Seville",
+    "Sierra"
    ]
   },
   {
@@ -1268,6 +2395,23 @@
      "from": 75,
      "from_label": "Volume II, Chapter XXIII"
     }
+   ],
+   "words": 4125,
+   "passages": [
+    "“That poniard must have been made by Ramon de Hoces the Sevillian,” said Sancho.",
+    "“I never touched a morsel,” answered Don Quixote, “nor did I feel hunger, or think of it.”",
+    "“They neither eat,” said Don Quixote; “nor are they subject to the greater excrements, though it is thought that their nails, beards, and hair grow.”"
+   ],
+   "mentions": [
+    "Baldwin",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Mantua",
+    "Pedro",
+    "Queen Guinevere",
+    "Ruidera",
+    "Sancho Panza"
    ]
   },
   {
@@ -1281,6 +2425,22 @@
      "from": 55,
      "from_label": "Volume II, Chapter III"
     }
+   ],
+   "words": 2565,
+   "passages": [
+    "“There are lords and grandees in Spain to whom they can be dedicated,” said the cousin.",
+    "Don Quixote called to him, “Stay, good fellow; you seem to be making more haste than suits that mule.”",
+    "The first to address him was Don Quixote, who said, “You travel very airily, sir gallant; whither bound, may we ask, if it is your pleasure to tell us?”"
+   ],
+   "mentions": [
+    "Don Diego",
+    "Don Quixote",
+    "Durandarte",
+    "La Mancha",
+    "Rocinante",
+    "Ruidera",
+    "Sancho Panza",
+    "Señor Montesinos"
    ]
   },
   {
@@ -1301,6 +2461,20 @@
      "from": 77,
      "from_label": "Volume II, Chapter XXV"
     }
+   ],
+   "words": 3889,
+   "passages": [
+    "Don Quixote’s bread would not bake, as the common saying is, until he had heard and learned the curious things promised by the man who carried the arms.",
+    "‘Ever so little did you say, gossip?’ said the other; ‘by God, I’ll not give in to anybody, not even to the asses themselves.",
+    "“If the packet is express from the devil,” said Sancho, “it must be a very dirty packet no doubt; but what good can it do Master Pedro to have such packets?”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "La Mancha",
+    "Pedro",
+    "Sancho Panza",
+    "Señor Montesinos",
+    "Teresa Panza"
    ]
   },
   {
@@ -1349,6 +2523,86 @@
      "from": 78,
      "from_label": "Volume II, Chapter XXVI"
     }
+   ],
+   "words": 3203,
+   "passages": [
+    "Do you not see that Moor, who silently and stealthily, with his finger on his lip, approaches Melisendra from behind?",
+    "Yesterday was I lord of Spain To-day I’ve not a turret left That I may call mine own.",
+    "“For this figure,” said Master Pedro, “that is without a nose, and wants an eye, and is the fair Melisendra, I ask, and I am reasonable in my charge, two reals and twelve maravedis.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Emperor",
+    "La Mancha",
+    "Master Pedro",
+    "Moor",
+    "Pedro",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Volume II, Chapter XXVII",
+   "people": [],
+   "words": 2671,
+   "passages": [
+    "From this device Don Quixote concluded that these people must be from the braying town, and he said so to Sancho, explaining to him what was written on the standard.",
+    "Don Quixote proceeded to join them, not a little to Sancho’s uneasiness, for he never relished mixing himself up in expeditions of that sort.",
+    "“The devil take me,” said Sancho to himself at this, “but this master of mine is a theologian; or, if not, faith, he’s as like one as one egg is like another.”"
+   ],
+   "mentions": [
+    "Don Diego",
+    "Don Quixote",
+    "Gines de Pasamonte",
+    "King Marsilio",
+    "La Mancha",
+    "Master Pedro",
+    "Moor",
+    "Pedro",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sierra"
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Volume II, Chapter XXVIII",
+   "people": [],
+   "words": 2119,
+   "passages": [
+    "When the brave man flees, treachery is manifest and it is for wise men to reserve themselves for better occasions.",
+    "“I own, Sancho,” said Don Quixote, “that all thou sayest is true; how much, thinkest thou, ought I to give thee over and above what Tom Carrasco gave thee?”",
+    "Well, as thou thyself hast said before now, honey is not for the mouth of the ass."
+   ],
+   "mentions": [
+    "Basilio",
+    "Don Diego",
+    "Don Quixote",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Sierra"
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Volume II, Chapter XXIX",
+   "people": [],
+   "words": 2407,
+   "passages": [
+    "As Sancho said this, he tied the beasts, leaving them to the care and protection of the enchanters with sorrow enough in his heart.",
+    "“And when we come to that line your worship speaks of,” said Sancho, “how far shall we have gone?”",
+    "“By God,” said Sancho, “your worship gives me a nice authority for what you say, putrid Dolly something transmogrified, or whatever it is.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "La Mancha",
+    "Master Pedro",
+    "Pedro",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Montesinos"
    ]
   },
   {
@@ -1362,6 +2616,39 @@
      "from": 71,
      "from_label": "Volume II, Chapter XIX"
     }
+   ],
+   "words": 1920,
+   "passages": [
+    "“Except that thou didst carry to the lady Dulcinea,” said Don Quixote, “I know not that thou hast carried any other, at least in my service.”",
+    "“That I believe, Sancho,” said Don Quixote; “go and good luck to thee, and God speed thee.”",
+    "“Of the Lions, your highness must say,” said Sancho, “for there is no Rueful Countenance nor any such character now.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Rocinante",
+    "Rueful Countenance",
+    "Sancho Panza",
+    "Sir Knight"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Volume II, Chapter XXXI",
+   "people": [],
+   "words": 3263,
+   "passages": [
+    "“At any rate, it will be a very ripe one,” said Sancho, “for you won’t lose the trick in years by a point too little.”",
+    "One of this sort, I say, must have been the grave churchman who came out with the duke and duchess to receive Don Quixote.",
+    "“By the life of the duke, Sancho shall not be taken away from me for a moment,” said the duchess; “I am very fond of him, for I know he is very discreet.”"
+   ],
+   "mentions": [
+    "Basilio",
+    "Don Diego",
+    "Don Quixote",
+    "La Mancha",
+    "Sancho Panza"
    ]
   },
   {
@@ -1389,6 +2676,22 @@
      "from": 74,
      "from_label": "Volume II, Chapter XXII"
     }
+   ],
+   "words": 5566,
+   "passages": [
+    "“Perhaps, brother,” said the ecclesiastic, “you are that Sancho Panza that is mentioned, to whom your master has promised an island?”",
+    "She did so, and Don Quixote was left the strangest and most ludicrous figure that could be imagined.",
+    "“Demosthenian eloquence,” said Don Quixote, “means the eloquence of Demosthenes, as Ciceronian means that of Cicero, who were the two most eloquent orators in the world.”"
+   ],
+   "mentions": [
+    "Amadis",
+    "Bernardo del Carpio",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Lions",
+    "Sancho Panza",
+    "Sir Knight"
    ]
   },
   {
@@ -1402,6 +2705,21 @@
      "from": 83,
      "from_label": "Volume II, Chapter XXXI"
     }
+   ],
+   "words": 2896,
+   "passages": [
+    "“To be sure they don’t lie!” exclaimed Doña Rodriguez, the duenna, who was one of the listeners.",
+    "“That is true,” said the duchess; “but tell me, Sancho, what is this you say about the cave of Montesinos, for I should like to know.”",
+    "“He must have been some clown,” said Doña Rodriguez the duenna; “for if he had been a gentleman and well-born he would have exalted them higher than the horns of the moon.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Pope",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Montesinos",
+    "Sierra"
    ]
   },
   {
@@ -1415,6 +2733,44 @@
      "from": 23,
      "from_label": "Part I, Chapter XXIII"
     }
+   ],
+   "words": 2900,
+   "passages": [
+    "Sancho took up a position in the rear of all without dismounting from Dapple, whom he dared not desert lest some mischief should befall him.",
+    "“That,” said Don Quixote, “was a Gothic king, who, going a-hunting, was devoured by a bear.”",
+    "“Well then, if I see another devil or hear another horn like the last, I’ll wait here as much as in Flanders,” said Sancho."
+   ],
+   "mentions": [
+    "Amadis",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Gaul",
+    "La Mancha",
+    "Lions",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Urganda"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Volume II, Chapter XXXV",
+   "people": [],
+   "words": 2705,
+   "passages": [
+    "“Not a hand, my own or anybody else’s, weighty or weighable, shall touch me,” said Sancho.",
+    "“I say, señora,” returned Sancho, “what I said before; as for the lashes, abernuncio!”",
+    "“Señor,” said Sancho, “won’t two days’ grace be given me in which to consider what is best for me?”"
+   ],
+   "mentions": [
+    "Death",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Merlin",
+    "Sancho Panza",
+    "Señor Montesinos"
    ]
   },
   {
@@ -1428,6 +2784,23 @@
      "from": 88,
      "from_label": "Volume II, Chapter XXXVI"
     }
+   ],
+   "words": 2251,
+   "passages": [
+    "The duchess asked Sancho the next day if he had made a beginning with his penance task which he had to perform for the disenchantment of Dulcinea.",
+    "Dapple is well and sends many remembrances to thee; I am not going to leave him behind though they took me away to be Grand Turk.",
+    "They dined, and after the cloth had been removed and they had amused themselves for a while with Sancho’s rich conversation, the melancholy sound of a fife and harsh discordant drum made itself heard."
+   ],
+   "mentions": [
+    "Dapple",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Merlin",
+    "Sancho Panza",
+    "Señor Montesinos",
+    "Teresa Panza",
+    "Turk"
    ]
   },
   {
@@ -1441,6 +2814,17 @@
      "from": 89,
      "from_label": "Volume II, Chapter XXXVII"
     }
+   ],
+   "words": 794,
+   "passages": [
+    "“For all that,” said Sancho, “there’s so much to be clipped about duennas, so my barber said, that ‘it will be better not to stir the rice even though it sticks.’”",
+    "They would have carried on this duenna dispute further had they not heard the notes of the fife and drums once more, from which they concluded that the Distressed Duenna was making her entrance."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Sancho Panza",
+    "Toledo"
    ]
   },
   {
@@ -1482,6 +2866,20 @@
      "from": 90,
      "from_label": "Volume II, Chapter XXXVIII"
     }
+   ],
+   "words": 2413,
+   "passages": [
+    "As soon as the band of duennas was fully in sight, the duke, the duchess, and Don Quixote stood up, as well as all who were watching the slow-moving procession.",
+    "From that sweet enemy of mine My bleeding heart hath had its wound; And to increase the pain I’m bound To suffer and to make no sign.",
+    "But there was one hitch in this case, which was that of inequality of rank, Don Clavijo being a private gentleman, and the Princess Antonomasia, as I said, heiress to the kingdom."
+   ],
+   "mentions": [
+    "Countess Trifaldi",
+    "Death",
+    "Don Quixote",
+    "La Mancha",
+    "Mantua",
+    "Sancho Panza"
    ]
   },
   {
@@ -1495,6 +2893,18 @@
      "from": 88,
      "from_label": "Volume II, Chapter XXXVI"
     }
+   ],
+   "words": 1026,
+   "passages": [
+    "“Of course,” said Trifaldin; “they don’t bury living people in Kandy, only the dead.”",
+    "If the lady had married some page of hers, or some other servant of the house, as many another has done, so I have heard say, then the mischief would have been past curing.",
+    "And as she said this she showed signs of being about to faint."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Princess Antonomasia",
+    "Queen Doña Maguncia",
+    "Sancho Panza"
    ]
   },
   {
@@ -1515,6 +2925,24 @@
      "from": 84,
      "from_label": "Volume II, Chapter XXXII"
     }
+   ],
+   "words": 2171,
+   "passages": [
+    "“I will pluck out my own in the land of the Moors,” said Don Quixote, “if I don’t cure yours.”",
+    "“I’d like to know, Señora Distressed One,” said Sancho, “what is the name of this horse?”",
+    "“I have nothing to say against his name,” said Sancho; “but with what sort of bridle or halter is he managed?”"
+   ],
+   "mentions": [
+    "Alexander",
+    "Count Pierres",
+    "Dapple",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Merlin",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Toledo"
    ]
   },
   {
@@ -1535,6 +2963,25 @@
      "from": 93,
      "from_label": "Volume II, Chapter XLI"
     }
+   ],
+   "words": 4108,
+   "passages": [
+    "With these words, leaving Clavileño behind them, they retired with easy dignity the way they came.",
+    "“Blindfold me,” said Sancho; “as you won’t let me commend myself or be commended to God, is it any wonder if I am afraid there is a region of devils about here that will carry us off to Peralvillo?”",
+    "“That is true,” said Sancho, “but for all that I got a glimpse of a bit of one side of it, and saw it all.”"
+   ],
+   "mentions": [
+    "Count Pierres",
+    "Countess Trifaldi",
+    "Distressed",
+    "Don Quixote",
+    "La Mancha",
+    "Merlin",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Torralva",
+    "Troy"
    ]
   },
   {
@@ -1548,6 +2995,34 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 2067,
+   "passages": [
+    "“Señor,” said Sancho, “it is my belief it’s a good thing to be in command, if it’s only over a drove of cattle.”",
+    "“Let them dress me as they like,” said Sancho; “however I’m dressed I’ll be Sancho Panza.”",
+    "“What I have thus far addressed to thee are instructions for the adornment of thy mind; listen now to those which tend to that of the body.”"
+   ],
+   "mentions": [
+    "Distressed",
+    "Don Quixote",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Volume II, Chapter XLIII",
+   "people": [],
+   "words": 2390,
+   "passages": [
+    "“In truth, señor,” said Sancho, “one of the counsels and cautions I mean to bear in mind shall be this, not to belch, for I’m constantly doing it.”",
+    "“Eruct, I shall say henceforth, and I swear not to forget it,” said Sancho.",
+    "“For the present, Sancho, this is all that has occurred to me to advise thee; as time goes by and occasions arise my instructions shall follow, if thou take care to let me know how thou art circumstanced.”"
+   ],
+   "mentions": [
+    "Dapple",
+    "Don Quixote",
+    "Sancho Panza",
+    "Thou"
    ]
   },
   {
@@ -1575,6 +3050,61 @@
      "from": 55,
      "from_label": "Volume II, Chapter III"
     }
+   ],
+   "words": 3477,
+   "passages": [
+    "“Thou wilt do well, Sancho,” said Don Quixote, “and thou wilt let me know all thou discoverest, and all that befalls thee in thy government.”",
+    "Give ear unto a suffering maid, Well-grown but evil-starr’d, For those two suns of thine have lit A fire within her heart.",
+    "Manchegan Nero, look not down From thy Tarpeian Rock Upon this burning heart, nor add The fuel of thy wrath."
+   ],
+   "mentions": [
+    "Amadis",
+    "Countess Trifaldi",
+    "Dapple",
+    "Distressed",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Moor",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Than",
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Volume II, Chapter XLV",
+   "people": [],
+   "words": 2845,
+   "passages": [
+    "They informed him that it was called the island of Barataria, either because the name of the village was Baratario, or because of the joke by way of which the government had been conferred upon him.",
+    "They brought him back, and as soon as Sancho saw him he said, “Honest man, give me that stick, for I want it.”",
+    "“It remains to be proved whether this gallant has clean hands or not,” said Sancho; and turning to the man he asked him what he had to say in answer to the woman’s charge."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Volume II, Chapter XLVI",
+   "people": [],
+   "words": 1483,
+   "passages": [
+    "We left Don Quixote wrapped up in the reflections which the music of the enamourned maid Altisidora had given rise to.",
+    "Mighty Love the hearts of maidens Doth unsettle and perplex, And the instrument he uses Most of all is idleness.",
+    "They sent for some oil of John’s wort, and Altisidora herself with her own fair hands bandaged all the wounded parts; and as she did so she said to him in a low voice."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Love",
+    "Sancho Panza",
+    "Señor Don Quixote"
    ]
   },
   {
@@ -1604,6 +3134,22 @@
      "from": 99,
      "from_label": "Volume II, Chapter XLVII"
     }
+   ],
+   "words": 3385,
+   "passages": [
+    "The clarions sounded as Sancho entered the room, and four pages came forward to present him with water for his hands, which Sancho received with great dignity.",
+    "“Would it be possible, carver,” said Sancho, “now that Doctor Pedro Recio is not here, to let me eat something solid and substantial, if it were even a piece of bread and an onion?”",
+    "The farmer obeyed, and then said, “I am a farmer, señor, a native of Miguelturra, a village two leagues from Ciudad Real.”"
+   ],
+   "mentions": [
+    "Biscayan",
+    "Cide Hamete",
+    "Don Quixote",
+    "Doña Clara",
+    "Master Andres",
+    "Pedro",
+    "Sancho Panza",
+    "Teresa Panza"
    ]
   },
   {
@@ -1617,6 +3163,24 @@
      "from": 92,
      "from_label": "Volume II, Chapter XL"
     }
+   ],
+   "words": 3305,
+   "passages": [
+    "Because I must tell you I am not available for anybody’s purpose, thanks to the peerless beauty of my lady Dulcinea del Toboso.",
+    "“I may well ask the same, señora,” said Don Quixote; “and I do ask whether I shall be safe from being assailed and forced?”",
+    "My parents left me in service and returned to their own country, and a few years later went, no doubt, to heaven, for they were excellent good Catholic Christians."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Cide Hamete",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Dulcinea del Toboso",
+    "Merlin",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Æneas"
    ]
   },
   {
@@ -1658,6 +3222,18 @@
      "from": 101,
      "from_label": "Volume II, Chapter XLIX"
     }
+   ],
+   "words": 4475,
+   "passages": [
+    "Night came, and with the permission of Doctor Pedro Recio, the governor had supper.",
+    "“By God,” said the young man, “your worship will make me sleep in gaol just as soon as make me king.”",
+    "“So then, señora,” said Sancho, “no other mishap has befallen you, nor was it jealousy that made you leave home, as you said at the beginning of your story?”"
+   ],
+   "mentions": [
+    "Dapple",
+    "Doctor Pedro Recio",
+    "Pedro",
+    "Sancho Panza"
    ]
   },
   {
@@ -1671,6 +3247,26 @@
      "from": 102,
      "from_label": "Volume II, Chapter L"
     }
+   ],
+   "words": 3490,
+   "passages": [
+    "The duchess told the duke, and asked him to let her and Altisidora go and see what the said duenna wanted with Don Quixote.",
+    "“It is all for thee, my child,” said Teresa; “but let me wear it round my neck for a few days; for verily it seems to make my heart glad.”",
+    "“And what do I care,” added Sanchica, “whether anybody says when he sees me holding my head up, ‘The dog saw himself in hempen breeches,’ and the rest of it?”"
+   ],
+   "mentions": [
+    "Altisidora",
+    "Cide Hamete",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "La Mancha",
+    "Master Nicholas",
+    "Samson Carrasco",
+    "Sanchica",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Teresa Panza",
+    "Toledo"
    ]
   },
   {
@@ -1684,6 +3280,21 @@
      "from": 103,
      "from_label": "Volume II, Chapter LI"
     }
+   ],
+   "words": 3432,
+   "passages": [
+    "“That’s all I ask for—fair play,” said Sancho; “give me my dinner, and then let it rain cases and questions on me, and I’ll despatch them in a twinkling.”",
+    "My lady the duchess sent off a messenger with thy suit and another present to thy wife Teresa Panza; we expect the answer every moment.",
+    "In a word, he made so many good rules that to this day they are preserved there, and are called The constitutions of the great governor Sancho Panza ."
+   ],
+   "mentions": [
+    "Doctor Pedro Recio",
+    "Don Quixote",
+    "Llana",
+    "Pedro",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Teresa Panza"
    ]
   },
   {
@@ -1704,6 +3315,45 @@
      "from": 104,
      "from_label": "Volume II, Chapter LII"
     }
+   ],
+   "words": 2871,
+   "passages": [
+    "The duke said that for his part he gave her leave, and that she might speak with Señor Don Quixote as much as she liked.",
+    "Don Quixote said that to gratify them he would open it, and did so, and found that it ran as follows.",
+    "Minguilla, Mingo Silvato’s granddaughter, found it out, and has gone to law with him on the score of having given her promise of marriage."
+   ],
+   "mentions": [
+    "Cide Hamete",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Master Nicholas",
+    "Pedro",
+    "Samson Carrasco",
+    "Sanchica",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Teresa Panza",
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Volume II, Chapter LIII",
+   "people": [],
+   "words": 2293,
+   "passages": [
+    "“What have I to do with arming?” said Sancho.",
+    "“Lift me up,” said the wretched Sancho in a woebegone voice.",
+    "“By God the great Sancho is right,” said Doctor Recio, “and we should let him go, for the duke will be beyond measure glad to see him.”"
+   ],
+   "mentions": [
+    "Cide Hamete",
+    "Dapple",
+    "Doctor Pedro Recio",
+    "Don Quixote",
+    "Pedro",
+    "Sancho Panza",
+    "Turk"
    ]
   },
   {
@@ -1717,6 +3367,49 @@
      "from": 106,
      "from_label": "Volume II, Chapter LIV"
     }
+   ],
+   "words": 3167,
+   "passages": [
+    "Sancho complied, and Ricote having spoken to the other pilgrims they withdrew to the grove they saw, turning a considerable distance out of the road.",
+    "“And what office is this thou hast given up, Sancho?” asked Ricote.",
+    "“I have given up being governor of an island,” said Sancho, “and such a one, faith, as you won’t find the like of easily.”"
+   ],
+   "mentions": [
+    "Barataria",
+    "Cide Hamete",
+    "Dapple",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Moor",
+    "Pedro",
+    "Sancho Panza",
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Volume II, Chapter LV",
+   "people": [],
+   "words": 2963,
+   "passages": [
+    "The length of time he delayed with Ricote prevented Sancho from reaching the duke’s castle that day, though he was within half a league of it when night, somewhat dark and cloudy, overtook him.",
+    "Nor was this all; one would have fancied the ass understood what Sancho said, because that moment he began to bray so loudly that the whole cave rang again.",
+    "“Go, your worship,” said Sancho, “and come back quick for God’s sake; for I cannot bear being buried alive any longer, and I’m dying of fear.”"
+   ],
+   "mentions": [
+    "Barataria",
+    "Cide Hamete",
+    "Dapple",
+    "Doctor Pedro Recio",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "La Mancha",
+    "Pedro",
+    "Ricote",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos"
    ]
   },
   {
@@ -1730,6 +3423,73 @@
      "from": 106,
      "from_label": "Volume II, Chapter LIV"
     }
+   ],
+   "words": 2001,
+   "passages": [
+    "Don Quixote bade his excellence arrange all matters connected with the affair as he pleased, as on his part he would obey him in everything.",
+    "Don Quixote pulled up in mid career when he saw that his enemy was not coming on to the attack.",
+    "“And he does well,” said Sancho, “for what thou hast to give to the mouse, give to the cat, and it will save thee all trouble.”"
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Doña Rodriguez",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Love",
+    "Mirrors",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Don Quixote"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Volume II, Chapter LVII",
+   "people": [],
+   "words": 1325,
+   "passages": [
+    "Still I’m glad to see my Teresa behaved as she ought in sending the acorns, for if she had not sent them I’d have been sorry, and she’d have shown herself ungrateful.",
+    "May no bowels of mercy To Sancho be granted, And thy Dulcinea Be left still enchanted, May thy falsehood to me Find its punishment in her, For in my land the just Often pays for the sinner.",
+    "May thy grandest adventures Discomfitures prove, May thy joys be all dreams, And forgotten thy love."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Dapple",
+    "Don Quixote",
+    "La Mancha",
+    "Rocinante",
+    "Sancho Panza",
+    "Seville",
+    "Señor Don Quixote",
+    "Teresa Panza",
+    "Thou",
+    "Tosilos",
+    "Troy",
+    "Æneas"
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Volume II, Chapter LVIII",
+   "people": [],
+   "words": 4522,
+   "passages": [
+    "Don Quixote approached the diners, and, saluting them courteously first, he asked them what it was those cloths covered.",
+    "“That’s true,” said Sancho; “I am that same droll and squire you speak of, and this gentleman is my master Don Quixote of La Mancha, the same that’s in the history and that they talk about.”",
+    "They told him that their companion was the valiant Don Quixote of La Mancha, and the other Sancho his squire, of whom he knew already from having read their history."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Dapple",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Love",
+    "Mars",
+    "Rocinante",
+    "Sancho Panza",
+    "Thou"
    ]
   },
   {
@@ -1750,6 +3510,27 @@
      "from": 111,
      "from_label": "Volume II, Chapter LIX"
     }
+   ],
+   "words": 3140,
+   "passages": [
+    "He said yes, with as much comfort and as good fare as they could find in Saragossa.",
+    "“Well then,” said Sancho, “let señor landlord tell them to roast a pullet, so that it is a tender one.”",
+    "“Let him who will paint me,” said Don Quixote; “but let him not abuse me; for patience will often break down when they heap insults upon it.”"
+   ],
+   "mentions": [
+    "Alexander",
+    "Cide Hamete",
+    "Cide Hamete Benengeli",
+    "Dapple",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Merlin",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Teresa Panza"
    ]
   },
   {
@@ -1779,6 +3560,25 @@
      "from": 112,
      "from_label": "Volume II, Chapter LX"
     }
+   ],
+   "words": 5056,
+   "passages": [
+    "Don Quixote did so, and asked him what had happened to him, and what he was afraid of.",
+    "Roque on coming up asked Sancho if his men had returned and restored to him the treasures and jewels they had stripped off Dapple.",
+    "“Well then, away with you all,” said Roque, “and bring them here to me at once without letting one of them escape.”"
+   ],
+   "mentions": [
+    "Alexander",
+    "Cide Hamete",
+    "Dapple",
+    "Don Quixote",
+    "La Mancha",
+    "Merlin",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Thou"
    ]
   },
   {
@@ -1792,6 +3592,25 @@
      "from": 23,
      "from_label": "Part I, Chapter XXIII"
     }
+   ],
+   "words": 1060,
+   "passages": [
+    "Don Quixote passed three days and three nights with Roque, and had he passed three hundred years he would have found enough to observe and wonder at in his mode of life.",
+    "At length, by unfrequented roads, short cuts, and secret paths, Roque, Don Quixote, and Sancho, together with six squires, set out for Barcelona.",
+    "Don Quixote, covered with shame and out of countenance, ran to pluck the plume from his poor jade’s tail, while Sancho did the same for Dapple."
+   ],
+   "mentions": [
+    "Cide Hamete",
+    "Cide Hamete Benengeli",
+    "Dapple",
+    "Don Quixote",
+    "Eve",
+    "La Mancha",
+    "Rocinante",
+    "Roque Guinart",
+    "Ruidera",
+    "Sancho Panza",
+    "Señor Don Quixote"
    ]
   },
   {
@@ -1819,6 +3638,28 @@
      "from": 114,
      "from_label": "Volume II, Chapter LXII"
     }
+   ],
+   "words": 4756,
+   "passages": [
+    "Such were the drolleries of Sancho that all the servants of the house, and all who heard him, were kept hanging upon his lips.",
+    "“Good, by God!” said Sancho Panza; “I could have told myself that; the prophet Perogrullo could have said no more.”",
+    "“Yes, it is enough,” said Sancho; “but I should have liked it to have made itself plainer and told me more.”"
+   ],
+   "mentions": [
+    "Barataria",
+    "Cide Hamete",
+    "Cide Hamete Benengeli",
+    "Don Diego",
+    "Don Juan",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Pedro",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Señor Montesinos",
+    "Thou"
    ]
   },
   {
@@ -1832,6 +3673,23 @@
      "from": 115,
      "from_label": "Volume II, Chapter LXIII"
     }
+   ],
+   "words": 3883,
+   "passages": [
+    "To resume; that afternoon their host Don Antonio Moreno and his two friends, with Don Quixote and Sancho, went to the galleys.",
+    "He therefore questioned him, saying, “Tell me, rais, art thou Turk, Moor, or renegade?”",
+    "He summoned me before him, and asked me what part of Spain I came from, and what money and jewels I had."
+   ],
+   "mentions": [
+    "Don Antonio",
+    "Don Quixote",
+    "La Mancha",
+    "Merlin",
+    "Moor",
+    "Ricote",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Turk"
    ]
   },
   {
@@ -1845,6 +3703,115 @@
      "from": 116,
      "from_label": "Volume II, Chapter LXIV"
     }
+   ],
+   "words": 1745,
+   "passages": [
+    "Don Antonio then said that if the renegade did not prove successful, the expedient of the great Don Quixote’s expedition to Barbary should be adopted.",
+    "Don Antonio replied that he neither knew who he was nor whether the defiance was in joke or in earnest.",
+    "They raised Don Quixote up and uncovered his face, and found him pale and bathed with sweat."
+   ],
+   "mentions": [
+    "Ana Felix",
+    "Don Antonio",
+    "Don Gaiferos",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Melisendra",
+    "Rocinante",
+    "Sancho Panza"
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Volume II, Chapter LXV",
+   "people": [],
+   "words": 2154,
+   "passages": [
+    "You must know, señor, that I am called the bachelor Samson Carrasco.",
+    "“May God hear it and sin be deaf,” said Sancho; “I have always heard say that ‘a good hope is better than a bad holding.”",
+    "The day for Don Antonio’s departure came; and two days later that for Don Quixote’s and Sancho’s, for Don Quixote’s fall did not suffer him to take the road sooner."
+   ],
+   "mentions": [
+    "Ana Felix",
+    "Dapple",
+    "Don Antonio",
+    "Don Quixote",
+    "La Mancha",
+    "Mirrors",
+    "Ricote",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "White Moon"
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Volume II, Chapter LXVI",
+   "people": [],
+   "words": 2045,
+   "passages": [
+    "As he left Barcelona, Don Quixote turned gaze upon the spot where he had fallen.",
+    "“And yet, I had rather not have either him or the armour hung up,” said Don Quixote, “that it may not be said, ‘for good service a bad return.’”",
+    "“I do not recognise you, friend,” said Don Quixote, “nor do I know who you are, unless you tell me.”"
+   ],
+   "mentions": [
+    "Dapple",
+    "Don Quixote",
+    "Doña Rodriguez",
+    "La Mancha",
+    "Rocinante",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Thou",
+    "Tosilos",
+    "Troy",
+    "White Moon"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Volume II, Chapter LXVII",
+   "people": [],
+   "words": 1911,
+   "passages": [
+    "Some of them turned upon the disenchantment of Dulcinea, others upon the life he was about to lead in his enforced retirement.",
+    "“What are albogues?” asked Sancho, “for I never in my life heard tell of them or saw them.”",
+    "Alhelí and alfaquí are seen to be Arabic, as well by the al at the beginning as by the í they end with."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Apollo",
+    "Don Antonio",
+    "Don Diego",
+    "Don Quixote",
+    "Master Nicholas",
+    "Mirrors",
+    "Samson Carrasco",
+    "Sanchica",
+    "Sancho Panza",
+    "Thou",
+    "Tosilos"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Volume II, Chapter LXVIII",
+   "people": [],
+   "words": 1936,
+   "passages": [
+    "Each instant the noise increased and came nearer to the two terrified men, or at least to one, for as to the other, his courage is known to all.",
+    "When in my mind I muse, O Love, upon thy cruelty, To death I flee, In hope therein the end of all to find.",
+    "And now daylight came, and the sun smote Sancho on the eyes with his beams."
+   ],
+   "mentions": [
+    "Cide Hamete",
+    "Dapple",
+    "Don Quixote",
+    "Love",
+    "Rocinante",
+    "Sancho Panza"
    ]
   },
   {
@@ -1858,6 +3825,19 @@
      "from": 121,
      "from_label": "Volume II, Chapter LXIX"
     }
+   ],
+   "words": 1983,
+   "passages": [
+    "As the duke and duchess mounted the stage Don Quixote and Sancho rose and made them a profound obeisance, which they returned by bowing their heads slightly.",
+    "“Less politeness and less paint, señora duenna,” said Sancho; “by God your hands smell of vinegar-wash.”",
+    "The duke then gave orders that the court should be cleared, and that all should retire to their chambers, and that Don Quixote and Sancho should be conducted to their old quarters."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Don Quixote",
+    "Moor",
+    "Sancho Panza",
+    "Thou"
    ]
   },
   {
@@ -1871,6 +3851,28 @@
      "from": 111,
      "from_label": "Volume II, Chapter LIX"
     }
+   ],
+   "words": 2867,
+   "passages": [
+    "“Sleep, Sancho my friend,” said Don Quixote, “if the pinprodding and pinches thou hast received and the smacks administered to thee will let thee.”",
+    "“Love might very well have let it rest upon the sufferings of my ass, and I should have been obliged to him,” said Sancho.",
+    "“That I can well believe,” said Sancho; “for all that about lovers pining to death is absurd; they may talk of it, but as for doing it—Judas may believe that!”"
+   ],
+   "mentions": [
+    "Altisidora",
+    "Cide Hamete",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Judas",
+    "La Mancha",
+    "Love",
+    "Mirrors",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Don Quixote",
+    "Teresa Panza",
+    "Thou",
+    "Tom Cecial"
    ]
   },
   {
@@ -1884,6 +3886,24 @@
      "from": 29,
      "from_label": "Part I, Chapter XXIX"
     }
+   ],
+   "words": 2349,
+   "passages": [
+    "The vanquished and afflicted Don Quixote went along very downcast in one respect and very happy in another.",
+    "He then stripped himself from the waist upwards, and snatching up the rope he began to lay on and Don Quixote to count the lashes.",
+    "“As your worship will have it so, señor,” said Sancho, “so be it; but throw your cloak over my shoulders, for I’m sweating and I don’t want to take cold; it’s a risk that novice disciplinants run.”"
+   ],
+   "mentions": [
+    "Altisidora",
+    "Apollo",
+    "Dapple",
+    "Don Quixote",
+    "Helen",
+    "Rocinante",
+    "Sancho Panza",
+    "Thou",
+    "Troy",
+    "Æneas"
    ]
   },
   {
@@ -1904,6 +3924,43 @@
      "from": 124,
      "from_label": "Volume II, Chapter LXXII"
     }
+   ],
+   "words": 1874,
+   "passages": [
+    "“Very likely,” said Sancho; “we had better let him dismount, and by-and-by we can ask about it.”",
+    "“Tell me, Señor Don Álvaro,” said Don Quixote, “am I at all like that Don Quixote you talk of?”",
+    "“I don’t understand that about the lashes,” said Don Álvaro."
+   ],
+   "mentions": [
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "La Mancha",
+    "Merlin",
+    "Sancho Panza",
+    "Toledo"
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Volume II, Chapter LXXIII",
+   "people": [],
+   "words": 1878,
+   "passages": [
+    "Don Quixote heard this, and said he to Sancho, “Dost thou not mark, friend, what that boy said, ‘Thou shalt never see it again as long as thou livest’?”",
+    "The two boys who had been quarrelling came over to look at the hare, and Sancho asked one of them what their quarrel was about.",
+    "Don Quixote replied that he himself was to be called the shepherd Quixotize and the bachelor the shepherd Carrascon, and the curate the shepherd Curambro, and Sancho Panza the shepherd Pancino."
+   ],
+   "mentions": [
+    "Altisidora",
+    "Cide Hamete",
+    "Dapple",
+    "Don Quixote",
+    "Dulcinea del Toboso",
+    "Samson Carrasco",
+    "Sanchica",
+    "Sancho Panza",
+    "Teresa Panza",
+    "Thou"
    ]
   },
   {
@@ -1917,6 +3974,26 @@
      "from": 126,
      "from_label": "Volume II, Chapter LXXIV"
     }
+   ],
+   "words": 2687,
+   "passages": [
+    "Don Quixote heard this calmly; but not so his housekeeper, his niece, and his squire, who fell weeping bitterly, as if they had him lying dead before them.",
+    "“Very true,” said Samson, “and good Sancho Panza’s view of these cases is quite right.”",
+    "At last Don Quixote’s end came, after he had received all the sacraments, and had in full and forcible terms expressed his detestation of books of chivalry."
+   ],
+   "mentions": [
+    "Amadis",
+    "Cide Hamete",
+    "Cide Hamete Benengeli",
+    "Death",
+    "Don Quixote",
+    "Gaul",
+    "La Mancha",
+    "Master Nicholas",
+    "Rocinante",
+    "Samson Carrasco",
+    "Sancho Panza",
+    "Señor Don Quixote"
    ]
   }
  ]

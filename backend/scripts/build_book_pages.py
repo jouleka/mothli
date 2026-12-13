@@ -47,6 +47,7 @@ from app.play_cast import dialogue_cast, play_cast  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
 from app.ingest.segmentation.epub_segmenter import _ln, _load, _parse, _read  # noqa: E402
 from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
+from scripts.reading_sections import HEADINGS, by_heading, journal_cast, spoken_sections, story_only, with_passages  # noqa: E402
 from scripts.build_classics_catalog import NS, squash, year_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -98,6 +99,7 @@ LEFT_OUT: dict[int, str] = {
 # Reviewed against the text of these editions. An allusion in one novel may be a character
 # in another (for example King Arthur), so do not put these in the general name filter.
 CAST_EXCLUSIONS = {
+    5199: frozenset({"Ice"}),
     84: frozenset({"King Arthur", "Sir Isaac Newton", "Werter", "Arabian"}),
     25344: frozenset({"King James", "Sir Thomas Overbury", "Sir Kenelm Digby", "Doctor Forman",
                       "Quakers", "Puritan", "Puritans", "Thou", "Lord Mayor", "Isaac Johnson"}),
@@ -352,6 +354,7 @@ PRINTED_HEADINGS = {
 # The first line of the story after the illustrated contents, title or editorial pages.
 # Match the text instead of assuming that EPUB front matter has a fixed number of files.
 STORY_STARTS = {
+    78126: "PROLOGUE A Letter from the Splendour",  # past the dedication and papyrus contents
     14522: "I When Mr. Hiram B. Otis",              # The Canterville Ghost
     78057: "“Don Hartley!” The little blonde",      # The Vidiot (a single short story)
     78055: "Had Lynne Fenlay been less proud",      # The White Rain Came
@@ -418,6 +421,12 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         if len(starts) != 1:
             return {"pg": book["pg"], "problems": ["reviewed opening is missing or ambiguous"]}
         chapters = [{**c, "ordinal": n} for n, c in enumerate(chapters[starts[0]:], 1)]
+    # Exclude the separate publisher catalogue and the notes on the life of Aesop.
+    end = {78126: "PUBLICATIONS OF", 21: "FOOTNOTES"}.get(book["pg"])
+    if end:
+        if not chapters[-1]["text"].strip().startswith(end):
+            return {"pg": book["pg"], "problems": ["reviewed closing is missing"]}
+        chapters = chapters[:-1]
     kind, extra = book.pop("kind"), {}
     if kind in ("play", "ideas"):
         found = dialogue_cast(chapters) or (play_cast(chapters) if kind == "play" else None)
@@ -437,7 +446,9 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
     else:
         # Where the EPUB splits each heading in two, match the printed contents against
         # the body first. Otherwise cut at the book's own headings as usual.
-        if book["pg"] in PRINTED_HEADINGS:
+        if book["pg"] in HEADINGS:
+            sections = by_heading(book["pg"], epub)
+        elif book["pg"] in PRINTED_HEADINGS:
             sections = printed_chapters(epub, *PRINTED_HEADINGS[book["pg"]])
             if not sections:
                 return {"pg": book["pg"], "problems": ["printed chapter headings incomplete or out of order"]}
@@ -456,8 +467,11 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
             if by_files:
                 return {"pg": book["pg"], "problems": problems + by_files}
             sections, problems = chapters, []
-        single_story = book["pg"] == 78057 and len(sections) == 1
+        sections = story_only(book["pg"], sections)
+        single_story = book["pg"] in (78057, 60976) and len(sections) == 1
         cast = cast_by_chapter(sections, excluded=CAST_EXCLUSIONS.get(book["pg"], frozenset()))
+        if book["pg"] == 8419:
+            cast = journal_cast(cast)
         people = sum(len(section["people"]) for section in cast)
         if people < MIN_PEOPLE or (len(cast) < 2 and not single_story):
             print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
@@ -466,11 +480,14 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         if problems:
             return {"pg": book["pg"], "problems": problems}
         extra = {"_cut": "headings" if sections is not chapters else "files"}
-        if sections is not chapters and all(section["label"].startswith("Stave ") for section in sections):
+        if all(section.get("label", "").startswith("Stave ") for section in sections):
             extra["units"] = "stave"  # A Christmas Carol: "stave by stave"
         chapters = sections
-    return {**book, **extra, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])),
-            "chapters": len(chapters), "cover": write_cover(book["pg"], cover),
+    if kind in ("play", "ideas"):
+        chapters = spoken_sections(book["pg"], chapters, units)
+    cast = with_passages(chapters, cast)
+    return {**book, **extra, "title": display_title(book["title"]).replace(" : $b ", ": "), "short": display_title(short_title(book["title"])),
+            "chapters": len(cast), "cover": write_cover(book["pg"], cover),
             **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
 
 

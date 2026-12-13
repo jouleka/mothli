@@ -1,7 +1,7 @@
 {
  "slug": "dubliners",
  "rank": 82,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2814,
  "title": "Dubliners",
  "author": "James Joyce",
@@ -96,6 +96,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3093,
+   "passages": [
+    "Old Cotter was sitting at the fire, smoking, when I came downstairs to supper.",
+    "As I walked along in the sun I remembered old Cotter’s words and tried to remember what had happened afterwards in the dream.",
+    "In the little room downstairs we found Eliza seated in his arm-chair in state."
    ]
   },
   {
@@ -151,6 +157,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3249,
+   "passages": [
+    "Every evening after school we met in his back garden and arranged Indian battles.",
+    "We walked along the North Strand Road till we came to the Vitriol Works and then turned to the right along the Wharf Road.",
+    "He asked us whether we had read the poetry of Thomas Moore or the works of Sir Walter Scott and Lord Lytton."
    ]
   },
   {
@@ -171,6 +183,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2334,
+   "passages": [
+    "Or if Mangan’s sister came out on the doorstep to call her brother in to his tea we watched her from our shadow peer up and down the street.",
+    "The syllables of the word Araby were called to me through the silence in which my soul luxuriated and cast an Eastern enchantment over me.",
+    "He asked me where I was going and, when I had told him a second time he asked me did I know The Arab’s Farewell to his Steed ."
    ]
   },
   {
@@ -198,6 +216,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1820,
+   "passages": [
+    "What would they say of her in the Stores when they found out that she had run away with a fellow?",
+    "She always gave her entire wages—seven shillings—and Harry always sent up what he could but the trouble was to get any money from her father.",
+    "She felt her cheek pale and cold and, out of a maze of distress, she prayed to God to direct her, to show her what was her duty."
    ]
   },
   {
@@ -232,6 +256,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2233,
+   "passages": [
+    "The cars came scudding in towards Dublin, running evenly like pellets in the groove of the Naas Road.",
+    "Villona, with immense respect, began to discover to the mildly surprised Englishman the beauties of the English madrigal, deploring the loss of old instruments.",
+    "They took the train at Westland Row and in a few seconds, as it seemed to Jimmy, they were walking out of Kingstown Station."
    ]
   },
   {
@@ -259,6 +289,12 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3909,
+   "passages": [
+    "So we went for a walk round by the canal and she told me she was a slavey in a house in Baggot Street.",
+    "As he approached Hume Street corner he found the air heavily scented and his eyes made a swift anxious scrutiny of the young woman’s appearance.",
+    "At the corner of George’s Street he met two friends of his and stopped to converse with them."
    ]
   },
   {
@@ -314,6 +350,12 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2795,
+   "passages": [
+    "She had married her father’s foreman and opened a butcher’s shop near Spring Gardens.",
+    "He felt his heart leap warmly in his throat as he heard in his excited imagination old Mr Leonard calling out in his rasping voice: “Send Mr Doran here, please.”",
+    "While he was sitting with her on the side of the bed Mary came to the door and said that the missus wanted to see him in the parlour."
    ]
   },
   {
@@ -345,6 +387,12 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 4926,
+   "passages": [
+    "He was called Little Chandler because, though he was but slightly under the average stature, he gave one the idea of being a little man.",
+    "Ignatius Gallaher took off his hat and displayed a large closely cropped head.",
+    "“Very well, then,” said Ignatius Gallaher, “let us have another one as a deoc an doruis —that’s good vernacular for a small whisky, I believe.”"
    ]
   },
   {
@@ -414,6 +462,12 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4098,
+   "passages": [
+    "He went heavily upstairs until he came to the second landing, where a door bore a brass plate with the inscription Mr Alleyne .",
+    "He was so enraged that he wrote Bernard Bernard instead of Bernard Bodley and had to begin again on a clean sheet.",
+    "Farrington, who had definite notions of what was what, asked the boys would they have an Apollinaris too; but the boys told Tim to make theirs hot."
    ]
   },
   {
@@ -441,6 +495,12 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 2636,
+   "passages": [
+    "The matron had given her leave to go out as soon as the women’s tea was over and Maria looked forward to her evening out.",
+    "She went into Downes’s cake-shop but the shop was so full of people that it was a long time before she could get herself attended to.",
+    "Maria did not understand why Joe laughed so much over the answer he had made but she said that the manager must have been a very overbearing person to deal with."
    ]
   },
   {
@@ -500,6 +560,15 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3627,
+   "passages": [
+    "At midday he went to Dan Burke’s and took his lunch—a bottle of lager beer and a small trayful of arrowroot biscuits.",
+    "He went often to her little cottage outside Dublin; often they spent their evenings alone.",
+    "Miss Mary Sinico said that of late her mother had been in the habit of going out at night to buy spirits."
+   ],
+   "mentions": [
+    "James"
    ]
   },
   {
@@ -606,6 +675,12 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 5214,
+   "passages": [
+    "Mr Hynes took off his hat, shook it and then turned down the collar of his coat, displaying, as he did so, an ivy leaf in the lapel.",
+    "“Some of these hillsiders and fenians are a bit too clever if you ask me,” said Mr Henchy.",
+    "“Is that the way you chaps canvass,” said Mr Lyons, “and Crofton and I out in the cold and rain looking for votes?”"
    ]
   },
   {
@@ -717,6 +792,16 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 4514,
+   "passages": [
+    "He walked up and down constantly, stood by the hour at street corners arguing the point and made notes; but in the end it was Mrs Kearney who arranged everything.",
+    "Mrs Kearney was somewhat reassured, but she thought well to tell her husband part of her suspicions.",
+    "Mr Bell, the first item, stood ready with his music but the accompanist made no sign."
+   ],
+   "mentions": [
+    "Mr Meade",
+    "Pat"
    ]
   },
   {
@@ -835,6 +920,17 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 7535,
+   "passages": [
+    "He struck a match and, sheltering it in the shell of his hands, peered again into the mouth which Mr Kernan opened obediently.",
+    "He looked at Mr Cunningham and Mr Power at the same time with an air of challenge.",
+    "“But, of course,” said Mr Cunningham quietly and effectively, “our religion is the religion, the old, original faith.”"
+   ],
+   "mentions": [
+    "Mr Crofton",
+    "Mr Fanning",
+    "Mr Hendrick"
    ]
   },
   {
@@ -959,6 +1055,16 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 15622,
+   "passages": [
+    "But Miss Kate and Miss Julia had thought of that and had converted the bathroom upstairs into a ladies’ dressing-room.",
+    "“There was no row,” said Gabriel moodily, “only she wanted me to go for a trip to the west of Ireland and I said I wouldn’t.”",
+    "The hall-door was closed; and Aunt Kate, Aunt Julia and Mary Jane came down the hall, still laughing."
+   ],
+   "mentions": [
+    "Kathleen",
+    "Pat"
    ]
   }
  ]

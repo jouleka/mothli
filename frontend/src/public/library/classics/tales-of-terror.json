@@ -1,7 +1,7 @@
 {
  "slug": "tales-of-terror",
  "rank": 261,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76261,
  "title": "Tales of Terror",
  "author": "Dick Donovan",
@@ -101,6 +101,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 14590,
+   "passages": [
+    "We were at a public school together, and both went up to Oxford, though not together, for he was finishing his final year when I was a freshman.",
+    "That was, the old woman should be sent away, the house shut up, and that Mrs. Redcar should take apartments in an hotel, so that I might be in touch with her.",
+    "He had no sooner left the room than Annette entered to inquire if she could do anything for me."
    ]
   },
   {
@@ -153,6 +159,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3256,
+   "passages": [
+    "Almost immediately afterwards she quitted Paris with plenty of money, her husband, who was well off, having left her all his property.",
+    "The twain journeyed to Florida, from whence Phineas wrote to an intimate friend that he was strangely ill, and he believed the climate was affecting him.",
+    "Over Rome flew the news, and those who loved him, and looked to him to uphold the honour and dignity of his family, were horror-stricken."
+   ],
+   "mentions": [
+    "Annette",
+    "Jack Redcar"
    ]
   },
   {
@@ -180,6 +196,12 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 5425,
+   "passages": [
+    "It is about twenty years ago that I took up a practice in the old-fashioned and picturesque little town of Brinton-on-sea.",
+    "Nevertheless, I laughed at Tom’s fears, and ridiculed him, though when I left the squire’s grounds I turned the mare’s head towards the cliffs.",
+    "We had provided ourselves with lanterns, but Goodyear’s man and Peter knew nothing of the object of our journey."
    ]
   },
   {
@@ -253,6 +275,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 10264,
+   "passages": [
+    "No breath came out of the sultry heavens to waft her towards her haven in far-away England.",
+    "She turned and went towards the companion-way, and as she did so she saw Cornell talking to the captain, who had just come on deck.",
+    "The night waned, and as eight bells sounded Dick Fenton went on deck to smoke a cigar before turning in."
    ]
   },
   {
@@ -303,6 +331,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 8227,
+   "passages": [
+    "‘Has the “Ariadne” shipped all her hands, Jack?’ asked the one; ‘I see she has the Blue Peter flying.",
+    "During a calm the boats of the Guarda-costa came on us, overpowered the ship, and made all the crew, except myself and two others, prisoners.",
+    "But the ‘Ariadne,’ though reckoned the fastest vessel that ever left the Clyde when close hauled on a wind, was by no means so fleet when squared and going free."
+   ],
+   "mentions": [
+    "Jack Redcar"
    ]
   },
   {
@@ -318,6 +355,12 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5140,
+   "passages": [
+    "The Lady Marguerite, the baron’s only daughter, never looked more ravishing than on this occasion.",
+    "‘It is sweet, indeed,’ replied Marguerite, ‘but its sweetness must wither ere night closes around.",
+    "He looked at me in the closing hour of His existence, and that look has not yet passed away, for I am cursed above all on earth."
    ]
   },
   {
@@ -352,6 +395,15 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4780,
+   "passages": [
+    "It was generally said of my father—who was a son of the late Sir John Mark Stainsby—that he was somewhat of an oddity.",
+    "Need I dwell upon the joy I experienced when, after our long separation, I felt Herbert’s dear arms around me once more.",
+    "He looked splendid in his perfect health, and his magnificent physique was set off to every possible advantage by the superb coat of Russian sable that he wore."
+   ],
+   "mentions": [
+    "Jack Redcar"
    ]
   },
   {
@@ -419,6 +471,12 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 8557,
+   "passages": [
+    "Presently Willoughby said: ‘Yes, we might hold our own for a time—a short time, but it’s no use blinking the fact, we are weak in numbers.’",
+    "There was not a Sepoy or native civilian present but gasped for breath as he felt the rising indignation in his throat.",
+    "He raised his sword as the prearranged sign, word was then passed by one of his lieutenants to Scully, who stood ready."
    ]
   },
   {
@@ -432,6 +490,12 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4400,
+   "passages": [
+    "He had a connection all over Great Britain, and I knew that if anyone could find me the place I wanted he could.",
+    "My family had already breakfasted, but Phyllis came and sat with me, and recounted her previous night’s experiences.",
+    "Nevertheless, I began to think of carrying out his suggestion and visiting the Riviera."
    ]
   },
   {
@@ -461,6 +525,12 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 9951,
+   "passages": [
+    "Then for the first time Ruth began to think she had made a mistake, and had underrated her opponent.",
+    "Midnight came, and Morgan waited with trembling anxiety for the welcome step of Ruth.",
+    "They turned quickly at the sound, and beheld Ruth Tudor standing up, as if she had been intently listening to the story."
    ]
   },
   {
@@ -488,6 +558,15 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6368,
+   "passages": [
+    "When pretty little Mrs. Dirckman heard of the arrangements she said, with a laugh that did not conceal a certain nervousness, ‘I am sorry you are going to sleep in that wretched room.",
+    "All these things I saw as I have described them, and this I solemnly swear to be the truth as I hope for mercy at the Supreme Judgment.",
+    "‘My God! the ghost hasn’t lied,’ he said, and I noticed that his face paled."
+   ],
+   "mentions": [
+    "Morgan"
    ]
   },
   {
@@ -536,6 +615,12 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 6237,
+   "passages": [
+    "She was known as the Lady Hilda, and it was said that she and her sister were by no means always in accord.",
+    "She was ultimately traced to Cologne after some months’ absence, and she and the boy were brought back.",
+    "Night waned, morning dawned on the upland hills of the scenery, and with it came a renewal of Reginald’s disorder."
    ]
   },
   {
@@ -563,6 +648,12 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4641,
+   "passages": [
+    "This particular one became known as Robert Kuno, and he took up his quarters at the village inn.",
+    "Willibald placed himself near a pillar, and began to play his ‘Grandfather’s Dance.",
+    "The inhabitants of Neisse now began to fear lest the awful night wanderers might shortly enter their own houses."
    ]
   },
   {
@@ -625,6 +716,12 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 13101,
+   "passages": [
+    "It thus came about that for many months I was unable to leave my post in Rio, and as a consequence my health began to suffer.",
+    "No sleep came to me, and when the morning dawned I uttered a fervent ‘Thank God!",
+    "The floor was wet and soft, and Anita, in answer to my inquiries, said it was due to a natural spring of water which gave her a supply all the year round."
    ]
   },
   {
@@ -659,6 +756,15 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 12826,
+   "passages": [
+    "He turned suddenly and, putting out his hand to me, said: ‘Thank you, thank you, Mr. Gibling!",
+    "At that moment Captain Tredegar himself came on deck, with his sextant in his hand, in order to take the noonday sights for the reckoning.",
+    "‘When he turned up he had a friend with him, a Spaniard who spoke good English, and whom he introduced to me as Alonzo Gomez."
+   ],
+   "mentions": [
+    "Jack Redcar"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "jane-seton",
  "rank": 165,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 64836,
  "title": "Jane Seton; Or, The King's Advocate: A Scottish Historical Romance",
  "author": "James Grant",
@@ -159,6 +159,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3282,
+   "passages": [
+    "It was a day of loyalty and merriment such as never more may gladden Scotland's ancient capital.",
+    "\"How little can they imagine that I am so near them,\" said the Earl of Ashkirk (for the stranger was no other than he), as he dived among the crowd and disappeared.",
+    "Alison of Fastcastle was a beautiful blonde; she carried a falcon on her wrist, and from time to time pressed its smooth pinions against her dimpled cheek."
    ]
   },
   {
@@ -286,6 +292,23 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4188,
+   "passages": [
+    "\"Nay, for one who accompanies him for the queen,\" said Jane, growing pale, for she always turned pale where others grew red.",
+    "\"And who was this fair dame?\" asked Alison, with assumed curiosity, for she had heard the same story, in the same words, a hundred times before.",
+    "\"Naughty little varlet, methought 'twas when I smiled,\" said Alison Home, gaily, as she kissed her beautiful friend."
+   ],
+   "mentions": [
+    "Jane Seton",
+    "King James",
+    "Lord Angus",
+    "Master Sabrino",
+    "Queen Magdalene",
+    "Redhall",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir James Lawson"
    ]
   },
   {
@@ -327,6 +350,28 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3523,
+   "passages": [
+    "\"Thou liest, sirrah!\" said Vipont, striking him on the shoulder with his clenched hand.",
+    "\"Heaven keep you, Lady Ashkirk, and you, my dear Jane, and all fair ladies!\" said he, bowing, and kissing all their hands.",
+    "\"Say writhe, Sir Roland, for I warrant me they will never languish!\" said the tall countess, folding her hands, sitting very upright, and looking disdainfully."
+   ],
+   "mentions": [
+    "Alison Home",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "King David",
+    "King James",
+    "Lady Ashkirk",
+    "Lord Angus",
+    "Master Sabrino",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -340,6 +385,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1519,
+   "passages": [
+    "The well-grated windows, which looked to the Friar Wynd, were concealed by thick curtains, and gaudily-flowered tapestries, framed in richly-carved oak, covered most part of the walls.",
+    "In his better moments he felt only grief, when his more generous impulses would prompt him to resign Jane Seton in peace to her more favoured lover.",
+    "Thus said, or rather thought, Redhall; and, suddenly pausing, he snatched up a long metal whistle, that lay always at hand, and blew a shrill call."
+   ],
+   "mentions": [
+    "James",
+    "Jane Seton",
+    "King James",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland"
    ]
   },
   {
@@ -362,6 +421,16 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1689,
+   "passages": [
+    "\"Dost suspect any ill-woman of being the cause thereof, Sir Adam?\" asked the brodder, whose eyes began to twinkle in anticipation of a pricking fee, while his square mouth expanded into a grin.",
+    "\"When service was to be performed,\" said Nichol, parenthetically, closing one of his yellow eyes with another hideous leer.",
+    "\"What is it now?\" asked Redhall, taking the purse from his girdle."
+   ],
+   "mentions": [
+    "Jane Seton",
+    "Redhall"
    ]
   },
   {
@@ -389,6 +458,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3117,
+   "passages": [
+    "As Roland left the archway, three dark figures, which he had not observed, shrunk close together; and when he issued forth, followed him with stealthy steps.",
+    "\"By St. John, my good friend,\" said he, adjusting his mantle and ruff, \"thou comest at a critical time; a moment later had seen my corslet riddled.\"",
+    "\"Who but Redhall, whom I would have sworn I heard one of those rogues cursing for sending them on such a devil's errand.\""
+   ],
+   "mentions": [
+    "Earl",
+    "James",
+    "King James",
+    "Lord Angus",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -402,6 +488,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2171,
+   "passages": [
+    "The advocate began to fear that Vipont had proved victorious, and either killed or captured his assailants.",
+    "\"All: Nichol, Dobbie, and Sanders Screw—safe and sound, like the three kings of Cologne in the Black Friary up bye there.\"",
+    "Then Redhall ground his teeth, and turned furiously away, for then he knew the happy lovers had met, and were together."
+   ],
+   "mentions": [
+    "Earl",
+    "James",
+    "Jane Seton",
+    "Lady Jane",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Roland"
    ]
   },
   {
@@ -473,6 +575,29 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3407,
+   "passages": [
+    "\"Holy mass!\" said Forrester, looking down the long staircase, \"here cometh Vipont, and his new valet with the outrageous sword!\"",
+    "\"St. Mary! use it warily,\" said Roland, laughing; \"thou wilt punch a hole in the roof else.\"",
+    "\"My dear Madame de Montreuil,\" said Roland, in a low voice; \"express for me to her majesty the thousand thanks I owe you and her for the favour shown to my friends.\""
+   ],
+   "mentions": [
+    "Alison Home",
+    "Cardinal Beaton",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "King Arthur",
+    "King James",
+    "Lady Jane",
+    "Lord Angus",
+    "Marion Logan",
+    "Queen Magdalene",
+    "Scots",
+    "Sir Roland",
+    "Sir Thomas",
+    "Sybil Douglas"
    ]
   },
   {
@@ -502,6 +627,64 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3103,
+   "passages": [
+    "\"May I present to your majesty,\" said Roland, \"the Lady Jane Seton, the only daughter of brave Earl John of Ashkirk——\"",
+    "As Vipont led away Lady Jane, Redhall turned to conceal his sudden emotion.",
+    "\"Ah,\" said Redhall, with a smile, \"Birrel soon found such proofs against him, that he is sent to the justiciary court.\""
+   ],
+   "mentions": [
+    "Albany",
+    "Alison Home",
+    "Earl",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "King Francis",
+    "King James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Marion Logan",
+    "Master Sabrino",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Redhall",
+    "Scots",
+    "Sir Roland",
+    "Sybil Douglas"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3270,
+   "passages": [
+    "Abbot Robert had given a supper to Henrico Godscallo, the ambassador who came to offer as a bride Mary of Austria or Mary of Portugal to King James.",
+    "\"My God!\" thought Jane, as her heart sank within her; \"he has overheard us, and learned our terrible secret!\"",
+    "\"Oh, a duty, dearest—an indispensable duty to perform,\" said Roland, remembering his brief challenge to Kincavil."
+   ],
+   "mentions": [
+    "Alison Home",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "King David",
+    "King Francis",
+    "King James",
+    "Lady Jane",
+    "Limoges",
+    "Lord Arran",
+    "Marion Logan",
+    "Master Sabrino",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir David Lindesay",
+    "Sir Robert Barton",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -529,6 +712,25 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1884,
+   "passages": [
+    "Had maid the birdis to begyn their houris, Amang the tender odouris red and quhyt, Quhais harmony to heir it was delyt.",
+    "\"How many pots hast thou of that rubbish Lady Ashkirk sent me?—the salve, I mean,\" asked Roland, with his moustaches whitened over by ale froth.",
+    "\"God be with you, Sir Roland; you have not kept me waiting long,\" said Kincavil, bowing with cold politeness."
+   ],
+   "mentions": [
+    "Albany",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Lady Ashkirk",
+    "Lord Ashkirk",
+    "Redhall",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir John",
+    "Sir Roland"
    ]
   },
   {
@@ -556,6 +758,26 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2807,
+   "passages": [
+    "The whole family and household were about to set forth for St. Giles's, and Ronald met the procession in the archway.",
+    "\"And what of this dainty dame,\" said the Countess, as they proceeded up the street; \"hast heard how her health is this morning?\"",
+    "\"Poor little queen!\" said Jane, with moistened eyes, \"if all be as thou sayest, her days are indeed numbered.\""
+   ],
+   "mentions": [
+    "Alison Home",
+    "James",
+    "King James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Lord Abbot",
+    "Lord Arran",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Sir John Forrester",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -583,6 +805,24 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3732,
+   "passages": [
+    "\"Gudesake! she bringeth her black devil into the very kirk wi' her!\" said Deacon Plane, under his thick beard, to his better half.",
+    "\"Nichol,\" said he, \"thou seest that valet in the livery of Sir Roland Vipont?\"",
+    "By my soul, Nichol Birrel,\" said he, closing his tablets, \"thou art an invaluable fellow."
+   ],
+   "mentions": [
+    "Earl",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Master Sabrino",
+    "Nichol Birrel",
+    "Redhall",
+    "Sir Roland"
    ]
   },
   {
@@ -631,6 +871,34 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 2242,
+   "passages": [
+    "\"God be with your eminence!\" said Redhall, half kneeling, as he saluted the cardinal.",
+    "\"All this I know well,\" said Redhall, endeavouring to repress his impatience at this retrospective reverie.",
+    "\"Your eminence is strangely cool in this matter,\" said Redhall, grinding his teeth; \"but you know not all that common rumour sayeth.\""
+   ],
+   "mentions": [
+    "Albany",
+    "Cardinal Beaton",
+    "Countess Dowager",
+    "Douglasdale",
+    "Earl",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Lady Jane",
+    "Limoges",
+    "Lord Angus",
+    "Lord Arran",
+    "Lord Ashkirk",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Robert Barton",
+    "Sir Roland",
+    "Sir Thomas"
    ]
   },
   {
@@ -674,6 +942,30 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2584,
+   "passages": [
+    "The sun was in the west, and threw the long shadow of the Netherbow so far down the vista of the Canongate that it almost reached to the Girth-cross of the Holyrood.",
+    "\"It would be very unpleasant,\" said Jane, shrugging her shoulders; \"and within a month of our marriage, too.\"",
+    "\"Say a prayer for me at St. Katherine's to-night, my dear Jane,\" said Roland, as he buckled on his rapier."
+   ],
+   "mentions": [
+    "Albany",
+    "Alison Home",
+    "Dobbie",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Marion Logan",
+    "Mary",
+    "Queen Margaret",
+    "Sir David",
+    "Sir John",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -708,6 +1000,35 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 2893,
+   "passages": [
+    "\"What the devil shall I do, if Lintstock has failed?\" thought Roland, as he entered his domicile.",
+    "\"Far from it,\" said Leslie; \"but the apothegar, from whom I was purchasing some perfumes for little Sybil Douglas, averred to me that he is in a perilous bad way.\"",
+    "\"He sits on his horse like a true cavalier,\" said Vipont, withdrawing a pace, as he observed the cardinal scrutinizing his windows."
+   ],
+   "mentions": [
+    "Douglasdale",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "Kincavil",
+    "King James",
+    "Lady Ashkirk",
+    "Lintstock",
+    "Lord Arran",
+    "Lord Ashkirk",
+    "Lord Lindesay",
+    "Marion Logan",
+    "Redhall",
+    "Rothes",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir David",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -723,6 +1044,28 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2698,
+   "passages": [
+    "\"Oh, Archibald, let us hasten,\" said Lady Jane; \"the nuns are already saying the compline at St. Mary's yonder; see how the chapel is lighted up!\"",
+    "\"I see steel bonnets and Jedwood staves,\" said the earl.",
+    "\"To thee?\" said Ashkirk, with a scornful laugh."
+   ],
+   "mentions": [
+    "Dobbie",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "Josina Henrison",
+    "King James",
+    "Lady Jane",
+    "Mary",
+    "Nichol Birrel",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland",
+    "Sir Thomas",
+    "Sybil Douglas"
    ]
   },
   {
@@ -806,6 +1149,34 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3175,
+   "passages": [
+    "It was thy proud rebellion brought thee here, Else thou hadst from calamity been free.",
+    "\"Sir John Forrester and the lieutenant of the king's guard, could not be found: besides, madam, they are the assured friends of the master of the ordnance, who——\"",
+    "\"Sir, I thank you,\" said the countess, but Janet could only weep, and she did so with great vociferation."
+   ],
+   "mentions": [
+    "Albany",
+    "Alison Home",
+    "Douglasdale",
+    "Earl",
+    "Gilzean Seton",
+    "Henry",
+    "James",
+    "King Arthur",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Arran",
+    "Marion Logan",
+    "Mary",
+    "Master Sabrino",
+    "Redhall",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Robert Barton",
+    "Sybil Douglas"
    ]
   },
   {
@@ -819,6 +1190,24 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2412,
+   "passages": [
+    "Thy policie and justice may be seen, Were devotioun, wysedom, and honestie, With credence tint, they micht be found in thee.",
+    "An infernal joy had now kindled a new glow within it; and there was a wild gleam in his eyes, and a feverish flush on his cheek, as Roland Vipont approached him.",
+    "\"Be easy,\" said Roland, smiling, as he carefully sheathed his sword; \"dost think the devil dies so readily?\""
+   ],
+   "mentions": [
+    "Douglasdale",
+    "James",
+    "Jane Seton",
+    "Lady Jane",
+    "Lintstock",
+    "Queen Magdalene",
+    "Redhall",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir Roland"
    ]
   },
   {
@@ -867,6 +1256,30 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3254,
+   "passages": [
+    "\"Welcome to the tower of Inchkeith, ladies,\" said he, turning round, and raising his bonnet at the barbican gate.",
+    "Though a dour carle, I know Sir Adam Otterburn to be an upright man, an abhorrer of sorcery; and there is in this Seton family much that smelleth sorely of it.",
+    "\"Cast off! cast off!\" cried another; \"I hae heard o' sic imps that abide at Cape Non, and eat of ship-broken mariners.\""
+   ],
+   "mentions": [
+    "Albany",
+    "Earl",
+    "James",
+    "Janet",
+    "King David",
+    "King James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Mary",
+    "Master Sabrino",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir James Hamilton",
+    "Sir Robert Barton",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -880,6 +1293,32 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3666,
+   "passages": [
+    "\"Well, most worthy deacon and doctor,\" said James, springing eagerly towards him; \"what thinkest thou of the queen?\"",
+    "\"The peace of the Lord be with thee and with thy spirit!\" said the cardinal, seating himself, and looking kindly at the king, whose grief and distress were marked in every feature of his fine face.",
+    "\"And what manner of charm, deacon?\" asked the cardinal, affecting not to hear the king; for he did not scoff at sorcery, though he did at Paracelsus."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Cardinal Beaton",
+    "Douglasdale",
+    "James",
+    "Kincavil",
+    "King James",
+    "Lady Jane",
+    "Lord Arran",
+    "Lord Lindesay",
+    "Mary",
+    "Queen Magdalene",
+    "Redhall",
+    "Restalrig",
+    "Sir Adam Otterburn",
+    "Sir David",
+    "Sir David Falconer",
+    "Sir Robert Barton",
+    "Sir Roland"
    ]
   },
   {
@@ -902,6 +1341,21 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2090,
+   "passages": [
+    "The town house of Sir Adam Otterburn, the Redhall Lodging, as it was named and as we have before stated, stood upon the south side of the Canongate, and near to the eastern end thereof.",
+    "\"But the collar of Carle Sanders is only a stout cord,\" said the advocate, with a sardonic grin.",
+    "\"Thou knowest the lands of my kinsman, Fleming of the Cairntable, whose bounds they are approaching?\""
+   ],
+   "mentions": [
+    "Dobbie",
+    "Douglasdale",
+    "Earl",
+    "Nichol Birrel",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland"
    ]
   },
   {
@@ -915,6 +1369,25 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3257,
+   "passages": [
+    "The window at which Jane sat faced the south, but the line of venerable chesnut-trees obstructed the view of the Craigs and of St. Leonard's Hill.",
+    "\"Because, Sir Adam—and I call Heaven to be my witness,—I knew not that your words meant more than the mere gallantry of a well-bred man when conversing with a pretty woman.\"",
+    "Jane heard only one part of this rude sneer—that which informed her Roland was gone to Douglasdale."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Dobbie",
+    "Douglasdale",
+    "Jane Seton",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Arran",
+    "Master Mossman",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland"
    ]
   },
   {
@@ -942,6 +1415,42 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2900,
+   "passages": [
+    "\"Good!\" said he; \"this wall is not like the rock of Stirling; but there I stole the cord of the flagstaff.\"",
+    "\"Devil take me, if I ken what to make o' you,\" said Tam, with a face half comical and half angry; \"for, by my faith, you are a queer chield!\"",
+    "\"Look again, friend Trotter,\" said he, removing the first cover, \"thou hast dropped the knife, I think?\""
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Dobbie",
+    "Earl",
+    "James",
+    "Kinleith",
+    "Lord Ashkirk",
+    "Redhall",
+    "Scots"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1487,
+   "passages": [
+    "The sun of a morning in June shone brightly upon Douglasdale, as a valley of the middle ward of Lanarkshire is named—the country of the puissant Douglases.",
+    "\"We are going to the Barmkyn Cairntable,\" said Roland, looking keenly at him under his helmet.",
+    "\"Dost think so?\" said Roland, looking after him as he galloped over an adjacent brae, and disappeared; \"dost thou think he will play us false after our kindness?\""
+   ],
+   "mentions": [
+    "Douglasdale",
+    "Earl",
+    "Lintstock",
+    "Mary",
+    "Nichol Birrel",
+    "Redhall",
+    "Sir Roland"
    ]
   },
   {
@@ -969,6 +1478,41 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4614,
+   "passages": [
+    "\"Dost think we will burn thy house after it hath lodged us, poor devil!\" said Leslie, with a lofty and patronizing air.",
+    "\"Art thou quite prepared for that?\" asked Leslie.",
+    "Notwithstanding his wound, the gallant Leslie insisted on accompanying him, and, armed with a Jethart staff, Lintstock left the cannoniers to follow his master."
+   ],
+   "mentions": [
+    "James",
+    "Lintstock",
+    "Lord Angus",
+    "Mary",
+    "Nichol Birrel",
+    "Redhall",
+    "Sir John",
+    "Sir Roland"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 2337,
+   "passages": [
+    "\"Now, blessed be Heaven and our own stout hands, we have made our quarters good here at last!\" said Leslie, at that moment approaching Vipont.",
+    "\"I verily believe, peasant, thou liest; for the Laird of Balquhan avers that he saw thee on the walls in armour.\"",
+    "Sleep was fast overpowering the drowsy veteran; but before yielding to it, he gave one last glance at the witch-brodder, and, starting, grasped the shaft of his Jethart axe."
+   ],
+   "mentions": [
+    "Cairntable",
+    "Douglasdale",
+    "Lintstock",
+    "Mary",
+    "Nichol Birrel",
+    "Sir Roland"
    ]
   },
   {
@@ -982,6 +1526,47 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1669,
+   "passages": [
+    "\"Oho!\" said Roland, changing colour and setting down the cup; \"do you say so?\"",
+    "\"This is false,\" said Leslie; \"for I saw thee dipping thy moustaches, yea, and thy whole beard, in the demi-john last night.\"",
+    "\"How frightful this villain is!\" said Leslie."
+   ],
+   "mentions": [
+    "Cairntable",
+    "Earl",
+    "Jane Seton",
+    "Jeanie",
+    "Lintstock",
+    "Redhall",
+    "Sir Roland"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2933,
+   "passages": [
+    "One of these descended from the door of his apartment to another which gave entrance to Jane Seton's, opening just behind the arras of her bed.",
+    "\"Oh, deem me not so vile!\" said Redhall, clasping his hands, and looking upon her with the most sad and solemn earnestness.",
+    "Lady Seton laughed; and a gloomy expression gathered in the dark solemn eyes of Redhall."
+   ],
+   "mentions": [
+    "Douglasdale",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "Lady Jane",
+    "Mary",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland",
+    "Sir Thomas",
+    "Thomas",
+    "Trotter"
    ]
   },
   {
@@ -995,6 +1580,34 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2863,
+   "passages": [
+    "He was singularly facetious with Tam Trotter when the latter, as usual, left him for the last time about six o'clock, and secured all the doors.",
+    "Hah!\" he exclaimed, half savagely, but with a shudder, as he held up his hand, \"this is the blood of Redhall!",
+    "\"A sorceress!\" muttered the soldiers; and Jane felt their hands withdrawn as they shrunk back; and at that moment a deadly faintness came over her....."
+   ],
+   "mentions": [
+    "Dobbie",
+    "Douglasdale",
+    "Earl",
+    "James",
+    "Jane Seton",
+    "Jeanie",
+    "Lord Angus",
+    "Lord Arran",
+    "Lord Ashkirk",
+    "Mary",
+    "Redhall",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland",
+    "Sybil Douglas",
+    "Tam",
+    "Thomas",
+    "Trotter"
    ]
   },
   {
@@ -1036,6 +1649,36 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3196,
+   "passages": [
+    "\"Thou seest, friend, that I find this new office of king's advocate no sinecure,\" said Redhall, with a fierce smile.",
+    "\"My dear Lady Jane,\" said the courtly knight, taking both her hands in his, the moment they were left alone; \"from what has all this frightful affair arisen?\"",
+    "He dispatched a messenger to the palace for a horse and a pillion, and to beg the favour of a riding-cloak from the Lady Barncleugh; both of which were brought in a few minutes."
+   ],
+   "mentions": [
+    "Albany",
+    "Anthony",
+    "Barncleugh",
+    "Dobbie",
+    "Englishmen",
+    "James",
+    "Jane Seton",
+    "King David",
+    "King James",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Arran",
+    "Mary",
+    "Redhall",
+    "Scots",
+    "Sir James",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland",
+    "Sir Thomas",
+    "Thomas",
+    "Trotter"
    ]
   },
   {
@@ -1049,6 +1692,22 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3161,
+   "passages": [
+    "It was said by some to be red, by others to be black; some declared that its mouth was like that of a hound, others like that of the great cannon, Meg of Threive, or, as it is erroneously named, Mons Meg.",
+    "\"Mother of Mercy!\" he exclaimed, as he held his bonnet on his head, struck his spear in the earth, and turned to face the storm.",
+    "\"My God!— the wolf! \" cried the earl, as a sudden gleam of lightning revealed to him the monster which so long had been the terror of Fife and Kinross."
+   ],
+   "mentions": [
+    "Henry",
+    "James",
+    "King James",
+    "Lord Ashkirk",
+    "Queen Magdalene",
+    "Redhall",
+    "Scots",
+    "Sir David"
    ]
   },
   {
@@ -1062,6 +1721,24 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3923,
+   "passages": [
+    "\"A gaberlunzie—a beggar!\" said Ashkirk, bitterly.",
+    "Before seating himself on the stone which was to be his chair, he signed the cross upon his breast and said: \" Benedicite. \"",
+    "\"Ashkirk!\" said King James, less astonished that he was recognised than at this rencontre and discovery."
+   ],
+   "mentions": [
+    "Earl",
+    "Englishmen",
+    "Henry",
+    "James",
+    "King James",
+    "Lord Angus",
+    "Lord Arran",
+    "Mary",
+    "Queen Magdalene",
+    "Sybil Douglas"
    ]
   },
   {
@@ -1082,6 +1759,29 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1818,
+   "passages": [
+    "The sorrow and alarm of James were great; and remorsefully he now remembered the warnings of Francis I., contrary to whose most urgent advice he had espoused her, instead of the blooming Mary of Lorraine.",
+    "He had cast off Jane Seton; for so he strove to think, and so, unto himself, he said a thousand times; he had rent her from his heart, and abandoned her to the terrors in store for her.",
+    "In the days of James V. it began to be much spoken of, and rapidly became a source of terror."
+   ],
+   "mentions": [
+    "Albany",
+    "Cairntable",
+    "Cardinal Beaton",
+    "Darnagaber",
+    "James",
+    "Jane Seton",
+    "King David",
+    "King James",
+    "Lady Jane",
+    "Mary",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland"
    ]
   },
   {
@@ -1137,6 +1837,34 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4802,
+   "passages": [
+    "Near this, in a large arm-chair, hidden from the view of all save the lords, sat Redhall, buried in thought.",
+    "\"My lords,\" said he, with a voice that, from being soft and flute-like, had now become hoarse and hollow, though it sounded like a serpent's hiss to Jane.",
+    "\"The pine was consecrated, by the heathens of old, to Pluto, King of Demons,\" said Lord Auldhame."
+   ],
+   "mentions": [
+    "Dobbie",
+    "Earl",
+    "Henry",
+    "Jane Seton",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Arran",
+    "Lord Provost",
+    "Mary",
+    "Master Birrel",
+    "Master Mossman",
+    "Queen Magdalene",
+    "Redhall",
+    "Restalrig",
+    "Sanders Screw",
+    "Sir Adam Otterburn",
+    "Sir Andrew Preston",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland"
    ]
   },
   {
@@ -1157,6 +1885,23 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1998,
+   "passages": [
+    "The aspect of this engine, with all its accompanying blocks, pulleys, chains, and handspikes in the sockets of the windlass, froze Father St. Bernard with horror.",
+    "\"The mark of hell—the signet of Satan is always thus,\" said the Lord Kinloss; \"for it is lost to all sensation, and deadened to the touch of every instrument—it is bloodless.\"",
+    "At these words Redhall bent his head towards the floor, for he felt that he had the face of a Nero, the eyes of a fiend, and he gave another of his horrible smiles."
+   ],
+   "mentions": [
+    "Dobbie",
+    "Douglasdale",
+    "Jane Seton",
+    "Lady Jane",
+    "Nichol Birrel",
+    "Redhall",
+    "Sanders Screw",
+    "Silvermills",
+    "Sir Roland"
    ]
   },
   {
@@ -1191,6 +1936,25 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 1503,
+   "passages": [
+    "As she turned away, Redhall ventured to gaze upon her, which he had not yet dared to do; for he felt that he trembled whenever her glance fell on him.",
+    "\"Nay—no John Dargavel, but a reputable officer of court,\" said the president, who felt some compassion for the agony expressed in the young man's face.",
+    "\"Oh, the fule!\" said the host of the Cross and Gillstoup , who was among the crowd."
+   ],
+   "mentions": [
+    "Douglasdale",
+    "James",
+    "Jane Seton",
+    "Lady Jane",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Andrew Preston",
+    "Sir James",
+    "Sir James Riddel",
+    "Sir John",
+    "Sir Roland"
    ]
   },
   {
@@ -1211,6 +1975,48 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3965,
+   "passages": [
+    "Though as accomplished a knight as ever rode to battle, the earl was somewhat of a seaman, for his father's castle in Forfarshire looked down on Lunan Bay.",
+    "Again the terror of the water-kelpie came vividly upon him; for, in that time, all Scotsmen feared that evil denizen of their native seas and lakes.",
+    "In these fourteen days, much of the original savageism of the African's aspect and disposition had returned."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Earl",
+    "James",
+    "King James",
+    "Lady Jane",
+    "Lord Ashkirk",
+    "Mary",
+    "Master Sabrino",
+    "Sir James",
+    "Sir James Hamilton",
+    "Sybil Douglas"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 2158,
+   "passages": [
+    "The night came on calm, still, and solemn, and the stars were reflected on the broad blue bosom of the Forth.",
+    "\"Courage!\" said he, grasping it again; \"I am only twenty feet from thee, my dear Sybil.\"",
+    "It was somewhat like a cabinet, and had a figure of the Madonna, bearing in her arms the little infant Jesus."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Henry",
+    "James",
+    "Lord Angus",
+    "Master Sabrino",
+    "Scots",
+    "Sir James",
+    "Sir James Hamilton",
+    "Sir Robert Barton",
+    "Sybil Douglas"
    ]
   },
   {
@@ -1224,6 +2030,28 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2522,
+   "passages": [
+    "The moment their orisons were over, Sybil went to the opposite window, and, withdrawing the curtains, gazed steadfastly towards the eastern end of the little valley.",
+    "\"Then, oh, Archibald, how came you here?\" she exclaimed, throwing her arms around him.",
+    "\"A coward never came of the line of Kilspindie, and a coward had never slept in your father's bosom, Lord Archibald,\" replied the tall matron, proudly, and with asperity, as her eyes filled with tears."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Douglasdale",
+    "James",
+    "Josina Henrison",
+    "King James",
+    "Lady Ashkirk",
+    "Lord Archibald",
+    "Marion Logan",
+    "Master Sabrino",
+    "Redhall",
+    "Restalrig",
+    "Sir Robert Barton",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   },
   {
@@ -1237,6 +2065,23 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2221,
+   "passages": [
+    "Last night I heard the deid bell sound, When all were fast asleep; And aye it rung, and aye it sung, Till all my flesh did creep.",
+    "Pardon me, my young lady of Kilspindie,\" said the old governor, courteously raising his blue velvet bonnet to Sybil; \"pardon me, but this rash gallant must pay the penalty of coming uninvited here.",
+    "Thinking only of Sybil, he pushed off the boat, forgetting altogether the poor black page, whose tongue was unable to cry either for pity or succour; and thus Sabrino was left behind again."
+   ],
+   "mentions": [
+    "Barncleugh",
+    "Earl",
+    "James",
+    "Lady Ashkirk",
+    "Lord Arran",
+    "Master Sabrino",
+    "Sir James",
+    "Sir James Hamilton",
+    "Sybil Douglas"
    ]
   },
   {
@@ -1285,6 +2130,42 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2956,
+   "passages": [
+    "This keep was of great height and strength, and overhung the cliff, which now looks down on the gardens of Princes-street, two hundred feet below.",
+    "Amid this chaos came forth the figure of Roland—Roland, who was ever uppermost in her thoughts.",
+    "\"Oh, that Father St. Bernard was here!\" thought Jane; \"how terrible this cold physician is!\""
+   ],
+   "mentions": [
+    "James",
+    "Jane Seton",
+    "King David",
+    "Lady Jane",
+    "Lord Ashkirk",
+    "Mary",
+    "Sanders Screw",
+    "Silvermills",
+    "Sir David",
+    "Sir Roland"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 1758,
+   "passages": [
+    "\"Good Father St. Bernard!\" she exclaimed, \"can this be the work of Heaven or of the fiend?\"",
+    "With a simultaneous howl they rushed upon her; but lo! the mighty hand of Heaven was there!",
+    "\"Alas! good Father St. Bernard,\" said the gentle being, terrified by the old man's energy, \"ought we not rather to pray for him?\""
+   ],
+   "mentions": [
+    "Alison Home",
+    "Lady Jane",
+    "Marion Logan",
+    "Redhall",
+    "Sir Roland"
    ]
   },
   {
@@ -1298,6 +2179,28 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 1447,
+   "passages": [
+    "James Stuart—James Stuart! the Douglases have said truly, thou art ungrateful; and more truly and more wisely hath the good old countess said unto me a hundred times, 'Put not your trust in princes.",
+    "\"Twenty merks and fifteen mak five-and-thirty merks,\" said Birrel, counting on his huge misshapen fingers.",
+    "\"But come,\" said Birrel, \"there is St. Cuthburt's bell striking ten, and we have muckle to do wi' this dame ere morning peeps.\""
+   ],
+   "mentions": [
+    "Dobbie",
+    "Douglasdale",
+    "James",
+    "Jane Seton",
+    "Jeanie",
+    "Lady Jane",
+    "Nichol Birrel",
+    "Redhall",
+    "Sanders Screw",
+    "Scots",
+    "Sir Adam Otterburn",
+    "Sir James",
+    "Sir James Riddel",
+    "Sir Roland"
    ]
   },
   {
@@ -1339,6 +2242,76 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 3709,
+   "passages": [
+    "\"His eminence desires me to say, that Father St. Bernard is welcome at all times,\" said he.",
+    "\"I heard that he had broken forth from your eminence's archiepiscopal castle of St. Andrew's some months ago.\"",
+    "He was carried to Kinghorn, and there, as I have said, he died."
+   ],
+   "mentions": [
+    "Earl",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "King David",
+    "King James",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Lindesay",
+    "Mary",
+    "Queen Magdalene",
+    "Redhall",
+    "Rothes",
+    "Sir James",
+    "Sir John"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 2632,
+   "passages": [
+    "He carried a large Flemish jar, which, strange to say, was brimful of pure cold water .",
+    "\"Did I not tell ye quhat ye micht expect gif ye dared to sleep,\" said Birrel, savagely.",
+    "\"What would ye think, now, if I spilled it all on the flagstones?\" said Birrel, with a grin, as he withheld the jar."
+   ],
+   "mentions": [
+    "Cairntable",
+    "Dobbie",
+    "Douglasdale",
+    "James",
+    "Jane Seton",
+    "Nichol Birrel",
+    "Redhall",
+    "Sanders Screw",
+    "Sir Roland"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 1676,
+   "passages": [
+    "\"Jane! from Jane—from my dear Jane?\" he exclaimed, huskily, and pressed her signature to his lips.",
+    "To have destroyed her while this Vipont believed in her innocence would have left that vengeance but half sated.",
+    "Now mark me, Nichol Birrel, and mark me well, this pardon must be brought to me, and to me alone."
+   ],
+   "mentions": [
+    "Dobbie",
+    "Douglasdale",
+    "James",
+    "Jane Seton",
+    "Nichol Birrel",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir James",
+    "Sir James Riddel",
+    "Sir Roland",
+    "Tam",
+    "Trotter"
    ]
   },
   {
@@ -1366,6 +2339,31 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 3011,
+   "passages": [
+    "\"Thy hand, my brave Leslie, for thou art an honour to thy name,\" replied Sir John Forrester, with admiration.",
+    "\"By my soul! 'tis Lady Ashkirk's ill-omened page!\" said the captain, bursting into a fit of laughter.",
+    "\"Under the table, Sabrino—hide, hide,\" said Leslie; \"I would not for my helmet full of gold pieces, thou wert seen with us—quick!\""
+   ],
+   "mentions": [
+    "Alison Home",
+    "James",
+    "Lady Ashkirk",
+    "Lady Jane",
+    "Lintstock",
+    "Marion Logan",
+    "Master Sabrino",
+    "Redhall",
+    "Silvermills",
+    "Sir James",
+    "Sir James Hamilton",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Robert Barton",
+    "Sir Roland",
+    "Sybil Douglas",
+    "de Montreuil"
    ]
   },
   {
@@ -1379,6 +2377,24 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2477,
+   "passages": [
+    "The boat of the Inch was left behind; for unwilling to run the risk of being carried out to sea, its crew gave up the pursuit in despair.",
+    "Then, but only when he thought of Sybil and what she was suffering from cold and terror, did his brave heart sink with apprehension.",
+    "\"God protect thee, Sybil!\" he repeated, as he pressed his trembling lips to her brow; \"God protect thee, for all my poor strength has failed me now.\""
+   ],
+   "mentions": [
+    "Archibald",
+    "Barncleugh",
+    "Earl",
+    "Englishmen",
+    "James",
+    "King James",
+    "Lord Ashkirk",
+    "Mary",
+    "Sir Archibald Douglas",
+    "Sybil Douglas"
    ]
   },
   {
@@ -1406,6 +2422,21 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 1678,
+   "passages": [
+    "At the foot of the beautiful Lomond hills, lie the town and palace of Falkland—a palace now, alas! like Scotland's ancient royalty, among the things that were.",
+    "An ambassador was coming from England, and against that ambassador he had resolved to bias the mind of James V.",
+    "The walls were covered with rich French tapestry, exhibiting landscapes embroidered with green and gold."
+   ],
+   "mentions": [
+    "Balquhan",
+    "Cardinal Beaton",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "Mary",
+    "Queen Magdalene"
    ]
   },
   {
@@ -1449,6 +2480,32 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 2572,
+   "passages": [
+    "\"His eminence the cardinal, may it please your majesty,\" said the little Lord Claud, announcing the visitor.",
+    "Cardinal, my people call me king of the puir , and I am prouder of that title than the thorny crown the Alexanders, the Constantines, and the Braces have left me.",
+    "\"Cardinal,\" said James, looking up with his hazel eyes full of tears, \"I pray for her daily.\""
+   ],
+   "mentions": [
+    "Archibald",
+    "Balquhan",
+    "Earl",
+    "Henry",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Lady Jane",
+    "Lord Angus",
+    "Lord Arran",
+    "Lord Howard",
+    "Mary",
+    "Queen Magdalene",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir David",
+    "Sir David Lindesay",
+    "Sir Robert Barton"
    ]
   },
   {
@@ -1462,6 +2519,23 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 3166,
+   "passages": [
+    "The ruins of their tower are still to be seen at the south-east end of Lathrisk, as the parish was then named.",
+    "On Leslie's right rose the steep Lomond; and on his left extended the vast moss, amid the wilderness of which many a deep pool of water lay gleaming in the moonlight.",
+    "\"Guid e'en to thee, my light-heeled Leslie,\" said he, with a sardonic grin; \"thou hast gien us a fast ride and a far one!\""
+   ],
+   "mentions": [
+    "Balquhan",
+    "Dobbie",
+    "James",
+    "Jane Seton",
+    "King James",
+    "Redhall",
+    "Scots",
+    "Tam",
+    "Trotter"
    ]
   },
   {
@@ -1482,6 +2556,45 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 2732,
+   "passages": [
+    "\"Fool that I was not to byde me at Balgonie!\" thought Leslie, as he put spurs to his jaded horse, and quickened its speed to a hand-gallop.",
+    "\"Anent what hath all this been?\" asked John Leslie of Parkhill, an elderly gentleman, sheathing his sword.",
+    "\"Perhaps John of Clatto (for it was he) thought that messengers of mercy, or of Heaven, seldom ride in coats of mail.\""
+   ],
+   "mentions": [
+    "Balquhan",
+    "Henry",
+    "Jane Seton",
+    "Lord Arran",
+    "Mary",
+    "Redhall",
+    "Rothes",
+    "Sir John",
+    "Sir John Melville",
+    "Sir Norman Leslie",
+    "Torphichen"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [],
+   "words": 1564,
+   "passages": [
+    "\"Come, 'tis well,\" thought he; \"save three pricks and four scratches, I am not a whit the worse, and have still six hours for sleeping and dreaming of merry Marion.\"",
+    "\"It may be so, for I see that, in thine own house, thou art but Joan Tamson's man, as the saw has it.\"",
+    "\"Oh, that matters little—behold!\" said Kincavil, as he opened the collar of his doublet, and displayed below it a mail shirt of exquisite workmanship."
+   ],
+   "mentions": [
+    "James",
+    "Kincavil",
+    "Limoges",
+    "Marion Logan",
+    "Sir John",
+    "Sir John Hamilton",
+    "Sir Roland"
    ]
   },
   {
@@ -1495,6 +2608,90 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 3679,
+   "passages": [
+    "From the rampart of David's Tower he had seen it pass the Beacon Rock and enter the harbour, and with a beating heart he waited, but Leslie never came.",
+    "\"Pardoned!—Jeanie pardoned!\" said Marion, whose blue eyes sparkled with tears and joy.",
+    "He little knew what that brief pause and that last glance after Marion Logan were to cost him."
+   ],
+   "mentions": [
+    "Anthony",
+    "Balquhan",
+    "Bandon",
+    "Dobbie",
+    "James",
+    "Jane Seton",
+    "Jeanie",
+    "Kincavil",
+    "King David",
+    "Lord Lindesay",
+    "Marion Logan",
+    "Mary",
+    "Nichol Birrel",
+    "Redhall",
+    "Restalrig",
+    "Scots",
+    "Silvermills",
+    "Sir Andrew Preston",
+    "Sir James",
+    "Sir James Riddel",
+    "Sir Robert",
+    "Trotter"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 1932,
+   "passages": [
+    "The stately figure of Redhall stood before her.",
+    "\"Look up, Lady Jane,\" he repeated; and Jane arose, with horror and aversion expressed in every feature of her face.",
+    "Again she sank on her knees in despair, and covered her face with her hands; when she looked up, Redhall was gone."
+   ],
+   "mentions": [
+    "James",
+    "Jane Seton",
+    "Lady Jane",
+    "Redhall",
+    "Sir Adam Otterburn",
+    "Sir Roland"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 1030,
+   "passages": [
+    "The Guelder roses and the wild violets filled the air with perfume, though the dew of midnight rested on their leaves.",
+    "He sprang up, and slowly descending the narrow path by the base of the castle rock, below St. Margaret's Tower, approached the loch, but without any defined object.",
+    "\"Coward that I am!\" he thought; \"one bold plunge and all would be over.\""
+   ],
+   "mentions": [
+    "Redhall"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [],
+   "words": 2600,
+   "passages": [
+    "The streaming blood distained his arms around, And the disdainful soul came rushing through the wound.",
+    "\"Courage!\" said Forrester, placing his hand at the side of his mouth, lest the guard at the tower might overhear, and fire on them.",
+    "Breathlessly, and with a heart full of rage, Redhall from his place of concealment had seen and overheard them."
+   ],
+   "mentions": [
+    "Jane Seton",
+    "King David",
+    "Lintstock",
+    "Master Sabrino",
+    "Redhall",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland"
    ]
   },
   {
@@ -1550,6 +2747,26 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 3217,
+   "passages": [
+    "Then came Sanders Screw, dressed in flaming scarlet, with a leather apron, and his arms bared to the elbow.",
+    "Then appeared Father St. Bernard, with the Dominican who acted as the governor's chaplain.",
+    "Slowly and impressively the chapel bells of the Greyfriars, and of St. Mary in the Portsburgh, began to toll a knell for the passing soul, and the heads of the people bent lower."
+   ],
+   "mentions": [
+    "Dobbie",
+    "James",
+    "Lady Jane",
+    "Mary",
+    "Sanders Screw",
+    "Sir Andrew Preston",
+    "Sir James",
+    "Sir James Riddel",
+    "Sir Robert",
+    "Sir Roland",
+    "Thomas",
+    "Torphichen"
    ]
   },
   {
@@ -1591,6 +2808,31 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 2795,
+   "passages": [
+    "Father St. Bernard lived to see the Reformation, which nearly broke the old man's heart; for he thought that the end of the world was at hand.",
+    "It may still be found among the boys in some districts of Scotland.",
+    "\"Stern Rutherford right little said, But bit his glove, and shook his head,\" &c."
+   ],
+   "mentions": [
+    "Archibald",
+    "Cardinal Beaton",
+    "Dobbie",
+    "Earl",
+    "Englishmen",
+    "Henry",
+    "James",
+    "King James",
+    "Lintstock",
+    "Lord Angus",
+    "Mary",
+    "Redhall",
+    "Silvermills",
+    "Sir John",
+    "Sir John Forrester",
+    "Sir Roland",
+    "Sybil Douglas"
    ]
   }
  ]

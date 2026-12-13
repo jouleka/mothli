@@ -1,7 +1,7 @@
 {
  "slug": "the-iliad",
  "rank": 113,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6130,
  "title": "The Iliad",
  "author": "Homer",
@@ -64,6 +64,12 @@
      "from": 1,
      "from_label": "Book I"
     }
+   ],
+   "words": 6356,
+   "passages": [
+    "The priest being refused, and insolently dismissed by Agamemnon, entreats for vengeance from his god; who inflicts a pestilence on the Greeks.",
+    "He said, observant of the blue-eyed maid; Then in the sheath return’d the shining blade.",
+    "Far from the deep recesses of the main, Where aged Ocean holds his watery reign, The goddess-mother heard."
    ]
   },
   {
@@ -112,6 +118,32 @@
      "from": 2,
      "from_label": "Book II"
     }
+   ],
+   "words": 8233,
+   "passages": [
+    "The phantom said; then vanish’d from his sight, Resolves to air, and mixes with the night.",
+    "He said: the shores with loud applauses sound, The hollow ships each deafening shout rebound.",
+    "These, ranged in order on the floating tide, Close, on the left, the bold Bœotians’ side."
+   ],
+   "mentions": [
+    "Briseïs",
+    "Jove"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Book III",
+   "people": [],
+   "words": 4676,
+   "passages": [
+    "Iris is sent to call Helen to behold the fight.",
+    "Ah! had I died, ere to these walls I fled, False to my country, and my nuptial bed; My brothers, friends, and daughter left behind, False to them all, to Paris only kind!",
+    "Then had his ruin crown’d Atrides’ joy, But Venus trembled for the prince of Troy: Unseen she came, and burst the golden band; And left an empty helmet in his hand."
+   ],
+   "mentions": [
+    "Greeks",
+    "Jove",
+    "Ulysses"
    ]
   },
   {
@@ -119,18 +151,18 @@
    "label": "Book IV",
    "people": [
     {
-     "name": "Priam",
-     "also": [],
-     "line": "“And is it thus, divine Laertes’ son, Thus fly the Greeks (the martial maid begun), Thus to their country bear their own disgrace, And fame eternal leave to Priam’s race?",
-     "from": 2,
-     "from_label": "Book II"
-    },
-    {
      "name": "Atrides",
      "also": [],
      "line": "…reign The souls of mighty chiefs untimely slain; Whose limbs unburied on the naked shore, Devouring dogs and hungry vultures tore. [41] Since great Achilles and Atrides strove, Such was the sovereign doom, and such the will of Jove! [42]",
      "from": 1,
      "from_label": "Book I"
+    },
+    {
+     "name": "Priam",
+     "also": [],
+     "line": "“And is it thus, divine Laertes’ son, Thus fly the Greeks (the martial maid begun), Thus to their country bear their own disgrace, And fame eternal leave to Priam’s race?",
+     "from": 2,
+     "from_label": "Book II"
     },
     {
      "name": "Menelaus",
@@ -146,6 +178,18 @@
      "from": 4,
      "from_label": "Book IV"
     }
+   ],
+   "words": 5152,
+   "passages": [
+    "They said, while Pallas through the Trojan throng, (In shape a mortal,) pass’d disguised along.",
+    "The dauntless king yet standing firm he found, And all the chiefs in deep concern around.",
+    "With joy the monarch march’d before, And found Menestheus on the dusty shore, With whom the firm Athenian phalanx stands; And next Ulysses, with his subject bands."
+   ],
+   "mentions": [
+    "Greeks",
+    "Jove",
+    "Nestor",
+    "Ulysses"
    ]
   },
   {
@@ -187,6 +231,22 @@
      "from": 4,
      "from_label": "Book IV"
     }
+   ],
+   "words": 8889,
+   "passages": [
+    "Seized with unusual fear, Idæus fled, Left the rich chariot, and his brother dead.",
+    "Him Phœbus took: he casts a cloud around The fainting chief, and wards the mortal wound.",
+    "He said; Saturnia, ardent to obey, Lash’d her white steeds along the aerial way."
+   ],
+   "mentions": [
+    "Atrides",
+    "Greeks",
+    "Jove",
+    "Latona",
+    "Menelaus",
+    "Nestor",
+    "Priam",
+    "Ulysses"
    ]
   },
   {
@@ -214,6 +274,48 @@
      "from": 6,
      "from_label": "Book VI"
     }
+   ],
+   "words": 5395,
+   "passages": [
+    "The gods having left the field, the Grecians prevail.",
+    "This heard, she gave command: and summon’d came Each noble matron and illustrious dame.",
+    "Thus having said, the glorious chief resumes His towery helmet, black with shading plumes."
+   ],
+   "mentions": [
+    "Atrides",
+    "Diomed",
+    "Greeks",
+    "Jove",
+    "Mars",
+    "Nestor",
+    "Priam",
+    "Tydides",
+    "Ulysses"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Book VII",
+   "people": [],
+   "words": 4803,
+   "passages": [
+    "He said: the warrior heard the word with joy; Then with his spear restrain’d the youth of Troy, Held by the midst athwart.",
+    "He said, and rising, high above the field Whirl’d the long lance against the sevenfold shield.",
+    "Then shall our herald, to the Atrides sent, Before their ships proclaim my son’s intent."
+   ],
+   "mentions": [
+    "Atrides",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Menelaus",
+    "Nestor",
+    "Priam",
+    "Thunderer",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -234,6 +336,25 @@
      "from": 7,
      "from_label": "Book VII"
     }
+   ],
+   "words": 5754,
+   "passages": [
+    "Juno and Minerva prepare to aid the Grecians, but are restrained by Iris, sent from Jupiter.",
+    "Dreadful he shouts: from earth a stone he took, And rush’d on Teucer with the lifted rock.",
+    "The Hours unloosed them, panting as they stood, And heap’d their mangers with ambrosial food."
+   ],
+   "mentions": [
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Nestor",
+    "Priam",
+    "Thunderer",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -261,6 +382,25 @@
      "from": 2,
      "from_label": "Book II"
     }
+   ],
+   "words": 6651,
+   "passages": [
+    "Let chosen delegates this hour be sent (Myself will name them) to Pelides’ tent.",
+    "And now, arrived, where on the sandy bay The Myrmidonian tents and vessels lay; Amused at ease, the godlike man they found, Pleased with the solemn harp’s harmonious sound.",
+    "One only valued gift your tyrant gave, And that resumed—the fair Lyrnessian slave."
+   ],
+   "mentions": [
+    "Atrides",
+    "Briseïs",
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Nestor",
+    "Priam",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -281,6 +421,26 @@
      "from": 10,
      "from_label": "Book X"
     }
+   ],
+   "words": 5490,
+   "passages": [
+    "In their passage they surprise Dolon, whom Hector had sent on a like design to the camp of the Grecians.",
+    "Ulysses, sudden as the voice was sent, Awakes, starts up, and issues from his tent.",
+    "He said, and high in air the weapon cast, Which wilful err’d, and o’er his shoulder pass’d; Then fix’d in earth."
+   ],
+   "mentions": [
+    "Achilles",
+    "Atrides",
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Ithacus",
+    "Jove",
+    "Menelaus",
+    "Nestor",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -315,6 +475,27 @@
      "from": 11,
      "from_label": "Book XI"
     }
+   ],
+   "words": 7921,
+   "passages": [
+    "High on Ulysses’ bark her horrid stand She took, and thunder’d through the seas and land.",
+    "The thrilling steel transpierced the brawny part, And through his arm stood forth the barbed dart.",
+    "Straight to Menoetius’ much-loved son he sent: Graceful as Mars, Patroclus quits his tent; In evil hour!"
+   ],
+   "mentions": [
+    "Achilles",
+    "Atrides",
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Menelaus",
+    "Nestor",
+    "Priam",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -342,6 +523,21 @@
      "from": 3,
      "from_label": "Book III"
     }
+   ],
+   "words": 4498,
+   "passages": [
+    "But upon the signal of an eagle with a serpent in his talons, which appeared on the left hand of the Trojans, Polydamas endeavours to withdraw them again.",
+    "Fierce to the left he drives, where from the plain The flying Grecians strove their ships to gain; Swift through the wall their horse and chariots pass’d, The gates half-open’d to receive the last.",
+    "He said; his words the listening chief inspire With equal warmth, and rouse the warrior’s fire; The troops pursue their leaders with delight, Rush to the foe, and claim the promised fight."
+   ],
+   "mentions": [
+    "Achilles",
+    "Greeks",
+    "Hector",
+    "Jove",
+    "Priam",
+    "Teucer",
+    "Thunderer"
    ]
   },
   {
@@ -383,6 +579,63 @@
      "from": 13,
      "from_label": "Book XIII"
     }
+   ],
+   "words": 8398,
+   "passages": [
+    "From realm to realm three ample strides he took, And, at the fourth, the distant Ægae shook.",
+    "He said: and Merion to th’ appointed place, Fierce as the god of battles, urged his pace.",
+    "Harpalion had through Asia travell’d far, Following his martial father to the war: Through filial love he left his native shore, Never, ah, never to behold it more!"
+   ],
+   "mentions": [
+    "Achilles",
+    "Atrides",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Menelaus",
+    "Nestor",
+    "Peleus",
+    "Priam",
+    "Saturn",
+    "Teucer",
+    "Thracians",
+    "Thunderer",
+    "Trojans"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Book XIV",
+   "people": [],
+   "words": 5006,
+   "passages": [
+    "Supported on the spears, they took their way, Unfit to fight, but anxious for the day.",
+    "“Let heaven’s dread empress (Cytheraea said) Speak her request, and deem her will obey’d.”",
+    "He said, and sorrow touch’d each Argive breast: The soul of Ajax burn’d above the rest."
+   ],
+   "mentions": [
+    "Achilles",
+    "Antenor",
+    "Atrides",
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Latona",
+    "Mars",
+    "Menelaus",
+    "Nestor",
+    "Saturn",
+    "Teucer",
+    "Thy",
+    "Trojans",
+    "Troy",
+    "Tydides",
+    "Ulysses",
+    "Œneus"
    ]
   },
   {
@@ -390,16 +643,16 @@
    "label": "Book XV",
    "people": [
     {
-     "name": "Juno",
+     "name": "Phœbus",
      "also": [],
-     "line": "But ere the tenth revolving day was run, Inspired by Juno, Thetis’ godlike son Convened to council all the Grecian train; For much the goddess mourn’d her heroes slain. [52] The assembly seated, rising o’er the rest, Achilles thus the king…",
+     "line": "But, oh! relieve a wretched parent’s pain, And give Chryseïs to these arms again; If mercy fail, yet let my presents move, And dread avenging Phœbus, son of Jove.”",
      "from": 1,
      "from_label": "Book I"
     },
     {
-     "name": "Phœbus",
+     "name": "Juno",
      "also": [],
-     "line": "But, oh! relieve a wretched parent’s pain, And give Chryseïs to these arms again; If mercy fail, yet let my presents move, And dread avenging Phœbus, son of Jove.”",
+     "line": "But ere the tenth revolving day was run, Inspired by Juno, Thetis’ godlike son Convened to council all the Grecian train; For much the goddess mourn’d her heroes slain. [52] The assembly seated, rising o’er the rest, Achilles thus the king…",
      "from": 1,
      "from_label": "Book I"
     },
@@ -410,6 +663,61 @@
      "from": 4,
      "from_label": "Book IV"
     }
+   ],
+   "words": 7308,
+   "passages": [
+    "The goddess said, and sullen took her place; Black horror sadden’d each celestial face.",
+    "Full on the front the pressing Trojans bear, And Hector first came towering to the war.",
+    "Meantime their fight the Spartan king survey’d, And stood by Meges’ side a sudden aid."
+   ],
+   "mentions": [
+    "Achilles",
+    "Antenor",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Nestor",
+    "Priam",
+    "Sarpedon",
+    "Saturn",
+    "Teucer",
+    "Thunderer",
+    "Thy",
+    "Trojans",
+    "Troy"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Book XVI",
+   "people": [],
+   "words": 8308,
+   "passages": [
+    "That not one Trojan might be left alive, And not a Greek of all the race survive: Might only we the vast destruction shun, And only we destroy the accursed town!",
+    "Joyful they heard, and kindling as he spoke, Flew to the fleet, involved in fire and smoke.",
+    "So spoke the inspiring god; then took his flight, And plunged amidst the tumult of the fight."
+   ],
+   "mentions": [
+    "Achilles",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Nestor",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Sarpedon",
+    "Teucer",
+    "Thunderer",
+    "Thy",
+    "Trojans",
+    "Troy",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -430,6 +738,32 @@
      "from": 16,
      "from_label": "Book XVI"
     }
+   ],
+   "words": 6833,
+   "passages": [
+    "Even where he died for Troy, you left him there, A feast for dogs, and all the fowls of air.",
+    "Then with his sable brow he gave the nod That seals his word; the sanction of the god.",
+    "Fired with like ardour fierce Atrides flew, And sent his soul with every lance he threw."
+   ],
+   "mentions": [
+    "Achilles",
+    "Andromache",
+    "Atrides",
+    "Greeks",
+    "Hector",
+    "Idomen",
+    "Ilion",
+    "Jove",
+    "Mars",
+    "Menelaus",
+    "Nestor",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Sarpedon",
+    "Thy",
+    "Trojans",
+    "Troy"
    ]
   },
   {
@@ -443,6 +777,28 @@
      "from": 17,
      "from_label": "Book XVII"
     }
+   ],
+   "words": 5729,
+   "passages": [
+    "Thalia, Glauce (every watery name), Nesaea mild, and silver Spio came: Cymothoe and Cymodoce were nigh, And the blue languish of soft Alia’s eye.",
+    "Whatever be our fate, yet let us try What force of thought and reason can supply; Let us on counsel for our guard depend; The town her gates and bulwarks shall defend.",
+    "Even then these arts employ’d my infant thought: Chains, bracelets, pendants, all their toys, I wrought."
+   ],
+   "mentions": [
+    "Achilles",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Juno",
+    "Mars",
+    "Nestor",
+    "Peleus",
+    "Phœbus",
+    "Thunderer",
+    "Thy",
+    "Trojans",
+    "Troy"
    ]
   },
   {
@@ -457,19 +813,45 @@
      "from_label": "Book I"
     },
     {
-     "name": "Sthenelus",
-     "also": [],
-     "line": "The wounded chief, behind his car retired, The helping hand of Sthenelus required; Swift from his seat he leap’d upon the ground, And tugg’d the weapon from the gushing wound; When thus the king his guardian power address’d, The purple…",
-     "from": 5,
-     "from_label": "Book V"
-    },
-    {
      "name": "Agenor",
      "also": [],
      "line": "…There wise Polydamas and Hector stood; Æneas, honour’d as a guardian god; Bold Polybus, Agenor the divine; The brother-warriors of Antenor’s line: With youthful Acamas, whose beauteous face And fair proportion match’d the ethereal race.",
      "from": 11,
      "from_label": "Book XI"
+    },
+    {
+     "name": "Sthenelus",
+     "also": [],
+     "line": "The wounded chief, behind his car retired, The helping hand of Sthenelus required; Swift from his seat he leap’d upon the ground, And tugg’d the weapon from the gushing wound; When thus the king his guardian power address’d, The purple…",
+     "from": 5,
+     "from_label": "Book V"
     }
+   ],
+   "words": 3813,
+   "passages": [
+    "Achilles to the strand obedient went: The shores resounded with the voice he sent.",
+    "One chief with patience to the grave resign’d, Our care devolves on others left behind.",
+    "The leaders press’d the chief on every side; Unmoved he heard them, and with sighs denied."
+   ],
+   "mentions": [
+    "Achilles",
+    "Atrides",
+    "Briseïs",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Ithacus",
+    "Jove",
+    "Juno",
+    "Nestor",
+    "Peleus",
+    "Phœbus",
+    "Saturnia",
+    "Thunderer",
+    "Thy",
+    "Troy",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
@@ -483,6 +865,31 @@
      "from": 2,
      "from_label": "Book II"
     }
+   ],
+   "words": 4651,
+   "passages": [
+    "First silver-shafted Phœbus took the plain Against blue Neptune, monarch of the main.",
+    "Thus having said, the tyrant of the sea, Coerulean Neptune, rose, and led the way.",
+    "With that, he left him wondering as he lay, Then from Achilles chased the mist away: Sudden, returning with a stream of light, The scene of war came rushing on his sight."
+   ],
+   "mentions": [
+    "Achilles",
+    "Antenor",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Latona",
+    "Lycaon",
+    "Mars",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Saturnia",
+    "Thetis",
+    "Thy",
+    "Trojans",
+    "Troy"
    ]
   },
   {
@@ -503,6 +910,63 @@
      "from": 21,
      "from_label": "Book XXI"
     }
+   ],
+   "words": 5764,
+   "passages": [
+    "He said: then from the bank his javelin tore, And left the breathless warrior in his gore.",
+    "He said; and on the chief descends amain, Increased with gore, and swelling with the slain.",
+    "He said, and stood, collected, in his might; And all his beating bosom claim’d the fight."
+   ],
+   "mentions": [
+    "Achilles",
+    "Agenor",
+    "Antenor",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Juno",
+    "Latona",
+    "Lycaon",
+    "Mars",
+    "Pallas",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Saturnia",
+    "Thetis",
+    "Thy",
+    "Trojans",
+    "Troy",
+    "Tydides"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Book XXII",
+   "people": [],
+   "words": 5347,
+   "passages": [
+    "To check my conquests in the middle way: How few in Ilion else had refuge found!",
+    "Fraudful she said; then swiftly march’d before: The Dardan hero shuns his foe no more.",
+    "Proud on his car the insulting victor stood, And bore aloft his arms, distilling blood."
+   ],
+   "mentions": [
+    "Achilles",
+    "Andromache",
+    "Aëtion",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Lycaon",
+    "Pallas",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Thy",
+    "Trojans",
+    "Troy"
    ]
   },
   {
@@ -537,124 +1001,68 @@
      "from": 7,
      "from_label": "Book VII"
     }
+   ],
+   "words": 8416,
+   "passages": [
+    "Gloomy he said, and (horrible to view) Before the bier the bleeding Hector threw, Prone on the dust.",
+    "He said: and Ajax, by mad passion borne, Stern had replied; fierce scorn enhancing scorn To fell extremes.",
+    "Victorious then in every solemn game, Ordain’d to Amarynces’ mighty name; The brave Epeians gave my glory way, Ætolians, Pylians, all resign’d the day."
+   ],
+   "mentions": [
+    "Achilles",
+    "Atrides",
+    "Aëtion",
+    "Diomed",
+    "Greeks",
+    "Hector",
+    "Jove",
+    "Lycaon",
+    "Menelaus",
+    "Nestor",
+    "Pallas",
+    "Peleus",
+    "Phœbus",
+    "Sarpedon",
+    "Sthenelus",
+    "Teucer",
+    "Thetis",
+    "Thy",
+    "Troy",
+    "Tydides",
+    "Ulysses"
    ]
   },
   {
    "chapter": 24,
    "label": "Book XXIV",
-   "people": [
-    {
-     "name": "Homer",
-     "also": [],
-     "line": "Ulysses also, after innumerable troubles by sea and land, at last returned in safety to Ithaca, which is the subject of Homer’s Odyssey.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Jupiter",
-     "also": [],
-     "line": "Achilles in discontent withdraws himself and his forces from the rest of the Greeks; and complaining to Thetis, she supplicates Jupiter to render them sensible of the wrong done to her son, by giving victory to the Trojans.",
-     "from": 1,
-     "from_label": "Book I"
-    },
-    {
-     "name": "Phœnix",
-     "also": [],
-     "line": "Ulysses and Ajax are made choice of, who are accompanied by old Phœnix.",
-     "from": 9,
-     "from_label": "Book IX"
-    },
-    {
-     "name": "Dardanus",
-     "also": [],
-     "line": "…to learn my birth (A tale resounded through the spacious earth) Hear how the glorious origin we prove From ancient Dardanus, the first from Jove: Dardania’s walls he raised; for Ilion, then, (The city since of many-languaged men,) Was not.",
-     "from": 20,
-     "from_label": "Book XX"
-    },
-    {
-     "name": "Heeren",
-     "also": [],
-     "line": "“The voice,” observes Heeren, “was always accompanied by some instrument.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Ægialé",
-     "also": [],
-     "line": "Diomed, after the fall of Troy, was expelled his own country, and scarce escaped with his life from his adulterous wife Ægialé; but at last was received by Daunus in Apulia, and shared his kingdom; it is uncertain how he died.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Podaleirius",
-     "also": [],
-     "line": "[132] Podaleirius and Machäon are the leeches of the Grecian army, highly prized and consulted by all the wounded chiefs.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Amphitryon",
-     "also": [],
-     "line": "Great Juno’s self has borne her weight of pain, The imperial partner of the heavenly reign; Amphitryon’s son infix’d the deadly dart, [150] And fill’d with anguish her immortal heart.",
-     "from": 5,
-     "from_label": "Book V"
-    },
-    {
-     "name": "Doris",
-     "also": [],
-     "line": "[61] His mother, Thetis, the daughter of Nereus and Doris, who was courted by Neptune and Jupiter.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Plato",
-     "also": [],
-     "line": "So Plato calls the parties conversing δαιτύμονες, or ἐστιάτορες, Tim. i. p. 522 A.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Atlas",
-     "also": [],
-     "line": "But it is not necessary to construe these epithets so literally, nor to draw any such inference from his description of Atlas, who holds the lofty pillars which keep earth and heaven asunder.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Dorus",
-     "also": [],
-     "line": "…by later writers, he is likewise the adopted son of Asterius, as descendant of Dorus, the son of Helen, and is thus connected with a colony said to have been led into Creta by Tentamus, or Tectamus, son of Dorus, who is related either to…",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Mr. Justice Talfourd",
-     "also": [],
-     "line": "I omit quoting any of the dull epigrams ascribed to Homer for, as Mr. Justice Talfourd rightly observes, “The authenticity of these fragments depends upon that of the pseudo Herodotean Life of Homer, from which they are taken.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Mr. Mackenzie",
-     "also": [],
-     "line": "Mr. Mackenzie has given three brief but elaborate papers on the different writers on the subject, which deserve to be consulted.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Dr. Clarke",
-     "also": [],
-     "line": "Dr. Clarke successfully combats the opinion of those who make the Scamander to have arisen from the springs of Bounabarshy, and traces the source of the river to the highest mountain in the chain of Ida, now Kusdaghy; receives the Simois…",
-     "from": 24,
-     "from_label": "Book XXIV"
-    },
-    {
-     "name": "Mr. Dyce",
-     "also": [],
-     "line": "A few extracts from Mr. Dyce’s version (Select Translations, p. 104, seq.) may here be introduced.",
-     "from": 24,
-     "from_label": "Book XXIV"
-    }
+   "people": [],
+   "words": 8142,
+   "passages": [
+    "There in the lightning’s blaze the sire they found, And all the gods in shining synod round.",
+    "He said, and feebly drives his friends away: The sorrowing friends his frantic rage obey.",
+    "The gods themselves, at length relenting gave The unhappy race the honours of a grave."
+   ],
+   "mentions": [
+    "Achilles",
+    "Andromache",
+    "Atrides",
+    "Briseïs",
+    "Greeks",
+    "Hector",
+    "Ilion",
+    "Jove",
+    "Juno",
+    "Latona",
+    "Mars",
+    "Pallas",
+    "Peleus",
+    "Phœbus",
+    "Priam",
+    "Thetis",
+    "Thunderer",
+    "Thy",
+    "Trojans",
+    "Troy"
    ]
   }
  ]

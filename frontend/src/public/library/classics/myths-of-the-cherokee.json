@@ -1,7 +1,7 @@
 {
  "slug": "myths-of-the-cherokee",
  "rank": 200,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 45634,
  "title": "Myths of the Cherokee: Extract from the Nineteenth Annual Report of the Bureau of American Ethnology",
  "author": "James Mooney",
@@ -12,7 +12,7 @@
  ],
  "minutes": 1201,
  "short": "Myths of the Cherokee",
- "chapters": 167,
+ "chapters": 138,
  "cover": true,
  "authors": [
   {
@@ -104,6 +104,12 @@
      "from": 2,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1126,
+   "passages": [
+    "It is intended that this material shall appear from time to time in a series of papers which, when finally brought together, shall constitute a monograph upon the Cherokee Indians.",
+    "With this object in view a considerable space has been devoted to parallels drawn almost entirely from Indian tribes of the United States and British America.",
+    "M. Greer, of Ellijay, Georgia; Mr Thomas Robinson, of Portland, Maine; Mr Allen Ross, Mr W."
    ]
   },
   {
@@ -124,6 +130,12 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4462,
+   "passages": [
+    "As is always the case with tribal geography, there were no fixed boundaries, and on every side the Cherokee frontiers were contested by rival claimants.",
+    "The missionary adds that the Allegheny (and Ohio) river was still called by the Delawares the Alligewi Sipu, or river of the Alligewi.",
+    "By this time the Delawares have reached the ocean."
    ]
   },
   {
@@ -154,6 +166,12 @@
      "from": 4,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3068,
+   "passages": [
+    "In a few days they came to “a province called Chalaque,” the territory of the Cherokee Indians, probably upon the waters of Keowee river, the eastern head-stream of the Savannah.",
+    "From here De Soto sent runners ahead to notify the chief of Chiaha of his approach, in order that sufficient corn might be ready on his arrival.",
+    "From here a trail went northward to Guatari, Sauxpa, and Usi, i. e., the Wateree, Waxhaw (or Sissipahaw?), and Ushery or Catawba."
    ]
   },
   {
@@ -193,22 +211,6 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Tuscarora",
-     "also": [],
-     "line": "On the east and southeast the Tuscarora and Catawba were their inveterate enemies, with hardly even a momentary truce within the historic period; and evidence goes to show that the Sara or Cheraw were fully as hostile.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Colonel John Sevier",
-     "also": [
-      "Sevier"
-     ],
-     "line": "…of time the Holston settlements of Virginia and Tennessee at once raised seven hundred mounted riflemen to march against the enemy, the command being assigned to Colonel Arthur Campbell of Virginia and Colonel John Sevier of Tennessee.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
      "name": "Kentucky",
      "also": [],
      "line": "Elsewhere he speaks of this extirpated white race as having extended into Kentucky and probably also into western Tennessee, according to the concurrent traditions of different tribes.",
@@ -216,13 +218,11 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Lieutenant Henry Timberlake",
-     "also": [
-      "Timberlake"
-     ],
-     "line": "The reasons for this preference are given by Timberlake, the young Virginian officer who visited the tribe on an embassy of conciliation a few years later:",
-     "from": 5,
-     "from_label": "Chapter 4"
+     "name": "Tuscarora",
+     "also": [],
+     "line": "On the east and southeast the Tuscarora and Catawba were their inveterate enemies, with hardly even a momentary truce within the historic period; and evidence goes to show that the Sara or Cheraw were fully as hostile.",
+     "from": 3,
+     "from_label": "Chapter 2"
     },
     {
      "name": "Captain James Robertson",
@@ -230,6 +230,16 @@
       "Robertson"
      ],
      "line": "…division of the Cherokee attacked the fort at Watauga, garrisoned by only forty men under Captain James Robertson (15), but was repulsed without loss to the defenders, the Indians withdrawing on news of the result at the Long island.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Prince George",
+     "also": [
+      "Colonel George Chicken",
+      "Colonel Chicken"
+     ],
+     "line": "The detachment under Colonel Chicken returned by way of the towns on the upper part of the Little Tennessee, thus penetrating the heart of the Cherokee country. 55 Steps were now taken to secure peace by inaugurating a satisfactory trade…",
      "from": 5,
      "from_label": "Chapter 4"
     },
@@ -253,20 +263,6 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Oconostota",
-     "also": [],
-     "line": "Oconostota at once laid siege to Fort Prince George, completely cutting off communication at a time when, as it was now winter, no help could well be expected from below.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Prince George",
-     "also": [],
-     "line": "…in thus quietly submitting to the injury, some lawless officers of Fort Prince George committed an unpardonable outrage at the neighboring Indian town while most of the men were away hunting. 86 The warriors could no longer be…",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
      "name": "Captain John Stuart",
      "also": [
       "Captain Stuart",
@@ -284,6 +280,13 @@
      "from_label": "Chapter 4"
     },
     {
+     "name": "Oconostota",
+     "also": [],
+     "line": "Oconostota at once laid siege to Fort Prince George, completely cutting off communication at a time when, as it was now winter, no help could well be expected from below.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
      "name": "Dr Thomas Walker",
      "also": [
       "Walker"
@@ -291,13 +294,45 @@
      "line": "As early as 1748 Dr Thomas Walker, with a company of hunters and woodsmen from Virginia, crossed the mountains to the southwest, discovering and naming the celebrated Cumberland gap and passing on to the headwaters of Cumberland river.",
      "from": 5,
      "from_label": "Chapter 4"
+    },
+    {
+     "name": "Ata-kullakulla",
+     "also": [],
+     "line": "Ata-kullakulla, hitherto supposed to be one of the stanchest friends of the English, was now one of the most determined in the opposition.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Cameron",
+     "also": [],
+     "line": "In Georgia an attempt had been made by a small party of Americans to seize Cameron, who lived in one of the Cherokee towns with his Indian wife, but, as was to have been expected, the Indians interfered, killing several of the party and…",
+     "from": 5,
+     "from_label": "Chapter 4"
     }
+   ],
+   "words": 14356,
+   "passages": [
+    "Under this title he corresponded with the South Carolina government until it began to be feared that he would ultimately win over the whole tribe to the French side.",
+    "Just before reaching the river the Indians sent a Tory trader with a flag of truce to discuss terms.",
+    "Every warrior found was killed, together with a white man found in one of the towns, whose papers showed that he had been active in inciting the Indians to war."
+   ],
+   "mentions": [
+    "Colonel Thomas",
+    "Haywood",
+    "Spaniards"
    ]
   },
   {
    "chapter": 6,
    "label": "Chapter 5",
    "people": [
+    {
+     "name": "United States",
+     "also": [],
+     "line": "…gradually pressed down toward the Gulf until, through the mediation of the United States, a treaty was finally made fixing the boundary between the two tribes along a line running about due west from the mouth of Broad river on the…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
     {
      "name": "Creek Nation",
      "also": [
@@ -308,36 +343,12 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "United States",
-     "also": [],
-     "line": "…gradually pressed down toward the Gulf until, through the mediation of the United States, a treaty was finally made fixing the boundary between the two tribes along a line running about due west from the mouth of Broad river on the…",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Sequoya",
-     "also": [],
-     "line": "…from Ireland; the Rosses, Vanns, and McIntoshes, like the McGillivrays and Graysons among the Creeks, were of Scottish origin; the Waffords and others were Americans from Carolina or Georgia, and the father of Sequoya was a (Pennsylvania?",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Major Ridge",
      "also": [
       "Major John Ridge",
       "Ridge"
      ],
      "line": "Of all those present only Major Ridge, a principal chief, had the courage to stand up and oppose it, warning his hearers that such talk would inevitably lead to war with the United States, which would end in their own destruction.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Colonel Morgan",
-     "also": [
-      "Colonel Gideon Morgan",
-      "Morgan"
-     ],
-     "line": "…force consisted of one thousand men, including four hundred Cherokee under Colonel Gideon Morgan and John Lowrey. 223 As the army advanced down the Coosa the Creeks retired to Tallaseehatchee, on the creek of the same name, near the…",
      "from": 6,
      "from_label": "Chapter 5"
     },
@@ -356,16 +367,6 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "General White",
-     "also": [
-      "Colonel White",
-      "Bear"
-     ],
-     "line": "The order issued by Colonel White, of Knox county, to each of his captains shows how great was the alarm:",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Nashville",
      "also": [],
      "line": "…three months later, on April 2, a large body of Cherokee approached the fort at Nashville (then called Nashborough, or simply “the Bluff”), and by sending a decoy ahead succeeded in drawing a large part of the garrison into an ambush.",
@@ -380,9 +381,29 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Tecumtha",
+     "name": "General White",
+     "also": [
+      "Colonel White",
+      "Bear"
+     ],
+     "line": "The order issued by Colonel White, of Knox county, to each of his captains shows how great was the alarm:",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Sequoya",
      "also": [],
-     "line": "Ever since the treaty of Greenville it had been the dream of Tecumtha, the great Shawano chief (33), to weld again the confederacy of the northern tribes as a barrier against the further aggressions of the white man.",
+     "line": "…from Ireland; the Rosses, Vanns, and McIntoshes, like the McGillivrays and Graysons among the Creeks, were of Scottish origin; the Waffords and others were Americans from Carolina or Georgia, and the father of Sequoya was a (Pennsylvania?",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Colonel Morgan",
+     "also": [
+      "Colonel Gideon Morgan",
+      "Morgan"
+     ],
+     "line": "…force consisted of one thousand men, including four hundred Cherokee under Colonel Gideon Morgan and John Lowrey. 223 As the army advanced down the Coosa the Creeks retired to Tallaseehatchee, on the creek of the same name, near the…",
      "from": 6,
      "from_label": "Chapter 5"
     },
@@ -396,6 +417,15 @@
      "from_label": "Chapter 5"
     },
     {
+     "name": "Mr. Schermerhorn",
+     "also": [
+      "Schermerhorn"
+     ],
+     "line": "Schermerhorn was appointed commissioner to arrange with the Ridge party a treaty to be confirmed later by the Cherokee people in general council.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
      "name": "General Wayne",
      "also": [
       "Wayne"
@@ -405,11 +435,9 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Mr. Schermerhorn",
-     "also": [
-      "Schermerhorn"
-     ],
-     "line": "Schermerhorn was appointed commissioner to arrange with the Ridge party a treaty to be confirmed later by the Cherokee people in general council.",
+     "name": "Tecumtha",
+     "also": [],
+     "line": "Ever since the treaty of Greenville it had been the dream of Tecumtha, the great Shawano chief (33), to weld again the confederacy of the northern tribes as a barrier against the further aggressions of the white man.",
      "from": 6,
      "from_label": "Chapter 5"
     },
@@ -429,6 +457,23 @@
      "from": 6,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 32230,
+   "passages": [
+    "He then turned, and proceeding to the towns on Little Tennessee burned several of them also, killing a number of Indians.",
+    "On his return Ridge brought with him a request from the Lower Creeks that the Cherokee would join with them and the Americans in putting down the war.",
+    "The printing paper had been overlooked and had to be brought by the same tedious process from Knoxville."
+   ],
+   "mentions": [
+    "Americans",
+    "Captain James Robertson",
+    "Cherokee Nation",
+    "Dr Thomas Walker",
+    "Georgia",
+    "Haywood",
+    "Kentucky",
+    "Spaniards",
+    "Uchee Indians"
    ]
   },
   {
@@ -442,6 +487,23 @@
      "from": 7,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2714,
+   "passages": [
+    "As he spoke in Cherokee the soldiers, although they heard, understood nothing until each warrior suddenly sprang upon the one nearest and endeavored to wrench his gun from him.",
+    "On hearing of the proposition, Charley voluntarily came in with his sons, offering himself as a sacrifice for his people.",
+    "He went off with them in the direction of Wooster’s, the missionary, who keeps medicine, about three hundred yards from Boudinot’s."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Georgia",
+    "John Ross",
+    "Kentucky",
+    "Major Ridge",
+    "Nashville",
+    "Sequoya",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -469,6 +531,21 @@
      "from": 8,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3459,
+   "passages": [
+    "The name was bestowed in remembrance of Timothy Dwight, a Yale president and pioneer organizer of the American Board.",
+    "In reply to his talk the Osage complained that the Cherokee had failed to deliver their Osage captives as stipulated in the previous agreement at St. Louis.",
+    "Among those thus removing was the noted chief Tahchee (Tătsĭ) or “Dutch,” who had been one of the earliest emigrants to the Arkansas country."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Creek Nation",
+    "Georgia",
+    "Osage",
+    "Sequoya",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -483,16 +560,16 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "General Samuel Houston",
+     "name": "General Houston",
      "also": [],
-     "line": "General Samuel Houston, a leading member of the revolutionary body, was an old friend of the Cherokee, and set forth so strongly the claims of them and their confederates that an act was passed by the convention pledging to these tribes…",
+     "line": "In accordance with this act General Houston and John Forbes were appointed to hold a treaty with the Cherokee and their associated bands.",
      "from": 9,
      "from_label": "Chapter 8"
     },
     {
-     "name": "General Houston",
+     "name": "General Samuel Houston",
      "also": [],
-     "line": "In accordance with this act General Houston and John Forbes were appointed to hold a treaty with the Cherokee and their associated bands.",
+     "line": "General Samuel Houston, a leading member of the revolutionary body, was an old friend of the Cherokee, and set forth so strongly the claims of them and their confederates that an act was passed by the convention pledging to these tribes…",
      "from": 9,
      "from_label": "Chapter 8"
     },
@@ -510,6 +587,19 @@
      "from": 9,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 1403,
+   "passages": [
+    "In accordance with this act General Houston and John Forbes were appointed to hold a treaty with the Cherokee and their associated bands.",
+    "Then starting where the San Antonio road crosses the Angelina and with said road to where it crosses the Neches and thence running up the east side of said river in a northwest direction.",
+    "In the meantime the neighboring Mexicans made an effort to free themselves from Texan rule and sent overtures to the Indians to make common cause with them."
+   ],
+   "mentions": [
+    "Americans",
+    "Cherokee Nation",
+    "Creek Nation",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -551,6 +641,23 @@
      "from": 10,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4868,
+   "passages": [
+    "Rumors having come of his helpless condition, a party had been sent out from the Nation to bring him back, but arrived too late to find him alive.",
+    "His body was brought back and interred in the territory of the Nation.",
+    "Mayes for the cession of all the Cherokee lands thus described, being that portion known as the Cherokee outlet or strip."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Creek Nation",
+    "John Ross",
+    "Major Ridge",
+    "Oconostota",
+    "Osage",
+    "Sequoya",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -581,18 +688,18 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Drake",
-     "also": [],
-     "line": "Pickett gives White 400 Cherokee. ↑ 228 Drake, Indians, pp. 391, 398, 1880; Pickett, Alabama, pp. 557–559, 572–576, reprint of 1896. ↑ 229 Ibid., p. 579; Lossing, Field Book of the War of 1812, p. 773. ↑ 230 Pay and Davison, Sketches of…",
-     "from": 11,
-     "from_label": "Chapter 10"
-    },
-    {
      "name": "Ranjel",
      "also": [],
      "line": "In a few days they arrived at Guaquili, which is mentioned only by Ranjel, who does not specify whether it was a town or a province—i. e., a tribal territory.",
      "from": 4,
      "from_label": "Chapter 3"
+    },
+    {
+     "name": "Representatives",
+     "also": [],
+     "line": "In an eloquent address upon the subject before the House of Representatives the distinguished Edward Everett clearly pointed out the encouragement which it gave to lawless men: “They have but to cross the Cherokee line; they have but to…",
+     "from": 6,
+     "from_label": "Chapter 5"
     },
     {
      "name": "Charley",
@@ -602,16 +709,16 @@
      "from_label": "Chapter 6"
     },
     {
+     "name": "Drake",
+     "also": [],
+     "line": "Pickett gives White 400 Cherokee. ↑ 228 Drake, Indians, pp. 391, 398, 1880; Pickett, Alabama, pp. 557–559, 572–576, reprint of 1896. ↑ 229 Ibid., p. 579; Lossing, Field Book of the War of 1812, p. 773. ↑ 230 Pay and Davison, Sketches of…",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
      "name": "Pickett",
      "also": [],
      "line": "Pickett states, on what seems good authority, that the Creeks engaged did not number more than five hundred warriors.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Representatives",
-     "also": [],
-     "line": "In an eloquent address upon the subject before the House of Representatives the distinguished Edward Everett clearly pointed out the encouragement which it gave to lawless men: “They have but to cross the Cherokee line; they have but to…",
      "from": 6,
      "from_label": "Chapter 5"
     },
@@ -632,16 +739,16 @@
      "from_label": "Chapter 10"
     },
     {
-     "name": "Chief Smith",
+     "name": "M. Wisdom",
      "also": [],
-     "line": "From some travelers who visited the reservation about this time we have a pleasant account of a trip along Soco and a day with Chief Smith at Yellow Hill.",
+     "line": "M. Wisdom, ibid., p. 141. ↑ 395 Ibid., and statistical table, p. 570. ↑ 396 Report of Agent D.",
      "from": 11,
      "from_label": "Chapter 10"
     },
     {
-     "name": "M. Wisdom",
+     "name": "Chief Smith",
      "also": [],
-     "line": "M. Wisdom, ibid., p. 141. ↑ 395 Ibid., and statistical table, p. 570. ↑ 396 Report of Agent D.",
+     "line": "From some travelers who visited the reservation about this time we have a pleasant account of a trip along Soco and a day with Chief Smith at Yellow Hill.",
      "from": 11,
      "from_label": "Chapter 10"
     },
@@ -673,6 +780,43 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 20961,
+   "passages": [
+    "The trade was chiefly in skins and ginseng, or “sang,” the latter for shipment to China, where it was said to be worth its weight in silver.",
+    "Nothing of this was said to the Indians, who might not have been satisfied with such an arrangement.",
+    "Wafford and other old western Cherokee, and recent Cherokee delegates; by some this is said to have been a Mexican patent, but it is probably the one given by Texas."
+   ],
+   "mentions": [
+    "Boudinot",
+    "Bowl",
+    "Captain James Robertson",
+    "Captain John Stuart",
+    "Captain Juan Pardo",
+    "Cherokee Nation",
+    "Colonel Arthur Campbell",
+    "Colonel Morgan",
+    "Colonel Thomas",
+    "Creek Nation",
+    "Dr Thomas Walker",
+    "Garcilaso",
+    "General Albert Pike",
+    "General Arbuckle",
+    "General Coffee",
+    "General Griffith Rutherford",
+    "General Jackson",
+    "Georgia",
+    "Governor Blount",
+    "Haywood",
+    "John Ross",
+    "Kentucky",
+    "Mississippi",
+    "Mr James Blythe",
+    "Nashville",
+    "Prince George",
+    "Sequoya",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -694,6 +838,13 @@
      "from_label": "Chapter 3"
     },
     {
+     "name": "Delawares",
+     "also": [],
+     "line": "…at any time in their history from 20,000 to 25,000 persons, almost nothing has yet been written of their history or general ethnology, as compared with the literature of such northern tribes as the Delawares, the Iroquois, or the Ojibwa.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
      "name": "Adair",
      "also": [],
      "line": "Adair’s attempt to connect the name Cherokee with their word for fire, atsila , is an error founded upon imperfect knowledge of the language.",
@@ -708,9 +859,9 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Lawson",
+     "name": "Biedma",
      "also": [],
-     "line": "As Lawson was a surveyor his figures may be considered reliable.",
+     "line": "First is the very brief, but evidently truthful (Spanish) report of Biedma, an officer of the expedition, presented to the King in 1544, immediately after the return to Spain.",
      "from": 12,
      "from_label": "Chapter 11"
     },
@@ -722,27 +873,6 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Brinton",
-     "also": [],
-     "line": "B., The Cherokee an Iroquoian Language, Washington, 1887 (MS in the archives of the Bureau of American Ethnology). ↑ 3 Heckewelder, John, Indian Nations of Pennsylvania, pp. 47–49, ed. 1876. ↑ 4 Brinton, D.",
-     "from": 11,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Lederer",
-     "also": [],
-     "line": "From a remark in Lederer it is probable that the Cherokee were assisted also by some of the piedmont tribes hostile to the Powhatan.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Biedma",
-     "also": [],
-     "line": "First is the very brief, but evidently truthful (Spanish) report of Biedma, an officer of the expedition, presented to the King in 1544, immediately after the return to Spain.",
-     "from": 12,
-     "from_label": "Chapter 11"
-    },
-    {
      "name": "President Jackson",
      "also": [],
      "line": "This much accomplished, Mr. Schermerhorn departed for the Cherokee country, armed with an address from President Jackson in which the great benefits of removal were set forth to the Cherokee.",
@@ -750,16 +880,9 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Cheraw",
+     "name": "Brinton",
      "also": [],
-     "line": "…of Xuala is the territory of the Suwali or Sara Indians, better known later as Cheraw, who lived in early times in the piedmont country about the head of Broad river in North Carolina, adjoining the Cherokee, who still remember them under…",
-     "from": 12,
-     "from_label": "Chapter 11"
-    },
-    {
-     "name": "Winsor",
-     "also": [],
-     "line": "G., in Winsor, Justin, Narrative and Critical History of America, II , pp. 260, 278; Boston, 1886. ↑ 37 Narrative of Pardo’s expedition by Martinez, about 1568, Brooks manuscripts. ↑ 38 Vandera narrative, 1569, in French, B.",
+     "line": "B., The Cherokee an Iroquoian Language, Washington, 1887 (MS in the archives of the Bureau of American Ethnology). ↑ 3 Heckewelder, John, Indian Nations of Pennsylvania, pp. 47–49, ed. 1876. ↑ 4 Brinton, D.",
      "from": 11,
      "from_label": "Chapter 10"
     },
@@ -773,11 +896,25 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Prophet",
+     "name": "Cheraw",
      "also": [],
-     "line": "…to admit this principle led him to take active steps to unite the tribes upon that basis, in which he was seconded by his brother, the Prophet, who supplemented Tecumtha’s eloquence with his own claims to supernatural revelation.",
+     "line": "…of Xuala is the territory of the Suwali or Sara Indians, better known later as Cheraw, who lived in early times in the piedmont country about the head of Broad river in North Carolina, adjoining the Cherokee, who still remember them under…",
      "from": 12,
      "from_label": "Chapter 11"
+    },
+    {
+     "name": "Lederer",
+     "also": [],
+     "line": "From a remark in Lederer it is probable that the Cherokee were assisted also by some of the piedmont tribes hostile to the Powhatan.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Winsor",
+     "also": [],
+     "line": "G., in Winsor, Justin, Narrative and Critical History of America, II , pp. 260, 278; Boston, 1886. ↑ 37 Narrative of Pardo’s expedition by Martinez, about 1568, Brooks manuscripts. ↑ 38 Vandera narrative, 1569, in French, B.",
+     "from": 11,
+     "from_label": "Chapter 10"
     },
     {
      "name": "Pontiac",
@@ -787,12 +924,66 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Sibley",
+     "name": "Col. Hist",
      "also": [],
-     "line": "…1804, an appropriation was made for taking preliminary steps toward such a result. 250 There were probably but few Cherokee on the Arkansas at this time, as they are not mentioned in Sibley’s list of tribes south of that river in 1805.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "line": "Col. Hist., VIII , 314, 1857 (misprint for Cherokees ).",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Lawson",
+     "also": [],
+     "line": "As Lawson was a surveyor his figures may be considered reliable.",
+     "from": 12,
+     "from_label": "Chapter 11"
     }
+   ],
+   "words": 32011,
+   "passages": [
+    "Ettwein, another Moravian writer, says the Delawares called “the western country” Alligewenork, meaning a warpath, and called the river Alligewi Sipo.",
+    "Two months later, in Alabama, the Spaniards reached a river so swollen by rains that they were obliged to wait six days before they could cross (Elvas).",
+    "The cow is called wa′ka by the Cherokee and waga by the Creeks, indicating that their first knowledge of it came through the Spaniards."
+   ],
+   "mentions": [
+    "Americans",
+    "Ata-kullakulla",
+    "Captain James Robertson",
+    "Captain John Stuart",
+    "Captain Juan Pardo",
+    "Cherokee Nation",
+    "Chickasaw",
+    "Colonel Arthur Campbell",
+    "Colonel Morgan",
+    "Colonel William Holland Thomas",
+    "Creek Nation",
+    "Drake",
+    "Garcilaso",
+    "General Coffee",
+    "General Griffith Rutherford",
+    "General Jackson",
+    "General Wayne",
+    "General White",
+    "Georgia",
+    "Haywood",
+    "John Ross",
+    "Kentucky",
+    "Major Ridge",
+    "Mississippi",
+    "Mr Allen Ross",
+    "Mr Thomas Robinson",
+    "Nashville",
+    "Notwithstanding",
+    "Oconostota",
+    "Pickett",
+    "Ranjel",
+    "Royce",
+    "Sequoya",
+    "Sir William Johnson",
+    "Spaniards",
+    "Tecumtha",
+    "Tuscarora",
+    "Uchee Indians",
+    "United States"
    ]
   },
   {
@@ -822,6 +1013,49 @@
      "from": 13,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 5045,
+   "passages": [
+    "As soon as we came into it, they placed our Englishmen near the king, it being my fortune to sit next him, having his great general or war captain on my other hand.",
+    "Even the Creek war, in which many of their warriors took a prominent part, was already nearly forgotten some years ago.",
+    "His fund of Cherokee geographic information thus acquired was found to be invaluable."
+   ],
+   "mentions": [
+    "Adair",
+    "Americans",
+    "Carolina",
+    "Cheowa",
+    "Cherokee Nation",
+    "Colonel Thomas",
+    "Colonel William Holland Thomas",
+    "Creek Nation",
+    "Delawares",
+    "General White",
+    "Georgia",
+    "Haywood",
+    "Lawson",
+    "Mississippi",
+    "New York",
+    "Notwithstanding",
+    "Osage",
+    "Pontiac",
+    "Sequoya",
+    "Tuscarora",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 891,
+   "passages": [
+    "At last it seemed to be time, and they sent out the Buzzard and told him to go and make ready for them.",
+    "It was too hot this way, and Tsiska′gĭlĭ′, the Red Crawfish, had his shell scorched a bright red, so that his meat was spoiled; and the Cherokee do not eat it."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Uchee Indians"
    ]
   },
   {
@@ -829,19 +1063,24 @@
    "label": "Chapter 14",
    "people": [
     {
-     "name": "Uksu",
-     "also": [],
-     "line": "Now no more of the birds would venture, and so the little Uksu′hĭ snake, the black racer, said he would go through the water and bring back some fire.",
-     "from": 15,
-     "from_label": "Chapter 14"
-    },
-    {
      "name": "Water Spider",
      "also": [],
      "line": "She put one little coal of fire into her bowl, and came back with it, and ever since we have had fire, and the Water Spider still keeps her tusti bowl.",
      "from": 15,
      "from_label": "Chapter 14"
+    },
+    {
+     "name": "Uksu",
+     "also": [],
+     "line": "Now no more of the birds would venture, and so the little Uksu′hĭ snake, the black racer, said he would go through the water and bring back some fire.",
+     "from": 15,
+     "from_label": "Chapter 14"
     }
+   ],
+   "words": 691,
+   "passages": [
+    "The Raven offered, and because he was so large and strong they thought he could surely do the work, so he was sent first.",
+    "He came back, and the great blacksnake, Gûle′gĭ, “The Climber,” offered to go for fire."
    ]
   },
   {
@@ -856,19 +1095,28 @@
      "from_label": "Chapter 15"
     },
     {
-     "name": "Selu",
-     "also": [],
-     "line": "The father’s name was Kana′tĭ (The Lucky Hunter), and his wife was called Selu (Corn).",
-     "from": 16,
-     "from_label": "Chapter 15"
-    },
-    {
      "name": "Wild Boy",
      "also": [],
      "line": "One day the Wild Boy said to his brother, “I wonder where our father gets all that game; let’s follow him next time and find out.",
      "from": 16,
      "from_label": "Chapter 15"
+    },
+    {
+     "name": "Selu",
+     "also": [],
+     "line": "The father’s name was Kana′tĭ (The Lucky Hunter), and his wife was called Selu (Corn).",
+     "from": 16,
+     "from_label": "Chapter 15"
     }
+   ],
+   "words": 4428,
+   "passages": [
+    "The father’s name was Kana′tĭ (The Lucky Hunter), and his wife was called Selu (Corn).",
+    "When Kana′tĭ came home at last, he looked around, but could not see Selu anywhere, and asked the boys where was their mother.",
+    "The boys stayed with their parents seven days and then went on toward the Darkening land, where they are now."
+   ],
+   "mentions": [
+    "Uchee Indians"
    ]
   },
   {
@@ -881,7 +1129,24 @@
      "line": "The Deer next held a council under their chief, the Little Deer, and after some talk decided to send rheumatism to every hunter who should kill one of them unless he took care to ask their pardon for the offense.",
      "from": 17,
      "from_label": "Chapter 16"
+    },
+    {
+     "name": "Man",
+     "also": [],
+     "line": "After each in turn had complained of the way in which Man killed their friends, ate their flesh, and used their skins for his own purposes, it was decided to begin war at once against him.",
+     "from": 17,
+     "from_label": "Chapter 16"
     }
+   ],
+   "words": 1329,
+   "passages": [
+    "After each in turn had complained of the way in which Man killed their friends, ate their flesh, and used their skins for his own purposes, it was decided to begin war at once against him.",
+    "Next came the Fishes and Reptiles, who had their own complaints against Man.",
+    "It was decided that each in turn should give an opinion, and then they would vote on the question as to whether or not Man was guilty."
+   ],
+   "mentions": [
+    "General White",
+    "Uchee Indians"
    ]
   },
   {
@@ -896,19 +1161,25 @@
      "from_label": "Chapter 17"
     },
     {
-     "name": "Moon",
-     "also": [],
-     "line": "She said to her brother, the Moon, “My grandchildren are ugly; they grin all over their faces when they look at me.",
-     "from": 18,
-     "from_label": "Chapter 17"
-    },
-    {
      "name": "Men",
      "also": [],
      "line": "Men were seized in their fields or going along the road, women were taken from their wheels and children from their play.",
      "from": 7,
      "from_label": "Chapter 6"
+    },
+    {
+     "name": "Moon",
+     "also": [],
+     "line": "She said to her brother, the Moon, “My grandchildren are ugly; they grin all over their faces when they look at me.",
+     "from": 18,
+     "from_label": "Chapter 17"
     }
+   ],
+   "words": 1249,
+   "passages": [
+    "They went for help to the Little Men, who said the only way to save themselves was to kill the Sun.",
+    "The Little Men told them they must take a box with them, and when they got to Tsûsginâ′ĭ they would find all the ghosts at a dance.",
+    "In a little while the girl came to life again and begged to be let out of the box, but they made no answer and went on."
    ]
   },
   {
@@ -922,6 +1193,125 @@
      "from": 19,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 734,
+   "passages": [
+    "After the others the little Mole tried to reach it by going under the ground, but the Dagûlʻkû saw his track and killed him as he came out.",
+    "He traveled southward until he came to the mountains on the border of the tobacco country."
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 400,
+   "passages": [
+    "The Sun came out of this door from the east and climbed along on the inside of the arch."
+   ],
+   "mentions": [
+    "Sun"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 683,
+   "passages": [
+    "The next night when the Moon came up in the sky his face was covered with spots, and then his sister knew he was the one who had been coming to see her.",
+    "The great Thunder and his sons, the two Thunder boys, live far in the west above the sky vault."
+   ],
+   "mentions": [
+    "Man",
+    "Moon",
+    "Sun"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 305,
+   "passages": [
+    "The next night, and the next, they saw the lights again moving along the ridge, and after talking over the matter decided to go on the morrow and try to learn the cause."
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 374,
+   "passages": [
+    "They began a dance—some say it was the Feather dance—and went round and round the townhouse, praying to the spirits to help them."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 129,
+   "passages": [
+    "They examined the ground and found the tracks of a dog, so the next night they watched, and when the dog came from the north and began to eat the meal out of the bowl they sprang out and whipped him."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 293,
+   "passages": [
+    "He said he was not, and Une′ʻlănûñ′hĭ then asked him if he would like to have her back again, to which he eagerly answered yes."
+   ],
+   "mentions": [
+    "Sun"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 521,
+   "passages": [
+    "The U′laʻgû′ came and carried off the squirrel with the string hanging to it, but darted away so swiftly through the air that it was out of sight in a moment.",
+    "They followed it along a ridge to the east until they came near where Franklin now is, when, on looking across the valley to the other side, they saw the nest of the U′laʻgû′ in a large cave in the rocks."
+   ],
+   "mentions": [
+    "Carolina"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 288,
+   "passages": [
+    "He looked and saw that the dog’s neck had the skin worn off so that the bones stuck out."
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 2669,
+   "passages": [
+    "In a ball game between the birds and the fourfooted animals (see story) the Bat, which took sides with the birds, is said to have won the victory for his party by his superior dodging abilities.",
+    "One of the seven gentes of the tribe is named from it (Ani′-Kawĭ′, “Deer People”).",
+    "The dog ( giʻlĭ′ ), although as much a part of Indian life among the Cherokee as in other tribes, hardly appears in folklore."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Creek Nation",
+    "Deer",
+    "General White",
+    "Kana",
+    "Man",
+    "Uchee Indians"
    ]
   },
   {
@@ -935,6 +1325,10 @@
      "from": 29,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 481,
+   "passages": [
+    "The Otter challenged him to try it; so they went up along the river until they saw several ducks in the water and managed to get near without being seen."
    ]
   },
   {
@@ -948,6 +1342,15 @@
      "from": 13,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 816,
+   "passages": [
+    "They had heard a great deal about the Otter, who lived so far up the creek that he seldom came down to visit the other animals.",
+    "When the paddle was finished the Rabbit began to cut away the bushes so as to make a clean trail down to the river."
+   ],
+   "mentions": [
+    "General White",
+    "Otter"
    ]
   },
   {
@@ -968,6 +1371,28 @@
      "from": 31,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 525,
+   "passages": [
+    "He told the Cricket just what to do and then went on about some other mischief.",
+    "But all this time, as he wound the string around, he was clipping off the hair close to the roots, and the Possum never knew it."
+   ],
+   "mentions": [
+    "General White",
+    "Rabbit",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 381,
+   "passages": [
+    "The Turkeys were very doubtful, but finally went with him to where the Wildcat was lying in the road as if dead."
+   ],
+   "mentions": [
+    "Rabbit"
    ]
   },
   {
@@ -981,6 +1406,54 @@
      "from": 5,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 681,
+   "passages": [
+    "No one thought the Terrapin anything but a slow traveler, but he was a great warrior and very boastful, and the two were always disputing about their speed.",
+    "But before he got up the mountain he saw the Terrapin go over the ridge ahead of him."
+   ],
+   "mentions": [
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 705,
+   "passages": [
+    "They said, “That tricky Rabbit steals our water at night,” so they made a wolf of pine gum and tar and set it up by the well to scare the thief.",
+    "However the wolf and the fox suspected her of theft and hit on the following plan to detect her: They made a wolf of tar and placed it near the well."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 399,
+   "passages": [
+    "The Possum thought this a fine plan, so they started off together to the next town."
+   ],
+   "mentions": [
+    "Possum",
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 35",
+   "people": [],
+   "words": 184,
+   "passages": [
+    "They had beans in the pot, but there was no grease for them, so the Bear cut a slit in his side and let the oil run out until they had enough to cook the dinner."
+   ],
+   "mentions": [
+    "General White",
+    "Rabbit"
    ]
   },
   {
@@ -994,6 +1467,13 @@
      "from": 16,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 278,
+   "passages": [
+    "They knew that the Rabbit was a great song leader, and they wanted to learn the latest dance, so they agreed and made a ring about him while he got ready."
+   ],
+   "mentions": [
+    "Rabbit"
    ]
   },
   {
@@ -1007,6 +1487,62 @@
      "from": 12,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 503,
+   "passages": [
+    "They told him where to find him, and the Rabbit set out and at last came to Flint’s house.",
+    "When it was over, Flint stretched out to rest and the Rabbit got some heavy sticks and his knife and cut out a mallet and wedge."
+   ],
+   "mentions": [
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 352,
+   "passages": [
+    "They thought that all right, so the Rabbit went into the thicket, but he was gone so long that at last the animals suspected he must be up to one of his tricks."
+   ],
+   "mentions": [
+    "Deer",
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 435,
+   "passages": [
+    "He kept on running and jumping up at the vine until the Deer came along and asked him what he was doing?"
+   ],
+   "mentions": [
+    "Deer",
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 212,
+   "passages": [
+    "So they went back to get a good start, and when the Deer gave the word Kû! they ran for the stream, and the Rabbit made one jump and landed on the other side."
+   ],
+   "mentions": [
+    "Deer",
+    "Rabbit"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 119,
+   "passages": [
+    "It was decided to burn him, so they caught the Mink, built a great fire, and threw him into it."
    ]
   },
   {
@@ -1020,6 +1556,24 @@
      "from": 19,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 324,
+   "passages": [
+    "The Mole came along, and finding him in such low condition asked what was the trouble."
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 459,
+   "passages": [
+    "Soon the news went around that the Terrapin had killed the Wolf and was using his ears for spoons."
+   ],
+   "mentions": [
+    "Possum",
+    "Terrapin",
+    "Wolves"
    ]
   },
   {
@@ -1033,6 +1587,48 @@
      "from": 45,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 399,
+   "passages": [
+    "“That’s fine,” said the Groundhog, and went over to the next tree and started the second song."
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 109,
+   "passages": [
+    "After a time she came back and reported that she had found a country where the mast was “up to our ankles” on the ground."
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 307,
+   "passages": [
+    "He then hurried back to Kana′tĭ, who sent the Terrapin after a great doctor who lived in the west to save the wounded wolf."
+   ],
+   "mentions": [
+    "Kana",
+    "Terrapin"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 2606,
+   "passages": [
+    "The nuthatch ( Sitta carolinensis ) is called tsulie′na (deaf), and is supposed to be without hearing, possibly on account of its fearless disregard for man’s presence.",
+    "The Eagle dance was held on the night of the same day on which the feathers were brought in, all the necessary arrangements having been made beforehand.",
+    "According to the Wahnenauhi manuscript, it is said also that a buzzard feather placed over the cabin door will keep out witches."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "John Ross",
+    "Sun"
    ]
   },
   {
@@ -1046,6 +1642,16 @@
      "from": 28,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 824,
+   "passages": [
+    "At last they reached the top, and creeping along the limb to where the Eagle captain sat they asked to be allowed to join in the game.",
+    "The Eagle, the Hawk, and the others consulted, and at last it was decided to make some wings for the little fellows."
+   ],
+   "mentions": [
+    "Deer",
+    "General White",
+    "Terrapin"
    ]
   },
   {
@@ -1059,6 +1665,14 @@
      "from": 50,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 333,
+   "passages": [
+    "But the Turkey was not satisfied and told the others there must be some trick about it."
+   ],
+   "mentions": [
+    "Rabbit",
+    "Terrapin"
    ]
   },
   {
@@ -1072,6 +1686,13 @@
      "from": 51,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 201,
+   "passages": [
+    "The Turkey had not a good voice, so he asked the Grouse to give him lessons."
+   ],
+   "mentions": [
+    "Turkey"
    ]
   },
   {
@@ -1085,6 +1706,10 @@
      "from": 52,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 256,
+   "passages": [
+    "When they looked they found a hole in the snake’s head where the Kingfisher had pierced it with a slender tugălû′nă fish, which he carried in his bill like a lance."
    ]
   },
   {
@@ -1098,6 +1723,126 @@
      "from": 53,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 240,
+   "passages": [
+    "So the Terrapin let him have the whistle and the Partridge walked around blowing on it in fine fashion."
+   ],
+   "mentions": [
+    "Terrapin",
+    "Turkey"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 243,
+   "passages": [
+    "The Raccoon ran his best and managed to reach a tree by the river side before the Wolf came up."
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 235,
+   "passages": [
+    "No mast (fallen nuts) could be found in the woods, and they were near starvation when a Pheasant discovered a holly tree, loaded with red berries, of which the Pheasant is said to be particularly fond."
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 440,
+   "passages": [
+    "The Hummingbird was so swift—almost like a flash of lightning—and the Crane so slow and heavy, that she felt sure the Hummingbird would win."
+   ],
+   "mentions": [
+    "Hummingbird"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 530,
+   "passages": [
+    "At last a suitor came to ask the mother for the girl, but the widow told him that only a good hunter could have her daughter.",
+    "He was gone again until night, and returned at last with only a handful of scraps that he had found where some hunters had cut up a deer."
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 57",
+   "people": [],
+   "words": 431,
+   "passages": [
+    "The next morning the widow gave her new son-in-law a hoe and sent him out to the cornfield."
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 58",
+   "people": [],
+   "words": 120,
+   "passages": [
+    "He lost his pride at the same time, so that he is willing enough now to eat carrion for a living."
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 280,
+   "passages": [
+    "No one knew him, but they thought he had come from one of the farther Cherokee towns."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 292,
+   "passages": [
+    "He came to the place where he had first met the hunter, and found him already there, still in buzzard form, awaiting him."
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 1514,
+   "passages": [
+    "Certain smells, as that of the wild parsnip, and certain songs, as those of the Unika′wĭ or Townhouse dance, are offensive to the snakes and make them angry.",
+    "From the lower half of the body, thought to be the fattest portion, the oil is extracted and is in as great repute among the Indians for rheumatism and sore joints as among the white mountaineers.",
+    "The small greensnake is called sălikwâ′yĭ , the same name being also applied to a certain plant, the Eryngium virginianum , or bear grass, whose long, slender leaves bear some resemblance to a greensnake."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Men",
+    "Notwithstanding",
+    "Sun",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 62",
+   "people": [],
+   "words": 690,
+   "passages": [
+    "Of all the daring warriors who have started out in search of the Ulûñsû′tĭ only Âgăn-uni′tsĭ ever came back successful. 2 The East Cherokee still keep the one which he brought.",
+    "It will then go quietly to sleep and feel no hunger until it is again brought out to be consulted."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Men",
+    "Sun"
    ]
   },
   {
@@ -1111,6 +1856,126 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 942,
+   "passages": [
+    "Knowing this, the magician went first to a gap in the range on the far northern border of the Cherokee country.",
+    "Other places he tried, going always southward, and at last on Gahû′tĭ mountain he found the Uktena asleep.",
+    "The blood, too, as poisonous as the froth, poured from the Uktena’s wound and down the slope in a dark stream, but it ran into the trench and left him unharmed."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 494,
+   "passages": [
+    "The stranger stood up, and it was the Asga′ya Gi′găgeĭ, the Red Man of the Lightning."
+   ],
+   "mentions": [
+    "Man"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 487,
+   "passages": [
+    "The frightened hunter got down again at once and started to run; but the snake had heard the noise and turned quickly and was after him.",
+    "The uksu′hĭ gave one gasp almost as if it had been wounded, loosened its coil, and glided swiftly away through the bushes, leaving the hunter, bruised but not disabled, to make his way home to Hickory-log."
+   ],
+   "mentions": [
+    "Georgia"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 831,
+   "passages": [
+    "It came to pass after a while that not a hunter about Cohutta would venture near the mountain for dread of the Ustû′tlĭ.",
+    "Then he cautiously climbed to the top and looked over and saw the Ustû′tlĭ still slowly working its way toward the summit."
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 172,
+   "passages": [
+    "For a long time the people did not know it was there, but when at last they found out about it they were afraid to live in the valley, so that it was deserted even while still Indian country."
+   ],
+   "mentions": [
+    "Carolina"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 386,
+   "passages": [
+    "Next morning he refused to eat any breakfast, but went off hungry to the woods and was gone all day."
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 243,
+   "passages": [
+    "When evening came they found a good camping place and lighted a fire to prepare their supper."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 420,
+   "passages": [
+    "They then told him that the Black Rattlesnake would go home with him and coil up just outside the door in the dark."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 2133,
+   "passages": [
+    "The common green frog is called walâ′sĭ , and among the Cherokee, as among uneducated whites, the handling of it is thought to cause warts, which for this reason are called by the same name, walâ′sĭ .",
+    "The water dog ( tsuwă′ , mud puppy, Menopoma or Protonopsis ) is a very large lizard, or rather salamander, frequenting muddy water.",
+    "The large horned beetle ( Dynastes tityus ?) is called tsistû′na , “crawfish,” aʻwĭ′ , “deer,” or gălăgi′na , “buck,” on account of its branching horns."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Possum",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 72",
+   "people": [],
+   "words": 102,
+   "passages": [
+    "Brass won, as he always did, and the yellow stripes on the Bullfrog’s head show where the gambler’s fingers scratched him."
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 73",
+   "people": [],
+   "words": 393,
+   "passages": [
+    "At last he made a trumpet from the handle of a gourd and hid himself after night near the spring until the old woman came down for water."
    ]
   },
   {
@@ -1124,6 +1989,10 @@
      "from": 75,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 86,
+   "passages": [
+    "The next day they were surprised by the enemy and the hunter who had sneered at the Katydid was killed."
    ]
   },
   {
@@ -1144,6 +2013,34 @@
      "from": 62,
      "from_label": "Chapter 61"
     }
+   ],
+   "words": 2138,
+   "passages": [
+    "He traveled long toward the west, asking of every one he met where Thunder lived, until at last they began to tell him that it was only a little way ahead.",
+    "They live beyond here in the Darkening land, and I have sent for them.",
+    "They brought their dog—the Horned Green Beetle—and hurried after the gambler."
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 586,
+   "passages": [
+    "The Cherokee call it Tlă′nuwâ′ĭ, “the place of the Tlă′nuwă,” or great mythic hawk.",
+    "He pulled the young ones out of the nest and threw them over the cliff into the deep water below, where a great Uktena serpent that lived there finished them."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 470,
+   "passages": [
+    "He climbed down from the tree and went to his home in the settlement, but when he looked in his pack for the feather he found a stone instead."
    ]
   },
   {
@@ -1157,19 +2054,295 @@
      "from": 79,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 1281,
+   "passages": [
+    "She used to range all over the mountains about the heads of the streams and in the dark passes of Nantahala, always hungry and looking for victims.",
+    "It was rather a pretty song, but it chilled his blood, for he knew it was the liver eater, and he hurried away, silently, before she might see him.",
+    "Then they caught the Utsŭ′ʻgĭ and cut off its tongue, so that ever since its tongue is short and everybody knows it is a liar."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 797,
+   "passages": [
+    "While he was looking across he saw an old man walking about on the opposite ridge, with a cane that seemed to be made of some bright, shining rock.",
+    "He could not bear to look upon a menstrual woman, and if they could find seven menstrual women to stand in the path as he came along the sight would kill him."
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 80",
+   "people": [],
+   "words": 472,
+   "passages": [
+    "As they came down it swallowed one with a single snap of its jaws and dived with him to the bottom of the river."
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 81",
+   "people": [],
+   "words": 281,
+   "passages": [
+    "Although all the Cherokee know that it is there, no one has ever seen it, for the way is so difficult that only the animals know how to reach it."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 82",
+   "people": [],
+   "words": 251,
+   "passages": [
+    "The North pleaded hard, and said that if they would let him have their daughter he would take her back to his own country, so at last they consented."
    ]
   },
   {
    "chapter": 84,
    "label": "Chapter 83",
-   "people": [
-    {
-     "name": "Ice Man",
-     "also": [],
-     "line": "At last some one said there was a man living in a house of ice far in the north who could put out the fire, so messengers were sent, and after traveling a long distance they came to the ice house and found the Ice Man at home.",
-     "from": 84,
-     "from_label": "Chapter 83"
-    }
+   "people": [],
+   "words": 457,
+   "passages": [
+    "The next day while they were all watching about the fire there came a wind from the north, and they were afraid, for they knew that it came from the Ice Man."
+   ],
+   "mentions": [
+    "Man"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 84",
+   "people": [],
+   "words": 336,
+   "passages": [
+    "He returned home and told his story, and all the people knew that he had seen Selu, the wife of Kana′tĭ."
+   ],
+   "mentions": [
+    "Kana",
+    "Selu"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 520,
+   "passages": [
+    "The panther asked him where he was going, and the man said that he was looking for a deer.",
+    "After a while the others who had been out came in with the deer they had taken, and the dance began."
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 391,
+   "passages": [
+    "The Cherokee asked them why they did not defend themselves, but they said they could not, because they did not know how."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 742,
+   "passages": [
+    "So they fasted seven days, and on the seventh morning all the Ani′-Tsâ′gûhĭ left the settlement and started for the mountains as the boy led the way.",
+    "Ani′-Tsâ′gûhĭ, Ani′-Tsâ′gûhĭ, akwandu′li e′lanti′ ginûn′ti, Ani′-Tsâ′gûhĭ, Ani′-Tsâ′gûhĭ, akwandu′li e′lanti′ ginûn′ti—Yû!"
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "General White"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 1211,
+   "passages": [
+    "The bear turned and started to run the other way, and the hunter followed, shooting one arrow after another into it without bringing it down.",
+    "When the dance and the council were over, they began to go home, excepting the White Bear chief, who lived there, and at last the hunter and the bear went out together.",
+    "Soon they heard the hunters coming up the mountain, and then the dogs found the cave and began to bark."
+   ],
+   "mentions": [
+    "General White",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 621,
+   "passages": [
+    "But there was one young fellow who laughed at the whole story, and said that he was not afraid of anything in Valley river, as he would show them.",
+    "Down the trail he went and out upon the ledge of rock, singing in high spirits: Tlanu′sĭ găne′ga digi′găge Dakwa′nitlaste′stĭ."
+   ],
+   "mentions": [
+    "Carolina"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 2546,
+   "passages": [
+    "They were invisible excepting when they wanted to be seen, and then they looked and spoke just like other Indians.",
+    "After several weeks he came back and said that the Little People had found him and taken him to one of their caves and tended him until he was cured.",
+    "He waded across and turned to look back, but the Little People were gone and the creek was a deep river."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cherokee Nation",
+    "Georgia",
+    "People",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 577,
+   "passages": [
+    "Those of Anisgayâ′yĭ town came all together into their townhouse and prayed and fasted for six days.",
+    "Now they were frightened, and despite the warning some of them screamed out."
+   ],
+   "mentions": [
+    "Cheowa",
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 745,
+   "passages": [
+    "From the dress and language of the stranger the Nĭkwăsĭ′ people thought him a chief who had come with reinforcements from the Overhill settlements in Tennessee.",
+    "Then he knew that they were the Nûñnĕ′hĭ, who had come to help their friends, the Cherokee."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 2023,
+   "passages": [
+    "She gave only one look and ran back to the house, crying, Usga′sĕʻti′yu!",
+    "The girl wanted to be with her husband, so, after telling her mother good-bye, she took up the child and they went off together to Tsunegûñ′yĭ.",
+    "They came to the place early the next morning, but Tsulʻkălû′ and his family were already gone."
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 828,
+   "passages": [
+    "They seemed just like Cherokee from another settlement, and after a friendly meeting they took up a part of the goods to be carried, and the two parties started back together for Tsuwaʻtel′da.",
+    "The mountain people told them that there was another town, of a different people, above them in the same mountain, and still farther above, at the very top, lived the Ani′-Hyûñtĭkwălâ′skĭ (the Thunders)."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 95",
+   "people": [],
+   "words": 1250,
+   "passages": [
+    "Tsuwe′năhĭ was very glad of the chance, because he was ashamed to go back to his own town; so he went with the stranger, who took him to Tsuwaʻtel′da (Pilot knob).",
+    "They went off together to the woods, where they made a camp, and then Tsuwe′năhĭ went on ahead, saying he would be back soon.",
+    "Now others wanted to go, but Tsuwe′năhĭ told them they must first fast seven days, while he went ahead to prepare everything, and then he would come and bring them."
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 1122,
+   "passages": [
+    "They went on until the trail came to a large stream which he knew for Tallulah river.",
+    "They went only a short distance and came to a rock cave close under Ugûñ′yĭ (Tallulah falls).",
+    "“This is my brother,” said the woman, and he came in and sat down upon the turtle, which again rose up and stretched out its claws."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "People",
+    "Thunder"
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 97",
+   "people": [],
+   "words": 343,
+   "passages": [
+    "It happened once that two men, going down the river in a canoe, as they came near this place saw the water circling rapidly ahead of them."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Ûñtsaiyĭ"
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 98",
+   "people": [],
+   "words": 675,
+   "passages": [
+    "His wife and children and brother begged him to stay, but he said that he could not; it was either life with the Immortals or death with his own people—and after some further talk he rose to go.",
+    "Here it was said that he lived, so the Cherokee called it Yahulâ′ĭ and called the stream by the same name."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Georgia"
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 99",
+   "people": [],
+   "words": 763,
+   "passages": [
+    "They were not so kind to each other in the old times as they are now, because they were afraid of the witches that came to torment dying people.",
+    "They went on until they came to a settlement with a great many houses, and women going about their work and children playing."
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 100",
+   "people": [],
+   "words": 481,
+   "passages": [
+    "At last the whites left a jug of whisky and a dipper near a spring frequented by the Indians.",
+    "The Indian, in like manner, found the ulûñsû′tĭ where the white man had thrown it."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Sequoya",
+    "Uchee Indians"
    ]
   },
   {
@@ -1197,6 +2370,86 @@
      "from": 102,
      "from_label": "Chapter 101"
     }
+   ],
+   "words": 2294,
+   "passages": [
+    "The Buffalo dance of the Iroquois is traditionally said to have had its origin in an expedition against the Cherokee.",
+    "Fig. 2 —Ancient Iroquois wampum belts. 3 Concealing themselves in the neighborhood, they sent one of their number into the town to announce their coming.",
+    "Holding the belts over his arm while speaking, Hard-mush told of the original treaty with the Iroquois, and explained the meaning of each belt in turn."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cherokee Nation",
+    "Colonel Morgan",
+    "Colonel William Holland Thomas",
+    "John Ross",
+    "Kentucky",
+    "New York",
+    "Notwithstanding",
+    "Osage",
+    "Sequoya",
+    "Sir William Johnson",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 102",
+   "people": [],
+   "words": 486,
+   "passages": [
+    "Hiadeoni reached the confines of the Cherokee country in safety and alone.",
+    "It was late when he came to a lodge, standing remote from the rest, on his course homeward."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Iroquois",
+    "Seneca"
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 103",
+   "people": [],
+   "words": 896,
+   "passages": [
+    "Accordingly, they approached very near to Keeowhee, about half a mile below the late Fort Prince George.",
+    "As the Mohawks were allies and not known to molest any of the traders in the paths and woods, he ought to have observed a strict neutrality.",
+    "The company gave the war signal, and the Mohawks, bounding up, bravely repeated it; but, by their sudden spring from under thick cover, their arms were useless."
+   ],
+   "mentions": [
+    "Adair",
+    "Prince George",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 104",
+   "people": [],
+   "words": 499,
+   "passages": [
+    "When the Cherokee reached their own country they gave the boys to an old man, whose sons had been killed by the Seneca.",
+    "It was so long ago that they were not quite sure, and besides they were dressed now like Cherokee, so they thought it safer to wait until dark."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Seneca"
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 105",
+   "people": [],
+   "words": 1297,
+   "passages": [
+    "He killed the first one that came up, but when he tried to shoot the next one the bow broke and the Cherokee got him.",
+    "When they gave the word to start Ganogwioeoñ pulled the rope away from the old man and broke through the line and ran until he had left them all out of sight.",
+    "That day he reached home.—Arranged from Curtin, Seneca manuscript."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Seneca"
    ]
   },
   {
@@ -1210,6 +2463,19 @@
      "from": 107,
      "from_label": "Chapter 106"
     }
+   ],
+   "words": 1097,
+   "passages": [
+    "They traveled until they came to the great ridge on the border of the Cherokee country, and then they knew their enemies were on the lookout on the other side.",
+    "The door opened again of itself, and Hatcinoñdoñ followed the two Sky People until they brought him to the place where he had slept, and there left him.",
+    "Once two of the Cherokee came and sat on the log and he could hear them talking about him, but they did not know that he was inside."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "People",
+    "Seneca",
+    "Sun",
+    "Thunder"
    ]
   },
   {
@@ -1223,6 +2489,46 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 432,
+   "passages": [
+    "On the way they met another war party headed for the south, and the Cherokee killed them all and took their scalps."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cheowa",
+    "Cherokee Nation",
+    "Iroquois",
+    "Seneca"
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 108",
+   "people": [],
+   "words": 437,
+   "passages": [
+    "On coming near the border of the Cherokee country they met some hunters of that tribe to whom they told their purpose."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Iroquois",
+    "Seneca"
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 109",
+   "people": [],
+   "words": 940,
+   "passages": [
+    "The Cherokee carried the women with them until they were within one day of the Cherokee towns.",
+    "He did not see them until they spoke, and at first could hardly believe that they were living women, because he knew that they had been taken by the Cherokee."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "People",
+    "Seneca"
    ]
   },
   {
@@ -1236,6 +2542,16 @@
      "from": 111,
      "from_label": "Chapter 110"
     }
+   ],
+   "words": 1763,
+   "passages": [
+    "Then the people went off out of sight, and said the words to invite Shadaʼge′a, the great eagle that lives in the clouds, to come down.",
+    "The young man was really his son, and when Gaʼnaʼ came to the house he recognized the woman as his wife who had been carried off long ago by the Cherokee.",
+    "They ran the first race, and when they reached the post the Seneca runner was just the measure of his body behind the other."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Seneca"
    ]
   },
   {
@@ -1249,6 +2565,109 @@
      "from": 112,
      "from_label": "Chapter 111"
     }
+   ],
+   "words": 1580,
+   "passages": [
+    "In March the trader sent Charleville ahead with several loads of skins, intending himself to follow with the Shawano a few months later.",
+    "‘What!’ said an aged Cherokee chief to Mr Barnwell, who had suggested the final preservation of the race by intermarriage with the whites.",
+    "On another occasion a small hunting party in the Smoky mountains heard the gobble of a turkey (in telling the story Swimmer gives a good imitation)."
+   ],
+   "mentions": [
+    "Adair",
+    "Carolina",
+    "Cherokee Nation",
+    "Chickasaw",
+    "Creek Nation",
+    "Delawares",
+    "Haywood",
+    "Iroquois",
+    "Kentucky",
+    "Nashville",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 112",
+   "people": [],
+   "words": 351,
+   "passages": [
+    "The people of Tĭkwăli′tsĭ town, on Tuckasegee, heard rumors that a war party under this leader had come in from the north and was lurking somewhere in the neighborhood."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Creek Nation",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 113",
+   "people": [],
+   "words": 543,
+   "passages": [
+    "The people of Kanuga sent for aid to the other settlements farther south, and a strong party was quickly raised to pursue the enemy and recover the captives.",
+    "The Cherokee at once followed as The Raven guided, and reached the place in seven days and found all the marks of a camp, but the enemy was already gone."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 114",
+   "people": [],
+   "words": 1072,
+   "passages": [
+    "He said nothing, but wondered much how it had come into possession of the Shawano.",
+    "It was decided to send ten of their bravest warriors, under the leadership of the gunstocker, to the next dance at Chilhowee, there to take their own method of reprisal.",
+    "They left the townhouse, and as they went out they met the Cowee men standing with their guns ready and their hatchets in their belts."
+   ],
+   "mentions": [
+    "Men",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 115",
+   "people": [],
+   "words": 266,
+   "passages": [
+    "The name can not be translated, but may possibly mean “the place of the Deer clan” (Ani′-Kawĭ′)."
+   ],
+   "mentions": [
+    "Americans",
+    "Carolina",
+    "Cherokee Nation",
+    "Deer",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 116",
+   "people": [],
+   "words": 1704,
+   "passages": [
+    "At the same time the Cherokee made peace with the Iroquois, and the long war with the northern tribes came to an end.",
+    "The Cherokee remember them as having lived east of the Blue ridge, the trail to their country leading across the gap at the head of Swannanoa river, east from Asheville.",
+    "The Ani′-Gilĭ′ are said to have been neighbors of the Anin′tsĭ or Natchez; the name may possibly be a Cherokee form for Congaree."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cheraw",
+    "Cherokee Nation",
+    "Colonel Thomas",
+    "Colonel William Holland Thomas",
+    "Delawares",
+    "Georgia",
+    "Iroquois",
+    "Lederer",
+    "Shawano",
+    "Tuscarora",
+    "Uchee Indians"
    ]
   },
   {
@@ -1290,6 +2709,298 @@
      "from": 12,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 4412,
+   "passages": [
+    "The Cherokee were called by them Tsal-gal′gi or Tsûlgûl′gi, a plural derivative from Tsa′lăgĭ′, the proper name of the tribe.",
+    "The Cherokee generally agree that the Natchez came to them from South Carolina, though some say that they came from the Creek country.",
+    "Notchy creek, a lower affluent of Tellico, in Monroe county, Tennessee, probably takes its name from these refugees."
+   ],
+   "mentions": [
+    "Adair",
+    "Alabama",
+    "Captain Juan Pardo",
+    "Carolina",
+    "Cherokee Nation",
+    "Chickasaw",
+    "Creek Nation",
+    "Georgia",
+    "Haywood",
+    "Iroquois",
+    "Kentucky",
+    "Mississippi",
+    "Osage",
+    "Sequoya",
+    "Shawano",
+    "Tsĭ",
+    "Uchee Indians",
+    "United States"
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 118",
+   "people": [],
+   "words": 147,
+   "passages": [
+    "The Cherokee received them as friends, and they stayed some time, and then returned to their home in the west."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Georgia",
+    "James Wafford"
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 119",
+   "people": [],
+   "words": 387,
+   "passages": [
+    "At last they came to the Mississippi, and crossed it by the help of those warriors who had been sent with them."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Mississippi",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 120",
+   "people": [],
+   "words": 663,
+   "passages": [
+    "The order was hereditary; in this respect peculiar, for among Indians seldom, and among the Cherokees never, does power pertain to any family as a matter of right.",
+    "His wife was remarkable for her beauty, and was forcibly abducted and violated by one of the Nicotani while he was absent on the chase."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Haywood",
+    "John Ross",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 121",
+   "people": [],
+   "words": 446,
+   "passages": [
+    "There was another great Cherokee warrior, named Dasiʻgiya′gĭ, or Shoe-boots, as the whites called him, who lived on Hightower creek, in Georgia."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Creek Nation",
+    "Georgia",
+    "Shawano"
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 122",
+   "people": [],
+   "words": 558,
+   "passages": [
+    "He proposed to sally out alone to draw the fire of the besiegers, while his friends stood ready to make for the woods as soon as the guns of the whites were empty.",
+    "At the beginning of the last century there was still living among the Cherokee a woman who had killed her husband’s slayer in one of the Revolutionary engagements."
+   ],
+   "mentions": [
+    "Americans",
+    "Cherokee Nation",
+    "General Griffith Rutherford",
+    "Haywood",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 123",
+   "people": [],
+   "words": 786,
+   "passages": [
+    "Others say they were built by the ancestors of the old Ani′-Kĭtu′hwagĭ for townhouse foundations, so that the townhouses would be safe when freshets came.",
+    "Just before the Green-corn dance, in the old times, every fire in the settlement was extinguished and all the people came and got new fire from the townhouse."
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Delawares",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 124",
+   "people": [],
+   "words": 204,
+   "passages": [
+    "The young man went into the woods to look for a deer and his father went out into the field to attend to the corn."
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 125",
+   "people": [],
+   "words": 128,
+   "passages": [
+    "The man slipped and fell down upon the cubs, which set up such a squealing that the old she-bear heard them and came climbing down into the stump tail first, in bear fashion, to see what was the matter."
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 126",
+   "people": [],
+   "words": 678,
+   "passages": [
+    "They went on until they came to a good game region, when they set up their bark hut in a convenient place near the river side.",
+    "One morning he went into the woods, and by a lucky accident managed to kill a deer."
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 127",
+   "people": [],
+   "words": 168,
+   "passages": [
+    "Thought the second old man, “He means me”; so he got very angry and struck the first old man, and then they fought until each killed the other."
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 128",
+   "people": [],
+   "words": 463,
+   "passages": [
+    "On his return he quietly told some of his friends, and they decided to investigate."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 129",
+   "people": [],
+   "words": 212,
+   "passages": [
+    "Downstream, downstream, you (must) go; Downstream, downstream, you (must) go."
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 130",
+   "people": [],
+   "words": 50,
+   "passages": [
+    "…. BABY SONG, TO PLEASE THE CHILDREN Ha′wiye′-hyuwe′,…"
+   ],
+   "mentions": [
+    "General White"
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 131",
+   "people": [],
+   "words": 252,
+   "passages": [
+    "When inquiring as to the sex of the new arrival the Cherokee asks, “Is it a bow or a (meal) sifter?” or, “Is it ballsticks or bread?”"
+   ],
+   "mentions": [
+    "Cherokee Nation",
+    "Cricket"
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 132",
+   "people": [],
+   "words": 1161,
+   "passages": [
+    "At night, when some one is sick or dying in the settlement, the Raven Mocker goes to the place to take the life.",
+    "Then the young man knew they were Raven Mockers and he was frightened and kept very quiet.",
+    "There he told the whole story, and a party of warriors started back with him to kill the Raven Mockers."
+   ],
+   "mentions": [
+    "Cherokee Nation"
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 133",
+   "people": [],
+   "words": 399,
+   "passages": [
+    "…“From the head of the southern branch of Savannah river it does not exceed half a mile to a head spring of…"
+   ],
+   "mentions": [
+    "Adair",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 134",
+   "people": [],
+   "words": 3524,
+   "passages": [
+    "So called from a tradition that a ball of fire was once seen to fly through the air from the direction of Highlands, in Macon county, and alight upon this mountain.",
+    "Nugătsa′nĭ : A ridge below Yellow Hill (Cherokee), on Oconaluftee river, in Swain county, said to be a resort of the Nûñnĕ′hĭ fairies.",
+    "So called from a tradition that a Cherokee pursued by the enemy threw away his equipment there."
+   ],
+   "mentions": [
+    "Captain Terrell",
+    "Carolina",
+    "Cheowa",
+    "Cheraw",
+    "Cherokee Nation",
+    "Colonel William Holland Thomas",
+    "Creek Nation",
+    "Georgia",
+    "Haywood",
+    "Iroquois",
+    "Rabbit",
+    "Shawano",
+    "Spaniards",
+    "Sun",
+    "Uchee Indians"
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 135",
+   "people": [],
+   "words": 378,
+   "passages": [
+    "Fort Prince George was on the east bank of Keowee river, near the entrance of Crow creek, and directly opposite the Indian town."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cherokee Nation",
+    "Prince George",
+    "Seneca"
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 136",
+   "people": [],
+   "words": 1319,
+   "passages": [
+    "So far as is known there was no Cherokee settlement at the place, although some prominent men of the tribe lived in the vicinity.",
+    "The Cherokee name is Wa′gĭnsĭ′, of which the meaning is lost, and was applied originally to an eddy in the stream, where, it was said, there dwelt a large serpent, to see which was an omen of evil.",
+    "The derivation from a certain “Nigger Jack,” said to have made the cave his headquarters is purely fanciful."
+   ],
+   "mentions": [
+    "Carolina",
+    "Cherokee Nation",
+    "Chickasaw",
+    "Creek Nation",
+    "Georgia",
+    "Nashville",
+    "Shawano",
+    "Uchee Indians",
+    "Ûñtsaiyĭ"
    ]
   },
   {
@@ -1305,509 +3016,60 @@
      "from": 138,
      "from_label": "Chapter 137"
     }
+   ],
+   "words": 2561,
+   "passages": [
+    "This tree stood about 6 miles southeast of Clarkesville, and was noted as being the Law Ground, or place of holding company musters and magistrates’ courts.",
+    "The Cherokee form is Naguʻtsĭ′, but the word has no meaning in that language and seems to be of foreign, perhaps Creek, origin.",
+    "The fall was called Ugûñ′yĭ, a name of which the meaning is lost, and which was applied also to a locality on Little Tennessee river near Franklin, North Carolina."
+   ],
+   "mentions": [
+    "Adair",
+    "Carolina",
+    "Cheowa",
+    "Cherokee Nation",
+    "Creek Nation",
+    "Georgia",
+    "Haywood",
+    "Man",
+    "Thunder",
+    "Uchee Indians"
    ]
   },
   {
-   "chapter": 140,
-   "label": "Chapter 139",
-   "people": [
-    {
-     "name": "Catawba",
-     "also": [],
-     "line": "On the east and southeast the Tuscarora and Catawba were their inveterate enemies, with hardly even a momentary truce within the historic period; and evidence goes to show that the Sara or Cheraw were fully as hostile.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Swimmer",
-     "also": [],
-     "line": "On another occasion a small hunting party in the Smoky mountains heard the gobble of a turkey (in telling the story Swimmer gives a good imitation).",
-     "from": 112,
-     "from_label": "Chapter 111"
-    },
-    {
-     "name": "Territory",
-     "also": [],
-     "line": "As the history of the Nation after the removal to the West and the reorganization in Indian Territory presents but few points of ethnologic interest, it has been but briefly treated.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Choctaw",
-     "also": [],
-     "line": "…emergency the Secretary of War directed Governor Blount to hold a conference with the chiefs of the Chickasaw, Choctaw, and Cherokee at Nashville in June to enlist their warriors, if possible, in active service against the northern tribes.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Schoolcraft",
-     "also": [],
-     "line": "G., Walam Olum, p. 231; Phila., 1885. ↑ 5 Schoolcraft, H.",
-     "from": 11,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "John Ax",
-     "also": [],
-     "line": "When John Ax and other old men were boys, now some eighty years ago, the myth-keepers and priests were accustomed to meet together at night in the âsĭ, or low-built log sleeping house, to recite the traditions and discuss their secret…",
-     "from": 13,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Delaware",
-     "also": [],
-     "line": "…(4) The most ancient tradition concerning the Cherokee appears to be the Delaware tradition of the expulsion of the Talligewi from the north, as first noted by the missionary Heckewelder in 1819, and published more fully by Brinton…",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Lanman",
-     "also": [],
-     "line": "…upon their removal to the West. 423 In the spring of 1848 the author, Lanman, visited the East Cherokee and has left an interesting account of their condition at the time, together with a description of their ballplays, dances…",
-     "from": 11,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Bartram",
-     "also": [],
-     "line": "Tennessee, pp. 226, 234, 1823. ↑ 12 Bartram, Wm., Travels, p. 365; reprint, London, 1792. ↑ 13 Haywood, op. cit., pp. 234–237. ↑ 14 Barton, New Views, p. xliv, 1797. ↑ 15 Haywood, Nat. and Aborig.",
-     "from": 11,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Florida",
-     "also": [],
-     "line": "The settlers at last rallied their whole force under Governor Craven and administered such a crushing blow to the Yamassee that the remnant abandoned their country and took refuge with the Spaniards in Florida or among the Lower Creeks.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Reverend Sabin Buttrick",
-     "also": [
-      "Buttrick"
-     ],
-     "line": "The missionaries Buttrick and Washburn give versions of the Cherokee genesis, both of which are so badly warped by Bible interpretation as to be worthless.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    },
-    {
-     "name": "Shawnees",
-     "also": [],
-     "line": "This word was told to the Shawnees; They replied, We are glad, let it be; you are our elder brothers.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    },
-    {
-     "name": "Suyeta",
-     "also": [],
-     "line": "Origin of the Pleiades and the pine (p. 258 ): This myth is well known in the tribe, and was told in nearly the same form by Swimmer, Ta′gwadihĭ′ and Suyeta.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    },
-    {
-     "name": "Buzzard",
-     "also": [],
-     "line": "This was the Great Buzzard, the father of all the buzzards we see now.",
-     "from": 14,
-     "from_label": "Chapter 13"
-    },
-    {
-     "name": "Ayâsta",
-     "also": [],
-     "line": "The migration of the animals (p. 280 ): This little story is given just as related by Ayâsta, the only woman privileged to speak in council among the East Cherokee.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    },
-    {
-     "name": "Comanche",
-     "also": [],
-     "line": "…mountains, a considerable body, outnumbering today such well-known western tribes as the Omaha, Pawnee, Comanche, and Kiowa, and it is among these, the old conservative Kitu′hwa element, that the ancient things have been preserved.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 141,
-   "label": "Chapter 140",
-   "people": [
-    {
-     "name": "Tennessee",
-     "also": [],
-     "line": "…the greater portion of the material herein contained has been procured among the East Cherokee living upon the Qualla reservation in western North Carolina and in various detached settlements between the reservation and the Tennessee line.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "John Jolly",
-     "also": [],
-     "line": "The Cherokee name of John Jolly, a noted chief and adopted father of Samuel Houston, about 1800. ahyeli′skĭ—a mocker or mimic. aktă′—eye; plural, diktă′ . akta′tĭ—a telescope or field glass.",
-     "from": 141,
-     "from_label": "Chapter 140"
-    },
-    {
-     "name": "General Stand Watie",
-     "also": [],
-     "line": "De′gătâ′gă—The Cherokee name of General Stand Watie and of a prominent early western chief known to the whites as Takatoka.",
-     "from": 141,
-     "from_label": "Chapter 140"
-    },
-    {
-     "name": "Major George",
-     "also": [],
-     "line": "Lowrey, Major George —see Agiʻlĭ .",
-     "from": 141,
-     "from_label": "Chapter 140"
-    },
-    {
-     "name": "Major John",
-     "also": [],
-     "line": "Ridge, Major John —see Nûñnâ′hĭ-dihĭ .",
-     "from": 141,
-     "from_label": "Chapter 140"
-    },
-    {
-     "name": "Mrs Bushyhead",
-     "also": [],
-     "line": "She was known to the whites as Mrs Bushyhead.",
-     "from": 141,
-     "from_label": "Chapter 140"
-    }
-   ]
-  },
-  {
-   "chapter": 143,
-   "label": "Chapter 142",
-   "people": [
-    {
-     "name": "Rev. Gideon",
-     "also": [],
-     "line": "…294 , 300 , 401 , 442 , 453 , 454 Blackberry , myth concerning 259 Blackburn , Rev. Gideon , establishment of school among Cherokee by 84 Black-eyed Susan in Cherokee lore 420 Blackfeet , method of catching eagles practiced by 453…",
-     "from": 143,
-     "from_label": "Chapter 142"
-    },
-    {
-     "name": "Dr Elias",
-     "also": [],
-     "line": "…by 449 , 455 Boudinot, Cornelius , opening of grave on farm of 143 Boudinot , Dr Elias , on Cherokee myths 483 Boudinot, Elias , Bible translation by 165 Boudinot, Elias , editor of Cherokee Phœnix 111 Boudinot, Elias , education of 108…",
-     "from": 143,
-     "from_label": "Chapter 142"
-    },
-    {
-     "name": "Rev. David",
-     "also": [],
-     "line": "T. , suit of United States against 227 Brainerd , Rev. David , life of 217 Brainerd mission , attendance of pupils at 107 – 108 Brainerd mission , establishment of 104 , 107 Brant , Sir William Johnson’s connection with 203 Brass , see…",
-     "from": 143,
-     "from_label": "Chapter 142"
-    }
-   ]
-  },
-  {
-   "chapter": 144,
-   "label": "Chapter 143",
-   "people": [
-    {
-     "name": "Col. William",
-     "also": [],
-     "line": "…, sketch of 500 Chopped oak , traditions concerning 415 – 416 Christian , Col. William , expedition under 50 Christian , Col. William , life of 205 – 206 Christian , Col. William , peace agreement arranged by 51 , 53 Christianity…",
-     "from": 144,
-     "from_label": "Chapter 143"
-    },
-    {
-     "name": "Col. George",
-     "also": [],
-     "line": "…House , treaty of (1816) 98 Chickasaw Old Fields , treaty of 85 Chicken , Col. George , expedition under 33 Chilhowee , myth concerning 375 Chilhowee , threatened burning of (1792) 73 Chinook jargon , character and use of 187 – 188…",
-     "from": 144,
-     "from_label": "Chapter 143"
-    },
-    {
-     "name": "Rev. Elias",
-     "also": [],
-     "line": "…, 249 , 421 , 423 , 432 , 471 Corncob in Cherokee myth 436 , 441 Cornelius , Rev. Elias , on The Suck 464 – 465 Cornells on Cherokee reception of Prophet’s doctrine 89 Cornwallis , attempt to invade North Carolina and Virginia by 56 …",
-     "from": 144,
-     "from_label": "Chapter 143"
-    },
-    {
-     "name": "Sir Alexander",
-     "also": [],
-     "line": "…Cherokee myth 283 , 314 – 315 Crow town , building of 54 Culture , processes of xxi–xxv Culver root , Cherokee lore 426 Cumberland settlements , raids on 62 – 65 Cuming , Sir Alexander , mission of, to Cherokee 35 Curia , see Fraternity .",
-     "from": 144,
-     "from_label": "Chapter 143"
-    }
-   ]
-  },
-  {
-   "chapter": 145,
-   "label": "Chapter 144",
-   "people": [
-    {
-     "name": "Col. John",
-     "also": [],
-     "line": "…25 , 26 Dog , myths concerning 261 , 265 , 280 , 453 Doherty , Colonel, expedition against Cherokee under 75 Donaldson on Iroquois 485 Donelson , Col. John , emigration party under 56 Donelson , Col. John on the Suck 464 Dorsey , Dr G.",
-     "from": 145,
-     "from_label": "Chapter 144"
-    },
-    {
-     "name": "McNair",
-     "also": [],
-     "line": "McNair was a white man, prominent in the Cherokee Nation, whose wife was a daughter of the chief, Vann, who welcomed the Moravian missionaries and gave his own house for their use.",
-     "from": 12,
-     "from_label": "Chapter 11"
-    }
-   ]
-  },
-  {
-   "chapter": 146,
-   "label": "Chapter 145",
-   "people": [
-    {
-     "name": "Col. Elias",
-     "also": [],
-     "line": "…, 293 – 294 , 367 – 368 , 453 , 456 Eagle , uses of feathers of 396 Earle , Col. Elias , attempted establishment of iron works by 86 Earthquakes in Cherokee country 471 East Cherokee , conservatism of 12 East Cherokee , history of 157…",
-     "from": 146,
-     "from_label": "Chapter 145"
-    }
-   ]
-  },
-  {
-   "chapter": 148,
-   "label": "Chapter 147",
-   "people": [
-    {
-     "name": "Rattling-gourd",
-     "also": [],
-     "line": "According to the testimony of a Cherokee mixed-blood named Gansĕ′ʻtĭ or Rattling-gourd, who was born on Hiwassee river in 1820 and came west with his people in 1838, a number of Yuchi lived, before the Removal, scattered among the Cherokee…",
-     "from": 118,
-     "from_label": "Chapter 117"
-    }
-   ]
-  },
-  {
-   "chapter": 149,
-   "label": "Chapter 148",
-   "people": [
-    {
-     "name": "Rev. James",
-     "also": [],
-     "line": "…Hale on Iroquoian migrations 189 Haliburton , ——, acknowledgments to 13 Hall , Rev. James , shooting of negro by 52 Hall , see McKenney and Hall 85 Hamilton , Governor, project of, for uniting Indians in attack on American frontier 55…",
-     "from": 149,
-     "from_label": "Chapter 148"
-    },
-    {
-     "name": "Capt. Samuel",
-     "also": [],
-     "line": "…on Fort Mims massacre 216 Hamstrings , Indian custom of removing 447 Handley , Capt. Samuel , capture and release of 74 Hanging-maw , capture of Creek murderer by order of 77 Hanging-maw , conference at Tellico attended by 79 Hanging-maw…",
-     "from": 149,
-     "from_label": "Chapter 148"
-    },
-    {
-     "name": "Dr Walter",
-     "also": [],
-     "line": "…Horseshoe bend , conduct of Houston at 222 “ Hot-house ,” see Âsĭ 462 Hough , Dr Walter , work of xv Houma , tribe of Choctaw confederacy 500 Houses , Cherokee 82 , 137 Houses , East Cherokee 166 Houston, Samuel , adopted father of 136…",
-     "from": 149,
-     "from_label": "Chapter 148"
-    }
-   ]
-  },
-  {
-   "chapter": 151,
-   "label": "Chapter 150",
-   "people": [
-    {
-     "name": "Jessan",
-     "also": [],
-     "line": "Smith; Salâ′lĭ, mentioned elsewhere, who died about 1895; Tsĕsa′nĭ or Jessan, who also served in the war; Ayâ′sta, one of the principal conservatives among the women; and James and David Blythe, younger men of mixed blood, with an English…",
-     "from": 13,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Sir William",
-     "also": [],
-     "line": "Job’s tears in Cherokee lore 420 Johnson , Sir William , arrangement of peace between Iroquois and Cherokee by 38 , 352 Johnson , Sir William , life of 202 – 203 Johnson , Gov. ——, census of Cherokee compiled by 34 Johnson , Gov. —— on…",
-     "from": 151,
-     "from_label": "Chapter 150"
-    },
-    {
-     "name": "Col. Samuel",
-     "also": [],
-     "line": "J Jack , Col. Samuel , expedition under 50 Jackal , myth concerning 453 Jackson , Gen. Andrew , address to Cherokee by 122 Jackson , Gen. Andrew , attack on Creeks at Talladega by 91 Jackson , Gen. Andrew , attitude of, toward Cherokee 117…",
-     "from": 151,
-     "from_label": "Chapter 150"
-    }
-   ]
-  },
-  {
-   "chapter": 153,
-   "label": "Chapter 152",
-   "people": [
-    {
-     "name": "Lyttleton",
-     "also": [],
-     "line": "At this stage of affairs the smallpox broke out in the Cherokee towns, rendering a further stay in their neighborhood unsafe, and thinking the whole matter now settled on his own basis, Lyttleton returned to Charleston.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 154,
-   "label": "Chapter 153",
-   "people": [
-    {
-     "name": "Matthews",
-     "also": [],
-     "line": "Giant races occur also in the mythologies of the Navaho (Matthews, Navaho Legends), Choctaw (Gatschet, Creek Migration Legend), and other tribes.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    },
-    {
-     "name": "Dr Washington",
-     "also": [],
-     "line": "M. , on Cherokee opposition to removal project 128 Matthews , Dr Washington , on Navaho myths 229 , 443 , 447 – 448 , 468 , 501 Matthews , Dr Washington , study of fraternities and cults by xlvii Maumee rapids , effect of battle of 81…",
-     "from": 154,
-     "from_label": "Chapter 153"
-    },
-    {
-     "name": "M McCarthy",
-     "also": [],
-     "line": "M McCarthy, W.",
-     "from": 154,
-     "from_label": "Chapter 153"
-    },
-    {
-     "name": "Mrs. Brown",
-     "also": [],
-     "line": "…, endeavor to form Indian confederacy by 72 McGillviray , Gen. Alexander , life of 209 – 210 McGillviray , Gen. Alexander , ransom of Mrs. Brown by 65 McGillviray , Gen. Alexander , remonstrance against Creek raids to 67 MacGowan , Dr D.",
-     "from": 154,
-     "from_label": "Chapter 153"
-    },
-    {
-     "name": "Col. Gideon",
-     "also": [],
-     "line": "Smith 178 Moore , ——, capture and burning of 48 Moravians among Cherokee 83 – 84 Morgan , Col. Gideon , part taken by, in Creek war 90 , 91 , 94 – 96 Morgan, L.",
-     "from": 154,
-     "from_label": "Chapter 153"
-    }
-   ]
-  },
-  {
-   "chapter": 155,
-   "label": "Chapter 154",
-   "people": [
-    {
-     "name": "Major Davis",
-     "also": [],
-     "line": "…Cherokee Nation 107 New Echota , constitutional convention at 112 New Echota , Major Davis on treaty of 126 New Echota , East Cherokee right to benefits of treaty of 165 – 167 New Echota , provisions of treaty of 227 – 228 New Echota …",
-     "from": 155,
-     "from_label": "Chapter 154"
-    }
-   ]
-  },
-  {
-   "chapter": 159,
-   "label": "Chapter 158",
-   "people": [
-    {
-     "name": "Dr Frank",
-     "also": [],
-     "line": "…Running Water town , destruction of 79 Rushes in Cherokee lore 426 Russell , Dr Frank , on Jicarilla myths 431 , 433 , 450 , 451 , 452 , 473 Russell , Capt. William , part taken by, in battle of Horseshoe bend 94 Rutherford , Gen.…",
-     "from": 159,
-     "from_label": "Chapter 158"
-    },
-    {
-     "name": "Capt. William",
-     "also": [],
-     "line": "…, Dr Frank , on Jicarilla myths 431 , 433 , 450 , 451 , 452 , 473 Russell , Capt. William , part taken by, in battle of Horseshoe bend 94 Rutherford , Gen. Griffith , expeditions under 49 , 205 Rutherford , Gen. Griffith , life of 205…",
-     "from": 159,
-     "from_label": "Chapter 158"
-    }
-   ]
-  },
-  {
-   "chapter": 160,
-   "label": "Chapter 159",
-   "people": [
-    {
-     "name": "Capt. John",
-     "also": [],
-     "line": "W. , taking of party of East Cherokee to Confederate reunion by 170 Stuart , Capt. John , capture and release of 44 Stuart , Capt. John , life of 203 Stuart , Capt. John , refuge of defeated Cherokee with 53 Stuart , Capt. John , treaty…",
-     "from": 160,
-     "from_label": "Chapter 159"
-    },
-    {
-     "name": "Screech-owl",
-     "also": [],
-     "line": "The little Screech-owl ( Wa′huhu′ ) volunteered to go, and reached the place safely, but while he was looking down into the hollow tree a blast of hot air came up and nearly burned out his eyes.",
-     "from": 15,
-     "from_label": "Chapter 14"
-    },
-    {
-     "name": "Snail",
-     "also": [],
-     "line": "In one variant the hair clipping was done by the Moth, and in another by the spells of the Snail, who is represented as a magician.",
-     "from": 140,
-     "from_label": "Chapter 139"
-    }
-   ]
-  },
-  {
-   "chapter": 161,
-   "label": "Chapter 160",
-   "people": [
-    {
-     "name": "Dr Cyrus",
-     "also": [],
-     "line": "…, secession of, from Mexico 144 Texas , work in xvi, xvii Texas Cherokee , history of 143 – 146 Texas Cherokee , origin of 138 , 141 Thomas , Dr Cyrus , memoirs by xlii–xliii, xliv–xlv Thomas , Dr Cyrus , work of xxix Thomas , Col. W.",
-     "from": 161,
-     "from_label": "Chapter 160"
-    }
-   ]
-  },
-  {
-   "chapter": 163,
-   "label": "Chapter 162",
-   "people": [
-    {
-     "name": "Vann",
-     "also": [],
-     "line": "McNair was a white man, prominent in the Cherokee Nation, whose wife was a daughter of the chief, Vann, who welcomed the Moravian missionaries and gave his own house for their use.",
-     "from": 12,
-     "from_label": "Chapter 11"
-    }
-   ]
-  },
-  {
-   "chapter": 164,
-   "label": "Chapter 163",
-   "people": [
-    {
-     "name": "Woodward",
-     "also": [],
-     "line": "Woodward, who knew of him by later reputation, asserts positively that McGillivray’s mother was of pure Indian blood and that he himself was without education, his letters having been written for him by Leslie, of the trading firm with…",
-     "from": 12,
-     "from_label": "Chapter 11"
-    },
-    {
-     "name": "Wren",
-     "also": [],
-     "line": "WHEN BABIES ARE BORN: THE WREN AND THE CRICKET The little Wren is the messenger of the birds, and pries into everything.",
-     "from": 132,
-     "from_label": "Chapter 131"
-    },
-    {
-     "name": "Col. Andrew",
-     "also": [],
-     "line": "…, progressive leader 83 Williams on De Soto’s route 193 , 198 Williamson , Col. Andrew , expedition under 49 – 50 Williamson , Col. Andrew , presence of Catawba with 381 Will-o’-the-wisp in Cherokee lore 476 Willstown , Cherokee…",
-     "from": 164,
-     "from_label": "Chapter 163"
-    },
-    {
-     "name": "Dr Thomas",
-     "also": [],
-     "line": "John , part taken by, in Creek war 97 Walker , Dr Thomas , explorations by 38 – 39 Walker , ——, leader of pioneer advance 45 Wallawalla , myths of 448 Wallen , ——, leader of pioneer advance 45 Walnut in Cherokee lore 422 Wampum , Indian…",
-     "from": 164,
-     "from_label": "Chapter 163"
-    }
+   "chapter": 139,
+   "label": "Chapter 138",
+   "people": [],
+   "words": 4709,
+   "passages": [
+    "The violet is still called by a plural name, dinda′skwate′skĭ , “they pull each other’s heads off,” showing that the Cherokee children have discovered a game not unknown among our own.",
+    "The association of ideas seems to be the same as that which in Ireland causes a fat mealy potato, which cracks open in boiling, to be called a “laughing” potato.",
+    "One variety of brier ( Smilax ) is called diʻnû′skĭ , “the breeder,” from a belief that a thorn of it, if allowed to remain in the flesh, will breed others in a day or two."
+   ],
+   "mentions": [
+    "Adair",
+    "Americans",
+    "Brinton",
+    "Carolina",
+    "Cherokee Nation",
+    "Colonel William Holland Thomas",
+    "Creek Nation",
+    "Georgia",
+    "Haywood",
+    "Heckewelder",
+    "Iroquois",
+    "Kana",
+    "Man",
+    "Natchez",
+    "New York",
+    "Notwithstanding",
+    "Osage",
+    "Royce",
+    "Selu",
+    "Sun",
+    "Taskigi",
+    "Tuscarora",
+    "Uchee Indians"
    ]
   }
  ]

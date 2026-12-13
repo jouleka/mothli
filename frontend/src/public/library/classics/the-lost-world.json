@@ -1,7 +1,7 @@
 {
  "slug": "the-lost-world",
  "rank": 174,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 139,
  "title": "The Lost World",
  "author": "Arthur Conan Doyle",
@@ -58,6 +58,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2078,
+   "passages": [
+    "If anything could have driven me from Gladys, it would have been the thought of such a father-in-law.",
+    "\"You've spoiled everything, Ned,\" she said.",
+    "Look at that young Frenchman who went up last week in a balloon."
    ]
   },
   {
@@ -87,6 +93,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2309,
+   "passages": [
+    "Sometimes we saw him passing in lonely majesty to his inner sanctum, with his eyes staring vaguely and his mind hovering over the Balkans or the Persian Gulf.",
+    "As a Pressman, I felt sure from what I had been told that I could never hope to get into touch with this cantankerous Professor.",
+    "\"I wish you could translate it into English for me,\" I said, pathetically, to my help-mate."
    ]
   },
   {
@@ -107,6 +119,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 2400,
+   "passages": [
+    "It was an imposing porticoed house at which we stopped, and the heavily-curtained windows gave every indication of wealth upon the part of this formidable Professor.",
+    "This and a bellowing, roaring, rumbling voice made up my first impression of the notorious Professor Challenger.",
+    "The Professor looked at me, and there was something humorous at the back of his eyes."
+   ],
+   "mentions": [
+    "Mr. Malone",
+    "Professor Challenger"
    ]
   },
   {
@@ -136,6 +158,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5405,
+   "passages": [
+    "Indeed, I can assure you that a first folio of Shakespeare could not be treated with greater reverence than this relic has been since it came into my possession.",
+    "\"Apart from exaggeration, he is certainly a well-grown specimen,\" said the Professor, complacently.",
+    "\"It is the same place,\" the Professor answered."
+   ],
+   "mentions": [
+    "Austin",
+    "Mr. Malone",
+    "Professor Challenger"
    ]
   },
   {
@@ -200,6 +233,19 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4430,
+   "passages": [
+    "My day was a busy one, and I had an early dinner at the Savage Club with Tarp Henry, to whom I gave some account of my adventures.",
+    "\"It is my friend Professor Challenger,\" and amid laughter he renewed his lecture as if this was a final explanation and no more need be said.",
+    "\"Ladies and Gentlemen,\" he began, amid a sustained interruption from the back."
+   ],
+   "mentions": [
+    "Mr. Malone",
+    "Mr. Percival Waldron",
+    "Professor Challenger",
+    "Tarp Henry",
+    "Wadley"
    ]
   },
   {
@@ -220,6 +266,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3436,
+   "passages": [
+    "Lord John Roxton and I turned down Vigo Street together and through the dingy portals of the famous aristocratic rookery.",
+    "Why, I was there when you got that try against Richmond—as fine a swervin' run as I saw the whole season.",
+    "It was very clear to me that if dangers lay before us I could not in all England have found a cooler head or a braver spirit with which to share them."
+   ],
+   "mentions": [
+    "Lord John Roxton",
+    "Mr. Malone",
+    "Mr. McArdle",
+    "Professor Challenger",
+    "Professor Summerlee"
    ]
   },
   {
@@ -240,6 +299,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3453,
+   "passages": [
+    "Eventually we found ourselves through the narrows of Obidos and reached the town of Manaos.",
+    "The chief of these we called Mojo, after his tribe, and the others are known as Jose and Fernando.",
+    "On the fourth day after leaving Manaos we turned into a tributary which at its mouth was little smaller than the main stream."
+   ],
+   "mentions": [
+    "Lord John Roxton",
+    "Mr. McArdle",
+    "Professor Challenger",
+    "Professor Summerlee"
    ]
   },
   {
@@ -274,6 +345,17 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 4424,
+   "passages": [
+    "When I wrote last we were about to leave the Indian village where we had been deposited by the Esmeralda.",
+    "\"Miranha or Amajuaca cannibals,\" said Challenger, jerking his thumb towards the reverberating wood.",
+    "\"Dear me!\" said Challenger, seating himself on the side of one of the canoes."
+   ],
+   "mentions": [
+    "Lord John Roxton",
+    "Professor Challenger",
+    "Professor Summerlee"
    ]
   },
   {
@@ -294,6 +376,129 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 8187,
+   "passages": [
+    "Even if they could send one, our fate will in all human probability be decided long before it could arrive in South America.",
+    "We all sat in amazed silence round the fire, like the heroes of Virgil when the Harpies came down upon them.",
+    "\"For all I know there may be a tribe of cannibals waitin' for lunch-time among those very bushes,\" said Lord John, looking across the bridge."
+   ],
+   "mentions": [
+    "Gomez",
+    "Indians",
+    "Lord John Roxton",
+    "Mr. McArdle",
+    "Professor Challenger",
+    "Professor Summerlee",
+    "Zambo"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 4953,
+   "passages": [
+    "On the morning after our being trapped upon the plateau by the villainous Gomez we began a new stage in our experiences.",
+    "Lord John looked eagerly round him and slipped two cartridges into his elephant-gun.",
+    "Finally, however, Challenger, bent upon proving some point which Summerlee had contested, thrust his head over the rock and nearly brought destruction upon us all."
+   ],
+   "mentions": [
+    "Gomez",
+    "Indians",
+    "Professor Challenger",
+    "Professor Summerlee",
+    "Zambo"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 5586,
+   "passages": [
+    "Lord John Roxton was right when he thought that some specially toxic quality might lie in the bite of the horrible creatures which had attacked us.",
+    "Challenger said nothing, but looked pompous and puffy, as if he could if he would, so that finally Lord John asked his opinion direct.",
+    "\"Why should you not take the chance of perpetuating your own name?\" said Summerlee, with his usual touch of acidity."
+   ],
+   "mentions": [
+    "Lord John Roxton",
+    "Mr. Malone",
+    "Professor Challenger",
+    "Professor Summerlee"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 5663,
+   "passages": [
+    "Lord John lay silent, wrapped in the South American poncho which he wore, while Challenger snored with a roll and rattle which reverberated through the woods.",
+    "Lake Gladys—my own lake—lay like a sheet of quicksilver before me, with a reflected moon shining brightly in the center of it.",
+    "Presently Zambo looked up, waved his hand, and turned to ascend the pinnacle."
+   ],
+   "mentions": [
+    "Indians",
+    "Lord John Roxton",
+    "Mr. McArdle",
+    "Professor Challenger",
+    "Zambo"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 5433,
+   "passages": [
+    "When the ape-man stood by Challenger and put his paw on his shoulder, the thing was complete.",
+    "Four of the Indians jumped, and the canes went through 'em like knittin' needles through a pat of butter.",
+    "In all things he was, as Lord John had said, the very image of our Professor, save that his coloring was red instead of black."
+   ],
+   "mentions": [
+    "Indians",
+    "Lord John Roxton",
+    "Mr. Malone",
+    "Professor Challenger",
+    "Professor Summerlee",
+    "Zambo"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 5387,
+   "passages": [
+    "\"A question which will, no doubt, be eagerly discussed in every scientific society in Europe and America,\" the Professor answered.",
+    "Behind him came the two surviving Indians with our scanty possessions upon their backs.",
+    "Roxton and Summerlee took their position upon the right flank, while Challenger and I were on the left."
+   ],
+   "mentions": [
+    "Indians",
+    "Lord John Roxton",
+    "Professor Challenger",
+    "Professor Summerlee",
+    "Zambo"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 5987,
+   "passages": [
+    "By this, no doubt, both ape-men and Indians had at different epochs reached the top, and Maple White with his companion had taken the same way.",
+    "\"Don't you think other people besides Professors can want to know things?\" he said at last.",
+    "\"It is clearly some sort of script,\" said Challenger."
+   ],
+   "mentions": [
+    "Indians",
+    "Lord John Roxton",
+    "Mr. McArdle",
+    "Professor Challenger",
+    "Zambo"
    ]
   },
   {
@@ -328,6 +533,20 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 6305,
+   "passages": [
+    "It is now common knowledge the promoters might have ventured upon the Albert Hall and still found their space too scanty.",
+    "Peering down into the box he snapped his fingers several times and was heard from the Press seat to say, 'Come, then, pretty, pretty!' in a coaxing voice.",
+    "No letter or telegram had come to me at Southampton, and I reached the little villa at Streatham about ten o'clock that night in a fever of alarm."
+   ],
+   "mentions": [
+    "Dr. Illingworth",
+    "Indians",
+    "Lord John Roxton",
+    "Mr. Malone",
+    "Professor Challenger",
+    "Professor Summerlee"
    ]
   }
  ]

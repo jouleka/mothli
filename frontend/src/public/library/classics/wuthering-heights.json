@@ -1,7 +1,7 @@
 {
  "slug": "wuthering-heights",
  "rank": 35,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 768,
  "title": "Wuthering Heights",
  "author": "Emily Brontë",
@@ -65,6 +65,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1913,
+   "passages": [
+    "In all England, I do not believe that I could have fixed on a situation so completely removed from the stir of society.",
+    "But Mr. Heathcliff forms a singular contrast to his abode and style of living.",
+    "“You’d better let the dog alone,” growled Mr. Heathcliff in unison, checking fiercer demonstrations with a punch of his foot."
    ]
   },
   {
@@ -108,6 +114,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3334,
+   "passages": [
+    "“They are not mine,” said the amiable hostess, more repellingly than Heathcliff himself could have replied.",
+    "“Mrs. Heathcliff is my daughter-in-law,” said Heathcliff, corroborating my surmise.",
+    "“Then I hope his ghost will haunt you; and I hope Mr. Heathcliff will never get another tenant till the Grange is a ruin,” she answered, sharply."
+   ],
+   "mentions": [
+    "Mr. Heathcliff"
    ]
   },
   {
@@ -142,6 +157,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4816,
+   "passages": [
+    "An immediate interest kindled within me for the unknown Catherine, and I began forthwith to decipher her faded hieroglyphics.",
+    "How I pinched and pricked myself, and rubbed my eyes, and stood up, and sat down again, and nudged Joseph to inform me if he would ever have done.",
+    "“Mr. Lockwood,” he added, “you may go into my room: you’ll only be in the way, coming downstairs so early: and your childish outcry has sent sleep to the devil for me.”"
+   ],
+   "mentions": [
+    "Hareton Earnshaw",
+    "Joseph",
+    "Mr. Heathcliff",
+    "Mr. Lockwood",
+    "Mrs. Heathcliff"
    ]
   },
   {
@@ -197,6 +225,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2691,
+   "passages": [
+    "With this intention I asked Mrs. Dean why Heathcliff let Thrushcross Grange, and preferred living in a situation and residence so much inferior.",
+    "Hindley named a fiddle, and then he asked Miss Cathy; she was hardly six years old, but she could ride any horse in the stable, and she chose a whip.",
+    "By chance, or else attracted by hearing his voice, it crept to Mr. Earnshaw’s door, and there he found it on quitting his chamber."
+   ],
+   "mentions": [
+    "Hareton Earnshaw",
+    "Joseph",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mr. Heathcliff",
+    "Mrs. Heathcliff"
    ]
   },
   {
@@ -212,6 +254,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1402,
+   "passages": [
+    "We might have got on tolerably, notwithstanding, but for two people—Miss Cathy, and Joseph, the servant: you saw him, I daresay, up yonder.",
+    "But the hour came, at last, that ended Mr. Earnshaw’s troubles on earth.",
+    "“I shall bid father good-night first,” said Catherine, putting her arms round his neck, before we could hinder her."
+   ],
+   "mentions": [
+    "Cathy",
+    "Hindley",
+    "Joseph",
+    "Miss Cathy",
+    "Mr. Earnshaw"
    ]
   },
   {
@@ -232,6 +287,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2566,
+   "passages": [
+    "Mr. Hindley came home to the funeral; and—a thing that amazed us, and set the neighbours gossiping right and left—he brought a wife with him.",
+    "The man took Cathy up; she was sick: not from fear, I’m certain, but from pain.",
+    "He pulled me under the chandelier, and Mrs. Linton placed her spectacles on her nose and raised her hands in horror."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hindley",
+    "Joseph",
+    "Mr. Earnshaw",
+    "Mr. Linton",
+    "Mr. Lockwood",
+    "Mrs. Earnshaw",
+    "Mrs. Linton"
    ]
   },
   {
@@ -252,6 +324,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4004,
+   "passages": [
+    "She kissed me gently: I was all flour making the Christmas cake, and it would not have done to give me a hug; and then she looked round for Heathcliff.",
+    "His sister began weeping to go home, and Cathy stood by confounded, blushing for all.",
+    "She made no stay at the stairs’-head, but mounted farther, to the garret where Heathcliff was confined, and called him."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hindley",
+    "Joseph",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Earnshaw",
+    "Mrs. Linton"
    ]
   },
   {
@@ -286,6 +377,24 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3392,
+   "passages": [
+    "When we got to Wuthering Heights, there he stood at the front door; and, as I passed in, I asked, “how was the baby?”",
+    "“Isabella and Edgar Linton talked of calling this afternoon,” she said, at the conclusion of a minute’s silence.",
+    "Doubtless Catherine marked the difference between her friends, as one came in and the other went out."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Joseph",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mrs. Dean",
+    "Mrs. Earnshaw"
    ]
   },
   {
@@ -299,6 +408,27 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6071,
+   "passages": [
+    "“There, I’ve found it out at last!” cried Hindley, pulling me back by the skin of my neck, like a dog.",
+    "He had listened till he heard Catherine say it would degrade her to marry him, and then he stayed to hear no further.",
+    "About midnight, while we still sat up, the storm came rattling over the Heights in full fury."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Joseph",
+    "Linton",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mr. Edgar",
+    "Mr. Kenneth",
+    "Mr. Linton",
+    "Mrs. Linton"
    ]
   },
   {
@@ -326,6 +456,52 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 6310,
+   "passages": [
+    "Draw your knitting out of your pocket—that will do—now continue the history of Mr. Heathcliff, from where you left off, to the present day.",
+    "He took a seat opposite Catherine, who kept her gaze fixed on him as if she feared he would vanish were she to remove it.",
+    "“And I must suffer for her egotism!” she sobbed, as Mrs. Linton left the room."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hindley",
+    "Joseph",
+    "Linton",
+    "Miss Catherine",
+    "Mr. Earnshaw",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 4070,
+   "passages": [
+    "It vanished in a twinkling; but immediately I felt an irresistible yearning to be at the Heights.",
+    "Heathcliff, who had raised his eyes at the former speech, gave a sneering laugh at the latter; on purpose, it seemed, to draw Mr. Linton’s attention to him.",
+    "Heathcliff’s talk was outrageous, after you left us; but I could soon have diverted him from Isabella, and the rest meant nothing."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Linton",
+    "Miss Isabella",
+    "Miss Linton",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Linton"
    ]
   },
   {
@@ -339,6 +515,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4929,
+   "passages": [
+    "That I set down as a speech meant for Edgar’s ears; I believed no such thing, so I kept it to myself and brought her some tea and dry toast.",
+    "Before I recovered sufficiently to see and hear, it began to be dawn, and, Nelly, I’ll tell you what I thought, and what has kept recurring and recurring till I feared for my reason.",
+    "“I desire no further advice from you,” answered Mr. Linton."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Miss Isabella",
+    "Miss Linton",
+    "Mr. Heathcliff",
+    "Mr. Kenneth",
+    "Mr. Linton",
+    "Mrs. Linton"
    ]
   },
   {
@@ -352,6 +547,90 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4260,
+   "passages": [
+    "The first time she left her chamber was at the commencement of the following March.",
+    "“Joseph will show you Heathcliff’s chamber,” said he; “open that door—he’s in there.”",
+    "He told me of Catherine’s illness, and accused my brother of causing it; promising that I should be Edgar’s proxy in suffering, till he could get hold of him."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 3364,
+   "passages": [
+    "Mr. Heathcliff sat at a table, turning over some papers in his pocket-book; but he rose when I appeared, asked me how I did, quite friendly, and offered me a chair.",
+    "Tell your master, Nelly, that I never, in all my life, met with such an abject thing as she is.",
+    "“There—that will do for the present!” said Heathcliff."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Linton",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Heathcliff",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 3146,
+   "passages": [
+    "The fourth was Sunday, and I brought it into her room after the family were gone to church.",
+    "Well might Catherine deem that heaven would be a land of exile to her, unless with her mortal body she cast away her moral character also.",
+    "Mr. Linton was not far behind; he opened the gate himself and sauntered slowly up, probably enjoying the lovely afternoon that breathed as soft as summer."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Linton",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1753,
+   "passages": [
+    "And I partook of the infinite calm in which she lay: my mind was never in a holier frame than while I gazed on that untroubled image of Divine rest.",
+    "The servants thought me gone to shake off the drowsiness of my protracted watch; in reality, my chief motive was seeing Mr. Heathcliff.",
+    "And I pray one prayer—I repeat it till my tongue stiffens—Catherine Earnshaw, may you not rest as long as I am living; you said I killed you—haunt me, then!"
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Isabella",
+    "Linton",
+    "Mr. Earnshaw",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Dean",
+    "Mrs. Linton"
    ]
   },
   {
@@ -365,6 +644,28 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 6809,
+   "passages": [
+    "“Excuse me!” answered a familiar voice; “but I know Edgar is in bed, and I cannot stop myself.”",
+    "To my joy, he left us, after giving this judicious counsel, and Hindley stretched himself on the hearthstone.",
+    "But, I thought in my mind, Hindley, with apparently the stronger head, has shown himself sadly the worse and the weaker man."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Mr. Earnshaw",
+    "Mr. Heathcliff",
+    "Mr. Kenneth",
+    "Mr. Linton",
+    "Mr. Lockwood",
+    "Mrs. Heathcliff",
+    "Mrs. Linton"
    ]
   },
   {
@@ -378,6 +679,75 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3581,
+   "passages": [
+    "One of the maids mentioning the Fairy Cave, quite turned her head with a desire to fulfil this project: she teased Mr. Linton about it; and he promised she should have the journey when she got older.",
+    "The Crags lie about a mile and a half beyond Mr. Heathcliff’s place, and that is four from the Grange, so I began to fear night would fall ere I could reach them.",
+    "“Now, get my horse,” she said, addressing her unknown kinsman as she would one of the stable-boys at the Grange."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Joseph",
+    "Linton",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Mr. Earnshaw",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Dean",
+    "Mrs. Heathcliff",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1593,
+   "passages": [
+    "Aunt Isabella sent papa a beautiful lock of his hair; it was lighter than mine—more flaxen, and quite as fine.",
+    "“This is your cousin Cathy, Linton,” he said, putting their little hands together.",
+    "“It’s Maister Linton I mun spake to,” he answered, waving me disdainfully aside."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Miss Cathy",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2161,
+   "passages": [
+    "It is probable Mr. Heathcliff proposed going from summer to summer, but never found a convenient opportunity; and now it is too late.",
+    "Joseph stood by his master’s chair telling some tale concerning a lame horse; and Hareton was preparing for the hayfield.",
+    "“Is there aught ails th’ victuals?” he asked, thrusting the tray under Heathcliff’s nose."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Master Linton",
+    "Miss Cathy",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton"
    ]
   },
   {
@@ -391,6 +761,83 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 6349,
+   "passages": [
+    "Time wore on at the Grange in its former pleasant way till Miss Cathy reached sixteen.",
+    "“He thought me too poor to wed his sister,” answered Heathcliff, “and was grieved that I got her: his pride was hurt, and he’ll never forgive it.”",
+    "Then he drew her to him, and asked if she knew why he had concealed Linton’s near neighbourhood from her?"
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Hindley",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Miss Linton",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Linton"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2336,
+   "passages": [
+    "And suppose Mr. Linton were spared till he saw sixty, that would be more years than you have counted, Miss.",
+    "“I sha’n’t speak to you, Mr. Heathcliff,” answered Catherine.",
+    "“Come in,” said I, taking Cathy by the arm and half forcing her to re-enter; for she lingered, viewing with troubled eyes the features of the speaker, too stern to express his inward deceit."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Miss Linton",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Dean"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2883,
+   "passages": [
+    "“Is that you, Miss Linton?” he said, raising his head from the arm of the great chair, in which he reclined.",
+    "“She did! she did!” sang Linton, sinking into the recess of his chair, and leaning back his head to enjoy the agitation of the other disputant, who stood behind.",
+    "“And to-morrow, Catherine, will you be here to-morrow?” asked young Heathcliff, holding her frock as she rose reluctantly."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Isabella",
+    "Joseph",
+    "Linton",
+    "Master Heathcliff",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Miss Linton",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Zillah"
    ]
   },
   {
@@ -404,6 +851,97 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3890,
+   "passages": [
+    "And on the first occasion of my sitting up in the evening I asked Catherine to read to me, because my eyes were weak.",
+    "Minny and I went flying home as light as air; and I dreamt of Wuthering Heights and my sweet, darling cousin, till morning.",
+    "Michael came to ask if he must saddle Minny; I said ‘Yes,’ and considered myself doing a duty as she bore me over the hills."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Master Heathcliff",
+    "Miss Catherine",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Zillah"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1419,
+   "passages": [
+    "He said to me, a few days afterwards, ‘I wish my nephew would write, Ellen, or call.",
+    "Ellen, I’ve been very happy with my little Cathy: through winter nights and summer days she was a living hope at my side.",
+    "He wrote again to Linton, expressing his great desire to see him; and, had the invalid been presentable, I’ve no doubt his father would have permitted him to come."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Linton",
+    "Master Heathcliff",
+    "Miss Catherine",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mrs. Dean"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1473,
+   "passages": [
+    "On arriving there, however, a little herd-boy, despatched as a messenger, told us that,—“Maister Linton wer just o’ this side th’ Heights: and he’d be mitch obleeged to us to gang on a bit further.”",
+    "“But I do,” said her cousin, shuddering. “ Don’t provoke him against me, Catherine, for he is very hard.”",
+    "His nephew’s offering of thanks was duly delivered, Miss Cathy gently touching on the rest: I also threw little light on his inquiries, for I hardly knew what to hide and what to reveal."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Linton",
+    "Master Heathcliff",
+    "Master Linton",
+    "Minny",
+    "Miss Cathy",
+    "Mr. Heathcliff"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 4513,
+   "passages": [
+    "Master Heathcliff received us with greater animation on this occasion: not the animation of high spirits though, nor yet of joy; it looked more like fear.",
+    "“Now, Catherine Linton,” he said, “stand off, or I shall knock you down; and that will make Mrs. Dean mad.”",
+    "“It was three servants sent to seek you from the Grange,” said Heathcliff, overhearing me."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Master Heathcliff",
+    "Master Linton",
+    "Miss Catherine",
+    "Miss Cathy",
+    "Miss Linton",
+    "Mr. Heathcliff",
+    "Mrs. Dean",
+    "Zillah"
    ]
   },
   {
@@ -424,6 +962,99 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2619,
+   "passages": [
+    "The master listened, and he just smiled to himself, and said, ‘If they have been in the marsh, they are out now, Zillah.",
+    "They brought word that Catherine was ill: too ill to quit her room; and Heathcliff would not suffer them to see her.",
+    "Then I said I must go first, and tell of her arrival; imploring her to say, she should be happy with young Heathcliff."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Linton",
+    "Master Heathcliff",
+    "Minny",
+    "Miss Catherine",
+    "Mr. Edgar",
+    "Mr. Heathcliff",
+    "Mr. Linton",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Linton",
+    "Zillah"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 2275,
+   "passages": [
+    "In two hours, I called Joseph to carry him up again; and since then my presence is as potent on his nerves as a ghost; and I fancy he sees me often, though I am not near.",
+    "In her absence I began to beg for Zillah’s place at the Heights, offering to resign mine to her; but he would suffer it on no account.",
+    "When I sat in the house with Hareton, it seemed that on going out I should meet her; when I walked on the moors I should meet her coming in."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Master Linton",
+    "Mr. Heathcliff",
+    "Mrs. Dean",
+    "Mrs. Linton",
+    "Zillah"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2384,
+   "passages": [
+    "Then, while the master and Earnshaw were at breakfast, she entered the house, and asked all in a quiver if the doctor might be sent for? her cousin was very ill.",
+    "He afterwards made Joseph remove the body to his chamber, and told me to return to mine, and Mrs. Heathcliff remained by herself.",
+    "Her cousin, after watching her endeavours a while, at last summoned courage to help her; she held her frock, and he filled it with the first that came to hand."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Mr. Heathcliff",
+    "Mrs. Dean",
+    "Mrs. Heathcliff",
+    "Mrs. Linton",
+    "Zillah"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 2087,
+   "passages": [
+    "“Mr. Hareton is desirous of increasing his amount of knowledge,” I said, coming to his rescue.",
+    "But ere he had crossed the door-stones, Mr. Heathcliff, coming up the causeway, encountered him, and laying hold of his shoulder asked,—“What’s to do now, my lad?”",
+    "“You may get your dinner with Joseph,” muttered Heathcliff, aside, “and remain in the kitchen till he is gone.”"
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Minny",
+    "Mr. Heathcliff",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Heathcliff",
+    "Mrs. Linton"
    ]
   },
   {
@@ -444,6 +1075,69 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4068,
+   "passages": [
+    "“I’d rayther, by th’ haulf, hev’ ’em swearing i’ my lugs fro’h morn to neeght, nor hearken ye hahsiver!” said the tenant of the kitchen, in answer to an unheard speech of Nelly’s.",
+    "On Easter Monday, Joseph went to Gimmerton fair with some cattle; and, in the afternoon, I was busy getting up linen in the kitchen.",
+    "The work they studied was full of costly pictures; and those and their position had charm enough to keep them unmoved till Joseph came home."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Mr. Heathcliff",
+    "Mr. Lockwood",
+    "Mrs. Dean",
+    "Mrs. Heathcliff",
+    "Zillah"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 3136,
+   "passages": [
+    "“I’d forgotten they were Joseph’s,” answered Earnshaw, rather puzzled; “but I’ll tell him I did it.”",
+    "“If you strike me, Hareton will strike you,” she said; “so you may as well sit down.”",
+    "He began to pace the room, muttering terrible things to himself, till I was inclined to believe, as he said Joseph did, that conscience had turned his heart to an earthly hell."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Ellen",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Mr. Heathcliff",
+    "Mr. Lockwood",
+    "Mrs. Dean"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 4376,
+   "passages": [
+    "It appeared to me, not Mr. Heathcliff, but a goblin; and, in my terror, I let the candle bend towards the wall, and it left me in darkness.",
+    "When Joseph quitted the room he took his seat in the place he generally chose, and I put a basin of coffee before him.",
+    "When he came, and I requested admittance and tried to open the door, I found it locked; and Heathcliff bid us be damned."
+   ],
+   "mentions": [
+    "Catherine Earnshaw",
+    "Cathy",
+    "Hareton Earnshaw",
+    "Joseph",
+    "Linton",
+    "Mr. Green",
+    "Mr. Heathcliff",
+    "Mr. Kenneth",
+    "Mr. Lockwood",
+    "Mrs. Dean"
    ]
   }
  ]

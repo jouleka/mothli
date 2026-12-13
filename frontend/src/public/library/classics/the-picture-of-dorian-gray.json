@@ -1,7 +1,7 @@
 {
  "slug": "the-picture-of-dorian-gray",
  "rank": 15,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 174,
  "title": "The Picture of Dorian Gray",
  "author": "Oscar Wilde",
@@ -104,6 +104,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4920,
+   "passages": [
+    "“It is your best work, Basil, the best thing you have ever done,” said Lord Henry languidly.",
+    "Lord Henry felt as if he could hear Basil Hallward’s heart beating, and wondered what was coming.",
+    "She told me she had discovered a wonderful young man who was going to help her in the East End, and that his name was Dorian Gray."
    ]
   },
   {
@@ -117,6 +123,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 5601,
+   "passages": [
+    "“You have not spoiled my pleasure in meeting you, Mr. Gray,” said Lord Henry, stepping forward and extending his hand.",
+    "He stood there motionless and in wonder, dimly conscious that Hallward was speaking to him, but not catching the meaning of his words.",
+    "“I am glad you appreciate my work at last, Dorian,” said the painter coldly when he had recovered from his surprise."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Lady Agatha",
+    "Lord Henry"
    ]
   },
   {
@@ -195,6 +213,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4422,
+   "passages": [
+    "Only England could have produced him, and he always said that the country was going to the dogs.",
+    "He was a marvellous type, too, this lad, whom by so curious a chance he had met in Basil’s studio, or could be fashioned into a marvellous type, at any rate.",
+    "“I want him to play to me,” cried Lord Henry, smiling, and he looked down the table and caught a bright answering glance."
+   ],
+   "mentions": [
+    "Aunt Agatha",
+    "Basil Hallward",
+    "Dorian Gray",
+    "Lady Agatha",
+    "Lord Henry"
    ]
   },
   {
@@ -253,6 +284,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5558,
+   "passages": [
+    "Harry, I came in to look for you, to ask you something—I forget what it was—and I found Mr. Gray here.",
+    "“It is only the sacred things that are worth touching, Dorian,” said Lord Henry, with a strange touch of pathos in his voice.",
+    "“I wonder is that really so, Harry?” said Dorian Gray, putting some perfume on his handkerchief out of a large, gold-topped bottle that stood on the table."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Lord Henry"
    ]
   },
   {
@@ -273,6 +315,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4376,
+   "passages": [
+    "“He is not a gentleman, Mother, and I hate the way he talks to me,” said the girl, rising to her feet and going over to the window.",
+    "He had just turned round to say something when the door opened and Sibyl ran in.",
+    "At the Marble Arch they hailed an omnibus, which left them close to their shabby home in the Euston Road."
+   ],
+   "mentions": [
+    "Dorian Gray",
+    "Prince Charming",
+    "Sibyl Vane"
    ]
   },
   {
@@ -286,6 +339,38 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2820,
+   "passages": [
+    "“No, Harry,” answered the artist, giving his hat and coat to the bowing waiter.",
+    "“There is really not much to tell,” cried Dorian as they took their seats at the small round table.",
+    "He felt that Dorian Gray would never again be to him all that he had been in the past."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Sibyl Vane"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 4420,
+   "passages": [
+    "Yes, she was certainly lovely to look at—one of the loveliest creatures, Lord Henry thought, that he had ever seen.",
+    "“Let us go, Basil,” said Lord Henry with a strange tenderness in his voice, and the two young men passed out together.",
+    "Suddenly there flashed across his mind what he had said in Basil Hallward’s studio the day the picture had been finished."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Prince Charming",
+    "Sibyl Vane"
    ]
   },
   {
@@ -299,6 +384,19 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5284,
+   "passages": [
+    "One of them was from Lord Henry, and had been brought by hand that morning.",
+    "“You have done too many foolish things during the last fortnight to be entitled to give yourself that name, Dorian,” answered Lord Henry with his sweet melancholy smile.",
+    "“We are only at the beginning of our friendship, Dorian,” answered Lord Henry, shaking him by the hand."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Sibyl Vane"
    ]
   },
   {
@@ -319,6 +417,20 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3891,
+   "passages": [
+    "“You went to the opera?” said Hallward, speaking very slowly and with a strained touch of pain in his voice.",
+    "She told me once that they were all rather curious to learn who I was, and that she invariably told them my name was Prince Charming.",
+    "You must not be angry with me, Dorian, for what I have told you."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Prince Charming",
+    "Sibyl Vane"
    ]
   },
   {
@@ -367,6 +479,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3228,
+   "passages": [
+    "As the door closed, Dorian put the key in his pocket and looked round the room.",
+    "“What can I do for you, Mr. Gray?” he said, rubbing his fat freckled hands.",
+    "“Always glad to have a rest, Mr. Gray,” answered the frame-maker, who was still gasping for breath."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Lord Kelso",
+    "Sibyl Vane"
    ]
   },
   {
@@ -461,6 +587,17 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 7363,
+   "passages": [
+    "The fantastic character of these instruments fascinated him, and he felt a curious delight in the thought that art, like Nature, has her monsters, things of bestial shape and with hideous voices.",
+    "The bezoar, that was found in the heart of the Arabian deer, was a charm that could cure the plague.",
+    "And his mother with her Lady Hamilton face and her moist, wine-dashed lips—he knew what he had got from her."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Lord Henry"
    ]
   },
   {
@@ -495,6 +632,36 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 2760,
+   "passages": [
+    "At the corner of Grosvenor Square and South Audley Street, a man passed him in the mist, walking very fast and with the collar of his grey ulster turned up.",
+    "But you, Dorian, with your pure, bright, innocent face, and your marvellous untroubled youth—I can’t believe anything against you.",
+    "When you met Lady Gwendolen, not a breath of scandal had ever touched her."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lady Gwendolen",
+    "Lady Radley",
+    "Lord Henry"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2500,
+   "passages": [
+    "He passed out of the room and began the ascent, Basil Hallward following close behind.",
+    "Dorian Gray turned slowly around and looked at him with tear-dimmed eyes.",
+    "Then he took down the Blue Book from one of the shelves and began to turn over the leaves."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Mr. Hallward"
    ]
   },
   {
@@ -538,6 +705,18 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4534,
+   "passages": [
+    "The mere lines looked to him like those straight lines of turquoise-blue that follow one as one pushes out to the Lido.",
+    "But suddenly people remarked that they scarcely spoke when they met and that Campbell seemed always to go away early from any party at which Dorian Gray was present.",
+    "After two or three minutes of terrible silence, Dorian turned round and came and stood behind him, putting his hand upon his shoulder."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry"
    ]
   },
   {
@@ -607,6 +786,19 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3145,
+   "passages": [
+    "“Dear Lady Narborough,” murmured Dorian, smiling, “I have not been in love for a whole week—not, in fact, since Madame de Ferrol left town.”",
+    "The men laughed, and Mr. Chapman got up solemnly from the foot of the table and came up to the top.",
+    "He realized that, and when he had locked the door of his library, he opened the secret press into which he had thrust Basil Hallward’s coat and bag."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Harry",
+    "Lord Henry",
+    "Queen Elizabeth"
    ]
   },
   {
@@ -620,6 +812,20 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3105,
+   "passages": [
+    "Indeed, what right had Basil to have spoken to him as he had done?",
+    "As Dorian hurried up its three rickety steps, the heavy odour of opium met him.",
+    "“You had better go home and put that pistol away, or you may get into trouble,” said Dorian, turning on his heel and going slowly down the street."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "James Vane",
+    "Lord Henry",
+    "Prince Charming",
+    "Sibyl Vane"
    ]
   },
   {
@@ -654,6 +860,20 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1796,
+   "passages": [
+    "“What are you two talking about?” said Lord Henry, strolling over to the table and putting his cup down.",
+    "“That Tartuffe has emigrated to England and opened a shop.”",
+    "“Ah! then, you never really love, Mr. Gray,” answered the duchess with mock sadness."
+   ],
+   "mentions": [
+    "Dorian Gray",
+    "Harry",
+    "James Vane",
+    "Lady Narborough",
+    "Lord Henry",
+    "Prince Charming"
    ]
   },
   {
@@ -669,6 +889,21 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 3324,
+   "passages": [
+    "When Lord Henry came in at six o’clock, he found him crying as one whose heart will break.",
+    "He heard Sir Geoffrey ask if the man was really dead, and the affirmative answer of the keeper.",
+    "As the glass door closed behind Dorian, Lord Henry turned and looked at the duchess with his slumberous eyes."
+   ],
+   "mentions": [
+    "Dorian Gray",
+    "Gladys",
+    "Harry",
+    "James Vane",
+    "Lord Henry",
+    "Monmouth",
+    "Sibyl Vane"
    ]
   },
   {
@@ -689,6 +924,21 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3584,
+   "passages": [
+    "“And weep over a faithless Florizel,” said Lord Henry, laughing, as he leaned back in his chair.",
+    "After the coffee had been brought in, he stopped, and looking over at Lord Henry, said, “Harry, did it ever occur to you that Basil was murdered?”",
+    "“I hope not,” said Dorian with a sad look in his eyes."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "Gladys",
+    "Harry",
+    "Lord Henry",
+    "Mr. Campbell",
+    "Sibyl Vane"
    ]
   },
   {
@@ -702,6 +952,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1922,
+   "passages": [
+    "He sent him to bed, and threw himself down on the sofa in the library, and began to think over some of the things that Lord Henry had said to him.",
+    "As he thought of Hetty Merton, he began to wonder if the portrait in the locked room had changed.",
+    "He looked round and saw the knife that had stabbed Basil Hallward."
+   ],
+   "mentions": [
+    "Basil Hallward",
+    "Dorian Gray",
+    "James Vane",
+    "Lord Henry",
+    "Mr. Campbell",
+    "Mrs. Leaf",
+    "Sir Henry Ashton"
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "fairy-dreams",
  "rank": 238,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76391,
- "title": "Fairy Dreams : $b Or, Wanderings in Elf-land",
+ "title": "Fairy Dreams: Or, Wanderings in Elf-land",
  "author": "Jane G. Austin",
  "blurb": "\"Fairy dreams; or, Wanderings in Elf-land\" by Jane G. Austin is a collection of fairy tales written in the mid-19th century.",
  "genres": [
@@ -14,7 +14,7 @@
  ],
  "minutes": 113,
  "short": "Fairy Dreams",
- "chapters": 8,
+ "chapters": 5,
  "cover": true,
  "authors": [
   {
@@ -75,6 +75,12 @@
      "from": 4,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 5068,
+   "passages": [
+    "“Enter, prince,” replied the voice; and Rudolf obeying, found himself in a small room, crowded with books, drawings, and papers.",
+    "Standing quite still in the midst of this collection, prince Rudolf looked about him for a gardener, of whom he could make some inquiries.",
+    "It was not, however, long, and the sun had not yet reached his height, when Rudolf opening his eyes, started eagerly to his feet, and turned to look at the rose."
    ]
   },
   {
@@ -118,6 +124,12 @@
      "from": 5,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4502,
+   "passages": [
+    "Far in the depths of the wild and gloomy forests of the Hartz mountains stood a little hut, where dwelt the charcoal-burner, Karl Gatz and his daughter Mabel.",
+    "“Then, if he will bless our union, wilt thou be content, sweet one?” asked the lover, in a voice sweet and low as the dream-voice of King Tolv.",
+    "As Father Franz went into his cave to make his simple preparations, the bridegroom followed him."
    ]
   },
   {
@@ -189,6 +201,12 @@
      "from": 6,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 6311,
+   "passages": [
+    "“That’s right, my queen, don’t be ceremonious,” said Ernest, laughing aloud.",
+    "Suddenly he found himself dropped softly to the earth, and heard the Winds entering a cave above him with a hollow, rushing sound.",
+    "“What route do you take, brother?” asked Zephyrus; “for I don’t wish to interfere with you.”"
    ]
   },
   {
@@ -209,6 +227,12 @@
      "from": 7,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2632,
+   "passages": [
+    "Still, little Claude found pictures all about him.",
+    "But there, where it had stood before, rose clear and sharp the fairy palace; and Claude wondered how he could have taken it for a mountain.",
+    "As they did so, Claude half saw before him a low, broad mountain covered with snow, which glittered in the rays of the setting sun."
    ]
   },
   {
@@ -250,6 +274,15 @@
      "from": 8,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 5174,
+   "passages": [
+    "Among these young men was one called Ernest, who not only had no relatives or near friends on board the ship, but, so far as he knew, in the wide world.",
+    "“Dearest, sweetest, what is the matter?” asked Ernest, anxiously; for he had never seen the princess cry before.",
+    "“But what will they do for an executioner to-morrow,” said one, “since Vincent cannot be found?”"
+   ],
+   "mentions": [
+    "Ernest"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-memoirs-of-sherlock-holmes",
  "rank": 77,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 834,
  "title": "The Memoirs of Sherlock Holmes",
  "author": "Arthur Conan Doyle",
@@ -162,6 +162,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 9571,
+   "passages": [
+    "We had left Reading far behind us before he thrust the last one of them under the seat, and offered me his cigar-case.",
+    "“Excuse me,” said he, turning to Colonel Ross, who had looked at him in some surprise.",
+    "He turned upon his heel, disregarding the trembling hand which the other held out to him, and we set off for King’s Pyland."
    ]
   },
   {
@@ -249,6 +255,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 8687,
+   "passages": [
+    "Then your eyes fixed themselves upon your newly framed picture of General Gordon, and I saw by the alteration in your face that a train of thought had been started.",
+    "If the two people were murdered, who but their murderer would have sent this sign of his work to Miss Cushing?",
+    "It had been ascertained at the shipping offices that Browner had left aboard of the May Day , and I calculate that she is due in the Thames to-morrow night."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -272,6 +289,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 7500,
+   "passages": [
+    "“This is Grosvenor mixture at eightpence an ounce,” Holmes answered, knocking a little out on his palm.",
+    "As I stood there, imagine my surprise, Mr. Holmes, when the door suddenly opened and my wife walked out.",
+    "“I am afraid that this is a bad business, Watson,” said my companion, as he returned after accompanying Mr. Grant Munro to the door."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -345,6 +373,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 6779,
+   "passages": [
+    "“How on earth—” I began, but Holmes answered my question before it was asked.",
+    "“One is Mr. Harris, of Bermondsey, and the other is Mr. Price, of this town,” said our clerk, glibly.",
+    "Glancing at Holmes, I saw his face turn rigid, and he leaned forward in intense excitement."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -402,6 +441,17 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 7846,
+   "passages": [
+    "“Head-keeper Hudson, we believe, has been now told to receive all orders for fly-paper and for preservation of your hen-pheasant’s life.”",
+    "‘Head-keeper Hudson, we believe, has been now told to receive all orders for fly paper and for preservation of your hen pheasant’s life.’",
+    "An instant later the explosion occurred, though Hudson thought it was caused by the misdirected bullet of one of the convicts rather than the mate’s match."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -429,6 +479,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 7553,
+   "passages": [
+    "“There are cases enough here, Watson,” said he, looking at me with mischievous eyes.",
+    "To my surprise it was nothing of any importance at all, but simply a copy of the questions and answers in the singular old observance called the Musgrave Ritual.",
+    "You can imagine my exultation, Watson, when within two inches of my peg I saw a conical depression in the ground."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -491,6 +551,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 7164,
+   "passages": [
+    "Hayter was a fine old soldier who had seen much of the world, and he soon found, as I had expected, that Holmes and he had much in common.",
+    "Whoever wrote that note was the man who brought William Kirwan out of his bed at that hour.",
+    "“Oh, come now, Mr. Holmes,” said he at last, “I’m sure you don’t really mean to—”"
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -551,6 +622,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 7114,
+   "passages": [
+    "“Ah, Watson,” said he, “I hoped that I might not be too late to catch you.”",
+    "We know that a man stood in the road looking at the quarrel between the Barclays—the blinds were up and the room lighted.",
+    "The man’s name is Henry Wood, and he lives in lodgings in this same street in which the ladies met him."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Hudson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -597,6 +680,17 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6435,
+   "passages": [
+    "With some curiosity as to what could have sent a brother medico to us at such an hour, I followed Holmes into our sanctum.",
+    "Holmes looked at Blessington in his questioning way and shook his head.",
+    "“Ah, Mr. Holmes,” said he, heartily, as my friend entered, “I am delighted to see you.”"
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -655,6 +749,17 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 7008,
+   "passages": [
+    "During my long and intimate acquaintance with Mr. Sherlock Holmes I had never heard him refer to his relations, and hardly ever to his own early life.",
+    "It was a quarter-past seven when we left Pall Mall, and my watch showed me that it was ten minutes to nine when we at last came to a standstill.",
+    "It was almost dark before we found ourselves in Pall Mall, at the rooms of Mr. Melas."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -753,6 +858,18 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 12600,
+   "passages": [
+    "We were fortunate enough to catch an early train at Waterloo, and in a little under an hour we found ourselves among the fir-woods and the heather of Woking.",
+    "Percy Phelps and his nurse looked at Holmes during this demonstration with surprise and a good deal of disappointment written upon their faces.",
+    "“Misfortunes never come single,” said Phelps, smiling, though it was evident that his adventure had somewhat shaken him."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Hudson",
+    "Mr. Holmes",
+    "Sherlock Holmes"
    ]
   },
   {
@@ -794,6 +911,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 7150,
+   "passages": [
+    "It lies with me to tell for the first time what really took place between Professor Moriarty and Mr. Sherlock Holmes.",
+    "“My dear Watson,” said a voice, “you have not even condescended to say good-morning.”",
+    "It was on the 3rd of May that we reached the little village of Meiringen, where we put up at the Englischer Hof, then kept by Peter Steiler the elder."
+   ],
+   "mentions": [
+    "Dr. Watson",
+    "Mr. Holmes",
+    "Mrs. Watson",
+    "Mycroft Holmes",
+    "Sherlock Holmes"
    ]
   }
  ]

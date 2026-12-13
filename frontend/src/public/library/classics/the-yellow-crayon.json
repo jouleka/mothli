@@ -1,7 +1,7 @@
 {
  "slug": "the-yellow-crayon",
  "rank": 136,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1849,
  "title": "The Yellow Crayon",
  "author": "E. Phillips Oppenheim",
@@ -58,6 +58,27 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1757,
+   "passages": [
+    "Left to himself, Mr. Sabin rose from his chair, and pushing open the windows, stood upon the verandah.",
+    "“You will reserve our rooms, Duson, for one month,” he said on the way to the hotel.",
+    "Mr. Sabin turned to enter his bed-chamber."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 958,
+   "passages": [
+    "“It was one of Steve Hassell’s carriages, I guess, unless the lady took a hansom.”",
+    "“You drove a lady from here to the New York, New Haven & Hartford Depot last Friday?” he asked.",
+    "He stretched out his hand to the little wad of notes which Duson had left upon the table, but the cabdriver backed away."
+   ],
+   "mentions": [
+    "Duson",
+    "Mr. Sabin"
    ]
   },
   {
@@ -71,6 +92,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1719,
+   "passages": [
+    "At precisely ten o’clock on the following morning Duson brought chocolate, which he had prepared himself, and some dry toast to his master’s bedside.",
+    "“I am in need of some information,” Mr. Sabin continued, “and accordingly I called this morning on Mr.—”",
+    "“I am the husband of the Duchess of Souspennier,” Mr. Sabin answered."
+   ],
+   "mentions": [
+    "Duson",
+    "Mr. Sabin"
    ]
   },
   {
@@ -86,6 +117,33 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1804,
+   "passages": [
+    "Mr. Skinner saw the preparations for their repast, the oysters, the cocktails in tall glasses, the magnum of champagne in ice, and chuckled.",
+    "“You’re a stranger in this city, Mr. Sabin, and I guess you aren’t altogether acquainted with our ways yet,” he said.",
+    "Mr. Sabin at last, with a sigh, rose, and lighting a cigarette, took his stick from the waiter and prepared to leave."
+   ],
+   "mentions": [
+    "Mr. Sabin",
+    "Mr. Skinner"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1367,
+   "passages": [
+    "“I am a weak man, Mr. Horser, but I am never without the means of self-defence,” Mr. Sabin said in a still, cold tone.",
+    "Then Horser saw the door leading into the bed-chamber, and flung himself against it with a hoarse cry of rage.",
+    "Horser turned to Mr. Sabin, and the veins on his forehead stood out like whipcord."
+   ],
+   "mentions": [
+    "Duson",
+    "Mr. Horser",
+    "Mr. Sabin",
+    "Mr. Skinner"
    ]
   },
   {
@@ -101,6 +159,16 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1707,
+   "passages": [
+    "“Are there any countries in the world left which are strange to so great a traveler as Lady Muriel Carey?” he said.",
+    "“I have to remind you of your pledge,” she said, “to assure you of Lucille’s welfare, and to prevent your leaving the country.”",
+    "Lady Carey threw away the end of her cigarette, and looked for a moment thoughtfully at her long white fingers glittering with rings."
+   ],
+   "mentions": [
+    "Duson",
+    "Mr. Sabin"
    ]
   },
   {
@@ -121,6 +189,16 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1956,
+   "passages": [
+    "“It is Lady Carey’s, is it not?” he asked.",
+    "“She has been taken away from me,” Mr. Sabin said, “without a single word of warning.”",
+    "Mr. Sabin, who had no intention of doing anything of the sort, turned towards the young man with a smile."
+   ],
+   "mentions": [
+    "Lady Carey",
+    "Mr. Sabin"
    ]
   },
   {
@@ -145,6 +223,18 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 1718,
+   "passages": [
+    "“I regret,” Mr. Sabin said to Felix as they sat side by side in the small coupe, “that your stay in this country will be so brief.”",
+    "“I thank you,” Mr. Sabin said, sitting down in a high-backed wooden chair; “I decline to move until the charge against me is properly explained.”",
+    "Mr. Horser left the room and returned with a tumbler full of brandy and a very little water."
+   ],
+   "mentions": [
+    "Duson",
+    "Felix",
+    "Mr. Horser",
+    "Mr. Sabin"
    ]
   },
   {
@@ -165,6 +255,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1720,
+   "passages": [
+    "To his amazement the first person he saw upon the quay was Mr. Sabin, leaning upon his stick and smoking a cigarette.",
+    "Mr. Sabin drove to one of the largest and newest of the modern hotels de luxe.",
+    "“It would be madness,” Mr. Sabin answered."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Duson",
+    "Felix",
+    "Lucille",
+    "Mr. Sabin"
    ]
   },
   {
@@ -180,6 +283,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1697,
+   "passages": [
+    "“Your Grace was much absorbed,” Duson answered.",
+    "“If that is meant for a question,” Felix said, “I may not answer it.”",
+    "Duson brought also a letter, which Mr. Sabin, with a nod towards Felix, opened."
+   ],
+   "mentions": [
+    "Duson",
+    "Felix",
+    "Helene",
+    "Lucille",
+    "Mr. Sabin"
    ]
   },
   {
@@ -200,6 +316,19 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2036,
+   "passages": [
+    "After luncheon Helene brought them together.",
+    "“For one like yourself,” Mr. Sabin said, “whose instincts and sympathies are wholly with the democracy, a few months in America would be very well spent.”",
+    "“Fancy, no doubt,” Mr. Brott remarked, turning to make his adieux to his hostess."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Helene",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Mrs. Peterson"
    ]
   },
   {
@@ -213,6 +342,20 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1857,
+   "passages": [
+    "The Duchess, who wore gold-rimmed spectacles, and was a person of weight in the councils of the Primrose League, went calmly on with her knitting.",
+    "“And,” Lady Carey asked, “how does the little affair progress?”",
+    "“It is easy to talk,” she said, “but you will not find it easy to keep Victor away when he has found out where I am.”"
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Horser",
+    "Mr. Sabin"
    ]
   },
   {
@@ -226,6 +369,19 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1848,
+   "passages": [
+    "He had been kept waiting longer than usual, and he had somehow the feeling that his visit was ill-timed, when at last she came to him.",
+    "She rose with a little laugh and stood leaning towards the fire, her elbow upon the broad mantel, tall, graceful, alluring.",
+    "You call yourself still the Countess Radantz... but you married Mr. James B."
+   ],
+   "mentions": [
+    "Countess Radantz",
+    "Duke Souspennier",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin"
    ]
   },
   {
@@ -248,6 +404,58 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1558,
+   "passages": [
+    "“London has changed since your last visit,” Lord Robert said, with a gentle smile.",
+    "“Your services had been great,” Lord Robert said, “and your fault was but venial.”",
+    "“Well, I did hear Wolfendon chaffing him the other day about somebody,” she said."
+   ],
+   "mentions": [
+    "Countess Radantz",
+    "Duson",
+    "Helene",
+    "Mr. Brott",
+    "Mr. Sabin"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1829,
+   "passages": [
+    "It seemed to her that she had never found Mr. Sabin more entertaining, had never more appreciated his rare gift of effortless and anecdotal conversation.",
+    "Her milliner in Paris had sent over, and twice a year Lucille used to buy clothes.",
+    "There is only one person whom, if you met at Dorset House or anywhere where Lucille is, I would ask you to watch."
+   ],
+   "mentions": [
+    "Countess Radantz",
+    "Helene",
+    "Lady Carey",
+    "Lord Camperdown",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Radical"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1497,
+   "passages": [
+    "“I find,” he said, as they lit their cigarettes, “that I committed an indiscretion the other day at Camperdown House!”",
+    "“May I ask,” Mr. Sabin said quietly, “whether the Countess appears to receive your suit with favour?”",
+    "Mr. Sabin subdued an insane desire to struggle with him and discover, by force, if necessary, who was the sender of those few brief lines."
+   ],
+   "mentions": [
+    "Countess Radantz",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Radical"
    ]
   },
   {
@@ -261,6 +469,19 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1540,
+   "passages": [
+    "Lucille looked away from the Prince with a little shudder.",
+    "“Two sets can start at least,” the Duchess said.",
+    "“Saxe Leinitzer,” he said, “has never forgotten that he once aspired to be your lover.”"
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Felix",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Horser"
    ]
   },
   {
@@ -274,6 +495,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1851,
+   "passages": [
+    "Mr. Sabin looked searchingly around, exchanging bows with those whose faces were familiar to him.",
+    "The Prince’s smile was sweet, but those who knew him best wondered what evil it might betoken for his ancient enemy.",
+    "“It is,” Mr. Sabin answered, “the most delicious piece of flattery I have ever heard.”"
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Felix",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin"
    ]
   },
   {
@@ -294,6 +528,36 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1914,
+   "passages": [
+    "“My dear Souspennier,” he said, “you must not think of taking Lucille away from us.”",
+    "He bowed to Lucille, and by the time he raised his head even the reproach had gone from his eyes.",
+    "Mr. Sabin found Helene’s maid, and learnt that her mistress was just going to her room, and would be alone for a few minutes."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "General Dolinski",
+    "Helene",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1490,
+   "passages": [
+    "Then she came again slowly down the broad way and reached Mr. Sabin.",
+    "“I beg your pardon, sir,” he said, addressing Mr. Sabin, “but we are closing now, unless you are a guest in the hotel.”",
+    "And they thought, Victor—don’t be angry—but I let them think it was some one else."
+   ],
+   "mentions": [
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin"
    ]
   },
   {
@@ -314,6 +578,37 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1740,
+   "passages": [
+    "Lady Carey left her partner, and made her way to the farther end of the apartment, where the Prince of Saxe Leinitzer was supping with half a dozen men and women.",
+    "He brought her to the Duchess and went back in a huff to finish his supper alone.",
+    "“Marie,” she said, “you were attending upon the Countess Radantz to-night?”"
+   ],
+   "mentions": [
+    "Countess Radantz",
+    "Duke Souspennier",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1614,
+   "passages": [
+    "The Prince—in the buttonhole of whose frock-coat was a large bunch of Russian violets, passed across the threshold.",
+    "Lucille made no answer, but looked across the table at Mr. Sabin with a little grimace.",
+    "“Ah, but I warned you that I was in a generous mood,” the Prince said, with a smile."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Duson",
+    "Lucille",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -334,6 +629,18 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1678,
+   "passages": [
+    "The Prince sipped his wine—a cabinet hock of rare vintage—and found it good.",
+    "They say that Grefton got himself shot out at the front because you treated him badly.",
+    "“Why not come to Grosvenor Square with me?” he leaning a little across the table."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin"
    ]
   },
   {
@@ -354,6 +661,18 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1882,
+   "passages": [
+    "He will send for Letheringham first, of course, and great pressure will be brought to bear upon him to form a ministry.",
+    "Grahame looked at him in wonder, and Brott faced him sturdily.",
+    "“So you have failed, Countess,” her host said, knitting his grey brows at her."
+   ],
+   "mentions": [
+    "Lucille",
+    "Mr. Brott",
+    "Radical",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -367,6 +686,37 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1683,
+   "passages": [
+    "And he saw that her dark hair hung low behind in graceful folds as he had once admired it.",
+    "“I suppose,” she said, “this means that you have refused Mr. Letheringham’s offer.”",
+    "“I wish you good-bye and good fortune, Reginald,” she said."
+   ],
+   "mentions": [
+    "Grahame",
+    "Lucille",
+    "Mr. Brott"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1506,
+   "passages": [
+    "“And what evil stroke of fortune,” Lucille asked, “induced you to send for me?”",
+    "“I hope,” Lucille said, “that you have never for a moment imagined that I find any pleasure in what I am called upon to do.”",
+    "Lady Carey looked up from the depths of the chair in which she was lounging."
+   ],
+   "mentions": [
+    "Dorset",
+    "Felix",
+    "General Dolinski",
+    "Grahame",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott"
    ]
   },
   {
@@ -389,6 +739,18 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2506,
+   "passages": [
+    "“One of your excellent omelettes, my good Annette,” he answered, “if your hand has not lost its cunning!”",
+    "Mr. Sabin lit a cigarette and looked for a moment carefully into the small liqueur glass out of which he had drunk.",
+    "She nodded her farewells to Saxe Leinitzer, who took leave of them with a low bow."
+   ],
+   "mentions": [
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -402,6 +764,41 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1651,
+   "passages": [
+    "“I am afraid,” Mr. Sabin answered, “that from him we have not much to hope for.”",
+    "It is Muriel Carey who brought the Society here.",
+    "Mr. Sabin walked home to his rooms late in the afternoon, well content on the whole with his day."
+   ],
+   "mentions": [
+    "Dorset",
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1628,
+   "passages": [
+    "And when he went further, and spoke of the Society, it was I who persuaded Dorset to join.",
+    "“Why do we keep that woman here,” she asked, “now that Brott has broken away from her altogether?”",
+    "For upon the Prince’s forehead the perspiration stood out like beads, and he shrank away from Mr. Sabin as from some unholy thing."
+   ],
+   "mentions": [
+    "Dorset",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Radical",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -415,6 +812,22 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 1769,
+   "passages": [
+    "Mr. Sabin found a fourth chair, and calmly seated himself by Lucille’s side.",
+    "“I fear that we are very unsociable, Muriel,” Lucille said, “and, after all, I should never have been here but for you.”",
+    "“So the Prince has brought back the wanderer,” Lady Carey whispered to Mr. Sabin behind her fan."
+   ],
+   "mentions": [
+    "Dorset",
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Radical",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -428,6 +841,21 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1860,
+   "passages": [
+    "Mr. Sabin found himself, therefore, between Lady Carey and a young German attache, whom they had met in the ante-room of the restaurant.",
+    "Then Lucille looked across at them—and Mr. Sabin suddenly remembered that Reginald Brott knew them both only as strangers.",
+    "The eyes of the two women met for a moment, and though the smiles lingered still upon their faces Lady Carey at any rate was not able to wholly conceal her hatred."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -441,6 +869,40 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 1976,
+   "passages": [
+    "“Your Grace will, I trust, accept my most sincere apologies for disturbing you,” Mr. Hertz, the manager, said, rising and bowing at his entrance.",
+    "“You do not seriously believe,” he asked, “that Duson met with a death which was intended for me?”",
+    "“Your coffee is almost cold,” she said, “but the Prince has found some brandy of wonderful age, somewhere in the last century, I believe.”"
+   ],
+   "mentions": [
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 1967,
+   "passages": [
+    "“Her Ladyship was regretting that she saw you so seldom.”",
+    "“I will wish you good-night, gentlemen,” Mr. Sabin said, and passed into the hotel.",
+    "“Their marriage had strange features in it which are not my concern, or even yours,” the Prince said deliberately."
+   ],
+   "mentions": [
+    "Dorset",
+    "Duke Souspennier",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -454,6 +916,20 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "“It is a great gain,” the Prince said slowly.",
+    "“Very shortly afterwards you left your carriage in Pall Mall, and without even asking for your husband you called at his hotel—you stole up into his room.”",
+    "The Prince stood over by the door, and she heard the key turn."
+   ],
+   "mentions": [
+    "Duson",
+    "Emil Sachs",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -467,6 +943,21 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 1780,
+   "passages": [
+    "“Opportune or no, it is the time which I have selected,” the Duke answered stiffly.",
+    "“He may be all those pleasant things,” Lady Carey, said, “but he is a gentleman.”",
+    "“Leave her with the Duke and Duchess,” the Prince said, “and she will dine with her husband to-night.”"
+   ],
+   "mentions": [
+    "Dorset",
+    "Duson",
+    "Felix",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -482,6 +973,60 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1580,
+   "passages": [
+    "If Passmore had been capable of reverence, his eyes looked it at that moment.",
+    "“I am pardoned,” Passmore said, “for speaking plainly of family matters—my concern in which is of course purely professional?”",
+    "“Has it occurred to you,” Passmore asked, “to wonder for what reason your wife visited these rooms on the morning of Duson’s death?”"
+   ],
+   "mentions": [
+    "Dorset",
+    "Duson",
+    "Emil Sachs",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 1621,
+   "passages": [
+    "He asked for Lucille, but was shown at once into the library, where the Duke was awaiting him.",
+    "She came here, she was the last person to enter your room before Duson was found dead.",
+    "She was with Brott half an hour after the Duke turned us out of Dorset House."
+   ],
+   "mentions": [
+    "Dorset",
+    "Duke Souspennier",
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Passmore",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 1887,
+   "passages": [
+    "“I think,” Lady Carey said, “that you had better see him.”",
+    "Saxe Leinitzer and the Duchess have both told me the history of your married life.",
+    "“You found her hysterical, unreasonable, overwrought!” the Prince exclaimed."
+   ],
+   "mentions": [
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -495,6 +1040,72 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "Saxe Leinitzer returned to the morning-room, and taking the key from his pocket unlocked the door.",
+    "“If you are going to talk like that to me, Hedley,” he said, “the less you have to say the better.”",
+    "“I have disappointed you, I know, you and many others,” Brott said bitterly."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Lucille",
+    "Mr. Brott",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 1766,
+   "passages": [
+    "“For once,” Lady Carey said, with a faint smile, “your ‘admirable Crichton’ has failed you.”",
+    "“If these,” Lucille said calmly, “belonged to me I should treat them as I have my own.”",
+    "He turned towards Lucille, and she saw him for the first time distinctly—a thin, wizened-up little man, with shrewd kindly eyes, and a long deeply cut mouth."
+   ],
+   "mentions": [
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 1561,
+   "passages": [
+    "Lucille told the waiter that she would wait for a few moments, and sent for an English newspaper.",
+    "“I understand perfectly what you have wished to convey,” Lucille said.",
+    "“Fetch my cloak and jewel case, Celeste,” she ordered."
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Duson",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 1521,
+   "passages": [
+    "“Surely Lucille has told you,” he said, “of the perilous position in which she finds herself.”",
+    "“It is deposited in a sealed packet with the Earl of Deringham,” Mr. Sabin answered.",
+    "“I am going,” Mr. Sabin said, “to try and make every corner of the earth safe.”"
+   ],
+   "mentions": [
+    "Duke Souspennier",
+    "Duson",
+    "Lucille",
+    "Mr. Sabin",
+    "Saxe Leinitzer"
    ]
   },
   {
@@ -515,6 +1126,23 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 2672,
+   "passages": [
+    "“Duc de Souspennier, what are these things which you are saying?” he asked.",
+    "The Emperor struck a bell and gave a few orders to the young officer who immediately answered it.",
+    "“And yet,” Lady Carey said sweetly, “the Emperor has received him.”"
+   ],
+   "mentions": [
+    "Annette",
+    "Dorset",
+    "Duke Souspennier",
+    "Lady Carey",
+    "Lucille",
+    "Mr. Brott",
+    "Mr. Sabin",
+    "Mr. Sahin",
+    "Saxe Leinitzer"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "middlemarch",
  "rank": 8,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 145,
  "title": "Middlemarch",
  "author": "George Eliot",
@@ -113,6 +113,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3282,
+   "passages": [
+    "Yet those who approached Dorothea, though prejudiced against her by this alarming hearsay, found that she had a charm unaccountably reconcilable with it.",
+    "“They are here,” said Celia, with whom this explanation had been long meditated and prearranged.",
+    "“How very beautiful these gems are!” said Dorothea, under a new current of feeling, as sudden as the gleam."
    ]
   },
   {
@@ -147,6 +153,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2921,
+   "passages": [
+    "‘What I see,’ answered Sancho, ‘is nothing but a man on a gray ass like my own, who carries something shiny on his head.",
+    "“But you are fond of riding, Miss Brooke,” Sir James presently took an opportunity of saying.",
+    "When Miss Brooke was at the tea-table, Sir James came to sit down by her, not having felt her mode of answering him at all offensive."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Sir James Chettam"
    ]
   },
   {
@@ -160,6 +179,61 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4319,
+   "passages": [
+    "“How delightful to meet you, Miss Brooke,” he said, raising his hat and showing his sleekly waving blond hair.",
+    "Sir James interpreted the heightened color in the way most gratifying to himself, and thought he never saw Miss Brooke looking so handsome.",
+    "Sir James saw all the plans, and took one away to consult upon with Lovegood."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Sir James Chettam"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2848,
+   "passages": [
+    "“Sir James seems determined to do everything you wish,” said Celia, as they were driving home from an inspection of the new building-site.",
+    "It seemed as if an electric stream went through Dorothea, thrilling her from despair into expectation.",
+    "Since Dorothea did not speak immediately, he repeated, “I thought it better to tell you, my dear.”"
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader",
+    "Sir James Chettam"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 3460,
+   "passages": [
+    "“Don’t sit up, Dodo, you are so pale to-night: go to bed soon,” said Celia, in a comfortable way, without any touch of pathos.",
+    "The next day, at luncheon, the butler, handing something to Mr. Brooke, said, “Jonas is come back, sir, and has brought this letter.”",
+    "“I beg your pardon, if I have said anything to hurt you, Dodo,” said Celia, with a slight sob."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Monsieur Liret",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader",
+    "Sir James Chettam"
    ]
   },
   {
@@ -215,6 +289,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 4292,
+   "passages": [
+    "“Well, Mrs. Fitchett, how are your fowls laying now?” said the high-colored, dark-eyed lady, with the clearest chiselled utterance.",
+    "“My dear child, what is this?—this about your sister’s engagement?” said Mrs. Cadwallader.",
+    "Perhaps his face had never before gathered so much concentrated disgust as when he turned to Mrs. Cadwallader and repeated, “Casaubon?”"
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader",
+    "Sir James Chettam"
    ]
   },
   {
@@ -228,6 +317,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1598,
+   "passages": [
+    "Nevertheless, he observed with pleasure that Miss Brooke showed an ardent submissive affection which promised to fulfil his most agreeable previsions of marriage.",
+    "“Dorothea is learning to read the characters simply,” said Mr. Casaubon, evading the question.",
+    "“I never could look on it in the light of a recreation to have my ears teased with measured noises,” said Mr. Casaubon."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader"
    ]
   },
   {
@@ -248,6 +351,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2103,
+   "passages": [
+    "Sir James’s brow had a little crease in it, a little depression of the eyebrow, which he seemed purposely to exaggerate as he answered.",
+    "Sir James rose as he was finishing his sentence, for he saw Mrs. Cadwallader entering from the study.",
+    "As to the line he took on the Catholic Question, that was unexpected; but he has always been civil to me, and I don’t see why I should spoil his sport."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader",
+    "Rector",
+    "Sir James Chettam"
    ]
   },
   {
@@ -268,6 +387,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3952,
+   "passages": [
+    "An ancient land in ancient oracles Is called “law-thirsty”: all the struggle there Was after order and a perfect rule.",
+    "They were soon on a gravel walk which led chiefly between grassy borders and clumps of trees, this being the nearest way to the church, Mr. Casaubon said.",
+    "“I am no judge of these things,” said Dorothea, not coldly, but with an eager deprecation of the appeal to her."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon"
    ]
   },
   {
@@ -344,6 +476,25 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4336,
+   "passages": [
+    "Mr. Casaubon’s words had been quite reasonable, yet they had brought a vague instantaneous sense of aloofness on his part.",
+    "Already, as Miss Brooke passed out of the dining-room, opportunity was found for some interjectional “asides.”",
+    "“She is talking cottages and hospitals with him,” said Mrs. Cadwallader, whose ears and power of interpretation were quick."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Lady Chettam",
+    "Middlemarch",
+    "Milton",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Cadwallader",
+    "Rector",
+    "Sir James Chettam"
    ]
   },
   {
@@ -408,6 +559,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3585,
+   "passages": [
+    "To his taste, guided by a single conversation, here was the point on which Miss Brooke would be found wanting, notwithstanding her undeniable beauty.",
+    "“Whether it’s right to say ‘superior young men,’” said Mrs. Vincy, ringing the bell.",
+    "“I suppose Mary Garth admires Mr. Lydgate,” said Rosamond, not without a touch of innuendo."
+   ],
+   "mentions": [
+    "Middlemarch",
+    "Miss Brooke",
+    "Miss Vincy",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Lydgate",
+    "Mr. Vincy"
    ]
   },
   {
@@ -467,6 +634,23 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 6558,
+   "passages": [
+    "“Dear me,” said Rosamond, “I hope none of my uncle’s horrible relations are there.”",
+    "“I beg your pardon, sir,” said Fred, rising, standing with his back to the fire and beating his boot with his whip.",
+    "“Then I wonder you can defend Fred,” said Rosamond, inclined to push this point."
+   ],
+   "mentions": [
+    "Middlemarch",
+    "Miss Morgan",
+    "Miss Rosy",
+    "Miss Vincy",
+    "Mr. Bulstrode",
+    "Mr. Featherstone",
+    "Mr. Lydgate",
+    "Mr. Vincy",
+    "Mrs. Vincy"
    ]
   },
   {
@@ -494,6 +678,18 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3711,
+   "passages": [
+    "“There are few things better worth the pains in a provincial town like this,” said Lydgate.",
+    "“I have not yet been pained by finding any excessive talent in Middlemarch,” said Lydgate, bluntly.",
+    "Perhaps if other people knew so much of the profit went to the glory of God, they might like it better."
+   ],
+   "mentions": [
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Lydgate",
+    "Mr. Vincy"
    ]
   },
   {
@@ -514,6 +710,24 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3515,
+   "passages": [
+    "When she went to reach the waistcoat from a peg, Fred went up to her and said, “Allow me.”",
+    "“You are very good, sir,” said Fred, with a fine sense of contrast between the words and his feeling.",
+    "And there are Olivia and Sophia Primrose, and Corinne—they may be said to have fallen in love with new men."
+   ],
+   "mentions": [
+    "John",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Featherstone",
+    "Mr. Lydgate",
+    "Mr. Vincy",
+    "Mrs. Vincy",
+    "Peter Featherstone"
    ]
   },
   {
@@ -555,6 +769,17 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5486,
+   "passages": [
+    "It was said of him, that Lydgate could do anything he liked, but he had certainly not yet liked to do anything remarkable.",
+    "He would be a good Middlemarch doctor, and by that very means keep himself in the track of far-reaching investigation.",
+    "He found her at last acting with great success at Avignon under the same name, looking more majestic than ever as a forsaken wife carrying her child in her arms."
+   ],
+   "mentions": [
+    "John",
+    "Middlemarch",
+    "Mr. Lydgate"
    ]
   },
   {
@@ -582,6 +807,29 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 5195,
+   "passages": [
+    "He went through a great deal of spiritual conflict and inward argument in order to adjust his motives, and make clear to himself what God’s glory required.",
+    "“Ah, you have heard Mr. Bowyer,” said Rosamond, with one of her rare smiles.",
+    "At the Vincys’ there was always whist, and the card-tables stood ready now, making some of the company secretly impatient of the music."
+   ],
+   "mentions": [
+    "Dr. Minchin",
+    "Dr. Sprague",
+    "Middlemarch",
+    "Miss Morgan",
+    "Miss Vincy",
+    "Mr. Bulstrode",
+    "Mr. Chichely",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Tyke",
+    "Mr. Vincy",
+    "Mrs. Lemon",
+    "Mrs. Vincy",
+    "Peter Featherstone",
+    "Tertius"
    ]
   },
   {
@@ -639,6 +887,20 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 3427,
+   "passages": [
+    "“The clerkly person smiled and said Promise was a pretty maid, But being poor she died unwed.”",
+    "“Ah, poor creature! what indeed?” said Mrs. Farebrother, her sharpness blunted for the moment by her confidence in maternal judgments.",
+    "The Vicar, while he talked in this way, alternately moved about with his pipe in his mouth, and returned to hang rather fondly over his drawers."
+   ],
+   "mentions": [
+    "Middlemarch",
+    "Miss Garth",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Tyke",
+    "Solomon"
    ]
   },
   {
@@ -740,6 +1002,28 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4437,
+   "passages": [
+    "And now, when the question of voting had come, this repulsive fact told more strongly against Mr. Farebrother than it had done before.",
+    "“Oh, damn the divisions!” burst in Mr. Frank Hawley, lawyer and town-clerk, who rarely presented himself at the board, but now looked in hurriedly, whip in hand.",
+    "“And a devilish deal better than too much,” said Mr. Hawley, whose bad language was notorious in that part of the county."
+   ],
+   "mentions": [
+    "Dr. Minchin",
+    "Dr. Sprague",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Peacock",
+    "Mr. Tyke",
+    "Mr. Wrench",
+    "Mrs. Bulstrode",
+    "Peter Featherstone",
+    "Rector",
+    "Vicar"
    ]
   },
   {
@@ -769,6 +1053,76 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1491,
+   "passages": [
+    "However, she is married; I saw her wedding-ring on that wonderful left hand, otherwise I should have thought the sallow Geistlicher was her father.",
+    "“Come now, my friend—you will help?” said Naumann, in a hopeful tone.",
+    "“Yes, suppose!” said Will Ladislaw, in a contemptuous undertone, intended to dismiss the subject."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Vincy",
+    "Mrs. Casaubon"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 4559,
+   "passages": [
+    "“A child forsaken, waking suddenly, Whose gaze afeard on all things round doth rove, And seeth only that it cannot see The meeting eyes of love.”",
+    "“Yes,” said Mr. Casaubon, with that peculiar pitch of voice which makes the word half a negative.",
+    "To have reversed a previous arrangement and declined to go out would have been a show of persistent anger which Dorothea’s conscience shrank from, seeing that she already began to feel herself guilty."
+   ],
+   "mentions": [
+    "Adolf Naumann",
+    "Dorothea",
+    "Mr. Casaubon",
+    "Mrs. Casaubon",
+    "Peter Featherstone"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 3113,
+   "passages": [
+    "It was in that way Dorothea came to be sobbing as soon as she was securely alone.",
+    "“Oh, there is a great deal in the feeling for art which must be acquired,” said Will.",
+    "The Aeolian harp again came into his mind."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mrs. Casaubon"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 5586,
+   "passages": [
+    "Will Ladislaw was delightfully agreeable at dinner the next day, and gave no opportunity for Mr. Casaubon to show disapprobation.",
+    "“He’s a cursed white-blooded pedantic coxcomb,” said Will, with gnashing impetuosity.",
+    "“What was it?” said Will, observing that she spoke with a timidity quite new in her."
+   ],
+   "mentions": [
+    "Adolf Naumann",
+    "Celia",
+    "Dorothea",
+    "Miss Brooke",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mrs. Casaubon",
+    "Tipton"
    ]
   },
   {
@@ -805,6 +1159,21 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4867,
+   "passages": [
+    "On both occasions Fred had felt confident that he should meet the bill himself, having ample funds at disposal in his own hopefulness.",
+    "But a slight infusion of Mr. Bambridge was felt to give tone and character to several circles in Middlemarch; and he was a distinguished figure in the bar and billiard-room at the Green Dragon.",
+    "“Why, you said just now his was worse than mine,” said Fred, more irritable than usual."
+   ],
+   "mentions": [
+    "Lord Medlicote",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Featherstone",
+    "Mr. Vincy",
+    "Mrs. Vincy",
+    "Sir James Chettam"
    ]
   },
   {
@@ -841,6 +1210,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4570,
+   "passages": [
+    "He took his father’s nag, for he had made up his mind that when he had told Mr. Garth, he would ride to Stone Court and confess all to Mary.",
+    "“Yes, but before that—that didn’t come first—people wanted him,” said Letty.",
+    "Mrs. Garth had not again looked at Fred, and was not in the least calculating what words she should use to cut him the most effectively."
+   ],
+   "mentions": [
+    "Lord Medlicote",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Featherstone",
+    "Mr. Garth",
+    "Mrs. Garth"
    ]
   },
   {
@@ -861,6 +1244,20 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2645,
+   "passages": [
+    "Mary was in her usual corner, laughing over Mrs. Piozzi’s recollections of Johnson, and looked up with the fun still in her face.",
+    "“I am so miserable, Mary—if you knew how miserable I am, you would be sorry for me.”",
+    "He stayed but a little while, excusing himself on the ground that he had a cold; and Mary did not reappear before he left the house."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Mary Garth",
+    "Mr. Bowyer",
+    "Mr. Featherstone",
+    "Mr. Garth",
+    "Mr. Hanmer"
    ]
   },
   {
@@ -888,6 +1285,26 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 1848,
+   "passages": [
+    "It’s nothing,” said Fred, putting out his hot dry hand to her, “I shall soon be all right.",
+    "This was in the hall out of Fred’s hearing, but Rosamond had opened the drawing-room door, and now came forward anxiously.",
+    "Some said, that the Vincys had behaved scandalously, that Mr. Vincy had threatened Wrench, and that Mrs. Vincy had accused him of poisoning her son."
+   ],
+   "mentions": [
+    "Dr. Minchin",
+    "Dr. Sprague",
+    "Hicks",
+    "Middlemarch",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Peacock",
+    "Mr. Vincy",
+    "Mr. Wrench",
+    "Mrs. Farebrother",
+    "Mrs. Vincy",
+    "Tipton"
    ]
   },
   {
@@ -908,6 +1325,30 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3424,
+   "passages": [
+    "After her first outburst against Mr. Wrench she went about very quietly: her one low cry was to Lydgate.",
+    "Visitors came and went as usual, there was once more music in the drawing-room, and all the extra hospitality of Mr. Vincy’s mayoralty returned.",
+    "“I did not say she was as beautiful as you are,” said Mr. Ned, venturing to look from the portrait to its rival."
+   ],
+   "mentions": [
+    "Dr. Sprague",
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Morgan",
+    "Miss Vincy",
+    "Mr. Farebrother",
+    "Mr. Featherstone",
+    "Mr. Lydgate",
+    "Mr. Plymdale",
+    "Mr. Vincy",
+    "Mr. Wrench",
+    "Mrs. Bulstrode",
+    "Mrs. Lemon",
+    "Mrs. Vincy",
+    "Peter Featherstone",
+    "Sir James Chettam"
    ]
   },
   {
@@ -921,6 +1362,22 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 1909,
+   "passages": [
+    "The calendar hath not an evil day For souls made one by love, and even death Were sweetness, if it came like rolling waves While they two clasped each other, and foresaw No life apart.",
+    "What breadths of experience Dorothea seemed to have passed over since she first looked at this miniature!",
+    "“He is not indeed an author adapted to superficial minds,” said Mr. Casaubon, meeting these timely questions with dignified patience."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Lady Chettam",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Tucker",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon"
    ]
   },
   {
@@ -934,6 +1391,46 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3053,
+   "passages": [
+    "Thus Mr. Casaubon was in one of his busiest epochs, and as I began to say a little while ago, Dorothea joined him early in the library where he had breakfasted alone.",
+    "“You can, if you please, read the letter,” said Mr. Casaubon, severely pointing to it with his pen, and not looking at her.",
+    "Celia, in the drawing-room, had known nothing of the trouble till Sir James told her of it."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "John",
+    "Milton",
+    "Miss Brooke",
+    "Miss Vincy",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Sir James Chettam"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2567,
+   "passages": [
+    "Mr. Casaubon had no second attack of equal severity with the first, and in a few days began to recover his usual condition.",
+    "“You will not mind this sombre light,” said Dorothea, standing in the middle of the room.",
+    "“I wish that I could have spared you this pain,” said Lydgate, deeply touched, yet wondering about her marriage."
+   ],
+   "mentions": [
+    "Adolf Naumann",
+    "Celia",
+    "Dorothea",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Casaubon",
+    "Tipton"
    ]
   },
   {
@@ -947,6 +1444,29 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3759,
+   "passages": [
+    "“She certainly is handsome, but I have not thought about it,” said Lydgate.",
+    "“The town’s talk is of very little consequence, I think,” said Rosamond, inwardly gratified.",
+    "“What! you are going to get lashed to the mast, eh, and are stopping your ears?” said the Vicar."
+   ],
+   "mentions": [
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Vincy",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Featherstone",
+    "Mr. Lydgate",
+    "Mr. Plymdale",
+    "Mr. Vincy",
+    "Mrs. Bulstrode",
+    "Mrs. Casaubon",
+    "Mrs. Plymdale",
+    "Mrs. Vincy",
+    "Solomon",
+    "Vicar"
    ]
   },
   {
@@ -1028,6 +1548,49 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4399,
+   "passages": [
+    "They knew Peter’s maxim, that money was a good egg, and should be laid in a warm nest.",
+    "“But you can’t take your own time to die in, Brother,” began Mrs. Waule, with her usual woolly tone.",
+    "“I shouldn’t be sorry to hear he’d remembered you, Mr. Trumbull,” said Solomon."
+   ],
+   "mentions": [
+    "Mary Garth",
+    "Mayor",
+    "Middlemarch",
+    "Miss Garth",
+    "Mr. Featherstone",
+    "Mrs. Vincy",
+    "Mrs. Waule",
+    "Peter Featherstone",
+    "Sir Walter Scott",
+    "Solomon"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 2144,
+   "passages": [
+    "To be anxious about a soul that is always snapping at you must be left to the saints of the earth; and Mary was not one of them.",
+    "He let his hand fall, and for the first time in her life Mary saw old Peter Featherstone begin to cry childishly.",
+    "“Anything else—anything else!” said old Featherstone, with hoarse rage, which, as if in a nightmare, tried to be loud, and yet was only just audible."
+   ],
+   "mentions": [
+    "Brother Jonah",
+    "Cranch",
+    "Jonah",
+    "Mary Garth",
+    "Mr. Featherstone",
+    "Mr. Solomon",
+    "Mr. Tucker",
+    "Mrs. Vincy",
+    "Mrs. Waule",
+    "Peter Featherstone",
+    "Sister Jane",
+    "Solomon"
    ]
   },
   {
@@ -1041,6 +1604,33 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2994,
+   "passages": [
+    "The clergyman who met the procession was Mr. Cadwallader—also according to the request of Peter Featherstone, prompted as usual by peculiar reasons.",
+    "“I am fond of knowing something about the people I live among,” said Dorothea, who had been watching everything with the interest of a monk on his holiday tour.",
+    "He now inferred that she had asked her uncle to invite Will to the Grange; and she felt it impossible at that moment to enter into any explanation."
+   ],
+   "mentions": [
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "Lady Chettam",
+    "Mayor",
+    "Middlemarch",
+    "Milton",
+    "Mr. Brooke",
+    "Mr. Cadwallader",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Mrs. Cadwallader",
+    "Mrs. Vincy",
+    "Peter Featherstone",
+    "Rector",
+    "Sister Jane",
+    "Sister Martha",
+    "Tipton"
    ]
   },
   {
@@ -1085,6 +1675,33 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4313,
+   "passages": [
+    "“Dear, dear!” said poor sister Martha, whose imagination of hundreds had been habitually narrowed to the amount of her unpaid rent.",
+    "“Dear, dear!” said sister Martha, not meaning to be audible, but driven to some articulation under this pressure of dates.",
+    "“It’ll do him no good where he’s gone, that’s my belief,” said Solomon, with a bitterness which was remarkably genuine, though his tone could not help being sly."
+   ],
+   "mentions": [
+    "Brother Jonah",
+    "Caleb Garth",
+    "Cranch",
+    "Jonah",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Featherstone",
+    "Mr. Solomon",
+    "Mr. Standish",
+    "Mr. Trumbull",
+    "Mr. Vincy",
+    "Mrs. Cadwallader",
+    "Mrs. Cranch",
+    "Mrs. Vincy",
+    "Mrs. Waule",
+    "Peter Featherstone",
+    "Sister Jane",
+    "Sister Martha",
+    "Solomon"
    ]
   },
   {
@@ -1114,6 +1731,29 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 5870,
+   "passages": [
+    "Mr. Vincy went home from the reading of the will with his point of view considerably changed in relation to many subjects.",
+    "“But you called him in to attend on Fred, and I am sure that was a mercy,” said Mrs. Bulstrode, losing her clew in the intricacies of the subject.",
+    "There was a serious pleading in Lydgate’s tone, as if he felt that she would be injuring him by any fantastic delays."
+   ],
+   "mentions": [
+    "Aunt Bulstrode",
+    "Brassing",
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Morgan",
+    "Miss Vincy",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Lydgate",
+    "Mr. Peacock",
+    "Mr. Vincy",
+    "Mrs. Bulstrode",
+    "Mrs. Vincy",
+    "Vicar"
    ]
   },
   {
@@ -1141,6 +1781,28 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 8191,
+   "passages": [
+    "“You must concede that there are abuses, Hawley,” said Mr. Hackbutt, foreseeing some political disagreement with his family lawyer.",
+    "“Ah, what a different life from mine!” said Dorothea, with keen interest, clasping her hands on her lap.",
+    "All the energy of Dorothea’s nature went on the side of responsibility—the fulfilment of claims founded on our own deeds, such as marriage and parentage."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Is",
+    "Julia",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Hackbutt",
+    "Mr. Hawley",
+    "Mr. Ladislaw",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Sir James Chettam",
+    "Tipton"
    ]
   },
   {
@@ -1168,6 +1830,25 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3265,
+   "passages": [
+    "“I do wish Brooke would leave that off,” said Sir James, with his little frown of annoyance.",
+    "“There is no knowing to what lengths the mischief may go,” said Sir James, anxiously.",
+    "“Well, that is really a hit about the gates,” said Sir James, anxious to tread carefully."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Is",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Cadwallader",
+    "Mr. Ladislaw",
+    "Mrs. Cadwallader",
+    "Rector",
+    "Sir James Chettam",
+    "Tipton"
    ]
   },
   {
@@ -1211,6 +1892,24 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 4598,
+   "passages": [
+    "In this way it happened that one day near four o’clock, when Mr. Brooke and Ladislaw were seated in the library, the door opened and Mrs. Casaubon was announced.",
+    "She thought her husband altogether in the wrong, on more grounds than Will had mentioned.",
+    "“Dagley, my good fellow,” began Mr. Brooke, conscious that he was going to be very friendly about the boy."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Celia",
+    "Dorothea",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Garth",
+    "Mrs. Casaubon",
+    "Sir James Chettam",
+    "Tipton"
    ]
   },
   {
@@ -1245,6 +1944,33 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 5360,
+   "passages": [
+    "The talk among the rest went on unrestrainedly, for nothing disturbed Caleb’s absorption except shaking the table when he was writing.",
+    "We know that he was fond of his parishioners the Garths, and had thought Mary worth mentioning to Lydgate.",
+    "“I am sure Mrs. Garth would agree with you there,” said Mr. Farebrother, who for some reason seemed more inclined to ruminate than to speak."
+   ],
+   "mentions": [
+    "Ben",
+    "Caleb Garth",
+    "Is",
+    "Joshua Rigg",
+    "Letty",
+    "Mary Garth",
+    "Mayor",
+    "Middlemarch",
+    "Miss Garth",
+    "Mr. Brooke",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Hanmer",
+    "Mrs. Garth",
+    "Mrs. Vincy",
+    "Rosamond Vincy",
+    "Sir James Chettam",
+    "Tipton",
+    "Vicar"
    ]
   },
   {
@@ -1267,6 +1993,41 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "By swaggering could I never thrive, For the rain it raineth every day. — Twelfth Night .",
+    "“Have you done?” said Mr. Rigg, quietly, without looking away from the window.",
+    "“That’s a pity, now, Josh,” said Raffles, affecting to scratch his head and wrinkle his brows upward as if he were nonplussed."
+   ],
+   "mentions": [
+    "Brassing",
+    "Caleb Garth",
+    "John",
+    "Joshua Rigg",
+    "Mr. Bulstrode",
+    "Mr. Rigg",
+    "Mr. Rigg Featherstone",
+    "Peter Featherstone"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 4584,
+   "passages": [
+    "Thus his intellectual ambition which seemed to others to have absorbed and dried him, was really no security against wounds, least of all against those which came from Dorothea.",
+    "When Lydgate entered the Yew-tree Walk he saw Mr. Casaubon slowly receding with his hands behind him according to his habit, and his head bent forward.",
+    "Her anger said, as anger is apt to say, that God was with her—that all heaven, though it were crowded with spirits watching them, must be on her side."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Is",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Lydgate",
+    "Mrs. Casaubon"
    ]
   },
   {
@@ -1287,6 +2048,43 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2661,
+   "passages": [
+    "“Is Mrs. Lydgate at home?” said Dorothea, who had never, that she knew of, seen Rosamond, but now remembered the fact of the marriage.",
+    "“It would be quicker to send the carriage for him,” said Dorothea, “if you will be kind enough to give the message to the coachman.”",
+    "“I shall be jealous when Tertius goes to Lowick,” said Rosamond, dimpling, and speaking with aery lightness."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Is",
+    "Middlemarch",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Mrs. Casaubon",
+    "Mrs. Lemon",
+    "Sir Godwin",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 1214,
+   "passages": [
+    "“Yes, indeed,” said Dorothea, brightening.",
+    "“I quite agree with you,” said Dorothea, at once fascinated by the situation sketched in Lydgate’s words.",
+    "Dorothea told him that she had seen Lydgate, and recited the gist of her conversation with him about the Hospital."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Lydgate",
+    "Tipton"
    ]
   },
   {
@@ -1377,6 +2175,40 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 6863,
+   "passages": [
+    "“It is in that way that hard-working medical men may come to be almost as mischievous as quacks,” said Lydgate, rather thoughtlessly.",
+    "“Does medical jurisprudence provide nothing against these infringements?” said Mr. Hackbutt, with a disinterested desire to offer his lights.",
+    "“They will not drive me away,” he said, talking confidentially in Mr. Farebrother’s study."
+   ],
+   "mentions": [
+    "Brassing",
+    "Caleb Garth",
+    "Dorothea",
+    "Dr. Minchin",
+    "Dr. Sprague",
+    "Is",
+    "John",
+    "Lord Medlicote",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Hackbutt",
+    "Mr. Hawley",
+    "Mr. Lydgate",
+    "Mr. Peacock",
+    "Mr. Powderell",
+    "Mr. Toller",
+    "Mr. Trumbull",
+    "Mr. Wrench",
+    "Mrs. Larcher",
+    "Mrs. Lemon",
+    "Mrs. Taft",
+    "Peter Featherstone",
+    "Tertius",
+    "Tipton"
    ]
   },
   {
@@ -1390,6 +2222,31 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 3539,
+   "passages": [
+    "“Quite right, Ladislaw; we shall make a new thing of opinion here,” said Mr. Brooke.",
+    "“That was a rattling article yesterday, Keck,” said Dr. Sprague, with sarcastic intentions.",
+    "“Do you mean that I cry up Brooke on any personal ground?” said Will Ladislaw, nettled, and turning sharp round."
+   ],
+   "mentions": [
+    "Brassing",
+    "Dorothea",
+    "Dr. Sprague",
+    "Englishmen",
+    "John",
+    "Keck",
+    "Middlemarch",
+    "Miss Noble",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Hawley",
+    "Mr. Ladislaw",
+    "Mrs. Bulstrode",
+    "Rosy",
+    "Tertius"
    ]
   },
   {
@@ -1403,6 +2260,22 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 2192,
+   "passages": [
+    "So in heaven’s spot and hour Springs the little native flower, Downward root and upward eye, Shapen by the earth and sky.",
+    "The bells were still ringing when he got to Lowick, and he went into the curate’s pew before any one else arrived there.",
+    "Two minutes later, when Mr. Casaubon came out of the vestry, and, entering the pew, seated himself in face of Dorothea, Will felt his paralysis more complete."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Is",
+    "Joshua Rigg",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mr. Rigg"
    ]
   },
   {
@@ -1430,6 +2303,37 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 3573,
+   "passages": [
+    "“You would oblige me greatly by doing so, Dorothea,” said Mr. Casaubon, with a shade more meekness than usual in his polite manner.",
+    "If he lived as Lydgate had said he might, for fifteen years or more, her life would certainly be spent in helping him and obeying him.",
+    "“May I come out to you in the garden presently?” said Dorothea, winning a little breathing space in that way."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Mr. Casaubon",
+    "Pratt"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [],
+   "words": 1475,
+   "passages": [
+    "“A task too strong for wizard spells This squire had brought about; ’T is easy dropping stones in wells, But who shall get them out?”",
+    "“My dear Chettam, it won’t lead to anything, you know,” said Mr. Brooke, seating himself and sticking on his eye-glass again.",
+    "“Agitator!” said Sir James, with bitter emphasis, feeling that the syllables of this word properly repeated were a sufficient exposure of its hatefulness."
+   ],
+   "mentions": [
+    "Celia",
+    "Dorothea",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mrs. Casaubon",
+    "Sir James Chettam"
    ]
   },
   {
@@ -1443,6 +2347,29 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4051,
+   "passages": [
+    "Dorothea had been safe at Freshitt Hall nearly a week before she had asked any dangerous questions.",
+    "“Let Mrs. Casaubon do as she likes,” he said to Sir James, whom he asked to see before quitting the house.",
+    "“Why has he not done more?” said Dorothea, interested now in all who had slipped below their own intention."
+   ],
+   "mentions": [
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "Middlemarch",
+    "Miss Noble",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Mr. Tucker",
+    "Mr. Tyke",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Vicar"
    ]
   },
   {
@@ -1456,6 +2383,60 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 4844,
+   "passages": [
+    "Until now Will had never fully seen the chasm between himself and Dorothea—until now that he was come to the brink of it, and saw her on the other side.",
+    "Mr. Brooke himself observed that his ideas stood rather in his way when he was speaking.",
+    "No voice would have had wing enough to rise above the uproar, and Mr. Brooke, disagreeably anointed, stood his ground no longer."
+   ],
+   "mentions": [
+    "Adam",
+    "Brassing",
+    "Dorothea",
+    "James",
+    "Johnson",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Hawley",
+    "Mr. Mawmsey",
+    "Mr. Plymdale",
+    "Mr. Standish",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Mrs. Mawmsey",
+    "Sir James Chettam",
+    "Tipton"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 3698,
+   "passages": [
+    "“You are a handsome man, Camden: though not so fine a figure of a man as your father,” said the old lady.",
+    "“Miss Garth, I suppose?” said the Vicar, examining some labels very closely.",
+    "“I could not love a man who is ridiculous,” said Mary, not choosing to go deeper."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Garth",
+    "Miss Noble",
+    "Miss Winifred",
+    "Mr. Crowse",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Solomon",
+    "Mrs. Farebrother",
+    "Mrs. Garth",
+    "Solomon",
+    "Vicar"
    ]
   },
   {
@@ -1476,6 +2457,28 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 5126,
+   "passages": [
+    "But as Warren Hastings looked at gold and thought of buying Daylesford, so Joshua Rigg looked at Stone Court and thought of buying gold.",
+    "It was not more than half-past seven in the morning when he again reached Stone Court.",
+    "Things went confoundedly with me in New York; those Yankees are cool hands, and a man of gentlemanly feelings has no chance with them."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "John",
+    "Joshua Rigg",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Raffles",
+    "Mr. Rigg",
+    "Mr. Rigg Featherstone",
+    "Mrs. Bulstrode",
+    "Mrs. Waule",
+    "Peter Featherstone",
+    "Sister Martha",
+    "Solomon"
    ]
   },
   {
@@ -1510,6 +2513,36 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 4587,
+   "passages": [
+    "“Dodo is just the creature not to mind about having anything of her own—children or anything!” said Celia to her husband.",
+    "Her reverie was broken by Tantripp, who came to say that Mr. Ladislaw was below, and begged permission to see Madam if it were not too early.",
+    "“I have not given up doing as I like, but I can very seldom do it,” said Will."
+   ],
+   "mentions": [
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "James",
+    "Julia",
+    "Lady Chettam",
+    "Middlemarch",
+    "Miss Noble",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Ladislaw",
+    "Mr. Raffles",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Mrs. Farebrother",
+    "Pratt",
+    "Rector",
+    "Sir James Chettam",
+    "Tantripp",
+    "Tipton"
    ]
   },
   {
@@ -1558,6 +2591,25 @@
      "from": 55,
      "from_label": "Chapter LV"
     }
+   ],
+   "words": 1771,
+   "passages": [
+    "They are the fruity must of soundest wine; Or say, they are regenerating fire Such as hath turned the dense black element Into a crystal pathway for the sun.",
+    "“I must see you without it; it makes us all warm,” said Celia, throwing down her fan, and going to Dorothea.",
+    "“I think the subject of our conversation is very ill-chosen,” said Sir James, with a look of disgust."
+   ],
+   "mentions": [
+    "Arthur",
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "James",
+    "Lady Chettam",
+    "Mr. Casaubon",
+    "Mr. Garth",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Rector"
    ]
   },
   {
@@ -1585,6 +2637,35 @@
      "from": 56,
      "from_label": "Chapter LVI"
     }
+   ],
+   "words": 7722,
+   "passages": [
+    "“But womanly, I hope,” said Mrs. Garth, half suspecting that Mrs. Casaubon might not hold the true principle of subordination.",
+    "“We war on’y for a bit o’ foon,” said Hiram, who was beginning to see consequences.",
+    "“I took the best and cleverest man I had ever known,” said Mrs. Garth, convinced that she would never have loved any one who came short of that mark."
+   ],
+   "mentions": [
+    "Brassing",
+    "Caleb Garth",
+    "Dorothea",
+    "Homeric",
+    "Is",
+    "James",
+    "Lord Medlicote",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Solomon",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Mrs. Garth",
+    "Mrs. Vincy",
+    "Mrs. Waule",
+    "Peter Featherstone",
+    "Sister Jane",
+    "Solomon",
+    "Tipton"
    ]
   },
   {
@@ -1598,6 +2679,27 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 3769,
+   "passages": [
+    "The book and they must part, but day by day, In lines that thwart like portly spiders ran They wrote the tale, from Tully Veolan.",
+    "“Then you think I am standing in his way, and in Mary’s too?” he said, in a tone which seemed to demand an answer.",
+    "“How very puzzling!” said Miss Noble, feeling that her own intellect was probably deficient."
+   ],
+   "mentions": [
+    "Ben",
+    "Caleb Garth",
+    "Jim",
+    "Letty",
+    "Mary Garth",
+    "Miss Garth",
+    "Miss Noble",
+    "Miss Winifred",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mrs. Farebrother",
+    "Mrs. Garth",
+    "Vicar"
    ]
   },
   {
@@ -1627,6 +2729,25 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 7345,
+   "passages": [
+    "Rosamond delighted in his admiration now even more than she had done at Quallingham, and he found it easy to spend several hours of the day in flirting with her.",
+    "“There is the more need for you to stay,” said Rosamond, playfully, and in her lightest accent; “he will not speak to me all the evening.”",
+    "“Then I must ask him!” she said, releasing her hands from Lydgate’s, and rising to stand at two yards’ distance from him."
+   ],
+   "mentions": [
+    "Brassing",
+    "Dorothea",
+    "Is",
+    "Middlemarch",
+    "Mr. Ladislaw",
+    "Mr. Plymdale",
+    "Mr. Vincy",
+    "Rosamond Vincy",
+    "Rosy",
+    "Sir Godwin",
+    "Tertius"
    ]
   },
   {
@@ -1640,6 +2761,28 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 1117,
+   "passages": [
+    "Hence Fred talked by preference of what he considered indifferent news, and “a propos of that young Ladislaw” mentioned what he had heard at Lowick Parsonage.",
+    "But the next time Will came when Lydgate was away, she spoke archly about his not going to London as he had threatened.",
+    "“I dare say she likes you better than the property,” said Rosamond, looking at him from a distance."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Noble",
+    "Miss Winifred",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Ladislaw",
+    "Mrs. Casaubon",
+    "Mrs. Farebrother",
+    "Rosy",
+    "Tantripp",
+    "Tertius"
    ]
   },
   {
@@ -1660,6 +2803,34 @@
      "from": 60,
      "from_label": "Chapter LX"
     }
+   ],
+   "words": 4093,
+   "passages": [
+    "“It’s not a thing I would put in my drawing-room,” said Mrs. Mawmsey, audibly, for the warning of the rash husband.",
+    "“I’ll bid a pound!” said Mr. Powderell, in a tone of resolved emotion, as of a man ready to put himself in the breach.",
+    "Hereupon Raffles, who had lifted his hat with the last words, turned himself round with a swing of his leg and walked away."
+   ],
+   "mentions": [
+    "Dorothea",
+    "John",
+    "Middlemarch",
+    "Middlemarchers",
+    "Mr. Bambridge",
+    "Mr. Bowyer",
+    "Mr. Bulstrode",
+    "Mr. Horrock",
+    "Mr. Ladislaw",
+    "Mr. Larcher",
+    "Mr. Mawmsey",
+    "Mr. Powderell",
+    "Mr. Raffles",
+    "Mr. Thesiger",
+    "Mr. Toller",
+    "Mr. Trumbull",
+    "Mrs. Bulstrode",
+    "Mrs. Larcher",
+    "Mrs. Mawmsey",
+    "Peter Featherstone"
    ]
   },
   {
@@ -1694,6 +2865,25 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 5369,
+   "passages": [
+    "“Inconsistencies,” answered Imlac, “cannot both be right, but imputed to man they may both be true.”— Rasselas .",
+    "The daughter had been found; but only one man besides Bulstrode knew it, and he was paid for keeping silence and carrying himself away.",
+    "At last he came to a difficult resolve, and wrote a letter to Will Ladislaw, begging him to be at the Shrubs that evening for a private interview at nine o’clock."
+   ],
+   "mentions": [
+    "Brassing",
+    "Dorothea",
+    "Englishmen",
+    "Is",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mr. Raffles",
+    "Mr. Vincy",
+    "Mrs. Bulstrode"
    ]
   },
   {
@@ -1707,6 +2897,63 @@
      "from": 62,
      "from_label": "Chapter LXII"
     }
+   ],
+   "words": 4451,
+   "passages": [
+    "He left the letter at the office, ordering the messenger to carry it to Lowick Manor, and wait for an answer.",
+    "“I have sent a letter to Lowick Manor to-day, asking leave to see you,” said Will, seating himself opposite to her.",
+    "Then turning to Will, she said, “I have some memoranda to write for the housekeeper.”"
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Celia",
+    "Dorothea",
+    "James",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Casaubon",
+    "Mr. Garth",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Mr. Standish",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Sir James Chettam",
+    "Tipton"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [],
+   "words": 2931,
+   "passages": [
+    "“Not much, I am sorry to say,” answered the Vicar, accustomed to parry Mr. Toller’s banter about his belief in the new medical light.",
+    "“It is dreadfully dull for her when there is no company,” said Mrs. Vincy, who was seated at the old lady’s side.",
+    "“Yes,” said Mrs. Vincy, obliged to reply, as the old lady turned to her expectantly."
+   ],
+   "mentions": [
+    "Dr. Minchin",
+    "Is",
+    "Letty",
+    "Louisa",
+    "Mary Garth",
+    "Middlemarch",
+    "Miss Garth",
+    "Mr. Brooke",
+    "Mr. Chichely",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Standish",
+    "Mr. Toller",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Mrs. Farebrother",
+    "Mrs. Lydgate",
+    "Mrs. Vincy",
+    "Rector",
+    "Vicar"
    ]
   },
   {
@@ -1741,6 +2988,98 @@
      "from": 64,
      "from_label": "Chapter LXIV"
     }
+   ],
+   "words": 6592,
+   "passages": [
+    "The poor thing saw only that the world was not ordered to her liking, and Lydgate was part of that world.",
+    "She immediately walked out of the room in silence, but with an intense determination to hinder what Lydgate liked to do.",
+    "“More than I am likely to get anywhere,” said Lydgate, with rather a grating sarcasm in his tone."
+   ],
+   "mentions": [
+    "Captain Lydgate",
+    "Is",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Dover",
+    "Mr. Farebrother",
+    "Mr. Hackbutt",
+    "Mr. Lydgate",
+    "Mr. Peacock",
+    "Mr. Plymdale",
+    "Mr. Trumbull",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Mrs. Mengan",
+    "Mrs. Plymdale",
+    "Peter Featherstone",
+    "Quallingham",
+    "Rosy",
+    "Sir Godwin",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 2018,
+   "passages": [
+    "But one morning after Lydgate had gone out, a letter came addressed to him, which Rosamond saw clearly to be from Sir Godwin.",
+    "Sir Godwin’s rudeness towards her and utter want of feeling ranged him with Dover and all other creditors—disagreeable people who only thought of themselves, and did not mind how annoying they were to her.",
+    "Rosamond felt that she was aggrieved, and that this was what Lydgate had to recognize."
+   ],
+   "mentions": [
+    "Godwin",
+    "Mr. Dover",
+    "Quallingham",
+    "Sir Godwin",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 3761,
+   "passages": [
+    "He had looked on at a great deal of gambling in Paris, watching it as if it had been a disease.",
+    "Lydgate felt shame, but could not bear to act as if he felt it, by refusing to see Mr. Farebrother; and he went down.",
+    "Mr. Farebrother seemed to wait for a recognition of the fact; and the emotion perceptible in the tones of his fine voice gave solemnity to his words."
+   ],
+   "mentions": [
+    "Brassing",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Bambridge",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Horrock",
+    "Mrs. Garth",
+    "Rosy",
+    "Vicar"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter LXVII",
+   "people": [],
+   "words": 2955,
+   "passages": [
+    "Happily Lydgate had ended by losing in the billiard-room, and brought away no encouragement to make a raid on luck.",
+    "“Oh yes,” said Lydgate, falling backward in his chair, with ill-repressed impatience under the banker’s pale earnest eyes and intense preoccupation with himself.",
+    "Mr. Bulstrode returned the letter to his side-pocket, and changed his attitude as if his business were closed."
+   ],
+   "mentions": [
+    "Godwin",
+    "James",
+    "Lady Chettam",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Dover",
+    "Mr. Lydgate",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Sir Godwin"
    ]
   },
   {
@@ -1761,6 +3100,23 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 3077,
+   "passages": [
+    "He insisted on staying in the house, and Bulstrode, weighing two sets of evils, felt that this was at least not a worse alternative than his going into the town.",
+    "But when, freed from his repulsive presence, Bulstrode returned to his quiet home, he brought with him no confidence that he had secured more than a respite.",
+    "But on quitting Bulstrode after that conversation, a very alluring idea occurred to him about this said letting of Stone Court."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Garth",
+    "Mr. Larcher",
+    "Mr. Raffles",
+    "Mrs. Bulstrode",
+    "Mrs. Garth"
    ]
   },
   {
@@ -1781,6 +3137,27 @@
      "from": 69,
      "from_label": "Chapter LXIX"
     }
+   ],
+   "words": 3914,
+   "passages": [
+    "“Oh,” said Caleb, gently, with a slow swing of his head on one side, as he seated himself and laid his hat on the floor.",
+    "“But you do—you do make it harder to me,” said Bulstrode constrained into a genuine, pleading cry.",
+    "“It is a serious case, I apprehend,” said the banker, before Lydgate began to speak."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "John",
+    "Joshua Rigg",
+    "Mr. Bulstrode",
+    "Mr. Dover",
+    "Mr. Garth",
+    "Mr. Lydgate",
+    "Mr. Raffles",
+    "Mr. Rigg",
+    "Mrs. Bulstrode",
+    "Mrs. Garth",
+    "Mrs. Lydgate",
+    "Tertius"
    ]
   },
   {
@@ -1801,6 +3178,27 @@
      "from": 70,
      "from_label": "Chapter LXX"
     }
+   ],
+   "words": 4819,
+   "passages": [
+    "Contrary to Bulstrode’s alarmed expectation, he took little notice of Lydgate’s presence, and continued to talk or murmur incoherently.",
+    "At the end of half an hour or more he called Mrs. Abel and told her that he found himself unfit for further watching.",
+    "At a glance he knew that Raffles was not in the sleep which brings revival, but in the sleep which streams deeper and deeper into the gulf of death."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Is",
+    "Joshua Rigg",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Dover",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Raffles",
+    "Mrs. Abel",
+    "Mrs. Bulstrode",
+    "Mrs. Casaubon",
+    "Vicar"
    ]
   },
   {
@@ -1891,6 +3289,83 @@
      "from": 71,
      "from_label": "Chapter LXXI"
     }
+   ],
+   "words": 6466,
+   "passages": [
+    "When the discourse was at this point of animation, came up Mr. Frank Hawley.",
+    "“That’s odd,” said Mr. Limp, a meditative shoemaker, with weak eyes and a piping voice.",
+    "Among the various persons going in the same direction, he saw Lydgate; they joined, talked over the object of the meeting, and entered it together."
+   ],
+   "mentions": [
+    "Caleb Garth",
+    "Doctor Gambit",
+    "Doctor Lydgate",
+    "Dorothea",
+    "Godwin",
+    "Harriet",
+    "Middlemarch",
+    "Mr. Bambridge",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Chichely",
+    "Mr. Farebrother",
+    "Mr. Garth",
+    "Mr. Hackbutt",
+    "Mr. Hawley",
+    "Mr. Lydgate",
+    "Mr. Plymdale",
+    "Mr. Raffles",
+    "Mr. Thesiger",
+    "Mr. Toller",
+    "Mr. Wrench",
+    "Mrs. Abel",
+    "Mrs. Bulstrode",
+    "Mrs. Casaubon",
+    "Mrs. Dollop",
+    "Mrs. Plymdale",
+    "Sir Godwin",
+    "Tipton"
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter LXXII",
+   "people": [],
+   "words": 1460,
+   "passages": [
+    "“I feel convinced that his conduct has not been guilty: I believe that people are almost always better than their neighbors think they are,” said Dorothea.",
+    "“Surely, a woman is bound to be cautious and listen to those who know the world better than she does.” said Sir James, with his little frown.",
+    "Dorothea, submitting uneasily to this discouragement, went with Celia into the library, which was her usual drawing-room."
+   ],
+   "mentions": [
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "James",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mrs. Casaubon",
+    "Sir James Chettam"
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter LXXIII",
+   "people": [],
+   "words": 1633,
+   "passages": [
+    "He felt himself becoming violent and unreasonable as if raging under the pain of stings: he was ready to curse the day on which he had come to Middlemarch.",
+    "And besides, to come forward and tell everything about himself must include declarations about Bulstrode which would darken the suspicions of others against him.",
+    "No wonder that in Lydgate’s energetic nature the sense of a hopeless misconstruction easily turned into a dogged resistance."
+   ],
+   "mentions": [
+    "Is",
+    "Middlemarch",
+    "Mr. Raffles",
+    "Mrs. Bulstrode"
    ]
   },
   {
@@ -1925,6 +3400,143 @@
      "from": 74,
      "from_label": "Chapter LXXIV"
     }
+   ],
+   "words": 4148,
+   "passages": [
+    "The Vincys had their weaknesses, but then they lay on the surface: there was never anything bad to be “found out” concerning them.",
+    "“As to her knowing what has happened, it can’t be kept from her long,” said Mrs. Hackbutt.",
+    "She said good-by with nervous haste, and told the coachman to drive to Mr. Vincy’s warehouse."
+   ],
+   "mentions": [
+    "Harriet",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Hackbutt",
+    "Mr. Lydgate",
+    "Mr. Plymdale",
+    "Mr. Raffles",
+    "Mr. Thesiger",
+    "Mr. Tyke",
+    "Mr. Vincy",
+    "Mrs. Bulstrode",
+    "Mrs. Plymdale",
+    "Nicholas",
+    "Rosamond Vincy"
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter LXXV",
+   "people": [],
+   "words": 2927,
+   "passages": [
+    "Mrs. Casaubon was all very well; but Will’s interest in her dated before he knew Mrs. Lydgate.",
+    "She showed her usual reticence to her parents, and only said, that if Lydgate had done as she wished he would have left Middlemarch long ago.",
+    "He did not know how long he had been walking uneasily backwards and forwards, but Rosamond felt that it was long, and wished that he would sit down."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Is",
+    "Middlemarch",
+    "Mr. Ladislaw",
+    "Mr. Vincy",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Mrs. Vincy",
+    "Quallingham",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter LXXVI",
+   "people": [],
+   "words": 3976,
+   "passages": [
+    "“Your views may possibly have undergone some change,” wrote Mr. Bulstrode; “but, in that case also, it is desirable that you should lay them before her.”",
+    "“Yes,” said Lydgate, feeling that here he had found room for the full meaning of his grief.",
+    "She enclosed a check for a thousand pounds, and determined to take the letter with her the next day when she went to see Rosamond."
+   ],
+   "mentions": [
+    "Dorothea",
+    "James",
+    "Love",
+    "Mary Garth",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Casaubon",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Sir James Chettam"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter LXXVII",
+   "people": [],
+   "words": 2748,
+   "passages": [
+    "“And thus thy fall hath left a kind of blot, To mark the full-fraught man and best indued With some suspicion.” — Henry V .",
+    "“I should like to manage it myself, if I knew what to do with it,” said Dorothea.",
+    "“Dodo, how very bright your eyes are!” said Celia, when Sir James was gone out of the room."
+   ],
+   "mentions": [
+    "Arthur",
+    "Brassing",
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "Is",
+    "James",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Farebrother",
+    "Mr. Ladislaw",
+    "Mr. Lydgate",
+    "Mr. Vincy",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Sir James Chettam",
+    "Sister Martha",
+    "Tertius",
+    "Tipton"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter LXXVIII",
+   "people": [],
+   "words": 1662,
+   "passages": [
+    "Rosamond and Will stood motionless—they did not know how long—he looking towards the spot where Dorothea had stood, and she looking towards him with doubt.",
+    "He found another vent for his rage by snatching up Rosamond’s words again, as if they were reptiles to be throttled and flung off.",
+    "At length Will, seeming to bethink himself, took up his hat, yet stood some moments irresolute."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Mrs. Casaubon",
+    "Sister Martha",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter LXXIX",
+   "people": [],
+   "words": 852,
+   "passages": [
+    "And then he heard Lydgate’s account of the troubles which Rosamond had already depicted to him in her way.",
+    "But he said nothing of Bulstrode’s offer to him."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Middlemarch",
+    "Mr. Raffles",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate"
    ]
   },
   {
@@ -1945,6 +3557,85 @@
      "from": 80,
      "from_label": "Chapter LXXX"
     }
+   ],
+   "words": 2438,
+   "passages": [
+    "“Henrietta Noble,” said Mrs. Farebrother, seeing her small sister moving about the furniture-legs distressfully, “what is the matter?”",
+    "The fire of Dorothea’s anger was not easily spent, and it flamed out in fitful returns of spurning reproach.",
+    "“The fire will do, my good Tan,” said Dorothea, speaking as she used to do in the old Lausanne days, only with a very low voice; “get me the coffee.”"
+   ],
+   "mentions": [
+    "Dorothea",
+    "Is",
+    "Middlemarch",
+    "Miss Noble",
+    "Mr. Farebrother",
+    "Mr. Ladislaw",
+    "Mrs. Casaubon",
+    "Mrs. Farebrother",
+    "Tantripp"
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter LXXXI",
+   "people": [],
+   "words": 3857,
+   "passages": [
+    "“Do you think that Mrs. Lydgate can receive me this morning?” she said, having reflected that it would be better to leave out all allusion to her previous visit.",
+    "And Dorothea looked almost as childish, with the neglected trace of a silent tear.",
+    "“He was telling me how he loved another woman, that I might know he could never love me,” said Rosamond, getting more and more hurried as she went on."
+   ],
+   "mentions": [
+    "Dorothea",
+    "James",
+    "Middlemarch",
+    "Mr. Brooke",
+    "Mr. Bulstrode",
+    "Mr. Farebrother",
+    "Mr. Lydgate",
+    "Mr. Raffles",
+    "Mrs. Casaubon",
+    "Mrs. Lydgate",
+    "Rosy",
+    "Sir James Chettam",
+    "Sister Martha",
+    "Tertius"
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter LXXXII",
+   "people": [],
+   "words": 1528,
+   "passages": [
+    "And there had come a reason quite irrespective of Dorothea, which seemed to make a journey to Middlemarch a sort of philanthropic duty.",
+    "He came back again by it while it was still daylight, having made up his mind that he must go to Lydgate’s that evening.",
+    "What Rosamond had written to him would probably deepen the painful impressions of the evening."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Middlemarch",
+    "Mrs. Casaubon"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter LXXXIII",
+   "people": [],
+   "words": 3024,
+   "passages": [
+    "It was the tortoise-shell lozenge-box, and Dorothea felt the color mounting to her cheeks.",
+    "It was the idea of getting Bulstrode to apply some money to a public purpose—some money which he had thought of giving me.",
+    "“But I have felt worse—it was worse to think ill—” Dorothea had begun impetuously, but broke off."
+   ],
+   "mentions": [
+    "Dorothea",
+    "Miss Noble",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mrs. Casaubon",
+    "Tipton"
    ]
   },
   {
@@ -1965,6 +3656,33 @@
      "from": 84,
      "from_label": "Chapter LXXXIV"
     }
+   ],
+   "words": 3635,
+   "passages": [
+    "Lady Chettam thought that such conduct was very reprehensible, and remembered that Mrs. Truberry’s mother was a Miss Walsingham of Melspring.",
+    "“Be just, Chettam,” said the easy, large-lipped Rector, who objected to all this unnecessary discomfort.",
+    "When Sir James and Celia were alone, she said, “Do you mind about my having the carriage to go to Lowick, James?”"
+   ],
+   "mentions": [
+    "Arthur",
+    "Celia",
+    "Dodo",
+    "Dorothea",
+    "Dowager",
+    "Elinor",
+    "Is",
+    "James",
+    "Lady Chettam",
+    "Lord Triton",
+    "Mr. Brooke",
+    "Mr. Cadwallader",
+    "Mr. Casaubon",
+    "Mr. Ladislaw",
+    "Mrs. Cadwallader",
+    "Mrs. Casaubon",
+    "Rector",
+    "Sir James Chettam",
+    "Tipton"
    ]
   },
   {
@@ -2069,6 +3787,42 @@
      "from": 85,
      "from_label": "Chapter LXXXV"
     }
+   ],
+   "words": 1289,
+   "passages": [
+    "And first among themselves, Mr. Blindman, the foreman, said, I see clearly that this man is a heretic.",
+    "Walter says Mr. Lydgate must leave the town, and his practice is almost good for nothing, and they have very little left to settle anywhere with.",
+    "“Yes, it would,” said Mrs. Bulstrode, with some return of energy."
+   ],
+   "mentions": [
+    "Harriet",
+    "Middlemarch",
+    "Mr. Bulstrode",
+    "Mr. Lydgate",
+    "Mr. Raffles",
+    "Mrs. Bulstrode",
+    "Mrs. Casaubon",
+    "Nicholas"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter LXXXVI",
+   "people": [],
+   "words": 1550,
+   "passages": [
+    "“It will be a sad while before you can be married, Mary,” said her father, not looking at her, but at the end of the stick which he held in his other hand.",
+    "“Your mind is quite settled, then, Mary?” said Caleb, returning to his first tone.",
+    "“What fine clothes you wear, you extravagant youth!” said Mary, as Fred stood still and raised his hat to her with playful formality."
+   ],
+   "mentions": [
+    "Ben",
+    "Caleb Garth",
+    "Letty",
+    "Mary Garth",
+    "Mr. Garth",
+    "Mr. Trumbull",
+    "Mrs. Garth"
    ]
   }
  ]

@@ -135,20 +135,32 @@ function PersonCard({ person }: { person: Person }) {
 }
 
 function Chapter({ section, index, single }: { section: CastSection; index: number; single: boolean }) {
+  const minutes = section.words ? Math.max(1, Math.round(section.words / 250)) : 0;
   const hasUpdates = section.people.some(person => person.updates);
   return (
-    <details className="lb-chapter" id={`chapter-${section.chapter}`} data-index={index} data-label={section.label}>
+    <details className="lb-chapter" id={`chapter-${section.chapter}`} data-index={index} data-label={section.label}
+      data-mentions={section.mentions?.join("|").toLowerCase()}>
       <summary>
-        <h3 className="lb-chapter-name">{single ? `Everyone in ${section.label}` : `Met by the end of ${section.label}`}</h3>
-        <span className="lb-chapter-count">{plural(section.people.length, single || hasUpdates ? "person" : "new person", single || hasUpdates ? "people" : "new people")}</span>
+        <h3 className="lb-chapter-name">{single || !section.people.length ? section.label : `Met by the end of ${section.label}`}</h3>
+        <span className="lb-chapter-count">{!section.people.length ? "Reading notes" : plural(section.people.length, single || hasUpdates ? "person" : "new person", single || hasUpdates ? "people" : "new people")}</span>
       </summary>
-      {section.recap && (
+      {section.recap ? (
         <details className="lb-recap">
           <summary>Recap and discussion · {section.label}</summary>
           <p>{section.recap}</p>
           <p className="lb-discuss"><strong>For your book club</strong>{section.question}</p>
         </details>
-      )}
+      ) : section.words ? (
+        <details className="lb-recap">
+          <summary>{section.passages?.length ? "Revisit the text" : "Reading time"} · {section.label}</summary>
+          <p className="lb-duration">{section.words.toLocaleString("en-US")} words · About {minutes} min to read</p>
+          {!!section.passages?.length && (
+            <blockquote className="lb-extracts" aria-label={`Selected lines from ${section.label}`}>
+              {section.passages.map((line, i) => <p key={i}>{line}</p>)}
+            </blockquote>
+          )}
+        </details>
+      ) : null}
       {section.people.length > 0 && <ul className="lb-people">
         {section.people.map((person) => <PersonCard key={person.name} person={person} />)}
       </ul>}
@@ -160,14 +172,14 @@ function Chapter({ section, index, single }: { section: CastSection; index: numb
 function promise(book: Book): string {
   const units = unitsOf(book);
   const one = UNITS[units].one;
-  if (book.intro && book.cast.length === 1) {
-    return "Finished " + book.cast[0].label + "? Meet the cast, revisit the action and take a question to your book club.";
-  }
-  if (book.intro && book.cast.every(section => section.recap)) {
-    return "Pick your last finished chapter for a cast list, a short recap and one question to take to your book club.";
-  }
-  if (book.intro) {
-    return "Choose a section you’ve finished to look up a name. The opening also has short recaps and questions for your book club.";
+  if (book.readingQuestion) {
+    if (book.cast.length === 1) return "Finished reading? Open the cast and revisit lines from the text, or take a question to your book club.";
+    if (book.cast.every(section => section.recap)) {
+      return `Choose your last finished ${book.pg === 1661 ? "story" : one} for a cast list, a short recap and a question for your book club.`;
+    }
+    return book.cast.some(section => section.recap)
+      ? "Choose a section you’ve finished for names and passages. Selected sections also have a recap and a book club question."
+      : "Choose where you stopped to find a name or revisit a few lines from the text. Later sections stay hidden.";
   }
   if (!one || book.cast.length < 2) {
     return book.kind === "play"
@@ -180,8 +192,8 @@ function promise(book: Book): string {
 
 /** Where the names come from, kept short. */
 function smallPrint(book: Book): string {
-  if (book.intro) {
-    return "Lines come from the Project Gutenberg edition below. Mothli’s introductions, recaps and discussion questions use only the text through the indicated section.";
+  if (book.readingQuestion) {
+    return "Passages are selected automatically from the Project Gutenberg edition below. Names may include places or passing references. Reading times assume 250 words a minute.";
   }
   if (book.kind === "play") {
     return unitsOf(book) === "play"
@@ -198,20 +210,16 @@ function Cast({ book }: { book: Book }) {
   const one = UNITS[units].one ?? "part";
   const single = book.cast.length < 2;
   const first = book.cast[0];
+  const guarded = Boolean(book.readingQuestion);
   return (
     <section className="lb-cast" aria-labelledby="whos-who" data-cast={book.slug} data-unit={one}
-      data-single={single ? "" : undefined} data-reviewed={book.intro ? "" : undefined}>
+      data-single={single ? "" : undefined} data-guarded={guarded ? "" : undefined}>
       <div className="lb-cast-head">
-        <h2 id="whos-who" tabIndex={-1}>Who’s who <span className="gd-sr">in {book.short}, {UNITS[units].by}</span></h2>
-        <p className="lb-cast-how" data-static>
-          {single
-            ? "Open the list to see everyone, with a line from the text."
-            : `Open the last ${one} you’ve finished, and the ones before it: each lists only the people met by its end, so nothing comes from later.`}
-        </p>
+        <h2 id="whos-who" tabIndex={-1}>Who’s who{book.readingQuestion && (book.cast.some(s => s.recap) ? " and recaps" : " and passages")} <span className="gd-sr">in {book.short}, {UNITS[units].by}</span></h2>
       </div>
 
-      {single && book.intro && (
-        <button className="lb-button" type="button" data-open-cast hidden>Show the cast through {first.label}</button>
+      {single && guarded && (
+        <button className="lb-button" type="button" data-open-cast hidden>Show the cast and reading notes</button>
       )}
       {!single && (
         <div className="lb-picker" data-picker hidden>
@@ -222,7 +230,7 @@ function Cast({ book }: { book: Book }) {
             <label className="lb-upto">
               <span className="lb-upto-label">{book.kind === "play" ? "I’ve read or seen up to" : "I’ve read up to"}</span>
               <select data-upto>
-                {book.intro && <option value="-1">Choose a section</option>}
+                {guarded && <option value="-1">Choose a section</option>}
                 {book.cast.map((section, index) => <option key={section.chapter} value={index}>{section.label}</option>)}
               </select>
               <svg className="lb-upto-caret" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5" /></svg>
@@ -246,9 +254,12 @@ function Cast({ book }: { book: Book }) {
 
       <div data-nosnippet="">
         <div className="lb-view" data-view hidden />
-        <div className="lb-chapters" data-chapters>
-          {book.cast.map((section, index) => <Chapter key={section.chapter} section={section} index={index} single={single} />)}
-        </div>
+        <details className="lb-fallback" data-chapters>
+          <summary>Open {single ? "the cast and reading notes" : "the section list"}</summary>
+          <div className="lb-chapters">
+            {book.cast.map((section, index) => <Chapter key={section.chapter} section={section} index={index} single={single} />)}
+          </div>
+        </details>
       </div>
 
       {!single && (
@@ -271,7 +282,7 @@ function Cast({ book }: { book: Book }) {
 
 /** Mothli's margin note beside a line from the book's first section: what asking looks like. */
 function MarginNote({ book }: { book: Book }) {
-  const person = book.cast[0]?.people[0];
+  const person = book.cast.find(section => section.people.length)?.people[0];
   if (!person) return null;
   const named = [person.name, ...person.also].find((name) => person.line.includes(name));
   const at = named ? person.line.indexOf(named) : -1;
@@ -314,9 +325,10 @@ export function nextBooks(book: Book, books: Book[], count = 6): Book[] {
 export function BookPage({ book, books }: { book: Book; books: Book[] }) {
   const units = unitsOf(book);
   const time = readingTime(book.minutes);
+  const sample = book.cast.find(section => section.people.length);
   const facts = [
     time && `${time.replace(/^about /, "")} to read`,
-    !book.kind && plural(book.chapters, "chapter"),
+    !book.kind && plural(book.chapters, book.cast.every(s => s.label.startsWith("Chapter ")) ? "chapter" : "section"),
     book.kind === "play" && !book.genres.includes("Plays") && "Play",
     book.kind === "dialogue" && "Dialogue",
     ...book.genres.filter((genre) => genre !== "Classics").slice(0, 2),
@@ -352,14 +364,21 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
         <section className="lb-about" aria-labelledby="about">
           <h2 id="about">About the book</h2>
           {book.title !== book.short && <p className="lb-full-title">{book.title}</p>}
-          {book.intro ? (
+          {book.readingQuestion && <div className="lb-question">
+            <h3>A question for your book club</h3>
+            <p>{book.readingQuestion}</p>
+          </div>}
+          {book.readingQuestion ? (
             <details className="lb-recap" data-nosnippet="">
               <summary>Read the Project Gutenberg overview</summary>
               <p>{book.blurb}</p>
             </details>
           ) : <p>{book.blurb}</p>}
           <p className="lb-smallprint">
-            Project Gutenberg’s summary, read by us to be sure it gives nothing away. In the public domain in the United States (
+            <a href="/guides/spoiler-free-book-recaps">More free recaps and discussion questions</a>
+          </p>
+          <p className="lb-smallprint">
+            Summary and text from Project Gutenberg. In the public domain in the United States (
             <Out href={`https://www.gutenberg.org/ebooks/${book.pg}`}>Project Gutenberg #{book.pg}</Out>
             ); elsewhere, check your own country’s rules.
           </p>
@@ -377,9 +396,9 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
             </p>
             <ReadFree book={book} id="read-again">{`Read ${book.short} free`}</ReadFree>
           </div>
-          {book.intro ? (
+          {book.readingQuestion && sample ? (
             <details className="lb-recap" data-nosnippet="">
-              <summary>Try a question from {book.cast[0].label}</summary>
+              <summary>Sample question · {sample.label}</summary>
               <MarginNote book={book} />
             </details>
           ) : <MarginNote book={book} />}
@@ -419,7 +438,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
             <p className="lb-kicker">The free library · {books.length} books</p>
             <h1>Free classics, <em>chapter by chapter.</em></h1>
             <p className="lb-index-lede">
-              Pick a book to read for free, or look up a character without seeing past your chapter.
+              Read a classic free, look up a character or find a question for your book club. Choose where you stopped to keep later chapters hidden.
             </p>
           </div>
           <FeaturedBooks books={books} />
@@ -447,6 +466,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
           <div className="lb-filters" role="group" aria-label="Show">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
             <button type="button" data-filter="short" aria-pressed="false">Under 3 hours</button>
+            <button type="button" data-filter="recaps" aria-pressed="false">Full recaps</button>
             <button type="button" data-filter="novel" aria-pressed="false">Novels and stories</button>
             <button type="button" data-filter="play" aria-pressed="false">Plays and dialogues</button>
           </div>
@@ -463,7 +483,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
         <ul className="lb-grid" data-books>
           {books.map((book) => (
             <li key={book.slug} data-q={`${book.short} ${book.title} ${book.author}`.toLowerCase()} data-kind={kindOf(book)}
-              data-minutes={book.minutes ?? ""} data-preview={summaryLine(book)}>
+              data-recaps={book.cast.every(s => s.recap) ? "" : undefined} data-minutes={book.minutes ?? ""} data-preview={book.readingQuestion ?? summaryLine(book)}>
               <BookCard book={book} />
             </li>
           ))}

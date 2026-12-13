@@ -1,7 +1,7 @@
 {
  "slug": "the-black-abbot",
  "rank": 202,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75643,
  "title": "The Black Abbot",
  "author": "Edgar Wallace",
@@ -11,7 +11,7 @@
  ],
  "minutes": 363,
  "short": "The Black Abbot",
- "chapters": 66,
+ "chapters": 65,
  "cover": true,
  "authors": [
   {
@@ -113,6 +113,22 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1518,
+   "passages": [
+    "“I heard something by accident as you passed my window this morning with Filling the groom—er——?”",
+    "Even Mr. Richard Alford, who knew most things, was unaware of this interesting fact.",
+    "The library bell rang at that moment and Thomas hastened to answer the call."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 879,
+   "passages": [
+    "II The reapers had laid low the last of the golden heads, and the sheaves stood like yellow tombstones on Racket Field.",
+    "“I saw something that looked like a horse running toward Willow House,” he confessed calmly."
    ]
   },
   {
@@ -135,6 +151,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1161,
+   "passages": [
+    "In all the circumstances Dick felt happier when he did not think of that thousand pounds.",
+    "“If you weren’t so horribly rich?” smiled Dick.",
+    "Dick Alford, making his slow progress homeward, saw the lank figure of his brother waiting at the end of the elm drive."
+   ],
+   "mentions": [
+    "Lord Chelford",
+    "Miss Wenner",
+    "Mr. Arthur Gwyn"
    ]
   },
   {
@@ -169,6 +196,35 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1648,
+   "passages": [
+    "He gave a graphic narrative of Mr. Cartwright’s horror, amazement, and confusion.",
+    "“We are getting into the public eye, Harry,” he said, “but there is nothing about me—which is unkind.”",
+    "Lord Chelford looked up and met the steady eyes of his brother."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lord Chelford"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 1132,
+   "passages": [
+    "He knew Fossaway Manor, its strength and weakness, better than the estate architect—could point out where the foundations were scamped by the Elizabethan builders.",
+    "“I gave you to understand, Miss Wenner, that we should all be much happier if you never again passed the lodge gates,” he said quietly.",
+    "The ground sloped steeply from where he stood to the little Ravensrill, the broad brook which had for a thousand years marked the boundary of the manor."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lord Chelford",
+    "Miss Wenner",
+    "Mr. Alford"
    ]
   },
   {
@@ -182,6 +238,15 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 823,
+   "passages": [
+    "Mr. Gwyn sat down at his desk, glanced at the letters that had been left opened for his inspection and pushed them aside.",
+    "“One of them is very serious indeed,” said Gilder, picking it out from the rest."
+   ],
+   "mentions": [
+    "Lord Chelford",
+    "Mr. Arthur Gwyn"
    ]
   },
   {
@@ -195,6 +260,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1688,
+   "passages": [
+    "“He’s always been known as the Second Son since he was a child,” said the other impatiently.",
+    "He had an old book sent to him from Germany last Tuesday, written by a German who was in this country hundreds of years ago.",
+    "“I might,” said Gilder grimly, “but, as I said before, I know how to take care of my own, and lending money to you is not my notion of a good investment.”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Mr. Cartwright",
+    "Thomas"
    ]
   },
   {
@@ -210,6 +291,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1623,
+   "passages": [
+    "“I’m not much of a lawyer,” said Mary, as she smoothed out the paper and laid it on his blotting-pad, “but I think this is binding on both sides.”",
+    "He knew this girl well enough; they had been good friends in the days when she was Chelford’s secretary, and she had been a most useful agent of his.",
+    "It would require three such lorries to move the Chelford treasure, he thought, and for a moment his head reeled."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford"
    ]
   },
   {
@@ -223,6 +316,149 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1516,
+   "passages": [
+    "She had a wild thought of going on to Fossaway Manor, but remembered that Wednesday was a day that Dick Alford gave up entirely to visiting his tenant farmers.",
+    "If there is one thing I don’t want to see, it is our good farms turned into little residential estates for the City gentry!",
+    "“There are about eight hundred and forty-five varieties of patent medicines in Harry’s bedroom,” he said grimly."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Miss Leslie Gwyn",
+    "Mr. Leonard"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 823,
+   "passages": [
+    "He was a head clerk, and, by Arthur’s account, a clever man at his work; but now that she saw him, she was impressed.",
+    "He was dressed very well and carefully, she thought, and wondered whether Arthur’s preciosity in the matter of clothing influenced his staff."
+   ],
+   "mentions": [
+    "Gilder",
+    "Ravensrill"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1148,
+   "passages": [
+    "Miss Wenner was almost as curious to know the object of that visit as Mr. Gilder was to discover what was behind the amazing statement he had heard.",
+    "“He is the man who has been staying at Ravensrill Cottage all the summer,” she said.",
+    "It will be something to have the position which Harry can offer you."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Ravensrill"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1333,
+   "passages": [
+    "“There is no reason in the world why you shouldn’t,” said Arthur, after a moment’s thought; “but it is rather curious you never told me.”",
+    "“You have lost sixty-three thousand pounds to Truman alone,” said the other slowly.",
+    "“The cancellation of four bills,” said Gilder deliberately, “drawn and accepted by Lord Chelford, the acceptance in each case being forged by you.”"
+   ],
+   "mentions": [
+    "Gilder",
+    "Lord Chelford",
+    "Miss Leslie Gwyn"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1553,
+   "passages": [
+    "This time, when she returned to the office, she entered by Arthur’s private door.",
+    "One black week of his at Ascot must have furnished three such flats as this, he thought, and the little devil of resentment and loathing grew stronger in his heart.",
+    "“I shall be in my new home by the spring,” he said, “and I hope I shall see more of you, Miss Gwyn.”"
+   ],
+   "mentions": [
+    "Gilder",
+    "Mr. Richard"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1211,
+   "passages": [
+    "“May I ask by what right you dispose of my guests?” he demanded, but Dick took no notice of him.",
+    "“Look after your sister, Gwyn,” he said, and there was a scarcely veiled menace in the words.",
+    "“You can take it as a threat or as a pleasant compliment, or any old way you choose,” said Dick, with that impish smile of his."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Miss Leslie Gwyn"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 1122,
+   "passages": [
+    "You know I am engaged to Harry—why, you told me that it was the dream of your life to see me wearing a coronet!",
+    "Harry Chelford had asked him only a week before in what stocks was his late mother’s fortune invested.",
+    "If that were found, he could snap his fingers at Gilder, could restore the wasted fortune of his sister, and establish himself beyond assail."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1226,
+   "passages": [
+    "“I’ve never thought so,” said the girl, and thereupon the question of Mary Wenner was dismissed.",
+    "She was sure in her mind that she would not have run to Harry, or found comfort in his encircling arms.",
+    "“I should imagine not,” said Dick drily, and then: “Will you ask him if I can see him for five minutes?”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 1044,
+   "passages": [
+    "“On Gilder,” nodded Arthur gravely, as though the matter had been the subject of deep thought and much self-communion.",
+    "He held out an eager hand and Dick took it with some hesitation.",
+    "“The matter must be left entirely to Leslie,” he said, and there was something very definite and final in those words."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry"
    ]
   },
   {
@@ -236,6 +472,85 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1115,
+   "passages": [
+    "“He is really not interested in me, Dick,” she said.",
+    "They had reached the deep cutting, and he turned to the left, opened a gate, and they walked up a little path toward the ruins of Chelford Abbey.",
+    "The dreadful Thing ran on, stopping now and again to turn and gibber and mouth at the man and the woman who stood motionless on the edge of the cutting."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Ravensrill"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1917,
+   "passages": [
+    "“He was too far away from me to see,” said Dick; “probably one of our stupid villagers under the influence of drink.”",
+    "With something like despair at his heart, Dick Alford walked quickly along the road toward Fontwell Cutting.",
+    "“Do you think I am the Black Abbot?” sneered the man, and Dick’s chuckle came from the darkness."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 1949,
+   "passages": [
+    "XX The Second Son climbed the fence, though the gate was near enough, and, passing the Abbey ruins, walked briskly toward Fossaway Manor.",
+    "Dick turned the old pages covered with pale writing: the diary of that lord of Chelford who had suffered for his disloyalty at the hands of the common headman.",
+    "“I should probably be dead in a month,” said Harry with a smile, as he began to undress, “and you’d have to stand your trial for wilful murder!”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lord Chelford",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 1677,
+   "passages": [
+    "The house and surrounding trees obstructed his view, but a five-minutes’ walk brought him through a thin plantation to the Priory fields.",
+    "“You didn’t see the Black Abbot, I suppose?” said Dick, in his polite conversational way.",
+    "He fastened the door of his study and went up to the room that overlooked the gardens of Fossaway Manor."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Ravensrill",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1188,
+   "passages": [
+    "He went back to his bedroom, pulled a dressing gown from a hook and raced down the stairs, dressing as he went.",
+    "And then I saw Arthur strike the man, and they began to struggle, and that is all I saw.",
+    "Unless Harry’s sleeping draught had taken effect, he would have heard the car, for his room faced the drive."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry"
    ]
   },
   {
@@ -256,6 +571,20 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1553,
+   "passages": [
+    "Mr. Gilder was in bed; he had come up from the country early in the morning and had met with a slight accident whilst getting out of his car.",
+    "“He will, Thomas—he will,” said the detective gently, and with murder in his eyes the footman slunk out of the room.",
+    "Once the listener caught the word “treasure” and once he heard the name of “Arthur Gwyn,” but in what association he could not learn."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mr. Alford",
+    "Mr. Glover",
+    "Thomas"
    ]
   },
   {
@@ -276,6 +605,127 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1936,
+   "passages": [
+    "“And the circumstances which brought him to Chelfordbury were rather peculiar.”",
+    "“I’ve decided on my profession, when you arrive at Fossaway Manor, mistress of all these demesnes.”",
+    "“From what he said I gather that Mr. Gilder had been watching Arthur and had followed him somewhere.”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Mr. Alford",
+    "Mr. Arthur Gwyn",
+    "Mr. Puttler"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 1387,
+   "passages": [
+    "“That is quite an intelligent fellow, Dick,” he said, delicately spearing a cucumber sandwich.",
+    "“Puttler’s mind apparently runs to dungeons, and there are dungeons to this place,” said Harry vigorously.",
+    "“One day the superintendent said to this man, whose name was Carter, ‘Carter,’ he said, ‘I can’t understand——’ ” Crack!"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Mr. Puttler"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 995,
+   "passages": [
+    "At the sound of a rustling skirt Dick turned his head.",
+    "The girl had opened her lips to explain when Dick caught her eye, and with splendid mendacity she invented a hurried but effective excuse.",
+    "By the time he had returned to the house, Puttler had secured a dressing for his foot."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lord Chelford",
+    "Miss Leslie Gwyn",
+    "Mr. Alford",
+    "Mr. Puttler"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1360,
+   "passages": [
+    "The bills, which had been renewed from time to time, were met, and that ended Mr. Gilder’s chance of carrying his threat into execution.",
+    "This aged woman, with her dingy white cap askew, opened the door and took the card in to her mistress, leaving Mr. Gilder on the mat.",
+    "“And did you call Richard Alford by his Christian name?” asked Mr. Gilder, not without malice."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Miss Wenner"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 2356,
+   "passages": [
+    "“You’re a good friend of Gwyn’s, aren’t you?” he asked, as he sipped his tea.",
+    "“Is there no way of making that agreement more binding, Mr. Gilder?” she asked.",
+    "I’ve always said to Agatha—my Tuesday friend, as I call her—‘Mr. Gilder’s a perfect gentleman."
+   ],
+   "mentions": [
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1783,
+   "passages": [
+    "Big black clouds had come up from the west; a steady drizzle of rain had set in when Fabrian Gilder brought his car to the rendezvous in Marylebone Road.",
+    "The car, which had been moving silently and smoothly, began to slow as it went up the hill that led to Fontwell Cutting.",
+    "Many years before, Gwyn & Gwyn had defended a famous burglar and had secured his acquittal on a technical error in the indictment."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lady Chelford",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Mr. Richard"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1476,
+   "passages": [
+    "As for the Black Abbot… he breathed a little more quickly when he thought of that terrifying appearance.",
+    "Halfway between Dorking and Leatherhead, his gasoline gave out, and he had to wait on the charity of a passing motorist, and it was not a night when traffic was very thick.",
+    "Far away to his left a wisp of smoke curled up from the twisted chimneys of Fossaway Manor."
+   ],
+   "mentions": [
+    "Gilder",
+    "Miss Wenner"
    ]
   },
   {
@@ -289,6 +739,34 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 1401,
+   "passages": [
+    "He heard a footstep in the next room and swung round to meet the intruder; and at the sight of him, he dropped the point of his levelled Browning.",
+    "Thomas had been a useful correspondent of his: all that went on at Fossaway Manor had been faithfully recorded for his information.",
+    "“Thought you were in London,” said the other coolly."
+   ],
+   "mentions": [
+    "Gilder",
+    "Mr. Alford",
+    "Ravensrill",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 996,
+   "passages": [
+    "He came back to Thomas, who was smoking a short briar pipe, peering into the fire.",
+    "“It wasn’t so bad for you, a man,” she said, with some asperity in her tone.",
+    "“Yes, you’ve got everything, my dear Mary,” he said wearily."
+   ],
+   "mentions": [
+    "Gilder",
+    "Mary Wenner",
+    "Thomas"
    ]
   },
   {
@@ -309,6 +787,35 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 1612,
+   "passages": [
+    "Gill, the gamekeeper up at Long Meadow Cottage, saw him at four o’clock this morning walking through the long meadow.",
+    "“You haven’t found——” She did not finish the sentence.",
+    "“Has it to do with the Chelford treasure?” she asked, and, to her surprise, he nodded."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Mary Wenner",
+    "Ravensrill",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 920,
+   "passages": [
+    "The legend she knew; Dick had told her, and Harry, who kept alive all the legends of the family, had described in detail the eight-hundred-year-old murder.",
+    "“Have you seen Dick, then?” he asked in surprise."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Mr. Alford",
+    "Thomas"
    ]
   },
   {
@@ -322,6 +829,55 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2041,
+   "passages": [
+    "“This means, of course, that Chelford will have to take you without a fortune,” he said.",
+    "This would mean a break, for a time, at any rate, between the Gwyns and Harry, and there arose an alarming thought.",
+    "As soon as he could escape from his brother’s presence, he went round to the garage and, taking out his car, drove to Willow House."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lady Chelford",
+    "Lord Chelford"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2414,
+   "passages": [
+    "“Come inside,” said Thomas, with a grin, and his host felt that the invitation into his own house was a little superfluous.",
+    "The life companionship of that fragrant thing, and afterward a will whereby she lost all interest in his property if she married again—Mr. Gilder thought a long way ahead.",
+    "Before he came to Willow House he had called at his own cottage to refresh his memory on one or two points, but the house was empty."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lady Chelford",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Mr. Alford",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 536,
+   "passages": [
+    "“He came about some money that was in your care—a part of the estate of Lady Chelford.”",
+    "The servant who replied told her that Dick was out, that he had gone to London that afternoon, and would not be back until late at night."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lady Chelford"
    ]
   },
   {
@@ -342,6 +898,107 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 1048,
+   "passages": [
+    "The war had turned plain Mr. Jarvis, a country banker of the ’eighties, into Lord Clanfield, the head of the greatest banking corporation in Europe.",
+    "Then, in his desperation, Dick Alford told the story, suppressing only the names.",
+    "“Saw him this afternoon,” said the cheerful Puttler."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Monkey",
+    "Mr. Puttler",
+    "Queen Elizabeth",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 2002,
+   "passages": [
+    "She saw Arthur at dinner after the letter was written, but beyond the exchange of a few commonplaces they did not speak.",
+    "She could intercept the long drive to Fossaway Manor before she could reach the house.",
+    "“Stay here,” said Dick, as he made for the open window, but she flung herself upon him."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Lady Chelford",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 745,
+   "passages": [
+    "Dick looked at the pitiable thing, bewildered; and then he remembered the girl and, with a low word of instruction to Puttler, went back to her.",
+    "“Why, in the special circumstances, yes,” he said, and Dick hung up the receiver and turned slowly to the girl."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Lord Chelford",
+    "Mr. Alford",
+    "Mr. Glover",
+    "Mr. Richard",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 409,
+   "passages": [
+    "“Scotland Yard has given me charge of this case, for which you may thank your stars!” he said."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Mr. Glover",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [],
+   "words": 967,
+   "passages": [
+    "“Now, Alice, tell Mr. Alford what you told me,” said the old butler, beside himself with anxiety.",
+    "By this time Puttler, who had chosen a more sedate method of descent, had joined him, and the two men went on, keeping to the paved path, and searched the ground for a further trail.",
+    "“This happened when we were in the grounds with the local police,” said Puttler."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lord Chelford",
+    "Mr. Alford",
+    "Mr. Glover",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [],
+   "words": 972,
+   "passages": [
+    "There has been a tragic sequel to the appearance of the Black Abbot in the grounds of Fossaway Manor.",
+    "He could, if he wished, have called up a tradesman he knew in Chelfordbury, but that would associate his name with the crime, and these villagers gossiped.",
+    "The first said “Terrible Tragedy in Sussex Village”; the second made him sit bolt upright in the car: “Well-known Earl Kidnapped and Murdered.”"
+   ],
+   "mentions": [
+    "Gilder",
+    "Mr. Richard",
+    "Thomas"
    ]
   },
   {
@@ -355,6 +1012,106 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 1633,
+   "passages": [
+    "Lord Chelford’s door was broken open and a terrible scene met the eyes of the police officers.",
+    "The man had asked for shelter for a few days, and in charity Gilder had given it to him.",
+    "There was a quizzical smile in Arthur Gwyn’s eyes; the discolouration on the left cheek had faded to a pale green."
+   ],
+   "mentions": [
+    "Gilder",
+    "Lord Chelford",
+    "Mr. Alford",
+    "Mr. Arthur Gwyn",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2030,
+   "passages": [
+    "But you understand, of course, that until Harry is found there is no danger to your brother.",
+    "“They’ve all been searched, and they’re not big enough to hold a large-sized dog,” said Dick.",
+    "Unconsciously she was amusing, but there was a sterling value in her, she thought, and Leslie had an uncanny knowledge of women."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Mr. Richard",
+    "Ravensrill",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 1601,
+   "passages": [
+    "After he had shown them the rooms he took his departure, and Leslie followed him along the corridor and overtook him at the head of the stairs.",
+    "They went out to the head of the drive to meet him, and Mary offered her theory.",
+    "Of the little party, only Miss Wenner was unaffected by the atmosphere which Dick Alford brought from that vaulted room."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Mr. Leonard",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [],
+   "words": 662,
+   "passages": [
+    "Puttler she had not seen since the early morning, when he cycled to Willow House to bring the notice he had found.",
+    "“I thought I saw something on the floor which gave me a clue to Harry’s fate, but it was nothing—nothing.”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Mr. Glover",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 1542,
+   "passages": [
+    "One intercepted him in Elm Drive, and to him, as to the rest, he gave the same reply.",
+    "When he met Leslie a few minutes later, he told her of the interview.",
+    "She had been in the library that afternoon, she told Leslie, and the sight of that familiar room with its empty chair had been almost the last straw."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lady Chelford",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Miss Leslie Gwyn",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Thomas"
    ]
   },
   {
@@ -368,6 +1125,58 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 1820,
+   "passages": [
+    "Harry had always had candles in his room, Mary told her, but had accepted the lighting of his library as a compromise.",
+    "“Have a look under your bed first,” said Miss Wenner nervously, and not till this ritual had been observed did she commence very slowly to undress.",
+    "“Nothing has happened,” said the detective, eyeing with a friendly look the sofa from which Dick struggled."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Lady Chelford",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Ravensrill"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [],
+   "words": 2044,
+   "passages": [
+    "L Neither man spoke until they were back in the little study, and then Puttler looked gloomily at his companion.",
+    "“You had better have it chained up,” was all Puttler said after he had finished his inspection.",
+    "Examining this, Dick saw that it would not have been alight for more than an hour."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Mr. Alford",
+    "Sergeant Puttler"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [],
+   "words": 1441,
+   "passages": [
+    "Arthur Gwyn had been legitimate prey, but he had, he thought, treated him with scrupulous fairness.",
+    "With his head in his hands he tried to remember when he had last seen the check, and then he recalled that it was on the morning Arthur Gwyn had called to see him.",
+    "Left of him, on the London side, the road was clear; to the right, the view was a little obstructed."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Miss Leslie Gwyn",
+    "Mr. Alford",
+    "Thomas"
    ]
   },
   {
@@ -381,6 +1190,41 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2196,
+   "passages": [
+    "“Who told you this story about Miss Gwyn?” he asked, and the landlord, looking round the group that had formed outside the Red Lion, pointed to a man.",
+    "At the same time,” said Puttler juridically, “there’s nothing very much right with her!",
+    "“To me?” said Dick, in surprise, and called over his shoulder to Puttler, who was passing the door."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Miss Wenner",
+    "Mr. Alford",
+    "Mr. Richard",
+    "Sergeant Puttler",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [],
+   "words": 1358,
+   "passages": [
+    "Leslie Gwyn smiled to herself as she turned over and stealthily extinguished the candle.",
+    "Perhaps Dick was waiting below, she thought, and swinging herself over the sill, she reached out her foot, found the top rung of the ladder, and came down.",
+    "He was impatient, caught her by the arm and led her farther down, until she saw near at hand the gleam of the Ravensrill."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner",
+    "Ravensrill"
    ]
   },
   {
@@ -394,6 +1238,68 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1342,
+   "passages": [
+    "He carefully unwrapped a white napkin and showed a dainty pile of sandwiches, took one and opened it.",
+    "It was almost as new-looking as it had been when the Norman builders had handed it to the Black Fathers of Chelfordbury.",
+    "It is a pity, because this is a very fascinating narrative, told by an outsider of the Chelfords of the period."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [],
+   "words": 926,
+   "passages": [
+    "From where she sat she could see his hand, which lay over the edge of the pit, and she remembered Dick telling her how light a sleeper he was.",
+    "The walls were obviously impenetrable; the vaulted ceiling was decorated with the lines of a St. Andrew’s Cross that met in a great stone rosette in the centre.",
+    "She was an enthusiastic miniature target shot and knew the mechanism of the weapon."
+   ],
+   "mentions": [
+    "Black Abbot",
+    "Dick Alford",
+    "Harry"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 1811,
+   "passages": [
+    "My dear mother often told me how worried my father was about Harry, his queer, secretive ways.",
+    "“Not to all kinds,” said Gilder with a grim recollection of a certain blank check.",
+    "He selected two saws and a second lantern, and, lighting this, he descended to Dick’s side."
+   ],
+   "mentions": [
+    "Black Abbot",
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Mary Wenner",
+    "Miss Wenner"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 1770,
+   "passages": [
+    "And when Dick looked, he saw this was true.",
+    "“Well, there’s nothing there,” said Gilder, peering over.",
+    "“I saw you holding on to the side just as the new rope came, and Gilder went down for you.”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Mary Wenner"
    ]
   },
   {
@@ -407,6 +1313,132 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 1092,
+   "passages": [
+    "Noon came, there would be people about the estate now, though it was not likely that Dick would come again to the ruins unless he was attracted there.",
+    "“You have hurt me beyond forgiveness, Leslie,” he said, his solemn eyes fixed on hers.",
+    "Looking round for some weapon, she saw nothing but the lamp and that was too heavy for use."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Thomas"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 1549,
+   "passages": [
+    "She felt a gentle draught coming from the left-hand passage, but as yet she could not explore and she returned to Harry.",
+    "“We’re under the Abbey,” she said, and his frown ended in a grimace of pain.",
+    "Then the explanation came to her: she was passing under the Mound, the high bank that fringed the Ravensrill."
+   ],
+   "mentions": [
+    "Black Abbot",
+    "Dick Alford",
+    "Harry",
+    "Ravensrill"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 1740,
+   "passages": [
+    "LX She woke and it was so dark she could not believe her eyes were open until she felt the lids.",
+    "“This is not even a Saxon-English burrow, but probably goes back to the days of the original inhabitants of Britain,” he said.",
+    "“That is where the air comes from,” said Harry."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [],
+   "words": 1242,
+   "passages": [
+    "“It is not amongst the books you found in the underground room?” said Puttler, and a search was made of the library, but without success.",
+    "There was no sign of Leslie or Harry, but when Dick passed the alcove down which he had dropped from the Abbot’s room he found a burnt match stalk.",
+    "They returned dispirited, and accompanied Gilder on his exploration of the maze."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Gilder",
+    "Harry"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXII",
+   "people": [],
+   "words": 494,
+   "passages": [
+    "“Nothing is going to happen, Harry,” she said soothingly.",
+    "“Is that you, Dick?” she called at the top of her voice, and heard a husky “Thank God!”"
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry"
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [],
+   "words": 1293,
+   "passages": [
+    "“How long is the passage?” asked Dick quickly.",
+    "“Why not break the dam of the Ravensrill?” he said, and Puttler, who had the words on his lips, nodded.",
+    "It was after the shingle had been discovered that Harry’s voice answered him."
+   ],
+   "mentions": [
+    "Dick Alford",
+    "Harry",
+    "Mary Wenner",
+    "Ravensrill",
+    "Sussex"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [],
+   "words": 1291,
+   "passages": [
+    "Presently Harry paused, wiped the perspiration from his forehead with his arm, and looked down at her.",
+    "“You’re doing splendidly, Harry,” and, his attention distracted, he attacked the roof again.",
+    "He had reached the broken roof of the Cold Room and was slipping and sliding down the heap of shingle under which lay a man who was dead before the torrent of stone was loosened."
+   ],
+   "mentions": [
+    "Black Abbot",
+    "Dick Alford",
+    "Harry"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 807,
+   "passages": [
+    "“Oh, you are awake?” said Mary Wenner, bustling in.",
+    "“I must say that Arthur took it very well,” said Miss Wenner as she assisted the girl to dress."
+   ],
+   "mentions": [
+    "Black Abbot",
+    "Dick Alford",
+    "Gilder",
+    "Harry",
+    "Lord Chelford",
+    "Mary Wenner",
+    "Miss Wenner"
    ]
   }
  ]

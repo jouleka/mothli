@@ -91,7 +91,10 @@ export const FEATURE_GUIDES: Guide[] = [
           <ul>
             <li><BookLink pg={64317}>The Great Gatsby</BookLink> has a recap and a question for every chapter.</li>
             <li><BookLink pg={345}>Dracula</BookLink> covers the first five chapters, including the switch from the journal to the letters.</li>
-            <li><BookLink pg={2542}>A Doll’s House</BookLink> has an Act I refresher if you’re reading the play or taking a break at the interval.</li>
+            <li>For a mystery, compare your clues after each chapter of <BookLink pg={69087}>The Murder of Roger Ackroyd</BookLink>, or choose one of the twelve cases in <BookLink pg={1661}>The Adventures of Sherlock Holmes</BookLink>.</li>
+            <li>At the interval, choose your last scene in <BookLink pg={1524}>Hamlet</BookLink> or your last act in <BookLink pg={2542}>A Doll’s House</BookLink>, <BookLink pg={3825}>Pygmalion</BookLink> or <BookLink pg={844}>The Importance of Being Earnest</BookLink>.</li>
+            <li>For a shorter read, try <BookLink pg={60976}>Rip Van Winkle</BookLink>, the five staves of <BookLink pg={24022}>A Christmas Carol</BookLink>, or the ten chapters of <BookLink pg={43}>Dr Jekyll and Mr Hyde</BookLink>.</li>
+            <li>Reading aloud? Pause after each chapter of <BookLink pg={11}>Alice’s Adventures in Wonderland</BookLink> or <BookLink pg={12}>Through the Looking-Glass</BookLink> and let someone else answer the question first.</li>
           </ul>
           <p>For another book, spend a minute answering three questions. Who was in the last scene? What did they want? What was still unresolved when you closed the book? Keep that last one open.</p>
         </Part>

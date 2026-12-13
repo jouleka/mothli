@@ -1,7 +1,7 @@
 {
  "slug": "phaedo",
  "rank": 146,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1658,
  "title": "Phaedo",
  "author": "Plato",
@@ -74,6 +74,27 @@
      "from": 1,
      "from_label": "Part 1"
     }
+   ],
+   "words": 9055,
+   "passages": [
+    "And they were said to have vowed to Apollo at the time, that if they were saved they would send a yearly mission to Delos.",
+    "Socrates replied: And have you, Cebes and Simmias, who are the disciples of Philolaus, never heard him speak of this?",
+    "True, Cebes, said Socrates; and shall I suggest that we converse a little of the probabilities of these things?"
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Part 2",
+   "people": [],
+   "words": 9873,
+   "passages": [
+    "Socrates said: Let the voice of the charmer be applied daily until you have charmed away the fear.",
+    "And Socrates observing them asked what they thought of the argument, and whether there was anything wanting?",
+    "Summon me then, he said, and I will be your Iolaus until the sun goes down."
+   ],
+   "mentions": [
+    "He",
+    "It"
    ]
   },
   {
@@ -88,6 +109,16 @@
      "from": 3,
      "from_label": "Part 3"
     }
+   ],
+   "words": 7226,
+   "passages": [
+    "But, said Cebes, as far as I see at present, I have nothing to add or subtract: I mean what you say that I mean.",
+    "At the same time, turning to Cebes, he said: Are you at all disconcerted, Cebes, at our friend's objection?",
+    "But I have nothing more to say, replied Simmias; nor can I see any reason for doubt after what has been said."
+   ],
+   "mentions": [
+    "He",
+    "It"
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "fighting-for-fortune",
  "rank": 278,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76812,
- "title": "Fighting for Fortune : $b Or, Making a Place for Himself",
+ "title": "Fighting for Fortune: Or, Making a Place for Himself",
  "author": "Roy Franklin",
  "blurb": "\"Fighting for Fortune; or, Making a Place for Himself\" by Roy Franklin is a juvenile adventure novel written in the early 20th century.",
  "genres": [
@@ -89,6 +89,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1619,
+   "passages": [
+    "Still cries of distress came from near at hand, and a moment’s study of the situation told Dean that they came from behind a pile of old boxes and barrels.",
+    "Seeing that the strange youth was anxious to be going his way, Dean said nothing further to him, while he again faced his enemy.",
+    "He saw at a glance that the newcomer was Mr. Montague, his recent employer and master."
    ]
   },
   {
@@ -134,6 +140,18 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2315,
+   "passages": [
+    "Everybody in the village knew it, and Tim himself knew it, and rather gloried in the fact.",
+    "Somehow, Dean, as unmanly as he knew it was, could not help feeling somewhat piqued to find their pictures in Evaline Oglesby’s album.",
+    "“Your pardon, Jack,” said the judge good naturedly."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Mr. Montague",
+    "Tim Downey"
    ]
   },
   {
@@ -147,6 +165,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1683,
+   "passages": [
+    "After what we have said of Tim Downey, it is to be expected that he would act promptly in doing what he could to baffle Dean Mercer in his purpose.",
+    "Rodney’s brow was drawn in a deep furrow, and he looked angry enough to fight Tim then and there.",
+    "“Well, sir, I told him about the new line of steamers,” and in voluble words, Tim Downey revealed Judge Oglesby’s scheme entire."
+   ],
+   "mentions": [
+    "Colonel Ebenezer Darringford",
+    "Dean Mercer",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Tim Downey"
    ]
   },
   {
@@ -176,6 +207,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1701,
+   "passages": [
+    "Unmindful of the jeers and jibes hurled at their heads, Dean Mercer and Jack Carboy stopped abruptly, as they saw that their efforts were in vain.",
+    "“Hello, Dean!” called out a familiar voice at Dean’s elbow, before he could reply.",
+    "Marcus Ellison saw a lumbering vehicle drawn by a pair of horses coming out of the yard in front of the dilapidated old stable."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Jack Carboy",
+    "Mr. Montague",
+    "Tim Downey"
    ]
   },
   {
@@ -198,6 +241,18 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1903,
+   "passages": [
+    "Dean Mercer saw the tumble of his friend with dismay, thinking he would be killed, but the stage driver did not seem to notice the catastrophe.",
+    "Dean was obliged to return over their course nearly a quarter of a mile before he reached the place where Marcus Ellison had been thrown from the top of the stage.",
+    "When Jack Carboy had seemed to exhaust his vocabulary of invectives against the tardy boat, it came into sight, and with provoking slowness reached the pier."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Jack Carboy",
+    "Marcus Ellison",
+    "Tim Downey"
    ]
   },
   {
@@ -218,6 +273,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1282,
+   "passages": [
+    "The Warrior reached the city at ten o’clock that night, two hours overdue, and Jack Carboy and Dean Mercer left the boat at once.",
+    "As he saw Tim about to hasten ashore, he called a deckhand to assist his father to the cabin.",
+    "Though less demonstrative than his free-hearted companion, Dean Mercer felt greatly elated over the appearance of the new steamer."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Mr. Durand",
+    "Rodney Darringford",
+    "Tim Downey"
    ]
   },
   {
@@ -238,6 +308,53 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1248,
+   "passages": [
+    "At this unusual time for boys to be abroad, Rodney Darringford and Tim Downey met at the street corner designated by the former.",
+    "The excitement attending this discovery quite overcame the effects of the liquor, and Rodney felt frightened.",
+    "It was the letter Judge Olgesby had written for Dean, and Tim asked his companion to read it."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Rodney Darringford",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1281,
+   "passages": [
+    "Rodney Darringford recked little that Judge Oglesby’s property had been destroyed.",
+    "Liquor also brought the courage of his unworthy son to a point where he finally agreed to personate Dean Mercer at the bank.",
+    "“Mr. Mercer,” called out one of the bank officials, coming forward to the cashier’s window, “that’s a fine steamer you have had built.”"
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Rodney Darringford",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1073,
+   "passages": [
+    "Was it possible the Spray had not been burned after what Tim had said?",
+    "The speech pleased Rodney, who felt that he would gladly get rid of his associate.",
+    "But Tim noticed that his companion still held upon the papers the lawyer had sent."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Rodney Darringford",
+    "Tim Downey"
    ]
   },
   {
@@ -288,6 +405,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1628,
+   "passages": [
+    "As he went upon the deck of the Spray , realizing that he was its commander, he felt as if his life work had truly begun.",
+    "No one had seen him after he had left the Warrior , and his disappearance was shrouded in mystery.",
+    "“It seems, Dean, you did not call upon Messrs. Brown, Sewall and Company in regard to paying for the steamer as you were intending to do,” he said."
+   ],
+   "mentions": [
+    "Captain Mercer",
+    "Dean Mercer",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Mr. Sewall",
+    "Rodney Darringford",
+    "Tim Downey"
    ]
   },
   {
@@ -301,6 +434,25 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1304,
+   "passages": [
+    "If Messrs. Brown, Sewell and Company told the truth, as no one doubted, Dean had been imposed upon by some dishonest person.",
+    "“There is something wrong about this, but what, I cannot tell,” said Judge Oglesby, as he hung up the receiver and turned to converse with the anxious party about him.",
+    "“I will do all in my power to help in this matter,” said Dean."
+   ],
+   "mentions": [
+    "Captain Mercer",
+    "Dean Mercer",
+    "Eva",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Miss Eva",
+    "Mr. Durand",
+    "Mr. Montague",
+    "Mr. Sewall",
+    "Robert Ellison",
+    "Spray"
    ]
   },
   {
@@ -316,6 +468,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1089,
+   "passages": [
+    "Captain Martin Bumpstead went directly to the pilot house, muttering something about “when liquor is in, wit is out.”",
+    "“Gaining, did you say?” cried a voice at his elbow, and he turned to find that Colonel Darringford had reached the pilot house.",
+    "“Port your helm!” shrieked Jack Carboy in a voice heard by all of the terrified spectators."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Jack Carboy",
+    "Rodney Darringford",
+    "Spray"
    ]
   },
   {
@@ -329,6 +493,24 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 1417,
+   "passages": [
+    "Rodney Darringford came on board the Spray , but his father, who showed that he had recovered from the influence of the liquor, did not.",
+    "“Better lose an hour than our lives,” said Mr. Montague, though he was as anxious to reach the city as his companions.",
+    "Messrs. Brown and Sewall were found, but they could throw no light upon the situation."
+   ],
+   "mentions": [
+    "Captain Mercer",
+    "Dean Mercer",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Mr. Durand",
+    "Mr. Montague",
+    "Rodney Darringford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -342,6 +524,24 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1483,
+   "passages": [
+    "“Where is Dean—Captain Mercer?” he asked, excitedly, as he looked upon the doomed boat which had held out so much promise to him.",
+    "To his surprise, when he went to his uncle, James Conroyd, for his boy, he found Conroyd in the worst possible humor.",
+    "In jail Ellison sent for Lawyer Montague, an old-time friend, and told him the truth."
+   ],
+   "mentions": [
+    "Captain Mercer",
+    "Dean Mercer",
+    "Evaline Oglesby",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Robert Ellison",
+    "Rodney Darringford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -362,6 +562,54 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 2137,
+   "passages": [
+    "Tim saw that they did not get anything more to drink, and they managed to get aboard the Spray while Dean Mercer slept.",
+    "The warden called an officer, and Dean, insensible, was removed to the solitary—a dark cell, where new and refractory prisoners are placed in penal institutions.",
+    "Then he led Dean to another door, opened it, pushed him though and handed the iron check to a man in the room."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1455,
+   "passages": [
+    "The institution in which Dean Mercer found himself to be a prisoner was noted for its severe regime.",
+    "He would be free, and his enemies discovered and punished, as soon as Judge Oglesby or Lawyer Montague knew of his whereabouts.",
+    "“And who are you?” asked Dean quickly realizing that he was talking with some one who knew him."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Spray"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 492,
+   "passages": [
+    "The first thing he saw was an item from Springfield.",
+    "He knew the worst at last—knew the full extent of what had happened since he last saw the Spray ."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "James Conroyd",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Mr. Durand",
+    "Mr. Montague",
+    "Robert Ellison",
+    "Spray"
    ]
   },
   {
@@ -375,6 +623,35 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 639,
+   "passages": [
+    "Dean began to pleat some cord into trellis-nets, and Marcus sharpened the pruning knives on a whetstone.",
+    "“If it wasn’t for father I shouldn’t care so much,” said Marcus."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Rodney Darringford",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1211,
+   "passages": [
+    "Marcus looked disappointed, and Dean realized that their schemes were nipped in the bud, for that day at least.",
+    "“Get more bread in the morning and stow it in your clothes,” said Marcus.",
+    "“We must creep or run across the road without the sentinels on the walls seeing us,” he said to Dean."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Marcus Ellison"
    ]
   },
   {
@@ -395,6 +672,17 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1382,
+   "passages": [
+    "As they came to the end of the thicket a rocky waste showed, and sterile and difficult to traverse as it was, Marcus insisted on crossing it.",
+    "“I’m sorry to say that I took them,” replied Marcus with a grimace.",
+    "“Now, then,” said Marcus, “we had better stay here until to-morrow.”"
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Millville"
    ]
   },
   {
@@ -408,6 +696,41 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1158,
+   "passages": [
+    "Marcus’ manner as well as words showed that he was in earnest, and Dean felt a higher degree of hope than he had at any time.",
+    "Then Marcus went in quest of him, when the suspense grew doubly hard to bear with Dean.",
+    "It proved to be the very place whence Tim Downey had brought Daley and Spofford the night of the burning of the Spray ."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Justice Mullern",
+    "Marcus Ellison",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1670,
+   "passages": [
+    "“You ought to know better, drinking and playing cards, when we need our wits and cash for the venture we’re on,” said Daley, rather irritably.",
+    "“All right,” answered Dean, a little dubious of his own skill as a detective.",
+    "They walked down the street for several squares, and then at the corner met the man Daley, who stood with two satchels in his hands, evidently awaiting them."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Millville",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -430,6 +753,43 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 1494,
+   "passages": [
+    "The stagecoach left Springfield behind, and reached the first outlying station without incident.",
+    "He decided that such a move might arouse the suspicions of Daley and Spofford.",
+    "Then, after an hour, Daley came out and walked away in the direction of the village."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Millville",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 1548,
+   "passages": [
+    "During the journey, of course he could not talk to Spofford, but when they reached the cabin he determined to question him deftly.",
+    "So, waveringly, he waited, and as he saw the two burglars and Marcus appear, trembled with direful apprehension.",
+    "He had put up the lantern again, but not before Dean saw that in his hand he bore a small tin box."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Millville",
+    "Spofford",
+    "Tim Downey"
    ]
   },
   {
@@ -443,6 +803,82 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 1384,
+   "passages": [
+    "There had come a thundering knock at the front door of the house, and the judge hastened to open it, to admit a half a dozen excited men—the ones Marcus Ellison had just called to his aid.",
+    "While he knew that Marcus Ellison was sincere in his determination to help him, he did not like the idea of running away under such circumstances as he must if he escaped from the jail.",
+    "They found Mr. Montague alone and willing to talk with them."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Eva",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Manly",
+    "Marcus Ellison",
+    "Mr. Montague",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 2059,
+   "passages": [
+    "They tired of the humdrum life at Eagle Cliff in a day, and both decided to go on to Columbus.",
+    "“Come, Rodney,” he said to his sleepy companion, “take off some of your clothes and spread them out to dry.”",
+    "“I’m dying of hunger,” said Tim, “and I’m going to find some place to get something to eat at.”"
+   ],
+   "mentions": [
+    "Daley",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1016,
+   "passages": [
+    "Then the man proceeded to tell what he knew of Crazy Meg.",
+    "Where she came from, no one knew, but it was believed that she had escaped from some insane asylum.",
+    "He wrote the letter that had been alluded to by Daley in his conversation with Spofford, and which now had fallen into the hands of Marcus Ellison."
+   ],
+   "mentions": [
+    "Daley",
+    "Marcus Ellison",
+    "Rodney Darringford",
+    "Spofford",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1263,
+   "passages": [
+    "With these words Mr. Montague put on his hat and left the office to go upon his errand.",
+    "Judge Oglesby, who had caused his arrest and was the complainant, promptly furnished the bail which gave Dean his freedom.",
+    "“You have only Eva to thank,” said the judge, as Dean pressed forward to his side to express his thanks for the other’s generous act."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Eva",
+    "Evaline Oglesby",
+    "Jack Carboy",
+    "Judge Oglesby",
+    "Manly",
+    "Miss Eva",
+    "Miss Oglesby",
+    "Mr. Montague",
+    "Spray"
    ]
   },
   {
@@ -463,6 +899,39 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 1310,
+   "passages": [
+    "Two or three small boats plied between Millville and Landlock, and as the stage had left an hour before, Dean decided to take passage on one of these boats.",
+    "“Hold!” yelled the newcomer, as he heard the command of Captain Dodge.",
+    "“He’s Colonel Darringford’s spy, sent to watch you and get you into trouble.”"
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Millville",
+    "Spray"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 1133,
+   "passages": [
+    "Dean Mercer’s heart beat with unwonted rapidity as he saw the officers and anticipated that they were intending to arrest him.",
+    "“We are barely in time,” said Marcus, as he and Dean motioned for the boat to wait for them.",
+    "“We?” said Dean, “then there are two of them?”"
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Millville",
+    "Rodney Darringford",
+    "Spofford",
+    "Tim Downey"
    ]
   },
   {
@@ -476,6 +945,41 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 876,
+   "passages": [
+    "They had, after abandoning the boat, crossed the country on foot, and reached the village from which the letter to Daley had been directed.",
+    "“They are going, the boy said, first to the cabin of the hunter who may know where Crazy Meg is, and we must learn what he says.”"
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1540,
+   "passages": [
+    "“Well, we’re near it now; only a little further, I reckon,” responded Daley to Spofford’s remark.",
+    "So electrified by all the exciting scene had Marcus and Dean been, that they had not thought of their enemies coming suddenly their way.",
+    "“Daley does not know which of us gave the alarm at the judges’s house at Millville, but he does know that I have played traitor to him.”"
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Millville",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -496,6 +1000,64 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1077,
+   "passages": [
+    "“I have been your friend,” she said, “and to send you safely out of the way of those men to the other side of the valley I must take you through one of Meg’s houses in the hills.”",
+    "“You are now far away from the bad men,” said Meg.",
+    "Meantime, the boys had left the vicinity of the cave, and they thought it best to hide in a thicket near the road until the time for again seeing Meg arrived."
+   ],
+   "mentions": [
+    "Dean Mercer",
+    "James Conroyd",
+    "Marcus Ellison",
+    "Robert Ellison",
+    "Rodney Darringford",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 910,
+   "passages": [
+    "“What had we better do?” he asked of Dean.",
+    "“Dean,” said Marcus finally, after a pause, “it looks queer here.”",
+    "“Some victim of Meg’s crazy plan,” he said."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Marcus Ellison",
+    "Meg",
+    "Rodney Darringford",
+    "Spofford",
+    "Tim Downey"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 1837,
+   "passages": [
+    "This he flung with such accuracy at Marcus that the latter turned in his crouching attitude and looked at him.",
+    "He told Dean what he must do—go to the city and keep track of Tim, day and night, until he saw Colonel Darringford.",
+    "“Dean,” spoke Marcus huskily at last, “I have found the papers that prove my father’s innocence.”"
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "James Conroyd",
+    "Marcus Ellison",
+    "Meg",
+    "Millville",
+    "Mr. Durand",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -509,6 +1071,23 @@
      "from": 36,
      "from_label": "Chapter XXXVI"
     }
+   ],
+   "words": 849,
+   "passages": [
+    "He at once wrote a letter to Colonel Darringford at Millville as soon as he reached the city.",
+    "“Do you want to learn the truth—do you want to recover the money that was stolen?” asked Dean."
+   ],
+   "mentions": [
+    "Daley",
+    "Dean Mercer",
+    "Judge Oglesby",
+    "Lawyer Montague",
+    "Marcus Ellison",
+    "Millville",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
    ]
   },
   {
@@ -522,6 +1101,28 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 568,
+   "passages": [
+    "Manseur, who was wanted so much, had been found by Marcus, but he was suffering from a fall and could not come hither.",
+    "Her reason had returned and her story of the murder of James Conroyd, with the confession of the man who did it, Manseur, vindicated Robert Ellison of all charges."
+   ],
+   "mentions": [
+    "Captain Mercer",
+    "Daley",
+    "Dean Mercer",
+    "Eva",
+    "Jack Carboy",
+    "James Conroyd",
+    "Judge Oglesby",
+    "Marcus Ellison",
+    "Meg",
+    "Millville",
+    "Robert Ellison",
+    "Rodney Darringford",
+    "Spofford",
+    "Spray",
+    "Tim Downey"
    ]
   }
  ]

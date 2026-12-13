@@ -1,7 +1,7 @@
 {
  "slug": "sketches-new-and-old",
  "rank": 224,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 3189,
  "title": "Sketches New and Old",
  "author": "Mark Twain",
@@ -12,7 +12,7 @@
  ],
  "minutes": 392,
  "short": "Sketches New and Old",
- "chapters": 97,
+ "chapters": 93,
  "cover": true,
  "authors": [
   {
@@ -35,6 +35,38 @@
   "Short Stories"
  ],
  "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [],
+   "words": 1214,
+   "passages": [
+    "It was away into November enjoying the snow, while the October leaves were still turning.",
+    "But the rest of the day it would keep on slowing down and fooling along until all the clocks it had left behind caught up again.",
+    "The oldest man in the world could not make head or tail of the time of day by such a watch, and so I went again to have the thing repaired."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 2340,
+   "passages": [
+    "He said that in his opinion nothing on earth but Niagara Falls was superior to it in the way of natural scenery.",
+    "This check for the amount will be honored at any respectable bank in America.",
+    "It was a blessed relief on the second day when a thunderstorm came up and the lightning began to “go for” my house, as the historian Josephus quaintly phrases it."
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 490,
+   "passages": [
+    "Even a criminal is entitled to fair play; and certainly when a man who has done no harm has been unjustly treated, he is privileged to do his best to right himself.",
+    "He has not translated it at all; he has simply mixed it all up; it is no more like the Jumping Frog when he gets through with it than I am like a meridian of longitude."
+   ]
+  },
   {
    "chapter": 6,
    "label": "Chapter 5",
@@ -60,6 +92,12 @@
      "from": 6,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2570,
+   "passages": [
+    "Smiley, a young minister of the Gospel, who he had heard was at one time resident of Angel’s Camp.",
+    "Jumping on a dead level was his strong suit, you understand; and when it come to that, Smiley would ante up money on him as long as he had a red.",
+    "And so the feller took the box, and put up his forty dollars along with Smiley’s, and set down to wait."
    ]
   },
   {
@@ -73,6 +111,34 @@
      "from": 7,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3983,
+   "passages": [
+    "Si vous voulez tenir ma boîte une minute, j’irai vous chercher une grenouille.—Voilà donc l’individu qui garde la boîte, qui met ses quarante dollars sur ceux de Smiley et qui attend.",
+    "This Smiley had an animal which the boys called the nag of the quarter of hour, but solely for pleasantry, you comprehend, because, well understand, she was more fast as that!",
+    "Smiley guarded Daniel in a little box latticed which he carried bytimes to the village for some bet."
+   ],
+   "mentions": [
+    "Smiley"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 293,
+   "passages": [
+    "When I went on duty I found the chief editor sitting tilted back in a three-legged chair with his feet on a pine table."
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 506,
+   "passages": [
+    "The gentlemen of the Earthquake will, of course, take pleasure in making the correction.",
+    "The shot spoiled Smith’s aim, who was just taking a second chance and he crippled a stranger."
    ]
   },
   {
@@ -86,6 +152,12 @@
      "from": 10,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1491,
+   "passages": [
+    "The idea that Buzzardville was to be left off at one side originated in their own fulsome brains—or rather in the settlings which they regard as brains.",
+    "The sixth one mortally wounded the Colonel, who remarked, with fine humor, that he would have to say good morning now, as he had business uptown.",
+    "Another stranger, by the name of Thompson, left me a mere wreck and ruin of chaotic rags."
    ]
   },
   {
@@ -106,6 +178,12 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 1363,
+   "passages": [
+    "It was strange, but still it was true, that this one was called Jim.",
+    "Everything about this boy was curious—everything turned out differently with him from the way it does to the bad Jameses in the books.",
+    "He stole his father’s gun and went hunting on the Sabbath, and didn’t shoot three or four of his fingers off."
    ]
   },
   {
@@ -126,6 +204,33 @@
      "from": 12,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1899,
+   "passages": [
+    "He always obeyed his parents, no matter how absurd and unreasonable their demands were; and he always learned his book, and never was late at Sabbath-school.",
+    "It couldn’t be much of a Sunday-school book that couldn’t tell about the advice he gave to the community when he was dying.",
+    "Once, when he was on his way to Sunday-school, he saw some bad boys starting off pleasuring in a sailboat."
+   ],
+   "mentions": [
+    "Jim"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 90,
+   "passages": [
+    "How many a tale their music tells Of youth, and home, and that sweet time When last I heard their soothing chime."
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 86,
+   "passages": [
+    "How many a song their discord trills Of “truck” consumed, enjoyed, forgot, Since I was skinned by last year’s lot!"
    ]
   },
   {
@@ -139,6 +244,12 @@
      "from": 16,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 2523,
+   "passages": [
+    "When you start out to “do” the Falls you first drive down about a mile, and pay a small sum for the privilege of looking down from a precipice into the narrowest part of the Niagara River.",
+    "And sure enough, as I approached the bridge leading over to Luna Island, I came upon a noble Son of the Forest sitting under a tree, diligently at work on a bead reticule.",
+    "It was my idea, in case anything happened to me, to so time the occurrence as to throw my custom into the hands of the opposition coroner on the American side."
    ]
   },
   {
@@ -152,6 +263,26 @@
      "from": 17,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 3457,
+   "passages": [
+    "If he was preachin’ on his beat, He’d tramp from east to west, And north to south-in cold and heat He done his level best.",
+    "He’d cuss and sing and howl and pray, And dance and drink and jest, And lie and steal—all one to him— He done his level best.",
+    "It found a glass trinket ornamented with brass-work—smashed up and ate the glass, and then swallowed the brass."
+   ],
+   "mentions": [
+    "Jim"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 988,
+   "passages": [
+    "The youth of both sexes ceased to paw the earth for worms, and old roosters that came to crow, “remained to pray,” when I passed by.",
+    "When you wish to raise a fine, large, donkey-voiced Shanghai rooster, you do it with a lasso, just as you would a bull.",
+    "The best way to raise the Black Spanish fowl is to go late in the evening and raise coop and all."
    ]
   },
   {
@@ -179,6 +310,12 @@
      "from": 19,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 2434,
+   "passages": [
+    "By and by a nurse brought in our Penelope to say good night and offer the customary prayer at the mother’s knee.",
+    "So old Maria departed and took up her ancient quarters in the nursery.",
+    "This was placed upon the child’s breast and left there to do its healing work."
    ]
   },
   {
@@ -192,6 +329,31 @@
      "from": 20,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 830,
+   "passages": [
+    "He had lately been jilted, and one night a friend found an open note on the poor fellow’s bed, in which he stated that he could not longer endure life and had drowned himself in Bear Creek.",
+    "The tailor came with his goose and a pair of shears; but he despised me, too, and departed for the South that night."
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 571,
+   "passages": [
+    "You may remember that I lectured in Newark lately for the young gentlemen of the——-Society?",
+    "The president of the society came up and bathed my head with cold water, and said: “What made you carry on so toward the last?”"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 694,
+   "passages": [
+    "And so he even beats the editor sometimes, and the porter must leave his work and climb two or three pairs of stairs to unlock the “Sanctum” door and let him in.",
+    "At other times they drowse, or dreamily pore over exchanges, or droop limp and pensive over the chair-arms for an hour."
    ]
   },
   {
@@ -205,6 +367,10 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 204,
+   "passages": [
+    "I’d ‘a’ anchored him out in the stream, and said, Five dollars, gents, or you carn’t have yo’ nigger."
    ]
   },
   {
@@ -225,6 +391,10 @@
      "from": 24,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 352,
+   "passages": [
+    "At Atlanta he took a fresh start and followed him clear through his march to the sea."
    ]
   },
   {
@@ -261,6 +431,33 @@
      "from": 25,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 3836,
+   "passages": [
+    "In his will he gave the contract bill to his uncle, by the name of O-be-joyful Johnson.",
+    "Finally he found the Northwest Passage, as I regarded it—he found the long lost record of that beef contract—he found the rock upon which so many of my ancestors had split before they ever got to it.",
+    "The new generation of Fisher heirs then came forward and put in a bill for damages."
+   ],
+   "mentions": [
+    "General Government",
+    "General Sherman",
+    "George",
+    "Sunday-school"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 623,
+   "passages": [
+    "When it came to supernatural comprehensiveness in “gobbling,” John B.",
+    "But, sadly enough for the destitute orphans, a new President came in just at this time, Buchanan and Floyd went out, and they never got their money."
+   ],
+   "mentions": [
+    "George",
+    "Mr. Floyd",
+    "Mr. George Fisher"
    ]
   },
   {
@@ -295,6 +492,38 @@
      "from": 27,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 1308,
+   "passages": [
+    "In San Francisco, the other day, “A well-dressed boy, on his way to Sunday-school, was arrested and thrown into the city prison for stoning Chinamen.”",
+    "San Francisco has little right to take credit to herself for her treatment of this poor boy.",
+    "Still, let us be truly glad they have made the order, notwithstanding its inconsistency; and let us rest perfectly confident the police are glad, too."
+   ],
+   "mentions": [
+    "Sunday-school"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 548,
+   "passages": [
+    "It was a lazy summer day, and an awfully long one, and the witnesses were tedious.",
+    "“Wasn’t it, though?” said the judge admiringly."
+   ],
+   "mentions": [
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 834,
+   "passages": [
+    "He went there early with an attache of the State Department, who was sent down with money to pay for the island.",
+    "That is how he came to go to the new island we have bought—St. Thomas."
    ]
   },
   {
@@ -405,6 +634,12 @@
      "from": 30,
      "from_label": "Chapter 29"
     }
+   ],
+   "words": 3565,
+   "passages": [
+    "At the end of three weeks the expedition emerged from the forest and looked upon the great Unknown World.",
+    "“But,” said the Angle-Worm, uncoiling after reflection, “this is dead summer-time.”",
+    "Professor Woodlouse thought that he and his brother scholars, by lying hid and being quiet, might maybe catch a live one."
    ]
   },
   {
@@ -418,6 +653,16 @@
      "from": 31,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 2277,
+   "passages": [
+    "These caverns stood in long, straight rows on opposite sides of broad aisles that were bordered with single ranks of trees.",
+    "And there was another curious thing: every stratum of Old Red Sandstone was pierced and divided at mathematically regular intervals by vertical strata of limestone.",
+    "These musty Memorials told us when Man lived, and what were his habits."
+   ],
+   "mentions": [
+    "Professor Woodlouse",
+    "Tumble-Bug"
    ]
   },
   {
@@ -438,6 +683,17 @@
      "from": 33,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 1462,
+   "passages": [
+    "But Professor Woodlouse began and remained chief of these, for it was granted that no translations were ever so free from error as his.",
+    "Not a Tumble-Bug could be found on duty, so the Mound was excavated by a working party of Ants.",
+    "And near the Double Man-Bird was found what was plainly an ancient record of his, marked upon numberless sheets of a thin white substance and bound together."
+   ],
+   "mentions": [
+    "Professor Snail",
+    "Professor Woodlouse",
+    "Tumble-Bug"
    ]
   },
   {
@@ -458,6 +714,25 @@
      "from": 34,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 1765,
+   "passages": [
+    "He held a package of letters in his tense grasp, and I knew that the dreaded Pacific mail was in.",
+    "He passed peacefully away from the scene of his honors and his great achievements, the most lamented hero and the best beloved that ever earth hath yielded unto Death.",
+    "Those Humboldt savages never will forgive me for tangling their brains up with this inhuman letter."
+   ],
+   "mentions": [
+    "George",
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 266,
+   "passages": [
+    "Mrs. C. wore also a white bodice, cut bias, with Pompadour sleeves, flounced with ruches; low neck, with the inside handkerchief not visible, with white kid gloves."
    ]
   },
   {
@@ -473,6 +748,24 @@
      "from": 36,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 1378,
+   "passages": [
+    "Having seen Riley do this very thing more than once, I know whereof I speak.",
+    "Riley said there never was a funeral in the neighborhood but that the gravy was watery for a week.",
+    "“Put it, ‘Well done, good and faithful servant,’” said Riley, and never smiled."
+   ],
+   "mentions": [
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 177,
+   "passages": [
+    "Last November he walked five blocks in a rainstorm, without any shelter but an umbrella, and cast his vote for Grant, remarking that he had voted for forty-seven presidents—which was a lie."
    ]
   },
   {
@@ -488,6 +781,26 @@
      "from": 38,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 957,
+   "passages": [
+    "Jim Sturgis was retained to defend them when the case came up, of course.",
+    "Jim Sturgis said he knew of no joke in the matter—his clients could not be punished for indulging in what some people chose to consider a game of chance until it was proven that it was a game of chance.",
+    "But he said he was willing to do the fair thing by all parties, and would act upon any suggestion Mr. Sturgis would make for the solution of the difficulty."
+   ],
+   "mentions": [
+    "Jim"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1159,
+   "passages": [
+    "If he buys two cents’ worth of peanuts, his father says, “Remember what Franklin has said, my son—‘A grout a day’s a penny a year”’; and the comfort is all gone out of those peanuts.",
+    "In order to get a chance to fly his kite on Sunday he used to hang a key on the string and let on to be fishing for lightning.",
+    "My grandfather knew him well, and he says Franklin was always fixed—always ready."
    ]
   },
   {
@@ -513,6 +826,12 @@
      "from": 40,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 1299,
+   "passages": [
+    "Let us place our hands upon our heart, and say with earnestness and sincerity that from this day forth we will beware of the intoxicating bowl.—‘First Edition of the Californian.’",
+    "Or did the “distressing accident” consist in the destruction of Schuyler’s mother-in-law’s property in early times?",
+    "What did that driveling ass of a Schuyler stand in the wake of a runaway horse for, with his shouting and gesticulating, if he wanted to stop him?"
    ]
   },
   {
@@ -533,6 +852,11 @@
      "from": 41,
      "from_label": "Chapter 40"
     }
+   ],
+   "words": 865,
+   "passages": [
+    "Next morning all the barony went mad with rejoicing over the proclamation that a son was born to Klugenstein—an heir to mighty Brandenburgh!",
+    "It is full three months since I sent the shrewd and handsome Count Detzin on his devilish mission to my brother’s daughter Constance."
    ]
   },
   {
@@ -546,6 +870,10 @@
      "from": 42,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 229,
+   "passages": [
+    "By a window stood the duke’s only child, the Lady Constance."
    ]
   },
   {
@@ -559,6 +887,11 @@
      "from": 43,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 626,
+   "passages": [
+    "For he saw with dismay that the Princess Constance had begun to love him!",
+    "Poor Conrad was becoming a very ghost through dread and dire distress."
    ]
   },
   {
@@ -572,6 +905,13 @@
      "from": 44,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 198,
+   "passages": [
+    "But as the weeks wore away, Conrad’s color came back to his cheeks and his old-time vivacity to his eye, and he administered the government with a clear and steadily ripening wisdom."
+   ],
+   "mentions": [
+    "Lady Constance"
    ]
   },
   {
@@ -601,6 +941,32 @@
      "from": 45,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 697,
+   "passages": [
+    "All the great lords and barons of Brandenburgh were assembled in the Hall of Justice in the ducal palace.",
+    "An appalling conviction of his helpless, hopeless peril struck a chill to Conrad’s heart like the chill of death itself."
+   ],
+   "mentions": [
+    "Ulrich"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 157,
+   "passages": [
+    "Then shall all men bless your honorable body and be happy."
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 46",
+   "people": [],
+   "words": 106,
+   "passages": [
+    "It is like an emperor lying in wait to rob a phoenix’s nest, and waiting the necessary century to get the chance."
    ]
   },
   {
@@ -621,6 +987,22 @@
      "from": 48,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 883,
+   "passages": [
+    "It is another great step when England adopts our sewing-machines without claiming the invention—as usual.",
+    "However, you won’t mind a body bragging a little about his country on the fourth of July."
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 48",
+   "people": [],
+   "words": 1568,
+   "passages": [
+    "She wears curls—very black ones, and I had an impression that she gave their native attractiveness a lift with rancid butter.",
+    "In your sharp need and distress the Brown family will succor you—such of them as Pike the assassin left alive.",
+    "You will rob the dead bodies of your benefactors, and disburse your gains in riotous living among the rowdies and courtesans of Boston."
    ]
   },
   {
@@ -634,6 +1016,34 @@
      "from": 50,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 1668,
+   "passages": [
+    "But they were mistaken; Baldwin was insane when he did the deed—they had not thought of that.",
+    "Twice, in public, he attacked a German butcher by the name of Bemis Feldner, with a cane, and both times Feldner whipped him with his fists.",
+    "If a person of high standing squanders his fortune in dissipation, and closes his career with strychnine or a bullet, “Temporary Aberration” is what was the trouble with him."
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 2459,
+   "passages": [
+    "Presently up the street I heard a bony clack-clacking, and guessed it was the castanets of a serenading party.",
+    "She was named Hotchkiss—Anna Matilda Hotchkiss—you might know her?",
+    "One of the Bledsoes actually traded his monument to a late barkeeper for some fresh shavings to put under his head."
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 1133,
+   "passages": [
+    "Dead people came all the way from the Alleghanies to see his things—the party that occupied the grave next to mine remembers it well.",
+    "That is Barstow Dalhousie, and next to Columbus Jones he was the most sumptuously outfitted person that ever entered our cemetery.",
+    "It was decided in public conclave, last night, to emigrate, and by the time the sun rises there won’t be a bone left in our old habitations."
    ]
   },
   {
@@ -654,6 +1064,15 @@
      "from": 53,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 2129,
+   "passages": [
+    "“Aunt Rachel, how is it that you’ve lived sixty years and never had any trouble?”",
+    "So when de Unions took dat town, dey all run away an’ lef’ me all by myse’f wid de other niggers in dat mons’us big house.",
+    "Den dey look mournful, an’ de Gen’l says, ‘How long sence you los’ him?’ an’ I say, ‘Thirteen year."
+   ],
+   "mentions": [
+    "Jim"
    ]
   },
   {
@@ -667,6 +1086,12 @@
      "from": 54,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 1490,
+   "passages": [
+    "Knowing the Twins intimately, I feel that I am peculiarly well qualified for the task I have taken upon myself.",
+    "Upon one occasion the brothers fell out about something, and Chang knocked Eng down, and then tripped and fell on him, whereupon both clinched and began to beat and gouge each other without mercy.",
+    "Chang belongs to the Good Templars, and is a hard-working, enthusiastic supporter of all temperance reforms."
    ]
   },
   {
@@ -687,6 +1112,41 @@
      "from": 55,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 990,
+   "passages": [
+    "Take any type of woman, and you shall find in it something to respect, something to admire, something to love.",
+    "Ah! you remember, you remember well, what a throb of pain, what a great tidal wave of grief swept over us all when Joan of Arc fell at Waterloo.",
+    "Suffice it for our pride and our honor that we in our day have added to it such names as those of Grace Darling and Florence Nightingale."
+   ],
+   "mentions": [
+    "George"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 2428,
+   "passages": [
+    "Presently the bedclothes began to slip away slowly toward the foot of the bed, as if some one were pulling them!",
+    "Stripped of its filmy housings, naked, muscular and comely, the majestic Cardiff Giant loomed above me!",
+    "The Petrified Man has sold everybody else, and now the mean fraud has ended by selling its own ghost!"
+   ],
+   "mentions": [
+    "Man"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 102,
+   "passages": [
+    "“Do not despond, Georgy, dear—all his prejudices will fade away as soon as you shall have acquired fifty thousand dol—”"
+   ],
+   "mentions": [
+    "George"
    ]
   },
   {
@@ -700,6 +1160,10 @@
      "from": 58,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 156,
+   "passages": [
+    "Show me fifty thousand dollars and you can have my daughter—otherwise she marries young Simper."
    ]
   },
   {
@@ -713,6 +1177,26 @@
      "from": 59,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 311,
+   "passages": [
+    "“I have nothing left to love but my poor statue of America—and see, even she has no sympathy for me in her cold marble countenance—so beautiful and so heartless!”"
+   ],
+   "mentions": [
+    "George"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 337,
+   "passages": [
+    "“Oh, Mary, my own darling, we are saved—but I’ll swear I don’t know why nor how!”"
+   ],
+   "mentions": [
+    "George",
+    "John"
    ]
   },
   {
@@ -750,6 +1234,27 @@
      "from": 61,
      "from_label": "Chapter 60"
     }
+   ],
+   "words": 506,
+   "passages": [
+    "Four weeks ago, while making some necessary excavations upon the property, Signor Smitthe unearthed the most remarkable ancient statue that has ever been added to the opulent art treasures of Rome.",
+    "Last night they decided unanimously that the statue is a Venus, and the work of some unknown but sublimely gifted artist of the third century before Christ."
+   ],
+   "mentions": [
+    "George",
+    "John"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 350,
+   "passages": [
+    "This is the renowned ‘Capitoline Venus’ you’ve heard so much about."
+   ],
+   "mentions": [
+    "John"
    ]
   },
   {
@@ -763,6 +1268,84 @@
      "from": 63,
      "from_label": "Chapter 62"
     }
+   ],
+   "words": 550,
+   "passages": [
+    "Ever since I have been a director in an accident-insurance company I have felt that I am a better man.",
+    "And I have seen nothing so sad as the look that came into another splintered customer’s face when he found he couldn’t collect on a wooden leg."
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 63",
+   "people": [],
+   "words": 541,
+   "passages": [
+    "In my heart I pitied the friendless Mongol.",
+    "It is not America that treats you in this way, it is merely one citizen, whose greed of gain has eaten the humanity out of his heart."
+   ],
+   "mentions": [
+    "Chinaman"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 64",
+   "people": [],
+   "words": 2198,
+   "passages": [
+    "The regular editor of the paper was going off for a holiday, and I accepted the terms he offered, and took his place.",
+    "Therefore it will be well for the farmer to begin setting out his corn-stalks and planting his buckwheat cakes in July instead of August.",
+    "It makes me lose all patience every time I think of your discussing oyster-beds under the head of ‘Landscape Gardening."
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 65",
+   "people": [],
+   "words": 1142,
+   "passages": [
+    "One could scarcely pick up a paper without finding in it one or two glorified discoveries of this kind.",
+    "But maybe it was altogether too delicate, for nobody ever perceived the satire part of it at all.",
+    "Yet I purposely mixed that up with other things, hoping to make it obscure—and I did."
+   ],
+   "mentions": [
+    "Man"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 1071,
+   "passages": [
+    "But right at this unfortunate juncture, behold the Spring Valley cooked a dividend too!",
+    "Few people that were able to read took food that morning.",
+    "He never got down to where the satire part of it began."
+   ],
+   "mentions": [
+    "Jim",
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 67",
+   "people": [],
+   "words": 902,
+   "passages": [
+    "Said he went more on room than style, anyway in a last final container.",
+    "He was just set on having things the way he wanted them, and he took a solid comfort in laying his little plans."
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 68",
+   "people": [],
+   "words": 778,
+   "passages": [
+    "Always after that, when they find you have transposed the pillows, they undo your work, and thus defy and seek to embitter the life that God has given you.",
+    "If you leave the key in the door for convenience’ sake, they will carry it down to the office and give it to the clerk."
    ]
   },
   {
@@ -783,6 +1366,32 @@
      "from": 70,
      "from_label": "Chapter 69"
     }
+   ],
+   "words": 1094,
+   "passages": [
+    "Again Aurelia was moved to break the engagement, but again love triumphed, and she set the day forward and gave him another chance to reform.",
+    "Again the wedding-day approached, and again disappointment overshadowed it; Caruthers fell ill with the erysipelas, and lost the use of one of his eyes entirely.",
+    "There was but one man scalped by the Owens River Indians last year."
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 70",
+   "people": [],
+   "words": 309,
+   "passages": [
+    "The charming Miss M. M. B. appeared in a thrilling waterfall, whose exceeding grace and volume compelled the homage of pioneers and emigrants alike."
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 1579,
+   "passages": [
+    "He explored again and said it was pretty long for the present style—better have a little taken off; it needed it behind especially.",
+    "He yearned over it reflectively a moment, and then asked with a disparaging manner, who cut it?",
+    "He next recommended some of “Smith’s Hair Glorifier,” and offered to sell me a bottle."
    ]
   },
   {
@@ -796,6 +1405,10 @@
      "from": 73,
      "from_label": "Chapter 72"
     }
+   ],
+   "words": 370,
+   "passages": [
+    "This may be said of the whole of the North of Ireland."
    ]
   },
   {
@@ -844,6 +1457,12 @@
      "from": 74,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 2640,
+   "passages": [
+    "Then the Secretary of the Navy asked me who I was; and when I told him I was connected with the government, he wanted to know in what capacity.",
+    "The servant at the White House door did not seem disposed to make way for me until I asked if the other members of the Cabinet had arrived.",
+    "When a member of Congress has a friend who is gifted, but has no employment wherein his great powers may be brought to bear, he confers him upon his country, and gives him a clerkship in a department."
    ]
   },
   {
@@ -857,6 +1476,23 @@
      "from": 75,
      "from_label": "Chapter 74"
     }
+   ],
+   "words": 404,
+   "passages": [
+    "The coincidence between my own experience and that here set down by the late Mr. Benton is so remarkable that I cannot forbear publishing and commenting upon the paragraph."
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 75",
+   "people": [],
+   "words": 416,
+   "passages": [
+    "“I’m only a private personage—an unassuming stranger—lately arrived from America.”"
+   ],
+   "mentions": [
+    "Navy",
+    "War"
    ]
   },
   {
@@ -870,6 +1506,24 @@
      "from": 77,
      "from_label": "Chapter 76"
     }
+   ],
+   "words": 1233,
+   "passages": [
+    "He brought letters of introduction from mutual friends in San Francisco, and by invitation I breakfasted with him.",
+    "“Now I just knew how it would be—that whisky cocktail has done the business for me; I don’t understand any more than a clam.”",
+    "Artemus Ward was one of the best fellows in the world, and one of the most companionable."
+   ],
+   "mentions": [
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 256,
+   "passages": [
+    "We talked together pleasantly on various subjects for an hour, perhaps, and I found him exceedingly intelligent and entertaining."
    ]
   },
   {
@@ -995,6 +1649,18 @@
      "from": 79,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 2987,
+   "passages": [
+    "Shortly after leaving the small village of Welden, we entered upon that tremendous prairie solitude that stretches its leagues on leagues of houseless dreariness far away toward the Jubilee Settlements.",
+    "The resignations of Messrs. Sawyer and Bowen were also offered, and refused upon the same grounds.",
+    "The President gave the casting vote for the latter, Mr. Messick."
+   ],
+   "mentions": [
+    "Daniel",
+    "George",
+    "John",
+    "President"
    ]
   },
   {
@@ -1031,6 +1697,15 @@
      "from": 80,
      "from_label": "Chapter 79"
     }
+   ],
+   "words": 1827,
+   "passages": [
+    "At this moment Artexnidorus stepped up and passed the time of day, and asked Caesar to read a schedule or a tract or something of the kind, which he had brought for his perusal.",
+    "Mr. Decius Brutus also said something about an “humble suit” which he wanted read.",
+    "He said he could not be moved; that he was as fixed as the North Star, and proceeded to speak in the most complimentary terms of the firmness of that star and its steady character."
+   ],
+   "mentions": [
+    "George"
    ]
   },
   {
@@ -1051,6 +1726,10 @@
      "from": 81,
      "from_label": "Chapter 80"
     }
+   ],
+   "words": 324,
+   "passages": [
+    "One of the saddest things that ever came under my notice (said the banker’s clerk) was there in Corning during the war."
    ]
   },
   {
@@ -1071,6 +1750,12 @@
      "from": 82,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 933,
+   "passages": [
+    "The showman couldn’t say a word; he looked at the pianist sharp, but he was all lovely and serene—he didn’t know there was anything out of gear.",
+    "The Saviour rebukes the angry waves, and walks securely upon the bosom of the deep!’",
+    "Observe, also, the attitude and expression of the Saviour, who takes him gently by the sleeve of his shroud with one hand, while He points with the other toward the distant city.’"
    ]
   },
   {
@@ -1084,6 +1769,24 @@
      "from": 83,
      "from_label": "Chapter 82"
     }
+   ],
+   "words": 1691,
+   "passages": [
+    "When the White House was burned in Virginia City, I lost my home, my happiness, my constitution, and my trunk.",
+    "So I thought it best to fill myself up for the cold, and then keep dark and let the fever starve awhile.",
+    "After sojourning a week at Lake Bigler, I went to Steamboat Springs, and, besides the steam-baths, I took a lot of the vilest medicines that were ever concocted."
+   ],
+   "mentions": [
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 60,
+   "passages": [
+    "We are confident that our conduct in this regard needs only explanation, not apology.—Ed., N."
    ]
   },
   {
@@ -1097,6 +1800,19 @@
      "from": 85,
      "from_label": "Chapter 84"
     }
+   ],
+   "words": 152,
+   "passages": [
+    "We propose to fit up comfortable, and even luxurious, accommodations in the comet for as many persons as will honor us with their patronage, and make an extended excursion among the heavenly bodies."
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 143,
+   "passages": [
+    "The safety of the passengers will in all ways be jealously looked to."
    ]
   },
   {
@@ -1110,6 +1826,19 @@
      "from": 87,
      "from_label": "Chapter 86"
     }
+   ],
+   "words": 140,
+   "passages": [
+    "The whole of this vast postal system will be under the personal superintendence of Mr. Hale of Maine."
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 167,
+   "passages": [
+    "We shall hope to leave a good impression of America behind us in every nation we visit, from Venus to Uranus."
    ]
   },
   {
@@ -1123,6 +1852,37 @@
      "from": 9,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 100,
+   "passages": [
+    "The comet will visit Mars first, and proceed to Mercury, Jupiter, Venus, and Saturn."
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 166,
+   "passages": [
+    "Much time will be spent in the Great Bear, and, indeed, in every constellation of importance."
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 111,
+   "passages": [
+    "Children occupying seats at the first table will be charged full fare."
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 167,
+   "passages": [
+    "Still, we shall never push her to a dangerous speed, and we shall rigidly prohibit racing with other comets."
    ]
   },
   {
@@ -1157,6 +1917,31 @@
      "from": 93,
      "from_label": "Chapter 92"
     }
+   ],
+   "words": 251,
+   "passages": [
+    "Mr. Coggia having leased his comet to us, she will no longer be called by his name, but by my partner’s."
+   ],
+   "mentions": [
+    "New York"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 56,
+   "passages": [
+    "Cremationists are reminded that we are going straight to—some hot places—and are open to terms."
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 57,
+   "passages": [
+    "…or for freight or passage, apply on board, or to my partner, but not to me, since I do not take charge…"
    ]
   },
   {
@@ -1198,6 +1983,29 @@
      "from": 96,
      "from_label": "Chapter 95"
     }
+   ],
+   "words": 1776,
+   "passages": [
+    "Mr. Twain owes it to himself, as well as to the great people whose suffrages he asks, to clear this matter up.",
+    "It is the imperative duty of the Independents to prove that this besotted brute was not Mark Twain himself.",
+    "Shortly the principal Republican journal “convicted” me of wholesale bribery, and the leading Democratic paper “nailed” an aggravated case of blackmailing to me."
+   ],
+   "mentions": [
+    "John",
+    "Mr. John",
+    "Mr. Mark Twain",
+    "New York"
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 96",
+   "people": [],
+   "words": 1801,
+   "passages": [
+    "So, in default of anything else to say, I asked him if he was opening his shop in our neighborhood.",
+    "It came over me most uncomfortably that maybe I had made my revelations for nothing, besides being flattered into stretching them considerably by the stranger’s astonished exclamations.",
+    "It is nothing more than thousands of the richest and proudest, and most respected, honored, and courted men in America do every year."
    ]
   }
  ]

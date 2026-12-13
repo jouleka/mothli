@@ -1,7 +1,7 @@
 {
  "slug": "mosses-from-an-old-manse",
  "rank": 241,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 512,
  "title": "Mosses from an Old Manse",
  "author": "Nathaniel Hawthorne",
@@ -53,6 +53,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 10798,
+   "passages": [
+    "It was here that Emerson wrote Nature; for he was then an inhabitant of the Manse, and used to watch the Assyrian dawn and Paphian sunset and moonrise from the summit of our eastern hill.",
+    "In fine, of this whole dusty heap of literature I tossed aside all the sacred part, and felt myself none the less a Christian for eschewing it.",
+    "And now I begin to feel—and perhaps should have sooner felt—that we have talked enough of the Old Manse."
    ]
   },
   {
@@ -80,6 +86,12 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 6433,
+   "passages": [
+    "“Do you remember, my dear Aylmer,” said she, with a feeble attempt at a smile, “have you any recollection of a dream last night about this odious hand?”",
+    "“Aylmer, are you in earnest?” asked Georgiana, looking at him with amazement and fear.",
+    "“The concoction of the draught has been perfect,” said he, in answer to Georgiana’s look."
    ]
   },
   {
@@ -142,6 +154,12 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 5323,
+   "passages": [
+    "The Man of Fancy now discerned another guest, who stood so quietly in the shadow of one of the pillars that he might easily have been overlooked.",
+    "“Never within my memory,” exclaimed the Oldest Inhabitant, lifting his hands in astonishment, “has so remarkable an incident been heard of.”",
+    "“But you forget where we are,” answered the Man of Fancy, who overheard the remark."
    ]
   },
   {
@@ -176,6 +194,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 5232,
+   "passages": [
+    "“Then God bless you!” said Faith, with the pink ribbons; “and may you find all well when you come back.”",
+    "Goodman Brown alternately crouched and stood on tiptoe, pulling aside the branches and thrusting forth his head as far as he durst without discerning so much as a shadow.",
+    "“But where is Faith?” thought Goodman Brown; and, as hope came into his heart, he trembled."
    ]
   },
   {
@@ -239,6 +263,12 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 11331,
+   "passages": [
+    "“Heaven forbid, signor, unless it were fruitful of better pot herbs than any that grow there now,” answered old Lisabetta.",
+    "Meanwhile Giovanni had pursued a circuitous route, and at length found himself at the door of his lodgings.",
+    "Again Giovanni sent forth a breath, deeper, longer, and imbued with a venomous feeling out of his heart: he knew not whether he were wicked, or only desperate."
    ]
   },
   {
@@ -259,6 +289,26 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 2777,
+   "passages": [
+    "The same morning that Mrs. Bullfrog and I came together as a unit, we took two seats in the stage-coach and began our journey towards my place of business.",
+    "There was no possibility of doubting my wife’s word; but I never knew genuine Kalydor, such as I use for my own complexion, to smell so much like cherry brandy.",
+    "Yet, unreasonable as it may appear, I confess that my feelings were not altogether so ecstatic as when I first called Mrs. Bullfrog mine."
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 3045,
+   "passages": [
+    "Meanwhile he is the great artisan and laborer by whose aid men are enabled to build a world within a world, or, at least, to smooth down the rough creation which Nature flung to it.",
+    "Seasonably the plenteous ashes of the day were raked over the mouldering brands, and from the heap came jets of flame, and an incense of night-long smoke creeping quietly up the chimney.",
+    "If in such a cause I strike a blow, it shall be on the invader’s part; and Heaven grant that it may shatter the abomination all to pieces!"
+   ],
+   "mentions": [
+    "Job"
    ]
   },
   {
@@ -272,6 +322,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 3391,
+   "passages": [
+    "Balmy Spring—weeks later than we expected and months later than we longed for her—comes at last to revive the moss on the roof and walls of our old mansion.",
+    "What an unlooked-for flight was this from our shadowy avenue of black-ash and balm of Gilead trees into the infinite!",
+    "The river lay around me in a semicircle, overflowing all the meadows which give it its Indian name, and offering a noble breadth to sparkle in the sunbeams."
    ]
   },
   {
@@ -285,6 +341,12 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 4288,
+   "passages": [
+    "Good sense or bad, Monsieur du Miroir is the sole judge of his own conversational powers, never having whispered so much as a syllable that reached the ears of any other auditor.",
+    "Were I to reach the sources of the Nile, I should expect to meet him there.",
+    "Of late years, indeed, there has been much to sadden my intercourse with Monsieur de Miroir."
    ]
   },
   {
@@ -305,6 +367,15 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 4458,
+   "passages": [
+    "He pointed to a number of persons, who, manifest as the fact was, would have deemed it an insult to be told that they stood in the Hall of Fantasy.",
+    "And with all its dangerous influences, we have reason to thank God that there is such a place of refuge from the gloom and chillness of actual life.",
+    "Then methought I heard the expostulating cry of a multitude against the consummation prophesied by Father Miller."
+   ],
+   "mentions": [
+    "Faith"
    ]
   },
   {
@@ -427,6 +498,12 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 6580,
+   "passages": [
+    "“Why, no,” said Mr. Smooth-it-away, with a dry cough.",
+    "Before our talk on this subject came to a conclusion we were rushing by the place where Christian’s burden fell from his shoulders at the sight of the Cross.",
+    "Prince Beelzebub himself took great interest in this sort of traffic, and sometimes condescended to meddle with smaller matters."
    ]
   },
   {
@@ -440,6 +517,15 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 5108,
+   "passages": [
+    "All of us have our places, and are to move onward under the direction of the Chief Marshal.",
+    "We have called the Evil; now let us call the Good.",
+    "And with those whose impulses have guided them to benevolent actions, we will rank others to whom Providence has assigned a different tendency and different powers."
+   ],
+   "mentions": [
+    "Nature"
    ]
   },
   {
@@ -476,6 +562,15 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 7755,
+   "passages": [
+    "Forthwith, however, as soon as the order was given, there was an intense red glow out of the bowl of the pipe, and a whiff of smoke came from Mother Rigby’s lips.",
+    "“I rather take him to be a Dutchman, or one of your high Germans,” said another citizen.",
+    "“It is, indeed,” said his companion; “and it will go near to dazzle pretty Polly Gookin, whom I see peeping at it out of the chamber window.”"
+   ],
+   "mentions": [
+    "Man"
    ]
   },
   {
@@ -496,6 +591,17 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 6743,
+   "passages": [
+    "For instance, let us conceive good Father Miller’s interpretation of the prophecies to have proved true.",
+    "“And now,” observes Adam, “we must again try to discover what sort of a world this is, and why we have been sent hither.”",
+    "When their intelligence shah have reached so far, Earth’s new progeny will have little reason to exult over her old rejected one."
+   ],
+   "mentions": [
+    "Father Miller",
+    "Man",
+    "Nature"
    ]
   },
   {
@@ -535,6 +641,12 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 5045,
+   "passages": [
+    "He then freed himself from Herkimer’s grasp by a subtle motion, and, gliding through the gate, took refuge in his antiquated family residence.",
+    "And then, as the by-standers afterwards affirmed, a hissing sound was heard, apparently in Roderick Elliston’s breast.",
+    "It is supposed that he succeeded; for the attendants once heard a frenzied shout, and, rushing into the room, found Roderick lifeless upon the floor."
    ]
   },
   {
@@ -555,6 +667,17 @@
      "from": 16,
      "from_label": "Chapter 16"
     }
+   ],
+   "words": 7043,
+   "passages": [
+    "They told sad stories about people who might have been Worthy guests at such a festival as the present.",
+    "“Would that he could teach me somewhat!” said Gervayse Hastings, drawing a long breath.",
+    "“I know of but one misfortune,” answered Gervayse Hastings, quietly, “and that is my own.”"
+   ],
+   "mentions": [
+    "Father Miller",
+    "Roderick Elliston",
+    "Rosina"
    ]
   },
   {
@@ -598,6 +721,15 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 4766,
+   "passages": [
+    "“You give me more credit than I deserve, Captain Hunnewell,” said the carver, modestly, yet as one conscious of eminence in his art.",
+    "“Who would have looked for a modern Pygmalion in the person of a Yankee mechanic!”",
+    "“And so would I,” said Copley, the painter, “for the privilege of taking her picture.”"
+   ],
+   "mentions": [
+    "Nature"
    ]
   },
   {
@@ -618,6 +750,16 @@
      "from": 18,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 5124,
+   "passages": [
+    "“I will enter your application,” answered the Intelligencer, at the same time writing a few lines in his volume.",
+    "“I perceive,” said the Man of Intelligence, examining it more closely, “that this is the Pearl of Great Price!”",
+    "He advanced to the Intelligencer and looked at him with a glance of such stern sincerity that perhaps few secrets were beyond its scope."
+   ],
+   "mentions": [
+    "Man",
+    "Nature"
    ]
   },
   {
@@ -647,6 +789,15 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 7861,
+   "passages": [
+    "“If it must be so, I will remain and watch by you,” said Reuben, resolutely.",
+    "As he gave a parting look, a breeze waved the little banner upon the sapling oak and reminded Reuben of his vow.",
+    "“This broad rock is the gravestone of your near kindred, Dorcas,” said her husband."
+   ],
+   "mentions": [
+    "Nature"
    ]
   },
   {
@@ -744,6 +895,16 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 6751,
+   "passages": [
+    "His bones, you know, when brought from Greece, were denied sepulture among those of his tuneful brethren there.",
+    "For my part, I can hardly regret that Sir Walter Scott had lost his consciousness of outward things before his works went out of vogue.",
+    "By the tragic gesture with which she took a pinch of snuff, I was sure it must be Mrs. Siddons."
+   ],
+   "mentions": [
+    "Man",
+    "Nature"
    ]
   },
   {
@@ -764,6 +925,15 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 7514,
+   "passages": [
+    "There, too, were the medals of our own Society of Cincinnati, by means of which, as history tells us, an order of hereditary knights came near being constituted out of the king quellers of the Revolution.",
+    "This ceremony being over, the world was left without a single weapon in its hands, except possibly a few old king’s arms and rusty swords and other trophies of the Revolution in some of our State armories.",
+    "The font in which infants were consecrated to God, the sacramental vessels whence piety received the hallowed draught, were given to the same destruction."
+   ],
+   "mentions": [
+    "Lord Byron"
    ]
   },
   {
@@ -812,6 +982,15 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 5478,
+   "passages": [
+    "Though Parson Thumpcushion had an upright heart, and some called it a warm one, he was invariably stern and severe, on principle, I suppose, to me.",
+    "In either case I would quite as willingly have found a merrier companion; such, for instance, as the comedian with whom Gil Blas shared his dinner beside a fountain in Spain.",
+    "In the evening, after the commencement of the tragedy of Douglas, I took a ramble through the town to quicken my ideas by active motion."
+   ],
+   "mentions": [
+    "Nature"
    ]
   },
   {
@@ -846,6 +1025,26 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 5504,
+   "passages": [
+    "Still our road went up along the Saco, right towards the centre of that group, as if to climb above the clouds in its passage to the farther region.",
+    "But the man of science had ransacked every hill along the Saco, and knew nothing of these prodigious piles of wealth.",
+    "Next the tourist looked at the Massachusetts farmer, who was delivering a dogmatic harangue on the iniquity of Sunday mails."
+   ],
+   "mentions": [
+    "Nature"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [],
+   "words": 2553,
+   "passages": [
+    "As an instance, I remember an old man who carries on a little trade of gingerbread and apples at the depot of one of our railroads.",
+    "Possibly he may look back to some brilliant epoch of his career when there were a hundred or two of dollars to his credit in the Savings Bank.",
+    "He cherishes no quarrel, therefore, with his destiny, nor with the Author of it."
    ]
   },
   {
@@ -905,6 +1104,16 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 9442,
+   "passages": [
+    "“Well said, uncle Hovenden!” shouted Robert Danforth from the forge, in a full, deep, merry voice, that made the roof re-echo.",
+    "“Anything for your sake, Annie,” said Owen Warland,—“anything, even were it to work at Robert Danforth’s forge.”",
+    "In heaven, all ordinary thought is higher and more melodious than Milton’s song."
+   ],
+   "mentions": [
+    "Man",
+    "Nature"
    ]
   }
  ]

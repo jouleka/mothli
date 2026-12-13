@@ -1,9 +1,9 @@
 {
  "slug": "she-who-sleeps",
  "rank": 187,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 77092,
- "title": "She Who Sleeps : $b A Romance of New York and the Nile",
+ "title": "She Who Sleeps: A Romance of New York and the Nile",
  "author": "Sax Rohmer",
  "blurb": "\"She who sleeps : A romance of New York and the Nile\" by Sax Rohmer is a novel written in the early 20th century. It blends New York society intrigue with Egyptian archaeology and a hint of the supernatural.",
  "genres": [
@@ -41,6 +41,17 @@
   "Science-Fiction & Fantasy"
  ],
  "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 1772,
+   "passages": [
+    "But he had possessed the Rolls—a birthday present from his father—long enough for it to have become a part of him, responsive almost to a thought, nearly to a mood.",
+    "In the games and amusements to which they devoted much of their lives he took part; and most of the things that Barry Cumberland attempted he did well.",
+    "He wondered, but drove on; when—blinding, awesome—the lightning came… and he saw Her!"
+   ]
+  },
   {
    "chapter": 2,
    "label": "Chapter II",
@@ -85,6 +96,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1920,
+   "passages": [
+    "In one respect, of course, he must have been wrong: In regard to the Egyptian temple.",
+    "“Thank you,” said Barry, and continued his reflections.",
+    "“Good-morning, Mr. Cumberland,” said the cheery man in a cheery voice."
    ]
   },
   {
@@ -121,6 +138,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1790,
+   "passages": [
+    "He was strangely like his son, except that John Cumberland’s curly hair was gray and Barry’s curly hair was brown.",
+    "“This girl on the balcony seems to have made a tremendous impression upon you,” said John Cumberland, keenly watching his son across the library table.",
+    "An enthusiastic sportsman to whom the Arts were an awful mystery, he, withal, regarded the moody Barry more tenderly than Horatio looked upon Hamlet."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland"
    ]
   },
   {
@@ -134,6 +161,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1411,
+   "passages": [
+    "Working from the nearest base where he could garage the convalescent Rolls, he set out on foot; and in something less than half an hour had reached the barricaded road.",
+    "Dr. Barton had been nearer to the truth than he knew when he had declared, “You seem to have tried to climb a tree.”",
+    "“I think I told you that my name was Barry Cumberland?” he said in his most amiable manner."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dr. Barton",
+    "Jim Sakers",
+    "New York"
    ]
   },
   {
@@ -177,6 +216,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2235,
+   "passages": [
+    "Sherlock Holmes would have thought about it at once.",
+    "Back along the ill-kept road he walked to the barrier, where, heedless of possible loss, he had left the Rolls.",
+    "Barry stood up, waving, and Aunt Micky shaded her eyes with her hand, a mannerism indicating disapproval."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Jim Sakers",
+    "Mr. Brown",
+    "Mr. Cumberland",
+    "New York"
    ]
   },
   {
@@ -204,6 +257,21 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1952,
+   "passages": [
+    "Jim Sakers’s words returned to his mind while he fumbled for a key.",
+    "His eyes, which at Barry’s entrance had turned in the direction of the door, were light brown and, in their piercing regard, resembled the eyes of an animal.",
+    "“One moment, Mr. Cumberland,” he interrupted, and turned to Barry, fixing upon him a penetrating glance from his extraordinary eyes."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Hemingway",
+    "Jack Lorrimer",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Cumberland",
+    "New York"
    ]
   },
   {
@@ -224,6 +292,17 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 1833,
+   "passages": [
+    "One day, perhaps very soon, you will see the mummy of Seti himself in the Cairo Museum.",
+    "To his glory a living witness should be left behind to testify to the ancient grandeur of Egypt.",
+    "Barry in bewilderment looked from his father to Danbazzar and then stared down at the papyrus on the table."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "John Cumberland",
+    "Mr. Cumberland"
    ]
   },
   {
@@ -272,6 +351,45 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2376,
+   "passages": [
+    "The dinner turned out more successful, however, than Jim had predicted.",
+    "“Did you ever see anything like it, Barry?” his father said, speaking in a low voice.",
+    "The silent Arab replenished the guests’ glasses, except the Professor’s; for Blackwell, who was already lost in thought, waved him aside."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Countess Colonna",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Cumberland",
+    "New York",
+    "Princess Zalithea",
+    "Seti"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1775,
+   "passages": [
+    "“You expose fresh views of your ghastly ignorance at every turn,” Barry said.",
+    "He raised his hands and settled the helmet at an angle over Barry’s right ear, then took a step back to contemplate the result.",
+    "The ensuing week passed like a feverish dream, so magically does time dissolve on such occasions—and the night of their departure for Egypt came."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Dad",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Brown",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell"
    ]
   },
   {
@@ -285,6 +403,23 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1740,
+   "passages": [
+    "This agent, Hassan es-Sugra by name, had met him there four days earlier and was returning with him to Cairo.",
+    "His light gray felt hat with its very wide brim awakened in this Eastern scene memories of the West.",
+    "“I have sometimes wondered,” said John Cumberland, “why it has been overlooked so long.”"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dad",
+    "Dr. Rittenburg",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Pain",
+    "New York",
+    "Princess Zalithea",
+    "Seti"
    ]
   },
   {
@@ -305,6 +440,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 1937,
+   "passages": [
+    "The Colossi sat lonely in the midst of a great lake, when Barry came to Luxor.",
+    "Barry stared curiously at this survival of the Arabian philosophers, but checked his eager steps and walked on sedately beside the dignified Egyptian.",
+    "“I went straight from Oxford to the war, straight from the war to hospital, and straight from hospital to this blasted hole.”"
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Dad",
+    "John Cumberland",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell",
+    "Seti"
    ]
   },
   {
@@ -318,6 +469,20 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 1915,
+   "passages": [
+    "Further north, and visible from the tents, on the summit of a mountain stood an ancient watchtower, used in the days of the Pharaohs by the tomb guard.",
+    "“Stick your head out and tell Mahmoud we are ready for the chicken,” said John Cumberland.",
+    "Their preparations were complete when Hassan returned with the news that the road was clear; whereupon, they set out."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Hassan",
+    "John Cumberland",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell"
    ]
   },
   {
@@ -340,6 +505,81 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1921,
+   "passages": [
+    "On the morning that this screen was completed, Danbazzar, paint brush in hand, stood surveying his work with the pride of an artist.",
+    "“The Mudîr felt anxious about you,” he explained; “and learning that you had not yet started for the oasis, suggested that I should see you.”",
+    "And, coming out of a narrow ravine which opened some twenty yards above the site of the excavation, they almost literally ran into Mr. Tawwab!"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Hassan",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Cumberland",
+    "New York",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2416,
+   "passages": [
+    "One long last look Danbazzar took at the receding figure, and then the two climbed down to the path below where Professor Blackwell and Barry awaited them.",
+    "Barry, pipe in mouth, sauntered out into the wâdi , vaguely wondering why Danbazzar had not returned.",
+    "All the old confidence with which Barry had walked through this place of the dead now deserted him."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Hassan",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Tawwab",
+    "New York",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2173,
+   "passages": [
+    "“That’s odd!” said Barry; “because I had a notion I saw someone there about five minutes ago.”",
+    "The appearance of Danbazzar, however, broke it up, and, eagerly listened to by the party, he gave a detailed account of his visit to Luxor.",
+    "The lid had opened nearly wide enough to reveal the occupant, when Barry shook off the horror of the nightmare which had him in its clutch and sat suddenly upright."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dad",
+    "Hassan",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Tawwab",
+    "New York",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1552,
+   "passages": [
+    "There was a gap in the irregular wall nearly opposite to Barry’s tent through which a certain amount of light came, but right and left of it lay ebony darkness.",
+    "And where dim light shone upward upon his ascetic face stood Hassan es-Sugra, smiling with gentle melancholy.",
+    "Almost too excited for speech, Barry pointed, and Hassan, gravely inclining his head, took from beneath his robe a pocket torch."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Cumberland",
+    "Professor Blackwell"
    ]
   },
   {
@@ -367,6 +607,137 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2300,
+   "passages": [
+    "“Quite!” said Professor Blackwell, and poured out another cup of coffee, to which he added a finger of rum.",
+    "It came from somewhere between the camp and Kurna, and ordinarily it would not have aroused especial interest.",
+    "He exchanged a significant glance with Professor Blackwell, and the latter, by a prearranged plan, stood up glancing at his wrist watch."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Dr. Rittenburg",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Brown",
+    "Mr. Cumberland",
+    "Mr. Tawwab",
+    "Mudîr",
+    "Princess Zalithea",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2166,
+   "passages": [
+    "Danbazzar and John Cumberland followed, Professor Blackwell hard upon their heels; and Hassan es-Sugra, smiling in gentle triumph, brought up the rear.",
+    "“The point is,” said Barry, “that you are making a perfectly preposterous fuss about lifting it—as though it would matter very much if we dropped it!”",
+    "They returned to camp in the wâdi , taking turns in the portable bath supervised by the grinning Mahmoud."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dad",
+    "Dr. Rittenburg",
+    "Hassan",
+    "John Cumberland",
+    "Mahmoud",
+    "Mr. Cumberland",
+    "Princess Zalithea",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 1868,
+   "passages": [
+    "And so, beneath a glorious moon that painted the Valleys of the Kings and Queens with silvern mystery, Barry and his father began the first watch.",
+    "Finally, he heard the voices of John Cumberland and Danbazzar drawing nearer as they walked down the slope.",
+    "“Yes,” said Barry, “except that I heard a most extraordinary thing about an hour ago.”"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dad",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Luxor",
+    "Mahmoud",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 2071,
+   "passages": [
+    "“That contained in the flagon found here was undoubtedly a similar vintage,” Professor Blackwell said.",
+    "Through a mist that was not wholly due to the incense, Barry saw the figure of a woman lying in the sarcophagus!",
+    "He returned to the scene of the poor Professor’s seizure in a quarter of the time it had taken to come out."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mahmoud",
+    "Princess Zalithea",
+    "Professor Blackwell"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2179,
+   "passages": [
+    "But, if these two found their ideas chaotic, how infinitely more so were those of Barry.",
+    "“Let me help!” said John Cumberland eagerly.",
+    "“Arabic is the only language she speaks, except for a smattering of English; and we have told her that Zalithea talks Kabyle.”"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Egyptian",
+    "Hassan",
+    "John Cumberland",
+    "Luxor",
+    "Mahmoud",
+    "Mr. Brown",
+    "Professor Blackwell",
+    "Seti"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 2201,
+   "passages": [
+    "“I wish, now,” said John Cumberland regretfully, “that I had curbed my impatience and formally applied for a permit to excavate.”",
+    "Danbazzar set out to learn if the two guards posted in the valley were on the alert, and Barry and his father were left alone.",
+    "He found himself unable to believe Safîyeh’s report that she had enjoyed the meal so carefully prepared for her."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dad",
+    "Egyptian",
+    "Hassan",
+    "John Cumberland",
+    "Luxor",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell",
+    "Seti"
    ]
   },
   {
@@ -380,6 +751,24 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2568,
+   "passages": [
+    "“I’ve told him,” Danbazzar explained, “to warn Safîyeh that they must keep under cover and then to go up and tell the guards, in case they missed the signal.”",
+    "Danbazzar went in to announce him, and almost immediately Safîyeh appeared, holding the tent cloth aside and intimating that he should enter.",
+    "“You call it ankh ?” he asked eagerly; for he knew this to be the Ancient Egyptian term for the figure."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Egyptian",
+    "Hassan",
+    "John Cumberland",
+    "Mahmoud",
+    "Mr. Cumberland",
+    "Mr. Tawwab",
+    "Princess Zalithea",
+    "Professor Blackwell",
+    "Seti"
    ]
   },
   {
@@ -393,6 +782,23 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1538,
+   "passages": [
+    "The Zalithea he knew, the adorable, winning, childish, petulant, sometimes frightening girl, he was learning to worship.",
+    "Stooping, she touched a label, looked at Barry interrogatively and then indicated herself.",
+    "In a section devoted to the doings of New York Society, he came across photographs of two or three people he knew."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Luxor",
+    "New York",
+    "Professor Blackwell",
+    "Seti"
    ]
   },
   {
@@ -415,6 +821,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2130,
+   "passages": [
+    "“Splendid,” Barry returned hastily, hoping that the other had forgotten about the dates.",
+    "“Princess Zalithea is a member of a very old and distinguished family,” said Barry coldly.",
+    "“H’m,” murmured Mr. Tawwab, his sly eyes lighting up as he saw the slender, approaching figure; “you have seen him to-night?”"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Tawwab",
+    "Mudîr",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell",
+    "Seti"
    ]
   },
   {
@@ -428,6 +853,28 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2207,
+   "passages": [
+    "Where everyone else was hurrying and bustling, Hassan had walked calmly up and down the platform with Barry.",
+    "When Zalithea finally went ashore she was so heavily veiled that not a glimpse of her features could be obtained.",
+    "Apparently Zalithea thought that this was the name by which she was known nowadays."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Countess Colonna",
+    "Egyptian",
+    "Hassan",
+    "Jack Lorrimer",
+    "Jim Sakers",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Danbazzar",
+    "Mrs. Uffington",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell"
    ]
   },
   {
@@ -441,6 +888,24 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2153,
+   "passages": [
+    "And they knew that social embarrassment would almost inevitably follow if Zalithea were urged against her will.",
+    "His father, and Aunt Micky, who had been left behind to face the appalling task of explaining, arrived later—and were denied admittance to Zalithea’s apartments!",
+    "At a corner table, placed before a high oak settle, they presently found themselves in one of the Bohemian clubs of which Jim was a member."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Dad",
+    "Egyptian",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Brown",
+    "Mrs. Uffington",
+    "New York",
+    "Princess Zalithea"
    ]
   },
   {
@@ -454,6 +919,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2118,
+   "passages": [
+    "The Zalithea he pictured as he walked along, the Zalithea who went to theatres and parties, was this the sleeping princess they had delivered from an Egyptian tomb?",
+    "Once more he talked with Danbazzar and the others in the tent in the wâdi and walked beside Hassan es-Sugra through those silent halls of the Great Temple.",
+    "“Do you realize, Barry,” his father asked, “that it was probably the shutting of the front door that awakened you?”"
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "New York",
+    "Professor Blackwell"
    ]
   },
   {
@@ -474,6 +955,25 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2184,
+   "passages": [
+    "“This is going to reach Egypt,” said Danbazzar gloomily.",
+    "“Look up Dr. Rittenburg’s number,” he said.",
+    "“Come down to the library, my boy,” said his father, regaining his own self-control in presence of the distracted Barry."
+   ],
+   "mentions": [
+    "Aunt Micky",
+    "Barry Cumberland",
+    "Dr. Rittenburg",
+    "Egyptian",
+    "Jack Lorrimer",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Cumberland",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell"
    ]
   },
   {
@@ -496,6 +996,21 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2368,
+   "passages": [
+    "John Cumberland’s anxiety, divided from the first, began now to centre upon Barry.",
+    "Nor could he comprehend how she could possibly have reached Paris without the knowledge of the American authorities.",
+    "So, while Barry smoked furiously the story was told—a stranger story than any Jim had ever expected to have to tell."
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Jim Sakers",
+    "John Cumberland",
+    "Mr. Brown",
+    "New York",
+    "Princess Zalithea",
+    "Professor Blackwell"
    ]
   },
   {
@@ -509,6 +1024,23 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 2049,
+   "passages": [
+    "This he directed to “Miss Marguerite Devina” and gave to a page to be delivered to her in person.",
+    "The merciful numbness which alone had enabled Barry to behave himself rationally thus far left him.",
+    "“Do you mean,” she asked, “that you have come from America to—look for her?”"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Egyptian",
+    "Jim Sakers",
+    "John Cumberland",
+    "Miss Marguerite Devina",
+    "Mr. Brown",
+    "Mr. Cumberland",
+    "New York",
+    "Professor Blackwell"
    ]
   },
   {
@@ -522,6 +1054,25 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 1805,
+   "passages": [
+    "It all began, really many years ago, when I was a baby, and when Paul Ahmes was giving up everything to make my mother’s last days bearable.",
+    "Arabic I knew, because I had had an Arab nurse from childhood—an old member of Ahmes’s company—Safîyeh!",
+    "That night I was smuggled across—and you heard my voice as I stumbled in the little valley where Omar was waiting for me!"
+   ],
+   "mentions": [
+    "Barry Cumberland",
+    "Dr. Rittenburg",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Luxor",
+    "Mr. Brown",
+    "Mrs. Brown",
+    "New York",
+    "Professor Blackwell"
    ]
   },
   {
@@ -535,6 +1086,23 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 2227,
+   "passages": [
+    "Those who knew Zalithea will soon forget the resemblance when they hear Marguerite speak.",
+    "And a window directly facing the tree beneath which Barry stood was thrown open.",
+    "He walked out of the room, stately, unperturbed; the Great Ahmes, master of the situation."
+   ],
+   "mentions": [
+    "Ahmes",
+    "Barry Cumberland",
+    "Dr. Rittenburg",
+    "Egyptian",
+    "Hassan",
+    "Jim Sakers",
+    "John Cumberland",
+    "Miss Marguerite Devina",
+    "New York"
    ]
   }
  ]

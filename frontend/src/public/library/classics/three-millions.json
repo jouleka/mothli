@@ -1,9 +1,9 @@
 {
  "slug": "three-millions",
  "rank": 210,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76553,
- "title": "Three Millions! : $b Or, The Way of the World",
+ "title": "Three Millions!: Or, The Way of the World",
  "author": "Oliver Optic",
  "blurb": "\"Three millions! : or, The way of the world\" by Oliver Optic is a novel written in the late 19th century. It centers on Eugene Hungerford, a principled young New Englander suddenly enriched by his uncle’s immense fortune—on the condition that he marry and produce a son named John Hungerford—setting…",
  "genres": [
@@ -82,6 +82,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4586,
+   "passages": [
+    "The old man, who had learned industry and thrift in an English workhouse, left six thousand dollars.",
+    "He wrote again, insisting that Mrs. Hungerford and her two children should visit him in Baltimore without delay.",
+    "The housekeeper sent for John’s trio of business friends as soon as she discovered that the vital spark had fled."
    ]
   },
   {
@@ -105,6 +111,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3948,
+   "passages": [
+    "Above its mouth Bell River made two turns, which gave it the form of the letter S.",
+    "Eliot Buckstone was not sorry when he saw that face, beheld that graceful form, and heard that musical voice.",
+    "“I supposed you had oars,” answered Mr. Buckstone, stung by the implied, but not intended, reproach for his thoughtless measures."
+   ],
+   "mentions": [
+    "Eugene Hungerford"
    ]
   },
   {
@@ -155,6 +170,37 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3754,
+   "passages": [
+    "They reached Poppleton with all these doubts unsolved, and with these cloudy sensations still hanging about them.",
+    "Then everybody looked upon Eugene Hungerford as a money prince, and treated him with the utmost deference.",
+    "Eugene led the way into the sitting-room, and the guest was introduced to Mrs. Hungerford, who gave him a kind and motherly greeting."
+   ],
+   "mentions": [
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "James",
+    "Miss Kingman"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 4058,
+   "passages": [
+    "“Upon my soul, Hungerford, I am afraid of you,” said Dick, as they left the bank.",
+    "Eugene pointed to the old worn-out farm-house, on The Great Bell, and told him all he knew of Mary Kingman, which was more than the reader yet knows.",
+    "“Young and pretty,” said Dick, as the sail boat rounded to alongside the other boat."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Mary Kingman",
+    "Miss Kingman"
    ]
   },
   {
@@ -203,6 +249,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4239,
+   "passages": [
+    "“I shall evaporate very soon at this rate,” said Mr. Buckstone, who was turning himself round before the fire like a piece of meat on the spit.",
+    "What she felt now, she had felt before John Hungerford died, when Eugene was a humble law student in the office of Squire Perkins.",
+    "Twenty years before, Captain Kingman had been what was called a “smart man,” though even then, he was occasionally the worse for liquor."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Mary Kingman",
+    "Squire Perkins"
    ]
   },
   {
@@ -218,6 +278,41 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3815,
+   "passages": [
+    "They returned to the cottage, and the evening was devoted to the contemplated European tour, in which Eugene was to be accompanied by his mother and sister.",
+    "She had not rowed half way across the channel which divides The Great Bell from the main land, before she heard the voice of Mr. Buckstone.",
+    "The parties next went to the office of Squire Perkins to have the deeds drawn."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Mrs. Kingman",
+    "Squire Perkins"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3889,
+   "passages": [
+    "At last the disappointed lover looked up into the face of Dick, but the anguish of his heart was still visible in his countenance.",
+    "They went to the island; they saw Mrs. Kingman: her husband was still sleeping off the effects of his midnight debauch.",
+    "The hackman who had driven them there had followed Mr. Buckstone into the station-house to carry the baggage, and had heard him call for a ticket for Providence."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Mary Kingman",
+    "Miss Kingman",
+    "Mrs. Kingman",
+    "Squire Perkins"
    ]
   },
   {
@@ -231,6 +326,22 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3951,
+   "passages": [
+    "Just before Eugene’s departure, Ross Kingman returned from his fishing cruise, and a letter for him, which had lain in the post office, was opened.",
+    "“Ross, what are you going to do this fall and winter?” asked Eugene, as they walked down to the landing-place.",
+    "“Poor Mary!” groaned Eugene, as in the silence of his chamber he thought of the hard lot to which she had been reduced."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Ross Kingman"
    ]
   },
   {
@@ -244,6 +355,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3948,
+   "passages": [
+    "“It is horrible to think of,” said Eugene, with a shudder “Such a gentle, sensitive, angelic nature as Mary’s could endure everything rather than this.”",
+    "“I like your plan very well, Dick; but only because it is the best that can be done,” said he, seating himself in the luxurious arm-chair before his friend.",
+    "Ross wept like a child, and Eugene felt that his own grief was not to be compared with his."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Julia",
+    "Mr. Birch",
+    "Ross Kingman",
+    "Tom Lynch"
    ]
   },
   {
@@ -259,6 +387,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3720,
+   "passages": [
+    "When he was sent for by Eugene Hungerford, she made no objection to his going.",
+    "He left her, and Mary threw herself into a chair, and wept till she was startled by the footstep of Ross in the entry.",
+    "Ross Kingman, roused to the highest pitch of excitement and anger, was approaching the spot where Buckstone stood."
+   ],
+   "mentions": [
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Mrs. Kingman",
+    "Ross Kingman"
    ]
   },
   {
@@ -293,6 +433,66 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3764,
+   "passages": [
+    "He felt that he had been the minister of God’s justice, as well as of his own vengeance.",
+    "“Ah, Ross, is that you?” said the doctor, familiarly, as he recognized the caller.",
+    "In a couple of hours there was not a man, woman, or child at the Port who had not heard that a man had been murdered on The Great Bell."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Mr. Birch",
+    "Mrs. Kingman",
+    "Ross Kingman"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 3776,
+   "passages": [
+    "He asked the sheriff who had given the information of the murder of Buckstone.",
+    "Dick proposed that Dr. Bilks should be presented to the ladies, and they went to the sitting-room for this purpose.",
+    "“It’s a plain case,” said the official to Eugene, after they had shaken hands, and spoken of the event in general terms."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mr. Birch",
+    "Mr. Lester",
+    "Port",
+    "Ross Kingman"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 3706,
+   "passages": [
+    "“I see no reason why he should deny the fact, if it is a fact,” said Eugene.",
+    "“Before I can get rid of one trouble, another is cast upon me,” said Eugene, as he lighted his cigar.",
+    "“I confess that such a thought occurred to me, even before I sailed from Liverpool.”"
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Ross Kingman"
    ]
   },
   {
@@ -306,6 +506,23 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 3943,
+   "passages": [
+    "“Can I have been deceived in Dick Birch!” mused Eugene, as he walked the library.",
+    "Dick Birch, though his hand trembled, and his lip quivered, buttoned his coat, and took up his hat, which lay on the library table.",
+    "Eugene was still silent, and Dr. Bilks did not seem to approve all Dick’s statements and conclusions, for he occasionally turned and twisted in his chair."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Mr. Birch",
+    "Ross Kingman"
    ]
   },
   {
@@ -319,6 +536,22 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4057,
+   "passages": [
+    "Early on the following morning he went to Summerville, and had an interview with Mr. Darling, to whom he fully and unreservedly explained his own position.",
+    "Old men at the Port told of this man and that man who had been drowned many years before, whose bodies had never been found.",
+    "“You were at home, Dr. Bilks, when the prisoner came for you to attend his sister?” said Dick."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Mary Kingman",
+    "Mr. Birch",
+    "Port",
+    "Ross Kingman"
    ]
   },
   {
@@ -339,6 +572,24 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3790,
+   "passages": [
+    "He confirmed all that Dr. Bilks had said about the plan to procure the re-marriage of Mary, and explained Ross Kingman’s state of mind just before the murder.",
+    "Mr. Lowe, as he resumed his seat, and glanced at his notes to discover where he had left off, saw the paper Dr. Bilks had placed there.",
+    "Hungerford had ridden over to Summerville in his buggy, and while Dick went for the team, Eugene paid a brief visit to Ross in his cell."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Mr. Darling",
+    "Ross Kingman"
    ]
   },
   {
@@ -375,6 +626,21 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4162,
+   "passages": [
+    "“As you seem to be remarkably good natured about it, I suppose you found it,” replied Dick, rather coldly.",
+    "“How much did you get for this business?” asked Dick, finding that the man would be obstinate.",
+    "Still, I never told him anything about your affair with Mary until I was in a manner forced to do so, after Ross brought her home from New York."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eugene Hungerford",
+    "Julia",
+    "Mr. Birch",
+    "Port",
+    "Ross Kingman"
    ]
   },
   {
@@ -395,6 +661,25 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4060,
+   "passages": [
+    "“When did you use your boat last?” asked Mr. Birch, who had made a memorandum of the missing fifty-six and the sixty feet of whale line.",
+    "Mr. Birch left the fisherman, almost prepared to believe that he was himself the “stranger;” that he had been with Buckstone just before the murder.",
+    "“And left Buckstone to be murdered by Mary’s savage brother, or at least to remain on the island all night?” said Dick, with a sneer."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Mr. Lowe",
+    "Port",
+    "Ross Kingman",
+    "Sandy"
    ]
   },
   {
@@ -417,6 +702,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 3740,
+   "passages": [
+    "But the people of Poppleton usually slept after nine o’clock, and no one had yet been found except Hubbard, who was out at the time.",
+    "“I’ve got sunthin,” said Hubbard, the fisherman, who occupied the boat with Dick.",
+    "The coat, vest, and cravat were removed, and sent up to Mary, who identified them as Mr. Buckstone’s."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Dr. Hobhed",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Hubbard",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Poppleton",
+    "Ross Kingman",
+    "Sandy"
    ]
   },
   {
@@ -437,6 +741,78 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3824,
+   "passages": [
+    "While he was thus engaged, Dr. Bilks, who had left the town hall a moment later, entered the office.",
+    "Eugene Hungerford went home to Pine Hill, and told the eminent merchant from Baltimore what had happened to his friend.",
+    "Eugene heard all this with what patience he could command, and did not weep when the old gentleman, with many stately compliments, departed for Baltimore."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Dr. Hobhed",
+    "Dr. White",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Mr. Lester",
+    "Parkinson",
+    "Poppleton",
+    "Port",
+    "Ross Kingman",
+    "Sandy"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 4146,
+   "passages": [
+    "Dr. Bilks went to Pine Hill half a dozen times a day, and spent all his nights there.",
+    "Dr. Bilks directed that his patient should ride out, and he went with her every day.",
+    "After what he said in court, I hardly dare to look at him—indeed, I haven’t had the opportunity, for he never comes to Pine Hill now."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Mr. Birch",
+    "Poppleton",
+    "Ross Kingman"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3927,
+   "passages": [
+    "“He was under oath, and it was dragged out of him; but he didn’t say a word that betrayed a thought of yours, Julia.”",
+    "The document was examined, and Dick felt that one of his strong points was slipping away from him.",
+    "“I am astonished, Mr. Birch!” exclaimed Dr. Bilks; and he looked astonished."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eugene Hungerford",
+    "Hubbard",
+    "Julia",
+    "Mary Kingman",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Mr. Darling",
+    "Poppleton",
+    "Ross Kingman",
+    "Sandy"
    ]
   },
   {
@@ -450,6 +826,22 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 4025,
+   "passages": [
+    "He loved Julia, but he felt that he could conquer his own passion if the one who led her to the altar were worthy of her.",
+    "He had proceeded but a short distance before he met Hubbard, the fisherman, coming up from his boat.",
+    "She thought that he who was to be her all-in-all must be the gift of God, in some special manner, and she floated on the tide, a creature of fate and circumstances."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eugene Hungerford",
+    "Hubbard",
+    "Julia",
+    "Mr. Birch",
+    "Poppleton",
+    "Port"
    ]
   },
   {
@@ -463,6 +855,29 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 3720,
+   "passages": [
+    "Dr. Bilks still came often to Pine Hill; still sunned himself in the smiles of Julia.",
+    "Eugene heard of all these things, and he asked if there was a God in heaven.",
+    "Eugene thought that any Christian faith would save a man from sin, if it was earnestly believed and faithfully followed."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Irishman",
+    "John Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Mr. Birch",
+    "Mr. Lowe",
+    "Mrs. Kingman",
+    "Poppleton",
+    "Ross Kingman",
+    "Thomas Lynch"
    ]
   },
   {
@@ -485,6 +900,32 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3866,
+   "passages": [
+    "Dr. Lynch had decided what course to pursue, and the decision had to a great extent restored his self-possession.",
+    "Mary had gone to the jail with Dr. Lynch to see Ross, or, of course, this could not have been said.",
+    "Dick Birch began to be very much excited, when the doctor again called his attention to the fact that they were merely supposing a case."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. Bilks",
+    "Dr. White",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Miss Kingman",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Mr. Darling",
+    "Mr. Lowe",
+    "Poppleton",
+    "Ross Kingman",
+    "Sandy",
+    "Tom Lynch"
    ]
   },
   {
@@ -498,6 +939,29 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4095,
+   "passages": [
+    "The moment the door opened, Dr. Lynch looked as timid and abject as when his tormentor had left him.",
+    "In spite of his meagre appetite, he ate a hearty supper, and then returned to Poppleton with a neighbor, who had been waiting two hours for him.",
+    "When I went to Baltimore, after the death of Mr. Hungerford, I saw Mr. Loring, one of the trustees."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Eugene Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Hungerford",
+    "Miss Kingman",
+    "Mr. Birch",
+    "Mr. Darling",
+    "Mr. Dunbar",
+    "Mr. Lester",
+    "Mr. Lowe",
+    "Parkinson",
+    "Poppleton",
+    "Ross Kingman"
    ]
   },
   {
@@ -511,6 +975,33 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 3832,
+   "passages": [
+    "“Dr. Lynch, I am informed that you desire to correct your testimony as given yesterday,” began the attorney for the government.",
+    "Ross asked a great many questions about Dr. Lynch and the astounding event of the morning.",
+    "Eugene exhibited Mary’s papers, which he had brought with him for this purpose."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Julia",
+    "Mary Kingman",
+    "Miss Kingman",
+    "Mistress McGuire",
+    "Mr. Birch",
+    "Mr. Darling",
+    "Mr. Dorning",
+    "Mr. Loring",
+    "Mr. Lowe",
+    "Poppleton",
+    "Ross Kingman",
+    "Sandy",
+    "Tom Lynch"
    ]
   },
   {
@@ -538,6 +1029,25 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3792,
+   "passages": [
+    "“Of course this will be called the ‘Hungerford Library,’” said Dick Birch, when the plan was satisfactorily adjusted.",
+    "“I have it!” exclaimed Eugene, as soon as the effects of his enterprise began to be apparent.",
+    "Whether the skull and brain were ever returned to the body in the ground Eugene never inquired."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Dr. White",
+    "Eugene Hungerford",
+    "Father McCafferty",
+    "Julia",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Mr. Dunbar",
+    "Poppleton",
+    "Port",
+    "Ross Kingman"
    ]
   },
   {
@@ -551,6 +1061,23 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 3817,
+   "passages": [
+    "My penitence dates, not from the day Ross Kingman was tried, but from the day when you, lying at death’s door, opened your eyes and smiled upon me.",
+    "He rose from his chair, and walked across the room, apparently to hide his emotions from Julia.",
+    "Nothing was decided, and the doctor joined Eugene and Dick Birch in the library without a very clear apprehension of his own position."
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Julia",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Poppleton",
+    "Port",
+    "Ross Kingman"
    ]
   },
   {
@@ -571,6 +1098,69 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3567,
+   "passages": [
+    "At seven o’clock, when the guests began to arrive, Eugene and the bride stood at the head of the great drawing-room.",
+    "He was ready to speak now; and when the party returned to Pine Hill, he had begun to watch for his opportunity.",
+    "“Every moment of the time since I first came to Poppleton.”"
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eugene Hungerford",
+    "James",
+    "Julia",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Parkinson",
+    "Poppleton",
+    "Ross Kingman"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3579,
+   "passages": [
+    "He made a literal application of the Scriptural injunction not to let the left hand know what the right hand doeth.",
+    "He looked paler than usual, which the quick eye of Julia promptly detected.",
+    "Eugene and Dick were both out, but Parkinson said they would return in a short time."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Julia",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Parkinson",
+    "Poppleton",
+    "Port"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 3662,
+   "passages": [
+    "“You see these?” continued Dick, in great agitation, as he took the paper of globules from his pocket.",
+    "“What a terrible man he is!” said Julia, shuddering, as she walked out of the library with Dick.",
+    "“I am happy to hear anything you may have to say on your own account, or Mr. Hungerford’s,” answered the doctor, gasping for breath as he spoke."
+   ],
+   "mentions": [
+    "Captain Kingman",
+    "Dick Birch",
+    "Eugene Hungerford",
+    "Julia",
+    "Miss Hungerford",
+    "Mr. Birch",
+    "Parkinson",
+    "Port"
    ]
   },
   {
@@ -593,6 +1183,19 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3772,
+   "passages": [
+    "He had given up Julia, and he left people to infer that his absence was caused by the severing of his relations with her.",
+    "One morning, a month after Dr. Lynch had made his last visit to Pine Hill, as Dick was coming up from the river, he met Julia near the brook.",
+    "“Now, Dick, you will be a rich man in spite of yourself,” said Julia, when they met alone after the conversation; “and I shall have the happiness of making you so.”"
+   ],
+   "mentions": [
+    "Dick Birch",
+    "Eugene Hungerford",
+    "Julia",
+    "Poppleton",
+    "Port"
    ]
   },
   {
@@ -636,6 +1239,33 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 3700,
+   "passages": [
+    "The time for the disposal of John Hungerford’s three millions has been nearly reached.",
+    "As he became more successful, he bowed less low to the magnates of Poppleton, took less pains to conciliate men and women who could do nothing but sound his praise.",
+    "“What do you think of my brother-in-law now, Mr. Lester?” asked Hungerford, as the soup plates were removed."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "Hubbard",
+    "John Hungerford",
+    "John Porter",
+    "Julia",
+    "Miss Hungerford",
+    "Miss Thompson",
+    "Mr. Birch",
+    "Mr. Lester",
+    "Mrs. Birch",
+    "Parkinson",
+    "Poppleton",
+    "Ross Kingman",
+    "Thomas Lynch",
+    "Tom Lynch"
    ]
   },
   {
@@ -649,6 +1279,33 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 4413,
+   "passages": [
+    "“Mr. Lester, you will perceive that I have established the truth of my statement,” said he, when the party had in some measure recovered from their astonishment.",
+    "In one of these seasons he abandoned his wife, and she was left destitute, as Mary had been.",
+    "He had sent for me, and offered me a thousand dollars if I would publicly marry Miss Kingman."
+   ],
+   "mentions": [
+    "Baltimore",
+    "Dick Birch",
+    "Dr. Bilks",
+    "Eliot Buckstone",
+    "Eugene Hungerford",
+    "John Hungerford",
+    "Johnnie",
+    "Master Eugene Hungerford Birch",
+    "Miss Kingman",
+    "Miss Mary Hungerford",
+    "Miss Thompson",
+    "Mr. Birch",
+    "Mr. Dorning",
+    "Mr. Lester",
+    "Parkinson",
+    "Poppleton",
+    "Port",
+    "Ross Kingman",
+    "Squire Perkins"
    ]
   }
  ]

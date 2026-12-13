@@ -1,7 +1,7 @@
 {
  "slug": "the-brothers-karamazov",
  "rank": 36,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 28054,
  "title": "The Brothers Karamazov",
  "author": "Fyodor Dostoyevsky",
@@ -55,6 +55,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1343,
+   "passages": [
+    "What gave the marriage piquancy was that it was preceded by an elopement, and this greatly captivated Adelaïda Ivanovna’s fancy.",
+    "Finally, she left the house and ran away from Fyodor Pavlovitch with a destitute divinity student, leaving Mitya, a child of three years old, in her husband’s hands.",
+    "“One would think that you’d got a promotion, Fyodor Pavlovitch, you seem so pleased in spite of your sorrow,” scoffers said to him."
    ]
   },
   {
@@ -68,6 +74,16 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1306,
+   "passages": [
+    "While he was wearying every one with his tears and complaints, and turning his house into a sink of debauchery, a faithful servant of the family, Grigory, took the three‐year‐old Mitya into his care.",
+    "Pyotr Alexandrovitch carried the business through vigorously, and was appointed, with Fyodor Pavlovitch, joint guardian of the child, who had a small property, a house and land, left him by his mother.",
+    "He did not begin to receive any income from Fyodor Pavlovitch until he came of age, and until then got into debt."
+   ],
+   "mentions": [
+    "Adelaïda Ivanovna",
+    "Fyodor Pavlovitch"
    ]
   },
   {
@@ -90,6 +106,17 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2595,
+   "passages": [
+    "He took this second wife, Sofya Ivanovna, also a very young girl, from another province, where he had gone upon some small piece of business in company with a Jew.",
+    "They were looked after by the same Grigory and lived in his cottage, where they were found by the tyrannical old lady who had brought up their mother.",
+    "Yet even when I did know of this special circumstance I still felt Ivan Fyodorovitch to be an enigmatic figure, and thought his visit rather mysterious."
+   ],
+   "mentions": [
+    "Adelaïda Ivanovna",
+    "Fyodor Pavlovitch",
+    "Mitya"
    ]
   },
   {
@@ -117,6 +144,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 3516,
+   "passages": [
+    "The inconsolable widow went almost immediately after his death for a long visit to Italy with her whole family, which consisted only of women and girls.",
+    "Three or four years after his wife’s death he had gone to the south of Russia and finally turned up in Odessa, where he spent several years.",
+    "The old man knew that the elder Zossima, who was living in the monastery hermitage, had made a special impression upon his “gentle boy.”"
+   ],
+   "mentions": [
+    "Adelaïda Ivanovna",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Yefim Petrovitch"
    ]
   },
   {
@@ -130,6 +169,18 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 3634,
+   "passages": [
+    "In the same way, if he had decided that God and immortality did not exist, he would at once have become an atheist and a socialist.",
+    "The monk, overwhelmed with sorrow, went to the Œcumenical Patriarch at Constantinople and besought him to release him from his obedience.",
+    "“Who has made me a judge over them?” was all he said, smilingly, to Alyosha."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Zossima"
    ]
   },
   {
@@ -159,6 +210,18 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 1807,
+   "passages": [
+    "First an elegant open carriage, drawn by two valuable horses, drove up with Miüsov and a distant relative of his, a young man of twenty, called Pyotr Fomitch Kalganov.",
+    "Lifting his hat, he introduced himself with a honeyed lisp as Maximov, a landowner of Tula.",
+    "But, look here, Fyodor Pavlovitch, you said just now that we had given our word to behave properly."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Zossima"
    ]
   },
   {
@@ -207,6 +270,20 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 3578,
+   "passages": [
+    "There were already in the cell, awaiting the elder, two monks of the hermitage, one the Father Librarian, and the other Father Païssy, a very learned man, so they said, in delicate health, though not old.",
+    "‘Excuse me,’ said he, ‘I am an Ispravnik, and I do not allow puns to be made on my calling.",
+    "“Yes, you were dining then, and so I lost my faith!” said Fyodor Pavlovitch, mimicking him."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Pyotr Alexandrovitch",
+    "Pyotr Alexandrovitch Miüsov",
+    "Zossima"
    ]
   },
   {
@@ -220,6 +297,16 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 3243,
+   "passages": [
+    "But Father Zossima, on entering the portico, went first straight to the peasants who were crowded at the foot of the three steps that led up into the portico.",
+    "‘Knowest thou not,’ said the saint to her, ‘how bold these little ones are before the throne of God?",
+    "And Stepanida Ilyinishna told me it was a certain thing which had been many times tried."
+   ],
+   "mentions": [
+    "Madame Hohlakov",
+    "Zossima"
    ]
   },
   {
@@ -240,6 +327,15 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3038,
+   "passages": [
+    "“But her night fevers have entirely ceased ever since Thursday,” said the lady with nervous haste.",
+    "For men are made for happiness, and any one who is completely happy has a right to say to himself, ‘I am doing God’s will on earth.",
+    "She had noticed before that Alyosha was shy and tried not to look at her, and she found this extremely amusing."
+   ],
+   "mentions": [
+    "Alyosha"
    ]
   },
   {
@@ -260,6 +356,21 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3675,
+   "passages": [
+    "It was more than half‐past twelve, but Dmitri, on whose account they had all met there, had still not appeared.",
+    "“If everything became the Church, the Church would exclude all the criminal and disobedient, and would not cut off their heads,” Ivan went on.",
+    "But from the color in his cheeks Alyosha guessed that Rakitin was probably no less excited, and he knew what caused his excitement."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Librarian",
+    "Father Païssy",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Pyotr Alexandrovitch",
+    "Zossima"
    ]
   },
   {
@@ -273,6 +384,25 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3935,
+   "passages": [
+    "Dmitri Fyodorovitch, a young man of eight and twenty, of medium height and agreeable countenance, looked older than his years.",
+    "The elder raised his hand and would have made the sign of the cross over Ivan from where he stood.",
+    "And you, Dmitri Fyodorovitch, have abandoned your betrothed for that ‘creature,’ so you must yourself have thought that your betrothed couldn’t hold a candle to her."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Iosif",
+    "Father Païssy",
+    "Father Superior",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Kalganov",
+    "Mitya",
+    "Pyotr Alexandrovitch",
+    "Pyotr Alexandrovitch Miüsov",
+    "Zossima"
    ]
   },
   {
@@ -307,6 +437,20 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3470,
+   "passages": [
+    "He looked intently at Alyosha, as though considering something.",
+    "Looking at your father and your brother Mitya to‐day you thought of a crime.",
+    "But Grushenka favors neither of them, she’s still playing with them, and teasing them both, considering which she can get most out of."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Superior",
+    "Ivan Fyodorovitch",
+    "Mitya",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -327,6 +471,24 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3521,
+   "passages": [
+    "But Ivan and Kalganov went through the ceremony in the most simple‐hearted and complete manner, kissing his hand as peasants do.",
+    "You stung him by what you said about family harmony, Father Superior, he does not admit he is my relation.",
+    "But Ivan, who had by now taken his seat, without a word gave Maximov a violent punch in the breast and sent him flying."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Iosif",
+    "Father Païssy",
+    "Father Superior",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Kalganov",
+    "Pyotr Alexandrovitch",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -349,6 +511,57 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 2265,
+   "passages": [
+    "And in the lodge there were only three servants: old Grigory, and his old wife Marfa, and a young man called Smerdyakov.",
+    "It happened even (very rarely however) that Fyodor Pavlovitch went at night to the lodge to wake Grigory and fetch him for a moment.",
+    "The third day was fixed for christening the baby: mean‐time Grigory had reached a conclusion."
+   ],
+   "mentions": [
+    "Adelaïda Ivanovna",
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 1650,
+   "passages": [
+    "This Lizaveta was a dwarfish creature, “not five foot within a wee bit,” as many of the pious old women said pathetically about her, after her death.",
+    "Among the nettles and burdocks under the hurdle our revelers saw Lizaveta asleep.",
+    "Grigory rushed to Marfa and sent her to Lizaveta, while he ran to fetch an old midwife who lived close by."
+   ],
+   "mentions": [
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Marfa Ignatyevna"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 3334,
+   "passages": [
+    "Yet, although Alyosha recognized and did justice to all these fine and generous sentiments, a shiver began to run down his back as soon as he drew near her house.",
+    "There was a tradition that it had been put up some fifty years before by a retired colonel called von Schmidt, who owned the house at that time.",
+    "But the Goddess found no refuge, Found no kindly welcome there, And no temple bearing witness To the worship of the gods."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Superior",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Madame Hohlakov",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Rakitin"
    ]
   },
   {
@@ -369,6 +582,19 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 3386,
+   "passages": [
+    "“No, it’s not too far,” said Alyosha warmly (obviously the idea was not a new one).",
+    "Until I came here, Alyosha, till the last few days, indeed, perhaps even now, I haven’t been able to make head or tail of my money affairs with father.",
+    "But this time (I heard all about it quite by chance from Trifonov’s son and heir, a driveling youth and one of the most vicious in the world)—this time, I say, Trifonov brought nothing back from the fair."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Mitya"
    ]
   },
   {
@@ -382,6 +608,40 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3378,
+   "passages": [
+    "Ten days after his funeral, Katerina Ivanovna, with her aunt and sister, went to Moscow.",
+    "I’ve never said a word of this to Ivan, and Ivan of course has never dropped a hint of the sort to me.",
+    "“Katerina Ivanovna will understand it all,” Alyosha said solemnly."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Mitya",
+    "Rakitin"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 2154,
+   "passages": [
+    "When Alyosha came in, dinner was over, but coffee and preserves had been served.",
+    "Grigory taught him to read and write, and when he was twelve years old, began teaching him the Scriptures.",
+    "On the other hand, he came back to us from Moscow well dressed, in a clean coat and clean linen."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Superior",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Marfa Ignatyevna",
+    "Smerdyakov"
    ]
   },
   {
@@ -395,6 +655,61 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 2176,
+   "passages": [
+    "“What are you grinning at?” asked Fyodor Pavlovitch, catching the smile instantly, and knowing that it referred to Grigory.",
+    "“Yes.—But you’re rather drunk yourself,” thought Ivan, looking steadily at his father.",
+    "“Consider yourself, Grigory Vassilyevitch,” Smerdyakov went on, staid and unruffled, conscious of his triumph, but, as it were, generous to the vanquished foe."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 2880,
+   "passages": [
+    "But, strange to say, Fyodor Pavlovitch, who had been so gay, suddenly began frowning.",
+    "“It must be the devil,” said Ivan, smiling.",
+    "Once Belyavsky—he was a handsome fellow, and rich—used to like to come here and hang about her—suddenly gave me a slap in the face in her presence."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Superior",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Jesuit",
+    "Marfa Ignatyevna",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [],
+   "words": 2061,
+   "passages": [
+    "He had, of course, found the other entrance locked, and the key actually was in Fyodor Pavlovitch’s pocket.",
+    "Smerdyakov removed the fragments of the broken vase, while Grigory stood by the table looking gloomily at the floor.",
+    "“That image of the Mother of God of which I was telling you just now,” he said."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Mitya",
+    "Smerdyakov"
    ]
   },
   {
@@ -417,6 +732,20 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 4448,
+   "passages": [
+    "Strange to say, that morning he had set out for Katerina Ivanovna’s in the greatest embarrassment; now he felt nothing of the kind.",
+    "“I must tell you,” Alyosha began, his voice trembling too, “what happened just now between him and my father.”",
+    "“Do you think I meant to make you blush?” said Katerina Ivanovna, somewhat surprised."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Madame Hohlakov",
+    "Mitya"
    ]
   },
   {
@@ -430,6 +759,23 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 3133,
+   "passages": [
+    "And as God’s above, I suddenly thought, why go on in misery any longer, what is there to wait for?",
+    "He only now realized it, though Alyosha had just told him of the insult, and Katerina Ivanovna’s cry: “Your brother is a scoundrel!”",
+    "Alyosha returned to the other room, where Father Zossima had received his guests in the morning."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Father Païssy",
+    "Grushenka",
+    "Katerina Ivanovna",
+    "Lise",
+    "Madame Hohlakov",
+    "Mitya",
+    "Zossima"
    ]
   },
   {
@@ -466,6 +812,21 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 4129,
+   "passages": [
+    "“Love one another, Fathers,” said Father Zossima, as far as Alyosha could remember afterwards.",
+    "The four pounds of bread, together with the sacrament bread, regularly sent him on Sundays after the late mass by the Father Superior, made up his weekly rations.",
+    "But the promise that he should hear his last word on earth, that it should be the last gift to him, Alyosha, sent a thrill of rapture through his soul."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Iosif",
+    "Father Païssy",
+    "Father Superior",
+    "Madame Hohlakov",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -479,6 +840,22 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 1957,
+   "passages": [
+    "The old man was aware of this, and turned a hostile glance on Alyosha as he came in.",
+    "But if Ivan said it, I should be angry with him.",
+    "And as soon as Alyosha had gone out of the door, he went to the cupboard again and poured out another half-glass."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Smerdyakov"
    ]
   },
   {
@@ -492,6 +869,60 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 1826,
+   "passages": [
+    "But Smurov, the left-handed boy, needed no telling, and at once revenged himself; he threw a stone, but it missed the boy and hit the ground.",
+    "The boy the other side of the ditch was hit in the chest; he screamed, began to cry and ran away uphill towards Mihailovsky Street.",
+    "“They told me that you know me, and that you threw a stone at me on purpose,” said Alyosha."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Grushenka",
+    "Madame Hohlakov"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 2324,
+   "passages": [
+    "Alyosha soon reached Madame Hohlakov’s house, a handsome stone house of two stories, one of the finest in our town.",
+    "But as soon as Lise saw Alyosha’s finger through the crack, she flung the door wide open.",
+    "As soon as I read it, I thought that all that would come to pass, for as soon as Father Zossima dies, I am to leave the monastery."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Lise",
+    "Madame Hohlakov",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 4513,
+   "passages": [
+    "At the moment Alyosha and Madame Hohlakov entered, Ivan Fyodorovitch stood up to take leave.",
+    "“Unluckily I am obliged to return to Moscow—perhaps to-morrow—and to leave you for a long time—And, unluckily, it’s unavoidable,” Ivan said suddenly.",
+    "He went out of the room without saying good-by even to his hostess, Madame Hohlakov."
+   ],
+   "mentions": [
+    "Agafya Ivanovna",
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Lise",
+    "Madame Hohlakov"
    ]
   },
   {
@@ -533,6 +964,20 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 3321,
+   "passages": [
+    "Katerina Ivanovna’s commission took him to Lake Street, and his brother Dmitri lived close by, in a turning out of Lake Street.",
+    "She was a very sad sight, a young girl of about twenty, but hunchback and crippled “with withered legs,” as Alyosha was told afterwards.",
+    "“There, you see, you hear?” he turned with a sort of fury to Alyosha, pointing to the poor imbecile."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Grushenka",
+    "Katerina Ivanovna",
+    "Zossima"
    ]
   },
   {
@@ -546,6 +991,44 @@
      "from": 31,
      "from_label": "Chapter 31"
     }
+   ],
+   "words": 4390,
+   "passages": [
+    "“I would advise you,” Alyosha went on warmly, “not to send him to school at all for a time till he is calmer ... and his anger is passed.”",
+    "‘Yes, Ilusha,’ I said, ‘there are no people on earth stronger than the rich.",
+    "Doctor Herzenstube came to me in the kindness of his heart and was examining them both for a whole hour."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Doctor Herzenstube",
+    "Fyodor Pavlovitch",
+    "Ilusha",
+    "Katerina Ivanovna",
+    "Varvara"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 4434,
+   "passages": [
+    "Lise,” she cried, going to her door, “here I’ve brought you Alexey Fyodorovitch, whom you insulted so.",
+    "“No, Lise, it’s not contempt,” Alyosha answered, as though he had prepared himself for the question.",
+    "It’s ‘the primitive force of the Karamazovs,’ as Father Païssy said the other day, a crude, unbridled, earthly force."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Father Païssy",
+    "Ilusha",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Lise",
+    "Madame Hohlakov",
+    "Zossima"
    ]
   },
   {
@@ -559,6 +1042,41 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2546,
+   "passages": [
+    "Alyosha’s whole soul turned to the monastery, to his dying saint, but the necessity of seeing Dmitri outweighed everything.",
+    "He found Smerdyakov dressed up and wearing polished boots, his hair pomaded, and perhaps curled.",
+    "“Will my brother Dmitri soon be back?” asked Alyosha with as much composure as he could."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Lise",
+    "Marfa Ignatyevna",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 3838,
+   "passages": [
+    "Alyosha knew that Ivan did not usually visit this tavern and disliked taverns in general.",
+    "“No, but I saw Smerdyakov,” and Alyosha rapidly, though minutely, described his meeting with Smerdyakov.",
+    "“And why did you begin ‘as stupidly as you could’?” asked Alyosha, looking dreamily at him."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Madame Hohlakov",
+    "Smerdyakov"
    ]
   },
   {
@@ -572,6 +1090,17 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 4929,
+   "passages": [
+    "Quite the contrary, they thought they had every right, for Richard had been given to them as a chattel, and they did not even see the necessity of feeding him.",
+    "He wrote to the court himself that he was a monster, but that in the end God had vouchsafed him light and shown grace.",
+    "Brother,” said Alyosha suddenly, with flashing eyes, “you said just now, is there a being in the whole world who would have the right to forgive and could forgive?"
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ivan Fyodorovitch",
+    "Zossima"
    ]
   },
   {
@@ -601,6 +1130,18 @@
      "from": 36,
      "from_label": "Chapter 36"
     }
+   ],
+   "words": 9280,
+   "passages": [
+    "It was called Le bon jugement de la très sainte et gracieuse Vierge Marie , and she appears herself on the stage and pronounces her bon jugement .",
+    "“And what’s the meaning of ‘no lack of admonitions and warnings’?” asked Alyosha.",
+    "They will be convinced that we are right, for they will remember the horrors of slavery and confusion to which Thy freedom brought them."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Païssy",
+    "Ivan Fyodorovitch",
+    "Mitya"
    ]
   },
   {
@@ -614,6 +1155,47 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 4334,
+   "passages": [
+    "There was nothing strange in his being depressed; what was strange was that Ivan could not have said what was the cause of it.",
+    "Ivan knew that he ought to get up and show anger, and Smerdyakov stood before him and seemed to be waiting as though to see whether he would be angry or not.",
+    "“Precisely so,” said Smerdyakov, softly and reasonably, watching Ivan intently, however."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 3412,
+   "passages": [
+    "“What’s the matter with him?” he promptly asked Smerdyakov, who had followed Ivan.",
+    "“It’s a true saying then, that ‘it’s always worth while speaking to a clever man,’ ” answered Smerdyakov firmly, looking significantly at Ivan.",
+    "Ivan got out of the carriage, and the drivers stood round him bargaining over the journey of twelve versts to Tchermashnya."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Doctor Herzenstube",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Smerdyakov"
    ]
   },
   {
@@ -669,6 +1251,52 @@
      "from": 39,
      "from_label": "Chapter 39"
     }
+   ],
+   "words": 6375,
+   "passages": [
+    "When with an anxious and aching heart Alyosha went into his elder’s cell, he stood still almost astonished.",
+    "“That’s all silly twaddle, and there is no God,” he said, horrifying my mother, the servants, and me too.",
+    "He laid it on the reading desk, opened it, and began reading, and suddenly for the first time I understood something read in the church of God."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Father Iosif",
+    "Father Païssy",
+    "Thou",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 9144,
+   "passages": [
+    "And all at once I knew what it was: it was because I had beaten Afanasy the evening before!",
+    "And I described all that had passed between Afanasy and me, and how I had bowed down to the ground at his feet.",
+    "When I went out, the children called to me, ‘Good-by, father, make haste back to read The Children’s Magazine with us."
+   ],
+   "mentions": [
+    "Markel",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [],
+   "words": 6242,
+   "passages": [
+    "And how surprised men would be if I were to say that from these meek monks, who yearn for solitary prayer, the salvation of Russia will come perhaps once more!",
+    "And behold, from the other end of the earth perhaps, your prayer for their rest will rise up to God though you knew them not nor they you.",
+    "Believe to the end, even if all men went astray and you were left the only one faithful; bring your offering even then and praise God in your loneliness."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alexey Fyodorovitch Karamazov",
+    "Father Anfim",
+    "Zossima"
    ]
   },
   {
@@ -689,6 +1317,45 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 5190,
+   "passages": [
+    "When he came across any of the monks who displayed this excitement, Father Païssy began to reprove them.",
+    "Father Iosif walked away, grieving the more since he had put forward his own opinion with little confidence as though scarcely believing in it himself.",
+    "They did not, however, enter the cell, but stood at the bottom of the steps, waiting to see what Father Ferapont would say or do."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Ferapont",
+    "Father Iosif",
+    "Father Païssy",
+    "Job",
+    "Madame Hohlakov",
+    "Obdorsk",
+    "Rakitin",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 2424,
+   "passages": [
+    "Why, every one in the monastery cherished the same thought and the same hope, even those whose intellects Alyosha revered, Father Païssy himself, for instance.",
+    "Why did Providence hide its face “at the most critical moment” (so Alyosha thought it), as though voluntarily submitting to the blind, dumb, pitiless laws of nature?",
+    "“Yes,” answered Alyosha listlessly, and suddenly the image of his brother Dmitri rose before his mind."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Ferapont",
+    "Father Païssy",
+    "Grushenka",
+    "Ilusha",
+    "Ivan Fyodorovitch",
+    "Madame Hohlakov",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -709,6 +1376,23 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 7821,
+   "passages": [
+    "But this sharp eye soon proved to be unnecessary, and in the end the widow Morozov seldom met Grushenka and did not worry her by looking after her in any way.",
+    "And God answered: ‘You take that onion then, hold it out to her in the lake, and let her take hold and be pulled out.",
+    "Old Kuzma is the only man I have anything to do with here; I was bound and sold to him; Satan brought us together, but there has been no one else."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Katerina Ivanovna",
+    "Mitya",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -722,6 +1406,19 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 2066,
+   "passages": [
+    "It was very late, according to the monastery ideas, when Alyosha returned to the hermitage; the door-keeper let him in by a special entrance.",
+    "She knew that His heart was open even to the simple, artless merrymaking of some obscure and unlearned people, who had warmly bidden Him to their poor wedding.",
+    "But Alyosha did not listen to the reading."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Father Païssy",
+    "Mitya",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -742,6 +1439,24 @@
      "from": 38,
      "from_label": "Chapter 38"
     }
+   ],
+   "words": 4774,
+   "passages": [
+    "Mitya had reached this conclusion from his knowledge of Grushenka and her character.",
+    "So Mitya decided, grinding his teeth, and he might well fancy at times that his brain would give way.",
+    "And Mitya suddenly went off into his short, wooden laugh, startling Samsonov."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Kuzma Kuzmitch",
+    "Mitya",
+    "Samsonov"
    ]
   },
   {
@@ -764,6 +1479,19 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 2972,
+   "passages": [
+    "Having thus collected nine roubles Mitya sent for posting-horses to take him to the Volovya station.",
+    "“What terrible tragedies real life contrives for people,” said Mitya, in complete despair.",
+    "“I don’t know any of your Fyodor Pavlovitches,” said the peasant, speaking thickly."
+   ],
+   "mentions": [
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ilyinskoe",
+    "Mitya",
+    "Samsonov"
    ]
   },
   {
@@ -784,6 +1512,58 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 4733,
+   "passages": [
+    "But, as soon as Grushenka had gone, Mitya began to suspect her of all the low cunning of faithlessness, and he felt no sting of conscience at it.",
+    "He flew home, washed, combed his hair, brushed his clothes, dressed, and went to Madame Hohlakov’s.",
+    "“Oh, the devil!” roared Mitya, and with all his might brought his fist down on the table."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Kuzma Kuzmitch",
+    "Madame Hohlakov",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Rakitin",
+    "Samsonov",
+    "Smerdyakov",
+    "Varvara",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 2391,
+   "passages": [
+    "The word “Chinese” flashed into Mitya’s mind, “and behind the screen, is Grushenka,” thought Mitya.",
+    "But Grigory waked up in the night, quite suddenly, and, after a moment’s reflection, though he immediately felt a sharp pain in his back, he sat up in bed.",
+    "“Good heavens! what am I doing it for?” thought Mitya, suddenly pulling himself together."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Lizaveta",
+    "Madame Hohlakov",
+    "Marfa Ignatyevna",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Samsonov",
+    "Smerdyakov"
    ]
   },
   {
@@ -811,6 +1591,26 @@
      "from": 50,
      "from_label": "Chapter 50"
     }
+   ],
+   "words": 6290,
+   "passages": [
+    "Mitya stood for a moment, then mechanically sank on to a chair next to Fenya.",
+    "Unfastening the pistol-case, Mitya actually opened the powder horn, and carefully sprinkled and rammed in the charge.",
+    "“Dmitri Fyodorovitch, won’t you come now?” called Andrey from the door of the shop."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Dmitri Karamazov",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Madame Hohlakov",
+    "Mitya",
+    "Rakitin",
+    "Varvara"
    ]
   },
   {
@@ -831,6 +1631,24 @@
      "from": 51,
      "from_label": "Chapter 51"
     }
+   ],
+   "words": 3120,
+   "passages": [
+    "There was one moment when he felt an impulse to stop Andrey, to jump out of the cart, to pull out his loaded pistol, and to make an end of everything without waiting for the dawn.",
+    "“They’re not asleep,” said Andrey again, pointing with his whip to the Plastunovs’ inn, which was at the entrance to the village.",
+    "Trifon Borissovitch looked apprehensively at Mitya, but at once obediently did his bidding."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Andrey",
+    "Dmitri Fyodorovitch",
+    "Fenya",
+    "Grushenka",
+    "Kalganov",
+    "Maximov",
+    "Mitya",
+    "Thou"
    ]
   },
   {
@@ -879,6 +1697,20 @@
      "from": 52,
      "from_label": "Chapter 52"
     }
+   ],
+   "words": 6410,
+   "passages": [
+    "The Pole gazed fixedly at him, at the bundle of notes in his hand; looked at Grushenka, and was in evident perplexity.",
+    "“Is it possible?” said Mitya, turning quickly to Maximov with an expression of the utmost astonishment.",
+    "‘I didn’t know that,’ says Podvysotsky. ‘ Panie Podvysotsky,’ said the banker, ‘you pledged your honor and we pledged ours."
+   ],
+   "mentions": [
+    "Andrey",
+    "Dmitri Fyodorovitch",
+    "Grushenka",
+    "Kalganov",
+    "Maximov",
+    "Mitya"
    ]
   },
   {
@@ -892,6 +1724,78 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 5543,
+   "passages": [
+    "And Mitya began telling her all about it, disconnectedly, incoherently, feverishly.",
+    "Just as he turned from the balcony into the passage, he came upon the landlord, Trifon Borissovitch.",
+    "No, I really shall one day, Alyosha said something to me to-day that I shall remember all my life...."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Andrey",
+    "Dmitri Fyodorovitch",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Fyodor Pavlovitch Karamazov",
+    "Grushenka",
+    "Kalganov",
+    "Katya",
+    "Maximov",
+    "Mitya",
+    "Pole",
+    "Timofey",
+    "Trifon Borissovitch"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 2811,
+   "passages": [
+    "Pyotr Ilyitch Perhotin, whom we left knocking at the strong locked gates of the widow Morozov’s house, ended, of course, by making himself heard.",
+    "“The official” was asked to walk into the drawing-room, the very room in which Mitya had been received shortly before.",
+    "Pyotr Ilyitch got up, and announced that he was going straight to the police captain, to tell him all about it, and leave him to do what he thought fit."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Madame Hohlakov",
+    "Mihail Makarovitch",
+    "Mitya",
+    "Mokroe",
+    "Pyotr Ilyitch",
+    "Varvara",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 2705,
+   "passages": [
+    "Pyotr Ilyitch knew for certain that he would meet some of Mihail Makarovitch’s visitors there that evening, but he didn’t know which.",
+    "Pyotr Ilyitch was simply dumbfounded when he went into the police captain’s.",
+    "And when they returned to Grigory, the old man told them to go straight to the police captain."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Lizaveta",
+    "Marfa Ignatyevna",
+    "Marya Kondratyevna",
+    "Mihail Makarovitch",
+    "Mitya",
+    "Mokroe",
+    "Pyotr Ilyitch",
+    "Smerdyakov",
+    "Trifon Borissovitch"
    ]
   },
   {
@@ -905,6 +1809,25 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 3576,
+   "passages": [
+    "And so Mitya sat looking wildly at the people round him, not understanding what was said to him.",
+    "“Be calm, Dmitri Fyodorovitch,” said the investigating lawyer evidently trying to allay Mitya’s excitement by his own composure.",
+    "“By all means, Mihail Makarovitch,” answered the investigating lawyer."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Kalganov",
+    "Maximov",
+    "Mihail Makarovitch",
+    "Mitya",
+    "Thou",
+    "Zossima"
    ]
   },
   {
@@ -925,6 +1848,27 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 3017,
+   "passages": [
+    "“Gentlemen, only let me tell my own story and don’t interrupt me with trivial questions and I’ll tell you everything in a moment,” said Mitya excitedly.",
+    "“That’s how we have treated you from the beginning,” said Nikolay Parfenovitch, still laughing.",
+    "“You are wrong to make such comparisons ...” began Nikolay Parfenovitch, with extraordinary softness."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Madame Hohlakov",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Mokroe",
+    "Nikolay Parfenovitch",
+    "Pyotr Ilyitch",
+    "Samsonov",
+    "Smerdyakov"
    ]
   },
   {
@@ -952,6 +1896,103 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 4410,
+   "passages": [
+    "“Why, who could have opened it if you did not open it yourselves?” cried Mitya, greatly astonished.",
+    "From the very beginning, almost from the moment when I ran out to you from behind the curtain, I’ve had the thought of Smerdyakov in my mind.",
+    "The prosecutor’s brows contracted at the question being asked so plainly, but he did not interrupt Nikolay Parfenovitch."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Madame Hohlakov",
+    "Mitya",
+    "Nikolay Parfenovitch",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 3170,
+   "passages": [
+    "“To be ready if force is required,” thought Mitya, “and perhaps for some other reason, too.”",
+    "The report of the search was drawn up, and at last Nikolay Parfenovitch went out, and the clothes were carried out after him.",
+    "For some seconds Mitya stood as though thunderstruck."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Dmitri Karamazov",
+    "Grigory",
+    "Ippolit Kirillovitch",
+    "Kalganov",
+    "Mitya",
+    "Nikolay Parfenovitch",
+    "Smerdyakov",
+    "Trifon Borissovitch"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 4770,
+   "passages": [
+    "You see, a month ago, I was sent for by Katerina Ivanovna, formerly my betrothed.",
+    "“I should have called it sensible and moral on your part not to have squandered it all,” chuckled Nikolay Parfenovitch, “for after all what does it amount to?”",
+    "“When I was going from Fenya’s to Perhotin’s, on the way I tore it off my neck and took out the money.”"
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fenya",
+    "Grushenka",
+    "Kalganov",
+    "Katerina Ivanovna",
+    "Katya",
+    "Madame Hohlakov",
+    "Mihail Makarovitch",
+    "Mitya",
+    "Mokroe",
+    "Nikolay Parfenovitch",
+    "Samsonov"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 3929,
+   "passages": [
+    "“I don’t believe I gave them five hundred,” was Mitya’s gloomy comment on this.",
+    "This would explain the circumstance, so baffling for the prosecution, that only eight hundred roubles were to be found in Mitya’s hands.",
+    "Further examination elicited that Grushenka knew, too, where that money had come from, and that Dmitri Fyodorovitch had got it from Katerina Ivanovna."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Andrey",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Kalganov",
+    "Katerina Ivanovna",
+    "Madame Hohlakov",
+    "Maximov",
+    "Mihail Makarovitch",
+    "Mitya",
+    "Mokroe",
+    "Nikolay Parfenovitch",
+    "Pan Vrublevsky",
+    "Pole",
+    "Samsonov",
+    "Trifon Borissovitch"
    ]
   },
   {
@@ -965,6 +2006,22 @@
      "from": 53,
      "from_label": "Chapter 53"
     }
+   ],
+   "words": 1526,
+   "passages": [
+    "“Gentlemen, you are good, you are humane, may I see her to say ‘good-by’ for the last time?” asked Mitya.",
+    "Grushenka was brought in, but the farewell was brief, and of few words, and did not at all satisfy Nikolay Parfenovitch.",
+    "But Trifon Borissovitch stood proudly, with both hands behind his back, and staring straight at Mitya with a stern and angry face, he made no reply."
+   ],
+   "mentions": [
+    "Andrey",
+    "Dmitri Fyodorovitch",
+    "Dmitri Karamazov",
+    "Grushenka",
+    "Kalganov",
+    "Mitya",
+    "Nikolay Parfenovitch",
+    "Trifon Borissovitch"
    ]
   },
   {
@@ -985,6 +2042,17 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 2260,
+   "passages": [
+    "Not far from the market-place, close to Plotnikov’s shop, there stood a small house, very clean both without and within.",
+    "There Kolya began by carefully investigating every detail connected with the railways, knowing that he could impress his schoolfellows when he got home with his newly acquired knowledge.",
+    "After the incident on the railway a certain change came over Kolya’s attitude to his mother."
+   ],
+   "mentions": [
+    "Captain Snegiryov",
+    "Ilusha",
+    "Ivan Fyodorovitch"
    ]
   },
   {
@@ -1019,6 +2087,17 @@
      "from": 64,
      "from_label": "Chapter 64"
     }
+   ],
+   "words": 2271,
+   "passages": [
+    "The astounded doctor’s wife decided to move Katerina while there was still time to an establishment in the town kept by a midwife for such emergencies.",
+    "This time the “kids’” discussion rather interested Krassotkin, and he stood still in the passage to listen.",
+    "And Kolya began giving orders to the dog, who performed all his tricks."
+   ],
+   "mentions": [
+    "Agafya Ivanovna",
+    "Kolya",
+    "Madame Krassotkin"
    ]
   },
   {
@@ -1032,6 +2111,42 @@
      "from": 65,
      "from_label": "Chapter 65"
     }
+   ],
+   "words": 2916,
+   "passages": [
+    "“I’ve been waiting for you for the last hour, Krassotkin,” said Smurov stolidly, and the boys strode towards the market-place.",
+    "“It’s not your business, brother, if I am at my saucy pranks again,” said Kolya, standing still and scanning him.",
+    "“What Sabaneyev did you mean?” he asked Kolya, foreseeing what his answer would be."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Captain Snegiryov",
+    "Ilusha",
+    "Kolya",
+    "Krassotkin",
+    "Perezvon",
+    "Rakitin",
+    "Smurov"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [],
+   "words": 3266,
+   "passages": [
+    "But secretly he had a great longing to make his acquaintance; there was something sympathetic and attractive in all he was told about Alyosha.",
+    "Secretly I only meant to send him to Coventry for a few days and then, if I saw signs of repentance, to hold out my hand to him again.",
+    "Would you believe it, since he’s been ill, I’ve three times heard him repeat with tears, ‘It’s because I killed Zhutchka, father, that I am ill now."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ilusha",
+    "Kolya",
+    "Krassotkin",
+    "Perezvon",
+    "Smerdyakov",
+    "Smurov"
    ]
   },
   {
@@ -1052,6 +2167,26 @@
      "from": 67,
      "from_label": "Chapter 67"
     }
+   ],
+   "words": 6669,
+   "passages": [
+    "Clever little Smurov, who was the first to make it up with Ilusha, thought it was so.",
+    "Only Smurov has known for the last fortnight, but I assured him this dog was called Perezvon and he did not guess.",
+    "“The most stupid, trivial affair, they made a mountain of a molehill as they always do,” Kolya began carelessly."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Doctor Herzenstube",
+    "Ilusha",
+    "Katerina Ivanovna",
+    "Kolya",
+    "Krassotkin",
+    "Madame Hohlakov",
+    "Nina",
+    "Perezvon",
+    "Smurov",
+    "Varvara"
    ]
   },
   {
@@ -1079,6 +2214,39 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 2643,
+   "passages": [
+    "“I haven’t the slightest desire to show off my knowledge to him,” Kolya thought indignantly.",
+    "“No, you have a charming nature, though it’s been distorted, and I quite understand why you have had such an influence on this generous, morbidly sensitive boy,” Alyosha answered warmly.",
+    "“Do you know, Karamazov, our talk has been like a declaration of love,” said Kolya, in a bashful and melting voice."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ilusha",
+    "Kolya",
+    "Nina",
+    "Rakitin",
+    "Smurov"
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [],
+   "words": 1394,
+   "passages": [
+    "“Your Excellency, your Excellency ... is it possible?” he began, but could not go on and clasped his hands in despair.",
+    "“It’s Perezvon’s master, don’t worry about me,” Kolya said incisively again.",
+    "The captain suddenly began to shake with dumb sobs, and Kolya’s lips and chin twitched."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ilusha",
+    "Kolya",
+    "Krassotkin",
+    "Nina",
+    "Perezvon"
    ]
   },
   {
@@ -1092,6 +2260,57 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3948,
+   "passages": [
+    "But to Alyosha her face was even more attractive than before, and he liked to meet her eyes when he went in to her.",
+    "Pan Mussyalovitch had indeed sent an extremely long and characteristically eloquent letter in which he begged her to lend him three roubles.",
+    "“And as for Mitya’s being mad, he certainly seems like it now,” Grushenka began with a peculiarly anxious and mysterious air."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fenya",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Kalganov",
+    "Katerina Ivanovna",
+    "Maximov",
+    "Mitya",
+    "Mokroe",
+    "Pan Vrublevsky",
+    "Pole",
+    "Rakitin"
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [],
+   "words": 4385,
+   "passages": [
+    "My dear, dear Alexey Fyodorovitch, if you only knew how worried I am about her!",
+    "You see, my dear boy”—Madame Hohlakov suddenly looked arch and a charming, though enigmatic, smile played about her lips—“you see, I suspect ...",
+    "When he recovered from the blow Dmitri Fyodorovitch gave him on the head, he was suffering from aberration; he went and committed the murder."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Katya",
+    "Lise",
+    "Madame Hohlakov",
+    "Mitya",
+    "Moscow",
+    "Pushkin",
+    "Pyotr Ilyitch",
+    "Pyotr Ilyitch Perhotin",
+    "Rakitin",
+    "Zossima"
    ]
   },
   {
@@ -1105,6 +2324,21 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 2571,
+   "passages": [
+    "Going in to Lise, he found her half reclining in the invalid-chair, in which she had been wheeled when she was unable to walk.",
+    "“There is some truth in what you say about every one,” said Alyosha softly.",
+    "Alyosha put the note in his pocket and went straight downstairs, without going back to Madame Hohlakov; forgetting her, in fact."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Ivan Fyodorovitch",
+    "Kalganov",
+    "Lise",
+    "Madame Hohlakov",
+    "Mitya"
    ]
   },
   {
@@ -1118,6 +2352,51 @@
      "from": 73,
      "from_label": "Chapter 73"
     }
+   ],
+   "words": 5802,
+   "passages": [
+    "And strange to say, though he was firmly persuaded of his guilt, yet after Mitya was once in prison, the old man came to take a more and more lenient view of him.",
+    "‘Anyway it’s better than your Pushkin’s poetry,’ he said, ‘for I’ve managed to advocate enlightenment even in that.",
+    "“A new man, or a Bernard who’ll decide à la Bernard, for I believe I’m a contemptible Bernard myself,” said Mitya, with a bitter grin."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Lizaveta",
+    "Madame Hohlakov",
+    "Mitya",
+    "Mokroe",
+    "Pushkin",
+    "Rakitin"
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [],
+   "words": 2244,
+   "passages": [
+    "Ringing, and mounting the staircase, which was dimly lighted by a Chinese lantern, he saw a man coming down, and as they met, he recognized him as his brother.",
+    "“She is mistaken, of course; but she is right that you are ill,” said Alyosha.",
+    "“I only know one thing,” Alyosha went on, still almost in a whisper, “ it wasn’t you killed father.”"
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Lise",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Moscow",
+    "Smerdyakov"
    ]
   },
   {
@@ -1131,6 +2410,82 @@
      "from": 75,
      "from_label": "Chapter 75"
     }
+   ],
+   "words": 4006,
+   "passages": [
+    "Yet he went to see Mitya on the first day of his arrival, and that interview, far from shaking Ivan’s belief in his guilt, positively strengthened it.",
+    "“Why should I play with you, when I put my whole trust in you, as in God Almighty?” said Smerdyakov, with the same composure, only for a moment closing his eyes.",
+    "Ivan always felt that Alyosha’s opinion meant a great deal to him, and so he was astonished at it now."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Doctor Herzenstube",
+    "Fenya",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Mokroe",
+    "Moscow",
+    "Nikolay Parfenovitch",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [],
+   "words": 3859,
+   "passages": [
+    "By Marya Kondratyevna’s directions he went straight to the better room on the left, occupied by Smerdyakov.",
+    "“So you thought then, you scoundrel, that together with Dmitri I meant to kill my father?”",
+    "The next morning he only thought of Smerdyakov and his gibes with contempt."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Moscow",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [],
+   "words": 6412,
+   "passages": [
+    "Not far from Marya Kondratyevna’s cottage, Ivan suddenly came upon a solitary drunken little peasant.",
+    "Stay, tell me, why did you want my consent, if you really took Tchermashnya for consent?",
+    "“But can you possibly have thought of all that on the spot?” cried Ivan, overcome with astonishment."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Father Isaac",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Marfa Ignatyevna",
+    "Marya Kondratyevna",
+    "Moscow",
+    "Mr. Prosecutor",
+    "Smerdyakov"
    ]
   },
   {
@@ -1158,6 +2513,45 @@
      "from": 78,
      "from_label": "Chapter 78"
     }
+   ],
+   "words": 7967,
+   "passages": [
+    "He had, however, consulted the new doctor, who had been brought from Moscow by a fantastic notion of Katerina Ivanovna’s to which I have referred already.",
+    "He sent me a book and some drops, bless him, and, only fancy, Hoff’s malt extract cured me!",
+    "But I swear that’s the genuine Jesuit casuistry and I swear that it all happened word for word as I’ve told you."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Byelinsky",
+    "Grand Inquisitor",
+    "Ivan Fyodorovitch",
+    "Jesuit",
+    "Job",
+    "Katerina Ivanovna",
+    "Moscow",
+    "Smerdyakov",
+    "Zossima"
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [],
+   "words": 2259,
+   "passages": [
+    "Alyosha coming in told Ivan that a little over an hour ago Marya Kondratyevna had run to his rooms and informed him Smerdyakov had taken his own life.",
+    "“And you are quite convinced that there has been some one here?” asked Alyosha.",
+    "“He told me,” said Ivan firmly, refusing to admit a doubt."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fyodor Pavlovitch",
+    "Ivan Fyodorovitch",
+    "Katya",
+    "Lise",
+    "Marya Kondratyevna",
+    "Mitya",
+    "Smerdyakov"
    ]
   },
   {
@@ -1171,6 +2565,28 @@
      "from": 80,
      "from_label": "Chapter 80"
     }
+   ],
+   "words": 2825,
+   "passages": [
+    "At ten o’clock in the morning of the day following the events I have described, the trial of Dmitri Karamazov began in our district court.",
+    "He felt, as we learnt afterwards, rather strongly about the Karamazov case, but from a social, not from a personal standpoint.",
+    "At last the President opened the case of the murder of Fyodor Pavlovitch Karamazov."
+   ],
+   "mentions": [
+    "Dmitri Karamazov",
+    "Fyodor Pavlovitch",
+    "Fyodor Pavlovitch Karamazov",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Katerina Ivanovna",
+    "Madame Hohlakov",
+    "Maximov",
+    "Mitya",
+    "Mokroe",
+    "Moscow",
+    "Petersburg",
+    "Smerdyakov",
+    "Trifon Borissovitch"
    ]
   },
   {
@@ -1191,6 +2607,39 @@
      "from": 81,
      "from_label": "Chapter 81"
     }
+   ],
+   "words": 3812,
+   "passages": [
+    "He gave evidence with as much confidence as though he had been talking with his Marfa, only perhaps more respectfully.",
+    "The President, turning to the prisoner, asked him whether he had any comment to make on the evidence of the last witness.",
+    "Mr. Rakitin left the witness-box not absolutely without a stain upon his character."
+   ],
+   "mentions": [
+    "Agrafena Alexandrovna",
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Bernard",
+    "Captain Snegiryov",
+    "Dmitri Fyodorovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ilusha",
+    "Ivan Fyodorovitch",
+    "Kalganov",
+    "Marfa Ignatyevna",
+    "Mitya",
+    "Mokroe",
+    "Mr. Karamazov",
+    "Pan Vrublevsky",
+    "Petersburg",
+    "President",
+    "Rakitin",
+    "Samsonov",
+    "Smerdyakov",
+    "Timofey",
+    "Trifon Borissovitch",
+    "Zossima"
    ]
   },
   {
@@ -1204,6 +2653,52 @@
      "from": 82,
      "from_label": "Chapter 82"
     }
+   ],
+   "words": 2321,
+   "passages": [
+    "The medical line of defense had only been taken up through the insistence of Katerina Ivanovna, who had sent for a celebrated doctor from Moscow on purpose.",
+    "But the unexpected pronouncement of Doctor Varvinsky gave the last touch of comedy to the difference of opinion between the experts.",
+    "And I lifted my finger and said to him, ‘Boy, Gott der Vater ."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Bernard",
+    "Doctor Herzenstube",
+    "Fetyukovitch",
+    "Katerina Ivanovna",
+    "Mitya",
+    "Moscow",
+    "Sohn"
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [],
+   "words": 3986,
+   "passages": [
+    "“I only answered the questions asked me at the preliminary inquiry,” replied Alyosha, slowly and calmly.",
+    "She told everything, the whole episode that Mitya had told Alyosha, and her bowing to the ground, and her reason.",
+    "She looked steadily at the President, turning her eyes neither to the right nor to the left."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alexey Fyodorovitch Karamazov",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Mitya",
+    "Mokroe",
+    "Petersburg",
+    "President",
+    "Rakitin",
+    "Samsonov",
+    "Smerdyakov"
    ]
   },
   {
@@ -1217,6 +2712,250 @@
      "from": 84,
      "from_label": "Chapter 84"
     }
+   ],
+   "words": 4130,
+   "passages": [
+    "“Don’t trouble yourself, your excellency, I am well enough and can tell you something interesting,” Ivan answered with sudden calmness and respectfulness.",
+    "It’s like a drunken man in the street bawling how ‘Vanka went to Petersburg,’ and I would give a quadrillion quadrillions for two seconds of joy.",
+    "They asked Mitya whether he admitted having written the letter."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Fetyukovitch",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Mitya",
+    "Moscow",
+    "Petersburg",
+    "President",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [],
+   "words": 4052,
+   "passages": [
+    "Ippolit Kirillovitch began his speech, trembling with nervousness, with cold sweat on his forehead, feeling hot and cold all over by turns.",
+    "At the preliminary inquiry, he told me with hysterical tears how the young Ivan Karamazov had horrified him by his spiritual audacity.",
+    "No, and I venture to tell you how the real Dmitri Karamazov would have behaved in such circumstances, if he really had brought himself to put away the money."
+   ],
+   "mentions": [
+    "Dmitri Karamazov",
+    "Fyodor Pavlovitch",
+    "Ippolit Kirillovitch",
+    "Ivan Fyodorovitch",
+    "Mitya",
+    "Petersburg",
+    "President",
+    "Rakitin",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [],
+   "words": 2067,
+   "passages": [
+    "‘Send me to Siberia with him, I have brought him to this, I am most to blame,’ the woman herself cried, in genuine remorse at the moment of his arrest.",
+    "‘As soon as Ivan had gone away’—you hear that; so he had thought everything out, weighing every circumstance, and he carried it all out just as he had written it.",
+    "Here Ippolit Kirillovitch passed to a detailed description of all Mitya’s efforts to borrow the money."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Captain Snegiryov",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Ivan Fyodorovitch",
+    "Madame Hohlakov",
+    "Mitya",
+    "Mokroe",
+    "Rakitin",
+    "Samsonov",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [],
+   "words": 4109,
+   "passages": [
+    "And so, as soon as Ivan Fyodorovitch had driven out of the yard, Smerdyakov, depressed by his lonely and unprotected position, went to the cellar.",
+    "Yet are we to believe that, though plotting the murder, he told that son, Dmitri, about the money, the envelope, and the signals?",
+    "In this condition he suddenly heard of Smerdyakov’s death, and at once reflected, ‘The man is dead, I can throw the blame on him and save my brother."
+   ],
+   "mentions": [
+    "Dmitri Fyodorovitch",
+    "Dmitri Karamazov",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ippolit Kirillovitch",
+    "Ivan Fyodorovitch",
+    "Madame Svyetlov",
+    "Marfa Ignatyevna",
+    "Mokroe",
+    "Moscow",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [],
+   "words": 4592,
+   "passages": [
+    "At this moment in his speech he went off into a dissertation on Grushenka’s “first lover,” and brought forward several interesting thoughts on this theme.",
+    "He rushed at once to the other extreme, as he always does, and began to assure us that Smerdyakov could not have killed him, was not capable of it.",
+    "Already we have heard voices of alarm from Europe, they already begin to sound."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Mitya",
+    "Mokroe",
+    "Nikolay Parfenovitch",
+    "Petersburg",
+    "Rakitin",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [],
+   "words": 1716,
+   "passages": [
+    "His language was perhaps more irregular than Ippolit Kirillovitch’s, but he spoke without long phrases, and indeed, with more precision.",
+    "It is worse if we are carried away by the artistic instinct, by the desire to create, so to speak, a romance, especially if God has endowed us with psychological insight.",
+    "And it is not as though he had forgotten it on the path, dropped it through carelessness or haste, no, he had flung away his weapon, for it was found fifteen paces from where Grigory lay."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Grigory",
+    "Ippolit Kirillovitch",
+    "Mitya",
+    "Petersburg"
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [],
+   "words": 2828,
+   "passages": [
+    "The only person who saw them, and stated that they had been put in the envelope, was the servant, Smerdyakov.",
+    "It’s just this consideration that has led the prosecutor to assume that the money is hidden in some crevice at Mokroe.",
+    "‘If Fyodor Pavlovitch doesn’t give the money,’ he thought, ‘I shall be put in the position of a thief before Katerina Ivanovna."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Madame Svyetlov",
+    "Maximov",
+    "Mokroe",
+    "Petersburg",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [],
+   "words": 3426,
+   "passages": [
+    "Some word might have been uttered by Fyodor Pavlovitch, some exclamation which showed the prisoner that she was not there.",
+    "He told me himself that he had helped Fyodor Pavlovitch to put the notes in the envelope.",
+    "And perhaps Smerdyakov alone knew where to find it, where his master kept it."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Grigory",
+    "Ivan Fyodorovitch",
+    "Lizaveta",
+    "Madame Svyetlov",
+    "Mokroe",
+    "Mr. Prosecutor",
+    "President",
+    "Smerdyakov"
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [],
+   "words": 3424,
+   "passages": [
+    "My client was left to the care of Providence like a beast of the field.",
+    "The President began ringing his bell with all his might.",
+    "Such a heart will expand and see that God is merciful and that men are good and just."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Fyodor Pavlovitch Karamazov",
+    "Moscow",
+    "Petersburg",
+    "President"
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [],
+   "words": 2578,
+   "passages": [
+    "Religion and the Gospel are corrected—that’s all mysticism, we are told, and ours is the only true Christianity which has been subjected to the analysis of reason and common sense.",
+    "And Ippolit Kirillovitch was, in the opinion of our ladies, “crushed for good.”",
+    "From the farthest corner at the back of the gallery came a piercing shriek—it was Grushenka."
+   ],
+   "mentions": [
+    "Fetyukovitch",
+    "Fyodor Pavlovitch",
+    "Grushenka",
+    "Ippolit Kirillovitch",
+    "Katya",
+    "Mitya",
+    "Moscow",
+    "Petersburg",
+    "President",
+    "Smerdyakov",
+    "Thou"
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [],
+   "words": 2216,
+   "passages": [
+    "“Don’t worry about his decision,” she said, with confident emphasis to Alyosha.",
+    "He told me that the envelope contained the details of the escape, and that if he died or was taken dangerously ill, I was to save Mitya alone.",
+    "“Perhaps because she feels how she’s wronged him she hates him at moments,” Alyosha thought to himself."
+   ],
+   "mentions": [
+    "Alexey Fyodorovitch",
+    "Alyosha",
+    "Dmitri Fyodorovitch",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katerina Ivanovna",
+    "Katya",
+    "Mitya",
+    "Moscow"
    ]
   },
   {
@@ -1230,6 +2969,26 @@
      "from": 56,
      "from_label": "Chapter 56"
     }
+   ],
+   "words": 3100,
+   "passages": [
+    "The day after his fate was determined, Mitya had fallen ill with nervous fever, and was sent to the prison division of the town hospital.",
+    "“And there is something else I wanted to tell you,” Mitya went on, with a sudden ring in his voice.",
+    "“If they had not, you would have been convicted just the same,” said Alyosha, with a sigh."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Doctor Varvinsky",
+    "Grushenka",
+    "Ivan Fyodorovitch",
+    "Katya",
+    "Lise",
+    "Madame Hohlakov",
+    "Mitya",
+    "Moscow",
+    "Rakitin",
+    "Smerdyakov",
+    "Trifon Borissovitch"
    ]
   },
   {
@@ -1243,6 +3002,23 @@
      "from": 63,
      "from_label": "Chapter 63"
     }
+   ],
+   "words": 4045,
+   "passages": [
+    "At the gate of the house Alyosha was met by the shouts of the boys, Ilusha’s schoolfellows.",
+    "“Ilusha told me to, Ilusha,” he explained at once to Alyosha.",
+    "But at that instant he saw in the corner, by the little bed, Ilusha’s little boots, which the landlady had put tidily side by side."
+   ],
+   "mentions": [
+    "Alyosha",
+    "Ilusha",
+    "Katerina Ivanovna",
+    "Kolya",
+    "Krassotkin",
+    "Lise",
+    "Mitya",
+    "Nina",
+    "Smurov"
    ]
   }
  ]

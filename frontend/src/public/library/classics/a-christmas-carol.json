@@ -1,7 +1,7 @@
 {
  "slug": "a-christmas-carol",
  "rank": 47,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 24022,
  "title": "A Christmas Carol",
  "author": "Charles Dickens",
@@ -76,6 +76,12 @@
      "from": 1,
      "from_label": "Stave One"
     }
+   ],
+   "words": 6517,
+   "passages": [
+    "There it stood, years afterwards, above the warehouse door: Scrooge and Marley.",
+    "'If they would rather die,' said Scrooge, 'they had better do it, and decrease the surplus population.",
+    "To sit staring at those fixed, glazed eyes in silence, for a moment, would play, Scrooge felt, the very deuce with him."
    ]
   },
   {
@@ -124,6 +130,16 @@
      "from": 2,
      "from_label": "Stave Two"
     }
+   ],
+   "words": 6222,
+   "passages": [
+    "'Why, it isn't possible,' said Scrooge, 'that I can have slept through a whole day and far into another night.",
+    "They went, the Ghost and Scrooge, across the hall, to a door at the back of the house.",
+    "'A small matter,' said the Ghost, 'to make these silly folks so full of gratitude."
+   ],
+   "mentions": [
+    "Ghost",
+    "Mr. Scrooge"
    ]
   },
   {
@@ -220,6 +236,17 @@
      "from": 3,
      "from_label": "Stave Three"
     }
+   ],
+   "words": 8258,
+   "passages": [
+    "The moment Scrooge's hand was on the lock a strange voice called him by his name, and bade him enter.",
+    "Mrs. Cratchit said that, now the weight was off her mind, she would confess she had her doubts about the quantity of flour.",
+    "My opinion is, that it was a done thing between him and Scrooge's nephew; and that the Ghost of Christmas Present knew it."
+   ],
+   "mentions": [
+    "Ghost",
+    "Mr. Scrooge",
+    "Spirit"
    ]
   },
   {
@@ -247,6 +274,44 @@
      "from": 4,
      "from_label": "Stave Four"
     }
+   ],
+   "words": 5378,
+   "passages": [
+    "When it came near him, Scrooge bent down upon his knee; for in the very air through which this Spirit moved it seemed to scatter gloom and mystery.",
+    "'That's your account,' said Joe, 'and I wouldn't give another sixpence, if I was to be boiled for not doing it.",
+    "She hurried out to meet him; and little Bob in his comforter—he had need of it, poor fellow—came in."
+   ],
+   "mentions": [
+    "Bob Cratchit",
+    "Ghost",
+    "Mr. Scrooge",
+    "Mrs. Cratchit",
+    "Peter",
+    "Spirit",
+    "Tiny Tim"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Stave Five",
+   "people": [],
+   "words": 2348,
+   "passages": [
+    "There's the window where I saw the wandering Spirits!",
+    "And Scrooge said often afterwards that, of all the blithe sounds he had ever heard, those were the blithest in his ears.",
+    "'A merry Christmas, Bob!' said Scrooge, with an earnestness that could not be mistaken, as he clapped him on the back."
+   ],
+   "mentions": [
+    "Bob Cratchit",
+    "Day",
+    "Fred",
+    "Ghost",
+    "Jacob Marley",
+    "Joe",
+    "Mr. Scrooge",
+    "Spirit",
+    "Tiny Tim",
+    "Topper"
    ]
   }
  ]

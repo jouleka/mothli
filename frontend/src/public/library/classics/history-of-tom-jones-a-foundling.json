@@ -1,7 +1,7 @@
 {
  "slug": "history-of-tom-jones-a-foundling",
  "rank": 25,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 6593,
  "title": "History of Tom Jones, a Foundling",
  "author": "Henry Fielding",
@@ -138,6 +138,12 @@
      "from": 1,
      "from_label": "Book I"
     }
+   ],
+   "words": 15012,
+   "passages": [
+    "In reality, true nature is as difficult to be met with in authors, as the Bayonne ham, or Bologna sausage, is to be found in the shops.",
+    "He sent for his brother, and easily found means to introduce him at Allworthy's as a person who intended only a short visit to himself.",
+    "The captain no sooner perceived the passion of Miss Bridget, in which discovery he was very quick-sighted, than he faithfully returned it."
    ]
   },
   {
@@ -195,6 +201,19 @@
      "from": 2,
      "from_label": "Book II"
     }
+   ],
+   "words": 12999,
+   "passages": [
+    "This place then is no other than the chandler's shop, the known seat of all the news; or, as it is vulgarly called, gossiping, in every parish in England.",
+    "He then concluded by asking, “who that Partridge was, whom he had called a worthless fellow?”",
+    "Mr Allworthy now returned into the parlour; for he had been himself in search after the captain."
+   ],
+   "mentions": [
+    "Captain Blifil",
+    "Jenny Jones",
+    "Miss Bridget",
+    "Mr Allworthy",
+    "Mrs Wilkins"
    ]
   },
   {
@@ -249,6 +268,20 @@
      "from": 3,
      "from_label": "Book III"
     }
+   ],
+   "words": 11611,
+   "passages": [
+    "Contiguous to Mr Allworthy's estate was the manor of one of those gentlemen who are called preservers of the game.",
+    "Square said, he had been endeavouring to reconcile the behaviour of Tom with his idea of perfect virtue, but could not.",
+    "Mr Allworthy now stood silent for some moments, and before he spoke the tears started from his eyes."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Fortune",
+    "Mr Allworthy",
+    "Mrs Bridget",
+    "Mrs Wilkins",
+    "Tommy"
    ]
   },
   {
@@ -367,6 +400,25 @@
      "from": 4,
      "from_label": "Book IV"
     }
+   ],
+   "words": 20253,
+   "passages": [
+    "Now if thou hast seen all these, be not afraid of the rude answer which Lord Rochester once gave to a man who had seen many things.",
+    "His tobacco-box dropped at the same time from his pocket, which Molly took up as lawful spoils.",
+    "So back they all went into Mr Allworthy's hall; where Tom desired them to stay till his return, and then went himself in pursuit of the good man."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Black George",
+    "Fortune",
+    "Jenny Jones",
+    "Master Blifil",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Square",
+    "Mr Thwackum",
+    "Tom Jones",
+    "Tommy"
    ]
   },
   {
@@ -429,6 +481,29 @@
      "from": 5,
      "from_label": "Book V"
     }
+   ],
+   "words": 21292,
+   "passages": [
+    "Upon this, Jones began to beg earnestly to be let into this secret, and faithfully promised not to divulge it.",
+    "The English reader may perhaps form a better idea of it, by being told that it was impossible to stand upright anywhere but in the middle.",
+    "In a third place stood the said Thwackum, like King Porus, sullenly submitting to the conqueror."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Fortune",
+    "Molly",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Jones",
+    "Mr Pope",
+    "Mr Square",
+    "Mr Thwackum",
+    "Mrs Wilkins",
+    "Nature",
+    "Sir Simon",
+    "Sophia",
+    "Tom Jones",
+    "Tommy"
    ]
   },
   {
@@ -470,6 +545,27 @@
      "from": 6,
      "from_label": "Book VI"
     }
+   ],
+   "words": 19944,
+   "passages": [
+    "By means of this wonderful sagacity, Mrs Western had now, as she thought, made a discovery of something in the mind of Sophia.",
+    "Mrs Western now stood a few moments silent, while sparks of fiery rage flashed from her eyes.",
+    "I'd sooner ge my esteate to the zinking fund, that it may be sent to Hanover to corrupt our nation with."
+   ],
+   "mentions": [
+    "Black George",
+    "Fortune",
+    "Molly",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Hogarth",
+    "Mr Jones",
+    "Mr Pope",
+    "Mr Thwackum",
+    "Nature",
+    "Salisbury",
+    "Sophia",
+    "Squire Allworthy"
    ]
   },
   {
@@ -560,6 +656,27 @@
      "from": 7,
      "from_label": "Book VII"
     }
+   ],
+   "words": 26031,
+   "passages": [
+    "Thus the hypocrite may be said to be a player; and indeed the Greeks called them both by one and the same name.",
+    "Allworthy was pretty well satisfied with what Mr Western and Mr Blifil told him: and the treaty was now, at the end of two days, concluded.",
+    "Of wounds, indeed, it is rightly and truly said, Nemo repente fuit turpissimus ."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Black George",
+    "Fortune",
+    "Milton",
+    "Miss Sophia",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Jones",
+    "Mr Thwackum",
+    "Nature",
+    "Sophia",
+    "Sophy",
+    "Tom Jones"
    ]
   },
   {
@@ -682,6 +799,33 @@
      "from": 8,
      "from_label": "Book VIII"
     }
+   ],
+   "words": 33007,
+   "passages": [
+    "Here he overheard Mr Derby for many hours solacing himself at an entertainment which he that evening gave his friends, and to which Fisher had been invited.",
+    "However, I will keep the left-hand track, as that seems to lead directly to those hills, which we were informed lie not far from Worcester.",
+    "Frank called out presently, Stop thief; and it being in the middle of the fair, it was impossible, you know, for the man to make his escape."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Black George",
+    "Fortune",
+    "King George",
+    "Lord Shaftesbury",
+    "Milton",
+    "Miss Sophia",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Jones",
+    "Mr Partridge",
+    "Mr Pope",
+    "Mr Thwackum",
+    "Plato",
+    "Salisbury",
+    "Socrates",
+    "Sophia",
+    "Squire Allworthy",
+    "Tom Jones"
    ]
   },
   {
@@ -744,6 +888,24 @@
      "from": 9,
      "from_label": "Book IX"
     }
+   ],
+   "words": 12942,
+   "passages": [
+    "The poor wretch then fell upon her knees to Jones, and gave him a thousand thanks for her deliverance.",
+    "However, he had better fortune than what attended poor Orpheus, for he brought his companion, or rather follower, safe into the famous town of Upton.",
+    "Now Mrs Waters and our heroe had no sooner sat down together than the former began to play this artillery upon the latter."
+   ],
+   "mentions": [
+    "Fortune",
+    "Milton",
+    "Mr Jones",
+    "Mr Northerton",
+    "Mr Partridge",
+    "Nature",
+    "Sophia",
+    "Squire Allworthy",
+    "Tom Jones",
+    "Ulysses"
    ]
   },
   {
@@ -843,6 +1005,32 @@
      "from": 10,
      "from_label": "Book X"
     }
+   ],
+   "words": 15781,
+   "passages": [
+    "Susan answered, “That the Irish gentlemen were got into the Wild-goose.”",
+    "While the supper was preparing, Mrs Abigail began to lament she had not ordered a fire in the parlour; but, she said, that was now too late.",
+    "As soon as Western saw Jones, he set up the same holla as is used by sportsmen when their game is in view."
+   ],
+   "mentions": [
+    "Black George",
+    "Fortune",
+    "King George",
+    "Madam Sophia",
+    "Molly",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Jones",
+    "Mr Partridge",
+    "Mr Thwackum",
+    "Mrs Waters",
+    "Mrs Whitefield",
+    "Nature",
+    "Plato",
+    "Quaker",
+    "Sophia",
+    "Squire Allworthy",
+    "Tommy"
    ]
   },
   {
@@ -919,6 +1107,26 @@
      "from": 11,
      "from_label": "Book XI"
     }
+   ],
+   "words": 19502,
+   "passages": [
+    "This greeting Sophia, as soon as she could recover her breath, with like civility, and with the highest satisfaction to herself, returned.",
+    "My little comical ways, which you, my Sophy, and which others, have called so agreeable, he treated with contempt.",
+    "Thus the two cousins parted, and Sophia repaired directly to Lady Bellaston, where she found a most hearty, as well as a most polite, welcome."
+   ],
+   "mentions": [
+    "Abigail",
+    "Aristotle",
+    "Jenny Jones",
+    "Milton",
+    "Mr Fitzpatrick",
+    "Mr Locke",
+    "Mrs Fitzpatrick",
+    "Nature",
+    "Shakespear",
+    "Sophia",
+    "Sophy",
+    "Tom Jones"
    ]
   },
   {
@@ -995,6 +1203,29 @@
      "from": 12,
      "from_label": "Book XII"
     }
+   ],
+   "words": 23358,
+   "passages": [
+    "In short, he began now to suspect that Jones was absolutely out of his senses.",
+    "Of this Jones might be said to have taken a very large dose, and it operated very forcibly upon him.",
+    "His majesty, then turning towards Jones, said, “Sir, you have hear what dey say; what punishment do you tink your man deserve?”"
+   ],
+   "mentions": [
+    "Dowling",
+    "Fortune",
+    "Jenny Jones",
+    "Madam Sophia",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Partridge",
+    "Mr Pope",
+    "Mr Supple",
+    "Mrs Fitzpatrick",
+    "Nature",
+    "Sophia",
+    "Squire Allworthy"
    ]
   },
   {
@@ -1066,6 +1297,32 @@
      "from": 13,
      "from_label": "Book XIII"
     }
+   ],
+   "words": 19525,
+   "passages": [
+    "Early in the morning he again set forth in pursuit of Sophia; and many a weary step he took to no better purpose than before.",
+    "When Jones had spent the whole day in vain enquiries after Mrs Fitzpatrick, he returned at last disconsolate to his apartment.",
+    "The look which Mrs Miller gave Jones, on this occasion, is not easy to be described."
+   ],
+   "mentions": [
+    "Abigail",
+    "Fortune",
+    "Lady Bellaston",
+    "Lord Shaftesbury",
+    "Milton",
+    "Molly",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Partridge",
+    "Mrs Fitzpatrick",
+    "Nature",
+    "Shakespear",
+    "Sophia",
+    "Sophy",
+    "Tommy",
+    "Upton"
    ]
   },
   {
@@ -1100,6 +1357,34 @@
      "from": 14,
      "from_label": "Book XIV"
     }
+   ],
+   "words": 16762,
+   "passages": [
+    "To the men of intrigue I refer the determination, whether the angry or the tender letter gave the greatest uneasiness to Jones.",
+    "“Well, well,” said Nightingale, “I believe you, and I am convinced you acquit me of any such thing.”",
+    "Thus it happened to Nightingale, who no sooner found that Jones had no demand on him, as he suspected, than he began to be pleased with his presence."
+   ],
+   "mentions": [
+    "Aristotle",
+    "Fortune",
+    "Harriet",
+    "Lady Bellaston",
+    "Miss Nancy",
+    "Mr Allworthy",
+    "Mr Broughton",
+    "Mr Jones",
+    "Mr Nightingale",
+    "Mr Partridge",
+    "Mr Pope",
+    "Mr Thwackum",
+    "Mrs Miller",
+    "Nancy",
+    "Nature",
+    "Orpheus",
+    "Sophia",
+    "Susan",
+    "Tom Jones",
+    "Upton"
    ]
   },
   {
@@ -1199,6 +1484,35 @@
      "from": 15,
      "from_label": "Book XV"
     }
+   ],
+   "words": 18732,
+   "passages": [
+    "“O child!” said Lady Bellaston, “you need not be so fearful; if you resolve to run away with that Jones, I know no person who can hinder you.”",
+    "“Sir, I am Lord Fellamar,” answered he, “and am the happy man whom I hope you have done the honour of accepting for a son-in-law.”",
+    "“No;” answered Nightingale, “not if I can give you an expedient by which you may at any time get out of the trap.”——“What expedient can that be?” replied Jones."
+   ],
+   "mentions": [
+    "Black George",
+    "Cicero",
+    "Fortune",
+    "Lady Bellaston",
+    "Madam Sophia",
+    "Miss Nancy",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Nightingale",
+    "Mr Partridge",
+    "Mrs Etoff",
+    "Mrs Fitzpatrick",
+    "Mrs Miller",
+    "Nancy",
+    "Shakespear",
+    "Sophia",
+    "Sophy",
+    "Tom Jones",
+    "Upton"
    ]
   },
   {
@@ -1233,6 +1547,36 @@
      "from": 16,
      "from_label": "Book XVI"
     }
+   ],
+   "words": 16308,
+   "passages": [
+    "Here's a varlet of a lord, the Lord knows who, forsooth! who hath a taan a liking to you, and because I would not gi un my consent, he sent me a kallenge.",
+    "And now Mrs Western, luckily for Sophia, put an end to the conversation by ordering chairs to be called.",
+    "While Mrs Miller was thus engaged in conversation with Partridge, a lady came up to Mr Jones, whom he immediately knew to be Mrs Fitzpatrick."
+   ],
+   "mentions": [
+    "Black George",
+    "Fortune",
+    "Garrick",
+    "Harriet",
+    "Lady Bellaston",
+    "Lord Fellamar",
+    "Madam Sophia",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Partridge",
+    "Mr Supple",
+    "Mr Thwackum",
+    "Mrs Fitzpatrick",
+    "Mrs Miller",
+    "Mrs Waters",
+    "Salisbury",
+    "Shakespear",
+    "Sophia",
+    "Sophy",
+    "Upton"
    ]
   },
   {
@@ -1260,6 +1604,38 @@
      "from": 17,
      "from_label": "Book XVII"
     }
+   ],
+   "words": 15359,
+   "passages": [
+    "Mr Allworthy and Mrs Miller were just sat down to breakfast, when Blifil, who had gone out very early that morning, returned to make one of the company.",
+    "“I have already, I think, told you a sufficient objection,” answered Sophia.",
+    "While she was speaking, with her voice more raised than usual, Mrs Western came into the room, the fire glaring in her cheeks, and the flames bursting from her eyes."
+   ],
+   "mentions": [
+    "Black George",
+    "Cicero",
+    "Dowling",
+    "Fortune",
+    "Hercules Pillars",
+    "Lady Bellaston",
+    "Lady Betty",
+    "Lord Fellamar",
+    "Mr Allworthy",
+    "Mr Anderson",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Nightingale",
+    "Mr Partridge",
+    "Mr Square",
+    "Mr Thwackum",
+    "Mrs Miller",
+    "Mrs Waters",
+    "Nancy",
+    "Sophia",
+    "Sophy",
+    "Tom Jones",
+    "Upton"
    ]
   },
   {
@@ -1315,6 +1691,47 @@
      "from": 18,
      "from_label": "Book XVIII"
     }
+   ],
+   "words": 27118,
+   "passages": [
+    "He did, indeed, himself change colour, and his voice a little faultered while he asked him, What was the matter?",
+    "To be sure, one would have thought that, instead of being owner only of one poor little pig, I had been the greatest hog-merchant in England.",
+    "Allworthy stood silent a moment, and then, embracing Jones, he said, with tears gushing from his eyes, “O my child! to what goodness have I been so long blind!”"
+   ],
+   "mentions": [
+    "Black George",
+    "Captain Waters",
+    "Cicero",
+    "Dowling",
+    "Fortune",
+    "Greeks",
+    "Harriet",
+    "Lady Bellaston",
+    "Lord Fellamar",
+    "Lord Rochester",
+    "Madam Sophia",
+    "Miss Bridget",
+    "Molly",
+    "Mr Allworthy",
+    "Mr Blifil",
+    "Mr Fitzpatrick",
+    "Mr Jones",
+    "Mr Nightingale",
+    "Mr Partridge",
+    "Mr Square",
+    "Mr Thwackum",
+    "Mrs Fitzpatrick",
+    "Mrs Miller",
+    "Mrs Waters",
+    "Mrs Wilkins",
+    "Nature",
+    "Plato",
+    "Robin",
+    "Salisbury",
+    "Sophia",
+    "Sophy",
+    "Tom Jones",
+    "Upton"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "the-three-musketeers",
  "rank": 133,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1257,
  "title": "The Three Musketeers",
  "author": "Alexandre Dumas, Auguste Maquet",
@@ -103,6 +103,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5717,
+   "passages": [
+    "D’Artagnan, then, remained majestic and intact in his susceptibility, till he came to this unlucky city of Meung.",
+    "“Yes; he struck his pocket and said, ‘We shall see what Monsieur de Tréville will think of this insult offered to his protégé .’”",
+    "“Remember,” said Milady, seeing the stranger lay his hand on his sword, “the least delay may ruin everything.”"
    ]
   },
   {
@@ -137,6 +143,17 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3902,
+   "passages": [
+    "He was the friend of the king, who honored highly, as everyone knows, the memory of his father, Henry IV.",
+    "“Yes; about in the same manner,” said another Musketeer, “that I bought this new purse with what my mistress put into the old one.”",
+    "“He only waits for one thing to determine him to resume his cassock, which hangs behind his uniform,” said another Musketeer."
+   ],
+   "mentions": [
+    "D’Artagnan",
+    "Gascon",
+    "de Tréville"
    ]
   },
   {
@@ -164,6 +181,20 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4220,
+   "passages": [
+    "“He told me that he should henceforth recruit his Musketeers from among the Guards of Monsieur the Cardinal.”",
+    "Immediately M. de Tréville opened and pointed the way to Porthos and Aramis, who bore their comrade in their arms.",
+    "“He gave her a box, told her not to open it except in London.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "D’Artagnan",
+    "Gascon",
+    "Milady",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -198,6 +229,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2883,
+   "passages": [
+    "Do you fancy because you have heard Monsieur de Tréville speak to us a little cavalierly today that other people are to treat us as he speaks to us?",
+    "D’Artagnan inquired of everyone he met with, went down to the ferry, came up again by the Rue de Seine, and the Red Cross; but nothing, absolutely nothing!",
+    "Aramis blushed excessively, and snatched rather than took the handkerchief from the hand of the Gascon."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Guards",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -234,6 +280,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3628,
+   "passages": [
+    "He went therefore to his appointment with Athos without a second, determined to be satisfied with those his adversary should choose.",
+    "“Yes; a passage of St. Augustine, upon which we could not agree,” said the Gascon.",
+    "While he was endeavoring to find out which of his companions stood in greatest need, he caught a glance from Athos."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Guards",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -319,6 +381,25 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 6982,
+   "passages": [
+    "D’Artagnan turned round as if a serpent had stung him, and fixed his eyes intensely upon the Guardsman who had just made this insolent speech.",
+    "“Had his Majesty,” asked he, “any intention of holding this hunting party yesterday?”",
+    "M. de Tréville entered the king’s cabinet boldly, and found his Majesty in a very ill humor, seated on an armchair, beating his boot with the handle of his whip."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bicarat",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Guards",
+    "Jussac",
+    "Monsieur Guardsman",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -353,6 +434,21 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3292,
+   "passages": [
+    "Although Athos was scarcely thirty years old, and was of great personal beauty and intelligence of mind, no one knew whether he had ever had a mistress.",
+    "Unfortunately Porthos knew nothing of the life of his silent companion but what revealed itself.",
+    "D’Artagnan did reflect, and resolved to thrash Planchet provisionally; which he did with the conscientiousness that D’Artagnan carried into everything."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Guards",
+    "Monsieur Guardsman",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -373,6 +469,21 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2730,
+   "passages": [
+    "At last it became Aramis’s turn, who performed it with a good grace and who succeeded—as he said, by selling some theological books—in procuring a few pistoles.",
+    "Did I not tell you that she was the goddaughter of Monsieur Laporte, the confidential man of the queen?",
+    "“How can it be otherwise, my dear Bonacieux?” replied D’Artagnan; “trust me, I am fully grateful for such unparalleled conduct, and if, as I told you, I can be of any service to you—”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "Monsieur Guardsman",
+    "de Tréville"
    ]
   },
   {
@@ -407,6 +518,23 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2574,
+   "passages": [
+    "“And did the mercer*,” rejoined Athos, “tell you, D’Artagnan, that the queen thought that Buckingham had been brought over by a forged letter?”",
+    "“The fact is,” said Porthos, “Aramis is of the same height, and something of the shape of the duke; but it nevertheless appears to me that the dress of a Musketeer—”",
+    "“What diabolical villainy you have performed here,” said Porthos, when the officer had rejoined his companions and the four friends found themselves alone."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Guards",
+    "Monsieur Bonacieux",
+    "Monsieur Duke",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -420,6 +548,24 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3311,
+   "passages": [
+    "Besides, nobody came thither but the three Musketeers; they had all been engaged in earnest search and inquiries, but had discovered nothing.",
+    "Besides, it began to grow late, and then, as today, people went to bed early in the quarter of the Luxembourg.",
+    "“Ah, bah!” said D’Artagnan; “you have at some wicket of the Louvre a concierge who is devoted to you, and who, thanks to a password, would—”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "M. Bonacieux",
+    "Madame Bonacieux",
+    "Monsieur Bonacieux",
+    "Monsieur Laporte",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -447,6 +593,27 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5980,
+   "passages": [
+    "He likewise thought this was an opportunity for talking about pretty little Mme. Bonacieux, of whom his head, if not his heart, was already full.",
+    "“Yes, it is I,” said D’Artagnan, “it is I, whom God has sent to watch over you.”",
+    "“The discussion is going to begin again!” said Mme. Bonacieux, with a half-smile which was not exempt from a tinge of impatience."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Guards",
+    "M. Bonacieux",
+    "M. Dessessart",
+    "Madame Bonacieux",
+    "Mme. Bonacieux",
+    "Monsieur Guardsman",
+    "Musketeer",
+    "Picard",
+    "de Tréville"
    ]
   },
   {
@@ -474,6 +641,18 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3077,
+   "passages": [
+    "Mme. Bonacieux was known to belong to the queen; the duke wore the uniform of the Musketeers of M. de Tréville, who, as we have said, were that evening on guard.",
+    "“My Lord,” cried the queen, “you forget that I have never said that I love you.”",
+    "“Oh, my God!” cried Anne of Austria, with an accent of terror which proved how much greater an interest she took in the duke than she ventured to tell."
+   ],
+   "mentions": [
+    "Buckingham",
+    "Mme. Bonacieux",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -494,6 +673,23 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2921,
+   "passages": [
+    "“Monsieur Bonacieux,” said the commissary, looking at the accused as if his little eyes had the faculty of reading to the very depths of hearts, “you have a wife?”",
+    "“That is to say,” cried Bonacieux, who saw he had taken a false step, “that is to say—”",
+    "At this moment the door was opened quickly, and a messenger, introduced by one of the gatekeepers of the Bastille, gave a letter to the commissary."
+   ],
+   "mentions": [
+    "Athos",
+    "D’Artagnan",
+    "Guards",
+    "M. Bonacieux",
+    "M. Laporte",
+    "Monsieur Bonacieux",
+    "Monsieur Dessessart",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -530,6 +726,21 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3243,
+   "passages": [
+    "The door opened; two guards received Bonacieux in their arms from the officer who supported him.",
+    "“When you went to fetch your wife from the Louvre, did you always return directly home?”",
+    "“I pardon you, monseigneur!” said Bonacieux, hesitating to take the purse, fearing, doubtless, that this pretended gift was but a pleasantry."
+   ],
+   "mentions": [
+    "Buckingham",
+    "Eminence",
+    "Guardsmen",
+    "Lord Duke",
+    "M. Bonacieux",
+    "Milady",
+    "Monsieur Bonacieux"
    ]
   },
   {
@@ -543,6 +754,31 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2764,
+   "passages": [
+    "As to Aramis, he had asked for leave of absence for five days, and was gone, it was said, to Rouen on family business.",
+    "“Does your Eminence doubt my word?” said Tréville, with a brow flushed with anger.",
+    "“Pardon me,” said he; “but the instant your Majesty considers me a prejudiced judge, I withdraw.”"
+   ],
+   "mentions": [
+    "Anne",
+    "Aramis",
+    "Athos",
+    "Austria",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Guards",
+    "Jussac",
+    "Mme. Bonacieux",
+    "Monsieur Bernajoux",
+    "Monsieur Dessessart",
+    "Musketeer",
+    "Richelieu",
+    "Trémouille",
+    "de Tréville"
    ]
   },
   {
@@ -570,6 +806,23 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4098,
+   "passages": [
+    "“Woman is weak, Monsieur Cardinal,” said the king; “and as to loving me much, I have my own opinion as to that love.”",
+    "The king turned upon his heel without reply, and almost at the same instant the captain of the Guards, M. de Guitant, announced the visit of the chancellor.",
+    "The commission might well be called delicate; and the king had reached, in his jealousy of Buckingham, the point of not being jealous of anyone else."
+   ],
+   "mentions": [
+    "Anne",
+    "Austria",
+    "Buckingham",
+    "Eminence",
+    "Guards",
+    "Monsieur Cardinal",
+    "Monsieur Duke",
+    "Richelieu",
+    "de Lannoy"
    ]
   },
   {
@@ -583,6 +836,30 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4442,
+   "passages": [
+    "“Can I be of service to your Majesty?” said all at once a voice full of sweetness and pity.",
+    "“Yes, that is true,” said she, “and I will confess to your Majesty that my husband—”",
+    "“And what do you know about the state you talk of?” said Mme. Bonacieux, shrugging her shoulders."
+   ],
+   "mentions": [
+    "Anne",
+    "Austria",
+    "Bastille",
+    "Buckingham",
+    "Comte de Rochefort",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "King Solomon",
+    "Lord Duke",
+    "M. Bonacieux",
+    "Madame Bonacieux",
+    "Mme. Bonacieux",
+    "Monsieur Bonacieux",
+    "Monsieur Cardinal",
+    "Richelieu"
    ]
   },
   {
@@ -598,6 +875,50 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2131,
+   "passages": [
+    "“You have, then, overheard our conversation?” asked Mme. Bonacieux, eagerly, and looking at D’Artagnan with disquiet.",
+    "They both approached the window, and through a slit in the shutter they saw Bonacieux talking with a man in a cloak.",
+    "The moment the hand of Bonacieux sounded on the door, the two young people felt their hearts bound within them."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "D’Artagnan",
+    "M. Bonacieux",
+    "Mme. Bonacieux",
+    "Monsieur Bonacieux",
+    "Monsieur Dessessart",
+    "Monsieur Guardsman",
+    "de Tréville"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2771,
+   "passages": [
+    "“Ah, you are right, monsieur,” said D’Artagnan; “but you know Athos, Porthos, and Aramis, and you know if I can dispose of them.”",
+    "Since his first arrival at Paris, he had had constant occasion to honor this excellent man, whom he had always found worthy, loyal, and great.",
+    "“Well,” said D’Artagnan, “I decide that we should adopt Athos’s plan, and that we set off in half an hour.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "D’Artagnan",
+    "Gascony",
+    "Grimaud",
+    "Guards",
+    "Mme. Bonacieux",
+    "Monsieur Dessessart",
+    "Monsieur Guardsman",
+    "Mousqueton",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -625,6 +946,26 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3955,
+   "passages": [
+    "All went well till they arrived at Chantilly, which they reached about eight o’clock in the morning.",
+    "Athos and D’Artagnan went out, while Planchet was sent to inquire if there were not three horses for sale in the neighborhood.",
+    "“Yes; a certain D’Artagnan, a Béarnese gentleman who left Paris in company with three of his friends, with the intention of going to London.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "Béarnese",
+    "D’Artagnan",
+    "Eminence",
+    "Gascony",
+    "Grimaud",
+    "Guards",
+    "Lord Duke",
+    "Monsieur Guardsman",
+    "Mousqueton"
    ]
   },
   {
@@ -652,6 +993,24 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3444,
+   "passages": [
+    "The horses went like the wind, and in a few minutes they were at the gates of London.",
+    "She asked me not to send the Protestants of La Rochelle the assistance I promised them; I have not done so.",
+    "“Yes, my Lord, I accept them,” said D’Artagnan; “and if it please God, we will make a good use of your presents.”"
+   ],
+   "mentions": [
+    "Anne",
+    "Austria",
+    "Buckingham",
+    "D’Artagnan",
+    "Gascon",
+    "Guards",
+    "Milady",
+    "Monsieur Dessessart",
+    "Patrick",
+    "de Tréville"
    ]
   },
   {
@@ -665,6 +1024,22 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2544,
+   "passages": [
+    "At three o’clock came two companies of the Guards, one French, the other Swiss.",
+    "“Sire,” said the queen, “I can send for them to the Louvre, where they are, and thus your Majesty’s wishes will be complied with.”",
+    "On the evening before, they had scarcely seen each other for a moment at the apartment of the Swiss guard, Germain, whither D’Artagnan had sent for her."
+   ],
+   "mentions": [
+    "Anne",
+    "Austria",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "M. Dessessart",
+    "Mme. Bonacieux",
+    "Monsieur Cardinal"
    ]
   },
   {
@@ -685,6 +1060,47 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3571,
+   "passages": [
+    "Planchet*, whom he had sent home two hours before from the Hôtel de Ville, telling him to sit up for him, opened the door for him.",
+    "“And you have returned, have you not?” replied M. Bonacieux, giving to his countenance a most sly air.",
+    "D’Artagnan left M. de Tréville, touched more than ever by his paternal solicitude for his Musketeers."
+   ],
+   "mentions": [
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "Bastille",
+    "Buckingham",
+    "Comte de Rochefort",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Gascony",
+    "M. Bonacieux",
+    "Madame Bonacieux",
+    "Mme. Bonacieux",
+    "Monsieur Bonacieux",
+    "de Tréville"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 3622,
+   "passages": [
+    "D’Artagnan crossed the quays, went out by the gate of La Conférence and followed the road, much more beautiful then than it is now, which leads to St. Cloud.",
+    "D’Artagnan began now really to fear that something had happened to Mme. Bonacieux.",
+    "D’Artagnan went successively into all the cabarets in which there was a light, but could not find Planchet in any of them."
+   ],
+   "mentions": [
+    "D’Artagnan",
+    "Mme. Bonacieux",
+    "Monsieur Bonacieux",
+    "Monsieur Planchet",
+    "de Tréville"
    ]
   },
   {
@@ -719,6 +1135,28 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 6629,
+   "passages": [
+    "D’Artagnan knew that, although a Gascon, M. de Tréville was not in the habit of making promises, and that when by chance he did promise, he more than kept his word.",
+    "Now, as they had already traveled eleven leagues, D’Artagnan thought it time to stop, whether Porthos were or were not in the inn.",
+    "“What can you expect, my dear Porthos; a man is not privileged in all ways,” said D’Artagnan."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Grimaud",
+    "Guards",
+    "M. Bonacieux",
+    "Monsieur Bonacieux",
+    "Monsieur Porthos",
+    "Mousqueton",
+    "Musketeer",
+    "Richelieu",
+    "de Tréville"
    ]
   },
   {
@@ -753,6 +1191,25 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 5661,
+   "passages": [
+    "D ’Artagnan had said nothing to Porthos of his wound or of his procurator’s wife.",
+    "“Let us speak French, my father,” said he to the Jesuit; “Monsieur d’Artagnan will enjoy our conversation better.”",
+    "An officer who saw me, with a jealous eye, reading the Lives of the Saints to the mistress of the house, entered suddenly and without being announced."
+   ],
+   "mentions": [
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "Mme. Bonacieux",
+    "Musketeer",
+    "de Cavois",
+    "de Tréville"
    ]
   },
   {
@@ -766,6 +1223,21 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 6627,
+   "passages": [
+    "“Do you think, then, that any harm can have happened to him?” asked Aramis.",
+    "As for myself, as soon as I recovered my senses I went to Monsieur the Governor, to whom I related all that had passed, and asked, what I should do with my prisoner.",
+    "“This will teach you,” said D’Artagnan, “to treat the guests God sends you in a more courteous fashion.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Grimaud",
+    "Guards",
+    "Mme. Bonacieux",
+    "de Tréville"
    ]
   },
   {
@@ -786,6 +1258,25 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 4622,
+   "passages": [
+    "“Ah, you see how it is,” said Athos, becoming still paler, but yet attempting to laugh; “I was sure it was so—the hanging of people is my nightmare.”",
+    "“You would do so?” said D’Artagnan, undecided, so strongly did the confidence of Athos begin to prevail, in spite of himself.",
+    "“Do you know what we are eating here?” said Athos, at the end of ten minutes."
+   ],
+   "mentions": [
+    "Anne",
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "D’Artagnan",
+    "Grimaud",
+    "Jesuit",
+    "Mme. Bonacieux",
+    "Mousqueton",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -820,6 +1311,29 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 2868,
+   "passages": [
+    "The three friends—for, as we have said, Athos had sworn not to stir a foot to equip himself—went out early in the morning, and returned late at night.",
+    "When the lady of the red cushion came close to Porthos, Porthos drew his dripping hand from the font.",
+    "“Madame Coquenard,” said Porthos, “remember the first letter you wrote me, and which I preserve engraved in my memory.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Grimaud",
+    "Guards",
+    "Madame Coquenard",
+    "Milady",
+    "Mme. Bonacieux",
+    "Monsieur Guardsman",
+    "Monsieur Porthos",
+    "Mousqueton",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -847,6 +1361,28 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 2648,
+   "passages": [
+    "He saw her get into her carriage, and heard her order the coachman to drive to St. Germain.",
+    "D’Artagnan then only half-lied, which is lying but little, when he said that by going in search of Milady he at the same time went in search of Constance.",
+    "“Needless,” said the Englishman; “I am well furnished with such playthings.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Englishman",
+    "Gascon",
+    "Grimaud",
+    "Lubin",
+    "Madame Bonacieux",
+    "Milady",
+    "Mme. Bonacieux",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -874,6 +1410,28 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 2629,
+   "passages": [
+    "“Therefore your lordship may suppose they are only assumed names,” said Athos.",
+    "“Then,” said D’Artagnan, “let us give the money to the lackeys, as Lord de Winter desired us to do.”",
+    "When he had finished, he went to a table upon which was a salver with Spanish wine and glasses."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Dover",
+    "D’Artagnan",
+    "Eminence",
+    "Englishman",
+    "Gascon",
+    "Grimaud",
+    "Guards",
+    "Madame Bonacieux",
+    "Milady",
+    "Mousqueton",
+    "de Cavois",
+    "de Tréville"
    ]
   },
   {
@@ -901,6 +1459,22 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 3229,
+   "passages": [
+    "The name of Porthos produced its effect upon the clerks, who began to laugh; but Porthos turned sharply round, and every countenance quickly recovered its gravity.",
+    "Mme. Coquenard smiled, and upon a sign from her everyone eagerly took his seat.",
+    "M. Coquenard, after the luxuries of such a repast, which he called an excess, felt the want of a siesta."
+   ],
+   "mentions": [
+    "Buckingham",
+    "D’Artagnan",
+    "Guardsmen",
+    "Madame Coquenard",
+    "Mme. Coquenard",
+    "Monsieur Porthos",
+    "Mousqueton",
+    "Musketeer"
    ]
   },
   {
@@ -923,6 +1497,52 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 3168,
+   "passages": [
+    "And Kitty, who had not let go the hand of D’Artagnan, led him up a little dark, winding staircase, and after ascending about fifteen steps, opened a door.",
+    "“Well,” said he to the young girl, “are you willing, my dear Kitty, that I should give you a proof of that love which you doubt?”",
+    "D’Artagnan came the next day to Milady’s, and finding her in a very ill-humor, had no doubt that it was lack of an answer from M. de Wardes that provoked her thus."
+   ],
+   "mentions": [
+    "Athos",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Kitty",
+    "Milady",
+    "Mme. Bonacieux",
+    "Monsieur Dessessart",
+    "de Tréville",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2835,
+   "passages": [
+    "This day of reunion was the same day as that on which Kitty came to find D’Artagnan.",
+    "“Bazin, my friend,” said Aramis, “I believe you meddle with my conversation.”",
+    "He continued his way toward the Quai des Grands Augustins, while the two friends went to ring at the bell of the unfortunate Porthos."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Béarnese",
+    "D’Artagnan",
+    "Englishman",
+    "Kitty",
+    "M. Coquenard",
+    "Madame Bonacieux",
+    "Milady",
+    "Mme. Coquenard",
+    "Monsieur Coquenard",
+    "Monsieur Porthos",
+    "Mousqueton",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -936,6 +1556,37 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2495,
+   "passages": [
+    "Our Gascon knew, by the first glance of his eye, that his billet had been delivered, and that this billet had had its effect.",
+    "“You notice my ring?” said the Gascon, proud to display so rich a gift in the eyes of his friends.",
+    "And Athos bowed to D’Artagnan like a man who wishes it understood that he would not be sorry to be left alone with his thoughts."
+   ],
+   "mentions": [
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Kitty",
+    "Milady"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 2299,
+   "passages": [
+    "The next day Kitty went to see the young man again, and related to him all that had passed on the preceding evening.",
+    "“Well, now let us talk a little seriously,” said Milady, in her turn drawing her armchair nearer to D’Artagnan’s chair.",
+    "“And how do you know it?” asked Milady, seizing both his hands, and endeavoring to read with her eyes to the bottom of his heart."
+   ],
+   "mentions": [
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Kitty",
+    "Milady"
    ]
   },
   {
@@ -949,6 +1600,19 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 2347,
+   "passages": [
+    "He walked six or seven times round the Place Royale, turning at every ten steps to look at the light in Milady’s apartment, which was to be seen through the blinds.",
+    "“He shall die, then, since you condemn him!” said D’Artagnan, in so firm a tone that it appeared to Milady an undoubted proof of devotion.",
+    "But without taking any heed of the sword, Milady endeavored to get near enough to him to stab him, and did not stop till she felt the sharp point at her throat."
+   ],
+   "mentions": [
+    "Artagnan",
+    "D’Artagnan",
+    "Gascon",
+    "Kitty",
+    "Milady"
    ]
   },
   {
@@ -962,6 +1626,29 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3035,
+   "passages": [
+    "“Grimaud,” said Athos, coming out of his apartment in a dressing gown, “Grimaud, I thought I heard you permitting yourself to speak?”",
+    "“I cannot take you, however, to the siege of La Rochelle,” said D’Artagnan.",
+    "“Well, then, let us all fly,” said Athos, “and leave nobody here but Planchet to bring us news.”"
+   ],
+   "mentions": [
+    "Amiens",
+    "Aramis",
+    "Artagnan",
+    "Athos",
+    "D’Artagnan",
+    "Gascon",
+    "Grimaud",
+    "Guards",
+    "Kitty",
+    "Madame Bonacieux",
+    "Milady",
+    "Monsieur Chevalier",
+    "Musketeer",
+    "Picard",
+    "de Winter"
    ]
   },
   {
@@ -975,6 +1662,30 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3042,
+   "passages": [
+    "“And besides, it will be a chance for displaying our new equipments,” said Porthos.",
+    "“Send your saddle, then, to the hôtel of the Musketeers, and your horse can be brought back with ours.”",
+    "All had plainly seen a woman’s head appear at the window, but none of them, except Athos, knew Mme. Bonacieux."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Grimaud",
+    "Guards",
+    "Jussac",
+    "Milady",
+    "Mme. Bonacieux",
+    "Mme. Coquenard",
+    "Mousqueton",
+    "de Cavois",
+    "de Tréville"
    ]
   },
   {
@@ -988,6 +1699,31 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 2719,
+   "passages": [
+    "No one had a more searching eye than the Cardinal de Richelieu, and D’Artagnan felt this glance run through his veins like a fever.",
+    "“Young man,” said Richelieu, “if I shall be able to say to you at another time what I have said to you today, I promise you to do so.”",
+    "That night brought together all those comrades of the Guards of M. Dessessart and the company of Musketeers of M. de Tréville who had been accustomed to associate together."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Guards",
+    "Kitty",
+    "M. Coquenard",
+    "M. Dessessart",
+    "Milady",
+    "Mme. Bonacieux",
+    "Mme. Coquenard",
+    "Monsieur Dessessart",
+    "Musketeer",
+    "Richelieu",
+    "de Tréville"
    ]
   },
   {
@@ -1008,6 +1744,30 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4534,
+   "passages": [
+    "The Comte de Toiras retired into the citadel St. Martin with his garrison, and threw a hundred men into a little fort called the fort of La Prée.",
+    "At the end of a few minutes Monsieur raised his voice, and said, “I want for this mission three or four volunteers, led by a man who can be depended upon.”",
+    "“We were to have conveyed her to a hôtel in the Place Royale,” said the wounded man."
+   ],
+   "mentions": [
+    "Anne",
+    "Aramis",
+    "Athos",
+    "Austria",
+    "Buckingham",
+    "Chalais",
+    "D’Artagnan",
+    "Eminence",
+    "Englishmen",
+    "Guards",
+    "Guardsmen",
+    "M. Dessessart",
+    "Milady",
+    "Mme. Bonacieux",
+    "Monsieur Guardsman",
+    "Richelieu"
    ]
   },
   {
@@ -1028,6 +1788,25 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2499,
+   "passages": [
+    "“And so, connoisseurs in wine as we are, we have sent you some Anjou wine?” said Porthos.",
+    "“My faith! never mind where it comes from,” said Porthos, “let us taste it, and if it is good, let us drink it.”",
+    "“Well,” said D’Artagnan to Athos, “you see, my dear friend, that this is war to the death.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bassompierre",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Guards",
+    "Guardsmen",
+    "Madame Bonacieux",
+    "Monsieur Guardsman",
+    "Musketeer",
+    "de Tréville"
    ]
   },
   {
@@ -1055,6 +1834,25 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 2774,
+   "passages": [
+    "The cardinal was left free to carry on the siege, without having, at least at the present, anything to fear on the part of the English.",
+    "“King’s Musketeers,” said Athos, more and more convinced that he who interrogated them had the right to do so.",
+    "“These fellows were drunk,” said Athos, “and knowing there was a lady who had arrived at the cabaret this evening, they wanted to force her door.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bassompierre",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "Monsieur Porthos",
+    "Musketeer",
+    "Richelieu",
+    "Rochellais",
+    "de Tréville"
    ]
   },
   {
@@ -1068,6 +1866,57 @@
      "from": 44,
      "from_label": "Chapter XLIV"
     }
+   ],
+   "words": 2794,
+   "passages": [
+    "Then, seeing that none of their replies could throw any light on the subject, Porthos called the host and asked for dice.",
+    "“And yet,” said Milady, with a persistence that proved she wished to see clearly to the end of the mission with which she was about to be charged, “if he persists?”",
+    "“When once in the Bastille, there is no afterward!” said the cardinal, in a low voice."
+   ],
+   "mentions": [
+    "Amiens",
+    "Aramis",
+    "Athos",
+    "Austria",
+    "Bastille",
+    "Buckingham",
+    "De Wardes",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "King Henry",
+    "Madame Bonacieux",
+    "Milady",
+    "Monsieur Chevalier",
+    "Musketeer",
+    "Richelieu"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [],
+   "words": 2057,
+   "passages": [
+    "He opened the door of the room in which the Musketeers were, and found Porthos playing an earnest game of dice with Aramis.",
+    "“But,” said Milady, in a hollow, faint voice, “what brings you back to me, and what do you want with me?”",
+    "With another man, Milady might have preserved some doubt; but she knew Athos."
+   ],
+   "mentions": [
+    "Anne",
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "De Wardes",
+    "D’Artagnan",
+    "Eminence",
+    "Englishman",
+    "Madame Bonacieux",
+    "Milady",
+    "Monsieur Porthos",
+    "Mousqueton",
+    "Musketeer",
+    "Richelieu"
    ]
   },
   {
@@ -1090,6 +1939,22 @@
      "from": 46,
      "from_label": "Chapter XLVI"
     }
+   ],
+   "words": 2249,
+   "passages": [
+    "“Oh, oh!” said D’Artagnan, comprehending the slight frown of the Musketeer.",
+    "“But,” said D’Artagnan, in the ear of Athos, “you are going to get us all killed without mercy.”",
+    "“A desert would not have been amiss,” said Porthos; “but it behooved us to find it.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "D’Artagnan",
+    "Grimaud",
+    "Guards",
+    "Guardsmen",
+    "Musketeer",
+    "Rochellais"
    ]
   },
   {
@@ -1103,6 +1968,36 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 5400,
+   "passages": [
+    "“But we could throw them into the ditch,” said Porthos, “after having assured ourselves they have nothing in their pockets.”",
+    "“Gentlemen,” said Athos, “no divided attention, I beg; let each one pick out his man.”",
+    "“Come along, Athos, come along!” cried D’Artagnan; “now we have found everything except money, it would be stupid to be killed.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "Buckingham",
+    "De Wardes",
+    "D’Artagnan",
+    "Eminence",
+    "Gospel",
+    "Grimaud",
+    "Guards",
+    "Guardsmen",
+    "M. Dessessart",
+    "Milady",
+    "Monsieur Dessessart",
+    "Monsieur Guardsman",
+    "Monsieur Porthos",
+    "Musketeer",
+    "Rochellais",
+    "Swiss",
+    "de Busigny",
+    "de Tréville",
+    "de Winter"
    ]
   },
   {
@@ -1137,6 +2032,31 @@
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
+   ],
+   "words": 4921,
+   "passages": [
+    "D’Artagnan alone had discovered nothing—he, ordinarily the most inventive of the four; but it must be also said that the very name of Milady paralyzed him.",
+    "“My dear Athos,” said Aramis, “you speak like Nestor, who was, as everyone knows, the wisest among the Greeks.”",
+    "“Well, pardieu! ” said Aramis, “it was only this: I had a dream, and I related it to her.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "Englishman",
+    "Gospel",
+    "Grimaud",
+    "Madame Bonacieux",
+    "Milady",
+    "Mousqueton",
+    "Musketeer",
+    "Picard",
+    "Swiss",
+    "de Busigny",
+    "de Tréville",
+    "de Winter"
    ]
   },
   {
@@ -1157,6 +2077,20 @@
      "from": 49,
      "from_label": "Chapter XLIX"
     }
+   ],
+   "words": 2803,
+   "passages": [
+    "Nine days after leaving the Charente, pale with fatigue and vexation, Milady saw only the blue coasts of Finisterre appear.",
+    "“But I am not a foreigner, sir,” said she, with an accent as pure as ever was heard between Portsmouth and Manchester; “my name is Lady Clarik, and this measure—”",
+    "Almost immediately the door of the carriage was opened, the young man sprang lightly out and presented his hand to Milady, who leaned upon it, and in her turn alighted with tolerable calmness."
+   ],
+   "mentions": [
+    "Athos",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "Milady",
+    "de Winter"
    ]
   },
   {
@@ -1170,6 +2104,22 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 2763,
+   "passages": [
+    "“And my only heir, are you not?” said Lord de Winter in his turn, fixing his eyes on those of Milady.",
+    "And the baron pointed, with a slow and accusing gesture, to the left shoulder of Milady, which he almost touched with his finger.",
+    "“Come in, my dear John,” said Lord de Winter, “come in, and shut the door.”"
+   ],
+   "mentions": [
+    "Athos",
+    "Buckingham",
+    "D’Artagnan",
+    "Kitty",
+    "Lord Duke",
+    "Milady",
+    "Mr. Felton",
+    "de Winter"
    ]
   },
   {
@@ -1183,6 +2133,55 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3904,
+   "passages": [
+    "As to Monsieur, who had begun the siege, he left to the cardinal the task of finishing it.",
+    "“You are speaking, you scoundrel!” said Athos, rising upon his elbow, and transfixing Grimaud with his flaming look.",
+    "The countenances of all gave evidence of terror, for notwithstanding the friendly adieu of his Eminence, they plainly perceived that the cardinal went away with rage in his heart."
+   ],
+   "mentions": [
+    "Anne",
+    "Aramis",
+    "Athos",
+    "Austria",
+    "Bassompierre",
+    "Bastille",
+    "Buckingham",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Eminence",
+    "Gascon",
+    "Grimaud",
+    "Huguenots",
+    "Milady",
+    "Monsieur Cardinal",
+    "Musketeer",
+    "Richelieu",
+    "Rochellais",
+    "Schomberg",
+    "de Tréville"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 2573,
+   "passages": [
+    "Besides, to do all this, time is necessary—months, years; and she has ten or twelve days, as Lord de Winter, her fraternal and terrible jailer, has told her.",
+    "“But, my lieutenant,” said a soldier, less stoical than his chief, and who had approached Milady, “this woman is not asleep.”",
+    "But this time Milady lent a more attentive ear than the first, and she heard their steps die away in the distance of the corridor."
+   ],
+   "mentions": [
+    "Buckingham",
+    "De Wardes",
+    "D’Artagnan",
+    "John",
+    "Milady",
+    "Mme. Bonacieux",
+    "Richelieu",
+    "de Winter"
    ]
   },
   {
@@ -1217,6 +2216,105 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 2498,
+   "passages": [
+    "“Then,” said Felton, who became impatient, “say yourself, madame, what treatment you wish followed.”",
+    "“I am in the hands of my enemies,” continued she, with that tone of enthusiasm which she knew was familiar to the Puritans.",
+    "Felton believed he heard the singing of the angel who consoled the three Hebrews in the furnace."
+   ],
+   "mentions": [
+    "D’Artagnan",
+    "Milady",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [],
+   "words": 3122,
+   "passages": [
+    "He must be retained, or rather he must be left quite alone; and Milady but obscurely perceived the means which could lead to this result.",
+    "“I could not have thought that there was an Englishman in all England who would have required so long an explanation to make him understand of whom I was speaking.”",
+    "She thought that Lord de Winter had hastened her departure; she thought she was condemned to set off that very evening."
+   ],
+   "mentions": [
+    "Buckingham",
+    "Englishman",
+    "Milady",
+    "Mr. Felton",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [],
+   "words": 2983,
+   "passages": [
+    "“Do not question me,” said the prisoner; “you know that we who are true Christians are forbidden to lie.”",
+    "However fugitive this homicide flash, Felton saw it, and started as if its light had revealed the abysses of this woman’s heart.",
+    "“There is someone, then, concealed here whose throat this amiable lady is desirous of cutting,” said de Winter, in an ironical, contemptuous tone."
+   ],
+   "mentions": [
+    "Buckingham",
+    "D’Artagnan",
+    "John",
+    "Milady",
+    "Musketeer",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 5415,
+   "passages": [
+    "Like all persons of real genius, Milady knew what suited her nature and her means.",
+    "“Here is the knife,” said Felton, drawing from his pocket the weapon which he had brought, according to his promise, but which he hesitated to give to his prisoner.",
+    "Milady saw at a single glance all the painful feelings she inspired in Felton by dwelling on every detail of her recital; but she would not spare him a single pang."
+   ],
+   "mentions": [
+    "Buckingham",
+    "D’Artagnan",
+    "Milady",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 2248,
+   "passages": [
+    "Mine you have heard, and that is to pursue you—on earth to the tribunal of men, in heaven to the tribunal of God.’",
+    "He said nothing; he only girded on his sword, wrapped himself in his cloak, and went straight to Buckingham Palace.",
+    "Milady perceived that all was lost unless she gave Felton an immediate and terrible proof of her courage."
+   ],
+   "mentions": [
+    "Buckingham",
+    "King Charles",
+    "Milady",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [],
+   "words": 2739,
+   "passages": [
+    "Milady smiled at this thought, for Felton was now her only hope—her only means of safety.",
+    "Milady shut the window, extinguished the lamp, and went, as Felton had desired her, to lie down on the bed.",
+    "“But what is the matter with my hands!” asked Milady; “it seems as if my wrists had been crushed in a vice.”"
+   ],
+   "mentions": [
+    "Buckingham",
+    "La Rochelle",
+    "Milady",
+    "de Winter"
    ]
   },
   {
@@ -1230,6 +2328,23 @@
      "from": 59,
      "from_label": "Chapter LIX"
     }
+   ],
+   "words": 3524,
+   "passages": [
+    "Felton jumped onshore, climbed the little ascent which led to the top of the cliff, saluted Milady a last time, and took his course toward the city.",
+    "“Reply to them, my Lord,” said Felton; “the circumstances are more serious than you perhaps believe.”",
+    "“And you would be quite wrong, my dear De Winter,” said Buckingham, holding out his hand to him."
+   ],
+   "mentions": [
+    "Anne",
+    "Austria",
+    "Buckingham",
+    "D’Artagnan",
+    "La Rochelle",
+    "Milady",
+    "Mr. Felton",
+    "Patrick",
+    "de Winter"
    ]
   },
   {
@@ -1243,6 +2358,28 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 1941,
+   "passages": [
+    "The cardinal accompanied his Majesty from Surgères to Mauzes; and there the king and his minister took leave of each other with great demonstrations of friendship.",
+    "“Good Lord!” said D’Artagnan, who, as we have often said, never stumbled at anything.",
+    "“Yes,” said Aramis, “but that one word is the name of some town or village.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "Buckingham",
+    "D’Artagnan",
+    "Eminence",
+    "La Rochelle",
+    "Madame Bonacieux",
+    "Michon",
+    "Milady",
+    "Mme. Bonacieux",
+    "Richelieu",
+    "Rochellais",
+    "de Tréville"
    ]
   },
   {
@@ -1270,6 +2407,58 @@
      "from": 61,
      "from_label": "Chapter LXI"
     }
+   ],
+   "words": 4316,
+   "passages": [
+    "She inquired for the convent of the Carmelites, and went thither immediately.",
+    "“And when can I see this young lady, for whom I already feel so great a sympathy?” asked Milady.",
+    "“Do you not understand?” said Milady, who had already overcome her agitation and recovered all her presence of mind."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "Comte de Rochefort",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Eminence",
+    "Englishwoman",
+    "Gascon",
+    "Kitty",
+    "La Rochelle",
+    "Madame Bonacieux",
+    "Milady",
+    "Mme. Bonacieux",
+    "Monsieur Cardinal",
+    "Musketeer",
+    "Richelieu",
+    "de Tréville"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXII",
+   "people": [],
+   "words": 1480,
+   "passages": [
+    "“Imagine my astonishment,” continued Milady, “when I found myself face to face with this woman!”",
+    "“Bah!” said Milady, with a smile that belonged only to herself; “you forget that I am her best friend.”",
+    "“A little town on the Lys; I shall only have to cross the river, and I shall be in a foreign country.”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "Buckingham",
+    "Comte de Rochefort",
+    "D’Artagnan",
+    "Eminence",
+    "La Rochelle",
+    "Madame Bonacieux",
+    "Milady",
+    "Monsieur Cardinal",
+    "Monsieur Chevalier",
+    "de Winter"
    ]
   },
   {
@@ -1283,6 +2472,25 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 4594,
+   "passages": [
+    "Milady arose, went to the door, opened it, looked in the corridor, and then returned and seated herself close to Mme. Bonacieux.",
+    "As we have already said, Milady was admirably acquainted with this part of France.",
+    "“Madame!” said Athos, “madame, in the name of heaven, whose empty glass is this?”"
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Comte de Rochefort",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Eminence",
+    "Guards",
+    "La Rochelle",
+    "Milady",
+    "Mme. Bonacieux",
+    "de Winter"
    ]
   },
   {
@@ -1296,6 +2504,24 @@
      "from": 51,
      "from_label": "Chapter LI"
     }
+   ],
+   "words": 1991,
+   "passages": [
+    "Besides, Milady knew the masters, and did not know the lackeys; on the contrary, the lackeys knew Milady perfectly.",
+    "Some minutes after, the superior of the convent sent to inform the Musketeers that the burial would take place at midday.",
+    "Satisfied with this discovery which confirmed all his suspicions, Athos returned to the hôtel, and found Planchet impatiently waiting for him."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Béthune",
+    "Comte de Rochefort",
+    "D’Artagnan",
+    "Grimaud",
+    "Milady",
+    "Mousqueton",
+    "Musketeer",
+    "de Winter"
    ]
   },
   {
@@ -1309,6 +2535,47 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 2557,
+   "passages": [
+    "“Gentlemen,” said Athos, “she is alone within half a league of us, in the direction of the river.”",
+    "Milady raised her head, saw close to the panes the pale face of Athos, and screamed.",
+    "All eyes were turned towards Athos, whose real name that was, and who made a sign with his head that all was true which the executioner had said."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "Constance Bonacieux",
+    "D’Artagnan",
+    "Fère",
+    "Grimaud",
+    "Milady",
+    "Mousqueton",
+    "de Winter"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 1532,
+   "passages": [
+    "The executioner walked behind them, and Lord de Winter, D’Artagnan, Porthos, and Aramis walked behind the executioner.",
+    "“Willingly, monseigneur,” said the executioner; “for as I am a good Catholic, I firmly believe I am acting justly in performing my functions on this woman.”",
+    "The boat moved off toward the left-hand shore of the Lys, bearing the guilty woman and the executioner; all the others remained on the right-hand bank, where they fell on their knees."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Buckingham",
+    "Béthune",
+    "D’Artagnan",
+    "Grimaud",
+    "Milady",
+    "Mousqueton",
+    "de Tréville",
+    "de Winter"
    ]
   },
   {
@@ -1322,6 +2589,36 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 3329,
+   "passages": [
+    "“Holloa, Monsieur d’Artagnan!” said he, “is not that you whom I see yonder?”",
+    "“Monsieur,” said the cardinal, “if Milady de Winter has committed the crimes you lay to her charge, she shall be punished.”",
+    "He was received in triumph, as if he came from conquering an enemy and not Frenchmen."
+   ],
+   "mentions": [
+    "Aramis",
+    "Athos",
+    "Bastille",
+    "Buckingham",
+    "Béthune",
+    "Carmelites",
+    "Comte de Rochefort",
+    "D’Artagnan",
+    "Eminence",
+    "Fère",
+    "Gascon",
+    "Grimaud",
+    "La Rochelle",
+    "M. Bonacieux",
+    "Milady",
+    "Mme. Bonacieux",
+    "Mme. Coquenard",
+    "Monsieur Chevalier",
+    "Mousqueton",
+    "Musketeer",
+    "Richelieu",
+    "de Winter"
    ]
   }
  ]

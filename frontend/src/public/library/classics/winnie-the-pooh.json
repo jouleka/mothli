@@ -1,7 +1,7 @@
 {
  "slug": "winnie-the-pooh",
  "rank": 114,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 67098,
  "title": "Winnie-the-Pooh",
  "author": "A. A. Milne",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1356,
+   "passages": [
+    "Pooh was walking round and round in a circle, thinking of something else, and when Piglet called to him, he just went on walking.",
+    "Piglet scratched his ear in a nice sort of way, and said that he had nothing to do until Friday, and would be delighted to come, in case it really was a Woozle.",
+    "\"It isn't the sort of thing you can do in the afternoon,\" said Piglet quickly."
    ]
   },
   {
@@ -95,6 +101,34 @@
      "from": 2,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1626,
+   "passages": [
+    "The Old Grey Donkey, Eeyore, stood by himself in a thistly corner of the forest, his front feet well apart, his head on one side, and thought about things.",
+    "So Winnie-the-Pooh went off to find Eeyore's tail.",
+    "Then——\" \"Just a moment,\" said Pooh, holding up his paw. \" What do we do to this—what you were saying?"
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Pooh",
+    "Winnie-the-Pooh"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter V",
+   "people": [],
+   "words": 2944,
+   "passages": [
+    "Pooh's first idea was that they should dig a Very Deep Pit, and then the Heffalump would come along and fall into the Pit, and—— \"Why?\" said Piglet.",
+    "So Piglet put the jar at the bottom of the Pit, and climbed out, and they went off home together.",
+    "But somehow, having got so near, he felt that he must just see what a Heffalump was like."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Piglet",
+    "Pooh",
+    "Winnie-the-Pooh"
    ]
   },
   {
@@ -108,6 +142,19 @@
      "from": 4,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2874,
+   "passages": [
+    "Eeyore, the old grey Donkey, stood by the side of the stream, and looked at himself in the water.",
+    "So, as he was just passing the Hundred Acre Wood, he went inside to call on Owl, who lived there.",
+    "So he trotted on, rather sadly now, and down he came to the side of the stream where Eeyore was, and called out to him."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Eeyore",
+    "Owl",
+    "Piglet",
+    "Pooh"
    ]
   },
   {
@@ -142,6 +189,78 @@
      "from": 5,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3135,
+   "passages": [
+    "Nobody seemed to know where they came from, but there they were in the Forest: Kanga and Baby Roo.",
+    "\"Oh, yes,\" said Kanga, but she still looked at Baby Roo. \" How did it go, Pooh?\" said Rabbit.",
+    "Of course as soon as Kanga unbuttoned her pocket, she saw what had happened."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Eeyore",
+    "Owl",
+    "Piglet",
+    "Pooh"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 3271,
+   "passages": [
+    "\"We are all going on an Expedition,\" said Christopher Robin, as he got up and brushed himself.",
+    "And as they walked, they chattered to each other of this and that, all except Pooh, who was making up a song.",
+    "\"Well,\" said Pooh, \" I think——\" But we shall never know what Pooh thought, for there came a sudden squeak from Roo, a splash, and a loud cry of alarm from Kanga."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Eeyore",
+    "Kanga",
+    "Owl",
+    "Piglet",
+    "Pooh",
+    "Rabbit",
+    "Roo"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 2905,
+   "passages": [
+    "It went on raining, and every day the water got a little higher, until now it was nearly up to Piglet's window ... and still he hadn't done anything.",
+    "It was on this morning that Owl came flying over the water to say \"How do you do,\" to his friend Christopher Robin.",
+    "\"How did you get here, Pooh?\" asked Christopher Robin, when he was ready to talk again."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Eeyore",
+    "Kanga",
+    "Owl",
+    "Piglet",
+    "Pooh",
+    "Rabbit",
+    "Roo",
+    "Winnie-the-Pooh"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter X",
+   "people": [],
+   "words": 362,
+   "passages": [
+    "\"Oh, that's what it's for, is it?\" said Owl."
+   ],
+   "mentions": [
+    "Christopher Robin",
+    "Eeyore",
+    "Owl",
+    "Piglet",
+    "Pooh"
    ]
   }
  ]

@@ -1,9 +1,9 @@
 {
  "slug": "kate-mulhall",
  "rank": 60,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78040,
- "title": "Kate Mulhall : $b A Romance of the Oregon Trail",
+ "title": "Kate Mulhall: A Romance of the Oregon Trail",
  "author": "Ezra Meeker",
  "blurb": "\"Kate Mulhall\" by Ezra Meeker is a historical romance novel written in the early 20th century. The story follows a strong-willed Missouri farm girl who joins her family’s overland migration to the Oregon Country, mixing frontier hardships with questions of conscience.",
  "genres": [
@@ -59,13 +59,6 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Catherine",
-     "also": [],
-     "line": "Now for once in his life he had something to keep from Catherine, who had told him what she had surmised—and in fact knew—Kate's secret, although only through her motherly instinct to read signs often plainer than words.",
-     "from": 1,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Squire Mulhall",
      "also": [],
      "line": "Squire Mulhall could see the humor of the incident, but realized a very serious side to it, as illustrating how little they knew about outfitting for the great journey.",
@@ -73,9 +66,23 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Catherine",
+     "also": [],
+     "line": "Now for once in his life he had something to keep from Catherine, who had told him what she had surmised—and in fact knew—Kate's secret, although only through her motherly instinct to read signs often plainer than words.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mrs. Whitman",
      "also": [],
      "line": "It will be recalled how Dr. Whitman swam the Platte where it was a mile wide, and re-crossed with the cattle until nearly exhausted, while Mrs. Whitman and",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Mulhall",
+     "also": [],
+     "line": "Kate's companion had exercised much the same influence upon her as the Quaker mother had upon Mrs. Mulhall; and shortly after midnight she also passed from consciousness to sweet slumber.",
      "from": 1,
      "from_label": "Chapter II"
     },
@@ -92,14 +99,13 @@
      "line": "Mrs. Spalding were towed over in a frail bullboat by two Indian women swimming, accompanied by Indian boys who assisted them heroically.",
      "from": 1,
      "from_label": "Chapter II"
-    },
-    {
-     "name": "Mrs. Mulhall",
-     "also": [],
-     "line": "Kate's companion had exercised much the same influence upon her as the Quaker mother had upon Mrs. Mulhall; and shortly after midnight she also passed from consciousness to sweet slumber.",
-     "from": 1,
-     "from_label": "Chapter II"
     }
+   ],
+   "words": 7792,
+   "passages": [
+    "Neither Ben, the Squire nor Kate knew anything about oxen; but all realized that they must have a team.",
+    "In a stroll of a couple of hours Mulhall noticed a number of intoxicated men, though not many were boisterous; the intoxicants evidently came from the camps.",
+    "When Ben returned to camp it was evident that he was in virtual collapse, his strength nearly gone and his pulse weak."
    ]
   },
   {
@@ -134,6 +140,19 @@
      "from": 2,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 9879,
+   "passages": [
+    "Unsaddling Nell and harnessing her alongside Dick, the Squire started the outfit on the road, advising Catherine to camp as soon as a suitable place could be found.",
+    "\"We ought to go ahead, Ben,\" Craig said in his broad Scotch brogue, particularly when considering grave subjects.",
+    "\"Yes,\" Kate answered, \"but not as a prisoner;\" and added, \"it would be better off with its mother, don't you think?\""
+   ],
+   "mentions": [
+    "Ben Hardy",
+    "Catherine",
+    "Kate",
+    "Linda",
+    "Squire Mulhall"
    ]
   },
   {
@@ -217,6 +236,18 @@
      "from": 3,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 8199,
+   "passages": [
+    "Agents of the American Government came into the country to make what may, by courtesy, be called \"treaties\" with the natives.",
+    "Both Pelton and Kate felt a genuine pang of grief at the untimely fate of the unfortunate young man.",
+    "Kate asked, to which Isaac replied that at least it looked like the picture of one; and she admitted it did."
+   ],
+   "mentions": [
+    "Ben Hardy",
+    "Kate",
+    "Sarah",
+    "Squire Mulhall"
    ]
   },
   {
@@ -265,6 +296,25 @@
      "from": 4,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5741,
+   "passages": [
+    "About the same time Kate saw either a boat or large canoe coming directly toward them and wondering what it could mean, called Isaac's attention to it.",
+    "In the course of his wanderings, Isaac had some thrilling experiences which came near ending in tragedy.",
+    "On the afternoon of the last day of school, the ponies were brought by Pelton's direction into the front yard before the girls came home."
+   ],
+   "mentions": [
+    "Andrew",
+    "Ben Hardy",
+    "Craig",
+    "Indians",
+    "Isaac",
+    "Kate",
+    "Linda",
+    "Sally",
+    "Sarah",
+    "Squire Mulhall",
+    "Steicca"
    ]
   },
   {
@@ -301,6 +351,26 @@
      "from": 5,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 8177,
+   "passages": [
+    "Ben Hardy had traversed, in the opposite direction, the route that Isaac Pelton took; and for the same object—to secure the girl of his choice for a life companion.",
+    "Believing that all danger from Indians had passed, Robert and Abraham Shaeffer concluded to try their fortune in the California gold mines, and left the train.",
+    "But not the only one, for many like him met a similar fate on the Oregon Trail."
+   ],
+   "mentions": [
+    "Americans",
+    "Andrew",
+    "Ben Hardy",
+    "Craig",
+    "Indians",
+    "Isaac",
+    "Jennie",
+    "Kate",
+    "Linda",
+    "Mrs. Pelton",
+    "Quaker",
+    "Squire Mulhall"
    ]
   },
   {
@@ -328,6 +398,24 @@
      "from": 6,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3761,
+   "passages": [
+    "Time passed and another child—a boy—came; Isaac said the name should be Adam to perpetuate the memory of his own father, Adam Pelton.",
+    "Sarah, who had never married, soon left the village homestead to live with her sister Kate, and was a welcome addition to the Pelton household.",
+    "Adam then counselled with his father, mother and Aunt Sarah, and near the end of the talk the mother said, \"I'm ready to go; and now what do you say, father?\""
+   ],
+   "mentions": [
+    "Ben Hardy",
+    "Catherine",
+    "Craig",
+    "Father Shaeffer",
+    "Isaac",
+    "Kate",
+    "Linda",
+    "Mrs. Pelton",
+    "Mrs. Whitman",
+    "Sarah"
    ]
   },
   {
@@ -335,121 +423,33 @@
    "label": "Chapter VIII",
    "people": [
     {
-     "name": "Trail",
+     "name": "Father Pelton",
      "also": [],
-     "line": "Reaching the crest of the Continent at the South Pass, they camped a short distance off the Trail; and when morning came found banks of snow in the hollows and on the northern slopes, and thin ice in the camp bucket.",
-     "from": 2,
-     "from_label": "Chapter III"
-    },
-    {
-     "name": "Oregon Country",
-     "also": [],
-     "line": "…took the track of this man and followed it for days before overtaking him; but was well rewarded by finding his new acquaintance a very intelligent, well-read man with large experience in the Oregon Country—just the one he was seeking.",
-     "from": 1,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "States",
-     "also": [],
-     "line": "Looking around to size up the situation, he found people there from several States, of all conditions in life and with nearly as varied outfits as there were camps—scarcely any two alike.",
-     "from": 1,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Clark",
-     "also": [],
-     "line": "The Indian guide pointed out the lodge of the Chief to Lewis and Clark, who halted the column; and dismounting a little distance off, approached it on foot.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Narcissa",
-     "also": [],
-     "line": "…I could bear up under all those things, sustained by the knowledge that it is in the service of the Master, were it not that I would be leaving behind to me the most precious thing on this earth—you, Narcissa, the idol of my affections.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Dr. McLoughlin",
-     "also": [
-      "Dr. John McLoughlin"
-     ],
-     "line": "That grand old autocrat Dr. John McLoughlin had word of our arrival, came out to meet us and in the most courtly manner but with unaffected ease and dignity, ushered us into his private apartments where he said we were to be his guests…",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Chief",
-     "also": [],
-     "line": "The explorers learned from these Indians that the big Chief of the tribe was encamped about two days' travel down the river, and that a messenger had already been dispatched to notify him of the arrival of these strange men in his country.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Rockies",
-     "also": [],
-     "line": "Among the fleeting clouds well up on the eastern slope of the Rockies, nearly a mile and a half in altitude above the home they had left in old Missouri, they buried her in the shifting sands of the Sweetwater River Valley.",
-     "from": 2,
-     "from_label": "Chapter III"
-    },
-    {
-     "name": "Mr. Spalding",
-     "also": [],
-     "line": "Mr. Spalding died August 3, 1874, in his 71st year, and is buried in the Nez Perces country a few miles from Lewiston, Idaho.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Boston",
-     "also": [],
-     "line": "Wyeth, of Boston, who had organized a fur company to carry on that business in the Oregon Country; and had some forty or fifty men in his party.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Sacajawea",
-     "also": [],
-     "line": "…them as the wife of Toussaint Chaboneau, their French-Canadian guide, a young and handsome Indian woman of the Snake tribe—Sahcajahweah, meaning \"bird-woman,\" commonly known in later history by the shortened and simplified name \"Sacajawea.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Supreme Being",
-     "also": [],
-     "line": "…more than probable that they possessed a better knowledge of worshipping the Supreme Being than the poor and ignorant Indians—thoughts about which continued to agitate the minds of this truth-seeking tribe long after the departure of…",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Mr. Walker",
-     "also": [],
-     "line": "Anxious to see those aborigines from beyond the Rocky Mountains, Mr. Walker interviewed them and gives an interesting account of their appearance and the reason for their coming.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Judge Stephen Prentiss",
-     "also": [
-      "Judge Prentiss"
-     ],
-     "line": "She was the daughter of Judge Stephen Prentiss, a highly respected and well-to-do citizen of the Lake Region in New York State.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Mr. Sager",
-     "also": [],
-     "line": "Mr. Sager, a blacksmith, went in 1838 from Ohio to Missouri; in the fall of 1843 he moved to St. Joseph in that State, and in the spring of 1844 joined the Gillman party bound for the Oregon Country.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Mrs. Shaw",
-     "also": [],
-     "line": "The baby member of the family was in the care and custody of Mrs. Shaw, whose husband somewhat thoughtlessly asked Mrs. Whitman if she had any children of her own.",
+     "line": "Father Pelton took off his coat and joined Adam in some repairs made necessary by the rough going, and Sarah appeared on the scene ready to help.",
      "from": 7,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 7068,
+   "passages": [
+    "Sarah never tired praising Adam for the very convenient arrangement, and he in turn gave full credit to her for suggesting the wagon-box that made it possible.",
+    "Mother Pelton thought they might have passed the four tracks worn in the ledge of rocks that was to be the principal guide in reaching it.",
+    "In a tremulous voice she said, \"I almost feel that we ought not to have left them;\" Adam felt much the same way, but hesitating to trust his voice, made no reply."
+   ],
+   "mentions": [
+    "Adam",
+    "Ben Hardy",
+    "Benjamin",
+    "Bess",
+    "Catherine",
+    "Craig",
+    "Indians",
+    "Isaac",
+    "Kate",
+    "Linda",
+    "Mrs. Pelton",
+    "Sarah",
+    "Squire Mulhall"
    ]
   }
  ]

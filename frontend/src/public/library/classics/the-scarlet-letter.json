@@ -1,7 +1,7 @@
 {
  "slug": "the-scarlet-letter",
  "rank": 24,
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "pg": 25344,
  "title": "The Scarlet Letter",
  "author": "Nathaniel Hawthorne",
@@ -46,6 +46,16 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 485,
+   "passages": [
+    "The rust on the ponderous iron-work of its oaken door looked more antique than anything else in the New World.",
+    "It may serve, let us hope, to symbolize some sweet moral blossom, that may be found along the track, or relieve the darkening close of a tale of human frailty and sorrow."
+   ]
+  },
+  {
    "chapter": 2,
    "label": "Chapter II",
    "people": [
@@ -66,6 +76,12 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 3469,
+   "passages": [
+    "The women who were now standing about the prison-door stood within less than half a century of the period when the man-like Elizabeth had been the not altogether unsuitable representative of the sex.",
+    "Hush, now, gossips! for the lock is turning in the prison-door, and here comes Mistress Prynne herself.",
+    "It stood nearly beneath the eaves of Boston’s earliest church, and appeared to be a fixture there."
    ]
   },
   {
@@ -114,6 +130,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3172,
+   "passages": [
+    "By the Indian’s side, and evidently sustaining a companionship with him, stood a white man, clad in a strange disarray of civilized and savage costume.",
+    "It has already been noticed, that directly over the platform on which Hester Prynne stood was a kind of balcony, or open gallery, appended to the meeting-house.",
+    "The Reverend Mr. Dimmesdale bent his head, in silent prayer, as it seemed, and then came forward."
+   ],
+   "mentions": [
+    "Hester Prynne"
    ]
   },
   {
@@ -134,6 +159,29 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 2364,
+   "passages": [
+    "As night approached, it proving impossible to quell her insubordination by rebuke or threats of punishment, Master Brackett, the jailer, thought fit to introduce a physician.",
+    "As he spoke, he laid his long forefinger on the scarlet letter, which forthwith seemed to scorch into Hester’s breast, as if it had been red-hot.",
+    "The Eyes of the Wrinkled Scholar Glowed “Wherefore dost thou desire it?” inquired Hester, shrinking, she hardly knew why, from this secret bond."
+   ],
+   "mentions": [
+    "Hester Prynne"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 3442,
+   "passages": [
+    "Lonely as was Hester’s situation, and without a friend on earth who dared to show himself, she, however, incurred no risk of want.",
+    "In this manner, Hester Prynne came to have a part to perform in the world.",
+    "If she entered a church, trusting to share the Sabbath smile of the Universal Father, it was often her mishap to find herself the text of the discourse."
+   ],
+   "mentions": [
+    "Hester Prynne"
    ]
   },
   {
@@ -147,6 +195,31 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 3424,
+   "passages": [
+    "Her Pearl!—For so had Hester called her; not as a name expressive of her aspect, which had nothing of the calm, white, unimpassioned lustre that would be indicated by the comparison.",
+    "Yet Hester was hardly safe in confiding herself to that gusty tenderness; it passed, as suddenly as it came.",
+    "A Touch of Pearl’s Baby Hand One peculiarity of the child’s deportment remains yet to be told."
+   ],
+   "mentions": [
+    "Hester Prynne"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 2475,
+   "passages": [
+    "Among those who promoted the design, Governor Bellingham was said to be one of the most busy.",
+    "Without further adventure, they reached the dwelling of Governor Bellingham.",
+    "“Come along, Pearl,” said she, drawing her away."
+   ],
+   "mentions": [
+    "Governor Bellingham",
+    "Hester Prynne",
+    "Pearl"
    ]
   },
   {
@@ -174,6 +247,74 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3102,
+   "passages": [
+    "The Governor, in advance of his visitors, ascended one or two steps, and, throwing open the leaves of the great hall-window, found himself close to little Pearl.",
+    "“God gave her into my keeping,” repeated Hester Prynne, raising her voice almost to a shriek.",
+    "“You speak, my friend, with a strange earnestness,” said old Roger Chillingworth, smiling at him."
+   ],
+   "mentions": [
+    "Governor Bellingham",
+    "Hester Prynne",
+    "Master Dimmesdale",
+    "Mistress Hibbins",
+    "Mr. Dimmesdale",
+    "Mr. Wilson",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3501,
+   "passages": [
+    "They seldom, it would appear, partook of the religious zeal that brought other emigrants across the Atlantic.",
+    "In Arthur Dimmesdale, thought and imagination were so active, and sensibility so intense, that the bodily infirmity would be likely to have its groundwork there.",
+    "But—it must now be said—another portion of the community had latterly begun to take its own view of the relation betwixt Mr. Dimmesdale and the mysterious old physician."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mr. Dimmesdale",
+    "Reverend Arthur Dimmesdale",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 3299,
+   "passages": [
+    "“Perchance,” said Mr. Dimmesdale, “he earnestly desired it, but could not. ” “And wherefore?” rejoined the physician.",
+    "“None, save the freedom of a broken law,” answered Mr. Dimmesdale, in a quiet way, as if he had been discussing the point within himself.",
+    "“It is as well to have made this step,” said Roger Chillingworth to himself, looking after the minister with a grave smile."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Master Dimmesdale",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 2428,
+   "passages": [
+    "He took himself to task for his bad sympathies in reference to Roger Chillingworth, disregarded the lesson that he should have drawn from them, and did his best to root them out.",
+    "They fancied him the mouthpiece of Heaven’s messages of wisdom, and rebuke, and love.",
+    "In Mr. Dimmesdale’s secret closet, under lock and key, there was a bloody scourge."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
    ]
   },
   {
@@ -194,6 +335,206 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 3762,
+   "passages": [
+    "The good old minister came freshly from the death-chamber of Governor Winthrop, who had passed from earth to heaven within that very hour.",
+    "Whom, but the Reverend Arthur Dimmesdale, half frozen to death, overwhelmed with shame, and standing where Hester Prynne had stood!",
+    "“Worthy Sir,” answered the physician, who had now advanced to the foot of the platform."
+   ],
+   "mentions": [
+    "Governor Bellingham",
+    "Hester Prynne",
+    "Master Dimmesdale",
+    "Mistress Hibbins",
+    "Mr. Dimmesdale",
+    "Mr. Wilson",
+    "Pearl",
+    "Reverend Arthur Dimmesdale",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2940,
+   "passages": [
+    "They said that it meant Able; so strong was Hester Prynne, with a woman’s strength.",
+    "Much of the marble coldness of Hester’s impression was to be attributed to the circumstance, that her life had turned, in a great measure, from passion and feeling, to thought.",
+    "Yet, had little Pearl never come to her from the spiritual world, it might have been far otherwise."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 2230,
+   "passages": [
+    "Here and there she came to a full stop, and peeped curiously into a pool, left by the retiring tide as a mirror for Pearl to see her face in.",
+    "“Hast thou not tortured him enough?” said Hester, noticing the old man’s look.",
+    "“I have left thee to the scarlet letter,” replied Roger Chillingworth."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [],
+   "words": 2271,
+   "passages": [
+    "Or was there, as it rather seemed, a circle of ominous shadow moving along with his deformity, whichever way he turned himself?",
+    "“And what reason is that?” asked Hester, half smiling at the absurd incongruity of the child’s observation; but, on second thoughts, turning pale.",
+    "With all these sterling attributes, thought Hester, the evil which she inherited from her mother must be great indeed, if a noble woman do not grow out of this elfish child."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 2211,
+   "passages": [
+    "“And why not, mother?” asked Pearl, stopping short, just at the beginning of her race.",
+    "“O, a story about the Black Man,” answered Pearl, taking hold of her mother’s gown, and looking up, half earnestly, half mischievously, into her face.",
+    "Is it because, when the minister wrote his name in the book, the Black Man set his mark in that place?"
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mistress Hibbins",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3250,
+   "passages": [
+    "“Arthur Dimmesdale!” she said, faintly at first; then louder, but hoarsely.",
+    "“Hush, Hester!” said Arthur Dimmesdale, rising from the ground.",
+    "“Alas, what a ruin has befallen thee!” said Hester, with the tears gushing into her eyes."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 2131,
+   "passages": [
+    "Her intellect and heart had their home, as it were, in desert places, where she roamed as freely as the wild Indian in his woods.",
+    "“Thou wilt go!” said Hester, calmly, as he met her glance.",
+    "In such guise had Pearl adorned herself, when she heard her mother’s voice, and came slowly back."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Pearl"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 2397,
+   "passages": [
+    "It is as if one of the fairies, whom we left in our dear old England, had decked her out to meet us.",
+    "“Come, dearest child!” said Hester, encouragingly, and stretching out both her arms.",
+    "“Yes; now I will!” answered the child, bounding across the brook, and clasping Hester in her arms."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mistress Hibbins",
+    "Pearl"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 3824,
+   "passages": [
+    "Before Mr. Dimmesdale reached home, his inner man gave him other evidences of a revolution in the sphere of thought and feeling.",
+    "Denying himself this freak, as unworthy of his cloth, he met a drunken seaman, one of the ship’s crew from the Spanish Main.",
+    "He knew that it was himself, the thin and white-cheeked minister, who had done and suffered these things, and written thus far into the Election Sermon!"
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mistress Hibbins",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 3113,
+   "passages": [
+    "“He should not nod and smile at me, for all that,—the black, grim, ugly-eyed old man!” said Pearl.",
+    "It was as Hester said, in regard to the unwonted jollity that brightened the faces of the people.",
+    "“What mean you?” inquired Hester, startled more than she permitted to appear."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Master Brackett",
+    "Pearl",
+    "Roger Chillingworth"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 3694,
+   "passages": [
+    "Nevertheless, so abstracted was his look, it might be questioned whether Mr. Dimmesdale even heard the music.",
+    "By this time the preliminary prayer had been offered in the meeting-house, and the accents of the Reverend Mr. Dimmesdale were heard commencing his discourse.",
+    "During all this time, Hester stood, statue-like, at the foot of the scaffold."
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mistress Hibbins",
+    "Mr. Dimmesdale",
+    "Pearl"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 3043,
+   "passages": [
+    "Never, on New England soil, had stood the man so honored by his mortal brethren as the preacher!",
+    "He now left his own place in the procession, and advanced to give assistance; judging, from Mr. Dimmesdale’s aspect, that he must otherwise inevitably fall.",
+    "The Devil knew it well, and fretted it continually with the touch of his burning finger!"
+   ],
+   "mentions": [
+    "Hester Prynne",
+    "Mr. Dimmesdale",
+    "Pearl",
+    "Roger Chillingworth"
    ]
   },
   {
@@ -207,6 +548,20 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 2070,
+   "passages": [
+    "Nothing was more remarkable than the change which took place, almost immediately after Mr. Dimmesdale’s death, in the appearance and demeanor of the old man known as Roger Chillingworth.",
+    "Hester’s Return And Hester Prynne had returned, and taken up her long-forsaken shame!",
+    "Letters came, with armorial seals upon them, though of bearings unknown to English heraldry."
+   ],
+   "mentions": [
+    "Governor Bellingham",
+    "Hester Prynne",
+    "Mr. Dimmesdale",
+    "Mr. Wilson",
+    "Pearl",
+    "Roger Chillingworth"
    ]
   }
  ]

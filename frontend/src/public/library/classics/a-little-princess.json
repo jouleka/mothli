@@ -1,7 +1,7 @@
 {
  "slug": "a-little-princess",
  "rank": 194,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 146,
  "title": "A Little Princess: Being the Whole Story of Sara Crewe Now Told for the First Time",
  "author": "Frances Hodgson Burnett",
@@ -108,6 +108,12 @@
      "from": 1,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 2828,
+   "passages": [
+    "She knew quite well that if Sara wrote to her papa to tell him she was uncomfortable or unhappy, Captain Crewe would remove her at once.",
+    "Lottie Legh worshipped her to such an extent that if Sara had not been a motherly person, she would have found her tiresome.",
+    "Also it was true that while Lottie disliked Miss Minchin, who was cross, and Miss Amelia, who was foolishly indulgent, she rather liked Sara, little as she knew her."
    ]
   },
   {
@@ -135,6 +141,18 @@
      "from": 2,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 3359,
+   "passages": [
+    "\"The Mermaids swam softly about in the crystal-green water, and dragged after them a fishing-net woven of deep-sea pearls,\" she said.",
+    "\"What is her name?\" asked Sara, who had sat by the table, with her chin on her hands, as she listened absorbedly to the recital.",
+    "When Becky went downstairs, she was not the same Becky who had staggered up, loaded down by the weight of the coal scuttle."
+   ],
+   "mentions": [
+    "Lavinia",
+    "Lottie",
+    "Miss Minchin",
+    "Sara"
    ]
   },
   {
@@ -155,6 +173,21 @@
      "from": 3,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3403,
+   "passages": [
+    "Not only Sara, but the entire school, found it exciting, and made it the chief subject of conversation for weeks after it occurred.",
+    "\"Come and sit in the window-seat with me,\" Sara went on, \"and I'll whisper a story to you.\"",
+    "In time, Becky began to lose her hungry, tired feeling, and the coal box did not seem so unbearably heavy."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Crewe",
+    "Ermengarde",
+    "Lavinia",
+    "Lottie",
+    "Miss Minchin",
+    "Sara"
    ]
   },
   {
@@ -182,6 +215,43 @@
      "from": 4,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 6180,
+   "passages": [
+    "She came forward, bobbing curtsies, but between Sara's eyes and her own there passed a gleam of friendly understanding, while her words tumbled over each other.",
+    "\"At any rate,\" answered Mr. Barrow, quite snappishly, \"it would have been much better if there never had been any.\"",
+    "Miss Minchin had never looked quite so still and hard as she did when Sara came to her, a few hours later, in response to a message she had sent her."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Crewe",
+    "Ermengarde",
+    "Jessie",
+    "Lavinia",
+    "Lottie",
+    "Miss Minchin",
+    "Miss Sara",
+    "Sara"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 3405,
+   "passages": [
+    "When she went down to breakfast she saw that her seat at Miss Minchin's side was occupied by Lavinia, and Miss Minchin spoke to her coldly.",
+    "And when night came Sara always heard the humble knock at her door which meant that her handmaid was ready to help her again if she was needed.",
+    "Miss Minchin made it so easy that at last they scarcely saw each other at all."
+   ],
+   "mentions": [
+    "Becky",
+    "Ermengarde",
+    "Jessie",
+    "Lavinia",
+    "Lottie",
+    "Miss Minchin",
+    "Sara"
    ]
   },
   {
@@ -195,6 +265,20 @@
      "from": 6,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3750,
+   "passages": [
+    "Lottie's chief difficulty was that Sara said so little when one asked her questions.",
+    "He looked so queer and so like a gray-whiskered dwarf or gnome that Sara was rather fascinated.",
+    "Almost immediately Sara opened the door, and when she did so she found Ermengarde standing with alarmed eyes upon the threshold."
+   ],
+   "mentions": [
+    "Becky",
+    "Emily",
+    "Ermengarde",
+    "Lottie",
+    "Miss Minchin",
+    "Sara"
    ]
   },
   {
@@ -229,6 +313,23 @@
      "from": 7,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 4070,
+   "passages": [
+    "No one looked at Sara in these days, and no one seemed to see her as she hurried along the crowded pavements.",
+    "Sara knew nothing about the fact, but from that time the Large Family was as profoundly interested in her as she was in it.",
+    "One of the things Miss Minchin had taken from her was a carved teakwood desk her father had sent her."
+   ],
+   "mentions": [
+    "Becky",
+    "Emily",
+    "Ermengarde",
+    "Jessie",
+    "Lavinia",
+    "Lottie",
+    "Miss Minchin",
+    "Mrs. Melchisedec",
+    "Sara"
    ]
   },
   {
@@ -242,6 +343,18 @@
      "from": 8,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3099,
+   "passages": [
+    "She felt absolutely sure he had come up to look at the sun, because he had seen it so seldom in England that he longed for a sight of it.",
+    "Ram Dass knew him as if he were his child, and Ram Dass he would sometimes obey, but not always.",
+    "\"She's got more airs and graces than if she come from Buckingham Palace, that young one,\" said the cook, chuckling a little sometimes."
+   ],
+   "mentions": [
+    "Jessie",
+    "Lavinia",
+    "Miss Minchin",
+    "Sara"
    ]
   },
   {
@@ -287,6 +400,21 @@
      "from": 9,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 2681,
+   "passages": [
+    "She had become fond of the Large Family because they looked happy; but she had become fond of the Indian gentleman because he looked unhappy.",
+    "He could have told any number of stories if he had been able to speak anything but Hindustani.",
+    "Surely I must sometime have heard Crewe speak of the school she was sent to."
+   ],
+   "mentions": [
+    "Donald",
+    "Ermengarde",
+    "Janet",
+    "Lavinia",
+    "Melchisedec",
+    "Nora",
+    "Sara"
    ]
   },
   {
@@ -300,6 +428,21 @@
      "from": 7,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3275,
+   "passages": [
+    "\"That is warmer, miss,\" said Becky, gratefully; \"but, someways, even the Bastille is sort of heatin' when you gets to tellin' about it.\"",
+    "\"Do you want to buy something?\" she added, as she saw Sara glance at the buns.",
+    "It was dark when she reached the square where the Select Seminary was situated."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Crewe",
+    "Janet",
+    "Miss Minchin",
+    "Mr. Montmorency",
+    "Nora",
+    "Sara"
    ]
   },
   {
@@ -313,6 +456,17 @@
      "from": 8,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 1705,
+   "passages": [
+    "The attic had been very still all the day after Sara had left it in the early morning.",
+    "\"All her life each day I know,\" answered Ram Dass.",
+    "Then she came to this fancy; and the next day, the Sahib being ill and wretched, I told him of the thing to amuse him."
+   ],
+   "mentions": [
+    "Melchisedec",
+    "Mr. Carrisford",
+    "Sara"
    ]
   },
   {
@@ -326,6 +480,49 @@
      "from": 12,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 7541,
+   "passages": [
+    "When Sara went into the house she met Miss Minchin, who had come downstairs to scold the cook.",
+    "\"I love your queer eyes,\" said Ermengarde, looking into them with affectionate admiration.",
+    "\"This is a carven flagon,\" said Sara, arranging tendrils of the wreath about the mug."
+   ],
+   "mentions": [
+    "Becky",
+    "Emily",
+    "Ermengarde",
+    "Guy Clarence",
+    "Lavinia",
+    "Lottie",
+    "Madame Pascal",
+    "Melchisedec",
+    "Miss Minchin",
+    "Miss Sara",
+    "Mr. Carmichael",
+    "Ram Dass",
+    "Sara"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 5028,
+   "passages": [
+    "As she went out of the room, Becky turned upon the threshold and looked about her with devouring eyes.",
+    "When Sara went to bed she found that she had a new thick mattress and big downy pillows.",
+    "She felt very queer indeed, and very uncertain, and she gave a side glance at Sara."
+   ],
+   "mentions": [
+    "Becky",
+    "Ermengarde",
+    "Jessie",
+    "Lavinia",
+    "Lottie",
+    "Melchisedec",
+    "Miss Minchin",
+    "Ram Dass",
+    "Sara"
    ]
   },
   {
@@ -339,6 +536,24 @@
      "from": 14,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 2203,
+   "passages": [
+    "His efforts to reach them had been unavailing, so he had decided to remain in Moscow until their return.",
+    "Mr. Carmichael felt rather restless, and he rose and began to pace the room with a thoughtful, though uncertain face.",
+    "\"Question her, Carmichael,\" said Mr. Carrisford, sinking back as if he had lost his strength."
+   ],
+   "mentions": [
+    "Captain Crewe",
+    "Donald",
+    "Emily",
+    "Janet",
+    "Miss Minchin",
+    "Mr. Carmichael",
+    "Mr. Carrisford",
+    "Nora",
+    "Ram Dass",
+    "Sara"
    ]
   },
   {
@@ -359,6 +574,29 @@
      "from": 15,
      "from_label": "Chapter 18"
     }
+   ],
+   "words": 3667,
+   "passages": [
+    "She was sent for at once, and came across the square to take Sara into her warm arms and make clear to her all that had happened.",
+    "\"It would be just like her to thrust herself upon him and try to gain his sympathies in some such impertinent fashion,\" said Miss Minchin.",
+    "\"Now it will not be necessary to try,\" said Miss Minchin, acidly, as Ram Dass salaamed her out of the room."
+   ],
+   "mentions": [
+    "Becky",
+    "Captain Crewe",
+    "Donald",
+    "Emily",
+    "Ermengarde",
+    "Janet",
+    "Jessie",
+    "Lavinia",
+    "Lottie",
+    "Melchisedec",
+    "Miss Minchin",
+    "Mr. Carmichael",
+    "Mr. Carrisford",
+    "Ram Dass",
+    "Sara"
    ]
   }
  ]

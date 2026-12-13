@@ -1,7 +1,7 @@
 {
  "slug": "the-thirty-nine-steps",
  "rank": 98,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 558,
  "title": "The Thirty-Nine Steps",
  "author": "John Buchan",
@@ -60,6 +60,26 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4637,
+   "passages": [
+    "About six o’clock I went home, dressed, dined at the Café Royal, and turned into a music-hall.",
+    "Those foolish devils of soldiers have found something they care for, and that has upset the pretty plan laid in Berlin and Vienna.",
+    "He fixed Paddock with his eyeglass, just like a British officer, asked him about the Boer War, and slung out at me a lot of stuff about imaginary pals."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 2492,
+   "passages": [
+    "Supposing I went out now and called in the police, or went to bed and let Paddock find the body and call them in the morning.",
+    "My next thought was whether Scudder had any papers about him to give me a better clue to the business.",
+    "He went off grumbling, and as I mopped my brow I observed to my companions in my broadest Scots that it was a sore job catching trains."
+   ],
+   "mentions": [
+    "Mr Scudder"
    ]
   },
   {
@@ -73,6 +93,15 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4604,
+   "passages": [
+    "Over a long ridge of moorland I took my road, skirting the side of a high hill which the herd had called Cairnsmore of Fleet.",
+    "It was not the police that I thought of, but the other folk, who knew that I knew Scudder’s secret and dared not let me live.",
+    "An old woman called Margit brought me my meals, and the innkeeper was around me at all hours."
+   ],
+   "mentions": [
+    "Mr Scudder"
    ]
   },
   {
@@ -114,6 +143,15 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4320,
+   "passages": [
+    "For I was thinking desperately of what I had found in Scudder’s pocket-book.",
+    "This afternoon I had a wire from the ruffian saying he had got influenza at Blackpool, and here am I left to do the whole thing myself.",
+    "He said that, but for the Tories, Germany and Britain would be fellow-workers in peace and reform."
+   ],
+   "mentions": [
+    "Mr Scudder"
    ]
   },
   {
@@ -141,6 +179,15 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 3517,
+   "passages": [
+    "As the day advanced it was flooded with soft fresh light till it had the fragrant sunniness of the South African veld.",
+    "Suddenly a crisp voice spoke from the road, and looking up I saw a little Ford two-seater, and a round-faced young man in a bowler hat.",
+    "One of the others had been looking at my boots, and a word in German called the speaker’s attention to them."
+   ],
+   "mentions": [
+    "Sir Harry"
    ]
   },
   {
@@ -154,6 +201,19 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 6127,
+   "passages": [
+    "There were Paddock’s crisp sausages and fragrant shavings of bacon, and shapely poached eggs—how often I had turned up my nose at them!",
+    "In a flash the phrase of Scudder’s came back to me, when he had described the man he most dreaded in the world.",
+    "The remembrance of little Scudder decided me."
+   ],
+   "mentions": [
+    "Mr Hannay",
+    "Mr Scudder",
+    "Mr Turnbull",
+    "Rhodesia",
+    "Sir Harry"
    ]
   },
   {
@@ -174,6 +234,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4133,
+   "passages": [
+    "In all these travels I never knew the names of the places, but I believe this stream was no less than the upper waters of the river Tweed.",
+    "He was a man named Hislop, a friend of Turnbull’s, and he came in to his breakfast with us and offered to take me with him.",
+    "He heard all about the milkman and my time in Galloway, and my deciphering Scudder’s notes at the inn."
+   ],
+   "mentions": [
+    "Mr Hannay",
+    "Mr Scudder",
+    "Mr Turnbull",
+    "Sir Harry",
+    "Sir Walter Bullivant"
    ]
   },
   {
@@ -201,6 +274,15 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2922,
+   "passages": [
+    "“Then we must stick by the Frenchman’s side till he is home again,” I said.",
+    "After that I took a taxi and drove miles away up into North London.",
+    "There was Sir Walter, and Drew the War Minister, whom I knew from his photographs."
+   ],
+   "mentions": [
+    "Mr Hannay"
    ]
   },
   {
@@ -244,6 +326,18 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 2552,
+   "passages": [
+    "“Well, I suppose there is nothing for it but to change the plans,” said Sir Walter ruefully.",
+    "We got into two of the waiting motor-cars—all but Sir Walter, who went off to Scotland Yard—to “mobilize MacGillivray”, so he said.",
+    "He had sent out instructions to watch the ports and railway stations for the three men whom I had described to Sir Walter."
+   ],
+   "mentions": [
+    "General Winstanley",
+    "Lord Alloa",
+    "Mr Hannay",
+    "Mr Scudder"
    ]
   },
   {
@@ -271,6 +365,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 5428,
+   "passages": [
+    "Scaife, MacGillivray’s man, who had been in the Navy, knew the boat, and told me her name and her commander’s, so I sent off a wire to Sir Walter.",
+    "But suddenly I remembered a thing I once heard in Rhodesia from old Peter Pienaar.",
+    "But I told myself I must see it through, even though I was to be the laughing-stock of Britain."
+   ],
+   "mentions": [
+    "Lord Alloa",
+    "Mr Hannay",
+    "Mr Scudder",
+    "Rhodesia"
    ]
   }
  ]

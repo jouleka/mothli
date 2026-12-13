@@ -1,7 +1,7 @@
 {
  "slug": "the-idiot",
  "rank": 125,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2638,
  "title": "The Idiot",
  "author": "Fyodor Dostoyevsky",
@@ -129,6 +129,12 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 4135,
+   "passages": [
+    "“Oh, but you’re quite wrong in my particular instance,” said the Swiss patient, quietly.",
+    "“Parfen Rogojin? dear me—then don’t you belong to those very Rogojins, perhaps—” began the clerk, with a very perceptible increase of civility in his tone.",
+    "Well, I meanwhile had borrowed twenty-five roubles from a friend, and off I went to Pskoff to my aunt’s."
    ]
   },
   {
@@ -142,6 +148,18 @@
      "from": 2,
      "from_label": "Part I, Chapter II"
     }
+   ],
+   "words": 4061,
+   "passages": [
+    "Mrs. Epanchin came of the princely stock of Muishkin, which if not a brilliant, was, at all events, a decidedly ancient family; and she was extremely proud of her descent.",
+    "Besides the general said he was not to be disturbed—he is with the Colonel C—.",
+    "“Are you Prince Muishkin?” he asked, with the greatest courtesy and amiability."
+   ],
+   "mentions": [
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Prince Muishkin"
    ]
   },
   {
@@ -176,6 +194,19 @@
      "from": 3,
      "from_label": "Part I, Chapter III"
     }
+   ],
+   "words": 5104,
+   "passages": [
+    "You see I have not been in Russia for four years, and knew very little about anything when I left.",
+    "“So this is Nastasia Philipovna,” he said, looking attentively and curiously at the portrait.",
+    "“Oh, on the contrary! my mother will be very glad,” said Gania, courteously and kindly."
+   ],
+   "mentions": [
+    "Gania",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Prince Muishkin",
+    "Totski"
    ]
   },
   {
@@ -210,6 +241,20 @@
      "from": 4,
      "from_label": "Part I, Chapter IV"
     }
+   ],
+   "words": 5417,
+   "passages": [
+    "Mrs. Epanchin began to show signs of discontent, and that was a serious matter.",
+    "The report was only partially true, the marriage project being only in an embryo condition; but a great change now came over Nastasia Philipovna.",
+    "And it was at this moment that General Epanchin began to play so large and important a part in the story."
+   ],
+   "mentions": [
+    "Gania",
+    "General Epanchin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Swiss",
+    "Totski"
    ]
   },
   {
@@ -230,6 +275,56 @@
      "from": 5,
      "from_label": "Part I, Chapter V"
     }
+   ],
+   "words": 6364,
+   "passages": [
+    "“Besides, he’s quite a child; we can entertain him with a little hide-and-seek, in case of need,” said Adelaida.",
+    "“I must say, again, I can’t understand how you can expect anyone to tell you stories straight away, so,” said Adelaida.",
+    "“When I was in Basle I saw a picture very much in that style—I should like to tell you about it; I will some time or other; it struck me very forcibly.”"
+   ],
+   "mentions": [
+    "Aglaya",
+    "Alexandra",
+    "General Epanchin",
+    "Mrs. Epanchin",
+    "Prince Muishkin",
+    "Swiss"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part I, Chapter VI",
+   "people": [],
+   "words": 4292,
+   "passages": [
+    "The children used to laugh at me, at first; and they even went so far as to throw stones at me, when they saw me kiss Marie.",
+    "All the village heard of it the same day, and Marie’s position became worse than ever.",
+    "They used to flutter at her window just like little birds, calling out: ‘ Nous t’aimons, Marie! ’"
+   ],
+   "mentions": [
+    "Adelaida",
+    "Alexandra"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
+   "people": [],
+   "words": 4979,
+   "passages": [
+    "When the prince ceased speaking all were gazing merrily at him—even Aglaya; but Lizabetha Prokofievna looked the jolliest of all.",
+    "“I think you are wandering a little, prince,” Mrs. Epanchin decided, after a lengthened survey of his face; and she tossed the portrait on to the table, haughtily.",
+    "“I’ll just get my parcel and we’ll go,” said the prince to Gania, as he re-entered the drawing-room."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Gania",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Princess Bielokonski"
    ]
   },
   {
@@ -278,6 +373,21 @@
      "from": 8,
      "from_label": "Part I, Chapter VIII"
     }
+   ],
+   "words": 5106,
+   "passages": [
+    "“There’s nothing there except this,” said Colia, returning at this moment.",
+    "“Prince, mother begs you to come to her,” said Colia, appearing at the door.",
+    "“It’s a present from herself to him,” said Varia; “the question is to be finally decided this evening.”"
+   ],
+   "mentions": [
+    "Aglaya",
+    "Gania",
+    "Lef Nicolaievitch",
+    "Mr. Ptitsin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Prince Muishkin"
    ]
   },
   {
@@ -305,6 +415,24 @@
      "from": 9,
      "from_label": "Part I, Chapter IX"
     }
+   ],
+   "words": 2985,
+   "passages": [
+    "Up to now she had been so haughty that she had never even asked Gania to introduce her to his parents.",
+    "He had sat down just opposite to Nastasia, whose fingers he now took, and raised to his lips with great elegance, and much courtesy.",
+    "“Of course I wrote an apology, and called, but they would not receive either me or my apology, and the Epanchins cut me, too!”"
+   ],
+   "mentions": [
+    "Colia",
+    "Gania",
+    "General Epanchin",
+    "General Ivolgin",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Princess Bielokonski",
+    "Varia"
    ]
   },
   {
@@ -318,6 +446,22 @@
      "from": 1,
      "from_label": "Part I, Chapter I"
     }
+   ],
+   "words": 2539,
+   "passages": [
+    "Besides Lebedeff there was the dandy Zalesheff, who came in without his coat and hat, two or three others followed his example; the rest were more uncouth.",
+    "And they told me—oh, Nastasia Philipovna—they said you had promised to marry him, him!",
+    "For some moments Gania stood as if stunned or struck by lightning, after his sister’s speech."
+   ],
+   "mentions": [
+    "Colia",
+    "Gania",
+    "General Ivolgin",
+    "Mr. Ptitsin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Varia"
    ]
   },
   {
@@ -331,6 +475,21 @@
      "from": 8,
      "from_label": "Part I, Chapter VIII"
     }
+   ],
+   "words": 2817,
+   "passages": [
+    "He was not in the least disconcerted to see Varia there, but he stood a moment at the door, and then approached the prince quietly.",
+    "“There, they are all like that,” said Gania, laughing, “just as if I do not know all about it much better than they do.”",
+    "When Ptitsin was seventeen he slept in the street, he sold pen-knives, and began with a copeck; now he has sixty thousand roubles, but to get them, what has he not done?"
+   ],
+   "mentions": [
+    "Colia",
+    "Gania",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Totski",
+    "Varia"
    ]
   },
   {
@@ -358,6 +517,22 @@
      "from": 12,
      "from_label": "Part I, Chapter XII"
     }
+   ],
+   "words": 3967,
+   "passages": [
+    "Well, I can assure you it was entirely on my account that Pirogoff telegraphed to Paris, and left Sebastopol at the greatest risk during the siege.",
+    "“Marie Alexandrovna is not at home,” said she, staring hard at the general.",
+    "At Moscow lately a father was heard urging his son to stop at nothing—at nothing, mind you!—to get money!"
+   ],
+   "mentions": [
+    "Alexandra",
+    "Colia",
+    "Gania",
+    "General Ivolgin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Prince Muishkin",
+    "Varia"
    ]
   },
   {
@@ -378,6 +553,23 @@
      "from": 8,
      "from_label": "Part I, Chapter VIII"
     }
+   ],
+   "words": 3487,
+   "passages": [
+    "However, in spite of all his fears and heart-quakings he went in, and asked for Nastasia Philipovna.",
+    "When I said just now that we, you and I, were the lion and the ass of Kryloff’s fable, of course it is understood that I take the role of the ass.",
+    "“Had we not better allow our hostess to retire?” asked Totski of the general."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Ferdishenko",
+    "Gania",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Prince Muishkin",
+    "Totski",
+    "Varia"
    ]
   },
   {
@@ -412,6 +604,20 @@
      "from": 14,
      "from_label": "Part I, Chapter XIV"
     }
+   ],
+   "words": 3799,
+   "passages": [
+    "“And what about the maid?” asked Nastasia Philipovna, with undisguised contempt.",
+    "“H’m! and instead of a bad action, your excellency has detailed one of your noblest deeds,” said Ferdishenko.",
+    "Immediately on arriving I sent up the bouquet for Anfisa to see when she awoke."
+   ],
+   "mentions": [
+    "Ferdishenko",
+    "Gania",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Totski"
    ]
   },
   {
@@ -432,6 +638,21 @@
      "from": 15,
      "from_label": "Part I, Chapter XV"
     }
+   ],
+   "words": 3658,
+   "passages": [
+    "“I’ve always said she was predisposed to it,” whispered Afanasy Ivanovitch slyly.",
+    "“What is that?” asked Nastasia Philipovna, gazing intently at Rogojin, and indicating the paper packet.",
+    "“Yes, he would!” said Rogojin, quietly, but with an air of absolute conviction."
+   ],
+   "mentions": [
+    "Ferdishenko",
+    "Gania",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Totski",
+    "Zaleshoff"
    ]
   },
   {
@@ -452,6 +673,22 @@
      "from": 16,
      "from_label": "Part I, Chapter XVI"
     }
+   ],
+   "words": 4611,
+   "passages": [
+    "“It’s good business,” said Ptitsin, at last, folding the letter and handing it back to the prince.",
+    "“That’s a kind-hearted man, if you like,” said Daria Alexeyevna, whose wrath was quickly evaporating.",
+    "The crowd parted on each side of him and he was left face to face with Nastasia Philipovna, three paces from her."
+   ],
+   "mentions": [
+    "Afanasy Ivanovitch",
+    "Aglaya",
+    "Ferdishenko",
+    "Gania",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Prince Muishkin",
+    "Totski"
    ]
   },
   {
@@ -472,6 +709,30 @@
      "from": 7,
      "from_label": "Part I, Chapter VII"
     }
+   ],
+   "words": 3789,
+   "passages": [
+    "It was said that some foolish young prince, name unknown, had suddenly come into possession of a gigantic fortune, and had married a French ballet dancer.",
+    "Varia, however, informed the girls of what had happened, she having received the news from Ptitsin, who generally knew more than most people.",
+    "That is, he went to school, looked after his father, helped Varia in the house, and ran her errands, and went frequently to see his friend, Hippolyte."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Ferdishenko",
+    "Gania",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Prince Muishkin",
+    "Princess Bielokonski",
+    "Totski",
+    "Varia",
+    "Varvara Ardalionovna"
    ]
   },
   {
@@ -492,6 +753,21 @@
      "from": 18,
      "from_label": "Part II, Chapter II"
     }
+   ],
+   "words": 5694,
+   "passages": [
+    "Anyone who now saw him for the first time since he left Petersburg would judge that he had improved vastly so far as his exterior was concerned.",
+    "“You hear how he slanders me, prince,” said Lebedeff, almost beside himself with rage.",
+    "She came to me directly she arrived—‘Save me, Lukian! find me some refuge, and say nothing to the prince!"
+   ],
+   "mentions": [
+    "Aglaya",
+    "Colia",
+    "Daria Alexeyevna",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Peter",
+    "Prince Muishkin"
    ]
   },
   {
@@ -512,6 +788,37 @@
      "from": 19,
      "from_label": "Part II, Chapter III"
     }
+   ],
+   "words": 5827,
+   "passages": [
+    "The deathlike pallor, and a sort of slight convulsion about the lips, had not left Rogojin’s face.",
+    "“Stay a little,” said Parfen, not leaving his chair and resting his head on his right hand.",
+    "“What are you grinning at my father’s portrait again for?” asked Rogojin, suddenly."
+   ],
+   "mentions": [
+    "General Epanchin",
+    "Lef Nicolaievitch",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Parfen",
+    "Zaleshoff"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Part II, Chapter IV",
+   "people": [],
+   "words": 2180,
+   "passages": [
+    "“Lef Nicolaievitch,” said Rogojin, after a pause, during which the two walked along a little further, “I have long wished to ask you, do you believe in God?”",
+    "And I never wished to come here at all; and I never thought to meet you like this, Parfen!",
+    "The prince took off his tin cross, Parfen his gold one, and the exchange was made."
+   ],
+   "mentions": [
+    "Lef Nicolaievitch",
+    "Mr. Rogojin",
+    "Parfen",
+    "Prince Muishkin"
    ]
   },
   {
@@ -525,6 +832,21 @@
      "from": 21,
      "from_label": "Part II, Chapter V"
     }
+   ],
+   "words": 4935,
+   "passages": [
+    "He left a card, and determined to look up Colia, who had a room at a small hotel near.",
+    "Since he came to Russia, he had heard many stories of this kind, and was interested in them.",
+    "The lady of the house came out, and stated that Nastasia had gone to stay with Daria Alexeyevna at Pavlofsk, and might be there some days."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Colia",
+    "Daria Alexeyevna",
+    "General Epanchin",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Parfen"
    ]
   },
   {
@@ -552,6 +874,28 @@
      "from": 18,
      "from_label": "Part II, Chapter II"
     }
+   ],
+   "words": 5359,
+   "passages": [
+    "According to Lebedeff, these trees gave the house a most delightful aspect.",
+    "Seeing him laugh, Lebedeff thought fit to laugh also, and though much agitated his satisfaction was quite visible.",
+    "He rose and walked quietly to the door, so meekly that Mrs. Epanchin was instantly sorry for him."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Gania",
+    "General Epanchin",
+    "General Ivolgin",
+    "Lizabetha Prokofievna",
+    "Mr. Lebedeff",
+    "Mrs. Epanchin",
+    "Nina Alexandrovna",
+    "Prince Muishkin",
+    "Varia",
+    "Varvara Ardalionovna"
    ]
   },
   {
@@ -567,6 +911,29 @@
      "from": 17,
      "from_label": "Part II, Chapter I"
     }
+   ],
+   "words": 3380,
+   "passages": [
+    "He easily concluded that this was Evgenie Pavlovitch Radomski, of whom he had already heard mention several times.",
+    "Lizabetha Prokofievna asked no questions, but it was clear that she was uneasy, and the prince fancied that Evgenie was not in her good graces.",
+    "Educated men, learned men even, are to be found among Nihilists; these go further, in that they are men of action."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Epanchin",
+    "General Ivolgin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Vera"
    ]
   },
   {
@@ -619,6 +986,25 @@
      "from": 24,
      "from_label": "Part II, Chapter VIII"
     }
+   ],
+   "words": 6896,
+   "passages": [
+    "Ivan Fedorovitch felt a sudden pang of alarm, but the others were merely curious, and somewhat surprised.",
+    "“May I ask your reason for such an insulting supposition, sir?” said Hippolyte, trembling with rage.",
+    "“You have no sort of right to suppose such things,” said Lebedeff’s nephew in a tone of authority."
+   ],
+   "mentions": [
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Ivolgin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Swiss",
+    "Varia"
    ]
   },
   {
@@ -653,6 +1039,33 @@
      "from": 25,
      "from_label": "Part II, Chapter IX"
     }
+   ],
+   "words": 4990,
+   "passages": [
+    "“You will not deny, I am sure,” said Gavrila Ardalionovitch, turning to Burdovsky, who sat looking at him with wide-open eyes, perplexed and astonished.",
+    "“Come, Lizabetha Prokofievna, it is quite time for us to be going, we will take the prince with us,” said Prince S. with a smile, in the coolest possible way.",
+    "“When I do go to bed I shall never get up again,” said Hippolyte, with a smile."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Ivolgin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Pavlicheff",
+    "Mrs. Epanchin",
+    "Tchebaroff",
+    "Varvara Ardalionovna",
+    "Vera"
    ]
   },
   {
@@ -666,6 +1079,33 @@
      "from": 26,
      "from_label": "Part II, Chapter X"
     }
+   ],
+   "words": 5188,
+   "passages": [
+    "After moistening his lips with the tea which Vera Lebedeff brought him, Hippolyte set the cup down on the table, and glanced round.",
+    "As to you, prince, I know that you have sent money secretly to Burdovsky’s mother through Gania.",
+    "Suddenly, to the astonishment of all, Keller went quickly up to the general."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "General Epanchin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Mr. Terentieff",
+    "Mrs. Epanchin",
+    "Swiss",
+    "Varvara Ardalionovna",
+    "Vera"
    ]
   },
   {
@@ -679,6 +1119,110 @@
      "from": 27,
      "from_label": "Part II, Chapter XI"
     }
+   ],
+   "words": 5464,
+   "passages": [
+    "This, and a little amiable conversation on Prince S.’s part, occupied the time, and not a word was said about last evening’s episodes.",
+    "Arrived at this interesting point, Gania suddenly broke off, and said no more about Nastasia’s prank of the previous evening.",
+    "He frowned when he saw the twenty-five rouble note in Keller’s hand, but the latter, having got the money, went away at once."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Colia",
+    "Daria Alexeyevna",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Epanchin",
+    "General Ivolgin",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Totski",
+    "Varia",
+    "Varvara Ardalionovna",
+    "Vera"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Part II, Chapter XII",
+   "people": [],
+   "words": 2526,
+   "passages": [
+    "“No, it was not the urchin: it was Nicolai Ardalionovitch,” said the prince very firmly, but without raising his voice.",
+    "But I’ll tell you why I have been awaiting you so impatiently, because I believe that Providence itself sent you to be a friend and a brother to me.",
+    "The prince took a paper from his pocket-book, and handed it to Lizabetha Prokofievna."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Alexandra",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Princess Bielokonski",
+    "Varia"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Part III, Chapter I",
+   "people": [],
+   "words": 5946,
+   "passages": [
+    "We said at the beginning of our story, that the Epanchins were liked and esteemed by their neighbours.",
+    "“She is exactly like me—my image in everything,” said Mrs. Epanchin to herself.",
+    "“In my opinion the conversation has been a painful one throughout, and we ought never to have begun it,” said Alexandra."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gavrila Ardalionovitch",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lizabetha Prokofievna",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Swiss",
+    "Varia"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Part III, Chapter II",
+   "people": [],
+   "words": 5124,
+   "passages": [
+    "“I have never asked you to marry me, Aglaya Ivanovna!” said the prince, of a sudden.",
+    "The officer stared intently at him, then glanced at Evgenie, divined why the latter had introduced him, and gave his undivided attention to Aglaya again.",
+    "“What’s the matter?” asked Aglaya, in a whisper, giving his sleeve a little tug."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Prince Muishkin"
    ]
   },
   {
@@ -692,6 +1236,72 @@
      "from": 31,
      "from_label": "Part III, Chapter III"
     }
+   ],
+   "words": 6429,
+   "passages": [
+    "Besides, they could not help thinking that their sister Aglaya probably knew more about the whole matter than both they and their mother put together.",
+    "Her sisters guessed about Evgenie having proposed and been rejected, and told Lizabetha.",
+    "“I wrote, and I say to you once more, that she is not in her right mind,” said the prince, who had listened with anguish to what Rogojin said."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Evgenie Pavlovitch",
+    "General Epanchin",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Parfen",
+    "Prince Muishkin"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Part III, Chapter IV",
+   "people": [],
+   "words": 6031,
+   "passages": [
+    "“You must have told somebody you were going to trot out the champagne, and that’s why they are all come!” muttered Rogojin, as the two entered the verandah.",
+    "“I have heard that Lebedeff explains it as the railroads that cover Europe like a net.”",
+    "“It is undoubtedly because, in the twelfth century, monks were the only people one could eat; they were the fat, among many lean,” said Gavrila Ardalionovitch."
+   ],
+   "mentions": [
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Ferdishenko",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Ivolgin",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Vera"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Part III, Chapter V",
+   "people": [],
+   "words": 5681,
+   "passages": [
+    "“So you counted the minutes while I slept, did you, Evgenie Pavlovitch?” he said, ironically.",
+    "“Here you are,” said Lebedeff, handing him one; he thought the boy had gone mad.",
+    "“Gentlemen!” said Hippolyte, breaking off here, “I have not done yet, but it seems to me that I have written down a great deal here that is unnecessary,—this dream—”"
+   ],
+   "mentions": [
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Ferdishenko",
+    "Gania",
+    "Hippolyte",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Vera"
    ]
   },
   {
@@ -712,6 +1322,67 @@
      "from": 34,
      "from_label": "Part III, Chapter VI"
     }
+   ],
+   "words": 7053,
+   "passages": [
+    "On this bed lay one Terentich, as the woman called him, drunk, it appeared to me.",
+    "‘And besides we have always been enemies, Bachmatoff; and as you are a generous sort of fellow, I thought you would not refuse my request because I was your enemy!",
+    "Ten days ago Rogojin called upon me about certain business of his own with which I have nothing to do at present."
+   ],
+   "mentions": [
+    "Colia",
+    "Mr. Rogojin",
+    "Peter"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Part III, Chapter VII",
+   "people": [],
+   "words": 5559,
+   "passages": [
+    "“It’s going to be atrociously hot again all day,” said Gania, with an air of annoyance, taking his hat.",
+    "Reaching the steps, Hippolyte had paused, holding the glass in his left hand while he put his right hand into his coat pocket.",
+    "The prince was much astonished that Evgenie Pavlovitch changed his mind, and took his departure without the conversation he had requested."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Ferdishenko",
+    "Gania",
+    "General Ivolgin",
+    "Hippolyte",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Lebedeff",
+    "Mr. Rogojin",
+    "Mr. Terentieff",
+    "Vera"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part III, Chapter VIII",
+   "people": [],
+   "words": 5424,
+   "passages": [
+    "Among other things, she seemed greatly interested in every word that Evgenie Pavlovitch had said, and made the prince repeat that part of the story over and over again.",
+    "Mamma was ill all the day after it, and next day father and Alexandra told me that I didn’t understand what nonsense I was talking.",
+    "“H’m! well, you are not going away just yet, my friend, at all events,” said Lizabetha, stopping the prince."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin"
    ]
   },
   {
@@ -725,6 +1396,43 @@
      "from": 22,
      "from_label": "Part II, Chapter VI"
     }
+   ],
+   "words": 5449,
+   "passages": [
+    "Alexandra and Adelaida came in almost immediately, and looked inquiringly at the prince and their mother.",
+    "He stood before me like a log, and when he recovered himself, asked hurriedly how Hippolyte was.",
+    "An hour after—that is at about eight, I went to Wilkin’s myself, and there was no trace of Ferdishenko."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Ferdishenko",
+    "Hippolyte",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Nina Alexandrovna",
+    "Vera"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part III, Chapter X",
+   "people": [],
+   "words": 2670,
+   "passages": [
+    "At length, almost in despair, he unfolded the letters, and began to read them.",
+    "Thought, great as the Universe, is in them—His face is sad.",
+    "The prince noticed that Rogojin had suddenly appeared at her side, and had taken her arm and was leading her away."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Mr. Rogojin"
    ]
   },
   {
@@ -745,6 +1453,29 @@
      "from": 39,
      "from_label": "Part IV, Chapter I"
     }
+   ],
+   "words": 4828,
+   "passages": [
+    "They knew, perhaps, before Gogol told them, that their friends were like Podkoleosin, but they did not know what name to give them.",
+    "But Varvara Ardalionovna sometimes remarked that she felt spiteful; that there was a good deal of vanity in her, perhaps even of wounded vanity.",
+    "He came to see the general, who was not at home; so he asked for Lizabetha Prokofievna."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Colia",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Ivolgin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Princess Bielokonski",
+    "Varia",
+    "Varvara Ardalionovna"
    ]
   },
   {
@@ -758,6 +1489,44 @@
      "from": 40,
      "from_label": "Part IV, Chapter II"
     }
+   ],
+   "words": 3327,
+   "passages": [
+    "Gania was right when he told his sister that Hippolyte was getting better; that he was better was clear at the first glance.",
+    "As a rule he would have merely shouted down the doubt as to Kapiton, told a long yarn about his friend, and eventually retired upstairs to his room.",
+    "He then turned his gaze upon Varia, bowed, and went out, without adding another word."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Colia",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "Hippolyte",
+    "Mr. Ptitsin",
+    "Mr. Rogojin",
+    "Nina Alexandrovna",
+    "Varia",
+    "Varvara Ardalionovna"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Part IV, Chapter III",
+   "people": [],
+   "words": 4386,
+   "passages": [
+    "When Lebedeff returned, in company with the general, after their expedition to town a few days since, for the purpose of investigation, he brought the prince no information whatever.",
+    "At seven in the evening, the prince sent to request Lebedeff to pay him a visit.",
+    "You came and told me about it one morning, and then went off to Petersburg."
+   ],
+   "mentions": [
+    "Colia",
+    "Gania",
+    "General Ivolgin",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Mr. Keller",
+    "Nina Alexandrovna"
    ]
   },
   {
@@ -778,6 +1547,20 @@
      "from": 42,
      "from_label": "Part IV, Chapter IV"
     }
+   ],
+   "words": 4909,
+   "passages": [
+    "“Of course you have your own lodging at Pavlofsk at—at your daughter’s house,” began the prince, quite at a loss what to say.",
+    "‘You are sorry for me,’ he said, ‘you, my child, and perhaps one other child—my son, the King of Rome—may grieve for me.",
+    "When the prince heard that the old man had gone to Nina Alexandrovna, though, he felt almost easy on his account."
+   ],
+   "mentions": [
+    "Colia",
+    "Gania",
+    "Lizabetha Prokofievna",
+    "Mr. Lebedeff",
+    "Mrs. Epanchin",
+    "Nina Alexandrovna"
    ]
   },
   {
@@ -791,6 +1574,63 @@
      "from": 43,
      "from_label": "Part IV, Chapter V"
     }
+   ],
+   "words": 7276,
+   "passages": [
+    "There was a question to be decided—most important, but most difficult; so much so, that Mrs. Epanchin did not even see how to put it into words.",
+    "Excepting feigned surprise, indignation, laughter, and jeering—both at the prince and at everyone who asked her questions,—nothing could be got out of Aglaya.",
+    "As for Aglaya, she hardly said a word all the evening; but she listened with all her ears to Lef Nicolaievitch’s talk, and scarcely took her eyes off him."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Fortune",
+    "Gania",
+    "General Epanchin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Peter",
+    "Princess Bielokonski",
+    "Varia"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Part IV, Chapter VI",
+   "people": [],
+   "words": 6074,
+   "passages": [
+    "“Listen to me, Aglaya,” said the prince, “I do believe you are nervous lest I shall make a fool of myself tomorrow at your party?”",
+    "In the first place he began about some letter; the name of Aglaya Ivanovna came in.",
+    "Twice during the day a messenger came to Nina Alexandrovna from the Epanchins to inquire after the invalid."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "General Epanchin",
+    "General Ivolgin",
+    "Hippolyte",
+    "Ivan Fedorovitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Princess Bielokonski",
+    "Varia",
+    "Varvara Ardalionovna",
+    "Vera"
    ]
   },
   {
@@ -818,6 +1658,53 @@
      "from": 45,
      "from_label": "Part IV, Chapter VII"
     }
+   ],
+   "words": 7089,
+   "passages": [
+    "“To avoid another lawsuit about the Pavlicheff estate, I ran away,” he said.",
+    "That is not my own expression; it is the expression of a merchant, one of the Old Believers, whom I once met while travelling.",
+    "“I told you Lef Nicolaievitch was a man—a man—if only he would not be in such a hurry, as the princess remarked,” said the latter, with delight."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Evgenie Pavlovitch",
+    "General Epanchin",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Pavlicheff",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Princess Bielokonski"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Part IV, Chapter VIII",
+   "people": [],
+   "words": 7635,
+   "passages": [
+    "He soon heard that a messenger from the Epanchins’ had already been to inquire after him.",
+    "“You spoke of a meeting with Nastasia Philipovna,” he said at last, in a low voice.",
+    "“I never told either him or you that I loved him!” replied Nastasia Philipovna, with an effort."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Colia",
+    "Daria Alexeyevna",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Gavrila Ardalionovitch",
+    "General Ivolgin",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Totski",
+    "Varia",
+    "Vera"
    ]
   },
   {
@@ -831,6 +1718,58 @@
      "from": 47,
      "from_label": "Part IV, Chapter IX"
     }
+   ],
+   "words": 4835,
+   "passages": [
+    "There is no doubt that he was a perfectly free agent all through, and that as far as Nastasia was concerned, there was no force of any kind brought to bear on him.",
+    "Princess Bielokonski had not returned to Moscow yet, and was apparently staying on for reasons of her own.",
+    "You don’t know her; and I should have told Aglaya everything afterwards—but I see, Evgenie Pavlovitch, you don’t know all."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Colia",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Princess Bielokonski",
+    "Varia",
+    "Vera"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Part IV, Chapter X",
+   "people": [],
+   "words": 5408,
+   "passages": [
+    "Rumour said that in the visit of Evgenie Pavlovitch was to be discerned the influence of Lizabetha Prokofievna and her husband...",
+    "The prince had told Evgenie Pavlovitch with perfect sincerity that he loved Nastasia Philipovna with all his soul.",
+    "On reaching the gate of Daria Alexeyevna’s house, Keller found a far denser crowd than he had encountered at the prince’s."
+   ],
+   "mentions": [
+    "Aglaya",
+    "Colia",
+    "Daria Alexeyevna",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "General Epanchin",
+    "Hippolyte",
+    "Lizabetha Prokofievna",
+    "Mr. Burdovsky",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Totski",
+    "Vera"
    ]
   },
   {
@@ -844,6 +1783,23 @@
      "from": 49,
      "from_label": "Part IV, Chapter XI"
     }
+   ],
+   "words": 5559,
+   "passages": [
+    "At last the door of old Mrs. Rogojin’s flat was opened, and an aged servant appeared.",
+    "The prince asked where were the cards, but was told that Rogojin used to bring a new pack every day, and always carried it away in his pocket.",
+    "The prince trembled more and more violently, and never took his questioning eyes off Rogojin’s face."
+   ],
+   "mentions": [
+    "Gorohovaya",
+    "Hippolyte",
+    "Lef Nicolaievitch",
+    "Mr. Rogojin",
+    "Mrs. Rogojin",
+    "Nastasia Philipovna",
+    "Parfen",
+    "Prince Lef Nicolaievitch Muishkin",
+    "Vera"
    ]
   },
   {
@@ -857,6 +1813,30 @@
      "from": 50,
      "from_label": "Part IV, Chapter XII"
     }
+   ],
+   "words": 1465,
+   "passages": [
+    "When the widow hurried away to Pavlofsk, she went straight to Daria Alexeyevna’s house, and telling all she knew, threw her into a state of great alarm.",
+    "The prince’s further fate was more or less decided by Colia, who selected, out of all the persons he had met during the last six or seven months, Evgenie Pavlovitch, as friend and confidant.",
+    "We have spoken of these letters chiefly because in them is often to be found some news of the Epanchin family, and of Aglaya in particular."
+   ],
+   "mentions": [
+    "Adelaida",
+    "Aglaya",
+    "Alexandra",
+    "Colia",
+    "Daria Alexeyevna",
+    "Evgenie Pavlovitch",
+    "Gania",
+    "Hippolyte",
+    "Lizabetha Prokofievna",
+    "Mr. Keller",
+    "Mr. Rogojin",
+    "Mrs. Epanchin",
+    "Nastasia Philipovna",
+    "Nina Alexandrovna",
+    "Parfen",
+    "Vera"
    ]
   }
  ]

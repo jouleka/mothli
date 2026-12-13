@@ -1,7 +1,7 @@
 {
  "slug": "the-zeppelins-passenger",
  "rank": 135,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1931,
  "title": "The Zeppelin's Passenger",
  "author": "E. Phillips Oppenheim",
@@ -97,6 +97,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1688,
+   "passages": [
+    "No, I went to bed last night soon after eleven—the Colonel had been route marching us all off our legs—and I never awoke until reveille this morning.",
+    "Then he was taken prisoner in that horrible Pervais affair, and sent to the worst camp in Germany.",
+    "“Thank you very much, Miss Fairclough,” the man replied; “we had tea some time ago at Watson's, where I found Miss Nora.”"
    ]
   },
   {
@@ -117,6 +123,21 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 1731,
+   "passages": [
+    "Griffiths, who had also risen to his feet, came a little nearer to Philippa's chair.",
+    "“You wouldn't feel like a ride to-morrow morning, Lady Cranston?” he asked, with a wistfulness which seemed somehow stifled in his rather unpleasant voice.",
+    "“And to think that I have sent him at least six hundred of his favourite Egyptians!”"
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Miss Fairclough",
+    "Mr. Harrison",
+    "Mr. Somerfield",
+    "Nora"
    ]
   },
   {
@@ -140,6 +161,20 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2483,
+   "passages": [
+    "The stranger brushed aside Philippa's incoherent exclamation and opened the conversation with some ceremony.",
+    "He moved towards the door and softly turned the key, then he drew the curtains carefully across the French windows.",
+    "“Just now,” she began, “you told us that you saw Major Felstead, my brother, fifty-six hours ago.”"
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Miss Fairclough",
+    "Nora",
+    "Philippa"
    ]
   },
   {
@@ -155,6 +190,21 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1528,
+   "passages": [
+    "“I am going to ring up the Commandant here,” she told him, “and explain your presence in this house.”",
+    "She turned towards Philippa, her expression, her whole attitude an epitome of eloquent pleading.",
+    "But there is a limit to these things, Philippa, a sense of proportion which must be taken into account."
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
    ]
   },
   {
@@ -168,6 +218,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2407,
+   "passages": [
+    "She left the room, waving back Lessingham's attempt to open the door for her.",
+    "The door on the opposite side of the room was suddenly opened, and Hamar Lessingham and Helen entered together.",
+    "“Need we discuss this before Mr. Lessingham?” she asked, without looking up from her paper."
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard"
    ]
   },
   {
@@ -198,6 +264,18 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 1411,
+   "passages": [
+    "“I'm not very frightened of Ben Oates, Jimmy,” he confided, as he threw open the door of a large cabinet which stood against the further wall.",
+    "We'll enter Langley Shallows there and pass Dead Man's Rock on the left side of the waterway, and keep straight on until we get Budden Wood on the church tower.",
+    "“And I came the other way myself,” Sir Henry reflected."
+   ],
+   "mentions": [
+    "Mills",
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -211,6 +289,63 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2499,
+   "passages": [
+    "“Still, to-night, I must say, I should have expected to have found her more depressed than ever,” Sir Henry went on.",
+    "Sir Henry took it up, glanced questioningly at his wife, and tore open the envelope.",
+    "“I should get a censorship in Ireland, or a post as instructor at Portsmouth.”"
+   ],
+   "mentions": [
+    "Helen",
+    "Jimmy Dumble",
+    "Lady Cranston",
+    "Mills",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard",
+    "Sir Henry"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1789,
+   "passages": [
+    "“Well,” Philippa observed, “you couldn't suppose that other nations were going to give up what they had, just because she wanted their possessions, could you?”",
+    "Independent thought has made Germany great in science, in political economy, in economics.",
+    "“Wish you'd come and dine with us and meet our colonel, sir,” Harrison asked him."
+   ],
+   "mentions": [
+    "Helen",
+    "Major Felstead",
+    "Mr. Harrison",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 1735,
+   "passages": [
+    "“I must apologise for this most untimely call, Lady Cranston,” he said, watching the closing of the door.",
+    "“I wonder,” Griffiths went on, dropping his voice a little and keeping his eyes fixed upon his companion, “what the German substitute for bridge is.”",
+    "“By-the-by, Lady Cranston,” he asked, “have you heard anything from your brother?”"
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard"
    ]
   },
   {
@@ -238,6 +373,21 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2124,
+   "passages": [
+    "“If I were to express my opinion of your behaviour,” Helen went on, picking up a pine cone and examining it, “I might astonish you.”",
+    "“I still think Henry is a dear, though I don't altogether understand him,” Helen said thoughtfully.",
+    "“Would one believe,” she asked satirically, “that there should be scope here in this forgotten little spot for the brains of a—Mr. Lessingham!”"
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Helen",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard"
    ]
   },
   {
@@ -251,6 +401,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 2541,
+   "passages": [
+    "He drank the cocktail which Mills presently brought him, at a gulp, and watched with satisfaction while the mixer was vigorously shaken and a second one poured out.",
+    "Sir Henry closed down his desk, embraced his daughter, and came forward to meet his wife.",
+    "Then he came back to the sofa and stood by Philippa's side."
+   ],
+   "mentions": [
+    "Helen",
+    "Jimmy Dumble",
+    "Mills",
+    "Mr. Harrison",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -271,6 +437,62 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1244,
+   "passages": [
+    "Sir Henry stood with his hands in his pockets, listening to their comments.",
+    "“Miss Nora picked it up on Dutchman's Common, the morning after the observation car was found there.”",
+    "“I always thought they imported their felt hats,” Captain Griffiths acknowledged."
+   ],
+   "mentions": [
+    "Jimmy Dumble",
+    "Mills",
+    "Miss Nora",
+    "Mr. Harrison",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Sir Henry"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 1685,
+   "passages": [
+    "“I shouldn't be in the least surprised to hear that he was,” Philippa said drily.",
+    "“You want a keepsake, of course,” Philippa declared, looking around the room.",
+    "“Believe me,” Lessingham answered wistfully, “I am only too content to ignore him, to forget that he exists, to remember only that you are the woman who has changed my life.”"
+   ],
+   "mentions": [
+    "Helen",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard",
+    "Sir Henry"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1756,
+   "passages": [
+    "“That fellow was making love to you,” he said bluntly, as soon as the door was closed behind Lessingham.",
+    "“Incidentally,” Sir Henry queried, “do you happen to have come across any one here who ever heard of him before?”",
+    "Sir Henry turned a little impatiently towards her."
+   ],
+   "mentions": [
+    "Helen",
+    "Jimmy Dumble",
+    "Mills",
+    "Mr. Harrison",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard",
+    "Sir Henry"
    ]
   },
   {
@@ -284,6 +506,18 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1498,
+   "passages": [
+    "“It seems incredible that we have talked so long,” Philippa said, glancing at the watch upon her wrist.",
+    "“Is that a recent acquaintance,” she asked, “as he addressed you by the name of Lessingham?”",
+    "“Have you any idea at the back of your mind, dear,” she asked “of making use of Mr. Lessingham to punish Henry?”"
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Mr. Lessingham",
+    "Philippa"
    ]
   },
   {
@@ -297,6 +531,35 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1561,
+   "passages": [
+    "“Well,” he began, “is your task finished that you are in London?”",
+    "“You have said as much as it is wise for you to say,” Lessingham replied, his voice trembling with suppressed passion.",
+    "He recognized the vagaries of Philippa's disposition, and yet, during the last few days, he had convinced himself that she was beginning to care."
+   ],
+   "mentions": [
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry",
+    "Sir Henry Cranston"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 2007,
+   "passages": [
+    "She was absent only a few moments, and then, as it was a dry, sunny morning, they walked down St. James Street and along Pall Mall to the Carlton.",
+    "When he came back, he found Philippa sitting very upright and with a significant glitter in her eyes.",
+    "As they passed down the crowded restaurant they once more found themselves within a few feet of Sir Henry."
+   ],
+   "mentions": [
+    "Helen",
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -331,6 +594,19 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 2089,
+   "passages": [
+    "“I went out after whiting,” Sir Henry groaned, “and I'd just promised to chuck it for a time when I got the Admiral's message.”",
+    "Of course,” he went on ruminatively, “it is rather a misfortune that the Princess Ollaneff and her sister are such jolly good-looking women.",
+    "He rose to his feet, walked to a giant map of England, and touched a certain port on the east coast."
+   ],
+   "mentions": [
+    "Lord Rayton",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -351,6 +627,20 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1585,
+   "passages": [
+    "Lessingham sat upon a fallen tree on Dutchman's Common near the scene of his romantic descent, and looked rather ruefully over the moorland, seawards.",
+    "Lessingham looked after him until he had disappeared, then he turned his face towards Dreymarsh and walked steadily into the lowering afternoon.",
+    "Lessingham did as he was asked, and affected not to notice Mrs. Johnson's inviting smile as he returned."
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Major Felstead",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
    ]
   },
   {
@@ -371,6 +661,21 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1982,
+   "passages": [
+    "If it were not for this, Philippa—hear the speech of a renegade—my mandate should be torn in pieces.",
+    "Confidences were at an end for a time, broken up by the entrance of Nora and Helen, and some young men from the Depot, who had looked in for a game of billiards.",
+    "When Philippa returned, he was sitting on the lounge, going through the charts which they had looked out together."
+   ],
+   "mentions": [
+    "Helen",
+    "Lady Cranston",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -391,6 +696,43 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 1615,
+   "passages": [
+    "“I am very glad to find you alone, Lady Cranston,” he said.",
+    "“A graduate of Magdalen, my brother's intimate friend, and a frequent visitor at my father's house in Cheshire,” Philippa observed, with faint sarcasm.",
+    "“I am very much obliged to you,” Philippa retorted, “but I have never met or heard of this Mr. Maderstrom—”"
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Commandant",
+    "Helen",
+    "Lady Cranston",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 1237,
+   "passages": [
+    "“Has anything been heard of Ben Oates' boat?” she enquired.",
+    "Mills let them in with many expressions of concern, and Helen came hurrying to them from the background.",
+    "When she came down, Lessingham was standing on the hearth rug in the library, with a piece of buttered toast in one hand and a cup of tea in the other."
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Commandant",
+    "Helen",
+    "Mills",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa"
    ]
   },
   {
@@ -404,6 +746,44 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 2278,
+   "passages": [
+    "Philippa and Helen met in the drawing-room, a few minutes before eight that evening.",
+    "“Lady Cranston,” he said, “I am very sorry to intrude, but my visit here is official.”",
+    "He left the room without even a word or a salute to Philippa."
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Commandant",
+    "Helen",
+    "Lady Cranston",
+    "Mills",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2368,
+   "passages": [
+    "Philippa, even for some moments after the departure of Captain Griffiths and his myrmidons, remained in a sort of nerveless trance.",
+    "“'Ere's the next,” Jimmy muttered, as they turned the windlass vigorously.",
+    "Lessingham felt the grip of Sir Henry's hand as he passed him and went overboard into the darkness."
+   ],
+   "mentions": [
+    "Helen",
+    "Jimmy Dumble",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard",
+    "Sir Henry",
+    "Sir Henry Cranston"
    ]
   },
   {
@@ -417,6 +797,41 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 2458,
+   "passages": [
+    "“Sir Henry is, I believe, on the beach, your ladyship,” the man answered, “and Miss Helen and Miss Nora are with him.”",
+    "“Thank you,” Philippa rejoined, with cold surprise; “I see no reason why you should not answer such simple questions at once.”",
+    "“Where's your mother, Nora?” he asked, as Helen took Philippa's place at the head of the table."
+   ],
+   "mentions": [
+    "Helen",
+    "Jimmy Dumble",
+    "Mills",
+    "Miss Nora",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Sir Henry"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 1967,
+   "passages": [
+    "She had walked along the sands until Dreymarsh lay out of sight on the other side of a spur of the cliffs.",
+    "“How long is it, Lady Cranston, since you took to consorting with German spies?” he asked.",
+    "“I really think,” Philippa asserted calmly, “that you are the most utterly impossible and obnoxious creature I have ever met.”"
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Helen",
+    "Lady Cranston",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa"
    ]
   },
   {
@@ -437,6 +852,120 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1976,
+   "passages": [
+    "Philippa and Helen looked at one another a little dolefully across the luncheon table.",
+    "Somehow or other, Philippa found herself sharing her brother's embrace.",
+    "“Yes, we had them, Dick,” Philippa told him."
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Helen",
+    "Mills",
+    "Mr. Lessingham",
+    "Nora",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 1365,
+   "passages": [
+    "Helen glanced at Philippa, whose lips framed a decided negative.",
+    "You see,” he went on, a little wistfully, “you have not taken me, as yet, very far into your confidence, Philippa.",
+    "Then they heard a little protesting cry from Helen, and a good-humoured laugh from Richard."
+   ],
+   "mentions": [
+    "Dick",
+    "Helen",
+    "Jimmy Dumble",
+    "Mills",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1759,
+   "passages": [
+    "I'm not forgetting our friendship, Maderstrom, or what I owe to you since you came and found me at Wittenburg.",
+    "“Women don't understand these things, Philippa—” Richard began.",
+    "As for the Commandant,” he went on with a faint smile, “he is already upon my track."
+   ],
+   "mentions": [
+    "Commandant",
+    "Dick",
+    "Helen",
+    "Mills",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 2041,
+   "passages": [
+    "“I should have said that old Henry would have been up and at 'em at the Admiralty before the first gun was fired.”",
+    "It was at Helen's initiative that they left Richard alone for a moment over his port.",
+    "Helen raised her head, and Philippa saw that her eyes were filled with tears."
+   ],
+   "mentions": [
+    "Dick",
+    "Helen",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1483,
+   "passages": [
+    "Lessingham turned away, pushed open the gate, and walked up the drive of Mainsail Haul.",
+    "He closed the little gate through which they had been about to pass, and stood with his back to it.",
+    "Commander Sir Henry Cranston, Baronet, to receive the D.S.O. for special services, and to be promoted to the rank of Acting Rear-Admiral."
+   ],
+   "mentions": [
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry",
+    "Sir Henry Cranston"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [],
+   "words": 1445,
+   "passages": [
+    "All the places of importance, from here to the mouth of the Thames, have been mined, or rather the approaches to them have been mined, under his instructions.",
+    "“Griffiths has gone to London,” he reminded her.",
+    "“You mean this kindly, Lady Cranston, I know,” he said, “but I desire no intervention.”"
+   ],
+   "mentions": [
+    "Bertram Maderstrom",
+    "Helen",
+    "Jimmy Dumble",
+    "Lady Cranston",
+    "Mills",
+    "Miss Fairclough",
+    "Mr. Lessingham",
+    "Philippa",
+    "Sir Henry"
    ]
   },
   {
@@ -450,6 +979,27 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 2912,
+   "passages": [
+    "She saw the sudden flash in her husband's eyes, the grim fury in Griffiths' face.",
+    "“Maderstrom's fate,” he said, “is mine to deal with and not yours, Captain Griffiths.”",
+    "“They were the wife and sister-in-law of the Russian Admiral, Draskieff, who was sent over to report upon our method of mine laying,” he told her."
+   ],
+   "mentions": [
+    "Admiral",
+    "Bertram Maderstrom",
+    "Commandant",
+    "Dick",
+    "Helen",
+    "Jimmy Dumble",
+    "Lady Cranston",
+    "Mills",
+    "Mr. Lessingham",
+    "Philippa",
+    "Richard",
+    "Sir Henry",
+    "Sir Henry Cranston"
    ]
   }
  ]

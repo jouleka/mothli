@@ -1,7 +1,7 @@
 {
  "slug": "as-you-like-it",
  "rank": 129,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1523,
  "title": "As You Like It",
  "author": "William Shakespeare",
@@ -14,7 +14,7 @@
  "kind": "play",
  "units": "scene",
  "short": "As You Like It",
- "chapters": 24,
+ "chapters": 22,
  "cover": true,
  "authors": [
   {
@@ -88,6 +88,12 @@
      "from": 1,
      "from_label": "Act I, Scene I"
     }
+   ],
+   "words": 1505,
+   "passages": [
+    "My brother Jaques he keeps at school, and report speaks goldenly of his profit.",
+    "Can you tell if Rosalind, the Duke’s daughter, be banished with her father?",
+    "They say he is already in the Forest of Arden, and a many merry men with him; and there they live like the old Robin Hood of England."
    ]
   },
   {
@@ -139,6 +145,33 @@
      "from": 2,
      "from_label": "Act I, Scene II"
     }
+   ],
+   "words": 2370,
+   "passages": [
+    "Though Nature hath given us wit to flout at Fortune, hath not Fortune sent in this fool to cut off the argument?",
+    "The eldest of the three wrestled with Charles, the Duke’s wrestler, which Charles in a moment threw him and broke three of his ribs, that there is little hope of life in him.",
+    "We will make it our suit to the Duke that the wrestling might not go forward."
+   ],
+   "mentions": [
+    "Charles",
+    "Orlando"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act I, Scene III",
+   "people": [],
+   "words": 1165,
+   "passages": [
+    "Is it possible on such a sudden you should fall into so strong a liking with old Sir Rowland’s youngest son?",
+    "Within these ten days if that thou be’st found So near our public court as twenty miles, Thou diest for it.",
+    "For, by this heaven, now at our sorrows pale, Say what thou canst, I’ll go along with thee."
+   ],
+   "mentions": [
+    "Celia",
+    "Duke Frederick",
+    "Orlando",
+    "Rosalind"
    ]
   },
   {
@@ -181,6 +214,42 @@
      "from": 4,
      "from_label": "Act II, Scene I"
     }
+   ],
+   "words": 573,
+   "passages": [
+    "The Forest of Arden Enter Duke Senior, Amiens and two or three Lords, dressed as foresters.",
+    "And thus the hairy fool, Much marked of the melancholy Jaques, Stood on th’ extremest verge of the swift brook, Augmenting it with tears."
+   ],
+   "mentions": [
+    "Adam"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Act II, Scene II",
+   "people": [],
+   "words": 180,
+   "passages": [
+    "The ladies, her attendants of her chamber, Saw her abed, and in the morning early They found the bed untreasured of their mistress."
+   ],
+   "mentions": [
+    "Charles",
+    "Duke Frederick"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Act II, Scene III",
+   "people": [],
+   "words": 632,
+   "passages": [
+    "Why would you be so fond to overcome The bonny prizer of the humorous Duke?",
+    "Take that, and He that doth the ravens feed, Yea, providently caters for the sparrow, Be comfort to my age."
+   ],
+   "mentions": [
+    "Adam",
+    "Oliver",
+    "Orlando"
    ]
   },
   {
@@ -205,6 +274,16 @@
      "from": 7,
      "from_label": "Act II, Scene IV"
     }
+   ],
+   "words": 849,
+   "passages": [
+    "O Corin, that thou knew’st how I do love her!",
+    "That young swain that you saw here but erewhile, That little cares for buying anything."
+   ],
+   "mentions": [
+    "Celia",
+    "Rosalind",
+    "Touchstone"
    ]
   },
   {
@@ -220,6 +299,76 @@
      "from": 8,
      "from_label": "Act II, Scene V"
     }
+   ],
+   "words": 433,
+   "passages": [
+    "Under the greenwood tree, Who loves to lie with me And turn his merry note Unto the sweet bird’s throat, Come hither, come hither, come hither!"
+   ],
+   "mentions": [
+    "Amiens"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Act II, Scene VI",
+   "people": [],
+   "words": 183,
+   "passages": [
+    "Another part of the Forest Enter Orlando and Adam ."
+   ],
+   "mentions": [
+    "Adam",
+    "Orlando"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Act II, Scene VII",
+   "people": [],
+   "words": 1679,
+   "passages": [
+    "As I do live by food, I met a fool, Who laid him down and basked him in the sun, And railed on Lady Fortune in good terms, In good set terms, and yet a motley fool.",
+    "He dies that touches any of this fruit Till I and my affairs are answered.",
+    "And then the lover, Sighing like furnace, with a woeful ballad Made to his mistress’ eyebrow."
+   ],
+   "mentions": [
+    "Adam",
+    "Amiens",
+    "Duke Senior",
+    "Jaques",
+    "Orlando"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Act III, Scene I",
+   "people": [],
+   "words": 169,
+   "passages": [
+    "Bring him dead or living Within this twelvemonth, or turn thou no more To seek a living in our territory."
+   ],
+   "mentions": [
+    "Duke Frederick",
+    "Oliver"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Act III, Scene II",
+   "people": [],
+   "words": 3395,
+   "passages": [
+    "And thou, thrice-crowned queen of night, survey With thy chaste eye, from thy pale sphere above, Thy huntress’ name that my full life doth sway.",
+    "It may well be called Jove’s tree when it drops forth such fruit.",
+    "But, in good sooth, are you he that hangs the verses on the trees, wherein Rosalind is so admired?"
+   ],
+   "mentions": [
+    "Celia",
+    "Corin",
+    "Jaques",
+    "Orlando",
+    "Rosalind",
+    "Touchstone"
    ]
   },
   {
@@ -246,6 +395,32 @@
      "from": 13,
      "from_label": "Act III, Scene III"
     }
+   ],
+   "words": 867,
+   "passages": [
+    "Another part of the Forest Enter Touchstone and Audrey; Jaques at a distance observing them.",
+    "Good even, good Master What-ye-call’t, how do you, sir?"
+   ],
+   "mentions": [
+    "Jaques",
+    "Oliver",
+    "Touchstone"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Act III, Scene IV",
+   "people": [],
+   "words": 493,
+   "passages": [
+    "Before a Cottage Enter Rosalind and Celia .",
+    "Mistress and master, you have oft enquired After the shepherd that complained of love, Who you saw sitting by me on the turf, Praising the proud disdainful shepherdess That was his mistress."
+   ],
+   "mentions": [
+    "Celia",
+    "Corin",
+    "Orlando",
+    "Rosalind"
    ]
   },
   {
@@ -261,6 +436,66 @@
      "from": 15,
      "from_label": "Act III, Scene V"
     }
+   ],
+   "words": 1235,
+   "passages": [
+    "The common executioner, Whose heart th’ accustomed sight of death makes hard, Falls not the axe upon the humbled neck But first begs pardon.",
+    "You foolish shepherd, wherefore do you follow her, Like foggy south, puffing with wind and rain?",
+    "Not very well, but I have met him oft, And he hath bought the cottage and the bounds That the old carlot once was master of."
+   ],
+   "mentions": [
+    "Celia",
+    "Corin",
+    "Rosalind",
+    "Silvius"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Act IV, Scene I",
+   "people": [],
+   "words": 1757,
+   "passages": [
+    "It pleases him to call you so, but he hath a Rosalind of a better leer than you.",
+    "Troilus had his brains dashed out with a Grecian club, yet he did what he could to die before, and he is one of the patterns of love.",
+    "Well, Time is the old justice that examines all such offenders, and let time try."
+   ],
+   "mentions": [
+    "Celia",
+    "Jaques",
+    "Orlando",
+    "Rosalind"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Act IV, Scene II",
+   "people": [],
+   "words": 161,
+   "passages": [
+    "Let’s present him to the Duke, like a Roman conqueror, and it would do well to set the deer’s horns upon his head for a branch of victory."
+   ],
+   "mentions": [
+    "Jaques"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Act IV, Scene III",
+   "people": [],
+   "words": 1483,
+   "passages": [
+    "So please you, for I never heard it yet, Yet heard too much of Phoebe’s cruelty.",
+    "West of this place, down in the neighbour bottom; The rank of osiers, by the murmuring stream, Left on your right hand, brings you to the place.",
+    "This seen, Orlando did approach the man And found it was his brother, his elder brother."
+   ],
+   "mentions": [
+    "Celia",
+    "Oliver",
+    "Orlando",
+    "Phoebe",
+    "Rosalind",
+    "Silvius"
    ]
   },
   {
@@ -276,6 +511,36 @@
      "from": 19,
      "from_label": "Act V, Scene I"
     }
+   ],
+   "words": 509,
+   "passages": [
+    "The Forest of Arden Enter Touchstone and Audrey .",
+    "For it is a figure in rhetoric that drink, being poured out of cup into a glass, by filling the one doth empty the other."
+   ],
+   "mentions": [
+    "Audrey",
+    "Corin",
+    "Oliver",
+    "Sir Oliver Martext",
+    "Touchstone"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Act V, Scene II",
+   "people": [],
+   "words": 1084,
+   "passages": [
+    "But say with me, I love Aliena; say with her that she loves me; consent with both that we may enjoy each other.",
+    "If you do love Rosalind so near the heart as your gesture cries it out, when your brother marries Aliena shall you marry her.",
+    "It is to be all made of sighs and tears, And so am I for Phoebe."
+   ],
+   "mentions": [
+    "Oliver",
+    "Orlando",
+    "Phoebe",
+    "Rosalind",
+    "Silvius"
    ]
   },
   {
@@ -291,6 +556,14 @@
      "from": 21,
      "from_label": "Act V, Scene III"
     }
+   ],
+   "words": 380,
+   "passages": [
+    "This carol they began that hour, With a hey, and a ho, and a hey nonino, How that a life was but a flower, In the spring-time, the only pretty ring time, When birds do sing, hey ding a ding, ding."
+   ],
+   "mentions": [
+    "Audrey",
+    "Touchstone"
    ]
   },
   {
@@ -306,6 +579,26 @@
      "from": 22,
      "from_label": "Act V, Scene IV"
     }
+   ],
+   "words": 1748,
+   "passages": [
+    "My lord, the first time that I ever saw him Methought he was a brother to your daughter.",
+    "Upon a lie seven times removed—bear your body more seeming, Audrey—as thus, sir.",
+    "Hymen from heaven brought her, Yea, brought her hither, That thou mightst join her hand with his, Whose heart within his bosom is."
+   ],
+   "mentions": [
+    "Amiens",
+    "Audrey",
+    "Celia",
+    "Duke Frederick",
+    "Duke Senior",
+    "Jaques",
+    "Oliver",
+    "Orlando",
+    "Phoebe",
+    "Rosalind",
+    "Silvius",
+    "Touchstone"
    ]
   }
  ]

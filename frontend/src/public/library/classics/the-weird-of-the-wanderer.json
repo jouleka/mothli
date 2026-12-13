@@ -1,9 +1,9 @@
 {
  "slug": "the-weird-of-the-wanderer",
  "rank": 61,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 78126,
- "title": "The Weird of the Wanderer : $b Being the Papyrus Records of Some Incidents in One of the Previous Lives of Mr. Nicholas Crabbe",
+ "title": "The Weird of the Wanderer: Being the Papyrus Records of Some Incidents in One of the Previous Lives of Mr. Nicholas Crabbe",
  "author": "Frederick Rolfe, C. H. C. Pirie-Gordon",
  "blurb": "The weird of the wanderer by Frederick Rolfe and C. H. C. Pirie-Gordon is a novel written in the early 20th century. Framed as “papyrus records” discovered in a rock-tomb, it blends occult fantasy with classical and archaeological intrigue, following Nicholas Crabbe—presented as the reincarnation…",
  "genres": [
@@ -11,7 +11,7 @@
  ],
  "minutes": 330,
  "short": "The Weird of the Wanderer",
- "chapters": 41,
+ "chapters": 35,
  "cover": true,
  "authors": [
   {
@@ -37,21 +37,8 @@
  "shelves": [],
  "cast": [
   {
-   "chapter": 3,
+   "chapter": 1,
    "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Professor Emeritus",
-     "also": [],
-     "line": "…, D.C.L. ( honoris causâ ) in the Universities of Oxford, Athens, Cracow; Professor Emeritus in the University of Pisa and the Royal Higher Institute of Florence; National-Member of the Royal Academy of the Lincei, and of the Royal…",
-     "from": 3,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 4",
    "people": [
     {
      "name": "Mr. Crabbe",
@@ -59,8 +46,8 @@
       "Mr. Nicholas Crabbe"
      ],
      "line": "…swears that the revolver which we found was not made before the year 1898; and Dent (to whom I submitted the watch) tells me that (according to his books) it was made in 1899 and sold to a Mr. Nicholas Crabbe of Crabs Herborough in Kent.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Reverend Adam Howley",
@@ -68,242 +55,379 @@
       "Howley"
      ],
      "line": "…of the Order of Sanctissima Sophia, Plas Hoel, Hoel, South Wales, to the Reverend Adam Howley, Professor of Hivite Literature in Saint George’s College, Oxford, and Honorary Consultor to Cardinal Bensington’s Institute of Archives…",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Lombard",
      "also": [],
      "line": "Lombard was trying to take a siesta in his tent, and Luke was with him singing something about filling a cup with golden wine: but I at once summoned them; and together we proceeded to investigate.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Eminency",
      "also": [],
      "line": "If you should think them worthy of being submitted to His Eminency, I should not feel able to resist your judgment.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Cambridge",
      "also": [],
      "line": "“Professor Monteagle of Cambridge, who has been staying here, gives it as his opinion that the mummy is not more than two thousand and certainly not less than nineteen hundred years old.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Lord Hadrian",
      "also": [],
      "line": "…secrets of photography from a dying man, who himself had them from our late Lord Hadrian and only to be used for great and singular enterprizes: but, my dear Howley, do let me affectionately ask you whether you have ever considered the…",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Professor Monteagle",
      "also": [],
      "line": "“Professor Monteagle of Cambridge, who has been staying here, gives it as his opinion that the mummy is not more than two thousand and certainly not less than nineteen hundred years old.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Mr. Rider Haggard",
      "also": [],
      "line": "P.P.P.P.S. —Before you do publish, if you determine on that course, I think you ought to peruse Mr. Rider Haggard’s brilliant treatise on Helen of Troy.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     }
+   ],
+   "words": 3078,
+   "passages": [
+    "Both Luke and I agree that, had it not been for the peculiar cameras which you had made for us and the singular instructions which you gave us, such a record could not have existed.",
+    "In the first urn, we found a Smith & Wesson’s Hammerless Safety revolver and a denarius of Augustus, wrapped first in linen and then in canvas.",
+    "His Eminency, however, intends to name you to our Most Holy Lord the Pontiff for the gold research-medal called the “Lesser Wisdom” for this year."
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 5",
+   "chapter": 2,
+   "label": "Chapter 2",
    "people": [
     {
      "name": "King Balthazar",
      "also": [],
      "line": "Let it be known that I, King Balthazar, was called, in an age which is to come, Nicholas Crabbe the Impossible.",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     }
+   ],
+   "words": 1373,
+   "passages": [
+    "Let it be known that I, King Balthazar, was called, in an age which is to come, Nicholas Crabbe the Impossible.",
+    "Moreover, I found a manual intitled For the Use of Priests ; and it contained the rules by which mortal men may communicate with the immortals, whom the Egyptians call Osirians.",
+    "In this manner I reascended the sacred river, until I came to Korte."
+   ],
+   "mentions": [
+    "Mr. Crabbe"
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 6",
+   "chapter": 3,
+   "label": "Chapter 3",
    "people": [
     {
      "name": "Amenemhat",
      "also": [],
      "line": "And, holding out the magic staff with my right hand, and placing my left on the cool crystal orb, I cried: “I summon none but Amenemhat, the priest of Tanis.”",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 3,
+     "from_label": "Chapter 3"
     },
     {
      "name": "Menes",
      "also": [],
      "line": "But I, mindful of the rules in the papyrus manual, cast in myrrh and powdered ivory; and I intoned the incantation called Demands on the gods , which old Menes had composed many centuries before.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 3,
+     "from_label": "Chapter 3"
     }
+   ],
+   "words": 2828,
+   "passages": [
+    "In the glare of almost unbearable moonlight, I saw that my crystal orb was becoming red-hot notwithstanding that it was immersed in Nile-water.",
+    "Now I indeed was serene; and my heart and lordly mind exulted greatly: for I knew that I had the Power.",
+    "And I said: “At dawn we will go southward; and, at the temple of Korte, at a moon-birth, I will use my power for summoning a Great One of The Greater Ones.”"
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 7",
+   "chapter": 4,
+   "label": "Chapter 4",
    "people": [
     {
      "name": "Osiris",
      "also": [],
      "line": "May Osiris, and Zeys, and Mithra, and all great gods of the past and the present and the future, masters of wisdom, blast me—and may The One Signified scorn me, if these written words do not agree with the facts which befell me, who am…",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     },
     {
      "name": "Obedience",
      "also": [],
      "line": "In this manner I perceived that whereas he was a priest according to the highly respectable rite of Khem, I was no more than a Tonsured Clerk of the Latin Obedience.",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 4,
+     "from_label": "Chapter 4"
     }
+   ],
+   "words": 2532,
+   "passages": [
+    "The Divine Ones of the Latin Obedience called me to serve them as flamen sacrificing for the Blessed Dead; and I willingly responded to the call.",
+    "These matters, then, being accomplished, we returned to Thebes; and nothing impeded my entrance to the subterranean palaces.",
+    "The Shape stood, held by the mighty inchantment, a ridiculous and cruel personage, gross and ceruminous, with an incomplete head dandling on a tendinous neck."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe"
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 8",
+   "chapter": 5,
+   "label": "Chapter 5",
    "people": [
     {
      "name": "Ra",
      "also": [],
      "line": "…of Apis Osiris the great god who sitteth in Amentet, ever-living lord, everlasting ruler, deliverer, sustainer, who is Osiris, who is Nu, who is Ra, who is Tum, all whose feathers are upon him, and who giveth life for ever and for ever. ”",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 4,
+     "from_label": "Chapter 4"
     },
     {
      "name": "Nu",
      "also": [],
      "line": "…of Apis Osiris the great god who sitteth in Amentet, ever-living lord, everlasting ruler, deliverer, sustainer, who is Osiris, who is Nu, who is Ra, who is Tum, all whose feathers are upon him, and who giveth life for ever and for ever. ”",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 4,
+     "from_label": "Chapter 4"
     },
     {
      "name": "King Artavasdes",
      "also": [],
      "line": "My lord the king ceased from dictating these histories, in order that he might lead a squadron of his flying chariots, waging against King Artavasdes, who ( audacious ) has demanded tribute.",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 5,
+     "from_label": "Chapter 5"
     },
     {
      "name": "Mr. Rolfe",
      "also": [],
      "line": "…Mithraic Morning Litanies ( Corona Matutina Mithraica ) lately discovered by Mr. Rolfe at Tauricellium ( Torcello ): “ Manceps Zodiacorum Luminum—Pater, Sospitator, Unificator—Deus Optimus Maximus—Sol, Heros, Creator,—Mundi Expiator…",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 5,
+     "from_label": "Chapter 5"
     }
+   ],
+   "words": 3052,
+   "passages": [
+    "For, though I had seen many things, I never yet had met personally beautiful Death the soother of men.",
+    "But I kept my mind fixed and my lips addressed to Ptah the Pain-lessener.",
+    "And, all the while, I heard the shattering shaking of the sacred sistrum, denoting the presence of Divine Mother Isis, the Greatest of the Three."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe",
+    "Osiris"
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 9",
+   "chapter": 6,
+   "label": "Chapter 6",
    "people": [
     {
      "name": "Pharoah",
      "also": [],
      "line": "Wherefore I cried again: “I summon none but him who was Amenemhat, the priest of Tanis, at the time when Ptolemais Ayletes reigned as Pharoah in Khem.”",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 3,
+     "from_label": "Chapter 3"
     },
     {
      "name": "Set",
      "also": [],
      "line": "…Tefnut, and Zeb the cackler, and Heru of the two horizons, and dark Set, and jackal-headed Anpu the way-opener, and ibis-headed Thoth the measurer, and Maat the straight, and Net the lady of heaven, and Sekhet the eye, and…",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 5,
+     "from_label": "Chapter 5"
     }
+   ],
+   "words": 3245,
+   "passages": [
+    "But, when I thought of that priest of Tanis, I was moved to hold a council with the mind in my dear breast concerning many things.",
+    "And, as I came near, one (the most righteous of men) said to his fellows: “I say, here is well-hatted Hermes!”",
+    "“Dreadful lord,” he answered at once, “take the best of my barges: for Nesamun my brother-in-law, who has more skill in boatmanship than I, shall indeed go with thee this minute in his own barge.”"
+   ],
+   "mentions": [
+    "Amenemhat",
+    "King Balthazar",
+    "Menes",
+    "Ra"
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 10",
+   "chapter": 7,
+   "label": "Chapter 7",
    "people": [
     {
      "name": "Mother Isis",
      "also": [],
      "line": "And this he did when I had sworn the great oath of an Egyptian priest, which oath bound me, till Mother Isis herself released me, as I shall narrate hereafter.",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 4,
+     "from_label": "Chapter 4"
     }
+   ],
+   "words": 2689,
+   "passages": [
+    "For I remembered the prediction of Amenemhat, how he said that within the month I should meet him again.",
+    "And the slave-boy said that, having been rescued from a sunken temple-barge at Philai where he dived for it, the harp had been damaged by water.",
+    "Whereat, the Dream-Master (having smiled and having dismissed him to his place) summoned another Dream, to whom he gave a similar charge."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe",
+    "Ra"
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 11",
+   "chapter": 8,
+   "label": "Chapter 8",
    "people": [
     {
      "name": "Nesamun",
      "also": [],
      "line": "And I saw that Nesamun was a nimble and mightily powerful youth, and that Yokkho the slave was slim and very eager, both stripped for work, and of a brick-red colour, with long black and white eyes, and closely shaven polls which they…",
-     "from": 12,
-     "from_label": "Chapter 10"
+     "from": 7,
+     "from_label": "Chapter 7"
     },
     {
      "name": "Yokkho",
      "also": [],
      "line": "And, these matters having been settled, Yokkho pulled the gangway into the barge, while Nesamun pushed out on to the placid bosom of Hapi-hallowed Sihor.",
-     "from": 12,
-     "from_label": "Chapter 10"
+     "from": 7,
+     "from_label": "Chapter 7"
     },
     {
      "name": "Antaiopolis",
      "also": [],
      "line": "“Lord, hast thou not heard of the mutineers at Antaiopolis, who bar the way?”",
-     "from": 13,
-     "from_label": "Chapter 11"
+     "from": 8,
+     "from_label": "Chapter 8"
     }
+   ],
+   "words": 2380,
+   "passages": [
+    "And, the more I pondered, the less I knew of the manner in which I might assist the fulfilment of the Supreme Decree.",
+    "“Our stay,” I said, “must be a short one: for I wish to come to Tanis without delay.”",
+    "The rebel Pyrrhos (most righteous of men) stood on the prow, wearing a scarlet kirtle and a short purple military cloak."
+   ],
+   "mentions": [
+    "Osiris",
+    "Pharoah"
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 12",
+   "chapter": 9,
+   "label": "Chapter 9",
    "people": [
     {
      "name": "Queen Victory",
      "also": [],
      "line": "…indeed I was not in truth a god) I was extremely important as a man, being certainly the sole representative of The Great Queen Victory, queen of the stalwart stately Anglicans, in the Egypt over which the Pharoah Ptolemaios Ayletes ruled.",
-     "from": 14,
-     "from_label": "Chapter 12"
+     "from": 9,
+     "from_label": "Chapter 9"
     }
+   ],
+   "words": 1923,
+   "passages": [
+    "But, as soon as the barge was going swiftly with wind and stream, Nesamun fixed the steering-oar, and came forward with Yokkho to adore me.",
+    "And yet, I asked myself, why should I not visit gods, who had been visited by a strange god, even Belmarduk the god of Assyria with his attendant heroes.",
+    "“Hear the voice of the god, and give ear to long-armed Psammy lord of apes:” the fat phlegmatic negro exclaimed in a tone of derision."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe",
+    "Nesamun",
+    "Obedience",
+    "Pharoah",
+    "Yokkho"
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 14",
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [],
+   "words": 1397,
+   "passages": [
+    "Even my victory over Pyrrhos, though the Pharoah would pension me for slaying his enemies, gave me notoriety instead of the oblivion which I preferred.",
+    "With these notions in my mind, therefore, I used winged words, questioning Nesamun and Yokkho while they piously shaved each other’s heads.",
+    "Thus we came to the last reach leading to Tanis which sits on both hythes of the river."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe",
+    "Nesamun",
+    "Osiris",
+    "Pharoah",
+    "Yokkho"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
    "people": [
     {
      "name": "Tanis",
      "also": [],
      "line": "But he was the priest Amenemhat, sometime hierarch of the temple of Isis at Tanis by the mouth of Nile.",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     }
+   ],
+   "words": 2517,
+   "passages": [
+    "And I saw the galleys of the Sidonians, and the light barks of the Sikels, with heavy merchant-ships from Rome, and Argive biremes and trading sloops.",
+    "And the watcher-priest answered, saying that Amenemhat was engaged in celebrating mysteries, and could not be seen at the moment.",
+    "Thus, then, I found Amenemhat in his body as he lived."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Nesamun",
+    "Osiris",
+    "Pharoah",
+    "Ra",
+    "Yokkho"
    ]
   },
   {
-   "chapter": 17,
-   "label": "Chapter 15",
+   "chapter": 12,
+   "label": "Chapter 12",
    "people": [
     {
      "name": "Ape-man",
      "also": [],
      "line": "“I seek the person of one Ape-man, whose trail we have pursued hither:” the Khrysaspid affirmed.",
-     "from": 17,
-     "from_label": "Chapter 15"
+     "from": 12,
+     "from_label": "Chapter 12"
     }
+   ],
+   "words": 2258,
+   "passages": [
+    "But, because all the temples of Tanis supplied no more than two such corpses within the month, Amenemhat sent both wind-messages and ibis-messages to other temples of other cities stating our needs.",
+    "He responded to Amenemhat, saying: “I am called Agesilopodes, son of Golygosthenes, and I am a captain of the Pharoah’s guard.”",
+    "“The rule,” said Amenemhat, “is that the sons of Khem may have free access to this oratory of our Lady of the Marshes, but not aliens, undesirable or otherwise.”"
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mother Isis",
+    "Mr. Crabbe",
+    "Osiris",
+    "Pharoah",
+    "Ra",
+    "Tanis"
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 16",
+   "chapter": 13,
+   "label": "Chapter 13",
    "people": [
     {
      "name": "King Odysseys",
@@ -311,129 +435,181 @@
       "Odysseys"
      ],
      "line": "I suppose we may as well translate: ‘ I was Diyllos among men on earth, O most kindly stranger, whom, once, ever-ready Odysseys begat in Armenia.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Spell",
      "also": [],
      "line": "…the others to return to their own places in Amentet, using the Name Ineffable to compel them, the Spell which may not be spoken save in direst need, nor written save on virgin papyrus by a priest who knows himself to be without blemish.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 3,
+     "from_label": "Chapter 3"
     },
     {
      "name": "Crab",
      "also": [],
      "line": "For thou, Nicholas the Third, called the Crab, who art come from the kingdom of Victory queen of the stalwart stately Anglicans, knowest no more of thine ancestors than the names of Nicholas the First who was father of Robert who was…",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "Nicholas",
      "also": [],
      "line": "Hail, Nicholas, the Victor over many Peoples! ”",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 3,
+     "from_label": "Chapter 3"
     },
     {
      "name": "Hephaistos",
      "also": [],
      "line": "Next, I placed on my breast and back and shoulders the corslet of swift-footed Akhilleys, wrought by Hephaistos himself at the behest of Thetis of the sea; and the silver-shining of it went to a great distance, as of the moon.",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "Wanderer",
      "also": [],
      "line": "And Amenemhat continued his discourse, saying: “Thou knowest, O Wanderer, who thou art and whence thou camest: but thou knowest not who thou hast been, nor who thou shalt be.",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "Greeks",
      "also": [],
      "line": "…he spoke, beating his ceruminous belly: but I, glowing with anger, said: “And dost thou, O mountain of impudence, think that I, who have outfaced a whole galley full of armed Greeks, will be stayed by any emasculate slaves of the Lagidai?”",
-     "from": 14,
-     "from_label": "Chapter 12"
+     "from": 9,
+     "from_label": "Chapter 9"
     },
     {
      "name": "King Laertes",
      "also": [],
      "line": "For, seeing that the much-enduring much-contriving son of King Laertes, having wandered far by sea and land during the ten years following after the siege of windy Ilion, set out once again on another wandering (but wherefore I do not…",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     }
+   ],
+   "words": 3525,
+   "passages": [
+    "But, when Amenemhat had said all this, the Anglican portion of me suggested the placing of some term to such seemingly nonsensical ravings.",
+    "But I returned the crystal to its place, and drew forth my magic staff, signing the priest with it, and reciting the Spell called Compelling Truth .",
+    "And he had manned the galley with rowers and slaves, whom he gave to me as a sweet guest-gift: but one Deythes was the master-mariner."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Mr. Crabbe",
+    "Nesamun",
+    "Pharoah",
+    "Yokkho"
    ]
   },
   {
-   "chapter": 19,
-   "label": "Chapter 17",
+   "chapter": 14,
+   "label": "Chapter 14",
    "people": [
     {
      "name": "King Poseidon",
      "also": [],
      "line": "And King Poseidon said: “Much is permitted to thee, O god-beloved Odysseys.",
-     "from": 19,
-     "from_label": "Chapter 17"
+     "from": 14,
+     "from_label": "Chapter 14"
     },
     {
      "name": "Divine Ones",
      "also": [],
      "line": "Furthermore, my master-mariner, Deythes son of Kimon of Naxos, was an honest man, an islander, as well as a mariner of much favour with the Divine Ones who inhabit olympian palaces; and he had never lost a ship.",
-     "from": 19,
-     "from_label": "Chapter 17"
+     "from": 14,
+     "from_label": "Chapter 14"
     }
+   ],
+   "words": 1728,
+   "passages": [
+    "When white Dawn was come, I left the small Pharos behind.",
+    "But I stood between them, wearing the symbols of the Crab and the Moon: for the Crab is a watery sign, and the Moon is the Governess of the Sea.",
+    "Wherefore, having summoned Deythes, my shipman, I gave him his course; and, afterward, I rested, for magic is much more wearisome than war."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Crab",
+    "Hephaistos",
+    "King Odysseys",
+    "Spell",
+    "Yokkho"
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 18",
+   "chapter": 15,
+   "label": "Chapter 15",
    "people": [
     {
      "name": "Phoibos Apollon",
      "also": [],
      "line": "…to become a seeker after wisdom, a client of the Muses and of far-darting Phoibos Apollon, an ardent student of all branches of music and gymnastic,⁠ [2] and chiefly of those branches which taught my subtile adept mind to do what all…",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     },
     {
      "name": "Queen Titania",
      "also": [],
      "line": "And, at length, I stood before the hollow shrine, and I prayed to the son of Queen Titania that he would be propitious and easy of memory concerning certain former regrettable occurrences.",
-     "from": 20,
-     "from_label": "Chapter 18"
+     "from": 15,
+     "from_label": "Chapter 15"
     }
+   ],
+   "words": 1197,
+   "passages": [
+    "But, when we reached Kirrha, having harboured my galley suitably, I went on to Delphi with Neandros and Thalos and nine trusty-looking slaves, who carried a part of my treasure.",
+    "For far-darting Phoibos Apollon himself was uttering unwinged words through the mouth of his nun.",
+    "But, when he shewed himself to be a Master of the White Stars , I, in my turn gave him my token as Lord of the Ultra-Violet Radiance , further than which no mortal man can go in this direction."
+   ],
+   "mentions": [
+    "Crab",
+    "Wanderer"
    ]
   },
   {
-   "chapter": 21,
-   "label": "Chapter 19",
+   "chapter": 16,
+   "label": "Chapter 16",
    "people": [
     {
      "name": "Queen Isis",
      "also": [],
      "line": "…for, when I was a liegeman of Victory queen of the stalwart stately Anglicans, and also when I was a priest of Queen Isis in the land of Khem, I had been oblivious of many great and wily deeds which I had done in the morning of the world.",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     }
+   ],
+   "words": 1448,
+   "passages": [
+    "But, having returned to Kirrha, I went up into the curved ship, and I sailed propitiously southward for Tainaron, dark, forbidding to strangers.",
+    "For I remembered that the oldest and the youngest and the most venerated and by far the most exceedingly powerful of all the gods is Love.",
+    "And I asked of the mind in my lordly breast, saying: Who, then, is the Treasure of Hades?"
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter 20",
+   "chapter": 17,
+   "label": "Chapter 17",
    "people": [
     {
      "name": "Dream",
      "also": [],
      "line": "And the Dream, having wrapped a cloak of pink and tinsel falsehood about him, leaped out through an ivory gate; and dived down toward me, asleep, in the cabin of my barge.",
-     "from": 12,
-     "from_label": "Chapter 10"
+     "from": 7,
+     "from_label": "Chapter 7"
     }
+   ],
+   "words": 1607,
+   "passages": [
+    "Wherefore, I mentioned the point in a prayer addressed to my grandsire, wing-footed Hermes, inhabiting olympian palaces; and he sent me a Dream, to tell me how to prepare for his coming.",
+    "But I was aware that it was the clang of the great gate on lofty Olympos closing behind the wing-footed messenger who was coming in answer to my prayer.",
+    "But, at length, Pan came out of the smoky cloud and stood before me, goat-footed, hairy."
+   ],
+   "mentions": [
+    "King Odysseys"
    ]
   },
   {
-   "chapter": 23,
-   "label": "Chapter 21",
+   "chapter": 18,
+   "label": "Chapter 18",
    "people": [
     {
      "name": "King Hades",
@@ -441,497 +617,735 @@
       "Hades"
      ],
      "line": "There is the golden crown of all wisdom: there, in dark Hades, accomplish thy questing, spoiling the god of the world of the dead.",
-     "from": 20,
-     "from_label": "Chapter 18"
+     "from": 15,
+     "from_label": "Chapter 15"
     },
     {
      "name": "Hermes",
      "also": [],
      "line": "And, as I came near, one (the most righteous of men) said to his fellows: “I say, here is well-hatted Hermes!”",
-     "from": 11,
-     "from_label": "Chapter 9"
+     "from": 6,
+     "from_label": "Chapter 6"
     },
     {
      "name": "Ares",
      "also": [],
      "line": "Next, I covered my body with the white leathern kirtle having taslets of carven silver about my loins, which Ares himself had worn.",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "King Laomedon",
      "also": [],
      "line": "Wherefore, four heavenly steeds were selected from that godly stock which the indomitable hero Herakles won from King Laomedon.",
-     "from": 23,
-     "from_label": "Chapter 21"
+     "from": 18,
+     "from_label": "Chapter 18"
     }
+   ],
+   "words": 2307,
+   "passages": [
+    "Wherefore, four heavenly steeds were selected from that godly stock which the indomitable hero Herakles won from King Laomedon.",
+    "We came to the shelving river-bank; and the Old Man of Styx drove many souls from our path as the silver-shining chariot dashed irresistibly into the stink of the putrid stream.",
+    "And I heard my divine charioteer praising great Zeys with bated breath, for that we were come at a propitious time."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Crab",
+    "Hephaistos",
+    "King Odysseys",
+    "Phoibos Apollon",
+    "Spell",
+    "Tanis"
    ]
   },
   {
-   "chapter": 24,
-   "label": "Chapter 22",
+   "chapter": 19,
+   "label": "Chapter 19",
    "people": [
     {
      "name": "Sleep",
      "also": [],
      "line": "And then I could no longer hold him: for limb-relaxing Sleep, the all-subduer, drew him from me.",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     },
     {
      "name": "Queen Persephone",
      "also": [],
      "line": "…saw the great black throne set, with the very shady god enthroned thereon, and Queen Persephone by his side, and a court below him of the arbiters of the dead, Aiakos, Minos, Rhadamanthos, just, inexorable, most venerable, uttering…",
-     "from": 24,
-     "from_label": "Chapter 22"
+     "from": 19,
+     "from_label": "Chapter 19"
     }
+   ],
+   "words": 1485,
+   "passages": [
+    "Wherefore, having abated the madness of my horses, I betook myself to deep thought.",
+    "Wherefore, I recognized them for dusky Sleep the All-tamer, and pale kind Death his brother, the twin sons of Khronos.",
+    "Thus, then, I began my ordeals in the Quest of the Treasure of Hades."
+   ],
+   "mentions": [
+    "Crab",
+    "Hermes",
+    "King Hades",
+    "King Odysseys",
+    "Nicholas",
+    "Phoibos Apollon",
+    "Spell"
    ]
   },
   {
-   "chapter": 25,
-   "label": "Chapter 23",
+   "chapter": 20,
+   "label": "Chapter 20",
    "people": [
     {
      "name": "Golden Helen",
      "also": [],
      "line": "And for whom, but for Golden Helen, had innumerable warriors, my comrades and my enemies, contended during ten long years of war, and after?",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     },
     {
      "name": "Swan",
      "also": [],
      "line": "Thus he spoke: and indeed it was Polydeykes the pugilist, son of Zeys the Swan, who was taking my part.",
-     "from": 25,
-     "from_label": "Chapter 23"
+     "from": 20,
+     "from_label": "Chapter 20"
     },
     {
      "name": "Kirke",
      "also": [],
      "line": "…slain here, at the mouth of sacred Sihor, by young Telegonos, his own son and Kirke’s (that awful goddess), ignorant of whom he slew, now, therefore, it is the will of those divine ones who have never lost their faces that thou, Nicholas…",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "King Tyndareys",
      "also": [],
      "line": "…hero Theseys carrying her away when she was a tender girl,—Golden Helen, whom King Tyndareys had given in so-called marriage to loud-shouting impotent old sandy-haired Menelaos, blameless, and blubber-lipped,—Golden Helen, whom woman-mad…",
-     "from": 25,
-     "from_label": "Chapter 23"
+     "from": 20,
+     "from_label": "Chapter 20"
     },
     {
      "name": "Father Zeys",
      "also": [],
      "line": "And the half-immortal hero said: “Our sister, fair Helen, hath sent us to thee, O Odysseys, sacker of cities; and here am I, Polydeykes: but brother Kastor keeps watch below, for Father Zeys wishes to see what we can do unaided.",
-     "from": 25,
-     "from_label": "Chapter 23"
+     "from": 20,
+     "from_label": "Chapter 20"
     },
     {
      "name": "Lord Tennyson",
      "also": [],
      "line": "…pagan) ditty both literally and in its original hendecasyllabic or ithyphallic measure—a somewhat difficult task, and (perhaps) an audacious, in the light of Lord Tennyson’s deplorable attempt “all composed in a metre of Catullus.",
-     "from": 25,
-     "from_label": "Chapter 23"
+     "from": 20,
+     "from_label": "Chapter 20"
     }
+   ],
+   "words": 2638,
+   "passages": [
+    "But, far above my head, there was a little window, very heavily barred; and, through it, there came a dull-red glow from the distant River Pyriphthlegethon.",
+    "And, when the flickering gleam of the fires leaped up, I saw that my pit was a cell in a watch-tower perched high above the walls of the house of blameless Hades.",
+    "To whom I replied: “I am Odysseys, grandson of Hermes, victor over all sorts of people; and I am come here for thee, O high-born long-robed Helen whom I love.”"
+   ],
+   "mentions": [
+    "Hermes",
+    "King Hades",
+    "King Odysseys",
+    "Queen Persephone"
    ]
   },
   {
-   "chapter": 26,
-   "label": "Chapter 24",
+   "chapter": 21,
+   "label": "Chapter 21",
    "people": [
     {
      "name": "Thalos",
      "also": [],
      "line": "…my two slaves new forms with new names, whereby Nesamun came out of his Egyptian body, becoming Neandros, an Argive, and squire to me, and Yokkho came in turn out of his Egyptian body, becoming Thalos, an Argive also, and foot-boy to me.",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "Akhilleys",
      "also": [],
      "line": "…all stark, and put on the god-forged armour of yellow-haired great-hearted Akhilleys, which, formerly, my agile feet had won from Aias son of Telamon, arming myself with the glittering silver.⁠ [35] First, indeed, I put on the…",
-     "from": 18,
-     "from_label": "Chapter 16"
+     "from": 13,
+     "from_label": "Chapter 13"
     },
     {
      "name": "Thrakians",
      "also": [],
      "line": "…Tydeys cried: “I will fight cheerfully for the honour of Queen Persephone, and for my ancient friendship with King Odysseys, with whom, by night, I attacked the hardy Thrakians who wear their red hair bunched on the crown of their heads.”",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "Kyklops Polyphemos",
      "also": [],
      "line": "…is fain to do thee wrong, by reason that thou already hast evaded him twice, and, also, that thou (by thy wiles and a woolly sheep) didst cause to suffer much in mind and to perish most miserably his sweet friend the Kyklops Polyphemos.",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "King Menelaos",
      "also": [],
      "line": "…Aias son of King Telamon, very mad with rage, saying that he would fight on the part of King Menelaos, having also a private grievance to avenge, in that I had won from him (on the plain of windy Ilion) the armour of glorious Akhilleys.",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "King Telamon",
      "also": [],
      "line": "But, from afar, there came a great bellowing from Salaminian Aias son of King Telamon, very mad with rage, saying that he would fight on the part of King Menelaos, having also a private grievance to avenge, in that I had won from him (on…",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "King Priam",
      "also": [],
      "line": "And great-hearted Hektor, son of King Priam, took up the cause of his wasted brother Paris, claiming the right of fighting against me because of the ruin which I worked on his house and city by my wile of the Wooden Horse.",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "King Theseys",
      "also": [],
      "line": "Wherefore, fight each of you in turn; and let King Theseys fight first.",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     },
     {
      "name": "King Tydeys",
      "also": [],
      "line": "…Hades was yet frowning in perplexity, Argive Diomedes the well-thewed son of King Tydeys cried: “I will fight cheerfully for the honour of Queen Persephone, and for my ancient friendship with King Odysseys, with whom, by night, I…",
-     "from": 26,
-     "from_label": "Chapter 24"
+     "from": 21,
+     "from_label": "Chapter 21"
     }
+   ],
+   "words": 4006,
+   "passages": [
+    "Here, also, by the arts of Queen Persephone, I found all my gear, and my silver-shining armour piled upon a bed, and baths of boiling water for washing.",
+    "But, when all was ready, I took my place, having kissed the still brow of Golden Helen.",
+    "But all the shades began to gibber like bats, moaning with fear; and the shade of great-hearted Akhilleys became paler with horror, because of King Hades’ treachery."
+   ],
+   "mentions": [
+    "Ares",
+    "Crab",
+    "Golden Helen",
+    "Hephaistos",
+    "Hermes",
+    "King Hades",
+    "King Odysseys",
+    "Phoibos Apollon",
+    "Queen Persephone",
+    "Sleep",
+    "Spell"
    ]
   },
   {
-   "chapter": 27,
-   "label": "Chapter 25",
+   "chapter": 22,
+   "label": "Chapter 22",
    "people": [
     {
      "name": "Love",
      "also": [],
      "line": "…upon the front of the rail of the silver-shining chariot, there was a silver image of Love, larger than life, blindfolded, naked, most alluringly proportioned, and his well-winged arms were spread abroad in the very act of taking flight.",
-     "from": 19,
-     "from_label": "Chapter 17"
+     "from": 14,
+     "from_label": "Chapter 14"
     }
+   ],
+   "words": 2453,
+   "passages": [
+    "Thus I spoke, as we came forth from the hall into the misty meadows of Asphodel.",
+    "And even I stood amazed: for, notwithstanding my magic, I had not suspected that such marvels could be as those which Love laid bare.",
+    "In this pomp, I came triumphantly a third time out of the netherworld, with the Treasure of Hades and the Crown of All Wisdom."
+   ],
+   "mentions": [
+    "Golden Helen",
+    "Hephaistos",
+    "Hermes",
+    "King Hades",
+    "Phoibos Apollon",
+    "Sleep",
+    "Spell",
+    "Thalos"
    ]
   },
   {
-   "chapter": 28,
-   "label": "Chapter 26",
+   "chapter": 23,
+   "label": "Chapter 23",
    "people": [
     {
      "name": "Pan",
      "also": [],
      "line": "Thus, for some moments, I eyed rustic Pan: for the silvan god indeed was looking upon me.",
-     "from": 22,
-     "from_label": "Chapter 20"
+     "from": 17,
+     "from_label": "Chapter 17"
     },
     {
      "name": "Kastor",
      "also": [],
      "line": "And who were her star-crowned brothers, but the Great Twins, godlike youths, Kastor the tamer of horses and Polydeykes the pugilist, star-crowned sharers of immortality?",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     }
+   ],
+   "words": 2897,
+   "passages": [
+    "But I thought on these things particularly, as (with Golden Helen) I paced a soft meadow bloomed of violets and parsley, breathing the sweet air.",
+    "But I answered Hermes meekly enough, saying that it was not for me, a mortal, to enter heavenly dominions in a manner unworthy of my grandsire.",
+    "And Phoibos Apollon felt it incumbent upon him to take up the cause of Kyknos and to be extremely prepotent about it."
+   ],
+   "mentions": [
+    "Crab",
+    "Golden Helen",
+    "Hephaistos",
+    "Hermes",
+    "King Hades",
+    "Kirke",
+    "Love",
+    "Phoibos Apollon",
+    "Sleep",
+    "Thalos"
    ]
   },
   {
-   "chapter": 29,
-   "label": "Chapter 27",
+   "chapter": 24,
+   "label": "Chapter 24",
    "people": [
     {
      "name": "Queen Penelope",
      "also": [],
      "line": "Not but what Queen Penelope had been a true wife to me while she had life on the earth: but, of those years there were twenty, when wars and the displeasure of certain blameless gods kept me away from her, so that (speaking with perfect…",
-     "from": 29,
-     "from_label": "Chapter 27"
+     "from": 24,
+     "from_label": "Chapter 24"
     }
+   ],
+   "words": 2900,
+   "passages": [
+    "Wherefore, I said unwinged words to Neandros and Thalos, explaining to them what they were to do.",
+    "Also I said that the lady was my wife, sister of certain friends of mine by cognomen Asterostephanoi, who was taking a voyage for the benefit of her health and to visit her aged father in Thessaly.",
+    "And, before her, stood the Roman governour, a ceruminous personality, fatty and pustulous, and of proboscidian flaccidity."
+   ],
+   "mentions": [
+    "Akhilleys",
+    "Crab",
+    "Golden Helen",
+    "King Hades",
+    "Kirke",
+    "Love",
+    "Thalos"
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 29",
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 1402,
+   "passages": [
+    "But, when my galley was in the open water of the Eyboik Gulph, we sat together upon the lofty poop; and the divine one of goddesses told me all her adventures.",
+    "But, for the sake of my timid maid, whom I bade to be comforted, I said that we would not risk any more insults among the Romans.",
+    "But I covered myself with the vast trailing mantle of silver tissue lined with white fur, clasped with the scintillating signs of the Moon and the Crab."
+   ],
+   "mentions": [
+    "Crab",
+    "Love",
+    "Swan",
+    "Thalos"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
    "people": [
     {
      "name": "Zeys",
      "also": [],
      "line": "May Osiris, and Zeys, and Mithra, and all great gods of the past and the present and the future, masters of wisdom, blast me—and may The One Signified scorn me, if these written words do not agree with the facts which befell me, who am…",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     },
     {
      "name": "Queen Hera",
      "also": [],
      "line": "But King Zeys, the father of gods and men, sat on his clouded throne, with Queen Hera of the white arms (the most righteous of goddesses) who had hundred-eyed peacocks about her.",
-     "from": 31,
-     "from_label": "Chapter 29"
+     "from": 26,
+     "from_label": "Chapter 26"
     },
     {
      "name": "Helios Hyperion",
      "also": [],
      "line": "And, when Dawn (the mother of morning) was come again, and, when Helios Hyperion had driven the chariot of the sun to the height of heaven and was on the downward way toward his bed in the ocean, then, the Roman centurion (having found out…",
-     "from": 29,
-     "from_label": "Chapter 27"
+     "from": 24,
+     "from_label": "Chapter 24"
     }
+   ],
+   "words": 2124,
+   "passages": [
+    "The Hora Eirene, warden of the gate, challenged us: whom Golden Helen answered, giving the password, demanding free passage as a daughter of Great Zeys.",
+    "And, in a solemn slow low descant, he sang of how that was the first time, and the last, when ever I lay in the pure arms of Helen, being dead.",
+    "And he sang of the singing of Golden Helen in exile: to whose sweet anthem, all the blissful court, from all parts answering, rang."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Golden Helen",
+    "Hermes",
+    "King Hades",
+    "King Odysseys",
+    "King Poseidon",
+    "Kirke",
+    "Love",
+    "Pan",
+    "Phoibos Apollon",
+    "Swan",
+    "Tanis",
+    "Thalos"
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 30",
+   "chapter": 27,
+   "label": "Chapter 27",
    "people": [
     {
      "name": "Queen Helen",
      "also": [],
      "line": "In this manner was the Crown of All Wisdom confirmed to me, when, having been chaired in the college of immortals, I led Queen Helen, the Treasure of Hades, into sacred matrimony, in the presence of the gods of Olympos.",
-     "from": 32,
-     "from_label": "Chapter 30"
+     "from": 27,
+     "from_label": "Chapter 27"
     },
     {
      "name": "Herakles",
      "also": [],
      "line": "…her by force, following the custom of Olympians: but her brothers, Kastor the tamer of horses and Polydeykes the pugilist, beat on his nose so very bitterly, that beef-eating Herakles wakened from slumber adding his shouts to the tumult.",
-     "from": 28,
-     "from_label": "Chapter 26"
+     "from": 23,
+     "from_label": "Chapter 23"
     },
     {
      "name": "Queen Aphrodite",
      "also": [],
      "line": "…of the white arms, the most righteous of goddesses; and another was blameless Queen Aphrodite of the violet crown: the first, because it is bitter for a woman to be supplanted in her husband: the second, because of jealousy on account of…",
-     "from": 32,
-     "from_label": "Chapter 30"
+     "from": 27,
+     "from_label": "Chapter 27"
     }
+   ],
+   "words": 892,
+   "passages": [
+    "But King Zeys Pampator sat up, and said: “What, O divine ones inhabiting olympian palaces, think ye now of this Odysseys?”",
+    "The divine one of goddesses was brought by her Great Twin Brothers, star-crowned Kastor the tamer of horses and Polydeykes the pugilist."
+   ],
+   "mentions": [
+    "Golden Helen",
+    "Hermes",
+    "Kastor",
+    "King Hades",
+    "King Odysseys",
+    "Love",
+    "Pan",
+    "Phoibos Apollon",
+    "Queen Hera",
+    "Sleep",
+    "Spell",
+    "Zeys"
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 31",
+   "chapter": 28,
+   "label": "Chapter 28",
    "people": [
     {
      "name": "Argive",
      "also": [],
      "line": "Wherefore, having found my way to the river, I addressed myself to an Argive colonist, and he was a master of barges, who (by chance) was seeing his barks laid up for the night.",
-     "from": 11,
-     "from_label": "Chapter 9"
+     "from": 6,
+     "from_label": "Chapter 6"
     }
+   ],
+   "words": 1392,
+   "passages": [
+    "I, in sooth, had kissed her in the house of blameless Hades, before the combat of the heroes: but she had not returned the sweet embrace.",
+    "But we returned to the peak of Olympos, before he had reached the netherworld.",
+    "And it chanced that, at the time when I reached my chair in the college of the immortals and of my blissful nuptials, that there was a matter of feud between us and the theocracy of Juppiter Stator."
+   ],
+   "mentions": [
+    "Ares",
+    "Golden Helen",
+    "Herakles",
+    "Hermes",
+    "King Hades",
+    "Love",
+    "Queen Helen",
+    "Spell",
+    "Zeys"
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 32",
+   "chapter": 29,
+   "label": "Chapter 29",
    "people": [
     {
      "name": "Mr. Haverfield",
      "also": [],
      "line": "Codrington, Roman Roads in Britain , and Mr. Haverfield’s amazingly luminous monographs on Roman Britain .",
-     "from": 34,
-     "from_label": "Chapter 32"
+     "from": 29,
+     "from_label": "Chapter 29"
     },
     {
      "name": "Mr. Chesterton",
      "also": [],
      "line": "At the same time, we must not forget that the Scotch did really worship demons originally, which is why their descendants have jumped at Puritan theology, as Mr. Chesterton expressly demonstrates.",
-     "from": 34,
-     "from_label": "Chapter 32"
+     "from": 29,
+     "from_label": "Chapter 29"
     }
+   ],
+   "words": 3441,
+   "passages": [
+    "But chiefly was the mind in my dear breast exalted with pure joy when I came, radiant in my moonlike sheen, into the presence of Great Mithra.",
+    "And, as for the so-called ponderous hammer of Thor, it was as a feather in the wily knack-knowing hands of the man who had burst the fetters of Hades.",
+    "But the Romans took it for a portent; and were filled with forebodings of evil."
+   ],
+   "mentions": [
+    "Amenemhat",
+    "Argive",
+    "Golden Helen",
+    "Herakles",
+    "Hermes",
+    "Kastor",
+    "King Hades",
+    "Love",
+    "Mother Isis",
+    "Obedience",
+    "Pan",
+    "Queen Helen",
+    "Ra",
+    "Tanis",
+    "Zeys"
    ]
   },
   {
-   "chapter": 35,
-   "label": "Chapter 33",
+   "chapter": 30,
+   "label": "Chapter 30",
    "people": [
     {
      "name": "Perseys",
      "also": [],
      "line": "…was carving a collection of most mind-delighting clubs; and my own sweet cousin, Perseys of the sea, the most renowned of heroes, weary of the arts of love, was all agog to meet monsters more worthy than pterodactyls in deadly strife.",
-     "from": 33,
-     "from_label": "Chapter 31"
+     "from": 28,
+     "from_label": "Chapter 28"
     },
     {
      "name": "Artemis",
      "also": [],
      "line": "…anyone shall take a dear wife or a husband: as when rosy-fingered Eos took Orion (that stalwart hunter), so long the gods who lived easily envied her, until chaste Artemis of the golden throne slew him, attacking him with her mild weapons.",
-     "from": 31,
-     "from_label": "Chapter 29"
+     "from": 26,
+     "from_label": "Chapter 26"
     },
     {
      "name": "Phoinix",
      "also": [],
      "line": "…Agamemnon shepherd of the people and leader of the Argive hosts, and aged Phoinix who (when a boy) obeyed his mother, and proud insane Aias, and Aitolian Diomedes of the loud war-cry with whom I spied on the Dardanians and stole the…",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     },
     {
      "name": "King Quirinus",
      "also": [],
      "line": "But King Quirinus was leading the heroes of the Latins, all blameless of course, with Aulus master of knights on the left and Furius on the right, with Herminius in the rear.",
-     "from": 35,
-     "from_label": "Chapter 33"
+     "from": 30,
+     "from_label": "Chapter 30"
     }
+   ],
+   "words": 1092,
+   "passages": [
+    "For, when the Olympians go forth to war, then the shades of heroes are called from the netherworld, and are endowed with bodies.",
+    "And, anon, came running the Hora Dike, warden of the cloudy gate, bringing news that the Latins were approaching in battle-array.",
+    "But King Quirinus was leading the heroes of the Latins, all blameless of course, with Aulus master of knights on the left and Furius on the right, with Herminius in the rear."
+   ],
+   "mentions": [
+    "Akhilleys",
+    "Ares",
+    "Hephaistos",
+    "Herakles",
+    "Hermes",
+    "Kastor",
+    "King Hades",
+    "Love",
+    "Phoibos Apollon",
+    "Zeys"
    ]
   },
   {
-   "chapter": 36,
-   "label": "Chapter 34",
+   "chapter": 31,
+   "label": "Chapter 31",
    "people": [
     {
      "name": "Diokles",
      "also": [],
      "line": "But only implacable Akhilleys remained alive beside me, having his breath upon the height of Olympos, with glancing-eyed Diokles who became my sweet friend, and also Perseys the immortal hero.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 31,
+     "from_label": "Chapter 31"
     },
     {
      "name": "Lykaon",
      "also": [],
      "line": "…runaway Aineias and accursed crest-tossing Hektor, and old Priam with his sons Lykaon and Kebriones and godlike Polydoros the runner, all blameless, and woman-mad Paris of the splendid body, and also equal-handed Asteropaios: nor was I…",
-     "from": 21,
-     "from_label": "Chapter 19"
+     "from": 16,
+     "from_label": "Chapter 16"
     },
     {
      "name": "Furius",
      "also": [],
      "line": "But I recovered my silver helmet, running sidewise at Furius, who was pressing the red-haired boy Neoptolemos son of implacable Akhilleys; and him, too, we hustled from the summit of the wall.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 31,
+     "from_label": "Chapter 31"
     }
+   ],
+   "words": 1361,
+   "passages": [
+    "But Pallas Athene of the terrible Aigis came whirling along the open way in her war-chariot, shouting aloud and frightfully in the Orthian strain.",
+    "But then, indeed, when one might have begun to think about victory, suddenly I heard the voice of Queen Helen calling me by name.",
+    "Then came Artemis of the silver arrows and the echoing chase, and Phoibos Apollon darting afar."
+   ],
+   "mentions": [
+    "Akhilleys",
+    "Ares",
+    "Artemis",
+    "Herakles",
+    "Hermes",
+    "King Hades",
+    "King Poseidon",
+    "Kirke",
+    "Perseys",
+    "Phoibos Apollon",
+    "Queen Helen",
+    "Queen Hera",
+    "Zeys"
    ]
   },
   {
-   "chapter": 37,
-   "label": "Chapter 35",
+   "chapter": 32,
+   "label": "Chapter 32",
    "people": [
     {
      "name": "Pallas Athene",
      "also": [],
      "line": "But I told fair Helen to go to a convent of the priestesses of Pallas Athene near the market-place, there to wait till I should be dismissed without a stain upon my character.",
-     "from": 29,
-     "from_label": "Chapter 27"
+     "from": 24,
+     "from_label": "Chapter 24"
     }
+   ],
+   "words": 1213,
+   "passages": [
+    "But all the company of heaven marvelled exceedingly, and none knew the counsels of King Zeys.",
+    "But, hearken, O all gods and all ye goddesses; and see the justice of Zeys.",
+    "But great Zeys said: “It pleaseth us; and, so, of our own free will, we command that it shall be done.”"
+   ],
+   "mentions": [
+    "Ares",
+    "Artemis",
+    "Helios Hyperion",
+    "Hephaistos",
+    "Herakles",
+    "Hermes",
+    "Kastor",
+    "King Hades",
+    "King Odysseys",
+    "Love",
+    "Phoibos Apollon",
+    "Thrakians",
+    "Zeys"
    ]
   },
   {
-   "chapter": 39,
-   "label": "Chapter 37",
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [],
+   "words": 2565,
+   "passages": [
+    "But, after a few moons, when I from time to time returned to lofty Olympos, it seemed to me that Queen Helen was less cheerful than heretofore.",
+    "And I have found the kingdom of Moxoene by the Thospitian Sea, where I wish to dwell.",
+    "For my gigantic silver-shining chariot, inlaid with crabs and moons in mother-of-pearl, stood in the gateway of lofty Olympos loaded with my gear."
+   ],
+   "mentions": [
+    "Ares",
+    "Artemis",
+    "Golden Helen",
+    "Hephaistos",
+    "Herakles",
+    "Hermes",
+    "King Odysseys",
+    "Love",
+    "Pallas Athene",
+    "Perseys",
+    "Queen Aphrodite",
+    "Queen Helen",
+    "Queen Hera",
+    "Swan",
+    "Thalos",
+    "Zeys"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
    "people": [
     {
      "name": "Diyllos",
      "also": [],
      "line": "I suppose we may as well translate: ‘ I was Diyllos among men on earth, O most kindly stranger, whom, once, ever-ready Odysseys begat in Armenia.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Haliastos",
      "also": [],
      "line": "…my very dear son Nikolaos born under Hermes and The Virgin, and my twin-son Haliastos and my twin-daughter Halianthe born under Oyranos and The Waterman; and of the Sacred Lavation and The Spell of The Three Who are One , which I…",
-     "from": 39,
-     "from_label": "Chapter 37"
+     "from": 34,
+     "from_label": "Chapter 34"
     }
+   ],
+   "words": 1539,
+   "passages": [
+    "Here, also, it shall be written of the manner of the said obedience and worship: of the language of Moxoene: of my kingly name Balthazar, and the signification of the same.",
+    "On the eleventh roll, it shall be written of the embassador who came from Cæsar Augustus, demanding my submission, requiring me to send my sons, with the sons of neighbouring kings, as hostages, to Rome.",
+    "Here also shall be written of the histories of those mages, and of the magics which they have used as masters."
+   ],
+   "mentions": [
+    "Crab",
+    "Diokles",
+    "Herakles",
+    "Hermes",
+    "Love",
+    "Perseys",
+    "Queen Helen",
+    "Spell",
+    "Swan",
+    "Thalos",
+    "Zeys"
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 38",
+   "chapter": 35,
+   "label": "Chapter 35",
    "people": [
     {
      "name": "Moxoene",
      "also": [],
      "line": "…and sometime inhabitant of olympian palaces—but now known as King Balthazar of Moxoene which will be called (or which was once called) in the time whence I came (or in the time to which I yet shall come) Van in Armenia—I swear, by my…",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Chapter 2"
     }
-   ]
-  },
-  {
-   "chapter": 41,
-   "label": "Chapter 39",
-   "people": [
-    {
-     "name": "Oracle",
-     "also": [],
-     "line": "A Manual of Cartomancy , Fortune-telling and Occult Divination, including the Oracle of Human Destiny, Cagliostro’s Mystic Alphabet of the Magi, etc., etc.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Dr. Paul Dubois",
-     "also": [],
-     "line": "By Dr. Paul Dubois, Professor of Neuropathology in the University of Berne, Author of “The Psychic Treatment of Nervous Disorders,” “The Influence of the Mind on the Body,” etc.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Dr. Paul Emil Levy",
-     "also": [],
-     "line": "By Dr. Paul Emil Levy, with Preface by Prof. Bernheim, Ph.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Prof. Bernheim",
-     "also": [],
-     "line": "By Dr. Paul Emil Levy, with Preface by Prof. Bernheim, Ph.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Mr. Waite",
-     "also": [],
-     "line": "“Mr. Waite has presented his philosophy of life in a series of aphorisms.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Mrs. Charles Bruce",
-     "also": [],
-     "line": "By the Honourable Mrs. Charles Bruce.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Lady Paget",
-     "also": [],
-     "line": "Edited by Walburga, Lady Paget.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "General Conclusions",
-     "also": [],
-     "line": "General Conclusions.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Dr. Franz Hartmann",
-     "also": [],
-     "line": "By Dr. Franz Hartmann.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Rev. Claude Field",
-     "also": [],
-     "line": "Translated by the Rev. Claude Field.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "Rev. Samuel McComb",
-     "also": [],
-     "line": "By Rev. Samuel McComb, D.D.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    },
-    {
-     "name": "M. Martin",
-     "also": [],
-     "line": "By Eva M. Martin.",
-     "from": 41,
-     "from_label": "Chapter 39"
-    }
+   ],
+   "words": 577,
+   "passages": [
+    "Yesterday, at dawn, our strange and very dear son Nikolaos Diadokhos came with the faithful Thalos from our royal college of mages.",
+    "And, when I have done this, I will see the secret holy crypt closed by Empedokles son of Polypemon and by the faithful Neandros."
+   ],
+   "mentions": [
+    "Crab",
+    "King Balthazar",
+    "King Odysseys",
+    "Queen Helen",
+    "Thalos",
+    "Zeys"
    ]
   }
  ]

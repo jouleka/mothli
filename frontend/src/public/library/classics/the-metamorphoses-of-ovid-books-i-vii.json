@@ -1,7 +1,7 @@
 {
  "slug": "the-metamorphoses-of-ovid-books-i-vii",
  "rank": 147,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 21765,
  "title": "The Metamorphoses of Ovid, Books I-VII",
  "author": "Ovid",
@@ -100,6 +100,12 @@
      "from": 2,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 9139,
+   "passages": [
+    "No Sun 5 as yet gave light to the world; nor did the Moon, 6 by increasing, recover her horns anew.",
+    "Afterwards, he said, I will make trial, by a plain proof, whether this is a God, or whether he is a mortal; nor shall the truth remain a matter of doubt.",
+    "After the inundation, Deucalion is said to have repaired to Athens, where he built a temple to Jupiter, and instituted sacrifices in his honor."
    ]
   },
   {
@@ -218,6 +224,21 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 11462,
+   "passages": [
+    "Pan was probably a Divinity of the Egyptians, who worshipped nature under that name, as we are told by Herodotus and Diodorus Siculus.",
+    "The South Wind is especially called rainy, because, blowing from the Mediterranean sea on the coast of France and Italy, it generally brings with it clouds and rain.",
+    "Apollo is so called, from having been born in the Isle of Delos, in the Ægean Sea."
+   ],
+   "mentions": [
+    "Epimetheus",
+    "Gods",
+    "Jupiter",
+    "Minerva",
+    "Prometheus",
+    "Pyrrha",
+    "Titans"
    ]
   },
   {
@@ -273,6 +294,28 @@
      "from": 4,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 9935,
+   "passages": [
+    "Over these is placed the figure of the shining Heaven, and there are six Signs of the Zodiac on the right door, and as many on the left.",
+    "While thus he often went to and fro, he stopped short on seeing a virgin of Nonacris, and the fires engendered within his bones received fresh heat.",
+    "And Diana, but for the fact , that she is a virgin, might have perceived her fault by a thousand indications; the Nymphs are said to have perceived it."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argus",
+    "Atlas",
+    "Clymene",
+    "Deities",
+    "Egyptians",
+    "Epaphus",
+    "Goddess",
+    "Gods",
+    "Jupiter",
+    "Minerva",
+    "Nereus",
+    "Phœbus"
    ]
   },
   {
@@ -314,6 +357,29 @@
      "from": 5,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 6500,
+   "passages": [
+    "Nobody but an old man, well-known in that country, had noticed the theft: all the neighborhood called him Battus.",
+    "Athos (now Monte Santo) was a mountain of Macedonia, so lofty that its shadow was said to extend even to the Isle of Lemnos, which was eighty-seven miles distant.",
+    "This was a river of Spain, which was said to bring down from the mountains great quantities of golden sand."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Atlas",
+    "Calisto",
+    "Cecrops",
+    "Clymene",
+    "Goddess",
+    "Gods",
+    "Jupiter",
+    "Mercury",
+    "Minerva",
+    "Nereus",
+    "Phoroneus",
+    "Phœbus",
+    "Æsculapius"
    ]
   },
   {
@@ -369,6 +435,26 @@
      "from": 6,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 10134,
+   "passages": [
+    "He, by the advice of Tritonia, threw his arms upon the ground, and both asked and gave the assurance of brotherly concord.",
+    "And the rage of the quiver-bearing Diana is said not to have been satiated, until his life was ended by many a wound.",
+    "According to him, the fountain was near a village called Donacon, in the country of the Thespians."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Chiron",
+    "Deities",
+    "Goddess",
+    "Gods",
+    "Jupiter",
+    "Mercury",
+    "Minerva",
+    "Phœbus",
+    "Tiresias"
    ]
   },
   {
@@ -466,6 +552,43 @@
      "from": 7,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 5910,
+   "passages": [
+    "‘Lay aside thy fears,’ said Proreus, ‘and tell us what port thou wouldst wish to reach.",
+    "The wife of Cadmus was Hermione, or Harmonia, who was said to have been the daughter of Mars and Venus.",
+    "Aonia was a mountainous district of Bœotia, so called from Aon, the son of Neptune, who reigned there."
+   ],
+   "mentions": [
+    "Apollodorus",
+    "Argos",
+    "Atlas",
+    "Bacchus",
+    "Cadmus",
+    "Deities",
+    "Echion",
+    "Egyptians",
+    "Goddess",
+    "Gods",
+    "Jupiter",
+    "Osiris",
+    "Pentheus",
+    "Semele",
+    "Æsculapius"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 267,
+   "passages": [
+    "Fable descriptions are taken from the translator’s Synopses."
+   ],
+   "mentions": [
+    "Cadmus",
+    "Ceres",
+    "Minerva"
    ]
   },
   {
@@ -586,6 +709,36 @@
      "from": 9,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 9794,
+   "passages": [
+    "When the savage lioness has quenched her thirst with plenteous water, as she is returning into the woods, she tears the thin covering, found by chance without Thisbe herself, with her blood-stained mouth.",
+    "The son of Hyperion scattered it with his rays, and gave a passage to thee, by which thou mightst be able to put forth thy buried features.",
+    "She now reaches the threshold; the Æolian door-posts are said to have shaken, and paleness tints the maple door; the Sun, too, flies from the place."
+   ],
+   "mentions": [
+    "Agenor",
+    "Apollo",
+    "Apollodorus",
+    "Atlas",
+    "Bacchus",
+    "Cadmus",
+    "Clymene",
+    "Deities",
+    "Diodorus Siculus",
+    "Epaphus",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Hermione",
+    "Herodotus",
+    "Jupiter",
+    "Mercury",
+    "Minerva",
+    "Neptune",
+    "Nymph",
+    "Pentheus",
+    "Plutarch"
    ]
   },
   {
@@ -704,6 +857,55 @@
      "from": 10,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 8311,
+   "passages": [
+    "Three times he saw the cold Bears, thrice did he see the claws of the Crab; ofttimes he was borne to the West, many a time to the East.",
+    "Bacchus was called Lyæus, from the Greek word, λύειν , ‘to loosen,’ or ‘relax,’ because wine dispels care.",
+    "Pliny mentions the obsidian stone, or, as it is now called, the Icelandic agate, as being used for this purpose."
+   ],
+   "mentions": [
+    "Agenor",
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Athamas",
+    "Atlas",
+    "Bacchus",
+    "Belus",
+    "Cadmus",
+    "Ceres",
+    "Clytie",
+    "Deities",
+    "Diodorus Siculus",
+    "Egyptians",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Harmonia",
+    "Hermaphroditus",
+    "Hermione",
+    "Herodotus",
+    "Hyperion",
+    "Inachus",
+    "Ino",
+    "Io",
+    "Jupiter",
+    "Melicerta",
+    "Mercury",
+    "Minerva",
+    "Naiad",
+    "Neptune",
+    "Nymph",
+    "Orchamus",
+    "Pentheus",
+    "Plutarch",
+    "Semele",
+    "Sister Furies",
+    "Sun",
+    "Thisbe",
+    "Titans",
+    "Uranus"
    ]
   },
   {
@@ -808,6 +1010,41 @@
      "from": 11,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 10251,
+   "passages": [
+    "But he, now dying, with his eyes swimming in black night, looked around for Athis, and sank upon him, and carried to the shades the consolation of a united death.",
+    "The daughter of Jupiter looked up, and asked whence tongues that speak so distinctly made that noise, and thought that a human being had spoken.",
+    "Triptolemus established her worship in Eleusis, and there instituted the mysteries which he had brought over from Egypt."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Bochart",
+    "Cepheus",
+    "Ceres",
+    "Deities",
+    "Diodorus Siculus",
+    "Egyptians",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Jupiter",
+    "Medusa",
+    "Mercury",
+    "Minerva",
+    "Molossians",
+    "Nymph",
+    "Pausanias",
+    "Perseus",
+    "Phorcys",
+    "Phœbus",
+    "Plutarch",
+    "Poet",
+    "Semele",
+    "Semiramis",
+    "Sun"
    ]
   },
   {
@@ -877,6 +1114,45 @@
      "from": 6,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 4603,
+   "passages": [
+    "As we are told by Philochorus, he went with a ship, to carry corn into different countries, and introduced there the worship of Ceres, whose priest he was.",
+    "Æschylus wrote a Tragedy called Polydectes, Sophocles one called Danaë, while Euripides composed two, called respectively Danaë and Dictys.",
+    "Corinth is called ‘Bimaris’ by the Latin poets, from its having the Ægean sea on one side of it, and the Ionian sea on the other."
+   ],
+   "mentions": [
+    "Acrisius",
+    "Alpheus",
+    "Apollodorus",
+    "Bacchus",
+    "Bochart",
+    "Cepheus",
+    "Ceres",
+    "Deities",
+    "Deity",
+    "Diana",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Hermione",
+    "Jupiter",
+    "Medusa",
+    "Mercury",
+    "Minerva",
+    "Muses",
+    "Neptune",
+    "Nymph",
+    "Orpheus",
+    "Pausanias",
+    "Perseus",
+    "Phineus",
+    "Pierides",
+    "Pluto",
+    "Poet",
+    "Prœtus",
+    "Seriphus",
+    "Sun"
    ]
   },
   {
@@ -988,6 +1264,48 @@
      "from": 13,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 10532,
+   "passages": [
+    "And then she turns her mind to the fate of the Mæonian Arachne; who, as she had heard, did not yield to her in the praises of the art of working in wool.",
+    "Phœbe said the same; and, by a speedy descent through the air, they arrived, covered with clouds, at the citadel of Cadmus.",
+    "He had commenced to relate the occasion of his coming, and the request of his wife, and to promise a speedy return for Philomela, if sent."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Atlas",
+    "Bacchus",
+    "Cadmus",
+    "Cecrops",
+    "Chiron",
+    "Clytie",
+    "Corinth",
+    "Danaë",
+    "Deities",
+    "Deity",
+    "Diana",
+    "Diodorus Siculus",
+    "Elder",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Herodotus",
+    "Jupiter",
+    "Minerva",
+    "Neptune",
+    "Nymph",
+    "Olympus",
+    "Pallas",
+    "Pausanias",
+    "Phoroneus",
+    "Phœbus",
+    "Poet",
+    "Sister Furies",
+    "Sun",
+    "Thrace",
+    "Tiresias"
    ]
   },
   {
@@ -1071,6 +1389,57 @@
      "from": 14,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 4982,
+   "passages": [
+    "This event is said by some writers to have happened not in Thrace, but at Daulis, a town of Phocis, where Tereus is supposed to have gone to settle.",
+    "On being insulted by Dirce, she was seized with madness, and was cured by Phocus, whom she is said to have afterwards married.",
+    "Tereus invokes the Furies, who are thus called from having their hair wreathed with serpents."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Athens",
+    "Bacchus",
+    "Cecrops",
+    "Centaur",
+    "Ceres",
+    "Chiron",
+    "Corinth",
+    "Deities",
+    "Diana",
+    "Elder",
+    "Erectheus",
+    "Euripides",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Herodotus",
+    "Homer",
+    "Jupiter",
+    "Medusa",
+    "Mercury",
+    "Minerva",
+    "Muses",
+    "Neptune",
+    "Niobe",
+    "Nycteus",
+    "Nymph",
+    "Olympus",
+    "Ovid",
+    "Pausanias",
+    "Perseus",
+    "Philomela",
+    "Phineus",
+    "Phœbe",
+    "Poet",
+    "Progne",
+    "Proserpine",
+    "Sister Furies",
+    "Strabo",
+    "Tereus",
+    "Thrace"
    ]
   },
   {
@@ -1182,6 +1551,58 @@
      "from": 3,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 9790,
+   "passages": [
+    "Jason , after having met with various adventures, arrives with the Argonauts in Colchis, and demands the Golden Fleece.",
+    "But his mother, Hyrie, not knowing that he was saved, dissolved in tears, and formed a lake called after her own name.",
+    "The fruitfulness of the daughter of Alcidamas occasioned it to be said, that she was changed into a dove."
+   ],
+   "mentions": [
+    "Apollo",
+    "Apollodorus",
+    "Argos",
+    "Argus",
+    "Athamas",
+    "Athens",
+    "Bacchus",
+    "Bochart",
+    "Cadmus",
+    "Cecrops",
+    "Centaur",
+    "Cephalus",
+    "Ceres",
+    "Chiron",
+    "Corinth",
+    "Cupid",
+    "Deities",
+    "Deity",
+    "Diodorus Siculus",
+    "Egyptians",
+    "Erectheus",
+    "Euripides",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Helle",
+    "Homer",
+    "Ino",
+    "Juno",
+    "Jupiter",
+    "Learchus",
+    "Melicerta",
+    "Neptune",
+    "Nymph",
+    "Olympus",
+    "Ovid",
+    "Pallas",
+    "Pausanias",
+    "Phineus",
+    "Phœbus",
+    "Pluto",
+    "Sun",
+    "Zethes",
+    "Æolus"
    ]
   },
   {
@@ -1300,6 +1721,88 @@
      "from": 16,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 9340,
+   "passages": [
+    "While I was wondering at their numbers, I said, ‘Do thou, most gracious Father, give me citizens as many in number, and replenish my empty walls.",
+    "The Minyæ were a people of Thessaly, so called from Minyas, the son of Orchomenus.",
+    "There was another Combe, the daughter of Asopus, who discovered the use of brazen arms, and was called Chalcis, from that circumstance."
+   ],
+   "mentions": [
+    "Alcidamas",
+    "Androgeus",
+    "Apollo",
+    "Apollodorus",
+    "Asopus",
+    "Athens",
+    "Bacchus",
+    "Being",
+    "Cadmus",
+    "Cecrops",
+    "Cephalus",
+    "Ceres",
+    "Chiron",
+    "Corinth",
+    "Deities",
+    "Deity",
+    "Diana",
+    "Diodorus Siculus",
+    "Elder",
+    "Erectheus",
+    "Goddess",
+    "Gods",
+    "Greeks",
+    "Hercules",
+    "Herse",
+    "Homer",
+    "Hyginus",
+    "Hyrie",
+    "Jason",
+    "Juno",
+    "Jupiter",
+    "Medea",
+    "Mercury",
+    "Minerva",
+    "Minyas",
+    "Neptune",
+    "Nereus",
+    "Nymph",
+    "Orithyïa",
+    "Ovid",
+    "Pallas",
+    "Pelias",
+    "Pelops",
+    "Phineus",
+    "Phocus",
+    "Phœbus",
+    "Plutarch",
+    "Pluto",
+    "Poet",
+    "Proserpine",
+    "Strabo",
+    "Sun",
+    "Titans",
+    "Æacus",
+    "Ægeus",
+    "Æolus",
+    "Æson"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 632,
+   "passages": [
+    "This edition was freshly typeset, correcting a few errors in the Bell/Bohn edition but also introducing a number of new errors.",
+    "Variant readings are “wrong” in the sense that they are different from what is found in the Bell/Bohn text, but they are acceptable translations of the Latin."
+   ],
+   "mentions": [
+    "Calisto",
+    "Erectheus",
+    "Ovid",
+    "Progne",
+    "Proserpine"
    ]
   }
  ]

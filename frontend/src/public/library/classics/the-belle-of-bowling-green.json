@@ -1,7 +1,7 @@
 {
  "slug": "the-belle-of-bowling-green",
  "rank": 181,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 76576,
  "title": "The Belle of Bowling Green",
  "author": "Amelia E. Barr",
@@ -144,6 +144,12 @@
      "from": 1,
      "from_label": "Chapter One"
     }
+   ],
+   "words": 6723,
+   "passages": [
+    "No painting on all its walls could rival her living beauty; and many a young citizen found the road to the Custom House the road of his desire.",
+    "They stopped so long! and when they came back, they said it was because we are going to fight England again.",
+    "They sang the verse to the gay inspiring music of its old English song, and then gave lustily the cheers it called for."
    ]
   },
   {
@@ -247,6 +253,25 @@
      "from": 2,
      "from_label": "Chapter Two"
     }
+   ],
+   "words": 7795,
+   "passages": [
+    "The judge had returned to his home that momentous Saturday in a passionate temper of hatred to England and her old tyrannies.",
+    "The judge went with him, and Mrs. Bloommaert and her daughter, left alone, began instantly to discuss the subject of Christopher’s departure.",
+    "Yet he did not escape the pathetic look of astonished and wounded love in Sapphira’s eyes as she left the room, with the basket of rosebuds clasped to her breast."
+   ],
+   "mentions": [
+    "Annette",
+    "Aunt Carlita",
+    "Christopher",
+    "Elsie",
+    "Gerardus",
+    "Judge Bloommaert",
+    "Mrs. Bloommaert",
+    "Mrs. Clark",
+    "Peter",
+    "Sally",
+    "Sapphira"
    ]
   },
   {
@@ -297,6 +322,22 @@
      "from": 3,
      "from_label": "Chapter Three"
     }
+   ],
+   "words": 5018,
+   "passages": [
+    "Leonard came and went, as many other young men did, to the house of Bloommaert; and their talk was all of fighting.",
+    "This discussion had given Sappha time for self-control, and Mrs. Bloommaert looked with admiration at her daughter.",
+    "On the fourth of September Sappha and Mrs. Bloommaert were in Greenwich Street shopping, when they suddenly heard a wild shout of joy."
+   ],
+   "mentions": [
+    "Annette",
+    "Aunt Carlita",
+    "Gerardus",
+    "Leonard Murray",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sapphira"
    ]
   },
   {
@@ -368,6 +409,26 @@
      "from": 4,
      "from_label": "Chapter Four"
     }
+   ],
+   "words": 8614,
+   "passages": [
+    "Leonard Murray has come back so handsome, I felt my heart as soon as I saw him.",
+    "Thou art blue as the skies, and red as the dawn, Thou art white as the noonday light; Fidelity gave thee her beautiful blue, And Piety bound thee in white.",
+    "Madame asked him if he was born in New Orleans, and at the question his eyes flashed like living furnaces filled with flame."
+   ],
+   "mentions": [
+    "Annette",
+    "Aunt Carlita",
+    "Chris",
+    "Christopher",
+    "Colonel Rutgers",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -416,6 +477,27 @@
      "from": 5,
      "from_label": "Chapter Five"
     }
+   ],
+   "words": 8427,
+   "passages": [
+    "Achille had helped her to select her ball dress, and it was so lovely that she felt no fear of being on this occasion eclipsed by Sappha’s gayer garments.",
+    "But at least he reached one truth in that unhappy occupation—it was, that the engagement between Sappha and himself ought to be immediately made public.",
+    "And as Mrs. Bloommaert read the letter Sappha brought him some spiced wine, but he would not take it."
+   ],
+   "mentions": [
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Captain Hull",
+    "Gerardus",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -513,6 +595,29 @@
      "from": 6,
      "from_label": "Chapter Six"
     }
+   ],
+   "words": 11463,
+   "passages": [
+    "New Year’s Day fell that year on a Friday, and on the Tuesday following it Sappha went to visit her grandmother and cousin.",
+    "Then she touched her husband’s arm, and said: ‘Come, Elias, the unrighteous judge cannot escape the righteous one.",
+    "She told herself as she walked rapidly through the frosty air that there would likely be some little change in Annette."
+   ],
+   "mentions": [
+    "Aaron Burr",
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Gerardus",
+    "Judge Bloommaert",
+    "Kouba",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mr. Washington Irving",
+    "Mrs. Bloommaert",
+    "Mrs. Clark",
+    "New York",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -633,6 +738,30 @@
      "from": 7,
      "from_label": "Chapter Seven"
     }
+   ],
+   "words": 7981,
+   "passages": [
+    "They then began a conversation upon the defences of New York, and Leonard described the work going forward on Hendrick’s reef, and at Navesink.",
+    "“Honour to the vanquished!” said Achille with emotion; and Leonard, remembering who had taught them that sentiment, repeated it.",
+    "Then Annette went to welcome her guests, and, with longer or shorter delays, the company gathered."
+   ],
+   "mentions": [
+    "Aaron Burr",
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Gerardus",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mr. Burr",
+    "Mr. Hamilton",
+    "Mr. Vanderlyn",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -669,6 +798,28 @@
      "from": 8,
      "from_label": "Chapter Eight"
     }
+   ],
+   "words": 6251,
+   "passages": [
+    "Then came Saturday, and Leonard went early in the afternoon to the Bowling Green.",
+    "Not knowing what to do, or where to go, he did nothing, and went nowhere but to his rooms in the City Hotel.",
+    "For two hours she gave full sway to her insurgent feelings; but at the last every mental struggle ended in her blaming Leonard."
+   ],
+   "mentions": [
+    "Aaron Burr",
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Gerardus",
+    "Jonaca",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mr. Burr",
+    "Mr. Gilson",
+    "Mrs. Bloommaert",
+    "New York",
+    "Sappha"
    ]
   },
   {
@@ -752,6 +903,31 @@
      "from": 9,
      "from_label": "Chapter Nine"
     }
+   ],
+   "words": 11031,
+   "passages": [
+    "Now that all was over, now that Leonard had gone away forever, there came to her the clearest conviction that she had done him a great wrong.",
+    "Still some of the old antagonism remained, and one morning as Leonard was in the Place d’Arms he saw some members of a volunteer regiment deploy there.",
+    "She came in her most expansive and effusive mood; kissed her aunt, and then in a kind of mock contrition asked Sappha if she might be permitted to kiss her also?"
+   ],
+   "mentions": [
+    "Aaron Burr",
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Gerardus",
+    "Jonaca",
+    "Judge Bloommaert",
+    "Kouba",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mr. Burr",
+    "Mr. Gilson",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -779,6 +955,28 @@
      "from": 10,
      "from_label": "Chapter Ten"
     }
+   ],
+   "words": 6210,
+   "passages": [
+    "Mrs. Bloommaert began at once to talk of new carpets and curtains, and of a complete refurnishing of the principal rooms of the house.",
+    "From this interview Sappha went home determined to lift cheerfully the burden in her way; and lo! it became lighter than a grasshopper.",
+    "“If it should not be ready——” “I will attend to that,” said Mrs. Bloommaert, and her manner was not only confident, but final on the subject."
+   ],
+   "mentions": [
+    "Annette",
+    "Aunt Carlita",
+    "General Jackson",
+    "Gerardus",
+    "Jonaca",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mr. Edward Livingston",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sappha",
+    "Sapphira"
    ]
   },
   {
@@ -820,6 +1018,27 @@
      "from": 11,
      "from_label": "Chapter Eleven"
     }
+   ],
+   "words": 5559,
+   "passages": [
+    "From that date the Bowling Green began to assume a business character, and the homes of the Bloommaerts and Murrays no longer sheltered their descendants.",
+    "‘If he lived to reach Paris he would have no difficulty concerning money,’ he said, ‘and if not—the thing he had done was well done and only an act of justice.",
+    "The two men loved each other on sight, and your grandfather went back with him to Texas."
+   ],
+   "mentions": [
+    "Ange",
+    "Annette",
+    "Aunt Carlita",
+    "Christopher",
+    "Gerardus",
+    "Jonaca",
+    "Judge Bloommaert",
+    "Leonard Murray",
+    "Mr. Achille",
+    "Mrs. Bloommaert",
+    "New York",
+    "Peter",
+    "Sapphira"
    ]
   }
  ]

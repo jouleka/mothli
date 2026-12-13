@@ -1,7 +1,7 @@
 {
  "slug": "the-woman-in-white",
  "rank": 85,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 583,
  "title": "The Woman in White",
  "author": "Wilkie Collins",
@@ -56,6 +56,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1376,
+   "passages": [
+    "So I turned my steps northward in the direction of Hampstead.",
+    "On his own account, and, I must be allowed to add, on mine also, the Professor merits the honour of a formal introduction.",
+    "As soon as his chattering teeth would let him speak, he smiled vacantly, and said he thought it must have been the Cramp."
    ]
   },
   {
@@ -106,6 +112,15 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3613,
+   "passages": [
+    "“Who found me dead at the bottom of the sea (through Cramp); and who pulled me up to the top; and what did I say when I got into my own life and my own clothes again?”",
+    "“My dear, good Pesca,” she said, “I never doubted your true affection for Walter—but I am more than ever persuaded of it now!”",
+    "The references were to be sent to Mr. Fairlie’s friend in London, who was empowered to conclude all necessary arrangements."
+   ],
+   "mentions": [
+    "Professor Pesca"
    ]
   },
   {
@@ -119,6 +134,29 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 3424,
+   "passages": [
+    "She turned, and pointed back to a place at the junction of the road to London and the road to Hampstead, where there was a gap in the hedge.",
+    "“Many”—she came to a full stop, and looked me searchingly in the face—“many men of the rank of Baronet?”",
+    "She seemed about to say more; but while she was speaking, we came within view of the turnpike, at the top of the Avenue Road."
+   ],
+   "mentions": [
+    "Mr. Fairlie",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [],
+   "words": 860,
+   "passages": [
+    "It was a relief when the hour came to lock my door, to bid farewell to London pursuits, London pupils, and London friends, and to be in movement again towards new interests and a new life.",
+    "As a misfortune to begin with, our engine broke down between Lancaster and Carlisle."
+   ],
+   "mentions": [
+    "Mr. Fairlie"
    ]
   },
   {
@@ -153,6 +191,34 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 2859,
+   "passages": [
+    "She approached nearer—and I said to myself (with a sense of surprise which words fail me to express), The lady is ugly!",
+    "My name is Marian Halcombe; and I am as inaccurate as women usually are, in calling Mr. Fairlie my uncle, and Miss Fairlie my sister.",
+    "Miss Halcombe’s bright resolute eyes looked eagerly into mine, from the beginning of the narrative to the end."
+   ],
+   "mentions": [
+    "Mr. Fairlie",
+    "Mrs. Fairlie",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [],
+   "words": 2986,
+   "passages": [
+    "There is none of the horrid English barbarity of feeling about the social position of an artist in this house.",
+    "People, I do assure you, who would have opened their eyes in astonishment, if they had seen Charles the Fifth pick up Titian’s brush for him.",
+    "“Quite a model family!” said Mr. Fairlie, leering at the cherubs."
+   ],
+   "mentions": [
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Walter"
    ]
   },
   {
@@ -198,6 +264,38 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 6130,
+   "passages": [
+    "When I entered the room, I found Miss Halcombe and an elderly lady seated at the luncheon-table.",
+    "“Look there, Mr. Hartright,” she said, pointing to the sketch-book on the table, and to the little delicate wandering hand that was still trifling with it.",
+    "“I want you to listen while I read the concluding passages in this letter,” said Miss Halcombe."
+   ],
+   "mentions": [
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mrs. Fairlie",
+    "Mrs. Vesey",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [],
+   "words": 2146,
+   "passages": [
+    "There was some excuse to be found, surely, in the conditions under which my term of hired service was passed at Limmeridge House.",
+    "The days passed, the weeks passed; it was approaching the third month of my stay in Cumberland.",
+    "In my doubt and perplexity, in my vague suspicion of something hidden which I was left to find by my own unaided efforts, I examined Miss Halcombe’s looks and manner for enlightenment."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mrs. Fairlie",
+    "Mrs. Vesey"
    ]
   },
   {
@@ -227,6 +325,21 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3430,
+   "passages": [
+    "She waited on the lawn, and I waited in the breakfast-room, till Mrs. Vesey or Miss Halcombe came in.",
+    "“That gate,” said the under-gardener, turning with great deliberation towards the south, and embracing the whole of that part of England with one comprehensive sweep of his arm.",
+    "“Tell me what apology I can make to Mr. Fairlie for breaking my engagement,” I said."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mrs. Vesey",
+    "Walter"
    ]
   },
   {
@@ -247,6 +360,22 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 2863,
+   "passages": [
+    "It opened, on my answering; and, to my surprise, Miss Halcombe entered the room.",
+    "One of Sir Percival Glyde’s objects in coming here on Monday, is to fix the period of his marriage, which has hitherto been left quite unsettled.",
+    "“I think I may be of help to you in both cases,” said Miss Halcombe, rising."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Baronet",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -274,6 +403,22 @@
      "from": 11,
      "from_label": "Chapter 11"
     }
+   ],
+   "words": 3401,
+   "passages": [
+    "The course of our useless investigations brought us, in time, to the end of the village at which the schools established by Mrs. Fairlie were situated.",
+    "Mr. Dempster had already tried several times to speak while Miss Halcombe was examining his pupil, and he now interposed resolutely enough to make himself heard.",
+    "This information—extracted from a long rambling answer in the broadest Cumberland dialect—told me all that I most wanted to know."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Fairlie",
+    "Walter"
    ]
   },
   {
@@ -287,6 +432,19 @@
      "from": 12,
      "from_label": "Chapter 12"
     }
+   ],
+   "words": 5709,
+   "passages": [
+    "There, speaking affrightedly for itself—there was the same face confronting me over Mrs. Fairlie’s grave which had first looked into mine on the high-road by night.",
+    "The letter, as I knew from positive testimony, pointed at Sir Percival Glyde, though it did not name him.",
+    "“Miss Fairlie will be as good and kind to you as her mother was, if you mean well,” I went on."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Mrs. Fairlie",
+    "Sir Percival"
    ]
   },
   {
@@ -300,6 +458,92 @@
      "from": 13,
      "from_label": "Chapter 13"
     }
+   ],
+   "words": 2884,
+   "passages": [
+    "“Not to be thought of for a moment,” interposed Miss Halcombe, in her most decided manner.",
+    "It would be hard to say which of us, under the circumstances, felt the most grateful sense of obligation to Mr. Fairlie’s accommodating nerves.",
+    "She only shook her head, and said that, for Anne’s sake, she must beg and pray that no one would question her."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Todd",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [],
+   "words": 4609,
+   "passages": [
+    "There were some hours of daylight still left—there was no reason why my journey back to London should not begin on that afternoon.",
+    "The servant who had been despatched to trace Anne Catherick and Mrs. Clements returned with his report, and was shown into the dining-room immediately.",
+    "“Come, Mrs. Vesey,” said Miss Halcombe, “Mr. Gilmore and I are tired of ecarte—come and be Mr. Hartright’s partner at whist.”"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Vesey",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [],
+   "words": 3709,
+   "passages": [
+    "She met me at the house door, and introduced me to Mr. Hartright, who had been staying at Limmeridge for some time past.",
+    "As soon as Miss Fairlie had left the room he spared us all embarrassment on the subject of the anonymous letter, by adverting to it of his own accord.",
+    "With those words Miss Halcombe rose from her place and went to the writing-table."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Catherick",
+    "Mrs. Fairlie",
+    "Philip",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 3985,
+   "passages": [
+    "On the next day, the Tuesday, Sir Percival went in the morning (taking one of the servants with him as a guide) to Todd’s Corner.",
+    "My doubts—or to speak more correctly, my convictions—were confirmed by Miss Halcombe’s language and manner when I saw her again later in the day.",
+    "“Your having Marian Halcombe to live with you can easily be settled by private arrangement,” I said."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Marian Halcombe",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Catherick",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -376,6 +620,63 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 4082,
+   "passages": [
+    "Mr. Fairlie, the elder, died and left three sons, Philip, Frederick, and Arthur.",
+    "At the time when Miss Halcombe’s letter reached me I was even more busily occupied than usual.",
+    "“By the way,” he said, “your clients in Cumberland have not heard anything more of the woman who wrote the anonymous letter, have they?”"
+   ],
+   "mentions": [
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Philip",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 1866,
+   "passages": [
+    "There he stood, in front of his master’s chair, trembling under the weight of the etchings, and there Mr. Fairlie sat, serenely twirling the magnifying glass between his white fingers and thumbs.",
+    "“This is heartless of you, Gilmore—very heartless,” he said.",
+    "“If he said anything half so horrid, I do assure you I should tinkle my bell for Louis, and have him sent out of the house immediately.”"
+   ],
+   "mentions": [
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Vesey",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 6941,
+   "passages": [
+    "This doubt grew on me so, after he had gone, that I declined riding out with Sir Percival, and went up to Laura’s room instead.",
+    "“Pardon me, Miss Halcombe,” he said, still keeping his hand over his face, “pardon me if I remind you that I have claimed no such right.”",
+    "The one hope left is that his motives really spring, as he says they do, from the irresistible strength of his attachment to Laura."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Vesey",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -389,6 +690,27 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 6349,
+   "passages": [
+    "“I thought, Laura, that you and I were never to refer to him again,” I said gently.",
+    "The dresses are almost all finished, and the new travelling trunks have been sent here from London.",
+    "“He has neither heard of her, nor seen her, since he left Cumberland,” I answered."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Todd",
+    "Mrs. Vesey",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -402,6 +724,28 @@
      "from": 21,
      "from_label": "Chapter 21"
     }
+   ],
+   "words": 5672,
+   "passages": [
+    "Our good old friend Mr. Gilmore has met with a sad check in his active professional career.",
+    "“Sir Percival” has settled that we leave on such a day—“Sir Percival” has decided that we travel by such a road.",
+    "As the door closed on her she said to herself softly, “It’s Baxter’s doings and Baxter’s dooty—that’s what it is.”"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Frederick",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Marian Halcombe",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Catherick",
+    "Mrs. Vesey",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -443,6 +787,25 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 6194,
+   "passages": [
+    "Your book-case, Marian—your dear-little-shabby-old-satin-wood book-case—how glad I am you brought it with you from Limmeridge!",
+    "Some of these he has left on the Continent, but he has brought with him to this house a cockatoo, two canary-birds, and a whole family of white mice.",
+    "He and the Count first met many years ago, at Rome, under the dangerous circumstances to which I have alluded elsewhere."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Eleanor",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mr. Merriman",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -484,6 +847,24 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 6364,
+   "passages": [
+    "“Make your mind easy, Sir Percival,” I heard the lawyer say; “it all rests with Lady Glyde.”",
+    "Laura looked at the Count with her dislike for him appearing a little too plainly in her face.",
+    "That nice young person who began life with a forgery, and ended it by a suicide—your dear, romantic, interesting Chatterton."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Merriman",
+    "Mrs. Catherick",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -497,6 +878,25 @@
      "from": 24,
      "from_label": "Chapter 24"
     }
+   ],
+   "words": 5686,
+   "passages": [
+    "Madame Fosco looked for her orders again, got them again, said she would prefer leaving us to our business, and resolutely walked out.",
+    "When I left my chair to join Laura, I heard him whisper under his breath to Sir Percival, “You idiot!”",
+    "The house door was open, and as I crossed past it, I saw Count Fosco and his wife standing talking together on the steps outside, with their faces turned towards me."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -517,6 +917,49 @@
      "from": 25,
      "from_label": "Chapter 25"
     }
+   ],
+   "words": 4121,
+   "passages": [
+    "“I promised, Marian, to tell you the truth about my married life, instead of leaving you any longer to guess it for yourself,” she began.",
+    "My only secret when I opened my heart to him at Limmeridge was a harmless secret, Marian—you said so yourself.",
+    "We went on quickly—so quickly, that Laura was breathless by the time we were nearly through the plantation, and within sight of the lighted windows."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Percival",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 8823,
+   "passages": [
+    "The three hours that have passed since I made my last entry have turned the whole march of events at Blackwater Park in a new direction.",
+    "‘I only thought you might not know I was married,’ I said, remembering the wild letter she wrote to me at Limmeridge, and trying to quiet her.",
+    "“She told you nothing about the place in which she took refuge after leaving Todd’s Corner?”"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Eleanor",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Fairlie",
+    "Miss Halcombe",
+    "Mr. Gilmore",
+    "Mrs. Catherick",
+    "Mrs. Vesey",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -530,6 +973,88 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 5812,
+   "passages": [
+    "The first person whom I met in crossing the servants’ hall was Mrs. Michelson, the housekeeper.",
+    "The Count stood by, and looked at his wife with the most enthusiastic admiration.",
+    "You saw Anne Catherick in secret yesterday, and you have got her letter in your hand at this moment."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Eleanor",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mrs. Michelson",
+    "Percival",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [],
+   "words": 5223,
+   "passages": [
+    "“I think it of no importance whatever,” said Madame Fosco sharply and suddenly.",
+    "The singing of the canaries in the library, and the smell of tobacco-smoke that came through the door, which was not closed, told me at once where the Count was.",
+    "The Count obstinately accompanied us to the tea-table—waited a minute or two in the room—went out into the hall—and returned with the post-bag in his hands."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Fanny",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Percival",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 6953,
+   "passages": [
+    "While I was looking I saw the shadow of Madame Fosco pass across the white field of the blind—then pass slowly back again.",
+    "Did he infer that I must have given my letters to Fanny when I told him I had none for the post-bag?",
+    "“Well, this is how it stands:—I told you to-day that I had done my best to find Anne Catherick, and failed.”"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Fanny",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Percival",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [],
+   "words": 1296,
+   "passages": [
+    "From the same window at which I looked out into the darkness of last night, I look out now at the bright stillness of the morning.",
+    "The last marks on the paper bear some resemblance to the first two letters (L and A) of the name of Lady Glyde.",
+    "At the same time, I entreat her to believe that the information which I have derived from her Diary will in no respect help me to contribute to that failure."
+   ],
+   "mentions": [
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Miss Halcombe",
+    "Percival"
    ]
   },
   {
@@ -543,6 +1068,25 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 7440,
+   "passages": [
+    "The last annoyance that has assailed me is the annoyance of being called upon to write this Narrative.",
+    "But it was certainly a remarkable circumstance that no second letter reached me from Marian, and that no warning signs appeared of her arrival.",
+    "It was so very uncharacteristic of such a robust person as dear Marian to be ill, that I could only suppose she had met with an accident."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Fanny",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Percival",
+    "Philip",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -570,6 +1114,23 @@
      "from": 32,
      "from_label": "Chapter 32"
     }
+   ],
+   "words": 7407,
+   "passages": [
+    "The Count Fosco, and his lady, who came upstairs immediately afterwards, were both most serviceable and kind.",
+    "Her ladyship the Countess returned by the last train that night, and brought with her the nurse from London.",
+    "Half an hour after the messenger had gone the Count returned to Blackwater Park."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Countess Fosco",
+    "Fanny",
+    "Lady Glyde",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mrs. Michelson",
+    "Percival",
+    "Sir Percival"
    ]
   },
   {
@@ -583,6 +1144,27 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 9051,
+   "passages": [
+    "Before I left I took care to satisfy myself that Miss Halcombe was going on favourably.",
+    "“The Count knew Mr. Dawson would never consent to Marian’s taking a journey—he purposely insulted the doctor to get him out of the house.”",
+    "At the end of that time Mrs. Rubelle looked up sideways from her flowers, and said, “Here is Sir Percival, ma’am, returned from his ride.”"
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Countess Fosco",
+    "Frederick",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Miss Halcombe",
+    "Mr. Dawson",
+    "Mr. Fairlie",
+    "Mrs. Michelson",
+    "Mrs. Rubelle",
+    "Mrs. Vesey",
+    "Percival",
+    "Sir Percival"
    ]
   },
   {
@@ -610,6 +1192,15 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 2453,
+   "passages": [
+    "All I know is Lady Glyde came, and when she did come, a fine fright she gave us all surely.",
+    "And Mr. Goodricke looked at Mr. Garth, and shook his head; and Mr. Garth looked at Mr. Goodricke, and shook his head.",
+    "“Your master is a foreigner,” says Mr. Goodricke, when my mistress had left us."
+   ],
+   "mentions": [
+    "Lady Glyde"
    ]
   },
   {
@@ -623,6 +1214,110 @@
      "from": 35,
      "from_label": "Chapter 35"
     }
+   ],
+   "words": 88,
+   "passages": [
+    "…To the Registrar of the Sub-District in which the undermentioned death took place.—I hereby certify that I attended Lady Glyde , aged…"
+   ],
+   "mentions": [
+    "Lady Glyde"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 135,
+   "passages": [
+    "It was laid in the coffin in my presence, and I afterwards saw the coffin screwed down previous to its removal."
+   ],
+   "mentions": [
+    "Mr. Goodricke"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [],
+   "words": 50,
+   "passages": [
+    "…Sacred to the Memory of Laura, Lady Glyde, wife of Sir Percival Glyde, Bart., of Blackwater Park, Hampshire, and daughter of the…"
+   ],
+   "mentions": [
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Percival",
+    "Philip",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [],
+   "words": 1950,
+   "passages": [
+    "Laura Fairlie was in all my thoughts when the ship bore me away, and I looked my last at England.",
+    "It was the morning of the third day since my return—the morning of the sixteenth of October.",
+    "In the still evening light I saw the face of Marian Halcombe."
+   ],
+   "mentions": [
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Marian Halcombe",
+    "Miss Halcombe",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [],
+   "words": 1008,
+   "passages": [
+    "My heart turns faint, my mind sinks in darkness and confusion when I think of it.",
+    "Marian Halcombe is nothing now but my eldest sister, who provides for our household wants by the toil of her own hands.",
+    "Did no suspicion, excited by my own knowledge of Anne Catherick’s resemblance to her, cross my mind, when her face was first revealed to me?"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Marian Halcombe",
+    "Percival",
+    "Philip",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 6367,
+   "passages": [
+    "The story of Marian begins where the narrative of the housekeeper at Blackwater Park left off.",
+    "“I will bring the letter with me, ready written and signed,” answered Miss Halcombe.",
+    "Before she had been long left alone the Count returned, to explain that Miss Halcombe was then taking rest, and could not be disturbed for a little while."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Fanny",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Dawson",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mr. Goodricke",
+    "Mr. Kyrle",
+    "Mrs. Michelson",
+    "Mrs. Rubelle",
+    "Mrs. Vesey",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -636,6 +1331,53 @@
      "from": 41,
      "from_label": "Chapter 41"
     }
+   ],
+   "words": 3388,
+   "passages": [
+    "While all details were still a mystery to me, the vile manner in which the personal resemblance between the woman in white and Lady Glyde had been turned to account was clear beyond a doubt.",
+    "Mrs. Vesey’s answer to my inquiries only confirmed the apprehensions which I had previously felt.",
+    "She had recently left her place in consequence of a disagreement with her mistress, and she was lodging with some people in the neighbourhood whom Mrs. Gould knew."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Marian Halcombe",
+    "Miss Halcombe",
+    "Mr. Goodricke",
+    "Mr. Kyrle",
+    "Mrs. Michelson",
+    "Mrs. Vesey",
+    "Percival",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 4655,
+   "passages": [
+    "While my card was being taken in to Mr. Kyrle, a consideration occurred to me which I deeply regretted not having thought of before.",
+    "In all probability, the only persons in existence who knew the date were Sir Percival and the Count.",
+    "“Walter!” she said, “if ever those two men are at your mercy, and if you are obliged to spare one of them, don’t let it be the Count.”"
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Miss Halcombe",
+    "Mr. Dawson",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mr. Kyrle",
+    "Mrs. Michelson",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -651,6 +1393,32 @@
      "from": 43,
      "from_label": "Chapter 43"
     }
+   ],
+   "words": 2778,
+   "passages": [
+    "When I reached Knowlesbury the inn was shut up, and bills were posted on the walls.",
+    "After thinking the subject over carefully, I felt certain that I could only begin the new inquiries by placing myself in communication with the faithful friend and protectress of Anne Catherick.",
+    "After a short residence in London he and his wife departed for the Continent, and never returned to England again."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Frederick",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Margaret Porcher",
+    "Miss Halcombe",
+    "Mr. Dawson",
+    "Mr. Fairlie",
+    "Mr. Frederick Fairlie",
+    "Mr. Kyrle",
+    "Mr. Philip Fairlie",
+    "Mrs. Catherick",
+    "Mrs. Michelson",
+    "Mrs. Todd",
+    "Percival",
+    "Philip",
+    "Sir Percival"
    ]
   },
   {
@@ -664,6 +1432,22 @@
      "from": 44,
      "from_label": "Chapter 44"
     }
+   ],
+   "words": 2707,
+   "passages": [
+    "The address communicated by Mrs. Todd took me to a lodging-house situated in a respectable street near the Gray’s Inn Road.",
+    "The old pain over the heart and the other symptoms of the illness at Grimsby returned, and Anne was confined to her bed in the cottage.",
+    "Mrs. Clements secured respectable lodgings in a quiet neighbourhood, and then wrote, as she had engaged to do, to inform Lady Glyde of the address."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Lady Glyde",
+    "Madame Fosco",
+    "Mrs. Catherick",
+    "Mrs. Todd",
+    "Percival",
+    "Sir Percival"
    ]
   },
   {
@@ -691,6 +1475,21 @@
      "from": 45,
      "from_label": "Chapter 45"
     }
+   ],
+   "words": 5350,
+   "passages": [
+    "He was from Grimsby, as I told you, and he served his apprenticeship there.",
+    "“Well, sir, Catherick took my husband’s advice and waited,” Mrs. Clements continued.",
+    "Just at that time I lost my husband, and I felt it was as well, in that miserable affliction, that Anne should not be in the house."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Grimsby",
+    "Laura Fairlie",
+    "Mrs. Catherick",
+    "Percival",
+    "Sir Percival"
    ]
   },
   {
@@ -711,6 +1510,23 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 5334,
+   "passages": [
+    "When I reached home again after my interview with Mrs. Clements, I was struck by the appearance of a change in Laura.",
+    "“I came,” I said, “because I thought Anne Catherick’s mother might have some natural interest in knowing whether she was alive or dead.”",
+    "Ten years ago he told Pigrum the chemist I ought to be whipped out of the town at the cart’s tail."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Mr. Fairlie",
+    "Mrs. Catherick",
+    "Mrs. Michelson",
+    "Mrs. Rubelle",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -731,6 +1547,20 @@
      "from": 47,
      "from_label": "Chapter 47"
     }
+   ],
+   "words": 4932,
+   "passages": [
+    "This done, I wrote to Marian, to tell her that I was safe and well, and that I had fair prospects of success.",
+    "I’ll tell you what, sir, as I said before, this is not London.",
+    "As I was ignorant of the month in which Sir Percival was born, I began my backward search with the early part of the year."
+   ],
+   "mentions": [
+    "Laura Fairlie",
+    "Mr. Kyrle",
+    "Mrs. Catherick",
+    "Percival",
+    "Sir Felix Glyde",
+    "Sir Percival"
    ]
   },
   {
@@ -744,6 +1574,81 @@
      "from": 48,
      "from_label": "Chapter 48"
     }
+   ],
+   "words": 7040,
+   "passages": [
+    "Before I could look round, one of them (the man by whom I had been followed in London) passed rapidly on my left side and hustled me with his shoulder.",
+    "“I beg your pardon, Sir Percival——” he began.",
+    "“They’ll see the fire from the town,” said a voice from among the men behind me."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Laura Fairlie",
+    "Miss Halcombe",
+    "Mr. Dawson",
+    "Mr. Wansborough",
+    "Percival",
+    "Sir Felix Glyde",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [],
+   "words": 3025,
+   "passages": [
+    "My first proceeding in the morning was to go to the post-office, and inquire for the letter which I expected from Marian.",
+    "But I was bound to appear, if called on, at the adjourned inquest, and doubly bound to answer my bail before the magistrate at Knowlesbury.",
+    "No. That news of Sir Percival’s death, which was the last news she ever expected to hear, must have reached her hours since."
+   ],
+   "mentions": [
+    "Laura Fairlie",
+    "Mr. Kyrle",
+    "Mrs. Catherick",
+    "Percival",
+    "Sir Percival"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 5332,
+   "passages": [
+    "The other matter was a difficulty, and that difficulty brought him to Old Welmingham.",
+    "You said the other day that Mrs. Clements had told you everything she knew.",
+    "We merely turned her empty boast about knowing the Secret into a fixed delusion."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Miss Halcombe",
+    "Mrs. Fairlie",
+    "Sir Felix Glyde",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [],
+   "words": 1380,
+   "passages": [
+    "The letter from Marian was there, but I thought when it was handed to me that it felt unusually light.",
+    "The London solicitor of the deceased (Mr. Merriman) was among the persons present.",
+    "The heir to the estate (Sir Percival having left no issue) was a son of Sir Felix Glyde’s first cousin, an officer in command of an East Indiaman."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Laura Fairlie",
+    "Mr. Dawson",
+    "Mr. Merriman",
+    "Mrs. Catherick",
+    "Mrs. Fairlie",
+    "Percival",
+    "Sir Felix Glyde",
+    "Sir Percival"
    ]
   },
   {
@@ -757,6 +1662,101 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 4922,
+   "passages": [
+    "It was between nine and ten o’clock before I reached Fulham, and found my way to Gower’s Walk.",
+    "But the anxious look still remained on her face while I was speaking, and the first question she asked, when I had done, related to Count Fosco.",
+    "On the next day Laura knew that his death had released her, and that the error and the calamity of her life lay buried in his tomb."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Frederick",
+    "Laura Fairlie",
+    "Major Donthorne",
+    "Mr. Kyrle",
+    "Mr. Philip Fairlie",
+    "Mrs. Catherick",
+    "Mrs. Fairlie",
+    "Percival",
+    "Philip",
+    "Scripture",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 2650,
+   "passages": [
+    "In all else she was now so far on the way to recovery that, on her best and brightest days, she sometimes looked and spoke like the Laura of old times.",
+    "“You are thinking of that subject which was mentioned between us on the evening of your return from Hampshire,” she said.",
+    "We know only too well what the consequence would be, for we know that she has never recovered her memory of what happened to her in London."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Cumberland",
+    "Laura Fairlie",
+    "Mr. Fairlie",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [],
+   "words": 2494,
+   "passages": [
+    "The next day was the day we came back to London—the day when my resolution returned to me with tenfold strength.",
+    "The first man whom I thought of under these circumstances was also the only Italian with whom I was intimately acquainted—my quaint little friend, Professor Pesca.",
+    "He crossed the road and walked towards the western boundary of the Regent’s Park."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Frederick",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Mr. Frederick Fairlie",
+    "Mrs. Rubelle",
+    "Professor Pesca"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [],
+   "words": 4109,
+   "passages": [
+    "The last notes of the introduction to the opera were being played, and the seats in the pit were all filled, when Pesca and I reached the theatre.",
+    "When we reached the lobby the Count had disappeared, and the foreigner with the scar was gone too.",
+    "But the laws of the Brotherhood are the laws of no other political society on the face of the earth."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Englishmen",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [],
+   "words": 2619,
+   "passages": [
+    "Not the shadow of a doubt crossed my mind of the purpose for which the Count had left the theatre.",
+    "This done, I went downstairs to the sitting-room, in which I expected to find Laura and Marian awaiting my return from the Opera.",
+    "Just as a church clock in the distance struck the quarter past, we turned into the Forest Road."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Laura Fairlie",
+    "Professor Pesca",
+    "Walter"
    ]
   },
   {
@@ -777,6 +1777,24 @@
      "from": 57,
      "from_label": "Chapter 57"
     }
+   ],
+   "words": 5303,
+   "passages": [
+    "The unconcealed curiosity, with which he looked hard in my face while he spoke, convinced me that I had passed unnoticed by him at the Opera.",
+    "The ten thousand pounds was a legacy left to my excellent wife by the late Mr. Fairlie.",
+    "He next wrote me the address of the person from whom he had hired the fly, and handed me Sir Percival’s letter."
+   ],
+   "mentions": [
+    "Eleanor",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Miss Halcombe",
+    "Mr. Fairlie",
+    "Papa",
+    "Percival",
+    "Sir Percival",
+    "Walter"
    ]
   },
   {
@@ -804,6 +1822,95 @@
      "from": 58,
      "from_label": "Chapter 58"
     }
+   ],
+   "words": 5594,
+   "passages": [
+    "He had told me himself that he was a lost man, unless his wife was silenced, and unless Anne Catherick was found.",
+    "On the appointed day Mrs. Clements and Anne Catherick met me at the station.",
+    "The nearest doctor was sent for, and was told that “Lady Glyde” required his immediate services."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Cumberland",
+    "Frederick",
+    "Lady Glyde",
+    "Madame Fosco",
+    "Marian Halcombe",
+    "Miss Halcombe",
+    "Monsieur Rubelle",
+    "Mr. Fairlie",
+    "Mr. Frederick Fairlie",
+    "Mrs. Michelson",
+    "Mrs. Rubelle",
+    "Percival",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [],
+   "words": 2959,
+   "passages": [
+    "It is only necessary to mention that he at once decided on accompanying us to Cumberland.",
+    "On reaching the Limmeridge station we went first to the farmhouse at Todd’s Corner.",
+    "There I gave her into Marian’s care—Marian, who had never failed us yet, whose courageous self-control did not fail us now."
+   ],
+   "mentions": [
+    "Anne Catherick",
+    "Count Fosco",
+    "Cumberland",
+    "Lady Glyde",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Monsieur Rubelle",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mr. Kyrle",
+    "Mr. Philip Fairlie",
+    "Mrs. Catherick",
+    "Mrs. Todd",
+    "Percival",
+    "Philip",
+    "Sir Percival",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [],
+   "words": 1753,
+   "passages": [
+    "On the morning of the fifth day I went upstairs to see if the Professor was ready to go out.",
+    "The door opened wide, and the light-haired man with the scar on his cheek—the man I had seen following Count Fosco’s cab a week before—came out.",
+    "His body was taken out of the Seine in the disguise which I have described, nothing being found on him which revealed his name, his rank, or his place of abode."
+   ],
+   "mentions": [
+    "Count Fosco",
+    "Laura Fairlie",
+    "Madame Fosco",
+    "Walter"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [],
+   "words": 776,
+   "passages": [
+    "The summer and autumn passed after my return from Paris, and brought no changes with them which need be noticed here.",
+    "“There is not the least necessity for doing anything of the kind,” said Marian."
+   ],
+   "mentions": [
+    "Cumberland",
+    "Laura Fairlie",
+    "Mr. Fairlie",
+    "Mr. Gilmore",
+    "Mr. Kyrle",
+    "Mrs. Vesey",
+    "Walter"
    ]
   }
  ]

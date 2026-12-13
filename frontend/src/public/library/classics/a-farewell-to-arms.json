@@ -1,7 +1,7 @@
 {
  "slug": "a-farewell-to-arms",
  "rank": 89,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 75201,
  "title": "A Farewell to Arms",
  "author": "Ernest Hemingway",
@@ -47,6 +47,27 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [],
+   "words": 598,
+   "passages": [
+    "In the late summer of that year we lived in a house in a village that looked across the river and the plain to the mountains.",
+    "He lived in Udine and came out in this way nearly every day to see how things were going, and things went very badly."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1452,
+   "passages": [
+    "The captain spoke pidgin Italian for my doubtful benefit, in order that I might understand perfectly, that nothing should be lost.",
+    "“The Pope wants the Austrians to win the war,” the major said.",
+    "You should go to Rome, Naples, Sicily——” “He should visit Amalfi,” said the lieutenant “I will write you cards to my family in Amalfi."
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter III",
    "people": [
@@ -64,6 +85,12 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1433,
+   "passages": [
+    "In the town there were more guns, there were some new hospitals, you met British men and sometimes women, on the street, and a few more houses had been hit by shell fire.",
+    "While I rubbed myself with a towel I looked around the room and out the window and at Rinaldi lying with his eyes closed on the bed.",
+    "That night at the mess I sat next to the priest and he was disappointed and suddenly hurt that I had not gone to the Abruzzi."
    ]
   },
   {
@@ -84,6 +111,16 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1662,
+   "passages": [
+    "The battery in the next garden woke me in the morning and I saw the sun coming through the window and got out of the bed.",
+    "We drank the second grappa, Rinaldi put away the bottle and we went down the stairs.",
+    "“She’s Scotch, so she loves Scotland better than England,” I said in Italian."
+   ],
+   "mentions": [
+    "Miss Barkley",
+    "Rinaldi"
    ]
   },
   {
@@ -97,6 +134,33 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 1699,
+   "passages": [
+    "The next afternoon I went to call on Miss Barkley again.",
+    "The dressing station was on the Austrian side of the river under the edge of the hill and stretcher-bearers would bring the wounded back across the pontoon bridge.",
+    "At dinner I ate very quickly and left for the villa where the British had their hospital."
+   ],
+   "mentions": [
+    "Miss Barkley",
+    "Miss Ferguson",
+    "Rinaldi"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [],
+   "words": 1339,
+   "passages": [
+    "When I got home it was too late and I did not see Miss Barkley until the next evening.",
+    "We were supposed to wear steel helmets even in Gorizia but they were uncomfortable and too bloody theatrical in a town where the civilian inhabitants had not been evacuated.",
+    "This was a game, like bridge, in which you said things instead of playing cards."
+   ],
+   "mentions": [
+    "Miss Barkley",
+    "Mr. Henry",
+    "Rinaldi"
    ]
   },
   {
@@ -131,6 +195,30 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 2748,
+   "passages": [
+    "“Another American,” said the driver in Italian looking at the hernia man.",
+    "It was a long time since I had written to the States and I knew I should write but I had let it go so long that it was almost impossible to write now.",
+    "They poured me more wine and I told the story about the English private soldier who was placed under the shower bath."
+   ],
+   "mentions": [
+    "Miss Ferguson",
+    "Rinaldi"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 1079,
+   "passages": [
+    "The next afternoon we heard there was to be an attack up the river that night and that we were to take four cars there.",
+    "His right hand left the wheel and opened a button on his tunic and pulled it out from under his shirt.",
+    "Beyond the mule train the road was empty and we climbed through the hills and then went down over the shoulder of a long hill into a river-valley."
+   ],
+   "mentions": [
+    "Miss Barkley"
    ]
   },
   {
@@ -172,6 +260,44 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 4893,
+   "passages": [
+    "The sun was going down and looking up along the bank as we drove I saw the Austrian observation balloons above the hills on the other side dark against the sunset.",
+    "As soon as I got to the dressing station Manera brought a medical sergeant out and he put bandages on both my legs.",
+    "One of their drivers came over to me, brought by Gordini who looked very white and sick."
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [],
+   "words": 1539,
+   "passages": [
+    "My orderly had finished pouring water and the bed felt cool and lovely and I was telling him where to scratch on the soles of my feet against the itching when one of the doctors brought in Rinaldi.",
+    "“Here is the corkscrew, Signor Tenente,” the orderly said.",
+    "With your priest and your English girl, and really you are just like me underneath."
+   ],
+   "mentions": [
+    "Gordini",
+    "Miss Barkley",
+    "Rinaldi",
+    "Signor Tenente"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 1531,
+   "passages": [
+    "He sat down in the chair that had been brought for Rinaldi and looked out of the window embarrassedly.",
+    "Even if they had education or money men like Passini would not wish to be officers.",
+    "At Capracotta, he had told me, there were trout in the stream below the town."
+   ],
+   "mentions": [
+    "Passini",
+    "Rinaldi"
    ]
   },
   {
@@ -199,6 +325,16 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 1514,
+   "passages": [
+    "The night before I left the field hospital Rinaldi came in to see me with the major from our mess.",
+    "They asked me if I thought President Wilson would declare war on Austria and I said it was only a matter of days.",
+    "The next day in the morning we left for Milan and arrived forty-eight hours later."
+   ],
+   "mentions": [
+    "Rinaldi",
+    "States"
    ]
   },
   {
@@ -226,6 +362,32 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 2195,
+   "passages": [
+    "An ambulance took me to the American hospital.",
+    "“The Italians put it under the arm,” I said.",
+    "She asked many questions and seemed to think it was somewhat disgraceful that I was with the Italians."
+   ],
+   "mentions": [
+    "Miss Barkley",
+    "Signor Tenente"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 1148,
+   "passages": [
+    "It was Miss Gage and she looked a little older in the bright sunlight and not so pretty.",
+    "Miss Gage was finished with me and went out and the barber lathered my face and shaved.",
+    "He doesn’t understand very well and he thought I said you were an Austrian officer."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Barkley",
+    "Miss Gage"
    ]
   },
   {
@@ -246,6 +408,49 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 1753,
+   "passages": [
+    "Miss Gage was with me and the doctor put his arm around her and said she was more beautiful than Cleopatra.",
+    "The third doctor, who carried the X-ray plates in their red envelopes, said nothing.",
+    "Two hours later Dr. Valentini came into the room."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Barkley",
+    "Miss Gage"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [],
+   "words": 1306,
+   "passages": [
+    "She had been outside Miss Van Campen’s door and heard her breathing in her sleep.",
+    "“I wish we could go for a walk,” Catherine said.",
+    "Oh I do love you and Valentini will make you a fine leg."
+   ],
+   "mentions": [
+    "Catherine",
+    "Dr. Valentini",
+    "Miss Van Campen"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 954,
+   "passages": [
+    "This was a shrapnel shell used by the Austrians in the mountains with a nose-cap which went on after the burst and exploded on contact.",
+    "Catherine Barkley took three nights off night duty and then she came back on again."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Barkley",
+    "Miss Gage",
+    "Miss Van Campen"
    ]
   },
   {
@@ -259,6 +464,15 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1560,
+   "passages": [
+    "Afterward when I could get around on crutches we went to dinner at Biffi’s or the Gran Italia and sat at the tables outside on the floor of the galleria.",
+    "One evening I was short of money and George loaned me a hundred lire.",
+    "We would have to be married under Italian law and the formalities were terrific."
+   ],
+   "mentions": [
+    "Catherine"
    ]
   },
   {
@@ -316,6 +530,16 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 2892,
+   "passages": [
+    "She thought Catherine came from very good people and that prejudiced her in her favor finally.",
+    "“Piacenza’s the toughest house to sing in the north of Italy,” the other tenor said.",
+    "“You can’t be a captain because you don’t know the Italian language well enough,” Ettore said."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Van Campen"
    ]
   },
   {
@@ -343,6 +567,37 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 1639,
+   "passages": [
+    "Ferguson went too and Crowell Rodgers, the boy who had been wounded in the eyes by the explosion of the shell nose-cap.",
+    "We looked him up in the programme from the number on the groom’s arm and it was listed a black gelding named Japalac.",
+    "We ran into a couple of Italians we knew and McAdams, the vice-consul, and they came up with us when we joined the girls."
+   ],
+   "mentions": [
+    "Catherine",
+    "Meyers",
+    "Mrs. Meyers"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 2353,
+   "passages": [
+    "In September the first cool nights came, then the days were cool and the leaves on the trees in the park began to turn color and we knew the summer was gone.",
+    "There were still some treatments to take before my course at the Ospedale Maggiore was finished and I walked along the side street practising not limping.",
+    "“I’d better go to have a look at your compatriots,” Catherine said."
+   ],
+   "mentions": [
+    "Catherine",
+    "Crowell",
+    "Ettore",
+    "Italians",
+    "Meyers",
+    "Mrs. Meyers",
+    "Rinaldi"
    ]
   },
   {
@@ -356,6 +611,31 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 1017,
+   "passages": [
+    "Coming home from the Ospedale Maggiore it rained very hard and I was wet when I came in.",
+    "One day while I was in bed with jaundice Miss Van Campen came in the room, opened the door into the armoire and saw the empty bottles there.",
+    "Miss Van Campen ignored the actual question."
+   ],
+   "mentions": [
+    "Miss Gage",
+    "Miss Van Campen"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2875,
+   "passages": [
+    "The night I was to return to the front I sent the porter down to hold a seat for me on the train when it came from Turin.",
+    "At the hotel I asked Catherine to wait in the carriage while I went in and spoke to the manager.",
+    "“Vice is a wonderful thing,” Catherine said."
+   ],
+   "mentions": [
+    "Catherine",
+    "Italians"
    ]
   },
   {
@@ -369,6 +649,44 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 1109,
+   "passages": [
+    "He jumped up and bowed and I went with him into the side room and paid the bill for the room.",
+    "The carriage went up the street, Catherine pointed in toward the archway.",
+    "He swallowed and I saw his Adam’s apple go up and then down."
+   ],
+   "mentions": [
+    "Catherine"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 3765,
+   "passages": [
+    "“You ought to have more treatment on it with the machines,” Rinaldi said.",
+    "“Don’t throw the cognac out the window,” Rinaldi said.",
+    "“Drink some wine, Enrico,” said the major."
+   ],
+   "mentions": [
+    "Catherine",
+    "Rinaldi",
+    "Signor Maggiore"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 777,
+   "passages": [
+    "We climbed the stairs and went into my room.",
+    "How would Our Lord have been if Peter had rescued him in the Garden?"
+   ],
+   "mentions": [
+    "Rinaldi"
    ]
   },
   {
@@ -403,6 +721,16 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 4032,
+   "passages": [
+    "We found Gino and he got us some coffee and later I went with him and met various people and saw the posts.",
+    "We heard that Germans and Austrians had broken through in the north and were coming down the mountain valleys toward Cividale and Udine.",
+    "“I’m so —— sleepy I went to sleep three times coming here from Plava,” Piani said."
+   ],
+   "mentions": [
+    "Rinaldi",
+    "Signor Tenente"
    ]
   },
   {
@@ -423,6 +751,63 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 2675,
+   "passages": [
+    "“They were left to do something to a bridge,” Bonello said.",
+    "“I was having a dream in English,” I said.",
+    "Bonello turned off and followed him and then Piani worked his way out and we followed the two ambulances ahead along the narrow road between hedges."
+   ],
+   "mentions": [
+    "Aymo",
+    "Bonello",
+    "Catherine",
+    "Piani"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [],
+   "words": 1665,
+   "passages": [
+    "At noon we were stuck in a muddy road about, as nearly as we could figure, ten kilometres from Udine.",
+    "When they were finally and completely stalled, the wheels dug in to the hubs, we left them in the field and started on foot for Udine.",
+    "“Give me two hundred lire and I’ll walk straight back toward Austria,” Bonello said."
+   ],
+   "mentions": [
+    "Austria",
+    "Aymo",
+    "Bonello",
+    "Piani"
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [],
+   "words": 5425,
+   "passages": [
+    "Two more shots came from the thick brush and Aymo, as he was crossing the tracks, lurched, tripped and fell face down.",
+    "“I suppose if they were Germans they’d have killed all of us,” Bonello said.",
+    "“What brigade are you?” an officer called out. “ Brigata di Pace ,” some one shouted."
+   ],
+   "mentions": [
+    "Aymo",
+    "Bonello",
+    "Italians",
+    "Piani"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 1674,
+   "passages": [
+    "The timber swung slowly so that the bank was behind me and I knew we were in an eddy.",
+    "Crossing the fields to the north I had seen a train pass on this railroad, visible a long way across the flat plain, and I thought a train might come from Portogruaro.",
+    "When it came opposite, working and puffing even on the level, and I saw the engineer pass, I stood up and stepped up close to the passing cars."
    ]
   },
   {
@@ -436,6 +821,51 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 773,
+   "passages": [
+    "You saw emptily, lying on your stomach, having been present when one army moved back and another came forward.",
+    "But it was not my show any more and I wished this bloody train would get to Mestre and I would eat and stop thinking."
+   ],
+   "mentions": [
+    "Catherine",
+    "Piani",
+    "Rinaldi",
+    "States"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 1468,
+   "passages": [
+    "It smelled of early morning, of swept dust, spoons in coffee-glasses and the wet circles left by wine-glasses.",
+    "“What can we do for you, Signor Tenente?” his wife asked.",
+    "I’m going to try it again at the Lyrico here."
+   ],
+   "mentions": [
+    "Italians",
+    "Miss Barkley",
+    "Signor Tenente",
+    "Simmons"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [],
+   "words": 2659,
+   "passages": [
+    "Catherine and Helen Ferguson were at supper when I came to their hotel.",
+    "“The Scotch are such a moral people,” Catherine said.",
+    "But with Catherine there was almost no difference in the night except that it was an even better time."
+   ],
+   "mentions": [
+    "Catherine",
+    "Ferguson",
+    "Italians",
+    "Mestre"
    ]
   },
   {
@@ -458,6 +888,47 @@
      "from": 35,
      "from_label": "Chapter XXXV"
     }
+   ],
+   "words": 2852,
+   "passages": [
+    "Catherine went along the lake to the little hotel to see Ferguson and I sat in the bar and read the papers.",
+    "At a quarter to five I kissed Catherine good-by and went into the bathroom to dress.",
+    "The Count Greffi straightened up when I came toward the table and walked toward me."
+   ],
+   "mentions": [
+    "Austria",
+    "Catherine",
+    "Ferguson"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 1464,
+   "passages": [
+    "“You’re very good to help us,” Catherine said.",
+    "It was a cold, wet November wind and I knew it was snowing in the mountains.",
+    "He held the boat, it rising and falling against the stone wall and I helped Catherine in."
+   ],
+   "mentions": [
+    "Catherine"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [],
+   "words": 4550,
+   "passages": [
+    "The wind was blowing up the lake and we passed the point that hides Pallanza in the dark and never saw the lights.",
+    "There was a fine November rain falling but it looked cheerful and clean even with the rain.",
+    "“I believe that you will regret leaving Locarno,” the second official said."
+   ],
+   "mentions": [
+    "Catherine",
+    "Ferguson",
+    "Italians"
    ]
   },
   {
@@ -478,6 +949,48 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 3526,
+   "passages": [
+    "Mrs. Guttingen came into the room early in the morning to shut the windows and started a fire in the tall porcelain stove.",
+    "There was a fine coiffeur’s place where Catherine went to have her hair done.",
+    "Mrs. Guttingen took away the breakfast trays and put more wood in the stove."
+   ],
+   "mentions": [
+    "Catherine",
+    "Mr. Henry",
+    "Rinaldi",
+    "San Francisco"
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [],
+   "words": 849,
+   "passages": [
+    "We took long walks on the other side of the mountain to the Bains de l’Alliaz.",
+    "“You have a splendid beard now,” Catherine said."
+   ],
+   "mentions": [
+    "Catherine"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [],
+   "words": 1620,
+   "passages": [
+    "There had been short thaws when the wind blew warm and the snow softened and the air felt like Spring, but always the clear hard cold had come again and the winter had returned.",
+    "Mr. and Mrs. Guttingen came down to the station with us and he hauled our baggage down on a sled through the slush.",
+    "We walked in the town and took the cogwheel railway down to Ouchy and walked beside the lake."
+   ],
+   "mentions": [
+    "Catherine",
+    "Mr. Guttingen",
+    "Mr. Henry",
+    "Mrs. Guttingen"
    ]
   },
   {
@@ -505,6 +1018,17 @@
      "from": 41,
      "from_label": "Chapter XLI"
     }
+   ],
+   "words": 5687,
+   "passages": [
+    "It turned into the driveway and I helped Catherine in and the driver put the bag up in front.",
+    "“We’ll get some for the home,” I said. “ There one comes ,” Catherine said quickly.",
+    "Then I saw the nurse sitting by the bed and Catherine’s head on a pillow, and she all flat under the sheet."
+   ],
+   "mentions": [
+    "Aymo",
+    "Catherine",
+    "Mr. Henry"
    ]
   }
  ]

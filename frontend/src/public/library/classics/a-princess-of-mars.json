@@ -1,7 +1,7 @@
 {
  "slug": "a-princess-of-mars",
  "rank": 152,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 62,
  "title": "A Princess of Mars",
  "author": "Edgar Rice Burroughs",
@@ -58,6 +58,45 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2609,
+   "passages": [
+    "My name is John Carter; I am better known as Captain Jack Carter of Virginia.",
+    "Possibly I had conjured up impossible dangers, like some nervous old housewife, and when I should catch up with Powell would get a good laugh for my pains.",
+    "The Indians had by this time discovered that I was alone and I was pursued with imprecations, arrows, and rifle balls."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [],
+   "words": 1672,
+   "passages": [
+    "Suddenly a low but distinct moaning sound issued from the recesses of the cave behind me, and, as it reached the ears of the Indians, they turned and fled in terror, panic-stricken.",
+    "The transition had been so sudden and so unexpected that it left me for a moment forgetful of aught else than my strange metamorphosis.",
+    "As I gazed upon it I felt a spell of overpowering fascination—it was Mars, the god of war, and for me, the fighting man, it had always held the power of irresistible enchantment."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [],
+   "words": 2595,
+   "passages": [
+    "Springing to my feet I received my first Martian surprise, for the effort, which on Earth would have brought me standing upright, carried me into the Martian air to the height of about three yards.",
+    "Consequently I gave a very earthly and at the same time superhuman leap to reach the top of the Martian incubator, for such I had determined it must be.",
+    "The Martians, after conversing for a short time, turned and rode away in the direction from which they had come, leaving one of their number alone by the enclosure."
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [],
+   "words": 2099,
+   "passages": [
+    "We were, as I was later to learn, nearing the edge of one of Mars’ long-dead seas, in the bottom of which my encounter with the Martians had taken place.",
+    "At the time, this ceremony and the words they uttered meant nothing to me, but later I came to know that this was the customary greeting between green Martians.",
+    "Tars Tarkas and the chief exchanged a few words, and the former, calling to a young female among the throng, gave her some instructions and motioned me to accompany her."
    ]
   },
   {
@@ -71,6 +110,12 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1522,
+   "passages": [
+    "While Sola was away I took occasion to examine more minutely the room in which I found myself captive.",
+    "After Sola had replenished my coverings I again slept, nor did I awaken until daylight.",
+    "As I was to learn, this is the fleetest animal on Mars, and owing to its intelligence, loyalty, and ferocity is used in hunting, in war, and as the protector of the Martian man."
    ]
   },
   {
@@ -84,6 +129,44 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 1622,
+   "passages": [
+    "Altogether they were not unlovely when viewed in comparison with the green Martians.",
+    "As I delivered the blow a low laugh rang out behind me, and, turning, I beheld Tars Tarkas, Sola, and three or four warriors standing in the doorway of the chamber.",
+    "This encounter, together with my set-to with the Martian warrior on the previous day and my feats of jumping placed me upon a high pinnacle in their regard."
+   ],
+   "mentions": [
+    "Sola"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 1999,
+   "passages": [
+    "As I returned, Lorquas Ptomel grunted something at me, and turning to his warriors gave a few words of command relative to the incubator.",
+    "If the remaining eggs ever hatched we knew nothing of the fate of the little Martians.",
+    "Their headquarters lay in the southwest corner of this district, near the crossing of two of the so-called Martian canals."
+   ],
+   "mentions": [
+    "Sola",
+    "Tars Tarkas"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [],
+   "words": 2021,
+   "passages": [
+    "Following it came another, and another, and another, until twenty of them, swinging low above the ground, sailed slowly and majestically toward us.",
+    "The last warrior to leave the deck turned and threw something back upon the vessel, waiting an instant to note the outcome of his act.",
+    "Close at my heel, in his now accustomed place, followed Woola, the hound, and as I emerged upon the street Sola rushed up to me as though I had been the object of some search on her part."
+   ],
+   "mentions": [
+    "Sola"
    ]
   },
   {
@@ -97,6 +180,16 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 1424,
+   "passages": [
+    "As I came back to myself I glanced at Sola, who had witnessed this encounter and I was surprised to note a strange expression upon her usually expressionless countenance.",
+    "“When,” asked one of the women, “will we enjoy the death throes of the red one? or does Lorquas Ptomel, Jed, intend holding her for ransom?”",
+    "Sarkoja and the other women grunted angrily at this evidence of weakness on the part of Sola."
+   ],
+   "mentions": [
+    "Sola",
+    "Tars Tarkas"
    ]
   },
   {
@@ -110,6 +203,18 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3510,
+   "passages": [
+    "She was indeed, as her fellow Martian had said of her, an atavism; a dear and precious reversion to a former type of loved and loving ancestor.",
+    "As Lorquas Ptomel raised his eyes to address the prisoner they fell on me and he turned to Tars Tarkas with a word, and gesture of impatience.",
+    "As I had turned to receive the dead warrior’s chattels I had noticed that Tars Tarkas and several others had pushed forward toward us, and the eyes of the former rested upon me in a most quizzical manner."
+   ],
+   "mentions": [
+    "Powell",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas"
    ]
   },
   {
@@ -123,6 +228,54 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 2380,
+   "passages": [
+    "As we reached the open the two female guards who had been detailed to watch over Dejah Thoris hurried up and made as though to assume custody of her once more.",
+    "You speak my language, and yet I heard you tell Tars Tarkas that you had but learned it recently.",
+    "At this point Sola returned with our meager belongings and her young Martian protege, who, of course, would have to share the quarters with them."
+   ],
+   "mentions": [
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [],
+   "words": 1884,
+   "passages": [
+    "And now you are reported to have been plotting to escape with another prisoner of another race; a prisoner who, from her own admission, half believes you are returned from the valley of Dor.",
+    "The thought that the divine Dejah Thoris might fall into the clutches of such an abysmal atavism started the cold sweat upon me.",
+    "All property among the green Martians is owned in common by the community, except the personal weapons, ornaments and sleeping silks and furs of the individuals."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [],
+   "words": 2316,
+   "passages": [
+    "On the seventh day following the battle with the air craft we again took up the march toward Thark, all probability of another attack being deemed remote by Lorquas Ptomel.",
+    "“Sarkoja told Sola that you had become a true Thark,” she said, “and that I would now see no more of you than of any of the other warriors.”",
+    "“Only in little ways, John Carter,” she answered."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas"
    ]
   },
   {
@@ -136,6 +289,19 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3264,
+   "passages": [
+    "“Sarkoja wears it, John Carter,” she answered.",
+    "He smiled, and said no more, but that night as we were making camp I saw him unfasten Dejah Thoris’ fetters himself.",
+    "During the ride I took occasion to ask Tars Tarkas if these Warhoons whose eggs we had destroyed were a smaller people than his Tharks."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas"
    ]
   },
   {
@@ -156,6 +322,19 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3159,
+   "passages": [
+    "As I approached I found Dejah Thoris lying prone upon her silks and furs, her lithe form wracked with sobs.",
+    "After partaking of my evening meal of cheese-like food and vegetable milk I sought out Sola, whom I found working by the light of a torch upon some of Tars Tarkas’ trappings.",
+    "The thought uppermost in her mind was that it was my father returned from his expedition, but the cunning of the Thark held her from headlong and precipitate flight to greet him."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Sarkoja",
+    "Sola",
+    "Tars Tarkas",
+    "Virginia"
    ]
   },
   {
@@ -169,6 +348,37 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 3777,
+   "passages": [
+    "Twice we crossed the famous Martian waterways, or canals, so-called by our earthly astronomers.",
+    "“That horrible Sarkoja has been before Tal Hajus,” she cried, “and from what I heard upon the plaza there is little hope for either of you.”",
+    "“Yes,” she answered, “but it is two hundred miles north of us; it is one of the waterways we crossed on the trip to Thark.”"
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tal Hajus"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 3016,
+   "passages": [
+    "Presently Tal Hajus made a sign that the chamber be cleared, and that the prisoners be left alone before him.",
+    "Shortly after this Dejah Thoris and Sola awakened, and it was decided that we push on at once in an effort to gain the hills.",
+    "They doubtless were Thark warriors who had been sent out to capture us, and we breathed a great sigh of relief that they were traveling in the opposite direction."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Sola",
+    "Tal Hajus",
+    "Tars Tarkas",
+    "Woola"
    ]
   },
   {
@@ -189,6 +399,12 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 1511,
+   "passages": [
+    "And now as my eyes fell upon him, I saw that he was no Thark, for his ornaments and metal were not of that horde.",
+    "Not a day passed but that some members of the various Warhoon communities met in deadly combat.",
+    "No sound reached me from the world above and no word would my jailer vouchsafe when my food was brought to me, although I at first bombarded him with questions."
    ]
   },
   {
@@ -209,6 +425,17 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1750,
+   "passages": [
+    "By the dim torch light I saw that he was a red Martian and I could scarcely await the departure of his guards to address him.",
+    "Two green Martian communities had been wiped off the face of Barsoom by the avenging fleets, but no trace of Dejah Thoris had been found.",
+    "Finally there were but three of us left, a great green warrior of some far northern horde, Kantos Kan, and myself."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Sola",
+    "Thark"
    ]
   },
   {
@@ -222,6 +449,18 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3312,
+   "passages": [
+    "When Woola had finished his meal I again took up my weary and seemingly endless wandering in quest of the elusive waterway.",
+    "The building in which I found myself contained the machinery which produces that artificial atmosphere which sustains life on Mars.",
+    "Some time later I was awakened by his frightful growlings and opened my eyes to see three red Martians standing a short distance from us and covering me with their rifles."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Kantos Kan",
+    "Martian",
+    "Woola"
    ]
   },
   {
@@ -235,6 +474,20 @@
      "from": 20,
      "from_label": "Chapter XX"
     }
+   ],
+   "words": 3499,
+   "passages": [
+    "At a second stop I met some highly cultivated people of the noble class and while in conversation we chanced to speak of Helium.",
+    "“You gave me a bad half minute my friend,” he continued, after I had briefly outlined my adventures since parting with him in the arena at Warhoon.",
+    "Reducing my speed I circled and came to the ground at the feet of the astonished Zodangan."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Kantos Kan",
+    "Martian",
+    "Thark",
+    "Woola"
    ]
   },
   {
@@ -269,6 +522,68 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 3490,
+   "passages": [
+    "Within this passage I was to remain, he said, so long as Than Kosis was in the apartment.",
+    "The noise had brought Dejah Thoris to the door of her apartment, and there she stood throughout the conflict with Sola at her back peering over her shoulder.",
+    "The windows opened upon a great balcony which overlooked one of the broad avenues of Zodanga."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Kantos Kan",
+    "Martian",
+    "Sola",
+    "Tal Hajus",
+    "Thark",
+    "Zodangan"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 2244,
+   "passages": [
+    "Without effort at concealment I hastened to the vicinity of our quarters, where I felt sure I should find Kantos Kan.",
+    "There was one slight, desperate chance, and that I decided I must take—it was for Dejah Thoris, and no man has lived who would not risk a thousand deaths for such as she.",
+    "It was decided that I was to try to make Helium while Kantos Kan was to enter the palace and dispatch Sab Than."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Helium",
+    "John Carter",
+    "Kantos Kan",
+    "Martian",
+    "Sab Than"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [],
+   "words": 2612,
+   "passages": [
+    "While we were eating I repeated to Tars Tarkas the story which Sola had told me that night upon the sea bottom during the march to Thark.",
+    "And still Tal Hajus stood as though petrified.",
+    "Never in the history of Barsoom, Tars Tarkas told me, had such a force of green warriors marched to battle together."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Helium",
+    "John Carter",
+    "Kantos Kan",
+    "Lorquas Ptomel",
+    "Sarkoja",
+    "Sola",
+    "Tal Hajus",
+    "Tars Tarkas",
+    "Thark",
+    "Woola",
+    "Zodangan"
    ]
   },
   {
@@ -282,6 +597,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 1825,
+   "passages": [
+    "As the great gate where I stood swung open my fifty Tharks, headed by Tars Tarkas himself, rode in upon their mighty thoats.",
+    "Behind the throne was a narrow doorway and in this Than Kosis now stood facing me, with drawn long-sword.",
+    "He told me that the air patrol had captured him before he reached the high tower of the palace, so that he had not even seen Sab Than."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Helium",
+    "John Carter",
+    "Kantos Kan",
+    "Martian",
+    "Sab Than",
+    "Tars Tarkas",
+    "Than Kosis",
+    "Virginia",
+    "Zodangan"
    ]
   },
   {
@@ -295,6 +629,65 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 2177,
+   "passages": [
+    "Sometime later Tars Tarkas and Kantos Kan returned to report that Zodanga had been completely reduced.",
+    "“Lay your hands upon the shoulder of John Carter,” she said to them, turning toward me, “the man to whom Helium owes her princess as well as her victory today.”",
+    "Never before had an armed body of green warriors entered the gates of Helium, and that they came now as friends and allies filled the red men with rejoicing."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Helium",
+    "John Carter",
+    "Kantos Kan",
+    "Martian",
+    "Tars Tarkas",
+    "Thark",
+    "Woola",
+    "Zodanga",
+    "Zodangan"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [],
+   "words": 1879,
+   "passages": [
+    "The jed of lesser Helium with a small party of nobles accompanied them all the way to Thark to cement more closely the new bonds of peace and friendship.",
+    "When I returned to my palace I found that the rumor already had reached Dejah Thoris, so I told her all that I had heard.",
+    "But it is useless, they are both dead and no one else upon Barsoom knew the secret of these awful locks."
+   ],
+   "mentions": [
+    "Barsoom",
+    "Dejah Thoris",
+    "Helium",
+    "John Carter",
+    "Martian",
+    "Sola",
+    "Tardos Mors",
+    "Tars Tarkas",
+    "Thark",
+    "Virginia",
+    "Woola"
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [],
+   "words": 664,
+   "passages": [
+    "As my hands passed over my body they came in contact with pockets and in one of these a small parcel of matches wrapped in oiled paper.",
+    "As I sit here tonight in my little study overlooking the Hudson, just twenty years have elapsed since I first opened my eyes upon Mars."
+   ],
+   "mentions": [
+    "Dejah Thoris",
+    "Helium",
+    "Martian",
+    "Tardos Mors"
    ]
   }
  ]

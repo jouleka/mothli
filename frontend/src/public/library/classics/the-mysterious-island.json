@@ -1,7 +1,7 @@
 {
  "slug": "the-mysterious-island",
  "rank": 173,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1268,
  "title": "The Mysterious Island",
  "author": "Jules Verne",
@@ -39,6 +39,17 @@
   "Science-Fiction & Fantasy"
  ],
  "cast": [
+  {
+   "chapter": 1,
+   "label": "Part 1, Chapter 1",
+   "people": [],
+   "words": 2264,
+   "passages": [
+    "Could it have passed away in electric sheets, as is sometimes the case with regard to the typhoons of the Indian Ocean?",
+    "At that moment a loud voice, the voice of a man whose heart was inaccessible to fear, was heard.",
+    "But after being suspended for an instant aloft, the balloon began to redescend, the gas escaping by the rent which it was impossible to repair."
+   ]
+  },
   {
    "chapter": 2,
    "label": "Part 1, Chapter 2",
@@ -105,6 +116,45 @@
      "from": 2,
      "from_label": "Part 1, Chapter 2"
     }
+   ],
+   "words": 3282,
+   "passages": [
+    "His name was Nebuchadnezzar, but he only answered to the familiar abbreviation of Neb.",
+    "His forces, united to those of Butler, had as yet been unsuccessful before Richmond, and nothing gave the prisoners any hope of a speedy deliverance.",
+    "Pencroft took leave of the two friends, and returned to his lodging, where young Herbert Brown had remained."
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Part 1, Chapter 3",
+   "people": [],
+   "words": 2598,
+   "passages": [
+    "“Forward,” cried the reporter; and all four, Spilett, Herbert, Pencroft, and Neb, forgetting their fatigue, began their search.",
+    "While the gaze of the reporter and Neb were cast upon the ocean, the sailor and Herbert looked eagerly for the coast in the west.",
+    "“Well,” asked Herbert, “what do you say, Pencroft?”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Part 1, Chapter 4",
+   "people": [],
+   "words": 3011,
+   "passages": [
+    "“Very well,” returned Herbert, “I will look for a cave among the rocks, and I shall be sure to discover some hole into which we can creep.”",
+    "However, the sailor thought that by stopping-up some of the openings with a mixture of stones and sand, the Chimneys could be rendered habitable.",
+    "Pencroft and Herbert attentively examined the cavities in the granite, and they really found eggs in some of the hollows."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Herbert",
+    "Neb"
    ]
   },
   {
@@ -125,6 +175,35 @@
      "from": 2,
      "from_label": "Part 1, Chapter 2"
     }
+   ],
+   "words": 2706,
+   "passages": [
+    "“Perhaps,” said Herbert, while he and Pencroft were working, “our companions have found a superior place to ours.”",
+    "“But,” said Herbert quickly, “do you think it possible that they have no tinder or matches?”",
+    "“No, I can’t do it,” said he, “my hand trembles, the match has missed fire; I cannot, I will not!” and rising, he told Herbert to take his place."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part 1, Chapter 6",
+   "people": [],
+   "words": 2772,
+   "passages": [
+    "The repast ended, Pencroft asked the reporter if he wished to accompany Herbert and himself to the forest, where they were going to try to hunt.",
+    "Herbert and Pencroft turned the angle of the Chimneys, not without having cast a look at the smoke which, just at that place, curled round a point of rock: they ascended the left bank of the river.",
+    "The particular object of their expedition was, as has been said, to procure the greatest possible quantity of game for the inhabitants of the Chimneys."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb"
    ]
   },
   {
@@ -138,6 +217,95 @@
      "from": 2,
      "from_label": "Part 1, Chapter 2"
     }
+   ],
+   "words": 2878,
+   "passages": [
+    "“We are going to have a dirty night, Mr. Spilett!” said the sailor: “Petrels delight in wind and rain.”",
+    "Sleep at last took possession of Pencroft, whom a seafaring life had habituated to anything.",
+    "The reporter and Herbert walked behind the dog, and the sailor brought up the rear."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Negro"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Part 1, Chapter 8",
+   "people": [],
+   "words": 2919,
+   "passages": [
+    "The poor Negro, absorbed in his grief, evidently had neither seen his companions nor heard the sailor speak.",
+    "Neb several times pronounced the name of the reporter, the one among his companions whom Top knew best.",
+    "“However,” remarked Pencroft, “you must have been thrown on to the beach, and you must have had strength to walk here, since Neb found your footmarks!”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Negro",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Part 1, Chapter 9",
+   "people": [],
+   "words": 3248,
+   "passages": [
+    "Neb, in his delight at having found his master, did not listen, or rather, did not care to trouble himself with what Pencroft was saying.",
+    "“Alas! we have no fire,” said Pencroft, “or rather, captain, we have it no longer!”",
+    "“Top has found something!” cried Neb, who ran towards a thicket, in the midst of which the dog had disappeared, barking."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Part 1, Chapter 10",
+   "people": [],
+   "words": 3154,
+   "passages": [
+    "As the glasses had been returned to the watches of the engineer and reporter, Pencroft burned a little linen to serve as tinder.",
+    "Neb and Herbert took the lead, Pencroft the rear, the captain and the reporter between them.",
+    "Cyrus Harding then thought of exploring in the half-light the large circular layer which supported the upper cone of the mountain."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part 1, Chapter 11",
+   "people": [],
+   "words": 3593,
+   "passages": [
+    "Half an hour later Cyrus Harding and Herbert had returned to the encampment.",
+    "“I see a little river which runs into it,” said Herbert, pointing out a narrow stream, which evidently took its source somewhere in the west.",
+    "“Or, rather, the names of Captain Harding,” said Herbert, “of Mr. Spilett, of Neb!—”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb"
    ]
   },
   {
@@ -151,6 +319,203 @@
      "from": 12,
      "from_label": "Part 1, Chapter 12"
     }
+   ],
+   "words": 3094,
+   "passages": [
+    "In general, Pencroft, Herbert, and Neb walked first, preceded by Top, who poked his nose into every bush.",
+    "“What a pity!” said Herbert, “such a useful tree, and which has such beautiful nuts!”",
+    "In fact, Top, who felt that his interest was concerned went and ferreted everywhere with an instinct doubled by a ferocious appetite."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Negro",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Part 1, Chapter 13",
+   "people": [],
+   "words": 3600,
+   "passages": [
+    "“Well, captain, where are we going to begin?” asked Pencroft next morning of the engineer.",
+    "Indeed, Gideon Spilett and Herbert one day saw an animal which resembled a jaguar.",
+    "When supper was finished, before sleeping, Harding and his companions went to take the air on the beach."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Part 1, Chapter 14",
+   "people": [],
+   "words": 2975,
+   "passages": [
+    "“Shall you not need an instrument similar to the one which you used yesterday?” said Herbert to the engineer.",
+    "“But if we had not thrown them away, Pencroft, the balloon would have thrown us to the bottom of the sea!” said Herbert.",
+    "“And that way?” asked Neb, who followed the conversation with extreme interest, pointing to the south."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Forster",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Pencroft",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Part 1, Chapter 15",
+   "people": [],
+   "words": 2800,
+   "passages": [
+    "But the engineer had already left the Chimneys, and Pencroft prepared for the seal hunt, without having received any other explanation.",
+    "Pencroft and Herbert then went round the point of the islet, so as to take them in the rear, and cut off their retreat.",
+    "“And when it is in the pot,” asked Pencroft naturally, “what will it be like?”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Negro",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Part 1, Chapter 16",
+   "people": [],
+   "words": 2836,
+   "passages": [
+    "Cyrus Harding thought, not without reason, that the overplus of the lake must overflow on this side.",
+    "Cyrus Harding and his companions walked over this new ground with great care.",
+    "“What’s happening down there?” asked Pencroft, examining the surface of the lake."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Part 1, Chapter 17",
+   "people": [],
+   "words": 3233,
+   "passages": [
+    "“Well, Cyrus,” said the reporter, “there seems to be nothing suspicious in this water.”",
+    "He would be all that they liked, “even a professor of dancing and deportment,” said he to Neb, if that was ever necessary.",
+    "“And is it that liquid that is going to blow up our rocks?” said Pencroft incredulously."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Part 1, Chapter 18",
+   "people": [],
+   "words": 2757,
+   "passages": [
+    "The settlers, having arrived at Prospect Heights, went immediately towards that point of the lake near which was the old opening now uncovered.",
+    "“Well, my dear Cyrus,” said Gideon Spilett, “here is a very secure retreat, well hid in the depths of the rock, but it is, however, uninhabitable.”",
+    "The one which Neb carried went out, and if they did not wish to find their way in the dark, they must hasten."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Part 1, Chapter 19",
+   "people": [],
+   "words": 2988,
+   "passages": [
+    "Some rock pigeons were already flying in and out of the narrow opening; they evidently thought that Granite House had been discovered on purpose for them.",
+    "No labor came amiss to Cyrus Harding, who thus set an example to his intelligent and zealous companions.",
+    "“Why should we be ill, since there are no doctors in the island?” asked Pencroft quite seriously."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Part 1, Chapter 20",
+   "people": [],
+   "words": 2511,
+   "passages": [
+    "“Well, we are free to roast ourselves at Granite House!” said Pencroft.",
+    "Neb and Pencroft skinned them, and only brought back to Granite House their fat and skin, this skin being intended for the manufacture of boots.",
+    "The presence of this grain was explained by the fact that Herbert, when at Richmond, used to feed some pigeons, of which Pencroft had made him a present."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Part 1, Chapter 21",
+   "people": [],
+   "words": 2998,
+   "passages": [
+    "During this period of cold, Cyrus Harding had great cause to congratulate himself on having brought to Granite House the little stream of water from Lake Grant.",
+    "Certainly, in this part of Union Bay, which nothing sheltered from the open sea, not even a sandbank, ships beaten by the east winds would have found no shelter.",
+    "“That is the secret of God,” said the engineer."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Part 1, Chapter 22",
+   "people": [],
+   "words": 4026,
+   "passages": [
+    "It was always rabbit, but Neb knew how to vary his sauces and the settlers did not think of complaining.",
+    "One might have said that the water escaped by a monstrous gargoyle, shaped with all the imagination of an artist of the Renaissance.",
+    "But it must be said, that the one who was most impatient of this imprisonment, after Pencroft perhaps, was Top."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -164,6 +529,38 @@
      "from": 23,
      "from_label": "Part 2, Chapter 1"
     }
+   ],
+   "words": 2935,
+   "passages": [
+    "When Pencroft had placed the bullet on the table, his companions looked at it with intense astonishment.",
+    "“So you think that these people have already quitted the island?” returned Herbert.",
+    "It was a turtle of the species Midas, the edible green turtle, so called from the color both of its shell and fat."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb",
+    "Negro"
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Part 2, Chapter 2",
+   "people": [],
+   "words": 3036,
+   "passages": [
+    "Neb took one of the oars, Herbert the other, and Pencroft remained in the stern in order to use the scull.",
+    "Cyrus Harding and his companions looked attentively around them, and examined the shore for several hundred steps.",
+    "“But isn’t there any mark or direction on these instruments, tools, or books, which would tell us something about them?” asked Gideon Spilett."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb"
    ]
   },
   {
@@ -177,6 +574,59 @@
      "from": 11,
      "from_label": "Part 1, Chapter 11"
     }
+   ],
+   "words": 3265,
+   "passages": [
+    "They hoped besides to supply themselves on the road, and Neb took care not to forget the portable stove.",
+    "“I recognize him!” cried Pencroft, and it seemed as if his gun went off by itself.",
+    "“Very good, Herbert,” replied Pencroft, “but I could swear that all those useful specimens you have just told us about are none of them giants like these!”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Part 2, Chapter 4",
+   "people": [],
+   "words": 2846,
+   "passages": [
+    "Cyrus Harding had said two hours, but of course that depended on the nature of the obstacles they might meet with.",
+    "Among the last trees of the forest of the Far West, the boy found several thick clumps of bamboos.",
+    "“And now,” said Gideon Spilett, “since the jaguar has left its abode, I do not see, my friends, why we should not take possession of it for the night.”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Part 2, Chapter 5",
+   "people": [],
+   "words": 3438,
+   "passages": [
+    "Cyrus Harding and his companions slept like innocent marmots in the cave which the jaguar had so politely left at their disposal.",
+    "“No, my dear Spilett; but you see that if it is certain that a human being set foot on the island, it appears no less certain that he has now left it.”",
+    "In the meanwhile night came on, and it was already dark when the settlers reached Flotsam Point, where they had found the precious chest."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -192,6 +642,40 @@
      "from": 28,
      "from_label": "Part 2, Chapter 6"
     }
+   ],
+   "words": 3201,
+   "passages": [
+    "“I begin to think that very curious things happen in Lincoln Island!” said Pencroft.",
+    "Very fortunately bows and arrows had been left at the Chimneys, where they also found a quantity of light hibiscus cord.",
+    "But at that moment a cry was heard, and a great orang, who had hidden himself in the passage, rushed into the room, pursued by Neb."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Part 2, Chapter 7",
+   "people": [],
+   "words": 3143,
+   "passages": [
+    "“Suppose, that during our absence, Master Jup takes it into his head to draw up the ladder which he so politely returned to us yesterday?”",
+    "This was certainly a considerable work, and though it was skillfully conducted, it took some time, for the Mercy at this place was eighty feet wide.",
+    "On this day all the colony, except Pencroft who walked at the animals’ heads, mounted the cart, and set out on the road to Port Balloon."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -205,6 +689,85 @@
      "from": 16,
      "from_label": "Part 1, Chapter 16"
     }
+   ],
+   "words": 3132,
+   "passages": [
+    "It was about this time also that they made boots of seal-leather, which were greatly needed to replace the shoes and boots brought from America.",
+    "The clever orang had been marvelously trained by Neb, and any one would have said that the Negro and the ape understood each other when they talked together.",
+    "This was done on the 7th of February, on a beautiful summer’s day, and every one took part in it."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "General Grant",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Negro",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Part 2, Chapter 9",
+   "people": [],
+   "words": 2796,
+   "passages": [
+    "Indeed, on the 2nd, peals of thunder were heard, the wind blew from the east, and hail rattled against the facade of Granite House like volleys of grape-shot.",
+    "“It is a ‘cycas revoluta,’ of which I have a picture in our dictionary of Natural History!” said Herbert.",
+    "The next day the settlers went to collect some, and returned to Granite House with an ample supply of cycas stems."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Part 2, Chapter 10",
+   "people": [],
+   "words": 2837,
+   "passages": [
+    "Besides, he was ably seconded by Pencroft, who, having worked for several years in a dockyard in Brooklyn, knew the practical part of the trade.",
+    "“All right, Herbert, and on that day our worthy companion will have nothing left to wish for in this world.”",
+    "On that day, after dinner, just as he was about to leave the table, Pencroft felt a hand on his shoulder."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Master Pencroft",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Part 2, Chapter 11",
+   "people": [],
+   "words": 3616,
+   "passages": [
+    "It was “Lincolnian felt,” and Lincoln Island possessed yet another manufacture.",
+    "“You were born too soon, Pencroft,” returned Neb, who only took part in the discussion by these words.",
+    "Not only Gideon Spilett and Herbert, but Pencroft and Neb also took part in this excursion."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "New York Herald",
+    "Top"
    ]
   },
   {
@@ -218,6 +781,97 @@
      "from": 34,
      "from_label": "Part 2, Chapter 12"
     }
+   ],
+   "words": 4132,
+   "passages": [
+    "These yelps made Herbert start, and he remembered having heard them before during his first visit to the sources of the Red Creek.",
+    "His friend Neb called him, and for the first time Jup did not reply to his friend’s call.",
+    "The sail was hoisted, the Lincolnian flag floated from the masthead, and the “Bonadventure,” steered by Pencroft, stood out to sea."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Part 2, Chapter 13",
+   "people": [],
+   "words": 3046,
+   "passages": [
+    "“Indeed,” said Herbert, “it is a fortunate chance that the ‘Bonadventure’ passed exactly where the bottle was still floating!”",
+    "“From the summit of that hill,” said Spilett, “we can no doubt obtain a complete view of the island, which will greatly facilitate our search.”",
+    "“Indeed,” answered Herbert, “an inhabitant, whoever he was, could not have neglected such an important culture!”"
+   ],
+   "mentions": [
+    "Captain Pencroft",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Neb",
+    "New York Herald"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Part 2, Chapter 14",
+   "people": [],
+   "words": 3518,
+   "passages": [
+    "“Mr. Spilett,” then said Pencroft, “instead of returning on board, I think that it would be well to pass the night in this hut.”",
+    "“Then perhaps it would be best,” said the reporter, “to remain a day longer on Tabor Island, so as to collect all that may be useful to us.”",
+    "“The poor man must no doubt have been in this state for a long time,” said Herbert."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Part 2, Chapter 15",
+   "people": [],
+   "words": 2784,
+   "passages": [
+    "“But, captain,” asked Herbert, “what leads you to think that the brutishness of the unfortunate man began only a few months back?”",
+    "“Captain,” said Pencroft, “I think it would be prudent to put our ‘Bonadventure’ in a safe place.”",
+    "“But,” said Gideon Spilett, “can we hope that he will not escape, if once set at liberty?”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part 2, Chapter 16",
+   "people": [],
+   "words": 3597,
+   "passages": [
+    "At last he folded his arms; then, in a hollow voice,—“Who are you?” he asked Cyrus Harding.",
+    "At meal times he never came to Granite House, although invited several times to do so, but contented himself with eating a few raw vegetables.",
+    "“A good wind, certainly,” answered the engineer, “but not too much, Pencroft.”"
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Neb"
    ]
   },
   {
@@ -275,6 +929,87 @@
      "from": 39,
      "from_label": "Part 2, Chapter 17"
     }
+   ],
+   "words": 3452,
+   "passages": [
+    "“My friend,” answered Harding, who always intentionally made use of this cordial appellation, “you must let us judge what it will be best to do in this respect.”",
+    "Six months before, a bottle, enclosing a document written in English, German, and French, had been found in the Irish Sea, and picked up by the ‘Duncan.",
+    "The guns on the ‘Duncan’ were being fired, and soon Lord Glenarvan and his companions came on board."
+   ],
+   "mentions": [
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Part 2, Chapter 18",
+   "people": [],
+   "words": 3281,
+   "passages": [
+    "“Poor man!” said Herbert, who had rushed to the door, but returned, having seen Ayrton slide down the rope on the lift and disappear in the darkness.",
+    "The iron of Lincoln Island, as has been said, was of excellent quality, and consequently very fit for being drawn out.",
+    "They thus visited all the left bank of the Mercy, along which ran the road from the corral to the mouth of Falls River."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Lord Glenarvan",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Part 2, Chapter 19",
+   "people": [],
+   "words": 3135,
+   "passages": [
+    "“And in which we might go to the Pomoutous,” added Herbert, “just as easily as we went to Tabor Island.”",
+    "Several times also they anchored, and Gideon Spilett took photographs of the superb scenery.",
+    "But Harding saw nothing, not a cavern, not a cleft which could serve as a retreat to any being whatever, for the foot of the cliff was washed by the surf."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Grant",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Lord Glenarvan",
+    "Master Jup",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Part 2, Chapter 20",
+   "people": [],
+   "words": 3518,
+   "passages": [
+    "Spilett resolved to recur to this incident as soon as the “Bonadventure” returned, and to urge Cyrus Harding to acquaint their companions with these strange facts.",
+    "Ayrton was waiting for them on the beach, and Jup came joyously to meet them, giving vent to deep grunts of satisfaction.",
+    "In the meanwhile, the bad weather came with the month of May, the November of the northern zones."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Mr. Spilett",
+    "Nature",
+    "Neb",
+    "Negro",
+    "Top"
    ]
   },
   {
@@ -288,6 +1023,20 @@
      "from": 43,
      "from_label": "Part 3, Chapter 1"
     }
+   ],
+   "words": 3454,
+   "passages": [
+    "Cyrus Harding and Herbert having immediately called Gideon Spilett, Pencroft, and Neb into the dining-room of Granite House, told them what had happened.",
+    "The colonists again discussed the strange ship, but Ayrton took no part in the conversation.",
+    "“Oh,” answered Pencroft, “she is sheltered in Port Balloon, and I defy any of those rascals there to find her!”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Lord Glenarvan",
+    "Neb"
    ]
   },
   {
@@ -301,6 +1050,195 @@
      "from": 44,
      "from_label": "Part 3, Chapter 2"
     }
+   ],
+   "words": 3158,
+   "passages": [
+    "“Everything, Pencroft,” answered Harding, “and we have no means of preventing them.”",
+    "So thought Ayrton, and he well knew that Cyrus Harding would be of his way of thinking.",
+    "“What are you doing here?” asked a tall man, in a harsh voice, who, standing in the shadow, quickly threw the light of a lantern in Ayrton’s face."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Malays",
+    "Mercy",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Part 3, Chapter 3",
+   "people": [],
+   "words": 4061,
+   "passages": [
+    "Neb and Pencroft immediately ascended to Granite House and brought back a sufficient quantity of ammunition.",
+    "Pencroft and Ayrton, each hidden in a narrow cleft of the rock, saw them coming directly towards them, and waited till they were within range.",
+    "“Really, one would have thought that Mr. Spilett and Ayrton had given the word to fire together!”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Part 3, Chapter 4",
+   "people": [],
+   "words": 3510,
+   "passages": [
+    "“Yes! blown up, just as if Ayrton had set fire to the powder!” returned Pencroft, throwing himself into the lift together with Neb and the lad.",
+    "“Why, captain,” said Pencroft, “you don’t suppose that the ‘Speedy’ simply foundered like a ship which has struck on a rock?”",
+    "“I don’t know,” answered Pencroft, “Captain Harding doesn’t know, and nobody knows or ever will know!”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Part 3, Chapter 5",
+   "people": [],
+   "words": 2925,
+   "passages": [
+    "“My opinion,” said Pencroft, “is that, whoever he may be, he is a brave man, and he has my esteem!”",
+    "“Captain,” said Pencroft one day, it was the 8th of November, “now that our fortifications are finished, it would be a good thing if we tried the range of our guns.”",
+    "“Yes,” said Gideon Spilett, “but his reserve does him honor, and it is right to respect the feeling which he has about his sad past.”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mr. Pencroft",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Part 3, Chapter 6",
+   "people": [],
+   "words": 3202,
+   "passages": [
+    "The sun was entering the tropic of Capricorn, and gave the longest days in the year.",
+    "“However that may be,” said the sailor, “as sure as my name is Bonadventure Pencroft, of the Vineyard, our ‘Bonadventure’ has sailed without us!”",
+    "It was immediately decided that Granite House should not be left alone and that Neb should remain there."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Part 3, Chapter 7",
+   "people": [],
+   "words": 2577,
+   "passages": [
+    "Herbert was deadly pale, and his pulse so feeble that Spilett only felt it beat at long intervals, as if it was on the point of stopping.",
+    "He opened his eyes, he recognized Cyrus Harding, the reporter, and Pencroft.",
+    "Besides, the one killed by Harding, and whose body was found outside the enclosure, of course belonged to Bob Harvey’s crew."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Mr. Spilett",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Part 3, Chapter 8",
+   "people": [],
+   "words": 1396,
+   "passages": [
+    "“As the search for our mysterious protector,” added Gideon Spilett, finishing the engineer’s sentence.",
+    "He talked a little, notwithstanding Pencroft’s efforts, who talked incessantly to prevent him from beginning to speak, and told him the most improbable stories.",
+    "Cyrus Harding knew this well, and sometimes he asked if some circumstance might not occur which they would be powerless to surmount."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Nature",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Part 3, Chapter 9",
+   "people": [],
+   "words": 2945,
+   "passages": [
+    "One thing only was now to be desired, that his state would allow him to be brought to Granite House.",
+    "It was a piece of cloth, stained and torn, which Spilett immediately brought back to the corral.",
+    "At Jup’s neck hung a small bag, and in this bag was found a little note traced by Neb’s hand."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Negro",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Part 3, Chapter 10",
+   "people": [],
+   "words": 2450,
+   "passages": [
+    "Of the convicts, the dangers which menaced Granite House, the ruins with which the plateau was covered, the colonists thought no longer.",
+    "Once more he looked at his devastated fields, and at the smoke which still rose from the ruins, then he returned to Granite House.",
+    "Fortunately, Pencroft heard nothing of this conversation or he would have gone mad."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -314,6 +1252,84 @@
      "from": 53,
      "from_label": "Part 3, Chapter 11"
     }
+   ],
+   "words": 3004,
+   "passages": [
+    "His appetite returned, and what numberless delicate, savory little dishes Neb prepared for him!",
+    "The young convalescent began to get up in the second week of January, at first for one hour a day, then two, then three.",
+    "Then in a calmer tone, “Do you know, Captain Harding,” said he, “what the ball is which I have rammed into my gun?”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Part 3, Chapter 12",
+   "people": [],
+   "words": 2906,
+   "passages": [
+    "One might have said that a corner from the virgin forests of America or Africa had been transported into this temperate zone.",
+    "Besides, Top, lying on the grass, his head stretched out on his paws, gave no sign of uneasiness.",
+    "“What do you say now?” asked the engineer, turning to the sailor and Spilett."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Neb",
+    "Top"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Part 3, Chapter 13",
+   "people": [],
+   "words": 3459,
+   "passages": [
+    "It was very probable that Ayrton would not be able to throw any light on the circumstances under which the bodies had been found, since he himself was not aware that he was in the corral.",
+    "“Yes, we will search for him,” answered Harding, “but we shall not discover this powerful being who performs such wonders, until he pleases to call us to him!”",
+    "Gideon Spilett, who accompanied him, also heard these distant mutterings, which indicated a revivification of the subterranean fires."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Part 3, Chapter 14",
+   "people": [],
+   "words": 3325,
+   "passages": [
+    "“Unless,” said Pencroft, “our good genius, himself provides us with the means of returning to our country.”",
+    "“But then, Captain Harding,” asked Herbert, “why does Lincoln Island appear to escape the common law?”",
+    "“And what a much bigger book still with all that is not known!” answered Harding."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Bob Harvey",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -327,6 +1343,23 @@
      "from": 57,
      "from_label": "Part 3, Chapter 15"
     }
+   ],
+   "words": 3925,
+   "passages": [
+    "The colonists, warned by the engineer, left their work and gazed in silence at the summit of Mount Franklin.",
+    "They ascended the left bank of the Mercy, reached the plateau, passed the bridge over Creek Glycerine, and advanced through the forest.",
+    "On they went for another quarter of an hour, and a distance of half-a-mile must have been cleared from the mouth of the cave, when Harding’s voice was again heard."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Lord Glenarvan",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -354,6 +1387,23 @@
      "from": 39,
      "from_label": "Part 2, Chapter 17"
     }
+   ],
+   "words": 3173,
+   "passages": [
+    "Cyrus Harding drew near the captain, and Gideon Spilett took his hand—it was of a feverish heat.",
+    "Prince Dakkar, unable to find that death he courted, returned to the mountain fastnesses of Bundelkund.",
+    "But one by one his companions died, and found their last resting-place in their cemetery of coral, in the bed of the Pacific."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Nemo",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mercy",
+    "Nature",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -367,6 +1417,65 @@
      "from": 59,
      "from_label": "Part 3, Chapter 17"
     }
+   ],
+   "words": 2583,
+   "passages": [
+    "“But of what is he dying?” asked Pencroft.",
+    "“You have some last wish to transmit,” said the engineer with emotion, “some souvenir to send to those friends you have left in the mountains of India?”",
+    "Cyrus Harding remained but a few minutes alone with Captain Nemo, and soon recalled his companions; but he said nothing to them of the private matters which the dying man had confided to him."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Nemo",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Neb",
+    "Prince Dakkar"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Part 3, Chapter 18",
+   "people": [],
+   "words": 4506,
+   "passages": [
+    "At break of day the colonists regained in silence the entrance of the cavern, to which they gave the name of “Dakkar Grotto,” in memory of Captain Nemo.",
+    "“The crater is on fire!” said Herbert, who, more active than his companion, first reached the plateau.",
+    "The gate was secured on the outside, and Cyrus Harding, preceding Ayrton, took the narrow path which led westward to the shore."
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Nemo",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Mr. Spilett",
+    "Neb"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Part 3, Chapter 19",
+   "people": [],
+   "words": 4094,
+   "passages": [
+    "The next day, the 8th day of January, after a day and night passed at the corral, where they left all in order, Cyrus Harding and Ayrton arrived at Granite House.",
+    "Towards seven in the morning the position was no longer tenable by the colonists, who accordingly took shelter in the borders of Jacamar Wood.",
+    "“Master,” asked Neb, a few days later, “do you think all this could have happened if Captain Nemo had been still alive?”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Nemo",
+    "Chimneys",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Master Jup",
+    "Mercy",
+    "Nature",
+    "Neb",
+    "Top"
    ]
   },
   {
@@ -387,6 +1496,27 @@
      "from": 62,
      "from_label": "Part 3, Chapter 20"
     }
+   ],
+   "words": 1721,
+   "passages": [
+    "Cyrus Harding was calm, Gideon Spilett more nervous, and Pencroft, a prey to sullen anger, walked to and fro on the rock.",
+    "But they knew only too well from experience that no ships ever visited this part of the Pacific.",
+    "“Ah!” said Pencroft, “it was then he who took our ‘Bonadventure’ and hazarded himself alone to go to Tabor Island!”"
+   ],
+   "mentions": [
+    "Ayrton",
+    "Captain Grant",
+    "Captain John Mangles",
+    "Captain Nemo",
+    "Cyrus Harding",
+    "Gideon Spilett",
+    "Herbert",
+    "Lady Glenarvan",
+    "Lord Glenarvan",
+    "Master Jup",
+    "Mercy",
+    "Neb",
+    "Top"
    ]
   }
  ]

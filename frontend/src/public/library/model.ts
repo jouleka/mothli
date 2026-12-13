@@ -11,6 +11,7 @@
  * comes from after that chapter.** Each person's line is from their section's chapter or earlier,
  * and the sections run in chapter order. */
 
+import { readingQuestions } from "./readingQuestions";
 import { applyReview } from "./editorial";
 
 export type Person = {
@@ -38,6 +39,11 @@ export type CastSection = {
   /** What the book calls it ("Chapter XII", "Letter 4"), or "Chapter 12" counted from its first chapter. */
   label: string;
   people: Person[];
+  /** Exact extracts selected from this edition section alone, in order. */
+  passages?: string[];
+  words?: number;
+  /** Earlier cards whose names turn up again here. */
+  mentions?: string[];
   recap?: string;
   question?: string;
 };
@@ -46,6 +52,7 @@ export type Book = {
   slug: string;
   /** Search description for an editorially reviewed guide. */
   intro?: string;
+  readingQuestion?: string;
   /** Its place by Project Gutenberg downloads among the pages (1 is the most read). */
   rank: number;
   /** When the data was last changed, YYYY-MM-DD. */
@@ -101,7 +108,9 @@ export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const files = import.meta.glob<Book>("./classics/*.json", { eager: true, import: "default" });
 
 /** Every book page, most read first. */
-export const BOOKS: Book[] = Object.values(files).map(applyReview).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
+export const BOOKS: Book[] = Object.values(files).map(book =>
+  applyReview({ ...book, readingQuestion: readingQuestions[book.pg] })
+).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
 
 export const bookPath = (book: Book) => `${LIBRARY_PATH}/${book.slug}`;
 export const coverPath = (book: Book) => `/book-covers/${book.pg}.webp`;
@@ -121,6 +130,10 @@ export function bookDescription(book: Book): string {
   const by = UNITS[unitsOf(book)].by;
   const noun = book.kind ?? "book";
   for (const text of [
+    ...(book.readingQuestion ? [
+      `${book.short} characters, ${by}. Revisit passages, find names and try a book club question. Read free in Mothli.`,
+      `${book.short} characters, ${by}. Look up names and passages without reading ahead. Read free in Mothli.`,
+    ] : []),
     `${book.short} characters, ${by}, with no spoilers: who’s who in ${firstAuthor(book)}’s ${noun} as far as you’ve read. Read it free in Mothli.`,
     `${book.short} characters, ${by}, with no spoilers: who’s who as far as you’ve read. Read it free in Mothli.`,
     `${book.short} characters, ${by}, with no spoilers. Read it free in Mothli.`,
@@ -130,7 +143,13 @@ export function bookDescription(book: Book): string {
 
 /** The title in search results (before " · Mothli"), within about 60 characters. */
 export function bookSearchTitle(book: Book): string {
-  if (book.intro && book.pg === 64317) return "The Great Gatsby Characters and Chapter Recaps";
+  if (book.cast.length && book.cast.every(s => s.recap)) {
+    if (book.cast.length === 1) return book.short + " Characters and Story Recap";
+    const unit = book.units === "scene" ? "Scene" : book.kind === "play" ? "Act" : book.units === "stave" ? "Stave" : book.pg === 1661 ? "Story" : "Chapter";
+    for (const title of [`${book.short} Characters and ${unit} Recaps`, `${book.short} ${unit} Recaps`]) {
+      if (title.length <= 60) return title;
+    }
+  }
   const by = UNITS[unitsOf(book)].title;
   for (const title of [
     `${book.short} Characters: Who’s Who${by} (No Spoilers)`,

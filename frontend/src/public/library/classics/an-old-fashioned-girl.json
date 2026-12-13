@@ -1,7 +1,7 @@
 {
  "slug": "an-old-fashioned-girl",
  "rank": 310,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 2787,
  "title": "An Old-Fashioned Girl",
  "author": "Louisa May Alcott",
@@ -118,6 +118,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4647,
+   "passages": [
+    "And Tom looked as much alarmed as if his sister had proposed to him to escort the wild woman of Australia.",
+    "Fanny went to a fashionable school, where the young ladies were so busy with their French, German, and Italian, that there was no time for good English.",
+    "Pleased with this praise, Polly sang away in a fresh little voice, that went straight to the listener's heart and nestled there."
    ]
   },
   {
@@ -175,6 +181,19 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 4628,
+   "passages": [
+    "“I'M going to school this morning; so come up and get ready,” said Fanny, a day or two after, as she left the late breakfast-table.",
+    "“I'm glad those men are gone; they did worry me so talking, when I wanted to hear,” said Polly, as they rolled away.",
+    "“She won't; don't plague her any more, and she will be good to you when you get into scrapes,” answered Polly, with her arm round Fan."
+   ],
+   "mentions": [
+    "Fanny",
+    "Maud",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -202,6 +221,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4402,
+   "passages": [
+    "Fanny liked it, because she was used to it, and had never known anything better; but Polly had, and often felt like a little wood-bird shut up in a gilded cage.",
+    "“I just won't, then,” returned Tom, with the natural perversity of his tribe.",
+    "“Oh, yes; I'd have a little sweetheart, dear, it's so cunning,” answered Mrs. Shaw."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Maud",
+    "Mr. Shaw",
+    "Mr. Thomas",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -229,6 +264,21 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5113,
+   "passages": [
+    "“Don't be cross, dear, but come and do something nice, it's so dull to-day,” said Fanny, anxious to be friends again, for it was doubly dull without Polly.",
+    "“Why don't he show it then?” muttered Tom, with a half-wistful, half-defiant glance toward the library door, which stood ajar.",
+    "Polly was just going to shrink away, saying, “Oh I can't!” when she remembered that Tom once called her a coward."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Maud",
+    "Mr. Shaw",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -263,6 +313,22 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4946,
+   "passages": [
+    "And Mr. Shaw looked far from pleased as he pulled out the note, and coolly opened it.",
+    "“Now, then, get out of the way if you won't come; I'm going down,” said Tom.",
+    "Fan opened her lips to say something, but not a sound followed, for there stood Polly looking at them with an expression they had never seen before."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Kitty",
+    "Maud",
+    "Miss Maud",
+    "Mr. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -381,6 +447,23 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 9748,
+   "passages": [
+    "“Do put down that stupid book, and let's do something,” said Fanny, after a listless stroll round the room.",
+    "'Draw up the basket and then get me in, for I saw Mr. Cotton in the market, and ran all the way home, so that I might get in before he came.",
+    "“My dear! what a disrespectful way to speak of that great man,” said grandma, shocked at Young America's irreverence."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Frenchman",
+    "Madam Shaw",
+    "Maud",
+    "Mr. Sydney",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -438,6 +521,25 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 5035,
+   "passages": [
+    "“I really must; for I only came to stay a month and here I've been nearly six weeks,” answered Polly, feeling as if she had been absent a year.",
+    "The music struck up, and away they went; Tom hopping one way and Polly the other, in a most ungraceful manner.",
+    "The rest of the evening was to be devoted to the German; and, as Polly knew nothing about it, she established herself in a window recess to watch the mysteries."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Maud",
+    "Miss Polly",
+    "Miss Shaw",
+    "Mr. Shaw",
+    "Mr. Sydney",
+    "Mr. Thomas",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom"
    ]
   },
   {
@@ -486,6 +588,25 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5966,
+   "passages": [
+    "“She is a sensible, brave-hearted girl, and I respect her for doing it,” said Mr. Shaw, emphatically.",
+    "But when I was making my plan, I knew I must have a good name or two to set me going, so I just wrote and asked Mrs. D. if she would help me.",
+    "“Trix; why, did n't you know it?” answered Maud, as if it had been an event of national importance."
+   ],
+   "mentions": [
+    "Belle",
+    "Fan",
+    "Fanny",
+    "Kitty",
+    "Maud",
+    "Mr. Shaw",
+    "Mr. Thomas",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -534,6 +655,28 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 5438,
+   "passages": [
+    "As Fanny's guest she had been, in spite of poverty, kindly received wherever her friend took her, both as child and woman.",
+    "“Did she, really?” and Polly looked up at him, as if she suspected him of inventing the whole thing, out of kindness.",
+    "Mrs. Finn told me she was poor, but a busy, honest, little thing, who did n't mix with the other folks, but lived and worked alone."
+   ],
+   "mentions": [
+    "Ashputtel",
+    "Belle",
+    "Fan",
+    "Fanny",
+    "Mary",
+    "Miss Mills",
+    "Miss Polly",
+    "Miss Shaw",
+    "Mr. Sydney",
+    "Mrs. Davenport",
+    "Mrs. Dodd",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -547,6 +690,30 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 6482,
+   "passages": [
+    "If the afternoon was fair, they took a long walk together over the bridges into the country, or about the city streets full of Sabbath quietude.",
+    "“Don't make such a noise, my head aches dreadfully,” said Fanny, fretfully.",
+    "“Yes,” said Polly, unconsciously giving the strongest stimulus to her brother's hope and courage."
+   ],
+   "mentions": [
+    "Belle",
+    "Clara",
+    "Fan",
+    "Fanny",
+    "Jimmy",
+    "Maud",
+    "Miss Mills",
+    "Mr. Shaw",
+    "Mr. Sydney",
+    "Mrs. Shaw",
+    "Nick",
+    "Polly",
+    "Pug",
+    "Puttel",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -590,6 +757,23 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5383,
+   "passages": [
+    "“Bad news, my dear?” asked Miss Mills, who had just handed the note to Polly as she came in one noon, a few weeks after Jenny's arrival.",
+    "This latter remark caused such a clamor that Fanny called the meeting to order in a most unparliamentary fashion.",
+    "“Do the Biddies all turn out saints in that well regulated family?” asked the irrepressible Trix."
+   ],
+   "mentions": [
+    "Belle",
+    "Fan",
+    "Fanny",
+    "Jane",
+    "Jenny",
+    "Miss Mills",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -624,6 +808,25 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5346,
+   "passages": [
+    "Fortunately she did not have to do violence to her feelings very long, for the first thing Fanny said to her was: “Can you go?”",
+    "“Don't you like it, Polly?” whispered Tom, as they went down stairs together.",
+    "“Any more portraits in your gallery?” asked Sydney, as if he liked to share all the nonsense going."
+   ],
+   "mentions": [
+    "Belle",
+    "Clara",
+    "Fan",
+    "Fanny",
+    "Maud",
+    "Miss Polly",
+    "Mr. Sydney",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -672,6 +875,28 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 5629,
+   "passages": [
+    "“Don't you remember you said Polly would be tired of her teaching and give it up in three months, and I said she would n't?”",
+    "“Now what in the world have you to fret about?” asked Polly, rather anxiously.",
+    "“No, we have had enough of that; women have been called queens a long time, but the kingdom given them is n't worth ruling,” answered Rebecca."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Jane",
+    "Jenny",
+    "Jimmy",
+    "Maud",
+    "Maudie",
+    "Miss Mills",
+    "Miss Shaw",
+    "Mr. Sydney",
+    "Polly",
+    "Syd",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -706,6 +931,29 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 5462,
+   "passages": [
+    "Here Polly leaned back and looked up at the little mirror over the chimney-piece, which was hung so that it reflected the faces of those about the fire.",
+    "This had an especial charm to Polly, for she soon found that this side of his character was not shown to every one.",
+    "Polly did n't say that quite naturally, and Sydney gave her a quick look, as he asked; “Do you get tired of old friends, too, Miss Polly?”"
+   ],
+   "mentions": [
+    "Becky",
+    "Bess",
+    "Fan",
+    "Fanny",
+    "Katy",
+    "Maud",
+    "Maudie",
+    "Miss Mills",
+    "Miss Polly",
+    "Mr. Sydney",
+    "Polly",
+    "Puttel",
+    "Syd",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -726,6 +974,24 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5612,
+   "passages": [
+    "“I don't think I can like anything till I know what the matter is,” answered Maud.",
+    "Presently Tom's voice was heard, apparently asking eager questions, to which brief replies were given.",
+    "“I dare say; I don't know what we are allowed to keep; but not much, I fancy,” and Fan looked as if strung up to sacrifice everything she possessed."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Katy",
+    "Maud",
+    "Maudie",
+    "Mr. Shaw",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -781,6 +1047,27 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3825,
+   "passages": [
+    "This was one of the hardest things they had to bear, and Tom used strong language more than once, when some fine lady came to condole, and went away to gossip.",
+    "“The ball dresses had better be put nicely away till next year,” began Polly, coming to a rainbow colored heap.",
+    "“I wish I had seen Will's face when Maud proposed,” answered Polly, with a nod which answered her friend's speech better than her words."
+   ],
+   "mentions": [
+    "Belle",
+    "Fan",
+    "Fanny",
+    "Jenny",
+    "Jimmy",
+    "Kitty",
+    "Maud",
+    "Mr. Shaw",
+    "Mrs. Davenport",
+    "Mrs. Shaw",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -808,6 +1095,27 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 6373,
+   "passages": [
+    "This dependence of his mother's was Tom's salvation at that crisis of his life; and the gossips, who said softly to one another over their muffins and tea.",
+    "“Hold your tongue; she's coming!” and Tom began to pump as if the house was on fire.",
+    "“I've thought seriously of going to California, Australia, or some out-of-the-way place, where men get rich in a hurry.”"
+   ],
+   "mentions": [
+    "Blanche",
+    "Fan",
+    "Fanny",
+    "Maud",
+    "Mr. Shaw",
+    "Mr. Sydney",
+    "Mrs. Shaw",
+    "Polly",
+    "Queen Elizabeth",
+    "Sir Philip",
+    "Syd",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -828,6 +1136,24 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 4303,
+   "passages": [
+    "“Answer me one question first,” said Fanny, looking as if a sudden fear had come over her.",
+    "But you see Tom always seems so like a boy, and you are more womanly for your age than any girl I know, so I never thought of your caring for him in that way.",
+    "Then the conversation turned to lover number two, and after a long confabulation, Polly gave it as her firm belief that A."
+   ],
+   "mentions": [
+    "Belle",
+    "Fan",
+    "Fanny",
+    "Mary",
+    "Maud",
+    "Mr. Sydney",
+    "Ned",
+    "Polly",
+    "Tom",
+    "Trix"
    ]
   },
   {
@@ -841,6 +1167,24 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 3527,
+   "passages": [
+    "Fanny, as we have seen, was stricken first, and hardly had she been carried safely through the crisis, when Tom returned to swell the list of victims.",
+    "“He did n't say you talked about her most and so we thought” stammered Polly, falling into a sudden flutter.",
+    "It was all so new and strange, I'm afraid I should n't have stood it if it had not been for Ned."
+   ],
+   "mentions": [
+    "Fan",
+    "Fanny",
+    "Jane",
+    "Maud",
+    "Mrs. Shaw",
+    "Ned",
+    "Polly",
+    "Syd",
+    "Tom",
+    "Trix"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "jane-eyre",
  "rank": 11,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1260,
  "title": "Jane Eyre: An Autobiography",
  "author": "Charlotte Brontë",
@@ -84,6 +84,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 1927,
+   "passages": [
+    "Folds of scarlet drapery shut in my view to the right hand; to the left were the clear panes of glass, protecting, but not separating me from the drear November day.",
+    "And I came out immediately, for I trembled at the idea of being dragged forth by the said Jack.",
+    "Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot."
    ]
   },
   {
@@ -148,6 +154,16 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2735,
+   "passages": [
+    "“If you don’t sit still, you must be tied down,” said Bessie.",
+    "All John Reed’s violent tyrannies, all his sisters’ proud indifference, all his mother’s aversion, all the servants’ partiality, turned up in my disturbed mind like a dark deposit in a turbid well.",
+    "In such vault I had been told did Mr. Reed lie buried; and led by this thought to recall his idea, I dwelt on it with gathering dread."
+   ],
+   "mentions": [
+    "Master Reed",
+    "Mrs. Reed"
    ]
   },
   {
@@ -175,6 +191,22 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3189,
+   "passages": [
+    "It was night: a candle burnt on the table; Bessie stood at the bed-foot with a basin in her hand, and a gentleman sat in a chair near my pillow, leaning over me.",
+    "“That’s for you, nurse,” said he; “you can go down; I’ll give Miss Jane a lecture till you come back.”",
+    "“I don’t know: I asked Aunt Reed once, and she said possibly I might have some poor, low relations called Eyre, but she knew nothing about them.”"
+   ],
+   "mentions": [
+    "Abbot",
+    "Bessie",
+    "Georgiana",
+    "Jane Eyre",
+    "Miss Abbot",
+    "Miss Jane",
+    "Mr. Reed",
+    "Mrs. Reed"
    ]
   },
   {
@@ -216,6 +248,24 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5801,
+   "passages": [
+    "Mrs. Reed soon rallied her spirits: she shook me most soundly, she boxed both my ears, and then left me without a word.",
+    "“Benefactress! benefactress!” said I inwardly: “they all call Mrs. Reed my benefactress; if so, a benefactress is a disagreeable thing.”",
+    "It was Bessie, I knew well enough; but I did not stir; her light step came tripping down the path."
+   ],
+   "mentions": [
+    "Abbot",
+    "Aunt Reed",
+    "Bessie",
+    "Eliza",
+    "Georgiana",
+    "Jane Eyre",
+    "Master John",
+    "Miss Jane",
+    "Mr. Lloyd",
+    "Mrs. Reed"
    ]
   },
   {
@@ -250,6 +300,20 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 4986,
+   "passages": [
+    "As we passed Mrs. Reed’s bedroom, she said, “Will you go in and bid Missis good-bye?”",
+    "Business now began: the day’s Collect was repeated, then certain texts of Scripture were said, and to these succeeded a protracted reading of chapters in the Bible, which lasted an hour.",
+    "“Did you say that tall lady was called Miss Temple?”"
+   ],
+   "mentions": [
+    "Bessie",
+    "Jane Eyre",
+    "Miss Jane",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mrs. Reed"
    ]
   },
   {
@@ -265,6 +329,20 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 2902,
+   "passages": [
+    "Before the long hour and a half of prayers and Bible-reading was over, I felt ready to perish with cold.",
+    "Still I felt that Helen Burns considered things by a light invisible to my eyes.",
+    "In her turn, Helen Burns asked me to explain, and I proceeded forthwith to pour out, in my own way, the tale of my sufferings and resentments."
+   ],
+   "mentions": [
+    "Miss Miller",
+    "Miss Scatcherd",
+    "Miss Smith",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mrs. Reed"
    ]
   },
   {
@@ -278,6 +356,22 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 3576,
+   "passages": [
+    "“Your directions shall be attended to, sir,” said Miss Temple.",
+    "“Julia’s hair curls naturally,” returned Miss Temple, still more quietly.",
+    "“Don’t be afraid, Jane, I saw it was an accident; you shall not be punished.”"
+   ],
+   "mentions": [
+    "Helen Burns",
+    "Jane Eyre",
+    "Miss Miller",
+    "Miss Scatcherd",
+    "Miss Smith",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mrs. Reed"
    ]
   },
   {
@@ -291,6 +385,23 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 2989,
+   "passages": [
+    "Now I wept: Helen Burns was not here; nothing sustained me; left to myself I abandoned myself, and my tears watered the boards.",
+    "“I came on purpose to find you, Jane Eyre,” said she; “I want you in my room; and as Helen Burns is with you, she may come too.”",
+    "Well has Solomon said—“Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.”"
+   ],
+   "mentions": [
+    "Helen Burns",
+    "Jane Eyre",
+    "Madame Pierrot",
+    "Miss Miller",
+    "Miss Scatcherd",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mr. Lloyd",
+    "Mrs. Reed"
    ]
   },
   {
@@ -304,6 +415,19 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 3240,
+   "passages": [
+    "On Thursday afternoons (half-holidays) we now took walks, and found still sweeter flowers opening by the wayside, under the hedges.",
+    "But Helen was ill at present: for some weeks she had been removed from my sight to I knew not what room upstairs.",
+    "Miss Temple was not to be seen: I knew afterwards that she had been called to a delirious patient in the fever-room."
+   ],
+   "mentions": [
+    "Helen Burns",
+    "Jane Eyre",
+    "Miss Miller",
+    "Miss Temple",
+    "Mr. Brocklehurst"
    ]
   },
   {
@@ -359,6 +483,22 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4355,
+   "passages": [
+    "From the day she left I was no longer the same: with her was gone every settled feeling, every association that had made Lowood in some degree a home to me.",
+    "The next day she laid the affair before Mr. Brocklehurst, who said that Mrs. Reed must be written to, as she was my natural guardian.",
+    "There was one in the room; Bessie went and opened it, and then asked me to sit down and give her a tune: I played a waltz or two, and she was charmed."
+   ],
+   "mentions": [
+    "Bessie",
+    "Georgiana",
+    "Jane Eyre",
+    "Miss Georgiana",
+    "Miss Jane",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mrs. Reed"
    ]
   },
   {
@@ -428,6 +568,18 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 6456,
+   "passages": [
+    "He hoisted it on to the vehicle, which was a sort of car, and then I got in; before he shut me up, I asked him how far it was to Thornfield.",
+    "Mr. Rochester lay down on a sofa in a pretty room called the salon, and Sophie and I had little beds in another place.",
+    "Mrs. Fairfax was dusting some vases of fine purple spar, which stood on a sideboard."
+   ],
+   "mentions": [
+    "Jane Eyre",
+    "Madame Pierrot",
+    "Mrs. Fairfax",
+    "Mrs. Reed"
    ]
   },
   {
@@ -455,6 +607,19 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 4172,
+   "passages": [
+    "Mrs. Fairfax turned out to be what she appeared, a placid-tempered, kind-natured woman, of competent education and average intelligence.",
+    "“If you are hurt, and want help, sir, I can fetch some one either from Thornfield Hall or from Hay.”",
+    "“I see,” he said, “the mountain will never be brought to Mahomet, so all you can do is to aid Mahomet to go to the mountain; I must beg of you to come here.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Bessie",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Sophie"
    ]
   },
   {
@@ -484,6 +649,36 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 4022,
+   "passages": [
+    "Mr. Rochester, it seems, by the surgeon’s orders, went to bed early that night; nor did he rise soon next morning.",
+    "“The men in green all forsook England a hundred years ago,” said I, speaking as seriously as he had done.",
+    "“Were you happy when you painted these pictures?” asked Mr. Rochester presently."
+   ],
+   "mentions": [
+    "Adèle",
+    "Miss Temple",
+    "Mr. Brocklehurst",
+    "Mr. Rochester",
+    "Mrs. Fairfax"
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [],
+   "words": 4894,
+   "passages": [
+    "“Is Miss Eyre there?” now demanded the master, half rising from his seat to look round to the door, near which I still stood.",
+    "But I don’t mean to flatter you: if you are cast in a different mould to the majority, it is no merit of yours: Nature did it.",
+    "“Justly thought; rightly said, Miss Eyre; and, at this moment, I am paving hell with energy.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Sophie"
    ]
   },
   {
@@ -504,6 +699,20 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 5003,
+   "passages": [
+    "He thought himself her idol, ugly as he was: he believed, as he said, that she preferred his “ taille d’athlète ” to the elegance of the Apollo Belvidere.",
+    "It was not till after I had withdrawn to my own chamber for the night, that I steadily reviewed the tale Mr. Rochester had told me.",
+    "“I think I hear Mrs. Fairfax move, sir,” said I."
+   ],
+   "mentions": [
+    "Adèle",
+    "Jane Eyre",
+    "Leah",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Sophie"
    ]
   },
   {
@@ -559,6 +768,22 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 3736,
+   "passages": [
+    "She said “Good morning, Miss,” in her usual phlegmatic and brief manner; and taking up another ring and more tape, went on with her sewing.",
+    "The cook here turned to me, saying that Mrs. Fairfax was waiting for me: so I departed.",
+    "“You saw her, you say, Mrs. Fairfax: what was she like?”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Bessie",
+    "Jane Eyre",
+    "Leah",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Pilot",
+    "Sophie"
    ]
   },
   {
@@ -669,6 +894,29 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 8053,
+   "passages": [
+    "Mr. Rochester had been absent upwards of a fortnight, when the post brought Mrs. Fairfax a letter.",
+    "As far as person went, she answered point for point, both to my picture and Mrs. Fairfax’s description.",
+    "“Mr. Rochester, I thought you were not fond of children?”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Colonel Dent",
+    "Leah",
+    "Lord Ingram",
+    "Miss Ingram",
+    "Miss Temple",
+    "Mr. Eshton",
+    "Mr. Rochester",
+    "Mrs. Eshton",
+    "Mrs. Fairfax",
+    "Mrs. Poole",
+    "Mrs. Reed",
+    "Pilot",
+    "Sir George Lynn",
+    "Sophie"
    ]
   },
   {
@@ -717,6 +965,71 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 5845,
+   "passages": [
+    "“Miss Ingram is mine, of course,” said he: afterwards he named the two Misses Eshton, and Mrs. Dent.",
+    "The want of his animating influence appeared to be peculiarly felt one day that he had been summoned to Millcote on business, and was not likely to return till late.",
+    "“I have a curiosity to hear my fortune told: therefore, Sam, order the beldame forward.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Blanche",
+    "Colonel Dent",
+    "Frederick Lynn",
+    "Lady Ingram",
+    "Lord Ingram",
+    "Louisa",
+    "Mary Ingram",
+    "Miss Ingram",
+    "Mr. Eshton",
+    "Mr. Rochester",
+    "Mrs. Dent",
+    "Mrs. Eshton",
+    "Mrs. Fairfax",
+    "Pilot",
+    "Sir George Lynn"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [],
+   "words": 3764,
+   "passages": [
+    "The library looked tranquil enough as I entered it, and the Sibyl—if Sibyl she were—was seated snugly enough in an easy-chair at the chimney-corner.",
+    "“But, mother, I did not come to hear Mr. Rochester’s fortune: I came to hear my own; and you have told me nothing of it.”",
+    "Mr. Mason stood near the fire, talking to Colonel and Mrs. Dent, and appeared as merry as any of them."
+   ],
+   "mentions": [
+    "Jane Eyre",
+    "Miss Ingram",
+    "Mr. Mason",
+    "Mr. Rochester",
+    "Mrs. Dent",
+    "Mrs. Poole"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [],
+   "words": 5762,
+   "passages": [
+    "And the door at the end of the gallery opened, and Mr. Rochester advanced with a candle: he had just descended from the upper storey.",
+    "Mr. Rochester opened the shirt of the wounded man, whose arm and shoulder were bandaged: he sponged away blood, trickling fast down.",
+    "“And it has made you look pale—were you afraid when I left you alone with Mason?”"
+   ],
+   "mentions": [
+    "Colonel Dent",
+    "Jane Eyre",
+    "Louisa",
+    "Miss Ingram",
+    "Misses Eshton",
+    "Mr. Mason",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Pilot"
    ]
   },
   {
@@ -751,6 +1064,35 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 8740,
+   "passages": [
+    "The next day Bessie was sent for home to the deathbed of her little sister.",
+    "“You shall go into the breakfast-room first,” said Bessie, as she preceded me through the hall; “the young ladies will be there.”",
+    "“Is that a portrait of some one you know?” asked Eliza, who had approached me unnoticed."
+   ],
+   "mentions": [
+    "Abbot",
+    "Adèle",
+    "Aunt Reed",
+    "Bessie",
+    "Eliza",
+    "Georgiana",
+    "Helen Burns",
+    "Jane Eyre",
+    "Miss Georgiana",
+    "Miss Ingram",
+    "Miss Reed",
+    "Misses Eshton",
+    "Missis",
+    "Mr. Brocklehurst",
+    "Mr. John",
+    "Mr. Reed",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Leaven",
+    "Mrs. Reed",
+    "Sir George Lynn"
    ]
   },
   {
@@ -771,6 +1113,25 @@
      "from": 22,
      "from_label": "Chapter XXII"
     }
+   ],
+   "words": 2888,
+   "passages": [
+    "At last I saw Georgiana off; but now it was Eliza’s turn to request me to stay another week.",
+    "They are making hay, too, in Thornfield meadows: or rather, the labourers are just quitting their work, and returning home with their rakes on their shoulders, now, at the hour I arrive.",
+    "“Pass, Janet,” said he, making room for me to cross the stile: “go up home, and stay your weary little wandering feet at a friend’s threshold.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Eliza",
+    "Georgiana",
+    "Gibson",
+    "Jane Eyre",
+    "Leah",
+    "Miss Ingram",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Reed",
+    "Sophie"
    ]
   },
   {
@@ -786,6 +1147,20 @@
      "from": 23,
      "from_label": "Chapter XXIII"
     }
+   ],
+   "words": 3892,
+   "passages": [
+    "“Look at his wings,” said he, “he reminds me rather of a West Indian insect; one does not often see so large and gay a night-rover in England; there! he is flown.”",
+    "When I did speak, it was only to express an impetuous wish that I had never been born, or never come to Thornfield.",
+    "Mr. Rochester came thrice to my door in the course of it, to ask if I was safe and tranquil: and that was comfort, that was strength for anything."
+   ],
+   "mentions": [
+    "Adèle",
+    "Blanche",
+    "Jane Eyre",
+    "Miss Ingram",
+    "Mr. Rochester",
+    "Mrs. Fairfax"
    ]
   },
   {
@@ -799,6 +1174,44 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 7113,
+   "passages": [
+    "“Yes, Mrs. Rochester,” said he; “young Mrs. Rochester—Fairfax Rochester’s girl-bride.”",
+    "Now, can you tell me whether it is actually true that Mr. Rochester has asked you to marry him?",
+    "Do you remember what you said of Céline Varens?—of the diamonds, the cashmeres you gave her?"
+   ],
+   "mentions": [
+    "Adèle",
+    "Céline",
+    "Jane Eyre",
+    "Miss Ingram",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Reed",
+    "Mrs. Rochester",
+    "Pilot"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 4995,
+   "passages": [
+    "Mr. Rochester had himself written the direction, “Mrs. Rochester, —— Hotel, London,” on each: I could not persuade myself to affix them, or to have them affixed.",
+    "“And on my part likewise,” he returned, “I have settled everything; and we shall leave Thornfield to-morrow, within half-an-hour after our return from church.”",
+    "“Does not Sophie sleep with Adèle in the nursery?” he asked, as I lit my candle."
+   ],
+   "mentions": [
+    "Adèle",
+    "Jane Eyre",
+    "Leah",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Rochester",
+    "Pilot",
+    "Sophie"
    ]
   },
   {
@@ -814,6 +1227,24 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 4231,
+   "passages": [
+    "Mr. Rochester heard, but heeded not: he stood stubborn and rigid, making no movement but to possess himself of my hand.",
+    "The second stranger, who had hitherto lingered in the background, now drew near; a pale face looked over the solicitor’s shoulder—yes, it was Mason himself.",
+    "“Keep out of the way,” said Mr. Rochester, thrusting her aside: “she has no knife now, I suppose, and I’m on my guard.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Jane Eyre",
+    "Leah",
+    "Mr. Eyre",
+    "Mr. Mason",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Poole",
+    "Mrs. Rochester",
+    "Sophie"
    ]
   },
   {
@@ -841,6 +1272,23 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 11072,
+   "passages": [
+    "But the answer my mind gave—“Leave Thornfield at once”—was so prompt, so dread, that I stopped my ears.",
+    "My father and my brother Rowland knew all this; but they thought only of the thirty thousand pounds, and joined in the plot against me.",
+    "Mr. Rochester, reading my countenance, saw I had done so."
+   ],
+   "mentions": [
+    "Adèle",
+    "Blanche",
+    "Céline",
+    "Jane Eyre",
+    "Mr. Mason",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Poole",
+    "Mrs. Rochester"
    ]
   },
   {
@@ -861,6 +1309,17 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 6853,
+   "passages": [
+    "Remembering what it was—what countless systems there swept space like a soft trace of light—I felt the might and strength of God.",
+    "Because I know, or believe, Mr. Rochester is living: and then, to die of want and cold is a fate to which nature cannot submit passively.",
+    "He had been a bit ailing like the day before, but naught to signify; and when Mr. St. John asked if he would like either o’ ye to be sent for, he fair laughed at him."
+   ],
+   "mentions": [
+    "Jane Eyre",
+    "Mary Ingram",
+    "Mr. Rochester"
    ]
   },
   {
@@ -895,6 +1354,20 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 4531,
+   "passages": [
+    "Mr. St. John came but once: he looked at me, and said my state of lethargy was the result of reaction from excessive and protracted fatigue.",
+    "Old Mr. Rivers, she said, was a plain man enough, but a gentleman, and of as ancient a family as could be found.",
+    "Mr. Rivers now closed his book, approached the table, and, as he took a seat, fixed his blue pictorial-looking eyes full on me."
+   ],
+   "mentions": [
+    "Hannah",
+    "Jane Eyre",
+    "Mary Ingram",
+    "Mr. Brocklehurst",
+    "Mr. Oliver",
+    "Robert"
    ]
   },
   {
@@ -908,6 +1381,20 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 3695,
+   "passages": [
+    "Mr. St. John had said nothing to me yet about the employment he had promised to obtain for me; yet it became urgent that I should have a vocation of some kind.",
+    "St. John said these words as he pronounced his sermons, with a quiet, deep voice; with an unflushed cheek, and a coruscating radiance of glance.",
+    "“Only it forces rather strongly on the mind the picture of what might have been ,” said Mr. Rivers, “and contrasts it somewhat too vividly with what is .”"
+   ],
+   "mentions": [
+    "Diana",
+    "Hannah",
+    "Jane Eyre",
+    "Mary Ingram",
+    "Mr. Oliver",
+    "Mr. Rivers"
    ]
   },
   {
@@ -921,6 +1408,20 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 3092,
+   "passages": [
+    "God directed me to a correct choice: I thank His providence for the guidance!",
+    "“Do you think you shall like Morton?” she asked of me, with a direct and naïve simplicity of tone and manner, pleasing, if child-like.",
+    "“Poor Carlo loves me,” said she. “ He is not stern and distant to his friends; and if he could speak, he would not be silent.”"
+   ],
+   "mentions": [
+    "Diana",
+    "Mary Ingram",
+    "Miss Oliver",
+    "Mr. Oliver",
+    "Mr. Rivers",
+    "Mr. Rochester"
    ]
   },
   {
@@ -934,6 +1435,19 @@
      "from": 32,
      "from_label": "Chapter XXXII"
     }
+   ],
+   "words": 4557,
+   "passages": [
+    "She generally came at the hour when Mr. Rivers was engaged in giving his daily catechising lesson.",
+    "Mastering some hesitation, he answered, “Miss Oliver, I presume.”",
+    "“You tremble and become flushed whenever Miss Oliver enters the schoolroom.”"
+   ],
+   "mentions": [
+    "Adèle",
+    "Miss Oliver",
+    "Mr. Oliver",
+    "Mr. Rivers",
+    "Mr. Rochester"
    ]
   },
   {
@@ -954,6 +1468,26 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 4768,
+   "passages": [
+    "When Mr. St. John went, it was beginning to snow; the whirling storm continued all night.",
+    "“Merely to tell you that your uncle, Mr. Eyre of Madeira, is dead; that he has left you all his property, and that you are now rich—merely that—nothing more.”",
+    "“Tell me where I can get you a glass of water,” said St. John; “you must really make an effort to tranquillise your feelings.”"
+   ],
+   "mentions": [
+    "Diana",
+    "Hannah",
+    "Jane Eyre",
+    "Mary Ingram",
+    "Miss Jane",
+    "Miss Oliver",
+    "Mr. Briggs",
+    "Mr. Eyre",
+    "Mr. Oliver",
+    "Mr. Rivers",
+    "Mr. Rochester",
+    "Mrs. Reed"
    ]
   },
   {
@@ -983,6 +1517,66 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 9225,
+   "passages": [
+    "“Do you consider you have got your reward for a season of exertion?” asked Mr. Rivers, when they were gone.",
+    "St. John was not a man to be lightly refused: you felt that every impression made on him, either for pain or pleasure, was deep-graved and permanent.",
+    "“St. John,” I returned, “I regard you as a brother—you, me as a sister: so let us continue.”"
+   ],
+   "mentions": [
+    "Diana",
+    "Hannah",
+    "Jane Eyre",
+    "Mary Ingram",
+    "Miss Oliver",
+    "Mr. Briggs",
+    "Mr. Rivers",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Rosamond"
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [],
+   "words": 4314,
+   "passages": [
+    "“And now you recall your promise, and will not go to India at all, I presume?” said he, after a considerable pause.",
+    "On re-entering the parlour, I found Diana standing at the window, looking very thoughtful.",
+    "Diana and Mary having kissed him, left the room—in compliance, I think, with a whispered hint from him: I tendered my hand, and wished him a pleasant journey."
+   ],
+   "mentions": [
+    "Diana",
+    "Jane Eyre",
+    "Mary Ingram",
+    "Mr. Rochester"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 3895,
+   "passages": [
+    "He took the way over the misty moors in the direction of Whitcross—there he would meet the coach.",
+    "The grim blackness of the stones told by what fate the Hall had fallen—by conflagration: but how kindled?",
+    "Since he was not in the grave, I could bear, I thought, to learn that he was at the Antipodes."
+   ],
+   "mentions": [
+    "Adèle",
+    "Diana",
+    "Jane Eyre",
+    "Leah",
+    "Mary Ingram",
+    "Miss Adèle",
+    "Mr. Carter",
+    "Mr. Edward",
+    "Mr. Rochester",
+    "Mrs. Fairfax",
+    "Mrs. Poole",
+    "Mrs. Rochester"
    ]
   },
   {
@@ -1003,6 +1597,20 @@
      "from": 34,
      "from_label": "Chapter XXXIV"
     }
+   ],
+   "words": 7411,
+   "passages": [
+    "The caged eagle, whose gold-ringed eyes cruelty has extinguished, might look as looked that sightless Samson.",
+    "Perhaps I had too rashly over-leaped conventionalities; and he, like St. John, saw impropriety in my inconsiderateness.",
+    "“I never thought of it, before; but you certainly are rather like Vulcan, sir.”"
+   ],
+   "mentions": [
+    "Jane Eyre",
+    "John Rivers",
+    "Mary Ingram",
+    "Mr. Rochester",
+    "Pilot",
+    "Rosamond"
    ]
   },
   {
@@ -1030,6 +1638,21 @@
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }
+   ],
+   "words": 1811,
+   "passages": [
+    "Mr. Rochester told me to give you and Mary this.",
+    "Literally, I was (what he often called me) the apple of his eye.",
+    "As to St. John Rivers, he left England: he went to India."
+   ],
+   "mentions": [
+    "Adèle",
+    "Diana",
+    "Jane Eyre",
+    "John Rivers",
+    "Mary Ingram",
+    "Mr. Edward",
+    "Mr. Rochester"
    ]
   }
  ]

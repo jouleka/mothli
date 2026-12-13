@@ -1,7 +1,7 @@
 {
  "slug": "anthem",
  "rank": 151,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1250,
  "title": "Anthem",
  "author": "Ayn Rand",
@@ -73,6 +73,12 @@
      "from": 1,
      "from_label": "Part One"
     }
+   ],
+   "words": 5033,
+   "passages": [
+    "And those times passed away, when men saw the Great Truth which is this: that all men are one and that there is no will save the will of all men together.",
+    "The Council of Vocations came on the first day of spring, and they sat in the great hall.",
+    "We were gathering the papers and the rags which the wind had blown from the Theatre, when we saw an iron bar among the weeds."
    ]
   },
   {
@@ -86,6 +92,18 @@
      "from": 1,
      "from_label": "Part One"
     }
+   ],
+   "words": 3166,
+   "passages": [
+    "This is the time each spring when all the men older than twenty and all the women older than eighteen are sent for one night to the City Palace of Mating.",
+    "“Are Street Sweepers sent to different parts of the City or do they always work in the same places?”",
+    "We have heard that there are many Uncharted Forests over the land, among the Cities."
+   ],
+   "mentions": [
+    "City",
+    "Council",
+    "Ones",
+    "Street Sweepers"
    ]
   },
   {
@@ -99,6 +117,43 @@
      "from": 1,
      "from_label": "Part One"
     }
+   ],
+   "words": 692,
+   "passages": [
+    "The Council of Scholars has said that we all know the things which exist and therefore the things which are not known by all do not exist.",
+    "We do not understand them, but we think that the men of the Unmentionable Times had known our power of the sky, and these things had some relation to it."
+   ],
+   "mentions": [
+    "Council",
+    "Equality"
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Part Four",
+   "people": [],
+   "words": 535,
+   "passages": [
+    "But the Golden One stood alone at the hedge, waiting.",
+    "And the Golden One stepped back, and stood looking upon their hands in wonder."
+   ],
+   "mentions": [
+    "Equality"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Part Five",
+   "people": [],
+   "words": 765,
+   "passages": [
+    "We can light our tunnel, and the City, and all the Cities of the world with nothing save metal and wires.",
+    "We need all our time, we need the work rooms of the Home of the Scholars, we want the help of our brother Scholars and their wisdom joined to ours."
+   ],
+   "mentions": [
+    "City",
+    "Council",
+    "Scholars"
    ]
   },
   {
@@ -112,6 +167,19 @@
      "from": 6,
      "from_label": "Part Six"
     }
+   ],
+   "words": 1047,
+   "passages": [
+    "When the Council of the Home questioned us, we looked upon the faces of the Council, but there was no curiosity in those faces, and no anger, and no mercy.",
+    "The door opened twice each day, once for the men who brought us bread and water, and once for the Judges.",
+    "There is no reason to have guards, for men have never defied the Councils so far as to escape from whatever place they were ordered to be."
+   ],
+   "mentions": [
+    "City",
+    "Council",
+    "Equality",
+    "Scholars",
+    "Street Sweepers"
    ]
   },
   {
@@ -146,6 +214,67 @@
      "from": 7,
      "from_label": "Part Seven"
     }
+   ],
+   "words": 1829,
+   "passages": [
+    "No men stopped us, for there were none about from the Palace of Corrective Detention, and the others knew nothing.",
+    "It took fifty years to secure the approval of all the Councils for the Candle, and to decide upon the number needed, and to re-fit the Plans so as to make candles instead of torches.",
+    "We had not thought of coming here, but our legs had carried our wisdom, and our legs had brought us to the Uncharted Forest against our will."
+   ],
+   "mentions": [
+    "City",
+    "Council",
+    "Equality",
+    "Scholars"
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Part Eight",
+   "people": [],
+   "words": 739,
+   "passages": [
+    "We thought suddenly that we could lie thus as long as we wished, and we laughed aloud at the thought.",
+    "We are writing this on the paper we had hidden in our tunic together with the written pages we had brought for the World Council of Scholars, but never given to them."
+   ],
+   "mentions": [
+    "Council",
+    "Scholars"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Part Nine",
+   "people": [],
+   "words": 1322,
+   "passages": [
+    "We leapt forward, we ran to them, and we stood looking upon the Golden One.",
+    "But each day added to the chain of days between us and the City is like an added blessing.",
+    "But the only things which taught us joy were the power we created in our wires, and the Golden One."
+   ],
+   "mentions": [
+    "City"
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Part Ten",
+   "people": [],
+   "words": 1340,
+   "passages": [
+    "We both knew it without words: this house was left from the Unmentionable Times.",
+    "So we walked to the door, and we threw it open, and we stepped together into the house of the Unmentionable Times.",
+    "When we had seen all the rooms of the house, we looked at the Golden One and we both knew the thought in our minds."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part Eleven",
+   "people": [],
+   "words": 878,
+   "passages": [
+    "It is my eyes which see, and the sight of my eyes grants beauty to the earth.",
+    "For the word “We” must never be spoken, save by one’s choice and as a second thought."
    ]
   },
   {
@@ -159,6 +288,18 @@
      "from": 2,
      "from_label": "Part Two"
     }
+   ],
+   "words": 1755,
+   "passages": [
+    "Then I called the Golden One, and I told her what I had read and what I had learned.",
+    "Perhaps, later, some men had been born with the mind and the courage to recover these things which were lost; perhaps these men came before the Councils of Scholars.",
+    "And all my brothers, and the Councils of my brothers, will hear of it, but they will be impotent against me."
+   ],
+   "mentions": [
+    "City",
+    "International",
+    "Scholars",
+    "Solidarity"
    ]
   }
  ]

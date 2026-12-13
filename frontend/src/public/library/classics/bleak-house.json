@@ -1,7 +1,7 @@
 {
  "slug": "bleak-house",
  "rank": 118,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 1023,
  "title": "Bleak House",
  "author": "Charles Dickens",
@@ -75,6 +75,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 2588,
+   "passages": [
+    "Michaelmas term lately over, and the Lord Chancellor sitting in Lincoln’s Inn Hall.",
+    "Scores of persons have deliriously found themselves made parties in Jarndyce and Jarndyce without knowing how or why; whole families have inherited legendary hatreds with the suit.",
+    "“Several members of the bar are still to be heard, I believe?” says the Chancellor with a slight smile."
    ]
   },
   {
@@ -118,6 +124,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 2877,
+   "passages": [
+    "My Lady Dedlock has returned to her house in town for a few days previous to her departure for Paris, where her ladyship intends to stay some weeks, after which her movements are uncertain.",
+    "He has a general opinion that the world might get on without hills but would be done up without Dedlocks.",
+    "There is an air of prescription about him which is always agreeable to Sir Leicester; he receives it as a kind of tribute."
+   ],
+   "mentions": [
+    "Lord Chancellor"
    ]
   },
   {
@@ -192,6 +207,16 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 7828,
+   "passages": [
+    "She went to church three times every Sunday, and to morning prayers on Wednesdays and Fridays, and to lectures whenever there were lectures; and never missed.",
+    "This interview took place at Windsor, where I had passed (as far as I knew) my whole life.",
+    "So Mr. Kenge gave me his arm and we went round the corner, under a colonnade, and in at a side door."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lord Chancellor"
    ]
   },
   {
@@ -263,6 +288,20 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4869,
+   "passages": [
+    "“Perhaps Mr. Carstone—or Miss Clare—” But no, they knew nothing whatever about Mrs. Jellyby.",
+    "Mrs. Jellyby merely added, with the serene composure with which she said everything, “Go along, you naughty Peepy!” and fixed her fine eyes on Africa again.",
+    "Shaking her golden hair, Ada turned her eyes upon me with such laughing wonder that I was full of wonder too, partly at her beauty, partly at her surprise."
+   ],
+   "mentions": [
+    "Chancery",
+    "Esther Summerson",
+    "Miss Clare",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Richard Carstone"
    ]
   },
   {
@@ -285,6 +324,26 @@
      "from": 5,
      "from_label": "Chapter V"
     }
+   ],
+   "words": 5666,
+   "passages": [
+    "But before we met the cook, we met Richard, who was dancing up and down Thavies Inn to warm his feet.",
+    "“My landlord, Krook,” said the little old lady, condescending to him from her lofty station as she presented him to us.",
+    "Richard, answering what he saw in Ada’s compassionate eyes, took the opportunity of laying some money, softly and unobserved, on the chimney-piece."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Esther Summerson",
+    "Lord Chancellor",
+    "Miss Jellyby",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Quale",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Richard Carstone"
    ]
   },
   {
@@ -338,6 +397,22 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 8655,
+   "passages": [
+    "Quite at Home The day had brightened very much, and still brightened as we went westward.",
+    "When we went downstairs, we were presented to Mr. Skimpole, who was standing before the fire telling Richard how fond he used to be, in his school-time, of football.",
+    "“Did you know this morning, now, that you were coming out on this errand?” said Mr. Skimpole."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Esther Summerson",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Richard Carstone"
    ]
   },
   {
@@ -388,6 +463,19 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 4217,
+   "passages": [
+    "Her progress in the family began in the time of the last Sir Leicester and originated in the still-room.",
+    "“If you please, he told ME that!” says Rosa.",
+    "It is said that she had relations among King Charles’s enemies, that she was in correspondence with them, and that she gave them information."
+   ],
+   "mentions": [
+    "Esther Summerson",
+    "Lady Dedlock",
+    "Mr. Guppy",
+    "Mr. Tulkinghorn",
+    "Sir Leicester"
    ]
   },
   {
@@ -457,6 +545,27 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 8271,
+   "passages": [
+    "When my great uncle, poor Tom Jarndyce, began to think of it, it was the beginning of the end!",
+    "We were therefore curious to see Mrs. Pardiggle, suspecting her to be a type of the former class, and were glad when she called one day with her five young sons.",
+    "We were much relieved, under these circumstances, when Mrs. Pardiggle left off."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "John Jarndyce",
+    "Lord Chancellor",
+    "Miss Clare",
+    "Mr. Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Kenge",
+    "Mrs. Jellyby",
+    "Richard Carstone",
+    "Rick"
    ]
   },
   {
@@ -494,6 +603,28 @@
      "from": 9,
      "from_label": "Chapter IX"
     }
+   ],
+   "words": 6231,
+   "passages": [
+    "Generally in the afternoons, and always in the evenings, Richard gave us his company.",
+    "“There never was such an infernal cauldron as that Chancery on the face of the earth!” said Mr. Boythorn.",
+    "“Shan’t I give you a piece of anything at all, miss?” said Mr. Guppy, hurriedly drinking off a glass of wine."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Lady Dedlock",
+    "Lord Chancellor",
+    "Miss Clare",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Richard Carstone",
+    "Rick",
+    "Sir Leicester"
    ]
   },
   {
@@ -528,6 +659,18 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 4187,
+   "passages": [
+    "That voice, appearing to proceed from Mrs. Snagsby alone, is heard in Cook’s Court very often.",
+    "Mr. Tulkinghorn goes, as the crow came—not quite so straight, but nearly—to Cook’s Court, Cursitor Street.",
+    "He goes a short way, turns back, comes again to the shop of Mr. Krook, and enters it straight."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lady Jane",
+    "Mr. Krook",
+    "Mr. Tulkinghorn"
    ]
   },
   {
@@ -569,6 +712,20 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5830,
+   "passages": [
+    "Mr. Tulkinghorn, for some new reason that he has, does not await his return in the room, but on the stairs outside.",
+    "Mr. Snagsby’s suggestion is the practical suggestion after all, and the beadle must be called in.",
+    "Why, Mrs. Piper has a good deal to say, chiefly in parentheses and without punctuation, but not much to tell."
+   ],
+   "mentions": [
+    "Chancery",
+    "Mr. Krook",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mrs. Snagsby",
+    "Snagsby"
    ]
   },
   {
@@ -624,6 +781,22 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 5521,
+   "passages": [
+    "On the Watch It has left off raining down in Lincolnshire at last, and Chesney Wold has taken heart.",
+    "By day guns and voices are heard ringing in the woods, horsemen and carriages enliven the park roads, servants and hangers-on pervade the village and the Dedlock Arms.",
+    "“I think the less said—” “Pray, Sir Leicester, let me hear the story out” (it is my Lady speaking)."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lady Dedlock",
+    "Mr. Boythorn",
+    "Mr. Tulkinghorn",
+    "Mrs. Rouncewell",
+    "Rosa",
+    "Sir Leicester",
+    "Watt"
    ]
   },
   {
@@ -690,6 +863,26 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 6007,
+   "passages": [
+    "When Mr. Jarndyce doubted whether he might not already be too old to enter the Navy, Richard said he had thought of that, and perhaps he was.",
+    "We were to be “merely a family party,” Mrs. Badger’s note said; and we found no lady there but Mrs. Badger herself.",
+    "“But now I have told you, you don’t think it wrong of me, do you?” returned Ada."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "John Jarndyce",
+    "Lord Chancellor",
+    "Mr. Boythorn",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Richard Carstone",
+    "Rick"
    ]
   },
   {
@@ -733,6 +926,34 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 8517,
+   "passages": [
+    "Deportment Richard left us on the very next evening to begin his new career, and committed Ada to my charge with great love for her and great trust in me.",
+    "Prince Turveydrop then tinkled the strings of his kit with his fingers, and the young ladies stood up to dance.",
+    "“Besides, it’s not as if I was an accomplished girl who had any right to give herself airs,” said Caddy."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "Joy",
+    "Lord Chancellor",
+    "Miss Clare",
+    "Miss Flite",
+    "Miss Jellyby",
+    "Mr. Badger",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Quale",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Richard Carstone"
    ]
   },
   {
@@ -776,6 +997,26 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 6277,
+   "passages": [
+    "Mrs. Pardiggle came one day for a subscription to something, and with her, Mr. Quale.",
+    "“Is it Gridley that’s wanted?” he said, fixing his eyes on me with an angry stare.",
+    "“May be so, sir, may be so,” returned the other, taking Tom upon his knee and waving him off impatiently."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Lord Chancellor",
+    "Mr. Boythorn",
+    "Mr. Gusher",
+    "Mr. Jarndyce",
+    "Mr. Quale",
+    "Mr. Tulkinghorn",
+    "Mrs. Jellyby",
+    "Mrs. Pardiggle"
    ]
   },
   {
@@ -789,6 +1030,25 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 3489,
+   "passages": [
+    "Jo’s ideas of a criminal trial, or a judge, or a bishop, or a government, or that inestimable jewel to him (if he only knew it) the Constitution, should be strange!",
+    "In his chambers Mr. Tulkinghorn sits meditating an application to the nearest magistrate to-morrow morning for a warrant.",
+    "The Mercury in powder is in no want of society to-night, for my Lady goes to a grand dinner and three or four balls."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lady Dedlock",
+    "Lord Coodle",
+    "Mr. Boythorn",
+    "Mr. Gridley",
+    "Mr. Krook",
+    "Mr. Tulkinghorn",
+    "Mrs. Rouncewell",
+    "Rosa",
+    "Sir Leicester",
+    "Sir Thomas Doodle"
    ]
   },
   {
@@ -809,6 +1069,33 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5650,
+   "passages": [
+    "“Remarkable assemblies those, Miss Summerson,” said Mr. Badger reverentially.",
+    "That is, you know,” said Richard, relapsing into doubt, “if it really is worth-while, after all, to make such a disturbance about nothing particular!",
+    "“Do they look like that sort of thing?” said Ada, coming laughingly behind me and clasping me merrily round the waist."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Captain Swosser",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "John Jarndyce",
+    "Miss Clare",
+    "Miss Flite",
+    "Mr. Badger",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Woodcourt",
+    "Mrs. Badger",
+    "Mrs. Shipton",
+    "Professor Dingo",
+    "Richard Carstone",
+    "Rick",
+    "Royal Navy"
    ]
   },
   {
@@ -831,6 +1118,29 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 7056,
+   "passages": [
+    "As soon as he had it in his power to leave Mr. Badger at any moment, he began to doubt whether he wanted to leave him at all.",
+    "“How then?” said Mr. Skimpole with an appearance of the utmost simplicity and candour.",
+    "Upon the Saturday we sat here, Mr. Jarndyce, Ada, and I, until we heard thunder muttering in the distance and felt the large raindrops rattle through the leaves."
+   ],
+   "mentions": [
+    "Ada",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Lady Dedlock",
+    "Lord Chancellor",
+    "Mademoiselle Hortense",
+    "Miss Clare",
+    "Mr. Badger",
+    "Mr. Boythorn",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Rouncewell",
+    "Mrs. Skimpole",
+    "Richard Carstone",
+    "Sir Leicester"
    ]
   },
   {
@@ -865,6 +1175,25 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 5382,
+   "passages": [
+    "Westminster Hall itself is a shady solitude where nightingales might sing, and a tenderer class of suitors than is usually found there, walk.",
+    "When I took him into custody up in Holborn, he said you knew him.",
+    "During the progress of this keen encounter, the vessel Chadband, being merely engaged in the oil trade, gets aground and waits to be floated off."
+   ],
+   "mentions": [
+    "Chancery",
+    "Esther Summerson",
+    "Holborn",
+    "Jo",
+    "Mr. Guppy",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Snagsby",
+    "Mrs. Snagsby",
+    "Snagsby",
+    "Swills"
    ]
   },
   {
@@ -901,6 +1230,27 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5628,
+   "passages": [
+    "Whether Young Smallweed (metaphorically called Small and eke Chick Weed, as it were jocularly to express a fledgling) was ever a boy is much doubted in Lincoln’s Inn.",
+    "This has brought me into communication with Krook and into a knowledge of his house and his habits.",
+    "“I assure you we found it so,” says Mr. Guppy."
+   ],
+   "mentions": [
+    "Chancery",
+    "John Jarndyce",
+    "Lord Chancellor",
+    "Miss Flite",
+    "Mr. Guppy",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Snagsby",
+    "Mrs. Perkins",
+    "Mrs. Piper",
+    "Mrs. Snagsby",
+    "Richard Carstone",
+    "Snagsby"
    ]
   },
   {
@@ -970,6 +1320,17 @@
      "from": 21,
      "from_label": "Chapter XXI"
     }
+   ],
+   "words": 6868,
+   "passages": [
+    "Judy never owned a doll, never heard of Cinderella, never played at any game.",
+    "All this, however, is so common in the Smallweed family circle that it produces no impression.",
+    "Then he dismisses her, lights his pipe, and drinks to Mr. Smallweed’s friend in the city—the one solitary flight of that esteemed old gentleman’s imagination."
+   ],
+   "mentions": [
+    "Charley",
+    "Mr. Guppy",
+    "Mr. Smallweed"
    ]
   },
   {
@@ -999,6 +1360,23 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 5158,
+   "passages": [
+    "“Will you run over, once again, what the boy said?” asks Mr. Tulkinghorn, putting his hands into the pockets of his rusty smallclothes and leaning quietly back in his chair.",
+    "At last there is a lair found out where Toughy, or the Tough Subject, lays him down at night; and it is thought that the Tough Subject may be Jo.",
+    "As Mr. Snagsby blows his nose and coughs his cough of sympathy, a step is heard without."
+   ],
+   "mentions": [
+    "Frenchwoman",
+    "Guster",
+    "Jo",
+    "Mademoiselle Hortense",
+    "Mr. Gridley",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mrs. Snagsby",
+    "Snagsby"
    ]
   },
   {
@@ -1019,6 +1397,36 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 7347,
+   "passages": [
+    "Esther’s Narrative We came home from Mr. Boythorn’s after six pleasant weeks.",
+    "Recalling how he had just now placed Messrs. Kenge and Carboy in the same category with Mr. Badger, I asked him when he intended to be articled in Lincoln’s Inn.",
+    "“My children,” said Mr. Turveydrop, paternally encircling Caddy with his left arm as she sat beside him, and putting his right hand gracefully on his hip."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Charley",
+    "Esther Summerson",
+    "Flite",
+    "Lady Dedlock",
+    "Miss Clare",
+    "Miss Flite",
+    "Miss Jellyby",
+    "Mr. Badger",
+    "Mr. Boythorn",
+    "Mr. Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Kenge",
+    "Mr. Quale",
+    "Mr. Turveydrop",
+    "Mrs. Blinder",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Prince Regent",
+    "Richard Carstone"
    ]
   },
   {
@@ -1032,6 +1440,35 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 7379,
+   "passages": [
+    "We went in and found Richard, whom we had last seen in high spirits, leaning on the chimney-piece looking mortified and angry.",
+    "“Why, he began by being a small Shropshire farmer before they made a baited bull of him,” said Mr. George.",
+    "Mr. Bucket agreeing, they went away to the further end of the gallery, leaving us sitting and standing by a table covered with guns."
+   ],
+   "mentions": [
+    "Ada",
+    "Bucket",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "Flite",
+    "John Jarndyce",
+    "Lord Chancellor",
+    "Miss Flite",
+    "Mr. Bucket",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Tulkinghorn",
+    "Mrs. Chadband",
+    "Mrs. Rachael",
+    "Phil",
+    "Richard Carstone",
+    "Rick"
    ]
   },
   {
@@ -1045,6 +1482,25 @@
      "from": 25,
      "from_label": "Chapter XXV"
     }
+   ],
+   "words": 3491,
+   "passages": [
+    "He was invited and appointed by Mr. Chadband—why, Mrs. Snagsby heard it herself with her own ears!—to come back, and be told where he was to go, to be addressed by Mr. Chadband; and he never came!",
+    "Mrs. Snagsby screws a watchful glance on Jo as he is brought into the little drawing-room by Guster.",
+    "Firstly (in a spirit of love), what is the common sort of Terewth—the working clothes—the every-day wear, my young friends?"
+   ],
+   "mentions": [
+    "Bucket",
+    "Chancery",
+    "Guster",
+    "Jo",
+    "Mr. Bucket",
+    "Mr. Chadband",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mrs. Chadband",
+    "Mrs. Snagsby",
+    "Snagsby"
    ]
   },
   {
@@ -1058,6 +1514,23 @@
      "from": 26,
      "from_label": "Chapter XXVI"
     }
+   ],
+   "words": 5132,
+   "passages": [
+    "“I hardly know what it was like, guv’ner,” said Phil, considering.",
+    "Resigning himself to which condition with a perfectly satisfied manner, Phil begs the favour of another cup of coffee.",
+    "Happening to remember the advertisement concerning Captain Hawdon and any information that could be given respecting him, he looked it up and came to me—just as you did, my dear friend."
+   ],
+   "mentions": [
+    "Bucket",
+    "Captain Hawdon",
+    "Grandfather Smallweed",
+    "Judy",
+    "Mr. Bucket",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Smallweed",
+    "Phil"
    ]
   },
   {
@@ -1094,6 +1567,22 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 4890,
+   "passages": [
+    "You served under Captain Hawdon at one time, and were his attendant in illness, and rendered him many little services, and were rather in his confidence, I am told.",
+    "If I had had the luck to meet with such a wife as Mat found!",
+    "So you are the man,” says Mr. Tulkinghorn, opening his door with the key, “in whose hiding-place Mr. Gridley was found?"
+   ],
+   "mentions": [
+    "Captain Hawdon",
+    "Grandfather Smallweed",
+    "Judy",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Smallweed",
+    "Mr. Tulkinghorn",
+    "Sir Leicester"
    ]
   },
   {
@@ -1121,6 +1610,21 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 4553,
+   "passages": [
+    "Efforts have been made to get her on it, and when William Buffy came in, it was fully expected that her name would be put down for a couple of hundred a year.",
+    "My Lady, who has heard all this with slight attention outwardly, looks towards Mr. Rouncewell as he comes in.",
+    "Sir Leicester directs his majestic glance down one side of the long drawing-room and up the other before he can believe that he is awake."
+   ],
+   "mentions": [
+    "Lady Dedlock",
+    "Lord Boodle",
+    "Mr. Rouncewell",
+    "Mr. Tulkinghorn",
+    "Mrs. Rouncewell",
+    "Rosa",
+    "Sir Leicester"
    ]
   },
   {
@@ -1134,6 +1638,25 @@
      "from": 29,
      "from_label": "Chapter XXIX"
     }
+   ],
+   "words": 3795,
+   "passages": [
+    "Lady Dedlock looks imperiously at her visitor when the servant has left the room, casting her eyes over him from head to foot.",
+    "“That your ladyship would have the kindness to oblige me with a little conversation,” returns Mr. Guppy, embarrassed.",
+    "On one occasion, and only one, she seems to have been confidential to my witness on a single point, and she then told her that the little girl’s real name was not Esther Summerson, but Esther Hawdon."
+   ],
+   "mentions": [
+    "Chancery",
+    "Esther Summerson",
+    "Lady Dedlock",
+    "Miss Barbary",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Tulkinghorn",
+    "Mrs. Chadband",
+    "Sir Leicester"
    ]
   },
   {
@@ -1161,6 +1684,36 @@
      "from": 30,
      "from_label": "Chapter XXX"
     }
+   ],
+   "words": 6505,
+   "passages": [
+    "Esther’s Narrative Richard had been gone away some time when a visitor came to pass a few days with us.",
+    "Then Caddy told us that she was going to be married in a month and that if Ada and I would be her bridesmaids, she was the happiest girl in the world.",
+    "Mrs. Jellyby, with her calm smile and her bright eyes, looked the least concerned of all the company."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Caroline",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Flite",
+    "Miss Flite",
+    "Mr. Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Pardiggle",
+    "Mr. Quale",
+    "Mr. Turveydrop",
+    "Mr. Woodcourt",
+    "Mrs. Badger",
+    "Mrs. Jellyby",
+    "Mrs. Pardiggle",
+    "Mrs. Woodcourt",
+    "Pa",
+    "Peepy",
+    "Prince Regent",
+    "Richard Carstone"
    ]
   },
   {
@@ -1174,6 +1727,25 @@
      "from": 31,
      "from_label": "Chapter XXXI"
     }
+   ],
+   "words": 6512,
+   "passages": [
+    "If Charley could only have made the letters in her copy as round as the eyes with which she looked into my face, they would have been excellent.",
+    "When the little child awoke, and when and how Charley got at it, took it out of bed, and began to walk about hushing it, I don’t know.",
+    "As Charley was at her writing again in my room in the evening, and as I sat opposite to her at work, I felt the table tremble."
+   ],
+   "mentions": [
+    "Ada",
+    "Charley",
+    "Emma",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Jenny",
+    "Jo",
+    "Miss Clare",
+    "Mrs. Blinder",
+    "Mrs. Snagsby",
+    "Snagsby"
    ]
   },
   {
@@ -1194,6 +1766,26 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5366,
+   "passages": [
+    "“I thought you had gone to Jericho at least instead of coming here,” says Tony.",
+    "“Yes, and he—yes, it was Snagsby,” said Mr. Weevle, altering the construction of his sentence.",
+    "“And suppose he detects the dummy as soon as he sees it, which with his biting screw of an eye is about five hundred times more likely than not,” suggests Tony."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lady Dedlock",
+    "Lord Chancellor",
+    "Mr. Guppy",
+    "Mr. Jobling",
+    "Mr. Krook",
+    "Mr. Snagsby",
+    "Mr. Weevle",
+    "Mrs. Perkins",
+    "Mrs. Piper",
+    "Snagsby",
+    "Swills"
    ]
   },
   {
@@ -1237,6 +1829,38 @@
      "from": 33,
      "from_label": "Chapter XXXIII"
     }
+   ],
+   "words": 5856,
+   "passages": [
+    "Bogsby, has himself stated to our reporter that he mentioned to Miss M. Melvilleson, a lady of some pretensions to musical ability, likewise engaged by Mr. J.",
+    "“Whether you have yet thought over the many advantages of your continuing to live at that place?” repeats Mr. Guppy, walking him on again.",
+    "“Is this all you have to say?” inquires Lady Dedlock, having heard him out—or as nearly out as he can stumble."
+   ],
+   "mentions": [
+    "Bart",
+    "Chancery",
+    "Flite",
+    "Grandfather Smallweed",
+    "James",
+    "Judy",
+    "Lady Dedlock",
+    "Miss Flite",
+    "Mr. Guppy",
+    "Mr. Jobling",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Smallweed",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mr. Weevle",
+    "Mrs. Perkins",
+    "Mrs. Piper",
+    "Mrs. Smallweed",
+    "Mrs. Snagsby",
+    "Perkins",
+    "Snagsby",
+    "Swills",
+    "Tony"
    ]
   },
   {
@@ -1257,6 +1881,27 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 6188,
+   "passages": [
+    "“And lookye further, Phil,” says the trooper, staying his premature conclusions with a wave of his hand.",
+    "Unless, indeed, it be the sportive Judy, who is found to be silent when the startled visitors look round, but whose chin has received a recent toss, expressive of derision and contempt.",
+    "In giving Mrs. Bagnet’s hand, with her work in it, a friendly shake—for she took her seat beside him—the trooper’s attention is attracted to her face."
+   ],
+   "mentions": [
+    "Grandfather Smallweed",
+    "Judy",
+    "Malta",
+    "Mat",
+    "Matthew Bagnet",
+    "Mr. George",
+    "Mr. Smallweed",
+    "Mr. Squod",
+    "Mr. Tulkinghorn",
+    "Mrs. Bagnet",
+    "Mrs. Rouncewell",
+    "Mrs. Smallweed",
+    "Phil"
    ]
   },
   {
@@ -1272,6 +1917,53 @@
      "from": 24,
      "from_label": "Chapter XXIV"
     }
+   ],
+   "words": 6163,
+   "passages": [
+    "Poor little Charley looked round too and pretended to shake her head as if there were nothing absent.",
+    "It was a most agreeable one to me, for all the places I could have thought of, I should have liked to go to none so well as Chesney Wold.",
+    "Then I was ill and in misery, and heard, as I had often heard before, that this was all the work of Chancery."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Flite",
+    "Jenny",
+    "Lord Chancellor",
+    "Miss Flite",
+    "Mr. Boythorn",
+    "Mr. Gridley",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Woodcourt",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [],
+   "words": 6733,
+   "passages": [
+    "My note finished and sent off to the post, I made myself very busy in unpacking and arranging; and I sent Charley to bed in good time and told her I should want her no more that night.",
+    "“Miss Summerson, I am afraid I have startled you,” she said, now advancing slowly.",
+    "If you hear of Lady Dedlock, brilliant, prosperous, and flattered, think of your wretched mother, conscience-stricken, underneath that mask!"
+   ],
+   "mentions": [
+    "Ada",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Lady Dedlock",
+    "Mr. Boythorn",
+    "Mr. Jarndyce",
+    "Mr. Woodcourt",
+    "Sir Leicester"
    ]
   },
   {
@@ -1315,6 +2007,60 @@
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
+   ],
+   "words": 7667,
+   "passages": [
+    "“His’n, miss,” returned Charley, whose grammatical education was advancing, but not very rapidly.",
+    "“There is truth and justice somewhere in the case, Esther—” “Or was once, long ago,” said I.",
+    "“No, really?” said Mr. Skimpole, receiving this new light with a most agreeable jocularity of surprise."
+   ],
+   "mentions": [
+    "Ada",
+    "Caroline",
+    "Chancery",
+    "Charley",
+    "Dame Durden",
+    "Emma",
+    "Esther Summerson",
+    "Flite",
+    "Harold Skimpole",
+    "John Jarndyce",
+    "Lady Dedlock",
+    "Lord Chancellor",
+    "Miss Clare",
+    "Miss Flite",
+    "Mr. Boythorn",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [],
+   "words": 4217,
+   "passages": [
+    "A Struggle When our time came for returning to Bleak House again, we were punctual to the day and were received with an overpowering welcome.",
+    "He talks to Pa of an evening about the Prince Regent, and I never saw Pa so interested.",
+    "“Perhaps—er—it may not be worth the form, but it might be a satisfaction to your mind—perhaps you wouldn’t object to admit that, miss?” said Mr. Guppy."
+   ],
+   "mentions": [
+    "Caddy",
+    "Caroline",
+    "Esther Summerson",
+    "Ma",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Kenge",
+    "Mr. Turveydrop",
+    "Mrs. Guppy",
+    "Mrs. Jellyby",
+    "Pa",
+    "Peepy",
+    "Prince Regent"
    ]
   },
   {
@@ -1335,6 +2081,41 @@
      "from": 39,
      "from_label": "Chapter XXXIX"
     }
+   ],
+   "words": 6247,
+   "passages": [
+    "Then this respectability of Mr. Vholes is brought into powerful play against them.",
+    "Is Richard a monster in all this, or would Chancery be found rich in such precedents too if they could be got for citation from the Recording Angel?",
+    "Mr. Tulkinghorn is as imperturbable as the hearthstone to which he has quietly walked."
+   ],
+   "mentions": [
+    "Bart",
+    "Caroline",
+    "Chancery",
+    "Emma",
+    "Grandfather Smallweed",
+    "Harold Skimpole",
+    "John Jarndyce",
+    "Judy",
+    "Lady Dedlock",
+    "Lady Jane",
+    "Lord Chancellor",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Smallweed",
+    "Mr. Tulkinghorn",
+    "Mr. Vholes",
+    "Mr. Weevle",
+    "Mrs. Perkins",
+    "Mrs. Piper",
+    "Mrs. Smallweed",
+    "Perkins",
+    "Richard Carstone",
+    "Small",
+    "Swills",
+    "Tony"
    ]
   },
   {
@@ -1348,6 +2129,42 @@
      "from": 40,
      "from_label": "Chapter XL"
     }
+   ],
+   "words": 4545,
+   "passages": [
+    "But Coodle knew the danger, and Doodle knew the danger, and all their followers and hangers-on had the clearest possible perception of the danger.",
+    "Sir Leicester is distinctly heard to gasp before speaking.",
+    "My Lady, let me suggest in reference to that young woman—” “I have no intention,” observes my Lady from her window in a low but decided tone, “of parting with her."
+   ],
+   "mentions": [
+    "Bob Stables",
+    "Lady Dedlock",
+    "Lord Coodle",
+    "Miss Volumnia",
+    "Mr. Rouncewell",
+    "Mr. Tulkinghorn",
+    "Mrs. Rouncewell",
+    "Sir Leicester",
+    "Sir Thomas Doodle",
+    "Volumnia"
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [],
+   "words": 3435,
+   "passages": [
+    "In Mr. Tulkinghorn’s Room Mr. Tulkinghorn arrives in his turret-room a little breathed by the journey up, though leisurely performed.",
+    "Mr. Tulkinghorn, profoundly attentive, throws this off with a shrug of self-depreciation and contracts his eyebrows a little more.",
+    "So I thought when Sir Leicester married, and so I always have thought since."
+   ],
+   "mentions": [
+    "Lady Dedlock",
+    "Mr. Rouncewell",
+    "Mr. Tulkinghorn",
+    "Sir Leicester",
+    "Volumnia"
    ]
   },
   {
@@ -1361,6 +2178,21 @@
      "from": 42,
      "from_label": "Chapter XLII"
     }
+   ],
+   "words": 2776,
+   "passages": [
+    "Mr. Snagsby, having said this in a very plaintive manner, throws in a cough of general application to fill up all the blanks.",
+    "You have attrapped me—catched me—to give you information; you have asked me to show you the dress of mine my Lady must have wore that night, you have prayed me to come in it here to meet that boy.",
+    "Now, Mademoiselle Hortense, let me recommend you to take the candle and pick up that money of yours."
+   ],
+   "mentions": [
+    "Bucket",
+    "Guster",
+    "Mademoiselle Hortense",
+    "Mr. Bucket",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Snagsby"
    ]
   },
   {
@@ -1409,6 +2241,51 @@
      "from": 43,
      "from_label": "Chapter XLIII"
     }
+   ],
+   "words": 6289,
+   "passages": [
+    "Esther’s Narrative It matters little now how much I thought of my living mother who had told me evermore to consider her dead.",
+    "Besides, I give you my word, Miss Clare and my dear Miss Summerson, I thought Mr. Carstone was immensely rich.",
+    "But he did,” said Mr. Skimpole, raising his laughing eyes in playful astonishment; “he did interpose that ridiculous figure, and he does, and he will again."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "John Jarndyce",
+    "Lady Dedlock",
+    "Miss Clare",
+    "Mr. Boythorn",
+    "Mr. Jarndyce",
+    "Mr. Vholes",
+    "Mrs. Skimpole",
+    "Richard Carstone",
+    "Rick",
+    "Sir Leicester"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [],
+   "words": 3086,
+   "passages": [
+    "The Letter and the Answer My guardian called me into his room next morning, and then I told him what had been left untold on the previous night.",
+    "So Charley laid it on the table and went to bed, and I sat looking at it without taking it up, thinking of many things.",
+    "“Don’t you remember, my plain dear,” I asked myself, looking at the glass, “what Mrs. Woodcourt said before those scars were there about your marrying—” Perhaps the name brought them to my remembrance."
+   ],
+   "mentions": [
+    "Ada",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mrs. Rachael",
+    "Mrs. Woodcourt",
+    "Richard Carstone"
    ]
   },
   {
@@ -1422,6 +2299,45 @@
      "from": 45,
      "from_label": "Chapter XLV"
     }
+   ],
+   "words": 5346,
+   "passages": [
+    "Therefore I saw Charley asking me in her usual form of words to “step and speak” to Mr. Jarndyce long before I heard her.",
+    "And Charley asking how that could be, I told her how we knew at home of such a case.",
+    "It first came to my knowledge through your old patient, poor Miss Flite, when I was recovering from my severe illness."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Flite",
+    "John Jarndyce",
+    "Miss Flite",
+    "Mr. Jarndyce",
+    "Mr. Vholes",
+    "Mr. Woodcourt",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [],
+   "words": 3482,
+   "passages": [
+    "The blackest nightmare in the infernal stables grazes on Tom-all-Alone’s, and Tom is fast asleep.",
+    "Allan Woodcourt pauses to look after him and note all this, with a shadowy belief that he has seen the boy before.",
+    "I’m wery poor and ill, and I thought I’d come back here when there warn’t nobody about, and lay down and hide somewheres as I knows on till arter dark, and then go and beg a trifle of Mr. Snagsby."
+   ],
+   "mentions": [
+    "Jo",
+    "Mr. Snagsby",
+    "Mrs. Snagsby",
+    "Richard Carstone",
+    "Snagsby"
    ]
   },
   {
@@ -1456,6 +2372,57 @@
      "from": 47,
      "from_label": "Chapter XLVII"
     }
+   ],
+   "words": 5747,
+   "passages": [
+    "Miss Flite, mighty proud of the compliment, sets herself to consider; but it is long before a bright thought occurs to her.",
+    "To Mr. Jarndyce, Jo repeats in substance what he said in the morning, without any material variation.",
+    "Jo is very glad to see his old friend and says, when they are left alone, that he takes it uncommon kind as Mr. Sangsby should come so far out of his way on accounts of sich as him."
+   ],
+   "mentions": [
+    "Bucket",
+    "Esther Summerson",
+    "Fitz Jarndyce",
+    "Flite",
+    "Jo",
+    "Judy",
+    "Lord Chancellor",
+    "Miss Flite",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Jarndyce",
+    "Mr. Snagsby",
+    "Mr. Squod",
+    "Mr. Tulkinghorn",
+    "Mr. Woodcourt",
+    "Mrs. Blinder",
+    "Mrs. Jellyby",
+    "Mrs. Pardiggle",
+    "Mrs. Snagsby",
+    "Phil",
+    "Snagsby"
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [],
+   "words": 6272,
+   "passages": [
+    "My Lady sits in the room in which she gave audience to the young man of the name of Guppy.",
+    "Sir Leicester has a misgiving that there may be a hidden Wat Tylerish meaning in this expression, and fumes a little.",
+    "“Why, you are worse than I thought you,” says Mr. Tulkinghorn, muttering reproof to his watch."
+   ],
+   "mentions": [
+    "Chancery",
+    "Lady Dedlock",
+    "Mr. Guppy",
+    "Mr. Rouncewell",
+    "Mr. Tulkinghorn",
+    "Roman",
+    "Rosa",
+    "Sir Leicester",
+    "Watt"
    ]
   },
   {
@@ -1476,6 +2443,24 @@
      "from": 27,
      "from_label": "Chapter XXVII"
     }
+   ],
+   "words": 5461,
+   "passages": [
+    "It is the old girl’s birthday, and that is the greatest holiday and reddest-letter day in Mr. Bagnet’s calendar.",
+    "The toast having been drunk with enthusiasm, Mrs. Bagnet returns thanks in a neat address of corresponding brevity.",
+    "Mr. Bagnet shakes his head at the old girl to the effect that they have found a jewel of price."
+   ],
+   "mentions": [
+    "Bucket",
+    "Lignum",
+    "Malta",
+    "Matthew Bagnet",
+    "Mr. Bucket",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Tulkinghorn",
+    "Mrs. Bagnet",
+    "Sir Leicester"
    ]
   },
   {
@@ -1489,6 +2474,30 @@
      "from": 50,
      "from_label": "Chapter L"
     }
+   ],
+   "words": 4077,
+   "passages": [
+    "She often came to Caddy’s, but our function there was to amuse and cheer her, and we did not talk in our usual confidential manner.",
+    "“Nay, my dears,” he would remonstrate; and when I saw Caddy’s thin arm about his fat neck as he said it, I would be melted too, though not by the same process.",
+    "When she lay down to sleep, and not before, I returned to my guardian to say good night, and then I came back to Ada and sat near her for a little while."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Caroline",
+    "Dame Durden",
+    "Deal",
+    "Esther Summerson",
+    "Flite",
+    "John Jarndyce",
+    "Miss Flite",
+    "Mr. Badger",
+    "Mr. Jellyby",
+    "Mr. Turveydrop",
+    "Mr. Woodcourt",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Richard Carstone"
    ]
   },
   {
@@ -1502,6 +2511,49 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 4629,
+   "passages": [
+    "Enlightened When Mr. Woodcourt arrived in London, he went, that very same day, to Mr. Vholes’s in Symond’s Inn.",
+    "He was so very solicitous on this head that Mr. Woodcourt gave him the strongest assurances that he did him no injustice.",
+    "“Speak to Esther, my dearest,” said Richard, breaking the silence presently."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "John Jarndyce",
+    "Mr. Vholes",
+    "Mr. Woodcourt",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [],
+   "words": 4468,
+   "passages": [
+    "Mr. Woodcourt then told us that the trooper’s man had been with him before day, after wandering about the streets all night like a distracted creature.",
+    "“Don’t be severe upon me in my misfortunes, Mrs. Bagnet,” said the trooper lightly.",
+    "Mrs. Bagnet left her basket to point him out with both her bare brown hands."
+   ],
+   "mentions": [
+    "Bucket",
+    "Esther Summerson",
+    "Lignum",
+    "Mat",
+    "Matthew Bagnet",
+    "Mr. George",
+    "Mr. Gridley",
+    "Mr. Woodcourt",
+    "Mrs. Bagnet",
+    "Sir Leicester",
+    "Woolwich"
    ]
   },
   {
@@ -1522,6 +2574,22 @@
      "from": 53,
      "from_label": "Chapter LIII"
     }
+   ],
+   "words": 4406,
+   "passages": [
+    "The Augurs of the Detective Temple invariably predict that when Mr. Bucket and that finger are in much conference, a terrible avenger will be heard of before long.",
+    "Mr. Bucket takes the opportunity of a pause to be heard again.",
+    "Noticing him at his distance, she turns an inquiring look on the other Mercury who has brought her home."
+   ],
+   "mentions": [
+    "Bucket",
+    "Lady Dedlock",
+    "Mr. Bucket",
+    "Mr. Tulkinghorn",
+    "Mrs. Bucket",
+    "Roman",
+    "Sir Leicester",
+    "Volumnia"
    ]
   },
   {
@@ -1542,6 +2610,118 @@
      "from": 54,
      "from_label": "Chapter LIV"
     }
+   ],
+   "words": 8474,
+   "passages": [
+    "“Well, and you never heard any harm of it!” cries Mr. Smallweed in a shrill loud voice.",
+    "“I only said I wouldn’t go without one of the servants came up to Sir Leicester Dedlock,” returns Mr. Smallweed.",
+    "By the living Lord it flashed upon me, as I sat opposite to her at the table and saw her with a knife in her hand, that she had done it!"
+   ],
+   "mentions": [
+    "Bucket",
+    "Captain Hawdon",
+    "Frenchwoman",
+    "Grandfather Smallweed",
+    "Jo",
+    "Lady Dedlock",
+    "Lady Jane",
+    "Mademoiselle Hortense",
+    "Mercury",
+    "Miss Dedlock",
+    "Mr. Bucket",
+    "Mr. Chadband",
+    "Mr. Guppy",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Smallweed",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mr. Weevle",
+    "Mrs. Bucket",
+    "Mrs. Chadband",
+    "Mrs. Smallweed",
+    "Mrs. Snagsby",
+    "Sir Leicester",
+    "Snagsby"
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [],
+   "words": 6420,
+   "passages": [
+    "George has frequently told me before that he’s a Lincolnshire man, and I says to my old Lignum that night, ‘Lignum, that’s his mother for five and for-ty pound!",
+    "Matters being brought to this so far satisfactory pass, and time being on the wane, Mrs. Bagnet proposes a departure.",
+    "Lady Dedlock raises her without one word, until she takes the letter from her hand."
+   ],
+   "mentions": [
+    "Bucket",
+    "Esther Summerson",
+    "Lady Dedlock",
+    "Lignum",
+    "Malta",
+    "Matthew Bagnet",
+    "Mercury",
+    "Miss Barbary",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Tulkinghorn",
+    "Mrs. Bagnet",
+    "Mrs. Rouncewell",
+    "Sir Leicester",
+    "Small",
+    "Tony",
+    "Woolwich"
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [],
+   "words": 3213,
+   "passages": [
+    "Servants tear up and down stairs, bells are violently rung, doctors are sent for, and Lady Dedlock is sought in all directions, but not found.",
+    "With the quickness of thought, he follows Sir Leicester Dedlock’s look towards a little box upon a table.",
+    "Found it myself put away in a drawer of Lady Dedlock’s, quarter of an hour ago."
+   ],
+   "mentions": [
+    "Bucket",
+    "Esther Summerson",
+    "Lady Dedlock",
+    "Mr. Bucket",
+    "Mr. Gridley",
+    "Mr. Jarndyce",
+    "Mrs. Rouncewell",
+    "Phil",
+    "Sir Leicester",
+    "Volumnia"
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [],
+   "words": 7446,
+   "passages": [
+    "But I dressed and wrapped up expeditiously without waking Charley or any one and went down to Mr. Bucket, who was the person entrusted with the secret.",
+    "Liz (the only name by which I knew her) rose to give me her own chair, but I sat down on a stool near the fire, and Mr. Bucket took a corner of the bedstead.",
+    "It’s certainly true that she came on here, Miss Summerson."
+   ],
+   "mentions": [
+    "Bucket",
+    "Charley",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Jenny",
+    "Jo",
+    "John Jarndyce",
+    "Lady Dedlock",
+    "Mr. Boythorn",
+    "Mr. Bucket",
+    "Mr. Jarndyce",
+    "Mr. Tulkinghorn",
+    "Sir Leicester"
    ]
   },
   {
@@ -1569,6 +2749,136 @@
      "from": 58,
      "from_label": "Chapter LVIII"
     }
+   ],
+   "words": 5641,
+   "passages": [
+    "A Wintry Day and Night Still impassive, as behoves its breeding, the Dedlock town house carries itself as usual towards the street of dismal grandeur.",
+    "Besides, the giddy Volumnia now remembers with her little scream that nobody was to have known of his being Mrs. Rouncewell’s son and that she was not to have told.",
+    "“Has he asked for me?” inquires Volumnia tenderly."
+   ],
+   "mentions": [
+    "Bucket",
+    "Lady Dedlock",
+    "Miss Dedlock",
+    "Mr. Bucket",
+    "Mr. George",
+    "Mr. Sladdery",
+    "Mrs. Rouncewell",
+    "Sir Leicester",
+    "Volumnia"
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [],
+   "words": 5316,
+   "passages": [
+    "“Now, my dear,” said Mr. Bucket, with his head in at the window after I was shut up.",
+    "In the little round of light produced for the purpose, Mr. Bucket went up to the door and knocked.",
+    "They were all occupied with the poor girl, and I heard Mr. Woodcourt directing them and speaking to her often."
+   ],
+   "mentions": [
+    "Ada",
+    "Bucket",
+    "Chancery",
+    "Esther Summerson",
+    "Guster",
+    "Holborn",
+    "Jenny",
+    "Jo",
+    "Mr. Bucket",
+    "Mr. Snagsby",
+    "Mr. Tulkinghorn",
+    "Mr. Woodcourt",
+    "Mrs. Snagsby",
+    "Richard Carstone",
+    "Snagsby"
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [],
+   "words": 5178,
+   "passages": [
+    "But I had already discussed it with him, I confessed; and so, I thought, had Mr. Woodcourt.",
+    "The morning was my usual time, but whenever I found I had an hour or so to spare, I put on my bonnet and bustled off to Chancery Lane.",
+    "She is considered so (I have heard) among the clerks in the Inn, and it is a point more in their way than in mine."
+   ],
+   "mentions": [
+    "Ada",
+    "Chancery",
+    "Dame Durden",
+    "Dame Trot",
+    "Esther Summerson",
+    "Flite",
+    "John Jarndyce",
+    "Joy",
+    "Lord Chancellor",
+    "Miss Flite",
+    "Mr. Gridley",
+    "Mr. Jarndyce",
+    "Mr. Vholes",
+    "Mr. Woodcourt",
+    "Mrs. Woodcourt",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [],
+   "words": 4238,
+   "passages": [
+    "At first I found Mr. Skimpole there, on two or three occasions, idly playing the piano and talking in his usual vivacious strain.",
+    "Then you see,” said Mr. Skimpole, shaking his head, “I am hopeless of understanding it.",
+    "Arriving at home and going upstairs, we found that my guardian was out and that Mrs. Woodcourt was out too."
+   ],
+   "mentions": [
+    "Ada",
+    "Bucket",
+    "Charley",
+    "Comedy",
+    "Esther Summerson",
+    "Harold Skimpole",
+    "Mr. Bucket",
+    "Mr. Jarndyce",
+    "Mr. Woodcourt",
+    "Mrs. Woodcourt",
+    "Richard Carstone"
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXII",
+   "people": [],
+   "words": 3585,
+   "passages": [
+    "“Well, Dame Durden?” said my guardian; the post had brought him several letters, and he was writing.",
+    "You are to understand,” said Mr. Bucket, “that this gentleman he come into Krook’s property, and a good deal of magpie property there was.",
+    "“Did you ever know English law, or equity either, plain and to the purpose?” said my guardian."
+   ],
+   "mentions": [
+    "Ada",
+    "Bucket",
+    "Chancery",
+    "Charley",
+    "Dame Durden",
+    "Esther Summerson",
+    "Miss Clare",
+    "Mr. Bucket",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Krook",
+    "Mr. Smallweed",
+    "Mr. Vholes",
+    "Mrs. Woodcourt",
+    "Richard Carstone",
+    "Rick",
+    "Sir Leicester"
    ]
   },
   {
@@ -1582,6 +2892,121 @@
      "from": 63,
      "from_label": "Chapter LXIII"
     }
+   ],
+   "words": 3166,
+   "passages": [
+    "Some of Rouncewell’s hands have just knocked off for dinner-time and seem to be invading the whole town.",
+    "“I am at your service, Mr. Steel,” says the gentleman when his visitor has taken a rusty chair.",
+    "But I shall get on best at Chesney Wold, where there’s more room for a weed than there is here; and the dear old lady will be made happy besides."
+   ],
+   "mentions": [
+    "Bucket",
+    "Esther Summerson",
+    "Mr. George",
+    "Mr. Rouncewell",
+    "Rosa",
+    "Sir Leicester",
+    "Watt"
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [],
+   "words": 4436,
+   "passages": [
+    "The term was very near indeed when my guardian was called out of town and went down into Yorkshire on Mr. Woodcourt’s business.",
+    "That I penetrated his secret when Dame Durden was blind to it is no wonder, for I knew the good that could never change in her better far than she did.",
+    "“My friend Jobling will render me his assistance in the capacity of clerk and will live in the ’ouse,” said Mr. Guppy."
+   ],
+   "mentions": [
+    "Ada",
+    "Carboy",
+    "Charley",
+    "Dame Durden",
+    "Dame Trot",
+    "Esther Summerson",
+    "Jo",
+    "Mr. Guppy",
+    "Mr. Jarndyce",
+    "Mr. Jobling",
+    "Mr. Kenge",
+    "Mr. Weevle",
+    "Mr. Woodcourt",
+    "Mrs. Guppy",
+    "Mrs. Woodcourt",
+    "Richard Carstone",
+    "Tony"
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [],
+   "words": 2943,
+   "passages": [
+    "Beginning the World The term had commenced, and my guardian found an intimation from Mr. Kenge that the cause would come on in two days.",
+    "“Very well indeed, sir,” returned Mr. Kenge with a certain condescending laugh he had.",
+    "My guardian saw what passed, came softly by me in a moment, and laid his hand on Richard’s."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Chancery",
+    "Dame Durden",
+    "Esther Summerson",
+    "Flite",
+    "Miss Flite",
+    "Mr. Jarndyce",
+    "Mr. Kenge",
+    "Mr. Vholes",
+    "Mr. Woodcourt",
+    "Richard Carstone",
+    "Rick"
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [],
+   "words": 1708,
+   "passages": [
+    "Down in Lincolnshire There is a hush upon Chesney Wold in these altered days, as there is upon a portion of the family history.",
+    "War rages yet with the audacious Boythorn, though at uncertain intervals, and now hotly, and now coolly, flickering like an unsteady fire.",
+    "Some relics of his old calling hang upon the walls, and these it is the chosen recreation of a little lame man about the stable-yard to keep gleaming bright."
+   ],
+   "mentions": [
+    "Lady Dedlock",
+    "Mr. Boythorn",
+    "Phil",
+    "Sir Leicester",
+    "Volumnia"
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter LXVII",
+   "people": [],
+   "words": 1671,
+   "passages": [
+    "It was at this time that my guardian joined us and asked Ada when she would come home.",
+    "So far as my small maid is concerned, I might suppose time to have stood for seven years as still as the mill did half an hour ago, since little Emma, Charley’s sister, is exactly what Charley used to be.",
+    "“What have you been thinking about, my dear?” said Allan then."
+   ],
+   "mentions": [
+    "Ada",
+    "Caddy",
+    "Charley",
+    "Dame Durden",
+    "Dame Trot",
+    "Emma",
+    "Esther Summerson",
+    "John Jarndyce",
+    "Mr. Jellyby",
+    "Mr. Turveydrop",
+    "Mrs. Jellyby",
+    "Peepy",
+    "Richard Carstone"
    ]
   }
  ]

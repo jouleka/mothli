@@ -48,7 +48,7 @@
     if (!sections.length) return null;
 
     var single = box.hasAttribute("data-single");
-    var reviewed = box.hasAttribute("data-reviewed");
+    var guarded = box.hasAttribute("data-guarded");
     var openCast = box.querySelector("[data-open-cast]");
     var view = box.querySelector("[data-view]");
     var picker = box.querySelector("[data-picker]");
@@ -61,20 +61,22 @@
     var locked = box.querySelector("[data-locked]");
     var lockedTitle = box.querySelector("[data-locked-title]");
     var further = box.querySelector("[data-further]");
-    var key = "mothli.whoswho." + box.getAttribute("data-cast");
+    // A legacy ordinal can point past the bookmark after correcting a chapter split.
+    var key = (guarded ? "mothli.reading-guide.v2." : "mothli.whoswho.") + box.getAttribute("data-cast");
     var last = sections.length - 1;
     var current = -1;
     var total = 0;
 
     var labels = sections.map(function (section) { return section.getAttribute("data-label") || ""; });
     var ids = sections.map(function (section) { return section.id; });
-    var cards = sections.map(function (section) { return all(".lb-person", section); });
+    // Defer the cast scan until the first selection, especially on long journals.
+    var cards = [];
 
     /* Where to open: the chapter the reader chose here before (or the first). A link to a later
      * chapter (#chapter-N, shared or from a search result) never moves the reader past where they
      * are: only "I've read further" or the picker does that. */
     function remembered() {
-      var saved = reviewed ? -1 : 0;
+      var saved = guarded ? -1 : 0;
       try {
         var kept = localStorage.getItem(key);
         if (kept && ids.indexOf(kept) >= 0) saved = ids.indexOf(kept);
@@ -124,7 +126,7 @@
         part.hidden = here === 0;
         shown += here;
       });
-      count.textContent = wanted
+      count.textContent = !total ? "No names listed yet" : wanted
         ? shown + (shown === 1 ? " match" : " matches") + " in " + people(total)
         : people(total) + (single ? "" : " so far" + (current === last ? ", the whole cast" : ""));
       nobody.hidden = !wanted || shown > 0;
@@ -136,7 +138,7 @@
     }
 
     function draw(index, animate) {
-      if (index < 0 && reviewed) {
+      if (index < 0 && guarded) {
         current = -1;
         view.textContent = "";
         view.hidden = tools.hidden = true;
@@ -153,6 +155,7 @@
       }
       tools.hidden = view.hidden = false;
       index = Math.max(0, Math.min(last, index));
+      while (cards.length <= index) cards.push(all(".lb-person", sections[cards.length]));
       var changed = index !== current;
       current = index;
       view.textContent = "";
@@ -179,6 +182,13 @@
           view.appendChild(group((revised ? "New or updated by " : "New by the end of ") + labels[index],
             revised ? null : "New", people(cards[index].length), cards[index], true, animate && changed));
         }
+        var mentions = new Set((sections[index].getAttribute("data-mentions") || "").split("|"));
+        function mentioned(card) { return mentions.has(card.getAttribute("data-names").split("|")[0]); }
+        var returning = earlier.filter(mentioned);
+        if (returning.length) {
+          view.appendChild(group("Names mentioned again", null, people(returning.length), returning, false, false));
+          earlier = earlier.filter(function (card) { return !mentioned(card); });
+        }
         if (earlier.length) view.appendChild(group("Met earlier", null, people(earlier.length), earlier, false, false));
         select.value = String(index);
         steps.forEach(function (step) {
@@ -196,6 +206,7 @@
         // Opening the page (perhaps from a link to an earlier chapter) doesn't change what's remembered.
         if (!opening) remember(index);
       }
+      find.parentNode.hidden = !total;
       view.appendChild(nobody);
       filter();
     }
@@ -212,8 +223,6 @@
 
     box.classList.add("is-live");
     chapters.hidden = true;
-    var words = box.querySelector("[data-static]");
-    if (words) words.hidden = true;
     if (picker) picker.hidden = false;
     tools.hidden = false;
     view.hidden = false;
@@ -304,6 +313,7 @@
       items.forEach(function (book) {
         var fits =
           mode === "all" ||
+          (mode === "recaps" && book.item.hasAttribute("data-recaps")) ||
           (mode === "short" && book.minutes > 0 && book.minutes < 180) ||
           (mode === "novel" && book.kind === "novel") ||
           (mode === "play" && book.kind !== "novel");
@@ -312,7 +322,7 @@
         if (match) count += 1;
       });
       shown.textContent = count === items.length ? items.length + " books" : count + " of " + items.length + " books";
-      if (heading) heading.textContent = words.length ? "Search results" : "Most read first";
+      if (heading) heading.textContent = words.length ? "Search results" : mode === "recaps" ? "Recaps for every section" : "Most read first";
       if (pick) pick.disabled = count === 0;
       if (result) result.hidden = true;
       if (empty) empty.hidden = count > 0;

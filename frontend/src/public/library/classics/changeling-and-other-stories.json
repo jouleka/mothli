@@ -1,7 +1,7 @@
 {
  "slug": "changeling-and-other-stories",
  "rank": 51,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 59892,
  "title": "Changeling, and Other Stories",
  "author": "Donn Byrne",
@@ -133,6 +133,45 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 6670,
+   "passages": [
+    "Even now the rat-faced witness shook as with ague as Donegan turned casually toward him, with hooded eyes.",
+    "\"If it please the Court,\" went his heavy, significant voice, \"may I say a few words?\"",
+    "The attorney has called him to prove that the prisoner in the dock is Anna Janssen."
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [],
+   "words": 4734,
+   "passages": [
+    "As Officer McCarthy paused for an instant in his story the eyes of the court-room seemed by common consent to turn to Anna Janssen in the dock.",
+    "And as for food, I 'd been in these islands a while before they put me in the—place—at Papeete.",
+    "And I sit there in a few acres of coral in the Pacific Ocean and the sun rises in the east way over New York, and the moon sets in the west down China way."
+   ],
+   "mentions": [
+    "De Vries",
+    "Janssen",
+    "McCarthy"
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [],
+   "words": 3124,
+   "passages": [
+    "And one felt also that this was not in New York.",
+    "And I imagine that in the dark of the moon the brown tribes reassemble and put to sea in their war-canoes, and walk on the beaches that are so like Paradise.",
+    "\"Well, if that's the way—\" The foreman looked around embarrassedly at the jury."
+   ],
+   "mentions": [
+    "Alastair de Vries",
+    "De Vries",
+    "Janssen",
+    "McCarthy"
    ]
   },
   {
@@ -146,6 +185,12 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1427,
+   "passages": [
+    "\"I knew you the first time I put eyes on you,\" he said in his clipped Ulster accent.",
+    "They had turned, almost before he noticed it, into the yard of the farm-house, and again the sense of surprise struck Grant like a blow.",
+    "\"You 're back again, Willie John,\" he said simply and quietly; but behind the simple words Grant felt there was a wealth of welcome and of pleasure that David could not psalm."
    ]
   },
   {
@@ -166,6 +211,15 @@
      "from": 5,
      "from_label": "Chapter 5"
     }
+   ],
+   "words": 1502,
+   "passages": [
+    "Along the docks he saw a liner bound for New York, a great leviathan, like a city.",
+    "He had heard much about Ireland and talked much about it since he came to America—a great deal more than he had ever heard or talked about it at home.",
+    "\"It's not every man could have a wife like that!\" he told himself; and he thought of the awe in which his people in Ireland would behold her."
+   ],
+   "mentions": [
+    "Grant"
    ]
   },
   {
@@ -179,6 +233,30 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 3695,
+   "passages": [
+    "\"If they could only see this at Coney Island,\" he thought, \"they would laugh their heads off.\"",
+    "And as he thought of it a shutter in his mind opened and he saw again the girl he had left on the stoop in Schermerhorn Street, with her chic way and flashing eyes.",
+    "To the right the Cliff Farm lay, softly white, and a faint scent came down from its orchard."
+   ],
+   "mentions": [
+    "Grant",
+    "Joe",
+    "Miss Levine"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [],
+   "words": 367,
+   "passages": [
+    "\"Ay,\" Grant answered; \"I was writing a letter to America.\""
+   ],
+   "mentions": [
+    "Grant",
+    "Joe"
    ]
   },
   {
@@ -223,6 +301,22 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 4957,
+   "passages": [
+    "To him and his like it came then, in soft, glossy, whitish strands, like the hair of Scandinavian women.",
+    "\"It would be queer and pleasant,\" he thought in his stilted Belfast idiom.",
+    "The mills were gone, for he would not give in to any raise, and Jeanie Lindsay too—she was so much to him, so much that she obtruded herself on every thought he had."
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [],
+   "words": 750,
+   "passages": [
+    "Nevada , went the Spanish word, soft as the snow itself.",
+    "There were accidents, of course, but they were the recognized risks of a great venture, the ordinary failure of the human factor in a Titanic equation."
    ]
   },
   {
@@ -252,6 +346,52 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 452,
+   "passages": [
+    "One was how he, a poor Highland Scots-born boy, reared in abject poverty, had ever come to be the great architect he was.",
+    "And there Lovat met Cecily, Stanford's daughter...."
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 160,
+   "passages": [
+    "At thirty-one Lovat met people with ease, for they meant little to him, men or women."
+   ],
+   "mentions": [
+    "Gamaliel Stanford",
+    "Lovat"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 741,
+   "passages": [
+    "The strain of Highland mysticism in him gave him an uncanny power of seeing people as they were, not as they seemed to the outward eye.",
+    "She could understand the ideals of an ancient age, when a community of monks called themselves the Pontist Brothers, the Frères Pontifes ."
+   ],
+   "mentions": [
+    "Gamaliel Stanford",
+    "Lovat"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 782,
+   "passages": [
+    "One afternoon, in the December dusk, his heart opened suddenly, and all, all the horror of his early years came rushing like a flood from a broken dam.",
+    "He knew he loved her tremendously, but fear of refusal and Scots pride because he was poor kept the question in his heart."
+   ],
+   "mentions": [
+    "Gamaliel Stanford",
+    "Lovat"
    ]
   },
   {
@@ -265,6 +405,14 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 650,
+   "passages": [
+    "Very high it was, \"so high that it was dreadful,\" the words of Ezekiel came to one's mind, and beneath it now swirled, now weltered the tropic river, on its way to join the Amazon, greatest of waters.",
+    "Very like a flower she was, a Northern flower, straight and slender and supple and velvety, and strong."
+   ],
+   "mentions": [
+    "Lovat"
    ]
   },
   {
@@ -285,6 +433,55 @@
      "from": 15,
      "from_label": "Chapter 15"
     }
+   ],
+   "words": 737,
+   "passages": [
+    "And though Simon Lovat and his wife Cecily said nothing to each other about it, yet there arose in both their minds that the bridge demanded and needed something.",
+    "\"Ta-wak knew when he builded the great wall of China.\""
+   ],
+   "mentions": [
+    "Cecily",
+    "Lovat"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 524,
+   "passages": [
+    "For two days in the South American city Lovat now raged like a madman, now was limp and gray as if all life had left.",
+    "Now it was Wednesday, and on Sunday he had left to discuss some details of the opening with the ministry and he had asked Cecily to come with him, but she would not go."
+   ],
+   "mentions": [
+    "Cecily",
+    "Lovat"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [],
+   "words": 756,
+   "passages": [
+    "All Lovat could do was to laugh, a vacant laugh.",
+    "One of the big Inca foreman detached himself from a standing group, and stood in front of the frenzied man."
+   ],
+   "mentions": [
+    "Cecily",
+    "Lovat"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 405,
+   "passages": [
+    "So there it was, all finished, all done, and for the last time Lovat looked at it, saw the green mountains, the tumbling river, the white span of the bridge."
+   ],
+   "mentions": [
+    "Lovat"
    ]
   },
   {
@@ -298,6 +495,15 @@
      "from": 19,
      "from_label": "Chapter 19"
     }
+   ],
+   "words": 1133,
+   "passages": [
+    "And the tennis-courts, where once was the laughter of young girls—those, too, are knee-high in grass, swaying in the soft Irish wind.",
+    "And there Robert Emmet was hanged for treason against our Sovereign Lord the King, His Crown and Majesty, and Lord Edward, the rebel Geraldine, was stabbed.",
+    "Will she ever come back here when Mount Kyteler is gone, and the little whitewashed farmhouses are an outpost against the heather of Three Rock Mountain?"
+   ],
+   "mentions": [
+    "Lord Edward"
    ]
   },
   {
@@ -320,6 +526,29 @@
      "from": 20,
      "from_label": "Chapter 20"
     }
+   ],
+   "words": 803,
+   "passages": [
+    "He was the last lord of one of these very, very old families who had been lost in the back-wash of Irish history.",
+    "He had not that terrible courtesy of the earls and better sort of dukes which makes you feel like a clodhopper, no matter from which particular Irish king you claim direct descent."
+   ],
+   "mentions": [
+    "Lady Margery"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 1197,
+   "passages": [
+    "And now of the family of the Earls of Mount Kyteler there was only one left, the Lady Margery Kyteler, and she was alone in the world.",
+    "They were forever sniffing at each other, and complaining of each other to Margery.",
+    "Once Lady Margery had come into the yard to see the groom stepping around like a bantam boxer, his hands up, his feet tapping the ground like a dancer's."
+   ],
+   "mentions": [
+    "Dame Alice Kyteler",
+    "Lady Margery"
    ]
   },
   {
@@ -347,6 +576,12 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1057,
+   "passages": [
+    "The maids were as much part of the place as the portraits of dead Kytelers on the walls.",
+    "And her own room at night, on moonlight nights, whence she could see Dublin Bay shine silver and the dark trees bending in the breeze from Three Rock Mountain.",
+    "But though the right of marriage may be often denied them, young Irish girls have always their inalienable right of dreams."
    ]
   },
   {
@@ -383,6 +618,17 @@
      "from": 23,
      "from_label": "Chapter 23"
     }
+   ],
+   "words": 2788,
+   "passages": [
+    "When he came, he came with a great armful of flowers, which Margery received with a smile and courtesy, and turned over to Rose Ann.",
+    "She gave him tea and listened to him talk of America and of his work there.",
+    "And a tall, thin baronet who asked him was he one of the O'Conors of Baltimore, to which he replied, no, that he was one of the O'Conors of Forty-seventh Street and Seventh Avenue."
+   ],
+   "mentions": [
+    "Dame Alice Kyteler",
+    "Joe",
+    "Lady Margery"
    ]
   },
   {
@@ -396,6 +642,38 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 1274,
+   "passages": [
+    "The old servants were not afraid because a Kyteler still lived, and they knew they would be cared for, their whimsies understood.",
+    "All through dinner and after, she got him to talk of where he had been—Brazil and China—and of New York, where he was born and which he loved.",
+    "And she pondered over a possible engagement that did n't matter at all, and said, Tuesday, then, and her heart murmured disconsolately."
+   ],
+   "mentions": [
+    "Lady Margery"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 804,
+   "passages": [
+    "And in the black and white of evening things, bronzed face and curling hair, he looked the equal of any old Kyteler on the wall.",
+    "\"Will you send me pictures of South Africa, and an occasional one of you, because we are friends?\""
+   ],
+   "mentions": [
+    "Lady Margery",
+    "Mr. O'Conor"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [],
+   "words": 305,
+   "passages": [
+    "And as she sobbed, a little breeze came from the Three Rock Mountain, and all the trees in the garden murmured gently."
    ]
   },
   {
@@ -423,6 +701,11 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 775,
+   "passages": [
+    "The big gray hunter caracoled under him, and with a vicious twitch of curb and snaffle Morgan brought him to stand.",
+    "Yes, it was all of twenty years, nearly to a day, since he had left for foreign parts, and Reynardine, his wife, had died."
    ]
   },
   {
@@ -436,6 +719,28 @@
      "from": 27,
      "from_label": "Chapter 27"
     }
+   ],
+   "words": 393,
+   "passages": [
+    "There they lay, and be damned to them, Morgan thought!"
+   ],
+   "mentions": [
+    "Reynardine"
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [],
+   "words": 1478,
+   "passages": [
+    "Could it have been only twenty years ago that he had met and married and parted from Reynardine?",
+    "\"Do what your heart says, Reynardine,\" they gave her the precept they obeyed themselves with such success and chivalry.",
+    "Morgan remembered hearing his father speak of Whistler Sullivan, who was called in when all hope of breaking a horse was gone."
+   ],
+   "mentions": [
+    "Morgan",
+    "Reynardine"
    ]
   },
   {
@@ -449,6 +754,44 @@
      "from": 30,
      "from_label": "Chapter 30"
     }
+   ],
+   "words": 1656,
+   "passages": [
+    "\"Into the wood the Red One went, your Honor, like a man diving into his own house.\"",
+    "She never said a word about it, but her face had blanched the first morning he saddled up for the Lonth.",
+    "That was how some folks looked at it—not crazy people like the Fitzpauls."
+   ],
+   "mentions": [
+    "Morgan",
+    "Reynardine"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 852,
+   "passages": [
+    "Ulick was somewhere in the depths of the Irish sea, where he went out with the coast-guards to rescue a vessel in distress.",
+    "He had hunted foxes everywhere since he left Ireland."
+   ],
+   "mentions": [
+    "Morgan",
+    "Reynardine"
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [],
+   "words": 711,
+   "passages": [
+    "The hounds were halloed out, and as they swung to the left, Morgan noticed the red shadow flit along a ditch, slip through a hedge.",
+    "The fox ahead of him put on a new spurt, and Morgan dug his heels into his horse's flanks."
+   ],
+   "mentions": [
+    "Morgan",
+    "Reynardine"
    ]
   },
   {
@@ -462,6 +805,23 @@
      "from": 33,
      "from_label": "Chapter 33"
     }
+   ],
+   "words": 235,
+   "passages": [
+    "And then the man came jumping the wall, and his horse reared and he was killed."
+   ],
+   "mentions": [
+    "Reynardine"
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [],
+   "words": 595,
+   "passages": [
+    "And there would be gossip about him, too, in the papers, where in Florida he was spending the winter vacation, what he was doing in summer.",
+    "And his wife, Berenice—oh, she was a sweet girl, a nice girl, but—hadn't he perhaps made a mistake?"
    ]
   },
   {
@@ -475,6 +835,25 @@
      "from": 34,
      "from_label": "Chapter 34"
     }
+   ],
+   "words": 1377,
+   "passages": [
+    "Because Barry had hinted it annoyed him to have her in the house while he was trying to write, Berenice had decided to go out for an hour or so, to give the poor lad a chance.",
+    "She wished she knew more about men and women, for Barry's sake, to understand these matters he wrote of, passion and crime.",
+    "And one would look out for the boats going to New Bedford and to Fall River ... their calm progress like a steady horse's, and their lights."
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [],
+   "words": 657,
+   "passages": [
+    "And in autumn the Brown Woman of the Woods brought it, while the little chipmunks stared.",
+    "And another might see in him a minister of God bearing a light to thousands."
+   ],
+   "mentions": [
+    "Berenice"
    ]
   },
   {
@@ -502,6 +881,15 @@
      "from": 37,
      "from_label": "Chapter 37"
     }
+   ],
+   "words": 2165,
+   "passages": [
+    "And one thought of the night young Barry, below, writing, was so near to death; and the utter terror, the tragedy of that time had faded.",
+    "And when Mr. Valance, her husband, had died, for her had come, she thought, the end of the world.",
+    "One called the obsessions troubles, and on one's knees one poured one's heart out to God."
+   ],
+   "mentions": [
+    "Berenice"
    ]
   },
   {
@@ -522,6 +910,12 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 930,
+   "passages": [
+    "In the cool quietness of her mountain home it had seemed the most natural thing in the world to arise and visit the young king of the Jews.",
+    "But below in humid Egypt subtleties of thought seemed native to the weak Nilotic breeze, and she could see herself as though she were another woman.",
+    "She was told the story of two women, that were harlots, and how they each claimed a certain child as theirs, and of Solomon's judgment."
    ]
   },
   {
@@ -535,6 +929,29 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 604,
+   "passages": [
+    "And all her face flushed at that thought, and she debated whether she should send for the captain general of the fighting men and tell him to face his troops about and return to her Ethiopia.",
+    "They came to the city of hawks and the city of Venus and the city of sacred crocodiles."
+   ],
+   "mentions": [
+    "Sheba"
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [],
+   "words": 857,
+   "passages": [
+    "\"I am Balkis, Queen of Sheba,\" she said and threw back her veil.",
+    "There was a swish as the short Abyssinian swords came from the oxhide scabbards."
+   ],
+   "mentions": [
+    "Balkis",
+    "Eve",
+    "Sheba"
    ]
   },
   {
@@ -548,6 +965,70 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 597,
+   "passages": [
+    "\"You are wondering why I came,\" Balkis said.",
+    "But I never could, Balkis, for while still a boy Nathan made of me a man, an old wise man."
+   ],
+   "mentions": [
+    "Balkis"
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [],
+   "words": 362,
+   "passages": [
+    "He came toward her and kissed her, in kindness, but the touch of lips fired, startled them both, sent their blood pounding in the soft Syrian gloom."
+   ],
+   "mentions": [
+    "Balkis",
+    "Solomon"
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [],
+   "words": 1617,
+   "passages": [
+    "\"O Solomon, if you only would,\" came Balkis's voice, pleading.",
+    "O Solomon, I have found something in my heart.",
+    "\"And remember his end, how the Lord was departed from him, and the Philistines took him and put out his eyes—\""
+   ],
+   "mentions": [
+    "Balkis",
+    "David",
+    "Sheba",
+    "Solomon"
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [],
+   "words": 376,
+   "passages": [
+    "Within, Sheba stood very erect in the great hall."
+   ],
+   "mentions": [
+    "Sheba",
+    "Solomon"
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [],
+   "words": 392,
+   "passages": [
+    "Against the great red mushroom of the setting sun, the last of the homing caravan of Sheba showed."
+   ],
+   "mentions": [
+    "Sheba",
+    "Solomon"
    ]
   },
   {
@@ -568,6 +1049,21 @@
      "from": 46,
      "from_label": "Chapter 46"
     }
+   ],
+   "words": 7011,
+   "passages": [
+    "And here was the empire of the Moors, the slim bronze people who struck Spain in a great shattering wave, and from whom Charlemagne got glory in battle.",
+    "\"We want you,\" the tiger's sibilant purr came, \"to go from us to God now, to-night.\"",
+    "And from the Sahara the desert tribes brought tribute and treasure to Egypt, the men with the white horses and the black tents."
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [],
+   "words": 274,
+   "passages": [
+    "Beneath her balcony, in the delicate spring night, the life of Gaza flowed gently as a calm river."
    ]
   },
   {
@@ -588,6 +1084,11 @@
      "from": 42,
      "from_label": "Chapter 42"
     }
+   ],
+   "words": 528,
+   "passages": [
+    "And Delilah they cursed bitterly, even after twenty years, and they saw her not as Samson's wife, but as some strange perfumed woman who had enticed him and sold him to his enemies.",
+    "But he had gone to Egypt, and been infested with ambition, and they had grown apart and never married."
    ]
   },
   {
@@ -622,6 +1123,31 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 1162,
+   "passages": [
+    "And before the armies had returned to their garrisons, the Israelites were back.",
+    "Delilah remembered that as a child in her father's house in the valley Sorek she had been brought up to the belief that all Israelites were riotous, dissatisfied.",
+    "It was probably the woman loving the underdog that turned her eyes on the question of the poor Hebrew, rather than to the glory of Egypt, or the power of the merchant cities."
+   ],
+   "mentions": [
+    "Eve",
+    "Moses"
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [],
+   "words": 1785,
+   "passages": [
+    "But everything she felt, everything she had known of great Samson remained with her.",
+    "He had beaten the Philistines, and physically he thought little enough of them.",
+    "The Asian sun dropped into the hissing sea, and came the soft Syrian dusk, and the swift coolth of the night."
+   ],
+   "mentions": [
+    "Delilah",
+    "Samson"
    ]
   },
   {
@@ -635,6 +1161,49 @@
      "from": 49,
      "from_label": "Chapter 49"
     }
+   ],
+   "words": 2911,
+   "passages": [
+    "Now they were married; and he had come to live in her house, the low, pleasant house in the valley of Sorek, the white and cool house....",
+    "If their hatred went, he would no longer be the great Samson, he would only be a giant of the hills.",
+    "He did n't like to be left alone, as though he had the plague, or treated as though he were nobody, by God!"
+   ],
+   "mentions": [
+    "Delilah",
+    "Hebrew",
+    "Philistia",
+    "Samson"
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [],
+   "words": 785,
+   "passages": [
+    "\"Go after my lord Samson,\" she said, \"and lead him whithersoever he wishes.\"",
+    "You are the harlot Delilah, who enticed me, and gave me into the hands of the Lords of the Philistines."
+   ],
+   "mentions": [
+    "Delilah",
+    "Philistines",
+    "Samson"
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [],
+   "words": 1010,
+   "passages": [
+    "\"I come from Gaza, Delilah, and Samson is dead.\"",
+    "He had asked the master of the prison-house if he might go to see the new temple of Daigon.",
+    "And now night had come, and the little lamps of Gaza burned clear in the blue softness."
+   ],
+   "mentions": [
+    "Delilah",
+    "Philistines",
+    "Samson"
    ]
   },
   {
@@ -708,6 +1277,12 @@
      "from": 54,
      "from_label": "Chapter 54"
     }
+   ],
+   "words": 5946,
+   "passages": [
+    "It never occurred to either party that Li Sin had been sent to Eton, in England, at the age of thirteen, and that from Eton he had gone to Oxford.",
+    "Li Sin saw the white-cheeked child carried in the subway on a horrible metal stretcher, strapped to it.",
+    "Li Sin took up a book from behind him, a broad, thin book, the stiff parchment pages of which were edged with gold."
    ]
   },
   {
@@ -728,6 +1303,15 @@
      "from": 55,
      "from_label": "Chapter 55"
     }
+   ],
+   "words": 6368,
+   "passages": [
+    "For him better clothes, easier work, and when he decided that farm life was not for him, no objection was made to the sending of him to college in Cork.",
+    "Then he could have gone back to Ireland for a visit; he would n't have stayed there; it was a good country to come from, as he always said.",
+    "Sullivan (God rest the gallant battered bones!) and Tom Sharkey of Dundalk, who never knew when he was beaten, and old Peter Maher, who was somewhere in the house."
+   ],
+   "mentions": [
+    "Joe"
    ]
   }
  ]

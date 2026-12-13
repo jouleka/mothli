@@ -1,7 +1,7 @@
 {
  "slug": "south",
  "rank": 225,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 5199,
  "title": "South: The Story of Shackleton's Last Expedition, 1914-1917",
  "author": "Ernest Henry Shackleton, Sir",
@@ -59,6 +59,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 6998,
+   "passages": [
+    "In view of the possibility of wintering the ship in the ice, we took extra clothing from the stores at the various stations in South Georgia.",
+    "The stomach contained only amphipods about an inch long, allied to those found in the whales at Grytviken.",
+    "“Since noon the character of the pack has improved,” wrote Worsley on this day."
    ]
   },
   {
@@ -79,6 +85,15 @@
      "from": 2,
      "from_label": "Chapter II"
     }
+   ],
+   "words": 7603,
+   "passages": [
+    "Further effort seemed useless at that time, and I gave the order to bank fires after we had moored the Endurance to a solid floe.",
+    "Two of them were still alive when the Endurance was brought alongside the floe.",
+    "Orders were given for the after-hold to be cleared and the stores checked, so that we might know exactly how we stood for a siege by an Antarctic winter."
+   ],
+   "mentions": [
+    "Worsley"
    ]
   },
   {
@@ -106,6 +121,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 9819,
+   "passages": [
+    "Next came the abode of “The Nuts” or engineers, followed by “The Sailors’ Rest,” inhabited by Cheetham and McNeish.",
+    "We said good-bye to the sun on May 1 and entered the period of twilight that would be followed by the darkness of midwinter.",
+    "The “island” floe containing the Endurance still stood fast, but cracks and masses of ice thrown up by pressure could be seen in all directions."
+   ],
+   "mentions": [
+    "Endurance",
+    "Hussey",
+    "Worsley"
    ]
   },
   {
@@ -140,6 +166,37 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 9110,
+   "passages": [
+    "“The behaviour of our ship in the ice has been magnificent,” wrote Worsley.",
+    "Everything movable on deck and below fell to the lee side, and for a few minutes it looked as if the Endurance would be thrown upon her beam ends.",
+    "The cook prepared breakfast, which consisted of biscuit and hoosh, at 8 a.m., and I then went over to the Endurance again and made a fuller examination of the wreck."
+   ],
+   "mentions": [
+    "Crean",
+    "Endurance",
+    "Hercules",
+    "Hussey",
+    "Worsley"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [],
+   "words": 6026,
+   "passages": [
+    "The party which I had sent back under Wild to the ship returned with, amongst other things, the wheel-house practically complete.",
+    "They finally came to the conclusion that the Encyclopædia, since it did not coincide with their views, must be wrong.",
+    "You wade along in this way step by step, like a mudlark at Portsmouth Hard, hoping gradually to regain the surface."
+   ],
+   "mentions": [
+    "Crean",
+    "Hussey",
+    "Sir Ernest",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -153,6 +210,34 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 1748,
+   "passages": [
+    "We then returned to Ocean Camp for the tents and the rest of the sledges, and pitched camp by the boats about one and a quarter miles off.",
+    "We wished one another a merry Christmas, and our thoughts went back to those at home.",
+    "As it is we left one boat, the Stancomb Wills , behind at Ocean Camp, and the remaining two will barely accommodate the whole party when we leave the floe."
+   ],
+   "mentions": [
+    "Wild",
+    "Worsley"
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [],
+   "words": 3991,
+   "passages": [
+    "It was the worst job that we had had throughout the Expedition, and we felt their loss keenly.",
+    "The remaining half, with the marks of the dog’s teeth on it, I gave to Worsley, who divided it up amongst his seven tent-mates; they each received about half a square inch.",
+    "The beginning of March brought cold, damp, calm weather, with much wet snow and overcast skies."
+   ],
+   "mentions": [
+    "Crean",
+    "Hussey",
+    "Sir Ernest",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -187,6 +272,20 @@
      "from": 7,
      "from_label": "Chapter VII"
     }
+   ],
+   "words": 16021,
+   "passages": [
+    "On April 7 at daylight the long-desired peak of Clarence Island came into view, bearing nearly north from our camp.",
+    "As noon approached I saw Worsley, as navigating officer, balancing himself on the gunwale of the Dudley Docker with his arm around the mast, ready to snap the sun.",
+    "Rowing carefully and avoiding the blind rollers which showed where sunken rocks lay, we brought the Stancomb Wills towards the opening in the reef."
+   ],
+   "mentions": [
+    "Clark",
+    "Crean",
+    "McIlroy",
+    "Sir Ernest",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -214,6 +313,22 @@
      "from": 8,
      "from_label": "Chapter VIII"
     }
+   ],
+   "words": 15869,
+   "passages": [
+    "Worsley and Wild realized that the attempt must be made, and they both asked to be allowed to accompany me on the voyage.",
+    "When daylight came on the morning of the sixth day out we saw and felt that the James Caird had lost her resiliency.",
+    "While the camp was being arranged Crean and I climbed the tussock slope behind the beach and reached the top of a headland overlooking the sound."
+   ],
+   "mentions": [
+    "Crean",
+    "Endurance",
+    "Hurley",
+    "James Caird",
+    "McIlroy",
+    "Stancomb Wills",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -227,6 +342,19 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4763,
+   "passages": [
+    "We thought that at the base of the slope lay Stromness Bay.",
+    "Minute figures moving to and fro about the boats caught our gaze, and then we saw the sheds and factory of Stromness whaling-station.",
+    "Emerging at the other end, we met an old man, who started as if he had seen the Devil himself and gave us no time to ask any question."
+   ],
+   "mentions": [
+    "Crean",
+    "Endurance",
+    "James Caird",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -289,6 +417,22 @@
      "from": 11,
      "from_label": "Chapter XI"
     }
+   ],
+   "words": 5096,
+   "passages": [
+    "No other civilized men could have been as blankly ignorant of world-shaking happenings as we were when we reached Stromness Whaling Station.",
+    "The Uruguayan engineer reported to me that he had three days’ coal left, and I had to give the order to turn back.",
+    "The little steamer made a quick run down in comparatively fine weather, and I found as we neared Elephant Island that the ice was open."
+   ],
+   "mentions": [
+    "Crean",
+    "Endurance",
+    "McCarthy",
+    "Mr. Sorlle",
+    "Sir Ernest",
+    "Vincent",
+    "Wild",
+    "Worsley"
    ]
   },
   {
@@ -337,6 +481,23 @@
      "from": 12,
      "from_label": "Chapter XII"
     }
+   ],
+   "words": 6952,
+   "passages": [
+    "Further protection was provided to the north by a hill called Penguin Hill at the end of the spit.",
+    "This gave place to north-east winds and mist, and at the beginning of June came another south-west blizzard, with cold driving snow.",
+    "The cook, who had carried on so well and for so long, was given a rest on August 9, and each man took it in turns to be cook for one week."
+   ],
+   "mentions": [
+    "Clark",
+    "Hurley",
+    "Hussey",
+    "Lees",
+    "Macklin",
+    "McIlroy",
+    "Sir Ernest",
+    "Stancomb Wills",
+    "Wild"
    ]
   },
   {
@@ -416,6 +577,15 @@
      "from": 13,
      "from_label": "Chapter XIII"
     }
+   ],
+   "words": 8862,
+   "passages": [
+    "This hut was still occupied by a meteorological staff, and later in the day the meteorologist, Mr. Tulloch, came off to the ship and had dinner aboard.",
+    "Mackintosh overtook Joyce on the morning of February 4 and went ahead, his party breaking trail during the next march.",
+    "Both Joyce and Wild had toes frost-bitten while in their bags and found difficulty in getting the circulation restored."
+   ],
+   "mentions": [
+    "Wild"
    ]
   },
   {
@@ -429,6 +599,22 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 4656,
+   "passages": [
+    "Some tons of coal were taken ashore during April, but most of it stayed on the beach, and much of it was lost later when the sea-ice went out.",
+    "During July Mackintosh made several trips northwards on the sea-ice, but found always that he could not get far.",
+    "The party from Cape Royds returned that afternoon, and there was disappointment at their report that no more tobacco had been found."
+   ],
+   "mentions": [
+    "Captain Mackintosh",
+    "Captain Scott",
+    "Cope",
+    "Gaze",
+    "Joyce",
+    "Richards",
+    "Stenhouse",
+    "Wild"
    ]
   },
   {
@@ -479,6 +665,23 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 11670,
+   "passages": [
+    "The party left Hut Point on the morning of October 9, the nine men hauling on one rope and trailing three loaded sledges.",
+    "Richards and Hayward went out of tent to prepare for getting under way, but the force of wind and snow drove them back.",
+    "By the glass it looked clear right to Cape Armitage, which is four and a half miles away."
+   ],
+   "mentions": [
+    "Cape Royds",
+    "Captain Mackintosh",
+    "Captain Scott",
+    "Cope",
+    "Gaze",
+    "Joyce",
+    "Richards",
+    "Smith",
+    "Wild"
    ]
   },
   {
@@ -500,19 +703,29 @@
      "from_label": "Chapter XIII"
     },
     {
-     "name": "Ice",
-     "also": [],
-     "line": "[Illustration: ] Trying to cut a way for the Ship through the Ice to a Lead ahead (February 14, 1915)",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "M. King George",
      "also": [],
      "line": "M. King George asking for a relief ship.",
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 11668,
+   "passages": [
+    "Cope’s party returned to the ship on February 2 and left again on February 5, after a delay caused by the loose condition of the ice.",
+    "If the people at the hut have rigged the set which was left there, they will hear ‘All well’ from the Aurora .",
+    "Ninnis and Kavenagh took a long walk to the north-west, and found the deserted rookery."
+   ],
+   "mentions": [
+    "Cape Royds",
+    "Captain Mackintosh",
+    "Cope",
+    "Endurance",
+    "Gaze",
+    "Hudson",
+    "Richards",
+    "Spencer-Smith",
+    "Stenhouse"
    ]
   },
   {
@@ -544,6 +757,25 @@
      "from": 17,
      "from_label": "Chapter XVII"
     }
+   ],
+   "words": 1329,
+   "passages": [
+    "Captain Davis came to Wellington to see me on my arrival there, and I heard his account of the position.",
+    "The next day I took a party ashore with the object of searching the area north of Glacier Tongue, including Razorback Island, for traces of the two missing men.",
+    "We stood over to the western coast towards Dunlop Island and followed it to Granite Harbour."
+   ],
+   "mentions": [
+    "Aurora",
+    "Cape Royds",
+    "Captain Mackintosh",
+    "Cope",
+    "Gaze",
+    "Joyce",
+    "Mr. Hayward",
+    "Richards",
+    "Spencer-Smith",
+    "Stenhouse",
+    "Wild"
    ]
   },
   {
@@ -571,6 +803,30 @@
      "from": 18,
      "from_label": "Chapter XVIII"
     }
+   ],
+   "words": 10580,
+   "passages": [
+    "The same energy and endurance that they showed in the Antarctic they brought to the greater war in the Old World.",
+    "In addition there was an instrument called a Dines anemometer which supplied interesting tracings of the force, duration, and direction of the wind.",
+    "From April to September (inclusive) the sea was frozen over (with the exception of local “leads”), and whales were found to be absent."
+   ],
+   "mentions": [
+    "Aurora",
+    "Captain Mackintosh",
+    "Captain Scott",
+    "Clark",
+    "Endurance",
+    "Hooke",
+    "Hussey",
+    "Macklin",
+    "McCarthy",
+    "McIlroy",
+    "Mr. Hayward",
+    "Rickenson",
+    "Spencer-Smith",
+    "Stenhouse",
+    "Wild",
+    "Worsley"
    ]
   }
  ]

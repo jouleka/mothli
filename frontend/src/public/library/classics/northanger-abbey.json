@@ -1,7 +1,7 @@
 {
  "slug": "northanger-abbey",
  "rank": 137,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 121,
  "title": "Northanger Abbey",
  "author": "Jane Austen",
@@ -77,6 +77,12 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 1373,
+   "passages": [
+    "No one who had ever seen Catherine Morland in her infancy would have supposed her born to be an heroine.",
+    "Her mother wished her to learn music; and Catherine was sure she should like it, for she was very fond of tinkling the keys of the old forlorn spinnet; so, at eight years old she began.",
+    "There was not one family among their acquaintance who had reared and supported a boy accidentally found at their door—not one young man whose origin was unknown."
    ]
   },
   {
@@ -90,6 +96,18 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 2184,
+   "passages": [
+    "Nothing more alarming occurred than a fear, on Mrs. Allen’s side, of having once left her clogs behind her at an inn, and that fortunately proved to be groundless.",
+    "Catherine too made some purchases herself, and when all these matters were arranged, the important evening came which was to usher her into the Upper Rooms.",
+    "“Well, Miss Morland,” said he, directly, “I hope you have had an agreeable ball.”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Morland",
+    "Mr. Allen",
+    "Mrs. Morland"
    ]
   },
   {
@@ -117,6 +135,18 @@
      "from": 3,
      "from_label": "Chapter 3"
     }
+   ],
+   "words": 1710,
+   "passages": [
+    "The wish of a numerous acquaintance in Bath was still uppermost with Mrs. Allen, and she repeated it after every fresh proof, which every morning brought, of her knowing nobody at all.",
+    "“That is exactly what I should have guessed it, madam,” said Mr. Tilney, looking at the muslin.",
+    "“How can you,” said Catherine, laughing, “be so—” She had almost said “strange.”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Morland",
+    "Mr. Allen",
+    "Mrs. Allen"
    ]
   },
   {
@@ -144,6 +174,37 @@
      "from": 4,
      "from_label": "Chapter 4"
     }
+   ],
+   "words": 1293,
+   "passages": [
+    "“What a delightful place Bath is,” said Mrs. Allen as they sat down near the great clock, after parading the room till they were tired; “and how pleasant it would be if we had any acquaintance here.”",
+    "The Miss Thorpes were introduced; and Miss Morland, who had been for a short time forgotten, was introduced likewise.",
+    "Catherine was delighted with this extension of her Bath acquaintance, and almost forgot Mr. Tilney while she talked to Miss Thorpe."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Morland",
+    "Mr. Allen",
+    "Mr. Tilney",
+    "Mrs. Allen"
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [],
+   "words": 1261,
+   "passages": [
+    "Mr. Tilney was no fonder of the play than the pump-room.",
+    "From the Thorpes she could learn nothing, for they had been only two days in Bath before they met with Mrs. Allen.",
+    "If the heroine of one novel be not patronized by the heroine of another, from whom can she expect protection and regard?"
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Thorpe",
+    "Mr. Tilney",
+    "Mrs. Allen",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -178,6 +239,18 @@
      "from": 6,
      "from_label": "Chapter 6"
     }
+   ],
+   "words": 1674,
+   "passages": [
+    "Do you know, I saw the prettiest hat you can imagine, in a shop window in Milsom Street just now—very like yours, only with coquelicot ribbons instead of green; I quite longed for it.",
+    "“But it does not signify if they do,” said Catherine, very innocently.",
+    "Away they walked to the book; and while Isabella examined the names, it was Catherine’s employment to watch the proceedings of these alarming young men."
+   ],
+   "mentions": [
+    "Catherine",
+    "Miss Thorpe",
+    "Mr. Tilney",
+    "Mrs. Morland"
    ]
   },
   {
@@ -214,6 +287,21 @@
      "from": 7,
      "from_label": "Chapter 7"
     }
+   ],
+   "words": 2823,
+   "passages": [
+    "He took out his watch: “How long do you think we have been running it from Tetbury, Miss Morland?”",
+    "“And I am sure,” said Catherine, “I know so little of such things that I cannot judge whether it was cheap or dear.”",
+    "This brought on a dialogue of civilities between the other two; but Catherine heard neither the particulars nor the result."
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "Miss Morland",
+    "Miss Thorpe",
+    "Mr. Allen",
+    "Mrs. Allen",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -241,6 +329,25 @@
      "from": 8,
      "from_label": "Chapter 8"
     }
+   ],
+   "words": 2716,
+   "passages": [
+    "In spite of Udolpho and the dressmaker, however, the party from Pulteney Street reached the Upper Rooms in very good time.",
+    "Do go and see for her, Mr. Morland, said I—but all in vain—he would not stir an inch.",
+    "“Well, my dear,” said Mrs. Thorpe, impatient for praise of her son, “I hope you have had an agreeable partner.”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Morland",
+    "Miss Thorpe",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mr. Tilney",
+    "Mrs. Allen",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -268,6 +375,27 @@
      "from": 9,
      "from_label": "Chapter 9"
     }
+   ],
+   "words": 3291,
+   "passages": [
+    "“Something was said about it, I remember,” said Catherine, looking at Mrs. Allen for her opinion; “but really I did not expect you.”",
+    "“And yet I have heard that there is a great deal of wine drunk in Oxford.”",
+    "“Yes; we agreed to take a turn in the Crescent, and there we met Mrs. Hughes, and Mr. and Miss Tilney walking with her.”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Morland",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mr. Tilney",
+    "Mrs. Allen",
+    "Mrs. Hughes",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -288,6 +416,93 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3921,
+   "passages": [
+    "“I hope I shall have the pleasure of seeing you again soon,” said Catherine.",
+    "The cotillions were over, the country-dancing beginning, and she saw nothing of the Tilneys.",
+    "Soon after their reaching the bottom of the set, Catherine perceived herself to be earnestly regarded by a gentleman who stood among the lookers-on, immediately behind her partner."
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mr. Tilney",
+    "Mrs. Allen",
+    "Mrs. Hughes"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [],
+   "words": 2994,
+   "passages": [
+    "The morrow brought a very sober-looking morning, the sun making only a few efforts to appear, and Catherine augured from it everything most favourable to her wishes.",
+    "“Not they indeed,” cried Thorpe; “for, as we turned into Broad Street, I saw them—does he not drive a phaeton with bright chestnuts?”",
+    "“No, he is not,” said Catherine warmly, “for I am sure he could not afford it.”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "John Thorpe",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mrs. Allen"
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [],
+   "words": 2018,
+   "passages": [
+    "She reached the house without any impediment, looked at the number, knocked at the door, and inquired for Miss Tilney.",
+    "You must have thought me so rude; but indeed it was not my own fault, was it, Mrs. Allen?",
+    "He remained with them some time, and was only too agreeable for Catherine to be contented when he went away."
+   ],
+   "mentions": [
+    "Catherine",
+    "General Tilney",
+    "Isabella",
+    "John Thorpe",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mr. Tilney",
+    "Mrs. Allen"
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [],
+   "words": 3100,
+   "passages": [
+    "The Clifton scheme had been deferred, not relinquished, and on the afternoon’s Crescent of this day, it was brought forward again.",
+    "She said very well, Tuesday was just as convenient to her; so there is an end of all our difficulties.",
+    "Catherine found that John Thorpe had given the message; and Miss Tilney had no scruple in owning herself greatly surprised by it."
+   ],
+   "mentions": [
+    "Catherine",
+    "General Tilney",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mrs. Allen",
+    "Mrs. Morland",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -343,6 +558,24 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3353,
+   "passages": [
+    "“I never look at it,” said Catherine, as they walked along the side of the river, “without thinking of the south of France.”",
+    "And so are Mr. Allen and my father; and I have two brothers who do not dislike it.",
+    "The morning had passed away so charmingly as to banish all her friendship and natural affection, for no thought of Isabella or James had crossed her during their walk."
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Morland",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mrs. Allen",
+    "Mrs. Radcliffe"
    ]
   },
   {
@@ -363,6 +596,46 @@
      "from": 14,
      "from_label": "Chapter 14"
     }
+   ],
+   "words": 3167,
+   "passages": [
+    "It appeared that Blaize Castle had never been thought of; and, as for all the rest, there was nothing to regret for half an instant.",
+    "Their conference was put an end to by the anxious young lover himself, who came to breathe his parting sigh before he set off for Wiltshire.",
+    "“Shall not you be late at Devizes?” said Catherine."
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Andrews",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mrs. Allen",
+    "Mrs. Thorpe"
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [],
+   "words": 2740,
+   "passages": [
+    "Such insolence of behaviour as Miss Tilney’s she had never heard of in her life!",
+    "At the end of the first dance, Captain Tilney came towards them again, and, much to Catherine’s dissatisfaction, pulled his brother away.",
+    "“Mr. Morland has behaved vastly handsome indeed,” said the gentle Mrs. Thorpe, looking anxiously at her daughter."
+   ],
+   "mentions": [
+    "Catherine",
+    "General Tilney",
+    "Henry",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mrs. Hughes",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -376,6 +649,104 @@
      "from": 17,
      "from_label": "Chapter 17"
     }
+   ],
+   "words": 1409,
+   "passages": [
+    "In the course of the morning which saw this business arranged, she visited Miss Tilney, and poured forth her joyful feelings.",
+    "We leave Bath, as she has perhaps told you, on Saturday se’nnight.",
+    "By the kindness of her first friends, the Allens, she had been introduced into scenes where pleasures of every kind had met her."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "General Tilney",
+    "Henry",
+    "Isabella",
+    "James",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mrs. Morland"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [],
+   "words": 2063,
+   "passages": [
+    "And it was but half an hour before he left Bath that you gave him the most positive encouragement.",
+    "As to that,” answered Isabella laughingly, “I do not pretend to determine what your thoughts and designs in time past may have been.",
+    "She wished Isabella had talked more like her usual self, and not so much about money, and had not looked so well pleased at the sight of Captain Tilney."
+   ],
+   "mentions": [
+    "Catherine",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Mr. Thorpe",
+    "Mrs. Allen"
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [],
+   "words": 1514,
+   "passages": [
+    "When Catherine knew this, her resolution was directly made.",
+    "Pray advise him for his own sake, and for everybody’s sake, to leave Bath directly.",
+    "Her resolution was supported by Isabella’s behaviour in their parting interview."
+   ],
+   "mentions": [
+    "Catherine",
+    "Henry",
+    "Isabella",
+    "James",
+    "Miss Morland",
+    "Miss Thorpe"
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [],
+   "words": 3125,
+   "passages": [
+    "This was placing her in a very uncomfortable situation, and she felt great compassion for Captain Tilney, without being able to hope for his goodwill.",
+    "“Northanger is not more than half my home; I have an establishment at my own house in Woodston, which is nearly twenty miles from my father’s, and some of my time is necessarily spent there.”",
+    "But so low did the building stand, that she found herself passing through the great gates of the lodge into the very grounds of Northanger, without having discerned even an antique chimney."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "General Tilney",
+    "Henry",
+    "Isabella",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Tilney",
+    "Mrs. Allen"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [],
+   "words": 2965,
+   "passages": [
+    "“That is a curious old chest, is not it?” said Miss Tilney, as Catherine hastily closed it and turned away to the glass.",
+    "The key was in the door, and she had a strange fancy to look into it; not, however, with the smallest expectation of finding anything, but it was so very odd, after what Henry had said.",
+    "Hour after hour passed away, and the wearied Catherine had heard three proclaimed by all the clocks in the house before the tempest subsided or she unknowingly fell fast asleep."
+   ],
+   "mentions": [
+    "Catherine",
+    "General Tilney",
+    "Henry",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen"
    ]
   },
   {
@@ -389,6 +760,42 @@
      "from": 10,
      "from_label": "Chapter 10"
     }
+   ],
+   "words": 3377,
+   "passages": [
+    "Shortly after breakfast Henry left them for Woodston, where business required and would keep him two or three days.",
+    "The whole building enclosed a large court; and two sides of the quadrangle, rich in Gothic ornaments, stood forward for admiration.",
+    "He turned away; and Catherine was shocked to find how much her spirits were relieved by the separation."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Henry",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mrs. Allen",
+    "Mrs. Tilney"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [],
+   "words": 2503,
+   "passages": [
+    "They took a slight survey of all; and Catherine was impressed, beyond her expectation, by their multiplicity and their convenience.",
+    "And nine years, Catherine knew, was a trifle of time, compared with what generally elapsed after the death of an injured wife, before her room was put to rights.",
+    "But neither the business alleged, nor the magnificent compliment, could win Catherine from thinking that some very different object must occasion so serious a delay of proper repose."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Henry",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mrs. Allen",
+    "Mrs. Tilney"
    ]
   },
   {
@@ -402,6 +809,46 @@
      "from": 22,
      "from_label": "Chapter 22"
     }
+   ],
+   "words": 2780,
+   "passages": [
+    "It was done; and Catherine found herself alone in the gallery before the clocks had ceased to strike.",
+    "Would the veil in which Mrs. Tilney had last walked, or the volume in which she had last read, remain to tell what nothing else was allowed to whisper?",
+    "“I am very glad of it,” said Catherine; “it would have been very shocking!”"
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Henry",
+    "Isabella",
+    "Miss Morland",
+    "Miss Tilney",
+    "Mr. Tilney",
+    "Mrs. Tilney"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [],
+   "words": 2900,
+   "passages": [
+    "She thanked him as heartily as if he had written it himself. “’Tis only from James, however,” as she looked at the direction.",
+    "She turned into the drawing-room for privacy, but Henry and Eleanor had likewise retreated thither, and were at that moment deep in consultation about her.",
+    "And yet, when we talked about it in Bath, you little thought of its ending so."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Frederick",
+    "Henry",
+    "Isabella",
+    "James",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mrs. Allen",
+    "Mrs. Morland",
+    "Mrs. Radcliffe"
    ]
   },
   {
@@ -415,6 +862,42 @@
      "from": 26,
      "from_label": "Chapter 26"
     }
+   ],
+   "words": 2542,
+   "passages": [
+    "And it all ended, at last, in his telling Henry one morning that when he next went to Woodston, they would take him by surprise there some day or other, and eat their mutton with him.",
+    "“Go away!” said Catherine, with a very long face.",
+    "It came—it was fine—and Catherine trod on air."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Frederick",
+    "Henry",
+    "Isabella",
+    "Miss Morland",
+    "Mr. Tilney"
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [],
+   "words": 1304,
+   "passages": [
+    "You will know, from this description, I must mean Captain Tilney, who, as you may remember, was amazingly disposed to follow and tease me, before you went away.",
+    "The last time we met was in Bath Street, and I turned directly into a shop that he might not speak to me; I would not even look at him.",
+    "“It will soon be as if you never had,” said Henry."
+   ],
+   "mentions": [
+    "Anne",
+    "Catherine",
+    "Eleanor",
+    "Frederick",
+    "Henry",
+    "Isabella",
+    "James",
+    "Miss Thorpe"
    ]
   },
   {
@@ -428,6 +911,23 @@
      "from": 28,
      "from_label": "Chapter 28"
     }
+   ],
+   "words": 3462,
+   "passages": [
+    "His departure gave Catherine the first experimental conviction that a loss may be sometimes a gain.",
+    "“Have I offended the general?” said Catherine in a faltering voice.",
+    "With what cheerful ease, what happy, though false, security, had she then looked around her, enjoying everything present, and fearing little in future, beyond Henry’s going to Woodston for a day!"
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "General Tilney",
+    "Henry",
+    "Mamma",
+    "Miss Morland",
+    "Miss Thorpe",
+    "Miss Tilney",
+    "Mrs. Morland"
    ]
   },
   {
@@ -441,6 +941,26 @@
      "from": 2,
      "from_label": "Chapter 2"
     }
+   ],
+   "words": 3319,
+   "passages": [
+    "To the general, of course, he would not dare to speak; but to Eleanor—what might he not say to Eleanor about her?",
+    "“I can allow for his wishing Catherine away, when he recollected this engagement,” said Sarah, “but why not do it civilly?”",
+    "The two houses were only a quarter of a mile apart; and, as they walked, Mrs. Morland quickly dispatched all that she felt on the score of James’s disappointment."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "General Tilney",
+    "Henry",
+    "Isabella",
+    "James",
+    "Miss Tilney",
+    "Mr. Allen",
+    "Mr. Tilney",
+    "Mrs. Allen",
+    "Mrs. Morland",
+    "Mrs. Thorpe"
    ]
   },
   {
@@ -454,6 +974,45 @@
      "from": 1,
      "from_label": "Chapter 1"
     }
+   ],
+   "words": 2836,
+   "passages": [
+    "Catherine took up her work directly, saying, in a dejected voice, that “her head did not run upon Bath—much.”",
+    "On his return from Woodston, two days before, he had been met near the abbey by his impatient father, hastily informed in angry terms of Miss Morland’s departure, and ordered to think of her no more.",
+    "The Allens, he believed, had lived near them too long, and he knew the young man on whom the Fullerton estate must devolve."
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "General Tilney",
+    "Henry",
+    "Isabella",
+    "James",
+    "John Thorpe",
+    "Miss Morland",
+    "Mr. Allen",
+    "Mr. Thorpe",
+    "Mrs. Allen",
+    "Mrs. Morland",
+    "Sarah"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [],
+   "words": 1187,
+   "passages": [
+    "His pleasing manners and good sense were self-evident recommendations; and having never heard evil of him, it was not their way to suppose any evil could be told.",
+    "Mr. and Mrs. Morland never did—they had been too kind to exact any promise; and whenever Catherine received a letter, as, at that time, happened pretty often, they always looked another way.",
+    "The means by which their early marriage was effected can be the only doubt: what probable circumstance could work upon a temper like the General’s?"
+   ],
+   "mentions": [
+    "Catherine",
+    "Eleanor",
+    "Henry",
+    "Mr. Tilney",
+    "Mrs. Morland"
    ]
   }
  ]

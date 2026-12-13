@@ -1,7 +1,7 @@
 {
  "slug": "the-last-of-the-mohicans",
  "rank": 167,
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "pg": 940,
  "title": "The Last of the Mohicans; A Narrative of 1757",
  "author": "James Fenimore Cooper",
@@ -68,6 +68,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4049,
+   "passages": [
+    "Lake George, as it is vulgarly, and now, indeed, legally, called, forms a sort of tail to Lake Champlain, when viewed on the map.",
+    "The reputation earned by Washington in this battle was the principal cause of his being selected to command the American armies at a later day.",
+    "On the contrary, there was an air of neglect about his person, like that which might have proceeded from great and recent exertion, which he had not yet found leisure to repair."
    ]
   },
   {
@@ -97,6 +103,12 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3327,
+   "passages": [
+    "“Yon Indian is a ‘runner’ of the army; and, after the fashion of his people, he may be accounted a hero,” returned the officer.",
+    "“You appear to possess the privilege of a casting vote,” returned Heyward; “we are three, while you have consulted no one but yourself.”",
+    "Nay, throw aside that frown, Heyward, and in pity to my longing ears, suffer him to journey in our train."
    ]
   },
   {
@@ -110,6 +122,17 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 3588,
+   "passages": [
+    "“My fathers fought with the naked red man!” returned the Indian, sternly, in the same language.",
+    "“All this I have heard and believe,” said the white man, observing that the Indian paused; “but it was long before the English came into the country.”",
+    "“Uncas is here,” said another voice, in the same soft, guttural tones, near his elbow; “who speaks to Uncas?”"
+   ],
+   "mentions": [
+    "European",
+    "General Webb",
+    "Major Heyward"
    ]
   },
   {
@@ -137,6 +160,17 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 3390,
+   "passages": [
+    "“We will not dispute concerning the excellence of the passage,” returned Heyward, smiling; for, as the reader has anticipated, it was he.",
+    "The scout regarded Heyward in surprise, and then lifting his cap, he answered, in a tone less confident than before—though still expressing doubt.",
+    "The Indian riveted his glowing eyes on Heyward as he asked, in his imperfect English, “Is he alone?”"
+   ],
+   "mentions": [
+    "Frenchman",
+    "General Webb",
+    "Major Heyward"
    ]
   },
   {
@@ -150,6 +184,19 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3578,
+   "passages": [
+    "“What is to be done!” he said, feeling the utter helplessness of doubt in such a pressing strait; “desert me not, for God’s sake! remain to defend those I escort, and freely name your own reward!”",
+    "The Indians, however, hesitated not a moment, but taking the bridles, they led the frightened and reluctant horses into the bed of the river.",
+    "“An Indian is a mortal to be felt afore he is seen,” returned the scout, ascending the rock, and throwing the deer carelessly down."
+   ],
+   "mentions": [
+    "Cora",
+    "General Webb",
+    "Le Subtil",
+    "Major Heyward",
+    "Mohawks"
    ]
   },
   {
@@ -187,6 +234,17 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4493,
+   "passages": [
+    "At a little distance in advance stood Uncas, his whole person thrown powerfully into view.",
+    "“Gamut—David Gamut,” returned the singing master, preparing to wash down his sorrows in a powerful draught of the woodsman’s high-flavored and well-laced compound.",
+    "At length they spoke together, earnestly, in the Delaware language, when Uncas, passing by the inner and most concealed aperture, cautiously left the cavern."
+   ],
+   "mentions": [
+    "Cora",
+    "Israel",
+    "Major Heyward"
    ]
   },
   {
@@ -207,6 +265,20 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4534,
+   "passages": [
+    "But neither the Mohicans, nor I, who am a white man without a cross, can explain the cry just heard.",
+    "The Mohicans boldly sent back the intimidating yell of their enemies, who raised a shout of savage triumph at the fall of Gamut.",
+    "The first generous impulse of Duncan was to rush to the rescue of the hapless wretch; but he felt himself bound to the spot by the iron grasp of the immovable scout."
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Hawkeye",
+    "Iroquois",
+    "Major Heyward"
    ]
   },
   {
@@ -220,6 +292,42 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 3918,
+   "passages": [
+    "“These devils will scale heaven to circumvent us to our ruin,” said Hawkeye; “keep him in play, boy, until I can bring ‘killdeer’ to bear, when we will try his metal on each side of the tree at once.”",
+    "Swift as thought, Hawkeye seized the advantage, and discharged his fatal weapon into the top of the oak.",
+    "He now spoke in Delaware to his companions, and his address, though calm and deliberate, seemed very decided."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Iroquois",
+    "Major Heyward"
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [],
+   "words": 3370,
+   "passages": [
+    "“There is melody in the fall of the cataract, and the rushing of many waters is sweet to the senses!” said David, pressing his hand confusedly on his brow.",
+    "“May not this prove dangerous?” asked Cora, glancing her dark eye at Major Heyward.",
+    "The wound of David had dyed the leaves of sassafras with a color that the native well knew as anticipating the season."
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "General Webb",
+    "Major Heyward",
+    "Uncas"
    ]
   },
   {
@@ -247,6 +355,47 @@
      "from": 10,
      "from_label": "Chapter X"
     }
+   ],
+   "words": 4535,
+   "passages": [
+    "The instant the shock of this sudden misfortune had abated, Duncan began to make his observations on the appearance and proceedings of their captors.",
+    "And, when we saw what he wished to do, did we not aid him, by making a false face, that the Hurons might think the white man believed that his friend was his enemy?",
+    "“Would ‘Le Gros Serpent’ have been heard by the ears of one he wished to be deaf?”"
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "European",
+    "General Webb",
+    "Le Subtil",
+    "Major Heyward",
+    "Mohawks",
+    "Montcalm",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [],
+   "words": 4823,
+   "passages": [
+    "“Do the pale faces love their children less in the morning than at night?” asked the Indian, coldly.",
+    "The Indian answered this bold defiance by a ghastly smile, that showed an unaltered purpose, while he motioned her away, as if to close the conference forever.",
+    "On his left, the withes which bound her to a pine, performed that office for Alice which her trembling limbs refused, and alone kept her fragile form from sinking."
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Huron",
+    "Le Subtil",
+    "Magua",
+    "Major Heyward",
+    "Mohawks"
    ]
   },
   {
@@ -260,6 +409,27 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5721,
+   "passages": [
+    "The Hurons stood aghast at this sudden visitation of death on one of their band.",
+    "“Arms and the clarion for the battle, but the song of thanksgiving to the victory!” answered the liberated David.",
+    "“How is it that we see you so soon, my generous friend,” he asked, “and without aid from the garrison of Edward?”"
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Iroquois",
+    "Magua",
+    "Major Effingham",
+    "Major Heyward",
+    "Mohawks",
+    "Uncas"
    ]
   },
   {
@@ -273,6 +443,28 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4227,
+   "passages": [
+    "“I had thought the Delawares a pacific people,” said Duncan, “and that they never waged war in person; trusting the defense of their hands to those very Mohawks that you slew!”",
+    "How long the tired Duncan lay in this insensible state he never knew himself, but his slumbering visions had been long lost in total forgetfulness, when he was awakened by a light tap on the shoulder.",
+    "At that instant the thicket opened, and a tall and armed Huron advanced a few paces into the open space."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Frenchman",
+    "Hawkeye",
+    "Huron",
+    "Magua",
+    "Major Heyward",
+    "Mohawks",
+    "Mohican",
+    "Montcalm",
+    "Uncas"
    ]
   },
   {
@@ -295,6 +487,27 @@
      "from": 6,
      "from_label": "Chapter VI"
     }
+   ],
+   "words": 5355,
+   "passages": [
+    "“We are, then, at no great distance from William Henry?” said Heyward, advancing nigher to the scout.",
+    "“You would scarce find the tent of the Frenchman with the hair on your head”; said the blunt scout.",
+    "“Cannot we make a circuit to avoid the danger,” asked Heyward, “and come into our path again when it is passed?”"
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Frenchman",
+    "Hawkeye",
+    "Iroquois",
+    "Major Effingham",
+    "Major Heyward",
+    "Montcalm",
+    "Sir William Johnson",
+    "Uncas"
    ]
   },
   {
@@ -315,6 +528,25 @@
      "from": 15,
      "from_label": "Chapter XV"
     }
+   ],
+   "words": 4380,
+   "passages": [
+    "He walked to an angle of the bastion, and beheld the scout advancing, under the custody of a French officer, to the body of the fort.",
+    "Cora made no immediate answer, but turned her face toward the water, as if looking on the sheet of the Horican.",
+    "“Our accounts vary,” said Duncan, carelessly; “the highest, however, has not exceeded twenty thousand men.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Baron Dieskau",
+    "Cora",
+    "Duncan",
+    "Frenchman",
+    "General Webb",
+    "Hawkeye",
+    "Magua",
+    "Major Heyward",
+    "Montcalm",
+    "Munro"
    ]
   },
   {
@@ -328,6 +560,76 @@
      "from": 16,
      "from_label": "Chapter XVI"
     }
+   ],
+   "words": 4353,
+   "passages": [
+    "Of this scene, Duncan, who, in his eagerness to report his arrival, had entered unannounced, stood many moments an unobserved and a delighted spectator.",
+    "When Duncan had done both these, he led the guard to the sally-port, near which he found his superior ready, waiting his appearance.",
+    "“Though not at hand, fortunately for us,” said Montcalm, without waiting, in his ardor, for the interpreter."
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "Duncan",
+    "Frenchman",
+    "General Webb",
+    "Major Heyward",
+    "Miss Munro",
+    "Montcalm",
+    "Munro",
+    "Scotsman"
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [],
+   "words": 5527,
+   "passages": [
+    "Just then a figure was seen to approach the edge of the rampart, where it stood, apparently contemplating in its turn the distant tents of the French encampment.",
+    "“None is necessary,” returned Cora; “who will dare to injure or insult the daughter of such a father, at a time like this?”",
+    "The Indian laughed tauntingly, as he held up his reeking hand, and answered: “It is red, but it comes from white veins!”"
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Frenchman",
+    "Huron",
+    "Israel",
+    "Le Subtil",
+    "Magua",
+    "Major Heyward",
+    "Miss Munro",
+    "Montcalm",
+    "Munro"
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [],
+   "words": 4630,
+   "passages": [
+    "When Uncas, who moved in front, had reached the center of the plain, he raised a cry that drew his companions in a body to the spot.",
+    "“Here are no dead,” said Heyward; “the storm seems not to have passed this way.”",
+    "“Where! let me look on the footsteps of my child,” said Munro, shoving the bushes aside, and bending fondly over the nearly obliterated impression."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Magua",
+    "Major Heyward",
+    "Miss Munro",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Uncas"
    ]
   },
   {
@@ -341,6 +643,23 @@
      "from": 19,
      "from_label": "Chapter XIX"
     }
+   ],
+   "words": 4905,
+   "passages": [
+    "Of this scene, so chillingly in accordance with the past, Duncan stood for many minutes a rapt observer.",
+    "The scout applied his fingers to his mouth, and raised a low hissing sound, that caused Duncan at first to start aside, believing that he heard a serpent.",
+    "He was answered by the scout; and Chingachgook rejoined, when the other objected to his opinions."
+   ],
+   "mentions": [
+    "Chingachgook",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Major Heyward",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Uncas"
    ]
   },
   {
@@ -354,6 +673,97 @@
      "from": 3,
      "from_label": "Chapter III"
     }
+   ],
+   "words": 4700,
+   "passages": [
+    "The heavens were still studded with stars, when Hawkeye came to arouse the sleepers.",
+    "“They are preparing for a shot,” said Heyward; “and as we are in a line with them, it can scarcely fail.”",
+    "“Give me my children,” said Munro, hoarsely; “trifle no longer with a father’s agony, but restore me my babes.”"
+   ],
+   "mentions": [
+    "Chingachgook",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Major Heyward",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [],
+   "words": 4176,
+   "passages": [
+    "During one of these conferences Heyward observed that Uncas stood a patient and silent, though, as he imagined, an interested listener.",
+    "“Such cunning is not without its deviltry,” exclaimed Hawkeye, when he met the disappointed looks of his assistants.",
+    "The young man started, and recoiled a few paces instinctively, when he found himself within a hundred yards of a stranger Indian."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Le Subtil",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [],
+   "words": 4413,
+   "passages": [
+    "Then, seizing the hand of the other, he squeezed it with a grip that brought tears into the eyes of the placid David, and wished him joy of his new condition.",
+    "Of totem, I know not the meaning; but if it appertaineth in any wise to the art of Indian music, it need not be inquired after at their hands.",
+    "Hawkeye, though too much accustomed to Indian artifices not to foresee the danger of the experiment, knew not well how to combat this sudden resolution."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [],
+   "words": 5173,
+   "passages": [
+    "“They were his enemies,” said Duncan, shuddering involuntarily; “and doubtless, he will say, it is good; my Hurons are very gallant.”",
+    "The high-spirited Duncan felt a powerful impulse of admiration and pity toward the former, though no opportunity could offer to exhibit his generous emotions.",
+    "Motioning the women and children aside with a stern gesture, he took Uncas by the arm, and led him toward the door of the council-lodge."
+   ],
+   "mentions": [
+    "David Gamut",
+    "Duncan",
+    "Huron",
+    "Major Heyward",
+    "Mohican",
+    "Uncas"
    ]
   },
   {
@@ -367,6 +777,72 @@
      "from": 1,
      "from_label": "Chapter I"
     }
+   ],
+   "words": 4750,
+   "passages": [
+    "The latter cast an impatient look at his neighbor, and felt his flesh creep with uncontrollable horror when he found himself in actual contact with Magua.",
+    "“His legs were good, though his arm is better for the hoe than the tomahawk,” returned the other, pointing to the immovable form of Uncas.",
+    "It was only as the figure of Uncas stood in the opening of the door that his firm step hesitated."
+   ],
+   "mentions": [
+    "Alice",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Iroquois",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [],
+   "words": 5083,
+   "passages": [
+    "Thus unequivocally called on to exercise the functions of his assumed character, Heyward was apprehensive that the smallest delay might prove dangerous.",
+    "“Then you knew not the merit of my sister,” said Alice, withdrawing her hand; “of you she ever speaks as of one who is her dearest friend.”",
+    "“Now let me make an effort to walk,” she said, when they had entered the forest, blushing, though unseen, that she had not been sooner able to quit the arms of Duncan; “I am indeed restored.”"
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [],
+   "words": 4115,
+   "passages": [
+    "“Can these things be?” returned David, breathing more freely, as the truth began to dawn upon him.",
+    "The scout, who had left David at the door, to ascertain they were not observed, thought it prudent to preserve his disguise until assured of their privacy.",
+    "As soon as these dispositions were made, the scout turned to David, and gave him his parting instructions."
+   ],
+   "mentions": [
+    "David Gamut",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Israel",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Uncas"
    ]
   },
   {
@@ -380,6 +856,25 @@
      "from": 14,
      "from_label": "Chapter XIV"
     }
+   ],
+   "words": 3894,
+   "passages": [
+    "After a short pause, one of the elder Indians was about to speak, when a dark-looking object was seen rolling out of an adjoining apartment, into the very center of the room where they stood.",
+    "“The Mohican is swift of foot, and leaps far,” he said; “but my young men are on his trail.”",
+    "Then Magua arose and gave the signal to proceed, marching himself in advance."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Magua",
+    "Mohican",
+    "Uncas"
    ]
   },
   {
@@ -400,6 +895,21 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 3891,
+   "passages": [
+    "“Is the face of my great Canada father turned again toward his Huron children?” demanded the orator of the Delawares.",
+    "“The Lenape are rulers of their own hills,” returned the other a little haughtily.",
+    "The elastic, light step of an Indian was gone, and in its place he was compelled to toil his tardy way over the ground, inch by inch."
+   ],
+   "mentions": [
+    "Canadas",
+    "Cora",
+    "Huron",
+    "Indians",
+    "Magua",
+    "Mohawks",
+    "Montcalm"
    ]
   },
   {
@@ -413,6 +923,26 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5101,
+   "passages": [
+    "Cora stood foremost among the prisoners, entwining her arms in those of Alice, in the tenderness of sisterly love.",
+    "It decided the question, and effectually established Hawkeye in the possession of his dangerous reputation.",
+    "Some on the lands around the great fresh waters; but to His greatest, and most beloved, He gave the sands of the salt lake."
+   ],
+   "mentions": [
+    "Alice",
+    "Canadas",
+    "Cora",
+    "Delaware",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Iroquois",
+    "Magua",
+    "Major Heyward",
+    "Uncas"
    ]
   },
   {
@@ -426,6 +956,58 @@
      "from": 28,
      "from_label": "Chapter XXVIII"
     }
+   ],
+   "words": 4476,
+   "passages": [
+    "Then the waving multitude opened and shut again, and Uncas stood in the living circle.",
+    "The Indians silently obeyed, and once more they stood ranged in their circle, as before his appearance among them.",
+    "“She speaks with the tongue of her people,” returned Magua, regarding his victim with a look of bitter irony."
+   ],
+   "mentions": [
+    "Alice",
+    "Chingachgook",
+    "Cora",
+    "Delaware",
+    "Duncan",
+    "Frenchman",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Iroquois",
+    "Le Subtil",
+    "Magua",
+    "Major Heyward",
+    "Mingo",
+    "Mohican",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [],
+   "words": 3285,
+   "passages": [
+    "The term is strictly English, for a horse is said to be blazed when it has a white mark.",
+    "He knew that Magua had not come unattended, and he also knew that Huron spies watched the movements of their new enemies, along the whole boundary of the woods.",
+    "He presented Hawkeye as a warrior, often tried, and always found deserving of confidence."
+   ],
+   "mentions": [
+    "Alice",
+    "Cora",
+    "David Gamut",
+    "Delaware",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Magua",
+    "Major Heyward",
+    "Mingo",
+    "Mohican",
+    "Sagamore",
+    "Tamenund",
+    "Uncas"
    ]
   },
   {
@@ -439,6 +1021,58 @@
      "from": 4,
      "from_label": "Chapter IV"
     }
+   ],
+   "words": 5997,
+   "passages": [
+    "But Hawkeye, whose duty led him foremost in the adventure, knew the character of those with whom he was about to contend too well to trust the treacherous quiet.",
+    "Heyward began to grow impatient, and turned his eyes anxiously in the direction of Chingachgook.",
+    "The supporters of the maiden raised their ready tomahawks with the impious joy that fiends are thought to take in mischief, but Magua stayed the uplifted arms."
+   ],
+   "mentions": [
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Delaware",
+    "Duncan",
+    "Hawkeye",
+    "Huron",
+    "Indians",
+    "Le Subtil",
+    "Magua",
+    "Major Heyward",
+    "Mohican",
+    "Munro",
+    "Sagamore",
+    "Uncas"
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [],
+   "words": 5218,
+   "passages": [
+    "She bade him tell her, when they met in the world of spirits, that the Delaware girls had shed tears above the grave of her child, and had called her blessed.",
+    "Happily for the self-command of both Heyward and Munro, they knew not the meaning of the wild sounds they heard.",
+    "Deserted by all of his color, Hawkeye returned to the spot where his sympathies led him, with a force that no ideal bond of union could destroy."
+   ],
+   "mentions": [
+    "Alice",
+    "Canadas",
+    "Chingachgook",
+    "Cora",
+    "David Gamut",
+    "Delaware",
+    "Frenchman",
+    "Hawkeye",
+    "Indians",
+    "Major Heyward",
+    "Mohican",
+    "Montcalm",
+    "Munro",
+    "Sagamore",
+    "Tamenund",
+    "Uncas"
    ]
   }
  ]
