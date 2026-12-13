@@ -575,9 +575,14 @@ def test_a_run_overtaken_by_clear_keeps_nothing_twice(env, monkeypatch):
     over at the clear and the one already under way both store the same note."""
     api, bid, app, _ = env
     cleared = []
+    started = False
 
     def changes(prompt):
-        if not cleared:
+        nonlocal started
+        if not started:
+            # The clear starts the second batch before DELETE necessarily returns.
+            # Claim the single simulated user action before that batch can call us.
+            started = True
             cleared.append(api.delete(f"/api/books/{bid}/conversation").status_code)
         return [change("The reader reads at night.")]
 

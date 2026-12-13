@@ -86,6 +86,7 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/auth/native/start"): PUBLIC,
     ("POST", "/api/auth/native/session"): PUBLIC,
     ("POST", "/api/auth/native/create"): PUBLIC,
+    ("POST", "/api/auth/native/demo"): PUBLIC,
     # ADR 0054: the web's create page and confirming by code, before any session exists.
     ("GET", "/api/auth/pending-sign-in"): PUBLIC,
     ("POST", "/api/auth/pending-sign-in/cancel"): PUBLIC,
@@ -232,6 +233,7 @@ PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
 # ANY_STATE_WRITE checks write_allowed in its body (logout, keep).
 REVIEWED_PUBLIC_WRITES = frozenset({
     ("POST", "/api/billing/paddle"),          # Paddle's signature, no session
+    ("POST", "/api/auth/native/demo"),        # random pass for the pre-provisioned demo identity only
     ("POST", "/api/auth/native/start"),       # writes nothing
     ("POST", "/api/auth/native/session"),     # a signed attempt and an ID token
     ("POST", "/api/auth/native/create"),      # a single-use ticket bound to the install
@@ -822,7 +824,7 @@ def test_without_the_native_client_nothing_native_exists_and_the_header_changes_
         assert not {path for path in mounted if path.startswith("/api/auth/native")}
         assert "/api/client/config" not in mounted
         for path in ("/api/auth/native/start", "/api/auth/native/session",
-                     "/api/auth/native/create"):
+                     "/api/auth/native/create", "/api/auth/native/demo"):
             assert client.post(path, json={}).status_code == 404
         assert client.get("/api/client/config").status_code == 404
         # An Authorization header is ignored as it always was: the cookie decides alone, and a

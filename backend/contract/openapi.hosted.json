@@ -2653,6 +2653,65 @@
         ]
       }
     },
+    "/api/auth/native/demo": {
+      "post": {
+        "operationId": "demo_api_auth_native_demo_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "properties": {
+                  "device_id": {
+                    "format": "uuid",
+                    "title": "Device Id",
+                    "type": "string"
+                  },
+                  "passcode": {
+                    "pattern": "^[0-9a-f]{32}$",
+                    "title": "Passcode",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "passcode",
+                  "device_id"
+                ],
+                "title": "DemoIn",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NativeSession"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Demo",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
     "/api/auth/native/session": {
       "post": {
         "operationId": "session_api_auth_native_session_post",
