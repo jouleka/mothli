@@ -45,7 +45,7 @@ try {
   const documents = Object.values(written.pages).reduce((sum, versions) => sum + Object.keys(versions).length, 0);
   console.log(`public pages: ${documents} documents, ${Object.keys(written.money).length} currencies -> prerendered/public-pages.json`);
 
-  const { guideFiles, libraryFiles, shelfFiles, sitemap, robotsText, llmsText } = await server.ssrLoadModule("/src/public/guides/render.tsx");
+  const { guideFiles, libraryFiles, shelfFiles, editionFiles, sitemap, robotsText, llmsText } = await server.ssrLoadModule("/src/public/guides/render.tsx");
   // Use the public CSS entry for static HTML, keeping reader and account styles out of these pages.
   const styles = assets.filter((name) => /^publicPages-.*\.css$/.test(name));
   const staticShell = shell.replace(/href="\/assets\/index-[^"]+\.css"/, `href="/assets/${styles[0]}"`);
@@ -53,16 +53,19 @@ try {
   const guides = guideFiles(staticShell);
   const books = libraryFiles(staticShell);
   const shelves = shelfFiles(staticShell);
-  const files = { ...guides, ...books, ...shelves };
+  const editions = editionFiles(staticShell);
+  const files = { ...guides, ...books, ...shelves, ...editions };
   for (const [name, html] of Object.entries(files)) {
     const file = resolve(here, "dist", name);
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, html);
   }
+  const { editionCsv } = await server.ssrLoadModule("/src/public/library/editions.ts");
+  writeFileSync(resolve(here, "dist/classic-reading-times.csv"), editionCsv());
   writeFileSync(resolve(here, "dist/sitemap.xml"), sitemap());
   writeFileSync(resolve(here, "dist/robots.txt"), robotsText());
   writeFileSync(resolve(here, "dist/llms.txt"), llmsText());
-  console.log(`guides: ${Object.keys(guides).length} pages, library: ${Object.keys(books).length} pages, authors and collections: ${Object.keys(shelves).length} pages, sitemap.xml, robots.txt and llms.txt -> dist/`);
+  console.log(`reading plans: ${Object.keys(editions).length} pages, guides: ${Object.keys(guides).length} pages, library: ${Object.keys(books).length} pages, authors and collections: ${Object.keys(shelves).length} pages, sitemap.xml, robots.txt and llms.txt -> dist/`);
 } finally {
   await server.close();
 }

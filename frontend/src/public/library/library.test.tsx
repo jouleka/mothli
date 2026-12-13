@@ -16,6 +16,8 @@ import { CollectionPage } from "./ShelfPages";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, conflictingNames, readHref, type Book } from "./model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "./shelves";
 
+import { EDITIONS, PLANS, planPath } from "../library/editions";
+
 const SHELL = `<!doctype html>
 <html lang="en">
   <head>
@@ -74,6 +76,7 @@ const PLAY: Book = {
 const books = BOOKS.length ? BOOKS : [BOOK];
 const files = libraryFiles(SHELL, books);
 const KNOWN = new Set<string>([
+  PLANS, ...EDITIONS.map(planPath),
   "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...books.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),

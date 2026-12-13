@@ -451,7 +451,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
           <FeaturedBooks books={books} />
         </header>
         <LibraryShelves />
-        <p>Looking for a shorter read? <a href="/guides/free-book-finder">Find a book by genre and reading time</a>.</p>
+        <p><a href="/library/reading-plans">Browse 791 more classics with printable reading plans</a> or <a href="/guides/free-book-finder">find a book by genre</a>.</p>
         <div className="lb-finder" data-finder hidden>
           <div className="lb-search-row">
             <label className="lb-find lb-find--big">

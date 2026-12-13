@@ -17,6 +17,8 @@ import {
 } from "./shelves";
 import { AuthorPage, AuthorsPage, Byline, CollectionPage, CollectionsPage, contemporaries } from "./ShelfPages";
 
+import { EDITIONS, PLANS, planPath } from "../library/editions";
+
 const SHELL = `<!doctype html>
 <html lang="en">
   <head>
@@ -55,6 +57,7 @@ const books = libraryFiles(SHELL);
 const guides = guideFiles(SHELL);
 const ALL = { ...guides, ...books, ...shelves };
 const KNOWN = new Set<string>([
+  PLANS, ...EDITIONS.map(planPath),
   "/", "/#demo", "/#pricing", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...BOOKS.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),
@@ -122,7 +125,7 @@ describe("the author and collection pages written out", () => {
         expect(page.querySelector('.lb-entry a[href="' + href + '"]')).toBeTruthy();
         expect(pick.querySelector("span")!.textContent).toMatch(/hour|minute/);
       }
-      expect(sitemap()).toContain("<loc>https://mothli.com/library/" + path + "</loc><lastmod>2026-12-13");
+      expect(sitemap()).toContain("<loc>https://mothli.com/library/" + path + "</loc><lastmod>" + (path.startsWith("authors/") ? "2026-12-14" : "2026-12-13"));
     }
   });
 

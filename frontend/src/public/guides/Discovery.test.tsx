@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fireEvent, render, waitFor } from "@testing-library/react";
 import { expect, test, vi } from "vitest";
+import { EDITIONS } from "../library/editions";
 import { BOOKS, bookPath } from "../library/model";
 import { CHARACTERS, characterLinks } from "./Characters";
 import { FINDER } from "./ClassicFinder";
@@ -15,6 +16,8 @@ const catalogue = JSON.parse(read("classic-finder.json")) as {
 test("every finder guide goes to the matching edition, with no duplicate source numbers", () => {
   expect(new Set(catalogue.books.map(b => b[0])).size).toBe(2000);
   const links = new Map(BOOKS.map(b => [b.pg, b.slug]));
+  for (const book of EDITIONS) links.set(book.pg, "reading-plans/" + book.slug);
+  expect(catalogue.books.filter(row => row[5]?.startsWith("reading-plans/"))).toHaveLength(EDITIONS.length);
   for (const [pg, title, author, minutes, genres, slug] of catalogue.books) {
     expect([title, author, genres.length, minutes > 0].every(Boolean)).toBe(true);
     expect(slug).toBe(links.get(pg) ?? null);

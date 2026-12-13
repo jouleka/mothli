@@ -73,9 +73,9 @@ export const FEATURE_GUIDES: Guide[] = [
     path: "/guides/spoiler-free-book-recaps",
     section: "guides",
     title: "Spoiler-free book recaps that stop where you stopped",
-    searchTitle: "Spoiler-Free Book Recaps: Catch Up Without Reading Ahead",
+    searchTitle: "Free Chapter Summaries & Recaps Without Spoilers",
     description:
-      "Try free chapter recaps for Pride and Prejudice and The Great Gatsby. Learn how to remember a plot without seeing what happens next.",
+      "Pick your last finished chapter for a free recap and a book club question. Try all 61 chapters of Pride and Prejudice or all 9 of The Great Gatsby.",
     lede:
       "Put a book down for a week and the details slip. Search for a summary and the first result tells you how it ends. Mothli gives you the story so far, written only from the pages you’ve already read.",
     updated: "2026-12-14",

@@ -4,6 +4,7 @@ Run from backend with python -m scripts.build_classic_finder. Keep reviewed edit
 first, even when another version of a title has more downloads.
 """
 import json
+import math
 import re
 from pathlib import Path
 
@@ -19,6 +20,7 @@ def build():
         book = json.loads(path.read_text())
         editions[book["pg"]] = book["slug"]
 
+    plans = {b["pg"]: b for b in json.loads((LIBRARY / "readingPlans.json").read_text())}
     rows = rows_on_offer(70, 2026)
     found = {}
     for row in sorted(rows, key=lambda item: item.pg not in editions):
@@ -27,8 +29,11 @@ def build():
         if (row.language != "en" or not row.genres or not row.author or not key
                 or len(title) > 110 or len(row.author) > 70 or row.kb < 12 or key in found):
             continue
-        found[key] = [row.pg, title, row.author, round(row.kb * 1024 / 1500),
-                      sorted(row.genres), editions.get(row.pg)]
+        plan = plans.get(row.pg)
+        minutes = math.ceil(plan["words"] / 250) if plan else round(row.kb * 1024 / 1500)
+        path = "reading-plans/" + plan["slug"] if plan else editions.get(row.pg)
+        found[key] = [row.pg, plan["title"] if plan else title, row.author, minutes,
+                      sorted(row.genres), path]
         if len(found) == 2000:
             break
     if len(found) != 2000:

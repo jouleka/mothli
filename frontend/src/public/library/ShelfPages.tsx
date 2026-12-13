@@ -2,6 +2,7 @@
  * they add to the book pages and the library's index: a book's byline linked to its author, and
  * where else to look. The book pages' own frame and covers (BookPage.tsx), drawn once at build time
  * into plain HTML (guides/render.tsx); nothing here runs in the browser. */
+import { EDITIONS, planPath } from "./editions";
 import { startingPoints } from "./startingPoints";
 import { Frame, Out } from "../guides/GuidePage";
 import { Cover, FeaturedBooks, readingTime } from "./BookPage";
@@ -213,6 +214,12 @@ export function AuthorPage({ author, authors = AUTHORS, collections = COLLECTION
           {author.books.map((book) => <BookEntry key={book.slug} book={book} authors={authors} whole showAuthor={false} />)}
         </ol>
         <ReadNote />
+        {EDITIONS.some(book => book.author === author.name) && <section className="lb-index-part">
+          <h2>More by {author.name}</h2>
+          <p>Use these editions for reading time estimates and printable book club plans.</p>
+          <ul>{EDITIONS.filter(book => book.author === author.name).map(book =>
+            <li key={book.pg}><a href={planPath(book)}>{book.title}</a></li>)}</ul>
+        </section>}
         {lists.length > 0 && (
           <section className="lb-index-part" aria-labelledby="in-collections">
             <h2 id="in-collections">In the collections</h2>
