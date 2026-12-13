@@ -106,6 +106,21 @@ describe("the guides written out", () => {
     }
   });
 
+  test("the calculator has a readable example before enhancement and is linked from related guides", () => {
+    const path = "/guides/reading-plan-calculator";
+    const html = files["guides/reading-plan-calculator.html"];
+    expect(html).toContain('<script src="/site-plan.js" defer></script>');
+    expect(html).toContain("12 pages each evening");
+    const card = "https://mothli.com/reading-plan-card.png";
+    expect(html).toContain(`<meta property="og:image" content="${card}"`);
+    expect(html).toContain(`<meta name="twitter:image" content="${card}"`);
+    expect(html).toContain(`"image":"${card}"`);
+    for (const source of ["guides", "guides/get-back-into-a-book", "guides/spoiler-free-book-recaps"]) {
+      expect(files[source + ".html"]).toContain(`href="${path}"`);
+      expect(files[source + ".html"]).not.toContain("site-plan.js");
+    }
+  });
+
   test("the sample recap stays behind its chapter boundary and leads to the source book", () => {
     const html = files["guides/spoiler-free-book-recaps.html"];
     const page = new DOMParser().parseFromString(html, "text/html");

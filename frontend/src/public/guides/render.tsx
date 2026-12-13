@@ -16,7 +16,7 @@ import { PAGE_PATHS } from "../pages";
 import { TITLES } from "../PublicPage";
 import {
   FRONT_DESCRIPTION, SITE_ORIGIN, absolute, bookStructuredData, breadcrumbData, escapeAttribute, guideStructuredData,
-  headTags,
+  headTags, type HeadOf,
 } from "../seo";
 import { BookPage, LibraryPage, crumbsOfBook } from "../library/BookPage";
 import {
@@ -32,6 +32,7 @@ import {
   COLLECTIONS_PATH, COLLECTIONS_SEARCH_TITLE, COLLECTIONS_TITLE, authorDescription, authorPath, authorSearchTitle,
   authorsWithPages, checkShelves, collectionDescription, collectionPath, lifeYears, type Author, type BuiltCollection,
 } from "../library/shelves";
+import { PLAN_CARD, PLAN_DATE, READING_PLAN } from "./ReadingPlan";
 import { COMPARISONS } from "./compare";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
@@ -39,7 +40,7 @@ import {
   PATH_PATTERN, SECTION_DESCRIPTIONS, SECTION_PATHS, SECTION_SEARCH_TITLES, SECTION_TITLES, type Guide, type Section,
 } from "./model";
 
-export const GUIDES: Guide[] = [...FEATURE_GUIDES, ...COMPARISONS];
+export const GUIDES: Guide[] = [...FEATURE_GUIDES, READING_PLAN, ...COMPARISONS];
 const SECTIONS: Section[] = ["guides", "compare"];
 
 const ROOT = '<div id="root"></div>';
@@ -74,13 +75,14 @@ export function checkGuides(guides: Guide[] = GUIDES): void {
  * and markup; the app's module script and preloads taken out, its stylesheet kept. */
 export function staticDocument(shell: string, page: {
   path: string; title: string; description: string; markup: string; structured: unknown[]; type: "website" | "article";
+  card?: HeadOf["card"];
   /** The page's own enhancements (public/site-*.js), run after it is read; it is whole without them. */
   scripts?: `/site-${string}.js`[];
 }): string {
   if (shell.split(ROOT).length !== 2) throw new Error(`index.html must hold ${ROOT} once`);
   const title = escapeAttribute(page.title);
   const description = escapeAttribute(page.description);
-  const head = headTags({ path: page.path, title, description, type: page.type, structured: page.structured }).join("\n    ");
+  const head = headTags({ path: page.path, title, description, type: page.type, structured: page.structured, card: page.card }).join("\n    ");
   const document = shell
     .replace(/\s*<script type="module"[^>]*><\/script>/g, "")
     .replace(/\s*<link rel="modulepreload"[^>]*>/g, "")
@@ -101,6 +103,7 @@ export function guideFiles(shell: string): Record<string, string> {
   checkGuides();
   const files: Record<string, string> = {};
   for (const guide of GUIDES) {
+    const card = guide === READING_PLAN ? PLAN_CARD : undefined;
     const shown = guide.searchTitle ?? guide.title;
     const title = /\bMothli\b/.test(shown) ? shown : `${shown} · Mothli`;
     files[`${guide.path.slice(1)}.html`] = staticDocument(shell, {
@@ -109,10 +112,11 @@ export function guideFiles(shell: string): Record<string, string> {
       description: guide.description,
       type: "article",
       markup: renderToStaticMarkup(<GuidePage guide={guide} titleOf={titleOf} />),
-      scripts: ["/site-guides.js"],
+      card,
+      scripts: guide === READING_PLAN ? ["/site-guides.js", "/site-plan.js"] : ["/site-guides.js"],
       structured: guideStructuredData({
         path: guide.path, title: guide.title, description: guide.description, updated: guide.updated,
-        crumbs: crumbsOf(guide), faq: guide.faq,
+        crumbs: crumbsOf(guide), faq: guide.faq, card,
       }),
     });
   }
@@ -320,8 +324,8 @@ const latest = (books: Book[]) => books.map(bookModified).sort().at(-1)!;
  * pages, and the small print. */
 export function sitemap(): string {
   const entries: { path: string; modified?: string; priority: string }[] = [
-    { path: "/", modified: PUBLIC_REVISION, priority: "1.0" },
-    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: PUBLIC_REVISION, priority: "0.8" })),
+    { path: "/", modified: PLAN_DATE, priority: "1.0" },
+    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: section === "guides" ? PLAN_DATE : PUBLIC_REVISION, priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
     { path: LIBRARY_PATH, modified: PUBLIC_REVISION, priority: "0.7" },
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: bookModified(book), priority: "0.6" })),
