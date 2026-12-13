@@ -348,7 +348,7 @@ const reviews: Record<number, Review> = {
     },
   },
   1342: {
-    description: "Lost track of the Bennets? Pick your chapter in Pride and Prejudice to check names and relationships. Try the opening recaps or read the novel free.",
+    description: "Lost track of the Bennets? Pick your chapter in Pride and Prejudice to check names and relationships. Try all 61 chapter recaps or read the novel free.",
     stops: {
       1: {
         label: "Chapter I",
@@ -423,7 +423,7 @@ const reviews: Record<number, Review> = {
     },
   },
   345: {
-    description: "Whose diary are you reading? Follow Dracula’s journals and letters by chapter, with a cast guide, opening recaps and questions for your book club.",
+    description: "Whose diary are you reading? Follow Dracula’s journals and letters by chapter, with a cast guide, 27 recaps and questions for your book club.",
     stops: {
       1: {
         label: "Chapter I",
@@ -491,7 +491,7 @@ const reviews: Record<number, Review> = {
     },
   },
   25344: {
-    description: "Meet Hester Prynne and the crowd around the scaffold in The Scarlet Letter. Check names, early chapter recaps and discussion questions as you read.",
+    description: "Meet Hester Prynne and the crowd around the scaffold in The Scarlet Letter. Check names, 24 chapter recaps and discussion questions as you read.",
     stops: {
       2: {
         label: "Chapter II",

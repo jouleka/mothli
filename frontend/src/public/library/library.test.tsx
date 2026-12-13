@@ -246,7 +246,7 @@ describe("what crawlers and assistants read", () => {
     const xml = sitemap();
     expect(xml).toContain("<loc>https://mothli.com/library</loc>");
     for (const book of BOOKS) {
-      const revision = "2026-12-13";
+      const revision = "2026-12-14";
       expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built > revision ? book.built : revision}</lastmod>`);
     }
   });
@@ -546,13 +546,13 @@ describe("the picker", () => {
   });
 
   test("the full recaps filter only includes editions with questions at every stop", () => {
-    const sample = BOOKS.filter(book => [11, 1342, 1524, 345, 69087].includes(book.pg));
+    const sample = BOOKS.filter(book => [11, 1342, 1524, 345, 69087, 84].includes(book.pg));
     const { container } = render(<LibraryPage books={sample} />);
     enhance();
     fireEvent.click(container.querySelector("[data-filter='recaps']")!);
     const visible = [...container.querySelectorAll("[data-books] > li:not([hidden]) a")];
     expect(visible.map(a => a.getAttribute("href"))).toEqual(
-      sample.filter(book => [11, 1524, 69087].includes(book.pg)).map(bookPath));
+      sample.filter(book => [11, 1342, 1524, 345, 69087].includes(book.pg)).map(bookPath));
   });
 
   test("surprise me chooses from matching books, skips repeats and clears stale suggestions", () => {

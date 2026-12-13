@@ -265,4 +265,410 @@ export const chapterNotes: Record<number, Record<string, [string, string]>> = {
     "Chapter XI": ["The sentence begun in the previous chapter finishes with a kitten. Alice has woken up.", "Could the surprise work as well if the whole sentence appeared on one page?"],
     "Chapter XII": ["Alice tries to match the kittens with the chess pieces and asks who dreamed the adventure. The question about Alice and the Red King passes to the reader.", "Which details would you use to argue that the dream belonged to the Red King?"],
   },
+  1342: {
+    "Chapter IV": [
+      "Jane confides her admiration for Bingley. Elizabeth thinks her sister is too generous to his sisters. The friends Bingley and Darcy have also come away from the assembly with very different impressions.",
+      "Which pair disagrees more freely, the sisters or the friends?",
+    ],
+    "Chapter VI": [
+      "Charlotte worries that Bingley may never guess how much Jane likes him. Darcy is beginning to admire Elizabeth, who turns down a chance to dance with him at Lucas Lodge.",
+      "Why does Charlotte want Jane to show more than she feels?",
+    ],
+    "Chapter VII": [
+      "The younger girls have officers to visit in Meryton. Jane rides to Netherfield at her mother’s insistence, gets caught in the rain and falls ill. Elizabeth walks over to nurse her.",
+      "What does the walk cost Elizabeth that a carriage ride would not?",
+    ],
+    "Chapter VIII": [
+      "The Bingley sisters ridicule Elizabeth’s muddy clothes while Darcy admires her bright eyes. Over cards and books the company assembles a daunting list of accomplishments for a woman.",
+      "Which of the speakers could meet their own requirements?",
+    ],
+    "Chapter IX": [
+      "Mrs. Bennet arrives with Kitty and Lydia to see Jane. She has no wish to hurry the patient home. Lydia takes the opportunity to remind Bingley of his promise of a ball.",
+      "Who gets what they came for on this visit?",
+    ],
+    "Chapter X": [
+      "Caroline keeps interrupting Darcy as he writes to his sister. Elizabeth and Darcy debate whether a friend’s wishes alone should persuade Bingley to change his plans.",
+      "What would count as a good reason for Bingley to stay?",
+    ],
+    "Chapter XI": [
+      "Caroline abandons a book and persuades Elizabeth to walk about the room. Darcy refuses to join them. Elizabeth searches for a weakness she can laugh at in him.",
+      "Why does Darcy think he has a better view from his chair?",
+    ],
+    "Chapter XII": [
+      "Elizabeth borrows Bingley’s carriage when her mother declines to send one. Jane and Elizabeth return to a disappointed mother and a father very glad to have them back.",
+      "What do the different welcomes tell us about life during the girls’ absence?",
+    ],
+    "Chapter XIII": [
+      "Mr. Bennet reads a letter from Mr. Collins, the cousin who stands to inherit Longbourn. The visitor arrives with apologies for the inheritance and praise for almost everything he sees.",
+      "Why might compliments about the house be especially hard to hear?",
+    ],
+    "Chapter XIV": [
+      "Mr. Collins delights Mr. Bennet with stories of Lady Catherine and an account of how he prepares his compliments. Lydia interrupts his attempt to read sermons aloud.",
+      "Who is entertaining whom after dinner?",
+    ],
+    "Chapter XV": [
+      "Mrs. Bennet steers Mr. Collins’s interest from Jane to Elizabeth. In Meryton the girls meet Wickham and witness a startling exchange of looks between him and Darcy.",
+      "What could an impartial witness say for certain about that encounter?",
+    ],
+    "Chapter XVI": [
+      "At the Philipses’ gathering Wickham tells Elizabeth that Darcy denied him a living intended by Darcy’s father. Mr. Collins finds an audience for his accounts of Rosings.",
+      "What makes Elizabeth feel that Wickham has earned her confidence?",
+    ],
+    "Chapter XVII": [
+      "Jane tries to find a misunderstanding that would clear both men. An invitation to Netherfield delights Elizabeth until Mr. Collins secures her first two dances.",
+      "Which part of Elizabeth’s imagined evening disappears first?",
+    ],
+    "Chapter XVIII": [
+      "Wickham stays away from the ball. Elizabeth dances with Darcy and raises the subject of Wickham. Her family’s talk and performances give her plenty of other reasons to blush.",
+      "Which embarrassment would have been easiest to prevent?",
+    ],
+    "Chapter XIX": [
+      "Mr. Collins lists his reasons for marrying and proposes to Elizabeth. She refuses as plainly as she can. He treats her answer as a conventional encouragement to ask again.",
+      "How could Elizabeth possibly satisfy his test of sincerity?",
+    ],
+    "Chapter XX": [
+      "Mrs. Bennet appeals to her husband to force the match. Mr. Bennet gives Elizabeth a choice between losing her mother’s good opinion by refusing and losing his by accepting.",
+      "Does Mr. Bennet’s joke settle the disagreement or just end the conversation?",
+    ],
+    "Chapter XXI": [
+      "Wickham explains his absence from the ball. A letter from Caroline announces the party’s departure for London and outlines a future for Bingley involving Georgiana Darcy.",
+      "Which parts of Caroline’s letter describe plans and which describe wishes?",
+    ],
+    "Chapter XXII": [
+      "Charlotte makes time for Mr. Collins and accepts his proposal. Elizabeth struggles to reconcile the choice with her opinion of her friend. Charlotte wants the security of a home.",
+      "Which risks does Charlotte think she can afford?",
+    ],
+    "Chapter XXIII": [
+      "Sir William announces the engagement at Longbourn. Mrs. Bennet moves from disbelief to indignation at the thought of Charlotte eventually taking her place there.",
+      "How does the inheritance make two neighbours into rivals?",
+    ],
+    "Chapter XXIV": [
+      "Caroline confirms that the party will remain in London. Jane blames her own hopes. Elizabeth suspects that Bingley’s friends have used his willingness to be guided.",
+      "What does each sister protect by choosing her explanation?",
+    ],
+    "Chapter XXV": [
+      "The Gardiners come for Christmas and invite Jane to stay with them in London. Mrs. Gardiner notices Elizabeth’s interest in Wickham and remembers the Derbyshire of his boyhood.",
+      "What can a visitor notice that the household takes for granted?",
+    ],
+    "Chapter XXVI": [
+      "Mrs. Gardiner cautions Elizabeth about a match without money. In London Jane finally sees Caroline’s friendship cool. Wickham turns his attentions to an heiress.",
+      "How consistently does Elizabeth apply her aunt’s advice?",
+    ],
+    "Chapter XXVII": [
+      "On the way to visit Charlotte, Elizabeth stops in London. Jane is still unhappy. The Gardiners invite Elizabeth on a summer tour that might take them to the Lakes.",
+      "Why is it such a relief to imagine a journey with these particular companions?",
+    ],
+    "Chapter XXVIII": [
+      "Mr. Collins gives his guests a tour of the parsonage. Elizabeth begins to see how Charlotte arranges her days. A carriage outside brings a first glimpse of Miss de Bourgh.",
+      "Which feature of the house would Charlotte value most?",
+    ],
+    "Chapter XXIX": [
+      "At Rosings Lady Catherine questions Elizabeth about her family’s education and finds her surprisingly willing to answer back. Mr. Collins carefully distributes his compliments.",
+      "At what point does curiosity become a claim to authority?",
+    ],
+    "Chapter XXX": [
+      "Charlotte’s choice of sitting room makes more sense to Elizabeth as she learns the household routine. Darcy and his cousin Colonel Fitzwilliam arrive and call at the parsonage.",
+      "How much freedom has Charlotte made for herself with a seating arrangement?",
+    ],
+    "Chapter XXXI": [
+      "At the piano Elizabeth tells Colonel Fitzwilliam about Darcy’s reluctance to dance. Darcy pleads difficulty with strangers. Elizabeth compares conversation to practising music.",
+      "How far does the comparison between talking and playing hold?",
+    ],
+    "Chapter XXXII": [
+      "Darcy finds Elizabeth alone and stays for a strained conversation about the distance between Charlotte and her family. Charlotte wonders whether the visits mean more than politeness.",
+      "When does a distance of fifty miles sound small?",
+    ],
+    "Chapter XXXIII": [
+      "Colonel Fitzwilliam tells Elizabeth that Darcy recently saved a friend from an imprudent marriage. Convinced he means Jane and Bingley, she returns home with a headache.",
+      "What has the colonel actually confirmed?",
+    ],
+    "Chapter XXXIV": [
+      "Darcy proposes, dwelling on the obstacles his feelings have overcome. Elizabeth refuses him and demands answers about Jane and Wickham. His surprise gives way to anger.",
+      "What response had Darcy prepared himself to hear?",
+    ],
+    "Chapter XXXV": [
+      "Darcy hands Elizabeth a letter. He explains his reading of Jane’s feelings and gives his own account of Wickham’s dealings with his family, including an attempt to elope with Georgiana.",
+      "Where does Darcy distinguish what he observed from what he assumed?",
+    ],
+    "Chapter XXXVI": [
+      "Elizabeth reads the letter again. She tests Wickham’s story against her memories and admits how strongly vanity shaped her judgement. The account of her family hurts too.",
+      "Which memory changes meaning most on a second reading?",
+    ],
+    "Chapter XXXVII": [
+      "Darcy and the colonel depart. Lady Catherine draws up plans for Elizabeth’s return journey while Elizabeth privately reviews the conduct of her parents and younger sisters.",
+      "What kind of advice could Elizabeth actually use just now?",
+    ],
+    "Chapter XXXVIII": [
+      "Mr. Collins formally congratulates himself on the comforts his guest has witnessed. Elizabeth says goodbye to Charlotte and travels with Maria to London to rejoin Jane.",
+      "Does Charlotte need Elizabeth to admire her marriage?",
+    ],
+    "Chapter XXXIX": [
+      "Lydia and Kitty meet the travellers with a lunch their sisters must pay for. Lydia announces that Wickham’s courtship of Miss King is over and urges a family trip to Brighton.",
+      "What does Lydia consider good news?",
+    ],
+    "Chapter XL": [
+      "Elizabeth shares the story of Darcy’s proposal and Wickham’s conduct with Jane, keeping back the part about Bingley. Together they decide against exposing Wickham publicly.",
+      "Who might benefit from knowing even a little of the story?",
+    ],
+    "Chapter XLI": [
+      "Lydia receives an invitation to Brighton from Mrs. Forster. Elizabeth asks her father to intervene, but he sends Lydia off. Elizabeth lets Wickham know her opinion of Darcy has changed.",
+      "What does Mr. Bennet expect Brighton to teach Lydia?",
+    ],
+    "Chapter XLII": [
+      "A shorter holiday takes Elizabeth and the Gardiners to Derbyshire. Elizabeth agrees to visit Pemberley after learning that its owner is away.",
+      "Why does Elizabeth need a stranger’s assurance before accepting a family outing?",
+    ],
+    "Chapter XLIII": [
+      "The housekeeper praises Darcy warmly. He appears unexpectedly in the grounds and surprises Elizabeth again by welcoming her relations and asking to introduce his sister.",
+      "Whose view of Darcy carries most weight during this visit?",
+    ],
+    "Chapter XLIV": [
+      "Darcy brings Georgiana to meet Elizabeth. Bingley joins them and asks questions that remind Elizabeth of Jane. The Gardiners begin to suspect the strength of Darcy’s attachment.",
+      "What does Bingley remember without needing a prompt?",
+    ],
+    "Chapter XLV": [
+      "Elizabeth and her aunt call on Georgiana. Caroline brings up the militia, disconcerting Georgiana. After Elizabeth leaves, Caroline’s criticism elicits high praise from Darcy.",
+      "Who understands why the remark about the officers is painful?",
+    ],
+    "Chapter XLVI": [
+      "Two delayed letters from Jane bring news that Lydia has run away with Wickham and may be unmarried. Darcy finds Elizabeth in distress. The Gardiners prepare to take her home.",
+      "How does the delay between writing and reading change the impact of the letters?",
+    ],
+    "Chapter XLVII": [
+      "The travellers hurry home and learn more about Wickham’s debts. Jane shows Elizabeth the lighthearted note Lydia left for Mrs. Forster. Mr. Gardiner prepares to join the search.",
+      "What does Lydia imagine her friends will find funny?",
+    ],
+    "Chapter XLVIII": [
+      "The search in London brings little news. Mr. Collins sends a particularly cruel letter of condolence. Mr. Bennet returns home and briefly accepts the blame for his indulgence.",
+      "What would useful sympathy have sounded like in Mr. Collins’s letter?",
+    ],
+    "Chapter XLIX": [
+      "Mr. Gardiner has found the couple. Wickham will marry Lydia on surprisingly modest terms. Mr. Bennet suspects a large hidden expense while Mrs. Bennet begins planning wedding clothes.",
+      "Why does the same letter bring relief to one parent and anxiety to the other?",
+    ],
+    "Chapter L": [
+      "Mr. Bennet regrets saving so little. Wickham is to join a regiment in the north. Elizabeth persuades her father to receive the newlyweds before they leave.",
+      "What difference could a brief visit make to Lydia’s future?",
+    ],
+    "Chapter LI": [
+      "Lydia returns boasting of her new rank among the sisters. In recounting the wedding she lets slip that Darcy attended. Elizabeth writes at once to her aunt.",
+      "Why does a detail Lydia almost forgets matter so much to Elizabeth?",
+    ],
+    "Chapter LII": [
+      "Mrs. Gardiner explains how Darcy traced the couple and paid to arrange their marriage. Elizabeth reconsiders his motives and gently checks Wickham’s version of his past.",
+      "Which credit would Darcy prefer somebody else to receive?",
+    ],
+    "Chapter LIII": [
+      "After the Wickhams leave, Bingley returns to Netherfield and calls with Darcy. Mrs. Bennet’s very different welcomes make Elizabeth painfully conscious of what her mother cannot know.",
+      "What would change if Mrs. Bennet knew who had helped Lydia?",
+    ],
+    "Chapter LIV": [
+      "At dinner Bingley sits beside Jane. Darcy is too far from Elizabeth for conversation. Even her carefully chosen position at tea gives them little opportunity to speak.",
+      "How much power does a hostess have over an evening’s possibilities?",
+    ],
+    "Chapter LV": [
+      "Mrs. Bennet engineers time alone for Jane and Bingley. He proposes and Jane accepts. Jane learns that Bingley had been unaware of her stay in London.",
+      "Why does Jane find it so important to clear Bingley of neglect?",
+    ],
+    "Chapter LVI": [
+      "Lady Catherine arrives to demand that Elizabeth deny an engagement to Darcy and promise never to accept him. Elizabeth will give no such undertaking.",
+      "What does Lady Catherine think gives her the right to ask for a promise?",
+    ],
+    "Chapter LVII": [
+      "Mr. Bennet reads Elizabeth a letter from Mr. Collins reporting rumours of her marriage to Darcy. He expects her to share his amusement at the impossibility of the match.",
+      "What has Mr. Bennet missed by treating the letter as a joke?",
+    ],
+    "Chapter LVIII": [
+      "On a walk Elizabeth thanks Darcy for helping Lydia. He renews his offer and hears a different answer. They compare accounts of the letter, Lady Catherine’s visit and Bingley’s return.",
+      "How did Lady Catherine’s interference give Darcy hope?",
+    ],
+    "Chapter LIX": [
+      "Jane needs convincing that Elizabeth loves Darcy. Mr. Bennet is concerned for her happiness until she explains how her feelings changed. Mrs. Bennet is dazzled by the news.",
+      "Which member of the family asks Elizabeth the most important question?",
+    ],
+    "Chapter LX": [
+      "Elizabeth asks Darcy when he began to love her. They trace their misunderstandings and write to their relations. The replies and visits bring very different reactions to the engagement.",
+      "Why is it easier for the pair to date their mistakes than their affection?",
+    ],
+    "Chapter LXI": [
+      "The narrator follows the two marriages into family life. Jane and Elizabeth live near each other, Kitty benefits from their company and the Gardiners remain treasured guests at Pemberley.",
+      "Which relationship outside the marriages makes the ending feel complete?",
+    ],
+  },
+  345: {
+    "Chapter VI": [
+      "Mina and Lucy spend time in Whitby, where Mr. Swales challenges the stories on the gravestones. Seward records Renfield’s curious arrangements for feeding his pets. A strange ship approaches the coast.",
+      "Which observer seems most confident about interpreting the signs in front of them?",
+    ],
+    "Chapter VII": [
+      "A storm drives the Demeter into Whitby with a dead man at the wheel. A dog leaps ashore. The captain’s log records a crew disappearing one man at a time.",
+      "What can the newspaper report tell us that the captain could never have written?",
+    ],
+    "Chapter VIII": [
+      "Mina finds Lucy asleep in the churchyard with a dark figure bending over her. She notices two marks on Lucy’s throat. News finally arrives that Jonathan is ill in a hospital abroad.",
+      "Why is Mina so ready to blame her own safety pin?",
+    ],
+    "Chapter IX": [
+      "Mina and Jonathan marry in the hospital. She seals his notebook. Back in England Lucy’s failing health leads Arthur to seek Seward’s help, and Seward calls in Van Helsing.",
+      "What does each friend decide to keep from someone else?",
+    ],
+    "Chapter X": [
+      "Arthur and then Seward give blood to Lucy. Van Helsing orders garlic flowers for her room and fastens a wreath around her neck. The household has little idea why this matters.",
+      "What explanation would you want before taking over the night watch?",
+    ],
+    "Chapter XI": [
+      "Lucy’s mother removes the flowers and opens the window. A wolf escapes from the zoo. In a desperate memorandum Lucy records the shattering of the window and her mother’s death.",
+      "Why does the timing of the telegram matter as much as its contents?",
+    ],
+    "Chapter XII": [
+      "The doctors find Lucy barely alive. Quincey gives blood, but her strength fails again. Van Helsing stops Arthur from kissing her during a disturbing change in her manner. Lucy dies.",
+      "What do the doctors notice that Arthur finds hardest to see?",
+    ],
+    "Chapter XIII": [
+      "Lucy is buried. In London Jonathan recognises a younger-looking Count and Mina decides to read the journal. A newspaper reports children wandering off with a mysterious lady.",
+      "Which two records would you put side by side first?",
+    ],
+    "Chapter XIV": [
+      "Mina shares Jonathan’s journal with Van Helsing. His assurance that the account is true restores Jonathan’s confidence. Van Helsing tells Seward who he thinks has been marking the children’s throats.",
+      "Why should confirming a terrifying story make Jonathan feel better?",
+    ],
+    "Chapter XV": [
+      "Seward and Van Helsing find Lucy’s coffin empty at night and occupied again by day. Van Helsing asks Arthur and Quincey to come to the tomb and see for themselves.",
+      "What evidence would it take to change Seward’s mind?",
+    ],
+    "Chapter XVI": [
+      "The men watch Lucy approach with a child. Arthur drives a stake through her heart and sees her familiar expression return. The group agrees to pursue the source of her condition.",
+      "What does Arthur need to recognise before he can act?",
+    ],
+    "Chapter XVII": [
+      "Mina turns Seward’s recordings into typescript and shares the other journals with him. Jonathan traces the shipment of earth to Carfax. The accounts begin to form a single chronology.",
+      "What can the group now discover that no individual diarist could?",
+    ],
+    "Chapter XVIII": [
+      "Mina visits Renfield. Van Helsing explains the Count’s strengths and limitations to the assembled group. Before the expedition, Renfield makes an unusually urgent plea for release.",
+      "Which parts of Renfield’s appeal deserve a second hearing?",
+    ],
+    "Chapter XIX": [
+      "The searchers find only twenty-nine of the fifty boxes at Carfax. Mina, left out of their discussions, records a strange mist and a night she cannot clearly remember.",
+      "How does excluding Mina affect what the group knows?",
+    ],
+    "Chapter XX": [
+      "Jonathan follows the carriers’ trail to other London addresses, including a house in Piccadilly. Seward puzzles over Renfield’s changing interests until an attendant reports a serious injury.",
+      "How do the questions Jonathan asks differ from Seward’s?",
+    ],
+    "Chapter XXI": [
+      "Renfield describes trying to resist the Count. The men break into the Harkers’ room and find Dracula forcing Mina to drink his blood. Some of their records have been destroyed.",
+      "Why does the survival of a second copy matter so much now?",
+    ],
+    "Chapter XXII": [
+      "A sacred wafer burns Mina’s forehead. The men treat the boxes at Carfax and enter the Piccadilly house. Their count leaves one box still to find.",
+      "How does the group use arithmetic to turn fear into a plan?",
+    ],
+    "Chapter XXIII": [
+      "Dracula escapes the confrontation in Piccadilly. At Mina’s suggestion Van Helsing hypnotises her before sunrise. The sounds she hears suggest the Count has taken to water.",
+      "Why might sounds be more useful than a description of the scene?",
+    ],
+    "Chapter XXIV": [
+      "The group identifies a ship bound for Varna. Fearing the Count may learn their plans through her, Mina asks to be kept in the dark, then makes a case for joining the journey.",
+      "How has Mina’s reason for accepting secrecy changed?",
+    ],
+    "Chapter XXV": [
+      "Mina asks her companions for a grave promise. The party waits at Varna, only to learn that the Count’s ship has reached Galatz. They reconsider what he may have learnt from them.",
+      "What makes a long wait especially dangerous in this pursuit?",
+    ],
+    "Chapter XXVI": [
+      "Enquiries at Galatz and Mina’s study of the map suggest a river route for the box. The party divides, travelling by launch, on horseback and towards the castle by carriage.",
+      "Which assumption in Mina’s reasoning would be most costly to get wrong?",
+    ],
+    "Chapter XXVII": [
+      "Van Helsing enters the castle and destroys the three women. The pursuers intercept the cart before sunset. Jonathan and Quincey destroy the Count, Mina’s scar disappears and Quincey dies of his wounds.",
+      "Whose testimony carries the ending, and what can that witness actually see?",
+    ],
+  },
+  25344: {
+    "Chapter I": [
+      "A crowd waits outside the heavy prison door. The narrator considers the early settlement’s need for a jail and a burial ground, then offers the reader a flower from a wild rosebush.",
+      "What sort of beginning does the rose make possible beside a prison?",
+    ],
+    "Chapter V": [
+      "Hester chooses to remain near the town after her release. Needlework supports her and her child. People who shun her are willing to wear her embroidery on solemn occasions.",
+      "What does the exception for bridal veils tell us about the town?",
+    ],
+    "Chapter VI": [
+      "Hester names her daughter Pearl. The child plays alone, fights back against other children and takes a particular interest in the bright letter on her mother’s dress.",
+      "Where does the description of Pearl reveal more about her mother’s fears than her own behaviour?",
+    ],
+    "Chapter VII": [
+      "Hester takes a pair of gloves to the governor and hopes to challenge a plan to take Pearl away. In the hall, a polished breastplate makes the scarlet letter look enormous.",
+      "Who else in the story sees Hester the way the armour reflects her?",
+    ],
+    "Chapter VIII": [
+      "Pearl tells the minister she was plucked from a rosebush. Hester appeals to Dimmesdale, whose argument persuades the governor to leave mother and child together.",
+      "What does Dimmesdale understand about Pearl that a test of religious knowledge misses?",
+    ],
+    "Chapter IX": [
+      "Chillingworth becomes the ailing Dimmesdale’s physician and moves into the same house. Some townspeople begin to doubt that the arrangement is the blessing they once imagined.",
+      "How much privacy can a patient reasonably expect in this house?",
+    ],
+    "Chapter X": [
+      "The physician and the minister debate the value of confessing a secret. While Dimmesdale sleeps, Chillingworth draws aside his clothing and reacts with extraordinary delight.",
+      "Why are we shown the observer’s face instead of what he sees?",
+    ],
+    "Chapter XI": [
+      "Chillingworth exploits his knowledge to torment Dimmesdale. The minister’s public declarations of unworthiness only increase his reputation for holiness. In private he punishes himself.",
+      "What would his congregation need to hear before it believed him?",
+    ],
+    "Chapter XII": [
+      "Dimmesdale mounts the scaffold at night. Hester and Pearl join him, and a meteor lights the sky. The next day a sexton returns a glove and supplies another reading of the sign.",
+      "Who gets to decide what a mark in the sky means?",
+    ],
+    "Chapter XIII": [
+      "Seven years have changed the town’s reading of Hester’s letter. Her care for others has earned a measure of respect. Seeing Dimmesdale’s condition, she resolves to confront the physician.",
+      "How much of Hester’s thinking remains invisible to the people who praise her?",
+    ],
+    "Chapter XIV": [
+      "Hester tells Chillingworth she intends to reveal his identity to Dimmesdale. The physician acknowledges what revenge has made of him but sees little prospect of changing course.",
+      "Why might it suit Chillingworth to describe his choices as fate?",
+    ],
+    "Chapter XV": [
+      "Hester admits to herself how much she hates Chillingworth. Pearl makes a green letter out of eelgrass and asks about both her mother’s badge and the minister’s hand over his heart.",
+      "Which connection can Pearl make without knowing the history behind it?",
+    ],
+    "Chapter XVI": [
+      "Hester and Pearl wait in the forest for Dimmesdale. Pearl pursues the sunlight and asks about the Black Man. The minister approaches with his hand over his heart.",
+      "How does Pearl turn the landscape into an explanation of her mother’s life?",
+    ],
+    "Chapter XVII": [
+      "Hester tells Dimmesdale that his physician is her husband. After a bitter exchange he forgives her. Hester urges him to leave and promises he need not go alone.",
+      "When does the conversation shift from making sense of the past to imagining a future?",
+    ],
+    "Chapter XVIII": [
+      "Dimmesdale embraces the idea of departure. Hester throws off the letter and lets down her hair. The sunlight returns as they call Pearl over to meet him.",
+      "Why does the narrator give the weather such a conspicuous part in this scene?",
+    ],
+    "Chapter XIX": [
+      "Pearl refuses to cross the brook until Hester puts the letter back on. She questions whether the minister will walk with them in town and washes away his kiss.",
+      "What does Pearl insist on that the adults have left undecided?",
+    ],
+    "Chapter XX": [
+      "Returning to town with escape in prospect, Dimmesdale feels a succession of startling impulses. He refuses more medicine and spends the night writing a new Election Sermon.",
+      "Why does the familiar town look so different to the minister?",
+    ],
+    "Chapter XXI": [
+      "Hester and Pearl watch the Election Day crowd. The shipmaster tells Hester that Chillingworth has arranged to sail on the very vessel chosen for their escape.",
+      "What can Hester’s stillness conceal in a crowd devoted to celebration?",
+    ],
+    "Chapter XXII": [
+      "Dimmesdale walks in the procession with unexpected vigour. Hester listens to his sermon from outside the church. A second message from the shipmaster reaches her through Pearl.",
+      "What does Hester hear in a voice when the words are indistinct?",
+    ],
+    "Chapter XXIII": [
+      "After the sermon Dimmesdale calls Hester and Pearl to the scaffold. He publicly acknowledges his part in the shame, bares his chest and dies after Pearl kisses him.",
+      "How does this gathering answer Pearl’s question on the night of the meteor?",
+    ],
+    "Chapter XXIV": [
+      "Witnesses disagree about what they saw. Chillingworth dies and leaves his property to Pearl. Hester eventually returns to her cottage and becomes a counsellor to other women. A single emblem marks two graves.",
+      "Why close with a precisely described emblem after so many conflicting accounts?",
+    ],
+  },
 };

@@ -7,6 +7,7 @@
  * JavaScript (and a search engine) opens only what they have read. public/site-library.js turns
  * the same markup into a picker: "I've read up to: Chapter III" shows everyone met by then, and
  * nothing from after it. */
+import { characterLinks } from "../guides/Characters";
 import { Frame, Out } from "../guides/GuidePage";
 import { MothliMark } from "../../ui/MothliMark";
 import {
@@ -145,13 +146,13 @@ function Chapter({ section, index, single }: { section: CastSection; index: numb
         <span className="lb-chapter-count">{!section.people.length ? "Reading notes" : plural(section.people.length, single || hasUpdates ? "person" : "new person", single || hasUpdates ? "people" : "new people")}</span>
       </summary>
       {section.recap ? (
-        <details className="lb-recap">
+        <details className="lb-recap" data-nosnippet="">
           <summary>Recap and discussion · {section.label}</summary>
           <p>{section.recap}</p>
           <p className="lb-discuss"><strong>For your book club</strong>{section.question}</p>
         </details>
       ) : section.words ? (
-        <details className="lb-recap">
+        <details className="lb-recap" data-nosnippet="">
           <summary>{section.passages?.length ? "Revisit the text" : "Reading time"} · {section.label}</summary>
           <p className="lb-duration">{section.words.toLocaleString("en-US")} words · About {minutes} min to read</p>
           {!!section.passages?.length && (
@@ -360,6 +361,10 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
         </header>
 
         <Cast book={book} />
+        {characterLinks(book.pg).length > 0 && <section className="lb-about">
+          <h2>Character guides</h2>
+          {characterLinks(book.pg).map(({ name, path }) => <p key={path}><a href={path}>{name}</a></p>)}
+        </section>}
 
         <section className="lb-about" aria-labelledby="about">
           <h2 id="about">About the book</h2>
@@ -367,6 +372,8 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
           {book.readingQuestion && <div className="lb-question">
             <h3>A question for your book club</h3>
             <p>{book.readingQuestion}</p>
+            <button type="button" className="gd-action" data-card={book.short} data-book={book.author}
+              data-prompt={book.readingQuestion} hidden>Save question card</button>
           </div>}
           {book.readingQuestion ? (
             <details className="lb-recap" data-nosnippet="">
@@ -444,6 +451,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
           <FeaturedBooks books={books} />
         </header>
         <LibraryShelves />
+        <p>Looking for a shorter read? <a href="/guides/free-book-finder">Find a book by genre and reading time</a>.</p>
         <div className="lb-finder" data-finder hidden>
           <div className="lb-search-row">
             <label className="lb-find lb-find--big">
