@@ -26,6 +26,7 @@ are read with a cap before they are parsed (past it, 413); a malformed start is 
 
 from __future__ import annotations
 
+import asyncio
 import base64
 import binascii
 import hashlib
@@ -120,6 +121,10 @@ class SessionIn(BaseModel):
 # operator can provision it. The client never supplies an account, issuer or plan.
 DEMO_READER = IdentityClaims(issuer="urn:mothli:demo", subject="demo|play",
                              display_name="Demo Reader", email=None, email_verified=False)
+
+
+# Keep password verification off the event loop and bound CPU work per server process.
+_DEMO_SLOT = asyncio.Lock()
 
 
 class DemoIn(BaseModel):
@@ -367,7 +372,7 @@ async def demo(request: Request) -> JSONResponse:
     This never creates or links identities, and cannot prove recent authentication
     for account changes. A subscription, if any, is granted separately by the operator.
     """
-    expected = request.app.state.settings.android_demo_pass_sha256
+    expected = request.app.state.settings.android_demo_pass_hash
     client = parse_client_header(request.headers)
     if (not expected or client is None or client.platform != "android"
             or "authorization" in request.headers or SESSION_COOKIE in request.cookies):
@@ -379,7 +384,13 @@ async def demo(request: Request) -> JSONResponse:
         body = DemoIn.model_validate_json(raw)
     except ValidationError:
         return _failed("body")
-    if not secrets.compare_digest(digest_token(body.passcode).hex(), expected):
+    if _DEMO_SLOT.locked():
+        return _failed("body")
+    verifier = bytes.fromhex(expected)
+    async with _DEMO_SLOT:
+        derived = await asyncio.to_thread(
+            hashlib.pbkdf2_hmac, "sha256", body.passcode.encode("ascii"), verifier[:16], 600_000)
+    if not secrets.compare_digest(derived, verifier[16:]):
         return _failed("body")
     now = _now(request)
     identity = await request.app.state.auth_repository.find_identity(DEMO_READER, now=now)

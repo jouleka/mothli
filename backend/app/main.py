@@ -490,7 +490,7 @@ def create_app(
                 new_accounts_auto_link="on" if settings.auto_link == "on" else "unasked",
                 probation_days=settings.auto_link_probation_days,
                 stopped_connections=settings.stopped_connections() | (
-                    frozenset() if settings.android_demo_pass_sha256 else frozenset({"demo"})),
+                    frozenset() if settings.android_demo_pass_hash else frozenset({"demo"})),
                 linking_on=settings.auto_link == "on",
                 link_ceremony=settings.link_ceremony == "on",
             )
@@ -703,7 +703,7 @@ def create_app(
                     "android": {"min_build": settings.mobile_min_build_android,
                                 "latest_build": settings.mobile_latest_build_android,
                                 "store_url": settings.mobile_store_url_android or None,
-                                **({"demo_pass": True} if settings.android_demo_pass_sha256 else {})},
+                                **({"demo_pass": True} if settings.android_demo_pass_hash else {})},
                     "api_compat": API_COMPAT,
                     # ADR 0050: the ways of signing in open here, in the order the screens show
                     # them; the apps show a button for each.

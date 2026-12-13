@@ -230,8 +230,8 @@ class Settings(BaseSettings):
     # tokens are verified against it, never against OIDC_CLIENT_ID.
     oidc_native_client_id: str | None = None
     # Only the digest of a random 128-bit demo pass. Unset on ordinary deployments.
-    android_demo_pass_sha256: str | None = Field(default=None, pattern=r"^[a-f0-9]{64}$",
-                                                  repr=False)
+    android_demo_pass_hash: str | None = Field(
+        default=None, pattern=r"^[a-f0-9]{96}$", repr=False)
     # 32 random bytes, base64 (`openssl rand -base64 32`): signs the stateless native sign-in
     # attempts. Required with OIDC_NATIVE_CLIENT_ID.
     native_attempt_key: SecretStr | None = None

@@ -10,6 +10,7 @@ Each test names the attack it resists (auth-billing-security-review.md, auth-and
 from __future__ import annotations
 
 import base64
+import hashlib
 import io
 import json
 import logging
@@ -810,7 +811,9 @@ def test_demo_pass_only_opens_the_provisioned_android_reader(database, roles, tm
     url = "/api/auth/native/demo"
     headers = {"X-Mothli-Client": ANDROID}
     data = {"passcode": code, "device_id": str(uuid.uuid4())}
-    app = App(database, roles, tmp_path, android_demo_pass_sha256=digest_token(code).hex())
+    salt = uuid.uuid4().bytes
+    verifier = salt + hashlib.pbkdf2_hmac("sha256", code.encode(), salt, 600_000)
+    app = App(database, roles, tmp_path, android_demo_pass_hash=verifier.hex())
     with app.client() as client:
         assert client.get("/api/client/config").json()["android"]["demo_pass"] is True
         before = _count(database, "SELECT count(*) FROM users")
