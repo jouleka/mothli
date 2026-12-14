@@ -27,13 +27,16 @@ from app.hosted.companion import passage_index as module
 from app.hosted.companion.jobs import CompanionJobs
 from app.hosted.companion.passage_index import PassageIndexQueue, backfill
 from app.hosted.jobs import PostgresWorkerRepository
-from app.hosted.purge import PostgresAccountPurge
+from app.hosted import purge as purge_module
+from app.hosted.purge import PostgresAccountPurge, owner_tables
+from app.hosted.tenant.grants import purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.worker import DurableWorker
 from app.main import create_app
 from app.passage_models import MODELS
 from app.retrieval_passages import PASSAGE_INDEX_VERSION
 from tests.api._epub import epub_ncx
+from tests.hosted.test_account_deletion_postgres import _role
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted import test_jobs_postgres as jobs_gate
 from tests.hosted.test_companion_stream_postgres import (  # noqa: F401  (autouse fixture)
@@ -310,26 +313,95 @@ def test_another_model_makes_another_set(database, worker_dsn, readers, index_ap
     assert wrong.windows == 0 and sets(database)[-1]["failed_at"] is not None
 
 
+@pytest.fixture()
+def purge_dsn(admin_dsn, database):
+    """A login role holding exactly what the deployment grants the purge, checked."""
+    with psycopg.connect(database) as conn:
+        tables = purge_grants(owner_tables(conn))
+    with _role(admin_dsn, database, bypass=True, tables=tables) as dsn:
+        PostgresAccountPurge(dsn).check_runtime_role()
+        yield dsn
+
+
+def index_rows(dsn) -> dict:
+    """How many chapters and windows each set has (the cascade's two tables)."""
+    counted = {}
+    for table in ("passage_chapters", "passages"):
+        for row in rows(dsn, f"SELECT set_id, count(*) AS n FROM {table} GROUP BY set_id"):
+            counted.setdefault(row["set_id"], {})[table] = row["n"]
+    return counted
+
+
 def test_the_purge_erases_unheld_and_other_model_sets_and_keeps_held_ones(
-        database, worker_dsn, readers, index_app) -> None:
+        database, worker_dsn, readers, index_app, purge_dsn) -> None:
     """The break it catches (the owner's question 2, assumed): a file nobody holds keeping its
-    index, a held file's index erased, or an old model's sets kept for ever."""
+    index, a held file's index erased, or an old model's sets kept for ever; and, run as the
+    purge role the deployment grants, a set erased with its chapters or windows left behind (the
+    cascade) or the role refused the erasure."""
     a, book_a = reader(index_app, readers, "a")
     b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
     a.mark(book_a, [1])
     b.mark(book_b, [1])
     drain(worker(index_app[2], worker_dsn, StandIn()))
     assert len(sets(database)) == 2
+    before = index_rows(database)
+    assert len(before) == 2 and all(n["passage_chapters"] == 3 and n["passages"] >= 6
+                                    for n in before.values())
     with psycopg.connect(database) as conn:
         conn.execute("UPDATE books SET deleted_at=now() WHERE id=%s", (book_b,))
-    purge = PostgresAccountPurge(database)
+    purge = PostgresAccountPurge(purge_dsn)
     assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 1
     [kept] = sets(database)
     assert built(database, kept["id"]) == [1, 2, 3]
-    assert rows(database, "SELECT DISTINCT set_id FROM passages") == [{"set_id": kept["id"]}]
+    assert index_rows(database) == {kept["id"]: before[kept["id"]]}
     assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 0
+    assert purge.erase_passage_sets(windows=None, model=None) == 0
     assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=E5.identity) == 1
-    assert sets(database) == [] and rows(database, "SELECT * FROM passages") == []
+    assert sets(database) == [] and index_rows(database) == {}
+    with pytest.raises(ValueError):
+        purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=None)
+
+
+def test_the_purge_erases_other_models_sets_only_with_the_index_on_in_its_own_settings(
+        database, worker_dsn, readers, index_app, purge_dsn, tmp_path, monkeypatch,
+        capsys) -> None:
+    """The break it catches: a clean-up run without the index's settings (so with the default
+    PASSAGE_MODEL, or another) erasing every set the worker built as "another model's". With
+    ``HOSTED_PASSAGE_INDEX`` off in its settings it erases only the sets nobody holds; on, the
+    sets of a model other than its own go too."""
+    a, book_a = reader(index_app, readers, "a")
+    b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1])
+    b.mark(book_b, [1])
+    e5 = index_app[2].state.settings.model_copy(
+        update={"passage_model": "intfloat/multilingual-e5-small"})
+    drain(worker(index_app[2], worker_dsn, StandIn(E5), settings=e5))     # the worker's model
+    assert [row["model"] for row in sets(database)] == [E5.identity, E5.identity]
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE books SET deleted_at=now() WHERE id=%s", (book_b,))
+    monkeypatch.setenv("HOSTED_PURGE_DSN", purge_dsn)
+
+    def run(**settings) -> str:
+        made = read_map_gate.hosted_settings("postgresql://unused.invalid/x",
+                                             tmp_path / "objects",
+                                             **{**CHAT, "passage_model_dir": "/unused/models",
+                                                **settings})
+        assert made.hosted_passage_index == settings.get("hosted_passage_index", False)
+        monkeypatch.setattr("app.config.Settings", lambda *args, **kwargs: made)
+        assert purge_module.main([]) == 0
+        return capsys.readouterr().out
+
+    # Off (the purge's default), and its PASSAGE_MODEL not the worker's: only B's unheld set.
+    assert "passage sets erased 1" in run()
+    [kept] = sets(database)
+    assert kept["model"] == E5.identity and built(database, kept["id"]) == [1, 2, 3]
+    assert "passage sets erased 0" in run(hosted_passage_index=False)
+    # On, with the worker's model: nothing else goes.
+    assert "passage sets erased 0" in run(hosted_passage_index=True,
+                                          passage_model="intfloat/multilingual-e5-small")
+    # On, with another model (the runbook's warning): the worker's set is erased as another's.
+    assert "passage sets erased 1" in run(hosted_passage_index=True)
+    assert sets(database) == [] and index_rows(database) == {}
 
 
 def test_the_backfill_asks_once_per_read_book_of_readers_mothli_works_for(

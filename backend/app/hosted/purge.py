@@ -54,7 +54,8 @@ a new edition from its first chapter.
 
 Last, the passage index (ADR 0060 section 12): a file's set is erased, with its chapters and
 windows, at the first run that finds nobody holding the file (the same holder test), and so is
-every set of a window version or model other than this server's. Rebuilding one costs only
+every set of a window version or model other than this server's: that last only while the run's
+own settings have ``HOSTED_PASSAGE_INDEX`` on, so the model it compares with is the worker's. Rebuilding one costs only
 processor time, so no 30 days are kept (the owner's question 2, assumed). A run building a set
 erased under it loses its hold and stops; the next run starts the set again.
 """
@@ -366,15 +367,21 @@ class PostgresAccountPurge:
                         sql.Identifier("public", table)), (owner_id, book_id))
         return True
 
-    def erase_passage_sets(self, *, windows: str, model: str) -> int:
+    def erase_passage_sets(self, *, windows: str | None, model: str | None) -> int:
         """Erase every passage set nobody holds the file of, and every set of another window
         version or model than ``windows`` and ``model``, with their chapters and windows (the
-        tables' cascade), in one transaction. How many sets went."""
+        tables' cascade), in one transaction. How many sets went.
+
+        ``windows`` and ``model`` both None: only the sets nobody holds go, whatever their model
+        (the purge's settings do not say which model the worker builds with)."""
+        if (windows is None) != (model is None):
+            raise ValueError("give both the window version and the model, or neither")
+        others = "index_set.windows<>%s OR index_set.model<>%s OR " if model is not None else ""
         with self._connect() as conn:
             return len(conn.execute(
                 f"""DELETE FROM public.passage_sets AS index_set
-                    WHERE index_set.windows<>%s OR index_set.model<>%s OR NOT {_SET_HELD}
-                    RETURNING 1""", (windows, model)).fetchall())
+                    WHERE {others}NOT {_SET_HELD}
+                    RETURNING 1""", () if model is None else (windows, model)).fetchall())
 
 
 @dataclass(frozen=True, slots=True)
@@ -472,8 +479,15 @@ def main(argv: list[str] | None = None) -> int:
         editions = purge_unheld_editions(repository, storage)
     finally:
         storage.close()
-    passage_sets = repository.erase_passage_sets(
-        windows=PASSAGE_INDEX_VERSION, model=passage_model(settings.passage_model).identity)
+    # Sets of another model or window version are erased only while this run's own settings
+    # say the index is on, so its PASSAGE_MODEL is the worker's (the runbook, section 4o): a
+    # purge run without the index's settings must not erase the worker's sets as "another
+    # model's". Sets nobody holds go either way.
+    if settings.hosted_passage_index:
+        passage_sets = repository.erase_passage_sets(
+            windows=PASSAGE_INDEX_VERSION, model=passage_model(settings.passage_model).identity)
+    else:
+        passage_sets = repository.erase_passage_sets(windows=None, model=None)
     print(f"erased {result.erased}, unfinished {result.unfinished}, held {result.held}, "
           f"waiting {waiting}; editions erased {editions.erased}, "
           f"unfinished {editions.unfinished}, waiting {editions.waiting}; "
