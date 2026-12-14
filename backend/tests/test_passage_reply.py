@@ -183,6 +183,21 @@ def test_six_meaning_hits_are_read_unless_a_caller_asks_for_more():
             retrieve_ask_sources("zzz", **common, semantic_limit=wrong)
 
 
+def test_the_reply_asks_for_no_more_meaning_hits_than_retrieval_accepts():
+    """The break it catches: ``MAX_SEMANTIC_HITS`` lowered in ``ask.py`` without the reply's
+    ``INDEX_SEMANTIC_LIMIT``, so every reply with the index on raises ``ValueError`` (and falls
+    back to today's search) instead of reading its index hits."""
+    import app.ask as ask
+    import app.stream_conversation as stream
+
+    assert INDEX_SEMANTIC_LIMIT == ask.MAX_SEMANTIC_HITS == stream.MAX_SEMANTIC_HITS
+    assert INDEX_HITS <= INDEX_SEMANTIC_LIMIT
+    raw, chapters, hits = _seeds(12)
+    assert len(retrieve_ask_sources("zzz", bookmark=12, chapters=chapters, read_chapter=raw.get,
+                                    semantic_hits=hits, atoms={}, candidate_pool=True,
+                                    semantic_limit=INDEX_SEMANTIC_LIMIT)) >= INDEX_SEMANTIC_LIMIT
+
+
 def test_a_meaning_hit_past_the_bookmark_is_dropped_whatever_the_limit():
     """E4 is unchanged with ten: a hit naming a chapter not reached is never loaded or used."""
     raw, chapters, hits = _seeds(3)

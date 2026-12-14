@@ -23,7 +23,7 @@ from uuid import uuid4
 from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict
 
-from app.ask import (AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
+from app.ask import (MAX_SEMANTIC_HITS, AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
                      conversation_retrieval_question, recap_request, retrieve_ask_sources, source_facts)
 from app.ask_context import complete_ask_context
 from app.ask_evidence import AskEvidenceError
@@ -63,7 +63,7 @@ ASKED_TURNS = 200           # how far back Mothli's own words are read for what 
 # answered within INDEX_LOOKUP_SECONDS is not waited for.
 INDEX_HITS = 6
 INDEX_LEAD = 3
-INDEX_SEMANTIC_LIMIT = 10
+INDEX_SEMANTIC_LIMIT = MAX_SEMANTIC_HITS       # the most retrieve_ask_sources accepts
 INDEX_LOOKUP_SECONDS = 0.4
 logger = logging.getLogger("mothli.conversation")
 

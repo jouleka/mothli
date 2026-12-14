@@ -1,9 +1,13 @@
-"""With the passage index's switches off (their default), a reply is found exactly as before
-(ADR 0060 section 12): nothing of the index's model, build or search is imported by the app, the
-worker or any module a reply's retrieval runs through, and no index job is asked for.
+"""The passage index's switches off (their default; ADR 0060 section 12). What is asserted here:
+the switches default to off; importing the app, the worker and every module a reply's retrieval
+runs through imports nothing of the index's model, build or search (nor the model libraries); a
+finished chapter asks for no index job with ``HOSTED_PASSAGE_INDEX`` off; and with
+``HOSTED_PASSAGE_SEARCH`` off the route hands a reply no lookup, without importing the index.
+That a reply is then the same as before is shown elsewhere (``test_passage_reply.py``, the
+Postgres reply tests).
 
-The break it catches: a reply path that loads the model (hundreds of megabytes) or calls the
-door on a server that never turned the index on; or an index job queued without the switch.
+The break it catches: a reply path that loads the model (hundreds of megabytes) or would call
+the door on a server that never turned the index on; or an index job queued without the switch.
 """
 
 from __future__ import annotations
