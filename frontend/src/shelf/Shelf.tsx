@@ -6,7 +6,7 @@ import { InstallApp } from "../pwa/InstallApp";
 import {
   activeOfflineOwner,
   cacheBookForOffline,
-  isBookSavedOffline,
+  savedBookIds,
   offersChat,
   offersHistory,
   type OfflineSession,
@@ -268,16 +268,8 @@ export function Shelf({
   useEffect(() => {
     let dead = false;
     if (!books || !("caches" in globalThis)) return;
-    void Promise.all(
-      books.map(async (book) =>
-        (await isBookSavedOffline(book.book_id, owner)) ? book.book_id : null,
-      ),
-    ).then((saved) => {
-      if (!dead)
-        setOfflineState({
-          owner,
-          ids: new Set(saved.filter((id): id is string => id !== null)),
-        });
+    void savedBookIds(books.map((book) => book.book_id), owner).then((ids) => {
+      if (!dead) setOfflineState({ owner, ids });
     });
     return () => {
       dead = true;
