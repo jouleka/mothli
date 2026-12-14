@@ -176,7 +176,7 @@ describe("the author and collection pages written out", () => {
       for (const data of structured(document)) {
         for (const [, url] of JSON.stringify(data).matchAll(/"(https:\/\/mothli\.com[^"#]*)"/g)) {
           const path = fromSite(url);
-          if (path.startsWith("/?") || path.startsWith("/book-covers/") || path === "/mothli-card.png") continue;
+          if (path.startsWith("/?") || path.startsWith("/book-covers/") || path === "/mothli-card.png?v=2") continue;
           expect(KNOWN.has(path), `${name}'s structured data names ${url}`).toBe(true);
         }
       }

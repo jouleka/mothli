@@ -8,7 +8,7 @@
 
 .moth .moth-wing {
   transform-box: view-box;
-  transform-origin: 38px 30px;
+  transform-origin: 50% 50%;
 }
 
 /* alive: most of the time still, then a quick double flick of the wings, as moths do */

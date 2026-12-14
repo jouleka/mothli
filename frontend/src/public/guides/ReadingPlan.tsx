@@ -4,7 +4,7 @@ import type { Guide } from "./model";
 export const PLAN_DATE = "2026-12-14";
 
 export const PLAN_CARD = {
-  path: "/reading-plan-card.png",
+  path: "/reading-plan-card.png?v=2",
   width: 1200,
   height: 630,
   alt: "Free reading plan calculator. Print your bookmark with Mothli.",
