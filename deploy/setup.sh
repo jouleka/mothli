@@ -7,12 +7,12 @@
 #   deploy/setup.sh set NAME [--replace]  paste one value (input hidden) into the right file
 #   deploy/setup.sh check                 name what is still to fill in, and who fills it in
 #   deploy/setup.sh backup-key            make the backup key with Mothli's own image (once, ever)
-#   deploy/setup.sh cron [--show]         put the six scheduled lines in this user's crontab
+#   deploy/setup.sh cron [--show]         put the seven scheduled lines in this user's crontab
 #   deploy/setup.sh worker on|off         turn the job worker on or off (COMPOSE_PROFILES=worker)
 #
 # It never prints a value, a part of one or its length, and never replaces a value that is
 # already there unless `set` is told to. Running it twice changes nothing. It touches only the two
-# settings files, this user's crontab (its own six marked lines) and, for backup-key, Mothli's
+# settings files, this user's crontab (its own seven marked lines) and, for backup-key, Mothli's
 # own compose project: no other container, network, project or tunnel on this machine.
 set -Eeuo pipefail
 umask 077
@@ -818,7 +818,7 @@ cmd_backup_key() {
   say "Copy deploy/.env to your offline place again now: it holds the backup key."
 }
 
-# ---- cron: the six scheduled lines, marked as this script's own --------------------------------
+# ---- cron: the seven scheduled lines, marked as this script's own ------------------------------
 
 MARK="# mothli-setup:"
 
@@ -836,6 +836,9 @@ cron_lines() {
   say "*/10 * * * * cd '$ROOT' && deploy/report.sh notice-mail -- $compose exec -T web python -m app.hosted.notice_mail >> deploy/backups/notice-mail.log 2>&1 ${MARK}notice-mail"
   # ADR 0058: the hourly check of plans bought in the apps against the App Store and Google Play.
   say "45 * * * * cd '$ROOT' && deploy/report.sh store-check -- $compose exec -T web python -m app.hosted.store_check >> deploy/backups/store-check.log 2>&1 ${MARK}store-check"
+  # D58: the day's totals for the owner's dashboard. Not through report.sh: a missed run harms
+  # nothing, and the dashboard shows when it last heard. Does nothing without its two settings.
+  say "50 * * * * cd '$ROOT' && python3 deploy/totals.py >> deploy/backups/totals.log 2>&1 ${MARK}totals"
 }
 
 cmd_cron() {
@@ -854,7 +857,7 @@ cmd_cron() {
     if [ -n "$current" ]; then printf '%s\n' "$current" | grep -vF "$MARK" || true; fi
     printf '%s\n' "$new"
   } | crontab -
-  say "the crontab has Mothli's six lines (backup 03:00, erasing 04:00, Polar check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes, app stores check every hour at :45)"
+  say "the crontab has Mothli's seven lines (backup 03:00, erasing 04:00, Polar check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes, app stores check every hour at :45, totals for the dashboard every hour at :50)"
   if printf '%s\n' "$current" | grep -vF "$MARK" \
       | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.polar_check|app\.hosted\.identities|app\.hosted\.notice_mail|app\.hosted\.store_check'; then
     say "note: the crontab also has an older Mothli line written by hand; remove it with crontab -e so nothing runs twice"

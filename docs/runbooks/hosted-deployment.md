@@ -129,22 +129,23 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's six scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+7. Put Mothli's seven scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
    Polar at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
-   10 minutes (step 4l), and the hourly check of plans bought in the apps at :45 (step 4m):
+   10 minutes (step 4l), the hourly check of plans bought in the apps at :45 (step 4m), and the
+   hourly totals for your dashboard at :50 (step 6c; it does nothing until you set it up):
    ```
    deploy/setup.sh cron
    ```
-   It adds six lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those six and nothing else.
+   It adds seven lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those seven and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Polar's API key is in
    (step 4c), `deploy/backups/polar-check.log` says `POLAR_API_KEY and HOSTED_BILLING_DSN are
    required` every hour, and until a store is switched on (step 4m),
    `deploy/backups/store-check.log` says `checked 0, changed 0, failed 0 (no store is switched
-   on)`. All are expected then and change nothing. Each line runs its job
+   on)`. All are expected then and change nothing. Each of the first six lines runs its job
    through `deploy/report.sh`, which leaves the job and its log as they are and, once the alerts
    are set up (step 6a, after the first backup works), emails you when a job fails or goes quiet.
 8. Check it (step 6 below), then open `https://YOURDOMAIN` and sign in.
@@ -1425,7 +1426,7 @@ Each email says what happened and when, the first command to type, and the step 
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the six crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the first six crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,
@@ -1517,6 +1518,23 @@ account ids only (never a title, a word of a conversation or an email address):
   was recorded, a failed call, a check or an embedding); their whole input counts as full price.
 
 To compare, run it for the same number of days before the change and again after it.
+
+## 6c. Daily totals on your own dashboard
+
+`deploy/totals.py` counts each UTC day's totals and sends them to a dashboard of yours every hour
+at :50: readers active, sign-ups and sign-ins (web, iOS, Android), books added, messages to
+Mothli, marks, checkouts started, plans paid, AI cost and failed jobs. Numbers only: no account,
+address, name, title or word a reader wrote leaves the server (decision D58). The shared library
+and the demo reader are not counted. "Readers active" is known for today only, so it starts on the
+day you switch this on; the rest go ten days back.
+
+It sends nothing until `deploy/.env` has `MOTHLI_TOTALS_URL` (an address that takes
+`{"metrics": [{"day", "section", "name", "segment", "value", "position"}]}` by POST with a bearer
+key) and `MOTHLI_TOTALS_TOKEN` (that key). Try it once by hand; it answers `sent 10 days`:
+```
+python3 deploy/totals.py
+```
+Its log is `deploy/backups/totals.log`. A missed hour is made up by the next one.
 
 ## 7. When something is wrong
 
