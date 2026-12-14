@@ -109,7 +109,7 @@
 .lp .ml-welcome-cta::after { content: ""; width: 15px; height: 15px; background: currentColor; clip-path: polygon(0 45%,79% 45%,45% 11%,53% 3%,100% 50%,53% 97%,45% 89%,79% 55%,0 55%); }
 .lp .ml-welcome-cta:hover { transform: translateY(-2px); }
 .lp .ml-welcome-cta:active { transform: translateY(1px); }
-.lp-small { font: 400 14px/1.5 var(--m-ui); color: var(--m-soft); }
+.lp-small { text-wrap: pretty; font: 400 14px/1.5 var(--m-ui); color: var(--m-soft); }
 .lp-small a, .lp-read-more a { color: var(--m-accent); text-underline-offset: 3px; }
 .lp-try { display: inline-flex; align-items: center; min-height: 46px; gap: 9px; text-decoration: none; color: var(--m-ink); font: 550 16px var(--m-ui); }
 .lp-try:hover { color: var(--m-accent); }
@@ -726,3 +726,16 @@
 @media (prefers-reduced-motion: no-preference) {
   body:has(.lp-flyer) .lp-hero-moth .moth { visibility: hidden; }
 }
+
+.lp-mobile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-top: 6px;
+  color: var(--m-accent);
+  font: 600 14px/1.4 var(--m-ui);
+  text-decoration: none;
+}
+.lp-mobile-link svg { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
+.lp-mobile-link:hover { text-decoration: underline; text-underline-offset: 3px; }

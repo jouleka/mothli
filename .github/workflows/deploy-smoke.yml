@@ -96,7 +96,12 @@ jobs:
             if grep -q '@@' "page-$page.html"; then echo "/$page has a placeholder"; exit 1; fi
           done
           has page-.html 'Read with a friend in the margin.'
-          has page-.html 'Mothli reads along with you and answers from the pages you’ve read so far.'
+          has page-.html 'Ask Mothli about the story up to your bookmark.'
+          has page-.html 'href="https://apps.apple.com/app/id6842137341"'
+          has page-.html 'href="/guides/mothli-apps"'
+          get --fail -o apps.html "$PROXY/guides/mothli-apps"
+          has apps.html 'Download Mothli on the App Store'
+          has apps.html 'The Android app is in review on Google Play.'
           has page-.html 'You’ll see the prices when you choose.'
           has page-.html 'who sells Mothli on our behalf.'
           has page-.html 'Mothli is run by Smoke Test Operator.'

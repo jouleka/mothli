@@ -3,13 +3,14 @@
  * given; where something could not be checked, they say so. They say where Mothli costs more or
  * does less, too. */
 import { Choose, CompareTable, Out, Part, Verdict } from "./GuidePage";
+import { APPS_PATH, DEVICES } from "../platforms";
 import type { Guide } from "./model";
 
-const UPDATED = "2026-11-30";
 const CHECKED = "30 November 2026";
-const REVISED = "2026-12-12";
+const REVISED = "2026-12-14";
+const platforms = <a href={APPS_PATH}>{DEVICES}</a>;
 /** Mothli's own prices when these pages were written; the front page always has the current ones. */
-const MOTHLI_PRICE = "Reading is free. The companion costs $12.99 a month or $79.99 a year in the US";
+const MOTHLI_PRICE = "Reading is free. The US web price for the companion is $12.99 a month or $79.99 a year";
 
 export const COMPARISONS: Guide[] = [
   {
@@ -20,7 +21,7 @@ export const COMPARISONS: Guide[] = [
     description:
       "Mothli, BookPal, Kindle’s Ask This Book, Google Play Books, Inkspell, Seven Reads and ChatGPT compared: spoilers, your own books, platforms and price.",
     lede:
-      "Reading apps with an AI you can ask about the book have arrived quickly. The question that separates them is simple: does the AI only know the pages you’ve read? Here’s how the main options compare, as their own pages described them on " + CHECKED + ".",
+      "When you ask “Who’s that again?”, the best answer depends on where you stopped. Compare how seven apps handle spoilers, which books they accept and where you can read.",
     updated: REVISED,
     body: () => (
       <>
@@ -40,12 +41,12 @@ export const COMPARISONS: Guide[] = [
         <Part title="At a glance">
           <div className="gd-table-wrap">
             <table className="gd-table gd-table--stack">
-              <caption className="pp-quiet">As described by each product’s own pages or the press cited, {CHECKED}.</caption>
+              <caption className="pp-quiet">Mothli availability checked 14 December 2026. Other products reflect the sources cited below, checked {CHECKED}.</caption>
               <thead>
                 <tr><th scope="col">Product</th><th scope="col">Limited to what you’ve read?</th><th scope="col">Your own EPUBs?</th><th scope="col">Where</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Mothli</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes: notes stamped by chapter, bounded by your bookmark</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (plus FB2, MOBI, AZW3 without DRM)</td><td data-label="Where">Any browser; installable</td></tr>
+                <tr><th scope="row">Mothli</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, up to your bookmark</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (plus DRM-free FB2, MOBI and AZW3 on the web)</td><td data-label="Where">{platforms}</td></tr>
                 <tr><th scope="row">BookPal</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (“Spoiler Shield”)</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Where">iPhone; Android announced</td></tr>
                 <tr><th scope="row">Kindle Ask This Book / Story So Far</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by default</td><td data-label="Your own EPUBs?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: selected Kindle store titles</td><td data-label="Where">Kindle app and devices; US</td></tr>
                 <tr><th scope="row">Google Play Books “Book Insights”</th><td data-label="Limited to what you’ve read?">Recaps cover what you’ve read</td><td data-label="Your own EPUBs?">Requires an eligible Play Books title</td><td data-label="Where">Android, iOS, web; English</td></tr>
@@ -58,11 +59,10 @@ export const COMPARISONS: Guide[] = [
         </Part>
         <Part title="Mothli">
           <p>
-            A reader and a companion in one, in the browser. Bring your own DRM-free EPUBs or pick from a
-            free library of public-domain classics. Mothli keeps notes on the book chapter by chapter,
-            each stamped with the chapter that revealed it, and is only given what comes before your
-            bookmark: a chat beside the page, a who’s who, and the story so far.{" "}
-            {MOTHLI_PRICE}. There is no free trial of the companion.
+            Read on iPhone, iPad or the web. Bring a DRM-free EPUB or choose a free classic.
+            If you lose track of a character, open Cast to see who they are and jump back to their
+            last scene. The companion draws on the book up to your bookmark.{" "}
+            {MOTHLI_PRICE}.
           </p>
         </Part>
         <Part title="BookPal">
@@ -119,7 +119,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "What is the best spoiler-free AI reading app?",
         answer:
-          "It depends on where you read. Mothli works in any browser with your own EPUBs and free classics, BookPal is an iPhone app, Kindle’s features cover selected Kindle store titles in the US, and Inkspell is an Android companion app. Look for one that limits the AI to the pages you have read.",
+          "Mothli opens your EPUBs and free classics on iPhone, iPad and the web. BookPal works with printed books on iPhone. Kindle’s features cover selected store titles. Inkspell is an Android companion app. Look for one that limits the AI to the pages you have read.",
       },
       {
         question: "Is there an AI book companion that works with my own EPUB files?",
@@ -138,9 +138,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Kindle X-Ray, Ask This Book and Story So Far",
     searchTitle: "Kindle X-Ray Alternative for EPUBs: Mothli vs Kindle AI",
     description:
-      "Kindle’s X-Ray and AI recaps cover Kindle store titles. Mothli brings a spoiler-free who’s who and story so far to your own EPUBs, in any browser, anywhere.",
+      "Kindle’s X-Ray and AI recaps cover Kindle store titles. Use Mothli for character guides and recaps of your own EPUBs on iPhone, iPad and the web.",
     lede:
-      "Where did you get your book? Kindle offers Ask This Book and Story So Far on selected store titles. Mothli works with your own DRM-free EPUBs and free classics in a browser.",
+      "Where did you get your book? Kindle offers Ask This Book and Story So Far on selected store titles. Mothli works with your own DRM-free EPUBs and free classics on iPhone, iPad and the web.",
     updated: REVISED,
     body: () => (
       <>
@@ -164,11 +164,11 @@ export const COMPARISONS: Guide[] = [
           <CompareTable
             other="Kindle"
             rows={[
-              ["Which books", "Your own DRM-free EPUB, FB2, MOBI and AZW3 files, and free public-domain classics", "Kindle store books. Ask This Book and Story So Far cover selected English titles"],
+              ["Which books", "Your own DRM-free EPUBs and free classics. The web reader also converts FB2, MOBI and AZW3", "Kindle store books. Ask This Book and Story So Far cover selected English titles"],
               ["Books you add yourself", "Yes: that’s what Mothli is for", "X-Ray generally doesn’t work on sideloaded books"],
-              ["Spoilers", "Notes stamped with the chapter that revealed them; only what comes before your bookmark", "Ask This Book and Story So Far are limited to your progress by default"],
+              ["Spoilers", "Uses passages and notes up to your bookmark", "Ask This Book and Story So Far are limited to your progress by default"],
               ["Ask questions in your own words", "Yes, in a chat beside the page, in every book", "Yes, through the book menu or a highlighted passage in supported titles"],
-              ["Where", "Any modern browser: phone, tablet, computer; installable", "Kindle apps and devices"],
+              ["Where", platforms, "Kindle apps and devices"],
               ["Countries", "Wherever Mothli is sold", "Ask This Book launched in the US"],
               ["Price", MOTHLI_PRICE, "No separate charge mentioned; you buy the Kindle books"],
             ]}
@@ -187,7 +187,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there an X-Ray for EPUB books?",
         answer:
-          "Mothli gives EPUB books a who’s who that grows as you read and a story so far that stops at your bookmark, in any browser. It works on your own DRM-free EPUBs and on free public-domain classics.",
+          "Mothli gives EPUB books a who’s who that grows as you read and recaps up to your bookmark on iPhone, iPad and the web. It works on your own DRM-free EPUBs and on free public-domain classics.",
       },
       {
         question: "Why doesn’t Kindle X-Ray work on my sideloaded book?",
@@ -250,7 +250,7 @@ export const COMPARISONS: Guide[] = [
               ["Knows where you are in the book", "Yes: your bookmark, kept by the reader", "Only if you tell it, and it isn’t bound by it"],
               ["Uses later chapters", "Isn’t given them", "Can, from the upload or from what it already knows"],
               ["Answers about your edition", "Yes: from the text you’re reading", "From memory or the uploaded file"],
-              ["Reader included", "Yes: shelf, highlights, notes, read aloud", "No"],
+              ["Reader included", "Yes, on iPhone, iPad and the web", "No dedicated EPUB reader"],
               ["Price", MOTHLI_PRICE, "Free and paid plans"],
             ]}
           />
@@ -270,7 +270,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is Mothli built on ChatGPT?",
         answer:
-          "Mothli’s replies are written by a model from an AI company named on Mothli’s privacy page. What makes Mothli spoiler-free is not the model but what it is given: only the notes and passages from before your bookmark.",
+          "Mothli’s privacy page names the AI provider. The reader sends the model passages and notes up to your bookmark. AI answers can still be wrong.",
       },
     ],
     related: ["/guides/ai-reading-companion", "/compare/best-ai-reading-companions", "/guides/spoiler-free-book-recaps"],
@@ -281,9 +281,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs BookPal: two spoiler-free reading companions",
     searchTitle: "BookPal Alternative: Mothli vs BookPal Compared",
     description:
-      "BookPal and Mothli both keep their AI to the pages you’ve read. BookPal is an iPhone app and costs less; Mothli runs in any browser with a free library.",
+      "Both apps run on iPhone. Compare BookPal’s page scanning with Mothli’s synced EPUB shelf, free classics and web reader.",
     lede:
-      "BookPal and Mothli agree on the important thing: an AI reading companion must never read ahead of you. They differ in where they run, what you can read, and what they cost.",
+      "Both apps help you catch up on iPhone. BookPal can find your place from a photo of a printed page. Mothli keeps your EPUB open at the same spot on iPad and the web.",
     updated: REVISED,
     body: () => (
       <>
@@ -293,14 +293,14 @@ export const COMPARISONS: Guide[] = [
               <li>You read on Android, a Chromebook or a computer, or move between devices.</li>
               <li>You want reading and the companion in one place, with your highlights and notes beside the chat.</li>
               <li>You want <a href="/guides/free-classic-books-online">free classics</a> ready to read.</li>
-              <li>You have FB2, MOBI or AZW3 files without DRM.</li>
+              <li>You want to add DRM-free FB2, MOBI or AZW3 files on the web.</li>
             </ul>
           </Choose>
           <Choose name="BookPal">
             <ul>
-              <li>You read on an iPhone and want an app from the App Store.</li>
+              <li>You want to use your iPhone alongside a printed book.</li>
               <li>Price matters most, or you’d like a free trial first.</li>
-              <li>You like setting your place by taking a photo of a paper book’s page.</li>
+              <li>You like a short recap before each reading session.</li>
             </ul>
           </Choose>
         </Verdict>
@@ -308,16 +308,16 @@ export const COMPARISONS: Guide[] = [
           <CompareTable
             other="BookPal"
             rows={[
-              ["Spoiler boundary", "Notes stamped with the chapter that revealed them; only what comes before your bookmark", "“Spoiler Shield”, tracking your position by page"],
-              ["Where", "Any modern browser: iPhone, Android, tablet, computer; installable", "iPhone; Android “coming soon”"],
-              ["Your own books", "DRM-free EPUB, FB2, MOBI and AZW3", "Yes"],
+              ["Spoiler boundary", "Uses passages and notes up to your bookmark", "“Spoiler Shield”, tracking your position by page"],
+              ["Where", platforms, "iPhone; Android “coming soon”"],
+              ["Your own books", "DRM-free EPUBs, plus FB2, MOBI and AZW3 via the web", "Yes"],
               ["Free books", "A library of public-domain classics from Project Gutenberg", "The curated library is listed under Premium"],
               ["Reading itself", "Free: shelf, highlights, notes, read aloud", "Free tier"],
-              ["Companion price", "$12.99 a month or $79.99 a year; no trial", "$9.99 a month or $59.99 a year; 7-day trial"],
+              ["Companion price", "$12.99 a month or $79.99 a year on the US website", "$9.99 a month or $59.99 a year; 7-day trial"],
             ]}
           />
           <p className="pp-quiet">
-            BookPal details from <Out href="https://www.getbookpal.com/">getbookpal.com</Out> and its{" "}
+            BookPal pricing and platforms checked 14 December 2026 on <Out href="https://www.getbookpal.com/">getbookpal.com</Out>. See also its{" "}
             <Out href="https://www.producthunt.com/products/bookpal-ai-that-never-reads-ahead-of-you">Product Hunt page</Out>, {CHECKED}.
           </p>
         </Part>
@@ -327,7 +327,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a BookPal alternative for Android or the web?",
         answer:
-          "Mothli runs in any modern browser, on Android, iPhone, tablets and computers, and keeps its AI to the pages you have read, like BookPal.",
+          "Yes. Use Mothli in a browser on Android or a computer. The iPhone and iPad app shares the same shelf and reading position.",
       },
     ],
     related: ["/compare/best-ai-reading-companions", "/compare/kindle-x-ray", "/guides/ai-reading-companion"],
@@ -340,7 +340,7 @@ export const COMPARISONS: Guide[] = [
     description:
       "Readwise Reader’s Ghostreader helps you work with documents and highlights. Mothli lets you ask about a novel up to your bookmark.",
     lede:
-      "Readwise Reader is a superb read-it-later app, and its AI, Ghostreader, helps you understand and remember what you read. Mothli is built for a different kind of reading: novels, where the worst thing an AI can do is tell you what happens next.",
+      "Readwise Reader brings articles, newsletters and highlights together for review. Mothli keeps your place in a novel on iPhone, iPad and the web, so you can ask about the story up to that point.",
     updated: REVISED,
     body: () => (
       <>
@@ -386,10 +386,10 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Readest: two ways to read EPUBs online",
     searchTitle: "Readest Alternative with a Spoiler-Free AI: Mothli vs Readest",
     description:
-      "Readest is a free, open-source ebook reader for every platform. Mothli reads EPUBs in the browser and adds an AI companion that only knows what you’ve read.",
+      "Compare Readest and Mothli on iPhone, iPad and the web. Check ebook formats, desktop support, cloud sync and AI help for novels.",
     lede:
-      "Readest and Mothli both let you read your own EPUBs in a browser, with your place, highlights and notes synced. Readest is the broader reader, with apps for every platform and more file types. Mothli is a reader built around a spoiler-free companion for novels.",
-    updated: UPDATED,
+      "Both readers open EPUBs on iPhone, iPad and the web. Readest also has desktop apps and supports PDFs and comics. Mothli lets you ask about a character and revisit their last scene without reading ahead.",
+    updated: REVISED,
     body: () => (
       <>
         <Verdict>
@@ -398,12 +398,12 @@ export const COMPARISONS: Guide[] = [
               <li>You read novels and want to ask “who is this again?” without being told what happens next.</li>
               <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop at your bookmark.</li>
               <li>You want <a href="/library">free classics</a> ready to read, without setting up a catalogue.</li>
-              <li>You’d rather open a browser tab than install anything.</li>
+              <li>You want to jump from a character’s name back to their last scene.</li>
             </ul>
           </Choose>
           <Choose name="Readest">
             <ul>
-              <li>You want a native app on your computer or phone, or one that’s open source.</li>
+              <li>You want a desktop app for Windows, Mac or Linux.</li>
               <li>You read PDFs, comics (CBZ) or plain text as well as EPUBs.</li>
               <li>You want translation, dictionaries, side-by-side reading or deep control over the layout.</li>
               <li>You want a cheaper paid plan, or only a reader and no AI companion.</li>
@@ -414,21 +414,21 @@ export const COMPARISONS: Guide[] = [
           <CompareTable
             other="Readest"
             rows={[
-              ["Where", "Any modern browser: phone, tablet, computer; installable from the browser. No App Store or Google Play app", "Apps for macOS, Windows, Linux, Android and iOS, and a web version"],
-              ["File types", "DRM-free EPUB; FB2, MOBI and AZW3 converted to EPUB when you add them", "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT, HTML and Markdown"],
-              ["Open source", "No", "Yes (AGPL-3.0)"],
-              ["Free reading", "Yes: shelf, highlights, notes, bookmarks, read aloud, sync. Sign-in needed", "Yes: free plan with 500 MB of cloud sync storage on up to 3 devices"],
+              ["Where", platforms, "Apps for macOS, Windows, Linux, Android and iOS, and a web version"],
+              ["File types", "DRM-free EPUB. The web reader also converts FB2, MOBI and AZW3", "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT, HTML and Markdown"],
+              ["Open source", <Out href="https://github.com/jouleka/mothli">Web reader and server (MIT)</Out>, "Yes (AGPL-3.0)"],
+              ["Free reading", "Yes: shelf, highlights, notes, bookmarks, read aloud, sync. Sign-in needed", "Yes, including 500 MB of cloud sync storage"],
               ["Free books built in", "A library of public-domain classics from Project Gutenberg", "Connect OPDS catalogues and Calibre"],
-              ["AI that answers questions about the book", "Yes, in a chat beside the page", "Not described on its pages; AI summaries are listed as being built"],
-              ["Spoiler boundary", "Notes stamped with the chapter that revealed them; only what comes before your bookmark", "Not described"],
+              ["AI that answers questions about the book", "Yes, in a chat beside the page", "No bookmark-limited chat described on the pages reviewed"],
+              ["Spoiler boundary", "Uses passages and notes up to your bookmark", "Not described"],
               ["Who’s who and story so far", "Yes, as far as you’ve read", "Not described"],
               ["Translation and dictionary", "No", "Yes: paragraph translation (DeepL and others) and dictionaries"],
-              ["Paid plans", "Companion: $12.99 a month or $79.99 a year; no trial", "Plus $4.99 a month, Pro $9.99 a month (more storage, translation, AI tools); one-time storage packs"],
+              ["Paid plans", "Companion: $12.99 a month or $79.99 a year on the US website", "Plus $4.99 a month, Pro $9.99 a month (more storage, translation, AI tools); one-time storage packs"],
             ]}
           />
           <p className="pp-quiet">
-            Readest details from <Out href="https://readest.com/">readest.com</Out>, its{" "}
-            <Out href="https://readest.com/pricing">pricing page</Out> and its{" "}
+            Readest features and pricing checked 14 December 2026 on <Out href="https://readest.com/">readest.com</Out>, its{" "}
+            <Out href="https://readest.com/pricing">pricing page</Out>. See also its{" "}
             <Out href="https://github.com/readest/readest">GitHub README</Out>, {CHECKED}.
           </p>
         </Part>
@@ -438,7 +438,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a Readest alternative with an AI reading companion?",
         answer:
-          "Mothli is a browser-based EPUB reader with an AI companion that is only given the chapters before your bookmark, so it can answer questions about a novel without spoiling it. Reading in Mothli is free; the companion is a paid plan.",
+          "Mothli is a free EPUB reader for iPhone, iPad and the web. Its optional paid companion answers questions using the text up to your bookmark.",
       },
       {
         question: "Can I read EPUB files online without installing anything?",
@@ -459,7 +459,7 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Google Play Books and its Book insights",
     searchTitle: "Google Play Books Alternative: Mothli vs Book Insights",
     description:
-      "Google Play Books’ Book insights recaps English Play Books titles. Mothli brings a spoiler-free companion to your own EPUBs and free classics in any browser.",
+      "Google Play Books’ Book insights recaps English Play Books titles. Mothli brings the companion to your EPUBs on iPhone, iPad and the web.",
     lede:
       "Google has added Book insights to Play Books: Gemini-written recaps and answers that, Google says, only draw on the text up to your current position. It covers a large catalogue of English titles from Google’s store. Mothli does a similar job for books you bring yourself.",
     updated: REVISED,
@@ -477,7 +477,7 @@ export const COMPARISONS: Guide[] = [
           <Choose name="Google Play Books">
             <ul>
               <li>You buy your ebooks from Google Play: Book insights is built into the app you already read in.</li>
-              <li>You want a native app on Android or iPhone.</li>
+              <li>You want an Android app you can install from Google Play today.</li>
               <li>You read PDFs.</li>
             </ul>
           </Choose>
@@ -487,13 +487,13 @@ export const COMPARISONS: Guide[] = [
             other="Google Play Books"
             rows={[
               ["Which books get the AI", "Every book on your shelf: your own DRM-free EPUBs and the free classics", "Over a million English Play Books ebooks, marked with a “Tools” badge"],
-              ["Your own files", "EPUB; FB2, MOBI and AZW3 converted when you add them", "EPUB and PDF uploads for reading. Book insights requires an eligible title from Google Play."],
-              ["Spoilers", "Notes stamped with the chapter that revealed them; only what comes before your bookmark", "“Designed to give spoiler-free answers” from the text up to your reading position"],
+              ["Your own files", "EPUB; web import also converts FB2, MOBI and AZW3", "EPUB and PDF uploads for reading. Book insights requires an eligible title from Google Play."],
+              ["Spoilers", "Uses passages and notes up to your bookmark", "“Designed to give spoiler-free answers” from the text up to your reading position"],
               ["Recap", "The story so far, up to your bookmark", "“Catch me up”: a recap of what you’ve read so far"],
               ["Ask questions", "Yes, in a chat beside the page", "Yes: suggested questions on a highlight, or “Ask Play Books”"],
               ["Who’s who", "Yes, growing as you read", "Not described in Google’s posts"],
               ["Languages", "Books in other languages too; the companion answers in English", "English titles"],
-              ["Where", "Any modern browser; installable. No App Store or Google Play app", "Android and iOS apps, and the web reader"],
+              ["Where", platforms, "Android and iOS apps, and the web reader"],
               ["Price", MOTHLI_PRICE, "No charge for Book insights mentioned; you buy the books (thousands are free)"],
             ]}
           />
@@ -516,7 +516,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a spoiler-free “Catch me up” for my own EPUBs?",
         answer:
-          "Yes. Mothli’s story so far recaps a book up to your bookmark, and its companion answers questions using only the chapters before it, for your own DRM-free EPUBs and free classics, in any browser.",
+          "Yes. Mothli’s story so far recaps a book up to your bookmark, and its companion answers questions using only the chapters before it, for your own DRM-free EPUBs and free classics on iPhone, iPad and the web.",
       },
     ],
     related: ["/compare/best-ai-reading-companions", "/compare/kindle-x-ray", "/guides/spoiler-free-book-recaps"],
@@ -527,9 +527,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Kobo: your own EPUBs and a recap that won’t spoil",
     searchTitle: "Kobo Alternative for Your EPUBs: Mothli vs Kobo’s AI Recap",
     description:
-      "Kobo says it will build a short AI recap of your last reading session. Mothli already gives your own EPUBs a spoiler-free companion and who’s who in any browser.",
+      "Kobo says it will build a short AI recap of your last reading session. Mothli offers recaps and a character guide for EPUBs on iPhone, iPad and the web.",
     lede:
-      "Kobo makes some of the best e-readers, and has said it will develop a short AI recap of your last reading session in the Kobo app. Mothli lets you read your own EPUBs and free classics in the browser, with an optional companion.",
+      "Kobo makes some of the best e-readers, and has said it will develop a short AI recap of your last reading session in the Kobo app. Mothli lets you read your own EPUBs and free classics on iPhone, iPad and the web, with an optional companion.",
     updated: REVISED,
     body: () => (
       <>
@@ -544,7 +544,7 @@ export const COMPARISONS: Guide[] = [
           </Choose>
           <Choose name="Kobo">
             <ul>
-              <li>You want an e-ink reader. Mothli runs in a browser, so on a phone, tablet or computer.</li>
+              <li>You prefer a dedicated e-ink reader with a built-in store.</li>
               <li>You buy from the Kobo store, read through Kobo Plus, or borrow from your library.</li>
               <li>You want audiobooks alongside your ebooks.</li>
             </ul>
@@ -557,8 +557,8 @@ export const COMPARISONS: Guide[] = [
               ["AI help with the book", "A companion you can ask anything, a who’s who and a story so far, available now", "Planned: a short (about 150 words) recap of your last reading session in the Kobo app"],
               ["Spoilers", "Only what comes before your bookmark", "Kobo says it won’t risk spoilers and isn’t interested in whole-book summaries"],
               ["Your own EPUBs", "Yes, synced across your devices for free", "On eReaders by USB, Google Drive or Dropbox. In the app, imported books stay on that one device; Kobo Stack ($2.99 a month, Kobo OS 6 beta) adds uploading and syncing"],
-              ["Other file types", "FB2, MOBI and AZW3 converted to EPUB", "PDF on eReaders and the iPhone app"],
-              ["Where", "Any modern browser; installable. No App Store or Google Play app", "Kobo eReaders, Kobo Books for iOS and Android, Kobo Desktop, and a web reader for Kobo purchases and Kobo Plus"],
+              ["Other file types", "FB2, MOBI and AZW3 converted to EPUB on the web", "PDF on eReaders and the iPhone app"],
+              ["Where", platforms, "Kobo eReaders, Kobo Books for iOS and Android, Kobo Desktop, and a web reader for Kobo purchases and Kobo Plus"],
               ["Books to read", "Your own books and free public-domain classics", "The Kobo store, Kobo Plus, and library borrowing"],
               ["Price", MOTHLI_PRICE, "Kobo Plus Read $7.99 a month, Read & Listen $9.99 a month, with a 14-day trial (US)"],
             ]}
@@ -595,10 +595,10 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Apple Books: a reader for every device",
     searchTitle: "Apple Books Alternative for Android & Windows: Mothli Compared",
     description:
-      "Apple Books runs on Apple devices. Mothli reads your EPUBs in any browser, on Android, Windows, Chromebooks and iPhone, with a spoiler-free AI companion.",
+      "Read EPUBs in the Mothli app on iPhone and iPad, then continue in a browser on Android, Windows or a Chromebook. Compare sync, file types and costs.",
     lede:
-      "Apple Books is a free, polished reader with a big store, audiobooks and iCloud sync, on Apple’s own devices. Mothli is for when you also read on Android, Windows or a Chromebook, or want an AI companion that won’t spoil the book.",
-    updated: UPDATED,
+      "Both apps read EPUBs on iPhone and iPad. Apple Books has a bookstore, audiobooks and iCloud sync. Mothli lets you pick up the same book in a browser on Android or Windows.",
+    updated: REVISED,
     body: () => (
       <>
         <Verdict>
@@ -606,12 +606,12 @@ export const COMPARISONS: Guide[] = [
             <ul>
               <li>You read on an Android phone, a Windows laptop or a Chromebook, or move between Apple and other devices.</li>
               <li>You want an AI <a href="/guides/ai-reading-companion">reading companion</a> that only knows the pages you’ve read.</li>
-              <li>You have FB2, MOBI or AZW3 files without DRM.</li>
+              <li>You want to add DRM-free FB2, MOBI or AZW3 files on the web.</li>
             </ul>
           </Choose>
           <Choose name="Apple Books">
             <ul>
-              <li>You only use Apple devices, and want a native app that’s free.</li>
+              <li>You want to keep your books and purchases together in iCloud.</li>
               <li>You listen to audiobooks as well as reading.</li>
               <li>You buy from Apple’s Book Store, or read PDFs.</li>
             </ul>
@@ -621,10 +621,10 @@ export const COMPARISONS: Guide[] = [
           <CompareTable
             other="Apple Books"
             rows={[
-              ["Where", "Any modern browser: iPhone, Android, Windows, Mac, Chromebook, Linux; installable. No App Store or Google Play app", "iPhone, iPad, Mac and Apple Vision Pro; audiobooks also on Apple Watch and CarPlay"],
-              ["Your own files", "DRM-free EPUB; FB2, MOBI and AZW3 converted when you add them", "PDFs and many EPUB books; iCloud for Books shows them on your other Apple devices"],
+              ["Where", platforms, "iPhone, iPad, Mac and Apple Vision Pro; audiobooks also on Apple Watch and CarPlay"],
+              ["Your own files", "DRM-free EPUB; web import also converts FB2, MOBI and AZW3", "PDFs and many EPUB books; iCloud for Books shows them on your other Apple devices"],
               ["AI help with the book", "A companion you can ask anything, a who’s who and a story so far", "Not described on Apple’s Books page or in the Books user guide"],
-              ["Spoilers", "Notes stamped with the chapter that revealed them; only what comes before your bookmark", "Not applicable"],
+              ["Spoilers", "Uses passages and notes up to your bookmark", "Not applicable"],
               ["Reading tools", "Highlights, notes, bookmarks, search, read aloud", "Highlights and notes, reading goals, study cards, glossaries"],
               ["Audiobooks", "No", "Yes, in the same app"],
               ["Free books", "A library of public-domain classics", "Thousands of free ebooks and audiobooks"],
@@ -642,7 +642,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there an Apple Books alternative for Android or Windows?",
         answer:
-          "Mothli runs in any modern browser, so it works on Android, Windows, Chromebooks and Linux as well as iPhone, iPad and Mac. Your shelf, place, highlights and notes follow you when you sign in.",
+          "Use Mothli in your browser on Android, Windows, Chromebooks, Linux or Mac. On iPhone and iPad you can also download the app. Your shelf, place, highlights and notes follow you when you sign in.",
       },
       {
         question: "Can I read my Apple Books purchases in Mothli?",
@@ -658,9 +658,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs The StoryGraph: a reading companion and a reading tracker",
     searchTitle: "StoryGraph Alternative? Mothli vs The StoryGraph Compared",
     description:
-      "The StoryGraph tracks your reading, stats and recommendations. Mothli is where you read: a free EPUB reader with an AI companion that never spoils the book.",
+      "The StoryGraph tracks your reading, stats and recommendations. Mothli is where you read: a free EPUB reader with an optional AI companion that stops at your bookmark.",
     lede:
-      "The StoryGraph is a reading tracker: what you’ve read, charts of your habits, recommendations by mood, and reading with friends. Mothli is a reader with a companion for while you’re in the book. They do different jobs, and many readers will want both.",
+      "The StoryGraph tracks your reading habits and recommends books by mood. Mothli helps you read them on iPhone, iPad and the web. You can bring your StoryGraph history into Mothli.",
     updated: REVISED,
     body: () => (
       <>
@@ -690,7 +690,7 @@ export const COMPARISONS: Guide[] = [
               ["Spoilers", "The companion is only given what comes before your bookmark", "In buddy reads, comments stay locked until others reach that point"],
               ["Stats, goals and challenges", "No", "Yes: charts, goals, streaks, challenges"],
               ["Import your history", "Yes, including Goodreads and StoryGraph exports", "Goodreads import; Kobo reading progress sync"],
-              ["Where", "Any modern browser; installable. No App Store or Google Play app", "Its website, and apps for iPhone, iPad and Android"],
+              ["Where", platforms, "Its website, and apps for iPhone, iPad and Android"],
               ["Price", MOTHLI_PRICE, "Free, with a paid Plus plan for extra stats and charts"],
             ]}
           />
@@ -711,7 +711,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Can you read books in The StoryGraph?",
         answer:
-          "The StoryGraph describes itself as a reading tracker with stats and recommendations; its listing doesn’t describe reading ebooks in the app. Mothli is an EPUB reader in the browser, with a spoiler-free AI companion.",
+          "The StoryGraph describes itself as a reading tracker with stats and recommendations; its listing doesn’t describe reading ebooks in the app. Mothli opens EPUBs on iPhone, iPad and the web, with an optional AI companion.",
       },
       {
         question: "Can I import my StoryGraph or Goodreads history into Mothli?",
@@ -756,8 +756,8 @@ export const COMPARISONS: Guide[] = [
               ["What it’s for", "Reading your books with an AI companion", "Discovering, tracking and discussing books (and TV) with other readers"],
               ["Spoilers", "The companion is only given what comes before your bookmark", "Club discussions split into milestones by chapter; “spoiler-free discussion rooms”"],
               ["AI that answers questions about the book", "Yes", "Not described on Fable’s pages"],
-              ["Reading in the app", "Yes: your own EPUBs and free classics", "Yes: books from Fable’s store and free classics in the Fable reader"],
-              ["Your own EPUBs", "Yes; FB2, MOBI and AZW3 converted too", "Not described in Fable’s help centre"],
+              ["Reading in the app", "Your EPUBs and free classics on iPhone, iPad and the web", "Yes: books from Fable’s store and free classics in the Fable reader"],
+              ["Your own EPUBs", "Yes, plus FB2, MOBI and AZW3 via the web", "Not described in Fable’s help centre"],
               ["Community", "No: your reading is private", "Clubs, posts, lists, following readers"],
               ["Import your history", "Yes, including Goodreads and StoryGraph exports", "Goodreads import"],
               ["Price", MOTHLI_PRICE, "Free; Fable Plus $5.99 a month or $49.99 a year, and included with an Everand subscription"],
@@ -778,7 +778,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a Fable alternative with an AI reading companion?",
         answer:
-          "Mothli is an EPUB reader in the browser whose AI companion answers questions about the book using only the chapters before your bookmark. It has no clubs or social features; Fable is the better choice for reading with other people.",
+          "Mothli is an EPUB reader for iPhone, iPad and the web. Its companion draws on the book up to your bookmark. It has no clubs or social features; Fable is the better choice for reading with other people.",
       },
       {
         question: "Can I read my own EPUBs on Fable?",

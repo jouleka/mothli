@@ -7,6 +7,8 @@
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { MothliMark } from "../../ui/MothliMark";
 import { BOOKS, coverPath } from "../library/model";
+import { APPS_PATH, APP_STORE } from "../platforms";
+import { ReaderApps } from "../ReaderApps";
 import { SiteFooter } from "../PublicPage";
 import { SiteHeader, type SiteSection } from "../SiteHeader";
 import { Contents, anchorOf } from "./contents";
@@ -26,6 +28,7 @@ export function StartReading({ children = "Start reading free" }: { children?: R
         <p className="gd-cta-go">
           <a className="ui-button ui-button--primary ml-spread-cta" href="/">{children}</a>
           <a href="/#demo">Try the demo</a>
+          <a href={APP_STORE}>Get the iPhone &amp; iPad app</a>
         </p>
         <p className="pp-quiet">Read your EPUBs and free classics at no charge. The <a href="/#pricing">paid plan</a> adds chat, character guides and recaps as you read.</p>
       </div>
@@ -195,6 +198,7 @@ export function Frame({ crumbs, current = null, children }: { crumbs: { name: st
 
 /** Which of the header's places a page is in, from its trail. */
 function sectionOf(crumbs: { path: string }[]): SiteSection {
+  if (crumbs.at(-1)?.path === APPS_PATH) return "apps";
   const path = crumbs[1]?.path ?? "";
   return path.startsWith("/library") ? "library" : path.startsWith("/compare") ? "compare" : path.startsWith("/guides") ? "guides" : null;
 }
@@ -287,17 +291,21 @@ export function GuidePage({ guide, titleOf }: { guide: Guide; titleOf: (path: st
   return (
     <Frame crumbs={crumbsOf(guide)}>
       <article className={`pp-article gd-article gd-feature gd-${guide.section}`}>
-        <header className="gd-hero gd-opening">
-          <Plate section={guide.section} />
-          <p className="gd-eyebrow">{KIND[guide.section]}</p>
-          <h1>{guide.title}</h1>
-          <p className="pp-lede gd-lede">{guide.lede}</p>
-          <p className="pp-updated gd-meta">
-            <span>Updated <time dateTime={guide.updated}>{dateText(guide.updated)}</time></span>
-            <span aria-hidden="true" className="gd-meta-dot">·</span>
-            <span>{minutesOf(guide, body)} min read</span>
-          </p>
-        </header>
+        {guide.path === APPS_PATH ? (
+          <ReaderApps guide title={guide.title} intro={guide.lede} />
+        ) : (
+          <header className="gd-hero gd-opening">
+            <Plate section={guide.section} />
+            <p className="gd-eyebrow">{KIND[guide.section]}</p>
+            <h1>{guide.title}</h1>
+            <p className="pp-lede gd-lede">{guide.lede}</p>
+            <p className="pp-updated gd-meta">
+              <span>Updated <time dateTime={guide.updated}>{dateText(guide.updated)}</time></span>
+              <span aria-hidden="true" className="gd-meta-dot">·</span>
+              <span>{minutesOf(guide, body)} min read</span>
+            </p>
+          </header>
+        )}
         <div className="gd-side">
           {titles.length + extra.length > 2 && <Contents titles={titles} extra={extra} />}
         </div>

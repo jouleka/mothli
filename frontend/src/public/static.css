@@ -12,6 +12,7 @@
 @import "../shelf/shelf-redesign.css";
 @import "./public.css";
 @import "./site.css";
+@import "./apps.css";
 @import "./guides/guides.css";
 @import "./library/library.css";
 @import "./library/shelves.css";

@@ -9,6 +9,8 @@
  * `MOTHLI_SITE_ORIGIN` at build time names another address (a test server); without it, the
  * public site. */
 
+import { APPLE_ID, APP_STORE, APPS_PATH } from "./platforms";
+
 const ENVIRONMENT = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env;
 
 export const SITE_ORIGIN = (ENVIRONMENT?.MOTHLI_SITE_ORIGIN ?? "https://mothli.com").replace(/\/+$/, "");
@@ -19,7 +21,7 @@ export const CARD_IMAGE = { path: "/mothli-card.png", width: 1200, height: 630, 
 
 /** The front page's description, as index.html has it, for the structured data and llms.txt. */
 export const FRONT_DESCRIPTION =
-  "Read your own EPUBs or free classics with Mothli, an AI reading companion that only knows the book as far as you’ve read. Ask who’s who and what happened, with no spoilers.";
+  "Read EPUBs and free classics on iPhone, iPad and the web. Ask Mothli who’s who or catch up with an AI recap that stops at your bookmark.";
 
 export const absolute = (path: string) => `${SITE_ORIGIN}${path === "/" ? "/" : path}`;
 
@@ -47,6 +49,7 @@ export function headTags({ path, title, description, type = "website", structure
   const url = absolute(path);
   const image = absolute(card.path);
   return [
+    ...(path === "/" || path === APPS_PATH ? [`<meta name="apple-itunes-app" content="app-id=${APPLE_ID}" />`] : []),
     `<link rel="canonical" href="${url}" />`,
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />`,
     `<meta property="og:type" content="${type}" />`,
@@ -97,6 +100,19 @@ export function frontStructuredData(): unknown[] {
     },
     {
       "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "@id": absolute("/#ios"),
+      name: SITE_NAME,
+      applicationCategory: "LifestyleApplication",
+      operatingSystem: "iOS 17.4 or later, iPadOS 17.4 or later",
+      downloadUrl: APP_STORE,
+      url: absolute(APPS_PATH),
+      screenshot: absolute("/apps/lib.webp"),
+      isAccessibleForFree: true,
+      publisher: { "@id": ORGANIZATION_ID },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "WebApplication",
       "@id": APP_ID,
       name: SITE_NAME,
@@ -104,10 +120,10 @@ export function frontStructuredData(): unknown[] {
       description: FRONT_DESCRIPTION,
       applicationCategory: "LifestyleApplication",
       applicationSubCategory: "E-book reader with an AI reading companion",
-      operatingSystem: "Any (web browser); installable as an app on iPhone, iPad, Android, Mac, Windows and Linux",
+      operatingSystem: "Any modern web browser",
       browserRequirements: "Requires JavaScript and a modern web browser.",
       image: absolute(CARD_IMAGE.path),
-      screenshot: absolute(CARD_IMAGE.path),
+      softwareHelp: absolute(APPS_PATH),
       inLanguage: "en",
       isAccessibleForFree: true,
       featureList: [

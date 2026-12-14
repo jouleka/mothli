@@ -40,13 +40,15 @@ import { EditionPage, PlansIndex, PLAN_CRUMBS, crumbsOfPlan, openEdition } from 
 import { FINDER } from "./ClassicFinder";
 import { CHARACTERS } from "./Characters";
 import { COMPARISONS } from "./compare";
+import { APPS } from "./Apps";
+import { APP_STORE, ANDROID_STATUS } from "../platforms";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
 import {
   PATH_PATTERN, SECTION_DESCRIPTIONS, SECTION_PATHS, SECTION_SEARCH_TITLES, SECTION_TITLES, type Guide, type Section,
 } from "./model";
 
-export const GUIDES: Guide[] = [...FEATURE_GUIDES, READING_PLAN, FINDER, ...CHARACTERS, ...COMPARISONS];
+export const GUIDES: Guide[] = [...FEATURE_GUIDES, APPS, READING_PLAN, FINDER, ...CHARACTERS, ...COMPARISONS];
 const SECTIONS: Section[] = ["guides", "compare"];
 
 const ROOT = '<div id="root"></div>';
@@ -375,7 +377,7 @@ function shelfModified(shelf: Author | BuiltCollection) {
 export function sitemap(): string {
   const entries: { path: string; modified?: string; priority: string }[] = [
     { path: "/", modified: FINDER.updated, priority: "1.0" },
-    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: section === "guides" ? FINDER.updated : PUBLIC_REVISION, priority: "0.8" })),
+    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: GUIDES.filter((guide) => guide.section === section).map((guide) => guide.updated).sort().at(-1), priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
     { path: LIBRARY_PATH, modified: FINDER.updated, priority: "0.7" },
     { path: PLANS, modified: PLANS_DATE, priority: "0.7" },
@@ -412,11 +414,11 @@ export function llmsText(): string {
 
 > ${FRONT_DESCRIPTION}
 
-Mothli (${SITE_ORIGIN}/) is a web reading app and an AI reading companion. Readers sign in, keep a shelf of their own DRM-free EPUB books (FB2, MOBI and AZW3 files are converted to EPUB in the browser) or add public-domain classics from a free library built from Project Gutenberg, and read in any modern browser on phone, tablet or computer. The app can be installed to a home screen or dock.
+Mothli (${SITE_ORIGIN}/) is an EPUB reader for adults 18 and over, with an optional AI reading companion. Get [Mothli for iPhone and iPad](${APP_STORE}) or read on the web on Android, phones, tablets and computers. ${ANDROID_STATUS} The same account syncs books, progress, highlights and notes. Bring DRM-free EPUBs or pick a public-domain classic from Project Gutenberg. The web reader also converts FB2, MOBI and AZW3 files to EPUB.
 
 Mothli, the companion, only knows a book as far as the reader has read it. As chapters are read, it keeps notes on what happened and who was involved, each stamped with the chapter that revealed it, and when the reader asks something it is given only the notes and passages from before their bookmark. Readers can chat about the book beside the page, see who's who (the Cast) and the story so far, mark a line and react to it, and ask for a passage to be explained. It identifies itself as an AI.
 
-Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. Payments are handled by Polar.
+Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. Polar handles web purchases and Apple handles App Store purchases.
 
 ## Guides
 
