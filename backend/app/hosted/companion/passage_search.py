@@ -19,6 +19,7 @@ import threading
 from dataclasses import dataclass
 
 from app.hosted.companion import OwnerBoundAdapter, as_uuid
+from app.hosted.passage_sets import halfvec
 from app.hosted.tenant.models import OwnerId
 from app.passage_embedder import embedder_for
 from app.passage_models import passage_model
@@ -40,10 +41,6 @@ class PassageHit:
     start: int
     end: int
     distance: float
-
-
-def _halfvec(vector) -> str:
-    return "[" + ",".join(repr(float(value)) for value in vector) + "]"
 
 
 def _time_limit(conn) -> None:
@@ -77,7 +74,7 @@ class PassageIndexDoor(OwnerBoundAdapter):
             rows = conn.execute(
                 "SELECT book_id,atom,start_offset,end_offset,distance"
                 " FROM public.passage_door(%s::uuid[],%s,%s,%s::halfvec,%s)",
-                (ids, windows, model, _halfvec(meaning), int(want))).fetchall()
+                (ids, windows, model, halfvec(meaning), int(want))).fetchall()
         return [PassageHit(str(row["book_id"]), row["atom"], row["start_offset"],
                            row["end_offset"], float(row["distance"])) for row in rows]
 

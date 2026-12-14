@@ -129,8 +129,10 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "ai_consents": frozenset({"SELECT"}),
     # ADR 0060 (migration 0059): building the passage index. A run finds or makes its file's set
     # and holds it (UPDATE: the hold, ready_at, failed_at), reads which chapters are finished and
-    # writes a chapter with its windows. No DELETE: only the purge erases a set. The reader's file
-    # and read map are read through the tenant role, as story memory's are.
+    # writes a chapter's windows in batches, the chapter's row with the last. It reads where a
+    # chapter's stored windows start (WORKER_COLUMN_PRIVILEGES, below), never their numbers. No
+    # DELETE: only the purge erases a set. The reader's file and read map are read through the
+    # tenant role, as story memory's are.
     "passage_sets": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "passage_chapters": frozenset({"SELECT", "INSERT"}),
     "passages": frozenset({"INSERT"}),
@@ -148,6 +150,9 @@ WORKER_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0058 (migration 0054): what ``reader_plan_state`` reads of a store subscription, and
     # nothing else: never its reference (a store's purchase token) or its ids.
     "plan_subscriptions": STORE_STATE_COLUMNS,
+    # ADR 0060: a run resuming a chapter reads where its stored windows start, and not their
+    # numbers (it holds INSERT on the table, above, to write them).
+    "passages": frozenset({"owner_id", "set_id", "atom", "start_offset"}),
 }
 # ADR 0045 step 6: where a reader stands, the one function the session, the spend check and the
 # worker all call, so they cannot disagree (ADR 0045 section 1).

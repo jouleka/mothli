@@ -116,7 +116,10 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     # reference (a store's purchase token). The operator's role reads the same four.
     assert by_key["worker"].columns is WORKER_COLUMN_PRIVILEGES == {
         "users": {"id", "created_at"},
-        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
+        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"},
+        # ADR 0060: where a chapter's stored windows start, to resume it; never their numbers.
+        "passages": {"owner_id", "set_id", "atom", "start_offset"}}
+    assert by_key["worker"].tables["passages"] == {"INSERT"}
     assert "plan_subscriptions" not in by_key["worker"].tables
     assert by_key["operator"].columns == {
         "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}

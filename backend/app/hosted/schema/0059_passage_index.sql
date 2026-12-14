@@ -28,8 +28,9 @@ CREATE TABLE passage_sets (
     CHECK ((building_token IS NULL) = (building_until IS NULL))
 );
 
--- A finished chapter: its row is written in the same transaction as all its windows, so a
--- chapter is either whole or absent. length is the chapter's characters, spaces collapsed.
+-- A finished chapter: its row is written in the same transaction as the last of its windows,
+-- so a chapter is either whole or absent to every reader (the door and the shelf serve only
+-- chapters with this row). length is the chapter's characters, spaces collapsed.
 CREATE TABLE passage_chapters (
   owner_id  UUID NOT NULL,
   set_id    UUID NOT NULL,
@@ -41,7 +42,9 @@ CREATE TABLE passage_chapters (
 
 -- One window: where it starts and ends in the chapter (the read map's count) and its meaning.
 -- The number of values is the set's dimensions. No vector index: search is exact, over the
--- windows the door has already kept (ADR 0060 section 6).
+-- windows the door has already kept (ADR 0060 section 6). A long chapter's windows are stored in
+-- batches, so a run can stop and the next go on; they hang from the set, not the chapter, and
+-- are served only once the chapter's row is in.
 CREATE TABLE passages (
   owner_id      UUID NOT NULL,
   set_id        UUID NOT NULL,
@@ -50,8 +53,7 @@ CREATE TABLE passages (
   end_offset    INTEGER NOT NULL CHECK (end_offset > start_offset),
   meaning       HALFVEC NOT NULL,
   PRIMARY KEY (owner_id, set_id, atom, start_offset),
-  FOREIGN KEY (owner_id, set_id, atom)
-    REFERENCES passage_chapters (owner_id, set_id, atom) ON DELETE CASCADE
+  FOREIGN KEY (owner_id, set_id) REFERENCES passage_sets (owner_id, id) ON DELETE CASCADE
 );
 
 ALTER TABLE passage_sets ENABLE ROW LEVEL SECURITY;

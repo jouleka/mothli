@@ -42,9 +42,9 @@ These override anything below that was written before them; the sections have be
 7. **A set still building serves the chapters it has finished** (added later the same day). With
    many new files queued at once, a set can take hours to finish, and readers mostly have its early
    chapters read, which are built first. So the door and the shelf use every set not marked failed,
-   ready or not, but only its chapters that have their `passage_chapters` row; a chapter's row and
-   all its windows are written in one transaction, so a half-written chapter is never seen. The
-   safety rule does not change. Runs stay short (60 seconds) and ask for their next run, so many
+   ready or not, but only its chapters that have their `passage_chapters` row; a chapter's row is
+   written in the same transaction as the last of its windows, so a half-written chapter is never
+   seen. The safety rule does not change. Runs stay short (60 seconds) and ask for their next run, so many
    books take turns.
 8. **Built only as far as readers have read** (added later the same day). The door can only ever
    return wholly read windows, so windows of chapters nobody has reached are wasted work, and most
@@ -264,7 +264,7 @@ CREATE TABLE passage_sets (            -- one per file × split × window versio
   PRIMARY KEY (owner_id, id),
   UNIQUE (owner_id, file_hash, split_hash, windows, model)
 );
-CREATE TABLE passage_chapters (         -- one per indexed chapter; written with its windows
+CREATE TABLE passage_chapters (         -- one per indexed chapter; written with its last windows
   owner_id UUID NOT NULL, set_id UUID NOT NULL,
   atom     INTEGER NOT NULL CHECK (atom > 0),
   length   INTEGER NOT NULL CHECK (length >= 0),   -- characters, spaces collapsed
@@ -277,8 +277,8 @@ CREATE TABLE passages (
   end_offset   INTEGER NOT NULL CHECK (end_offset > start_offset),
   meaning  HALFVEC NOT NULL,          -- size: passage_sets.dimensions
   PRIMARY KEY (owner_id, set_id, atom, start_offset),
-  FOREIGN KEY (owner_id, set_id, atom) REFERENCES passage_chapters ON DELETE CASCADE
-);
+  FOREIGN KEY (owner_id, set_id) REFERENCES passage_sets ON DELETE CASCADE
+);  -- from the set, not the chapter: a long chapter's first batches precede its row
 -- No vector index (section 6); a migration test asserts none exists.
 ```
 
@@ -290,7 +290,9 @@ CREATE TABLE passages (
   last holder, and the index needs neither.
 - **Grants** (`backend/app/hosted/tenant/grants.py`, with this ADR named in a comment): worker
   `SELECT, INSERT, UPDATE` on `passage_sets`, `SELECT, INSERT` on `passage_chapters`, `INSERT` on
-  `passages` (it builds); the purge gets `SELECT, DELETE` on all three by its existing rule (every
+  `passages` (it builds), and `SELECT` on `passages`' key columns only (`owner_id, set_id, atom,
+  start_offset`, in `WORKER_COLUMN_PRIVILEGES`: where a part-built chapter's windows start, never
+  their numbers); the purge gets `SELECT, DELETE` on all three by its existing rule (every
   table with an `owner_id`), and deletes sets only (the cascade removes the rest); tenant **nothing
   on the tables** and `EXECUTE` on `passage_door(...)` and `passage_shelf(...)`, as for
   `story_memory_door(uuid)`. `EXECUTE` is revoked from `PUBLIC` in the migration. The tenant's
@@ -597,19 +599,27 @@ the rows written at import. If it is chosen, step 4 still verifies it and drops 
   own jobs. Past that, the run spends nothing and asks for its next run at the start of the next UTC
   day, as story memory's guard does.
 - **Where.** The worker, at a priority below story memory and notes (5, against `COMPANION_PRIORITY`
-  10, claimed highest first), so it fills gaps. **A run starts no new chapter after 60 seconds**; it
-  asks for its next run and ends, so a chapter of story memory never waits behind a whole book. A
-  chapter already started is finished (one transaction per chapter), with the job's lease and the
-  set's hold renewed every 20 windows.
+  10, claimed highest first), so it fills gaps. **A run stores no new batch of windows after 60
+  seconds** (`RUN_SECONDS`), inside a chapter or between two; it asks for its next run and ends, so
+  a chapter of story memory never waits behind a whole book, nor behind one long chapter (a book
+  with no chapter breaks is one chapter). A batch is 20 windows (`RENEW_EVERY`): the job's lease is
+  renewed before each, and the set's hold in the transaction that stores it. A run always stores
+  one batch, so a run takes at most 60 seconds plus one batch's embedding.
 - **What a run does.** It reads the reader's file through `HostedBookSource` (verified against its
   hash and manifest) and computes the split fingerprint again from that copy, as story memory does.
   If the copy does not match the book's two fingerprints, it fails with `source_integrity` before any
   work. It finds or creates the set (`INSERT ... ON CONFLICT DO NOTHING`) and takes its hold: a random
   token and a time (`building_token`, `building_until`), renewed as it goes. If another run holds the
-  set, it spends nothing and asks for its next run two minutes later. Then for each content chapter
-  not yet in `passage_chapters`, in order, **up to the run's frontier**, it embeds every window of
-  `embedding_text(title, window)` outside any transaction, then writes the chapter row and all its
-  windows in one transaction that checks the hold is still its own.
+  set, it spends nothing and asks for its next run two minutes later; a hold already seen when the
+  set is first looked up is found before the reader's book is even read. Then for each content
+  chapter not yet in `passage_chapters`, in order, **up to the run's frontier**, it embeds the
+  windows of `embedding_text(title, window)` a batch at a time outside any transaction, and stores
+  each batch in one transaction that first checks the hold is still its own and renews it; the
+  chapter's row goes in with its last batch. A chapter left part-stored by a run that stopped (its
+  time, or a lost hold) is served to nobody, and the next run reads which of its windows are stored
+  (their start offsets only: the worker may read those columns of `passages` and no other) and
+  embeds the rest. A run whose hold was taken over, or whose set the purge erased, writes nothing
+  more and asks for its next run.
 - **How far a run builds (the lead's decision 8).** The frontier is the furthest content chapter in
   which the asking reader has anything in their read map, plus the next two content chapters
   (`FRONTIER_AHEAD = 2`). A reader with nothing read gives no frontier, and the run builds nothing.
@@ -619,18 +629,25 @@ the rows written at import. If it is chosen, step 4 still verifies it and drops 
   move. A later run for any reader of the same file goes on from the first missing chapter up to
   that reader's frontier. `ready_at` is set only when every content chapter is in; nothing else
   depends on it. A run that finds nothing missing below its frontier spends nothing and asks for no
-  next run. A run that reaches its 60 seconds before its frontier asks for its next run.
+  next run. A run that reaches its 60 seconds before its frontier asks for its next run, and the next
+  goes on where it stopped, in the middle of a chapter if need be, to the same rows.
 - **Same result every time.** One file, one window version and one model give the same rows. A
-  stopped run resumes at the first missing chapter. A new model or window version is a new set
+  stopped run resumes at the first missing window. A new model or window version is a new set
   (`UNIQUE (owner_id, file_hash, split_hash, windows, model)`). Changing `PASSAGE_MODEL` or
   `PASSAGE_INDEX_VERSION` therefore rebuilds everything, and until each set has a finished chapter
   that book's replies are as today; after that, its finished chapters are used.
 - **Failures.** A source that cannot be read gives `source_missing`; a copy that does not match its
   fingerprints, `source_integrity`; neither marks the set, since the set is the file's and another
-  reader's copy may be fine. A model that cannot be loaded or fails gives `internal_error`, not
-  retried, and marks the set `failed_at`: requests skip it for 24 hours, then the next run clears the
-  mark and tries again. A database error is retried by the job's attempts as any is. Every failure
-  leaves the reply on today's path.
+  reader's copy may be fine. A model that cannot be loaded on the worker, or is not the configured
+  one, is checked before any set is made or held, and neither makes nor marks one (the set is the
+  file's, not the model's): it gives `internal_error`, retried by the queue (a few attempts, a short
+  wait apart), and the next reading event asks again after that. Only a window the model fails on
+  gives `internal_error`, not retried, and marks the set `failed_at`: requests skip it for 24 hours,
+  then the next run clears the mark and tries again. A database error is retried by the job's
+  attempts as any is. Every failure leaves the reply on today's path. **Known limit**: a window the
+  model fails on every time keeps that file's index out of service for good (marked, then tried a
+  day later, and marked again), and its readers' replies stay on today's search; the worker's log
+  shows the failed runs, and the set's `failed_at` which file.
 - **Existing books**: `python -m app.hosted.companion.passage_index backfill`, run in the worker's
   container (it reads `HOSTED_WORKER_DSN` and `HOSTED_TENANT_DSN`), asks for one job per live book
   with a page read, for readers `background_held` does not hold. Each job builds by the rule above,

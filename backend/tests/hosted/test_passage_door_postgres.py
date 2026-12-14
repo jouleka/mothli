@@ -262,11 +262,23 @@ def test_a_set_still_building_serves_only_its_finished_chapters_and_a_failed_set
         conn.execute("UPDATE passage_sets SET failed_at = now() WHERE id = %s", (set_id,))
     assert _door(tenant_dsn, owner, [book]) == []
     assert _shelf(tenant_dsn, owner, [book]) == []
-    with psycopg.connect(database) as conn:                     # windows need their chapter row
-        with pytest.raises(psycopg.errors.ForeignKeyViolation):
+    # A long chapter stored in part (its first batches committed, its row not yet in, as a run
+    # that stopped mid-chapter leaves it): served to nobody, though read in full and closest.
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE passage_sets SET failed_at = NULL WHERE id = %s", (set_id,))
+        _read(conn, owner, book, inc, 3, 0, 4000)
+        for start, end in (W1, W2):
             conn.execute("INSERT INTO passages (owner_id, set_id, atom, start_offset,"
-                         " end_offset, meaning) VALUES (%s, %s, 3, 0, 10, '[1,0,0,0]')",
-                         (_notes(conn), set_id))
+                         " end_offset, meaning) VALUES (%s, %s, 3, %s, %s, '[1,0,0,0]')",
+                         (_notes(conn), set_id, start, end))
+    assert _door(tenant_dsn, owner, [book], want=60) == [
+        (book, 1, *W1), (book, 2, *W1), (book, 2, *W2)]
+    assert _door(tenant_dsn, owner, None) == _door(tenant_dsn, owner, [book])
+    assert [row[1] for row in _shelf(tenant_dsn, owner, [book])] == [1, 2]
+    with psycopg.connect(database) as conn:                 # its last batch, with its row
+        _chapter(conn, set_id, 3, [(W3, CLOSE)])
+    assert {row[1:] for row in _door(tenant_dsn, owner, [book])} >= {(3, *W1), (3, *W3)}
+    assert [row[1] for row in _shelf(tenant_dsn, owner, [book])] == [1, 2, 3]
 
 
 def test_the_shelf_lists_the_finished_chapters_of_the_readers_books(

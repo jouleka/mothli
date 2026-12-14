@@ -353,17 +353,24 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
             raise ProvisioningError("the billing role's privileges are not as reviewed")
         # A role that reads only some columns of a table (the worker's has its own startup check;
         # the operator's, ADR 0058, has none): SELECT on exactly those columns, so never on the
-        # table, and no other privilege on any column of it.
+        # table, and no other privilege on any column of it but what its table-wide list gives
+        # (the worker's INSERT on passages, ADR 0060).
         for role in RUNTIME_ROLES:
             for table, allowed in role.columns.items():
-                held = conn.execute(
-                    """SELECT attname, privilege FROM pg_attribute
+                rows = conn.execute(
+                    """SELECT attname, privilege,
+                              has_column_privilege(%s, attrelid, attnum, privilege) AS held
+                       FROM pg_attribute
                        CROSS JOIN unnest(ARRAY['SELECT','INSERT','UPDATE','REFERENCES'])
                          AS privilege
-                       WHERE attrelid = %s::regclass AND attnum > 0 AND NOT attisdropped
-                         AND has_column_privilege(%s, attrelid, attnum, privilege)""",
-                    (f"public.{table}", role_name(prefix, role))).fetchall()
-                if set(held) != {(column, "SELECT") for column in allowed}:
+                       WHERE attrelid = %s::regclass AND attnum > 0 AND NOT attisdropped""",
+                    (role_name(prefix, role), f"public.{table}")).fetchall()
+                whole = role.tables.get(table, frozenset())
+                held = {(column, privilege) for column, privilege, has in rows if has}
+                expected = {(column, privilege) for column, privilege, _has in rows
+                            if privilege in whole
+                            or (privilege == "SELECT" and column in allowed)}
+                if held != expected:
                     raise ProvisioningError(
                         f"column privileges on {table} are not as reviewed")
         for role in RUNTIME_ROLES:

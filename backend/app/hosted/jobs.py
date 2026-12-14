@@ -281,8 +281,10 @@ class PostgresWorkerRepository(PassageSetWrites):
                 ([name.removeprefix("public.") for name in required],),
             ).fetchall()
             # ADR 0045 step 6: SELECT on the listed columns of a table and on no other column
-            # of it, and nothing else on any of its columns; and EXECUTE on its one function.
+            # of it, and nothing else on any of its columns but what the table-wide list gives
+            # (ADR 0060: INSERT on passages); and EXECUTE on its one function.
             for table, allowed in sorted(WORKER_COLUMN_PRIVILEGES.items()):
+                whole = WORKER_TABLE_PRIVILEGES.get(table, frozenset())
                 for column in conn.execute(
                     """
                     SELECT attname FROM pg_attribute
@@ -296,7 +298,8 @@ class PostgresWorkerRepository(PassageSetWrites):
                             "SELECT has_column_privilege(current_user,%s,%s,%s) AS held",
                             (f"public.{table}", column["attname"], privilege),
                         ).fetchone()["held"]
-                        if held != (privilege == "SELECT" and column["attname"] in allowed):
+                        if held != (privilege in whole or (
+                                privilege == "SELECT" and column["attname"] in allowed)):
                             incorrect.append(f"{table}.{column['attname']}:{privilege}")
             for function in sorted(WORKER_FUNCTION_PRIVILEGES):
                 if not conn.execute(

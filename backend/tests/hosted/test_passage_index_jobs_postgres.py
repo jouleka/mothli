@@ -27,6 +27,7 @@ from app.hosted.companion import passage_index as module
 from app.hosted.companion.jobs import CompanionJobs
 from app.hosted.companion.passage_index import PassageIndexQueue, backfill
 from app.hosted.jobs import PostgresWorkerRepository
+from app.hosted.passage_sets import PassageSet
 from app.hosted import purge as purge_module
 from app.hosted.purge import PostgresAccountPurge, owner_tables
 from app.hosted.tenant.grants import purge_grants
@@ -310,7 +311,294 @@ def test_another_model_makes_another_set(database, worker_dsn, readers, index_ap
         conn.execute("DELETE FROM passage_sets WHERE model=%s", (E5.identity,))
     PassageIndexQueue(index_app[2].state.companion_dsn, OwnerId(readers["a"])).ensure(book_a)
     drain(worker(index_app[2], worker_dsn, wrong, settings=settings))
-    assert wrong.windows == 0 and sets(database)[-1]["failed_at"] is not None
+    # Nothing embedded with it, and no e5 set made for it (nor any marked): the run is retried.
+    assert wrong.windows == 0
+    assert [(row["model"], row["failed_at"]) for row in sets(database)] == [(ARCTIC.identity, None)]
+    assert jobs(database, readers["a"])[-1]["sanitized_error"] == {
+        "code": "internal_error", "retryable": True}
+
+
+class Hooked(StandIn):
+    """The stand-in model, calling ``hook(n)`` before its n-th window (from 1), and moving the
+    fake clock on ``tick`` seconds per window."""
+
+    def __init__(self, hook=None, tick=0.0, **kwargs):
+        super().__init__(**kwargs)
+        self.hook, self.tick, self.calls, self.now = hook, tick, 0, 0.0
+
+    def embed_passage(self, title, passage):
+        self.calls += 1
+        if self.hook is not None:
+            self.hook(self.calls)
+        self.now += self.tick
+        return super().embed_passage(title, passage)
+
+
+def long_book() -> bytes:
+    """Chapter 1 about 20,000 characters (some sixteen windows), then two short ones."""
+    def text(n, lines):
+        return " ".join(f"In part {n} the keeper trimmed wick {i} and watched the harbour."
+                        for i in range(1, lines + 1))
+    return epub_ncx([("c1.xhtml", "Part 1", "Part 1", text(1, 320)),
+                     ("c2.xhtml", "Part 2", "Part 2", text(2, 40)),
+                     ("c3.xhtml", "Part 3", "Part 3", text(3, 40))],
+                    title="The Long First Part", author="Ada Writer")
+
+
+def windows_of(dsn, set_id=None) -> list[tuple]:
+    if set_id is None:
+        set_id = sets(dsn)[0]["id"]
+    return [tuple(row.values()) for row in rows(
+        dsn, "SELECT atom, start_offset, end_offset, meaning::text AS meaning FROM passages"
+             " WHERE set_id=%s ORDER BY atom, start_offset", set_id)]
+
+
+def test_a_hold_taken_over_mid_build_stops_the_first_run_before_it_writes(
+        database, tenant_dsn, worker_dsn, readers, index_app) -> None:
+    """The break it catches (the write's hold check, ``store_passage_windows``): a run whose
+    hold went to another run still writing its chapter, so two runs write one set; mutating the
+    write's ``building_token=%s`` to ``(building_token=%s OR true)`` fails here. The first run
+    writes nothing more, asks for its next run, and the set is left whole for the other."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    other = uuid.uuid4()
+
+    def take_over(n):
+        if n == 3:      # chapter 1 is in; chapter 2 is being embedded: another run takes the set
+            with psycopg.connect(database) as conn:
+                conn.execute("UPDATE passage_sets SET building_token=%s,"
+                             " building_until=now()+interval '5 minutes'", (other,))
+
+    model = Hooked(take_over)
+    assert drain(worker(index_app[2], worker_dsn, model), most=1) == 1
+    [index_set] = sets(database)
+    assert built(database) == [1] and {row[0] for row in windows_of(database)} == {1}
+    assert index_set["building_token"] == other                # the other run's hold stands
+    [job, later] = jobs(database, readers["a"])
+    assert job["state"] == "succeeded" and later["state"] == "pending"
+    assert later["run_after"] > datetime.now(UTC) + timedelta(minutes=1)
+    # The other run finishes: the set is exactly what one run alone makes.
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE passage_sets SET building_token=NULL, building_until=NULL")
+        conn.execute("UPDATE jobs SET run_after=now() WHERE id=%s", (later["id"],))
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert built(database) == [1, 2, 3]
+    whole = windows_of(database)
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM passage_sets")
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert windows_of(database) == whole
+
+
+def test_each_batch_renews_the_hold_so_another_run_stays_out_mid_chapter(
+        database, tenant_dsn, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches: a batch written without renewing the hold, so a long chapter's
+    hold runs out while it is built and a second run takes the set and builds the same windows;
+    or a second run let in while the first still holds it."""
+    monkeypatch.setattr(module, "RENEW_EVERY", 4)
+    a, book_a = reader(index_app, readers, "a", long_book())
+    a.mark(book_a, [1])
+    repository = PostgresWorkerRepository(worker_dsn)
+    seen = []
+
+    def compete(n):
+        if n == 1:          # this run's hold has all but run out: nobody has taken it yet
+            with psycopg.connect(database) as conn:
+                conn.execute("UPDATE passage_sets SET building_until=now()-interval '1 second'")
+        elif n in (5, 9):   # after each stored batch: another run tries to take the set
+            [row] = sets(database)
+            index_set = PassageSet(row["owner_id"], row["id"], row["file_hash"],
+                                   row["split_hash"], row["dimensions"], None, None, False)
+            seen.append(repository.hold_passage_set(index_set, uuid.uuid4()))
+
+    drain(worker(index_app[2], worker_dsn, Hooked(compete)))
+    assert seen == [False, False]
+    assert built(database) == [1, 2, 3] and sets(database)[0]["building_token"] is None
+
+
+def test_the_daily_erase_under_a_running_build_leaves_nothing_half_written(
+        database, tenant_dsn, worker_dsn, readers, index_app, purge_dsn, monkeypatch) -> None:
+    """The break it catches: a build that goes on writing windows into a set the purge erased
+    (rows of no set, or a chapter half there), or one that fails instead of ending cleanly and
+    asking for its next run, which starts the set again."""
+    monkeypatch.setattr(module, "RENEW_EVERY", 4)
+    a, book_a = reader(index_app, readers, "a", long_book())
+    a.mark(book_a, [1])
+    purge = PostgresAccountPurge(purge_dsn)
+
+    def erase(n):
+        if n == 6:          # the first batch of chapter 1 is stored; the second is being made
+            assert rows(database, "SELECT count(*) AS n FROM passages")[0]["n"] == 4
+            assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION,
+                                            model=E5.identity) == 1
+
+    assert drain(worker(index_app[2], worker_dsn, Hooked(erase)), most=1) == 1
+    assert sets(database) == [] and index_rows(database) == {}
+    [job, later] = jobs(database, readers["a"])
+    assert job["state"] == "succeeded" and later["state"] == "pending"
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE jobs SET run_after=now() WHERE id=%s", (later["id"],))
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert built(database) == [1, 2, 3]
+
+
+def test_new_sets_today_count_by_when_each_set_was_made(database, worker_dsn, readers) -> None:
+    """The break it catches (the day guard): a set made yesterday counted today because its
+    job ended or was retried today (its ``updated_at``), or one made today not counted; another
+    reader's, or another kind's, counted."""
+    owner, other = readers["a"], readers["b"]
+    midnight = datetime.now(UTC).replace(hour=0, minute=0, second=0, microsecond=0)
+    with psycopg.connect(database) as conn:
+        def job(who, kind, made):
+            book_id = conn.execute(
+                "INSERT INTO books (owner_id, id, incarnation, title, schema_version)"
+                " VALUES (%s, gen_random_uuid(), gen_random_uuid(), 'A book', 1)"
+                " RETURNING id", (who,)).fetchone()[0]
+            conn.execute(
+                "INSERT INTO jobs (owner_id, book_id, book_incarnation, kind, idempotency_key,"
+                " priority, state, completed_at, updated_at, payload_metadata)"
+                " SELECT owner_id, id, incarnation, %s, %s, 5, 'succeeded', now(), now(),"
+                " CASE WHEN %s::timestamptz IS NULL THEN '{}'::jsonb"
+                " ELSE jsonb_build_object('new_set_at', %s::timestamptz) END"
+                " FROM books WHERE id=%s",
+                (kind, f"k:{uuid.uuid4().hex}", made, made, book_id))
+
+        job(owner, "passage_index", midnight + timedelta(seconds=1))      # today
+        job(owner, "passage_index", datetime.now(UTC))                    # today
+        job(owner, "passage_index", midnight - timedelta(seconds=1))      # yesterday, ended now
+        job(owner, "passage_index", None)                                 # made no set
+        job(other, "passage_index", datetime.now(UTC))                    # another reader's
+        job(owner, "story_memory", datetime.now(UTC))                     # another kind
+    repository = PostgresWorkerRepository(worker_dsn)
+    assert repository.new_passage_sets_today(owner) == 2
+    assert repository.new_passage_sets_today(other) == 1
+
+
+def test_the_run_that_makes_a_set_stamps_when_and_counts_it(
+        database, worker_dsn, readers, index_app) -> None:
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    [job] = jobs(database, readers["a"])
+    made = datetime.fromisoformat(job["payload_metadata"]["new_set_at"])
+    assert abs(made - sets(database)[0]["created_at"]) < timedelta(seconds=5)
+    assert PostgresWorkerRepository(worker_dsn).new_passage_sets_today(readers["a"]) == 1
+
+
+def test_a_model_that_cannot_load_makes_no_set_marks_none_and_is_retried(
+        database, tenant_dsn, worker_dsn, readers, index_app, tmp_path, monkeypatch) -> None:
+    """The break it catches: model files missing on the worker (or a PASSAGE_MODEL the image
+    was not built with) marking a good set failed, so its finished chapters are served to nobody
+    for a day; making an empty failed set for each book touched, using up the reader's new files
+    for the day; or the job retried at once, over and over."""
+    from app import passage_embedder
+
+    a, book_a = reader(index_app, readers, "a")
+    b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    [good] = sets(database)
+    assert built(database) == [1, 2, 3]
+    a.mark(book_a, [2, 3])                          # more to build for A
+    b.mark(book_b, [1])                             # and a new file for B
+    monkeypatch.setattr(passage_embedder, "_loaded", {})
+    monkeypatch.setattr(passage_embedder, "_failed", {})
+    settings = index_app[2].state.settings.model_copy(
+        update={"passage_model_dir": str(tmp_path / "no-models")})
+    broken = worker(index_app[2], worker_dsn, None, settings=settings)
+    broken.retry_after = timedelta(seconds=30)
+    assert drain(broken) == 2                       # one attempt each; then they wait
+    for owner in (readers["a"], readers["b"]):
+        [job] = [job for job in jobs(database, owner) if job["state"] == "pending"]
+        assert job["attempt_count"] == 1 and job["run_after"] > datetime.now(UTC)
+        assert job["sanitized_error"] == {"code": "internal_error", "retryable": True}
+    [index_set] = sets(database)                    # no set made for B's file
+    assert index_set["id"] == good["id"] and index_set["failed_at"] is None
+    assert index_set["building_token"] is None and built(database) == [1, 2, 3]
+    assert PostgresWorkerRepository(worker_dsn).new_passage_sets_today(readers["b"]) == 0
+    with psycopg.connect(database) as conn:          # the queue's later tries: then it stops
+        conn.execute("UPDATE jobs SET run_after=now() WHERE state='pending'")
+    broken.retry_after = timedelta(0)
+    assert drain(broken) == 4
+    assert [(jobs(database, owner)[-1]["state"], jobs(database, owner)[-1]["attempt_count"])
+            for owner in (readers["a"], readers["b"])] == [("failed", 3), ("failed", 3)]
+    assert all(waiting(database, owner) == [] for owner in (readers["a"], readers["b"]))
+    assert sets(database)[0]["failed_at"] is None
+    # The model back: the next reading event builds on the same set.
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert built(database) == [1, 2, 3, 4, 5]
+
+
+def test_a_long_chapter_is_built_over_runs_and_resumes_to_the_same_rows(
+        database, tenant_dsn, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches (one huge chapter holding the 1-CPU worker): a run that cannot stop
+    inside a chapter, a resumed chapter embedded again from its start or missing a window, a
+    chapter served before its last window is in, or the frontier moved by the batching."""
+    monkeypatch.setattr(module, "RUN_SECONDS", 0.0)
+    monkeypatch.setattr(module, "RENEW_EVERY", 3)
+    a, book_a = reader(index_app, readers, "a", long_book())
+    a.mark(book_a, [1])
+    model = StandIn()
+    work = worker(index_app[2], worker_dsn, model)
+    counts, runs = [], 0
+    while drain(work, most=1):
+        runs += 1
+        counts.append(len(windows_of(database)))
+        if built(database) == []:                   # chapter 1 part stored: served to nobody
+            assert 0 < counts[-1] and rows(database, "SELECT * FROM passage_chapters") == []
+    assert built(database) == [1, 2, 3]             # the frontier: chapter 1, plus two
+    per_run = [after - before for before, after in zip([0, *counts], counts, strict=False)]
+    assert all(0 < n <= 3 for n in per_run) and runs > 5
+    assert model.windows == counts[-1]              # no window embedded twice
+    stepwise = windows_of(database)
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM passage_sets")
+    monkeypatch.setattr(module, "RUN_SECONDS", 60.0)
+    monkeypatch.setattr(module, "RENEW_EVERY", 20)
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    assert drain(work) == 1
+    assert windows_of(database) == stepwise
+
+
+def test_the_time_limit_is_kept_inside_a_chapter(
+        database, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches: the time checked only between chapters, so a book with no chapter
+    breaks holds the worker for many minutes with paid jobs waiting behind it."""
+    monkeypatch.setattr(module, "RENEW_EVERY", 4)
+    model = Hooked(tick=7.0)                         # each window takes 7 s of the run's time
+    real = module.build_passage_index
+    monkeypatch.setattr(module, "build_passage_index",
+                        lambda *args, **kwargs: real(*args, **kwargs, clock=lambda: model.now))
+    a, book_a = reader(index_app, readers, "a", long_book())
+    a.mark(book_a, [1])
+    assert drain(worker(index_app[2], worker_dsn, model), most=1) == 1
+    # Batches of 4 windows, 28 s each: the third starts at 56 s, the fourth would at 84 s.
+    assert len(windows_of(database)) == 12 and built(database) == []
+    assert len(waiting(database, readers["a"])) == 1
+
+
+def test_a_held_set_is_waited_for_before_the_book_is_read(
+        database, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches: every reader's run of a file someone else is building decrypting
+    and parsing the whole book only to find the set taken."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    a.mark(book_a, [2, 3])
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE passage_sets SET building_token=%s,"
+                     " building_until=now()+interval '5 minutes'", (uuid.uuid4(),))
+    parsed = []
+    real = module.HostedBookSource.verified_source
+    monkeypatch.setattr(module.HostedBookSource, "verified_source",
+                        lambda self, *args: parsed.append(1) or real(self, *args))
+    model = StandIn()
+    assert drain(worker(index_app[2], worker_dsn, model), most=1) == 1
+    assert parsed == [] and model.windows == 0 and built(database) == [1, 2, 3]
+    [later] = waiting(database, readers["a"])
+    assert later["run_after"] > datetime.now(UTC) + timedelta(minutes=1)
 
 
 @pytest.fixture()

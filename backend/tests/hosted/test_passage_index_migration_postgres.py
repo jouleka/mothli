@@ -101,6 +101,21 @@ def test_0059_adds_the_index_and_its_job_and_changes_nothing_else(database, monk
                 " VALUES (%(o)s, 'passage_index', 'passage-index:x', 5)"):
             with pytest.raises(psycopg.errors.CheckViolation), conn.transaction():
                 conn.execute(statement, {"n": notes, "a": "a" * 64, "b": "b" * 64, "o": owner})
+        # A window hangs from its set (a long chapter's batches come before its row), and goes
+        # with it.
+        set_id = conn.execute("INSERT INTO passage_sets (owner_id, file_hash, split_hash,"
+                              " windows, model, dimensions) VALUES (%s, %s, %s, 'full-source-v1',"
+                              " 'm:0123456789abcdef', 4) RETURNING id",
+                              (notes, "a" * 64, "b" * 64)).fetchone()[0]
+        with pytest.raises(psycopg.errors.ForeignKeyViolation), conn.transaction():
+            conn.execute("INSERT INTO passages VALUES (%s, %s, 1, 0, 10, '[1,0,0,0]')",
+                         (notes, uuid.uuid4()))
+        conn.execute("INSERT INTO passages VALUES (%s, %s, 1, 0, 10, '[1,0,0,0]')",
+                     (notes, set_id))
+        conn.execute("INSERT INTO passage_chapters VALUES (%s, %s, 1, 10)", (notes, set_id))
+        conn.execute("DELETE FROM passage_sets WHERE id = %s", (set_id,))
+        assert conn.execute("SELECT count(*) FROM passage_chapters").fetchone()[0] == 0
+        assert conn.execute("SELECT count(*) FROM passages").fetchone()[0] == 0
         conn.execute("INSERT INTO jobs (owner_id, book_id, book_incarnation, kind,"
                      " idempotency_key, priority) VALUES (%s, %s, %s, 'passage_index',"
                      " 'passage-index:1', 5)", (owner, book, incarnation))

@@ -1357,8 +1357,12 @@ reader in a day; the rest wait for the next day.
 
 **Is it healthy?** The worker loads the model on its first index run. Check its memory then with
 `docker stats --no-stream`: the worker should stay well under its 1 GB limit (the model takes
-about 250 MB, about 370 MB at its busiest). A run that cannot load or run the model ends with
-`internal_error` in the jobs and that book file is left alone for a day. In the web, many
+about 250 MB, about 370 MB at its busiest). A worker that cannot load the model (its files
+missing, or a `PASSAGE_MODEL` the image was not built with) logs `passage index: the index model
+could not be loaded` and its runs end with a retryable `internal_error` in the jobs; nothing is marked, and
+the runs build again once the worker is fixed and readers read on. A window the model fails on
+ends its run with `internal_error` and marks that book file's index failed: it is left alone for
+a day, then tried again. In the web, many
 `timeout` outcomes in a row mean the server is too slow for the lookup: turn the search off
 (below) and look at step 4 again.
 
