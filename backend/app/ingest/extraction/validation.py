@@ -10,6 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import hashlib
 import json
+import re
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -332,13 +333,78 @@ def extraction_review_prompt(text: str, extraction: dict, roster: list[dict]) ->
 def review_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
                       screen=None, max_output_tokens=4096,
                       max_input_tokens=None, repair_invalid=False) -> ExtractionClearance:
+    """Review every asserted field; any flag rejects the whole candidate (the first flagging
+    batch ends the review). Returns the clearance bound to the exact source and payload."""
+    return _review(text, extraction, roster, complete=complete, screen=screen,
+                   max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+                   repair_invalid=repair_invalid, trim=False).clearance
+
+
+def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
+                               screen=None, max_output_tokens=4096, max_input_tokens=None,
+                               repair_invalid=False) -> ReviewedExtraction:
+    """``review_extraction``, except that flags on prunable details only are trimmed instead of
+    rejected (``STORY_MEMORY_TRIM_FLAGGED``). The same calls, prompts and gates, one review call
+    per batch, and every batch is reviewed while the flags so far are trimmable. The verdict is
+    trimmable only when no batch says ``references_future``, every flagged field is a prunable
+    kind (``_PRUNABLE``) and no batch states ``unsupported_claims`` without flagging a segment
+    of its own (a claim that names no field cannot be trimmed). Then the flagged details are
+    removed and the remainder is cleared with no further model call: every remaining field was
+    audited as supported against the source on its own (a field's support is cited from
+    chapter passages, never from another field), the summary and every entity stay, and an
+    event's or relationship's names keep naming those entities. Anything else raises
+    ``ExtractionGroundingRejected`` with the criticism, as ``review_extraction`` does."""
+    return _review(text, extraction, roster, complete=complete, screen=screen,
+                   max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+                   repair_invalid=repair_invalid, trim=True)
+
+
+@dataclass(frozen=True)
+class ReviewedExtraction:
+    """A cleared extraction: the payload the clearance is bound to (trimmed when only prunable
+    details were flagged), and the paths of the fields trimmed from it."""
+    extraction: dict
+    clearance: ExtractionClearance
+    trimmed: tuple[str, ...] = ()
+
+
+# The fields a trimming review may remove (``grounding_fields`` paths) and what removing means:
+# an entity's state set to null; a relationship, an event (flagged in its summary or its
+# participants) or a theme left out. The chapter summary and an entity's identity never are.
+_PRUNABLE = re.compile(r"/(?:entities/(\d+)/state|relationships/(\d+)"
+                       r"|events/(\d+)/(?:summary|participants)|themes/(\d+))")
+_FUTURE_FEEDBACK = ("The candidate asserts a plot development not established by the "
+                    "current source. Regenerate without importing later or outside facts.")
+
+
+def _trimmed(value: dict, paths) -> dict:
+    states, relationships, events, themes = set(), set(), set(), set()
+    for path in paths:
+        entity, relationship, event, theme = _PRUNABLE.fullmatch(path).groups()
+        for index, into in ((entity, states), (relationship, relationships), (event, events),
+                            (theme, themes)):
+            if index is not None:
+                into.add(int(index))
+    return Extraction.model_validate({
+        "chapter_summary": value["chapter_summary"],
+        "entities": [{**entity, "state": None} if index in states else entity
+                     for index, entity in enumerate(value["entities"])],
+        "relationships": [item for index, item in enumerate(value["relationships"])
+                          if index not in relationships],
+        "events": [item for index, item in enumerate(value["events"]) if index not in events],
+        "themes": [item for index, item in enumerate(value["themes"]) if index not in themes],
+    }).model_dump(mode="json")
+
+
+def _review(text, extraction, roster, *, complete, screen, max_output_tokens, max_input_tokens,
+            repair_invalid, trim) -> ReviewedExtraction:
     value = Extraction.model_validate(extraction).model_dump(mode="json")
     # A completely empty extraction asserts no facts (illustrations or deliberately excluded
     # supplementary material). Bind it to the exact source without paying for a model review.
     # Every nonempty assertion still goes through the ordinary gates.
     if value == {
             "chapter_summary": "", "entities": [], "relationships": [], "events": [], "themes": []}:
-        return ExtractionClearance(_digest(text), _digest(_extraction_json(value)))
+        return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))))
     assert_observed_entity_names(text, value, roster)
     prompt = extraction_review_prompt(text, value, roster)
     if screen is not None:
@@ -386,6 +452,7 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
         batches.append(pending)
     if len(batches) > 16:
         raise ExtractionSafetyError("extraction exceeds the bounded review batch count")
+    flagged, earlier_feedback = [], []
     for fields in batches:
         prompt_for_batch = batch_prompt(fields)
         for attempt in range(2 if repair_invalid else 1):
@@ -413,13 +480,30 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
         if checked.references_future or checked.unsupported_claims or unsupported_fields:
             feedback = list(checked.unsupported_claims) or unsupported_fields
-            if checked.references_future:
-                feedback.insert(0, "The candidate asserts a plot development not established by the "
-                                "current source. Regenerate without importing later or outside facts.")
-            raise ExtractionGroundingRejected(
-                "extraction could not be grounded in its chapter", feedback=feedback,
-            )
-    return ExtractionClearance(_digest(text), _digest(_extraction_json(value)))
+            if not trim:
+                if checked.references_future:
+                    feedback.insert(0, _FUTURE_FEEDBACK)
+                raise ExtractionGroundingRejected(
+                    "extraction could not be grounded in its chapter", feedback=feedback,
+                )
+            by_id = {field["id"]: field for field in fields}
+            paths = [by_id[audit.field_id]["path"] for audit in checked.field_audits
+                     if any(fragment.support == "unsupported" for fragment in audit.assertions)]
+            if (checked.references_future or (checked.unsupported_claims and not paths)
+                    or not all(_PRUNABLE.fullmatch(path) for path in paths)):
+                # Not trimmable whatever the later batches say: stop paying for them. The
+                # criticism of this batch first, then of the trimmable batches before it.
+                raise ExtractionGroundingRejected(
+                    "extraction could not be grounded in its chapter",
+                    feedback=[*([_FUTURE_FEEDBACK] if checked.references_future else []),
+                              *feedback, *earlier_feedback],
+                )
+            flagged.extend(paths)
+            earlier_feedback.extend(feedback)
+    if flagged:
+        value = _trimmed(value, flagged)
+    return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))),
+                              tuple(flagged))
 
 
 def merge_reviewed_extractions(text: str, parts: list[tuple[str, dict, ExtractionClearance]]):

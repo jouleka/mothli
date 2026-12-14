@@ -721,6 +721,23 @@ class LLMClient:
         return self.embed(["__lit20_embed_canary__"])[0][0]
 
 
+def with_models(client, *, cheap=None, large=None):
+    """``client`` with its cheap and/or large tier on another model; ``client`` itself when both
+    are None. The copy shares the account, transport, embedder, Flex lane and health record:
+    only the tier's model changes, and with it everything chosen by model (``billing_model``,
+    ``extractor_version``, ``reasoning_effort``, the prompt-cache and Flex paths, and so the
+    price each call is reserved and settled at)."""
+    if cheap is None and large is None:
+        return client
+    from copy import copy
+    made = copy(client)
+    if cheap is not None:
+        made.cheap_model = cheap
+    if large is not None:
+        made.large_model = large
+    return made
+
+
 def _lexical_embed(text, dim=256):
     v = [0.0] * dim
     t = "".join(ch.lower() if ch.isalnum() else " " for ch in text)

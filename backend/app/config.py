@@ -347,6 +347,18 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
+    # Story memory's cost levers, in both modes, all off by default (today's behaviour exactly).
+    # The model of its per-chapter extraction call and of its review calls, each on its own; no
+    # other call (the chat, chapter notes, identity review) changes model. Unset, extraction is
+    # the client's cheap tier and review its large tier, as before. A book already pinned to
+    # another extraction model keeps building with its pinned model (``ChapterExtraction``),
+    # so one book never mixes extractors; the review model may change mid-book. A name must be
+    # one the app's price list knows, so every call is priced and capped.
+    story_memory_extraction_model: str | None = None
+    story_memory_review_model: str | None = None
+    # When the review flags only prunable details (an entity's state, a relationship, an event,
+    # a theme), remove them and keep the rest, without a fresh extraction and a second review.
+    story_memory_trim_flagged: bool = False
     # ADR 0060: the passage index, built once per book file by the worker's passage_index jobs
     # with a small model run on this server (no AI company, nothing paid per use). All off: no
     # job is asked for, the model is never loaded, and every reply is built as before.
@@ -481,6 +493,14 @@ class Settings(BaseSettings):
             raise ValueError("HOSTED_STORY_MEMORY is a hosted-mode setting")
         if self.hosted_story_memory and not self.reader_conversation_jev:
             raise ValueError("story memory in hosted mode requires READER_CONVERSATION_JEV")
+        # Story memory's per-step models: a known, priced model name, or unset. An unpriced name
+        # would be charged nothing and so pass every spend ceiling.
+        from app.cost import pricing_known
+        for label, value in (("STORY_MEMORY_EXTRACTION_MODEL", self.story_memory_extraction_model),
+                             ("STORY_MEMORY_REVIEW_MODEL", self.story_memory_review_model)):
+            if value is not None and (not value.strip() or value != value.strip()
+                                      or not pricing_known(value)):
+                raise ValueError(f"{label} must be a model name the app's price list knows")
         # ADR 0060 section 12: the passage index serves only hosted replies.
         passage_model(self.passage_model)
         for label, on in (("HOSTED_PASSAGE_INDEX", self.hosted_passage_index),
