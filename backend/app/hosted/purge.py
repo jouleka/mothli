@@ -51,6 +51,12 @@ account is not pending deletion or being erased (``_HELD``). Each run:
 
 The notes account, its limits, its ledger and its jobs stay. A file that comes back later starts
 a new edition from its first chapter.
+
+Last, the passage index (ADR 0060 section 12): a file's set is erased, with its chapters and
+windows, at the first run that finds nobody holding the file (the same holder test), and so is
+every set of a window version or model other than this server's. Rebuilding one costs only
+processor time, so no 30 days are kept (the owner's question 2, assumed). A run building a set
+erased under it loses its hold and stops; the next run starts the set again.
 """
 
 from __future__ import annotations
@@ -90,6 +96,8 @@ _HELD = """EXISTS (
   WHERE held.file_hash=edition.file_hash AND held.split_hash=edition.split_hash
     AND held.deleted_at IS NULL AND held.owner_id<>edition.owner_id
     AND reader.status NOT IN ('deleting','deleted'))"""
+# The same, for a passage set (ADR 0060).
+_SET_HELD = _HELD.replace("edition.", "index_set.")
 # How long an edition is kept after its last holder was first found gone.
 _UNHELD_FOR = "interval '30 days'"
 # The edition's lock: the one a chapter's publish into it takes (``commit_chapter_memory``).
@@ -358,6 +366,16 @@ class PostgresAccountPurge:
                         sql.Identifier("public", table)), (owner_id, book_id))
         return True
 
+    def erase_passage_sets(self, *, windows: str, model: str) -> int:
+        """Erase every passage set nobody holds the file of, and every set of another window
+        version or model than ``windows`` and ``model``, with their chapters and windows (the
+        tables' cascade), in one transaction. How many sets went."""
+        with self._connect() as conn:
+            return len(conn.execute(
+                f"""DELETE FROM public.passage_sets AS index_set
+                    WHERE index_set.windows<>%s OR index_set.model<>%s OR NOT {_SET_HELD}
+                    RETURNING 1""", (windows, model)).fetchall())
+
 
 @dataclass(frozen=True, slots=True)
 class PurgeResult:
@@ -441,18 +459,25 @@ def main(argv: list[str] | None = None) -> int:
     from app.config import Settings
     from app.hosted.storage import build_object_storage
 
+    from app.passage_models import passage_model
+    from app.retrieval_passages import PASSAGE_INDEX_VERSION
+
     repository = PostgresAccountPurge(dsn)
     repository.check_runtime_role()
-    storage = build_object_storage(Settings())
+    settings = Settings()
+    storage = build_object_storage(settings)
     try:
         result = purge_due_accounts(repository, storage)
         waiting = repository.waiting()
         editions = purge_unheld_editions(repository, storage)
     finally:
         storage.close()
+    passage_sets = repository.erase_passage_sets(
+        windows=PASSAGE_INDEX_VERSION, model=passage_model(settings.passage_model).identity)
     print(f"erased {result.erased}, unfinished {result.unfinished}, held {result.held}, "
           f"waiting {waiting}; editions erased {editions.erased}, "
-          f"unfinished {editions.unfinished}, waiting {editions.waiting}")
+          f"unfinished {editions.unfinished}, waiting {editions.waiting}; "
+          f"passage sets erased {passage_sets}")
     return 1 if result.unfinished or result.held or editions.unfinished else 0
 
 

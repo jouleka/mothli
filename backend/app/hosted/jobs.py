@@ -18,6 +18,7 @@ from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
 from app.hosted.audit import record_event
+from app.hosted.passage_sets import PassageSetWrites
 from app.hosted.tenant.grants import (
     ALL_TABLE_PRIVILEGES,
     WORKER_COLUMN_PRIVILEGES,
@@ -28,7 +29,11 @@ from app.hosted.tenant.grants import (
 # ADR 0041 section 5: the companion's background kinds. At most one of an owner, kind and book
 # waits (a unique index) and at most one runs (the claim); they wait while the platform's provider
 # account is paused and while their owner is at a companion cap. ADR 0042 part 3 adds story memory.
-COMPANION_KINDS = frozenset({"chapter_notes", "recollect", "story_memory"})
+# passage_index (ADR 0060) builds the passage index on this server's processor: it calls no AI
+# company and spends nothing, so neither the reader's background guard nor a provider's pause
+# holds it; whether Mothli works for the reader at all (``background_held``) does.
+COMPANION_KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "passage_index"})
+UNPAID_KINDS = frozenset({"passage_index"})
 PAUSABLE_PROVIDERS = frozenset({"typesafe", "openai-compatible", "anthropic"})
 PAUSE_REASONS = frozenset({"no_credits", "unauthorized"})
 # The failures of a story-memory run that the chapter itself causes (ADR 0042 section 2): two
@@ -219,7 +224,7 @@ def _token_digest(value: str) -> bytes:
 
 
 @dataclass(slots=True)
-class PostgresWorkerRepository:
+class PostgresWorkerRepository(PassageSetWrites):
     """Privileged cross-tenant scheduler boundary; every post-claim mutation carries owner + job."""
 
     _dsn: str = field(repr=False)
@@ -455,9 +460,11 @@ class PostgresWorkerRepository:
                       AND NOT (job.owner_id=ANY(%(blocked)s::uuid[]))
                       AND (%(kinds)s::text[] IS NULL OR job.kind=ANY(%(kinds)s::text[]))
                       AND (job.kind<>ALL(%(companion)s::text[]) OR (
-                        (job.kind='story_memory' OR NOT (job.owner_id=ANY(%(capped)s::uuid[])))
-                        AND NOT EXISTS (SELECT 1 FROM public.provider_pauses AS pause
-                                        WHERE pause.paused_until>now())
+                        (job.kind IN ('story_memory','passage_index')
+                         OR NOT (job.owner_id=ANY(%(capped)s::uuid[])))
+                        AND (job.kind='passage_index'
+                             OR NOT EXISTS (SELECT 1 FROM public.provider_pauses AS pause
+                                            WHERE pause.paused_until>now()))
                         AND NOT EXISTS (SELECT 1 FROM public.jobs AS active
                                         WHERE active.owner_id=job.owner_id
                                           AND active.kind=job.kind
@@ -479,9 +486,8 @@ class PostgresWorkerRepository:
                 if not lock["acquired"]:
                     blocked_owners.append(row["owner_id"])
                     continue
-                if row["kind"] in COMPANION_KINDS - {"story_memory"} and self._companion_capped(
-                    conn, row["owner_id"]
-                ):
+                if row["kind"] in COMPANION_KINDS - {"story_memory"} - UNPAID_KINDS and (
+                        self._companion_capped(conn, row["owner_id"])):
                     # No background work of theirs is paid for before the next UTC day; their
                     # chat is not affected.
                     conn.execute(

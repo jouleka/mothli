@@ -1,0 +1,347 @@
+"""Building and erasing the passage index (ADR 0060 section 10, step 4), on real PostgreSQL.
+
+A reading event asks for one waiting ``passage_index`` job through the tenant role; the worker
+claims it with its own role and the companion dispatcher builds the set of the reader's file, as
+far as the reader has read plus two chapters, one chapter per transaction, in the notes account's
+rows. Proven here: the requests follow the switch; the frontier; two readers of one file share one
+set and the one further along extends it; a whole book marked read is built over successive short
+runs and becomes ready; a stopped run is resumed; a held set waits; a run with nothing to do asks
+for nothing; a copy that is not the set's file fails before any write; a model failure marks the
+set and it is left alone a day; the day guard; a model change makes a new set; the purge erases
+unheld and other-model sets and keeps held ones; and the backfill. A stand-in model: nothing is
+downloaded or run.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import uuid
+from datetime import UTC, datetime, timedelta
+
+import psycopg
+import pytest
+from fastapi.testclient import TestClient
+from psycopg.rows import dict_row
+
+from app.hosted.companion import passage_index as module
+from app.hosted.companion.jobs import CompanionJobs
+from app.hosted.companion.passage_index import PassageIndexQueue, backfill
+from app.hosted.jobs import PostgresWorkerRepository
+from app.hosted.purge import PostgresAccountPurge
+from app.hosted.tenant.models import OwnerId
+from app.hosted.worker import DurableWorker
+from app.main import create_app
+from app.passage_models import MODELS
+from app.retrieval_passages import PASSAGE_INDEX_VERSION
+from tests.api._epub import epub_ncx
+from tests.hosted import test_companion_read_map_postgres as read_map_gate
+from tests.hosted import test_jobs_postgres as jobs_gate
+from tests.hosted.test_companion_stream_postgres import (  # noqa: F401  (autouse fixture)
+    CHAT,
+    Reader,
+    restore_caps,
+)
+from tests.hosted.test_tenant_postgres import UnusedOIDCClient
+
+pytestmark = pytest.mark.postgres
+
+admin_dsn = read_map_gate.admin_dsn
+database = read_map_gate.database
+tenant_dsn = read_map_gate.tenant_dsn
+readers = read_map_gate.readers
+worker_dsn = jobs_gate.worker_dsn
+upload = read_map_gate.upload
+
+ARCTIC = MODELS["Snowflake/snowflake-arctic-embed-m-v2.0"]
+E5 = MODELS["intfloat/multilingual-e5-small"]
+INDEX = {**CHAT, "hosted_passage_index": True, "passage_model_dir": "/unused/models"}
+CHAPTERS = 8
+
+
+def book(title: str = "The Long Lamp Book") -> bytes:
+    """Eight chapters of about 2,600 characters each (two or three windows apiece)."""
+    def text(n):
+        return " ".join(f"In part {n} the keeper trimmed wick {i} and watched the harbour."
+                        for i in range(1, 41))
+    return epub_ncx([(f"c{n}.xhtml", f"Part {n}", f"Part {n}", text(n))
+                     for n in range(1, CHAPTERS + 1)], title=title, author="Ada Writer")
+
+
+class StandIn:
+    """The model's interface, with the registry entry's identity and size; numbers from a hash
+    of the text. ``fail`` makes every window raise."""
+
+    def __init__(self, model=ARCTIC, fail=False):
+        self.identity, self.dimensions, self.fail = model.identity, model.dimensions, fail
+        self.windows = 0
+
+    def embed_passage(self, title, passage):
+        if self.fail:
+            raise RuntimeError("the model could not run")
+        self.windows += 1
+        digest = hashlib.sha256(f"{title}|{passage}".encode()).digest()
+        vector = [(digest[i % 32] - 127.5) / 128 for i in range(self.dimensions)]
+        norm = sum(v * v for v in vector) ** 0.5
+        return tuple(v / norm for v in vector)
+
+
+def app_for(tenant_dsn, readers, tmp_path, **settings):
+    tokens, sessions = read_map_gate.signed_in(readers)
+    app = create_app(read_map_gate.hosted_settings(tenant_dsn, tmp_path / "objects", **settings),
+                     auth_repository=sessions, oidc_client=UnusedOIDCClient(),
+                     auth_clock=lambda: datetime(2026, 7, 16, 12, tzinfo=UTC))
+    return TestClient(app, base_url="https://reader.example"), tokens, app
+
+
+@pytest.fixture()
+def index_app(tenant_dsn, readers, tmp_path):
+    client, tokens, app = app_for(tenant_dsn, readers, tmp_path, **INDEX)
+    with client:
+        yield client, tokens, app
+
+
+def worker(app, dsn, embedder, *, settings=None) -> DurableWorker:
+    handler = CompanionJobs(tenant_dsn=app.state.companion_dsn,
+                            settings=settings or app.state.settings,
+                            client=app.state.platform_client, storage=app.state.object_storage,
+                            sources=app.state.companion_sources,
+                            kinds=frozenset({"passage_index"}), passage_embedder=embedder)
+    return DurableWorker(PostgresWorkerRepository(dsn), handler, "passage-worker",
+                         lease_for=timedelta(seconds=60), retry_after=timedelta(0))
+
+
+def drain(work: DurableWorker, most: int = 30) -> int:
+    ran = 0
+    while ran < most and work.run_once():
+        ran += 1
+    return ran
+
+
+def rows(dsn, query, *params) -> list[dict]:
+    with psycopg.connect(dsn, row_factory=dict_row) as conn:
+        return conn.execute(query, params).fetchall()
+
+
+def sets(dsn) -> list[dict]:
+    return rows(dsn, "SELECT * FROM passage_sets ORDER BY created_at, id")
+
+
+def built(dsn, set_id=None) -> list[int]:
+    if set_id is None:
+        set_id = sets(dsn)[0]["id"]
+    return [row["atom"] for row in rows(
+        dsn, "SELECT atom FROM passage_chapters WHERE set_id=%s ORDER BY atom", set_id)]
+
+
+def jobs(dsn, owner) -> list[dict]:
+    return rows(dsn, "SELECT * FROM jobs WHERE owner_id=%s AND kind='passage_index'"
+                     " ORDER BY created_at, id", owner)
+
+
+def waiting(dsn, owner) -> list[dict]:
+    return [job for job in jobs(dsn, owner) if job["state"] == "pending"]
+
+
+def reader(index_app, readers, label="a", blob=None) -> tuple[Reader, str]:
+    client, tokens, _app = index_app
+    who = Reader(client, tokens, label, readers[label])
+    return who, upload(client, tokens, label, blob or book())
+
+
+def test_reading_asks_for_the_index_only_with_its_switch_on(
+        database, tenant_dsn, readers, tmp_path) -> None:
+    """The break it catches: an index job asked for (and so a model loaded in the worker) on a
+    server that never turned the index on, or never asked for on one that did."""
+    client, tokens, _app = app_for(tenant_dsn, readers, tmp_path / "off", **CHAT)
+    with client:
+        book_id = upload(client, tokens, "a", book())
+        Reader(client, tokens, "a", readers["a"]).mark(book_id, [1])
+    assert jobs(database, readers["a"]) == []
+    client, tokens, _app = app_for(tenant_dsn, readers, tmp_path / "on", **INDEX)
+    with client:
+        book_id = upload(client, tokens, "b", book("Another Lamp Book"))
+        Reader(client, tokens, "b", readers["b"]).mark(book_id, [1])
+        Reader(client, tokens, "b", readers["b"]).mark(book_id, [2])
+    assert [(job["state"], str(job["book_id"]), job["priority"])
+            for job in jobs(database, readers["b"])] == [("pending", book_id, 5)]
+
+
+def test_a_part_read_book_is_built_to_its_frontier_and_a_second_reader_extends_it(
+        database, tenant_dsn, worker_dsn, readers, index_app) -> None:
+    """The break it catches (the lead's decision 8): a whole book built for a reader at its
+    start; two sets for one file; a run that finds nothing to do asking for another; or the
+    reader further along not carrying the same set on."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1, 2])                         # furthest read: chapter 2
+    model = StandIn()
+    work = worker(index_app[2], worker_dsn, model)
+    assert drain(work) == 1
+    [index_set] = sets(database)
+    assert built(database) == [1, 2, 3, 4]         # two chapters past the furthest read
+    assert index_set["ready_at"] is None and index_set["building_token"] is None
+    assert index_set["owner_id"] == rows(database, "SELECT account_id FROM notes_account")[0][
+        "account_id"]
+    assert waiting(database, readers["a"]) == []
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    windows = model.windows
+    assert drain(work) == 1 and model.windows == windows    # nothing to do: nothing embedded
+    assert waiting(database, readers["a"]) == []            # and no next run asked for
+    b, book_b = reader(index_app, readers, "b")              # the same file
+    b.mark(book_b, [5])
+    assert drain(work) == 1
+    assert len(sets(database)) == 1 and built(database) == [1, 2, 3, 4, 5, 6, 7]
+    count = rows(database, "SELECT count(*) AS n FROM passages")[0]["n"]
+    assert count == model.windows and count >= 14
+
+
+def test_a_whole_book_marked_read_is_built_over_short_runs_and_becomes_ready(
+        database, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches: one book holding the worker for all its chapters (no turns), a
+    set never marked ready, or ready before every chapter is in. With no time per run, each run
+    builds one chapter and asks for the next."""
+    monkeypatch.setattr(module, "RUN_SECONDS", 0.0)
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, list(range(1, CHAPTERS + 1)))
+    work = worker(index_app[2], worker_dsn, StandIn())
+    assert drain(work, most=1) == 1 and built(database) == [1]
+    assert sets(database)[0]["ready_at"] is None and len(waiting(database, readers["a"])) == 1
+    assert drain(work) == CHAPTERS - 1
+    assert built(database) == list(range(1, CHAPTERS + 1))
+    assert sets(database)[0]["ready_at"] is not None
+    assert waiting(database, readers["a"]) == []
+
+
+def test_a_stopped_run_is_resumed_and_a_live_hold_waits(
+        database, tenant_dsn, worker_dsn, readers, index_app, monkeypatch) -> None:
+    """The break it catches: a dead run's hold blocking the set for ever, a resumed run
+    rebuilding chapters already in, or two runs building the same set at once."""
+    monkeypatch.setattr(module, "RUN_SECONDS", 0.0)
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1, 2, 3])
+    work = worker(index_app[2], worker_dsn, StandIn())
+    assert drain(work, most=1) == 1 and built(database) == [1]
+    set_id = sets(database)[0]["id"]
+    first = rows(database, "SELECT count(*) AS n FROM passages WHERE atom=1")[0]["n"]
+    with psycopg.connect(database) as conn:              # a live run of another reader holds it
+        conn.execute("UPDATE passage_sets SET building_token=%s,"
+                     " building_until=now()+interval '5 minutes' WHERE id=%s",
+                     (uuid.uuid4(), set_id))
+    assert drain(work) == 1 and built(database) == [1]
+    [later] = waiting(database, readers["a"])
+    assert later["run_after"] > datetime.now(UTC) + timedelta(minutes=1)
+    with psycopg.connect(database) as conn:              # that run died: its hold ran out
+        conn.execute("UPDATE passage_sets SET building_until=now()-interval '1 minute'"
+                     " WHERE id=%s", (set_id,))
+        conn.execute("UPDATE jobs SET run_after=now() WHERE id=%s", (later["id"],))
+    assert drain(work) >= 1
+    assert built(database) == [1, 2, 3, 4, 5]
+    assert rows(database, "SELECT count(*) AS n FROM passages WHERE atom=1")[0]["n"] == first
+
+
+def test_a_copy_that_is_not_the_files_split_fails_before_any_write(
+        database, worker_dsn, readers, index_app) -> None:
+    """The break it catches: a copy whose chapters are numbered another way written into the
+    set keyed by the row's fingerprints, so offsets would point at other text."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE books SET split_hash=%s WHERE id=%s", ("c" * 64, book_a))
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    [job] = jobs(database, readers["a"])
+    assert job["state"] == "failed" and job["sanitized_error"]["code"] == "source_integrity"
+    assert sets(database) == []
+
+
+def test_a_model_that_cannot_run_marks_the_set_and_it_is_left_alone_a_day(
+        database, tenant_dsn, worker_dsn, readers, index_app) -> None:
+    """The break it catches: a broken model retried on every page turn of every reader, a
+    half-built chapter left behind, or a failed set served."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn(fail=True)))
+    [job] = jobs(database, readers["a"])
+    assert job["state"] == "failed" and job["sanitized_error"] == {
+        "code": "internal_error", "retryable": False}
+    [index_set] = sets(database)
+    assert index_set["failed_at"] is not None and index_set["building_token"] is None
+    assert built(database) == []
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    model = StandIn()
+    drain(worker(index_app[2], worker_dsn, model))
+    assert model.windows == 0 and built(database) == []
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE passage_sets SET failed_at=now()-interval '25 hours'")
+    PassageIndexQueue(tenant_dsn, OwnerId(readers["a"])).ensure(book_a)
+    drain(worker(index_app[2], worker_dsn, model))
+    assert built(database) == [1, 2, 3] and sets(database)[0]["failed_at"] is None
+
+
+def test_the_day_guard_holds_new_files_to_the_next_day(
+        database, worker_dsn, readers, index_app) -> None:
+    """The break it catches: one reader making the server index file after file all day."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    settings = index_app[2].state.settings.model_copy(
+        update={"hosted_passage_new_files_per_day": 0})
+    drain(worker(index_app[2], worker_dsn, StandIn(), settings=settings))
+    assert sets(database) == []
+    [later] = waiting(database, readers["a"])
+    assert later["run_after"].astimezone(UTC).date() > datetime.now(UTC).date()
+
+
+def test_another_model_makes_another_set(database, worker_dsn, readers, index_app) -> None:
+    """The break it catches: e5-small's numbers written into an arctic-m2 set (or the
+    reverse), mixing two models' meanings in one ranking."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    settings = index_app[2].state.settings.model_copy(
+        update={"passage_model": "intfloat/multilingual-e5-small"})
+    PassageIndexQueue(index_app[2].state.companion_dsn, OwnerId(readers["a"])).ensure(book_a)
+    drain(worker(index_app[2], worker_dsn, StandIn(E5), settings=settings))
+    assert [(row["model"], row["dimensions"]) for row in sets(database)] == [
+        (ARCTIC.identity, 256), (E5.identity, 384)]
+    assert [built(database, row["id"]) for row in sets(database)] == [[1, 2, 3], [1, 2, 3]]
+    wrong = StandIn(ARCTIC)                                    # a model not the configured one
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM passage_sets WHERE model=%s", (E5.identity,))
+    PassageIndexQueue(index_app[2].state.companion_dsn, OwnerId(readers["a"])).ensure(book_a)
+    drain(worker(index_app[2], worker_dsn, wrong, settings=settings))
+    assert wrong.windows == 0 and sets(database)[-1]["failed_at"] is not None
+
+
+def test_the_purge_erases_unheld_and_other_model_sets_and_keeps_held_ones(
+        database, worker_dsn, readers, index_app) -> None:
+    """The break it catches (the owner's question 2, assumed): a file nobody holds keeping its
+    index, a held file's index erased, or an old model's sets kept for ever."""
+    a, book_a = reader(index_app, readers, "a")
+    b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1])
+    b.mark(book_b, [1])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert len(sets(database)) == 2
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE books SET deleted_at=now() WHERE id=%s", (book_b,))
+    purge = PostgresAccountPurge(database)
+    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 1
+    [kept] = sets(database)
+    assert built(database, kept["id"]) == [1, 2, 3]
+    assert rows(database, "SELECT DISTINCT set_id FROM passages") == [{"set_id": kept["id"]}]
+    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 0
+    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=E5.identity) == 1
+    assert sets(database) == [] and rows(database, "SELECT * FROM passages") == []
+
+
+def test_the_backfill_asks_once_per_read_book_of_readers_mothli_works_for(
+        database, tenant_dsn, worker_dsn, readers, index_app) -> None:
+    """The break it catches: books never opened indexed by the backfill, a second waiting run
+    added, or the backfill building more than each reader has read."""
+    a, book_a = reader(index_app, readers, "a")
+    _b, _unread = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1])
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM jobs WHERE kind='passage_index'")
+    assert backfill(worker_dsn, tenant_dsn) == {"books": 1, "asked": 1, "held": 0}
+    assert backfill(worker_dsn, tenant_dsn) == {"books": 1, "asked": 0, "held": 0}
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert built(database) == [1, 2, 3]

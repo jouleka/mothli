@@ -327,10 +327,11 @@ who brings the file back within the 30 days keeps the notes; one who brings it b
 them built again, paid again.
 
 **Checking it ran.** Each run prints one line, for example
-`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2`: accounts
-erased in this run, accounts it could not finish (it ends with an error then), accounts held back
-because their Polar plan still renews (next part; it ends with an error then too), and accounts
-still inside their 30 days; then the same for book files' notes. `tail deploy/backups/purge.log` shows the last runs
+`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0`:
+accounts erased in this run, accounts it could not finish (it ends with an error then), accounts
+held back because their Polar plan still renews (next part; it ends with an error then too), and
+accounts still inside their 30 days; then the same for book files' notes; then the passage
+indexes erased (section 4o). `tail deploy/backups/purge.log` shows the last runs
 (a line `report.sh: could not tell the watcher ...` is about the alerts only, step 6a). An
 account it could not finish (book storage unreachable, the database restarted) is finished by the
 next run; nothing of it is shown to anyone meanwhile. The audit log of an erased account ends with
@@ -1276,6 +1277,49 @@ the older code):
   for its last line, `backup ok: ...` (section 4.1): that backup is encrypted and kept off the
   server, and it is the only copy. Make no other dump of these tables: a plain `pg_dump` would
   write every reader's highlights unencrypted wherever it runs.
+
+## 4o. The passage index (ADR 0060)
+
+The passage index lets Mothli find, by meaning, the parts of a book a reader has already read. It
+is built by the worker from each book file, once for everyone who has that exact file, and only
+as far as its readers have read (two chapters past the furthest one). It holds positions and
+numbers, never the book's words, and it is never in a reader's copy of their data. It is off
+until you turn it on, and with it off Mothli answers exactly as before.
+
+**Its parts.** Three switches in `deploy/app.env`, each needing the one before:
+`HOSTED_PASSAGE_INDEX` (the worker builds it; needs `READER_CONVERSATION_JEV=true`),
+`HOSTED_PASSAGE_SEARCH` (replies may use it) and `HOSTED_PASSAGE_SHELF`. In this release only the
+first does anything: replies do not use the index yet. The model's files are inside the image
+(`PASSAGE_MODEL_DIR`, set by the image; checked against their fingerprints when loaded), so
+nothing is downloaded on the server. `PASSAGE_MODEL` picks the model; leave it as it is. At most
+`HOSTED_PASSAGE_NEW_FILES_PER_DAY` new book files (10 unless you set it) are started for one
+reader in a day; the rest wait for the next day.
+
+**Turning it on.** Set `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` and run
+`docker compose -f deploy/compose.yaml up -d worker`. New reading asks for the index from then on.
+For the books readers have already read, run once:
+
+```
+docker compose -f deploy/compose.yaml run --rm worker python -m app.hosted.companion.passage_index backfill
+```
+
+It prints `books with a page read: N, runs asked for: N, held back: N` (the last are books of
+readers Mothli does not work for now, left alone). Running it again asks for nothing new while runs wait.
+
+**Is it healthy?** The worker loads the model on its first index run. Check its memory then with
+`docker stats --no-stream`: the worker should stay well under its 1 GB limit (the model takes
+about 250 MB, about 370 MB at its busiest). A run that cannot load or run the model ends with
+`internal_error` in the jobs and that book file is left alone for a day.
+
+**Turning it off.** Set `HOSTED_PASSAGE_INDEX=false` and run the same `up -d worker`: waiting
+runs are cancelled when claimed and nothing more is built. What was built stays until the daily
+erase (section 4a), which removes the index of every book file nobody holds any more, and every
+index made by another model or window version, whether or not the switch is on.
+
+**Going back to code from before migration 0059.** With web and worker stopped, run
+`backend/scripts/rollback_0059_passage_index.sql` as the 0045 script above shows. It drops the
+three index tables and the waiting index runs; nothing a reader made changes, and the index is
+built again from the book files when the feature comes back.
 
 ## 5. Restoring
 
