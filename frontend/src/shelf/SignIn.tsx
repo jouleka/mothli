@@ -225,7 +225,7 @@ export function ownDoors(site: Site | null): SignInMethod[] | null {
 }
 
 export const SIGN_IN_TITLE = "Sign in";
-const SIGN_IN_SECURE_LINE = "You’ll sign in on a secure page of its own. Mothli never sees your password.";
+const SIGN_IN_NOTE = "You must be 18 or older to use Mothli. Mothli never sees your password.";
 
 /** The ways of signing in, on a sheet of their own: the welcome keeps its one button, and this
  * opens from it once the server has more than Google open (ADR 0050). Each way goes straight to
@@ -287,7 +287,7 @@ function SignInChoices({ doors, opener, hrefFor, onChosen, onClose }: {
               </a>
             ))}
           </div>
-          <p id={noteId} className="ml-mem-quiet">{SIGN_IN_SECURE_LINE}</p>
+          <p id={noteId} className="ml-mem-quiet">{SIGN_IN_NOTE}</p>
         </div>
       </div>
     </div>,
@@ -466,7 +466,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
               {door}
               {more}
               <p id="welcome-door" className="ml-progress-where">
-                You’ll sign in on a secure page of its own. Mothli never sees your password.
+                {SIGN_IN_NOTE}
               </p>
             </div>
           </div>

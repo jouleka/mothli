@@ -8,7 +8,7 @@ import { anchorOf } from "./guides/contents";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "9 December 2026";
+export const UPDATED = "14 December 2026";
 
 export const PADDLE_LINKS = {
   buyerTerms: "https://www.paddle.com/legal/checkout-buyer-terms",
@@ -152,7 +152,11 @@ export function Terms({ operator }: PageProps) {
           You sign in through a separate sign-in service. We never see your password. Please keep
           your way of signing in safe, and use one account for yourself only.
         </p>
-        <p>You must be at least 16 years old to use Mothli.</p>
+        <p>
+          You must be at least 18 years old to use Mothli. This applies to new and existing
+          accounts, including the free reader and the paid reading companion. If you’re under
+          18, you may not create an account or continue using Mothli.
+        </p>
       </Section>
       <Section title="Your books">
         <p>
@@ -525,7 +529,10 @@ export function Privacy({ operator, writer = null }: PageProps) {
         </p>
       </Section>
       <Section title="Children">
-        <p>Mothli is not for anyone under 16.</p>
+        <p>
+          Mothli is for adults aged 18 and over. If you believe someone under 18 is using
+          Mothli, please contact us at <Mail operator={operator} />.
+        </p>
       </Section>
       <Section title="Changes">
         <p>If we change this page, we’ll put the new version here with the date it starts.</p>

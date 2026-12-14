@@ -95,7 +95,7 @@ export function Landing({ door, signIn, more, notes, site }: {
                 Try the demo
               </a>
             </div>
-            <p id="welcome-door" className="lp-small">Free EPUB reader. <a href="#pricing">See plans for the AI companion</a>.</p>
+            <p id="welcome-door" className="lp-small">Free EPUB reader. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
           </div>
           <HeroDemo />
         </section>

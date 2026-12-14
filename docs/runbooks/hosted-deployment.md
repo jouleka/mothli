@@ -709,7 +709,7 @@ price's amount in Paddle, the front page shows it within ten minutes.
 **The words.** The terms, privacy notice and refunds page are in `frontend/src/public/legal.tsx`
 and are true to what the code does on the day they are dated. Before going live, have them read
 by someone who knows the law where you are: ADR 0045's "Step 8 built" lists each statement that is
-a legal choice (the law that applies, the limit on responsibility, the minimum age of 16, who is
+a legal choice (the law that applies, the limit on responsibility, the minimum age of 18, who is
 responsible for readers' data and on what basis, data handled outside the EU) and the ones you
 must check yourself: name your sign-in service and the company you rent the server from, if you
 want them named; and check what each AI company keeps of what it is sent, under your account's
