@@ -77,7 +77,10 @@ export function touchGestures(
   const guarded = new WeakSet<object>();
   return {
     watch(target) {
-      target.addEventListener("touchstart", onStart, { capture: true, passive: true });
+      // Foliate finishes an in-flight snap in its touchstart listener. Read
+      // the landed page after that listener so a cancelled second drag cannot
+      // undo the first flick or measure tap slop from a mid-animation offset.
+      target.addEventListener("touchstart", onStart, { passive: true });
       target.addEventListener("touchmove", onMove, { capture: true, passive: true });
       target.addEventListener("touchend", onEnd, { capture: true, passive: true });
       target.addEventListener("touchcancel", onCancel, { capture: true, passive: true });
