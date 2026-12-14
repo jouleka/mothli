@@ -5,7 +5,7 @@ in the iPhone app and in the Android app (bearer tokens) through a stand-in sign
 one account is seen from all three. The tenant role, the billing role, the worker's and the
 operator's are granted exactly what the deployment's role script grants them. The stores are
 stood in at the client interface (``FakeStore``), and once behind the real clients
-(``httpx.MockTransport``): nothing calls Apple, Google, Paddle or a model, and every id is
+(``httpx.MockTransport``): nothing calls Apple, Google, Polar or a model, and every id is
 invented.
 
 The breaks it catches: a purchase that does not make its reader paying everywhere; one taken by
@@ -43,7 +43,7 @@ from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.auth.models import Principal
 from app.hosted.auth.tokens import digest_token, new_token
 from app.hosted.google_play import GooglePlay
-from app.hosted.paddle_api import PaddleApi
+from app.hosted.polar_api import PolarApi
 from app.hosted.purge import PostgresAccountPurge, purge_due_accounts
 from app.hosted.store_api import (
     PurchaseInvalid,
@@ -58,7 +58,7 @@ from app.hosted.store_purchases import EndingOut, PlanOut
 from app.main import create_app
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted import test_delete_while_paying_postgres as deleting
-from tests.hosted import test_paddle_messages_postgres as messages
+from tests.hosted import test_polar_messages_postgres as messages
 from tests.hosted.store_fakes import (
     APPLE_MONTHLY,
     APPLE_YEARLY,
@@ -85,8 +85,8 @@ from tests.hosted.test_companion_stream_postgres import (
 from tests.hosted.test_credential_policy import NATIVE, STORES
 from tests.hosted.test_deploy import load_roles
 from tests.hosted.test_mothli_gate_postgres import gate_of
-from tests.hosted.test_paddle_messages_postgres import PADDLE
-from tests.hosted.test_paddle_subscribe_postgres import CHECKOUT_URL, KEY
+from tests.hosted.test_polar_messages_postgres import POLAR
+from tests.hosted.test_polar_subscribe_postgres import CHECKOUT_URL, KEY
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
 
 pytestmark = pytest.mark.postgres
@@ -1157,10 +1157,10 @@ def test_whether_an_app_may_sell_the_plan_and_why_not(shop) -> None:
     b.says_yes_to_ai()
     assert a.plan()["store"] == {"products": PRODUCTS, "account_token": str(a.token()),
                                  "can_buy": True, "why_not": None}
-    # A gift does not stop a purchase (as on the web); a Paddle plan or a store plan does.
+    # A gift does not stop a purchase (as on the web); a Polar plan or a store plan does.
     pay(shop.database, a.owner, "gift")
     assert (a.plan()["paid_by"], a.plan()["store"]["can_buy"]) == ("gift", True)
-    pay(shop.database, b.owner, "paddle")
+    pay(shop.database, b.owner, "polar")
     assert (b.plan()["store"]["can_buy"], b.plan()["store"]["why_not"]) == (False, "paying")
     buy(shop, a)
     assert (a.plan("android")["store"]["can_buy"], a.plan("android")["store"]["why_not"]) == (
@@ -1184,21 +1184,21 @@ def test_the_browser_can_never_record_a_purchase(shop) -> None:
 
 
 def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -> None:
-    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
-                     paddle_client_token="test_" + "standin" * 4)
+    shop = open_shop(**POLAR, **OPERATOR, polar_api_key=KEY, polar_checkout_url=CHECKOUT_URL,
+                     polar_checkout_enabled=True)
     a, b = shop.a, shop.b
     before = a.plan("web")
-    assert before["manage"] is True and before["checkout"]["prices"]["monthly"]
+    assert before["manage"] is True and before["checkout"] == {"provider": "polar"}
     buy(shop, a)
     seen = a.plan("web")
     assert (seen["state"], seen["paid_by"], seen["checkout"], seen["store"]) == (
         "paying", "apple", None, None)
-    assert seen["manage"] is True and seen["subscribed"] is False       # nothing of Paddle's
+    assert seen["manage"] is True and seen["subscribed"] is False       # nothing of Polar's
     refused = a.web("POST", "/api/billing/checkout", {"plan": "yearly"})
     assert refused.status_code == 409
     assert refused.json()["detail"]["code"] == "already_subscribed"
     with psycopg.connect(shop.database) as conn:
-        assert conn.execute("SELECT count(*) FROM paddle_checkouts").fetchone()[0] == 0
+        assert conn.execute("SELECT count(*) FROM polar_checkouts").fetchone()[0] == 0
     # Another reader's sheet still opens a checkout; and once the store plan has ended, so
     # does this reader's.
     assert b.plan("web")["checkout"] is not None
@@ -1213,20 +1213,20 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     the web and then charged for both when the store's payment goes through. The sheet gets
     no checkout and the checkout route refuses. Once the subscription no longer renews (the
     reader cancelled it in the store) the web sells again, as after any ended plan."""
-    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
-                     paddle_client_token="test_" + "standin" * 4)
+    shop = open_shop(**POLAR, **OPERATOR, polar_api_key=KEY, polar_checkout_url=CHECKOUT_URL,
+                     polar_checkout_enabled=True)
     asked = []
 
     def standin(request: httpx.Request) -> httpx.Response:
         asked.append(request.url.path)
         return httpx.Response(500)
 
-    shop.app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
+    shop.app.state.polar_api = PolarApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
     a, b = shop.a, shop.b
 
     def checkouts() -> int:
         with psycopg.connect(shop.database) as conn:
-            return conn.execute("SELECT count(*) FROM paddle_checkouts").fetchone()[0]
+            return conn.execute("SELECT count(*) FROM polar_checkouts").fetchone()[0]
 
     purchase = buy(shop, a)
     shop.apple.change(purchase.reference, status="retrying", period_ends_at=soon(days=-2))
@@ -1272,12 +1272,12 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     assert run_check(shop) == (1, 1, 0)
     seen = a.plan("web")
     assert (seen["state"], seen["paid_by"]) == ("ended", None)
-    assert seen["checkout"]["prices"]["monthly"]
+    assert seen["checkout"] == {"provider": "polar"}
     assert [(item["renews"], item["retrying"]) for item in seen["sources"]] == [(False, True)]
     assert store_purchases.store_holds(shop.billing, a.owner) is False
     opened = a.web("POST", "/api/billing/checkout", {"plan": "monthly"})
-    assert opened.status_code != 409                 # Paddle's stand-in is down, nothing more
-    assert checkouts() == 1 and len(asked) >= 1
+    assert opened.status_code != 409                 # Polar's stand-in is down, nothing more
+    assert checkouts() == 0 and len(asked) == 1
     # And once the store gives up, the source is gone and the web sells as after any plan.
     shop.apple.change(purchase.reference, status="ended", auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
@@ -1321,8 +1321,8 @@ def test_what_holds_the_web_back_by_the_listed_source() -> None:
     assert holds(listed(retrying=False, next_date="2099-01-01T00:00:00+00:00")) is True
     assert holds(listed(renews=False, next_date="2099-01-01T00:00:00+00:00")) is True
     assert holds(listed(provider="google", manage_at="google_play")) is True
-    # Paddle's own plan and a gift are not a store's: other rules speak for them.
-    assert holds(listed(provider="paddle", manage_at="web")) is False
+    # Polar's own plan and a gift are not a store's: other rules speak for them.
+    assert holds(listed(provider="polar", manage_at="web")) is False
     assert holds(listed(provider="gift", plan="gift", manage_at=None, retrying=False)) is False
 
 
@@ -1340,15 +1340,15 @@ def test_the_plan_as_each_kind_of_reader_sees_it_on_each_client(shop) -> None:
                                           "account_token": str(a.token()), "can_buy": True,
                                           "why_not": None}}
     assert a.plan("web") == {**free, "store": None}
-    # A Paddle payer on a phone: paying, nothing to manage or buy there.
-    pay(shop.database, b.owner, "paddle")
-    paddle = b.plan()
-    assert (paddle["state"], paddle["paid_by"], paddle["subscribed"], paddle["manage"],
-            paddle["checkout"]) == ("paying", "paddle", True, False, None)
-    (source,) = paddle["sources"]
+    # A Polar payer on a phone: paying, nothing to manage or buy there.
+    pay(shop.database, b.owner, "polar")
+    polar = b.plan()
+    assert (polar["state"], polar["paid_by"], polar["subscribed"], polar["manage"],
+            polar["checkout"]) == ("paying", "paddle", True, False, None)
+    (source,) = polar["sources"]
     assert (source["provider"], source["manage_at"], source["renews"], source["retrying"]) == (
         "paddle", "web", True, False)
-    assert paddle["store"]["why_not"] == "paying"
+    assert polar["store"]["why_not"] == "paying"
     # An Apple payer on a phone, and the same reader on the web.
     purchase = buy(shop, a, product="yearly")
     apple = {"provider": "apple", "plan": "yearly", "renews": True,
@@ -1360,7 +1360,7 @@ def test_the_plan_as_each_kind_of_reader_sees_it_on_each_client(shop) -> None:
                                             "account_token": str(a.token()), "can_buy": False,
                                             "why_not": "paying"}}
     assert a.plan("web") == {**paying, "store": None}
-    # A gift wins the label, and the store plan stays listed under it; a Paddle plan wins too.
+    # A gift wins the label, and the store plan stays listed under it; a Polar plan wins too.
     pay(shop.database, a.owner, "gift")
     gifted = a.plan()
     assert (gifted["paid_by"], gifted["plan"], gifted["next_date"]) == ("gift", "gift", None)
@@ -1374,7 +1374,7 @@ def test_the_plan_as_each_kind_of_reader_sees_it_on_each_client(shop) -> None:
     both = b.plan()
     assert both["paid_by"] == "paddle"
     assert [item["provider"] for item in both["sources"]] == ["paddle", "google"]
-    assert standing(shop.database, b.owner) == ("paying", None, "paddle")
+    assert standing(shop.database, b.owner) == ("paying", None, "polar")
 
 
 def test_with_one_store_on_the_other_apps_sheet_has_no_store_and_its_purchases_wait(
@@ -1395,7 +1395,7 @@ def test_with_no_store_switched_on_nothing_of_this_exists(open_shop) -> None:
     shop = open_shop(stores=())
     a = shop.a
     assert a.send("apple", "monthly", TXN).status_code == 404
-    assert a.app("GET", "/api/billing/ending").status_code == 404        # as before: no Paddle
+    assert a.app("GET", "/api/billing/ending").status_code == 404        # as before: no Polar
     for where in ("ios", "android", "web"):
         seen = a.plan(where)
         assert (seen["state"], seen["paid_by"], seen["sources"], seen["store"]) == (
@@ -1509,7 +1509,7 @@ def test_a_grace_period_keeps_the_plan_and_a_payment_retried_after_it_does_not(s
     assert seen["sources"] == [{"provider": "apple", "plan": "monthly", "renews": True,
                                 "next_date": iso(grace.period_ends_at), "retrying": True,
                                 "manage_at": "app_store"}]
-    assert seen["payment_retrying"] is False                    # that one is Paddle's alone
+    assert seen["payment_retrying"] is False                    # that one is Polar's alone
     assert (seen["store"]["can_buy"], seen["store"]["why_not"]) == (False, "paying")
     # The grace is over and the store still retries: the period ended two days ago.
     shop.apple.change(purchase.reference, status="retrying", period_ends_at=soon(days=-2))

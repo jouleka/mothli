@@ -19,11 +19,11 @@ A reader who asked to delete their account is kept, signed out and refused every
    it), its name and email emptied, and ``erase_after`` cleared, meaning "erased".
 
 A crash after step 1 leaves the account "erasing"; the next run finishes it. Nothing is logged,
-but for one thing: an account whose Paddle plan still renews (live, with no scheduled end) is
-held before step 1, untouched, with a warning naming no one, until Paddle confirms the cancel the
+but for one thing: an account whose Polar plan still renews (live, with no scheduled end) is
+held before step 1, untouched, with a warning naming no one, until Polar confirms the cancel the
 reader was owed when they asked to delete (ADR 0045 step 7; the regular check asks for it). Its
-rows go with the rest once it is erased: ``reader_plans``, ``paddle_events`` and
-``paddle_checkouts`` too. Paddle keeps its own records as the seller; Mothli asks it to delete
+rows go with the rest once it is erased: ``reader_plans``, ``polar_events`` and
+``polar_checkouts`` too. Polar keeps its own records as the seller; Mothli asks it to delete
 nothing.
 
 A plan bought in an app (ADR 0058) never holds an account: Mothli cannot end an App Store or
@@ -204,13 +204,13 @@ class PostgresAccountPurge:
         return int(row[0])
 
     def plan_renews(self, owner_id: uuid.UUID) -> bool:
-        """Whether this account's Paddle plan, as Mothli last knew it, would still renew: live
+        """Whether this account's Polar plan, as Mothli last knew it, would still renew: live
         (``active``, ``trialing`` or ``past_due``) with no scheduled end. Erasing it would leave
-        Paddle charging a reader Mothli no longer knows (ADR 0045 step 7)."""
+        Polar charging a reader Mothli no longer knows (ADR 0045 step 7)."""
         with self._connect() as conn:
             return conn.execute(
                 "SELECT 1 FROM public.reader_plans WHERE owner_id = %s"
-                " AND paddle_status IN ('active', 'trialing', 'past_due') AND ends_at IS NULL",
+                " AND polar_status IN ('active', 'trialing', 'past_due') AND ends_at IS NULL",
                 (owner_id,)).fetchone() is not None
 
     def begin(self, owner_id: uuid.UUID) -> bool:
@@ -223,7 +223,7 @@ class PostgresAccountPurge:
                 WHERE id = %s AND status = 'deleting' AND erase_after <= now()
                   AND NOT EXISTS (
                     SELECT 1 FROM public.reader_plans AS plan WHERE plan.owner_id = users.id
-                      AND plan.paddle_status IN ('active', 'trialing', 'past_due')
+                      AND plan.polar_status IN ('active', 'trialing', 'past_due')
                       AND plan.ends_at IS NULL)
                 """,
                 (owner_id,),
@@ -378,8 +378,8 @@ def purge_account(repository: PostgresAccountPurge, storage, owner_id: uuid.UUID
 def purge_due_accounts(repository: PostgresAccountPurge, storage) -> PurgeResult:
     """Every account that is due, one at a time; one that cannot be finished now (storage away,
     a lost connection) waits for the next run and never holds up the others. An account whose
-    Paddle plan still renews is held, untouched, with a warning, until Paddle confirms its
-    cancel: its row is what lets the cancel be asked for, and the only record that Paddle is
+    Polar plan still renews is held, untouched, with a warning, until Polar confirms its
+    cancel: its row is what lets the cancel be asked for, and the only record that Polar is
     charging someone, so it is never erased while the plan renews."""
     erased = unfinished = held = 0
     for owner_id in repository.due():
@@ -387,8 +387,8 @@ def purge_due_accounts(repository: PostgresAccountPurge, storage) -> PurgeResult
             if repository.plan_renews(owner_id):
                 held += 1
                 # For the operator: no id, nothing of the reader.
-                _LOG.warning("purge held an account whose Paddle plan still renews: it is not "
-                             "erased until Paddle confirms the cancel (the regular check asks "
+                _LOG.warning("purge held an account whose Polar plan still renews: it is not "
+                             "erased until Polar confirms the cancel (the regular check asks "
                              "for it hourly); see the runbook, 'Deleting an account while "
                              "paying'")
                 continue

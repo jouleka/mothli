@@ -126,19 +126,19 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
         in worker_text.splitlines()
     assert [role.key for role in roles.RUNTIME_ROLES if role.columns] == ["worker", "operator"]
     assert not any("set_gift" in function for function in TENANT_FUNCTION_PRIVILEGES)
-    # ADR 0045 step 3: Paddle's messages write a plan through the billing role alone: section 1's
+    # ADR 0045 step 3: Polar's messages write a plan through the billing role alone: section 1's
     # rights on its two tables and the one look-up, row-level security not bypassed. No other
-    # role may write a plan's Paddle part or record a message. Step 4: the checkouts the
+    # role may write a plan's Polar part or record a message. Step 4: the checkouts the
     # subscribe route makes (no DELETE), and the list of stored subscriptions the regular check
     # fetches. No other role touches either.
     assert by_key["billing"].tables == {"reader_plans": {"SELECT", "INSERT", "UPDATE"},
-                                        "paddle_events": {"SELECT", "INSERT"},
-                                        "paddle_checkouts": {"SELECT", "INSERT", "UPDATE"},
+                                        "polar_events": {"SELECT", "INSERT"},
+                                        "polar_checkouts": {"SELECT", "INSERT", "UPDATE"},
                                         "plan_subscriptions": {"SELECT", "INSERT", "UPDATE",
                                                                "DELETE"}}
     assert by_key["billing"].functions == {
-        "paddle_reader(text,uuid)": {"EXECUTE"},
-        "paddle_plans_to_check(integer)": {"EXECUTE"},
+        "polar_reader(text,uuid)": {"EXECUTE"},
+        "polar_plans_to_check(integer)": {"EXECUTE"},
         "store_purchase_holders(text,text,uuid)": {"EXECUTE"},
         "store_subscriptions_to_check(integer,integer)": {"EXECUTE"}}
     # ADR 0058: the tenant role reads the reader's own store subscriptions (row-level security)
@@ -149,9 +149,9 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     for role in roles.RUNTIME_ROLES:
         if role.key != "billing":
             assert not ({"INSERT", "UPDATE"} & role.tables.get("reader_plans", frozenset()))
-            assert "paddle_events" not in role.tables
-            assert "paddle_checkouts" not in role.tables
-            assert not any("paddle_" in function for function in role.functions)
+            assert "polar_events" not in role.tables
+            assert "polar_checkouts" not in role.tables
+            assert not any("polar_" in function for function in role.functions)
             assert not ({"INSERT", "UPDATE", "DELETE"}
                         & role.tables.get("plan_subscriptions", frozenset())) \
                 or role.key == "purge"
@@ -405,12 +405,12 @@ def test_the_template_with_the_ai_keys_left_empty_starts_without_a_chat(monkeypa
         assert client.app.state.platform_client is None
 
 
-def test_the_billing_role_reaches_the_web_process_and_paddle_stays_off_in_the_template(
+def test_the_billing_role_reaches_the_web_process_and_polar_stays_off_in_the_template(
         monkeypatch, tmp_path) -> None:
     """The break it catches (ADR 0045 step 3): the billing role's password missing from the
     deployment (the migration step would stop), its address not given to the web process, given
-    to the worker or a tool, or the template switching Paddle's messages on with placeholders.
-    Paddle's lines are there, commented out, holding placeholders only."""
+    to the worker or a tool, or the template switching Polar's messages on with placeholders.
+    Polar's lines are there, commented out, holding placeholders only."""
     compose = (DEPLOY / "compose.yaml").read_text(encoding="utf-8")
     services = dict(re.findall(r"\n  ([a-z]+):\n(.*?)(?=\n  [a-z]+:\n|\nnetworks:)", compose,
                                flags=re.S))
@@ -422,18 +422,17 @@ def test_the_billing_role_reaches_the_web_process_and_paddle_stays_off_in_the_te
     assert "MOTHLI_DB_BILLING_PASSWORD=GENERATE_WITH_openssl_rand_hex_32" in (
         DEPLOY / ".env.example").read_text(encoding="utf-8")
     template = (DEPLOY / "app.env.example").read_text(encoding="utf-8")
-    for setting in ("PADDLE_ENVIRONMENT", "PADDLE_WEBHOOK_SECRET", "PADDLE_PRICE_MONTHLY",
-                    "PADDLE_PRICE_YEARLY", "PADDLE_WEBHOOK_TOLERANCE_SECONDS", "PADDLE_API_KEY",
-                    "PADDLE_CLIENT_TOKEN", "PADDLE_CHECKOUT_URL"):
+    for setting in ("POLAR_ENVIRONMENT", "POLAR_WEBHOOK_SECRET", "POLAR_PRICE_MONTHLY",
+                    "POLAR_PRICE_YEARLY", "POLAR_API_KEY",
+                    "POLAR_CHECKOUT_URL"):
         assert f"\n# {setting}=" in template, setting
         assert f"\n{setting}=" not in template, setting
-    assert "\n# PADDLE_API_KEY=OWNER_MUST_FILL_IN\n" in template
-    assert "\n# PADDLE_CLIENT_TOKEN=OWNER_MUST_FILL_IN\n" in template
-    assert "\n# PADDLE_CHECKOUT_URL=https://OWNER_MUST_FILL_IN/\n" in template
-    assert template_settings(monkeypatch, tmp_path).paddle_checkout_url == ""
-    assert template_settings(monkeypatch, tmp_path).paddle_client_token == ""
-    assert template_settings(monkeypatch, tmp_path).paddle_webhook_secret is None
-    assert template_settings(monkeypatch, tmp_path).paddle_api_key is None
+    assert "\n# POLAR_API_KEY=OWNER_MUST_FILL_IN\n" in template
+    assert "\n# POLAR_CHECKOUT_URL=https://OWNER_MUST_FILL_IN/\n" in template
+    assert template_settings(monkeypatch, tmp_path).polar_checkout_url == ""
+    assert not template_settings(monkeypatch, tmp_path).polar_checkout_enabled
+    assert template_settings(monkeypatch, tmp_path).polar_webhook_secret is None
+    assert template_settings(monkeypatch, tmp_path).polar_api_key is None
 
 
 def compose_services() -> dict[str, str]:
@@ -470,19 +469,19 @@ def compose_environment(block: str) -> dict[str, str]:
     return environment
 
 
-# deploy/app.env as the owner has it with Paddle on: the template, the sign-in and storage lines
-# filled in, the operator's three lines, and Paddle's sandbox values (made-up stand-ins).
-PADDLE_ON = {
+# deploy/app.env as the owner has it with Polar on: the template, the sign-in and storage lines
+# filled in, the operator's three lines, and Polar's sandbox values (made-up stand-ins).
+POLAR_ON = {
     "OIDC_ISSUER": "https://idp.example/", "OIDC_CLIENT_ID": "mothli",
     "OIDC_CLIENT_SECRET": "stand-in-secret",
     "OPERATOR_LEGAL_NAME": "Stand-in Operator", "OPERATOR_COUNTRY": "Testland",
     "OPERATOR_CONTACT_EMAIL": "contact@reader.example",
-    "PADDLE_ENVIRONMENT": "sandbox",
-    "PADDLE_WEBHOOK_SECRET": "pdl_ntfset_" + "teststandin" * 3,
-    "PADDLE_PRICE_MONTHLY": "pri_" + "a" * 26, "PADDLE_PRICE_YEARLY": "pri_" + "b" * 26,
-    "PADDLE_API_KEY": "_".join(("pdl", "sdbx", "apikey", "teststandin" * 4)),
-    "PADDLE_CLIENT_TOKEN": "test_" + "teststandin" * 2,
-    "PADDLE_CHECKOUT_URL": "https://reader.example/",
+    "POLAR_ENVIRONMENT": "sandbox",
+    "POLAR_WEBHOOK_SECRET": "whsec_" + "teststandin" * 3,
+    "POLAR_PRICE_MONTHLY": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa", "POLAR_PRICE_YEARLY": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "POLAR_API_KEY": "_".join(("polar", "oat", "teststandin" * 4)),
+    "POLAR_CHECKOUT_ENABLED": "true",
+    "POLAR_CHECKOUT_URL": "https://reader.example/",
 }
 
 
@@ -498,20 +497,20 @@ def service_settings(monkeypatch, app_env: dict[str, str], environment: dict[str
     return Settings(_env_file=None)
 
 
-def paddle_app_env(**filled) -> dict[str, str]:
+def polar_app_env(**filled) -> dict[str, str]:
     import base64
 
-    return {**template_values(), **PADDLE_ON,
+    return {**template_values(), **POLAR_ON,
             "HOSTED_STORAGE_FILESYSTEM_KEY": base64.b64encode(b"k" * 32).decode("ascii"),
             **filled}
 
 
-def test_every_process_that_reads_app_env_starts_with_paddle_on(monkeypatch) -> None:
-    """The break it catches (the 4:00 purge on 25 November 2026): Paddle switched on in app.env,
+def test_every_process_that_reads_app_env_starts_with_polar_on(monkeypatch) -> None:
+    """The break it catches (the 4:00 purge on 25 November 2026): Polar switched on in app.env,
     and every container that reads app.env but is not the web process stopping at startup on
-    "Paddle's messages require HOSTED_BILLING_DSN", an address only the web process may hold.
+    "Polar's messages require HOSTED_BILLING_DSN", an address only the web process may hold.
     Each such container is built here from compose.yaml's own lines, with both AI keys empty and
-    filled in. The worker and the purge get none of Paddle's secrets, nor the billing role, and
+    filled in. The worker and the purge get none of Polar's secrets, nor the billing role, and
     read every other number (caps, warm-up) exactly as the web process does."""
     from app.hosted.companion.jobs import companion_kinds
 
@@ -519,26 +518,26 @@ def test_every_process_that_reads_app_env_starts_with_paddle_on(monkeypatch) -> 
     readers = sorted(name for name, block in services.items() if "env_file:" in block)
     # A new container that reads app.env must be added here, and so to this check.
     assert readers == ["purge", "web", "worker"]
-    secrets = ("PADDLE_WEBHOOK_SECRET", "PADDLE_API_KEY", "PADDLE_CLIENT_TOKEN",
-               "PADDLE_CHECKOUT_URL")
+    secrets = ("POLAR_WEBHOOK_SECRET", "POLAR_API_KEY",
+               "POLAR_CHECKOUT_URL")
     for keys in ({}, {"OPENAI_API_KEY": "sk-stand-in", "TYPESAFE_API_KEY": "ts-stand-in"}):
-        app_env = paddle_app_env(**keys)
+        app_env = polar_app_env(**keys)
         web_env = compose_environment(services["web"])
         web = service_settings(monkeypatch, app_env, web_env)
-        assert web.paddle_webhook_secret is not None and web.paddle_api_key is not None
-        assert web.hosted_billing_dsn is not None and web.paddle_client_token
-        assert web.paddle_checkout_url == "https://reader.example/"
+        assert web.polar_webhook_secret is not None and web.polar_api_key is not None
+        assert web.hosted_billing_dsn is not None and web.polar_checkout_enabled
+        assert web.polar_checkout_url == "https://reader.example/"
         for name in ("worker", "purge"):
             environment = compose_environment(services[name])
             assert "HOSTED_BILLING_DSN" not in environment, name
             assert {secret: environment.get(secret) for secret in secrets} == dict.fromkeys(
                 secrets, ""), name
             settings = service_settings(monkeypatch, app_env, environment)
-            assert settings.paddle_webhook_secret is None and settings.paddle_api_key is None
-            assert settings.paddle_client_token == "" and settings.paddle_checkout_url == ""
+            assert settings.polar_webhook_secret is None and settings.polar_api_key is None
+            assert not settings.polar_checkout_enabled and settings.polar_checkout_url == ""
             assert settings.hosted_billing_dsn is None
             # The same prices, plans, caps and switches as the web process.
-            assert settings.paddle_prices() == web.paddle_prices()
+            assert settings.polar_prices() == web.polar_prices()
             for field in type(settings).model_fields:
                 upper = field.upper()
                 if upper in web_env or upper in environment:
@@ -549,23 +548,23 @@ def test_every_process_that_reads_app_env_starts_with_paddle_on(monkeypatch) -> 
                                                      "story_memory"}
 
 
-def test_paddle_half_set_up_still_stops_the_web_process_and_would_stop_the_jobs(
+def test_polar_half_set_up_still_stops_the_web_process_and_would_stop_the_jobs(
         monkeypatch) -> None:
-    """The web process keeps refusing a half-done Paddle, exactly as before; and without the
+    """The web process keeps refusing a half-done Polar, exactly as before; and without the
     lines compose.yaml empties, the worker and the purge would stop as the purge did on the
     server, so the check above is what keeps them starting."""
     services = compose_services()
     web_env = compose_environment(services["web"])
-    with pytest.raises(ValidationError, match="PADDLE_API_KEY requires PADDLE_WEBHOOK_SECRET"):
-        service_settings(monkeypatch, paddle_app_env(PADDLE_WEBHOOK_SECRET=""), web_env)
-    with pytest.raises(ValidationError, match="Paddle's messages require PADDLE_PRICE_MONTHLY"):
-        service_settings(monkeypatch, paddle_app_env(PADDLE_PRICE_MONTHLY="",
-                                                     PADDLE_PRICE_YEARLY=""), web_env)
+    with pytest.raises(ValidationError, match="POLAR_API_KEY requires POLAR_WEBHOOK_SECRET"):
+        service_settings(monkeypatch, polar_app_env(POLAR_WEBHOOK_SECRET=""), web_env)
+    with pytest.raises(ValidationError, match="Polar's messages require POLAR_PRICE_MONTHLY"):
+        service_settings(monkeypatch, polar_app_env(POLAR_PRICE_MONTHLY="",
+                                                     POLAR_PRICE_YEARLY=""), web_env)
     for name in ("worker", "purge"):
         kept = {key: value for key, value in compose_environment(services[name]).items()
-                if not key.startswith("PADDLE_")}
-        with pytest.raises(ValidationError, match="Paddle's messages require HOSTED_BILLING_DSN"):
-            service_settings(monkeypatch, paddle_app_env(), kept)
+                if not key.startswith("POLAR_")}
+        with pytest.raises(ValidationError, match="Polar's messages require HOSTED_BILLING_DSN"):
+            service_settings(monkeypatch, polar_app_env(), kept)
 
 
 def test_the_real_settings_files_are_never_committed() -> None:

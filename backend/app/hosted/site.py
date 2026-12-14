@@ -1,29 +1,4 @@
-"""What the public pages need, signed out (ADR 0045 step 8): ``GET /api/site``.
-
-The front page, the terms, the privacy notice, the refunds page and the contact page are read by
-visitors and by Paddle's reviewers without signing in. They need three things from the server:
-
-- ``operator``: who runs Mothli, from the settings (``OPERATOR_LEGAL_NAME``, ``OPERATOR_COUNTRY``,
-  ``OPERATOR_CONTACT_EMAIL``), or null while any of the three is missing, and the pages then say
-  Mothli is not open for sign-ups here instead of publishing terms with holes;
-- ``plan``: the two prices exactly as Paddle's catalog has them, read on the server by their ids
-  (``GET /prices/{id}``), or null. Null where this server has no Paddle API key or no price for a
-  plan, where Paddle cannot be reached or refuses (a key without ``price.read``, for example), and
-  where the two answers do not hold together (not active, not billed every month and every year,
-  not the same currency, not a whole positive amount). The page then shows the plan without
-  figures: never a number that could contradict the checkout;
-- ``writer``: the AI company this server's chat uses, by name only (``writer`` below), for the
-  privacy page, or null where the chat is not open here.
-
-The prices read are the ones sold now, the first id of ``PADDLE_PRICE_MONTHLY`` and of
-``PADDLE_PRICE_YEARLY``, as the checkout uses (``subscribe.checkout_setup``). The Paddle account is
-shared with another product of the owner's, so no other id is ever asked for. A good answer is
-kept for ten minutes, a failed one for one, so a visitor never makes the server call Paddle more
-than twice in that time, and while one read is under way other visitors are answered from what
-is kept (or without figures) rather than waiting for it. Paddle's script is never loaded for any
-of this: it stays on the plan sheet and the payment-link page.
-"""
-
+"""Public site details and cached live prices for the two Polar products."""
 from __future__ import annotations
 
 import re
@@ -38,8 +13,8 @@ from starlette.concurrency import run_in_threadpool
 
 from app.config import _items
 from app.hosted.auth.api import _NO_STORE
-from app.hosted.paddle_api import PaddleApi, PaddleRefused, PaddleUnavailable
-from app.hosted.subscribe import paddle_api
+from app.hosted.polar_api import PolarApi, PolarRefused, PolarUnavailable
+from app.hosted.subscribe import polar_api
 from app.llm.client import _OPENAI_DEFAULT_BASE as OPENAI_DEFAULT_BASE
 from app.llm.client import detect_provider
 
@@ -83,9 +58,9 @@ def writer(settings) -> str | None:
 
 def sold_prices(settings) -> tuple[str, str] | None:
     """The monthly and yearly price ids sold now, or None where no figure can be read."""
-    monthly = _items(settings.paddle_price_monthly)
-    yearly = _items(settings.paddle_price_yearly)
-    if settings.paddle_api_key is None or not monthly or not yearly:
+    monthly = _items(settings.polar_price_monthly)
+    yearly = _items(settings.polar_price_yearly)
+    if settings.polar_api_key is None or not monthly or not yearly:
         return None
     return monthly[0], yearly[0]
 
@@ -93,25 +68,27 @@ def sold_prices(settings) -> tuple[str, str] | None:
 def _price(entity: dict, price_id: str, interval: str) -> tuple[str, str] | None:
     """A price's amount (in the currency's smallest unit) and currency, if it is the price asked
     for, active, and billed once every ``interval``."""
-    cycle = entity.get("billing_cycle")
-    unit = entity.get("unit_price")
-    if (entity.get("id") != price_id or entity.get("status") != "active"
-            or not isinstance(cycle, dict) or cycle.get("interval") != interval
-            or cycle.get("frequency") != 1 or not isinstance(unit, dict)):
+    if (entity.get("id") != price_id or entity.get("is_archived") is not False
+            or entity.get("recurring_interval") != interval
+            or entity.get("recurring_interval_count") != 1):
         return None
-    amount, currency = unit.get("amount"), unit.get("currency_code")
-    if not (isinstance(amount, str) and _AMOUNT.fullmatch(amount)
-            and isinstance(currency, str) and _CURRENCY.fullmatch(currency)):
+    prices = [p for p in entity.get("prices") or [] if isinstance(p, dict)
+              and not p.get("is_archived") and p.get("amount_type") == "fixed"]
+    if len(prices) != 1:
+        return None
+    amount = str(prices[0].get("price_amount"))
+    currency = str(prices[0].get("price_currency")).upper()
+    if not _AMOUNT.fullmatch(amount) or not _CURRENCY.fullmatch(currency):
         return None
     return amount, currency
 
 
-def read_plan(api: PaddleApi, monthly_id: str, yearly_id: str) -> dict | None:
-    """The two prices from Paddle, or None if either cannot be read or they do not agree."""
+def read_plan(api: PolarApi, monthly_id: str, yearly_id: str) -> dict | None:
+    """The two prices from Polar, or None if either cannot be read or they do not agree."""
     try:
         monthly = _price(api.price(monthly_id), monthly_id, "month")
         yearly = _price(api.price(yearly_id), yearly_id, "year")
-    except (PaddleUnavailable, PaddleRefused, ValueError):
+    except (PolarUnavailable, PolarRefused, ValueError):
         return None
     if monthly is None or yearly is None or monthly[1] != yearly[1]:
         return None
@@ -119,7 +96,7 @@ def read_plan(api: PaddleApi, monthly_id: str, yearly_id: str) -> dict | None:
 
 
 class PlanFigures:
-    """The prices read from Paddle, kept for a while (see the module's note)."""
+    """The prices read from Polar, kept for a while (see the module's note)."""
 
     def __init__(self, clock: Callable[[], float] = time.monotonic) -> None:
         self._clock = clock
@@ -127,7 +104,7 @@ class PlanFigures:
         self._value: dict | None = None
         self._until = float("-inf")
 
-    def get(self, ids: tuple[str, str], api: Callable[[], PaddleApi]) -> dict | None:
+    def get(self, ids: tuple[str, str], api: Callable[[], PolarApi]) -> dict | None:
         if self._clock() < self._until:
             return self._value
         if not self._lock.acquire(blocking=False):
@@ -154,7 +131,7 @@ async def site_answer(request: Request) -> dict:
         figures = getattr(request.app.state, "plan_figures", None)
         if figures is None:
             figures = request.app.state.plan_figures = PlanFigures()
-        plan = await run_in_threadpool(figures.get, ids, lambda: paddle_api(request))
+        plan = await run_in_threadpool(figures.get, ids, lambda: polar_api(request))
     return {"operator": operator(settings), "plan": plan, "writer": writer(settings),
             # ADR 0050: the ways of signing in open here, in the order the screens show them.
             "sign_in_methods": list(settings.sign_in_method_values()),

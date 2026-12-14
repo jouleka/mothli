@@ -32,7 +32,7 @@ def test_the_committed_document_is_the_api_as_built(built) -> None:
 
 def test_the_export_is_the_same_every_time_whatever_the_environment(built, monkeypatch) -> None:
     for name, value in (("EXPOSE_API_DOCS", "true"), ("OIDC_NATIVE_CLIENT_ID", ""),
-                        ("PADDLE_API_KEY", ""), ("PADDLE_WEBHOOK_SECRET", ""),
+                        ("POLAR_API_KEY", ""), ("POLAR_WEBHOOK_SECRET", ""),
                         ("APPLE_BUNDLE_ID", ""), ("GOOGLE_PLAY_PACKAGE", ""),
                         ("DEPLOYMENT_MODE", "local"), ("AI_CONSENT_VERSION", "7")):
         monkeypatch.setenv(name, value)
@@ -41,7 +41,7 @@ def test_the_export_is_the_same_every_time_whatever_the_environment(built, monke
 
 def test_the_document_holds_every_route_a_first_app_build_needs(built) -> None:
     """Every switchable router is mounted for the export: the apps' sign-in and configuration,
-    consent, the reader's routes and Paddle's (which the apps never call, but the document is the
+    consent, the reader's routes and Polar's (which the apps never call, but the document is the
     whole hosted API)."""
     paths = built["paths"]
     for path, method in (

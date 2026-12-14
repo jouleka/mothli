@@ -1,4 +1,4 @@
-/** Hosted mode: a payment Paddle completed that reaches Mothli only after the plan sheet stopped
+/** Hosted mode: a payment Polar completed that reaches Mothli only after the plan sheet stopped
  * waiting for it (ADR 0045, the plan walk of 23 November 2026). The sheet waits a minute; then
  * this keeps asking the server quietly, for a bounded time, wherever the reader is by then:
  *
@@ -15,6 +15,10 @@ import { noteMothliJoined } from "./mothliStanding";
 export const LATE_ASK_EVERY_MS = 15_000;
 export const LATE_REPEAT_FOR_MS = 15 * 60_000;
 export const LATE_WHEN_SHOWN_FOR_MS = 24 * 60 * 60_000;
+
+export function webPlanPays(plan: Plan): boolean {
+  return plan.subscribed;
+}
 
 /** Something on screen that says the news itself (the plan sheet). True when it did. */
 type Claim = (plan: Plan) => boolean;
@@ -76,7 +80,7 @@ async function ask(repeat: boolean): Promise<void> {
   let found: Plan | null = null;
   try {
     const plan = await api.plan();
-    if (plan.subscribed) found = plan;
+    if (webPlanPays(plan)) found = plan;
   } catch {
     // A passing failure: asked again at the next turn.
   }

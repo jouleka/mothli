@@ -19,7 +19,7 @@ A reader whose only way of signing in is stopped, or lost, cannot reach "Delete 
    - the message quotes the code.
    A From line, or an inbound request alone, never counts.
 3. Then exactly what the reader's own route does: ``account.delete_owner_account`` (the owed
-   Paddle cancel, the reader's jobs cancelled, the account marked) or ``restore_account``, each
+   Polar cancel, the reader's jobs cancelled, the account marked) or ``restore_account``, each
    audited with ``reason_code`` ``operator``. The code is spent.
 
 Five failed confirmations spend the code; a new challenge replaces an older one.

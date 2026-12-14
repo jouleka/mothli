@@ -149,9 +149,7 @@ class _HostedReadiness:
         return True
 
 
-# Paddle's addresses (ADR 0045 step 4, the plan sheet): its script, the stylesheet it adds, its
-# checkout window and its price preview, live and sandbox, as read from Paddle.js 2.13.0; nothing
-# wider. deploy/Caddyfile and frontend/vite.config.ts carry the same; tests keep them equal.
+# The backend, edge and dev server enforce the same origins.
 _CONTENT_SECURITY_POLICY = "; ".join((
     "default-src 'self'",
     "base-uri 'none'",
@@ -160,15 +158,15 @@ _CONTENT_SECURITY_POLICY = "; ".join((
     # chapter in one), and 'none' kept every book from opening there. Other sites still can't
     # frame Mothli; X-Frame-Options below says the same.
     "frame-ancestors 'self'",
-    "frame-src 'self' blob: https://buy.paddle.com https://sandbox-buy.paddle.com",
+    "frame-src 'self' blob:",
     "form-action 'self'",
-    "script-src 'self' https://cdn.paddle.com",
+    "script-src 'self'",
     "script-src-attr 'none'",
-    "style-src 'self' 'unsafe-inline' https://cdn.paddle.com https://sandbox-cdn.paddle.com",
+    "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob:",
     "font-src 'self' data: blob:",
     "media-src 'self' data: blob:",
-    "connect-src 'self' https://api.paddle.com https://sandbox-api.paddle.com",
+    "connect-src 'self'",
     "worker-src 'self' blob:",
 ))
 
@@ -724,23 +722,23 @@ def create_app(
         app.state.cover_extractions = asyncio.Semaphore(2)
         app.include_router(hosted_classics.router)
         app.include_router(hosted_history.router)
-        # Paddle's messages (ADR 0045 step 3): the route exists only with its secret set.
-        if settings.paddle_webhook_secret is not None:
+        # Polar's messages (ADR 0045 step 3): the route exists only with its secret set.
+        if settings.polar_webhook_secret is not None:
             app.include_router(hosted_billing.router)
-        # A reader's plan through Paddle (ADR 0045 step 4): the plan is always readable; the
-        # routes that call Paddle exist only with its API key set.
+        # A reader's plan through Polar (ADR 0045 step 4): the plan is always readable; the
+        # routes that call Polar exist only with its API key set.
         app.include_router(hosted_subscribe.plan_router)
         # The public pages' one read (ADR 0045 step 8): who runs Mothli and the plan's prices,
         # signed out; always there in hosted mode.
         app.include_router(hosted_site.router)
         # The same, written into the public pages' HTML for a visitor without a session.
         app.include_router(hosted_public_pages.router)
-        if settings.paddle_api_key is not None:
+        if settings.polar_api_key is not None:
             app.include_router(hosted_subscribe.router)
         # ADR 0058: the plan bought in the apps. The purchase route exists only where a store is
-        # on (each store's settings all set); the waiting screen's plan ending wherever Paddle's
+        # on (each store's settings all set); the waiting screen's plan ending wherever Polar's
         # API or a store is.
-        if settings.paddle_api_key is not None or settings.stores_on():
+        if settings.polar_api_key is not None or settings.stores_on():
             app.include_router(hosted_subscribe.ending_router)
         if settings.stores_on():
             app.include_router(hosted_store_purchases.router)

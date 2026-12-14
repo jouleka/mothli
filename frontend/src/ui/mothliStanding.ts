@@ -9,10 +9,9 @@ export { MOTHLI_PLAN, standingOf, type MothliStanding } from "../companion/stand
 
 const store = createStandingStore();
 
-/** Set from the session (and in tests). `readerEmail` is prefilled in the plan sheet's checkout. */
+/** Set from the signed-in reader’s session. */
 export const setMothliStanding = store.set;
 export const mothliStanding = store.get;
-export const mothliEmail = store.email;
 /** The server refused a Mothli route with `mothli_plan`. */
 export const noteMothliPlan = store.notePlan;
 /** The plan sheet says the reader is on the plan. */

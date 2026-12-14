@@ -1,7 +1,7 @@
 """ADR 0047 (SEC A1): every mounted route has one declared credential policy, and it holds.
 
 The break it catches: a route added or changed so that it takes a credential it should not: a
-native bearer token on Paddle's routes (``web_only``), a browser cookie without its CSRF token on
+native bearer token on Polar's routes (``web_only``), a browser cookie without its CSRF token on
 any write, a write reachable through the read dependency, both credentials at once, or a route
 with no declared policy at all. The walk reads each route's dependency tree; the requests then
 send every credential combination to every route that takes a session. A stand-in session store
@@ -34,14 +34,14 @@ NOWHERE = "postgresql://127.0.0.1:1/nowhere"
 IOS = "platform=ios; version=1.0.0; build=1"
 ANDROID = "platform=android; version=1.0.0; build=1"
 
-PADDLE = {
+POLAR = {
     "operator_legal_name": "Stand-in Operator", "operator_country": "Testland",
-    "operator_contact_email": "contact@reader.example", "paddle_environment": "sandbox",
-    "paddle_webhook_secret": "pdl_ntfset_" + "teststandin" * 3,
-    "paddle_price_monthly": "pri_" + "a" * 26, "paddle_price_yearly": "pri_" + "b" * 26,
-    "paddle_api_key": "_".join(("pdl", "sdbx", "apikey", "teststandin" * 4)),
-    "paddle_client_token": "test_" + "teststandin" * 2,
-    "paddle_checkout_url": "https://reader.example/",
+    "operator_contact_email": "contact@reader.example", "polar_environment": "sandbox",
+    "polar_webhook_secret": "whsec_" + "teststandin" * 3,
+    "polar_price_monthly": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa", "polar_price_yearly": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "polar_api_key": "_".join(("polar", "oat", "teststandin" * 4)),
+    "polar_checkout_enabled": True,
+    "polar_checkout_url": "https://reader.example/",
 }
 NATIVE = {"oidc_native_client_id": "made-up-native-client",
           "native_attempt_key": base64.b64encode(b"k" * 32).decode("ascii")}
@@ -94,7 +94,7 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/client/config"): PUBLIC,
     ("GET", "/api/site"): PUBLIC,
     ("GET", "/api/billing/payment-link"): PUBLIC,
-    ("POST", "/api/billing/paddle"): PUBLIC,          # Paddle's signature, no session
+    ("POST", "/api/billing/polar"): PUBLIC,          # Polar's signature, no session
     **{(method, path): PUBLIC for path in ("/", "/terms", "/privacy", "/refunds", "/contact")
        for method in ("GET", "HEAD")},
     ("GET", "/api/auth/session"): ANY_STATE_READ,
@@ -232,7 +232,7 @@ PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
 # write declared PUBLIC must be one of these (it takes no session at all); a write declared
 # ANY_STATE_WRITE checks write_allowed in its body (logout, keep).
 REVIEWED_PUBLIC_WRITES = frozenset({
-    ("POST", "/api/billing/paddle"),          # Paddle's signature, no session
+    ("POST", "/api/billing/polar"),          # Polar's signature, no session
     ("POST", "/api/auth/native/demo"),        # random pass for the pre-provisioned demo identity only
     ("POST", "/api/auth/native/start"),       # writes nothing
     ("POST", "/api/auth/native/session"),     # a signed attempt and an ID token
@@ -354,7 +354,7 @@ def _settings(**overrides) -> Settings:
         oidc_issuer="https://idp.example/", oidc_client_id="made-up-web-client",
         oidc_client_secret="not-a-real-secret",
         oidc_redirect_uri="https://reader.example/api/auth/callback",
-        trusted_hosts="reader.example", classics_enabled=False, **PADDLE, **NATIVE, **STORES)
+        trusted_hosts="reader.example", classics_enabled=False, **POLAR, **NATIVE, **STORES)
     values.update(overrides)
     return Settings(**values)
 
@@ -492,7 +492,7 @@ def test_the_reviewed_lists_hold_only_routes_that_exist_and_are_declared_so() ->
         assert POLICY[key] == ANY_STATE_WRITE, key
 
 
-def test_the_cookie_only_routes_are_paddles_four_writes_and_the_app_only_one_is_the_stores(
+def test_the_cookie_only_routes_are_polars_four_writes_and_the_app_only_one_is_the_stores(
         hosted) -> None:
     assert {key for key, policy in POLICY.items() if policy == COOKIE_ONLY} == {
         ("POST", "/api/billing/checkout"), ("POST", "/api/billing/cancel"),
@@ -683,9 +683,9 @@ def test_every_cookie_write_still_needs_its_csrf_token(hosted, method, template)
 
 @pytest.mark.parametrize(("method", "template"), [
     key for key in _session_routes() if POLICY[key] == COOKIE_ONLY])
-def test_a_bearer_token_on_paddles_routes_is_told_web_only(hosted, method, template) -> None:
+def test_a_bearer_token_on_polars_routes_is_told_web_only(hosted, method, template) -> None:
     """T15 / SEC A1: a native token, stolen or not, can never check out, cancel, keep or open
-    the Paddle portal; the app is told which code, never "CSRF validation failed"."""
+    the Polar portal; the app is told which code, never "CSRF validation failed"."""
     for token, header in ((hosted.ios, IOS), (hosted.android, ANDROID)):
         refused = _send(hosted, method, template, bearer=token, client_header=header)
         assert refused.status_code == 403

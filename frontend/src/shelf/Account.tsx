@@ -191,7 +191,6 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
   if (seeingPlan)
     return (
       <PlanSheet
-        email={session.user.email}
         plan={plan !== null && typeof plan === "object" ? plan : undefined}
         onJoined={(joined) => {
           setPlan(joined);

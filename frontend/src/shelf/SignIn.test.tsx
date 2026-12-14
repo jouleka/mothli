@@ -326,7 +326,7 @@ describe("waiting to be erased", () => {
     // Catches: a reader whose account is back kept on a screen that still says it is set to be
     // erased and still offers "Keep my account" (M1 of the plan walk, 23 November 2026).
     test("a plan that could not be kept: the account is back, so the shelf, with one calm line", async () => {
-      mocks.keepPlan.mockRejectedValueOnce(new ApiError("busy", 503, "paddle_unavailable"));
+      mocks.keepPlan.mockRejectedValueOnce(new ApiError("busy", 503, "polar_unavailable"));
       render(<SignInGate session={pending}>{theApp()}</SignInGate>);
       fireEvent.click(await screen.findByRole("button", { name: "Keep my plan" }));
       await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
@@ -507,13 +507,6 @@ describe("Mothli's own sign-in buttons", () => {
     ]);
   });
 
-  test("a payment link's welcome sends each way back to the checkout", () => {
-    knowSite(site(["google", "apple"]));
-    render(<SignIn paymentLink="txn_01made_up" />);
-    fireEvent.click(screen.getAllByRole("button", { name: "Sign in to start reading" })[0]);
-    expect(screen.getByRole("link", { name: "Continue with Apple" }).getAttribute("href"))
-      .toBe("/api/auth/login?return_to=%2F%3F_ptxn%3Dtxn_01made_up&method=apple");
-  });
 
   test("only the ways the server names, known ones, in the screens' order", () => {
     expect(ownDoors(site(["email", "google"]))).toEqual(["email", "google"]);

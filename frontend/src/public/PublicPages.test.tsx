@@ -1,6 +1,6 @@
-/** The public pages (ADR 0045 step 8): what a visitor and Paddle's reviewers read without signing
+/** The public pages (ADR 0045 step 8): what a visitor and Polar's reviewers read without signing
  * in. Each page at its own address and from the footer; contact one click from the front page;
- * the prices exactly as the server read them from Paddle's catalog, the yearly one first with its
+ * the prices exactly as the server read them from Polar's catalog, the yearly one first with its
  * saving, and no figure at all when there are none; the pages when the operator's details are
  * missing; never a counter, "unlimited", a refund promise or a countdown; and no script from
  * anywhere else. The server is stood in for by a fake `fetch`. */
@@ -8,7 +8,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-li
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 import { SignIn } from "../shelf/SignIn";
-import { CHAT_NOT_OPEN, CONTENTS, DAILY_RHYTHM, PADDLE_LINKS, SHARED_NOTES } from "./legal";
+import { CHAT_NOT_OPEN, CONTENTS, DAILY_RHYTHM, POLAR_LINKS, SHARED_NOTES } from "./legal";
 import { PAGE_PATHS, publicPageAt, routedPublicPage, type PublicPageName } from "./pages";
 import { NOT_OPEN, PublicPage, SITE_FAILED, TITLES, forgetSite } from "./PublicPage";
 import type { Site } from "./site";
@@ -101,7 +101,7 @@ describe("where each page is", () => {
     }
   });
 
-  // Catches (Paddle: contact details reachable from the home page): contact more than one click
+  // Catches (Polar: contact details reachable from the home page): contact more than one click
   // from the signed-out front page, or the contact page without the address.
   test("contact is one click from the front page, and its page gives the address", async () => {
     serve({ operator: OPERATOR, plan: PLAN, writer: null });
@@ -119,7 +119,7 @@ describe("where each page is", () => {
 });
 
 describe("the pages' words", () => {
-  // Catches: the terms without the seller's legal name (Paddle's review), a page with the
+  // Catches: the terms without the seller's legal name (Polar's review), a page with the
   // operator's details missing, or a page failing accessibility.
   test("each page names who runs Mothli and passes the accessibility checks", async () => {
     serve({ operator: OPERATOR, plan: null, writer: null });
@@ -149,30 +149,29 @@ describe("the pages' words", () => {
   });
 
   // Catches (the owner's decision on refunds): a refund page that promises anything of Mothli's
-  // own instead of pointing to Paddle's terms, forgets cancelling, or still offers the free weeks
+  // own instead of pointing to Polar's terms, forgets cancelling, or still offers the free weeks
   // removed by ADR 0046 ("Try it first").
-  test("the refunds page is Paddle's terms and cancelling any time, and no free weeks", async () => {
+  test("the refunds page is Polar's terms and cancelling any time, and no free weeks", async () => {
     serve({ operator: OPERATOR, plan: null, writer: null });
     const { container } = await opened("refunds");
     const text = container.textContent ?? "";
-    expect(text).toContain("refunds are handled by Paddle, under Paddle’s own terms");
+    expect(text).toContain("refunds are handled by Polar, under Polar’s own terms");
     expect(text).toContain("You keep Mothli until the end of the month or year you have paid for");
     expect(text).not.toMatch(/Try it first|free weeks|first two weeks|don’t need a card/);
-    expect(text).toContain("the right of withdrawal for buyers in the European Union and the United Kingdom, Paddle’s terms explain");
-    expect(screen.getByRole("link", { name: "Paddle’s refund policy" }).getAttribute("href")).toBe(PADDLE_LINKS.refundPolicy);
-    expect(screen.getAllByRole("link", { name: "Paddle’s buyer terms" })[0].getAttribute("href")).toBe(PADDLE_LINKS.buyerTerms);
+    expect(text).toContain("the right of withdrawal for buyers in the European Union and the United Kingdom, Polar’s terms explain");
+    expect(screen.getAllByRole("link", { name: "Polar’s buyer terms" })[0].getAttribute("href")).toBe(POLAR_LINKS.buyerTerms);
     expect(text).not.toMatch(/\bwe (will|’ll|'ll) refund|refund (it|you) in full|no questions asked/i);
   });
 
-  // Catches: the terms or privacy page missing what is true and owed to readers: Paddle as the
+  // Catches: the terms or privacy page missing what is true and owed to readers: Polar as the
   // seller, AI answers can be wrong, the shared notes sentence, the providers by kind, the 30
-  // days, the backups and Paddle's own records after erasure, cookies only for signing in.
+  // days, the backups and Polar's own records after erasure, cookies only for signing in.
   test("the terms and the privacy page say what Mothli really does", async () => {
     serve({ operator: OPERATOR, plan: null, writer: "OpenAI" });
     let text = (await opened("terms")).container.textContent ?? "";
     for (const said of [
       "Mothli is run by Example Reading Ltd, based in Ireland",
-      "Paddle sells the plan to you on our behalf",
+      "Polar sells the plan to you on our behalf",
       "They can be wrong",
       "Only upload books you have the right to use",
       "governed by the law of Ireland",
@@ -190,7 +189,7 @@ describe("the pages' words", () => {
     text = (await opened("privacy")).container.textContent ?? "";
     for (const said of [
       "OpenAI, whose AI model writes Mothli’s replies and notes, and TypeSafe",
-      "Cloudflare", "The sign-in service", "Paddle",
+      "Cloudflare", "The sign-in service", "Polar",
       // ADR 0056 (design 5.6): Apple, the email provider, and what addresses are used for.
       "Apple, if you sign in with Apple.",
       "Resend, our email provider.",
@@ -202,7 +201,7 @@ describe("the pages' words", () => {
       "We never see or keep your card details",
       "we keep everything for 30 days",
       "for up to two weeks after that",
-      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Paddle to delete them.",
+      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Polar to delete them.",
       "deleting your account stops it from renewing",
       "and your plan (any gift, and your plan’s status and dates)",
       "The books themselves aren’t in it: open a book, press Notebook, and choose “Download the book”.",
@@ -239,7 +238,7 @@ describe("the operator's details missing", () => {
       const { container } = await opened(page);
       expect(screen.getByText(NOT_OPEN)).toBeTruthy();
       expect(container.querySelectorAll("main h2")).toHaveLength(0);
-      expect(container.textContent).not.toMatch(/Last updated|based in|Paddle/);
+      expect(container.textContent).not.toMatch(/Last updated|based in|Polar/);
       cleanup();
     }
     render(<SignIn />);
@@ -270,7 +269,7 @@ describe("the front page", () => {
     expect(yearly.compareDocumentPosition(monthly) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(total.compareDocumentPosition(monthly) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(container.textContent).not.toMatch(/free weeks|no card needed|first time you use it/);
-    expect(container.textContent).toContain("Payments are handled by Paddle, who sells Mothli on our behalf.");
+    expect(container.textContent).toContain("Payments are handled by Polar, who sells Mothli on our behalf.");
     // The daily rhythm beside the prices, in words (the owner's soft brake, 27 November 2026).
     expect(screen.getByText(DAILY_RHYTHM, { exact: false }).closest(".pp-about")).toBeTruthy();
     expect(DAILY_RHYTHM).not.toMatch(/\d/);
@@ -293,7 +292,7 @@ describe("the front page", () => {
     expect(screen.getByText("€10.00 a month")).toBeTruthy();
   });
 
-  // Catches: a wrong or stale number where Paddle could not be read, or is not set up here, or
+  // Catches: a wrong or stale number where Polar could not be read, or is not set up here, or
   // the server could not be reached: the plan is shown without any figure.
   test("with no prices from the server there is no figure at all", async () => {
     for (const answer of [{ operator: OPERATOR, plan: null, writer: null }, "fail", 503] as const) {
@@ -308,7 +307,7 @@ describe("the front page", () => {
     }
   });
 
-  // Catches (the security policy must not widen): Paddle's script, or any script, font, image or
+  // Catches (the security policy must not widen): Polar's script, or any script, font, image or
   // stylesheet from another site, loaded on the front page or a public page.
   test("nothing on the public pages is loaded from another site", async () => {
     serve({ operator: OPERATOR, plan: PLAN, writer: null });
@@ -323,7 +322,7 @@ describe("the front page", () => {
       .map((node) => node.getAttribute("src") ?? node.getAttribute("href") ?? "")
       .filter((address) => /^https?:|^\/\//.test(address));
     expect(outside).toEqual([]);
-    expect(document.querySelector('script[src*="paddle"]')).toBeNull();
+    expect(document.querySelector('script[src*="polar"]')).toBeNull();
     expect(calls.every((url) => url === "/api/site")).toBe(true);
     expect(container).toBeTruthy();
   });

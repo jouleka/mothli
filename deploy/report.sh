@@ -3,7 +3,7 @@
 # how Mothli tells you something is wrong"):
 #   deploy/report.sh backup -- deploy/backup.sh
 #   deploy/report.sh purge -- docker compose -f deploy/compose.yaml run --rm purge
-#   deploy/report.sh paddle-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.paddle_check
+#   deploy/report.sh paddle-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.polar_check
 #   deploy/report.sh sweep-pending -- docker compose -f deploy/compose.yaml run --rm identity-ops python -m app.hosted.identities sweep-pending
 #   deploy/report.sh notice-mail -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.notice_mail
 #   deploy/report.sh store-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check
@@ -67,7 +67,7 @@ else
     purge)
       # purge.py's count line: "erased 0, unfinished 0, held 1, waiting 3; editions ..."
       if grep -Eq '(^|[^a-z])held [1-9]' "$work/output"; then
-        reason="an account is waiting on Paddle to cancel its plan, so it was not erased"
+        reason="an account is waiting on Polar to cancel its plan, so it was not erased"
       elif grep -Eq 'unfinished [1-9]' "$work/output"; then
         reason="some accounts or book files could not be finished; the next run tries again"
       fi ;;

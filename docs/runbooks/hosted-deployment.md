@@ -82,7 +82,7 @@ at any time: it never changes a value that is already there.
    encrypts every book file (`HOSTED_STORAGE_FILESYSTEM_KEY`), and writes your domain and the
    sign-in service's issuer and client ID (step 1.6). Leave out a value you do not have yet: it
    asks for each one it is missing (press Enter to skip one). `deploy/setup.sh --help` lists the
-   values it can take later: who runs Mothli (step 4d), Paddle's ids (step 4c) and the R2 address
+   values it can take later, including who runs Mothli (step 4d) and the R2 address
    (step 4.1).
 3. Paste the two values only you have. Copy the value first, then run the command and paste.
    Each command asks for one value and hides what you paste:
@@ -118,7 +118,7 @@ at any time: it never changes a value that is already there.
    It lists settings by name only, never a value, in two lists, each with what to do. The first
    list, "Still needed before Mothli can start", must be gone: then it says
    `Ready to start: nothing needed to start is missing.` The second list, "Needed later", is for
-   the backups, Paddle and the chat, in steps 4 and 4c.
+   the backups, Polar and the chat, in steps 4 and 4c.
 5. **Copy both files somewhere safe and offline now** (a password manager or an encrypted USB
    stick). Without `HOSTED_STORAGE_FILESYSTEM_KEY` no book can ever be read again, backups
    included.
@@ -131,7 +131,7 @@ at any time: it never changes a value that is already there.
    server is touched.
 7. Put Mothli's six scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
-   Paddle at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
+   Polar at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
    10 minutes (step 4l), and the hourly check of plans bought in the apps at :45 (step 4m):
    ```
    deploy/setup.sh cron
@@ -140,8 +140,8 @@ at any time: it never changes a value that is already there.
    every other line of the crontab alone. Running it again replaces those six and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
-   `BACKUP FAILED while checking the backup key` every night, and until Paddle's API key is in
-   (step 4c), `deploy/backups/paddle-check.log` says `PADDLE_API_KEY and HOSTED_BILLING_DSN are
+   `BACKUP FAILED while checking the backup key` every night, and until Polar's API key is in
+   (step 4c), `deploy/backups/polar-check.log` says `POLAR_API_KEY and HOSTED_BILLING_DSN are
    required` every hour, and until a store is switched on (step 4m),
    `deploy/backups/store-check.log` says `checked 0, changed 0, failed 0 (no store is switched
    on)`. All are expected then and change nothing. Each line runs its job
@@ -184,7 +184,7 @@ deploy/setup.sh
 deploy/setup.sh check
 ```
 
-The first adds any new password the update needs (the update that brought Paddle's messages
+The first adds any new password the update needs (the update that brought Polar's messages
 needed `MOTHLI_DB_BILLING_PASSWORD`, for example) and changes nothing else; the second names
 anything left for you. Without a needed line Compose stops with `set ... in deploy/.env` and
 nothing changes.
@@ -329,7 +329,7 @@ them built again, paid again.
 **Checking it ran.** Each run prints one line, for example
 `erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2`: accounts
 erased in this run, accounts it could not finish (it ends with an error then), accounts held back
-because their Paddle plan still renews (next part; it ends with an error then too), and accounts
+because their Polar plan still renews (next part; it ends with an error then too), and accounts
 still inside their 30 days; then the same for book files' notes. `tail deploy/backups/purge.log` shows the last runs
 (a line `report.sh: could not tell the watcher ...` is about the alerts only, step 6a). An
 account it could not finish (book storage unreachable, the database restarted) is finished by the
@@ -344,10 +344,10 @@ docker compose -f deploy/compose.yaml run --rm tools python -m app.hosted.audit 
 
 A reader who deletes their account while on the plan is never charged again (ADR 0045 step 7).
 Asking to delete records, in their plan's row, that the cancel is owed to them (the column
-`cancel_owed_since`), then asks Paddle to cancel the plan at the end of the period already paid
-for, exactly as "Cancel my plan" does. If Paddle is down, slow or refuses just then (it refuses a
+`cancel_owed_since`), then asks Polar to cancel the plan at the end of the period already paid
+for, exactly as "Cancel my plan" does. If Polar is down, slow or refuses just then (it refuses a
 cancel in the 30 minutes before a renewal), the deletion still goes through, and the regular
-check (part 4c, hourly) asks again every run, those plans first, until Paddle's answer shows the
+check (part 4c, hourly) asks again every run, those plans first, until Polar's answer shows the
 cancel scheduled. Nothing for you to do in the ordinary case. The waiting screen tells the reader
 "Your plan won't renew." with the day it is paid for until.
 
@@ -356,35 +356,35 @@ cancel scheduled. Nothing for you to do in the ordinary case. The waiting screen
   which removes the cancel. If the paid period ends first, they are like any reader whose plan
   ended.
 - **The purge never erases an account whose plan still renews.** If, when the 30 days are over,
-  the plan is still live with no scheduled end (Paddle never confirmed the cancel), the purge holds
+  the plan is still live with no scheduled end (Polar never confirmed the cancel), the purge holds
   that account, untouched, and writes to `purge.log`:
-  `purge held an account whose Paddle plan still renews: ...`. The line names no one. The run then
-  ends with an error, and `held` is above 0. The regular check keeps asking Paddle; the next purge
-  after Paddle confirms erases the account. If `held` stays above 0 for more than a day, look at
-  `paddle-check.log` (`failed` above 0 means Paddle is refusing or down), and find the held
+  `purge held an account whose Polar plan still renews: ...`. The line names no one. The run then
+  ends with an error, and `held` is above 0. The regular check keeps asking Polar; the next purge
+  after Polar confirms erases the account. If `held` stays above 0 for more than a day, look at
+  `polar-check.log` (`failed` above 0 means Polar is refusing or down), and find the held
   accounts and their subscriptions:
 
   ```
-  docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT u.id, p.paddle_subscription_id, p.paddle_status, p.cancel_owed_since FROM users u JOIN reader_plans p ON p.owner_id = u.id WHERE u.status = 'deleting' AND u.erase_after <= now() AND p.paddle_status IN ('active','trialing','past_due') AND p.ends_at IS NULL"
+  docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT u.id, p.polar_subscription_id, p.polar_status, p.cancel_owed_since FROM users u JOIN reader_plans p ON p.owner_id = u.id WHERE u.status = 'deleting' AND u.erase_after <= now() AND p.polar_status IN ('active','trialing','past_due') AND p.ends_at IS NULL"
   ```
 
-  Then cancel each subscription in Paddle's dashboard (**Customers > Subscriptions**, the
+  Then cancel each subscription in Polar's dashboard (**Customers > Subscriptions**, the
   subscription id, **Cancel**, at the end of the billing period); the next regular check and purge
   finish the rest.
-- **A renewal that came first.** If Paddle refused the cancel because a renewal was under way, the
-  web log or `paddle-check.log` says `paddle refused an owed cancel while a renewal is under way:
+- **A renewal that came first.** If Polar refused the cancel because a renewal was under way, the
+  web log or `polar-check.log` says `polar refused an owed cancel while a renewal is under way:
   ... refund it (runbook)`. That reader may have been charged once more after asking to delete.
   Find readers whose cancel is owed with the query above, without the `erase_after` condition (or
-  `cancel_owed_since IS NOT NULL` alone), and in Paddle refund any payment of theirs made after
+  `cancel_owed_since IS NOT NULL` alone), and in Polar refund any payment of theirs made after
   their `cancel_owed_since`.
 - **What is erased, and what is not.** Erasure takes the plan's row (`reader_plans`), the record of
-  Paddle's messages about it (`paddle_events`) and the reader's checkouts (`paddle_checkouts`)
-  with everything else. Paddle is the seller and keeps its own records of the customer, the
-  subscription and the payments; Mothli asks Paddle to delete nothing. The privacy page says so
+  Polar's messages about it (`polar_events`) and the reader's checkouts (`polar_checkouts`)
+  with everything else. Polar is the seller and keeps its own records of the customer, the
+  subscription and the payments; Mothli asks Polar to delete nothing. The privacy page says so
   (its sentence is in `docs/product/companion-open-items.md`).
 - **The copy of their data** holds `your plan.json`: any gift, and their plan's kind, status and
-  dates. No Paddle id, token or amount.
-- **A plan bought in an app** is not Paddle's and holds no account back: step 4m, "Deleting an
+  dates. No Polar id, token or amount.
+- **A plan bought in an app** is not Polar's and holds no account back: step 4m, "Deleting an
   account with a store plan".
 
 ## 4b. Story memory: who's who and the story so far
@@ -435,243 +435,29 @@ most about $2.75 a sign-up who never pays. Readers are never told any of it. The
 signed up (two columns of `users`, never a name or an email); `scripts/hosted_roles.py deploy`
 grants and checks both.
 
-## 4c. Paddle's messages: how a reader becomes a paying one
+## 4c. Polar web checkout
 
-Paddle tells Mothli about each subscription by calling `https://YOURDOMAIN/api/billing/paddle`
-with a signed message (ADR 0045 step 3). Mothli checks the signature, applies the subscription's
-status, and answers. Until you set it up, the address does not exist and nothing about plans
-changes. Subscribing, cancelling and updating a card go through Paddle's API with its own key
-(**The API key**, below); the app's screens for them come in a later step.
+Use separate hosts, databases, tokens and product UUIDs for sandbox and production.
+Migration 0057 stops if a legacy subscription exists. Take a database backup before upgrading.
+Stop the old web and worker before applying it because the column names change. Reapply roles.
 
-**Your Paddle account also sells MySigner.** Its messages arrive here too. Mothli takes a message
-as its own only when it is about a subscription and every item on it is one of the price ids you
-put in `PADDLE_PRICE_MONTHLY` and `PADDLE_PRICE_YEARLY`. Every other message is answered "OK" and
-not kept at all. So those two lines must hold Mothli's prices and never MySigner's.
-
-To set it up, first in Paddle's sandbox (its own dashboard, its own ids and secret), later the
-same in the live account:
-
-1. In Paddle: **Catalog > Products**, Mothli's product with its two prices ($12.99 a month,
-   $79.99 a year). Copy each price's id (`pri_...`).
-2. In Paddle: **Events > Notifications > New destination**. Notification type: webhook. URL:
-   `https://YOURDOMAIN/api/billing/paddle`. Events: the `subscription.*` ones
-   (`subscription.created`, `.updated`, `.activated`, `.canceled`, `.past_due`, `.paused`,
-   `.resumed`, `.trialing`), and the two adjustment ones, `adjustment.created` and
-   `adjustment.updated` (refunds and chargebacks; **Refunds and chargebacks**, below). Mothli reads
-   no other kind; any other is answered and ignored.
-   Usage type: real and simulated events while you test (platform only afterwards). Save, then
-   copy the destination's secret key (`pdl_ntfset_...`) and keep it like a password; Paddle may
-   not show it again.
-3. On the server, write which Paddle and the two price ids from step 1, then paste the
-   destination's secret key from step 2:
-   ```
-   deploy/setup.sh --paddle-environment sandbox --paddle-price-monthly MONTHLY_ID --paddle-price-yearly YEARLY_ID
-   deploy/setup.sh set PADDLE_WEBHOOK_SECRET
-   ```
-   (`production` in place of `sandbox` for the live account.) Then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-
-   **Moving from the sandbox to live** changes values that are already there, so use `set` for
-   each one, which asks before it replaces: `deploy/setup.sh set PADDLE_ENVIRONMENT` (type
-   `production`), then `PADDLE_PRICE_MONTHLY`, `PADDLE_PRICE_YEARLY`, `PADDLE_WEBHOOK_SECRET`,
-   `PADDLE_API_KEY` and `PADDLE_CLIENT_TOKEN` the same way.
-4. In Paddle, send a simulated `subscription.created` to the destination (Paddle's webhook
-   simulator). Its sample is for a price that is not Mothli's, so Mothli answers OK and keeps
-   nothing: Paddle shows the delivery as successful. A delivery Paddle shows as failed with 400
-   means the secret does not match: copy it again.
-
-**A new price later** (the yearly launch price becoming $89.99, a new price in Paddle): put the
-new id first and keep the old one, separated by a comma, with `deploy/setup.sh set
-PADDLE_PRICE_YEARLY` (for example `pri_new...,pri_old...`), then `up -d --wait`. Readers on the old price stay
-paying for as long as it is in the line.
-
-**Where a reader stands.** `python -m app.hosted.plans show ACCOUNT_ID` (step 7) shows `paying`
-with `paid_by` `paddle` while their plan is live: active, or a payment Paddle is retrying
-(`past_due`), or cancelled but paid to the end of the period. A paused or cancelled plan, or one
-ended by a refund or a chargeback, shows `ended` with `why` `plan`. A gift wins while it lasts.
-
-**Refunds and chargebacks.** Paddle does not cancel a subscription when you refund one of its
-payments, and it does not cancel one after a chargeback either: it only sends an adjustment
-message. So Mothli does it. When an **approved refund of a whole payment** (in Paddle: refund the
-transaction in full) or a **chargeback** reaches Mothli for a subscription Mothli stored for one
-of its readers, that reader's plan ends at once (they see the usual "Your plan has ended"
-invitation, and may subscribe again), and Mothli cancels the subscription at Paddle **at once**
-(not at the end of the period), so it never renews. Paddle's own `subscription.canceled` follows.
-What does not end the plan:
-
-- a **partial refund** (some of the money back, or some items): the plan goes on. Use one when you
-  want to give money back as a kindness and keep the reader on their plan;
-- a refund **still waiting for Paddle's approval** (most live refunds over a limit wait for Paddle's
-  review): nothing happens until Paddle approves it (`adjustment.updated`); a rejected one changes
-  nothing;
-- a credit, a chargeback warning, or a chargeback Paddle won back (the plan a chargeback ended
-  stays ended: a cancelled subscription cannot be restarted; the reader may subscribe again).
-
-An adjustment names no price, so Mothli takes one as its own only when its subscription and
-customer are exactly ones it stored for a reader; MySigner's refunds and chargebacks are answered
-"OK" and kept nowhere, and Mothli never calls Paddle about them. If Paddle is unreachable when the
-refund arrives, the plan still ends; the regular check (below) asks Paddle for the cancel again
-every hour until Paddle says cancelled, and a reader who tries to subscribe again meanwhile is
-asked to try again in a minute. The logs may then say `a refunded plan could not be cancelled at
-Paddle` or `paddle refused to cancel a refunded plan ...`; if one says `... while a renewal is
-under way ... refund it (runbook)`, that reader may have been charged once more: find them with
-
-```
-docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, paddle_subscription_id, paddle_status, refunded_at FROM reader_plans WHERE refunded_at IS NOT NULL AND paddle_status <> 'canceled'"
-```
-
-and in Paddle cancel that subscription (**Customers > Subscriptions**, **Cancel**, immediately)
-and refund any payment of theirs made after `refunded_at`. One limit: a refund that arrives before
-Mothli has stored the subscription at all (its very first message still on its way) is not
-recognised as Mothli's; refund only after the reader shows as paying, or cancel the subscription
-in Paddle yourself.
-
-**Adding the refund events to a destination made before** (once, in the sandbox and in the live
-account): in Paddle, **Events > Notifications** (as in step 2), open Mothli's destination (the one whose
-URL is `https://YOURDOMAIN/api/billing/paddle`), and tick **`adjustment.created`** and
-**`adjustment.updated`** beside the `subscription.*` events already ticked; save. Leave every
-other event as it is (Paddle unsubscribes any event left unticked when a destination is saved),
-and do not touch MySigner's destination. Nothing changes on the server, and the API key needs no
-new permission (an immediate cancel is **Subscriptions: write**, which it has).
-
-**Rotating the secret.** Paddle may sign with an old and a new secret for a while; Mothli accepts
-a message that matches the secret it has. Paste the new secret with `deploy/setup.sh set
-PADDLE_WEBHOOK_SECRET` and `up -d --wait` as soon as Paddle shows it.
-
-The web log says only when a message was refused (`paddle message refused: signature` or
-`... malformed`), never a secret, an email address or an id. What was done with each of Mothli's
-messages (`applied`, `older`, `other_subscription`, `no_account`, and for an adjustment that ends
-nothing, `unchanged`) is kept with its id, type and
-time in the database, never its contents. A message about a new subscription is applied only when
-it came from a checkout Mothli itself made for that reader (ADR 0045 step 4); one that names a
-reader without that is kept as `no_account` and changes nothing.
-
-**The API key** (ADR 0045 step 4). Mothli calls Paddle's API to start a checkout, cancel at the
-end of the period, undo that cancel, open the customer portal ("Update payment details") and run
-the regular check below. Make a key of its own for Mothli, first in the sandbox, later live:
-
-1. In Paddle: **Developer tools > Authentication > API keys > New API key**. Name it "Mothli
-   server". Give it exactly these permissions, nothing else: **Transactions: write** (a checkout
-   is a transaction Mothli makes), **Subscriptions: write** (read, cancel, cancel at once after a
-   refund, undo a cancel; write includes read), **Customer portal sessions: write**, **Prices: read** (the front page shows
-   the two prices as your catalog has them; step 4d). Mothli needs nothing on customers,
-   products, notifications or anything else, and makes no customer of its own. Choose an
-   expiry (Paddle's default is 90 days, a year at most) and, if offered, make it rotatable.
-2. Copy the key (Paddle shows it once; a sandbox key starts `pdl_sdbx_apikey_`, a live one
-   `pdl_live_apikey_`) and keep it like a password.
-3. Paste it with `deploy/setup.sh set PADDLE_API_KEY`. It must come from the same Paddle as
-   `PADDLE_ENVIRONMENT` (the command says so if it does not, and the server refuses to start) and
-   needs `PADDLE_WEBHOOK_SECRET` set: a payment is only ever applied from Paddle's message. The
-   same command turns on `PADDLE_CHECKOUT_URL`, Mothli's own front page `https://YOURDOMAIN/`,
-   which `deploy/setup.sh` made from your domain and kept off until the key was in (the server
-   refuses one without the other; **One Paddle account, several products**, below, says why).
-   The server also refuses the key without the three `OPERATOR_` lines of step 4d (who runs
-   Mothli, printed on its terms). Run `deploy/setup.sh check`, then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-4. Put the key's expiry date in your calendar, a week early. An expired key cannot be renewed:
-   make a new one the same way, paste it with `deploy/setup.sh set PADDLE_API_KEY` (it asks
-   before replacing the old one), `up -d --wait`, then revoke the old one in Paddle.
-   Until then, subscribing, cancelling and the portal answer "I can't reach our payment service
-   just now".
-
-**Your Paddle account also sells MySigner, and Paddle's permissions are per kind of thing, not
-per product**: this key could reach MySigner's transactions and subscriptions too. Mothli's code
-only ever names a subscription or customer it stored for the signed-in reader, or makes a
-transaction for one of its own price ids; it never lists or searches anything. Keep the key on
-the server only, and never give MySigner's code this key or Mothli's code MySigner's.
-
-The web log says only `paddle call failed: timeout` (or `unreachable`, `server`, `unreadable`)
-or `paddle call refused`, never the key, an id, an address or what Paddle answered. Readers then
-see a kind line and nothing changes.
-
-**The regular check.** Paddle recommends checking plans against its API now and then, so that a
-message lost, refused or out of order is repaired without waiting for the next renewal. Mothli
-fetches, one at a time with a pause between, up to 100 of the subscriptions it stored that are
-live or changed in the last 30 days, and applies each as a message would (newer only, Mothli's
-prices only). It never lists anything in Paddle. It runs every hour at :30 from the crontab line
-that `deploy/setup.sh cron` added in step 2.7 (before the API key is in, each run only says
-`PADDLE_API_KEY and HOSTED_BILLING_DSN are required`). By hand:
-`docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.paddle_check`.
-
-It runs in the web container, which already holds the key, the billing role's address and the
-prices. Each run prints one line, `checked 12, changed 0, failed 0`; `failed` above 0 means Paddle
-was unreachable or refused (the run stops at the first sign Paddle is down and tries again next
-hour). `tail -n 5 deploy/backups/paddle-check.log` shows the last runs (a line
-`report.sh: could not tell the watcher ...` is about the alerts only, step 6a). `--size` (1 to
-1000) and `--pause` (seconds, 0.25 to 60) change the page and the pause.
-It is also what guarantees the cancel owed to a reader who deleted their account while paying
-(part 4a, "Deleting an account while paying"): those plans come first, and each that Paddle still
-shows renewing is asked for its cancel, counted in `changed` when Paddle confirms. And the same
-for a plan a refund or a chargeback ended: while Paddle does not yet say cancelled, it is asked
-for the cancel at once (**Refunds and chargebacks**, above).
-
-**The client token** (ADR 0045 step 4, the plan sheet). The reader's browser uses it to show the
-two prices from Paddle and open Paddle's checkout. Paddle calls it safe to publish, but it is still
-set here, never written in the app:
-
-1. In Paddle: **Developer tools > Authentication > Client-side tokens > New client-side token**.
-   Name it "Mothli web". A sandbox token starts `test_`, a live one `live_`.
-2. Paste it with `deploy/setup.sh set PADDLE_CLIENT_TOKEN`. It must come from the same Paddle as
-   `PADDLE_ENVIRONMENT` (the command says so if it does not, and the server refuses to start) and
-   needs `PADDLE_API_KEY` set (the server makes every checkout). Then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-3. Live only: in Paddle's dashboard, under **Website approval**, add your domain. Paddle's live
-   checkout opens only on an approved domain; the sandbox approves domains by itself
-   ([go-live checklist](https://developer.paddle.com/build/go-live-checklist/)). The next part
-   says more.
-
-Without it, Your account still shows where each reader stands, with no "See the plan". The
-browser's security policy allows Paddle's own addresses for its script, its checkout window and
-its prices (`backend/app/main.py`, `deploy/Caddyfile`); nothing to set for that.
-
-**One Paddle account, several products.** Mothli is sold from the same Paddle account as MySigner,
-and that stays so. Paddle supports it ([one account, several
-products](https://www.paddle.com/help/start/set-up-paddle/can-i-have-multiple-paddle-accounts)),
-but some things exist once per account and belong to both products:
-
-- the **statement descriptor** (what a buyer's bank statement says), the **display name** and the
-  legal name;
-- the **default payment link** (**Checkout > Checkout configuration**), which is MySigner's
-  pricing page. (Paddle's help page names the first three; the default payment link is one
-  setting of the account too.)
-
-Do not change any of these for Mothli. Mothli does not need the default payment link: every
-checkout Mothli makes carries its own page, `PADDLE_CHECKOUT_URL`, as the transaction's
-`checkout.url`, which Paddle uses instead of the default for that checkout ([default payment
-link](https://developer.paddle.com/build/transactions/default-payment-link)). Paddle's emails
-about a checkout (the reminder after one left unpaid, for example) then bring the buyer to
-Mothli's front page with `?_ptxn=...`, and Mothli opens that checkout there, signed in or not.
-
-- **Approve Mothli's domain first.** In Paddle: **My account > Settings > Website approval**, add
-  `mothli.com`, and every other host Mothli is served from (`www.mothli.com` if readers use it;
-  the host in `PADDLE_CHECKOUT_URL` must be one of them), and wait until Paddle shows each as
-  approved. Until then, Paddle refuses every live checkout: readers see "I can't reach our payment
-  service just now, so nothing has changed", and the web log says `paddle refused the checkout
-  address: approve the domain of PADDLE_CHECKOUT_URL in Paddle under Website approval`. The
-  sandbox approves domains by itself (if one stays pending there, remove it and add it again).
-- **One thing still goes to MySigner's page.** Paddle's own emails to a subscriber about updating
-  their payment method link to the account's default payment link, not to the transaction's page
-  (the default payment link page above: "The link to update a payment method redirects to your
-  default payment URL"). Mothli cannot change that without changing the account's default, which
-  it must not. Mothli's own screens send readers to **Your account > Update payment details**,
-  which opens Paddle's customer portal for their own plan. If a Mothli reader writes in about a
-  card update that landed on MySigner's page, point them there.
-- **Each product has its own notification destination and secret.** Mothli's destination points
-  at `https://YOURDOMAIN/api/billing/paddle` with its own secret in `PADDLE_WEBHOOK_SECRET`;
-  MySigner keeps its own destination and secret. Never share one between them.
-- **Each product's server receives the other's subscription messages** (Paddle sends every
-  subscription event to every destination that asks for it) **and must ignore them.** Mothli does:
-  it takes a message as its own only when every item is one of its price ids, and answers every
-  other one "OK" without keeping it. MySigner's server must do the same with Mothli's.
+1. Set POLAR_ENVIRONMENT, POLAR_PRICE_MONTHLY and POLAR_PRICE_YEARLY (product UUIDs),
+   and POLAR_CHECKOUT_URL (the HTTPS home page). Publish all three OPERATOR fields.
+2. In Polar, create an organization token with products:read, checkouts:write,
+   subscriptions:write and customer_sessions:write. Store it as POLAR_API_KEY.
+   Rotate it before expiry. Use a standard webhook at https://mothli.com/api/billing/polar
+   with subscription events and order.refunded, API version 2026-10.
+   Store its whsec_ secret as POLAR_WEBHOOK_SECRET. Keep both secrets in protected deploy/app.env.
+3. Verify unsigned POSTs return 403, signed deliveries succeed and /api/site shows both prices.
+   Set POLAR_CHECKOUT_ENABLED=true and recreate the web service. Turning only this flag off
+   pauses new sales while preserving management and renewals. Confirm checkout and the portal.
+4. Run app.hosted.polar_check hourly for reconciliation. Keep the existing watcher job key
+   (paddle-check) for continuity. Shipped native clients also use a legacy provider code for web
+   purchases. Neither compatibility value invokes the former payment processor.
 
 ## 4d. The public pages: who runs Mothli, the terms, privacy, refunds and contact
 
-Anyone can read these without signing in, and Paddle's reviewers do before Paddle lets checkouts
-work on your domain (ADR 0045 step 8). Paddle asks for a clear description of what you sell, its
-prices, Terms and Conditions, a Refund Policy and a Privacy Policy reachable from the site's
-navigation, and your legal name in the terms
-([domain approval](https://www.paddle.com/help/start/account-verification/what-is-domain-approval)).
-Mothli has them at these addresses, with a footer linking all four on every signed-out page:
+Anyone can read these without signing in. Mothli has them at these addresses, with a footer linking all four on every signed-out page:
 
 - `https://YOURDOMAIN/` the front page: what Mothli is, what is free, the plan and its prices;
 - `https://YOURDOMAIN/terms`, `/privacy`, `/refunds` and `/contact`.
@@ -686,25 +472,18 @@ deploy/setup.sh --operator-name "YOUR LEGAL NAME" --operator-country "YOUR COUNT
 What each one is:
 
 - `OPERATOR_LEGAL_NAME`: your legal name, or your company's, exactly as it should appear in the
-  terms (Paddle's account holds the same legal name for both your products);
+  terms;
 - `OPERATOR_COUNTRY`: the country you run Mothli from; the terms say its law applies;
 - `OPERATOR_CONTACT_EMAIL`: the address readers write to. It is printed on every page, so use
   one you are happy to publish and that you read.
 
 Then `docker compose -f deploy/compose.yaml up -d --wait`. Until all three are set, each page
 says only that Mothli is not open for sign-ups here, and **the server refuses to start with
-`PADDLE_API_KEY`** (a server that can take payments must publish its terms): it stops with
-`PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and OPERATOR_CONTACT_EMAIL`. A
+`POLAR_API_KEY`** (a server that can take payments must publish its terms): it stops with
+`POLAR_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and OPERATOR_CONTACT_EMAIL`. A
 value with markup or on more than one line, or the template's placeholder, is refused by name.
 
-**The prices on the front page** come from your Paddle catalog, never from the app: the web
-server reads the two prices it sells (the first id in `PADDLE_PRICE_MONTHLY` and in
-`PADDLE_PRICE_YEARLY`) with the API key, which needs **Prices: read** (step 4c, the API key), and
-keeps them for ten minutes. It asks for those two ids and nothing else in the shared account.
-Where it cannot (no key, the key lacks that permission, Paddle unreachable, a price archived or
-not monthly and yearly, the two in different currencies) the page shows the plan without figures
-and asks again a minute later; nothing is logged but Paddle's usual one line. If you change a
-price's amount in Paddle, the front page shows it within ten minutes.
+**Public prices** come from the Polar catalog in step 4c. The site omits prices when Polar is off or the catalog is unavailable.
 
 **The words.** The terms, privacy notice and refunds page are in `frontend/src/public/legal.tsx`
 and are true to what the code does on the day they are dated. Before going live, have them read
@@ -1185,7 +964,7 @@ with a real reply.
    - the From address (exactly one) is one the code was sent to;
    - the reply holds the code (a plain reply quotes the email, code included: the code is the
      secret, the headers prove which mailbox replied).
-   Then: `deleted: the account will be erased after ...` (Paddle's cancel owed, the reader's work
+   Then: `deleted: the account will be erased after ...` (Polar's cancel owed, the reader's work
    stopped, every device signed out, audited `account.delete` with `operator`), or `restored`
    (`account.restore`, `operator`). Five refused tries spend the code; send a new one.
    Delete `reply.eml` from the server afterwards.
@@ -1228,12 +1007,12 @@ the 0052 script if going back further.
 
 ## 4m. The same plan, bought in the apps (ADR 0058)
 
-One plan: bought on the web through Paddle, in the iPhone app through Apple or in the Android app
+One plan: bought on the web through Polar, in the iPhone app through Apple or in the Android app
 through Google, it is the same plan and works everywhere the reader signs in. Off until you switch
 it on: with none of the settings below in `deploy/app.env` there is no purchase route, the apps
 are told of no store, and nothing about plans changes. Each store is switched on by itself. The
 apps must be signing readers in first (step 4e), and the same two products, at the same prices as
-Paddle's, must exist in each store.
+the web plan’s, must exist in each store.
 
 Mothli receives no messages from the stores. What a subscription is now (renewed, expired, a
 payment being retried, refunded) it learns by asking the store again: every hour ("The regular
@@ -1465,7 +1244,7 @@ docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SEL
 **Deleting an account with a store plan.** Mothli cannot end an App Store or Google Play
 subscription for a reader. Asking to delete cancels nothing there; the apps tell the reader that
 the store plan keeps renewing until they cancel it in the store, with the day of its next
-renewal. The daily erasing (step 4a) never waits for a store plan as it waits for a Paddle plan:
+renewal. The daily erasing (step 4a) never waits for a store plan as it waits for a Polar plan:
 after the 30 days the account is erased with its store rows, whatever the store still charges.
 If such a reader writes that they are still charged, they cancel in the store's own
 subscriptions screen; you can refund in the store. If they sign up again, their app sends the
@@ -1632,11 +1411,11 @@ domain's Email Routing when:
   bad answers in a row (not `ready`, or nothing within 10 seconds) you get one email, and one more
   when it is back;
 - **a scheduled job failed**: the backup (03:00), the erasing of deleted accounts (04:00), the
-  hourly Paddle check, the hourly sweep of unaccepted links, the notice email (every 10
+  hourly Polar check, the hourly sweep of unaccepted links, the notice email (every 10
   minutes) and the hourly check of the app stores tell it how they went; a failure emails you
   at once, again at most every 6
   hours while it keeps failing, and once when it works again;
-- **a job went quiet**: no word from the backup or the erasing for 26 hours, from the Paddle
+- **a job went quiet**: no word from the backup or the erasing for 26 hours, from the Polar
   check, the sweep or the check of the app stores for 3 hours, or from the notice email for an
   hour: once a day until it reports again (the job did not run, or the server cannot reach the
   watcher).
@@ -1692,7 +1471,7 @@ Node.js and a bash terminal: on Windows, Git Bash), in the Mothli folder.
    npx wrangler@4 secret put MAIL_TO
    ```
    `SITE_URL`: `https://YOURDOMAIN`. `MAIL_FROM`: any address at your domain, for example
-   `alerts@YOURDOMAIN` (it needs no mailbox). `MAIL_TO`: your verified inbox. While Paddle's API
+   `alerts@YOURDOMAIN` (it needs no mailbox). `MAIL_TO`: your verified inbox. While Polar's API
    key is not in yet (step 4c), also `npx wrangler@4 secret put JOBS_OFF` with the value
    `paddle-check` (later: Cloudflare > Workers & Pages > mothli-watch > Settings > Variables and
    Secrets, and delete `JOBS_OFF`). Then `npx wrangler@4 logout`.
@@ -1711,7 +1490,7 @@ Node.js and a bash terminal: on Windows, Git Bash), in the Mothli folder.
    report emails you. Nothing came? Check the spam folder, then run `deploy/setup.sh check`;
    `report.sh` says `could not tell the watcher` when it cannot reach it.
 
-**Turning one watch off** (for example the Paddle check before Paddle is set up): the watcher's
+**Turning one watch off** (for example the Polar check before Polar is set up): the watcher's
 setting `JOBS_OFF`, the jobs not to watch separated by commas, as in step 4. To stop everything,
 Cloudflare > Workers & Pages > mothli-watch > Settings > Trigger events: delete the cron trigger.
 
@@ -1755,8 +1534,8 @@ To compare, run it for the same number of days before the change and again after
   and the other is not (fill in both, or empty both).
 - **A scheduled job's log (`deploy/backups/purge.log`, for example) or the worker's ends in
   `ValidationError ... requires ...`.** The job read `deploy/app.env` and stopped before doing
-  anything, so nothing was changed. The line names what is missing. If it names a `PADDLE_` setting or
-  `HOSTED_BILLING_DSN`, the server's code is older than the one that keeps Paddle's settings to
+  anything, so nothing was changed. The line names what is missing. If it names a `POLAR_` setting or
+  `HOSTED_BILLING_DSN`, the server's code is older than the one that keeps Polar's settings to
   the web process: `git pull` and `docker compose -f deploy/compose.yaml up -d --build --wait`
   (step 3), then run the job by hand once (`docker compose -f deploy/compose.yaml run --rm
   purge`). Otherwise fill in what it names, as for the web process above.
@@ -1775,7 +1554,7 @@ To compare, run it for the same number of days before the change and again after
   default caps for them. A reader who does not pay is refused by the plan, whatever their limits:
   give them a gift (below) to let them in.
 - **Mothli on the house: your own account and test accounts** (ADR 0045, gifts). A gifted account
-  is a paying reader without Paddle, held only by a paying reader's hidden day and month guards ($1.00 and $4.00), or by its own limits if you set
+  is a paying reader without Polar, held only by a paying reader's hidden day and month guards ($1.00 and $4.00), or by its own limits if you set
   them with `app.hosted.limits`. Find the account's id in the audit log (below; sign in with it
   first), then give it a gift for good:
   ```
@@ -1793,9 +1572,9 @@ To compare, run it for the same number of days before the change and again after
   It prints one line, for example
   `{"gift_until": "for good", "owner_id": "…", "paid_by": "gift", "state": "paying", "why": null}`.
   `state` is `new` (never had a plan or a gift), `ended` (with `why` `plan`: a plan or a gift
-  that stopped) or `paying` (`paid_by`: `gift` or `paddle`, step 4c). End a gift with
+  that stopped) or `paying` (`paid_by`: `gift` or `polar`, step 4c). End a gift with
   `... python -m app.hosted.plans gift ACCOUNT_ID --end`; the account is then wherever it would
-  be without it: `ended` if it has had a Paddle plan, else `new`. Either way Mothli is closed to
+  be without it: `ended` if it has had a Polar plan, else `new`. Either way Mothli is closed to
   it until it pays. (A gift that simply runs out keeps its date, so the account shows `ended`.)
   `HOSTED_FREE_DAYS` and `HOSTED_FREE_USD` are gone (ADR 0046); if `deploy/app.env` still has
   them, they are ignored, and the lines can be deleted.
@@ -1828,12 +1607,9 @@ To compare, run it for the same number of days before the change and again after
   reader's hidden guards, decided 23 November 2026, ADR 0045), $15 a day for the whole platform
   and $10 a day for story memory (ADR 0044) are the owner's numbers. There are no free weeks
   (ADR 0046): talking with Mothli is the plan from the first question.
-- Paddle (step 4c): Mothli's product and its two price ids, the notification destination and its
-  secret key, the API key and its expiry date, in the sandbox first and then live (`PADDLE_*` in
-  `deploy/app.env`), the regular check in the crontab, and the billing role's password
-  (`MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`).
+- Polar web billing (step 4c) uses the product credentials, signed webhook and hourly reconciliation job. Store the billing role password in `MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`.
 - The app stores (step 4m): the two subscriptions in App Store Connect and in Play Console at
-  Paddle's prices, Apple's In-App Purchase key (its file, key ID and issuer ID), Google's
+  the web plan’s prices, Apple's In-App Purchase key (its file, key ID and issuer ID), Google's
   service account and its JSON key with the two Play Console permissions, the eleven `APPLE_`
   and `GOOGLE_PLAY_` lines in `deploy/app.env`, and the two key files in `deploy/store-keys/`.
 - The phone apps (step 4e): the Auth0 Native application and its client id

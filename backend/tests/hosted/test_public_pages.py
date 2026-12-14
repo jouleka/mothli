@@ -1,6 +1,6 @@
 """The public pages readable without JavaScript (ADR 0045 step 8): ``/``, ``/terms``,
 ``/privacy``, ``/refunds`` and ``/contact`` fetched the way a program fetches them (no script
-run), through the hosted app, with Paddle's catalog stood in.
+run), through the hosted app, with Polar's catalog stood in.
 
 The pages are the ones ``npm run build`` writes from the app's own components
 (frontend/prerendered/public-pages.json). Locally these tests are skipped until the frontend is
@@ -20,13 +20,13 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.hosted.auth.api import SESSION_COOKIE
-from app.hosted.paddle_api import PaddleApi
+from app.hosted.polar_api import PolarApi
 from app.hosted.public_pages import PATHS, VERSIONS, PublicPages
 from tests.hosted.test_billing import KEY, OPERATOR, Recorder
 from tests.hosted.test_companion_stream_settings import CHAT, _SignedIn
-from tests.hosted.test_paddle_messages_postgres import MONTHLY, YEARLY_NEW
+from tests.hosted.test_polar_messages_postgres import MONTHLY, YEARLY_NEW
 from tests.hosted.test_platform_pays import _Tenant
-from tests.hosted.test_public_site import GOOD, KEYED, PADDLE, catalog, entity
+from tests.hosted.test_public_site import GOOD, KEYED, POLAR, catalog, entity
 
 ROOT = Path(__file__).resolve().parents[3]
 BUILT = ROOT / "frontend" / "prerendered" / "public-pages.json"
@@ -45,7 +45,7 @@ def built() -> dict:
 
 
 def fetch(tmp_path, data: dict | None, paths, answer=None, cookies=None, **values):
-    """Each path fetched signed out (or with ``cookies``) through the hosted app; Paddle stood in
+    """Each path fetched signed out (or with ``cookies``) through the hosted app; Polar stood in
     by ``answer``. Returns the responses by path and the stand-in's recorder."""
     from app.main import create_app
     from tests.hosted.test_companion_stream_settings import hosted_settings
@@ -54,7 +54,7 @@ def fetch(tmp_path, data: dict | None, paths, answer=None, cookies=None, **value
     app = create_app(hosted_settings(tmp_path, **values), auth_repository=_SignedIn(),
                      tenant_repository=_Tenant(), oidc_client=object())
     with TestClient(app, base_url="https://reader.example", cookies=cookies) as client:
-        app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
+        app.state.polar_api = PolarApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
         app.state.public_pages = PublicPages(data) if data is not None else None
         found = {path: client.get(path) for path in paths}
     return found, recorder
@@ -71,7 +71,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
                                                                           built) -> None:
     """The break it catches: a program fetching ``/`` finding the empty app page (no product, no
     price, no policy link, no name), a price not the catalog's or not as the app writes it, or
-    the server asking Paddle for anything more than for ``GET /api/site``."""
+    the server asking Polar for anything more than for ``GET /api/site``."""
     found, recorder = fetch(tmp_path, built, ["/", "/api/site"], **KEYED)
     page = found["/"]
     assert page.status_code == 200
@@ -91,7 +91,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "$6.67 a month, billed $79.99 a year",
             "48% less than paying monthly.",
             "$12.99 a month",
-            "Payments are handled by Paddle, who sells Mothli on our behalf.",
+            "Payments are handled by Polar, who sells Mothli on our behalf.",
             "Mothli is run by Example Reading Ltd.",
             '<link rel="canonical" href="https://mothli.com/" />',
             '<meta property="og:title" content="Mothli'):
@@ -101,11 +101,11 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
     assert "@@" not in body and NOT_OPEN not in body
     # ADR 0046: no free weeks, anywhere on the front page.
     assert "free weeks" not in body and "no card needed" not in body
-    # The same prices as the read the app makes, from one read of Paddle.
+    # The same prices as the read the app makes, from one read of Polar.
     assert found["/api/site"].json()["plan"] == {"currency": "USD", "monthly": "1299",
                                                  "yearly": "7999"}
-    assert [r.url.path for r in recorder.requests] == [f"/prices/{MONTHLY}",
-                                                       f"/prices/{YEARLY_NEW}"]
+    assert [r.url.path for r in recorder.requests] == [f"/v1/products/{MONTHLY}",
+                                                       f"/v1/products/{YEARLY_NEW}"]
 
 
 def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built) -> None:
@@ -131,7 +131,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "Using Mothli fairly", "Mothli’s answers come from AI", "Changes",
                     "Ending your account", "Our responsibility", "The law", "Contact"):
         assert heading in re.findall(r'<h2 id="[^"]+">([^<]+)</h2>', found["/terms"].text), heading
-    assert "Paddle sells the plan to you on our behalf." in terms
+    assert "Polar sells the plan to you on our behalf." in terms
     assert "Nothing in these terms takes away rights you have by law as a consumer." in terms
     privacy = text(found["/privacy"].text)
     assert "Example Reading Ltd, based in Ireland, runs Mothli and is responsible" in privacy
@@ -142,7 +142,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "Children"):
         assert heading in re.findall(r'<h2 id="[^"]+">([^<]+)</h2>', found["/privacy"].text), heading
     refunds = text(found["/refunds"].text)
-    assert "refunds are decided by Paddle" in refunds
+    assert "refunds are decided by Polar" in refunds
     # A plan bought in the apps: Apple decides; Google Play for 48 hours, then Mothli.
     assert "For a plan bought in the iPhone or iPad app, refunds are decided by Apple." in refunds
     assert ("For a plan bought in the Android app, Google Play decides refunds in the first 48 "
@@ -151,19 +151,19 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
     assert "decided by Google" not in refunds
     # ADR 0046: the free weeks are gone, and "Try it first" with them.
     assert "Try it first" not in refunds and "free weeks" not in refunds + terms + privacy
-    assert 'href="https://www.paddle.com/legal/refund-policy"' in found["/refunds"].text
+    assert 'href="https://polar.sh/legal/checkout-buyer-terms"' in found["/refunds"].text
     contact = text(found["/contact"].text)
     assert "Write to us at hello@reader.example." in contact
     assert "Example Reading Ltd, based in Ireland." in contact
 
 
-APP_NEVER = re.compile(r"paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
+APP_NEVER = re.compile(r"polar|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
 
 
 def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, built) -> None:
     """The break it catches: ``/terms?app=1`` answered with the web's page, so an app's web view
     first paints the home link, "Back to Mothli", the footer, the line about prices on the front
-    page and in the checkout, and Paddle's words, until the script replaces them; or the apps'
+    page and in the checkout, and Polar's words, until the script replaces them; or the apps'
     page kept somewhere it could be shown at the web's address."""
     pages = ["/terms", "/privacy", "/refunds", "/contact"]
     found, _recorder = fetch(tmp_path, built, [f"{path}?app=1" for path in pages] + pages,
@@ -193,7 +193,7 @@ def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, 
         # The web's page at the same path is untouched.
         assert web.text != app.text, path
         assert web.headers["cache-control"] == "no-cache", path
-        assert "Back to Mothli" in web.text and "Paddle" in web.text, path
+        assert "Back to Mothli" in web.text and "Polar" in web.text, path
         for link in NAV:
             assert link in web.text, (path, link)
     terms = text(found["/terms?app=1"].text)
@@ -214,7 +214,7 @@ def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, 
 @pytest.mark.parametrize("query", ["app=2", "app=", "app", "app=true", "app=01", "apps=1",
                                    "APP=1", "app=2&app=1", "x=app%3D1"])
 def test_any_other_query_gets_the_webs_page(tmp_path, built, query) -> None:
-    """The break it catches: the apps' page (no navigation, no Paddle) served to the web for a
+    """The break it catches: the apps' page (no navigation, no Polar) served to the web for a
     query that is not exactly ``app=1``, or read differently from the browser's app
     (``inApp``), which would then draw the other page over it."""
     found, _recorder = fetch(tmp_path, built, ["/terms", f"/terms?{query}", "/refunds",
@@ -223,7 +223,7 @@ def test_any_other_query_gets_the_webs_page(tmp_path, built, query) -> None:
         assert found[f"{path}?{query}"].text == found[path].text, path
         assert found[f"{path}?{query}"].headers["cache-control"] == "no-cache"
     assert "Back to Mothli" in found[f"/terms?{query}"].text
-    assert "refunds are decided by Paddle" in text(found[f"/refunds?{query}"].text)
+    assert "refunds are decided by Polar" in text(found[f"/refunds?{query}"].text)
 
 
 @pytest.mark.parametrize("query", ["app=1", "x=2&app=1", "app=1&x=2", "app=1&app=2", "app=%31"])
@@ -259,7 +259,7 @@ def test_the_privacy_page_names_the_ai_company_the_server_uses(tmp_path, built) 
 def test_without_prices_or_operator_the_pages_say_nothing_untrue(tmp_path, built) -> None:
     """The break it catches: a figure where none was read, a name or terms published with a
     detail missing, a placeholder or an error shown to a visitor."""
-    for values in ({}, PADDLE):
+    for values in ({}, POLAR):
         found, recorder = fetch(tmp_path, built, list(PATHS), **values)
         assert recorder.requests == []
         front = found["/"].text
@@ -278,13 +278,13 @@ def test_without_prices_or_operator_the_pages_say_nothing_untrue(tmp_path, built
                 assert link in page, (path, link)
         for page in found.values():
             assert "@@" not in page.text
-    # The operator set and Paddle not: the name, and the plan without figures.
+    # The operator set and Polar not: the name, and the plan without figures.
     found, _recorder = fetch(tmp_path, built, ["/"], **OPERATOR)
     assert "Mothli is run by Example Reading Ltd." in found["/"].text
     assert "You’ll see the prices when you choose." in found["/"].text
 
 
-def test_paddle_failing_gives_the_plan_without_figures(tmp_path, built) -> None:
+def test_polar_failing_gives_the_plan_without_figures(tmp_path, built) -> None:
     found, _recorder = fetch(tmp_path, built, ["/"], lambda r: httpx.Response(503), **KEYED)
     assert found["/"].status_code == 200
     assert "You’ll see the prices when you choose." in found["/"].text
@@ -318,8 +318,6 @@ def test_a_signed_in_reader_or_a_payment_link_gets_the_app_itself(tmp_path, buil
     assert found["/"].text == built["shell"]
     assert '<div id="root"></div>' in found["/"].text
     assert recorder.requests == []
-    found, _recorder = fetch(tmp_path, built, ["/?_ptxn=txn_" + "a" * 26], **KEYED)
-    assert next(iter(found.values())).text == built["shell"]
 
 
 def test_without_the_built_pages_the_answer_is_503_for_the_proxy(tmp_path) -> None:

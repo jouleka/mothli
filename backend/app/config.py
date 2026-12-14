@@ -19,20 +19,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # app/config.py -> app -> backend -> repo root (D-A7: parents[2], verified against the layout)
 ENV_FILE = str(Path(__file__).resolve().parents[2] / ".env")
-# Paddle's ids are a prefix and 26 lowercase letters or digits; its notification destination's
-# secret key starts pdl_ntfset_ (developer.paddle.com/webhooks/signature-verification). Nothing
-# more is required of the key than is certain: its second part is base64-like (Paddle's own SDK
-# example holds a "+"), so any characters but whitespace, at a sane length.
-_PADDLE_PRICE = re.compile(r"pri_[a-z0-9]{26}")
-_PADDLE_SECRET = re.compile(r"pdl_ntfset_\S{16,500}")
-# An API key starts pdl_, then sdbx_ or live_ for its environment, then apikey_
-# (developer.paddle.com/api-reference/about/authentication); the rest is checked as loosely.
-_PADDLE_API_KEY = {"sandbox": re.compile(r"pdl_sdbx_apikey_\S{16,500}"),
-                   "production": re.compile(r"pdl_live_apikey_\S{16,500}")}
-# A client-side token starts test_ (sandbox) or live_ (developer.paddle.com/paddle-js/about/
-# client-side-tokens); the rest is checked as loosely.
-_PADDLE_CLIENT_TOKEN = {"sandbox": re.compile(r"test_\S{16,200}"),
-                        "production": re.compile(r"live_\S{16,200}")}
+_POLAR_PRICE = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
+_POLAR_SECRET = re.compile(r"whsec_[A-Za-z0-9+/=_-]{16,500}")
 # The operator's details are printed on the public pages as they are: one line of text with no
 # markup characters, and an address of the plain local@domain.tld shape. The deployment
 # template's placeholder is refused, so a copied template never publishes it as a name.
@@ -300,7 +288,7 @@ class Settings(BaseSettings):
     hosted_reader_usd_per_month: float = Field(default=4.00, ge=0, le=10000, allow_inf_nan=False)
     hosted_platform_usd_per_day: float = Field(default=15.00, ge=0, le=100000, allow_inf_nan=False)
     # ADR 0045 step 3 (section 4, decided 23 November 2026): a subscriber's first paid month,
-    # about 300 replies. For the 30 days after their first Paddle plan began, once per account,
+    # about 300 replies. For the 30 days after their first Polar plan began, once per account,
     # their chat since then is held to this in place of the month above; the day stays. A gift
     # has none. Never shown to a reader.
     hosted_first_paid_month_usd: float = Field(default=6.30, ge=0, le=10000, allow_inf_nan=False)
@@ -356,42 +344,20 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
-    # ADR 0045 step 3: Paddle's messages (POST /api/billing/paddle). With no PADDLE_WEBHOOK_SECRET
-    # the route does not exist. The secret is the notification destination's (Paddle shows it
-    # once); the price ids are Mothli's own, each setting one id or several separated by commas
-    # (a price replaced in Paddle stays here while readers keep it). Paddle's account is shared
-    # with another product of the owner's: a message about any other price is answered and kept
-    # nowhere. HOSTED_BILLING_DSN is the billing role, the only one that writes a reader's plan.
-    paddle_environment: Literal["sandbox", "production"] = "sandbox"
-    paddle_webhook_secret: SecretStr | None = None
-    paddle_price_monthly: str = ""
-    paddle_price_yearly: str = ""
-    # How far a message's signed time may be from the server's clock. Paddle's own libraries
-    # allow five seconds; the repeat check by event id also stops a replay.
-    paddle_webhook_tolerance_seconds: int = Field(default=300, ge=5, le=3600)
+    # Polar product IDs, current first. Keep earlier IDs to recognize existing subscriptions.
     hosted_billing_dsn: SecretStr | None = None
-    # ADR 0045 step 4: Paddle's API key, for subscribing, cancelling, keeping a plan, the
-    # customer portal and the regular check (app/hosted/subscribe.py). With none, those routes do
-    # not exist. It needs Paddle's messages too: a payment no message reports would make no one
-    # paying.
-    paddle_api_key: SecretStr | None = None
-    # ADR 0045 step 4, the screens: Paddle's client-side token, which Paddle.js in the reader's
-    # browser uses to show prices and open checkout. Public by design ("safe to publish",
-    # developer.paddle.com/paddle-js/about/client-side-tokens), so not a secret, but still the
-    # owner's setting. With none, the plan sheet offers no checkout.
-    paddle_client_token: str = ""
-    # Mothli's own page for Paddle's payment links (ADR 0045, "One Paddle account, several
-    # products"): every transaction the server makes carries it as ``checkout.url``, so Paddle's
-    # emails about a checkout send the buyer here and not to the account's default payment link,
-    # which is the other product's page. This app's own address: https, a host in TRUSTED_HOSTS,
-    # the app's front page (no path, query or fragment). Paddle refuses it until its domain is
-    # approved under Website approval. Required with PADDLE_API_KEY.
-    paddle_checkout_url: str = ""
+    polar_environment: Literal["sandbox", "production"] = "sandbox"
+    polar_webhook_secret: SecretStr | None = None
+    polar_price_monthly: str = ""
+    polar_price_yearly: str = ""
+    polar_api_key: SecretStr | None = None
+    polar_checkout_url: str = ""
+    polar_checkout_enabled: bool = False
     # ADR 0045 step 8: who runs Mothli, for the public pages (the terms, privacy, refunds and
-    # contact pages a visitor and Paddle's reviewers read signed out). The legal name and country
+    # contact pages a visitor and Polar's reviewers read signed out). The legal name and country
     # of the operator, and the address readers write to. Never written in the app: with any of
     # the three missing, the pages say Mothli is not open for sign-ups here, and the server
-    # refuses PADDLE_API_KEY (a deployment that can take payments must publish its terms).
+    # refuses POLAR_API_KEY (a deployment that can take payments must publish its terms).
     operator_legal_name: str = ""
     operator_country: str = ""
     operator_contact_email: str = ""
@@ -493,56 +459,41 @@ class Settings(BaseSettings):
             raise ValueError("HOSTED_STORY_MEMORY is a hosted-mode setting")
         if self.hosted_story_memory and not self.reader_conversation_jev:
             raise ValueError("story memory in hosted mode requires READER_CONVERSATION_JEV")
-        # ADR 0045 step 3: Paddle's messages. A line left empty is no secret.
-        if self.paddle_webhook_secret is not None \
-                and not self.paddle_webhook_secret.get_secret_value():
-            self.paddle_webhook_secret = None
-        for label, value in (("PADDLE_PRICE_MONTHLY", self.paddle_price_monthly),
-                             ("PADDLE_PRICE_YEARLY", self.paddle_price_yearly)):
-            if any(not _PADDLE_PRICE.fullmatch(item) for item in _items(value)):
-                raise ValueError(f"{label} must be Paddle price ids (pri_...), separated by commas")
-        if set(_items(self.paddle_price_monthly)) & set(_items(self.paddle_price_yearly)):
-            raise ValueError("PADDLE_PRICE_MONTHLY and PADDLE_PRICE_YEARLY share a price id")
-        if self.paddle_webhook_secret is not None:
+        # ADR 0045 step 3: Polar's messages. A line left empty is no secret.
+        if self.polar_webhook_secret is not None \
+                and not self.polar_webhook_secret.get_secret_value():
+            self.polar_webhook_secret = None
+        for label, value in (("POLAR_PRICE_MONTHLY", self.polar_price_monthly),
+                             ("POLAR_PRICE_YEARLY", self.polar_price_yearly)):
+            if any(not _POLAR_PRICE.fullmatch(item) for item in _items(value)):
+                raise ValueError(f"{label} must be Polar product UUIDs, separated by commas")
+        if set(_items(self.polar_price_monthly)) & set(_items(self.polar_price_yearly)):
+            raise ValueError("POLAR_PRICE_MONTHLY and POLAR_PRICE_YEARLY share a price id")
+        if self.polar_webhook_secret is not None:
             if not hosted:
-                raise ValueError("PADDLE_WEBHOOK_SECRET is a hosted-mode setting")
-            if not _PADDLE_SECRET.fullmatch(self.paddle_webhook_secret.get_secret_value()):
-                raise ValueError("PADDLE_WEBHOOK_SECRET must be the notification destination's "
-                                 "secret key as Paddle shows it (pdl_ntfset_...)")
+                raise ValueError("POLAR_WEBHOOK_SECRET is a hosted-mode setting")
+            if not _POLAR_SECRET.fullmatch(self.polar_webhook_secret.get_secret_value()):
+                raise ValueError("POLAR_WEBHOOK_SECRET must be the notification destination's "
+                                 "secret key as Polar shows it (whsec_...)")
             missing = [name for name, value in (
                 ("HOSTED_BILLING_DSN", self.hosted_billing_dsn),
-                ("PADDLE_PRICE_MONTHLY or PADDLE_PRICE_YEARLY", self.paddle_prices()))
+                ("POLAR_PRICE_MONTHLY or POLAR_PRICE_YEARLY", self.polar_prices()))
                 if not value]
             if missing:
-                raise ValueError("Paddle's messages require " + ", ".join(missing))
-        # ADR 0045 step 4: Paddle's API. A line left empty is no key.
-        if self.paddle_api_key is not None and not self.paddle_api_key.get_secret_value():
-            self.paddle_api_key = None
-        if self.paddle_api_key is not None:
-            if self.paddle_webhook_secret is None:
-                raise ValueError("PADDLE_API_KEY requires PADDLE_WEBHOOK_SECRET (Paddle's "
-                                 "messages are what make a subscriber paying)")
-            if not _PADDLE_API_KEY[self.paddle_environment].fullmatch(
-                    self.paddle_api_key.get_secret_value()):
-                raise ValueError("PADDLE_API_KEY must be an API key from Paddle's "
-                                 f"{self.paddle_environment} (PADDLE_ENVIRONMENT), as Paddle "
-                                 "shows it")
-        if self.paddle_client_token:
-            if self.paddle_api_key is None:
-                raise ValueError("PADDLE_CLIENT_TOKEN requires PADDLE_API_KEY (the server makes "
-                                 "every checkout)")
-            if not _PADDLE_CLIENT_TOKEN[self.paddle_environment].fullmatch(
-                    self.paddle_client_token):
-                raise ValueError("PADDLE_CLIENT_TOKEN must be a client-side token from Paddle's "
-                                 f"{self.paddle_environment} (PADDLE_ENVIRONMENT), as Paddle "
-                                 "shows it")
-        if self.paddle_checkout_url and self.paddle_api_key is None:
-            raise ValueError("PADDLE_CHECKOUT_URL requires PADDLE_API_KEY (the server makes "
-                             "every checkout)")
-        if self.paddle_api_key is not None and not self.paddle_checkout_url:
-            raise ValueError("PADDLE_API_KEY requires PADDLE_CHECKOUT_URL (Mothli's own page for "
-                             "Paddle's payment links; without it they go to the account's "
-                             "default page)")
+                raise ValueError("Polar's messages require " + ", ".join(missing))
+        # ADR 0045 step 4: Polar's API. A line left empty is no key.
+        if self.polar_api_key is not None and not self.polar_api_key.get_secret_value():
+            self.polar_api_key = None
+        if self.polar_checkout_enabled and self.polar_api_key is None:
+            raise ValueError("POLAR_CHECKOUT_ENABLED requires POLAR_API_KEY")
+        if self.polar_api_key is not None:
+            if not re.fullmatch(r"polar_oat_[A-Za-z0-9_-]{16,500}",
+                                self.polar_api_key.get_secret_value()):
+                raise ValueError("POLAR_API_KEY must be a Polar organization token")
+            if self.polar_webhook_secret is None:
+                raise ValueError("POLAR_API_KEY requires POLAR_WEBHOOK_SECRET")
+            if not self.polar_checkout_url:
+                raise ValueError("POLAR_API_KEY requires POLAR_CHECKOUT_URL")
         # ADR 0045 step 8: the operator's details, as the public pages print them.
         self.operator_legal_name = self.operator_legal_name.strip()
         self.operator_country = self.operator_country.strip()
@@ -559,8 +510,8 @@ class Settings(BaseSettings):
                 or _PLACEHOLDER in self.operator_contact_email.upper()):
             raise ValueError("OPERATOR_CONTACT_EMAIL must be one email address that readers "
                              "can write to")
-        if self.paddle_api_key is not None and not self.operator_published():
-            raise ValueError("PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
+        if self.polar_api_key is not None and not self.operator_published():
+            raise ValueError("POLAR_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
                              "OPERATOR_CONTACT_EMAIL (a server that can take payments must "
                              "publish who runs it in its terms)")
         self._check_stores()
@@ -570,15 +521,15 @@ class Settings(BaseSettings):
         hosts = self.trusted_host_values()
         if not hosts or "*" in hosts:
             raise ValueError("hosted mode requires an explicit TRUSTED_HOSTS allowlist")
-        if self.paddle_checkout_url:
-            page = urlsplit(self.paddle_checkout_url)
+        if self.polar_checkout_url:
+            page = urlsplit(self.polar_checkout_url)
             if (page.scheme != "https" or not page.hostname or page.username or page.password
                     or page.port is not None or page.path not in ("", "/") or page.query
-                    or page.fragment or "?" in self.paddle_checkout_url
-                    or "#" in self.paddle_checkout_url
-                    or any(character.isspace() for character in self.paddle_checkout_url)
+                    or page.fragment or "?" in self.polar_checkout_url
+                    or "#" in self.polar_checkout_url
+                    or any(character.isspace() for character in self.polar_checkout_url)
                     or page.hostname not in {host.casefold() for host in hosts}):
-                raise ValueError("PADDLE_CHECKOUT_URL must be this app's own front page: "
+                raise ValueError("POLAR_CHECKOUT_URL must be this app's own front page: "
                                  "https://, a host in TRUSTED_HOSTS, no path, query or fragment")
 
         required = {
@@ -902,10 +853,10 @@ class Settings(BaseSettings):
         (ADR 0059 part 7). Hosted mode tells the clients at sign-in (``GET /api/auth/session``)."""
         return self.deployment_mode == "hosted" and self.hosted_history_import
 
-    def paddle_prices(self) -> frozenset[str]:
-        """Mothli's own Paddle price ids, monthly and yearly, old and current: a message about
+    def polar_prices(self) -> frozenset[str]:
+        """Mothli's own Polar price ids, monthly and yearly, old and current: a message about
         any other price is not Mothli's (ADR 0045 step 3)."""
-        return frozenset(_items(self.paddle_price_monthly) + _items(self.paddle_price_yearly))
+        return frozenset(_items(self.polar_price_monthly) + _items(self.polar_price_yearly))
 
     def _store_values(self, store: str) -> dict[str, str]:
         names = APPLE_SETTINGS if store == "apple" else GOOGLE_SETTINGS

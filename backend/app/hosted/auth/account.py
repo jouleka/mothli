@@ -5,7 +5,7 @@ stops its background work; from then on every reader route refuses it (``tenant/
 ``_session``). Signing in again within the 30 days gives only the choice to keep the account or
 sign out. The erasure itself is the daily purge (``app/hosted/purge.py``), under its own role.
 
-A reader paying through Paddle is never charged again once they ask (ADR 0045 step 7): see
+A reader paying through Polar is never charged again once they ask (ADR 0045 step 7): see
 ``delete_account``. Coming back within the 30 days keeps the account and leaves the plan ending
 at the period's end; "Keep my plan" (``POST /api/billing/keep``) is what renews it again.
 """
@@ -99,8 +99,8 @@ async def export_account(request: Request, _guard: None = Depends(_owner_input_g
 
 
 def _billing(settings) -> str | None:
-    """The billing role's address where this server manages Paddle plans, else None."""
-    if settings.paddle_api_key is None or settings.hosted_billing_dsn is None:
+    """The billing role's address where this server manages Polar plans, else None."""
+    if settings.polar_api_key is None or settings.hosted_billing_dsn is None:
         return None
     return settings.hosted_billing_dsn.get_secret_value()
 
@@ -118,9 +118,9 @@ async def delete_owner_account(state, owner_id: OwnerId, *, now, operator: bool 
 
     A paying reader is never charged again (ADR 0045 step 7): before the account is marked, the
     cancel of their plan at the end of the period paid for is recorded as owed to them, and once
-    it is marked that cancel is asked of Paddle through the code "Cancel my plan" runs. Paddle
+    it is marked that cancel is asked of Polar through the code "Cancel my plan" runs. Polar
     unreachable, slow or refusing changes nothing here: the owed mark stays and the regular check
-    asks again every hour until Paddle's answer brings the scheduled end. A reader with no live
+    asks again every hour until Polar's answer brings the scheduled end. A reader with no live
     plan (a gift only, new, ended, or already cancelled) costs no call."""
     settings = state.settings
     tenant = state.tenant_repository
@@ -141,8 +141,8 @@ async def delete_owner_account(state, owner_id: OwnerId, *, now, operator: bool 
         return None
     await tenant.cancel_owner_jobs(owner_id)
     if billing is not None:
-        await run_in_threadpool(subscribe.cancel_owed, billing, subscribe.paddle_api_for(state),
-                                settings.paddle_prices(), owner_id.value)
+        await run_in_threadpool(subscribe.cancel_owed, billing, subscribe.polar_api_for(state),
+                                settings.polar_prices(), owner_id.value)
     return erase_after
 
 

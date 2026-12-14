@@ -1,4 +1,4 @@
-"""Gifts: the owner's own account and test accounts as paying readers without Paddle (ADR 0045
+"""Gifts: the owner's own account and test accounts as paying readers without Polar (ADR 0045
 section 8, step 2; ADR 0046), on real PostgreSQL.
 
 A gift is written only by the operator's command (``python -m app.hosted.plans``), through

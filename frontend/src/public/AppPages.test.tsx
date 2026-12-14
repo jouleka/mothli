@@ -1,12 +1,12 @@
 /** The public pages once the apps sell the plan too: what the terms, privacy, refunds and contact
  * pages say about buying from Apple or Google, and the pages as the apps open them (`?app=1`):
- * no site navigation, no word of buying on the web or of Paddle, and nothing that leads to the
+ * no site navigation, no word of buying on the web or of Polar, and nothing that leads to the
  * web's checkout, prices or sign-in; what is left is whole for someone who bought in a store.
- * Without the query, the pages keep their header, footer, links and Paddle's words. */
+ * Without the query, the pages keep their header, footer, links and Polar's words. */
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
-import { PADDLE_LINKS, STORE_LINKS, UPDATED } from "./legal";
+import { STORE_LINKS, UPDATED } from "./legal";
 import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { PublicPage, TITLES, forgetSite } from "./PublicPage";
 import type { Site } from "./site";
@@ -16,9 +16,9 @@ const PAGES = Object.keys(PAGE_PATHS) as PublicPageName[];
 const SITE: Site = { operator: OPERATOR, plan: { currency: "USD", monthly: "1299", yearly: "7999" }, writer: "OpenAI" };
 /** Links the words may carry in the apps: the stores', mail, and the pages themselves. */
 const APP_OUT = new Set<string>(Object.values(STORE_LINKS));
-/** What an app's page may never say: a price, the web's checkout or front page, Paddle, or
+/** What an app's page may never say: a price, the web's checkout or front page, Polar, or
  * buying anywhere but the store. */
-const NEVER_IN_APP = /paddle|checkout|front page|\b(buy|bought|buying|sells?|sold|pay|paid)\b[^.]*\bon the web\b|[$€£]\s?\d|\d\s?(USD|EUR|GBP)\b|\ba month,|\ba year,/i;
+const NEVER_IN_APP = /polar|checkout|front page|\b(buy|bought|buying|sells?|sold|pay|paid)\b[^.]*\bon the web\b|[$€£]\s?\d|\d\s?(USD|EUR|GBP)\b|\ba month,|\ba year,/i;
 const NEVER_IN_APP_AS_WRITTEN = /Sign in|Choose (monthly|yearly)|Keep my plan|Your account if/;
 
 beforeEach(() => {
@@ -57,8 +57,8 @@ describe("the words about buying in the apps", () => {
     const said = text(container);
     for (const line of [
       "You can buy the plan on the web, in the Mothli app for iPhone and iPad, or in the Mothli app for Android. It’s one plan: wherever you buy it, it works wherever you sign in to Mothli. Before you pay, you’re shown its price and whether it renews every month or every year.",
-      // Paddle's words for the web stay.
-      "On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the seller. Paddle’s buyer terms apply to your payment, your tax and your receipts.",
+      // Polar's words for the web stay.
+      "On the web, Polar sells the plan to you on our behalf. When you pay, you buy from Polar, which is the seller. Polar’s buyer terms apply to your payment, your tax and your receipts.",
       "In the iPhone and iPad app, you buy the plan through the App Store, and Apple bills it to your Apple Account. In the Android app, you buy it through Google Play, and Google Play bills you.",
       "Your plan renews by itself at the end of each month or year until you cancel it.",
       "A plan is changed and cancelled where you bought it.",
@@ -85,8 +85,8 @@ describe("the words about buying in the apps", () => {
       // Deleting the account stops a plan renewing only where it was bought on the web.
       "If you bought the plan on the web, deleting your account stops it from renewing. After the 30 days we erase your plan’s details with everything else.",
       "If you bought the plan in the Mothli app, deleting your account doesn’t stop it from renewing. A plan from Apple or Google keeps renewing until you cancel it in your App Store or Google Play subscriptions.",
-      // Paddle's words stay.
-      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Paddle to delete them.",
+      // Polar's words stay.
+      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Polar to delete them.",
     ]) expect(said).toContain(line);
     // Catches: "deleting your account stops it from renewing" said of every plan.
     expect(said).not.toContain("If you’re on the plan, deleting your account stops it from renewing");
@@ -94,12 +94,12 @@ describe("the words about buying in the apps", () => {
   });
 
   // Catches: Google said to decide every refund (it does only in the first 48 hours; after that
-  // the developer does), or the Paddle words lost from the web's page.
-  test("refunds: Paddle on the web, Apple, Google Play for 48 hours and then us, and what a refund does", async () => {
+  // the developer does), or the Polar words lost from the web's page.
+  test("refunds: Polar on the web, Apple, Google Play for 48 hours and then us, and what a refund does", async () => {
     const said = text((await opened("refunds")).container);
     for (const line of [
-      "On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app, refunds go through Apple or Google Play. Here’s how it works.",
-      "For a plan bought on the web, refunds are decided by Paddle",
+      "On the web, Polar handles payments for Mothli and sells the plan on our behalf. So refunds are handled by Polar, under Polar’s own terms. For a plan bought in the Mothli app, refunds go through Apple or Google Play. Here’s how it works.",
+      "For a plan bought on the web, refunds are decided by Polar",
       "For a plan bought in the iPhone or iPad app, refunds are decided by Apple. To ask for one, go to reportaproblem.apple.com.",
       "For a plan bought in the Android app, Google Play decides refunds in the first 48 hours after a payment. To ask for one, use Google Play’s refund request. After 48 hours, write to us at hello@reader.example and we decide.",
       "When a payment for your plan is refunded in full, the plan it paid for ends",
@@ -108,7 +108,6 @@ describe("the words about buying in the apps", () => {
     expect(screen.getByRole("link", { name: "reportaproblem.apple.com" }).getAttribute("href")).toBe("https://reportaproblem.apple.com");
     expect(screen.getByRole("link", { name: "Google Play’s refund request" }).getAttribute("href"))
       .toBe("https://support.google.com/googleplay/answer/15574897");
-    expect(screen.getByRole("link", { name: "Paddle’s refund policy" }).getAttribute("href")).toBe(PADDLE_LINKS.refundPolicy);
     expect(said).not.toMatch(/\bwe (will|’ll|'ll) refund|refund (it|you) in full|no questions asked/i);
   });
 
@@ -116,7 +115,7 @@ describe("the words about buying in the apps", () => {
     const said = text((await opened("contact")).container);
     expect(said).toContain(
       "If you bought the plan in the Mothli app, your receipt comes from Apple or Google, and they help with its payments. Our refunds page explains who decides a refund and how to ask for one.");
-    expect(said).toContain("Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also help you directly at paddle.net.");
+    expect(said).toContain("Polar sells the plan on our behalf. For a receipt, a payment or a refund, Polar can also help you directly at support@polar.sh.");
     expect(said).not.toContain("payments and refunds");
   });
 });
@@ -130,10 +129,10 @@ describe("as the apps open them (?app=1)", () => {
 
   // Catches: anything in an app's web view that leads to the web's checkout, prices or sign-in
   // (the front page, the header's home link, "Back to Mothli", the footer, the guides), or any
-  // word of buying on the web or of Paddle (its links too).
-  test.each(PAGES)("%s: no navigation, no word of the web's plan or Paddle, and only the stores' links", async (page) => {
+  // word of buying on the web or of Polar (its links too).
+  test.each(PAGES)("%s: no navigation, no word of the web's plan or Polar, and only the stores' links", async (page) => {
     const web = text((await opened(page)).container);
-    expect(web).toMatch(/Paddle/);
+    expect(web).toMatch(/Polar/);
     cleanup();
     forgetSite();
     const { container } = await opened(page, "?app=1");
@@ -144,7 +143,7 @@ describe("as the apps open them (?app=1)", () => {
     expect(screen.getByText("Mothli", { selector: ".st-brand span" })).toBeTruthy();
     expect(app).not.toMatch(NEVER_IN_APP);
     expect(app).not.toMatch(NEVER_IN_APP_AS_WRITTEN);
-    expect(container.innerHTML).not.toMatch(/paddle/i);
+    expect(container.innerHTML).not.toMatch(/polar/i);
     for (const href of hrefs(container)) {
       const ok = href === "#page-main" || href === `mailto:${OPERATOR.contact_email}` || APP_OUT.has(href)
         || Object.values(PAGE_PATHS).some((path) => href === `${path}?app=1`);
@@ -153,7 +152,7 @@ describe("as the apps open them (?app=1)", () => {
     expect(await axeAA(container)).toHaveNoViolations();
   });
 
-  // Catches: a section dropped from the app's page along with Paddle's words.
+  // Catches: a section dropped from the app's page along with Polar's words.
   test.each(PAGES)("%s: every section of the web's page is on the app's", async (page) => {
     const sections = (root: Element) => Array.from(root.querySelectorAll("h1, h2")).map((heading) => heading.textContent);
     const web = sections((await opened(page)).container);

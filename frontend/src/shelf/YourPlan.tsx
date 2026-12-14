@@ -1,6 +1,6 @@
 /** Hosted mode: the plan part of the account sheet (ADR 0045 section 6), from the server's
  * `GET /api/billing/plan`. Where the reader stands, in a line, and what they can do about it:
- * "See the plan" (the plan sheet), "Update payment details" (Paddle's customer portal in a new
+ * "See the plan" (the plan sheet), "Update payment details" (Polar's customer portal in a new
  * tab; the link is never kept), "Cancel my plan" with one confirmation, and "Keep my plan". The
  * cancel button is never hidden behind anything. A server that cannot open a checkout, or cannot
  * manage plans, shows the line and no button that would lead nowhere. A plan bought in the Mothli
@@ -21,7 +21,7 @@ export const ACCOUNT_PLAN_LINES = {
   new: "Talking with Mothli comes with the plan, whenever you’d like to start. Your books stay free, always.",
   endedPlan: "Your plan has ended. Your books stay free, always.",
   onPlan: "You’re on the plan.",
-  retrying: "Your last payment didn’t go through. Paddle will try again, or you can update your card here.",
+  retrying: "Your last payment didn’t go through. Polar will try again, or you can update your card here.",
   wontRenew: "Your plan won’t renew.",
   gift: "Mothli is on the house for you. Enjoy!",
   giftAndPlan:
@@ -126,9 +126,9 @@ function stillRuns(source: Pick<PlanSource, "renews" | "next_date" | "retrying">
 }
 
 /** The reader's plan from Apple or Google, from the server's optional `sources`: the store that
- * pays (`paid_by`), or, where someone else pays (Paddle, a gift) or the server does not say, a
+ * pays (`paid_by`), or, where someone else pays (Polar, a gift) or the server does not say, a
  * store's plan that still runs by its own fields. A store's plan that has lapsed is never the
- * reader's plan: a Paddle payer keeps Paddle's lines alone. From `paid_by` alone where it names a
+ * reader's plan: a Polar payer keeps Polar's lines alone. From `paid_by` alone where it names a
  * store without a source; null where the server says neither, as every server did before the apps
  * sold the plan. */
 export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | undefined, now = new Date()): StorePlan | null {
@@ -188,7 +188,7 @@ export function StoreDeletingLine({ store }: { store: StorePlan }) {
 /** The server's own refusals of a change, each with a kind line; nothing on screen changes. */
 export const PLAN_REFUSED: Record<string, string> = {
   try_again_soon: "Your plan is renewing right now. Please try again in a few minutes.",
-  paddle_unavailable: "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute.",
+  polar_unavailable: "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute.",
 };
 
 /** A day in the reader's own time zone, written as on every plan screen: "3 December" (the year
@@ -263,7 +263,7 @@ export function YourPlan({
   } else if (plan.payment_retrying) lines.push(ACCOUNT_PLAN_LINES.retrying);
   else if (plan.cancel_scheduled) lines.push(day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew);
   else lines.push(plan.plan === "monthly" || plan.plan === "yearly" ? renews(plan.plan, day) : ACCOUNT_PLAN_LINES.onPlan);
-  // Under a gift, or beside a plan of Paddle's: the store's plan too, and where to manage it.
+  // Under a gift, or beside a plan of Polar's: the store's plan too, and where to manage it.
   if (store && (gift || plan.subscribed)) lines.push(...storeLines(store));
 
   const change = async (cancel: boolean) => {
@@ -286,7 +286,7 @@ export function YourPlan({
     setProblem(null);
     setPortalLink(null);
     // Opened now, while the tap still counts, so the browser does not block it; pointed at
-    // Paddle once the server answers. The link is never kept.
+    // Polar once the server answers. The link is never kept.
     const tab = window.open("", "_blank");
     if (tab) tab.opener = null;
     try {

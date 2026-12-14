@@ -989,6 +989,7 @@
               {
                 "enum": [
                   "gift",
+                  "polar",
                   "paddle",
                   "apple",
                   "google"
@@ -1129,6 +1130,7 @@
           "provider": {
             "enum": [
               "gift",
+              "polar",
               "paddle",
               "apple",
               "google"
@@ -3172,7 +3174,8 @@
     },
     "/api/billing/payment-link": {
       "get": {
-        "operationId": "payment_link_api_billing_payment_link_get",
+        "deprecated": true,
+        "operationId": "retired_link_api_billing_payment_link_get",
         "responses": {
           "200": {
             "content": {
@@ -3183,7 +3186,7 @@
             "description": "Successful Response"
           }
         },
-        "summary": "Payment Link",
+        "summary": "Retired Link",
         "tags": [
           "hosted-billing"
         ]

@@ -19,15 +19,15 @@ import pytest
 
 from tests.hosted.test_deploy import DEPLOY, load_roles
 
-PRICE_MONTHLY = "pri_" + "a" * 26
-PRICE_YEARLY = "pri_" + "b" * 26
+PRICE_MONTHLY = "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+PRICE_YEARLY = "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
 ARGS = ["--no-prompt", "--domain", "reader.example.org",
         "--oidc-issuer", "https://issuer.example.org/", "--oidc-client-id", "mothli-test",
         "--operator-name", "Test Operator", "--operator-country", "Testland",
-        "--operator-email", "contact@example.org", "--paddle-environment", "sandbox",
-        "--paddle-price-monthly", PRICE_MONTHLY, "--paddle-price-yearly", PRICE_YEARLY,
+        "--operator-email", "contact@example.org", "--polar-environment", "sandbox",
+        "--polar-price-monthly", PRICE_MONTHLY, "--polar-price-yearly", PRICE_YEARLY,
         "--r2-endpoint", "https://r2.example.org"]
-PUBLIC_PREFIX = re.compile(r"^(pdl_[a-z]+_(apikey_)?|test_|live_|AGE-SECRET-KEY-1|eyJ)")
+PUBLIC_PREFIX = re.compile(r"^(polar_oat_|whsec_|AGE-SECRET-KEY-1|eyJ)")
 # Shaped like a Cloudflare tunnel token (base64 of JSON, so it starts eyJ); not a real one.
 TUNNEL = "eyJhIjoi" + "Q7xT2mPz9" * 14 + "fQ=="
 # What the owner pasted twice on 2026-11-24 instead of the secret.
@@ -127,15 +127,15 @@ def test_generated_values_pass_the_deployments_own_rules(checkout: Path) -> None
         assert rule.fullmatch(value), name
     assert len(set(passwords.values())) == len(passwords)
     assert len(base64.b64decode(app["HOSTED_STORAGE_FILESYSTEM_KEY"], validate=True)) == 32
-    # The values that are not secret, as given; Paddle's checkout page waits for its key.
+    # The values that are not secret, as given; Polar's checkout page waits for its key.
     assert env["MOTHLI_DOMAIN"] == "reader.example.org"
     assert env["MOTHLI_BACKUP_S3_ENDPOINT"] == "https://r2.example.org"
     assert app["OIDC_ISSUER"] == "https://issuer.example.org/"
     assert app["OPERATOR_CONTACT_EMAIL"] == "contact@example.org"
-    assert app["PADDLE_PRICE_MONTHLY"] == PRICE_MONTHLY
-    assert app["PADDLE_API_KEY"] == "" and app["PADDLE_WEBHOOK_SECRET"] == ""
-    assert "PADDLE_CHECKOUT_URL" not in app
-    assert "\n# PADDLE_CHECKOUT_URL=https://reader.example.org/\n" in (
+    assert app["POLAR_PRICE_MONTHLY"] == PRICE_MONTHLY
+    assert app["POLAR_API_KEY"] == "" and app["POLAR_WEBHOOK_SECRET"] == ""
+    assert "POLAR_CHECKOUT_URL" not in app
+    assert "\n# POLAR_CHECKOUT_URL=https://reader.example.org/\n" in (
         checkout / "deploy" / "app.env").read_text(encoding="utf-8")
 
 
@@ -166,7 +166,7 @@ def test_check_names_what_is_missing_and_prints_no_value(checkout: Path) -> None
     assert result.returncode == 1
     start = result.stdout.split("Needed later", 1)[0]
     assert "CLOUDFLARE_TUNNEL_TOKEN" in start and "OIDC_CLIENT_SECRET" in start
-    for name in ("MOTHLI_BACKUP_ACCESS_KEY_ID", "MOTHLI_BACKUP_ENCRYPTION_KEY", "PADDLE_API_KEY",
+    for name in ("MOTHLI_BACKUP_ACCESS_KEY_ID", "MOTHLI_BACKUP_ENCRYPTION_KEY", "POLAR_API_KEY",
                  "TYPESAFE_API_KEY", "OPENAI_API_KEY"):
         assert name in result.stdout.split("Needed later", 1)[1]
     assert "POSTGRES_PASSWORD" not in result.stdout
@@ -190,36 +190,36 @@ def test_check_names_what_is_missing_and_prints_no_value(checkout: Path) -> None
 
 def test_set_takes_a_piped_value_and_never_shows_it(checkout: Path) -> None:
     assert run(checkout, *ARGS).returncode == 0
-    secret = "pdl_ntfset_" + "q7" * 12
-    result = run(checkout, "set", "PADDLE_WEBHOOK_SECRET", stdin=f"  {secret}\r\n")
+    secret = "whsec_" + "q7" * 12
+    result = run(checkout, "set", "POLAR_WEBHOOK_SECRET", stdin=f"  {secret}\r\n")
     assert result.returncode == 0, result.stderr
     assert "looks right" in result.stdout
-    assert values(checkout / "deploy" / "app.env")["PADDLE_WEBHOOK_SECRET"] == secret
+    assert values(checkout / "deploy" / "app.env")["POLAR_WEBHOOK_SECRET"] == secret
     assert_no_secret_in(result.stdout + result.stderr, checkout, secret)
 
     # Kept without --replace; replaced with it.
-    other = "pdl_ntfset_" + "z9" * 12
-    kept = run(checkout, "set", "PADDLE_WEBHOOK_SECRET", stdin=other)
+    other = "whsec_" + "z9" * 12
+    kept = run(checkout, "set", "POLAR_WEBHOOK_SECRET", stdin=other)
     assert kept.returncode == 0 and "kept" in kept.stdout
-    assert values(checkout / "deploy" / "app.env")["PADDLE_WEBHOOK_SECRET"] == secret
-    replaced = run(checkout, "set", "PADDLE_WEBHOOK_SECRET", "--replace", stdin=other)
+    assert values(checkout / "deploy" / "app.env")["POLAR_WEBHOOK_SECRET"] == secret
+    replaced = run(checkout, "set", "POLAR_WEBHOOK_SECRET", "--replace", stdin=other)
     assert replaced.returncode == 0
-    assert values(checkout / "deploy" / "app.env")["PADDLE_WEBHOOK_SECRET"] == other
+    assert values(checkout / "deploy" / "app.env")["POLAR_WEBHOOK_SECRET"] == other
     assert_no_secret_in(kept.stdout + kept.stderr + replaced.stdout + replaced.stderr,
                         checkout, secret, other)
 
     # A key of the wrong kind is not written, and is named by its kind only.
-    wrong = "pdl_live_apikey_" + "w4" * 10
-    refused = run(checkout, "set", "PADDLE_API_KEY", stdin=wrong)
+    wrong = "invalid_" + "w4" * 10
+    refused = run(checkout, "set", "POLAR_API_KEY", stdin=wrong)
     assert refused.returncode == 1
-    assert "PADDLE_API_KEY was not written" in refused.stderr and "sandbox" in refused.stderr
+    assert "POLAR_API_KEY was not written" in refused.stderr and "organization token" in refused.stderr
     assert_no_secret_in(refused.stdout + refused.stderr, checkout, wrong)
-    assert values(checkout / "deploy" / "app.env")["PADDLE_API_KEY"] == ""
-    assert "PADDLE_CHECKOUT_URL" not in values(checkout / "deploy" / "app.env")
-    right = "pdl_sdbx_apikey_" + "r5" * 10
-    assert run(checkout, "set", "PADDLE_API_KEY", stdin=right).returncode == 0
-    # With the key in, Paddle's checkout page is turned on.
-    assert values(checkout / "deploy" / "app.env")["PADDLE_CHECKOUT_URL"] == (
+    assert values(checkout / "deploy" / "app.env")["POLAR_API_KEY"] == ""
+    assert "POLAR_CHECKOUT_URL" not in values(checkout / "deploy" / "app.env")
+    right = "polar_oat_" + "r5" * 10
+    assert run(checkout, "set", "POLAR_API_KEY", stdin=right).returncode == 0
+    # With the key in, Polar's checkout page is turned on.
+    assert values(checkout / "deploy" / "app.env")["POLAR_CHECKOUT_URL"] == (
         "https://reader.example.org/")
 
 
@@ -246,7 +246,7 @@ def test_cron_show_prints_the_six_lines_with_this_checkouts_path(checkout: Path)
     assert len(lines) == 6
     assert lines[0].startswith("0 3 * * * cd '") and "deploy/backup.sh" in lines[0]
     assert lines[1].startswith("0 4 * * * cd '") and "run --rm purge" in lines[1]
-    assert lines[2].startswith("30 * * * * cd '") and "app.hosted.paddle_check" in lines[2]
+    assert lines[2].startswith("30 * * * * cd '") and "app.hosted.polar_check" in lines[2]
     # ADR 0055: the hourly sweep of links nobody accepted, in its own container and role.
     assert lines[3].startswith("15 * * * * cd '") and \
         "run --rm identity-ops python -m app.hosted.identities sweep-pending" in lines[3]
@@ -263,7 +263,8 @@ def test_cron_show_prints_the_six_lines_with_this_checkouts_path(checkout: Path)
         assert "~/mothli" not in line and checkout.name in line
         # Each job runs through report.sh, and its output still goes to its own log.
         assert f"&& deploy/report.sh {job} -- " in line
-        assert f">> deploy/backups/{job}.log 2>&1 #" in line
+        log = "polar-check" if job == "paddle-check" else job
+        assert f">> deploy/backups/{log}.log 2>&1 #" in line
 
 
 @pytest.mark.skipif(sys.platform == "win32", reason="the stand-in crontab is a shell script")
@@ -351,7 +352,7 @@ def test_worker_on_needs_both_ai_keys_and_changes_only_its_line(checkout: Path) 
 def test_set_refuses_the_command_pasted_in_place_of_a_secret(checkout: Path) -> None:
     assert run(checkout, *ARGS).returncode == 0
     before = [(checkout / "deploy" / name).read_bytes() for name in (".env", "app.env")]
-    for name in ("OIDC_CLIENT_SECRET", "CLOUDFLARE_TUNNEL_TOKEN", "PADDLE_API_KEY"):
+    for name in ("OIDC_CLIENT_SECRET", "CLOUDFLARE_TUNNEL_TOKEN", "POLAR_API_KEY"):
         pasted = THE_COMMAND.replace("OIDC_CLIENT_SECRET", name)
         result = run(checkout, "set", name, stdin=f"{pasted}\n")
         assert result.returncode == 1

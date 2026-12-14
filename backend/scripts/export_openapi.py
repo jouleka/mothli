@@ -3,7 +3,7 @@
 The iOS and Android apps generate their API types from this document. It is never served: hosted
 mode keeps ``/openapi.json`` off (``EXPOSE_API_DOCS``). It is built here, without a server or a
 database, from the app exactly as hosted mode mounts it, with every switchable router on (native
-sign-in, Paddle's routes, the store purchase route), and committed at
+sign-in, Polar's routes, the store purchase route), and committed at
 ``backend/contract/openapi.hosted.json``. CI fails when a route change is not reflected in the
 committed file, and refuses a pull request that breaks what a released app relies on (see
 ``breaking_changes``).
@@ -56,17 +56,17 @@ def _placeholders() -> dict:
         # ADR 0047: the apps' sign-in and launch configuration exist only with these.
         "oidc_native_client_id": "openapi-export-native",
         "native_attempt_key": base64.b64encode(b"\0" * 32).decode("ascii"),
-        # ADR 0045: Paddle's message route and its four writes exist only with these.
+        # ADR 0045: Polar's message route and its four writes exist only with these.
         "operator_legal_name": "Placeholder Operator",
         "operator_country": "Placeholder",
         "operator_contact_email": "contact@reader.invalid",
-        "paddle_environment": "sandbox",
-        "paddle_webhook_secret": "pdl_ntfset_" + "placeholder" * 3,
-        "paddle_price_monthly": "pri_" + "a" * 26,
-        "paddle_price_yearly": "pri_" + "b" * 26,
-        "paddle_api_key": "_".join(("pdl", "sdbx", "apikey", "placeholder" * 4)),
-        "paddle_client_token": "test_" + "placeholder" * 2,
-        "paddle_checkout_url": "https://reader.invalid/",
+        "polar_environment": "sandbox",
+        "polar_webhook_secret": "whsec_" + "placeholder" * 4,
+        "polar_price_monthly": "00000000-1111-2222-3333-444444444444",
+        "polar_price_yearly": "00000000-1111-2222-3333-555555555555",
+        "polar_api_key": "polar_oat_" + "placeholder" * 4,
+        "polar_checkout_enabled": True,
+        "polar_checkout_url": "https://reader.invalid/",
         # ADR 0058: the store purchase route exists only with a store's settings. No key file
         # is read: that happens at startup, and no lifespan runs here.
         "apple_iap_issuer_id": "00000000-0000-4000-8000-000000000000",

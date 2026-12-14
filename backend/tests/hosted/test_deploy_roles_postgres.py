@@ -126,22 +126,22 @@ def test_one_grant_more_or_less_refuses_and_the_script_restores_exactly(provisio
         ("REVOKE DELETE ON chapter_notes FROM {}", purge, check_purge, PurgeConfigurationError),
         ("REVOKE EXECUTE ON FUNCTION companion_platform_reserve(numeric,numeric) FROM {}", tenant,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
-        # ADR 0045 step 3: the billing role, which only Paddle's message route uses, has no
+        # ADR 0045 step 3: the billing role, which only Polar's message route uses, has no
         # startup check of its own; the deployment's check holds it to its list both ways.
         ("GRANT SELECT ON users TO {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
-        ("GRANT DELETE ON paddle_events TO {}", billing,
+        ("GRANT DELETE ON polar_events TO {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
         ("REVOKE UPDATE ON reader_plans FROM {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
-        ("REVOKE EXECUTE ON FUNCTION paddle_reader(text,uuid) FROM {}", billing,
+        ("REVOKE EXECUTE ON FUNCTION polar_reader(text,uuid) FROM {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
         # Step 4: its checkouts, never deleted by it, and the regular check's list.
-        ("GRANT DELETE ON paddle_checkouts TO {}", billing,
+        ("GRANT DELETE ON polar_checkouts TO {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
-        ("REVOKE UPDATE ON paddle_checkouts FROM {}", billing,
+        ("REVOKE UPDATE ON polar_checkouts FROM {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
-        ("REVOKE EXECUTE ON FUNCTION paddle_plans_to_check(integer) FROM {}", billing,
+        ("REVOKE EXECUTE ON FUNCTION polar_plans_to_check(integer) FROM {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
         # ADR 0058 (migration 0054): the store subscriptions. The billing role writes them,
         # removes one that moves or is replaced, and never empties the table; a reader's

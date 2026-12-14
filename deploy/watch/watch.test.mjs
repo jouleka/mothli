@@ -86,11 +86,11 @@ test("a failure emails at once, then at most every 6 hours, then once when it wo
     state = d.next;
   }
   assert.equal(mails.length, 2); // hours 1 and 7
-  assert.equal(mails[0].subject, "Mothli: the hourly Paddle check failed");
-  assert.match(mails[0].text, /tail -n 5 deploy\/backups\/paddle-check\.log/);
+  assert.equal(mails[0].subject, "Mothli: the hourly Polar check failed");
+  assert.match(mails[0].text, /tail -n 5 deploy\/backups\/polar-check\.log/);
   assert.match(mails[1].text, /failing since 2026-11-24 04:00 UTC \(6 hours ago\)/);
   const back = decideReport("paddle-check", state, "ok", "", T0 + 9 * HOUR);
-  assert.equal(back.mail.subject, "Mothli: the hourly Paddle check works again");
+  assert.equal(back.mail.subject, "Mothli: the hourly Polar check works again");
   assert.equal(decideReport("paddle-check", back.next, "ok", "", T0 + 10 * HOUR).mail, null);
 });
 
@@ -114,9 +114,9 @@ test("a failed check of the app stores says its count line and where to look", (
   assert.equal(back.mail.subject, "Mothli: the hourly check of the app stores works again");
 });
 
-test("an account held for Paddle is named in the subject", () => {
-  const d = decideReport("purge", null, "fail", "an account is waiting on Paddle", T0);
-  assert.equal(d.mail.subject, "Mothli: a deleted account is waiting on Paddle");
+test("an account held for Polar is named in the subject", () => {
+  const d = decideReport("purge", null, "fail", "an account is waiting on Polar", T0);
+  assert.equal(d.mail.subject, "Mothli: a deleted account is waiting on Polar");
 });
 
 // ---- Silence -------------------------------------------------------------------------------------
@@ -127,7 +127,7 @@ test("a job that never said ok is never quiet", () => {
   assert.equal(decideSilence("backup", failedOnly, T0 + 100 * HOUR), null);
 });
 
-test("quiet jobs: 26 hours for backup and purge, 3 for the Paddle check, once a day", () => {
+test("quiet jobs: 26 hours for backup and purge, 3 for the Polar check, once a day", () => {
   const backup = decideReport("backup", null, "ok", "", T0).next;
   assert.equal(decideSilence("backup", backup, T0 + 25 * HOUR), null);
   const first = decideSilence("backup", backup, T0 + 26 * HOUR);
@@ -140,9 +140,9 @@ test("quiet jobs: 26 hours for backup and purge, 3 for the Paddle check, once a 
   assert.equal(decideSilence("purge", purge, T0 + 25 * HOUR), null);
   assert.ok(decideSilence("purge", purge, T0 + 26 * HOUR));
 
-  const paddle = decideReport("paddle-check", null, "ok", "", T0).next;
-  assert.equal(decideSilence("paddle-check", paddle, T0 + 2 * HOUR), null);
-  assert.ok(decideSilence("paddle-check", paddle, T0 + 3 * HOUR));
+  const polar = decideReport("paddle-check", null, "ok", "", T0).next;
+  assert.equal(decideSilence("paddle-check", polar, T0 + 2 * HOUR), null);
+  assert.ok(decideSilence("paddle-check", polar, T0 + 3 * HOUR));
 
   const sweep = decideReport("sweep-pending", null, "ok", "", T0).next;
   assert.equal(decideSilence("sweep-pending", sweep, T0 + 2 * HOUR), null);

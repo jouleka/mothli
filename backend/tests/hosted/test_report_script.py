@@ -140,14 +140,14 @@ def test_the_check_of_the_app_stores_reports_its_count_line_or_the_setting_refus
         {"path": "/report/store-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
 
 
-def test_a_held_account_is_a_failure_that_names_paddle(tmp_path, watcher):
+def test_a_held_account_is_a_failure_that_names_polar(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
     done = run(script, "purge",
                "echo 'erased 0, unfinished 0, held 1, waiting 3; editions erased 0, "
                "unfinished 0, waiting 0'; exit 1")
     assert done.returncode == 1
     assert watcher.reports[0]["path"] == "/report/purge/fail"
-    assert "waiting on Paddle" in watcher.reports[0]["body"]
+    assert "waiting on Polar" in watcher.reports[0]["body"]
 
 
 def test_other_failures_give_the_exit_status(tmp_path, watcher):

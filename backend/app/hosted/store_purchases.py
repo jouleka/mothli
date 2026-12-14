@@ -1,6 +1,6 @@
 """The plan bought in the apps: Apple's in-app purchase and Google Play Billing (ADR 0058).
 
-One plan. Bought on the web (Paddle), in the iPhone app (Apple) or in the Android app (Google),
+One plan. Bought on the web (Polar), in the iPhone app (Apple) or in the Android app (Google),
 it is the same plan and works everywhere the reader signs in (``reader_plan_state``, migration
 0054). The stores sell it and keep the money's records; Mothli asks them what each purchase is
 now (``app.hosted.store_api``) and keeps their answer in ``plan_subscriptions``, written only by
@@ -167,7 +167,7 @@ class PlanSourceOut(BaseModel):
     true, ``next_date`` null), which pays for nothing: it can be listed while ``state`` is not
     ``paying``, so the app can say the last payment did not go through."""
 
-    provider: Literal["gift", "paddle", "apple", "google"]
+    provider: Literal["gift", "polar", "paddle", "apple", "google"]
     plan: Literal["monthly", "yearly", "gift"] | None
     renews: bool
     next_date: str | None
@@ -212,7 +212,7 @@ class PlanOut(BaseModel):
     subscribed: bool
     cancel_scheduled: bool
     payment_retrying: bool
-    paid_by: Literal["gift", "paddle", "apple", "google"] | None
+    paid_by: Literal["gift", "polar", "paddle", "apple", "google"] | None
     sources: list[PlanSourceOut]
     manage: bool
     checkout: dict | None
@@ -220,7 +220,7 @@ class PlanOut(BaseModel):
 
 
 class EndingOut(BaseModel):
-    """What ``GET /api/billing/ending`` answers: whether the Paddle plan won't renew and the
+    """What ``GET /api/billing/ending`` answers: whether the Polar plan won't renew and the
     day it is paid for until, and ``sources``: the reader's store subscriptions, live or with a payment
     being retried, in the shape of the plan's ``sources`` (a store plan keeps renewing until the reader cancels it in
     the store; Mothli cannot)."""

@@ -136,8 +136,8 @@ RUNTIME_ROLES: tuple[Role, ...] = (
     # Never in web or worker.
     Role("purge", "MOTHLI_DB_PURGE_PASSWORD", True, PURGE_OTHER_TABLE_PRIVILEGES, {},
          owner_tables=True),
-    # ADR 0045 step 3: writes a reader's Paddle plan from Paddle's checked messages (web, the
-    # Paddle message route only). Row-level security enforced, like the tenant role.
+    # ADR 0045 step 3: writes a reader's Polar plan from Polar's checked messages (web, the
+    # Polar message route only). Row-level security enforced, like the tenant role.
     Role("billing", "MOTHLI_DB_BILLING_PASSWORD", False, BILLING_TABLE_PRIVILEGES,
          BILLING_FUNCTION_PRIVILEGES),
     # ADR 0055: lists and removes automatic links, and sweeps those nobody accepted
@@ -330,7 +330,7 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
     IdentityOps(role_dsn(env, prefix, roles["identity_ops"])).check_runtime_role()
     # The startup checks read tables only: every role's functions are checked here, both ways
     # (held by the role, not by PUBLIC). The billing role has no startup check of its own (the
-    # web process uses it only for Paddle's messages), so its table rights are checked here too:
+    # web process uses it only for Polar's messages), so its table rights are checked here too:
     # exactly its list, nothing on any other table, and row-level security not bypassed.
     with psycopg.connect(admin_dsn, autocommit=True) as conn:
         billing = roles["billing"]

@@ -2,9 +2,9 @@ name: Deployment
 
 # Builds both images from deploy/Dockerfile and starts the real deploy/compose.yaml, as the
 # runbook does on the server, with deploy/compose.local.yaml in place of the Cloudflare tunnel:
-# first with both AI keys empty and Paddle off, then with Paddle on, then with the AI keys in and
+# first with both AI keys empty and Polar off, then with Polar on, then with the AI keys in and
 # the worker on. The settings are made by deploy/setup.sh with made-up values that are not
-# secret. Nothing here can reach a real sign-in service, Paddle, R2 or Cloudflare.
+# secret. Nothing here can reach a real sign-in service, Polar, R2 or Cloudflare.
 
 on:
   workflow_dispatch:
@@ -41,9 +41,9 @@ jobs:
           deploy/setup.sh --no-prompt --domain "$DOMAIN" \
             --oidc-issuer https://issuer.example.org/ --oidc-client-id smoke-client \
             --operator-name "Smoke Test Operator" --operator-country Testland \
-            --operator-email contact@example.org --paddle-environment sandbox \
-            --paddle-price-monthly pri_aaaaaaaaaaaaaaaaaaaaaaaaaa \
-            --paddle-price-yearly pri_bbbbbbbbbbbbbbbbbbbbbbbbbb \
+            --operator-email contact@example.org --polar-environment sandbox \
+            --polar-price-monthly 11111111-1111-1111-1111-111111111111 \
+            --polar-price-yearly 22222222-2222-2222-2222-222222222222 \
             --r2-endpoint https://r2.example.org
           test "$(stat -c %a deploy/.env)" = 600 && test "$(stat -c %a deploy/app.env)" = 600
           # The two values the owner pastes are named, and nothing may start yet.
@@ -83,7 +83,7 @@ jobs:
           echo "ready:"; get --fail "$PROXY/api/health/ready" | tee ready.json; echo
           grep -q '"status":"ready"' ready.json
           # The five public addresses as a program reads them (no JavaScript): real words, the
-          # links to the policies, and the operator's name in the terms; no prices without Paddle.
+          # links to the policies, and the operator's name in the terms; no prices without Polar.
           has() { grep -qF "$2" "$1" || { echo "$1 lacks: $2"; exit 1; }; }
           for page in "" terms privacy refunds contact; do
             code=$(get -o "page-$page.html" -w '%{http_code}' "$PROXY/$page")
@@ -100,15 +100,15 @@ jobs:
           has page-.html 'You’ll see the prices when you choose.'
           has page-.html 'who sells Mothli on our behalf.'
           has page-.html 'Mothli is run by Smoke Test Operator.'
-          if grep -q 'billed yearly' page-.html; then echo "a price without Paddle"; exit 1; fi
+          if grep -q 'billed yearly' page-.html; then echo "a price without Polar"; exit 1; fi
           has page-terms.html 'Mothli is run by Smoke Test Operator, based in Testland'
           has page-terms.html '<h2 id="paying-for-the-plan">Paying for the plan</h2>'
           has page-terms.html 'mailto:contact@example.org'
           has page-privacy.html '<h2 id="how-long-we-keep-it">How long we keep it</h2>'
-          has page-refunds.html 'refunds are decided by Paddle'
+          has page-refunds.html 'refunds are decided by Polar'
           has page-contact.html 'Smoke Test Operator, based in Testland.'
           # The four small-print pages as the Mothli apps open them (?app=1): written out from the
-          # first byte without the site's navigation, the web's prices line or Paddle's words,
+          # first byte without the site's navigation, the web's prices line or Polar's words,
           # and never kept by anything; the same paths without the query are the web's, above.
           for page in terms privacy refunds contact; do
             code=$(get -D "app-$page.txt" -o "app-$page.html" -w '%{http_code}' "$PROXY/$page?app=1")
@@ -116,7 +116,7 @@ jobs:
             test "$code" = 200
             has "app-$page.html" 'id="root"><div class="mothli-library'
             has "app-$page.html" '<span class="st-brand">'
-            if grep -qiE 'paddle|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
+            if grep -qiE 'polar|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
               echo "/$page?app=1 shows the web's page"; exit 1
             fi
             grep -qi '^cache-control: no-store' "app-$page.txt" || { echo "/$page?app=1 may be kept"; exit 1; }
@@ -157,19 +157,19 @@ jobs:
           tail -n 5 worker.txt
           grep -q "the companion dispatcher needs READER_CONVERSATION_JEV" worker.txt
 
-      - name: The command-line tools, the purge and the Paddle check
+      - name: The command-line tools, the purge and the Polar check
         run: |
           docker compose run --rm --no-deps -T tools
           deploy/report.sh purge -- docker compose run --rm --no-deps -T purge | tee purge.txt
           grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0$' purge.txt
-          # The crontab's hourly line, before Paddle is set up: it stops at once and says why.
+          # The crontab's hourly line, before Polar is set up: it stops at once and says why.
           set +e
-          deploy/report.sh paddle-check -- docker compose exec -T web python -m app.hosted.paddle_check > paddle.txt 2>&1
+          deploy/report.sh paddle-check -- docker compose exec -T web python -m app.hosted.polar_check > polar.txt 2>&1
           code=$?
           set -e
-          cat paddle.txt
+          cat polar.txt
           test "$code" = 2
-          grep -q "PADDLE_API_KEY and HOSTED_BILLING_DSN are required" paddle.txt
+          grep -q "POLAR_API_KEY and HOSTED_BILLING_DSN are required" polar.txt
 
       - name: The backup key and a backup up to the upload
         run: |
@@ -186,27 +186,26 @@ jobs:
           grep -q "BACKUP FAILED while uploading to R2" backup.txt
           ls deploy/backups/mothli-backup-*.tar.age
 
-      # The live server on 25 November 2026: Paddle switched on in app.env, and the 04:00 purge
-      # stopped on "Paddle's messages require HOSTED_BILLING_DSN". From here every service and
-      # scheduled command runs again with Paddle on, pasted as the owner pastes it. The values are
-      # made up, shaped like sandbox ones (never a live key), and nothing here reaches Paddle.
-      - name: Turn Paddle on, as the owner did, and restart
+      # The live server on 25 November 2026: Polar switched on in app.env, and the 04:00 purge
+      # stopped on "Polar's messages require HOSTED_BILLING_DSN". From here every service and
+      # scheduled command runs again with Polar on, pasted as the owner pastes it. The values are
+      # made up, shaped like sandbox ones (never a live key), and nothing here reaches Polar.
+      - name: Turn Polar on, as the owner did, and restart
         run: |
           repeat() { printf "$1%.0s" $(seq 1 "$2"); }
-          echo "pdl_ntfset_$(repeat smokestandin 3)" | deploy/setup.sh set PADDLE_WEBHOOK_SECRET
-          echo "pdl_sdbx_apikey_$(repeat smokestandin 4)" | deploy/setup.sh set PADDLE_API_KEY
-          echo "test_$(repeat smokestandin 2)" | deploy/setup.sh set PADDLE_CLIENT_TOKEN
+          echo "whsec_$(repeat smokestandin 3)" | deploy/setup.sh set POLAR_WEBHOOK_SECRET
+          echo "polar_oat_$(repeat smokestandin 4)" | deploy/setup.sh set POLAR_API_KEY
           deploy/setup.sh check
-          grep -q '^PADDLE_CHECKOUT_URL=https://reader.example.org/$' deploy/app.env
+          grep -q '^POLAR_CHECKOUT_URL=https://reader.example.org/$' deploy/app.env
           docker compose up -d --wait --wait-timeout 300
           get() { curl -sS --max-time 20 -H "Host: $DOMAIN" "$@"; }
           get --fail "$PROXY/api/health/ready"; echo
-          # Paddle's messages now have their address on the web process: an unsigned one is refused.
-          code=$(get -o /dev/null -w '%{http_code}' -X POST --data '{}' "$PROXY/api/billing/paddle")
-          echo "/api/billing/paddle: $code"
-          test "$code" = 400
+          # Polar's messages now have their address on the web process: an unsigned one is refused.
+          code=$(get -o /dev/null -w '%{http_code}' -X POST --data '{}' "$PROXY/api/billing/polar")
+          echo "/api/billing/polar: $code"
+          test "$code" = 403
 
-      - name: With Paddle on, every service and scheduled command starts
+      - name: With Polar on, every service and scheduled command starts
         run: |
           # The worker, before the AI keys: it stops only for the documented reason.
           if timeout 180 docker compose run --rm --no-deps -T worker > worker.txt 2>&1; then
@@ -219,9 +218,9 @@ jobs:
           # The crontab's three lines, through deploy/report.sh as the crontab runs them.
           deploy/report.sh purge -- docker compose run --rm --no-deps -T purge | tee purge.txt
           grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0$' purge.txt
-          # No plan is stored, so it asks Paddle nothing: past its settings, it checks none.
-          deploy/report.sh paddle-check -- docker compose exec -T web python -m app.hosted.paddle_check | tee paddle.txt
-          grep -q '^checked 0, changed 0, failed 0$' paddle.txt
+          # No plan is stored, so it asks Polar nothing: past its settings, it checks none.
+          deploy/report.sh paddle-check -- docker compose exec -T web python -m app.hosted.polar_check | tee polar.txt
+          grep -q '^checked 0, changed 0, failed 0$' polar.txt
           deploy/setup.sh backup-key > again.txt
           grep -q "already set" again.txt
           set +e
@@ -234,7 +233,7 @@ jobs:
           # The database step, as every start runs it.
           docker compose run --rm -T migrate
 
-      - name: With Paddle on and the AI keys in, the worker runs
+      - name: With Polar on and the AI keys in, the worker runs
         run: |
           # The owner's next step: both AI keys, then deploy/setup.sh worker on. Stand-ins; with
           # no reader there is no job, so nothing is sent to any AI provider.

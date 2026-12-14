@@ -150,8 +150,8 @@ describe("the pages written out", () => {
 
   // Catches (the stores' rule for what an app may show): the page the server writes out for
   // `?app=1`, the first thing an app's web view paints, showing a price, pointing to the web's
-  // front page or checkout, naming Paddle, or linking anywhere the plan is sold on the web.
-  test.each(Object.keys(PAGE_PATHS) as PublicPageName[])("%s as the apps open it: no price, no checkout, no Paddle, no way out", (page) => {
+  // front page or checkout, naming Polar, or linking anywhere the plan is sold on the web.
+  test.each(Object.keys(PAGE_PATHS) as PublicPageName[])("%s as the apps open it: no price, no checkout, no Polar, no way out", (page) => {
     const site: Site = { operator: OPERATOR, plan: PLAN, writer: "OpenAI" };
     const versions = Object.entries(built.pages[page]).filter(([version]) => version.endsWith(APP_VERSION));
     expect(versions).toHaveLength(page === "privacy" ? 3 : 2);
@@ -159,7 +159,7 @@ describe("the pages written out", () => {
       const written = filled(drawn, site);
       const root = rootOf(written);
       // The whole document, head and all: the description and link-preview tags too.
-      for (const never of [/paddle/i, /checkout/i, /front page/i, /[$€£]\s?\d/, /\d\s?(USD|EUR|GBP)\b/, /\ba month,|\ba year,/])
+      for (const never of [/polar/i, /checkout/i, /front page/i, /[$€£]\s?\d/, /\d\s?(USD|EUR|GBP)\b/, /\ba month,|\ba year,/])
         expect(written, `${page} ${version}`).not.toMatch(never);
       expect(root).not.toMatch(/Back to Mothli|<footer|<nav|Sign in/);
       const holder = document.createElement("div");
@@ -175,7 +175,7 @@ describe("the pages written out", () => {
       // The web's own version of the same page still says all of it.
       const web = filled(built.pages[page][version.slice(0, -APP_VERSION.length)], site);
       expect(rootOf(web)).toContain("Back to Mothli");
-      if (version.startsWith("o1")) expect(web).toMatch(/Paddle/);
+      if (version.startsWith("o1")) expect(web).toMatch(/Polar/);
     }
   });
 
@@ -223,7 +223,7 @@ describe("the app taking over", () => {
   });
 
   // Catches: an app's web view showing the web's page (its home link, footer, prices line or
-  // Paddle's words) for a moment before or after the app draws: at `?app=1` the page the server
+  // Polar's words) for a moment before or after the app draws: at `?app=1` the page the server
   // wrote out and the app's first draw over it (main.tsx) are the same page.
   test.each(Object.keys(PAGE_PATHS) as PublicPageName[])("%s at ?app=1: the app's first draw over the written-out page changes nothing", async (page) => {
     const site: Site = { operator: OPERATOR, plan: PLAN, writer: "OpenAI" };
@@ -232,7 +232,7 @@ describe("the app taking over", () => {
     container.innerHTML = rootOf(filled(prerender(SHELL).pages[page][version], site));
     document.body.append(container);
     const shown = container.innerHTML;
-    expect(shown).not.toMatch(/Back to Mothli|<footer|paddle/i);
+    expect(shown).not.toMatch(/Back to Mothli|<footer|polar/i);
     history.replaceState(null, "", `${PAGE_PATHS[page]}?app=1`);
     (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
     const complaints = vi.spyOn(console, "error");

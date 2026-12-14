@@ -29,8 +29,8 @@ describe("Mothli standing", () => {
     let told = 0;
     store.subscribe(() => told++);
     expect(store.closed()).toBe(false);
-    store.set({ state: "paying" }, "reader@example.org");
-    expect([store.get(), store.email(), store.closed()]).toEqual([{ state: "paying", why: null }, "reader@example.org", false]);
+    store.set({ state: "paying" });
+    expect([store.get(), store.closed()]).toEqual([{ state: "paying", why: null }, false]);
     store.notePlan("plan");
     expect([store.get(), store.closed()]).toEqual([{ state: "ended", why: "plan" }, true]);
     store.notePlan("plan"); // the same word again: nothing to tell
@@ -39,7 +39,7 @@ describe("Mothli standing", () => {
     store.noteJoined();
     expect([store.get(), store.closed()]).toEqual([{ state: "paying", why: null }, false]);
     store.set(null);
-    expect(store.email()).toBe("reader@example.org");
+    expect(store.get()).toBeNull();
     expect(told).toBe(5);
   });
 });

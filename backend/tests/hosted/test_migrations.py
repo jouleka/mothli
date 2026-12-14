@@ -140,8 +140,8 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "recollection_cursors",
         "name_words",
         "reader_plans",
-        "paddle_events",
-        "paddle_checkouts",
+        "polar_events",
+        "polar_checkouts",
         "ai_consents",
         "account_challenges",
         "plan_subscriptions",
@@ -186,10 +186,10 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
 
     assert expected_tables <= tables
     assert tenant_tables <= owner_tables
-    # One table may hold a row with no account: a Paddle message about one of Mothli's prices
+    # One table may hold a row with no account: a Polar message about one of Mothli's prices
     # that names no account, or one unknown or erased (ADR 0045 step 3). Its rows that do name an
     # account go with the account (the purge reads every owner_id column).
-    assert nullable_owner_columns == [("paddle_events",)]
+    assert nullable_owner_columns == [("polar_events",)]
     assert tenant_tables <= rls_tables
 
 
@@ -392,13 +392,13 @@ def test_tenant_foreign_keys_and_indexes_carry_owner_scope(database: str) -> Non
         # or no; a reader's own background spend is read through the owner-first indexes.
         "ix_cost_ledger_background_time",
         "ix_cost_reservations_background_open",
-        # Migration 0039 (ADR 0045 step 3): a Paddle message's id is Paddle's, one across every
+        # Migration 0039 (ADR 0045 step 3): a Polar message's id is Polar's, one across every
         # account, and is checked before the account is known (a repeat changes nothing); a
-        # subscription id belongs to one account, and paddle_reader, a security definer only the
+        # subscription id belongs to one account, and polar_reader, a security definer only the
         # billing role runs, looks it up across accounts. Each read or write is otherwise set to
         # one account (forced RLS).
-        "paddle_events_pkey",
-        "reader_plans_paddle_subscription_id_key",
+        "polar_events_pkey",
+        "reader_plans_polar_subscription_id_key",
         # ADR 0054: the match by address is across every account by design (an address may be
         # any account's); only the sign-in role reads it, under the address lock.
         "ix_external_identities_email_normalized",
@@ -1055,7 +1055,7 @@ def test_a_new_database_has_one_notes_account_that_never_signs_in(database: str)
         assert conn.execute("SELECT count(*) FROM books WHERE owner_id = %s",
                             (account,)).fetchone()[0] == 0
         # 0035 adds the later-name check, 0036 the background budget, 0038 the gift, 0039 the
-        # Paddle look-up, 0040 the regular check's list (their own tests below; 0037's start of
+        # Polar look-up, 0040 the regular check's list (their own tests below; 0037's start of
         # the free weeks went with 0042).
         assert _definers(conn) == _DEFINERS | _LATER_DEFINERS
     apply_migrations(database)
@@ -1412,8 +1412,10 @@ _STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
 # 0055 (ADR 0059): the import's refresh of the planner's numbers for history_entries, and from
 # 0056 for history_marks too.
 _HISTORY_REFRESH = "history_statistics_refresh()"
-_LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
+_LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, "polar_reader(text,uuid)", "polar_plans_to_check(integer)",
                    _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}
+_LEGACY_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
+                    _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}
 # As a database made up to each of 0037 to 0041 had them, for those migrations' own tests.
 _DEFINERS_THROUGH = {
     37: {_LATER_NAMES, _BACKGROUND_OPEN, _START_FREE},
@@ -1739,7 +1741,7 @@ def test_no_free_weeks_keeps_every_plan_and_gift_and_answers_new_paying_or_ended
                      (paying,))
         plans = conn.execute("SELECT to_jsonb(plan) - 'free_started_at' - 'updated_at'"
                              " FROM reader_plans AS plan ORDER BY owner_id").fetchall()
-    apply_migrations(database)
+    _apply_through(database, 56, monkeypatch)
 
     with psycopg.connect(database) as conn:
         # (0044's refund mark, empty on rows already there, is checked by its own test.)
@@ -1776,7 +1778,7 @@ def test_no_free_weeks_keeps_every_plan_and_gift_and_answers_new_paying_or_ended
                             (paying,)).fetchone()[0] == 0.25
         assert conn.execute("SELECT first_month_spent_usd FROM reader_plan_state(%s)",
                             (never,)).fetchone()[0] is None
-        assert _definers(conn) == _DEFINERS | _LATER_DEFINERS
+        assert _definers(conn) == _DEFINERS | _LEGACY_DEFINERS
 
 
 # ---- 0043: the cache split of a call's input, recorded only -----------------------------------------
@@ -1858,7 +1860,7 @@ def test_refund_mark_starts_empty_changes_no_plan_and_adjustments_are_recorded_l
                              ).fetchall()
         recorded = conn.execute("SELECT to_jsonb(event) FROM paddle_events AS event"
                                 " ORDER BY event_id").fetchall()
-    apply_migrations(database)
+    _apply_through(database, 56, monkeypatch)
 
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT to_jsonb(plan) - 'refunded_at' - 'store_account_token'"
@@ -1886,7 +1888,7 @@ def test_refund_mark_starts_empty_changes_no_plan_and_adjustments_are_recorded_l
                      " WHERE owner_id = %s", (paying,))
         assert conn.execute("SELECT state, why, paid_by FROM reader_plan_state(%s)",
                             (paying,)).fetchone() == ("ended", "plan", None)
-        assert _definers(conn) == _DEFINERS | _LATER_DEFINERS
+        assert _definers(conn) == _DEFINERS | _LEGACY_DEFINERS
 
 
 def test_rls_uses_transaction_local_owner_context(database: str) -> None:

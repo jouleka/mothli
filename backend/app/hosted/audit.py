@@ -27,35 +27,32 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "public pages not written out: the built file is missing or not as expected",
         "public pages show no prices: the server's figures disagree with the app's",
         "source object compensation failed after metadata transaction error",
-        # ADR 0045 step 3: a message to Paddle's route refused (app/hosted/billing.py).
-        "paddle message refused: signature",
-        "paddle message refused: malformed",
-        # ADR 0045 step 4: a call to Paddle's API that failed (app/hosted/paddle_api.py).
-        "paddle call failed: timeout",
-        "paddle call failed: unreachable",
-        "paddle call failed: server",
-        "paddle call failed: unreadable",
-        "paddle call refused",
-        # Paddle refused PADDLE_CHECKOUT_URL: its domain is not approved yet.
-        "paddle refused the checkout address: approve the domain of PADDLE_CHECKOUT_URL in "
-        "Paddle under Website approval",
+        # ADR 0045 step 3: a message to Polar's route refused (app/hosted/billing.py).
+        "polar message refused: signature",
+        "polar message refused: malformed",
+        # ADR 0045 step 4: a call to Polar's API that failed (app/hosted/polar_api.py).
+        "polar call failed: timeout",
+        "polar call failed: unreachable",
+        "polar call failed: server",
+        "polar call failed: unreadable",
+        "polar call refused",
         # ADR 0045 step 7: the cancel owed to a reader who asked to delete their account
         # (app/hosted/subscribe.py), and an account the purge holds while its plan still renews
         # (app/hosted/purge.py). Neither names anyone.
         "an owed cancel could not be applied: the regular check tries again",
-        "paddle refused an owed cancel while a renewal is under way: the regular check tries "
+        "polar refused an owed cancel while a renewal is under way: the regular check tries "
         "again; if that renewal was charged, refund it (runbook)",
-        "purge held an account whose Paddle plan still renews: it is not erased until Paddle "
+        "purge held an account whose Polar plan still renews: it is not erased until Polar "
         "confirms the cancel (the regular check asks for it hourly); see the runbook, "
         "'Deleting an account while paying'",
-        # Migration 0044: the immediate cancel at Paddle of a plan a refund or a chargeback ended
+        # Migration 0044: the immediate cancel at Polar of a plan a refund or a chargeback ended
         # (app/hosted/billing.py, app/hosted/subscribe.py). None names anyone.
-        "a refunded plan could not be cancelled at Paddle: no PADDLE_API_KEY; cancel it in "
-        "Paddle (runbook)",
-        "a refunded plan could not be cancelled at Paddle: the regular check tries again",
-        "paddle refused to cancel a refunded plan while a renewal is under way: the regular check "
+        "a refunded plan could not be cancelled at Polar: no POLAR_API_KEY; cancel it in "
+        "Polar (runbook)",
+        "a refunded plan could not be cancelled at Polar: the regular check tries again",
+        "polar refused to cancel a refunded plan while a renewal is under way: the regular check "
         "tries again; if that renewal was charged, refund it (runbook)",
-        "paddle refused to cancel a refunded plan: the regular check tries again",
+        "polar refused to cancel a refunded plan: the regular check tries again",
         # ADR 0058: the plan bought in the apps (app/hosted/apple_store.py, google_play.py,
         # store_purchases.py). For the operator: never a purchase token, a transaction id, an
         # account or anything a store answered.
