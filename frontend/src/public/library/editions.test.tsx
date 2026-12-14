@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import { fireEvent, render } from "@testing-library/react";
 import { expect, test } from "vitest";
 import { axeAA } from "../../test-a11y";
-import { EditionPage, PlansIndex } from "./EditionPages";
+import { CLUB_EDITIONS, clubSheet, EditionPage, PlansIndex } from "./EditionPages";
 import { EDITIONS, PROMPTS, editionCsv, planDescription, planPath, planTitle } from "./editions";
 
 const enhance = () => new Function(readFileSync(resolve(__dirname, "../../../public/site-editions.js"), "utf8"))();
@@ -53,4 +53,18 @@ test("every plan has a plain link and filters can be combined locally", () => {
   expect(visible()[0].getAttribute("href")).toBe("/library/reading-plans/a-tramp-abroad");
   fireEvent.input(page.getByLabelText("Reading time"), {target: {value: "60"}});
   expect(visible()).toHaveLength(0);
+});
+
+test("printed discussion sheets are available for the selected editions and as a single packet", () => {
+  const books = EDITIONS.filter(b => CLUB_EDITIONS.has(b.pg));
+  expect(books).toHaveLength(8);
+  const files = ["/book-club/one-meeting-book-club.pdf", ...books.map(clubSheet)];
+  for (const file of files) {
+    const bytes = readFileSync(resolve(__dirname, "../../../public", file.slice(1)));
+    expect(bytes.subarray(0, 5).toString()).toBe("%PDF-");
+  }
+  const page = render(<EditionPage book={books[0]} />);
+  expect(page.getByText(/Print the one-page discussion guide/).getAttribute("href")).toBe(clubSheet(books[0]));
+  page.rerender(<EditionPage book={EDITIONS.find(b => !CLUB_EDITIONS.has(b.pg))!} />);
+  expect(page.queryByText(/Print the one-page discussion guide/)).toBeNull();
 });
