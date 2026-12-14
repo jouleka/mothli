@@ -22,6 +22,7 @@ import { listenForReaderPress } from "../readerPagePress";
 import { READER_THEME_COLORS, normalizeReaderPreferences, type ReaderPreferences } from "../readerPreferences";
 import { BrowserTTSController, type TTSView } from "../tts";
 import { sceneCFI } from "../characterScene";
+import { horizontalTurns, pageDirection } from "./pageInput";
 import { ReaderEngine, selectionOf, type EngineState, type FoliateModules, type FoliateView, type OpenedBook, type PageSink } from "../core/engine";
 import type { PageAnchors } from "../core/applyRelocation";
 import type { KeyValueStore, ReaderUi } from "../core/ports";
@@ -87,8 +88,49 @@ export class ReaderHostPage {
   private tts: BrowserTTSController | null = null;
   private readonly holder: HTMLElement;
 
+  private wheelTurn = horizontalTurns();
+
+  private acceptsInput(event: Event): boolean {
+    return !!this.run && !this.run.closed && this.interactive && !event.defaultPrevented
+      && !(event.target as Element | null)?.closest?.("a,button,input,textarea,select,[contenteditable=true],[role=button]");
+  }
+
+  private pageStep(direction: number): void {
+    this.emit("tap", {
+      x: direction > 0 ? window.innerWidth : 0, y: window.innerHeight / 2,
+      width: window.innerWidth, height: window.innerHeight,
+    });
+  }
+
+  private key(event: KeyboardEvent): void {
+    if (!this.acceptsInput(event) || this.selectionRect()) return;
+    const direction = pageDirection(event);
+    if (direction) {
+      event.preventDefault();
+      this.pageStep(direction);
+    } else if (!event.ctrlKey && !event.metaKey && !event.altKey && (event.key === "/" || event.key === "n")) {
+      this.emit("shortcut", { key: event.key });
+    }
+  }
+
+  private wheel(event: WheelEvent): void {
+    if (!this.acceptsInput(event)) return;
+    const direction = this.wheelTurn(event);
+    if (direction && !this.selectionRect()) this.pageStep(direction);
+  }
+
   constructor(private readonly deps: HostPageDeps) {
     this.holder = deps.holder;
+    // The host lives for the WebView's lifetime. Events inside the book iframe
+    // never bubble here. Its surrounding margins still belong to the page.
+    this.holder.addEventListener("click", (click) => {
+      if (!this.acceptsInput(click) || this.selectionRect()) return;
+      this.emit("tap", {
+        x: click.clientX, y: click.clientY, width: window.innerWidth, height: window.innerHeight,
+      });
+    });
+    window.addEventListener("keydown", (event) => this.key(event));
+    window.addEventListener("wheel", (event) => this.wheel(event), { passive: false });
     this.speech = new SpeechShim({
       speak: (payload) => this.emit("speak", payload),
       control: (payload) => this.emit("speechControl", payload),
@@ -429,10 +471,7 @@ export class ReaderHostPage {
         this.history = history;
         if (this.engine?.view) this.emit("history", history);
       },
-      pageKey: (event) => {
-        if (event.ctrlKey || event.metaKey || event.altKey) return;
-        if (event.key === "/" || event.key === "n") this.emit("shortcut", { key: event.key });
-      },
+      pageKey: (event) => this.key(event),
     };
     return new Proxy(ui as ReaderUi, { get: (target, name: string) => (target as unknown as Record<string, unknown>)[name] ?? quiet });
   }
@@ -450,9 +489,10 @@ export class ReaderHostPage {
   private wire(view: FoliateView, dead: () => boolean): void {
     view.addEventListener("load", (event) => {
       const { doc } = (event as CustomEvent<{ doc: Document }>).detail;
-      doc.addEventListener("touchmove", () => { if (this.interactive && !dead()) this.setNavigating(true); }, { passive: true });
+      doc.addEventListener("touchmove", () => { if (this.interactive && !dead() && !this.navigating) this.setNavigating(true); }, { passive: true });
+      doc.addEventListener("wheel", (event) => { if (!dead()) this.wheel(event); }, { passive: false });
       doc.addEventListener("click", (click) => {
-        if (dead() || click.defaultPrevented) return;
+        if (dead() || !this.acceptsInput(click)) return;
         const selected = selectionOf(doc);
         if (selected && !selected.isCollapsed) return;
         const frame = doc.defaultView?.frameElement?.getBoundingClientRect();

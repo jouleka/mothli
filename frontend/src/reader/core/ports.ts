@@ -67,9 +67,9 @@ export interface ReaderApi {
   readerPreferences(id: string): Promise<unknown>;
   putReaderPreferences(id: string, preferences: Omit<ReaderPreferences, "preference_version">): Promise<unknown>;
   readerMarks(id: string): Promise<ReaderMarks>;
-  createHighlight(id: string, value: { anchor: ReaderMarkAnchor; color: HighlightMark["color"]; selected_text: string }): Promise<HighlightMark>;
-  createAnnotation(id: string, value: { anchor: ReaderMarkAnchor; body: string; highlight_id?: string }): Promise<AnnotationMark>;
-  createBookmark(id: string, value: { anchor: ReaderMarkAnchor; label?: string }): Promise<BookmarkMark>;
+  createHighlight(id: string, value: { anchor: ReaderMarkAnchor; color: HighlightMark["color"]; selected_text: string }, epoch?: number): Promise<HighlightMark>;
+  createAnnotation(id: string, value: { anchor: ReaderMarkAnchor; body: string; highlight_id?: string }, epoch?: number): Promise<AnnotationMark>;
+  createBookmark(id: string, value: { anchor: ReaderMarkAnchor; label?: string }, epoch?: number): Promise<BookmarkMark>;
   deleteReaderMark(id: string, mark: ReaderMark): Promise<void>;
   putPosition(
     id: string, cfi: string, offset: number, completedChapter: number, positionEpoch: number,

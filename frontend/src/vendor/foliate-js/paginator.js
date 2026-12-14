@@ -25,7 +25,7 @@ const animate = (a, b, duration, ease, render) => new Promise(resolve => {
         }
         start ??= now
         const fraction = Math.min(1, (now - start) / duration)
-        render(lerp(a, b, ease(fraction)))
+        if (render(lerp(a, b, ease(fraction))) === false) return resolve()
         if (fraction < 1) requestAnimationFrame(step)
         else resolve()
     }
@@ -454,7 +454,17 @@ export class Paginator extends HTMLElement {
         'max-column-count-portrait',
     ]
     #root = this.attachShadow({ mode: 'closed' })
-    #observer = new ResizeObserver(() => this.render())
+    // Changing the spread rewrites the iframe's geometry. Mutating it from
+    // inside ResizeObserver can re-enter layout and drop a resize notification.
+    #resizeFrame
+    #observer = new ResizeObserver(() => this.#scheduleRender())
+    #scheduleRender() {
+        if (this.#destroyed || this.#resizeFrame != null) return
+        this.#resizeFrame = requestAnimationFrame(() => {
+            this.#resizeFrame = null
+            this.render()
+        })
+    }
     #top
     #background
     #container
@@ -467,7 +477,11 @@ export class Paginator extends HTMLElement {
     #index = -1
     #anchor = 0 // anchor view to a fraction (0-1), Range, or Element
     #justAnchored = false
-    #locked = false // while true, prevent any further navigation
+    #locked = false
+    #turns = []
+    #motion
+    #dragFrame
+    #destroyed = false
     #styles
     #styleMap = new WeakMap()
     #mediaQuery = matchMedia('(prefers-color-scheme: dark)')
@@ -595,10 +609,12 @@ export class Paginator extends HTMLElement {
         this.addEventListener('touchstart', this.#onTouchStart.bind(this), opts)
         this.addEventListener('touchmove', this.#onTouchMove.bind(this), opts)
         this.addEventListener('touchend', this.#onTouchEnd.bind(this))
+        this.addEventListener('touchcancel', this.#cancelDrag.bind(this))
         this.addEventListener('load', ({ detail: { doc } }) => {
             doc.addEventListener('touchstart', this.#onTouchStart.bind(this), opts)
             doc.addEventListener('touchmove', this.#onTouchMove.bind(this), opts)
             doc.addEventListener('touchend', this.#onTouchEnd.bind(this))
+            doc.addEventListener('touchcancel', this.#cancelDrag.bind(this))
         })
 
         this.addEventListener('relocate', ({ detail }) => {
@@ -652,7 +668,8 @@ export class Paginator extends HTMLElement {
         }
         this.#mediaQuery.addEventListener('change', this.#mediaQueryListener)
     }
-    attributeChangedCallback(name, _, value) {
+    attributeChangedCallback(name, previous, value) {
+        if (previous === value) return
         switch (name) {
             case 'flow':
                 this.render()
@@ -665,7 +682,7 @@ export class Paginator extends HTMLElement {
                 break
             case 'max-column-count-portrait':
                 this.#top.style.setProperty('--_' + name, value)
-                this.render()
+                if (this.#view?.document) this.#scheduleRender()
                 break
             case 'max-inline-size':
                 // needs explicit `render()` as it doesn't necessarily resize
@@ -701,7 +718,10 @@ export class Paginator extends HTMLElement {
         }
         this.#view = new View({
             container: this,
-            onExpand: () => this.#scrollToAnchor(this.#anchor),
+            onExpand: () => {
+                this.#anchorMotion()
+                this.#scrollToAnchor(this.#anchor)
+            },
         })
         this.#container.append(this.#view.element)
         return this.#view
@@ -782,13 +802,28 @@ export class Paginator extends HTMLElement {
 
         return { height, width, margin, gap, columnWidth }
     }
+    // Mothli: the target is in the old column layout. Convert it to a text
+    // range before repagination, so no late frame can write obsolete pixels.
+    #anchorMotion() {
+        const motion = this.#motion
+        this.#motion = null
+        if (!motion || this.scrolled || !this.#view?.document) return
+        const { offset, size, pages } = motion
+        const end = Math.abs(offset)
+        // Padding pages are transient. The crossing owns the next section.
+        if (end < size / 2 || end > (pages - 1.5) * size) return
+        this.#anchor = getVisibleRange(this.#view.document, end - size, end,
+            this.#getRectMapper(size * pages))
+    }
     render() {
-        if (!this.#view) return
+        if (!this.#view?.document) return
+        this.#cancelDrag()
+        this.#anchorMotion()
         this.#view.render(this.#beforeRender({
             vertical: this.#vertical,
             rtl: this.#rtl,
         }))
-        this.#scrollToAnchor(this.#anchor)
+        // View.render() calls expand(), which already restores the anchor.
     }
     get scrolled() {
         return this.getAttribute('flow') === 'scrolled'
@@ -843,58 +878,85 @@ export class Paginator extends HTMLElement {
             Math.max(min, Math.min(max, (start + end) / 2
                 + (isNaN(d) ? 0 : d))) / size)
 
+        const dir = page <= 0 ? -1 : page >= pages - 1 ? 1 : null
+        if (this.#locked || this.#destroyed) return
+        // Don't let a second gesture cross the same padding page twice.
+        if (dir) this.#locked = true
         this.#scrollToPage(page, 'snap').then(() => {
-            const dir = page <= 0 ? -1 : page >= pages - 1 ? 1 : null
-            if (dir) return this.#goTo({
+            if (dir && !this.#destroyed) return this.#goTo({
                 index: this.#adjacentIndex(dir),
                 anchor: dir < 0 ? () => 1 : () => 0,
             })
+        }).finally(() => {
+            if (dir) this.#unlock()
         })
     }
+    #cancelDrag() {
+        if (this.#dragFrame != null) cancelAnimationFrame(this.#dragFrame)
+        this.#dragFrame = null
+        this.#touchState = null
+        this.#touchScrolled = false
+    }
     #onTouchStart(e) {
-        const touch = e.changedTouches[0]
-        this.#touchState = {
-            x: touch?.screenX, y: touch?.screenY,
-            t: e.timeStamp,
-            vx: 0, xy: 0,
+        if (e.touches.length > 1) {
+            if (this.#touchState) this.#touchState.pinched = true
+            return
         }
+        this.#cancelDrag()
+        if (this.scrolled || !this.#scrollBounds || this.#locked) return
+        // A new gesture takes over only after the previous release landed.
+        this.#motion?.finish()
+        const touch = e.changedTouches[0]
+        if (!touch) return
+        this.#touchState = {
+            x: touch.screenX, y: touch.screenY, t: e.timeStamp,
+            vx: 0, vy: 0, dx: 0, dy: 0,
+        }
+    }
+    #flushDrag(state) {
+        if (state !== this.#touchState) return
+        if (state.dx || state.dy) this.scrollBy(state.dx, state.dy)
+        state.dx = state.dy = 0
     }
     #onTouchMove(e) {
         const state = this.#touchState
-        if (state.pinched) return
-        state.pinched = globalThis.visualViewport.scale > 1
-        if (this.scrolled || state.pinched) return
-        if (e.touches.length > 1) {
-            if (this.#touchScrolled) e.preventDefault()
-            return
-        }
-        e.preventDefault()
-        const touch = e.changedTouches[0]
-        const x = touch.screenX, y = touch.screenY
+        if (!state || this.#locked || this.scrolled || state.pinched) return
+        state.pinched = globalThis.visualViewport?.scale > 1
+        if (state.pinched || e.touches.length > 1) return
+        if (e.cancelable) e.preventDefault()
+        const { screenX: x, screenY: y } = e.changedTouches[0]
         const dx = state.x - x, dy = state.y - y
         const dt = e.timeStamp - state.t
         state.x = x
         state.y = y
-        state.t = e.timeStamp
-        state.vx = dx / dt
-        state.vy = dy / dt
+        state.dx += dx
+        state.dy += dy
+        // Coalesced events can share a timestamp. Never project an infinite
+        // velocity or let one tiny reverse movement undo a deliberate flick.
+        if (dt > 0) {
+            const mix = this.#touchScrolled && dt < 80 ? .45 : 1
+            state.vx = lerp(state.vx, dx / dt, mix)
+            state.vy = lerp(state.vy, dy / dt, mix)
+            state.t = e.timeStamp
+        }
         this.#touchScrolled = true
-        this.scrollBy(dx, dy)
-    }
-    #onTouchEnd() {
-        this.#touchScrolled = false
-        if (this.scrolled) return
-
-        // XXX: Firefox seems to report scale as 1... sometimes...?
-        // at this point I'm basically throwing `requestAnimationFrame` at
-        // anything that doesn't work
-        requestAnimationFrame(() => {
-            if (globalThis.visualViewport.scale === 1)
-                this.snap(this.#touchState.vx, this.#touchState.vy)
+        if (this.#dragFrame == null) this.#dragFrame = requestAnimationFrame(() => {
+            this.#dragFrame = null
+            this.#flushDrag(state)
         })
     }
+    #onTouchEnd(e) {
+        const state = this.#touchState
+        if (!state || e.touches.length) return
+        const moved = this.#touchScrolled
+        this.#flushDrag(state)
+        this.#cancelDrag()
+        if (!moved || this.scrolled || this.#locked || globalThis.visualViewport?.scale > 1) return
+        const flick = !state.pinched && e.timeStamp - state.t < 90
+        this.snap(flick ? state.vx : 0, flick ? state.vy : 0)
+    }
     // allows one to process rects as if they were LTR and horizontal
-    #getRectMapper() {
+    #getRectMapper(oldSize) {
         if (this.scrolled) {
             const size = this.viewSize
             const margin = this.#margin
@@ -903,7 +965,7 @@ export class Paginator extends HTMLElement {
                     ({ left: size - right - margin, right: size - left - margin })
                 : ({ top, bottom }) => ({ left: top + margin, right: bottom + margin })
         }
-        const pxSize = this.pages * this.size
+        const pxSize = oldSize ?? this.pages * this.size
         return this.#rtl
             ? ({ left, right }) =>
                 ({ left: pxSize - right, right: pxSize - left })
@@ -922,25 +984,32 @@ export class Paginator extends HTMLElement {
     async #scrollTo(offset, reason, smooth) {
         const element = this.#container
         const { scrollProp, size } = this
-        if (element[scrollProp] === offset) {
-            this.#scrollBounds = [offset, this.atStart ? 0 : size, this.atEnd ? 0 : size]
-            this.#afterScroll(reason)
-            return
-        }
-        // FIXME: vertical-rl only, not -lr
+        this.#motion = null
+        if (!size || this.#destroyed) return
         if (this.scrolled && this.#vertical) offset = -offset
-        if ((reason === 'snap' || smooth) && this.hasAttribute('animated')) return animate(
-            element[scrollProp], offset, 300, easeOutQuad,
-            x => element[scrollProp] = x,
-        ).then(() => {
-            this.#scrollBounds = [offset, this.atStart ? 0 : size, this.atEnd ? 0 : size]
-            this.#afterScroll(reason)
-        })
-        else {
+        const finish = () => {
             element[scrollProp] = offset
             this.#scrollBounds = [offset, this.atStart ? 0 : size, this.atEnd ? 0 : size]
             this.#afterScroll(reason)
         }
+        const start = element[scrollProp]
+        const distance = Math.abs(offset - start)
+        if (distance < 1 || !(reason === 'snap' || smooth) || !this.hasAttribute('animated'))
+            return finish()
+        // The finger has already moved most of the page. Settle only the
+        // remaining distance, and stop writing immediately after reflow.
+        const duration = reason === 'snap' ? 75 + 105 * Math.min(1, distance / size) : 200
+        const motion = { offset, size, pages: this.pages, finish: () => {
+            if (this.#motion !== motion) return
+            this.#motion = null
+            finish()
+        } }
+        this.#motion = motion
+        await animate(start, offset, duration, easeOutQuad, x => {
+            if (this.#motion !== motion) return false
+            element[scrollProp] = x
+        })
+        motion.finish()
     }
     async #scrollToPage(page, reason, smooth) {
         const offset = this.size * (this.#rtl ? -page : page)
@@ -1096,21 +1165,34 @@ export class Paginator extends HTMLElement {
             if (this.sections[index]?.linear !== 'no') return index
     }
     async #turnPage(dir, distance) {
-        if (this.#locked) return
+        if (this.#destroyed) return
+        if (this.#locked) {
+            // Bound held-key repeat, but keep the individual clicks of a burst.
+            if (this.#turns.length >= 5) return
+            return new Promise((resolve, reject) =>
+                this.#turns.push({ dir, distance, resolve, reject }))
+        }
         this.#locked = true
+        this.#cancelDrag()
+        this.#motion?.finish()
         // Mothli: the lock is released however the turn ends; a turn that failed or was overtaken
         // used to leave it held, and every later turn was ignored while a swipe still crossed
         try {
             const prev = dir === -1
             const shouldGo = await (prev ? this.#scrollPrev(distance) : this.#scrollNext(distance))
-            if (shouldGo) await this.#goTo({
+            if (shouldGo && !this.#destroyed) await this.#goTo({
                 index: this.#adjacentIndex(dir),
                 anchor: prev ? () => 1 : () => 0,
             })
             if (shouldGo || !this.hasAttribute('animated')) await wait(100)
         } finally {
-            this.#locked = false
+            this.#unlock()
         }
+    }
+    #unlock() {
+        this.#locked = false
+        const next = this.#turns.shift()
+        if (next) this.#turnPage(next.dir, next.distance).then(next.resolve, next.reject)
     }
     prev(distance) {
         return this.#turnPage(-1, distance)
@@ -1167,6 +1249,11 @@ export class Paginator extends HTMLElement {
         this.#view.document.defaultView.focus()
     }
     destroy() {
+        this.#destroyed = true
+        if (this.#resizeFrame != null) cancelAnimationFrame(this.#resizeFrame)
+        this.#motion = null
+        this.#cancelDrag()
+        for (const next of this.#turns.splice(0)) next.resolve()
         this.#observer.disconnect()
         // Mothli: a scene preview can close before a section was resolved.
         this.#view?.destroy()

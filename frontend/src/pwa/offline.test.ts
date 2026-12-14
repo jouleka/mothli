@@ -5,6 +5,7 @@ import {
   acknowledgePosition,
   applyPendingMarks,
   cacheBookForOffline,
+  discardPositionBeforeEpoch,
   flushOfflineMutations,
   isBookSavedOffline,
   initializeOfflineSupport,
@@ -126,6 +127,22 @@ describe("tenant-scoped offline outbox", () => {
       }),
     );
     expect(pendingPosition(book)).toBeNull();
+  });
+
+  test("a mark replay keeps its pass and a reset clears older drafts only", async () => {
+    vi.spyOn(document, "cookie", "get").mockReturnValue("__Host-litlet-csrf=fresh-token");
+    const fetch = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("{}"));
+    const body = { anchor: highlight().anchor };
+    queueMarkCreate(book, "highlights", body, highlight("old"), 0);
+    queueMarkCreate(book, "highlights", body, highlight("new"), 1);
+    discardPositionBeforeEpoch(book, 1, owner);
+    expect(applyPendingMarks(book, []).map((mark) => mark.id)).toEqual(["new"]);
+    await flushOfflineMutations();
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledWith("/api/books/book/highlights", expect.objectContaining({
+      headers: expect.objectContaining({ "X-Reader-Epoch": "1", "X-CSRF-Token": "fresh-token" }),
+      body: JSON.stringify(body),
+    }));
   });
 
   test("keeps optimistic marks visible and deleting an unsynced mark cancels its create", () => {
