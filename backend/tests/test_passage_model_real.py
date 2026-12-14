@@ -61,3 +61,13 @@ def test_the_real_model_finds_the_reworded_passage(key) -> None:
     per_question = (time.perf_counter() - started) / 10
     print(f"\n{model.name}: load {loaded:.2f} s, question {per_question * 1000:.1f} ms, "
           f"peak resident {_peak_mb():.0f} MB, closeness {close:.3f} against {far:.3f}")
+
+
+def test_the_timing_command_runs_the_configured_question_model(monkeypatch, capsys) -> None:
+    """``python -m app.passage_embedder time`` (runbook 4o, before HOSTED_PASSAGE_SEARCH)."""
+    from app import passage_embedder
+
+    monkeypatch.setenv("PASSAGE_MODEL_DIR", FOLDER)
+    assert passage_embedder.main(["time", "--count", "20"]) == 0
+    line = capsys.readouterr().out
+    assert line.startswith("model arctic-m2:") and "20 questions: median" in line

@@ -184,3 +184,64 @@ def embedder_for(settings, purpose: Literal["index", "question"]) -> PassageEmbe
             embedder = _loaded[key] = load_embedder(
                 settings.passage_model, settings.passage_model_dir, threads=threads)
         return embedder
+
+
+# Made-up questions of the lengths readers ask, for timing only (no book's words).
+_TIMING_QUESTIONS = (
+    "Who is she?",
+    "Why did he leave the house so suddenly that night?",
+    "What happened to the letter?",
+    "Remind me where they first met and what was said between them.",
+    "Is the old man the same one who was at the station earlier in the story?",
+    "What did the doctor say about the fever?",
+    "Where are they going now?",
+    "How do the two brothers feel about each other at this point, and why?",
+)
+
+
+def time_questions(model_key: str, model_dir: str | Path, *, threads: int, count: int) -> dict:
+    """Load the model and embed ``count`` made-up questions one at a time, as a reply does:
+    the load's seconds and each question's milliseconds (median, 95th percentile, slowest)."""
+    import time
+
+    started = time.perf_counter()
+    embedder = load_embedder(model_key, model_dir, threads=threads)
+    loaded = time.perf_counter() - started
+    embedder.embed_question(_TIMING_QUESTIONS[0])          # the first call sets things up
+    took = []
+    for number in range(count):
+        started = time.perf_counter()
+        embedder.embed_question(_TIMING_QUESTIONS[number % len(_TIMING_QUESTIONS)])
+        took.append((time.perf_counter() - started) * 1000)
+    took.sort()
+    return {"model": embedder.identity, "threads": threads, "load_seconds": round(loaded, 1),
+            "questions": count, "median_ms": round(took[len(took) // 2], 1),
+            "p95_ms": round(took[min(len(took) - 1, int(0.95 * len(took)))], 1),
+            "slowest_ms": round(took[-1], 1)}
+
+
+def main(argv: list[str] | None = None) -> int:
+    """``python -m app.passage_embedder time``: how fast this server turns a question into its
+    meaning with the configured model and question threads (runbook section 4o). Needs only the
+    model's settings; no switch, database or book."""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Time the passage index's question model")
+    parser.add_argument("command", choices=["time"])
+    parser.add_argument("--count", type=int, default=50)
+    args = parser.parse_args(argv)
+    from app.config import Settings
+
+    settings = Settings()
+    if not settings.passage_model_dir:
+        parser.error("PASSAGE_MODEL_DIR is not set")
+    result = time_questions(settings.passage_model, settings.passage_model_dir,
+                            threads=settings.passage_question_threads, count=max(1, args.count))
+    print(f"model {result['model']}, {result['threads']} threads: loaded in "
+          f"{result['load_seconds']} s; {result['questions']} questions: median "
+          f"{result['median_ms']} ms, p95 {result['p95_ms']} ms, slowest {result['slowest_ms']} ms")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

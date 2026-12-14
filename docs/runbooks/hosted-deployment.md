@@ -1288,33 +1288,85 @@ until you turn it on, and with it off Mothli answers exactly as before.
 
 **Its parts.** Three switches in `deploy/app.env`, each needing the one before:
 `HOSTED_PASSAGE_INDEX` (the worker builds it; needs `READER_CONVERSATION_JEV=true`),
-`HOSTED_PASSAGE_SEARCH` (replies may use it) and `HOSTED_PASSAGE_SHELF`. In this release only the
-first does anything: replies do not use the index yet. The model's files are inside the image
+`HOSTED_PASSAGE_SEARCH` (a reply inside a book also looks there) and `HOSTED_PASSAGE_SHELF`
+(does nothing yet). The model's files are inside the image
 (`PASSAGE_MODEL_DIR`, set by the image; checked against their fingerprints when loaded), so
-nothing is downloaded on the server. `PASSAGE_MODEL` picks the model; leave it as it is. At most
+nothing is downloaded on the server. `PASSAGE_MODEL` picks the model; leave it as it is.
+The worker, the web and the daily erase (section 4a) all read it from `deploy/app.env`, and
+they must agree: **the erase must run with the same `PASSAGE_MODEL` as the worker**, or, with
+the index on in its settings, it erases every index the worker built as "another model's" (each
+is then built again, at processor cost only). Do not set `PASSAGE_MODEL` or
+`HOSTED_PASSAGE_INDEX` for one service alone. With `HOSTED_PASSAGE_INDEX` off in its own
+settings the erase leaves other models' indexes alone and removes only those of book files
+nobody holds. At most
 `HOSTED_PASSAGE_NEW_FILES_PER_DAY` new book files (10 unless you set it) are started for one
 reader in a day; the rest wait for the next day.
 
-**Turning it on.** Set `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` and run
-`docker compose -f deploy/compose.yaml up -d worker`. New reading asks for the index from then on.
-For the books readers have already read, run once:
+**Turning it on, in this order.** Each step waits for the one before.
 
-```
-docker compose -f deploy/compose.yaml run --rm worker python -m app.hosted.companion.passage_index backfill
-```
+1. **The index.** Set `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` (leave
+   `HOSTED_PASSAGE_SEARCH=false`) and run `docker compose -f deploy/compose.yaml up -d worker`.
+   New reading asks for the index from then on.
+2. **The backfill**, once, for the books readers have already read:
 
-It prints `books with a page read: N, runs asked for: N, held back: N` (the last are books of
-readers Mothli does not work for now, left alone). Running it again asks for nothing new while runs wait.
+   ```
+   docker compose -f deploy/compose.yaml run --rm worker python -m app.hosted.companion.passage_index backfill
+   ```
+
+   It prints `books with a page read: N, runs asked for: N, held back: N` (the last are books of
+   readers Mothli does not work for now, left alone). Running it again asks for nothing new
+   while runs wait.
+3. **Check a set is serving.** After a few minutes:
+
+   ```
+   docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+     "SELECT s.model, count(DISTINCT s.id) AS sets, count(c.atom) AS chapters, count(*) FILTER (WHERE s.failed_at IS NOT NULL) AS failed FROM passage_sets s LEFT JOIN passage_chapters c ON c.owner_id = s.owner_id AND c.set_id = s.id GROUP BY s.model"
+   ```
+
+   You want one line, the model `arctic-m2:...`, with `sets` and `chapters` above 0 and
+   `failed` 0. No line at all: the worker has built nothing yet (look at its log); a `failed`
+   above 0: see "Is it healthy?" below. Do not go on until this looks right.
+4. **Time the question model on this server**, in a one-off container with the web's settings
+   and limits (it loads its own copy of the model and stops; the running web is not touched):
+
+   ```
+   docker compose -f deploy/compose.yaml run --rm --no-deps web python -m app.passage_embedder time
+   ```
+
+   It prints `model arctic-m2:..., 2 threads: loaded in N s; 50 questions: median N ms, p95 N
+   ms, slowest N ms`. A reply waits at most 400 ms for the whole lookup (question and
+   database) and uses today's search when it takes longer, so the p95 should be well under
+   200 ms (about 10 ms on a recent laptop). If it is not, stop here: the index would rarely be
+   used, and each reply would wait the 400 ms for nothing.
+5. **The search.** Set `HOSTED_PASSAGE_SEARCH=true` and run
+   `docker compose -f deploy/compose.yaml up -d web`. The web loads the question model in the
+   background as it starts (about 250 MB more in the web's memory; check with
+   `docker stats --no-stream`). Each reply's log line (`"event": "conversation-stream"`) then
+   has `"passage_index": {"outcome": ...}`: `used` (with how many windows it added), `missing`
+   (that book has no index yet), `skipped` (a "who is X?" question), `timeout` or `failed`. The
+   last two mean the reply used today's search; a warning line says which.
 
 **Is it healthy?** The worker loads the model on its first index run. Check its memory then with
 `docker stats --no-stream`: the worker should stay well under its 1 GB limit (the model takes
 about 250 MB, about 370 MB at its busiest). A run that cannot load or run the model ends with
-`internal_error` in the jobs and that book file is left alone for a day.
+`internal_error` in the jobs and that book file is left alone for a day. In the web, many
+`timeout` outcomes in a row mean the server is too slow for the lookup: turn the search off
+(below) and look at step 4 again.
 
-**Turning it off.** Set `HOSTED_PASSAGE_INDEX=false` and run the same `up -d worker`: waiting
-runs are cancelled when claimed and nothing more is built. What was built stays until the daily
-erase (section 4a), which removes the index of every book file nobody holds any more, and every
-index made by another model or window version, whether or not the switch is on.
+**Turning it off, in the reverse order.**
+
+1. **The search first.** Set `HOSTED_PASSAGE_SEARCH=false` and run
+   `docker compose -f deploy/compose.yaml up -d web`. Replies are exactly today's from then on and
+   the web no longer loads the model. This alone is the quick way back if replies look wrong.
+2. **Then the index**, only if you want building to stop too: set `HOSTED_PASSAGE_INDEX=false`
+   and run `docker compose -f deploy/compose.yaml up -d worker`. Waiting runs are cancelled when
+   claimed and nothing more is built. (The web refuses to start with the search on and the index
+   off, so step 1 comes first.)
+
+What was built stays until the daily erase (section 4a), which removes the index of every book
+file nobody holds any more; while `HOSTED_PASSAGE_INDEX` is on in its settings it also removes
+every index made by another model or window version. Turning the index back on later starts
+again from step 1; what is still there is used, not built again.
 
 **Going back to code from before migration 0059.** With web and worker stopped, run
 `backend/scripts/rollback_0059_passage_index.sql` as the 0045 script above shows. It drops the
