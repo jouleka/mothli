@@ -229,9 +229,12 @@ window before their place is usually only partly read.
 **Merging the stretches the way the read map does.** The read map treats two stretches that touch
 or are one character apart as one (`backend/app/catalog/catalog.py:351-359`, used for every source at
 `backend/app/hosted/companion/store_read_map.py:15-19,51-58`). In SQL each stored stretch
-`[a, b)` becomes `int4range(a, b + 1)`. Then `range_agg` joins those that touch, and a window
-`[s, e)` is inside if `int4range(s, e + 1) <@` that union. This gives the same answer as the Python
+`[a, b)` becomes `int8range(a, b + 1)`. Then `range_agg` joins those that touch, and a window
+`[s, e)` is inside if `int8range(s, e + 1) <@` that union. This gives the same answer as the Python
 merge, including the one-character case. A property test compares the two on random maps (step 3).
+The ranges are of `bigint` so that `b + 1` cannot overflow for a stretch ending at the largest
+offset an `INTEGER` column holds (with `int4range` that raised an error and the reply fell back);
+a test covers it.
 
 Windows of chapters that are not the book proper (cover, Gutenberg's page; `content_scope.py:27-33`)
 are not indexed. `read_snapshot` leaves those chapters out of the read text
@@ -329,7 +332,7 @@ shelf AS MATERIALIZED (                -- the set of each, not failed, of the qu
   WHERE s.failed_at IS NULL AND s.dimensions = vector_dims(meaning)),
 read AS MATERIALIZED (                 -- the read map, merged as catalog.py:351-359 merges
   SELECT shelf.book_id, shelf.set_id, rr.atom,
-         range_agg(int4range(rr.start_offset, rr.end_offset + 1)) AS stretches
+         range_agg(int8range(rr.start_offset, rr.end_offset + 1)) AS stretches
   FROM shelf JOIN read_ranges rr ON (rr.owner_id, rr.book_id, rr.book_incarnation)
                                   = (app_current_owner_id(), shelf.book_id, shelf.incarnation)
   GROUP BY ...),
@@ -337,7 +340,7 @@ eligible AS MATERIALIZED (             -- E1: wholly read windows only, BEFORE a
   SELECT ... FROM read
   JOIN passage_chapters c ON (c.set_id, c.atom) = (read.set_id, read.atom)  -- finished only
   JOIN passages p ON (p.set_id, p.atom) = (c.set_id, c.atom)
-  WHERE int4range(p.start_offset, p.end_offset + 1) <@ read.stretches)
+  WHERE int8range(p.start_offset, p.end_offset + 1) <@ read.stretches)
 SELECT book_id, atom, start_offset, end_offset, meaning <=> $meaning AS distance
 FROM eligible ORDER BY distance, book_id, atom, start_offset
 LIMIT least(greatest(want, 0), 60);

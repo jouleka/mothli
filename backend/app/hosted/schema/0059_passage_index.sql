@@ -130,7 +130,8 @@ $$;
 --     their own live book with both fingerprints; the notes account is refused.
 --   * The read map is merged as the companion merges it (catalog.py _merged): stretches that
 --     touch or are one character apart are one. A stored stretch [a, b) becomes [a, b + 1), the
---     union is taken, and a window [s, e) is read in full when [s, e + 1) lies inside it.
+--     union is taken, and a window [s, e) is read in full when [s, e + 1) lies inside it. The
+--     ranges are of bigint, so b + 1 cannot overflow at the largest offset an INTEGER holds.
 --     Every source counts (read, told, import); skimmed pages are never read here.
 --   * Only finished chapters of a set that is not marked failed, ready or still building.
 --   * Windows not read in full are removed before any distance is computed, so they cannot change
@@ -172,7 +173,7 @@ AS $$
   ),
   read AS MATERIALIZED (
     SELECT shelf.book_id, shelf.set_owner, shelf.set_id, marked.atom,
-           range_agg(int4range(marked.start_offset, marked.end_offset + 1)) AS stretches
+           range_agg(int8range(marked.start_offset, marked.end_offset::bigint + 1)) AS stretches
     FROM shelf
     JOIN public.read_ranges AS marked
       ON (marked.owner_id, marked.book_id, marked.book_incarnation)
@@ -189,7 +190,8 @@ AS $$
     JOIN public.passages AS window_row
       ON (window_row.owner_id, window_row.set_id, window_row.atom)
        = (chapter.owner_id, chapter.set_id, chapter.atom)
-    WHERE int4range(window_row.start_offset, window_row.end_offset + 1) <@ read.stretches
+    WHERE int8range(window_row.start_offset, window_row.end_offset::bigint + 1)
+          <@ read.stretches
   )
   SELECT eligible.book_id, eligible.atom, eligible.start_offset, eligible.end_offset,
          (eligible.meaning <=> passage_door.meaning)::double precision AS distance

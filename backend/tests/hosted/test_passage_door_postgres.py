@@ -148,6 +148,27 @@ def test_the_read_map_is_merged_as_the_companion_merges_it(database, tenant_dsn,
     assert _door(tenant_dsn, owner, [book]) == []
 
 
+def test_a_stretch_or_window_at_the_largest_offset_does_not_overflow(
+        database, tenant_dsn, shelf) -> None:
+    """The break it catches: ``end + 1`` taken in INTEGER, so a stored stretch (or a window)
+    ending at 2^31 - 1 raises "integer out of range" and every question on the book falls back;
+    or a fix that clamps the end and so counts the last character as read when it is not."""
+    owner, book, inc = shelf["owner"], shelf["book"], shelf["incarnation"]
+    top = 2**31 - 1
+    with psycopg.connect(database) as conn:
+        _chapter(conn, shelf["set"], 3, [((top - 1500, top), CLOSE), ((0, 1500), FAR)],
+                 length=top)
+        _read(conn, owner, book, inc, 3, 0, top)
+    assert _door(tenant_dsn, owner, [book]) == [(book, 3, top - 1500, top), (book, 3, 0, 1500)]
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE read_ranges SET end_offset=%s WHERE atom=3", (top - 1,))
+    assert _door(tenant_dsn, owner, [book]) == [(book, 3, 0, 1500)]
+    with psycopg.connect(database) as conn:           # two stretches one character apart, at the top
+        conn.execute("UPDATE read_ranges SET end_offset=%s WHERE atom=3", (top - 1000,))
+        _read(conn, owner, book, inc, 3, top - 999, top, source="told")
+    assert _door(tenant_dsn, owner, [book]) == [(book, 3, top - 1500, top), (book, 3, 0, 1500)]
+
+
 def test_a_part_read_chapter_gives_its_read_windows_and_skimmed_pages_count_for_nothing(
         database, tenant_dsn, shelf) -> None:
     """The break it catches: a chapter treated as all or nothing, or skimmed pages counted."""
