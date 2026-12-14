@@ -189,6 +189,19 @@ def _story_memory(request: Request, owner_id: OwnerId, book: str) -> None:
         PassageIndexQueue(request.app.state.companion_dsn, owner_id).ensure(book)
 
 
+def _passages(request: Request, owner_id: OwnerId, book: str):
+    """The in-book reply's passage-index lookup for this reader's book while
+    ``HOSTED_PASSAGE_SEARCH`` is on (ADR 0060 section 7), else None: the reply is today's."""
+    settings = request.app.state.settings
+    if not settings.hosted_passage_search:
+        return None
+    # Imported here: with the switch off, nothing of the passage index is loaded.
+    from app.hosted.companion.passage_search import reply_passages
+
+    return reply_passages(request.app.state.companion_dsn, owner_id, book, settings=settings,
+                          embedder=getattr(request.app.state, "passage_embedder", None))
+
+
 def _finished(request: Request, owner_id: OwnerId, book: str) -> None:
     """A chapter was finished: ask for its notes and for the book's story memory (ADR 0042
     section 2, ADR 0044 section 3). Neither is waited for."""
@@ -357,7 +370,8 @@ def ask_the_book_stream(book_id: uuid.UUID, body: AskRequest, request: Request,
         events = stream_read_prefix(str(book_id), body, catalog, store, settings,
                                     request.app.state.platform_client, source,
                                     notes_builder=_notes_queue(request, owner_id),
-                                    recollector=_recollector(request, owner_id))
+                                    recollector=_recollector(request, owner_id),
+                                    passages=_passages(request, owner_id, str(book_id)))
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     return StreamingResponse(

@@ -85,6 +85,51 @@ def read_snapshot(book_id, catalog, settings, worker):
     return point, permitted, {**state, "read_through": whole, "finished_through": finished}, manifest, book, held
 
 
+def _offset(value):
+    return isinstance(value, int) and not isinstance(value, bool) and 0 <= value <= END
+
+
+def read_window(chapters, held, atom, start, end):
+    """The text of characters ``[start, end)`` of chapter ``atom`` (spaces collapsed, the read
+    map's count), cut from the reader's own read text, or None (ADR 0060 section 1, E3).
+
+    ``chapters`` and ``held`` are one ``read_snapshot``: its read chapters and the read map it was
+    built from. The window is returned only when it lies wholly inside one stretch of that map, in
+    a chapter of the book proper with read text. It is cut from that stretch's own text in
+    ``chapters`` (the read stretches joined by ``GAP``), so whatever the numbers, nothing but read
+    text can come back. This is the check that does not trust the passage door: anything that
+    does not add up (a stretch the joined text does not hold where the map says, a chapter not in
+    the snapshot, offsets out of order or out of range) gives None.
+    """
+    if not (_offset(atom) and _offset(start) and _offset(end)) or start >= end:
+        return None
+    entry = next((chapter for chapter in chapters if chapter.get("ordinal") == atom), None)
+    if entry is None or not isinstance(entry.get("text"), str):
+        return None
+    # The whole map is checked against the joined text before anything is cut: every stretch in
+    # order and apart, a GAP exactly where one stretch's text ends, and the text ending exactly
+    # where the last one does. A map that is not the one the text was joined from gives None.
+    text, place, previous, found = entry["text"], 0, None, None
+    for index, stretch in enumerate(held.get(atom) or []):
+        if not (isinstance(stretch, (tuple, list)) and len(stretch) == 2):
+            return None
+        a, b = stretch
+        if not (_offset(a) and _offset(b)) or a >= b or (previous is not None and a <= previous):
+            return None
+        if index:
+            if text[place:place + len(GAP)] != GAP:
+                return None
+            place += len(GAP)
+        if found is None and a <= start and end <= b:
+            found = place + start - a
+        place += b - a
+        previous = b
+    if found is None or place != len(text):
+        return None
+    piece = text[found:found + end - start]
+    return piece if len(piece) == end - start and GAP not in piece else None
+
+
 def skimmed_chapters(book_id, book, catalog):
     """The chapters with pages turned through quickly here.
 

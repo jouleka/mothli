@@ -560,6 +560,13 @@ def create_app(
                 app.state.companion_sources = SourceParseCache(
                     settings.segmentation_cache_max_entries
                 )
+                if settings.hosted_passage_search:
+                    # ADR 0060 section 8: the question model loads in the background now, not
+                    # on the first question. Imported here: with the switch off, nothing of
+                    # the passage index is loaded.
+                    from app.hosted.companion.passage_search import warm_up
+
+                    warm_up(settings)
                 tenant_dsn = settings.hosted_tenant_dsn.get_secret_value()
                 app.state.readiness = _HostedReadiness(
                     read_marker=schema_marker_reader or (lambda: _read_schema_marker(tenant_dsn)),

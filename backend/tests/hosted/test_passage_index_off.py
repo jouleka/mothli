@@ -15,6 +15,8 @@ import uuid
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
+
 from app.config import Settings
 from app.hosted.companion import routes
 from app.hosted.tenant.models import OwnerId
@@ -72,3 +74,18 @@ def test_a_finished_chapter_asks_for_no_index_with_the_switch_off(monkeypatch) -
             companion_dsn="postgresql://unused.invalid/x")))
         routes._story_memory(request, OwnerId(uuid.uuid4()), f"book-{index}")
     assert asked == ["book-True"]
+
+
+def test_a_reply_with_the_search_switch_off_asks_nothing_of_the_index(monkeypatch) -> None:
+    """The reply's own step: with ``HOSTED_PASSAGE_SEARCH`` off (its default) the route hands
+    the reply no lookup, and does so without importing anything of the index: each module of it
+    is made unimportable here, so an import would fail this test."""
+    for name in NEVER:
+        monkeypatch.setitem(sys.modules, name, None)
+    request = SimpleNamespace(app=SimpleNamespace(state=SimpleNamespace(
+        settings=Settings(_env_file=None), companion_dsn="postgresql://unused.invalid/x")))
+    assert routes._passages(request, OwnerId(uuid.uuid4()), "book") is None
+    on = SimpleNamespace(hosted_passage_search=True)
+    request.app.state.settings = on
+    with pytest.raises(ImportError):              # proves the guard above is what kept it out
+        routes._passages(request, OwnerId(uuid.uuid4()), "book")
