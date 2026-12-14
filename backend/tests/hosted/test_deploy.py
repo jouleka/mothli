@@ -260,7 +260,10 @@ def test_every_setting_hosted_startup_requires_has_a_place_in_the_deployment() -
                "HOSTED_JOB_HANDLER": "app.hosted.companion.jobs:CompanionJobs",
                "HOSTED_STORY_MEMORY": "true",
                # ADR 0059: history import ships off until the owner turns it on.
-               "HOSTED_HISTORY_IMPORT": "false"}
+               "HOSTED_HISTORY_IMPORT": "false",
+               # ADR 0060: the passage index ships off, one switch per deploy.
+               "HOSTED_PASSAGE_INDEX": "false", "HOSTED_PASSAGE_SEARCH": "false",
+               "HOSTED_PASSAGE_SHELF": "false"}
     for name in (".env.example", "app.env.example"):
         for line in (DEPLOY / name).read_text(encoding="utf-8").splitlines():
             if re.match(r"^[A-Z_]+=", line):

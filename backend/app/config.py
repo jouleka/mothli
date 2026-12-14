@@ -17,6 +17,9 @@ from urllib.parse import urlsplit
 from pydantic import Field, SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.passage_models import DEFAULT_MODEL as DEFAULT_PASSAGE_MODEL
+from app.passage_models import passage_model
+
 # app/config.py -> app -> backend -> repo root (D-A7: parents[2], verified against the layout)
 ENV_FILE = str(Path(__file__).resolve().parents[2] / ".env")
 POLAR_ID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
@@ -344,6 +347,23 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
+    # ADR 0060: the passage index, built once per book file by the worker's passage_index jobs
+    # with a small model run on this server (no AI company, nothing paid per use). All off: no
+    # job is asked for, the model is never loaded, and every reply is built as before.
+    # HOSTED_PASSAGE_INDEX builds it; HOSTED_PASSAGE_SEARCH (later, step 5) uses it in a book's
+    # reply; HOSTED_PASSAGE_SHELF (later, step 6) in the home reply. Each needs the one before.
+    hosted_passage_index: bool = False
+    hosted_passage_search: bool = False
+    hosted_passage_shelf: bool = False
+    # Which model (a key of ``app.passage_models.MODELS``), where the image keeps its checked
+    # files, and how many processor threads it uses to build and to embed a question.
+    passage_model: str = DEFAULT_PASSAGE_MODEL
+    passage_model_dir: str = ""
+    passage_index_threads: int = Field(default=1, ge=1, le=16)
+    passage_question_threads: int = Field(default=2, ge=1, le=16)
+    # The guard against abuse: how many new sets one reader's runs may be the first to make in a
+    # UTC day. Building costs only processor time; a reader who is really reading never meets it.
+    hosted_passage_new_files_per_day: int = Field(default=10, ge=0, le=100000)
     # Polar product IDs, current first. Keep earlier IDs to recognize existing subscriptions.
     hosted_billing_dsn: SecretStr | None = None
     polar_environment: Literal["sandbox", "production"] = "sandbox"
@@ -405,6 +425,8 @@ class Settings(BaseSettings):
             self.jev_enabled = self.reader_conversation_jev = False
             self.reader_conversation_stream = False
             self.hosted_story_memory = False
+            self.hosted_passage_index = self.hosted_passage_search = False
+            self.hosted_passage_shelf = False
         if not self.reader_memory_ingest and (self.deployment_mode != "local" or not self.reader_page_context):
             raise ValueError("deferred memory ingestion requires local page context")
         if self.reader_conversation_stream is None:
@@ -459,6 +481,21 @@ class Settings(BaseSettings):
             raise ValueError("HOSTED_STORY_MEMORY is a hosted-mode setting")
         if self.hosted_story_memory and not self.reader_conversation_jev:
             raise ValueError("story memory in hosted mode requires READER_CONVERSATION_JEV")
+        # ADR 0060 section 12: the passage index serves only hosted replies.
+        passage_model(self.passage_model)
+        for label, on in (("HOSTED_PASSAGE_INDEX", self.hosted_passage_index),
+                          ("HOSTED_PASSAGE_SEARCH", self.hosted_passage_search),
+                          ("HOSTED_PASSAGE_SHELF", self.hosted_passage_shelf)):
+            if on and not hosted:
+                raise ValueError(f"{label} is a hosted-mode setting")
+        if self.hosted_passage_shelf and not self.hosted_passage_search:
+            raise ValueError("HOSTED_PASSAGE_SHELF requires HOSTED_PASSAGE_SEARCH")
+        if self.hosted_passage_search and not self.hosted_passage_index:
+            raise ValueError("HOSTED_PASSAGE_SEARCH requires HOSTED_PASSAGE_INDEX")
+        if self.hosted_passage_index and not self.reader_conversation_jev:
+            raise ValueError("the passage index requires READER_CONVERSATION_JEV")
+        if self.hosted_passage_index and not self.passage_model_dir:
+            raise ValueError("HOSTED_PASSAGE_INDEX requires PASSAGE_MODEL_DIR")
         # ADR 0045 step 3: Polar's messages. A line left empty is no secret.
         if self.polar_webhook_secret is not None \
                 and not self.polar_webhook_secret.get_secret_value():

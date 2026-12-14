@@ -1,0 +1,186 @@
+"""The passage index's model: a window or a question in, its meaning as numbers out (ADR 0060).
+
+Runs on this server's processor with ONNX Runtime; no AI company is called. It is loaded lazily,
+once per process, and only while a passage switch is on (``embedder_for``): with the switches off
+this module's libraries are never imported.
+
+How it runs is what the bench measured (bench report sections 4 and 5):
+
+- words with SentencePiece and the XLM-R ``sentencepiece.bpe.model``, shifted to the model's ids
+  as fairseq does (``<s>`` 0, ``</s>`` 2, ``<unk>`` 3, every other piece one up), cut to the model's
+  word limit; not ``tokenizer.json``, which takes about 390 MB in memory;
+- weights saved as ONNX external data, so the runtime maps the file instead of copying it;
+- one text at a time, so a window's numbers never depend on what else was embedded with it;
+- the first ``dimensions`` numbers kept and scaled back to length one.
+
+Every file is checked against the manifest the image's build wrote, and the manifest against the
+registry (``app.passage_models``), before the model is used.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import threading
+from pathlib import Path
+from typing import Literal
+
+from app.passage_models import (
+    MANIFEST_FILE,
+    WEIGHTS_DATA_FILE,
+    WEIGHTS_FILE,
+    WORDS_FILE,
+    PassageModel,
+    passage_model,
+)
+from app.retrieval_passages import embedding_text
+
+# The model's ids for SentencePiece's own (fairseq's shift for the XLM-R vocabulary).
+_START, _END, _UNKNOWN, _SHIFT = 0, 2, 3, 1
+
+
+class PassageModelError(RuntimeError):
+    """The model's files are missing, altered, or not the ones the registry names."""
+
+
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def model_folder(model: PassageModel, model_dir: str | Path) -> Path:
+    return Path(model_dir) / model.name
+
+
+def check_model_files(model: PassageModel, model_dir: str | Path) -> Path:
+    """The model's folder, once every file matches the manifest and the manifest the registry."""
+    folder = model_folder(model, model_dir)
+    try:
+        manifest = json.loads((folder / MANIFEST_FILE).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise PassageModelError("the passage model's manifest is missing or unreadable") from exc
+    if not isinstance(manifest, dict):
+        raise PassageModelError("the passage model's manifest is not an object")
+    expected_source = {"weights": model.weights.sha256, "words": model.words.sha256}
+    if manifest.get("identity") != model.identity or manifest.get("source") != expected_source:
+        raise PassageModelError("the passage model's files were made for another registry entry")
+    files = manifest.get("files")
+    if not isinstance(files, dict) or set(files) != {WEIGHTS_FILE, WEIGHTS_DATA_FILE, WORDS_FILE}:
+        raise PassageModelError("the passage model's manifest does not list its files")
+    if files[WORDS_FILE] != model.words.sha256:
+        raise PassageModelError("the passage model's words are not the publisher's file")
+    for name, sha256 in files.items():
+        path = folder / name
+        if not path.is_file() or _sha256(path) != sha256:
+            raise PassageModelError(f"the passage model's file {name} is missing or altered")
+    return folder
+
+
+class PassageEmbedder:
+    """One model, ready to embed. Built by ``load_embedder``; tests pass a stand-in session."""
+
+    def __init__(self, model: PassageModel, session, words) -> None:
+        self.model = model
+        self.identity = model.identity
+        self.dimensions = model.dimensions
+        self._session = session
+        self._words = words
+        self._inputs = {item.name for item in session.get_inputs()}
+        outputs = {item.name for item in session.get_outputs()}
+        if model.output not in outputs or not {"input_ids", "attention_mask"} <= self._inputs:
+            raise PassageModelError("the passage model's graph is not the one the registry names")
+        # One text at a time in this process: memory stays at one run's worth, and a question
+        # waits for a window at most (the worker embeds no questions, the web no windows).
+        self._turn = threading.Lock()
+
+    def embed_question(self, question: str) -> tuple[float, ...]:
+        return self._embed(self.model.query_prefix + question)
+
+    def embed_passage(self, title: str, passage: str) -> tuple[float, ...]:
+        return self._embed(self.model.passage_prefix + embedding_text(title, passage))
+
+    def ids(self, text: str) -> list[int]:
+        unknown = self._words.unk_id()
+        pieces = [_UNKNOWN if piece == unknown else piece + _SHIFT
+                  for piece in self._words.encode(text)]
+        return [_START, *pieces[:self.model.max_tokens - 2], _END]
+
+    def _embed(self, text: str) -> tuple[float, ...]:
+        import numpy as np
+
+        ids = np.asarray([self.ids(text)], dtype=np.int64)
+        mask = np.ones_like(ids)
+        feeds = {"input_ids": ids, "attention_mask": mask}
+        if "token_type_ids" in self._inputs:
+            feeds["token_type_ids"] = np.zeros_like(ids)
+        with self._turn:
+            (out,) = self._session.run([self.model.output], feeds)
+        out = np.asarray(out, dtype=np.float32)
+        if self.model.pooling == "pooled":
+            vector = out[0]
+        elif self.model.pooling == "mean":
+            vector = out[0].mean(axis=0)  # every word counts: one text, so no padding
+        else:  # pragma: no cover - the registry names only these two
+            raise PassageModelError("unknown pooling")
+        if vector.shape != (self.model.native_dimensions,):
+            raise PassageModelError("the passage model gave numbers of another size")
+        vector = vector[:self.model.dimensions]
+        norm = float(np.linalg.norm(vector))
+        if not np.isfinite(norm) or norm <= 0:
+            raise PassageModelError("the passage model gave no direction")
+        return tuple(float(value) for value in vector / norm)
+
+
+def load_embedder(model_key: str, model_dir: str | Path, *, threads: int) -> PassageEmbedder:
+    """Check the files and open the model. Expensive: use ``embedder_for``, which keeps it."""
+    model = passage_model(model_key)
+    if not model_dir:
+        raise PassageModelError("PASSAGE_MODEL_DIR is not set")
+    if not isinstance(threads, int) or isinstance(threads, bool) or not 1 <= threads <= 16:
+        raise ValueError("threads must be between 1 and 16")
+    folder = check_model_files(model, model_dir)
+
+    import onnxruntime
+    import sentencepiece
+
+    words = sentencepiece.SentencePieceProcessor(model_file=str(folder / WORDS_FILE))
+    options = onnxruntime.SessionOptions()
+    options.intra_op_num_threads = threads
+    options.inter_op_num_threads = 1
+    options.execution_mode = onnxruntime.ExecutionMode.ORT_SEQUENTIAL
+    options.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
+    options.log_severity_level = 3  # errors only; the runtime logs nothing of the inputs
+    session = onnxruntime.InferenceSession(
+        str(folder / WEIGHTS_FILE), options, providers=["CPUExecutionProvider"])
+    return PassageEmbedder(model, session, words)
+
+
+_loaded: dict[tuple[str, str, int], PassageEmbedder] = {}
+_loading = threading.Lock()
+
+
+def embedder_for(settings, purpose: Literal["index", "question"]) -> PassageEmbedder:
+    """This process's model for building (``index``) or for a question, loaded on first use.
+
+    Refused while the matching switch is off, so a process with the switches off never loads it.
+    """
+    if purpose == "index":
+        if not settings.hosted_passage_index:
+            raise PassageModelError("HOSTED_PASSAGE_INDEX is off")
+        threads = settings.passage_index_threads
+    elif purpose == "question":
+        if not settings.hosted_passage_search:
+            raise PassageModelError("HOSTED_PASSAGE_SEARCH is off")
+        threads = settings.passage_question_threads
+    else:
+        raise ValueError("purpose must be index or question")
+    key = (settings.passage_model, str(settings.passage_model_dir), threads)
+    with _loading:
+        embedder = _loaded.get(key)
+        if embedder is None:
+            embedder = _loaded[key] = load_embedder(
+                settings.passage_model, settings.passage_model_dir, threads=threads)
+        return embedder

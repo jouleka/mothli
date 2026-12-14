@@ -5,6 +5,7 @@
 !backend/uv.lock
 !backend/app/**
 !backend/scripts/hosted_roles.py
+!backend/scripts/passage_model_files.py
 !frontend/package.json
 !frontend/package-lock.json
 !frontend/index.html
