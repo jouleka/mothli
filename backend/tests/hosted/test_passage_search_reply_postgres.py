@@ -200,7 +200,7 @@ def test_no_unread_text_reaches_a_model_while_the_index_finds_a_read_window(
     assert built(database) == [1, 2, 3]            # the canaries' windows are in the index
     caplog.set_level("INFO", logger="mothli.conversation")
     models = StandIns(search_app[2].state.platform_client, monkeypatch, reply=line(1, 2))
-    ask(a, book, models)
+    events = ask(a, book, models)
     everything = models.everything()
     assert models.writes == 1 and models.checked
     assert [text for text in unread_text() if text in everything] == []
@@ -218,6 +218,10 @@ def test_no_unread_text_reaches_a_model_while_the_index_finds_a_read_window(
     assert record["passage_index"]["outcome"] == "used" and record["passage_index"]["added"] >= 1
     assert record["passage_index"]["dropped"] == 0
     assert "astrolabe" not in json.dumps(record["passage_index"])
+    # The lookup's time is in the server's record and in nothing the reader is sent: it would
+    # tell them whether another reader of the same file has had its index built.
+    assert record["stages_ms"]["passage_index"] >= 0
+    assert all("passage_index" not in json.dumps(event) for event in events)
 
 
 def test_forged_door_rows_are_dropped_by_read_window(search_app, readers, database, worker_dsn,

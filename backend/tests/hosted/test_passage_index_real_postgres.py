@@ -141,15 +141,16 @@ def test_the_real_index_on_postgres_gives_the_in_memory_runs_passages(
             if report["outcome"] == "used":
                 assert report["dropped"] == 0 and report["added"] >= 1
             unread += sum(evaluation.unread_characters(p, local, held) for p in found)
-            # The same lookup through the streamed reply, for its own timing.
+            # The same lookup through the streamed reply, for its own timing (the server's log
+            # record has it; the reader's payload never does).
             events = a.ask(book_id, q["q"])
             assert a.call("DELETE", f"/api/books/{book_id}/conversation").status_code == 204
-            stages = events[-1]["answer"]["timing"]["stages_ms"]
-            if "passage_index" in stages:
-                reply_ms.append(stages["passage_index"])
-        outcomes = [json.loads(r.getMessage()).get("passage_index", {}).get("outcome")
-                    for r in caplog.records
-                    if r.getMessage().startswith('{"event": "conversation-stream"')]
+            assert "passage_index" not in events[-1]["answer"]["timing"]["stages_ms"]
+        logged = [json.loads(r.getMessage()) for r in caplog.records
+                  if r.getMessage().startswith('{"event": "conversation-stream"')]
+        outcomes = [record.get("passage_index", {}).get("outcome") for record in logged]
+        reply_ms = [record["stages_ms"]["passage_index"] for record in logged
+                    if "passage_index" in record["stages_ms"]]
 
     def spread(values):
         values = sorted(values)

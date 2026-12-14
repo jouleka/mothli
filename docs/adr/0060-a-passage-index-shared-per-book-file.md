@@ -351,6 +351,11 @@ another size, just finds nothing.
 **What one reader can learn about another.** Nothing a reader is shown changes. As with notes
 (`0044:334-342`), only timing could hint: a rare file's index may already be ready for its second
 reader. That reader sees nothing about it, only possibly a better passage on their first question.
+The lookup's own time is the clearest such hint ("no index for this file" answers in under a
+millisecond, an index embeds the question first), so it is kept in the server's
+`conversation-stream` record only and never sent to the reader: the reply's `timing.stages_ms`
+has no `passage_index`. Only the reply's overall times remain, where the lookup's tens of
+milliseconds run beside the reply's own work and are lost among the model calls.
 
 ### 4. Text and words in the shared index: none (decided)
 

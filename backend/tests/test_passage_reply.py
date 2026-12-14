@@ -443,5 +443,9 @@ def test_a_reply_with_the_index_reads_its_windows_around_the_recent_ones(lamp_en
     [record] = records(caplog)
     assert record["passage_index"] == {"outcome": "used", "returned": len(rows),
                                        "added": len(rows), "dropped": 0, "same": 0}
-    assert events[-1]["answer"]["timing"]["stages_ms"]["passage_index"] >= 0
+    # The lookup's time is the server's alone: "no index yet" answers far sooner than an index
+    # that embeds the question, so the reader's payload would tell them whether another reader of
+    # the same file has had it built.
+    assert record["stages_ms"]["passage_index"] >= 0
+    assert "passage_index" not in json.dumps(events[-1]["answer"])
     assert seen["reply"] and lamp_line(3, 1) not in seen["reply"][-1]

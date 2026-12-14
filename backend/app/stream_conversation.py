@@ -883,7 +883,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
     def events():
         failure, first_ms, shown, dropped = None, None, 0, 0
         finished = intent_thread = None
-        lookup = index_report = None
+        lookup = index_report = index_ms = None
         try:
             if not chapters:
                 yield {"type": "done", "answer": payload([])}
@@ -928,8 +928,10 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 name_link=lambda s, q: jev_run(s, q, "stream-name-link"),
                 index=(None if lookup is None else lookup.rows if lookup else lambda: None))
             if lookup:
-                with lock:
-                    timings["passage_index"] = lookup.elapsed_ms()
+                # The server's log record only, never the reader's payload: "no index for this
+                # file" answers far sooner than an index that embeds the question, so the figure
+                # would tell a reader whether another reader of the same file has had it built.
+                index_ms = lookup.elapsed_ms()
             note("retrieval", retrieval_started)
             notes = (select_notes(usable_notes(book_id, chapters, catalog), query)
                      if settings.reader_story_notes else [])
@@ -1073,7 +1075,9 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 record = {"event": "conversation-stream", "request_id": request_id,
                           "elapsed_ms": round((perf_counter() - started) * 1000, 2),
                           "first_sentence_ms": first_ms, "sentences": shown, "dropped": dropped,
-                          "stages_ms": dict(timings), **failure_fields(failure),
+                          "stages_ms": {**timings, **({} if index_ms is None
+                                                      else {"passage_index": index_ms})},
+                          **failure_fields(failure),
                           **({"passage_index": index_report} if index_report else {}),
                           "history_turns": len(history), "question_chars": len(body.question),
                           "calls": [{k: v for k, v in call.items()
