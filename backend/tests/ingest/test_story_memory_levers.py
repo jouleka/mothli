@@ -316,14 +316,16 @@ def test_unset_a_book_pinned_to_another_extractor_still_needs_its_migration(libr
     assert seen == []
 
 
-def test_a_pin_the_setting_cannot_follow_is_refused_as_before(library):
-    """Another provider's pin (or an unpriced model) is never followed silently."""
+@pytest.mark.parametrize("pin", ["codex-local:gpt-6.1-terra",          # another provider
+                                 "openai-compatible:gpt-7-unpriced"])   # an unpriced model
+def test_a_pin_the_setting_cannot_follow_is_refused_as_before(library, pin):
+    """Another provider's pin, or an unpriced model's, is never followed silently."""
     book_id, chapters = library.add_book()
     seen = []
     client = native_client(seen)
     ingest(library, client, library.settings, book_id, chapters, 1)
     with library.memory.book(book_id) as mem:
-        repin(mem, "anthropic:claude-haiku-4-5-20251001")
+        repin(mem, pin)
     seen.clear()
     settings = library.settings.model_copy(update={"story_memory_extraction_model": "gpt-6-luna"})
     with pytest.raises(ModelMigrationRequired):
