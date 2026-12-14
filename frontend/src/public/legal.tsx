@@ -10,11 +10,10 @@ import type { Operator } from "./site";
 
 export const UPDATED = "14 December 2026";
 
-export const PADDLE_LINKS = {
-  buyerTerms: "https://www.paddle.com/legal/checkout-buyer-terms",
-  refundPolicy: "https://www.paddle.com/legal/refund-policy",
-  privacy: "https://www.paddle.com/legal/privacy",
-  help: "https://paddle.net",
+export const POLAR_LINKS = {
+  buyerTerms: "https://polar.sh/legal/checkout-buyer-terms",
+  privacy: "https://polar.sh/legal/privacy-policy",
+  help: "mailto:support@polar.sh",
 } as const;
 
 /** The stores' own pages, for a plan bought in the Mothli app. */
@@ -203,9 +202,9 @@ export function Terms({ operator }: PageProps) {
               year.
             </p>
             <p>
-              On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the
-              seller. <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out> apply to your
-              payment, your tax and your receipts. Paddle handles your card details, and we never see
+              On the web, Polar sells the plan to you on our behalf. When you pay, you buy from Polar, which is the
+              seller. <Out href={POLAR_LINKS.buyerTerms}>Polar’s buyer terms</Out> apply to your
+              payment, your tax and your receipts. Polar handles your card details, and we never see
               them.
             </p>
           </>
@@ -368,8 +367,8 @@ export function Privacy({ operator, writer = null }: PageProps) {
             <strong>Your plan.</strong>{" "}
             {app ? <>Any gift of Mothli. </> : (
               <>
-                Any gift of Mothli, and your plan’s status and dates as Paddle reports them, with
-                Paddle’s ids for your plan and for you as its customer.{" "}
+                Any gift of Mothli, and your plan’s status and dates as Polar reports them, with
+                Polar’s ids for your plan and for you as its customer.{" "}
               </>
             )}
             If you buy the plan in the Mothli app, your purchase and your plan’s status as Apple or
@@ -424,13 +423,12 @@ export function Privacy({ operator, writer = null }: PageProps) {
           )}
           {!app && (
             <li>
-              <strong>Paddle</strong>, when you join the plan. You buy the plan from Paddle, and
-              Paddle collects what it needs for the payment (such as your email address, your country
+              <strong>Polar</strong>, when you join the plan. You buy the plan from Polar, and
+              Polar collects what it needs for the payment (such as your email address, your country
               and your card) under{" "}
-              <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>. We give Paddle your
-              account’s id inside each checkout, so it can tell us whose plan it is, and your email
-              address to fill in its checkout form. Paddle tells us your plan’s status and dates.
-              Paddle’s checkout opens from Paddle’s own site, and may use cookies of its own there.
+              <Out href={POLAR_LINKS.privacy}>Polar’s privacy policy</Out>. We give Polar your
+              account ID and a checkout reference so we can match your payment to your account. Polar tells us your plan’s status and dates.
+              Polar’s checkout opens from Polar’s own site, and may use cookies of its own there.
             </li>
           )}
           <li>
@@ -475,9 +473,9 @@ export function Privacy({ operator, writer = null }: PageProps) {
         {!app && (
           <p>
             If you bought the plan on the web, deleting your account stops it from renewing. After the
-            30 days we erase your plan’s details with everything else. Paddle is the seller of the
+            30 days we erase your plan’s details with everything else. Polar is the seller of the
             plan on the web, so it keeps its own records of your purchases and payments, even after
-            we erase your account. We don’t ask Paddle to delete them.
+            we erase your account. We don’t ask Polar to delete them.
           </p>
         )}
         <p>
@@ -552,8 +550,8 @@ export function Refunds({ operator }: PageProps) {
         </p>
       ) : (
         <p className="pp-lede">
-          On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds
-          are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app,
+          On the web, Polar handles payments for Mothli and sells the plan on our behalf. So refunds
+          are handled by Polar, under Polar’s own terms. For a plan bought in the Mothli app,
           refunds go through Apple or Google Play. Here’s how it works.
         </p>
       )}
@@ -577,11 +575,9 @@ export function Refunds({ operator }: PageProps) {
       <Section title="Asking for a refund">
         {!app && (
           <p>
-            For a plan bought on the web, refunds are decided by Paddle, under{" "}
-            <Out href={PADDLE_LINKS.refundPolicy}>Paddle’s refund policy</Out> and{" "}
-            <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out>. To ask for one, use the
-            link in the receipt Paddle emailed you, or go to{" "}
-            <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
+            For a plan bought on the web, refunds are decided by Polar, under{" "}
+            <Out href={POLAR_LINKS.buyerTerms}>Polar’s buyer terms</Out>. To ask for one, use the contact address on your receipt or email{" "}
+            <Out href={POLAR_LINKS.help}>support@polar.sh</Out>.
           </p>
         )}
         <p>
@@ -610,7 +606,7 @@ export function Refunds({ operator }: PageProps) {
             <>Apple’s or Google’s terms explain how it applies to you and how to use it.</>
           ) : (
             <>
-              Paddle’s terms explain how it applies to you and how to use it. For a plan bought in
+              Polar’s terms explain how it applies to you and how to use it. For a plan bought in
               the app, Apple’s or Google’s terms do.
             </>
           )}
@@ -642,8 +638,8 @@ export function Contact({ operator }: PageProps) {
       <Section title="Payments and receipts">
         {!app && (
           <p>
-            Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also
-            help you directly at <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
+            Polar sells the plan on our behalf. For a receipt, a payment or a refund, Polar can also
+            help you directly at <Out href={POLAR_LINKS.help}>support@polar.sh</Out>.
           </p>
         )}
         <p>

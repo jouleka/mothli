@@ -167,9 +167,9 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     "history_statistics_refresh()": frozenset({"EXECUTE"}),
 }
 
-# ADR 0045 sections 1 and 7, step 3 (migration 0039): the billing role, used only by Paddle's
+# ADR 0045 sections 1 and 7, step 3 (migration 0039): the billing role, used only by Polar's
 # message route and, from step 4, the subscribe, cancel, keep and portal routes and the regular
-# check against Paddle (app/hosted/subscribe.py, app/hosted/paddle_check.py). It does not bypass row-level
+# check against Polar (app/hosted/subscribe.py, app/hosted/polar_check.py). It does not bypass row-level
 # security: each message's transaction is set to the account the message is for, as the tenant
 # role's is set to the session's reader, so it reads and writes that one reader's plan and their
 # recorded messages only. Exactly section 1's rights on its two tables, and one function: which
@@ -177,10 +177,10 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # is not erased), the one look across accounts it needs, answered as one id.
 BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "reader_plans": frozenset({"SELECT", "INSERT", "UPDATE"}),
-    "paddle_events": frozenset({"SELECT", "INSERT"}),
+    "polar_events": frozenset({"SELECT", "INSERT"}),
     # Step 4 (migration 0040): the checkouts the subscribe route makes, read and used up when a
     # new subscription is applied. No DELETE: an erased account's rows go with the purge.
-    "paddle_checkouts": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    "polar_checkouts": frozenset({"SELECT", "INSERT", "UPDATE"}),
     # ADR 0058 (migration 0054): the store subscriptions a purchase claims and the regular check
     # and the plan sheet bring up to date. DELETE, for two cases only (store_purchases._record,
     # _end_linked): a lapsed subscription that the store says was bought again for another
@@ -190,9 +190,9 @@ BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "plan_subscriptions": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
 }
 BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
-    "paddle_reader(text,uuid)": frozenset({"EXECUTE"}),
-    # Step 4: the stored subscriptions the regular check fetches from Paddle, ids only.
-    "paddle_plans_to_check(integer)": frozenset({"EXECUTE"}),
+    "polar_reader(text,uuid)": frozenset({"EXECUTE"}),
+    # Step 4: the stored subscriptions the regular check fetches from Polar, ids only.
+    "polar_plans_to_check(integer)": frozenset({"EXECUTE"}),
     # ADR 0058: who holds a store subscription and whose binding token a purchase carries; and
     # the store subscriptions the regular check asks the stores about, ids only.
     "store_purchase_holders(text,text,uuid)": frozenset({"EXECUTE"}),

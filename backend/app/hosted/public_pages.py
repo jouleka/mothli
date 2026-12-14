@@ -15,7 +15,7 @@ every value escaped for HTML, and the browser's app then takes over and draws th
 The prices are written as the app writes them: by the currency table the build read from the
 app's own formatting, and only if this module's figures agree with every plan the build checked
 against the app's own (``checks``); otherwise the page shows the plan without figures, as it does
-when Paddle cannot be read. Where the operator is not set, the pages say Mothli is not open here,
+when Polar cannot be read. Where the operator is not set, the pages say Mothli is not open here,
 as the app does. Where the file is missing or not as expected, the answer is 503 and the proxy
 serves the app's own page instead.
 
@@ -195,9 +195,8 @@ async def _answer(request: Request) -> Response:
     if pages is None:
         return PlainTextResponse("Mothli's page is not ready here.", status_code=503)
     name = PATHS[request.url.path]
-    # Signed in, or a payment link's checkout (`/?_ptxn=`): the app's own page, as the proxy
-    # serves it, with nothing about anyone in it.
-    if name == "front" and (SESSION_COOKIE in request.cookies or "_ptxn" in request.query_params):
+    # Signed-in visitors open the reader directly.
+    if name == "front" and SESSION_COOKIE in request.cookies:
         return HTMLResponse(pages.shell, headers=_HEADERS)
     app = name != "front" and asks_as_app(request)
     written = pages.page(name, await site_answer(request), app=app)

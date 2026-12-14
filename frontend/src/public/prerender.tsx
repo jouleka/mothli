@@ -4,7 +4,7 @@
  * Each page is drawn here by the app's own components (the front page's welcome, the terms, the
  * privacy notice, the refunds and contact pages), exactly as the app draws it, into the built
  * index.html. What only the server knows (who runs Mothli, the AI company its chat uses, the
- * prices from Paddle's catalog) is drawn as a placeholder, `@@name@@`, which the server fills in
+ * prices from Polar's catalog) is drawn as a placeholder, `@@name@@`, which the server fills in
  * at each request (backend/app/hosted/public_pages.py). Each way a page can differ (operator
  * named or not, prices known or not, a saving or not, a chat company or not) is drawn once.
  *

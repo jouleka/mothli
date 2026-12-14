@@ -77,7 +77,7 @@ const APP_ID = `${SITE_ORIGIN}/#app`;
 
 /** Who Mothli is, the site, and the app: on the front page. Only what is true of the app as it
  * is: reading, the library and highlights are free; the companion is a paid plan, priced on the
- * front page itself (from Paddle's catalog, so not repeated here). No ratings or reviews. */
+ * front page itself (from Polar's catalog, so not repeated here). No ratings or reviews. */
 export function frontStructuredData(): unknown[] {
   return [
     {

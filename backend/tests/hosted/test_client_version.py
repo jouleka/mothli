@@ -113,7 +113,7 @@ def test_a_request_without_the_header_is_never_refused_by_the_gate() -> None:
     with _client(strict) as gated, _client(open_app) as plain:
         for (method, template) in sorted(POLICY):
             if template.startswith("/api/billing/") and template != "/api/billing/plan":
-                continue  # Paddle is off in this app
+                continue  # Polar is off in this app
             path = _path(template)
             one, two = gated.request(method, path), plain.request(method, path)
             assert one.status_code != 426, (method, path)

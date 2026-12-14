@@ -127,7 +127,7 @@ class SpendLimits:
     reader_background_usd_per_day: Decimal = Decimal("1.00")
     reader_background_usd_per_month: Decimal = Decimal("5.00")
     # ADR 0045 step 3: a subscriber's first paid month (``HOSTED_FIRST_PAID_MONTH_USD``), in place
-    # of the month for the 30 days after their first Paddle plan began, once per account.
+    # of the month for the 30 days after their first Polar plan began, once per account.
     first_paid_month_usd: Decimal = Decimal("6.30")
     # The soft brake (the owner, 27 November 2026): past the month allowance above (in the first
     # paid month, past the first paid month's), a paying reader's day is this instead of the day
@@ -209,7 +209,7 @@ def _reader_cap_reached(used, policy, limits, *, notes: bool = False,
     A reader's default month is a soft brake (the owner, 27 November 2026): past the month
     allowance their default day is the smaller day past the month ("day_past_month" when that is
     used up), and only the month's ceiling stops them ("month"). In a subscriber's first paid
-    month (``first_month``: their chat spend since their first Paddle plan began, which
+    month (``first_month``: their chat spend since their first Polar plan began, which
     ``reader_plan_state`` answers only within the 30 days after it) that spend is measured, in
     place of the calendar month, against the first paid month's allowance and the same ceiling
     ("first_month" when that ceiling is reached). The ceiling is checked before the day, so the
@@ -238,7 +238,7 @@ def _reader_cap_reached(used, policy, limits, *, notes: bool = False,
     return None
 
 
-# The first paid month lasts this long from the first time a Paddle plan made the reader paying
+# The first paid month lasts this long from the first time a Polar plan made the reader paying
 # (migration 0039, ``reader_plan_state``).
 FIRST_PAID_MONTH = timedelta(days=30)
 # The earliest time zone on Earth (UTC+14): a day named to a reader has begun nowhere before its
@@ -477,8 +477,8 @@ class SpendStore(OwnerBoundAdapter):
         """(state, why, first paid month), read in the caller's transaction, under the owner's
         spend lock, from ``reader_plan_state``; (None, None, None) for the notes account.
 
-        The first paid month (ADR 0045 step 3), within the 30 days after their first Paddle plan
-        began and while a Paddle plan pays, else None: ``spent``, their chat since then, with
+        The first paid month (ADR 0045 step 3), within the 30 days after their first Polar plan
+        began and while a Polar plan pays, else None: ``spent``, their chat since then, with
         ``since`` (that moment) and ``now`` (the database's clock)."""
         if self._NOTES:
             return None, None, None

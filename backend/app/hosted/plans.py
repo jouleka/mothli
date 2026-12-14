@@ -1,4 +1,4 @@
-"""The owner's gifts: his own account and test accounts as paying readers without Paddle (ADR 0045
+"""The owner's gifts: his own account and test accounts as paying readers without Polar (ADR 0045
 section 8, step 2). Run in the operator container, as ``python -m app.hosted.limits`` is:
 
     python -m app.hosted.plans gift ACCOUNT_ID [--until YYYY-MM-DD]   # no date: for good

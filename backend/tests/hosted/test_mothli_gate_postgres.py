@@ -3,11 +3,11 @@
 Reading is free; all of Mothli (the chat in a book, the home chat, the cast, a person's card,
 "Story so far", what Mothli has said) needs the plan from the first question. Where a reader
 stands is ``reader_plan_state``'s, from the plan's own row and the clock: ``new`` (never had a
-plan or a gift), ``paying`` (a gift or a live Paddle plan) or ``ended`` with why ``plan`` (a gift
+plan or a gift), ``paying`` (a gift or a live Polar plan) or ``ended`` with why ``plan`` (a gift
 or a plan they had stopped). Proven here: each state's answer on each gated route; a new or an
 ended reader's request reaches no model, no search, no story memory and no book text, reserves
 nothing and writes no plan; a reader who does not pay can still do everything that is reading; a
-new reader's first question is refused and a gift or a Paddle plan lets them in; the gate's
+new reader's first question is refused and a gift or a Polar plan lets them in; the gate's
 answer says nothing of any other reader; what a reply reads, searches and sends is the same
 however the reader pays; and the session tells the screens where the reader stands. Which
 routes are gated is checked without a database in ``test_mothli_gate.py``.
@@ -71,8 +71,8 @@ line, upload, lamp_book = read_map_gate.line, read_map_gate.upload, read_map_gat
 TODAY = {**CHAT, "hosted_reader_usd_per_day": 0.10, "hosted_reader_usd_per_month": 2.00}
 # Chapter notes and story memory on, so a request that went past the gate would ask for both.
 BOTH = {"reader_story_notes": True, "hosted_story_memory": True}
-STATES = ["new", "gift", "paddle", "gift_ended", "paddle_ended"]
-NOT_PAYING = {"new": None, "gift_ended": "plan", "paddle_ended": "plan"}
+STATES = ["new", "gift", "polar", "gift_ended", "polar_ended"]
+NOT_PAYING = {"new": None, "gift_ended": "plan", "polar_ended": "plan"}
 # What a reader's request could leave behind: none of it for a gated request.
 TRACES = ("cost_reservations", "cost_ledger", "jobs", "conversation_turns", "reader_plans",
           "read_ranges", "reading_state")
@@ -168,10 +168,10 @@ def shelved(make_app, readers, labels=("a",), **settings):
 
 def stand(database: str, owner: uuid.UUID, standing: str) -> None:
     """Put the reader where ``standing`` says, as the plan tests do: new (nothing), paying by a
-    gift or a Paddle plan, or ended after a gift or a Paddle plan."""
-    if standing in ("gift", "paddle"):
+    gift or a Polar plan, or ended after a gift or a Polar plan."""
+    if standing in ("gift", "polar"):
         pay(database, owner, standing)
-    elif standing in ("gift_ended", "paddle_ended"):
+    elif standing in ("gift_ended", "polar_ended"):
         end(database, owner, standing.removesuffix("_ended"))
     expected = ("new", None) if standing == "new" else (
         ("ended", "plan") if standing.endswith("_ended") else ("paying", None))
@@ -240,7 +240,7 @@ def test_each_state_gets_its_answer_on_every_gated_route(
         make_app, readers, database, monkeypatch, standing):
     """The break it catches: a new reader (who never had a plan or a gift) or an ended one
     answered by any gated route, or answered anything but the gate's one shape (why null for new,
-    ``plan`` for ended); a gifted reader or one paying through Paddle refused by it; or a new
+    ``plan`` for ended); a gifted reader or one paying through Polar refused by it; or a new
     reader's requests writing a plan (as the free weeks' start once did)."""
     app, [(a, book)] = shelved(make_app, readers)
     models = HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
@@ -403,11 +403,11 @@ def test_a_reader_who_stops_paying_between_the_gate_and_the_reply_gets_the_gates
 
 # ---- the first question ----------------------------------------------------------------------------
 
-def test_a_new_readers_first_question_is_refused_and_a_gift_or_a_paddle_plan_lets_them_in(
+def test_a_new_readers_first_question_is_refused_and_a_gift_or_a_polar_plan_lets_them_in(
         make_app, readers, database, monkeypatch):
     """ADR 0046: talking with Mothli is the plan from the first question. The break it catches:
     a new reader's first question (in a book or at home) answered, or starting anything; a reader
-    who pays (a gift, a Paddle plan) refused; or a reader whose plan stopped answered."""
+    who pays (a gift, a Polar plan) refused; or a reader whose plan stopped answered."""
     app, [(a, book)] = shelved(make_app, readers)
     models = HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
     refused_now = a.stream(book)
@@ -417,15 +417,15 @@ def test_a_new_readers_first_question_is_refused_and_a_gift_or_a_paddle_plan_let
     assert models.writes == 0 and state(database, a.owner) == ("new", None)
     assert traces(database, a.owner)["reader_plans"] == []
 
-    for how in ("gift", "paddle"):
-        if how == "paddle":
+    for how in ("gift", "polar"):
+        if how == "polar":
             with psycopg.connect(database) as conn:
                 conn.execute("SELECT set_gift(%s, NULL::date)", (a.owner,))
         pay(database, a.owner, how)
         assert sentences(a.ask(book)) == [line(1, 2)], how
         home = a.call("POST", "/api/reader/ask/stream", {"question": "Who is Mara?"})
         assert home.status_code == 200 and events_of(home)[-1]["type"] == "done", how
-    end(database, a.owner, "paddle")                        # the Paddle plan stopped
+    end(database, a.owner, "polar")                        # the Polar plan stopped
     assert (a.stream(book).status_code, a.stream(book).json()) == (402, gate_of("plan"))
 
 
@@ -452,7 +452,7 @@ def test_at_the_adapter_a_reader_who_does_not_pay_is_gated_whatever_their_own_ca
 
 # ---- nothing in the gate's answer says anything of another reader ----------------------------------
 
-@pytest.mark.parametrize("standing", ["new", "paddle_ended"])
+@pytest.mark.parametrize("standing", ["new", "polar_ended"])
 def test_two_readers_of_one_file_the_gate_says_nothing_of_the_other(
         make_app, readers, database, monkeypatch, standing):
     """The owner's rule (ADR 0044, ADR 0045): nothing shown may imply anything about another
@@ -484,7 +484,7 @@ def test_two_readers_of_one_file_the_gate_says_nothing_of_the_other(
         conn.execute("SELECT set_gift(%s, NULL::date)", (b.owner,))
     assert state(database, b.owner) == ("new", None)
     assert a_is_told() == while_b_pays                      # B new
-    end(database, b.owner, "paddle")
+    end(database, b.owner, "polar")
     assert a_is_told() == while_b_pays                      # B ended too
 
 
@@ -494,9 +494,9 @@ def test_how_a_reader_pays_changes_nothing_a_reply_reads_searches_or_sends(
         make_app, readers, database, monkeypatch):
     """Spoiler safety (ADR 0045 section 9): the plan check only admits or refuses a model call.
     The break it catches: anything a reply reads, searches or sends that differs because the
-    reader is gifted (ADR 0045 step 2) or paying through Paddle (step 3); or anything the gate's
+    reader is gifted (ADR 0045 step 2) or paying through Polar (step 3); or anything the gate's
     routes serve differing behind it (step 5). The same reader, book, place and question, with a
-    gift and on a Paddle plan: the passages retrieved, the writers' prompts and systems in a book
+    gift and on a Polar plan: the passages retrieved, the writers' prompts and systems in a book
     and at home, everything Jev is given, and the cast and "Story so far" served, are identical.
     (A reader who does not pay meets the gate, so nothing behind it runs: the tests above.)"""
     a, book, app = opened(make_app, readers)
@@ -527,15 +527,15 @@ def test_how_a_reader_pays_changes_nothing_a_reply_reads_searches_or_sends(
 
     pay(database, a.owner, "gift")
     gifted = asked()
-    # ADR 0045 step 3: paying through Paddle, as a checked message leaves the row.
+    # ADR 0045 step 3: paying through Polar, as a checked message leaves the row.
     with psycopg.connect(database) as conn:
         conn.execute("SELECT set_gift(%s, NULL::date)", (a.owner,))
-        conn.execute("UPDATE reader_plans SET paddle_customer_id = %s,"
-                     " paddle_subscription_id = %s, paddle_status = 'active',"
-                     " paddle_occurred_at = now() WHERE owner_id = %s",
-                     ("ctm_" + "c" * 26, "sub_" + "s" * 26, a.owner))
+        conn.execute("UPDATE reader_plans SET polar_customer_id = %s,"
+                     " polar_subscription_id = %s, polar_status = 'active',"
+                     " polar_occurred_at = now() WHERE owner_id = %s",
+                     (str(a.owner), str(a.owner), a.owner))
         assert conn.execute("SELECT state, paid_by FROM reader_plan_state(%s)",
-                            (a.owner,)).fetchone() == ("paying", "paddle")
+                            (a.owner,)).fetchone() == ("paying", "polar")
     paying = asked()
     assert gifted[0] and gifted[2] and gifted[3]
     assert len(gifted[2]) >= 2                              # a book's writer and the home's
@@ -570,5 +570,5 @@ def test_the_session_tells_the_screens_where_the_reader_stands(
     assert mothli(a) == {"state": "ended", "why": "plan"}
     b = Reader(a.client, a.tokens, "b", readers["b"])
     assert mothli(b) == {"state": "new", "why": None}
-    end(database, b.owner, "paddle")
+    end(database, b.owner, "polar")
     assert mothli(b) == {"state": "ended", "why": "plan"}

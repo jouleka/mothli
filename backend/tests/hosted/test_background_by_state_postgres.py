@@ -16,7 +16,7 @@ about any of it is shown to a reader.
 
 Through the hosted HTTP app on the RLS-enforced tenant role and the worker on a role granted
 exactly the reviewed lists. The readers start new; plan states are set as the plan tests set
-them: a gift (live or passed), a Paddle plan's status.
+them: a gift (live or passed), a Polar plan's status.
 Stand-in writer, checker, extraction and Jev only: nothing is called and nothing paid.
 """
 
@@ -124,41 +124,41 @@ def state_of(dsn: str, owner: uuid.UUID) -> str:
 
 
 def subscription(owner: uuid.UUID) -> str:
-    return "sub_" + owner.hex[:26]
+    return str(owner)
 
 
-def paddle(dsn: str, owner: uuid.UUID, status: str) -> None:
-    """A Paddle plan of this status for the reader, as an applied message leaves the row."""
+def polar(dsn: str, owner: uuid.UUID, status: str) -> None:
+    """A Polar plan of this status for the reader, as an applied message leaves the row."""
     with psycopg.connect(dsn) as conn:
         conn.execute(
-            """INSERT INTO reader_plans (owner_id,paddle_subscription_id,paddle_status,
-                                         paddle_occurred_at)
+            """INSERT INTO reader_plans (owner_id,polar_subscription_id,polar_status,
+                                         polar_occurred_at)
                VALUES (%s,%s,%s,now())
                ON CONFLICT (owner_id) DO UPDATE
-               SET paddle_subscription_id=EXCLUDED.paddle_subscription_id,
-                   paddle_status=EXCLUDED.paddle_status,
-                   paddle_occurred_at=EXCLUDED.paddle_occurred_at""",
+               SET polar_subscription_id=EXCLUDED.polar_subscription_id,
+                   polar_status=EXCLUDED.polar_status,
+                   polar_occurred_at=EXCLUDED.polar_occurred_at""",
             (owner, subscription(owner), status))
 
 
 def end(database: str, owner: uuid.UUID, how: str) -> None:
-    """Make the reader ended: a gift that has passed, or a Paddle plan that stopped."""
+    """Make the reader ended: a gift that has passed, or a Polar plan that stopped."""
     if how == "gift":
         with psycopg.connect(database) as conn:
             assert conn.execute("SELECT set_gift(%s, '2020-01-31'::date)", (owner,)).fetchone()[0]
     else:
-        paddle(database, owner, "canceled")
+        polar(database, owner, "canceled")
     assert state_of(database, owner) == "ended"
 
 
 def pay(database: str, owner: uuid.UUID, how: str) -> None:
     """Make the reader paying: a gift for good (``set_gift``, as the operator's command calls
-    it), or their Paddle plan live again."""
+    it), or their Polar plan live again."""
     with psycopg.connect(database) as conn:
         if how == "gift":
             assert conn.execute("SELECT set_gift(%s, '9999-12-31'::date)", (owner,)).fetchone()[0]
-    if how == "paddle":
-        paddle(database, owner, "active")
+    if how == "polar":
+        polar(database, owner, "active")
     assert state_of(database, owner) == "paying"
 
 
@@ -183,7 +183,7 @@ def nothing_done_for(database: str, owner: uuid.UUID, book: str) -> None:
 
 # ---- ended: nothing, silently ----------------------------------------------------------------------
 
-@pytest.mark.parametrize("how", ["gift", "paddle"])
+@pytest.mark.parametrize("how", ["gift", "polar"])
 def test_an_ended_readers_jobs_are_finished_at_the_claim_and_no_more_are_asked_for(
         shelf, readers, database, worker_dsn, monkeypatch, how):
     """ADR 0045 section 5, "Ended: none, silently". The break it catches: an ended reader's
@@ -245,7 +245,7 @@ def test_work_that_began_before_the_reader_ended_is_finished(
 
 # ---- paying again: both kinds resume, up to the place and never past it ----------------------------
 
-@pytest.mark.parametrize("ended_by, how", [("gift", "gift"), ("paddle", "paddle")])
+@pytest.mark.parametrize("ended_by, how", [("gift", "gift"), ("polar", "polar")])
 def test_a_reader_who_pays_again_gets_notes_and_story_memory_to_their_place_and_not_past_it(
         shelf, readers, database, tenant_dsn, worker_dsn, monkeypatch, ended_by, how):
     """ADR 0045 sections 5 and 9: subscribing picks up where the reader left off, and nothing is
@@ -301,7 +301,7 @@ def test_two_readers_of_one_file_one_ended_one_paying_each_get_only_what_their_o
     NotesModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
     a, book_a = opened(shelf, readers, "a")
     b, book_b = opened(shelf, readers, "b")               # the same file
-    end(database, a.owner, "paddle")
+    end(database, a.owner, "polar")
     pay(database, b.owner, "gift")
     a.mark(book_a, [1])
     b.mark(book_b, [1])
@@ -446,7 +446,7 @@ def test_the_chapter_guards_still_hold_on_top_of_the_warm_up(
 
 # ---- paying readers: as before -------------------------------------------------------------------
 
-@pytest.mark.parametrize("how", ["gift", "paddle"])
+@pytest.mark.parametrize("how", ["gift", "polar"])
 def test_the_warm_up_never_holds_a_paying_reader(
         shelf, readers, database, worker_dsn, monkeypatch, how):
     """ADR 0045 section 5: "Paying: as today". The break it catches: the warm-up's bounds

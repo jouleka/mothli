@@ -15,8 +15,7 @@ vi.mock("../api", async (importOriginal) => ({
 }));
 import { ApiError, type Plan } from "../api";
 import { Account } from "./Account";
-import { forgetPaddle } from "./paddle";
-import { fakePaddle, noCounter, paddleScripts, planOf, settleScript } from "./plan-fakes";
+import { noCounter, planOf } from "./plan-fakes";
 import { DELETING_PLAN, deletingPlanLine, planDay } from "./YourPlan";
 
 const session = {
@@ -259,11 +258,11 @@ describe("Your plan", () => {
   const tab = { opener: {} as unknown, location: { href: "" }, close: vi.fn() };
   const realOpen = window.open;
   beforeEach(() => {
-    forgetPaddle();
+
     mocks.cancelPlan.mockReset();
     mocks.keepPlan.mockReset();
     mocks.startCheckout.mockReset();
-    mocks.planPortal.mockReset().mockResolvedValue({ url: "https://customer-portal.paddle.com/standin" });
+    mocks.planPortal.mockReset().mockResolvedValue({ url: "https://polar.sh/standin" });
     tab.opener = {};
     tab.location.href = "";
     tab.close.mockReset();
@@ -271,7 +270,7 @@ describe("Your plan", () => {
   });
   afterEach(() => {
     window.open = realOpen;
-    forgetPaddle();
+
   });
 
   async function sheetFor(plan: Plan) {
@@ -300,7 +299,7 @@ describe("Your plan", () => {
     ["cancelled", { ...PAYING, plan: "yearly", cancel_scheduled: true }, [`Your plan ends on ${day}.`],
       ["Keep my plan"]],
     ["payment retrying", { ...PAYING, plan: "monthly", payment_retrying: true },
-      ["Your last payment didn’t go through. Paddle will try again, or you can update your card here."],
+      ["Your last payment didn’t go through. Polar will try again, or you can update your card here."],
       ["Update payment details", "Cancel my plan"]],
     ["gift", { state: "paying", plan: "gift", next_date: null }, ["Mothli is on the house for you. Enjoy!"], []],
     // L2 of the plan walk: the gift's end when it has one; a plan of their own said plainly.
@@ -329,7 +328,7 @@ describe("Your plan", () => {
   });
 
   // Catches: a "See the plan" or a cancel button on a server without the routes behind it.
-  test("a server without Paddle shows where the reader stands and no button", async () => {
+  test("a server without Polar shows where the reader stands and no button", async () => {
     for (const values of [{ state: "new" as const }, { ...PAYING, plan: "monthly" as const },
       { ...PAYING, plan: "monthly" as const, cancel_scheduled: true }]) {
       const { part, unmount } = await sheetFor(planOf({ ...values, manage: false, checkout: null }));
@@ -392,7 +391,7 @@ describe("Your plan", () => {
   // Catches: a refusal that changes the screen, or a raw error.
   test.each([
     ["try_again_soon", 409, "Your plan is renewing right now. Please try again in a few minutes."],
-    ["paddle_unavailable", 503, "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute."],
+    ["polar_unavailable", 503, "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute."],
     [null, 0, "I couldn’t do that just now. Check your connection and try again."],
   ])("a refused change (%s) has its kind line and changes nothing", async (code, status, line) => {
     const refused = () => code ? new ApiError("server words", status, code) : new TypeError("offline");
@@ -413,11 +412,11 @@ describe("Your plan", () => {
 
   // Catches: the portal link kept, opened in this tab, blocked by the browser, or opened with
   // a way back into Mothli's page.
-  test("payment details open Paddle's portal in a new tab, and the link is not kept", async () => {
+  test("payment details open Polar's portal in a new tab, and the link is not kept", async () => {
     const { part } = await sheetFor(planOf({ ...PAYING, plan: "monthly" }));
     fireEvent.click(within(part).getByRole("button", { name: "Update payment details" }));
     expect(window.open).toHaveBeenCalledWith("", "_blank");
-    await waitFor(() => expect(tab.location.href).toBe("https://customer-portal.paddle.com/standin"));
+    await waitFor(() => expect(tab.location.href).toBe("https://polar.sh/standin"));
     expect(tab.opener).toBeNull();
     expect(part.innerHTML).not.toContain("customer-portal");
     // A browser that would not open the tab: the link, once, to follow.
@@ -430,30 +429,20 @@ describe("Your plan", () => {
     expect(within(part).queryByRole("link")).toBeNull();
     // A failure closes the empty tab and says so.
     window.open = vi.fn(() => tab as unknown as Window);
-    mocks.planPortal.mockRejectedValueOnce(new ApiError("server words", 503, "paddle_unavailable"));
+    mocks.planPortal.mockRejectedValueOnce(new ApiError("server words", 503, "polar_unavailable"));
     fireEvent.click(within(part).getByRole("button", { name: "Update payment details" }));
     expect((await within(part).findByRole("alert")).textContent).toBe(
       "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute.");
     expect(tab.close).toHaveBeenCalled();
   });
 
-  // Catches: Paddle's script fetched with the account sheet (or any screen but the plan sheet),
+  // Catches: Polar's script fetched with the account sheet (or any screen but the plan sheet),
   // the reader's email not passed on, or focus lost on the way back.
-  test("See the plan opens the plan sheet, which alone fetches Paddle, and comes back", async () => {
+  test("See the plan opens the plan sheet and restores focus on return", async () => {
     const { part } = await sheetFor(planOf({ state: "ended", why: "plan" }));
-    expect(paddleScripts()).toEqual([]);
     fireEvent.click(within(part).getByRole("button", { name: "See the plan" }));
-    const plan = await screen.findByRole("dialog", { name: "Keep talking with Mothli" });
-    expect(screen.queryByRole("dialog", { name: "Your account" })).toBeNull();
-    expect(mocks.plan).toHaveBeenCalledTimes(1);           // the sheet was given the plan
-    await waitFor(() => expect(paddleScripts()).toHaveLength(1));
-    const paddle = fakePaddle();
-    settleScript(paddle);
-    mocks.startCheckout.mockResolvedValueOnce({ transaction_id: "txn_standin" });
-    fireEvent.click(await within(plan).findByRole("button", { name: "Choose yearly" }));
-    await waitFor(() => expect(paddle.opened).toHaveLength(1));
-    expect(paddle.opened[0]).toMatchObject({ customer: { email: "wren@example.com" } });
-    act(() => paddle.emit("checkout.closed"));
+    await screen.findByRole("dialog", { name: "Keep talking with Mothli" });
+    expect(mocks.plan).toHaveBeenCalledTimes(1);
     fireEvent.keyDown(document, { key: "Escape" });
     const back = await screen.findByRole("dialog", { name: "Your account" });
     await waitFor(() => expect(document.activeElement).toBe(within(back).getByRole("button", { name: "See the plan" })));

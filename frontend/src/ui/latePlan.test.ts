@@ -1,5 +1,5 @@
 /** The quiet watch for a payment that reaches Mothli after the plan sheet stopped waiting (H2 of
- * the plan walk, 23 November 2026). Nothing reaches Paddle; the server's plan is a mock. */
+ * the plan walk, 23 November 2026). Nothing reaches Polar; the server's plan is a mock. */
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 
 const mocks = vi.hoisted(() => ({ plan: vi.fn() }));

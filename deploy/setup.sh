@@ -61,10 +61,10 @@ Options for the first form (each is asked for when left out and this is a termin
   --operator-name TEXT          OPERATOR_LEGAL_NAME
   --operator-country TEXT       OPERATOR_COUNTRY
   --operator-email ADDRESS      OPERATOR_CONTACT_EMAIL
-  --paddle-environment ENV      PADDLE_ENVIRONMENT: sandbox or production
-  --paddle-price-monthly IDS    PADDLE_PRICE_MONTHLY (pri_...)
-  --paddle-price-yearly IDS     PADDLE_PRICE_YEARLY (pri_...)
-  --paddle-checkout-url URL     PADDLE_CHECKOUT_URL (default: https://DOMAIN/)
+  --polar-environment ENV      POLAR_ENVIRONMENT: sandbox or production
+  --polar-price-monthly IDS    POLAR_PRICE_MONTHLY (UUID)
+  --polar-price-yearly IDS     POLAR_PRICE_YEARLY (UUID)
+  --polar-checkout-url URL     POLAR_CHECKOUT_URL (default: https://DOMAIN/)
   --r2-endpoint URL             MOTHLI_BACKUP_S3_ENDPOINT
   --r2-bucket NAME              MOTHLI_BACKUP_BUCKET (default: mothli-protected-backups)
   --no-prompt                   ask for nothing
@@ -161,12 +161,6 @@ commented_value_state() {
 
 # ---- What each value must look like (the deployment's and the app's own rules) -----------------
 
-paddle_env() {
-  local e
-  e=$(value_of "$APP_FILE" PADDLE_ENVIRONMENT)
-  [ "$e" = production ] && say production || say sandbox
-}
-
 # The settings the owner pastes as secrets: each must be one word, and `set` never writes one that
 # breaks its rule (pasting the command itself into the hidden prompt is easy to do, twice).
 is_pasted_secret() {
@@ -237,30 +231,20 @@ expected_rule() {
       [[ $v =~ ^(off|preview|on)$ ]] || say "off, preview or on" ;;
     LINK_CEREMONY|STORE_TEST_PURCHASES)
       [[ $v =~ ^(off|on)$ ]] || say "off or on" ;;
-    PADDLE_ENVIRONMENT)
+    POLAR_ENVIRONMENT)
       [[ $v =~ ^(sandbox|production)$ ]] || say "sandbox or production" ;;
-    PADDLE_PRICE_MONTHLY|PADDLE_PRICE_YEARLY)
-      [[ $v =~ ^pri_[a-z0-9]{26}(,pri_[a-z0-9]{26})*$ ]] \
-        || say "Paddle price ids (pri_...), separated by commas" ;;
-    PADDLE_CHECKOUT_URL)
+    POLAR_PRICE_MONTHLY|POLAR_PRICE_YEARLY)
+      [[ $v =~ ^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}(,[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12})*$ ]] \
+        || say "Polar product IDs (UUID), separated by commas" ;;
+    POLAR_CHECKOUT_URL)
       [[ $v =~ ^https://[a-z0-9.-]+/$ ]] || say "https://YOUR-DOMAIN/ with nothing after the slash" ;;
-    PADDLE_WEBHOOK_SECRET)
-      [[ $v =~ ^pdl_ntfset_[^[:space:]]{16,}$ ]] \
-        || say "the notification destination's secret key, as Paddle shows it (pdl_ntfset_...)" ;;
-    PADDLE_API_KEY)
-      env=$(paddle_env)
-      if [ "$env" = production ]; then
-        [[ $v =~ ^pdl_live_apikey_[^[:space:]]{16,}$ ]] || say "a live API key (pdl_live_apikey_...), because PADDLE_ENVIRONMENT is production"
-      else
-        [[ $v =~ ^pdl_sdbx_apikey_[^[:space:]]{16,}$ ]] || say "a sandbox API key (pdl_sdbx_apikey_...), because PADDLE_ENVIRONMENT is sandbox"
-      fi ;;
-    PADDLE_CLIENT_TOKEN)
-      env=$(paddle_env)
-      if [ "$env" = production ]; then
-        [[ $v =~ ^live_[^[:space:]]{16,}$ ]] || say "a live client-side token (live_...), because PADDLE_ENVIRONMENT is production"
-      else
-        [[ $v =~ ^test_[^[:space:]]{16,}$ ]] || say "a sandbox client-side token (test_...), because PADDLE_ENVIRONMENT is sandbox"
-      fi ;;
+    POLAR_WEBHOOK_SECRET)
+      [[ $v =~ ^whsec_[^[:space:]]{16,}$ ]] \
+        || say "the notification destination's secret key, as Polar shows it (whsec_...)" ;;
+    POLAR_API_KEY)
+      [[ $v =~ ^polar_oat_[a-zA-Z0-9_-]{16,}$ ]] || say "a Polar organization token (polar_oat_...)" ;;
+    POLAR_CHECKOUT_ENABLED)
+      [[ $v = true || $v = false ]] || say "true or false" ;;
     MOTHLI_BACKUP_S3_ENDPOINT)
       [[ $v =~ ^https://[A-Za-z0-9.-]+/?$ ]] || say "the https:// address Cloudflare shows, with no bucket name after it" ;;
     MOTHLI_WATCH_URL)
@@ -371,10 +355,10 @@ cmd_setup() {
       --operator-name) oname=$val ;;
       --operator-country) ocountry=$val ;;
       --operator-email) oemail=$val ;;
-      --paddle-environment) penv=$val ;;
-      --paddle-price-monthly) pmonth=$val ;;
-      --paddle-price-yearly) pyear=$val ;;
-      --paddle-checkout-url) pcheckout=$val ;;
+      --polar-environment) penv=$val ;;
+      --polar-price-monthly) pmonth=$val ;;
+      --polar-price-yearly) pyear=$val ;;
+      --polar-checkout-url) pcheckout=$val ;;
       --r2-endpoint) r2=$val ;;
       --r2-bucket) bucket=$val ;;
       *) fail "unknown option $opt (deploy/setup.sh --help lists them)" ;;
@@ -395,12 +379,12 @@ cmd_setup() {
   fill_plain OPERATOR_LEGAL_NAME "$oname" "Your legal name or your company's (OPERATOR_LEGAL_NAME)"
   fill_plain OPERATOR_COUNTRY "$ocountry" "The country you run Mothli from (OPERATOR_COUNTRY)"
   fill_plain OPERATOR_CONTACT_EMAIL "$oemail" "The address readers write to (OPERATOR_CONTACT_EMAIL)"
-  fill_plain PADDLE_ENVIRONMENT "$penv" "Paddle: sandbox or production (PADDLE_ENVIRONMENT)"
-  if [ "$(state_of "$APP_FILE" PADDLE_ENVIRONMENT)" = set ]; then
-    fill_plain PADDLE_PRICE_MONTHLY "$pmonth" "Paddle's monthly price id (PADDLE_PRICE_MONTHLY)"
-    fill_plain PADDLE_PRICE_YEARLY "$pyear" "Paddle's yearly price id (PADDLE_PRICE_YEARLY)"
-    # The three Paddle values you paste get lines of their own, empty until then (empty is off).
-    for name in PADDLE_WEBHOOK_SECRET PADDLE_API_KEY PADDLE_CLIENT_TOKEN; do
+  fill_plain POLAR_ENVIRONMENT "$penv" "Polar: sandbox or production (POLAR_ENVIRONMENT)"
+  if [ "$(state_of "$APP_FILE" POLAR_ENVIRONMENT)" = set ]; then
+    fill_plain POLAR_PRICE_MONTHLY "$pmonth" "Polar's monthly product ID (POLAR_PRICE_MONTHLY)"
+    fill_plain POLAR_PRICE_YEARLY "$pyear" "Polar's yearly product ID (POLAR_PRICE_YEARLY)"
+    # The two Polar values you paste get lines of their own, empty until then (empty is off).
+    for name in POLAR_WEBHOOK_SECRET POLAR_API_KEY; do
       if [ "$(state_of "$APP_FILE" "$name")" = commented ]; then write_line "$APP_FILE" "$name" ""; fi
     done
     checkout_url "$pcheckout"
@@ -415,29 +399,29 @@ cmd_setup() {
   say "Next: deploy/setup.sh check"
 }
 
-# PADDLE_CHECKOUT_URL is refused by the app without PADDLE_API_KEY, so it waits on its commented
-# line until the key is pasted, and this turns it on then (setup, or set PADDLE_API_KEY).
+# POLAR_CHECKOUT_URL is refused by the app without POLAR_API_KEY, so it waits on its commented
+# line until the key is pasted, and this turns it on then (setup, or set POLAR_API_KEY).
 checkout_url() {
   local given=$1 domain problem
-  case $(state_of "$APP_FILE" PADDLE_CHECKOUT_URL) in
+  case $(state_of "$APP_FILE" POLAR_CHECKOUT_URL) in
     set) ;;
     commented)
-      if [ -z "$given" ] && [ "$(commented_value_state "$APP_FILE" PADDLE_CHECKOUT_URL)" = none ]; then
+      if [ -z "$given" ] && [ "$(commented_value_state "$APP_FILE" POLAR_CHECKOUT_URL)" = none ]; then
         domain=$(value_of "$ENV_FILE" MOTHLI_DOMAIN)
         [ "$(state_of "$ENV_FILE" MOTHLI_DOMAIN)" = set ] && given="https://$domain/"
       fi
       if [ -n "$given" ]; then
-        problem=$(expected PADDLE_CHECKOUT_URL "$given")
-        [ -z "$problem" ] || fail "PADDLE_CHECKOUT_URL was not written: expected $problem"
-        write_commented "$APP_FILE" PADDLE_CHECKOUT_URL "$given"
-        written+=("PADDLE_CHECKOUT_URL (kept off until PADDLE_API_KEY is in)")
+        problem=$(expected POLAR_CHECKOUT_URL "$given")
+        [ -z "$problem" ] || fail "POLAR_CHECKOUT_URL was not written: expected $problem"
+        write_commented "$APP_FILE" POLAR_CHECKOUT_URL "$given"
+        written+=("POLAR_CHECKOUT_URL (kept off until POLAR_API_KEY is in)")
       fi ;;
   esac
-  if [ "$(state_of "$APP_FILE" PADDLE_API_KEY)" = set ] \
-      && [ "$(state_of "$APP_FILE" PADDLE_CHECKOUT_URL)" = commented ] \
-      && [ "$(commented_value_state "$APP_FILE" PADDLE_CHECKOUT_URL)" = real ]; then
-    uncomment_line "$APP_FILE" PADDLE_CHECKOUT_URL
-    say "PADDLE_CHECKOUT_URL is on now that PADDLE_API_KEY is in"
+  if [ "$(state_of "$APP_FILE" POLAR_API_KEY)" = set ] \
+      && [ "$(state_of "$APP_FILE" POLAR_CHECKOUT_URL)" = commented ] \
+      && [ "$(commented_value_state "$APP_FILE" POLAR_CHECKOUT_URL)" = real ]; then
+    uncomment_line "$APP_FILE" POLAR_CHECKOUT_URL
+    say "POLAR_CHECKOUT_URL is on now that POLAR_API_KEY is in"
   fi
 }
 
@@ -515,7 +499,7 @@ cmd_set() {
   else
     say "$name looks right"
   fi
-  if [ "$name" = PADDLE_API_KEY ] && [ "$(state_of "$APP_FILE" PADDLE_CHECKOUT_URL)" = commented ]; then
+  if [ "$name" = POLAR_API_KEY ] && [ "$(state_of "$APP_FILE" POLAR_CHECKOUT_URL)" = commented ]; then
     checkout_url ""
   fi
   [ -z "$problem" ]
@@ -535,15 +519,15 @@ who() {
     OPERATOR_LEGAL_NAME) say "deploy/setup.sh --operator-name" ;;
     OPERATOR_COUNTRY) say "deploy/setup.sh --operator-country" ;;
     OPERATOR_CONTACT_EMAIL) say "deploy/setup.sh --operator-email" ;;
-    PADDLE_ENVIRONMENT) say "deploy/setup.sh --paddle-environment" ;;
-    PADDLE_PRICE_MONTHLY) say "deploy/setup.sh --paddle-price-monthly" ;;
-    PADDLE_PRICE_YEARLY) say "deploy/setup.sh --paddle-price-yearly" ;;
-    PADDLE_CHECKOUT_URL) say "deploy/setup.sh turns it on once PADDLE_API_KEY is in" ;;
+    POLAR_ENVIRONMENT) say "deploy/setup.sh --polar-environment" ;;
+    POLAR_PRICE_MONTHLY) say "deploy/setup.sh --polar-price-monthly" ;;
+    POLAR_PRICE_YEARLY) say "deploy/setup.sh --polar-price-yearly" ;;
+    POLAR_CHECKOUT_URL) say "deploy/setup.sh turns it on once POLAR_API_KEY is in" ;;
     MOTHLI_BACKUP_S3_ENDPOINT) say "deploy/setup.sh --r2-endpoint" ;;
     CLOUDFLARE_TUNNEL_TOKEN) say "you paste it: deploy/setup.sh set CLOUDFLARE_TUNNEL_TOKEN (Cloudflare, your tunnel)" ;;
     OIDC_CLIENT_SECRET) say "you paste it: deploy/setup.sh set OIDC_CLIENT_SECRET (your sign-in service)" ;;
     MOTHLI_BACKUP_ACCESS_KEY_ID|MOTHLI_BACKUP_SECRET_ACCESS_KEY) say "you paste it: deploy/setup.sh set $1 (Cloudflare R2 token)" ;;
-    PADDLE_*) say "you paste it: deploy/setup.sh set $1 (Paddle)" ;;
+    POLAR_*) say "you paste it: deploy/setup.sh set $1 (Polar)" ;;
     MOTHLI_WATCH_URL) say "you paste it: deploy/setup.sh set MOTHLI_WATCH_URL (the watcher's address, step 6a)" ;;
     MOTHLI_WATCH_TOKEN) say "sent from the computer that puts the watcher in place, unseen (step 6a)" ;;
     TYPESAFE_API_KEY) say "you paste it: deploy/setup.sh set TYPESAFE_API_KEY (TypeSafe, for Mothli's chat)" ;;
@@ -727,16 +711,15 @@ cmd_check() {
     esac
   done < <(sed -nE 's/^([A-Z][A-Z0-9_]*)=.*/\1/p' "$APP_FILE")
 
-  # Paddle's settings need each other, as the app checks at startup.
-  if is_set "$APP_FILE" PADDLE_API_KEY; then
-    is_set "$APP_FILE" PADDLE_WEBHOOK_SECRET || blocking+=("PADDLE_WEBHOOK_SECRET|$APP_FILE|PADDLE_API_KEY needs it: $(who PADDLE_WEBHOOK_SECRET)")
-    is_set "$APP_FILE" PADDLE_CHECKOUT_URL || blocking+=("PADDLE_CHECKOUT_URL|$APP_FILE|PADDLE_API_KEY needs it: run deploy/setup.sh again")
+  # Polar's settings need each other, as the app checks at startup.
+  if is_set "$APP_FILE" POLAR_API_KEY; then
+    is_set "$APP_FILE" POLAR_WEBHOOK_SECRET || blocking+=("POLAR_WEBHOOK_SECRET|$APP_FILE|POLAR_API_KEY needs it: $(who POLAR_WEBHOOK_SECRET)")
+    is_set "$APP_FILE" POLAR_CHECKOUT_URL || blocking+=("POLAR_CHECKOUT_URL|$APP_FILE|POLAR_API_KEY needs it: run deploy/setup.sh again")
     for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
-      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|PADDLE_API_KEY needs it: $(who "$name")")
+      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|POLAR_API_KEY needs it: $(who "$name")")
     done
   else
-    is_set "$APP_FILE" PADDLE_CHECKOUT_URL && blocking+=("PADDLE_CHECKOUT_URL|$APP_FILE|needs PADDLE_API_KEY: paste the key, or put # in front of PADDLE_CHECKOUT_URL")
-    is_set "$APP_FILE" PADDLE_CLIENT_TOKEN && blocking+=("PADDLE_CLIENT_TOKEN|$APP_FILE|needs PADDLE_API_KEY: $(who PADDLE_API_KEY)")
+    is_set "$APP_FILE" POLAR_CHECKOUT_URL && blocking+=("POLAR_CHECKOUT_URL|$APP_FILE|needs POLAR_API_KEY: paste the key, or put # in front of POLAR_CHECKOUT_URL")
   fi
   # The notices mail account's two settings need each other, as the app checks at startup.
   if is_set "$APP_FILE" IDENTITY_MAIL_FROM && ! is_set "$APP_FILE" IDENTITY_MAIL_API_KEY; then
@@ -766,18 +749,17 @@ cmd_check() {
       is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|AUTO_LINK=on with LINK_CEREMONY=on needs it: $(who "$name")")
     done
   fi
-  if is_set "$APP_FILE" PADDLE_WEBHOOK_SECRET && ! is_set "$APP_FILE" PADDLE_PRICE_MONTHLY \
-      && ! is_set "$APP_FILE" PADDLE_PRICE_YEARLY; then
-    blocking+=("PADDLE_PRICE_MONTHLY|$APP_FILE|PADDLE_WEBHOOK_SECRET needs the price ids: $(who PADDLE_PRICE_MONTHLY)")
+  if is_set "$APP_FILE" POLAR_WEBHOOK_SECRET && ! is_set "$APP_FILE" POLAR_PRICE_MONTHLY \
+      && ! is_set "$APP_FILE" POLAR_PRICE_YEARLY; then
+    blocking+=("POLAR_PRICE_MONTHLY|$APP_FILE|POLAR_WEBHOOK_SECRET needs the product IDs: $(who POLAR_PRICE_MONTHLY)")
   fi
 
   # Last of what stops the start: the stores' key files, as the web process will read them.
   check_store_keys
 
-  # Needed later: the public pages and Paddle, then the backups.
-  for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL PADDLE_ENVIRONMENT \
-              PADDLE_PRICE_MONTHLY PADDLE_PRICE_YEARLY PADDLE_WEBHOOK_SECRET PADDLE_API_KEY \
-              PADDLE_CLIENT_TOKEN; do
+  # Needed later: the public pages and Polar, then the backups.
+  for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL POLAR_ENVIRONMENT \
+              POLAR_PRICE_MONTHLY POLAR_PRICE_YEARLY POLAR_WEBHOOK_SECRET POLAR_API_KEY; do
     is_set "$APP_FILE" "$name" || later+=("$name|$APP_FILE|$(who "$name")")
   done
   for name in MOTHLI_BACKUP_S3_ENDPOINT MOTHLI_BACKUP_ACCESS_KEY_ID \
@@ -849,7 +831,7 @@ cron_lines() {
   local compose="docker compose -f deploy/compose.yaml"
   say "0 3 * * * cd '$ROOT' && deploy/report.sh backup -- deploy/backup.sh >> deploy/backups/backup.log 2>&1 ${MARK}backup"
   say "0 4 * * * cd '$ROOT' && deploy/report.sh purge -- $compose run --rm purge >> deploy/backups/purge.log 2>&1 ${MARK}purge"
-  say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.paddle_check >> deploy/backups/paddle-check.log 2>&1 ${MARK}paddle-check"
+  say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.polar_check >> deploy/backups/polar-check.log 2>&1 ${MARK}paddle-check"
   say "15 * * * * cd '$ROOT' && deploy/report.sh sweep-pending -- $compose run --rm identity-ops python -m app.hosted.identities sweep-pending >> deploy/backups/sweep-pending.log 2>&1 ${MARK}sweep-pending"
   say "*/10 * * * * cd '$ROOT' && deploy/report.sh notice-mail -- $compose exec -T web python -m app.hosted.notice_mail >> deploy/backups/notice-mail.log 2>&1 ${MARK}notice-mail"
   # ADR 0058: the hourly check of plans bought in the apps against the App Store and Google Play.
@@ -872,9 +854,9 @@ cmd_cron() {
     if [ -n "$current" ]; then printf '%s\n' "$current" | grep -vF "$MARK" || true; fi
     printf '%s\n' "$new"
   } | crontab -
-  say "the crontab has Mothli's six lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes, app stores check every hour at :45)"
+  say "the crontab has Mothli's six lines (backup 03:00, erasing 04:00, Polar check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes, app stores check every hour at :45)"
   if printf '%s\n' "$current" | grep -vF "$MARK" \
-      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities|app\.hosted\.notice_mail|app\.hosted\.store_check'; then
+      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.polar_check|app\.hosted\.identities|app\.hosted\.notice_mail|app\.hosted\.store_check'; then
     say "note: the crontab also has an older Mothli line written by hand; remove it with crontab -e so nothing runs twice"
   fi
 }

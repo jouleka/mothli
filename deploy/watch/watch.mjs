@@ -33,13 +33,13 @@ export const JOBS = {
     itself: "the daily erasing of deleted accounts",
     look: "cd ~/mothli && tail -n 20 deploy/backups/purge.log",
     read: 'step 4a, "Erasing deleted accounts" (and "Deleting an account while paying" if an ' +
-      "account is waiting on Paddle)",
+      "account is waiting on Polar)",
   },
   "paddle-check": {
     silentAfter: 3 * HOUR,
-    what: "the hourly Paddle check",
-    itself: "the hourly Paddle check",
-    look: "cd ~/mothli && tail -n 5 deploy/backups/paddle-check.log",
+    what: "the hourly Polar check",
+    itself: "the hourly Polar check",
+    look: "cd ~/mothli && tail -n 5 deploy/backups/polar-check.log",
     read: 'step 4c, "The regular check"',
   },
   // ADR 0055: the hourly sweep of links nobody accepted. It runs whatever AUTO_LINK says, so a
@@ -188,8 +188,8 @@ function failMail(job, reason, failSince, now) {
     "You will get this again at most every 6 hours while it keeps failing, and one email when " +
       "it works again.",
   );
-  const subject = job === "purge" && /paddle/i.test(reason || "")
-    ? "Mothli: a deleted account is waiting on Paddle"
+  const subject = job === "purge" && /polar/i.test(reason || "")
+    ? "Mothli: a deleted account is waiting on Polar"
     : `Mothli: ${info.what} failed`;
   return { subject, text: lines.join("\n") };
 }

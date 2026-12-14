@@ -5,7 +5,7 @@ Before: a paying reader was held to $1.00 of replies a UTC day and $4.00 a UTC m
 their first 30 paid days in place of the month), and at the month Mothli stopped until the 1st.
 Now: past the month allowance their day drops to $0.25 and Mothli stays; only a ceiling of $8.00
 a month, measured as the allowance is, stops them. The rule is ``_reader_cap_reached``; the spend
-check's refusals around it are tested on PostgreSQL (``test_paddle_messages_postgres``).
+check's refusals around it are tested on PostgreSQL (``test_polar_messages_postgres``).
 
 The promise to readers who already pay: no guard is ever tighter than before. Proved here over a
 grid of every boundary against the rule as it was, copied below unchanged.

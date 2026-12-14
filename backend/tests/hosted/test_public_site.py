@@ -1,6 +1,6 @@
 """The public pages' server half (ADR 0045 step 8), without a database: who runs Mothli, from the
-settings; the plan's two prices, read from Paddle's catalog by Mothli's own price ids only; one
-public read, ``GET /api/site``, signed out; and the browser's security policy, unchanged. Paddle
+settings; the plan's two prices, read from Polar's catalog by Mothli's own price ids only; one
+public read, ``GET /api/site``, signed out; and the browser's security policy, unchanged. Polar
 is stood in for everywhere: nothing here calls it."""
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
-from app.hosted.paddle_api import PaddleApi
+from app.hosted.polar_api import PolarApi
 from app.hosted.site import FAILED_SECONDS, FRESH_SECONDS, PlanFigures, read_plan, sold_prices
 from tests.hosted.test_billing import (
     CHECKOUT_URL,
@@ -21,39 +21,34 @@ from tests.hosted.test_billing import (
     OPERATOR,
     Recorder,
     api_with,
-    paddle_settings,
+    polar_settings,
 )
 from tests.hosted.test_companion_stream_settings import _SignedIn
-from tests.hosted.test_paddle_messages_postgres import MONTHLY, MYSIGNER, SECRET, YEARLY, YEARLY_NEW
+from tests.hosted.test_polar_messages_postgres import MONTHLY, MYSIGNER, SECRET, YEARLY, YEARLY_NEW
 from tests.hosted.test_platform_pays import _Tenant
 
 ROOT = Path(__file__).resolve().parents[3]
 BILLING_DSN = "postgresql://unused.invalid/b"
-PADDLE = dict(paddle_webhook_secret=SECRET, paddle_price_monthly=MONTHLY,
-              paddle_price_yearly=f"{YEARLY_NEW},{YEARLY}", hosted_billing_dsn=BILLING_DSN)
-KEYED = {**PADDLE, "paddle_api_key": KEY, "paddle_checkout_url": CHECKOUT_URL, **OPERATOR}
+POLAR = dict(polar_webhook_secret=SECRET, polar_price_monthly=MONTHLY,
+              polar_price_yearly=f"{YEARLY_NEW},{YEARLY}", hosted_billing_dsn=BILLING_DSN)
+KEYED = {**POLAR, "polar_api_key": KEY, "polar_checkout_url": CHECKOUT_URL, **OPERATOR}
 
 
 def entity(price_id: str, amount: str = "1299", interval: str = "month", **changes) -> dict:
-    """A price as Paddle's ``GET /prices/{id}`` answers it (its ``data``), trimmed to what the
-    page reads and a little more."""
-    data = {"id": price_id, "product_id": "pro_" + "p" * 26, "status": "active",
-            "description": "stand-in", "name": "stand-in", "type": "standard",
-            "billing_cycle": {"interval": interval, "frequency": 1}, "trial_period": None,
-            "tax_mode": "account_setting",
-            "unit_price": {"amount": amount, "currency_code": "USD"},
-            "unit_price_overrides": [], "quantity": {"minimum": 1, "maximum": 1}}
+    data = {"id": price_id, "is_archived": False, "recurring_interval": interval,
+            "recurring_interval_count": 1,
+            "prices": [{"amount_type": "fixed", "price_amount": amount, "price_currency": "usd"}]}
     data.update(changes)
     return data
 
 
 def catalog(prices: dict[str, dict]):
-    """Paddle stood in: each price id answers its entity; anything else is a 404."""
+    """Polar stood in: each price id answers its entity; anything else is a 404."""
     def answer(request: httpx.Request) -> httpx.Response:
-        found = prices.get(request.url.path.removeprefix("/prices/"))
-        if request.method != "GET" or not request.url.path.startswith("/prices/") or not found:
+        found = prices.get(request.url.path.removeprefix("/v1/products/"))
+        if request.method != "GET" or not request.url.path.startswith("/v1/products/") or not found:
             return httpx.Response(404, json={"error": {"code": "entity_not_found"}})
-        return httpx.Response(200, json={"data": found})
+        return httpx.Response(200, json=found)
     return answer
 
 
@@ -66,14 +61,14 @@ def test_the_operators_details_are_plain_text_and_one_address_and_named_when_ref
     """The break it catches: the template's placeholder, markup, a second line or something that
     is not an address published as who runs Mothli; a refusal printing the value. Spaces around
     a value are not printed."""
-    settings = paddle_settings(operator_legal_name="  Example Reading Ltd ",
+    settings = polar_settings(operator_legal_name="  Example Reading Ltd ",
                                operator_country="Ireland",
                                operator_contact_email=" hello@reader.example ")
     assert settings.operator_legal_name == "Example Reading Ltd"
     assert settings.operator_contact_email == "hello@reader.example"
     assert settings.operator_published()
-    assert not paddle_settings().operator_published()
-    assert not paddle_settings(**{**OPERATOR, "operator_country": ""}).operator_published()
+    assert not polar_settings().operator_published()
+    assert not polar_settings(**{**OPERATOR, "operator_country": ""}).operator_published()
     for change, named in (
             ({"operator_legal_name": "OWNER_MUST_FILL_IN"}, "OPERATOR_LEGAL_NAME"),
             ({"operator_legal_name": "<b>Example</b>"}, "OPERATOR_LEGAL_NAME"),
@@ -89,7 +84,7 @@ def test_the_operators_details_are_plain_text_and_one_address_and_named_when_ref
              "OPERATOR_CONTACT_EMAIL"),
             ({"operator_contact_email": "mailto:hello@reader.example"}, "OPERATOR_CONTACT_EMAIL")):
         with pytest.raises(ValidationError) as refused:
-            paddle_settings(**{**OPERATOR, **change})
+            polar_settings(**{**OPERATOR, **change})
         assert named in str(refused.value), change
         value = next(iter(change.values()))
         assert value not in str(refused.value) or value == "I", change
@@ -97,13 +92,13 @@ def test_the_operators_details_are_plain_text_and_one_address_and_named_when_ref
 
 def test_the_api_key_needs_the_operators_details() -> None:
     """The break it catches: a server that can take payments whose terms would not say who runs
-    it. Each of the three is required with PADDLE_API_KEY; none is required without it."""
-    assert paddle_settings(**KEYED).paddle_api_key is not None
-    assert paddle_settings(**PADDLE).operator_published() is False
+    it. Each of the three is required with POLAR_API_KEY; none is required without it."""
+    assert polar_settings(**KEYED).polar_api_key is not None
+    assert polar_settings(**POLAR).operator_published() is False
     for missing in OPERATOR:
         with pytest.raises(ValidationError) as refused:
-            paddle_settings(**{**KEYED, missing: ""})
-        assert "PADDLE_API_KEY requires OPERATOR_LEGAL_NAME" in str(refused.value), missing
+            polar_settings(**{**KEYED, missing: ""})
+        assert "POLAR_API_KEY requires OPERATOR_LEGAL_NAME" in str(refused.value), missing
         assert KEY not in str(refused.value)
 
 
@@ -116,19 +111,19 @@ def test_the_template_names_the_operators_details_commented_out() -> None:
         assert f"\n{setting}=" not in template, setting
 
 
-# ---- the prices, from Paddle's catalog ----------------------------------------------------------
+# ---- the prices, from Polar's catalog ----------------------------------------------------------
 
-def test_a_price_is_read_by_one_well_formed_id_as_paddles_documentation_describes() -> None:
-    """The break it catches: the read sent anywhere but ``GET /prices/{id}`` in the configured
-    environment, without the key or Paddle's version; or a malformed id, another kind of id, a
+def test_a_price_is_read_by_one_well_formed_id_as_polars_documentation_describes() -> None:
+    """The break it catches: the read sent anywhere but ``GET /v1/products/{id}`` in the configured
+    environment, without the key or Polar's version; or a malformed id, another kind of id, a
     query or a path sent at all."""
     api, recorder = api_with(catalog(GOOD))
     assert api.price(MONTHLY) == GOOD[MONTHLY]
     request = recorder.requests[0]
     assert (request.method, str(request.url)) == (
-        "GET", f"https://sandbox-api.paddle.com/prices/{MONTHLY}")
+        "GET", f"https://sandbox-api.polar.sh/v1/products/{MONTHLY}")
     assert request.headers["authorization"] == f"Bearer {KEY}"
-    assert request.headers["paddle-version"] == "1" and request.content == b""
+    assert request.headers["polar-version"] == "2026-10" and request.content == b""
     for bad in ("", MYSIGNER + "x", "pri_short", f"{MONTHLY}?include=product", "../products",
                 "sub_" + "a" * 26, None):
         with pytest.raises(ValueError):
@@ -140,20 +135,20 @@ def test_the_figures_are_the_two_prices_sold_now_or_none_when_they_do_not_hold_t
     """The break it catches: a figure shown that could contradict the checkout: an archived
     price, a price billed other than once a month or once a year, two currencies, an amount that
     is not a whole positive number of the smallest unit, an answer about another price; or a
-    failure or refusal (a key without ``price.read``) read as a price."""
+    failure or refusal (a key without ``products:read``) read as a price."""
     api, _recorder = api_with(catalog(GOOD))
     assert read_plan(api, MONTHLY, YEARLY_NEW) == {"currency": "USD", "monthly": "1299",
                                                    "yearly": "7999"}
     broken = (
-        {MONTHLY: entity(MONTHLY, status="archived")},
+        {MONTHLY: entity(MONTHLY, is_archived=True)},
         {MONTHLY: entity(MONTHLY, interval="year")},
-        {MONTHLY: entity(MONTHLY, billing_cycle={"interval": "month", "frequency": 3})},
-        {MONTHLY: entity(MONTHLY, billing_cycle=None)},
-        {MONTHLY: entity(MONTHLY, unit_price={"amount": "1299", "currency_code": "EUR"})},
+        {MONTHLY: entity(MONTHLY, recurring_interval_count=3)},
+        {MONTHLY: entity(MONTHLY, recurring_interval=None)},
+        {MONTHLY: entity(MONTHLY, prices=[{"amount_type":"fixed","price_amount":1299,"price_currency":"eur"}])},
         {MONTHLY: entity(MONTHLY, "12.99")},
         {MONTHLY: entity(MONTHLY, "0")},
         {MONTHLY: entity(MONTHLY, "-1299")},
-        {MONTHLY: entity(MONTHLY, unit_price={"amount": 1299, "currency_code": "USD"})},
+        {MONTHLY: entity(MONTHLY, prices=[])},
         {MONTHLY: entity(YEARLY)},
         {YEARLY_NEW: entity(YEARLY_NEW, interval="month")},
         {YEARLY_NEW: None},
@@ -170,13 +165,13 @@ def test_the_figures_are_the_two_prices_sold_now_or_none_when_they_do_not_hold_t
 
 
 def test_only_the_prices_sold_now_are_read_and_only_with_the_key() -> None:
-    """The shared Paddle account. The break it catches: an old price, the other product's or any
+    """The shared Polar account. The break it catches: an old price, the other product's or any
     id not first in Mothli's own settings asked for; a read attempted with no key or a plan
     missing."""
-    assert sold_prices(paddle_settings(**KEYED)) == (MONTHLY, YEARLY_NEW)
-    assert sold_prices(paddle_settings(**PADDLE)) is None
-    assert sold_prices(paddle_settings()) is None
-    assert sold_prices(paddle_settings(**{**KEYED, "paddle_price_monthly": ""})) is None
+    assert sold_prices(polar_settings(**KEYED)) == (MONTHLY, YEARLY_NEW)
+    assert sold_prices(polar_settings(**POLAR)) is None
+    assert sold_prices(polar_settings()) is None
+    assert sold_prices(polar_settings(**{**KEYED, "polar_price_monthly": ""})) is None
 
 
 class Clock:
@@ -188,13 +183,13 @@ class Clock:
 
 
 def test_the_figures_are_kept_for_a_while_and_a_failure_for_less() -> None:
-    """The break it catches: every visit to the front page calling Paddle (a visitor could make
+    """The break it catches: every visit to the front page calling Polar (a visitor could make
     the server hammer the shared account); a failure kept as long as a good answer, or a good
-    answer kept for ever (a price changed in Paddle never shown)."""
+    answer kept for ever (a price changed in Polar never shown)."""
     clock = Clock()
     figures = PlanFigures(clock)
     recorder = Recorder(catalog(GOOD))
-    api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
+    api = PolarApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
     ids = (MONTHLY, YEARLY_NEW)
     first = figures.get(ids, lambda: api)
     assert first == {"currency": "USD", "monthly": "1299", "yearly": "7999"}
@@ -214,7 +209,7 @@ def test_the_figures_are_kept_for_a_while_and_a_failure_for_less() -> None:
 
 
 def test_a_visitor_never_waits_on_another_visitors_read() -> None:
-    """The break it catches: visitors queueing behind one slow read of Paddle (each holding one
+    """The break it catches: visitors queueing behind one slow read of Polar (each holding one
     of the server's threads for up to the client's timeout)."""
     figures = PlanFigures(Clock())
     assert figures._lock.acquire(blocking=False)
@@ -229,7 +224,7 @@ def test_a_visitor_never_waits_on_another_visitors_read() -> None:
 # ---- the public read, through the hosted app ----------------------------------------------------
 
 def site_answer(tmp_path, answer=None, **values):
-    """``GET /api/site`` through the hosted app, signed out; Paddle stood in by ``answer``.
+    """``GET /api/site`` through the hosted app, signed out; Polar stood in by ``answer``.
     Returns the response and the stand-in's recorder."""
     from app.main import create_app
     from tests.hosted.test_companion_stream_settings import hosted_settings
@@ -238,17 +233,17 @@ def site_answer(tmp_path, answer=None, **values):
     app = create_app(hosted_settings(tmp_path, **values), auth_repository=_SignedIn(),
                      tenant_repository=_Tenant(), oidc_client=object())
     with TestClient(app, base_url="https://reader.example") as client:
-        app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
+        app.state.polar_api = PolarApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
         responses = [client.get("/api/site"), client.get("/api/site")]
     return responses, recorder
 
 
 def test_the_public_read_gives_the_operator_and_the_prices_signed_out(tmp_path) -> None:
     """The break it catches: the read needing a session (the front page and the terms would be
-    empty for a visitor or a reviewer); the prices not the ones Paddle's catalog holds; the
-    server asking Paddle for anything but Mothli's two prices sold now, or asking again on the
+    empty for a visitor or a reviewer); the prices not the ones Polar's catalog holds; the
+    server asking Polar for anything but Mothli's two prices sold now, or asking again on the
     next visit; a secret, an id, the token or the billing address in the answer."""
-    responses, recorder = site_answer(tmp_path, **KEYED, paddle_client_token="test_" + "s" * 20)
+    responses, recorder = site_answer(tmp_path, **KEYED)
     for response in responses:
         assert response.status_code == 200, response.text
         assert response.json() == {
@@ -261,14 +256,14 @@ def test_the_public_read_gives_the_operator_and_the_prices_signed_out(tmp_path) 
                        YEARLY_NEW, YEARLY, "test_", CHECKOUT_URL):
             assert secret not in response.text, secret
     assert [(r.method, r.url.path) for r in recorder.requests] == [
-        ("GET", f"/prices/{MONTHLY}"), ("GET", f"/prices/{YEARLY_NEW}")]
+        ("GET", f"/v1/products/{MONTHLY}"), ("GET", f"/v1/products/{YEARLY_NEW}")]
 
 
-def test_without_paddle_or_without_the_operator_the_read_says_so_and_calls_nothing(
+def test_without_polar_or_without_the_operator_the_read_says_so_and_calls_nothing(
         tmp_path) -> None:
-    """The break it catches: a figure where Paddle is not set up, or Paddle called without a key;
+    """The break it catches: a figure where Polar is not set up, or Polar called without a key;
     an operator published with a detail missing."""
-    for values in ({}, PADDLE):
+    for values in ({}, POLAR):
         responses, recorder = site_answer(tmp_path, **values)
         assert responses[0].json() == {"operator": None, "plan": None, "writer": None,
                                        "sign_in_methods": ["google"],
@@ -279,10 +274,10 @@ def test_without_paddle_or_without_the_operator_the_read_says_so_and_calls_nothi
     assert responses[0].json()["plan"] is None and recorder.requests == []
 
 
-def test_paddle_unreachable_or_refusing_gives_no_figure_and_is_not_asked_again_at_once(
+def test_polar_unreachable_or_refusing_gives_no_figure_and_is_not_asked_again_at_once(
         tmp_path) -> None:
     """The break it catches: a failure shown as an error to a visitor, as a wrong or stale
-    number, or every visit retried against Paddle."""
+    number, or every visit retried against Polar."""
     for answer in (lambda r: (_ for _ in ()).throw(httpx.ConnectError("x", request=r)),
                    lambda r: httpx.Response(403, json={"error": {"code": "forbidden"}}),
                    lambda r: httpx.Response(503)):
@@ -325,15 +320,15 @@ def test_the_privacy_page_is_told_the_ai_company_this_server_really_uses(tmp_pat
 
 # ---- the proxy and the browser's rules ----------------------------------------------------------
 
-# The policy as it stood before step 8. The public pages need nothing more: no Paddle script, no
+# The policy as it stood before step 8. The public pages need nothing more: no Polar script, no
 # analytics, no fonts or images from elsewhere.
 POLICY_BEFORE_STEP_8 = (
     "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'self'; "
-    "frame-src 'self' blob: https://buy.paddle.com https://sandbox-buy.paddle.com; "
-    "form-action 'self'; script-src 'self' https://cdn.paddle.com; script-src-attr 'none'; "
-    "style-src 'self' 'unsafe-inline' https://cdn.paddle.com https://sandbox-cdn.paddle.com; "
+    "frame-src 'self' blob:; "
+    "form-action 'self'; script-src 'self'; script-src-attr 'none'; "
+    "style-src 'self' 'unsafe-inline'; "
     "img-src 'self' data: blob:; font-src 'self' data: blob:; media-src 'self' data: blob:; "
-    "connect-src 'self' https://api.paddle.com https://sandbox-api.paddle.com; "
+    "connect-src 'self'; "
     "worker-src 'self' blob:")
 
 

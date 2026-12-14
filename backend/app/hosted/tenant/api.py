@@ -6,7 +6,7 @@ dependencies below, and that choice is the route's policy, checked for every mou
 
 - ``_owner``: reads; the cookie or a native bearer token.
 - ``_writer_owner``: writes; the cookie with its CSRF token, or a bearer token.
-- ``_cookie_csrf_owner``: writes for the browser only (Paddle's); a bearer token is ``web_only``.
+- ``_cookie_csrf_owner``: writes for the browser only (Polar's); a bearer token is ``web_only``.
 - ``_bearer_owner`` / ``_bearer_owner_any_state``: the apps only (store billing); a cookie is
   ``app_only``.
 - ``_recent_bearer_writer_owner``: as ``_writer_owner``, and a bearer session must have
@@ -314,7 +314,7 @@ async def _cookie_csrf_owner(
     session: AuthenticatedSession = Depends(_session),
     _guard: None = Depends(_owner_input_guard),
 ) -> OwnerId:
-    """A write the browser alone may make (Paddle's checkout, cancel, keep and portal): the
+    """A write the browser alone may make (Polar's checkout, cancel, keep and portal): the
     cookie and its CSRF token, exactly as every write was before ADR 0047. A native bearer token
     is told ``web_only`` before anything else. The default for a route that names no other."""
     if session.via != "cookie":

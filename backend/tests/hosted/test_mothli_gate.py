@@ -278,7 +278,7 @@ def test_every_hosted_route_is_placed_and_the_gate_stands_in_front_of_exactly_th
     """The break it catches: a route that serves what Mothli wrote or knows left open to a
     reader who does not pay (or a new route added without a decision), or a reading route (the place, a page
     report, highlights, what Mothli remembers) shut by the gate."""
-    client, _reader = signed_in(paddle_api_key=None)
+    client, _reader = signed_in(polar_api_key=None)
     every = list(_api_routes(client.app))
     found = {(method, route.path) for route in every if route.path.startswith("/api/")
              and not route.path.startswith("/api/health") for method in route.methods}
@@ -330,7 +330,7 @@ def test_a_gated_write_checks_the_csrf_token_before_the_gate(signed_in, monkeypa
 
 def test_a_paying_reader_goes_past_the_gate_to_the_route_as_before(
         signed_in, monkeypatch) -> None:
-    """The break it catches: the gate refusing a paying reader (a gift or a live Paddle plan).
+    """The break it catches: the gate refusing a paying reader (a gift or a live Polar plan).
     Past it, the route's own body runs (here it reaches the catalog, which the stand-in stops)."""
     client, reader = signed_in()
     stand(monkeypatch, {"state": "paying", "why": None})

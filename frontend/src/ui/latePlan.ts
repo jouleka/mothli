@@ -1,4 +1,4 @@
-/** Hosted mode: a payment Paddle completed that reaches Mothli only after the plan sheet stopped
+/** Hosted mode: a payment Polar completed that reaches Mothli only after the plan sheet stopped
  * waiting for it (ADR 0045, the plan walk of 23 November 2026). The sheet waits a minute; then
  * this keeps asking the server quietly, for a bounded time, wherever the reader is by then:
  *
