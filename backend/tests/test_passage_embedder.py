@@ -240,6 +240,48 @@ def test_the_model_is_loaded_once_per_process_and_only_with_its_switch_on(monkey
     assert loads == [(DEFAULT_MODEL, "/models", 1), (DEFAULT_MODEL, "/models", 2)]
 
 
+def test_a_failed_load_is_not_tried_again_for_a_while_and_is_logged_once(monkeypatch,
+                                                                         caplog) -> None:
+    """The break it catches: a broken model on the web process re-reading its 311 MB for every
+    question, one at a time under the load lock; or one warning per question in the log; or a
+    model that was fixed never tried again."""
+    now, loads, broken = [1000.0], [], [True]
+
+    def load(key, folder, *, threads):
+        loads.append(threads)
+        if broken[0]:
+            raise PassageModelError("the passage model's manifest is missing or unreadable")
+        return object()
+
+    monkeypatch.setattr(module, "_loaded", {})
+    monkeypatch.setattr(module, "_failed", {})
+    monkeypatch.setattr(module, "load_embedder", load)
+    caplog.set_level("WARNING", logger="mothli.passage_index")
+    settings = _Settings(index=True, search=True)
+    clock = lambda: now[0]  # noqa: E731
+    with pytest.raises(PassageModelError, match="manifest"):
+        embedder_for(settings, "question", clock=clock)
+    for later in (1.0, 60.0, module.LOAD_RETRY_SECONDS - 1):
+        now[0] = 1000.0 + later
+        with pytest.raises(PassageModelError, match="a moment ago"):
+            embedder_for(settings, "question", clock=clock)
+    assert loads == [2]
+    with pytest.raises(PassageModelError, match="manifest"):
+        embedder_for(settings, "index", clock=clock)        # another key: its own load
+    assert loads == [2, 1]
+    now[0] = 1000.0 + module.LOAD_RETRY_SECONDS
+    with pytest.raises(PassageModelError, match="manifest"):
+        embedder_for(settings, "question", clock=clock)     # tried again once the time is up
+    assert loads == [2, 1, 2]
+    warnings = [r.getMessage() for r in caplog.records]
+    assert len(warnings) == 3 and all("PassageModelError" in w for w in warnings)
+    assert ["question" in w for w in warnings] == [True, False, True]
+    broken[0] = False
+    now[0] += module.LOAD_RETRY_SECONDS
+    first = embedder_for(settings, "question", clock=clock)
+    assert embedder_for(settings, "question", clock=clock) is first and loads == [2, 1, 2, 2]
+
+
 def test_importing_the_embedder_loads_no_model_library() -> None:
     """The break it catches: ONNX Runtime, SentencePiece or numpy imported by the settings or
     by importing this module, so every process pays for them with the switches off."""

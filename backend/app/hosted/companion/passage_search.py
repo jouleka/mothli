@@ -15,7 +15,6 @@ with the switch off, neither this module nor the model's libraries are loaded.
 
 from __future__ import annotations
 
-import logging
 import threading
 from dataclasses import dataclass
 
@@ -32,8 +31,6 @@ REPLY_WANT = 6
 # Each of the door's two short transactions gives up after this long: a reply waits far less
 # than this for its lookup, and a lookup left behind should not hold its connection long.
 STATEMENT_TIMEOUT_MS = 2000
-
-logger = logging.getLogger("mothli.passage_index")
 
 
 @dataclass(frozen=True, slots=True)
@@ -125,14 +122,13 @@ def reply_passages(tenant_dsn: str, owner_id: OwnerId, book_id: str, *, settings
 def warm_up(settings) -> threading.Thread:
     """Load the question model in the background at the web process's start, so the first
     question does not wait for it (a question that comes first falls back to today's search
-    for that reply). A model that cannot be loaded is logged in one line and tried again by the
-    next question."""
+    for that reply). A model that cannot be loaded is logged once by ``embedder_for`` and tried
+    again by the first question after its back-off."""
     def load() -> None:
         try:
             embedder_for(settings, "question")
-        except Exception as exc:
-            logger.warning("passage index: the question model could not be loaded (%s)",
-                           type(exc).__name__)
+        except Exception:   # nosec B110 - logged by embedder_for; replies fall back meanwhile
+            pass
 
     thread = threading.Thread(target=load, name="passage-model-load", daemon=True)
     thread.start()

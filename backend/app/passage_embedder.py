@@ -21,7 +21,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import threading
+import time
 from pathlib import Path
 from typing import Literal
 
@@ -37,6 +39,12 @@ from app.retrieval_passages import embedding_text
 
 # The model's ids for SentencePiece's own (fairseq's shift for the XLM-R vocabulary).
 _START, _END, _UNKNOWN, _SHIFT = 0, 2, 3, 1
+# A load that failed is not tried again in this process for this long: checking the files reads
+# about 311 MB, and in the web process every question would do it again, one at a time. Replies
+# fall back to today's search meanwhile; the worker's job is retried by the queue.
+LOAD_RETRY_SECONDS = 300.0
+
+logger = logging.getLogger("mothli.passage_index")
 
 
 class PassageModelError(RuntimeError):
@@ -159,13 +167,17 @@ def load_embedder(model_key: str, model_dir: str | Path, *, threads: int) -> Pas
 
 
 _loaded: dict[tuple[str, str, int], PassageEmbedder] = {}
+_failed: dict[tuple[str, str, int], float] = {}     # when a load last failed (``clock``)
 _loading = threading.Lock()
 
 
-def embedder_for(settings, purpose: Literal["index", "question"]) -> PassageEmbedder:
+def embedder_for(settings, purpose: Literal["index", "question"], *,
+                 clock=time.monotonic) -> PassageEmbedder:
     """This process's model for building (``index``) or for a question, loaded on first use.
 
     Refused while the matching switch is off, so a process with the switches off never loads it.
+    A load that fails raises, is logged in one line naming only its kind, and is not tried again
+    for ``LOAD_RETRY_SECONDS``: until then ``PassageModelError`` is raised at once.
     """
     if purpose == "index":
         if not settings.hosted_passage_index:
@@ -180,9 +192,20 @@ def embedder_for(settings, purpose: Literal["index", "question"]) -> PassageEmbe
     key = (settings.passage_model, str(settings.passage_model_dir), threads)
     with _loading:
         embedder = _loaded.get(key)
-        if embedder is None:
+        if embedder is not None:
+            return embedder
+        failed = _failed.get(key)
+        if failed is not None and clock() - failed < LOAD_RETRY_SECONDS:
+            raise PassageModelError("the passage model failed to load a moment ago")
+        try:
             embedder = _loaded[key] = load_embedder(
                 settings.passage_model, settings.passage_model_dir, threads=threads)
+        except Exception as exc:
+            _failed[key] = clock()
+            logger.warning("passage index: the %s model could not be loaded (%s); not tried "
+                           "again for %d s", purpose, type(exc).__name__, LOAD_RETRY_SECONDS)
+            raise
+        _failed.pop(key, None)
         return embedder
 
 

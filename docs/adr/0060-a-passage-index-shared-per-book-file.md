@@ -512,7 +512,10 @@ same slot (`home_conversation.py:201`) instead of `[]`, cut and checked the same
   argument `PASSAGE_MODELS` adds e5-small. Runtime dependencies are `onnxruntime`, `sentencepiece`
   and `numpy`. No PyTorch, no `transformers`, no `tokenizers`, no pickle files, no remote code.
 - **Loaded lazily, once per process**, and only when a passage switch is on: the worker on its
-  first `passage_index` run, the web process on its first question (step 5).
+  first `passage_index` run, the web process on its first question (step 5). A load that fails
+  (files missing or altered, or a `PASSAGE_MODEL` the image was not built with) is logged once and
+  not tried again in that process for five minutes (`LOAD_RETRY_SECONDS`): checking the files reads
+  about 311 MB, which every question would otherwise do again. Replies fall back meanwhile.
 - **Web** (2 CPUs, 1.5 GiB, about 220 MB used). Only the question is embedded at reply time.
   Measured on the Mac: model and words resident about 195 MB, a question 10.6 ms median and 18.9 ms
   at p95 with 2 threads; expect 1.5–3 times slower on the server. Budget: **embedding plus door plus
