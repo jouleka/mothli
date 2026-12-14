@@ -32,12 +32,13 @@ export const FINDER: Guide = {
       <p data-fallback>Browse <a href="/library">the free library</a> for books with chapter guides, or start with one of these picks.</p>
     </Part>
     <Part title="Three ways to start">
+      <p>Already picked a title? <a href="/library/reading-plans">Browse the reading plans</a> for a printable schedule and questions to take to your group.</p>
       <p>For a group that loves a good argument, read <a href="/library/pride-and-prejudice">Pride and Prejudice</a>. After the first ball, ask who gives the most reliable account of the evening.</p>
       <p>Short on time? Try a single case from <a href="/library/the-adventures-of-sherlock-holmes">The Adventures of Sherlock Holmes</a>. Pause when the client leaves and write down the detail you think Holmes will use.</p>
       <p>For a longer stretch of suspense, start <a href="/library/dracula">Dracula</a>. Keep a list of the dates on the letters and journals. Watch for news that reaches you before it reaches the people involved.</p>
     </Part>
     <Part title="How long will a book take?">
-      <p>We estimate from the size of each Project Gutenberg text, allowing roughly six bytes per word and 250 words a minute. Introductions, illustrations and your own pace can change the result. We round up to a whole night.</p>
+      <p>We use 250 words a minute. For books with printable plans we count words in the EPUB. For the others we estimate six bytes per word from the size of the Project Gutenberg text. Introductions, illustrations and your own pace can change the result. We round up to a whole night.</p>
       <p>Searches stay in your browser. A guide opens here for free. To read a book in Mothli, sign in and choose the matching edition from the library. Availability depends on your location.</p>
     </Part>
   </>,

@@ -35,6 +35,8 @@ import {
   authorsWithPages, checkShelves, collectionDescription, collectionPath, lifeYears, type Author, type BuiltCollection,
 } from "../library/shelves";
 import { PLAN_CARD, READING_PLAN } from "./ReadingPlan";
+import { EDITIONS, PLANS, PLANS_DATE, planPath, planTitle, planDescription } from "../library/editions";
+import { EditionPage, PlansIndex, PLAN_CRUMBS, crumbsOfPlan, openEdition } from "../library/EditionPages";
 import { FINDER } from "./ClassicFinder";
 import { CHARACTERS } from "./Characters";
 import { COMPARISONS } from "./compare";
@@ -142,6 +144,41 @@ export function guideFiles(shell: string): Record<string, string> {
           { "@type": "ListItem", position: 2, name: SECTION_TITLES[section], item: absolute(path) },
         ],
       }],
+    });
+  }
+  return files;
+}
+
+/** Print-friendly edition guides sit outside the independently reviewed cast catalogue. */
+export function editionFiles(shell: string): Record<string, string> {
+  const files: Record<string, string> = {};
+  const title = "Book Reading Times and Free Reading Plans · Mothli";
+  files[PLANS.slice(1) + ".html"] = staticDocument(shell, {
+    path: PLANS, title, type: "website",
+    description: `Compare the reading times of ${EDITIONS.length} classics. Set a daily goal and print a free plan with discussion stops for your book club.`,
+    markup: renderToStaticMarkup(<PlansIndex />), scripts: ["/site-editions.js"],
+    structured: [breadcrumbData(PLAN_CRUMBS), {
+      "@context": "https://schema.org", "@type": "CollectionPage", name: title, url: absolute(PLANS),
+    }],
+  });
+  const titles = new Set<string>();
+  const descriptions = new Set<string>();
+  for (const book of EDITIONS) {
+    const path = planPath(book);
+    const title = planTitle(book) + " · Mothli";
+    const description = planDescription(book);
+    if (titles.has(title) || descriptions.has(description) || files[path.slice(1) + ".html"]) {
+      throw new Error("Duplicate reading plan " + path);
+    }
+    titles.add(title);
+    descriptions.add(description);
+    files[path.slice(1) + ".html"] = staticDocument(shell, {
+      path, title, description, type: "article",
+      markup: renderToStaticMarkup(<EditionPage book={book} />), scripts: ["/site-editions.js"],
+      structured: bookStructuredData({
+        path, title: book.title, author: book.author, pg: book.pg, genres: book.genres,
+        description, image: null, readPath: openEdition(book), updated: PLANS_DATE, crumbs: crumbsOfPlan(book),
+      }),
     });
   }
   return files;
@@ -328,7 +365,9 @@ const xml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").
 /** The day the newest of these books' data last changed. */
 function shelfModified(shelf: Author | BuiltCollection) {
   const date = shelf.books.map(catalogueDate).sort().at(-1)!;
-  return startingPoints[shelf.slug] && EDITORIAL_DATE > date ? EDITORIAL_DATE : date;
+  const hasPlans = "name" in shelf && EDITIONS.some(book => book.author === shelf.name);
+  const newSearchTitle = ["agatha-christie", "alexandre-dumas"].includes(shelf.slug);
+  return [date, startingPoints[shelf.slug] ? EDITORIAL_DATE : "", hasPlans || newSearchTitle ? PLANS_DATE : ""].sort().at(-1)!;
 }
 
 /** Every public address: the front page, the guides and their indexes, the free library's book
@@ -339,6 +378,8 @@ export function sitemap(): string {
     ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: section === "guides" ? FINDER.updated : PUBLIC_REVISION, priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
     { path: LIBRARY_PATH, modified: FINDER.updated, priority: "0.7" },
+    { path: PLANS, modified: PLANS_DATE, priority: "0.7" },
+    ...EDITIONS.map((book) => ({ path: planPath(book), modified: PLANS_DATE, priority: "0.6" })),
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: bookModified(book), priority: "0.6" })),
     { path: AUTHORS_PATH, modified: PUBLIC_REVISION, priority: "0.6" },
     ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: shelfModified(author), priority: "0.6" })),
@@ -400,6 +441,10 @@ ${BOOKS.map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPa
 Plays, with who's who by act and scene, and dialogues, by their own list of persons:
 
 ${BOOKS.filter((book) => book.kind).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
+
+## Reading time and printable plans
+
+[Reading plans for ${EDITIONS.length} more classics](${absolute(PLANS)}) use the word count of the linked edition. These have discussion questions and automatically selected passages by percentage. They do not claim to follow printed chapter boundaries.
 
 ## Free classics by author
 

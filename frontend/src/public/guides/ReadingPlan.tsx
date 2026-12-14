@@ -1,7 +1,7 @@
 import { Part } from "./GuidePage";
 import type { Guide } from "./model";
 
-export const PLAN_DATE = "2026-12-13";
+export const PLAN_DATE = "2026-12-14";
 
 export const PLAN_CARD = {
   path: "/reading-plan-card.png",
@@ -20,6 +20,7 @@ export const READING_PLAN: Guide = {
   updated: PLAN_DATE,
   body: () => (
     <>
+      <p>Reading a classic? <a href="/library/reading-plans">Choose a plan based on the actual text</a>.</p>
       <div className="gd-plan" data-plan hidden>
         <fieldset>
           <legend>Where did you stop?</legend>

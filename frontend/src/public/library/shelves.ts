@@ -333,8 +333,8 @@ export const countWords = (count: number) => NUMBER_WORDS[count] ?? String(count
 
 /** The title in search results (before " · Mothli"), aimed at "[author] books" searches. */
 export function authorSearchTitle(author: Author): string {
-  if (author.slug === "agatha-christie") return author.books.length + " Free Agatha Christie Books and Where to Start";
-  if (author.slug === "alexandre-dumas") return "Alexandre Dumas Books to Read Free and Where to Start";
+  if (author.slug === "agatha-christie") return "Agatha Christie Books to Read Free · Where to Start";
+  if (author.slug === "alexandre-dumas") return "Alexandre Dumas Books · Monte Cristo or The Three Musketeers?";
   for (const title of [
     `${author.name} Books: Read Free Online, with Who’s Who by Chapter`,
     `${author.name} Books: Read Free Online, Who’s Who by Chapter`,
@@ -348,7 +348,10 @@ export function authorSearchTitle(author: Author): string {
 export function authorDescription(author: Author): string {
   const count = author.books.length;
   if (author.slug === "agatha-christie") {
-    return `Choose your first Agatha Christie mystery by mood and reading time. Read ${count} books free online with character lists that stop at your chapter.`;
+    return `Start with Poirot or Tommy and Tuppence. Compare ${count} free Agatha Christie books by reading time and follow each cast without seeing ahead.`;
+  }
+  if (author.slug === "alexandre-dumas") {
+    return "Choose between The Count of Monte Cristo and The Three Musketeers. Compare reading times, read free online and check characters as you go.";
   }
   const titles = author.books.map((book) => book.short);
   for (let shown = Math.min(titles.length, 4); shown >= 1; shown -= 1) {

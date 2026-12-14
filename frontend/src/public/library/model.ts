@@ -117,7 +117,7 @@ export const coverPath = (book: Book) => `/book-covers/${book.pg}.webp`;
 
 /** The free library in the app, opened on this book: a visitor who isn't signed in signs in first
  * and comes back to it (shelf/SignIn.tsx keeps the address). */
-export const readHref = (book: Book) =>
+export const readHref = (book: Pick<Book, "short">) =>
   `/?${new URLSearchParams({ library: "1", q: book.short.split(/\s+/).slice(0, 8).join(" ") }).toString()}`;
 
 /** "Jane Austen" from "Jane Austen, Ann Radcliffe": the first author, for short lines. */
@@ -126,6 +126,7 @@ export const firstAuthor = (book: Book) => book.author.split(",")[0].trim() || "
 /** The search result's description, kept under 160 characters: the characters first (what people
  * search for), then reading it free. */
 export function bookDescription(book: Book): string {
+  if (book.pg === 64317) return "Catch up on any of Gatsby’s 9 chapters. Pick the last one you finished for a free summary, character list and discussion question without later spoilers.";
   if (book.intro) return book.intro;
   const by = UNITS[unitsOf(book)].by;
   const noun = book.kind ?? "book";
@@ -143,6 +144,7 @@ export function bookDescription(book: Book): string {
 
 /** The title in search results (before " · Mothli"), within about 60 characters. */
 export function bookSearchTitle(book: Book): string {
+  if (book.pg === 64317) return "The Great Gatsby Chapter Summaries & Characters";
   if (book.cast.length && book.cast.every(s => s.recap)) {
     if (book.cast.length === 1) return book.short + " Characters and Story Recap";
     const unit = book.units === "scene" ? "Scene" : book.kind === "play" ? "Act" : book.units === "stave" ? "Stave" : book.pg === 1661 ? "Story" : "Chapter";

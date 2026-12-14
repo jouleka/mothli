@@ -11,6 +11,8 @@ import { GuidePage, SectionPage } from "./GuidePage";
 import { SECTION_PATHS, type Guide } from "./model";
 import { GUIDES, checkGuides, guideFiles, llmsText, robotsText, sitemap, titleOf } from "./render";
 
+import { EDITIONS, PLANS, planPath } from "../library/editions";
+
 const SHELL = `<!doctype html>
 <html lang="en">
   <head>
@@ -27,6 +29,7 @@ const SHELL = `<!doctype html>
 
 const files = guideFiles(SHELL);
 const KNOWN = new Set<string>([
+  PLANS, ...EDITIONS.map(planPath),
   "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
   LIBRARY_PATH, ...BOOKS.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
   ...COLLECTIONS.map(collectionPath),

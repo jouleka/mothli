@@ -1,6 +1,6 @@
 # Mothli
 
-Mothli is a hosted reading app for many readers. Each reader signs in, keeps a shelf of EPUB books,
+[Mothli](https://mothli.com/) is a hosted reading app for many readers. Each reader signs in, keeps a shelf of EPUB books,
 and reads with Mothli, an AI reading companion that knows a book only as far as its reader has read
 it. It helps the reader remember characters, relationships, events, and where they stopped, without
 showing anything beyond their reading place. The AI is paid for by the service, under daily and
@@ -14,10 +14,12 @@ computer with a SQLite database. The spoiler rules are tested there, hosted mode
 it, and real models can be tried on a ChatGPT subscription. No reader uses it. The setup below starts
 the workshop.
 
-> **Project status:** hosted mode is not live yet. What remains before go-live is tracked in
-> [`docs/product/go-live-map-2026-11-17.md`](docs/product/go-live-map-2026-11-17.md); what was
-> removed when Mothli became one hosted product is in
-> [`docs/adr/0043-one-product.md`](docs/adr/0043-one-product.md).
+## Try Mothli
+
+Find a classic for your next book club with the [free book finder](https://mothli.com/guides/free-book-finder).
+The [reading time collection](https://mothli.com/library/reading-plans) includes printable schedules,
+discussion prompts and a downloadable table of edition measurements. Try [A Tramp Abroad](https://mothli.com/library/reading-plans/a-tramp-abroad)
+to see how many evenings it would take at your pace. These tools work without signing in.
 
 ## Features
 
