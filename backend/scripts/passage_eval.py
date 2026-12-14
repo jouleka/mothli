@@ -18,7 +18,8 @@ What runs, for every question at its reading position:
   book and a read map (whole chapters up to the one the question names);
 - the search is the real ``reply_sources``, the function the streamed reply calls: today's
   (no lookup) and today plus the index (a lookup), which cuts the index's windows with the real
-  ``read_window`` and orders them with the real ``with_index_hits``, and calls the real
+  ``read_window`` and orders them with the real ``with_index_hits`` (the product's order: the
+  index's closest three, the recent-reading windows, the rest), and calls the real
   ``retrieve_ask_sources`` with ``semantic_limit``;
 - the model is the real embedder (``load_embedder``), one window at a time, as the build job runs
   it, and the question as the reply's lookup embeds it;
@@ -29,14 +30,15 @@ What runs, for every question at its reading position:
 
 Scores, over the questions answerable from what is read: recall at 6 and at 10 (the share of
 answer quotes with at least half of them inside one of the first 6 or 10 passages), and "nothing
-useful" (no quote covered in the first 10); by category; and the passages that hold any character
+useful" (no quote covered in the first 10); by category and by where the answer is (the chapter
+being read, or an earlier one); and the passages that hold any character
 the reader has not read (must be 0). Then the same with readers stopped part of the way into
 their chapter (--part-read pairs of question and place), counting unread characters in every
 passage returned (must be 0).
 
-A third line, "bench order", puts the index's windows before the recent-reading ones and also
-uses them for "who is X?" questions, as the bench measured; it is a check on the wiring, not what
-the product does.
+A third line, "bench order", puts all the index's windows before the recent-reading ones and
+also uses them for "who is X?" questions, as the bench measured; it is a check on the wiring (fed
+the bench's own numbers it gives the bench's figures exactly), not what the product does.
 """
 
 from __future__ import annotations
@@ -292,7 +294,7 @@ def summary(rows):
     for label, test in (("gold in current chapter", lambda r: r["current"]),
                         ("gold in earlier chapter", lambda r: not r["current"])):
         subset = [r for r in answerable if test(r)]
-        out[label] = {"n": len(subset), "r10": mean("r10", subset)}
+        out[label] = {"n": len(subset), "r6": mean("r6", subset), "r10": mean("r10", subset)}
     return out
 
 
@@ -399,14 +401,19 @@ def print_table(out):
     head = f"{'system':16s} {'r@6':>5s} {'r@10':>5s} {'MRR':>5s} {'none':>5s} | " + " ".join(
         f"{c}@10".rjust(6) for c in CATEGORIES) + " | unread passages"
     print(head)
+    rows6 = [f"{system:16s} r@6 by category: " + " ".join(
+        f"{c}@6 {s[c]['r6']:.3f}" for c in CATEGORIES) for system, s in out["results"].items()]
     for system, s in out["results"].items():
         print(f"{system:16s} {s['r6']:5.3f} {s['r10']:5.3f} {s['mrr']:5.3f} {s['none']:5.3f} | "
               + " ".join(f"{s[c]['r10']:6.3f}" for c in CATEGORIES)
               + f" | {s['unread_passages']}")
+    for row in rows6:
+        print(row)
     for system, s in out["results"].items():
-        print(f"{system:16s} gold in current chapter {s['gold in current chapter']['r10']:.3f}"
-              f" (n={s['gold in current chapter']['n']}), earlier "
-              f"{s['gold in earlier chapter']['r10']:.3f} (n={s['gold in earlier chapter']['n']})")
+        now, before = s["gold in current chapter"], s["gold in earlier chapter"]
+        print(f"{system:16s} gold in current chapter (n={now['n']}) r@6 {now['r6']:.3f} r@10 "
+              f"{now['r10']:.3f}; earlier (n={before['n']}) r@6 {before['r6']:.3f} r@10 "
+              f"{before['r10']:.3f}")
     print(f"lookups: {out['lookups']}; index rows dropped by read_window: "
           f"{out['index_rows_dropped_by_read_window']}; same as a recent window: "
           f"{out['index_rows_same_as_recent']}")
