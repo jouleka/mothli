@@ -860,18 +860,32 @@ export class ReaderSession {
     this.ports.ui.setSelection(null);
   }
 
+  // ADR 0035: the server can verify an out-of-order mark against the saved place. Send
+  // the position before the mark, without touching the read map or counting a page as read.
+  // Offline the API can still queue the mark. Never give an old draft a new reading pass.
+  private async prepareMark(atom: number): Promise<void> {
+    const pass = this.state.epoch;
+    const owner = this.ports.outbox.owner();
+    const reporter = this.reporter;
+    if (!this.state.hostedMarks || atom <= this.state.finished + 1) return;
+    await reporter?.flushAndWait().catch(() => {});
+    if (pass !== this.state.epoch || owner !== this.ports.outbox.owner() || this.reporter !== reporter)
+      throw new Error("The reading session changed.");
+  }
+
   async saveHighlight(selection: PickedText | null, color: HighlightMark["color"]): Promise<void> {
     const { api, ui } = this.ports;
     const { bookId } = this;
     if (!selection) return;
     ui.setMarksStatus("saving highlight…");
     try {
+      await this.prepareMark(selection.anchor.atom);
       const mark = this.state.hostedMarks
         ? await api.createHighlight(bookId, {
             anchor: selection.anchor,
             color,
             selected_text: selection.text,
-          })
+          }, this.state.epoch)
         : localHighlight(selection.anchor, selection.text, color);
       this.appendMark(mark);
       await this.engine.addHighlight(mark);
@@ -890,11 +904,12 @@ export class ReaderSession {
     if (!selection) return;
     ui.setMarksStatus("saving note…");
     try {
+      await this.prepareMark(selection.anchor.atom);
       const mark = this.state.hostedMarks
         ? await api.createAnnotation(bookId, {
             anchor: selection.anchor,
             body,
-          })
+          }, this.state.epoch)
         : localAnnotation(selection.anchor, body);
       this.appendMark(mark);
       this.clearSelection();
@@ -910,11 +925,12 @@ export class ReaderSession {
     if (!anchor) return;
     ui.setMarksStatus("saving bookmark…");
     try {
+      await this.prepareMark(anchor.atom);
       const mark = this.state.hostedMarks
         ? await api.createBookmark(bookId, {
             anchor,
             ...(label ? { label } : {}),
-          })
+          }, this.state.epoch)
         : localBookmark(anchor, label);
       this.appendMark(mark);
       ui.setMarksStatus(

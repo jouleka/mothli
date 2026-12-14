@@ -446,6 +446,12 @@ function csrfHeaders(): Record<string, string> {
   return value ? { "X-CSRF-Token": decodeURIComponent(value) } : {};
 }
 
+// The header keeps the portable JSON unchanged for servers without pass-aware marks.
+function markHeaders(epoch?: number): Record<string, string> {
+  return { "content-type": "application/json", ...csrfHeaders(),
+    ...(epoch === undefined ? {} : { "X-Reader-Epoch": String(epoch) }) };
+}
+
 /** Routes this server does not have at all, learned from its first "Not Found" this session:
  * hosted mode has none of the reader-key routes, for example. Asked once, then
  * answered here with the same 404, so the console and the server's log are not filled with the
@@ -658,9 +664,10 @@ export const api = {
   createHighlight: (
     id: string,
     value: { anchor: ReaderMarkAnchor; color: HighlightMark["color"]; selected_text: string },
+    epoch?: number,
   ) => fetch(`/api/books/${id}/highlights`, {
     method: "POST",
-    headers: { "content-type": "application/json", ...csrfHeaders() },
+    headers: markHeaders(epoch),
     body: JSON.stringify(value),
   }).then((r) => j<HighlightMark>(r)).catch((error) => {
     if (!offlineFailure(error)) throw error;
@@ -672,14 +679,15 @@ export const api = {
       body: null,
       label: null,
     };
-    return queueMarkCreate(id, "highlights", value, mark) as HighlightMark;
+    return queueMarkCreate(id, "highlights", value, mark, epoch) as HighlightMark;
   }),
   createAnnotation: (
     id: string,
     value: { anchor: ReaderMarkAnchor; body: string; highlight_id?: string },
+    epoch?: number,
   ) => fetch(`/api/books/${id}/annotations`, {
     method: "POST",
-    headers: { "content-type": "application/json", ...csrfHeaders() },
+    headers: markHeaders(epoch),
     body: JSON.stringify(value),
   }).then((r) => j<AnnotationMark>(r)).catch((error) => {
     if (!offlineFailure(error)) throw error;
@@ -692,12 +700,12 @@ export const api = {
       selected_text: null,
       label: null,
     };
-    return queueMarkCreate(id, "annotations", value, mark) as AnnotationMark;
+    return queueMarkCreate(id, "annotations", value, mark, epoch) as AnnotationMark;
   }),
-  createBookmark: (id: string, value: { anchor: ReaderMarkAnchor; label?: string }) =>
+  createBookmark: (id: string, value: { anchor: ReaderMarkAnchor; label?: string }, epoch?: number) =>
     fetch(`/api/books/${id}/bookmarks`, {
       method: "POST",
-      headers: { "content-type": "application/json", ...csrfHeaders() },
+      headers: markHeaders(epoch),
       body: JSON.stringify(value),
     }).then((r) => j<BookmarkMark>(r)).catch((error) => {
       if (!offlineFailure(error)) throw error;
@@ -709,7 +717,7 @@ export const api = {
         selected_text: null,
         body: null,
       };
-      return queueMarkCreate(id, "bookmarks", value, mark) as BookmarkMark;
+      return queueMarkCreate(id, "bookmarks", value, mark, epoch) as BookmarkMark;
     }),
   updateReaderMark: (id: string, mark: ReaderMark, value: string) => {
     const collection = `${mark.kind}s`;

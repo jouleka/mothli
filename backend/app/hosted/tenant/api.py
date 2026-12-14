@@ -28,7 +28,7 @@ from datetime import UTC, timedelta
 from typing import Literal
 
 import psycopg
-from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
+from fastapi import APIRouter, Depends, Header, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import StreamingResponse
@@ -931,6 +931,7 @@ async def _create_reader_mark(
     request: Request,
     response: Response,
     owner_id: OwnerId,
+    expected_epoch: int | None,
 ):
     _private(response)
     values = body.model_dump()
@@ -939,7 +940,7 @@ async def _create_reader_mark(
     async with request.app.state.hosted_runtime.serialized(key):
         try:
             return await request.app.state.tenant_repository.create_reader_mark(
-                owner_id, book_id, kind=kind, anchor=anchor, **values
+                owner_id, book_id, kind=kind, anchor=anchor, expected_epoch=expected_epoch, **values
             )
         except MissingTenantResourceError as exc:
             raise HTTPException(404, "unknown book or linked highlight") from exc
@@ -954,10 +955,11 @@ async def create_highlight(
     request: Request,
     response: Response,
     owner_id: OwnerId = Depends(_probation_open_writer_owner),
+    x_reader_epoch: int | None = Header(default=None, ge=0, le=2**63 - 1),
 ):
     return await _create_reader_mark(
         kind="highlight", body=body, book_id=book_id, request=request,
-        response=response, owner_id=owner_id,
+        response=response, owner_id=owner_id, expected_epoch=x_reader_epoch,
     )
 
 
@@ -968,10 +970,11 @@ async def create_annotation(
     request: Request,
     response: Response,
     owner_id: OwnerId = Depends(_probation_open_writer_owner),
+    x_reader_epoch: int | None = Header(default=None, ge=0, le=2**63 - 1),
 ):
     return await _create_reader_mark(
         kind="annotation", body=body, book_id=book_id, request=request,
-        response=response, owner_id=owner_id,
+        response=response, owner_id=owner_id, expected_epoch=x_reader_epoch,
     )
 
 
@@ -982,10 +985,11 @@ async def create_bookmark(
     request: Request,
     response: Response,
     owner_id: OwnerId = Depends(_probation_open_writer_owner),
+    x_reader_epoch: int | None = Header(default=None, ge=0, le=2**63 - 1),
 ):
     return await _create_reader_mark(
         kind="bookmark", body=body, book_id=book_id, request=request,
-        response=response, owner_id=owner_id,
+        response=response, owner_id=owner_id, expected_epoch=x_reader_epoch,
     )
 
 

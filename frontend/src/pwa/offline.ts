@@ -86,6 +86,7 @@ type MarkMutation = {
   url: string;
   body?: Record<string, unknown>;
   optimisticMark: ReaderMark | null;
+  epoch?: number;
   createdAt: number;
 };
 
@@ -612,8 +613,11 @@ export function positionRequestBody(bookId: string, owner: string, body: Record<
 /** A successful explicit reset discards only older-pass intent for this owner and book. */
 export function discardPositionBeforeEpoch(bookId: string, epoch: number, owner: string): void {
   if (activeOfflineOwner() !== owner) return;
-  const items = readOutbox(owner).filter((item) => item.kind !== "position" || item.bookId !== bookId
-    || positionOrdinal(item.body.position_epoch) >= epoch);
+  const items = readOutbox(owner).filter((item) => {
+    if (item.bookId !== bookId) return true;
+    if (item.kind === "position") return positionOrdinal(item.body.position_epoch) >= epoch;
+    return item.kind !== "mark-create" || (item.epoch ?? 0) >= epoch;
+  });
   writeOutbox(items, owner);
 }
 
@@ -622,6 +626,7 @@ export function queueMarkCreate(
   collection: string,
   body: Record<string, unknown>,
   optimisticMark: ReaderMark,
+  epoch?: number,
 ): ReaderMark {
   const owner = activeOfflineOwner();
   const mark = { ...optimisticMark, pending: true } as ReaderMark;
@@ -634,6 +639,7 @@ export function queueMarkCreate(
     url: `/api/books/${bookId}/${collection}`,
     body,
     optimisticMark: mark,
+    epoch,
     createdAt: Date.now(),
   });
   return mark;
@@ -776,6 +782,8 @@ export async function flushOfflineMutations(): Promise<void> {
             method: item.method,
             headers: {
               ...(token ? { "X-CSRF-Token": token } : {}),
+              ...(item.kind === "mark-create" && item.epoch !== undefined
+                ? { "X-Reader-Epoch": String(item.epoch) } : {}),
               ...(body ? { "content-type": "application/json" } : {}),
             },
             ...(body ? { body: JSON.stringify(body) } : {}),

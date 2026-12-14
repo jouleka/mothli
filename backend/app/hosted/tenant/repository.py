@@ -505,7 +505,8 @@ class PostgresTenantRepository:
     async def _reader_mark_book(conn, owner_id: OwnerId, book_id: uuid.UUID):
         return await (
             await conn.execute(
-                """SELECT book.incarnation,COALESCE(state.bookmark,0) AS bookmark
+                """SELECT book.incarnation,COALESCE(state.bookmark,0) AS bookmark,
+                          state.position_epoch,state.current_cfi,state.current_offset
                    FROM public.books AS book
                    LEFT JOIN public.reading_state AS state
                      ON (state.owner_id,state.book_id,state.book_incarnation)
@@ -520,8 +521,8 @@ class PostgresTenantRepository:
     ) -> dict | None:
         """Return only marks at the current spoiler frontier.
 
-        Starting a new reading pass lowers ``bookmark``. Older marks remain durable, but the query
-        hides marks from later chapters until that frontier is reached again.
+        Only the owner's marks on reached chapters from this pass can go beyond the
+        contiguous frontier. A reset hides them until that frontier is reached again.
         """
         async with self._transaction(owner_id) as conn:
             book = await self._reader_mark_book(conn, owner_id, book_id)
@@ -535,24 +536,27 @@ class PostgresTenantRepository:
                                 version,created_at,updated_at
                          FROM public.highlights
                          WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
-                           AND deleted_at IS NULL AND (anchor->>'atom')::integer<=%s
+                           AND deleted_at IS NULL AND ((anchor->>'atom')::integer<=%s OR visible_epoch=%s)
                          UNION ALL
                          SELECT 'annotation',id,anchor,NULL,NULL,body,NULL,highlight_id,
                                 version,created_at,updated_at
                          FROM public.annotations
                          WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
-                           AND deleted_at IS NULL AND (anchor->>'atom')::integer<=%s
+                           AND deleted_at IS NULL AND ((anchor->>'atom')::integer<=%s OR visible_epoch=%s)
                          UNION ALL
                          SELECT 'bookmark',id,anchor,NULL,NULL,NULL,label,NULL::uuid,
                                 version,created_at,updated_at
                          FROM public.bookmarks
                          WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
-                           AND deleted_at IS NULL AND (anchor->>'atom')::integer<=%s
+                           AND deleted_at IS NULL AND ((anchor->>'atom')::integer<=%s OR visible_epoch=%s)
                        ) AS mark ORDER BY created_at,id""",
                     (
                         owner_id.value, book_id, book["incarnation"], book["bookmark"] + 1,
+                        book["position_epoch"],
                         owner_id.value, book_id, book["incarnation"], book["bookmark"] + 1,
+                        book["position_epoch"],
                         owner_id.value, book_id, book["incarnation"], book["bookmark"] + 1,
+                        book["position_epoch"],
                     ),
                 )
             ).fetchall()
@@ -573,26 +577,59 @@ class PostgresTenantRepository:
         body: str | None = None,
         label: str | None = None,
         highlight_id: uuid.UUID | None = None,
+        expected_epoch: int | None = None,
     ) -> dict:
         async with self._transaction(owner_id) as conn:
             book = await self._reader_mark_book(conn, owner_id, book_id)
             if book is None:
                 raise MissingTenantResourceError
+            epoch = book["position_epoch"]
+            # New books start on pass zero. Before a reading state exists only the first
+            # chapter is eligible, with no extra visibility from a prior pass.
+            if expected_epoch is not None and expected_epoch != (epoch or 0):
+                raise InvalidPositionError("reading pass changed; reload before continuing")
+            visible_epoch = None
             if anchor["atom"] > book["bookmark"] + 1:
-                raise InvalidPositionError("mark anchor is beyond the revealed frontier")
+                # The map counts contiguous chapters. A reader may be on an entirely different
+                # chapter. Verify that particular chapter, never everything up to a high-water
+                # mark. An old client cannot identify a queued mark's pass after Start over.
+                if epoch is None or (epoch != 0 and expected_epoch is None):
+                    raise InvalidPositionError("mark anchor is beyond the revealed frontier")
+                reached = await (
+                    await conn.execute(
+                        """SELECT 1 FROM public.book_search_documents AS chapter
+                           WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s AND ordinal=%s
+                             AND ((%s::text IS NOT NULL AND %s >= char_start AND %s < char_end)
+                               OR EXISTS (
+                                 SELECT 1 FROM public.read_ranges AS r
+                                 WHERE (r.owner_id,r.book_id,r.book_incarnation,r.atom)
+                                     =(chapter.owner_id,chapter.book_id,chapter.book_incarnation,
+                                       chapter.ordinal))
+                               OR EXISTS (
+                                 SELECT 1 FROM public.skimmed_ranges AS r
+                                 WHERE (r.owner_id,r.book_id,r.book_incarnation,r.atom)
+                                     =(chapter.owner_id,chapter.book_id,chapter.book_incarnation,
+                                       chapter.ordinal)))""",
+                        (owner_id.value, book_id, book["incarnation"], anchor["atom"],
+                         book["current_cfi"], book["current_offset"], book["current_offset"]),
+                    )
+                ).fetchone()
+                if reached is None:
+                    raise InvalidPositionError("mark anchor is beyond the revealed frontier")
+                visible_epoch = epoch
             if kind == "highlight":
                 row = await (
                     await conn.execute(
                         """INSERT INTO public.highlights
-                             (owner_id,book_id,book_incarnation,anchor,color,selected_text)
-                           VALUES (%s,%s,%s,%s,%s,%s)
+                             (owner_id,book_id,book_incarnation,anchor,color,selected_text,visible_epoch)
+                           VALUES (%s,%s,%s,%s,%s,%s,%s)
                            RETURNING 'highlight'::text AS kind,id,anchor,color,selected_text,
                                      NULL::text AS body,NULL::text AS label,
                                      NULL::uuid AS highlight_id,version,
                                      created_at,updated_at""",
                         (
                             owner_id.value, book_id, book["incarnation"],
-                            psycopg.types.json.Jsonb(anchor), color, selected_text,
+                            psycopg.types.json.Jsonb(anchor), color, selected_text, visible_epoch,
                         ),
                     )
                 ).fetchone()
@@ -602,8 +639,10 @@ class PostgresTenantRepository:
                         await conn.execute(
                             """SELECT id FROM public.highlights
                                WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
-                                 AND id=%s AND deleted_at IS NULL""",
-                            (owner_id.value, book_id, book["incarnation"], highlight_id),
+                                 AND id=%s AND deleted_at IS NULL
+                                 AND ((anchor->>'atom')::integer<=%s OR visible_epoch=%s)""",
+                            (owner_id.value, book_id, book["incarnation"], highlight_id,
+                             book["bookmark"] + 1, epoch),
                         )
                     ).fetchone()
                     if linked is None:
@@ -611,15 +650,15 @@ class PostgresTenantRepository:
                 row = await (
                     await conn.execute(
                         """INSERT INTO public.annotations
-                             (owner_id,book_id,book_incarnation,highlight_id,anchor,body)
-                           VALUES (%s,%s,%s,%s,%s,%s)
+                             (owner_id,book_id,book_incarnation,highlight_id,anchor,body,visible_epoch)
+                           VALUES (%s,%s,%s,%s,%s,%s,%s)
                            RETURNING 'annotation'::text AS kind,id,anchor,NULL::text AS color,
                                      NULL::text AS selected_text,body,NULL::text AS label,
                                      highlight_id,version,
                                      created_at,updated_at""",
                         (
                             owner_id.value, book_id, book["incarnation"], highlight_id,
-                            psycopg.types.json.Jsonb(anchor), body,
+                            psycopg.types.json.Jsonb(anchor), body, visible_epoch,
                         ),
                     )
                 ).fetchone()
@@ -627,15 +666,15 @@ class PostgresTenantRepository:
                 row = await (
                     await conn.execute(
                         """INSERT INTO public.bookmarks
-                             (owner_id,book_id,book_incarnation,anchor,label)
-                           VALUES (%s,%s,%s,%s,%s)
+                             (owner_id,book_id,book_incarnation,anchor,label,visible_epoch)
+                           VALUES (%s,%s,%s,%s,%s,%s)
                            RETURNING 'bookmark'::text AS kind,id,anchor,NULL::text AS color,
                                      NULL::text AS selected_text,NULL::text AS body,label,
                                      NULL::uuid AS highlight_id,version,
                                      created_at,updated_at""",
                         (
                             owner_id.value, book_id, book["incarnation"],
-                            psycopg.types.json.Jsonb(anchor), label,
+                            psycopg.types.json.Jsonb(anchor), label, visible_epoch,
                         ),
                     )
                 ).fetchone()
@@ -683,8 +722,10 @@ class PostgresTenantRepository:
                     f"""UPDATE public.{table} SET {column}=%s,version=version+1,updated_at=now()
                         WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
                           AND id=%s AND deleted_at IS NULL
+                          AND ((anchor->>'atom')::integer<=%s OR visible_epoch=%s)
                         RETURNING id,anchor,{returning[kind]},version,created_at,updated_at""",
-                    (value, owner_id.value, book_id, book["incarnation"], mark_id),
+                    (value, owner_id.value, book_id, book["incarnation"], mark_id,
+                     book["bookmark"] + 1, book["position_epoch"]),
                 )
             ).fetchone()
         if row is None:
