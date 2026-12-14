@@ -91,7 +91,7 @@ describe("the pages written out", () => {
         // The page as the apps open it is the web page's other face: the same address of record.
         expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
         expect(document).toContain(`<meta property="og:url" content="https://mothli.com${path}" />`);
-        expect(document).toContain('<meta property="og:image" content="https://mothli.com/mothli-card.png" />');
+        expect(document).toContain('<meta property="og:image" content="https://mothli.com/mothli-card.png?v=2" />');
         expect(document).toContain('<meta name="twitter:card" content="summary_large_image" />');
         if (!version.endsWith(APP_VERSION)) {
           for (const link of NAV) expect(document).toContain(link);

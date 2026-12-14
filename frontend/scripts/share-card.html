@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Mothli link preview</title>
+<!-- Render the two public link previews at 1200 x 630, 1x. Use #plan for reading-plan-card.png. -->
+<style>
+@font-face{font-family:Title;src:url(../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-normal.woff2)}
+@font-face{font-family:Title;src:url(../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-italic.woff2);font-style:italic}
+@font-face{font-family:Pen;src:url(../node_modules/@fontsource-variable/caveat/files/caveat-latin-wght-normal.woff2)}
+@font-face{font-family:Text;src:url(../node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#f4efe4;color:#201b17;width:1200px;height:630px;padding:44px 52px}
+main{background:#fffdf7;height:100%;border:1px solid #ded4be;box-shadow:0 12px 36px #3c290e18, 0 4px #fffaf0, 0 5px #ded4be;padding:46px 56px;position:relative}
+header{display:flex;align-items:center;gap:20px;font:italic 650 54px Title;letter-spacing:-1px}
+img{width:88px;height:88px;border-radius:22%;box-shadow:0 2px 6px #3c290e15,0 0 0 1px #ded4be}
+h1{font:650 78px/.96 Title;letter-spacing:-2px;margin:33px 0 23px}
+p{margin:0;font:32px/1.14 Text;max-width:602px;color:#41372d}
+aside{position:absolute;top:0;bottom:0;right:0;width:368px;border-left:2px solid #2f449e33;background:repeating-linear-gradient(0deg,transparent 0 48px,#2f449e18 48px 49px);color:#2f449e}
+aside::before{content:"";display:block;position:absolute;top:-1px;right:48px;width:38px;height:93px;background:#8e2334;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.note{transform:rotate(-5deg);font:570 48px/1.04 Pen;margin:141px 0 0 37px}
+svg{overflow:visible;display:block;margin:2px 0 0 21px}
+footer{position:absolute;bottom:43px;right:46px;color:#8e2334;font:italic 700 36px Title}
+#plan:not(:target),#plan:target+main{display:none}
+</style>
+<main id="plan">
+  <header><img alt="" src="../public/mothli-icon.svg">Mothli</header>
+  <h1>Free reading plan<br>calculator</h1>
+  <p>Pick a finish date and print a bookmark<br>with your daily reading goal.</p>
+  <aside><div class="note">12 pages<br>each evening</div>
+    <svg width="266" height="30" viewBox="0 0 266 30"><path d="M16 25 Q107 1 258 4 Q113 9 69 23" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+  </aside>
+  <footer>mothli.com</footer>
+</main>
+<main>
+  <header><img alt="" src="../public/mothli-icon.svg">Mothli</header>
+  <h1>Read with a friend<br>in the margin.</h1>
+  <p>A spoiler-free AI reading companion that<br>only knows your book as far as you’ve read.</p>
+  <aside><div class="note">Who’s<br>Mr. Darcy again?</div>
+    <svg width="266" height="94" viewBox="0 0 266 94"><path d="M175 14 Q123 83 -21 51 M-5 39 L-25 50 L-8 67" transform="translate(12 0)" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" style="overflow:visible"/></svg>
+  </aside>
+  <footer>mothli.com</footer>
+</main>
+</html>

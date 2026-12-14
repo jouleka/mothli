@@ -24,7 +24,7 @@ import { Button } from "../ui/Button";
 import { Errand } from "../ui/Errand";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon } from "../ui/MothliMark";
 import "./free-library.css";
 
 /** A pause while someone is typing, so half-typed words are not searched. A click waits for nothing. */
@@ -616,7 +616,7 @@ export function FreeLibrary({ onBack, onOpen }: { onBack: () => void; onOpen: (b
             onBack();
           }}
         >
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </a>
         <button type="button" className="fl-back" onClick={onBack}>

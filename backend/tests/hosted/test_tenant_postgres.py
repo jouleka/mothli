@@ -286,8 +286,9 @@ class SessionRepository:
     async def session_ended_reason(self, **_unused):
         return None
 
-    async def authenticate_session(self, *, session_digest, now, idle_ttl):
-        return self.sessions.get(session_digest)
+    async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):
+        principal = self.sessions.get(session_digest)
+        return principal if principal and principal.client_kind in client_kinds else None
 
     async def account_joined(self, *, owner_id):
         return datetime(2026, 7, 1, 9, tzinfo=UTC)
@@ -298,7 +299,8 @@ class UnusedOIDCClient:
 
 
 @pytest.fixture()
-def tenant_app(tenant_dsn: str, corpus: dict, tmp_path):
+def tenant_app(tenant_dsn: str, corpus: dict, tmp_path, request):
+    native = getattr(request, "param", None) == "native"
     tokens = {}
     sessions = {}
     expires = datetime(2026, 7, 17, tzinfo=UTC)
@@ -313,6 +315,7 @@ def tenant_app(tenant_dsn: str, corpus: dict, tmp_path):
             email=None,
             csrf_digest=digest_token(csrf_token),
             expires_at=expires,
+            client_kind="ios" if native else "web",
         )
     settings = Settings(
         _env_file=None,
@@ -321,6 +324,8 @@ def tenant_app(tenant_dsn: str, corpus: dict, tmp_path):
         hosted_tenant_dsn=tenant_dsn,
         oidc_issuer="https://idp.example",
         oidc_client_id="litlet",
+        oidc_native_client_id="example-ios" if native else None,
+        native_attempt_key=base64.b64encode(b"t" * 32).decode("ascii") if native else None,
         oidc_client_secret="not-a-real-secret",
         oidc_redirect_uri="https://reader.example/api/auth/callback",
         trusted_hosts="reader.example",
@@ -653,6 +658,93 @@ def test_reader_marks_are_owner_scoped_frontier_bounded_and_exportable(
                 ).format(sql.Identifier(table)),
                 (corpus["owner_a"], book),
             ).fetchone()[0] == 0
+
+
+@pytest.mark.parametrize("tenant_app", ["native"], indirect=True)
+def test_marks_before_the_first_position_use_epoch_zero(tenant_app, corpus: dict, database: str) -> None:
+    client, tokens, _app = tenant_app
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM reading_state WHERE owner_id=%s", (corpus["owner_a"],))
+    path = f"/api/books/{corpus['book_a']}"
+    headers = {"Authorization": f"Bearer mth_{tokens['a'][0]}",
+               "X-Mothli-Client": "platform=ios; version=1.0.1; build=263472140; update=embedded",
+               "X-Reader-Epoch": "0"}
+    first = {"cfi": "epubcfi(/6/2!/4/2,/1:0,/1:8)", "atom": 1}
+    for route, fields in (("bookmarks", {}), ("highlights", {"selected_text": "lantern"})):
+        answer = client.post(f"{path}/{route}", headers=headers, json={"anchor": first, **fields})
+        assert answer.status_code == 201, answer.text
+    assert len(client.get(f"{path}/marks", headers=headers).json()["marks"]) == 2
+    stale = client.post(f"{path}/bookmarks", headers={**headers, "X-Reader-Epoch": "1"},
+                        json={"anchor": first})
+    assert stale.status_code == 409
+    ahead = client.post(f"{path}/bookmarks", headers=headers, json={"anchor": {**first, "atom": 2}})
+    assert ahead.status_code == 409
+
+
+@pytest.mark.parametrize("tenant_app", ["native"], indirect=True)
+def test_marks_on_an_open_chapter_follow_the_pass_without_advancing_reading(
+    tenant_app, corpus: dict, database: str,
+) -> None:
+    client, tokens, app = tenant_app
+    book = corpus["book_a"]
+    path = f"/api/books/{book}"
+    headers = {"Authorization": f"Bearer mth_{tokens['a'][0]}",
+               "X-Mothli-Client": "platform=ios; version=1.0.1; build=263472140; update=embedded",
+               "X-Reader-Epoch": "0"}
+    # As on the hosted read map, turning pages into chapter two did not finish chapter one.
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE reading_state SET bookmark=0 WHERE owner_id=%s", (corpus["owner_a"],))
+    first = {"cfi": "epubcfi(/6/2!/4/2,/1:0,/1:8)", "atom": 1}
+    for route, fields in (("bookmarks", {}), ("highlights", {"selected_text": "lantern"})):
+        answer = client.post(f"{path}/{route}", headers=headers, json={"anchor": first, **fields})
+        assert answer.status_code == 201, answer.text
+
+    anchor = {"cfi": "epubcfi(/6/4!/4/2,/1:0,/1:8)", "atom": 2}
+    early = client.post(f"{path}/bookmarks", headers=headers, json={"anchor": anchor})
+    assert early.status_code == 409
+    repo = app.state.tenant_repository
+    owner = OwnerId(corpus["owner_a"])
+    position = asyncio.run(repo.update_position(
+        owner, book, cfi=anchor["cfi"], offset=125, completed_chapter=1,
+        expected_epoch=0, base_version=0, client_id=uuid.uuid4(), client_sequence=1,
+        move_counter=False,
+    ))
+    assert position["bookmark"] == 0
+    made = {}
+    for route, fields in (("bookmarks", {}), ("highlights", {"selected_text": "comet"}),
+                          ("annotations", {"body": "my note"})):
+        answer = client.post(f"{path}/{route}", headers=headers, json={"anchor": anchor, **fields})
+        assert answer.status_code == 201, answer.text
+        made[route] = answer.json()["id"]
+    unseen = client.post(f"{path}/bookmarks", headers=headers, json={"anchor": {**anchor, "atom": 3}})
+    assert unseen.status_code == 409
+    assert client.get(f"{path}/position", headers=headers).json()["bookmark"] == 0
+    for route in ("marks", "marks/export"):
+        visible = client.get(f"{path}/{route}", headers=headers).json()
+        assert visible["as_of_chapter"] == 0
+        assert {m["id"] for m in visible["marks"] if m["anchor"]["atom"] == 2} == set(made.values())
+
+    reset = client.post(f"{path}/position/reset", headers=headers, json={"position_epoch": 0})
+    assert reset.status_code == 200
+    # Returning to exactly the same place must not uncover any mark from the earlier pass.
+    asyncio.run(repo.update_position(
+        owner, book, cfi=anchor["cfi"], offset=125, completed_chapter=1,
+        expected_epoch=1, base_version=reset.json()["position_version"],
+        client_id=uuid.uuid4(), client_sequence=2, move_counter=False,
+    ))
+    stale = client.post(f"{path}/bookmarks", headers=headers, json={"anchor": anchor})
+    assert stale.status_code == 409
+    new = client.post(f"{path}/bookmarks", headers={**headers, "X-Reader-Epoch": "1"},
+                      json={"anchor": anchor})
+    assert new.status_code == 201
+    for route in ("marks", "marks/export"):
+        visible = client.get(f"{path}/{route}", headers=headers).json()
+        assert {m["id"] for m in visible["marks"] if m["anchor"]["atom"] == 2} == {new.json()["id"]}
+    assert client.patch(f"{path}/annotations/{made['annotations']}", headers=headers,
+                        json={"body": "changed"}).status_code == 404
+    link = client.post(f"{path}/annotations", headers={**headers, "X-Reader-Epoch": "1"},
+                       json={"anchor": anchor, "highlight_id": made["highlights"], "body": "x"})
+    assert link.status_code == 404
 
 
 def test_list_and_cost_surfaces_never_include_another_owner(tenant_app, corpus: dict) -> None:

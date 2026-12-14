@@ -8,6 +8,7 @@
 
 .moth .moth-wing {
   transform-box: view-box;
+  /* The wings meet at x=38 in the drawing, regardless of the rendered size. */
   transform-origin: 38px 30px;
 }
 

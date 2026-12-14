@@ -1,1 +1,20 @@
 .mothli-mark { display:inline-block; flex:0 0 auto; vertical-align:middle; }
+
+.mothli-mark.ml-brand-mark {
+  height: auto;
+  color: var(--m-mothli-ink);
+}
+
+/* The name and moth share one hover target. Pause between bursts and keep
+   the name still so the link never moves away from the pointer. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.ml-brand, .st-brand):is(:hover, :focus-visible) .ml-brand-mark .moth-wing {
+    animation: brand-flutter 1.5s ease-in-out infinite;
+  }
+}
+
+@keyframes brand-flutter {
+  0%, 20%, 40%, 60%, 100% { transform: scaleX(1); }
+  10%, 30% { transform: scaleX(0.42); }
+  50% { transform: scaleX(0.68); }
+}

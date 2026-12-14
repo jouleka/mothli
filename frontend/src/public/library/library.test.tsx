@@ -134,7 +134,7 @@ describe("the book pages written out", () => {
       expect(data.isAccessibleForFree).toBe(true);
       expect(data.sameAs).toBe(`https://www.gutenberg.org/ebooks/${book.pg}`);
       expect(data.potentialAction.target).toBe(`https://mothli.com${readHref(book)}`);
-      expect(data.image).toBe(book.cover ? `https://mothli.com/book-covers/${book.pg}.webp` : "https://mothli.com/mothli-card.png");
+      expect(data.image).toBe(book.cover ? `https://mothli.com/book-covers/${book.pg}.webp` : "https://mothli.com/mothli-card.png?v=2");
       expect(crumbs["@type"]).toBe("BreadcrumbList");
       expect(crumbs.itemListElement.map((item: { item: string }) => item.item)).toEqual(
         ["https://mothli.com/", "https://mothli.com/library", `https://mothli.com${bookPath(book)}`]);

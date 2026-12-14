@@ -17,7 +17,7 @@ export const SITE_ORIGIN = (ENVIRONMENT?.MOTHLI_SITE_ORIGIN ?? "https://mothli.c
 export const SITE_NAME = "Mothli";
 
 /** The picture link previews show (1200 × 630), kept in public/. */
-export const CARD_IMAGE = { path: "/mothli-card.png", width: 1200, height: 630, alt: "Mothli: read with a friend in the margin. A spoiler-free AI reading companion that only knows your book as far as you’ve read." };
+export const CARD_IMAGE = { path: "/mothli-card.png?v=2", width: 1200, height: 630, alt: "Mothli: read with a friend in the margin. A spoiler-free AI reading companion that only knows your book as far as you’ve read." };
 
 /** The front page's description, as index.html has it, for the structured data and llms.txt. */
 export const FRONT_DESCRIPTION =
@@ -86,7 +86,7 @@ export function frontStructuredData(): unknown[] {
       "@id": ORGANIZATION_ID,
       name: SITE_NAME,
       url: absolute("/"),
-      logo: { "@type": "ImageObject", url: absolute("/mothli-icon-512.png"), width: 512, height: 512 },
+      logo: { "@type": "ImageObject", url: absolute("/mothli-icon-512.png?v=2"), width: 512, height: 512 },
     },
     {
       "@context": "https://schema.org",

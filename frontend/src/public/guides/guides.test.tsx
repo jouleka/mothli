@@ -115,7 +115,7 @@ describe("the guides written out", () => {
     const html = files["guides/reading-plan-calculator.html"];
     expect(html).toContain('<script src="/site-plan.js" defer></script>');
     expect(html).toContain("12 pages each evening");
-    const card = "https://mothli.com/reading-plan-card.png";
+    const card = "https://mothli.com/reading-plan-card.png?v=2";
     expect(html).toContain(`<meta property="og:image" content="${card}"`);
     expect(html).toContain(`<meta name="twitter:image" content="${card}"`);
     expect(html).toContain(`"image":"${card}"`);

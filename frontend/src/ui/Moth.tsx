@@ -14,6 +14,7 @@ export function Moth({
   label,
   className = "",
   still = false,
+  strokeWidth = 2,
 }: {
   mood?: MothMood;
   size?: number;
@@ -21,6 +22,7 @@ export function Moth({
   label?: string;
   className?: string;
   still?: boolean;
+  strokeWidth?: number;
 }) {
   const a11y = label
     ? { role: "img" as const, "aria-label": label }
@@ -33,7 +35,7 @@ export function Moth({
       height={Math.round((size * 60) / 76)}
       fill="none"
       stroke="currentColor"
-      strokeWidth="2"
+      strokeWidth={strokeWidth}
       strokeLinecap="round"
       strokeLinejoin="round"
       focusable="false"

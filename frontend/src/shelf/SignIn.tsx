@@ -11,7 +11,7 @@ import { api, ApiError, type PlanEnding } from "../api";
 import { PENDING_DELETION_EVENT, SIGNED_OUT_EVENT, type OfflineSession } from "../pwa/offline";
 import { Button } from "../ui/Button";
 import { Moth } from "../ui/Moth";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon } from "../ui/MothliMark";
 import { readerDay } from "../ui/readerDay";
 import { AboutMothli, SiteFooter, useSite } from "../public/PublicPage";
 import type { Site, SignInMethod } from "../public/site";
@@ -416,7 +416,7 @@ export function SignIn({ ended = false, again = false, refused = null, pending =
     <div className="mothli-library ml-welcome">
       <header className="ml-top">
         <span className="ml-brand">
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </span>
       </header>
@@ -557,7 +557,7 @@ export function PendingDeletion({ eraseAfter }: { eraseAfter: string }) {
     <div className="mothli-library ml-welcome">
       <header className="ml-top">
         <span className="ml-brand">
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </span>
       </header>

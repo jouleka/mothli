@@ -1,16 +1,9 @@
-/** What a touch does to foliate's paginated page, beside foliate's own touch handlers
- * (`vendor/foliate-js/paginator.js:846-887`). The vendored paginator is not changed: everything here
- * goes through its public `snap`, `next` and `prev`.
- *
- * - A swipe the system takes over snaps back to the page it started on. foliate follows a finger
- *   with `touchmove` and snaps to a page on `touchend`, but has no `touchcancel` handler: when the
- *   system takes a touch over (Android's back gesture, iOS's edge swipe, an incoming call), the page
- *   stayed where the finger left it, part of one page and part of the next.
- * - A touch that did not move the page does not snap, and one that moved it less than a tap's slop
- *   settles where it is, never a page on. foliate snaps at the end of every touch, a tap included,
- *   with the touch's velocity. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
- *   position is not, so the snap animates for 300 ms back onto the page it is on and then announces
- *   that page again: every tap re-sent the place, the read frontier and the page as read.
+/** The engine guards foliate's public snap, next and prev. The paginator coalesces
+ * moves and cancels pending frames. Here, capture the original page before the
+ * first move and return to it if the system takes over a gesture.
+ * Tiny drags can have high velocity. Ignore that velocity within tap slop so
+ * a tap and the end of its drag cannot both advance the book. Do not send
+ * a redundant relocation or count the page as read if it never moved.
  * - No snap while a turn is under way (at most `TURN_HOLD_MAX_MS`), and never on the blank page of a
  *   crossing still under way however long it takes; a page the finger moved meanwhile is put on a
  *   whole page once the turn has settled. A tap the app turns the page for ends in a snap of the page
@@ -34,7 +27,7 @@ export type SnapRenderer = {
 
 /** How far a finger may move the page and still be a tap (CSS px; Android's touch slop is 8 dp). */
 export const TAP_SLOP_PX = 12;
-/** The longest a turn holds snaps back: a turn is a 300 ms animation and, at a section's end, the
+/** The longest a turn holds snaps back: a turn includes an animation and, at a section's end, the
  * next section's load; foliate's own lock is released however the turn ends. */
 export const TURN_HOLD_MAX_MS = 4000;
 

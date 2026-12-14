@@ -911,3 +911,23 @@ describe("a reset the server refuses", () => {
     expect(log).toContain("hook.started");
   });
 });
+
+test("a bookmark on a skipped-ahead page waits for its position, never counting a page read", async () => {
+  const api = fakeApi();
+  api.createBookmark = async (_id, { anchor }, epoch) => {
+    log.push(`POST bookmark ${epoch}`);
+    return { id: "one", kind: "bookmark", anchor } as never;
+  };
+  await openSession({ api });
+  const hold = deferred<void>();
+  holds.set("PUT position", hold);
+  relocate(2, { anchors: false });
+  const save = session.saveBookmark({ atom: 3, cfi: "epubcfi(/6/8)" }, "");
+  await vi.advanceTimersByTimeAsync(0);
+  expect(log.some((item) => item.startsWith("PUT position"))).toBe(true);
+  expect(log).not.toContain("POST bookmark 0");
+  hold.resolve();
+  await save;
+  expect(log).toContain("POST bookmark 0");
+  expect(log.some((item) => item.startsWith("PUT read-page"))).toBe(false);
+});
