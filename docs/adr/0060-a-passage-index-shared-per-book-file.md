@@ -710,7 +710,10 @@ their other jobs. **When nobody holds a file**, the daily purge deletes its sets
 file brought back costs only CPU to rebuild. Deleted rows remain in the nightly backups for up to 14
 nights, as everything else does (`backups.py:39`).
 
-**Rollback.** Turn the switches off: every reply is today's again, with no migration needed. The
+**Rollback.** Turn the switches off: every reply is today's again, with no migration needed.
+The web and the worker both restart with the new settings (the web asks for index runs, the
+worker runs them). A worker with `HOSTED_PASSAGE_INDEX` off never claims a `passage_index` job,
+so the daily purge, while the switch is off in its settings, deletes the ones left waiting. The
 migration has a rollback script (`backend/scripts/rollback_0059_passage_index.sql`), as every
 migration since 0045 has. An image without the model works with the switches off. Merging deploys
 nothing; each deploy is the owner's to approve.

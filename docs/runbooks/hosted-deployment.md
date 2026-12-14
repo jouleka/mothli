@@ -327,11 +327,11 @@ who brings the file back within the 30 days keeps the notes; one who brings it b
 them built again, paid again.
 
 **Checking it ran.** Each run prints one line, for example
-`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0`:
+`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0, waiting runs dropped 0`:
 accounts erased in this run, accounts it could not finish (it ends with an error then), accounts
 held back because their Polar plan still renews (next part; it ends with an error then too), and
 accounts still inside their 30 days; then the same for book files' notes; then the passage
-indexes erased (section 4o). `tail deploy/backups/purge.log` shows the last runs
+indexes erased, and the index's waiting runs dropped while it is off (section 4o). `tail deploy/backups/purge.log` shows the last runs
 (a line `report.sh: could not tell the watcher ...` is about the alerts only, step 6a). An
 account it could not finish (book storage unreachable, the database restarted) is finished by the
 next run; nothing of it is shown to anyone meanwhile. The audit log of an erased account ends with
@@ -1312,8 +1312,10 @@ reader in a day; the rest wait for the next day.
 **Turning it on, in this order.** Each step waits for the one before.
 
 1. **The index.** Set `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` (leave
-   `HOSTED_PASSAGE_SEARCH=false`) and run `docker compose -f deploy/compose.yaml up -d worker`.
-   New reading asks for the index from then on.
+   `HOSTED_PASSAGE_SEARCH=false`) and run
+   `docker compose -f deploy/compose.yaml up -d worker web`. Both must restart: the worker then
+   runs index jobs, and the web asks for them (a page read, a finished chapter, a question).
+   New reading asks for the index from then on; replies do not change yet.
 2. **The backfill**, once, for the books readers have already read:
 
    ```
@@ -1327,7 +1329,7 @@ reader in a day; the rest wait for the next day.
 
    ```
    docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
-     "SELECT s.model, count(DISTINCT s.id) AS sets, count(c.atom) AS chapters, count(*) FILTER (WHERE s.failed_at IS NOT NULL) AS failed FROM passage_sets s LEFT JOIN passage_chapters c ON c.owner_id = s.owner_id AND c.set_id = s.id GROUP BY s.model"
+     "SELECT s.model, count(DISTINCT s.id) AS sets, count(c.atom) AS chapters, count(DISTINCT s.id) FILTER (WHERE s.failed_at IS NOT NULL) AS failed FROM passage_sets s LEFT JOIN passage_chapters c ON c.owner_id = s.owner_id AND c.set_id = s.id GROUP BY s.model"
    ```
 
    You want one line, the model `arctic-m2:...`, with `sets` and `chapters` above 0 and
@@ -1366,9 +1368,12 @@ about 250 MB, about 370 MB at its busiest). A run that cannot load or run the mo
    `docker compose -f deploy/compose.yaml up -d web`. Replies are exactly today's from then on and
    the web no longer loads the model. This alone is the quick way back if replies look wrong.
 2. **Then the index**, only if you want building to stop too: set `HOSTED_PASSAGE_INDEX=false`
-   and run `docker compose -f deploy/compose.yaml up -d worker`. Waiting runs are cancelled when
-   claimed and nothing more is built. (The web refuses to start with the search on and the index
-   off, so step 1 comes first.)
+   and run `docker compose -f deploy/compose.yaml up -d worker web`. Both must restart: the
+   worker stops claiming index runs, and the web stops asking for them. (The web refuses to
+   start with the search on and the index off, so step 1 comes first.) Runs already waiting are
+   never claimed with the switch off; the next daily erase (section 4a), which reads the same
+   `deploy/app.env`, deletes them and prints how many (`waiting runs dropped N`). A run under way
+   at the restart is put back to wait and goes the same way. Nothing more is built.
 
 What was built stays until the daily erase (section 4a), which removes the index of every book
 file nobody holds any more; while `HOSTED_PASSAGE_INDEX` is on in its settings it also removes

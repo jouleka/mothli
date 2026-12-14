@@ -404,6 +404,54 @@ def test_the_purge_erases_other_models_sets_only_with_the_index_on_in_its_own_se
     assert sets(database) == [] and index_rows(database) == {}
 
 
+def test_with_the_index_off_the_purge_drops_its_waiting_runs(
+        database, tenant_dsn, worker_dsn, readers, index_app, purge_dsn, tmp_path, monkeypatch,
+        capsys) -> None:
+    """Turning the index off (the runbook, section 4o): no worker claims a ``passage_index``
+    job then, and a web not yet restarted still adds them. The break it catches: such jobs left
+    waiting for ever, the purge dropping them while the index is on (a pending run would be
+    lost), dropping a run under way or one of another kind, or leaving an earlier attempt of a
+    dropped run behind."""
+    a, book_a = reader(index_app, readers, "a")
+    b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1])
+    b.mark(book_b, [1])
+    with psycopg.connect(database) as conn:           # B's run was tried once and waits again
+        [job_b] = conn.execute("UPDATE jobs SET attempt_count=1 WHERE owner_id=%s"
+                               " AND kind='passage_index' RETURNING id",
+                               (readers["b"],)).fetchone()
+        conn.execute("INSERT INTO job_attempts (owner_id, job_id, attempt_no, worker_id,"
+                     " lease_token_digest, leased_at, lease_expires_at, heartbeat_at,"
+                     " finished_at, outcome) VALUES (%s, %s, 1, 'w', %s, now(),"
+                     " now() + interval '1 minute', now(), now(), 'failed')",
+                     (readers["b"], job_b, b"\0" * 32))
+        notes = conn.execute("SELECT count(*) FROM jobs WHERE kind<>'passage_index'"
+                             ).fetchone()[0]
+    monkeypatch.setenv("HOSTED_PURGE_DSN", purge_dsn)
+
+    def run(**settings) -> str:
+        made = read_map_gate.hosted_settings("postgresql://unused.invalid/x",
+                                             tmp_path / "objects",
+                                             **{**CHAT, "passage_model_dir": "/unused/models",
+                                                **settings})
+        monkeypatch.setattr("app.config.Settings", lambda *args, **kwargs: made)
+        assert purge_module.main([]) == 0
+        return capsys.readouterr().out
+
+    assert "passage sets erased 0, waiting runs dropped 0" in run(hosted_passage_index=True)
+    assert len(waiting(database, readers["a"]) + waiting(database, readers["b"])) == 2
+    with psycopg.connect(database) as conn:           # A's is under way: it is not touched
+        conn.execute("UPDATE jobs SET state='running' WHERE owner_id=%s"
+                     " AND kind='passage_index'", (readers["a"],))
+    assert "waiting runs dropped 1" in run()
+    assert jobs(database, readers["b"]) == []
+    assert rows(database, "SELECT * FROM job_attempts WHERE job_id=%s", job_b) == []
+    assert [job["state"] for job in jobs(database, readers["a"])] == ["running"]
+    assert rows(database, "SELECT count(*) AS n FROM jobs WHERE kind<>'passage_index'"
+                )[0]["n"] == notes
+    assert "waiting runs dropped 0" in run()
+
+
 def test_the_backfill_asks_once_per_read_book_of_readers_mothli_works_for(
         database, tenant_dsn, worker_dsn, readers, index_app) -> None:
     """The break it catches: books never opened indexed by the backfill, a second waiting run

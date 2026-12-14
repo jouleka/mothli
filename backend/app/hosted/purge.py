@@ -55,9 +55,11 @@ a new edition from its first chapter.
 Last, the passage index (ADR 0060 section 12): a file's set is erased, with its chapters and
 windows, at the first run that finds nobody holding the file (the same holder test), and so is
 every set of a window version or model other than this server's: that last only while the run's
-own settings have ``HOSTED_PASSAGE_INDEX`` on, so the model it compares with is the worker's. Rebuilding one costs only
-processor time, so no 30 days are kept (the owner's question 2, assumed). A run building a set
-erased under it loses its hold and stops; the next run starts the set again.
+own settings have ``HOSTED_PASSAGE_INDEX`` on, so the model it compares with is the worker's.
+Rebuilding one costs only processor time, so no 30 days are kept (the owner's question 2,
+assumed). A run building a set erased under it loses its hold and stops; the next run starts the
+set again. While ``HOSTED_PASSAGE_INDEX`` is off in its settings, every waiting ``passage_index``
+job is deleted too: no worker with the switch off claims one, so it would wait for ever.
 """
 
 from __future__ import annotations
@@ -383,6 +385,22 @@ class PostgresAccountPurge:
                     WHERE {others}NOT {_SET_HELD}
                     RETURNING 1""", () if model is None else (windows, model)).fetchall())
 
+    def drop_waiting_passage_jobs(self) -> int:
+        """Delete every waiting ``passage_index`` job, with any earlier attempts of it (the
+        cascade), in one transaction: for a run whose settings have the index off, where no
+        worker claims that kind. A job that ran is claimed again only while the switch is on, so
+        none of these has begun any work; one that a cost row names (none ever should: the index
+        spends nothing) is left. How many went."""
+        with self._connect() as conn:
+            return len(conn.execute(
+                """DELETE FROM public.jobs AS job
+                   WHERE job.kind='passage_index' AND job.state='pending'
+                     AND NOT EXISTS (SELECT 1 FROM public.cost_ledger AS cost
+                                     WHERE (cost.owner_id,cost.job_id)=(job.owner_id,job.id))
+                     AND NOT EXISTS (SELECT 1 FROM public.cost_reservations AS cost
+                                     WHERE (cost.owner_id,cost.job_id)=(job.owner_id,job.id))
+                   RETURNING 1""").fetchall())
+
 
 @dataclass(frozen=True, slots=True)
 class PurgeResult:
@@ -482,16 +500,18 @@ def main(argv: list[str] | None = None) -> int:
     # Sets of another model or window version are erased only while this run's own settings
     # say the index is on, so its PASSAGE_MODEL is the worker's (the runbook, section 4o): a
     # purge run without the index's settings must not erase the worker's sets as "another
-    # model's". Sets nobody holds go either way.
+    # model's". Sets nobody holds go either way. With the index off, its waiting runs go too.
     if settings.hosted_passage_index:
         passage_sets = repository.erase_passage_sets(
             windows=PASSAGE_INDEX_VERSION, model=passage_model(settings.passage_model).identity)
+        passage_runs = 0
     else:
         passage_sets = repository.erase_passage_sets(windows=None, model=None)
+        passage_runs = repository.drop_waiting_passage_jobs()
     print(f"erased {result.erased}, unfinished {result.unfinished}, held {result.held}, "
           f"waiting {waiting}; editions erased {editions.erased}, "
           f"unfinished {editions.unfinished}, waiting {editions.waiting}; "
-          f"passage sets erased {passage_sets}")
+          f"passage sets erased {passage_sets}, waiting runs dropped {passage_runs}")
     return 1 if result.unfinished or result.held or editions.unfinished else 0
 
 

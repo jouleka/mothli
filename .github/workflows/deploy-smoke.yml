@@ -169,7 +169,7 @@ jobs:
         run: |
           docker compose run --rm --no-deps -T tools
           deploy/report.sh purge -- docker compose run --rm --no-deps -T purge | tee purge.txt
-          grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0; passage sets erased 0$' purge.txt
+          grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0; passage sets erased 0, waiting runs dropped 0$' purge.txt
           # The crontab's hourly line, before Polar is set up: it stops at once and says why.
           set +e
           deploy/report.sh polar-check -- docker compose exec -T web python -m app.hosted.polar_check > polar.txt 2>&1
@@ -225,7 +225,7 @@ jobs:
           docker compose run --rm --no-deps -T tools
           # The crontab's three lines, through deploy/report.sh as the crontab runs them.
           deploy/report.sh purge -- docker compose run --rm --no-deps -T purge | tee purge.txt
-          grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0; passage sets erased 0$' purge.txt
+          grep -q '^erased 0, unfinished 0, held 0, waiting 0; editions erased 0, unfinished 0, waiting 0; passage sets erased 0, waiting runs dropped 0$' purge.txt
           # No plan is stored, so it asks Polar nothing: past its settings, it checks none.
           deploy/report.sh polar-check -- docker compose exec -T web python -m app.hosted.polar_check | tee polar.txt
           grep -q '^checked 0, changed 0, failed 0$' polar.txt
