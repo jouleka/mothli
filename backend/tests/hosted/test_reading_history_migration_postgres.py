@@ -167,7 +167,7 @@ def test_0056_refreshes_the_marks_numbers_too_and_its_rollback_restores_0055s_re
     _apply_before(database, MARKS_STATISTICS, monkeypatch)
     with psycopg.connect(database) as conn:
         source_0055 = _refresh_source(conn)
-    apply_migrations(database)
+    _apply_before(database, MARKS_STATISTICS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         assert _refresh_source(conn) != source_0055
         assert conn.execute(
@@ -193,7 +193,7 @@ def test_0056_refreshes_the_marks_numbers_too_and_its_rollback_restores_0055s_re
         assert _refresh_source(conn) == source_0055
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
             READING_HISTORY
-    apply_migrations(database)
+    _apply_before(database, MARKS_STATISTICS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
             MARKS_STATISTICS
