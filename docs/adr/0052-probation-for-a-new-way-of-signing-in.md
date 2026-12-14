@@ -100,7 +100,7 @@ open.
 | `POST /api/auth/identities/{id}/not-mine` (its own way only) |
 
 Everything else is refused: every `DELETE` and `PATCH`, position reset, keeping a deleted
-account, deleting the account, Paddle's writes, every Ways-to-sign-in write (adding a way, on the
+account, deleting the account, web billing writes, every Ways-to-sign-in write (adding a way, on the
 web and in the apps, included), the setting, signing out everywhere or another session, and
 acknowledging notices.
 

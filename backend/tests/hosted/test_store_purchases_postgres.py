@@ -86,7 +86,7 @@ from tests.hosted.test_credential_policy import NATIVE, STORES
 from tests.hosted.test_deploy import load_roles
 from tests.hosted.test_mothli_gate_postgres import gate_of
 from tests.hosted.test_polar_messages_postgres import POLAR
-from tests.hosted.test_polar_subscribe_postgres import CHECKOUT_URL, KEY
+from tests.hosted.test_polar_subscribe_postgres import CHECKOUT_URL, KEY, StandInPolar
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
 
 pytestmark = pytest.mark.postgres
@@ -1183,16 +1183,56 @@ def test_the_browser_can_never_record_a_purchase(shop) -> None:
     assert shop.apple.calls == [] and held(shop.database) == []
 
 
-def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -> None:
+@pytest.mark.parametrize("interval", ["monthly", "yearly"])
+@pytest.mark.parametrize("first_phone", ["ios", "android"])
+def test_web_purchase_unlocks_both_apps_even_before_the_first_webhook(
+        open_shop, interval, first_phone) -> None:
+    shop = open_shop(**POLAR, **OPERATOR, polar_api_key=KEY, polar_checkout_url=CHECKOUT_URL,
+                     polar_checkout_enabled=True)
+    api = StandInPolar()
+    shop.app.state.polar_api = PolarApi(KEY, "sandbox", transport=httpx.MockTransport(api))
+    a, b = shop.a, shop.b
+    a.says_yes_to_ai()
+    checkout = a.web("POST", "/api/billing/checkout", {"plan": interval})
+    order = api.transactions[checkout.json()["url"]]
+    assert a.plan(first_phone)["state"] == "new"
+    sub = messages.sub_id("a")
+    order.update(status="succeeded", subscription_id=sub)
+    api.subscriptions[sub] = dict(api.entity(
+        sub, messages.polar_id("customer", "a"), price=order["product_id"],
+        custom=order["metadata"]), checkout_id=order["id"])
+    with psycopg.connect(shop.database) as conn:
+        conn.execute("UPDATE polar_checkouts SET created_at = now() - interval '1 minute'")
+    assert b.plan(first_phone)["state"] == "new"
+    assert a.plan(first_phone)["paid_by"] == "polar"
+    for platform in ("ios", "android", "web"):
+        seen = a.plan(platform)
+        assert (seen["state"], seen["plan"], seen["paid_by"]) == ("paying", interval, "polar")
+        assert seen["checkout"] is None and seen["manage"] == (platform == "web")
+        assert seen["sources"][0]["manage_at"] == "web"
+        if platform != "web":
+            assert seen["store"]["can_buy"] is False and seen["store"]["why_not"] == "paying"
+            assert a.app("GET", "/api/reader/conversation", on=platform).status_code == 200
+        assert b.plan(platform)["state"] == "new"
+    revoked = messages.message(sub, "canceled", event_type="subscription.revoked",
+                               at=api.clock + timedelta(minutes=1), prices=(order["product_id"],),
+                               customer=api.subscriptions[sub]["customer_id"])
+    assert messages.post(a.browser, revoked, seed=False).status_code == 200
+    for platform in ("ios", "android", "web"):
+        assert a.plan(platform)["state"] == "ended"
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop, store) -> None:
     shop = open_shop(**POLAR, **OPERATOR, polar_api_key=KEY, polar_checkout_url=CHECKOUT_URL,
                      polar_checkout_enabled=True)
     a, b = shop.a, shop.b
     before = a.plan("web")
     assert before["manage"] is True and before["checkout"] == {"provider": "polar"}
-    buy(shop, a)
+    purchase = buy(shop, a, store)
     seen = a.plan("web")
     assert (seen["state"], seen["paid_by"], seen["checkout"], seen["store"]) == (
-        "paying", "apple", None, None)
+        "paying", store, None, None)
     assert seen["manage"] is True and seen["subscribed"] is False       # nothing of Polar's
     refused = a.web("POST", "/api/billing/checkout", {"plan": "yearly"})
     assert refused.status_code == 409
@@ -1202,7 +1242,8 @@ def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -
     # Another reader's sheet still opens a checkout; and once the store plan has ended, so
     # does this reader's.
     assert b.plan("web")["checkout"] is not None
-    shop.apple.change(TXN, status="ended", period_ends_at=soon(days=-1), auto_renews=False)
+    shop.stores[store].change(purchase.reference, status="ended", period_ends_at=soon(days=-1),
+                              auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
     assert a.plan("web")["checkout"] is not None
 
@@ -1344,10 +1385,10 @@ def test_the_plan_as_each_kind_of_reader_sees_it_on_each_client(shop) -> None:
     pay(shop.database, b.owner, "polar")
     polar = b.plan()
     assert (polar["state"], polar["paid_by"], polar["subscribed"], polar["manage"],
-            polar["checkout"]) == ("paying", "paddle", True, False, None)
+            polar["checkout"]) == ("paying", "polar", True, False, None)
     (source,) = polar["sources"]
     assert (source["provider"], source["manage_at"], source["renews"], source["retrying"]) == (
-        "paddle", "web", True, False)
+        "polar", "web", True, False)
     assert polar["store"]["why_not"] == "paying"
     # An Apple payer on a phone, and the same reader on the web.
     purchase = buy(shop, a, product="yearly")
@@ -1372,8 +1413,8 @@ def test_the_plan_as_each_kind_of_reader_sees_it_on_each_client(shop) -> None:
     assert a.plan()["paid_by"] == "apple"
     buy(shop, b, "google")
     both = b.plan()
-    assert both["paid_by"] == "paddle"
-    assert [item["provider"] for item in both["sources"]] == ["paddle", "google"]
+    assert both["paid_by"] == "polar"
+    assert [item["provider"] for item in both["sources"]] == ["polar", "google"]
     assert standing(shop.database, b.owner) == ("paying", None, "polar")
 
 

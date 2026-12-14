@@ -257,14 +257,13 @@ def test_cron_show_prints_the_six_lines_with_this_checkouts_path(checkout: Path)
     # holds the stores' key files.
     assert lines[5].startswith("45 * * * * cd '") and \
         "exec -T web python -m app.hosted.store_check" in lines[5]
-    for line, job in zip(lines, ("backup", "purge", "paddle-check", "sweep-pending",
+    for line, job in zip(lines, ("backup", "purge", "polar-check", "sweep-pending",
                                  "notice-mail", "store-check"), strict=True):
         assert line.endswith(f"# mothli-setup:{job}")
         assert "~/mothli" not in line and checkout.name in line
         # Each job runs through report.sh, and its output still goes to its own log.
         assert f"&& deploy/report.sh {job} -- " in line
-        log = "polar-check" if job == "paddle-check" else job
-        assert f">> deploy/backups/{log}.log 2>&1 #" in line
+        assert f">> deploy/backups/{job}.log 2>&1 #" in line
 
 
 @pytest.mark.skipif(sys.platform == "win32", reason="the stand-in crontab is a shell script")

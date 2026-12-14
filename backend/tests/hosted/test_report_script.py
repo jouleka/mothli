@@ -74,14 +74,14 @@ def run(script: Path, job: str, command: str) -> subprocess.CompletedProcess:
 
 def test_ok_passes_output_and_status_through_and_reports_ok(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
-    done = run(script, "paddle-check",
+    done = run(script, "polar-check",
                "echo 'checked 2, changed 0, failed 0'; echo note >&2; env")
     assert done.returncode == 0
     assert done.stdout.startswith("checked 2, changed 0, failed 0\n")
     assert done.stderr == "note\n"
     assert "kept-out" not in done.stdout  # deploy/.env is not loaded into the job
     assert watcher.reports == [
-        {"path": "/report/paddle-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
+        {"path": "/report/polar-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
 
 
 def test_a_failed_backup_reports_its_own_words(tmp_path, watcher):

@@ -553,7 +553,7 @@ a reader at the free ceiling a line of its own. Neither holds now: a reader `rea
 answers `ended` (two weeks passed, the free ceiling reached, or a paid plan that stopped) is
 refused every Mothli route with `402 mothli_plan` before anything is opened, and the reply's first
 call with the same answer (`PlanNeeded`) if they end between the route and the reply, whatever
-their own `owner_limits` caps. Checks 1 and 2 now hold only paying readers (a gift or a Paddle
+their own `owner_limits` caps. Checks 1 and 2 now hold only paying readers (a gift or a web
 plan, with the first paid month of ADR 0045 section 4), readers in their free weeks whose own caps
 are set, and readers who have not started (whose questions start the free weeks first).
 

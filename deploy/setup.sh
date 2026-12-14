@@ -831,7 +831,7 @@ cron_lines() {
   local compose="docker compose -f deploy/compose.yaml"
   say "0 3 * * * cd '$ROOT' && deploy/report.sh backup -- deploy/backup.sh >> deploy/backups/backup.log 2>&1 ${MARK}backup"
   say "0 4 * * * cd '$ROOT' && deploy/report.sh purge -- $compose run --rm purge >> deploy/backups/purge.log 2>&1 ${MARK}purge"
-  say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.polar_check >> deploy/backups/polar-check.log 2>&1 ${MARK}paddle-check"
+  say "30 * * * * cd '$ROOT' && deploy/report.sh polar-check -- $compose exec -T web python -m app.hosted.polar_check >> deploy/backups/polar-check.log 2>&1 ${MARK}polar-check"
   say "15 * * * * cd '$ROOT' && deploy/report.sh sweep-pending -- $compose run --rm identity-ops python -m app.hosted.identities sweep-pending >> deploy/backups/sweep-pending.log 2>&1 ${MARK}sweep-pending"
   say "*/10 * * * * cd '$ROOT' && deploy/report.sh notice-mail -- $compose exec -T web python -m app.hosted.notice_mail >> deploy/backups/notice-mail.log 2>&1 ${MARK}notice-mail"
   # ADR 0058: the hourly check of plans bought in the apps against the App Store and Google Play.
