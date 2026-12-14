@@ -318,3 +318,20 @@ def test_the_runtime_is_loaded_with_its_telemetry_off(tmp_path) -> None:
     dockerfile = (Path(__file__).resolve().parents[2] / "deploy" / "Dockerfile").read_text()
     backend = dockerfile.split(" AS backend\n", 1)[1]
     assert re.search(r"^\s+ORT_DISABLE_TELEMETRY=1$", backend, re.M)
+
+
+def test_nothing_imports_the_runtime_but_the_one_place_that_turns_its_telemetry_off() -> None:
+    """The break it catches: a bare ``import onnxruntime`` anywhere in the app or its scripts,
+    which would load the library without the setting above when the image's own is absent (a
+    local run, CI)."""
+    backend = Path(__file__).resolve().parents[1]
+    found = sorted(
+        (path.relative_to(backend).as_posix(), line.strip())
+        for folder in ("app", "scripts") for path in (backend / folder).rglob("*.py")
+        for line in path.read_text(encoding="utf-8").splitlines()
+        if re.match(r"\s*(import onnxruntime\b|from onnxruntime\b)", line))
+    assert found == [("app/passage_embedder.py", "import onnxruntime")]
+    source = (backend / "app" / "passage_embedder.py").read_text(encoding="utf-8")
+    runtime = source.split("def _runtime():", 1)[1].split("\ndef ", 1)[0]
+    assert runtime.index('os.environ[TELEMETRY_OFF] = "1"') < runtime.index("import onnxruntime")
+    assert "onnxruntime = _runtime()" in source
