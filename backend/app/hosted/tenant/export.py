@@ -104,6 +104,13 @@ LEFT_OUT = {
     "name_words": "the words of the names Mothli learned from a book's own pages, not yours",
     "chunks": "a book's own text, cut up for search, not yours",
     "chunk_embeddings": "numbers computed from a book's own text, not yours",
+    # ADR 0060: the passage index, kept once for each book file by the notes account.
+    "passage_sets": "numbers computed from a book's own text, kept once for each book file, "
+                    "not yours",
+    "passage_chapters": "numbers computed from a book's own text, kept once for each book file, "
+                        "not yours",
+    "passages": "numbers computed from a book's own text, kept once for each book file, "
+                "not yours",
 }
 
 EVERYTHING = 10**9          # "no limit" for the functions that keep only the latest turns
