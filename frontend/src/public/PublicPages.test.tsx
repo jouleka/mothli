@@ -8,7 +8,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-li
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 import { SignIn } from "../shelf/SignIn";
-import { CHAT_NOT_OPEN, CONTENTS, DAILY_RHYTHM, POLAR_LINKS, SHARED_NOTES } from "./legal";
+import { CHAT_NOT_OPEN, CONTENTS, DAILY_RHYTHM, POLAR_LINKS, SHARED_INDEX, SHARED_NOTES } from "./legal";
 import { PAGE_PATHS, publicPageAt, routedPublicPage, type PublicPageName } from "./pages";
 import { NOT_OPEN, PublicPage, SITE_FAILED, TITLES, forgetSite } from "./PublicPage";
 import type { Site } from "./site";
@@ -180,6 +180,8 @@ describe("the pages' words", () => {
       // ADR 0046: talking with Mothli is the plan, with no free weeks.
       "Talking with Mothli is the plan: in your books and on your home page, along with who’s who and the story so far. The plan is paid every month or every year. The prices are on our front page and in the checkout.",
       SHARED_NOTES,
+      // ADR 0060: the passage index, said right after the notes it is shared like.
+      `${SHARED_NOTES} ${SHARED_INDEX}`,
       // The owner's soft brake (27 November 2026), in words, never a number.
       "Mothli keeps a gentle daily rhythm, so on a very busy day it may ask to pick up again tomorrow. The plan also has fair-use limits for each day and each month",
     ]) expect(text).toContain(said);
@@ -208,6 +210,9 @@ describe("the pages' words", () => {
       "Mothli sets only cookies needed for signing in",
       "no advertising, analytics or tracking cookies",
       SHARED_NOTES,
+      `${SHARED_NOTES} ${SHARED_INDEX}`,
+      // The text of a reader's books is kept for search, and the page says so (ADR 0060 section 4).
+      "The files you upload, stored encrypted, and their text, kept in our database so you can search your books.",
     ]) expect(text).toContain(said);
     expect(text).not.toContain("Anthropic");
     expect(text).not.toMatch(/free weeks/);

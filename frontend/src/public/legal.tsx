@@ -34,6 +34,11 @@ export const InApp = createContext(false);
 export const SHARED_NOTES =
   "Mothli’s notes on a book’s story (who’s who and what has happened, chapter by chapter) are made once for each exact book file and used for everyone who has that same file, whether they uploaded it or took it from the free library. Each reader is shown them only up to where they have read. Nothing of yours is shared: not your highlights, notes, conversations or reading position, and not your copy of the book. When nobody has the file any more, its notes are deleted 30 days later.";
 
+/** The sentence ADR 0060 wrote for these pages (the passage index), word for word; it follows
+ * SHARED_NOTES wherever that is said. */
+export const SHARED_INDEX =
+  "To find the right pages when you ask Mothli something, Mothli also works out, once for each exact book file, a summary of each passage’s meaning in numbers. It is used for everyone who has that file, and each reader is offered only passages they have read. It holds no text of the book and no list of its words, and it is deleted 30 days after nobody has the file any more.";
+
 /** The plan's daily rhythm (the owner's soft brake, 27 November 2026), in words, never numbers:
  * on the terms and wherever the plan is described. */
 export const DAILY_RHYTHM =
@@ -164,7 +169,7 @@ export function Terms({ operator }: PageProps) {
         </p>
         <p>
           Your books stay yours. Your copy of a book is kept private to your account, and we never
-          give your files to other readers. {SHARED_NOTES}
+          give your files to other readers. {SHARED_NOTES} {SHARED_INDEX}
         </p>
         <p>If someone tells us that a file breaks their rights, we may remove it.</p>
       </Section>
@@ -336,8 +341,9 @@ export function Privacy({ operator, writer = null }: PageProps) {
             history, taking a copy of your data, asking to delete it), with nothing you wrote in it.
           </li>
           <li>
-            <strong>Your books.</strong> The files you upload, stored encrypted, and the free
-            classics you add. Where you are in each book, and how much of it you have read.
+            <strong>Your books.</strong> The files you upload, stored encrypted, and their text,
+            kept in our database so you can search your books. The free classics you add. Where
+            you are in each book, and how much of it you have read.
           </li>
           <li>
             <strong>What you make while reading.</strong> Your highlights, notes and bookmarks, and
@@ -454,7 +460,7 @@ export function Privacy({ operator, writer = null }: PageProps) {
       <Section title="What other readers can see">
         <p>
           Nothing of yours. Other readers never see your books, your place, your reading history,
-          your questions or your conversations. {SHARED_NOTES}
+          your questions or your conversations. {SHARED_NOTES} {SHARED_INDEX}
         </p>
       </Section>
       <Section title="How long we keep it">
