@@ -23,7 +23,6 @@ from tests.hosted.test_polar_messages_postgres import (
     YEARLY_NEW,
 )
 
-PRICES = frozenset({MONTHLY, YEARLY, YEARLY_NEW})
 NOW = 1_800_000_000
 
 
@@ -92,9 +91,7 @@ def test_the_first_paid_month_is_the_owners_number_and_reaches_the_spend_check()
 
 # A stand-in in the shape of a sandbox API key, built in pieces: not a key.
 KEY = "_".join(("polar", "oat", "teststandin" * 4))
-LIVE_KEY = "_".join(("pdl", "live", "apikey", "teststandin" * 4))
-LIVE = {"polar_environment": "production"}
-# Mothli's own page for Polar's payment links, on the test app's host.
+# Mothli's checkout return page, on the test app's host.
 CHECKOUT_URL = "https://reader.example/"
 # Who runs this stand-in Mothli (ADR 0045 step 8): required with the API key.
 OPERATOR = {"operator_legal_name": "Example Reading Ltd", "operator_country": "Ireland",

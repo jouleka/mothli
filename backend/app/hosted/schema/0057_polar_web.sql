@@ -26,7 +26,7 @@ ALTER TABLE reader_plans RENAME CONSTRAINT reader_plans_paddle_status_check TO r
 ALTER TABLE paddle_events RENAME TO polar_events;
 ALTER TABLE paddle_checkouts RENAME TO polar_checkouts;
 -- Keep the session UUID to resume an unfinished checkout, never the URL or client secret.
-ALTER TABLE polar_checkouts ADD COLUMN checkout_id UUID;
+ALTER TABLE polar_checkouts ADD COLUMN checkout_id UUID, ADD COLUMN checked_at TIMESTAMPTZ;
 ALTER TABLE polar_events RENAME CONSTRAINT paddle_events_pkey TO polar_events_pkey;
 ALTER TABLE polar_checkouts RENAME CONSTRAINT paddle_checkouts_pkey TO polar_checkouts_pkey;
 ALTER POLICY paddle_events_owner_isolation ON polar_events RENAME TO polar_events_owner_isolation;

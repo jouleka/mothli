@@ -26,10 +26,10 @@ from app.hosted.store_purchases import (
     account_token,
     products,
     refresh_stale,
-    store_clients,
-    store_guard,
     source_holds,
     source_pays,
+    store_clients,
+    store_guard,
     store_holds,
     store_plans,
     store_sources,
@@ -289,8 +289,11 @@ async def plan_response(request: Request, owner: OwnerId,
         await run_in_threadpool(refresh_stale, settings.hosted_billing_dsn.get_secret_value(),
                                 store_clients(request.app.state), owner.value,
                                 guard=store_guard(request.app.state))
-    payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
+    if refresh and settings.polar_api_key and not bearer:
+        await run_in_threadpool(_recover_purchase, _billing_dsn(request), polar_api(request),
+                                owner.value, settings.polar_prices())
+    payload = await run_in_threadpool(read_plan, settings, owner.value)
     store_held = any(source_holds(item) for item in payload["sources"])
     store = None
     if session is not None:
@@ -328,6 +331,34 @@ class CheckoutIn(BaseModel):
 async def retired_link() -> JSONResponse:
     """Retired public URL retained for the unversioned API contract."""
     return _refused(410, "link_retired", "Open your plan in Mothli to start checkout.")
+
+
+def _recover_purchase(dsn: str, api: PolarApi, owner: uuid.UUID, products: frozenset[str]) -> None:
+    """Recover a missing first webhook. Throttle polling across tabs and processes.
+    Only a matching subscription read directly from Polar can activate the plan.
+    """
+    with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
+        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
+        pending = conn.execute(
+            """UPDATE public.polar_checkouts SET checked_at = now()
+               WHERE owner_id=%s AND used_at IS NULL AND checkout_id = (
+                 SELECT checkout_id FROM public.polar_checkouts WHERE owner_id=%s
+                 ORDER BY created_at DESC LIMIT 1)
+               AND created_at > now() - interval '1 day'
+               AND COALESCE(checked_at, created_at) < now() - interval '20 seconds'
+               RETURNING checkout_id""", (owner, owner)).fetchone()
+    if not pending:
+        return
+    try:
+        data = api.resume(str(pending[0]), str(owner))
+        if data.get("status") != "succeeded" or not data.get("subscription_id"):
+            return
+        entity = api.subscription(data["subscription_id"])
+        if entity.get("id") == data["subscription_id"] and entity.get("checkout_id") == data["id"]:
+            apply_answer(dsn, products, entity)
+    except (PolarUnavailable, PolarRefused, ValueError):
+        # A delayed webhook can still arrive. Keep serving the reader's current plan.
+        return
 
 
 def _open_checkout(dsn: str, api: PolarApi, owner: uuid.UUID, products: list[str],
@@ -434,7 +465,7 @@ def change(dsn: str, api: PolarApi, prices: frozenset[str], owner: uuid.UUID, *,
     except PolarUnavailable:
         return "unavailable"
     except PolarRefused as refused:
-        return "locked" if refused.code.startswith("subscription_locked") else "unavailable"
+        return "locked" if refused.status == 409 else "unavailable"
     if entity.get("id") != stored.subscription_id or entity.get("cancel_at_period_end") != cancel:
         return "unavailable"
     apply_answer(dsn, prices, entity)
@@ -457,7 +488,7 @@ def cancel_owed(dsn: str, api: PolarApi, prices: frozenset[str], owner: uuid.UUI
 
 
 def refund_cancel_due(dsn: str, owner: uuid.UUID) -> str | None:
-    """The reader's stored subscription when a refund or a chargeback ended their plan and
+    """The reader's stored subscription when a full refund ended their plan and
     Polar's last word on it is not yet cancelled (migration 0044); None otherwise."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
@@ -468,7 +499,7 @@ def refund_cancel_due(dsn: str, owner: uuid.UUID) -> str | None:
 
 
 def cancel_refunded(dsn: str, api: PolarApi, prices: frozenset[str], owner: uuid.UUID) -> str:
-    """Cancel at once, at Polar, the subscription of a plan a refund or a chargeback ended, so
+    """Cancel at once, at Polar, the subscription of a plan a full refund ended, so
     it never renews, and apply Polar's answer as a message would be. Called after the refund's
     message is answered, and by the regular check while Polar has not cancelled it. Polar is
     called at most once, and only with the subscription id stored for ``owner``. Answers
@@ -483,7 +514,7 @@ def cancel_refunded(dsn: str, api: PolarApi, prices: frozenset[str], owner: uuid
         except PolarUnavailable:
             return "unavailable"
         except PolarRefused as refused:
-            if refused.code.startswith("subscription_locked"):
+            if refused.status == 409:
                 _LOG.warning("polar refused to cancel a refunded plan while a renewal is under "
                              "way: the regular check tries again; if that renewal was charged, "
                              "refund it (runbook)")
@@ -499,9 +530,10 @@ def cancel_refunded(dsn: str, api: PolarApi, prices: frozenset[str], owner: uuid
                     return "done"
             _LOG.warning("polar refused to cancel a refunded plan: the regular check tries again")
             return "refused"
-        if entity.get("id") == subscription:
-            apply_answer(dsn, prices, entity)
-        return "done"
+        if entity.get("id") != subscription:
+            return "unavailable"
+        apply_answer(dsn, prices, entity)
+        return "done" if refund_cancel_due(dsn, owner) is None else "unavailable"
     except Exception:  # noqa: BLE001 - the plan has ended already; the regular check asks again
         _LOG.warning("a refunded plan could not be cancelled at Polar: the regular check tries "
                      "again")

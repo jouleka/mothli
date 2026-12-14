@@ -17,17 +17,18 @@ from fastapi import APIRouter, Request, Response
 from starlette.background import BackgroundTask
 from starlette.concurrency import run_in_threadpool
 
+from app.config import POLAR_ID as _ID
+
 _LOG = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 
 # A subscription message is a few kilobytes; nothing larger is read.
 _MAX_BODY = 256 * 1024
-_ID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
 _EVENT_TYPE = re.compile(r"subscription\.[a-z_]{1,32}")
 _PAID = frozenset({"active", "past_due"})
 _PLAN_LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text, 49))"
-# The checkout token the server puts in a transaction's custom data (``subscribe.py``): 32 random
+# The checkout token the server puts in checkout metadata (``subscribe.py``): 32 random
 # bytes, URL-safe base64 without padding.
 _CHECKOUT_TOKEN = re.compile(r"[A-Za-z0-9_-]{43}")
 
@@ -40,7 +41,7 @@ class Malformed(ValueError):
 class SubscriptionMessage:
     """A subscription about Mothli's prices, as a message brought it, or as Polar's API answered
     it (then ``event_id`` and ``event_type`` are None and ``occurred_at`` is the subscription's
-    ``updated_at``)."""
+    ``modified_at``)."""
     event_id: str | None
     event_type: str | None
     occurred_at: datetime

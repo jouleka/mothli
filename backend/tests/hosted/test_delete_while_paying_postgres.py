@@ -66,7 +66,7 @@ billing_dsn = messages.billing_dsn
 CANCEL = {"cancel_at_period_end": True}
 HELD = "purge held an account whose Polar plan still renews"
 FAILURES = ("timeout", "down", "busy", ("refuse", 400, "bad_request"),
-            ("refuse", 409, "subscription_locked_renewal"))
+            ("refuse", 409, "conflict"))
 
 
 @pytest.fixture()
@@ -275,7 +275,7 @@ def test_a_reader_with_no_plan_that_renews_costs_no_call(desk, database, readers
 def test_polar_away_or_refusing_never_stops_the_deletion_and_the_check_cancels_later(
         desk, database, billing_dsn, readers, fail, caplog):
     """The break it catches: a deletion refused, failed or lost because Polar was slow, down,
-    overloaded or refusing (inside the 30 minutes before a renewal, too); the cancel then
+    overloaded or refusing a change; the cancel then
     forgotten, so the reader is charged at the renewal; the cancel sent twice in one request; the
     regular check not asking again, asking while Polar is still away, asking for another
     reader, or asking again once Polar has confirmed; a log line holding an id."""
@@ -464,7 +464,7 @@ def test_the_purge_holds_a_plan_that_still_renews_then_erases_every_plan_row(
     a, b, c = readers["a"], readers["b"], readers["c"]
     subscribe(client, tokens, standin, "a", a, sub_id("a"))
     subscribe(client, tokens, standin, "b", b, sub_id("b"))
-    standin.fail = ("refuse", 409, "subscription_locked_renewal")
+    standin.fail = ("refuse", 409, "conflict")
     delete(client, tokens, "a")
     delete(client, tokens, "c")                       # no plan at all
     for owner in (a, c):

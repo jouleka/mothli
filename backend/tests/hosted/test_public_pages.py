@@ -312,10 +312,9 @@ def test_the_operators_details_are_escaped(tmp_path, built) -> None:
         assert 'Smith & Jones "Books"' not in page.text
 
 
-def test_a_signed_in_reader_or_a_payment_link_gets_the_app_itself(tmp_path, built) -> None:
+def test_a_signed_in_reader_gets_the_app_itself(tmp_path, built) -> None:
     """The break it catches: a signed-in reader's ``/`` showing the visitor's page (the proxy
-    sends them to the app's own page; this is the backend's own guard), or a payment link's
-    checkout drawn under the front page."""
+    sends them to the app's own page; this is the backend's own guard)."""
     found, recorder = fetch(tmp_path, built, ["/"], cookies={SESSION_COOKIE: "x" * 43}, **KEYED)
     assert found["/"].status_code == 200
     assert found["/"].text == built["shell"]

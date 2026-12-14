@@ -12,6 +12,7 @@ from app.hosted.auth.api import CSRF_HEADER
 from app.hosted.polar_api import PolarApi
 from app.hosted.polar_check import check
 from tests.hosted import test_polar_messages_postgres as messages
+from tests.hosted.test_billing import CHECKOUT_URL, KEY, OPERATOR
 from tests.hosted.test_companion_stream_postgres import (
     restore_caps,  # noqa: F401  (autouse: the hosted app sets this process's caps)
 )
@@ -27,7 +28,6 @@ from tests.hosted.test_polar_messages_postgres import (
     stamp_of,
     sub_id,
 )
-from tests.hosted.test_billing import OPERATOR
 from tests.hosted.test_tenant_postgres import _become
 
 pytestmark = pytest.mark.postgres
@@ -39,14 +39,10 @@ readers = messages.readers
 make_app = messages.make_app
 billing_dsn = messages.billing_dsn
 
-# A stand-in in the shape of a sandbox API key, built in pieces: not a key.
-KEY = "_".join(("polar", "oat", "teststandin" * 4))
 PRICES = frozenset({MONTHLY, YEARLY, YEARLY_NEW})
 MYSIGNER_SUB = polar_id("sub_", "mysignerplan")
 MYSIGNER_CUSTOMER = polar_id("ctm_", "mysignercustomer")
 PORTAL_TOKEN = "portaltokenstandin" * 2
-# Mothli's own page for Polar's payment links, on the test app's host.
-CHECKOUT_URL = "https://reader.example/"
 
 
 class StandInPolar:
@@ -178,14 +174,6 @@ def checkouts(dsn: str, owner=None) -> list[tuple]:
             (owner, owner)).fetchall()
 
 
-def written(dsn: str) -> tuple:
-    """Everything the billing role may write: what a refused or failed request must leave."""
-    with psycopg.connect(dsn) as conn:
-        return tuple(conn.execute(f"SELECT to_jsonb(t) FROM {table} AS t ORDER BY to_jsonb(t)::text"
-                                  ).fetchall()
-                     for table in ("reader_plans", "polar_events", "polar_checkouts"))
-
-
 def allowed(standin, stored):
     for method, path, body, headers in standin.requests:
         assert headers["authorization"] == f"Bearer {KEY}"
@@ -252,3 +240,18 @@ def test_repeat_checkout_reuses_one_session_across_intervals(shop, readers, data
     assert api.transactions[urls[0]]["product_id"] == YEARLY_NEW
     assert plan(client, tokens, "a")["subscribed"] is False
     assert client.get("/api/billing/payment-link").status_code == 410
+
+def test_missing_initial_webhook_recovers_from_provider_only(shop, readers, database):
+    client, tokens, api = shop
+    session = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
+    order = api.transactions[session.json()["url"]]
+    assert not plan(client, tokens, "a")["subscribed"]
+    sub = sub_id("a")
+    order.update(status="succeeded", subscription_id=sub)
+    api.subscriptions[sub] = dict(api.entity(sub, polar_id("customer", "a"),
+                                              custom=order["metadata"]), checkout_id=order["id"])
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE polar_checkouts SET created_at = now() - interval '1 minute'")
+    assert not plan(client, tokens, "b")["subscribed"]
+    assert plan(client, tokens, "a")["subscribed"]
+    assert checkouts(database)[0][2]

@@ -5,7 +5,7 @@ import { api, ApiError, type Plan } from "../api";
 import { keepTabFocusInside } from "../reader/focusTrap";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
-import { claimLatePlan, watchForLatePlan, webPlanPays } from "../ui/latePlan";
+import { claimLatePlan, watchForLatePlan } from "../ui/latePlan";
 import { mothliStanding } from "../ui/mothliStanding";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
 import { fetchSite, planShown } from "../public/site";
@@ -45,7 +45,7 @@ export const PLAN_LINES = {
 } as const;
 /** The server's refusals of a checkout, each in Mothli's voice. */
 export const CHECKOUT_REFUSED: Record<string, string> = {
-  cancellation_pending: "Your previous subscription is still being cancelled. Please try again later.",
+  checkout_busy: "Please wait a moment before trying checkout again.",
   plan_not_sold: "That plan isn’t on offer right now. Sorry about that!",
 };
 export const CHECKOUT_FAILED = "I couldn’t start the checkout just now. Check your connection and try again.";
@@ -128,7 +128,7 @@ export function PlanSheet({
       }
       if (stale) return;
       setPlan(current);
-      if (webPlanPays(current)) return setPhase("already");
+      if (current.subscribed) return setPhase("already");
       // On the plan from Apple or Google: one plan, so nothing is sold here. A store's plan
       // whose payment is only being retried pays for nothing: that reader is not on the plan,
       // and is sold none either while the store may still take the payment (it is set to renew).
@@ -156,7 +156,7 @@ export function PlanSheet({
       try {
         const now = await api.plan();
         if (stale) return;
-        if (webPlanPays(now)) {
+        if (now.subscribed) {
           setPlan(now);
           setPhase("joined");
           onJoinedRef.current?.(now);

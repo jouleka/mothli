@@ -19,7 +19,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # app/config.py -> app -> backend -> repo root (D-A7: parents[2], verified against the layout)
 ENV_FILE = str(Path(__file__).resolve().parents[2] / ".env")
-_POLAR_PRICE = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
+POLAR_ID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
 _POLAR_SECRET = re.compile(r"whsec_[A-Za-z0-9+/=_-]{16,500}")
 # The operator's details are printed on the public pages as they are: one line of text with no
 # markup characters, and an address of the plain local@domain.tld shape. The deployment
@@ -465,7 +465,7 @@ class Settings(BaseSettings):
             self.polar_webhook_secret = None
         for label, value in (("POLAR_PRICE_MONTHLY", self.polar_price_monthly),
                              ("POLAR_PRICE_YEARLY", self.polar_price_yearly)):
-            if any(not _POLAR_PRICE.fullmatch(item) for item in _items(value)):
+            if any(not POLAR_ID.fullmatch(item) for item in _items(value)):
                 raise ValueError(f"{label} must be Polar product UUIDs, separated by commas")
         if set(_items(self.polar_price_monthly)) & set(_items(self.polar_price_yearly)):
             raise ValueError("POLAR_PRICE_MONTHLY and POLAR_PRICE_YEARLY share a price id")

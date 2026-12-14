@@ -135,7 +135,7 @@ def test_the_figures_are_the_two_prices_sold_now_or_none_when_they_do_not_hold_t
     """The break it catches: a figure shown that could contradict the checkout: an archived
     price, a price billed other than once a month or once a year, two currencies, an amount that
     is not a whole positive number of the smallest unit, an answer about another price; or a
-    failure or refusal (a key without ``price.read``) read as a price."""
+    failure or refusal (a key without ``products:read``) read as a price."""
     api, _recorder = api_with(catalog(GOOD))
     assert read_plan(api, MONTHLY, YEARLY_NEW) == {"currency": "USD", "monthly": "1299",
                                                    "yearly": "7999"}

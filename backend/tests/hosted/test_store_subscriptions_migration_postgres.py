@@ -282,7 +282,8 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
             with psycopg.connect(database, autocommit=True) as conn:
                 for statement in roles.grant_statements(prefix, role):
                     try:
-                        conn.execute(statement)
+                        # Reproduce the billing object names in use before migration 0057.
+                        conn.execute(statement.as_string(conn).replace("polar_", "paddle_"))
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction,
                             psycopg.errors.UndefinedColumn):
                         # 0054's objects, and those of later migrations (0055's history tables).
@@ -332,7 +333,8 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
             for role in callers:
                 for statement in roles.grant_statements(prefix, role):
                     try:
-                        conn.execute(statement)
+                        # Reproduce the billing object names in use before migration 0057.
+                        conn.execute(statement.as_string(conn).replace("polar_", "paddle_"))
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction):
                         assert "history_" in statement.as_string(None)
         for role in callers:

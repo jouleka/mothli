@@ -345,8 +345,7 @@ docker compose -f deploy/compose.yaml run --rm tools python -m app.hosted.audit 
 A reader who deletes their account while on the plan is never charged again (ADR 0045 step 7).
 Asking to delete records, in their plan's row, that the cancel is owed to them (the column
 `cancel_owed_since`), then asks Polar to cancel the plan at the end of the period already paid
-for, exactly as "Cancel my plan" does. If Polar is down, slow or refuses just then (it refuses a
-cancel in the 30 minutes before a renewal), the deletion still goes through, and the regular
+for, exactly as "Cancel my plan" does. If Polar is down, slow or refuses the request, the deletion still goes through, and the regular
 check (part 4c, hourly) asks again every run, those plans first, until Polar's answer shows the
 cancel scheduled. Nothing for you to do in the ordinary case. The waiting screen tells the reader
 "Your plan won't renew." with the day it is paid for until.
