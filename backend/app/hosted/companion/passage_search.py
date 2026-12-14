@@ -124,7 +124,8 @@ def warm_up(settings) -> threading.Thread:
     def load() -> None:
         try:
             embedder_for(settings, "question")
-        except Exception:   # nosec B110 - logged by embedder_for; replies fall back meanwhile
+        # Logged by embedder_for; replies use today's search meanwhile.
+        except Exception:   # nosec B110
             pass
 
     thread = threading.Thread(target=load, name="passage-model-load", daemon=True)
