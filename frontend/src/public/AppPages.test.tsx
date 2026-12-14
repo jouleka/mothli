@@ -42,8 +42,14 @@ const text = (element: Element) => (element.textContent ?? "").replace(/\s+/g, "
 const hrefs = (element: Element) => Array.from(element.querySelectorAll("a")).map((link) => link.getAttribute("href") ?? "");
 
 describe("the words about buying in the apps", () => {
+  test.each(["", "?app=1"])("the minimum age is 18 on both policy pages (%s)", async (query) => {
+    expect(text((await opened("terms", query)).container)).toContain("at least 18 years old");
+    cleanup();
+    expect(text((await opened("privacy", query)).container)).toContain("adults aged 18 and over");
+  });
+
   test("the pages are dated today", () => {
-    expect(UPDATED).toBe("9 December 2026");
+    expect(UPDATED).toBe("14 December 2026");
   });
 
   test("the terms: three places to buy, one plan, renewal, where to cancel, and Apple's licence", async () => {

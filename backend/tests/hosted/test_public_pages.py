@@ -84,6 +84,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "Ask your book.",
             "Mothli reads along with you and answers from the pages you’ve read so far.",
             "Free EPUB reader.",
+            "For adults 18+ only.",
             "Paid companion",
             "Catch up with recaps that stop at your bookmark.",
             # The prices as the app writes them, from 12.99 a month and 79.99 a year.
