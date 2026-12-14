@@ -7,7 +7,8 @@ The breaks these catch:
 - ``read_window`` handing back a character the read map does not hold, however the door's row is
   forged (offsets across a stretch's end, in the unread gap, past the chapter, out of order, not
   numbers, a chapter not read);
-- the recent-reading windows losing ranks 1 to 4, the index's windows out of the door's order, a
+- the index's three closest windows not leading, the recent-reading windows out of today's
+  order or not straight after them, the index's windows out of the door's order, a
   window counted twice, or more than ten meaning hits read;
 - a lookup that fails, is slow, has no index or has nothing usable changing anything retrieval
   is given, or a "who is X?" question using the index at all;
@@ -34,8 +35,8 @@ from app.config import Settings
 from app.main import create_app
 from app.read_map import GAP, read_snapshot, read_window
 from app.retrieval_passages import normalize_source, passage_windows, recent_reading
-from app.stream_conversation import (INDEX_HITS, INDEX_SEMANTIC_LIMIT, IndexLookup,
-                                     reply_sources, with_index_hits)
+from app.stream_conversation import (INDEX_HITS, INDEX_LEAD, INDEX_SEMANTIC_LIMIT,
+                                     IndexLookup, reply_sources, with_index_hits)
 
 sys.path.insert(0, str(Path(__file__).parent / "api"))
 sys.path.insert(0, str(Path(__file__).parent / "ingest" / "extraction"))
@@ -247,15 +248,17 @@ def same_call(first, second):
     return plain(first) == plain(second)
 
 
-def test_recent_windows_keep_ranks_one_to_four_and_the_index_follows_in_the_doors_order(spy):
+def test_three_index_windows_lead_then_the_recent_ones_then_the_rest_in_the_doors_order(spy):
+    """The lead's decision 4: the door's closest ``INDEX_LEAD`` windows first, then the four
+    recent-reading windows in today's order, then the rest of the index's, never more than ten."""
     rows = window_rows(2)[::-1] + window_rows(1)
     (core, extra, _ids, report), chapters = search(index=lambda: rows)
     [call] = spy
     recent = recent_of(chapters)
-    assert len(recent) == 4 and call["semantic_hits"][:4] == recent
-    added = call["semantic_hits"][4:]
-    assert len(added) == INDEX_HITS and call["semantic_limit"] == INDEX_SEMANTIC_LIMIT
-    assert added == [(1.0, NORMAL[2][s:e], 2, "c2") for _b, _a, s, e in rows[:INDEX_HITS]]
+    expected = [(1.0, NORMAL[2][s:e], 2, "c2") for _b, _a, s, e in rows[:INDEX_HITS]]
+    assert INDEX_LEAD == 3 and len(recent) == 4
+    assert call["semantic_hits"] == expected[:3] + recent + expected[3:]
+    assert len(call["semantic_hits"]) == 10 and call["semantic_limit"] == INDEX_SEMANTIC_LIMIT
     assert report == {"outcome": "used", "returned": len(rows), "added": INDEX_HITS,
                       "dropped": 0, "same": 0}
     assert len(core) + len(extra) <= stream_conversation.MAX_PASSAGES
@@ -270,12 +273,14 @@ def test_a_window_that_is_a_recent_one_is_left_out_and_never_more_than_ten_are_r
     rows = repeated + window_rows(1) + window_rows(2)
     (_core, _extra, _ids, report), _chapters = search(index=lambda: rows)
     call = spy[-1]
-    assert call["semantic_hits"][:4] == recent and len(call["semantic_hits"]) == 10
+    # The repeated windows were the door's closest, yet none leads: each is dropped, not moved,
+    # and the recent windows keep their own order after the three that do lead.
+    added = [(1.0, NORMAL[1][s:e], 1, "c1") for _b, _a, s, e in window_rows(1)[:INDEX_HITS]]
+    assert call["semantic_hits"] == added[:3] + recent + added[3:]
+    assert len(call["semantic_hits"]) == 10
     assert report["same"] == len(repeated) and report["added"] == INDEX_HITS
     texts = [text for _s, text, _o, _k in call["semantic_hits"]]
     assert len(set(texts)) == len(texts)
-    assert call["semantic_hits"][4:] == [(1.0, NORMAL[1][s:e], 1, "c1")
-                                         for _b, _a, s, e in window_rows(1)[:INDEX_HITS]]
 
 
 def test_forged_rows_are_dropped_and_counted_and_cut_nothing_unread(spy):
@@ -288,9 +293,10 @@ def test_forged_rows_are_dropped_and_counted_and_cut_nothing_unread(spy):
               (BOOK_ID, 3, 6500, 7500), (BOOK_ID, 1, -1, 10), (BOOK_ID, 1, 10, 5),
               (BOOK_ID, 1, 0, 10**9), (BOOK_ID, 99, 0, 10), (BOOK_ID, "1", 0, 10),
               (BOOK_ID, 1, None, 10), ("too", "short"), None, 7]
-    (core, extra, _ids, report), _chapters = search(index=lambda: forged + [true])
+    (core, extra, _ids, report), chapters = search(index=lambda: forged + [true])
     [call] = spy
-    assert call["semantic_hits"][4:] == [(1.0, NORMAL[1][true[2]:true[3]], 1, "c1")]
+    assert call["semantic_hits"] == [(1.0, NORMAL[1][true[2]:true[3]], 1, "c1"),
+                                     *recent_of(chapters)]
     assert report["dropped"] == len(forged) and report["added"] == 1
     unread = NORMAL[3][7000:] + NORMAL[4]
     for source in core + extra:
@@ -415,22 +421,24 @@ def test_a_reply_without_the_index_or_with_one_that_fails_is_the_same_reply(lamp
     assert "passage_index" not in today[-1]["answer"]["timing"]["stages_ms"]
 
 
-def test_a_reply_with_the_index_reads_its_windows_after_the_recent_ones(lamp_env, monkeypatch,
-                                                                        caplog, spy):
+def test_a_reply_with_the_index_reads_its_windows_around_the_recent_ones(lamp_env, monkeypatch,
+                                                                         caplog, spy):
     api, bid, app = lamp_env
     caplog.set_level("INFO", logger="mothli.conversation")
     seen = models(app, monkeypatch, reply=lamp_line(2, 3))
     _manifest, source = app.state.worker.verified_source(bid, app.state.catalog.get_book(bid))
     first = normalize_source(source[0]["text"])
     rows = [(bid, 1, s, e) for s, e, _ in passage_windows(first)]
+    assert len(rows) >= 3                           # enough to fill the three that lead
     asked = []
     with_lookup(monkeypatch, lambda query: asked.append(query) or rows)
     events = ask(api, bid)
     assert asked == [spy[-1]["query"]]              # the very text the word search is given
     hits = spy[-1]["semantic_hits"]
     recent = len(hits) - len(rows)
-    assert 1 <= recent <= 4 and {atom for _s, _t, atom, _k in hits[:recent]} == {2}
-    assert [text for _s, text, _a, _k in hits[recent:]] == [first[s:e] for _b, _a, s, e in rows]
+    index = [first[s:e] for _b, _a, s, e in rows]
+    assert 1 <= recent <= 4 and {atom for _s, _t, atom, _k in hits[3:3 + recent]} == {2}
+    assert [text for _s, text, _a, _k in hits[:3] + hits[3 + recent:]] == index
     assert spy[-1]["semantic_limit"] == INDEX_SEMANTIC_LIMIT
     [record] = records(caplog)
     assert record["passage_index"] == {"outcome": "used", "returned": len(rows),

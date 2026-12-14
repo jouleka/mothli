@@ -56,9 +56,13 @@ MAX_SECOND_LOOKS = 6
 HISTORY_TURNS = 8
 ASKED_TURNS = 200           # how far back Mothli's own words are read for what it has already asked
 # The passage index (ADR 0060 section 7), used only when the caller hands over a lookup: at most
-# this many of its windows join the recent-reading ones, retrieval then reads this many meaning
-# hits in all, and a lookup that has not answered within this many seconds is not waited for.
+# INDEX_HITS of its windows join the recent-reading ones, the closest INDEX_LEAD of them ahead of
+# those and the rest after them (the lead's decision 4: on the bench this order kept the recent
+# windows' share of the first six and raised recall at 6 for earlier chapters from 0.11 to 0.50),
+# retrieval then reads INDEX_SEMANTIC_LIMIT meaning hits in all, and a lookup that has not
+# answered within INDEX_LOOKUP_SECONDS is not waited for.
 INDEX_HITS = 6
+INDEX_LEAD = 3
 INDEX_SEMANTIC_LIMIT = 10
 INDEX_LOOKUP_SECONDS = 0.4
 logger = logging.getLogger("mothli.conversation")
@@ -582,15 +586,16 @@ def write_and_gate(*, catalog, settings, writer, book_id, system, prompt, check,
 
 
 def with_index_hits(hits, rows, *, book_id, chapters, held):
-    """``hits`` (the recent-reading windows) followed by the passage index's windows, and the
-    options to pass ``retrieve_ask_sources`` (ADR 0060 section 7, the lead's decision 4).
+    """``hits`` (the recent-reading windows) with the passage index's windows around them, and
+    the options to pass ``retrieve_ask_sources`` (ADR 0060 section 7, the lead's decision 4).
 
     ``rows`` are the door's ``(book, chapter, start, end)``, closest first. Each is cut from the
     reader's own read text by ``read_window`` (E3), which trusts nothing in the row: a row for
     another book, a chapter or offsets not wholly inside the snapshot's read map, or anything
     malformed is dropped. A window that is the same text of the same chapter as a recent one is
-    left out, and at most ``INDEX_HITS`` are added, in the door's order, after every recent
-    window. With none added, ``hits`` and the options are exactly today's.
+    left out (not moved: the recent one keeps its place), and at most ``INDEX_HITS`` are added,
+    in the door's order: the first ``INDEX_LEAD`` ahead of every recent window, the rest after
+    them. With none added, ``hits`` and the options are exactly today's.
 
     Returns ``(hits, options, counts)``; ``counts`` has numbers only, never text.
     """
@@ -618,7 +623,8 @@ def with_index_hits(hits, rows, *, book_id, chapters, held):
     counts = {"returned": len(rows), "added": len(added), "dropped": dropped, "same": same}
     if not added:
         return hits, {}, counts
-    return [*hits, *added], {"semantic_limit": INDEX_SEMANTIC_LIMIT}, counts
+    return ([*added[:INDEX_LEAD], *hits, *added[INDEX_LEAD:]],
+            {"semantic_limit": INDEX_SEMANTIC_LIMIT}, counts)
 
 
 def _index_rows(index):

@@ -205,14 +205,16 @@ def test_no_unread_text_reaches_a_model_while_the_index_finds_a_read_window(
     assert models.writes == 1 and models.checked
     assert [text for text in unread_text() if text in everything] == []
     # The index was used: the read window it found, which shares no word with the question,
-    # follows the recent-reading windows and reaches the writer and the checker.
+    # leads (the door's closest), the recent-reading windows of chapter 2 come straight after
+    # the index's first three, and it reaches the writer and the checker.
     [call] = spy
-    found = [text for _s, text, _o, _k in call["semantic_hits"] if FOUND in text]
-    assert found and call["semantic_limit"] == 10
-    assert call["semantic_hits"].index(next(hit for hit in call["semantic_hits"]
-                                            if FOUND in hit[1])) >= 1
-    assert FOUND in models.prompts[-1] and FOUND in json.dumps(models.checked[0]["passages"])
+    hits = call["semantic_hits"]
+    assert FOUND in hits[0][1] and call["semantic_limit"] == 10
     [record] = records(caplog)
+    lead = min(3, record["passage_index"]["added"])
+    recent = [hit for hit in hits if hit[2] == 2]
+    assert recent and hits[lead:lead + len(recent)] == recent
+    assert FOUND in models.prompts[-1] and FOUND in json.dumps(models.checked[0]["passages"])
     assert record["passage_index"]["outcome"] == "used" and record["passage_index"]["added"] >= 1
     assert record["passage_index"]["dropped"] == 0
     assert "astrolabe" not in json.dumps(record["passage_index"])
@@ -247,8 +249,9 @@ def test_forged_door_rows_are_dropped_by_read_window(search_app, readers, databa
     assert record["passage_index"] == {"outcome": "used", "returned": len(forged) + 1,
                                        "added": 1, "dropped": len(forged), "same": 0}
     [call] = spy
-    assert call["semantic_hits"][-1] == (1.0, texts[1][true[2]:true[3]], 1,
-                                         call["semantic_hits"][-1][3])
+    assert call["semantic_hits"][0] == (1.0, texts[1][true[2]:true[3]], 1,
+                                        call["semantic_hits"][0][3])
+    assert all(hit[2] == 2 for hit in call["semantic_hits"][1:])     # then the recent ones
 
 
 # ---- off, and every way the index can fail ------------------------------------------------------
