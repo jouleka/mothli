@@ -14,6 +14,8 @@ import {
   purgeOfflineTenant,
   queueMarkCreate,
   queueMarkDelete,
+  queueMarkUpdate,
+  savedBookIds,
   queuePosition,
 } from "./offline";
 
@@ -159,6 +161,27 @@ describe("tenant-scoped offline outbox", () => {
 
     queueMarkDelete(book, queued);
     expect(applyPendingMarks(book, [])).toEqual([]);
+  });
+
+  test("merges pending edits in order with one pass over the saved marks", () => {
+    let reads = 0;
+    const server = ["a", "b", "c", "d"].map((id) =>
+      Object.defineProperty(highlight(id), "id", {
+        get() {
+          reads++;
+          return id;
+        },
+      }),
+    );
+    const updated = queueMarkUpdate(book, highlight("b"), { color: "blue" });
+    queueMarkDelete(book, highlight("a"));
+    const created = queueMarkCreate(book, "highlights", {}, highlight("e"));
+    queueMarkDelete("other", highlight("c"));
+
+    const merged = applyPendingMarks(book, server);
+    expect(reads).toBeLessThanOrEqual(server.length);
+    expect(merged).toEqual([highlight("c"), highlight("d"), updated, created]);
+    expect(server.map((mark) => mark.id)).toEqual(["a", "b", "c", "d"]);
   });
 
   test("backward offline reading keeps the completed frontier and latest resume cursor", async () => {
@@ -395,6 +418,42 @@ describe("tenant-scoped offline outbox", () => {
     expect(match).toHaveBeenCalledWith(`/api/books/${book}/manifest`, {
       cacheName: `litlet-reader-owner-${owner}`,
     });
+  });
+
+  test("opens the owner's cache once and checks manifests only for downloaded books", async () => {
+    const ids = Array.from({ length: 100 }, (_, i) => String(i));
+    const files = new Map([
+      ["/api/books/1/manifest", new Response("{}")],
+      ["/api/books/1/epub", new Response("epub")],
+      ["/api/books/2/epub", new Response("", { status: 404 })],
+      ["/api/books/3/epub", new Response("partial")],
+      ["/api/books/4/manifest", new Response("{}")],
+    ]);
+    const match = vi.fn(async (path: string) => files.get(path));
+    const open = vi.fn(async () => ({ match }));
+    vi.stubGlobal("caches", { has: async () => true, open });
+
+    expect(await savedBookIds(ids, owner)).toEqual(new Set(["1"]));
+    expect(open).toHaveBeenCalledTimes(1);
+    expect(open).toHaveBeenCalledWith(`litlet-reader-owner-${owner}`);
+    expect(match).toHaveBeenCalledTimes(102);
+    expect(match).not.toHaveBeenCalledWith("/api/books/2/manifest");
+    expect(match).not.toHaveBeenCalledWith("/api/books/4/manifest");
+  });
+
+  test("does not create an absent cache and falls back to direct checks if opening fails", async () => {
+    const ids = Array.from({ length: 100 }, (_, i) => String(i));
+    const has = vi.fn(async () => false);
+    const open = vi.fn().mockRejectedValue(new Error("blocked"));
+    const match = vi.fn(async (path: string) =>
+      path.startsWith("/api/books/1/") ? new Response("") : undefined,
+    );
+    vi.stubGlobal("caches", { has, open, match });
+    expect(await savedBookIds(ids, owner)).toEqual(new Set());
+    expect(open).not.toHaveBeenCalled();
+    expect(match).not.toHaveBeenCalled();
+    has.mockResolvedValue(true);
+    expect(await savedBookIds(ids, owner)).toEqual(new Set(["1"]));
   });
 
   test("the signed-out landing page consumes the session reply and clears the saved session", async () => {

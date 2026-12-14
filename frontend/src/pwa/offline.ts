@@ -168,22 +168,49 @@ export function offlineOwnerCacheName(owner = activeOfflineOwner()): string {
   return `${CACHE_PREFIX}${owner}`;
 }
 
+async function hasBookFiles(
+  bookId: string,
+  match: (path: string) => Promise<Response | undefined>,
+): Promise<boolean> {
+  try {
+    const base = `/api/books/${bookId}`;
+    // A cover or manifest can be cached just by visiting the shelf. Only
+    // look for the manifest once we know the book itself is available.
+    if (!(await match(`${base}/epub`))?.ok) return false;
+    return Boolean((await match(`${base}/manifest`))?.ok);
+  } catch {
+    return false;
+  }
+}
+
 /** Check downloaded reader files without creating a cache or fetching any book content. */
 export async function isBookSavedOffline(
   bookId: string,
   owner = activeOfflineOwner(),
 ): Promise<boolean> {
   if (!("caches" in globalThis)) return false;
+  const options = { cacheName: offlineOwnerCacheName(owner) };
+  return hasBookFiles(bookId, (path) => caches.match(path, options));
+}
+
+/** Share one owner-scoped cache handle for this shelf check only. */
+export async function savedBookIds(
+  ids: readonly string[],
+  owner = activeOfflineOwner(),
+): Promise<Set<string>> {
+  if (!ids.length || !("caches" in globalThis)) return new Set();
+  let check = (id: string) => isBookSavedOffline(id, owner);
   try {
-    const options = { cacheName: offlineOwnerCacheName(owner) };
-    const [manifest, epub] = await Promise.all([
-      caches.match(`/api/books/${bookId}/manifest`, options),
-      caches.match(`/api/books/${bookId}/epub`, options),
-    ]);
-    return Boolean(manifest?.ok && epub?.ok);
+    const name = offlineOwnerCacheName(owner);
+    if (!(await caches.has(name))) return new Set();
+    const cache = await caches.open(name);
+    const match = (path: string) => cache.match(path);
+    check = (id) => hasBookFiles(id, match);
   } catch {
-    return false;
+    // If opening the cache is blocked, try the individual named lookups.
   }
+  const saved = await Promise.all(ids.map(check));
+  return new Set(ids.filter((_, index) => saved[index]));
 }
 
 function outboxKey(owner = activeOfflineOwner()): string {
@@ -716,22 +743,26 @@ export function applyPendingMarks(
   bookId: string,
   serverMarks: ReaderMark[],
 ): ReaderMark[] {
-  let result = [...serverMarks];
   const items = readOutbox()
     .filter(
       (item): item is MarkMutation =>
         item.kind !== "position" && item.bookId === bookId,
     )
     .sort((left, right) => left.createdAt - right.createdAt);
+  if (!items.length) return serverMarks.slice();
+  // A replacement moves to the end. Reinsert it in last-edit order, then
+  // scan the server list once, preserving the order of untouched marks.
+  const changes = new Map<string, ReaderMark | null>();
   for (const item of items) {
     if (item.kind === "mark-delete") {
-      const id = item.id.split(":").at(-1);
-      result = result.filter((mark) => mark.id !== id);
+      changes.set(item.id.split(":").at(-1)!, null);
     } else if (item.optimisticMark) {
-      result = result.filter((mark) => mark.id !== item.optimisticMark?.id);
-      result.push(item.optimisticMark);
+      changes.delete(item.optimisticMark.id);
+      changes.set(item.optimisticMark.id, item.optimisticMark);
     }
   }
+  const result = serverMarks.filter((mark) => !changes.has(mark.id));
+  for (const mark of changes.values()) if (mark) result.push(mark);
   return result;
 }
 
