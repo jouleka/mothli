@@ -30,7 +30,7 @@ jobs:
           enable-cache: true
       - name: Install locked dependencies
         working-directory: backend
-        run: uv sync --extra dev --frozen
+        run: uv sync --extra dev --extra passage-index --frozen
       - name: Lint
         working-directory: backend
         run: uv run ruff check .

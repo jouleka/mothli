@@ -7,6 +7,7 @@ files. Uses public-domain text only.
 
 from __future__ import annotations
 
+import importlib.util
 import os
 import resource
 import sys
@@ -20,7 +21,10 @@ from app.passage_models import MODELS
 
 FOLDER = os.environ.get("PASSAGE_MODEL_TEST_DIR", "")
 
-pytestmark = pytest.mark.skipif(not FOLDER, reason="PASSAGE_MODEL_TEST_DIR is not set")
+RUNTIME = all(importlib.util.find_spec(name) for name in ("onnxruntime", "sentencepiece", "numpy"))
+
+pytestmark = [pytest.mark.skipif(not FOLDER, reason="PASSAGE_MODEL_TEST_DIR is not set"),
+              pytest.mark.skipif(not RUNTIME, reason="needs the passage-index extra")]
 
 # Pride and Prejudice, chapter 3 (public domain), and an unrelated passage.
 DANCE = ("Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley, declined being "

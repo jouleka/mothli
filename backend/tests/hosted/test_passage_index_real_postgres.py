@@ -12,6 +12,7 @@ keep the timings. Takes a few minutes: every window is embedded twice (by the jo
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import os
 import statistics
@@ -42,9 +43,12 @@ BENCH = os.environ.get("PASSAGE_BENCH_DIR", "")
 EPUB = (Path(__file__).parents[3] / "frontend" / "golden" / "reader-host" / "fixtures"
         / "frankenstein.epub")
 
+RUNTIME = all(importlib.util.find_spec(name) for name in ("onnxruntime", "sentencepiece", "numpy"))
+
 pytestmark = [pytest.mark.postgres,
               pytest.mark.skipif(not (MODELS and BENCH),
-                                 reason="PASSAGE_MODEL_TEST_DIR and PASSAGE_BENCH_DIR are not set")]
+                                 reason="PASSAGE_MODEL_TEST_DIR and PASSAGE_BENCH_DIR are not set"),
+              pytest.mark.skipif(not RUNTIME, reason="needs the passage-index extra")]
 
 admin_dsn = read_map_gate.admin_dsn
 database = read_map_gate.database

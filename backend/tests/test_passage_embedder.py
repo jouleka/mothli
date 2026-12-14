@@ -15,7 +15,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-import numpy as np
 import pytest
 
 from app import passage_embedder as module
@@ -35,6 +34,12 @@ from app.passage_models import (
     passage_model,
 )
 from app.retrieval_passages import embedding_text
+
+try:
+    import numpy as np
+except ImportError:         # the passage-index extra is not installed: its tests are skipped
+    np = None
+needs_runtime = pytest.mark.skipif(np is None, reason="needs the passage-index extra (numpy)")
 
 ARCTIC = MODELS["Snowflake/snowflake-arctic-embed-m-v2.0"]
 E5 = MODELS["intfloat/multilingual-e5-small"]
@@ -131,6 +136,7 @@ def test_words_get_the_fairseq_ids_and_are_cut_to_the_models_limit() -> None:
     assert len(long) == 512 and long[0] == 0 and long[-1] == 2
 
 
+@needs_runtime
 def test_questions_and_passages_get_their_models_prefixes_and_the_chapter_title() -> None:
     """The break it catches: the question and the window embedded the same way, a model's
     prefix dropped, or the window embedded without the chapter title the bench measured with."""
@@ -148,6 +154,7 @@ def test_questions_and_passages_get_their_models_prefixes_and_the_chapter_title(
             assert not feed["token_type_ids"].any()
 
 
+@needs_runtime
 def test_the_numbers_are_cut_to_the_kept_size_and_scaled_to_length_one() -> None:
     """The break it catches: arctic-m2's 768 numbers stored whole (the column is 256), the cut
     not scaled back to length one (distances would be wrong), or e5's mean taken wrongly."""
@@ -165,6 +172,7 @@ def test_the_numbers_are_cut_to_the_kept_size_and_scaled_to_length_one() -> None
         assert "token_type_ids" not in session.feeds[0]
 
 
+@needs_runtime
 def test_a_graph_that_is_not_the_registrys_is_refused() -> None:
     """The break it catches: another model's file in the model's folder giving numbers of
     another kind or size, stored as if they were this model's."""

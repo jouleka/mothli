@@ -16,7 +16,7 @@ Thanks for helping improve Mothli.
 
 ```bash
 cd backend
-uv sync --extra dev --frozen
+uv sync --extra dev --frozen   # add --extra passage-index, as CI does, for the passage model's tests
 uv run ruff check .
 uv run pytest
 uv run pip-audit

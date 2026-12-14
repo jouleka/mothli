@@ -510,7 +510,9 @@ same slot (`home_conversation.py:201`) instead of `[]`, cut and checked the same
   embedder checks every file against it, and the manifest against the registry, when it loads.
   Nothing is downloaded at run time. By default only the default model is shipped; the build
   argument `PASSAGE_MODELS` adds e5-small. Runtime dependencies are `onnxruntime`, `sentencepiece`
-  and `numpy`. No PyTorch, no `transformers`, no `tokenizers`, no pickle files, no remote code.
+  and `numpy`, in the `passage-index` extra: the image and CI install it, a local install does
+  without it, and nothing imports them until a switch needs the model. No PyTorch, no
+  `transformers`, no `tokenizers`, no pickle files, no remote code.
 - **Loaded lazily, once per process**, and only when a passage switch is on: the worker on its
   first `passage_index` run, the web process on its first question (step 5). A load that fails
   (files missing or altered, or a `PASSAGE_MODEL` the image was not built with) is logged once and
@@ -730,8 +732,8 @@ suite), stand-in models in tests, tests written with the code they test.
    the image's build and the purge can read it without the runtime); `backend/app/passage_embedder.py`
    (new: SentencePiece words, the ONNX session, pooling, kept dimensions, the file checks, the
    once-per-process load); `backend/scripts/passage_model_files.py` (new: fetch, check, convert);
-   `backend/pyproject.toml`, `backend/uv.lock` (`onnxruntime`, `sentencepiece`, `numpy`; `onnx` in a
-   build-only group); `deploy/Dockerfile` (a build stage for the model files);
+   `backend/pyproject.toml`, `backend/uv.lock` (`onnxruntime`, `sentencepiece`, `numpy` in the
+   `passage-index` extra; `onnx` in a build-only one); `deploy/Dockerfile` (a build stage for the model files);
    `backend/app/config.py` (the settings above and their checks); `deploy/app.env.example`; tests
    with a stand-in session and words (no network, no model files), and one test with the real files
    that runs only when `PASSAGE_MODEL_TEST_DIR` names them. Nothing calls it yet.

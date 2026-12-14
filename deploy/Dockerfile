@@ -15,8 +15,10 @@ ENV UV_COMPILE_BYTECODE=1 \
     UV_PROJECT_ENVIRONMENT=/opt/venv
 WORKDIR /build
 COPY backend/pyproject.toml backend/uv.lock ./
-# The project itself is not installed: the app runs from /app/backend as `python -m ...`.
-RUN uv sync --frozen --no-install-project --no-editable
+# The project itself is not installed: the app runs from /app/backend as `python -m ...`. The
+# passage index's model libraries (the passage-index extra, ADR 0060) are in the image; the app
+# imports them only while a passage switch is on.
+RUN uv sync --frozen --no-install-project --no-editable --extra passage-index
 
 # ---- The passage index's model files (ADR 0060 section 8) ------------------------------------
 # Fetched from each publisher's own Hugging Face repository at a pinned revision, refused unless

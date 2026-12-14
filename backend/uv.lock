@@ -817,8 +817,6 @@ dependencies = [
     { name = "httpx" },
     { name = "joserfc" },
     { name = "lxml" },
-    { name = "numpy" },
-    { name = "onnxruntime" },
     { name = "openai" },
     { name = "pillow" },
     { name = "psycopg", extra = ["binary"] },
@@ -826,7 +824,6 @@ dependencies = [
     { name = "pydantic-settings" },
     { name = "pyrage" },
     { name = "python-multipart" },
-    { name = "sentencepiece" },
     { name = "sqlite-vec" },
     { name = "uvicorn", extra = ["standard"] },
 ]
@@ -837,6 +834,11 @@ dev = [
     { name = "pip-audit" },
     { name = "pytest" },
     { name = "ruff" },
+]
+passage-index = [
+    { name = "numpy" },
+    { name = "onnxruntime" },
+    { name = "sentencepiece" },
 ]
 passage-model-files = [
     { name = "onnx" },
@@ -851,9 +853,9 @@ requires-dist = [
     { name = "httpx", specifier = ">=0.27" },
     { name = "joserfc", specifier = ">=1.7,<2" },
     { name = "lxml", specifier = ">=5.3" },
-    { name = "numpy", specifier = ">=2.0" },
+    { name = "numpy", marker = "extra == 'passage-index'", specifier = ">=2.0" },
     { name = "onnx", marker = "extra == 'passage-model-files'", specifier = ">=1.17" },
-    { name = "onnxruntime", specifier = ">=1.22" },
+    { name = "onnxruntime", marker = "extra == 'passage-index'", specifier = ">=1.22" },
     { name = "openai", specifier = ">=2.0" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pip-audit", marker = "extra == 'dev'", specifier = ">=2.10.1" },
@@ -864,11 +866,11 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "python-multipart", specifier = ">=0.0.12" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.6" },
-    { name = "sentencepiece", specifier = ">=0.2.1" },
+    { name = "sentencepiece", marker = "extra == 'passage-index'", specifier = ">=0.2.1" },
     { name = "sqlite-vec", specifier = ">=0.1.9" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.30" },
 ]
-provides-extras = ["dev", "passage-model-files"]
+provides-extras = ["dev", "passage-index", "passage-model-files"]
 
 [[package]]
 name = "msgpack"
