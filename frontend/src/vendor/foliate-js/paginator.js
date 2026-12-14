@@ -16,15 +16,41 @@ const debounce = (f, wait, immediate) => {
 
 const lerp = (min, max, x) => x * (max - min) + min
 const easeOutQuad = x => 1 - (1 - x) * (1 - x)
+// Mothli: carry the finger's speed into the snap and come to rest at the
+// page edge. Cap the initial slope of this cubic Hermite curve at the
+// old ease-out's slope (2), so even a fast flick cannot jump or overshoot.
+// Both the scroll delta and velocity are signed, including in RTL books.
+export const snapEasing = (delta, velocity, duration) => {
+    const slope = velocity * duration / delta
+    const initial = Number.isFinite(slope) ? Math.max(0, Math.min(2, slope)) : 0
+    return t => t * t * (3 - 2 * t) + initial * t * (1 - t) * (1 - t)
+}
+
+// Android WebView can deliver the last part of a drag only at touchend.
+// Include it in the pending frame. After a pause, use only that last stretch
+// for momentum, so a stationary hold stops even a fast flick.
+export const finishDrag = (state, touch, time) => {
+    const dx = touch ? state.x - touch.screenX : 0
+    const dy = touch ? state.y - touch.screenY : 0
+    state.dx += dx
+    state.dy += dy
+    const elapsed = time - state.t
+    if (elapsed >= 90) {
+        state.vx = dx / elapsed
+        state.vy = dy / elapsed
+    }
+}
+
 const animate = (a, b, duration, ease, render) => new Promise(resolve => {
-    let start
-    const step = now => {
+    // Count the wait for the first frame. Starting the clock in that frame
+    // would repeat the release position for up to 33 ms more at 30 Hz.
+    const start = performance.now()
+    const step = () => {
         if (document.hidden) {
             render(lerp(a, b, 1))
             return resolve()
         }
-        start ??= now
-        const fraction = Math.min(1, (now - start) / duration)
+        const fraction = Math.min(1, (performance.now() - start) / duration)
         if (render(lerp(a, b, ease(fraction))) === false) return resolve()
         if (fraction < 1) requestAnimationFrame(step)
         else resolve()
@@ -882,7 +908,7 @@ export class Paginator extends HTMLElement {
         if (this.#locked || this.#destroyed) return
         // Don't let a second gesture cross the same padding page twice.
         if (dir) this.#locked = true
-        this.#scrollToPage(page, 'snap').then(() => {
+        this.#scrollToPage(page, 'snap', true, velocity).then(() => {
             if (dir && !this.#destroyed) return this.#goTo({
                 index: this.#adjacentIndex(dir),
                 anchor: dir < 0 ? () => 1 : () => 0,
@@ -948,12 +974,12 @@ export class Paginator extends HTMLElement {
     #onTouchEnd(e) {
         const state = this.#touchState
         if (!state || e.touches.length) return
-        const moved = this.#touchScrolled
+        const settle = this.#touchScrolled && !this.scrolled && !this.#locked
+            && !(globalThis.visualViewport?.scale > 1)
+        if (settle && !state.pinched) finishDrag(state, e.changedTouches[0], e.timeStamp)
         this.#flushDrag(state)
         this.#cancelDrag()
-        if (!moved || this.scrolled || this.#locked || globalThis.visualViewport?.scale > 1) return
-        const flick = !state.pinched && e.timeStamp - state.t < 90
-        this.snap(flick ? state.vx : 0, flick ? state.vy : 0)
+        if (settle) this.snap(state.pinched ? 0 : state.vx, state.pinched ? 0 : state.vy)
     }
     // allows one to process rects as if they were LTR and horizontal
     #getRectMapper(oldSize) {
@@ -981,7 +1007,7 @@ export class Paginator extends HTMLElement {
         const offset = this.#getRectMapper()(rect).left
         return this.#scrollToPage(Math.floor(offset / this.size) + (this.#rtl ? -1 : 1), reason)
     }
-    async #scrollTo(offset, reason, smooth) {
+    async #scrollTo(offset, reason, smooth, velocity = 0) {
         const element = this.#container
         const { scrollProp, size } = this
         this.#motion = null
@@ -994,26 +1020,27 @@ export class Paginator extends HTMLElement {
         }
         const start = element[scrollProp]
         const distance = Math.abs(offset - start)
-        if (distance < 1 || !(reason === 'snap' || smooth) || !this.hasAttribute('animated'))
+        if (distance < 1 || !smooth || !this.hasAttribute('animated'))
             return finish()
         // The finger has already moved most of the page. Settle only the
         // remaining distance, and stop writing immediately after reflow.
         const duration = reason === 'snap' ? 75 + 105 * Math.min(1, distance / size) : 200
+        const ease = reason === 'snap' ? snapEasing(offset - start, velocity, duration) : easeOutQuad
         const motion = { offset, size, pages: this.pages, finish: () => {
             if (this.#motion !== motion) return
             this.#motion = null
             finish()
         } }
         this.#motion = motion
-        await animate(start, offset, duration, easeOutQuad, x => {
+        await animate(start, offset, duration, ease, x => {
             if (this.#motion !== motion) return false
             element[scrollProp] = x
         })
         motion.finish()
     }
-    async #scrollToPage(page, reason, smooth) {
+    async #scrollToPage(page, reason, smooth, velocity = 0) {
         const offset = this.size * (this.#rtl ? -page : page)
-        return this.#scrollTo(offset, reason, smooth)
+        return this.#scrollTo(offset, reason, smooth, velocity)
     }
     async scrollToAnchor(anchor, select) {
         return this.#scrollToAnchor(anchor, select ? 'selection' : 'navigation')

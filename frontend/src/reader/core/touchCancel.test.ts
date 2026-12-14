@@ -96,6 +96,22 @@ describe("foliate's snap at the end of a touch, guarded", () => {
     return doc;
   }
 
+  test("cancelling the second drag keeps the first flick's destination", () => {
+    const paginator = new Paginator(400, 5);
+    paginator.start += 112; // in the first flick's animation, still nearer page 5
+    const doc = new EventTarget();
+    // Foliate installs this listener before the engine watches the chapter.
+    doc.addEventListener("touchstart", () => { paginator.start = 6 * paginator.size; });
+    const gestures = touchGestures(() => paginator, () => false);
+    gestures.watch(doc);
+    gestures.guard();
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 85;
+    doc.dispatchEvent(touch("touchmove", 1));
+    doc.dispatchEvent(touch("touchcancel", 0));
+    expect(paginator.snaps).toEqual([6]);
+  });
+
   test("a tap, which did not move the page, does not snap: no animation back onto it, no announcement", () => {
     const paginator = new Paginator(373.875, 5);
     const doc = guarded(paginator);
