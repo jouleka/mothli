@@ -1291,7 +1291,14 @@ until you turn it on, and with it off Mothli answers exactly as before.
 `HOSTED_PASSAGE_SEARCH` (a reply inside a book also looks there) and `HOSTED_PASSAGE_SHELF`
 (does nothing yet). The model's files are inside the image
 (`PASSAGE_MODEL_DIR`, set by the image; checked against their fingerprints when loaded), so
-nothing is downloaded on the server. `PASSAGE_MODEL` picks the model; leave it as it is.
+nothing is downloaded while Mothli runs: the image's build fetches them once (about 311 MB, from
+the publisher's own Hugging Face repository, refused unless each file's fingerprint matches) and
+Docker keeps them in its build cache. `PASSAGE_MODELS=none` in `deploy/.env` builds the image
+without them (no download); such an image runs as before with the three switches off, and with
+one on it cannot load the model (the worker's index runs fail and retry, replies use today's
+search, and the log says the model's files are missing), so build it only for a server that
+keeps them off. `PASSAGE_MODELS=all` adds the alternative model. `PASSAGE_MODEL` picks the
+model; leave it as it is.
 The worker, the web and the daily erase (section 4a) all read it from `deploy/app.env`, and
 they must agree: **the erase must run with the same `PASSAGE_MODEL` as the worker**, or, with
 the index on in its settings, it erases every index the worker built as "another model's" (each

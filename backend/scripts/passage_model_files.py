@@ -6,6 +6,7 @@ Run by the image's build (deploy/Dockerfile, stage ``passage-models``), never by
     python scripts/passage_model_files.py --out DIR --models all
     python scripts/passage_model_files.py --out DIR --from-dir CACHE   # no download
     python scripts/passage_model_files.py --fetch-to CACHE              # download only
+    python scripts/passage_model_files.py --out DIR --models none       # no model: an empty DIR
 
 For each model of the registry (``app/passage_models.py``) it takes the publisher's ONNX weights
 and the SentencePiece words, from the publisher's own Hugging Face repository at the pinned
@@ -18,6 +19,10 @@ of every file it made. The app checks every file against that manifest when it l
 the layout ``--from-dir`` reads, with the standard library alone: the image's build runs it in a
 stage of its own, so the download is kept in Docker's cache until the registry or this script
 changes, not every time the lock file does.
+
+``--models none`` makes the folder and puts nothing in it, with no download and without the
+``onnx`` package: an image built that way (``PASSAGE_MODELS=none``, as the CI smoke build does)
+runs normally with the passage switches off, and refuses to load a model if one is turned on.
 
 Only ONNX and SentencePiece files are read: no pickle, no code from the repositories. Preparing
 needs the ``onnx`` package (the ``passage-model-files`` extra), which the running image does not
@@ -143,17 +148,24 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--fetch-to", type=Path, default=None,
                         help="only download and check the publishers' files, into this folder")
     parser.add_argument("--models", default=DEFAULT_MODEL,
-                        help="PASSAGE_MODEL values separated by commas, or 'all'")
+                        help="PASSAGE_MODEL values separated by commas, 'all', or 'none'")
     parser.add_argument("--from-dir", type=Path, default=None,
                         help="take the publishers' files from here instead of downloading them")
     args = parser.parse_args(argv)
-    keys = sorted(MODELS) if args.models == "all" else [
-        key.strip() for key in args.models.split(",") if key.strip()]
-    unknown = [key for key in keys if key not in MODELS]
-    if unknown or not keys:
-        parser.error("unknown model: " + ", ".join(unknown or ["(none)"]))
+    if args.models.strip() == "none":
+        keys = []
+    else:
+        keys = sorted(MODELS) if args.models == "all" else [
+            key.strip() for key in args.models.split(",") if key.strip()]
+        unknown = [key for key in keys if key not in MODELS]
+        if unknown or not keys:
+            parser.error("unknown model: " + ", ".join(unknown or ["(none)"]))
     if (args.out is None) == (args.fetch_to is None):
         parser.error("give one of --out and --fetch-to")
+    if not keys:
+        (args.out or args.fetch_to).mkdir(parents=True, exist_ok=True)
+        print("no passage model")
+        return 0
     if args.fetch_to is not None:
         for key in keys:
             for path in fetch_to(MODELS[key], args.fetch_to, args.from_dir):

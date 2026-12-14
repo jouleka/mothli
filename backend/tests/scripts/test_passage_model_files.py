@@ -76,3 +76,21 @@ def test_fetching_alone_lays_the_files_out_as_from_dir_reads_them(tmp_path, monk
     for both in (["--out", "x", "--fetch-to", "y"], []):
         with pytest.raises(SystemExit):
             script.main(both)
+
+
+def test_none_makes_an_empty_folder_without_downloading_or_onnx(tmp_path, monkeypatch) -> None:
+    """``PASSAGE_MODELS=none`` (the CI smoke build): the break it catches is a build that still
+    reaches Hugging Face, needs the ``onnx`` package, or leaves no folder for the image's COPY."""
+    def refuse(*args, **kwargs):
+        raise AssertionError("nothing may be fetched or prepared")
+
+    monkeypatch.setattr(script, "_fetch", refuse)
+    monkeypatch.setattr(script, "_external_data", refuse)
+    monkeypatch.setattr(script.urllib.request, "urlopen", refuse)
+    assert script.main(["--fetch-to", str(tmp_path / "cache"), "--models", "none"]) == 0
+    assert script.main(["--out", str(tmp_path / "out"), "--models", "none",
+                        "--from-dir", str(tmp_path / "cache")]) == 0
+    assert list((tmp_path / "cache").iterdir()) == [] and list((tmp_path / "out").iterdir()) == []
+    for mixed in ("none,intfloat/multilingual-e5-small", ""):
+        with pytest.raises(SystemExit):
+            script.main(["--out", str(tmp_path / "x"), "--models", mixed])

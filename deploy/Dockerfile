@@ -24,7 +24,10 @@ RUN uv sync --frozen --no-install-project --no-editable --extra passage-index
 # Fetched from each publisher's own Hugging Face repository at a pinned revision, refused unless
 # every file's size and SHA-256 match app/passage_models.py, then saved as ONNX external data so the
 # runtime maps the weights instead of copying them. Only the default model is shipped; add the
-# alternative with --build-arg PASSAGE_MODELS=all.
+# alternative with --build-arg PASSAGE_MODELS=all, or ship none with PASSAGE_MODELS=none (no
+# download: the folder is empty, the image runs normally with the passage switches off and refuses
+# to load a model if one is turned on). deploy/compose.yaml passes PASSAGE_MODELS from the
+# environment; the CI smoke build uses none.
 # The download (about 311 MB) is a stage of its own on the plain Python image, with the standard
 # library only, so Docker keeps it until the registry or the script changes, not each time
 # uv.lock does. The next stage converts it with the onnx package, which is not in the image.

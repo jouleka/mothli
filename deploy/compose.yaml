@@ -17,6 +17,10 @@ x-backend: &backend
     context: ..
     dockerfile: deploy/Dockerfile
     target: backend
+    # The passage index's models built into the image (ADR 0060): the default model unless
+    # PASSAGE_MODELS says "all" or "none" (no download; the passage switches must stay off).
+    args:
+      PASSAGE_MODELS: ${PASSAGE_MODELS:-Snowflake/snowflake-arctic-embed-m-v2.0}
   security_opt: ["no-new-privileges:true"]
   cap_drop: [ALL]
   logging: &logging
