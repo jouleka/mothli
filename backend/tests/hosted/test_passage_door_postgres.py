@@ -1,4 +1,4 @@
-"""The passage index's door and shelf (ADR 0060 sections 1 to 3, migration 0059), on real
+"""The passage index's door and shelf (ADR 0060 sections 1 to 3, migration 0060), on real
 PostgreSQL with pgvector, through the tenant role.
 
 The safety rule: the door hands a reader only windows of their own live books that lie wholly

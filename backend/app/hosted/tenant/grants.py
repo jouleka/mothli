@@ -70,7 +70,7 @@ STORY_MEMORY_TABLES = (
     "chunk_embeddings", "name_words",
 )
 
-# ADR 0060 (migration 0059): the passage index, the notes account's rows, kept once per book file.
+# ADR 0060 (migration 0060): the passage index, the notes account's rows, kept once per book file.
 # The tenant role holds no privilege on any of them: a reader's session reaches them only by
 # executing ``passage_door`` and ``passage_shelf`` below, which hand out positions of windows the
 # reader has read in full and the lengths of finished chapters, never a row. Its startup check
@@ -127,7 +127,7 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0047 (migration 0046): the claim reads the reader's latest answer about AI consent
     # before any companion job of theirs starts (``consent.background_stopped_for``). Read only.
     "ai_consents": frozenset({"SELECT"}),
-    # ADR 0060 (migration 0059): building the passage index. A run finds or makes its file's set
+    # ADR 0060 (migration 0060): building the passage index. A run finds or makes its file's set
     # and holds it (UPDATE: the hold, ready_at, failed_at), reads which chapters are finished and
     # writes a chapter's windows in batches, the chapter's row with the last. It reads where a
     # chapter's stored windows start (WORKER_COLUMN_PRIVILEGES, below), never their numbers. No
@@ -184,7 +184,7 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     # date when they cannot have seen the reader's own history; it answers only whether it did.
     # The worker holds nothing on it.
     "history_statistics_refresh()": frozenset({"EXECUTE"}),
-    # ADR 0060 (migration 0059): the passage index's two ways in. The door answers the positions
+    # ADR 0060 (migration 0060): the passage index's two ways in. The door answers the positions
     # of the read-in-full windows of the reader's own books closest to a question; the shelf, the
     # finished chapters of those books' sets. The worker holds nothing on either.
     "passage_door(uuid[],text,text,halfvec,integer)": frozenset({"EXECUTE"}),

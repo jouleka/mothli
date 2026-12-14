@@ -1,4 +1,4 @@
-"""The worker's writes to the passage index (ADR 0060 section 10, migration 0059).
+"""The worker's writes to the passage index (ADR 0060 section 10, migration 0060).
 
 A mixin of ``PostgresWorkerRepository``: the BYPASSRLS worker role finds or makes the set of the
 claimed reader's file and writes it, a batch of windows per transaction, the chapter's row with

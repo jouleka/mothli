@@ -1385,8 +1385,8 @@ file nobody holds any more; while `HOSTED_PASSAGE_INDEX` is on in its settings i
 every index made by another model or window version. Turning the index back on later starts
 again from step 1; what is still there is used, not built again.
 
-**Going back to code from before migration 0059.** With web and worker stopped, run
-`backend/scripts/rollback_0059_passage_index.sql` as the 0045 script above shows. It drops the
+**Going back to code from before migration 0060.** With web and worker stopped, run
+`backend/scripts/rollback_0060_passage_index.sql` as the 0045 script above shows. It drops the
 three index tables and the waiting index runs; nothing a reader made changes, and the index is
 built again from the book files when the feature comes back.
 

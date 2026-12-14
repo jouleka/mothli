@@ -1,13 +1,13 @@
--- Undo migration 0059_passage_index.sql (ADR 0060 step 3), for going back to code from before it.
+-- Undo migration 0060_passage_index.sql (ADR 0060 step 3), for going back to code from before it.
 --
 -- Run as the migration owner (or the database superuser), with the web and worker containers
 -- stopped, in one transaction:
 --
 --   docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -v ON_ERROR_STOP=1 \
---     --single-transaction -f - < backend/scripts/rollback_0059_passage_index.sql
+--     --single-transaction -f - < backend/scripts/rollback_0060_passage_index.sql
 --
 -- then deploy the older code, whose one-shot migrate service records the schema marker readiness
--- expects. Going back further runs the older scripts after this one (newest first); 0057 and 0058
+-- expects. Going back further runs the older scripts after this one (newest first); 0057 to 0059
 -- have none.
 --
 -- What is lost: nothing a reader made. The passage index (numbers worked out from book files,
@@ -37,4 +37,4 @@ ALTER TABLE jobs
   ADD CONSTRAINT jobs_companion_shape_ck
     CHECK (kind NOT IN ('chapter_notes', 'story_memory') OR book_id IS NOT NULL);
 
-DELETE FROM app_schema_migrations WHERE version = 59 AND name = 'passage_index';
+DELETE FROM app_schema_migrations WHERE version = 60 AND name = 'passage_index';

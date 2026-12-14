@@ -1,4 +1,4 @@
-"""Migration 0059 (ADR 0060 step 3, the passage index) on real PostgreSQL: what it does to a
+"""Migration 0060 (ADR 0060 step 3, the passage index) on real PostgreSQL: what it does to a
 database that already has readers and jobs, and its rollback.
 
 The break it catches: a job, book or read map changed by adding the index; an index table
@@ -25,8 +25,8 @@ pytestmark = pytest.mark.postgres
 admin_dsn = m0045.admin_dsn
 database = m0045.database
 
-PASSAGE_INDEX = 59
-ROLLBACK = Path(__file__).parents[2] / "scripts" / "rollback_0059_passage_index.sql"
+PASSAGE_INDEX = 60
+ROLLBACK = Path(__file__).parents[2] / "scripts" / "rollback_0060_passage_index.sql"
 TABLES = ("passage_sets", "passage_chapters", "passages")
 
 
@@ -67,7 +67,7 @@ def _rows(conn) -> list:
                         " ORDER BY idempotency_key").fetchall()
 
 
-def test_0059_adds_the_index_and_its_job_and_changes_nothing_else(database, monkeypatch) -> None:
+def test_0060_adds_the_index_and_its_job_and_changes_nothing_else(database, monkeypatch) -> None:
     _apply_before(database, PASSAGE_INDEX, monkeypatch)
     with psycopg.connect(database) as conn:
         owner, book, incarnation = _seed(conn)
@@ -125,7 +125,7 @@ def test_0059_adds_the_index_and_its_job_and_changes_nothing_else(database, monk
                          " 'passage-index:2', 5)", (owner, book, incarnation))
 
 
-def test_the_rollback_script_restores_the_schema_before_0059(database, monkeypatch) -> None:
+def test_the_rollback_script_restores_the_schema_before_0060(database, monkeypatch) -> None:
     _apply_before(database, PASSAGE_INDEX, monkeypatch)
     with psycopg.connect(database) as conn:
         owner, book, incarnation = _seed(conn)

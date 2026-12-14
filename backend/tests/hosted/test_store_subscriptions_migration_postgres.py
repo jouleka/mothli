@@ -287,7 +287,7 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction,
                             psycopg.errors.UndefinedColumn):
                         # 0054's objects, and those of later migrations (0055's history tables,
-                        # 0059's passage index).
+                        # 0060's passage index).
                         assert "plan_subscriptions" in statement.as_string(None) \
                             or "store_" in statement.as_string(None) \
                             or "history_" in statement.as_string(None) \
@@ -330,7 +330,7 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
         for role in callers:
             assert asks(role, readers["new"]) == [("paying", "apple")]
         # The deployment's own grants, applied afterwards, are taken and say the same (but for
-        # those naming what a later migration makes: 0055's history tables and function, 0059's
+        # those naming what a later migration makes: 0055's history tables and function, 0060's
         # passage index).
         with psycopg.connect(database, autocommit=True) as conn:
             for role in callers:

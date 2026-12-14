@@ -103,7 +103,7 @@ def test_the_registry_pins_each_model_to_its_publishers_files() -> None:
         assert model.words.path.endswith("sentencepiece.bpe.model")
         assert model.words.repo == "intfloat/multilingual-e5-small"
         assert 0 < model.dimensions <= model.native_dimensions and model.max_tokens == 512
-        # The set's model column (migration 0059) takes this shape.
+        # The set's model column (migration 0060) takes this shape.
         assert re.fullmatch(r"[a-z0-9.-]{1,60}:[0-9a-f]{16}", model.identity)
     assert (ARCTIC.dimensions, E5.dimensions) == (256, 384)
     assert (ARCTIC.query_prefix, ARCTIC.passage_prefix) == ("query: ", "")

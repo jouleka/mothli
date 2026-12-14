@@ -198,7 +198,7 @@ Web: 2 CPUs, 1.5 GiB limit, about 220 MB used (`:119-121`). Worker: 1 CPU, 1 GiB
 shelf 6 books**. So no current reader is affected by the "six oldest" rule yet. The home part of
 this record is for the shelves to come. Every live reader book has its `book_search_documents`
 rows and both fingerprints. The newest migration applied is 56. `main` has since gained 0057 and
-0058 (Polar, PRs #236 and #237, not yet deployed), so this record's migration is **0059**.
+0058 (Polar, PRs #236 and #237) and 0059 (reader marks), so this record's migration is **0060**.
 
 ## Decision
 
@@ -209,7 +209,7 @@ whose every character is inside it, and nothing outside it affects which windows
 
 | # | Where | What it checks | Fails how |
 |---|---|---|---|
-| E1 | `passage_door` (migration 0059, section 3) | The reader is the transaction's owner setting, not an argument. The book is their own live book with both fingerprints. Every window returned lies wholly inside one stretch of their merged read map. Windows outside the map are removed **before** any ranking, so they cannot change the order. | Returns fewer rows |
+| E1 | `passage_door` (migration 0060, section 3) | The reader is the transaction's owner setting, not an argument. The book is their own live book with both fingerprints. Every window returned lies wholly inside one stretch of their merged read map. Windows outside the map are removed **before** any ranking, so they cannot change the order. | Returns fewer rows |
 | E2 | Grants and row-level security (section 2) | The reader's database login has no privilege on any index table, only `EXECUTE` on the two functions. Index rows belong to the notes account, with row-level security forced. | Permission error |
 | E3 | `read_window` (new, `backend/app/read_map.py`, step 5) | Cuts the window's text from the reader's **own** verified copy, and only if `[start, end)` lies inside a stretch of the read map as `read_snapshot` merged it. Else returns nothing. | Hit dropped, counted in the log |
 | E4 | `retrieve_ask_sources` (unchanged, `ask.py:489-528`) | Chapter number within reach. Exact text found in that chapter's read text (stretches joined by `GAP`, `read_map.py:19,75`). | Hit dropped |
@@ -242,7 +242,7 @@ are not indexed. `read_snapshot` leaves those chapters out of the read text
 
 ### 2. Where the index lives and who owns it
 
-Migration `0059_passage_index.sql` (0057 and 0058 are Polar's, on `main`). Every table has
+Migration `0060_passage_index.sql` (0057 to 0059 are on `main`). Every table has
 `owner_id` pointing to `notes_account` (`0032_notes_account.sql:9-27`, `0033_one_build_per_chapter.sql:9`),
 the one reserved account that never signs in. Row-level security is enabled and forced as on every
 table.
@@ -589,7 +589,7 @@ the rows written at import. If it is chosen, step 4 still verifies it and drops 
 ### 10. Building the index
 
 - **Who asks.** A new job kind `passage_index`, one per reader and book, like `story_memory`
-  (`companion/jobs.py`; the kind check and the "one waiting" index widened in migration 0059, as
+  (`companion/jobs.py`; the kind check and the "one waiting" index widened in migration 0060, as
   `0025_story_memory_jobs.sql:4-18` did). It is asked for at the points where story memory is asked
   for: the first page read, a finished chapter, a chapter marked read, and a question
   (`companion/routes.py`), only while `HOSTED_PASSAGE_INDEX` is on and only when `_going` says
@@ -741,7 +741,7 @@ nights, as everything else does (`backups.py:39`).
 The web and the worker both restart with the new settings (the web asks for index runs, the
 worker runs them). A worker with `HOSTED_PASSAGE_INDEX` off never claims a `passage_index` job,
 so the daily purge, while the switch is off in its settings, deletes the ones left waiting. The
-migration has a rollback script (`backend/scripts/rollback_0059_passage_index.sql`), as every
+migration has a rollback script (`backend/scripts/rollback_0060_passage_index.sql`), as every
 migration since 0045 has. An image without the model works with the switches off. Merging deploys
 nothing; each deploy is the owner's to approve.
 
@@ -770,8 +770,8 @@ suite), stand-in models in tests, tests written with the code they test.
 2. **The evaluation, and the go/no-go.** `backend/scripts/passage_eval.py` (new),
    `backend/scripts/companion_eval_cases.json` (reworded and French cases). Baseline and in-memory
    results go into this record's "Built on" note. **Stop here if there is no gain.**
-3. **The index and its door.** `backend/app/hosted/schema/0059_passage_index.sql`,
-   `backend/scripts/rollback_0059_passage_index.sql`, `backend/app/hosted/tenant/grants.py`,
+3. **The index and its door.** `backend/app/hosted/schema/0060_passage_index.sql`,
+   `backend/scripts/rollback_0060_passage_index.sql`, `backend/app/hosted/tenant/grants.py`,
    `backend/app/hosted/tenant/export.py`, `backend/app/hosted/companion/passage_search.py` (new: the
    door's adapter and `passage_hits`, the seam step 5 calls); tests
    `backend/tests/hosted/test_passage_door_postgres.py` (new; every door case of section 11.3 on
