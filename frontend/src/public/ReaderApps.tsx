@@ -1,5 +1,7 @@
 import { ANDROID_STATUS, APPS_PATH, APP_STORE } from "./platforms";
 
+const screenSizes = "(max-width: 760px) min(40vw, 158px), min(18vw, 207px)";
+
 /** Shared by the welcome page and the static download guide, which also works when signed in. */
 export function ReaderApps({ title, intro, guide = false }: { title: string; intro: string; guide?: boolean }) {
   const Heading = guide ? "h1" : "h2";
@@ -25,9 +27,14 @@ export function ReaderApps({ title, intro, guide = false }: { title: string; int
         {!guide && <a className="ra-link" href={APPS_PATH}>How to switch devices <span aria-hidden="true">→</span></a>}
       </div>
       <div className="ra-screens">
-        <img width="576" height="1253" src="/apps/lib.webp" loading={guide ? "eager" : "lazy"}
+        <img width="576" height="1253" src="/apps/lib.webp"
+          srcSet="/apps/lib-small.webp 384w, /apps/lib.webp 576w" sizes={screenSizes}
+          loading={guide ? "eager" : "lazy"}
+          {...(guide ? { fetchpriority: "high" } : {})}
           alt="The Mothli library on iPhone with a selection of free classics" />
-        <img width="576" height="1253" src="/apps/detail.webp" loading={guide ? "eager" : "lazy"}
+        <img width="576" height="1253" src="/apps/detail.webp"
+          srcSet="/apps/detail-small.webp 384w, /apps/detail.webp 576w" sizes={screenSizes}
+          loading={guide ? "eager" : "lazy"}
           alt="Cast open beside Frankenstein, with a shortcut to Margaret’s last scene" />
       </div>
     </section>
