@@ -14,7 +14,7 @@ export function Moth({
   label,
   className = "",
   still = false,
-  tile = false,
+  strokeWidth = 2,
 }: {
   mood?: MothMood;
   size?: number;
@@ -22,7 +22,7 @@ export function Moth({
   label?: string;
   className?: string;
   still?: boolean;
-  tile?: boolean;
+  strokeWidth?: number;
 }) {
   const a11y = label
     ? { role: "img" as const, "aria-label": label }
@@ -30,12 +30,12 @@ export function Moth({
   return (
     <svg
       className={`moth moth--${mood}${still ? "" : " moth--alive"} ${className}`}
-      viewBox={tile ? "-23.29 -31.29 122.58 122.58" : "0 0 76 60"}
+      viewBox="0 0 76 60"
       width={size}
-      height={tile ? size : Math.round((size * 60) / 76)}
+      height={Math.round((size * 60) / 76)}
       fill="none"
       stroke="currentColor"
-      strokeWidth={tile ? 2.6 : 2}
+      strokeWidth={strokeWidth}
       strokeLinecap="round"
       strokeLinejoin="round"
       focusable="false"

@@ -1,9 +1,9 @@
 import "./MothliMark.css";
 import { Moth, type MothMood } from "./Moth";
 
-/** Headers use the app icon's square paper and inset. Other marks sit directly on the page. */
+/** Use the app icon’s ink weight, with the wings free to move beside the name. */
 export function MothliIcon({ size = 38 }: { size?: number }) {
-  return <Moth tile className="mothli-mark ml-brand-mark" size={size} />;
+  return <Moth strokeWidth={2.6} className="mothli-mark ml-brand-mark" size={size} />;
 }
 
 export function MothliMark({ className = "", mood = "idle", size = 36 }: { className?: string; mood?: MothMood; size?: number }) {

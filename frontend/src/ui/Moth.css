@@ -8,7 +8,8 @@
 
 .moth .moth-wing {
   transform-box: view-box;
-  transform-origin: 50% 50%;
+  /* The wings meet at x=38 in the drawing, regardless of the rendered size. */
+  transform-origin: 38px 30px;
 }
 
 /* alive: most of the time still, then a quick double flick of the wings, as moths do */
