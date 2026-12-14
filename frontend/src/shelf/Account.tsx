@@ -19,6 +19,7 @@ import { Icon } from "../ui/Icon";
 import { noteMothliJoined } from "../ui/mothliStanding";
 import { MothliRemembers } from "./MothliRemembers";
 import { PlanSheet } from "./PlanSheet";
+import { APPS_PATH } from "../public/platforms";
 import { PAGE_PATHS } from "../public/pages";
 import { TakeACopy } from "./TakeACopy";
 import { forgetPreviewMethods } from "./signInMethods";
@@ -363,6 +364,8 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
 
             {/* The public pages (ADR 0045 step 8), opened beside the sheet. */}
             <p className="ml-mem-quiet ml-account-pages">
+              <a href={APPS_PATH} target="_blank" rel="noopener">Mobile apps</a>
+              {" · "}
               <a href={PAGE_PATHS.terms} target="_blank" rel="noopener">Terms</a>
               {" · "}
               <a href={PAGE_PATHS.privacy} target="_blank" rel="noopener">Privacy</a>

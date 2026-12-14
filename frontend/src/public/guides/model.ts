@@ -52,14 +52,14 @@ export const SECTION_LEDES: Record<Section, string> = {
   guides:
     "Lost the plot? Forgotten a name? Find your way back into a book, get a spoiler-free recap or open your first EPUB.",
   compare:
-    "Which app suits the way you read? See how Mothli compares on spoilers, the books you can bring and what you’ll pay.",
+    "Which app suits the way you read? Compare the books you can bring, the devices you use, how each app handles spoilers and what you’ll pay.",
 };
 
 export const SECTION_DESCRIPTIONS: Record<Section, string> = {
   guides:
     "Guides to spoiler-free reading with Mothli: book recaps, character lists, reading EPUBs online and free classic books.",
   compare:
-    "Mothli compared with Kindle X-Ray, ChatGPT, BookPal, Readwise Reader and other AI reading companions: spoilers, your own books, price.",
+    "Compare Mothli on iPhone, iPad and the web with Kindle, ChatGPT, BookPal and more. Check supported books, spoiler controls, devices and costs.",
 };
 
 export const PATH_PATTERN = /^\/(guides|compare)\/[a-z0-9]+(-[a-z0-9]+)*$/;

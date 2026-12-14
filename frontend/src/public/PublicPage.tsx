@@ -12,6 +12,7 @@ import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
 import "./public.css";
+import { APPS_PATH } from "./platforms";
 import "./site.css";
 import { SiteHeader } from "./SiteHeader";
 import "./guides/guides.css";
@@ -113,6 +114,7 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
           <li><a href="/guides">Guides</a></li>
           <li><a href="/compare">Compare</a></li>
           <li><a href="/library">Free classics</a></li>
+          <li><a href={APPS_PATH}>Mobile apps</a></li>
         </ul>
       </nav>
       {known && <p>Mothli is run by {known.legal_name}.</p>}
