@@ -4,7 +4,7 @@
  * worked by public/site.js (`data-theme-toggle`), so it works on pages that run nothing else. */
 import { type ReactNode, useEffect, useState } from "react";
 import { APPS_PATH } from "./platforms";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon } from "../ui/MothliMark";
 
 export type SiteSection = "library" | "guides" | "compare" | "apps" | null;
 
@@ -45,7 +45,7 @@ export function SiteHeader({ current = null, app = false, signIn }: {
   signIn?: ReactNode;
 }) {
   const home = Boolean(signIn);
-  const brand = <><MothliMark size={40} /><span>Mothli</span></>;
+  const brand = <><MothliIcon size={40} /><span>Mothli</span></>;
   return (
     <header className={home ? "st-top lp-top" : "st-top"} data-site-top={!app || undefined}>
       {/* Keep the engraving’s ink colors at night. Only the white paper drops away. */}

@@ -7,7 +7,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { api } from "../api";
 import { Button } from "../ui/Button";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon } from "../ui/MothliMark";
 import { createThenEnter } from "./createAccount";
 import { METHOD_NAMES } from "./waysWords";
 import type { SignInMethod } from "../public/site";
@@ -102,7 +102,7 @@ export function WelcomeBack({ linked }: { linked: Linked }) {
     <div className="mothli-library ml-welcome">
       <header className="ml-top">
         <span className="ml-brand">
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </span>
       </header>

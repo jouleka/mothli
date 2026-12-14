@@ -2,7 +2,11 @@ const SHELL_CACHE = "litlet-shell-v3-mothli";
 // Existing offline libraries keep their owner-scoped cache identity across the rename.
 const OWNER_CACHE_PREFIX = "litlet-reader-owner-";
 // Not "/": for a visitor, that address is the front page written out by the server.
-const SHELL_ASSETS = ["/index.html", "/manifest.webmanifest", "/mothli-icon.svg", "/mothli-icon-192.png", "/mothli-icon-512.png", "/mothli-icon-180.png"];
+// Refresh these during install without evicting the reader's cached JS and CSS.
+const SHELL_ASSETS = [
+  "/index.html", "/manifest.webmanifest", "/favicon.ico", "/mothli-icon.svg?v=2",
+  "/mothli-icon-192.png?v=2", "/mothli-icon-512.png?v=2", "/mothli-icon-180.png?v=2",
+];
 let activeOwner = null;
 const OWNER = /^(local|[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12})$/i;
 

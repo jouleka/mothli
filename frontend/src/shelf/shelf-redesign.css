@@ -40,7 +40,6 @@
   font: italic 600 34px/1 var(--m-display);
   letter-spacing: -0.01em;
 }
-.ml-brand .moth { color: var(--m-ink); }
 .ml-top-tools { display: flex; align-items: center; gap: 4px 16px; }
 .ml-guide-toggle {
   min-height: 44px;

@@ -16,7 +16,7 @@ import { Button } from "../ui/Button";
 import { Errand } from "../ui/Errand";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon, MothliMark } from "../ui/MothliMark";
 import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupportedBookMessage } from "../import/bookFiles";
 import { readLastPassage, sinceLabel } from "../reader/lastPassage";
 import { shelfJourney } from "../reader/chapterPlace";
@@ -546,7 +546,7 @@ export function Shelf({
 
       <header className="ml-top">
         <a className="ml-brand" href="/" aria-label="Mothli home">
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </a>
         <h1 className="sr-only">Your library</h1>

@@ -10,7 +10,7 @@ import { BookCover } from "../shelf/Shelf";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
-import { MothliMark } from "../ui/MothliMark";
+import { MothliIcon } from "../ui/MothliMark";
 import {
   count,
   DATABASE_LINE,
@@ -980,7 +980,7 @@ export function ReadingHistory({
             onBack();
           }}
         >
-          <MothliMark className="ml-brand-mark" size={38} />
+          <MothliIcon />
           <span>Mothli</span>
         </a>
         <button type="button" className="fl-back" onClick={onBack}>
