@@ -5,6 +5,7 @@ Run by the image's build (deploy/Dockerfile, stage ``passage-models``), never by
     python scripts/passage_model_files.py --out /opt/mothli/passage-models
     python scripts/passage_model_files.py --out DIR --models all
     python scripts/passage_model_files.py --out DIR --from-dir CACHE   # no download
+    python scripts/passage_model_files.py --fetch-to CACHE              # download only
 
 For each model of the registry (``app/passage_models.py``) it takes the publisher's ONNX weights
 and the SentencePiece words, from the publisher's own Hugging Face repository at the pinned
@@ -13,8 +14,14 @@ or SHA-256 differs from the registry. It then saves the weights as ONNX external
 runtime maps them from disk instead of copying them, and writes ``manifest.json`` with the SHA-256
 of every file it made. The app checks every file against that manifest when it loads the model.
 
-Only ONNX and SentencePiece files are read: no pickle, no code from the repositories. Needs the
-``onnx`` package (the ``passage-model-files`` extra), which the running image does not have.
+``--fetch-to CACHE`` only downloads and checks the publishers' files into ``CACHE/<repo>/<path>``,
+the layout ``--from-dir`` reads, with the standard library alone: the image's build runs it in a
+stage of its own, so the download is kept in Docker's cache until the registry or this script
+changes, not every time the lock file does.
+
+Only ONNX and SentencePiece files are read: no pickle, no code from the repositories. Preparing
+needs the ``onnx`` package (the ``passage-model-files`` extra), which the running image does not
+have.
 """
 
 from __future__ import annotations
@@ -76,6 +83,20 @@ def _fetch(pinned: PinnedFile, into: Path, cache: Path | None) -> Path:
     return _checked(target, pinned)
 
 
+def fetch_to(model: PassageModel, cache: Path, source: Path | None = None) -> list[Path]:
+    """Save ``model``'s two publisher files, checked, as ``cache/<repo>/<path>`` (from
+    ``source``, laid out the same way, instead of downloading when given)."""
+    saved = []
+    for pinned in (model.weights, model.words):
+        target = cache / pinned.repo / pinned.path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=target.parent) as scratch:
+            fetched = _fetch(pinned, Path(scratch), source)
+            fetched.replace(target)
+        saved.append(target)
+    return saved
+
+
 def _external_data(source: Path, folder: Path) -> None:
     import onnx
 
@@ -117,7 +138,10 @@ def prepare(model: PassageModel, out: Path, cache: Path | None) -> Path:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--out", type=Path, default=None,
+                        help="where to write the prepared model folders")
+    parser.add_argument("--fetch-to", type=Path, default=None,
+                        help="only download and check the publishers' files, into this folder")
     parser.add_argument("--models", default=DEFAULT_MODEL,
                         help="PASSAGE_MODEL values separated by commas, or 'all'")
     parser.add_argument("--from-dir", type=Path, default=None,
@@ -128,6 +152,13 @@ def main(argv: list[str] | None = None) -> int:
     unknown = [key for key in keys if key not in MODELS]
     if unknown or not keys:
         parser.error("unknown model: " + ", ".join(unknown or ["(none)"]))
+    if (args.out is None) == (args.fetch_to is None):
+        parser.error("give one of --out and --fetch-to")
+    if args.fetch_to is not None:
+        for key in keys:
+            for path in fetch_to(MODELS[key], args.fetch_to, args.from_dir):
+                print(f"{key}: {path}")
+        return 0
     args.out.mkdir(parents=True, exist_ok=True)
     for key in keys:
         folder = prepare(MODELS[key], args.out, args.from_dir)

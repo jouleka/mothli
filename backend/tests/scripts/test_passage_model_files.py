@@ -45,3 +45,34 @@ def test_files_come_only_from_the_publishers_repositories(tmp_path) -> None:
                                   f"{item.revision}/{item.path}")
     with pytest.raises(SystemExit):
         script.main(["--out", str(tmp_path / "out"), "--models", "someone/else"])
+
+
+def test_fetching_alone_lays_the_files_out_as_from_dir_reads_them(tmp_path, monkeypatch) -> None:
+    """The image's download stage (``--fetch-to``) feeds the prepare stage (``--from-dir``):
+    the break it catches is a layout the second cannot read, or an unchecked file kept."""
+    words, weights = b"pieces", b"weights"
+    model = MODELS["intfloat/multilingual-e5-small"]
+    pinned_words = dataclasses.replace(model.words, sha256=hashlib.sha256(words).hexdigest(),
+                                       size=len(words))
+    pinned_weights = dataclasses.replace(model.weights,
+                                         sha256=hashlib.sha256(weights).hexdigest(),
+                                         size=len(weights))
+    fake = dataclasses.replace(model, words=pinned_words, weights=pinned_weights)
+    monkeypatch.setitem(script.MODELS, "intfloat/multilingual-e5-small", fake)
+    source = tmp_path / "source"
+    for pinned, data in ((pinned_words, words), (pinned_weights, weights)):
+        (source / pinned.repo / pinned.path).parent.mkdir(parents=True, exist_ok=True)
+        (source / pinned.repo / pinned.path).write_bytes(data)
+    assert script.main(["--fetch-to", str(tmp_path / "cache"), "--from-dir", str(source),
+                        "--models", "intfloat/multilingual-e5-small"]) == 0
+    for pinned, data in ((pinned_words, words), (pinned_weights, weights)):
+        assert (tmp_path / "cache" / pinned.repo / pinned.path).read_bytes() == data
+        assert script._fetch(pinned, tmp_path, tmp_path / "cache").read_bytes() == data
+    (source / pinned_words.repo / pinned_words.path).write_bytes(b"altered")
+    with pytest.raises(SystemExit, match="differs from the registry"):
+        script.main(["--fetch-to", str(tmp_path / "again"), "--from-dir", str(source),
+                     "--models", "intfloat/multilingual-e5-small"])
+    assert not (tmp_path / "again" / pinned_words.repo / pinned_words.path).exists()
+    for both in (["--out", "x", "--fetch-to", "y"], []):
+        with pytest.raises(SystemExit):
+            script.main(both)
