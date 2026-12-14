@@ -290,7 +290,7 @@ async def plan_response(request: Request, owner: OwnerId,
                                 store_clients(request.app.state), owner.value,
                                 guard=store_guard(request.app.state))
     bearer = session is not None and session.via == "bearer"
-    if refresh and settings.polar_api_key and not bearer:
+    if refresh and settings.polar_api_key:
         await run_in_threadpool(_recover_purchase, _billing_dsn(request), polar_api(request),
                                 owner.value, settings.polar_prices())
     payload = await run_in_threadpool(read_plan, settings, owner.value)
@@ -298,14 +298,6 @@ async def plan_response(request: Request, owner: OwnerId,
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)
-    # Shipped iOS/Android builds use this legacy wire value to mean "managed on web".
-    # Never expose web checkout or web management to bearer sessions.
-    if bearer:
-        if payload["paid_by"] == "polar":
-            payload["paid_by"] = "paddle"
-        for source in payload["sources"]:
-            if source["provider"] == "polar":
-                source["provider"] = "paddle"
     offer = settings.polar_checkout_enabled and not bearer and not store_held and not payload["subscribed"]
     return JSONResponse({**payload, "manage": settings.polar_api_key is not None and not bearer,
                          "checkout": {"provider": "polar"} if offer else None,

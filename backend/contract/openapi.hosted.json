@@ -990,7 +990,6 @@
                 "enum": [
                   "gift",
                   "polar",
-                  "paddle",
                   "apple",
                   "google"
                 ],
@@ -1131,7 +1130,6 @@
             "enum": [
               "gift",
               "polar",
-              "paddle",
               "apple",
               "google"
             ],

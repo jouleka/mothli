@@ -1,12 +1,12 @@
 # ADR 0058 — One plan, bought on the web or in the apps
 
-**Status:** Accepted (2026-12-05). Extends ADR 0045 (the paid plan through Paddle), ADR 0046
+**Status:** Accepted (2026-12-05). Extends ADR 0045 (the paid plan through Polar), ADR 0046
 (no free weeks) and ADR 0047 (the iPhone and Android apps, which until now sold nothing).
 
 ## Context
 
 The apps must sell the plan through their stores: Apple's in-app purchase and Google Play
-Billing. The owner's rule: **one plan**. Bought on the web (Paddle), in the iPhone app (Apple) or
+Billing. The owner's rule: **one plan**. Bought on the web (Polar), in the iPhone app (Apple) or
 in the Android app (Google), it is the same plan, at the same prices, and works everywhere the
 reader signs in. Version 1 is plain: a subscription stays with the account it was bought for,
 there is no refund-abuse machinery, no block list and no store webhook. Refunds, expiries and
@@ -16,13 +16,13 @@ renewals are learned by asking the stores again, every hour and on demand.
 
 ### 1. One answer to "does this reader pay?"
 
-`reader_plan_state(reader)` (migration 0054) stays the one function every gate asks: the routes,
+`reader_plan_state(reader)` (migrations 0054 and 0057) stays the one function every gate asks: the routes,
 the spend check, the worker's claim, the operator's commands. It now also answers `paying`
 while the reader has a store subscription that gives access, and `paid_by` may be `apple` or
-`google`. The label's order: a gift that lasts today; then a live Paddle plan; then the store
+`google`. The label's order: a gift that lasts today; then a live Polar plan; then the store
 whose subscription lasts longest (Apple before Google when they end together). A reader who
 only ever had a store plan and lost it is `ended` with why `plan`. The larger first paid month
-(ADR 0045 section 4) stays Paddle's alone.
+(ADR 0045) stays Polar's alone.
 
 A store subscription gives access while its status is `active` or `grace` (the store's own
 grace period: Apple's status 4, Google's `IN_GRACE_PERIOD`) and its `period_ends_at` plus
@@ -32,7 +32,7 @@ before the old period's end is acted on.
 `retrying` gives no access. It is Apple's billing retry period (status 3) and Google's account
 hold (`ON_HOLD`): the paid time and any grace are over and the store goes on trying the card,
 for up to 60 days. Both stores say such a subscription gives nothing, and Mothli follows them.
-(A first version of this change kept access for those 60 days, as Paddle's `past_due` does;
+(A first version of this change kept access for those 60 days, as Polar's `past_due` does;
 that was a mistake in the change, never a decision of the owner's, and was corrected before
 anything was deployed.) The row is still listed among the plan's `sources`, with `retrying`
 true, no next date, and `renews` as the store says, so the apps can say the last payment did
@@ -173,7 +173,7 @@ Real-time developer notifications and App Store Server Notifications are not use
   pays for nothing: its seller, kind, whether it renews, its next date, whether a payment is being
   retried, and where it is managed) and, for an app's session where its platform's store is
   switched on, `store` (what both stores sell here, the account's binding token, and whether
-  the app may sell now: not while the reader pays through Paddle or a store, has not said yes
+  the app may sell now: not while the reader pays through Polar or a store, has not said yes
   to the AI question, or is waiting to be erased). A browser is never given `store`. While a
   store plan is live, and while a store still retries the payment of one set to renew, the
   browser is offered no checkout (`checkout` is null) and `POST /api/billing/checkout`
@@ -327,7 +327,7 @@ Mothli cannot end an App Store subscription for a reader, and version 1 does not
 API to end one either. Asking to delete cancels nothing in a store. The app is told which
 store still renews and when (`sources` on the plan and on `GET /api/billing/ending`, with
 `manage_at`), and tells the reader to cancel there. The purge **does not wait** for a store
-subscription as it waits for a Paddle plan that still renews: Mothli could never make a store
+subscription as it waits for a Polar plan that still renews: Mothli could never make a store
 stop, so waiting could be for ever. After the 30 days the account is erased with its rows,
 whatever the store still charges; the subscription then belongs to no account here, and if the
 same person signs up again their app can send it to the new account. While the account waits
@@ -374,7 +374,7 @@ would stop the site. The operator runs the check before restarting.
   Google, no count of refunds, no block list.
 - **Price and product changes.** Each plan is one product per store. Changing a product id in
   the settings ends every subscription bought under the old one at its next check (the store
-  no longer answers with one of Mothli's products); a second id per plan, as Paddle's prices
+  no longer answers with one of Mothli's products); a second id per plan, as Polar's prices
   have, is not built. A reader who changes plan inside a store (Google issues a new purchase
   token) is seen when the app sends the new purchase, and the old token's row goes then
   (section 3).
@@ -382,7 +382,7 @@ would stop the site. The operator runs the check before restarting.
 - **Online revocation checks** of Apple's certificates.
 - **Stopping a second plan bought outside Mothli's screens.** The apps and the web each refuse
   to sell to a reader who already pays, but a store's own screens can resubscribe a reader who
-  also pays through Paddle. Both then run; it is settled by a refund.
+  also pays through Polar. Both then run; it is settled by a refund.
 
 ## Consequences
 

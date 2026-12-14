@@ -13,7 +13,7 @@ they use on the web, and call the same API. Hosted Mothli was browser-only: one 
 Auth0 client, `client_secret_basic`, sessions carried only by the `__Host-litlet-session` cookie,
 and every write protected by the double-submit CSRF token (ADR 0020). An app cannot hold a
 client secret, has no use for cookies, and must not be able to reach what only the web may do
-(Paddle's checkout, cancel, keep and portal, SEC A1). Old app builds stay installed for months
+(Polar's checkout, cancel, keep and portal, SEC A1). Old app builds stay installed for months
 after the API moves on.
 
 ## Decision
@@ -103,7 +103,7 @@ its reader through one of:
 | --- | --- | --- |
 | `_owner` | cookie or bearer | reads (GET) |
 | `_writer_owner` (`_writer_mothli` for the gated three) | cookie + CSRF, or bearer | every write the apps need |
-| `_cookie_csrf_owner` | cookie + CSRF; bearer is `403 web_only` | Paddle's checkout, cancel, keep, portal |
+| `_cookie_csrf_owner` | cookie + CSRF; bearer is `403 web_only` | Polar's checkout, cancel, keep, portal |
 | `_recent_bearer_writer_owner` | as `_writer_owner`; a bearer session's `authenticated_at` (the provider's `auth_time`) must be within `RECENT_AUTH_SECONDS` (600), else `403 reauth_required` | `POST /api/account/delete` |
 | `_bearer_owner`, `_bearer_owner_any_state` | bearer; cookie is `403 app_only` | store billing (billing's ADR 0048) |
 
@@ -114,7 +114,7 @@ ever be added for `/api/*`: a browser cannot send `Authorization` across origins
 `tests/hosted/test_credential_policy.py` walks every mounted route's dependency tree against a
 declared table and sends every credential combination to every route; an undeclared route fails,
 and a state-changing route can be declared public or any-state only from a reviewed list
-(Paddle's webhook, the three native sign-in routes; logout and keep).
+(Polar's webhook, the three native sign-in routes; logout and keep).
 
 ### 5. Old builds: `X-Mothli-Client` and HTTP 426
 
@@ -261,7 +261,7 @@ the document; the consent routes describe their answer and their 422.
 - **ADR 0041 part 8.** Deleting the account with a bearer session needs the provider's `auth_time`
   within `RECENT_AUTH_SECONDS`; otherwise `403 reauth_required`, and the app runs a step-up
   sign-in (`max_age: 0`) first, which an old build may also do (the
-  deletion also schedules the Paddle cancel, so a stolen token must not reach it). The web is
+  deletion also schedules the Polar cancel, so a stolen token must not reach it). The web is
   unchanged. A bearer session of a deleting account gets the pending-deletion refusal on every
   reader route, as a cookie does; session, logout, keep, export and ending stay open to it.
 - **ADR 0045 step 5.** Decided here, built with the consent step (R6): consent is checked before
@@ -273,7 +273,7 @@ Built (R1 to R4): parts 1 to 6; (R6) part 7; (R5) part 8. Not yet: identity list
 `intent` on the web attempt), removing (and its grants), notices in `/api/auth/session` and "sign out everywhere"
 (R7, gated on the staging test that the web and native clients receive the same `sub`; Plan B is a
 signed `https://mothli.com/user_id` claim); the web's consent screen, then
-`AI_CONSENT_REQUIRED_ON_WEB=true` (R6b), with Paddle's checkout refusing without consent from then
+`AI_CONSENT_REQUIRED_ON_WEB=true` (R6b), with Polar's checkout refusing without consent from then
 on; store billing (R8, ADR 0048), whose `store/prepare` refuses without consent; response
 descriptions for the routes that have none. `POST /api/auth/native/start` accepts only `sign_in` until R7.
 
@@ -304,9 +304,9 @@ session but never pass a CSRF check, and the rollback script revokes them.
 - **Look-alike apps (T9).** A malicious app rendering Auth0 in its own WebView can obtain a native
   ID token for a reader who signs in with Apple inside it (Google refuses embedded user agents).
   Accepted for v1 pending the owner; app attestation is the first item after launch. A stolen
-  session cannot reach Paddle, delete the account without a fresh sign-in, or (R7) add a way to
+  session cannot reach Polar, delete the account without a fresh sign-in, or (R7) add a way to
   sign in.
-- **A stolen app token** stays usable (except for Paddle and deletion) until it expires or the
+- **A stolen app token** stays usable (except for Polar and deletion) until it expires or the
   account is deleted; "sign out everywhere" comes with R7, until then an operator can revoke app
   sessions with one SQL statement (runbook 4e).
 - **One credential per request** means a browser that sends any `Authorization` header with its

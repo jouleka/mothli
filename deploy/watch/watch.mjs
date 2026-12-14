@@ -8,7 +8,7 @@
 //   MAIL_FROM    the sender, an address on the domain whose Email Routing is on
 //   MAIL_TO      the owner's inbox, a verified destination address in Email Routing
 //   WATCH_TOKEN  the secret the server sends with each report (MOTHLI_WATCH_TOKEN in deploy/.env)
-//   JOBS_OFF     optional: jobs not watched, comma separated, for example "paddle-check"
+//   JOBS_OFF     optional: jobs not watched, comma separated, for example "polar-check"
 // Bindings: STATE (one KV namespace), EMAIL (send_email).
 
 const MINUTE = 60 * 1000;
@@ -35,7 +35,7 @@ export const JOBS = {
     read: 'step 4a, "Erasing deleted accounts" (and "Deleting an account while paying" if an ' +
       "account is waiting on Polar)",
   },
-  "paddle-check": {
+  "polar-check": {
     silentAfter: 3 * HOUR,
     what: "the hourly Polar check",
     itself: "the hourly Polar check",

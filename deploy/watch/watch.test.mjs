@@ -78,10 +78,10 @@ test("the site: what counts as ready", () => {
 // ---- Reports -------------------------------------------------------------------------------------
 
 test("a failure emails at once, then at most every 6 hours, then once when it works again", () => {
-  let state = decideReport("paddle-check", null, "ok", "", T0).next;
+  let state = decideReport("polar-check", null, "ok", "", T0).next;
   const mails = [];
   for (let h = 1; h <= 8; h += 1) {
-    const d = decideReport("paddle-check", state, "fail", "checked 3, changed 0, failed 1", T0 + h * HOUR);
+    const d = decideReport("polar-check", state, "fail", "checked 3, changed 0, failed 1", T0 + h * HOUR);
     if (d.mail) mails.push(d.mail);
     state = d.next;
   }
@@ -89,9 +89,9 @@ test("a failure emails at once, then at most every 6 hours, then once when it wo
   assert.equal(mails[0].subject, "Mothli: the hourly Polar check failed");
   assert.match(mails[0].text, /tail -n 5 deploy\/backups\/polar-check\.log/);
   assert.match(mails[1].text, /failing since 2026-11-24 04:00 UTC \(6 hours ago\)/);
-  const back = decideReport("paddle-check", state, "ok", "", T0 + 9 * HOUR);
+  const back = decideReport("polar-check", state, "ok", "", T0 + 9 * HOUR);
   assert.equal(back.mail.subject, "Mothli: the hourly Polar check works again");
-  assert.equal(decideReport("paddle-check", back.next, "ok", "", T0 + 10 * HOUR).mail, null);
+  assert.equal(decideReport("polar-check", back.next, "ok", "", T0 + 10 * HOUR).mail, null);
 });
 
 test("a failed backup says what the log said and the command to look", () => {
@@ -140,9 +140,9 @@ test("quiet jobs: 26 hours for backup and purge, 3 for the Polar check, once a d
   assert.equal(decideSilence("purge", purge, T0 + 25 * HOUR), null);
   assert.ok(decideSilence("purge", purge, T0 + 26 * HOUR));
 
-  const polar = decideReport("paddle-check", null, "ok", "", T0).next;
-  assert.equal(decideSilence("paddle-check", polar, T0 + 2 * HOUR), null);
-  assert.ok(decideSilence("paddle-check", polar, T0 + 3 * HOUR));
+  const polar = decideReport("polar-check", null, "ok", "", T0).next;
+  assert.equal(decideSilence("polar-check", polar, T0 + 2 * HOUR), null);
+  assert.ok(decideSilence("polar-check", polar, T0 + 3 * HOUR));
 
   const sweep = decideReport("sweep-pending", null, "ok", "", T0).next;
   assert.equal(decideSilence("sweep-pending", sweep, T0 + 2 * HOUR), null);
@@ -236,15 +236,15 @@ test("the Worker answers 404 with nothing to everything but a report with the to
 });
 
 test("the Worker records a report, emails a failure, and stays quiet for a job switched off", async () => {
-  const { env, sent, store } = fakeEnv({ JOBS_OFF: "paddle-check" });
+  const { env, sent, store } = fakeEnv({ JOBS_OFF: "polar-check" });
   assert.equal((await watch.fetch(post("/report/backup/fail", TOKEN, "BACKUP FAILED while x"), env)).status, 204);
   assert.equal(sent.length, 1);
   assert.equal(sent[0].to, "owner@site.example");
   assert.equal(sent[0].from, "watch@site.example");
   assert.ok(store.has("job:backup"));
-  assert.equal((await watch.fetch(post("/report/paddle-check/fail", TOKEN), env)).status, 204);
+  assert.equal((await watch.fetch(post("/report/polar-check/fail", TOKEN), env)).status, 204);
   assert.equal(sent.length, 1);
-  assert.ok(!store.has("job:paddle-check"));
+  assert.ok(!store.has("job:polar-check"));
 });
 
 test("the Worker's cron run: down twice is one email, and a lost email does not stop the run", async (t) => {

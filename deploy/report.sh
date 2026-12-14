@@ -3,7 +3,7 @@
 # how Mothli tells you something is wrong"):
 #   deploy/report.sh backup -- deploy/backup.sh
 #   deploy/report.sh purge -- docker compose -f deploy/compose.yaml run --rm purge
-#   deploy/report.sh paddle-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.polar_check
+#   deploy/report.sh polar-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.polar_check
 #   deploy/report.sh sweep-pending -- docker compose -f deploy/compose.yaml run --rm identity-ops python -m app.hosted.identities sweep-pending
 #   deploy/report.sh notice-mail -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.notice_mail
 #   deploy/report.sh store-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check
@@ -18,14 +18,14 @@
 set -uo pipefail
 
 if [ "$#" -lt 3 ] || [ "$2" != "--" ]; then
-  echo "usage: deploy/report.sh backup|purge|paddle-check|sweep-pending|notice-mail|store-check -- COMMAND [ARGS...]" >&2
+  echo "usage: deploy/report.sh backup|purge|polar-check|sweep-pending|notice-mail|store-check -- COMMAND [ARGS...]" >&2
   exit 2
 fi
 job=$1
 shift 2
 case "$job" in
-  backup | purge | paddle-check | sweep-pending | notice-mail | store-check) ;;
-  *) echo "report.sh: unknown job '$job' (backup, purge, paddle-check, sweep-pending, notice-mail or store-check)" >&2; exit 2 ;;
+  backup | purge | polar-check | sweep-pending | notice-mail | store-check) ;;
+  *) echo "report.sh: unknown job '$job' (backup, purge, polar-check, sweep-pending, notice-mail or store-check)" >&2; exit 2 ;;
 esac
 
 env_file="$(cd "$(dirname "$0")" && pwd)/.env"
@@ -71,7 +71,7 @@ else
       elif grep -Eq 'unfinished [1-9]' "$work/output"; then
         reason="some accounts or book files could not be finished; the next run tries again"
       fi ;;
-    paddle-check)
+    polar-check)
       line=$(grep -Eo 'checked [0-9]+, changed [0-9]+, failed [0-9]+' "$work/output" | tail -n 1)
       [ -n "$line" ] && reason=$line ;;
     sweep-pending)

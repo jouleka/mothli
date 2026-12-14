@@ -89,7 +89,7 @@ by the sign-in role).
 This rests on the operator's provider adding its own header on receipt (RFC 8601 section 5); a
 message it delivers with none has only the sender's, so the runbook has the operator check their
 provider's header, and the whole check, once with a real reply before the first real use. Then
-the one code path of the reader's own route: `delete_owner_account` (the owed Paddle cancel, the
+the one code path of the reader's own route: `delete_owner_account` (the owed web cancel, the
 reader's jobs, the mark) or `restore_account`, audited `account.delete` / `account.restore` with
 `reason_code` `operator`. Five refused tries spend the code.
 

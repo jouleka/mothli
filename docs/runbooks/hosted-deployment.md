@@ -450,9 +450,11 @@ Stop the old web and worker before applying it because the column names change. 
 3. Verify unsigned POSTs return 403, signed deliveries succeed and /api/site shows both prices.
    Set POLAR_CHECKOUT_ENABLED=true and recreate the web service. Turning only this flag off
    pauses new sales while preserving management and renewals. Confirm checkout and the portal.
-4. Run app.hosted.polar_check hourly for reconciliation. Keep the existing watcher job key
-   (paddle-check) for continuity. Shipped native clients also use a legacy provider code for web
-   purchases. Neither compatibility value invokes the former payment processor.
+4. Run `app.hosted.polar_check` hourly and report it as `polar-check`. Deploy the
+   watcher and update the matching cron entry together. Check the first successful report.
+5. Confirm the same account sees the same active plan on the web and both apps. A web
+   subscription must suppress store purchases and a store subscription must suppress web
+   checkout. Verify that a second account remains unchanged.
 
 ## 4d. The public pages: who runs Mothli, the terms, privacy, refunds and contact
 
@@ -1472,7 +1474,7 @@ Node.js and a bash terminal: on Windows, Git Bash), in the Mothli folder.
    `SITE_URL`: `https://YOURDOMAIN`. `MAIL_FROM`: any address at your domain, for example
    `alerts@YOURDOMAIN` (it needs no mailbox). `MAIL_TO`: your verified inbox. While Polar's API
    key is not in yet (step 4c), also `npx wrangler@4 secret put JOBS_OFF` with the value
-   `paddle-check` (later: Cloudflare > Workers & Pages > mothli-watch > Settings > Variables and
+   `polar-check` (later: Cloudflare > Workers & Pages > mothli-watch > Settings > Variables and
    Secrets, and delete `JOBS_OFF`). Then `npx wrangler@4 logout`.
 5. On the server, give it the watcher's address of step 2 (it asks for it):
    ```

@@ -8,15 +8,15 @@ speak of the free weeks, and steps 1, 2, 5 and 6 as built. Everything else in AD
 
 The two free weeks are removed completely. Reading stays free, always. Talking with Mothli (the
 chat in a book, the home chat, the cast, a person's card, "Story so far" and what Mothli has said)
-needs the plan from the first question: a gift from the owner, or a live Paddle plan.
+needs the plan from the first question: a gift from the owner, or a live web plan.
 
 ## What replaced each part
 
 - **The states.** A reader is `new` (has never had a plan or a gift), `paying` (a gift that lasts
-  today, or a live Paddle plan, exactly as before) or `ended` (had a plan or a gift and it stopped;
+  today, or a live web plan, exactly as before) or `ended` (had a plan or a gift and it stopped;
   why `plan`). `free`, and the whys `time` and `ceiling`, are gone. A reader who was in their free
   weeks, or past them, and never had a plan or a gift, is `new`. A gift ended with the command's
-  `--end` leaves no date behind, so that account is `new` again unless it has had a Paddle plan;
+  `--end` leaves no date behind, so that account is `new` again unless it has had a web plan;
   a gift that runs out keeps its date and the account is `ended`. Either way Mothli is closed to
   it until it pays.
 - **The gate.** Every gated route refuses a `new` reader exactly as it refused an `ended` one:
