@@ -1035,11 +1035,51 @@ async function namesOnScreen(page: any, device: Device) {
   return found;
 }
 
+/** Exercise the mobile host's desktop margins and resize during the turn animation. */
+async function desktopTurns(browser: any, fixture: Fixture) {
+  const result = await hostRun(browser, fixture, {
+    name: "desktop turns", bookmark: 5, steps: [{ open: true, settle: 800 }, { close: true }],
+  }, {
+    device: { name: "desktop", width: 820, height: 960, scale: 2 }, tapZones: true,
+    onPage: async (page, _notes, client, seen) => {
+      const position = () => seen.filter((e) => e.type === "relocate").at(-1)?.payload;
+      const next = () => client.command("turn", { direction: "next" });
+      await page.mouse.click(815, 480);
+      await sleep(500);
+      if (position()?.geometry?.page !== 2) throw Error("right margin failed to turn exactly once");
+      await page.keyboard.press("ArrowRight");
+      await sleep(500);
+      if (position()?.geometry?.page !== 3) throw Error("right arrow failed to turn exactly once");
+      await next();
+      const turn = next();
+      await sleep(115);
+      await page.setViewportSize({ width: 1366, height: 1060 });
+      await turn;
+      await sleep(800);
+      const view = await paginatorState(page);
+      const spread = view.start / view.size;
+      if (Math.abs(spread - Math.round(spread)) > 0.01) throw Error("partially visible columns after resize");
+      await page.setViewportSize({ width: 820, height: 960 });
+      await sleep(800);
+      if (position()?.geometry?.page !== 5) throw Error("resize lost the target page");
+      await Promise.all([next(), next()]);
+      if (position()?.geometry?.page !== 7) throw Error("rapid turns lost a page");
+    },
+  });
+  const errors = result.events.filter((e) => e.startsWith("error"));
+  if (errors.length) throw Error(errors.join("\n"));
+}
+
 async function touchLab(launchers: Record<string, any>) {
   const bytes = readFileSync(join(options.fixtures, "frankenstein.epub"));
   const fixture: Fixture = { name: "frankenstein", bytes, atoms: goldenManifest(bytes).atoms };
   for (const engine of options.engines) {
     const browser = await launchers[engine].launch({ headless: true });
+    if (process.env.TOUCH_LAB_DESKTOP) {
+      try { await desktopTurns(browser, fixture); }
+      finally { await browser.close(); }
+      continue;
+    }
     for (const device of DEVICES) {
       const log = (line: string) => console.log(`${engine} ${device.name}: ${line}`);
       if (process.env.TOUCH_LAB_RESTORE !== undefined) {
