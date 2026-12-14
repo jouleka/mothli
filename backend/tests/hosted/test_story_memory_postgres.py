@@ -48,6 +48,7 @@ from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
 from app.hosted.tenant.grants import (
     TENANT_TABLE_PRIVILEGES,
     WORKER_TABLE_PRIVILEGES,
+    purge_column_grants,
     purge_grants,
 )
 from app.hosted.tenant.models import OwnerId
@@ -598,7 +599,8 @@ def test_removing_the_book_and_erasing_the_account_leave_no_memory_row(
         tables = purge_grants(owner_tables(conn))
         conn.execute("UPDATE users SET status='deleting',erase_after=now()-interval '1 day'"
                      " WHERE id=%s", (owner,))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as purge_dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as purge_dsn:
         assert purge_account(PostgresAccountPurge(purge_dsn), app.state.object_storage, owner)
     assert no_memory_of_their_own(database, owner)
     assert book_memory(database, edition) == built

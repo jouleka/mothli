@@ -176,10 +176,30 @@ def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_probation_open
 
 def _story_memory(request: Request, owner_id: OwnerId, book: str) -> None:
     """Ask for the book's story memory (ADR 0044 section 3), for every hosted reader's book,
-    whichever way the file came, while story memory is on. Not waited for: the run decides how
+    whichever way the file came, while story memory is on; and, at the same moments, for its
+    passage index while that is on (ADR 0060 section 10). Not waited for: each run decides how
     far to build, and builds nothing before the reader has read a page."""
-    if request.app.state.settings.hosted_story_memory:
+    settings = request.app.state.settings
+    if settings.hosted_story_memory:
         StoryMemoryQueue(request.app.state.companion_dsn, owner_id).ensure(book)
+    if settings.hosted_passage_index:
+        # Imported here: with the switch off, nothing of the passage index is loaded.
+        from app.hosted.companion.passage_index import PassageIndexQueue
+
+        PassageIndexQueue(request.app.state.companion_dsn, owner_id).ensure(book)
+
+
+def _passages(request: Request, owner_id: OwnerId, book: str):
+    """The in-book reply's passage-index lookup for this reader's book while
+    ``HOSTED_PASSAGE_SEARCH`` is on (ADR 0060 section 7), else None: the reply is today's."""
+    settings = request.app.state.settings
+    if not settings.hosted_passage_search:
+        return None
+    # Imported here: with the switch off, nothing of the passage index is loaded.
+    from app.hosted.companion.passage_search import reply_passages
+
+    return reply_passages(request.app.state.companion_dsn, owner_id, book, settings=settings,
+                          embedder=getattr(request.app.state, "passage_embedder", None))
 
 
 def _finished(request: Request, owner_id: OwnerId, book: str) -> None:
@@ -234,7 +254,8 @@ def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
     catalog, source, settings = _bound(request, owner_id)
     book = str(book_id)
     try:
-        held = catalog.get_book(book) if settings.hosted_story_memory and not body.skimmed else None
+        asks = settings.hosted_story_memory or settings.hosted_passage_index
+        held = catalog.get_book(book) if asks and not body.skimmed else None
         first = held is not None and not catalog.has_read_page(book,
                                                                incarnation=held["incarnation"])
         finished = record_page(book, body.start, body.end, catalog, settings, source,
@@ -349,7 +370,8 @@ def ask_the_book_stream(book_id: uuid.UUID, body: AskRequest, request: Request,
         events = stream_read_prefix(str(book_id), body, catalog, store, settings,
                                     request.app.state.platform_client, source,
                                     notes_builder=_notes_queue(request, owner_id),
-                                    recollector=_recollector(request, owner_id))
+                                    recollector=_recollector(request, owner_id),
+                                    passages=_passages(request, owner_id, str(book_id)))
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     return StreamingResponse(

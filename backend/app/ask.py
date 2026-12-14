@@ -180,6 +180,8 @@ MAX_ASK_SCAN_CHARS = 8_000_000
 MAX_ASK_SCAN_CHAPTERS = 4096
 ASK_PASSAGE_CHARS = PASSAGE_CHARS
 _CANDIDATE_LIMIT = 64
+# The most meaning hits a caller may ask ``retrieve_ask_sources`` to read (``semantic_limit``).
+MAX_SEMANTIC_HITS = 10
 _QUESTION_WORDS = frozenset({"why", "how", "please", "explain", "describe", "tell"})
 
 
@@ -376,8 +378,13 @@ def retrieve_ask_sources(
     prefer_recent: bool = True,
     known_names: Iterable[str] = (),
     lead_names: Iterable[str] = (),
+    semantic_limit: int = 6,
 ) -> list[dict[str, Any]]:
     """Fuse full completed-text lexical windows with independently ranked semantic hits.
+
+    At most ``semantic_limit`` of ``semantic_hits`` are read, in their order (6 unless a caller
+    says otherwise; hosted mode's in-book reply with the passage index passes 10: ADR 0060
+    section 7). Each one is still checked against the read text below, whatever the number.
 
     Passages rank first by the names they share, then by the words. ``lead_names`` are the names
     the latest question asks about (see ``book_names_in``). Given, only they count as names, and
@@ -390,6 +397,9 @@ def retrieve_ask_sources(
     Returned text is precisely the excerpt scored here, synthesized from, judged, and cited publicly.
     """
     limit = 24 if candidate_pool else max(0, min(int(limit), 6))
+    if isinstance(semantic_limit, bool) or not isinstance(semantic_limit, int) or not (
+            0 <= semantic_limit <= MAX_SEMANTIC_HITS):
+        raise ValueError(f"semantic_limit must be an int from 0 to {MAX_SEMANTIC_HITS}")
     if not limit or bookmark <= 0:
         return []
     # Words are matched with the accents off their Latin letters: a reader types "Adelaida" for
@@ -487,7 +497,7 @@ def retrieve_ask_sources(
     # zero-word-overlap paraphrases that semantic retrieval is meant to find. Verify each against
     # the same completed raw chapter before exposing it, including legacy prefix-only indexes.
     for rank, (_score, text, ordinal, chapter_key) in enumerate(semantic_hits):
-        if rank >= 6:
+        if rank >= semantic_limit:
             break
         if 0 < int(ordinal) <= bookmark:
             normalized = " ".join((text or "").split())[:ASK_PASSAGE_CHARS]

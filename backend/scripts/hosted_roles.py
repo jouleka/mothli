@@ -40,6 +40,7 @@ from app.hosted.tenant.grants import (  # noqa: E402
     STORE_STATE_COLUMNS,
     BILLING_FUNCTION_PRIVILEGES,
     BILLING_TABLE_PRIVILEGES,
+    PURGE_COLUMN_UPDATES,
     PURGE_OTHER_TABLE_PRIVILEGES,
     TENANT_FUNCTION_PRIVILEGES,
     TENANT_TABLE_PRIVILEGES,
@@ -115,7 +116,8 @@ class Role:
     # worker reads when a reader signed up (ADR 0045 step 6) and nothing else of ``users``.
     columns: dict[str, frozenset[str]] = field(default_factory=dict)
     # UPDATE of some columns of a table and of no other column, {table: columns}: the
-    # identity_ops role ends a session and answers a notice, and nothing else (ADR 0055).
+    # identity_ops role ends a session and answers a notice, and nothing else (ADR 0055); the
+    # purge marks a passage set nobody holds (ADR 0060).
     column_updates: dict[str, frozenset[str]] = field(default_factory=dict)
 
 
@@ -133,9 +135,9 @@ RUNTIME_ROLES: tuple[Role, ...] = (
     Role("operator", "MOTHLI_DB_OPERATOR_PASSWORD", True, OPERATOR_TABLE_PRIVILEGES,
          OPERATOR_FUNCTION_PRIVILEGES, columns=OPERATOR_COLUMN_PRIVILEGES),
     # ADR 0041 part 8: erases accounts 30 days after the reader asked (python -m app.hosted.purge).
-    # Never in web or worker.
+    # Never in web or worker. ADR 0060: and the "no holder since" mark of a passage set.
     Role("purge", "MOTHLI_DB_PURGE_PASSWORD", True, PURGE_OTHER_TABLE_PRIVILEGES, {},
-         owner_tables=True),
+         owner_tables=True, column_updates=PURGE_COLUMN_UPDATES),
     # ADR 0045 step 3: writes a reader's Polar plan from Polar's checked messages (web, the
     # Polar message route only). Row-level security enforced, like the tenant role.
     Role("billing", "MOTHLI_DB_BILLING_PASSWORD", False, BILLING_TABLE_PRIVILEGES,
@@ -353,17 +355,24 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
             raise ProvisioningError("the billing role's privileges are not as reviewed")
         # A role that reads only some columns of a table (the worker's has its own startup check;
         # the operator's, ADR 0058, has none): SELECT on exactly those columns, so never on the
-        # table, and no other privilege on any column of it.
+        # table, and no other privilege on any column of it but what its table-wide list gives
+        # (the worker's INSERT on passages, ADR 0060).
         for role in RUNTIME_ROLES:
             for table, allowed in role.columns.items():
-                held = conn.execute(
-                    """SELECT attname, privilege FROM pg_attribute
+                rows = conn.execute(
+                    """SELECT attname, privilege,
+                              has_column_privilege(%s, attrelid, attnum, privilege) AS held
+                       FROM pg_attribute
                        CROSS JOIN unnest(ARRAY['SELECT','INSERT','UPDATE','REFERENCES'])
                          AS privilege
-                       WHERE attrelid = %s::regclass AND attnum > 0 AND NOT attisdropped
-                         AND has_column_privilege(%s, attrelid, attnum, privilege)""",
-                    (f"public.{table}", role_name(prefix, role))).fetchall()
-                if set(held) != {(column, "SELECT") for column in allowed}:
+                       WHERE attrelid = %s::regclass AND attnum > 0 AND NOT attisdropped""",
+                    (role_name(prefix, role), f"public.{table}")).fetchall()
+                whole = role.tables.get(table, frozenset())
+                held = {(column, privilege) for column, privilege, has in rows if has}
+                expected = {(column, privilege) for column, privilege, _has in rows
+                            if privilege in whole
+                            or (privilege == "SELECT" and column in allowed)}
+                if held != expected:
                     raise ProvisioningError(
                         f"column privileges on {table} are not as reviewed")
         for role in RUNTIME_ROLES:

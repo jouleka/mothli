@@ -70,6 +70,13 @@ STORY_MEMORY_TABLES = (
     "chunk_embeddings", "name_words",
 )
 
+# ADR 0060 (migration 0060): the passage index, the notes account's rows, kept once per book file.
+# The tenant role holds no privilege on any of them: a reader's session reaches them only by
+# executing ``passage_door`` and ``passage_shelf`` below, which hand out positions of windows the
+# reader has read in full and the lengths of finished chapters, never a row. Its startup check
+# refuses a privilege held on any table outside its list.
+PASSAGE_INDEX_TABLES = ("passage_sets", "passage_chapters", "passages")
+
 # The job worker (ADR 0024): BYPASSRLS, because it schedules across owners. Every owner's
 # companion work after a claim goes through the tenant role instead (ADR 0041 section 5); the
 # worker itself only claims, leases, finishes and pauses jobs (reading an owner's spend to hold
@@ -120,6 +127,15 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0047 (migration 0046): the claim reads the reader's latest answer about AI consent
     # before any companion job of theirs starts (``consent.background_stopped_for``). Read only.
     "ai_consents": frozenset({"SELECT"}),
+    # ADR 0060 (migration 0060): building the passage index. A run finds or makes its file's set
+    # and holds it (UPDATE: the hold, ready_at, failed_at), reads which chapters are finished and
+    # writes a chapter's windows in batches, the chapter's row with the last. It reads where a
+    # chapter's stored windows start (WORKER_COLUMN_PRIVILEGES, below), never their numbers. No
+    # DELETE: only the purge erases a set. The reader's file and read map are read through the
+    # tenant role, as story memory's are.
+    "passage_sets": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    "passage_chapters": frozenset({"SELECT", "INSERT"}),
+    "passages": frozenset({"INSERT"}),
 }
 
 # ADR 0058: the columns of ``plan_subscriptions`` that ``reader_plan_state`` reads, which the
@@ -134,6 +150,9 @@ WORKER_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0058 (migration 0054): what ``reader_plan_state`` reads of a store subscription, and
     # nothing else: never its reference (a store's purchase token) or its ids.
     "plan_subscriptions": STORE_STATE_COLUMNS,
+    # ADR 0060: a run resuming a chapter reads where its stored windows start, and not their
+    # numbers (it holds INSERT on the table, above, to write them).
+    "passages": frozenset({"owner_id", "set_id", "atom", "start_offset"}),
 }
 # ADR 0045 step 6: where a reader stands, the one function the session, the spend check and the
 # worker all call, so they cannot disagree (ADR 0045 section 1).
@@ -165,6 +184,11 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     # date when they cannot have seen the reader's own history; it answers only whether it did.
     # The worker holds nothing on it.
     "history_statistics_refresh()": frozenset({"EXECUTE"}),
+    # ADR 0060 (migration 0060): the passage index's two ways in. The door answers the positions
+    # of the read-in-full windows of the reader's own books closest to a question; the shelf, the
+    # finished chapters of those books' sets. The worker holds nothing on either.
+    "passage_door(uuid[],text,text,halfvec,integer)": frozenset({"EXECUTE"}),
+    "passage_shelf(uuid[],text,text)": frozenset({"EXECUTE"}),
 }
 
 # ADR 0045 sections 1 and 7, step 3 (migration 0039): the billing role, used only by Polar's
@@ -212,11 +236,19 @@ BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # fingerprints, title and source cleared), as removing a book leaves a reader's: the notes
 # account's ledger, reservations and jobs still refer to it. Its notes go with its chapters
 # (the cascade of migration 0024), with the DELETE it already holds.
+#
+# ADR 0060 section 12: it erases a passage set 30 days after the last reader holding its file is
+# gone, as an edition. UPDATE of one column of passage_sets, its "no holder since" mark, and of no
+# other: the purge never changes which file, model or chapters a set is, or a run's hold on it.
+# The set goes with the DELETE it already holds there (passage_sets has an owner_id).
 PURGE_OWNER_TABLE_PRIVILEGES = frozenset({"SELECT", "DELETE"})
 PURGE_OTHER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"SELECT", "UPDATE"}),
     "audit_events": frozenset({"INSERT"}),
     "books": frozenset({"UPDATE"}),
+}
+PURGE_COLUMN_UPDATES: dict[str, frozenset[str]] = {
+    "passage_sets": frozenset({"no_holder_since"}),
 }
 
 ALL_TABLE_PRIVILEGES = frozenset(
@@ -262,3 +294,9 @@ def purge_grants(owner_tables) -> list[tuple[str, tuple[str, ...]]]:
         (table, tuple(sorted(privileges)))
         for table, privileges in sorted(purge_table_privileges(owner_tables).items())
     ]
+
+
+def purge_column_grants() -> list[tuple[str, tuple[str, ...]]]:
+    """(table, columns) pairs the purge role may UPDATE, and no other column of those tables."""
+    return [(table, tuple(sorted(columns)))
+            for table, columns in sorted(PURGE_COLUMN_UPDATES.items())]

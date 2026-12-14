@@ -23,7 +23,7 @@ from uuid import uuid4
 from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict
 
-from app.ask import (AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
+from app.ask import (MAX_SEMANTIC_HITS, AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
                      conversation_retrieval_question, recap_request, retrieve_ask_sources, source_facts)
 from app.ask_context import complete_ask_context
 from app.ask_evidence import AskEvidenceError
@@ -40,7 +40,8 @@ from app.llm.client import ProviderUnavailable, Reusable
 from app.llm.jev import JevUnavailable
 from app.llm.jev_budget import budgeted_jev, estimate_jev_input
 from app.read_frontier import requested_snapshot
-from app.read_map import book_record, prefix_map, read_snapshot, skimmed_chapters, visible_turns
+from app.read_map import (book_record, prefix_map, read_snapshot, read_window, skimmed_chapters,
+                          visible_turns)
 from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content_numbers, note_asked,
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
@@ -54,6 +55,16 @@ MAX_PASSAGES = 10
 MAX_SECOND_LOOKS = 6
 HISTORY_TURNS = 8
 ASKED_TURNS = 200           # how far back Mothli's own words are read for what it has already asked
+# The passage index (ADR 0060 section 7), used only when the caller hands over a lookup: at most
+# INDEX_HITS of its windows join the recent-reading ones, the closest INDEX_LEAD of them ahead of
+# those and the rest after them (the lead's decision 4: on the bench this order kept the recent
+# windows' share of the first six and raised recall at 6 for earlier chapters from 0.11 to 0.50),
+# retrieval then reads INDEX_SEMANTIC_LIMIT meaning hits in all, and a lookup that has not
+# answered within INDEX_LOOKUP_SECONDS is not waited for.
+INDEX_HITS = 6
+INDEX_LEAD = 3
+INDEX_SEMANTIC_LIMIT = MAX_SEMANTIC_HITS       # the most retrieve_ask_sources accepts
+INDEX_LOOKUP_SECONDS = 0.4
 logger = logging.getLogger("mothli.conversation")
 
 STREAM_SYSTEM = (
@@ -574,11 +585,236 @@ def write_and_gate(*, catalog, settings, writer, book_id, system, prompt, check,
         yield from gate_sentences(deltas(), check, safe, pool=pool)
 
 
+def with_index_hits(hits, rows, *, book_id, chapters, held):
+    """``hits`` (the recent-reading windows) with the passage index's windows around them, and
+    the options to pass ``retrieve_ask_sources`` (ADR 0060 section 7, the lead's decision 4).
+
+    ``rows`` are the door's ``(book, chapter, start, end)``, closest first. Each is cut from the
+    reader's own read text by ``read_window`` (E3), which trusts nothing in the row: a row for
+    another book, a chapter or offsets not wholly inside the snapshot's read map, or anything
+    malformed is dropped. A window that is the same text of the same chapter as a recent one is
+    left out (not moved: the recent one keeps its place), and at most ``INDEX_HITS`` are added,
+    in the door's order: the first ``INDEX_LEAD`` ahead of every recent window, the rest after
+    them. With none added, ``hits`` and the options are exactly today's.
+
+    Returns ``(hits, options, counts)``; ``counts`` has numbers only, never text.
+    """
+    by_ordinal = {chapter["ordinal"]: chapter for chapter in chapters}
+    seen = {(ordinal, " ".join(text.split())) for _score, text, ordinal, _key in hits}
+    added, dropped, same = [], 0, 0
+    for row in rows:
+        if len(added) >= INDEX_HITS:
+            break
+        try:
+            row_book, atom, start, end = row
+        except (TypeError, ValueError):
+            dropped += 1
+            continue
+        text = (read_window(chapters, held, atom, start, end)
+                if str(row_book) == str(book_id) else None)
+        if not text:
+            dropped += 1
+            continue
+        if (atom, " ".join(text.split())) in seen:
+            same += 1
+            continue
+        seen.add((atom, " ".join(text.split())))
+        added.append((1.0, text, atom, by_ordinal[atom]["key"]))
+    counts = {"returned": len(rows), "added": len(added), "dropped": dropped, "same": same}
+    if not added:
+        return hits, {}, counts
+    return ([*added[:INDEX_LEAD], *hits, *added[INDEX_LEAD:]],
+            {"semantic_limit": INDEX_SEMANTIC_LIMIT}, counts)
+
+
+def _index_rows(index):
+    """The door's rows from ``index``, and what happened: ``used`` (it answered, maybe with
+    nothing), ``missing`` (no finished chapter in the index yet), ``timeout`` or ``failed``. A
+    failure is logged in one line naming only its kind: no book text, no question."""
+    try:
+        rows = index()
+        rows = None if rows is None else list(rows)
+    except TimeoutError:
+        logger.warning("passage index: no answer within %d ms, today's search is used",
+                       round(INDEX_LOOKUP_SECONDS * 1000))
+        return None, "timeout"
+    except Exception as exc:
+        logger.warning("passage index: lookup failed (%s), today's search is used",
+                       type(exc).__name__)
+        return None, "failed"
+    if rows is None:
+        return None, "missing"
+    return rows, "used"
+
+
+def reply_sources(question, query, *, book_id, chapters, held, manifest, reach, identities,
+                  permitted_text, name_link, index=None):
+    """The read passages a reply inside a book is written from, in retrieval's order.
+
+    ``question`` is the reader's message as typed, ``query`` the search text built from it and
+    the conversation (``conversation_retrieval_question``). ``chapters`` and ``held`` are what is
+    read (``read_snapshot``'s chapters and map), ``reach`` the furthest chapter the search may
+    open, ``identities`` the name groups story memory gives. ``name_link(state, questions)`` is
+    the checker that links a name asked about to its other forms in the pages first read.
+
+    ``index``, when given, is the passage index's lookup (ADR 0060 section 7): called with no
+    argument, it returns the door's rows, None when the index has nothing for this book yet, or
+    raises. Its windows join the recent-reading ones (``with_index_hits``), except for a "who
+    is X?" question, whose first-mention windows are used as before. Without ``index``, or when
+    it gives nothing usable, retrieval is called exactly as it always was.
+
+    Returns ``(core, extra, identities, report)``: retrieval's first passages with their exact
+    neighbours, the further ones up to ``MAX_PASSAGES`` in all, the name groups (with any the
+    name link found), and the index's report (None without ``index``).
+    """
+    # What the reader has just read: the stretch that ends where they are now.
+    latest, recent_text = recent_reading(chapters)
+    hits = [(1.0, text, latest["ordinal"], latest["key"])
+            for _, _, text in reversed(deque(passage_windows(recent_text), maxlen=4))]
+    asks_who = bool(_IDENTITY_CUE.search(question))
+    if asks_who:
+        names = {normalize_text(w.text) for w in proper_words(question)} - STOPWORDS - {
+            "who", "what", "remind", "tell", "please"}
+        introductions = []
+        covered = any(names & set(word_tokens(form, min_length=2))
+                      for group in identities for form in group)
+        if names and not covered:
+            # No reviewed memory for this name: look for its other forms in the pages
+            # where the reader first met it. Failure only loses the nickname link.
+            mentions = first_mention(names, chapters, passage_windows)
+            asked = " ".join(w.text for w in proper_words(question)
+                             if normalize_text(w.text) in names)
+            try:
+                found = text_same_person(asked, names, [text for text, _ in mentions],
+                                         run=name_link)
+            except (JevUnavailable, AskEvidenceError):
+                found = []
+            if found:
+                identities = identities + found
+                introductions = [(1.0, text, chapter["ordinal"], chapter["key"])
+                                 for text, chapter in mentions]
+        wanted = [names] if names else []
+        for group in identities:
+            forms = [set(word_tokens(form, min_length=2)) for form in group]
+            if names and any(names & form for form in forms):
+                wanted += [form for form in forms if form and form not in wanted]
+        for position, form in enumerate(wanted[:4]):
+            found_windows = 0
+            for chapter in chapters:
+                for _, _, text in passage_windows(chapter["text"]):
+                    if form <= set(word_tokens(text)):
+                        hit = (1.0, text, chapter["ordinal"], chapter["key"])
+                        if hit not in introductions:
+                            introductions.append(hit)
+                            found_windows += 1
+                        break
+                if found_windows == (2 if position == 0 else 1):
+                    break
+        if introductions:
+            hits = introductions
+    report, options = None, {}
+    if index is not None:
+        if asks_who:
+            report = {"outcome": "skipped"}
+        else:
+            rows, outcome = _index_rows(index)
+            report = {"outcome": outcome}
+            if rows is not None:
+                try:
+                    hits, options, counts = with_index_hits(hits, rows, book_id=book_id,
+                                                            chapters=chapters, held=held)
+                except Exception as exc:    # today's hits stand, untouched
+                    logger.warning("passage index: its windows could not be cut (%s), today's "
+                                   "search is used", type(exc).__name__)
+                    report = {"outcome": "failed"}
+                else:
+                    report.update(counts)
+    known_names = [form for group in identities for form in group]
+    atoms = {a["key"]: a for a in manifest["atoms"]}
+    texts = {ch["key"]: ch["text"] for ch in chapters}
+    pool_sources = compact_candidates(retrieve_ask_sources(
+        query, bookmark=reach, chapters=chapters, read_chapter=texts.get, semantic_hits=hits,
+        atoms=atoms, candidate_pool=True, prefer_recent=not asks_who, known_names=known_names,
+        lead_names=book_names_in(question, permitted_text), **options))
+    # Retrieval already ordered the pool by priority: its first six bodies, plus the
+    # exact neighbouring context the existing completion step adds within that limit.
+    # No model chooses among them here, so the next few in retrieval order are kept
+    # too: a follow-up's passage is often just outside the first six.
+    core = complete_ask_context(query, pool_sources[:6], pool_sources,
+                                known_names=known_names, allow_named_fallback=True
+                                ) if pool_sources else []
+    chosen = {s["id"] for s in core}
+    extra = [s for s in pool_sources if s["id"] not in chosen][:MAX_PASSAGES - len(core)]
+    return core, extra, identities, report
+
+
+_lookups = None
+_lookups_made = Lock()
+
+
+def _lookup_pool():
+    """Where index lookups run: two at a time in this process, beside the reply's own thread,
+    so a lookup that is slow is left behind rather than waited for."""
+    global _lookups
+    with _lookups_made:
+        if _lookups is None:
+            _lookups = ThreadPoolExecutor(max_workers=2, thread_name_prefix="passage-lookup")
+        return _lookups
+
+
+class IndexLookup:
+    """One reply's passage-index lookup, started as soon as the search text is known and
+    collected when the hits are built, at most ``INDEX_LOOKUP_SECONDS`` after it started.
+
+    The lookup embeds the question (processor work, 10 to 50 ms) and asks the door: it runs in
+    ``_lookup_pool``, never in the thread that streams the reply, and never on the event loop.
+    """
+
+    def __init__(self, passages, query):
+        self.started, self.took, self._error = perf_counter(), None, None
+        try:
+            self._future = _lookup_pool().submit(self._run, passages, query)
+        except Exception as exc:        # a pool that cannot take it: today's search
+            self._future, self._error = None, exc
+
+    def _run(self, passages, query):
+        try:
+            return passages(query)
+        finally:
+            self.took = perf_counter() - self.started
+
+    def rows(self):
+        """The lookup's answer; raises what it raised, or ``TimeoutError`` past the ceiling."""
+        try:
+            if self._future is None:
+                raise self._error
+            waited = INDEX_LOOKUP_SECONDS - (perf_counter() - self.started)
+            try:
+                return self._future.result(timeout=max(0.0, waited))
+            except TimeoutError:
+                self._future.cancel()
+                raise
+        finally:
+            if self.took is None:
+                self.took = perf_counter() - self.started
+
+    def elapsed_ms(self):
+        return round((self.took or 0.0) * 1000, 2)
+
+
 def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, notes_builder=None,
-                       recollector=None):
-    """Validate the reading position now; return an iterator of event dicts for the reply."""
+                       recollector=None, passages=None):
+    """Validate the reading position now; return an iterator of event dicts for the reply.
+
+    ``passages``, given only by hosted mode with ``HOSTED_PASSAGE_SEARCH`` on, looks up the
+    passage index for this book: called with the search text, it returns the door's rows
+    ``(book, chapter, start, end)``, None when the index has nothing for this book yet, or
+    raises (ADR 0060 section 7). It is used only with the read map. Without it, or whenever it
+    fails, is slow or has nothing, the reply is built exactly as it always was.
+    """
     started = perf_counter()
     request_id = uuid4().hex[:12]
+    find_passages = passages        # the reply below has its own ``passages``: what it is given
     from app.api.views import _ask_cost_payload
     try:
         if settings.reader_read_map:
@@ -647,6 +883,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
     def events():
         failure, first_ms, shown, dropped = None, None, 0, 0
         finished = intent_thread = None
+        lookup = index_report = index_ms = None
         try:
             if not chapters:
                 yield {"type": "done", "answer": payload([])}
@@ -672,6 +909,11 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             intent_thread = Thread(target=intent, name="stream-intent", daemon=True)
             intent_thread.start()
             retrieval_started = perf_counter()
+            # The passage index, when given: looked up beside the work below, and never for a
+            # "who is X?" question, whose first-mention windows are used as they always were.
+            if find_passages is not None and settings.reader_read_map:
+                lookup = (IndexLookup(find_passages, query)
+                          if not _IDENTITY_CUE.search(body.question) else False)
             identities = []
             with store.book(book_id) as mem:
                 durable = min(state["bookmark"], state["ingest_progress"], read_through,
@@ -679,67 +921,17 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 if durable > 0 and mem.view(durable).characters():
                     identities = same_person_names(mem, durable, set(word_tokens(permitted_text)),
                                                    set(word_tokens(query, min_length=2)))
-            # What the reader has just read: the stretch that ends where they are now.
-            latest, recent_text = recent_reading(chapters)
-            hits = [(1.0, text, latest["ordinal"], latest["key"])
-                    for _, _, text in reversed(deque(passage_windows(recent_text), maxlen=4))]
-            asks_who = bool(_IDENTITY_CUE.search(body.question))
-            if asks_who:
-                names = {normalize_text(w.text) for w in proper_words(body.question)} - STOPWORDS - {
-                    "who", "what", "remind", "tell", "please"}
-                introductions = []
-                covered = any(names & set(word_tokens(form, min_length=2))
-                              for group in identities for form in group)
-                if names and not covered:
-                    # No reviewed memory for this name: look for its other forms in the pages
-                    # where the reader first met it. Failure only loses the nickname link.
-                    mentions = first_mention(names, chapters, passage_windows)
-                    asked = " ".join(w.text for w in proper_words(body.question)
-                                     if normalize_text(w.text) in names)
-                    try:
-                        found = text_same_person(asked, names, [text for text, _ in mentions],
-                                                 run=lambda s, q: jev_run(s, q, "stream-name-link"))
-                    except (JevUnavailable, AskEvidenceError):
-                        found = []
-                    if found:
-                        identities = identities + found
-                        introductions = [(1.0, text, chapter["ordinal"], chapter["key"])
-                                         for text, chapter in mentions]
-                wanted = [names] if names else []
-                for group in identities:
-                    forms = [set(word_tokens(form, min_length=2)) for form in group]
-                    if names and any(names & form for form in forms):
-                        wanted += [form for form in forms if form and form not in wanted]
-                for position, form in enumerate(wanted[:4]):
-                    found_windows = 0
-                    for chapter in chapters:
-                        for _, _, text in passage_windows(chapter["text"]):
-                            if form <= set(word_tokens(text)):
-                                hit = (1.0, text, chapter["ordinal"], chapter["key"])
-                                if hit not in introductions:
-                                    introductions.append(hit)
-                                    found_windows += 1
-                                break
-                        if found_windows == (2 if position == 0 else 1):
-                            break
-                if introductions:
-                    hits = introductions
-            known_names = [form for group in identities for form in group]
-            atoms = {a["key"]: a for a in manifest["atoms"]}
-            texts = {ch["key"]: ch["text"] for ch in chapters}
-            pool_sources = compact_candidates(retrieve_ask_sources(
-                query, bookmark=reach, chapters=chapters, read_chapter=texts.get, semantic_hits=hits,
-                atoms=atoms, candidate_pool=True, prefer_recent=not asks_who, known_names=known_names,
-                lead_names=book_names_in(body.question, permitted_text)))
-            # Retrieval already ordered the pool by priority: its first six bodies, plus the
-            # exact neighbouring context the existing completion step adds within that limit.
-            # No model chooses among them here, so the next few in retrieval order are kept
-            # too: a follow-up's passage is often just outside the first six.
-            core = complete_ask_context(query, pool_sources[:6], pool_sources,
-                                        known_names=known_names, allow_named_fallback=True
-                                        ) if pool_sources else []
-            chosen = {s["id"] for s in core}
-            extra = [s for s in pool_sources if s["id"] not in chosen][:MAX_PASSAGES - len(core)]
+            core, extra, identities, index_report = reply_sources(
+                body.question, query, book_id=book_id, chapters=chapters, held=read_map,
+                manifest=manifest, reach=reach, identities=identities,
+                permitted_text=permitted_text,
+                name_link=lambda s, q: jev_run(s, q, "stream-name-link"),
+                index=(None if lookup is None else lookup.rows if lookup else lambda: None))
+            if lookup:
+                # The server's log record only, never the reader's payload: "no index for this
+                # file" answers far sooner than an index that embeds the question, so the figure
+                # would tell a reader whether another reader of the same file has had it built.
+                index_ms = lookup.elapsed_ms()
             note("retrieval", retrieval_started)
             notes = (select_notes(usable_notes(book_id, chapters, catalog), query)
                      if settings.reader_story_notes else [])
@@ -883,7 +1075,10 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 record = {"event": "conversation-stream", "request_id": request_id,
                           "elapsed_ms": round((perf_counter() - started) * 1000, 2),
                           "first_sentence_ms": first_ms, "sentences": shown, "dropped": dropped,
-                          "stages_ms": dict(timings), **failure_fields(failure),
+                          "stages_ms": {**timings, **({} if index_ms is None
+                                                      else {"passage_index": index_ms})},
+                          **failure_fields(failure),
+                          **({"passage_index": index_report} if index_report else {}),
                           "history_turns": len(history), "question_chars": len(body.question),
                           "calls": [{k: v for k, v in call.items()
                                      if k in {"phase", "input_tokens", "output_tokens", "elapsed_ms"}}

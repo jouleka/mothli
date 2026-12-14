@@ -38,7 +38,7 @@ jobs:
           enable-cache: true
       - name: Install locked backend dependencies
         working-directory: backend
-        run: uv sync --extra dev --frozen
+        run: uv sync --extra dev --extra passage-index --frozen
       - name: Apply migrations and validate constraints plus spoiler parity
         env:
           # The backup round trip runs the server's own pg_dump and pg_restore, inside the

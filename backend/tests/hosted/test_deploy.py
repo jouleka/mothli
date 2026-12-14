@@ -116,7 +116,10 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     # reference (a store's purchase token). The operator's role reads the same four.
     assert by_key["worker"].columns is WORKER_COLUMN_PRIVILEGES == {
         "users": {"id", "created_at"},
-        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
+        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"},
+        # ADR 0060: where a chapter's stored windows start, to resume it; never their numbers.
+        "passages": {"owner_id", "set_id", "atom", "start_offset"}}
+    assert by_key["worker"].tables["passages"] == {"INSERT"}
     assert "plan_subscriptions" not in by_key["worker"].tables
     assert by_key["operator"].columns == {
         "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
@@ -190,8 +193,9 @@ def test_the_role_script_grants_the_purge_role_the_owner_tables_and_its_few_othe
     roles = load_roles()
     purge = next(role for role in roles.RUNTIME_ROLES if role.key == "purge")
     assert purge.tables is PURGE_OTHER_TABLE_PRIVILEGES
-    tables, functions = granted(roles.render(
-        roles.grant_statements("mothli", purge, ["books", "audit_events", "sessions"])))
+    text = roles.render(roles.grant_statements(
+        "mothli", purge, ["books", "audit_events", "sessions", "passage_sets"]))
+    tables, functions = granted(text)
     assert tables == {
         # ADR 0044 step 8: UPDATE on books, to mark an edition nobody holds and to leave an
         # erased edition's row as a bare id.
@@ -199,8 +203,14 @@ def test_the_role_script_grants_the_purge_role_the_owner_tables_and_its_few_othe
         "sessions": frozenset({"SELECT", "DELETE"}),
         "audit_events": frozenset({"SELECT", "DELETE", "INSERT"}),
         "users": frozenset({"SELECT", "UPDATE"}),
+        # ADR 0060: no UPDATE on the table; only its mark's column, below.
+        "passage_sets": frozenset({"SELECT", "DELETE"}),
     }
     assert functions == {}
+    # ADR 0060 section 12: a passage set's "no holder since" mark, and no other column of it.
+    assert purge.column_updates == {"passage_sets": {"no_holder_since"}}
+    assert [line for line in text.splitlines() if line.startswith("GRANT UPDATE (")] == [
+        'GRANT UPDATE ("no_holder_since") ON TABLE "public"."passage_sets" TO "mothli_purge";']
 
 
 def test_the_role_script_refuses_weak_or_unsafe_passwords_by_name() -> None:
@@ -260,7 +270,10 @@ def test_every_setting_hosted_startup_requires_has_a_place_in_the_deployment() -
                "HOSTED_JOB_HANDLER": "app.hosted.companion.jobs:CompanionJobs",
                "HOSTED_STORY_MEMORY": "true",
                # ADR 0059: history import ships off until the owner turns it on.
-               "HOSTED_HISTORY_IMPORT": "false"}
+               "HOSTED_HISTORY_IMPORT": "false",
+               # ADR 0060: the passage index ships off, one switch per deploy.
+               "HOSTED_PASSAGE_INDEX": "false", "HOSTED_PASSAGE_SEARCH": "false",
+               "HOSTED_PASSAGE_SHELF": "false"}
     for name in (".env.example", "app.env.example"):
         for line in (DEPLOY / name).read_text(encoding="utf-8").splitlines():
             if re.match(r"^[A-Z_]+=", line):

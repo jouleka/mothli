@@ -124,6 +124,13 @@ def test_one_grant_more_or_less_refuses_and_the_script_restores_exactly(provisio
         ("GRANT INSERT ON books TO {}", purge, check_purge, PurgeConfigurationError),
         ("GRANT SELECT ON platform_spend_days TO {}", purge, check_purge, PurgeConfigurationError),
         ("REVOKE DELETE ON chapter_notes FROM {}", purge, check_purge, PurgeConfigurationError),
+        # (ADR 0060 section 12: the purge updates a passage set's mark and no other column of
+        # it: never which file or model a set is, nor a run's hold on it.)
+        ("GRANT UPDATE (ready_at) ON passage_sets TO {}", purge, check_purge,
+         PurgeConfigurationError),
+        ("GRANT UPDATE ON passage_sets TO {}", purge, check_purge, PurgeConfigurationError),
+        ("REVOKE UPDATE (no_holder_since) ON passage_sets FROM {}", purge, check_purge,
+         PurgeConfigurationError),
         ("REVOKE EXECUTE ON FUNCTION companion_platform_reserve(numeric,numeric) FROM {}", tenant,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
         # ADR 0045 step 3: the billing role, which only Polar's message route uses, has no

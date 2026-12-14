@@ -28,6 +28,13 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["bandit>=1.9.4", "pip-audit>=2.10.1", "pytest>=8.0", "ruff>=0.6"]
+# ADR 0060: the passage index's model, run on our own processor. Installed by the hosted image
+# (deploy/Dockerfile) and CI; imported only while a passage switch is on, so the app, the worker
+# and the purge run without it. No PyTorch, no transformers, no tokenizers.
+passage-index = ["onnxruntime>=1.22", "sentencepiece>=0.2.1", "numpy>=2.0"]
+# The image's build only (deploy/Dockerfile): saves the model's weights as external data. Never in
+# the running image.
+passage-model-files = ["onnx>=1.17"]
 
 [project.scripts]
 mothli-hosted-worker = "app.hosted.worker:main"

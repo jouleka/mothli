@@ -29,7 +29,12 @@ from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE, SIGN_I
 from app.hosted.migrations import apply_migrations
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_due_accounts
 from app.hosted.storage import EPUB_MEDIA_TYPE, ObjectStorageUnavailableError
-from app.hosted.tenant.grants import purge_grants, tenant_function_grants, tenant_grants
+from app.hosted.tenant.grants import (
+    purge_column_grants,
+    purge_grants,
+    tenant_function_grants,
+    tenant_grants,
+)
 from app.main import create_app
 from tests.api._epub import epub_ncx
 from tests.hosted.test_auth_postgres import (
@@ -77,8 +82,10 @@ def database(admin_dsn: str):
 
 
 @contextmanager
-def _role(admin_dsn: str, database: str, *, bypass: bool, tables, functions=()):
-    """A login role holding exactly ``tables`` and ``functions``, as the deployment grants."""
+def _role(admin_dsn: str, database: str, *, bypass: bool, tables, functions=(),
+          column_updates=()):
+    """A login role holding exactly ``tables``, ``functions`` and ``column_updates`` ((table,
+    columns) pairs of UPDATE on those columns only), as the deployment grants."""
     name = f"part8_{uuid.uuid4().hex}"
     with psycopg.connect(admin_dsn, autocommit=True) as admin:
         admin.execute(sql.SQL("CREATE ROLE {} LOGIN NOSUPERUSER NOINHERIT " + (
@@ -88,6 +95,10 @@ def _role(admin_dsn: str, database: str, *, bypass: bool, tables, functions=()):
         for table, privileges in tables:
             conn.execute(sql.SQL("GRANT {} ON {} TO {}").format(
                 sql.SQL(", ").join(sql.SQL(item) for item in privileges),
+                sql.Identifier(table), sql.Identifier(name)))
+        for table, columns in column_updates:
+            conn.execute(sql.SQL("GRANT UPDATE ({}) ON {} TO {}").format(
+                sql.SQL(", ").join(sql.Identifier(column) for column in columns),
                 sql.Identifier(table), sql.Identifier(name)))
         for function, privileges in functions:
             conn.execute(sql.SQL("GRANT {} ON FUNCTION {} TO {}").format(
@@ -135,7 +146,8 @@ def world(database: str, admin_dsn: str, tmp_path):
         _role(admin_dsn, database, bypass=True, tables=auth_tables) as auth_dsn,
         _role(admin_dsn, database, bypass=False, tables=tenant_grants(),
               functions=tenant_function_grants()) as tenant_dsn,
-        _role(admin_dsn, database, bypass=True, tables=purge_tables) as purge_dsn,
+        _role(admin_dsn, database, bypass=True, tables=purge_tables,
+              column_updates=purge_column_grants()) as purge_dsn,
     ):
         settings = Settings(
             _env_file=None,

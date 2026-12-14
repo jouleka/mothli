@@ -325,13 +325,17 @@ docker compose -f deploy/compose.yaml run --rm purge
 The same step erases Mothli's notes on a book file nobody has any more: 30 days after the last
 reader with that exact file removed it or deleted their account (ADR 0044 section 6). A reader
 who brings the file back within the 30 days keeps the notes; one who brings it back later gets
-them built again, paid again.
+them built again, paid again. The file's passage index (section 4o) is kept and erased the same
+way, 30 days after the last reader with the file let it go (ADR 0060 section 12); brought back
+in time, it is used as it is.
 
 **Checking it ran.** Each run prints one line, for example
-`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2`: accounts
-erased in this run, accounts it could not finish (it ends with an error then), accounts held back
-because their Polar plan still renews (next part; it ends with an error then too), and accounts
-still inside their 30 days; then the same for book files' notes. `tail deploy/backups/purge.log` shows the last runs
+`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0, waiting 1, waiting runs dropped 0`:
+accounts erased in this run, accounts it could not finish (it ends with an error then), accounts
+held back because their Polar plan still renews (next part; it ends with an error then too), and
+accounts still inside their 30 days; then the same for book files' notes; then the passage
+indexes erased, the passage indexes nobody holds still inside their 30 days, and the index's
+waiting runs dropped while it is off (section 4o). `tail deploy/backups/purge.log` shows the last runs
 (a line `report.sh: could not tell the watcher ...` is about the alerts only, step 6a). An
 account it could not finish (book storage unreachable, the database restarted) is finished by the
 next run; nothing of it is shown to anyone meanwhile. The audit log of an erased account ends with
@@ -1277,6 +1281,120 @@ the older code):
   for its last line, `backup ok: ...` (section 4.1): that backup is encrypted and kept off the
   server, and it is the only copy. Make no other dump of these tables: a plain `pg_dump` would
   write every reader's highlights unencrypted wherever it runs.
+
+## 4o. The passage index (ADR 0060)
+
+The passage index lets Mothli find, by meaning, the parts of a book a reader has already read. It
+is built by the worker from each book file, once for everyone who has that exact file, and only
+as far as its readers have read (two chapters past the furthest one). It holds positions and
+numbers, never the book's words, and it is never in a reader's copy of their data. It is off
+until you turn it on, and with it off Mothli answers exactly as before.
+
+**Its parts.** Three switches in `deploy/app.env`, each needing the one before:
+`HOSTED_PASSAGE_INDEX` (the worker builds it; needs `READER_CONVERSATION_JEV=true`),
+`HOSTED_PASSAGE_SEARCH` (a reply inside a book also looks there) and `HOSTED_PASSAGE_SHELF`
+(does nothing yet). The model's files are inside the image
+(`PASSAGE_MODEL_DIR`, set by the image; checked against their fingerprints when loaded), so
+nothing is downloaded while Mothli runs: the image's build fetches them once (about 311 MB, from
+the publisher's own Hugging Face repository, refused unless each file's fingerprint matches) and
+Docker keeps them in its build cache. `PASSAGE_MODELS=none` in `deploy/.env` builds the image
+without them (no download); such an image runs as before with the three switches off, and with
+one on it cannot load the model (the worker's index runs fail and retry, replies use today's
+search, and the log says the model's files are missing), so build it only for a server that
+keeps them off. `PASSAGE_MODELS=all` adds the alternative model. The model's library (ONNX Runtime) would report the machine to Microsoft; the image turns that off (`ORT_DISABLE_TELEMETRY=1`), so do not unset it. `PASSAGE_MODEL` picks the
+model; leave it as it is.
+The worker, the web and the daily erase (section 4a) all read it from `deploy/app.env`, and
+they must agree: **the erase must run with the same `PASSAGE_MODEL` as the worker**, or, with
+the index on in its settings, it erases every index the worker built as "another model's" (each
+is then built again, at processor cost only). Do not set `PASSAGE_MODEL` or
+`HOSTED_PASSAGE_INDEX` for one service alone. With `HOSTED_PASSAGE_INDEX` off in its own
+settings the erase leaves other models' indexes alone and removes only those of book files
+nobody has held for 30 days. At most
+`HOSTED_PASSAGE_NEW_FILES_PER_DAY` new book files (10 unless you set it) are started for one
+reader in a day; the rest wait for the next day.
+
+**Turning it on, in this order.** Each step waits for the one before.
+
+1. **The index.** Set `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` (leave
+   `HOSTED_PASSAGE_SEARCH=false`) and run
+   `docker compose -f deploy/compose.yaml up -d worker web`. Both must restart: the worker then
+   runs index jobs, and the web asks for them (a page read, a finished chapter, a question).
+   New reading asks for the index from then on; replies do not change yet.
+2. **The backfill**, once, for the books readers have already read:
+
+   ```
+   docker compose -f deploy/compose.yaml run --rm worker python -m app.hosted.companion.passage_index backfill
+   ```
+
+   It prints `books with a page read: N, runs asked for: N, held back: N` (the last are books of
+   readers Mothli does not work for now, left alone). Running it again asks for nothing new
+   while runs wait.
+3. **Check a set is serving.** After a few minutes:
+
+   ```
+   docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+     "SELECT s.model, count(DISTINCT s.id) AS sets, count(c.atom) AS chapters, count(DISTINCT s.id) FILTER (WHERE s.failed_at IS NOT NULL) AS failed FROM passage_sets s LEFT JOIN passage_chapters c ON c.owner_id = s.owner_id AND c.set_id = s.id GROUP BY s.model"
+   ```
+
+   You want one line, the model `arctic-m2:...`, with `sets` and `chapters` above 0 and
+   `failed` 0. No line at all: the worker has built nothing yet (look at its log); a `failed`
+   above 0: see "Is it healthy?" below. Do not go on until this looks right.
+4. **Time the question model on this server**, in a one-off container with the web's settings
+   and limits (it loads its own copy of the model and stops; the running web is not touched):
+
+   ```
+   docker compose -f deploy/compose.yaml run --rm --no-deps web python -m app.passage_embedder time
+   ```
+
+   It prints `model arctic-m2:..., 2 threads: loaded in N s; 50 questions: median N ms, p95 N
+   ms, slowest N ms`. A reply waits at most 400 ms for the whole lookup (question and
+   database) and uses today's search when it takes longer, so the p95 should be well under
+   200 ms (about 10 ms on a recent laptop). If it is not, stop here: the index would rarely be
+   used, and each reply would wait the 400 ms for nothing.
+5. **The search.** Set `HOSTED_PASSAGE_SEARCH=true` and run
+   `docker compose -f deploy/compose.yaml up -d web`. The web loads the question model in the
+   background as it starts (about 250 MB more in the web's memory; check with
+   `docker stats --no-stream`). Each reply's log line (`"event": "conversation-stream"`) then
+   has `"passage_index": {"outcome": ...}`: `used` (with how many windows it added), `missing`
+   (that book has no index yet), `skipped` (a "who is X?" question), `timeout` or `failed`. The
+   last two mean the reply used today's search; a warning line says which.
+
+**Is it healthy?** The worker loads the model on its first index run. Check its memory then with
+`docker stats --no-stream`: the worker should stay well under its 1 GB limit (the model takes
+about 250 MB, about 370 MB at its busiest). A worker that cannot load the model (its files
+missing, or a `PASSAGE_MODEL` the image was not built with) logs `passage index: the index model
+could not be loaded` and its runs end with a retryable `internal_error` in the jobs; nothing is marked, and
+the runs build again once the worker is fixed and readers read on. A window the model fails on
+ends its run with `internal_error` and marks that book file's index failed: it is left alone for
+a day, then tried again. In the web, many
+`timeout` outcomes in a row mean the server is too slow for the lookup: turn the search off
+(below) and look at step 4 again.
+
+**Turning it off, in the reverse order.**
+
+1. **The search first.** Set `HOSTED_PASSAGE_SEARCH=false` and run
+   `docker compose -f deploy/compose.yaml up -d web`. Replies are exactly today's from then on and
+   the web no longer loads the model. This alone is the quick way back if replies look wrong.
+2. **Then the index**, only if you want building to stop too: set `HOSTED_PASSAGE_INDEX=false`
+   and run `docker compose -f deploy/compose.yaml up -d worker web`. Both must restart: the
+   worker stops claiming index runs, and the web stops asking for them. (The web refuses to
+   start with the search on and the index off, so step 1 comes first.) Runs already waiting are
+   never claimed with the switch off; the next daily erase (section 4a), which reads the same
+   `deploy/app.env`, deletes them and prints how many (`waiting runs dropped N`). A run under way
+   at the restart is put back to wait and goes the same way. Nothing more is built.
+
+What was built stays until the daily erase (section 4a), which removes the index of a book file
+30 days after the last reader holding the file let it go (it counts them in its line as
+`passage sets ... waiting N`; a reader who brings the file back inside the 30 days is served the
+index as it is, and the next run takes it off that count), whether the index is on or off; while
+`HOSTED_PASSAGE_INDEX` is on in its settings it also removes, at once, every index made by
+another model or window version. Turning the index back on later starts again from step 1; what
+is still there is used, not built again.
+
+**Going back to code from before migration 0060.** With web and worker stopped, run
+`backend/scripts/rollback_0060_passage_index.sql` as the 0045 script above shows. It drops the
+three index tables and the waiting index runs; nothing a reader made changes, and the index is
+built again from the book files when the feature comes back.
 
 ## 5. Restoring
 

@@ -264,7 +264,7 @@ class _LeasedCatalog(HostedCompanionCatalog):
         return super().keep_recollections(changes, **batch)
 
 
-KINDS = frozenset({"chapter_notes", "recollect", "story_memory"})
+KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "passage_index"})
 # Two runs that failed on a chapter for a reason the chapter causes make the next run keep it as
 # an unremembered chapter (ADR 0042 section 2).
 UNREMEMBERED_AFTER = 2
@@ -277,10 +277,12 @@ class _Stopped(Exception):
 
 def companion_kinds(settings) -> frozenset[str]:
     """The kinds this process's settings turn on: notes and recollections as the chat's settings
-    say, story memory only with ``HOSTED_STORY_MEMORY``."""
+    say, story memory only with ``HOSTED_STORY_MEMORY``, the passage index (ADR 0060) only with
+    ``HOSTED_PASSAGE_INDEX``."""
     return frozenset(kind for kind, on in (("chapter_notes", settings.reader_story_notes),
                                            ("recollect", settings.reader_recollections),
-                                           ("story_memory", settings.hosted_story_memory))
+                                           ("story_memory", settings.hosted_story_memory),
+                                           ("passage_index", settings.hosted_passage_index))
                      if on)
 
 
@@ -368,11 +370,12 @@ class CompanionJobs:
     def __init__(self, *, tenant_dsn: str, settings, client, storage, sources,
                  kinds: frozenset[str] = frozenset({"chapter_notes", "recollect"}),
                  extraction_client=None,
-                 lease_for: timedelta = timedelta(minutes=2)) -> None:
+                 lease_for: timedelta = timedelta(minutes=2), passage_embedder=None) -> None:
         unknown = set(kinds) - KINDS
         if unknown or not kinds:
             raise WorkerConfigurationError(
-                "the companion dispatcher runs chapter notes, recollections and story memory only")
+                "the companion dispatcher runs chapter notes, recollections, story memory and "
+                "the passage index only")
         if "story_memory" in kinds and extraction_client is None:
             raise WorkerConfigurationError("story memory needs the platform's extraction client")
         self._dsn, self._settings, self._client = tenant_dsn, settings, client
@@ -380,6 +383,9 @@ class CompanionJobs:
         self._storage, self._sources = storage, sources
         self.kinds = frozenset(kinds)
         self._lease_for = lease_for
+        # The passage index's model: None loads it on the first passage_index run, once per
+        # process (``app.passage_embedder.embedder_for``); tests pass a stand-in.
+        self._passage_embedder = passage_embedder
 
     @classmethod
     def from_environment(cls) -> CompanionJobs:
@@ -438,8 +444,9 @@ class CompanionJobs:
                    lease_for=FLEX_LEASE if any(flex) else timedelta(minutes=2))
 
     def __call__(self, claim: ClaimedJob, repository: PostgresWorkerRepository) -> None:
-        if claim.kind not in self.kinds or (claim.kind in ("chapter_notes", "story_memory")
-                                            and claim.book_id is None):
+        if claim.kind not in self.kinds or (
+                claim.kind in ("chapter_notes", "story_memory", "passage_index")
+                and claim.book_id is None):
             raise HandledJobFailure(SanitizedFailure("internal_error", retryable=False))
         lease = _Lease(repository, claim, self._lease_for)
         try:
@@ -447,6 +454,13 @@ class CompanionJobs:
                 self._recollect(claim, lease)
             elif claim.kind == "story_memory":
                 self._story_memory(claim, lease, repository)
+            elif claim.kind == "passage_index":
+                # Imported here: a process without the passage index never loads it.
+                from app.hosted.companion.passage_index import build_passage_index
+
+                build_passage_index(claim, repository, hold=lease.hold, tenant_dsn=self._dsn,
+                                    settings=self._settings, storage=self._storage,
+                                    sources=self._sources, embedder=self._passage_embedder)
             else:
                 self._chapter_notes(claim, lease)
         except RecollectionCursorMoved:

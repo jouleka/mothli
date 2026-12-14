@@ -147,6 +147,10 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "plan_subscriptions",
         "history_entries",
         "history_marks",
+        # ADR 0060 (migration 0060): the passage index, the notes account's rows.
+        "passage_sets",
+        "passage_chapters",
+        "passages",
     }
 
     with psycopg.connect(database) as conn:
@@ -1412,8 +1416,12 @@ _STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
 # 0055 (ADR 0059): the import's refresh of the planner's numbers for history_entries, and from
 # 0056 for history_marks too.
 _HISTORY_REFRESH = "history_statistics_refresh()"
+# 0060 (ADR 0060): the passage index's door and shelf.
+_PASSAGE_DOOR = "passage_door(uuid[],text,text,halfvec,integer)"
+_PASSAGE_SHELF = "passage_shelf(uuid[],text,text)"
 _LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, "polar_reader(text,uuid)", "polar_plans_to_check(integer)",
-                   _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}
+                   _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH, _PASSAGE_DOOR,
+                   _PASSAGE_SHELF}
 _LEGACY_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
                     _STORE_HOLDERS, _STORES_TO_CHECK, _HISTORY_REFRESH}
 # As a database made up to each of 0037 to 0041 had them, for those migrations' own tests.
