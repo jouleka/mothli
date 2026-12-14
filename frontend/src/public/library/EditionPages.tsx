@@ -5,6 +5,9 @@ import {
   EDITIONS, PLANS, PROMPTS, duration, editionSource, minutesFor, numberText, planPath, relatedPlans, type Edition,
 } from "./editions";
 
+export const CLUB_EDITIONS = new Set([1952, 63107, 23218, 1063, 1065, 396, 375, 11757]);
+export const clubSheet = (book: Edition) => "/book-club/" + book.slug + ".pdf";
+
 export const PLAN_CRUMBS = [
   { name: "Mothli", path: "/" }, { name: "Free classics", path: LIBRARY_PATH }, { name: "Reading plans", path: PLANS },
 ];
@@ -29,6 +32,7 @@ export function PlansIndex() {
         <p className="pp-lede">Compare {sorted.length} classics at 250 words a minute. Choose a book to set your own pace, print a plan or bring a question to your group.</p>
       </header>
       <section className="ed-index">
+        <p>Meeting this week? <a href="/book-club/one-meeting-book-club.pdf">Print eight one-meeting book club guides (PDF)</a>. Each sheet pairs a short read with three questions, a five-minute activity and a link to the full text.</p>
         <p><a download href="/classic-reading-times.csv">Download all {sorted.length} reading times (CSV)</a> for your group or library. Each row includes the word count, source edition and a link to the plan.</p>
         <div data-ed-search hidden>
           <div className="gd-fields">
@@ -95,6 +99,10 @@ export function EditionPage({ book }: { book: Edition }) {
         </div>
       </Part>
       <Part title="Book club questions">
+        {CLUB_EDITIONS.has(book.pg) && <p>
+          <a href={clubSheet(book)}>Print the one-page discussion guide (PDF)</a> for {book.title}.
+          Save the three group questions for after you finish reading.
+        </p>}
         <p>Open each passage after you reach its mark. Times here assume 250 words a minute. These stops follow the word count of this edition. Page numbers, chapter breaks and the percentage on your device may differ.</p>
         <div className="gd-sample ed-stops">{book.stops.map(([end, line, topic, frequency]) => <details key={end} data-end={end}>
           <summary>{end === book.words ? "After finishing the book" : "After " + Math.ceil(end * 100 / book.words) + "%"} · {duration(Math.ceil(end / 250))} in</summary>
