@@ -6,6 +6,7 @@ import { describe, expect, test } from "vitest";
 import { axeAA } from "../../test-a11y";
 import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "../library/shelves";
+import { APPS_PATH, APP_STORE, ANDROID_STATUS } from "../platforms";
 import { PAGE_PATHS } from "../pages";
 import { GuidePage, SectionPage } from "./GuidePage";
 import { SECTION_PATHS, type Guide } from "./model";
@@ -74,7 +75,7 @@ describe("the guides written out", () => {
       descriptions.add(description);
       expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
       expect(document).toContain(`<meta property="og:url" content="https://mothli.com${path}" />`);
-      expect(document.match(/<h1>/g), name).toHaveLength(1);
+      expect(new DOMParser().parseFromString(document, "text/html").querySelectorAll("h1"), name).toHaveLength(1);
       const structured = [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
       expect(structured.length, name).toBeGreaterThan(0);
       for (const [, json] of structured) expect(() => JSON.parse(json)).not.toThrow();
@@ -155,6 +156,21 @@ describe("the guides written out", () => {
       const links = Array.from(contents.querySelectorAll("a")).map((link) => link.getAttribute("href"));
       expect(links, guide.path).toEqual(headings.map((heading) => `#${heading.id}`));
       expect(new Set(links).size, guide.path).toBe(links.length);
+    }
+  });
+
+  test("the app guide links to the live store and gives Android readers a working web route", () => {
+    const html = files[APPS_PATH.slice(1) + ".html"];
+    const page = new DOMParser().parseFromString(html, "text/html");
+    expect(page.querySelector(".ra-store")?.getAttribute("href")).toBe(APP_STORE);
+    expect(page.querySelector(".ra-android a")?.getAttribute("href")).toBe("/");
+    expect(page.querySelector(".ra-android")?.textContent).toContain(ANDROID_STATUS);
+    expect(page.querySelector<HTMLMetaElement>('meta[name="apple-itunes-app"]')?.content).toBe("app-id=6842137341");
+    expect(llmsText()).toContain(APP_STORE);
+    for (const [name, source] of Object.entries(files)) {
+      expect(source, name).toContain(`href="${APPS_PATH}"`);
+      expect(source, name).not.toMatch(/No App Store or Google Play app|play\.google\.com\/store\/apps\/details\?id=com\.mothli/);
+      if (name.startsWith("compare/")) expect(source, name).toContain(`href="${APP_STORE}"`);
     }
   });
 

@@ -68,7 +68,7 @@ describe("SignInGate", () => {
     expect(library.getAttribute("href")).toBe("/library");
     const header = container.querySelector(".lp-top")!;
     expect([...header.querySelectorAll("nav a")].map((link) => link.getAttribute("href")))
-      .toEqual(["#demo", "/library", "/guides", "/compare", "#pricing"]);
+      .toEqual(["#demo", "/library", "/guides", "/compare", "#apps", "#pricing"]);
     expect(screen.getByRole("link", { name: "Sign in" }).getAttribute("href")).toBe(door.getAttribute("href"));
     expect(doors[2].getAttribute("href")).toBe(door.getAttribute("href"));
     expect(footer.querySelector('a[href="/privacy"]')).toBeTruthy();

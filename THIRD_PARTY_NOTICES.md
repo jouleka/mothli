@@ -32,3 +32,9 @@ The WebP files in `frontend/public/book-covers` (the free library's book pages, 
 are thumbnails of the same covers, made by `backend/scripts/build_book_pages.py`. The lines quoted
 on those pages are from the books' Project Gutenberg editions, which are in the public domain in
 the United States.
+
+## App Store badge
+
+The unmodified [Download on the App Store badge](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83)
+in `frontend/public/apps/app-store.svg` belongs to Apple. Its use is subject to Apple's
+[marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/).

@@ -3,9 +3,10 @@
  * light-or-dark switch and the way in. Drawn the same at build time and in the app; the switch is
  * worked by public/site.js (`data-theme-toggle`), so it works on pages that run nothing else. */
 import { type ReactNode, useEffect, useState } from "react";
+import { APPS_PATH } from "./platforms";
 import { MothliMark } from "../ui/MothliMark";
 
-export type SiteSection = "library" | "guides" | "compare" | null;
+export type SiteSection = "library" | "guides" | "compare" | "apps" | null;
 
 const PLACES: { id: Exclude<SiteSection, null>; href: string; label: string }[] = [
   { id: "library", href: "/library", label: "Free classics" },
@@ -69,6 +70,7 @@ export function SiteHeader({ current = null, app = false, signIn }: {
                 {place.label}
               </a>
             ))}
+            <a href={home ? "#apps" : APPS_PATH} aria-current={current === "apps" ? "page" : undefined}>Apps</a>
             <a href={home ? "#pricing" : "/#pricing"}>Pricing</a>
           </nav>
         )}

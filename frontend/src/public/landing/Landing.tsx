@@ -1,6 +1,8 @@
 /** The signed-out home page. The server and browser draw the same first example.
  * The lamp and flying moth are enhancements outside the reading flow. */
 import { type ReactNode, useEffect, useState } from "react";
+import { ReaderApps } from "../ReaderApps";
+import { ANDROID_STATUS, APP_STORE } from "../platforms";
 import { SiteHeader } from "../SiteHeader";
 import { AboutMothli, SiteFooter } from "../PublicPage";
 import type { Site } from "../site";
@@ -21,8 +23,8 @@ const FAQ: { question: string; answer: ReactNode }[] = [
     answer: <p>Yes. Upload a DRM-free EPUB, MOBI, AZW3 or FB2 file, or <a href="/library">browse free classics</a>. Copy-protected books, including most Kindle store purchases, can’t be opened.</p>,
   },
   {
-    question: "Does it work on my phone?",
-    answer: <p>Open Mothli in your browser on a phone, tablet or computer. Sign in with the same account and your place, notes and highlights follow you.</p>,
+    question: "Can I read on my phone?",
+    answer: <p>Yes. Get <a href={APP_STORE}>Mothli for iPhone and iPad</a> or read in a browser on any phone. {ANDROID_STATUS} Sign in with the same account to keep your place across devices.</p>,
   },
   {
     question: "What happens if I cancel?",
@@ -52,7 +54,7 @@ export function Landing({ door, signIn, more, notes, site }: {
     // A guide can link into a section before React and the book fonts finish laying it out.
     const id = window.location.hash.slice(1);
     let active = true;
-    if (id === "pricing" || id === "demo") {
+    if (id === "pricing" || id === "demo" || id === "apps") {
       const target = document.getElementById(id);
       const align = () => {
         if (active && window.location.hash === "#" + id) target?.scrollIntoView?.({ behavior: "instant" });
@@ -84,7 +86,7 @@ export function Landing({ door, signIn, more, notes, site }: {
             <p className="lp-lede">
               {search
                 ? <>Sign in to find <bdi>“{search}”</bdi> in the free library. Your place and highlights will follow you across devices.</>
-                : "Forgot who someone is? Lost the plot after a week away? Mothli reads along with you and answers from the pages you’ve read so far."}
+                : "Lost track of a character? Back after a week away? Ask Mothli about the story up to your bookmark."}
             </p>
             {notes}
             <div className="lp-door">
@@ -96,6 +98,13 @@ export function Landing({ door, signIn, more, notes, site }: {
               </a>
             </div>
             <p id="welcome-door" className="lp-small">Free EPUB reader. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
+            <a href={APP_STORE} className="lp-mobile-link">
+              <svg viewBox="0 0 20 24" width="17" height="20" aria-hidden="true">
+                <rect x="3" y="1.5" width="14" height="21" rx="3" />
+                <path d="M8 19.5h4" />
+              </svg>
+              Get the iPhone &amp; iPad app <span aria-hidden="true">↗</span>
+            </a>
           </div>
           <HeroDemo />
         </section>
@@ -110,6 +119,11 @@ export function Landing({ door, signIn, more, notes, site }: {
           </div>
           <BookmarkDemo />
         </section>
+
+        <ReaderApps
+          title="A chapter here, a page there."
+          intro="Read on your laptop tonight. Tomorrow, open the same book on your phone. Your place, highlights and notes come with you."
+        />
 
         <section className="lp-notes" aria-labelledby="lp-mark-title">
           <div className="lp-intro">
