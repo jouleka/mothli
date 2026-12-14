@@ -299,3 +299,22 @@ def test_importing_the_embedder_loads_no_model_library() -> None:
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True,
                          cwd=Path(__file__).resolve().parents[1], check=True)
     assert out.stdout.strip() == "[]"
+
+
+def test_the_runtime_is_loaded_with_its_telemetry_off(tmp_path) -> None:
+    """The break it catches: ONNX Runtime loaded without ``ORT_DISABLE_TELEMETRY``, so the
+    library uploads a device id and the machine's description to Microsoft from every process
+    that loads the model. The setting is read when the library is loaded, so it must be in the
+    environment before the import (a stand-in library here records what it found), and the image
+    sets it too."""
+    (tmp_path / "onnxruntime.py").write_text(
+        "import os\nseen = os.environ.get('ORT_DISABLE_TELEMETRY')\n")
+    code = ("import os, sys; os.environ.pop('ORT_DISABLE_TELEMETRY', None);"
+            f"sys.path.insert(0, {str(tmp_path)!r});"
+            "from app import passage_embedder; print(passage_embedder._runtime().seen)")
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True,
+                         cwd=Path(__file__).resolve().parents[1], check=True)
+    assert out.stdout.strip() == "1"
+    dockerfile = (Path(__file__).resolve().parents[2] / "deploy" / "Dockerfile").read_text()
+    backend = dockerfile.split(" AS backend\n", 1)[1]
+    assert re.search(r"^\s+ORT_DISABLE_TELEMETRY=1$", backend, re.M)

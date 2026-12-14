@@ -1297,7 +1297,7 @@ Docker keeps them in its build cache. `PASSAGE_MODELS=none` in `deploy/.env` bui
 without them (no download); such an image runs as before with the three switches off, and with
 one on it cannot load the model (the worker's index runs fail and retry, replies use today's
 search, and the log says the model's files are missing), so build it only for a server that
-keeps them off. `PASSAGE_MODELS=all` adds the alternative model. `PASSAGE_MODEL` picks the
+keeps them off. `PASSAGE_MODELS=all` adds the alternative model. The model's library (ONNX Runtime) would report the machine to Microsoft; the image turns that off (`ORT_DISABLE_TELEMETRY=1`), so do not unset it. `PASSAGE_MODEL` picks the
 model; leave it as it is.
 The worker, the web and the daily erase (section 4a) all read it from `deploy/app.env`, and
 they must agree: **the erase must run with the same `PASSAGE_MODEL` as the worker**, or, with

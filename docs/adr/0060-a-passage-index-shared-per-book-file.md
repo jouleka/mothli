@@ -515,6 +515,16 @@ same slot (`home_conversation.py:201`) instead of `[]`, cut and checked the same
   and `numpy`, in the `passage-index` extra: the image and CI install it, a local install does
   without it, and nothing imports them until a switch needs the model. No PyTorch, no
   `transformers`, no `tokenizers`, no pickle files, no remote code.
+- **The runtime's telemetry is off.** Microsoft's `onnxruntime` builds (1.32, Linux and macOS)
+  upload a device id and a description of the machine (operating system, processor, container or
+  virtual machine) to Microsoft's collector (`mobile.events.data.microsoft.com`) from the moment
+  the library is loaded, unless `ORT_DISABLE_TELEMETRY` is in the environment at that moment.
+  Measured in the built image with the collector's name pointed at the container itself: 4
+  connections in 45 s by default, 4 with only `disable_telemetry_events()` called after the import,
+  0 with `ORT_DISABLE_TELEMETRY=1`. The embedder sets it before it imports the library
+  (`passage_embedder._runtime`), the image sets it for every process, and a test fails if either
+  goes. What the uploads held was not read; nothing in the library's own names suggests the text
+  of an input. Runs on the Mac before this was found (the bench, the tests) did upload.
 - **Loaded lazily, once per process**, and only when a passage switch is on: the worker on its
   first `passage_index` run, the web process on its first question (step 5). A load that fails
   (files missing or altered, or a `PASSAGE_MODEL` the image was not built with) is logged once and

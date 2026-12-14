@@ -22,6 +22,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import os
 import threading
 import time
 from pathlib import Path
@@ -45,6 +46,8 @@ _START, _END, _UNKNOWN, _SHIFT = 0, 2, 3, 1
 LOAD_RETRY_SECONDS = 300.0
 
 logger = logging.getLogger("mothli.passage_index")
+# ONNX Runtime's own switch for its telemetry, read when the library is loaded (``_runtime``).
+TELEMETRY_OFF = "ORT_DISABLE_TELEMETRY"
 
 
 class PassageModelError(RuntimeError):
@@ -142,6 +145,18 @@ class PassageEmbedder:
         return tuple(float(value) for value in vector / norm)
 
 
+def _runtime():
+    """ONNX Runtime, imported with its telemetry off. Microsoft's builds (1.32 on Linux and macOS)
+    otherwise upload a device id and what they find of the machine to Microsoft's collector from
+    the moment the library is loaded; only this setting, read at that moment, stops it (calling
+    ``disable_telemetry_events`` afterwards does not). Set here as well as in the image, so no
+    process that loads the model can do without it."""
+    os.environ[TELEMETRY_OFF] = "1"
+    import onnxruntime
+
+    return onnxruntime
+
+
 def load_embedder(model_key: str, model_dir: str | Path, *, threads: int) -> PassageEmbedder:
     """Check the files and open the model. Expensive: use ``embedder_for``, which keeps it."""
     model = passage_model(model_key)
@@ -151,7 +166,7 @@ def load_embedder(model_key: str, model_dir: str | Path, *, threads: int) -> Pas
         raise ValueError("threads must be between 1 and 16")
     folder = check_model_files(model, model_dir)
 
-    import onnxruntime
+    onnxruntime = _runtime()
     import sentencepiece
 
     words = sentencepiece.SentencePieceProcessor(model_file=str(folder / WORDS_FILE))

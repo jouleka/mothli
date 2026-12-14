@@ -58,6 +58,8 @@ COPY frontend/ ./
 RUN npm run build
 
 # ---- The backend image: one image, run as the web process and as the worker -----------------
+# ORT_DISABLE_TELEMETRY: ONNX Runtime (the passage model's library) sends nothing to Microsoft;
+# app/passage_embedder.py sets it too, before it loads the library.
 FROM python:3.12.16-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df AS backend
 ENV PATH=/opt/venv/bin:$PATH \
     PYTHONDONTWRITEBYTECODE=1 \
@@ -65,7 +67,8 @@ ENV PATH=/opt/venv/bin:$PATH \
     DEPLOYMENT_MODE=hosted \
     HOSTED_STORAGE_BACKEND=filesystem \
     HOSTED_STORAGE_FILESYSTEM_ROOT=/var/lib/mothli/books \
-    PASSAGE_MODEL_DIR=/opt/mothli/passage-models
+    PASSAGE_MODEL_DIR=/opt/mothli/passage-models \
+    ORT_DISABLE_TELEMETRY=1
 RUN groupadd --system --gid 10001 mothli \
  && useradd --system --uid 10001 --gid mothli --home-dir /nonexistent --shell /usr/sbin/nologin mothli \
  && mkdir -p /var/lib/mothli/books \
