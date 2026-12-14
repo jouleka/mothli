@@ -28,9 +28,12 @@ These override anything below that was written before them; the sections have be
    The door ranks by meaning alone, among the windows wholly inside the reader's read map. Fusing
    with a word rank halved the gain on reworded questions in the bench (section 4, item 6 there);
    today's Python word search already finds exact wording.
-4. **The order of hits in a book's reply** (step 5): the four recent-reading windows first, then up
-   to six index hits. The number of meaning hits `retrieve_ask_sources` reads becomes a parameter
-   whose default stays 6; hosted passes 10.
+4. **The order of hits in a book's reply** (step 5; revised the same day after measuring it): the
+   index's three closest windows first, then the four recent-reading windows, then the index's
+   other hits (at most six index hits in all). The number of meaning hits `retrieve_ask_sources`
+   reads becomes a parameter whose default stays 6; hosted passes 10. The first version put all
+   four recent windows first; measured through the product's own code it left recall at 6 for
+   answers in earlier chapters at 0.11 (section 7, "Is that enough?").
 5. **The owner's questions 1 and 2** are answered with the recommendations, marked "assumed, owner
    to confirm before the first deploy" (end of this record).
 6. **Production facts confirmed** (they replace three items of "What this record could not
@@ -420,28 +423,45 @@ differently from the Python that makes the final choice, and the bench measured 
    happens and the call to `retrieve_ask_sources` is **identical to
    today's**.
 2. Embed `query` (`stream_conversation.py:616`) in the web process (section 8). Call
-   `passage_door([book], ..., want=12)` in one short transaction, before any model runs (as
+   `passage_door([book], ..., want=6)` in one short transaction, before any model runs (as
    `test_companion_stream_postgres.py:870` requires).
 3. For each row, `read_window` (E3) cuts the text from the reader's copy; the chapter key comes from
    the read chapter with that number. The hit is `(score, text, atom, key)`, the shape the slot takes
    (`ask.py:489`).
-4. **The order (the lead's decision 4):** `hits = the four recent-reading windows (as today), then up
-   to six index hits`, in the door's order, leaving out any that is the same window as a recent one.
-   **One change to `ask.py`**: the cap of six (`ask.py:490`) becomes a parameter,
-   `semantic_limit=6` by default (local unchanged); hosted passes 10. The recent windows keep ranks
-   1–4, and the index hits take 5–10. Names first is untouched, because the word heap and its order
-   (`ask.py:459,588`) do not change. Every hit still goes through E4. In the bench this order scored
-   0.72–0.73 against today's 0.55, and keeping the cap at 6 lost the chapter-number questions
-   (bench report, section 4, item 5).
+4. **The order (the lead's decision 4):** `hits = the index's first three hits, then the four
+   recent-reading windows (as today), then the index's other hits`: at most six index hits, in the
+   door's order, leaving out (not moving) any that is the same window as a recent one
+   (`INDEX_LEAD = 3`, `INDEX_HITS = 6` in `stream_conversation.py`). **One change to `ask.py`**:
+   the cap of six (`ask.py:490`) becomes a parameter, `semantic_limit=6` by default (local
+   unchanged); hosted passes 10. Names first is untouched, because the word heap and its order
+   (`ask.py:459,588`) do not change. Every hit still goes through E4. In the bench, with all the
+   index hits first, this scored 0.72–0.73 at 10 against today's 0.55, and keeping the cap at 6 lost
+   the chapter-number questions (bench report, section 4, item 5). Why three lead: next paragraph.
 5. The "who is X?" branch keeps today's behaviour: its first-mention windows replace the hits
    (`stream_conversation.py:725-726`). Index hits are not added there.
 
 **Is that enough?** For safety and for names first, yes. For quality, the core is the pool's first
-six (`stream_conversation.py:738`), and those are usually the recent windows. So index hits often
-arrive among the up to four extra passages (`:742`), as room allows. The evaluation (section 11)
-checks this on the same questions. If it is not enough, the next change is to give index hits their
-own slots in the core, as `ask.py:668-670` already does for semantic seeds. That is a ranking change
-with its own record, not part of this one.
+six (`stream_conversation.py:738`), and with the recent windows first those were the recent windows:
+index hits arrived among the up to four extra passages (`:742`). Measured through the product's own
+search (`scripts/passage_eval.py`, the bench's 6 books and 236 answerable questions, arctic-m2 at
+256 numbers), recall at 6, overall / answer in the chapter being read / answer in an earlier chapter:
+
+| order | recall at 6 | current chapter | earlier chapter |
+|---|---|---|---|
+| today | 0.424 | 0.69 | 0.01 |
+| recent windows first (the first version) | 0.479 | 0.72 | 0.11 |
+| index hits first | 0.627 | 0.69 | 0.53 |
+| alternating, an index hit first | 0.619 | 0.74 | 0.42 |
+| three index hits, the recent windows, the rest (chosen) | 0.636 | 0.72 | 0.50 |
+
+Recall at 10 is 0.71–0.72 for every order with the index (today 0.55), so the order decides what
+reaches the core, not whether it is found. Three leading keeps nearly all the gain for earlier
+chapters while the reader's current chapter does as well as with the recent windows first. Its cost
+is the questions that name a chapter by number: recall at 6 0.55 against today's 0.61 (all index
+hits first: 0.45). Those are left to a later step that recognises a chapter number in the question
+and reads that chapter's windows (see "Later steps"); it is not part of this record. Reworded
+questions reach 0.36 at 6 (today 0.04). Giving index hits their own slots in the core, as
+`ask.py:668-670` does for semantic seeds, would be a ranking change with its own record.
 
 **On the home screen**: each chosen book's index hits go to its `read_passages` call through the
 same slot (`home_conversation.py:201`) instead of `[]`, cut and checked the same way.
@@ -780,7 +800,9 @@ Changing the sentence checker; a name-based spoiler rule; changing story memory;
 from `book_search_documents` instead of the file (so even chosen books open no file); local mode using
 the same embedder; dropping the unused `chunks`, `chunk_embeddings` and `search_chunks_prefiltered`;
 for very large shelves, `shared_buffers`, smaller vectors or an index with its own correctness test;
-a name rule for choosing books on the home screen, if the evaluation points there.
+a name rule for choosing books on the home screen, if the evaluation points there; a chapter-number
+step for the in-book reply (a question naming "chapter 12" reads that chapter's windows, if read),
+which the order of section 7 leaves at recall at 6 of 0.55 against today's 0.61.
 
 ## What this record could not verify
 
