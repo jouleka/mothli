@@ -78,9 +78,11 @@ COPY --from=python-deps /opt/venv /opt/venv
 # Read-only model files, loaded only while a passage switch is on.
 COPY --from=passage-models /opt/mothli/passage-models /opt/mothli/passage-models
 WORKDIR /app/backend
-# Only the application package and the one deployment script: no tests, no fixtures, no .env.
+# Only the application package, the one deployment script and the owner's story-memory cost
+# measurement (run by hand, spends only under its own --max-usd): no tests, no fixtures, no .env.
 COPY backend/app ./app
 COPY backend/scripts/hosted_roles.py ./scripts/hosted_roles.py
+COPY backend/scripts/story_memory_eval.py ./scripts/story_memory_eval.py
 # The public pages written out at build time, filled in at each request (app/hosted/public_pages.py).
 COPY --from=frontend /build/prerendered/public-pages.json ./public/public-pages.json
 USER mothli:mothli
