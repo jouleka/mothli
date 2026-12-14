@@ -35,7 +35,8 @@ These override anything below that was written before them; the sections have be
    four recent windows first; measured through the product's own code it left recall at 6 for
    answers in earlier chapters at 0.11 (section 7, "Is that enough?").
 5. **The owner's questions 1 and 2** are answered with the recommendations, marked "assumed, owner
-   to confirm before the first deploy" (end of this record).
+   to confirm before the first deploy" (end of this record). Question 2 was then decided by the
+   owner the other way (item 9).
 6. **Production facts confirmed** (they replace three items of "What this record could not
    verify"): every live reader book has its stored text and both fingerprints; the worker is
    running; the newest migration on the server is 56. PostgreSQL 16 with pgvector 0.8.5.
@@ -52,6 +53,13 @@ These override anything below that was written before them; the sections have be
    builds content chapters in order up to the furthest chapter the asking reader has anything read
    in, plus two (`FRONTIER_AHEAD`), and stops there. A new book costs seconds to a minute, not
    minutes (section 10).
+9. **A file nobody holds keeps its index 30 days** (the owner's decision on question 2, 14
+   December 2026). The daily purge marks a set when it first finds nobody holding the file, as it
+   marks an edition, clears the mark when a holder is back, and erases the set when the mark is
+   30 days old. A reader who removes a book and adds it back the next week is served what was
+   built at once, and nothing is built again; 30 days is what the privacy page already promises
+   for story notes. Sets of another model or window version still go at the next run (section
+   12).
 
 ## In plain words
 
@@ -90,8 +98,8 @@ names-first ordering of passages, and local mode. With the new switches off, or 
 index has no finished chapter yet, every reply is built exactly as today.
 
 **What the owner decides** (end of this record): the wording for the privacy page and the deploys;
-and to confirm the two answers assumed here (no text of the book in the shared index; the index of
-a file nobody holds is erased at the next daily clean-up).
+and to confirm the answer assumed here (no text of the book in the shared index). The owner has
+decided the other question: the index of a file nobody holds is kept 30 days, as its notes are.
 
 ## Words used here
 
@@ -260,6 +268,7 @@ CREATE TABLE passage_sets (            -- one per file × split × window versio
   building_until TIMESTAMPTZ,
   ready_at    TIMESTAMPTZ,             -- every content chapter is in (the door does not need it)
   failed_at   TIMESTAMPTZ,
+  no_holder_since TIMESTAMPTZ,         -- the purge's mark: nobody held the file since (section 12)
   created_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
   PRIMARY KEY (owner_id, id),
   UNIQUE (owner_id, file_hash, split_hash, windows, model)
@@ -286,14 +295,17 @@ CREATE TABLE passages (
   `books.split_hash` (`0002:10`, `0031_book_split_hash.sql`), as the story door finds an edition
   (`0032:57-75`). There is no link row and nothing names a reader: the build's hold is a random
   token, not a job id. It is a separate table, not hung from the edition's `books` row: an edition
-  exists only once story memory has built a chapter (`0044:186-190`), it is kept 30 days after its
-  last holder, and the index needs neither.
+  exists only once story memory has built a chapter (`0044:186-190`), and the index does not need
+  one. Like an edition, a set is kept 30 days after its last holder (section 12), with a mark of
+  its own.
 - **Grants** (`backend/app/hosted/tenant/grants.py`, with this ADR named in a comment): worker
   `SELECT, INSERT, UPDATE` on `passage_sets`, `SELECT, INSERT` on `passage_chapters`, `INSERT` on
   `passages` (it builds), and `SELECT` on `passages`' key columns only (`owner_id, set_id, atom,
   start_offset`, in `WORKER_COLUMN_PRIVILEGES`: where a part-built chapter's windows start, never
   their numbers); the purge gets `SELECT, DELETE` on all three by its existing rule (every
-  table with an `owner_id`), and deletes sets only (the cascade removes the rest); tenant **nothing
+  table with an `owner_id`), and deletes sets only (the cascade removes the rest), and `UPDATE` of
+  one column, `passage_sets.no_holder_since` (`PURGE_COLUMN_UPDATES`; its startup check refuses an
+  `UPDATE` on any other column of the table); tenant **nothing
   on the tables** and `EXECUTE` on `passage_door(...)` and `passage_shelf(...)`, as for
   `story_memory_door(uuid)`. `EXECUTE` is revoked from `PUBLIC` in the migration. The tenant's
   startup check already refuses any privilege it holds on a table outside its list; a test keeps the
@@ -731,11 +743,21 @@ instead of a paid one; that is not part of this record.
 **Deleting.** No reader owns a row of the index, so removing a book or deleting an account removes
 nothing in it. It does remove the reader as a holder (the fingerprint is cleared,
 `repository.py:1290-1296` and ADR 0044 section 6). Their `passage_index` jobs are cancelled with
-their other jobs. **When nobody holds a file**, the daily purge deletes its sets at its next run
-(question 2, assumed), with the same holder test it uses for editions (`backend/app/hosted/purge.py`,
-`_HELD`). It also deletes sets whose model or window version is no longer the configured one. A
-file brought back costs only CPU to rebuild. Deleted rows remain in the nightly backups for up to 14
-nights, as everything else does (`backups.py:39`).
+their other jobs. **When nobody holds a file**, its sets are kept 30 days, as its edition is
+(question 2, decided by the owner), with the same holder test and the same interval
+(`backend/app/hosted/purge.py`, `_HELD`, `_UNHELD_FOR`). Each daily run first marks, in one
+transaction, every set nobody holds and has no mark yet (`no_holder_since`, now) and clears the
+mark of every set held again; then it deletes every set whose mark is 30 days old and whose file
+nobody holds even then, deciding again in the same statement. While a set waits it is served to
+nobody: the door and the shelf find a set only through the caller's own live book of its file
+(section 3). A reader who brings the file back inside the 30 days, or another reader with the same
+file, is served its finished chapters at once, and their run finds the set and builds only what is
+missing; the mark goes at the next run. A set erased under a running build ends that run cleanly
+(section 10). The purge also deletes, at once, sets whose model or window version is no longer the
+configured one, while `HOSTED_PASSAGE_INDEX` is on in its own settings. Its printed line gives the
+sets erased and the sets still inside their 30 days (`passage sets erased N, waiting N`). A file
+brought back after the 30 days costs only CPU to rebuild. Deleted rows remain in the nightly
+backups for up to 14 nights, as everything else does (`backups.py:39`).
 
 **Rollback.** Turn the switches off: every reply is today's again, with no migration needed.
 The web and the worker both restart with the new settings (the web asks for index runs, the
@@ -749,7 +771,7 @@ nothing; each deploy is the owner's to approve.
 "To find the right pages when you ask Mothli something, Mothli also works out, once for each exact
 book file, a summary of each passage's meaning in numbers. It is used for everyone who has that
 file, and each reader is offered only passages they have read. It holds no text of the book and no
-list of its words, and it is deleted when nobody has the file any more." And, for the separate
+list of its words, and it is deleted 30 days after nobody has the file any more." And, for the separate
 finding in section 4, under "Your books" (`legal.tsx:340-341`): "...stored encrypted, and their
 text, kept in our database so you can search your books."
 
@@ -788,7 +810,9 @@ suite), stand-in models in tests, tests written with the code they test.
    over successive runs, and the set becomes ready; a stopped run resumes; a run with nothing to do
    asks for no next run; a wrong copy fails before any write; a model change
    gives a new set; the time limit; the guard; a held set; a model failure marks the set; the purge
-   deletes unheld and other-model sets and keeps held ones. **First deploy (owner):
+   marks an unheld set and deletes it at 30 days, not 29, serves it to nobody meanwhile, lets a
+   holder back inside the 30 days use it as it is, deletes other-model sets at once and keeps held
+   ones. **First deploy (owner):
    `HOSTED_PASSAGE_INDEX` on, backfill, worker memory watched.**
 5. **The chat inside a book.** `backend/app/ask.py` (`semantic_limit`), `backend/app/read_map.py`
    (`read_window`), `backend/app/stream_conversation.py` (optional `passages` hook, the hit order of
@@ -805,7 +829,8 @@ suite), stand-in models in tests, tests written with the code they test.
    any missing set means today's path. **Third deploy (owner): `HOSTED_PASSAGE_SHELF` on.** It
    changes nothing a current reader sees until a shelf has more than six books read.
 7. **Words.** `frontend/src/public/legal.tsx` (approved sentences, and `UPDATED`), ADR 0042 section 8
-   marked as amended, this record's notes.
+   marked as amended, this record's notes. The page must name the passage index and say it is
+   deleted 30 days after nobody has the file, the same 30 days as for story notes.
 
 Steps 1 and 3 can be built side by side. Step 2 needs 1. Step 4 needs 3 (and, by the plan, 2's
 go). Steps 5 and 6 need 4.
@@ -819,6 +844,9 @@ go). Steps 5 and 6 need 4.
 - One more shared, derived structure per book file, built and erased with no reader involved, behind
   one more guarded function. The spoiler rule there is enforced twice, in the database and in Python,
   before today's check. It holds no text and no words of the book.
+- A file nobody holds keeps its index 30 days, served to nobody, so a book removed and added back
+  inside them is not indexed again; the price is the index's rows for those 30 days (and 14 nights
+  of backups after them), and one more column the purge may update.
 - The image grows by the model (about 315 MB for arctic-m2, 125 MB more with e5-small) and three
   libraries. Web and worker each hold the model in memory once a switch needs it.
 - Story memory, the sentence checks and local mode are untouched.
@@ -828,9 +856,11 @@ go). Steps 5 and 6 need 4.
 1. **May the shared index hold the passages' text, or their words?** **Assumed, owner to confirm
    before the first deploy: no to both** (option C, section 4). Mothli keeps no copy of a book's
    text beyond each reader's own, and the bench showed no loss from leaving the words out.
-2. **When nobody has a file any more, when is its index erased?** **Assumed, owner to confirm before
-   the first deploy: at the next daily clean-up**, because rebuilding costs only processor time. The
-   alternative is 30 days, like notes.
+2. **When nobody has a file any more, when is its index erased?** **Decided by the owner, 14
+   December 2026: kept 30 days, as story notes are.** The recommendation was the next daily
+   clean-up, because rebuilding costs only processor time; a reader who removes a book and adds it
+   back the next week should not wait for it to be indexed again, and 30 days matches the privacy
+   page's promise for notes (section 12).
 3. **The privacy page wording** (section 12): the sentence on the index, and the separate sentence
    naming the text of a reader's books that is already kept in the database for search. Recommended:
    both.

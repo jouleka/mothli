@@ -40,6 +40,7 @@ from app.hosted.tenant.grants import (  # noqa: E402
     STORE_STATE_COLUMNS,
     BILLING_FUNCTION_PRIVILEGES,
     BILLING_TABLE_PRIVILEGES,
+    PURGE_COLUMN_UPDATES,
     PURGE_OTHER_TABLE_PRIVILEGES,
     TENANT_FUNCTION_PRIVILEGES,
     TENANT_TABLE_PRIVILEGES,
@@ -115,7 +116,8 @@ class Role:
     # worker reads when a reader signed up (ADR 0045 step 6) and nothing else of ``users``.
     columns: dict[str, frozenset[str]] = field(default_factory=dict)
     # UPDATE of some columns of a table and of no other column, {table: columns}: the
-    # identity_ops role ends a session and answers a notice, and nothing else (ADR 0055).
+    # identity_ops role ends a session and answers a notice, and nothing else (ADR 0055); the
+    # purge marks a passage set nobody holds (ADR 0060).
     column_updates: dict[str, frozenset[str]] = field(default_factory=dict)
 
 
@@ -133,9 +135,9 @@ RUNTIME_ROLES: tuple[Role, ...] = (
     Role("operator", "MOTHLI_DB_OPERATOR_PASSWORD", True, OPERATOR_TABLE_PRIVILEGES,
          OPERATOR_FUNCTION_PRIVILEGES, columns=OPERATOR_COLUMN_PRIVILEGES),
     # ADR 0041 part 8: erases accounts 30 days after the reader asked (python -m app.hosted.purge).
-    # Never in web or worker.
+    # Never in web or worker. ADR 0060: and the "no holder since" mark of a passage set.
     Role("purge", "MOTHLI_DB_PURGE_PASSWORD", True, PURGE_OTHER_TABLE_PRIVILEGES, {},
-         owner_tables=True),
+         owner_tables=True, column_updates=PURGE_COLUMN_UPDATES),
     # ADR 0045 step 3: writes a reader's Polar plan from Polar's checked messages (web, the
     # Polar message route only). Row-level security enforced, like the tenant role.
     Role("billing", "MOTHLI_DB_BILLING_PASSWORD", False, BILLING_TABLE_PRIVILEGES,

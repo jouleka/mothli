@@ -1,6 +1,7 @@
-"""Erase the accounts whose 30 days have passed (ADR 0041 part 8), and the notes of book files
-nobody has held for 30 days (ADR 0044 section 6). An operator command, run once a day, under its
-own database role; never part of the web process or the worker.
+"""Erase the accounts whose 30 days have passed (ADR 0041 part 8), and the notes and passage index
+of book files nobody has held for 30 days (ADR 0044 section 6, ADR 0060 section 12). An operator
+command, run once a day, under its own database role; never part of the web process or the
+worker.
 
     python -m app.hosted.purge        # HOSTED_PURGE_DSN, and the storage settings of app.env
 
@@ -52,14 +53,19 @@ account is not pending deletion or being erased (``_HELD``). Each run:
 The notes account, its limits, its ledger and its jobs stay. A file that comes back later starts
 a new edition from its first chapter.
 
-Last, the passage index (ADR 0060 section 12): a file's set is erased, with its chapters and
-windows, at the first run that finds nobody holding the file (the same holder test), and so is
-every set of a window version or model other than this server's: that last only while the run's
-own settings have ``HOSTED_PASSAGE_INDEX`` on, so the model it compares with is the worker's.
-Rebuilding one costs only processor time, so no 30 days are kept (the owner's question 2,
-assumed). A run building a set erased under it loses its hold and stops; the next run starts the
-set again. While ``HOSTED_PASSAGE_INDEX`` is off in its settings, every waiting ``passage_index``
-job is deleted too: no worker with the switch off claims one, so it would wait for ever.
+Last, the passage index (ADR 0060 section 12). A file's set is kept 30 days after its last
+holder is first found gone, as an edition is (the owner's decision, question 2): each run marks
+a set nobody holds (the same holder test) and clears the mark of one held again, in one
+transaction; then, in another, erases with its chapters and windows every set whose mark is 30
+days old and whose file nobody holds even now. A reader who adds the book back inside the 30 days
+(or another reader with the same file) is served the set's finished chapters at once and its run
+builds only what is missing; the mark goes at the next run. Every set of a window version or
+model other than this server's is erased at once, but only while the run's own settings have
+``HOSTED_PASSAGE_INDEX`` on, so the model it compares with is the worker's. A run building a set
+erased under it loses its hold and stops; the next run starts the set again. While
+``HOSTED_PASSAGE_INDEX`` is off in its settings, unheld sets are still marked and erased after 30
+days, and every waiting ``passage_index`` job is deleted too: no worker with the switch off
+claims one, so it would wait for ever.
 """
 
 from __future__ import annotations
@@ -76,7 +82,11 @@ from psycopg import sql
 
 from app.hosted.audit import record_event
 from app.hosted.storage import SourceObjectRef
-from app.hosted.tenant.grants import ALL_TABLE_PRIVILEGES, purge_table_privileges
+from app.hosted.tenant.grants import (
+    ALL_TABLE_PRIVILEGES,
+    PURGE_COLUMN_UPDATES,
+    purge_table_privileges,
+)
 from app.hosted.tenant.models import OwnerId
 from app.hosted.tenant.repository import ERASED_WITH_THE_BOOK
 
@@ -101,7 +111,7 @@ _HELD = """EXISTS (
     AND reader.status NOT IN ('deleting','deleted'))"""
 # The same, for a passage set (ADR 0060).
 _SET_HELD = _HELD.replace("edition.", "index_set.")
-# How long an edition is kept after its last holder was first found gone.
+# How long an edition, or a passage set, is kept after its last holder was first found gone.
 _UNHELD_FOR = "interval '30 days'"
 # The edition's lock: the one a chapter's publish into it takes (``commit_chapter_memory``).
 _EDITION_LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text || ':' || %s::text, 48))"
@@ -161,7 +171,9 @@ class PostgresAccountPurge:
     def check_runtime_role(self) -> None:
         """The purge role is a non-superuser that bypasses row security (it works across owners),
         inherits nothing, and holds exactly its privileges on every table: SELECT and DELETE where
-        there is an ``owner_id``, its few others (``grants.py``), and nothing anywhere else."""
+        there is an ``owner_id``, its few others (``grants.py``), and nothing anywhere else; and
+        UPDATE of exactly its few columns (a passage set's mark) beyond the tables it updates
+        whole."""
         with self._connect() as conn:
             role = conn.execute(
                 """
@@ -187,8 +199,26 @@ class PostgresAccountPurge:
                 """,
                 (sorted(ALL_TABLE_PRIVILEGES),),
             ).fetchall()
+            updatable = conn.execute(
+                """
+                SELECT table_class.relname, attribute.attname
+                FROM pg_attribute AS attribute
+                JOIN pg_class AS table_class ON table_class.oid = attribute.attrelid
+                JOIN pg_namespace AS namespace ON namespace.oid = table_class.relnamespace
+                WHERE namespace.nspname = 'public' AND table_class.relkind IN ('r', 'p')
+                  AND attribute.attnum > 0 AND NOT attribute.attisdropped
+                  AND has_column_privilege(current_user, attribute.attrelid, attribute.attnum,
+                                           'UPDATE')
+                """
+            ).fetchall()
         actual = {table: frozenset(privileges) for table, privileges in held if privileges}
-        if actual != expected:
+        # A table updated whole (users, books) shows UPDATE on every column; those are checked
+        # above. Every other column it may update must be exactly its list.
+        columns: dict[str, frozenset[str]] = {}
+        for table, column in updatable:
+            if "UPDATE" not in expected.get(table, frozenset()):
+                columns[table] = columns.get(table, frozenset()) | {column}
+        if actual != expected or columns != PURGE_COLUMN_UPDATES:
             raise PurgeConfigurationError(
                 "purge role privileges are not exactly the owner tables and its reviewed others"
             )
@@ -369,20 +399,41 @@ class PostgresAccountPurge:
                         sql.Identifier("public", table)), (owner_id, book_id))
         return True
 
-    def erase_passage_sets(self, *, windows: str | None, model: str | None) -> int:
-        """Erase every passage set nobody holds the file of, and every set of another window
-        version or model than ``windows`` and ``model``, with their chapters and windows (the
-        tables' cascade), in one transaction. How many sets went.
+    # ---- passage sets nobody holds (ADR 0060 section 12) -----------------------------------------
 
-        ``windows`` and ``model`` both None: only the sets nobody holds go, whatever their model
-        (the purge's settings do not say which model the worker builds with)."""
+    def mark_passage_sets(self) -> None:
+        """As ``mark_editions``, for the passage sets (one transaction): a held set loses its
+        mark; an unheld one without a mark gets one, now. A mark already there is kept."""
+        with self._connect() as conn:
+            conn.execute(f"""UPDATE public.passage_sets AS index_set SET no_holder_since=NULL
+                             WHERE index_set.no_holder_since IS NOT NULL AND {_SET_HELD}""")
+            conn.execute(f"""UPDATE public.passage_sets AS index_set SET no_holder_since=now()
+                             WHERE index_set.no_holder_since IS NULL AND NOT {_SET_HELD}""")
+
+    def unheld_passage_sets(self) -> int:
+        """Sets inside their 30 days (for the operator's check that the purge runs)."""
+        with self._connect() as conn:
+            return int(conn.execute("""SELECT count(*) FROM public.passage_sets
+                                       WHERE no_holder_since IS NOT NULL""").fetchone()[0])
+
+    def erase_passage_sets(self, *, windows: str | None, model: str | None) -> int:
+        """Erase every passage set whose mark is 30 days old and whose file nobody holds now
+        (decided again in the same statement, so a holder back keeps it; the next run's marking
+        clears its mark), and every set of another window version or model than ``windows`` and
+        ``model``, with their chapters and windows (the tables' cascade), in one transaction.
+        How many sets went.
+
+        ``windows`` and ``model`` both None: only the sets nobody has held for 30 days go,
+        whatever their model (the purge's settings do not say which model the worker builds
+        with)."""
         if (windows is None) != (model is None):
             raise ValueError("give both the window version and the model, or neither")
         others = "index_set.windows<>%s OR index_set.model<>%s OR " if model is not None else ""
         with self._connect() as conn:
             return len(conn.execute(
                 f"""DELETE FROM public.passage_sets AS index_set
-                    WHERE {others}NOT {_SET_HELD}
+                    WHERE {others}(index_set.no_holder_since<=now()-{_UNHELD_FOR}
+                                   AND NOT {_SET_HELD})
                     RETURNING 1""", () if model is None else (windows, model)).fetchall())
 
     def drop_waiting_passage_jobs(self) -> int:
@@ -472,10 +523,26 @@ def purge_unheld_editions(repository: PostgresAccountPurge, storage) -> EditionP
                               waiting=repository.unheld_editions())
 
 
+@dataclass(frozen=True, slots=True)
+class PassageSetPurgeResult:
+    erased: int
+    waiting: int
+
+
+def purge_passage_sets(repository: PostgresAccountPurge, *, windows: str | None,
+                       model: str | None) -> PassageSetPurgeResult:
+    """Mark the passage sets nobody holds, then erase those nobody has held for 30 days and,
+    given ``windows`` and ``model``, those of another window version or model (ADR 0060 section
+    12). ``waiting``: the sets still inside their 30 days."""
+    repository.mark_passage_sets()
+    erased = repository.erase_passage_sets(windows=windows, model=model)
+    return PassageSetPurgeResult(erased=erased, waiting=repository.unheld_passage_sets())
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Erase the accounts whose 30 days after asking to be deleted have passed, "
-                    "and the notes of book files nobody has held for 30 days")
+                    "and the notes and passage index of book files nobody has held for 30 days")
     parser.add_argument("--dsn-env", default="HOSTED_PURGE_DSN")
     args = parser.parse_args(argv)
     dsn = os.environ.get(args.dsn_env)
@@ -500,18 +567,21 @@ def main(argv: list[str] | None = None) -> int:
     # Sets of another model or window version are erased only while this run's own settings
     # say the index is on, so its PASSAGE_MODEL is the worker's (the runbook, section 4o): a
     # purge run without the index's settings must not erase the worker's sets as "another
-    # model's". Sets nobody holds go either way. With the index off, its waiting runs go too.
+    # model's". Sets nobody holds are marked, and erased after 30 days, either way. With the
+    # index off, its waiting runs go too.
     if settings.hosted_passage_index:
-        passage_sets = repository.erase_passage_sets(
-            windows=PASSAGE_INDEX_VERSION, model=passage_model(settings.passage_model).identity)
+        passage_sets = purge_passage_sets(
+            repository, windows=PASSAGE_INDEX_VERSION,
+            model=passage_model(settings.passage_model).identity)
         passage_runs = 0
     else:
-        passage_sets = repository.erase_passage_sets(windows=None, model=None)
+        passage_sets = purge_passage_sets(repository, windows=None, model=None)
         passage_runs = repository.drop_waiting_passage_jobs()
     print(f"erased {result.erased}, unfinished {result.unfinished}, held {result.held}, "
           f"waiting {waiting}; editions erased {editions.erased}, "
           f"unfinished {editions.unfinished}, waiting {editions.waiting}; "
-          f"passage sets erased {passage_sets}, waiting runs dropped {passage_runs}")
+          f"passage sets erased {passage_sets.erased}, waiting {passage_sets.waiting}, "
+          f"waiting runs dropped {passage_runs}")
     return 1 if result.unfinished or result.held or editions.unfinished else 0
 
 

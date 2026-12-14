@@ -107,6 +107,9 @@ def test_0060_adds_the_index_and_its_job_and_changes_nothing_else(database, monk
                               " windows, model, dimensions) VALUES (%s, %s, %s, 'full-source-v1',"
                               " 'm:0123456789abcdef', 4) RETURNING id",
                               (notes, "a" * 64, "b" * 64)).fetchone()[0]
+        # The purge's "no holder since" mark (ADR 0060 section 12): a set starts without one.
+        assert conn.execute("SELECT no_holder_since FROM passage_sets WHERE id = %s",
+                            (set_id,)).fetchone() == (None,)
         with pytest.raises(psycopg.errors.ForeignKeyViolation), conn.transaction():
             conn.execute("INSERT INTO passages VALUES (%s, %s, 1, 0, 10, '[1,0,0,0]')",
                          (notes, uuid.uuid4()))
@@ -136,8 +139,9 @@ def test_the_rollback_script_restores_the_schema_before_0060(database, monkeypat
         notes = conn.execute("SELECT account_id FROM notes_account").fetchone()[0]
         set_id = conn.execute(
             "INSERT INTO passage_sets (owner_id, file_hash, split_hash, windows, model,"
-            " dimensions) VALUES (%s, %s, %s, 'full-source-v1', 'm:0123456789abcdef', 4)"
-            " RETURNING id", (notes, "a" * 64, "b" * 64)).fetchone()[0]
+            " dimensions, no_holder_since) VALUES (%s, %s, %s, 'full-source-v1',"
+            " 'm:0123456789abcdef', 4, now()) RETURNING id",
+            (notes, "a" * 64, "b" * 64)).fetchone()[0]
         conn.execute("INSERT INTO passage_chapters VALUES (%s, %s, 1, 10)", (notes, set_id))
         conn.execute("INSERT INTO passages VALUES (%s, %s, 1, 0, 10, '[1,0,0,0]')",
                      (notes, set_id))

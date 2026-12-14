@@ -8,7 +8,10 @@
 -- One index per file, split, window version and model. A set is served as its chapters are
 -- finished: ready_at only says every content chapter is in. A set marked failed serves nothing.
 -- building_token and building_until are a run's hold on the set while it builds; they name no
--- reader or job.
+-- reader or job. no_holder_since is the daily purge's mark, as an edition's is (0034): when it
+-- first found no reader holding the file. It clears the mark when a holder is back and erases
+-- the set once the mark is 30 days old. A time and nothing else; the purge may update this
+-- column of the table and no other (app/hosted/tenant/grants.py).
 CREATE TABLE passage_sets (
   owner_id        UUID NOT NULL REFERENCES notes_account (account_id),
   id              UUID NOT NULL DEFAULT gen_random_uuid(),
@@ -21,6 +24,7 @@ CREATE TABLE passage_sets (
   building_until  TIMESTAMPTZ,
   ready_at        TIMESTAMPTZ,
   failed_at       TIMESTAMPTZ,
+  no_holder_since TIMESTAMPTZ,
   created_at      TIMESTAMPTZ NOT NULL DEFAULT now(),
   PRIMARY KEY (owner_id, id),
   CONSTRAINT passage_sets_one_per_file UNIQUE (owner_id, file_hash, split_hash, windows, model),
@@ -92,7 +96,9 @@ CREATE UNIQUE INDEX ux_jobs_one_pending_companion_job
 -- books NULL means every live book of theirs. Only a set for the reader's own file (both
 -- fingerprints), the given window version and model, and not marked failed. No row at all for a
 -- caller with no owner setting, the notes account itself, a book that is not the caller's live
--- book, or a book of theirs with no fingerprint. It says nothing about what was read.
+-- book, or a book of theirs with no fingerprint. It says nothing about what was read. So a set
+-- the purge marked as held by nobody is served to nobody, here or by the door, until a reader
+-- holds its file again.
 CREATE FUNCTION passage_shelf(books UUID[], windows TEXT, model TEXT)
 RETURNS TABLE (book_id UUID, atom INTEGER, length INTEGER)
 LANGUAGE sql

@@ -236,11 +236,19 @@ BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # fingerprints, title and source cleared), as removing a book leaves a reader's: the notes
 # account's ledger, reservations and jobs still refer to it. Its notes go with its chapters
 # (the cascade of migration 0024), with the DELETE it already holds.
+#
+# ADR 0060 section 12: it erases a passage set 30 days after the last reader holding its file is
+# gone, as an edition. UPDATE of one column of passage_sets, its "no holder since" mark, and of no
+# other: the purge never changes which file, model or chapters a set is, or a run's hold on it.
+# The set goes with the DELETE it already holds there (passage_sets has an owner_id).
 PURGE_OWNER_TABLE_PRIVILEGES = frozenset({"SELECT", "DELETE"})
 PURGE_OTHER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"SELECT", "UPDATE"}),
     "audit_events": frozenset({"INSERT"}),
     "books": frozenset({"UPDATE"}),
+}
+PURGE_COLUMN_UPDATES: dict[str, frozenset[str]] = {
+    "passage_sets": frozenset({"no_holder_since"}),
 }
 
 ALL_TABLE_PRIVILEGES = frozenset(
@@ -286,3 +294,9 @@ def purge_grants(owner_tables) -> list[tuple[str, tuple[str, ...]]]:
         (table, tuple(sorted(privileges)))
         for table, privileges in sorted(purge_table_privileges(owner_tables).items())
     ]
+
+
+def purge_column_grants() -> list[tuple[str, tuple[str, ...]]]:
+    """(table, columns) pairs the purge role may UPDATE, and no other column of those tables."""
+    return [(table, tuple(sorted(columns)))
+            for table, columns in sorted(PURGE_COLUMN_UPDATES.items())]

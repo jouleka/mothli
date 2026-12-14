@@ -23,7 +23,11 @@ from psycopg import conninfo, errors, sql
 
 from app.hosted.auth.repository import AuthConfigurationError
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
-from app.hosted.tenant.grants import TENANT_TABLE_PRIVILEGES, purge_grants
+from app.hosted.tenant.grants import (
+    TENANT_TABLE_PRIVILEGES,
+    purge_column_grants,
+    purge_grants,
+)
 from app.hosted.tenant.repository import PostgresTenantRepository
 from tests.hosted import test_story_memory_door_postgres as door_gate
 from tests.hosted.test_account_deletion_postgres import _role
@@ -251,7 +255,8 @@ def test_removal_the_same_file_again_the_copy_and_erasure_work_without_the_memor
         tables = purge_grants(owner_tables(conn))
         conn.execute("UPDATE users SET status='deleting',erase_after=now()-interval '1 day'"
                      " WHERE id=%s", (a.owner,))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as purge_dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as purge_dsn:
         assert purge_account(PostgresAccountPurge(purge_dsn), shelf.app.state.object_storage,
                              a.owner)
     assert all(rows == [] for rows in everything_of(database, a.owner).values())

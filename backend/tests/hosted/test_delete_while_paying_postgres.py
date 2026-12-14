@@ -33,7 +33,7 @@ from app.hosted.auth.api import CSRF_HEADER
 from app.hosted.polar_api import PolarApi
 from app.hosted.polar_check import check
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_due_accounts
-from app.hosted.tenant.grants import purge_grants
+from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from tests.hosted import test_polar_messages_postgres as messages
 from tests.hosted.test_account_deletion_postgres import _role
 from tests.hosted.test_companion_stream_postgres import (
@@ -133,7 +133,8 @@ def desk(make_app, billing_dsn, database):
 def purge_dsn(admin_dsn: str, database: str):
     with psycopg.connect(database) as conn:
         tables = purge_grants(owner_tables(conn))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as dsn:
         yield dsn
 
 

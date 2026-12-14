@@ -325,14 +325,17 @@ docker compose -f deploy/compose.yaml run --rm purge
 The same step erases Mothli's notes on a book file nobody has any more: 30 days after the last
 reader with that exact file removed it or deleted their account (ADR 0044 section 6). A reader
 who brings the file back within the 30 days keeps the notes; one who brings it back later gets
-them built again, paid again.
+them built again, paid again. The file's passage index (section 4o) is kept and erased the same
+way, 30 days after the last reader with the file let it go (ADR 0060 section 12); brought back
+in time, it is used as it is.
 
 **Checking it ran.** Each run prints one line, for example
-`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0, waiting runs dropped 0`:
+`erased 1, unfinished 0, held 0, waiting 3; editions erased 0, unfinished 0, waiting 2; passage sets erased 0, waiting 1, waiting runs dropped 0`:
 accounts erased in this run, accounts it could not finish (it ends with an error then), accounts
 held back because their Polar plan still renews (next part; it ends with an error then too), and
 accounts still inside their 30 days; then the same for book files' notes; then the passage
-indexes erased, and the index's waiting runs dropped while it is off (section 4o). `tail deploy/backups/purge.log` shows the last runs
+indexes erased, the passage indexes nobody holds still inside their 30 days, and the index's
+waiting runs dropped while it is off (section 4o). `tail deploy/backups/purge.log` shows the last runs
 (a line `report.sh: could not tell the watcher ...` is about the alerts only, step 6a). An
 account it could not finish (book storage unreachable, the database restarted) is finished by the
 next run; nothing of it is shown to anyone meanwhile. The audit log of an erased account ends with
@@ -1306,7 +1309,7 @@ the index on in its settings, it erases every index the worker built as "another
 is then built again, at processor cost only). Do not set `PASSAGE_MODEL` or
 `HOSTED_PASSAGE_INDEX` for one service alone. With `HOSTED_PASSAGE_INDEX` off in its own
 settings the erase leaves other models' indexes alone and removes only those of book files
-nobody holds. At most
+nobody has held for 30 days. At most
 `HOSTED_PASSAGE_NEW_FILES_PER_DAY` new book files (10 unless you set it) are started for one
 reader in a day; the rest wait for the next day.
 
@@ -1380,10 +1383,13 @@ a day, then tried again. In the web, many
    `deploy/app.env`, deletes them and prints how many (`waiting runs dropped N`). A run under way
    at the restart is put back to wait and goes the same way. Nothing more is built.
 
-What was built stays until the daily erase (section 4a), which removes the index of every book
-file nobody holds any more; while `HOSTED_PASSAGE_INDEX` is on in its settings it also removes
-every index made by another model or window version. Turning the index back on later starts
-again from step 1; what is still there is used, not built again.
+What was built stays until the daily erase (section 4a), which removes the index of a book file
+30 days after the last reader holding the file let it go (it counts them in its line as
+`passage sets ... waiting N`; a reader who brings the file back inside the 30 days is served the
+index as it is, and the next run takes it off that count), whether the index is on or off; while
+`HOSTED_PASSAGE_INDEX` is on in its settings it also removes, at once, every index made by
+another model or window version. Turning the index back on later starts again from step 1; what
+is still there is used, not built again.
 
 **Going back to code from before migration 0060.** With web and worker stopped, run
 `backend/scripts/rollback_0060_passage_index.sql` as the 0045 script above shows. It drops the

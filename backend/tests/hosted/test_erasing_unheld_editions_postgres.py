@@ -54,6 +54,7 @@ from app.hosted.tenant.grants import (
     STORY_MEMORY_TABLES,
     TENANT_TABLE_PRIVILEGES,
     WORKER_TABLE_PRIVILEGES,
+    purge_column_grants,
     purge_grants,
 )
 from app.hosted.tenant.models import OwnerId
@@ -113,7 +114,8 @@ def purge(admin_dsn: str, database: str):
     """The purge, under a role holding exactly what the deployment grants it, checked."""
     with psycopg.connect(database) as conn:
         tables = purge_grants(owner_tables(conn))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as dsn:
         repository = PostgresAccountPurge(dsn)
         repository.check_runtime_role()
         yield repository

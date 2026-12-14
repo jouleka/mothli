@@ -193,8 +193,9 @@ def test_the_role_script_grants_the_purge_role_the_owner_tables_and_its_few_othe
     roles = load_roles()
     purge = next(role for role in roles.RUNTIME_ROLES if role.key == "purge")
     assert purge.tables is PURGE_OTHER_TABLE_PRIVILEGES
-    tables, functions = granted(roles.render(
-        roles.grant_statements("mothli", purge, ["books", "audit_events", "sessions"])))
+    text = roles.render(roles.grant_statements(
+        "mothli", purge, ["books", "audit_events", "sessions", "passage_sets"]))
+    tables, functions = granted(text)
     assert tables == {
         # ADR 0044 step 8: UPDATE on books, to mark an edition nobody holds and to leave an
         # erased edition's row as a bare id.
@@ -202,8 +203,14 @@ def test_the_role_script_grants_the_purge_role_the_owner_tables_and_its_few_othe
         "sessions": frozenset({"SELECT", "DELETE"}),
         "audit_events": frozenset({"SELECT", "DELETE", "INSERT"}),
         "users": frozenset({"SELECT", "UPDATE"}),
+        # ADR 0060: no UPDATE on the table; only its mark's column, below.
+        "passage_sets": frozenset({"SELECT", "DELETE"}),
     }
     assert functions == {}
+    # ADR 0060 section 12: a passage set's "no holder since" mark, and no other column of it.
+    assert purge.column_updates == {"passage_sets": {"no_holder_since"}}
+    assert [line for line in text.splitlines() if line.startswith("GRANT UPDATE (")] == [
+        'GRANT UPDATE ("no_holder_since") ON TABLE "public"."passage_sets" TO "mothli_purge";']
 
 
 def test_the_role_script_refuses_weak_or_unsafe_passwords_by_name() -> None:

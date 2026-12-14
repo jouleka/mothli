@@ -57,7 +57,7 @@ from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
 from app.hosted.runtime import HostedRuntimeRegistry
 from app.hosted.tenant import api as hosted_api
 from app.hosted.tenant import classics as hosted_classics
-from app.hosted.tenant.grants import purge_grants
+from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.tenant.repository import PostgresTenantRepository
 from app.ingest.extraction.chapter_text import segment_for_ingest, split_hash_of
@@ -583,7 +583,8 @@ def test_no_argument_device_tab_or_direct_write_moves_the_place_and_the_door_ref
     # 0044 step 6 the fourth role checked was the library command's, which is gone.)
     with psycopg.connect(database) as conn:
         tables = purge_grants(owner_tables(conn))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as purge_dsn, \
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as purge_dsn, \
             psycopg.connect(database) as conn:
         roles = {name: conn.execute(
             "SELECT has_function_privilege(%s,'story_memory_door(uuid)','EXECUTE')",
@@ -992,7 +993,8 @@ def test_removing_a_book_and_erasing_a_reader_leave_the_edition_and_take_all_of_
         tables = purge_grants(owner_tables(conn))
         conn.execute("UPDATE users SET status='deleting',erase_after=now()-interval '1 day'"
                      " WHERE id=%s", (b.owner,))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as purge_dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as purge_dsn:
         purge = PostgresAccountPurge(purge_dsn)
         assert account not in purge.due()
         assert purge_account(purge, shelf.app.state.object_storage, b.owner)

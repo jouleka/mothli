@@ -43,7 +43,7 @@ from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.jobs import PostgresWorkerRepository
 from app.hosted.limits import update_limits
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
-from app.hosted.tenant.grants import purge_grants
+from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.worker import DurableWorker
 from app.ingest.extraction.validation import ExtractionGroundingRejected
@@ -990,7 +990,8 @@ def test_a_copy_removal_and_erasure_still_work_with_story_memory_jobs_and_rows(
         tables = purge_grants(owner_tables(conn))
         conn.execute("UPDATE users SET status='deleting',erase_after=now()-interval '1 day'"
                      " WHERE id=%s", (a.owner,))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as purge_dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as purge_dsn:
         assert purge_account(PostgresAccountPurge(purge_dsn), app.state.object_storage, a.owner)
     assert jobs_of(database, a.owner) == [] and all(
         found == [] for found in memory_of(database, a.owner).values())

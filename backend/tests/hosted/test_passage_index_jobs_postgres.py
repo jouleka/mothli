@@ -7,9 +7,10 @@ rows. Proven here: the requests follow the switch; the frontier; two readers of 
 set and the one further along extends it; a whole book marked read is built over successive short
 runs and becomes ready; a stopped run is resumed; a held set waits; a run with nothing to do asks
 for nothing; a copy that is not the set's file fails before any write; a model failure marks the
-set and it is left alone a day; the day guard; a model change makes a new set; the purge erases
-unheld and other-model sets and keeps held ones; and the backfill. A stand-in model: nothing is
-downloaded or run.
+set and it is left alone a day; the day guard; a model change makes a new set; the purge keeps
+a set nobody holds 30 days (served to nobody meanwhile, used as it is by a holder who comes
+back) then erases it, erases other-model sets at once and keeps held ones; and the backfill. A
+stand-in model: nothing is downloaded or run.
 """
 
 from __future__ import annotations
@@ -27,10 +28,15 @@ from app.hosted.companion import passage_index as module
 from app.hosted.companion.jobs import CompanionJobs
 from app.hosted.companion.passage_index import PassageIndexQueue, backfill
 from app.hosted.jobs import PostgresWorkerRepository
-from app.hosted.passage_sets import PassageSet
+from app.hosted.passage_sets import PassageSet, halfvec
 from app.hosted import purge as purge_module
-from app.hosted.purge import PostgresAccountPurge, owner_tables
-from app.hosted.tenant.grants import purge_grants
+from app.hosted.purge import (
+    PassageSetPurgeResult,
+    PostgresAccountPurge,
+    owner_tables,
+    purge_passage_sets,
+)
+from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.worker import DurableWorker
 from app.main import create_app
@@ -606,7 +612,8 @@ def purge_dsn(admin_dsn, database):
     """A login role holding exactly what the deployment grants the purge, checked."""
     with psycopg.connect(database) as conn:
         tables = purge_grants(owner_tables(conn))
-    with _role(admin_dsn, database, bypass=True, tables=tables) as dsn:
+    with _role(admin_dsn, database, bypass=True, tables=tables,
+               column_updates=purge_column_grants()) as dsn:
         PostgresAccountPurge(dsn).check_runtime_role()
         yield dsn
 
@@ -620,34 +627,172 @@ def index_rows(dsn) -> dict:
     return counted
 
 
-def test_the_purge_erases_unheld_and_other_model_sets_and_keeps_held_ones(
+ARCTIC_NOW = {"windows": PASSAGE_INDEX_VERSION, "model": ARCTIC.identity}
+
+
+def marks(dsn) -> dict:
+    """Each set's "no holder since" mark, by its id."""
+    return {row["id"]: row["no_holder_since"] for row in sets(dsn)}
+
+
+def mark_age(dsn, days: int) -> None:
+    """Move every mark there is to ``days`` days ago, as if the purge had first found the file
+    unheld then (no test sleeps)."""
+    with psycopg.connect(dsn) as conn:
+        conn.execute("UPDATE passage_sets SET no_holder_since=now()-make_interval(days=>%s)"
+                     " WHERE no_holder_since IS NOT NULL", (days,))
+
+
+def set_of(dsn, book_id) -> uuid.UUID:
+    """The id of the set of this book's file."""
+    [row] = rows(dsn, "SELECT index_set.id FROM passage_sets AS index_set JOIN books AS book"
+                      " ON (book.file_hash, book.split_hash)"
+                      " = (index_set.file_hash, index_set.split_hash) WHERE book.id=%s", book_id)
+    return row["id"]
+
+
+def remove(someone, book_id) -> None:
+    assert someone.call("DELETE", f"/api/books/{book_id}").status_code == 204
+
+
+QUESTION = halfvec(StandIn().embed_passage("A question", "Who trimmed the wick?"))
+
+
+def door(dsn, owner, books) -> list[tuple]:
+    """What the door hands this reader, as the tenant role, for the server's model."""
+    with psycopg.connect(dsn) as conn, conn.transaction():
+        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
+        return [tuple(row) for row in conn.execute(
+            "SELECT book_id::text, atom, start_offset, end_offset FROM passage_door(%s::uuid[],"
+            " %s, %s, %s::halfvec, 60)",
+            (books, PASSAGE_INDEX_VERSION, ARCTIC.identity, QUESTION)).fetchall()]
+
+
+def shelf(dsn, owner, books) -> list[tuple]:
+    """The finished chapters the shelf lists for this reader, as the tenant role."""
+    with psycopg.connect(dsn) as conn, conn.transaction():
+        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
+        return [tuple(row) for row in conn.execute(
+            "SELECT book_id::text, atom FROM passage_shelf(%s::uuid[], %s, %s)",
+            (books, PASSAGE_INDEX_VERSION, ARCTIC.identity)).fetchall()]
+
+
+def test_the_purge_keeps_an_unheld_set_30_days_and_erases_other_model_sets_at_once(
         database, worker_dsn, readers, index_app, purge_dsn) -> None:
-    """The break it catches (the owner's question 2, assumed): a file nobody holds keeping its
-    index, a held file's index erased, or an old model's sets kept for ever; and, run as the
-    purge role the deployment grants, a set erased with its chapters or windows left behind (the
-    cascade) or the role refused the erasure."""
+    """The break it catches (the owner's decision on question 2, 14 December 2026): a set of a
+    file nobody holds erased before its 30 days (a reader who adds the book back next week waits
+    for it to be indexed again), or kept after them; the 30 days counted again at each run; a
+    held file's set marked or erased; or an old model's sets kept for ever. Run as the purge role
+    the deployment grants, a set erased with its chapters or windows left behind (the cascade),
+    or the role refused the mark or the erasure. Mutating the erase back to "nobody holds it"
+    alone (no 30 days) fails here."""
     a, book_a = reader(index_app, readers, "a")
     b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
     a.mark(book_a, [1])
     b.mark(book_b, [1])
     drain(worker(index_app[2], worker_dsn, StandIn()))
-    assert len(sets(database)) == 2
+    held, unheld = set_of(database, book_a), set_of(database, book_b)
     before = index_rows(database)
     assert len(before) == 2 and all(n["passage_chapters"] == 3 and n["passages"] >= 6
                                     for n in before.values())
-    with psycopg.connect(database) as conn:
-        conn.execute("UPDATE books SET deleted_at=now() WHERE id=%s", (book_b,))
+    remove(b, book_b)
     purge = PostgresAccountPurge(purge_dsn)
-    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 1
-    [kept] = sets(database)
-    assert built(database, kept["id"]) == [1, 2, 3]
-    assert index_rows(database) == {kept["id"]: before[kept["id"]]}
-    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=ARCTIC.identity) == 0
-    assert purge.erase_passage_sets(windows=None, model=None) == 0
-    assert purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=E5.identity) == 1
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(erased=0, waiting=1)
+    first = marks(database)
+    assert first[held] is None and first[unheld] is not None
+    assert index_rows(database) == before                       # marked, every row kept
+    # A mark already there is kept: the 30 days count from when the last holder was first gone.
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 1)
+    assert marks(database) == first
+    mark_age(database, 29)
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 1)
+    assert purge_passage_sets(purge, windows=None, model=None) == PassageSetPurgeResult(0, 1)
+    assert index_rows(database) == before                       # still there at 29 days
+    mark_age(database, 30)
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(1, 0)
+    assert [row["id"] for row in sets(database)] == [held]      # gone at 30, with its rows
+    assert built(database, held) == [1, 2, 3]
+    assert index_rows(database) == {held: before[held]}
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 0)
+    assert purge_passage_sets(purge, windows=None, model=None) == PassageSetPurgeResult(0, 0)
+    # A held set of a model other than the server's goes at once, with no mark and no 30 days.
+    assert purge_passage_sets(purge, windows=PASSAGE_INDEX_VERSION, model=E5.identity) == \
+        PassageSetPurgeResult(1, 0)
     assert sets(database) == [] and index_rows(database) == {}
     with pytest.raises(ValueError):
         purge.erase_passage_sets(windows=PASSAGE_INDEX_VERSION, model=None)
+
+
+def test_a_holder_back_inside_the_30_days_gets_the_set_as_it_is(
+        database, tenant_dsn, worker_dsn, readers, index_app, purge_dsn) -> None:
+    """The break it catches: a reader who removes a book and adds it back inside the 30 days
+    waiting for it to be indexed again (a new set made, or chapters already stored embedded
+    again), its finished chapters not served until the next purge, the mark left on a held set
+    (so it is erased under its reader 30 days after the first removal), or a row lost."""
+    a, book_a = reader(index_app, readers, "a")
+    a.mark(book_a, [1, 2])
+    model = StandIn()
+    work = worker(index_app[2], worker_dsn, model)
+    drain(work)
+    [index_set] = sets(database)
+    assert built(database) == [1, 2, 3, 4]
+    stored = windows_of(database)
+    remove(a, book_a)
+    purge = PostgresAccountPurge(purge_dsn)
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 1)
+    mark_age(database, 29)
+    # The same reader adds the book back, before the purge runs again: the set is theirs at once.
+    _a, again = reader(index_app, readers, "a")
+    assert again != book_a
+    assert shelf(tenant_dsn, readers["a"], [again]) == [(again, n) for n in (1, 2, 3, 4)]
+    a.mark(again, [1, 2, 3])
+    found = door(tenant_dsn, readers["a"], [again])
+    assert found and {row[1] for row in found} == {1, 2, 3}
+    embedded = model.windows
+    drain(work)
+    # The same set, used as it is: only chapter 5 (the new frontier) is embedded.
+    assert [row["id"] for row in sets(database)] == [index_set["id"]]
+    assert built(database) == [1, 2, 3, 4, 5]
+    assert [row for row in windows_of(database) if row[0] != 5] == stored
+    assert model.windows - embedded == len([row for row in windows_of(database) if row[0] == 5])
+    assert PostgresWorkerRepository(worker_dsn).new_passage_sets_today(readers["a"]) == 1
+    # The next run clears the mark and erases nothing; the set is held as any other.
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 0)
+    assert marks(database) == {index_set["id"]: None}
+    assert built(database) == [1, 2, 3, 4, 5]
+    assert [row for row in windows_of(database) if row[0] != 5] == stored
+
+
+def test_a_set_nobody_holds_is_served_to_nobody_while_it_waits(
+        database, tenant_dsn, worker_dsn, readers, index_app, purge_dsn) -> None:
+    """The break it catches: a set kept for its 30 days handed out meanwhile, to the reader who
+    removed the book (by its old id, or by asking about every book) or to anyone else. The door
+    and the shelf (migration 0060) find a set only through the caller's own live book of its
+    file, so a set nobody holds is reached by nobody; another reader with the same file holds it
+    again and is served their own read windows of it, as any holder is."""
+    a, book_a = reader(index_app, readers, "a")
+    b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
+    a.mark(book_a, [1, 2])
+    b.mark(book_b, [1, 2])
+    drain(worker(index_app[2], worker_dsn, StandIn()))
+    assert {row[0] for row in door(tenant_dsn, readers["a"], None)} == {book_a}
+    assert shelf(tenant_dsn, readers["a"], None) == [(book_a, n) for n in (1, 2, 3, 4)]
+    remove(a, book_a)
+    purge = PostgresAccountPurge(purge_dsn)
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 1)
+    for owner in (readers["a"], readers["b"]):
+        for books in (None, [book_a], [book_a, book_b]):
+            assert {row[0] for row in door(tenant_dsn, owner, books)} <= {book_b}
+            assert {row[0] for row in shelf(tenant_dsn, owner, books)} <= {book_b}
+    assert door(tenant_dsn, readers["a"], None) == []
+    assert shelf(tenant_dsn, readers["a"], None) == []
+    assert {row[0] for row in door(tenant_dsn, readers["b"], None)} == {book_b}
+    # Another reader with the very same file holds it again: their own read windows, at once.
+    _b, theirs = reader(index_app, readers, "b")
+    assert door(tenant_dsn, readers["b"], [theirs]) == []      # nothing of it read yet
+    b.mark(theirs, [1])
+    assert {row[1] for row in door(tenant_dsn, readers["b"], [theirs])} == {1}
+    assert purge_passage_sets(purge, **ARCTIC_NOW) == PassageSetPurgeResult(0, 0)
 
 
 def test_the_purge_erases_other_models_sets_only_with_the_index_on_in_its_own_settings(
@@ -655,8 +800,9 @@ def test_the_purge_erases_other_models_sets_only_with_the_index_on_in_its_own_se
         capsys) -> None:
     """The break it catches: a clean-up run without the index's settings (so with the default
     PASSAGE_MODEL, or another) erasing every set the worker built as "another model's". With
-    ``HOSTED_PASSAGE_INDEX`` off in its settings it erases only the sets nobody holds; on, the
-    sets of a model other than its own go too."""
+    ``HOSTED_PASSAGE_INDEX`` off in its settings it still marks the sets nobody holds and erases
+    them after 30 days, and nothing else; on, the sets of a model other than its own go too, at
+    once. The printed line shows the sets waiting out their 30 days."""
     a, book_a = reader(index_app, readers, "a")
     b, book_b = reader(index_app, readers, "b", book("A Different Lamp Book"))
     a.mark(book_a, [1])
@@ -679,16 +825,21 @@ def test_the_purge_erases_other_models_sets_only_with_the_index_on_in_its_own_se
         assert purge_module.main([]) == 0
         return capsys.readouterr().out
 
-    # Off (the purge's default), and its PASSAGE_MODEL not the worker's: only B's unheld set.
-    assert "passage sets erased 1" in run()
+    # Off (the purge's default), and its PASSAGE_MODEL not the worker's: B's unheld set is
+    # marked and kept its 30 days, then erased; nothing else goes.
+    assert "passage sets erased 0, waiting 1, waiting runs dropped 0" in run()
+    assert len(sets(database)) == 2
+    mark_age(database, 30)
+    assert "passage sets erased 1, waiting 0, waiting runs dropped 0" in run()
     [kept] = sets(database)
     assert kept["model"] == E5.identity and built(database, kept["id"]) == [1, 2, 3]
-    assert "passage sets erased 0" in run(hosted_passage_index=False)
+    assert "passage sets erased 0, waiting 0" in run(hosted_passage_index=False)
     # On, with the worker's model: nothing else goes.
-    assert "passage sets erased 0" in run(hosted_passage_index=True,
-                                          passage_model="intfloat/multilingual-e5-small")
-    # On, with another model (the runbook's warning): the worker's set is erased as another's.
-    assert "passage sets erased 1" in run(hosted_passage_index=True)
+    assert "passage sets erased 0, waiting 0" in run(
+        hosted_passage_index=True, passage_model="intfloat/multilingual-e5-small")
+    # On, with another model (the runbook's warning): the worker's set is erased as another's,
+    # at once, though a reader holds its file.
+    assert "passage sets erased 1, waiting 0" in run(hosted_passage_index=True)
     assert sets(database) == [] and index_rows(database) == {}
 
 
@@ -726,7 +877,8 @@ def test_with_the_index_off_the_purge_drops_its_waiting_runs(
         assert purge_module.main([]) == 0
         return capsys.readouterr().out
 
-    assert "passage sets erased 0, waiting runs dropped 0" in run(hosted_passage_index=True)
+    assert "passage sets erased 0, waiting 0, waiting runs dropped 0" in run(
+        hosted_passage_index=True)
     assert len(waiting(database, readers["a"]) + waiting(database, readers["b"])) == 2
     with psycopg.connect(database) as conn:           # A's is under way: it is not touched
         conn.execute("UPDATE jobs SET state='running' WHERE owner_id=%s"

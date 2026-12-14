@@ -11,9 +11,9 @@
 -- have none.
 --
 -- What is lost: nothing a reader made. The passage index (numbers worked out from book files,
--- rebuilt by the worker if the newer code comes back) and the passage_index jobs, with their
--- attempts. Those jobs never spend, so no cost row names one; if one does, the delete fails and
--- nothing is changed. The audit trail keeps their content-free lines.
+-- rebuilt by the worker if the newer code comes back) with the purge's marks on the sets nobody
+-- holds, and the passage_index jobs, with their attempts. Those jobs never spend, so no cost row
+-- names one; if one does, the delete fails and nothing is changed. The audit trail keeps their content-free lines.
 SET LOCAL lock_timeout = '5s';
 
 DROP FUNCTION passage_door(UUID[], TEXT, TEXT, HALFVEC, INTEGER);
