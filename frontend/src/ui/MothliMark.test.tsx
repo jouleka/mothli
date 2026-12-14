@@ -9,6 +9,9 @@ test("the header and the install icon use the same moth drawing", () => {
   const header = parse(renderToStaticMarkup(<MothliIcon />));
   const icon = parse(readFileSync("public/mothli-icon.svg", "utf8"));
   const strokes = (doc: Document) => Array.from(doc.querySelectorAll("path,circle"), node => node.outerHTML);
+  // The wings fold at x=38. A padded app tile shifts the pivot off the body.
+  expect(header.querySelector("svg")?.getAttribute("viewBox")).toBe("0 0 76 60");
+  expect(header.querySelector("svg")?.classList.contains("moth--alive")).toBe(true);
   expect(strokes(icon)).toHaveLength(8);
   expect(strokes(header)).toEqual(strokes(icon));
   expect(header.querySelector("svg")?.getAttribute("stroke-width")).toBe(icon.querySelector("g")?.getAttribute("stroke-width"));
