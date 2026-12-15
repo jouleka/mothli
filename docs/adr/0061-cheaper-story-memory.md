@@ -38,8 +38,8 @@ checking calls per chapter. Two things make it dearer than it needs to be:
    a few times over up to this many seconds before paying full price. **On, at 30 seconds.**
 
 **What it should save** (an estimate, not a promise): trimming about 12% per chapter in the
-measured sample (measured with an earlier, looser trimming rule, so perhaps somewhat less now:
-section 1), the wait up to about 20%, together roughly 25–30%.
+measured sample (measured with an earlier, looser trimming rule, so less now, possibly much
+less: section 1), the wait up to about 20%, together roughly 20–30%.
 
 **What does not change.** What a reader is shown and when, the door, the review's rules for
 anything that is not trimmed, who pays and every ceiling, chapter notes and recollections (they
@@ -282,7 +282,7 @@ model exist (section 2). No migration, nothing in the database.
 
 ## Consequences
 
-- Story memory should cost roughly a quarter less per chapter, an estimate from a small sample and
+- Story memory should cost roughly a fifth to a quarter less per chapter, an estimate from a small sample and
   the ledger, to be checked in the ledger after the switches are on.
 - A chapter's notes may lack a few details that a rewrite would have kept. Nothing unsupported is
   stored: what remains was each checked on its own.
@@ -319,8 +319,14 @@ model exist (section 2). No migration, nothing in the database.
    room" answer whose code named quota would not wait.
 3. How often a real checker locates its claims on exactly the fields it flags. Every claim
    elsewhere, or with no field, now rejects the notes, so trimming may happen less often than in
-   the measurement, which ran with the looser rule (section 1). No paid run has used the located
-   verdict yet.
+   the measurement, which ran with the looser rule (section 1). A short paid run on 15 December
+   2026 (trimming on with the located verdict, the wait at 30 s, *Frankenstein* story chapters 4
+   and 5, $0.05 in all) showed only that the provider accepts the located verdict and that
+   chapters complete with it: seven review calls answered, chapter 4 written twice and then
+   cleared (2.1 cents), chapter 5 cleared with nothing flagged (1.4 cents). No chapter was
+   trimmed in it, so how often the stricter rule trims, and what it saves, is still unmeasured.
+   The ledger after the switch is on will show it: writing calls per chapter, 1.89 since
+   1 December, should fall.
 4. Whether trimming lowers the quality of the notes as readers see them: the final check covered
    only part of the kept chapters, and twelve chapters is a small sample.
 5. Whether luna catches mistakes as well as terra: the planted-mistake test did not run.
