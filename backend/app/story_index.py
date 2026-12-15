@@ -14,7 +14,14 @@ from typing import Annotated
 
 from pydantic import BaseModel, ConfigDict, Field, StrictInt
 
-from app.last_scene import finder, name_finder, names_in, read_source, read_stretches, scene
+from app.last_scene import (
+    name_finder,
+    names_in,
+    ordinary_in,
+    read_source,
+    read_stretches,
+    scene,
+)
 from app.memory_views import _event_ids, entity_roster
 from app.read_frontier import ReadAnchor
 from app.unicode_text import fold_accents, is_proper_word
@@ -80,9 +87,10 @@ def encounters(chapters, manifest, held, anchor, cast, before=None):
     latest first, ``PAGE`` at a time below ``before``; and, on the first page, the earliest."""
     entry, other = cast["entry"], cast["other"]
     ours = [found for found in (entry, other) if found is not None]
-    finds = [name_finder(cast["roster"], str(found["entity_id"])) for found in ours]
-    stretches = read_stretches(chapters, manifest, held, anchor,
-                               max(found["revealed_at"] for found in ours))
+    stretches = list(read_stretches(chapters, manifest, held, anchor,
+                                    max(found["revealed_at"] for found in ours)))
+    ordinary = ordinary_in(stretches)
+    finds = [name_finder(cast["roster"], str(found["entity_id"]), ordinary) for found in ours]
     if None in finds:
         return {"chapters": [], "next": None, "first": None}
     body, earliest = _listing(stretches, lambda text, ranges: _places(finds, text, ranges),
@@ -157,29 +165,39 @@ def name_mentions(chapters, manifest, held, anchor, query, before=None):
     """The ``/mentions`` body: where a name with no card is found on the pages read.
 
     The query's words, accents and case folded, are matched against the words of the read text
-    only: exactly (any word), else nearly (a proper word at most 1 edit away, 2 for a query word
-    of six letters or more, or sounding the same with the same first letter); exact first, then
-    the fewest edits, then the most used. The chosen words are looked for as a phrase; when the
-    phrase is nowhere in the read text, the longest query word alone."""
+    only: exactly (any word), else, for a query word of four letters or more, nearly (a proper
+    word at most 1 edit away, 2 for a query word of six letters or more, or sounding the same
+    with the same first letter); exact first, then
+    the fewest edits, then the most used. The chosen words are looked for in a row, when every
+    query word has one; when that is nowhere in the read text, the longest query word's alone.
+    Nothing when the longest query word has none."""
     stretches = list(read_stretches(chapters, manifest, held, anchor))
     counts = Counter()
     for _ch, text, ranges in reversed(stretches):
         for start, end in ranges:
             counts.update(_WORDS.findall(text, start, end))
     chosen = [(word, _choose(word, counts)) for word in _WORDS.findall(_fold(query))]
-    chosen = [(word, surface) for word, surface in chosen if surface]
-    phrases = [" ".join(surface for _word, surface in chosen)] if chosen else []
-    if len(chosen) > 1:
-        phrases.append(max(chosen, key=lambda item: len(item[0]))[1])
-    for phrase in phrases:
-        find = finder([phrase])
+    # The longest word is the name asked for: with none like it on the pages read there is
+    # nothing to show ("Mr. Collins" before he comes is not every "Mr").
+    longest = max(chosen, key=lambda item: len(item[0]))[1] if chosen else None
+    surfaces = [surface for _word, surface in chosen]
+    phrases = [surfaces] if longest and len(surfaces) > 1 and all(surfaces) else []
+    for phrase in [*phrases, [longest]] if longest else []:
+        find = _in_a_row(phrase)
         if any(names_in(find, text, start, end)
                for _ch, text, ranges in stretches for start, end in ranges):
             def places_of(text, ranges, find=find):
                 return _places([find], text, ranges)
             body, _earliest = _listing(stretches, places_of, anchor, manifest, before)
-            return {**body, "matched": [phrase]}
+            return {**body, "matched": [" ".join(phrase)]}
     return {"chapters": [], "next": None, "matched": []}
+
+
+def _in_a_row(surfaces):
+    """A finder of the words in a row, whole, with whatever punctuation the book puts between
+    them: "Mrs. Harker", "Saint-Méran", "d’If"."""
+    pattern = re.compile(r"(?<!\w)" + r"[\W_]{1,3}".join(map(re.escape, surfaces)) + r"(?!\w)")
+    return lambda text: (match.span() for match in pattern.finditer(text))
 
 
 def _fold(text):
@@ -191,6 +209,8 @@ def _choose(word, counts):
     exact = [surface for surface in counts if _fold(surface) == word]
     if exact:
         return max(exact, key=counts.__getitem__)
+    if len(word) < 4:                      # too short to guess a spelling from: "xq" is not "X"
+        return None
     limit, key, best = (1 if len(word) <= 5 else 2), phonetic_key(word), None
     for surface, count in counts.items():
         folded = _fold(surface)

@@ -8,11 +8,16 @@ own, so no unread character next to a stretch decides whether a name in it count
 """
 import re
 
+from app.book_cast import HONORIFICS
 from app.content_scope import is_content
 from app.read_frontier import anchor_offset, source_state
 from app.retrieval_passages import normalize_source
+from app.unicode_text import fold_accents, is_proper_word, words
 
 _WORD = re.compile(r"\w")
+# Story memory writes "Darcy's letter", the book prints "Darcy’s letter": one name. One character
+# for one, so a place found in the folded text is the same place in the text shown.
+_APOSTROPHES = str.maketrans("’‘ʼ", "'''")
 
 
 def entry_of(people, person):
@@ -27,9 +32,11 @@ def finder(names, holders=None):
     at a place wins), leaving out one inside a whole longer name of ``holders[name]``, a list of
     ``(longer name, where name sits in it)``. A C-level search of these names alone: a book of
     millions of characters is read in a moment."""
-    pattern = re.compile("(?:" + "|".join(map(re.escape, sorted(names, key=len, reverse=True)))
-                         + r")(?!\w)")
-    holders = holders or {}
+    pattern = re.compile("(?:" + "|".join(map(re.escape, sorted(
+        (name.translate(_APOSTROPHES) for name in names), key=len, reverse=True))) + r")(?!\w)")
+    holders = {name.translate(_APOSTROPHES): [(longer.translate(_APOSTROPHES), offset)
+                                               for longer, offset in longers]
+               for name, longers in (holders or {}).items()}
 
     def whole(text, start, name):
         return (start >= 0 and text.startswith(name, start)
@@ -37,6 +44,7 @@ def finder(names, holders=None):
                 and not _WORD.match(text, start + len(name)))
 
     def find(text):
+        text = text.translate(_APOSTROPHES)
         at = 0
         while match := pattern.search(text, at):
             start, end = match.span()
@@ -50,11 +58,43 @@ def finder(names, holders=None):
     return find
 
 
-def name_finder(people, person):
+def _name_words(name):
+    return [word.text for word in words(normalize_source(name))]
+
+
+def _own_words(entry, people, ordinary):
+    """The words of a person's name that are theirs alone, though story memory did not list them
+    as an alias ("Elizabeth" of "Elizabeth Bennet", "Bingley" of "Mr. Bingley"): each word of
+    three letters or more after the title, when all of them are capitalised ("King of Bohemia"
+    gives none), that is no title, is in no name of any other entry, and that the pages read do
+    not also write in lowercase (``ordinary``: "Old Dantès" does not make every "Old" him)."""
+    if entry.get("type", "character") != "character":
+        return []
+    parts = _name_words(entry["canonical_name"])
+    while parts and parts[0].casefold() in HONORIFICS:
+        parts = parts[1:]
+    if not all(is_proper_word(part) for part in parts):
+        return []
+    taken = {fold_accents(word).casefold() for other in people if other is not entry
+             for name in [other["canonical_name"], *other["aliases"]] for word in _name_words(name)}
+    return [part for part in parts if len(part) >= 3 and part.casefold() not in HONORIFICS
+            and fold_accents(part).casefold() not in taken and not ordinary(part)]
+
+
+def ordinary_in(stretches):
+    """``ordinary(word)``: whether the read ``stretches`` also write the word in lowercase."""
+    def ordinary(word):
+        find = finder([word.lower()])
+        return any(next(find(text[start:end]), None)
+                   for _ch, text, ranges in stretches for start, end in ranges)
+    return ordinary
+
+
+def name_finder(people, person, ordinary):
     """A ``finder`` of the names only ``person`` owns among ``people``, or None if none is theirs
     alone. A name two entries share is nobody's, and a longer name of anyone else holding one of
     theirs is not theirs: "Mary Jane" is no mention of "Mary", nor "Castle Dracula" of
-    "Dracula"."""
+    "Dracula". A person's own name words count as well (``_own_words``)."""
     owners = {}
     for entry in people:
         # Match a canonical name in its own spelling. Skip generic descriptive aliases and
@@ -62,10 +102,13 @@ def name_finder(people, person):
         aliases = [alias for alias in entry["aliases"] if len(alias) > 1 and
                    (alias[0].isupper() or alias.lower() == alias.upper())]
         for name in [entry["canonical_name"], *aliases]:
-            name = normalize_source(name)
+            name = normalize_source(name).translate(_APOSTROPHES)
             if name:
                 owners.setdefault(name, set()).add(str(entry["entity_id"]))
     targets = {name for name, ids in owners.items() if ids == {person}}
+    entry = next((entry for entry in people if str(entry["entity_id"]) == person), None)
+    if entry is not None:
+        targets.update(word for word in _own_words(entry, people, ordinary) if word not in owners)
     if not targets:
         return None
     holders = {name: [(longer, offset) for longer in owners
@@ -138,8 +181,8 @@ def scene(ch, text, span, stretch, anchor, manifest, reach=None):
 
 def find_scene(chapters, manifest, held, anchor, people, person):
     first_chapter = entry_of(people, person)["revealed_at"]
-    find = name_finder(people, person)
-    stretches = read_stretches(chapters, manifest, held, anchor, first_chapter)
+    stretches = list(read_stretches(chapters, manifest, held, anchor, first_chapter))
+    find = name_finder(people, person, ordinary_in(stretches))
     if find is None:
         return None
     for ch, text, ranges in stretches:

@@ -133,6 +133,7 @@ from app.memory_views import (  # noqa: F401  (the three helpers are imported fr
     character_payload,
     clamp,
     entities_payload,
+    entity_roster,
     graph_payload,
     notes_payload,
 )
@@ -308,9 +309,9 @@ def character_last_scene(book_id: str, entity_id: int, body: ReadAnchor, catalog
                          store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
     eff, _, _ = _effective(book_id, body.atom, catalog, store, settings, worker)
     with store.book(book_id) as mem:
-        people = graph_payload(mem, eff)["characters"]
+        roster = entity_roster(mem, eff)
     try:
-        return lookup_scene(book_id, body, people, entity_id, catalog, settings, worker)
+        return lookup_scene(book_id, body, roster, entity_id, catalog, settings, worker)
     except LookupError as exc:
         raise HTTPException(404, "unknown character") from exc
     except ValueError as exc:

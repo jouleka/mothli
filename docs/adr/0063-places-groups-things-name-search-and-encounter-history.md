@@ -14,8 +14,9 @@ not be looked for at all. "Where did I last see them?" gives one scene and nothi
 1. **The roster** (`entity_roster`, `backend/app/memory_views.py`): the people exactly as the
    Cast shows them (`graph_payload`), then the places, groups and things as of the reader's
    chapter, with duplicates folded at view time (same kind, same name once accents, case, a
-   leading "the/a/an" and punctuation are set aside; the earliest stays, the others' names become
-   its aliases, their ids answer with it). Stored rows are not changed. A non-person is
+   leading "the", or "a"/"an" before an ordinary word, and punctuation are set aside; the earliest
+   stays, the others' names become its aliases, their ids answer with it, and its note is the one
+   noted last). Stored rows are not changed. A non-person is
    **listed** (browsed) when it has a proper name, a visible tie, or two visible events; the
    others stay in the roster only so that a name is credited to the right owner.
 2. **`GET /api/books/{id}/entities?bookmark=`**: the listed entries with their first chapter and,
@@ -28,9 +29,21 @@ not be looked for at all. "Where did I last see them?" gives one scene and nothi
    With `together`, the places where a name of each is found within 240 characters of the other
    in one read stretch (a co-mention, never called a meeting).
 5. **`POST /api/books/{id}/mentions`**: for a name with no card. The query's words are matched
-   against the words of the read text only: exactly, else a proper word one or two edits away or
-   sounding the same (`phonetic_key`, `backend/app/story_index.py`); the words found are looked
-   for as a phrase, else the longest alone.
+   against the words of the read text only: exactly, else, for a query word of four letters or
+   more, a proper word one or two edits away or sounding the same (`phonetic_key`,
+   `backend/app/story_index.py`). The words found are looked for in a row, whatever punctuation
+   the book puts between them, else the longest query word's alone; when the longest query word
+   has none, nothing is shown.
+6. **Whose name a word is** (`name_finder`, `backend/app/last_scene.py`, for the history, the
+   pairs and `/last-scene` alike): the canonical name and the name-like aliases, in the book's
+   spelling (a straight apostrophe in story memory is the book's curly one), when one entry
+   alone has them. Story memory often lists no bare form ("Jonathan Harker" with no "Jonathan",
+   "Mr. Bingley" with no "Bingley"; seen in production memory), so a person's own name words
+   count too: each word of three letters or more after the title, when all of them are
+   capitalised, that is no title, is in no name of any other entry, and that the pages read do
+   not also write in lowercase. Nothing is stored and no book is processed again.
+7. **`/character/{id}/last-scene`** answers for a place, group or thing as for a person: it reads
+   the whole roster, as the history does, so the two agree.
 
 No model is called and no job, setting or dependency is added. Both modes run the same code
 (`backend/app/story_index.py`, `backend/app/last_scene.py`, `backend/app/memory_views.py`).
@@ -54,10 +67,14 @@ times: an encounter history in about 35 ms, a name search in 100 to 250 ms.
 
 ## What does not change
 
-`/graph`, `/character/{id}` (but the two new fields) and `/character/{id}/last-scene` answer
-exactly as before. One small difference in how `/last-scene` finds names, the same in every
-read: a name is now matched inside one read stretch alone, so a name cut by the edge of what was
-read, or a longer name that runs past it, is no longer looked at across that edge.
+`/graph` and `/character/{id}` (but the two new fields) answer exactly as before.
+`/character/{id}/last-scene` keeps its shape and its bounds; which name it finds differs in three
+ways, each the same in every read. A name is matched inside one read stretch alone: a name cut by
+the edge of what was read is not looked at across that edge, and a word or a longer name that
+runs on past the edge does not hide the read part of it ("Castle" unread before "Dracula" read).
+It reads the whole roster, so a place's or a thing's longer name is no longer a mention of the
+person in it. And a person's own name words count (point 6), so it finds the latest plain
+"Elizabeth" where it found only the latest "Lizzy".
 
 ## Migration and how to turn it back
 

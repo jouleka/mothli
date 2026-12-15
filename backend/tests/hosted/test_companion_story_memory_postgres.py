@@ -543,6 +543,11 @@ def test_the_story_atlas_is_bounded_by_each_readers_place_and_book(
         assert handed["b"]["Mara falls down the lamp-hole."] == [ids["mara"]]
         assert "Corvus finds the pool." not in handed["b"]
 
+        # The last scene answers for a place as it does for a person (no card of its own: 404).
+        assert post("a", book_a, f"/character/{ids['hole']}/last-scene", anchor).json() == {
+            "scene": None}
+        assert post("a", book_a, f"/character/{uuid.uuid4()}/last-scene",
+                    anchor).status_code == 404
         found = history("a", book_a, ids["mara"])
         assert found.status_code == 200, found.text
         assert [(row["atom"], row["mentions"], row["events"])

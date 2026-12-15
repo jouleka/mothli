@@ -29,12 +29,9 @@ def clamp(requested, place, durable):
     return high_water if requested is None else min(requested, high_water)
 
 
-def _coalesce_honorific_characters(characters, relationships):
-    """Repair legacy split identities in a view without mutating stored evidence.
-
-    Only a two-token honorific plus an exact, unique one-token canonical name is folded; broad
-    surname or fuzzy matching would risk merging distinct people.
-    """
+def _honorific_variants(characters):
+    """The legacy split identities among ``characters``: (variant id -> the id it is folded into,
+    that id -> its variants)."""
     single_names = {}
     for character in characters:
         name = character["canonical_name"].strip()
@@ -52,7 +49,16 @@ def _coalesce_honorific_characters(characters, relationships):
             canonical = candidates[0]
             remap[character["entity_id"]] = canonical["entity_id"]
             folded.setdefault(canonical["entity_id"], []).append(character)
+    return remap, folded
 
+
+def _coalesce_honorific_characters(characters, relationships):
+    """Repair legacy split identities in a view without mutating stored evidence.
+
+    Only a two-token honorific plus an exact, unique one-token canonical name is folded; broad
+    surname or fuzzy matching would risk merging distinct people.
+    """
+    remap, folded = _honorific_variants(characters)
     if not remap:
         return characters, relationships
 
@@ -124,7 +130,7 @@ def character_payload(mem, eff, entity_id):
     if len(members) > 1:
         card["aliases"] = entry["aliases"]
     return {"as_of_chapter": eff, **card, "note": _note(v, members),
-            "related": _related(v, members)}
+            "related": _related(v, members, entity_roster(mem, eff))}
 
 
 def entity_roster(mem, eff):
@@ -133,12 +139,15 @@ def entity_roster(mem, eff):
 
     A place, group or thing whose name differs from an earlier-met one of its kind only by
     accents, case, a leading "the", "a" or "an", or punctuation is folded into that one: its
-    names become aliases and its id answers for it. ``listed``: shown when browsing; every
+    names become aliases and its id answers for it (as a folded person's does). ``listed``: shown when browsing; every
     person, and another kind when it has a proper name, takes part in two visible events or has
     a visible tie (an unnamed "note" or "tavern" stays in the roster, so a name still has its
     owner, but is not browsed). ``members``: the ids an entry stands for, its own first."""
     v = mem.view(eff)
-    roster = [{**person, "listed": True, "members": [person["entity_id"]]}
+    _into, variants = _honorific_variants([dict(row) for row in v.characters()])
+    roster = [{**person, "listed": True, "members": [
+        person["entity_id"], *(variant["entity_id"] for variant in
+                               variants.get(person["entity_id"], []))]}
               for person in graph_payload(mem, eff)["characters"]]
     tied = {end for edge in v.relationships() for end in (edge["src_entity"], edge["dst_entity"])}
     kept = {}
@@ -182,9 +191,13 @@ def entities_payload(mem, eff):
 
 
 def _named_words(name):
-    """A name's words, without a leading article."""
+    """A name's words, without a leading "the", or "a"/"an" before an ordinary word ("a tavern";
+    "A Company" keeps its letter)."""
     found = [word.text for word in words(name)]
-    return found[1:] if found and found[0].casefold() in _ARTICLES else found
+    first = found[0].casefold() if found else ""
+    if first == "the" or (first in _ARTICLES and len(found) > 1 and not is_proper_word(found[1])):
+        return found[1:]
+    return found
 
 
 def _event_ids(v, members):
@@ -192,27 +205,36 @@ def _event_ids(v, members):
 
 
 def _note(v, members):
-    """The note of the entity's current state as of the view, when it is a non-empty string (its
-    own, else that of an entry folded into it)."""
+    """The note of the entity's current state as of the view, when it is a non-empty string: of
+    the entries folded together, the one noted last."""
+    latest = None
     for member in members:
         state = (v.bio(member) or {}).get("state")
         note = state.get("note") if isinstance(state, dict) else None
         if isinstance(note, str) and note.strip():
-            return note
-    return None
+            noted = v.current_state(member)["revealed_at"]
+            if latest is None or noted > latest[0]:
+                latest = noted, note
+    return latest and latest[1]
 
 
-def _related(v, members):
+def _related(v, members, roster):
     """The people in the visible events the entity takes part in, most shared events first (then
-    the first met in story order), at most eight. Taking part in one event is all it says."""
+    the first met in story order), at most eight, each as the Cast shows them (a folded split
+    identity is the one person). Taking part in one event is all it says."""
     ids, shared, names = _event_ids(v, members), {}, {}
+    shown = {member: entry for entry in roster for member in entry["members"]}
     for event in v.timeline():
         if event["event_id"] not in ids:
             continue
-        for person in v.participants_of(event["event_id"]):
-            if person["type"] == "character":
-                shared[person["entity_id"]] = shared.get(person["entity_id"], 0) + 1
-                names.setdefault(person["entity_id"], person["canonical_name"])
+        here = {}
+        for found in v.participants_of(event["event_id"]):
+            if found["type"] == "character":
+                entry = shown.get(found["entity_id"], found)
+                here[entry["entity_id"]] = entry["canonical_name"]
+        for person, name in here.items():
+            shared[person] = shared.get(person, 0) + 1
+            names.setdefault(person, name)
     ranked = sorted(shared, key=lambda person: -shared[person])
     return [{"entity_id": person, "name": names[person]} for person in ranked[:_RELATED]]
 

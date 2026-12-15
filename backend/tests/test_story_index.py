@@ -163,6 +163,18 @@ def test_the_name_search_matches_only_words_of_the_read_text():
     assert search("Darsy", poisoned=True) == found
     assert search("dracula")["matched"] == ["Dracula"]
     assert search("Jonathon")["matched"] == ["Jonathan"]                  # one edit
+    assert search("Mia")["matched"] == []         # three letters: too few to guess "Mina" from
+    # The name asked for is the longest word: none like it read, nothing shown (not every "Mr").
+    titled = [("One", [("R", "Mr. Bennet met Madame de Saint-Méran. "), ("X", "Mr. Collins.")]),
+              ("Two", [("R", ANCHOR)])]
+    chapters, manifest, held = book(titled)
+    assert name_mentions(chapters, manifest, held, anchor(2), "Mr. Collins")["matched"] == []
+    assert name_mentions(chapters, manifest, held, anchor(2), "mr bennet")["matched"] == [
+        "Mr Bennet"]
+    found = name_mentions(chapters, manifest, held, anchor(2), "saint meran")
+    assert found["chapters"][0]["scenes"][0]["name"] == "Saint-Méran"
+    assert name_mentions(chapters, manifest, held, anchor(2), "\u0301Bennet")["matched"] == [
+        "Bennet"]                                 # a stray accent first: no error
     assert search("count dracula")["matched"] == ["Count Dracula"]
     assert search("dracula's castle")["matched"] == ["Dracula"]           # no such phrase read
     for query in ("Draculaa", "Zzzz", "Mina Lucy", "wolves"):
@@ -273,3 +285,27 @@ def test_the_encounter_cast_is_the_roster_as_of_the_clamped_chapter(tmp_path):
         with pytest.raises(LookupError):
             encounter_cast(mem, 2, ids["key"])
         assert encounter_cast(mem, 2, ids["league2"])["entry"]["entity_id"] == ids["league"]
+
+
+def test_a_folded_entry_keeps_its_latest_note_and_a_company_is_not_the_company(tmp_path):
+    store = Store(data_dir=str(tmp_path))
+    with store.book("b", meta={"title": "B"}) as mem:
+        early = mem.add_entity("briony lodge", "place", revealed_at=1)
+        late = mem.add_entity("Briony Lodge", "place", revealed_at=3)
+        mem.add_state(early, 1, {"note": "Quiet."})
+        mem.add_state(late, 3, {"note": "Burnt down."})
+        for name in ("A Company", "The Company", "a tavern", "The Tavern"):
+            mem.add_entity(name, "faction", revealed_at=1)
+        names = [entry["canonical_name"] for entry in entity_roster(mem, 3)]
+        assert names == ["briony lodge", "A Company", "The Company", "a tavern"]
+        assert character_payload(mem, 3, early)["note"] == "Burnt down."
+        assert character_payload(mem, 2, early)["note"] == "Quiet."
+        # A split identity the Cast folds is one person beside a place too, and in the roster.
+        zosima = mem.add_entity("Zosima", "character", revealed_at=1)
+        father = mem.add_entity("Father Zosima", "character", revealed_at=1)
+        mem.add_event("They pray at the lodge.", 1, 1,
+                      participants=[(zosima, "actor"), (father, "actor"), (early, "place")])
+        assert character_payload(mem, 3, early)["related"] == [
+            {"entity_id": zosima, "name": "Zosima"}]
+        assert [entry["members"] for entry in entity_roster(mem, 3)
+                if entry["canonical_name"] == "Zosima"] == [[zosima, father]]

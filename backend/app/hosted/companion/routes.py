@@ -67,6 +67,7 @@ from app.memory_views import (
     character_payload,
     clamp,
     entities_payload,
+    entity_roster,
     graph_payload,
     ingest_payload,
     notes_payload,
@@ -508,10 +509,10 @@ def story_character_last_scene(book_id: uuid.UUID, entity_id: str, body: ReadAnc
                                owner_id: OwnerId = Depends(_writer_mothli)):
     book = str(book_id)
     _state, memory, place, durable, _job = _remembered(request, owner_id, book)
-    people = graph_payload(memory, clamp(body.atom, place, durable))["characters"]
+    roster = entity_roster(memory, clamp(body.atom, place, durable))
     catalog, source, settings = _bound(request, owner_id)
     try:
-        return lookup_scene(book, body, people, entity_id, catalog, settings, source)
+        return lookup_scene(book, body, roster, entity_id, catalog, settings, source)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     except LookupError as exc:

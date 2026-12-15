@@ -9,11 +9,11 @@ CAST = [
 ]
 
 
-def lookup(texts, ranges, atom, quote, *, prefix="", who="1"):
+def lookup(texts, ranges, atom, quote, *, prefix="", who="1", cast=CAST):
     chapters = [{"ordinal": i, "text": text, "href": f"{i}.xhtml"} for i, text in enumerate(texts, 1)]
     manifest = {"mode": "file-driven", "atoms": [{"content_role": "content"} for _ in chapters]}
     anchor = ReadAnchor(atom=atom, quote=quote, prefix=prefix, cfi="place", position_epoch=0)
-    return find_scene(chapters, manifest, ranges, anchor, CAST, who)
+    return find_scene(chapters, manifest, ranges, anchor, cast, who)
 
 
 def test_latest_unique_alias_inside_read_ranges_before_exact_place_even_on_a_reread():
@@ -45,3 +45,38 @@ def test_names_before_introduction_and_generic_aliases_are_not_scenes():
     ranges = {1: [(0, len(first))], 2: [(0, len(second))]}
     assert lookup([first, second], ranges, 2, "Here.", who="2") is None
     assert lookup([first, second], ranges, 2, "Here.") is None
+
+
+def test_a_persons_own_name_words_count_unless_shared_ordinary_or_of_a_title_or_a_place():
+    cast = [{"entity_id": number, "canonical_name": name, "aliases": aliases, "revealed_at": 1,
+             "type": kind}
+            for number, (name, aliases, kind) in enumerate([
+                ("Elizabeth Bennet", ["Lizzy"], "character"), ("Mr. Bennet", [], "character"),
+                ("Old Dantès", [], "character"), ("King of Bohemia", [], "character"),
+                ("Netherfield Park", [], "place")], 1)]
+    text = ("Lizzy sat. Elizabeth rose; Bennet and an old Dantès. Old friends in Bohemia by the "
+            "Park. Here.")
+
+    def named(who, upto=len(text)):
+        found = lookup([text], {1: [(0, upto)]}, 1, "Here.", who=who, cast=cast)
+        return found and found["name"]
+
+    assert named("1") == "Elizabeth"            # hers alone; "Bennet" is two people's
+    assert named("2") is None
+    assert named("3") == "Dantès"               # the pages write "old" as an ordinary word
+    assert named("4") is None and named("5") is None
+    # Only the pages read decide what is ordinary: with "an old" not read, "Old" is his name.
+    assert lookup(["Old friends. An old man. Here."], {1: [(0, 12)]}, 1, "Here.", who="3",
+                  cast=cast)["name"] == "Old"
+
+
+def test_a_name_written_with_a_straight_apostrophe_is_the_books_curly_one():
+    cast = [{"entity_id": 1, "canonical_name": "Darcy's letter", "aliases": [], "revealed_at": 1,
+             "type": "object"},
+            {"entity_id": 2, "canonical_name": "Darcy", "aliases": [], "revealed_at": 1}]
+    text = "Darcy wrote. She read Darcy’s letter twice. Here."
+    found = lookup([text], {1: [(0, len(text))]}, 1, "Here.", cast=cast)
+    assert found["name"] == "Darcy’s letter"                # shown as the book prints it
+    # ...and, being the letter's name, it is no mention of the man.
+    assert lookup([text], {1: [(0, len(text))]}, 1, "Here.", who="2", cast=cast)["quote"].startswith(
+        "Darcy wrote")
