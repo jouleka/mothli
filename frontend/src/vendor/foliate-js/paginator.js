@@ -233,6 +233,19 @@ const setStylesImportant = (el, styles) => {
     for (const [k, v] of Object.entries(styles)) style.setProperty(k, v, 'important')
 }
 
+// Mothli: each spine item already starts a fresh page. WebKit honours the
+// publisher's page-break-before (converted to a column break in open()) even
+// there, leaving a blank first column. Only cancel that redundant break; keep
+// internal breaks, avoidance rules and the DOM positions used by saved CFIs.
+export const clearLeadingColumnBreak = doc => {
+    const first = doc.body.firstElementChild
+    if (!first?.style) return
+    for (let node = first.previousSibling; node; node = node.previousSibling)
+        if (node.nodeType === Node.TEXT_NODE && node.data.trim()) return
+    if (doc.defaultView.getComputedStyle(first).breakBefore === 'column')
+        first.style.setProperty('break-before', 'auto', 'important')
+}
+
 // EPUB chapters may be XHTML documents without a head. In an XML document,
 // createElement('style') also produces an inert element outside the XHTML namespace.
 export const createReaderStylesheets = doc => {
@@ -307,6 +320,7 @@ class View {
 
                 // it needs to be visible for Firefox to get computed style
                 this.#iframe.style.display = 'block'
+                clearLeadingColumnBreak(doc)
                 const { vertical, rtl } = getDirection(doc)
                 const background = getBackground(doc)
                 this.#iframe.style.display = 'none'
