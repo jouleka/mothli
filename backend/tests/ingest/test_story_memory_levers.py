@@ -20,7 +20,7 @@ from app.ingest.extraction.chapter_text import segment_for_ingest
 from app.ingest.extraction.pipeline import all_entities
 from app.ingest.extraction.prompts import extract_system_for, extract_user_prompt
 from app.ingest.extraction.schema import Extraction
-from app.ingest.extraction.validation import ExtractionVerdict
+from app.ingest.extraction.validation import ExtractionVerdict, LocatedExtractionVerdict
 from app.ingest.manifest import source_epub_path
 from app.llm.client import LLMClient
 from app.llm.versioning import ModelMigrationRequired
@@ -115,7 +115,7 @@ def scripted(library, monkeypatch, flags):
         calls.append((schema, str(system), str(user)))
         if schema is Extraction:
             return extraction_value(), {"in": 11, "out": 3}
-        reviews = sum(1 for call in calls if call[0] is ExtractionVerdict)
+        reviews = sum(1 for call in calls if call[0] is not Extraction)
         return verdict(user, **(flags[reviews - 1] if reviews <= len(flags) else {})), {"in": 13, "out": 2}
     monkeypatch.setattr(client, "complete", complete)
     return client, calls
@@ -133,7 +133,7 @@ def test_trimming_removes_a_flagged_event_with_no_second_extraction_or_review(li
         incarnation=library.catalog.get_book(book_id)["incarnation"], generation=0,
         require_incarnation=lambda *_a: None, require_worker_incarnation=lambda *_a: None,
         publish_validated=lambda *_a: None, book_lifecycle=lambda _b: _nothing())
-    assert [call[0] for call in calls] == [Extraction, ExtractionVerdict]
+    assert [call[0] for call in calls] == [Extraction, LocatedExtractionVerdict]
     assert seen == [{"event": "cleared", "ordinal": 1, "repair": False,
                      "trimmed": ["/events/0/summary"]}]
     with library.memory.book(book_id) as mem:
@@ -148,14 +148,18 @@ def test_trimming_removes_a_flagged_event_with_no_second_extraction_or_review(li
     {"paths": {"/chapter_summary"}},
     {"paths": {"/entities/0/identity"}},
     {"paths": {"/events/0/summary"}, "future": True},
-    {"claims": ["An unlocated claim about the lantern."]},
+    {"claims": [{"field_id": None, "claim": "An unlocated claim about the lantern."}]},
+    # A trimmable flag, and a claim about a field it does not flag (the summary, id 0).
+    {"paths": {"/events/0/summary"},
+     "claims": [{"field_id": 0, "claim": "The summary invents the handing over."}]},
 ])
 def test_what_cannot_be_trimmed_takes_the_regenerate_path(library, monkeypatch, flag):
     book_id, chapters = library.add_book()
     client, calls = scripted(library, monkeypatch, [flag])
     settings = library.settings.model_copy(update={"story_memory_trim_flagged": True})
     ingest(library, client, settings, book_id, chapters, 1)
-    assert [call[0] for call in calls] == [Extraction, ExtractionVerdict, Extraction, ExtractionVerdict]
+    assert [call[0] for call in calls] == [Extraction, LocatedExtractionVerdict,
+                                           Extraction, LocatedExtractionVerdict]
     assert extraction_module._REPAIR_FEEDBACK_START in calls[2][2]
     assert calls[2][1] == calls[0][1] + "\n\n" + extraction_module._GROUNDING_REPAIR_INSTRUCTION
     with library.memory.book(book_id) as mem:
@@ -170,9 +174,83 @@ def test_a_regenerated_extraction_may_itself_be_trimmed(library, monkeypatch):
                                                     {"paths": {"/events/0/participants"}}])
     settings = library.settings.model_copy(update={"story_memory_trim_flagged": True})
     ingest(library, client, settings, book_id, chapters, 1)
-    assert [call[0] for call in calls] == [Extraction, ExtractionVerdict, Extraction, ExtractionVerdict]
+    assert [call[0] for call in calls] == [Extraction, LocatedExtractionVerdict,
+                                           Extraction, LocatedExtractionVerdict]
     with library.memory.book(book_id) as mem:
         assert mem._audit_all("events") == []
+
+
+def test_a_chapter_in_parts_trims_one_part_and_repairs_another(library, monkeypatch):
+    """A chapter split in two parts: the first part's flagged event is trimmed; the second
+    part's flagged summary rejects that part alone, which is written again and cleared. The
+    chapter keeps the first part trimmed and the second part's fresh extraction."""
+    book_id, chapters = library.add_book()
+    text = chapters[0]["text"]
+    half = text.index(CHAPTER, len(text) // 2)
+    parts = [text[:half], text[half:]]
+    assert "".join(parts) == text and all("Aldric" in part and "Berenice" in part for part in parts)
+    original = ChapterExtraction._extraction_chunks
+
+    def two_parts(self, title, roster, source, book_type, content_language):
+        system, chunks, limit = original(self, title, roster, source, book_type, content_language)
+        return system, (parts if source == text else chunks), limit
+    monkeypatch.setattr(ChapterExtraction, "_extraction_chunks", two_parts)
+    client, calls = scripted(library, monkeypatch, [{"paths": {"/events/0/summary"}},
+                                                    {"paths": {"/chapter_summary"}}])
+    seen = []
+    settings = library.settings.model_copy(update={"story_memory_trim_flagged": True})
+    extraction = ChapterExtraction(library.catalog, client, settings, lambda: None,
+                                   lambda _d: None, observe=seen.append)
+    extraction.ingest_through(
+        book_id, chapters, 1, store=library.store,
+        incarnation=library.catalog.get_book(book_id)["incarnation"], generation=0,
+        require_incarnation=lambda *_a: None, require_worker_incarnation=lambda *_a: None,
+        publish_validated=lambda *_a: None, book_lifecycle=lambda _b: _nothing())
+    assert [call[0] for call in calls] == [Extraction, LocatedExtractionVerdict] * 3
+    sources = [review_payload(user)["source_passages"] for schema, _s, user in calls
+               if schema is LocatedExtractionVerdict]
+    texts = ["".join(part["text"] for part in passages) for passages in sources]
+    assert texts[1] == texts[2] != texts[0]                     # the second part, twice
+    assert extraction_module._REPAIR_FEEDBACK_START in calls[4][2]
+    assert extraction_module._REPAIR_FEEDBACK_START not in calls[2][2]
+    assert seen == [{"event": "cleared", "ordinal": 1, "repair": False,
+                     "trimmed": ["/events/0/summary"]},
+                    {"event": "rejected", "ordinal": 1, "repair": False},
+                    {"event": "cleared", "ordinal": 1, "repair": True, "trimmed": []}]
+    with library.memory.book(book_id) as mem:
+        assert len(mem._audit_all("events")) == 1               # the second part's event only
+    assert library.catalog.get_cost_reservations(book_id) == []
+
+
+def test_a_trimmed_state_leaves_the_earlier_chapters_state_current(library, monkeypatch):
+    """Not a change of behaviour, pinned: trimming a chapter's flagged state writes no state for
+    that chapter, so a reader there sees the state of the chapter before (out of date, not
+    false), where a rewrite might have given the new one."""
+    book_id, chapters = library.add_book()
+    client = library.app.state.client
+    extractions, reviews = [], []
+
+    def complete(system, user, *, tier, schema):
+        if schema is Extraction:
+            extractions.append(user)
+            value = extraction_value(with_events=False)
+            value["entities"][0]["state"] = ("holds the copper lantern" if len(extractions) == 1
+                                             else "remained at the forge")
+            return value, {"in": 11, "out": 3}
+        reviews.append(user)
+        paths = {"/entities/0/state"} if len(reviews) == 2 else set()
+        return verdict(user, paths=paths), {"in": 13, "out": 2}
+    monkeypatch.setattr(client, "complete", complete)
+    settings = library.settings.model_copy(update={"story_memory_trim_flagged": True})
+    ingest(library, client, settings, book_id, chapters, 2)
+    assert len(extractions) == 2 and len(reviews) == 2         # nothing written twice
+    with library.memory.book(book_id) as mem:
+        aldric = next(row["entity_id"] for row in mem._audit_all("entities")
+                      if row["canonical_name"] == "Aldric")
+        state = mem.view(2).current_state(aldric)
+        status = state["status_json"]
+        status = json.loads(status) if isinstance(status, str) else status
+        assert state["revealed_at"] == 1 and status == {"note": "holds the copper lantern"}
 
 
 @pytest.mark.parametrize("setting", [None, False])
@@ -362,9 +440,31 @@ def test_a_pinned_model_the_provider_no_longer_serves_fails_like_an_outage(libra
 
 
 @pytest.mark.parametrize("field", ["story_memory_extraction_model", "story_memory_review_model"])
-@pytest.mark.parametrize("value", ["", " gpt-6-luna", "gpt-7-unknown", "claude-haiku-4-5-20251001"])
-def test_a_step_model_must_be_a_priced_name(tmp_path, field, value):
+@pytest.mark.parametrize("value", [
+    "", " gpt-6-luna", "gpt-7-unknown", "claude-haiku-4-5-20251001",
+    # Priced, but not a chat model; or a name merely containing a priced one.
+    "jev-1.13.0", "text-embedding-3-small", "my-gpt-4o-x", "gpt-6.1-terra-2", "openai:gpt-6-luna",
+    # The offline stub's names, with a real provider configured.
+    "stub-cheap", "stub-large", "stub:lexical-stub-256",
+])
+def test_a_step_model_must_be_a_priced_chat_model(tmp_path, field, value):
+    real = {"openai_api_key": "sk-not-a-real-key"}
+    with pytest.raises(ValueError, match=field.upper()) as refused:
+        Settings(_env_file=None, data_dir=str(tmp_path), **real, **{field: value})
+    assert str(refused.value).count(field.upper()) == 1
+    if value.strip():
+        assert value.strip() not in str(refused.value)              # only the variable's name
+    for good in ("gpt-6-luna", "gpt-6.1-terra", "gpt-6.1-sol", "gpt-4o"):
+        assert getattr(Settings(_env_file=None, data_dir=str(tmp_path), **real, **{field: good}),
+                       field) == good
+
+
+@pytest.mark.parametrize("field", ["story_memory_extraction_model", "story_memory_review_model"])
+def test_the_stubs_names_are_accepted_only_with_the_stub_provider(tmp_path, field, monkeypatch):
+    for name in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_BASE_URL", "LLM_TRANSPORT"):
+        monkeypatch.delenv(name, raising=False)
+    stub = Settings(_env_file=None, data_dir=str(tmp_path), allow_stub=True, **{field: "stub-large"})
+    assert getattr(stub, field) == "stub-large"
     with pytest.raises(ValueError, match=field.upper()):
-        Settings(_env_file=None, data_dir=str(tmp_path), **{field: value})
-    assert getattr(Settings(_env_file=None, data_dir=str(tmp_path), **{field: "gpt-6-luna"}),
-                   field) == "gpt-6-luna"
+        Settings(_env_file=None, data_dir=str(tmp_path), allow_stub=True,
+                 **{field: "stub:lexical-stub-256"})

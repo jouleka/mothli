@@ -499,13 +499,17 @@ class Settings(BaseSettings):
             raise ValueError("HOSTED_STORY_MEMORY is a hosted-mode setting")
         if self.hosted_story_memory and not self.reader_conversation_jev:
             raise ValueError("story memory in hosted mode requires READER_CONVERSATION_JEV")
-        # Story memory's per-step models: a known, priced model name, or unset. An unpriced name
-        # would be charged nothing and so pass every spend ceiling.
-        from app.cost import pricing_known
+        # Story memory's per-step models: unset, or exactly a chat model of the app's price list
+        # (an unpriced name would be charged nothing and so pass every spend ceiling; an
+        # embedding or checker entry, or a name merely containing a priced one, is no chat
+        # model). The offline stub's names only with the stub provider (tests, dry runs).
+        from app.cost import priced_chat_model
+        from app.llm.client import detect_provider
+        stub = detect_provider(self.llm_env()) == "stub"
         for label, value in (("STORY_MEMORY_EXTRACTION_MODEL", self.story_memory_extraction_model),
                              ("STORY_MEMORY_REVIEW_MODEL", self.story_memory_review_model)):
-            if value is not None and (not value.strip() or value != value.strip()
-                                      or not pricing_known(value)):
+            if value is not None and not (priced_chat_model(value) or (
+                    stub and re.fullmatch(r"stub-[a-z]+", value))):
                 raise ValueError(f"{label} must be a model name the app's price list knows")
         # ADR 0060 section 12: the passage index serves only hosted replies.
         passage_model(self.passage_model)
