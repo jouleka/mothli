@@ -60,10 +60,10 @@ export async function sceneCFI(view: SceneView, atoms: Atom[], scene: CharacterS
   // A sentence said twice: the long exact context around the name tells them apart, or nothing.
   if (hits.length > 1) hits = found(scene.before + scene.name + scene.after, scene.before);
   // A chapter kept in several files: a quotation that runs over the end of one is in neither
-  // whole. Look for the half the name is in, up to the name, then from it.
+  // whole. The half the name is in is: up to the name, or from it. The other half may be said
+  // again elsewhere, so both are looked for and only one place between them is a place.
   if (!hits.length && pages.length > 1) {
-    hits = found(scene.prefix + scene.name, scene.prefix);
-    if (!hits.length) hits = found(scene.quote.slice(scene.prefix.length), "");
+    hits = [...found(scene.prefix + scene.name, scene.prefix), ...found(scene.quote.slice(scene.prefix.length), "")];
   }
   if (signal.aborted || hits.length !== 1) return null; // Never jump to a plausible duplicate.
   return view.getCFI(hits[0].index, hits[0].range);

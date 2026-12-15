@@ -62,4 +62,8 @@ test("a quotation that runs over the end of one of the chapter's files opens in 
   expect(await sceneCFI(view("<p>Rain. 🌙</p>", "<p>Mara waits.</p>"), [atom("one.xhtml", 1)], scene, signal)).toBe("1/Mara");
   // Still never a guess: the half found twice is no place.
   expect(await sceneCFI(view("<p>🌙 Mara 🌙 Mara</p>", "<p>waits.</p>"), [atom("one.xhtml", 1)], scene, signal)).toBeNull();
+  // ...nor is the other half said again later: "Snow. 🌙 Mara" below is not where "Mara waits." is.
+  const cut = { ...scene, quote: "Snow. 🌙 Mara waits.", prefix: "Snow. 🌙 " };
+  expect(await sceneCFI(view("<p>Rain. Snow.</p>", "<p>🌙 Mara waits.</p><p>Snow. 🌙 Mara ran.</p>"),
+    [atom("one.xhtml", 1)], cut, signal)).toBeNull();
 });

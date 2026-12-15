@@ -114,6 +114,16 @@ def test_together_is_two_names_within_240_characters_inside_one_read_stretch():
     first = found["chapters"][1]["scenes"][0]
     assert first["name"] == "Jonathan" and first["quote"].startswith("Jonathan rode out. Dracula")
     assert history(1, 2, poisoned=True) == found
+    # Each name is read as its own history reads it: chapter one writes "will" as an ordinary
+    # word, so chapter two's "Will you stay, Bob?" is no page naming Will Smith and Bob.
+    roster = [{"entity_id": 1, "canonical_name": "Will Smith", "aliases": [], "type": "character",
+               "revealed_at": 1, "members": [1]},
+              {"entity_id": 2, "canonical_name": "Bob", "aliases": [], "type": "character",
+               "revealed_at": 2, "members": [2]}]
+    chapters, manifest, held = book([("One", [("R", "Will Smith said he will come.")]),
+                                     ("Two", [("R", f"Bob waited. Will you stay, Bob? {ANCHOR}")])])
+    both = {"roster": roster, "entry": roster[0], "other": roster[1], "events": {}}
+    assert encounters(chapters, manifest, held, anchor(2), both)["chapters"] == []
 
 
 def test_every_scene_opens_where_its_words_are_even_among_repeated_sentences():
@@ -171,6 +181,9 @@ def test_the_name_search_matches_only_words_of_the_read_text():
     assert name_mentions(chapters, manifest, held, anchor(2), "Mr. Collins")["matched"] == []
     assert name_mentions(chapters, manifest, held, anchor(2), "mr bennet")["matched"] == [
         "Mr Bennet"]
+    # Two words as long as each other: the one the pages have, whichever was typed first.
+    assert name_mentions(chapters, manifest, held, anchor(2), "Colins Bennet")["matched"] == [
+        "Bennet"]
     found = name_mentions(chapters, manifest, held, anchor(2), "saint meran")
     assert found["chapters"][0]["scenes"][0]["name"] == "Saint-Méran"
     assert name_mentions(chapters, manifest, held, anchor(2), "\u0301Bennet")["matched"] == [

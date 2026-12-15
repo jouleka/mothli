@@ -18,10 +18,17 @@ _WORD = re.compile(r"\w")
 # Story memory writes "Darcy's letter", the book prints "Darcy’s letter": one name. One character
 # for one, so a place found in the folded text is the same place in the text shown.
 _APOSTROPHES = str.maketrans("’‘ʼ", "'''")
+_HYPHENATED = re.compile(r"\w+(?:[-‐‑]\w+)+")
+# Always capitalised, so the pages read never show them in lowercase: "in March" is not Jo March.
+_CALENDAR = frozenset(
+    "january february march april may june july august september october november december "
+    "monday tuesday wednesday thursday friday saturday sunday".split())
 
 
 def entry_of(people, person):
-    selected = next((entry for entry in people if str(entry["entity_id"]) == person), None)
+    """The entry ``person`` is, or is folded into (``members``: ADR 0063)."""
+    selected = next((entry for entry in people if person in
+                     map(str, entry.get("members") or [entry["entity_id"]])), None)
     if selected is None:
         raise LookupError("unknown character")
     return selected
@@ -66,18 +73,23 @@ def _own_words(entry, people, ordinary):
     """The words of a person's name that are theirs alone, though story memory did not list them
     as an alias ("Elizabeth" of "Elizabeth Bennet", "Bingley" of "Mr. Bingley"): each word of
     three letters or more after the title, when all of them are capitalised ("King of Bohemia"
-    gives none), that is no title, is in no name of any other entry, and that the pages read do
-    not also write in lowercase (``ordinary``: "Old Dantès" does not make every "Old" him)."""
+    gives none), that is no title, month or weekday, no half of a hyphenated name ("Saint" of
+    "Saint-Méran" would be every "Saint-Germain"), is in no name of any other entry, and that the
+    pages read do not also write in lowercase (``ordinary``: "Old Dantès" does not make every
+    "Old" him)."""
     if entry.get("type", "character") != "character":
         return []
-    parts = _name_words(entry["canonical_name"])
+    name = normalize_source(entry["canonical_name"])
+    halves = {word for joined in _HYPHENATED.findall(name) for word in _name_words(joined)}
+    parts = _name_words(name)
     while parts and parts[0].casefold() in HONORIFICS:
         parts = parts[1:]
     if not all(is_proper_word(part) for part in parts):
         return []
     taken = {fold_accents(word).casefold() for other in people if other is not entry
              for name in [other["canonical_name"], *other["aliases"]] for word in _name_words(name)}
-    return [part for part in parts if len(part) >= 3 and part.casefold() not in HONORIFICS
+    return [part for part in parts if len(part) >= 3 and part not in halves
+            and part.casefold() not in HONORIFICS and part.casefold() not in _CALENDAR
             and fold_accents(part).casefold() not in taken and not ordinary(part)]
 
 
@@ -180,8 +192,9 @@ def scene(ch, text, span, stretch, anchor, manifest, reach=None):
 
 
 def find_scene(chapters, manifest, held, anchor, people, person):
-    first_chapter = entry_of(people, person)["revealed_at"]
-    stretches = list(read_stretches(chapters, manifest, held, anchor, first_chapter))
+    entry = entry_of(people, person)
+    person = str(entry["entity_id"])
+    stretches = list(read_stretches(chapters, manifest, held, anchor, entry["revealed_at"]))
     find = name_finder(people, person, ordinary_in(stretches))
     if find is None:
         return None

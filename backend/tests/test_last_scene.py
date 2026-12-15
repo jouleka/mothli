@@ -80,3 +80,18 @@ def test_a_name_written_with_a_straight_apostrophe_is_the_books_curly_one():
     # ...and, being the letter's name, it is no mention of the man.
     assert lookup([text], {1: [(0, len(text))]}, 1, "Here.", who="2", cast=cast)["quote"].startswith(
         "Darcy wrote")
+
+
+def test_half_a_hyphenated_name_and_a_month_are_no_mention_and_a_folded_id_answers():
+    cast = [{"entity_id": 1, "canonical_name": "Saint-Méran", "aliases": [], "revealed_at": 1,
+             "members": [1, 10]},
+            {"entity_id": 2, "canonical_name": "Jo March", "aliases": [], "revealed_at": 1}]
+    text = "Saint-Méran spoke to Jo March. The Saint-Germain quarter, in March. Here."
+
+    def named(who):
+        return lookup([text], {1: [(0, len(text))]}, 1, "Here.", who=who, cast=cast)["name"]
+
+    assert named("1") == "Saint-Méran"          # not the "Saint" of Saint-Germain
+    assert named("2") == "Jo March"             # not the month
+    assert named("10") == "Saint-Méran"         # an id folded into the entry (ADR 0063)
+

@@ -89,8 +89,10 @@ def encounters(chapters, manifest, held, anchor, cast, before=None):
     ours = [found for found in (entry, other) if found is not None]
     stretches = list(read_stretches(chapters, manifest, held, anchor,
                                     max(found["revealed_at"] for found in ours)))
-    ordinary = ordinary_in(stretches)
-    finds = [name_finder(cast["roster"], str(found["entity_id"]), ordinary) for found in ours]
+    # Each name is read as its own history reads it: lowercase use counts from its first chapter.
+    finds = [name_finder(cast["roster"], str(found["entity_id"]), ordinary_in(
+        stretches if len(ours) == 1 else list(read_stretches(
+            chapters, manifest, held, anchor, found["revealed_at"])))) for found in ours]
     if None in finds:
         return {"chapters": [], "next": None, "first": None}
     body, earliest = _listing(stretches, lambda text, ranges: _places(finds, text, ranges),
@@ -179,7 +181,8 @@ def name_mentions(chapters, manifest, held, anchor, query, before=None):
     chosen = [(word, _choose(word, counts)) for word in _WORDS.findall(_fold(query))]
     # The longest word is the name asked for: with none like it on the pages read there is
     # nothing to show ("Mr. Collins" before he comes is not every "Mr").
-    longest = max(chosen, key=lambda item: len(item[0]))[1] if chosen else None
+    most = max((len(word) for word, _surface in chosen), default=0)
+    longest = next((surface for word, surface in chosen if len(word) == most and surface), None)
     surfaces = [surface for _word, surface in chosen]
     phrases = [surfaces] if longest and len(surfaces) > 1 and all(surfaces) else []
     for phrase in [*phrases, [longest]] if longest else []:
