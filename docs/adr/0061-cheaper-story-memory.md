@@ -38,7 +38,8 @@ checking calls per chapter. Two things make it dearer than it needs to be:
    a few times over up to this many seconds before paying full price. **On, at 30 seconds.**
 
 **What it should save** (an estimate, not a promise): trimming about 12% per chapter in the
-measured sample, the wait up to about 20%, together roughly 25–30%.
+measured sample (measured with an earlier, looser trimming rule, so perhaps somewhat less now:
+section 1), the wait up to about 20%, together roughly 25–30%.
 
 **What does not change.** What a reader is shown and when, the door, the review's rules for
 anything that is not trimmed, who pays and every ceiling, chapter notes and recollections (they
@@ -130,14 +131,28 @@ How to read it:
 ### 1. Trimming flagged details (`STORY_MEMORY_TRIM_FLAGGED`)
 
 With the switch on, the review is `review_and_trim_extraction` instead of `review_extraction`.
-Same prompts, same calls (one per batch), same gates. What changes is what a flag does:
+Same prompts, same calls (one per batch), same gates. Two things change: the verdict's shape, and
+what a flag does.
+
+- **Located claims.** The checker explains every unsupported fragment in its list of claims (the
+  prompt asks it to), and a claim may be about any field, or about none. So with trimming on, the
+  review asks for a slightly different verdict (`LocatedExtractionVerdict`): each claim names the
+  one listed field it is about (its id exactly as given in the batch), or null when it is not
+  about exactly one listed field (a link between two fields, or something outside the batch),
+  with the claim's text. The prompts are the same; only this part of the schema differs. With
+  trimming off, the verdict, the prompts and the calls are byte for byte those of `main` at
+  cdb188d8 (a test pins them).
 
 - **Every batch is checked** while the flags so far are trimmable (today the first flagging batch
   ends the review).
-- **The verdict is trimmable only when all of these hold:** no batch says the notes refer to a
-  later part of the story (`references_future`); every flagged field is one of the prunable kinds
-  below; and no batch states an unsupported claim without flagging a field of its own (a claim
-  that names no field cannot be trimmed).
+- **A batch is trimmable only when all of these hold:** it does not say the notes refer to a
+  later part of the story (`references_future`); every field it flags is one of the prunable
+  kinds below; and **every** claim it states names a field that this batch flags, and so removes.
+  A claim with null, with an id not in the batch, or naming a field that was not flagged (the
+  summary, an identity, a theme that is kept) makes the batch untrimmable: the notes are rejected
+  at once, as for an untrimmable flag. The text passed on to the fresh extraction stays plain:
+  the claims' own words, the rejecting batch's first, then those of the trimmable batches before
+  it, in order.
 - **What may be trimmed** (`_PRUNABLE`, `validation.py`): an entity's state (set to none); a
   relationship; an event, flagged in its summary or its participants; a theme (each left out).
   **Never** the chapter summary, and never an entity itself or its identity (name, aliases, type):
@@ -155,13 +170,22 @@ The cost: a few details per chapter are missing that a rewrite might have kept (
 per chapter against 39.4 in the sample). The gain: most "written twice" chapters are not (2
 against 6), and no chapter failed (0 against 1).
 
+**The measurement ran with an earlier, looser rule.** On 14–15 December a batch's claims were
+ignored as soon as it flagged a trimmable field; a claim about the summary beside a flagged
+theme still let the theme be trimmed and the summary cleared. An independent review found it,
+and the located-claim rule above replaced it before any of this was switched on. The stricter
+rule may trim somewhat less often than measured, and save somewhat less.
+
 ### 2. A model per step (`STORY_MEMORY_EXTRACTION_MODEL`, `STORY_MEMORY_REVIEW_MODEL`)
 
-Each, when set, must be a model the app's price list knows (`pricing_known`), so every call is
-priced and capped; anything else refuses startup. Unset, the writing is the client's cheap tier
+Each, when set, must be exactly the name of a chat model in the app's price list
+(`priced_chat_model`), so every call is priced and capped: not an embedding or checker entry,
+not a name that merely contains a priced one, and the offline stub's names only with the stub
+provider. Anything else refuses startup, with an error that names only the variable. Unset, the writing is the client's cheap tier
 and the checking its large tier, as today. No other call (the chat, chapter notes, the identity
 review) changes model. The step's client is a copy of the worker's (`with_models`), which shares
-its account, transport, health record and Flex lane; only the model changes, and with it the
+its account, transport, health record, Flex lane and the provider's refusals (`_Shared`); only
+the model changes, and with it the
 reasoning effort and the price each call is reserved and settled at.
 
 **The pinning rule for the writing model** (`_extraction_client`). A book's first committed
@@ -176,10 +200,12 @@ chapter pins its writing model, and one book never mixes writers:
 
 The checking model is stateless and may change at any time, mid-book included.
 
-**Rollback from a cheaper writing model.** Set `STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`
-explicitly; **do not unset it**. Set to terra, books already pinned to the cheaper model keep it
-and every new book is written with terra. Unset, the worker goes back to "a book pinned to another
-writer is refused", and every book begun with the cheaper model would stop building.
+**Rollback from a cheaper writing model.** Set the variable to the old model by name,
+`STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`. **Never unset it while books begun on another
+model exist.** Set to terra, books already pinned to the cheaper model keep it and every new book
+is written with terra. Unset, the worker goes back to "a book pinned to another writer is
+refused": every book begun with the cheaper model stops building (`ModelMigrationRequired`,
+which is not retried). "A book keeps its writing model" holds only while the variable is set.
 
 **Decision for now: terra for both.** Luna is not ruled out for the writing, but before it is used
 its output limit needs looking at (every failed luna write hit the 4,096-token limit) and a second
@@ -208,8 +234,9 @@ for Flex, so only they wait; it does nothing elsewhere.
   had room for a background call after waiting N s", and "flex still had no room ... after waiting
   N s; sending it standard".
 - **Copies wait the same way.** The Flex lane (whether it is asked for, the wait, and a provider's
-  refusal of it) is now one object shared by the worker's client and every `with_models` copy
-  (`_FlexLane`). Before, a refusal met by one copy was not remembered by the others.
+  refusal of it), and a provider's refusal of the prompt cache options, are now one object shared
+  by the worker's client and every `with_models` copy (`_Shared`). Before, a refusal met by one
+  copy was not remembered by the others.
 - **The lease.** The lease is renewed only before each paid call, so a call that waits must still
   fit inside it, or another worker could take the job and pay for the chapter again. With Flex on,
   the lease is now `FLEX_LEASE` plus the wait (`flex_lease`): eight and a half minutes at 30
@@ -239,8 +266,10 @@ many "still had no room after waiting 30 s" lines, the next step is to raise it,
 All four are read by the worker at startup: set them in `deploy/app.env` and restart the worker
 (`docker compose -f deploy/compose.yaml up -d worker`). The first two switches to turn on are
 trimming and the wait; they are independent and either may go first. Rollback: set the switch
-back and restart the worker. Notes already trimmed stay as they are (they were cleared). For the
-writing model, see the rollback rule in section 2. No migration, nothing in the database.
+back and restart the worker. Notes already trimmed stay as they are (they were cleared). The
+writing model is the exception: to go back, set it to the old model by name
+(`STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`), never unset it while books begun on another
+model exist (section 2). No migration, nothing in the database.
 
 ## Considered and not done
 
@@ -257,6 +286,14 @@ writing model, see the rollback rule in section 2. No migration, nothing in the 
   the ledger, to be checked in the ledger after the switches are on.
 - A chapter's notes may lack a few details that a rewrite would have kept. Nothing unsupported is
   stored: what remains was each checked on its own.
+- **A trimmed state leaves the earlier one current.** When a chapter's flagged state for a person
+  is trimmed, no state is written for that chapter, so a reader there is shown the person's state
+  from an earlier chapter: out of date, not false. A rewrite might have given the new state. This
+  is a known difference from rewriting, kept as it is (a test pins it).
+- **A book pinned to a model the provider has stopped serving** fails each run as a provider
+  outage and is retried up to the job's attempt limit, each attempt counting its reserved
+  estimate. No existing book is affected by the pin rule today: all 46 chapter receipts in
+  production on 15 December 2026 are `openai-compatible:gpt-6.1-terra`.
 - Fewer chapters fail on a single unsupported detail.
 - A background call may take up to the wait longer; the worker's lease grows by the same amount,
   so a dead worker's job is picked up up to that much later.
@@ -280,10 +317,14 @@ writing model, see the rollback rule in section 2. No migration, nothing in the 
 2. The exact error body Flex sends with "no room". The code waits on every 429 except one whose
    `code` or `type` names quota or billing, so it does not depend on Flex's own code, but a "no
    room" answer whose code named quota would not wait.
-3. Whether trimming lowers the quality of the notes as readers see them: the final check covered
+3. How often a real checker locates its claims on exactly the fields it flags. Every claim
+   elsewhere, or with no field, now rejects the notes, so trimming may happen less often than in
+   the measurement, which ran with the looser rule (section 1). No paid run has used the located
+   verdict yet.
+4. Whether trimming lowers the quality of the notes as readers see them: the final check covered
    only part of the kept chapters, and twelve chapters is a small sample.
-4. Whether luna catches mistakes as well as terra: the planted-mistake test did not run.
-5. Real timings of a chapter with the wait on, on the server.
+5. Whether luna catches mistakes as well as terra: the planted-mistake test did not run.
+6. Real timings of a chapter with the wait on, on the server.
 
 ## Built on
 

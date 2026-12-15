@@ -402,8 +402,8 @@ worker, so the worker must be on (`COMPOSE_PROFILES=worker` in `deploy/.env`, st
 AI keys it is off, like the chat. Keep it on: with it off the story panels keep telling readers
 "No one yet. Keep reading and I'll keep track of who's who.", which would never come true.
 
-**What it costs, and who pays.** Mothli pays, never a reader: about $0.09 a chapter at today's
-prices (about $7 for a whole novel), once per book file however many readers have it. It is
+**What it costs, and who pays.** Mothli pays, never a reader: about 2.3 cents a chapter (2.28
+cents in the ledger since 1 December 2026), once per book file however many readers have it. It is
 spent from the notes account (a reserved account the database makes for itself; nobody signs in
 to it), at most `HOSTED_STORY_MEMORY_USD_PER_DAY` a day ($10 unless you set it), and that counts
 toward the platform's daily cap, `HOSTED_PLATFORM_USD_PER_DAY` ($15). A chapter that does not fit
@@ -1413,10 +1413,13 @@ change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the 
   no room ... sending it standard` when it did not; many of the second mean the wait is too
   short. To stop: `FLEX_WAIT_SECONDS=0`.
 - **`STORY_MEMORY_EXTRACTION_MODEL` and `STORY_MEMORY_REVIEW_MODEL`**: leave them unset for now
-  (ADR 0061 section 2). **If the writing model was ever set to another model and you want to go
-  back, set `STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`; do not remove the line.** Books begun
-  with the other model keep it and new books use terra; with the line removed, every book begun
-  with the other model would stop building.
+  (ADR 0061 section 2). Each must be exactly a chat model the app prices (`gpt-6.1-terra`,
+  `gpt-6-luna`, ...), or the app refuses to start. **To go back from another writing model, set
+  the variable to the old model by name, `STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`. Never
+  remove the line, or leave it empty, while books begun on another model exist.** Set, books
+  begun with the other model keep it and new books use terra; removed, every book begun with the
+  other model stops building (the job fails with a model migration required, and is not
+  retried).
 
 ## 5. Restoring
 
