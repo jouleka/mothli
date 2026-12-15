@@ -4,7 +4,7 @@ import { LastScene, type SceneChapter, type SceneList, type SceneLookup, type Sc
  * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type ChapterNote, type Character, type CharacterScene, type EntityId, type StoryEntity } from "../api";
-import { searchEntities, STORY_KINDS } from "../companion/storySearch";
+import { searchEntities, shortName, STORY_KINDS } from "../companion/storySearch";
 import { Icon, type IconName } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 
@@ -34,10 +34,6 @@ export function titleWords(title: string) {
   const rest = title.replace(NAMED_CHAPTER, "").trim();
   return rest || title.trim();
 }
-export function shortName(name: string) {
-  return name.split(/\s+/)[0] ?? name;
-}
-
 export function PersonAvatar({ id, name, size = 40 }: { id: EntityId; name: string; size?: number }) {
   return (
     <span

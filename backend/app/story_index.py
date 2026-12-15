@@ -187,12 +187,14 @@ def name_mentions(chapters, manifest, held, anchor, query, before=None):
     phrases = [surfaces] if longest and len(surfaces) > 1 and all(surfaces) else []
     for phrase in [*phrases, [longest]] if longest else []:
         find = _in_a_row(phrase)
-        if any(names_in(find, text, start, end)
-               for _ch, text, ranges in stretches for start, end in ranges):
+        # As the book prints it on the pages read ("d’If", not the query's two words "d If").
+        shown = next((text[found:stop] for _ch, text, ranges in stretches for start, end in ranges
+                      for found, stop in names_in(find, text, start, end)), None)
+        if shown:
             def places_of(text, ranges, find=find):
                 return _places([find], text, ranges)
             body, _earliest = _listing(stretches, places_of, anchor, manifest, before)
-            return {**body, "matched": [" ".join(phrase)]}
+            return {**body, "matched": [" ".join(shown.split())]}
     return {"chapters": [], "next": None, "matched": []}
 
 

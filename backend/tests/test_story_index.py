@@ -180,12 +180,13 @@ def test_the_name_search_matches_only_words_of_the_read_text():
     chapters, manifest, held = book(titled)
     assert name_mentions(chapters, manifest, held, anchor(2), "Mr. Collins")["matched"] == []
     assert name_mentions(chapters, manifest, held, anchor(2), "mr bennet")["matched"] == [
-        "Mr Bennet"]
+        "Mr. Bennet"]                             # as the book prints it
     # Two words as long as each other: the one the pages have, whichever was typed first.
     assert name_mentions(chapters, manifest, held, anchor(2), "Colins Bennet")["matched"] == [
         "Bennet"]
     found = name_mentions(chapters, manifest, held, anchor(2), "saint meran")
     assert found["chapters"][0]["scenes"][0]["name"] == "Saint-Méran"
+    assert found["matched"] == ["Saint-Méran"]    # as the book prints it, not "Saint Méran"
     assert name_mentions(chapters, manifest, held, anchor(2), "\u0301Bennet")["matched"] == [
         "Bennet"]                                 # a stray accent first: no error
     assert search("count dracula")["matched"] == ["Count Dracula"]

@@ -26,6 +26,14 @@ const SAME = new Map(Object.entries({
   professor: "prof", madame: "mme", mademoiselle: "mlle",
 }));
 
+const NO_NAME = /^(?:\p{L}+\.|the|miss|lady|lord|sir|madame|monsieur|mademoiselle|doctor|captain|colonel|major|general|inspector|professor|father|aunt|uncle|count|countess|prince|princess|king|queen|duke|duchess|baron|baroness|reverend|mister|master|mistress|dame|brother|sister|old|young)$/iu;
+/** The short name a button uses ("Ask Mothli about Elizabeth"). A title or "The" alone names
+ * nobody ("Mr."), so such a name stays whole. */
+export function shortName(name: string) {
+  const first = name.split(/\s+/)[0] ?? name;
+  return NO_NAME.test(first) ? name : first;
+}
+
 /** Accents off, lowercase, punctuation to spaces, one space between words. */
 export function foldName(value: string): string {
   return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
