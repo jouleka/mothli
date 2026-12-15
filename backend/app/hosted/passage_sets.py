@@ -9,6 +9,11 @@ A run holds a set while it builds: a random token and a time (``building_token``
 ``building_until``), taken only when nobody else holds it or the other hold has run out, and
 checked and renewed in the transaction that writes each batch. The token names no reader and no
 job.
+
+The catalogue's pre-built index (ADR 0062, migration 0061) writes through the same methods, as
+the same role, finding its set by the file's two fingerprints instead of a reader's book, and
+marks the sets it built as kept for their catalogue book (``kept_for``, ``kept_since``), which
+the daily purge never marks or erases.
 """
 
 from __future__ import annotations
@@ -44,13 +49,14 @@ class PassageSet:
     failed_at: datetime | None
     failed_recently: bool
     held: bool = False          # a run's hold on it had not run out when it was read
+    kept_for: str | None = None  # the catalogue book it is kept for (ADR 0062), or None
 
 
 _SET = """
 SELECT index_set.owner_id,index_set.id,index_set.file_hash,index_set.split_hash,
        index_set.dimensions,index_set.ready_at,index_set.failed_at,
        COALESCE(index_set.failed_at>now()-(%(skip)s*interval '1 second'),false) AS failed_recently,
-       COALESCE(index_set.building_until>now(),false) AS held
+       COALESCE(index_set.building_until>now(),false) AS held,index_set.kept_for
 FROM public.passage_sets AS index_set
 JOIN public.notes_account AS notes ON notes.account_id=index_set.owner_id
 WHERE index_set.file_hash=%(file)s AND index_set.split_hash=%(split)s
@@ -61,7 +67,7 @@ WHERE index_set.file_hash=%(file)s AND index_set.split_hash=%(split)s
 def _set(row) -> PassageSet:
     return PassageSet(row["owner_id"], row["id"], row["file_hash"], row["split_hash"],
                       row["dimensions"], row["ready_at"], row["failed_at"],
-                      row["failed_recently"], row["held"])
+                      row["failed_recently"], row["held"], row["kept_for"])
 
 
 def halfvec(vector) -> str:
@@ -88,6 +94,46 @@ def _fingerprints(conn, claim) -> tuple[str, str]:
     return mine["file_hash"], mine["split_hash"]
 
 
+def _find_or_make(conn, file_hash: str, split_hash: str, *, windows: str, model: str,
+                  dimensions: int, create: bool, job) -> tuple[PassageSet | None, bool]:
+    """The set of one file for a window version and model, made now with ``create`` if there is
+    none (two callers making it at once make one), and whether this call made it. ``job``: the
+    claim whose job is stamped with when it made the set, in the same transaction, or None."""
+    key = {"file": file_hash, "split": split_hash, "windows": windows, "model": model,
+           "skip": FAILED_SKIP.total_seconds()}
+    found = conn.execute(_SET, key).fetchone()
+    made = False
+    if found is None and create:
+        with conn.transaction():
+            made = conn.execute(
+                """
+                INSERT INTO public.passage_sets
+                  (owner_id,file_hash,split_hash,windows,model,dimensions)
+                SELECT notes.account_id,%s,%s,%s,%s,%s FROM public.notes_account AS notes
+                ON CONFLICT (owner_id,file_hash,split_hash,windows,model) DO NOTHING
+                RETURNING id
+                """,
+                (file_hash, split_hash, windows, model, dimensions),
+            ).fetchone() is not None
+            if made and job is not None:
+                conn.execute(
+                    """
+                    UPDATE public.jobs
+                    SET payload_metadata=payload_metadata
+                                         ||jsonb_build_object('new_set_at',now()),
+                        updated_at=now()
+                    WHERE owner_id=%s AND id=%s
+                    """,
+                    (job.owner_id, job.job_id),
+                )
+        conn.commit()
+        # Read committed: the winner's row, if another run made it meanwhile.
+        found = conn.execute(_SET, key).fetchone()
+        if found is None:
+            raise RuntimeError("the notes account is missing")
+    return (None if found is None else _set(found)), made
+
+
 class PassageSetWrites:
     """Mixed into ``PostgresWorkerRepository``, which supplies ``_connect``."""
 
@@ -109,42 +155,20 @@ class PassageSetWrites:
 
         Raises ``LookupError`` when the claimed book is not the reader's live book in that
         incarnation, and ``FileUnknownForIndex`` when it has no fingerprint."""
-        skip = FAILED_SKIP.total_seconds()
         with self._connect() as conn:
             file_hash, split_hash = _fingerprints(conn, claim)
-            key = {"file": file_hash, "split": split_hash, "windows": windows,
-                   "model": model, "skip": skip}
-            found = conn.execute(_SET, key).fetchone()
-            made = False
-            if found is None and create:
-                with conn.transaction():
-                    made = conn.execute(
-                        """
-                        INSERT INTO public.passage_sets
-                          (owner_id,file_hash,split_hash,windows,model,dimensions)
-                        SELECT notes.account_id,%s,%s,%s,%s,%s FROM public.notes_account AS notes
-                        ON CONFLICT (owner_id,file_hash,split_hash,windows,model) DO NOTHING
-                        RETURNING id
-                        """,
-                        (file_hash, split_hash, windows, model, dimensions),
-                    ).fetchone() is not None
-                    if made:
-                        conn.execute(
-                            """
-                            UPDATE public.jobs
-                            SET payload_metadata=payload_metadata
-                                                 ||jsonb_build_object('new_set_at',now()),
-                                updated_at=now()
-                            WHERE owner_id=%s AND id=%s
-                            """,
-                            (claim.owner_id, claim.job_id),
-                        )
-                conn.commit()
-                # Read committed: the winner's row, if another run made it meanwhile.
-                found = conn.execute(_SET, key).fetchone()
-                if found is None:
-                    raise RuntimeError("the notes account is missing")
-        return (None if found is None else _set(found)), made
+            return _find_or_make(conn, file_hash, split_hash, windows=windows, model=model,
+                                 dimensions=dimensions, create=create, job=claim)
+
+    def passage_set_for_file(self, file_hash: str, split_hash: str, *, windows: str, model: str,
+                             dimensions: int, create: bool = False
+                             ) -> tuple[PassageSet | None, bool]:
+        """As ``passage_set``, for a file known by its two fingerprints rather than a reader's
+        book: the catalogue's pre-built index (ADR 0062), which no reader's job asks for, so no
+        day guard counts it."""
+        with self._connect() as conn:
+            return _find_or_make(conn, file_hash, split_hash, windows=windows, model=model,
+                                 dimensions=dimensions, create=create, job=None)
 
     def new_passage_sets_today(self, owner_id: uuid.UUID) -> int:
         """How many sets this owner's own ``passage_index`` runs made since the start of the UTC
@@ -262,3 +286,91 @@ class PassageSetWrites:
                 """,
                 (index_set.owner_id, index_set.id, token),
             )
+
+    # ---- the catalogue's kept sets (ADR 0062, migration 0061) -----------------------------------
+
+    def kept_passage_sets(self, kept_for: str, *, windows: str, model: str) -> list[PassageSet]:
+        """The sets kept for one catalogue book (``gutenberg:<number>``) of this window version
+        and model: usually one; two while a changed file's new set is being built."""
+        with self._connect() as conn:
+            return [_set(row) for row in conn.execute(
+                """
+                SELECT index_set.owner_id,index_set.id,index_set.file_hash,index_set.split_hash,
+                       index_set.dimensions,index_set.ready_at,index_set.failed_at,
+                       COALESCE(index_set.failed_at>now()-(%(skip)s*interval '1 second'),false)
+                         AS failed_recently,
+                       COALESCE(index_set.building_until>now(),false) AS held,
+                       index_set.kept_for
+                FROM public.passage_sets AS index_set
+                JOIN public.notes_account AS notes ON notes.account_id=index_set.owner_id
+                WHERE index_set.kept_for=%(kept)s AND index_set.windows=%(windows)s
+                  AND index_set.model=%(model)s
+                ORDER BY index_set.kept_since,index_set.id
+                """,
+                {"kept": kept_for, "windows": windows, "model": model,
+                 "skip": FAILED_SKIP.total_seconds()}).fetchall()]
+
+    def keep_passage_set(self, index_set: PassageSet, kept_for: str) -> bool:
+        """Mark the set kept for this catalogue book, from now (or from when it was first kept
+        for it), and clear any "no holder since" mark the purge gave it before: the purge never
+        marks or erases a kept set. A set already kept for another catalogue book (the same file
+        under two numbers) stays that book's. True when the set is kept for this book now."""
+        with self._connect() as conn, conn.transaction():
+            return conn.execute(
+                """
+                UPDATE public.passage_sets
+                SET kept_since=CASE WHEN kept_for=%(kept)s THEN kept_since ELSE now() END,
+                    kept_for=%(kept)s,no_holder_since=NULL
+                WHERE owner_id=%(owner)s AND id=%(id)s
+                  AND (kept_for IS NULL OR kept_for=%(kept)s)
+                RETURNING id
+                """,
+                {"kept": kept_for, "owner": index_set.owner_id, "id": index_set.id},
+            ).fetchone() is not None
+
+    def settle_kept_passage_sets(self, index_set: PassageSet, kept_for: str) -> int:
+        """Once ``index_set`` is complete and kept for this catalogue book, every other set kept
+        for it (an earlier file of the book, another model or window version) loses its mark, so
+        the purge treats it as any set from its next run: erased at once if of another model or
+        window version, else 30 days after no reader holds its file. How many lost it."""
+        with self._connect() as conn, conn.transaction():
+            return len(conn.execute(
+                """
+                UPDATE public.passage_sets SET kept_for=NULL,kept_since=NULL
+                WHERE kept_for=%s AND NOT (owner_id=%s AND id=%s)
+                RETURNING id
+                """,
+                (kept_for, index_set.owner_id, index_set.id)).fetchall())
+
+    def unkeep_passage_sets(self, kept_for: str | None = None) -> int:
+        """The operator's undo: every kept set (or those of one catalogue book) loses its mark,
+        and is from then on a set like any other. How many lost it."""
+        with self._connect() as conn, conn.transaction():
+            return len(conn.execute(
+                """
+                UPDATE public.passage_sets SET kept_for=NULL,kept_since=NULL
+                WHERE kept_for IS NOT NULL AND (%(kept)s::text IS NULL OR kept_for=%(kept)s)
+                RETURNING id
+                """,
+                {"kept": kept_for}).fetchall())
+
+    def kept_passage_summary(self) -> list[dict]:
+        """For the operator: each kept set's book, model, chapters, windows and state. Numbers,
+        positions' counts and catalogue numbers only."""
+        with self._connect() as conn:
+            return conn.execute(
+                """
+                SELECT index_set.kept_for,index_set.windows,index_set.model,
+                       index_set.kept_since,index_set.ready_at IS NOT NULL AS ready,
+                       index_set.failed_at IS NOT NULL AS failed,
+                       COALESCE(index_set.building_until>now(),false) AS held,
+                       (SELECT count(*) FROM public.passage_chapters AS chapter
+                        WHERE (chapter.owner_id,chapter.set_id)=(index_set.owner_id,index_set.id))
+                         AS chapters,
+                       (SELECT count(*) FROM public.passages AS window_row
+                        WHERE (window_row.owner_id,window_row.set_id)
+                              =(index_set.owner_id,index_set.id)) AS windows_stored
+                FROM public.passage_sets AS index_set
+                WHERE index_set.kept_for IS NOT NULL
+                ORDER BY index_set.kept_since,index_set.kept_for,index_set.id
+                """).fetchall()

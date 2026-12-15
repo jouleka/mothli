@@ -26,6 +26,12 @@ from app.ingest.manifest import assert_matches_store, build_manifest, position_l
 _GATING = ("coverage gap", "anchor resolution")
 
 
+def gated(result) -> bool:
+    """Whether a segmentation raised one of the gates: such a file's text is never served, so
+    nothing is built from it either (the catalogue's pre-built index, ADR 0062)."""
+    return any(gate in str(flag).lower() for flag in result.flags for gate in _GATING)
+
+
 class SourceParseCache:
     """A small thread-safe LRU of verified parses, built once per process in the hosted lifespan."""
 
@@ -114,7 +120,7 @@ class HostedBookSource:
             result, chapters = segment_for_ingest(stored.data, book_id)
         except Exception as exc:
             raise ValueError("source is unavailable") from exc
-        if any(gate in str(flag).lower() for flag in result.flags for gate in _GATING):
+        if gated(result):
             raise ValueError("source no longer matches its import manifest")
         fresh = [(chapter["ordinal"], chapter.get("href", ""), position_length(chapter.get("text")))
                  for chapter in chapters]

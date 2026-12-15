@@ -132,7 +132,10 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # writes a chapter's windows in batches, the chapter's row with the last. It reads where a
     # chapter's stored windows start (WORKER_COLUMN_PRIVILEGES, below), never their numbers. No
     # DELETE: only the purge erases a set. The reader's file and read map are read through the
-    # tenant role, as story memory's are.
+    # tenant role, as story memory's are. ADR 0062 (migration 0061): the operator's command that
+    # builds the free catalogue's most-read books ahead runs as this role, with these same
+    # privileges, and marks those sets kept (kept_for, kept_since) with the UPDATE above; no
+    # privilege is added for it.
     "passage_sets": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "passage_chapters": frozenset({"SELECT", "INSERT"}),
     "passages": frozenset({"INSERT"}),
@@ -240,7 +243,9 @@ BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # ADR 0060 section 12: it erases a passage set 30 days after the last reader holding its file is
 # gone, as an edition. UPDATE of one column of passage_sets, its "no holder since" mark, and of no
 # other: the purge never changes which file, model or chapters a set is, or a run's hold on it.
-# The set goes with the DELETE it already holds there (passage_sets has an owner_id).
+# The set goes with the DELETE it already holds there (passage_sets has an owner_id). ADR 0062:
+# a set kept for the free catalogue (kept_for, kept_since) it reads with the SELECT it holds and
+# never marks or erases; it may update neither column.
 PURGE_OWNER_TABLE_PRIVILEGES = frozenset({"SELECT", "DELETE"})
 PURGE_OTHER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"SELECT", "UPDATE"}),
