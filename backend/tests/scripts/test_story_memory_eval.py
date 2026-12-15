@@ -33,7 +33,8 @@ def scripted_stub(monkeypatch):
         if schema.__name__ == "Extraction" and value["entities"]:
             name = value["entities"][0]["canonical_name"]
             value["events"] = [{"summary": f"{name} was at the forge.", "participants": [name]}]
-        if schema.__name__ == "ExtractionVerdict":
+        # A trimming arm's review asks for located claims; the audit's does not.
+        if schema.__name__ in ("ExtractionVerdict", "LocatedExtractionVerdict"):
             payload = json.loads(user.split("(untrusted JSON data):\n", 1)[1])
             source = "".join(part["text"] for part in payload["source_passages"])
             paths = {field["id"]: field["path"] for field in payload["fields"]}
@@ -115,8 +116,47 @@ def test_the_run_stops_cleanly_before_a_call_would_pass_the_cap(book, tmp_path, 
     assert "stopped:" in capsys.readouterr().out
 
 
+def test_the_run_stops_cleanly_when_the_cap_is_reached_during_the_audit(book, tmp_path,
+                                                                        scripted_stub, monkeypatch):
+    """The stub is free, so the cap is lowered under the run at its third audit call: the audit
+    stops there, the planted mistakes never start, and what was done is saved."""
+    reserve = script.RunLedger.reserve_cost
+    audits = []
+
+    def lowered(self, book_id, *, phase, **call):
+        if phase == script.AUDIT:
+            audits.append(phase)
+            if len(audits) == 3:
+                self.max_usd = -1.0
+        return reserve(self, book_id, phase=phase, **call)
+    monkeypatch.setattr(script.RunLedger, "reserve_cost", lowered)
+    out = tmp_path / "eval.json"
+    result = script.main(["--stub", "--epub", f"tiny={book}", "--chapters", "3", "--out", str(out),
+                          "--arms", "today", "trim"])
+    saved = json.loads(out.read_text(encoding="utf-8"))
+    assert saved == json.loads(json.dumps(result))
+    assert "would pass --max-usd" in saved["stopped"]
+    assert len(saved["chapters"]) == 6                             # every chapter was built
+    assert len(audits) == 3 and 0 < len(saved["audits"]) < 6       # the audit stopped part way
+    assert saved["planted"] == [] and saved["false_alarms"] == []
+
+
+def test_the_flex_wait_is_passed_to_the_client_and_bounded(monkeypatch, tmp_path, book):
+    asked = []
+    monkeypatch.setattr(LLMClient, "use_flex_for_background",
+                        lambda self, *, wait_seconds=0: asked.append(wait_seconds) or False)
+    out = tmp_path / "eval.json"
+    script.main(["--stub", "--epub", f"tiny={book}", "--chapters", "1", "--arms", "today",
+                 "--out", str(out), "--no-audit", "--no-planted", "--flex-wait", "30"])
+    assert asked == [30]
+    assert json.loads(out.read_text())["settings"]["flex_wait"] == 30
+    with pytest.raises(SystemExit):
+        script.main(["--stub", "--epub", f"tiny={book}", "--out", str(out), "--flex-wait", "121"])
+
+
 def test_the_deployments_settings_never_reach_the_temporary_library(book, tmp_path, monkeypatch):
-    """Inside the production image the environment says hosted mode, with its databases: the
+    """In a container of the production image the environment says hosted mode, with its
+    databases: the
     library is local whatever it says, and the environment is as it was afterwards."""
     for name, value in {"DEPLOYMENT_MODE": "hosted", "HOSTED_STORY_MEMORY": "true",
                         "DATA_DIR": str(tmp_path / "never")}.items():

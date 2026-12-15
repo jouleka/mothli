@@ -230,6 +230,10 @@ class ChapterExtraction:
         """Chunk huge chapters, budget every call, and merge validated parts before any write."""
         system, chunks, review_input_limit = self._extraction_chunks(
             title, roster, text, book_type, content_language)
+        # ``ingest_through`` always sets ``_extractor`` from the book's pin first. The fallback
+        # ignores the pin (it asks for an unpinned book's client) and is reached only by tests
+        # that call ``_complete_extraction`` directly (or through the ingest worker's forwarder
+        # of that name); nothing that commits a chapter uses it.
         extractor = self._extractor or self._extraction_client(None)
         reviewer = self._review_client()
         trim = bool(getattr(self._settings, "story_memory_trim_flagged", False))

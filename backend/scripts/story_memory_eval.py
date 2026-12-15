@@ -16,9 +16,10 @@ that library's. Then two quality measurements, both with the app's own review fu
    gpt-6-luna; whether the planted field was flagged, and each reviewer's false alarms on the
    unaltered extractions.
 
-Inside the production image, with the app's environment (its writer key, Flex lane by default):
+The script is not in the production image. Run it by hand in a one-off container of the image,
+with the script mounted into it and the app's environment (its writer key; Flex lane by default):
 
-  python scripts/story_memory_eval.py --epub pride=/data/pride.epub --chapters 10 --out sm.json
+  python story_memory_eval.py --epub pride=/data/pride.epub --chapters 10 --out sm.json
 
 Locally: ``--env-file ../.env`` for the keys, or ``--stub`` for the offline stub (no spending,
 wiring only: the stub reviewer clears everything and its token counts are made up).
@@ -29,7 +30,14 @@ cheap arms trim. ``--max-usd`` (default 5) is a hard stop: before every paid cal
 so far across the whole run, read from the run's ledger, plus that call's reservation is checked
 against it, and the run stops cleanly, writing what it has, once the cap would be passed.
 
-The printed table holds no book text; the JSON file holds each arm's final extraction per chapter.
+``--flex-wait N`` lets a call Flex has no room for wait up to N seconds for it, as
+``FLEX_WAIT_SECONDS`` does for the hosted worker (default 0: full price at once).
+
+The printed table holds no book text. The JSON file (``--out``) holds each arm's final extracted
+notes per chapter, the altered notes of the planted mistakes and the reviewers' claim texts, any
+of which can quote the book: keep it as private as the book. The run's spending is recorded only
+in its own temporary library's ledger, deleted when the run ends (its totals are in the JSON
+file), never in the deployment's.
 """
 from __future__ import annotations
 
@@ -61,7 +69,7 @@ from app.ingest.extraction.validation import (  # noqa: E402
     grounding_fields,
     review_extraction,
 )
-from app.llm.client import with_models  # noqa: E402
+from app.llm.client import FLEX_WAIT_MAX_SECONDS, with_models  # noqa: E402
 
 CHEAP = "gpt-6-luna"
 ARMS = {
@@ -235,7 +243,7 @@ def paid_client(args):
         if client.provider == "stub":
             raise SystemExit("no writer key in the environment: pass --env-file, or --stub for a dry run")
     if args.flex:
-        client.use_flex_for_background()
+        client.use_flex_for_background(wait_seconds=args.flex_wait)
     return client, source
 
 
@@ -561,6 +569,8 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--flex", action=argparse.BooleanOptionalAction, default=True,
                         help="send calls on the provider's Flex lane, as the hosted worker does")
+    parser.add_argument("--flex-wait", type=int, default=0,
+                        help="seconds a call Flex has no room for may wait for it (0 to 120)")
     parser.add_argument("--env-file", type=Path, help="read the writer key from this env file")
     parser.add_argument("--stub", action="store_true", help="the offline stub: no spending")
     parser.add_argument("--seed", type=int, default=7, help="for the planted mistakes")
@@ -570,6 +580,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.chapters < 1 or args.max_usd < 0:
         parser.error("--chapters must be at least 1 and --max-usd not negative")
+    if not 0 <= args.flex_wait <= FLEX_WAIT_MAX_SECONDS:
+        parser.error(f"--flex-wait must be 0 to {FLEX_WAIT_MAX_SECONDS}")
     books = dict(item.split("=", 1) for item in args.epub)
     client, source = paid_client(args)
     run = Run(args, args.out)
@@ -595,7 +607,8 @@ def main(argv=None):
             cost_max_usd_per_book=max(1.0, args.max_usd * 4), **limits)
         run.result["settings"] = {
             "arms": args.arms, "chapters": args.chapters, "max_usd": args.max_usd,
-            "flex": args.flex, "provider": client.provider, "seed": args.seed,
+            "flex": args.flex, "flex_wait": args.flex_wait if args.flex else 0,
+            "provider": client.provider, "seed": args.seed,
             "today_models": {"extraction": client._model_for("cheap"),
                              "review": client._model_for("large")}, "cheap_model": CHEAP}
         app = create_app(settings, ingest_executor=_Discarding())
