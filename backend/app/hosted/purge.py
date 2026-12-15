@@ -65,7 +65,9 @@ model other than this server's is erased at once, but only while the run's own s
 erased under it loses its hold and stops; the next run starts the set again. While
 ``HOSTED_PASSAGE_INDEX`` is off in its settings, unheld sets are still marked and erased after 30
 days, and every waiting ``passage_index`` job is deleted too: no worker with the switch off
-claims one, so it would wait for ever.
+claims one, so it would wait for ever. A set kept for the free catalogue (ADR 0062, built ahead
+by ``app.hosted.companion.passage_prebuild``) is never marked or erased, of any model; it is
+served, as every set is, only to a reader holding its file and only for what they have read.
 """
 
 from __future__ import annotations
@@ -111,6 +113,10 @@ _HELD = """EXISTS (
     AND reader.status NOT IN ('deleting','deleted'))"""
 # The same, for a passage set (ADR 0060).
 _SET_HELD = _HELD.replace("edition.", "index_set.")
+# A passage set the catalogue's command built ahead and keeps (ADR 0062, migration 0061): never
+# marked and never erased here, whatever its model; ``unkeep`` or a newer file's set takes the
+# mark off, and from then on it is a set like any other.
+_NOT_KEPT = "index_set.kept_since IS NULL"
 # How long an edition, or a passage set, is kept after its last holder was first found gone.
 _UNHELD_FOR = "interval '30 days'"
 # The edition's lock: the one a chapter's publish into it takes (``commit_chapter_memory``).
@@ -403,12 +409,14 @@ class PostgresAccountPurge:
 
     def mark_passage_sets(self) -> None:
         """As ``mark_editions``, for the passage sets (one transaction): a held set loses its
-        mark; an unheld one without a mark gets one, now. A mark already there is kept."""
+        mark; an unheld one without a mark gets one, now, unless it is kept for the catalogue
+        (ADR 0062). A mark already there is kept."""
         with self._connect() as conn:
             conn.execute(f"""UPDATE public.passage_sets AS index_set SET no_holder_since=NULL
                              WHERE index_set.no_holder_since IS NOT NULL AND {_SET_HELD}""")
             conn.execute(f"""UPDATE public.passage_sets AS index_set SET no_holder_since=now()
-                             WHERE index_set.no_holder_since IS NULL AND NOT {_SET_HELD}""")
+                             WHERE index_set.no_holder_since IS NULL AND {_NOT_KEPT}
+                               AND NOT {_SET_HELD}""")
 
     def unheld_passage_sets(self) -> int:
         """Sets inside their 30 days (for the operator's check that the purge runs)."""
@@ -421,7 +429,7 @@ class PostgresAccountPurge:
         (decided again in the same statement, so a holder back keeps it; the next run's marking
         clears its mark), and every set of another window version or model than ``windows`` and
         ``model``, with their chapters and windows (the tables' cascade), in one transaction.
-        How many sets went.
+        Never a set kept for the catalogue (ADR 0062). How many sets went.
 
         ``windows`` and ``model`` both None: only the sets nobody has held for 30 days go,
         whatever their model (the purge's settings do not say which model the worker builds
@@ -432,8 +440,9 @@ class PostgresAccountPurge:
         with self._connect() as conn:
             return len(conn.execute(
                 f"""DELETE FROM public.passage_sets AS index_set
-                    WHERE {others}(index_set.no_holder_since<=now()-{_UNHELD_FOR}
-                                   AND NOT {_SET_HELD})
+                    WHERE {_NOT_KEPT}
+                      AND ({others}(index_set.no_holder_since<=now()-{_UNHELD_FOR}
+                                    AND NOT {_SET_HELD}))
                     RETURNING 1""", () if model is None else (windows, model)).fetchall())
 
     def drop_waiting_passage_jobs(self) -> int:

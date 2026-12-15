@@ -568,6 +568,29 @@ async def _upload_book(request: Request, owner_id: OwnerId) -> dict:
     )
 
 
+class NoBodyChapters(ValueError):
+    """The EPUB opened, but no chapter of the book proper was found in it."""
+
+
+def segment_epub(blob: bytes, book_id: str):
+    """``(result, chapters)`` of one EPUB, as an import of it under ``book_id`` makes them.
+    Raises ``EpubDrmError``, ``NoBodyChapters``, or whatever the parser raises on a file it
+    cannot read."""
+    result, chapters = segment_for_ingest(blob, book_id)
+    if result.mode == "none" or not chapters:
+        raise NoBodyChapters("no body chapters detected in this EPUB")
+    return result, chapters
+
+
+def epub_fingerprints(blob: bytes, chapters, book_id: str) -> tuple[str, str]:
+    """The file's SHA-256 and its split fingerprint (ADR 0044 section 1), which key its story
+    memory and its passage index. ``segment_epub`` and this are the one place an import works
+    them out: ``store_epub`` for every reader's import, and the catalogue's pre-built passage
+    index (ADR 0062), so a set built ahead is keyed exactly as a reader's copy of the same file
+    is."""
+    return hashlib.sha256(blob).hexdigest(), split_hash_of(chapters, book_id)
+
+
 async def store_epub(
     request: Request,
     owner_id: OwnerId,
@@ -586,23 +609,24 @@ async def store_epub(
     incarnation = uuid.uuid4()
     ref = new_source_ref(owner_id)
     try:
-        result, chapters = await asyncio.to_thread(segment_for_ingest, blob, str(book_id))
+        result, chapters = await asyncio.to_thread(segment_epub, blob, str(book_id))
     except EpubDrmError as exc:
         raise HTTPException(
             422, "DRM-protected EPUBs are not supported; import a DRM-free EPUB"
         ) from exc
+    except NoBodyChapters:
+        raise HTTPException(422, "no body chapters detected in this EPUB") from None
     except Exception as exc:
         raise HTTPException(422, f"not a readable EPUB: {type(exc).__name__}") from exc
-    if result.mode == "none" or not chapters:
-        raise HTTPException(422, "no body chapters detected in this EPUB")
 
     profile = detect_book_type(result, chapters)
     title = result.title or fallback_title
     author = result.author or fallback_author
-    checksum = hashlib.sha256(blob).hexdigest()
-    # How the file was split into chapters (ADR 0044 section 1): two copies are one book only when
-    # both this and the file's own hash are equal, since story memory is stamped by chapter number.
-    split_hash = split_hash_of(chapters, str(book_id))
+    # The file's hash and how it was split into chapters (ADR 0044 section 1): two copies are one
+    # book only when both are equal, since story memory is stamped by chapter number.
+    # Off the event loop (hashing up to 128 MB), and outside the ``try`` above as before, so
+    # nothing it raises is answered as an unreadable EPUB.
+    checksum, split_hash = await asyncio.to_thread(epub_fingerprints, blob, chapters, str(book_id))
     char_start = 0
     search_documents = []
     for _atom, chapter in zip(result.atoms, chapters, strict=True):

@@ -104,7 +104,9 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
                       # ADR 0054: keyed address digests and times, no owner.
                       "address_link_events",
                       # ADR 0055: when the hourly sweep last ran, no owner.
-                      "identity_sweep"}
+                      "identity_sweep",
+                      # ADR 0062: catalogue books the pre-build could not build, no owner.
+                      "passage_prebuild_skips"}
     expected_tables = {
         "users",
         "external_identities",

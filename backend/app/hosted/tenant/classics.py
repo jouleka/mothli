@@ -396,11 +396,13 @@ def _download_cover(entry):
         return fetch_cover(entry, client=client)
 
 
-def _download(entry: dict, max_bytes: int) -> bytes:
+def _download(entry: dict, max_bytes: int, *, user_agent: str = _USER_AGENT) -> bytes:
     """``fetch_classic`` on a client of our own: no redirects followed by the client itself (the
     local module follows them only within its allowed hosts), no proxy from the environment, the
-    local per-step timeouts, a deadline for the whole fetch and the mirror's share of it."""
+    local per-step timeouts, a deadline for the whole fetch and the mirror's share of it. The
+    catalogue's pre-built index (ADR 0062) fetches through here too, saying so in
+    ``user_agent``."""
     with httpx.Client(transport=_Deadline(_transport(), FETCH_SECONDS, MIRROR_SECONDS),
                       timeout=_TIMEOUT, follow_redirects=False, trust_env=False,
-                      headers={"user-agent": _USER_AGENT}) as client:
+                      headers={"user-agent": user_agent}) as client:
         return fetch_classic(entry, max_bytes=max_bytes, client=client)

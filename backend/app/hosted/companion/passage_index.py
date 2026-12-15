@@ -13,7 +13,8 @@ already stored.
 A run stores no new batch after ``RUN_SECONDS`` (it always stores one) and asks for its next run,
 so many books take turns and one long chapter does not hold the worker. It holds the set while
 it builds, so two readers of one file never build the same windows twice. It spends nothing: the
-model runs on this server.
+model runs on this server. A run whose set is already complete (every content chapter in, as
+for a catalogue book built ahead, ADR 0062) ends at once: no file read, no model, no next run.
 
     python -m app.hosted.companion.passage_index backfill
 
@@ -77,6 +78,58 @@ def frontier(manifest, chapters, read_map) -> list[dict]:
     return reached + ahead
 
 
+class WindowFailed(RuntimeError):
+    """The model failed on a window: the set is marked failed and let go (``store_chapters``)."""
+
+
+def store_chapters(repository: PostgresWorkerRepository, index_set, token: uuid.UUID, todo,
+                   embedder, *, hold, stop) -> tuple[frozenset[int], bool]:
+    """Embed and store the windows of the chapters ``todo`` (in order) that the set does not
+    have yet, under this run's hold ``token``: the one way a set is written, for a reader's run
+    and for the catalogue's pre-built index (ADR 0062) alike. Each chapter's windows are
+    ``passage_windows`` of its text with spaces collapsed, each embedded as
+    ``embedding_text(title, window)`` by ``embedder.embed_passage``, one at a time; they are
+    stored ``RENEW_EVERY`` at a time, each batch in one transaction that checks and renews the
+    hold, the chapter's row with its last batch, so a chapter is whole or absent to every
+    reader. Windows a stopped run already stored are not embedded again.
+
+    ``hold`` is called before each batch (a job renews its lease there); ``stop`` is asked
+    before each batch but the first, and when it answers yes nothing more is stored. Returns the
+    set's finished chapters and whether it stopped before the end of ``todo``. Raises
+    ``HoldLost`` when the hold went to another run (nothing more written), and ``WindowFailed``
+    after marking the set failed when the model fails on a window."""
+    batches, more = 0, False
+    finished = repository.finished_passage_chapters(index_set)
+    for chapter in todo:
+        if chapter["ordinal"] in finished:
+            continue
+        text = normalize_source(chapter["text"])
+        stored = repository.stored_passage_starts(index_set, chapter["ordinal"])
+        left = [window for window in passage_windows(text) if window[0] not in stored]
+        # One batch at least, so a chapter with every window stored (or none at all) still
+        # gets its row.
+        for first in range(0, max(len(left), 1), RENEW_EVERY):
+            if batches and stop():
+                more = True
+                break
+            hold()
+            rows = []
+            for start, end, window in left[first:first + RENEW_EVERY]:
+                try:
+                    rows.append((start, end, embedder.embed_passage(chapter["title"], window)))
+                except Exception:
+                    repository.fail_passage_set(index_set, token)
+                    raise WindowFailed("the model failed on a window") from None
+            last = first + RENEW_EVERY >= len(left)
+            repository.store_passage_windows(index_set, token, atom=chapter["ordinal"],
+                                             windows=rows, length=len(text) if last else None)
+            batches += 1
+        if more:
+            break
+        finished = finished | {chapter["ordinal"]}
+    return finished, more
+
+
 def build_passage_index(claim: ClaimedJob, repository: PostgresWorkerRepository, *, hold,
                         tenant_dsn: str, settings, storage, sources, embedder=None,
                         clock=time.monotonic) -> None:
@@ -111,6 +164,12 @@ def build_passage_index(claim: ClaimedJob, repository: PostgresWorkerRepository,
         raise HandledJobFailure(SanitizedFailure("source_integrity", retryable=False)) from None
     if index_set is not None and index_set.failed_recently:
         return                  # a window failed within the day: nothing is tried before then
+    if index_set is not None and index_set.ready_at is not None and index_set.failed_at is None:
+        # Every content chapter is in (built by readers' runs, or ahead for the catalogue, ADR
+        # 0062): nothing is missing below any frontier, so the book is not even read, the model
+        # is not loaded, and no next run is asked for. A set also marked failed goes on below,
+        # as before.
+        return
     if index_set is not None and index_set.held:
         # Another run is building it: the book is not even read; this reader's next run comes a
         # little later, when that run has gone on or its hold has run out.
@@ -140,8 +199,7 @@ def build_passage_index(claim: ClaimedJob, repository: PostgresWorkerRepository,
     every = [chapter["ordinal"] for chapter in chapters
              if is_content(manifest["atoms"][chapter["ordinal"] - 1])]
     todo = [chapter for chapter in wanted if chapter["ordinal"] not in finished]
-    complete = index_set is not None and index_set.ready_at is not None
-    if not todo and (complete or not set(every) <= finished):
+    if not todo and not set(every) <= finished:
         return                  # nothing missing up to the frontier: nothing to do or spend
     # The model before any set is made or held: one that cannot be loaded (files missing or
     # altered, a PASSAGE_MODEL the image was not built with) says nothing about this file, so
@@ -172,38 +230,14 @@ def build_passage_index(claim: ClaimedJob, repository: PostgresWorkerRepository,
         # at): nothing is spent here; this reader's next run comes a little later.
         queue.ensure(book_id, after=BUSY_WAIT)
         return
-    started, batches, more = clock(), 0, False
+    started = clock()
     try:
-        finished = repository.finished_passage_chapters(index_set)
-        for chapter in todo:
-            if chapter["ordinal"] in finished:
-                continue
-            text = normalize_source(chapter["text"])
-            stored = repository.stored_passage_starts(index_set, chapter["ordinal"])
-            left = [window for window in passage_windows(text) if window[0] not in stored]
-            # One batch at least, so a chapter with every window stored (or none at all) still
-            # gets its row.
-            for first in range(0, max(len(left), 1), RENEW_EVERY):
-                if batches and clock() - started >= RUN_SECONDS:
-                    more = True
-                    break
-                hold()
-                rows = []
-                for start, end, window in left[first:first + RENEW_EVERY]:
-                    try:
-                        rows.append((start, end, embedder.embed_passage(chapter["title"], window)))
-                    except Exception:
-                        repository.fail_passage_set(index_set, token)
-                        raise HandledJobFailure(
-                            SanitizedFailure("internal_error", retryable=False)) from None
-                last = first + RENEW_EVERY >= len(left)
-                repository.store_passage_windows(index_set, token, atom=chapter["ordinal"],
-                                                 windows=rows,
-                                                 length=len(text) if last else None)
-                batches += 1
-            if more:
-                break
-            finished = finished | {chapter["ordinal"]}
+        try:
+            finished, more = store_chapters(
+                repository, index_set, token, todo, embedder, hold=hold,
+                stop=lambda: clock() - started >= RUN_SECONDS)
+        except WindowFailed:
+            raise HandledJobFailure(SanitizedFailure("internal_error", retryable=False)) from None
         repository.release_passage_set(index_set, token, ready=set(every) <= finished)
     except HoldLost:
         queue.ensure(book_id, after=BUSY_WAIT)

@@ -33,7 +33,8 @@ REPLY_PATH = ("app.main", "app.ask", "app.stream_conversation", "app.page_conver
               "app.home_conversation", "app.recap_grounding", "app.api.views",
               "app.hosted.companion.routes", "app.hosted.companion.jobs", "app.hosted.worker")
 NEVER = ("app.passage_embedder", "app.hosted.companion.passage_index",
-         "app.hosted.companion.passage_search", "onnxruntime", "sentencepiece", "onnx")
+         "app.hosted.companion.passage_search", "app.hosted.companion.passage_prebuild",
+         "onnxruntime", "sentencepiece", "onnx")
 
 
 def test_nothing_of_the_index_is_imported_on_the_reply_path() -> None:

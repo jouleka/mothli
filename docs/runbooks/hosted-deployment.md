@@ -1389,7 +1389,8 @@ What was built stays until the daily erase (section 4a), which removes the index
 index as it is, and the next run takes it off that count), whether the index is on or off; while
 `HOSTED_PASSAGE_INDEX` is on in its settings it also removes, at once, every index made by
 another model or window version. Turning the index back on later starts again from step 1; what
-is still there is used, not built again.
+is still there is used, not built again. The free catalogue's indexes built ahead (section 4q)
+are the exception: the daily erase never removes them until you `unkeep` them.
 
 **Going back to code from before migration 0060.** With web and worker stopped, run
 `backend/scripts/rollback_0060_passage_index.sql` as the 0045 script above shows. It drops the
@@ -1420,6 +1421,102 @@ change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the 
   begun with the other model keep it and new books use terra; removed, every book begun with the
   other model stops building (the job fails with a model migration required, and is not
   retried).
+
+## 4q. The free catalogue's index, built ahead (ADR 0062)
+
+A command you run by hand builds the whole passage index (section 4o) of the free catalogue's 560
+most-read books, most popular first, and keeps it for good, so a reader who adds one of them is
+helped from their first question. For each book it downloads that one EPUB from Project
+Gutenberg's mirror (10 seconds between downloads, one at a time), builds the index, and drops the
+file: nothing of the book is kept but the index's positions and numbers. It costs no AI fees, only
+processor time: roughly 30 to 65 hours of one core for all 560, so run it a night at a time.
+
+**Before the first run:** the code with migration 0061 is deployed (`docker compose -f
+deploy/compose.yaml up -d` as usual), `HOSTED_PASSAGE_INDEX=true` in `deploy/app.env` (section 4o,
+step 1), and the owner has approved the privacy page's sentence (ADR 0062, question 1).
+
+**Run it for a night** (8 hours here), in a one-off container of the worker service: it has the
+worker's settings and database role, the way out to the internet, and the worker's limits (1 CPU,
+1 GB). The running worker is not touched.
+
+```
+docker compose -f deploy/compose.yaml run -d --no-deps --name mothli-prebuild worker \
+  python -m app.hosted.companion.passage_prebuild run --max-minutes 480
+docker logs -f mothli-prebuild          # Ctrl-C leaves it running; it only stops the log
+```
+
+Check its limits once it has started: `docker stats --no-stream mothli-prebuild` should show a
+memory limit of 1 GiB. If it shows the whole server's memory instead, set them yourself:
+`docker update --cpus 1 --memory 1g --memory-swap 1g mothli-prebuild`. To leave more of the
+processor to readers while it runs: `docker update --cpus 0.5 mothli-prebuild` (it then takes
+about twice as long).
+
+It prints one line per book, `12/560 gutenberg:1342: built (61 chapters, 512 windows embedded)
+in 371 s` (or `already there`, `skipped (reason)`, `failed (reason)`), and at the end
+`built N, already there N, partly built N, skipped N (...), failed N (...); N downloads in N
+min`. Books with a complete index are not downloaded again, nor books it could not build lately
+(it remembers them, and why), so the next night's run goes straight to the books still missing.
+Run the same command each night until `status` (below) says all 560 have a complete kept set, or
+that the rest are listed as not built. `failed (could not be fetched)` means Project Gutenberg did
+not answer, answered "not found" at both its addresses, or redirected somewhere it may not follow;
+it is not downloaded again for a week (or until `--recheck`). `failed (internal (SomeError))` is a
+fault in Mothli on that book: the run goes on with the next one; tell whoever looks after the code,
+with the book's number. If the database cannot be reached, the run stops at once with its summary.
+The exit code is 0 when nothing failed, 1 when something did, 143 when it was stopped. Only one
+run at a time: a second one prints `another run of this command is under way` and stops. Other
+options: `--limit N` (how many of the most-read books, 560 unless you say), `--max-books N` (stop
+after N downloads), `--pause-seconds N` (between downloads; 10 unless you say).
+
+When it has ended, read its last line and remove the container:
+
+```
+docker logs --tail 1 mothli-prebuild && docker rm mothli-prebuild
+```
+
+**To stop it early:** `docker stop mothli-prebuild`. It lets go of the book it was building at
+once and prints its summary (`stopped: asked to stop`); readers are only ever served whole
+chapters of it, and the next run goes on where it stopped. Then remove the container as above.
+
+**To see what is built:**
+
+```
+docker compose -f deploy/compose.yaml run --rm --no-deps worker \
+  python -m app.hosted.companion.passage_prebuild status
+```
+
+It lists each kept book (`gutenberg:1342: ready, 61 chapters, 512 windows, kept since
+2026-12-16`), each book it could not build (`gutenberg:84: not built (too_large), last tried
+2026-12-16`), and ends with `kept sets N; not built N; of the first 560 catalogue books, N have a
+complete kept set for this model`. It works with `HOSTED_PASSAGE_INDEX` off too, as `unkeep` does.
+
+**Once a month**, add `--recheck` to a night's run: it downloads every book again (about a
+gigabyte in all) to find the files Project Gutenberg has regenerated, builds and keeps the new
+file's index, and hands the old one to the daily erase (removed 30 days after the last reader
+holding the old file lets it go). It also tries again the books listed as not built. Until then, a
+reader who adds a regenerated book is helped as before this section: the index is built as they
+read.
+
+**After a deploy that changes how books are split into chapters, or which chapters count as the
+book proper**, run a night with `--recheck` as well: a kept index records the chapters as the code
+that built it split the book, and `status` cannot tell whether it still matches without
+downloading every book again. After a change of `PASSAGE_MODEL` (or of the index's window version)
+the ordinary run builds every book again for the new model; the old model's kept indexes are
+released book by book as the new ones are complete.
+
+**To undo it** (the index of these books then goes the way of any other: the daily erase removes
+each one 30 days after nobody holds its file):
+
+```
+docker compose -f deploy/compose.yaml run --rm --no-deps worker \
+  python -m app.hosted.companion.passage_prebuild unkeep --all
+```
+
+or `unkeep --book 1342` for one book. It prints `kept sets unmarked: N`. Readers notice nothing
+except that a book nobody holds will be indexed again, as they read, after its index is erased.
+**Going back to code from before migration 0061:** with web and worker stopped, run
+`backend/scripts/rollback_0061_passage_sets_kept.sql` as the 0060 script above shows. It makes
+every kept index an ordinary one again (and forgets the books not built), so no `unkeep` is needed
+first: the daily erase treats them as any other from then on.
 
 ## 5. Restoring
 
