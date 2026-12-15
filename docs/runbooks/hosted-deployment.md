@@ -1396,6 +1396,28 @@ is still there is used, not built again.
 three index tables and the waiting index runs; nothing a reader made changes, and the index is
 built again from the book files when the feature comes back.
 
+## 4p. Story memory's cost switches (ADR 0061)
+
+Four settings in `deploy/app.env` make story memory (section 4b) cheaper. All are off unless you
+set them, and off everything is as before. The worker reads them when it starts, so after any
+change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the database changes.
+
+- **`STORY_MEMORY_TRIM_FLAGGED=true`** (recommended): when the check flags only a small detail
+  (a person's state, a tie, an event, a theme), that detail is removed and the rest is kept,
+  instead of writing the chapter's notes again. To stop: `STORY_MEMORY_TRIM_FLAGGED=false`.
+  Notes already trimmed stay as they are.
+- **`FLEX_WAIT_SECONDS=30`** (recommended): when the half-price lane has no room for a call, the
+  worker asks it again a few times over up to 30 seconds before paying full price (0 to 120; 0
+  pays full price at once). The worker's job lease grows by the same amount. The worker's log
+  says `flex had room for a background call after waiting N s` when it worked and `flex still had
+  no room ... sending it standard` when it did not; many of the second mean the wait is too
+  short. To stop: `FLEX_WAIT_SECONDS=0`.
+- **`STORY_MEMORY_EXTRACTION_MODEL` and `STORY_MEMORY_REVIEW_MODEL`**: leave them unset for now
+  (ADR 0061 section 2). **If the writing model was ever set to another model and you want to go
+  back, set `STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`; do not remove the line.** Books begun
+  with the other model keep it and new books use terra; with the line removed, every book begun
+  with the other model would stop building.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
