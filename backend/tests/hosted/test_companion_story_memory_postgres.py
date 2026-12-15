@@ -101,11 +101,12 @@ def book_keys(app, owner: uuid.UUID, book: str) -> dict[int, str]:
 
 def seed_story_memory(dsn: str, owner: uuid.UUID, book: str, keys: dict[int, str], *,
                       receipts=(1, 2, 3, 4), people=PEOPLE, aliases=ALIASES, ties=TIES,
-                      events=EVENTS, states=STATES) -> dict[str, str]:
+                      events=EVENTS, states=STATES, participants=()) -> dict[str, str]:
     """Write the memory rows past row-level security, as the parity suite does; ``{key: id}``.
 
     Every row hangs from chapter 3's receipt (the schema wants a receipt behind each). Rows are
-    recorded a millisecond apart in the order given, as extraction publishes them."""
+    recorded a millisecond apart in the order given, as extraction publishes them.
+    ``participants``: (event summary, person, revealed_at)."""
     ids: dict[str, str] = {}
     clock = iter(datetime(2026, 1, 1, tzinfo=UTC) + timedelta(milliseconds=n)
                  for n in range(10_000))
@@ -156,12 +157,20 @@ def seed_story_memory(dsn: str, owner: uuid.UUID, book: str, keys: dict[int, str
                          "VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)",
                          (*scope, ids[key], anchor, ids[src], ids[dst], kind, label, revealed_at,
                           invalid_at, next(clock)))
+        happened = {}
         for summary, revealed_at, order_idx, kind, invalid_at in events:
+            happened[summary] = uuid.uuid4()
             conn.execute("INSERT INTO events (owner_id,book_id,book_incarnation,id,"
                          "source_chapter_id,order_idx,summary,kind,revealed_at,invalid_at,"
                          "recorded_at) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)",
-                         (*scope, uuid.uuid4(), anchor, order_idx, summary, kind, revealed_at,
-                          invalid_at, next(clock)))
+                         (*scope, happened[summary], anchor, order_idx, summary, kind,
+                          revealed_at, invalid_at, next(clock)))
+        for summary, person, revealed_at in participants:
+            conn.execute("INSERT INTO event_participants (owner_id,book_id,book_incarnation,"
+                         "event_id,entity_id,source_chapter_id,revealed_at,recorded_at)"
+                         " VALUES (%s,%s,%s,%s,%s,%s,%s,%s)",
+                         (*scope, happened[summary], ids[person], anchor, revealed_at,
+                          next(clock)))
         for person, status, revealed_at, invalid_at in states:
             conn.execute("INSERT INTO entity_state (owner_id,book_id,book_incarnation,id,"
                          "entity_id,source_chapter_id,status,revealed_at,invalid_at,recorded_at) "
@@ -259,12 +268,12 @@ def _cast(answer) -> list[str]:
     return [person["canonical_name"] for person in answer.json()["characters"]]
 
 
-def _readers_shelf(shelf: Shelf, database: str, readers: dict):
+def _readers_shelf(shelf: Shelf, database: str, readers: dict, **rows):
     """A's book, read through chapter 4; B's own copy of the same file, read through chapter 3;
     the edition of that file, seeded."""
     book_a = upload(shelf.client, shelf.tokens, "a", alice_shaped_epub())
     ids = seed_edition(database, readers["a"], book_a,
-                       book_keys(shelf.app, readers["a"], book_a))
+                       book_keys(shelf.app, readers["a"], book_a), **rows)
     shelf.read("a", book_a, [3, 4])
     book_b = upload(shelf.client, shelf.tokens, "b", alice_shaped_epub())
     shelf.read("b", book_b, [3])
@@ -470,3 +479,103 @@ def test_last_scene_requires_paid_access_and_rejects_another_readers_book(tenant
         assert scene("a", book_a, ids["mara"]).status_code == 409
         gift(database, readers["b"], None)
         assert scene("b", book_b, ids["mara"]).status_code == 402
+
+
+# Who takes part in what (ADR 0063, handed by the door from migration 0062): the lamp-hole is
+# known to be in chapter 3's event only from chapter 4 on, Mara in chapter 4's from 4 on; Vex
+# and the lamp-hole's chapter 5 event is past every place here.
+PARTICIPANTS = [("Mara falls down the lamp-hole.", "mara", 3),
+                ("Mara falls down the lamp-hole.", "hole", 4),
+                ("Corvus finds the pool.", "corvus", 4), ("Corvus finds the pool.", "mara", 4),
+                ("Vex wins the wick-race.", "vex", 5), ("Vex wins the wick-race.", "hole", 5)]
+
+
+def test_the_story_atlas_is_bounded_by_each_readers_place_and_book(
+        tenant_dsn, database, tmp_path):
+    """ADR 0063 hosted. The break it catches: the listing, a card's related people, the encounter
+    history or the name search showing anything past a reader's place (a person, a
+    participation, a chapter's text) or telling reader B anything of A's book; or the two POSTs
+    answering a reader with no plan, or a changed reading pass, with anything but the gate's
+    402 and a 409."""
+    from tests.hosted.test_plans_postgres import gift
+    from tests.hosted.test_story_memory_door_postgres import door
+
+    readers = {"a": uuid.uuid4(), "b": uuid.uuid4()}
+    with psycopg.connect(database) as conn:
+        for label, reader in readers.items():
+            conn.execute("INSERT INTO users (id,display_name) VALUES (%s,%s)", (reader, label))
+    give_the_plan(database, *readers.values())
+    with Shelf(tenant_dsn, readers, tmp_path, superuser=False) as shelf:
+        book_a, book_b, ids = _readers_shelf(shelf, database, readers,
+                                             participants=PARTICIPANTS)
+        anchor = {"atom": 4, "quote": "Corvus moved lamp 3 in part 2.", "prefix": "",
+                  "position_epoch": 0, "cfi": "test-place"}
+
+        def post(owner, book, route, body):
+            csrf = shelf.as_reader(owner)
+            return shelf.client.post(f"/api/books/{book}{route}", json=body,
+                                     headers={CSRF_HEADER: csrf})
+
+        def history(owner, book, person, **body):
+            return post(owner, book, f"/character/{person}/encounters",
+                        {"anchor": anchor, **body})
+
+        def search(owner, book, query):
+            return post(owner, book, "/mentions", {"anchor": anchor, "query": query})
+
+        listed = shelf.get("a", book_a, "/entities", bookmark=99).json()
+        assert listed["as_of_chapter"] == 4
+        assert [row["name"] for row in listed["entities"]] == [   # Father Corvus is Corvus
+            "Mara", "The Lamp-Hole", "Corvus"]
+        assert [row["name"] for row in shelf.get(
+            "b", book_b, "/entities", bookmark=99).json()["entities"]] == [
+            "Mara", "Old Wick", "The Lamp-Hole"]
+        hole = shelf.get("a", book_a, "/character/{person}", ids["hole"]).json()
+        assert (hole["type"], hole["note"], hole["related"]) == (
+            "place", None, [{"entity_id": ids["mara"], "name": "Mara"}])
+        assert shelf.get("b", book_b, "/character/{person}", ids["hole"]).json()["related"] == []
+        # The door itself hands B (at chapter 3) no participation recorded from chapter 4 on.
+        handed = {reader: {event["summary"]: [taking["id"] for taking in event["participants"]]
+                           for event in door(database, readers[reader], book)["events"]}
+                  for reader, book in (("a", book_a), ("b", book_b))}
+        assert handed["a"]["Mara falls down the lamp-hole."] == [ids["mara"], ids["hole"]]
+        assert handed["a"]["Corvus finds the pool."] == [ids["corvus"], ids["mara"]]
+        assert handed["b"]["Mara falls down the lamp-hole."] == [ids["mara"]]
+        assert "Corvus finds the pool." not in handed["b"]
+
+        found = history("a", book_a, ids["mara"])
+        assert found.status_code == 200, found.text
+        assert [(row["atom"], row["mentions"], row["events"])
+                for row in found.json()["chapters"]] == [
+            (3, 60, ["Mara falls down the lamp-hole."])]
+        first = found.json()["first"]["scene"]
+        assert (first["name"], first["after"][:18]) == ("Mara", " moved lamp 1 in p")
+        assert history("a", book_a, ids["mara"], together=ids["corvus"]).json() == {
+            "chapters": [], "next": None, "first": None}
+        assert [row["mentions"] for row in history(
+            "a", book_a, ids["corvus"]).json()["chapters"]] == [2]
+        searched = search("a", book_a, "Corvos").json()
+        assert (searched["matched"], [row["mentions"] for row in searched["chapters"]]) == (
+            ["Corvus"], [2])
+        assert search("a", book_a, "Vex").json() == {"chapters": [], "next": None,
+                                                     "matched": []}
+        # B's own copy, read through chapter 3: Corvus is not met yet, his chapter not read.
+        b_anchor = {**anchor, "atom": 3, "quote": "Mara moved lamp 9 in part 1."}
+        answer = post("b", book_b, f"/character/{ids['corvus']}/encounters",
+                      {"anchor": b_anchor})
+        assert (answer.status_code, answer.json()) == (404, {"detail": "unknown character"})
+        assert post("b", book_b, "/mentions", {"anchor": b_anchor, "query": "Corvus"}).json()[
+            "matched"] == []
+        # A's book is nobody's to B: the same answer as a random id.
+        missing = str(uuid.uuid4())
+        for book in (book_a, missing):
+            assert (history("b", book, ids["mara"]).status_code,
+                    search("b", book, "Mara").status_code,
+                    shelf.get("b", book, "/entities").status_code) == (404, 404, 404)
+        anchor["position_epoch"] = 77
+        assert (history("a", book_a, ids["mara"]).status_code,
+                search("a", book_a, "Mara").status_code) == (409, 409)
+        gift(database, readers["b"], None)
+        b_anchor["position_epoch"] = 0
+        assert post("b", book_b, "/mentions",
+                    {"anchor": b_anchor, "query": "Mara"}).status_code == 402

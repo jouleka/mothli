@@ -23,6 +23,13 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor, ReadBoundary
+from app.story_index import (
+    EncountersRequest,
+    MentionsRequest,
+    encounter_cast,
+    lookup_encounters,
+    lookup_mentions,
+)
 
 from app.reader_reactions import reaction_clarification, reaction_copy
 
@@ -125,6 +132,7 @@ from app.memory_views import (  # noqa: F401  (the three helpers are imported fr
     _visible_cast,
     character_payload,
     clamp,
+    entities_payload,
     graph_payload,
     notes_payload,
 )
@@ -234,6 +242,15 @@ def graph(book_id: str, bookmark: int | None = _BM, catalog=Depends(get_catalog)
         return graph_payload(mem, eff)
 
 
+@router.get("/entities")
+def entities(book_id: str, bookmark: int | None = _BM, catalog=Depends(get_catalog),
+             store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
+    """The people, places, groups and things met so far (ADR 0063): ``entities_payload``."""
+    eff, _st, _m = _effective(book_id, bookmark, catalog, store, settings, worker)
+    with store.book(book_id) as mem:
+        return entities_payload(mem, eff)
+
+
 @router.get("/memory-corrections")
 def memory_corrections(book_id: str, bookmark: int | None = _BM,
                        catalog=Depends(get_catalog), store=Depends(get_store),
@@ -296,6 +313,34 @@ def character_last_scene(book_id: str, entity_id: int, body: ReadAnchor, catalog
         return lookup_scene(book_id, body, people, entity_id, catalog, settings, worker)
     except LookupError as exc:
         raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
+
+
+@router.post("/character/{entity_id}/encounters")
+def character_encounters(book_id: str, entity_id: int, body: EncountersRequest,
+                         catalog=Depends(get_catalog), store=Depends(get_store),
+                         settings=Depends(get_settings), worker=Depends(get_worker)):
+    """Where the pages read name someone or something, chapter by chapter (ADR 0063)."""
+    eff, _, _ = _effective(book_id, body.anchor.atom, catalog, store, settings, worker)
+    try:
+        with store.book(book_id) as mem:
+            cast = encounter_cast(mem, eff, entity_id, body.together)
+        return lookup_encounters(book_id, body, cast, catalog, settings, worker)
+    except LookupError as exc:
+        raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
+
+
+@router.post("/mentions")
+def name_mentions(book_id: str, body: MentionsRequest, catalog=Depends(get_catalog),
+                  settings=Depends(get_settings), worker=Depends(get_worker)):
+    """Where the pages read name a name that has no card (ADR 0063)."""
+    try:
+        return lookup_mentions(book_id, body, catalog, settings, worker)
+    except LookupError as exc:
+        raise HTTPException(404, "unknown book") from exc
     except ValueError as exc:
         raise HTTPException(409, "reading position could not be verified") from exc
 

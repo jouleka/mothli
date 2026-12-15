@@ -1072,6 +1072,9 @@ def test_a_new_database_has_one_notes_account_that_never_signs_in(database: str)
 # ---- 0033: one build per chapter (ADR 0044 step 3) ---------------------------------------------
 
 ONE_BUILD = 33
+# 0062 (ADR 0063) adds the events' participants to the door; the door's own tests before it look
+# at the door as it was until then.
+EVENT_PARTICIPANTS = 62
 # The one line 0033 adds to the door: the edition it finds is a marked one.
 _EDITION_MARK = ("     AND built.deleted_at IS NULL\n",
                  "     AND built.deleted_at IS NULL\n     AND built.edition_of IS NOT NULL\n")
@@ -1120,7 +1123,8 @@ def test_one_build_per_chapter_marks_the_editions_keeps_one_a_file_and_adds_one_
             "FROM pg_proc WHERE oid = %s::regprocedure", (_NEW_DOOR,)).fetchone()
         body = conn.execute("SELECT prosrc FROM pg_proc WHERE oid = %s::regprocedure",
                             (_NEW_DOOR,)).fetchone()[0]
-    apply_migrations(database)
+    # Up to 0061 only: 0062 adds the participants to the door (its own test, test_story_atlas_migration_postgres.py).
+    _apply_before(database, EVENT_PARTICIPANTS, monkeypatch)
 
     with psycopg.connect(database) as conn:
         marked = dict(conn.execute("SELECT id, edition_of FROM books").fetchall())
@@ -1208,7 +1212,8 @@ def test_the_edition_holders_mark_starts_empty_changes_nothing_else_and_fits_onl
         books = conn.execute("SELECT to_jsonb(book) FROM books AS book ORDER BY id").fetchall()
         door = conn.execute("SELECT prosrc FROM pg_proc WHERE oid = %s::regprocedure",
                             (_NEW_DOOR,)).fetchone()[0]
-    apply_migrations(database)
+    # Up to 0061 only: 0062 adds the participants to the door (its own test, test_story_atlas_migration_postgres.py).
+    _apply_before(database, EVENT_PARTICIPANTS, monkeypatch)
 
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT to_jsonb(book) - 'no_holder_since' FROM books AS book "
@@ -1261,7 +1266,8 @@ def test_the_later_name_words_start_empty_change_nothing_else_and_only_the_owner
         people = conn.execute("SELECT to_jsonb(person) FROM entities AS person").fetchall()
         door = conn.execute("SELECT prosrc FROM pg_proc WHERE oid = %s::regprocedure",
                             (_NEW_DOOR,)).fetchone()[0]
-    apply_migrations(database)
+    # Up to 0061 only: 0062 adds the participants to the door (its own test, test_story_atlas_migration_postgres.py).
+    _apply_before(database, EVENT_PARTICIPANTS, monkeypatch)
 
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT to_jsonb(book) FROM books AS book ORDER BY id"

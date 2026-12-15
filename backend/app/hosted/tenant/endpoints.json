@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "required_surface_classes": [
     "list",
     "get",
@@ -308,6 +308,30 @@
       "access": "read",
       "repository_method": "HostedCompanionCatalog.get_read_map",
       "cross_tenant_test": "test_last_scene_requires_paid_access_and_rejects_another_readers_book"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/{book_id}/entities",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedBookStore.book",
+      "cross_tenant_test": "test_the_story_atlas_is_bounded_by_each_readers_place_and_book"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/character/{entity_id}/encounters",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.get_read_map",
+      "cross_tenant_test": "test_the_story_atlas_is_bounded_by_each_readers_place_and_book"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/mentions",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.get_read_map",
+      "cross_tenant_test": "test_the_story_atlas_is_bounded_by_each_readers_place_and_book"
     },
     {
       "method": "GET",

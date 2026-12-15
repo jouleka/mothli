@@ -143,6 +143,9 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/books/{book_id}/graph"): READ,
     ("GET", "/api/books/{book_id}/character/{entity_id}"): READ,
     ("POST", "/api/books/{book_id}/character/{entity_id}/last-scene"): WRITE,
+    ("GET", "/api/books/{book_id}/entities"): READ,
+    ("POST", "/api/books/{book_id}/character/{entity_id}/encounters"): WRITE,
+    ("POST", "/api/books/{book_id}/mentions"): WRITE,
     ("GET", "/api/books/{book_id}/notes"): READ,
     ("GET", "/api/books/{book_id}/ingest"): READ,
     ("POST", "/api/reader/ask/stream"): WRITE,
@@ -211,6 +214,9 @@ PROBATION_OPEN = frozenset({
     ("POST", "/api/books/{book_id}/ask/stream"),
     ("POST", "/api/reader/ask/stream"),
     ("POST", "/api/books/{book_id}/character/{entity_id}/last-scene"),
+    # ADR 0063: the encounter history and the name search read, as the last scene does.
+    ("POST", "/api/books/{book_id}/character/{entity_id}/encounters"),
+    ("POST", "/api/books/{book_id}/mentions"),
     ("PUT", "/api/consent/ai"),                              # "no" only, never "yes"
     ("POST", "/api/auth/logout"),
     ("POST", "/api/auth/identities/{identity_id}/not-mine"),  # its own way only

@@ -8,9 +8,18 @@ without change: the local routes call these over a ``MemoryDB``, the hosted rout
 THE CLAMP (``clamp``): a view shows the memory as of the smallest of the chapter asked for, the
 reader's place and the last chapter whose memory is complete. Every read below then goes through
 ``mem.view(eff)``, whose rows are bounded by ``revealed_at <= eff`` and valid time.
+
+ADR 0063 adds the roster (``entity_roster``: the people as ``/graph`` shows them, then the places,
+groups and things), its listing (``/entities``) and, on a card, the last note on a place, group or
+thing and the people it comes up with. Repairs are made in the view; nothing stored changes.
 """
 
+from app.unicode_text import fold_accents, is_proper_word, words
+
 _IDENTITY_HONORIFICS = {"father", "elder", "abbot", "brother", "mother", "sister"}
+_OTHER_KINDS = ("place", "faction", "object")
+_ARTICLES = frozenset({"the", "a", "an"})
+_RELATED = 8
 
 
 def clamp(requested, place, durable):
@@ -96,11 +105,116 @@ def graph_payload(mem, eff):
 
 def character_payload(mem, eff, entity_id):
     """A person's card as of ``eff`` (the ``GET /character/{id}`` body), or None when they are not
-    visible at ``eff``: the route answers that 404, the same as for an id that does not exist."""
-    card = _character_card(mem, eff, entity_id)
+    visible at ``eff``: the route answers that 404, the same as for an id that does not exist.
+
+    A place, group or thing answers with its roster entry (an id folded into another answers with
+    that one, its names as aliases), its last note and the people it comes up with (ADR 0063); a
+    person's card has neither (``note`` None, ``related`` empty)."""
+    v = mem.view(eff)
+    entry = None
+    if (v.bio(entity_id) or {}).get("type") not in (None, "character"):
+        entry = next((item for item in entity_roster(mem, eff)
+                      if entity_id in item["members"]), None)
+    members = entry["members"] if entry else [entity_id]
+    card = _character_card(mem, eff, members[0], members)
     if card is None:
         return None
-    return {"as_of_chapter": eff, **card}
+    if entry is None:
+        return {"as_of_chapter": eff, **card, "note": None, "related": []}
+    if len(members) > 1:
+        card["aliases"] = entry["aliases"]
+    return {"as_of_chapter": eff, **card, "note": _note(v, members),
+            "related": _related(v, members)}
+
+
+def entity_roster(mem, eff):
+    """Everything story memory names as of ``eff`` (ADR 0063): the people exactly as ``/graph``
+    shows them (honorific splits folded), then the places, groups and things.
+
+    A place, group or thing whose name differs from an earlier-met one of its kind only by
+    accents, case, a leading "the", "a" or "an", or punctuation is folded into that one: its
+    names become aliases and its id answers for it. ``listed``: shown when browsing; every
+    person, and another kind when it has a proper name, takes part in two visible events or has
+    a visible tie (an unnamed "note" or "tavern" stays in the roster, so a name still has its
+    owner, but is not browsed). ``members``: the ids an entry stands for, its own first."""
+    v = mem.view(eff)
+    roster = [{**person, "listed": True, "members": [person["entity_id"]]}
+              for person in graph_payload(mem, eff)["characters"]]
+    tied = {end for edge in v.relationships() for end in (edge["src_entity"], edge["dst_entity"])}
+    kept = {}
+    for kind in _OTHER_KINDS:
+        for row in v.entities_of_type(kind):
+            names = [row["canonical_name"],
+                     *(alias["surface_form"] for alias in v.aliases_of(row["entity_id"]))]
+            same = " ".join(fold_accents(word).casefold()
+                            for word in _named_words(row["canonical_name"]))
+            entry = kept.get((kind, same or row["entity_id"]))
+            if entry is None:
+                entry = kept[(kind, same or row["entity_id"])] = {
+                    "entity_id": row["entity_id"], "canonical_name": row["canonical_name"],
+                    "type": kind, "revealed_at": row["revealed_at"], "aliases": [],
+                    "members": []}
+                roster.append(entry)
+            entry["aliases"] = list(dict.fromkeys(
+                name for name in [*entry["aliases"], *names] if name != entry["canonical_name"]))
+            entry["members"].append(row["entity_id"])
+    for entry in kept.values():
+        entry["listed"] = (
+            any(is_proper_word(word) for name in [entry["canonical_name"], *entry["aliases"]]
+                for word in _named_words(name))
+            or not tied.isdisjoint(entry["members"])
+            or len(_event_ids(v, entry["members"])) >= 2)
+    return roster
+
+
+def entities_payload(mem, eff):
+    """The ``GET /entities`` body: the listed roster as of ``eff``, by first chapter, then the
+    roster's order. ``note``: the last note story memory keeps on a place, group or thing (never
+    on a person: the people's card does not change)."""
+    v = mem.view(eff)
+    listed = sorted((entry for entry in entity_roster(mem, eff) if entry["listed"]),
+                    key=lambda entry: entry["revealed_at"])
+    return {"as_of_chapter": eff, "entities": [
+        {"entity_id": entry["entity_id"], "name": entry["canonical_name"], "type": entry["type"],
+         "aliases": entry["aliases"], "first_seen": entry["revealed_at"],
+         "note": None if entry["type"] == "character" else _note(v, entry["members"])}
+        for entry in listed]}
+
+
+def _named_words(name):
+    """A name's words, without a leading article."""
+    found = [word.text for word in words(name)]
+    return found[1:] if found and found[0].casefold() in _ARTICLES else found
+
+
+def _event_ids(v, members):
+    return {event["event_id"] for member in members for event in v.events_for(member)}
+
+
+def _note(v, members):
+    """The note of the entity's current state as of the view, when it is a non-empty string (its
+    own, else that of an entry folded into it)."""
+    for member in members:
+        state = (v.bio(member) or {}).get("state")
+        note = state.get("note") if isinstance(state, dict) else None
+        if isinstance(note, str) and note.strip():
+            return note
+    return None
+
+
+def _related(v, members):
+    """The people in the visible events the entity takes part in, most shared events first (then
+    the first met in story order), at most eight. Taking part in one event is all it says."""
+    ids, shared, names = _event_ids(v, members), {}, {}
+    for event in v.timeline():
+        if event["event_id"] not in ids:
+            continue
+        for person in v.participants_of(event["event_id"]):
+            if person["type"] == "character":
+                shared[person["entity_id"]] = shared.get(person["entity_id"], 0) + 1
+                names.setdefault(person["entity_id"], person["canonical_name"])
+    ranked = sorted(shared, key=lambda person: -shared[person])
+    return [{"entity_id": person, "name": names[person]} for person in ranked[:_RELATED]]
 
 
 def notes_payload(mem, eff):
@@ -150,14 +264,15 @@ def _visible_cast(mem, eff):
     return out
 
 
-def _character_card(mem, eff, entity_id):
+def _character_card(mem, eff, entity_id, members=()):
     """LIT-30 name card for a character AS OF ``eff``: identity (``bio``) + visible ties (relationships
     touching the entity, resolved to the other endpoint's name). Returns None when the entity is not
     visible at ``eff`` (a future / unknown id) so the route can 404 — indistinguishable from
     nonexistent, no leak. Every read is funnel-bounded (``bio`` and ``relationships`` both apply the
     ``revealed_at <= eff`` filter + referential closure), so ties can only reach visible-both-endpoint
     edges — a tie to a not-yet-met character is absent. Structured data only; run under the per-book
-    lock. No LLM/gate on this path."""
+    lock. No LLM/gate on this path. ``members``: the ids folded into this one (ADR 0063), whose
+    ties are its own too."""
     v = mem.view(eff)
     bio = v.bio(entity_id)
     if bio is None:
@@ -165,15 +280,17 @@ def _character_card(mem, eff, entity_id):
     id2name = {e["entity_id"]: e["canonical_name"]
                for t in ("character", "place", "faction", "object")
                for e in v.entities_of_type(t)}
+    folded = set(members) - {entity_id}
+    ours = folded | {entity_id}
     ties, seen = [], set()
     for e in v.relationships():                       # already restricted to visible-both-endpoints,
-        if e["src_entity"] == entity_id and e["dst_entity"] in id2name:   # ordered by revealed_at
+        if e["src_entity"] in ours and e["dst_entity"] in id2name:        # ordered by revealed_at
             other, direction = e["dst_entity"], "out"
-        elif e["dst_entity"] == entity_id and e["src_entity"] in id2name:
+        elif e["dst_entity"] in ours and e["src_entity"] in id2name:
             other, direction = e["src_entity"], "in"
         else:
             continue
-        if other in seen:
+        if other in seen or other in folded:
             continue                                  # one line per related person — the extraction
         seen.add(other)                               # emits overlapping edges; keep the first (earliest)
         ties.append({"entity_id": other, "name": id2name[other], "rel_type": e["rel_type"],
