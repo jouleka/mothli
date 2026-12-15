@@ -359,6 +359,12 @@ class Settings(BaseSettings):
     # When the review flags only prunable details (an entity's state, a relationship, an event,
     # a theme), remove them and keep the rest, without a fresh extraction and a second review.
     story_memory_trim_flagged: bool = False
+    # How long, in seconds, a background call Flex has no room for (a 429 that is not "out of
+    # quota") may wait for room on Flex, in growing pauses (5 s, 10 s, 20 s ...), before it is
+    # sent on the standard lane at full price. 0: standard at once, as before. Only the hosted
+    # worker's calls ask for Flex, so only they wait; its job lease grows by this much
+    # (``app.hosted.companion.jobs.flex_lease``). At most ``FLEX_WAIT_MAX_SECONDS`` (120).
+    flex_wait_seconds: int = Field(default=0, ge=0, le=120)
     # ADR 0060: the passage index, built once per book file by the worker's passage_index jobs
     # with a small model run on this server (no AI company, nothing paid per use). All off: no
     # job is asked for, the model is never loaded, and every reply is built as before.

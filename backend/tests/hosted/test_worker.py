@@ -5,6 +5,8 @@ from __future__ import annotations
 import uuid
 from dataclasses import dataclass, field
 
+import pytest
+
 from app.hosted.jobs import ClaimedJob, SanitizedFailure
 from app.hosted.worker import DurableWorker, HandledJobFailure
 
@@ -74,8 +76,9 @@ def test_the_worker_starts_and_runs_without_a_credential_key(monkeypatch) -> Non
     assert not [name for name in vars(worker_module) if "credential" in name.lower()]
 
 
-def test_the_companion_dispatcher_starts_without_the_reader_key_settings(monkeypatch,
-                                                                          tmp_path) -> None:
+@pytest.mark.parametrize("wait", [None, 30])
+def test_the_companion_dispatcher_starts_without_the_reader_key_settings(monkeypatch, tmp_path,
+                                                                          wait) -> None:
     """The break it catches: the worker's companion handler loading hosted settings that still
     require HOSTED_CREDENTIAL_MASTER_KEY and its version, so a worker given only what the platform
     needs stops before its first claim. Only the role check is stood in for (no database)."""
@@ -89,6 +92,9 @@ def test_the_companion_dispatcher_starts_without_the_reader_key_settings(monkeyp
     monkeypatch.setitem(Settings.model_config, "env_file", None)
     for name in REMOVED_KEY_SETTINGS:
         monkeypatch.delenv(name, raising=False)
+    monkeypatch.delenv("FLEX_WAIT_SECONDS", raising=False)
+    if wait is not None:
+        monkeypatch.setenv("FLEX_WAIT_SECONDS", str(wait))
     for name, value in {
         "DEPLOYMENT_MODE": "hosted", "TRUSTED_HOSTS": "reader.example",
         "HOSTED_AUTH_DSN": "postgresql://unused.invalid/db",
@@ -127,9 +133,14 @@ def test_the_companion_dispatcher_starts_without_the_reader_key_settings(monkeyp
         from app.hosted.companion.jobs import FLEX_LEASE
         from app.llm.client import FLEX_TIMEOUT_SECONDS
         assert dispatcher._client.background_flex is True
-        assert dispatcher._lease_for == FLEX_LEASE
         assert FLEX_TIMEOUT_SECONDS == 300
         assert FLEX_LEASE.total_seconds() == 480 >= FLEX_TIMEOUT_SECONDS + 120 + 60
+        # Unset, no call waits for room on Flex and the lease is as before; set, every call
+        # may also sleep that long first, and the lease grows by as much (ADR 0061).
+        assert dispatcher._client.flex_wait_seconds == (wait or 0)
+        assert dispatcher._lease_for.total_seconds() == FLEX_LEASE.total_seconds() + (wait or 0)
+        if wait is None:
+            assert dispatcher._lease_for == FLEX_LEASE
     finally:
         dispatcher._client.jev.close()
 

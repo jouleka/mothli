@@ -84,6 +84,15 @@ NOTES_CHAPTERS_PER_RUN = 10
 # (eight minutes), so no other worker takes the job, and pays for its chapter again, while a call
 # is out. A worker that dies is replaced after this long rather than two minutes.
 FLEX_LEASE = timedelta(seconds=FLEX_TIMEOUT_SECONDS + 2 * 60 + 60)
+
+
+def flex_lease(wait_seconds: int = 0) -> timedelta:
+    """``FLEX_LEASE`` plus the wait for room on Flex (``FLEX_WAIT_SECONDS``, ADR 0061): a call may
+    first sleep up to that long between refusals (each refusal answered at once, the worker's
+    clients making no retries of their own) before its last Flex attempt and the standard retry
+    the lease already covers. The lease is renewed only before each paid call, never while one
+    is out, so it must cover the whole call."""
+    return FLEX_LEASE + timedelta(seconds=wait_seconds)
 # The provider the checks are paid at: a refusal of the platform's account there pauses every
 # reader's companion jobs for the local pause's five minutes.
 CHECKER_PROVIDER = "typesafe"
@@ -433,15 +442,18 @@ class CompanionJobs:
         extraction_client = build_extraction_client(settings) if "story_memory" in kinds else None
         # This process's clients serve background work only, which nobody waits on: they ask for
         # the provider's Flex lane (half price, slower), and the lease outlasts its longer calls.
-        flex = [each.use_flex_for_background() for each in (client, extraction_client)
-                if hasattr(each, "use_flex_for_background")]
+        # A call Flex has no room for may wait for it (``FLEX_WAIT_SECONDS``); the lease covers
+        # that wait too.
+        flex = [each.use_flex_for_background(wait_seconds=settings.flex_wait_seconds)
+                for each in (client, extraction_client) if hasattr(each, "use_flex_for_background")]
         return cls(tenant_dsn=tenant_dsn, settings=settings,
                    client=client,
                    storage=build_object_storage(settings),
                    sources=SourceParseCache(settings.segmentation_cache_max_entries),
                    kinds=kinds,
                    extraction_client=extraction_client,
-                   lease_for=FLEX_LEASE if any(flex) else timedelta(minutes=2))
+                   lease_for=(flex_lease(settings.flex_wait_seconds) if any(flex)
+                              else timedelta(minutes=2)))
 
     def __call__(self, claim: ClaimedJob, repository: PostgresWorkerRepository) -> None:
         if claim.kind not in self.kinds or (
