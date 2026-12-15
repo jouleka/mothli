@@ -93,15 +93,17 @@ def _out_of_quota(exc: RateLimitError) -> bool:
     return "quota" in said or "billing" in said
 
 
-class _FlexLane:
-    """What a client and every copy of it (``with_models``) share about the Flex lane: whether
-    background calls ask for it, how long they may wait for room on it, and whether the
-    provider has refused it (then no copy asks again)."""
+class _Shared:
+    """What a client and every copy of it (``with_models``) share about the provider's lanes and
+    options: whether background calls ask for Flex, how long they may wait for room on it,
+    whether the provider has refused Flex, and whether it has refused the prompt cache
+    options. A refusal met by one is remembered by all: none of them asks again."""
 
-    __slots__ = ("background", "wait_seconds", "refused")
+    __slots__ = ("background", "wait_seconds", "flex_refused", "cache_options_refused")
 
     def __init__(self) -> None:
-        self.background, self.wait_seconds, self.refused = False, 0, False
+        self.background, self.wait_seconds = False, 0
+        self.flex_refused = self.cache_options_refused = False
 
 
 class Reusable(str):
@@ -215,7 +217,7 @@ class LLMClient:
         self.max_retries = max_retries
         self.timeout = timeout
         self._sleep = sleep or time.sleep
-        self._flex_lane = _FlexLane()
+        self._shared = _Shared()
         self.cheap_model = cheap_model
         self.large_model = large_model
         self._health_lock = threading.Lock()
@@ -333,26 +335,34 @@ class LLMClient:
             return False
         if not 0 <= wait_seconds <= FLEX_WAIT_MAX_SECONDS:
             raise ValueError(f"the Flex wait must be 0 to {FLEX_WAIT_MAX_SECONDS} seconds")
-        self._flex_lane.background = True
-        self._flex_lane.wait_seconds = wait_seconds
+        self._shared.background = True
+        self._shared.wait_seconds = wait_seconds
         return True
 
-    # Kept as attributes of the client for its callers; held in the lane its copies share.
+    # Kept as attributes of the client for its callers; held in what its copies share.
     @property
     def background_flex(self) -> bool:
-        return self._flex_lane.background
+        return self._shared.background
 
     @property
     def flex_wait_seconds(self) -> int:
-        return self._flex_lane.wait_seconds
+        return self._shared.wait_seconds
 
     @property
     def _flex_refused(self) -> bool:
-        return self._flex_lane.refused
+        return self._shared.flex_refused
 
     @_flex_refused.setter
     def _flex_refused(self, refused: bool) -> None:
-        self._flex_lane.refused = refused
+        self._shared.flex_refused = refused
+
+    @property
+    def _cache_options_refused(self) -> bool:
+        return self._shared.cache_options_refused
+
+    @_cache_options_refused.setter
+    def _cache_options_refused(self, refused: bool) -> None:
+        self._shared.cache_options_refused = refused
 
     # ---- completion --------------------------------------------------------
     def reasoning_effort(self, tier, schema=None):
@@ -501,7 +511,7 @@ class LLMClient:
         def cache_send(method, **kwargs):
             # The same request with the cache options, and, should the provider refuse those
             # options, once more exactly as it was sent before they existed: a reply is never lost
-            # to how it is billed. After one refusal this client stops sending them.
+            # to how it is billed. After one refusal this client and its copies stop sending them.
             if cached:
                 try:
                     return method(model=model, prompt_cache_options=_EXPLICIT_CACHE,
@@ -808,9 +818,9 @@ class LLMClient:
 
 def with_models(client, *, cheap=None, large=None):
     """``client`` with its cheap and/or large tier on another model; ``client`` itself when both
-    are None. The copy shares the account, transport, embedder, health record and Flex lane
-    (``_FlexLane``: whether it is asked for, the wait for room on it, and a provider's refusal of
-    it, whichever client met the refusal): only the tier's model changes, and with it everything chosen by model (``billing_model``,
+    are None. The copy shares the account, transport, embedder, health record and ``_Shared``
+    (the Flex lane, the wait for room on it, and a provider's refusal of Flex or of the prompt
+    cache options, whichever client met the refusal): only the tier's model changes, and with it everything chosen by model (``billing_model``,
     ``extractor_version``, ``reasoning_effort``, the prompt-cache and Flex paths, and so the
     price each call is reserved and settled at)."""
     if cheap is None and large is None:
