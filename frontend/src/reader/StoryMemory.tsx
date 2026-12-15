@@ -507,11 +507,12 @@ export function PeoplePanel({
         </div>
       )}
       {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
-      <p className="memory-collection-count">
+      {/* A search looks through every kind, so one kind's count would sit above the wrong list. */}
+      {!(typing && others) && <p className="memory-collection-count">
         <strong>{count}</strong> {shownKind.type === "character"
           ? `${count === 1 ? "person" : "people"} in your cast`
           : `${count === 1 ? shownKind.one : shownKind.many} so far`}
-      </p>
+      </p>}
       {closest && <p className="memory-intro">Closest names I know so far</p>}
       {typing && !rows.length && sceneLookup?.mentions && sceneLookup.locate ? (
         <ReadPages key={`${sceneLookup.scope}|${bookId}:${bookmark}|${query}`} query={query.trim()} lookup={sceneLookup} bookmark={bookmark} />
