@@ -7,7 +7,7 @@ type SceneView = { book: { sections: Section[] }; getCFI(index: number, range: R
 
 /** The extractor joins body text nodes with a space. Retain the DOM offsets of each word so
  * quotations across emphasis, repeated spaces and non-BMP characters resolve to real EPUB CFIs. */
-function quoteRanges(doc: Document, scene: CharacterScene): Range[] {
+function quoteRanges(doc: Document, quote: string, prefix: string, name: string): Range[] {
   if (!doc.body) return [];
   const words: string[] = [];
   const nodes: { text: Text; offset: number; start: number }[] = [];
@@ -25,12 +25,12 @@ function quoteRanges(doc: Document, scene: CharacterScene): Range[] {
   const source = words.join(" ");
   nodes.reverse();
   const ranges: Range[] = [];
-  for (let i = source.indexOf(scene.quote); i >= 0; i = source.indexOf(scene.quote, i + 1)) {
-    const start = i + scene.prefix.length;
-    const end = start + scene.name.length;
+  for (let i = source.indexOf(quote); i >= 0; i = source.indexOf(quote, i + 1)) {
+    const start = i + prefix.length;
+    const end = start + name.length;
     const first = nodes.find((word) => word.start <= start);
     const last = nodes.find((word) => word.start < end);
-    if (!first || !last || source.slice(start, end) !== scene.name) continue;
+    if (!first || !last || source.slice(start, end) !== name) continue;
     const range = doc.createRange();
     range.setStart(first.text, first.offset + start - first.start);
     range.setEnd(last.text, last.offset + end - last.start);
@@ -45,18 +45,20 @@ export async function sceneCFI(view: SceneView, atoms: Atom[], scene: CharacterS
   // Anchored chapters may continue into the head of the next chapter's file.
   const nextHref = atoms[scene.atom]?.href;
   if (nextHref?.includes("#")) files.add(normalizeHref(nextHref));
-  let cfi: string | null = null;
+  const pages: { index: number; id: string; doc: Document; anchored: boolean }[] = [];
   for (const [index, section] of view.book.sections.entries()) {
     if (!files.has(normalizeHref(section.id))) continue;
     if (signal.aborted) return null;
     const anchored = atoms.some((atom) => atom.href.includes("#") && normalizeHref(atom.href) === normalizeHref(section.id));
-    const doc = await section.createDocument();
-    for (const range of quoteRanges(doc, scene)) {
-      if (signal.aborted) return null;
-      if (anchored && atomAtRange(atoms, section.id, range, "start") !== scene.atom - 1) continue;
-      if (cfi) return null; // Never jump to a plausible duplicate.
-      cfi = view.getCFI(index, range);
-    }
+    pages.push({ index, id: section.id, doc: await section.createDocument(), anchored });
   }
-  return cfi;
+  const found = (quote: string, prefix: string) => pages.flatMap(({ index, id, doc, anchored }) =>
+    quoteRanges(doc, quote, prefix, scene.name)
+      .filter((range) => !anchored || atomAtRange(atoms, id, range, "start") === scene.atom - 1)
+      .map((range) => ({ index, range })));
+  let hits = found(scene.quote, scene.prefix);
+  // A sentence said twice: the long exact context around the name tells them apart, or nothing.
+  if (hits.length > 1) hits = found(scene.before + scene.name + scene.after, scene.before);
+  if (signal.aborted || hits.length !== 1) return null; // Never jump to a plausible duplicate.
+  return view.getCFI(hits[0].index, hits[0].range);
 }

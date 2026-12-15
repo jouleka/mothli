@@ -75,3 +75,38 @@ test("the preview uses its own document, exposes only the read stretch, and rele
     else Reflect.deleteProperty(proto, "close");
   }
 });
+
+test("Earlier and Later step through the list it was opened from, loading more at its end", async () => {
+  const proto = HTMLDialogElement.prototype;
+  const originalModal = Object.getOwnPropertyDescriptor(proto, "showModal");
+  const originalClose = Object.getOwnPropertyDescriptor(proto, "close");
+  Object.defineProperty(proto, "showModal", { configurable: true, value() { this.open = true; } });
+  Object.defineProperty(proto, "close", { configurable: true, value() { this.open = false; } });
+  const scene = (quote: string) => ({ name: "Mara", quote, atom: 2, before: "", after: ` ${quote}`, prefix: "",
+    href: "ch2", files: ["ch2"], full_page: false });
+  const more = vi.fn(async () => ({ scenes: [scene("Three.")], more: null }));
+  const locate = vi.fn(async (found: ReturnType<typeof scene>) => ({ label: found.quote, scene: found, cfi: null }));
+  const trail = { scenes: [scene("One."), scene("Two.")], at: 0, more };
+  try {
+    const { unmount } = render(<ScenePage file={new File(["epub"], "book.epub")} result={{ label: "One.", scene: trail.scenes[0], cfi: null }}
+      trail={trail} locate={locate} preferences={DEFAULT_READER_PREFERENCES} onBack={() => {}} />);
+    const earlier = screen.getByRole<HTMLButtonElement>("button", { name: "Earlier" });
+    const later = screen.getByRole<HTMLButtonElement>("button", { name: "Later" });
+    expect(later.disabled).toBe(true);
+    fireEvent.click(earlier);
+    await screen.findByRole("heading", { name: "Two." });
+    fireEvent.click(earlier);
+    await screen.findByRole("heading", { name: "Three." });
+    expect(more).toHaveBeenCalledOnce();
+    expect(earlier.disabled).toBe(true);
+    fireEvent.click(later);
+    await screen.findByRole("heading", { name: "Two." });
+    expect(later.disabled).toBe(false);
+    unmount();
+  } finally {
+    if (originalModal) Object.defineProperty(proto, "showModal", originalModal);
+    else Reflect.deleteProperty(proto, "showModal");
+    if (originalClose) Object.defineProperty(proto, "close", originalClose);
+    else Reflect.deleteProperty(proto, "close");
+  }
+});

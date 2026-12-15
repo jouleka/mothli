@@ -12,6 +12,7 @@ const mocks = vi.hoisted(() => ({
   bookConversation: vi.fn(),
   clearConversation: vi.fn(),
   graph: vi.fn(),
+  entities: vi.fn(),
   character: vi.fn(),
   visiblePeople: vi.fn(),
   notes: vi.fn(),
@@ -46,7 +47,7 @@ vi.mock("../shelf/PlanSheet", async () => {
   };
 });
 
-import { ApiError } from "../api";
+import { ApiError, entitiesFromGraph } from "../api";
 import { AskTheBook } from "../reader/AskTheBook";
 import { HomeChat } from "../shelf/HomeChat";
 import { planOf } from "../shelf/plan-fakes";
@@ -110,6 +111,7 @@ beforeEach(() => {
   mocks.owner.mockReturnValue("local");
   mocks.bookConversation.mockReset().mockResolvedValue({ read_frontier: point, turns: [] });
   mocks.askBookStream.mockReset().mockResolvedValue(reply("Aldric was at the forge."));
+  mocks.entities.mockReset().mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
   mocks.graph.mockReset().mockResolvedValue({
     as_of_chapter: 2,
     characters: [{ canonical_name: "Aldric", entity_id: 1, type: "character", revealed_at: 1 }],

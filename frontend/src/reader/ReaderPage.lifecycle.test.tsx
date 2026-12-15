@@ -18,6 +18,13 @@ const mocks = vi.hoisted(() => ({
   readerMarks: vi.fn(),
   graph: vi.fn(async () => ({ as_of_chapter: 1, characters: [] as Array<{ entity_id: number; canonical_name: string; aliases: string[]; revealed_at: number }> })),
   character: vi.fn(async () => null),
+  // An older server's entities: the people `graph` answers (api.ts `entitiesFromGraph`).
+  entities: vi.fn(async (...args: unknown[]): Promise<unknown> => {
+    const graph = await (mocks.graph as unknown as (...asked: unknown[]) => Promise<{ as_of_chapter: number;
+      characters: { entity_id: number; canonical_name: string; aliases?: string[]; revealed_at: number }[] }>)(...args);
+    return { as_of_chapter: graph.as_of_chapter, entities: graph.characters.map((node) => ({ entity_id: node.entity_id,
+      name: node.canonical_name, type: "character", aliases: node.aliases ?? [], first_seen: node.revealed_at, note: null })) };
+  }),
   putPosition: vi.fn(),
   putReaderPreferences: vi.fn(),
   epubUrl: vi.fn(() => "/api/books/b/epub"),

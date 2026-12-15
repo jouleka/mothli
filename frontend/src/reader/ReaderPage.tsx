@@ -51,12 +51,13 @@ import { StartingPlace, type StartingChapter } from "./StartingPlace";
 import { useWelcomeBack } from "./welcomeBack";
 import { useCompactReaderShell } from "./mobileShell";
 import { sceneCFI } from "./characterScene";
-import type { LocatedScene, SceneLookup } from "./LastScene";
+import type { LocatedScene, SceneLookup, SceneTrail } from "./LastScene";
+import { remindPrompt } from "./StoryMemory";
 import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
 import { minutesLeftLabel } from "./lastPassage";
 import type { TapRect } from "./nameTaps";
-import type { EntityId, GraphNode } from "../api";
+import type { CharacterScene, EntityId, GraphNode, ReadAnchor } from "../api";
 import { Icon } from "../ui/Icon";
 import { Button } from "../ui/Button";
 import { presentationFor } from "./bookProfile";
@@ -248,7 +249,8 @@ export function ReaderPage({
   // each loaded page. Kept outside the EPUB DOM so positions and highlights are untouched.
   const [cast, setCast] = useState<GraphNode[]>([]);
   const sourceFile = useRef<File | null>(null);
-  const [scenePage, setScenePage] = useState<{ result: LocatedScene; scope: string } | null>(null);
+  // Opened from a list: the list, for "Earlier" and "Later", and the row to return focus to.
+  const [scenePage, setScenePage] = useState<{ result: LocatedScene; scope: string; trail?: SceneTrail; opener?: Element | null } | null>(null);
   const [nameCard, setNameCard] = useState<{ person: GraphNode; anchor: TapRect; calledAs: string; before: ReturnType<typeof pageAnchor> } | null>(null);
   const closeNameCard = useCallback(() => setNameCard(null), []);
   // The reader engine's own estimate of reading time left in this chapter, in minutes.
@@ -670,10 +672,14 @@ export function ReaderPage({
       return;
     }
     let live = true;
+    // Every kind that can be named: people, places, groups and things (an older server: people).
     Promise.resolve()
-      .then(() => api.graph(bookId, readerBookmark))
-      .then((graph) => {
-        if (live && graph && graph.as_of_chapter <= readerBookmark) setCast(graph.characters ?? []);
+      .then(() => api.entities(bookId, readerBookmark))
+      .then((found) => {
+        if (live && found && found.as_of_chapter <= readerBookmark)
+          setCast(found.entities.filter((entry) => entry.first_seen <= readerBookmark).map((entry) => ({
+            entity_id: entry.entity_id, canonical_name: entry.name, type: entry.type,
+            revealed_at: entry.first_seen, aliases: entry.aliases })));
       })
       .catch(() => {});
     return () => {
@@ -697,18 +703,41 @@ export function ReaderPage({
     pages?.pause();
     return () => pages?.resume();
   }, [scenePage]);
+  // Everything is asked from the page the reader is on; nothing past it is shown, whatever comes.
+  const readPlace = (at?: ReadAnchor) => {
+    const before = at ?? pageAnchorNow("start");
+    if (!before || !engine.view) throw new Error("Reading place unavailable");
+    return before;
+  };
+  const listed = <C extends { atom: number }>(chapters: C[], before: ReadAnchor) => chapters
+    .filter((chapter) => chapter.atom <= before.atom)
+    .map((chapter) => ({ ...chapter, label: chapterName(chapter.atom) ?? "Earlier scene" }));
+  const locateScene = async (scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene> => {
+    const view = engine.view;
+    if (!view || !manifest) throw new Error("Reading place unavailable");
+    return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, scene, signal) };
+  };
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
     scope: JSON.stringify([sceneScope, readVersion]),
     find: async (person, signal, at) => {
-      const before = at ?? pageAnchorNow("start");
-      const view = engine.view;
-      if (!before || !view) throw new Error("Reading place unavailable");
+      const before = readPlace(at);
       const { scene } = await api.lastScene(bookId, person, before, signal);
       if (!scene || signal.aborted) return null;
-      const cfi = await sceneCFI(view, manifest.atoms, scene, signal);
-      return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi };
+      return locateScene(scene, signal);
     },
-    open: (result) => setScenePage({ result, scope: sceneScope }),
+    history: async (person, signal, opts) => {
+      const before = readPlace();
+      const found = await api.encounters(bookId, person, { anchor: before, ...opts }, signal);
+      return { chapters: listed(found.chapters, before), next: found.next,
+        first: found.first && found.first.atom <= before.atom ? found.first : null };
+    },
+    mentions: async (query, signal, opts) => {
+      const before = readPlace();
+      const found = await api.mentions(bookId, { anchor: before, query, ...opts }, signal);
+      return { chapters: listed(found.chapters, before), next: found.next, matched: found.matched };
+    },
+    locate: locateScene,
+    open: (result, trail) => setScenePage({ result, scope: sceneScope, trail, opener: trail && document.activeElement }),
   } : undefined;
 
   if (gone)
@@ -1110,7 +1139,7 @@ export function ReaderPage({
           anchor={nameCard.anchor}
           onAsk={(name) => {
             setNameCard(null);
-            openConversation(null, { id: `ask-${Date.now()}`, kind: "ask", prompt: `Remind me who ${name} is.` });
+            openConversation(null, { id: `ask-${Date.now()}`, kind: "ask", prompt: remindPrompt(name, nameCard.person.type) });
           }}
           onMore={(id) => {
             setNameCard(null);
@@ -1121,11 +1150,15 @@ export function ReaderPage({
       )}
       {scenePage && scenePage.scope === sceneScope && sceneLookup && sourceFile.current && (
         <ScenePage result={scenePage.result} file={sourceFile.current} preferences={preferences}
+          trail={scenePage.trail} locate={sceneLookup.locate}
           onBack={() => {
             setScenePage(null);
             setNameCard(null);
-            if (compactShell && askOpen) closeWorkspace();
-            requestAnimationFrame(() => gridRef.current?.querySelector<HTMLElement>("#main")?.focus());
+            const closing = compactShell && askOpen;
+            if (closing) closeWorkspace();
+            // A row of a list gets focus back while its list is still on screen.
+            const row = !closing && scenePage.opener instanceof HTMLElement && scenePage.opener.isConnected ? scenePage.opener : null;
+            requestAnimationFrame(() => (row ?? gridRef.current?.querySelector<HTMLElement>("#main"))?.focus());
           }} />
       )}
       {selectionAssist && (

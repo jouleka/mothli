@@ -225,7 +225,29 @@ export type Tie = { entity_id: EntityId; name: string; rel_type: string; label: 
 export type Character = {
   as_of_chapter: number; entity_id: EntityId; name: string; type: string;
   aliases: string[]; first_seen: number; status: unknown; ties: Tie[];
+  /** Newer servers: what Mothli last noted about a place, group or thing (null for people), and
+   * the people in its events, most shared first (empty for people). */
+  note?: string | null; related?: { entity_id: EntityId; name: string }[];
 };
+/** A person, place, group ("faction") or thing ("object") known as of the reader's place. */
+export type StoryEntity = {
+  entity_id: EntityId; name: string; type: string; aliases: string[]; first_seen: number; note: string | null;
+};
+export type StoryEntities = { as_of_chapter: number; entities: StoryEntity[] };
+/** One chapter of a name's appearances on the pages the reader has read, latest chapter first. */
+export type EncounterChapter = { atom: number; mentions: number; events: string[]; scenes: CharacterScene[] };
+export type Encounters = {
+  chapters: EncounterChapter[]; next: number | null; first: { atom: number; scene: CharacterScene } | null;
+};
+/** A name with no card, looked for on the read pages: `matched` is what of the text was searched. */
+export type Mentions = { chapters: Omit<EncounterChapter, "events">[]; next: number | null; matched: string[] };
+/** An older server's cast (`/graph`) as entities: people only. */
+export function entitiesFromGraph(graph: Graph): StoryEntities {
+  return { as_of_chapter: graph.as_of_chapter, entities: (graph.characters ?? [])
+    .filter((node) => !node.type || node.type === "character")
+    .map((node) => ({ entity_id: node.entity_id, name: node.canonical_name, type: "character",
+      aliases: node.aliases ?? [], first_seen: node.revealed_at, note: null })) };
+}
 export type IngestStatus = { ingest_progress: number; status: string; flags: string[]; error: string | null };
 export type GraphNode = {
   entity_id: EntityId;
@@ -980,6 +1002,27 @@ export const api = {
       method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify(before), signal,
     }).then((r) => j<{ scene: CharacterScene | null }>(r)),
+  /** Every name the reader can browse as of `bookmark`, all kinds; an older server without the
+   * route answers its people (`/graph`). */
+  entities: async (id: string, bookmark?: number): Promise<StoryEntities> => {
+    const query = bookmark != null ? `?bookmark=${bookmark}` : "";
+    const response = await unlessMissing("entities", () => fetch(`/api/books/${id}/entities${query}`));
+    if (response.status === 404 || response.status === 405) return entitiesFromGraph(await api.graph(id, bookmark));
+    return j<StoryEntities>(response);
+  },
+  /** Where a name (and, with `together`, a second person too) comes up on the read pages before
+   * `anchor`; `before` continues below that chapter. */
+  encounters: (id: string, entityId: EntityId,
+    body: { anchor: ReadAnchor; together?: EntityId | null; before?: number | null }, signal?: AbortSignal) =>
+    fetch(`/api/books/${id}/character/${encodeURIComponent(String(entityId))}/encounters`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ anchor: body.anchor, together: body.together ?? null, before: body.before ?? null }), signal,
+    }).then((r) => j<Encounters>(r)),
+  mentions: (id: string, body: { anchor: ReadAnchor; query: string; before?: number | null }, signal?: AbortSignal) =>
+    fetch(`/api/books/${id}/mentions`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ anchor: body.anchor, query: body.query, before: body.before ?? null }), signal,
+    }).then((r) => j<Mentions>(r)),
   character: (id: string, entityId: EntityId, bookmark?: number) =>
     unlessMissing("character", () => fetch(
       `/api/books/${id}/character/${encodeURIComponent(entityId)}${bookmark != null ? `?bookmark=${bookmark}` : ""}`,

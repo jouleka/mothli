@@ -9,6 +9,7 @@ const mocks = vi.hoisted(() => ({
   selectionAction: vi.fn(),
   catchMeUp: vi.fn(),
   graph: vi.fn(),
+  entities: vi.fn(),
   visiblePeople: vi.fn(),
   chapterCloseout: vi.fn(),
   notes: vi.fn(),
@@ -18,7 +19,7 @@ vi.mock("../api", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api")>()),
   api: mocks,
 }));
-import { ApiError } from "../api";
+import { ApiError, entitiesFromGraph } from "../api";
 vi.mock("../pwa/offline", () => ({ activeOfflineOwner: mocks.owner }));
 import { AskTheBook, type AskSession } from "./AskTheBook";
 const answer = {
@@ -74,6 +75,7 @@ beforeEach(() => {
     cast: [{ name: "Aldric", entity_id: 1 }],
   });
   mocks.graph.mockResolvedValue({as_of_chapter:2,characters:[{canonical_name:"Aldric",entity_id:1}],relationships:[]});
+  mocks.entities.mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
 });
 
 describe("Mothli conversation", () => {

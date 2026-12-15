@@ -38,3 +38,9 @@ test("finds a chapter ending before the next file's first chapter heading", asyn
   const atoms = [atom("one.xhtml", 1), atom("two.xhtml#two", 2)];
   expect(await sceneCFI(view, atoms, base, new AbortController().signal)).toBe("Mara");
 });
+
+test("a sentence said twice opens at the one the long context names, and never guesses", async () => {
+  const html = '<p id="first">Rain. 🌙 Mara waits.</p><p id="second">Snow. 🌙 Mara waits.</p>';
+  expect(await resolve(html, { ...base, before: "Snow. 🌙 " })).toBe("second/Mara");
+  expect(await resolve(html, { ...base, before: "🌙 " })).toBeNull();
+});

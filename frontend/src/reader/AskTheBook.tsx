@@ -35,7 +35,7 @@ import { Moth, type MothMood } from "../ui/Moth";
 import { KEPT_SAID, KeptQuestion, MothliInvitation } from "../ui/MothliPlan";
 import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
 import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
-import { type ChapterName, PeoplePanel, StoryPanel } from "./StoryMemory";
+import { type ChapterName, PeoplePanel, remindPrompt, StoryPanel } from "./StoryMemory";
 import { activeOfflineOwner } from "../pwa/offline";
 import { keepTabFocusInside } from "./focusTrap";
 import type { ReaderSelection } from "./ReaderMarksPanel";
@@ -747,7 +747,7 @@ export function AskTheBook({
             refresh={memoryRefresh}
             focusId={focusPerson}
             chapterName={chapterName}
-            onAsk={(name) => askAbout(`Remind me who ${name} is.`)}
+            onAsk={(name, type) => askAbout(remindPrompt(name, type))}
           />
         </div>
       ) : tab === "story" ? (

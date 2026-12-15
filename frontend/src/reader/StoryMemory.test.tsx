@@ -1,13 +1,14 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-const mocks = vi.hoisted(() => ({ graph: vi.fn(), character: vi.fn(), notes: vi.fn(), ingest: vi.fn() }));
+const mocks = vi.hoisted(() => ({ graph: vi.fn(), entities: vi.fn(), character: vi.fn(), notes: vi.fn(), ingest: vi.fn() }));
 vi.mock("../api", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api")>()),
   api: mocks,
 }));
-import { ApiError, type EntityId } from "../api";
+import { ApiError, entitiesFromGraph, type EntityId } from "../api";
 import { CATCHING_UP, PeoplePanel, StoryPanel, titleWords, toneFor } from "./StoryMemory";
+import type { SceneLookup } from "./LastScene";
 
 // Hosted ids are UUIDs (ADR 0042 part 4); local ids are numbers.
 const MARA = "6f1c2a7e-0b7d-4c55-9e3b-1d2f3a4b5c6d";
@@ -27,6 +28,8 @@ const missing = () => new ApiError("unknown book", 404);
 beforeEach(() => {
   for (const mock of Object.values(mocks)) mock.mockReset();
   mocks.ingest.mockResolvedValue(progress("idle"));
+  // An older server's cast, as `api.entities` answers it; new tests answer entities themselves.
+  mocks.entities.mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
 });
 
 describe("the cast and the story with hosted ids", () => {
@@ -263,5 +266,148 @@ describe("chapter numbers in the story so far and the cast", () => {
     expect(titleWords("Chapter Ivy Grows")).toBe("Chapter Ivy Grows");
     expect(titleWords("CHAPTER XII")).toBe("CHAPTER XII");
     expect(titleWords("The Chapter House")).toBe("The Chapter House");
+  });
+});
+
+// Story atlas: places, groups and things in the same Cast tab, a name with no card, and where a
+// name came up on the read pages.
+describe("places, groups and things", () => {
+  const entity = (entity_id: EntityId, name: string, type: string, first_seen: number, extra = {}) =>
+    ({ entity_id, name, type, first_seen, aliases: [], note: null, ...extra });
+  const atlas = (as_of_chapter: number, entities: ReturnType<typeof entity>[]) => ({ as_of_chapter, entities });
+  const scene = (atom: number, quote: string) =>
+    ({ atom, quote, prefix: "", name: "Lodge", href: `c${atom}`, files: [], full_page: false, before: "", after: "" });
+  const lookup = (more: Partial<SceneLookup> = {}): SceneLookup => ({
+    scope: "s", find: vi.fn(async () => ({ label: "Chapter 4", scene: scene(4, "At the Lodge."), cfi: "c" })),
+    open: vi.fn(), locate: vi.fn(async (found) => ({ label: `Chapter ${found.atom}`, scene: found, cfi: "c" })), ...more,
+  });
+  const lodge = entity(10, "Briony Lodge", "place", 3, { aliases: ["the Lodge"] });
+
+  test("chips for the kinds there are, a count that follows them, and one search over all of them", async () => {
+    mocks.entities.mockResolvedValue(atlas(4, [entity(1, "Irene Adler", "character", 2), lodge,
+      entity(11, "Scotland Yard", "faction", 4), entity(12, "A later key", "object", 5)]));
+    render(<PeoplePanel bookId="b" bookmark={4} onAsk={() => {}} />);
+    const kinds = await screen.findByRole("group", { name: "Kinds in your cast" });
+    expect([...kinds.querySelectorAll("button")].map((chip) => [chip.textContent, chip.getAttribute("aria-pressed")]))
+      .toEqual([["People", "true"], ["Places", "false"], ["Groups", "false"]]);
+    expect(screen.getByText(/in your cast/).textContent).toBe("1 person in your cast");
+    fireEvent.click(screen.getByRole("button", { name: "Places" }));
+    expect(screen.getByText(/so far/).textContent).toBe("1 place so far");
+    expect(screen.getByRole("button", { name: /Briony Lodge/ })).toBeTruthy();
+    expect(screen.queryByText("Irene Adler")).toBeNull();
+    fireEvent.change(screen.getByRole("searchbox", { name: "Find a person, place or thing" }), { target: { value: "the lodge" } });
+    expect(screen.getByRole("button", { name: /Briony Lodge/ }).textContent).toContain("also called “the Lodge”");
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Iren Adlr" } });
+    expect(screen.getByText("Closest names I know so far")).toBeTruthy();
+    expect(screen.getByRole("button", { name: /Irene Adler/ })).toBeTruthy();
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "later key" } });
+    expect(screen.getByText("Nobody by that name yet.")).toBeTruthy();
+  });
+
+  test("a list from a later place is gone the moment the bookmark goes down", async () => {
+    mocks.entities.mockResolvedValueOnce(atlas(6, [entity(1, "Irene Adler", "character", 2), lodge]));
+    const { rerender } = render(<PeoplePanel bookId="b" bookmark={6} onAsk={() => {}} />);
+    await screen.findByRole("group", { name: "Kinds in your cast" });
+    mocks.entities.mockReturnValueOnce(new Promise(() => {}));
+    rerender(<PeoplePanel bookId="b" bookmark={2} onAsk={() => {}} />);
+    expect(screen.queryByText("Irene Adler")).toBeNull();
+    expect(screen.getByText("Gathering everyone you’ve met…")).toBeTruthy();
+  });
+
+  test("no card: Mothli offers the read pages, and says so when the name is not there", async () => {
+    mocks.graph.mockResolvedValue(graph(3, [person(1, "Mr. Darcy", 2)]));
+    const mentions = vi.fn()
+      .mockResolvedValueOnce({ chapters: [{ atom: 2, label: "Chapter 2", mentions: 1, scenes: [scene(2, "Wickham smiled.")] }], next: null, matched: ["Wickham"] })
+      .mockResolvedValueOnce({ chapters: [], next: null, matched: [] });
+    const scenes = lookup({ mentions });
+    const { rerender } = render(<PeoplePanel bookId="b" bookmark={3} sceneLookup={scenes} onAsk={() => {}} />);
+    fireEvent.change(await screen.findByRole("searchbox", { name: "Find a person" }), { target: { value: "Wikham" } });
+    expect(screen.getByText("I don’t have a card for “Wikham” yet.")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Look through the pages I’ve read" }));
+    await screen.findByText("Mentions of “Wickham” on pages you’ve read");
+    expect(mentions).toHaveBeenCalledWith("Wikham", expect.any(AbortSignal), { before: null });
+    expect(screen.getByRole("button", { name: /Chapter 2 · named once/ })).toBeTruthy();
+    rerender(<PeoplePanel bookId="b" bookmark={3} sceneLookup={scenes} onAsk={() => {}} />);
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Bingly" } });
+    fireEvent.click(screen.getByRole("button", { name: "Look through the pages I’ve read" }));
+    await screen.findByText("I couldn’t find that name on the pages you’ve read.");
+    expect(screen.queryByText(/Wickham/)).toBeNull();
+  });
+
+  test("a place's page: its glyph, when it first came up, Mothli's note and the people in it", async () => {
+    mocks.entities.mockResolvedValue(atlas(4, [entity(1, "Irene Adler", "character", 2), lodge]));
+    mocks.character.mockImplementation(async (_book: string, id: EntityId) => id === 10
+      ? { ...card(10, "Briony Lodge"), type: "place", note: "Irene has departed.",
+          related: [{ entity_id: 1, name: "Irene Adler" }, { entity_id: 99, name: "Someone later" }] }
+      : card(1, "Irene Adler"));
+    const asked = vi.fn();
+    const { container } = render(<PeoplePanel bookId="b" bookmark={4} focusId={10} sceneLookup={lookup()} onAsk={asked} />);
+    await screen.findByRole("heading", { name: "Briony Lodge" });
+    expect(container.querySelector(".memory-person-head .memory-avatar svg")).toBeTruthy();
+    expect(screen.getByText("First came up in chapter 3")).toBeTruthy();
+    expect(screen.getByText("Last I noted: Irene has departed.")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Where did this last come up?" })).toBeTruthy();
+    expect(screen.queryByText("Someone later")).toBeNull();
+    expect(screen.queryByText(/No connections yet/)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Ask Mothli about Briony Lodge" }));
+    expect(asked).toHaveBeenCalledWith("Briony Lodge", "place");
+    fireEvent.click(within(screen.getByRole("region", { name: "In my notes with" })).getByRole("button", { name: /Irene Adler/ }));
+    await screen.findByText("You met them in chapter 3");
+  });
+
+  test("earlier appearances: one row a chapter, noted or not, a page at a time, each opening its scene", async () => {
+    mocks.entities.mockResolvedValue(atlas(4, [entity(1, "Irene Adler", "character", 2), lodge]));
+    mocks.character.mockResolvedValue({ ...card(10, "Briony Lodge"), type: "place" });
+    const history = vi.fn()
+      .mockResolvedValueOnce({ next: 3, first: { atom: 3, scene: scene(3, "First, the Lodge.") }, chapters: [
+        { atom: 9, label: "Chapter 9", mentions: 6, events: ["A spoiler from past the bookmark."], scenes: [scene(9, "Nine.")] },
+        { atom: 4, label: "Chapter 4", mentions: 2, events: ["Irene leaves the Lodge."], scenes: [scene(4, "Four, first."), scene(4, "Four, last.")] }] })
+      .mockResolvedValueOnce({ next: null, first: null, chapters: [
+        { atom: 3, label: "Chapter 3", mentions: 1, events: [], scenes: [scene(3, "First, the Lodge.")] }] });
+    const scenes = lookup({ history });
+    const { container } = render(<PeoplePanel bookId="b" bookmark={4} focusId={10} sceneLookup={scenes} onAsk={() => {}} />);
+    fireEvent.click(await screen.findByRole("button", { name: "Where did this last come up?" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Earlier appearances" }));
+    const row = await screen.findByRole("button", { name: /Chapter 4 · named 2 times.*In my notes: Irene leaves the Lodge\./ });
+    expect(screen.getByRole("button", { name: /Chapter 9 · named 6 times/ }).textContent).not.toContain("spoiler");
+    expect([...container.querySelectorAll(".memory-mark")].map((mark) => mark.className))
+      .toEqual(["memory-mark", "memory-mark is-noted"]);
+    fireEvent.click(screen.getByRole("button", { name: "Show earlier" }));
+    await screen.findByRole("button", { name: /Chapter 3 · named once/ });
+    expect(history).toHaveBeenLastCalledWith(10, expect.any(AbortSignal), { together: null, before: 3 });
+    fireEvent.click(row);
+    await waitFor(() => expect(scenes.open).toHaveBeenCalled());
+    const [opened, trail] = (scenes.open as ReturnType<typeof vi.fn>).mock.calls[0];
+    expect(opened.scene.quote).toBe("Four, first.");
+    expect(trail.scenes.map((item: { quote: string }) => item.quote)).toEqual(["Nine.", "Four, last.", "Four, first.", "First, the Lodge."]);
+    expect(trail.at).toBe(2);
+    fireEvent.click(screen.getByRole("button", { name: "First came up in chapter 3" }));
+    await waitFor(() => expect(scenes.open).toHaveBeenLastCalledWith(expect.objectContaining({ label: "Chapter 3" })));
+  });
+
+  test("together with someone: the pages that name both, a stale request stopped, and a way back", async () => {
+    mocks.entities.mockResolvedValue(atlas(4, [entity(1, "Irene Adler", "character", 2),
+      entity(2, "Sherlock Holmes", "character", 1), lodge]));
+    mocks.character.mockResolvedValue({ ...card(10, "Briony Lodge"), type: "place" });
+    const signals: AbortSignal[] = [];
+    const history = vi.fn(async (_id: EntityId, signal: AbortSignal, opts?: { together?: EntityId | null }) => {
+      signals.push(signal);
+      if (!opts?.together) return new Promise<never>(() => {});
+      return { next: null, first: null, chapters: [] };
+    });
+    render(<PeoplePanel bookId="b" bookmark={4} focusId={10} sceneLookup={lookup({ history })} onAsk={() => {}} />);
+    fireEvent.click(await screen.findByRole("button", { name: "Where did this last come up?" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Earlier appearances" }));
+    fireEvent.click(screen.getByRole("button", { name: "Together with…" }));
+    fireEvent.change(screen.getAllByRole("searchbox", { name: "Find a person" })[0], { target: { value: "sherlok" } });
+    const choices = within(screen.getByRole("group", { name: "People you’ve met" })).getAllByRole("button");
+    expect(choices.map((choice) => choice.textContent)).toEqual(["SHSherlock Holmes"]);
+    fireEvent.click(choices[0]);
+    expect(screen.getByText("Pages that name both Briony Lodge and Sherlock Holmes")).toBeTruthy();
+    await screen.findByText("I couldn’t find a page you’ve read that names both.");
+    expect(history).toHaveBeenLastCalledWith(10, expect.any(AbortSignal), { together: 2, before: null });
+    expect(signals[0].aborted).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: "Back to all appearances" }));
+    expect(screen.getByRole("button", { name: "Together with…" })).toBeTruthy();
   });
 });

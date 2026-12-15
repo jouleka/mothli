@@ -115,6 +115,24 @@ const paths = {
       <path d="M12 11v6M12 7h.01" />
     </>
   ),
+  pin: (
+    <>
+      <path d="M12 21s-6.5-6-6.5-11.5a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21Z" />
+      <circle cx="12" cy="9.5" r="2.3" />
+    </>
+  ),
+  banner: (
+    <>
+      <path d="M6 21V3.5" />
+      <path d="M6 4.5h12l-3 4 3 4H6" />
+    </>
+  ),
+  key: (
+    <>
+      <circle cx="8" cy="15.5" r="3.8" />
+      <path d="m10.8 12.8 8.7-8.7M16.5 7l2.5 2.5M14 9.5l2 2" />
+    </>
+  ),
 } satisfies Record<string, React.ReactNode>;
 
 export type IconName = keyof typeof paths;

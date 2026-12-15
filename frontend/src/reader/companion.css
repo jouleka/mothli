@@ -793,6 +793,79 @@
 .memory-chapter-actions .memory-ask-inline {
   color: var(--m-accent);
 }
+/* places, groups and things beside the people; a name's earlier appearances */
+.memory-chips.memory-kinds { margin-top: 0; }
+.memory-chips button[aria-pressed="true"] {
+  border-color: var(--m-accent);
+  background: var(--m-accent-wash);
+  color: var(--m-accent);
+  font-weight: 700;
+}
+.memory-met button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.memory-history, .memory-together { display: grid; gap: 6px; min-width: 0; }
+.memory-history > .plain { justify-self: start; }
+.memory-history-title {
+  margin: 6px 0 0;
+  font: italic 400 17px/1.35 var(--m-book);
+  color: var(--m-soft);
+  overflow-wrap: anywhere;
+}
+.memory-together .memory-chips { margin-top: 0; }
+.memory-ties .memory-chips button { display: inline-flex; width: auto; gap: 6px; }
+.last-scene .memory-chips button { color: var(--m-ink); text-decoration: none; font: 500 13px var(--m-ui); }
+.memory-scenes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--m-line); }
+.memory-scenes li { border-bottom: 1px solid var(--m-line); }
+.last-scene .memory-scenes button {
+  display: grid;
+  grid-template-columns: 9px minmax(0, 1fr);
+  align-items: start;
+  gap: 2px 12px;
+  width: 100%;
+  padding: 10px 4px;
+  color: var(--m-ink);
+  text-align: left;
+  text-decoration: none;
+  font: 400 15px/1.4 var(--m-ui);
+}
+.last-scene .memory-scenes.is-plain button { grid-template-columns: minmax(0, 1fr); }
+.last-scene .memory-scenes button:hover .memory-scene-head { color: var(--m-accent); }
+.memory-mark {
+  grid-area: 1 / 1;
+  width: 9px;
+  height: 9px;
+  margin-top: 4px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--m-accent);
+  border-radius: 50%;
+}
+.memory-mark.is-noted { background: var(--m-accent); }
+.memory-scene-head, .memory-scene-quote, .memory-scene-note { grid-column: -2; min-width: 0; overflow-wrap: anywhere; }
+.memory-scene-head { font: 600 13px/1.35 var(--m-ui); color: var(--m-soft); }
+.memory-scene-quote {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font: 400 16px/1.45 var(--m-book);
+  color: var(--m-body);
+}
+.memory-scene-note { font: 500 19px/1.2 var(--m-hand); color: var(--m-mothli-ink); }
+.memory-scene-status { margin: 4px 0; }
+@media (forced-colors: active) {
+  .memory-mark { forced-color-adjust: none; border-color: ButtonText; }
+  .memory-mark.is-noted { background: ButtonText; }
+  .memory-chips button[aria-pressed="true"] { border: 2px solid Highlight; }
+}
 
 .lp-companion :focus-visible {
   outline: 2px solid var(--m-accent);

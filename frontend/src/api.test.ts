@@ -656,4 +656,16 @@ describe("Routes this server does not have", () => {
     }
     expect(fetch).toHaveBeenCalledTimes(6);
   });
+
+  test("an older server's cast stands in for the entities: its people only", async () => {
+    const fetch = vi.spyOn(globalThis, "fetch").mockImplementation(async (url) =>
+      String(url).includes("/graph")
+        ? new Response(JSON.stringify({ as_of_chapter: 2, relationships: [], characters: [
+          { entity_id: 1, canonical_name: "Mara", type: "character", revealed_at: 1, aliases: ["Ma"] },
+          { entity_id: 2, canonical_name: "Lamp-Hole", type: "place", revealed_at: 2 }] }), { status: 200 })
+        : new Response("", { status: 405 }));
+    expect(await api.entities("a", 2)).toEqual({ as_of_chapter: 2, entities: [
+      { entity_id: 1, name: "Mara", type: "character", aliases: ["Ma"], first_seen: 1, note: null }] });
+    expect(fetch.mock.calls.map(([url]) => String(url))).toEqual(["/api/books/a/entities?bookmark=2", "/api/books/a/graph?bookmark=2"]);
+  });
 });

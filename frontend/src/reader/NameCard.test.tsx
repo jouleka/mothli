@@ -34,6 +34,20 @@ describe("the card for a tapped name", () => {
     await waitFor(() => expect(card.textContent).toContain("his father"));
   });
 
+  test("a place says when it first came up and asks where it last came up, without a history", async () => {
+    mocks.character.mockRejectedValue(new Error("offline"));
+    const lodge = { entity_id: 9, canonical_name: "Briony Lodge", aliases: [], type: "place", revealed_at: 3 };
+    const scene = { atom: 3, quote: "At the Lodge.", prefix: "At the ", name: "Lodge", href: "c3", files: [], full_page: false, before: "", after: "" };
+    const sceneLookup = { scope: "s", find: vi.fn(async () => ({ label: "Chapter 3", scene, cfi: "c" })), open: vi.fn(), history: vi.fn(), locate: vi.fn() };
+    render(<NameCard bookId="b" bookmark={4} person={lodge} sceneLookup={sceneLookup} anchor={anchor} onAsk={() => {}} onMore={() => {}} onClose={() => {}} />);
+    expect(screen.getByRole("dialog").textContent).toContain("First came up in chapter 3.");
+    await userEvent.setup().click(screen.getByRole("button", { name: "Where did this last come up?" }));
+    await screen.findByText("At the Lodge.");
+    expect(screen.getByRole("button", { name: "Jump to scene" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Earlier appearances" })).toBeNull();
+    expect(sceneLookup.history).not.toHaveBeenCalled();
+  });
+
   test("never shows details stamped later than the reader's place", async () => {
     mocks.character.mockResolvedValue({
       as_of_chapter: 90,

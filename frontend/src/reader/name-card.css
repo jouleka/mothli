@@ -96,3 +96,5 @@
 }
 .scene-book { flex: 1; min-height: 0; }
 .scene-book foliate-view { display: block; width: 100%; height: 100%; }
+.scene-steps { display: flex; justify-content: space-between; gap: 1rem; flex-shrink: 0; }
+.scene-page .scene-steps button:disabled { color: var(--m-soft); text-decoration: none; cursor: default; }
