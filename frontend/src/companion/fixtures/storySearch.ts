@@ -8,12 +8,13 @@ export const SEARCH_CAST = [
   { name: "Catherine de Bourgh", aliases: ["Lady Catherine"], type: "character" },
   { name: "Pemberley", aliases: [], type: "place" },
   { name: "Saint Pancras", aliases: [], type: "place" },
+  { name: "Mrs. Hurst", aliases: ["Louisa"], type: "character" },
 ];
 
 export const SEARCH_ROWS: { name: string; query: string; found: [string, string | null, string][] }[] = [
   { name: "an empty query finds nothing", query: "  ", found: [] },
-  { name: "an alias said in full, shown through it", query: "lizzy",
-    found: [["Elizabeth Bennet", "Lizzy", "exact"]] },
+  { name: "an alias said in full, shown through it, with no guess beside it (Louisa sounds like it)",
+    query: "lizzy", found: [["Elizabeth Bennet", "Lizzy", "exact"]] },
   { name: "starts with comes before contains, then the cast's own order", query: "e",
     found: [["Elizabeth Bennet", null, "starts"], ["Jane Bennet", null, "contains"],
       ["Catherine de Bourgh", null, "contains"], ["Pemberley", null, "contains"]] },
@@ -27,6 +28,7 @@ export const SEARCH_ROWS: { name: string; query: string; found: [string, string 
   { name: "a misspelling is close", query: "Darsy", found: [["Mr. Darcy", null, "close"]] },
   { name: "a half-typed misspelling is close", query: "Elizb", found: [["Elizabeth Bennet", null, "close"]] },
   { name: "a name that sounds the same", query: "Kathryn", found: [["Catherine de Bourgh", null, "sounds"]] },
+  { name: "three letters are too few to guess a spelling from", query: "dra", found: [] },
   { name: "nothing like it", query: "Wickham", found: [] },
 ];
 

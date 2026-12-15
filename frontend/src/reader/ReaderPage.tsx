@@ -1149,7 +1149,8 @@ export function ReaderPage({
         />
       )}
       {scenePage && scenePage.scope === sceneScope && sceneLookup && sourceFile.current && (
-        <ScenePage result={scenePage.result} file={sourceFile.current} preferences={preferences}
+        <ScenePage key={`${scenePage.result.label}|${scenePage.result.cfi}`}
+          result={scenePage.result} file={sourceFile.current} preferences={preferences}
           trail={scenePage.trail} locate={sceneLookup.locate}
           onBack={() => {
             setScenePage(null);

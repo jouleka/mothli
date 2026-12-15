@@ -44,3 +44,22 @@ test("a sentence said twice opens at the one the long context names, and never g
   expect(await resolve(html, { ...base, before: "Snow. 🌙 " })).toBe("second/Mara");
   expect(await resolve(html, { ...base, before: "🌙 " })).toBeNull();
 });
+
+test("a quotation that runs over the end of one of the chapter's files opens in the half with the name", async () => {
+  const page = (html: string) => {
+    const doc = document.implementation.createHTMLDocument();
+    doc.body.innerHTML = html;
+    return doc;
+  };
+  const view = (first: string, second: string) => ({
+    book: { sections: [{ id: "one.xhtml", createDocument: async () => page(first) },
+      { id: "two.xhtml", createDocument: async () => page(second) }] },
+    getCFI: (index: number, range: Range) => `${index}/${range.toString()}`,
+  });
+  const scene = { ...base, files: ["one.xhtml", "two.xhtml"] };
+  const signal = new AbortController().signal;
+  expect(await sceneCFI(view("<p>Rain. 🌙 Mara</p>", "<p>waits.</p>"), [atom("one.xhtml", 1)], scene, signal)).toBe("0/Mara");
+  expect(await sceneCFI(view("<p>Rain. 🌙</p>", "<p>Mara waits.</p>"), [atom("one.xhtml", 1)], scene, signal)).toBe("1/Mara");
+  // Still never a guess: the half found twice is no place.
+  expect(await sceneCFI(view("<p>🌙 Mara 🌙 Mara</p>", "<p>waits.</p>"), [atom("one.xhtml", 1)], scene, signal)).toBeNull();
+});

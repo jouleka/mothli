@@ -20,6 +20,7 @@ export type EntityMatch<T> = {
 type Searchable = { name: string; aliases?: readonly string[] | null };
 
 const TIERS: SearchHow[] = ["exact", "starts", "words", "contains", "close", "sounds"];
+const GUESS = TIERS.indexOf("close");
 const SAME = new Map(Object.entries({
   mister: "mr", missus: "mrs", doctor: "dr", saint: "st", captain: "capt", colonel: "col",
   professor: "prof", madame: "mme", mademoiselle: "mlle",
@@ -65,8 +66,9 @@ function assign(query: string[], words: string[], fits: (q: string, w: string) =
 }
 
 const limit = (word: string) => (word.length <= 5 ? 1 : 2);
+// A near spelling needs four letters to go on: with three, any two of them fit half the cast.
 const close = (q: string, w: string) =>
-  w.startsWith(q) || (q.length >= 3 &&
+  w.startsWith(q) || (q.length >= 4 &&
     (nameDistance(q, w) <= limit(q) || nameDistance(q, w.slice(0, q.length)) <= limit(q)));
 const sounds = (q: string, w: string) => w.startsWith(q) || (q.length >= 3 && phoneticKey(q) === phoneticKey(w));
 
@@ -93,9 +95,13 @@ function tier(name: string, query: string): number {
 }
 
 /** Every entity a query can mean, best first: the whole name or an alias; a name that starts
- * with it; each query word starting a different name word; the name containing it; a close
- * spelling; a name that sounds the same. One row per entity, never two merged. Empty query: none. */
+ * with it; each query word starting a different name word; the name containing it. Only when
+ * none of those is found: a close spelling, then a name that sounds the same (a guess next to a
+ * real match reads as a mistake: "Lizzy" is Elizabeth, not also Louisa). One row per entity,
+ * never two merged. Empty query: none. A query is read to its first 80 characters, the length
+ * the server's own search takes. */
 export function searchEntities<T extends Searchable>(entities: readonly T[], query: string): EntityMatch<T>[] {
+  query = query.slice(0, 80);
   if (!foldName(query)) return [];
   const found: (EntityMatch<T> & { rank: number; order: number })[] = [];
   entities.forEach((entity, order) => {
@@ -111,6 +117,7 @@ export function searchEntities<T extends Searchable>(entities: readonly T[], que
     }
     if (rank >= 0) found.push({ entity, via, how: TIERS[rank], rank, order });
   });
-  return found.sort((a, b) => a.rank - b.rank || a.order - b.order)
+  const sure = found.filter((match) => match.rank < GUESS);
+  return (sure.length ? sure : found).sort((a, b) => a.rank - b.rank || a.order - b.order)
     .map(({ entity, via, how }) => ({ entity, via, how }));
 }

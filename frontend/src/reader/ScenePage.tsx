@@ -91,7 +91,10 @@ export function ScenePage({ result: opened, file, preferences, onBack, trail: op
         const passage = doc.createElementNS("http://www.w3.org/1999/xhtml", "p");
         const name = doc.createTextNode(scene.name);
         passage.append(scene.before, name, scene.after);
-        doc.body.replaceChildren(passage);
+        // Put in first, then the rest taken out: the paginator measures a live range over the
+        // body's children, which emptying the body would collapse (a page of no width).
+        doc.body.prepend(passage);
+        while (passage.nextSibling) passage.nextSibling.remove();
         const selected = doc.createRange();
         selected.selectNodeContents(name);
         return selected;

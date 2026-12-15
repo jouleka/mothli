@@ -83,7 +83,7 @@
 .name-card:has(.last-scene) { max-height: min(80dvh, 540px); overflow-y: auto; }
 .scene-page {
   width: min(52rem, 94vw); height: min(42rem, 84dvh); box-sizing: border-box;
-  background: var(--m-paper); color: var(--m-ink); border: 1px solid var(--m-line); border-radius: 12px;
+  background: var(--m-surface); color: var(--m-ink); border: 1px solid var(--m-line); border-radius: 12px;
 }
 .scene-page[open] { display: flex; flex-direction: column; }
 .scene-page::backdrop { background: rgb(0 0 0 / .45); }

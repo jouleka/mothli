@@ -147,7 +147,7 @@ function SceneChapters({ load, lookup, bookmark, empty }: {
   const request = useRef<AbortController | null>(null);
   const opening = useRef<AbortController | null>(null);
 
-  const page = async (before: number | null): Promise<SceneList> => {
+  const page = async (before: number | null): Promise<SceneList & { failed?: boolean }> => {
     request.current?.abort();
     const controller = new AbortController();
     request.current = controller;
@@ -163,13 +163,13 @@ function SceneChapters({ load, lookup, bookmark, empty }: {
       return { chapters: shown, next: found.next };
     } catch {
       if (!controller.signal.aborted) setStatus(NOT_CHECKED);
-      return { chapters: [], next: null };
+      return { chapters: [], next: null, failed: true };
     }
   };
   // The scene page's "Earlier" past the end of what is loaded: the list's next page, here too.
   const more = (before: number | null): SceneTrail["more"] => before == null ? null : async () => {
     const found = await page(before);
-    return { scenes: trailOf(found.chapters), more: more(found.next) };
+    return { scenes: trailOf(found.chapters), more: more(found.failed ? before : found.next) };
   };
   useEffect(() => {
     void page(null);
@@ -342,6 +342,8 @@ export function PeoplePanel({
   const [detailFailed, setDetailFailed] = useState(false);
   const [first, setFirst] = useState<{ key: string; scene: CharacterScene } | null>(null);
   const behind = isBehind(asOf, place);
+  const firstOpening = useRef<AbortController | null>(null);
+  useEffect(() => () => firstOpening.current?.abort(), [selected]);
 
   useEffect(() => setSelected(focusId ?? null), [focusId]);
   const shownFor = useRef("");
@@ -400,8 +402,11 @@ export function PeoplePanel({
     const met = (chapterName(detail?.first_seen ?? 0) ?? `chapter ${detail?.first_seen}`).toLowerCase();
     const metLine = person ? `You met them in ${met}` : `First came up in ${met}`;
     const openFirst = (scene: CharacterScene) => {
-      if (sceneLookup?.locate)
-        sceneLookup.locate(scene, new AbortController().signal).then((located) => sceneLookup.open(located), () => {});
+      if (!sceneLookup?.locate) return;
+      firstOpening.current?.abort();
+      const controller = firstOpening.current = new AbortController();
+      sceneLookup.locate(scene, controller.signal)
+        .then((located) => { if (!controller.signal.aborted) sceneLookup.open(located); }, () => {});
     };
     return (
       <div className="memory-pane memory-person">
@@ -520,6 +525,9 @@ export function PeoplePanel({
                 <EntityAvatar id={entity.entity_id} name={entity.name} type={entity.type} size={44} />
                 <strong>{entity.name}</strong>
                 <small>
+                  {typing && !isPerson(entity.type) && (
+                    <span className="sr-only">{STORY_KINDS.find((item) => item.type === entity.type)?.one}, </span>
+                  )}
                   {chapterName(entity.first_seen) ?? `Chapter ${entity.first_seen}`}
                   {via && <> · also called “{via}”</>}
                 </small>
