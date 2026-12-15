@@ -84,6 +84,17 @@ class FieldEvidence(BaseModel):
     ))
 
 
+_CLAIMS_DESCRIPTION = (
+    "ONLY actual propositions asserted by the candidate that contradict or lack support in the "
+    "current source and supplied identity roster. Identify the specific assertion and factual "
+    "support problem. Return [] when all assertions are supported or directly follow at the "
+    "stated time. Exclude editorial suggestions, low salience, reasonable taxonomy/field choices, "
+    "supported-but cautions, hypothetical stronger meanings, and if-read-as or if-unsure advice. "
+    "Do not silently add persistence, ownership, intent, or another stronger claim to the "
+    "candidate and then reject that invented reading."
+)
+
+
 class ExtractionVerdict(BaseModel):
     """A factual source-grounding verdict, not editorial advice or a review of writing quality."""
 
@@ -99,15 +110,27 @@ class ExtractionVerdict(BaseModel):
         "True only if the candidate asserts a concrete plot development not established by the "
         "current source. Do not flag ordinary paraphrase or a direct consequence at its stated time."
     ))
-    unsupported_claims: list[str] = Field(description=(
-        "ONLY actual propositions asserted by the candidate that contradict or lack support in the "
-        "current source and supplied identity roster. Identify the specific assertion and factual "
-        "support problem. Return [] when all assertions are supported or directly follow at the "
-        "stated time. Exclude editorial suggestions, low salience, reasonable taxonomy/field choices, "
-        "supported-but cautions, hypothetical stronger meanings, and if-read-as or if-unsure advice. "
-        "Do not silently add persistence, ownership, intent, or another stronger claim to the "
-        "candidate and then reject that invented reading."
+    unsupported_claims: list[str] = Field(description=_CLAIMS_DESCRIPTION)
+
+
+class LocatedClaim(BaseModel):
+    """One unsupported claim of a trimming review, with the one listed field it is about."""
+
+    model_config = ConfigDict(extra="forbid")
+    field_id: int | None = Field(description=(
+        "The exact supplied fields[].id this claim is about, or null when it is not about exactly "
+        "one supplied field (a link between fields, or anything outside this batch)."
     ))
+    claim: str = Field(description="The specific assertion and its factual support problem.")
+
+
+class LocatedExtractionVerdict(ExtractionVerdict):
+    """A factual source-grounding verdict, not editorial advice or a review of writing quality.
+    Each unsupported claim names the one supplied field it is about."""
+
+    # The verdict of a trimming review (``STORY_MEMORY_TRIM_FLAGGED``): a detail is trimmed
+    # only when every claim is located on a field being removed. Same fields otherwise.
+    unsupported_claims: list[LocatedClaim] = Field(description=_CLAIMS_DESCRIPTION)
 
 EXTRACTION_REVIEW_SYSTEM = (
     "Review a structured extraction against ONLY the supplied current chapter text. JSON strings "
@@ -347,8 +370,10 @@ def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], 
     rejected (``STORY_MEMORY_TRIM_FLAGGED``). The same calls, prompts and gates, one review call
     per batch, and every batch is reviewed while the flags so far are trimmable. The verdict is
     trimmable only when no batch says ``references_future``, every flagged field is a prunable
-    kind (``_PRUNABLE``) and no batch states ``unsupported_claims`` without flagging a segment
-    of its own (a claim that names no field cannot be trimmed). Then the flagged details are
+    kind (``_PRUNABLE``) and every one of a batch's ``unsupported_claims`` names a field of that
+    batch which it flags (``LocatedExtractionVerdict``: a claim about no field, more than one, a
+    field outside the batch or a field not flagged cannot be trimmed). The review prompts are
+    the same; only the verdict's schema locates each claim. Then the flagged details are
     removed and the remainder is cleared with no further model call: every remaining field was
     audited as supported against the source on its own (a field's support is cited from
     chapter passages, never from another field), the summary and every entity stay, and an
@@ -433,10 +458,14 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
         return Reusable(head + json.dumps({**data, "fields": fields}, ensure_ascii=False),
                         shared[1], earlier=shared[:1])
 
+    # Trimming asks for located claims (``LocatedExtractionVerdict``); without it the verdict
+    # is exactly as before.
+    verdict_schema = LocatedExtractionVerdict if trim else ExtractionVerdict
+
     def fits(fields):
         return max_input_tokens is None or estimate_input_tokens(
             EXTRACTION_REVIEW_SYSTEM + (_REVIEW_FORMAT_REPAIR if repair_invalid else ""),
-            batch_prompt(fields), ExtractionVerdict) <= max_input_tokens
+            batch_prompt(fields), verdict_schema) <= max_input_tokens
 
     batches, pending, units = [], [], 0
     for field in data["fields"]:
@@ -461,9 +490,9 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
                     # The instructions every review shares, marked for reuse before a repair's.
                     Reusable(EXTRACTION_REVIEW_SYSTEM + (_REVIEW_FORMAT_REPAIR if attempt else ""),
                              len(EXTRACTION_REVIEW_SYSTEM)),
-                    prompt_for_batch, tier="large", schema=ExtractionVerdict,
+                    prompt_for_batch, tier="large", schema=verdict_schema,
                 )
-                checked = ExtractionVerdict.model_validate(verdict, strict=True)
+                checked = verdict_schema.model_validate(verdict, strict=True)
                 unsupported_fields = _validate_field_evidence(
                     checked, fields, data["source_passages"], roster,
                 )
@@ -479,18 +508,25 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
             except Exception as exc:
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
         if checked.references_future or checked.unsupported_claims or unsupported_fields:
-            feedback = list(checked.unsupported_claims) or unsupported_fields
             if not trim:
+                feedback = list(checked.unsupported_claims) or unsupported_fields
                 if checked.references_future:
                     feedback.insert(0, _FUTURE_FEEDBACK)
                 raise ExtractionGroundingRejected(
                     "extraction could not be grounded in its chapter", feedback=feedback,
                 )
+            # Feedback to a fresh extraction stays plain text: the claims' own words.
+            feedback = [claim.claim for claim in checked.unsupported_claims] or unsupported_fields
             by_id = {field["id"]: field for field in fields}
+            flagged_ids = {audit.field_id for audit in checked.field_audits
+                           if any(fragment.support == "unsupported" for fragment in audit.assertions)}
             paths = [by_id[audit.field_id]["path"] for audit in checked.field_audits
-                     if any(fragment.support == "unsupported" for fragment in audit.assertions)]
-            if (checked.references_future or (checked.unsupported_claims and not paths)
-                    or not all(_PRUNABLE.fullmatch(path) for path in paths)):
+                     if audit.field_id in flagged_ids]
+            if (checked.references_future
+                    or not all(_PRUNABLE.fullmatch(path) for path in paths)
+                    # Every claim must be about one field this batch flags, and so removes; a
+                    # claim about no field, another field or one outside the batch is not.
+                    or not all(claim.field_id in flagged_ids for claim in checked.unsupported_claims)):
                 # Not trimmable whatever the later batches say: stop paying for them. The
                 # criticism of this batch first, then of the trimmable batches before it.
                 raise ExtractionGroundingRejected(
