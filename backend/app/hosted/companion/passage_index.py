@@ -164,10 +164,11 @@ def build_passage_index(claim: ClaimedJob, repository: PostgresWorkerRepository,
         raise HandledJobFailure(SanitizedFailure("source_integrity", retryable=False)) from None
     if index_set is not None and index_set.failed_recently:
         return                  # a window failed within the day: nothing is tried before then
-    if index_set is not None and index_set.ready_at is not None:
+    if index_set is not None and index_set.ready_at is not None and index_set.failed_at is None:
         # Every content chapter is in (built by readers' runs, or ahead for the catalogue, ADR
         # 0062): nothing is missing below any frontier, so the book is not even read, the model
-        # is not loaded, and no next run is asked for.
+        # is not loaded, and no next run is asked for. A set also marked failed goes on below,
+        # as before.
         return
     if index_set is not None and index_set.held:
         # Another run is building it: the book is not even read; this reader's next run comes a

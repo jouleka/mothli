@@ -23,6 +23,7 @@ from tests.hosted import test_history_routes_postgres as history_routes
 from tests.hosted.test_free_library_postgres import made_up_book
 from tests.hosted.test_history_routes_postgres import call, sent_in_chunks
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
+from tests.api._epub import epub_ncx
 
 pytestmark = pytest.mark.postgres
 
@@ -137,6 +138,9 @@ MISSING = [{"type": "missing", "loc": ["body", "file"], "msg": "Field required",
     ({"files": {"file": ("mine.epub", b"", EPUB_MEDIA_TYPE)}}, 422, "empty upload"),
     ({"files": {"file": ("mine.epub", b"not a zip", EPUB_MEDIA_TYPE)}}, 422,
      "not a readable EPUB: EpubSafetyError"),
+    # An EPUB with nothing but a contents page (ADR 0062 moved this check into ``segment_epub``).
+    ({"files": {"file": ("mine.epub", epub_ncx([("c1.xhtml", "Contents", "Contents", "")]),
+                         EPUB_MEDIA_TYPE)}}, 422, "no body chapters detected in this EPUB"),
     ({"content": b"--x\r\nbroken", "headers": {"Content-Type": "multipart/form-data; boundary=x"}},
      422, MISSING),
     ({"json": {"file": "x"}}, 422, MISSING),

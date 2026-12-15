@@ -77,7 +77,8 @@ with `CLASSICS_ENABLED` off the command refuses to run. A file larger than the u
 refused as it streams, as a reader's add refuses it; a file a reader's import would refuse (DRM, no
 chapters of the book, unreadable) is skipped; and so is a file whose segmentation trips one of the
 gates under which a reader's copy is never served (`HostedBookSource`, "coverage gap", "anchor
-resolution"), since its index could never be used.
+resolution"), since its index could never be used. Each of these is remembered (section 4), so the
+next run does not download the file again to find the same thing.
 
 ### 2. How it fetches
 
@@ -85,14 +86,20 @@ Through the reader's add's own `_download`, unchanged but for the User-Agent, wh
 keyword argument: `Mothli-index (catalogue passage index, one download at a time)` instead of
 `Mothli-reader (reader-initiated single download)`. It names no person and gives no contact. One
 download at a time, the next starting `--pause-seconds` (10 by default) after the last one ended.
-Same hosts, mirror first, same size limit, same deadlines, no proxy from the environment. A book
-whose kept set is complete is **not fetched again** unless `--recheck` is given (section 5), so a
-second run over the same 560 books downloads nothing it does not need.
+Same hosts, mirror first, same size limit, same deadlines, no proxy from the environment. The
+pause follows a failed download as well as a good one. Unless `--recheck` is given (section 5),
+**no book is fetched again** whose kept sets are all complete, whose kept set another run is
+building or failed on a window within the day, or that the command could not build lately
+(section 4, "Books not built"); so a run with nothing new to build downloads nothing.
 
 ### 3. The same key and the same rows as a reader's copy
 
-- **The key.** The segmentation and both fingerprints are worked out by `segment_epub`, factored
-  out of `store_epub`; `store_epub` now calls it, and so does the command. A test builds a set by a
+- **The key.** The segmentation is worked out by `segment_epub` and both fingerprints by
+  `epub_fingerprints`, factored out of `store_epub`; `store_epub` now calls them, and so does the
+  command. `store_epub` answers every file exactly as before (the same status, message and
+  exception chain for DRM, no body chapters and an unreadable file; the hashing is outside the
+  `try`, as it was, so it can raise nothing new into those answers, and now runs in a thread, off
+  the event loop, which changes no answer). A test builds a set by a
   reader's runs and by the command from the same file and finds the same key and the same rows,
   numbers included.
 - **The rows.** The worker's build loop (windows of each chapter's text with spaces collapsed,
@@ -124,10 +131,24 @@ marking and erasing statements. Everything else it does is unchanged: other sets
 cleared and erased exactly as before, and its printed line is the same. Keeping a set also clears
 a "no holder since" mark it may have had, so a kept set is never counted as waiting.
 
+**Books not built.** The same migration adds `passage_prebuild_skips`: one row per catalogue book
+the command could not build, its catalogue number (same pattern), a reason from a fixed list
+(`too_large`, `unavailable`, `drm`, `no_body`, `unreadable`, `gated`, `no_content`, `busy`,
+`failed_window`, `other_number`, `internal`) and when. No text, no reader, no owner: a service
+table like `identity_sweep`, row-level security forced with no policy. `run` does not fetch such a
+book again for a while, by reason (`SKIP_FOR`: a day for `busy` and `failed_window`, a week for
+`unavailable` and `internal`, 30 days for the rest, which are properties of the file), or until
+`--recheck`; `status` lists them; a book later built is taken off the list. Chosen over a `--skip`
+flag and a printed list because the operator should not have to carry a list from night to night,
+and a 503 from the mirror one night should not cost every later night a download.
+
 **Grants.** The command runs as the worker role, which already holds `UPDATE` on `passage_sets`
 (ADR 0060 gave it the hold, `ready_at` and `failed_at`), so it writes the two columns with no new
 privilege. The purge role reads them with the `SELECT` it holds and may update neither: its column
-grant stays `no_holder_since` alone, and a test shows it refused. The tenant role still holds
+grant stays `no_holder_since` alone, and a test shows it refused. The worker role is given
+`SELECT, INSERT, UPDATE, DELETE` on `passage_prebuild_skips` (`WORKER_TABLE_PRIVILEGES`, so the
+deploy's role script grants it and the worker's startup check expects it); no other role holds
+anything on it, and a test shows the tenant and purge roles refused. The tenant role still holds
 nothing on any index table.
 
 **The door is untouched.** `passage_door` and `passage_shelf` do not read the new columns. A kept
@@ -149,12 +170,26 @@ and compares: an unchanged file is left alone; a changed one gets its new set bu
 once it is complete every other set kept for that book loses its mark
 (`settle_kept_passage_sets`). From then on the old set is an ordinary set: held as long as any
 reader holds the old file, then erased 30 days after the last one lets it go (at once if it is of
-another model or window version). Two kept sets exist for one book only while the new one is being
-built; a run finds the unfinished one and goes on with it.
+another model or window version). Two kept sets exist for one book while the new one is being
+built (a run finds the unfinished one and goes on with it), and after a run stopped in the moment
+between marking the new set ready and taking the mark off the old one: the next run finds two
+complete kept sets, keeps the newer, hands the older to the purge's ordinary rules, and fetches
+nothing.
 
 The same rule covers a new `PASSAGE_MODEL` or window version: the old model's kept sets stay kept
 (the purge never erases a kept set, even as "another model's") until a run with the new model has
 built and kept each book's new set, which takes the mark off the old one; the purge then erases it.
+
+**When Mothli changes how books are split.** A kept set records the chapters as the code that
+built it split the book. A deploy that changes how books are split into chapters, or which
+chapters count as the book proper (`is_content`), can leave a kept set short of a chapter or
+holding one no longer counted, and a complete set is no longer extended by a reader's run
+(section 7). `status` cannot tell whether a kept set still matches the current code without
+fetching and splitting each file again, so it does not try. Instead: **after any such deploy, run
+`run --recheck`**, which fetches every book, rebuilds what no longer matches (a changed split is a
+new `split_hash`, so a new set, kept in place of the old) and also retries the books remembered as
+not built, whose reasons may no longer hold. After a model or window-version change a plain `run`
+builds every book again (no kept set of the new model exists yet); `--recheck` does no harm then.
 
 ### 6. The command, and its footprint
 
@@ -165,17 +200,30 @@ python -m app.hosted.companion.passage_prebuild status [--limit 560]
 python -m app.hosted.companion.passage_prebuild unkeep (--all | --book NUMBER)
 ```
 
-A module of the `app` package, so the image needs no change. It refuses to run unless
-`HOSTED_PASSAGE_INDEX` is on and `HOSTED_WORKER_DSN` is the worker role (its startup check). It is
+A module of the `app` package, so the image needs no change. Every subcommand needs hosted mode
+and `HOSTED_WORKER_DSN` to be the worker role (its startup check); `run` alone also needs
+`HOSTED_PASSAGE_INDEX` and `CLASSICS_ENABLED` on, so that `status` and `unkeep` still work after
+the index is turned off (that is when `unkeep` is wanted). One run at a time: `run` takes a
+PostgreSQL session advisory lock (`pg_try_advisory_lock`, a fixed key of its own, on a connection
+it holds for the whole run; any role may take one, so no grant), and a second `run` started
+meanwhile prints that one is under way and exits 1 without loading the model. It is
 run in a one-off container of the worker service (`docker compose run --no-deps worker ...`), which
 has the worker's settings, its database role, the outbound network and the worker's limits (1 CPU,
 1 GiB), and never inside the running worker. It adds 10 to its own niceness so the web and the
 worker come first for the processor, and builds with `PASSAGE_INDEX_THREADS` (1).
 
-- **Skips and resumes.** A book whose kept set for this model and window version is complete is
-  skipped without a fetch. A set made by readers' runs (partly or wholly) is used as it is: the
-  command builds only the missing chapters, and keeps it. A set held by a reader's run at that
-  moment is skipped for this run; one marked failed within the day is skipped.
+- **Skips and resumes.** A book whose kept sets for this model and window version are all complete
+  is skipped without a fetch; so is one whose kept set is held by another run or failed within the
+  day, and one remembered as not built (section 4). A set made by readers' runs (partly or wholly)
+  is used as it is: the command builds only the missing chapters, and keeps it. A set held by a
+  reader's run at that moment is skipped for this run (and remembered for a day).
+- **Failures.** A book that fails in a way not foreseen (any exception) is counted as
+  `failed (internal (ClassName))`, the exception's class only and never its message, remembered,
+  and the run goes on with the next book. A database that cannot be reached (connection refused or
+  lost, the server shutting down) ends the run at once with its summary, since every later book
+  would fail the same way; other database errors (a lock timeout) fail that book only. Exit code
+  0 when nothing failed, 1 when a book failed or the database could not be reached, 143 when
+  stopped by SIGTERM or Ctrl-C.
 - **Stops cleanly.** `--max-minutes` ends the run between two batches of windows; `--max-books`
   after that many downloads. SIGTERM (or Ctrl-C) stops it where it is: the set it was building is
   let go at once, and the summary printed. Whatever stops it, a chapter is whole or absent to
@@ -192,8 +240,12 @@ worker come first for the processor, and builds with `PASSAGE_INDEX_THREADS` (1)
 
 Before this record, a reader's `passage_index` run for a book whose set was complete read and
 verified the reader's file (download, decrypt, parse) and only then found nothing missing. It now
-ends as soon as it sees the set is ready (`ready_at`): no file read, no model loaded, nothing
-written, no next run asked for. The outcome is the same as before; only the wasted reading goes.
+ends as soon as it sees the set is complete (`ready_at` set and `failed_at` not): no file read, no
+model loaded, nothing written, no next run asked for. A set also marked failed goes on as before.
+One real difference: before, a complete set was extended by a reader's run if the rule for which
+chapters are the book proper later counted a chapter it lacks; now it is not. `run --recheck`
+after such a change rebuilds the kept sets (section 5); a set built by readers alone keeps its
+chapters, as a set built before the change.
 
 ## Resource cost (estimates from the figures above, not measured for this record)
 
@@ -220,8 +272,8 @@ written, no next run asked for. The outcome is the same as before; only the wast
 - The index of those books is kept for good, held by the notes account, served to nobody who does
   not hold the file. The privacy page's sentence about the index is no longer true for them (see
   the questions).
-- One more operator command, run by hand. No new job kind, no scheduler, no new role or grant, no
-  change to the image or to the door.
+- One more operator command, run by hand. No new job kind, no scheduler, no new role, no change to
+  the image or to the door; one small table the worker role alone holds (section 4).
 - A regenerated file at Project Gutenberg makes its kept set stop matching until the next
   `--recheck`; the reader then gets today's behaviour.
 - Project Gutenberg receives up to 560 downloads per full run, one at a time, 10 seconds apart,
@@ -231,13 +283,19 @@ written, no next run asked for. The outcome is the same as before; only the wast
 
 1. Anything on the server: the build's speed and memory there, the database's growth, and whether
    `docker compose run` applies the worker service's `deploy.resources.limits` to the one-off
-   container on the server's Compose version (the runbook checks with `docker stats` and gives the
-   `docker update` command if not).
+   container on the server's Compose version. It was checked locally on Docker Compose v5.5.0 with
+   a service of the same `deploy.resources.limits` and `restart: unless-stopped`: the container
+   `run -d --no-deps` made had 1 CPU and 1 GiB and no restart policy. The runbook checks with
+   `docker stats` and gives the `docker update` command if the server's version differs.
 2. How often Project Gutenberg regenerates the EPUBs of popular books, so how quickly kept sets go
    stale without `--recheck`.
 3. The size of the 560 files and the number of chapters in them: the catalogue records the size of
    the plain text only (`kb`), not of the EPUB, and not its chapters.
 4. No real fetch was made: every test uses an in-memory source, as the free library's tests do.
+   So it is not known whether the mirror and the main site ever serve different bytes for one
+   book. If they do, a set built from the mirror's file would not match a reader whose add fell
+   back to the main site (another `file_hash`): that reader gets today's behaviour, built as they
+   read, nothing worse.
 5. The Postgres tests ran on a local pgvector/pg16 container, not on the server's PostgreSQL 16.14
    with pgvector 0.8.5.
 

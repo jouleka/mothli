@@ -79,6 +79,17 @@ def test_0061_adds_the_keep_to_every_set_unkept_and_checks_its_shape(
             with pytest.raises(psycopg.errors.CheckViolation), conn.transaction():
                 conn.execute(statement)
         conn.execute("UPDATE passage_sets SET kept_for = 'gutenberg:1342', kept_since = now()")
+        # The books the command could not build: a catalogue number, a reason from the list.
+        conn.execute("INSERT INTO passage_prebuild_skips (kept_for, reason)"
+                     " VALUES ('gutenberg:11', 'unavailable')")
+        for statement in (
+                "INSERT INTO passage_prebuild_skips VALUES ('gutenberg:12', 'no reason')",
+                "INSERT INTO passage_prebuild_skips VALUES ('upload', 'drm')"):
+            with pytest.raises(psycopg.errors.CheckViolation), conn.transaction():
+                conn.execute(statement)
+        assert conn.execute(
+            "SELECT relrowsecurity, relforcerowsecurity FROM pg_class"
+            " WHERE oid = 'passage_prebuild_skips'::regclass").fetchone() == (True, True)
         # The cascade is unchanged: a kept set still goes with its rows when deleted directly.
         conn.execute("DELETE FROM passage_sets WHERE id = %s", (set_id,))
         assert conn.execute("SELECT count(*) FROM passages").fetchone()[0] == 0

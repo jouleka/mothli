@@ -18,6 +18,7 @@ import os
 import signal
 from types import SimpleNamespace
 
+import httpx
 import psycopg
 import pytest
 
@@ -118,7 +119,7 @@ def test_a_set_built_ahead_has_exactly_the_rows_a_readers_runs_build(
         classics_min_years_since_death=0), 600)
     shown = capsys.readouterr().out.splitlines()
     assert shown[0].startswith(f"{TAG}: ready, {jobs.CHAPTERS} chapters, {len(expected)} windows")
-    assert shown[1].startswith("kept sets 1; of the first ")
+    assert shown[1].startswith("kept sets 1; not built 0; of the first ")
     assert shown[1].endswith(" 1 have a complete kept set for this model")
 
 
@@ -295,3 +296,61 @@ def test_a_run_stopped_mid_book_serves_whole_chapters_only_and_the_next_goes_on(
     assert model.windows == len(expected) - len(stored)
     assert sets(database)[0]["ready_at"] is not None
     assert {row[1] for row in door(tenant_dsn, readers["a"], [book_a])} == {1, 2}
+
+
+def test_a_complete_set_also_marked_failed_is_carried_on_by_a_readers_run(
+        database, tenant_dsn, worker_dsn, readers, index_app) -> None:
+    """ADR 0062 section 7: a reader's run leaves a set alone only when it is complete and not
+    marked failed. The one difference from before: a complete set missing a chapter (as after a
+    change to which chapters count as content) is not filled in by a reader's run; one also
+    marked failed (more than a day ago) still is, as before."""
+    assert run(ahead(worker_dsn), [PRIDE], out=quiet).counts == {"built": 1}
+    [kept] = sets(database)
+    expected = jobs.windows_of(database, kept["id"])
+    with psycopg.connect(database) as conn:          # chapter 8 gone, the set still complete
+        conn.execute("DELETE FROM passages WHERE atom=8")
+        conn.execute("DELETE FROM passage_chapters WHERE atom=8")
+    a, book_a = add(index_app, readers, "a")
+    a.mark(book_a, list(range(1, jobs.CHAPTERS + 1)))
+    model = jobs.StandIn()
+    jobs.drain(jobs.worker(index_app[2], worker_dsn, model))
+    assert model.windows == 0 and 8 not in built(database)
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE passage_sets SET failed_at=now()-interval '25 hours'")
+    jobs.PassageIndexQueue(tenant_dsn, jobs.OwnerId(readers["a"])).ensure(book_a)
+    jobs.drain(jobs.worker(index_app[2], worker_dsn, model))
+    assert model.windows > 0 and built(database) == list(range(1, jobs.CHAPTERS + 1))
+    assert jobs.windows_of(database, kept["id"]) == expected
+
+
+def test_one_run_at_a_time_and_the_books_not_built_are_the_worker_roles_alone(
+        database, tenant_dsn, worker_dsn, purge_dsn, source, capsys) -> None:
+    """The break it catches: two runs at once (each fetching every book, racing for holds), or
+    the remembered skips readable or writable by any role but the worker."""
+    first, second = PostgresWorkerRepository(worker_dsn), PostgresWorkerRepository(worker_dsn)
+    with first.prebuild_lock() as mine:
+        assert mine
+        with second.prebuild_lock() as theirs:
+            assert not theirs
+    with second.prebuild_lock() as theirs:
+        assert theirs                                  # let go when the first run ends
+    # A book that could not be fetched is remembered; the next run downloads nothing.
+    source.files[1342] = lambda request: httpx.Response(503)
+    summary = run(ahead(worker_dsn), [PRIDE], out=quiet)
+    assert summary.counts == {"failed": 1}
+    seen = len(source.seen)
+    assert run(ahead(worker_dsn), [PRIDE], out=quiet).counts == {"skipped": 1}
+    assert len(source.seen) == seen
+    [row] = first.prebuild_skips()
+    assert (row["kept_for"], row["reason"]) == (TAG, "unavailable")
+    prebuild._status(first, SimpleNamespace(
+        passage_model="Snowflake/snowflake-arctic-embed-m-v2.0",
+        classics_min_years_since_death=0), 5)
+    assert capsys.readouterr().out.startswith(f"{TAG}: not built (unavailable), last tried ")
+    # --recheck fetches it; built, it is forgotten.
+    source.files[1342] = jobs.book()
+    assert run(ahead(worker_dsn, recheck=True), [PRIDE], out=quiet).counts == {"built": 1}
+    assert first.prebuild_skips() == []
+    for dsn in (tenant_dsn, purge_dsn):
+        with psycopg.connect(dsn) as conn, pytest.raises(psycopg.errors.InsufficientPrivilege):
+            conn.execute("SELECT * FROM passage_prebuild_skips")

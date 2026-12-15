@@ -19,6 +19,7 @@ the daily purge never marks or erases.
 from __future__ import annotations
 
 import uuid
+from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 
@@ -28,6 +29,9 @@ from datetime import datetime, timedelta
 HOLD_FOR = timedelta(minutes=5)
 # A set marked failed (a window could not be embedded) is skipped this long, then tried again.
 FAILED_SKIP = timedelta(hours=24)
+# The pre-build command's session lock (ADR 0062): one run at a time. Any fixed number no other
+# lock uses (the migrations take 7_338_321_038).
+PREBUILD_LOCK = 6_200_062_062
 
 
 class FileUnknownForIndex(ValueError):
@@ -374,3 +378,46 @@ class PassageSetWrites:
                 WHERE index_set.kept_for IS NOT NULL
                 ORDER BY index_set.kept_since,index_set.kept_for,index_set.id
                 """).fetchall()
+
+    # ---- the pre-build command's own bookkeeping (ADR 0062) -------------------------------------
+
+    @contextmanager
+    def prebuild_lock(self):
+        """Yields whether this process holds the pre-build's lock (a session advisory lock on
+        its own connection, held until the block ends): a second run finds it taken."""
+        conn = self._connect()
+        try:
+            conn.autocommit = True
+            yield bool(conn.execute("SELECT pg_try_advisory_lock(%s) AS got",
+                                    (PREBUILD_LOCK,)).fetchone()["got"])
+        finally:
+            conn.close()
+
+    def prebuild_skip(self, kept_for: str) -> tuple[str, float] | None:
+        """The reason the command could not build this catalogue book, and how many seconds ago
+        it found it, or None."""
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT reason, extract(epoch FROM now()-checked_at)::float8 AS age"
+                " FROM public.passage_prebuild_skips WHERE kept_for=%s", (kept_for,)).fetchone()
+        return None if row is None else (row["reason"], row["age"])
+
+    def record_prebuild_skip(self, kept_for: str, reason: str) -> None:
+        with self._connect() as conn, conn.transaction():
+            conn.execute(
+                """
+                INSERT INTO public.passage_prebuild_skips (kept_for,reason) VALUES (%s,%s)
+                ON CONFLICT (kept_for) DO UPDATE SET reason=excluded.reason,checked_at=now()
+                """, (kept_for, reason))
+
+    def forget_prebuild_skip(self, kept_for: str) -> None:
+        with self._connect() as conn, conn.transaction():
+            conn.execute("DELETE FROM public.passage_prebuild_skips WHERE kept_for=%s",
+                         (kept_for,))
+
+    def prebuild_skips(self) -> list[dict]:
+        """For the operator: every remembered skip, oldest first."""
+        with self._connect() as conn:
+            return conn.execute(
+                "SELECT kept_for,reason,checked_at FROM public.passage_prebuild_skips"
+                " ORDER BY checked_at,kept_for").fetchall()

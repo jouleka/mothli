@@ -14,16 +14,19 @@ under ``CLASSICS_MIN_YEARS_SINCE_DEATH``, in the catalogue's own most-downloaded
 with a genre, as the front page's "Most read right now" shelf takes them), the first ``--limit``
 of them, and for each:
 
-1. If a complete set kept for that book, of this window version and model, is there (and no
-   other kept set of it is still being built), it is left alone and nothing is fetched, unless
-   ``--recheck`` asks for the file again to see whether Project Gutenberg changed it.
+1. Without a download: a book whose kept set another run is building, or whose kept set failed
+   within the day, waits for a later run; two complete kept sets of one book (a run stopped
+   between finishing the new one and unmarking the old) are settled to the newer; a book whose
+   kept sets are all complete is left alone; a book the command could not build lately
+   (``passage_prebuild_skips``, for ``SKIP_FOR`` by reason) is not fetched again. ``--recheck``
+   fetches every book again regardless, to find files Project Gutenberg has changed.
 2. Otherwise it fetches the book's EPUB with the reader's add's own guarded fetch
    (``app.hosted.tenant.classics._download``: the mirror first, then the main site, HTTPS to
    Project Gutenberg's hosts only, the upload size limit read as it streams), one at a time and
    ``--pause-seconds`` apart, saying who it is in its User-Agent (``USER_AGENT``).
-3. It works out the file's two fingerprints with ``segment_epub``, the code every reader's
-   import runs (``store_epub``), so the set's key is the one a reader's copy of the same file
-   gets; a file a reader's add would refuse is skipped.
+3. It works out the file's two fingerprints with ``segment_epub`` and ``epub_fingerprints``, the
+   code every reader's import runs (``store_epub``), so the set's key is the one a reader's copy
+   of the same file gets; a file a reader's add would refuse is skipped, and remembered.
 4. It finds or makes that file's set, takes the build's hold on it, marks it kept for the
    catalogue book, and embeds every content chapter with ``store_chapters``, the code a
    reader's run uses: the same windows, model and batches, each chapter's row written with its
@@ -33,16 +36,19 @@ of them, and for each:
 5. The file and its text are dropped: nothing of the book is stored, only positions and numbers
    in the notes account's rows, as for every set.
 
-It runs as the worker role (``HOSTED_WORKER_DSN``), loads the configured model as the worker
-does (``embedder_for(settings, "index")``, ``PASSAGE_INDEX_THREADS``, the image's model files,
-``ORT_DISABLE_TELEMETRY``), lowers its own CPU priority, and refuses to start unless
-``HOSTED_PASSAGE_INDEX`` is on. Stopped (SIGTERM, Ctrl-C), it lets go of the set it was building
-and prints its summary; run again, it goes on where it stopped. One line per book, numbers only:
-no title, no text.
+It runs as the worker role (``HOSTED_WORKER_DSN``), one run at a time (a session advisory lock),
+loads the configured model as the worker does (``embedder_for(settings, "index")``,
+``PASSAGE_INDEX_THREADS``, the image's model files, ``ORT_DISABLE_TELEMETRY``), lowers its own
+CPU priority, and refuses to start unless ``HOSTED_PASSAGE_INDEX`` and the free library are on.
+Stopped (SIGTERM, Ctrl-C), it lets go of the set it was building and prints its summary; run
+again, it goes on where it stopped. A book that fails unexpectedly is counted (its exception's
+class only), remembered, and the run goes on; a database that cannot be reached ends the run.
+One line per book, numbers only: no title, no text.
 
-``status`` lists the kept sets; ``unkeep`` takes the mark off (all, or one book's), after which
-those sets are erased by the daily purge as any set would be (30 days after no reader holds the
-file; at once if of another model).
+``status`` lists the kept sets and the remembered skips; ``unkeep`` takes the mark off (all, or
+one book's), after which those sets are erased by the daily purge as any set would be (30 days
+after no reader holds the file; at once if of another model). Neither needs the index's switch:
+``unkeep`` is how the index is undone after it is turned off.
 """
 
 from __future__ import annotations
@@ -50,10 +56,14 @@ from __future__ import annotations
 import argparse
 import os
 import signal
+import sys
 import time
 import uuid
 from collections import Counter
 from dataclasses import dataclass, field
+from datetime import timedelta
+
+import psycopg
 
 from app.classics import ClassicTooLarge, ClassicUnavailable, find_classic, rows_on_offer, \
     source_tag
@@ -69,6 +79,29 @@ LIMIT = 560
 PAUSE_SECONDS = 10.0
 # Added to the process's niceness, so the web and the worker come first for the processor.
 NICENESS = 10
+# How long a book the command could not build is left alone (not downloaded again) by reason;
+# ``--recheck`` fetches it anyway. Short for what passes by itself (another run holding the set,
+# a set failed within the day), a week for a source away or an unexpected failure, a month for
+# what is a property of the file.
+SKIP_FOR = {
+    "busy": timedelta(days=1), "failed_window": timedelta(days=1),
+    "unavailable": timedelta(days=7), "internal": timedelta(days=7),
+    "too_large": timedelta(days=30), "drm": timedelta(days=30), "no_body": timedelta(days=30),
+    "unreadable": timedelta(days=30), "gated": timedelta(days=30),
+    "no_content": timedelta(days=30), "other_number": timedelta(days=30),
+}
+
+
+def _database_down(exc: BaseException) -> bool:
+    """The database cannot be reached (refused, dropped, closed, shutting down): every later
+    book would fail the same way, so the run ends rather than mark each one failed. Other
+    operational errors (a lock or statement timeout, say) fail only the book."""
+    if isinstance(exc, psycopg.InterfaceError):
+        return True
+    if not isinstance(exc, psycopg.OperationalError):
+        return False
+    state = exc.sqlstate
+    return state is None or state.startswith("08") or state in ("57P01", "57P02", "57P03")
 
 
 class Stopped(BaseException):
@@ -98,6 +131,7 @@ class Outcome:
     reason: str = ""
     chapters: int = 0
     windows: int = 0
+    code: str | None = None     # remembered under this reason (``SKIP_FOR``), so not refetched
 
 
 class _Counting:
@@ -114,26 +148,32 @@ class _Counting:
 
 
 def _segment(blob: bytes):
-    """``(book_id, result, chapters, file_hash, split_hash)`` of the file, as a reader's import
-    of it works them out (``segment_epub``), or the ``Outcome`` of a file a reader's add would
-    refuse, or whose text would never be served."""
+    """``(book_id, result, chapters)`` of the file, as a reader's import of it works them out
+    (``segment_epub``), or the ``Outcome`` of a file a reader's add would refuse, or whose text
+    would never be served."""
     from app.hosted.tenant.api import NoBodyChapters, segment_epub
     from app.ingest.segmentation.epub_segmenter import EpubDrmError
 
     book_id = str(uuid.uuid4())           # as an import's; it names nothing kept
     try:
-        result, chapters, file_hash, split_hash = segment_epub(blob, book_id)
+        result, chapters = segment_epub(blob, book_id)
     except EpubDrmError:
-        return Outcome("skipped", "DRM-protected")
+        return Outcome("skipped", "DRM-protected", code="drm")
     except NoBodyChapters:
-        return Outcome("skipped", "no body chapters")
+        return Outcome("skipped", "no body chapters", code="no_body")
     except Exception:  # noqa: BLE001 - a reader's add refuses it the same way
-        return Outcome("skipped", "not a readable EPUB")
+        return Outcome("skipped", "not a readable EPUB", code="unreadable")
     if gated(result):
         # A reader's copy of it would never be served (``HostedBookSource``), so neither is an
         # index of it.
-        return Outcome("skipped", "its chapters cannot be checked against the file")
-    return book_id, result, chapters, file_hash, split_hash
+        return Outcome("skipped", "its chapters cannot be checked against the file",
+                       code="gated")
+    return book_id, result, chapters
+
+
+def _usable(found) -> bool:
+    """A complete set not marked failed: one a reader's run leaves alone."""
+    return found.ready_at is not None and found.failed_at is None
 
 
 @dataclass
@@ -160,7 +200,8 @@ class Prebuild:
         return self.deadline is not None and self.clock() >= self.deadline
 
     def _pace(self) -> None:
-        """One download at a time, ``pause_seconds`` after the end of the last."""
+        """One download at a time, ``pause_seconds`` after the end of the last (whether it
+        succeeded or not)."""
         if self._last_download is not None:
             wait = self._last_download + self.pause_seconds - self.clock()
             if wait > 0:
@@ -168,27 +209,46 @@ class Prebuild:
 
     def book(self, entry: dict) -> Outcome:
         tag = source_tag(entry)
-        windows, identity = PASSAGE_INDEX_VERSION, self.model.identity
-        kept = self.repository.kept_passage_sets(tag, windows=windows, model=identity)
-        if kept and not self.recheck and all(found.ready_at is not None for found in kept):
+        kept = self.repository.kept_passage_sets(tag, windows=PASSAGE_INDEX_VERSION,
+                                                 model=self.model.identity)
+        if any(found.held for found in kept):
+            return Outcome("skipped", "another run is building it")
+        if any(found.failed_recently for found in kept):
+            return Outcome("skipped", "a window failed within the day")
+        usable = [found for found in kept if _usable(found)]
+        if len(usable) > 1:
+            # A run stopped between finishing a new file's set and unmarking the old one: the
+            # newer (kept last) stays kept, the other goes to the purge's ordinary rules.
+            self.repository.settle_kept_passage_sets(usable[-1], tag)
+            kept = [usable[-1]] + [found for found in kept if not _usable(found)]
+        if kept and not self.recheck and all(_usable(found) for found in kept):
             return Outcome("there", "kept")
+        if not self.recheck:
+            skipped = self.repository.prebuild_skip(tag)
+            if skipped is not None and skipped[0] in SKIP_FOR \
+                    and skipped[1] < SKIP_FOR[skipped[0]].total_seconds():
+                return Outcome("skipped", f"not fetched again: {skipped[0]}")
         self._pace()
         try:
             blob = self.fetch(entry)
         except ClassicTooLarge:
-            return Outcome("skipped", "larger than a reader may add")
+            return Outcome("skipped", "larger than a reader may add", code="too_large")
         except ClassicUnavailable:
-            return Outcome("failed", "could not be fetched")
+            return Outcome("failed", "could not be fetched", code="unavailable")
         finally:
             self.downloads += 1
             self._last_download = self.clock()
+        from app.hosted.tenant.api import epub_fingerprints
+
         try:
             segmented = _segment(blob)
+            if isinstance(segmented, Outcome):
+                return segmented
+            book_id, result, chapters = segmented
+            file_hash, split_hash = epub_fingerprints(blob, chapters, book_id)
         finally:
             del blob                     # the file is not kept, nor held while windows embed
-        if isinstance(segmented, Outcome):
-            return segmented
-        return self._build(tag, *segmented)
+        return self._build(tag, book_id, result, chapters, file_hash, split_hash)
 
     def _build(self, tag, book_id, result, chapters, file_hash, split_hash) -> Outcome:
         from app.ingest.manifest import build_manifest
@@ -197,22 +257,25 @@ class Prebuild:
         content = [chapter for chapter in chapters
                    if is_content(manifest["atoms"][chapter["ordinal"] - 1])]
         if not content:
-            return Outcome("skipped", "no chapters of the book proper")
+            return Outcome("skipped", "no chapters of the book proper", code="no_content")
         index_set, _made = self.repository.passage_set_for_file(
             file_hash, split_hash, windows=PASSAGE_INDEX_VERSION, model=self.model.identity,
             dimensions=self.model.dimensions, create=True)
-        if index_set.ready_at is not None:
+        if _usable(index_set):
             # Complete already (readers built it all, or an earlier run did): kept from now.
-            if self.repository.keep_passage_set(index_set, tag):
-                self.repository.settle_kept_passage_sets(index_set, tag)
+            if not self.repository.keep_passage_set(index_set, tag):
+                # The same file under another catalogue number, which keeps it.
+                return Outcome("skipped", "the same file is kept for another number",
+                               code="other_number")
+            self.repository.settle_kept_passage_sets(index_set, tag)
             return Outcome("there", "complete")
         if index_set.failed_recently:
-            return Outcome("skipped", "a window failed within the day")
+            return Outcome("skipped", "a window failed within the day", code="failed_window")
         embedder = _Counting(self.embedder)
         token = uuid.uuid4()
         try:
             if not self.repository.hold_passage_set(index_set, token):
-                return Outcome("skipped", "another run is building it")
+                return Outcome("skipped", "another run is building it", code="busy")
             kept = self.repository.keep_passage_set(index_set, tag)
             finished, _more = store_chapters(
                 self.repository, index_set, token, content, embedder, hold=lambda: None,
@@ -220,18 +283,30 @@ class Prebuild:
             ready = {chapter["ordinal"] for chapter in content} <= finished
             self.repository.release_passage_set(index_set, token, ready=ready)
         except HoldLost:
-            return Outcome("skipped", "another run took it over")
+            return Outcome("skipped", "another run took it over", code="busy")
         except WindowFailed:
-            return Outcome("failed", "the model failed on a window (marked for a day)")
+            return Outcome("failed", "the model failed on a window (marked for a day)",
+                           code="failed_window")
         except BaseException:
             self.repository.release_passage_set(index_set, token, ready=False)
             raise
         if not ready:
             return Outcome("partial", "stopped at the time limit", len(finished),
                            embedder.windows)
-        if kept:
-            self.repository.settle_kept_passage_sets(index_set, tag)
+        if not kept:
+            return Outcome("skipped", "the same file is kept for another number",
+                           code="other_number")
+        self.repository.settle_kept_passage_sets(index_set, tag)
         return Outcome("built", "", len(finished), embedder.windows)
+
+    def remember(self, entry: dict, outcome: Outcome) -> None:
+        """A book that could not be built is remembered, so later runs do not download it
+        again for a while; one built or found complete is forgotten."""
+        tag = source_tag(entry)
+        if outcome.code is not None:
+            self.repository.record_prebuild_skip(tag, outcome.code)
+        elif outcome.kind in ("built", "there"):
+            self.repository.forget_prebuild_skip(tag)
 
 
 @dataclass
@@ -239,6 +314,7 @@ class Summary:
     counts: Counter = field(default_factory=Counter)
     reasons: Counter = field(default_factory=Counter)
     stopped: str = ""
+    broken: bool = False        # ended by a database it could not reach
 
     def add(self, outcome: Outcome) -> None:
         self.counts[outcome.kind] += 1
@@ -256,10 +332,19 @@ class Summary:
                 f"failed {self.counts['failed']}{why('failed')}"
                 + (f"; stopped: {self.stopped}" if self.stopped else ""))
 
+    def exit_code(self) -> int:
+        """143 when asked to stop; 1 when a book failed or the database could not be reached;
+        else 0."""
+        if self.stopped == "asked to stop":
+            return 143
+        return 1 if self.broken or self.counts["failed"] else 0
+
 
 def run(prebuild: Prebuild, entries: list[dict], *, out=print) -> Summary:
     """Each entry in order, one line each; stops at the deadline, after ``max_downloads``
-    downloads, or on ``Stopped``/Ctrl-C, letting go of the set it was building."""
+    downloads, on ``Stopped``/Ctrl-C (letting go of the set it was building), or when the
+    database cannot be reached. Any other exception fails that book only (its class is printed,
+    never its message), which is remembered, and the run goes on."""
     summary = Summary()
     started = prebuild.clock()
     current = None                       # (number, entry) of the book being built
@@ -273,7 +358,23 @@ def run(prebuild: Prebuild, entries: list[dict], *, out=print) -> Summary:
                 summary.stopped = "the most books for one run"
                 break
             began, current = prebuild.clock(), (number, entry)
-            outcome = prebuild.book(entry)
+            try:
+                try:
+                    outcome = prebuild.book(entry)
+                except Exception as exc:  # noqa: BLE001 - one book's failure, counted
+                    if _database_down(exc):
+                        raise
+                    outcome = Outcome("failed", f"internal ({type(exc).__name__})",
+                                      code="internal")
+                prebuild.remember(entry, outcome)
+            except Exception as exc:  # noqa: BLE001 - only a database that is down ends it
+                if not _database_down(exc):
+                    raise
+                summary.stopped = f"the database could not be reached ({type(exc).__name__})"
+                summary.broken = True
+                out(f"{number}/{len(entries)} {source_tag(entry)}: not finished; "
+                    "the database could not be reached")
+                break
             current = None
             summary.add(outcome)
             detail = outcome.reason
@@ -327,12 +428,16 @@ def _status(repository, settings, limit: int) -> None:
         print(f"{row['kept_for']}: {state}, {row['chapters']} chapters, "
               f"{row['windows_stored']} windows, kept since "
               f"{row['kept_since']:%Y-%m-%d}{current}")
+    skips = repository.prebuild_skips()
+    for row in skips:
+        print(f"{row['kept_for']}: not built ({row['reason']}), last tried "
+              f"{row['checked_at']:%Y-%m-%d}")
     wanted = {source_tag(entry) for entry in catalogue_order(
         settings.classics_min_years_since_death, limit)}
-    ready = {row["kept_for"] for row in rows if row["ready"] and row["model"] == identity
-             and row["windows"] == PASSAGE_INDEX_VERSION}
-    print(f"kept sets {len(rows)}; of the first {len(wanted)} catalogue books, "
-          f"{len(wanted & ready)} have a complete kept set for this model")
+    ready = {row["kept_for"] for row in rows if row["ready"] and not row["failed"]
+             and row["model"] == identity and row["windows"] == PASSAGE_INDEX_VERSION}
+    print(f"kept sets {len(rows)}; not built {len(skips)}; of the first {len(wanted)} "
+          f"catalogue books, {len(wanted & ready)} have a complete kept set for this model")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -350,9 +455,9 @@ def main(argv: list[str] | None = None) -> int:
     build.add_argument("--max-minutes", type=float, default=None,
                        help="stop after this many minutes, between two batches of windows")
     build.add_argument("--recheck", action="store_true",
-                       help="fetch books already kept again, to find files Project Gutenberg "
-                            "changed")
-    status = commands.add_parser("status", help="list the kept sets")
+                       help="fetch every book again, kept or remembered as not built, to find "
+                            "files Project Gutenberg changed")
+    status = commands.add_parser("status", help="list the kept sets and the books not built")
     status.add_argument("--limit", type=int, default=LIMIT)
     unkeep = commands.add_parser("unkeep", help="take the kept mark off (the undo)")
     which = unkeep.add_mutually_exclusive_group(required=True)
@@ -372,8 +477,16 @@ def main(argv: list[str] | None = None) -> int:
     from app.config import Settings
 
     settings = Settings()
-    if settings.deployment_mode != "hosted" or not settings.hosted_passage_index:
-        parser.error("HOSTED_PASSAGE_INDEX is off")
+    if args.command == "run":
+        # Only building needs the index on; ``status`` and ``unkeep`` are how it is looked at
+        # and undone after it is turned off.
+        if settings.deployment_mode != "hosted" or not settings.hosted_passage_index:
+            parser.error("HOSTED_PASSAGE_INDEX is off")
+        if not settings.classics_enabled:
+            parser.error("the free library is off (CLASSICS_ENABLED), so no reader can add its "
+                         "books")
+    elif settings.deployment_mode != "hosted":
+        parser.error("this command is for hosted mode")
     repository = _repository(parser)
     if args.command == "status":
         _status(repository, settings, args.limit)
@@ -382,8 +495,6 @@ def main(argv: list[str] | None = None) -> int:
         tag = None if args.all else source_tag({"pg": args.book})
         print(f"kept sets unmarked: {repository.unkeep_passage_sets(tag)}")
         return 0
-    if not settings.classics_enabled:
-        parser.error("the free library is off (CLASSICS_ENABLED), so no reader can add its books")
     return _run(args, settings, repository)
 
 
@@ -392,30 +503,34 @@ def _run(args, settings, repository) -> int:
     from app.passage_embedder import embedder_for
     from app.passage_models import passage_model
 
-    try:
-        os.nice(NICENESS)
-    except OSError:
-        pass
-    model = passage_model(settings.passage_model)
-    embedder = embedder_for(settings, "index")
-    if embedder.identity != model.identity:
-        raise SystemExit("the loaded model is not the configured one")
-    entries = catalogue_order(settings.classics_min_years_since_death, args.limit)
+    with repository.prebuild_lock() as mine:
+        if not mine:
+            print("another run of this command is under way; nothing was done", file=sys.stderr)
+            return 1
+        try:
+            os.nice(NICENESS)
+        except OSError:
+            pass
+        model = passage_model(settings.passage_model)
+        embedder = embedder_for(settings, "index")
+        if embedder.identity != model.identity:
+            raise SystemExit("the loaded model is not the configured one")
+        entries = catalogue_order(settings.classics_min_years_since_death, args.limit)
 
-    def fetch(entry):
-        return hosted_classics._download(entry, settings.epub_max_upload_bytes,
-                                         user_agent=USER_AGENT)
+        def fetch(entry):
+            return hosted_classics._download(entry, settings.epub_max_upload_bytes,
+                                             user_agent=USER_AGENT)
 
-    clock = time.monotonic
-    prebuild = Prebuild(
-        repository, fetch, embedder, model, pause_seconds=args.pause_seconds,
-        recheck=args.recheck, max_downloads=args.max_books, clock=clock,
-        deadline=None if args.max_minutes is None else clock() + args.max_minutes * 60)
-    signal.signal(signal.SIGTERM, _on_sigterm)
-    summary = run(prebuild, entries)
-    if summary.stopped == "asked to stop":
-        return 143
-    return 1 if summary.counts["failed"] else 0
+        clock = time.monotonic
+        prebuild = Prebuild(
+            repository, fetch, embedder, model, pause_seconds=args.pause_seconds,
+            recheck=args.recheck, max_downloads=args.max_books, clock=clock,
+            deadline=None if args.max_minutes is None else clock() + args.max_minutes * 60)
+        previous = signal.signal(signal.SIGTERM, _on_sigterm)
+        try:
+            return run(prebuild, entries).exit_code()
+        finally:
+            signal.signal(signal.SIGTERM, previous)
 
 
 if __name__ == "__main__":

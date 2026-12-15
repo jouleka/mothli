@@ -1454,11 +1454,18 @@ about twice as long).
 It prints one line per book, `12/560 gutenberg:1342: built (61 chapters, 512 windows embedded)
 in 371 s` (or `already there`, `skipped (reason)`, `failed (reason)`), and at the end
 `built N, already there N, partly built N, skipped N (...), failed N (...); N downloads in N
-min`. Books with a complete index are not downloaded again, so the next night's run goes straight
-to the books still missing. Run the same command each night until `built 0`. `failed (could not
-be fetched)` means Project Gutenberg did not answer; the next run tries again. Other options:
-`--limit N` (how many of the most-read books, 560 unless you say), `--max-books N` (stop after N
-downloads), `--pause-seconds N` (between downloads; 10 unless you say).
+min`. Books with a complete index are not downloaded again, nor books it could not build lately
+(it remembers them, and why), so the next night's run goes straight to the books still missing.
+Run the same command each night until `status` (below) says all 560 have a complete kept set, or
+that the rest are listed as not built. `failed (could not be fetched)` means Project Gutenberg did
+not answer, answered "not found" at both its addresses, or redirected somewhere it may not follow;
+it is not downloaded again for a week (or until `--recheck`). `failed (internal (SomeError))` is a
+fault in Mothli on that book: the run goes on with the next one; tell whoever looks after the code,
+with the book's number. If the database cannot be reached, the run stops at once with its summary.
+The exit code is 0 when nothing failed, 1 when something did, 143 when it was stopped. Only one
+run at a time: a second one prints `another run of this command is under way` and stops. Other
+options: `--limit N` (how many of the most-read books, 560 unless you say), `--max-books N` (stop
+after N downloads), `--pause-seconds N` (between downloads; 10 unless you say).
 
 When it has ended, read its last line and remove the container:
 
@@ -1478,14 +1485,23 @@ docker compose -f deploy/compose.yaml run --rm --no-deps worker \
 ```
 
 It lists each kept book (`gutenberg:1342: ready, 61 chapters, 512 windows, kept since
-2026-12-16`) and ends with `kept sets N; of the first 560 catalogue books, N have a complete kept
-set for this model`.
+2026-12-16`), each book it could not build (`gutenberg:84: not built (too_large), last tried
+2026-12-16`), and ends with `kept sets N; not built N; of the first 560 catalogue books, N have a
+complete kept set for this model`. It works with `HOSTED_PASSAGE_INDEX` off too, as `unkeep` does.
 
 **Once a month**, add `--recheck` to a night's run: it downloads every book again (about a
 gigabyte in all) to find the files Project Gutenberg has regenerated, builds and keeps the new
 file's index, and hands the old one to the daily erase (removed 30 days after the last reader
-holding the old file lets it go). Until then, a reader who adds a regenerated book is helped as
-before this section: the index is built as they read.
+holding the old file lets it go). It also tries again the books listed as not built. Until then, a
+reader who adds a regenerated book is helped as before this section: the index is built as they
+read.
+
+**After a deploy that changes how books are split into chapters, or which chapters count as the
+book proper**, run a night with `--recheck` as well: a kept index records the chapters as the code
+that built it split the book, and `status` cannot tell whether it still matches without
+downloading every book again. After a change of `PASSAGE_MODEL` (or of the index's window version)
+the ordinary run builds every book again for the new model; the old model's kept indexes are
+released book by book as the new ones are complete.
 
 **To undo it** (the index of these books then goes the way of any other: the daily erase removes
 each one 30 days after nobody holds its file):
@@ -1497,9 +1513,10 @@ docker compose -f deploy/compose.yaml run --rm --no-deps worker \
 
 or `unkeep --book 1342` for one book. It prints `kept sets unmarked: N`. Readers notice nothing
 except that a book nobody holds will be indexed again, as they read, after its index is erased.
-**Going back to code from before migration 0061:** run `unkeep --all` first if you want those
-indexes erased in time, then, with web and worker stopped, run
-`backend/scripts/rollback_0061_passage_sets_kept.sql` as the 0060 script above shows.
+**Going back to code from before migration 0061:** with web and worker stopped, run
+`backend/scripts/rollback_0061_passage_sets_kept.sql` as the 0060 script above shows. It makes
+every kept index an ordinary one again (and forgets the books not built), so no `unkeep` is needed
+first: the daily erase treats them as any other from then on.
 
 ## 5. Restoring
 

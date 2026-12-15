@@ -139,6 +139,11 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "passage_sets": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "passage_chapters": frozenset({"SELECT", "INSERT"}),
     "passages": frozenset({"INSERT"}),
+    # ADR 0062 (migration 0061): the catalogue books the pre-build command could not build and
+    # why (a reason code and a time, no text, no owner), so later runs do not download them
+    # again for a while; DELETE when one is built or rechecked. Only this role holds anything on
+    # it, and only that command writes it.
+    "passage_prebuild_skips": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
 }
 
 # ADR 0058: the columns of ``plan_subscriptions`` that ``reader_plan_state`` reads, which the

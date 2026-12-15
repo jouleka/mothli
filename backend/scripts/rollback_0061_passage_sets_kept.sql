@@ -9,10 +9,13 @@
 -- then deploy the older code, whose one-shot migrate service records the schema marker readiness
 -- expects. Going back further runs rollback_0060_passage_index.sql after this one.
 --
--- What is lost: nothing a reader made, and no set. Only which sets were kept for the catalogue:
--- from the next daily purge on, a set nobody holds is marked and erased 30 days later, as every
--- set was before 0061.
+-- What is lost: nothing a reader made, and no set. Only which sets were kept for the catalogue,
+-- and which catalogue books the command could not build: every set becomes an ordinary set
+-- again, and from the next daily purge on one nobody holds is marked and erased 30 days later,
+-- as every set was before 0061.
 SET LOCAL lock_timeout = '5s';
+
+DROP TABLE passage_prebuild_skips;
 
 ALTER TABLE passage_sets
   DROP CONSTRAINT passage_sets_kept_shape_ck,
