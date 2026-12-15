@@ -9,7 +9,7 @@ import httpx
 import pytest
 
 from app.llm import codex_local
-from app.llm.client import LLMClient, ProviderUnavailable, Reusable
+from app.llm.client import LLMClient, ProviderUnavailable, Reusable, with_models
 from app.stream_conversation import (SECOND_LOOK_SYSTEM, STREAM_SYSTEM, STREAM_SYSTEM_REMEMBERING,
                                      SentenceVerdict, second_look_prompt)
 
@@ -186,6 +186,26 @@ def test_a_refused_cache_option_is_retried_once_exactly_as_before_and_then_left_
     assert bodies[2]["messages"] == [{"role": "system", "content": STREAM_SYSTEM},
                                      {"role": "user", "content": REPLY_PROMPT}]
     assert client.provider_status()["completion"]["status"] == "ready"
+
+
+def test_a_refusal_of_the_cache_options_is_remembered_by_a_client_and_its_copies():
+    """``with_models`` copies (story memory's writer and checker) share the refusal, whichever
+    of them met it, including copies made before it."""
+    handler, bodies = _recording(refuse={"param": "prompt_cache_options", "message": "Unsupported."})
+    original = _client(handler)
+    writer = with_models(original, cheap="gpt-6-luna")
+    checker = with_models(original, large="gpt-6.1-sol")
+    look = second_look_prompt("She walked three miles.", [], PASSAGES, question=QUESTION, identities=NAMES)
+    checker.complete(SECOND_LOOK_SYSTEM, look, tier="large", schema=SentenceVerdict)
+    original.complete(SECOND_LOOK_SYSTEM, look, tier="large", schema=SentenceVerdict)
+    writer.complete(SECOND_LOOK_SYSTEM, look, tier="cheap", schema=SentenceVerdict)
+    later = with_models(original, large="gpt-6-luna")
+    later.complete(SECOND_LOOK_SYSTEM, look, tier="large", schema=SentenceVerdict)
+    assert [("prompt_cache_options" in body) for body in bodies] == [True, False, False, False, False]
+    assert [body["model"] for body in bodies[1:]] == [
+        "gpt-6.1-sol", "gpt-6.1-terra", "gpt-6-luna", "gpt-6-luna"]
+    assert original._cache_options_refused and writer._cache_options_refused
+    assert checker._cache_options_refused and later._cache_options_refused
 
 
 def test_a_spoken_reply_refused_for_its_cache_option_is_still_written():

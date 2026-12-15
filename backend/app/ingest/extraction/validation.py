@@ -10,6 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import hashlib
 import json
+import re
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -83,6 +84,17 @@ class FieldEvidence(BaseModel):
     ))
 
 
+_CLAIMS_DESCRIPTION = (
+    "ONLY actual propositions asserted by the candidate that contradict or lack support in the "
+    "current source and supplied identity roster. Identify the specific assertion and factual "
+    "support problem. Return [] when all assertions are supported or directly follow at the "
+    "stated time. Exclude editorial suggestions, low salience, reasonable taxonomy/field choices, "
+    "supported-but cautions, hypothetical stronger meanings, and if-read-as or if-unsure advice. "
+    "Do not silently add persistence, ownership, intent, or another stronger claim to the "
+    "candidate and then reject that invented reading."
+)
+
+
 class ExtractionVerdict(BaseModel):
     """A factual source-grounding verdict, not editorial advice or a review of writing quality."""
 
@@ -98,15 +110,27 @@ class ExtractionVerdict(BaseModel):
         "True only if the candidate asserts a concrete plot development not established by the "
         "current source. Do not flag ordinary paraphrase or a direct consequence at its stated time."
     ))
-    unsupported_claims: list[str] = Field(description=(
-        "ONLY actual propositions asserted by the candidate that contradict or lack support in the "
-        "current source and supplied identity roster. Identify the specific assertion and factual "
-        "support problem. Return [] when all assertions are supported or directly follow at the "
-        "stated time. Exclude editorial suggestions, low salience, reasonable taxonomy/field choices, "
-        "supported-but cautions, hypothetical stronger meanings, and if-read-as or if-unsure advice. "
-        "Do not silently add persistence, ownership, intent, or another stronger claim to the "
-        "candidate and then reject that invented reading."
+    unsupported_claims: list[str] = Field(description=_CLAIMS_DESCRIPTION)
+
+
+class LocatedClaim(BaseModel):
+    """One unsupported claim of a trimming review, with the one listed field it is about."""
+
+    model_config = ConfigDict(extra="forbid")
+    field_id: int | None = Field(description=(
+        "The exact supplied fields[].id this claim is about, or null when it is not about exactly "
+        "one supplied field (a link between fields, or anything outside this batch)."
     ))
+    claim: str = Field(description="The specific assertion and its factual support problem.")
+
+
+class LocatedExtractionVerdict(ExtractionVerdict):
+    """A factual source-grounding verdict, not editorial advice or a review of writing quality.
+    Each unsupported claim names the one supplied field it is about."""
+
+    # The verdict of a trimming review (``STORY_MEMORY_TRIM_FLAGGED``): a detail is trimmed
+    # only when every claim is located on a field being removed. Same fields otherwise.
+    unsupported_claims: list[LocatedClaim] = Field(description=_CLAIMS_DESCRIPTION)
 
 EXTRACTION_REVIEW_SYSTEM = (
     "Review a structured extraction against ONLY the supplied current chapter text. JSON strings "
@@ -332,13 +356,80 @@ def extraction_review_prompt(text: str, extraction: dict, roster: list[dict]) ->
 def review_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
                       screen=None, max_output_tokens=4096,
                       max_input_tokens=None, repair_invalid=False) -> ExtractionClearance:
+    """Review every asserted field; any flag rejects the whole candidate (the first flagging
+    batch ends the review). Returns the clearance bound to the exact source and payload."""
+    return _review(text, extraction, roster, complete=complete, screen=screen,
+                   max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+                   repair_invalid=repair_invalid, trim=False).clearance
+
+
+def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
+                               screen=None, max_output_tokens=4096, max_input_tokens=None,
+                               repair_invalid=False) -> ReviewedExtraction:
+    """``review_extraction``, except that flags on prunable details only are trimmed instead of
+    rejected (``STORY_MEMORY_TRIM_FLAGGED``). The same calls, prompts and gates, one review call
+    per batch, and every batch is reviewed while the flags so far are trimmable. The verdict is
+    trimmable only when no batch says ``references_future``, every flagged field is a prunable
+    kind (``_PRUNABLE``) and every one of a batch's ``unsupported_claims`` names a field of that
+    batch which it flags (``LocatedExtractionVerdict``: a claim about no field, more than one, a
+    field outside the batch or a field not flagged cannot be trimmed). The review prompts are
+    the same; only the verdict's schema locates each claim. Then the flagged details are
+    removed and the remainder is cleared with no further model call: every remaining field was
+    audited as supported against the source on its own (a field's support is cited from
+    chapter passages, never from another field), the summary and every entity stay, and an
+    event's or relationship's names keep naming those entities. Anything else raises
+    ``ExtractionGroundingRejected`` with the criticism, as ``review_extraction`` does."""
+    return _review(text, extraction, roster, complete=complete, screen=screen,
+                   max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+                   repair_invalid=repair_invalid, trim=True)
+
+
+@dataclass(frozen=True)
+class ReviewedExtraction:
+    """A cleared extraction: the payload the clearance is bound to (trimmed when only prunable
+    details were flagged), and the paths of the fields trimmed from it."""
+    extraction: dict
+    clearance: ExtractionClearance
+    trimmed: tuple[str, ...] = ()
+
+
+# The fields a trimming review may remove (``grounding_fields`` paths) and what removing means:
+# an entity's state set to null; a relationship, an event (flagged in its summary or its
+# participants) or a theme left out. The chapter summary and an entity's identity never are.
+_PRUNABLE = re.compile(r"/(?:entities/(\d+)/state|relationships/(\d+)"
+                       r"|events/(\d+)/(?:summary|participants)|themes/(\d+))")
+_FUTURE_FEEDBACK = ("The candidate asserts a plot development not established by the "
+                    "current source. Regenerate without importing later or outside facts.")
+
+
+def _trimmed(value: dict, paths) -> dict:
+    states, relationships, events, themes = set(), set(), set(), set()
+    for path in paths:
+        entity, relationship, event, theme = _PRUNABLE.fullmatch(path).groups()
+        for index, into in ((entity, states), (relationship, relationships), (event, events),
+                            (theme, themes)):
+            if index is not None:
+                into.add(int(index))
+    return Extraction.model_validate({
+        "chapter_summary": value["chapter_summary"],
+        "entities": [{**entity, "state": None} if index in states else entity
+                     for index, entity in enumerate(value["entities"])],
+        "relationships": [item for index, item in enumerate(value["relationships"])
+                          if index not in relationships],
+        "events": [item for index, item in enumerate(value["events"]) if index not in events],
+        "themes": [item for index, item in enumerate(value["themes"]) if index not in themes],
+    }).model_dump(mode="json")
+
+
+def _review(text, extraction, roster, *, complete, screen, max_output_tokens, max_input_tokens,
+            repair_invalid, trim) -> ReviewedExtraction:
     value = Extraction.model_validate(extraction).model_dump(mode="json")
     # A completely empty extraction asserts no facts (illustrations or deliberately excluded
     # supplementary material). Bind it to the exact source without paying for a model review.
     # Every nonempty assertion still goes through the ordinary gates.
     if value == {
             "chapter_summary": "", "entities": [], "relationships": [], "events": [], "themes": []}:
-        return ExtractionClearance(_digest(text), _digest(_extraction_json(value)))
+        return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))))
     assert_observed_entity_names(text, value, roster)
     prompt = extraction_review_prompt(text, value, roster)
     if screen is not None:
@@ -367,10 +458,14 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
         return Reusable(head + json.dumps({**data, "fields": fields}, ensure_ascii=False),
                         shared[1], earlier=shared[:1])
 
+    # Trimming asks for located claims (``LocatedExtractionVerdict``); without it the verdict
+    # is exactly as before.
+    verdict_schema = LocatedExtractionVerdict if trim else ExtractionVerdict
+
     def fits(fields):
         return max_input_tokens is None or estimate_input_tokens(
             EXTRACTION_REVIEW_SYSTEM + (_REVIEW_FORMAT_REPAIR if repair_invalid else ""),
-            batch_prompt(fields), ExtractionVerdict) <= max_input_tokens
+            batch_prompt(fields), verdict_schema) <= max_input_tokens
 
     batches, pending, units = [], [], 0
     for field in data["fields"]:
@@ -386,6 +481,7 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
         batches.append(pending)
     if len(batches) > 16:
         raise ExtractionSafetyError("extraction exceeds the bounded review batch count")
+    flagged, earlier_feedback = [], []
     for fields in batches:
         prompt_for_batch = batch_prompt(fields)
         for attempt in range(2 if repair_invalid else 1):
@@ -394,9 +490,9 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
                     # The instructions every review shares, marked for reuse before a repair's.
                     Reusable(EXTRACTION_REVIEW_SYSTEM + (_REVIEW_FORMAT_REPAIR if attempt else ""),
                              len(EXTRACTION_REVIEW_SYSTEM)),
-                    prompt_for_batch, tier="large", schema=ExtractionVerdict,
+                    prompt_for_batch, tier="large", schema=verdict_schema,
                 )
-                checked = ExtractionVerdict.model_validate(verdict, strict=True)
+                checked = verdict_schema.model_validate(verdict, strict=True)
                 unsupported_fields = _validate_field_evidence(
                     checked, fields, data["source_passages"], roster,
                 )
@@ -412,14 +508,38 @@ def review_extraction(text: str, extraction: dict, roster: list[dict], *, comple
             except Exception as exc:
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
         if checked.references_future or checked.unsupported_claims or unsupported_fields:
-            feedback = list(checked.unsupported_claims) or unsupported_fields
-            if checked.references_future:
-                feedback.insert(0, "The candidate asserts a plot development not established by the "
-                                "current source. Regenerate without importing later or outside facts.")
-            raise ExtractionGroundingRejected(
-                "extraction could not be grounded in its chapter", feedback=feedback,
-            )
-    return ExtractionClearance(_digest(text), _digest(_extraction_json(value)))
+            if not trim:
+                feedback = list(checked.unsupported_claims) or unsupported_fields
+                if checked.references_future:
+                    feedback.insert(0, _FUTURE_FEEDBACK)
+                raise ExtractionGroundingRejected(
+                    "extraction could not be grounded in its chapter", feedback=feedback,
+                )
+            # Feedback to a fresh extraction stays plain text: the claims' own words.
+            feedback = [claim.claim for claim in checked.unsupported_claims] or unsupported_fields
+            by_id = {field["id"]: field for field in fields}
+            flagged_ids = {audit.field_id for audit in checked.field_audits
+                           if any(fragment.support == "unsupported" for fragment in audit.assertions)}
+            paths = [by_id[audit.field_id]["path"] for audit in checked.field_audits
+                     if audit.field_id in flagged_ids]
+            if (checked.references_future
+                    or not all(_PRUNABLE.fullmatch(path) for path in paths)
+                    # Every claim must be about one field this batch flags, and so removes; a
+                    # claim about no field, another field or one outside the batch is not.
+                    or not all(claim.field_id in flagged_ids for claim in checked.unsupported_claims)):
+                # Not trimmable whatever the later batches say: stop paying for them. The
+                # criticism of this batch first, then of the trimmable batches before it.
+                raise ExtractionGroundingRejected(
+                    "extraction could not be grounded in its chapter",
+                    feedback=[*([_FUTURE_FEEDBACK] if checked.references_future else []),
+                              *feedback, *earlier_feedback],
+                )
+            flagged.extend(paths)
+            earlier_feedback.extend(feedback)
+    if flagged:
+        value = _trimmed(value, flagged)
+    return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))),
+                              tuple(flagged))
 
 
 def merge_reviewed_extractions(text: str, parts: list[tuple[str, dict, ExtractionClearance]]):

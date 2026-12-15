@@ -63,6 +63,47 @@ _EXPLICIT_CACHE = {"mode": "explicit"}
 # again on the standard lane, so slowness never fails a run. Same model, same effort, same
 # prompt: only the lane and the price change.
 FLEX_TIMEOUT_SECONDS = 300.0
+# Waiting for room on Flex (``FLEX_WAIT_SECONDS``, ADR 0061): a background call Flex has no room
+# for is asked on Flex again after a pause, pauses doubling from the first, until at most the
+# client's wait budget has been slept; only then is it sent standard. The setting's bound is
+# ``FLEX_WAIT_MAX_SECONDS``: the worker's lease grows by the budget (``flex_lease``).
+FLEX_WAIT_FIRST_PAUSE_SECONDS = 5.0
+FLEX_WAIT_MAX_SECONDS = 120
+
+
+def flex_pauses(budget_seconds) -> list[float]:
+    """The pauses a background call sleeps before asking Flex again, in order: 5 s, 10 s, 20 s
+    and so on, the last cut short so they never add up to more than ``budget_seconds``. None
+    for a budget of 0 (today's behaviour: standard at once)."""
+    pauses, pause, left = [], FLEX_WAIT_FIRST_PAUSE_SECONDS, float(budget_seconds or 0)
+    while left > 0:
+        pauses.append(min(pause, left))
+        left -= pauses[-1]
+        pause *= 2
+    return pauses
+
+
+def _out_of_quota(exc: RateLimitError) -> bool:
+    """Whether a 429 says the account itself has no money or quota left (``insufficient_quota``,
+    ``billing_hard_limit_reached``, ...), as against no room right now. The SDK takes ``code`` and
+    ``type`` from the error body; they are compared, never the human-readable message. Waiting
+    for such an answer only delays the same refusal, so it is handled as it was before."""
+    said = " ".join(str(value) for value in (getattr(exc, "code", None), getattr(exc, "type", None))
+                    if value).lower()
+    return "quota" in said or "billing" in said
+
+
+class _Shared:
+    """What a client and every copy of it (``with_models``) share about the provider's lanes and
+    options: whether background calls ask for Flex, how long they may wait for room on it,
+    whether the provider has refused Flex, and whether it has refused the prompt cache
+    options. A refusal met by one is remembered by all: none of them asks again."""
+
+    __slots__ = ("background", "wait_seconds", "flex_refused", "cache_options_refused")
+
+    def __init__(self) -> None:
+        self.background, self.wait_seconds = False, 0
+        self.flex_refused = self.cache_options_refused = False
 
 
 class Reusable(str):
@@ -176,6 +217,7 @@ class LLMClient:
         self.max_retries = max_retries
         self.timeout = timeout
         self._sleep = sleep or time.sleep
+        self._shared = _Shared()
         self.cheap_model = cheap_model
         self.large_model = large_model
         self._health_lock = threading.Lock()
@@ -282,15 +324,45 @@ class LLMClient:
             return f"chatgpt-plan:{model}"
         return model
 
-    def use_flex_for_background(self) -> bool:
+    def use_flex_for_background(self, *, wait_seconds: int = 0) -> bool:
         """Send this client's calls on the provider's Flex lane: for a client that only background
         work nobody waits on uses (the hosted worker's). Native OpenAI only; True if it applies.
-        A call Flex has no room for (a 429) goes to the standard lane at once, and a provider that
-        no longer offers Flex has every call sent there from then on: no work waits or is lost."""
+        A call Flex has no room for (a 429) goes to the standard lane at once, or, with
+        ``wait_seconds``, once pauses adding up to at most that long (``flex_pauses``) have each
+        been followed by another refusal; a provider that no longer offers Flex has every call
+        sent there from then on: no work is lost. Copies (``with_models``) share all of it."""
         if self.provider != "openai-compatible" or not self._is_native_openai:
             return False
-        self.background_flex = True
+        if not 0 <= wait_seconds <= FLEX_WAIT_MAX_SECONDS:
+            raise ValueError(f"the Flex wait must be 0 to {FLEX_WAIT_MAX_SECONDS} seconds")
+        self._shared.background = True
+        self._shared.wait_seconds = wait_seconds
         return True
+
+    # Kept as attributes of the client for its callers; held in what its copies share.
+    @property
+    def background_flex(self) -> bool:
+        return self._shared.background
+
+    @property
+    def flex_wait_seconds(self) -> int:
+        return self._shared.wait_seconds
+
+    @property
+    def _flex_refused(self) -> bool:
+        return self._shared.flex_refused
+
+    @_flex_refused.setter
+    def _flex_refused(self, refused: bool) -> None:
+        self._shared.flex_refused = refused
+
+    @property
+    def _cache_options_refused(self) -> bool:
+        return self._shared.cache_options_refused
+
+    @_cache_options_refused.setter
+    def _cache_options_refused(self, refused: bool) -> None:
+        self._shared.cache_options_refused = refused
 
     # ---- completion --------------------------------------------------------
     def reasoning_effort(self, tier, schema=None):
@@ -398,25 +470,48 @@ class LLMClient:
             # which the provider does not charge), not answer within its timeout, or the provider
             # refuse the tier, the same call is sent once on the standard lane with the standard
             # timeout, so background work never fails, waits on Flex or is lost to it. After a
-            # refusal of the tier this client stops asking for it.
+            # refusal of the tier this client and its copies stop asking for it. With a wait
+            # budget (``FLEX_WAIT_SECONDS``), "no room" alone is asked again on Flex after each
+            # of ``flex_pauses``; an answer that the account is out of quota, and a Flex timeout
+            # (which has already waited five minutes), go standard at once as before.
             lane["tier"] = kwargs.get("service_tier")
             if lane["tier"] == "flex":
-                try:
-                    return cache_send(method, timeout=FLEX_TIMEOUT_SECONDS, **kwargs)
-                except (RateLimitError, APITimeoutError):
-                    logger.info("flex had no room or no time for a background call; sending it standard")
-                except BadRequestError as exc:
-                    if not _names(exc, "service_tier"):
-                        raise
-                    self._flex_refused = True
-                    logger.warning("the provider refused flex processing; sending standard")
+                pauses, waited = flex_pauses(self.flex_wait_seconds), 0.0
+                while True:
+                    try:
+                        answer = cache_send(method, timeout=FLEX_TIMEOUT_SECONDS, **kwargs)
+                    except RateLimitError as exc:
+                        if pauses and not _out_of_quota(exc):
+                            pause = pauses.pop(0)
+                            self._sleep(pause)
+                            waited += pause
+                            continue
+                        if waited:
+                            logger.info("flex still had no room for a background call after waiting "
+                                        "%.0f s; sending it standard", waited)
+                        else:
+                            logger.info("flex had no room or no time for a background call; "
+                                        "sending it standard")
+                    except APITimeoutError:
+                        logger.info("flex had no room or no time for a background call; sending it standard")
+                    except BadRequestError as exc:
+                        if not _names(exc, "service_tier"):
+                            raise
+                        self._flex_refused = True
+                        logger.warning("the provider refused flex processing; sending standard")
+                    else:
+                        if waited:
+                            logger.info("flex had room for a background call after waiting %.0f s",
+                                        waited)
+                        return answer
+                    break
                 kwargs["service_tier"] = lane["tier"] = "default"
             return cache_send(method, **kwargs)
 
         def cache_send(method, **kwargs):
             # The same request with the cache options, and, should the provider refuse those
             # options, once more exactly as it was sent before they existed: a reply is never lost
-            # to how it is billed. After one refusal this client stops sending them.
+            # to how it is billed. After one refusal this client and its copies stop sending them.
             if cached:
                 try:
                     return method(model=model, prompt_cache_options=_EXPLICIT_CACHE,
@@ -719,6 +814,24 @@ class LLMClient:
         is robust to a real embedder's run-to-run numerical noise while still catching a genuine space
         change."""
         return self.embed(["__lit20_embed_canary__"])[0][0]
+
+
+def with_models(client, *, cheap=None, large=None):
+    """``client`` with its cheap and/or large tier on another model; ``client`` itself when both
+    are None. The copy shares the account, transport, embedder, health record and ``_Shared``
+    (the Flex lane, the wait for room on it, and a provider's refusal of Flex or of the prompt
+    cache options, whichever client met the refusal): only the tier's model changes, and with it everything chosen by model (``billing_model``,
+    ``extractor_version``, ``reasoning_effort``, the prompt-cache and Flex paths, and so the
+    price each call is reserved and settled at)."""
+    if cheap is None and large is None:
+        return client
+    from copy import copy
+    made = copy(client)
+    if cheap is not None:
+        made.cheap_model = cheap
+    if large is not None:
+        made.large_model = large
+    return made
 
 
 def _lexical_embed(text, dim=256):

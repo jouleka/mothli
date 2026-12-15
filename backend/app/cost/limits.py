@@ -105,6 +105,12 @@ def pricing_known(model: str | None) -> bool:
     return identity.startswith(("stub:", "stub-")) or _price_name(identity) is not None
 
 
+def priced_chat_model(model: str | None) -> bool:
+    """Whether ``model`` is, exactly, a chat model of the price list: not an embedding model,
+    not a Jev checker entry, and not a name that merely contains a priced one."""
+    return (model in _USD and not model.startswith(("jev-", "text-embedding-")))
+
+
 def completion_input_overhead(client):
     """Transport framing reserved in both prompt splitting and per-call accounting."""
     return 24_000 if getattr(client, "provider", None) == "codex-local" else 0

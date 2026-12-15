@@ -347,6 +347,24 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
+    # Story memory's cost levers, in both modes, all off by default (today's behaviour exactly).
+    # The model of its per-chapter extraction call and of its review calls, each on its own; no
+    # other call (the chat, chapter notes, identity review) changes model. Unset, extraction is
+    # the client's cheap tier and review its large tier, as before. A book already pinned to
+    # another extraction model keeps building with its pinned model (``ChapterExtraction``),
+    # so one book never mixes extractors; the review model may change mid-book. A name must be
+    # one the app's price list knows, so every call is priced and capped.
+    story_memory_extraction_model: str | None = None
+    story_memory_review_model: str | None = None
+    # When the review flags only prunable details (an entity's state, a relationship, an event,
+    # a theme), remove them and keep the rest, without a fresh extraction and a second review.
+    story_memory_trim_flagged: bool = False
+    # How long, in seconds, a background call Flex has no room for (a 429 that is not "out of
+    # quota") may wait for room on Flex, in growing pauses (5 s, 10 s, 20 s ...), before it is
+    # sent on the standard lane at full price. 0: standard at once, as before. Only the hosted
+    # worker's calls ask for Flex, so only they wait; its job lease grows by this much
+    # (``app.hosted.companion.jobs.flex_lease``). At most ``FLEX_WAIT_MAX_SECONDS`` (120).
+    flex_wait_seconds: int = Field(default=0, ge=0, le=120)
     # ADR 0060: the passage index, built once per book file by the worker's passage_index jobs
     # with a small model run on this server (no AI company, nothing paid per use). All off: no
     # job is asked for, the model is never loaded, and every reply is built as before.
@@ -481,6 +499,18 @@ class Settings(BaseSettings):
             raise ValueError("HOSTED_STORY_MEMORY is a hosted-mode setting")
         if self.hosted_story_memory and not self.reader_conversation_jev:
             raise ValueError("story memory in hosted mode requires READER_CONVERSATION_JEV")
+        # Story memory's per-step models: unset, or exactly a chat model of the app's price list
+        # (an unpriced name would be charged nothing and so pass every spend ceiling; an
+        # embedding or checker entry, or a name merely containing a priced one, is no chat
+        # model). The offline stub's names only with the stub provider (tests, dry runs).
+        from app.cost import priced_chat_model
+        from app.llm.client import detect_provider
+        stub = detect_provider(self.llm_env()) == "stub"
+        for label, value in (("STORY_MEMORY_EXTRACTION_MODEL", self.story_memory_extraction_model),
+                             ("STORY_MEMORY_REVIEW_MODEL", self.story_memory_review_model)):
+            if value is not None and not (priced_chat_model(value) or (
+                    stub and re.fullmatch(r"stub-[a-z]+", value))):
+                raise ValueError(f"{label} must be a model name the app's price list knows")
         # ADR 0060 section 12: the passage index serves only hosted replies.
         passage_model(self.passage_model)
         for label, on in (("HOSTED_PASSAGE_INDEX", self.hosted_passage_index),

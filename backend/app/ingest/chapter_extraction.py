@@ -27,9 +27,12 @@ from app.ingest.extraction.schema import Extraction
 from app.ingest.extraction.validation import (
     ExtractionGroundingRejected,
     merge_reviewed_extractions,
+    review_and_trim_extraction,
     review_extraction,
 )
+from app.cost import pricing_known
 from app.llm import versioning
+from app.llm.client import with_models
 from app.llm import jev_tasks
 from app.llm.jev import JevUnavailable
 from app.llm.jev_budget import budgeted_jev
@@ -95,12 +98,54 @@ def _empty_extraction(text):
 class ChapterExtraction:
     """Extract, review, prepare and commit chapters in order, over a caller's catalog and memory."""
 
-    def __init__(self, catalog, client, settings, check_stopping, sleep):
+    def __init__(self, catalog, client, settings, check_stopping, sleep, *, observe=None):
         self._catalog = catalog
         self._client = client
         self._settings = settings
         self._check_stopping = check_stopping
         self._sleep = sleep
+        # An optional listener told what each chunk's review decided (an evaluation's, never
+        # the product's): called with plain dicts, and nothing it returns is used.
+        self._observe = observe
+        # The client the chapter being extracted is extracted with (``_extraction_client``).
+        self._extractor = None
+        self._reviewer = None
+
+    def _note(self, event, **details):
+        if self._observe is not None:
+            self._observe({"event": event, **details})
+
+    def _extraction_client(self, pinned):
+        """The client story memory's extraction calls are made with, for a book pinned to
+        ``pinned`` (``MemoryDB.pinned_identity()``, or None).
+
+        ``STORY_MEMORY_EXTRACTION_MODEL`` unset: the caller's client, unchanged (today's rule:
+        a book pinned to another extractor needs a migration). Set: a book with no extractor
+        pin is extracted with the configured model, which its first commit pins; a book pinned
+        to another model of the same provider keeps its pinned model, so its chapters never mix
+        extractors, provided the price list knows that model (an unpriced call would pass every
+        spend ceiling at no charge). A pin of another provider, or of an unpriced model, is left
+        to the usual check, which refuses it as before."""
+        model = getattr(self._settings, "story_memory_extraction_model", None)
+        if not model:
+            return self._client
+        configured = with_models(self._client, cheap=model)
+        pin = (pinned or {}).get("extractor_model")
+        if not pin or pin == configured.extractor_version("cheap"):
+            return configured
+        provider, _, pinned_model = pin.partition(":")
+        if provider == self._client.provider and pinned_model and pricing_known(pinned_model):
+            return with_models(self._client, cheap=pinned_model)
+        return configured
+
+    def _review_client(self):
+        """The client story memory's review calls are made with: the caller's own, or one whose
+        large tier is ``STORY_MEMORY_REVIEW_MODEL``. Review is stateless, so it may change
+        mid-book as the synthesis model may (``app.llm.versioning``)."""
+        if self._reviewer is None:
+            self._reviewer = with_models(
+                self._client, large=getattr(self._settings, "story_memory_review_model", None) or None)
+        return self._reviewer
 
     def _complete_extraction(self, book_id, ordinal, title, roster, text, *, book_type="novel",
                              content_language="und"):
@@ -127,6 +172,7 @@ class ChapterExtraction:
                         )
                         break
                     except ExtractionGroundingRejected as exc:
+                        self._note("rejected", ordinal=ordinal, repair=repair)
                         if repair:
                             raise
                         feedback = exc.repair_feedback
@@ -184,6 +230,13 @@ class ChapterExtraction:
         """Chunk huge chapters, budget every call, and merge validated parts before any write."""
         system, chunks, review_input_limit = self._extraction_chunks(
             title, roster, text, book_type, content_language)
+        # ``ingest_through`` always sets ``_extractor`` from the book's pin first. The fallback
+        # ignores the pin (it asks for an unpinned book's client) and is reached only by tests
+        # that call ``_complete_extraction`` directly (or through the ingest worker's forwarder
+        # of that name); nothing that commits a chapter uses it.
+        extractor = self._extractor or self._extraction_client(None)
+        reviewer = self._review_client()
+        trim = bool(getattr(self._settings, "story_memory_trim_flagged", False))
         # Keep the exact same source chunks and prior roster on a repair. The call budget still
         # includes the fixed instruction and capped private diagnostics; rejected output is absent.
         if repair:
@@ -209,7 +262,7 @@ class ChapterExtraction:
                         result = budgeted_completion(
                             self._catalog,
                             self._settings,
-                            self._client,
+                            extractor,
                             book_id,
                             phase="extraction",
                             system=system,
@@ -225,7 +278,7 @@ class ChapterExtraction:
                         def reviewed_complete(system, user, *, tier, schema):
                             self._check_stopping()
                             reviewed = budgeted_completion(
-                                self._catalog, self._settings, self._client, book_id,
+                                self._catalog, self._settings, reviewer, book_id,
                                 phase="extraction-review", system=system, user=user, tier=tier,
                                 schema=schema, chapter_ordinal=ordinal,
                             )
@@ -258,13 +311,22 @@ class ChapterExtraction:
                                               + f["text"][:180] for f in issues[:4]],
                                 )
 
-                        clearance = review_extraction(
+                        review = review_and_trim_extraction if trim else review_extraction
+                        reviewed = review(
                             chunk, validated, roster, complete=reviewed_complete,
                             max_output_tokens=self._settings.cost_max_output_tokens_per_call,
                             max_input_tokens=review_input_limit, repair_invalid=True,
                             screen=(screen_extraction if getattr(self._settings, "jev_extraction_enabled", False)
                                     and getattr(self._client, "jev", None) is not None else None),
                         )
+                        if trim:
+                            # The trimmed payload is what was cleared, and so what is merged.
+                            validated, clearance = reviewed.extraction, reviewed.clearance
+                            self._note("cleared", ordinal=ordinal, repair=repair,
+                                       trimmed=list(reviewed.trimmed))
+                        else:
+                            clearance = reviewed
+                            self._note("cleared", ordinal=ordinal, repair=repair, trimmed=[])
                         parts.append((chunk, validated, clearance))
                         usage_total["in"] += result.usage["in"]
                         usage_total["out"] += result.usage["out"]
@@ -341,7 +403,9 @@ class ChapterExtraction:
                     f"catalog ingest_progress={done} but chapter {ch['key']!r} has no matching LIT-7 "
                     "completion marker — re-import/rebuild the book rather than trusting legacy partial state"
                 )
-            versioning.assert_compatible_config(pinned, self._client)
+            # Story memory's extraction model for this book: its pin, or the configured one.
+            self._extractor = self._extraction_client(pinned)
+            versioning.assert_compatible_config(pinned, self._extractor)
             if identity is None:
                 def embed_call(texts):
                     self._check_stopping()
@@ -351,7 +415,7 @@ class ChapterExtraction:
                     )
                     return result.value, result.usage
 
-                identity = versioning.current_identity(self._client, embed_call=embed_call)
+                identity = versioning.current_identity(self._extractor, embed_call=embed_call)
                 real_embed = not self._client.embed_identity().startswith("stub:")
             versioning.assert_compatible_identity(pinned, identity)
             from app.content_scope import is_content
@@ -403,7 +467,7 @@ class ChapterExtraction:
                 prepared = prepare_chapter(
                     ch,
                     extraction,
-                    self._client,
+                    self._extractor,
                     roster=roster,
                     usage=usage,
                     usd=usd,
@@ -449,7 +513,7 @@ class ChapterExtraction:
                     # repeated; callbacks remain outside both locks and no receipt is fabricated.
                     memo.reopen()
                     prepared = prepare_chapter(
-                        ch, extraction, self._client, roster=stale_roster, usage=usage, usd=usd,
+                        ch, extraction, self._extractor, roster=stale_roster, usage=usage, usd=usd,
                         embed_fn=memo, resolve_embed=memo if real_embed else None, identity=identity,
                         threshold=_RESOLVE_THRESHOLD,
                         embedding_input_limit=self._settings.cost_max_input_tokens_per_call,

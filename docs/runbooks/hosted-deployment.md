@@ -402,8 +402,8 @@ worker, so the worker must be on (`COMPOSE_PROFILES=worker` in `deploy/.env`, st
 AI keys it is off, like the chat. Keep it on: with it off the story panels keep telling readers
 "No one yet. Keep reading and I'll keep track of who's who.", which would never come true.
 
-**What it costs, and who pays.** Mothli pays, never a reader: about $0.09 a chapter at today's
-prices (about $7 for a whole novel), once per book file however many readers have it. It is
+**What it costs, and who pays.** Mothli pays, never a reader: about 2.3 cents a chapter (2.28
+cents in the ledger since 1 December 2026), once per book file however many readers have it. It is
 spent from the notes account (a reserved account the database makes for itself; nobody signs in
 to it), at most `HOSTED_STORY_MEMORY_USD_PER_DAY` a day ($10 unless you set it), and that counts
 toward the platform's daily cap, `HOSTED_PLATFORM_USD_PER_DAY` ($15). A chapter that does not fit
@@ -1395,6 +1395,31 @@ is still there is used, not built again.
 `backend/scripts/rollback_0060_passage_index.sql` as the 0045 script above shows. It drops the
 three index tables and the waiting index runs; nothing a reader made changes, and the index is
 built again from the book files when the feature comes back.
+
+## 4p. Story memory's cost switches (ADR 0061)
+
+Four settings in `deploy/app.env` make story memory (section 4b) cheaper. All are off unless you
+set them, and off everything is as before. The worker reads them when it starts, so after any
+change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the database changes.
+
+- **`STORY_MEMORY_TRIM_FLAGGED=true`** (recommended): when the check flags only a small detail
+  (a person's state, a tie, an event, a theme), that detail is removed and the rest is kept,
+  instead of writing the chapter's notes again. To stop: `STORY_MEMORY_TRIM_FLAGGED=false`.
+  Notes already trimmed stay as they are.
+- **`FLEX_WAIT_SECONDS=30`** (recommended): when the half-price lane has no room for a call, the
+  worker asks it again a few times over up to 30 seconds before paying full price (0 to 120; 0
+  pays full price at once). The worker's job lease grows by the same amount. The worker's log
+  says `flex had room for a background call after waiting N s` when it worked and `flex still had
+  no room ... sending it standard` when it did not; many of the second mean the wait is too
+  short. To stop: `FLEX_WAIT_SECONDS=0`.
+- **`STORY_MEMORY_EXTRACTION_MODEL` and `STORY_MEMORY_REVIEW_MODEL`**: leave them unset for now
+  (ADR 0061 section 2). Each must be exactly a chat model the app prices (`gpt-6.1-terra`,
+  `gpt-6-luna`, ...), or the app refuses to start. **To go back from another writing model, set
+  the variable to the old model by name, `STORY_MEMORY_EXTRACTION_MODEL=gpt-6.1-terra`. Never
+  remove the line, or leave it empty, while books begun on another model exist.** Set, books
+  begun with the other model keep it and new books use terra; removed, every book begun with the
+  other model stops building (the job fails with a model migration required, and is not
+  retried).
 
 ## 5. Restoring
 
