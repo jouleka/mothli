@@ -471,6 +471,8 @@ REACH = {
     "chapter_published": lambda edition, ordinal: ("asks", ordinal),
     "unremembered_before": lambda edition, ordinal: ("asks", ordinal - 1),
     "begin_story_memory_chapter": lambda claim, edition, ordinal: ("writes", ordinal),
+    # What the chapter it is about to build has cost (its cap): money, no notes.
+    "chapter_spend": lambda edition, ordinal: ("asks", ordinal),
     "commit_chapter_memory": lambda claim, **publish: ("writes", publish["chapter"]["ordinal"]),
     "edition_of": lambda claim, **_create: None,
     "first_builds": lambda owner_id: None,
