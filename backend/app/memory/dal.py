@@ -1098,16 +1098,16 @@ class BookmarkView:
                              where=f"entity_id IN ({sub})", params=sp,
                              order="revealed_at,state_id"):
             states[row["entity_id"]] = row["revealed_at"], json.loads(row["status_json"])
-        # Membership rows have no retraction timestamp. Their parent events go through
-        # the ordinary validity funnel. An excluded or expired event never counts.
+        # The event, participant and their membership have independent reveal
+        # chapters. A family tree can identify someone in an earlier scene.
         clause, excluded = self._content_clause()
         for row in self._db._select(
                 "events", "event_id, (SELECT json_group_array(p.entity_id) "
                 "FROM event_participants p WHERE p.event_id=events.event_id "
                 "AND p.book_id=events.book_id AND p.revealed_at<=? "
-                f"AND p.entity_id IN ({sub})) AS members",
+                f"AND p.entity_id IN ({sub}){clause}) AS members",
                 self.bookmark, clause.removeprefix(" AND "), excluded,
-                projection_params=[self.bookmark, *sp]):
+                projection_params=[self.bookmark, *sp, *excluded]):
             for member in json.loads(row["members"]):
                 events.setdefault(member, set()).add(row["event_id"])
         return aliases, events, states
@@ -1141,9 +1141,9 @@ class BookmarkView:
                   "AND ev.revealed_at<=? AND ev.retracted_at IS NULL "
                   "AND (ev.invalid_at IS NULL OR ev.invalid_at>?)" + clause + ") "
                   "AND entity_id IN (SELECT entity_id FROM event_participants "
-                  "WHERE event_id=? AND book_id=? AND revealed_at<=?)",
+                  "WHERE event_id=? AND book_id=? AND revealed_at<=?" + clause + ")",
             params=[event_id, self.book_id, self.bookmark, self.bookmark, *excluded,
-                    event_id, self.book_id, self.bookmark],
+                    event_id, self.book_id, self.bookmark, *excluded],
             order="revealed_at, entity_id")
 
     def events_for(self, entity_id):
@@ -1154,9 +1154,9 @@ class BookmarkView:
                   "AND e.revealed_at<=? AND e.retracted_at IS NULL "
                   "AND (e.invalid_at IS NULL OR e.invalid_at>?)" + clause + ") "
                   "AND event_id IN (SELECT event_id FROM event_participants "
-                  "WHERE entity_id=? AND book_id=? AND revealed_at<=?)",
+                  "WHERE entity_id=? AND book_id=? AND revealed_at<=?" + clause + ")",
             params=[entity_id, self.book_id, self.bookmark, self.bookmark, *excluded,
-                    entity_id, self.book_id, self.bookmark],
+                    entity_id, self.book_id, self.bookmark, *excluded],
             order="revealed_at, event_id")
 
     def themes(self):

@@ -6,7 +6,7 @@ the exact page, even on a reread. Reading this snapshot never seeds a read map,
 moves the reader, schedules extraction or touches the shared edition.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from secrets import randbits
 from typing import Annotated
 
@@ -57,19 +57,21 @@ class Window:
     held: dict
     through: int
     mapped: bool = False
+    required: dict | None = None
 
     def verify(self, current):
         # A page read on another device can add to this map. A chapter marked
         # unread in flight invalidates the snapshot before it can be returned.
-        if not still_read(self.held, current):
+        if not still_read(self.required if self.required is not None else self.held, current):
             raise ValueError("reading ranges changed")
 
     def before(self, chapter):
         if chapter is None or chapter >= self.atom:
             return self
-        return Window(self.incarnation, self.epoch, chapter, 2**31 - 1,
-                      {n: r for n, r in self.held.items() if n <= chapter},
-                      min(chapter, self.through), self.mapped)
+        # Clip the private entries and encounters, but recheck the entire range:
+        # the response still advertises max_chapter to the history slider.
+        return replace(self, atom=chapter, offset=2**31 - 1, required=self.held,
+                       held={n: r for n, r in self.held.items() if n <= chapter})
 
 
 def atlas_source(book_id, anchor, catalog, settings, worker):
@@ -108,18 +110,18 @@ def world(mem, window, durable, bookmark, *, targets=None):
     eff = clamp(bookmark, maximum, durable)
     view = mem.view(eff)
     aliases, events, states = view.roster_index()
-    roster = entity_roster(mem, eff, aliases=aliases, events=events)
+    first = {}
+    roster = entity_roster(mem, eff, aliases=aliases, events=events, first_by_id=first)
     owners = {member: entry["entity_id"] for entry in roster for member in entry["members"]}
     if targets is not None:
         # A legacy "Father Corvus" can become an alias of a later "Corvus".
         # Key his private margin by the earliest visible member, so his note
         # survives the fold without ever registering a new story alias.
-        people = {row["entity_id"]: i for i, row in enumerate(view.characters())}
+        order = {member: i for i, member in enumerate(first)}
         for entry in roster:
-            target = (min(entry["members"], key=people.get)
+            target = (min(entry["members"], key=order.get)
                       if entry["type"] == "character" else entry["entity_id"])
             targets[str(entry["entity_id"])] = str(target)
-    first = {entry["entity_id"]: entry["revealed_at"] for entry in roster}
     # First-person narration can omit a participant's name entirely. Give dated
     # ties context only from a visible event involving both, never from proximity.
     participation, by_chapter = {}, {}
@@ -134,8 +136,9 @@ def world(mem, window, durable, bookmark, *, targets=None):
         if src is None or dst is None or src == dst:
             continue
         # A legacy early edge stamp cannot date the tie before both endpoints
-        # were known. The map never saw an edge that expired before that point.
-        known = max(edge["revealed_at"], first[src], first[dst])
+        # were known. Use the original identities: an earlier alias cannot
+        # make a tie visible before the raw endpoint actually existed.
+        known = max(edge["revealed_at"], first[edge["src_entity"]], first[edge["dst_entity"]])
         if edge["invalid_at"] is not None and edge["invalid_at"] <= known:
             continue
         tie = {"src_entity": src, "dst_entity": dst, "label": edge["label"] or "",
@@ -151,6 +154,7 @@ def world(mem, window, durable, bookmark, *, targets=None):
                     break
             ties.append(tie)
             connected.update((src, dst))
+    ties.sort(key=lambda tie: tie["revealed_at"])
     entities = []
     for entry in sorted(roster, key=lambda row: row["revealed_at"]):
         if not entry["listed"] and entry["entity_id"] not in connected:
@@ -224,8 +228,7 @@ def atlas(book_id, body, catalog, settings, worker, store, *, present=None, pers
             result = world(mem, window, durable, bookmark, targets=targets)
         else:
             eff = clamp(bookmark, window.through, durable)
-            cast = encounter_cast(mem, eff, person, body.together,
-                                  index=mem.view(eff).roster_index())
+            cast = encounter_cast(mem, eff, person, body.together)
     if person is not None:
         held = window.before(eff).held if bookmark is not None else window.held
         history = encounters(chapters, manifest, held, body.anchor, cast, body.before)

@@ -335,13 +335,19 @@ class SnapshotView:
                 aliases.setdefault(entity, []).append(row["surface_form"])
         return aliases
 
+    def _participants(self, event):
+        # A visible event can still have a participant known only from an
+        # excluded chapter, such as a family tree.
+        return (entity for entity, chapter in event["participants"]
+                if chapter <= self.bookmark and chapter not in self._excluded)
+
     def roster_index(self):
         """Batch the visible names, participations and current states for the whole map."""
         visible = {row["entity_id"] for row in self._visible_entities()}
         aliases, events, states = self._aliases_for(visible), {}, {}
         for event in self._live_events():
-            for entity, chapter in event["participants"]:
-                if entity in visible and chapter <= self.bookmark:
+            for entity in self._participants(event):
+                if entity in visible:
                     events.setdefault(entity, set()).add(event["event_id"])
         for row in _ordered(self._memory._states, "revealed_at"):
             entity = row["entity_id"]
@@ -424,8 +430,7 @@ class SnapshotView:
         """The visible entities taking part in a visible event, as locally: each participation
         revealed by the bookmark."""
         event = next((row for row in self._live_events() if row["event_id"] == event_id), None)
-        taking = {entity for entity, revealed_at in (event["participants"] if event else ())
-                  if revealed_at <= self.bookmark}
+        taking = set(self._participants(event)) if event else set()
         rows = [row for row in self._visible_entities() if row["entity_id"] in taking]
         return [{key: row[key] for key in ("entity_id", "canonical_name", "type")}
                 for row in _ordered(rows, "revealed_at")]
@@ -435,9 +440,7 @@ class SnapshotView:
         revealed by the bookmark."""
         if entity_id not in {row["entity_id"] for row in self._visible_entities()}:
             return []
-        rows = [row for row in self._live_events()
-                if any(entity == entity_id and revealed_at <= self.bookmark
-                       for entity, revealed_at in row["participants"])]
+        rows = [row for row in self._live_events() if entity_id in self._participants(row)]
         return [{key: row[key] for key in ("event_id", "revealed_at", "summary")}
                 for row in _ordered(rows, "revealed_at")]
 
