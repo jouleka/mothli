@@ -147,4 +147,10 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    # ``python -m app.hosted.worker`` runs this file as ``__main__``, a second copy of the module
+    # the handlers import. The worker is run from the imported one, so the ``HandledJobFailure``
+    # a handler raises is the class ``run_once`` catches (the 2026-12-15 loop: it was not, and
+    # every reviewed failure became a retryable ``internal_error``).
+    from app.hosted.worker import main as _main
+
+    raise SystemExit(_main())

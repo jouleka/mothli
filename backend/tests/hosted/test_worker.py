@@ -182,6 +182,36 @@ def test_worker_honors_reviewed_retryability_and_cancelled_start() -> None:
     assert [call[0] for call in cancelled.calls] == ["claim", "start"]
 
 
+def _rejects(_claim, _repository):
+    raise HandledJobFailure(SanitizedFailure("grounding_rejected", retryable=False))
+
+
+# runpy says the module is already imported: here by this file, on the server by the handlers.
+@pytest.mark.filterwarnings("ignore:.*found in sys.modules:RuntimeWarning")
+def test_a_handled_failure_is_kept_when_the_worker_runs_as_the_container_does(monkeypatch) -> None:
+    """The break it catches (the 2026-12-15 loop): ``python -m app.hosted.worker`` ran the worker
+    as ``__main__``, a second copy of this module, whose ``HandledJobFailure`` is not the class
+    the handlers import and raise. Every reviewed failure was then recorded as a retryable
+    ``internal_error``: a chapter the review rejected never counted against the chapter, and was
+    built, and paid for, again and again."""
+    import runpy
+    import sys
+
+    from app.hosted import jobs as jobs_module
+    from app.hosted import worker as worker_module
+
+    repository = FakeRepository(_claim())
+    for module in (jobs_module, worker_module):
+        monkeypatch.setattr(module, "PostgresWorkerRepository", lambda _dsn: repository)
+    monkeypatch.setenv("HOSTED_WORKER_DSN", "postgresql://unused.invalid/db")
+    monkeypatch.setattr(sys, "argv", ["worker", "--once", "--handler", f"{__name__}:_rejects"])
+    with pytest.raises(SystemExit) as stopped:
+        runpy.run_module("app.hosted.worker", run_name="__main__")
+    assert stopped.value.code == 0
+    assert repository.calls[-1][:2] == (
+        "fail", SanitizedFailure("grounding_rejected", retryable=False))
+
+
 def test_worker_claims_only_the_kinds_its_handler_runs() -> None:
     """The break it catches: a companion-only worker claiming extraction jobs it cannot run (and
     failing them), or a handler without ``kinds`` losing the claim of every kind."""
