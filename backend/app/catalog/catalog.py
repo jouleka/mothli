@@ -380,9 +380,12 @@ class Catalog:
     def get_read_map(self, book_id, *, incarnation):
         """{chapter: [(start, end), ...]} over every source, merged and in order."""
         with self._lock:
-            rows = self._conn.execute(
-                "SELECT atom,start_offset,end_offset FROM read_ranges "
-                "WHERE book_id=? AND incarnation=?", (book_id, incarnation)).fetchall()
+            return self._read_map(book_id, incarnation)
+
+    def _read_map(self, book_id, incarnation):
+        rows = self._conn.execute(
+            "SELECT atom,start_offset,end_offset FROM read_ranges "
+            "WHERE book_id=? AND incarnation=?", (book_id, incarnation)).fetchall()
         by_atom = {}
         for row in rows:
             by_atom.setdefault(row["atom"], []).append((row["start_offset"], row["end_offset"]))
@@ -549,6 +552,46 @@ class Catalog:
                 "SELECT turn_id FROM recollection_cursors WHERE conversation=? AND incarnation=?",
                 (book_id or "", incarnation)).fetchone()
         return row["turn_id"] if row else 0
+
+    def atlas_entries(self, book_id, window, edit=None, *, check_only=False):
+        """Read or replace an overlay under the same position and pass check."""
+        from app.atlas import visible_entries
+
+        scope = (book_id, window.incarnation, window.epoch)
+        with self._lock, self._conn:
+            self._conn.execute("BEGIN IMMEDIATE" if edit else "BEGIN")
+            state = self._conn.execute(
+                "SELECT bookmark FROM reading_state JOIN books USING(book_id) "
+                "WHERE book_id=? AND incarnation=? AND position_epoch=?", scope).fetchone()
+            if not state or state["bookmark"] < window.through:
+                raise ValueError("reading pass changed")
+            if window.mapped:
+                window.verify(self._read_map(book_id, window.incarnation))
+            if check_only:
+                return
+            position = (window.atom, window.offset)
+            rows = self._conn.execute(
+                "SELECT first_id,second_id,revision,ranges,fields FROM atlas_entries "
+                "WHERE book_id=? AND incarnation=? AND position_epoch=? "
+                "AND (atom,source_offset)<=(?,?) ORDER BY atom,source_offset,first_id,second_id",
+                (*scope, *position))
+            decoded = ({**row, "ranges": json.loads(row["ranges"]),
+                        "fields": json.loads(row["fields"])} for row in rows)
+            visible, write = visible_entries(decoded, window, edit)
+            if write:
+                first, second, revision, fields = write
+                key = (*scope, first, second, *position)
+                if not any(fields.values()):
+                    self._conn.execute(
+                        "DELETE FROM atlas_entries WHERE book_id=? AND incarnation=? "
+                        "AND position_epoch=? AND first_id=? AND second_id=? "
+                        "AND (atom,source_offset)<=(?,?)", key)
+                self._conn.execute(
+                    "INSERT INTO atlas_entries VALUES(?,?,?,?,?,?,?,?,?,?) "
+                    "ON CONFLICT DO UPDATE SET revision=excluded.revision, "
+                    "ranges=excluded.ranges,fields=excluded.fields",
+                    (*key, revision, json.dumps(window.held), json.dumps(fields)))
+            return visible
 
     def reset_position(self, book_id, *, expected_epoch):
         """Start a new reading pass without deleting memory or ingest receipts.

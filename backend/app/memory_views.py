@@ -91,13 +91,14 @@ def _coalesce_honorific_characters(characters, relationships):
     return merged_characters, merged_relationships
 
 
-def graph_payload(mem, eff):
+def graph_payload(mem, eff, *, aliases=None):
     """The people graph as of ``eff``: the ``GET /graph`` body."""
     v = mem.view(eff)
     chars = []
     for row in v.characters():
         character = dict(row)
-        character["aliases"] = [alias["surface_form"] for alias in v.aliases_of(row["entity_id"])]
+        character["aliases"] = (aliases.get(row["entity_id"], []) if aliases is not None else
+                                [a["surface_form"] for a in v.aliases_of(row["entity_id"])])
         chars.append(character)
     rels = [dict(r) for r in v.relationships()]
     chars, rels = _coalesce_honorific_characters(chars, rels)
@@ -133,7 +134,7 @@ def character_payload(mem, eff, entity_id):
             "related": _related(v, members, entity_roster(mem, eff))}
 
 
-def entity_roster(mem, eff):
+def entity_roster(mem, eff, *, aliases=None, events=None):
     """Everything story memory names as of ``eff`` (ADR 0063): the people exactly as ``/graph``
     shows them (honorific splits folded), then the places, groups and things.
 
@@ -148,13 +149,14 @@ def entity_roster(mem, eff):
     roster = [{**person, "listed": True, "members": [
         person["entity_id"], *(variant["entity_id"] for variant in
                                variants.get(person["entity_id"], []))]}
-              for person in graph_payload(mem, eff)["characters"]]
+              for person in graph_payload(mem, eff, aliases=aliases)["characters"]]
     tied = {end for edge in v.relationships() for end in (edge["src_entity"], edge["dst_entity"])}
     kept = {}
     for kind in _OTHER_KINDS:
         for row in v.entities_of_type(kind):
-            names = [row["canonical_name"],
-                     *(alias["surface_form"] for alias in v.aliases_of(row["entity_id"]))]
+            forms = (aliases.get(row["entity_id"], []) if aliases is not None else
+                     [a["surface_form"] for a in v.aliases_of(row["entity_id"])])
+            names = [row["canonical_name"], *forms]
             same = " ".join(fold_accents(word).casefold()
                             for word in _named_words(row["canonical_name"]))
             entry = kept.get((kind, same or row["entity_id"]))
@@ -172,7 +174,8 @@ def entity_roster(mem, eff):
             any(is_proper_word(word) for name in [entry["canonical_name"], *entry["aliases"]]
                 for word in _named_words(name))
             or not tied.isdisjoint(entry["members"])
-            or len(_event_ids(v, entry["members"])) >= 2)
+            or len(_event_ids(v, entry["members"]) if events is None else {
+                e for m in entry["members"] for e in events.get(m, ())}) >= 2)
     return roster
 
 

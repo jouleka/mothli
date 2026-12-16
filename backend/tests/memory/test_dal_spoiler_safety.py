@@ -216,6 +216,8 @@ def test_every_view_select_applies_the_filter(karamazov):
         v = mem.view(5)
         v.characters()
         v.relationships()
+        v.relationship_history()
+        v.roster_index()
         v.timeline()
         v.themes()
         v.chapter_summaries()

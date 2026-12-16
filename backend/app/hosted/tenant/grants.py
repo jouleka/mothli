@@ -38,6 +38,7 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "conversation_turns": frozenset({"SELECT", "INSERT", "DELETE"}),
     # ADR 0041 part 6: chapter notes (migration 0021). Companion jobs are inserted through the
     # existing grant on ``jobs``; the tenant role holds nothing on ``provider_pauses``.
+    "atlas_entries": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
     "chapter_notes": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
     # ADR 0041 part 7: what Mothli remembers about the reader (migration 0022). Recollect jobs
     # are inserted through the existing grant on ``jobs``.

@@ -75,7 +75,7 @@ STATES = ["new", "gift", "polar", "gift_ended", "polar_ended"]
 NOT_PAYING = {"new": None, "gift_ended": "plan", "polar_ended": "plan"}
 # What a reader's request could leave behind: none of it for a gated request.
 TRACES = ("cost_reservations", "cost_ledger", "jobs", "conversation_turns", "reader_plans",
-          "read_ranges", "reading_state")
+          "read_ranges", "reading_state", "atlas_entries")
 
 
 @pytest.fixture()
@@ -193,6 +193,12 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
         ("POST", f"/api/books/{book}/character/{uuid.uuid4()}/encounters",
          {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
                      "position_epoch": 0}}),
+        ("POST", f"/api/books/{book}/atlas",
+         {"anchor": {"atom": 1, "quote": line(1, 3), "prefix": "", "cfi": "place",
+                     "position_epoch": 0}}),
+        ("POST", f"/api/books/{book}/atlas/personal",
+         {"anchor": {"atom": 1, "quote": line(1, 3), "prefix": "", "cfi": "place",
+                     "position_epoch": 0}, "entity_id": str(uuid.uuid4()), "revision": 0}),
         ("POST", f"/api/books/{book}/mentions",
          {"anchor": {"atom": 1, "quote": line(1, 3), "prefix": "", "cfi": "place",
                      "position_epoch": 0}, "query": "lamp"}),
@@ -206,7 +212,7 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
 
 # What each gated route answers a reader past the gate (the stand-in story memory is empty, so a
 # person's card is unknown).
-PAST_THE_GATE = [200, 200, 404, 404, 200, 404, 200, 200, 200, 200, 200, 200]
+PAST_THE_GATE = [200, 200, 404, 404, 200, 404, 200, 404, 200, 200, 200, 200, 200, 200]
 
 
 def traces(dsn: str, owner: uuid.UUID) -> dict:

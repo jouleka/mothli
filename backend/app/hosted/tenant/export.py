@@ -59,6 +59,7 @@ IN_THE_COPY = {
     "bookmarks": "each book's file",
     "reader_preferences": "each book's file: how it looks on your screen",
     "conversation_turns": "each book's file (its chat) and home chat.json",
+    "atlas_entries": "each book’s file: private notes and corrections up to your place",
     "chapter_notes": "each book's file: Mothli's notes on the chapters you finished",
     "recollections": "what Mothli remembers.json",
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
@@ -453,8 +454,15 @@ class _Copy:
         notes = usable_notes(book_id, chapters, self._look)
         kept = [note for note in self._look.get_chapter_notes(book_id)
                 if note["version"] == VERSION and note["sentences"]]
+        from app.atlas import Window
+        window = Window(record["incarnation"], state["position_epoch"], point["atom"],
+                        point["offset"], held, min(state["bookmark"], state["read_through"]))
+        entries = self._catalog.atlas_entries(book_id, window)
         story = self._story(book_id, state, _manifest)
         return {
+            "private_atlas": [
+                {"entity_id": a, "together": b or None, **fields}
+                for (a, b), (_, fields) in entries.items() if any(fields.values())],
             **story,
             "where_you_are": {
                 "chapter": point["atom"],

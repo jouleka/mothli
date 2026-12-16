@@ -23,6 +23,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor, ReadBoundary
+from app.atlas import AtlasRequest, PersonalRequest, atlas
 from app.story_index import (
     EncountersRequest,
     MentionsRequest,
@@ -243,6 +244,28 @@ def graph(book_id: str, bookmark: int | None = _BM, catalog=Depends(get_catalog)
         return graph_payload(mem, eff)
 
 
+def _atlas(book_id, body, catalog, store, settings, worker, *, person=None):
+    try:
+        return atlas(str(book_id), body, catalog, settings, worker, store,
+                     person=person)
+    except LookupError as exc:
+        raise HTTPException(404, "unknown atlas entry") from exc
+    except (AtomSetMismatch, ValueError, RuntimeError) as exc:
+        raise HTTPException(409, "reading position or entry changed") from exc
+
+
+@router.post("/atlas")
+def story_atlas(book_id: str, body: AtlasRequest, catalog=Depends(get_catalog),
+                store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
+    return _atlas(book_id, body, catalog, store, settings, worker)
+
+
+@router.post("/atlas/personal")
+def personal_atlas(book_id: str, body: PersonalRequest, catalog=Depends(get_catalog),
+                   store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
+    return _atlas(book_id, body, catalog, store, settings, worker)
+
+
 @router.get("/entities")
 def entities(book_id: str, bookmark: int | None = _BM, catalog=Depends(get_catalog),
              store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
@@ -323,6 +346,8 @@ def character_encounters(book_id: str, entity_id: int, body: EncountersRequest,
                          catalog=Depends(get_catalog), store=Depends(get_store),
                          settings=Depends(get_settings), worker=Depends(get_worker)):
     """Where the pages read name someone or something, chapter by chapter (ADR 0063)."""
+    if body.atlas or body.bookmark is not None:
+        return _atlas(book_id, body, catalog, store, settings, worker, person=entity_id)
     eff, _, _ = _effective(book_id, body.anchor.atom, catalog, store, settings, worker)
     try:
         with store.book(book_id) as mem:

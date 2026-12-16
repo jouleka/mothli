@@ -476,7 +476,8 @@ class MemoryDB:
         """
         return _TransactionCtx(self)
 
-    def _select(self, table, cols, bookmark, where_extra="", params=(), order=""):
+    def _select(self, table, cols, bookmark, where_extra="", params=(), order="",
+                *, edge_history=False, projection_params=()):
         """THE funnel. Every view read passes through here; the spoiler clause is appended
         unconditionally. A read with bookmark=None is a programming error."""
         self._assert_in_session()
@@ -489,8 +490,16 @@ class MemoryDB:
         if table not in FACT_TABLES:
             raise ValueError(f"_select target {table!r} is not a fact table")
         clause = "book_id = ? AND revealed_at <= ? AND retracted_at IS NULL"
-        p = [self._book_id, bookmark]
-        if table in VALID_TIME_TABLES:
+        p = [*projection_params, self._book_id, bookmark]
+        if edge_history:
+            # The one historical projection. Keep the same reveal and retraction clauses,
+            # but allow earlier ties, with an end only when the end itself is already known.
+            if table != "edges":
+                raise ValueError("only edges have a history projection")
+            cols = ("src_entity,dst_entity,rel_type,label,revealed_at,"
+                    "CASE WHEN invalid_at <= ? THEN invalid_at END AS invalid_at")
+            p.insert(0, bookmark)
+        elif table in VALID_TIME_TABLES:
             clause += " AND (invalid_at IS NULL OR invalid_at > ?)"
             p.append(bookmark)
         if where_extra:
@@ -1070,6 +1079,40 @@ class BookmarkView:
         return self._sel("aliases", "surface_form, revealed_at",
                          where=f"entity_id = ? AND entity_id IN ({sub})",
                          params=[entity_id, *sp], order="revealed_at, alias_id")
+
+    def roster_index(self):
+        """One bounded query per table, independent of cast size."""
+        aliases, events, states = {}, {}, {}
+        sub, sp = self._vis_entities()
+        for row in self._sel("aliases", "entity_id,surface_form",
+                             where=f"entity_id IN ({sub})", params=sp,
+                             order="revealed_at,alias_id"):
+            aliases.setdefault(row["entity_id"], []).append(row["surface_form"])
+        for row in self._sel("entity_state", "entity_id,revealed_at,status_json",
+                             where=f"entity_id IN ({sub})", params=sp,
+                             order="revealed_at,state_id"):
+            states[row["entity_id"]] = row["revealed_at"], json.loads(row["status_json"])
+        # Membership rows have no retraction timestamp. Their parent events go through
+        # the ordinary validity funnel. An excluded or expired event never counts.
+        clause, excluded = self._content_clause()
+        for row in self._db._select(
+                "events", "event_id, (SELECT json_group_array(p.entity_id) "
+                "FROM event_participants p WHERE p.event_id=events.event_id "
+                "AND p.book_id=events.book_id AND p.revealed_at<=? "
+                f"AND p.entity_id IN ({sub})) AS members",
+                self.bookmark, clause.removeprefix(" AND "), excluded,
+                projection_params=[self.bookmark, *sp]):
+            for member in json.loads(row["members"]):
+                events.setdefault(member, set()).add(row["event_id"])
+        return aliases, events, states
+
+    def relationship_history(self):
+        sub, sp = self._vis_entities()
+        clause, excluded = self._content_clause()
+        return self._db._select(
+            "edges", "", self.bookmark,
+            f"src_entity IN ({sub}) AND dst_entity IN ({sub})" + clause,
+            [*sp, *sp, *excluded], "revealed_at, edge_id", edge_history=True)
 
     def relationships(self):
         sub, sp = self._vis_entities()

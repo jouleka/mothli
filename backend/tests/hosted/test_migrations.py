@@ -137,6 +137,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "annotations",
         "bookmarks",
         "audit_events",
+        "atlas_entries",
         "chapter_notes",
         "recollections",
         "recollection_cursors",

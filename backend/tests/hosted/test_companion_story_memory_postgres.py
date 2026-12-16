@@ -584,3 +584,74 @@ def test_the_story_atlas_is_bounded_by_each_readers_place_and_book(
         b_anchor["position_epoch"] = 0
         assert post("b", book_b, "/mentions",
                     {"anchor": b_anchor, "query": "Mara"}).status_code == 402
+
+
+@pytest.mark.parametrize("role", ["tenant", "superuser"])
+def test_private_atlas_is_bounded_isolated_and_versioned(role, tenant_dsn, database, tmp_path):
+    """Two copies of a shared edition. Verify owner predicates even with RLS bypassed."""
+    from tests.hosted.test_plans_postgres import gift
+
+    readers = {"a": uuid.uuid4(), "b": uuid.uuid4()}
+    with psycopg.connect(database) as conn:
+        for label, owner in readers.items():
+            conn.execute("INSERT INTO users (id,display_name) VALUES (%s,%s)", (owner, label))
+    give_the_plan(database, *readers.values())
+    dsn = tenant_dsn if role == "tenant" else database
+    with Shelf(dsn, readers, tmp_path, superuser=role == "superuser") as shelf:
+        a, b, ids = _readers_shelf(shelf, database, readers, participants=PARTICIPANTS,
+                                    receipts=(1, 2, 3, 4, 5))
+        at = {"atom": 4, "quote": "Corvus moved lamp 3 in part 2.", "prefix": "",
+              "position_epoch": 0, "cfi": "place"}
+        later = {**at, "atom": 5, "quote": "Vex moved lamp 2 in part 3."}
+
+        def post(reader="a", book=a, path="/atlas", anchor=at, **body):
+            csrf = shelf.as_reader(reader)
+            return shelf.client.post(f"/api/books/{book}{path}", json={"anchor": anchor, **body},
+                                     headers={CSRF_HEADER: csrf})
+
+        # A has read all of 4 in the past, but here we are on the third line.
+        early = post()
+        assert early.status_code == 200, early.text
+        assert early.headers["cache-control"] == "private, no-store"
+        assert early.json()["max_chapter"] == 3
+        assert [tie["label"] for tie in early.json()["relationships"]] == ["lives in"]
+        assert not any(word in early.text for word in ("Corvus", "Vex", "dreams", "Lampy"))
+        full = post(anchor=later).json()
+        assert full["max_chapter"] == 4
+        assert [(r["label"], r["invalid_at"]) for r in full["relationships"]] == [
+            ("lives in", None), ("walks with", None), ("blesses", None)]
+        assert full["relationships"][-1]["src_entity"] == ids["corvus"]
+        assert post(path=f"/character/{ids['corvus']}/encounters", atlas=True).status_code == 404
+        assert post(anchor=later, path=f"/character/{ids['corvus']}/encounters",
+                    atlas=True, bookmark=3).status_code == 404
+        # New notes do not alter the story or anybody else's view, even of the same ids.
+        edit = {"path": "/atlas/personal", "entity_id": ids["mara"], "revision": 0,
+                "nickname": "Corvus", "note": "my guess"}
+        assert post(**{**edit, "entity_id": ids["vex"]}).status_code == 404
+        assert post(**{**edit, "entity_id": str(uuid.uuid4())}).status_code == 404
+        written = post(**edit)
+        assert written.status_code == 200, written.text
+        mine = written.json()["personal"]
+        assert mine[0]["note"] == "my guess" and mine[0]["revision"] > 0
+        assert post(**edit).json()["personal"] == mine
+        assert post(**{**edit, "note": "other device"}).status_code == 409
+        assert post().json() == {**early.json(), "personal": mine}
+        assert post(anchor={**at, "quote": "Corvus moved lamp 1 in part 2."}).json() == early.json()
+        assert post(anchor=later, bookmark=3).json()["personal"] == []
+        assert post("b", b).json() == early.json()
+        assert post("b", a).status_code == post("b", str(uuid.uuid4())).status_code == 404
+        assert post("b", a, **edit).status_code == 404
+        assert post(anchor={**at, "position_epoch": 1}).status_code == 409
+        pair = {"path": "/atlas/personal", "entity_id": ids["hole"], "together": ids["mara"],
+                "hidden": True, "revision": 0, "description": "My own idea"}
+        saved = post(**pair).json()["personal"]
+        rev = next(item["revision"] for item in saved if item["together"])
+        restore = {**pair, "entity_id": ids["mara"], "together": ids["hole"],
+                   "hidden": False, "revision": rev, "description": ""}
+        assert "My own idea" not in post(**restore).text
+        assert post(**pair).status_code == 409
+        # Historical time travel must not move the place or disturb later results.
+        assert post(anchor=later).json()["relationships"] == full["relationships"]
+        assert "my guess" not in shelf.get("a", a, "/graph").text
+        gift(database, readers["a"], None)
+        assert post().status_code == post(**edit).status_code == 402

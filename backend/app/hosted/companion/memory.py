@@ -323,6 +323,32 @@ class SnapshotView:
         return [{"surface_form": row["surface_form"], "revealed_at": row["revealed_at"]}
                 for row in _ordered(rows, "revealed_at")]
 
+    def roster_index(self):
+        """Batch the visible names, participations and current states for the whole map."""
+        visible = {row["entity_id"] for row in self._visible_entities()}
+        aliases, events, states = {}, {}, {}
+        for row in _ordered(self._memory._aliases, "revealed_at"):
+            entity = row["entity_id"]
+            if entity in visible and self._shown(row) and row["retracted_at"] is None:
+                aliases.setdefault(entity, []).append(row["surface_form"])
+        for event in self._live_events():
+            for entity, chapter in event["participants"]:
+                if entity in visible and chapter <= self.bookmark:
+                    events.setdefault(entity, set()).add(event["event_id"])
+        for row in _ordered(self._memory._states, "revealed_at"):
+            entity = row["entity_id"]
+            if entity in visible and self._shown(row) and row["live"] and _valid(row, self.bookmark):
+                states[entity] = row["revealed_at"], _status(row["status"])
+        return aliases, events, states
+
+    def relationship_history(self):
+        """Bound a second time: the door clipped at the reader's place, not the scrubber."""
+        visible = {row["entity_id"] for row in self._visible_entities()}
+        return [{**row, "invalid_at": None if _valid(row, self.bookmark) else row["invalid_at"]}
+                for row in _ordered(self._memory._edges, "revealed_at")
+                if self._shown(row) and row["live"]
+                and row["src_entity"] in visible and row["dst_entity"] in visible]
+
     def relationships(self):
         """Edges valid at the bookmark between two visible entities. As locally, an edge's
         ``invalid_at`` is never handed out: when a tie ends is news about that later chapter."""

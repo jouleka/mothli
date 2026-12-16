@@ -214,7 +214,7 @@ def test_the_phonetic_key(word, key):
 def _memory(tmp_path, *, upto=99):
     """One book's memory; only rows revealed by ``upto`` when given (the same ids, as every
     later row is written after the earlier ones)."""
-    store = Store(data_dir=str(tmp_path))
+    store = Store(data_dir=str(tmp_path), trace=True)
     ids = {}
     with store.book("b", meta={"title": "B"}) as mem:
         for key, name, kind, at in [("mara", "Mara", "character", 1),
@@ -340,3 +340,22 @@ def test_mentions_keep_every_read_spelling_and_the_printed_phrase():
     found = name_mentions(chapters, manifest, held, anchor(1), "Mr. Darcy")
     assert found["matched"] == ["MR DARCY"]
     assert found["chapters"][0]["mentions"] == 1
+
+
+def test_atlas_listing_matches_the_bounded_roster_without_per_entity_queries(tmp_path):
+    from app.atlas import Window, world
+
+    store, ids = _memory(tmp_path)
+    with store.book("b") as mem:
+        for n in (1, 2, 3):
+            result = world(mem, Window("book", 0, n, 0, {}, n), n, None)
+            expected = entities_payload(mem, n)["entities"]
+            assert result["entities"] == expected
+        for i in range(500):
+            person = mem.add_entity(f"Somebody {i}", "character", revealed_at=1)
+            mem.add_alias(person, f"Alias {i}", 1)
+            mem.add_edge(person, ids["mara"], "other", "writes to", 1)
+        start = len(mem.executed_sql)
+        large = world(mem, Window("book", 0, 1, 0, {}, 1), 1, None)
+        assert len(large["relationships"]) == 501
+        assert 0 < len(mem.executed_sql) - start < 20

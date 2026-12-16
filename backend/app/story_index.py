@@ -35,6 +35,8 @@ _Before = Annotated[StrictInt, Field(ge=1, le=2**31 - 1)]
 
 
 class EncountersRequest(BaseModel):
+    atlas: bool = False
+    bookmark: Annotated[StrictInt, Field(ge=0, le=2**31 - 1)] | None = None
     model_config = ConfigDict(extra="forbid")
     anchor: ReadAnchor
     together: StrictInt | Annotated[str, Field(max_length=64)] | None = None
@@ -48,12 +50,13 @@ class MentionsRequest(BaseModel):
     before: _Before | None = None
 
 
-def encounter_cast(mem, eff, person, together=None):
+def encounter_cast(mem, eff, person, together=None, *, index=None):
     """What story memory gives an encounter history as of ``eff``: the roster, the entry asked for
     (an id folded into another stands for that one) and the one it is asked ``together`` with,
     and by chapter the summaries of the visible events they take part in (both of them, with
     ``together``), in story order. LookupError when either is not in the roster."""
-    roster = entity_roster(mem, eff)
+    roster = (entity_roster(mem, eff) if index is None else
+              entity_roster(mem, eff, aliases=index[0], events=index[1]))
     entry = _entry(roster, person)
     other = None if together is None else _entry(roster, together)
     if other is entry:

@@ -1374,3 +1374,137 @@ def test_bare_reaction_clarifies_without_model_calls_or_unread_claims(env, monke
     assert value["claims"] == value["citations"] == []
     assert "Corvus" not in str(value)
     assert c.post("/api/books/missing/ask", json={"question": "omg"}).status_code == 404
+
+
+def test_atlas_at_a_verified_page_and_at_a_past_chapter(env):
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = False
+    end = {"atom": 3, "quote": "Chapter III", "prefix": "", "cfi": "page", "position_epoch": 0}
+    earlier = {**end, "atom": 2, "quote": "Chapter II"}
+    path = f"/api/books/{book}/atlas"
+
+    def snapshot(anchor=end, **fields):
+        return client.post(path, json={"anchor": anchor, **fields})
+
+    with app.state.store.book(book) as mem:
+        group = mem.add_entity("The Guild", "faction", revealed_at=1)
+        key = mem.add_entity("brass key", "object", revealed_at=1)
+        aldric = next(row["entity_id"] for row in mem.view(1).characters()
+                      if row["canonical_name"] == "Aldric")
+        tie = mem.add_edge(aldric, group, "other", "visits", revealed_at=1)
+        mem.add_edge(group, key, "other", "keeps", revealed_at=1)
+        mem.add_state(group, 1, {"note": "A friendly guild."})
+    first = snapshot(bookmark=1)
+    assert first.status_code == 200, first.text
+    with app.state.store.book(book) as mem:
+        mem.replace_edge(tie, at=2, rel_type="allegiance", label="joins")
+        mem.add_alias(aldric, "Guild master", revealed_at=2)
+        mem.add_alias(group, "Watchers", revealed_at=3)
+        hidden = mem.add_entity("The Keeper", "character", revealed_at=3)
+        mem.add_edge(group, hidden, "love", "adoration", revealed_at=1)
+        mem.add_edge(group, key, "other", "throws away", revealed_at=3)
+    # Equality of the entire payload protects sizes, ordering and search aliases too.
+    assert first.json() == snapshot(bookmark=1).json()
+    assert first.json() == {**snapshot(earlier).json(), "max_chapter": 2}
+    assert all(r["invalid_at"] is None for r in first.json()["relationships"])
+    assert "joins" not in first.text and "Guild master" not in first.text
+    now = snapshot(bookmark=99)
+    assert now.json()["as_of_chapter"] == 2
+    assert [(r["label"], r["invalid_at"]) for r in now.json()["relationships"]
+            if r["dst_entity"] == group] == [("visits", 2), ("joins", None)]
+    assert not any(w in now.text for w in ("Keeper", "adoration", "throws away", "Watchers"))
+    assert snapshot({**end, "quote": "unknown"}).status_code == 409
+    assert snapshot({**end, "position_epoch": 1}).status_code == 409
+    assert snapshot(bookmark=-1).status_code == 422
+    assert snapshot(bookmark=False).status_code == 422
+    assert snapshot(bookmark=0).json()["entities"] == []
+    assert snapshot({**earlier, "atom": 1, "quote": "Chapter I"}).json()["relationships"] == []
+    detail = f"/api/books/{book}/character/{aldric}/encounters"
+    assert [c["atom"] for c in client.post(detail, json={
+        "anchor": end, "atlas": True, "bookmark": 1}).json()["chapters"]] == [1]
+
+
+def test_atlas_private_changes_and_unread_gaps(env):
+    client, book, app, _ = env
+    settings = app.state.settings
+    settings.reader_read_map = settings.reader_page_context = True
+    anchor = {"atom": 3, "quote": "Chapter III", "prefix": "", "cfi": "page", "position_epoch": 0}
+    path = f"/api/books/{book}/atlas"
+    catalog = app.state.catalog
+    incarnation = catalog.get_book(book)["incarnation"]
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+    before = catalog.get_state(book)
+    known = client.post(path, json={"anchor": anchor}).json()
+    assert known["as_of_chapter"] == 2
+    person = next(e for e in known["entities"] if e["name"] == "Aldric")
+    write = {"anchor": anchor, "entity_id": person["entity_id"], "revision": 0,
+             "note": "He may be spying", "nickname": "Kit", "incorrect": True,
+             "description": "my correction"}
+    saved = client.post(path + "/personal", json=write)
+    assert saved.status_code == 200, saved.text
+    assert {**saved.json(), "personal": []} == known
+    assert catalog.get_state(book) == before
+    assert client.post(path + "/personal", json={**write, "note": "lost update"}).status_code == 409
+    assert client.post(path, json={"anchor": anchor, "bookmark": 1}).json()["personal"] == []
+    assert client.post(path + "/personal", json={**write, "bookmark": 1}).status_code == 422
+    assert client.post(path + "/personal", json={**write, "nickname": "x" * 81}).status_code == 422
+    # A skipped line in a "finished" chapter (over 80% read plus ending).
+    catalog.clear_read_map(book, atom=2)
+    for a, b in ((0, 50), (56, 100000)):
+        catalog.add_read_range(book, incarnation=incarnation, atom=2, start=a, end=b, source="read")
+    now = client.post(path, json={"anchor": anchor}).json()
+    assert now["max_chapter"] == 1 and now["personal"] == []
+    assert "Berenice" not in str(now)
+    catalog.clear_read_map(book, atom=1)
+    assert client.post(path, json={"anchor": anchor}).json()["max_chapter"] == 0
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+    assert client.post(path, json={"anchor": anchor}).json() == saved.json()
+    catalog.reset_position(book, expected_epoch=0)
+    catalog.set_bookmark(book, 2)
+    assert client.post(path + "/personal", json=write).status_code == 409
+    anchor["position_epoch"] = 1
+    assert client.post(path, json={"anchor": anchor}).json() == known
+
+
+def test_atlas_rejects_an_unread_race_during_a_write(env, monkeypatch):
+    from app import atlas
+
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = app.state.settings.reader_page_context = True
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+    anchor = {"atom": 3, "quote": "Chapter III", "prefix": "", "cfi": "page", "position_epoch": 0}
+    path = f"/api/books/{book}/atlas"
+    read = client.post(path, json={"anchor": anchor}).json()
+    old = atlas.world
+
+    def race(*args, **kwargs):
+        result = old(*args, **kwargs)
+        app.state.catalog.clear_read_map(book, atom=1)
+        return result
+
+    with monkeypatch.context() as patch:
+        patch.setattr(atlas, "world", race)
+        write = {"anchor": anchor, "entity_id": read["entities"][0]["entity_id"],
+                 "revision": 0, "note": "Should not survive"}
+        assert client.post(path + "/personal", json=write).status_code == 409
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+    assert client.post(path, json={"anchor": anchor}).json() == read
+
+
+def test_private_atlas_keeps_a_note_as_an_honorific_is_folded(env):
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = False
+    with app.state.store.book(book) as mem:
+        old = mem.add_entity("Father Henry", "character", revealed_at=1)
+        current = mem.add_entity("Henry", "character", revealed_at=2)
+    path = f"/api/books/{book}/atlas"
+    at = {"atom": 2, "quote": "Chapter II", "prefix": "", "cfi": "page", "position_epoch": 0}
+    later = {**at, "atom": 3, "quote": "Chapter III"}
+    write = {"anchor": at, "entity_id": old, "revision": 0, "note": "private thought"}
+    first = client.post(path + "/personal", json=write).json()["personal"][0]
+    assert first["entity_id"] == old
+    moved = client.post(path, json={"anchor": later}).json()["personal"][0]
+    assert moved == {**first, "entity_id": current}
+    edited = client.post(path + "/personal", json={**moved, "anchor": later, "note": "new idea"})
+    assert edited.json()["personal"][0]["note"] == "new idea"
+    assert client.post(path, json={"anchor": at}).json()["personal"] == [first]
