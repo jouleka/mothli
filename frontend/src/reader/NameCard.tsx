@@ -89,9 +89,10 @@ export function NameCard({
   const { world } = useAtlas(sceneLookup);
   const mine = world?.personal(person.entity_id);
   const name = detail?.name ?? person.canonical_name;
-  const aliases = mine?.hidden ? [] : (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
+  const verified = !sceneLookup?.atlas || !!world;
+  const aliases = !verified || mine?.hidden ? [] : (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
   const met = detail?.first_seen ?? person.revealed_at;
-  const ties = (detail?.ties ?? []).filter(t => !world?.personal(person.entity_id, t.entity_id)?.hidden).slice(0, 3);
+  const ties = !verified ? [] : (detail?.ties ?? []).filter(t => !world?.personal(person.entity_id, t.entity_id)?.hidden).slice(0, 3);
   const short = calledAs || (name.split(/\s+/)[0] ?? name);
   const type = detail?.type ?? person.type;
   const isPerson = !type || type === "character";

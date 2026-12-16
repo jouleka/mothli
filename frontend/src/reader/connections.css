@@ -6,6 +6,11 @@
   }
   .mr .lp-companion.mothli-conversation--embedded:has(.ink) { margin-block: 16px; }
 }
+/* The map leaves a narrower book column even on a full-width laptop. */
+.mr .reader-footer.mr-bottom { container: book-footer / inline-size; }
+@container book-footer (max-width: 38rem) {
+  .mr .mr-time { display: none; }
+}
 .ink, .ink *, .ink-entry, .ink-launch { box-sizing: border-box; }
 .ink {
   outline: none; color: var(--m-ink); font: 400 .9375rem/1.5 var(--m-ui);

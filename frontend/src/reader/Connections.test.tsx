@@ -21,9 +21,9 @@ const earlier: Atlas = {
   max_chapter: 10, as_of_chapter: 4, entities: [person(1, "Emma"), person(2, "Frank")],
   relationships: [{ ...latest.relationships[0], invalid_at: null }], personal: [],
 };
-function Page({ scope = "reader", load }: { scope?: string; load: NonNullable<SceneLookup["atlas"]> }) {
+function Page({ scope = "reader", position = scope, load }: { scope?: string; position?: string; load: NonNullable<SceneLookup["atlas"]> }) {
   const lookup: SceneLookup = {
-    scope, atlas: load, find: vi.fn(), open: vi.fn(), locate: vi.fn(),
+    scope: position, atlas: load, find: vi.fn(), open: vi.fn(), locate: vi.fn(),
     history: async () => ({ chapters: [], next: null, first: null }),
   };
   const current = useAtlas(lookup);
@@ -116,4 +116,49 @@ test("a 300-person neighborhood has six branches at a time, plus the list and na
   fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Visitor 299" } });
   press(/Visitor 299/);
   expect(screen.getByRole("heading", { name: "Visitor 299" })).toBeTruthy();
+});
+
+test("a reflow rechecks access before restoring the same draft and a new reader starts fresh", async () => {
+  const page = render(<Page load={async () => latest} />);
+  await screen.findByText("2 moments");
+  press("My take");
+  fireEvent.change(screen.getByLabelText("Nickname"), { target: { value: "My draft" } });
+  let finish!: (a: Atlas) => void;
+  page.rerender(<Page position="resized" load={() => new Promise(resolve => { finish = resolve; })} />);
+  expect(screen.queryByDisplayValue("My draft")).toBeNull();
+  await act(async () => finish(latest));
+  expect(screen.getByDisplayValue("My draft")).toBeTruthy();
+  expect(screen.queryByText("Delete my edits")).toBeNull();
+  page.rerender(<Page scope="someone else" load={async () => latest} />);
+  await screen.findByText("2 moments");
+  press("My take");
+  expect(screen.queryByDisplayValue("My draft")).toBeNull();
+});
+
+test("a save completing after Back leaves the reader in Find", async () => {
+  let finish!: (a: Atlas) => void;
+  render(<Page load={async (_, __, edit) => edit ? new Promise(resolve => { finish = resolve; }) : latest} />);
+  await screen.findByText("2 moments");
+  press("My take");
+  press("Save");
+  press("Back");
+  press("Find");
+  await act(async () => finish(latest));
+  expect(screen.getByRole("searchbox")).toBeTruthy();
+  expect(screen.queryByText("Saved privately")).toBeNull();
+});
+
+test("losing the last filtered branch leaves other visible ties reachable", async () => {
+  const data = { ...latest, relationships: [...latest.relationships,
+    { ...latest.relationships[1], src_entity: 3, rel_type: "family" }] };
+  render(<Page load={async (_, __, edit) => edit ? { ...data, personal: [edit] } : data} />);
+  await screen.findByText("2 moments");
+  fireEvent.change(screen.getByLabelText("Filter connections"), { target: { value: "family" } });
+  press(/Connection details/);
+  press("My take");
+  fireEvent.click(screen.getByLabelText("Hide this connection"));
+  press("Save");
+  await screen.findByText("Saved privately");
+  press("Back");
+  expect(screen.getByText("2 moments")).toBeTruthy();
 });

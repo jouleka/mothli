@@ -311,6 +311,7 @@ function ReadPages({ query, lookup, bookmark }: { query: string; lookup: SceneLo
   );
 }
 
+const CAST_BATCH = 24;
 const KINDS = new Set<string>(STORY_KINDS.map((kind) => kind.type));
 const byMet = (a: StoryEntity, b: StoryEntity) => a.first_seen - b.first_seen || byId(a.entity_id, b.entity_id);
 
@@ -340,6 +341,8 @@ export function PeoplePanel({
   const atlas = useAtlas(sceneLookup, refresh);
   const [connections, open] = useState<"map" | "edit" | null>(initialConnections ? "map" : null);
   useEffect(() => { if (initialConnections) open("map"); }, [initialConnections]);
+  const direct = !!(initialConnections && connections && sceneLookup?.atlas);
+  const [limit, setLimit] = useState(CAST_BATCH);
   const [entities, setEntities] = useState<StoryEntity[] | null>(null);
   const [asOf, setAsOf] = useState<number | null>(null);
   const [failed, setFailed] = useState(false);
@@ -357,6 +360,7 @@ export function PeoplePanel({
   const shownFor = useRef("");
   useEffect(() => {
     let live = true;
+    if (direct) return;
     if (shownFor.current !== `${bookId}:${bookmark}`) setEntities(null);
     shownFor.current = `${bookId}:${bookmark}`;
     setFailed(false);
@@ -372,9 +376,9 @@ export function PeoplePanel({
     return () => {
       live = false;
     };
-  }, [bookId, bookmark, refresh]);
+  }, [bookId, bookmark, refresh, direct]);
   useEffect(() => {
-    if (selected == null) return;
+    if (direct || selected == null) return;
     let live = true;
     setDetail(null);
     setDetailFailed(false);
@@ -385,17 +389,24 @@ export function PeoplePanel({
     return () => {
       live = false;
     };
-  }, [bookId, bookmark, selected]);
+  }, [bookId, bookmark, selected, direct]);
 
-  const sorted = useMemo(() => [...(entities ?? [])].sort(byMet), [entities]);
+  // A pending or failed private layer must not briefly resurface hidden aliases.
+  const verified = !sceneLookup?.atlas || !!atlas.world;
+  const sorted = useMemo(() => {
+    if (direct) return [];
+    const entries = [...(entities ?? [])].sort(byMet);
+    if (atlas.world) return entries.map(atlas.world.searchable);
+    return verified ? entries : entries.map(e => ({ ...e, aliases: [] }));
+  }, [entities, direct, verified, atlas.world]);
   const kinds = STORY_KINDS.filter((item) => sorted.some((entry) => entry.type === item.type));
   const shownKind = kinds.find((item) => item.type === kind) ?? kinds[0];
   const others = kinds.some((item) => item.type !== "character");
-  const matches = useMemo(() => searchEntities(atlas.world ? sorted.map(atlas.world.searchable) : sorted, query), [atlas.world, sorted, query]);
+  const matches = useMemo(() => query.trim() ? searchEntities(sorted, query) : [], [sorted, query]);
   const people = sorted.filter((entry) => isPerson(entry.type));
 
   if (connections && sceneLookup?.atlas) return <Connections
-    key={JSON.stringify([sceneLookup.scope, bookmark, selected])} current={atlas} lookup={sceneLookup} start={selected}
+    key={JSON.stringify([sceneLookup.navigationScope ?? sceneLookup.scope, bookmark, selected])} current={atlas} lookup={sceneLookup} start={selected}
     chapterName={chapterName} editing={connections === "edit"} exit={() => open(null)} />;
 
   if (selected != null) {
@@ -407,11 +418,12 @@ export function PeoplePanel({
     const groups = new Map<string, Character["ties"]>();
     for (const tie of detail?.ties ?? []) {
       const correction = atlas.world?.personal(selected, tie.entity_id);
-      if (correction?.hidden) continue;
+      if (!verified || correction?.hidden) continue;
       const label = groupLabel(tie.rel_type);
       groups.set(label, [...(groups.get(label) ?? []), tie]);
     }
-    const related = person ? [] : (detail?.related ?? []).filter((item) => people.some((entry) => entry.entity_id === item.entity_id));
+    const related = person || !verified ? [] : (detail?.related ?? []).filter(item =>
+      !atlas.world?.personal(selected, item.entity_id)?.hidden && people.some(entry => entry.entity_id === item.entity_id));
     const sceneKey = `${sceneLookup?.scope}|${selected}|${bookmark}`;
     const firstScene = first?.key === sceneKey ? first.scene : null;
     const met = (chapterName(detail?.first_seen ?? 0) ?? `chapter ${detail?.first_seen}`).toLowerCase();
@@ -439,7 +451,7 @@ export function PeoplePanel({
               <EntityAvatar id={detail.entity_id} name={name} type={type} size={64} />
               <div>
                 <h3 className="lp-voice">{name}</h3>
-                {!mine?.hidden && detail.aliases.length > 0 && <p className="memory-aliases">Also called {detail.aliases.slice(0, 4).join(", ")}</p>}
+                {verified && !mine?.hidden && detail.aliases.length > 0 && <p className="memory-aliases">Also called {detail.aliases.slice(0, 4).join(", ")}</p>}
                 <p className="memory-met">
                   {firstScene ? <button type="button" onClick={() => openFirst(firstScene)}>{metLine}</button> : metLine}
                 </p>
@@ -453,7 +465,7 @@ export function PeoplePanel({
             {!mine?.hidden && person && atlas.world?.entities.get(selected)?.note && (
               <p className="memory-intro lp-voice">{atlas.world.entities.get(selected)?.note}</p>
             )}
-            {!mine?.hidden && !person && detail.note && <p className="memory-intro lp-voice">Last I noted: {detail.note}</p>}
+            {verified && !mine?.hidden && !person && detail.note && <p className="memory-intro lp-voice">Last I noted: {detail.note}</p>}
             <button type="button" className="lp-lamp-button memory-ask" onClick={() => onAsk(name, type)}>
               <Moth mood="curious" size={22} glow={false} />
               Ask Mothli about {person ? shortName(name) : name}
@@ -480,7 +492,8 @@ export function PeoplePanel({
               </section>
             )}
             {groups.size === 0 ? (
-              person && <p className="memory-empty-line">No visible connections here.</p>
+              !verified ? <p className="memory-empty-line">{atlas.error ?? "Checking your connections…"}</p> :
+                person && <p className="memory-empty-line">No visible connections here.</p>
             ) : (
               [...groups.entries()].map(([label, ties]) => (
                 <section className="memory-ties" key={label} aria-label={label}>
@@ -522,12 +535,12 @@ export function PeoplePanel({
       {sceneLookup?.atlas && <button className="ink-launch" onClick={() => open("map")}>
         <Moth size={32} mood="curious" glow={false} /> Connections <Icon name="arrowRight" size={18} />
       </button>}
-      <MemorySearch label={others ? "Find a person, place or thing" : "Find a person"} value={query} onChange={setQuery} />
+      <MemorySearch label={others ? "Find a person, place or thing" : "Find a person"} value={query} onChange={text => { setQuery(text); setLimit(CAST_BATCH); }} />
       {others && (
         <div className="memory-chips memory-kinds" role="group" aria-label="Kinds in your cast">
           {kinds.map((item) => (
             <button type="button" key={item.type} aria-pressed={!typing && item === shownKind}
-              onClick={() => { setKind(item.type); setQuery(""); }}>
+              onClick={() => { setKind(item.type); setQuery(""); setLimit(CAST_BATCH); }}>
               {item.chip}
             </button>
           ))}
@@ -546,7 +559,7 @@ export function PeoplePanel({
       ) : (
         <ul className="memory-people memory-collection"
           aria-label={typing && others ? "Names that match" : shownKind.type === "character" ? "People you’ve met" : `${shownKind.chip} so far`}>
-          {rows.map(({ entity, via }) => (
+          {rows.slice(0, limit).map(({ entity, via }) => (
             <li key={entity.entity_id}>
               <button type="button" onClick={() => setSelected(entity.entity_id)}>
                 {entity.first_seen >= bookmark && <span className="memory-new">New</span>}
@@ -565,6 +578,9 @@ export function PeoplePanel({
           {rows.length === 0 && <li className="memory-empty-line">Nobody by that name yet.</li>}
         </ul>
       )}
+      {rows.length > limit && <button className="plain" onClick={() => setLimit(n => n + CAST_BATCH)}>
+        More names · {rows.length - limit} left
+      </button>}
     </div>
   );
 }

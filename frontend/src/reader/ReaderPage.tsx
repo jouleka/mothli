@@ -721,6 +721,7 @@ export function ReaderPage({
   };
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
     scope: JSON.stringify([sceneScope, readVersion, offlineOwner]),
+    navigationScope: JSON.stringify([replyScope, currentAnchor.atom]),
     exploring: setExploring,
     atlas: async (signal, bookmark, edit) => api.atlas(bookId, readPlace(), signal, bookmark, edit),
     find: async (person, signal, at) => {

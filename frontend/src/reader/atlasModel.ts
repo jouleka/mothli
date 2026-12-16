@@ -13,8 +13,10 @@ export function indexAtlas(atlas: Atlas) {
   const entities = new Map(atlas.entities.map(e => [e.entity_id, e]));
   const personal = (id: EntityId, other: EntityId | null = null) => marks.get(pair(id, other));
   const searchable = (e: StoryEntity) => {
-    const nick = personal(e.entity_id)?.nickname;
-    return nick ? { ...e, aliases: [...e.aliases, nick] } : e;
+    const mark = personal(e.entity_id);
+    if (!mark?.hidden && !mark?.nickname) return e;
+    const aliases = mark.hidden ? [] : e.aliases;
+    return { ...e, aliases: mark.nickname ? [...aliases, mark.nickname] : aliases };
   };
   const neighborhood = (id: EntityId) => {
     const groups = new Map<EntityId, AtlasTie[]>();

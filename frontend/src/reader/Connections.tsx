@@ -21,16 +21,22 @@ export function Margin({ mark }: { mark?: PencilMark }) {
   </div>;
 }
 
-function Editor({ mark, save, cancel, reload }: {
+function Editor({ mark, draft, save, cancel, reload, remember: set, saved }: {
+  draft: PencilMark;
+  remember(draft: PencilMark): void; saved(): void;
   mark: PencilMark; save: (value: PencilMark) => Promise<void>; cancel(): void; reload(): void;
 }) {
-  const [draft, set] = useState(mark);
+  const mounted = useRef(false);
+  useLayoutEffect(() => {
+    mounted.current = true;
+    return () => { mounted.current = false; };
+  }, []);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const submit = async (value: PencilMark) => {
     if (busy) return;
     setBusy(true);
-    try { await save(value); cancel(); }
+    try { await save(value); if (mounted.current) saved(); }
     catch (reason) { setError(failure(reason)); setBusy(false); }
   };
   const pair = draft.together != null;
@@ -160,8 +166,12 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
   }, [lookup.exploring]);
   const [stack, setStack] = useState<{ id: EntityId; pair: EntityId | null; page: number; kind: string }[]>([]);
   const [at, seek] = useState<number>();
-  const [snapshot, showPast] = useState<{ at: number; data: Atlas }>();
-  const past = snapshot?.at === at ? snapshot?.data : undefined;
+  const [snapshot, showPast] = useState<{ at: number; scope: string; data: Atlas }>();
+  const past = snapshot && snapshot.at === at && snapshot.scope === lookup.scope && current.atlas
+    ? snapshot.data : undefined;
+  // Keep only unsaved input across a reflow. The new page must authorize the
+  // same subject and revision before it can be displayed again.
+  const [draft, remember] = useState<PencilMark>();
   const [error, fail] = useState("");
   const [mode, setMode] = useState<Mode>(editing ? "edit" : "map");
   const [other, choose] = useState<EntityId | null>(null);
@@ -196,11 +206,16 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
   const visible = branches.filter(b => !b.mark?.hidden);
   const hidden = branches.filter(b => b.mark?.hidden);
   const selected = branches.find(b => b.entity.entity_id === other);
-  const filtered = visible.filter(b => !kind || kind === b.entity.type || (kind === "family" && b.current?.rel_type === kind));
+  const hasFamily = visible.some(b => b.current?.rel_type === "family");
+  const kinds = STORY_KINDS.filter(k => visible.some(b => b.entity.type === k.type));
+  const activeKind = (kind === "family" ? hasFamily : kinds.some(k => k.type === kind)) ? kind : "";
+  const filtered = visible.filter(b => !activeKind || activeKind === b.entity.type ||
+    (activeKind === "family" && b.current?.rel_type === activeKind));
   const offset = page * PAGE >= filtered.length ? 0 : page * PAGE;
   const mark = focus && world?.personal(focus.entity_id, other);
   const move = (next: Mode, to: EntityId | null = null) => {
-    if (to != null && !stack.length) pin(id);
+    if ((to != null || next === "edit") && !stack.length) pin(id);
+    remember(undefined);
     setMode(next); choose(to); announce(false);
   };
   const reset = () => { turn(0); filter(""); move("map"); };
@@ -213,17 +228,17 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
     } else reset();
   };
   useEffect(() => {
-    if (at == null) return;
+    if (at == null || !current.atlas) return;
     const controller = new AbortController();
     const timer = setTimeout(() => {
       lookup.atlas!(controller.signal, at).then(data => {
         if (controller.signal.aborted) return;
         if (data.as_of_chapter > at || data.max_chapter !== max) fail("Your place changed. Reload your connections.");
-        else showPast({ at, data });
+        else showPast({ at, scope: lookup.scope, data });
       }, reason => { if (!controller.signal.aborted) fail(failure(reason)); });
     }, 140);
     return () => { clearTimeout(timer); controller.abort(); };
-  }, [at, max]);
+  }, [at, max, lookup.scope, current.atlas]);
   useLayoutEffect(() => {
     const body = top.current?.closest(".lp-companion-body");
     if (body) body.scrollTop = 0;
@@ -242,6 +257,9 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
   const inPast = at != null;
   const detail = mode === "detail" && !!target;
   const edit = () => move("edit", other);
+  const retained = draft && draft.entity_id === (mark?.entity_id ?? id) &&
+    draft.together === (mark?.together ?? other) && draft.revision === (mark?.revision ?? 0);
+  const closeEditor = () => { remember(undefined); setMode(other == null ? "map" : "detail"); };
   return <div className="ink" role="region" aria-label="Connections" tabIndex={-1} ref={top}>
     <div className="ink-bar ink-top">
       <button onClick={back}><Icon name="arrowLeft" size={17} />{mode === "map" && !stack.length ? (start != null ? "Card" : "Cast") : "Back"}</button>
@@ -265,9 +283,10 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
         {world.entities.size > 0 && <button onClick={() => move("find")}>Explore the cast</button>}
       </div> : mode === "edit" ? <>
         <h3>{focus.name}{target && " & " + target.name}</h3>
-        <Editor mark={mark ?? blank(focus.entity_id, other)} reload={() => { current.reload(); reset(); }}
-          save={async value => { await current.save(value); announce(true); }}
-          cancel={() => { setMode(other == null ? "map" : "detail"); }} />
+        {other != null && !target ? <p>No connection recorded at this point.</p> :
+          <Editor mark={mark ?? blank(focus.entity_id, other)} draft={retained ? draft : mark ?? blank(focus.entity_id, other)}
+            remember={remember} reload={() => { current.reload(); reset(); }}
+            save={current.save} saved={() => { closeEditor(); announce(true); }} cancel={closeEditor} />}
       </> : mode === "hidden" ? <>
         <h3>Hidden connections</h3>
         {hidden.map(b => <button className="ink-result" key={b.entity.entity_id} onClick={() => move("detail", b.entity.entity_id)}>{b.entity.name}</button>)}
@@ -283,10 +302,10 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
         </> : <>
           <div className="ink-bar ink-tools">
             <button onClick={() => move("find")}><Icon name="search" size={16} /> Find</button>
-            <select value={kind} aria-label="Filter connections" onChange={e => { filter(e.target.value); turn(0); }}>
+            <select value={activeKind} aria-label="Filter connections" onChange={e => { filter(e.target.value); turn(0); }}>
               <option value="">All ties ({visible.length})</option>
-              {visible.some(b => b.current?.rel_type === "family") && <option value="family">Family</option>}
-              {STORY_KINDS.filter(k => visible.some(b => b.entity.type === k.type)).map(k =>
+              {hasFamily && <option value="family">Family</option>}
+              {kinds.map(k =>
                 <option key={k.type} value={k.type}>{k.chip}</option>)}
             </select>
             <button onClick={() => setList(!list)}>{list ? "Map" : "List"}</button>
@@ -295,9 +314,9 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
             <small>{kindOf(focus)} · First seen in {chapter(focus.first_seen)}</small>
             {!mark?.hidden && focus.note && <p>{focus.note}</p>}
           </div>
-          <Tree key={JSON.stringify([id, at, kind, offset])} focus={focus} world={world}
+          <Tree key={JSON.stringify([id, at, activeKind, offset])} focus={focus} world={world}
             branches={filtered.slice(offset, offset + PAGE)} visit={visit} inspect={next => move("detail", next)} list={list} />
-          {!filtered.length && <p>{kind ? "No matches." : "No visible connections at this point."}</p>}
+          {!filtered.length && <p>{activeKind ? "No matches." : "No visible connections at this point."}</p>}
           {filtered.length > PAGE && <div className="ink-bar ink-pages">
             <button disabled={!offset} onClick={() => turn(page - 1)}>Previous</button>
             <small aria-live="polite">{offset + 1}–{Math.min(filtered.length, offset + PAGE)} of {filtered.length}</small>
@@ -313,7 +332,7 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
           </div>
         </>}
         {(mode !== "detail" || target) && lookup.history && lookup.locate && <section className="memory-history">
-          <SceneChapters key={JSON.stringify([at, id, other])} lookup={lookup} bookmark={at ?? max}
+          <SceneChapters key={JSON.stringify([lookup.scope, at, id, other])} lookup={lookup} bookmark={at ?? max}
             introduction={(chapters, open) => <>
               {detail && !mark?.hidden && (selected?.history.length ? <ol className="ink-history">
                 {[...selected.history].reverse().map((tie, i) => {

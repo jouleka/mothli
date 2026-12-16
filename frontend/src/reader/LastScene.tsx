@@ -19,6 +19,8 @@ export type SceneTrail = SceneTrailPage & { at: number };
  * (or a server) that does not have them. */
 export type SceneLookup = {
   scope: string;
+  /** Stable during a same-chapter reflow. Data is always keyed by the exact scope. */
+  navigationScope?: string;
   exploring?(active: boolean): void;
   atlas?(signal: AbortSignal, bookmark?: number, edit?: PencilMark): Promise<Atlas>;
   find(person: EntityId, signal: AbortSignal, at?: ReadAnchor): Promise<LocatedScene | null>;
