@@ -36,14 +36,9 @@ COMPANION_KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "pass
 UNPAID_KINDS = frozenset({"passage_index"})
 PAUSABLE_PROVIDERS = frozenset({"typesafe", "openai-compatible", "anthropic"})
 PAUSE_REASONS = frozenset({"no_credits", "unauthorized"})
-# The failures of a story-memory run that the chapter itself causes (ADR 0042 section 2): each
-# counts against the chapter, paid or not, and the job asks for the chapter's next run at once.
+# The failures of a story-memory run that the chapter itself causes (ADR 0042 section 2): two
+# failed runs of the same chapter with one of these make the next run keep it unremembered.
 CHAPTER_FAILURES = frozenset({"grounding_rejected", "invalid_model_output"})
-# The failures of a run that paid on a chapter which do not count against it (ADR 0061, amended
-# 2026-12-16): the writer's account refused or unreachable, a call refused for a cap, a book
-# stopped before anything was asked. Every other failed run that paid counts, whatever raised.
-NOT_THE_CHAPTERS = frozenset({"provider_rejected", "provider_unavailable", "budget_exceeded",
-                              "too_many_unremembered"})
 
 _WORKER_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$")
 _FAILURE_CODES = frozenset(
@@ -334,9 +329,7 @@ class PostgresWorkerRepository(PassageSetWrites):
     ) -> None:
         """Put a job back to wait. A companion job whose owner, kind and book already has a job
         waiting is cancelled instead: the waiting one does the same work from the rows as they
-        are then (ADR 0041 section 5), and only one may wait. The waiting one takes over the
-        attempts already made at that work, so a reader's activity, which keeps a job waiting,
-        never starts them again from nothing (the 2026-12-15 incident, ADR 0061 amended)."""
+        are then (ADR 0041 section 5), and only one may wait."""
         error = None if failure is None else psycopg.types.json.Jsonb(failure.as_json())
         pending = (
             """
@@ -356,18 +349,6 @@ class PostgresWorkerRepository(PassageSetWrites):
             return
         except psycopg.errors.UniqueViolation:
             pass
-        conn.execute(
-            """
-            UPDATE public.jobs AS waiting
-            SET attempt_count=GREATEST(waiting.attempt_count,
-                                       LEAST(waiting.max_attempts,done.attempt_count))
-            FROM public.jobs AS done
-            WHERE done.owner_id=%s AND done.id=%s AND waiting.id<>done.id
-              AND waiting.owner_id=done.owner_id AND waiting.kind=done.kind
-              AND waiting.book_id IS NOT DISTINCT FROM done.book_id AND waiting.state='pending'
-            """,
-            (owner_id, job_id),
-        )
         conn.execute(
             """
             UPDATE public.jobs
@@ -832,11 +813,7 @@ class PostgresWorkerRepository(PassageSetWrites):
         migration 0033 lets one leased or running job hold at a time, across every reader.
         Raises ``ChapterTaken`` when another job holds it (nothing is changed). Returns how many
         runs of any reader failed on that chapter of that edition for a reason the chapter causes
-        (``CHAPTER_FAILURES``) or, once their job paid (``note_paid``), for any reason but those
-        in ``NOT_THE_CHAPTERS``: every failed attempt counts, whatever raised, including the
-        attempts of a job cancelled in favour of a waiting one.
-        A run that lost its lease or was cancelled has no failed attempt and is not counted.
-        Fenced by the job's lease, like every post-claim mutation."""
+        (``CHAPTER_FAILURES``). Fenced by the job's lease, like every post-claim mutation."""
         if claim.kind != "story_memory" or claim.book_id is None:
             raise ValueError("only a story-memory job names a chapter")
         if not isinstance(ordinal, int) or isinstance(ordinal, bool) or ordinal < 1:
@@ -861,39 +838,27 @@ class PostgresWorkerRepository(PassageSetWrites):
                 raise ChapterTaken("another run holds this chapter") from None
             return conn.execute(
                 """
-                SELECT count(*) AS failed FROM public.jobs AS job
-                JOIN public.job_attempts AS attempt
-                  ON (attempt.owner_id,attempt.job_id)=(job.owner_id,job.id)
-                WHERE job.kind='story_memory'
-                  AND job.payload_metadata @> jsonb_build_object(
-                        'edition',%s::text,'chapter',%s::integer)
-                  AND attempt.outcome='failed'
-                  AND (attempt.sanitized_error->>'code'=ANY(%s)
-                       OR (job.payload_metadata @> '{"paid":true}'::jsonb
-                           AND attempt.sanitized_error->>'code'<>ALL(%s)))
+                SELECT count(*) AS failed FROM public.jobs
+                WHERE kind='story_memory' AND state='failed'
+                  AND sanitized_error->>'code'=ANY(%s)
+                  AND payload_metadata->>'edition'=%s
+                  AND payload_metadata->'chapter'=to_jsonb(%s::integer)
                 """,
-                (str(edition.book_id), ordinal, sorted(CHAPTER_FAILURES),
-                 sorted(NOT_THE_CHAPTERS)),
+                (sorted(CHAPTER_FAILURES), str(edition.book_id), ordinal),
             ).fetchone()["failed"]
 
-    def note_paid(self, claim: ClaimedJob) -> None:
-        """Mark the claimed job as one that has made a paid call (``payload_metadata``
-        ``"paid": true``), before its first one, so that its failed attempts count against the
-        chapter it names (``begin_story_memory_chapter``). Never taken off: an attempt of the
-        job that fails before paying is counted too, which can only stop paying sooner. Fenced
-        by the job's lease, like every post-claim mutation."""
-        with self._connect() as conn, conn.transaction():
-            lease = self._locked_lease(conn, claim)
-            if lease["state"] != "running":
-                raise LostLeaseError("job is not running")
-            conn.execute(
+    def chapter_spend(self, edition: Edition, ordinal: int) -> Decimal:
+        """What chapter ``ordinal`` of the edition has cost so far: every call reserved for it by
+        any run of any reader, settled or still held (a run that died left it), whatever became
+        of the job that made it. Read from the money itself, so no way a run can end hides it."""
+        with self._connect() as conn:
+            return conn.execute(
                 """
-                UPDATE public.jobs
-                SET payload_metadata=payload_metadata||'{"paid":true}'::jsonb,updated_at=now()
-                WHERE owner_id=%s AND id=%s
+                SELECT COALESCE(sum(reserved_usd),0) AS usd FROM public.cost_reservations
+                WHERE owner_id=%s AND book_id=%s AND chapter_ordinal=%s AND state<>'released'
                 """,
-                (claim.owner_id, claim.job_id),
-            )
+                (edition.owner_id, edition.book_id, ordinal),
+            ).fetchone()["usd"]
 
     def first_builds(self, owner_id: uuid.UUID) -> dict[str, int]:
         """How many chapters this owner's own ``story_memory`` runs were the first to build (their

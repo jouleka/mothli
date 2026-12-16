@@ -478,8 +478,6 @@ REACH = {
     # reads the reader's plan, spend and jobs, nothing of any edition.
     "held_back": lambda owner_id: None,
     "heartbeat": lambda claim, **_lease: None,
-    # Marks the claimed job as having paid; reads nothing.
-    "note_paid": lambda claim: None,
     "start": lambda claim: None,
     "succeed": lambda claim: None,
     "fail": lambda claim, **_failure: None,

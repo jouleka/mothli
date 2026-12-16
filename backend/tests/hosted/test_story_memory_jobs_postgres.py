@@ -35,13 +35,14 @@ from fastapi.testclient import TestClient
 from psycopg.rows import dict_row
 
 from app.eval.spoiler_gate import score_recap, unread_future_names
+from app.hosted.companion import jobs as companion_jobs
 from app.hosted.companion.jobs import (CompanionJobs, StoryMemoryQueue, flex_lease,
                                        story_memory_failure)
 from app.hosted.companion.later_names import rebuild_name_words
 from app.hosted.companion.memory import HostedBookStore
 from app.hosted.companion.spend import set_spend_limits, spend_limits
 from app.hosted.companion.store import HostedCompanionCatalog
-from app.hosted.jobs import PostgresWorkerRepository
+from app.hosted.jobs import Edition, PostgresWorkerRepository
 from app.hosted.limits import update_limits
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
 from app.hosted.tenant.grants import purge_column_grants, purge_grants
@@ -254,14 +255,13 @@ def edition_spend(dsn: str, scope: tuple) -> tuple[list[dict], list[dict]]:
                  for found in spend_of(dsn, scope[0]))
 
 
-def slot(chapter: int, scope: tuple, *, published: bool = True, paid: bool = True) -> dict:
+def slot(chapter: int, scope: tuple, *, published: bool = True) -> dict:
     """A story-memory job's ``payload_metadata`` once it has named its chapter: the chapter and
-    the edition it builds it in (the build slot, migration 0033), ``paid`` once its run was about
-    to pay for a model call (which the chapter's bound counts), and, once its run published
+    the edition it builds it in (the build slot, migration 0033), and, once its run published
     the chapter (was the first to build it), ``published`` (ADR 0044 step 4, which the chapter
     guards count)."""
-    return {"chapter": chapter, "edition": str(scope[1]), **({"paid": True} if paid else {}),
-            **({"published": True} if published else {})}
+    return {"chapter": chapter, "edition": str(scope[1]), **({"published": True} if published
+                                                             else {})}
 
 
 def expire_lease(dsn: str, owner: uuid.UUID) -> None:
@@ -541,14 +541,14 @@ class Unforeseen(Exception):
     """A failure no rule names: the worker records it as ``internal_error``, retryable."""
 
 
-def test_a_chapter_failing_after_it_paid_is_paid_for_twice_at_most_however_many_jobs_ask(
+def test_a_chapter_that_has_cost_its_cap_is_kept_unremembered_however_its_runs_end(
         memory_app, readers, database, worker_dsn, monkeypatch):
     """The break it catches (15 Dec 2026, one chapter built 40 times for $1.08): a run that pays
     for the extraction and its review, then fails in a way no rule names, is cancelled in
-    favour of the job a reader's page turn left waiting, and that job starts again with its
-    attempts and the chapter's failures uncounted, so each page turn pays for the chapter again
-    until the provider's credit runs out. Two readers of one file ask, so the bound is the
-    chapter's, not a job's or a reader's."""
+    favour of the job left waiting, and neither the job's attempts nor the chapter's failures
+    are counted, so the chapter is paid for again on every run until the provider's credit runs
+    out. Two readers of one file keep asking, so the bound is the chapter's, not a job's or a
+    reader's. The cap here is what two runs cost."""
     _client, _tokens, app = memory_app
     extraction = extraction_client()
     a, book = opened(memory_app, readers)
@@ -556,7 +556,7 @@ def test_a_chapter_failing_after_it_paid_is_paid_for_twice_at_most_however_many_
     queues = [(StoryMemoryQueue(app.state.companion_dsn, OwnerId(r.owner)), mine)
               for r, mine in ((a, book), (b, other))]
 
-    def readers_turn_pages(_schema, _part):               # a job always waits, as in the incident
+    def readers_turn_pages(_schema=None, _part=None):     # a job always waits, as in the incident
         for queue, mine in queues:
             queue.ensure(mine)
 
@@ -570,24 +570,25 @@ def test_a_chapter_failing_after_it_paid_is_paid_for_twice_at_most_however_many_
 
     monkeypatch.setattr(chapter_extraction, "prepare_chapter", after_the_review_is_paid)
     work = worker(app, extraction, worker_dsn)
-    for _ in range(12):
-        readers_turn_pages(None, None)
-        work.run_once()
+    readers_turn_pages()
+    work.run_once()                                       # the first run pays and fails
     edition = edition_of(database, a.owner, book)
+    one_run = PostgresWorkerRepository(worker_dsn).chapter_spend(
+        Edition(*edition, uuid.uuid4(), "", ""), 1)
+    assert one_run > 0
+    monkeypatch.setattr(companion_jobs, "CHAPTER_SPEND_CAP", 2 * one_run)
+    for _ in range(12):
+        readers_turn_pages()
+        work.run_once()
     assert built_in(database, edition) == [(1, "unremembered")]
     assert models.parts() == [1, 1] == models.parts("ExtractionVerdict")   # two paid runs
     errors = [row["sanitized_error"] for owner in (a.owner, b.owner)
               for row in jobs_of(database, owner) if row["sanitized_error"]]
     assert errors and all(error == {"code": "internal_error", "retryable": True}
                           for error in errors)
-    # The job cancelled for the one waiting hands it its attempt: no chain restarts at zero.
-    for owner in (a.owner, b.owner):
-        cancelled, waiting = jobs_of(database, owner)[:2]
-        assert (cancelled["state"], cancelled["attempt_count"], waiting["attempt_count"]) == (
-            "cancelled", 1, 2)
     settled_once(database, notes_account(database))
     for _ in range(6):                                    # more asking pays for nothing more
-        readers_turn_pages(None, None)
+        readers_turn_pages()
         drain(work)
     assert len(models.calls) == 4 and built_in(database, edition) == [(1, "unremembered")]
 

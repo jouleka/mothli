@@ -26,6 +26,7 @@ import asyncio
 import threading
 import uuid
 from datetime import timedelta
+from decimal import Decimal
 
 import psycopg
 
@@ -274,11 +275,14 @@ class _LeasedCatalog(HostedCompanionCatalog):
 
 
 KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "passage_index"})
-# Two runs that failed on a chapter for a reason the chapter causes, or that paid on it and
-# failed for any reason but the writer's account or a cap (``NOT_THE_CHAPTERS``), make the next
-# run keep it as an unremembered chapter, at no cost (ADR 0042 section 2; ADR 0061 amended
-# 2026-12-16): no chapter is paid for more than twice.
+# Two runs that failed on a chapter for a reason the chapter causes make the next run keep it as
+# an unremembered chapter (ADR 0042 section 2).
 UNREMEMBERED_AFTER = 2
+# Whatever ends its runs, a chapter that has already cost this much is kept unremembered by the
+# next run, at no cost (ADR 0061, amended 2026-12-16): a usual chapter costs 2 to 3 cents, so this
+# is some ten runs of one, and no failure, crash or lost lease can make a chapter cost more than
+# this and one run.
+CHAPTER_SPEND_CAP = Decimal("0.25")
 
 
 class _Stopped(Exception):
@@ -556,9 +560,8 @@ class CompanionJobs:
 
         One run of any reader builds a chapter: a run that finds the chapter's build slot taken
         spends nothing and asks for this reader's next run ``CHAPTER_TAKEN_WAIT`` later. Two
-        failed runs on a chapter, of any readers of the file, for a reason the chapter causes or,
-        once they paid, for any reason but the writer's account or a cap, keep it unremembered;
-        an edition
+        failed runs on a chapter, of any readers of the file, keep it unremembered, and so does
+        a chapter that has cost ``CHAPTER_SPEND_CAP`` already, however its runs ended; an edition
         with ``UNREMEMBERED_IN_A_ROW`` chapters in a row kept unremembered is stopped, for every
         reader, before anything is spent, with ``too_many_unremembered``.
 
@@ -624,7 +627,9 @@ class CompanionJobs:
                              tenant_dsn=self._dsn, settings=self._settings,
                              client=self._extraction_client, storage=self._storage,
                              sources=self._sources, ordinal=ordinal,
-                             unremembered=failed >= UNREMEMBERED_AFTER)
+                             unremembered=failed >= UNREMEMBERED_AFTER or (
+                                 repository.chapter_spend(edition, ordinal)
+                                 >= CHAPTER_SPEND_CAP))
             if repository.unremembered_before(edition, ordinal + 1) >= UNREMEMBERED_IN_A_ROW:
                 raise _Stopped()
         except _Stopped:
