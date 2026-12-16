@@ -178,7 +178,16 @@ def name_mentions(chapters, manifest, held, anchor, query, before=None):
     for _ch, text, ranges in reversed(stretches):
         for start, end in ranges:
             counts.update(_WORDS.findall(text, start, end))
-    chosen = [(word, _choose(word, counts)) for word in _WORDS.findall(_fold(query))]
+    # Keep every printed variant in the read stretches. Picking one spelling per word
+    # can miss whole phrases when their words are usually capitalized differently.
+    words = _WORDS.findall(_fold(query))
+    if not words:
+        return {"chapters": [], "next": None, "matched": []}
+    variants = {}
+    for surface in counts:
+        variants.setdefault(_fold(surface), []).append(surface)
+    choices = {word: _choose(word, counts, variants) for word in dict.fromkeys(words)}
+    chosen = [(word, choices[word]) for word in words]
     # The longest word is the name asked for: with none like it on the pages read there is
     # nothing to show ("Mr. Collins" before he comes is not every "Mr").
     most = max((len(word) for word, _surface in chosen), default=0)
@@ -201,7 +210,8 @@ def name_mentions(chapters, manifest, held, anchor, query, before=None):
 def _in_a_row(surfaces):
     """A finder of the words in a row, whole, with whatever punctuation the book puts between
     them: "Mrs. Harker", "Saint-Méran", "d’If"."""
-    pattern = re.compile(r"(?<!\w)" + r"[\W_]{1,3}".join(map(re.escape, surfaces)) + r"(?!\w)")
+    parts = ["(?:" + "|".join(map(re.escape, spellings)) + ")" for spellings in surfaces]
+    pattern = re.compile(r"(?<!\w)" + r"[\W_]{1,3}".join(parts) + r"(?!\w)")
     return lambda text: (match.span() for match in pattern.finditer(text))
 
 
@@ -209,11 +219,10 @@ def _fold(text):
     return fold_accents(text).casefold()
 
 
-def _choose(word, counts):
-    """The read text's word for a query word, or None."""
-    exact = [surface for surface in counts if _fold(surface) == word]
-    if exact:
-        return max(exact, key=counts.__getitem__)
+def _choose(word, counts, variants):
+    """The printed forms of the chosen word, or None. Only proper words are guesses."""
+    if word in variants:
+        return variants[word]
     if len(word) < 4:                      # too short to guess a spelling from: "xq" is not "X"
         return None
     limit, key, best = (1 if len(word) <= 5 else 2), phonetic_key(word), None
@@ -227,7 +236,9 @@ def _choose(word, counts):
         if distance <= limit or (alike and phonetic_key(folded) == key):
             if best is None or (distance, -count) < best[0]:
                 best = (distance, -count), surface
-    return best and best[1]
+    if best is None:
+        return None
+    return [surface for surface in variants[_fold(best[1])] if is_proper_word(surface)]
 
 
 def _distance(a, b):

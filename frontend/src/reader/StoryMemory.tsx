@@ -208,6 +208,9 @@ function SceneChapters({ load, lookup, bookmark, empty }: {
         </ol>
       )}
       {status && <p className="memory-scene-status" role="status">{status}</p>}
+      {status === NOT_CHECKED && !chapters.length && next == null && (
+        <button type="button" className="plain" onClick={() => void page(null)}>Try again</button>
+      )}
       {status !== LOOKING && next != null && <button type="button" className="plain" onClick={() => void page(next)}>Show earlier</button>}
     </>
   );

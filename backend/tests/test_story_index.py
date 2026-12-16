@@ -323,3 +323,20 @@ def test_a_folded_entry_keeps_its_latest_note_and_a_company_is_not_the_company(t
             {"entity_id": zosima, "name": "Zosima"}]
         assert [entry["members"] for entry in entity_roster(mem, 3)
                 if entry["canonical_name"] == "Zosima"] == [[zosima, father]]
+
+
+def test_mentions_keep_every_read_spelling_and_the_printed_phrase():
+    parts = [("One", [("R", "JOSÉ GARCÍA. José García. Jose Garcia. MR DARCY. "),
+                      ("X", " José García. "),
+                      ("R", "Mr. Hale. Mr. Hale. Darcy. Darcy. " + ANCHOR)])]
+    chapters, manifest, held = book(parts)
+    for query in ("jose garcia", "José García", "jose jose garcia"):
+        result = name_mentions(chapters, manifest, held, anchor(1), query)
+        assert result["chapters"][0]["mentions"] == 3
+        if query != "jose jose garcia":
+            assert result["matched"] == ["JOSÉ GARCÍA"]
+            assert result["chapters"][0]["scenes"][0]["name"] == "JOSÉ GARCÍA"
+    # The commonest spellings "Mr" and "Darcy" are not the spellings in the phrase.
+    found = name_mentions(chapters, manifest, held, anchor(1), "Mr. Darcy")
+    assert found["matched"] == ["MR DARCY"]
+    assert found["chapters"][0]["mentions"] == 1

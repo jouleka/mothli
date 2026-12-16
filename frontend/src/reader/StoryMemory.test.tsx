@@ -319,6 +319,21 @@ describe("places, groups and things", () => {
     expect(screen.getByText("Gathering everyone you’ve met…")).toBeTruthy();
   });
 
+  test("a failed first lookup can be retried without changing the search", async () => {
+    mocks.graph.mockResolvedValue(graph(3, [person(1, "Mr. Darcy", 2)]));
+    const mentions = vi.fn().mockRejectedValueOnce(new Error("offline"))
+      .mockResolvedValueOnce({ chapters: [], next: null, matched: [] });
+    render(<PeoplePanel bookId="b" bookmark={3} sceneLookup={lookup({ mentions })} onAsk={() => {}} />);
+    fireEvent.change(await screen.findByRole("searchbox"), { target: { value: "Wikham" } });
+    fireEvent.click(screen.getByRole("button", { name: "Look through the pages I’ve read" }));
+    await screen.findByText("I couldn’t check your place. Try again.");
+    fireEvent.click(screen.getByRole("button", { name: "Try again" }));
+    await screen.findByText("I couldn’t find that name on the pages you’ve read.");
+    expect(mentions).toHaveBeenCalledTimes(2);
+    expect(mentions).toHaveBeenLastCalledWith("Wikham", expect.any(AbortSignal), { before: null });
+    expect(screen.queryByRole("button", { name: "Try again" })).toBeNull();
+  });
+
   test("no card: Mothli offers the read pages, and says so when the name is not there", async () => {
     mocks.graph.mockResolvedValue(graph(3, [person(1, "Mr. Darcy", 2)]));
     const mentions = vi.fn()
