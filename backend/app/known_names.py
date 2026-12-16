@@ -19,10 +19,10 @@ def same_person_names(mem, frontier, read_words, focus_words):
         return []
     view = mem.view(frontier)
     groups = []
+    aliases = view.alias_index()
     for character in view.characters():
         forms, seen = [], set()
-        names = [character["canonical_name"],
-                 *[alias["surface_form"] for alias in view.aliases_of(character["entity_id"])]]
+        names = [character["canonical_name"], *aliases.get(character["entity_id"], [])]
         for name in names:
             name = " ".join(str(name).split())
             tokens = set(word_tokens(name, min_length=2))

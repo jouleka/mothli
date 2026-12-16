@@ -724,10 +724,10 @@ def _ask_the_book(book_id, body, catalog, store, settings, client, worker):
         with store.book(book_id) as mem:
             view = mem.view(eff)
             known_names = []
+            aliases = view.alias_index()
             for character in view.characters():
                 known_names.append(character["canonical_name"])
-                known_names.extend(alias["surface_form"]
-                                   for alias in view.aliases_of(character["entity_id"]))
+                known_names.extend(aliases.get(character["entity_id"], []))
             sources = retrieve_ask_sources(
                 retrieval_question,
                 bookmark=eff,

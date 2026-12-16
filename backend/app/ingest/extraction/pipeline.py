@@ -38,11 +38,12 @@ def all_entities(view):
     """Running roster from the DAL: every revealed entity (all types) + its aliases. Pass the
     bookmark-bounded ``mem.view(ordinal-1)`` so only earlier chapters' cast is visible (Inv 11)."""
     roster = []
+    aliases = view.alias_index()
     for t in ("character", "place", "faction", "object"):
         for e in view.entities_of_type(t):
             roster.append({"entity_id": e["entity_id"], "canonical_name": e["canonical_name"],
                            "type": e["type"],
-                           "aliases": [a["surface_form"] for a in view.aliases_of(e["entity_id"])]})
+                           "aliases": aliases.get(e["entity_id"], [])})
     return roster
 
 

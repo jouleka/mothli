@@ -51,7 +51,9 @@ def finder(names, holders=None):
                 and not _WORD.match(text, start + len(name)))
 
     def find(text):
-        text = text.translate(_APOSTROPHES)
+        # str.translate performs a mapping lookup for every codepoint in a
+        # non-ASCII chapter. Three fixed replacements preserve the same offsets.
+        text = text.replace("’", "'").replace("‘", "'").replace("ʼ", "'")
         at = 0
         while match := pattern.search(text, at):
             start, end = match.span()
@@ -93,12 +95,12 @@ def _own_words(entry, people, ordinary):
             and fold_accents(part).casefold() not in taken and not ordinary(part)]
 
 
-def ordinary_in(stretches):
+def ordinary_in(stretches, *, first=1):
     """``ordinary(word)``: whether the read ``stretches`` also write the word in lowercase."""
     def ordinary(word):
         find = finder([word.lower()])
         return any(next(find(text[start:end]), None)
-                   for _ch, text, ranges in stretches for start, end in ranges)
+                   for ch, text, ranges in stretches if ch["ordinal"] >= first for start, end in ranges)
     return ordinary
 
 
@@ -150,7 +152,8 @@ def read_stretches(chapters, manifest, held, anchor, first=1):
     def stretches():
         for ch in reversed(chapters):
             ordinal = ch["ordinal"]
-            if not first <= ordinal <= anchor.atom or not is_content(manifest["atoms"][ordinal - 1]):
+            if (not first <= ordinal <= anchor.atom or not held.get(ordinal)
+                    or not is_content(manifest["atoms"][ordinal - 1])):
                 continue
             text = normalize_source(ch["text"])
             limit = cutoff if ordinal == anchor.atom else len(text)

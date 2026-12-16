@@ -371,3 +371,51 @@ def test_browser_anchor_at_gutenberg_zero_width_spaces_preserves_offsets_and_uni
     # A browser cannot distinguish these two occurrences. Never choose the later one.
     with pytest.raises(ValueError, match="ambiguous"):
         anchor_offset("She said?\ufeff—how and then said? —how", anchor)
+
+
+def test_cast_work_is_bounded_by_tables_not_by_the_number_of_names(tmp_path):
+    from app.ingest.extraction.pipeline import all_entities
+    from app.memory_views import graph_payload, notes_payload
+
+    store, ids = _memory(tmp_path)
+    with store.book("b") as mem:
+        def counts():
+            result = []
+            for load in (lambda: graph_payload(mem, 2), lambda: notes_payload(mem, 2),
+                         lambda: all_entities(mem.view(2)), lambda: entities_payload(mem, 2),
+                         lambda: encounter_cast(mem, 2, ids["mara"], ids["jonas"]),
+                         lambda: character_payload(mem, 2, ids["garden"])):
+                before = len(mem.executed_sql)
+                load()
+                result.append(len(mem.executed_sql) - before)
+            return result
+
+        initial = counts()
+        with mem.transaction():
+            for i in range(100):
+                member = mem.add_entity(f"Guest {i}", "character", revealed_at=1)
+                mem.add_alias(member, f"Visitor {i}", 2)
+                mem.add_alias(member, f"Future {i}", 3)
+                mem.add_event("Visits.", 2, i, participants=[
+                    (member, "actor"), (ids["garden"], "place")])
+        assert counts() == initial
+        assert initial[:4] == [3, 6, 5, 8]
+        view = mem.view(2)
+        assert view.alias_index()[member] == ["Visitor 99"]
+        assert "Future" not in json.dumps(entities_payload(mem, 2))
+
+
+def test_paired_encounters_keep_each_names_lowercase_evidence_and_printed_apostrophes():
+    roster = [
+        {"entity_id": 1, "canonical_name": "Rose Miller", "type": "character",
+         "aliases": [], "revealed_at": 1},
+        {"entity_id": 2, "canonical_name": "O'Brien", "type": "character",
+         "aliases": [], "revealed_at": 2},
+    ]
+    cast = {"roster": roster, "entry": roster[0], "other": roster[1], "events": {}}
+    parts = [("One", [("R", "They rose at dawn.")]),
+             ("Two", [("R", "Rose and O’Brien. " + "Away. " * 50 + "Rose Miller meets OʼBrien.")]),
+             ("Three", [("R", ANCHOR)])]
+    result = encounters(*book(parts), anchor(3), cast)
+    assert result["chapters"][0]["mentions"] == 1
+    assert result["first"]["scene"]["name"] == "Rose Miller"

@@ -50,21 +50,21 @@ class MentionsRequest(BaseModel):
     before: _Before | None = None
 
 
-def encounter_cast(mem, eff, person, together=None, *, index=None):
+def encounter_cast(mem, eff, person, together=None):
     """What story memory gives an encounter history as of ``eff``: the roster, the entry asked for
     (an id folded into another stands for that one) and the one it is asked ``together`` with,
     and by chapter the summaries of the visible events they take part in (both of them, with
     ``together``), in story order. LookupError when either is not in the roster."""
-    roster = (entity_roster(mem, eff) if index is None else
-              entity_roster(mem, eff, aliases=index[0], events=index[1]))
+    v = mem.view(eff)
+    aliases, participation, _ = v.roster_index()
+    roster = entity_roster(mem, eff, aliases=aliases, events=participation)
     entry = _entry(roster, person)
     other = None if together is None else _entry(roster, together)
     if other is entry:
         raise LookupError("unknown character")
-    v = mem.view(eff)
-    ids = _event_ids(v, entry["members"])
+    ids = _event_ids(participation, entry["members"])
     if other is not None:
-        ids &= _event_ids(v, other["members"])
+        ids &= _event_ids(participation, other["members"])
     events = {}
     for event in v.timeline():
         if event["event_id"] in ids:
@@ -90,12 +90,14 @@ def encounters(chapters, manifest, held, anchor, cast, before=None):
     latest first, ``PAGE`` at a time below ``before``; and, on the first page, the earliest."""
     entry, other = cast["entry"], cast["other"]
     ours = [found for found in (entry, other) if found is not None]
-    stretches = list(read_stretches(chapters, manifest, held, anchor,
-                                    max(found["revealed_at"] for found in ours)))
-    # Each name is read as its own history reads it: lowercase use counts from its first chapter.
-    finds = [name_finder(cast["roster"], str(found["entity_id"]), ordinary_in(
-        stretches if len(ours) == 1 else list(read_stretches(
-            chapters, manifest, held, anchor, found["revealed_at"])))) for found in ours]
+    # Verify the anchor and normalize each read chapter just once. Lowercase evidence
+    # starts at each name's own reveal, whereas paired scenes require both reveals.
+    first, both = min(f["revealed_at"] for f in ours), max(f["revealed_at"] for f in ours)
+    stretches = list(read_stretches(chapters, manifest, held, anchor, first))
+    finds = [name_finder(cast["roster"], str(f["entity_id"]),
+                         ordinary_in(stretches, first=f["revealed_at"])) for f in ours]
+    if first != both:
+        stretches = [item for item in stretches if item[0]["ordinal"] >= both]
     if None in finds:
         return {"chapters": [], "next": None, "first": None}
     body, earliest = _listing(stretches, lambda text, ranges: _places(finds, text, ranges),
