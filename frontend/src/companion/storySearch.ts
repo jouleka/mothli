@@ -52,80 +52,144 @@ export function phoneticKey(word: string): string {
   return key.replace(/(.)\1+/g, "$1");
 }
 
-/** Damerau-Levenshtein distance (adjacent swaps count once). */
-export function nameDistance(a: string, b: string): number {
-  const rows = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
-  for (let j = 1; j <= b.length; j += 1) rows[0][j] = j;
-  for (let i = 1; i <= a.length; i += 1)
-    for (let j = 1; j <= b.length; j += 1) {
+/** Optimal string alignment distance. With a cutoff we only need the diagonal band
+ * within that many edits, and return cutoff + 1 for anything further away. */
+export function nameDistance(a: string, b: string, cutoff = Math.max(a.length, b.length)): number {
+  const over = cutoff + 1;
+  if (Math.abs(a.length - b.length) > cutoff) return over;
+  let previous = new Array<number>(b.length + 1);
+  let row = new Array<number>(b.length + 1);
+  let next = new Array<number>(b.length + 1);
+  for (let j = 0; j <= b.length; j += 1) row[j] = j;
+  for (let i = 1; i <= a.length; i += 1) {
+    const left = Math.max(1, i - cutoff);
+    const right = Math.min(b.length, i + cutoff);
+    next[left - 1] = left === 1 ? i : over;
+    if (right < b.length) next[right + 1] = over;
+    let least = next[left - 1];
+    for (let j = left; j <= right; j += 1) {
       const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      rows[i][j] = Math.min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + cost);
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + cost);
       if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1])
-        rows[i][j] = Math.min(rows[i][j], rows[i - 2][j - 2] + 1);
+        next[j] = Math.min(next[j], previous[j - 2] + 1);
+      least = Math.min(least, next[j]);
     }
-  return rows[a.length][b.length];
+    if (least > cutoff) return over;
+    const spare = previous;
+    previous = row;
+    row = next;
+    next = spare;
+  }
+  return Math.min(row[b.length], over);
 }
 
-/** Whether each query word can be given a different name word it fits. */
-function assign(query: string[], words: string[], fits: (q: string, w: string) => boolean, used = new Set<number>()): boolean {
-  if (!query.length) return true;
-  return words.some((word, index) => !used.has(index) && fits(query[0], word) &&
-    assign(query.slice(1), words, fits, new Set(used).add(index)));
-}
+type Fits = (q: string, w: string) => boolean;
+const starts: Fits = (q, w) => w.startsWith(q);
 
-const limit = (word: string) => (word.length <= 5 ? 1 : 2);
-// A near spelling needs four letters to go on: with three, any two of them fit half the cast.
-const close = (q: string, w: string) =>
-  w.startsWith(q) || (q.length >= 4 &&
-    (nameDistance(q, w) <= limit(q) || nameDistance(q, w.slice(0, q.length)) <= limit(q)));
-const sounds = (q: string, w: string) => w.startsWith(q) || (q.length >= 3 && phoneticKey(q) === phoneticKey(w));
-
-/** The best tier one name reaches for the query, or -1. Both are compared as typed (folded) and
- * with honorifics made the same, so "mister darcy" finds "Mr. Darcy" and "capta" still finds
- * "Captain". */
-function tier(name: string, query: string): number {
-  const forms = (value: string) => {
-    const folded = foldName(value);
-    const same = folded.split(" ").map((word) => SAME.get(word) ?? word).join(" ");
-    return same === folded ? [folded] : [folded, same];
-  };
-  let best = -1;
-  for (const n of forms(name))
-    for (const q of forms(query)) {
-      if (!n || !q) continue;
-      const nw = n.split(" ");
-      const qw = q.split(" ");
-      const found = n === q ? 0 : n.startsWith(q) ? 1 : assign(qw, nw, (a, b) => b.startsWith(a)) ? 2
-        : n.includes(q) ? 3 : assign(qw, nw, close) ? 4 : assign(qw, nw, sounds) ? 5 : -1;
-      if (found >= 0 && (best < 0 || found < best)) best = found;
-    }
-  return best;
-}
-
-/** Every entity a query can mean, best first: the whole name or an alias; a name that starts
- * with it; each query word starting a different name word; the name containing it. Only when
- * none of those is found: a close spelling, then a name that sounds the same (a guess next to a
- * real match reads as a mistake: "Lizzy" is Elizabeth, not also Louisa). One row per entity,
- * never two merged. Empty query: none. A query is read to its first 80 characters, the length
- * the server's own search takes. */
-export function searchEntities<T extends Searchable>(entities: readonly T[], query: string): EntityMatch<T>[] {
-  query = query.slice(0, 80);
-  if (!foldName(query)) return [];
-  const found: (EntityMatch<T> & { rank: number; order: number })[] = [];
-  entities.forEach((entity, order) => {
-    let rank = tier(entity.name, query);
-    let via: string | null = null;
-    for (const alias of entity.aliases ?? []) {
-      if (alias === entity.name) continue;
-      const aliasRank = tier(alias, query);
-      if (aliasRank >= 0 && (rank < 0 || aliasRank < rank)) {
-        rank = aliasRank;
-        via = alias;
+/** Match each query word to a distinct name word. Reassign a previous match along
+ * an augmenting path instead of enumerating permutations of repeated prefixes. */
+function assign(query: string[], words: string[], fits: Fits): boolean {
+  if (query.length > words.length) return false;
+  if (query.length === 1) return words.some((word) => fits(query[0], word));
+  const owners = new Array<number>(words.length).fill(-1);
+  const seen = new Array<number>(words.length).fill(-1);
+  function place(index: number, turn: number): boolean {
+    for (let j = 0; j < words.length; j += 1) {
+      if (seen[j] === turn || !fits(query[index], words[j])) continue;
+      seen[j] = turn;
+      if (owners[j] < 0 || place(owners[j], turn)) {
+        owners[j] = index;
+        return true;
       }
     }
-    if (rank >= 0) found.push({ entity, via, how: TIERS[rank], rank, order });
-  });
-  const sure = found.filter((match) => match.rank < GUESS);
-  return (sure.length ? sure : found).sort((a, b) => a.rank - b.rank || a.order - b.order)
-    .map(({ entity, via, how }) => ({ entity, via, how }));
+    return false;
+  }
+  return query.every((_, index) => place(index, index));
+}
+
+// A near spelling needs four letters to go on: with three, any two fit half the cast.
+const close: Fits = (q, w) => {
+  if (w.startsWith(q)) return true;
+  if (q.length < 4) return false;
+  const limit = q.length <= 5 ? 1 : 2;
+  return nameDistance(q, w, limit) <= limit ||
+    (w.length > q.length && nameDistance(q, w.slice(0, q.length), limit) <= limit);
+};
+
+type Form = { text: string; words: string[] };
+function forms(value: string): Form[] {
+  const text = foldName(value);
+  if (!text) return [];
+  const words = text.split(" ");
+  const same = words.map((word) => SAME.get(word) ?? word);
+  const normalized = same.join(" ");
+  return normalized === text ? [{ text, words }] : [{ text, words }, { text: normalized, words: same }];
+}
+
+// Reuse folded names between keystrokes only while the caller holds the entity.
+// Check the strings as well, so editing a name or its aliases in place is safe.
+type Name = { value: string; forms: Form[] };
+const prepared = new WeakMap<Searchable, Name[]>();
+function namesOf(entity: Searchable): Name[] {
+  const aliases = entity.aliases ?? [];
+  const cached = prepared.get(entity);
+  if (cached && cached.length === aliases.length + 1 && cached[0].value === entity.name &&
+    aliases.every((alias, i) => cached[i + 1].value === alias)) return cached;
+  const names = [entity.name, ...aliases].map((value) => ({ value, forms: forms(value) }));
+  prepared.set(entity, names);
+  return names;
+}
+
+/** Every entity a query can mean, best first. A guess is shown only if no name
+ * or alias in the entire cast matches literally. Keep cast order within a tier,
+ * preferring the displayed name and then the first alias when tied. */
+export function searchEntities<T extends Searchable>(entities: readonly T[], query: string): EntityMatch<T>[] {
+  const queries = forms(query.slice(0, 80));
+  if (!queries.length) return [];
+  const keys = new Map<string, string>();
+  function key(word: string): string {
+    let result = keys.get(word);
+    if (result === undefined) {
+      result = phoneticKey(word);
+      keys.set(word, result);
+    }
+    return result;
+  }
+  const sounds: Fits = (q, w) => w.startsWith(q) || (q.length >= 3 && key(q) === key(w));
+
+  function rankOf(n: Form, q: Form, guess: boolean): number {
+    if (guess) {
+      if (assign(q.words, n.words, close)) return 4;
+      return assign(q.words, n.words, sounds) ? 5 : -1;
+    }
+    if (n.text === q.text) return 0;
+    if (n.text.startsWith(q.text)) return 1;
+    if (assign(q.words, n.words, starts)) return 2;
+    return n.text.includes(q.text) ? 3 : -1;
+  }
+
+  function collect(guess: boolean): EntityMatch<T>[] {
+    const tiers = TIERS.map(() => [] as EntityMatch<T>[]);
+    for (const entity of entities) {
+      let best = TIERS.length;
+      let via: string | null = null;
+      for (const name of namesOf(entity)) {
+        if (best === (guess ? GUESS : 0)) break;
+        for (const n of name.forms) {
+          for (const q of queries) {
+            const rank = rankOf(n, q, guess);
+            if (rank >= 0 && rank < best) {
+              best = rank;
+              via = name.value === entity.name ? null : name.value;
+            }
+          }
+        }
+      }
+      if (best < TIERS.length) tiers[best].push({ entity, via, how: TIERS[best] });
+    }
+    return tiers.flat();
+  }
+
+  const sure = collect(false);
+  return sure.length ? sure : collect(true);
 }
