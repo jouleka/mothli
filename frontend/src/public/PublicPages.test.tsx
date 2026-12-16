@@ -208,7 +208,11 @@ describe("the pages' words", () => {
       "and your plan (any gift, and your plan’s status and dates)",
       "The books themselves aren’t in it: open a book, press Notebook, and choose “Download the book”.",
       "Mothli sets only cookies needed for signing in",
-      "no advertising, analytics or tracking cookies",
+      "There are no advertising cookies.",
+      // The public website's visit count (D60): its two cookies, and who is left out.
+      "while you aren’t signed in, we count visits with our own statistics",
+      "one is kept for a year after your last visit, so a returning visitor is counted once, and one for 30 minutes after your last page",
+      "Once you’re signed in, and in the Mothli apps, nothing is counted this way",
       SHARED_NOTES,
       `${SHARED_NOTES} ${SHARED_INDEX}`,
       // The text of a reader's books is kept for search, and the page says so (ADR 0060 section 4).
