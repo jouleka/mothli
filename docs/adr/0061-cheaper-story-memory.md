@@ -11,6 +11,55 @@ ledger numbers were read from the live ledger, read-only, and handed to this rec
 measurement was run on 14–15 December 2026 with `backend/scripts/story_memory_eval.py`, mounted
 into a one-off container (the script is not in the production image).
 
+## Amended (2026-12-16): one chapter built 40 times
+
+**What happened.** On 15 December 2026 the worker restarted at 09:11 UTC on commit `5336036` with
+`STORY_MEMORY_TRIM_FLAGGED=true` and `FLEX_WAIT_SECONDS=30`. From 09:36 to 10:13 UTC chapter 4 of
+one edition was built 40 times by 40 jobs in a row: 100 extraction calls, 214 review calls and
+about 2 embedding reservations a run, $1.08 in all. Each job ended `cancelled` with
+`internal_error` (retryable) after 1 of its 3 attempts, and the next job was the one a reader's
+page turn had left waiting. It stopped only when the provider's credit ran out. The same
+cancelled-with-`internal_error` pattern appeared 2–3 times in a row on 26 and 27 November and on
+10 December, before trimming existed.
+
+**Why it repeated.** Two holes let a failure no rule names repeat with no end:
+
+- A failed job with a job waiting behind it is cancelled, and the waiting job started again from
+  0 attempts, so the 3-attempt limit never applied while readers kept reading.
+- The chapter counted toward being kept unremembered only failed jobs whose code was
+  `grounding_rejected` or `invalid_model_output`. A cancelled job, or one that failed with
+  `internal_error`, never counted.
+
+**The error itself was not found.** Trimming was run on the hosted worker against real PostgreSQL
+with test stand-ins for the models, and nothing failed. The stand-ins flagged each detail that can
+be trimmed, alone and in every combination, on chapters of one and of four parts, with and without
+a rejected first try. A randomised run also passed: places, groups and things, aliases, links to
+earlier chapters, and random flags and rejections. So the exception that reached the worker is
+still unknown, and trimming is not shown to be safe on the hosted worker.
+
+**What changed.**
+
+1. A waiting job takes over the attempts of the job cancelled in its favour. This applies to
+   every companion job kind.
+2. A job is marked `paid` just before its first reservation. Two failed runs of a chapter make the
+   next run publish it as unremembered, at no cost. A failed run counts if:
+   - it failed for a reason the chapter causes, as before; or
+   - its job had paid and it failed for any reason except `provider_rejected`,
+     `provider_unavailable`, `budget_exceeded` or `too_many_unremembered`.
+
+   The count includes cancelled jobs and runs from every reader of the file. A lost lease is not
+   counted, and neither is a run refused before it spent anything. So a chapter is paid for at most
+   twice.
+
+No default changed.
+
+**Do not turn trimming on again** until both of these are true:
+
+- its hosted test passes:
+  `test_with_every_cost_lever_on_a_chapter_is_trimmed_and_published_by_the_hosted_worker`;
+- one chapter has been built on the server with trimming on, while someone watches the worker's
+  log and the job's row.
+
 ## In plain words
 
 **What is wrong.** Story memory (who's who and the story so far, ADR 0044) is most of what Mothli

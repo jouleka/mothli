@@ -486,9 +486,12 @@ class _EditionCatalog:
     never reaches the reader's allowance (ADR 0044 step 4). Everything else is the reader's
     catalog unchanged."""
 
-    def __init__(self, catalog, copy, notes: NotesCatalog, edition: Edition, book_id: str):
+    def __init__(self, catalog, copy, notes: NotesCatalog, edition: Edition, book_id: str,
+                 before_paying=None):
         self._catalog, self._copy = catalog, copy
         self._notes, self._edition, self._book_id = notes, edition, book_id
+        # Called once, before the run's first reservation, and its failure stops the run there.
+        self._before_paying = before_paying
 
     def __getattr__(self, name):
         if name in _SPEND:
@@ -497,6 +500,9 @@ class _EditionCatalog:
             def as_the_edition(book_id, *args, **kwargs):
                 if book_id != self._book_id:
                     raise LookupError("unknown book")
+                if name == "reserve_cost" and self._before_paying is not None:
+                    self._before_paying()
+                    self._before_paying = None
                 return paid(str(self._edition.book_id), *args, **kwargs)
             return as_the_edition
         return getattr(self._catalog, name)
@@ -625,8 +631,11 @@ def remember_chapter(claim: ClaimedJob, repository: PostgresWorkerRepository, *,
         # The chapter before is passed too, so its deferred calls are settled if a crash after
         # its publish left them open; every earlier chapter's run did the same for its own.
         extraction = _Unremembered if unremembered else ChapterExtraction
-        extraction(_EditionCatalog(catalog, copy, notes, edition, book_id), client, settings, hold,
-                   time.sleep).ingest_through(
+        # The job is marked as having paid before its first call (``note_paid``), so that a run
+        # that pays and fails, whatever raises, counts against the chapter.
+        extraction(_EditionCatalog(catalog, copy, notes, edition, book_id,
+                                   before_paying=lambda: repository.note_paid(claim)),
+                   client, settings, hold, time.sleep).ingest_through(
             book_id, [chapter for chapter in chapters if ordinal - 1 <= chapter["ordinal"]
                       <= ordinal],
             ordinal, store=copy, incarnation=incarnation, generation=0,

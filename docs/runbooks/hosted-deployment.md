@@ -1403,10 +1403,10 @@ Four settings in `deploy/app.env` make story memory (section 4b) cheaper. All ar
 set them, and off everything is as before. The worker reads them when it starts, so after any
 change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the database changes.
 
-- **`STORY_MEMORY_TRIM_FLAGGED=true`** (recommended): when the check flags only a small detail
-  (a person's state, a tie, an event, a theme), that detail is removed and the rest is kept,
-  instead of writing the chapter's notes again. To stop: `STORY_MEMORY_TRIM_FLAGGED=false`.
-  Notes already trimmed stay as they are.
+- **`STORY_MEMORY_TRIM_FLAGGED=true`** (**do not turn on for now**; see the note below): when the
+  check flags only a small detail (a person's state, a tie, an event, a theme), that detail is
+  removed and the rest is kept, instead of writing the chapter's notes again. To stop:
+  `STORY_MEMORY_TRIM_FLAGGED=false`. Notes already trimmed stay as they are.
 - **`FLEX_WAIT_SECONDS=30`** (recommended): when the half-price lane has no room for a call, the
   worker asks it again a few times over up to 30 seconds before paying full price (0 to 120; 0
   pays full price at once). The worker's job lease grows by the same amount. The worker's log
@@ -1421,6 +1421,22 @@ change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the 
   begun with the other model keep it and new books use terra; removed, every book begun with the
   other model stops building (the job fails with a model migration required, and is not
   retried).
+
+**Amended (2026-12-16).** On 15 December 2026, with `STORY_MEMORY_TRIM_FLAGGED=true` and
+`FLEX_WAIT_SECONDS=30`, one chapter was built 40 times between 09:36 and 10:13 UTC: 100
+extraction calls and 214 review calls, $1.08 in all. Each job failed with `internal_error` and
+was cancelled in favour of the job a reader's page turn had left waiting. It stopped when the
+provider's credit ran out. The error behind it was not found (ADR 0061, "Amended").
+
+Now a chapter is paid for at most twice: after two failed runs that paid, the next run publishes
+it as unremembered, at no cost. Problems with the writer's account and caps do not count toward
+the two. A waiting job also keeps the attempts of the job it replaces. No default changed.
+
+**Leave `STORY_MEMORY_TRIM_FLAGGED` off** until both of these are true:
+
+- its hosted test passes;
+- one chapter has been built on the server with trimming on while you watch
+  `docker compose -f deploy/compose.yaml logs -f worker` and the job's row in `jobs`.
 
 ## 4q. The free catalogue's index, built ahead (ADR 0062)
 

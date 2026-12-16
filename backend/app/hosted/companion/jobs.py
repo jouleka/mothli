@@ -274,8 +274,10 @@ class _LeasedCatalog(HostedCompanionCatalog):
 
 
 KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "passage_index"})
-# Two runs that failed on a chapter for a reason the chapter causes make the next run keep it as
-# an unremembered chapter (ADR 0042 section 2).
+# Two runs that failed on a chapter for a reason the chapter causes, or that paid on it and
+# failed for any reason but the writer's account or a cap (``NOT_THE_CHAPTERS``), make the next
+# run keep it as an unremembered chapter, at no cost (ADR 0042 section 2; ADR 0061 amended
+# 2026-12-16): no chapter is paid for more than twice.
 UNREMEMBERED_AFTER = 2
 
 
@@ -554,7 +556,9 @@ class CompanionJobs:
 
         One run of any reader builds a chapter: a run that finds the chapter's build slot taken
         spends nothing and asks for this reader's next run ``CHAPTER_TAKEN_WAIT`` later. Two
-        failed runs on a chapter, of any readers of the file, keep it unremembered; an edition
+        failed runs on a chapter, of any readers of the file, for a reason the chapter causes or,
+        once they paid, for any reason but the writer's account or a cap, keep it unremembered;
+        an edition
         with ``UNREMEMBERED_IN_A_ROW`` chapters in a row kept unremembered is stopped, for every
         reader, before anything is spent, with ``too_many_unremembered``.
 

@@ -36,6 +36,7 @@ from app.hosted.companion.story_memory import remember_chapter
 from app.hosted.jobs import PostgresWorkerRepository, SanitizedFailure
 from app.hosted.tenant.models import OwnerId
 from app.ingest.chapter_extraction import ChapterExtraction
+from app.ingest.extraction.validation import ExtractionVerdict
 from app.ingest.extraction.chapter_text import segment_for_ingest
 from app.ingest.manifest import load_manifest, source_epub_path
 from app.known_names import same_person_names
@@ -136,7 +137,7 @@ class Extractor:
     def complete(self, system, user, *, tier, schema):
         self.calls.append(schema.__name__)
         usage = {"in": self.usage[0], "out": self.usage[1]}
-        if schema.__name__ == "ExtractionVerdict":
+        if issubclass(schema, ExtractionVerdict):     # or a trimming review's located one
             return canned_grounding_verdict(user), usage
         assert schema.__name__ == "Extraction", schema.__name__
         body = user.split("CHAPTER TEXT:\n", 1)[-1]

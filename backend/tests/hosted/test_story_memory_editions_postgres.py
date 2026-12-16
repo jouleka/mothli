@@ -801,7 +801,7 @@ def test_an_expired_lease_frees_the_build_slot_at_the_next_claim_and_not_before(
     assert built_in(database, edition) == [(1, "body")]
     assert models.parts() == [1, 1]                         # A's dead attempt, and B's
     assert [(row["state"], row["payload_metadata"]) for row in jobs_of(database, a.owner)] == [
-        ("succeeded", {"chapter": 1})]                     # the slot was not carried over
+        ("succeeded", {"chapter": 1, "paid": True})]       # the slot was not carried over
     # A's dead calls and B's build, settled once each, by the notes account (ADR 0044 step 4).
     ledger = settled_once(database, notes_account(database))
     assert "extraction-abandoned" in {row["purpose"] for row in ledger}
