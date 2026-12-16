@@ -30,6 +30,20 @@ describe("exact page source anchors", () => {
     document.querySelector("h2")!.id = "two";
     expect(atomAtRange(atoms, "book.xhtml", range, "start")).toBe(null);
   });
+  test("indexes a shared file once and rejects duplicate names on another element", () => {
+    document.body.innerHTML = '<a id="one" name="one"></a><p>Start.</p><a name="two"></a><p>Later.</p>';
+    const range = document.createRange(); range.selectNodeContents(document.querySelectorAll("p")[1]);
+    const atoms = [{href:"book.xhtml#one"}, {href:"book.xhtml#two"}] as Parameters<typeof atomAtRange>[0];
+    const scan = vi.spyOn(document, "querySelectorAll");
+    try {
+      expect(atomAtRange(atoms, "book.xhtml", range, "end")).toBe(1);
+      expect(scan).toHaveBeenCalledTimes(1);
+      document.body.insertAdjacentHTML("beforeend", '<p id="two">Ambiguous</p>');
+      expect(atomAtRange(atoms, "book.xhtml", range, "end")).toBeNull();
+    } finally {
+      scan.mockRestore();
+    }
+  });
   test("text ahead of a file's first chapter anchor belongs to the previous chapter", () => {
     document.body.innerHTML = '<p>End of six.</p><h2 id="seven">Seven</h2><p>Start of seven.</p><h2 id="eight">Eight</h2>';
     const range = document.createRange(); range.selectNodeContents(document.querySelectorAll("p")[0]);

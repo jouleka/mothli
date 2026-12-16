@@ -79,7 +79,7 @@ export function useReaderPopover() {
     };
     const onPointerDown = (event: Event) => {
       const target = event.target;
-      if (!(target instanceof Node)) return;
+      if (!(target instanceof Node) || (target instanceof Element && target.closest("dialog[open]"))) return;
       if (
         panelRef.current?.contains(target) ||
         triggerRef.current?.contains(target)

@@ -26,12 +26,54 @@ const SAME = new Map(Object.entries({
   professor: "prof", madame: "mme", mademoiselle: "mlle",
 }));
 
-const NO_NAME = /^(?:\p{L}+\.|the|miss|lady|lord|sir|madame|monsieur|mademoiselle|doctor|captain|colonel|major|general|inspector|professor|father|aunt|uncle|count|countess|prince|princess|king|queen|duke|duchess|baron|baroness|reverend|mister|master|mistress|dame|brother|sister|old|young)$/iu;
-/** The short name a button uses ("Ask Mothli about Elizabeth"). A title or "The" alone names
- * nobody ("Mr."), so such a name stays whole. */
+// Display only. Never strip a title to guess a surname or invent a new searchable alias.
+// Compare folded words, but show the original spelling, accents and punctuation.
+const TITLES = new Set(`
+  mr mrs ms mx mister miss missus master mistress madam maam sir dame lady lord
+  dr doctor prof professor rev reverend fr father mother brother sister saint st
+  capt captain col colonel maj major gen general lt lieutenant sgt sergeant adm admiral
+  inspector detective officer commander judge aunt uncle old young
+  count countess prince princess king queen duke duchess baron baroness earl
+  monsieur mme madame mlle mademoiselle messieurs mesdames
+  sr sra srta senor senora senorita senhor senhora don dona dom
+  signor signore signora signorina herr frau fraulein doktor
+  pan pani gospodin gospozha bey hanim efendi sheikh imam rabbi
+  the a an le la les l el los las il lo gli un una der die das de den het
+`.trim().split(/\s+/));
+
+/** Only shorten when the first word looks like a standalone given name. Keep initials,
+ * abbreviated titles, inverted names and scripts without clear given-name order whole. */
 export function shortName(name: string) {
-  const first = name.split(/\s+/)[0] ?? name;
-  return NO_NAME.test(first) ? name : first;
+  const full = name.trim();
+  const first = full.split(/\s+/, 1)[0];
+  if (!first || first === full || !/^\p{Lu}[\p{L}\p{M}’'\u2010\u2011-]+$/u.test(first) ||
+      !/\p{Ll}/u.test(first) || TITLES.has(foldName(first))) return full;
+  return first;
+}
+
+type Named = Searchable & { entity_id: string | number; type?: string | null };
+
+/** Compare against the entire visible roster, even when the map shows just one page.
+ * A revealed alias or personal nickname may rule out a short form, never supply one. */
+export function readerNames(roster: Iterable<Named>) {
+  const owner = new Map<string, Named["entity_id"] | null>();
+  const reserve = (word: string, id: Named["entity_id"]) => {
+    const key = foldName(word);
+    owner.set(key, owner.has(key) && owner.get(key) !== id ? null : id);
+  };
+  for (const entity of roster) {
+    reserve(shortName(entity.name), entity.entity_id);
+    for (const alias of entity.aliases ?? []) reserve(alias, entity.entity_id);
+  }
+  return (entity: Named, calledAs?: string) => {
+    if (entity.type && entity.type !== "character") return entity.name;
+    // The tapped spelling is already in the reader's text. Reject a lone title or initial.
+    const tapped = calledAs?.trim();
+    const candidate = tapped && !TITLES.has(foldName(tapped)) && !/^[\p{L}.]+\.$/u.test(tapped)
+      ? tapped : shortName(entity.name);
+    const id = owner.get(foldName(candidate));
+    return id === undefined || id === entity.entity_id ? candidate : entity.name;
+  };
 }
 
 /** Accents off, lowercase, punctuation to spaces, one space between words. */

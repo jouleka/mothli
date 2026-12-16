@@ -42,10 +42,19 @@ def _started(book_id, book, state, manifest, chapters, catalog):
                               offset=point["offset"])
 
 
-def read_snapshot(book_id, catalog, settings, worker):
+def _read_length(chapter):
+    """Canonical length from the verified parse, or count directly for other source adapters."""
+    if "read_length" in chapter:
+        return chapter["read_length"]
+    return len(normalize_source(chapter["text"]))
+
+
+def read_snapshot(book_id, catalog, settings, worker, *, include_text=True):
     """(point, chapters, state, manifest, book, map) for the read map as it stands now.
 
     ``chapters`` holds, for each chapter with anything read, its read stretches joined by GAP.
+    With include_text=False, each entry holds just ordinal and whole, enough for skipped_before.
+    The map, reading pass and source are verified on every request in both cases.
     ``point`` names where the reader is; its id changes whenever the map or that place does.
     """
     state, book, manifest, chapters = source_state(book_id, catalog, settings, worker)
@@ -62,17 +71,22 @@ def read_snapshot(book_id, catalog, settings, worker):
             whole, finished = (chapter["ordinal"] if all_whole else whole,
                                chapter["ordinal"] if all_finished else finished)
             continue
-        text = normalize_source(chapter["text"])
-        ranges = [(a, min(b, len(text))) for a, b in held.get(chapter["ordinal"], []) if a < len(text)]
-        complete = ranges == [(0, len(text))] or not text
-        share = sum(b - a for a, b in ranges) / len(text) if text else 1
+        stretches = held.get(chapter["ordinal"], [])
+        text = normalize_source(chapter["text"]) if include_text and stretches else None
+        length = len(text) if text is not None else _read_length(chapter)
+        ranges = [(a, min(b, length)) for a, b in stretches if a < length]
+        complete = ranges == [(0, length)] or not length
+        share = sum(b - a for a, b in ranges) / length if length else 1
         all_whole = all_whole and complete
-        all_finished = all_finished and (complete or (share >= FINISHED_SHARE and covers(ranges, len(text))))
+        all_finished = all_finished and (complete or (share >= FINISHED_SHARE and covers(ranges, length)))
         whole, finished = (chapter["ordinal"] if all_whole else whole,
                            chapter["ordinal"] if all_finished else finished)
-        if ranges and text.strip():
+        if ranges and text is None:
+            permitted.append({"ordinal": chapter["ordinal"], "whole": complete})
+        elif ranges:
             entry = {**chapter, "chapter_key": chapter["key"], "revealed_at": chapter["ordinal"],
                      "text": GAP.join(text[a:b] for a, b in ranges), "whole": complete}
+            entry.pop("read_length", None)  # The full chapter length does not describe this slice.
             if chapter["ordinal"] == atom:
                 # What the reader has just read: the read stretch that ends where they are.
                 entry["recent"] = next((text[a:offset] for a, b in ranges if a < offset <= b), "")
@@ -148,7 +162,8 @@ def sync_counter(book_id, catalog, settings, worker, *, with_place=False):
     The cast, recap, chapter closeout and chapter titles follow that counter. It is the last
     chapter up to which every chapter is finished, so those views never run ahead of the reader.
     """
-    point, chapters, state, manifest, book, _held = read_snapshot(book_id, catalog, settings, worker)
+    point, chapters, state, manifest, book, _held = read_snapshot(
+        book_id, catalog, settings, worker, include_text=False)
     if state["bookmark"] != state["finished_through"]:
         catalog.set_bookmark(book_id, state["finished_through"])
     if with_place:
@@ -183,11 +198,10 @@ def record_page(book_id, start, end, catalog, settings, worker, *, skimmed=False
         return None
     _started(book_id, book, state, manifest, chapters, catalog)
     first, last = chapters[start.atom - 1], chapters[end.atom - 1]
-    length = len(normalize_source(first["text"]))
     if start.atom == end.atom:
         stretches = [(start.atom, anchor_offset(first["text"], start), anchor_offset(last["text"], end))]
     else:
-        stretches = (([(start.atom, anchor_offset(first["text"], start), length)] if inside[0] else [])
+        stretches = (([(start.atom, anchor_offset(first["text"], start), _read_length(first))] if inside[0] else [])
                      + ([(end.atom, 0, anchor_offset(last["text"], end))] if inside[1] else []))
     if any(b < a for _, a, b in stretches) or sum(b - a for _, a, b in stretches) > PAGE_CHARS:
         raise ValueError("page anchors do not bound one page")
@@ -201,7 +215,7 @@ def record_page(book_id, start, end, catalog, settings, worker, *, skimmed=False
     here, _begin, finish = stretches[-1]
     catalog.set_read_position(book_id, incarnation=book["incarnation"], atom=here, offset=finish)
     held = catalog.get_read_map(book_id, incarnation=book["incarnation"])
-    return any(held.get(atom) == [(0, len(normalize_source(chapters[atom - 1]["text"])))]
+    return any(held.get(atom) == [(0, _read_length(chapters[atom - 1]))]
                for atom, _, _ in stretches)
 
 
@@ -215,7 +229,7 @@ def mark_chapters(book_id, atoms, *, read, source, catalog, settings, worker):
     for atom in atoms:
         if read:
             catalog.add_read_range(book_id, incarnation=book["incarnation"], atom=atom, start=0,
-                                   end=len(normalize_source(by_atom[atom]["text"])), source=source)
+                                   end=_read_length(by_atom[atom]), source=source)
         else:
             catalog.clear_read_map(book_id, atom=atom)
 
@@ -229,9 +243,17 @@ def chapter_fractions(book_id, catalog, settings, worker):
     for chapter in chapters:
         if not is_content(manifest["atoms"][chapter["ordinal"] - 1]):
             continue
-        length = len(normalize_source(chapter["text"]))
-        read = sum(min(b, length) - a for a, b in held.get(chapter["ordinal"], []) if a < length)
-        shares.append({"atom": chapter["ordinal"], "read": round(read / length, 4) if length else 0})
+        length = _read_length(chapter)
+        ranges = held.get(chapter["ordinal"], [])
+        # Search treats 1 as permission to use the entire chapter. Even a single
+        # unread character in a long chapter must survive four-decimal rounding.
+        share = 0.0 if length else 0
+        if length and ranges == [(0, length)]:
+            share = 1.0
+        elif length and ranges:
+            read = sum(min(b, length) - a for a, b in ranges if a < length)
+            share = min(0.9999, round(read / length, 4))
+        shares.append({"atom": chapter["ordinal"], "read": share})
     return shares
 
 
@@ -296,16 +318,35 @@ def prefix_map(atom, offset):
     return {**{earlier: [(0, END)] for earlier in range(1, atom)}, **({atom: [(0, offset)]} if offset else {})}
 
 
-def visible_turns(book_id, book, held, catalog, *, limit, reactions=False):
+def before_place(point, atom, stop):
+    # A reader can mark chapters read without ever having opened the book.
+    return not point["atom"] or (atom, stop) <= (point["atom"], point["offset"])
+
+
+def current_passage(ref, point):
+    return point and ref["epoch"] == point["position_epoch"] and before_place(point, ref["atom"], ref["stop"])
+
+
+def current_exchanges(turns, points):
+    """A rewind hides the question as well as its linked reply, even inside a read stretch.
+    Join by the internal request id, never adjacency: replies may finish concurrently.
+    Turns without links keep their original read-map policy."""
+    hidden = {t["request_id"] for t in turns if any(
+        not current_passage(ref, points.get(ref["book_id"])) for ref in t.get("passage_refs", []))}
+    return [t for t in turns if t.get("request_id") not in hidden]
+
+
+def visible_turns(book_id, book, held, catalog, *, point, limit, reactions=False):
     """One book's stored turns that may be said and shown again, oldest first; ``limit`` keeps the latest.
 
     Every reader of a book's turns comes through here: the book's conversation, the reactions of
     the reader profile, and what the writer is given with the next question. ``held`` is what is
     read of the book now (``prefix_map`` when the read map is off). "Read it fresh" and "I haven't
     read this" hide the turns written from that text, wherever the reader was when they asked;
-    reading it again brings them back.
+    reading it again brings them back, except links from an earlier pass.
     """
     read = book_record(book_id, book, held)
-    turns = catalog.get_turns(book_id, incarnation=book["incarnation"], reactions=reactions)
-    return [turn for turn in turns
-            if turn["drew_on"] and book_id in turn["drew_on"] and written_from_read(turn, read)][-limit:]
+    turns = catalog.get_turns(book_id, incarnation=book["incarnation"])
+    return [turn for turn in current_exchanges(turns, {book_id: point})
+            if (not reactions or turn["reaction"]) and turn["drew_on"]
+            and book_id in turn["drew_on"] and written_from_read(turn, read)][-limit:]

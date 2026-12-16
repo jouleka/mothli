@@ -6,7 +6,7 @@ import { LastScene, type SceneChapter, type SceneList, type SceneLookup, type Sc
  * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type ChapterNote, type Character, type CharacterScene, type EntityId, type StoryEntity } from "../api";
-import { searchEntities, shortName, STORY_KINDS } from "../companion/storySearch";
+import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
 import { Icon, type IconName } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 
@@ -468,7 +468,7 @@ export function PeoplePanel({
             {verified && !mine?.hidden && !person && detail.note && <p className="memory-intro lp-voice">Last I noted: {detail.note}</p>}
             <button type="button" className="lp-lamp-button memory-ask" onClick={() => onAsk(name, type)}>
               <Moth mood="curious" size={22} glow={false} />
-              Ask Mothli about {person ? shortName(name) : name}
+              Ask Mothli about {readerNames(sorted)(detail)}
             </button>
             {sceneLookup && (
               <LastScene key={sceneKey} person={selected} kind={type} lookup={sceneLookup}

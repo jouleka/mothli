@@ -19,7 +19,7 @@ from app.home_conversation import HOME
 from app.hosted.companion import OwnerBoundAdapter, as_uuid, check_position
 
 _TURN_COLUMNS = ("turn_id,position_epoch,atom,source_offset,role,content,reaction,created_at,"
-                 "drew_on")
+                 "drew_on,passage_refs,request_id")
 
 
 def _check_epoch(value) -> None:
@@ -35,25 +35,27 @@ def _turn(row):
             "atom": row["atom"], "source_offset": row["source_offset"], "role": row["role"],
             "content": row["content"], "reaction": int(row["reaction"]),
             "created_at": row["created_at"].astimezone(UTC).isoformat(),
-            "drew_on": row["drew_on"]}
+            "request_id": row["request_id"], "drew_on": row["drew_on"],
+            "passage_refs": row["passage_refs"] or []}
 
 
 class TurnStore(OwnerBoundAdapter):
     __slots__ = ()
 
     def add_turn(self, book_id, *, incarnation, position_epoch, atom, offset, role, content,
-                 reaction=False, request_id=None, drew_on=None):
+                 reaction=False, request_id=None, drew_on=None, passage_refs=None):
         """Store one turn; returns its id (an increasing integer, the conversation's order).
 
         ``drew_on``: {book_id: [incarnation, read map]} as it was when the turn's prompt was
-        built; it decides alone whether the turn may be shown again. A turn of a book is stored
+        built; linked exchanges also check the current place and pass. A turn of a book is stored
         only against a live book of this owner, in that shelf lifetime.
         """
         _check_epoch(position_epoch)
         check_position(atom)
         check_position(offset)
         record = None if drew_on is None else Jsonb(drew_on)
-        values = (position_epoch, atom, offset, role, content, bool(reaction), request_id, record)
+        values = (position_epoch, atom, offset, role, content, bool(reaction), request_id, record,
+                  Jsonb(passage_refs) if passage_refs else None)
         with self._transaction() as conn:
             if book_id is None:
                 if incarnation != HOME:
@@ -61,16 +63,16 @@ class TurnStore(OwnerBoundAdapter):
                 row = conn.execute(
                     """INSERT INTO public.conversation_turns
                          (owner_id,book_id,book_incarnation,position_epoch,atom,source_offset,
-                          role,content,reaction,request_id,drew_on)
-                       VALUES (%s,NULL,NULL,%s,%s,%s,%s,%s,%s,%s,%s)
+                          role,content,reaction,request_id,drew_on,passage_refs)
+                       VALUES (%s,NULL,NULL,%s,%s,%s,%s,%s,%s,%s,%s,%s)
                        RETURNING turn_id""",
                     (self._owner.value, *values)).fetchone()
             else:
                 row = conn.execute(
                     """INSERT INTO public.conversation_turns
                          (owner_id,book_id,book_incarnation,position_epoch,atom,source_offset,
-                          role,content,reaction,request_id,drew_on)
-                       SELECT book.owner_id,book.id,book.incarnation,%s,%s,%s,%s,%s,%s,%s,%s
+                          role,content,reaction,request_id,drew_on,passage_refs)
+                       SELECT book.owner_id,book.id,book.incarnation,%s,%s,%s,%s,%s,%s,%s,%s,%s
                        FROM public.books AS book
                        WHERE book.owner_id=%s AND book.id=%s AND book.incarnation=%s
                          AND book.deleted_at IS NULL

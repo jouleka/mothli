@@ -3,6 +3,7 @@
  * opens the full chat. It never covers the text and never blocks reading. */
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { api, type CatchMeUp, type EntityId } from "../api";
+import { readerNames } from "../companion/storySearch";
 import { Icon } from "../ui/Icon";
 import { Moth, type MothMood } from "../ui/Moth";
 import { PersonAvatar } from "./StoryMemory";
@@ -32,6 +33,7 @@ export function MothCorner({
   onDismiss: () => void;
   onPerson: (id: EntityId) => void;
 }) {
+  const short = readerNames(note?.people ?? []);
   const speaking = !!welcome || !!note;
   return (
     <div className="mc">
@@ -42,9 +44,9 @@ export function MothCorner({
           {note.people && note.people.length > 0 && (
             <div className="mc-people">
               {note.people.slice(0, 4).map((person) => (
-                <button key={person.entity_id} type="button" onClick={() => onPerson(person.entity_id)}>
+                <button key={person.entity_id} aria-label={person.name} type="button" onClick={() => onPerson(person.entity_id)}>
                   <PersonAvatar id={person.entity_id} name={person.name} size={28} />
-                  {person.name.split(/\s+/)[0]}
+                  {short(person)}
                 </button>
               ))}
             </div>
@@ -166,15 +168,16 @@ export function WelcomeBackCard({
 
   const people = useMemo(() => {
     const seen = new Set<EntityId>();
-    const list: { id: EntityId; name: string }[] = [];
+    const list: { entity_id: EntityId; name: string }[] = [];
     for (const member of recap?.cast ?? []) {
       if (seen.has(member.entity_id)) continue;
       seen.add(member.entity_id);
-      list.push({ id: member.entity_id, name: member.name });
+      list.push({ entity_id: member.entity_id, name: member.name });
       if (list.length === 3) break;
     }
     return list;
   }, [recap]);
+  const short = readerNames(recap?.cast ?? []);
 
   return (
     <section className="mc-bubble welcome-back" aria-label="Welcome back">
@@ -195,9 +198,9 @@ export function WelcomeBackCard({
       {people.length > 0 && (
         <div className="mc-people">
           {people.map((person) => (
-            <button key={person.id} type="button" onClick={() => onPerson(person.name)}>
-              <PersonAvatar id={person.id} name={person.name} size={28} />
-              {person.name.split(/\s+/)[0]}
+            <button key={person.entity_id} aria-label={person.name} type="button" onClick={() => onPerson(person.name)}>
+              <PersonAvatar id={person.entity_id} name={person.name} size={28} />
+              {short(person)}
             </button>
           ))}
         </div>

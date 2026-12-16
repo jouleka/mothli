@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 import { ReaderNavigation } from "./BookNavigation";
@@ -113,4 +113,25 @@ describe("ReaderNavigation with the read map", () => {
     fireEvent.click(screen.getByRole("button", { name: /^contents$/i }));
     expect(screen.queryByRole("button", { name: /I’ve read/ })).toBeNull();
   });
+});
+
+test("search drops visible and in-flight excerpts after revocation or a new reading pass", async () => {
+  const { rerender } = render(<ReaderNavigation {...props} searchScope="first" />);
+  fireEvent.click(screen.getByRole("button", { name: /^contents$/i }));
+  fireEvent.click(screen.getByRole("tab", { name: /search pages/i }));
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "lantern" } });
+  const find = screen.getByRole("button", { name: /^find$/i });
+  fireEvent.click(find);
+  expect(await screen.findByRole("button", { name: /lantern/i })).toBeTruthy();
+  rerender(<ReaderNavigation {...props} searchScope="first" searchableChapters={0} />);
+  expect(screen.queryByText("lantern")).toBeNull();
+  let finish!: () => void;
+  const wait = new Promise<void>(resolve => { finish = resolve; });
+  rerender(<ReaderNavigation {...props} searchScope="first" onSearch={async () => { await wait; return props.onSearch(); }} />);
+  fireEvent.click(find);
+  expect(screen.getByText(/searching the pages/i)).toBeTruthy();
+  rerender(<ReaderNavigation {...props} searchScope="second" />);
+  await act(async () => finish());
+  expect(screen.queryByText("lantern")).toBeNull();
+  expect(screen.queryByText(/searching the pages/i)).toBeNull();
 });

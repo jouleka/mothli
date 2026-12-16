@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { Atlas, EntityId, PencilMark, StoryEntity } from "../api";
-import { searchEntities, shortName, STORY_KINDS } from "../companion/storySearch";
+import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { blank, failure, indexAtlas, type Branch, type World, type useAtlas } from "./atlasModel";
@@ -92,6 +92,7 @@ function Finder({ world, omit, select }: { world: World; omit?: EntityId; select
 function Tree({ focus, branches, world, inspect, visit, list }: {
   focus: StoryEntity; branches: Branch[]; world: World; inspect(id: EntityId): void; visit(id: EntityId): void; list: boolean;
 }) {
+  const short = useMemo(() => readerNames([...world.entities.values()].map(world.searchable)), [world]);
   const root = useRef<HTMLDivElement>(null);
   const [paths, draw] = useState<string[]>([]);
   const [lit, light] = useState(-1);
@@ -146,7 +147,7 @@ function Tree({ focus, branches, world, inspect, visit, list }: {
         </button>
         <button className="ink-tie" aria-label={"Connection details: " + label} onClick={() => inspect(e.entity_id)}>
           {directional ? <>
-            {from.type === "character" ? shortName(from.name) : from.name} · <em>{words}</em> · {to.type === "character" ? shortName(to.name) : to.name}
+            {short(from)} · <em>{words}</em> · {short(to)}
           </> : words}
           {history.length > 1 && <small>{history.length} moments</small>}
         </button>
@@ -342,13 +343,13 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
                     <p>{world.entities.get(tie.src_entity)?.name} · <em>{tie.label || tie.rel_type}</em> · {world.entities.get(tie.dst_entity)?.name}</p>
                     {tie.shared_event && <p className="ink-event">{tie.shared_event}</p>}
                     {found && <button className="ink-passage" onClick={() => open(found)}>
-                      Read passage <Icon name="arrowRight" size={15} />
+                      See nearby names <Icon name="arrowRight" size={15} />
                     </button>}
                   </li>;
                 })}
               </ol> : !marked(mark) && <p>No connection recorded at this point.</p>)}
-              <h4>{detail ? "Pages that name both" : "Earlier appearances"}</h4>
-              {detail && <small>Names nearby don’t establish a meeting.</small>}
+              <h4>{detail ? "Nearby mentions" : "Earlier appearances"}</h4>
+              {detail && <small>Nearby names alone don’t establish a relationship.</small>}
             </>}
             empty="No clear mentions here." load={(signal, before) =>
               lookup.history!(focus.entity_id, signal, { before, together: other, atlas: true, bookmark: at })} />

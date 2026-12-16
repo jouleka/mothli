@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "required_surface_classes": [
     "list",
     "get",
@@ -308,6 +308,14 @@
       "access": "read",
       "repository_method": "HostedCompanionCatalog.get_read_map",
       "cross_tenant_test": "test_last_scene_requires_paid_access_and_rejects_another_readers_book"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/answer-passage",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.get_turns",
+      "cross_tenant_test": "test_answer_passages_require_current_owners_visible_assistant_turn"
     },
     {
       "method": "POST",

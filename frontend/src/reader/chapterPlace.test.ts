@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Atom } from "../api";
-import { chapterCount, chapterLine, chapterNumber, chaptersFinished, finishedNoteFor, shelfJourney } from "./chapterPlace";
+import { chapterCount, chapterLine, chapterNumber, chaptersFinished, finishedNoteFor, searchableThrough, startingPlaces, shelfJourney } from "./chapterPlace";
 
 const atom = (ordinal: number, title: string, content_number: number | null | undefined): Atom => ({
   ordinal, href: `f${ordinal}.xhtml`, title, part_label: "", char_len: 1000,
@@ -80,4 +80,21 @@ describe("the chapter finished note", () => {
   it("is offered by an older server's manifest as before", () => {
     expect(finishedNoteFor(older, 1, 2)?.chapter).toBe(2);
   });
+});
+
+it("bounds search by the first incomplete mapped chapter even before a bookmark refresh", () => {
+  expect(searchableThrough(6, { 2: 1, 3: 0.9999, 4: 1 })).toBe(3);
+  expect(searchableThrough(6, { 0: 0, 1: 1 })).toBe(0);
+  expect(searchableThrough(1, { 0: 1, 1: 1 })).toBe(1);
+  expect(searchableThrough(4)).toBe(4);
+});
+
+it("builds starting-place choices with the same counts across front matter, gaps and legacy books", () => {
+  for (const atoms of [alice, pride, [atom(1, "Cover", null), atom(2, "I", 1), atom(3, "", null), atom(4, "II", 2)],
+    [atom(1, "I", undefined), atom(2, "II", undefined)]]) {
+    expect(startingPlaces(atoms)).toEqual(atoms.flatMap((_, index) => {
+      const number = chapterNumber(atoms, index);
+      return number == null ? [] : [{ index, number, before: chaptersFinished(atoms, index) }];
+    }));
+  }
 });

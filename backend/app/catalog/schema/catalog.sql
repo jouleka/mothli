@@ -142,7 +142,8 @@ CREATE TABLE IF NOT EXISTS conversation_turns (
   reaction       INTEGER NOT NULL DEFAULT 0,  -- a reader turn judged a reaction to the book
   request_id     TEXT,
   created_at     TEXT NOT NULL,
-  drew_on        TEXT
+  drew_on        TEXT,
+  passage_refs   TEXT
 );
 
 CREATE INDEX IF NOT EXISTS ix_turns_book ON conversation_turns(book_id, atom, source_offset, turn_id);

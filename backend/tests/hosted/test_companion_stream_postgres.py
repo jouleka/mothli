@@ -887,3 +887,37 @@ def test_a_reply_holds_no_database_connection_while_a_model_answers(chat_app, re
     assert sentences(a.ask(book)) == [line(1, 2)]
     assert counts["write"] == [0]
     assert counts["check"] and set(counts["check"]) == {0}
+
+
+def test_answer_passages_require_current_owners_visible_assistant_turn(chat_app, readers, monkeypatch):
+    a, b = reader(chat_app, readers), reader(chat_app, readers, "b")
+    first = upload(a.client, a.tokens, "a", lamp_book())
+    second = upload(b.client, b.tokens, "b", lamp_book())
+    for user, book in ((a, first), (b, second)):
+        user.read(book, 2, 30, 34)
+    client = chat_app[2].state.platform_client
+    stand = StandIns(client, monkeypatch, reply=line(2, 31))
+
+    def review(state, questions, **options):
+        answers, usage = stand.evaluate(state, questions, **options)
+        if "excerpt_support" in questions:
+            assert state["excerpt"] == line(2, 31)
+            answers["excerpt_support"] = {"choice": "direct", "probabilities": {"direct": .99}}
+        return answers, usage
+
+    monkeypatch.setattr(client.jev, "evaluate", review)
+    ref, = a.ask(first, "What did Corvus do?")[-1]["answer"]["passages"]
+    body = {"id": ref["id"], "home": False}
+    path = f"/api/books/{first}/answer-passage"
+    result = a.call("POST", path, body)
+    assert result.status_code == 200 and result.json()["scene"]["name"] == line(2, 31)
+    assert a.call("GET", f"/api/books/{first}/conversation").json()["turns"][-1]["passages"] == [ref]
+    assert b.call("POST", path, body).status_code == 404
+    assert b.call("POST", f"/api/books/{second}/answer-passage", body).status_code == 404
+    batch = {"ids": [ref["id"]]}
+    assert a.call("POST", path, batch).json()["turns"][0]["passages"] == [ref]
+    assert b.call("POST", path, batch).status_code == 404
+    assert b.call("POST", f"/api/books/{second}/answer-passage", batch).json() == {"turns": []}
+    a.mark(first, [2], read=False)
+    assert a.call("POST", path, body).status_code == 404
+    assert a.call("POST", path, batch).json() == {"turns": []}

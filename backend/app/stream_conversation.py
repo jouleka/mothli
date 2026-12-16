@@ -23,6 +23,7 @@ from uuid import uuid4
 from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict
 
+from app.answer_passages import Evidence, candidates, public_passages
 from app.ask import (MAX_SEMANTIC_HITS, AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
                      conversation_retrieval_question, recap_request, retrieve_ask_sources, source_facts)
 from app.ask_context import complete_ask_context
@@ -178,6 +179,39 @@ def take_sentences(buffer, *, final=False):
             sentences.append(last)
         rest = ""
     return sentences, rest
+
+
+def complete_introduction(source, names, chapters, held, point):
+    """A who-is window can end a word short of the answer. Trade only its clipped
+    leading fragment for the end of that named sentence. Keep the selected source,
+    id and byte budget. Never search for another occurrence or bridge a read gap."""
+    atom, text, offset = source["ordinal"], source["text"], source.get("source_offset")
+    ranges = held.get(atom, [])
+    if (not offset or not text[:1].islower() or len(ranges) != 1 or ranges[0][0] != 0
+            or (point["atom"] and atom > point["atom"])):
+        return source
+    complete, tail = take_sentences(text)
+    tail = tail.strip()
+    if not complete or not names.intersection(word_tokens(tail, min_length=3)):
+        return source
+    end = ranges[0][1]
+    if atom == point["atom"]:
+        end = min(end, point["offset"])
+    stop = offset + len(text)
+    if stop >= end:
+        return source
+    window = read_window(chapters, held, atom, offset, min(end, stop + 96))
+    if not window or not window.startswith(text):
+        return source
+    # Require the next sentence to have begun within the same admitted text.
+    more, _ = take_sentences(window[len(text) - len(tail):])
+    if not more or more[0] == tail or not more[0].startswith(tail):
+        return source
+    cut = len(complete[0]) + 1
+    revised = window[cut:len(text) - len(tail) + len(more[0])]
+    if len(revised.encode()) > len(text.encode()) or _passage_size(revised) > _passage_size(text):
+        return source
+    return {**source, "text": revised, "source_offset": offset + cut}
 
 
 def _folded(text):
@@ -358,19 +392,22 @@ def check_room(question, identities):
     return CHECK_INPUT_LIMIT - estimate_jev_input("", state, questions) - 512
 
 
+def _passage_size(passage):
+    return len(json.dumps(passage, ensure_ascii=False).encode("utf-8")) + 2
+
+
 def fit_passages(fixed, ranked, *, budget):
     """``fixed`` in full, then as many of ``ranked`` as fit ``budget`` bytes, best first.
 
     Fewer passages can only make the checks stricter, never looser. The writer should be given
     the same passages, or it will write from text its checker does not have.
     """
-    def size(passage):
-        return len(json.dumps(passage, ensure_ascii=False).encode("utf-8")) + 2
-    kept, used = list(fixed), sum(size(passage) for passage in fixed)
+    kept, used = list(fixed), sum(_passage_size(passage) for passage in fixed)
     for passage in ranked:
-        if used + size(passage) <= budget:
+        size = _passage_size(passage)
+        if used + size <= budget:
             kept.append(passage)
-            used += size(passage)
+            used += size
     return kept
 
 
@@ -471,7 +508,7 @@ def failure_fields(failure):
 
 
 def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note, passages_for,
-                    question, identities, read_text, durable, sources=(), phase="stream"):
+                    question, identities, read_text, durable, sources=(), phase="stream", evidence=None):
     """The gates a sentence passes before it is shown, or kept as a note.
 
     ``check(sentence, earlier)`` is Jev's judgment against ``passages_for(sentence)`` and, when
@@ -523,10 +560,16 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
 
     def check(sentence, earlier):
         try:
-            answers = jev_run(*sentence_packet(sentence, earlier, passages_for(sentence),
-                                               question=question, identities=identities),
-                              phase + "-sentence-check")
+            state, questions = sentence_packet(sentence, earlier, passages_for(sentence),
+                                               question=question, identities=identities)
+            if evidence:
+                candidate = evidence.nominate(
+                    state, questions, min(CHECK_INPUT_LIMIT, settings.cost_max_input_tokens_per_call))
+            answers = jev_run(state, questions, phase + "-sentence-check")
             if sentence_cleared(answers):
+                if evidence:
+                    with lock:
+                        evidence.remember(candidate, sentence, earlier, answers)
                 return True
             if sentence_blocked(answers):
                 return False
@@ -845,7 +888,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
     else:
         read_map = prefix_map(point["atom"], point["offset"])
         drew_on = book_record(book_id, book, {ch["ordinal"]: [(0, len(ch["text"]))] for ch in chapters})
-    earlier = visible_turns(book_id, book, read_map, catalog, limit=ASKED_TURNS)
+    earlier = visible_turns(book_id, book, read_map, catalog, point=point, limit=ASKED_TURNS)
     history = [ConversationMessage(role=turn["role"], content=turn["content"][:2000], as_of_chapter=eff)
                for turn in earlier[-HISTORY_TURNS:]]
     question = conversation_question(body.question, history, eff)
@@ -862,6 +905,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
 
     jev_run = jev_runner(catalog, settings, client, book_id, note)
 
+    anchors = []
     signals = {}
     place_now = []          # where the reader is, once known: for offering to count skipped chapters
 
@@ -873,6 +917,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             public.update({k: original[k] for k in ("input_tokens", "output_tokens", "elapsed_ms", "phase")})
         return {"as_of_chapter": eff, "read_frontier": point, "insufficient_evidence": not sentences,
                 "claims": [{"text": s, "citation_ids": []} for s in sentences], "citations": [],
+                **public_passages(anchors),
                 **({"status": "ahead"} if not sentences and (signals.get("ahead") or signals.get("unread_name")) else {}),
                 **({"offers": offers} if (offers := offers_for(sentences, place_now)) else {}),
                 "style": "prose", "stream": True, "dropped_sentences": dropped, "cost": cost,
@@ -880,9 +925,23 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                            "total_ms": round((perf_counter() - started) * 1000, 2),
                            "stages_ms": dict(timings)}}
 
+    def save(sentences):
+        try:
+            where = dict(incarnation=book["incarnation"], position_epoch=point["position_epoch"],
+                         atom=point["atom"], offset=point["offset"], request_id=request_id,
+                         drew_on=drew_on)
+            catalog.add_turn(book_id, role="user", content=body.question,
+                             reaction=bool(signals.get("reaction")), **where)
+            if sentences:
+                catalog.add_turn(book_id, role="assistant", content=" ".join(sentences),
+                                 passage_refs=anchors, **where)
+        except Exception:
+            anchors.clear()
+            logger.warning("conversation turn was not stored")
+
     def events():
+        finished = None
         failure, first_ms, shown, dropped = None, None, 0, 0
-        finished = intent_thread = None
         lookup = index_report = index_ms = None
         try:
             if not chapters:
@@ -981,9 +1040,16 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                     following = next(fitted, None)
             sources = [s for s in core + extra if id(s) in kept]
             notes = [n for n in notes if id(n) in kept]
+            if _IDENTITY_CUE.search(body.question):
+                sources = [complete_introduction(s, asked_names, chapters, drew_on[book_id][1], point)
+                           for s in sources]
             passages = [" ".join(s["text"].split()) for s in sources] + note_passages(notes) + fixed
+            # Manually marked chapters can exist before the reader has opened a page.
+            # At frontier zero a link would put the whole reply beyond the client's boundary.
+            evidence = Evidence(candidates(book, point, chapters, drew_on[book_id][1], manifest, sources)
+                                if eff else ())
             check, safe, outage = sentence_checks(
-                book_id=book_id, catalog=catalog, store=store, settings=settings, writer=writer,
+                book_id=book_id, evidence=evidence, catalog=catalog, store=store, settings=settings, writer=writer,
                 jev_run=jev_run, note=note, passages_for=lambda sentence: passages, question=question,
                 identities=identities, read_text=permitted_text, sources=sources,
                 durable=lambda mem: min(state["bookmark"], state["ingest_progress"],
@@ -1024,9 +1090,20 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                     _, kept, dropped = event
                     if not kept and outage:
                         raise outage.error()
+                    anchors.extend(evidence.anchors(kept))
+                    # A link must resolve on the first tap. The intent check also decides the
+                    # reader's reaction flag, immutable once written. On a slow classification
+                    # prefer an ordinary reply to holding the stream open or losing a reaction.
                     if not kept:
                         intent_thread.join(timeout=2)
-                    finished = kept
+                    if anchors:
+                        intent_thread.join(timeout=.05)
+                        if intent_thread.is_alive():
+                            anchors.clear()
+                    if anchors:
+                        save(kept)
+                    else:
+                        finished = kept
                     yield {"type": "done", "answer": payload(kept, dropped, first_ms)}
         except CostCeilingExceeded as exc:
             failure = exc
@@ -1055,18 +1132,8 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             yield {"type": "error", "status": 500, "message": "reply failed"}
         finally:
             if failure is None and finished is not None:
-                # Stored with what was read when it was asked. Only what the reader saw is kept.
                 intent_thread.join(timeout=2)
-                try:
-                    where = dict(incarnation=book["incarnation"], position_epoch=point["position_epoch"],
-                                 atom=point["atom"], offset=point["offset"], request_id=request_id,
-                                 drew_on=drew_on)
-                    catalog.add_turn(book_id, role="user", content=body.question,
-                                     reaction=bool(signals.get("reaction")), **where)
-                    if finished:
-                        catalog.add_turn(book_id, role="assistant", content=" ".join(finished), **where)
-                except Exception:
-                    logger.exception("conversation turn was not stored")
+                save(finished)
             if notes_builder is not None and settings.reader_story_notes:
                 notes_builder.ensure(book_id)       # catch up after replying, never before
             if recollector is not None and settings.reader_recollections:

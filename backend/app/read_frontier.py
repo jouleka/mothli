@@ -101,8 +101,9 @@ def snapshot(book_id, state, book, manifest, chapters, saved):
         if ch["ordinal"] == atom:
             text = text[:offset]
         if text.strip():
-            permitted.append({**ch, "chapter_key": ch["key"], "text": text,
-                              "revealed_at": ch["ordinal"]})
+            entry = {**ch, "chapter_key": ch["key"], "text": text, "revealed_at": ch["ordinal"]}
+            entry.pop("read_length", None)  # The full chapter length does not describe this prefix.
+            permitted.append(entry)
     return frontier, permitted
 
 

@@ -1,10 +1,15 @@
-import { type FormEvent, useEffect, useRef, useState } from "react";
+import { type FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import type {
   HighlightMark,
   ReaderMark,
   ReaderMarkAnchor,
   SelectionAction,
 } from "../api";
+import { api, type BookTurn } from "../api";
+import { useMoreRows } from "../ui/useMoreRows";
+import { checkedSavedReply, indexPassageTurns } from "../companion/checks";
+import { AnswerPassages } from "./AnswerPassages";
+import type { SceneLookup } from "./LastScene";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { Button } from "../ui/Button";
@@ -29,8 +34,8 @@ export function ReaderMarks({
   onDelete,
   onClearSelection,
   onTalkAboutSelection,
-  savedReplies = [],
-  keptBackReplies = 0,
+  savedReplies = [], sourceBook, sceneLookup,
+  keptBackReplies = 0, hasPriorPassages = false,
   onNavigateReply,
   onDeleteReply,
   openRequest = 0,
@@ -55,14 +60,17 @@ export function ReaderMarks({
   onDelete: (mark: ReaderMark) => void;
   onClearSelection: () => void;
   onTalkAboutSelection?: () => void;
-  savedReplies?: SavedCompanionReply[];
+  savedReplies?: (SavedCompanionReply & { filedPass?: string })[];
+  sourceBook?: string;
+  sceneLookup?: SceneLookup;
   /** Saved replies not shown because the pages they were written from no longer count as read. */
   keptBackReplies?: number;
+  hasPriorPassages?: boolean;
   onNavigateReply?: (reply: SavedCompanionReply) => void;
-  onDeleteReply?: (id: string) => void;
+  onDeleteReply?: (id: string, filedPass?: string) => void;
   openRequest?: number;
   /** The part of the Notebook an open request shows. */
-  openTo?: "all" | "mothli";
+  openTo?: "all" | "mothli" | "resume";
   /** The book's own chapter name for a piece ("Chapter 2"), as the footer counts them. */
   chapterName?: (ordinal: number) => string | null;
   onSourceJump?: () => void;
@@ -76,21 +84,57 @@ export function ReaderMarks({
   const [query, setQuery] = useState("");
   const noteRef = useRef<HTMLTextAreaElement>(null);
   const busy = /^(saving|deleting)\b/.test(status);
-  const visibleMarks = marks.filter((mark) =>
+  const needle = query.trim().toLocaleLowerCase();
+  const visibleMarks = useMemo(() => !open || filter === "mothli" ? [] : marks.filter(mark =>
     (filter === "all" || mark.kind === filter) &&
-    `${mark.selected_text ?? ""} ${mark.body ?? ""} ${mark.label ?? ""}`.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()),
-  ).sort((a, b) => a.anchor.atom - b.anchor.atom);
+    (!needle || `${mark.selected_text ?? ""} ${mark.body ?? ""} ${mark.label ?? ""}`.toLocaleLowerCase().includes(needle)),
+  ).sort((a, b) => a.anchor.atom - b.anchor.atom), [marks, open, filter, needle]);
 
-  const visibleReplies = savedReplies.filter(reply => `${reply.question} ${reply.body}`.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()));
+  // A local chapter percentage cannot validate a partial page, an intervening gap or a pass.
+  const [verified, setVerified] = useState<{ scope: string; turns: BookTurn[]; failed?: boolean }>();
+  const [retry, setRetry] = useState(0);
+  const ids = useMemo(() => open
+    ? JSON.stringify([...new Set(savedReplies.flatMap(reply => reply.passageIds ?? []))]) : "[]", [open, savedReplies]);
+  const check = open && ids !== "[]" && sourceBook && sceneLookup && !document.hidden
+    ? JSON.stringify([sourceBook, sceneLookup.scope, ids, retry]) : "";
+  useEffect(() => {
+    setVerified(undefined);
+    if (!check || !sourceBook) return;
+    const controller = new AbortController();
+    void api.savedAnswers(sourceBook, JSON.parse(ids), controller.signal).then(turns => {
+      if (!controller.signal.aborted) setVerified({ scope: check, turns });
+    }).catch(() => {
+      if (!controller.signal.aborted) setVerified({ scope: check, turns: [], failed: true });
+    });
+    return () => controller.abort();
+  }, [check, sourceBook, ids]);
+  const checked = useMemo(() => {
+    if (!open) return [];
+    const index = indexPassageTurns(check && verified?.scope === check ? verified.turns : []);
+    return savedReplies.flatMap(reply => {
+      const first = reply.passageIds?.[0];
+      return checkedSavedReply(reply, (first && index.get(first)) || [], sourceBook ?? "") ?? [];
+    });
+  }, [open, savedReplies, verified, check, sourceBook]);
+  const visibleReplies = needle ? checked.filter(reply =>
+    `${reply.question} ${reply.body}`.toLocaleLowerCase().includes(needle)) : checked;
+  const rowScope = JSON.stringify([sourceBook, filter, needle]);
+  const pages = useMoreRows(rowScope, visibleMarks.length, "entries");
+  const replies = useMoreRows(rowScope, visibleReplies.length, "replies");
   // Never an empty list with no word why: say how many wait for their pages to be read again.
-  const keptBackLine = keptBackReplies < 1 ? ""
+  const keptBackLine = hasPriorPassages
+    ? "Replies with passages from an earlier reading stay hidden."
+    : keptBackReplies < 1 ? ""
     : savedReplies.length
       ? `${keptBackReplies === 1 ? "1 more is" : `${keptBackReplies} more are`} kept back until you’ve read those pages again.`
       : `${keptBackReplies === 1 ? "1 saved reply is" : `${keptBackReplies} saved replies are`} kept back until you’ve read those pages again.`;
 
   useEffect(() => {
-    if (openRequest > 0) setFilter(openTo);
-    if (openRequest > 0 && !open) toggle();
+    if (openRequest > 0 && openTo !== "resume") {
+      setQuery("");
+      setFilter(openTo);
+    }
+    if (openRequest > 0 && (!open || closing)) toggle();
     // Only an explicit source-return request reopens the retained notebook view.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [openRequest]);
@@ -263,7 +307,7 @@ export function ReaderMarks({
               >{title}</button>
             ))}
           </div>
-          <form className="bookmark-form" onSubmit={saveBookmark}>
+          {filter !== "mothli" && <form className="bookmark-form" onSubmit={saveBookmark}>
             <label className="sr-only" htmlFor={`${id}-label`}>Bookmark label</label>
             <div>
               <input
@@ -281,35 +325,47 @@ export function ReaderMarks({
                 <Icon name="bookmark" size={16} /> Keep page
               </Button>
             </div>
-          </form>
+          </form>}
           <p className="marks-status" role="status" aria-live="polite">
             {status}
           </p>
           {filter !== "mothli" && <section className="notebook-section" aria-label="Your notes and passages">
-            {filter === "all" && (visibleMarks.length > 0 || visibleReplies.length > 0) && <h3>Your pages</h3>}
+            {filter === "all" && visibleMarks.length > 0 && <h3>Your pages</h3>}
             {visibleMarks.length ? <ol className="marks-list">
-              {visibleMarks.map(mark => <li key={`${mark.kind}-${mark.id}`} data-mark-kind={mark.kind} data-mark-color={mark.kind === "highlight" ? mark.color : undefined}>
+              {visibleMarks.slice(0, pages.limit).map(mark => {
+                const chapter = chapterName?.(mark.anchor.atom);
+                return <li key={`${mark.kind}-${mark.id}`} data-mark-kind={mark.kind} data-mark-color={mark.kind === "highlight" ? mark.color : undefined}>
                 <button type="button" className="plain mark-location" onClick={() => { onSourceJump?.(); onNavigate(mark); close(); }}>
                   <span className="notebook-mark-meta"><Icon name={mark.kind === "bookmark" ? "bookmark" : mark.kind === "annotation" ? "list" : "book"} size={14} />
-                    <span>{mark.kind === "annotation" ? "Note" : mark.kind === "highlight" ? "Highlight" : "Bookmark"}{chapterName?.(mark.anchor.atom) ? ` · ${chapterName(mark.anchor.atom)}` : ""}</span>
+                    <span>{mark.kind === "annotation" ? "Note" : mark.kind === "highlight" ? "Highlight" : "Bookmark"}{chapter ? ` · ${chapter}` : ""}</span>
                     {mark.pending && <span title="Waiting to sync"><Icon name="cloud" size={14} /><span className="sr-only">Queued for sync</span></span>}
                   </span>
                   <span>{mark.kind === "highlight" ? mark.selected_text : mark.kind === "annotation" ? mark.body : mark.label || "Bookmarked page"}</span>
                 </button>
                 <Button variant="ghost" className="mark-delete icon-button" aria-label={`Delete ${mark.kind}`} disabled={busy} onClick={() => onDelete(mark)}><Icon name="close" size={15} /></Button>
-              </li>)}
-            </ol> : (filter !== "all" || !visibleReplies.length) && <div className="notebook-empty"><Icon name="book" size={30} /><p>{query.trim() ? "Nothing found." : "Pick any words in the book to highlight them or add a note. They’ll wait for you here."}</p></div>}
+              </li>;
+              })}
+            </ol> : (filter !== "all" || (!visibleReplies.length && !keptBackLine && checked.length === savedReplies.length)) && <div className="notebook-empty"><Icon name="book" size={30} /><p>{query.trim() ? "Nothing found." : "Pick any words in the book to highlight them or add a note. They’ll wait for you here."}</p></div>}
+            {pages.more}
           </section>}
           {(filter === "all" || filter === "mothli") && <section className="notebook-section notebook-mothli-keeps" aria-label="Saved from Mothli">
             {(visibleReplies.length > 0 || filter === "mothli" || keptBackLine) && <h3><Icon name="sparkle" size={15} /> From Mothli</h3>}
             {visibleReplies.length ? <ol className="marks-list">
-              {visibleReplies.map(reply => <li key={reply.id}>
+              {visibleReplies.slice(0, replies.limit).map(reply => <li key={JSON.stringify([reply.filedPass, reply.id])}>
                 <div className="notebook-saved-reply"><span className="notebook-reply-question">{reply.question}</span><p>{reply.body}</p>
+                  {reply.passages && sourceBook && <AnswerPassages body={reply.body} passages={reply.passages}
+                    bookId={sourceBook} lookup={sceneLookup} />}
                   {onNavigateReply && reply.citations.length > 0 && <Button variant="ghost" icon="book" onClick={() => { onSourceJump?.(); onNavigateReply(reply); close(); }}>Passage</Button>}
                 </div>
-                {onDeleteReply && <Button variant="ghost" className="mark-delete icon-button" aria-label="Delete saved reply" onClick={() => onDeleteReply(reply.id)}><Icon name="close" size={15} /></Button>}
+                {onDeleteReply && <Button variant="ghost" className="mark-delete icon-button" aria-label="Delete saved reply" onClick={() => onDeleteReply(reply.id, reply.filedPass)}><Icon name="close" size={15} /></Button>}
               </li>)}
-            </ol> : filter === "mothli" && !keptBackLine && <div className="notebook-empty"><Icon name="sparkle" size={30} /><p>{query.trim() ? "Nothing found." : "Keep anything Mothli says with “Keep in Notebook”, and it lands here."}</p></div>}
+            </ol> : filter === "mothli" && !keptBackLine && checked.length === savedReplies.length && <div className="notebook-empty"><Icon name="sparkle" size={30} /><p>{query.trim() ? "Nothing found." : "Keep anything Mothli says with “Keep in Notebook”, and it lands here."}</p></div>}
+            {replies.more}
+            {savedReplies.length > checked.length && <p className="notebook-kept-back" role="status">
+              {check && verified?.scope !== check ? "Checking your place…" : verified?.failed
+                ? <>I couldn’t check your saved replies. <button className="plain" type="button" onClick={() => setRetry(n => n + 1)}>Retry</button></>
+                : "Some replies need their original conversation and read pages."}
+            </p>}
             {keptBackLine && <p className="notebook-kept-back">{keptBackLine}</p>}
           </section>}
           <a

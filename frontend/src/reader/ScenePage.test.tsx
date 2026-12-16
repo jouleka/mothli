@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { expect, test, vi } from "vitest";
 import { useState } from "react";
-import { ScenePage } from "./ScenePage";
+import { ScenePage, sceneRangeMatches } from "./ScenePage";
 import { DEFAULT_READER_PREFERENCES } from "./readerPreferences";
 
 const { destroy } = vi.hoisted(() => ({ destroy: vi.fn() }));
@@ -109,4 +109,13 @@ test("Earlier and Later step through the list it was opened from, loading more a
     if (originalClose) Object.defineProperty(proto, "close", originalClose);
     else Reflect.deleteProperty(proto, "close");
   }
+});
+
+test("EPUB emphasis preserves the verified text-node boundaries at punctuation", () => {
+  const p = document.createElement("p");
+  p.innerHTML = "He mortified <em>mine</em>.”";
+  const range = document.createRange();
+  range.selectNodeContents(p);
+  expect(sceneRangeMatches(range, "He mortified mine .”")).toBe(true);
+  expect(sceneRangeMatches(range, "He mortified yours .”")).toBe(false);
 });

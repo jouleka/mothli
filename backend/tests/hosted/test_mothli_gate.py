@@ -42,6 +42,7 @@ GATED = {
     ("GET", "/api/books/{book_id}/conversation"),
     ("GET", "/api/books/{book_id}/graph"),
     ("GET", "/api/books/{book_id}/character/{entity_id}"),
+    ("POST", "/api/books/{book_id}/answer-passage"),
     ("POST", "/api/books/{book_id}/character/{entity_id}/last-scene"),
     # ADR 0063: the places, groups and things, the encounter history and the name search.
     ("GET", "/api/books/{book_id}/entities"),
@@ -268,6 +269,7 @@ def requests_for(book: str = BOOK) -> list[tuple[str, str, dict | None]]:
         ("GET", f"/api/books/{book}/conversation", None),
         ("GET", f"/api/books/{book}/graph", None),
         ("GET", f"/api/books/{book}/character/{uuid.uuid4()}", None),
+        ("POST", f"/api/books/{book}/answer-passage", {"id": "a" * 32, "home": False}),
         ("POST", f"/api/books/{book}/character/{uuid.uuid4()}/last-scene",
          {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place", "position_epoch": 0}),
         ("GET", f"/api/books/{book}/entities", None),

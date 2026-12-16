@@ -926,6 +926,22 @@ export const api = {
   },
   /** The conversation inside a book, as the server may show it now: only turns written from
    * text that is still read. The chat panel shows this and keeps no copy of its own. */
+  savedAnswers: async (book: string, ids: string[], signal: AbortSignal) => {
+    const turns: BookTurn[] = [];
+    for (let start = 0; start < ids.length; start += 100) {
+      const response = await fetch(`/api/books/${encodeURIComponent(book)}/answer-passage`, {
+        method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+        cache: "no-store", body: JSON.stringify({ ids: ids.slice(start, start + 100) }), signal,
+      });
+      turns.push(...(await j<{ turns: BookTurn[] }>(response)).turns);
+    }
+    return turns;
+  },
+  answerPassage: (book: string, id: string, home: boolean, signal: AbortSignal) =>
+    fetch(`/api/books/${encodeURIComponent(book)}/answer-passage`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      cache: "no-store", body: JSON.stringify({ id, home }), signal,
+    }).then(r => j<{ scene: CharacterScene }>(r)),
   bookConversation: (id: string) =>
     fetch(`/api/books/${id}/conversation`).then((r) => j<{ read_frontier?: ReadFrontier; turns: BookTurn[] }>(r)),
   clearConversation: (id: string) =>

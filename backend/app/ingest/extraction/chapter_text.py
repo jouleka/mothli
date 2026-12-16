@@ -230,7 +230,7 @@ def _clean(text):
 def chapter_texts(epub, book_id, limit=None):
     """Segment an EPUB (path/bytes) then attach cleaned reading text + content_hash per POST-MERGE atom.
 
-    Returns ``[{ordinal, key, href, title, part_label, text, words, content_hash, source_files}]`` in
+    Returns ``[{ordinal, key, href, title, part_label, text, words, read_length, content_hash, source_files}]`` in
     ``revealed_at`` order. ``limit`` caps the count (for cheap smokes). NB: the SegmentResult's flags
     (esp. a COVERAGE GAP) are the ingestion worker's gate — see ``segment_for_ingest``."""
     _result, chapters = segment_for_ingest(epub, book_id)
@@ -253,6 +253,7 @@ def segment_for_ingest(epub, book_id):
         for atom in result.atoms:
             raw = anchor_texts[atom.chapter_key] if anchor_texts is not None else _atom_text(zf, atom)
             text = _clean(raw)
+            words = text.split()
             chapters.append({
                 "ordinal": atom.revealed_at,
                 "key": atom.chapter_key,
@@ -262,7 +263,10 @@ def segment_for_ingest(epub, book_id):
                 "title": atom.title,
                 "part_label": atom.part_label,
                 "text": text,
-                "words": len(text.split()),
+                "words": len(words),
+                # Same whitespace as normalize_source. The verified parse caches this count,
+                # never a second copy of the prose. Manifest lengths are raw, not read offsets.
+                "read_length": len(" ".join(words)),
                 "content_hash": content_hash_of(text),
                 "source_files": atom.source_files,
             })

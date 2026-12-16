@@ -2,7 +2,7 @@ import type { AskCitation } from "../api";
 import { browserStore } from "./browserStore";
 import type { KeyValueStore, ListableStore } from "./core/ports";
 // Kept in this browser's `localStorage` unless a host passes its own store (review R10).
-export type SavedCompanionReply = { id: string; body: string; question: string; citations: AskCitation[]; asOfChapter: number; createdAt?: string };
+export type SavedCompanionReply = { id: string; passageIds?: string[]; passages?: import("../companion/wire").AnswerPassage[]; body: string; question: string; citations: AskCitation[]; asOfChapter: number; createdAt?: string };
 // Keep the legacy namespace so a brand change cannot orphan saved replies.
 const PREFIX = "rc:pip-keeps:";
 const key = (book: string, owner: string, pass: number | string) => `${PREFIX}${JSON.stringify([owner, book, String(pass)])}`;

@@ -57,3 +57,27 @@ export function finishedNoteFor(atoms: Atom[], previous: number | null, bookmark
   if (number == null) return null;
   return { chapter: bookmark, title: piece?.title?.trim() || `${unit} ${number}` };
 }
+
+/** Local full-text search reads whole chapters. The progress counter can include a
+ * finished chapter with skipped pages. Stop before any such gap, including an
+ * optimistic "unread" change while the new bookmark is still on its way. */
+export function searchableThrough(bookmark: number, readShare?: Record<number, number>): number {
+  if (readShare) {
+    for (let index = 0; index < bookmark; index++) {
+      if (index in readShare && readShare[index] !== 1) return index;
+    }
+  }
+  return bookmark;
+}
+
+
+/** Starting-place choices in reading order. Count earlier chapters once, skipping front matter. */
+export function startingPlaces(atoms: Atom[]) {
+  const useNumbers = numbered(atoms);
+  const choices: { index: number; number: number; before: number }[] = [];
+  atoms.forEach((atom, index) => {
+    const number = useNumbers ? atom.content_number : index + 1;
+    if (number != null) choices.push({ index, number, before: choices.length });
+  });
+  return choices;
+}

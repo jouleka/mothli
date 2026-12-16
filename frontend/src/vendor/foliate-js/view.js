@@ -522,10 +522,17 @@ export class View extends HTMLElement {
     goRight() {
         return this.book.dir === 'rtl' ? this.prev() : this.next()
     }
-    async * #searchSection(matcher, query, index) {
+    async * #searchSection(matcher, query, index, resultsOnly) {
         const doc = await this.book.sections[index].createDocument()
-        for (const { range, excerpt } of matcher(doc, query))
-            yield { cfi: this.getCFI(index, range), excerpt }
+        for (const { range, excerpt } of matcher(doc, query)) {
+            const cfi = this.getCFI(index, range)
+            // Mothli: resolve the chapter against the actual match. getTOCItemOf
+            // would unzip and parse this entire section again for every result.
+            if (resultsOnly) {
+                const tocHref = this.#tocProgress?.getProgress(index, range)?.href ?? null
+                yield { cfi, excerpt, tocHref }
+            } else yield { cfi, excerpt }
+        }
     }
     async * #searchBook(matcher, query) {
         const { sections } = this.book
@@ -547,6 +554,12 @@ export class View extends HTMLElement {
         const { query, index } = opts
         const matcher = searchMatcher(textWalker,
             { defaultLocale: this.language, ...opts })
+        // List-only searches never draw unfiltered matches in the book.
+        if (index != null && opts.resultsOnly) {
+            yield* this.#searchSection(matcher, query, index, true)
+            yield 'done'
+            return
+        }
         const iter = index != null
             ? this.#searchSection(matcher, query, index)
             : this.#searchBook(matcher, query)

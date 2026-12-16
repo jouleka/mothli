@@ -4,7 +4,7 @@
  * only. Spoiler discipline: sections map to atoms ONCE against the whole spine, far jumps (the real
  * Karamazov ToC links every chapter) never auto-report — the bookmark is a permanent ratchet — and
  * the pending report is FLUSHED, not dropped, when the reader leaves. */
-import { type CSSProperties, useCallback, useEffect, useRef, useState } from "react";
+import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   api,
   type HighlightMark,
@@ -45,7 +45,7 @@ import {
 } from "./readerPreferences";
 import type { PositionSyncState } from "./reporter";
 import type { pageAnchor } from "./readFrontier";
-import { chapterCount, chapterLine, chapterNumber, chaptersFinished, finishedNoteFor } from "./chapterPlace";
+import { chapterCount, chapterLine, chapterNumber, chaptersFinished, finishedNoteFor, searchableThrough, startingPlaces } from "./chapterPlace";
 import { StartOverNote } from "./StartOverNote";
 import { StartingPlace, type StartingChapter } from "./StartingPlace";
 import { useWelcomeBack } from "./welcomeBack";
@@ -53,6 +53,7 @@ import { useCompactReaderShell } from "./mobileShell";
 import { sceneCFI } from "./characterScene";
 import type { LocatedScene, SceneLookup, SceneTrail } from "./LastScene";
 import { remindPrompt } from "./StoryMemory";
+import { usePassageVisibility } from "./usePassageVisibility";
 import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
 import { minutesLeftLabel } from "./lastPassage";
@@ -164,7 +165,7 @@ export function ReaderPage({
   const [sourceReturn, setSourceReturn] = useState<{cfi:string; destination:"mothli"|"notebook"} | null>(null);
   const [notebookOpenRequest, setNotebookOpenRequest] = useState(0);
   // Which part of the Notebook a request opens on: Mothli's kept replies, after keeping one.
-  const [notebookOpenTo, setNotebookOpenTo] = useState<"all" | "mothli">("all");
+  const [notebookOpenTo, setNotebookOpenTo] = useState<"all" | "mothli" | "resume">("all");
   // The width the reader gave Mothli's side panel, in this browser (null: its usual size).
   const [panelWidth, setPanelWidth] = useState<number | null>(storedPanelWidth);
   const [exploring, setExploring] = useState(false);
@@ -192,7 +193,10 @@ export function ReaderPage({
   const replyScope = JSON.stringify([bookId, offlineOwner, readingPass]);
   // Every reply kept for this book, with the reading pass it was kept in.
   const keptReplies = pos != null && replySnapshot.scope === replyScope ? replySnapshot.kept : [];
-  const savedReplies = keptReplies.filter((kept) => kept.pass === String(readingPass)).map((kept) => kept.reply);
+  const savedReplies = useMemo(() => keptReplies.filter((kept) => kept.pass === String(readingPass))
+    .map((kept) => kept.reply), [keptReplies, readingPass]);
+  const hasPriorPassages = useMemo(() => keptReplies.some(({ pass, reply }) =>
+    pass !== String(readingPass) && !!reply.passageIds), [keptReplies, readingPass]);
   useEffect(() => {
     setReplySnapshot({scope:replyScope,kept:pos == null ? [] : keptPasses(bookId, offlineOwner)
       .filter((pass) => pass !== String(readingPass))
@@ -287,9 +291,10 @@ export function ReaderPage({
   // as the chat panel does: "I haven't read this" or "read it fresh" keeps it back (not deleted)
   // until those pages are read again, in this reading pass or a later one. Without the read map
   // nothing is known, and only the replies kept in this reading pass are shown, as before.
-  const shownReplies = mapped
-    ? keptReplies.filter((kept) => keptReplyShown(kept.reply, readShare)).map((kept) => kept.reply)
-    : savedReplies;
+  const shownReplies = useMemo(() => mapped
+    ? keptReplies.filter((kept) => (!kept.reply.passageIds || kept.pass === String(readingPass)) && keptReplyShown(kept.reply, readShare))
+      .map(({ pass, reply }) => ({ ...reply, filedPass: pass }))
+    : savedReplies, [mapped, keptReplies, readingPass, readShare, savedReplies]);
   const keptBack = mapped ? keptReplies.length - shownReplies.length : 0;
   // Bumped as extraction catches up with chapters marked read, so the cast and recap refresh.
   const [memoryRefresh, setMemoryRefresh] = useState(0);
@@ -430,12 +435,8 @@ export function ReaderPage({
   };
 
   // The first-open question's chapters: every piece that is one of the book's own chapters.
-  const startingChapters: StartingChapter[] = manifest
-    ? manifest.atoms.flatMap((_, index) => {
-        const number = chapterNumber(manifest.atoms, index);
-        return number == null ? [] : [{ index, number, before: chaptersFinished(manifest.atoms, index) }];
-      })
-    : [];
+  const startingChapters = useMemo(() => askStart && manifest ? startingPlaces(manifest.atoms) : [],
+    [askStart, manifest]);
   const closeStartingPlace = () => {
     setAskStart(false);
     try {
@@ -459,9 +460,14 @@ export function ReaderPage({
 
   const navigateToToc = useCallback((item: ReaderTocItem) => engine.navigateToToc(item), [engine]);
 
+  const searchMapKnown = session.searchMapKnown;
+  const searchableChapters = useMemo(() => searchMapKnown
+    ? searchableThrough(pos?.bookmark ?? 0, mapped ? readShare : undefined) : 0,
+    [pos?.bookmark, mapped, readShare, searchMapKnown]);
+  const refreshSearchMap = useCallback(() => void session.refreshSearchMap(), [session]);
   const searchReadPages = useCallback(
-    (query: string) => engine.search(query, pos?.bookmark ?? 0, toc, manifest?.mode),
-    [engine, manifest?.mode, pos?.bookmark, toc],
+    (query: string) => engine.search(query, searchableChapters, toc, manifest?.mode),
+    [engine, manifest?.mode, searchableChapters, toc],
   );
 
   const clearReaderSelection = useCallback(() => session.clearSelection(), [session]);
@@ -628,8 +634,10 @@ export function ReaderPage({
   const returnToConversation = () => {
     if (sourceReturn) void engine.goTo(sourceReturn.cfi);
     setInitialAction(null);
-    if (sourceReturn?.destination === "notebook") setNotebookOpenRequest((value) => value + 1);
-    else setAskOpen(true);
+    if (sourceReturn?.destination === "notebook") {
+      setNotebookOpenTo("resume");
+      setNotebookOpenRequest((value) => value + 1);
+    } else setAskOpen(true);
     setSourceReturn(null);
   };
 
@@ -697,7 +705,8 @@ export function ReaderPage({
     const asked = session.anchors?.(edge);
     return asked instanceof Promise ? undefined : asked;
   };
-  const sceneScope = JSON.stringify([bookId, offlineOwner, readingPass, currentAnchor?.cfi]);
+  const visible = usePassageVisibility();
+  const sceneScope = JSON.stringify([bookId, offlineOwner, readingPass, currentAnchor?.cfi, readVersion, visible]);
   useEffect(() => { setScenePage(null); }, [sceneScope]);
   useEffect(() => {
     if (!scenePage && !exploring) return;
@@ -723,6 +732,10 @@ export function ReaderPage({
     scope: JSON.stringify([sceneScope, readVersion, offlineOwner]),
     navigationScope: JSON.stringify([replyScope, currentAnchor.atom]),
     exploring: setExploring,
+    onRevoked: () => {
+      askSessionRef.current?.hide();
+      void refreshReadShare();
+    },
     atlas: async (signal, bookmark, edit) => api.atlas(bookId, readPlace(), signal, bookmark, edit),
     find: async (person, signal, at) => {
       const before = readPlace(at);
@@ -742,7 +755,7 @@ export function ReaderPage({
       return { chapters: listed(found.chapters, before), next: found.next, matched: found.matched };
     },
     locate: locateScene,
-    open: (result, trail) => setScenePage({ result, scope: sceneScope, trail, opener: trail && document.activeElement }),
+    open: (result, trail) => setScenePage({ result, scope: sceneScope, trail, opener: (trail || result.fromAnswer) ? document.activeElement : null }),
   } : undefined;
 
   if (gone)
@@ -802,7 +815,10 @@ export function ReaderPage({
               currentAtom={currentAtom}
               canGoBack={historyState.back}
               canGoForward={historyState.forward}
-              searchableChapters={pos?.bookmark ?? 0}
+              searchableChapters={searchableChapters}
+              searchUnavailable={!searchMapKnown}
+              onSearchOpen={searchableChapters < (pos?.bookmark ?? 0) ? refreshSearchMap : undefined}
+              searchScope={JSON.stringify([replyScope, readVersion])}
               onBack={() => engine.view?.history.back()}
               onForward={() => engine.view?.history.forward()}
               onNavigate={navigateToToc}
@@ -857,16 +873,19 @@ export function ReaderPage({
                 if (currentAnchor) setSourceReturn({ cfi: currentAnchor.cfi, destination: "notebook" });
               }}
               savedReplies={shownReplies}
+              sourceBook={bookId}
+              sceneLookup={sceneLookup}
               keptBackReplies={keptBack}
+              hasPriorPassages={hasPriorPassages}
               onTalkAboutSelection={passageHelp ? () => openConversation() : undefined}
               onNavigateReply={(reply) => {
                 const citation = reply.citations[0];
                 if (citation) void engine.goTo(citation.cfi ?? citation.href);
               }}
-              onDeleteReply={(id) => {
+              onDeleteReply={(id, filedPass) => {
                 try {
                   // Filed under the reading pass it was kept in, which may be an earlier one.
-                  const pass = keptReplies.find((kept) => kept.reply.id === id)?.pass ?? String(readingPass);
+                  const pass = filedPass ?? String(readingPass);
                   saveReplies(keptReplies.filter((kept) => kept.pass === pass && kept.reply.id !== id)
                     .map((kept) => kept.reply), pass);
                   setMarksStatus("Deleted");
@@ -1164,7 +1183,7 @@ export function ReaderPage({
           onBack={() => {
             setScenePage(null);
             setNameCard(null);
-            const closing = compactShell && askOpen;
+            const closing = compactShell && askOpen && !scenePage.result.fromAnswer;
             if (closing) closeWorkspace();
             // A row of a list gets focus back while its list is still on screen.
             const row = !closing && scenePage.opener instanceof HTMLElement && scenePage.opener.isConnected ? scenePage.opener : null;

@@ -931,3 +931,21 @@ describe("Removing a book from the shelf", () => {
     expect(await axeAA(sheet)).toHaveNoViolations();
   });
 });
+
+test("long shelves keep the next book keyboard reachable and search the entire library in both layouts", async () => {
+  mocks.books.mockResolvedValue(Array.from({ length: 51 }, (_, i) =>
+    ({ book_id: String(i), title: i === 50 ? "Emma" : "Book " + i, author: "Jane Austen" })));
+  const { container } = render(<Shelf onOpen={() => {}} />);
+  const more = await screen.findByRole("button", { name: /show more books/i });
+  expect(container.querySelectorAll(".ml-book-open")).toHaveLength(24);
+  more.focus();
+  await userEvent.setup().keyboard("{Enter}");
+  expect(document.activeElement).toBe(container.querySelectorAll(".ml-book-open")[24]);
+  const input = screen.getByPlaceholderText("Search books or authors");
+  fireEvent.change(input, { target: { value: " Emma " } });
+  expect(container.querySelectorAll(".ml-book-open")).toHaveLength(1);
+  fireEvent.click(screen.getByRole("button", { name: "List view" }));
+  expect(container.querySelector(".ml-row-title")?.textContent).toBe("Emma");
+  fireEvent.change(input, { target: { value: "" } });
+  expect(container.querySelectorAll(".ml-row-open")).toHaveLength(24);
+});

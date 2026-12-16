@@ -64,3 +64,11 @@
   .reader-marks .notebook-simple .notebook-filters { gap: 6px; }
   .reader-marks .notebook-simple .notebook-filters button { font-size: 13px; }
 }
+
+.notebook-simple .more-rows { display: flex; margin: 8px auto; min-height: 44px; }
+.notebook-simple .mark-location, .notebook-simple .notebook-saved-reply { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 350px) {
+  .reader-marks .notebook-simple { padding: 16px; }
+  .reader-marks .notebook-simple .notebook-filters button { font-size: 13px; }
+  .reader-marks .notebook-simple .notebook-filters { flex-wrap: wrap; gap: 0 6px; }
+}

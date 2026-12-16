@@ -352,8 +352,8 @@ def story_memory_target(book_id: str, catalog, settings, source) -> int:
     or marking chapters read without reading a page of it builds nothing. Never the chapter
     counter a device can push. The door still hands the reader only up to their own place: the
     chapter ahead is built for them, not shown to them."""
-    _point, _read, state, manifest, book, _held = read_snapshot(book_id, catalog, settings,
-                                                                source)
+    _point, _read, state, manifest, book, _held = read_snapshot(
+        book_id, catalog, settings, source, include_text=False)
     if not catalog.has_read_page(book_id, incarnation=book["incarnation"]):
         return 0
     return min(state["finished_through"] + 1, len(manifest["atoms"]))

@@ -21,10 +21,10 @@ const earlier: Atlas = {
   max_chapter: 10, as_of_chapter: 4, entities: [person(1, "Emma"), person(2, "Frank")],
   relationships: [{ ...latest.relationships[0], invalid_at: null }], personal: [],
 };
-function Page({ scope = "reader", position = scope, load }: { scope?: string; position?: string; load: NonNullable<SceneLookup["atlas"]> }) {
+function Page({ scope = "reader", position = scope, load, history }: { scope?: string; position?: string; history?: SceneLookup["history"]; load: NonNullable<SceneLookup["atlas"]> }) {
   const lookup: SceneLookup = {
     scope: position, atlas: load, find: vi.fn(), open: vi.fn(), locate: vi.fn(),
-    history: async () => ({ chapters: [], next: null, first: null }),
+    history: history ?? (async () => ({ chapters: [], next: null, first: null })),
   };
   const current = useAtlas(lookup);
   return <Connections key={scope} current={current} start={1} chapterName={n => "Chapter " + n}
@@ -161,4 +161,35 @@ test("losing the last filtered branch leaves other visible ties reachable", asyn
   await screen.findByText("Saved privately");
   press("Back");
   expect(screen.getByText("2 moments")).toBeTruthy();
+});
+
+test("the visible map, list and screen reader identify both Misters and both Franks", async () => {
+  const cast = ["Mr Knightley", "Mr Woodhouse", "Frank Churchill", "Frank Weston"]
+    .map((name, i) => person(i + 2, name));
+  const data = { ...latest, entities: [person(1, "Emma"), ...cast], personal: [],
+    relationships: cast.map((p, i) => ({ ...latest.relationships[1], src_entity: p.entity_id,
+      label: ["advises", "father of", "visits", "visits"][i] })) };
+  render(<Page load={async () => data} />);
+  await screen.findByText("Mr Knightley");
+  for (const mode of ["List", "Map"]) {
+    for (const [i, p] of cast.entries()) {
+      const label = data.relationships[i].label;
+      const button = screen.getByRole("button", { name: `Connection details: ${p.name} → ${label} → Emma` });
+      expect(button.textContent?.replace(/\s+/g, " ")).toBe(`${p.name} · ${label} · Emma`);
+    }
+    press(mode);
+  }
+});
+
+test("a chapter match is presented as nearby names, never as the source of a relationship", async () => {
+  const scene = { atom: 8, quote: "Frank passed Emma.", prefix: "", name: "Frank", href: "c8",
+    files: [], full_page: false, before: "", after: " passed Emma." };
+  render(<Page load={async () => latest} history={async () => ({ first: null, next: null, chapters: [
+    { atom: 8, label: "Chapter 8", scenes: [scene], mentions: 1 },
+  ] })} />);
+  await screen.findByText("2 moments");
+  press(/Connection details/);
+  await screen.findByText("See nearby names");
+  expect(screen.getByText("Nearby names alone don’t establish a relationship.")).toBeTruthy();
+  expect(screen.queryByText("Read passage")).toBeNull();
 });

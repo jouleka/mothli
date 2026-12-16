@@ -14,8 +14,9 @@ const GUTENBERG_FRONT = /START OF (?:THE|THIS) PROJECT GUTENBERG|Project Gutenbe
 
 /** The chapter (index into ``atoms``) at one edge of a page, NO_CHAPTER, or null when it cannot be told. */
 export function atomAtRange(atoms: Atom[], sectionHref: string, range: Range, edge: "start" | "end"): number | null {
+  const section = normalizeHref(sectionHref);
   const candidates = atoms.map((atom, index) => ({atom, index})).filter(
-    ({atom}) => normalizeHref(atom.href) === normalizeHref(sectionHref));
+    ({atom}) => normalizeHref(atom.href) === section);
   if (!candidates.length) return null;
   if (candidates.length === 1 && !candidates[0].atom.href.includes("#")) return candidates[0].index;
   const boundary = range.cloneRange();
@@ -24,16 +25,23 @@ export function atomAtRange(atoms: Atom[], sectionHref: string, range: Range, ed
   if (!doc?.body || !doc.body.contains(boundary.startContainer)) return null;
   let selected: number | null = null;
   let first: Element | null = null;
+  // One scan per lookup even when the entire book is in a single file. Never retain a
+  // stale index across DOM changes. A duplicate on a different element is ambiguous.
+  const anchors = new Map<string, Element | null>();
+  for (const node of doc.querySelectorAll("[id],a[name]")) {
+    const name = node.getAttribute("name");
+    if (node.id) anchors.set(node.id, anchors.has(node.id) ? null : node);
+    if (name && name !== node.id) anchors.set(name, anchors.has(name) ? null : node);
+  }
   for (const {atom, index} of candidates) {
     const fragment = atom.href.includes("#") ? atom.href.slice(atom.href.indexOf("#") + 1) : "";
     let element: Element = doc.body;
     if (fragment) {
       let id: string;
       try { id = decodeURIComponent(fragment); } catch { return null; }
-      const matches = [...doc.querySelectorAll("[id],a[name]")].filter(
-        (node) => node.id === id || node.getAttribute("name") === id);
-      if (matches.length !== 1) return null;
-      element = matches[0];
+      const match = anchors.get(id);
+      if (!match) return null;
+      element = match;
     }
     first ??= element;
     if (boundary.comparePoint(element, 0) <= 0) selected = index;
