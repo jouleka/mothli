@@ -40,6 +40,7 @@ import "./reader/panels.css";
 import "./reader/reading-tools-redesign.css";
 import "./reader/notebook.css";
 import "./reader/name-card.css";
+import "./reader/connections.css";
 import { SignInGate } from "./shelf/SignIn";
 import { Icon } from "./ui/Icon";
 import { Button } from "./ui/Button";

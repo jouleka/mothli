@@ -1,3 +1,4 @@
+import { useAtlas } from "./atlasModel";
 import { LastScene, type SceneLookup } from "./LastScene";
 /** The small card that answers "wait, who was that?" when a name in the text is tapped.
  * Everything on it comes from bookmark-clamped routes, so it can only say what the reader has
@@ -21,6 +22,7 @@ export function NameCard({
   anchor,
   onAsk,
   onMore,
+  onConnections,
   onClose,
 }: {
   bookId: string;
@@ -31,6 +33,7 @@ export function NameCard({
   sceneLookup?: SceneLookup;
   anchor: TapRect;
   onAsk: (name: string) => void;
+  onConnections?: (id: EntityId) => void;
   onMore: (entityId: EntityId) => void;
   onClose: () => void;
 }) {
@@ -83,10 +86,12 @@ export function NameCard({
     };
   }, [onClose]);
 
+  const { world } = useAtlas(sceneLookup);
+  const mine = world?.personal(person.entity_id);
   const name = detail?.name ?? person.canonical_name;
-  const aliases = (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
+  const aliases = mine?.hidden ? [] : (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
   const met = detail?.first_seen ?? person.revealed_at;
-  const ties = (detail?.ties ?? []).slice(0, 3);
+  const ties = (detail?.ties ?? []).filter(t => !world?.personal(person.entity_id, t.entity_id)?.hidden).slice(0, 3);
   const short = calledAs || (name.split(/\s+/)[0] ?? name);
   const type = detail?.type ?? person.type;
   const isPerson = !type || type === "character";
@@ -106,16 +111,17 @@ export function NameCard({
           <Icon name="close" size={18} />
         </button>
       </div>
+      {mine?.nickname && <strong className="ink-margin">“{mine.nickname}”</strong>}
+      {mine?.description && <p className="ink-margin">My take · {mine.description}</p>}
       <p className="name-card-met">
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
         {isPerson ? `You met them in chapter ${met}.` : `First came up in chapter ${met}.`}
       </p>
       {ties.length > 0 && (
-        <ul className="name-card-ties" aria-label={`People connected to ${short}`}>
+        <ul className="name-card-ties" aria-label={`Connections for ${short}`}>
           {ties.map((tie) => (
             <li key={`${tie.entity_id}-${tie.label}`}>
-              <span>{tie.name}</span>
-              <span>{tie.label}</span>
+              <span>{tie.direction === "out" ? name : tie.name} <em>{world?.personal(person.entity_id, tie.entity_id)?.incorrect ? "· marked incorrect ·" : tie.label}</em> {tie.direction === "out" ? tie.name : name}</span>
             </li>
           ))}
         </ul>
@@ -123,8 +129,9 @@ export function NameCard({
       {sceneLookup && <LastScene key={sceneLookup.scope + person.entity_id} person={person.entity_id} kind={type} lookup={sceneLookup} />}
       <div className="name-card-actions">
         <button type="button" className="name-card-ask" onClick={() => onAsk(name)}>
-          {/\s/.test(short) ? "Ask Mothli" : `Ask Mothli about ${short}`}
+          {sceneLookup?.atlas || /\s/.test(short) ? "Ask Mothli" : `Ask Mothli about ${short}`}
         </button>
+        {sceneLookup?.atlas && onConnections && <button type="button" onClick={() => onConnections(person.entity_id)}>Connections</button>}
         <button type="button" onClick={() => onMore(person.entity_id)}>
           More
         </button>
