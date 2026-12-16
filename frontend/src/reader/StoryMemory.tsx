@@ -496,7 +496,8 @@ export function PeoplePanel({
       {others && (
         <div className="memory-chips memory-kinds" role="group" aria-label="Kinds in your cast">
           {kinds.map((item) => (
-            <button type="button" key={item.type} aria-pressed={item === shownKind} onClick={() => setKind(item.type)}>
+            <button type="button" key={item.type} aria-pressed={!typing && item === shownKind}
+              onClick={() => { setKind(item.type); setQuery(""); }}>
               {item.chip}
             </button>
           ))}

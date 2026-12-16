@@ -300,6 +300,11 @@ describe("places, groups and things", () => {
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Iren Adlr" } });
     expect(screen.getByText("Closest names I know so far")).toBeTruthy();
     expect(screen.getByRole("button", { name: /Irene Adler/ })).toBeTruthy();
+    // A search is over every kind, so no chip is the one shown; a chip leaves the search for its list.
+    expect(kinds.querySelector('[aria-pressed="true"]')).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Places" }));
+    expect((screen.getByRole("searchbox") as HTMLInputElement).value).toBe("");
+    expect(screen.getByRole("button", { name: "Places" }).getAttribute("aria-pressed")).toBe("true");
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "later key" } });
     expect(screen.getByText("Nobody by that name yet.")).toBeTruthy();
   });
