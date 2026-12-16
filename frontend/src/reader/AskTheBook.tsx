@@ -152,7 +152,7 @@ export function AskTheBook({
   seed?: CompanionSeed | null;
   chapterLabel?: string;
   initialTab?: CompanionTab;
-  navigate?: { tab: CompanionTab; personId: EntityId | null; nonce: number } | null;
+  navigate?: { tab: CompanionTab; personId: EntityId | null; connections?: boolean; nonce: number } | null;
   /** The book's title and the chapter the reader is in ("chapter 12", as the footer counts it),
    * for the invitation under a question kept for a reader who does not pay. */
   bookTitle?: string;
@@ -745,6 +745,8 @@ export function AskTheBook({
             bookmark={bookmark}
             place={finishedChapters}
             refresh={memoryRefresh}
+            key={navigate?.nonce}
+            initialConnections={navigate?.connections && navigate.personId === focusPerson}
             focusId={focusPerson}
             chapterName={chapterName}
             onAsk={(name, type) => askAbout(remindPrompt(name, type))}

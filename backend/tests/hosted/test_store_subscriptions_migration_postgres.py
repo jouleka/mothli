@@ -287,10 +287,11 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction,
                             psycopg.errors.UndefinedColumn):
                         # 0054's objects, and those of later migrations (0055's history tables,
-                        # 0060's passage index).
+                        # 0060's passage index, 0063's private atlas).
                         assert "plan_subscriptions" in statement.as_string(None) \
                             or "store_" in statement.as_string(None) \
                             or "history_" in statement.as_string(None) \
+                            or "atlas_entries" in statement.as_string(None) \
                             or "passage" in statement.as_string(None)
         callers = [role for role in roles.RUNTIME_ROLES
                    if "reader_plan_state(uuid)" in role.functions]
@@ -331,7 +332,7 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
             assert asks(role, readers["new"]) == [("paying", "apple")]
         # The deployment's own grants, applied afterwards, are taken and say the same (but for
         # those naming what a later migration makes: 0055's history tables and function, 0060's
-        # passage index).
+        # passage index and 0063's private atlas).
         with psycopg.connect(database, autocommit=True) as conn:
             for role in callers:
                 for statement in roles.grant_statements(prefix, role):
@@ -340,6 +341,7 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
                         conn.execute(statement.as_string(conn).replace("polar_", "paddle_"))
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction):
                         assert "history_" in statement.as_string(None) \
+                            or "atlas_entries" in statement.as_string(None) \
                             or "passage" in statement.as_string(None)
         for role in callers:
             assert asks(role, readers["new"]) == [("paying", "apple")]

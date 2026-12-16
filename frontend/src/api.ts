@@ -233,6 +233,15 @@ export type Character = {
 export type StoryEntity = {
   entity_id: EntityId; name: string; type: string; aliases: string[]; first_seen: number; note: string | null;
 };
+export type AtlasTie = {
+  src_entity: EntityId; dst_entity: EntityId; label: string; rel_type: string;
+  revealed_at: number; invalid_at: number | null; shared_event?: string;
+};
+export type PencilMark = {
+  entity_id: EntityId; together: EntityId | null; revision: number;
+  nickname: string; note: string; description: string; hidden: boolean; incorrect: boolean;
+};
+export type Atlas = StoryEntities & { max_chapter: number; relationships: AtlasTie[]; personal: PencilMark[] };
 export type StoryEntities = { as_of_chapter: number; entities: StoryEntity[] };
 /** One chapter of a name's appearances on the pages the reader has read, latest chapter first. */
 export type EncounterChapter = { atom: number; mentions: number; events: string[]; scenes: CharacterScene[] };
@@ -1010,13 +1019,22 @@ export const api = {
     if (response.status === 404 || response.status === 405) return entitiesFromGraph(await api.graph(id, bookmark));
     return j<StoryEntities>(response);
   },
+  atlas: async (id: string, anchor: ReadAnchor, signal: AbortSignal, bookmark?: number, edit?: PencilMark) => {
+    const owner = activeOfflineOwner();
+    const result = await fetch(`/api/books/${id}/atlas${edit ? "/personal" : ""}`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ anchor, bookmark, ...edit }), signal, cache: "no-store",
+    }).then((r) => j<Atlas>(r));
+    if (owner !== activeOfflineOwner()) throw new ApiError("Your reading session changed.", 409);
+    return result;
+  },
   /** Where a name (and, with `together`, a second person too) comes up on the read pages before
    * `anchor`; `before` continues below that chapter. */
   encounters: (id: string, entityId: EntityId,
-    body: { anchor: ReadAnchor; together?: EntityId | null; before?: number | null }, signal?: AbortSignal) =>
+    body: { anchor: ReadAnchor; atlas?: boolean; bookmark?: number; together?: EntityId | null; before?: number | null }, signal?: AbortSignal) =>
     fetch(`/api/books/${id}/character/${encodeURIComponent(String(entityId))}/encounters`, {
       method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
-      body: JSON.stringify({ anchor: body.anchor, together: body.together ?? null, before: body.before ?? null }), signal,
+      body: JSON.stringify({ anchor: body.anchor, atlas: body.atlas, bookmark: body.bookmark, together: body.together ?? null, before: body.before ?? null }), signal,
     }).then((r) => j<Encounters>(r)),
   mentions: (id: string, body: { anchor: ReadAnchor; query: string; before?: number | null }, signal?: AbortSignal) =>
     fetch(`/api/books/${id}/mentions`, {

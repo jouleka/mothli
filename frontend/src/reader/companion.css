@@ -825,7 +825,7 @@
 .last-scene .memory-chips button { color: var(--m-ink); text-decoration: none; font: 500 13px var(--m-ui); }
 .memory-scenes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--m-line); }
 .memory-scenes li { border-bottom: 1px solid var(--m-line); }
-.last-scene .memory-scenes button {
+:is(.last-scene,.ink) .memory-scenes button {
   display: grid;
   grid-template-columns: 9px minmax(0, 1fr);
   align-items: start;
@@ -837,8 +837,8 @@
   text-decoration: none;
   font: 400 15px/1.4 var(--m-ui);
 }
-.last-scene .memory-scenes.is-plain button { grid-template-columns: minmax(0, 1fr); }
-.last-scene .memory-scenes button:hover .memory-scene-head { color: var(--m-accent); }
+:is(.last-scene,.ink) .memory-scenes.is-plain button { grid-template-columns: minmax(0, 1fr); }
+:is(.last-scene,.ink) .memory-scenes button:hover .memory-scene-head { color: var(--m-accent); }
 .memory-mark {
   grid-area: 1 / 1;
   width: 9px;

@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "required_surface_classes": [
     "list",
     "get",
@@ -308,6 +308,22 @@
       "access": "read",
       "repository_method": "HostedCompanionCatalog.get_read_map",
       "cross_tenant_test": "test_last_scene_requires_paid_access_and_rejects_another_readers_book"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/atlas",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.atlas_entries",
+      "cross_tenant_test": "test_private_atlas_is_bounded_isolated_and_versioned"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/atlas/personal",
+      "surface": "memory",
+      "access": "write",
+      "repository_method": "HostedCompanionCatalog.atlas_entries",
+      "cross_tenant_test": "test_private_atlas_is_bounded_isolated_and_versioned"
     },
     {
       "method": "GET",

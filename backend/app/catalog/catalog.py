@@ -59,6 +59,15 @@ class Catalog:
         self._conn.execute("PRAGMA foreign_keys = ON")
         with self._lock:
             self._conn.executescript(_baseline_sql())
+            # Preserve notes from the preview schema, which permitted only
+            # one revision per position regardless of the read ranges.
+            if not any(r["name"] == "revision" and r["pk"] for r in
+                       self._conn.execute("PRAGMA table_info(atlas_entries)")):
+                self._conn.executescript(
+                    "BEGIN IMMEDIATE; ALTER TABLE atlas_entries RENAME TO old_atlas_entries;"
+                    + _baseline_sql() +
+                    "INSERT INTO atlas_entries SELECT * FROM old_atlas_entries;"
+                    "DROP TABLE old_atlas_entries; COMMIT;")
             columns = {r[1] for r in self._conn.execute("PRAGMA table_info(books)")}
             if "incarnation" not in columns:
                 self._conn.execute("ALTER TABLE books ADD COLUMN incarnation TEXT")
@@ -380,9 +389,12 @@ class Catalog:
     def get_read_map(self, book_id, *, incarnation):
         """{chapter: [(start, end), ...]} over every source, merged and in order."""
         with self._lock:
-            rows = self._conn.execute(
-                "SELECT atom,start_offset,end_offset FROM read_ranges "
-                "WHERE book_id=? AND incarnation=?", (book_id, incarnation)).fetchall()
+            return self._read_map(book_id, incarnation)
+
+    def _read_map(self, book_id, incarnation):
+        rows = self._conn.execute(
+            "SELECT atom,start_offset,end_offset FROM read_ranges "
+            "WHERE book_id=? AND incarnation=?", (book_id, incarnation)).fetchall()
         by_atom = {}
         for row in rows:
             by_atom.setdefault(row["atom"], []).append((row["start_offset"], row["end_offset"]))
@@ -549,6 +561,45 @@ class Catalog:
                 "SELECT turn_id FROM recollection_cursors WHERE conversation=? AND incarnation=?",
                 (book_id or "", incarnation)).fetchone()
         return row["turn_id"] if row else 0
+
+    def atlas_entries(self, book_id, window, edit=None, *, check_only=False):
+        """Read or replace an overlay under the same position and pass check."""
+        from app.atlas import visible_entries
+
+        scope = (book_id, window.incarnation, window.epoch)
+        with self._lock, self._conn:
+            self._conn.execute("BEGIN IMMEDIATE" if edit else "BEGIN")
+            state = self._conn.execute(
+                "SELECT bookmark FROM reading_state JOIN books USING(book_id) "
+                "WHERE book_id=? AND incarnation=? AND position_epoch=?", scope).fetchone()
+            if not state or state["bookmark"] < window.through:
+                raise ValueError("reading pass changed")
+            if window.mapped:
+                window.verify(self._read_map(book_id, window.incarnation))
+            if check_only:
+                return
+            position = (window.atom, window.offset)
+            rows = self._conn.execute(
+                "SELECT first_id,second_id,atom,source_offset,revision,ranges,fields FROM atlas_entries "
+                "WHERE book_id=? AND incarnation=? AND position_epoch=? "
+                "AND (atom,source_offset)<=(?,?)",
+                (*scope, *position))
+            decoded = ({**row, "ranges": json.loads(row["ranges"]),
+                        "fields": json.loads(row["fields"])} for row in rows)
+            visible, write = visible_entries(decoded, window, edit)
+            if write:
+                first, second, revision, fields, replaced = write
+                key = (*scope, first, second)
+                if replaced:
+                    self._conn.executemany(
+                        "DELETE FROM atlas_entries WHERE book_id=? AND incarnation=? "
+                        "AND position_epoch=? AND first_id=? AND second_id=? "
+                        "AND atom=? AND source_offset=? AND revision=?",
+                        [(*key, *version) for version in replaced])
+                self._conn.execute(
+                    "INSERT INTO atlas_entries VALUES(?,?,?,?,?,?,?,?,?,?)",
+                    (*key, *position, revision, json.dumps(window.held), json.dumps(fields)))
+            return visible
 
     def reset_position(self, book_id, *, expected_epoch):
         """Start a new reading pass without deleting memory or ingest receipts.

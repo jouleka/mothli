@@ -53,7 +53,7 @@ from app.hosted.companion.history import HostedHistory, fit_history
 from app.hosted.companion.jobs import ChapterNotesQueue, RecollectQueue, StoryMemoryQueue
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource
-from app.hosted.companion.store import HostedCompanionCatalog, ReplyCatalog
+from app.hosted.companion.store import AtlasCatalog, HostedCompanionCatalog, ReplyCatalog
 from app.hosted.tenant.api import (
     _owner,
     _probation_open_writer_owner,
@@ -84,6 +84,7 @@ from app.read_map import (
 )
 from app.reader_place import skipped_before
 from app.recollections import listed
+from app.atlas import AtlasRequest, PersonalRequest, atlas
 from app.story_index import (
     EncountersRequest,
     MentionsRequest,
@@ -180,6 +181,12 @@ def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_probation_open
                    session: AuthenticatedSession = Depends(_session)) -> OwnerId:
     """As ``_mothli``, for a route that writes (a cookie session's CSRF token checked first).
     Its routes (asking Mothli, the last scene) are open on probation (ADR 0052)."""
+    return _gate(request, owner_id, session)
+
+
+def _personal_writer(request: Request, owner_id: OwnerId = Depends(_writer_owner),
+                     session: AuthenticatedSession = Depends(_session)) -> OwnerId:
+    """An overlay write may replace or delete private text. Closed on probation (ADR 0052)."""
     return _gate(request, owner_id, session)
 
 
@@ -521,6 +528,32 @@ def story_character_last_scene(book_id: uuid.UUID, entity_id: str, body: ReadAnc
         raise HTTPException(409, "reading position could not be verified") from exc
 
 
+def _atlas(book_id, body, request, owner_id, *, person=None):
+    store = HostedBookStore(request.app.state.companion_dsn, owner_id)
+    catalog, worker, settings = _bound(request, owner_id, AtlasCatalog, store=store)
+    try:
+        return atlas(str(book_id), body, catalog, settings, worker, store,
+                     present=ContentSnapshot, person=person)
+    except (CompanionDatabaseBusy, StoryMemoryUnavailable) as exc:
+        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+    except LookupError as exc:
+        raise HTTPException(404, "unknown atlas entry") from exc
+    except (AtomSetMismatch, ValueError, RuntimeError) as exc:
+        raise HTTPException(409, "reading position or entry changed") from exc
+
+
+@router.post("/atlas")
+def story_atlas(book_id: uuid.UUID, body: AtlasRequest, request: Request,
+                owner_id: OwnerId = Depends(_writer_mothli)):
+    return _atlas(book_id, body, request, owner_id)
+
+
+@router.post("/atlas/personal")
+def personal_atlas(book_id: uuid.UUID, body: PersonalRequest, request: Request,
+                   owner_id: OwnerId = Depends(_personal_writer)):
+    return _atlas(book_id, body, request, owner_id)
+
+
 @router.get("/entities")
 def story_entities(book_id: uuid.UUID, request: Request, bookmark: int | None = _BOOKMARK,
                    owner_id: OwnerId = Depends(_mothli)):
@@ -542,6 +575,8 @@ def story_character_encounters(book_id: uuid.UUID, entity_id: str, body: Encount
                                request: Request, owner_id: OwnerId = Depends(_writer_mothli)):
     """Where the pages read name someone or something, chapter by chapter: the local
     ``/encounters``."""
+    if body.atlas or body.bookmark is not None:
+        return _atlas(book_id, body, request, owner_id, person=entity_id)
     book = str(book_id)
     _state, memory, place, durable, _job = _remembered(request, owner_id, book)
     catalog, source, settings = _bound(request, owner_id)

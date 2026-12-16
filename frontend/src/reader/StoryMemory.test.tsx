@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
 const mocks = vi.hoisted(() => ({ graph: vi.fn(), entities: vi.fn(), character: vi.fn(), notes: vi.fn(), ingest: vi.fn() }));
@@ -6,7 +6,8 @@ vi.mock("../api", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api")>()),
   api: mocks,
 }));
-import { ApiError, entitiesFromGraph, type EntityId } from "../api";
+import { blank } from "./atlasModel";
+import { ApiError, type Atlas, entitiesFromGraph, type EntityId } from "../api";
 import { CATCHING_UP, PeoplePanel, StoryPanel, titleWords, toneFor } from "./StoryMemory";
 import type { SceneLookup } from "./LastScene";
 
@@ -282,6 +283,48 @@ describe("places, groups and things", () => {
     open: vi.fn(), locate: vi.fn(async (found) => ({ label: `Chapter ${found.atom}`, scene: found, cfi: "c" })), ...more,
   });
   const lodge = entity(10, "Briony Lodge", "place", 3, { aliases: ["the Lodge"] });
+
+  test("the cast mounts one batch but searches all names immediately", async () => {
+    const people = Array.from({ length: 300 }, (_, n) => entity(n + 1, "Visitor " + n, "character", 1));
+    mocks.entities.mockResolvedValue(atlas(4, people));
+    const { container } = render(<PeoplePanel bookId="b" bookmark={4} onAsk={vi.fn()} />);
+    const more = await screen.findByRole("button", { name: /More names/ });
+    const count = () => container.querySelectorAll(".memory-people li").length;
+    expect(count()).toBe(24);
+    fireEvent.click(more);
+    expect(count()).toBe(48);
+    const search = screen.getByRole("searchbox");
+    fireEvent.change(search, { target: { value: "Visitor 299" } });
+    expect(screen.getByRole("button", { name: /Visitor 299/ })).toBeTruthy();
+    fireEvent.change(search, { target: { value: "" } });
+    expect(count()).toBe(24);
+  });
+
+  test("a hidden alias stays out of Cast search while loading and after a private nickname arrives", async () => {
+    const data = atlas(4, [entity(1, "Irene", "character", 2, { aliases: ["Falcon"] })]);
+    mocks.entities.mockResolvedValue(data);
+    let finish!: (a: Atlas) => void;
+    const source = lookup({ atlas: () => new Promise(resolve => { finish = resolve; }) });
+    render(<PeoplePanel bookId="b" bookmark={4} onAsk={vi.fn()} sceneLookup={source} />);
+    const search = await screen.findByRole("searchbox", { name: "Find a person" });
+    fireEvent.change(search, { target: { value: "Falcon" } });
+    expect(screen.getByText("Nobody by that name yet.")).toBeTruthy();
+    await act(async () => finish({ ...data, max_chapter: 4, relationships: [],
+      personal: [{ ...blank(1, null), hidden: true, nickname: "Performer" }] }));
+    expect(screen.getByText("Nobody by that name yet.")).toBeTruthy();
+    fireEvent.change(search, { target: { value: "Performer" } });
+    expect(screen.getByRole("button", { name: /Irene/ })).toBeTruthy();
+  });
+
+  test("going directly to a map defers unrelated roster and card requests", async () => {
+    const load = vi.fn(async () => ({ ...atlas(4, [lodge]), max_chapter: 4, relationships: [], personal: [] }));
+    render(<PeoplePanel bookId="b" bookmark={4} onAsk={vi.fn()} sceneLookup={lookup({ atlas: load })}
+      initialConnections focusId={10} />);
+    await screen.findByRole("heading", { name: "Briony Lodge" });
+    expect(load).toHaveBeenCalledTimes(1);
+    expect(mocks.entities).not.toHaveBeenCalled();
+    expect(mocks.character).not.toHaveBeenCalled();
+  });
 
   test("chips for the kinds there are, a count that follows them, and one search over all of them", async () => {
     mocks.entities.mockResolvedValue(atlas(4, [entity(1, "Irene Adler", "character", 2), lodge,

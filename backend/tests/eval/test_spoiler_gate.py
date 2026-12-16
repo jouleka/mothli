@@ -981,3 +981,21 @@ def test_a_read_accented_name_does_not_clear_a_later_name_spelled_without_the_ac
         mem.add_entity("Adelaida", "character", revealed_at=max_bm)
         sc = score_recap(mem, 2, "Then Adelaida appeared at the gate.", read_text=rt2)
     assert "Adelaida" in sc["future_entity_leaks"], sc["future_entity_leaks"]
+
+
+def test_atlas_replays_the_committed_model_extractions_at_each_reveal(gate):
+    from app.atlas import Window, world
+
+    store, _, through = gate
+    window = Window("fixture", 0, through + 1, 0, {}, through)
+    with store.book(BOOK_ID) as mem:
+        for chapter in range(1, through + 1):
+            data = world(mem, window, through, chapter, targets={})
+            visible = {e["entity_id"] for e in data["entities"]}
+            assert data["relationships"]
+            for tie in data["relationships"]:
+                assert {tie["src_entity"], tie["dst_entity"]} <= visible
+                assert tie["revealed_at"] <= chapter
+                assert tie["invalid_at"] is None or tie["invalid_at"] <= chapter
+            for name, reveal in [("Sofya Ivanovna", 3), ("Zossima", 4), ("Optin Monastery", 5)]:
+                assert (name in str(data)) == (chapter >= reveal)

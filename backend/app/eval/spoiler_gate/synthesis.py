@@ -328,9 +328,10 @@ def supplied_facts(db, bm):
     groups to bind explicit event roles without consulting future audit data."""
     v = db.view(bm)
     chars, aliases, entities = [], [], []
+    by_entity = v.alias_index()
     for t in ("character", "place", "faction", "object"):
         for e in v.entities_of_type(t):
-            surfaces = [a["surface_form"] for a in v.aliases_of(e["entity_id"])]
+            surfaces = by_entity.get(e["entity_id"], [])
             aliases += surfaces
             entities.append({"entity_id": e["entity_id"], "canonical_name": e["canonical_name"],
                              "aliases": surfaces})

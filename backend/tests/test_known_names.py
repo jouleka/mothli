@@ -14,8 +14,8 @@ class View:
     def characters(self):
         return [{"entity_id": i, "canonical_name": names[0]} for i, names in enumerate(self.rows)]
 
-    def aliases_of(self, entity_id):
-        return [{"surface_form": name} for name in self.rows[entity_id][1:]]
+    def alias_index(self):
+        return {i: names[1:] for i, names in enumerate(self.rows)}
 
 
 class Memory:

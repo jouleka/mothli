@@ -313,6 +313,32 @@
         "title": "AskRequest",
         "type": "object"
       },
+      "AtlasRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          },
+          "bookmark": {
+            "anyOf": [
+              {
+                "maximum": 2147483647.0,
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bookmark"
+          }
+        },
+        "required": [
+          "anchor"
+        ],
+        "title": "AtlasRequest",
+        "type": "object"
+      },
       "AutoLinkIn": {
         "additionalProperties": false,
         "properties": {
@@ -489,6 +515,11 @@
           "anchor": {
             "$ref": "#/components/schemas/ReadAnchor"
           },
+          "atlas": {
+            "default": false,
+            "title": "Atlas",
+            "type": "boolean"
+          },
           "before": {
             "anyOf": [
               {
@@ -501,6 +532,19 @@
               }
             ],
             "title": "Before"
+          },
+          "bookmark": {
+            "anyOf": [
+              {
+                "maximum": 2147483647.0,
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bookmark"
           },
           "together": {
             "anyOf": [
@@ -1023,6 +1067,84 @@
           "expires_at"
         ],
         "title": "PendingOut",
+        "type": "object"
+      },
+      "PersonalRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          },
+          "description": {
+            "default": "",
+            "maxLength": 300,
+            "title": "Description",
+            "type": "string"
+          },
+          "entity_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "maxLength": 64,
+                "minLength": 1,
+                "type": "string"
+              }
+            ],
+            "title": "Entity Id"
+          },
+          "hidden": {
+            "default": false,
+            "title": "Hidden",
+            "type": "boolean"
+          },
+          "incorrect": {
+            "default": false,
+            "title": "Incorrect",
+            "type": "boolean"
+          },
+          "nickname": {
+            "default": "",
+            "maxLength": 80,
+            "title": "Nickname",
+            "type": "string"
+          },
+          "note": {
+            "default": "",
+            "maxLength": 2000,
+            "title": "Note",
+            "type": "string"
+          },
+          "revision": {
+            "maximum": 9007199254740991.0,
+            "minimum": 0.0,
+            "title": "Revision",
+            "type": "integer"
+          },
+          "together": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "maxLength": 64,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Together"
+          }
+        },
+        "required": [
+          "anchor",
+          "entity_id",
+          "revision"
+        ],
+        "title": "PersonalRequest",
         "type": "object"
       },
       "PlanOut": {
@@ -3891,6 +4013,108 @@
           }
         },
         "summary": "Ask The Book Stream",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/atlas": {
+      "post": {
+        "operationId": "story_atlas_api_books__book_id__atlas_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtlasRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Atlas",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/atlas/personal": {
+      "post": {
+        "operationId": "personal_atlas_api_books__book_id__atlas_personal_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Personal Atlas",
         "tags": [
           "hosted-library"
         ]

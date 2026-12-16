@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import type { CharacterScene, EncounterChapter, EntityId, ReadAnchor } from "../api";
+import type { Atlas, PencilMark, CharacterScene, EncounterChapter, EntityId, ReadAnchor } from "../api";
 
 export type LocatedScene = { label: string; scene: CharacterScene; cfi: string | null };
 
@@ -19,10 +19,14 @@ export type SceneTrail = SceneTrailPage & { at: number };
  * (or a server) that does not have them. */
 export type SceneLookup = {
   scope: string;
+  /** Stable during a same-chapter reflow. Data is always keyed by the exact scope. */
+  navigationScope?: string;
+  exploring?(active: boolean): void;
+  atlas?(signal: AbortSignal, bookmark?: number, edit?: PencilMark): Promise<Atlas>;
   find(person: EntityId, signal: AbortSignal, at?: ReadAnchor): Promise<LocatedScene | null>;
   open(result: LocatedScene, trail?: SceneTrail): void;
   /** Where a name comes up, chapter by chapter; with `together`, the pages that name both. */
-  history?(person: EntityId, signal: AbortSignal, opts?: { together?: EntityId | null; before?: number | null }): Promise<SceneHistory>;
+  history?(person: EntityId, signal: AbortSignal, opts?: { atlas?: boolean; bookmark?: number; together?: EntityId | null; before?: number | null }): Promise<SceneHistory>;
   /** A name with no card, looked for on the read pages. */
   mentions?(query: string, signal: AbortSignal, opts?: { before?: number | null }): Promise<SceneMentions>;
   /** A scene from a list, placed in this edition when it can be. */

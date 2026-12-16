@@ -83,3 +83,30 @@ def test_0062_adds_only_the_participants_to_the_door_and_the_rollback_takes_them
     _apply_before(database, PARTICIPANTS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         assert _door(conn) == after
+
+
+def test_0063_private_marks_leave_existing_readers_and_door_intact(database, monkeypatch):
+    """The private table depends on a shelf lifetime, never a shared edition."""
+    import uuid
+
+    _apply_before(database, 63, monkeypatch)
+    owner = uuid.uuid4()
+    with psycopg.connect(database) as conn:
+        conn.execute("INSERT INTO users(id,display_name) VALUES(%s,'Reader')", (owner,))
+        book, incarnation = conn.execute(
+            "INSERT INTO books(owner_id,title,schema_version) VALUES(%s,'Lamps',1) "
+            "RETURNING id,incarnation", (owner,)).fetchone()
+        scope = (owner, book, incarnation)
+        conn.execute("INSERT INTO reading_state(owner_id,book_id,book_incarnation,bookmark) "
+                     "VALUES(%s,%s,%s,7)", scope)
+        before = _door(conn)
+    _apply_before(database, 64, monkeypatch)
+    _apply_before(database, 64, monkeypatch)
+    with psycopg.connect(database) as conn:
+        assert _door(conn) == before
+        assert conn.execute("SELECT bookmark FROM reading_state").fetchall() == [(7,)]
+        assert conn.execute("SELECT relrowsecurity,relforcerowsecurity FROM pg_class "
+                            "WHERE oid='atlas_entries'::regclass").fetchone() == (True, True)
+        conn.execute("INSERT INTO atlas_entries VALUES(%s,%s,%s,0,'a','',7,12,1,'{}','{}')", scope)
+        conn.execute("DELETE FROM reading_state WHERE owner_id=%s", (owner,))
+        assert conn.execute("SELECT count(*) FROM atlas_entries").fetchone() == (0,)

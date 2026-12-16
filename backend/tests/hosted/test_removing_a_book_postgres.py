@@ -23,6 +23,7 @@ import pytest
 from fastapi.testclient import TestClient
 from psycopg import sql
 
+from app.atlas import Window
 from app.chapter_notes import VERSION, text_hash
 from app.history_files import Book, ParsedHistory
 from app.hosted.companion.history import HostedHistory
@@ -182,6 +183,9 @@ def a_full_book(client, tokens, app, readers, label: str, monkeypatch=None) -> t
     catalog.set_chapter_notes(book, 1, source_hash=text_hash(chapters[0]["text"]), version=VERSION,
                               sentences=[NOTE], dropped=0)
     read = {book: [record["incarnation"], {1: [[0, len(chapters[0]["text"])]]}]}
+    window = Window(record["incarnation"], _state["position_epoch"], 1, 40,
+                    {1: [(0, 40)]}, 1, mapped=True)
+    catalog.atlas_entries(book, window, (str(uuid.uuid4()), "", 0, {"note": "My theory"}))
     tied = kept([("taste", TIED)])
     tied[0].update(tied=True, book_id=book, drew_on=read)
     leant = kept([("about", LEANT)])

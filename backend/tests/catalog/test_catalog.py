@@ -619,3 +619,29 @@ def test_removing_a_book_removes_its_read_map(tmp_path):
     cat.remove_book("b")
     cat.add_book("b", title="B", db_path="books/b/memory.db")
     assert cat.get_read_map("b", incarnation=inc) == {} and cat.get_read_position("b", incarnation=inc) is None
+
+
+def test_preview_catalog_preserves_existing_atlas_notes_when_upgrading_the_key(tmp_path):
+    from app.atlas import Window
+
+    cat = _cat(tmp_path)
+    cat.add_book("b", title="B")
+    incarnation = cat.get_book("b")["incarnation"]
+    cat.close()
+    with sqlite3.connect(tmp_path / "catalog.db") as db:
+        db.execute("DROP TABLE atlas_entries")
+        db.execute("CREATE TABLE atlas_entries (book_id, incarnation, position_epoch, first_id, "
+                   "second_id, atom, source_offset, revision, ranges, fields, PRIMARY KEY "
+                   "(book_id, incarnation, position_epoch, first_id, second_id, atom, source_offset))")
+        db.execute("INSERT INTO atlas_entries VALUES('b',?,0,'a','',1,12,7,?,?)",
+                   (incarnation, '{"1":[[0,12]]}', '{"note":"original"}'))
+    db.close()
+    full = Window(incarnation, 0, 1, 12, {1: [(0, 12)]}, 0)
+    gap = Window(incarnation, 0, 1, 12, {}, 0)
+    cat = _cat(tmp_path)
+    cat.atlas_entries("b", gap, ("a", "", 0, {"note": "gap"}))
+    cat.close()
+    cat = _cat(tmp_path)
+    assert cat.atlas_entries("b", full)[("a", "")] == (7, {"note": "original"})
+    assert cat.atlas_entries("b", gap)[("a", "")][1] == {"note": "gap"}
+    cat.close()

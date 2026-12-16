@@ -212,3 +212,18 @@ CREATE TABLE IF NOT EXISTS recollection_cursors (
   updated_at   TEXT NOT NULL,
   PRIMARY KEY (conversation, incarnation)
 );
+
+-- Reader-owned overlays only. A book's memory database is never edited.
+CREATE TABLE IF NOT EXISTS atlas_entries (
+  book_id TEXT NOT NULL REFERENCES reading_state(book_id) ON DELETE CASCADE,
+  incarnation TEXT NOT NULL,
+  position_epoch INTEGER NOT NULL,
+  first_id TEXT NOT NULL,
+  second_id TEXT NOT NULL,
+  atom INTEGER NOT NULL,
+  source_offset INTEGER NOT NULL,
+  revision INTEGER NOT NULL,
+  ranges TEXT NOT NULL,
+  fields TEXT NOT NULL,
+  PRIMARY KEY (book_id, incarnation, position_epoch, first_id, second_id, atom, source_offset, revision)
+);

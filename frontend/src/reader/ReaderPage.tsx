@@ -167,10 +167,11 @@ export function ReaderPage({
   const [notebookOpenTo, setNotebookOpenTo] = useState<"all" | "mothli">("all");
   // The width the reader gave Mothli's side panel, in this browser (null: its usual size).
   const [panelWidth, setPanelWidth] = useState<number | null>(storedPanelWidth);
+  const [exploring, setExploring] = useState(false);
   const [askOpen, setAskOpen] = useState(false);
   const [initialAction, setInitialAction] = useState<"recap" | null>(null);
   const [companionSeed, setCompanionSeed] = useState<CompanionSeed | null>(null);
-  const [companionNav, setCompanionNav] = useState<{ tab: CompanionTab; personId: EntityId | null; nonce: number } | null>(null);
+  const [companionNav, setCompanionNav] = useState<{ tab: CompanionTab; personId: EntityId | null; connections?: boolean; nonce: number } | null>(null);
   const [cornerNotes, setCornerNotes] = useState<CornerNote[]>([]);
   const [streak, setStreak] = useState(0);
   const [replySnapshot, setReplySnapshot] = useState<{scope:string;kept:{pass:string;reply:SavedCompanionReply}[]}>({scope:"",kept:[]});
@@ -609,10 +610,11 @@ export function ReaderPage({
     seed: CompanionSeed | null = null,
     tab: CompanionTab = "talk",
     personId: EntityId | null = null,
+    connections = false,
   ) => {
     setInitialAction(action);
     if (seed) setCompanionSeed(seed);
-    setCompanionNav({ tab, personId, nonce: Date.now() });
+    setCompanionNav({ tab, personId, connections, nonce: Date.now() });
     workspaceTriggerRef.current = document.activeElement as HTMLElement | null;
     setAskOpen(true);
     dismiss();
@@ -695,14 +697,14 @@ export function ReaderPage({
     const asked = session.anchors?.(edge);
     return asked instanceof Promise ? undefined : asked;
   };
-  const sceneScope = JSON.stringify([bookId, readingPass, currentAnchor?.cfi]);
+  const sceneScope = JSON.stringify([bookId, offlineOwner, readingPass, currentAnchor?.cfi]);
   useEffect(() => { setScenePage(null); }, [sceneScope]);
   useEffect(() => {
-    if (!scenePage) return;
+    if (!scenePage && !exploring) return;
     const pages = session.pagesRead;
     pages?.pause();
     return () => pages?.resume();
-  }, [scenePage]);
+  }, [scenePage, exploring, session]);
   // Everything is asked from the page the reader is on; nothing past it is shown, whatever comes.
   const readPlace = (at?: ReadAnchor) => {
     const before = at ?? pageAnchorNow("start");
@@ -718,7 +720,10 @@ export function ReaderPage({
     return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, scene, signal) };
   };
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
-    scope: JSON.stringify([sceneScope, readVersion]),
+    scope: JSON.stringify([sceneScope, readVersion, offlineOwner]),
+    navigationScope: JSON.stringify([replyScope, currentAnchor.atom]),
+    exploring: setExploring,
+    atlas: async (signal, bookmark, edit) => api.atlas(bookId, readPlace(), signal, bookmark, edit),
     find: async (person, signal, at) => {
       const before = readPlace(at);
       const { scene } = await api.lastScene(bookId, person, before, signal);
@@ -1140,6 +1145,10 @@ export function ReaderPage({
           onAsk={(name) => {
             setNameCard(null);
             openConversation(null, { id: `ask-${Date.now()}`, kind: "ask", prompt: remindPrompt(name, nameCard.person.type) });
+          }}
+          onConnections={(id) => {
+            setNameCard(null);
+            openConversation(null, null, "people", id, true);
           }}
           onMore={(id) => {
             setNameCard(null);

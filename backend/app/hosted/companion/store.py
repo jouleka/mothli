@@ -39,6 +39,58 @@ def _book(row):
 class _BookStore(OwnerBoundAdapter):
     __slots__ = ()
 
+    def atlas_entries(self, book_id, window, edit=None, *, check_only=False):
+        """Owner-scoped CAS under the reader position lock. Same shape as local."""
+        from psycopg.types.json import Jsonb
+
+        from app.atlas import visible_entries
+        from app.hosted.companion.store_read_map import _by_atom
+
+        scope = (self._owner.value, as_uuid(book_id), as_uuid(window.incarnation), window.epoch)
+        with self._transaction() as conn:
+            self._lock_book(conn, scope[1])
+            state = conn.execute(
+                """SELECT state.bookmark FROM public.reading_state AS state JOIN public.books AS book
+                     ON (book.owner_id,book.id,book.incarnation)
+                      =(state.owner_id,state.book_id,state.book_incarnation)
+                   WHERE state.owner_id=%s AND state.book_id=%s AND state.book_incarnation=%s
+                     AND state.position_epoch=%s AND book.deleted_at IS NULL
+                   FOR SHARE OF state,book""", scope).fetchone()
+            if state is None or state["bookmark"] < window.through:
+                raise ValueError("reading pass changed")
+            if window.mapped:
+                ranges = conn.execute(
+                    """SELECT atom,start_offset,end_offset FROM public.read_ranges
+                       WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s""", scope[:3])
+                window.verify(_by_atom(ranges))
+            if check_only:
+                return
+            position = (window.atom, window.offset)
+            rows = conn.execute(
+                """SELECT first_id,second_id,atom,source_offset,revision,ranges,fields
+                   FROM public.atlas_entries
+                   WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s AND position_epoch=%s
+                     AND (atom,source_offset)<=(%s,%s)""", (*scope, *position))
+            visible, write = visible_entries(rows, window, edit)
+            if write:
+                first, second, revision, fields, replaced = write
+                key = (*scope, first, second)
+                if replaced:
+                    with conn.cursor() as cursor:
+                        cursor.executemany(
+                            """DELETE FROM public.atlas_entries
+                               WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
+                                 AND position_epoch=%s AND first_id=%s AND second_id=%s
+                                 AND atom=%s AND source_offset=%s AND revision=%s""",
+                            [(*key, *version) for version in replaced])
+                conn.execute(
+                    """INSERT INTO public.atlas_entries
+                         (owner_id,book_id,book_incarnation,position_epoch,first_id,second_id,
+                          atom,source_offset,revision,ranges,fields)
+                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    (*key, *position, revision, Jsonb(window.held), Jsonb(fields)))
+            return visible
+
     def get_book(self, book_id):
         try:
             book = as_uuid(book_id)
@@ -74,6 +126,9 @@ class _BookStore(OwnerBoundAdapter):
         receipts the door hands this reader, as ``HostedBookStore`` reads them, so it never
         passes their place.
         """
+        return self._reading_state(book_id, progress=True)
+
+    def _reading_state(self, book_id, *, progress):
         try:
             book = as_uuid(book_id)
         except LookupError:
@@ -96,6 +151,8 @@ class _BookStore(OwnerBoundAdapter):
                 (self._owner.value, book)).fetchone()
             if row is None:
                 return None
+            if not progress:
+                return {"bookmark": row["counter"], "position_epoch": row["position_epoch"]}
             door = conn.execute(DOOR, {"book": book}).fetchone()
             built = sorted(receipt["ordinal"] for receipt in door["completed"]) if door else []
         progress = 0
@@ -237,6 +294,16 @@ class HostedCompanionCatalog(_BookStore, ReadMapStore, TurnStore, _ChapterSpendS
     ``HostedCompanionCatalog(dsn, owner_id)``."""
 
     __slots__ = ()
+
+
+class AtlasCatalog(HostedCompanionCatalog):
+    """Only the counter and pass are needed. Avoid fetching the whole edition twice:
+    HostedBookStore loads the memory and computes the receipt frontier itself."""
+
+    __slots__ = ()
+
+    def get_state(self, book_id):
+        return self._reading_state(book_id, progress=False)
 
 
 class ReplyCatalog(HostedCompanionCatalog):

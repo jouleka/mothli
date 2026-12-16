@@ -47,6 +47,8 @@ GATED = {
     ("GET", "/api/books/{book_id}/entities"),
     ("POST", "/api/books/{book_id}/character/{entity_id}/encounters"),
     ("POST", "/api/books/{book_id}/mentions"),
+    ("POST", "/api/books/{book_id}/atlas"),
+    ("POST", "/api/books/{book_id}/atlas/personal"),
     ("GET", "/api/books/{book_id}/notes"),
     ("GET", "/api/books/{book_id}/ingest"),
     ("POST", "/api/reader/ask/stream"),
@@ -111,7 +113,7 @@ NOT_GATED = {
     ("GET", "/api/auth/pending-sign-in"), ("POST", "/api/auth/pending-sign-in/cancel"),
     ("POST", "/api/auth/create"), ("POST", "/api/auth/entry/accept"),
 }
-_THE_GATE = (routes._mothli, routes._writer_mothli)
+_THE_GATE = (routes._mothli, routes._writer_mothli, routes._personal_writer)
 
 ENDED = {"state": "ended", "why": "plan"}
 NEW = {"state": "new", "why": None}
@@ -272,6 +274,12 @@ def requests_for(book: str = BOOK) -> list[tuple[str, str, dict | None]]:
         ("POST", f"/api/books/{book}/character/{uuid.uuid4()}/encounters",
          {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
                      "position_epoch": 0}}),
+        ("POST", f"/api/books/{book}/atlas",
+         {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
+                     "position_epoch": 0}}),
+        ("POST", f"/api/books/{book}/atlas/personal",
+         {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
+                     "position_epoch": 0}, "entity_id": str(uuid.uuid4()), "revision": 0}),
         ("POST", f"/api/books/{book}/mentions",
          {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
                      "position_epoch": 0}, "query": "Mara"}),
