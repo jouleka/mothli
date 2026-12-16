@@ -235,7 +235,7 @@ export type StoryEntity = {
 };
 export type AtlasTie = {
   src_entity: EntityId; dst_entity: EntityId; label: string; rel_type: string;
-  revealed_at: number; invalid_at: number | null;
+  revealed_at: number; invalid_at: number | null; shared_event?: string;
 };
 export type PencilMark = {
   entity_id: EntityId; together: EntityId | null; revision: number;

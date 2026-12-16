@@ -13,7 +13,7 @@ supersede an earlier one. A future invalidation is invisible.
 
 The client draws a small neighborhood and dates each observation. With no selected
 name, rank by the sum of 1 / (1 + chapters since reveal) over active, visible ties.
-Story events and passages come from the existing encounters request, with
+The map can include a same-chapter event with both participants, even if the narrator omits a name. Passages come from the existing encounters request, with
 `atlas: true` and the same optional historical chapter. Shared mentions indicate
 proximity in the text only. No historical request moves the reader or runs extraction.
 

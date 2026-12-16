@@ -321,8 +321,8 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
                   return <li key={i}>
                     <button onClick={() => travel(tie.revealed_at)}>{chapter(tie.revealed_at)}</button>
                     <p>{world.entities.get(tie.src_entity)?.name} · <em>{tie.label || tie.rel_type}</em> · {world.entities.get(tie.dst_entity)?.name}</p>
+                    {tie.shared_event && <p className="ink-event">{tie.shared_event}</p>}
                     {found && <button className="ink-passage" onClick={() => open(found)}>
-                      {found.events?.[0] && <span>{found.events[0]}</span>}
                       Read passage <Icon name="arrowRight" size={15} />
                     </button>}
                   </li>;

@@ -120,6 +120,14 @@ def world(mem, window, durable, bookmark, *, targets=None):
                       if entry["type"] == "character" else entry["entity_id"])
             targets[str(entry["entity_id"])] = str(target)
     first = {entry["entity_id"]: entry["revealed_at"] for entry in roster}
+    # First-person narration can omit a participant's name entirely. Give dated
+    # ties context only from a visible event involving both, never from proximity.
+    participation, by_chapter = {}, {}
+    for member, event_ids in events.items():
+        if member in owners:
+            participation.setdefault(owners[member], set()).update(event_ids)
+    for event in view.timeline():
+        by_chapter.setdefault(event["revealed_at"], []).append(event)
     ties, seen, connected = [], set(), set()
     for edge in view.relationship_history():
         src, dst = owners.get(edge["src_entity"]), owners.get(edge["dst_entity"])
@@ -136,6 +144,11 @@ def world(mem, window, durable, bookmark, *, targets=None):
         key = tuple(tie.values())
         if key not in seen:
             seen.add(key)
+            for event in by_chapter.get(known, ()):
+                if (event["event_id"] in participation.get(src, ())
+                        and event["event_id"] in participation.get(dst, ())):
+                    tie["shared_event"] = event["summary"]
+                    break
             ties.append(tie)
             connected.update((src, dst))
     entities = []

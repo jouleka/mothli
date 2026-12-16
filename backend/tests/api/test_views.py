@@ -1398,6 +1398,11 @@ def test_atlas_at_a_verified_page_and_at_a_past_chapter(env):
     assert first.status_code == 200, first.text
     with app.state.store.book(book) as mem:
         mem.replace_edge(tie, at=2, rel_type="allegiance", label="joins")
+        unrelated = mem.add_event("Aldric hides a secret.", 2, 201)
+        mem.add_event_participant(unrelated, aldric, "participant", 2)
+        shared = mem.add_event("The Guild welcomes Aldric.", 2, 202)
+        for participant in (aldric, group):
+            mem.add_event_participant(shared, participant, "participant", 2)
         mem.add_alias(aldric, "Guild master", revealed_at=2)
         mem.add_alias(group, "Watchers", revealed_at=3)
         hidden = mem.add_entity("The Keeper", "character", revealed_at=3)
@@ -1410,6 +1415,9 @@ def test_atlas_at_a_verified_page_and_at_a_past_chapter(env):
     assert "joins" not in first.text and "Guild master" not in first.text
     now = snapshot(bookmark=99)
     assert now.json()["as_of_chapter"] == 2
+    assert [r["shared_event"] for r in now.json()["relationships"] if "shared_event" in r] == [
+        "The Guild welcomes Aldric."]
+    assert "secret" not in now.text
     assert [(r["label"], r["invalid_at"]) for r in now.json()["relationships"]
             if r["dst_entity"] == group] == [("visits", 2), ("joins", None)]
     assert not any(w in now.text for w in ("Keeper", "adoration", "throws away", "Watchers"))

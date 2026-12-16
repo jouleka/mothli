@@ -13,7 +13,7 @@ const latest: Atlas = {
   entities: [person(1, "Emma"), person(2, "Frank Churchill"), person(3, "Jane")],
   relationships: [
     { src_entity: 2, dst_entity: 1, label: "visits", rel_type: "social", revealed_at: 3, invalid_at: 8 },
-    { src_entity: 2, dst_entity: 1, label: "confides in", rel_type: "other", revealed_at: 8, invalid_at: null },
+    { src_entity: 2, dst_entity: 1, label: "confides in", shared_event: "Frank explains the letter.", rel_type: "other", revealed_at: 8, invalid_at: null },
   ],
   personal: [{ ...blank(2, 1, 19), note: "Did he hide the letter?" }],
 };
@@ -43,7 +43,9 @@ test("scrubbing keeps the pair, drops names, counts, notes and aliases immediate
   await screen.findByText("2 moments");
   press(/Connection details/);
   expect(screen.getByText(/hide the letter/)).toBeTruthy();
+  expect(screen.getByText("Frank explains the letter.")).toBeTruthy();
   through(6);
+  expect(screen.queryByText("Frank explains the letter.")).toBeNull();
   expect(document.body.innerHTML).not.toMatch(/Churchill|confides|hide the letter|2 moments/);
   await waitFor(() => expect(load).toHaveBeenCalledTimes(2));
   through(4);

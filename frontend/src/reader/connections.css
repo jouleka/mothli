@@ -117,7 +117,7 @@
   display: flex; align-items: center; flex-wrap: wrap; gap: .4rem;
   color: var(--m-mothli-ink); text-align: start; font-size: .88rem;
 }
-.ink-passage span { font: 500 1.36rem/1.1 var(--m-hand); padding-right: .6rem; }
+.ink-history .ink-event { color: var(--m-mothli-ink); font: 500 1.36rem/1.15 var(--m-hand); margin-top: .25rem; }
 .ink button.ink-passage:hover { background: none; text-decoration: underline; }
 .ink-history { margin: .8rem 0 1.25rem; }
 .ink .memory-history { margin-top: .5rem; }
