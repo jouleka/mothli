@@ -49,3 +49,24 @@ def test_historical_atlas_rechecks_entire_slider_after_a_concurrent_rewind(env, 
         patch.setattr(atlas, "world", mark_unread)
         assert client.post(path, json=snapshot).status_code == 409
     assert client.post(path, json=snapshot).json()["max_chapter"] == 1
+
+
+def test_clearing_an_empty_margin_cannot_erase_a_note_hidden_by_a_read_gap(env):
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = app.state.settings.reader_page_context = True
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+    path = f"/api/books/{book}/atlas"
+    page = {"anchor": _AT}
+    untouched = client.post(path, json=page).json()
+    aldric = next(person["entity_id"] for person in untouched["entities"] if person["name"] == "Aldric")
+    write = {**page, "entity_id": aldric, "revision": 0}
+    assert client.post(path + "/personal", json=write).json() == untouched
+    saved = client.post(path + "/personal", json={**write, "note": "My earlier thought"}).json()
+    assert saved["personal"][0]["note"] == "My earlier thought"
+    app.state.catalog.clear_read_map(book, atom=2)
+    # Same answer as an untouched margin, with no telltale tombstone.
+    empty = client.post(path, json=page).json()
+    assert empty["personal"] == []
+    assert client.post(path + "/personal", json=write).json() == empty
+    client.put(f"/api/books/{book}/read-chapters", json={"atoms": [2], "read": True})
+    assert client.post(path, json=page).json() == saved

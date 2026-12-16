@@ -209,6 +209,10 @@ def visible_entries(rows, window, edit):
         if fields == previous:
             return visible, None  # identical retry after a lost response
         raise ValueError("atlas entry changed")
+    # A clear on an empty margin has nothing to delete. Writing a tombstone
+    # here would erase older entries made invisible by a gap in the read map.
+    if not current and not any(fields.values()):
+        return visible, None
     revision = randbits(52) + 1
     visible[first, second] = revision, fields
     return visible, (first, second, revision, fields)
