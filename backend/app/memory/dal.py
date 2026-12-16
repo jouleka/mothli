@@ -1080,14 +1080,20 @@ class BookmarkView:
                          where=f"entity_id = ? AND entity_id IN ({sub})",
                          params=[entity_id, *sp], order="revealed_at, alias_id")
 
-    def roster_index(self):
-        """One bounded query per table, independent of cast size."""
-        aliases, events, states = {}, {}, {}
+    def alias_index(self):
+        """All and only visible names, in aliases_of order for each entity."""
+        aliases = {}
         sub, sp = self._vis_entities()
         for row in self._sel("aliases", "entity_id,surface_form",
                              where=f"entity_id IN ({sub})", params=sp,
                              order="revealed_at,alias_id"):
             aliases.setdefault(row["entity_id"], []).append(row["surface_form"])
+        return aliases
+
+    def roster_index(self):
+        """One bounded query per table, independent of cast size."""
+        aliases, events, states = self.alias_index(), {}, {}
+        sub, sp = self._vis_entities()
         for row in self._sel("entity_state", "entity_id,revealed_at,status_json",
                              where=f"entity_id IN ({sub})", params=sp,
                              order="revealed_at,state_id"):
