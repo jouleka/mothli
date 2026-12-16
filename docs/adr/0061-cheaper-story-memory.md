@@ -11,6 +11,72 @@ ledger numbers were read from the live ledger, read-only, and handed to this rec
 measurement was run on 14–15 December 2026 with `backend/scripts/story_memory_eval.py`, mounted
 into a one-off container (the script is not in the production image).
 
+## Amended (2026-12-16): one chapter built 40 times
+
+**What happened.** On 15 December 2026 the worker restarted at 09:11 UTC on commit `5336036` with
+`STORY_MEMORY_TRIM_FLAGGED=true` and `FLEX_WAIT_SECONDS=30`. From 09:36 to 10:13 UTC chapter 4 of
+one edition was built 40 times by 40 jobs in a row: 100 extraction calls, 214 review calls and
+about 2 embedding reservations a run, $1.08 in all. Each job ended `cancelled` with
+`internal_error` (retryable) after 1 of its 3 attempts, and the next job was the one left
+waiting behind it. It stopped only when the provider's credit ran out. The same
+cancelled-with-`internal_error` pattern appeared 2–3 times in a row on 26 and 27 November and on
+10 December, before trimming existed.
+
+**Why it repeated.** The cause was found and fixed in #258. The worker container runs
+`python -m app.hosted.worker`, which loads the worker module twice, so the failure a handler
+reports on purpose (`HandledJobFailure`) was never recognised and was recorded as a retryable
+`internal_error`. This had been so since the hosted jobs were first built, in November 2026. A
+chapter that fails its review after the repair is meant to fail as `grounding_rejected`, queue the
+next run and count towards being kept unremembered after two failed runs. Recorded as
+`internal_error` instead, it counted for nothing, the job was cancelled in favour of the waiting
+one, and the chapter was written and checked again on every run.
+
+Nothing else bounded it. A failed job with a job waiting behind it is cancelled, and the
+waiting job starts again from 0 attempts, so the 3-attempt limit does not apply while a job is
+waiting. And a chapter counts towards being kept unremembered only failed jobs whose code is
+`grounding_rejected` or `invalid_model_output`, so a failure nobody foresaw, a crash or a lost
+lease counts for nothing.
+
+**Trimming's part is not known.** The chapter failed on 40 runs in a row, where the earlier days
+show 2 or 3. Whether the check used with trimming rejects this chapter more often than the plain
+check was not measured, and the worker's log of that hour is gone. Trimming was run on the hosted
+worker against real PostgreSQL with stand-ins for the models (each detail that can be trimmed,
+alone and in every combination, chapters of one and of four parts, with and without a rejected
+first try, and a randomised run) and nothing failed. Stand-ins are not the real models.
+
+**What changed.** A cap on what one chapter may cost, read from the money itself. Before a run
+builds a chapter it adds up what that chapter of that edition has cost, by any run of any reader:
+its calls in the ledger and its calls still held (a run that died left them). At `$0.25`
+(`CHAPTER_SPEND_CAP`) the run publishes the chapter as unremembered, with no model call, and the
+book goes on. So a chapter costs about the cap and one run at the most, however its runs end: a
+failure no rule names, a crash, a lost lease, a cancelled job.
+
+A call that failed at the provider (`-failed-reserved` in the ledger) is not counted. Its
+reservation is booked because what the provider billed is not known, but an account out of
+credit or an outage bills nothing, and counting those would keep chapter after chapter
+unremembered for good though nothing was written. What is left open by this: a call that the
+provider does bill and that still fails every time (a timeout on a very long chapter) is held
+only by the day's ceilings (`HOSTED_BACKGROUND_USD_PER_DAY`), as before.
+
+The figure comes from the ledger to 15 December 2026: a chapter cost 2 cents at the median and 13
+cents at the most, so the cap is some ten runs of a usual chapter.
+
+Two earlier versions of this amendment were dropped after independent reviews that ran them.
+The first counted failed attempts from the jobs' rows: a provider error after paying, a crash, a
+lost lease and a job whose row no longer named its chapter all got around it, and it kept a
+sound chapter unremembered. The second counted every reservation, failed calls too, with the
+harm described above.
+
+No default changed. The chapter of the incident has cost more than the cap, so its next run
+keeps it unremembered.
+
+**Do not turn trimming on again** until both of these are true:
+
+- its hosted test passes:
+  `test_with_every_cost_lever_on_a_chapter_is_trimmed_and_published_by_the_hosted_worker`;
+- one chapter has been built on the server with trimming on, while someone watches the worker's
+  log and the job's row.
+
 ## In plain words
 
 **What is wrong.** Story memory (who's who and the story so far, ADR 0044) is most of what Mothli

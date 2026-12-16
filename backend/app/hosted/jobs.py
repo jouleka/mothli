@@ -847,6 +847,26 @@ class PostgresWorkerRepository(PassageSetWrites):
                 (sorted(CHAPTER_FAILURES), str(edition.book_id), ordinal),
             ).fetchone()["failed"]
 
+    def chapter_spend(self, edition: Edition, ordinal: int) -> Decimal:
+        """What chapter ``ordinal`` of the edition has cost so far, by every run of every reader,
+        whatever became of the job that made the calls: the calls in the ledger, and the calls
+        still held (a run that died left them). A call that failed at the provider is left out
+        (``-failed-reserved``: its reservation is booked, but an account out of credit or an
+        outage bills nothing, and neither is the chapter's doing). Read from the money itself,
+        so no way a run can end hides it."""
+        with self._connect() as conn:
+            return conn.execute(
+                """
+                SELECT COALESCE((SELECT sum(usd) FROM public.cost_ledger
+                                 WHERE owner_id=%(o)s AND book_id=%(b)s AND chapter_ordinal=%(c)s
+                                   AND COALESCE(purpose,'') NOT LIKE '%%-failed-reserved'),0)
+                     + COALESCE((SELECT sum(reserved_usd) FROM public.cost_reservations
+                                 WHERE owner_id=%(o)s AND book_id=%(b)s AND chapter_ordinal=%(c)s
+                                   AND state='reserved'),0) AS usd
+                """,
+                {"o": edition.owner_id, "b": edition.book_id, "c": ordinal},
+            ).fetchone()["usd"]
+
     def first_builds(self, owner_id: uuid.UUID) -> dict[str, int]:
         """How many chapters this owner's own ``story_memory`` runs were the first to build (their
         jobs that published, ``commit_chapter_memory``): ``day`` and ``month`` since the start of

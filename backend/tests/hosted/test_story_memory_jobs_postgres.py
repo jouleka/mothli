@@ -35,18 +35,21 @@ from fastapi.testclient import TestClient
 from psycopg.rows import dict_row
 
 from app.eval.spoiler_gate import score_recap, unread_future_names
-from app.hosted.companion.jobs import CompanionJobs, StoryMemoryQueue, story_memory_failure
+from app.hosted.companion import jobs as companion_jobs
+from app.hosted.companion.jobs import (CompanionJobs, StoryMemoryQueue, flex_lease,
+                                       story_memory_failure)
 from app.hosted.companion.later_names import rebuild_name_words
 from app.hosted.companion.memory import HostedBookStore
 from app.hosted.companion.spend import set_spend_limits, spend_limits
 from app.hosted.companion.store import HostedCompanionCatalog
-from app.hosted.jobs import PostgresWorkerRepository
+from app.hosted.jobs import Edition, PostgresWorkerRepository
 from app.hosted.limits import update_limits
 from app.hosted.purge import PostgresAccountPurge, owner_tables, purge_account
 from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.worker import DurableWorker
-from app.ingest.extraction.validation import ExtractionGroundingRejected
+from app.ingest import chapter_extraction
+from app.ingest.extraction.validation import ExtractionGroundingRejected, ExtractionVerdict
 from app.known_names import same_person_names
 from app.llm.client import ProviderUnavailable
 from app.main import create_app
@@ -75,7 +78,7 @@ from tests.hosted.test_story_memory_postgres import (
     spend_of,
 )
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
-from tests.ingest._grounding import canned_grounding_verdict
+from tests.ingest._grounding import canned_grounding_verdict, review_payload
 from tests.parity.test_story_memory_parity import _person, extraction_client, hosted_atoms, local_book
 
 pytestmark = pytest.mark.postgres
@@ -154,7 +157,7 @@ class Lamps:
         if failure is not None:
             raise failure
         usage = {"in": self.usage[0], "out": self.usage[1]}
-        if schema.__name__ == "ExtractionVerdict":
+        if issubclass(schema, ExtractionVerdict):     # or a trimming review's located one
             return canned_grounding_verdict(user, references_future=part in self.reject), usage
         assert schema.__name__ == "Extraction", schema.__name__
         if part in self.malformed:
@@ -532,6 +535,137 @@ def test_a_chapter_failing_on_two_runs_is_kept_unremembered_and_the_book_goes_on
             assert score_recap(mem, bookmark, "Corvus moved lamp 50.")[
                 "future_entity_leaks"] == ["corvus"]
         assert score_recap(mem, 3, "Corvus moved lamp 50.")["future_entity_leaks"] == []
+
+
+class Unforeseen(Exception):
+    """A failure no rule names: the worker records it as ``internal_error``, retryable."""
+
+
+def test_a_chapter_that_has_cost_its_cap_is_kept_unremembered_however_its_runs_end(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    """The break it catches (15 Dec 2026, one chapter built 40 times for $1.08): a run that pays
+    for the extraction and its review, then fails in a way no rule names, is cancelled in
+    favour of the job left waiting, and neither the job's attempts nor the chapter's failures
+    are counted, so the chapter is paid for again on every run until the provider's credit runs
+    out. Two readers of one file keep asking, so the bound is the chapter's, not a job's or a
+    reader's. The cap here is what two runs cost."""
+    _client, _tokens, app = memory_app
+    extraction = extraction_client()
+    a, book = opened(memory_app, readers)
+    b, other = opened(memory_app, readers, "b")           # the same file: the same edition
+    queues = [(StoryMemoryQueue(app.state.companion_dsn, OwnerId(r.owner)), mine)
+              for r, mine in ((a, book), (b, other))]
+
+    def readers_turn_pages(_schema=None, _part=None):     # a job always waits, as in the incident
+        for queue, mine in queues:
+            queue.ensure(mine)
+
+    models = Lamps(extraction, monkeypatch, hook=readers_turn_pages)
+    prepare = chapter_extraction.prepare_chapter
+
+    def after_the_review_is_paid(chapter, extracted, *args, **kwargs):
+        if extracted["entities"]:                         # an unremembered run passes
+            raise Unforeseen("after the review")
+        return prepare(chapter, extracted, *args, **kwargs)
+
+    monkeypatch.setattr(chapter_extraction, "prepare_chapter", after_the_review_is_paid)
+    work = worker(app, extraction, worker_dsn)
+    readers_turn_pages()
+    work.run_once()                                       # the first run pays and fails
+    edition = edition_of(database, a.owner, book)
+    one_run = PostgresWorkerRepository(worker_dsn).chapter_spend(
+        Edition(*edition, uuid.uuid4(), "", ""), 1)
+    assert one_run > 0
+    monkeypatch.setattr(companion_jobs, "CHAPTER_SPEND_CAP", 2 * one_run)
+    for _ in range(12):
+        readers_turn_pages()
+        work.run_once()
+    assert built_in(database, edition) == [(1, "unremembered")]
+    assert models.parts() == [1, 1] == models.parts("ExtractionVerdict")   # two paid runs
+    errors = [row["sanitized_error"] for owner in (a.owner, b.owner)
+              for row in jobs_of(database, owner) if row["sanitized_error"]]
+    assert errors and all(error == {"code": "internal_error", "retryable": True}
+                          for error in errors)
+    settled_once(database, notes_account(database))
+    for _ in range(6):                                    # more asking pays for nothing more
+        readers_turn_pages()
+        drain(work)
+    assert len(models.calls) == 4 and built_in(database, edition) == [(1, "unremembered")]
+
+
+def test_calls_the_provider_failed_never_count_towards_a_chapters_cap(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    """The break it catches: an account out of credit (or an outage) fails every call, each is
+    booked at its reservation, the cap reads that as money spent, and chapter after chapter is
+    kept unremembered for good though nothing was ever written. The cap here is below the
+    smallest amount, so one counted call would reach it."""
+    _client, _tokens, app = memory_app
+    extraction = extraction_client()
+
+    def out_of_credit(_schema, _part):
+        raise ProviderUnavailable("rate_limit", service="completion")
+
+    models = Lamps(extraction, monkeypatch, hook=out_of_credit)
+    monkeypatch.setattr(companion_jobs, "CHAPTER_SPEND_CAP", Decimal("0.0000000001"))
+    a, book = opened(memory_app, readers)
+    queue = StoryMemoryQueue(app.state.companion_dsn, OwnerId(a.owner))
+    work = worker(app, extraction, worker_dsn)
+    for _ in range(8):
+        queue.ensure(book)
+        work.run_once()
+    edition = edition_of(database, a.owner, book)
+    assert len(models.calls) > 2 and built_in(database, edition) == []
+    _reserved, ledger = edition_spend(database, edition)
+    assert {row["purpose"] for row in ledger} == {"extraction-failed-reserved"}
+
+
+class FlaggingLamps(Lamps):
+    """Lamps whose review flags part 1's state, event and theme, each a detail trimming drops."""
+
+    def complete(self, system, user, *, tier, schema):
+        value, usage = super().complete(system, user, tier=tier, schema=schema)
+        if issubclass(schema, ExtractionVerdict):
+            fields = {field["id"]: field for field in review_payload(user)["fields"]}
+            for audit in value["field_audits"]:
+                if fields[audit["field_id"]]["path"].startswith(
+                        ("/entities/0/state", "/events/0/summary", "/themes/0")):
+                    for assertion in audit["assertions"]:
+                        assertion.update(support="unsupported", source_ids=[])
+        return value, usage
+
+
+def test_with_every_cost_lever_on_a_chapter_is_trimmed_and_published_by_the_hosted_worker(
+        tenant_dsn, readers, database, worker_dsn, tmp_path, monkeypatch):
+    """The break it catches (ADR 0061 amended): a switch of ADR 0061 that only the shared
+    extraction's tests ran with, which then fails on the hosted worker (as trimming was
+    suspected of on 15 Dec 2026): each one on, the worker's lease as ``from_environment`` makes
+    it, a review that flags details trimming drops, and the chapter published without them."""
+    client, tokens, app = memory_app_for(
+        tenant_dsn, readers, tmp_path, **MEMORY, story_memory_trim_flagged=True,
+        story_memory_extraction_model="gpt-6-luna", story_memory_review_model="gpt-6.1-sol",
+        flex_wait_seconds=30)
+    with client:
+        extraction = extraction_client()
+        models = FlaggingLamps(extraction, monkeypatch)
+        a, book = opened((client, tokens, app), readers)
+        assert extraction.use_flex_for_background(wait_seconds=30)   # as from_environment
+        handler = dispatcher(app, extraction, lease_for=flex_lease(30))
+        work = DurableWorker(PostgresWorkerRepository(worker_dsn), handler, "memory-worker",
+                             lease_for=flex_lease(30), retry_after=timedelta(0))
+        assert drain(work) == 1
+    edition = edition_of(database, a.owner, book)
+    assert built_in(database, edition) == [(1, "body")]
+    assert [name for name, _part in models.calls] == ["Extraction", "LocatedExtractionVerdict"]
+    with psycopg.connect(database) as conn:
+        def count(table):
+            return conn.execute(f"SELECT count(*) FROM {table} WHERE owner_id=%s AND book_id=%s",
+                                edition).fetchone()[0]
+        assert (count("entities"), count("entity_state"), count("events"), count("themes")) == (
+            1, 0, 0, 0)                                   # Mara is kept; what was flagged is not
+    _reserved, ledger = edition_spend(database, edition)
+    assert sorted({row["model"] for row in ledger if row["phase"] != "embedding"}) == [
+        "gpt-6-luna", "gpt-6.1-sol"]                      # each step paid at its own model
+    settled_once(database, notes_account(database))
 
 
 # ---- 4b: never looser than local mode on the chat's spoiler probes ---------------------------------
