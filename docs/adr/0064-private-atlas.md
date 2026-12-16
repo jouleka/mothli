@@ -23,7 +23,10 @@ POST `/api/books/{id}/atlas/personal` accepts a complete replacement for one vis
 entity or unordered pair, with a page anchor and the last visible revision (zero to
 start). A conflicting write returns 409. An identical retry is safe. Each version is
 bound to the reading pass, source position and the read ranges held when written.
-An empty replacement clears the text through that point and retains a blank revision.
+At the same position the most complete still-read context wins. Rewriting a note
+or clearing it after marking a chapter unread preserves versions hidden by that gap.
+A clear removes visible text through that point and retains a blank revision.
+Clearing a never-edited margin does nothing.
 A new reading pass starts clean.
 
 Unlike a published correction (ADR 0039), nothing here rewrites identity, evidence,

@@ -225,5 +225,5 @@ CREATE TABLE IF NOT EXISTS atlas_entries (
   revision INTEGER NOT NULL,
   ranges TEXT NOT NULL,
   fields TEXT NOT NULL,
-  PRIMARY KEY (book_id, incarnation, position_epoch, first_id, second_id, atom, source_offset)
+  PRIMARY KEY (book_id, incarnation, position_epoch, first_id, second_id, atom, source_offset, revision)
 );

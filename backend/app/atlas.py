@@ -197,10 +197,23 @@ def visible_entries(rows, window, edit):
     Each position gets an independent history. Editing while rereading cannot
     detect, overwrite or derive a revision number from a later note.
     """
-    visible = {}
+    visible, priority, replaced = {}, {}, []
     for row in rows:
-        if still_read(row["ranges"], window.held):
-            visible[row["first_id"], row["second_id"]] = row["revision"], row["fields"]
+        ranges = row["ranges"]
+        if not still_read(ranges, window.held):
+            continue
+        target = row["first_id"], row["second_id"]
+        position = row["atom"], row["source_offset"]
+        # At the same page prefer the most complete applicable context.
+        # Restoring a skipped chapter thus restores the reader's original note.
+        coverage = sum(end - start for spans in ranges.values() for start, end in spans)
+        rank = position, coverage, row["revision"]
+        if target not in priority or rank > priority[target]:
+            priority[target] = rank
+            visible[target] = row["revision"], row["fields"]
+        if edit and target == edit[:2] and (
+                position == (window.atom, window.offset) or not any(edit[3].values())):
+            replaced.append((*position, row["revision"]))
     if edit is None:
         return visible, None
     first, second, expected, fields = edit
@@ -215,7 +228,7 @@ def visible_entries(rows, window, edit):
         return visible, None
     revision = randbits(52) + 1
     visible[first, second] = revision, fields
-    return visible, (first, second, revision, fields)
+    return visible, (first, second, revision, fields, replaced)
 
 
 def atlas(book_id, body, catalog, settings, worker, store, *, present=None, person=None):

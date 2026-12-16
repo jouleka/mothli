@@ -70,3 +70,36 @@ def test_clearing_an_empty_margin_cannot_erase_a_note_hidden_by_a_read_gap(env):
     assert client.post(path + "/personal", json=write).json() == empty
     client.put(f"/api/books/{book}/read-chapters", json={"atoms": [2], "read": True})
     assert client.post(path, json=page).json() == saved
+
+
+def test_rewriting_the_same_page_with_a_read_gap_preserves_the_unseen_version(env):
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = app.state.settings.reader_page_context = True
+    path = f"/api/books/{book}/atlas"
+
+    def read():
+        client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1, 2], "read": True})
+
+    def current():
+        return client.post(path, json={"anchor": _AT}).json()
+
+    read()
+    person = next(e["entity_id"] for e in current()["entities"] if e["name"] == "Aldric")
+
+    def write(note, revision=0):
+        response = client.post(path + "/personal", json={
+            "anchor": _AT, "entity_id": person, "revision": revision, "note": note})
+        assert response.status_code == 200
+        return response.json()["personal"]
+
+    complete = write("Full context")
+    app.state.catalog.clear_read_map(book, atom=2)
+    gap = write("Other theory")
+    assert current()["personal"] == gap
+    read()
+    assert current()["personal"] == complete
+    app.state.catalog.clear_read_map(book, atom=2)
+    assert current()["personal"] == gap
+    write("", gap[0]["revision"])
+    read()
+    assert current()["personal"] == complete

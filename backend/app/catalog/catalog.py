@@ -59,6 +59,15 @@ class Catalog:
         self._conn.execute("PRAGMA foreign_keys = ON")
         with self._lock:
             self._conn.executescript(_baseline_sql())
+            # Preserve notes from the preview schema, which permitted only
+            # one revision per position regardless of the read ranges.
+            if not any(r["name"] == "revision" and r["pk"] for r in
+                       self._conn.execute("PRAGMA table_info(atlas_entries)")):
+                self._conn.executescript(
+                    "BEGIN IMMEDIATE; ALTER TABLE atlas_entries RENAME TO old_atlas_entries;"
+                    + _baseline_sql() +
+                    "INSERT INTO atlas_entries SELECT * FROM old_atlas_entries;"
+                    "DROP TABLE old_atlas_entries; COMMIT;")
             columns = {r[1] for r in self._conn.execute("PRAGMA table_info(books)")}
             if "incarnation" not in columns:
                 self._conn.execute("ALTER TABLE books ADD COLUMN incarnation TEXT")
@@ -571,26 +580,25 @@ class Catalog:
                 return
             position = (window.atom, window.offset)
             rows = self._conn.execute(
-                "SELECT first_id,second_id,revision,ranges,fields FROM atlas_entries "
+                "SELECT first_id,second_id,atom,source_offset,revision,ranges,fields FROM atlas_entries "
                 "WHERE book_id=? AND incarnation=? AND position_epoch=? "
-                "AND (atom,source_offset)<=(?,?) ORDER BY atom,source_offset,first_id,second_id",
+                "AND (atom,source_offset)<=(?,?)",
                 (*scope, *position))
             decoded = ({**row, "ranges": json.loads(row["ranges"]),
                         "fields": json.loads(row["fields"])} for row in rows)
             visible, write = visible_entries(decoded, window, edit)
             if write:
-                first, second, revision, fields = write
-                key = (*scope, first, second, *position)
-                if not any(fields.values()):
-                    self._conn.execute(
+                first, second, revision, fields, replaced = write
+                key = (*scope, first, second)
+                if replaced:
+                    self._conn.executemany(
                         "DELETE FROM atlas_entries WHERE book_id=? AND incarnation=? "
                         "AND position_epoch=? AND first_id=? AND second_id=? "
-                        "AND (atom,source_offset)<=(?,?)", key)
+                        "AND atom=? AND source_offset=? AND revision=?",
+                        [(*key, *version) for version in replaced])
                 self._conn.execute(
-                    "INSERT INTO atlas_entries VALUES(?,?,?,?,?,?,?,?,?,?) "
-                    "ON CONFLICT DO UPDATE SET revision=excluded.revision, "
-                    "ranges=excluded.ranges,fields=excluded.fields",
-                    (*key, revision, json.dumps(window.held), json.dumps(fields)))
+                    "INSERT INTO atlas_entries VALUES(?,?,?,?,?,?,?,?,?,?)",
+                    (*key, *position, revision, json.dumps(window.held), json.dumps(fields)))
             return visible
 
     def reset_position(self, book_id, *, expected_epoch):

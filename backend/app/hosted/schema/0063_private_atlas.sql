@@ -15,7 +15,7 @@ CREATE TABLE atlas_entries (
   ranges JSONB NOT NULL CHECK (jsonb_typeof(ranges) = 'object'),
   fields JSONB NOT NULL CHECK (jsonb_typeof(fields) = 'object'),
   PRIMARY KEY (owner_id, book_id, book_incarnation, position_epoch,
-               first_id, second_id, atom, source_offset),
+               first_id, second_id, atom, source_offset, revision),
   FOREIGN KEY (owner_id, book_id, book_incarnation)
     REFERENCES reading_state(owner_id, book_id, book_incarnation) ON DELETE CASCADE
 );

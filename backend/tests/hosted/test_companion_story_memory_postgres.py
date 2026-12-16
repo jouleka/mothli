@@ -638,6 +638,20 @@ def test_private_atlas_is_bounded_isolated_and_versioned(role, tenant_dsn, datab
         assert post().json() == {**early.json(), "personal": mine}
         assert post(anchor={**at, "quote": "Corvus moved lamp 1 in part 2."}).json() == early.json()
         assert post(anchor=later, bookmark=3).json()["personal"] == []
+        # A second version on this very page cannot overwrite one hidden by
+        # missing coverage, even if the gap is later closed and reopened.
+        shelf.read("a", a, [4], read=False)
+        assert post().json()["personal"] == []
+        gap = post(**{**edit, "note": "another guess"}).json()["personal"]
+        assert gap[0]["note"] == "another guess"
+        shelf.read("a", a, [4])
+        assert post().json()["personal"] == mine
+        shelf.read("a", a, [4], read=False)
+        assert post().json()["personal"] == gap
+        cleared = post(path="/atlas/personal", entity_id=ids["mara"], revision=gap[0]["revision"])
+        assert cleared.status_code == 200
+        shelf.read("a", a, [4])
+        assert post().json()["personal"] == mine
         assert post("b", b).json() == early.json()
         assert post("b", a).status_code == post("b", str(uuid.uuid4())).status_code == 404
         assert post("b", a, **edit).status_code == 404

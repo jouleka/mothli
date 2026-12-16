@@ -67,30 +67,28 @@ class _BookStore(OwnerBoundAdapter):
                 return
             position = (window.atom, window.offset)
             rows = conn.execute(
-                """SELECT first_id,second_id,revision,ranges,fields FROM public.atlas_entries
+                """SELECT first_id,second_id,atom,source_offset,revision,ranges,fields
+                   FROM public.atlas_entries
                    WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s AND position_epoch=%s
-                     AND (atom,source_offset)<=(%s,%s)
-                   ORDER BY atom,source_offset,first_id,second_id""", (*scope, *position))
+                     AND (atom,source_offset)<=(%s,%s)""", (*scope, *position))
             visible, write = visible_entries(rows, window, edit)
             if write:
-                first, second, revision, fields = write
-                key = (*scope, first, second, *position)
-                if not any(fields.values()):
-                    conn.execute(
-                        """DELETE FROM public.atlas_entries
-                           WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
-                             AND position_epoch=%s AND first_id=%s AND second_id=%s
-                             AND (atom,source_offset)<=(%s,%s)""", key)
+                first, second, revision, fields, replaced = write
+                key = (*scope, first, second)
+                if replaced:
+                    with conn.cursor() as cursor:
+                        cursor.executemany(
+                            """DELETE FROM public.atlas_entries
+                               WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
+                                 AND position_epoch=%s AND first_id=%s AND second_id=%s
+                                 AND atom=%s AND source_offset=%s AND revision=%s""",
+                            [(*key, *version) for version in replaced])
                 conn.execute(
                     """INSERT INTO public.atlas_entries
                          (owner_id,book_id,book_incarnation,position_epoch,first_id,second_id,
                           atom,source_offset,revision,ranges,fields)
-                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
-                       ON CONFLICT (owner_id,book_id,book_incarnation,position_epoch,
-                                    first_id,second_id,atom,source_offset)
-                       DO UPDATE SET revision=EXCLUDED.revision,ranges=EXCLUDED.ranges,
-                                     fields=EXCLUDED.fields""",
-                    (*key, revision, Jsonb(window.held), Jsonb(fields)))
+                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    (*key, *position, revision, Jsonb(window.held), Jsonb(fields)))
             return visible
 
     def get_book(self, book_id):
