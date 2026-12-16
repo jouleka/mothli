@@ -38,10 +38,26 @@ class ReadBoundary(BaseModel):
 def anchor_offset(text, anchor):
     """Resolve one unique exact body occurrence. Ambiguity never chooses a later occurrence."""
     text = normalize_source(text)
+    # pageAnchor (readFrontier.ts) uses ECMAScript whitespace. Gutenberg
+    # sometimes prints U+FEFF before an em dash. Normalize it for the search
+    # *before* testing uniqueness, but preserve stored Python source offsets.
+    # The ends map also covers a run of several spaces collapsed into one.
+    ends = None
+    if "\ufeff" in text:
+        folded, ends = [], [0]
+        for i, char in enumerate(text):
+            char = " " if char == "\ufeff" else char
+            if char == " " and folded and folded[-1] == " ":
+                ends[-1] = i + 1
+            else:
+                folded.append(char)
+                ends.append(i + 1)
+        text = "".join(folded)
     start = text.find(anchor.quote)
     if start < 0 or text.find(anchor.quote, start + 1) >= 0:
         raise ValueError("the page anchor is missing or ambiguous")
-    return start + len(anchor.prefix)
+    offset = start + len(anchor.prefix)
+    return ends[offset] if ends is not None else offset
 
 
 def source_state(book_id, catalog, settings, worker):

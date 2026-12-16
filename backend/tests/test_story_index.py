@@ -359,3 +359,15 @@ def test_atlas_listing_matches_the_bounded_roster_without_per_entity_queries(tmp
         large = world(mem, Window("book", 0, 1, 0, {}, 1), 1, None)
         assert len(large["relationships"]) == 501
         assert 0 < len(mem.executed_sql) - start < 20
+
+
+def test_browser_anchor_at_gutenberg_zero_width_spaces_preserves_offsets_and_uniqueness():
+    from app.read_frontier import anchor_offset
+
+    anchor = ReadAnchor(atom=1, quote="said? —how", prefix="said?", cfi="fixture", position_epoch=0)
+    assert anchor_offset("She said?\ufeff—how", anchor) == len("She said?")
+    text = "She said? \ufeff —how"
+    assert anchor_offset(text, anchor.model_copy(update={"prefix": anchor.quote})) == len(text)
+    # A browser cannot distinguish these two occurrences. Never choose the later one.
+    with pytest.raises(ValueError, match="ambiguous"):
+        anchor_offset("She said?\ufeff—how and then said? —how", anchor)

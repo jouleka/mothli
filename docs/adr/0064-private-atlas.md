@@ -34,5 +34,5 @@ requires a connection. Retry an interrupted edit from the open editor.
 
 Hosted migration 0063 adds a forced-RLS table under the owner's reading state, covered
 by account export and cascading deletion. The existing clients keep their endpoint
-contracts. To back out, revert the app and API changes and retain the table to preserve
+contracts. To back out, disable the new routes and revert the clients. Retain the migration, role grants, deletion and export support to preserve
 reader contributions. No new provider, processing job or pricing change.
