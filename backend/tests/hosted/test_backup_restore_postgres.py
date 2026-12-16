@@ -223,6 +223,11 @@ def test_a_dump_restores_every_row_and_every_right_and_the_app_starts_on_it(serv
 
     # deploy/backup.sh: pg_dump as the superuser, in pg_restore's format.
     dumped = _tool("pg_dump", "--format=custom", f"--dbname={_uri(live)}")
+    if (dumped.returncode and b"server version mismatch" in dumped.stderr
+            and not os.environ.get("CI") and not os.environ.get("TEST_PG_TOOLS")):
+        pytest.skip("Local pg_dump is older than the server. Set TEST_PG_TOOLS='docker exec -i "
+                    "<postgres-container>' or use matching client tools. "
+                    + dumped.stderr.decode(errors="replace"))
     assert dumped.returncode == 0, dumped.stderr.decode(errors="replace")
     dump = dumped.stdout
     assert dump.startswith(b"PGDMP")
