@@ -1429,9 +1429,11 @@ was cancelled in favour of the job left waiting behind it. It stopped when the p
 ran out. The cause was the worker recording every reviewed failure as a retryable
 `internal_error` (fixed in #258; ADR 0061, "Amended").
 
-Now a chapter is paid for at most twice: after two failed runs that paid, the next run publishes
-it as unremembered, at no cost. Problems with the writer's account and caps do not count toward
-the two. A waiting job also keeps the attempts of the job it replaces. No default changed.
+Now a chapter has a cap: once the calls made for it, by every run of every reader, add up to
+$0.25, the next run publishes it as unremembered at no cost and the book goes on, however the
+earlier runs ended. To see what a chapter has cost:
+`SELECT sum(reserved_usd) FROM cost_reservations WHERE book_id='<edition>' AND chapter_ordinal=<n> AND state<>'released';`
+No default changed.
 
 **Leave `STORY_MEMORY_TRIM_FLAGGED` off** until both of these are true:
 

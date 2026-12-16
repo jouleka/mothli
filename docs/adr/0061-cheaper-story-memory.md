@@ -25,20 +25,17 @@ cancelled-with-`internal_error` pattern appeared 2–3 times in a row on 26 and 
 **Why it repeated.** The cause was found and fixed in #258. The worker container runs
 `python -m app.hosted.worker`, which loads the worker module twice, so the failure a handler
 reports on purpose (`HandledJobFailure`) was never recognised and was recorded as a retryable
-`internal_error`. This had been so since the hosted jobs were first built (17 November 2026). A
+`internal_error`. This had been so since the hosted jobs were first built, in November 2026. A
 chapter that fails its review after the repair is meant to fail as `grounding_rejected`, queue the
 next run and count towards being kept unremembered after two failed runs. Recorded as
 `internal_error` instead, it counted for nothing, the job was cancelled in favour of the waiting
 one, and the chapter was written and checked again on every run.
 
-Two further holes let any failure that no rule names repeat without end, and this amendment
-closes them:
-
-- A failed job with a job waiting behind it is cancelled, and the waiting job started again from
-  0 attempts, so the 3-attempt limit never applied while a job was waiting.
-- A chapter counted towards being kept unremembered only failed jobs whose code was
-  `grounding_rejected` or `invalid_model_output`. A cancelled job, or one that failed with
-  `internal_error`, never counted.
+Nothing else bounded it. A failed job with a job waiting behind it is cancelled, and the
+waiting job starts again from 0 attempts, so the 3-attempt limit does not apply while a job is
+waiting. And a chapter counts towards being kept unremembered only failed jobs whose code is
+`grounding_rejected` or `invalid_model_output`, so a failure nobody foresaw, a crash or a lost
+lease counts for nothing.
 
 **Trimming's part is not known.** The chapter failed on 40 runs in a row, where the earlier days
 show 2 or 3. Whether the check used with trimming rejects this chapter more often than the plain
@@ -47,19 +44,23 @@ worker against real PostgreSQL with stand-ins for the models (each detail that c
 alone and in every combination, chapters of one and of four parts, with and without a rejected
 first try, and a randomised run) and nothing failed. Stand-ins are not the real models.
 
-**What changed.**
+**What changed.** A cap on what one chapter may cost, read from the money itself. Before a run
+builds a chapter it adds up every call reserved for that chapter of that edition, by any run of
+any reader, settled or still held (`cost_reservations`, all but the released). At `$0.25`
+(`CHAPTER_SPEND_CAP`) the run publishes the chapter as unremembered, with no model call, and the
+book goes on. So a chapter costs at most the cap and one run, however its runs end: a failure no
+rule names, a crash, a lost lease, a provider error after paying, a cancelled job.
 
-1. A waiting job takes over the attempts of the job cancelled in its favour. This applies to
-   every companion job kind.
-2. A job is marked `paid` just before its first reservation. Two failed runs of a chapter make the
-   next run publish it as unremembered, at no cost. A failed run counts if:
-   - it failed for a reason the chapter causes, as before; or
-   - its job had paid and it failed for any reason except `provider_rejected`,
-     `provider_unavailable`, `budget_exceeded` or `too_many_unremembered`.
+The figure comes from the ledger to 15 December 2026: a chapter cost 2 cents at the median and 13
+cents at the most, and a call that fails at the provider is charged about 4 cents (its
+reservation, since what the provider billed is not known). So the cap is some ten runs of a
+usual chapter, or six failed calls. The price is that a provider outage of a minute or two while
+a chapter is being built can leave that one chapter unremembered.
 
-   The count includes cancelled jobs and runs from every reader of the file. A lost lease is not
-   counted, and neither is a run refused before it spent anything. So a chapter is paid for at most
-   twice.
+A first version of this amendment counted failed attempts from the jobs' rows and handed a
+cancelled job's attempts to the waiting one. An independent review found five ways around it
+(a provider error after paying, a crash, a lost lease, a job whose row no longer named the
+chapter) and one way it kept a sound chapter unremembered, so it was replaced by the cap.
 
 No default changed.
 
