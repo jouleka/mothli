@@ -17,25 +17,35 @@ into a one-off container (the script is not in the production image).
 `STORY_MEMORY_TRIM_FLAGGED=true` and `FLEX_WAIT_SECONDS=30`. From 09:36 to 10:13 UTC chapter 4 of
 one edition was built 40 times by 40 jobs in a row: 100 extraction calls, 214 review calls and
 about 2 embedding reservations a run, $1.08 in all. Each job ended `cancelled` with
-`internal_error` (retryable) after 1 of its 3 attempts, and the next job was the one a reader's
-page turn had left waiting. It stopped only when the provider's credit ran out. The same
+`internal_error` (retryable) after 1 of its 3 attempts, and the next job was the one left
+waiting behind it. It stopped only when the provider's credit ran out. The same
 cancelled-with-`internal_error` pattern appeared 2–3 times in a row on 26 and 27 November and on
 10 December, before trimming existed.
 
-**Why it repeated.** Two holes let a failure no rule names repeat with no end:
+**Why it repeated.** The cause was found and fixed in #258. The worker container runs
+`python -m app.hosted.worker`, which loads the worker module twice, so the failure a handler
+reports on purpose (`HandledJobFailure`) was never recognised and was recorded as a retryable
+`internal_error`. This had been so since the hosted jobs were first built (17 November 2026). A
+chapter that fails its review after the repair is meant to fail as `grounding_rejected`, queue the
+next run and count towards being kept unremembered after two failed runs. Recorded as
+`internal_error` instead, it counted for nothing, the job was cancelled in favour of the waiting
+one, and the chapter was written and checked again on every run.
+
+Two further holes let any failure that no rule names repeat without end, and this amendment
+closes them:
 
 - A failed job with a job waiting behind it is cancelled, and the waiting job started again from
-  0 attempts, so the 3-attempt limit never applied while readers kept reading.
-- The chapter counted toward being kept unremembered only failed jobs whose code was
+  0 attempts, so the 3-attempt limit never applied while a job was waiting.
+- A chapter counted towards being kept unremembered only failed jobs whose code was
   `grounding_rejected` or `invalid_model_output`. A cancelled job, or one that failed with
   `internal_error`, never counted.
 
-**The error itself was not found.** Trimming was run on the hosted worker against real PostgreSQL
-with test stand-ins for the models, and nothing failed. The stand-ins flagged each detail that can
-be trimmed, alone and in every combination, on chapters of one and of four parts, with and without
-a rejected first try. A randomised run also passed: places, groups and things, aliases, links to
-earlier chapters, and random flags and rejections. So the exception that reached the worker is
-still unknown, and trimming is not shown to be safe on the hosted worker.
+**Trimming's part is not known.** The chapter failed on 40 runs in a row, where the earlier days
+show 2 or 3. Whether the check used with trimming rejects this chapter more often than the plain
+check was not measured, and the worker's log of that hour is gone. Trimming was run on the hosted
+worker against real PostgreSQL with stand-ins for the models (each detail that can be trimmed,
+alone and in every combination, chapters of one and of four parts, with and without a rejected
+first try, and a randomised run) and nothing failed. Stand-ins are not the real models.
 
 **What changed.**
 

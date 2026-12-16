@@ -1425,8 +1425,9 @@ change run `docker compose -f deploy/compose.yaml up -d worker`. Nothing in the 
 **Amended (2026-12-16).** On 15 December 2026, with `STORY_MEMORY_TRIM_FLAGGED=true` and
 `FLEX_WAIT_SECONDS=30`, one chapter was built 40 times between 09:36 and 10:13 UTC: 100
 extraction calls and 214 review calls, $1.08 in all. Each job failed with `internal_error` and
-was cancelled in favour of the job a reader's page turn had left waiting. It stopped when the
-provider's credit ran out. The error behind it was not found (ADR 0061, "Amended").
+was cancelled in favour of the job left waiting behind it. It stopped when the provider's credit
+ran out. The cause was the worker recording every reviewed failure as a retryable
+`internal_error` (fixed in #258; ADR 0061, "Amended").
 
 Now a chapter is paid for at most twice: after two failed runs that paid, the next run publishes
 it as unremembered, at no cost. Problems with the writer's account and caps do not count toward
