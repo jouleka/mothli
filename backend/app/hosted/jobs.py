@@ -848,16 +848,23 @@ class PostgresWorkerRepository(PassageSetWrites):
             ).fetchone()["failed"]
 
     def chapter_spend(self, edition: Edition, ordinal: int) -> Decimal:
-        """What chapter ``ordinal`` of the edition has cost so far: every call reserved for it by
-        any run of any reader, settled or still held (a run that died left it), whatever became
-        of the job that made it. Read from the money itself, so no way a run can end hides it."""
+        """What chapter ``ordinal`` of the edition has cost so far, by every run of every reader,
+        whatever became of the job that made the calls: the calls in the ledger, and the calls
+        still held (a run that died left them). A call that failed at the provider is left out
+        (``-failed-reserved``: its reservation is booked, but an account out of credit or an
+        outage bills nothing, and neither is the chapter's doing). Read from the money itself,
+        so no way a run can end hides it."""
         with self._connect() as conn:
             return conn.execute(
                 """
-                SELECT COALESCE(sum(reserved_usd),0) AS usd FROM public.cost_reservations
-                WHERE owner_id=%s AND book_id=%s AND chapter_ordinal=%s AND state<>'released'
+                SELECT COALESCE((SELECT sum(usd) FROM public.cost_ledger
+                                 WHERE owner_id=%(o)s AND book_id=%(b)s AND chapter_ordinal=%(c)s
+                                   AND COALESCE(purpose,'') NOT LIKE '%%-failed-reserved'),0)
+                     + COALESCE((SELECT sum(reserved_usd) FROM public.cost_reservations
+                                 WHERE owner_id=%(o)s AND book_id=%(b)s AND chapter_ordinal=%(c)s
+                                   AND state='reserved'),0) AS usd
                 """,
-                (edition.owner_id, edition.book_id, ordinal),
+                {"o": edition.owner_id, "b": edition.book_id, "c": ordinal},
             ).fetchone()["usd"]
 
     def first_builds(self, owner_id: uuid.UUID) -> dict[str, int]:

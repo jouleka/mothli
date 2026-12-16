@@ -280,9 +280,9 @@ KINDS = frozenset({"chapter_notes", "recollect", "story_memory", "passage_index"
 UNREMEMBERED_AFTER = 2
 # Whatever ends its runs, a chapter that has already cost this much is kept unremembered by the
 # next run, at no cost (ADR 0061, amended 2026-12-16), so no failure, crash or lost lease can make
-# a chapter cost more than this and one run. In the ledger to 15 December 2026 a chapter cost 2
-# cents at the median and 13 at the most, and a call that failed at the provider is charged about
-# 4 (its reservation), so this is some ten runs of a usual chapter or six failed calls.
+# a chapter cost much more than this and one run. In the ledger to 15 December 2026 a chapter
+# cost 2 cents at the median and 13 at the most, so this is some ten runs of a usual chapter.
+# Calls that failed at the provider are not counted (``chapter_spend``).
 CHAPTER_SPEND_CAP = Decimal("0.25")
 
 

@@ -593,6 +593,32 @@ def test_a_chapter_that_has_cost_its_cap_is_kept_unremembered_however_its_runs_e
     assert len(models.calls) == 4 and built_in(database, edition) == [(1, "unremembered")]
 
 
+def test_calls_the_provider_failed_never_count_towards_a_chapters_cap(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    """The break it catches: an account out of credit (or an outage) fails every call, each is
+    booked at its reservation, the cap reads that as money spent, and chapter after chapter is
+    kept unremembered for good though nothing was ever written. The cap here is below the
+    smallest amount, so one counted call would reach it."""
+    _client, _tokens, app = memory_app
+    extraction = extraction_client()
+
+    def out_of_credit(_schema, _part):
+        raise ProviderUnavailable("rate_limit", service="completion")
+
+    models = Lamps(extraction, monkeypatch, hook=out_of_credit)
+    monkeypatch.setattr(companion_jobs, "CHAPTER_SPEND_CAP", Decimal("0.0000000001"))
+    a, book = opened(memory_app, readers)
+    queue = StoryMemoryQueue(app.state.companion_dsn, OwnerId(a.owner))
+    work = worker(app, extraction, worker_dsn)
+    for _ in range(8):
+        queue.ensure(book)
+        work.run_once()
+    edition = edition_of(database, a.owner, book)
+    assert len(models.calls) > 2 and built_in(database, edition) == []
+    _reserved, ledger = edition_spend(database, edition)
+    assert {row["purpose"] for row in ledger} == {"extraction-failed-reserved"}
+
+
 class FlaggingLamps(Lamps):
     """Lamps whose review flags part 1's state, event and theme, each a detail trimming drops."""
 
