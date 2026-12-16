@@ -8,7 +8,7 @@ import { anchorOf } from "./guides/contents";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "14 December 2026";
+export const UPDATED = "16 December 2026";
 
 export const POLAR_LINKS = {
   buyerTerms: "https://polar.sh/legal/checkout-buyer-terms",
@@ -521,10 +521,22 @@ export function Privacy({ operator, writer = null }: PageProps) {
       </Section>
       <Section title="Cookies, and what stays on your device">
         <p>
-          Mothli sets only cookies needed for signing in: one keeps you signed in, one protects your
-          requests from other websites, and the others are used only while you sign in, for at most
-          15 minutes. There are no advertising, analytics or tracking cookies, and no tracking
-          scripts.
+          For your account, Mothli sets only cookies needed for signing in: one keeps you signed
+          in, one protects your requests from other websites, and the others are used only while
+          you sign in, for at most 15 minutes. There are no advertising cookies.
+        </p>
+        <p>
+          On this website, while you aren’t signed in, we count visits with our own statistics,
+          which run on Cloudflare. They set two cookies: one is kept for a year after your last
+          visit, so a returning visitor is counted once, and one for 30 minutes after your last
+          page, for a single visit. They record the pages you open and for how long, the outside
+          links you follow, the page that sent you and any campaign tags in the link you followed,
+          your browser, operating system and kind of device, and your approximate location
+          (country, region, city and a map position rounded to about a kilometre), worked out from
+          the address you connect from; the address itself isn’t saved in the statistics. A browser
+          that sends Do Not Track or Global Privacy Control isn’t counted. Once you’re signed in,
+          and in the Mothli apps, nothing is counted this way: the statistics never see your
+          account, your books or your reading.
         </p>
         <p>
           Your browser also keeps a few things on your device for Mothli, such as light or dark,
