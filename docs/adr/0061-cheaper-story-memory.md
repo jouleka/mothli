@@ -45,24 +45,30 @@ alone and in every combination, chapters of one and of four parts, with and with
 first try, and a randomised run) and nothing failed. Stand-ins are not the real models.
 
 **What changed.** A cap on what one chapter may cost, read from the money itself. Before a run
-builds a chapter it adds up every call reserved for that chapter of that edition, by any run of
-any reader, settled or still held (`cost_reservations`, all but the released). At `$0.25`
+builds a chapter it adds up what that chapter of that edition has cost, by any run of any reader:
+its calls in the ledger and its calls still held (a run that died left them). At `$0.25`
 (`CHAPTER_SPEND_CAP`) the run publishes the chapter as unremembered, with no model call, and the
-book goes on. So a chapter costs at most the cap and one run, however its runs end: a failure no
-rule names, a crash, a lost lease, a provider error after paying, a cancelled job.
+book goes on. So a chapter costs about the cap and one run at the most, however its runs end: a
+failure no rule names, a crash, a lost lease, a cancelled job.
+
+A call that failed at the provider (`-failed-reserved` in the ledger) is not counted. Its
+reservation is booked because what the provider billed is not known, but an account out of
+credit or an outage bills nothing, and counting those would keep chapter after chapter
+unremembered for good though nothing was written. What is left open by this: a call that the
+provider does bill and that still fails every time (a timeout on a very long chapter) is held
+only by the day's ceilings (`HOSTED_BACKGROUND_USD_PER_DAY`), as before.
 
 The figure comes from the ledger to 15 December 2026: a chapter cost 2 cents at the median and 13
-cents at the most, and a call that fails at the provider is charged about 4 cents (its
-reservation, since what the provider billed is not known). So the cap is some ten runs of a
-usual chapter, or six failed calls. The price is that a provider outage of a minute or two while
-a chapter is being built can leave that one chapter unremembered.
+cents at the most, so the cap is some ten runs of a usual chapter.
 
-A first version of this amendment counted failed attempts from the jobs' rows and handed a
-cancelled job's attempts to the waiting one. An independent review found five ways around it
-(a provider error after paying, a crash, a lost lease, a job whose row no longer named the
-chapter) and one way it kept a sound chapter unremembered, so it was replaced by the cap.
+Two earlier versions of this amendment were dropped after independent reviews that ran them.
+The first counted failed attempts from the jobs' rows: a provider error after paying, a crash, a
+lost lease and a job whose row no longer named its chapter all got around it, and it kept a
+sound chapter unremembered. The second counted every reservation, failed calls too, with the
+harm described above.
 
-No default changed.
+No default changed. The chapter of the incident has cost more than the cap, so its next run
+keeps it unremembered.
 
 **Do not turn trimming on again** until both of these are true:
 

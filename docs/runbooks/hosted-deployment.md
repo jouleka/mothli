@@ -1431,8 +1431,9 @@ ran out. The cause was the worker recording every reviewed failure as a retryabl
 
 Now a chapter has a cap: once the calls made for it, by every run of every reader, add up to
 $0.25, the next run publishes it as unremembered at no cost and the book goes on, however the
-earlier runs ended. To see what a chapter has cost:
-`SELECT sum(reserved_usd) FROM cost_reservations WHERE book_id='<edition>' AND chapter_ordinal=<n> AND state<>'released';`
+earlier runs ended. Calls that failed at the provider are not counted, so an account out of
+credit or an outage never uses up a chapter's cap. To see what a chapter has cost:
+`SELECT purpose, sum(usd) FROM cost_ledger WHERE book_id='<edition>' AND chapter_ordinal=<n> GROUP BY 1;`
 No default changed.
 
 **Leave `STORY_MEMORY_TRIM_FLAGGED` off** until both of these are true:
