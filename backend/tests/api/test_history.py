@@ -2,7 +2,6 @@
 not kept, merged idempotently, matched to the free library, with string ids."""
 import random
 import string
-import time
 from contextlib import contextmanager
 
 import httpx
@@ -10,7 +9,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from _epub import epub_ncx, three_chapter_book
-from app import classics
+from app import classics, history, history_web
 from app.api import classics as classics_api
 from app.config import Settings
 from app.history import match_key
@@ -270,13 +269,25 @@ def poems(count):
 
 
 @pytest.mark.parametrize("count", [2_000, 49_000])
-def test_one_title_by_thousands_of_authors_is_read_in_bounded_time(c, count):
-    started = time.monotonic()
+def test_one_title_by_thousands_of_authors_bounds_the_work_per_import(c, count, monkeypatch):
+    # Count the expensive calls across batches. A time limit also measures runner load.
+    def bounded(fn, limit):
+        calls = 0
+
+        def measured(*args, **kwargs):
+            nonlocal calls
+            calls += 1
+            assert calls <= limit, fn.__name__
+            return fn(*args, **kwargs)
+
+        return measured
+
+    monkeypatch.setattr(history, "near_author",
+                        bounded(history.near_author, min(8 * count, 20_000)))
+    monkeypatch.setattr(history_web, "match_title", bounded(history_web.match_title, 8))
     answer = upload(c, poems(count))
-    took = time.monotonic() - started
     assert answer.status_code == 200, answer.text
     assert answer.json()["books_added"] == count
-    assert took < 3, took
 
 
 def test_local_and_hosted_read_an_upload_and_name_a_copy_through_one_set_of_rules(c):
