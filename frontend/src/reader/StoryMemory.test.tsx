@@ -474,3 +474,14 @@ describe("places, groups and things", () => {
     expect(screen.getByRole("button", { name: "Together with…" })).toBeTruthy();
   });
 });
+
+test("Cast keeps ambiguous first names whole even when search filters out the other match", async () => {
+  mocks.graph.mockResolvedValue(graph(3, [person(MARA, "John Knightley", 3), person(CORVUS, "John Smith", 3)]));
+  mocks.character.mockResolvedValue(card(MARA, "John Knightley"));
+  const ask = vi.fn();
+  render(<PeoplePanel bookId="b" bookmark={3} onAsk={ask} />);
+  fireEvent.change(await screen.findByRole("searchbox"), { target: { value: "Knightley" } });
+  fireEvent.click(await screen.findByRole("button", { name: /John Knightley/ }));
+  fireEvent.click(await screen.findByRole("button", { name: "Ask Mothli about John Knightley" }));
+  expect(ask).toHaveBeenCalledWith("John Knightley", "character");
+});

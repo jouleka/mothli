@@ -5,6 +5,7 @@ import { LastScene, type SceneLookup } from "./LastScene";
  * already been told. No AI call is made until the reader asks Mothli for more. */
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api, type Character, type EntityId, type GraphNode } from "../api";
+import { readerNames } from "../companion/storySearch";
 import type { TapRect } from "./nameTaps";
 import { listenForReaderPress } from "./readerPagePress";
 import { Icon } from "../ui/Icon";
@@ -93,8 +94,10 @@ export function NameCard({
   const aliases = !verified || mine?.hidden ? [] : (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
   const met = detail?.first_seen ?? person.revealed_at;
   const ties = !verified ? [] : (detail?.ties ?? []).filter(t => !world?.personal(person.entity_id, t.entity_id)?.hidden).slice(0, 3);
-  const short = calledAs || (name.split(/\s+/)[0] ?? name);
   const type = detail?.type ?? person.type;
+  const short = readerNames(world ? [...world.entities.values()].map(world.searchable) : [])(
+    { entity_id: person.entity_id, name, type }, verified && !mine?.hidden ? calledAs : undefined,
+  );
   const isPerson = !type || type === "character";
 
   return (
@@ -119,7 +122,7 @@ export function NameCard({
         {isPerson ? `You met them in chapter ${met}.` : `First came up in chapter ${met}.`}
       </p>
       {ties.length > 0 && (
-        <ul className="name-card-ties" aria-label={`Connections for ${short}`}>
+        <ul className="name-card-ties" aria-label={`Connections for ${name}`}>
           {ties.map((tie) => (
             <li key={`${tie.entity_id}-${tie.label}`}>
               <span>{tie.direction === "out" ? name : tie.name} <em>{world?.personal(person.entity_id, tie.entity_id)?.incorrect ? "· marked incorrect ·" : tie.label}</em> {tie.direction === "out" ? tie.name : name}</span>
@@ -129,7 +132,7 @@ export function NameCard({
       )}
       {sceneLookup && <LastScene key={sceneLookup.scope + person.entity_id} person={person.entity_id} kind={type} lookup={sceneLookup} />}
       <div className="name-card-actions">
-        <button type="button" className="name-card-ask" onClick={() => onAsk(name)}>
+        <button type="button" className="name-card-ask" aria-label={sceneLookup?.atlas || /\s/.test(short) ? `Ask Mothli about ${name}` : undefined} onClick={() => onAsk(name)}>
           {sceneLookup?.atlas || /\s/.test(short) ? "Ask Mothli" : `Ask Mothli about ${short}`}
         </button>
         {sceneLookup?.atlas && onConnections && <button type="button" onClick={() => onConnections(person.entity_id)}>Connections</button>}

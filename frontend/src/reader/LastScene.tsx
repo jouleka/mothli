@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Atlas, PencilMark, CharacterScene, EncounterChapter, EntityId, ReadAnchor } from "../api";
 
-export type LocatedScene = { label: string; scene: CharacterScene; cfi: string | null };
+export type LocatedScene = { fromAnswer?: boolean; label: string; scene: CharacterScene; cfi: string | null };
 
 /** One chapter of a list of appearances, named as the reader sees it, latest chapter first.
  * `events` is left out by a look through the read pages, which knows nothing of Mothli's notes. */
@@ -22,6 +22,8 @@ export type SceneLookup = {
   /** Stable during a same-chapter reflow. Data is always keyed by the exact scope. */
   navigationScope?: string;
   exploring?(active: boolean): void;
+  /** A saved or open passage was revoked. Invalidate both Notebook and chat. */
+  onRevoked?(): void;
   atlas?(signal: AbortSignal, bookmark?: number, edit?: PencilMark): Promise<Atlas>;
   find(person: EntityId, signal: AbortSignal, at?: ReadAnchor): Promise<LocatedScene | null>;
   open(result: LocatedScene, trail?: SceneTrail): void;

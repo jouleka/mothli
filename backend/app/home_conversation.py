@@ -23,6 +23,7 @@ from uuid import uuid4
 from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
+from app.answer_passages import Evidence, candidates, public_passages
 from app.ask import (AskRetrievalLimit, ConversationMessage, conversation_question,
                      conversation_retrieval_question, retrieve_ask_sources)
 from app.chapter_notes import NOTES_BUDGET, select_notes, usable_notes
@@ -33,11 +34,12 @@ from app.eval.spoiler_gate.synthesis import PROLEPSIS_RE
 from app.home_suggestions import suggested_in, suggestion_line, suggestions
 from app.llm.client import ProviderUnavailable
 from app.llm.jev import JevUnavailable
-from app.read_map import read_snapshot, skimmed_chapters, written_from_read
+from app.read_map import current_exchanges, read_snapshot, skimmed_chapters, written_from_read
 from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content_numbers, note_asked,
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
 from app.retrieval_passages import passage_windows
+from app.unicode_text import normalize_text
 from app.stream_conversation import (ASKED_TURNS, HISTORY_TURNS, MAX_PASSAGES, check_room,
                                      conversation_writer, fit_passages,
                                      failure_fields, jev_runner, said_before, sentence_checks,
@@ -136,16 +138,17 @@ class HomeAsk(BaseModel):
     question: str = Field(min_length=2, max_length=500)
 
 
-def shelf_books(catalog, settings, worker):
+def shelf_books(catalog, settings, worker, *, include_text=True):
     """Each book with the text the reader has read of it, and where in it they are.
 
+    Conversation history needs the same verification as a new answer but no chapter text.
     Of pages turned through quickly, only which chapters they are in.
     """
     books = []
     for book in catalog.list_books():
         try:
             point, chapters, state, manifest, _book, held = read_snapshot(
-                book["book_id"], catalog, settings, worker)
+                book["book_id"], catalog, settings, worker, include_text=include_text)
         except (LookupError, OSError, ValueError, RuntimeError):
             continue                              # a book whose source cannot be verified is left out
         books.append({"book": book, "chapters": chapters, "state": state, "manifest": manifest,
@@ -164,16 +167,18 @@ def read_maps(books):
             for item in books if item["held"]}
 
 
-def home_turns(catalog, read, *, limit):
+def home_turns(catalog, read, *, points, limit):
     """Stored home turns that may be said and shown again, oldest first; ``limit`` keeps the latest.
 
     ``read`` is ``read_maps`` now. A turn is kept only while every book it was stored with is on
     the shelf, in the same shelf lifetime, with every stretch that was read then still read. So
     "read it fresh", "I haven't read this" and removing a book each hide the turns written from
-    that text, and reading it again brings them back. A turn stored without its books (before
+    that text. Reading it again restores turns except linked exchanges from an earlier pass.
+    A turn stored without its books (before
     they were kept) cannot be shown to be safe and is never returned.
     """
-    return [turn for turn in catalog.get_turns(None, incarnation=HOME) if written_from_read(turn, read)][-limit:]
+    turns = current_exchanges(catalog.get_turns(None, incarnation=HOME), points)
+    return [turn for turn in turns if written_from_read(turn, read)][-limit:]
 
 
 def shelf_lines(books, elsewhere):
@@ -200,13 +205,24 @@ def read_passages(item, query, *, limit):
         query, bookmark=max(chapter["ordinal"] for chapter in chapters), chapters=chapters,
         read_chapter=texts.get, semantic_hits=[], atoms=atoms, candidate_pool=True, prefer_recent=False,
         known_names=[]))[:limit]
-    return _labelled(item, [(source.get("title") or f"chapter {source['ordinal']}", " ".join(source["text"].split()))
+    return _labelled(item, [(source["ordinal"], source.get("title") or f"chapter {source['ordinal']}",
+                             " ".join(source["text"].split()))
                             for source in found])
 
 
 def _labelled(item, passages):
     name = f"From “{item['book']['title']}”"
-    return [f"{name}, {where}: {text}" for where, text in passages]
+    # Keep provenance beside the prompt; never parse an untrusted title to recover a book.
+    labels = []
+    originals = item.setdefault("originals", {})
+    for atom, where, text in passages:
+        label = f"{name}, {where}: {text}"
+        source = {"ordinal": atom, "text": text}
+        # Two chapters may repeat a heading and a paragraph. Never pick the last by accident.
+        if originals.setdefault(label, source) != source:
+            originals[label] = None
+        labels.append(label)
+    return labels
 
 
 def book_evidence(item, query, settings, catalog, *, limit, notes_budget, message=None):
@@ -228,7 +244,7 @@ def book_evidence(item, query, settings, catalog, *, limit, notes_budget, messag
         # Nothing matched the words of the question: what the reader read last in this book.
         last = chapters[-1]
         windows = [text for _, _, text in passage_windows(last.get("recent") or last["text"])]
-        labelled = _labelled(item, [(last.get("title") or f"chapter {last['ordinal']}", windows[-1])] if windows else [])
+        labelled = _labelled(item, [(last["ordinal"], last.get("title") or f"chapter {last['ordinal']}", windows[-1])] if windows else [])
     name = f"From “{book['title']}”"
     if settings.reader_story_notes:
         notes = select_notes(usable_notes(book["book_id"], chapters, catalog), query, budget=notes_budget)
@@ -277,7 +293,8 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
     drew_on = read_maps(books)
     # Earlier turns are conversation, not evidence, and no check reads them: only those written
     # from text that is still read are passed on.
-    earlier = home_turns(catalog, drew_on, limit=ASKED_TURNS)
+    points = {item["book"]["book_id"]: item["point"] for item in books}
+    earlier = home_turns(catalog, drew_on, points=points, limit=ASKED_TURNS)
     history = [ConversationMessage(role=turn["role"], content=turn["content"][:2000], as_of_chapter=0)
                for turn in earlier[-HISTORY_TURNS:]]
     note_asked(books, said_before(earlier))       # what Mothli has already asked about, here
@@ -291,6 +308,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             with lock:
                 calls.append({"phase": phase, "elapsed_ms": round((perf_counter() - started_call) * 1000, 2)})
 
+    anchors = []
     new = []                  # the books this reply may suggest: the same list for writer and checker
 
     def answer(sentences, dropped=0):
@@ -300,11 +318,25 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                 **({"offers": offers} if offers else {}),
                 **({"suggested": suggested} if suggested else {}),
                 "claims": [{"text": s, "citation_ids": []} for s in sentences], "citations": [],
+                **public_passages(anchors),
                 "dropped_sentences": dropped,
                 "timing": {"request_id": request_id, "total_ms": round((perf_counter() - started) * 1000, 2)}}
 
+    def save(sentences):
+        try:
+            where = dict(incarnation=HOME, position_epoch=0, atom=0, offset=0, request_id=request_id,
+                         drew_on=drew_on)
+            catalog.add_turn(None, role="user", content=body.question, **where)
+            if sentences:
+                catalog.add_turn(None, role="assistant", content=" ".join(sentences),
+                                 passage_refs=anchors, **where)
+        except Exception:
+            anchors.clear()
+            logger.warning("home conversation turn was not stored")
+
     def events():
-        failure, finished, shown = None, None, 0
+        finished = None
+        failure, shown = None, 0
         try:
             # An empty shelf is answered too (6al): the same prompt and passages, with the shelf
             # said to be empty, and the same checks on every sentence.
@@ -359,6 +391,15 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                                     if passage and passage not in moments)],
                 budget=room)
             evidence = passages[len(fixed):]
+            # Never nominate a note, an app suggestion, an unfitted passage or an ambiguous
+            # volume. Every candidate carries its own read map and pass.
+            titles = [normalize_text(item["book"]["title"]) for item in books]
+            excerpts = Evidence(
+                candidate for item in read
+                if titles.count(normalize_text(item["book"]["title"])) == 1
+                for candidate in candidates(
+                    item["book"], item["point"], item["chapters"], item["held"], item["manifest"],
+                    [source for label, source in item.get("originals", {}).items() if source and label in evidence]))
             # Spend is recorded against one book: the first with read text, else the first on the
             # shelf. With no book on the shelf, in the home conversation's own ledger, under the
             # same per-book ceilings.
@@ -385,7 +426,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                 gates = [sentence_checks(
                     book_id=item["book"]["book_id"], catalog=catalog, store=store, settings=settings,
                     writer=writer, jev_run=jev_run, note=note, passages_for=lambda sentence: passages,
-                    question=question, identities=(), phase="home",
+                    question=question, identities=(), phase="home", evidence=excerpts,
                     read_text="\n".join(chapter["text"] for chapter in item["chapters"]) + "\n" + shelf_text,
                     durable=lambda mem, item=item: min(item["state"]["read_through"],
                                                        item["state"]["ingest_progress"],
@@ -422,7 +463,12 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                     _, kept, dropped = event
                     if not kept and outage:
                         raise outage.error()
-                    finished = kept
+                    anchors.extend(excerpts.anchors(kept))
+                    # Resolve on the first tap. Unlinked replies keep the original timing.
+                    if anchors:
+                        save(kept)
+                    else:
+                        finished = kept
                     yield {"type": "done", "answer": answer(kept, dropped)}
         except CostCeilingExceeded as exc:
             failure = exc
@@ -452,14 +498,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             yield {"type": "error", "status": 500, "message": "reply failed"}
         finally:
             if failure is None and finished is not None:
-                try:
-                    where = dict(incarnation=HOME, position_epoch=0, atom=0, offset=0, request_id=request_id,
-                                 drew_on=drew_on)
-                    catalog.add_turn(None, role="user", content=body.question, **where)
-                    if finished:
-                        catalog.add_turn(None, role="assistant", content=" ".join(finished), **where)
-                except Exception:
-                    logger.exception("home conversation turn was not stored")
+                save(finished)
             if recollector is not None and settings.reader_recollections:
                 recollector.ensure(None)            # what the reader said of themselves, after replying
             logger.log(logging.WARNING if failure else logging.INFO, json.dumps({

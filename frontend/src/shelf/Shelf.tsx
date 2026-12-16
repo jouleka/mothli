@@ -1,5 +1,5 @@
 import { classicArt, ownedArt } from "../library/coverArt";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, type Book, type ClassicsCatalog } from "../api";
 import { readingStreak, recentDays, streakName } from "../journey/journey";
 import { InstallApp } from "../pwa/InstallApp";
@@ -12,6 +12,7 @@ import {
   type OfflineSession,
 } from "../pwa/offline";
 import { AiStatus } from "../ui/AiStatus";
+import { useMoreRows } from "../ui/useMoreRows";
 import { Button } from "../ui/Button";
 import { Errand } from "../ui/Errand";
 import { Icon } from "../ui/Icon";
@@ -402,24 +403,21 @@ export function Shelf({
     }
     onOpen(id);
   };
-  const filtered = (books ?? [])
-    .filter(
-      (book) =>
-        `${book.title} ${book.author ?? ""}`
-          .toLocaleLowerCase()
-          .includes(query.trim().toLocaleLowerCase()) &&
-        (filter !== "offline" || offlineIds.has(book.book_id)) &&
-        (filter !== "recent" || recent.includes(book.book_id)),
-    )
-    .sort((a, b) =>
-      sort === "title"
-        ? a.title.localeCompare(b.title)
-        : sort === "author"
-          ? (a.author ?? "").localeCompare(b.author ?? "")
-          : filter === "recent"
-            ? recent.indexOf(a.book_id) - recent.indexOf(b.book_id)
-            : 0,
-    );
+  const needle = query.trim().toLocaleLowerCase();
+  const filtered = useMemo(() => {
+    const all = books ?? [];
+    if (filter === "all" && !needle && sort === "added") return all;
+    const matches = all.filter(book =>
+      (filter !== "offline" || offlineIds.has(book.book_id)) &&
+      (filter !== "recent" || recent.includes(book.book_id)) &&
+      (!needle || `${book.title} ${book.author ?? ""}`.toLocaleLowerCase().includes(needle)));
+    if (sort === "title") return matches.sort((a, b) => a.title.localeCompare(b.title));
+    if (sort === "author") return matches.sort((a, b) => (a.author ?? "").localeCompare(b.author ?? ""));
+    if (filter === "recent") matches.sort((a, b) => recent.indexOf(a.book_id) - recent.indexOf(b.book_id));
+    return matches;
+  }, [books, filter, needle, offlineIds, recent, sort]);
+  const rows = useMoreRows(JSON.stringify([owner, filter, sort, layout, needle]), filtered.length, "books", true);
+  const visibleBooks = filtered.slice(0, rows.limit);
   const browsingAll = filter === "all" && !query;
   const libraryEmpty = books !== null && books.length === 0;
   const spotJourney = journey && journey.id === spotlightId ? journey : null;
@@ -774,6 +772,10 @@ export function Shelf({
                   : "Your books"}
               <span className="ml-count">{books ? filtered.length : ""}</span>
             </h2>
+            {(books?.length ?? 0) > rows.batch && (
+              <Button className="ml-add-top" variant="ghost" icon="plus" aria-label={addLabel} aria-busy={busy} disabled={busy}
+                onClick={() => fileInput.current?.click()}>{busy ? "Adding…" : "Add a book"}</Button>
+            )}
             <nav className="ml-filters" aria-label="Your books">
               <button
                 aria-label="All books"
@@ -887,7 +889,7 @@ export function Shelf({
               {filtered.length > 0 &&
                 (layout === "grid" ? (
                   <div className="ml-shelves">
-                    {filtered.map((book) => (
+                    {visibleBooks.map((book) => (
                       <article
                         className={`ml-book ${book.book_id === recent[0] ? "is-current" : ""}${arriving.has(book.book_id) ? " is-arriving" : ""}`}
                         key={book.book_id}
@@ -908,7 +910,7 @@ export function Shelf({
                         </div>
                       </article>
                     ))}
-                    {browsingAll && (
+                    {(books?.length ?? 0) <= rows.batch && browsingAll && (
                       <div className="ml-book ml-book--add">
                         <button
                           className="ml-book-add"
@@ -923,7 +925,7 @@ export function Shelf({
                         </button>
                       </div>
                     )}
-                    {browsingAll && classics && onBrowse && (
+                    {!rows.more && browsingAll && classics && onBrowse && (
                       <div className="ml-book ml-book--add">
                         <button className="ml-book-add ml-book-classics" onClick={onBrowse}>
                           <img width="84" height="84" alt="" loading="lazy" src="/illustrations/guides.webp" />
@@ -935,7 +937,7 @@ export function Shelf({
                   </div>
                 ) : (
                   <ul className="ml-list">
-                    {filtered.map((book) => (
+                    {visibleBooks.map((book) => (
                       <li key={book.book_id}>
                         <article className={`ml-row${arriving.has(book.book_id) ? " is-arriving" : ""}`}>
                           <button
@@ -957,7 +959,7 @@ export function Shelf({
                         </article>
                       </li>
                     ))}
-                    {browsingAll && (
+                    {(books?.length ?? 0) <= rows.batch && browsingAll && (
                       <li>
                         <button
                           className="ml-row-add"
@@ -971,7 +973,7 @@ export function Shelf({
                         </button>
                       </li>
                     )}
-                    {browsingAll && classics && onBrowse && (
+                    {!rows.more && browsingAll && classics && onBrowse && (
                       <li>
                         <button className="ml-row-add" onClick={onBrowse}>
                           <Icon name="book" size={16} />
@@ -981,6 +983,7 @@ export function Shelf({
                     )}
                   </ul>
                 ))}
+              {rows.more}
             </>
           )}
         </section>

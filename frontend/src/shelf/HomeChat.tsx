@@ -10,6 +10,8 @@ import { type FormEvent, useEffect, useId, useLayoutEffect, useRef, useState } f
 import { api, ApiError, type HomeTurn, type ReadSkipped, type SuggestedBook } from "../api";
 import { type HomeChatPorts, sendHomeQuestion, takeHomeKeptQuestion } from "../companion/homeChat";
 import { HOME_THINKING } from "../companion/lines";
+import { usePassageVisibility } from "../reader/usePassageVisibility";
+import { AnswerPassages } from "../reader/AnswerPassages";
 import { Button } from "../ui/Button";
 import { companionErrors } from "../ui/companionPause";
 import { Icon } from "../ui/Icon";
@@ -35,7 +37,7 @@ const SLOW_MS = 6000;
 /** Within this many pixels of the bottom, the reader is "following" the conversation. */
 const FOLLOW_SLACK = 48;
 
-type Exchange = { question: string | null; reply: string | null };
+type Exchange = { passages?: HomeTurn["passages"]; question: string | null; reply: string | null };
 /** Mothli's offer to count chapters it missed as read. Offers are not saved with the conversation:
  * they live only on the reply that just arrived, for this visit. */
 type Offer = ReadSkipped & { state: "open" | "saving" | "done" | "failed" };
@@ -68,8 +70,11 @@ function exchangesOf(turns: HomeTurn[]): Exchange[] {
   for (const turn of turns) {
     const last = out[out.length - 1];
     if (turn.role === "user") out.push({ question: turn.content, reply: null });
-    else if (last && last.question !== null && last.reply === null) last.reply = turn.content;
-    else out.push({ question: null, reply: turn.content });
+    else if (last && last.question !== null && last.reply === null) {
+      last.reply = turn.content;
+      last.passages = turn.passages;
+    }
+    else out.push({ question: null, reply: turn.content, passages: turn.passages });
   }
   return out;
 }
@@ -139,7 +144,27 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
   const request = useRef<AbortController | null>(null);
   useEffect(() => () => request.current?.abort(), []);
 
+  const visible = usePassageVisibility();
+  const [sourceRevision, setSourceRevision] = useState(0);
+  const recheckSources = () => {
+    request.current?.abort();
+    setTurns([]);
+    setOffers(null);
+    setSuggested(null);
+    setPause("This passage isn’t available at your current place.");
+    setSourceRevision(n => n + 1);
+  };
   useEffect(() => {
+    if (!visible) {
+      if (request.current && asked) setQuestion(current => current || asked);
+      request.current?.abort();
+      setTurns(null);
+      setSentences([]);
+      setSpoken([]);
+      setOffers(null);
+      setSuggested(null);
+      return;
+    }
     // Closed: nothing of the conversation is asked for or kept on screen. Joined: it comes
     // back from the server, through the same filter as always.
     if (closed) {
@@ -160,7 +185,7 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
       })
       .catch(() => { /* 404: no home conversation here; the panel stays hidden */ });
     return () => { dead = true; };
-  }, [closed]);
+  }, [closed, visible, sourceRevision]);
 
   // Back from the invitation (the reader joined): the box takes focus if the invitation had it.
   useEffect(() => {
@@ -497,6 +522,7 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
                   {exchange.reply !== null && (
                     <p className="ml-hc-reply"><span className="sr-only">Mothli: </span>{exchange.reply}</p>
                   )}
+                  {exchange.reply && exchange.passages && <AnswerPassages onRevoked={recheckSources} body={exchange.reply} passages={exchange.passages} />}
                   {offers?.exchange === index && (
                     <ul className="ml-hc-offers">
                       {offers.items.map((offer, at) => (

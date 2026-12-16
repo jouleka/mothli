@@ -82,6 +82,8 @@ class Catalog:
                 self._conn.execute(
                     "ALTER TABLE reading_state ADD COLUMN position_epoch INTEGER NOT NULL DEFAULT 0"
                 )
+            if "passage_refs" not in {r[1] for r in self._conn.execute("PRAGMA table_info(conversation_turns)")}:
+                self._conn.execute("ALTER TABLE conversation_turns ADD COLUMN passage_refs TEXT")
             if "drew_on" not in {r[1] for r in self._conn.execute("PRAGMA table_info(conversation_turns)")}:
                 self._conn.execute("ALTER TABLE conversation_turns ADD COLUMN drew_on TEXT")
             try:
@@ -323,20 +325,21 @@ class Catalog:
         return [{**dict(row), "sentences": json.loads(row["sentences"])} for row in rows]
 
     def add_turn(self, book_id, *, incarnation, position_epoch, atom, offset, role, content,
-                 reaction=False, request_id=None, drew_on=None):
+                 reaction=False, request_id=None, drew_on=None, passage_refs=None):
         """``drew_on``: {book_id: [incarnation, read map]} as it was when the turn's prompt was built.
 
-        (atom, offset) is where the reader was when they asked. It is kept for the screen and
-        decides nothing: what may be read back is decided from ``drew_on`` alone.
+        (atom, offset) is where the reader was when they asked. The full read map governs
+        replay, with a further pass and position check on linked exchanges.
         """
         for value in (position_epoch, atom, offset):
             self._check_int(value, "source position")
         with self._lock:
             cur = self._conn.execute(
                 "INSERT INTO conversation_turns(book_id,incarnation,position_epoch,atom,source_offset,"
-                "role,content,reaction,request_id,created_at,drew_on) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                "role,content,reaction,request_id,created_at,drew_on,passage_refs) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                 (book_id, incarnation, position_epoch, atom, offset, role, content, int(bool(reaction)),
-                 request_id, _now(), None if drew_on is None else json.dumps(drew_on)))
+                 request_id, _now(), None if drew_on is None else json.dumps(drew_on),
+                 json.dumps(passage_refs) if passage_refs else None))
             self._conn.commit()
         return cur.lastrowid
 
@@ -348,11 +351,12 @@ class Catalog:
         """
         with self._lock:
             rows = self._conn.execute(
-                "SELECT turn_id,position_epoch,atom,source_offset,role,content,reaction,created_at,drew_on "
+                "SELECT turn_id,position_epoch,atom,source_offset,role,content,reaction,created_at,drew_on,passage_refs,request_id "
                 "FROM conversation_turns WHERE book_id IS ? AND incarnation=? AND turn_id>?"
                 + (" AND reaction=1" if reactions else "") + " ORDER BY turn_id",
                 (book_id, incarnation, after)).fetchall()
-        return [{**dict(row), "drew_on": None if row["drew_on"] is None else json.loads(row["drew_on"])}
+        return [{**dict(row), "drew_on": None if row["drew_on"] is None else json.loads(row["drew_on"]),
+                 "passage_refs": json.loads(row["passage_refs"]) if row["passage_refs"] else []}
                 for row in rows]
 
     # ---- the read map --------------------------------------------------------

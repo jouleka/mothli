@@ -520,6 +520,40 @@ describe("what is reported, and when", () => {
     expect(log.filter((entry) => entry.startsWith("PUT position") || entry.startsWith("outbox"))).toEqual([]);
   });
 
+  test("a network error cannot unlock whole chapters using only the progress counter", async () => {
+    failures.set("GET read-map", new Failure("unavailable", 503));
+    await openSession();
+    expect(session.searchMapKnown).toBe(false);
+    await session.refreshSearchMap();
+    expect(session.searchMapKnown).toBe(true);
+    expect(session.state.mapped).toBe(true);
+  });
+
+  test("legacy servers without read maps keep chapter search", async () => {
+    failures.set("GET read-map", new Failure("disabled", 404));
+    await openSession();
+    expect(session.state.mapped).toBe(false);
+    expect(session.searchMapKnown).toBe(true);
+  });
+
+  test("a late search refresh cannot restore a chapter the reader just revoked", async () => {
+    await openSession();
+    const hold = deferred<void>();
+    holds.set("GET read-map", hold);
+    const refresh = session.refreshSearchMap();
+    holds.delete("GET read-map");
+    server.map[0] = 0;
+    await session.markRead(0, false);
+    expect(uiCalls.setReadShare.at(-1)).toMatchObject({0: 0});
+    const count = uiCalls.setReadShare.length;
+    hold.resolve();
+    await refresh;
+    expect(uiCalls.setReadShare).toHaveLength(count);
+    server.map[0] = 1;
+    await session.refreshSearchMap();
+    expect(uiCalls.setReadShare.at(-1)).toMatchObject({0: 1});
+  });
+
   test("the counter the reader's word moved is never left waiting, whether the word or the refresh fails", async () => {
     await openSession();
     session.state.lastSeenBookmark = 2;

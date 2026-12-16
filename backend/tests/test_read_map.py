@@ -480,3 +480,76 @@ def test_mothli_is_told_the_last_chapter_finished_and_a_heading_alone_is_not_par
     prompt = seen["reply"][-1]
     assert "Latest completed chapter: 2." in prompt
     assert "Read with you: chapters 1 and 2 in full, and part of chapter 3." in prompt
+
+
+def test_metadata_snapshots_do_not_rebuild_the_book(map_env, monkeypatch):
+    """Every page/historical turn rechecks the map without reassembling prose from the EPUB."""
+    from app import read_map
+    from app.reader_place import skipped_before
+
+    api, bid, app, settings = map_env
+    state = app.state
+    args = bid, state.catalog, settings, state.worker
+    # Finish chapter one, leave a gap in chapter two and jump to three.
+    assert api.put(f"/api/books/{bid}/read-chapters", json={"atoms": [1], "read": True}).is_success
+    read_page(api, bid, 2, 1, 3)
+    read_page(api, bid, 2, 5, 7)
+    read_page(api, bid, 3, 1, 2)
+    full = read_map.read_snapshot(*args)
+    assert read_map.GAP in full[1][1]["text"]
+    assert all("read_length" not in chapter for chapter in full[1])
+    monkeypatch.setattr(read_map, "normalize_source", lambda text: pytest.fail("rebuilt chapter text"))
+    compact = read_map.read_snapshot(*args, include_text=False)
+    assert compact[0] == full[0] and compact[2:] == full[2:]
+    assert compact[1] == [{"ordinal": ch["ordinal"], "whole": ch["whole"]} for ch in full[1]]
+    _, place = read_map.sync_counter(*args, with_place=True)
+    assert skipped_before(place)["atoms"] == [2]
+    assert read_map.chapter_fractions(*args)[0]["read"] == 1
+    for url in (f"/api/books/{bid}/conversation", "/api/reader/conversation"):
+        assert api.get(url).is_success
+    # A subsequent unmark changes the history boundary even on the same warm parse.
+    assert api.put(f"/api/books/{bid}/read-chapters", json={"atoms": [1], "read": False}).is_success
+    point, place = read_map.sync_counter(*args, with_place=True)
+    assert point["id"] != compact[0]["id"]
+    assert skipped_before(place)["atoms"] == [1, 2]
+    assert read_map.chapter_fractions(*args)[0]["read"] == 0
+
+
+def test_read_length_uses_canonical_not_manifest_coordinates(tmp_path):
+    from app.read_map import read_snapshot
+    from app.retrieval_passages import normalize_source
+
+    epub = epub_ncx([("c1.xhtml", "Part 1", "Part 1", "Mara\n\n\tmoved\u00a0\u00a0the\ufeff lamp. " * 40)],
+                    title="The Lamp Book", author="Ada Writer")
+    for api, bid, app, settings in _opened(tmp_path, epub):
+        state = app.state
+        chapter = state.worker.source_chapters(bid)[0]
+        canonical = normalize_source(chapter["text"])
+        assert chapter["read_length"] == len(canonical) < len(chapter["text"])
+        assert api.put(f"/api/books/{bid}/read-chapters", json={"atoms": [1], "read": True}).is_success
+        _, chapters, _, _, _, held = read_snapshot(bid, state.catalog, settings, state.worker)
+        assert held == {1: [(0, len(canonical))]}
+        assert chapters[0]["text"] == canonical
+
+
+@pytest.mark.parametrize("interior", [False, True])
+def test_fraction_cannot_round_a_gap_up_to_a_whole_chapter(tmp_path, interior):
+    epub = epub_ncx([("c1.xhtml", "Part 1", "Part 1", "Mara read quietly in the library. " * 2000)],
+                    title="The Lamp Book", author="Ada Writer")
+    for api, bid, app, _settings in _opened(tmp_path, epub):
+        state = app.state
+        count = state.worker.source_chapters(bid)[0]["read_length"]
+        # Adjacent pages separated by one space are merged by the catalog.
+        gap_start, gap_end = (count // 2, count // 2 + 2) if interior else (count - 1, count)
+        assert round((count - (gap_end - gap_start)) / count, 4) == 1
+        edition = state.catalog.get_book(bid)["incarnation"]
+
+        def fraction():
+            return api.get(f"/api/books/{bid}/read-map").json()["chapters"][0]["read"]
+
+        assert fraction() == 0
+        for start, end in [(0, gap_start), (gap_end, count)]:
+            state.catalog.add_read_range(bid, incarnation=edition, atom=1, start=start, end=end, source="read")
+        assert fraction() == 0.9999
+        state.catalog.add_read_range(bid, incarnation=edition, atom=1, start=gap_start, end=gap_end, source="read")
+        assert fraction() == 1

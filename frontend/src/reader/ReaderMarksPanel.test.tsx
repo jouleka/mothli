@@ -154,3 +154,48 @@ describe("ReaderMarks", () => {
     expect(bookFileName("   ")).toBe("book.epub");
   });
 });
+
+test("a past reading pass never promises that a revoked passage will reopen", () => {
+  render(<ReaderMarks {...props} keptBackReplies={1} hasPriorPassages />);
+  fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+  expect(screen.getByText(/from an earlier reading stay hidden/)).toBeTruthy();
+  expect(screen.queryByText(/until you’ve read/)).toBeNull();
+});
+
+test("a fresh Notebook request clears a stale search, while Back preserves it", () => {
+  const savedReplies = [{ id: "r", question: "Who?", body: "Mr Knightley", citations: [], asOfChapter: 1 }];
+  const { rerender } = render(<ReaderMarks {...props} savedReplies={savedReplies} />);
+  fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "no matches" } });
+  rerender(<ReaderMarks {...props} savedReplies={savedReplies} openRequest={1} openTo="mothli" />);
+  expect(screen.getByText("Mr Knightley")).toBeTruthy();
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "knight" } });
+  fireEvent.click(screen.getByRole("button", { name: "Close notebook" }));
+  rerender(<ReaderMarks {...props} savedReplies={savedReplies} openRequest={2} openTo="resume" />);
+  expect(screen.getByDisplayValue("knight")).toBeTruthy();
+  expect(screen.getByRole("button", { name: "Mothli" }).getAttribute("aria-pressed")).toBe("true");
+});
+
+test("a long Notebook searches to the end without mounting every row or scanning closed marks", () => {
+  const anchor = vi.fn(() => mark.anchor);
+  const marks = Array.from({length: 100}, (_, i) => ({...mark, id: String(i),
+    get anchor() { return anchor(); }, selected_text: i === 99 ? "Darcy" : "A passage"}));
+  const { container } = render(<ReaderMarks {...props} marks={marks} />);
+  expect(anchor).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+  expect(container.querySelectorAll(".mark-location")).toHaveLength(24);
+  fireEvent.click(screen.getByRole("button", {name:/show more entries/i}));
+  expect(document.activeElement).toBe(container.querySelectorAll(".mark-location")[24]);
+  fireEvent.change(screen.getByRole("searchbox"), {target:{value:"darcy"}});
+  expect(screen.getByText("Darcy")).toBeTruthy();
+  expect(screen.queryByRole("button", {name:/show more entries/i})).toBeNull();
+});
+
+test("deleting a saved answer identifies its own reading pass even when local IDs repeat", () => {
+  const reply = { id: "same", question: "Who?", body: "An answer", citations: [], asOfChapter: 1 };
+  const onDeleteReply = vi.fn();
+  render(<ReaderMarks {...props} savedReplies={[{...reply, filedPass:"0"}, {...reply, filedPass:"2"}]} onDeleteReply={onDeleteReply} />);
+  fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+  fireEvent.click(screen.getAllByRole("button", { name: "Delete saved reply" })[1]);
+  expect(onDeleteReply).toHaveBeenCalledWith("same", "2");
+});

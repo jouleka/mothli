@@ -95,3 +95,13 @@ describe("the card for a tapped name", () => {
     expect(onClose).toHaveBeenCalled();
   });
 });
+
+test("a title alone never becomes the name on the card or in the question", async () => {
+  mocks.character.mockRejectedValue(new Error("offline"));
+  const ask = vi.fn();
+  const person = { ...dmitri, canonical_name: "Mr Knightley", aliases: ["Mr."] };
+  render(<NameCard bookId="emma" bookmark={3} person={person} anchor={anchor} calledAs="Mr."
+    onAsk={ask} onMore={vi.fn()} onClose={vi.fn()} />);
+  await userEvent.setup().click(screen.getByRole("button", { name: "Ask Mothli about Mr Knightley" }));
+  expect(ask).toHaveBeenCalledWith("Mr Knightley");
+});

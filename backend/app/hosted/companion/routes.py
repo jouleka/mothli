@@ -38,9 +38,10 @@ import json
 import uuid
 
 import psycopg
-from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.responses import StreamingResponse
 
+from app.answer_passages import PassageRequest, SavedPassages, resolve, turn_passages
 from app.history_web import with_shelf
 from app.api.profile import reader_profile
 from app.api.reading import ReadChapters, ReadPage
@@ -400,7 +401,7 @@ def ask_the_book_stream(book_id: uuid.UUID, body: AskRequest, request: Request,
 def stored_conversation(book_id: uuid.UUID, request: Request,
                         owner_id: OwnerId = Depends(_mothli)):
     """What was said and shown in this book and may be shown again, oldest first: the local
-    route's body over the hosted adapters, through the unchanged ``visible_turns`` (ADR 0041
+    route's body over the hosted adapters, through the shared ``visible_turns`` (ADR 0041
     part 2). A turn is shown only while everything it was written from is still read. Behind
     the gate: an ended reader's chat panel holds the invitation in its place, and the turns are
     kept and shown through the same filter when they return (ADR 0045 sections 6 and 9); the
@@ -409,8 +410,8 @@ def stored_conversation(book_id: uuid.UUID, request: Request,
     book = str(book_id)
     try:
         point, _chapters, _state, _manifest, record, read_map = read_snapshot(
-            book, catalog, settings, source)
-        turns = visible_turns(book, record, read_map, catalog, limit=80)
+            book, catalog, settings, source, include_text=False)
+        turns = visible_turns(book, record, read_map, catalog, point=point, limit=80)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     except LookupError as exc:
@@ -421,7 +422,8 @@ def stored_conversation(book_id: uuid.UUID, request: Request,
     # never handed to the reader.
     return {"read_frontier": point, "turns": [
         {"role": turn["role"], "content": turn["content"], "atom": turn["atom"],
-         "reaction": bool(turn["reaction"]), "created_at": turn["created_at"]} for turn in turns]}
+         "reaction": bool(turn["reaction"]), "created_at": turn["created_at"],
+         **turn_passages(turn, {str(book_id): point})} for turn in turns]}
 
 
 @router.delete("/conversation", status_code=204)
@@ -470,8 +472,8 @@ def _remembered(request: Request, owner_id: OwnerId, book: str):
     store = HostedBookStore(request.app.state.companion_dsn, owner_id)
     catalog, source, settings = _bound(request, owner_id, store=store)
     try:
-        _point, _read, state, manifest, _book, _held = read_snapshot(book, catalog, settings,
-                                                                     source)
+        _point, _read, state, manifest, _book, _held = read_snapshot(
+            book, catalog, settings, source, include_text=False)
         with store.book(book) as mem:
             durable = mem.completion_frontier(manifest["atoms"])
         place = _place(state)
@@ -509,6 +511,19 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
     if not card:
         raise HTTPException(404, "unknown character")
     return card
+
+
+@router.post("/answer-passage")
+def answer_passage(book_id: uuid.UUID, body: PassageRequest | SavedPassages, request: Request, response: Response,
+                   owner_id: OwnerId = Depends(_writer_mothli)):
+    catalog, source, settings = _home(request, owner_id)
+    response.headers["Cache-Control"] = "private, no-store"
+    try:
+        return resolve(str(book_id), body, catalog, settings, source)
+    except CompanionDatabaseBusy as exc:
+        raise _busy(exc) from exc
+    except (LookupError, ValueError, RuntimeError, OSError) as exc:
+        raise HTTPException(404, "unknown passage") from exc
 
 
 @router.post("/character/{entity_id}/last-scene")
@@ -707,10 +722,12 @@ def home_conversation(request: Request, owner_id: OwnerId = Depends(_mothli)):
     gate, as a book's stored conversation is."""
     catalog, source, settings = _home(request, owner_id)
     try:
-        turns = home_turns(catalog, read_maps(shelf_books(catalog, settings, source)), limit=80)
+        books = shelf_books(catalog, settings, source, include_text=False)
+        points = {item["book"]["book_id"]: item["point"] for item in books}
+        turns = home_turns(catalog, read_maps(books), points=points, limit=80)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
-    return {"turns": [{"role": turn["role"], "content": turn["content"],
+    return {"turns": [{"role": turn["role"], "content": turn["content"], **turn_passages(turn, points),
                        "created_at": turn["created_at"]} for turn in turns]}
 
 

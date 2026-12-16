@@ -1,3 +1,5 @@
+import { usePassageVisibility } from "./usePassageVisibility";
+import { AnswerPassages } from "./AnswerPassages";
 import type { SceneLookup } from "./LastScene";
 import {
   type FormEvent,
@@ -52,6 +54,7 @@ export type SavedCompanionReply = {
   body: string;
   question: string;
   citations: AskCitation[];
+  passageIds?: string[];
   asOfChapter: number;
 };
 /** A moment where Mothli speaks first. `recap` is already in hand; `closeout` is fetched on open. */
@@ -256,9 +259,16 @@ export function AskTheBook({
   const loadHistory = (): Promise<boolean> => loadServerHistory(bookChatPorts, ask);
   // On open, for a new reading pass, whenever what counts as read was changed by hand, and when
   // the reader joins the plan (the conversation comes back).
+  const active = usePassageVisibility();
+  // On reopening the panel, even a retained "ready" session can predate a same-page
+  // rewind. The history merge always replaces sourced exchanges with fresh rows.
+  const [held] = useState(() => new WeakSet(exchanges.filter(e => e.answer.passages?.length)));
+  const visibleExchanges = exchanges.filter(exchange => exchangeShown(exchange, bookmark) &&
+    (!exchange.answer.passages?.length || (active && !held.has(exchange) && history === "ready")));
   useEffect(() => {
-    void loadHistory();
-  }, [session, readVersion, closed]);
+    if (active) void loadHistory();
+    else if (session.getSnapshot().exchanges.some(e => e.answer.passages?.length)) session.hide();
+  }, [session, readVersion, closed, active]);
   // Back from the invitation: the box takes focus if the invitation had it.
   useEffect(() => {
     const active = document.activeElement;
@@ -294,7 +304,7 @@ export function AskTheBook({
   useEffect(() => {
     const node = conversationRef.current;
     if (!node) return;
-    if (restoreScroll.current) {
+    if (restoreScroll.current && !exchanges.some(e => held.has(e) && history === "ready")) {
       restoreScroll.current = false;
       if (session.scrollTop != null) {
         node.scrollTop = session.scrollTop;
@@ -303,7 +313,7 @@ export function AskTheBook({
     }
     if (busy) node.scrollTop = node.scrollHeight;
     else node.scrollTop = latestTop(node);
-  }, [exchanges.length, busy, streaming]);
+  }, [visibleExchanges.length, busy, streaming]);
   useEffect(() => {
     setPeopleOpen(false);
     setPeople([]);
@@ -568,7 +578,6 @@ export function AskTheBook({
 
   // Which stored turns may be shown is the server's decision, made from what is read now. The
   // replies kept only here are still held to the chapter the reader has reached.
-  const visibleExchanges = exchanges.filter((exchange) => exchangeShown(exchange, bookmark));
   const mood: MothMood = busy ? "thinking" : error ? "sleepy" : !visibleExchanges.length ? "curious" : "idle";
   const starters = selection
     ? ["What’s going on here?", "Why does this matter?"]
@@ -863,6 +872,8 @@ export function AskTheBook({
                     )}
                     {keepable(exchange) && (
                       <div className="mothli-reply-actions lp-reply-actions">
+                        {!!exchange.answer.passages?.length && <AnswerPassages passages={exchange.answer.passages}
+                          body={readableAnswer(exchange.answer)} bookId={bookId} lookup={sceneLookup} />}
                         {exchange.answer.citations.length > 0 && (
                           <details className="mothli-sources lp-sources">
                             <summary>
@@ -912,6 +923,7 @@ export function AskTheBook({
                                   body: readableAnswer(exchange.answer),
                                   question: exchange.question,
                                   citations: exchange.answer.citations,
+                                  ...(exchange.answer.passages?.length ? { passageIds: exchange.answer.passages.map(p => p.id) } : {}),
                                   asOfChapter: exchange.answer.as_of_chapter,
                                 });
                                 setSaved(new Set([...saved, exchange.id]));
@@ -927,7 +939,7 @@ export function AskTheBook({
                         ))}
                       </div>
                     )}
-                    {onSaveReply && keepHint && !saved.has(exchange.id) && index === lastKeepable && (
+                    {onSaveReply && keepHint && !exchange.answer.passages?.length && !saved.has(exchange.id) && index === lastKeepable && (
                       <div className="lp-keep-hint">
                         <span>Like a reply? Keep it in your Notebook and find it there any time.</span>
                         <button type="button" onClick={hideKeepHint}>Got it</button>

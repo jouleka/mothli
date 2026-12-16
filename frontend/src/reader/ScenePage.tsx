@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { applyReaderPreferences, type ReaderPreferences } from "./readerPreferences";
-import type { CharacterScene } from "../api";
+import { sceneCFI } from "./characterScene";
+import type { Atom, CharacterScene } from "../api";
 import type { LocatedScene, SceneTrail } from "./LastScene";
 
 type Target = { index: number; anchor(doc: Document): Range };
@@ -11,12 +12,23 @@ type Preview = HTMLElement & {
   close(): void;
 };
 
+/** Compare with the extractor using the same text-node boundaries as quoteRanges.
+ * Range.toString() alone loses spaces at boundaries such as <em>mine</em>. */
+export function sceneRangeMatches(range: Range, expected: string) {
+  const walker = range.startContainer.ownerDocument!.createTreeWalker(range.cloneContents(), 4);
+  const words: string[] = [];
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (!node.parentElement?.closest("script,style,noscript")) words.push(...(node.textContent?.match(/\S+/gu) ?? []));
+  }
+  return words.join(" ") === expected;
+}
+
 /** A temporary reader with its own renderer. The original EPUB view stays on its exact CFI.
  * No relocation, annotation, read-map, or history handler from the main reader is attached.
  * Opened from a list (`trail`), "Earlier" and "Later" step through its scenes in this same
  * temporary reader. */
-export function ScenePage({ result: opened, file, preferences, onBack, trail: openedTrail, locate }: {
-  result: LocatedScene; file: File; preferences: ReaderPreferences; onBack(): void;
+export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms, trail: openedTrail, locate }: {
+  result: LocatedScene; file: File; homeAtoms?: Atom[]; preferences: ReaderPreferences; onBack(): void;
   trail?: SceneTrail; locate?(scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene>;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -57,6 +69,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, trail: op
   }, []);
   useEffect(() => {
     let disposed = false;
+    const controller = new AbortController();
     setStatus("loading");
     const host = holder.current!;
     // The preview has no page-turn controls. Mouse, touch and keyboard stay in the dialog.
@@ -73,7 +86,12 @@ export function ScenePage({ result: opened, file, preferences, onBack, trail: op
       await view.open(book);
       if (disposed) return;
       applyReaderPreferences(view.renderer, preferences);
-      const target = result.cfi && view.resolveNavigation(result.cfi);
+      // Home has no live view. Resolve in this volume's temporary renderer only.
+      const cfi = homeAtoms
+        ? await sceneCFI(view as Preview & Parameters<typeof sceneCFI>[0], homeAtoms, result.scene, controller.signal)
+        : result.cfi;
+      if (disposed) return;
+      const target = cfi && view.resolveNavigation(cfi);
       if (!target) throw new Error("Scene location unavailable");
       const scene = result.scene;
       view.addEventListener("link", (event) => event.preventDefault());
@@ -81,7 +99,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, trail: op
       let located = false;
       await view.renderer.goTo({ index: target.index, select: true, anchor: (doc) => {
         const range = target.anchor(doc);
-        if (!range || range.toString().replace(/\s+/gu, " ").trim() !== scene.name) {
+        if (!range || !sceneRangeMatches(range, scene.name)) {
           throw new Error("Scene location changed");
         }
         located = true;
@@ -107,13 +125,13 @@ export function ScenePage({ result: opened, file, preferences, onBack, trail: op
       opening = false;
       if (disposed) release();
     });
-    return () => { disposed = true; if (!opening) release(); };
-  }, [file, result, preferences]);
+    return () => { disposed = true; controller.abort(); if (!opening) release(); };
+  }, [file, result, preferences, homeAtoms]);
 
-  return <dialog ref={dialog} className="scene-page" aria-labelledby="scene-title"
+  return <dialog ref={dialog} className="scene-page" aria-labelledby="scene-title" aria-modal="true" onKeyDown={event => event.stopPropagation()}
     onCancel={(event) => { event.preventDefault(); onBack(); }}>
     <header><h2 id="scene-title">{result.label}</h2>
-      <button type="button" autoFocus onClick={onBack}>Back to my place</button></header>
+      <button type="button" autoFocus onClick={onBack}>{homeAtoms ? "Back to conversation" : "Back to my place"}</button></header>
     {trail && locate && <div className="scene-steps">
       <button type="button" ref={steps.earlier} disabled={!hasEarlier(trail)} onClick={() => void step(1)}>Earlier</button>
       <button type="button" ref={steps.later} disabled={trail.at <= 0} onClick={() => void step(-1)}>Later</button>

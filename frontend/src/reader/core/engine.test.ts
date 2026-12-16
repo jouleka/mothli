@@ -271,6 +271,22 @@ describe("search over the chapters already read (ADR 0033)", () => {
     expect(results.map((result) => result.atom)).toEqual([0]);
   });
 
+  test("a section search reuses its matched chapter without exposing raw links or unresolved matches", async () => {
+    await openEngine("anchor-driven");
+    state.sectionAtom = [-1, 0, -1, -1];
+    const excerpt = { pre: "", match: "lantern", post: "" };
+    engine.view!.search = async function* ({ resultsOnly }) {
+      expect(resultsOnly).toBe(true);
+      yield { cfi: cfiOf(1), excerpt, tocHref: SECTIONS[1] };
+      yield { cfi: cfiOf(1, 1), excerpt, tocHref: SECTIONS[2] };
+      yield { cfi: cfiOf(1, 2), excerpt, tocHref: null };
+    };
+    engine.view!.getTOCItemOf = async () => { throw new Error("section parsed again"); };
+    expect(await engine.search("lantern", 1, toc, "anchor-driven")).toEqual([
+      { cfi: cfiOf(1), atom: 0, excerpt },
+    ]);
+  });
+
   test("an anchor-driven match no contents entry places fails closed", async () => {
     await openEngine("anchor-driven");
     state.sectionAtom = [-1, 0, 1, 2];

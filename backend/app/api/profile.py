@@ -5,6 +5,7 @@ import json
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import StreamingResponse
 
+from app.answer_passages import turn_passages
 from app.api.history import _history
 from app.history_web import with_shelf
 from app.content_scope import is_content
@@ -21,10 +22,11 @@ END_OF_CHAPTER = 2**31 - 1
 
 def _mapped(book, catalog, settings, worker):
     """Status from the read map: what was read, wherever in the book it was."""
-    _point, chapters, _state, manifest, _book, held = read_snapshot(book["book_id"], catalog, settings, worker)
+    point, chapters, _state, manifest, _book, held = read_snapshot(
+        book["book_id"], catalog, settings, worker, include_text=False)
     content = sum(is_content(atom) for atom in manifest["atoms"])
     read = sum(chapter["whole"] for chapter in chapters)
-    reactions = visible_turns(book["book_id"], book, held, catalog, limit=REACTIONS, reactions=True)
+    reactions = visible_turns(book["book_id"], book, held, catalog, point=point, limit=REACTIONS, reactions=True)
     return {"book_id": book["book_id"], "title": book["title"], "author": book["author"],
             "status": "finished" if content and read == content else "reading" if chapters else "unread",
             "chapters_read": read, "chapters": content,
@@ -52,6 +54,7 @@ def reader_profile(catalog, settings, history, worker=None):
             point and point["position_epoch"] == state["position_epoch"]) else (0, 0)
         atom, offset = max((state["bookmark"], END_OF_CHAPTER), inside) if state["bookmark"] else inside
         reactions = visible_turns(book["book_id"], book, prefix_map(atom, offset), catalog,
+                                  point=dict(atom=atom, offset=offset, position_epoch=state["position_epoch"]),
                                   limit=REACTIONS, reactions=True)
         books.append({
             "book_id": book["book_id"], "title": book["title"], "author": book["author"],
@@ -89,8 +92,11 @@ def ask_home(body: HomeAsk, request: Request, catalog=Depends(get_catalog), stor
 def home_conversation(catalog=Depends(get_catalog), settings=Depends(get_settings), worker=Depends(get_worker)):
     """What was said on the home screen and may be shown again: see ``home_turns``."""
     _home_enabled(settings)
-    turns = home_turns(catalog, read_maps(shelf_books(catalog, settings, worker)), limit=80)
-    return {"turns": [{"role": turn["role"], "content": turn["content"], "created_at": turn["created_at"]}
+    books = shelf_books(catalog, settings, worker, include_text=False)
+    points = {item["book"]["book_id"]: item["point"] for item in books}
+    turns = home_turns(catalog, read_maps(books), points=points, limit=80)
+    return {"turns": [{"role": turn["role"], "content": turn["content"], **turn_passages(turn, points),
+                       "created_at": turn["created_at"]}
                       for turn in turns]}
 
 

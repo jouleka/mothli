@@ -60,19 +60,22 @@ export async function sendHomeQuestion(
   state.request.current = controller;
   try {
     const answer = await ports.api.askHome(value, (sentence) => {
+      if (controller.signal.aborted) return;
       streamed.push(sentence);
       view.sentence(sentence);
     }, controller.signal);
+    if (controller.signal.aborted) return;
     const claims = answer.claims.map((claim) => claim.text);
     const reply = claims.join(" ") || NOTHING_SHOWN;
     const unsaid = claims.length ? claims.filter((text) => !streamed.includes(text)) : [NOTHING_SHOWN];
     view.answered({
-      turns: [{ role: "user", content: value }, { role: "assistant", content: reply }],
+      turns: [{ role: "user", content: value }, { role: "assistant", content: reply, ...(answer.passages?.length ? { passages: answer.passages } : {}) }],
       unsaid,
       offers: answer.offers?.length ? answer.offers.slice(0, 3) : null,
       suggested: answer.suggested?.length ? answer.suggested.slice(0, 3) : null,
     });
   } catch (reason) {
+    if (controller.signal.aborted) return;
     // Mothli needs the plan: the question is kept, with the invitation under it, and no line
     // is said.
     if (ports.errors.needsPlan(reason)) {

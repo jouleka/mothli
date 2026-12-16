@@ -77,6 +77,9 @@
   margin-bottom: 14px;
 }
 .mc-people button {
+  max-width: 100%;
+  text-align: start;
+  overflow-wrap: anywhere;
   display: inline-flex;
   align-items: center;
   gap: 6px;

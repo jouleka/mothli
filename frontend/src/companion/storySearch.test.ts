@@ -1,7 +1,7 @@
 // @vitest-environment node
 // No DOM: the core runs as it would in another JavaScript engine.
 import { expect, test } from "vitest";
-import { nameDistance, phoneticKey, searchEntities, shortName } from "./storySearch";
+import { nameDistance, phoneticKey, readerNames, searchEntities, shortName } from "./storySearch";
 import { PHONETIC_ROWS, SEARCH_CAST, SEARCH_ROWS } from "./fixtures/storySearch";
 
 test.each(SEARCH_ROWS)("$name", ({ query, found }) => {
@@ -43,4 +43,32 @@ test("distance includes adjacent swaps and caps only results outside the search 
     expect(nameDistance(a, b)).toBe(distance);
     for (const limit of [1, 2]) expect(nameDistance(a, b, limit)).toBe(Math.min(distance, limit + 1));
   }
+});
+
+test.each([
+  "Mr Knightley", "Mr. Knightley", "Mrs Bennet", "Mrs. Bennet", "Ms Darcy",
+  "Miss Elizabeth Bennet", "Dr Watson", "Dr. Watson", "Sir Arthur Conan Doyle",
+  "Lady Catherine de Bourgh", "Professor Moriarty", "Captain Wentworth", "Colonel Fitzwilliam",
+  "Monsieur Poirot", "The White Queen", "The Dark Lord", "Mlle Dupont", "Señor García",
+  "Fräulein Müller", "El Cid", "Signora Rossi", "Mme Bovary", "J. R. R. Tolkien",
+  "J R Tolkien", "W.E.B. Du Bois", "Li, Wei", "王 小明", "D’Artagnan", "MR KNIGHTLEY",
+])("preserves %s as written", name => expect(shortName(name)).toBe(name));
+
+test("short labels stay distinct without ever substituting aliases or private nicknames", () => {
+  const emma = { entity_id: 1, name: "Emma Woodhouse", aliases: ["Emma", "Em"] };
+  const jane = { entity_id: 2, name: "Jane Woodhouse" };
+  const older = readerNames([emma, jane]);
+  expect(older(emma)).toBe("Emma");
+  expect(older(jane)).toBe("Jane");
+  const later = readerNames([emma, jane, { entity_id: 3, name: "Emma Watson", aliases: ["Jâne"] }]);
+  expect(later(emma)).toBe(emma.name);
+  expect(later(jane)).toBe(jane.name);
+  expect(later(emma, "Em")).toBe("Em");
+  expect(older(emma)).toBe("Emma");
+  expect(later({ entity_id: 4, name: "Mr Knightley" }, "Mr.")).toBe("Mr Knightley");
+  for (const type of ["place", "faction", "object"]) {
+    expect(later({ entity_id: 5, type, name: "White Rose" })).toBe("White Rose");
+  }
+  expect(shortName(" Jean-Luc Picard ")).toBe("Jean-Luc");
+  expect(shortName("O’Neil Smith")).toBe("O’Neil");
 });

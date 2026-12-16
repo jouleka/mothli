@@ -2,7 +2,7 @@
  * has already checked every sentence; these refuse to show a reply that claims more than the
  * question asked for. Moved unchanged from `AskTheBook.tsx` and `bookEndNote.ts`. A check that
  * fails means nothing is shown (true = reject). */
-import type { AskAnswer, AskCitation, ReadFrontier } from "./wire";
+import type { AnswerPassage, AskAnswer, AskCitation, BookTurn, ReadFrontier } from "./wire";
 
 /** A reply the app refused to show because it failed one of these checks. Its message is the line
  * the reader is shown (`UNCHECKED_REPLY`, `UNCHECKED_PASSAGE`), as distinct from a reply that never
@@ -19,11 +19,14 @@ export function requestBookmarkOf(bookmark: number, readPoint: ReadFrontier | nu
  * same three): it speaks from a chapter past the one asked up to; it cites a chapter past it; or
  * it was asked with a read frontier and does not answer from that same frontier. */
 export function replyOutOfBounds(
-  result: Pick<AskAnswer, "as_of_chapter" | "citations" | "read_frontier">,
+  result: Pick<AskAnswer, "as_of_chapter" | "citations" | "read_frontier" | "passages">,
   requestBookmark: number,
   readPoint: ReadFrontier | null,
+  bookId?: string,
 ): boolean {
   return !!(
+    result.passages?.some((p) => !Number.isInteger(p.atom) || p.atom < 1 ||
+      p.atom > requestBookmark || (bookId !== undefined && p.book_id !== bookId)) ||
     result.as_of_chapter > requestBookmark ||
     result.citations.some((citation) => citation.ordinal > requestBookmark) ||
     (readPoint && result.read_frontier?.id !== readPoint.id)
@@ -62,4 +65,31 @@ export function exchangeShown(
   bookmark: number,
 ): boolean {
   return !!(exchange.stored || exchange.passage || exchange.answer.as_of_chapter <= bookmark);
+}
+
+/** Locally kept answers carry ids only. Require the same assistant turn and every source
+ * in the server's current view. Losing access, a reset or clearing history hides the answer. */
+export function checkedSavedReply<T extends { body: string; passageIds?: string[]; passages?: AnswerPassage[] }>(
+  reply: T, turns: BookTurn[], bookId: string,
+): (T & { passages?: AnswerPassage[] }) | null {
+  if (reply.passageIds === undefined) return reply.passages ? null : reply;
+  const ids = reply.passageIds;
+  if (!Array.isArray(ids) || !ids.length || ids.length > 2) return null;
+  const turn = turns.find(t => t.role === "assistant" && t.content === reply.body &&
+    t.passages?.length === ids.length && t.passages.every((p, i) => p.book_id === bookId && p.id === ids[i]));
+  return turn ? { ...reply, passages: turn.passages } : null;
+}
+
+/** Narrow the candidates for checkedSavedReply without trusting a single ID as proof.
+ * One source can belong to more than one answer, including two-source answers. */
+export function indexPassageTurns(turns: BookTurn[]): Map<string, BookTurn[]> {
+  const index = new Map<string, BookTurn[]>();
+  for (const turn of turns) {
+    const first = turn.passages?.[0]?.id;
+    if (!first || turn.role !== "assistant") continue;
+    const matches = index.get(first);
+    if (matches) matches.push(turn);
+    else index.set(first, [turn]);
+  }
+  return index;
 }

@@ -1018,6 +1018,26 @@
         "title": "OwnCopy",
         "type": "object"
       },
+      "PassageRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "home": {
+            "title": "Home",
+            "type": "boolean"
+          },
+          "id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "home"
+        ],
+        "title": "PassageRequest",
+        "type": "object"
+      },
       "PendingEntry": {
         "properties": {
           "entry": {
@@ -1701,6 +1721,26 @@
           "ended"
         ],
         "title": "RevokeAllOut",
+        "type": "object"
+      },
+      "SavedPassages": {
+        "additionalProperties": false,
+        "properties": {
+          "ids": {
+            "items": {
+              "pattern": "^[0-9a-f]{32}$",
+              "type": "string"
+            },
+            "maxItems": 100,
+            "minItems": 1,
+            "title": "Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "ids"
+        ],
+        "title": "SavedPassages",
         "type": "object"
       },
       "SessionAnswer": {
@@ -3962,6 +4002,65 @@
           }
         },
         "summary": "Update Annotation",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/answer-passage": {
+      "post": {
+        "operationId": "answer_passage_api_books__book_id__answer_passage_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/PassageRequest"
+                  },
+                  {
+                    "$ref": "#/components/schemas/SavedPassages"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Answer Passage",
         "tags": [
           "hosted-library"
         ]

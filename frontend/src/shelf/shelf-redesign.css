@@ -411,7 +411,7 @@
   cursor: pointer;
 }
 .mothli-library .book-cover.ml-row-cover { flex: none; width: 32px; height: 48px; padding: 0; border-radius: 2px; overflow: hidden; }
-.ml-row-cover .cover-title, .ml-row-cover .cover-author { display: none; }
+.mothli-library .book-cover.ml-row-cover :is(.cover-title, .cover-author) { display: none; }
 .ml-row-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .ml-row-title { overflow: hidden; font: 400 22px/1.25 var(--m-book); text-overflow: ellipsis; white-space: nowrap; }
 .ml-row-author { font: italic 400 16px/1.3 var(--m-book); color: var(--m-soft); }
@@ -581,4 +581,24 @@
 @media (prefers-reduced-motion: reduce) {
   .ml-welcome-doors a.ml-door { transition: none; }
   .ml-welcome-doors a.ml-door:hover, .ml-welcome-doors a.ml-door:active { transform: none; }
+}
+
+.ml-shelves + .more-rows, .ml-list + .more-rows {
+  display: flex;
+  margin: 16px auto;
+  min-height: 44px;
+}
+
+.ml-collection-head .ml-add-top { margin-right: auto; min-height: 44px; padding-inline: 0; }
+.ml-row-author { overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .ml-collection-head { column-gap: 12px; }
+  .ml-collection-head .ml-add-top { margin-right: 0; margin-left: auto; font-size: 13px; }
+  .ml-row { flex-wrap: wrap; gap: 0 20px; }
+  .ml-row-open { flex: 1 0 100%; padding-bottom: 2px; }
+  .ml-row-title { white-space: normal; overflow-wrap: anywhere; }
+  .ml-row > .ml-offline:not(.ml-remove) { margin-left: 48px; }
+}
+@media (max-width: 375px) {
+  .ml-collection-head .ml-add-top svg { display: none; }
 }

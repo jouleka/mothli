@@ -18,7 +18,7 @@
 }
 .ink h2, .ink h3, .ink h4, .ink p { margin: 0; }
 .ink h2 { font: italic 600 1.72rem/1.1 var(--m-display); }
-.ink h3 { font: 600 1.75rem/1.1 var(--m-display); text-align: center; margin-block: .6rem; }
+.ink h3 { text-wrap: balance; overflow-wrap: anywhere; font: 600 1.75rem/1.1 var(--m-display); text-align: center; margin-block: .6rem; }
 .ink h4 { font: 600 1.28rem/1.2 var(--m-book); }
 .ink small { color: var(--m-soft); font: 400 .86rem/1.45 var(--m-ui); }
 .ink button, .ink select, .ink-entry button, .ink-launch {
@@ -57,14 +57,17 @@
 .ink-branch { margin-inline-start: 4rem; display: grid; grid-template-columns: minmax(0,1fr); }
 .ink-branch button:first-child {
   display: flex; align-items: center; gap: .7rem; font: 600 1.26rem/1.14 var(--m-display);
-  color: var(--m-ink); text-align: left; padding-block: 0;
+  color: var(--m-ink); text-align: left; padding-block: 0; text-wrap: balance;
 }
 .ink-branch .memory-avatar { flex-shrink: 0; box-shadow: 0 0 0 4px var(--m-surface); }
-.ink-branch button.ink-tie { font: italic 400 1.05rem/1.18 var(--m-book); padding: 0 .35rem; margin: -.45rem 0 .15rem 3.35rem; text-align: left; }
+.ink-branch button.ink-tie {
+  padding: 0 .35rem; margin: 0 0 .15rem 3.35rem; text-align: left;
+  font: 400 .94rem/1.3 var(--m-book); text-wrap: balance;
+}
 .ink-tie sup { font: 600 .77rem var(--m-ui); color: var(--m-mothli-ink); }
 .ink-tree.is-list .ink-branch { margin-inline-start: 0; border-bottom: 1px solid var(--m-line); }
 .ink-tree.is-list .ink-root { justify-content: center; }
-@container ink (min-width: 34rem) {
+@container ink (min-width: 38rem) {
   .ink-tree:not(.is-list) { grid-template-columns: minmax(0,1fr) 27% minmax(0,1fr); gap: .75rem 6%; }
   .ink-tree:not(.is-list) .ink-root { grid-area: 1 / 2 / span 3; flex-direction: column; gap: 0; align-self: center; }
   .ink-tree:not(.is-list) .ink-root h3 { text-align: center; margin-block: 0; }
@@ -110,14 +113,12 @@
 .ink-summary { text-align: center; margin: .6rem auto .9rem; max-width: 38rem; }
 .ink-summary p { font: 400 1.07rem/1.4 var(--m-book); }
 .ink-summary small { text-transform: capitalize; }
-.ink-branch button.ink-tie { font-size: 1rem; margin-top: 0; }
 .ink-branch .ink-tie small { display: block; color: var(--m-mothli-ink); font: 600 1.21rem/1.05 var(--m-hand); }
 .ink .memory-scenes button { text-align: start; width: 100%; }
 .ink button.ink-tie:hover { text-decoration: underline; }
 .name-card-ties li span:only-child { font: 400 1.05rem/1.3 var(--m-book); text-align: start; color: var(--m-ink); }
 .name-card-ties em { color: var(--m-accent); }
 .name-card .name-card-actions { gap: .5rem; }
-.ink-branch button.ink-tie { font: 400 .94rem/1.25 var(--m-book); text-wrap: pretty; }
 .ink-history .ink-passage {
   display: flex; align-items: center; flex-wrap: wrap; gap: .4rem;
   color: var(--m-mothli-ink); text-align: start; font-size: .88rem;

@@ -98,3 +98,20 @@ describe("home chat send", () => {
     expect(takeHomeKeptQuestion(fake.kept, ready)).toBeNull();
   });
 });
+
+test("an invalidated Home request ignores late sentences, answers and failures", async () => {
+  for (const fails of [true, false]) {
+    const { ports } = recordingHomePorts([]);
+    const request = { current: null as AbortControllerLike | null };
+    const { steps, view } = recordingView();
+    ports.api.askHome = async (_, say) => {
+      request.current!.abort();
+      say("Late sentence");
+      if (fails) throw new Error("aborted");
+      return reply(["Late answer"]);
+    };
+    await sendHomeQuestion(ports, { busy: false, closed: false, request }, "Where?", true, view);
+    expect(steps).toEqual([["started", "Where?", true], ["settled"]]);
+    expect(request.current).toBeNull();
+  }
+});

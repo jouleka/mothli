@@ -64,11 +64,13 @@ export type FoliateView = HTMLElement & {
     query: string;
     index?: number;
     draw?: () => SVGElement;
+    resultsOnly?: boolean;
   }) => AsyncGenerator<
     | string
     | {
         cfi?: string;
         excerpt?: ReaderSearchExcerpt;
+        tocHref?: string | null;
         progress?: number;
         subitems?: { cfi: string; excerpt: ReaderSearchExcerpt }[];
       }
@@ -635,11 +637,16 @@ export class ReaderEngine {
     const include = async (candidate: {
       cfi: string;
       excerpt: ReaderSearchExcerpt;
+      tocHref?: string | null;
     }) => {
-      const tocItem = await view.getTOCItemOf(candidate.cfi);
+      // A null href means the section search already tried to place this match.
+      // Only legacy/grouped results need to resolve the CFI against a new document.
+      const href = candidate.tocHref === undefined
+        ? (await view.getTOCItemOf(candidate.cfi))?.href
+        : candidate.tocHref;
       if (!current()) return;
       const section = view.resolveNavigation(candidate.cfi)?.index ?? -1;
-      const tocAtom = tocAtomForHref(toc, tocItem?.href);
+      const tocAtom = tocAtomForHref(toc, href);
       const atom =
         tocAtom ??
         (mode === "anchor-driven"
@@ -652,7 +659,7 @@ export class ReaderEngine {
         !seen.has(candidate.cfi)
       ) {
         seen.add(candidate.cfi);
-        results.push({ ...candidate, atom });
+        results.push({ cfi: candidate.cfi, excerpt: candidate.excerpt, atom });
       }
     };
     try {
@@ -667,18 +674,15 @@ export class ReaderEngine {
           index,
           // The results list owns highlighting. Suppress raw engine annotations, including matches
           // in an unread fragment of an otherwise eligible shared-file chapter.
+          resultsOnly: true,
+          // Older engines ignore resultsOnly. Keep their overlay empty too.
           draw: () =>
             document.createElementNS("http://www.w3.org/2000/svg", "g"),
         })) {
           if (!current()) break;
           if (typeof result === "string") continue;
           if (result.cfi && result.excerpt)
-            await include(
-              result as {
-                cfi: string;
-                excerpt: ReaderSearchExcerpt;
-              },
-            );
+            await include({ cfi: result.cfi, excerpt: result.excerpt, tocHref: result.tocHref });
           for (const candidate of result.subitems ?? [])
             await include(candidate);
           if (results.length >= 100) break;

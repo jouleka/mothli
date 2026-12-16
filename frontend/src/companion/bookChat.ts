@@ -137,14 +137,17 @@ const sameWords = (left: string, right: string) =>
   left.replace(/\s+/g, " ").trim() === right.replace(/\s+/g, " ").trim();
 /** The server's turns as exchanges: a question with the reply that follows it. */
 export function storedExchanges(turns: BookTurn[], availableChapter: number | undefined, ids: Ids): AskExchange[] {
-  const pairs: { question: string | null; reply: string | null; first: BookTurn }[] = [];
+  const pairs: { question: string | null; reply: string | null; first: BookTurn; passages?: BookTurn["passages"] }[] = [];
   for (const turn of turns) {
     const last = pairs[pairs.length - 1];
     if (turn.role === "user") pairs.push({ question: turn.content, reply: null, first: turn });
-    else if (last && last.question !== null && last.reply === null) last.reply = turn.content;
-    else pairs.push({ question: null, reply: turn.content, first: turn }); // its question fell outside what was sent
+    else if (last && last.question !== null && last.reply === null) {
+      last.reply = turn.content;
+      last.passages = turn.passages;
+    }
+    else pairs.push({ question: null, reply: turn.content, first: turn, passages: turn.passages }); // its question fell outside what was sent
   }
-  return pairs.map(({ question, reply, first }) => {
+  return pairs.map(({ question, reply, first, passages }) => {
     const whole = Number.isInteger(first.atom) ? first.atom : 0;
     const asOf = Math.max(0, Math.min(whole, availableChapter ?? whole));
     return {
@@ -156,7 +159,7 @@ export function storedExchanges(turns: BookTurn[], availableChapter: number | un
         ? { as_of_chapter: asOf, insufficient_evidence: true, answer_type: "conversation" as const,
             message: NO_REPLY_KEPT, claims: [], citations: [], cost: null }
         : { as_of_chapter: asOf, insufficient_evidence: false, style: "prose" as const,
-            claims: [{ text: reply, citation_ids: [] }], citations: [], cost: null },
+            ...(passages?.length ? { passages } : {}), claims: [{ text: reply, citation_ids: [] }], citations: [], cost: null },
     };
   });
 }
@@ -173,12 +176,14 @@ export function mergeWithServer(server: AskExchange[], shown: AskExchange[], loa
       sameWords(keptReply(exchange.answer), keptReply(incoming.answer)));
     if (!match) return incoming;
     used.add(match);
+    // Even identical prose can come back with revoked or replaced source ids.
+    if (match.answer.passages || incoming.answer.passages) return { ...incoming, id: match.id };
     return match.arrived === undefined ? match : { ...match, arrived: undefined };
   });
   // The one exception: a reply that arrived here moments ago, which the server may not have
   // stored when it answered this load. After that the server's word stands.
   const justArrived = mine.filter((exchange) =>
-    !used.has(exchange) && exchange.arrived !== undefined && exchange.arrived >= loadStarted - STORE_GRACE_MS);
+    !used.has(exchange) && !exchange.answer.passages?.length && exchange.arrived !== undefined && exchange.arrived >= loadStarted - STORE_GRACE_MS);
   const sitting = shown.filter((exchange) => !exchange.stored);
   return [...kept, ...justArrived, ...sitting].sort((left, right) => left.at - right.at).slice(-EXCHANGE_CAP);
 }
@@ -519,7 +524,7 @@ export async function sendQuestion(
       result = streamed ?? (readPoint
         ? await api.askBook(bookId, value, requestBookmark, earlier(), readPoint, request.signal)
         : await api.askBook(bookId, value, requestBookmark, earlier(), undefined, request.signal));
-      if (replyOutOfBounds(result, requestBookmark, readPoint))
+      if (replyOutOfBounds(result, requestBookmark, readPoint, bookId))
         throw new ReplyRejected(UNCHECKED_REPLY);
     }
     if (!isCurrentRequest()) return;

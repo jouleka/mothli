@@ -1,0 +1,32 @@
+.answer-pages { min-width: 0; max-width: 100%; text-align: left; overflow-wrap: anywhere; }
+.answer-pages[data-expanded] { flex-basis: 100%; }
+.answer-pages > button, .answer-pages .answer-leaf button {
+  display: inline-flex; align-items: center; justify-content: flex-start; gap: .4rem;
+  min-height: 38px; padding: 0 2px; border: 0; border-radius: 3px; background: none;
+  font: 550 .86rem/1.35 var(--m-ui); text-align: left; color: var(--m-accent); cursor: pointer;
+}
+.answer-pages button svg { flex-shrink: 0; }
+.answer-pages button:hover { text-decoration: underline; text-underline-offset: .22em; }
+.answer-pages button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: 2px; }
+.answer-pages .answer-leaf {
+  margin-block: 3px 6px; padding-inline: 15px 3px; border-inline-start: 2px solid color-mix(in srgb, #d7a437 72%, var(--m-line-strong));
+  scroll-margin-block: 8px;
+  color: var(--m-ink); font: 400 .88rem/1.5 var(--m-ui);
+}
+.answer-leaf-heading { display: flex; align-items: center; justify-content: space-between; gap: .2rem .7rem; flex-wrap: wrap; }
+.answer-leaf-heading strong { font: italic 600 1.26rem/1.25 var(--m-display); }
+.answer-pages .answer-link { margin: .32rem 0; font: 500 1.24rem/1.23 var(--m-hand); color: var(--m-mothli-ink); }
+.answer-pages .answer-leaf blockquote {
+  padding: 0; margin: .46rem 0 0; border: 0; background: none; font: 400 1.17rem/1.43 var(--m-book);
+  color: var(--m-ink); max-width: 60ch; white-space: pre-wrap;
+}
+.scene-page blockquote mark {
+  color: inherit; background: linear-gradient(transparent 16%, color-mix(in srgb, #d7a437 25%, transparent) 16% 92%, transparent 92%);
+}
+@media (pointer: coarse) {
+  .answer-pages > button, .answer-pages .answer-leaf button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .answer-leaf blockquote { animation: answer-unfold .18s ease-out; }
+  @keyframes answer-unfold { from { opacity: 0; transform: translateY(-3px); } }
+}

@@ -19,8 +19,9 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import logging
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
+from app.answer_passages import PassageRequest, SavedPassages, resolve, turn_passages
 from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor, ReadBoundary
 from app.atlas import AtlasRequest, PersonalRequest, atlas
@@ -327,6 +328,18 @@ def character_card(book_id: str, entity_id: int, bookmark: int | None = _BM,
     return card
 
 
+@router.post("/answer-passage")
+def answer_passage(book_id: str, body: PassageRequest | SavedPassages, response: Response, catalog=Depends(get_catalog),
+                   settings=Depends(get_settings), worker=Depends(get_worker)):
+    if not (settings.reader_page_context and settings.reader_conversation_stream):
+        raise HTTPException(404, "unknown passage")
+    response.headers["Cache-Control"] = "private, no-store"
+    try:
+        return resolve(book_id, body, catalog, settings, worker)
+    except (LookupError, ValueError, RuntimeError, OSError) as exc:
+        raise HTTPException(404, "unknown passage") from exc
+
+
 @router.post("/character/{entity_id}/last-scene")
 def character_last_scene(book_id: str, entity_id: int, body: ReadAnchor, catalog=Depends(get_catalog),
                          store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
@@ -586,18 +599,19 @@ def stored_conversation(
     try:
         if settings.reader_read_map:
             point, _chapters, _state, _manifest, book, read_map = read_snapshot(
-                book_id, catalog, settings, worker)
+                book_id, catalog, settings, worker, include_text=False)
         else:
             point = current_snapshot(book_id, catalog, settings, worker)[0]
             book, read_map = catalog.get_book(book_id), prefix_map(point["atom"], point["offset"])
-        turns = visible_turns(book_id, book, read_map, catalog, limit=80)
+        turns = visible_turns(book_id, book, read_map, catalog, point=point, limit=80)
     except LookupError as exc:
         raise HTTPException(404, "unknown book") from exc
     except (ValueError, RuntimeError) as exc:
         raise HTTPException(409, "reading context changed; refresh before continuing") from exc
     return {"read_frontier": point, "turns": [
         {"role": turn["role"], "content": turn["content"], "atom": turn["atom"],
-         "reaction": bool(turn["reaction"]), "created_at": turn["created_at"]} for turn in turns]}
+         "reaction": bool(turn["reaction"]), "created_at": turn["created_at"],
+         **turn_passages(turn, {str(book_id): point})} for turn in turns]}
 
 
 @router.delete("/conversation", status_code=204)
@@ -975,7 +989,7 @@ def selection_action(
         try:
             if settings.reader_read_map:
                 from app.read_map import read_snapshot
-                point,_,_state,manifest,*_ = read_snapshot(book_id,catalog,settings,worker)
+                point,_,_state,manifest,*_ = read_snapshot(book_id,catalog,settings,worker, include_text=False)
             else:
                 point,_,_state,manifest = current_snapshot(book_id,catalog,settings,worker)
         except LookupError as exc:

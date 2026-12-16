@@ -335,7 +335,7 @@ class _Copy:
                         "when_you_said_it": _when(note["said_at"]),
                         "about_book": note["book"]["title"] if note["book"] else None,
                         "your_words": note["message"]} for note in remembered["recollections"]]})
-            shelf, read = [], {}
+            shelf, read, points = [], {}, {}
             for number, book in enumerate(self._look.list_books(), start=1):
                 name = _file_name(number, book["title"])
                 shelf.append({"title": book["title"], "author": book["author"],
@@ -348,14 +348,14 @@ class _Copy:
                                           if key != "preference_version"},
                          **_marks(self._marks_of(book["book_id"]))}
                 if self._reading_on():
-                    entry.update(self._reading(book, read))
+                    entry.update(self._reading(book, read, points))
                 put(name, entry)
             put("shelf.json", {"books": shelf})
             put("your plan.json", self._plan())
             put("your answers about AI.json", self._consents())
             self._history(archive)
             if (settings.reader_conversation_stream and self._reading_on()):
-                turns = home_turns(self._look, read, limit=EVERYTHING)
+                turns = home_turns(self._look, read, points=points, limit=EVERYTHING)
                 stored = self._look.get_turns(None, incarnation=HOME)
                 put("home chat.json", {
                     "held_back_until_you_read_again": len(stored) - len(turns),
@@ -435,7 +435,7 @@ class _Copy:
                              "when": _when(row["decided_at"]),
                              "where": self._WHERE[row["client_kind"]]} for row in rows]}
 
-    def _reading(self, book: dict, read: dict) -> dict:
+    def _reading(self, book: dict, read: dict, points: dict) -> dict:
         """Where the reader is in one book, their chat in it and Mothli's chapter notes, through
         the app's own functions; ``read`` gathers the read maps the home chat is judged by."""
         book_id = book["book_id"]
@@ -449,7 +449,8 @@ class _Copy:
                                "chat and Mothli's notes on it are not in this copy."}
         if held:
             read[book_id] = [record["incarnation"], held]
-        turns = visible_turns(book_id, record, held, self._look, limit=EVERYTHING)
+        points[book_id] = point
+        turns = visible_turns(book_id, record, held, self._look, point=point, limit=EVERYTHING)
         stored = self._look.get_turns(book_id, incarnation=record["incarnation"])
         notes = usable_notes(book_id, chapters, self._look)
         kept = [note for note in self._look.get_chapter_notes(book_id)

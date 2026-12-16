@@ -123,6 +123,14 @@ export class ReaderSession {
   engine!: ReaderPagePort;
   /** Whether a book is open (between `open` and the function it returns). */
   private opened = false;
+  // A slower chapter refresh cannot restore pages revoked by a newer edit or reset.
+  private mapVersion = 0;
+  private pendingEdits = 0;
+  // A temporary network failure is not evidence that this server uses legacy bookmarks.
+  private legacySearch = false;
+  get searchMapKnown(): boolean {
+    return this.state.mapped || this.legacySearch;
+  }
   /** The page on screen is foliate's blank page while a section loads (not a place). */
   private blank = false;
   private placedWaiters: (() => void)[] = [];
@@ -239,8 +247,10 @@ export class ReaderSession {
     ui.setReadOffer(null);
     ui.setAskStart(false);
     // Known before the book opens: with the map, landing where the reader left off is not a leap.
+    this.legacySearch = !api.readMap;
+    const openingMap = ++this.mapVersion;
     const mapProbe = api.readMap?.(bookId)?.then(async (map) => {
-      if (dead) return;
+      if (dead || openingMap !== this.mapVersion) return;
       state.mapped = true;
       ui.setMapped(true);
       ui.setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
@@ -265,7 +275,10 @@ export class ReaderSession {
       // Nothing read here yet and never asked: has the reader started this book elsewhere? Once
       // anything is read the map says so, on every device, and the question is not asked.
       else if (!asked && map.chapters.every((chapter) => !(chapter.read > 0))) ui.setAskStart(true);
-    }).catch(() => {});
+    }).catch(error => {
+      if (!dead && openingMap === this.mapVersion && isApiFailure(error) && error.status === 404)
+        this.legacySearch = true;
+    });
     const download = new AbortController();
     const opened = engine.begin();
     let initializing = true;
@@ -579,6 +592,7 @@ export class ReaderSession {
       pagesRead.leave(); // closing the book: the page on screen counts if it was read
       if (this.pagesRead === pagesRead) this.pagesRead = null;
       dead = true;
+      this.mapVersion++;
       readReporter.dispose();
       if (this.readReporter === readReporter) this.readReporter = null;
       this.anchors = null;
@@ -691,17 +705,42 @@ export class ReaderSession {
     this.ports.ui.setMarks(next);
   }
 
+  /** A page report marks its chapter at least part-read. Check for newly whole chapters
+   * only when entering search with a gap, without delaying page turns or questions. */
+  async refreshSearchMap(): Promise<void> {
+    if (this.legacySearch || this.pendingEdits) return;
+    const { api, ui, outbox } = this.ports;
+    const version = this.mapVersion;
+    const epoch = this.state.epoch;
+    const owner = outbox.owner();
+    try {
+      const map = await api.readMap?.(this.bookId);
+      if (map && version === this.mapVersion && epoch === this.state.epoch && owner === outbox.owner()) {
+        ui.setReadShare(Object.fromEntries(map.chapters.map(c => [c.atom - 1, c.read])));
+        if (!this.state.mapped) {
+          this.state.mapped = true;
+          ui.setMapped(true);
+        }
+      }
+    } catch { /* Keep the last confirmed shares. */ }
+  }
+
   /** The read map changed by the reader's hand: take the new map, the chapter titles it allows,
    * and the chapter counter it moved. */
   async refreshReadShare(): Promise<void> {
     const { api, ui } = this.ports;
     const { state, bookId } = this;
     ui.readChanged();
+    const version = ++this.mapVersion;
+    const epoch = state.epoch;
+    const current = () => version === this.mapVersion && epoch === state.epoch && !this.pendingEdits;
     try {
       const map = await api.readMap?.(bookId);
+      if (!current()) return;
       if (map) ui.setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
       // What counts as read decides which chapter titles the contents list may show.
-      ui.setManifest(await api.manifest(bookId));
+      const manifest = await api.manifest(bookId);
+      if (current()) ui.setManifest(manifest);
     } catch {
       /* The contents list simply shows no read marks. */
     }
@@ -709,7 +748,7 @@ export class ReaderSession {
       // Saying chapters were read moves the chapter counter without a page turn: take the new
       // counter now, and refresh the cast and recap as those chapters are extracted.
       const fresh = await api.position(bookId);
-      if (fresh.position_epoch === state.epoch) {
+      if (current() && fresh.position_epoch === state.epoch) {
         state.toldThrough = fresh.bookmark;
         ui.setPos((current) => (current ? { ...current, bookmark: fresh.bookmark,
                                           ingest_progress: fresh.ingest_progress } : current));
@@ -741,6 +780,8 @@ export class ReaderSession {
     const { bookId } = this;
     // "I haven't read this": the conversation leaves the screen now, whether or not the chat
     // panel is open, and comes back from the server with only the turns it still shows.
+    this.mapVersion++;
+    this.pendingEdits++;
     if (!read) ui.hideConversation();
     // Kept replies about this chapter leave the Notebook now too, not once the map is back.
     if (!read) ui.setReadShare((shares) => (atom in shares ? { ...shares, [atom]: 0 } : shares));
@@ -748,7 +789,8 @@ export class ReaderSession {
       if (read) await this.tellRead([atom + 1]);
       else await api.readChapters?.(bookId, [atom + 1], read);
     } finally {
-      await this.refreshReadShare();
+      this.pendingEdits--;
+      if (!this.pendingEdits) await this.refreshReadShare();
     }
   }
 
@@ -801,8 +843,9 @@ export class ReaderSession {
     // "Read it fresh" empties the read map, "read again" keeps it: until the server says which,
     // nothing counts as read (replies kept earlier wait in the Notebook), then its map stands.
     ui.setReadShare((shares) => Object.fromEntries(Object.keys(shares).map((index) => [index, 0])));
+    const resetMap = ++this.mapVersion;
     void api.readMap?.(bookId)?.then((map) => {
-      if (state.epoch === reset.position_epoch)
+      if (resetMap === this.mapVersion && state.epoch === reset.position_epoch)
         ui.setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
     }).catch(() => {});
     ui.setReadFrontier(null);

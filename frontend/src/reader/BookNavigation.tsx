@@ -88,6 +88,9 @@ export function ReaderNavigation({
   canGoBack,
   canGoForward,
   searchableChapters,
+  searchScope,
+  searchUnavailable,
+  onSearchOpen,
   onBack,
   onForward,
   onNavigate,
@@ -105,6 +108,9 @@ export function ReaderNavigation({
   canGoBack: boolean;
   canGoForward: boolean;
   searchableChapters: number;
+  searchScope?: string;
+  searchUnavailable?: boolean;
+  onSearchOpen?: () => void;
   onBack: () => void;
   onForward: () => void;
   onNavigate: (item: ReaderTocItem) => void;
@@ -114,8 +120,11 @@ export function ReaderNavigation({
   const { open, closing, id, triggerRef, panelRef, toggle, close } =
     useReaderPopover();
   const [query, setQuery] = useState("");
-  const [results, setResults] = useState<ReaderSearchResult[]>([]);
-  const [searchState, setSearchState] = useState<SearchState>("idle");
+  // Even a late response from an earlier reading pass must never render for one frame.
+  const scope = JSON.stringify([searchScope, searchableChapters]);
+  const [search, setSearch] = useState<{ scope: string; state: SearchState; results?: ReaderSearchResult[] }>();
+  const searchState = search?.scope === scope ? search.state : "idle";
+  const results = search?.scope === scope ? search.results ?? [] : [];
   const [view, setView] = useState<"contents" | "search">("contents");
   const searchRequest = useRef(0);
 
@@ -123,8 +132,13 @@ export function ReaderNavigation({
     () => () => {
       searchRequest.current += 1;
     },
-    [],
+    [scope],
   );
+
+  useEffect(() => setSearch(undefined), [scope]);
+  useEffect(() => {
+    if (open && view === "search") onSearchOpen?.();
+  }, [open, view, onSearchOpen]);
 
   // Open a long contents list at the reader's place without moving keyboard focus.
   useEffect(() => {
@@ -138,16 +152,14 @@ export function ReaderNavigation({
     const value = query.trim();
     if (value.length < 2 || searchableChapters < 1) return;
     const request = ++searchRequest.current;
-    setSearchState("searching");
+    setSearch({ scope, state: "searching" });
     try {
       const found = await onSearch(value);
       if (request !== searchRequest.current) return;
-      setResults(found);
-      setSearchState("done");
+      setSearch({ scope, state: "done", results: found.filter(hit => hit.atom >= 0 && hit.atom < searchableChapters) });
     } catch {
       if (request !== searchRequest.current) return;
-      setResults([]);
-      setSearchState("error");
+      setSearch({ scope, state: "error" });
     }
   };
 
@@ -253,8 +265,7 @@ export function ReaderNavigation({
                 onChange={(event) => {
                   searchRequest.current += 1;
                   setQuery(event.currentTarget.value);
-                  setResults([]);
-                  setSearchState("idle");
+                  setSearch(undefined);
                 }}
               />
               <Button
@@ -272,7 +283,7 @@ export function ReaderNavigation({
             </div>
           </form>
           <p className="navigation-status" role="status" aria-live="polite">
-            {searchableChapters < 1
+            {searchUnavailable ? "Search is temporarily unavailable." : searchableChapters < 1
               ? "Search becomes available after you finish a chapter."
               : searchState === "searching"
                 ? "Searching the pages you have read…"
