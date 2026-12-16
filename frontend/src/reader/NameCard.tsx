@@ -88,6 +88,8 @@ export function NameCard({
   const met = detail?.first_seen ?? person.revealed_at;
   const ties = (detail?.ties ?? []).slice(0, 3);
   const short = calledAs || (name.split(/\s+/)[0] ?? name);
+  const type = detail?.type ?? person.type;
+  const isPerson = !type || type === "character";
 
   return (
     <div
@@ -100,13 +102,13 @@ export function NameCard({
     >
       <div className="name-card-heading">
         <h2 className="name-card-name">{name}</h2>
-        <button type="button" className="plain icon-button" aria-label="Close character card" onClick={onClose}>
+        <button type="button" className="plain icon-button" aria-label={isPerson ? "Close character card" : "Close card"} onClick={onClose}>
           <Icon name="close" size={18} />
         </button>
       </div>
       <p className="name-card-met">
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
-        You met them in chapter {met}.
+        {isPerson ? `You met them in chapter ${met}.` : `First came up in chapter ${met}.`}
       </p>
       {ties.length > 0 && (
         <ul className="name-card-ties" aria-label={`People connected to ${short}`}>
@@ -118,7 +120,7 @@ export function NameCard({
           ))}
         </ul>
       )}
-      {sceneLookup && <LastScene key={sceneLookup.scope + person.entity_id} person={person.entity_id} lookup={sceneLookup} />}
+      {sceneLookup && <LastScene key={sceneLookup.scope + person.entity_id} person={person.entity_id} kind={type} lookup={sceneLookup} />}
       <div className="name-card-actions">
         <button type="button" className="name-card-ask" onClick={() => onAsk(name)}>
           {/\s/.test(short) ? "Ask Mothli" : `Ask Mothli about ${short}`}

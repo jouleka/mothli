@@ -72,6 +72,41 @@ def test_last_scene_in_the_local_reader_uses_its_own_verified_source(env):
     assert found.json()["scene"]["atom"] == 1
 
 
+def test_the_story_atlas_routes_in_the_local_reader(env):
+    """ADR 0063 locally: the listing, the encounter history (alone and together) and the name
+    search, over the chapters this position-only book authorizes; an unknown id or book 404, a
+    changed reading pass 409, and chapter 3 (not read) never searched."""
+    client, book, app, _ = env
+    app.state.settings.reader_read_map = False
+    listed = client.get(f"/api/books/{book}/entities", params={"bookmark": 99}).json()
+    assert listed["as_of_chapter"] == 2
+    ids = {row["name"]: row["entity_id"] for row in listed["entities"]}
+    assert {row["type"] for row in listed["entities"]} == {"character"} and "Corvus" not in ids
+    assert [row["name"] for row in client.get(f"/api/books/{book}/entities",
+                                              params={"bookmark": 1}).json()["entities"]] == [
+        "Aldric"]
+    anchor = {"atom": 3, "quote": "Chapter III", "prefix": "", "cfi": "place", "position_epoch": 0}
+    path = f"/api/books/{book}/character/{ids['Aldric']}/encounters"
+    alone = client.post(path, json={"anchor": anchor}).json()
+    assert [(row["atom"], row["mentions"]) for row in alone["chapters"]] == [(2, 12), (1, 12)]
+    assert alone["first"]["atom"] == 1 and alone["next"] is None
+    both = client.post(path, json={"anchor": anchor, "together": ids["Berenice"]}).json()
+    assert [row["atom"] for row in both["chapters"]] == [2] and both["first"]["atom"] == 2
+    found = client.post(f"/api/books/{book}/mentions", json={"anchor": anchor, "query": "Aldrik"})
+    assert found.json()["matched"] == ["Aldric"]
+    assert client.post(f"/api/books/{book}/mentions",
+                       json={"anchor": anchor, "query": "Corvus"}).json()["matched"] == []
+    assert client.post(path, json={"anchor": anchor, "together": 999999}).status_code == 404
+    assert client.post(f"/api/books/{book}/character/999999/encounters",
+                       json={"anchor": anchor}).status_code == 404
+    assert client.post("/api/books/nope/mentions",
+                       json={"anchor": anchor, "query": "Aldric"}).status_code == 404
+    moved = {**anchor, "position_epoch": 5}
+    assert client.post(path, json={"anchor": moved}).status_code == 409
+    assert client.post(f"/api/books/{book}/mentions",
+                       json={"anchor": moved, "query": "Aldric"}).status_code == 409
+
+
 def test_graph_coalesces_legacy_honorific_duplicates_without_losing_relationships(env):
     c, bid, app, _ = env
     with app.state.store.book(bid) as mem:

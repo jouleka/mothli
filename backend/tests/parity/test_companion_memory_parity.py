@@ -235,6 +235,13 @@ def _view(mem, bookmark) -> dict:
                      for row in view.timeline()],
         "chapters": [(row["chapter_key"], row["revealed_at"], row["title"],
                       row["part_label"] or None) for row in view.chapters()],
+        # ADR 0063 (migration 0062): who takes part in what, from either memory.
+        "participants": sorted((row["summary"], sorted(
+            (person["canonical_name"], person["type"])
+            for person in view.participants_of(row["event_id"]))) for row in view.timeline()),
+        "events_for": {row["canonical_name"]: sorted(
+            (event["revealed_at"], event["summary"]) for event in view.events_for(row["entity_id"]))
+            for kind in by_type for row in view.entities_of_type(kind)},
     }
 
 
@@ -571,6 +578,9 @@ MALFORMED = [
     {"completed": [{"key": "ch1", "ordinal": -1}]},
     {"themes": None},
     {"events": ["not a row"]},
+    {"events": [{"id": "v1", "revealed_at": 1, "invalid_at": None, "order_idx": 0,
+                 "summary": "Rose sings.", "kind": None, "live": True,
+                 "participants": [{"id": 1, "revealed_at": 1}]}]},
 ]
 
 
@@ -620,6 +630,34 @@ def test_a_well_formed_snapshot_answers_and_refuses_a_malformed_counter():
         StoryMemorySnapshot(_payload(content_language="EN_us")).content_language()
     with pytest.raises(AttributeError):
         memory._completed = {}
+
+
+def test_participants_are_bounded_by_the_view_and_a_door_from_before_0062_hands_none():
+    """The break it catches (ADR 0063): a participation revealed after the chapter a screen is
+    shown as of, or of someone not met by then or gone, handed to it; or a door that answers without
+    participants (before migration 0062) refused instead of read as having none."""
+    event = {"id": "v1", "revealed_at": 1, "invalid_at": None, "order_idx": 0,
+             "summary": "Rose sings.", "kind": None, "live": True}
+    thorn = {**_payload()["entities"][0], "id": "e2", "name": "Thorn", "revealed_at": 2}
+    wren = {**_payload()["entities"][0], "id": "e3", "name": "Wren", "invalid_at": 3}
+    older = StoryMemorySnapshot(_payload(events=[event])).view(5)
+    assert older.participants_of("v1") == [] and older.events_for("e1") == []
+    memory = StoryMemorySnapshot(_payload(
+        entities=[*_payload()["entities"], thorn, wren],
+        events=[{**event, "participants": [{"id": "e1", "revealed_at": 1},
+                                           {"id": "e2", "revealed_at": 3},
+                                           {"id": "e3", "revealed_at": 1}]}]))
+    assert [person["canonical_name"] for person in memory.view(1).participants_of("v1")] == [
+        "Rose", "Wren"]
+    assert [person["canonical_name"] for person in memory.view(2).participants_of("v1")] == [
+        "Rose", "Wren"]
+    assert [person["canonical_name"] for person in memory.view(3).participants_of("v1")] == [
+        "Rose", "Thorn"]                                    # Wren is gone from chapter 3
+    assert [row["summary"] for row in memory.view(2).events_for("e3")] == ["Rose sings."]
+    assert memory.view(3).events_for("e3") == []
+    assert memory.view(2).events_for("e2") == []
+    assert [row["summary"] for row in memory.view(3).events_for("e2")] == ["Rose sings."]
+    assert memory.view(0).participants_of("v1") == [] and memory.view(0).events_for("e1") == []
 
 
 def test_a_failed_load_stops_the_reply_inside_the_unchanged_checks(monkeypatch):

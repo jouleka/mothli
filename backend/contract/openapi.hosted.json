@@ -483,6 +483,47 @@
         "title": "ConversationMessage",
         "type": "object"
       },
+      "EncountersRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          },
+          "before": {
+            "anyOf": [
+              {
+                "maximum": 2147483647.0,
+                "minimum": 1.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Before"
+          },
+          "together": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "maxLength": 64,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Together"
+          }
+        },
+        "required": [
+          "anchor"
+        ],
+        "title": "EncountersRequest",
+        "type": "object"
+      },
       "EndingOut": {
         "properties": {
           "ends": {
@@ -777,6 +818,39 @@
           "devices"
         ],
         "title": "Linked",
+        "type": "object"
+      },
+      "MentionsRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          },
+          "before": {
+            "anyOf": [
+              {
+                "maximum": 2147483647.0,
+                "minimum": 1.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Before"
+          },
+          "query": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "anchor",
+          "query"
+        ],
+        "title": "MentionsRequest",
         "type": "object"
       },
       "NativeSession": {
@@ -4065,6 +4139,66 @@
         ]
       }
     },
+    "/api/books/{book_id}/character/{entity_id}/encounters": {
+      "post": {
+        "operationId": "story_character_encounters_api_books__book_id__character__entity_id__encounters_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "entity_id",
+            "required": true,
+            "schema": {
+              "title": "Entity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EncountersRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Character Encounters",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/books/{book_id}/character/{entity_id}/last-scene": {
       "post": {
         "operationId": "story_character_last_scene_api_books__book_id__character__entity_id__last_scene_post",
@@ -4236,6 +4370,66 @@
           }
         },
         "summary": "Book Cover",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/entities": {
+      "get": {
+        "operationId": "story_entities_api_books__book_id__entities_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "explicit bookmark; clamped to the reader's place",
+            "in": "query",
+            "name": "bookmark",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "explicit bookmark; clamped to the reader's place",
+              "title": "Bookmark"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Entities",
         "tags": [
           "hosted-library"
         ]
@@ -4675,6 +4869,57 @@
           }
         },
         "summary": "Export Reader Marks",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/mentions": {
+      "post": {
+        "operationId": "story_mentions_api_books__book_id__mentions_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MentionsRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Mentions",
         "tags": [
           "hosted-library"
         ]

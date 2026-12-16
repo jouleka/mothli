@@ -27,7 +27,7 @@ def fold_accents(value):
     for char in unicodedata.normalize("NFD", text):
         if not unicodedata.combining(char):
             base = char
-        elif "LATIN" in unicodedata.name(base, ""):
+        elif base and "LATIN" in unicodedata.name(base, ""):
             continue
         kept.append(char)
     return unicodedata.normalize("NFC", "".join(kept))

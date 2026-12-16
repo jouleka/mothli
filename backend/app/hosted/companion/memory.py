@@ -24,7 +24,8 @@ offering exactly the calls those modules make, with the local semantics:
 - for the screens (``app.memory_views``, through ``ContentSnapshot``, which leaves out the
   chapters that are not part of the book proper as the local ``ContentMemory`` does):
   ``view(bm).relationships``, ``current_state`` and ``bio``, with the parity suite's predicates
-  for edges and entity state; an end (``invalid_at``) is never handed out.
+  for edges and entity state; an end (``invalid_at``) is never handed out; and, from migration
+  0062 (ADR 0063), ``participants_of`` and ``events_for`` with the local semantics.
 
 Loading is one call of the door in one short transaction, so every table is read at one moment (a
 receipt can never be seen without the rows published before it). One store is built per request;
@@ -170,7 +171,11 @@ class StoryMemorySnapshot:
              "invalid_at": _optional_ordinal(row["invalid_at"]),
              "order_idx": _ordinal(row["order_idx"], positive=False),
              "summary": _text(row["summary"]), "kind": _text(row["kind"], optional=True),
-             "live": _flag(row["live"])}
+             "live": _flag(row["live"]),
+             # Migration 0062 (ADR 0063); a door from before it hands none.
+             "participants": tuple(
+                 (_text(taking["id"]), _ordinal(taking["revealed_at"]))
+                 for taking in _rows(row.get("participants", [])))}
             for row in _rows(payload["events"]))
         values["_summaries"] = _frozen(
             {"kind": _text(row["kind"]), "summary": _text(row["summary"]),
@@ -350,8 +355,7 @@ class SnapshotView:
 
     def bio(self, entity_id):
         """A visible entity's identity at the bookmark, or None: the fields of the local ``bio``
-        that a person's card reads (not ``appears_in_events``: the snapshot loads no event
-        participants, and nothing hosted asks for them)."""
+        that a person's card reads (not ``appears_in_events``, which nothing hosted asks for)."""
         entity = next((row for row in self._visible_entities() if row["entity_id"] == entity_id),
                       None)
         if entity is None:
@@ -372,13 +376,36 @@ class SnapshotView:
         return [{key: row[key] for key in ("chapter_key", "revealed_at", "summary")}
                 for row in _ordered(rows, "revealed_at")]
 
-    def timeline(self):
+    def _live_events(self):
         bookmark = self.bookmark
-        rows = [row for row in self._memory._events
+        return [row for row in self._memory._events
                 if self._shown(row) and row["live"] and _valid(row, bookmark)]
+
+    def timeline(self):
         return [{key: row[key] for key in ("event_id", "revealed_at", "order_idx", "summary",
                                             "kind")}
-                for row in _ordered(rows, "revealed_at", "order_idx")]
+                for row in _ordered(self._live_events(), "revealed_at", "order_idx")]
+
+    def participants_of(self, event_id):
+        """The visible entities taking part in a visible event, as locally: each participation
+        revealed by the bookmark."""
+        event = next((row for row in self._live_events() if row["event_id"] == event_id), None)
+        taking = {entity for entity, revealed_at in (event["participants"] if event else ())
+                  if revealed_at <= self.bookmark}
+        rows = [row for row in self._visible_entities() if row["entity_id"] in taking]
+        return [{key: row[key] for key in ("entity_id", "canonical_name", "type")}
+                for row in _ordered(rows, "revealed_at")]
+
+    def events_for(self, entity_id):
+        """The visible events a visible entity takes part in, as locally: each participation
+        revealed by the bookmark."""
+        if entity_id not in {row["entity_id"] for row in self._visible_entities()}:
+            return []
+        rows = [row for row in self._live_events()
+                if any(entity == entity_id and revealed_at <= self.bookmark
+                       for entity, revealed_at in row["participants"])]
+        return [{key: row[key] for key in ("event_id", "revealed_at", "summary")}
+                for row in _ordered(rows, "revealed_at")]
 
 
 class ContentSnapshot:

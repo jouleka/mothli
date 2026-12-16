@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { applyReaderPreferences, type ReaderPreferences } from "./readerPreferences";
-import type { LocatedScene } from "./LastScene";
+import type { CharacterScene } from "../api";
+import type { LocatedScene, SceneTrail } from "./LastScene";
 
 type Target = { index: number; anchor(doc: Document): Range };
 type Preview = HTMLElement & {
@@ -11,13 +12,44 @@ type Preview = HTMLElement & {
 };
 
 /** A temporary reader with its own renderer. The original EPUB view stays on its exact CFI.
- * No relocation, annotation, read-map, or history handler from the main reader is attached. */
-export function ScenePage({ result, file, preferences, onBack }: {
+ * No relocation, annotation, read-map, or history handler from the main reader is attached.
+ * Opened from a list (`trail`), "Earlier" and "Later" step through its scenes in this same
+ * temporary reader. */
+export function ScenePage({ result: opened, file, preferences, onBack, trail: openedTrail, locate }: {
   result: LocatedScene; file: File; preferences: ReaderPreferences; onBack(): void;
+  trail?: SceneTrail; locate?(scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene>;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const holder = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "failed">("loading");
+  const [result, setResult] = useState(opened);
+  const [trail, setTrail] = useState(openedTrail);
+  const stepping = useRef<AbortController | null>(null);
+  const steps = { earlier: useRef<HTMLButtonElement>(null), later: useRef<HTMLButtonElement>(null) };
+  useEffect(() => () => stepping.current?.abort(), []);
+  const hasEarlier = (at: SceneTrail) => at.at < at.scenes.length - 1 || at.more != null;
+  const step = async (by: 1 | -1) => {
+    if (!trail || !locate) return;
+    stepping.current?.abort();
+    const controller = new AbortController();
+    stepping.current = controller;
+    let next: SceneTrail = { ...trail, at: trail.at + by };
+    if (next.at >= next.scenes.length && next.more) {
+      const page = await next.more().catch(() => ({ scenes: [], more: null }));
+      next = { scenes: [...next.scenes, ...page.scenes], more: page.more, at: next.at };
+    }
+    if (controller.signal.aborted) return;
+    if (next.at < 0 || next.at >= next.scenes.length) next = { ...next, at: trail.at };
+    else {
+      const located = await locate(next.scenes[next.at], controller.signal).catch(() => null);
+      if (!located || controller.signal.aborted) return;
+      setResult(located);
+    }
+    setTrail(next);
+    // At an end of the list, focus goes to the way that still leads somewhere.
+    if (by === 1 ? !hasEarlier(next) : next.at === 0)
+      requestAnimationFrame(() => (by === 1 ? steps.later : steps.earlier).current?.focus());
+  };
   useEffect(() => {
     const modal = dialog.current!;
     modal.showModal();
@@ -25,6 +57,7 @@ export function ScenePage({ result, file, preferences, onBack }: {
   }, []);
   useEffect(() => {
     let disposed = false;
+    setStatus("loading");
     const host = holder.current!;
     // The preview has no page-turn controls. Mouse, touch and keyboard stay in the dialog.
     host.inert = true;
@@ -58,7 +91,10 @@ export function ScenePage({ result, file, preferences, onBack }: {
         const passage = doc.createElementNS("http://www.w3.org/1999/xhtml", "p");
         const name = doc.createTextNode(scene.name);
         passage.append(scene.before, name, scene.after);
-        doc.body.replaceChildren(passage);
+        // Put in first, then the rest taken out: the paginator measures a live range over the
+        // body's children, which emptying the body would collapse (a page of no width).
+        doc.body.prepend(passage);
+        while (passage.nextSibling) passage.nextSibling.remove();
         const selected = doc.createRange();
         selected.selectNodeContents(name);
         return selected;
@@ -78,6 +114,10 @@ export function ScenePage({ result, file, preferences, onBack }: {
     onCancel={(event) => { event.preventDefault(); onBack(); }}>
     <header><h2 id="scene-title">{result.label}</h2>
       <button type="button" autoFocus onClick={onBack}>Back to my place</button></header>
+    {trail && locate && <div className="scene-steps">
+      <button type="button" ref={steps.earlier} disabled={!hasEarlier(trail)} onClick={() => void step(1)}>Earlier</button>
+      <button type="button" ref={steps.later} disabled={trail.at <= 0} onClick={() => void step(-1)}>Later</button>
+    </div>}
     {status === "loading" && <p role="status">Opening the scene…</p>}
     {status === "failed" && <p role="status">I couldn’t open the original page. Here’s the passage you read.</p>}
     {status !== "loading" && <blockquote className={status === "ready" ? "sr-only" : undefined}>{result.scene.before}<mark>{result.scene.name}</mark>{result.scene.after}</blockquote>}

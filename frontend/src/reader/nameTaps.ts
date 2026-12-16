@@ -26,20 +26,26 @@ function tappable(name: string) {
   return name.length >= 3 && /^\p{Lu}/u.test(name);
 }
 
-export function buildNameMatcher(people: GraphNode[]): NameMatcher {
+/** People first; then places, groups and things, which never take or cancel a name a person
+ * owns (or that two people share). */
+export function buildNameMatcher(cast: GraphNode[]): NameMatcher {
   const owner = new Map<string, EntityId>();
   const ambiguous = new Set<string>();
-  for (const person of people) {
-    if (person.type && person.type !== "character") continue;
-    for (const raw of [person.canonical_name, ...(person.aliases ?? [])]) {
-      const name = clean(raw ?? "");
-      if (!tappable(name) || ambiguous.has(name)) continue;
-      const known = owner.get(name);
-      if (known != null && known !== person.entity_id) {
-        owner.delete(name);
-        ambiguous.add(name);
-      } else owner.set(name, person.entity_id);
+  let people = new Set<string>();
+  for (const pass of [true, false]) {
+    for (const entry of cast) {
+      if ((!entry.type || entry.type === "character") !== pass) continue;
+      for (const raw of [entry.canonical_name, ...(entry.aliases ?? [])]) {
+        const name = clean(raw ?? "");
+        if (!tappable(name) || ambiguous.has(name) || people.has(name)) continue;
+        const known = owner.get(name);
+        if (known != null && known !== entry.entity_id) {
+          owner.delete(name);
+          ambiguous.add(name);
+        } else owner.set(name, entry.entity_id);
+      }
     }
+    people = new Set([...owner.keys(), ...ambiguous]);
   }
   if (!owner.size) return { pattern: null, owner };
   const names = [...owner.keys()].sort((a, b) => b.length - a.length);

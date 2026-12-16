@@ -42,9 +42,16 @@ describe("finding known names in book text", () => {
     expect(found("Dmitri Karamazov spoke.")).toEqual([["Dmitri Karamazov", 2]]);
   });
 
-  test("ignores lowercase aliases, very short names and non-people", () => {
-    expect(found("the captain lived in Skotoprigonyevsk")).toEqual([]);
+  test("ignores lowercase aliases and very short names", () => {
+    expect(found("the captain lived in Skotoprigonyevsk")).toEqual([["Skotoprigonyevsk", 5]]);
     expect(findNames("Al and Bo", buildNameMatcher([person(9, "Al", ["Bo"])]))).toEqual([]);
+  });
+
+  test("places, groups and things never take or cancel a name a person owns", () => {
+    const matcher = buildNameMatcher([person(6, "Alyosha", ["Karamazov"], "place"), ...cast,
+      person(7, "Snegiryov House", ["The House"], "place"), person(8, "The House", [], "object")]);
+    const spans = (text: string) => findNames(text, matcher).map((span) => [text.slice(span.start, span.end), span.entityId]);
+    expect(spans("Alyosha, Karamazov, Snegiryov House, The House")).toEqual([["Alyosha", 1], ["Snegiryov House", 7]]);
   });
 
   test("a name broken across a line still matches", () => {

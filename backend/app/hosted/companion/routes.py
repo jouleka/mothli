@@ -66,6 +66,8 @@ from app.ingest.manifest import AtomSetMismatch
 from app.memory_views import (
     character_payload,
     clamp,
+    entities_payload,
+    entity_roster,
     graph_payload,
     ingest_payload,
     notes_payload,
@@ -82,6 +84,13 @@ from app.read_map import (
 )
 from app.reader_place import skipped_before
 from app.recollections import listed
+from app.story_index import (
+    EncountersRequest,
+    MentionsRequest,
+    encounter_cast,
+    lookup_encounters,
+    lookup_mentions,
+)
 from app.stream_conversation import stream_read_prefix
 
 router = APIRouter(prefix="/api/books/{book_id}", tags=["hosted-library"])
@@ -500,14 +509,67 @@ def story_character_last_scene(book_id: uuid.UUID, entity_id: str, body: ReadAnc
                                owner_id: OwnerId = Depends(_writer_mothli)):
     book = str(book_id)
     _state, memory, place, durable, _job = _remembered(request, owner_id, book)
-    people = graph_payload(memory, clamp(body.atom, place, durable))["characters"]
+    roster = entity_roster(memory, clamp(body.atom, place, durable))
     catalog, source, settings = _bound(request, owner_id)
     try:
-        return lookup_scene(book, body, people, entity_id, catalog, settings, source)
+        return lookup_scene(book, body, roster, entity_id, catalog, settings, source)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     except LookupError as exc:
         raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
+
+
+@router.get("/entities")
+def story_entities(book_id: uuid.UUID, request: Request, bookmark: int | None = _BOOKMARK,
+                   owner_id: OwnerId = Depends(_mothli)):
+    """The people, places, groups and things met so far: the local ``/entities``."""
+    _state, memory, place, durable, _job = _remembered(request, owner_id, str(book_id))
+    return entities_payload(memory, clamp(bookmark, place, durable))
+
+
+def _entity(value):
+    """A path or body id as the door hands ids, or the given text (no one's id)."""
+    try:
+        return str(uuid.UUID(str(value)))
+    except ValueError:
+        return str(value)
+
+
+@router.post("/character/{entity_id}/encounters")
+def story_character_encounters(book_id: uuid.UUID, entity_id: str, body: EncountersRequest,
+                               request: Request, owner_id: OwnerId = Depends(_writer_mothli)):
+    """Where the pages read name someone or something, chapter by chapter: the local
+    ``/encounters``."""
+    book = str(book_id)
+    _state, memory, place, durable, _job = _remembered(request, owner_id, book)
+    catalog, source, settings = _bound(request, owner_id)
+    try:
+        together = None if body.together is None else _entity(body.together)
+        cast = encounter_cast(memory, clamp(body.anchor.atom, place, durable),
+                              _entity(entity_id), together)
+        return lookup_encounters(book, body, cast, catalog, settings, source)
+    except CompanionDatabaseBusy as exc:
+        raise _busy(exc) from exc
+    except LookupError as exc:
+        raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
+
+
+@router.post("/mentions")
+def story_mentions(book_id: uuid.UUID, body: MentionsRequest, request: Request,
+                   owner_id: OwnerId = Depends(_writer_mothli)):
+    """Where the pages read name a name that has no card: the local ``/mentions``. Only the
+    book's text the reader has read is looked at; story memory is not."""
+    catalog, source, settings = _bound(request, owner_id)
+    try:
+        return lookup_mentions(str(book_id), body, catalog, settings, source)
+    except CompanionDatabaseBusy as exc:
+        raise _busy(exc) from exc
+    except LookupError as exc:
+        raise HTTPException(404, "unknown book") from exc
     except ValueError as exc:
         raise HTTPException(409, "reading position could not be verified") from exc
 

@@ -10,3 +10,4 @@ export * from "./keptQuestion";
 export * from "./bookChat";
 export * from "./homeChat";
 export * from "./bookEndNote";
+export * from "./storySearch";

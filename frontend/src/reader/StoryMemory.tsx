@@ -1,10 +1,11 @@
-import { LastScene, type SceneLookup } from "./LastScene";
+import { LastScene, type SceneChapter, type SceneList, type SceneLookup, type SceneTrail } from "./LastScene";
 /** Mothli's memory, made visible: the people you've met and the story so far. Everything here is
  * served by bookmark-clamped routes (graph, character, notes, catch-me-up), so nothing past the
  * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { api, type ChapterNote, type Character, type EntityId, type GraphNode } from "../api";
-import { Icon } from "../ui/Icon";
+import { api, type ChapterNote, type Character, type CharacterScene, type EntityId, type StoryEntity } from "../api";
+import { searchEntities, shortName, STORY_KINDS } from "../companion/storySearch";
+import { Icon, type IconName } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 
 const TONES = ["wing", "moss", "dusk", "rose", "sky"] as const;
@@ -33,10 +34,6 @@ export function titleWords(title: string) {
   const rest = title.replace(NAMED_CHAPTER, "").trim();
   return rest || title.trim();
 }
-export function shortName(name: string) {
-  return name.split(/\s+/)[0] ?? name;
-}
-
 export function PersonAvatar({ id, name, size = 40 }: { id: EntityId; name: string; size?: number }) {
   return (
     <span
@@ -45,6 +42,23 @@ export function PersonAvatar({ id, name, size = 40 }: { id: EntityId; name: stri
       aria-hidden="true"
     >
       {initials(name)}
+    </span>
+  );
+}
+
+const KIND_ICON: Record<string, IconName> = { place: "pin", faction: "banner", object: "key" };
+const isPerson = (type?: string | null) => !type || type === "character";
+/** What to ask Mothli about a name: people as always, anything else by name. */
+export function remindPrompt(name: string, type?: string | null) {
+  return isPerson(type) ? `Remind me who ${name} is.` : `Remind me about ${name}.`;
+}
+
+/** A person's initials, or a place's, group's or thing's glyph in the same round. */
+export function EntityAvatar({ id, name, type, size = 40 }: { id: EntityId; name: string; type?: string | null; size?: number }) {
+  if (isPerson(type)) return <PersonAvatar id={id} name={name} size={size} />;
+  return (
+    <span className={`memory-avatar memory-avatar--${toneFor(id)}`} style={{ width: size, height: size }} aria-hidden="true">
+      <Icon name={KIND_ICON[type ?? ""] ?? "pin"} size={Math.round(size * 0.5)} />
     </span>
   );
 }
@@ -108,6 +122,191 @@ function isBehind(asOf: number | null, place: number | undefined) {
   return asOf != null && place != null && asOf < place;
 }
 
+const LOOKING = "Looking through your earlier pages…";
+const NOT_CHECKED = "I couldn’t check your place. Try again.";
+const named = (count: number) => (count === 1 ? "named once" : `named ${count} times`);
+/** Latest first, as the list reads; a chapter's last mention before its first. */
+const trailOf = (chapters: SceneChapter[]) => chapters.flatMap((chapter) => [...chapter.scenes].reverse());
+
+/** Chapters of a name's appearances on the read pages, latest first, a page at a time. A row opens
+ * its scene, and the scene page can step on through the list. A request no longer wanted is
+ * stopped. Notes are shown only from chapters up to the bookmark. */
+function SceneChapters({ load, lookup, bookmark, empty }: {
+  load: (signal: AbortSignal, before: number | null) => Promise<SceneList>;
+  lookup: SceneLookup;
+  bookmark: number;
+  empty: string;
+}) {
+  const [chapters, setChapters] = useState<SceneChapter[]>([]);
+  const [next, setNext] = useState<number | null>(null);
+  const [status, setStatus] = useState(LOOKING);
+  const request = useRef<AbortController | null>(null);
+  const opening = useRef<AbortController | null>(null);
+
+  const page = async (before: number | null): Promise<SceneList & { failed?: boolean }> => {
+    request.current?.abort();
+    const controller = new AbortController();
+    request.current = controller;
+    setStatus(LOOKING);
+    try {
+      const found = await load(controller.signal, before);
+      if (controller.signal.aborted) return { chapters: [], next: null };
+      const shown = found.chapters.filter((chapter) => chapter.scenes.length > 0).map((chapter) =>
+        chapter.events && chapter.atom > bookmark ? { ...chapter, events: [] } : chapter);
+      setChapters((old) => (before == null ? shown : [...old, ...shown]));
+      setNext(found.next);
+      setStatus(before == null && !shown.length ? empty : "");
+      return { chapters: shown, next: found.next };
+    } catch {
+      if (!controller.signal.aborted) setStatus(NOT_CHECKED);
+      return { chapters: [], next: null, failed: true };
+    }
+  };
+  // The scene page's "Earlier" past the end of what is loaded: the list's next page, here too.
+  const more = (before: number | null): SceneTrail["more"] => before == null ? null : async () => {
+    const found = await page(before);
+    return { scenes: trailOf(found.chapters), more: more(found.failed ? before : found.next) };
+  };
+  useEffect(() => {
+    void page(null);
+    return () => {
+      request.current?.abort();
+      opening.current?.abort();
+    };
+  }, []); // once: each list is keyed by what it shows
+
+  const open = async (chapter: SceneChapter) => {
+    opening.current?.abort();
+    const controller = new AbortController();
+    opening.current = controller;
+    const scenes = trailOf(chapters);
+    try {
+      const located = await lookup.locate!(chapter.scenes[0], controller.signal);
+      if (!controller.signal.aborted) lookup.open(located, { scenes, at: scenes.indexOf(chapter.scenes[0]), more: more(next) });
+    } catch {
+      if (!controller.signal.aborted) setStatus(NOT_CHECKED);
+    }
+  };
+
+  return (
+    <>
+      {chapters.length > 0 && (
+        <ol className={`memory-scenes${chapters.some((chapter) => chapter.events) ? "" : " is-plain"}`}>
+          {chapters.map((chapter) => {
+            const noted = chapter.events?.[0];
+            return (
+              <li key={chapter.atom}>
+                <button type="button" onClick={() => void open(chapter)}>
+                  {chapter.events && <span className={`memory-mark${noted ? " is-noted" : ""}`} aria-hidden="true" />}
+                  <span className="memory-scene-head">{chapter.label} · {named(chapter.mentions)}</span>
+                  <span className="memory-scene-quote">{chapter.scenes[0].quote}</span>
+                  {noted && <span className="memory-scene-note"><span className="sr-only">In my notes: </span>{noted}</span>}
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+      )}
+      {status && <p className="memory-scene-status" role="status">{status}</p>}
+      {status !== LOOKING && next != null && <button type="button" className="plain" onClick={() => void page(next)}>Show earlier</button>}
+    </>
+  );
+}
+
+type Met = { entity_id: EntityId; name: string };
+
+/** "Earlier appearances": every chapter that names this entry on the read pages, or with
+ * "Together with…" the pages that name it and one person the reader has met. */
+function EncounterHistory({ entity, name, people, bookmark, lookup, onFirst }: {
+  entity: EntityId; name: string; people: Met[]; bookmark: number; lookup: SceneLookup;
+  onFirst: (scene: CharacterScene | null) => void;
+}) {
+  const [together, setTogether] = useState<Met | null>(null);
+  const [picking, setPicking] = useState(false);
+  const [query, setQuery] = useState("");
+  const choices = (query.trim() ? searchEntities(people, query).map((match) => match.entity) : people).slice(0, 8);
+  // Switching between the two lists, focus stays on the control that switches back.
+  const switcher = useRef<HTMLButtonElement>(null);
+  const switched = useRef(false);
+  useEffect(() => {
+    if (switched.current) switcher.current?.focus();
+  }, [together]);
+  const choose = (person: Met | null) => {
+    switched.current = true;
+    setTogether(person);
+    setPicking(false);
+    setQuery("");
+  };
+  return (
+    <section className="memory-history" aria-label="Earlier appearances">
+      {together ? (
+        <>
+          <p className="memory-history-title">Pages that name both {name} and {together.name}</p>
+          <button type="button" className="plain" ref={switcher} onClick={() => choose(null)}>Back to all appearances</button>
+        </>
+      ) : people.length > 0 && (
+        <button type="button" className="plain" ref={switcher} aria-expanded={picking} onClick={() => setPicking(!picking)}>Together with…</button>
+      )}
+      {picking && !together && (
+        <div className="memory-together">
+          <MemorySearch label="Find a person" value={query} onChange={setQuery} />
+          <div className="memory-chips" role="group" aria-label="People you’ve met">
+            {choices.map((person) => (
+              <button type="button" key={person.entity_id} onClick={() => choose(person)}>
+                <PersonAvatar id={person.entity_id} name={person.name} size={20} />
+                {person.name}
+              </button>
+            ))}
+          </div>
+          {choices.length === 0 && <p className="memory-scene-status">Nobody by that name yet.</p>}
+        </div>
+      )}
+      <SceneChapters
+        key={together ? String(together.entity_id) : ""}
+        lookup={lookup}
+        bookmark={bookmark}
+        empty={together ? "I couldn’t find a page you’ve read that names both." : "I couldn’t find a clear earlier mention on your read pages."}
+        load={async (signal, before) => {
+          const found = await lookup.history!(entity, signal, { together: together?.entity_id ?? null, before });
+          if (!together && before == null && !signal.aborted) onFirst(found.first?.scene ?? null);
+          return found;
+        }}
+      />
+    </section>
+  );
+}
+
+/** A name with no card: Mothli offers to look for it on the pages the reader has read. */
+function ReadPages({ query, lookup, bookmark }: { query: string; lookup: SceneLookup; bookmark: number }) {
+  const [asked, setAsked] = useState(false);
+  const [matched, setMatched] = useState<string[]>([]);
+  return (
+    <div className="last-scene">
+      <p className="memory-intro lp-voice">I don’t have a card for “{query}” yet.</p>
+      {!asked ? (
+        <button type="button" className="plain" onClick={() => setAsked(true)}>Look through the pages I’ve read</button>
+      ) : (
+        <section className="memory-history" aria-label="On pages you’ve read">
+          {matched.length > 0 && <p className="memory-history-title">Mentions of “{matched.join(" ")}” on pages you’ve read</p>}
+          <SceneChapters
+            lookup={lookup}
+            bookmark={bookmark}
+            empty="I couldn’t find that name on the pages you’ve read."
+            load={async (signal, before) => {
+              const found = await lookup.mentions!(query.slice(0, 80), signal, { before });
+              if (before == null && !signal.aborted) setMatched(found.matched);
+              return found;
+            }}
+          />
+        </section>
+      )}
+    </div>
+  );
+}
+
+const KINDS = new Set<string>(STORY_KINDS.map((kind) => kind.type));
+const byMet = (a: StoryEntity, b: StoryEntity) => a.first_seen - b.first_seen || byId(a.entity_id, b.entity_id);
+
 export function PeoplePanel({
   bookId,
   bookmark,
@@ -126,31 +325,35 @@ export function PeoplePanel({
   /** Changes when more of the book has been extracted: fetch again, keeping what is shown. */
   refresh?: number;
   focusId?: EntityId | null;
-  onAsk: (name: string) => void;
+  onAsk: (name: string, type?: string) => void;
   sceneLookup?: SceneLookup;
 }) {
-  const [people, setPeople] = useState<GraphNode[] | null>(null);
+  const [entities, setEntities] = useState<StoryEntity[] | null>(null);
   const [asOf, setAsOf] = useState<number | null>(null);
   const [failed, setFailed] = useState(false);
   const [query, setQuery] = useState("");
+  const [kind, setKind] = useState("character");
   const [selected, setSelected] = useState<EntityId | null>(focusId ?? null);
   const [detail, setDetail] = useState<Character | null>(null);
   const [detailFailed, setDetailFailed] = useState(false);
+  const [first, setFirst] = useState<{ key: string; scene: CharacterScene } | null>(null);
   const behind = isBehind(asOf, place);
+  const firstOpening = useRef<AbortController | null>(null);
+  useEffect(() => () => firstOpening.current?.abort(), [selected]);
 
   useEffect(() => setSelected(focusId ?? null), [focusId]);
   const shownFor = useRef("");
   useEffect(() => {
     let live = true;
-    if (shownFor.current !== `${bookId}:${bookmark}`) setPeople(null);
+    if (shownFor.current !== `${bookId}:${bookmark}`) setEntities(null);
     shownFor.current = `${bookId}:${bookmark}`;
     setFailed(false);
     api
-      .graph(bookId, bookmark)
-      .then((graph) => {
-        if (live && graph.as_of_chapter <= bookmark) {
-          setPeople(graph.characters.filter((node) => node.revealed_at <= bookmark && (node.type === "character" || !node.type)));
-          setAsOf(graph.as_of_chapter);
+      .entities(bookId, bookmark)
+      .then((found) => {
+        if (live && found.as_of_chapter <= bookmark) {
+          setEntities(found.entities.filter((entry) => entry.first_seen <= bookmark && KINDS.has(entry.type)));
+          setAsOf(found.as_of_chapter);
         }
       })
       .catch(() => live && setFailed(true));
@@ -172,23 +375,35 @@ export function PeoplePanel({
     };
   }, [bookId, bookmark, selected]);
 
-  const filtered = useMemo(() => {
-    const needle = query.trim().toLowerCase();
-    const list = [...(people ?? [])].sort((a, b) => a.revealed_at - b.revealed_at || byId(a.entity_id, b.entity_id));
-    if (!needle) return list;
-    return list.filter((person) =>
-      [person.canonical_name, ...(person.aliases ?? [])].some((name) => name.toLowerCase().includes(needle)),
-    );
-  }, [people, query]);
+  const sorted = useMemo(() => [...(entities ?? [])].sort(byMet), [entities]);
+  const kinds = STORY_KINDS.filter((item) => sorted.some((entry) => entry.type === item.type));
+  const shownKind = kinds.find((item) => item.type === kind) ?? kinds[0];
+  const others = kinds.some((item) => item.type !== "character");
+  const matches = useMemo(() => searchEntities(sorted, query), [sorted, query]);
+  const people = sorted.filter((entry) => isPerson(entry.type));
 
   if (selected != null) {
-    const base = people?.find((person) => person.entity_id === selected);
-    const name = detail?.name ?? base?.canonical_name ?? "";
+    const base = entities?.find((entry) => entry.entity_id === selected);
+    const name = detail?.name ?? base?.name ?? "";
+    const type = detail?.type ?? base?.type;
+    const person = isPerson(type);
     const groups = new Map<string, Character["ties"]>();
     for (const tie of detail?.ties ?? []) {
       const label = groupLabel(tie.rel_type);
       groups.set(label, [...(groups.get(label) ?? []), tie]);
     }
+    const related = person ? [] : (detail?.related ?? []).filter((item) => people.some((entry) => entry.entity_id === item.entity_id));
+    const sceneKey = `${sceneLookup?.scope}|${selected}|${bookmark}`;
+    const firstScene = first?.key === sceneKey ? first.scene : null;
+    const met = (chapterName(detail?.first_seen ?? 0) ?? `chapter ${detail?.first_seen}`).toLowerCase();
+    const metLine = person ? `You met them in ${met}` : `First came up in ${met}`;
+    const openFirst = (scene: CharacterScene) => {
+      if (!sceneLookup?.locate) return;
+      firstOpening.current?.abort();
+      const controller = firstOpening.current = new AbortController();
+      sceneLookup.locate(scene, controller.signal)
+        .then((located) => { if (!controller.signal.aborted) sceneLookup.open(located); }, () => {});
+    };
     return (
       <div className="memory-pane memory-person">
         <button type="button" className="memory-back" onClick={() => setSelected(null)}>
@@ -202,20 +417,43 @@ export function PeoplePanel({
         ) : (
           <>
             <header className="memory-person-head">
-              <PersonAvatar id={detail.entity_id} name={name} size={64} />
+              <EntityAvatar id={detail.entity_id} name={name} type={type} size={64} />
               <div>
                 <h3 className="lp-voice">{name}</h3>
                 {detail.aliases.length > 0 && <p className="memory-aliases">Also called {detail.aliases.slice(0, 4).join(", ")}</p>}
-                <p className="memory-met">You met them in {(chapterName(detail.first_seen) ?? `chapter ${detail.first_seen}`).toLowerCase()}</p>
+                <p className="memory-met">
+                  {firstScene ? <button type="button" onClick={() => openFirst(firstScene)}>{metLine}</button> : metLine}
+                </p>
               </div>
             </header>
-            <button type="button" className="lp-lamp-button memory-ask" onClick={() => onAsk(name)}>
+            {!person && detail.note && <p className="memory-intro lp-voice">Last I noted: {detail.note}</p>}
+            <button type="button" className="lp-lamp-button memory-ask" onClick={() => onAsk(name, type)}>
               <Moth mood="curious" size={22} glow={false} />
-              Ask Mothli about {shortName(name)}
+              Ask Mothli about {person ? shortName(name) : name}
             </button>
-            {sceneLookup && <LastScene key={sceneLookup.scope + selected} person={selected} lookup={sceneLookup} />}
+            {sceneLookup && (
+              <LastScene key={sceneKey} person={selected} kind={type} lookup={sceneLookup}
+                earlier={sceneLookup.history && sceneLookup.locate && (
+                  <EncounterHistory entity={selected} name={name} bookmark={bookmark} lookup={sceneLookup}
+                    people={people.filter((entry) => entry.entity_id !== selected)}
+                    onFirst={(scene) => setFirst(scene && { key: sceneKey, scene })} />
+                )} />
+            )}
+            {related.length > 0 && (
+              <section className="memory-ties" aria-label="In my notes with">
+                <h4>In my notes with</h4>
+                <div className="memory-chips">
+                  {related.map((item) => (
+                    <button type="button" key={item.entity_id} onClick={() => setSelected(item.entity_id)}>
+                      <PersonAvatar id={item.entity_id} name={item.name} size={20} />
+                      {item.name}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
             {groups.size === 0 ? (
-              <p className="memory-empty-line">No connections yet. They may matter more later.</p>
+              person && <p className="memory-empty-line">No connections yet. They may matter more later.</p>
             ) : (
               [...groups.entries()].map(([label, ties]) => (
                 <section className="memory-ties" key={label} aria-label={label}>
@@ -243,30 +481,60 @@ export function PeoplePanel({
   }
 
   if (failed) return <MemoryState mood="sleepy">I couldn’t gather the cast right now. Try again in a moment.</MemoryState>;
-  if (!people) return <MemoryState mood="thinking">Gathering everyone you’ve met…</MemoryState>;
-  if (!people.length)
+  if (!entities) return <MemoryState mood="thinking">Gathering everyone you’ve met…</MemoryState>;
+  if (!entities.length)
     return <MemoryState mood="curious" view="cast">{behind ? CATCHING_UP : "No one yet. Keep reading and I’ll keep track of who’s who."}</MemoryState>;
 
+  const typing = query.trim() !== "";
+  const ofKind = sorted.filter((entry) => entry.type === shownKind.type);
+  const rows = typing ? matches : ofKind.map((entity) => ({ entity, via: null }));
+  const count = ofKind.length;
+  const closest = typing && matches.length > 0 && matches.every((match) => match.how === "close" || match.how === "sounds");
   return (
     <div className="memory-pane">
-      <MemorySearch label="Find a person" value={query} onChange={setQuery} />
-      {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
-      <p className="memory-collection-count">
-        <strong>{people.length}</strong> {people.length === 1 ? "person" : "people"} in your cast
-      </p>
-      <ul className="memory-people memory-collection" aria-label="People you’ve met">
-        {filtered.map((person) => (
-          <li key={person.entity_id}>
-            <button type="button" onClick={() => setSelected(person.entity_id)}>
-              {person.revealed_at >= bookmark && <span className="memory-new">New</span>}
-              <PersonAvatar id={person.entity_id} name={person.canonical_name} size={44} />
-              <strong>{person.canonical_name}</strong>
-              <small>{chapterName(person.revealed_at) ?? `Chapter ${person.revealed_at}`}</small>
+      <MemorySearch label={others ? "Find a person, place or thing" : "Find a person"} value={query} onChange={setQuery} />
+      {others && (
+        <div className="memory-chips memory-kinds" role="group" aria-label="Kinds in your cast">
+          {kinds.map((item) => (
+            <button type="button" key={item.type} aria-pressed={!typing && item === shownKind}
+              onClick={() => { setKind(item.type); setQuery(""); }}>
+              {item.chip}
             </button>
-          </li>
-        ))}
-        {filtered.length === 0 && <li className="memory-empty-line">Nobody by that name yet.</li>}
-      </ul>
+          ))}
+        </div>
+      )}
+      {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
+      {/* A search looks through every kind, so one kind's count would sit above the wrong list. */}
+      {!(typing && others) && <p className="memory-collection-count">
+        <strong>{count}</strong> {shownKind.type === "character"
+          ? `${count === 1 ? "person" : "people"} in your cast`
+          : `${count === 1 ? shownKind.one : shownKind.many} so far`}
+      </p>}
+      {closest && <p className="memory-intro">Closest names I know so far</p>}
+      {typing && !rows.length && sceneLookup?.mentions && sceneLookup.locate ? (
+        <ReadPages key={`${sceneLookup.scope}|${bookId}:${bookmark}|${query}`} query={query.trim()} lookup={sceneLookup} bookmark={bookmark} />
+      ) : (
+        <ul className="memory-people memory-collection"
+          aria-label={typing && others ? "Names that match" : shownKind.type === "character" ? "People you’ve met" : `${shownKind.chip} so far`}>
+          {rows.map(({ entity, via }) => (
+            <li key={entity.entity_id}>
+              <button type="button" onClick={() => setSelected(entity.entity_id)}>
+                {entity.first_seen >= bookmark && <span className="memory-new">New</span>}
+                <EntityAvatar id={entity.entity_id} name={entity.name} type={entity.type} size={44} />
+                <strong>{entity.name}</strong>
+                <small>
+                  {typing && !isPerson(entity.type) && (
+                    <span className="sr-only">{STORY_KINDS.find((item) => item.type === entity.type)?.one}, </span>
+                  )}
+                  {chapterName(entity.first_seen) ?? `Chapter ${entity.first_seen}`}
+                  {via && <> · also called “{via}”</>}
+                </small>
+              </button>
+            </li>
+          ))}
+          {rows.length === 0 && <li className="memory-empty-line">Nobody by that name yet.</li>}
+        </ul>
+      )}
     </div>
   );
 }

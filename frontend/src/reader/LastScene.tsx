@@ -1,17 +1,44 @@
-import { useEffect, useRef, useState } from "react";
-import type { CharacterScene, EntityId, ReadAnchor } from "../api";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { CharacterScene, EncounterChapter, EntityId, ReadAnchor } from "../api";
 
 export type LocatedScene = { label: string; scene: CharacterScene; cfi: string | null };
 
+/** One chapter of a list of appearances, named as the reader sees it, latest chapter first.
+ * `events` is left out by a look through the read pages, which knows nothing of Mothli's notes. */
+export type SceneChapter = Omit<EncounterChapter, "events"> & { label: string; events?: string[] };
+export type SceneList = { chapters: SceneChapter[]; next: number | null };
+export type SceneHistory = SceneList & { first: { atom: number; scene: CharacterScene } | null };
+export type SceneMentions = SceneList & { matched: string[] };
+/** The list a scene page was opened from, latest first, for its "Earlier" and "Later": `at` is
+ * the scene shown; `more` loads the list's next page. */
+export type SceneTrailPage = { scenes: CharacterScene[]; more: (() => Promise<SceneTrailPage>) | null };
+export type SceneTrail = SceneTrailPage & { at: number };
+
+/** The one place an app plugs its reader into the cast's scenes. Everything is looked for on the
+ * pages read before the reader's place, by the server. The optional parts are left out by a host
+ * (or a server) that does not have them. */
 export type SceneLookup = {
   scope: string;
   find(person: EntityId, signal: AbortSignal, at?: ReadAnchor): Promise<LocatedScene | null>;
-  open(result: LocatedScene): void;
+  open(result: LocatedScene, trail?: SceneTrail): void;
+  /** Where a name comes up, chapter by chapter; with `together`, the pages that name both. */
+  history?(person: EntityId, signal: AbortSignal, opts?: { together?: EntityId | null; before?: number | null }): Promise<SceneHistory>;
+  /** A name with no card, looked for on the read pages. */
+  mentions?(query: string, signal: AbortSignal, opts?: { before?: number | null }): Promise<SceneMentions>;
+  /** A scene from a list, placed in this edition when it can be. */
+  locate?(scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene>;
 };
 
-export function LastScene({ person, lookup }: { person: EntityId; lookup: SceneLookup }) {
+export function LastScene({ person, lookup, kind, earlier }: {
+  person: EntityId; lookup: SceneLookup;
+  /** The entity's type; people (and a missing type) are asked about as today. */
+  kind?: string;
+  /** The full page only: what "Earlier appearances" unfolds under the result. */
+  earlier?: ReactNode;
+}) {
   const [result, setResult] = useState<Awaited<ReturnType<SceneLookup["find"]>>>(null);
   const [status, setStatus] = useState("");
+  const [unfolded, setUnfolded] = useState(false);
   const request = useRef<AbortController | null>(null);
   useEffect(() => () => request.current?.abort(), []);
 
@@ -32,7 +59,9 @@ export function LastScene({ person, lookup }: { person: EntityId; lookup: SceneL
   };
 
   return <div className="last-scene">
-    <button type="button" className="plain" onClick={() => void find()}>Where did I last see them?</button>
+    <button type="button" className="plain" onClick={() => void find()}>
+      {!kind || kind === "character" ? "Where did I last see them?" : "Where did this last come up?"}
+    </button>
     <div role="status">
       {status}
       {result && <>
@@ -41,5 +70,9 @@ export function LastScene({ person, lookup }: { person: EntityId; lookup: SceneL
         {result.cfi ? <button type="button" onClick={() => lookup.open(result)}>Jump to scene</button> : <span>I couldn’t locate that exact passage in this edition.</span>}
       </>}
     </div>
+    {result && earlier && <>
+      <button type="button" className="plain" aria-expanded={unfolded} onClick={() => setUnfolded(!unfolded)}>Earlier appearances</button>
+      {unfolded && earlier}
+    </>}
   </div>;
 }
