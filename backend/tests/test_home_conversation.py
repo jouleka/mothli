@@ -14,6 +14,7 @@ from test_ingest import InlineExecutor  # noqa: E402
 
 from app.config import Settings  # noqa: E402
 from app.main import create_app  # noqa: E402
+from app.home_conversation import asked_about  # noqa: E402
 
 LAMP = {1: "Mara", 2: "Corvus", 3: "Vex"}
 CART = {1: "Jonas", 2: "Petra", 3: "Ilse"}
@@ -77,6 +78,31 @@ def test_a_home_reply_has_each_books_read_text_under_its_title_and_nothing_unrea
     # The checker saw what the writer saw, each passage under its book's name.
     passages = " ".join(seen["checked"][-1]["passages"])
     assert "From “The Lamp Book”" in passages and "UNREAD_SHELF_CANARY" not in passages and "Petra" not in passages
+
+
+def test_the_book_asked_about_comes_first_with_what_was_read_last_in_it(shelf, monkeypatch):
+    api, app, _ = shelf
+    seen = models(app, monkeypatch, reply="Jonas pushed cart 40 in section 1.")
+    ask(api, "What happened last in the cart book?")
+    read = seen["reply"][-1].split("WHAT YOU HAVE READ TOGETHER")[1]
+    assert cart(1, 40) in read and read.index("From “The Cart Book”") < read.index("From “The Lamp Book”")
+    ask(api, "Who is Corvus?")
+    read = seen["reply"][-1].split("WHAT YOU HAVE READ TOGETHER")[1]
+    assert read.index("From “The Lamp Book”") < read.index("From “The Cart Book”")
+
+
+def test_one_common_word_of_a_longer_title_does_not_name_the_book():
+    def item(title, text):
+        return {"book": {"title": title}, "chapters": [{"text": text}]}
+    eyre, pride, candide = (item("Jane Eyre", "Jane Eyre was a great reader, though little."),
+                            item("Pride and Prejudice", "Jane rode to Netherfield."),
+                            item("Candide, ou l'optimisme", "Candide marcha longtemps."))
+    great, war = item("Great Expectations", "Pip ran."), item("War and Peace", "Pierre sat.")
+    shelf = [eyre, pride, candide, great, war]
+    assert asked_about("That was a great part, is he at war with her?", shelf) == ([], [])
+    assert asked_about("What did Jane do at Netherfield?", shelf)[1] == []
+    assert asked_about("What was the last thing Candide went through?", shelf) == ([candide], [candide])
+    assert asked_about("where did I stop in pride and prejudice?", shelf)[1] == [pride]
 
 
 def test_the_shelf_tells_mothli_where_the_reader_is_in_each_book(shelf, monkeypatch):

@@ -29,6 +29,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app import stream_conversation
+from app.llm.jev_budget import estimate_jev_input  # noqa: E402
 from app.ask import retrieve_ask_sources
 from app.catalog.catalog import Catalog
 from app.config import Settings
@@ -434,6 +435,63 @@ def test_a_reply_without_the_index_or_with_one_that_fails_is_the_same_reply(lamp
     assert [r["passage_index"]["outcome"] for r in logged[1:]] == ["missing", "failed", "used"]
     assert all("passage_index" in r["stages_ms"] for r in logged[1:])
     assert "passage_index" not in today[-1]["answer"]["timing"]["stages_ms"]
+
+
+def test_a_message_that_moves_on_is_looked_up_on_its_own_as_well_as_with_the_conversation():
+    asked = {"who raised him?": [(1, 1), (2, 2)], "earlier talk\nwho raised him?": [(3, 3), (1, 1), (4, 4)]}
+    assert stream_conversation.index_queries(asked.get, *asked) == [(1, 1), (3, 3), (2, 2), (4, 4)]
+    assert stream_conversation.index_queries(lambda text: None, *asked) is None
+    # The second search failing, or coming late, does not lose what the first one found.
+    assert stream_conversation.index_queries(
+        lambda text: asked[text] if text in list(asked)[:1] else _boom(), *asked) == [(1, 1), (2, 2)]
+    own = []
+    late = IndexLookup(lambda text: own.append((1, 1)) or time.sleep(1), "q", own)
+    assert late.rows() == [(1, 1)]
+
+
+def test_the_windows_that_tell_the_answer_come_first_and_unjudged_ones_keep_their_order():
+    windows = [(1.0, f"text {n}", n, f"k{n}") for n in range(30)]
+
+    def run(state, questions):
+        assert (state["message"], state["conversation"]) == ("Who wrote?", "About Jane.")
+        if "text 12" in state["passages"].values():
+            raise RuntimeError("too slow")          # one batch of three is lost
+        sure = {"text 5": .6, "text 25": .9, "text 3": .4}
+        return {key: {"noul": sure.get(state["passages"][key], 0)} for key in questions}
+
+    got = [w[2] for w in stream_conversation.most_telling(windows, "Who wrote?", "About Jane.", run)]
+    assert got == [25, 5, *(n for n in range(30) if n not in (25, 5))]
+
+
+def test_windows_in_a_script_of_two_byte_letters_are_judged_too():
+    windows = [(1.0, f"{n} " + "я" * 1500, n, f"k{n}") for n in range(36)]
+    sizes = []
+
+    def run(state, questions):
+        sizes.append(estimate_jev_input("jev", state, questions))
+        return {key: {"noul": float(state["passages"][key].startswith("20 "))} for key in questions}
+    got = [w[2] for w in stream_conversation.most_telling(windows, "Кто?", "", run)]
+    assert got == [20, *(n for n in range(36) if n != 20)]
+    assert len(sizes) == stream_conversation.TELLING_CALLS and max(sizes) < 30_000
+
+
+def test_saying_one_cannot_tell_whether_he_will_is_not_foreshadowing(lamp_env, monkeypatch):
+    api, bid, app = lamp_env
+    models(app, monkeypatch, reply="We can’t say whether he will. Corvus will betray Mara.")
+    shown = [e["text"] for e in ask(api, bid, "Will Corvus sell it?") if e["type"] == "sentence"]
+    assert shown == ["We can’t say whether he will."]
+
+
+def test_nothing_from_the_book_follows_a_not_yet(lamp_env, monkeypatch):
+    """A true moment picked beside a question about later is a hint at its answer."""
+    api, bid, app = lamp_env
+    told = lamp_line(2, 3)
+    models(app, monkeypatch, reply="We haven’t got there yet. " + told)
+    assert [e["text"] for e in ask(api, bid, "Who sells it?") if e["type"] == "sentence"] == [
+        "We haven’t got there yet."]
+    models(app, monkeypatch, reply=told + " We haven’t got to the rest yet.")
+    assert [e["text"] for e in ask(api, bid, "Who has it, and who sells it?") if e["type"] == "sentence"] == [
+        told, "We haven’t got to the rest yet."]
 
 
 def test_a_reply_with_the_index_reads_its_windows_around_the_recent_ones(lamp_env, monkeypatch,

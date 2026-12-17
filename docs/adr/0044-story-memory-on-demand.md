@@ -646,8 +646,9 @@ can be built side by side.
   fails it once its attempts are spent, or cancels it if cancellation was asked); its rows are
   taken `FOR UPDATE SKIP LOCKED`, so a job locked at that moment is left to the next claim. So
   the slot frees at the first claim after the lease's end. (4) The worker reads the edition with
-  `COPY_SQL`, which now reads `revealed_at < %(before)s` on chapters, people, other names and
-  states and an end at or after that chapter as no end; the next chapter is looked for among
+  `COPY_SQL`, which now reads `revealed_at < %(before)s` on chapters, people, other names,
+  states and (since December 2026, so that a chapter's check knows whom "his father" means) family
+  ties, for which the worker's role may read `edges`, and an end at or after that chapter as no end; the next chapter is looked for among
   chapters 1 to the reader's target only, and the stop among the three before it. (5) The
   reader's copy must have the edition's file hash and, computed again from the copy itself, its
   split hash, or the run fails `source_integrity` before anything is spent. (6) The chapter key
@@ -714,7 +715,9 @@ can be built side by side.
   shared code's `finalize_ingest` of the chapter before); a sweep over earlier chapters, across
   readers, could have raced a run settling its own chapter. (8) The notes account's
   `max_companion_calls_in_flight` (8 by default) now counts every reader's chapters together;
-  one worker runs one job at a time, so it is not reached, but more workers need it raised.
+  one worker runs one job at a time and a chapter's pieces and checks, which run together, hold at
+  most 7 (more only when it has more than 6 pieces, each held until the chapter is stored, as
+  before), so more workers need it raised.
   (9) The library account's books (until step 6) meet no guard and pay under the notes ceiling,
   not the readers' default caps. (10) `HOSTED_READER_STORY_MEMORY` is gone from the code, the
   template and the tests; a line of it left in an environment file is ignored. (11) The first

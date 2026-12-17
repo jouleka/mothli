@@ -24,25 +24,28 @@ from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
 from app.answer_passages import Evidence, candidates, public_passages
-from app.ask import (AskRetrievalLimit, ConversationMessage, conversation_question,
+from app.ask import (AskRetrievalLimit, ConversationMessage, book_names_in, conversation_question,
                      conversation_retrieval_question, retrieve_ask_sources)
 from app.chapter_notes import NOTES_BUDGET, select_notes, usable_notes
 from app.catalog.catalog import HOME_SPEND
 from app.conversation_pipeline import compact_candidates
 from app.cost import CostCeilingExceeded
+from app.eval.spoiler_gate.grounding import STOPWORDS
 from app.eval.spoiler_gate.synthesis import PROLEPSIS_RE
 from app.home_suggestions import suggested_in, suggestion_line, suggestions
 from app.llm.client import ProviderUnavailable
 from app.llm.jev import JevUnavailable
+from app.match_keys import title_key
 from app.read_map import current_exchanges, read_snapshot, skimmed_chapters, written_from_read
 from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content_numbers, note_asked,
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
-from app.retrieval_passages import passage_windows
-from app.unicode_text import normalize_text
-from app.stream_conversation import (ASKED_TURNS, HISTORY_TURNS, MAX_PASSAGES, check_room,
-                                     conversation_writer, fit_passages,
-                                     failure_fields, jev_runner, said_before, sentence_checks,
+from app.retrieval_passages import passage_windows, recent_reading
+from app.unicode_text import normalize_text, word_tokens
+from app.stream_conversation import (ASKED_TURNS, HISTORY_TURNS, INDEX_ROWS, MAX_PASSAGES,
+                                     TELLING_SECONDS, check_room, conversation_writer, fit_passages,
+                                     failure_fields, jev_runner, most_telling, said_before,
+                                     sentence_checks,
                                      write_and_gate)
 
 logger = logging.getLogger("mothli.conversation")
@@ -77,7 +80,9 @@ HOME_SYSTEM = (
     + FRIEND_VOICE +
     "SHAPE: two to four short sentences unless the reader asks for more, and never "
     "more than seven. Name the book whenever you say something from it, and never carry a "
-    "person or event from one book into another. No preamble, no lists, headings, markdown or "
+    "person or event from one book into another. Asked what two people or two books share, or how "
+    "they differ, say it of both in one sentence, with both names: half a comparison is no "
+    "answer. No preamble, no lists, headings, markdown or "
     "citation markers.\n"
     "ONE FACT PER SENTENCE: every sentence is checked on its own, and a sentence that goes past "
     "what you know is cut before the reader sees it. Any sentence may be cut, so the next one must still make sense without it: don't open a "
@@ -102,7 +107,9 @@ HOME_SYSTEM = (
     "list. If the list is empty, say plainly that you have no new books to suggest right now, "
     "and never offer ideas you do not have.\n"
     "AHEAD: if they ask what happens later in a book, say plainly that the two of you haven't "
-    "got there yet. Never confirm, deny, hint or guess.\n"
+    "got that far yet (never 'we haven't got to that' or 'to her wedding', which tells them there "
+    "is one), and leave it there: whatever you added from the pages beside that question "
+    "would read as a hint, however true it is. Never confirm, deny, hint or guess.\n"
     "Output only the words of your reply."
 )
 # The same instructions with the one on what the reader has told Mothli before, used only for a
@@ -225,26 +232,51 @@ def _labelled(item, passages):
     return labels
 
 
-def book_evidence(item, query, settings, catalog, *, limit, notes_budget, message=None):
-    """Passages and notes from one book's read text, each under the book's name.
+def asked_about(message, books):
+    """The books ``message`` is about, and of those the ones it names by title: a book whose
+    title's own words it mostly has, or where somebody it names has been met in the read text.
+    One word of a longer title ("Candide", "great") counts only as a name met in no other book."""
+    said = set(word_tokens(message))
+    met = [item for item in books if book_names_in(
+        message, "\n".join(chapter["text"] for chapter in item["chapters"]))]
+    titled = []
+    for item in books:
+        words = set(word_tokens(title_key(item["book"]["title"]))) - STOPWORDS - {"book"}
+        shared = words & said
+        if shared and (shared == words or met == [item]
+                       or len(shared) > 1 and 2 * len(shared) >= len(words)):
+            titled.append(item)
+    return titled + [item for item in met if item not in titled], titled
 
-    ``query`` is the reader's message with the last of the conversation after it, so that "why
-    did she do that?" finds what "she" did. Those earlier words can crowd out what the message
-    itself asks about ("what's an elder?" after "maybe jane eyre", 6ah), so when ``message`` is
-    given and differs, the passages found for the message alone take every other place, its best
-    first, within the same ``limit``.
+
+def matching_passages(item, query, message, *, limit):
+    """What one book's read text has on the reader's message, best first.
+
+    ``query`` is the message with the last of the conversation after it, so that "why did she do
+    that?" finds what "she" did. Those earlier words can crowd out what the message itself asks
+    about ("what's an elder?" after "maybe jane eyre", 6ah), so when ``message`` differs, the
+    passages found for it alone take every other place, its best first, within the same ``limit``.
     """
-    book, chapters = item["book"], item["chapters"]
-    labelled = read_passages(item, query, limit=limit)
-    if message is not None and message != query:
-        both = [passage for pair in zip_longest(read_passages(item, message, limit=limit), labelled)
+    found = read_passages(item, query, limit=limit)
+    if message != query:
+        both = [passage for pair in zip_longest(read_passages(item, message, limit=limit), found)
                 for passage in pair if passage]
-        labelled = list(dict.fromkeys(both))[:limit]
-    if not labelled:
+        found = list(dict.fromkeys(both))[:limit]
+    return found
+
+
+def book_evidence(item, query, settings, catalog, *, matching, notes_budget, latest=False):
+    """Passages and notes from one book's read text, each under the book's name: those
+    ``matching`` the message, with what was read last before them when ``latest``."""
+    book, chapters = item["book"], item["chapters"]
+    labelled = matching
+    if latest or not labelled:
         # Nothing matched the words of the question: what the reader read last in this book.
-        last = chapters[-1]
-        windows = [text for _, _, text in passage_windows(last.get("recent") or last["text"])]
-        labelled = _labelled(item, [(last["ordinal"], last.get("title") or f"chapter {last['ordinal']}", windows[-1])] if windows else [])
+        last, text = recent_reading(chapters)
+        windows = [text for _, _, text in passage_windows(text)]
+        labelled = list(dict.fromkeys([*_labelled(
+            item, [(last["ordinal"], last.get("title") or f"chapter {last['ordinal']}", text)
+                   for text in windows[-2 if latest else -1:]]), *labelled]))
     name = f"From “{book['title']}”"
     if settings.reader_story_notes:
         notes = select_notes(usable_notes(book["book_id"], chapters, catalog), query, budget=notes_budget)
@@ -336,15 +368,34 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
 
     def events():
         finished = None
-        failure, shown = None, 0
+        failure, shown, excerpts = None, 0, None
         try:
             # An empty shelf is answered too (6al): the same prompt and passages, with the shelf
             # said to be empty, and the same checks on every sentence.
-            read = [item for item in books if item["chapters"]][:MAX_BOOKS]
+            read = [item for item in books if item["chapters"]]
+            # The books asked about come before the most recent ones, and get the room.
+            about, titled = asked_about(body.question, read)
+            read = [*about, *(item for item in read if item not in about)][:MAX_BOOKS]
+            share = len(about) or max(1, len(read))
             lines = ([] if books else list(EMPTY_SHELF_LINES)) + shelf_lines(books, elsewhere)
+            # Spend is recorded against one book: the first with read text, else the first on the
+            # shelf. With no book on the shelf, in the home conversation's own ledger, under the
+            # same per-book ceilings.
+            home = (read or books)[0]["book"]["book_id"] if books else HOME_SPEND
+            jev_run = jev_runner(catalog, settings, client, home, note)
+            asked = [not about or item in about for item in read]
+            each = [max(2, MAX_PASSAGES // (share if yes else len(read))) for yes in asked]
+            # Sharing words with the message is not answering it: Jev says which passages do.
+            told = most_telling(
+                [(n, passage) for n, item in enumerate(read) for passage in matching_passages(
+                    item, query, body.question, limit=INDEX_ROWS // share if asked[n] else each[n])],
+                body.question, query,
+                lambda s, q: jev_run(s, q, "home-telling", timeout_seconds=TELLING_SECONDS))
             found = [book_evidence(
-                item, query, settings, catalog, limit=max(2, MAX_PASSAGES // max(1, len(read))),
-                notes_budget=NOTES_BUDGET // max(1, len(read)), message=body.question) for item in read]
+                item, query, settings, catalog, latest=item in titled,
+                matching=[passage for of, passage in told if of == n][:each[n]],
+                notes_budget=NOTES_BUDGET // (share if asked[n] else len(read)))
+                for n, item in enumerate(read)]
             # What the reader has told Mothli before, chosen as for the chat inside a book. Every
             # shelf book is in view here, so no book is in hand: a note tied to a book is used
             # only while what was read of it when the reader said it is still read, by the read
@@ -387,24 +438,21 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             # writer is given the same passages as its checker.
             moments = moment_passages(remembered, read)
             passages = fit_passages(
-                fixed, [*moments, *(passage for turn in zip_longest(*found) for passage in turn
+                fixed, [*moments, *(passage for group in (found[:len(about)], found[len(about):])
+                                    for turn in zip_longest(*group) for passage in turn
                                     if passage and passage not in moments)],
                 budget=room)
             evidence = passages[len(fixed):]
             # Never nominate a note, an app suggestion, an unfitted passage or an ambiguous
             # volume. Every candidate carries its own read map and pass.
             titles = [normalize_text(item["book"]["title"]) for item in books]
-            excerpts = Evidence(
+            excerpts = Evidence((
                 candidate for item in read
                 if titles.count(normalize_text(item["book"]["title"])) == 1
                 for candidate in candidates(
                     item["book"], item["point"], item["chapters"], item["held"], item["manifest"],
-                    [source for label, source in item.get("originals", {}).items() if source and label in evidence]))
-            # Spend is recorded against one book: the first with read text, else the first on the
-            # shelf. With no book on the shelf, in the home conversation's own ledger, under the
-            # same per-book ceilings.
-            home = (read or books)[0]["book"]["book_id"] if books else HOME_SPEND
-            jev_run = jev_runner(catalog, settings, client, home, note)
+                    [source for label, source in item.get("originals", {}).items() if source and label in evidence])),
+                question=body.question, run=lambda s, q: jev_run(s, q, "home-passage"))
             shelf_text = " ".join(lines)
             if not books:
                 # Jev's judgment and its second look, against the same passages as ever. The fixed
@@ -415,7 +463,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                     book_id=HOME_SPEND, catalog=catalog, store=store, settings=settings, writer=writer,
                     jev_run=jev_run, note=note, passages_for=lambda sentence: passages,
                     question=question, identities=(), phase="home", read_text=shelf_text,
-                    durable=lambda mem: 0)
+                    durable=lambda mem: 0, titles=titles)
 
                 def safe(sentence):
                     started_call = perf_counter()
@@ -426,7 +474,7 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
                 gates = [sentence_checks(
                     book_id=item["book"]["book_id"], catalog=catalog, store=store, settings=settings,
                     writer=writer, jev_run=jev_run, note=note, passages_for=lambda sentence: passages,
-                    question=question, identities=(), phase="home", evidence=excerpts,
+                    question=question, identities=(), phase="home", evidence=excerpts, titles=titles,
                     read_text="\n".join(chapter["text"] for chapter in item["chapters"]) + "\n" + shelf_text,
                     durable=lambda mem, item=item: min(item["state"]["read_through"],
                                                        item["state"]["ingest_progress"],
@@ -455,15 +503,16 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             for event in write_and_gate(catalog=catalog, settings=settings, writer=writer, book_id=home,
                                         system=home_system(remembered, not books),
                                         prompt=prompt, check=check, safe=safe,
-                                        note=note, phase="home"):
+                                        note=note, phase="home", context=query):
                 if event[0] == "sentence":
                     shown += 1
+                    excerpts.show(event[1])
                     yield {"type": "sentence", "text": event[1]}
                 else:
                     _, kept, dropped = event
                     if not kept and outage:
                         raise outage.error()
-                    anchors.extend(excerpts.anchors(kept))
+                    anchors.extend(excerpts.anchors())
                     # Resolve on the first tap. Unlinked replies keep the original timing.
                     if anchors:
                         save(kept)
@@ -497,6 +546,8 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             logger.exception("home conversation failed")
             yield {"type": "error", "status": 500, "message": "reply failed"}
         finally:
+            if excerpts:
+                excerpts.close()
             if failure is None and finished is not None:
                 save(finished)
             if recollector is not None and settings.reader_recollections:

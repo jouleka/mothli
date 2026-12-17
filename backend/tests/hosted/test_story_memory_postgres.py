@@ -626,7 +626,7 @@ def test_the_worker_role_holds_exactly_what_a_publish_needs(worker_dsn, database
         "chapters": {"SELECT", "INSERT"}, "ingested_chapters": {"SELECT", "INSERT"},
         "chapter_summaries": {"INSERT"}, "entities": {"SELECT", "INSERT"},
         "aliases": {"SELECT", "INSERT"}, "entity_state": {"SELECT", "INSERT", "UPDATE"},
-        "edges": {"INSERT"}, "events": {"INSERT"}, "event_participants": {"INSERT"},
+        "edges": {"SELECT", "INSERT"}, "events": {"INSERT"}, "event_participants": {"INSERT"},
         "themes": {"INSERT"}, "entity_corrections": set(), "chunks": set(),
         "chunk_embeddings": set(), "books": {"SELECT", "INSERT"}, "source_objects": set(),
         "name_words": {"INSERT"},

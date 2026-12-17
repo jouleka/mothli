@@ -332,7 +332,7 @@ def test_a_whole_evaluation_run_pays_for_each_chapter_once_and_a_second_run_for_
     assert sorted(counts[0]["written"].values()) == [1, 1, 1, 1, 1]
     assert "chapter notes: 0 chapters from the cache, 5 written" in first
     # Every call of the run: five chapters of notes with one sentence each, and two questions.
-    assert all(line in first for line in ("gpt-6.1-terra: 7 calls", "jev-1.14.0: 11 calls", "Jev spend: $"))
+    assert all(line in first for line in ("gpt-6.1-terra: 7 calls", "jev-1.14.0: 13 calls", "Jev spend: $"))
     assert "stopped" not in first
     assert [row["id"] for row in json.loads((tmp_path / "eval.json").read_text(encoding="utf-8"))] == [
         "k3-recent", "k-whole-so-far"]

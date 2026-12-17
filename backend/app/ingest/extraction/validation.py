@@ -7,6 +7,7 @@ earlier visible roster. Clearances bind exact source/extraction bytes to prevent
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 import hashlib
 import json
@@ -181,6 +182,14 @@ EXTRACTION_REVIEW_SYSTEM = (
     "If unsure about support, flag the assertion. Return only the structured verdict."
 )
 
+MAX_FAMILY_TIES = 60        # sent with every batch of the check
+_FAMILY_TIES_RULE = (
+    "Established by earlier chapters and cleared by an earlier check. They settle only WHOM a phrase "
+    "in this chapter means: where this chapter speaks of 'his father' and a tie names that person's "
+    "father, the phrase means that known person. They prove no action, state, feeling, event or new "
+    "relationship, which still need this chapter's own passages; cite those passages, never a tie.")
+
+
 def grounding_fields(extraction: dict) -> list[dict]:
     """Enumerate asserted content deterministically; the model cannot choose what to inspect.
 
@@ -340,10 +349,15 @@ def extraction_review_prompt(text: str, extraction: dict, roster: list[dict]) ->
     identities = [{"id": -index, "canonical_name": row["canonical_name"], "type": row["type"],
                    "aliases": list(row.get("aliases", []))} for index, row in enumerate(roster, 1)]
     passages, fields = source_passages(text), grounding_fields(extraction)
+    named = {entity["canonical_name"] for entity in extraction["entities"]}
+    ties = [{"from": row["canonical_name"], "tie": tie, "to": to} for row in roster
+            if row["canonical_name"] in named for to, tie in row.get("family", {}).items()
+            if to in named][:MAX_FAMILY_TIES]
     return "CURRENT CHAPTER AND EXTRACTION (untrusted JSON data):\n" + json.dumps({
         "source_passages": passages,
         "prior_visible_identities": identities,
         "extraction": extraction,
+        **({"prior_family_ties": {"rule": _FAMILY_TIES_RULE, "ties": ties}} if ties else {}),
         "fields": fields,
         "source_id_rules": {
             "chapter_source_ids": [p["id"] for p in passages if p["text"].strip()],
@@ -355,17 +369,20 @@ def extraction_review_prompt(text: str, extraction: dict, roster: list[dict]) ->
 
 def review_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
                       screen=None, max_output_tokens=4096,
-                      max_input_tokens=None, repair_invalid=False) -> ExtractionClearance:
+                      max_input_tokens=None, repair_invalid=False, at_once=1) -> ExtractionClearance:
     """Review every asserted field; any flag rejects the whole candidate (the first flagging
-    batch ends the review). Returns the clearance bound to the exact source and payload."""
+    batch ends the review). Returns the clearance bound to the exact source and payload.
+
+    The first batch is reviewed alone: a refusal there pays for nothing else, and the rest then
+    find the chapter in the provider's prompt cache. ``at_once`` of the rest run together."""
     return _review(text, extraction, roster, complete=complete, screen=screen,
                    max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
-                   repair_invalid=repair_invalid, trim=False).clearance
+                   repair_invalid=repair_invalid, trim=False, at_once=at_once).clearance
 
 
 def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], *, complete,
                                screen=None, max_output_tokens=4096, max_input_tokens=None,
-                               repair_invalid=False) -> ReviewedExtraction:
+                               repair_invalid=False, at_once=1) -> ReviewedExtraction:
     """``review_extraction``, except that flags on prunable details only are trimmed instead of
     rejected (``STORY_MEMORY_TRIM_FLAGGED``). The same calls, prompts and gates, one review call
     per batch, and every batch is reviewed while the flags so far are trimmable. The verdict is
@@ -381,7 +398,7 @@ def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], 
     ``ExtractionGroundingRejected`` with the criticism, as ``review_extraction`` does."""
     return _review(text, extraction, roster, complete=complete, screen=screen,
                    max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
-                   repair_invalid=repair_invalid, trim=True)
+                   repair_invalid=repair_invalid, trim=True, at_once=at_once)
 
 
 @dataclass(frozen=True)
@@ -422,7 +439,7 @@ def _trimmed(value: dict, paths) -> dict:
 
 
 def _review(text, extraction, roster, *, complete, screen, max_output_tokens, max_input_tokens,
-            repair_invalid, trim) -> ReviewedExtraction:
+            repair_invalid, trim, at_once) -> ReviewedExtraction:
     value = Extraction.model_validate(extraction).model_dump(mode="json")
     # A completely empty extraction asserts no facts (illustrations or deliberately excluded
     # supplementary material). Bind it to the exact source without paying for a model review.
@@ -481,8 +498,8 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
         batches.append(pending)
     if len(batches) > 16:
         raise ExtractionSafetyError("extraction exceeds the bounded review batch count")
-    flagged, earlier_feedback = [], []
-    for fields in batches:
+
+    def audit(fields):
         prompt_for_batch = batch_prompt(fields)
         for attempt in range(2 if repair_invalid else 1):
             try:
@@ -493,10 +510,7 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
                     prompt_for_batch, tier="large", schema=verdict_schema,
                 )
                 checked = verdict_schema.model_validate(verdict, strict=True)
-                unsupported_fields = _validate_field_evidence(
-                    checked, fields, data["source_passages"], roster,
-                )
-                break
+                return checked, _validate_field_evidence(checked, fields, data["source_passages"], roster)
             except CostCeilingExceeded:
                 raise
             except (ValueError, TypeError) as exc:
@@ -507,6 +521,24 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
             except Exception as exc:
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
+
+    pool = ThreadPoolExecutor(at_once, thread_name_prefix="extraction-review") if at_once > 1 else None
+    try:
+        flagged = _flags(batches, audit, pool, trim)
+    finally:
+        if pool:
+            pool.shutdown(wait=True, cancel_futures=True)   # a call already made is settled first
+    if flagged:
+        value = _trimmed(value, flagged)
+    return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))),
+                              tuple(flagged))
+
+
+def _flags(batches, audit, pool, trim):
+    """The paths to trim, or ``ExtractionGroundingRejected``: the batches' verdicts in order."""
+    flagged, earlier_feedback, later = [], [], []
+    for number, fields in enumerate(batches):
+        checked, unsupported_fields = later[number - 1].result() if later else audit(fields)
         if checked.references_future or checked.unsupported_claims or unsupported_fields:
             if not trim:
                 feedback = list(checked.unsupported_claims) or unsupported_fields
@@ -536,10 +568,9 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
                 )
             flagged.extend(paths)
             earlier_feedback.extend(feedback)
-    if flagged:
-        value = _trimmed(value, flagged)
-    return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))),
-                              tuple(flagged))
+        if pool and not number:
+            later = [pool.submit(audit, rest) for rest in batches[1:]]
+    return flagged
 
 
 def merge_reviewed_extractions(text: str, parts: list[tuple[str, dict, ExtractionClearance]]):

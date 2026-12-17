@@ -43,7 +43,13 @@ def all_entities(view):
         for e in view.entities_of_type(t):
             roster.append({"entity_id": e["entity_id"], "canonical_name": e["canonical_name"],
                            "type": e["type"],
-                           "aliases": aliases.get(e["entity_id"], [])})
+                           "aliases": aliases.get(e["entity_id"], []), "family": {}})
+    # Family ties those chapters established: what lets the check know whom "his father" means.
+    known = {row["entity_id"]: row for row in roster}
+    for tie in view.relationships():
+        if tie["rel_type"] == "family" and tie["src_entity"] in known and tie["dst_entity"] in known:
+            # Restated chapter after chapter: the latest wording is enough.
+            known[tie["src_entity"]]["family"][known[tie["dst_entity"]]["canonical_name"]] = tie["label"]
     return roster
 
 

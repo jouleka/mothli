@@ -12,6 +12,23 @@ export const NO_CHAPTER = -1;
 // book's first chapter anchor out of every chapter (chapter_text.py, _anchor_texts, by this test).
 const GUTENBERG_FRONT = /START OF (?:THE|THIS) PROJECT GUTENBERG|Project Gutenberg(?:'s|’s)? (?:e-?book|etext)/i;
 
+/** Reading minutes from the end of this page to the next chapter in the same file, at the reader
+ * engine's own 1600 characters a minute. Null when the file ends with this chapter, which is all
+ * the engine's estimate, made for whole files, gets right. */
+export function minutesToNextChapter(atoms: Atom[], atom: number, page: Range): number | null {
+  const [file, fragment] = (atoms[atom + 1]?.href ?? "").split("#");
+  if (!fragment || normalizeHref(file) !== normalizeHref(atoms[atom]?.href ?? "")) return null;
+  const doc = page.endContainer.ownerDocument;
+  let next: Element | null | undefined;
+  try { next = doc?.getElementById(decodeURIComponent(fragment)); } catch { return null; }
+  if (!doc || !next) return null;
+  const rest = doc.createRange();
+  rest.setEndBefore(next);
+  if (rest.comparePoint(page.endContainer, page.endOffset) > 0) return 0;
+  rest.setStart(page.endContainer, page.endOffset);
+  return rest.toString().length / 1600;
+}
+
 /** The chapter (index into ``atoms``) at one edge of a page, NO_CHAPTER, or null when it cannot be told. */
 export function atomAtRange(atoms: Atom[], sectionHref: string, range: Range, edge: "start" | "end"): number | null {
   const section = normalizeHref(sectionHref);

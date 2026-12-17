@@ -15,8 +15,8 @@ finished it:
    before chapter n**, read by the worker role with that bound in the statement
    (``COPY_SQL``; an end at chapter *n* or later is read as no end): the live chapters that have
    a receipt, with their text from the reader's copy (each checked against the published
-   SHA-256, so a stale or foreign row fails closed), the people, their other names and their
-   states, and the pinned extraction model. The edition's chapter keys are read as the reader's
+   SHA-256, so a stale or foreign row fails closed), the people, their other names, their
+   states and family ties, and the pinned extraction model. The edition's chapter keys are read as the reader's
    own (the door's rewrite). Postgres ids map to local integer ids, in the order the rows were
    recorded, which is the order local mode wrote them. Since the run builds *n* only when its
    reader has finished *n*, nothing it holds is past that reader's place;
@@ -73,7 +73,7 @@ CHAPTER_PURPOSES = ("extraction", "extraction-review", "embedding", "identity-re
 
 # What a working copy for chapter %(before)s is built from, read in one statement (one database
 # moment) by the worker role: the edition's live chapters with a live receipt for their content,
-# and every person, other name and state of the edition, in the order they were recorded; of
+# and every person, other name, state and family tie of the edition, in the order they were recorded; of
 # each, only what is stamped BEFORE that chapter, and an end at that chapter or later is read as
 # no end. So a run for chapter n holds nothing of chapter n or later, whoever built it. The worker
 # reads it again inside the publish to refuse a copy that moved meanwhile.
@@ -127,13 +127,24 @@ SELECT
             FROM public.entity_state AS state
             WHERE state.owner_id=%(owner)s AND state.book_id=%(book)s
               AND state.book_incarnation=%(incarnation)s
-              AND state.revealed_at < %(before)s), '[]'::json) AS states
+              AND state.revealed_at < %(before)s), '[]'::json) AS states,
+  COALESCE((SELECT json_agg(json_build_object(
+              'id', edge.id, 'src', edge.src_entity_id, 'dst', edge.dst_entity_id,
+              'label', edge.label, 'revealed_at', edge.revealed_at,
+              'invalid_at', CASE WHEN edge.invalid_at < %(before)s THEN edge.invalid_at END,
+              'extractor_version', edge.extractor_version,
+              'recorded_at', edge.recorded_at, 'retracted_at', edge.retracted_at)
+            ORDER BY edge.recorded_at, edge.id)
+            FROM public.edges AS edge
+            WHERE edge.owner_id=%(owner)s AND edge.book_id=%(book)s
+              AND edge.book_incarnation=%(incarnation)s AND edge.relationship_type='family'
+              AND edge.revealed_at < %(before)s), '[]'::json) AS ties
 """
 
 
 def copy_digest(payload) -> str:
     """A fingerprint of what ``COPY_SQL`` read: equal exactly when the memory reads the same."""
-    tables = {name: payload[name] for name in ("chapters", "entities", "aliases", "states")}
+    tables = {name: payload[name] for name in ("chapters", "entities", "aliases", "states", "ties")}
     encoded = json.dumps(tables, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
 
@@ -282,6 +293,14 @@ class _WorkingCopy:
                             revealed_at=row["revealed_at"], invalid_at=row["invalid_at"],
                             status_json=json.dumps(row["status"]),
                             schema_version=dal.SCHEMA_VERSION,
+                            extractor_version=row["extractor_version"],
+                            recorded_at=row["recorded_at"], retracted_at=row["retracted_at"])
+            for number, row in enumerate(payload["ties"], start=1):
+                memory._ins("edges", edge_id=number, book_id=self._book_id,
+                            src_entity=local["entities"][row["src"]],
+                            dst_entity=local["entities"][row["dst"]], rel_type="family",
+                            label=row["label"], revealed_at=row["revealed_at"],
+                            invalid_at=row["invalid_at"], schema_version=dal.SCHEMA_VERSION,
                             extractor_version=row["extractor_version"],
                             recorded_at=row["recorded_at"], retracted_at=row["retracted_at"])
             if models:

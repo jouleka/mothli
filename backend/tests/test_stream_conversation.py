@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent / "api"))
 from test_page_read_frontier import page_env as page_env, confirm  # noqa: E402,F401
 
 from app.ask_evidence import AskEvidenceError  # noqa: E402
+from app import stream_conversation as stream  # noqa: E402
 from app.stream_conversation import (  # noqa: E402
     gate_sentences, sentence_blocked, sentence_cleared, sentence_packet, take_sentences)
 
@@ -60,6 +61,16 @@ def test_a_doubted_sentence_is_dropped_and_later_ones_are_judged_again_without_i
     assert end == ("end", shown, 1)
     # The sentences after the dropped one were judged again against what was actually shown.
     assert ("He kept it.", ("Jonas took the key.",)) in seen
+
+
+def test_a_sentence_goes_with_the_cut_one_that_named_whom_it_is_about():
+    def check(sentence, _):
+        return "loves" not in sentence
+    text = "Mara is engaged to Jonas. Her cousin Fernand loves her. The man can’t take no for an answer."
+    assert run_gate(text, check)[0] == ["Mara is engaged to Jonas."]
+    # Named in what is still shown, or a line about the two talking: it stands on its own.
+    assert run_gate("Fernand is a cousin. Fernand loves Mara. He is jealous. We may see why.", check)[0] == [
+        "Fernand is a cousin.", "He is jealous.", "We may see why."]
 
 
 def test_the_deterministic_gate_can_drop_a_sentence_the_model_cleared():
@@ -313,3 +324,49 @@ def test_the_reply_and_its_second_looks_mark_what_they_share_for_the_prompt_cach
     heads = {user[:user.reusable_end] for _, user in looks}
     assert len(heads) == 1 and '"passages"' in heads.pop()
     assert all('"sentence"' in user[user.reusable_end:] for _, user in looks)
+
+
+@pytest.mark.parametrize("said, hint", [
+    (("We haven’t got there yet.",), True), (("We're not there yet.",), True), (("Not yet!",), True),
+    (("We just haven't got there yet.",), True), (("We've not got there yet.",), True),
+    (("We haven't met her.",), True), (("That's still ahead of us.",), True),
+    (("We haven't read that far.",), True),
+    (("We haven't finished chapter 12 yet.",), False), (("I haven't forgiven him yet.",), False),
+    (("We can't tell if there's more to it yet.",), False), (("We don't know how far he went.",), False),
+    (("I wasn't with you for chapters 3 to 9, so we haven't met him together yet.",), False),
+])
+def test_what_counts_as_a_not_yet(said, hint):
+    assert stream.hints_ahead("Charlotte took a walk with Mr Collins.", said, .9) is hint
+    assert not stream.hints_ahead("What do you think?", said, .02)
+
+
+def test_a_not_yet_that_goes_on_is_a_hint_and_one_about_another_book_is_not():
+    assert stream.hints_ahead("We haven't got there yet, but Charlotte did walk with Mr Collins.", (), .9)
+    assert not stream.hints_ahead("We haven't got there yet, but I'd love your guess.", (), .05)
+    assert not stream.hints_ahead("We haven't met Jane Fairfax yet, so I can't say whether she's nice.", (), .5)
+    books = ("emma", "pride and prejudice")
+    assert not stream.hints_ahead("He's in Pride and Prejudice.", ("We haven't met Wickham in Emma.",), .9, books)
+    assert stream.hints_ahead("In Emma he smiles at her.", ("We haven't got there yet.",), .9, books)
+
+
+def test_a_not_yet_that_was_itself_dropped_does_not_take_the_rest_with_it():
+    def check(sentence, earlier):
+        return not stream.hints_ahead(sentence, earlier, .9)
+    with ThreadPoolExecutor(1) as pool:
+        text = "We haven't met Zed yet. Alma has the lamp. Rooke lost the map."
+        events = list(stream.gate_sentences(iter([text]), check,
+                                            lambda s: "Zed" not in s, pool=pool))
+    assert events[-1] == ("end", ["Alma has the lamp.", "Rooke lost the map."], 1)
+
+
+@pytest.mark.parametrize("cut, sentence, context, leans", [
+    ("In Meryton, Wickham had been lying.", "He owed money in every shop.", "Who is in Meryton?", True),
+    ("Yes, Elizabeth refused him.", "That scene was wonderful.", "Did Elizabeth refuse?", False),
+])
+def test_who_a_dropped_sentence_was_about(cut, sentence, context, leans):
+    assert bool(stream._orphaned(sentence, cut, context)) is leans
+
+
+def test_only_a_will_left_open_is_let_through():
+    assert "will" not in stream._LEFT_OPEN.sub(r"\1", "I can't say whether he will.")
+    assert "will" in stream._LEFT_OPEN.sub(r"\1", "You'll soon see whether he will.")

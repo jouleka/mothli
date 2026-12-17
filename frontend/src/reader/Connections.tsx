@@ -40,7 +40,10 @@ function Editor({ mark, draft, save, cancel, reload, remember: set, saved }: {
     catch (reason) { setError(failure(reason)); setBusy(false); }
   };
   const pair = draft.together != null;
-  return <form className="ink-editor" onSubmit={event => { event.preventDefault(); void submit(draft); }}>
+  // Escape closes the whole panel. It must not take words being written with it.
+  const written = (["nickname", "description", "note"] as const).some(key => draft[key] !== mark[key]);
+  return <form className="ink-editor" onSubmit={event => { event.preventDefault(); void submit(draft); }}
+    onKeyDown={event => { if (event.key === "Escape" && written) event.stopPropagation(); }}>
     <fieldset disabled={busy}>
       <legend>My take</legend>
       <small>Private to this reading. Kept out of chat.</small>

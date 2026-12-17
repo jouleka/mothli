@@ -6,7 +6,7 @@ import pytest
 from openai.lib._pydantic import to_strict_json_schema
 from pydantic import ValidationError
 
-from app.ingest.extraction.pipeline import content_hash_of, ingest_chapter, prepare_chapter
+from app.ingest.extraction.pipeline import all_entities, content_hash_of, ingest_chapter, prepare_chapter
 from app.ingest.extraction.prompts import extract_system_for, extract_user_prompt
 from app.ingest.extraction.schema import Extraction
 from app.ingest.extraction.validation import (
@@ -16,6 +16,7 @@ from app.ingest.extraction.validation import (
     ExtractionVerdict,
     FieldEvidence,
     assert_observed_entity_names,
+    extraction_review_prompt,
     merge_reviewed_extractions,
     review_extraction,
     source_passages,
@@ -45,6 +46,26 @@ EXTRACTION = {
 
 def _cleared(_system, user, **_kwargs):
     return canned_grounding_verdict(user), {"in": 10, "out": 2}
+
+
+def test_the_check_is_told_the_family_ties_earlier_chapters_established(tmp_path):
+    """"His father" was refused in every chapter that did not name the father again."""
+    store = Store(data_dir=str(tmp_path))
+    try:
+        with store.book("b", meta={"title": "B"}) as mem:
+            a, b, c = (mem.add_entity(n, "character", revealed_at=1) for n in ("Aldric", "Berenice", "Corin"))
+            for _ in range(3):                      # restated: sent once
+                mem.add_edge(a, b, "family", "father of", revealed_at=1)
+            mem.add_edge(a, c, "family", "father of", revealed_at=1)
+            mem.add_edge(b, a, "rivalry", "resents", revealed_at=1)
+            mem.add_edge(b, a, "family", "will disown", revealed_at=2)
+            roster = all_entities(mem.view(1))
+    finally:
+        store.close()
+    data = json.loads(extraction_review_prompt(TEXT, EXTRACTION, roster).split("\n", 1)[1])
+    # Between two people this chapter's notes name, from what is already read, and nothing else.
+    assert data["prior_family_ties"]["ties"] == [{"from": "Aldric", "tie": "father of", "to": "Berenice"}]
+    assert "prior_family_ties" not in extraction_review_prompt(TEXT, EXTRACTION, [])
 
 
 def test_absent_new_name_is_rejected_before_any_review_or_memory_write(tmp_path):

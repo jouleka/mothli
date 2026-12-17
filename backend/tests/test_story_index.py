@@ -399,7 +399,7 @@ def test_cast_work_is_bounded_by_tables_not_by_the_number_of_names(tmp_path):
                 mem.add_event("Visits.", 2, i, participants=[
                     (member, "actor"), (ids["garden"], "place")])
         assert counts() == initial
-        assert initial[:4] == [3, 6, 5, 8]
+        assert initial[:4] == [3, 7, 6, 8]
         view = mem.view(2)
         assert view.alias_index()[member] == ["Visitor 99"]
         assert "Future" not in json.dumps(entities_payload(mem, 2))

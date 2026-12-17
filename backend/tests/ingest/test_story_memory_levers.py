@@ -195,6 +195,7 @@ def test_a_chapter_in_parts_trims_one_part_and_repairs_another(library, monkeypa
         system, chunks, limit = original(self, title, roster, source, book_type, content_language)
         return system, (parts if source == text else chunks), limit
     monkeypatch.setattr(ChapterExtraction, "_extraction_chunks", two_parts)
+    monkeypatch.setattr(extraction_module, "_PIECES_AT_ONCE", 1)        # the order is asserted
     client, calls = scripted(library, monkeypatch, [{"paths": {"/events/0/summary"}},
                                                     {"paths": {"/chapter_summary"}}])
     seen = []

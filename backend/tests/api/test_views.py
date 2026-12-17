@@ -177,6 +177,20 @@ def test_graph_includes_only_bookmark_visible_aliases(env):
     assert aldric2["aliases"] == ["the valley smith", "Master Aldric"]
 
 
+def test_someone_met_as_his_wife_goes_by_her_name_once_it_is_revealed(env):
+    c, bid, app, _ = env
+    with app.state.store.book(bid) as mem:
+        wife = mem.add_entity("his wife", "character", revealed_at=1)
+        mem.add_alias(wife, "his lady", revealed_at=1)
+        mem.add_alias(wife, "Mrs. Aldous", revealed_at=2)
+    for bookmark, name in ((1, "his wife"), (2, "Mrs. Aldous")):
+        at = {"bookmark": bookmark}
+        people = c.get(f"/api/books/{bid}/entities", params=at).json()["entities"]
+        card = c.get(f"/api/books/{bid}/character/{wife}", params=at).json()
+        assert next(p["name"] for p in people if p["entity_id"] == wife) == card["name"] == name
+    assert "his wife" in card["aliases"]
+
+
 def test_reader_memory_correction_is_exact_frontier_and_spoiler_safe_history(env):
     c, bid, _, _ = env
     graph = c.get(f"/api/books/{bid}/graph", params={"bookmark": 2}).json()

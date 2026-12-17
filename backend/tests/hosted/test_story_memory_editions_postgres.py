@@ -396,7 +396,7 @@ def test_a_run_for_a_reader_at_chapter_3_never_reads_a_row_of_the_chapters_other
     text = json.dumps(at_nine)
     assert not [name for name in NAMES[2:] if name in text]
     assert {row["ordinal"] for row in at_nine["chapters"]} == {1, 2}
-    for table in ("entities", "aliases", "states"):
+    for table in ("entities", "aliases", "states", "ties"):
         assert all(row["revealed_at"] < 3 for row in at_nine[table]), table
     assert all(row["invalid_at"] is None for row in at_nine["states"])
     # The bound is what hides the end: read for chapter 10, Mara's first state ends at 6.

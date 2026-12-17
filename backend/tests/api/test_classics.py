@@ -168,6 +168,17 @@ def test_fetch_takes_the_book_from_the_mirror():
     assert seen == [MIRROR]
 
 
+def test_a_download_that_only_trickles_is_left_for_the_next_address(monkeypatch):
+    clock = iter(range(0, 10_000, 15))
+    monkeypatch.setattr(classics, "monotonic", lambda: next(clock))
+
+    def handler(request):
+        slow = request.url.host == "gutenberg.pglaf.org"
+        return httpx.Response(200, content=iter([b"x"] * 5 if slow else [b"EPUBBYTES"]))
+
+    assert classics.fetch_classic(ENTRY, max_bytes=1000, client=_client(handler)) == b"EPUBBYTES"
+
+
 def test_fetch_falls_back_to_the_main_site_and_follows_its_redirect():
     seen = []
 

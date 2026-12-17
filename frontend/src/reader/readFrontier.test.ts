@@ -1,5 +1,5 @@
 import { describe, expect, test, vi } from "vitest";
-import { atomAtRange, NO_CHAPTER, pageAnchor, ReadFrontierReporter } from "./readFrontier";
+import { atomAtRange, minutesToNextChapter, NO_CHAPTER, pageAnchor, ReadFrontierReporter } from "./readFrontier";
 
 describe("exact page source anchors", () => {
   test("tracks a passed page separately from the visible-page confirmation", () => {
@@ -29,6 +29,17 @@ describe("exact page source anchors", () => {
     expect(atomAtRange(atoms, "book.xhtml", range, "start")).toBe(1);
     document.querySelector("h2")!.id = "two";
     expect(atomAtRange(atoms, "book.xhtml", range, "start")).toBe(null);
+  });
+  test("counts the minutes left to the next chapter in the file, not to the end of the file", () => {
+    document.body.innerHTML = `<h2 id="one">One</h2><p>${"a".repeat(800)}</p><p>${"b".repeat(1600)}</p>
+      <h2 id="two">Two</h2><p>${"c".repeat(99000)}</p>`;
+    const [page, , last] = [...document.querySelectorAll("p")].map((p) => {
+      const range = document.createRange(); range.selectNodeContents(p); return range;
+    });
+    const atoms = [{href:"book.xhtml#one"}, {href:"book.xhtml#two"}] as Parameters<typeof atomAtRange>[0];
+    expect(minutesToNextChapter(atoms, 0, page)).toBeCloseTo(1, 1);
+    expect(minutesToNextChapter(atoms, 0, last)).toBe(0);
+    expect(minutesToNextChapter(atoms, 1, last)).toBeNull();
   });
   test("indexes a shared file once and rejects duplicate names on another element", () => {
     document.body.innerHTML = '<a id="one" name="one"></a><p>Start.</p><a name="two"></a><p>Later.</p>';

@@ -134,7 +134,8 @@ class Extractor:
         monkeypatch.setattr(client, "complete", self.complete)
 
     def complete(self, system, user, *, tier, schema):
-        self.calls.append(schema.__name__)
+        # What a chapter's check is told of family ties is compared too.
+        self.calls.append(schema.__name__ + (" with ties" if '"prior_family_ties"' in user else ""))
         usage = {"in": self.usage[0], "out": self.usage[1]}
         if schema.__name__ == "ExtractionVerdict":
             return canned_grounding_verdict(user), usage
@@ -438,6 +439,7 @@ def test_hosted_chapters_build_the_story_memory_local_mode_builds(
 
     # A floor under the comparison: the book exercises what it claims to.
     assert extractor.calls.count("Extraction") == 2 * 3          # the map page: no call
+    assert extractor.calls.count("ExtractionVerdict with ties") == 2      # Mara and Corvus, chapter 3
     final = expected
     assert final[2]["names"][2] == []                            # "the Keeper" not yet given
     assert final[3]["names"][2] == [["Mara", "the Keeper"]]

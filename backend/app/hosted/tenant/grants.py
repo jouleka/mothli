@@ -105,7 +105,7 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "entities": frozenset({"SELECT", "INSERT"}),
     "aliases": frozenset({"SELECT", "INSERT"}),
     "entity_state": frozenset({"SELECT", "INSERT", "UPDATE"}),
-    "edges": frozenset({"INSERT"}),
+    "edges": frozenset({"SELECT", "INSERT"}),
     "events": frozenset({"INSERT"}),
     "event_participants": frozenset({"INSERT"}),
     "themes": frozenset({"INSERT"}),

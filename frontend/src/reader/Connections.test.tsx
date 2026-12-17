@@ -193,3 +193,18 @@ test("a chapter match is presented as nearby names, never as the source of a rel
   expect(screen.getByText("Nearby names alone don’t establish a relationship.")).toBeTruthy();
   expect(screen.queryByText("Read passage")).toBeNull();
 });
+
+test("Escape, which closes the panel, is kept from it only while words are being written", async () => {
+  const closes = vi.fn((event: KeyboardEvent) => event.key);
+  document.addEventListener("keydown", closes);
+  render(<Page load={async () => latest} />);
+  await screen.findByText("2 moments");
+  press("My take");
+  const box = screen.getByLabelText("Note or theory");
+  fireEvent.keyDown(box, { key: "Escape" });
+  expect(closes).toHaveBeenCalledTimes(1);
+  fireEvent.change(box, { target: { value: "I suspect him" } });
+  fireEvent.keyDown(box, { key: "Escape" });
+  expect(closes).toHaveBeenCalledTimes(1);
+  document.removeEventListener("keydown", closes);
+});

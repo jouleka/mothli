@@ -73,6 +73,32 @@ def test_named_honorific_variant_merges_with_the_unique_bare_name():
     assert d["method"] == "honorific"
 
 
+@pytest.mark.parametrize("known, other", [("Mr Bennet", "Mrs Bennet"), ("Captain Weston", "Mrs Weston"),
+                                          ("Defarge", "Madame Defarge"), ("Brother Karamazov", "Sister Karamazov")])
+def test_a_shared_surname_under_another_title_is_another_person(known, other):
+    assert resolve_one(_ent(other), [_roster_entry(1, known)])["action"] == "create"
+    assert resolve_one(_ent(known), [_roster_entry(1, other)])["action"] == "create"
+
+
+def test_a_described_person_is_linked_only_when_the_extractor_says_so_and_one_is_known():
+    wife = _roster_entry(2, "his wife", aliases=["his lady"])
+    said = _ent("his wife", aliases=["Mrs. Bennet"], matched=True)
+    assert resolve_one(said, [wife])["entity_id"] == 2
+    assert resolve_one({**said, "matched_roster": False}, [wife])["action"] == "create"
+    assert resolve_one(said, [wife, _roster_entry(3, "his wife")])["action"] == "create"
+    # Two men's wives: a real name decides, and one first met in this very chapter was never shown.
+    collins = _roster_entry(1, "his wife", aliases=["Mrs. Collins"])
+    assert resolve_one(said, [collins])["action"] == "create"
+    assert resolve_one(said, [collins, _roster_entry(3, "Mrs. Bennet")])["entity_id"] == 3
+    new = resolve_chapter([_ent("his wife"), _ent("his wife", matched=True)], [])
+    assert [d["action"] for _, d in new] == ["create", "create"]
+
+
+def test_two_spellings_of_one_title_are_one_person():
+    assert resolve_one(_ent("Dr Manette"), [_roster_entry(1, "Doctor Manette")])["entity_id"] == 1
+    assert resolve_one(_ent("Mister Lorry"), [_roster_entry(1, "Mr Lorry")])["entity_id"] == 1
+
+
 def test_honorific_does_not_reduce_a_family_name_to_an_ambiguous_surname():
     roster = [_roster_entry(1, "Fyodor Karamazov"), _roster_entry(2, "Ivan Karamazov")]
     assert resolve_one(_ent("Father Karamazov"), roster)["action"] == "create"

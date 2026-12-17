@@ -238,12 +238,14 @@ const setStylesImportant = (el, styles) => {
 // there, leaving a blank first column. Only cancel that redundant break; keep
 // internal breaks, avoidance rules and the DOM positions used by saved CFIs.
 export const clearLeadingColumnBreak = doc => {
-    const first = doc.body.firstElementChild
-    if (!first?.style) return
-    for (let node = first.previousSibling; node; node = node.previousSibling)
-        if (node.nodeType === Node.TEXT_NODE && node.data.trim()) return
-    if (doc.defaultView.getComputedStyle(first).breakBefore === 'column')
-        first.style.setProperty('break-before', 'auto', 'important')
+    // Project Gutenberg breaks before the chapter's box and again before the heading that opens
+    // it: WebKit then leaves the whole first page blank, so follow the first element down.
+    for (let first = doc.body.firstElementChild; first?.style; first = first.firstElementChild) {
+        for (let node = first.previousSibling; node; node = node.previousSibling)
+            if (node.nodeType === Node.TEXT_NODE && node.data.trim()) return
+        if (doc.defaultView.getComputedStyle(first).breakBefore === 'column')
+            first.style.setProperty('break-before', 'auto', 'important')
+    }
 }
 
 // EPUB chapters may be XHTML documents without a head. In an XML document,

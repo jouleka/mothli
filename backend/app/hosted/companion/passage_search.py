@@ -24,11 +24,10 @@ from app.hosted.tenant.models import OwnerId
 from app.passage_embedder import embedder_for
 from app.passage_models import passage_model
 from app.retrieval_passages import PASSAGE_INDEX_VERSION
+from app.stream_conversation import INDEX_ROWS
 
 # The door answers at most this many rows.
 MOST = 60
-# How many windows an in-book reply asks the door for (ADR 0060 section 7).
-REPLY_WANT = 6
 # Each of the door's two short transactions gives up after this long: a reply waits far less
 # than this for its lookup, and a lookup left behind should not hold its connection long.
 STATEMENT_TIMEOUT_MS = 2000
@@ -108,10 +107,10 @@ def passage_hits(tenant_dsn: str, owner_id: OwnerId, books, question: str, limit
 
 def reply_passages(tenant_dsn: str, owner_id: OwnerId, book_id: str, *, settings, embedder=None):
     """The in-book reply's lookup for one reader's book (``stream_read_prefix(passages=...)``):
-    called with the search text, it returns ``passage_hits`` for that book alone, ``REPLY_WANT``
+    called with the search text, it returns ``passage_hits`` for that book alone, ``INDEX_ROWS``
     at most. The reply runs it beside its own work and cuts and checks every row again."""
     def lookup(question: str):
-        return passage_hits(tenant_dsn, owner_id, [book_id], question, REPLY_WANT,
+        return passage_hits(tenant_dsn, owner_id, [book_id], question, INDEX_ROWS,
                             settings=settings, embedder=embedder)
     return lookup
 
