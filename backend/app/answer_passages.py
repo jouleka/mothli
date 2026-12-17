@@ -263,11 +263,11 @@ class Evidence:
         self.pool, self.run, self.question, self.limit = list(pool), run, question, limit
         self.pairs = list(_pairs(self.pool))
         self.claims, self.shown, self.jobs = set(), [], []
-        # With the writer, the intent check and four sentence checks, the 8 open calls a reader may
-        # hold in hosted mode (``max_companion_calls_in_flight``): one more and a sentence's check
-        # is refused.
+        # One worker: the writer, the intent check, four sentence checks and the re-check after a
+        # dropped sentence already hold 7 of the 8 open calls a reader may have in hosted mode
+        # (``max_companion_calls_in_flight``); one more and a sentence's check is refused.
         self.closed = False
-        self.workers = ThreadPoolExecutor(max_workers=2, thread_name_prefix="passage") if self.pool else None
+        self.workers = ThreadPoolExecutor(max_workers=1, thread_name_prefix="passage") if self.pool else None
 
     def told(self, sentence, answers):
         """Remember that the sentence check found the sentence to say something of the story."""
