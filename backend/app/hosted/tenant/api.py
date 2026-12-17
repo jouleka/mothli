@@ -32,7 +32,7 @@ from fastapi import APIRouter, Depends, Header, HTTPException, Query, Request, R
 from fastapi.concurrency import run_in_threadpool
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt, field_validator
 from starlette.datastructures import UploadFile
 
 from app.history_web import UploadTooLarge
@@ -128,6 +128,8 @@ _AI_CONSENT_PUT_422 = {
 class PositionResetIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
     position_epoch: StrictInt = Field(ge=0, le=2**63 - 1)
+    # "Read it fresh": also forget what was read, as the local route does.
+    fresh: StrictBool = False
 
 
 class PositionUpdateIn(BaseModel):
@@ -1216,7 +1218,7 @@ async def reset_position(
     async with request.app.state.hosted_runtime.serialized(key):
         try:
             return await request.app.state.tenant_repository.reset_position(
-                owner_id, book_id, reset.position_epoch
+                owner_id, book_id, reset.position_epoch, fresh=reset.fresh
             )
         except MissingTenantResourceError as exc:
             raise HTTPException(404, "unknown book") from exc

@@ -10,23 +10,41 @@ from test_chapter_notes import models  # noqa: E402
 from test_home_conversation import ask as ask_home, book, cart, lamp, shelf as shelf  # noqa: E402,F401
 from test_read_map import ask, line, map_env as map_env, read_page  # noqa: E402,F401
 
+from app import answer_passages
 from app.answer_passages import Evidence, candidates  # noqa: E402
 from app.read_map import GAP  # noqa: E402
+
+
+def verdict(state, kind=None, score=.98):
+    """The judge's answer: the line that is the claim word for word, or ``kind``; then whether it states it."""
+    if "line" in state:
+        return {"states": {"noul": score}}
+    line = next((n for n, item in state["lines"].items() if item["text"] == state["claim"]), "none")
+    return {"excerpt_support": {"choice": kind or line, "probabilities": {kind or line: score}}}
 
 
 def checks(app, monkeypatch, reply, *, verdicts=None, unsupported=()):
     seen = models(app, monkeypatch, reply=reply, unsupported=unsupported)
     base = app.state.client.jev.evaluate
+    seen["offered"] = []
 
     def evaluate(state, questions):
-        answers, usage = base(state, questions)
-        if "excerpt_support" in questions:
-            kind = (verdicts or {}).get(state["sentence"],
-                                         "direct" if state["sentence"] == state["excerpt"] else "none")
-            answers["excerpt_support"] = {"choice": kind, "probabilities": {kind: .98}}
-        return answers, usage
+        if "excerpt_support" in questions or "states" in questions:
+            seen["offered"].append(state)
+            return verdict(state, (verdicts or {}).get(state["claim"])), {"in": 1, "out": 1}
+        return base(state, questions)
     monkeypatch.setattr(app.state.client.jev, "evaluate", evaluate)
     return seen
+
+
+def found(items, claim, **answer):
+    """What the one judgment makes of ``claim`` against ``items``, and what it was shown."""
+    asked = []
+    evidence = Evidence(items, run=lambda state, _: ("lines" in state and asked.append(state)) or verdict(
+        state, **answer))
+    evidence.told(claim, {"book_assertion": {"noul": .99}})
+    evidence.show(claim)
+    return evidence.anchors(), asked
 
 
 def preview(api, ref, home=False, **changes):
@@ -49,7 +67,9 @@ def test_only_visible_claims_have_sources_and_gaps_never_enter_scene(map_env, mo
     assert [a["claim"], b["claim"]] == [first, next_one]
     assert a["id"] != b["id"] and a["chapter_label"] == "Chapter 1"
     assert not {"epoch", "start", "stop", "digest", "quote", "href"} & set(a)
-    assert set(s["excerpt"] for s in seen["checked"]) == {first, rejected, next_one}
+    assert {s["claim"] for s in seen["offered"]} == {first, next_one}     # never a rejected one
+    assert GAP not in json.dumps(seen["offered"], ensure_ascii=False)
+    assert "Corvus" not in json.dumps(seen["offered"])                     # nothing unread beside it
     shown = api.get(f"/api/books/{bid}/conversation").json()["turns"]
     assert "passages" not in shown[0] and shown[-1]["passages"] == [a, b]
     for ref, begin, end in ((a, 2, 6), (b, 34, 39)):
@@ -117,7 +137,7 @@ def test_deduplicate_and_separate_inference_from_a_partly_related_claim(map_env,
     thought = "I read Mara moving lamp 3 in part 1 as a sign of care."
     weak = "Corvus moved lamp 11 in part 2 because he felt lonely."
     checks(app, monkeypatch, f"{thought} {line(1, 4)} {weak}",
-           verdicts={thought: "interpretation", weak: "none"})
+           verdicts={thought: "1", weak: "none"})
     answer = ask(api, bid, "How did Mara and Corvus move lamps?")[-1]["answer"]
     assert len(answer["claims"]) == 3
     ref, = answer["passages"]
@@ -166,20 +186,63 @@ def test_unique_location_and_budget_and_ambiguity():
     text = "Darcy and Elizabeth stood by the window."
     assert pool(f"{text} {text}") == []
     assert pool(text, source="Darcy and Elizabeth married.") == []
-    evidence = Evidence(pool(text))
-    questions = {}
-    state = {"sentence": "Darcy and Elizabeth married."}
-    assert evidence.nominate(state, questions, 30000) is None
-    state = {"sentence": text}
-    assert evidence.nominate(state, questions, 512) is None
-    assert set(state) == {"sentence"} and not questions
-    both = Evidence(pool(text) + pool(text, "other"))
-    assert both.nominate(state, questions, 30000) is None
-    item = evidence.nominate(state, questions, 30000)
-    assert item and "future title" not in json.dumps(state)
-    evidence.remember(item, text, ("Rejected.",), {"book_assertion": {"noul": .99},
-                        "excerpt_support": {"choice": "direct", "probabilities": {"direct": .99}}})
-    assert evidence.anchors([text]) == []   # a verdict for a different sentence prefix
+    assert found(pool(text), "Darcy and Elizabeth married.", kind="1") == ([], [])
+    assert found(pool(text) + pool(text, "other"), text) == ([], [])
+    [link], [state] = found(pool(text), text)
+    assert link["claim"] == text and "future title" not in json.dumps(state)
+    tight = Evidence(pool(text), run=lambda *_: 1 / 0, limit=512)
+    assert tight.find(text, text) is None       # too large to ask: no link, the reply stands
+
+
+def test_one_half_of_a_sentence_and_the_names_printed_beside_a_line():
+    text = "“Lydia, my love,” cried Mrs. Bennet. “You are the youngest.” Mary sighed at the music."
+    claim = "Lydia is the youngest girl, though Mary sighed at the music."
+    half = "Mary sighed at the music"
+    asked = []
+
+    def judge(state, _):
+        asked.append(state["claim"])
+        return verdict(state, None if state["claim"] != half else "1")
+    line, part, kind = Evidence(pool(text), run=judge).find(claim, claim)
+    assert (line.text, part, kind) == ("Mary sighed at the music.", half, "direct")
+    assert asked[0] == claim and part in claim
+    [link], [state] = found(pool(text), "Lydia is the youngest.", kind="1")
+    assert link["claim"] == "Lydia is the youngest." and "Lydia" in state["lines"]["1"]["around"]
+    assert found(pool(text), "In chapter 1, Mary sighed at the music.", kind="1")[0]
+    assert found(pool(text), "In chapter 2, Mary sighed at the music.", kind="1") == ([], [])
+    # One chapter named in words, or another one for this very clause, is not this line's.
+    for said in ("In chapter eighteen, Mary sighed at the music.", "In Chapter XVIII, Mary sighed at the music.",
+                 "In chapter 1 the party began, and in chapter 18 Mary sighed at the music."):
+        assert found(pool(text), said, kind="1")[0] == []
+    # A question asks; it states nothing, however near the answer is printed.
+    assert found(pool("Jane said, “What of the living?”"), "Jane spoke of the living.", kind="1") == ([], [])
+    assert "He is an old" not in answer_passages._parts("He is an old, intimate friend of the family.")
+
+
+def test_a_line_is_confirmed_on_its_own_and_two_printed_together_can_say_one_thing():
+    text = "Darcy wrote the letter. He gave it to Elizabeth. The rain stopped."
+    claim = "Darcy wrote Elizabeth a letter."
+
+    def judge(confirmed):
+        def run(state, _):
+            if "line" in state:
+                return {"states": {"noul": .97 if state["line"]["text"] == confirmed else .4}}
+            # Lines that could all do share the vote: none reaches .9 and none needs to.
+            return {"excerpt_support": {"probabilities": {n: .9 / len(state["lines"]) for n in state["lines"]}}}
+        return run
+    both = "Darcy wrote the letter. He gave it to Elizabeth."
+    line, *_ = Evidence(pool(text), run=judge(both)).find(claim, claim)
+    assert line.text == both == text[line.start:line.start + len(line.text)]
+    assert Evidence(pool(text), run=judge("another line")).find(claim, claim) is None
+    asked = []
+    over = Evidence(pool(text), run=lambda state, _: asked.append(state) or judge(both)(state, _))
+    over.close()                        # the reply is over: nothing more is asked or paid for
+    assert over.find(claim, claim) is None and not asked
+
+
+def test_a_line_denying_it_of_the_person_named_is_no_source():
+    assert found(pool("Darcy danced at the ball, but not with Elizabeth."),
+                 "Darcy danced with Elizabeth at the ball.", kind="1") == ([], [])
 
 
 def test_qualifiers_cut_by_retrieval_and_reversed_event_roles_are_ineligible():
@@ -188,9 +251,8 @@ def test_qualifiers_cut_by_retrieval_and_reversed_event_roles_are_ineligible():
     assert pool("It was a lie that Mr. " + event, source=event) == []
     assert pool("Darcy spoke to Mrs. Hurst.", source="Darcy spoke to Mrs.") == []
     assert pool(event, source=event[:-1]) == []
-    evidence = Evidence(pool(event))
-    assert evidence.nominate({"sentence": "Elizabeth betrayed Darcy."}, {}, 30000) is None
-    assert evidence.nominate({"sentence": "Darcy betrayed Elizabeth “in the rain”."}, {}, 30000) is None
+    assert found(pool(event), "Elizabeth betrayed Darcy.", kind="1") == ([], [])
+    assert found(pool(event), "Darcy betrayed Elizabeth “in the rain”.", kind="1") == ([], [])
 
 
 def test_storage_failure_preserves_the_answer_without_a_dead_link(map_env, monkeypatch):
@@ -208,13 +270,13 @@ def test_storage_failure_preserves_the_answer_without_a_dead_link(map_env, monke
 
 def test_invalid_auxiliary_scores_never_supply_an_anchor():
     text = "Darcy danced only once with Mrs. Hurst."
-    evidence = Evidence(pool(text))
-    item = evidence.nominate({"sentence": text}, {}, 30000)
-    assert item
+    assert found(pool(text), text)[0]
     for value in (1.1, float("nan"), None, True, "direct", .89):
-        evidence.remember(item, text, (), {"book_assertion": {"noul": .99},
-                          "excerpt_support": {"choice": "direct", "probabilities": {"direct": value}}})
-        assert not evidence.anchors([text])
+        assert found(pool(text), text, score=value)[0] == []
+    assert found(pool(text), text, kind="9")[0] == []           # a line it was never shown
+    unsaid = Evidence(pool(text), run=lambda state, _: verdict(state))
+    unsaid.show(text)                       # the sentence check found no story in it
+    assert unsaid.anchors() == []
 
 
 def test_notebook_revalidates_old_turns_beyond_the_history_limit_without_cached_text(map_env, monkeypatch):
@@ -317,7 +379,7 @@ def test_a_slow_intent_check_cannot_delay_the_stream_or_lose_a_reaction(map_env,
     for kind in ("none", "direct"):
         done.clear()
         text = line(2, 12)
-        checks(app, monkeypatch, text, verdicts={text: kind})
+        checks(app, monkeypatch, text, verdicts={text: "none"} if kind == "none" else None)
         answer = ask(api, bid)[-1]["answer"]
         assert answer["claims"] and "passages" not in answer
         assert joins == ([] if kind == "none" else [.05])
@@ -335,9 +397,13 @@ def test_qualifiers_quantity_named_recipient_and_quoted_words_cannot_be_swapped(
         ("Darcy danced twice with Elizabeth.", "Darcy danced once with Elizabeth."),
         ("Darcy called Elizabeth tolerable.", "Darcy called Elizabeth ‘quite tolerable’."),
     ):
-        assert Evidence(pool(text)).nominate({"sentence": claim}, {}, 30000) is None
+        assert found(pool(text), claim, kind="1") == ([], []), claim
+    # "Not" about something else in the same line denies nothing.
+    text = "“I am not afraid; for though I am the youngest, I am the tallest,” said Lydia."
+    assert found(pool(text), "Lydia is the youngest.", kind="1")[0]
+    assert found(pool("The right cuff was shiny."), "The right cuff was shiny for five inches.", kind="1") == ([], [])
     text = "Mr. Knightley was not only an old friend, but connected with the family."
-    assert Evidence(pool(text)).nominate({"sentence": "Mr. Knightley was an old friend."}, {}, 30000)
+    assert found(pool(text), "Mr. Knightley was an old friend.", kind="1")[0]
 
 
 def test_only_a_clipped_identity_window_can_trade_its_leading_fragment_for_a_read_ending():

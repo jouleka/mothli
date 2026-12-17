@@ -399,10 +399,15 @@ class PostgresTenantRepository:
             await conn.execute(
                 """SELECT state.bookmark,state.current_cfi AS cfi,state.position_epoch,
                           state.current_offset,state.high_water_offset,state.position_version,
-                          state.last_opened_at,state.updated_at
+                          state.last_opened_at,state.updated_at,
+                          -- the chapter the reader is in, which can be far past the bookmark
+                          COALESCE(place.atom,0) AS place_chapter
                    FROM public.books AS book
                    JOIN public.reading_state AS state
                      ON (state.owner_id,state.book_id,state.book_incarnation)
+                      =(book.owner_id,book.id,book.incarnation)
+                   LEFT JOIN public.read_position AS place
+                     ON (place.owner_id,place.book_id,place.book_incarnation)
                       =(book.owner_id,book.id,book.incarnation)
                    WHERE book.owner_id=%s AND book.id=%s AND book.deleted_at IS NULL""",
                 (owner_id.value, book_id),
@@ -881,9 +886,17 @@ class PostgresTenantRepository:
         return self._position_payload(row, applied=applied, conflict=conflict)
 
     async def reset_position(
-        self, owner_id: OwnerId, book_id: uuid.UUID, expected_epoch: int
+        self, owner_id: OwnerId, book_id: uuid.UUID, expected_epoch: int, *, fresh: bool = False
     ) -> dict:
         async with self._transaction(owner_id) as conn:
+            if fresh:
+                # The companion's lock for this book, before any row: a read-map write under way
+                # finishes before this clears the map, never after.
+                await conn.execute(
+                    "SELECT pg_advisory_xact_lock("
+                    "hashtextextended(%s::text || ':' || %s::text, 48))",
+                    (owner_id.value, str(book_id)),
+                )
             current = await (
                 await conn.execute(
                     """
@@ -920,6 +933,16 @@ class PostgresTenantRepository:
             ).fetchone()
             if row is None:
                 raise StalePositionEpochError
+            if fresh:
+                # The same three statements as the companion store's ``clear_read_map``, here so
+                # that a new pass and an empty read map are one change or none.
+                for statement in (
+                    "DELETE FROM public.read_ranges WHERE owner_id=%s AND book_id=%s",
+                    "DELETE FROM public.skimmed_ranges WHERE owner_id=%s AND book_id=%s",
+                    "UPDATE public.read_position SET atom=0,source_offset=0,updated_at=now() "
+                    "WHERE owner_id=%s AND book_id=%s",
+                ):
+                    await conn.execute(statement, (owner_id.value, book_id))
             position = await self._select_position(conn, owner_id, book_id)
         return self._position_payload(position, applied=True, conflict=None)
 

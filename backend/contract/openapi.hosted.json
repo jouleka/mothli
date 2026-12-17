@@ -1375,6 +1375,11 @@
       "PositionResetIn": {
         "additionalProperties": false,
         "properties": {
+          "fresh": {
+            "default": false,
+            "title": "Fresh",
+            "type": "boolean"
+          },
           "position_epoch": {
             "maximum": 9.223372036854776e+18,
             "minimum": 0.0,

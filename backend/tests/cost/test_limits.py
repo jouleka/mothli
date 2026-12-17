@@ -109,7 +109,9 @@ def test_embedding_usage_uses_the_same_pre_call_reservation_and_ledger(tmp_path)
     assert row["phase"] == "search-embedding" and row["input_tokens"] == 9 and row["usd"] > 0
 
 
-def test_huge_chapter_is_split_without_dropping_text_and_keeps_one_receipt_cost(tmp_path):
+def test_huge_chapter_is_split_without_dropping_text_and_keeps_one_receipt_cost(
+        tmp_path, monkeypatch):
+    monkeypatch.setattr("app.ingest.chapter_extraction._PIECES_AT_ONCE", 1)        # the order is asserted
     catalog = _catalog(tmp_path)
     client = LLMClient(provider="stub", allow_stub=True, env={})
     roster = []
@@ -182,7 +184,9 @@ def test_operator_reconcile_converts_crash_reservation_to_conservative_ledger_en
     assert row["phase"] == "synthesis-reconciled-reserved" and row["usd"] == 0.1
 
 
-def test_local_transport_chunking_reserves_harness_headroom_with_a_large_roster(tmp_path):
+def test_local_transport_chunking_reserves_harness_headroom_with_a_large_roster(
+        tmp_path, monkeypatch):
+    monkeypatch.setattr("app.ingest.chapter_extraction._PIECES_AT_ONCE", 1)        # the order is asserted
     catalog = _catalog(tmp_path)
     settings = _settings(cost_max_input_tokens_per_call=60_000,
                          cost_max_output_tokens_per_call=4096,

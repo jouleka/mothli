@@ -6,7 +6,9 @@ settings, a cooperative stop check and a sleep; everything about the local worke
 pool, per-book state, single-flight enqueue, the local source file, lifecycle and caches) stays there.
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import json
+from threading import BoundedSemaphore, Event, Lock
 
 from app.cost import (
     budgeted_completion,
@@ -38,6 +40,11 @@ from app.llm.jev import JevUnavailable
 from app.llm.jev_budget import budgeted_jev
 
 _RESOLVE_THRESHOLD = 0.82
+# A chapter's pieces, and the checks of one piece, do not read each other, so they run together.
+# An account may hold 8 open calls in hosted mode (``max_companion_calls_in_flight``), and each
+# piece's extraction stays open until the chapter is committed: the checks share what is left of 7.
+# A chapter in 6 pieces or more is checked one call at a time.
+_PIECES_AT_ONCE, _CHECKS_AT_ONCE, _OPEN_CALLS = 3, 4, 7
 _MALFORMED_RETRY_DELAYS = (0.25,)                # initial attempt + one bounded corrective retry
 _GROUNDING_REPAIR_INSTRUCTION = (
     "Generate a fresh complete extraction. A previous candidate failed chapter grounding. "
@@ -95,6 +102,10 @@ def _empty_extraction(text):
     return empty, {"in": 0, "out": 0}, 0.0, [], clearance
 
 
+class _PieceFailed(RuntimeError):
+    """Another piece of this chapter failed: this one makes no further call."""
+
+
 class ChapterExtraction:
     """Extract, review, prepare and commit chapters in order, over a caller's catalog and memory."""
 
@@ -110,6 +121,13 @@ class ChapterExtraction:
         # The client the chapter being extracted is extracted with (``_extraction_client``).
         self._extractor = None
         self._reviewer = None
+        self._checks = BoundedSemaphore(1)
+        self._begun, self._failed = Event(), Event()
+
+    def _go_on(self):
+        self._check_stopping()
+        if self._failed.is_set():
+            raise _PieceFailed("another piece of the chapter failed")
 
     def _note(self, event, **details):
         if self._observe is not None:
@@ -158,31 +176,48 @@ class ChapterExtraction:
         if not text.strip():
             return _empty_extraction(text)
         _system, chunks, _review_limit = self._extraction_chunks(title, roster, text, book_type, content_language)
-        parts, reservations = [], []
-        usage_total, usd_total = {"in": 0, "out": 0}, 0.0
-        try:
-            for chunk in chunks:
+        self._checks = BoundedSemaphore(max(1, min(_CHECKS_AT_ONCE, _OPEN_CALLS - len(chunks))))
+        self._begun, self._failed = Event(), Event()
+        errors, guard = [], Lock()
+
+        def cleared(number):
+            # The first call is the one a spending cap may refuse (ADR 0042): nothing else is
+            # asked for before it has been made.
+            if number:
+                self._begun.wait()
+            try:
                 feedback = ()
                 for repair in (False, True):
-                    self._check_stopping()
+                    self._go_on()
                     try:
-                        value, usage, usd, ids, clearance = self._complete_extraction_once(
-                            book_id, ordinal, title, roster, chunk, book_type=book_type,
+                        return self._complete_extraction_once(
+                            book_id, ordinal, title, roster, chunks[number], book_type=book_type,
                             content_language=content_language, repair=repair, repair_feedback=feedback,
                         )
-                        break
                     except ExtractionGroundingRejected as exc:
                         self._note("rejected", ordinal=ordinal, repair=repair)
                         if repair:
                             raise
                         feedback = exc.repair_feedback
-                parts.append((chunk, value, clearance))
-                reservations.extend(ids)
-                usage_total = {key: usage_total[key] + usage[key] for key in ("in", "out")}
-                usd_total += usd
-            extraction, clearance = merge_reviewed_extractions(text, parts)
-            return extraction, usage_total, usd_total, reservations, clearance
-        except Exception:
+            except BaseException as exc:
+                with guard:
+                    errors.append(exc)
+                self._failed.set()
+                return None
+            finally:
+                self._begun.set()
+
+        with ThreadPoolExecutor(max_workers=_PIECES_AT_ONCE, thread_name_prefix="extraction") as pool:
+            pieces = list(pool.map(cleared, range(len(chunks))))
+        reservations = [held for piece in pieces if piece for held in piece[3]]
+        try:
+            if errors:
+                raise errors[0]
+            extraction, clearance = merge_reviewed_extractions(
+                text, [(chunk, piece[0], piece[4]) for chunk, piece in zip(chunks, pieces)])
+            return (extraction, {key: sum(piece[1][key] for piece in pieces) for key in ("in", "out")},
+                    sum(piece[2] for piece in pieces), reservations, clearance)
+        except BaseException:
             # Cleared chunks stay private until the whole chapter is ready. A later failure
             # settles their actual spend but cannot publish partial facts or a completion receipt.
             for reservation_id in reservations:
@@ -246,7 +281,7 @@ class ChapterExtraction:
         usd_total = 0.0
         try:
             for chunk in chunks:
-                self._check_stopping()
+                self._go_on()
                 prompt = extract_user_prompt(
                     title, roster, chunk, book_type=book_type,
                     content_language=content_language,
@@ -256,7 +291,7 @@ class ChapterExtraction:
                                + json.dumps({"criticism": list(repair_feedback)}, ensure_ascii=False)
                                + _REPAIR_FEEDBACK_END)
                 for attempt in range(len(_MALFORMED_RETRY_DELAYS) + 1):
-                    self._check_stopping()
+                    self._go_on()
                     result = None
                     try:
                         result = budgeted_completion(
@@ -273,31 +308,34 @@ class ChapterExtraction:
                             defer_settlement=True,
                         )
                         reservations.append(result.reservation_id)
+                        self._begun.set()
                         validated = Extraction.model_validate(result.value).model_dump(mode="json")
 
                         def reviewed_complete(system, user, *, tier, schema):
-                            self._check_stopping()
-                            reviewed = budgeted_completion(
-                                self._catalog, self._settings, reviewer, book_id,
-                                phase="extraction-review", system=system, user=user, tier=tier,
-                                schema=schema, chapter_ordinal=ordinal,
-                            )
+                            with self._checks:
+                                self._go_on()
+                                reviewed = budgeted_completion(
+                                    self._catalog, self._settings, reviewer, book_id,
+                                    phase="extraction-review", system=system, user=user, tier=tier,
+                                    schema=schema, chapter_ordinal=ordinal,
+                                )
                             # A review can use another model. Keep its settled ledger row separate
                             # so the extraction-only durable receipt is truthful during crash recovery.
                             return reviewed.value, reviewed.usage
 
                         def screen_extraction(payload):
-                            self._check_stopping()
+                            self._go_on()
                             jev = getattr(self._client, "jev", None)
                             if not getattr(self._settings, "jev_extraction_enabled", False) or jev is None:
                                 return
                             def run(state, questions):
-                                self._check_stopping()
-                                return budgeted_jev(
-                                    self._catalog, self._settings, jev, book_id,
-                                    phase="jev-extraction-screen", state=state, questions=questions,
-                                    chapter_ordinal=ordinal,
-                                ).value
+                                with self._checks:
+                                    self._go_on()
+                                    return budgeted_jev(
+                                        self._catalog, self._settings, jev, book_id,
+                                        phase="jev-extraction-screen", state=state, questions=questions,
+                                        chapter_ordinal=ordinal,
+                                    ).value
                             try:
                                 issues = jev_tasks.extraction_issues(payload, run=run,
                                     input_limit=self._settings.cost_max_input_tokens_per_call)
@@ -316,6 +354,7 @@ class ChapterExtraction:
                             chunk, validated, roster, complete=reviewed_complete,
                             max_output_tokens=self._settings.cost_max_output_tokens_per_call,
                             max_input_tokens=review_input_limit, repair_invalid=True,
+                            at_once=_CHECKS_AT_ONCE,
                             screen=(screen_extraction if getattr(self._settings, "jev_extraction_enabled", False)
                                     and getattr(self._client, "jev", None) is not None else None),
                         )

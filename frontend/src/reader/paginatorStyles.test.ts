@@ -55,7 +55,7 @@ describe("a forced break at the start of a spine item", () => {
 
   test("opens in the first column and preserves the next chapter break and saved range", () => {
     // The paginator maps publisher page breaks to column breaks in reflowable EPUBs.
-    doc.head.innerHTML = "<style>.chapter { break-before: column }</style>";
+    doc.head.innerHTML = "<style>.chapter, h3 { break-before: column }</style>";
     doc.body.innerHTML = ` <!-- chapter start -->
       <div class="chapter"><h3>The first</h3></div>
       <div class="chapter"><h3>The next</h3></div>`;
@@ -68,6 +68,8 @@ describe("a forced break at the start of a spine item", () => {
     const before = (element: Element) => doc.defaultView!.getComputedStyle(element).breakBefore;
     expect(before(doc.body.firstElementChild!)).toBe("auto");
     expect(before(doc.body.lastElementChild!)).toBe("column");
+    // The heading inside the first box asked for a page of its own too (Project Gutenberg).
+    expect([...doc.querySelectorAll("h3")].map(before)).toEqual(["auto", "column"]);
     expect(toRange(doc, parse(bookmark)).toString()).toBe("The first");
   });
 

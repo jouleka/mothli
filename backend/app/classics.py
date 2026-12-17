@@ -24,6 +24,7 @@ from datetime import UTC, datetime
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
+from time import monotonic
 from typing import NamedTuple
 from urllib.parse import urljoin, urlsplit
 
@@ -46,6 +47,8 @@ _DOWNLOAD_URLS = (
 _ALLOWED_HOSTS = frozenset({"gutenberg.pglaf.org", "www.gutenberg.org", "gutenberg.org"})
 _MAX_REDIRECTS = 4
 _TIMEOUT = httpx.Timeout(30.0, connect=10.0)
+# The whole file from one address: the timeouts above never end a download that only trickles.
+_PATIENCE_SECONDS = 40
 _USER_AGENT = "Mothli-reader (reader-initiated single download)"
 _ID = re.compile(r"[1-9][0-9]{0,6}")
 MAX_PAGE = 60
@@ -378,8 +381,10 @@ def fetch_cover(entry, *, client=None):
 
 
 def _download(client, url, max_bytes):
-    url = _checked(url)
+    url, until = _checked(url), monotonic() + _PATIENCE_SECONDS
     for _hop in range(_MAX_REDIRECTS + 1):
+        if monotonic() > until:
+            raise httpx.ReadTimeout("the download was too slow")
         with client.stream("GET", url) as response:
             if response.status_code in (301, 302, 303, 307, 308):
                 location = response.headers.get("location")
@@ -391,6 +396,8 @@ def _download(client, url, max_bytes):
                 raise _Missing
             chunks, total = [], 0
             for chunk in response.iter_bytes():
+                if monotonic() > until:
+                    raise httpx.ReadTimeout("the download was too slow")
                 total += len(chunk)
                 if total > max_bytes:
                     raise ClassicTooLarge("This book is too large to add.")

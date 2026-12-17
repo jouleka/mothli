@@ -444,7 +444,7 @@ def capture_sentences(sink):
     import app.stream_conversation as stream
     original = stream.gate_sentences
 
-    def recording(deltas, check, safe, *, pool):
+    def recording(deltas, check, safe, **given):
         text = []
 
         def tee():
@@ -452,7 +452,7 @@ def capture_sentences(sink):
                 text.append(delta)
                 yield delta
 
-        for event in original(tee(), check, safe, pool=pool):
+        for event in original(tee(), check, safe, **given):
             if event[0] == "end":
                 sink.append({"written": stream.take_sentences("".join(text), final=True)[0],
                              "shown": list(event[1])})

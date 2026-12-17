@@ -229,8 +229,9 @@ def test_an_empty_shelf_does_not_stop_the_home_conversation_being_distilled(bare
 
 # --- with books on the shelf nothing changes -------------------------------------------------------
 # The prompt and instructions of a home reply with books on the shelf, as main wrote them before
-# this change (9e1a59f), for the three-book shelf below and a fixed list of candidates.
-MAIN_SYSTEM = "6b8fd6f272da114d577668aafd6ebc35fc15002e04bd2d123afce98dceab0448"
+# this change (9e1a59f), for the three-book shelf below and a fixed list of
+# candidates. The instructions have since changed for every shelf: nothing follows a "not yet" (AHEAD).
+MAIN_SYSTEM = "dbe8dcbd7ab96302043f7965bacd6e094946c744110f87769aa7dbbc43132efe"
 MAIN_PROMPT = "933ae137ebb0b480ff8c981e01dcbc6d7482e78367068b67e58edff8e4cf3f30"
 
 

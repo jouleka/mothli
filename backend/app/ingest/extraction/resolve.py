@@ -43,10 +43,12 @@ ROLE_NOUNS = {
     "母亲", "父亲", "哥哥", "弟弟", "姐姐", "妹妹", "儿子", "女儿", "妻子", "丈夫",
 }
 _PRONOUNS = {"i", "us", "we", "he", "she", "they", "me", "him", "them", "you", "it", "my"}
-_NAME_HONORIFICS = {
-    "father", "elder", "brother", "sister", "abbot", "priest", "madame", "madam", "mister",
-    "mr", "mrs", "doctor", "dr", "captain", "colonel", "general",
-}
+# "Mrs" and "Madame" are not here: the bare surname is somebody else in her family.
+_CLERICAL = {"father", "elder", "brother", "abbot", "priest"}
+_NAME_HONORIFICS = _CLERICAL | {"sister", "mister", "mr", "doctor", "dr", "dr.", "captain", "colonel",
+                                 "general"}
+# Two different titles are one person only in a monastery: Mr and Captain Weston may be brothers.
+_SAME_TITLE = {**dict.fromkeys(_CLERICAL, "cleric"), "dr": "doctor", "dr.": "doctor", "mr": "mister"}
 
 
 def _norm(s):
@@ -99,7 +101,7 @@ def _match_forms(name, aliases):
 
 
 def _honorific_keys(name, aliases):
-    """Narrow identity keys for a named honorific variant (Father Zossima <-> Zossima).
+    """Narrow identity keys, ``(title, name)``, for a named honorific variant (Father Zossima <-> Zossima).
 
     Bare forms contribute only when they are exactly one proper-name token; titled forms contribute
     only when removing one leading honorific leaves that same shape. Thus ``Father Karamazov`` does
@@ -110,10 +112,10 @@ def _honorific_keys(name, aliases):
         tokens = [_depossess(token) for token in _norm(form).split()]
         if not tokens or tokens[0] not in _NAME_HONORIFICS:
             continue
-        tokens = tokens[1:]
+        title, *tokens = tokens
         stripped = " ".join(tokens)
         if len(tokens) == 1 and len(_proper_tokens(stripped)) == 1:
-            keys.add(_norm_key(stripped))
+            keys.add((_SAME_TITLE.get(title, title), _norm_key(stripped)))
     return keys
 
 
@@ -140,10 +142,21 @@ def resolve_one(ent, roster, embed_fn=None, threshold=0.82):
     cand_tokens = set(_proper_tokens(ent["canonical_name"]))
     same_type = [r for r in roster if r["type"] == ent["type"]]
 
-    # 1a. roster-link, exact canonical (name-like)
+    # 1a. roster-link, exact canonical
     if ent.get("matched_roster"):
-        hits = [r for r in same_type if _namelike(r["canonical_name"])
-                and _norm(ent["canonical_name"]) == _norm(r["canonical_name"])]
+        hits = [r for r in same_type if _norm(ent["canonical_name"]) == _norm(r["canonical_name"])]
+        if not _namelike(ent["canonical_name"]):
+            # "his wife" is no name, but the extractor was shown the one it means and says so: when it
+            # was (not one new in this chapter), it is the only one, and no real name says otherwise.
+            own, theirs = ({token for form in names for token in _proper_tokens(form)
+                            if token.rstrip(".") not in ROLE_NOUNS}         # "mrs." is no name
+                           for names in (forms, [form for r in hits for form in _match_forms(
+                               r["canonical_name"], r.get("aliases", []))]))
+            if (len(hits) != 1 or type(hits[0]["entity_id"]) is not int
+                    or own and theirs and not own & theirs
+                    or any(forms & _match_forms(r["canonical_name"], r.get("aliases", []))
+                           for r in same_type if r is not hits[0])):
+                hits = []
         if len(hits) == 1:
             return {"action": "merge", "entity_id": hits[0]["entity_id"],
                     "method": "roster-link", "score": 1.0}
@@ -173,9 +186,9 @@ def resolve_one(ent, roster, embed_fn=None, threshold=0.82):
     honorifics = _honorific_keys(ent["canonical_name"], ent.get("aliases", []))
     bare_names = _bare_name_keys(ent["canonical_name"], ent.get("aliases", []))
     hhits = [r for r in same_type
-             if (honorifics & (_honorific_keys(r["canonical_name"], r.get("aliases", []))
-                               | _bare_name_keys(r["canonical_name"], r.get("aliases", []))))
-             or (bare_names & _honorific_keys(r["canonical_name"], r.get("aliases", [])))]
+             if (theirs := _honorific_keys(r["canonical_name"], r.get("aliases", []))) & honorifics
+             or {name for _, name in honorifics} & _bare_name_keys(r["canonical_name"], r.get("aliases", []))
+             or bare_names & {name for _, name in theirs}]
     if len(hhits) == 1:
         return {"action": "merge", "entity_id": hhits[0]["entity_id"],
                 "method": "honorific", "score": 1.0}

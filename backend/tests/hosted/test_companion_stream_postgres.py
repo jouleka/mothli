@@ -899,11 +899,12 @@ def test_answer_passages_require_current_owners_visible_assistant_turn(chat_app,
     stand = StandIns(client, monkeypatch, reply=line(2, 31))
 
     def review(state, questions, **options):
-        answers, usage = stand.evaluate(state, questions, **options)
-        if "excerpt_support" in questions:
-            assert state["excerpt"] == line(2, 31)
-            answers["excerpt_support"] = {"choice": "direct", "probabilities": {"direct": .99}}
-        return answers, usage
+        if "line" in state:
+            return {"states": {"noul": .99}}, {"in": 1, "out": 1}
+        if "excerpt_support" not in questions:
+            return stand.evaluate(state, questions, **options)
+        assert state["lines"]["1"]["text"] == line(2, 31)
+        return {"excerpt_support": {"choice": "1", "probabilities": {"1": .99}}}, {"in": 1, "out": 1}
 
     monkeypatch.setattr(client.jev, "evaluate", review)
     ref, = a.ask(first, "What did Corvus do?")[-1]["answer"]["passages"]
@@ -921,3 +922,17 @@ def test_answer_passages_require_current_owners_visible_assistant_turn(chat_app,
     a.mark(first, [2], read=False)
     assert a.call("POST", path, body).status_code == 404
     assert a.call("POST", path, batch).json() == {"turns": []}
+
+
+def test_read_it_fresh_starts_a_new_pass_and_forgets_what_was_read(chat_app, readers):
+    a = reader(chat_app, readers)
+    book = upload(a.client, a.tokens, "a", lamp_book())
+    a.read(book, 2, 30, 34)
+    assert a.call("GET", f"/api/books/{book}/position").json()["place_chapter"] == 2    # for Home
+    catalog, _ = adapters(chat_app[2], readers["a"])
+    edition = catalog.get_book(book)["incarnation"]
+    again = a.call("POST", f"/api/books/{book}/position/reset", {"position_epoch": 0})
+    assert again.status_code == 200 and catalog.get_read_map(book, incarnation=edition)
+    fresh = a.call("POST", f"/api/books/{book}/position/reset", {"position_epoch": 1, "fresh": True})
+    assert fresh.status_code == 200 and fresh.json()["position_epoch"] == 2
+    assert not catalog.get_read_map(book, incarnation=edition)

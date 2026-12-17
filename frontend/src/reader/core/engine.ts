@@ -15,7 +15,7 @@ import type { Relocation } from "../host/protocol";
 import { buildNameMatcher, markNames, nameAtPoint, rectInTopWindow, type NameIndex, type NameMatcher } from "../nameTaps";
 import { buildSectionAtomMap, normalizeHref } from "../offset";
 import type { PagesRead } from "../pagesRead";
-import { atomAtRange, pageAnchor, type ReadFrontierReporter } from "../readFrontier";
+import { atomAtRange, minutesToNextChapter, pageAnchor, type ReadFrontierReporter } from "../readFrontier";
 import { HIGHLIGHT_COLORS } from "../readerMarks";
 import {
   mapReaderToc,
@@ -447,7 +447,8 @@ export class ReaderEngine {
         report: offset != null ? { cfi: d.cfi, offset, completedChapter: atom } : null,
         finishCandidate: finalOffset !== null ? { cfi: d.cfi, offset: finalOffset } : null,
         page,
-        minutesLeft: typeof d.time?.section === "number" ? d.time.section : null,
+        minutesLeft: (d.range && minutesToNextChapter(m.atoms, atom, d.range))
+          ?? (typeof d.time?.section === "number" ? d.time.section : null),
         lastPassageText: d.range ? d.range.toString() : null,
       };
       deliver(relocation, anchors);

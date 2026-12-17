@@ -66,11 +66,11 @@ from app.passage_embedder import load_embedder  # noqa: E402
 from app.passage_models import passage_model  # noqa: E402
 from app.read_map import read_snapshot  # noqa: E402
 from app.retrieval_passages import normalize_source, passage_windows  # noqa: E402
-from app.stream_conversation import (INDEX_SEMANTIC_LIMIT, reply_sources,  # noqa: E402
+from app.stream_conversation import (INDEX_ROWS, INDEX_SEMANTIC_LIMIT, reply_sources,  # noqa: E402
                                      with_index_hits)
 
 BOOK_ID = "book"
-WANT = 6                    # what the reply asks the door for (passage_search.REPLY_WANT)
+WANT = INDEX_ROWS           # what the reply asks the door for
 CATEGORIES = {"a": "the book's own words", "b": "paraphrase", "c": "another form of a name",
               "d": "vague recall", "e": "follow-up using history", "f": "chapter by number"}
 

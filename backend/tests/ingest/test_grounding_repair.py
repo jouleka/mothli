@@ -4,6 +4,8 @@ All completion responses below are canned. These tests exercise orchestration, n
 and construct an explicit offline runtime even when a developer has real credentials configured.
 """
 import json
+from threading import Lock
+from time import sleep
 from types import SimpleNamespace
 
 import pytest
@@ -393,6 +395,7 @@ def test_rejected_pass_spend_counts_against_actual_catalog_budget_before_repair(
 
 
 def test_actual_repair_input_budget_includes_capped_multibyte_diagnostics(runtime, monkeypatch):
+    monkeypatch.setattr(extraction_module, "_PIECES_AT_ONCE", 1)        # the order is asserted
     baseline, calls = _memory(runtime), []
     system = extract_system_for(runtime.book_type, runtime.language)
     empty = extract_user_prompt(runtime.chapter["title"], runtime.roster, "",
@@ -422,6 +425,7 @@ def test_actual_repair_input_budget_includes_capped_multibyte_diagnostics(runtim
 
 def test_late_chunk_rejection_repairs_only_that_chunk_without_publishing_partial_facts(
         runtime, monkeypatch):
+    monkeypatch.setattr(extraction_module, "_PIECES_AT_ONCE", 1)        # the order is asserted
     baseline, calls, extraction_prompts, review_sources = _memory(runtime), [], [], []
     system = extract_system_for(runtime.book_type, runtime.language)
     empty = extract_user_prompt(runtime.chapter["title"], runtime.roster, "",
@@ -543,6 +547,7 @@ def test_mixed_model_review_charge_is_not_replayed_during_receipt_crash_recovery
 
 
 def test_late_chunk_repair_failure_withholds_previously_cleared_chunks(runtime, monkeypatch):
+    monkeypatch.setattr(extraction_module, "_PIECES_AT_ONCE", 1)        # the order is asserted
     baseline, reviews, calls = _memory(runtime), [], []
     system = extract_system_for(runtime.book_type, runtime.language)
     empty = extract_user_prompt(runtime.chapter["title"], runtime.roster, "",
@@ -561,4 +566,38 @@ def test_late_chunk_repair_failure_withholds_previously_cleared_chunks(runtime, 
     assert _memory(runtime) == baseline
     assert runtime.catalog.get_state(runtime.book_id)["ingest_progress"] == 1
     assert _totals(_costs(runtime)) == {"in": 3 * (11 + 13), "out": 3 * (3 + 2)}
+    _assert_no_pending(runtime)
+
+
+@pytest.mark.parametrize("fails", [False, True])
+def test_pieces_run_together_after_the_first_call_and_within_the_calls_an_account_may_hold(
+        runtime, monkeypatch, fails):
+    system = extract_system_for(runtime.book_type, runtime.language)
+    empty = extract_user_prompt(runtime.chapter["title"], runtime.roster, "",
+                                book_type=runtime.book_type, content_language=runtime.language)
+    runtime.settings.cost_max_input_tokens_per_call = estimate_input_tokens(system, empty, Extraction) + 8000
+    guard, running, open_calls, extracted, reviewed = Lock(), [], [], [], []
+
+    def complete(system, user, *, tier, schema):
+        with guard:
+            running.append(schema)
+            together = len(running)
+            open_calls.append((together, len(runtime.catalog.get_cost_reservations(runtime.book_id))))
+            (extracted if schema is Extraction else reviewed).append(user)
+            late = schema is not Extraction and len(reviewed) > 1
+        sleep(.03)
+        with guard:
+            running.remove(schema)
+        if schema is Extraction:
+            return _extraction(empty_entities=True), {"in": 11, "out": 3}
+        return _verdict(reject=fails and late, user=user), {"in": 13, "out": 2}
+    monkeypatch.setattr(runtime.client, "complete", complete)
+    status = _advance(runtime)
+    assert open_calls[0][0] == 1 and max(n for n, _ in open_calls) > 1
+    assert max(held for _, held in open_calls) <= 7
+    assert status["status"] == ("error" if fails else "done")
+    if not fails:
+        assert sum(len(reviewed_source(user)) for user in reviewed) == len(runtime.chapter["text"])
+    assert _totals(_costs(runtime)) == {"in": 11 * len(extracted) + 13 * len(reviewed),
+                                        "out": 3 * len(extracted) + 2 * len(reviewed)}
     _assert_no_pending(runtime)

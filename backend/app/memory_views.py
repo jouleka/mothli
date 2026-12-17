@@ -91,8 +91,20 @@ def _coalesce_honorific_characters(characters, relationships, *, variants=None):
     return merged_characters, merged_relationships
 
 
+def _called(name, aliases):
+    """Somebody first met as "his wife" goes by the first real name revealed since, "Mrs. Bennet"."""
+    def real(form):
+        return any(is_proper_word(word.text) for word in words(form))
+    shown = name if real(name) else next(filter(real, aliases), name)
+    return shown, [form for form in [name, *aliases] if form != shown]
+
+
 def _people(v, aliases):
-    return [{**row, "aliases": aliases.get(row["entity_id"], [])} for row in v.characters()]
+    people = []
+    for row in v.characters():
+        name, others = _called(row["canonical_name"], aliases.get(row["entity_id"], []))
+        people.append({**row, "canonical_name": name, "aliases": others})
+    return people
 
 
 def graph_payload(mem, eff):
@@ -263,7 +275,7 @@ def notes_payload(mem, eff):
     v = mem.view(eff)
     titles = {c["chapter_key"]: c["title"] for c in v.chapters()}
     new_by_ch: dict[int, list] = {}
-    for e in v.characters():                                  # type='character', revealed_at<=eff
+    for e in _people(v, v.alias_index()):                     # type='character', revealed_at<=eff
         new_by_ch.setdefault(e["revealed_at"], []).append(
             {"entity_id": e["entity_id"], "name": e["canonical_name"]})
     events_by_ch: dict[int, list] = {}
@@ -317,8 +329,9 @@ def _character_card(mem, eff, entity_id, members=()):
     if bio is None:
         return None
     id2name = {e["entity_id"]: e["canonical_name"]
-               for t in ("character", "place", "faction", "object")
+               for t in ("place", "faction", "object")
                for e in v.entities_of_type(t)}
+    id2name.update((e["entity_id"], e["canonical_name"]) for e in _people(v, v.alias_index()))
     folded = set(members) - {entity_id}
     ours = folded | {entity_id}
     ties, seen = [], set()
@@ -334,6 +347,8 @@ def _character_card(mem, eff, entity_id, members=()):
         seen.add(other)                               # emits overlapping edges; keep the first (earliest)
         ties.append({"entity_id": other, "name": id2name[other], "rel_type": e["rel_type"],
                      "label": e["label"], "direction": direction})
-    return {"entity_id": entity_id, "name": bio["name"], "type": bio["type"],
-            "aliases": bio["aliases"], "first_seen": bio["first_seen"],
+    name, aliases = (_called(bio["name"], bio["aliases"]) if bio["type"] == "character"
+                     else (bio["name"], bio["aliases"]))
+    return {"entity_id": entity_id, "name": name, "type": bio["type"],
+            "aliases": aliases, "first_seen": bio["first_seen"],
             "status": bio["state"], "ties": ties}
