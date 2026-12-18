@@ -560,7 +560,8 @@ def refresher_payload(desk, book_id):
                 if row["revealed_at"] in volume.numbers and (row["summary"] or "").strip()]
         busiest = sorted((entry for entry in volume.roster if entry["type"] == "character"),
                          key=lambda entry: -len(_event_ids(volume.events, entry["members"])))[:PEOPLE]
-        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster}
+        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster
+                 if entry["type"] == "character"}      # who they were to whom: "our club" is nobody
         ties = {}
         for tie in volume.world["relationships"]:
             for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
