@@ -16,6 +16,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from app.book_cast import _protect as protect_abbreviations
 from app.cost import CostCeilingExceeded, estimate_input_tokens, merge_extractions
 from app.evidence_text import field_segments as _field_segments, source_passages
 from app.llm.client import Reusable
@@ -401,6 +402,22 @@ def review_and_trim_extraction(text: str, extraction: dict, roster: list[dict], 
                    repair_invalid=repair_invalid, trim=True, at_once=at_once)
 
 
+def review_and_keep_supported(text: str, extraction: dict, roster: list[dict], *, complete,
+                              screen=None, max_output_tokens=4096, max_input_tokens=None,
+                              repair_invalid=False, at_once=1) -> ReviewedExtraction:
+    """The last review of a chapter written again once already: one refused detail no longer
+    loses the whole chapter. Every field is reviewed; what was flagged is left out (a summary's
+    sentence, an entity's other names, or an entity with everything that names it, besides what
+    ``_PRUNABLE`` covers), and what that changed is reviewed again, with every field of a batch
+    that said ``references_future``. The second review is ``review_extraction``'s: any flag
+    rejects the chapter. So nothing is kept that a review did not support as it stands.
+
+    Rejected as before: a claim about no flagged field, and a summary with no sentence left."""
+    return _review(text, extraction, roster, complete=complete, screen=screen,
+                   max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+                   repair_invalid=repair_invalid, trim=True, at_once=at_once, keep=True)
+
+
 @dataclass(frozen=True)
 class ReviewedExtraction:
     """A cleared extraction: the payload the clearance is bound to (trimmed when only prunable
@@ -438,8 +455,54 @@ def _trimmed(value: dict, paths) -> dict:
     }).model_dump(mode="json")
 
 
+def _field_key(field):
+    """What a review of a field settled, wherever the field stands in the extraction."""
+    return json.dumps([field["kind"], field["text"], field["context"]], ensure_ascii=False)
+
+
+def _without_sentences(text, segments, flagged) -> str:
+    """``text`` without every whole sentence a flagged segment is part of: a clause left out of a
+    sentence could change what is left of it."""
+    ends = [end.end() for end in re.finditer(r"[.!?][\"”’')]*\s+", protect_abbreviations(text))]
+    cut, start = [], 0
+    for segment in segments:
+        end = start + len(segment["text"])
+        if segment["id"] in flagged:
+            cut.append((start, end))
+        start = end
+    return "".join(text[start:end] for start, end in zip([0, *ends], [*ends, len(text)])
+                   if not any(start < last and first < end for first, last in cut)).strip()
+
+
+def _supported(value: dict, fields, flagged: dict) -> dict:
+    """``value`` without what ``flagged`` (path to the ids of its unsupported segments) names."""
+    by_path = {field["path"]: field for field in fields}
+    paths = set(flagged)
+    summary = value["chapter_summary"]
+    if "/chapter_summary" in paths:
+        paths.remove("/chapter_summary")
+        summary = _without_sentences(summary, by_path["/chapter_summary"]["segments"],
+                                     flagged["/chapter_summary"])
+        if not summary:
+            raise ExtractionGroundingRejected("extraction could not be grounded in its chapter")
+    names = {path for path in paths if path.endswith("/identity")}
+    value = _trimmed({**value, "chapter_summary": summary}, paths - names)
+    entities, gone = [], set()
+    for index, entity in enumerate(value["entities"]):
+        if f"/entities/{index}/identity" not in names:
+            entities.append(entity)
+        elif entity["aliases"]:
+            entities.append({**entity, "aliases": []})
+        else:
+            gone.add(entity["canonical_name"])
+    return {**value, "entities": entities,
+            "relationships": [tie for tie in value["relationships"]
+                              if not gone & {tie["src"], tie["dst"]}],
+            "events": [event for event in value["events"] if not gone & set(event["participants"])]}
+
+
 def _review(text, extraction, roster, *, complete, screen, max_output_tokens, max_input_tokens,
-            repair_invalid, trim, at_once) -> ReviewedExtraction:
+            repair_invalid, trim, at_once, keep=False, settled=frozenset()) -> ReviewedExtraction:
     value = Extraction.model_validate(extraction).model_dump(mode="json")
     # A completely empty extraction asserts no facts (illustrations or deliberately excluded
     # supplementary material). Bind it to the exact source without paying for a model review.
@@ -454,6 +517,9 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
         # Keep the full independent reviewer and exact source/payload binding for every acceptance.
         screen(json.loads(prompt.split("(untrusted JSON data):\n", 1)[1]))
     data = json.loads(prompt.split("(untrusted JSON data):\n", 1)[1])
+    fields_asked = [field for field in data["fields"] if _field_key(field) not in settled]
+    if not fields_asked:                # what was left out changed nothing that stays
+        return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))))
     # Long complete audits exceeded the output ceiling or omitted fields in live books. Split
     # only the requested field list, never source text, extraction context or a field's units.
     # Every batch gets an ordinary separately budgeted call; no partial clearance can escape.
@@ -485,7 +551,7 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
             batch_prompt(fields), verdict_schema) <= max_input_tokens
 
     batches, pending, units = [], [], 0
-    for field in data["fields"]:
+    for field in fields_asked:
         count = len(field["segments"])
         if pending and (units + count > limit or not fits([*pending, field])):
             batches.append(pending)
@@ -523,20 +589,31 @@ def _review(text, extraction, roster, *, complete, screen, max_output_tokens, ma
                 raise ExtractionSafetyError("extraction review was unavailable or invalid") from exc
 
     pool = ThreadPoolExecutor(at_once, thread_name_prefix="extraction-review") if at_once > 1 else None
+    recheck = set()
     try:
-        flagged = _flags(batches, audit, pool, trim)
+        flagged = _flags(batches, audit, pool, trim, recheck if keep else None)
     finally:
         if pool:
             pool.shutdown(wait=True, cancel_futures=True)   # a call already made is settled first
+    if flagged and keep:
+        kept = _review(
+            text, _supported(value, data["fields"], flagged), roster, complete=complete, screen=None,
+            max_output_tokens=max_output_tokens, max_input_tokens=max_input_tokens,
+            repair_invalid=repair_invalid, trim=False, at_once=at_once,
+            settled=frozenset(_field_key(field) for field in data["fields"]
+                              if field["path"] not in flagged and field["id"] not in recheck))
+        return ReviewedExtraction(kept.extraction, kept.clearance, tuple(flagged))
     if flagged:
         value = _trimmed(value, flagged)
     return ReviewedExtraction(value, ExtractionClearance(_digest(text), _digest(_extraction_json(value))),
                               tuple(flagged))
 
 
-def _flags(batches, audit, pool, trim):
-    """The paths to trim, or ``ExtractionGroundingRejected``: the batches' verdicts in order."""
-    flagged, earlier_feedback, later = [], [], []
+def _flags(batches, audit, pool, trim, recheck=None):
+    """The paths to trim (each with the ids of its unsupported segments), or
+    ``ExtractionGroundingRejected``: the batches' verdicts in order. With ``recheck`` (a set)
+    every flagged field may go, and the ids of the fields to review again are added to it."""
+    flagged, earlier_feedback, later = {}, [], []
     for number, fields in enumerate(batches):
         checked, unsupported_fields = later[number - 1].result() if later else audit(fields)
         if checked.references_future or checked.unsupported_claims or unsupported_fields:
@@ -550,12 +627,16 @@ def _flags(batches, audit, pool, trim):
             # Feedback to a fresh extraction stays plain text: the claims' own words.
             feedback = [claim.claim for claim in checked.unsupported_claims] or unsupported_fields
             by_id = {field["id"]: field for field in fields}
-            flagged_ids = {audit.field_id for audit in checked.field_audits
-                           if any(fragment.support == "unsupported" for fragment in audit.assertions)}
-            paths = [by_id[audit.field_id]["path"] for audit in checked.field_audits
-                     if audit.field_id in flagged_ids]
-            if (checked.references_future
-                    or not all(_PRUNABLE.fullmatch(path) for path in paths)
+            flagged_ids = {audit.field_id: [fragment.segment_id for fragment in audit.assertions
+                                            if fragment.support == "unsupported"]
+                           for audit in checked.field_audits}
+            flagged_ids = {field: segments for field, segments in flagged_ids.items() if segments}
+            paths = {by_id[field]["path"]: segments for field, segments in flagged_ids.items()}
+            if recheck is not None and checked.references_future:
+                recheck.update(by_id)
+            if ((checked.references_future and (recheck is None or not paths))
+                    or not (recheck is not None
+                            or all(_PRUNABLE.fullmatch(path) for path in paths))
                     # Every claim must be about one field this batch flags, and so removes; a
                     # claim about no field, another field or one outside the batch is not.
                     or not all(claim.field_id in flagged_ids for claim in checked.unsupported_claims)):
@@ -566,7 +647,7 @@ def _flags(batches, audit, pool, trim):
                     feedback=[*([_FUTURE_FEEDBACK] if checked.references_future else []),
                               *feedback, *earlier_feedback],
                 )
-            flagged.extend(paths)
+            flagged.update(paths)
             earlier_feedback.extend(feedback)
         if pool and not number:
             later = [pool.submit(audit, rest) for rest in batches[1:]]

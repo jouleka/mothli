@@ -1157,6 +1157,7 @@ def test_chapter_grounding_review_blocks_unproved_memory_and_can_resume(tmp_path
                 assert payload["extraction"]["events"]
                 return canned_grounding_verdict(
                     user, unsupported_claims=[] if heal["value"] else ["unsupported assertion"],
+                    schema=schema,
                 ), {
                     "in": 23, "out": 5,
                 }

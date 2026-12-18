@@ -6,6 +6,8 @@ Grounding regressions must set their disputed fragments/evidence explicitly inst
 """
 import json
 
+from app.ingest.extraction.validation import LocatedExtractionVerdict
+
 
 def review_payload(user):
     return json.loads(user.split("(untrusted JSON data):\n", 1)[1])
@@ -15,7 +17,10 @@ def reviewed_source(user):
     return "".join(part["text"] for part in review_payload(user)["source_passages"])
 
 
-def canned_grounding_verdict(user, *, unsupported_claims=(), references_future=False):
+def canned_grounding_verdict(user, *, unsupported_claims=(), references_future=False, schema=None):
+    """``schema``: the verdict asked for; one that locates its claims gets each about no field."""
+    if schema is LocatedExtractionVerdict:
+        unsupported_claims = [{"field_id": None, "claim": claim} for claim in unsupported_claims]
     payload = review_payload(user)
     chapter_ids = [part["id"] for part in payload["source_passages"] if part["text"].strip()]
     audits = []
