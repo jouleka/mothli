@@ -476,6 +476,10 @@ def _orphaned(sentence, cut, context):
                 and not _between_us(sentence))
 
 
+_ASKED_SHARED = re.compile(r"\b(?:in common|alike|similar)\b", re.I)
+_SHARED = re.compile(r"\b(?:both|share|alike|similar|in common|each)\b", re.I)
+
+
 def _between_us(sentence):
     """About the two talking, so it stands on its own."""
     return bool(re.match(r"(?:I|We|You)\b", sentence)) or sentence.endswith("?")
@@ -493,8 +497,9 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
     and runs here. A later sentence was judged assuming every earlier one stood, so once one is
     dropped the following ones are judged again against the sentences actually shown, and one
     that leant on it for who it is about (``context`` is the conversation so far) goes with it.
-    So does an ``ASIDE`` when nothing before it was kept: "Small talk was really earning its name."
-    answers nobody once the dance it was about has been dropped.
+    Two more go with it when nothing before them was kept: an ``ASIDE`` ("Small talk was really
+    earning its name." answers nobody once the dance it was about is gone), and what is true of one
+    person when the dropped sentence was the one on what both share, as asked.
     Yields ("sentence", text) and finally ("end", kept, dropped).
     """
     pending, kept, standing, buffer = deque(), [], [], ""
@@ -522,7 +527,8 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
                     ok or any(map(_NOT_YET.search, set(earlier) - set(kept)))):
                 ok = check(sentence, tuple(kept))
             orphan = cut and (_orphaned(sentence, cut, " ".join([context, *kept]))
-                              or not kept and ok == ASIDE and not _between_us(sentence))
+                              or not kept and not _between_us(sentence)
+                              and (ok == ASIDE or _ASKED_SHARED.search(context) and _SHARED.search(cut)))
             if ok and not orphan and safe(sentence):
                 kept.append(sentence)
                 cut = None
