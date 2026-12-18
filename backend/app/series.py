@@ -513,11 +513,15 @@ def refresher_payload(desk, book_id):
                 if row["revealed_at"] in volume.numbers and (row["summary"] or "").strip()]
         busiest = sorted((entry for entry in volume.roster if entry["type"] == "character"),
                          key=lambda entry: -len(_event_ids(volume.events, entry["members"])))[:PEOPLE]
+        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster}
         ties = {}
         for tie in volume.world["relationships"]:
             for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
-                ties.setdefault(str(person), []).append((tie["label"], other))
-        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster}
+                # One tie to a person, the one learned last; a sentence is not a reminder.
+                if str(other) in names and 0 < len(tie["label"] or "") <= TIE:
+                    mine = ties.setdefault(str(person), {})
+                    mine.pop(str(other), None)
+                    mine[str(other)] = tie["label"]
         books.append({**volume.about(),
                       "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": row["summary"]}
                                for row in told[-2:]],
@@ -525,9 +529,8 @@ def refresher_payload(desk, book_id):
                                  "text": _first_sentence(row["summary"])} for row in told],
                       "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
                                   "note": _note(volume.states, entry["members"]), "met": volume.met(entry),
-                                  "ties": [{"label": label, "name": names[str(other)]}
-                                           for label, other in ties.get(str(entry["entity_id"]), [])
-                                           if label and len(label) <= TIE and str(other) in names][-2:]}
+                                  "ties": [{"label": label, "name": names[other]} for other, label
+                                           in list(ties.get(str(entry["entity_id"]), {}).items())[-2:]]}
                                  for entry in busiest]})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}

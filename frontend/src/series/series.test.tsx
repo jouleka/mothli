@@ -18,7 +18,7 @@ const books = [shelfBook("a", "The First Lamp"), shelfBook("b", "The Second Lamp
 const first: EarlierBook = { book_id: "a", title: "The First Lamp", number: 1, chapters: 12, read: 12, through: 12, state: "finished", remembered: 12 };
 const told: Refresher = { series: { series_id: "s", name: "Lamps", number: 2 }, books: [{ ...first,
   last: [{ chapter: 12, text: "The lamp went out." }], story: [{ chapter: 11, text: "Wick lit it." }, { chapter: 12, text: "The lamp went out." }],
-  people: [{ entity_id: 1, name: "Mara", note: "At sea.", met: { chapter: 1, text: "Mara finds the lamp." }, ties: [{ label: "Sister.", name: "Wick" }] }] }] };
+  people: [{ entity_id: 1, name: "Mara", note: "At sea.", met: { chapter: 1, text: "Mara finds the lamp." }, ties: [{ label: "Sister.", name: "Wick" }, { label: "Mara keeps his lamp", name: "Tam" }] }] }] };
 const match = (how: "name" | "likely" | "reader" | "apart") => ({ book_id: "a", entity_id: 9, name: "Mara", how,
   note: how === "apart" ? null : "At sea.", met: how === "apart" ? null : { chapter: 1, text: "Mara finds the lamp." } });
 const looking = (how: Parameters<typeof match>[0], decide = vi.fn(async () => {})) => ({
@@ -118,7 +118,7 @@ test("the reminder says how far it reaches, and closes with Escape", async () =>
   const sheet = screen.getByRole("dialog");
   within(sheet).getByText("You read up to chapter 5 of 12, so I stop there too.");
   within(sheet).getByText("Where things stood");
-  within(sheet).getByText("Wick (sister)");
+  within(sheet).getByText("Wick (sister) · Tam (Mara keeps his lamp)");
   expect(within(sheet).queryByText("Wick lit it.")).toBeNull();
   fireEvent.click(within(sheet).getByRole("button", { name: /longer version/ }));
   within(sheet).getByText("Wick lit it.");

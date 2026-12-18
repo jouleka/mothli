@@ -112,7 +112,7 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
               <div><strong>{person.name}</strong>
                 {person.met && <p>{person.met.text}</p>}
                 {person.note && <p className="refresher-last">Last I noted: {person.note}</p>}
-                {person.ties.length > 0 && <small>{person.ties.map(tieWords).join(" · ")}</small>}</div>
+                {person.ties.length > 0 && <small>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</small>}</div>
             </li>
           ))}
         </ul>

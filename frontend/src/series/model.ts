@@ -37,8 +37,13 @@ export type HistoryBook = EarlierBook & {
 };
 export type PersonHistory = { books: HistoryBook[] };
 
-/** "Marilla Cuthbert, brother and sister": a tie beside the other name, as the notes word it. */
-export const tieWords = (tie: { label: string; name: string }) => `${tie.name} (${tie.label.replace(/\.$/, "").replace(/^[A-Z](?=[a-z]+(?: |$))/, (c) => c.toLowerCase())})`;
+/** "Marilla Cuthbert (brother and sister)": a tie beside the other name, as the notes word it. A
+ * note that begins with one of the two names keeps its capital. */
+export const tieWords = (tie: { label: string; name: string }, own = "") => {
+  const label = tie.label.replace(/\.$/, "");
+  const first = /^[A-Z][a-z]+(?=[ ,]|$)/.exec(label)?.[0];
+  return `${tie.name} (${first && !`${own} ${tie.name}`.includes(first) ? first.toLowerCase() + label.slice(first.length) : label})`;
+};
 
 export const volumeName = (number: number | null) => (number == null ? "Side story" : `Book ${number}`);
 
