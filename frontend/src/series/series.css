@@ -29,7 +29,7 @@
 .ribbon i { position: absolute; left: 0; right: 0; top: 12px; border-top: 3px solid; }
 .ribbon b { position: absolute; left: 0; top: 7px; width: 13px; height: 13px; box-sizing: border-box; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px var(--m-bg); }
 .ribbon.is-ahead i, .ribbon.is-gap i { border-top: 2px dotted var(--m-line-strong); }
-.ribbon.is-ahead b, .ribbon.is-gap b { background: var(--m-bg); border: 2px solid var(--m-line-strong); }
+.ribbon.is-ahead b, .ribbon.is-gap b { background: var(--m-bg); border: 2px solid var(--m-soft); }
 .ribbon.is-gap b { border-style: dashed; }
 .ribbon.is-here i { right: auto; width: calc((100% - var(--run)) / 100 * var(--pc)); }
 .ribbon.is-here::before { content: ""; position: absolute; left: calc((100% - var(--run)) / 100 * var(--pc) + 12px); right: 0; top: 12px; border-top: 2px dotted var(--m-line-strong); }
@@ -70,10 +70,13 @@
 /* ---------- sheets: the editor and the reminder ---------- */
 .series-scrim.mothli-library { position: fixed; max-width: none; min-height: 0; margin: 0; padding: 24px; background: color-mix(in srgb, #1f1b16 46%, transparent); }
 .fl-sheet.series-sheet { width: min(620px, 100%); }
-.series-field { display: grid; gap: 6px; }
+/* The way out stays in sight however far the sheet is read. */
+.series-sheet > * { grid-area: 1 / 1; }
+.series-sheet > .fl-sheet-close { position: sticky; z-index: 1; top: 12px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
+.series-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .series-field > span, .series-field-name { margin: 0; font: 600 13px/1.4 var(--m-ui); color: var(--m-soft); }
-.series-editor form { display: grid; gap: 14px; min-width: 0; }
-.series-field input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--m-line-strong); border-radius: 0; background: none; color: var(--m-ink); font: italic 600 27px/1.2 var(--m-display); }
+.series-editor form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
+.series-field input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--m-line-strong); border-radius: 0; background: none; color: var(--m-ink); font: italic 600 27px/1.2 var(--m-display); }
 .series-field input:focus-visible { outline: none; border-bottom: 2px solid var(--m-accent); }
 .series-rows { margin: 0; padding: 0; list-style: none; }
 .series-rows li { display: flex; align-items: center; gap: 14px; padding: 8px 0; border-bottom: 1px solid var(--m-line); }
@@ -89,7 +92,7 @@
 .series-row-tools button[aria-disabled="true"] { opacity: 0.25; cursor: default; }
 .series-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 14px 12px; max-height: 290px; margin: 0 -6px; padding: 6px; overflow-y: auto; list-style: none; }
 .series-pick button { display: grid; gap: 7px; width: 100%; padding: 0; border: 0; background: none; color: var(--m-body); text-align: start; cursor: pointer; }
-.series-pick button > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: 400 15px/1.2 var(--m-book); overflow-wrap: anywhere; }
+.series-pick button > span:last-child { font: 400 15px/1.2 var(--m-book); overflow-wrap: anywhere; }
 .series-pick button:hover { color: var(--m-accent); }
 .ml-search.series-find { width: 100%; max-width: none; box-sizing: border-box; }
 .series-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 10px; }

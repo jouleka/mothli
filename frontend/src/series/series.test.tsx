@@ -40,11 +40,16 @@ test("a thread shows what is read, where the reader is, and the volumes that are
   expect(slotsNearby(many, 6).map((slot) => slot.label)).toEqual(["Book 7", "Book 8", "Book 9", "Book 10", "Book 11", "Book 12"]);
 });
 
-test("order and numbers: a moved book takes the place's number, a typed one pushes what follows, an added one lands by its own", () => {
+test("order and numbers: a moved book takes the place's number, one given a number goes where it belongs, an added one lands by its own", () => {
   const rows = [{ book_id: "a", number: 1 }, { book_id: "side", number: null }, { book_id: "b", number: 2 }];
   expect(reordered(rows, 2, 0)).toEqual([{ book_id: "b", number: 1 }, { book_id: "a", number: 2 }, { book_id: "side", number: null }]);
   expect(reordered(rows, 0, -1)).toEqual(rows);
-  expect(renumbered(rows, 0, 4).map((row) => row.number)).toEqual([4, null, 5]);
+  const given = (at: number, number: number | null) => renumbered(rows, at, number).map((row) => `${row.book_id}${row.number ?? ""}`).join(" ");
+  expect(given(2, 1)).toBe("b1 a2 side");
+  expect(given(0, 4)).toBe("side b2 a4");
+  expect(given(2, 0)).toBe("b0 a1 side");
+  expect(given(1, 1)).toBe("side1 a2 b3");
+  expect(given(0, null)).toBe("a side b2");
   expect(withAdded([rows[0], { book_id: "c", number: 3 }], [{ book_id: "b", number: 2 }]).map((row) => row.book_id)).toEqual(["a", "b", "c"]);
   expect(suggestedName(["Anne of Green Gables", "Anne of Avonlea"])).toBe("Anne");
   expect(suggestedName(["Emma", "Persuasion"])).toBe("Emma");
@@ -58,7 +63,8 @@ test("a quote begins at a sentence that still holds the name, and says where it 
 });
 
 test("a history is in the order it happened, says nothing twice and names a chapter once", () => {
-  const book = { ties: [{ label: "Sisters.", chapter: 12, name: "Wick", shared_event: "They wake." }, { label: "Rivals", chapter: 3, name: "Tam" }],
+  const book = { ties: [{ label: "Sisters.", chapter: 12, name: "Wick", shared_event: "They wake." }, { label: "Rivals", chapter: 3, name: "Tam" },
+    { label: "Old rivals", chapter: 9, name: "Tam" }],
     events: [{ chapter: 2, text: "She arrives." }, { chapter: 3, text: "A quarrel." }, { chapter: 12, text: "They wake." }] } as unknown as HistoryBook;
   expect(timeline(book, ["She arrives."]).map((line) => [line.when, line.tie?.label ?? null, line.text])).toEqual([
     ["Chapter 3", "Rivals", null], [null, null, "A quarrel."], ["Chapter 12", "Sisters", "They wake."]]);

@@ -14,7 +14,7 @@ import { RefresherBody, useRefresher } from "./Refresher";
 import { SeriesEditor } from "./SeriesEditor";
 import { SeriesThread } from "./SeriesThread";
 
-export function SeriesPage({ seriesId, onBack, onOpen }: { seriesId: string; onBack: () => void; onOpen: (id: string) => void }) {
+export function SeriesPage({ seriesId, onBack, onDissolved = onBack, onOpen }: { seriesId: string; onBack: () => void; onDissolved?: () => void; onOpen: (id: string) => void }) {
   const owner = activeOfflineOwner();
   const [recent] = useState(() => readRecent(owner));
   const [books, setBooks] = useState<Book[] | null>(null);
@@ -71,7 +71,7 @@ export function SeriesPage({ seriesId, onBack, onOpen }: { seriesId: string; onB
       </main>
       {editing && series && shelf && books && <SeriesEditor series={series} books={books} cover={cover}
         taken={new Set(shelf.series.flatMap((one) => one === series ? [] : one.books.map((book) => book.book_id)))}
-        onSaved={(next) => { setShelf(next); setEditing(false); }} onDissolved={onBack} onClose={() => setEditing(false)} />}
+        onSaved={(next) => { setShelf(next); setEditing(false); }} onDissolved={onDissolved} onClose={() => setEditing(false)} />}
     </div>
   );
 }
@@ -101,7 +101,7 @@ function Remember({ bookId, title, number, titles }: { bookId: string; title: st
       <h2 id="series-faces">Faces you’ve met again</h2>
       <ul className="refresher-people">{known.slice(0, 12).map((person) => <li key={person.entity_id}>
         <PersonAvatar id={person.entity_id} name={person.name} size={38} />
-        <div><strong>{person.name}</strong>{(person.match.met?.text ?? person.match.note) && <p>{person.match.met?.text ?? person.match.note}</p>}
+        <div><strong>{person.name}</strong>{(person.match.note ?? person.match.met?.text) && <p>{person.match.note ?? person.match.met?.text}</p>}
           <small>From {titles.get(person.match.book_id)?.title}</small></div></li>)}</ul>
     </section>}
   </>;

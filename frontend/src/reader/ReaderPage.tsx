@@ -745,11 +745,12 @@ export function ReaderPage({
   const earlier = useEarlier(bookId, JSON.stringify([offlineOwner, readingPass, readerBookmark, memoryRefresh, readVersion, askOpen]),
     remembers && pos != null);
   // None of the book's own chapters finished: a cover and a title page are behind at once.
-  const sequelUnopened = !!earlier && !offerAnswered && !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
+  const sequelUnopened = !!earlier && !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
   const refresher = useRefresher(bookId, sequelUnopened);
-  const offering = !!refresher && sequelUnopened && worthOffering(refresher);
+  const reminder = refresher && sequelUnopened && worthOffering(refresher) ? refresher : null;
+  const offering = !!reminder && !offerAnswered;
   // One question at a time: a sequel's reminder first, and "Start reading" there answers both.
-  const askPlace = askStart && earlier !== null && refresher !== null && !offering;
+  const askPlace = askStart && earlier !== null && (refresher !== null || offerAnswered) && !offering;
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
     scope: JSON.stringify([sceneScope, readVersion, offlineOwner]),
     navigationScope: JSON.stringify([replyScope, currentAnchor.atom]),
@@ -1120,9 +1121,9 @@ export function ReaderPage({
                     gridRef.current?.querySelector<HTMLElement>("#main")?.focus();
                   }}
                 />
-              ) : refresher && offering ? (
+              ) : reminder && offering ? (
                 <RefresherOffer
-                  refresher={refresher}
+                  refresher={reminder}
                   onOpen={setReminding}
                   onDismiss={doneReminding}
                   onStart={() => {
@@ -1151,6 +1152,7 @@ export function ReaderPage({
           prepareReadContext={prepareReadContext}
           onChaptersRead={() => void refreshReadShare()}
           memoryRefresh={memoryRefresh}
+          onRemind={reminder ? () => setReminding("story") : undefined}
           finishedChapters={pos?.bookmark}
           readVersion={readVersion}
           throughCurrentPage={readFrontier !== null}
@@ -1226,10 +1228,13 @@ export function ReaderPage({
           }} />
       )}
       {reminding && refresher && (
-        <RefresherSheet refresher={refresher} at={reminding} onClose={() => {
+        <RefresherSheet refresher={refresher} at={reminding} {...(offering ? {} : { title: "Before this book", done: "Back to the book" })} onClose={() => {
           setReminding(null);
+          // Asked for from the conversation, it goes back there.
+          if (!offering) return;
           doneReminding();
           closeStartingPlace();
+          requestAnimationFrame(() => gridRef.current?.querySelector<HTMLElement>("#main")?.focus());
         }} />
       )}
       {selectionAssist && (

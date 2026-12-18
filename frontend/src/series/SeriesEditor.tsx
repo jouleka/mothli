@@ -46,11 +46,13 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
     form.current?.querySelectorAll<HTMLElement>(".series-rows select, .series-pick button")[goOn.current]?.focus();
     goOn.current = null;
   }, [rows]);
-  const add = (book: Book) => {
+  const add = (book: Book, byKey: boolean) => {
     setRows([...rows, { book_id: book.book_id, number: nextNumber(rows) }]);
     setFind("");
     say(`${book.title} is now ${rows.length + 1} of ${rows.length + 1}.`);
-    goOn.current = rows.length;
+    // Picked with a finger or the mouse, the book only has to be in sight.
+    if (byKey) goOn.current = rows.length;
+    else requestAnimationFrame(() => form.current?.querySelector(".series-rows li:last-child")?.scrollIntoView?.({ block: "nearest" }));
   };
   const takeOut = (index: number) => {
     setRows(rows.filter((_, at) => at !== index));
@@ -97,7 +99,12 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
                   <span className="series-row-text">
                     <strong>{book.title}</strong>
                     <select aria-label={`Which book is ${book.title}?`} value={row.number ?? ""}
-                      onChange={(event) => setRows(renumbered(rows, index, event.currentTarget.value === "" ? null : Number(event.currentTarget.value)))}>
+                      onChange={(event) => {
+                        const next = renumbered(rows, index, event.currentTarget.value === "" ? null : Number(event.currentTarget.value));
+                        setRows(next);
+                        const to = next.findIndex((other) => other.book_id === row.book_id);
+                        if (to !== index) { goOn.current = to; say(`${book.title} is now ${to + 1} of ${rows.length}.`); }
+                      }}>
                       {Array.from({ length: highest }, (_, n) => n + 1).map((n) => <option key={n} value={n}>Book {n}</option>)}
                       <option value={0}>Prequel (Book 0)</option>
                       <option value="">Side story</option>
@@ -125,7 +132,7 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
           <ul className="series-pick">
             {others.slice(0, 24).map((book) => (
               <li key={book.book_id}>
-                <button type="button" title={book.title} onClick={() => add(book)}>
+                <button type="button" title={book.title} onClick={(event) => add(book, event.detail === 0)}>
                   {cover(book)}<span>{book.title}</span>
                 </button>
               </li>

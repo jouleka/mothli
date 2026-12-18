@@ -147,9 +147,9 @@ def suggestions(books, hints, series):
         if home and by not in {author.get(book["book_id"]) for book in home["books"]}:
             home = None
         used = {book["number"] for book in home["books"]} if home else set()
-        picked = []
+        picked, room = [], MAX_BOOKS - len(home["books"] if home else ())
         for number, _label, book_id in sorted(members, key=lambda item: (item[0] is None, item[0] or 0)):
-            if number is None or number not in used:
+            if len(picked) < room and (number is None or number not in used):
                 picked.append({"book_id": book_id, "number": number})
                 used.add(number)
         if picked and (home or len(picked) > 1):
@@ -202,6 +202,13 @@ def earlier_ids(catalog, book_id):
     return {member["book_id"] for member in found[2]} if found else set()
 
 
+def later_ids(catalog, book_id):
+    """The volumes that come after this one: nothing tied to them is said here."""
+    found = before(catalog, book_id)
+    return {book["book_id"] for book in found[0]["books"]} - {found[1]["book_id"]} - {
+        member["book_id"] for member in found[2]} if found else set()
+
+
 def earlier_records(catalog, book_id):
     """``({book: [incarnation, read map]}, {book: where the reader is})`` of the earlier volumes: what
     a stored turn that leaned on one is checked against. No source is opened."""
@@ -247,7 +254,10 @@ def earlier_reading(catalog, settings, worker, book_id, question, query, here):
         return None
     about, titled = asked_about(question, read)
     numbered = {int(digit) if digit.isdigit() else _ORDINALS[digit.lower()]
-                for match in _NUMBERED.finditer(question) for digit in match.groups() if digit}
+                for match in _NUMBERED.finditer(question) for digit in match.groups()
+                # "The second one" may be a sister or a letter; "in the second one" is a book.
+                if digit and (not match[0].lower().endswith(" one") or match[1]
+                              or re.search(r"\b(?:in|from) the $", question[:match.start()], re.I))}
     named = titled + [item for item in read if item["number"] in numbered and item not in titled]
     if named:
         chosen = named
@@ -258,7 +268,8 @@ def earlier_reading(catalog, settings, worker, book_id, question, query, here):
         # pages or hardly on them. Of a heroine on every page this volume has plenty.
         def met(item):
             names = book_names_in(query, "\n".join(chapter["text"] for chapter in item["chapters"]))
-            return any(len(re.findall(rf"(?<!\w){re.escape(name)}(?!\w)", here, re.I)) < THIN for name in names)
+            return any(len(re.findall(rf"(?<!\w){re.escape(name)}(?!\w)", here, re.I)) < THIN for name in names
+                       if name not in _OF_A_BOOK)
         chosen = [item for item in read if met(item)] or ([] if here else read[-1:])
     return (one, member, chosen[-3:]) if chosen else None
 
@@ -279,11 +290,13 @@ _ORDINALS = {"first": 1, "one": 1, "second": 2, "two": 2, "third": 3, "three": 3
              "fifth": 5, "five": 5}
 _NUMBERED = re.compile(r"\b(?:book|volume|vol\.?|part) (\d{1,3}|one|two|three|four|five)\b|"
                        r"\b(first|second|third|fourth|fifth) (?:book|volume|one)\b", re.I)
+# Only what can hardly be meant of the open book: "why did she do that again?" is about this one.
 _LOOKS_BACK = re.compile(
-    r"\b(?:last|previous|earlier|other|prior) (?:book|volume|one|time)s?\b|\b(?:the )?books? (?:before|so far)\b|"
-    r"\b(?:series|so far|until now|up to now|remind|remember|forgot|forgotten|previously|originally|used to|already|"
-    r"before|again|always|back then)\b|\bfirst (?:met|meet|appear|appeared|time)\b|"
+    r"\b(?:last|previous|earlier|other|prior) (?:book|volume)s?\b|\b(?:in|from) the (?:last|previous|earlier) one\b|"
+    r"\bbooks? (?:before|so far)\b|\b(?:series|previously|originally|used to|back then)\b|"
+    r"\bremember (?:when|how)\b|\bfirst (?:met|meet|appear|appeared)\b|"
     r"\bhow did (?:they|\w+ and \w+) (?:\w+ )?(?:meet|know|become)\b", re.I)
+_OF_A_BOOK = frozenset({"book", "volume", "chapter", "part", "page", "series", "story", "novel", *_ORDINALS})
 
 
 _IN_A_VOLUME = re.compile(r"^(?:(?:yes|no|well|back|earlier),? )?(?:in|from) ([^,]{3,100}), (?=\S)", re.I)
@@ -455,6 +468,8 @@ def _matches(catalog, here, volume, apart=None):
         key = str(entry["entity_id"])
         if link["same"] and match is not None:
             found[key] = match, "reader"
+            if apart is not None:
+                apart.pop(key, None)
         elif not link["same"] and key in found and found[key][0] is match:
             del found[key]
             if apart is not None:
@@ -501,6 +516,28 @@ def _first_sentence(text):
     return found[0] if found else text
 
 
+def _without_speakers(text):
+    """A chapter's summary without the sentences about "an unnamed speaker": what the notes could not
+    pin on anybody is no reminder of anything. All of it when nothing else would be left."""
+    text = " ".join(text.split())
+    kept = [found[0].strip() for found in _SENTENCE.finditer(text)
+            if not re.search(r"\bspeakers?\b", found[0], re.I)]
+    return " ".join(kept) or text
+
+
+def _who(volume, entry, ties, names):
+    """Who somebody was: their ties, and how things last stood with them. A tie to a person the last
+    note names is left to that note, which is the later word on the two ("academic rivals" beside "has
+    reconciled with Gilbert"). Only for somebody with neither, the first thing they did."""
+    note = _note(volume.states, entry["members"])
+    said = {word.text.casefold() for word in words(note or "")}
+    kept = [{"label": label, "name": names[other]} for other, label in ties.items()
+            if not any(word.text.casefold() in said for word in words(names[other])
+                       if is_proper_word(word.text))][-2:]
+    return {"entity_id": entry["entity_id"], "name": entry["canonical_name"], "note": note, "ties": kept,
+            "met": None if note or kept else volume.met(entry)}
+
+
 def refresher_payload(desk, book_id):
     """``GET /refresher``: what to remember before this volume, from the notes on the chapters read of
     each earlier one. What is picked follows from those chapters alone (the last ones read, who was
@@ -523,14 +560,11 @@ def refresher_payload(desk, book_id):
                     mine.pop(str(other), None)
                     mine[str(other)] = tie["label"]
         books.append({**volume.about(),
-                      "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": row["summary"]}
+                      "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": _without_speakers(row["summary"])}
                                for row in told[-2:]],
                       "story": [{"chapter": volume.numbers[row["revealed_at"]],
-                                 "text": _first_sentence(row["summary"])} for row in told],
-                      "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
-                                  "note": _note(volume.states, entry["members"]), "met": volume.met(entry),
-                                  "ties": [{"label": label, "name": names[other]} for other, label
-                                           in list(ties.get(str(entry["entity_id"]), {}).items())[-2:]]}
+                                 "text": _first_sentence(_without_speakers(row["summary"]))} for row in told],
+                      "people": [_who(volume, entry, ties.get(str(entry["entity_id"]), {}), names)
                                  for entry in busiest]})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}
@@ -571,15 +605,26 @@ def history_payload(desk, book_id, entity_id, together=None):
                       "shared_event": tie.get("shared_event")} for tie in ties if tie["label"]],
             "events": [{"chapter": volume.numbers.get(atom), "text": text}
                        for atom, texts in sorted(cast["events"].items()) for text in texts][-4:],
-            "scenes": _scenes(places, volume.numbers)})
+            "scenes": _scenes(places, volume.numbers,
+                              [name for entry, _how in pair for name in (entry["canonical_name"], *entry["aliases"])]
+                              if len(ids) > 1 else ())})
     return {"books": books}
 
 
-def _scenes(places, numbers):
-    """The first and the last place the name (or both names) is found on the pages read."""
+def _both(scene, names):
+    """A scene of two people, marked from the one name to the other."""
+    room = len(scene["quote"]) - len(scene["prefix"]) - len(scene["name"])
+    ends = [found.end() for name in names if name.casefold() != scene["name"].casefold()
+            for found in [re.search(rf"(?<!\w){re.escape(name)}(?!\w)", scene["after"][:room])] if found]
+    end = min(ends, default=0)
+    return {**scene, "name": scene["name"] + scene["after"][:end], "after": scene["after"][end:]}
+
+
+def _scenes(places, numbers, names=()):
+    """The first and the last place the name (or both ``names``) is found on the pages read."""
     last = places["chapters"][0]["scenes"][-1] if places["chapters"] else None
     first = places["first"]["scene"] if places["first"] else None
-    return [{**scene, "chapter": numbers.get(scene["atom"])}
+    return [{**_both(scene, names), "chapter": numbers.get(scene["atom"])}
             for scene in ([first, last] if first != last else [last]) if scene]
 
 
@@ -595,4 +640,4 @@ def decide(desk, book_id, entity_id, body):
     if entry is None or not match:
         raise LookupError("unknown character")
     catalog.set_series_link(here.id, str(entry["entity_id"]), volume.id, str(match["entity_id"]),
-                            same=body.same, atom=here.place)
+                            same=body.same, atom=here.place, instead=entry["members"])

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { applyReaderPreferences, type ReaderPreferences } from "./readerPreferences";
 import { sceneCFI } from "./characterScene";
 import type { Atom, CharacterScene } from "../api";
@@ -64,7 +64,8 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
     if (by === 1 ? !hasEarlier(next) : next.at === 0)
       requestAnimationFrame(() => (by === 1 ? steps.later : steps.earlier).current?.focus());
   };
-  useEffect(() => {
+  // Closed while still on the page, so that the browser gives focus back to what opened it.
+  useLayoutEffect(() => {
     const modal = dialog.current!;
     modal.showModal();
     return () => modal.close();

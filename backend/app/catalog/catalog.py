@@ -298,10 +298,11 @@ class Catalog:
                 (book_id,)).fetchall()
         return [{**row, "same": bool(row["same"])} for row in rows]
 
-    def set_series_link(self, book_id, entity_id, earlier_id, earlier_entity, *, same, atom):
+    def set_series_link(self, book_id, entity_id, earlier_id, earlier_entity, *, same, atom, instead=()):
+        """Keep one word; ``instead``: the other ids the same entry has gone by, whose words it replaces."""
         with self._lock, self._conn:
-            self._conn.execute("DELETE FROM series_links WHERE book_id=? AND entity_id=? AND earlier_id=?",
-                               (book_id, entity_id, earlier_id))
+            self._conn.executemany("DELETE FROM series_links WHERE book_id=? AND entity_id=? AND earlier_id=?",
+                                   [(book_id, one, earlier_id) for one in {entity_id, *map(str, instead)}])
             if same is not None:
                 self._conn.execute("INSERT INTO series_links VALUES(?,?,?,?,?,?)",
                                    (book_id, entity_id, earlier_id, earlier_entity, same, atom))

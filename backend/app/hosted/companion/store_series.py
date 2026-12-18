@@ -17,7 +17,8 @@ class SeriesStore(OwnerBoundAdapter):
                 """SELECT one.id AS series_id,one.name,one.revision,member.book_id,member.number
                    FROM public.series AS one JOIN public.series_books AS member
                      ON (member.owner_id,member.series_id)=(one.owner_id,one.id)
-                   WHERE one.owner_id=%s ORDER BY one.created_at,one.id,member.position""",
+                   JOIN public.books AS book ON (book.owner_id,book.id)=(member.owner_id,member.book_id)
+                   WHERE one.owner_id=%s AND book.deleted_at IS NULL ORDER BY one.created_at,one.id,member.position""",
                 (self._owner.value,)).fetchall()
         return gathered(rows)
 
@@ -82,13 +83,14 @@ class SeriesStore(OwnerBoundAdapter):
                 (self._owner.value, as_uuid(book_id))).fetchall()
         return [{**row, "earlier_id": str(row["earlier_id"])} for row in rows]
 
-    def set_series_link(self, book_id, entity_id, earlier_id, earlier_entity, *, same, atom):
+    def set_series_link(self, book_id, entity_id, earlier_id, earlier_entity, *, same, atom, instead=()):
         check_position(atom, "chapter")
         scope = (self._owner.value, as_uuid(book_id), entity_id, as_uuid(earlier_id))
         with self._transaction() as conn:
             self._lock_book(conn, scope[1])
             conn.execute("""DELETE FROM public.series_links
-                            WHERE owner_id=%s AND book_id=%s AND entity_id=%s AND earlier_id=%s""", scope)
+                            WHERE owner_id=%s AND book_id=%s AND entity_id=ANY(%s) AND earlier_id=%s""",
+                         (*scope[:2], [entity_id, *map(str, instead)], scope[3]))
             if same is not None:
                 conn.execute(
                     """INSERT INTO public.series_links (owner_id,book_id,book_incarnation,entity_id,

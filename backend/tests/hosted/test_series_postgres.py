@@ -7,6 +7,7 @@ a second volume shown an earlier one past the place read in it; or the shelf wor
 from __future__ import annotations
 
 import io
+import json
 import uuid
 import zipfile
 from pathlib import Path
@@ -106,6 +107,15 @@ def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
         assert send("a", "PUT", path, changed).json()["series"][0]["name"] == "The Lamps"
         assert send("a", "PUT", path, changed).status_code == 409
 
+        # What was said of the sequel with the first in mind goes with the first.
+        with psycopg.connect(database) as conn:
+            conn.execute(
+                """INSERT INTO recollections (owner_id,book_id,book_incarnation,kind,text,tied,drew_on,said,said_at)
+                   SELECT owner_id,id,incarnation,'feeling',note.text,tied,%s::jsonb,'x',now()
+                   FROM books,(VALUES ('of the story',true),('of me',false)) AS note(text,tied)
+                   WHERE books.id=%s""",
+                (json.dumps({first: [1, []], sequel: [1, []]}), sequel))
+
         # Without the plan the books still belong together; what is remembered of them is shut.
         gift(database, readers["a"], None)
         assert send("a", "GET", f"/api/books/{sequel}/earlier").status_code == 402
@@ -114,6 +124,7 @@ def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
         assert len(send("a", "GET", "/api/series").json()["series"][0]["books"]) == 1
         assert send("a", "DELETE", path).status_code == 204
         with psycopg.connect(database) as conn:
+            assert conn.execute("SELECT text,said,drew_on FROM recollections").fetchall() == [("of me", "", None)]
             for table in ("series", "series_books", "series_links"):
                 assert conn.execute(f"SELECT count(*) FROM {table}").fetchone() == (0,), table
 

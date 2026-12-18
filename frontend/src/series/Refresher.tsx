@@ -52,11 +52,11 @@ export function RefresherOffer({ refresher, onOpen, onStart, onDismiss }: {
   );
 }
 
-export function RefresherSheet({ refresher, at = "story", onClose, done = "Start reading" }: {
-  refresher: Refresher; at?: "story" | "people"; onClose: () => void; done?: string;
+export function RefresherSheet({ refresher, at = "story", onClose, title = "Before we begin", done = "Start reading" }: {
+  refresher: Refresher; at?: "story" | "people"; onClose: () => void; title?: string; done?: string;
 }) {
   return (
-    <Sheet title="Before we begin" onClose={onClose} className="refresher-sheet">
+    <Sheet title={title} onClose={onClose} className="refresher-sheet">
       <RefresherBody refresher={refresher} at={at} />
       <div className="series-actions"><button type="button" className="ui-button ui-button--primary" onClick={onClose}>{done}</button></div>
     </Sheet>
@@ -109,9 +109,9 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
             <li key={person.entity_id}>
               <PersonAvatar id={person.entity_id} name={person.name} size={38} />
               <div><strong>{person.name}</strong>
-                {person.met && <p>{person.met.text}</p>}
-                {person.note && <p className="refresher-last">Last I noted: {person.note}</p>}
-                {person.ties.length > 0 && <small>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</small>}</div>
+                {person.ties.length > 0 && <p>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</p>}
+                {person.note && <p className={person.ties.length ? "refresher-last" : undefined}>Last I noted: {person.note}</p>}
+                {person.met && <p>{person.met.text}</p>}</div>
             </li>
           ))}
         </ul>
@@ -155,6 +155,6 @@ export function RefresherDoor({ bookId }: { bookId: string }) {
         <small>What to remember from {refresher.books.filter((book) => book.last.length).at(-1)!.title}</small></span>
       <Icon name="arrowRight" size={17} />
     </button>
-    {open && <RefresherSheet refresher={refresher} done="Back to the book" onClose={() => setOpen(false)} />}
+    {open && <RefresherSheet refresher={refresher} title="Before this book" done="Back to the book" onClose={() => setOpen(false)} />}
   </>;
 }

@@ -1,5 +1,5 @@
 import { classicArt, ownedArt } from "../library/coverArt";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { api, type Book, type ClassicsCatalog } from "../api";
 import { readingStreak, recentDays, streakName } from "../journey/journey";
 import { InstallApp } from "../pwa/InstallApp";
@@ -170,8 +170,11 @@ export function Shelf({
   onBrowse,
   onHistory,
   onSeries,
+  left,
   session,
 }: {
+  /** How the shelf was left for a series: how far down, and a word on what became of it. */
+  left?: { top?: number; said?: string };
   /** Opens a series' own page. */
   onSeries?: (id: string) => void;
   /** Opens the reading history brought in from other apps; the link is not shown without it. */
@@ -216,8 +219,8 @@ export function Shelf({
   }));
   const offlineIds =
     offlineState.owner === owner ? offlineState.ids : new Set<string>();
-  const [offlineStatus, setOfflineStatus] = useState("");
-  const [toastIcon, setToastIcon] = useState<"download" | "check">("download");
+  const [offlineStatus, setOfflineStatus] = useState(left?.said ?? "");
+  const [toastIcon, setToastIcon] = useState<"download" | "check">(left?.said ? "check" : "download");
   // The book whose "Remove" was pressed: the second step asks before anything goes.
   const [removing, setRemoving] = useState<Book | null>(null);
   const removeOpener = useRef<HTMLElement | null>(null);
@@ -448,6 +451,14 @@ export function Shelf({
   // Searching or sorting shows the books one by one, as always, each saying which book of what it is.
   const together = browsingAll && sort === "added";
   const threads = together ? [...new Set(filtered.flatMap((book) => seriesOf.get(book.book_id) ?? []))] : [];
+  // Once, when the shelf is whole again: its books and its threads are there to scroll to.
+  const top = useRef(left?.top);
+  const whole = books != null && shelf != null;
+  useLayoutEffect(() => {
+    if (!whole || top.current == null) return;
+    window.scrollTo(0, top.current);
+    top.current = undefined;
+  }, [whole]);
   const single = together ? filtered.filter((book) => !seriesOf.has(book.book_id)) : filtered;
   const rows = useMoreRows(JSON.stringify([owner, filter, sort, layout, needle]), single.length, "books", true);
   const visibleBooks = single.slice(0, rows.limit);
@@ -465,7 +476,7 @@ export function Shelf({
       setShelf(await api.saveSeries(one.series_id, { name: one.name, books: joined(one),
         revision: shelf?.series.find((series) => series.series_id === one.series_id)?.revision ?? 0 }));
       setToastIcon("check");
-      setOfflineStatus(`${one.name} is on one thread now.`);
+      setOfflineStatus(`${one.name} is together on your shelf.`);
     } catch (error) {
       setErr(msg(error));
     }
@@ -1109,7 +1120,7 @@ export function Shelf({
           onSaved={(next) => {
             const made = next.series.find((one) => !shelf?.series.some((was) => was.series_id === one.series_id));
             if (made) setToastIcon("check");
-            if (made) setOfflineStatus(`${made.name} is on one thread now.`);
+            if (made) setOfflineStatus(`${made.name} is together on your shelf.`);
             setShelf(next);
             setGathering(null);
           }}

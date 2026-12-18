@@ -216,6 +216,11 @@ def test_a_persons_history_and_the_readers_word_on_it(shelf):
     assert api.put(path, json={**word, "same": None}).status_code == 204       # taken back: the question again
     assert api.get(f"/api/books/{two}/earlier").json()["people"][0]["earlier"][0]["how"] == "likely"
     assert api.put(path, json={**word, "entity_id": 999, "same": True}).status_code == 404
+    # A word kept for another id of the same entry (later folded into one) is taken back with it.
+    other, both = "77", [str(mara["entity_id"]), "77"]
+    app.state.catalog.set_series_link(two, other, one, str(word["entity_id"]), same=False, atom=1)
+    app.state.catalog.set_series_link(two, both[0], one, str(word["entity_id"]), same=None, atom=1, instead=both)
+    assert app.state.catalog.series_links(two) == []
     # A word given further on waits until the reader is there again.
     app.state.catalog.set_series_link(two, str(mara["entity_id"]), one, str(word["entity_id"]), same=False, atom=2)
     assert len(api.get(f"/api/books/{two}/earlier").json()["people"]) == 1
@@ -263,9 +268,25 @@ def test_a_question_about_this_book_alone_is_asked_as_if_there_were_no_series(sh
     assert seen["reply"][-1] == with_series and "Lantern" not in with_series
 
 
+@pytest.mark.parametrize("question", ["Why did Mara do that again?", "Has Mara always carried it?",
+                                      "Which sister is Mara, the second one?", "What did Mara do before?"])
+def test_an_everyday_word_does_not_bring_the_last_book_in(shelf, monkeypatch, question):
+    api, app, (_one, two, _three), _ = shelf
+    seen = models(app, monkeypatch, reply="Mara carried lantern 215 up the stair.")
+    ask(api, two, question)
+    assert "Lantern" not in seen["reply"][-1]
+
+
 def test_the_first_book_never_hears_of_the_next(shelf, monkeypatch):
-    api, app, (one, _two, _three), _ = shelf
+    api, app, (one, two, _three), _ = shelf
     seen = models(app, monkeypatch, reply="We haven't got that far yet.")
+    # A note from the talks over the next one is the reader's own words, and still not for here.
+    app.state.settings.reader_recollections = True
+    catalog = app.state.catalog
+    incarnation = catalog.get_book(two)["incarnation"]
+    catalog.keep_recollections([{"kind": "feeling", "text": "Thinks Jonas from Harbour is lying.", "tied": True,
+                                 "book_id": two, "said": "x", "said_at": "2026-11-16T09:00:00+00:00", "drew_on":
+                                 {two: [incarnation, catalog.get_read_map(two, incarnation=incarnation)]}}], cap=200)
     ask(api, one, "Who is Jonas, and what happens in the next book, book 2?")
     assert not any(word in seen["reply"][-1].replace("Who is Jonas", "")
                    for word in ("Harbour", "Winter", "Petra", "Jonas carried", "in the series"))

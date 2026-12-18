@@ -1273,7 +1273,7 @@ class PostgresTenantRepository:
             # The companion's locks for this book and for the reader's notes, before the book's
             # row: a read-map write or a batch of notes under way finishes before this erases,
             # never after, and neither waits on the row while holding its lock.
-            for key in (str(book_id), "recollections"):
+            for key in (str(book_id), "recollections", "series"):
                 await conn.execute(
                     "SELECT pg_advisory_xact_lock("
                     "hashtextextended(%s::text || ':' || %s::text, 48))",
@@ -1328,15 +1328,21 @@ class PostgresTenantRepository:
                 await conn.execute(
                     f"DELETE FROM public.{table} WHERE owner_id=%s AND book_id=%s", scope
                 )
-            # What Mothli remembers from this book's chat goes (above); a note about the reader
-            # stays, but not the message it came from when that message leaned on this book: it
-            # can never be shown again (``written_from_read``), like the conversation it was in.
+            # What Mothli remembers from this book's chat goes (above), and with it what was said of a
+            # later volume's story leaning on this one. A note about the reader stays, but not the
+            # message it came from when that message leaned on this book: it can never be shown
+            # again (``written_from_read``), like the conversation it was in.
             # The messages of the home chat, and of a later volume's chat (ADR 0065), that leaned on
             # this book cannot be shown again either.
             book_key = str(book_id)
             await conn.execute(
+                """DELETE FROM public.recollections
+                   WHERE owner_id=%s AND book_id IS NOT NULL AND tied AND drew_on ? %s""",
+                (owner_id.value, book_key),
+            )
+            await conn.execute(
                 """UPDATE public.recollections SET said='',drew_on=NULL
-                   WHERE owner_id=%s AND book_id IS NULL AND drew_on ? %s""",
+                   WHERE owner_id=%s AND drew_on ? %s""",
                 (owner_id.value, book_key),
             )
             await conn.execute(

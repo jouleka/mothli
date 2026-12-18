@@ -4,7 +4,7 @@ import { LastScene, type SceneLookup } from "./LastScene";
  * Everything on it comes from bookmark-clamped routes, so it can only say what the reader has
  * already been told. No AI call is made until the reader asks Mothli for more. */
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { EarlierNote } from "../series/Earlier";
+import { EarlierNote, isBack } from "../series/Earlier";
 import { api, type Character, type EntityId, type GraphNode } from "../api";
 import { readerNames } from "../companion/storySearch";
 import type { TapRect } from "./nameTaps";
@@ -124,9 +124,9 @@ export function NameCard({
       {mine?.description && <p className="ink-margin">My take · {mine.description}</p>}
       <p className="name-card-met">
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
-        {isPerson ? `You met them in ${met}.` : `First came up in ${met}.`}
+        {isBack(sceneLookup?.earlier, person.entity_id) && !mine?.hidden ? `Back in ${met}.` : isPerson ? `You met them in ${met}.` : `First came up in ${met}.`}
       </p>
-      {!mine?.hidden && <EarlierNote id={person.entity_id} earlier={sceneLookup?.earlier} />}
+      {!mine?.hidden && <EarlierNote id={person.entity_id} earlier={sceneLookup?.earlier} exploring={sceneLookup?.exploring} />}
       {ties.length > 0 && (
         <ul className="name-card-ties" aria-label={`Connections for ${name}`}>
           {ties.map((tie) => (

@@ -102,6 +102,8 @@ function App({ session }: { session?: OfflineSession | null }) {
   const [browsing, setBrowsing] = useState(inLibrary);
   const [recalling, setRecalling] = useState(inHistory);
   const [seriesId, setSeriesId] = useState(currentSeriesId);
+  // Back from a series, the shelf stands where it was left, and says what became of the series.
+  const [left, setLeft] = useState<{ top?: number; said?: string }>({});
   useEffect(() => {
     const restoreLocation = () => {
       setBookId(currentBookId());
@@ -124,6 +126,7 @@ function App({ session }: { session?: OfflineSession | null }) {
     setSeriesId(null);
   };
   const gather = (id: string) => {
+    setLeft({ top: window.scrollY });
     history.pushState(null, "", `/?series=${encodeURIComponent(id)}`);
     setSeriesId(id);
     window.scrollTo(0, 0);
@@ -151,9 +154,10 @@ function App({ session }: { session?: OfflineSession | null }) {
   ) : browsing ? (
     <FreeLibrary onBack={back} onOpen={open} />
   ) : seriesId ? (
-    <SeriesPage key={seriesId} seriesId={seriesId} onBack={back} onOpen={open} />
+    <SeriesPage key={seriesId} seriesId={seriesId} onBack={back} onOpen={open}
+      onDissolved={() => { setLeft({ ...left, said: "Taken apart. Your books are all still here." }); back(); }} />
   ) : (
-    <Shelf onOpen={open} onBrowse={browse} onHistory={recall} onSeries={gather} session={session} />
+    <Shelf onOpen={open} onBrowse={browse} onHistory={recall} onSeries={gather} left={left} session={session} />
   );
   return <Suspense fallback={<Opening />}>{view}</Suspense>;
 }

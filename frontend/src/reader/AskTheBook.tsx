@@ -105,6 +105,7 @@ export function AskTheBook({
   initialAction,
   prepareReadContext,
   onChaptersRead,
+  onRemind,
   memoryRefresh = 0,
   finishedChapters,
   readVersion = 0,
@@ -143,6 +144,8 @@ export function AskTheBook({
   prepareReadContext?: () => Promise<ReadFrontier | null>;
   /** The reader told Mothli, from a reply, that some chapters are read: refresh what shows it. */
   onChaptersRead?: () => void;
+  /** In a sequel not begun yet, "Catch me up" is about the volumes before it. */
+  onRemind?: () => void;
   /** Changes as more of the book is extracted, so the cast and story so far fetch again. */
   memoryRefresh?: number;
   /** The reader's chapter counter, for the cast and story so far to tell whether their notes are
@@ -1031,7 +1034,8 @@ export function AskTheBook({
           </div>
           <div className="mothli-bottom lp-bottom">
             <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
-              <Button variant="ghost" icon="book" className="lp-chip lp-chip--lamp" disabled={busy || !!selection} onClick={() => void send("Catch me up")}>
+              <Button variant="ghost" icon="book" className="lp-chip lp-chip--lamp" disabled={busy || !!selection}
+                onClick={() => (onRemind ? onRemind() : void send("Catch me up"))}>
                 Catch me up
               </Button>
               <Button variant="ghost" icon="search" className="lp-chip" disabled={busy} onClick={() => void openPeople()}>

@@ -100,15 +100,21 @@ export function reordered(books: readonly Row[], from: number, to: number): Row[
   return next.map((book) => ({ ...book, number: book.number == null ? null : numbers.shift()! }));
 }
 
-/** One book's number changed: what follows moves up only as far as it must. */
+/** One book's number changed, and with it its place: it takes the place of the book that had the number,
+ * or goes where the number belongs. A side story keeps the place it has. */
 export function renumbered(books: readonly Row[], at: number, number: number | null): Row[] {
+  const row = { ...books[at], number };
+  if (number == null) return books.map((book, index) => (index === at ? row : book));
+  const held = books.findIndex((book, index) => index !== at && book.number === number);
+  if (held >= 0 && books[at].number != null) return reordered(books, at, held);
+  const rest = books.filter((_, index) => index !== at);
+  const first = rest.findIndex((book) => book.number != null && book.number >= number);
+  rest.splice(first < 0 ? rest.length : first, 0, row);
   let last = -1;
-  return books.map((book, index) => {
-    let value = index === at ? number : book.number;
-    if (value == null) return { ...book, number: null };
-    if (value <= last) value = last + 1;
-    last = value;
-    return { ...book, number: value };
+  return rest.map((book) => {
+    if (book.number == null) return book;
+    last = Math.max(book.number, last + 1);
+    return { ...book, number: last };
   });
 }
 
@@ -178,9 +184,14 @@ export function quoted(quote: string, name: string): string {
 
 /** One volume's history in the order it happened: nothing told twice, a chapter named once. */
 export function timeline(book: HistoryBook, told: readonly string[] = []) {
-  const said = new Set([...told, ...book.ties.map((tie) => tie.shared_event)]);
+  // "Dinah is Alice's cat", then "Dinah is Alice's pet cat": the same tie, learned once.
+  const wordsOf = (label: string): string[] => label.toLowerCase().match(/[\p{L}\p{N}’']+/gu) ?? [];
+  const within = (a: string, b: string) => wordsOf(a).every((word) => wordsOf(b).includes(word));
+  const ties = book.ties.filter((tie, at) => !book.ties.slice(0, at).some((before) => before.name === tie.name
+    && (within(tie.label, before.label) || within(before.label, tie.label))));
+  const said = new Set([...told, ...ties.map((tie) => tie.shared_event)]);
   const lines = [
-    ...book.ties.map((tie) => ({ at: tie.chapter, tie: { name: tie.name, label: tie.label.replace(/\.$/, "") }, text: tie.shared_event ?? null })),
+    ...ties.map((tie) => ({ at: tie.chapter, tie: { name: tie.name, label: tie.label.replace(/\.$/, "") }, text: tie.shared_event ?? null })),
     ...book.events.filter((event) => !said.has(event.text)).map((event) => ({ at: event.chapter, tie: null, text: event.text })),
   ].sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
   return lines.map((line, at) => ({ ...line, when: at && lines[at - 1].at === line.at ? null : line.at ? `Chapter ${line.at}` : "Earlier" }));

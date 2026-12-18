@@ -41,11 +41,17 @@ export function useEarlier(bookId: string, version: string, wanted: boolean): Ea
     of: (id) => data.people.find((person) => String(person.entity_id) === String(id))?.earlier ?? [] };
 }
 
+/** Somebody the reader met in an earlier volume: here they are back, not met. */
+export const isBack = (earlier: EarlierVolumes | undefined, id: EntityId) =>
+  !!earlier?.of(id).some((match) => match.how === "name" || match.how === "reader");
+
 const where = (book: EarlierBook | undefined) => book ? volumeName(book.number) : "an earlier book";
 
 /** The line in a card. A sure match is told; one that only may be is asked. */
-export function EarlierNote({ id, earlier, full = false }: {
+export function EarlierNote({ id, earlier, full = false, exploring }: {
   id: EntityId; earlier?: EarlierVolumes;
+  /** Told while another volume's page covers the one being read. */
+  exploring?: (active: boolean) => void;
   /** The cast page shows every volume and what happened there; a tapped name's card, the last one. */
   full?: boolean;
 }) {
@@ -83,7 +89,7 @@ export function EarlierNote({ id, earlier, full = false }: {
         <button type="button" disabled={busy} onClick={() => void decide(maybe, true)}>Yes, same one</button>
         <button type="button" disabled={busy} onClick={() => void decide(maybe, false)}>No</button>
       </div>}
-      {full && sure.length > 0 && <EarlierHistory id={id} earlier={earlier} told={sure.flatMap((match) => match.met?.text ?? [])}
+      {full && sure.length > 0 && <EarlierHistory key={sure.map((match) => match.book_id).join()} id={id} earlier={earlier} exploring={exploring} told={sure.flatMap((match) => match.met?.text ?? [])}
         onApart={(match) => void decide(match, match.how === "reader" ? null : false)} />}
       {apart.map((match) => <p className="series-quiet" key={match.book_id}>
         You said this isn’t the {match.name} from {where(earlier.book(match.book_id))}.{" "}
@@ -95,17 +101,18 @@ export function EarlierNote({ id, earlier, full = false }: {
 
 /** What was known of somebody (or of two people, `together`) in the earlier volumes: unfolded when
  * asked for, every line with the book and chapter it comes from. */
-export function EarlierHistory({ id, together = null, earlier, label = "What happened there", told = [], onApart }: {
+export function EarlierHistory({ id, together = null, earlier, label = "What happened there", told = [], exploring, onApart }: {
   id: EntityId; together?: EntityId | null; earlier: EarlierVolumes; label?: string;
   /** Events said already, just above. */
   told?: string[];
+  exploring?: (active: boolean) => void;
   onApart?: (match: HistoryBook) => void;
 }) {
   const [books, setBooks] = useState<HistoryBook[] | null>(null);
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState("");
   const request = useRef<AbortController | undefined>(undefined);
-  const { open: show, page } = useVolumePage("Back to my place");
+  const { open: show, page } = useVolumePage("Back to my place", exploring);
   useEffect(() => () => request.current?.abort(), []);
   const ask = () => {
     request.current?.abort();
