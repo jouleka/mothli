@@ -13,19 +13,19 @@
 .thread-all { padding: 8px 0; border: 0; background: none; color: var(--m-accent); font: 500 14px/1.2 var(--m-ui); cursor: pointer; }
 .thread-all:hover { text-decoration: underline; text-underline-offset: 4px; }
 .thread ol { grid-column: 1 / -1; display: grid; align-items: start; grid-template-columns: subgrid; gap: inherit; margin: 0; padding: 0; list-style: none; }
-.vol { position: relative; min-width: 0; }
+.vol { position: relative; min-width: 0; grid-template-columns: minmax(0, 1fr); }
 .ml-room .vol .ml-book-open { margin-bottom: 4px; }
 .vol-words { font: 400 13px/1.45 var(--m-ui); color: var(--m-soft); }
 .vol-words > span { white-space: nowrap; }
 .vol-words.is-here { color: var(--m-accent); font-weight: 600; }
-.vol-ghost { display: grid; place-items: center; width: 100%; aspect-ratio: 2 / 3; box-sizing: border-box; border: 1.5px dashed var(--m-line-strong); border-radius: 3px 8px 8px 3px; color: var(--m-ghost); }
+.vol-words i { font-style: normal; }
+.vol-ghost { margin-bottom: 4px; display: grid; place-items: center; width: 100%; aspect-ratio: 2 / 3; box-sizing: border-box; border: 1.5px dashed var(--m-line-strong); border-radius: 3px 8px 8px 3px; color: var(--m-ghost); }
 .vol-ghost i { font: italic 500 38px/1 var(--m-display); }
-.vol--gap { display: grid; align-content: start; }
-.vol--gap .ribbon { margin-top: 1px; }
+.vol--gap { align-content: start; }
 
 /* Solid where it has been read, a ribbon at the page, dotted ahead. It runs under the gap to the
- * next book, whatever that gap is at this width. */
-.ribbon { --run: 60px; position: relative; display: block; width: calc(100% + var(--run)); height: 26px; color: var(--m-accent); }
+ * next book, whatever that gap is at this width: each ribbon's own paper covers the end of the last. */
+.ribbon { --run: 60px; position: relative; display: block; background: var(--m-bg); width: calc(100% + var(--run)); height: 26px; color: var(--m-accent); }
 .ribbon i { position: absolute; left: 0; right: 0; top: 12px; border-top: 3px solid; }
 .ribbon b { position: absolute; left: 0; top: 7px; width: 13px; height: 13px; box-sizing: border-box; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px var(--m-bg); }
 .ribbon.is-ahead i, .ribbon.is-gap i { border-top: 2px dotted var(--m-line-strong); }
@@ -85,9 +85,9 @@
 .series-row-text select { max-width: 100%; min-height: 30px; padding: 0 2px; border: 0; background: var(--m-surface); color: var(--m-soft); font: 500 14px/1.2 var(--m-ui); cursor: pointer; }
 .series-row-tools { display: flex; flex: none; }
 .series-row-tools button { display: grid; place-items: center; width: 40px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--m-soft); cursor: pointer; }
-.series-row-tools button:hover:not(:disabled) { background: var(--m-surface-2); color: var(--m-ink); }
-.series-row-tools button:disabled { opacity: 0.25; cursor: default; }
-.series-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 14px 12px; max-height: 290px; margin: 0; padding: 4px 2px; overflow-y: auto; list-style: none; }
+.series-row-tools button:hover:not([aria-disabled="true"]) { background: var(--m-surface-2); color: var(--m-ink); }
+.series-row-tools button[aria-disabled="true"] { opacity: 0.25; cursor: default; }
+.series-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 14px 12px; max-height: 290px; margin: 0 -6px; padding: 6px; overflow-y: auto; list-style: none; }
 .series-pick button { display: grid; gap: 7px; width: 100%; padding: 0; border: 0; background: none; color: var(--m-body); text-align: start; cursor: pointer; }
 .series-pick button > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: 400 15px/1.2 var(--m-book); overflow-wrap: anywhere; }
 .series-pick button:hover { color: var(--m-accent); }
@@ -140,7 +140,8 @@
 .series-title h1 { margin: 0; font: italic 600 clamp(38px, 5.4vw, 66px)/1.02 var(--m-display); letter-spacing: -0.01em; color: var(--m-ink); overflow-wrap: anywhere; }
 .series-title p { margin: 12px 0 0; font: 400 20px/1.4 var(--m-book); color: var(--m-soft); }
 .series-page .thread { display: block; overflow: visible; }
-.series-page .thread ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 190px)); gap: 36px 40px; overflow-x: clip; }
+.series-page .thread ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(180px, 24vw), 1fr)); gap: 36px 40px; overflow-x: clip; }
+.series-page .ml-caption { -webkit-line-clamp: none; }
 .series-remember { max-width: 720px; margin-top: 54px; padding-top: 30px; border-top: 1px solid var(--m-line); }
 .series-remember h2 { margin: 0 0 14px; font: italic 600 34px/1.1 var(--m-display); color: var(--m-ink); }
 
@@ -185,9 +186,11 @@
 @media (max-width: 560px) {
   .thread { grid-column: 1 / -1; display: block; }
   .thread-name { margin-bottom: 8px; }
-  .thread ol, .series-page .thread ol { grid-template-columns: repeat(min(var(--n), 3), minmax(0, 1fr)); gap: 20px 14px; }
-  .thread .ml-caption { font-size: 18px; }
-  .thread:not([style*='--n: 2']) .ml-offline-text { display: none; }
+  .thread ol, .series-page .thread ol { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 20px 14px; }
+  .thread--long ol, .series-page .thread--long ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
+  .thread:not(.thread--long) .ml-caption { font-size: 18px; -webkit-line-clamp: 3; }
+  .thread:not(.thread--long):not([style*='--n: 2']) :is(.ml-offline-text, .vol-words i) { display: none; }
+  .thread:not(.thread--long):not([style*='--n: 2']) .vol:not(.vol--gap) .vol-words > span { display: block; }
   .ribbon { --run: 20px; }
   .vol-ghost i { font-size: 28px; }
   .series-scrim.mothli-library { padding: 0; }

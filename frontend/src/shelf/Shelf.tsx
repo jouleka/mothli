@@ -28,7 +28,7 @@ import { Account } from "./Account";
 import { keptWithoutPlanNote, takeKeptWithoutPlan } from "./SignIn";
 import { RemoveBook } from "./RemoveBook";
 import { HomeChat } from "./HomeChat";
-import { slots, volumeName, withAdded, type Series, type SeriesShelf, type SeriesSuggestion } from "../series/model";
+import { inAFewWords, slots, volumeName, withAdded, type Series, type SeriesShelf, type SeriesSuggestion } from "../series/model";
 import { SeriesEditor } from "../series/SeriesEditor";
 import { SeriesThread } from "../series/SeriesThread";
 import "./shelf-redesign.css";
@@ -950,8 +950,8 @@ export function Shelf({
               </span>
               <div>
                 <p className="m-hand">{suggestion.series_id ? `This one looks like part of ${suggestion.name}.` : "These books appear to belong together."}</p>
-                <p className="series-ask-order">{!suggestion.series_id && <i>{suggestion.name}: </i>}{(suggestion.series_id ? suggestion.books : joined(suggestion)).map((member) =>
-                  `${member.number == null ? "" : `${member.number}. `}${bookOf.get(member.book_id)!.title}`).join(", ")}</p>
+                <p className="series-ask-order">{!suggestion.series_id && <i>{suggestion.name}: </i>}{inAFewWords((suggestion.series_id ? suggestion.books : joined(suggestion)).map((member) =>
+                  `${member.number == null ? "" : `${member.number}. `}${bookOf.get(member.book_id)!.title}`))}</p>
                 <div>
                   <Button variant="primary" disabled={joining} onClick={() => void keepTogether(suggestion)}>Keep them together</Button>
                   <Button variant="ghost" disabled={joining} onClick={() => setGathering(suggestion)}>Change something</Button>

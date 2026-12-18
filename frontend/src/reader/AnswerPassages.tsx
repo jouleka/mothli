@@ -116,7 +116,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
     </button>
     {at !== null && <div className="answer-leaf" id={id} ref={preview}>
       <div className="answer-leaf-heading">
-        <strong>{scene && elsewhere(current) && <>{current.book_title} · </>}{scene && current.chapter_label}</strong>
+        <strong>{scene && elsewhere(current) && <>{current.book_title} · </>}{scene && current.chapter_label.replace(" ", "\u00a0")}</strong>
         {many && <button type="button" onClick={() => void show(1 - at)}>
           {at ? <><Icon name="arrowLeft" size={14} /> Previous moment</>
             : <>Next moment <Icon name="arrowRight" size={14} /></>}
@@ -127,7 +127,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
           <div className="answer-link">{current.kind === "interpretation" && <b>{body === current.claim ? "I’m interpreting this line" : "My reading · "}</b>}{body !== current.claim && current.claim}</div>}
         {/* EPUB text-node joins can insert a space between emphasis and punctuation. */}
         <blockquote>{scene.name.replace(/ +([.,])/gu, "$1")}</blockquote>
-        {(elsewhere(current) || lookup?.locate) && <button type="button" disabled={opening} onClick={() => void show(at, true)}>
+        {(elsewhere(current) || lookup?.locate) && <button type="button" aria-disabled={opening} onClick={() => opening || void show(at, true)}>
           {opening ? "Opening…" : "Open scene"} <Icon name="arrowRight" size={15} />
         </button>}
       </>}

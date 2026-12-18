@@ -37,7 +37,7 @@ test("a thread shows what is read, where the reader is, and the volumes that are
   expect(slots(lamps({ book_id: "a", number: 3, place: place("new") }))[0].label).toBe("Books 1–2");
   expect(slots(lamps({ book_id: "a", number: 0 }, { book_id: "b", number: 1 })).every((slot) => slot.kind === "book")).toBe(true);
   const many = slots(lamps(...Array.from({ length: 12 }, (_, n) => ({ book_id: `${n}`, number: n + 1, place: place(n < 8 ? "finished" : "new") }))));
-  expect(slotsNearby(many).map((slot) => slot.label)).toEqual(["Book 7", "Book 8", "Book 9", "Book 10", "Book 11", "Book 12"].slice(0, 6));
+  expect(slotsNearby(many, 6).map((slot) => slot.label)).toEqual(["Book 7", "Book 8", "Book 9", "Book 10", "Book 11", "Book 12"]);
 });
 
 test("order and numbers: a moved book takes the place's number, a typed one pushes what follows, an added one lands by its own", () => {
@@ -76,6 +76,7 @@ test("a series is made from picked books, and one changed elsewhere is not writt
   const keep = screen.getByRole("button", { name: "Keep them together" }) as HTMLButtonElement;
   expect(keep.disabled).toBe(true);
   fireEvent.click(screen.getByRole("button", { name: "The First Lamp" }));
+  expect(document.activeElement).toBe(screen.getByLabelText("Which book is The First Lamp?"));
   fireEvent.click(screen.getByRole("button", { name: "Move The First Lamp earlier" }));
   fireEvent.change(screen.getByLabelText("Name"), { target: { value: " Lamps " } });
   fireEvent.click(keep);

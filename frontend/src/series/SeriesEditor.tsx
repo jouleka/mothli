@@ -1,5 +1,5 @@
 /** Putting books together, and changing a series later: its name, which books, in which order. */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { api, ApiError, type Book } from "../api";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
@@ -33,8 +33,28 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
     // The same author first: where a sequel most likely is.
     .sort((a, b) => Number(authors.has(b.author ?? "")) - Number(authors.has(a.author ?? "")));
   const move = (from: number, to: number) => {
+    if (to < 0 || to >= rows.length) return;
     setRows(reordered(rows, from, to));
     say(`${known.get(rows[from].book_id)?.title} is now ${to + 1} of ${rows.length}.`);
+  };
+  // The button that was pressed goes away with its row or cover. The keyboard goes on from the
+  // book just added, or from what took the place of the one taken out.
+  const form = useRef<HTMLFormElement>(null);
+  const goOn = useRef<number | null>(null);
+  useEffect(() => {
+    if (goOn.current === null) return;
+    form.current?.querySelectorAll<HTMLElement>(".series-rows select, .series-pick button")[goOn.current]?.focus();
+    goOn.current = null;
+  }, [rows]);
+  const add = (book: Book) => {
+    setRows([...rows, { book_id: book.book_id, number: nextNumber(rows) }]);
+    setFind("");
+    say(`${book.title} is now ${rows.length + 1} of ${rows.length + 1}.`);
+    goOn.current = rows.length;
+  };
+  const takeOut = (index: number) => {
+    setRows(rows.filter((_, at) => at !== index));
+    goOn.current = index;
   };
   const save = async () => {
     setBusy(true);
@@ -60,7 +80,7 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
 
   return (
     <Sheet title={series ? "Change this series" : "Keep books together"} busy={busy} onClose={onClose} className="series-editor">
-      <form onSubmit={(event) => { event.preventDefault(); void save(); }}>
+      <form ref={form} onSubmit={(event) => { event.preventDefault(); void save(); }}>
         {rows.length > 0 && <>
           <label className="series-field">
             <span>Name</span>
@@ -84,9 +104,9 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
                     </select>
                   </span>
                   <span className="series-row-tools">
-                    <button type="button" aria-label={`Move ${book.title} earlier`} disabled={!index} onClick={() => move(index, index - 1)}><Icon name="chevronUp" size={17} /></button>
-                    <button type="button" aria-label={`Move ${book.title} later`} disabled={index === rows.length - 1} onClick={() => move(index, index + 1)}><Icon name="chevronDown" size={17} /></button>
-                    <button type="button" aria-label={`Take ${book.title} out`} onClick={() => setRows(rows.filter((_, at) => at !== index))}><Icon name="close" size={16} /></button>
+                    <button type="button" aria-label={`Move ${book.title} earlier`} aria-disabled={!index} onClick={() => move(index, index - 1)}><Icon name="chevronUp" size={17} /></button>
+                    <button type="button" aria-label={`Move ${book.title} later`} aria-disabled={index === rows.length - 1} onClick={() => move(index, index + 1)}><Icon name="chevronDown" size={17} /></button>
+                    <button type="button" aria-label={`Take ${book.title} out`} onClick={() => takeOut(index)}><Icon name="close" size={16} /></button>
                   </span>
                 </li>
               );
@@ -105,7 +125,7 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
           <ul className="series-pick">
             {others.slice(0, 24).map((book) => (
               <li key={book.book_id}>
-                <button type="button" title={book.title} onClick={() => { setRows([...rows, { book_id: book.book_id, number: nextNumber(rows) }]); setFind(""); }}>
+                <button type="button" title={book.title} onClick={() => add(book)}>
                   {cover(book)}<span>{book.title}</span>
                 </button>
               </li>

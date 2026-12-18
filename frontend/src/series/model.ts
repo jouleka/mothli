@@ -77,8 +77,8 @@ export function slots(series: Series, recent: readonly string[] = []): Slot[] {
   return found;
 }
 
-/** A long series on the shelf: the six slots around the reader, the rest one tap away. */
-export function slotsNearby(all: Slot[], size = 6): Slot[] {
+/** A long series on the shelf: the slots around the reader, the rest one tap away. */
+export function slotsNearby(all: Slot[], size: number): Slot[] {
   if (all.length <= size) return all;
   const here = all.findIndex((slot) => slot.kind === "book" && slot.mark !== "done");
   const from = Math.max(0, Math.min((here < 0 ? all.length : here) - 1, all.length - size));
@@ -156,3 +156,7 @@ export function quoted(quote: string, name: string): string {
   const kept = from && text.slice(from).includes(name) ? text.slice(from) : text;
   return `${kept === text && start !== 0 ? "…" : ""}${kept}${/[.!?][”"’']*$/.test(kept) ? "" : "…"}`;
 }
+
+/** Titles in a line: all of a few, else the first two and the last. */
+export const inAFewWords = (titles: string[]): string => titles.length < 5 ? titles.join(", ")
+  : `${titles[0]}, ${titles[1]} … ${titles.at(-1)} (${titles.length} books)`;

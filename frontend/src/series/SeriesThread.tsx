@@ -1,6 +1,6 @@
 /** Books that belong together, sewn on one thread: solid through what is read, the reader's ribbon
  * where they are, dotted through what is ahead. On the shelf and on the series' own page. */
-import type { ReactNode } from "react";
+import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import type { Book } from "../api";
 import { slots, slotsNearby, type Series, type Slot } from "./model";
 
@@ -11,10 +11,25 @@ export function SeriesThread({ series, books, recent, cover, onBook, actions, he
   heading?: boolean; onSeries?: () => void; whole?: boolean; className?: string;
 }) {
   const all = slots(series, recent);
-  const shown = whole ? all : slotsNearby(all);
+  // On the shelf a long series keeps to one row of it, two where a row holds only two.
+  const section = useRef<HTMLElement>(null);
+  const [size, setSize] = useState(6);
+  useLayoutEffect(() => {
+    const shelf = section.current?.parentElement;
+    if (whole || !shelf || typeof ResizeObserver === "undefined") return;
+    const measure = () => {
+      const columns = getComputedStyle(shelf).gridTemplateColumns.split(" ").length;
+      setSize(columns < 2 ? 6 : columns === 2 ? 4 : columns);
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(shelf);
+    return () => observer.disconnect();
+  }, [whole]);
+  const shown = whole ? all : slotsNearby(all, size);
   const title = `series-${series.series_id}`;
   return (
-    <section className={`thread ${shown.length > 3 ? "thread--long" : ""} ${className}`} aria-labelledby={heading ? title : undefined}
+    <section ref={section} className={`thread ${shown.length > 3 ? "thread--long" : ""} ${className}`} aria-labelledby={heading ? title : undefined}
       aria-label={heading ? undefined : "The books, in order"}
       style={{ "--n": shown.length } as React.CSSProperties}>
       {heading && (
@@ -25,7 +40,7 @@ export function SeriesThread({ series, books, recent, cover, onBook, actions, he
       )}
       <ol>
         {shown.map((slot) => slot.kind === "gap"
-          ? <li className="vol vol--gap" key={slot.key}>
+          ? <li className="vol vol--gap ml-book" key={slot.key}>
               <span className="vol-ghost" aria-hidden="true"><i>{slot.label.replace(/^Books? /, "")}</i></span>
               <Ribbon slot={slot} />
               <span className="vol-words">{slot.label} {slot.label.startsWith("Books") ? "aren’t" : "isn’t"} on your shelf</span>
@@ -47,7 +62,7 @@ function Volume({ slot, book, cover, onBook, actions }: {
       <button className="ml-book-open" aria-label={name} title={book.title} onClick={() => onBook(book.book_id)}>{cover(book)}</button>
       <Ribbon slot={slot} />
       <span className="ml-caption" id={`book-${book.book_id}-title`}>{book.title}</span>
-      <span className={`vol-words ${slot.mark === "here" ? "is-here" : ""}`}><span>{slot.label}</span> · <span>{slot.words}</span></span>
+      <span className={`vol-words ${slot.mark === "here" ? "is-here" : ""}`}><span>{slot.label}</span><i> · </i><span>{slot.words}</span></span>
       {actions && <div className="ml-book-actions">{actions(book)}</div>}
     </li>
   );
