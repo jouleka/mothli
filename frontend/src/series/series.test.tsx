@@ -5,8 +5,8 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api, ApiError, type Book } from "../api";
 import { axeAA } from "../test-a11y";
 import { EarlierHistory, EarlierNote, useEarlier } from "./Earlier";
-import { currentVolume, quoted, renumbered, reordered, silences, slots, slotsNearby, suggestedName, withAdded, worthOffering,
-  type Earlier, type EarlierBook, type Refresher, type Series } from "./model";
+import { currentVolume, quoted, renumbered, reordered, silences, slots, slotsNearby, suggestedName, timeline, withAdded, worthOffering,
+  type Earlier, type EarlierBook, type HistoryBook, type Refresher, type Series } from "./model";
 import { RefresherOffer, RefresherSheet } from "./Refresher";
 import { SeriesEditor } from "./SeriesEditor";
 import { SeriesThread } from "./SeriesThread";
@@ -55,6 +55,13 @@ test("a quote begins at a sentence that still holds the name, and says where it 
   expect(quoted("up there.” Down, down. “Dinah’ll miss me”", "Dinah")).toBe("Down, down. “Dinah’ll miss me”…");
   expect(quoted("the dear Dinah sat. Then rain fell.", "Dinah")).toBe("…the dear Dinah sat. Then rain fell.");
   expect(quoted("“Who?” said Dinah.", "Dinah")).toBe("“Who?” said Dinah.");
+});
+
+test("a history is in the order it happened, says nothing twice and names a chapter once", () => {
+  const book = { ties: [{ label: "Sisters.", chapter: 12, name: "Wick", shared_event: "They wake." }, { label: "Rivals", chapter: 3, name: "Tam" }],
+    events: [{ chapter: 2, text: "She arrives." }, { chapter: 3, text: "A quarrel." }, { chapter: 12, text: "They wake." }] } as unknown as HistoryBook;
+  expect(timeline(book, ["She arrives."]).map((line) => [line.when, line.tie?.label ?? null, line.text])).toEqual([
+    ["Chapter 3", "Rivals", null], [null, null, "A quarrel."], ["Chapter 12", "Sisters", "They wake."]]);
 });
 
 test("volumes there is nothing to tell of share a line when they stand alike", () => {

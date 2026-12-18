@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api, ApiError, type EntityId } from "../api";
 import { Icon } from "../ui/Icon";
-import { coverage, volumeName, type Earlier, type EarlierBook, type EarlierMatch, type HistoryBook, quoted } from "./model";
+import { coverage, volumeName, type Earlier, type EarlierBook, type EarlierMatch, type HistoryBook, quoted, timeline } from "./model";
 import { useVolumePage } from "./volumePage";
 import type { CharacterScene } from "../api";
 
@@ -149,12 +149,10 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
         <section key={book.book_id} aria-label={book.title}>
           <h5>{volumeName(book.number)} · <i>{book.title}</i></h5>
           {coverage(book) && <p className="series-quiet">{coverage(book)}</p>}
-          {(book.ties.length > 0 || book.events.some((event) => !told.includes(event.text))) && <ol>
-            {book.ties.map((tie, at) => <li key={`tie-${at}`}>
-              <small>{tie.chapter ? `Chapter ${tie.chapter}` : "Earlier"}</small>
-              <p><em>{tie.label.replace(/\.$/, "")}</em> · {tie.name}{tie.shared_event && <span>{tie.shared_event}</span>}</p></li>)}
-            {book.events.filter((event) => !told.includes(event.text)).map((event, at) => <li key={`event-${at}`}>
-              <small>{event.chapter ? `Chapter ${event.chapter}` : "Earlier"}</small><p>{event.text}</p></li>)}
+          {timeline(book, told).length > 0 && <ol>
+            {timeline(book, told).map((line, at) => <li key={at}>
+              {line.when && <small>{line.when}</small>}
+              <p>{line.tie ? <><em>{line.tie.label}</em> · {line.tie.name}{line.text && <span>{line.text}</span>}</> : line.text}</p></li>)}
           </ol>}
           {together != null && !book.ties.length && <p className="series-quiet">I have nothing noted between them there, only pages that name them both.</p>}
           {book.scenes.map((scene, at) => <button type="button" className="earlier-scene" key={`${scene.atom}-${at}`} onClick={() => void openScene(book, scene)}>

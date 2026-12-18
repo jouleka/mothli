@@ -176,6 +176,16 @@ export function quoted(quote: string, name: string): string {
   return `${kept === text && start !== 0 ? "…" : ""}${kept}${/[.!?][”"’']*$/.test(kept) ? "" : "…"}`;
 }
 
+/** One volume's history in the order it happened: nothing told twice, a chapter named once. */
+export function timeline(book: HistoryBook, told: readonly string[] = []) {
+  const said = new Set([...told, ...book.ties.map((tie) => tie.shared_event)]);
+  const lines = [
+    ...book.ties.map((tie) => ({ at: tie.chapter, tie: { name: tie.name, label: tie.label.replace(/\.$/, "") }, text: tie.shared_event ?? null })),
+    ...book.events.filter((event) => !said.has(event.text)).map((event) => ({ at: event.chapter, tie: null, text: event.text })),
+  ].sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
+  return lines.map((line, at) => ({ ...line, when: at && lines[at - 1].at === line.at ? null : line.at ? `Chapter ${line.at}` : "Earlier" }));
+}
+
 /** Titles in a line: all of a few, else the first two and the last. */
 export const inAFewWords = (titles: string[]): string => titles.length < 5 ? titles.join(", ")
   : `${titles[0]}, ${titles[1]} … ${titles.at(-1)} (${titles.length} books)`;
