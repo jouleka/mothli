@@ -27,7 +27,9 @@ export function sceneRangeMatches(range: Range, expected: string) {
  * No relocation, annotation, read-map, or history handler from the main reader is attached.
  * Opened from a list (`trail`), "Earlier" and "Later" step through its scenes in this same
  * temporary reader. */
-export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms, trail: openedTrail, locate }: {
+export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms, back, trail: openedTrail, locate }: {
+  /** Where its button leads back to, in words. */
+  back?: string;
   result: LocatedScene; file: File; homeAtoms?: Atom[]; preferences: ReaderPreferences; onBack(): void;
   trail?: SceneTrail; locate?(scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene>;
 }) {
@@ -131,7 +133,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
   return <dialog ref={dialog} className="scene-page" aria-labelledby="scene-title" aria-modal="true" onKeyDown={event => event.stopPropagation()}
     onCancel={(event) => { event.preventDefault(); onBack(); }}>
     <header><h2 id="scene-title">{result.label}</h2>
-      <button type="button" autoFocus onClick={onBack}>{homeAtoms ? "Back to conversation" : "Back to my place"}</button></header>
+      <button type="button" autoFocus onClick={onBack}>{back ?? "Back to my place"}</button></header>
     {trail && locate && <div className="scene-steps">
       <button type="button" ref={steps.earlier} disabled={!hasEarlier(trail)} onClick={() => void step(1)}>Earlier</button>
       <button type="button" ref={steps.later} disabled={trail.at <= 0} onClick={() => void step(-1)}>Later</button>

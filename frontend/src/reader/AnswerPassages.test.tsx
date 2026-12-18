@@ -104,6 +104,7 @@ test("replay replaces revoked anchors even for matching prose or a just arrived 
   const saved = { body: turn.content, passageIds: [ref.id] };
   expect(checkedSavedReply(saved, [turn], "one")?.passages).toEqual([ref]);
   expect(checkedSavedReply(saved, [turn], "two")).toBeNull();
+  expect(checkedSavedReply(saved, [turn], "two", (id) => id === "one")?.passages).toEqual([ref]);    // of a volume before it
   expect(checkedSavedReply(saved, [], "one")).toBeNull();
   expect(checkedSavedReply({...saved, body: "different"}, [turn], "one")).toBeNull();
   expect(checkedSavedReply({...saved, passageIds:[ref.id, second.id]}, [turn], "one")).toBeNull();

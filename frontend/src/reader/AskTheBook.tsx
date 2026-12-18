@@ -764,6 +764,7 @@ export function AskTheBook({
       ) : tab === "story" ? (
         <div className="lp-companion-body">
           <StoryPanel
+            sequel={!!sceneLookup?.earlier}
             bookId={bookId}
             bookmark={bookmark}
             place={finishedChapters}

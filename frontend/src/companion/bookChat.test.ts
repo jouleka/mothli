@@ -190,6 +190,21 @@ describe("sending a question: the pre-question sequence and what is left", () =>
     expect(seen).toContain("One. Two.");
   });
 
+  test("a page of an earlier volume is shown with the reply; one of another book in `passages` refuses it", async () => {
+    const ref = (book_id: string, atom: number) => ({ id: `${atom}`, book_id, book_title: "T", atom, chapter_label: "Chapter 1", claim: "One.", kind: "direct" as const });
+    const answer = { as_of_chapter: 2, insufficient_evidence: false, claims: [{ text: "One.", citation_ids: [] }], citations: [], cost: null, read_frontier: POINT };
+    const shown = async (more: Partial<AskAnswer>) => {
+      const fake = recordingBookPorts({ prepare: POINT, stream: [{ answer: { ...answer, ...more } }] });
+      const session = createAskSession(fake.ports, "b", 2, "local", "0");
+      await sendQuestion(fake.ports, askFor(session, { prepareReadContext: fake.prepareReadContext }), "And before?");
+      return session.getSnapshot().exchanges.map((exchange) => exchange.answer);
+    };
+    const [kept] = await shown({ passages: [ref("b", 2)], earlier_passages: [ref("a", 9)] });
+    expect(kept.passages?.map((passage) => passage.book_id)).toEqual(["b", "a"]);
+    expect(kept.earlier_passages).toBeUndefined();
+    expect(await shown({ passages: [ref("a", 2)] })).toEqual([]);
+  });
+
   test("a reply for a session no longer on screen is dropped", async () => {
     const fake = recordingBookPorts({ prepare: POINT, stream: [{ answer: { as_of_chapter: 2, insufficient_evidence: false, claims: [], citations: [], cost: null, read_frontier: POINT } }] });
     const session = createAskSession(fake.ports, "b", 2, "local", "0");

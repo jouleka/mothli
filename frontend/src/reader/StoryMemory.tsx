@@ -5,6 +5,8 @@ import { LastScene, type SceneChapter, type SceneList, type SceneLookup, type Sc
  * served by bookmark-clamped routes (graph, character, notes, catch-me-up), so nothing past the
  * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
 import { useEffect, useMemo, useRef, useState } from "react";
+import { EarlierNote } from "../series/Earlier";
+import { RefresherDoor } from "../series/Refresher";
 import { api, type ChapterNote, type Character, type CharacterScene, type EntityId, type StoryEntity } from "../api";
 import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
 import { Icon, type IconName } from "../ui/Icon";
@@ -466,6 +468,7 @@ export function PeoplePanel({
               <p className="memory-intro lp-voice">{atlas.world.entities.get(selected)?.note}</p>
             )}
             {verified && !mine?.hidden && !person && detail.note && <p className="memory-intro lp-voice">Last I noted: {detail.note}</p>}
+            {verified && !mine?.hidden && <EarlierNote key={String(selected)} id={selected} earlier={sceneLookup?.earlier} full />}
             <button type="button" className="lp-lamp-button memory-ask" onClick={() => onAsk(name, type)}>
               <Moth mood="curious" size={22} glow={false} />
               Ask Mothli about {readerNames(sorted)(detail)}
@@ -593,8 +596,11 @@ export function StoryPanel({
   onOpenPerson,
   onAskChapter,
   through,
+  sequel = false,
   chapterName = plainChapter,
 }: {
+  /** There are earlier volumes: what to remember from them waits here too. */
+  sequel?: boolean;
   chapterName?: ChapterName;
   bookId: string;
   bookmark: number;
@@ -633,10 +639,11 @@ export function StoryPanel({
     };
   }, [bookId, bookmark, refresh]);
 
+  const door = sequel && <RefresherDoor bookId={bookId} />;
   if (failed) return <MemoryState mood="sleepy">I couldn’t open my notes right now. Try again in a moment.</MemoryState>;
   if (!chapters) return <MemoryState mood="thinking">Flipping back through my notes…</MemoryState>;
   if (!chapters.length)
-    return <MemoryState mood="curious" view="story">{behind ? CATCHING_UP : "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState>;
+    return <>{door}<MemoryState mood="curious" view="story">{behind ? CATCHING_UP : "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState></>;
 
   const needle = query.trim().toLowerCase();
   const results = needle ? chapters.filter((chapter) =>
@@ -647,6 +654,7 @@ export function StoryPanel({
 
   return (
     <div className="memory-pane">
+      {door}
       {chapters.length > 1 && <MemorySearch label="Search chapter notes" value={query} onChange={setQuery} />}
       <p className="memory-collection-count" role="status">
         {needle ? `${results.length} matching ${results.length === 1 ? "chapter" : "chapters"}` :

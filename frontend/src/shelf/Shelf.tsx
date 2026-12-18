@@ -28,10 +28,13 @@ import { Account } from "./Account";
 import { keptWithoutPlanNote, takeKeptWithoutPlan } from "./SignIn";
 import { RemoveBook } from "./RemoveBook";
 import { HomeChat } from "./HomeChat";
+import { slots, volumeName, withAdded, type Series, type SeriesShelf, type SeriesSuggestion } from "../series/model";
+import { SeriesEditor } from "../series/SeriesEditor";
+import { SeriesThread } from "../series/SeriesThread";
 import "./shelf-redesign.css";
 
 const recentKey = (owner: string) => `litlet.library-recent:${owner}`;
-function readRecent(owner: string): string[] {
+export function readRecent(owner: string): string[] {
   try {
     const value: unknown = JSON.parse(
       localStorage.getItem(recentKey(owner)) ?? "[]",
@@ -42,6 +45,19 @@ function readRecent(owner: string): string[] {
   } catch {
     return [];
   }
+}
+
+const withRows = (series: Series | undefined, books: Series["books"]) => series && { ...series, books };
+
+/** The book just opened goes first. */
+export function noteOpened(owner: string, id: string): string[] {
+  const next = [id, ...readRecent(owner).filter((value) => value !== id)].slice(0, 20);
+  try {
+    localStorage.setItem(recentKey(owner), JSON.stringify(next));
+  } catch {
+    /* Optional convenience state. */
+  }
+  return next;
 }
 
 /* Cloth bindings. Each book keeps the same cloth between visits. */
@@ -153,8 +169,11 @@ export function Shelf({
   onOpen,
   onBrowse,
   onHistory,
+  onSeries,
   session,
 }: {
+  /** Opens a series' own page. */
+  onSeries?: (id: string) => void;
   /** Opens the reading history brought in from other apps; the link is not shown without it. */
   onHistory?: () => void;
   onOpen: (id: string) => void;
@@ -250,6 +269,17 @@ export function Shelf({
       if (mounted.current) setErr(msg(error));
     }
   }, []);
+  // Books that belong together: asked again whenever the shelf is. An older server, or no answer,
+  // leaves the shelf as it always was.
+  const [shelf, setShelf] = useState<SeriesShelf | null>(null);
+  const [gathering, setGathering] = useState<SeriesSuggestion | "new" | null>(null);
+  const [joining, setJoining] = useState(false);
+  useEffect(() => {
+    if (!books?.length) return;
+    let live = true;
+    Promise.resolve().then(() => api.series()).then((found) => { if (live && found?.series) setShelf(found); }, () => {});
+    return () => { live = false; };
+  }, [books]);
   const loadClassics = useCallback(async () => {
     try {
       const catalog = await Promise.resolve().then(() => api.classics({ limit: 1 }));
@@ -394,13 +424,7 @@ export function Shelf({
     }
   };
   const openBook = (id: string) => {
-    const next = [id, ...recent.filter((value) => value !== id)].slice(0, 20);
-    setRecent({ owner, ids: next });
-    try {
-      localStorage.setItem(recentKey(owner), JSON.stringify(next));
-    } catch {
-      /* Optional convenience state. */
-    }
+    setRecent({ owner, ids: noteOpened(owner, id) });
     onOpen(id);
   };
   const needle = query.trim().toLocaleLowerCase();
@@ -416,9 +440,41 @@ export function Shelf({
     if (filter === "recent") matches.sort((a, b) => recent.indexOf(a.book_id) - recent.indexOf(b.book_id));
     return matches;
   }, [books, filter, needle, offlineIds, recent, sort]);
-  const rows = useMoreRows(JSON.stringify([owner, filter, sort, layout, needle]), filtered.length, "books", true);
-  const visibleBooks = filtered.slice(0, rows.limit);
   const browsingAll = filter === "all" && !query;
+  const bookOf = useMemo(() => new Map((books ?? []).map((book) => [book.book_id, book])), [books]);
+  const seriesOf = useMemo(() => new Map((shelf?.series ?? []).flatMap((one) =>
+    one.books.flatMap((member) => bookOf.has(member.book_id) ? [[member.book_id, one] as const] : []))), [shelf, bookOf]);
+  // In the shelf's own order each series stands whole, on a shelf of its own above the single books.
+  // Searching or sorting shows the books one by one, as always, each saying which book of what it is.
+  const together = browsingAll && sort === "added";
+  const threads = together ? [...new Set(filtered.flatMap((book) => seriesOf.get(book.book_id) ?? []))] : [];
+  const single = together ? filtered.filter((book) => !seriesOf.has(book.book_id)) : filtered;
+  const rows = useMoreRows(JSON.stringify([owner, filter, sort, layout, needle]), single.length, "books", true);
+  const visibleBooks = single.slice(0, rows.limit);
+  const seriesLine = (book: Book) => {
+    const series = seriesOf.get(book.book_id);
+    const member = series?.books.find((one) => one.book_id === book.book_id);
+    return series && member ? `${volumeName(member.number)} of ${series.name}` : null;
+  };
+  const suggestion = together ? shelf?.suggestions.find((one) => one.books.every((member) => bookOf.has(member.book_id))) : undefined;
+  const joined = (one: SeriesSuggestion) =>
+    withAdded(shelf?.series.find((series) => series.series_id === one.series_id)?.books ?? [], one.books);
+  const keepTogether = async (one: SeriesSuggestion) => {
+    setJoining(true);
+    try {
+      setShelf(await api.saveSeries(one.series_id, { name: one.name, books: joined(one),
+        revision: shelf?.series.find((series) => series.series_id === one.series_id)?.revision ?? 0 }));
+      setToastIcon("check");
+      setOfflineStatus(`${one.name} is on one thread now.`);
+    } catch (error) {
+      setErr(msg(error));
+    }
+    setJoining(false);
+  };
+  const notTogether = async (one: SeriesSuggestion) => {
+    setShelf((current) => current && { ...current, suggestions: current.suggestions.filter((other) => other !== one) });
+    await api.notTogether(one.books.map((member) => member.book_id)).catch(() => {});
+  };
   const libraryEmpty = books !== null && books.length === 0;
   const spotJourney = journey && journey.id === spotlightId ? journey : null;
   const resuming = !!featured || (spotJourney?.done ?? 0) > 0 || (spotJourney?.place ?? 0) > 0;
@@ -489,6 +545,46 @@ export function Shelf({
   };
   const bookName = (book: Book) =>
     book.author ? `${book.title}, ${book.author}` : book.title;
+  const bookRow = (book: Book, state: string, lit: boolean) => (
+    <article className={`ml-row${arriving.has(book.book_id) ? " is-arriving" : ""}`}>
+      <button
+        className="ml-row-open"
+        aria-label={[bookName(book), seriesOf.has(book.book_id) && state].filter(Boolean).join(", ")}
+        onClick={() => openBook(book.book_id)}
+      >
+        <BookCover book={book} className="ml-row-cover" />
+        <span className="ml-row-text">
+          <span className="ml-row-title" id={`book-${book.book_id}-title`}>{book.title}</span>
+          <span className="ml-row-author">{[book.author || "Unknown author", !together && seriesLine(book)].filter(Boolean).join(" · ")}</span>
+        </span>
+        <span className={`ml-row-state ${lit ? "is-recent" : ""}`}>{state}</span>
+      </button>
+      {offlineButton(book)}
+      {removeButton(book)}
+    </article>
+  );
+  const bookCard = (book: Book) => (
+    <article
+      className={`ml-book ${book.book_id === recent[0] ? "is-current" : ""}${arriving.has(book.book_id) ? " is-arriving" : ""}`}
+      key={book.book_id}
+    >
+      <button
+        className="ml-book-open"
+        aria-label={bookName(book)}
+        title={bookName(book)}
+        onClick={() => openBook(book.book_id)}
+      >
+        <BookCover book={book} />
+      </button>
+      <span className="ml-caption" id={`book-${book.book_id}-title`}>{book.title}</span>
+      {book.author && <span className="ml-credit">{book.author}</span>}
+      {seriesLine(book) && <span className="ml-credit ml-credit--series">{seriesLine(book)}</span>}
+      <div className="ml-book-actions">
+        {offlineButton(book)}
+        {removeButton(book)}
+      </div>
+    </article>
+  );
 
   // The lines the reader was last on, saved on this device while they read. No server, no model.
   const stopped = spotlight && resuming ? readLastPassage(owner, spotlight.book_id) : null;
@@ -823,6 +919,9 @@ export function Shelf({
               </select>
               <Icon name="chevronDown" size={14} />
             </label>
+            {shelf && onSeries && (books?.length ?? 0) > 1 && (
+              <button type="button" className="series-gather" onClick={() => setGathering("new")}>Keep books together</button>
+            )}
             <div className="ml-view" role="group" aria-label="Library layout">
               <button
                 aria-label="Grid view"
@@ -843,6 +942,24 @@ export function Shelf({
             </div>
           </div>
 
+          {suggestion && onSeries && (
+            <section className="series-ask" aria-label="Books that may belong together">
+              <span className="series-ask-covers" aria-hidden="true">
+                {joined(suggestion).slice(0, 4).map((member) => bookOf.has(member.book_id) &&
+                  <BookCover key={member.book_id} book={bookOf.get(member.book_id)!} />)}
+              </span>
+              <div>
+                <p className="m-hand">{suggestion.series_id ? `This one looks like part of ${suggestion.name}.` : "These books appear to belong together."}</p>
+                <p className="series-ask-order">{!suggestion.series_id && <i>{suggestion.name}: </i>}{(suggestion.series_id ? suggestion.books : joined(suggestion)).map((member) =>
+                  `${member.number == null ? "" : `${member.number}. `}${bookOf.get(member.book_id)!.title}`).join(", ")}</p>
+                <div>
+                  <Button variant="primary" disabled={joining} onClick={() => void keepTogether(suggestion)}>Keep them together</Button>
+                  <Button variant="ghost" disabled={joining} onClick={() => setGathering(suggestion)}>Change something</Button>
+                  <Button variant="ghost" disabled={joining} onClick={() => void notTogether(suggestion)}>No, they’re separate</Button>
+                </div>
+              </div>
+            </section>
+          )}
           {books === null && !err ? (
             <div
               className="ml-shelves ml-shelves--loading"
@@ -887,29 +1004,16 @@ export function Shelf({
                 </div>
               )}
               {filtered.length > 0 &&
-                (layout === "grid" ? (
-                  <div className="ml-shelves">
-                    {visibleBooks.map((book) => (
-                      <article
-                        className={`ml-book ${book.book_id === recent[0] ? "is-current" : ""}${arriving.has(book.book_id) ? " is-arriving" : ""}`}
-                        key={book.book_id}
-                      >
-                        <button
-                          className="ml-book-open"
-                          aria-label={bookName(book)}
-                          title={bookName(book)}
-                          onClick={() => openBook(book.book_id)}
-                        >
-                          <BookCover book={book} />
-                        </button>
-                        <span className="ml-caption" id={`book-${book.book_id}-title`}>{book.title}</span>
-                        {book.author && <span className="ml-credit">{book.author}</span>}
-                        <div className="ml-book-actions">
-                          {offlineButton(book)}
-                          {removeButton(book)}
-                        </div>
-                      </article>
+                (layout === "grid" ? (<>
+                  {threads.length > 0 && <div className="ml-shelves ml-shelves--sewn">
+                    {threads.map((series) => (
+                      <SeriesThread key={series.series_id} series={series} books={bookOf} recent={recent} heading
+                        cover={(book) => <BookCover book={book} />} onBook={openBook} onSeries={() => onSeries?.(series.series_id)}
+                        actions={(book) => <>{offlineButton(book)}{removeButton(book)}</>} />
                     ))}
+                  </div>}
+                  <div className="ml-shelves">
+                    {visibleBooks.map(bookCard)}
                     {(books?.length ?? 0) <= rows.batch && browsingAll && (
                       <div className="ml-book ml-book--add">
                         <button
@@ -935,29 +1039,25 @@ export function Shelf({
                       </div>
                     )}
                   </div>
-                ) : (
+                </>) : (
                   <ul className="ml-list">
-                    {visibleBooks.map((book) => (
-                      <li key={book.book_id}>
-                        <article className={`ml-row${arriving.has(book.book_id) ? " is-arriving" : ""}`}>
-                          <button
-                            className="ml-row-open"
-                            aria-label={bookName(book)}
-                            onClick={() => openBook(book.book_id)}
-                          >
-                            <BookCover book={book} className="ml-row-cover" />
-                            <span className="ml-row-text">
-                              <span className="ml-row-title" id={`book-${book.book_id}-title`}>{book.title}</span>
-                              <span className="ml-row-author">{book.author || "Unknown author"}</span>
-                            </span>
-                            <span className={`ml-row-state ${recent.includes(book.book_id) ? "is-recent" : ""}`}>
-                              {recent.includes(book.book_id) ? "Recently opened" : "Ready to read"}
-                            </span>
-                          </button>
-                          {offlineButton(book)}
-                          {removeButton(book)}
-                        </article>
+                    {threads.map((item) => (
+                      <li key={item.series_id} className="ml-list-series">
+                        <button type="button" className="ml-list-series-name" onClick={() => onSeries?.(item.series_id)}>
+                          {item.name}<span aria-hidden="true"> ›</span>
+                        </button>
+                        <ul>
+                          {slots(item, recent).map((slot) => {
+                            const book = slot.kind === "book" && bookOf.get(slot.volume.book_id);
+                            return book
+                              ? <li key={book.book_id} data-mark={slot.mark}>{bookRow(book, `${slot.label} · ${slot.words}`, slot.mark === "here")}</li>
+                              : slot.kind === "gap" && <li key={slot.key} data-mark="gap" className="ml-list-gap">{slot.label} {slot.label.startsWith("Books") ? "aren’t" : "isn’t"} on your shelf</li>;
+                          })}
+                        </ul>
                       </li>
+                    ))}
+                    {visibleBooks.map((item) => (
+                      <li key={item.book_id}>{bookRow(item, recent.includes(item.book_id) ? "Recently opened" : "Ready to read", recent.includes(item.book_id))}</li>
                     ))}
                     {(books?.length ?? 0) <= rows.batch && browsingAll && (
                       <li>
@@ -998,6 +1098,18 @@ export function Shelf({
         </footer>
       </main>
 
+      {gathering && books && (
+        <SeriesEditor
+          series={gathering === "new" || !gathering.series_id ? undefined
+            : withRows(shelf?.series.find((one) => one.series_id === gathering.series_id), joined(gathering))}
+          start={gathering === "new" ? undefined : { name: gathering.name, books: joined(gathering) }}
+          books={books}
+          taken={new Set([...seriesOf.keys()].filter((id) => gathering === "new" || seriesOf.get(id)?.series_id !== gathering.series_id))}
+          cover={(book) => <BookCover book={book} />}
+          onSaved={(next) => { setShelf(next); setGathering(null); }}
+          onClose={() => setGathering(null)}
+        />
+      )}
       {removing && (
         <RemoveBook
           book={removing}

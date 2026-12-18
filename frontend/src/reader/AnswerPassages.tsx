@@ -1,21 +1,21 @@
 import { useEffect, useId, useRef, useState } from "react";
-import { api, ApiError, type Atom, type CharacterScene } from "../api";
+import { api, ApiError, type CharacterScene } from "../api";
 import type { AnswerPassage } from "../companion/wire";
 import { Icon } from "../ui/Icon";
 import type { SceneLookup } from "./LastScene";
-import { readCachedReaderPreferences, withAppTheme, type ReaderPreferences } from "./readerPreferences";
-import { ScenePage } from "./ScenePage";
+import { useVolumePage } from "../series/volumePage";
 import "./answer-passages.css";
 
 type Props = { passages: AnswerPassage[]; body: string; bookId?: string; lookup?: SceneLookup; onRevoked?(): void };
-type Volume = { file: File; atoms: Atom[]; preferences: ReaderPreferences; scene: CharacterScene };
 
 /** The same disclosure on a live reply, a reloaded turn and a checked Notebook entry.
  * A change of account, place, pass or turn replaces it, cancelling any outstanding lookup. */
 export function AnswerPassages(props: Props) {
   const { passages, lookup, bookId, body } = props;
   if (!passages.length || passages.length > 2 || passages.some(p =>
-    !p.id || !p.claim || !body.includes(p.claim) || !p.book_id || (bookId && p.book_id !== bookId))) return null;
+    !p.id || !p.claim || !body.includes(p.claim) || !p.book_id
+    // In a book's chat: from this book, or from one before it in the same series.
+    || (bookId && p.book_id !== bookId && !lookup?.earlier?.book(p.book_id)))) return null;
   return <Disclosure {...props} key={JSON.stringify([lookup?.scope, ...passages.map(p => p.id)])} />;
 }
 
@@ -23,7 +23,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
   const id = useId();
   const [at, setAt] = useState<number | null>(null);
   const [scene, setScene] = useState<CharacterScene>();
-  const [homePage, setHomePage] = useState<Volume>();
+  const { page, shown, open: openVolume, close: closeVolume } = useVolumePage("Back to conversation", lookup?.exploring);
   const [problem, setProblem] = useState("");
   const [opening, setOpening] = useState(false);
   const pending = useRef<AbortController>();
@@ -31,13 +31,16 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
   const preview = useRef<HTMLDivElement>(null);
   const home = !bookId;
   const current = passages[at ?? 0];
+  // From another book than the one being read: at home always, and in a sequel's chat when the
+  // answer came from an earlier volume. It is named, and opened from its own file.
+  const elsewhere = (passage: AnswerPassage) => passage.book_id !== bookId;
 
   useEffect(() => {
     if (at === null) return;
     const clear = () => {
       pending.current?.abort();
       setAt(null);
-      setHomePage(undefined);
+      closeVolume();
       setScene(undefined);
       setOpening(false);
     };
@@ -48,7 +51,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
       document.removeEventListener("visibilitychange", hide);
       window.removeEventListener("offline", clear);
     };
-  }, [at]);
+  }, [at, closeVolume]);
   useEffect(() => () => pending.current?.abort(), []);
   useEffect(() => {
     if (at === null) return;
@@ -71,20 +74,14 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
     const { signal } = controller;
     try {
       // Check again even on the short hop from the open excerpt to the original page.
-      const { scene: source } = await api.answerPassage(p.book_id, p.id, home, signal);
+      const { scene: source } = await api.answerPassage(p.book_id, p.id, home, signal,
+        ...(!home && elsewhere(p) ? [bookId] : []));
       if (signal.aborted) return;
       if (!source?.name || source.atom !== p.atom || !source.quote.startsWith(source.prefix + source.name))
         throw new Error("Source changed");
       if (!revisit) return setScene(source);
-      if (home) {
-        const [response, manifest, preferences] = await Promise.all([
-          fetch(api.epubUrl(p.book_id), { signal, cache: "no-store" }),
-          api.manifest(p.book_id),
-          api.readerPreferences(p.book_id).catch(() => readCachedReaderPreferences(p.book_id)),
-        ]);
-        if (!response.ok || manifest.book_id !== p.book_id) throw new Error("Book unavailable");
-        const file = new File([await response.blob()], "scene.epub", { type: "application/epub+zip" });
-        if (!signal.aborted) setHomePage({ file, atoms: manifest.atoms, preferences: withAppTheme(preferences), scene: source });
+      if (elsewhere(p)) {
+        await openVolume(p.book_id, source, p.book_title + " · " + p.chapter_label, signal);
       } else if (lookup?.locate) {
         const result = await lookup.locate(source, signal);
         if (!signal.aborted) lookup.open({ ...result, label: p.chapter_label, fromAnswer: true });
@@ -105,7 +102,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
   const many = passages.length > 1;
   return <div className="answer-pages" data-expanded={at !== null || undefined}
     onKeyDown={event => {
-      if (at !== null && event.key === "Escape" && !homePage) {
+      if (at !== null && event.key === "Escape" && !shown) {
         event.stopPropagation();
         event.preventDefault();
         void show(null);
@@ -119,7 +116,7 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
     </button>
     {at !== null && <div className="answer-leaf" id={id} ref={preview}>
       <div className="answer-leaf-heading">
-        <strong>{scene && home && <>{current.book_title} · </>}{scene && current.chapter_label}</strong>
+        <strong>{scene && elsewhere(current) && <>{current.book_title} · </>}{scene && current.chapter_label}</strong>
         {many && <button type="button" onClick={() => void show(1 - at)}>
           {at ? <><Icon name="arrowLeft" size={14} /> Previous moment</>
             : <>Next moment <Icon name="arrowRight" size={14} /></>}
@@ -130,14 +127,13 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
           <div className="answer-link">{current.kind === "interpretation" && <b>{body === current.claim ? "I’m interpreting this line" : "My reading · "}</b>}{body !== current.claim && current.claim}</div>}
         {/* EPUB text-node joins can insert a space between emphasis and punctuation. */}
         <blockquote>{scene.name.replace(/ +([.,])/gu, "$1")}</blockquote>
-        {(home || lookup?.locate) && <button type="button" disabled={opening} onClick={() => void show(at, true)}>
+        {(elsewhere(current) || lookup?.locate) && <button type="button" disabled={opening} onClick={() => void show(at, true)}>
           {opening ? "Opening…" : "Open scene"} <Icon name="arrowRight" size={15} />
         </button>}
       </>}
       <div role="status">{problem || (!scene ? "Finding the page…" : "")}</div>
       {problem && <button type="button" onClick={() => void show(at)}>Retry</button>}
     </div>}
-    {homePage && <ScenePage result={{ label: current.book_title + " · " + current.chapter_label, scene: homePage.scene, cfi: null }}
-      file={homePage.file} preferences={homePage.preferences} homeAtoms={homePage.atoms} onBack={() => setHomePage(undefined)} />}
+    {page}
   </div>;
 }

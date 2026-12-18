@@ -4,6 +4,7 @@ import { LastScene, type SceneLookup } from "./LastScene";
  * Everything on it comes from bookmark-clamped routes, so it can only say what the reader has
  * already been told. No AI call is made until the reader asks Mothli for more. */
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { EarlierNote } from "../series/Earlier";
 import { api, type Character, type EntityId, type GraphNode } from "../api";
 import { readerNames } from "../companion/storySearch";
 import type { TapRect } from "./nameTaps";
@@ -20,6 +21,7 @@ export function NameCard({
   person,
   calledAs,
   sceneLookup,
+  chapterName,
   anchor,
   onAsk,
   onMore,
@@ -32,6 +34,8 @@ export function NameCard({
   /** The name as it was written where the reader tapped ("Alyosha", not "Alexey"). */
   calledAs?: string;
   sceneLookup?: SceneLookup;
+  /** A chapter as the footer counts it. */
+  chapterName?: (ordinal: number) => string | null;
   anchor: TapRect;
   onAsk: (name: string) => void;
   onConnections?: (id: EntityId) => void;
@@ -92,7 +96,8 @@ export function NameCard({
   const name = detail?.name ?? person.canonical_name;
   const verified = !sceneLookup?.atlas || !!world;
   const aliases = !verified || mine?.hidden ? [] : (detail?.aliases ?? person.aliases ?? []).filter((alias) => alias !== name).slice(0, 3);
-  const met = detail?.first_seen ?? person.revealed_at;
+  const seen = detail?.first_seen ?? person.revealed_at;
+  const met = (chapterName?.(seen) ?? `chapter ${seen}`).toLowerCase();
   const ties = !verified ? [] : (detail?.ties ?? []).filter(t => !world?.personal(person.entity_id, t.entity_id)?.hidden).slice(0, 3);
   const type = detail?.type ?? person.type;
   const short = readerNames(world ? [...world.entities.values()].map(world.searchable) : [])(
@@ -119,8 +124,9 @@ export function NameCard({
       {mine?.description && <p className="ink-margin">My take · {mine.description}</p>}
       <p className="name-card-met">
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
-        {isPerson ? `You met them in chapter ${met}.` : `First came up in chapter ${met}.`}
+        {isPerson ? `You met them in ${met}.` : `First came up in ${met}.`}
       </p>
+      {!mine?.hidden && <EarlierNote id={person.entity_id} earlier={sceneLookup?.earlier} />}
       {ties.length > 0 && (
         <ul className="name-card-ties" aria-label={`Connections for ${name}`}>
           {ties.map((tie) => (

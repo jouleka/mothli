@@ -55,6 +55,9 @@ import type { LocatedScene, SceneLookup, SceneTrail } from "./LastScene";
 import { remindPrompt } from "./StoryMemory";
 import { usePassageVisibility } from "./usePassageVisibility";
 import { ScenePage } from "./ScenePage";
+import { useEarlier } from "../series/Earlier";
+import { worthOffering } from "../series/model";
+import { noteRefresherAnswered, RefresherOffer, refresherAnswered, RefresherSheet, useRefresher } from "../series/Refresher";
 import { NameCard } from "./NameCard";
 import { minutesLeftLabel } from "./lastPassage";
 import type { TapRect } from "./nameTaps";
@@ -168,7 +171,10 @@ export function ReaderPage({
   const [notebookOpenTo, setNotebookOpenTo] = useState<"all" | "mothli" | "resume">("all");
   // The width the reader gave Mothli's side panel, in this browser (null: its usual size).
   const [panelWidth, setPanelWidth] = useState<number | null>(storedPanelWidth);
-  const [exploring, setExploring] = useState(false);
+  // How many things cover the book's page just now: the map, a page of another volume.
+  const [covers, setCovers] = useState(0);
+  const exploring = covers > 0;
+  const setExploring = useCallback((active: boolean) => setCovers((count) => count + (active ? 1 : -1)), []);
   const [askOpen, setAskOpen] = useState(false);
   const [initialAction, setInitialAction] = useState<"recap" | null>(null);
   const [companionSeed, setCompanionSeed] = useState<CompanionSeed | null>(null);
@@ -362,6 +368,8 @@ export function ReaderPage({
   }, []);
 
   // Returning readers can catch up without an automatic modal interrupting their book.
+  const [offerAnswered, setOfferAnswered] = useState(() => refresherAnswered(bookId));
+  const [reminding, setReminding] = useState<"story" | "people" | null>(null);
   const { welcomeBack, dismiss, forget } = useWelcomeBack(
     bookId,
     pos?.bookmark ?? null,
@@ -611,6 +619,10 @@ export function ReaderPage({
       .catch(() => {});
   }, [pos?.bookmark, manifest]);
 
+  const doneReminding = () => {
+    noteRefresherAnswered(bookId);
+    setOfferAnswered(true);
+  };
   const openConversation = (
     action: "recap" | null = null,
     seed: CompanionSeed | null = null,
@@ -728,10 +740,21 @@ export function ReaderPage({
     if (!view || !manifest) throw new Error("Reading place unavailable");
     return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, scene, signal) };
   };
+  // The volumes before this one, when it is in a series: a reader who pays has them in every card.
+  const remembers = chat && (hosted ? mothliPaying : !mothliEnded);
+  const earlier = useEarlier(bookId, JSON.stringify([offlineOwner, readingPass, readerBookmark, memoryRefresh, readVersion, askOpen]),
+    remembers && pos != null);
+  // None of the book's own chapters finished: a cover and a title page are behind at once.
+  const sequelUnopened = !!earlier && !offerAnswered && !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
+  const refresher = useRefresher(bookId, sequelUnopened);
+  const offering = !!refresher && sequelUnopened && worthOffering(refresher);
+  // One question at a time: a sequel's reminder first, and "Start reading" there answers both.
+  const askPlace = askStart && earlier !== null && refresher !== null && !offering;
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
     scope: JSON.stringify([sceneScope, readVersion, offlineOwner]),
     navigationScope: JSON.stringify([replyScope, currentAnchor.atom]),
     exploring: setExploring,
+    earlier: earlier ?? undefined,
     onRevoked: () => {
       askSessionRef.current?.hide();
       void refreshReadShare();
@@ -992,7 +1015,7 @@ export function ReaderPage({
         {readOffer && !pendingJump && !startOverOpen && (
           <ImportOffer offer={readOffer} onAccept={() => void answerOffer(true)} onDecline={() => void answerOffer(false)} />
         )}
-        {askStart && readerReady && !readOffer && !pendingJump && !startOverOpen && startingChapters.length > 1 && (
+        {askPlace && readerReady && !readOffer && !pendingJump && !startOverOpen && startingChapters.length > 1 && (
           <StartingPlace chapters={startingChapters} unit={unit} onChoose={chooseStartingPlace} onStart={closeStartingPlace} />
         )}
         {pendingJump && (
@@ -1097,6 +1120,17 @@ export function ReaderPage({
                     gridRef.current?.querySelector<HTMLElement>("#main")?.focus();
                   }}
                 />
+              ) : refresher && offering ? (
+                <RefresherOffer
+                  refresher={refresher}
+                  onOpen={setReminding}
+                  onDismiss={doneReminding}
+                  onStart={() => {
+                    doneReminding();
+                    closeStartingPlace();
+                    gridRef.current?.querySelector<HTMLElement>("#main")?.focus();
+                  }}
+                />
               ) : undefined
             }
             onOpen={() => {
@@ -1159,6 +1193,7 @@ export function ReaderPage({
             find: (person, signal) => sceneLookup.find(person, signal, nameCard.before ?? undefined),
           }}
           person={nameCard.person}
+          chapterName={chapterName}
           calledAs={nameCard.calledAs}
           anchor={nameCard.anchor}
           onAsk={(name) => {
@@ -1189,6 +1224,13 @@ export function ReaderPage({
             const row = !closing && scenePage.opener instanceof HTMLElement && scenePage.opener.isConnected ? scenePage.opener : null;
             requestAnimationFrame(() => (row ?? gridRef.current?.querySelector<HTMLElement>("#main"))?.focus());
           }} />
+      )}
+      {reminding && refresher && (
+        <RefresherSheet refresher={refresher} at={reminding} onClose={() => {
+          setReminding(null);
+          doneReminding();
+          closeStartingPlace();
+        }} />
       )}
       {selectionAssist && (
         <SelectionAssistant
