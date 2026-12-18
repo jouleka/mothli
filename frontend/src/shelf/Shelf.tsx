@@ -453,9 +453,12 @@ export function Shelf({
   const threads = together ? [...new Set(filtered.flatMap((book) => seriesOf.get(book.book_id) ?? []))] : [];
   // Once, when the shelf is whole again: its books and its threads are there to scroll to.
   const top = useRef(left?.top);
+  const root = useRef<HTMLDivElement>(null);
   const whole = books != null && shelf != null;
   useLayoutEffect(() => {
     if (!whole || top.current == null) return;
+    // The last of the page is still to come: its room is kept, so that it can be scrolled to already.
+    if (root.current) root.current.style.minHeight = `${top.current + window.innerHeight}px`;
     window.scrollTo(0, top.current);
     top.current = undefined;
   }, [whole]);
@@ -612,7 +615,7 @@ export function Shelf({
     : null;
 
   return (
-    <div
+    <div ref={root}
       className={`mothli-library ml-room ${dragging ? "is-dragging" : ""}`}
       onDragEnter={(event) => {
         if (!event.dataTransfer.types.includes("Files")) return;

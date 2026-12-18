@@ -70,14 +70,14 @@
 /* ---------- sheets: the editor and the reminder ---------- */
 .series-scrim.mothli-library { position: fixed; max-width: none; min-height: 0; margin: 0; padding: 24px; background: color-mix(in srgb, #1f1b16 46%, transparent); }
 .fl-sheet.series-sheet { width: min(620px, 100%); }
-/* The way out stays in sight however far the sheet is read. */
+/* The way out stays in sight however far the sheet is read (`top` counts from inside the padding). */
 .series-sheet > * { grid-area: 1 / 1; }
-.series-sheet > .fl-sheet-close { position: sticky; z-index: 1; top: 12px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
+.series-sheet > .fl-sheet-close { position: sticky; z-index: 1; top: -32px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
 .series-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .series-field > span, .series-field-name { margin: 0; font: 600 13px/1.4 var(--m-ui); color: var(--m-soft); }
 .series-editor form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
-.series-field input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--m-line-strong); border-radius: 0; background: none; color: var(--m-ink); font: italic 600 27px/1.2 var(--m-display); }
-.series-field input:focus-visible { outline: none; border-bottom: 2px solid var(--m-accent); }
+.series-editor .series-field input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--m-line-strong); border-radius: 0; background: none; color: var(--m-ink); font: italic 600 27px/1.2 var(--m-display); }
+.series-editor .series-field input:focus-visible { outline: none; border-bottom: 2px solid var(--m-accent); }
 .series-rows { margin: 0; padding: 0; list-style: none; }
 .series-rows li { display: flex; align-items: center; gap: 14px; padding: 8px 0; border-bottom: 1px solid var(--m-line); }
 .series-row-cover { flex: none; width: 36px; }
@@ -180,6 +180,7 @@ button.earlier-scene { display: grid; border-radius: 0; gap: 3px; width: 100%; p
 /* ---------- narrower ---------- */
 @media (max-width: 1100px) { .ribbon { --run: 40px; } }
 @media (max-width: 720px) {
+  .series-sheet > .fl-sheet-close { top: -16px; margin: -16px -10px 0 0; }
   .thread-name { margin-bottom: -14px; }
   .series-gather { order: 1; }
   .series-ask { align-items: flex-start; gap: 18px; }
