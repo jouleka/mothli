@@ -152,7 +152,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
           {timeline(book, told).length > 0 && <ol>
             {timeline(book, told).map((line, at) => <li key={at}>
               {line.when && <small>{line.when}</small>}
-              <p>{line.tie ? <><em>{line.tie.label}</em> · {line.tie.name}{line.text && <span>{line.text}</span>}</> : line.text}</p></li>)}
+              <p>{line.tie ? <><em>{line.tie.label}</em>{together == null && ` · ${line.tie.name}`}{line.text && <span>{line.text}</span>}</> : line.text}</p></li>)}
           </ol>}
           {together != null && !book.ties.length && <p className="series-quiet">I have nothing noted between them there, only pages that name them both.</p>}
           {book.scenes.map((scene, at) => <button type="button" className="earlier-scene" key={`${scene.atom}-${at}`} onClick={() => void openScene(book, scene)}>

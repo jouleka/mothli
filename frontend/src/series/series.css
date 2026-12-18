@@ -165,7 +165,7 @@ button.series-link { display: inline-flex; align-items: center; gap: 6px; }
 .earlier-history li p { margin: 1px 0 0; font: 400 17px/1.4 var(--m-book); color: var(--m-body); }
 .earlier-history em { color: var(--m-accent); }
 .earlier-history li p > span { display: block; color: var(--m-soft); }
-button.earlier-scene { display: grid; gap: 3px; width: 100%; padding: 8px 0 8px 12px; border: 0; border-left: 2px solid color-mix(in srgb, #d7a437 72%, var(--m-line-strong)); background: none; color: var(--m-ink); text-align: start; cursor: pointer; }
+button.earlier-scene { display: grid; border-radius: 0; gap: 3px; width: 100%; padding: 8px 0 8px 12px; border: 0; border-left: 2px solid color-mix(in srgb, #d7a437 72%, var(--m-line-strong)); background: none; color: var(--m-ink); text-align: start; cursor: pointer; }
 .earlier-scene small { font: 500 12.5px/1.4 var(--m-ui); color: var(--m-soft); }
 .earlier-scene q { font: 400 17px/1.4 var(--m-book); quotes: none; overflow-wrap: anywhere; }
 .earlier-scene span { display: inline-flex; align-items: center; gap: 5px; font: 550 13.5px/1.6 var(--m-ui); color: var(--m-accent); }
