@@ -64,7 +64,7 @@ test("a quote begins at a sentence that still holds the name, and says where it 
 
 test("a history is in the order it happened, says nothing twice and names a chapter once", () => {
   const book = { ties: [{ label: "Sisters.", chapter: 12, name: "Wick", shared_event: "They wake." }, { label: "Rivals", chapter: 3, name: "Tam" },
-    { label: "rivals.", chapter: 9, name: "Tam" },
+    { label: "Old rivals", chapter: 9, name: "Tam" },
     { label: "No longer rivals", chapter: 11, name: "Tam" }],
     events: [{ chapter: 2, text: "She arrives." }, { chapter: 3, text: "A quarrel." }, { chapter: 12, text: "They wake." }] } as unknown as HistoryBook;
   expect(timeline(book, ["She arrives."]).map((line) => [line.when, line.tie?.label ?? null, line.text])).toEqual([
