@@ -83,6 +83,9 @@ _TENTATIVE = re.compile(r"\b(?:I(?:['’]d)? (?:read|think|take|suspect|wonder|s
 # Where one sentence holds two facts: each half may have its own line in the book.
 _JOINT = re.compile(r"[,;:—–]\s+(?:(?:and|but|though|although|while|yet|so)\s+)?|"
                     r"\s+(?:and|but|though|although|while)\s+(?=(?:he|she|they|it|[^\W\d_a-z])\b)")
+_PRONOUN = re.compile(r"\b(?:he|she|him|her|his|hers|they|them|their)\b", re.I)
+# A name that does not open its sentence: "But" and "This" there are nobody.
+_INNER_NAME = re.compile(r"(?:(?<=[\w,] )|(?<=\bMr\. )|(?<=\bMrs\. ))[^\W\d_a-z]\w{2,}")
 _CONDITION = re.compile(r"(?:if|unless|because|when|whenever|until)\b", re.I)
 
 
@@ -213,6 +216,9 @@ def _shortlist(pool, claim, sentence):
     # "Later, he…": the capital only opens the sentence when the book prints the word without one.
     if (opening := _WORD.search(claim)) and any(opening[0].casefold() in item.detail for item in pool):
         names -= {opening[0].casefold()}
+    # "Mary is the youngest, and she is the tallest": a clause's "she" is somebody its sentence names.
+    told = (set() if names or claim == sentence or not _PRONOUN.search(claim)
+            else {word.casefold() for word in source_facts([{"text": sentence}])["characters"]})
     quotes = [_printed(next(part for part in match if part)).rstrip(".,;:!?")
               for match in _QUOTED.findall(claim)]
     # "In chapter 18, Denny says" is where the line must be, not a figure it must contain. A clause
@@ -243,6 +249,9 @@ def _shortlist(pool, claim, sentence):
             continue
         # source_facts carries only visible surface forms. The event-role gate needs ids.
         facts = source_facts(cited)
+        others = {word.casefold() for word in _INNER_NAME.findall(item.text)} - HONORIFICS.keys()
+        if told and others and told.isdisjoint(others):
+            continue            # the line is about, or said by, somebody else
         entities = [{"entity_id": i, "canonical_name": name}
                     for i, name in enumerate(dict.fromkeys(facts["characters"]))]
         if unsupported_event_bindings(claim, {**facts, "_entities": entities}):
