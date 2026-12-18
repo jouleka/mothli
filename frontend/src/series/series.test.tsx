@@ -137,7 +137,7 @@ test("the reminder says how far it reaches, and closes with Escape", async () =>
   within(sheet).getByText("Where things stood");
   within(sheet).getByText("Wick (sister) · Tam (Mara keeps his lamp)");
   expect(within(sheet).queryByText("Wick lit it.")).toBeNull();
-  fireEvent.click(within(sheet).getByRole("button", { name: /longer version/ }));
+  fireEvent.click(within(sheet).getByRole("button", { name: "Chapter by chapter" }));
   within(sheet).getByText("Wick lit it.");
   await axeAA(container);
   fireEvent.keyDown(sheet, { key: "Escape" });
