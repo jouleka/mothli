@@ -50,6 +50,9 @@ class SeriesStore(OwnerBoundAdapter):
                            ON CONFLICT (owner_id,book_id) DO NOTHING""",
                         (series, at, number, owner, book)).rowcount:
                     raise ValueError("a book is not free to join")
+            # The reader has decided about these: what their files say is not offered again.
+            conn.execute("UPDATE public.books SET series_hint=NULL WHERE owner_id=%s AND id=ANY(%s)",
+                         (owner, [book for book, _number in members]))
         return str(series)
 
     def delete_series(self, series_id):

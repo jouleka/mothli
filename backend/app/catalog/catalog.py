@@ -270,6 +270,9 @@ class Catalog:
                     [(book_id, series_id, at, number) for at, (book_id, number) in enumerate(books)])
             except sqlite3.IntegrityError as exc:      # not on the shelf, or in another series
                 raise ValueError("a book is not free to join") from exc
+            # The reader has decided about these: what their files say is not offered again.
+            self._conn.executemany("UPDATE books SET series_hint=NULL WHERE book_id=?",
+                                   [(book_id,) for book_id, _number in books])
         return series_id
 
     def delete_series(self, series_id):

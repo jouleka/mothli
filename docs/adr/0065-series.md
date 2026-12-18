@@ -10,7 +10,7 @@ has a number in it, or none (a side story, which only has a place). A jump in th
 the reader does not have, and is said as such. Nothing joins by itself. At import the file's own
 metadata is kept as a hint (`belongs-to-collection` of kind `series`, or with a position; else
 calibre's), and books whose files agree, by the same author, are put to the reader as one question.
-A missing number stays missing; a second copy of a volume is left out; "no" clears the hint.
+A missing number stays missing; a second copy of a volume is left out; "no", and putting the book in a series, clears the hint (so taking a series apart is not answered by the same suggestion).
 `GET/POST /api/series`, `PUT/DELETE /api/series/{id}` (whole list, with the last `revision` seen, else
 409) and `POST /api/series/not-together` are shelf work and never behind the plan.
 

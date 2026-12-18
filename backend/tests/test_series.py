@@ -66,10 +66,13 @@ def shelf(tmp_path):
 # ---- the list -------------------------------------------------------------------------------------
 
 def test_a_series_is_made_changed_and_taken_apart_and_its_books_stay(shelf):
-    api, _, (one, two, three), made = shelf
+    api, app, (one, two, three), made = shelf
     assert made["name"] == "The Stair"
     assert [book["place"]["state"] for book in made["books"]] == ["reading", "reading", "finished"]
     path = f"/api/series/{made['series_id']}"
+    catalog = app.state.catalog
+    with catalog._lock, catalog._conn:          # as if every file had named the series
+        catalog._conn.execute("UPDATE books SET series_hint=?", ('{"name": "The Stair", "number": null}',))
     edit = {"name": "The Stair", "revision": made["revision"],
             "books": [{"book_id": three, "number": None}, {"book_id": one, "number": 1}]}
     changed = api.put(path, json=edit).json()["series"][0]
@@ -78,7 +81,8 @@ def test_a_series_is_made_changed_and_taken_apart_and_its_books_stay(shelf):
     taken = {"name": "Other", "books": [{"book_id": one, "number": 1}, {"book_id": two, "number": 2}]}
     assert api.post("/api/series", json=taken).status_code == 409               # one is in a series already
     assert len(api.get("/api/series").json()["series"]) == 1                    # and nothing half made
-    assert api.delete(path).status_code == 204 and api.get("/api/series").json()["series"] == []
+    assert api.delete(path).status_code == 204
+    assert api.get("/api/series").json() == {"series": [], "suggestions": []}     # nor offered again
     assert {book["book_id"] for book in api.get("/api/books").json()} == {one, two, three}
 
 
