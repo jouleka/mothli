@@ -23,7 +23,6 @@ import "./shelf/home-chat.css";
 import "./shelf/account.css";
 import "./ui/mothli-plan.css";
 import "./shelf/shelf-redesign.css";
-import "./series/series.css";
 import "./public/public.css";
 import "./public/site.css";
 import "./public/apps.css";
@@ -52,6 +51,7 @@ import { setAiConsent } from "./ui/aiConsent";
 import "./experience.css";
 import "./theme/mothli.css";
 import "./theme/bookish.css";
+import "./series/series.css";
 
 // Light or dark, remembered per device; the reader keeps it in sync with its theme preference.
 // With nothing remembered the device's own setting decides (public/site.js has usually set it
