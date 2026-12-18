@@ -48,6 +48,7 @@ test("order and numbers: a moved book takes the place's number, a typed one push
   expect(withAdded([rows[0], { book_id: "c", number: 3 }], [{ book_id: "b", number: 2 }]).map((row) => row.book_id)).toEqual(["a", "b", "c"]);
   expect(suggestedName(["Anne of Green Gables", "Anne of Avonlea"])).toBe("Anne");
   expect(suggestedName(["Emma", "Persuasion"])).toBe("Emma");
+  expect(suggestedName(["The Lamp Room, Night One", "The Lamp Room, Night Two"])).toBe("The Lamp Room");
 });
 
 test("a quote begins at a sentence that still holds the name, and says where it is cut", () => {

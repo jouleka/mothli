@@ -1106,7 +1106,13 @@ export function Shelf({
           books={books}
           taken={new Set([...seriesOf.keys()].filter((id) => gathering === "new" || seriesOf.get(id)?.series_id !== gathering.series_id))}
           cover={(book) => <BookCover book={book} />}
-          onSaved={(next) => { setShelf(next); setGathering(null); }}
+          onSaved={(next) => {
+            const made = next.series.find((one) => !shelf?.series.some((was) => was.series_id === one.series_id));
+            if (made) setToastIcon("check");
+            if (made) setOfflineStatus(`${made.name} is on one thread now.`);
+            setShelf(next);
+            setGathering(null);
+          }}
           onClose={() => setGathering(null)}
         />
       )}

@@ -133,9 +133,10 @@ export function suggestedName(titles: readonly string[]): string {
   const split = titles.map((title) => title.split(/\s+/));
   let shared = 0;
   while (split.length > 1 && split.every((words) => words[shared] && words[shared].toLowerCase() === split[0][shared].toLowerCase())) shared++;
-  const words = split[0].slice(0, shared);
-  while (words.length && /^(?:the|a|an|of|and|in|to|at|on|de|la|le)$|[,:;–—-]$/i.test(words.at(-1)!)) words.pop();
-  const name = words.join(" ");
+  // "The Lamp Room, Night One" and "… Two": the name ends before the first words of their own titles.
+  let name = split[0].slice(0, shared).join(" ");
+  name = /^(.+)[,:;](?= |$)/.exec(name)?.[1] ?? name;
+  while (/(?:^| )(?:the|a|an|of|and|in|to|at|on|de|la|le|[–—-])$/i.test(name)) name = name.replace(/ ?[^ ]+$/, "");
   return name.length > 3 ? name : titles[0];
 }
 
