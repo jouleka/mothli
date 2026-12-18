@@ -156,7 +156,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
           </ol>}
           {together != null && !book.ties.length && <p className="series-quiet">I have nothing noted between them there, only pages that name them both.</p>}
           {book.scenes.map((scene, at) => <button type="button" className="earlier-scene" key={`${scene.atom}-${at}`} onClick={() => void openScene(book, scene)}>
-            <small>{book.scenes.length > 1 ? (at ? "Last seen" : "First met") : together != null ? "Together" : "Seen"}{scene.chapter ? ` · Chapter ${scene.chapter}` : ""}</small>
+            <small>{together != null ? "Named together" : book.scenes.length < 2 ? "Seen" : at ? "Last seen" : "First met"}{scene.chapter ? ` · Chapter ${scene.chapter}` : ""}</small>
             <q>{quoted(scene.quote, scene.name)}</q><span>Open the page <Icon name="arrowRight" size={14} /></span>
           </button>)}
           {onApart && <button type="button" className="series-link earlier-apart" onClick={() => onApart(book)}>

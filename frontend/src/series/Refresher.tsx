@@ -118,7 +118,7 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
       </>}
       {book.story.length > book.last.length && <>
         <button type="button" className="series-link" aria-expanded={whole} onClick={() => setWhole(!whole)}>
-          {whole ? "Just the short version" : "The longer version, chapter by chapter"}
+          {whole ? "Just the short version" : "Chapter by chapter"}
         </button>
         {whole && <ol className="refresher-story">
           {book.story.map((part) => <li key={part.chapter}><span>{part.chapter}</span><p>{part.text}</p></li>)}
