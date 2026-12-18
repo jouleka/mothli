@@ -5,7 +5,7 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api, ApiError, type Book } from "../api";
 import { axeAA } from "../test-a11y";
 import { EarlierHistory, EarlierNote, useEarlier } from "./Earlier";
-import { currentVolume, quoted, renumbered, reordered, slots, slotsNearby, suggestedName, withAdded, worthOffering,
+import { currentVolume, quoted, renumbered, reordered, silences, slots, slotsNearby, suggestedName, withAdded, worthOffering,
   type Earlier, type EarlierBook, type Refresher, type Series } from "./model";
 import { RefresherOffer, RefresherSheet } from "./Refresher";
 import { SeriesEditor } from "./SeriesEditor";
@@ -54,6 +54,15 @@ test("a quote begins at a sentence that still holds the name, and says where it 
   expect(quoted("up there.” Down, down. “Dinah’ll miss me”", "Dinah")).toBe("Down, down. “Dinah’ll miss me”…");
   expect(quoted("the dear Dinah sat. Then rain fell.", "Dinah")).toBe("…the dear Dinah sat. Then rain fell.");
   expect(quoted("“Who?” said Dinah.", "Dinah")).toBe("“Who?” said Dinah.");
+});
+
+test("volumes there is nothing to tell of share a line when they stand alike", () => {
+  const book = (title: string, state: EarlierBook["state"], remembered = 0) =>
+    ({ book_id: title, number: 1, title, state, remembered, through: 3, chapters: 9 }) as EarlierBook;
+  expect(silences([book("One", "finished"), book("Two", "finished"), book("Three", "unread")])).toEqual([
+    "I don’t have notes on these yet: One, Two.", "You haven’t read Three here, so I can’t remind you of it."]);
+  expect(silences([book("One", "unread"), book("Two", "unread"), book("Three", "finished")])).toEqual([
+    "You haven’t read these here, so I can’t remind you of them: One, Two.", "I don’t have notes on Three yet."]);
 });
 
 test("the books on a thread open, and each says aloud what its ribbon shows", async () => {

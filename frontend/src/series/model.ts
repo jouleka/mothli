@@ -146,8 +146,21 @@ export function coverage(book: EarlierBook): string | null {
     ? `You read up to chapter ${book.through} of ${book.chapters}, so I stop there too.`
     : `You’ve read parts of ${book.title}. I can remind you once its first chapters are read in order.`;
   if (book.remembered < book.chapters)
-    return book.remembered ? `My notes reach chapter ${book.remembered} so far. The rest is on its way.` : `I’m still making my notes on ${book.title}.`;
+    return book.remembered ? `My notes reach chapter ${book.remembered} so far.` : `I don’t have notes on ${book.title} yet.`;
   return null;
+}
+
+/** The same for the volumes there is nothing to tell of: those that stand alike share one line. */
+export function silences(books: EarlierBook[]): string[] {
+  const unread = books.filter((book) => book.state === "unread");
+  const waiting = books.filter((book) => book.state === "finished" && !book.remembered);
+  const alike = [unread, waiting].filter((group) => group.length > 1);
+  const titles = (group: EarlierBook[]) => inAFewWords(group.map((book) => book.title));
+  return [
+    ...(unread.length > 1 ? [`You haven’t read these here, so I can’t remind you of them: ${titles(unread)}.`] : []),
+    ...(waiting.length > 1 ? [`I don’t have notes on these yet: ${titles(waiting)}.`] : []),
+    ...books.filter((book) => !alike.some((group) => group.includes(book))).flatMap((book) => coverage(book) ?? []),
+  ];
 }
 
 /** Whether there is anything to offer before a sequel is begun. */

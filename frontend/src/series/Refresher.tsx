@@ -6,7 +6,7 @@ import { api } from "../api";
 import { PersonAvatar } from "../reader/StoryMemory";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
-import { coverage, tieWords, volumeName, worthOffering, type Refresher, type RefresherBook } from "./model";
+import { coverage, silences, tieWords, volumeName, worthOffering, type Refresher, type RefresherBook } from "./model";
 import { Sheet } from "./Sheet";
 
 const offeredKey = (bookId: string) => `mothli.refresher:${bookId}`;
@@ -66,14 +66,13 @@ export function RefresherSheet({ refresher, at = "story", onClose, done = "Start
 /** The volume just before first, the ones before it folded away under it. */
 export function RefresherBody({ refresher, at }: { refresher: Refresher; at?: "story" | "people" }) {
   const told = [...refresher.books].reverse();
-  const first = told.find((book) => book.last.length) ?? told[0];
-  const silent = told.filter((book) => book !== first && !book.last.length);
+  const first = told.find((book) => book.last.length);
+  const silent = silences(refresher.books.filter((book) => !book.last.length));
   const older = told.filter((book) => book !== first && book.last.length);
-  if (!first) return null;
   return (
     <div className="refresher">
-      <Remembered key={first.book_id} book={first} at={at} />
-      {silent.map((book) => <p key={book.book_id} className="series-quiet">{coverage(book)}</p>)}
+      {first && <Remembered key={first.book_id} book={first} at={at} />}
+      {silent.map((line) => <p key={line} className="series-quiet">{line}</p>)}
       {older.map((book) => (
         <details key={book.book_id} className="refresher-older">
           <summary>{volumeName(book.number)} · {book.title}</summary>
