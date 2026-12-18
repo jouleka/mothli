@@ -50,7 +50,7 @@ from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
 from app.retrieval_passages import passage_windows, recent_reading
-from app.series import earlier_reading, series_line
+from app.series import earlier_reading, series_line, volume_opening
 from app.unicode_text import fold_accents, normalize_text, proper_words, word_tokens
 
 VERSION = "stream-conversation-v1"
@@ -1092,7 +1092,11 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             public.update({k: original[k] for k in ("input_tokens", "output_tokens", "elapsed_ms", "phase")})
         return {"as_of_chapter": eff, "read_frontier": point, "insufficient_evidence": not sentences,
                 "claims": [{"text": s, "citation_ids": []} for s in sentences], "citations": [],
-                **public_passages(anchors),
+                **public_passages([a for a in anchors if a["book_id"] == book_id]),
+                # Of the volumes before this one, under their own name: an app from before series
+                # refuses a whole reply with another book's passage in it.
+                **({"earlier_passages": public_passages(back)["passages"]}
+                   if (back := [a for a in anchors if a["book_id"] != book_id]) else {}),
                 **({"status": "ahead"} if not sentences and (signals.get("ahead") or signals.get("unread_name")) else {}),
                 **({"offers": offers} if (offers := offers_for(sentences, place_now)) else {}),
                 "style": "prose", "stream": True, "dropped_sentences": dropped, "cost": cost,
@@ -1189,13 +1193,19 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             back = []
             if volumes:
                 # As at home: passages of each volume under its name, those that answer first.
-                from app.home_conversation import book_evidence, matching_passages
+                from app.home_conversation import book_evidence, indexed_passages, matching_passages
                 place = " ".join([place, series_line(*past[:2], book, volumes)])
                 fixed[0] = "Where the reader is: " + place
                 each = max(2, EARLIER_PASSAGES // len(volumes))
+                near = []
+                if find_passages is not None:       # by meaning too, as in the open book
+                    near, _outcome = _index_rows(partial(
+                        find_passages, body.question, [item["book"]["book_id"] for item in volumes]))
+                worded = zip_longest(*([(n, passage) for passage in matching_passages(
+                    item, query, body.question, limit=2 * each)] for n, item in enumerate(volumes)))
                 told = most_telling(
-                    [(n, passage) for n, item in enumerate(volumes) for passage in matching_passages(
-                        item, query, body.question, limit=2 * each)],
+                    list(dict.fromkeys([*indexed_passages(volumes, near),
+                                        *(pair for turn in worded for pair in turn if pair)]))[:TELLING_BATCH],
                     body.question, query,
                     lambda s, q: jev_run(s, q, "stream-series-telling", timeout_seconds=TELLING_SECONDS))
                 found = [book_evidence(
@@ -1254,6 +1264,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                                        v["book"], v["point"], v["chapters"], v["held"], v["manifest"],
                                        [source for label, source in v.get("originals", {}).items()
                                         if source and label in from_back]))], question=body.question,
+                                opening=volume_opening(past[1], volumes) if past else None,
                                 run=lambda s, q: jev_run(s, q, "stream-passage"))
             check, safe, outage = sentence_checks(
                 book_id=book_id, evidence=evidence, catalog=catalog, store=store, settings=settings, writer=writer,
@@ -1316,7 +1327,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                     _, kept, dropped = event
                     if not kept and outage:
                         raise outage.error()
-                    anchors.extend(evidence.anchors())
+                    anchors.extend(sorted(evidence.anchors(), key=lambda a: a["book_id"] != book_id))
                     # A link must resolve on the first tap. The intent check also decides the
                     # reader's reaction flag, immutable once written. On a slow classification
                     # prefer an ordinary reply to holding the stream open or losing a reaction.

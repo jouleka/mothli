@@ -11,12 +11,14 @@ from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).parent / "api"))
 from _epub import epub_ncx  # noqa: E402
+from test_answer_passages import checks  # noqa: E402
 from test_chapter_notes import models  # noqa: E402
 from test_ingest import InlineExecutor  # noqa: E402
 
 from app.config import Settings  # noqa: E402
+from app.home_conversation import _to_its_end, indexed_passages  # noqa: E402
 from app.main import create_app  # noqa: E402
-from app.series import same_people, series_hint, suggestions  # noqa: E402
+from app.series import same_people, series_hint, suggestions, volume_opening  # noqa: E402
 
 
 def told(volume, chapter, number):
@@ -274,3 +276,55 @@ def test_a_turn_that_leaned_on_a_book_no_longer_earlier_is_not_shown(shelf, monk
     api.put(f"/api/series/{made['series_id']}", json={"name": "S", "revision": made["revision"], "books": [
         {"book_id": two, "number": 1}, {"book_id": one, "number": 2}]})
     assert api.get(path).json()["turns"] == []
+
+
+def test_a_passage_from_an_earlier_volume_is_told_to_the_end_of_its_sentence():
+    prose = ("She is a dear quiet thing, and she sits purring by the fire. Mice run. [...] Next page. "
+             "The fire was out! It was cold")
+    assert _to_its_end("a dear quiet thing, and she", prose).endswith("purring by the fire.")
+    assert _to_its_end("Mice run.", prose) == "Mice run."
+    assert _to_its_end("Mice", "Mice ran [...] away. Then") == "Mice"          # never across unread text
+    assert _to_its_end("It was", prose) == "It was"                           # no end read yet
+    assert _to_its_end("elsewhere and", prose) == "elsewhere and"
+
+
+@pytest.mark.parametrize("sentence,rest,meant", [
+    ("In the first book, Alice met a cat.", "Alice met a cat.", {"a"}),
+    ("In Alice's Adventures in Wonderland, she fell.", "she fell.", {"a"}),
+    ("Back in book 2, she slept.", "she slept.", {"b"}),
+    ("In the last book, she slept.", "she slept.", {"a"}),
+    ("In the third book, she slept.", "In the third book, she slept.", None),
+    ("In the garden, she slept.", "In the garden, she slept.", None),
+    ("Alice met a cat in the first book.", "Alice met a cat in the first book.", None)])
+def test_a_sentence_that_names_its_volume_is_matched_to_lines_of_that_volume_only(sentence, rest, meant):
+    split = volume_opening({"book_id": "b", "number": 2}, [
+        {"number": 1, "book": {"book_id": "a", "title": "Alice's Adventures in Wonderland"}}])
+    assert split(sentence) == (rest, meant)
+
+
+def test_a_hit_of_the_passage_index_is_cut_from_what_was_read_or_dropped():
+    text = "Alice sat down. Then she ran after it. Nobody saw."
+    item = {"book": {"book_id": "a", "title": "T"}, "from": "From “T”, book 1 of this series",
+            "chapters": [{"ordinal": 2, "key": "k", "title": "Two", "text": text}], "held": {2: [(0, len(text))]}}
+    rows = [("other", 2, 0, 9), ("a", 3, 0, 9), ("a", 2, 0, len(text) + 40), ("a", 2, 16, 24)]
+    assert indexed_passages([item], rows) == [(0, "From “T”, book 1 of this series, Two: Then she ran after it.")]
+    assert indexed_passages([item], None) == []
+
+
+def test_a_line_of_the_last_book_is_given_apart_and_opens_only_while_it_may(shelf, monkeypatch):
+    api, app, (one, two, _three), made = shelf
+    checks(app, monkeypatch, told(1, 2, 7))
+    answer = ask(api, two, "Who was Corvus in the last book, with lantern 127?")[-1]["answer"]
+    ref, = answer["earlier_passages"]                # an installed app refuses another book's in `passages`
+    assert "passages" not in answer and (ref["book_id"], ref["claim"]) == (one, told(1, 2, 7))
+    assert api.get(f"/api/books/{two}/conversation").json()["turns"][-1]["passages"] == [ref]
+
+    def opened(book, conversation):
+        return api.post(f"/api/books/{book}/answer-passage", json={
+            "id": ref["id"], "home": False, **({"conversation": conversation} if conversation else {})}).status_code
+
+    before = api.get(f"/api/books/{one}/read-frontier").json()
+    assert opened(one, two) == 200 and opened(one, None) != 200 and opened(two, None) != 200
+    assert api.get(f"/api/books/{one}/read-frontier").json() == before
+    api.delete(f"/api/series/{made['series_id']}")
+    assert opened(one, two) != 200

@@ -270,8 +270,9 @@ def _score(value):
 class Evidence:
     """One reply's passages. Judged only for sentences already shown, beside the rest of the
     stream, so a link can be late or missing but never delays or removes a sentence."""
-    def __init__(self, pool, *, run=None, question="", limit=30_000):
+    def __init__(self, pool, *, run=None, question="", limit=30_000, opening=None):
         self.pool, self.run, self.question, self.limit = list(pool), run, question, limit
+        self.opening = opening or (lambda sentence: (sentence, None))     # ``series.volume_opening``
         self.pairs = list(_pairs(self.pool))
         self.claims, self.shown, self.jobs = set(), [], []
         # One worker: the writer, the intent check, four sentence checks and the re-check after a
@@ -292,7 +293,10 @@ class Evidence:
 
     def find(self, sentence, reply):
         """``(line, claim, kind)`` for the sentence or else a clause of it, or None."""
-        for claim, pool in ((claim, pool) for claim in _parts(sentence) for pool in (self.pool, self.pairs)):
+        sentence, meant = self.opening(sentence)
+        pools = [[item for item in pool if meant is None or item.book_id in meant]
+                 for pool in (self.pool, self.pairs)]
+        for claim, pool in ((claim, pool) for claim in _parts(sentence) for pool in pools):
             lines = _shortlist(pool, claim, sentence)
             if not lines:
                 continue

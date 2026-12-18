@@ -21,6 +21,7 @@ from app.atlas import world
 from app.book_cast import HONORIFICS, _MEN, _WOMEN
 from app.ingest.segmentation.epub_segmenter import MAX_METADATA_BYTES, _ln, _opf_path, _parse, _read
 from app.last_scene import WHOLE_MAP
+from app.match_keys import title_key
 from app.memory_views import _event_ids, _note, clamp, entity_roster
 from app.read_map import read_snapshot
 from app.reader_place import content_numbers, place_line
@@ -283,6 +284,35 @@ _LOOKS_BACK = re.compile(
     r"\b(?:series|so far|until now|up to now|remind|remember|forgot|forgotten|previously|originally|used to|already|"
     r"before|again|always|back then)\b|\bfirst (?:met|meet|appear|appeared|time)\b|"
     r"\bhow did (?:they|\w+ and \w+) (?:\w+ )?(?:meet|know|become)\b", re.I)
+
+
+_IN_A_VOLUME = re.compile(r"^(?:(?:yes|no|well|back|earlier),? )?(?:in|from) ([^,]{3,100}), (?=\S)", re.I)
+_THE_ONE_BEFORE = re.compile(r"(?:the |that )?(?:last|previous|earlier|other) (?:book|volume|one)", re.I)
+
+
+def volume_opening(member, items):
+    """For a sentence that opens by saying which volume it is about ("In the first book, Alice…"):
+    ``(the rest of it, the ids of the volumes that can mean)``; ``(sentence, None)`` for any other. No
+    printed line says which volume it is in: where it stands does, so that part is checked here."""
+    numbers = {item["book"]["book_id"]: item["number"] for item in items}
+    titles = {item["book"]["book_id"]: title_key(item["book"]["title"]) for item in items}
+    numbers[member["book_id"]] = member["number"]
+
+    def split(sentence):
+        opening = _IN_A_VOLUME.match(sentence)
+        if not opening:
+            return sentence, None
+        said = opening[1]
+        if found := _NUMBERED.fullmatch(re.sub(r"^the ", "", said, flags=re.I)):
+            digit = found[1] or found[2]
+            number = int(digit) if digit.isdigit() else _ORDINALS[digit.lower()]
+            meant = {book for book, its in numbers.items() if its == number}
+        elif _THE_ONE_BEFORE.fullmatch(said):
+            meant = {item["book"]["book_id"] for item in items}
+        else:
+            meant = {book for book, title in titles.items() if title == title_key(said)}
+        return (sentence[opening.end():], meant) if meant else (sentence, None)
+    return split
 
 
 class _Volume:
