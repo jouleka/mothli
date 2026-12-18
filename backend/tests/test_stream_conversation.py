@@ -359,6 +359,18 @@ def test_a_not_yet_that_was_itself_dropped_does_not_take_the_rest_with_it():
     assert events[-1] == ("end", ["Alma has the lamp.", "Rooke lost the map."], 1)
 
 
+@pytest.mark.parametrize("aside, kept", [
+    ("Small talk was really earning its name.", []), ("What do you think?", ["What do you think?"]),
+])
+def test_a_remark_goes_with_the_only_fact_it_was_about(aside, kept):
+    def check(sentence, earlier):
+        return False if "danced" in sentence else stream.ASIDE
+    with ThreadPoolExecutor(1) as pool:
+        events = list(stream.gate_sentences(iter([f"Alma danced with Rooke. {aside}"]), check,
+                                            lambda s: True, pool=pool, context="Who did Alma dance with?"))
+    assert events[-1][:2] == ("end", kept)
+
+
 @pytest.mark.parametrize("cut, sentence, context, leans", [
     ("In Meryton, Wickham had been lying.", "He owed money in every shop.", "Who is in Meryton?", True),
     ("Yes, Elizabeth refused him.", "That scene was wonderful.", "Did Elizabeth refuse?", False),

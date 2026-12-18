@@ -473,7 +473,16 @@ def _orphaned(sentence, cut, context):
     cut = _LEAD_IN.sub("", cut, count=1)          # "In Meryton, Wickham lied." is about Wickham
     about = [] if re.match(r"(?:He|She|They|It)\b", cut) else names(cut)[:1]
     return bool(about and about[0] not in set(word_tokens(context)) and not names(sentence)
-                and not re.match(r"(?:I|We|You)\b", sentence) and not sentence.endswith("?"))
+                and not _between_us(sentence))
+
+
+def _between_us(sentence):
+    """About the two talking, so it stands on its own."""
+    return bool(re.match(r"(?:I|We|You)\b", sentence)) or sentence.endswith("?")
+
+
+# What ``check`` returns, in place of True, for a sentence that says nothing of the book itself.
+ASIDE = "aside"
 
 
 def gate_sentences(deltas, check, safe, *, pool, context=""):
@@ -484,6 +493,8 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
     and runs here. A later sentence was judged assuming every earlier one stood, so once one is
     dropped the following ones are judged again against the sentences actually shown, and one
     that leant on it for who it is about (``context`` is the conversation so far) goes with it.
+    So does an ``ASIDE`` when nothing before it was kept: "Small talk was really earning its name."
+    answers nobody once the dance it was about has been dropped.
     Yields ("sentence", text) and finally ("end", kept, dropped).
     """
     pending, kept, standing, buffer = deque(), [], [], ""
@@ -510,7 +521,8 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
             if earlier != tuple(kept) and (
                     ok or any(map(_NOT_YET.search, set(earlier) - set(kept)))):
                 ok = check(sentence, tuple(kept))
-            orphan = cut and _orphaned(sentence, cut, " ".join([context, *kept]))
+            orphan = cut and (_orphaned(sentence, cut, " ".join([context, *kept]))
+                              or not kept and ok == ASIDE and not _between_us(sentence))
             if ok and not orphan and safe(sentence):
                 kept.append(sentence)
                 cut = None
@@ -640,8 +652,9 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
                 return False
             if evidence:
                 evidence.told(sentence, answers)
+            standing = True if answers["book_assertion"]["noul"] >= .5 else ASIDE
             if sentence_cleared(answers):
-                return True
+                return standing
             if sentence_blocked(answers):
                 return False
         except JevUnavailable as exc:
@@ -649,7 +662,7 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
             return False
         except (AskEvidenceError, KeyError, TypeError):
             return False
-        return second_look(sentence, earlier)
+        return second_look(sentence, earlier) and standing
 
     return check, safe, outage
 
