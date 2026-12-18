@@ -152,7 +152,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
           {(book.ties.length > 0 || book.events.some((event) => !told.includes(event.text))) && <ol>
             {book.ties.map((tie, at) => <li key={`tie-${at}`}>
               <small>{tie.chapter ? `Chapter ${tie.chapter}` : "Earlier"}</small>
-              <p><em>{tie.label}</em> · {tie.name}{tie.shared_event && <span>{tie.shared_event}</span>}</p></li>)}
+              <p><em>{tie.label.replace(/\.$/, "")}</em> · {tie.name}{tie.shared_event && <span>{tie.shared_event}</span>}</p></li>)}
             {book.events.filter((event) => !told.includes(event.text)).map((event, at) => <li key={`event-${at}`}>
               <small>{event.chapter ? `Chapter ${event.chapter}` : "Earlier"}</small><p>{event.text}</p></li>)}
           </ol>}
