@@ -104,7 +104,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
   const [books, setBooks] = useState<HistoryBook[] | null>(null);
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState("");
-  const request = useRef<AbortController>();
+  const request = useRef<AbortController | undefined>(undefined);
   const { open: show, page } = useVolumePage("Back to my place");
   useEffect(() => () => request.current?.abort(), []);
   const ask = () => {

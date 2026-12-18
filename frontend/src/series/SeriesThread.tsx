@@ -29,7 +29,7 @@ export function SeriesThread({ series, books, recent, cover, onBook, actions, he
   const shown = whole ? all : slotsNearby(all, size);
   const title = `series-${series.series_id}`;
   return (
-    <section ref={section} className={`thread ${shown.length > 3 ? "thread--long" : ""} ${className}`} aria-labelledby={heading ? title : undefined}
+    <section ref={section} className={`thread ${shown.length > 3 ? "thread--long" : shown.length === 2 ? "thread--two" : ""} ${className}`} aria-labelledby={heading ? title : undefined}
       aria-label={heading ? undefined : "The books, in order"}
       style={{ "--n": shown.length } as React.CSSProperties}>
       {heading && (

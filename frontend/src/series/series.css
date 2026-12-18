@@ -189,8 +189,8 @@
   .thread ol, .series-page .thread ol { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 20px 14px; }
   .thread--long ol, .series-page .thread--long ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
   .thread:not(.thread--long) .ml-caption { font-size: 18px; -webkit-line-clamp: 3; }
-  .thread:not(.thread--long):not([style*='--n: 2']) :is(.ml-offline-text, .vol-words i) { display: none; }
-  .thread:not(.thread--long):not([style*='--n: 2']) .vol:not(.vol--gap) .vol-words > span { display: block; }
+  .thread:not(.thread--long):not(.thread--two) :is(.ml-offline-text, .vol-words i) { display: none; }
+  .thread:not(.thread--long):not(.thread--two) .vol:not(.vol--gap) .vol-words > span { display: block; }
   .ribbon { --run: 20px; }
   .vol-ghost i { font-size: 28px; }
   .series-scrim.mothli-library { padding: 0; }
