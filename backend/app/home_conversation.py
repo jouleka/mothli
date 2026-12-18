@@ -218,7 +218,7 @@ def read_passages(item, query, *, limit):
 
 
 def _labelled(item, passages):
-    name = f"From “{item['book']['title']}”"
+    name = item.get("from") or f"From “{item['book']['title']}”"
     # Keep provenance beside the prompt; never parse an untrusted title to recover a book.
     labels = []
     originals = item.setdefault("originals", {})
@@ -277,7 +277,7 @@ def book_evidence(item, query, settings, catalog, *, matching, notes_budget, lat
         labelled = list(dict.fromkeys([*_labelled(
             item, [(last["ordinal"], last.get("title") or f"chapter {last['ordinal']}", text)
                    for text in windows[-2 if latest else -1:]]), *labelled]))
-    name = f"From “{book['title']}”"
+    name = item.get("from") or f"From “{book['title']}”"
     if settings.reader_story_notes:
         notes = select_notes(usable_notes(book["book_id"], chapters, catalog), query, budget=notes_budget)
         labelled += [f"{name}, your reading notes on {note['title']}: " + " ".join(note["sentences"])

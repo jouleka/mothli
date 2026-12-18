@@ -1,0 +1,555 @@
+"""Books that belong together, and what the reader met in the earlier ones (ADR 0065).
+
+A series is the reader's own list: a name and their books in reading order. Nothing joins it by
+itself. Inside volume N, Mothli may look back at the volumes before N in that list, each only as
+far as the reader has read *that* volume, and never at a volume after N: not its name, not a
+count, not that there is more. Every read below goes through the same read map, clamp and story
+memory views as the volume's own screens, so a chapter marked unread is gone from here too.
+
+People are matched between volumes by the names story memory already shows the reader in both, and
+by nothing else: no model, no passage, no identity the reader has not been told. Each book keeps its
+own people; a match is worked out when it is asked for, so nothing is merged and nothing needs undoing.
+"""
+import re
+import zipfile
+from types import SimpleNamespace
+from typing import Annotated
+
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt, field_validator, model_validator
+
+from app.atlas import world
+from app.book_cast import HONORIFICS, _MEN, _WOMEN
+from app.ingest.segmentation.epub_segmenter import MAX_METADATA_BYTES, _ln, _opf_path, _parse, _read
+from app.last_scene import WHOLE_MAP
+from app.memory_views import _event_ids, _note, clamp, entity_roster
+from app.read_map import read_snapshot
+from app.reader_place import content_numbers, place_line
+from app.story_index import encounter_cast, encounters
+from app.unicode_text import fold_accents, is_proper_word, words
+
+MAX_BOOKS = 60
+LOOK_BACK = 8              # the nearest earlier volumes whose people are looked up at once
+THIN = 6                   # mentions below which somebody is hardly on the pages read here
+PEOPLE = 6                 # who a refresher names, of one volume
+_ARTICLES = frozenset({"the", "a", "an"})
+_SENTENCE = re.compile(r".+?(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)[.!?…]+[\"'”’)]*(?=\s+[^a-z\s]|$)", re.S)
+
+BookId = Annotated[str, Field(min_length=1, max_length=64)]
+
+
+class SeriesBook(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    book_id: BookId
+    # Which book of the series it is; None for a side story, which only has a place in the order.
+    number: Annotated[StrictInt, Field(ge=0, le=999)] | None = None
+
+
+class SeriesEdit(BaseModel):
+    """The whole series as the reader wants it, in reading order."""
+    model_config = ConfigDict(extra="forbid")
+    name: str = Field(max_length=120)
+    books: list[SeriesBook] = Field(min_length=1, max_length=MAX_BOOKS)
+    revision: StrictInt = Field(default=0, ge=0, le=2**31 - 1)
+
+    @field_validator("name")
+    @classmethod
+    def clean(cls, value):
+        value = " ".join(value.split())
+        if not value or "\x00" in value:
+            raise ValueError("a series needs a name")
+        return value
+
+    @model_validator(mode="after")
+    def in_order(self):
+        numbers = [book.number for book in self.books if book.number is not None]
+        if any(a >= b for a, b in zip(numbers, numbers[1:])):
+            raise ValueError("book numbers must go up in reading order")
+        if len({book.book_id for book in self.books}) != len(self.books):
+            raise ValueError("a book is in a series once")
+        return self
+
+
+class NotTogether(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    book_ids: list[BookId] = Field(min_length=1, max_length=MAX_BOOKS)
+
+
+class SamePerson(BaseModel):
+    """The reader's word on one match; ``same`` None takes it back."""
+    model_config = ConfigDict(extra="forbid")
+    book_id: BookId
+    entity_id: StrictInt | Annotated[str, Field(min_length=1, max_length=64)]
+    same: StrictBool | None
+
+
+class HistoryRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    together: StrictInt | Annotated[str, Field(min_length=1, max_length=64)] | None = None
+
+
+# ---- what a file says of its own series -----------------------------------------------------------
+
+def series_hint(blob):
+    """``{"name", "number"}`` from an EPUB's own metadata, or None. EPUB 3's
+    ``belongs-to-collection`` first (a typed series, else one with a position), then calibre's.
+    It is only ever shown as a question: files are often wrong about this."""
+    try:
+        with zipfile.ZipFile(blob) as zf:
+            root = _parse(_read(zf, _opf_path(zf), MAX_METADATA_BYTES))
+    except Exception:              # noqa: BLE001 - the file was already judged readable or not
+        return None
+    if root is None:
+        return None
+    collections, refined, calibre = [], {}, {}
+    for el in root.iter():
+        if _ln(el.tag) != "meta":
+            continue
+        prop, text = el.get("property") or "", " ".join((el.text or "").split())
+        if prop == "belongs-to-collection" and text and not el.get("refines"):
+            collections.append((el.get("id"), text))
+        elif el.get("refines"):
+            refined.setdefault(el.get("refines").lstrip("#"), {})[prop] = text
+        elif (el.get("name") or "").startswith("calibre:series"):
+            calibre[el.get("name")] = " ".join((el.get("content") or "").split())
+    ranked = []
+    for key, name in collections:
+        about = refined.get(key, {})
+        kind = about.get("collection-type", "")
+        if kind != "set" and (kind == "series" or "group-position" in about):
+            ranked.append((kind != "series", name, about.get("group-position")))
+    ranked.sort(key=lambda item: item[0])
+    name, at = ranked[0][1:] if ranked else (calibre.get("calibre:series"), calibre.get("calibre:series_index"))
+    if not name or len(name) > 120:
+        return None
+    # A missing number stays missing: never "Book 1". "2.5" is a side story between two books.
+    whole = re.fullmatch(r"(\d{1,3})(?:\.0+)?", at or "")
+    return {"name": name, "number": int(whole[1]) if whole else None}
+
+
+def suggestions(books, hints, series):
+    """Books whose own files say they belong together: ``[{name, series_id, books}]``. Two of them at
+    least, or one that names a series the reader already has. Same author; a second copy or a
+    translation of a volume (the same number) is left out."""
+    taken = {book["book_id"] for one in series for book in one["books"]}
+    known = {_same(one["name"]): one for one in series}
+    author = {book["book_id"]: _same(book.get("author") or "") for book in books}
+    groups = {}
+    for book in books:
+        hint = hints.get(book["book_id"])
+        if hint and book["book_id"] not in taken:
+            groups.setdefault((_same(hint["name"]), author[book["book_id"]]), []).append(
+                (hint["number"], hint["name"], book["book_id"]))
+    found = []
+    for (name, by), members in groups.items():
+        home = known.get(name)
+        if home and by not in {author.get(book["book_id"]) for book in home["books"]}:
+            home = None
+        used = {book["number"] for book in home["books"]} if home else set()
+        picked = []
+        for number, _label, book_id in sorted(members, key=lambda item: (item[0] is None, item[0] or 0)):
+            if number is None or number not in used:
+                picked.append({"book_id": book_id, "number": number})
+                used.add(number)
+        if picked and (home or len(picked) > 1):
+            found.append({"name": home["name"] if home else members[0][1],
+                          "series_id": home["series_id"] if home else None, "books": picked})
+    return found
+
+
+def _same(text):
+    return " ".join(fold_accents(word.text).casefold() for word in words(text))
+
+
+def shelf_payload(catalog, outlines):
+    """``GET /api/series``: the reader's series with how far they are in each volume, and what their
+    files suggest. ``outlines``: ``{book: (manifest, chapters finished, chapter the reader is in)}``."""
+    series = catalog.list_series()
+    for one in series:
+        for book in one["books"]:
+            if book["book_id"] in outlines:
+                book["place"] = shelf_place(*outlines[book["book_id"]])
+    return {"series": series,
+            "suggestions": suggestions(catalog.list_books(), catalog.series_hints(), series)}
+
+
+def shelf_place(manifest, bookmark, atom):
+    """How far the reader is in one volume, for the shelf: no title of a chapter, only numbers."""
+    numbers = content_numbers(manifest)
+    total, last = len(numbers), max(numbers, default=0)
+    done = sum(ordinal <= bookmark for ordinal in numbers)
+    if total and bookmark >= last:
+        return {"state": "finished", "chapter": total, "chapters": total}
+    here = numbers.get(atom) or done
+    return {"state": "reading" if here else "new", "chapter": here, "chapters": total}
+
+
+# ---- the volumes before this one -----------------------------------------------------------------
+
+def before(catalog, book_id):
+    """``(series, this volume, the volumes before it in reading order)``; None when the book is in no
+    series. The one place that decides what may be looked back at."""
+    for one in catalog.list_series():
+        for place, member in enumerate(one["books"]):
+            if member["book_id"] == str(book_id):
+                return one, member, one["books"][:place]
+    return None
+
+
+def earlier_ids(catalog, book_id):
+    found = before(catalog, book_id)
+    return {member["book_id"] for member in found[2]} if found else set()
+
+
+def earlier_records(catalog, book_id):
+    """``({book: [incarnation, read map]}, {book: where the reader is})`` of the earlier volumes: what
+    a stored turn that leaned on one is checked against. No source is opened."""
+    read, points = {}, {}
+    found = before(catalog, book_id)
+    for member in found[2] if found else ():
+        other = member["book_id"]
+        book, state = catalog.get_book(other), catalog.get_state(other)
+        if not book or not state:
+            continue
+        place = catalog.get_read_position(other, incarnation=book["incarnation"])
+        if place:
+            read[other] = [book["incarnation"], catalog.get_read_map(other, incarnation=book["incarnation"])]
+            points[other] = {"atom": place[0], "offset": place[1], "position_epoch": state["position_epoch"]}
+    return read, points
+
+
+def earlier_reading(catalog, settings, worker, book_id, question, query, here):
+    """What a chat inside this volume may draw on from the ones before it: ``(series, this volume, items
+    as ``home_conversation.shelf_books`` makes them)``, or None. The volumes the message is about: one it
+    names by title or number, or where somebody it names has been met and ``here``, the text read of
+    this one, has little on them; all of them when it asks about "the last book" or "before". Nothing
+    for a message about this volume alone, whose reply is then exactly a single book's."""
+    from app.ask import book_names_in
+    from app.home_conversation import asked_about
+
+    found = before(catalog, book_id)
+    if not found or not found[2]:
+        return None
+    one, member, earlier = found
+    items = []
+    for other in earlier[-LOOK_BACK:]:
+        try:
+            point, chapters, state, manifest, book, held = read_snapshot(
+                other["book_id"], catalog, settings, worker)
+        except (LookupError, OSError, ValueError, RuntimeError):
+            continue
+        items.append({"book": book, "chapters": chapters, "state": state, "manifest": manifest, "point": point,
+                      "numbers": content_numbers(manifest), "held": held, "number": other["number"],
+                      "from": f"From “{book['title']}”, " + _called(other["number"])})
+    read = [item for item in items if item["chapters"]]
+    if not read:
+        return None
+    about, titled = asked_about(question, read)
+    numbered = {int(digit) if digit.isdigit() else _ORDINALS[digit.lower()]
+                for match in _NUMBERED.finditer(question) for digit in match.groups() if digit}
+    named = titled + [item for item in read if item["number"] in numbered and item not in titled]
+    if named:
+        chosen = named
+    elif _LOOKS_BACK.search(question):
+        chosen = about or read
+    else:
+        # Somebody named, here or in what was just said ("why did she do that?"), who is new on these
+        # pages or hardly on them. Of a heroine on every page this volume has plenty.
+        def met(item):
+            names = book_names_in(query, "\n".join(chapter["text"] for chapter in item["chapters"]))
+            return any(len(re.findall(rf"(?<!\w){re.escape(name)}(?!\w)", here, re.I)) < THIN for name in names)
+        chosen = [item for item in read if met(item)] or ([] if here else read[-1:])
+    return (one, member, chosen[-3:]) if chosen else None
+
+
+def _called(number):
+    return "an earlier book of this series" if number is None else f"book {number} of this series"
+
+
+def series_line(one, member, book, items):
+    """Where this volume stands, for the writer and the checker alike."""
+    return (f"“{book['title']}” is " + (_called(member["number"]).replace("this series", f"the series “{one['name']}”")
+                                        if member["number"] is not None else f"in the series “{one['name']}”")
+            + ", and it is the book the reader is in now. Any passage that names no book is from it. "
+              "Earlier in the series: " + " ".join(place_line({**item, "skimmed": set()}) for item in items))
+
+
+_ORDINALS = {"first": 1, "one": 1, "second": 2, "two": 2, "third": 3, "three": 3, "fourth": 4, "four": 4,
+             "fifth": 5, "five": 5}
+_NUMBERED = re.compile(r"\b(?:book|volume|vol\.?|part) (\d{1,3}|one|two|three|four|five)\b|"
+                       r"\b(first|second|third|fourth|fifth) (?:book|volume|one)\b", re.I)
+_LOOKS_BACK = re.compile(
+    r"\b(?:last|previous|earlier|other|prior) (?:book|volume|one|time)s?\b|\b(?:the )?books? (?:before|so far)\b|"
+    r"\b(?:series|so far|until now|up to now|remind|remember|forgot|forgotten|previously|originally|used to|already|"
+    r"before|again|always|back then)\b|\bfirst (?:met|meet|appear|appeared|time)\b|"
+    r"\bhow did (?:they|\w+ and \w+) (?:\w+ )?(?:meet|know|become)\b", re.I)
+
+
+class _Volume:
+    """One volume as far as the reader has finished it, through the clamp its own screens use."""
+
+    def __init__(self, member, desk, *, text=False):
+        catalog, settings, worker, store, present = desk
+        self.member, self.id = member, member["book_id"]
+        (self.point, self.chapters, state, self.manifest, self.book, self.held) = read_snapshot(
+            self.id, catalog, settings, worker, include_text=text)
+        self.numbers = content_numbers(self.manifest)
+        with store.book(self.id) as memory:
+            durable = memory.completion_frontier(self.manifest["atoms"])
+            self.mem = present(memory, self.manifest) if present else memory
+            self.place = min(state["bookmark"], state["finished_through"])
+            self.eff = clamp(None, self.place, durable)
+            view = self.mem.view(self.eff)
+            aliases, self.events, self.states = view.roster_index()
+            self.roster = entity_roster(self.mem, self.eff, aliases=aliases, events=self.events)
+            self.summaries = [dict(row) for row in view.chapter_summaries()]
+            self.world = world(self.mem, SimpleNamespace(through=self.place), durable, None)
+
+    def entry(self, entity_id):
+        return next((entry for entry in self.roster
+                     if str(entity_id) in map(str, entry["members"])), None)
+
+    def about(self):
+        """The volume's own line: what was read of it, and whether Mothli's notes reach as far."""
+        total = len(self.numbers)
+        read = sum(chapter["whole"] for chapter in self.chapters if chapter["ordinal"] in self.numbers)
+        done = sum(ordinal <= self.place for ordinal in self.numbers)
+        return {"book_id": self.id, "title": self.book["title"], "number": self.member["number"],
+                "chapters": total, "read": read, "through": done,
+                "state": "finished" if total and done == total else "partly" if read or done else "unread",
+                "remembered": sum(ordinal <= self.eff for ordinal in self.numbers)}
+
+
+def _volumes(desk, members):
+    volumes = []
+    for member in members:
+        try:
+            volumes.append(_Volume(member, desk))
+        except (LookupError, OSError, ValueError, RuntimeError):
+            continue             # a volume whose source cannot be verified is left out, as at home
+    return volumes
+
+
+# ---- the same person in two books ----------------------------------------------------------------
+
+def _forms(entry):
+    """The proper names an entry goes by, each ``(its titles, its other words)``, folded."""
+    forms = set()
+    for name in [entry["canonical_name"], *entry["aliases"]]:
+        parts = [word.text for word in words(name)]
+        if parts and parts[0].casefold() in _ARTICLES:
+            parts = parts[1:]
+        titles = []
+        while parts and parts[0].casefold() in HONORIFICS:
+            titles.append(parts.pop(0).casefold())
+        if parts and all(is_proper_word(part) for part in parts):
+            forms.add((tuple(titles), tuple(fold_accents(part).casefold() for part in parts)))
+    return forms
+
+
+def _sexes(forms):
+    titles = {title for found, _parts in forms for title in found}
+    return bool(titles & _MEN), bool(titles & _WOMEN)
+
+
+def same_people(here, there):
+    """``{entry id here: (entry there, "name" | "likely")}`` from two rosters, by name alone.
+
+    "name": the same full name, or the same name of a place, group or thing. "likely": one given
+    name, or the same title and surname, where nothing on either side says otherwise; it is put to
+    the reader as a question. A name two entries share on either side, a full name that differs
+    ("Matthew Cuthbert", "Matthew Keith") or a "Mr." against a "Mrs." matches nobody. Two names for
+    one person that the reader has not been told of simply do not match, and nothing is said."""
+    def index(roster):
+        forms = {str(entry["entity_id"]): _forms(entry) for entry in roster if entry["listed"]}
+        owners = {}
+        for entry in roster:
+            if not entry["listed"]:
+                continue
+            for titles, parts in forms[str(entry["entity_id"])]:
+                keys = {(entry["type"], parts)}
+                if entry["type"] == "character":
+                    keys |= {(entry["type"], "title", titles, parts)} if titles and len(parts) == 1 else set()
+                    if not titles or len(parts) > 1:
+                        keys |= {(entry["type"], "given", parts[0])}
+                for key in keys:
+                    owners.setdefault(key, set()).add(str(entry["entity_id"]))
+        return forms, {key: next(iter(ids)) for key, ids in owners.items() if len(ids) == 1}
+
+    ours, mine = index(here)
+    theirs, other = index(there)
+    by_id = {str(entry["entity_id"]): entry for entry in there}
+    found = {}
+    for entry in here:
+        key = str(entry["entity_id"])
+        if not entry["listed"]:
+            continue
+        person = entry["type"] == "character"
+        shared = {name for name, owner in mine.items() if owner == key and name in other}
+        full = {other[name] for name in shared if len(name) == 2 and (not person or len(name[1]) > 1)}
+        likely = {other[name] for name in shared if len(name) > 2}
+        matches, how = (full, "name") if full else (likely, "likely")
+        if len(matches) != 1:
+            continue
+        match = matches.pop()
+        if person:
+            (man, woman), (man_there, woman_there) = _sexes(ours[key]), _sexes(theirs[match])
+            if man and woman_there and not woman or woman and man_there and not man:
+                continue
+            if how == "likely" and all(any(len(parts) > 1 for _titles, parts in forms)
+                                       for forms in (ours[key], theirs[match])):
+                continue         # both have a full name, and they are not the same one
+        found[key] = by_id[match], how
+    return found
+
+
+def _matches(catalog, here, volume, apart=None):
+    """``same_people``, with the reader's own word over it. Their word holds from the page they gave
+    it on: on a new reading, back before that page, it would say something they have not got to.
+    ``apart`` collects the matches they said no to, so that the no can be taken back."""
+    found = same_people(here.roster, volume.roster)
+    for link in catalog.series_links(here.id):
+        if link["earlier_id"] != volume.id or link["atom"] > here.place:
+            continue
+        entry, match = here.entry(link["entity_id"]), volume.entry(link["earlier_entity"])
+        if entry is None:
+            continue
+        key = str(entry["entity_id"])
+        if link["same"] and match is not None:
+            found[key] = match, "reader"
+        elif not link["same"] and key in found and found[key][0] is match:
+            del found[key]
+            if apart is not None:
+                apart[key] = match, "apart"
+    return found
+
+
+# ---- the bodies ------------------------------------------------------------------------------------
+
+def _opened(desk, book_id):
+    found = before(desk[0], book_id)
+    if found is None:
+        raise LookupError("not in a series")
+    one, member, earlier = found
+    return one, member, _volumes(desk, earlier[-LOOK_BACK:])
+
+
+def earlier_payload(desk, book_id):
+    """``GET /earlier``: the volumes before this one and who in this one was met there, each with the
+    last thing known of them there. The body of every "Previously" in a card, the cast and the map."""
+    catalog = desk[0]
+    if before(catalog, book_id) is None:
+        return {"series": None, "books": [], "people": []}
+    one, member, volumes = _opened(desk, book_id)
+    here = _Volume(member, desk)
+    people = {}
+    for volume in volumes:
+        apart = {}
+        for key, (entry, how) in [*_matches(catalog, here, volume, apart).items(), *apart.items()]:
+            people.setdefault(key, []).append({
+                "book_id": volume.id, "entity_id": entry["entity_id"], "name": entry["canonical_name"],
+                "how": how, "note": None if how == "apart" else _note(volume.states, entry["members"])})
+    return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
+            "books": [volume.about() for volume in volumes],
+            "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
+                        "type": entry["type"], "earlier": people[str(entry["entity_id"])]}
+                       for entry in here.roster if str(entry["entity_id"]) in people]}
+
+
+def _first_sentence(text):
+    text = " ".join(text.split())
+    found = _SENTENCE.match(text)
+    return found[0] if found else text
+
+
+def refresher_payload(desk, book_id):
+    """``GET /refresher``: what to remember before this volume, from the notes on the chapters read of
+    each earlier one. What is picked follows from those chapters alone (the last ones read, who was
+    in the most of what happened): this volume is not opened, so nothing in it can tip the choice.
+    Nothing is written for it, so it is there at once and costs nothing."""
+    one, member, volumes = _opened(desk, book_id)
+    books = []
+    for volume in volumes:
+        told = [row for row in volume.summaries
+                if row["revealed_at"] in volume.numbers and (row["summary"] or "").strip()]
+        busiest = sorted((entry for entry in volume.roster if entry["type"] == "character"),
+                         key=lambda entry: -len(_event_ids(volume.events, entry["members"])))[:PEOPLE]
+        ties = {}
+        for tie in volume.world["relationships"]:
+            for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
+                ties.setdefault(str(person), []).append((tie["label"], other))
+        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster}
+        books.append({**volume.about(),
+                      "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": row["summary"]}
+                               for row in told[-2:]],
+                      "story": [{"chapter": volume.numbers[row["revealed_at"]],
+                                 "text": _first_sentence(row["summary"])} for row in told],
+                      "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
+                                  "note": _note(volume.states, entry["members"]),
+                                  "ties": [{"label": label, "name": names[str(other)]}
+                                           for label, other in ties.get(str(entry["entity_id"]), [])
+                                           if label and str(other) in names][-2:]}
+                                 for entry in busiest]})
+    return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
+            "books": books}
+
+
+def history_payload(desk, book_id, entity_id, together=None):
+    """``POST /earlier/{entity}``: one person (or two, ``together``) through the earlier volumes, oldest
+    first: what was known of them there, their ties with the chapter each was learned in, what
+    happened, and the scenes to open again."""
+    catalog = desk[0]
+    _one, member, volumes = _opened(desk, book_id)
+    here = _Volume(member, desk)
+    asked = [here.entry(entity) for entity in (entity_id, together) if entity is not None]
+    if None in asked:
+        raise LookupError("unknown character")
+    books = []
+    for volume in volumes:
+        matches = _matches(catalog, here, volume)
+        pair = [matches.get(str(entry["entity_id"])) for entry in asked]
+        if None in pair:
+            continue
+        ids = [entry["entity_id"] for entry, _how in pair]
+        with desk[3].book(volume.id) as memory:
+            mem = desk[4](memory, volume.manifest) if desk[4] else memory
+            cast = encounter_cast(mem, volume.eff, ids[0], ids[1] if len(ids) > 1 else None)
+        chapters = desk[2].source_chapters(volume.id)
+        places = encounters(chapters, volume.manifest, volume.held, WHOLE_MAP, cast)
+        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster}
+        ties = [tie for tie in volume.world["relationships"]
+                if str(ids[0]) in (str(tie["src_entity"]), str(tie["dst_entity"]))
+                and (len(ids) < 2 or str(ids[1]) in (str(tie["src_entity"]), str(tie["dst_entity"])))]
+        books.append({
+            **volume.about(), "entity_id": ids[0], "name": pair[0][0]["canonical_name"], "how": pair[0][1],
+            "note": _note(volume.states, pair[0][0]["members"]) if len(ids) < 2 else None,
+            "ties": [{"label": tie["label"], "chapter": volume.numbers.get(tie["revealed_at"]),
+                      "name": names[str(tie["dst_entity"] if str(tie["src_entity"]) == str(ids[0])
+                                        else tie["src_entity"])],
+                      "shared_event": tie.get("shared_event")} for tie in ties if tie["label"]],
+            "events": [{"chapter": volume.numbers.get(atom), "text": text}
+                       for atom, texts in sorted(cast["events"].items()) for text in texts][-4:],
+            "scenes": _scenes(places, volume.numbers)})
+    return {"books": books}
+
+
+def _scenes(places, numbers):
+    """The first and the last place the name (or both names) is found on the pages read."""
+    last = places["chapters"][0]["scenes"][-1] if places["chapters"] else None
+    first = places["first"]["scene"] if places["first"] else None
+    return [{**scene, "chapter": numbers.get(scene["atom"])}
+            for scene in ([first, last] if first != last else [last]) if scene]
+
+
+def decide(desk, book_id, entity_id, body):
+    """Keep the reader's word that someone here is, or is not, the one met in an earlier volume.
+    Only a pair both visible to them now can be spoken of."""
+    catalog = desk[0]
+    _one, member, volumes = _opened(desk, book_id)
+    here = _Volume(member, desk)
+    volume = next((volume for volume in volumes if volume.id == body.book_id), None)
+    entry = here.entry(entity_id)
+    match = volume and volume.entry(body.entity_id)
+    if entry is None or not match:
+        raise LookupError("unknown character")
+    catalog.set_series_link(here.id, str(entry["entity_id"]), volume.id, str(match["entity_id"]),
+                            same=body.same, atom=here.place)

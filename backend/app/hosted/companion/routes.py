@@ -81,6 +81,7 @@ from app.read_map import (
     read_snapshot,
     record_page,
     sync_counter,
+    turn_records,
     visible_turns,
 )
 from app.reader_place import skipped_before
@@ -412,6 +413,7 @@ def stored_conversation(book_id: uuid.UUID, request: Request,
         point, _chapters, _state, _manifest, record, read_map = read_snapshot(
             book, catalog, settings, source, include_text=False)
         turns = visible_turns(book, record, read_map, catalog, point=point, limit=80)
+        points = turn_records(book, record, read_map, catalog, point, turns)[1]
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     except LookupError as exc:
@@ -423,7 +425,7 @@ def stored_conversation(book_id: uuid.UUID, request: Request,
     return {"read_frontier": point, "turns": [
         {"role": turn["role"], "content": turn["content"], "atom": turn["atom"],
          "reaction": bool(turn["reaction"]), "created_at": turn["created_at"],
-         **turn_passages(turn, {str(book_id): point})} for turn in turns]}
+         **turn_passages(turn, points)} for turn in turns]}
 
 
 @router.delete("/conversation", status_code=204)

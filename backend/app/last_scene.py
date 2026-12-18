@@ -7,6 +7,7 @@ anchor and nothing else, ``name_finder`` finds the names one roster entry owns a
 own, so no unread character next to a stretch decides whether a name in it counts.
 """
 import re
+from types import SimpleNamespace
 
 from app.book_cast import HONORIFICS
 from app.content_scope import is_content
@@ -23,6 +24,11 @@ _HYPHENATED = re.compile(r"\w+(?:[-‐‑]\w+)+")
 _CALENDAR = frozenset(
     "january february march april may june july august september october november december "
     "monday tuesday wednesday thursday friday saturday sunday".split())
+
+
+# In place of a page anchor, for an earlier volume of a series (ADR 0065): everything in its read
+# map, wherever the reader left that book open.
+WHOLE_MAP = SimpleNamespace(atom=2**31 - 1)
 
 
 def entry_of(people, person):
@@ -144,10 +150,12 @@ def read_stretches(chapters, manifest, held, anchor, first=1):
     ranges)`` for each chapter of the book proper from ``first`` to the anchor's with any of it
     read, ``text`` its whole normalized text and ``ranges`` its read stretches, cut at the
     anchor. The anchor is checked at once (ValueError); each chapter is read when it is reached."""
-    chapter = next((ch for ch in chapters if ch["ordinal"] == anchor.atom), None)
-    if chapter is None:
-        raise ValueError("unknown anchor")
-    cutoff = anchor_offset(chapter["text"], anchor)
+    cutoff = None
+    if anchor is not WHOLE_MAP:
+        chapter = next((ch for ch in chapters if ch["ordinal"] == anchor.atom), None)
+        if chapter is None:
+            raise ValueError("unknown anchor")
+        cutoff = anchor_offset(chapter["text"], anchor)
 
     def stretches():
         for ch in reversed(chapters):

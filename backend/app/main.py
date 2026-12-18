@@ -21,7 +21,7 @@ from starlette.responses import JSONResponse
 from starlette.staticfiles import StaticFiles
 
 from app import deps
-from app.api import books, classics, health, history, ingest, profile, reading, views
+from app.api import books, classics, health, history, ingest, profile, reading, series, views
 from app.config import Settings
 from app.history_files import (
     HOSTED_MAX_UPLOAD_BYTES,
@@ -44,7 +44,7 @@ from app.hosted import site as hosted_site
 from app.hosted import store_purchases as hosted_store_purchases
 from app.hosted import subscribe as hosted_subscribe
 from app.hosted.auth.repository import PostgresAuthRepository
-from app.hosted.companion import routes as companion_routes
+from app.hosted.companion import routes as companion_routes, series_routes
 from app.hosted.companion import set_connection_limit
 from app.hosted.companion.source import SourceParseCache
 from app.hosted.companion.spend import set_spend_limits
@@ -725,6 +725,8 @@ def create_app(
         app.include_router(tenant_api.router)
         app.include_router(companion_routes.router)
         app.include_router(companion_routes.reader_router)
+        app.include_router(series_routes.router)
+        app.include_router(series_routes.book_router)
         app.state.cover_downloads = asyncio.Semaphore(8)
         app.state.cover_extractions = asyncio.Semaphore(2)
         app.include_router(hosted_classics.router)
@@ -778,6 +780,8 @@ def create_app(
         app.include_router(profile.router)
         app.include_router(reading.router)
         app.include_router(ingest.router)
+        app.include_router(series.router)
+        app.include_router(series.book_router)
         app.include_router(views.router)
     if settings.frontend_dist_dir and settings.deployment_mode == "local":
         # Mount last so every /api route keeps priority. StaticFiles validates the build directory

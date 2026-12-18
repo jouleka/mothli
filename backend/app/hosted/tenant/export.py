@@ -60,6 +60,9 @@ IN_THE_COPY = {
     "reader_preferences": "each book's file: how it looks on your screen",
     "conversation_turns": "each book's file (its chat) and home chat.json",
     "atlas_entries": "each book’s file: private notes and corrections up to your place",
+    "series": "shelf.json: the books you keep together, in your order",
+    "series_books": "shelf.json: the books you keep together, in your order",
+    "series_links": "each book’s file: who you said is, or is not, somebody from an earlier book",
     "chapter_notes": "each book's file: Mothli's notes on the chapters you finished",
     "recollections": "what Mothli remembers.json",
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
@@ -350,7 +353,7 @@ class _Copy:
                 if self._reading_on():
                     entry.update(self._reading(book, read, points))
                 put(name, entry)
-            put("shelf.json", {"books": shelf})
+            put("shelf.json", {"books": shelf, "series": self._catalog.list_series()})
             put("your plan.json", self._plan())
             put("your answers about AI.json", self._consents())
             self._history(archive)
@@ -464,6 +467,8 @@ class _Copy:
             "private_atlas": [
                 {"entity_id": a, "together": b or None, **fields}
                 for (a, b), (_, fields) in entries.items() if any(fields.values())],
+            "people_from_earlier_books": [link for link in self._catalog.series_links(book_id)
+                                          if link["atom"] <= point["atom"]],
             **story,
             "where_you_are": {
                 "chapter": point["atom"],

@@ -687,6 +687,29 @@
         "title": "HighlightUpdateIn",
         "type": "object"
       },
+      "HistoryRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "together": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "maxLength": 64,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Together"
+          }
+        },
+        "title": "HistoryRequest",
+        "type": "object"
+      },
       "HomeAsk": {
         "additionalProperties": false,
         "properties": {
@@ -1003,6 +1026,27 @@
         "title": "NotMineOut",
         "type": "object"
       },
+      "NotTogether": {
+        "additionalProperties": false,
+        "properties": {
+          "book_ids": {
+            "items": {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Book Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "book_ids"
+        ],
+        "title": "NotTogether",
+        "type": "object"
+      },
       "OwnCopy": {
         "additionalProperties": false,
         "properties": {
@@ -1021,6 +1065,19 @@
       "PassageRequest": {
         "additionalProperties": false,
         "properties": {
+          "conversation": {
+            "anyOf": [
+              {
+                "maxLength": 64,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Conversation"
+          },
           "home": {
             "title": "Home",
             "type": "boolean"
@@ -1728,6 +1785,48 @@
         "title": "RevokeAllOut",
         "type": "object"
       },
+      "SamePerson": {
+        "additionalProperties": false,
+        "properties": {
+          "book_id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Book Id",
+            "type": "string"
+          },
+          "entity_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "maxLength": 64,
+                "minLength": 1,
+                "type": "string"
+              }
+            ],
+            "title": "Entity Id"
+          },
+          "same": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Same"
+          }
+        },
+        "required": [
+          "book_id",
+          "entity_id",
+          "same"
+        ],
+        "title": "SamePerson",
+        "type": "object"
+      },
       "SavedPassages": {
         "additionalProperties": false,
         "properties": {
@@ -1746,6 +1845,67 @@
           "ids"
         ],
         "title": "SavedPassages",
+        "type": "object"
+      },
+      "SeriesBook": {
+        "additionalProperties": false,
+        "properties": {
+          "book_id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Book Id",
+            "type": "string"
+          },
+          "number": {
+            "anyOf": [
+              {
+                "maximum": 999.0,
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Number"
+          }
+        },
+        "required": [
+          "book_id"
+        ],
+        "title": "SeriesBook",
+        "type": "object"
+      },
+      "SeriesEdit": {
+        "additionalProperties": false,
+        "properties": {
+          "books": {
+            "items": {
+              "$ref": "#/components/schemas/SeriesBook"
+            },
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Books",
+            "type": "array"
+          },
+          "name": {
+            "maxLength": 120,
+            "title": "Name",
+            "type": "string"
+          },
+          "revision": {
+            "default": 0,
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Revision",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "books"
+        ],
+        "title": "SeriesEdit",
         "type": "object"
       },
       "SessionAnswer": {
@@ -4703,6 +4863,162 @@
         ]
       }
     },
+    "/api/books/{book_id}/earlier": {
+      "get": {
+        "operationId": "earlier_api_books__book_id__earlier_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Earlier",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/earlier/{entity_id}": {
+      "post": {
+        "operationId": "history_api_books__book_id__earlier__entity_id__post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "entity_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Entity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HistoryRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "History",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "same_person_api_books__book_id__earlier__entity_id__put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "entity_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Entity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SamePerson"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Same Person",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/books/{book_id}/entities": {
       "get": {
         "operationId": "story_entities_api_books__book_id__entities_get",
@@ -5777,6 +6093,47 @@
         ]
       }
     },
+    "/api/books/{book_id}/refresher": {
+      "get": {
+        "operationId": "refresher_api_books__book_id__refresher_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Refresher",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/books/{book_id}/search": {
       "get": {
         "operationId": "search_book_api_books__book_id__search_get",
@@ -6810,6 +7167,181 @@
           }
         },
         "summary": "Forget Recollection",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/series": {
+      "get": {
+        "operationId": "list_series_api_series_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Series",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "post": {
+        "operationId": "create_series_api_series_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeriesEdit"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Create Series",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/series/not-together": {
+      "post": {
+        "operationId": "not_together_api_series_not_together_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NotTogether"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Not Together",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/series/{series_id}": {
+      "delete": {
+        "operationId": "dissolve_series_api_series__series_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "series_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Series Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Dissolve Series",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "edit_series_api_series__series_id__put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "series_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Series Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeriesEdit"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Edit Series",
         "tags": [
           "hosted-library"
         ]

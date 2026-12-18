@@ -71,6 +71,7 @@ from app.ingest.book_type import detect_book_type
 from app.ingest.cover import extract_thumbnail
 from app.ingest.extraction.chapter_text import segment_for_ingest, split_hash_of
 from app.ingest.segmentation.epub_segmenter import EpubDrmError
+from app.series import series_hint
 
 router = APIRouter(prefix="/api", tags=["hosted-library"])
 _LOG = logging.getLogger(__name__)
@@ -629,6 +630,7 @@ async def store_epub(
     # Off the event loop (hashing up to 128 MB), and outside the ``try`` above as before, so
     # nothing it raises is answered as an unreadable EPUB.
     checksum, split_hash = await asyncio.to_thread(epub_fingerprints, blob, chapters, str(book_id))
+    hint = await asyncio.to_thread(series_hint, io.BytesIO(blob))
     char_start = 0
     search_documents = []
     for _atom, chapter in zip(result.atoms, chapters, strict=True):
@@ -680,6 +682,7 @@ async def store_epub(
                 encryption=receipt.encryption,
                 search_documents=search_documents,
                 source_kind=source_kind,
+                series_hint=hint,
             )
         except BaseException as exc:
             try:

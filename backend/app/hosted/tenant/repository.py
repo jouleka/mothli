@@ -16,6 +16,7 @@ from typing import AsyncIterator
 
 import psycopg
 from psycopg.rows import dict_row
+from psycopg.types.json import Jsonb
 
 from app.content_scope import chapter_numbers, is_content
 from app.hosted.audit import record_event_async
@@ -52,6 +53,8 @@ ERASED_WITH_THE_BOOK = (
     "conversation_turns",
     "chapter_notes",
     "recollections",
+    "series_books",
+    "series_links",
     "source_objects",
 )
 
@@ -1071,6 +1074,7 @@ class PostgresTenantRepository:
         encryption: str,
         search_documents: list[dict] | None = None,
         source_kind: str = "upload",
+        series_hint: dict | None = None,
     ) -> dict:
         """Store one book's metadata, search text and source object row. The book is readable and
         chattable at once, on an empty story memory; no job is made for it here (story memory
@@ -1107,8 +1111,8 @@ class PostgresTenantRepository:
                     """
                     INSERT INTO public.books
                       (owner_id,id,incarnation,title,author,source_kind,file_hash,split_hash,
-                       schema_version,content_language,book_type)
-                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,1,%s,%s)
+                       schema_version,content_language,book_type,series_hint)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,1,%s,%s,%s)
                     RETURNING id,title,author,content_language,book_type,created_at
                     """,
                     (
@@ -1122,6 +1126,7 @@ class PostgresTenantRepository:
                         split_hash,
                         content_language,
                         book_type,
+                        Jsonb(series_hint) if series_hint else None,
                     ),
                 )
             ).fetchone()
@@ -1326,7 +1331,8 @@ class PostgresTenantRepository:
             # What Mothli remembers from this book's chat goes (above); a note about the reader
             # stays, but not the message it came from when that message leaned on this book: it
             # can never be shown again (``written_from_read``), like the conversation it was in.
-            # The home chat's messages that leaned on this book cannot be shown again either.
+            # The messages of the home chat, and of a later volume's chat (ADR 0065), that leaned on
+            # this book cannot be shown again either.
             book_key = str(book_id)
             await conn.execute(
                 """UPDATE public.recollections SET said='',drew_on=NULL
@@ -1335,8 +1341,18 @@ class PostgresTenantRepository:
             )
             await conn.execute(
                 """DELETE FROM public.conversation_turns
-                   WHERE owner_id=%s AND book_id IS NULL AND drew_on ? %s""",
+                   WHERE owner_id=%s AND drew_on ? %s""",
                 (owner_id.value, book_key),
+            )
+            # The reader's word on who a later book shares with this one, and a series left empty.
+            await conn.execute(
+                "DELETE FROM public.series_links WHERE owner_id=%s AND earlier_id=%s", scope
+            )
+            await conn.execute(
+                """DELETE FROM public.series AS one WHERE owner_id=%s AND NOT EXISTS (
+                     SELECT 1 FROM public.series_books AS member
+                     WHERE (member.owner_id,member.series_id)=(one.owner_id,one.id))""",
+                (owner_id.value,),
             )
             await conn.execute(
                 "DELETE FROM public.recollection_cursors WHERE owner_id=%s AND conversation=%s",
@@ -1355,7 +1371,7 @@ class PostgresTenantRepository:
                 """
                 UPDATE public.books
                 SET deleted_at=now(),updated_at=now(),title='',author=NULL,source_kind=NULL,
-                    source_id=NULL,file_hash=NULL,split_hash=NULL
+                    source_id=NULL,file_hash=NULL,split_hash=NULL,series_hint=NULL
                 WHERE owner_id=%s AND id=%s AND incarnation=%s AND deleted_at IS NULL
                 """,
                 (owner_id.value, book_id, row["incarnation"]),

@@ -40,6 +40,10 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # existing grant on ``jobs``; the tenant role holds nothing on ``provider_pauses``.
     "atlas_entries": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
     "chapter_notes": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
+    # ADR 0065 (migration 0065): the reader's series and their word on who two volumes share.
+    "series": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
+    "series_books": frozenset({"SELECT", "INSERT", "DELETE"}),
+    "series_links": frozenset({"SELECT", "INSERT", "DELETE"}),
     # ADR 0041 part 7: what Mothli remembers about the reader (migration 0022). Recollect jobs
     # are inserted through the existing grant on ``jobs``.
     "recollections": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
