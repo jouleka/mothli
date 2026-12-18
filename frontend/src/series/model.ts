@@ -103,10 +103,12 @@ export function reordered(books: readonly Row[], from: number, to: number): Row[
 /** One book's number changed, and with it its place: it takes the place of the book that had the number,
  * or goes where the number belongs. A side story keeps the place it has. */
 export function renumbered(books: readonly Row[], at: number, number: number | null): Row[] {
-  const row = { ...books[at], number };
+  const was = books[at];
+  if (!was) return [...books];
+  const row = { ...was, number };
   if (number == null) return books.map((book, index) => (index === at ? row : book));
   const held = books.findIndex((book, index) => index !== at && book.number === number);
-  if (held >= 0 && books[at].number != null) return reordered(books, at, held);
+  if (held >= 0 && was.number != null) return reordered(books, at, held);
   const rest = books.filter((_, index) => index !== at);
   const first = rest.findIndex((book) => book.number != null && book.number >= number);
   rest.splice(first < 0 ? rest.length : first, 0, row);
