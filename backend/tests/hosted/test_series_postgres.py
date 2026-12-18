@@ -6,7 +6,9 @@ a second volume shown an earlier one past the place read in it; or the shelf wor
 """
 from __future__ import annotations
 
+import io
 import uuid
+import zipfile
 from pathlib import Path
 
 import psycopg
@@ -32,6 +34,14 @@ admin_dsn, database, tenant_dsn = story.admin_dsn, story.database, story.tenant_
 ROLLBACK = Path(__file__).parents[2] / "scripts" / "rollback_0065_series.sql"
 
 
+def _another(blob):
+    """The same text as another file: one more member at its end."""
+    out = io.BytesIO(blob)
+    with zipfile.ZipFile(out, "a") as book:
+        book.writestr("OEBPS/another.txt", "another")
+    return out.getvalue()
+
+
 @pytest.mark.parametrize("role", ["tenant", "superuser"])
 def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
         role, tenant_dsn, database, tmp_path):
@@ -43,7 +53,7 @@ def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
     dsn = tenant_dsn if role == "tenant" else database
     with Shelf(dsn, readers, tmp_path, superuser=role == "superuser") as shelf:
         first, theirs, _ids = _readers_shelf(shelf, database, readers, receipts=(1, 2, 3, 4, 5))
-        sequel = upload(shelf.client, shelf.tokens, "a", alice_shaped_epub() + b"\0")
+        sequel = upload(shelf.client, shelf.tokens, "a", _another(alice_shaped_epub()))
         people = seed_edition(database, readers["a"], sequel, book_keys(shelf.app, readers["a"], sequel),
                               receipts=(1, 2, 3, 4, 5))
         shelf.read("a", sequel, [3])
@@ -89,7 +99,9 @@ def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
         assert send("a", "GET", f"/api/books/{sequel}/earlier").json()["people"]
 
         assert send("a", "PUT", person, word).status_code == 204
-        assert people["mara"] not in send("a", "GET", f"/api/books/{sequel}/earlier").text
+        said_no = next(person for person in send("a", "GET", f"/api/books/{sequel}/earlier").json()["people"]
+                       if person["entity_id"] == people["mara"])["earlier"][0]
+        assert (said_no["how"], said_no["note"], said_no["met"]) == ("apart", None, None)
         changed = {**both, "name": "The Lamps", "revision": one["revision"]}
         assert send("a", "PUT", path, changed).json()["series"][0]["name"] == "The Lamps"
         assert send("a", "PUT", path, changed).status_code == 409

@@ -320,7 +320,7 @@
     {
       "method": "GET",
       "path": "/api/series",
-      "surface": "library",
+      "surface": "list",
       "access": "read",
       "repository_method": "HostedCompanionCatalog.list_series",
       "cross_tenant_test": "test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read"
@@ -328,7 +328,7 @@
     {
       "method": "POST",
       "path": "/api/series",
-      "surface": "library",
+      "surface": "mutate",
       "access": "write",
       "repository_method": "HostedCompanionCatalog.save_series",
       "cross_tenant_test": "test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read"
@@ -336,7 +336,7 @@
     {
       "method": "POST",
       "path": "/api/series/not-together",
-      "surface": "library",
+      "surface": "mutate",
       "access": "write",
       "repository_method": "HostedCompanionCatalog.clear_series_hints",
       "cross_tenant_test": "test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read"
@@ -344,7 +344,7 @@
     {
       "method": "PUT",
       "path": "/api/series/{series_id}",
-      "surface": "library",
+      "surface": "mutate",
       "access": "write",
       "repository_method": "HostedCompanionCatalog.save_series",
       "cross_tenant_test": "test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read"
@@ -352,7 +352,7 @@
     {
       "method": "DELETE",
       "path": "/api/series/{series_id}",
-      "surface": "library",
+      "surface": "delete",
       "access": "write",
       "repository_method": "HostedCompanionCatalog.delete_series",
       "cross_tenant_test": "test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read"

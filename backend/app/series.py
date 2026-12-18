@@ -30,6 +30,7 @@ from app.unicode_text import fold_accents, is_proper_word, words
 MAX_BOOKS = 60
 LOOK_BACK = 8              # the nearest earlier volumes whose people are looked up at once
 THIN = 6                   # mentions below which somebody is hardly on the pages read here
+TIE = 40                   # a tie said in more than this is a sentence, not a reminder
 PEOPLE = 6                 # who a refresher names, of one volume
 _ARTICLES = frozenset({"the", "a", "an"})
 _SENTENCE = re.compile(r".+?(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)[.!?…]+[\"'”’)]*(?=\s+[^a-z\s]|$)", re.S)
@@ -179,7 +180,7 @@ def shelf_place(manifest, bookmark, atom):
     done = sum(ordinal <= bookmark for ordinal in numbers)
     if total and bookmark >= last:
         return {"state": "finished", "chapter": total, "chapters": total}
-    here = numbers.get(atom) or done
+    here = numbers.get(atom) or (done and done + 1)     # no page opened yet: the first one not finished
     return {"state": "reading" if here else "new", "chapter": here, "chapters": total}
 
 
@@ -302,11 +303,19 @@ class _Volume:
             aliases, self.events, self.states = view.roster_index()
             self.roster = entity_roster(self.mem, self.eff, aliases=aliases, events=self.events)
             self.summaries = [dict(row) for row in view.chapter_summaries()]
+            self.told = [(event["event_id"], event["revealed_at"], event["summary"]) for event in view.timeline()]
             self.world = world(self.mem, SimpleNamespace(through=self.place), durable, None)
 
     def entry(self, entity_id):
         return next((entry for entry in self.roster
                      if str(entity_id) in map(str, entry["members"])), None)
+
+    def met(self, entry):
+        """``{"chapter", "text"}``: the first thing they had a part in, which says who somebody is
+        better than where they were last seen."""
+        ids = _event_ids(self.events, entry["members"])
+        return next(({"chapter": self.numbers[atom], "text": text} for event, atom, text in self.told
+                     if event in ids and atom in self.numbers and (text or "").strip()), None)
 
     def about(self):
         """The volume's own line: what was read of it, and whether Mothli's notes reach as far."""
@@ -447,7 +456,8 @@ def earlier_payload(desk, book_id):
         for key, (entry, how) in [*_matches(catalog, here, volume, apart).items(), *apart.items()]:
             people.setdefault(key, []).append({
                 "book_id": volume.id, "entity_id": entry["entity_id"], "name": entry["canonical_name"],
-                "how": how, "note": None if how == "apart" else _note(volume.states, entry["members"])})
+                "how": how, "note": None if how == "apart" else _note(volume.states, entry["members"]),
+                "met": None if how == "apart" else volume.met(entry)})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": [volume.about() for volume in volumes],
             "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
@@ -484,10 +494,10 @@ def refresher_payload(desk, book_id):
                       "story": [{"chapter": volume.numbers[row["revealed_at"]],
                                  "text": _first_sentence(row["summary"])} for row in told],
                       "people": [{"entity_id": entry["entity_id"], "name": entry["canonical_name"],
-                                  "note": _note(volume.states, entry["members"]),
+                                  "note": _note(volume.states, entry["members"]), "met": volume.met(entry),
                                   "ties": [{"label": label, "name": names[str(other)]}
                                            for label, other in ties.get(str(entry["entity_id"]), [])
-                                           if label and str(other) in names][-2:]}
+                                           if label and len(label) <= TIE and str(other) in names][-2:]}
                                  for entry in busiest]})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}
