@@ -65,7 +65,7 @@ export function SeriesPage({ seriesId, onBack, onDissolved = onBack, onOpen }: {
               </Button>
             </section>
             <SeriesThread series={series} books={known} recent={recent} whole cover={cover} onBook={open} />
-            {series.books[0] !== at && <Remember key={at.book_id} bookId={at.book_id} title={known.get(at.book_id)?.title ?? ""}
+            {series.books[0] !== at && <Remember key={`${at.book_id}:${series.revision}`} bookId={at.book_id} title={known.get(at.book_id)?.title ?? ""}
               number={at.number} titles={known} />}
           </>}
       </main>

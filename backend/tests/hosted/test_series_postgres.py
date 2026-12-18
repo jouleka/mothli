@@ -16,7 +16,9 @@ import psycopg
 import pytest
 
 from app.hosted.auth.api import CSRF_HEADER
+from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.migrations import apply_migrations
+from app.hosted.tenant.models import OwnerId
 from tests._alice_shaped import alice_shaped_epub
 from tests.hosted import test_companion_story_memory_postgres as story
 from tests.hosted.test_companion_story_memory_postgres import (
@@ -122,6 +124,13 @@ def test_a_series_is_its_readers_own_and_looks_back_only_as_far_as_they_read(
         assert send("a", "GET", "/api/series").status_code == 200
         assert send("a", "DELETE", f"/api/books/{first}").status_code == 204
         assert len(send("a", "GET", "/api/series").json()["series"][0]["books"]) == 1
+        # Nor is a reply kept that was still being written then.
+        catalog = HostedCompanionCatalog(shelf.app.state.companion_dsn, OwnerId(readers["a"]))
+        said = dict(incarnation=catalog.get_book(sequel)["incarnation"], position_epoch=0, atom=0, offset=0,
+                    role="assistant", content="As in the first…")
+        with pytest.raises(LookupError):
+            catalog.add_turn(sequel, drew_on={first: [1, []], sequel: [1, []]}, **said)
+        assert catalog.add_turn(sequel, drew_on={sequel: [1, []]}, **said)
         assert send("a", "DELETE", path).status_code == 204
         with psycopg.connect(database) as conn:
             assert conn.execute("SELECT text,said,drew_on FROM recollections").fetchall() == [("of me", "", None)]

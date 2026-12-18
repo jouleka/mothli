@@ -95,7 +95,12 @@ def test_a_series_that_makes_no_sense_is_refused(shelf, books):
 
 def test_a_removed_book_leaves_its_series_and_the_last_one_takes_it_along(shelf):
     api, _, (one, two, three), _ = shelf
+    catalog = api.app.state.catalog
+    turn = dict(incarnation=catalog.get_book(two)["incarnation"], position_epoch=0, atom=0, offset=0, role="user")
+    catalog.add_turn(two, content="of the first", drew_on={one: [1, []], two: [1, []]}, **turn)
+    catalog.add_turn(two, content="of this one", drew_on={two: [1, []]}, **turn)
     assert api.delete(f"/api/books/{one}").status_code == 204
+    assert [said["content"] for said in catalog.get_turns(two, incarnation=turn["incarnation"])] == ["of this one"]
     assert [b["book_id"] for b in api.get("/api/series").json()["series"][0]["books"]] == [two, three]
     assert api.get(f"/api/books/{two}/earlier").json()["books"] == []
     for book in (two, three):
@@ -156,6 +161,9 @@ def test_only_books_whose_files_agree_are_suggested_and_a_second_copy_is_not():
     (entry("Mr. Henry Wood"), entry("Mrs. Henry Wood"), None),
     (entry("Anne", type="place"), entry("Anne"), None),
     (entry("the doctor"), entry("the doctor"), None),                    # a role is not a name
+    (entry("The Old Man"), entry("The Old Man"), "likely"),              # another book may have its own
+    (entry("The Inn", type="place"), entry("The Inn", type="place"), "likely"),
+    (entry("His Wife"), entry("His Wife"), None),
     (entry("Hatta"), entry("Hatter"), None),                             # never guessed, never hinted
 ])
 def test_who_is_taken_for_the_same_person(here, there, how):

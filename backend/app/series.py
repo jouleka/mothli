@@ -34,6 +34,7 @@ THIN = 6                   # mentions below which somebody is hardly on the page
 TIE = 40                   # a tie said in more than this is a sentence, not a reminder
 PEOPLE = 6                 # who a refresher names, of one volume
 _ARTICLES = frozenset({"the", "a", "an"})
+_WHOSE = frozenset({"my", "your", "his", "her", "its", "our", "their"})
 _SENTENCE = re.compile(r".+?(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)[.!?…]+[\"'”’)]*(?=\s+[^a-z\s]|$)", re.S)
 
 BookId = Annotated[str, Field(min_length=1, max_length=64)]
@@ -288,7 +289,7 @@ def series_line(one, member, book, items):
 
 _ORDINALS = {"first": 1, "one": 1, "second": 2, "two": 2, "third": 3, "three": 3, "fourth": 4, "four": 4,
              "fifth": 5, "five": 5}
-_NUMBERED = re.compile(r"\b(?:book|volume|vol\.?|part) (\d{1,3}|one|two|three|four|five)\b|"
+_NUMBERED = re.compile(r"\b(?:book|volume|vol\.?) (\d{1,3}|one|two|three|four|five)\b|"
                        r"\b(first|second|third|fourth|fifth) (?:book|volume|one)\b", re.I)
 # Only what can hardly be meant of the open book: "why did she do that again?" is about this one.
 _LOOKS_BACK = re.compile(
@@ -384,12 +385,15 @@ def _volumes(desk, members):
 # ---- the same person in two books ----------------------------------------------------------------
 
 def _forms(entry):
-    """The proper names an entry goes by, each ``(its titles, its other words)``, folded."""
+    """The proper names an entry goes by, each ``(its titles, its other words)``, folded. "His
+    Wife" is no name."""
     forms = set()
     for name in [entry["canonical_name"], *entry["aliases"]]:
         parts = [word.text for word in words(name)]
         if parts and parts[0].casefold() in _ARTICLES:
             parts = parts[1:]
+        elif parts and parts[0].casefold() in _WHOSE:
+            continue
         titles = []
         while parts and parts[0].casefold() in HONORIFICS:
             titles.append(parts.pop(0).casefold())
@@ -407,8 +411,8 @@ def same_people(here, there):
     """``{entry id here: (entry there, "name" | "likely")}`` from two rosters, by name alone.
 
     "name": the same full name, or the same name of a place, group or thing. "likely": one given
-    name, or the same title and surname, where nothing on either side says otherwise; it is put to
-    the reader as a question. A name two entries share on either side, a full name that differs
+    name, the same title and surname, or a name that comes with "the" ("The Old Man", "The Inn"),
+    where nothing on either side says otherwise; it is put to the reader as a question. A name two entries share on either side, a full name that differs
     ("Matthew Cuthbert", "Matthew Keith") or a "Mr." against a "Mrs." matches nobody. Two names for
     one person that the reader has not been told of simply do not match, and nothing is said."""
     def index(roster):
@@ -427,6 +431,9 @@ def same_people(here, there):
                     owners.setdefault(key, set()).add(str(entry["entity_id"]))
         return forms, {key: next(iter(ids)) for key, ids in owners.items() if len(ids) == 1}
 
+    the = {parts for entry in [*here, *there] for name in [entry["canonical_name"], *entry["aliases"]]
+           if name.split(" ")[0].casefold() in _ARTICLES
+           for _titles, parts in _forms({"canonical_name": name, "aliases": ()})}
     ours, mine = index(here)
     theirs, other = index(there)
     by_id = {str(entry["entity_id"]): entry for entry in there}
@@ -437,8 +444,9 @@ def same_people(here, there):
             continue
         person = entry["type"] == "character"
         shared = {name for name, owner in mine.items() if owner == key and name in other}
-        full = {other[name] for name in shared if len(name) == 2 and (not person or len(name[1]) > 1)}
-        likely = {other[name] for name in shared if len(name) > 2}
+        same = {name for name in shared if len(name) == 2 and (not person or len(name[1]) > 1)}
+        full = {other[name] for name in same if name[1] not in the}
+        likely = {other[name] for name in shared if len(name) > 2 or name in same}
         matches, how = (full, "name") if full else (likely, "likely")
         if len(matches) != 1:
             continue
@@ -447,8 +455,8 @@ def same_people(here, there):
             (man, woman), (man_there, woman_there) = _sexes(ours[key]), _sexes(theirs[match])
             if man and woman_there and not woman or woman and man_there and not man:
                 continue
-            if how == "likely" and all(any(len(parts) > 1 for _titles, parts in forms)
-                                       for forms in (ours[key], theirs[match])):
+            if how == "likely" and not same and all(any(len(parts) > 1 for _titles, parts in forms)
+                                                    for forms in (ours[key], theirs[match])):
                 continue         # both have a full name, and they are not the same one
         found[key] = by_id[match], how
     return found
@@ -528,9 +536,11 @@ def _without_speakers(text):
 def _who(volume, entry, ties, names):
     """Who somebody was: their ties, and how things last stood with them. A tie to a person the last
     note names is left to that note, which is the later word on the two ("academic rivals" beside "has
-    reconciled with Gilbert"). Only for somebody with neither, the first thing they did."""
+    reconciled with Gilbert"), unless all it names is a title or their own surname. Only for
+    somebody with neither, the first thing they did."""
     note = _note(volume.states, entry["members"])
-    said = {word.text.casefold() for word in words(note or "")}
+    said = {word.text.casefold() for word in words(note or "")} - HONORIFICS.keys() - {
+        word.text.casefold() for word in words(entry["canonical_name"])}
     kept = [{"label": label, "name": names[other]} for other, label in ties.items()
             if not any(word.text.casefold() in said for word in words(names[other])
                        if is_proper_word(word.text))][-2:]

@@ -33,7 +33,7 @@ when there is neither. *Rejected for now:* a recap written by a model for each o
 
 Each book keeps its own people; nothing is merged and no row says two are one. A match is worked out
 on request, from the names both rosters already show the reader: the same full name is said as fact,
-one given name or title and surname is asked ("Is this the Anne you met in…?"), and a shared name, two
+one given name, title and surname or "The Old Man" is asked ("Is this the Anne from…?"), and a shared name, two
 full names that differ, a role word or a "Mr." against a "Mrs." matches nobody. Two names of one person
 the reader has not been told of do not match, and nothing is said about it. The reader's yes or no
 (`PUT …/earlier/{entity}`) is kept with the chapter they were at, and holds from there on. Private

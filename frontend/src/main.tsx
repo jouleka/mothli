@@ -115,6 +115,7 @@ function App({ session }: { session?: OfflineSession | null }) {
     return () => window.removeEventListener("popstate", restoreLocation);
   }, []);
   const open = (id: string) => {
+    setLeft({});
     history.pushState(null, "", `/?book=${encodeURIComponent(id)}`);
     setBookId(id);
   };
@@ -132,11 +133,13 @@ function App({ session }: { session?: OfflineSession | null }) {
     window.scrollTo(0, 0);
   };
   const recall = () => {
+    setLeft({});
     history.pushState(null, "", "/?history=1");
     setRecalling(true);
     window.scrollTo(0, 0);
   };
   const browse = () => {
+    setLeft({});
     history.pushState(null, "", "/?library=1");
     setBrowsing(true);
     window.scrollTo(0, 0);

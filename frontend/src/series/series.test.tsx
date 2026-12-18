@@ -64,10 +64,11 @@ test("a quote begins at a sentence that still holds the name, and says where it 
 
 test("a history is in the order it happened, says nothing twice and names a chapter once", () => {
   const book = { ties: [{ label: "Sisters.", chapter: 12, name: "Wick", shared_event: "They wake." }, { label: "Rivals", chapter: 3, name: "Tam" },
-    { label: "Old rivals", chapter: 9, name: "Tam" }],
+    { label: "rivals.", chapter: 9, name: "Tam" },
+    { label: "No longer rivals", chapter: 11, name: "Tam" }],
     events: [{ chapter: 2, text: "She arrives." }, { chapter: 3, text: "A quarrel." }, { chapter: 12, text: "They wake." }] } as unknown as HistoryBook;
   expect(timeline(book, ["She arrives."]).map((line) => [line.when, line.tie?.label ?? null, line.text])).toEqual([
-    ["Chapter 3", "Rivals", null], [null, null, "A quarrel."], ["Chapter 12", "Sisters", "They wake."]]);
+    ["Chapter 3", "Rivals", null], [null, null, "A quarrel."], ["Chapter 11", "No longer rivals", null], ["Chapter 12", "Sisters", "They wake."]]);
 });
 
 test("volumes there is nothing to tell of share a line when they stand alike", () => {
@@ -155,7 +156,7 @@ test("the reminder says how far it reaches, and closes with Escape", async () =>
 test("a maybe is asked and tells nothing; a sure one is told; a no can be taken back", async () => {
   const likely = looking("likely");
   const { container, rerender } = render(<EarlierNote id={1} earlier={likely} full />);
-  expect(container.textContent).toContain("Is this the Mara you met in Book 1?");
+  expect(container.textContent).toContain("Is this the Mara from Book 1?");
   expect(container.textContent).not.toMatch(/finds the lamp|At sea|What happened there/);
   await act(async () => { fireEvent.click(screen.getByRole("button", { name: "No" })); });
   expect(likely.decide).toHaveBeenCalledWith(1, match("likely"), false);

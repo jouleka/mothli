@@ -96,8 +96,10 @@ class SeriesStore(OwnerBoundAdapter):
                     """INSERT INTO public.series_links (owner_id,book_id,book_incarnation,entity_id,
                                                        earlier_id,earlier_entity,same,atom)
                        SELECT owner_id,id,incarnation,%s,%s,%s,%s,%s FROM public.books
-                       WHERE owner_id=%s AND id=%s AND deleted_at IS NULL""",
-                    (entity_id, scope[3], earlier_entity, same, atom, *scope[:2]))
+                       WHERE owner_id=%s AND id=%s AND deleted_at IS NULL
+                         AND EXISTS (SELECT 1 FROM public.books AS earlier WHERE earlier.owner_id=%s
+                                     AND earlier.id=%s AND earlier.deleted_at IS NULL)""",
+                    (entity_id, scope[3], earlier_entity, same, atom, *scope[:2], scope[0], scope[3]))
 
     def series_outlines(self):
         """``{book: (manifest, chapters finished, chapter the reader is in)}`` of every book in a series,

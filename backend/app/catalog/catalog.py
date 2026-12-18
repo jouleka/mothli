@@ -230,6 +230,10 @@ class Catalog:
             self._conn.execute("DELETE FROM conversation_turns WHERE book_id=?", (book_id,))
             # Notes tied to this book can never be shown again; the others are about the reader.
             self._conn.execute("DELETE FROM recollections WHERE book_id=?", (book_id,))
+            # Nor can what was said of a later volume, or at home, leaning on it.
+            for table, which in (("conversation_turns", ""), ("recollections", " AND tied AND book_id IS NOT NULL")):
+                self._conn.execute(f"DELETE FROM {table} WHERE EXISTS "
+                                   f"(SELECT 1 FROM json_each(drew_on) WHERE key=?){which}", (book_id,))
             self._conn.execute("DELETE FROM recollection_cursors WHERE conversation=?", (book_id,))
             self._conn.execute("DELETE FROM read_ranges WHERE book_id=?", (book_id,))
             self._conn.execute("DELETE FROM skimmed_ranges WHERE book_id=?", (book_id,))

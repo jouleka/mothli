@@ -186,11 +186,11 @@ export function quoted(quote: string, name: string): string {
 
 /** One volume's history in the order it happened: nothing told twice, a chapter named once. */
 export function timeline(book: HistoryBook, told: readonly string[] = []) {
-  // "Dinah is Alice's cat", then "Dinah is Alice's pet cat": the same tie, learned once.
+  // "Dinah is Alice's pet cat", then "Alice's cat": nothing new. "No longer friends" is.
   const wordsOf = (label: string): string[] => label.toLowerCase().match(/[\p{L}\p{N}’']+/gu) ?? [];
   const within = (a: string, b: string) => wordsOf(a).every((word) => wordsOf(b).includes(word));
   const ties = book.ties.filter((tie, at) => !book.ties.slice(0, at).some((before) => before.name === tie.name
-    && (within(tie.label, before.label) || within(before.label, tie.label))));
+    && within(tie.label, before.label)));
   const said = new Set([...told, ...ties.map((tie) => tie.shared_event)]);
   const lines = [
     ...ties.map((tie) => ({ at: tie.chapter, tie: { name: tie.name, label: tie.label.replace(/\.$/, "") }, text: tie.shared_event ?? null })),

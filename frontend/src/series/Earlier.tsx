@@ -21,7 +21,7 @@ export function useEarlier(bookId: string, version: string, wanted: boolean): Ea
   const [asked, ask] = useState(0);
   const alone = useRef("");               // asked once: this book is in no series
   useEffect(() => {
-    if (!wanted) return setFound(null);
+    if (!wanted) { alone.current = ""; return setFound(null); }
     if (alone.current === bookId) return;
     const controller = new AbortController();
     Promise.resolve().then(() => api.earlier(bookId, controller.signal)).then((data) => {
@@ -85,7 +85,7 @@ export function EarlierNote({ id, earlier, full = false, exploring }: {
         </div>;
       })}
       {maybe && <div className="earlier-ask">
-        <p>Is this the {maybe.name} you met in {where(earlier.book(maybe.book_id))}?</p>
+        <p>Is this {maybe.name.replace(/^(?:the )?/i, "the ")} from {where(earlier.book(maybe.book_id))}?</p>
         <button type="button" disabled={busy} onClick={() => void decide(maybe, true)}>Yes, same one</button>
         <button type="button" disabled={busy} onClick={() => void decide(maybe, false)}>No</button>
       </div>}
