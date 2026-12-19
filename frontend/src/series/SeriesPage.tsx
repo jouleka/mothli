@@ -83,7 +83,7 @@ function Remember({ bookId, title, number, reading }: { bookId: string; title: s
   const before = `Before ${number == null ? title : volumeName(number)}`;
   // In the middle of a book, what came before it waits to be asked for.
   return reading ? <details className="refresher-older series-remember">
-    <summary>{before}</summary><RefresherBody refresher={refresher} />
+    <summary>{before}<Icon name="chevronDown" size={18} /></summary><RefresherBody refresher={refresher} />
   </details> : <section className="series-remember" aria-labelledby="series-remember">
     <h2 id="series-remember">{before}</h2>
     <RefresherBody refresher={refresher} />

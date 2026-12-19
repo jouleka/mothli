@@ -75,7 +75,7 @@ export function RefresherBody({ refresher, at }: { refresher: Refresher; at?: "s
       {silent.map((line) => <p key={line} className="series-quiet">{line}</p>)}
       {older.map((book) => (
         <details key={book.book_id} className="refresher-older">
-          <summary>{volumeName(book.number)} · {book.title}</summary>
+          <summary>{volumeName(book.number)} · {book.title}<Icon name="chevronDown" size={16} /></summary>
           <Remembered book={book} />
         </details>
       ))}

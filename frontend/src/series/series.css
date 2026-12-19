@@ -72,9 +72,9 @@
 .fl-sheet.series-sheet { width: min(620px, 100%); }
 /* The way out stays in sight however far the sheet is read (`top` counts from inside the padding). */
 .series-sheet > * { grid-area: 1 / 1; }
-.series-sheet > .fl-sheet-close { position: sticky; z-index: 1; top: -32px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
+.series-sheet > .fl-sheet-close { position: sticky; z-index: 2; top: -32px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
 /* The title keeps it company, so the words pass under paper and not under the button. */
-.series-sheet .ml-mem-body > h2 { position: sticky; z-index: 1; top: -56px; margin-top: -44px; padding: 44px 48px 12px 0; background: var(--m-surface); }
+.series-sheet .ml-mem-body > h2 { position: sticky; z-index: 1; top: -56px; margin: -44px 0 0; padding: 44px 48px 12px 0; background: var(--m-surface); }
 .series-sheet .refresher h3 { scroll-margin-top: 72px; }
 .series-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .series-field > span, .series-field-name { margin: 0; font: 600 13px/1.4 var(--m-ui); color: var(--m-soft); }
@@ -126,7 +126,8 @@ button.series-link { display: inline-flex; align-items: center; gap: 6px; }
 .refresher-story li > span { font: italic 500 19px/1 var(--m-display); color: var(--m-accent); text-align: end; }
 .refresher-story p { max-width: 62ch; margin: 0; font: 400 17px/1.45 var(--m-book); color: var(--m-body); }
 .refresher-older { border-top: 1px solid var(--m-line); }
-.refresher-older summary { min-height: 44px; display: flex; align-items: center; font: 400 17px/1.4 var(--m-book); color: var(--m-ink); cursor: pointer; }
+.refresher-older[open] > summary svg { transform: rotate(180deg); }
+.refresher-older summary { min-height: 44px; display: flex; align-items: center; gap: 8px; font: 400 17px/1.4 var(--m-book); color: var(--m-ink); cursor: pointer; }
 .mc .series-offer p { overflow: visible; max-height: none; }
 .mc .series-offer .mc-actions { flex-wrap: wrap; gap: 2px 14px; }
 .mc .series-offer .mc-quiet { padding: 0 2px; }
@@ -186,6 +187,8 @@ button.earlier-scene { display: grid; border-radius: 0; gap: 3px; width: 100%; p
 @media (max-width: 1100px) { .ribbon { --run: 40px; } }
 @media (max-width: 720px) {
   .series-sheet > .fl-sheet-close { top: -16px; margin: -16px -10px 0 0; }
+  /* Phones hold every field at 16px, so that Safari does not zoom; larger is as safe. */
+  .mothli-library .series-editor .series-field input { font-size: 24px !important; }
   .series-sheet .ml-mem-body > h2 { top: -34px; margin-top: -28px; padding-top: 28px; }
   .thread-name { margin-bottom: -14px; }
   .series-gather { order: 1; padding: 0; }
