@@ -73,6 +73,9 @@
 /* The way out stays in sight however far the sheet is read (`top` counts from inside the padding). */
 .series-sheet > * { grid-area: 1 / 1; }
 .series-sheet > .fl-sheet-close { position: sticky; z-index: 1; top: -32px; right: auto; align-self: start; justify-self: end; margin: -32px -32px 0 0; background: var(--m-surface); }
+/* The title keeps it company, so the words pass under paper and not under the button. */
+.series-sheet .ml-mem-body > h2 { position: sticky; z-index: 1; top: -56px; margin-top: -44px; padding: 44px 48px 12px 0; background: var(--m-surface); }
+.series-sheet .refresher h3 { scroll-margin-top: 72px; }
 .series-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .series-field > span, .series-field-name { margin: 0; font: 600 13px/1.4 var(--m-ui); color: var(--m-soft); }
 .series-editor form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
@@ -138,6 +141,8 @@ button.series-link { display: inline-flex; align-items: center; gap: 6px; }
 .series-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--m-soft); font: 500 15px/1 var(--m-ui); cursor: pointer; }
 .series-back:hover { color: var(--m-ink); }
 .series-page .ml-top { justify-content: space-between; }
+.series-page .ml-top .ui-button { margin-right: -17px; }
+.series-remember > summary { font: 600 24px/1.3 var(--m-display); }
 .series-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; padding: 34px 0 40px; }
 .series-title > div { min-width: 0; flex: 1 1 320px; }
 .series-title h1 { margin: 0; font: italic 600 clamp(38px, 5.4vw, 66px)/1.02 var(--m-display); letter-spacing: -0.01em; color: var(--m-ink); overflow-wrap: anywhere; }
@@ -181,8 +186,9 @@ button.earlier-scene { display: grid; border-radius: 0; gap: 3px; width: 100%; p
 @media (max-width: 1100px) { .ribbon { --run: 40px; } }
 @media (max-width: 720px) {
   .series-sheet > .fl-sheet-close { top: -16px; margin: -16px -10px 0 0; }
+  .series-sheet .ml-mem-body > h2 { top: -34px; margin-top: -28px; padding-top: 28px; }
   .thread-name { margin-bottom: -14px; }
-  .series-gather { order: 1; }
+  .series-gather { order: 1; padding: 0; }
   .series-ask { align-items: flex-start; gap: 18px; }
   .series-title { padding: 18px 0 28px; }
   .series-title .ml-spread-cta { width: 100%; }

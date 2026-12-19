@@ -3,13 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { api, type Book } from "../api";
 import { activeOfflineOwner } from "../pwa/offline";
-import { PersonAvatar } from "../reader/StoryMemory";
 import { BookCover, noteOpened, readRecent } from "../shelf/Shelf";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { useMothliClosed } from "../ui/mothliStanding";
-import { currentVolume, volumeName, type Earlier, type SeriesShelf } from "./model";
+import { currentVolume, volumeName, type SeriesShelf } from "./model";
 import { RefresherBody, useRefresher } from "./Refresher";
 import { SeriesEditor } from "./SeriesEditor";
 import { SeriesThread } from "./SeriesThread";
@@ -66,7 +65,7 @@ export function SeriesPage({ seriesId, onBack, onDissolved = onBack, onOpen }: {
             </section>
             <SeriesThread series={series} books={known} recent={recent} whole cover={cover} onBook={open} />
             {series.books[0] !== at && <Remember key={`${at.book_id}:${series.revision}`} bookId={at.book_id} title={known.get(at.book_id)?.title ?? ""}
-              number={at.number} titles={known} />}
+              number={at.number} reading={at.place?.state === "reading"} />}
           </>}
       </main>
       {editing && series && shelf && books && <SeriesEditor series={series} books={books} cover={cover}
@@ -77,32 +76,16 @@ export function SeriesPage({ seriesId, onBack, onDissolved = onBack, onOpen }: {
 }
 
 /** What Mothli remembers of the volumes before the one the reader is at. */
-function Remember({ bookId, title, number, titles }: { bookId: string; title: string; number: number | null; titles: Map<string, Book> }) {
+function Remember({ bookId, title, number, reading }: { bookId: string; title: string; number: number | null; reading: boolean }) {
   const closed = useMothliClosed();
   const refresher = useRefresher(bookId, !closed);
-  const [earlier, setEarlier] = useState<Earlier | null>(null);
-  useEffect(() => {
-    if (closed) return;
-    const controller = new AbortController();
-    api.earlier(bookId, controller.signal).then(setEarlier, () => {});
-    return () => controller.abort();
-  }, [bookId, closed]);
   if (closed || !refresher?.books.length) return null;
-  const known = (earlier?.people ?? []).flatMap((person) => {
-    const match = person.type === "character" && person.earlier.filter((one) => one.how === "name" || one.how === "reader").at(-1);
-    return match ? [{ ...person, match }] : [];
-  });
-  return <>
-    <section className="series-remember" aria-labelledby="series-remember">
-      <h2 id="series-remember">Before {number == null ? title : volumeName(number)}</h2>
-      <RefresherBody refresher={refresher} />
-    </section>
-    {known.length > 0 && <section className="series-remember" aria-labelledby="series-faces">
-      <h2 id="series-faces">Faces you’ve met again</h2>
-      <ul className="refresher-people">{known.slice(0, 12).map((person) => <li key={person.entity_id}>
-        <PersonAvatar id={person.entity_id} name={person.name} size={38} />
-        <div><strong>{person.name}</strong>{(person.match.note ?? person.match.met?.text) && <p>{person.match.note ?? person.match.met?.text}</p>}
-          <small>From {titles.get(person.match.book_id)?.title}</small></div></li>)}</ul>
-    </section>}
-  </>;
+  const before = `Before ${number == null ? title : volumeName(number)}`;
+  // In the middle of a book, what came before it waits to be asked for.
+  return reading ? <details className="refresher-older series-remember">
+    <summary>{before}</summary><RefresherBody refresher={refresher} />
+  </details> : <section className="series-remember" aria-labelledby="series-remember">
+    <h2 id="series-remember">{before}</h2>
+    <RefresherBody refresher={refresher} />
+  </section>;
 }

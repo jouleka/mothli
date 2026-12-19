@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api, ApiError, type EntityId } from "../api";
 import { Icon } from "../ui/Icon";
-import { coverage, volumeName, type Earlier, type EarlierBook, type EarlierMatch, type HistoryBook, quoted, timeline } from "./model";
+import { coverage, volumeName, type Earlier, type EarlierBook, type EarlierMatch, type HistoryBook, quoted, tieWith, timeline } from "./model";
 import { useVolumePage } from "./volumePage";
 import type { CharacterScene } from "../api";
 
@@ -112,7 +112,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState("");
   const request = useRef<AbortController | undefined>(undefined);
-  const { open: show, page } = useVolumePage("Back to my place", exploring);
+  const { open: show, page } = useVolumePage("Back", exploring);
   useEffect(() => () => request.current?.abort(), []);
   const ask = () => {
     request.current?.abort();
@@ -159,7 +159,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
           {timeline(book, told).length > 0 && <ol>
             {timeline(book, told).map((line, at) => <li key={at}>
               {line.when && <small>{line.when}</small>}
-              <p>{line.tie ? <><em>{line.tie.label}</em>{together == null && ` · ${line.tie.name}`}{line.text && <span>{line.text}</span>}</> : line.text}</p></li>)}
+              <p>{line.tie ? <><em>{line.tie.label}</em>{together == null && tieWith(line.tie)}{line.text && <span>{line.text}</span>}</> : line.text}</p></li>)}
           </ol>}
           {together != null && !book.ties.length && <p className="series-quiet">I have nothing noted between them there, only pages that name them both.</p>}
           {book.scenes.map((scene, at) => <button type="button" className="earlier-scene" key={`${scene.atom}-${at}`} onClick={() => void openScene(book, scene)}>
@@ -167,7 +167,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
             <q>{quoted(scene.quote, scene.name)}</q><span>Open the page <Icon name="arrowRight" size={14} /></span>
           </button>)}
           {onApart && <button type="button" className="series-link earlier-apart" onClick={() => onApart(book)}>
-            {book.how === "reader" ? "I’m not sure after all" : "Not the same one?"}</button>}
+            Not the same {book.name}?</button>}
         </section>
       ))}
       {open && status && <p className="series-quiet" role="status">{status}</p>}

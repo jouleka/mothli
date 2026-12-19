@@ -533,17 +533,20 @@ def _without_speakers(text):
     return " ".join(kept) or text
 
 
-def _who(volume, entry, ties, names):
-    """Who somebody was: their ties, and how things last stood with them. A tie to a person the last
-    note names is left to that note, which is the later word on the two ("academic rivals" beside "has
-    reconciled with Gilbert"), unless all it names is a title or their own surname. Only for
-    somebody with neither, the first thing they did."""
+def _who(volume, entry, ties, names, ranks):
+    """Who somebody was: their ties, and how things last stood with them. The tie to the person most of
+    the volume is about comes first, then those to others named here (``ranks``). Any other tie to a
+    person the last note names is left to that note, which is the later word on the two, unless all it
+    names is a title or their own surname. Only for somebody with neither, the first thing they did."""
     note = _note(volume.states, entry["members"])
     said = {word.text.casefold() for word in words(note or "")} - HONORIFICS.keys() - {
         word.text.casefold() for word in words(entry["canonical_name"])}
-    kept = [{"label": label, "name": names[other]} for other, label in ties.items()
-            if not any(word.text.casefold() in said for word in words(names[other])
-                       if is_proper_word(word.text))][-2:]
+    told = {}                                       # the same words about two people are said once
+    for other, label in sorted(reversed(ties.items()), key=lambda tie: ranks.get(tie[0], PEOPLE)):
+        if not ranks.get(other, PEOPLE) or not any(
+                word.text.casefold() in said for word in words(names[other]) if is_proper_word(word.text)):
+            told.setdefault(label, {"label": label, "name": names[other]})
+    kept = list(told.values())[:2]
     return {"entity_id": entry["entity_id"], "name": entry["canonical_name"], "note": note, "ties": kept,
             "met": None if note or kept else volume.met(entry)}
 
@@ -562,6 +565,7 @@ def refresher_payload(desk, book_id):
                          key=lambda entry: -len(_event_ids(volume.events, entry["members"])))[:PEOPLE]
         names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster
                  if entry["type"] == "character"}      # who they were to whom: "our club" is nobody
+        ranks = {str(entry["entity_id"]): at for at, entry in enumerate(busiest)}
         ties = {}
         for tie in volume.world["relationships"]:
             for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
@@ -575,7 +579,7 @@ def refresher_payload(desk, book_id):
                                for row in told[-2:]],
                       "story": [{"chapter": volume.numbers[row["revealed_at"]],
                                  "text": _first_sentence(_without_speakers(row["summary"]))} for row in told],
-                      "people": [_who(volume, entry, ties.get(str(entry["entity_id"]), {}), names)
+                      "people": [_who(volume, entry, ties.get(str(entry["entity_id"]), {}), names, ranks)
                                  for entry in busiest]})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}

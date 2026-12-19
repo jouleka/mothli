@@ -52,7 +52,7 @@ test("order and numbers: a moved book takes the place's number, one given a numb
   expect(given(0, null)).toBe("a side b2");
   expect(withAdded([rows[0], { book_id: "c", number: 3 }], [{ book_id: "b", number: 2 }]).map((row) => row.book_id)).toEqual(["a", "b", "c"]);
   expect(suggestedName(["Anne of Green Gables", "Anne of Avonlea"])).toBe("Anne");
-  expect(suggestedName(["Emma", "Persuasion"])).toBe("Emma");
+  expect(suggestedName(["Emma", "Persuasion"])).toBe("");
   expect(suggestedName(["The Lamp Room, Night One", "The Lamp Room, Night Two"])).toBe("The Lamp Room");
 });
 

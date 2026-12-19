@@ -496,7 +496,7 @@ export function PeoplePanel({
             )}
             {groups.size === 0 ? (
               !verified ? <p className="memory-empty-line">{atlas.error ?? "Checking your connections…"}</p> :
-                person && <p className="memory-empty-line">No visible connections here.</p>
+                person && !isBack(sceneLookup?.earlier, selected) && <p className="memory-empty-line">No visible connections here.</p>
             ) : (
               [...groups.entries()].map(([label, ties]) => (
                 <section className="memory-ties" key={label} aria-label={label}>

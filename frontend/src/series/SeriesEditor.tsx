@@ -86,7 +86,7 @@ export function SeriesEditor({ series, start, books, taken, cover, onSaved, onDi
         {rows.length > 0 && <>
           <label className="series-field">
             <span>Name</span>
-            <input value={name} maxLength={120} onChange={(event) => setNamed(event.currentTarget.value)} />
+            <input value={name} placeholder="Give it a name" maxLength={120} onChange={(event) => setNamed(event.currentTarget.value)} />
           </label>
           <p className="series-field-name">In reading order</p>
           <ol className="series-rows">

@@ -45,6 +45,12 @@ export const tieWords = (tie: { label: string; name: string }, own = "") => {
   return `${tie.name} (${first && !`${own} ${tie.name}`.includes(first) ? first.toLowerCase() + label.slice(first.length) : label})`;
 };
 
+/** A tie in a person's history; the other's name only where the words do not give it already. */
+export const tieWith = (tie: { label: string; name: string }) => tie.label.includes(tie.name) ? "" : ` · ${tie.name}`;
+
+/** "Last time, we finished …": how the offer begins, before the title. */
+export const lastTime = (book: EarlierBook) => `Last time, we ${book.state === "finished" ? "finished" : "were reading"} `;
+
 export const volumeName = (number: number | null) => (number == null ? "Side story" : `Book ${number}`);
 
 /** The volume to carry on with: the one opened last and not finished, else the first being read,
@@ -137,15 +143,15 @@ export function nextNumber(books: readonly Row[]) {
 /** Words the titles share from their start ("Anne of"), else the first title: a name to begin with,
  * always the reader's to change. */
 export function suggestedName(titles: readonly string[]): string {
-  if (!titles.length) return "";
+  if (titles.length < 2) return "";
   const split = titles.map((title) => title.split(/\s+/));
   let shared = 0;
-  while (split.length > 1 && split.every((words) => words[shared] && words[shared].toLowerCase() === split[0][shared].toLowerCase())) shared++;
+  while (split.every((words) => words[shared] && words[shared].toLowerCase() === split[0][shared].toLowerCase())) shared++;
   // "The Lamp Room, Night One" and "… Two": the name ends before the first words of their own titles.
   let name = split[0].slice(0, shared).join(" ");
   name = /^(.+)[,:;](?= |$)/.exec(name)?.[1] ?? name;
   while (/(?:^| )(?:the|a|an|of|and|in|to|at|on|de|la|le|[–—-])$/i.test(name)) name = name.replace(/ ?[^ ]+$/, "");
-  return name.length > 3 ? name : titles[0];
+  return name.length > 3 ? name : "";
 }
 
 /** How much of an earlier volume Mothli can speak of, when that is not all of it. */

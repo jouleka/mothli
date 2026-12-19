@@ -1231,7 +1231,7 @@ export function ReaderPage({
           }} />
       )}
       {reminding && refresher && (
-        <RefresherSheet refresher={refresher} at={reminding} {...(offering ? {} : { title: "Before this book", done: "Back to the book" })} onClose={() => {
+        <RefresherSheet refresher={refresher} at={reminding} {...(offering ? {} : { title: "Before this book", done: "Done" })} onClose={() => {
           setReminding(null);
           // Asked for from the conversation, it goes back there.
           if (!offering) return;

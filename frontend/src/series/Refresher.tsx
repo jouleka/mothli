@@ -6,7 +6,7 @@ import { api } from "../api";
 import { PersonAvatar } from "../reader/StoryMemory";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
-import { coverage, silences, tieWords, volumeName, worthOffering, type Refresher, type RefresherBook } from "./model";
+import { coverage, lastTime, silences, tieWords, volumeName, worthOffering, type Refresher, type RefresherBook } from "./model";
 import { Sheet } from "./Sheet";
 
 const offeredKey = (bookId: string) => `mothli.refresher:${bookId}`;
@@ -42,7 +42,7 @@ export function RefresherOffer({ refresher, onOpen, onStart, onDismiss }: {
   return (
     <section className="mc-bubble welcome-back series-offer" aria-label="Before you begin">
       <button type="button" className="mc-close" aria-label="Dismiss this reminder" onClick={onDismiss}><Icon name="close" size={14} /></button>
-      <p><strong>Welcome back.</strong> The last time we were here was <i>{last.title}</i>. A little reminder before we begin?</p>
+      <p>{lastTime(last)}<i>{last.title}</i>. A little reminder before we begin?</p>
       <div className="mc-actions">
         <button type="button" className="mc-primary" onClick={() => onOpen("story")}>Catch me up</button>
         {last.people.length > 0 && <button type="button" className="mc-quiet" onClick={() => onOpen("people")}>Remind me who’s who</button>}
@@ -110,7 +110,7 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
               <PersonAvatar id={person.entity_id} name={person.name} size={38} />
               <div><strong>{person.name}</strong>
                 {person.ties.length > 0 && <p>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</p>}
-                {person.note && <p className={person.ties.length ? "refresher-last" : undefined}>Last I noted: {person.note}</p>}
+                {person.note && <p className="refresher-last">Last I noted: {person.note}</p>}
                 {person.met && <p>{person.met.text}</p>}</div>
             </li>
           ))}
@@ -155,6 +155,6 @@ export function RefresherDoor({ bookId }: { bookId: string }) {
         <small>What to remember from {refresher.books.filter((book) => book.last.length).at(-1)!.title}</small></span>
       <Icon name="arrowRight" size={17} />
     </button>
-    {open && <RefresherSheet refresher={refresher} title="Before this book" done="Back to the book" onClose={() => setOpen(false)} />}
+    {open && <RefresherSheet refresher={refresher} title="Before this book" done="Done" onClose={() => setOpen(false)} />}
   </>;
 }

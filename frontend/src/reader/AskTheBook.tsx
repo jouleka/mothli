@@ -584,7 +584,7 @@ export function AskTheBook({
   const mood: MothMood = busy ? "thinking" : error ? "sleepy" : !visibleExchanges.length ? "curious" : "idle";
   const starters = selection
     ? ["What’s going on here?", "Why does this matter?"]
-    : bookmark > 0
+    : bookmark > 0 && !onRemind
       ? ["What just happened?", "What have I missed?"]
       : [];
   const chips = visibleExchanges.length ? [] : starters;
@@ -755,7 +755,7 @@ export function AskTheBook({
             sceneLookup={sceneLookup}
             bookId={bookId}
             bookmark={bookmark}
-            place={finishedChapters}
+            place={onRemind ? undefined : finishedChapters}
             refresh={memoryRefresh}
             key={navigate?.nonce}
             initialConnections={navigate?.connections && navigate.personId === focusPerson}
@@ -770,7 +770,7 @@ export function AskTheBook({
             sequel={!!sceneLookup?.earlier}
             bookId={bookId}
             bookmark={bookmark}
-            place={finishedChapters}
+            place={onRemind ? undefined : finishedChapters}
             refresh={memoryRefresh}
             chapterName={chapterName}
             through={chapterLabel}
@@ -825,12 +825,14 @@ export function AskTheBook({
                 {!selection && (
                   <>
                     <img className="lp-plate" alt="" src="/illustrations/moth.webp" />
-                    <h3>{bookmark > 0 ? "Where were we?" : "Let’s read together"}</h3>
+                    <h3>{bookmark > 0 && !onRemind ? "Where were we?" : "Let’s read together"}</h3>
                   </>
                 )}
                 <p className="lp-voice lp-hello-line">
                   {selection
                     ? "Ooh, good pick. What do you want to know about it?"
+                    : onRemind
+                      ? "Hi! A new book for us. Want a reminder of the one before? Tap “Catch me up”."
                     : bookmark > 0
                       ? "Hi! I’ve been reading along with you. Want a reminder of what just happened?"
                       : "Hi! I’m Mothli. Ask me about a character, a clue or a passage as you read."}

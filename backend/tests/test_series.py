@@ -5,6 +5,7 @@ import json
 import sys
 import zipfile
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 from fastapi.testclient import TestClient
@@ -18,6 +19,7 @@ from test_ingest import InlineExecutor  # noqa: E402
 from app.config import Settings  # noqa: E402
 from app.home_conversation import _to_its_end, indexed_passages  # noqa: E402
 from app.main import create_app  # noqa: E402
+from app import series as series_rules  # noqa: E402
 from app.series import same_people, series_hint, suggestions, volume_opening  # noqa: E402
 
 
@@ -173,6 +175,15 @@ def test_who_is_taken_for_the_same_person(here, there, how):
 def test_a_name_two_people_share_matches_neither():
     two = [entry("John Smith", id=1), entry("John Smith", id=2)]
     assert same_people([entry("John Smith")], two) == {} == same_people(two, [entry("John Smith")])
+
+
+def test_who_somebody_was_begins_with_the_one_the_book_is_about(monkeypatch):
+    monkeypatch.setattr(series_rules, "_note", lambda states, members: "Has reconciled with Anne and Ruby.")
+    names = {"1": "Anne", "2": "Marilla", "3": "John", "4": "Ruby"}
+    gilbert = {**entry("Gilbert", id=9), "members": [9]}
+    told = series_rules._who(SimpleNamespace(states=[], met=None), gilbert,
+                             {"1": "Rivals", "3": "Son and father", "4": "Friends"}, names, {"1": 0, "2": 1})
+    assert [tie["name"] for tie in told["ties"]] == ["Anne", "John"]
 
 
 # ---- what a later volume shows ---------------------------------------------------------------------
