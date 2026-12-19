@@ -389,7 +389,7 @@ export const COMPARISONS: Guide[] = [
       "Compare Readest and Mothli on iPhone, iPad and the web. Check ebook formats, desktop support, cloud sync and AI help for novels.",
     lede:
       "Both readers open EPUBs on iPhone, iPad and the web. Readest also has desktop apps and supports PDFs and comics. Mothli lets you ask about a character and revisit their last scene without reading ahead.",
-    updated: REVISED,
+    updated: "2026-12-16",
     body: () => (
       <>
         <Verdict>
@@ -420,15 +420,15 @@ export const COMPARISONS: Guide[] = [
               ["Free reading", "Yes: shelf, highlights, notes, bookmarks, read aloud, sync. Sign-in needed", "Yes, including 500 MB of cloud sync storage"],
               ["Free books built in", "A library of public-domain classics from Project Gutenberg", "Connect OPDS catalogues and Calibre"],
               ["AI that answers questions about the book", "Yes, in a chat beside the page", "No bookmark-limited chat described on the pages reviewed"],
-              ["Spoiler boundary", "Uses passages and notes up to your bookmark", "Not described"],
-              ["Who’s who and story so far", "Yes, as far as you’ve read", "Not described"],
+              ["Spoiler boundary", "Uses passages and notes up to your bookmark", <>Optional <Out href="https://readest.com/docs/reading#x-ray">X-Ray</Out> indexes up to your current page and hides later entries if you go back.</>],
+              ["Who’s who and story so far", "Yes, as far as you’ve read", "X-Ray shows characters, places, relationships and a timeline on this device. It requires Plus, Pro or Full Customization and your own AI setup."],
               ["Translation and dictionary", "No", "Yes: paragraph translation (DeepL and others) and dictionaries"],
               ["Paid plans", "Companion: $12.99 a month or $79.99 a year on the US website", "Plus $4.99 a month, Pro $9.99 a month (more storage, translation, AI tools); one-time storage packs"],
             ]}
           />
           <p className="pp-quiet">
             Readest features and pricing checked 14 December 2026 on <Out href="https://readest.com/">readest.com</Out>, its{" "}
-            <Out href="https://readest.com/pricing">pricing page</Out>. See also its{" "}
+            <Out href="https://readest.com/pricing">pricing page</Out>. X-Ray checked 16 December 2026. See also its{" "}
             <Out href="https://github.com/readest/readest">GitHub README</Out>, {CHECKED}.
           </p>
         </Part>
