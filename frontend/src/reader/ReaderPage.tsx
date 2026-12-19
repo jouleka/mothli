@@ -745,10 +745,13 @@ export function ReaderPage({
   const earlier = useEarlier(bookId, JSON.stringify([offlineOwner, readingPass, readerBookmark, memoryRefresh, readVersion, askOpen]),
     remembers && pos != null);
   // None of the book's own chapters finished: a cover and a title page are behind at once.
-  const sequelUnopened = !!earlier && !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
+  const unbegun = !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
+  const sequelUnopened = !!earlier && unbegun;
   const refresher = useRefresher(bookId, sequelUnopened);
   const reminder = refresher && sequelUnopened && worthOffering(refresher) ? refresher : null;
   const offering = !!reminder && !offerAnswered;
+  // Nobody is "back in" a sequel they have not begun: the reminder is its welcome, once.
+  const welcomed = unbegun && (earlier === null || refresher === null || !!reminder);
   // One question at a time: a sequel's reminder first, and "Start reading" there answers both.
   const askPlace = askStart && earlier !== null && (refresher !== null || offerAnswered) && !offering;
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
@@ -1091,7 +1094,7 @@ export function ReaderPage({
             note={latestNote}
             disabled={!pos}
             welcome={
-              welcomeBack && pos && (hosted ? mothliPaying : !mothliEnded) ? (
+              welcomeBack && pos && !welcomed && (hosted ? mothliPaying : !mothliEnded) ? (
                 <WelcomeBackCard
                   bookId={bookId}
                   bookmark={pos.bookmark}
