@@ -51,6 +51,7 @@ import { setAiConsent } from "./ui/aiConsent";
 import "./experience.css";
 import "./theme/mothli.css";
 import "./theme/bookish.css";
+import "./series/series.css";
 
 // Light or dark, remembered per device; the reader keeps it in sync with its theme preference.
 // With nothing remembered the device's own setting decides (public/site.js has usually set it
@@ -70,10 +71,12 @@ try {
 const loadReader = () => import("./reader/ReaderPage");
 const loadShelf = () => import("./shelf/Shelf");
 const loadLibrary = () => import("./library/FreeLibrary");
+const loadSeries = () => import("./series/SeriesPage");
 const loadHistory = () => import("./history/ReadingHistory");
 const ReaderPage = lazy(() => loadReader().then((module) => ({ default: module.ReaderPage })));
 const Shelf = lazy(() => loadShelf().then((module) => ({ default: module.Shelf })));
 const FreeLibrary = lazy(() => loadLibrary().then((module) => ({ default: module.FreeLibrary })));
+const SeriesPage = lazy(() => loadSeries().then((module) => ({ default: module.SeriesPage })));
 const ReadingHistory = lazy(() => loadHistory().then((module) => ({ default: module.ReadingHistory })));
 
 /** The views a signed-in reader (or the local app) will draw first: the shelf, or the book or
@@ -82,7 +85,7 @@ function preloadSignedIn(session: OfflineSession | null | undefined): Promise<un
   if (session === null) return Promise.resolve();
   const search = new URLSearchParams(window.location.search);
   const first = search.get("book") ? loadReader() : search.has("library") ? loadLibrary()
-    : search.has("history") ? loadHistory() : loadShelf();
+    : search.has("history") ? loadHistory() : search.get("series") ? loadSeries() : loadShelf();
   // Only the web app needs this layer. Keep the public pages and embedded reader independent.
   return Promise.allSettled([first, import("./theme/reading-room.css")]);
 }
@@ -91,22 +94,28 @@ function preloadSignedIn(session: OfflineSession | null | undefined): Promise<un
 const currentBookId = () =>
   new URLSearchParams(window.location.search).get("book");
 const inLibrary = () => new URLSearchParams(window.location.search).has("library");
+const currentSeriesId = () => new URLSearchParams(window.location.search).get("series");
 const inHistory = () => new URLSearchParams(window.location.search).has("history");
 
 function App({ session }: { session?: OfflineSession | null }) {
   const [bookId, setBookId] = useState<string | null>(currentBookId);
   const [browsing, setBrowsing] = useState(inLibrary);
   const [recalling, setRecalling] = useState(inHistory);
+  const [seriesId, setSeriesId] = useState(currentSeriesId);
+  // Back from a series, the shelf stands where it was left, and says what became of the series.
+  const [left, setLeft] = useState<{ top?: number; said?: string }>({});
   useEffect(() => {
     const restoreLocation = () => {
       setBookId(currentBookId());
       setBrowsing(inLibrary());
       setRecalling(inHistory());
+      setSeriesId(currentSeriesId());
     };
     window.addEventListener("popstate", restoreLocation);
     return () => window.removeEventListener("popstate", restoreLocation);
   }, []);
   const open = (id: string) => {
+    setLeft({});
     history.pushState(null, "", `/?book=${encodeURIComponent(id)}`);
     setBookId(id);
   };
@@ -115,13 +124,22 @@ function App({ session }: { session?: OfflineSession | null }) {
     setBookId(null);
     setBrowsing(false);
     setRecalling(false);
+    setSeriesId(null);
+  };
+  const gather = (id: string) => {
+    setLeft({ top: window.scrollY });
+    history.pushState(null, "", `/?series=${encodeURIComponent(id)}`);
+    setSeriesId(id);
+    window.scrollTo(0, 0);
   };
   const recall = () => {
+    setLeft({});
     history.pushState(null, "", "/?history=1");
     setRecalling(true);
     window.scrollTo(0, 0);
   };
   const browse = () => {
+    setLeft({});
     history.pushState(null, "", "/?library=1");
     setBrowsing(true);
     window.scrollTo(0, 0);
@@ -138,8 +156,11 @@ function App({ session }: { session?: OfflineSession | null }) {
       maxUploadBytes={session?.history_max_upload_bytes} />
   ) : browsing ? (
     <FreeLibrary onBack={back} onOpen={open} />
+  ) : seriesId ? (
+    <SeriesPage key={seriesId} seriesId={seriesId} onBack={back} onOpen={open}
+      onDissolved={() => { setLeft({ ...left, said: "Taken apart. Your books are all still here." }); back(); }} />
   ) : (
-    <Shelf onOpen={open} onBrowse={browse} onHistory={recall} session={session} />
+    <Shelf onOpen={open} onBrowse={browse} onHistory={recall} onSeries={gather} left={left} session={session} />
   );
   return <Suspense fallback={<Opening />}>{view}</Suspense>;
 }

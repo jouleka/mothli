@@ -247,6 +247,11 @@ def _seed(world: World, label: str) -> uuid.UUID:
                      "source_offset) VALUES (%s,%s,%s,1,40)", scope)
         conn.execute("INSERT INTO atlas_entries "
                      "VALUES(%s,%s,%s,0,'a','',1,40,1,'{}','{\"note\":\"private\"}')", scope)
+        series = conn.execute("INSERT INTO series (owner_id,name) VALUES (%s,'Made up') RETURNING id",
+                              scope[:1]).fetchone()
+        series = getattr(series, "values", lambda: series)()
+        conn.execute("INSERT INTO series_books VALUES (%s,%s,%s,%s,0,1)", (*scope, *series))
+        conn.execute("INSERT INTO series_links VALUES (%s,%s,%s,'a',%s,'b',true,1)", (*scope, scope[1]))
         conn.execute("INSERT INTO chapter_notes (owner_id,book_id,book_incarnation,atom,"
                      "source_hash,version,sentences,dropped) "
                      "VALUES (%s,%s,%s,1,'0123456789abcdef','v1','[\"Made up.\"]',0)", scope)
@@ -492,7 +497,7 @@ def test_purge_erases_one_reader_entirely_and_leaves_the_other_untouched(world: 
         assert owner_tables(conn) == tables
         seeded = {table for table, rows in _rows(conn, a["owner"]).items() if rows}
     assert {"books", "source_objects", "highlights", "conversation_turns", "chapter_notes",
-            "atlas_entries",
+            "atlas_entries", "series", "series_books", "series_links",
             "read_ranges", "entities", "jobs", "cost_ledger", "sessions",
             "external_identities", "owner_limits", "audit_events", "ai_consents"} <= seeded
     _ask_to_delete(world, "a")

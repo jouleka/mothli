@@ -108,9 +108,10 @@ def passage_hits(tenant_dsn: str, owner_id: OwnerId, books, question: str, limit
 def reply_passages(tenant_dsn: str, owner_id: OwnerId, book_id: str, *, settings, embedder=None):
     """The in-book reply's lookup for one reader's book (``stream_read_prefix(passages=...)``):
     called with the search text, it returns ``passage_hits`` for that book alone, ``INDEX_ROWS``
-    at most. The reply runs it beside its own work and cuts and checks every row again."""
-    def lookup(question: str):
-        return passage_hits(tenant_dsn, owner_id, [book_id], question, INDEX_ROWS,
+    at most. The reply runs it beside its own work and cuts and checks every row again.
+    ``books``: the volumes before it in its series instead, when the reply looks back (ADR 0065)."""
+    def lookup(question: str, books=None):
+        return passage_hits(tenant_dsn, owner_id, books or [book_id], question, INDEX_ROWS,
                             settings=settings, embedder=embedder)
     return lookup
 

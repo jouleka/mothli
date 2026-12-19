@@ -7,6 +7,7 @@ retry overwrites them). ``book_id`` is content-derived (sha256 of the bytes), so
 same file maps to the same id and the catalog's uniqueness makes it a 409 — never a silent renumber
 of an existing store (D-A10)."""
 import hashlib
+import io
 import os
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, UploadFile
@@ -27,6 +28,7 @@ from app.ingest.manifest import (
 from app.ingest.segmentation.epub_segmenter import EpubDrmError
 from app.content_scope import chapter_numbers, is_content
 from app.reader_place import content_numbers
+from app.series import series_hint
 
 router = APIRouter(prefix="/api/books", tags=["books"])
 
@@ -88,6 +90,7 @@ def import_epub_blob(blob, *, filename, source, catalog, store, settings,
     try:
         catalog.add_book(
             book_id, title=title, author=author, source=source, file_hash=file_hash,
+            series_hint=series_hint(io.BytesIO(blob)),
         )
     except ValueError as e:                                  # same content already shelved
         raise HTTPException(409, f"book already imported as {book_id!r}") from e

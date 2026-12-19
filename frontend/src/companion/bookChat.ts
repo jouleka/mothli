@@ -529,7 +529,8 @@ export async function sendQuestion(
     }
     if (!isCurrentRequest()) return;
     // An offer to count skipped chapters belongs to this sitting, not to the saved conversation.
-    const { offers, ...shown } = result;
+    const { offers, earlier_passages: earlier, ...shown } = result;
+    if (earlier?.length) shown.passages = [...(shown.passages ?? []), ...earlier];
     const exchangeId = ports.ids.uuid();
     const now = ports.clock.now();
     ask.onOffers?.(exchangeId, offers);

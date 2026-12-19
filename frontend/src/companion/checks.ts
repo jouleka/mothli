@@ -70,13 +70,13 @@ export function exchangeShown(
 /** Locally kept answers carry ids only. Require the same assistant turn and every source
  * in the server's current view. Losing access, a reset or clearing history hides the answer. */
 export function checkedSavedReply<T extends { body: string; passageIds?: string[]; passages?: AnswerPassage[] }>(
-  reply: T, turns: BookTurn[], bookId: string,
+  reply: T, turns: BookTurn[], bookId: string, before?: (bookId: string) => unknown,
 ): (T & { passages?: AnswerPassage[] }) | null {
   if (reply.passageIds === undefined) return reply.passages ? null : reply;
   const ids = reply.passageIds;
   if (!Array.isArray(ids) || !ids.length || ids.length > 2) return null;
   const turn = turns.find(t => t.role === "assistant" && t.content === reply.body &&
-    t.passages?.length === ids.length && t.passages.every((p, i) => p.book_id === bookId && p.id === ids[i]));
+    t.passages?.length === ids.length && t.passages.every((p, i) => (p.book_id === bookId || before?.(p.book_id)) && p.id === ids[i]));
   return turn ? { ...reply, passages: turn.passages } : null;
 }
 

@@ -57,6 +57,12 @@ class TurnStore(OwnerBoundAdapter):
         values = (position_epoch, atom, offset, role, content, bool(reaction), request_id, record,
                   Jsonb(passage_refs) if passage_refs else None)
         with self._transaction() as conn:
+            # A reply still being written when a book it leaned on was removed is not kept.
+            if drew_on and len(conn.execute(
+                    """SELECT 1 FROM public.books WHERE owner_id=%s AND id=ANY(%s) AND deleted_at IS NULL
+                       ORDER BY id FOR SHARE""",
+                    (self._owner.value, [as_uuid(book) for book in drew_on])).fetchall()) < len(drew_on):
+                raise LookupError("unknown book")
             if book_id is None:
                 if incarnation != HOME:
                     raise ValueError("a turn of no book belongs to the home conversation")

@@ -151,11 +151,11 @@ def test_worker_screen_preserves_atomicity_full_review_frontier_and_separate_cha
             generation_calls.append(user)
             return _extraction(rejected=mode in {"reject_always", "gpt_rejects"}
                                or (mode == "reject_once" and len(generation_calls) == 1)), {"in": 11, "out": 3}
-        assert schema.__name__ == "ExtractionVerdict"
+        assert schema.__name__ in {"ExtractionVerdict", "LocatedExtractionVerdict"}
         review_calls.append(user)
         assert reviewed_source(user) == runtime.chapter["text"]
         return canned_grounding_verdict(user, unsupported_claims=["Swapped direction"]
-                                        if mode == "gpt_rejects" else []), {"in": 13, "out": 5}
+                                        if mode == "gpt_rejects" else [], schema=schema), {"in": 13, "out": 5}
     monkeypatch.setattr(runtime.client, "complete", complete)
     if mode == "budget":
         def exhausted(*args, **kwargs):

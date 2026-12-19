@@ -11,7 +11,7 @@ from test_home_conversation import ask as ask_home, book, cart, lamp, shelf as s
 from test_read_map import ask, line, map_env as map_env, read_page  # noqa: E402,F401
 
 from app import answer_passages
-from app.answer_passages import Evidence, candidates  # noqa: E402
+from app.answer_passages import Evidence, _shortlist, candidates  # noqa: E402
 from app.read_map import GAP  # noqa: E402
 
 
@@ -243,6 +243,13 @@ def test_a_line_is_confirmed_on_its_own_and_two_printed_together_can_say_one_thi
 def test_a_line_denying_it_of_the_person_named_is_no_source():
     assert found(pool("Darcy danced at the ball, but not with Elizabeth."),
                  "Darcy danced with Elizabeth at the ball.", kind="1") == ([], [])
+
+
+def test_a_clause_is_not_sourced_to_a_line_about_somebody_its_sentence_does_not_name():
+    items = pool("Lydia laughed. “Oh,” said Lydia, “I am not afraid; I am the youngest, and the tallest.”")
+    line = next(item for item in items if "tallest" in item.text)
+    assert _shortlist([line], "she is the tallest", "Lydia is brave, and she is the tallest.") == [line]
+    assert _shortlist([line], "she is the tallest", "Mary is the youngest, and she is the tallest.") == []
 
 
 def test_qualifiers_cut_by_retrieval_and_reversed_event_roles_are_ineligible():

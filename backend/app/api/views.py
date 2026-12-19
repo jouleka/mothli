@@ -595,7 +595,7 @@ def stored_conversation(
 ):
     """What was said and shown in this book and may be shown again, oldest first: see ``visible_turns``."""
     from app.read_frontier import current_snapshot
-    from app.read_map import prefix_map, read_snapshot, visible_turns
+    from app.read_map import prefix_map, read_snapshot, turn_records, visible_turns
     try:
         if settings.reader_read_map:
             point, _chapters, _state, _manifest, book, read_map = read_snapshot(
@@ -604,6 +604,7 @@ def stored_conversation(
             point = current_snapshot(book_id, catalog, settings, worker)[0]
             book, read_map = catalog.get_book(book_id), prefix_map(point["atom"], point["offset"])
         turns = visible_turns(book_id, book, read_map, catalog, point=point, limit=80)
+        points = turn_records(book_id, book, read_map, catalog, point, turns)[1]
     except LookupError as exc:
         raise HTTPException(404, "unknown book") from exc
     except (ValueError, RuntimeError) as exc:
@@ -611,7 +612,7 @@ def stored_conversation(
     return {"read_frontier": point, "turns": [
         {"role": turn["role"], "content": turn["content"], "atom": turn["atom"],
          "reaction": bool(turn["reaction"]), "created_at": turn["created_at"],
-         **turn_passages(turn, {str(book_id): point})} for turn in turns]}
+         **turn_passages(turn, points)} for turn in turns]}
 
 
 @router.delete("/conversation", status_code=204)

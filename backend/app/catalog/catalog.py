@@ -47,6 +47,16 @@ def _baseline_sql():
         return f.read()
 
 
+def gathered(rows):
+    """``[{series_id, name, revision, books: [{book_id, number}]}]`` from one row a book, in order."""
+    series = {}
+    for row in rows:
+        one = series.setdefault(str(row["series_id"]), {
+            "series_id": str(row["series_id"]), "name": row["name"], "revision": row["revision"], "books": []})
+        one["books"].append({"book_id": str(row["book_id"]), "number": row["number"]})
+    return list(series.values())
+
+
 class Catalog:
     def __init__(self, db_path, schema_version_default=1):
         os.makedirs(os.path.dirname(os.path.abspath(db_path)), exist_ok=True)
@@ -77,6 +87,8 @@ class Catalog:
                 self._conn.execute(
                     "UPDATE books SET incarnation=? WHERE book_id=?", (uuid.uuid4().hex, row["book_id"])
                 )
+            if "series_hint" not in columns:       # what the file says of its series (ADR 0065)
+                self._conn.execute("ALTER TABLE books ADD COLUMN series_hint TEXT")
             state_columns = {r[1] for r in self._conn.execute("PRAGMA table_info(reading_state)")}
             if "position_epoch" not in state_columns:
                 self._conn.execute(
@@ -133,7 +145,7 @@ class Catalog:
 
     # ---- shelf ------------------------------------------------------------
     def add_book(self, book_id, *, title, author=None, source=None, source_id=None,
-                 file_hash=None, cover_path=None, db_path=None, schema_version=None):
+                 file_hash=None, cover_path=None, db_path=None, schema_version=None, series_hint=None):
         """Add a book to the shelf + create its reading_state row (bookmark 0). Raises if the book_id
         already exists — a re-import yields a NEW book_id, never a duplicate (ADR D-A10)."""
         db_path = db_path or f"books/{book_id}/memory.db"
@@ -144,9 +156,10 @@ class Catalog:
                 # orphaned shelved book with no reading_state (catalog-review HIGH).
                 self._conn.execute(
                     "INSERT INTO books(book_id,title,author,source,source_id,file_hash,cover_path,"
-                    "db_path,schema_version,incarnation,added_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    "db_path,schema_version,incarnation,added_at,series_hint) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                     (book_id, title, author, source, source_id, file_hash, cover_path, db_path,
-                     schema_version, uuid.uuid4().hex, _now()))
+                     schema_version, uuid.uuid4().hex, _now(),
+                     json.dumps(series_hint) if series_hint else None))
                 self._conn.execute("INSERT INTO reading_state(book_id) VALUES (?)", (book_id,))
                 self._conn.commit()
             except sqlite3.IntegrityError as e:
@@ -217,13 +230,86 @@ class Catalog:
             self._conn.execute("DELETE FROM conversation_turns WHERE book_id=?", (book_id,))
             # Notes tied to this book can never be shown again; the others are about the reader.
             self._conn.execute("DELETE FROM recollections WHERE book_id=?", (book_id,))
+            # Nor can what was said of a later volume, or at home, leaning on it.
+            for table, which in (("conversation_turns", ""), ("recollections", " AND tied AND book_id IS NOT NULL")):
+                self._conn.execute(f"DELETE FROM {table} WHERE EXISTS "
+                                   f"(SELECT 1 FROM json_each(drew_on) WHERE key=?){which}", (book_id,))
             self._conn.execute("DELETE FROM recollection_cursors WHERE conversation=?", (book_id,))
             self._conn.execute("DELETE FROM read_ranges WHERE book_id=?", (book_id,))
             self._conn.execute("DELETE FROM skimmed_ranges WHERE book_id=?", (book_id,))
             self._conn.execute("DELETE FROM read_position WHERE book_id=?", (book_id,))
             self._conn.execute("DELETE FROM reading_state WHERE book_id=?", (book_id,))
             self._conn.execute("DELETE FROM books WHERE book_id=?", (book_id,))
+            self._drop_empty_series()
             self._conn.commit()
+
+    # ---- series (ADR 0065) --------------------------------------------------
+    def _drop_empty_series(self):
+        self._conn.execute("DELETE FROM series WHERE series_id NOT IN (SELECT series_id FROM series_books)")
+
+    def list_series(self):
+        with self._lock:
+            rows = self._conn.execute(
+                "SELECT series_id,name,revision,book_id,number FROM series JOIN series_books USING(series_id) "
+                "ORDER BY created_at,series_id,position").fetchall()
+        return gathered(rows)
+
+    def save_series(self, series_id, *, name, books, revision):
+        """Make a series (``series_id`` None) or replace one whole. ValueError when it, or one of its
+        books, is not as the reader last saw it."""
+        with self._lock, self._conn:
+            self._conn.execute("BEGIN IMMEDIATE")
+            if series_id is None:
+                series_id = uuid.uuid4().hex
+                self._conn.execute("INSERT INTO series(series_id,name,created_at) VALUES(?,?,?)",
+                                   (series_id, name, _now()))
+            elif not self._conn.execute(
+                    "UPDATE series SET name=?,revision=revision+1 WHERE series_id=? AND revision=?",
+                    (name, series_id, revision)).rowcount:
+                raise ValueError("series changed")
+            self._conn.execute("DELETE FROM series_books WHERE series_id=?", (series_id,))
+            try:
+                self._conn.executemany(
+                    "INSERT INTO series_books(book_id,series_id,position,number) VALUES(?,?,?,?)",
+                    [(book_id, series_id, at, number) for at, (book_id, number) in enumerate(books)])
+            except sqlite3.IntegrityError as exc:      # not on the shelf, or in another series
+                raise ValueError("a book is not free to join") from exc
+            # The reader has decided about these: what their files say is not offered again.
+            self._conn.executemany("UPDATE books SET series_hint=NULL WHERE book_id=?",
+                                   [(book_id,) for book_id, _number in books])
+        return series_id
+
+    def delete_series(self, series_id):
+        """Take the list apart. Its books, and all that was read of them, stay as they are."""
+        with self._lock, self._conn:
+            return bool(self._conn.execute("DELETE FROM series WHERE series_id=?", (series_id,)).rowcount)
+
+    def series_hints(self):
+        with self._lock:
+            rows = self._conn.execute(
+                "SELECT book_id,series_hint FROM books WHERE series_hint IS NOT NULL").fetchall()
+        return {row["book_id"]: json.loads(row["series_hint"]) for row in rows}
+
+    def clear_series_hints(self, book_ids):
+        with self._lock, self._conn:
+            self._conn.executemany("UPDATE books SET series_hint=NULL WHERE book_id=?",
+                                   [(book_id,) for book_id in book_ids])
+
+    def series_links(self, book_id):
+        with self._lock:
+            rows = self._conn.execute(
+                "SELECT entity_id,earlier_id,earlier_entity,same,atom FROM series_links WHERE book_id=?",
+                (book_id,)).fetchall()
+        return [{**row, "same": bool(row["same"])} for row in rows]
+
+    def set_series_link(self, book_id, entity_id, earlier_id, earlier_entity, *, same, atom, instead=()):
+        """Keep one word; ``instead``: the other ids the same entry has gone by, whose words it replaces."""
+        with self._lock, self._conn:
+            self._conn.executemany("DELETE FROM series_links WHERE book_id=? AND entity_id=? AND earlier_id=?",
+                                   [(book_id, one, earlier_id) for one in {entity_id, *map(str, instead)}])
+            if same is not None:
+                self._conn.execute("INSERT INTO series_links VALUES(?,?,?,?,?,?)",
+                                   (book_id, entity_id, earlier_id, earlier_entity, same, atom))
 
     # ---- reading state (monotonic high-water) -----------------------------
     def get_state(self, book_id):

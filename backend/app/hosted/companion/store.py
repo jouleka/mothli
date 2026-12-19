@@ -15,6 +15,7 @@ from app.hosted.companion.spend import SpendStore
 from app.hosted.companion.store_notes import NotesStore
 from app.hosted.companion.store_read_map import ReadMapStore
 from app.hosted.companion.store_recollections import RecollectionStore
+from app.hosted.companion.store_series import SeriesStore
 from app.hosted.companion.store_turns import TurnStore
 from app.hosted.storage import SourceObjectRef
 from app.hosted.tenant.models import OwnerId
@@ -289,7 +290,7 @@ class _ChapterSpendStore(SpendStore):
 
 # The combining line: each part adds its feature's methods here.
 class HostedCompanionCatalog(_BookStore, ReadMapStore, TurnStore, _ChapterSpendStore, NotesStore,
-                             RecollectionStore):
+                             RecollectionStore, SeriesStore):
     """The companion's catalog for one hosted reader. Construct per request or per job:
     ``HostedCompanionCatalog(dsn, owner_id)``."""
 

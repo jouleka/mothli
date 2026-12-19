@@ -113,9 +113,9 @@ export function ReaderMarks({
     const index = indexPassageTurns(check && verified?.scope === check ? verified.turns : []);
     return savedReplies.flatMap(reply => {
       const first = reply.passageIds?.[0];
-      return checkedSavedReply(reply, (first && index.get(first)) || [], sourceBook ?? "") ?? [];
+      return checkedSavedReply(reply, (first && index.get(first)) || [], sourceBook ?? "", sceneLookup?.earlier?.book) ?? [];
     });
-  }, [open, savedReplies, verified, check, sourceBook]);
+  }, [open, savedReplies, verified, check, sourceBook, sceneLookup?.earlier]);
   const visibleReplies = needle ? checked.filter(reply =>
     `${reply.question} ${reply.body}`.toLocaleLowerCase().includes(needle)) : checked;
   const rowScope = JSON.stringify([sourceBook, filter, needle]);

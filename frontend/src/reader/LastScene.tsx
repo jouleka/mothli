@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { EarlierVolumes } from "../series/Earlier";
 import type { Atlas, PencilMark, CharacterScene, EncounterChapter, EntityId, ReadAnchor } from "../api";
 
 export type LocatedScene = { fromAnswer?: boolean; label: string; scene: CharacterScene; cfi: string | null };
@@ -22,6 +23,8 @@ export type SceneLookup = {
   /** Stable during a same-chapter reflow. Data is always keyed by the exact scope. */
   navigationScope?: string;
   exploring?(active: boolean): void;
+  /** Who here was met in an earlier volume of the same series (ADR 0065). */
+  earlier?: EarlierVolumes;
   /** A saved or open passage was revoked. Invalidate both Notebook and chat. */
   onRevoked?(): void;
   atlas?(signal: AbortSignal, bookmark?: number, edit?: PencilMark): Promise<Atlas>;

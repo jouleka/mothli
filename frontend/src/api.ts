@@ -23,6 +23,7 @@ import {
 } from "./pwa/offline";
 import { MOTHLI_PLAN, noteMothliPlan } from "./ui/mothliStanding";
 import { AI_CONSENT_REQUIRED, noteAiConsentRequired } from "./ui/aiConsent";
+import type { Earlier, PersonHistory, Refresher, SeriesEdit, SeriesShelf } from "./series/model";
 import type {
   AskAnswer, BookTurn, ConversationMessage, HomeTurn, ReadFrontier, SelectionAction, SelectionAssistAnswer,
 } from "./companion/wire";
@@ -561,6 +562,34 @@ export const api = {
     fetch("/api/health/ai/check", { method: "POST", headers: csrfHeaders(), signal, cache: "no-store" })
       .then((r) => j<AiRuntime>(r)),
   books: () => fetch("/api/books").then((r) => j<Book[]>(r)),
+  // Books that belong together (ADR 0065). An older server has none of these routes.
+  series: () => unlessMissing("series", () => fetch("/api/series", { cache: "no-store" })).then((r) => j<SeriesShelf>(r)),
+  saveSeries: (id: string | null, body: SeriesEdit) =>
+    fetch(`/api/series${id ? `/${encodeURIComponent(id)}` : ""}`, {
+      method: id ? "PUT" : "POST", headers: { "content-type": "application/json", ...csrfHeaders() }, body: JSON.stringify(body),
+    }).then((r) => j<SeriesShelf>(r)),
+  dissolveSeries: (id: string) =>
+    fetch(`/api/series/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() }).then((r) => j<void>(r)),
+  notTogether: (book_ids: string[]) =>
+    fetch("/api/series/not-together", {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() }, body: JSON.stringify({ book_ids }),
+    }).then((r) => j<void>(r)),
+  /** The volumes before this one, and who here was met there. */
+  earlier: (id: string, signal?: AbortSignal) =>
+    unlessMissing("earlier", () => fetch(`/api/books/${id}/earlier`, { signal, cache: "no-store" })).then((r) => j<Earlier>(r)),
+  refresher: (id: string, signal?: AbortSignal) =>
+    unlessMissing("refresher", () => fetch(`/api/books/${id}/refresher`, { signal, cache: "no-store" })).then((r) => j<Refresher>(r)),
+  personHistory: (id: string, entityId: EntityId, together: EntityId | null, signal?: AbortSignal) =>
+    fetch(`/api/books/${id}/earlier/${encodeURIComponent(String(entityId))}`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ together }), signal, cache: "no-store",
+    }).then((r) => j<PersonHistory>(r)),
+  /** The reader's word on a match; `same` null takes it back. */
+  samePerson: (id: string, entityId: EntityId, match: { book_id: string; entity_id: EntityId }, same: boolean | null) =>
+    fetch(`/api/books/${id}/earlier/${encodeURIComponent(String(entityId))}`, {
+      method: "PUT", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ book_id: match.book_id, entity_id: match.entity_id, same }),
+    }).then((r) => j<void>(r)),
   classics: (search: ClassicsSearch = {}) => {
     const params = new URLSearchParams();
     if (search.q) params.set("q", search.q);
@@ -937,10 +966,11 @@ export const api = {
     }
     return turns;
   },
-  answerPassage: (book: string, id: string, home: boolean, signal: AbortSignal) =>
+  /** `conversation`: the book whose chat the answer is in, when the passage is in an earlier volume. */
+  answerPassage: (book: string, id: string, home: boolean, signal: AbortSignal, conversation?: string) =>
     fetch(`/api/books/${encodeURIComponent(book)}/answer-passage`, {
       method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
-      cache: "no-store", body: JSON.stringify({ id, home }), signal,
+      cache: "no-store", body: JSON.stringify({ id, home, conversation }), signal,
     }).then(r => j<{ scene: CharacterScene }>(r)),
   bookConversation: (id: string) =>
     fetch(`/api/books/${id}/conversation`).then((r) => j<{ read_frontier?: ReadFrontier; turns: BookTurn[] }>(r)),

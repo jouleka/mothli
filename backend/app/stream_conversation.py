@@ -31,7 +31,7 @@ from app.ask import (MAX_SEMANTIC_HITS, AskRetrievalLimit, ConversationMessage, 
 from app.ask_context import complete_ask_context
 from app.ask_evidence import AskEvidenceError
 from app.book_cast import HONORIFICS
-from app.chapter_notes import note_passages, notes_block, select_notes, usable_notes
+from app.chapter_notes import NOTES_BUDGET, note_passages, notes_block, select_notes, usable_notes
 from app.conversation_jev import CONDITIONALITY, DECISION_LIMITS, FIT, POLICY, SAME_PERSON, SUPPORT
 from app.conversation_pipeline import compact_candidates
 from app.conversation_turns import classify_turn
@@ -50,6 +50,7 @@ from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
 from app.retrieval_passages import passage_windows, recent_reading
+from app.series import earlier_reading, series_line, volume_opening
 from app.unicode_text import fold_accents, normalize_text, proper_words, word_tokens
 
 VERSION = "stream-conversation-v1"
@@ -57,6 +58,7 @@ MAX_SENTENCES = 12          # a recap of the whole story needs room for its most
 MAX_SENTENCE_CHARS = 400
 MAX_PASSAGES = 10
 MAX_SECOND_LOOKS = 6
+EARLIER_PASSAGES = 5        # from the volumes before this one (ADR 0065)
 HISTORY_TURNS = 8
 ASKED_TURNS = 200           # how far back Mothli's own words are read for what it has already asked
 # The passage index (ADR 0060 section 7), used only when the caller hands over a lookup: at most
@@ -130,6 +132,17 @@ STREAM_SYSTEM = (
 # The same instructions with the one on what the reader has told Mothli before, used only for a
 # reply that is given such notes: every other reply's instructions are exactly STREAM_SYSTEM.
 STREAM_SYSTEM_REMEMBERING = STREAM_SYSTEM.replace(SPEAK_AS_A_FRIEND, RECOLLECTION_RULE + SPEAK_AS_A_FRIEND)
+# Added only for a reply inside a later volume that is given something of the earlier ones (ADR 0065).
+SERIES_RULE = (
+    "EARLIER BOOKS: this book belongs to a series, and the two of you read the books before it as far "
+    "as WHERE THE READER IS says. FROM EARLIER BOOKS gives pieces of them, each under the name of its "
+    "book; every other passage is from the book open now. Use both, and never blend them: when something "
+    "comes from an earlier book, say so in the same sentence, by its title or as 'back in the first book', "
+    "and tell it as past. Never carry an earlier state over as how things stand now unless the open book "
+    "says so too. If it happened in both, say what changed, and which book each part is from. When an "
+    "earlier book is not read to its end you know nothing of the rest of it: say how far you two got if "
+    "that is why you can't answer.\n")
+_LAST = "Output only the words of your reply."
 # A reply in conversation relays no instructions to carry out, so the check on an instruction's
 # dropped timing, recipient or purpose is replaced by the narrower one on a dropped condition.
 CHECKS = {**{name: value for name, value in FIT.items() if name != "omitted_qualification"},
@@ -473,7 +486,20 @@ def _orphaned(sentence, cut, context):
     cut = _LEAD_IN.sub("", cut, count=1)          # "In Meryton, Wickham lied." is about Wickham
     about = [] if re.match(r"(?:He|She|They|It)\b", cut) else names(cut)[:1]
     return bool(about and about[0] not in set(word_tokens(context)) and not names(sentence)
-                and not re.match(r"(?:I|We|You)\b", sentence) and not sentence.endswith("?"))
+                and not _between_us(sentence))
+
+
+_ASKED_SHARED = re.compile(r"\b(?:in common|alike|similar)\b", re.I)
+_SHARED = re.compile(r"\b(?:both|share|alike|similar|in common|each)\b", re.I)
+
+
+def _between_us(sentence):
+    """About the two talking, so it stands on its own."""
+    return bool(re.match(r"(?:I|We|You)\b", sentence)) or sentence.endswith("?")
+
+
+# What ``check`` returns, in place of True, for a sentence that says nothing of the book itself.
+ASIDE = "aside"
 
 
 def gate_sentences(deltas, check, safe, *, pool, context=""):
@@ -484,6 +510,9 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
     and runs here. A later sentence was judged assuming every earlier one stood, so once one is
     dropped the following ones are judged again against the sentences actually shown, and one
     that leant on it for who it is about (``context`` is the conversation so far) goes with it.
+    Two more go with it when nothing before them was kept: an ``ASIDE`` ("Small talk was really
+    earning its name." answers nobody once the dance it was about is gone), and what is true of one
+    person when the dropped sentence was the one on what both share, as asked.
     Yields ("sentence", text) and finally ("end", kept, dropped).
     """
     pending, kept, standing, buffer = deque(), [], [], ""
@@ -510,7 +539,9 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
             if earlier != tuple(kept) and (
                     ok or any(map(_NOT_YET.search, set(earlier) - set(kept)))):
                 ok = check(sentence, tuple(kept))
-            orphan = cut and _orphaned(sentence, cut, " ".join([context, *kept]))
+            orphan = cut and (_orphaned(sentence, cut, " ".join([context, *kept]))
+                              or not kept and not _between_us(sentence)
+                              and (ok == ASIDE or _ASKED_SHARED.search(context) and _SHARED.search(cut)))
             if ok and not orphan and safe(sentence):
                 kept.append(sentence)
                 cut = None
@@ -640,8 +671,9 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
                 return False
             if evidence:
                 evidence.told(sentence, answers)
+            standing = True if answers["book_assertion"]["noul"] >= .5 else ASIDE
             if sentence_cleared(answers):
-                return True
+                return standing
             if sentence_blocked(answers):
                 return False
         except JevUnavailable as exc:
@@ -649,7 +681,7 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
             return False
         except (AskEvidenceError, KeyError, TypeError):
             return False
-        return second_look(sentence, earlier)
+        return second_look(sentence, earlier) and standing
 
     return check, safe, outage
 
@@ -1023,11 +1055,19 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
     else:
         read_map = prefix_map(point["atom"], point["offset"])
         drew_on = book_record(book_id, book, {ch["ordinal"]: [(0, len(ch["text"]))] for ch in chapters})
+    # What this message may draw on from the volumes before this one, or None (ADR 0065). The turn is
+    # stored with what was read of those too, so it is shown only while all of it is still read.
     earlier = visible_turns(book_id, book, read_map, catalog, point=point, limit=ASKED_TURNS)
     history = [ConversationMessage(role=turn["role"], content=turn["content"][:2000], as_of_chapter=eff)
                for turn in earlier[-HISTORY_TURNS:]]
     question = conversation_question(body.question, history, eff)
     query = conversation_retrieval_question(body.question, history, eff)
+    past = (earlier_reading(catalog, settings, worker, book_id, body.question, query,
+                            "\n".join(ch["text"] for ch in chapters))
+            if settings.reader_read_map else None)
+    volumes = past[2] if past else []
+    drew_on = {**drew_on, **{item["book"]["book_id"]: [item["book"]["incarnation"], item["held"]]
+                             for item in volumes}}
     timings, calls, lock = {}, [], Lock()
     writer = conversation_writer(client, settings)
 
@@ -1052,7 +1092,11 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             public.update({k: original[k] for k in ("input_tokens", "output_tokens", "elapsed_ms", "phase")})
         return {"as_of_chapter": eff, "read_frontier": point, "insufficient_evidence": not sentences,
                 "claims": [{"text": s, "citation_ids": []} for s in sentences], "citations": [],
-                **public_passages(anchors),
+                **public_passages([a for a in anchors if a["book_id"] == book_id]),
+                # Of the volumes before this one, under their own name: an app from before series
+                # refuses a whole reply with another book's passage in it.
+                **({"earlier_passages": public_passages(back)["passages"]}
+                   if (back := [a for a in anchors if a["book_id"] != book_id]) else {}),
                 **({"status": "ahead"} if not sentences and (signals.get("ahead") or signals.get("unread_name")) else {}),
                 **({"offers": offers} if (offers := offers_for(sentences, place_now)) else {}),
                 "style": "prose", "stream": True, "dropped_sentences": dropped, "cost": cost,
@@ -1079,11 +1123,13 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
         failure, first_ms, shown, dropped = None, None, 0, 0
         lookup = index_report = index_ms = None
         try:
-            if not chapters:
+            if not chapters and not volumes:
                 yield {"type": "done", "answer": payload([])}
                 return
             permitted_text = "\n".join(ch["text"] for ch in chapters)
-            read_words = set(word_tokens(permitted_text))
+            read_text = "\n".join([permitted_text, *(ch["text"] for item in volumes for ch in item["chapters"]),
+                                   *(item["book"]["title"] for item in volumes), past[0]["name"] if past else ""])
+            read_words = set(word_tokens(read_text))
 
             def intent():
                 # Only decides which fixed line the reader sees if nothing could be shown: one
@@ -1117,7 +1163,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 if durable > 0 and mem.view(durable).characters():
                     identities = same_person_names(mem, durable, set(word_tokens(permitted_text)),
                                                    set(word_tokens(query, min_length=2)))
-            core, extra, identities, index_report = reply_sources(
+            core, extra, identities, index_report = ([], [], [], None) if not chapters else reply_sources(
                 body.question, query, book_id=book_id, chapters=chapters, held=read_map,
                 manifest=manifest, reach=reach, identities=identities,
                 permitted_text=permitted_text,
@@ -1144,6 +1190,28 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 note_asked(place_now, said_before(earlier))
                 place = place_line(place_now[0])
                 fixed += ["Where the reader is: " + place, "How this app works: " + APP_HELP]
+            back = []
+            if volumes:
+                # As at home: passages of each volume under its name, those that answer first.
+                from app.home_conversation import book_evidence, indexed_passages, matching_passages
+                place = " ".join([place, series_line(*past[:2], book, volumes)])
+                fixed[0] = "Where the reader is: " + place
+                each = max(2, EARLIER_PASSAGES // len(volumes))
+                near = []
+                if find_passages is not None:       # by meaning too, as in the open book
+                    near, _outcome = _index_rows(partial(
+                        find_passages, body.question, [item["book"]["book_id"] for item in volumes]))
+                worded = zip_longest(*([(n, passage) for passage in matching_passages(
+                    item, query, body.question, limit=2 * each)] for n, item in enumerate(volumes)))
+                told = most_telling(
+                    list(dict.fromkeys([*indexed_passages(volumes, near),
+                                        *(pair for turn in worded for pair in turn if pair)]))[:TELLING_BATCH],
+                    body.question, query,
+                    lambda s, q: jev_run(s, q, "stream-series-telling", timeout_seconds=TELLING_SECONDS))
+                found = [book_evidence(
+                    item, query, settings, catalog, matching=[p for of, p in told if of == n][:each],
+                    notes_budget=NOTES_BUDGET // (2 * len(volumes))) for n, item in enumerate(volumes)]
+                back = [passage for turn in zip_longest(*found) for passage in turn if passage]
             # What the reader has told Mothli before, within a fixed budget whatever is stored.
             # A note tied to a book is given only while what was read when the reader said it
             # is still read, by the rule earlier turns follow. The checker gets the same lines,
@@ -1165,6 +1233,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             # Fewer passages can only make a check stricter, never looser. The writer is given
             # exactly the passages its checker is given, or it would write sentences that are cut.
             ranked = ([(s, " ".join(s["text"].split())) for s in core]
+                      + [([passage], passage) for passage in back]
                       + list(zip(notes, note_passages(notes), strict=True))
                       + [(s, " ".join(s["text"].split())) for s in extra])
             fitted = iter(fit_passages(fixed, [text for _, text in ranked],
@@ -1172,28 +1241,51 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             # ``fit_passages`` keeps ``ranked`` in order and skips a passage only when it is too
             # large for what is left, so its kept passages are found by walking the two in step.
             kept, following = set(), next(fitted, None)
+            from_back = []
             for item, text in ranked:
                 if text == following:
                     kept.add(id(item))
+                    if isinstance(item, list):
+                        from_back += item
                     following = next(fitted, None)
             sources = [s for s in core + extra if id(s) in kept]
             notes = [n for n in notes if id(n) in kept]
             if _IDENTITY_CUE.search(body.question):
                 sources = [complete_introduction(s, asked_names, chapters, drew_on[book_id][1], point)
                            for s in sources]
-            passages = [" ".join(s["text"].split()) for s in sources] + note_passages(notes) + fixed
+            passages = [" ".join(s["text"].split()) for s in sources] + from_back + note_passages(notes) + fixed
             # Manually marked chapters can exist before the reader has opened a page.
             # At frontier zero a link would put the whole reply beyond the client's boundary.
-            evidence = Evidence(candidates(book, point, chapters, drew_on[book_id][1], manifest, sources)
-                                if eff else (), question=body.question,
+            titles = [normalize_text(title) for title in (book["title"], *(v["book"]["title"] for v in volumes))]
+            evidence = Evidence([*(candidates(book, point, chapters, drew_on[book_id][1], manifest, sources)
+                                   if eff else ()),
+                                 *(candidate for v in volumes if titles.count(normalize_text(v["book"]["title"])) == 1
+                                   for candidate in candidates(
+                                       v["book"], v["point"], v["chapters"], v["held"], v["manifest"],
+                                       [source for label, source in v.get("originals", {}).items()
+                                        if source and label in from_back]))], question=body.question,
+                                opening=volume_opening(past[1], volumes) if past else None,
                                 run=lambda s, q: jev_run(s, q, "stream-passage"))
             check, safe, outage = sentence_checks(
                 book_id=book_id, evidence=evidence, catalog=catalog, store=store, settings=settings, writer=writer,
                 jev_run=jev_run, note=note, passages_for=lambda sentence: passages, question=question,
-                identities=identities, read_text=permitted_text, sources=sources,
+                identities=identities, read_text=read_text,
+                sources=[*sources, *({"text": passage} for passage in from_back)],
                 durable=lambda mem: min(state["bookmark"], state["ingest_progress"],
                                         read_through,
                                         mem.completion_frontier(manifest["atoms"])))
+            if volumes:
+                # Each earlier volume's own check too: a name further on in a book not finished.
+                gates = [safe, *(sentence_checks(
+                    book_id=v["book"]["book_id"], catalog=catalog, store=store, settings=settings, writer=writer,
+                    jev_run=jev_run, note=note, passages_for=lambda sentence: passages, question=question,
+                    identities=(), read_text=read_text,
+                    durable=lambda mem, v=v: min(v["state"]["read_through"], v["state"]["ingest_progress"],
+                                                 mem.completion_frontier(v["manifest"]["atoms"])))[1]
+                                 for v in volumes)]
+
+                def safe(sentence):
+                    return all(gate(sentence) for gate in gates)
 
             # The writer is told the last chapter read to its end: one only begun, or only turned
             # to (its heading read), is not completed. Never more than ``reach``, which stays the
@@ -1203,6 +1295,9 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             prompt = ask_prompt(question, sources, frontier=completed).removesuffix(PROMPT_END)
             if not sources:
                 prompt += "(none found for this message)"
+            if from_back:
+                prompt += ("\n\nFROM EARLIER BOOKS (read together; each piece names its book):\n\n"
+                           + "\n\n".join(from_back))
             if notes:
                 prompt += "\n\n" + notes_block(notes)
             if place is not None:
@@ -1216,9 +1311,10 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
             if again:
                 prompt += "\n\n" + again
             prompt += "\n\nReply to the reader now."
+            instructions = STREAM_SYSTEM_REMEMBERING if remembered else STREAM_SYSTEM
             for event in write_and_gate(catalog=catalog, settings=settings, writer=writer, book_id=book_id,
-                                        system=(STREAM_SYSTEM_REMEMBERING if remembered
-                                                else Reusable(STREAM_SYSTEM)),
+                                        system=(instructions.replace(_LAST, SERIES_RULE + _LAST) if volumes
+                                                else instructions if remembered else Reusable(instructions)),
                                         prompt=prompt, check=check, safe=safe, note=note,
                                         context=query):
                 if event[0] == "sentence":
@@ -1231,7 +1327,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                     _, kept, dropped = event
                     if not kept and outage:
                         raise outage.error()
-                    anchors.extend(evidence.anchors())
+                    anchors.extend(sorted(evidence.anchors(), key=lambda a: a["book_id"] != book_id))
                     # A link must resolve on the first tap. The intent check also decides the
                     # reader's reaction flag, immutable once written. On a slow classification
                     # prefer an ordinary reply to holding the stream open or losing a reaction.

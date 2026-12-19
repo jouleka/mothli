@@ -50,6 +50,10 @@ GATED = {
     ("POST", "/api/books/{book_id}/mentions"),
     ("POST", "/api/books/{book_id}/atlas"),
     ("POST", "/api/books/{book_id}/atlas/personal"),
+    # ADR 0065: what is remembered of the earlier volumes of a series.
+    ("GET", "/api/books/{book_id}/earlier"), ("GET", "/api/books/{book_id}/refresher"),
+    ("POST", "/api/books/{book_id}/earlier/{entity_id}"),
+    ("PUT", "/api/books/{book_id}/earlier/{entity_id}"),
     ("GET", "/api/books/{book_id}/notes"),
     ("GET", "/api/books/{book_id}/ingest"),
     ("POST", "/api/reader/ask/stream"),
@@ -92,6 +96,9 @@ NOT_GATED = {
     ("GET", "/api/history/{entry_id}/marks"),
     ("POST", "/api/history/upload"), ("PUT", "/api/history/{entry_id}/book"),
     ("DELETE", "/api/history/{entry_id}"), ("DELETE", "/api/history"),
+    # ADR 0065: which books belong together is the reader's own shelf work.
+    ("GET", "/api/series"), ("POST", "/api/series"), ("PUT", "/api/series/{series_id}"),
+    ("DELETE", "/api/series/{series_id}"), ("POST", "/api/series/not-together"),
     ("POST", "/api/account/delete"), ("POST", "/api/account/keep"), ("GET", "/api/account/export"),
     ("GET", "/api/billing/plan"),
     # The public pages' read (ADR 0045 step 8): signed out, nothing of any reader's.
@@ -285,6 +292,11 @@ def requests_for(book: str = BOOK) -> list[tuple[str, str, dict | None]]:
         ("POST", f"/api/books/{book}/mentions",
          {"anchor": {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place",
                      "position_epoch": 0}, "query": "Mara"}),
+        ("GET", f"/api/books/{book}/earlier", None),
+        ("GET", f"/api/books/{book}/refresher", None),
+        ("POST", f"/api/books/{book}/earlier/{uuid.uuid4()}", {}),
+        ("PUT", f"/api/books/{book}/earlier/{uuid.uuid4()}",
+         {"book_id": str(uuid.uuid4()), "entity_id": str(uuid.uuid4()), "same": True}),
         ("GET", f"/api/books/{book}/notes?bookmark=3", None),
         ("GET", f"/api/books/{book}/ingest", None),
         ("POST", "/api/reader/ask/stream", {"question": "What next?"}),
