@@ -186,6 +186,8 @@ def a_full_book(client, tokens, app, readers, label: str, monkeypatch=None) -> t
     window = Window(record["incarnation"], _state["position_epoch"], 1, 40,
                     {1: [(0, 40)]}, 1, mapped=True)
     catalog.atlas_entries(book, window, (str(uuid.uuid4()), "", 0, {"note": "My theory"}))
+    catalog.save_series(None, name="The Lamps", books=[(book, 1)], revision=0)
+    catalog.set_series_link(book, str(uuid.uuid4()), book, "somebody", same=True, atom=1)
     tied = kept([("taste", TIED)])
     tied[0].update(tied=True, book_id=book, drew_on=read)
     leant = kept([("about", LEANT)])

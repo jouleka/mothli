@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { Atlas, EntityId, PencilMark, StoryEntity } from "../api";
 import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
+import { EarlierHistory, EarlierNote } from "../series/Earlier";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { blank, failure, indexAtlas, type Branch, type World, type useAtlas } from "./atlasModel";
@@ -159,6 +160,13 @@ function Tree({ focus, branches, world, inspect, visit, list }: {
   </div>;
 }
 
+/** Both were met in the same earlier volume, and neither match is only a guess. */
+const metBefore = (earlier: SceneLookup["earlier"], ...pair: EntityId[]) => {
+  const [first, second] = pair.map((id) => (earlier?.of(id) ?? [])
+    .filter((match) => match.how === "name" || match.how === "reader").map((match) => match.book_id));
+  return first?.some((book) => second.includes(book));
+};
+
 type Mode = "map" | "find" | "add" | "edit" | "hidden" | "detail";
 export function Connections({ lookup, current, start, chapterName, exit, editing }: {
   lookup: SceneLookup; current: ReturnType<typeof useAtlas>; start: EntityId | null;
@@ -303,6 +311,8 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
             {!inPast && <button onClick={edit}>{mark?.hidden ? "Edit or restore" : "My take"}</button>}
             <button onClick={() => visit(target.entity_id)}>Explore {target.name} <Icon name="arrowRight" size={16} /></button>
           </div>
+          {!inPast && !mark?.hidden && metBefore(lookup.earlier, focus.entity_id, target.entity_id) && <EarlierHistory
+            key={JSON.stringify([id, other])} id={focus.entity_id} together={target.entity_id} earlier={lookup.earlier!} label="Before this book" />}
         </> : <>
           <div className="ink-bar ink-tools">
             <button onClick={() => move("find")}><Icon name="search" size={16} /> Find</button>
@@ -318,6 +328,7 @@ export function Connections({ lookup, current, start, chapterName, exit, editing
             <small>{kindOf(focus)} · First seen in {chapter(focus.first_seen)}</small>
             {!mark?.hidden && focus.note && <p>{focus.note}</p>}
           </div>
+          {!inPast && !mark?.hidden && <EarlierNote key={String(focus.entity_id)} id={focus.entity_id} earlier={lookup.earlier} />}
           <Tree key={JSON.stringify([id, at, activeKind, offset])} focus={focus} world={world}
             branches={filtered.slice(offset, offset + PAGE)} visit={visit} inspect={next => move("detail", next)} list={list} />
           {!filtered.length && <p>{activeKind ? "No matches." : "No visible connections at this point."}</p>}

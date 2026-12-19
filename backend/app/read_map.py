@@ -336,6 +336,18 @@ def current_exchanges(turns, points):
     return [t for t in turns if t.get("request_id") not in hidden]
 
 
+def turn_records(book_id, book, held, catalog, point, turns):
+    """``(read maps, places)`` these turns are checked against: the book's own and, only when one of them
+    leaned on another, those of the volumes before it in its series as it is now (ADR 0065). A turn
+    from a book no longer before this one is therefore not shown, and is again if it comes back."""
+    read, points = book_record(book_id, book, held), {book_id: point}
+    if any(set(turn["drew_on"] or ()) - {book_id} for turn in turns):
+        from app.series import earlier_records
+        others, places = earlier_records(catalog, book_id)
+        read, points = {**others, **read}, {**places, **points}
+    return read, points
+
+
 def visible_turns(book_id, book, held, catalog, *, point, limit, reactions=False):
     """One book's stored turns that may be said and shown again, oldest first; ``limit`` keeps the latest.
 
@@ -345,8 +357,8 @@ def visible_turns(book_id, book, held, catalog, *, point, limit, reactions=False
     read this" hide the turns written from that text, wherever the reader was when they asked;
     reading it again brings them back, except links from an earlier pass.
     """
-    read = book_record(book_id, book, held)
     turns = catalog.get_turns(book_id, incarnation=book["incarnation"])
-    return [turn for turn in current_exchanges(turns, {book_id: point})
+    read, points = turn_records(book_id, book, held, catalog, point, turns)
+    return [turn for turn in current_exchanges(turns, points)
             if (not reactions or turn["reaction"]) and turn["drew_on"]
             and book_id in turn["drew_on"] and written_from_read(turn, read)][-limit:]

@@ -138,6 +138,9 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "bookmarks",
         "audit_events",
         "atlas_entries",
+        "series",
+        "series_books",
+        "series_links",
         "chapter_notes",
         "recollections",
         "recollection_cursors",
@@ -775,7 +778,7 @@ def _kept_rows(conn) -> dict:
                                     " - 'cache_write_tokens' FROM cost_ledger"
                                     " AS entry ORDER BY owner_id, id").fetchall()} | {
         "books": conn.execute("SELECT to_jsonb(book) - 'split_hash' - 'edition_of' "
-                              "- 'no_holder_since' "
+                              "- 'no_holder_since' - 'series_hint' "
                               "FROM books AS book ORDER BY owner_id, id").fetchall()} | {
         "jobs": conn.execute("SELECT owner_id, id, book_id, kind, state, idempotency_key "
                              "FROM jobs ORDER BY id").fetchall()}

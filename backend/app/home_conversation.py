@@ -16,6 +16,7 @@ a note tied to a book, and nothing at all for a reply that has no notes.
 from itertools import zip_longest
 import json
 import logging
+import re
 from threading import Lock
 from time import perf_counter
 from uuid import uuid4
@@ -36,11 +37,11 @@ from app.home_suggestions import suggested_in, suggestion_line, suggestions
 from app.llm.client import ProviderUnavailable
 from app.llm.jev import JevUnavailable
 from app.match_keys import title_key
-from app.read_map import current_exchanges, read_snapshot, skimmed_chapters, written_from_read
+from app.read_map import GAP, current_exchanges, read_snapshot, read_window, skimmed_chapters, written_from_read
 from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content_numbers, note_asked,
                               offers_for, place_line)
 from app.recollections import RECOLLECTION_RULE, recall, recollection_block, recollection_passage
-from app.retrieval_passages import passage_windows, recent_reading
+from app.retrieval_passages import normalize_source, passage_windows, recent_reading
 from app.unicode_text import normalize_text, word_tokens
 from app.stream_conversation import (ASKED_TURNS, HISTORY_TURNS, INDEX_ROWS, MAX_PASSAGES,
                                      TELLING_SECONDS, check_room, conversation_writer, fit_passages,
@@ -212,13 +213,42 @@ def read_passages(item, query, *, limit):
         query, bookmark=max(chapter["ordinal"] for chapter in chapters), chapters=chapters,
         read_chapter=texts.get, semantic_hits=[], atoms=atoms, candidate_pool=True, prefer_recent=False,
         known_names=[]))[:limit]
+    prose = {chapter["ordinal"]: normalize_source(chapter["text"]) for chapter in chapters} if item.get("from") else {}
     return _labelled(item, [(source["ordinal"], source.get("title") or f"chapter {source['ordinal']}",
-                             " ".join(source["text"].split()))
+                             _to_its_end(" ".join(source["text"].split()), prose.get(source["ordinal"], "")))
                             for source in found])
 
 
+def indexed_passages(items, rows, *, limit=6):
+    """The passage index's rows (closest first) as passages of ``items``, each ``(its place in items,
+    passage)``: cut from the read text only, as ``with_index_hits`` does for the open book."""
+    places = {item["book"]["book_id"]: at for at, item in enumerate(items)}
+    found = []
+    for book_id, atom, start, end in rows or ():
+        at = places.get(str(book_id))
+        item = items[at] if at is not None else None
+        text = item and read_window(item["chapters"], item["held"], atom, start, end)
+        if not text:
+            continue
+        chapter = next(ch for ch in item["chapters"] if ch["ordinal"] == atom)
+        found.append((at, *_labelled(item, [(atom, chapter.get("title") or f"chapter {atom}", _to_its_end(
+            " ".join(text.split()), normalize_source(chapter["text"])))])))
+        if len(found) == limit:
+            break
+    return found
+
+
+def _to_its_end(text, prose):
+    """``text`` with the rest of its last sentence, when the read prose has it close by: half a
+    sentence is never shown as the page a reply came from."""
+    at = prose.find(text)
+    rest = prose[at + len(text):at + len(text) + 300] if at >= 0 else ""
+    end = None if re.search(r"[.!?][\"”’')]*$", text) else re.search(r"[.!?][\"”’')]*(?=\s|$)", rest)
+    return text + rest[:end.end()] if end and GAP.strip() not in rest[:end.end()] else text
+
+
 def _labelled(item, passages):
-    name = f"From “{item['book']['title']}”"
+    name = item.get("from") or f"From “{item['book']['title']}”"
     # Keep provenance beside the prompt; never parse an untrusted title to recover a book.
     labels = []
     originals = item.setdefault("originals", {})
@@ -277,7 +307,7 @@ def book_evidence(item, query, settings, catalog, *, matching, notes_budget, lat
         labelled = list(dict.fromkeys([*_labelled(
             item, [(last["ordinal"], last.get("title") or f"chapter {last['ordinal']}", text)
                    for text in windows[-2 if latest else -1:]]), *labelled]))
-    name = f"From “{book['title']}”"
+    name = item.get("from") or f"From “{book['title']}”"
     if settings.reader_story_notes:
         notes = select_notes(usable_notes(book["book_id"], chapters, catalog), query, budget=notes_budget)
         labelled += [f"{name}, your reading notes on {note['title']}: " + " ".join(note["sentences"])

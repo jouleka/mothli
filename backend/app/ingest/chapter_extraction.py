@@ -29,6 +29,7 @@ from app.ingest.extraction.schema import Extraction
 from app.ingest.extraction.validation import (
     ExtractionGroundingRejected,
     merge_reviewed_extractions,
+    review_and_keep_supported,
     review_and_trim_extraction,
     review_extraction,
 )
@@ -349,7 +350,10 @@ class ChapterExtraction:
                                               + f["text"][:180] for f in issues[:4]],
                                 )
 
-                        review = review_and_trim_extraction if trim else review_extraction
+                        # The last pass keeps what its review supports: one refused detail
+                        # would otherwise cost the reader the whole chapter.
+                        review = (review_and_keep_supported if repair
+                                  else review_and_trim_extraction if trim else review_extraction)
                         reviewed = review(
                             chunk, validated, roster, complete=reviewed_complete,
                             max_output_tokens=self._settings.cost_max_output_tokens_per_call,
@@ -358,7 +362,7 @@ class ChapterExtraction:
                             screen=(screen_extraction if getattr(self._settings, "jev_extraction_enabled", False)
                                     and getattr(self._client, "jev", None) is not None else None),
                         )
-                        if trim:
+                        if repair or trim:
                             # The trimmed payload is what was cleared, and so what is merged.
                             validated, clearance = reviewed.extraction, reviewed.clearance
                             self._note("cleared", ordinal=ordinal, repair=repair,

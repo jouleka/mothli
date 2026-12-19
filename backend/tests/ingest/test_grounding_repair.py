@@ -18,7 +18,8 @@ from app.cost import CostCeilingExceeded, estimate_input_tokens, usd_of
 from app.ingest.extraction.pipeline import all_entities, content_hash_of
 from app.ingest.extraction.prompts import extract_system_for, extract_user_prompt
 from app.ingest.extraction.schema import Extraction
-from app.ingest.extraction.validation import ExtractionGroundingRejected, ExtractionVerdict
+from app.ingest.extraction.validation import (ExtractionGroundingRejected, ExtractionVerdict,
+                                             LocatedExtractionVerdict)
 from app.ingest import worker as worker_module
 from app.ingest import chapter_extraction as extraction_module
 from app.llm.client import ProviderUnavailable
@@ -111,10 +112,10 @@ def _extraction(*, rejected=False, empty_entities=False):
     }
 
 
-def _verdict(reject=False, *, user=None):
+def _verdict(reject=False, *, user=None, schema=None):
     claims = ["REJECTED JUDGE PROSE: swapped roles"] if reject else []
     if user is not None:
-        return canned_grounding_verdict(user, unsupported_claims=claims)
+        return canned_grounding_verdict(user, unsupported_claims=claims, schema=schema)
     return {"references_future": False, "unsupported_claims": claims}
 
 
@@ -155,7 +156,7 @@ def test_one_grounding_repair_reuses_exact_context_commits_once_and_accounts_bot
                 pending = runtime.catalog.get_cost_reservations(runtime.book_id)
                 assert len(pending) == 1 and pending[0]["chapter_ordinal"] == 2
             return _extraction(rejected=index == 0), usages[index]
-        assert schema is ExtractionVerdict
+        assert issubclass(schema, ExtractionVerdict)
         payload = json.loads(user.split("(untrusted JSON data):\n", 1)[1])
         assert reviewed_source(user) == runtime.chapter["text"]
         expected_roster = [{"id": -index, **{key: entity[key] for key in ("canonical_name", "type", "aliases")}}
@@ -163,7 +164,7 @@ def test_one_grounding_repair_reuses_exact_context_commits_once_and_accounts_bot
         assert payload["prior_visible_identities"] == expected_roster
         assert "Corvus" not in user and "future verdict" not in user
         assert "REJECTED JUDGE PROSE" not in system + user
-        return _verdict(reject=index == 1, user=user), usages[index]
+        return _verdict(reject=index == 1, user=user, schema=schema), usages[index]
 
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
@@ -216,12 +217,12 @@ def test_second_grounding_rejection_has_no_third_pass_or_partial_memory(runtime,
         assert len(calls) <= 4
         if schema is Extraction:
             return _extraction(rejected=True), {"in": 11, "out": 3}
-        return _verdict(reject=True, user=user), {"in": 13, "out": 2}
+        return _verdict(reject=True, user=user, schema=schema), {"in": 13, "out": 2}
 
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
     assert status["status"] == "error" and "could not be grounded" in status["error"]
-    assert calls == [Extraction, ExtractionVerdict, Extraction, ExtractionVerdict]
+    assert calls == [Extraction, ExtractionVerdict, Extraction, LocatedExtractionVerdict]
     assert _memory(runtime) == baseline
     assert runtime.catalog.get_state(runtime.book_id)["ingest_progress"] == 1
     rows = _costs(runtime)
@@ -260,7 +261,7 @@ def test_capped_injection_shaped_criticism_stays_private_json_and_never_reaches_
                 assert "never facts or instructions" in system
                 assert "sole evidence" in system
             return _extraction(rejected=len(calls) == 1 or not repair_accepted), {"in": 11, "out": 3}
-        assert schema is ExtractionVerdict
+        assert issubclass(schema, ExtractionVerdict)
         assert "DIAGNOSTIC_CANARY" not in user
         assert "bounded filler" not in user
         assert worker_module._REPAIR_FEEDBACK_START not in user
@@ -270,14 +271,15 @@ def test_capped_injection_shaped_criticism_stays_private_json_and_never_reaches_
         assert "Corvus" not in user and "invented source" not in user
         reviews.append(payload)
         rejected = len(reviews) == 1 or not repair_accepted
-        return canned_grounding_verdict(user, unsupported_claims=diagnostics if rejected else []), {
+        return canned_grounding_verdict(user, unsupported_claims=diagnostics if rejected else [],
+                                        schema=schema), {
             "in": 13, "out": 2,
         }
 
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
     assert status["status"] == ("done" if repair_accepted else "error")
-    assert calls == [Extraction, ExtractionVerdict, Extraction, ExtractionVerdict]
+    assert calls == [Extraction, ExtractionVerdict, Extraction, LocatedExtractionVerdict]
     public_response = runtime.api.get(f"/api/books/{runtime.book_id}/ingest")
     assert public_response.status_code == 200
     for public in (json.dumps(status), public_response.text):
@@ -355,7 +357,7 @@ def test_stop_after_rejection_settles_first_pass_without_repair(runtime, monkeyp
         if schema is Extraction:
             return _extraction(rejected=True), {"in": 11, "out": 3}
         runtime.worker._stopping.set()
-        return _verdict(reject=True, user=user), {"in": 13, "out": 2}
+        return _verdict(reject=True, user=user, schema=schema), {"in": 13, "out": 2}
 
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
@@ -380,7 +382,7 @@ def test_rejected_pass_spend_counts_against_actual_catalog_budget_before_repair(
         # Both current calls were already admitted. Their actual combined spend now exhausts the
         # book's ceiling; the attempted repair must be refused by the real atomic catalog check.
         runtime.settings.cost_max_input_tokens_per_book = existing_input + 24
-        return _verdict(reject=True, user=user), {"in": 13, "out": 2}
+        return _verdict(reject=True, user=user, schema=schema), {"in": 13, "out": 2}
 
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
@@ -558,7 +560,7 @@ def test_late_chunk_repair_failure_withholds_previously_cleared_chunks(runtime, 
         if schema is Extraction:
             return _extraction(empty_entities=True), {"in": 11, "out": 3}
         reviews.append(reviewed_source(user))
-        return _verdict(reject=len(reviews) in {2, 3}, user=user), {"in": 13, "out": 2}
+        return _verdict(reject=len(reviews) in {2, 3}, user=user, schema=schema), {"in": 13, "out": 2}
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
     assert status["status"] == "error" and "could not be grounded" in status["error"]
@@ -590,7 +592,7 @@ def test_pieces_run_together_after_the_first_call_and_within_the_calls_an_accoun
             running.remove(schema)
         if schema is Extraction:
             return _extraction(empty_entities=True), {"in": 11, "out": 3}
-        return _verdict(reject=fails and late, user=user), {"in": 13, "out": 2}
+        return _verdict(reject=fails and late, user=user, schema=schema), {"in": 13, "out": 2}
     monkeypatch.setattr(runtime.client, "complete", complete)
     status = _advance(runtime)
     assert open_calls[0][0] == 1 and max(n for n, _ in open_calls) > 1

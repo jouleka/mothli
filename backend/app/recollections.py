@@ -219,9 +219,14 @@ def recall(catalog, *, read, book_id, query, other_books=True, budget=PROMPT_BUD
 
     ``read`` is what is read now of the book in hand (for the home chat, of every book). With
     ``other_books`` the read maps of the other books a tied note names are looked up; without,
-    such a note cannot be shown to be read and is left out.
+    such a note cannot be shown to be read and is left out. Inside a volume of a series, a note tied
+    to one that comes after it, or drawing on one, is left out too (ADR 0065).
     """
-    held = catalog.get_recollections()
+    from app.series import later_ids
+
+    later = later_ids(catalog, book_id) if book_id is not None else set()
+    held = [r for r in catalog.get_recollections()
+            if not (r["tied"] and {r["book_id"], *(r["drew_on"] or ())} & later)]
     if not held:
         return []
     titles = {book["book_id"]: book["title"] for book in catalog.list_books()}

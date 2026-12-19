@@ -61,6 +61,7 @@ from app.hosted.tenant.grants import purge_column_grants, purge_grants
 from app.hosted.tenant.models import OwnerId
 from app.hosted.tenant.repository import PostgresTenantRepository
 from app.ingest.extraction.chapter_text import segment_for_ingest, split_hash_of
+from app.ingest.extraction.validation import ExtractionVerdict
 from app.main import create_app
 from app.memory_views import graph_payload, notes_payload
 from tests.api._epub import epub_ncx
@@ -170,7 +171,7 @@ class Writer:
         part = int(re.search(r" in part (\d+)\.", user)[1])
         self.calls.append((schema.__name__, part))
         usage = {"in": 120, "out": 60}
-        if schema.__name__ == "ExtractionVerdict":
+        if issubclass(schema, ExtractionVerdict):        # or the last review's located one
             return canned_grounding_verdict(user, references_future=part in self.reject), usage
         assert schema.__name__ == "Extraction", schema.__name__
         return extraction_of(part), usage

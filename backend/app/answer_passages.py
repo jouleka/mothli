@@ -56,6 +56,8 @@ class PassageRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
     id: PassageId
     home: bool
+    # The volume whose chat the link is in, when this book is one of those before it (ADR 0065).
+    conversation: Annotated[str, Field(min_length=1, max_length=64)] | None = None
 
 
 class SavedPassages(BaseModel):
@@ -83,6 +85,9 @@ _TENTATIVE = re.compile(r"\b(?:I(?:['’]d)? (?:read|think|take|suspect|wonder|s
 # Where one sentence holds two facts: each half may have its own line in the book.
 _JOINT = re.compile(r"[,;:—–]\s+(?:(?:and|but|though|although|while|yet|so)\s+)?|"
                     r"\s+(?:and|but|though|although|while)\s+(?=(?:he|she|they|it|[^\W\d_a-z])\b)")
+_PRONOUN = re.compile(r"\b(?:he|she|him|her|his|hers|they|them|their)\b", re.I)
+# A name that does not open its sentence: "But" and "This" there are nobody.
+_INNER_NAME = re.compile(r"(?:(?<=[\w,] )|(?<=\bMr\. )|(?<=\bMrs\. ))[^\W\d_a-z]\w{2,}")
 _CONDITION = re.compile(r"(?:if|unless|because|when|whenever|until)\b", re.I)
 
 
@@ -213,6 +218,9 @@ def _shortlist(pool, claim, sentence):
     # "Later, he…": the capital only opens the sentence when the book prints the word without one.
     if (opening := _WORD.search(claim)) and any(opening[0].casefold() in item.detail for item in pool):
         names -= {opening[0].casefold()}
+    # "Mary is the youngest, and she is the tallest": a clause's "she" is somebody its sentence names.
+    told = (set() if names or claim == sentence or not _PRONOUN.search(claim)
+            else {word.casefold() for word in source_facts([{"text": sentence}])["characters"]})
     quotes = [_printed(next(part for part in match if part)).rstrip(".,;:!?")
               for match in _QUOTED.findall(claim)]
     # "In chapter 18, Denny says" is where the line must be, not a figure it must contain. A clause
@@ -243,6 +251,9 @@ def _shortlist(pool, claim, sentence):
             continue
         # source_facts carries only visible surface forms. The event-role gate needs ids.
         facts = source_facts(cited)
+        others = {word.casefold() for word in _INNER_NAME.findall(item.text)} - HONORIFICS.keys()
+        if told and others and told.isdisjoint(others):
+            continue            # the line is about, or said by, somebody else
         entities = [{"entity_id": i, "canonical_name": name}
                     for i, name in enumerate(dict.fromkeys(facts["characters"]))]
         if unsupported_event_bindings(claim, {**facts, "_entities": entities}):
@@ -259,8 +270,9 @@ def _score(value):
 class Evidence:
     """One reply's passages. Judged only for sentences already shown, beside the rest of the
     stream, so a link can be late or missing but never delays or removes a sentence."""
-    def __init__(self, pool, *, run=None, question="", limit=30_000):
+    def __init__(self, pool, *, run=None, question="", limit=30_000, opening=None):
         self.pool, self.run, self.question, self.limit = list(pool), run, question, limit
+        self.opening = opening or (lambda sentence: (sentence, None))     # ``series.volume_opening``
         self.pairs = list(_pairs(self.pool))
         self.claims, self.shown, self.jobs = set(), [], []
         # One worker: the writer, the intent check, four sentence checks and the re-check after a
@@ -281,7 +293,10 @@ class Evidence:
 
     def find(self, sentence, reply):
         """``(line, claim, kind)`` for the sentence or else a clause of it, or None."""
-        for claim, pool in ((claim, pool) for claim in _parts(sentence) for pool in (self.pool, self.pairs)):
+        sentence, meant = self.opening(sentence)
+        pools = [[item for item in pool if meant is None or item.book_id in meant]
+                 for pool in (self.pool, self.pairs)]
+        for claim, pool in ((claim, pool) for claim in _parts(sentence) for pool in pools):
             lines = _shortlist(pool, claim, sentence)
             if not lines:
                 continue
@@ -356,6 +371,7 @@ def resolve(book_id, body, catalog, settings, worker):
     """Look up an opaque reference in the owner's conversation and reverify it on every open.
     No page reports, no progress writes, no model calls. A fresh pass revokes even identical text."""
     from app.home_conversation import HOME
+    from app.series import earlier_ids
 
     home = isinstance(body, PassageRequest) and body.home
     state, book, manifest, chapters = source_state(book_id, catalog, settings, worker)
@@ -371,8 +387,16 @@ def resolve(book_id, body, catalog, settings, worker):
         point, _ = snapshot(book_id, state, book, manifest, chapters,
                             catalog.get_conversation_frontier(book_id))
         held = prefix_map(point["atom"], point["offset"])
-    turns = (catalog.get_turns(None, incarnation=HOME) if home
-             else catalog.get_turns(book_id, incarnation=book["incarnation"]))
+    asked_in = None if home else getattr(body, "conversation", None) or book_id
+    if asked_in not in (None, book_id):
+        # Only while this book is still before that one in their series.
+        later = catalog.get_book(asked_in)
+        if not later or book_id not in earlier_ids(catalog, asked_in):
+            raise LookupError
+        turns = catalog.get_turns(asked_in, incarnation=later["incarnation"])
+    else:
+        turns = (catalog.get_turns(None, incarnation=HOME) if home
+                 else catalog.get_turns(book_id, incarnation=book["incarnation"]))
     numbers = content_numbers(manifest)
     texts = {}
 
@@ -406,8 +430,10 @@ def resolve(book_id, body, catalog, settings, worker):
             continue
         # Same full visibility check as home_turns/visible_turns, without opening
         # unrelated EPUBs or initializing another book's read map on a preview.
-        if home:
-            for other in turn["drew_on"].keys() - {book_id}:
+        if others := turn["drew_on"].keys() - {book_id}:
+            if not home and not others <= earlier_ids(catalog, asked_in) | {asked_in}:
+                continue
+            for other in others:
                 record = catalog.get_book(other)
                 if not record:
                     raise LookupError
@@ -423,7 +449,8 @@ def resolve(book_id, body, catalog, settings, worker):
                 not current_passage(ref, points.get(ref["book_id"])) for ref in refs):
             continue
         if isinstance(body, SavedPassages):
-            if all(locate(turn, ref) for ref in refs):
+            # A link into an earlier volume is read against its source when it is opened, there.
+            if all(ref["book_id"] != book_id or locate(turn, ref) for ref in refs):
                 saved.append({"role": "assistant", "atom": turn["atom"], "content": turn["content"],
                               "created_at": turn["created_at"], **public_passages(refs)})
         elif location := locate(turn, match):

@@ -20,7 +20,8 @@ from app.ingest.extraction.chapter_text import segment_for_ingest
 from app.ingest.extraction.pipeline import all_entities
 from app.ingest.extraction.prompts import extract_system_for, extract_user_prompt
 from app.ingest.extraction.schema import Extraction
-from app.ingest.extraction.validation import ExtractionVerdict, LocatedExtractionVerdict
+from app.ingest.extraction.validation import (ExtractionGroundingRejected, ExtractionVerdict,
+                                             LocatedExtractionVerdict)
 from app.ingest.manifest import source_epub_path
 from app.llm.client import LLMClient
 from app.llm.versioning import ModelMigrationRequired
@@ -93,13 +94,14 @@ def extraction_value(with_events=True):
     }
 
 
-def verdict(user, *, paths=(), claims=(), future=False):
+def verdict(user, *, paths=(), claims=(), future=False, segments=None):
     value = canned_grounding_verdict(user, unsupported_claims=claims, references_future=future)
     by_id = {field["id"]: field for field in review_payload(user)["fields"]}
     for audit in value["field_audits"]:
         if by_id[audit["field_id"]]["path"] in paths:
             for assertion in audit["assertions"]:
-                assertion.update(support="unsupported", source_ids=[])
+                if segments is None or assertion["segment_id"] in segments:
+                    assertion.update(support="unsupported", source_ids=[])
     return value
 
 
@@ -257,7 +259,8 @@ def test_a_trimmed_state_leaves_the_earlier_chapters_state_current(library, monk
 @pytest.mark.parametrize("setting", [None, False])
 def test_with_trimming_off_calls_and_prompts_are_todays(library, monkeypatch, setting):
     """Today's sequence, built here independently of the code: extraction, review, the repair
-    extraction (same prompt, the fixed repair instruction, the criticism), review."""
+    extraction (same prompt, the fixed repair instruction, the criticism), and its review, which
+    locates its claims (the last pass keeps what is supported)."""
     book_id, chapters = library.add_book()
     client, calls = scripted(library, monkeypatch, [{"paths": {"/events/0/summary"}}])
     settings = library.settings if setting is None else library.settings.model_copy(
@@ -268,7 +271,8 @@ def test_with_trimming_off_calls_and_prompts_are_todays(library, monkeypatch, se
     system = extract_system_for(book_type, language)
     prompt = extract_user_prompt(chapters[0]["title"], [], chapters[0]["text"],
                                  book_type=book_type, content_language=language)
-    assert [call[0] for call in calls] == [Extraction, ExtractionVerdict, Extraction, ExtractionVerdict]
+    assert [call[0] for call in calls] == [
+        Extraction, ExtractionVerdict, Extraction, LocatedExtractionVerdict]
     assert calls[0][1:] == (system, prompt)
     assert calls[2][1] == system + "\n\n" + extraction_module._GROUNDING_REPAIR_INSTRUCTION
     flagged_text = extraction_value()["events"][0]["summary"]
@@ -278,6 +282,73 @@ def test_with_trimming_off_calls_and_prompts_are_todays(library, monkeypatch, se
     assert calls[1][2] == calls[3][2]                             # the same review prompt
     with library.memory.book(book_id) as mem:
         assert len(mem._audit_all("events")) == 1
+
+
+# ---- the last pass keeps what its review supports -----------------------------------------------
+
+def last_pass(library, monkeypatch, change, *flags):
+    """Chapter 1 refused once, written again as ``change`` makes it, reviewed with ``flags``."""
+    book_id, chapters = library.add_book()
+    client, calls = scripted(library, monkeypatch, [{"paths": {"/chapter_summary"}}, *flags])
+    value = extraction_value()
+    change(value)
+    monkeypatch.setitem(globals(), "extraction_value", lambda: value)
+    ingest(library, client, library.settings, book_id, chapters, 1)
+    asked = [[field["path"] for field in review_payload(user)["fields"]]
+             for schema, _system, user in calls if schema is not Extraction]
+    return book_id, calls, asked
+
+
+def two_sentences(value):
+    value["chapter_summary"] = "Mr. Aldric fell asleep; he snored. Aldric handed the lantern to Berenice."
+
+
+def test_a_refused_sentence_is_left_out_and_the_rest_reviewed_again(library, monkeypatch):
+    book_id, calls, asked = last_pass(library, monkeypatch, two_sentences,
+                                      {"paths": {"/chapter_summary"}, "segments": (1, 2)})
+    assert [call[0] for call in calls] == [Extraction, ExtractionVerdict, Extraction,
+                                           LocatedExtractionVerdict, ExtractionVerdict]
+    assert asked[2] == ["/chapter_summary"]                     # what changed, and only that
+    with library.memory.book(book_id) as mem:
+        assert [row["summary"] for row in mem._audit_all("chapter_summaries")] == [
+            "Aldric handed the lantern to Berenice."]
+        assert len(mem._audit_all("events")) == 1
+    assert library.catalog.get_cost_reservations(book_id) == []
+
+
+def test_a_refused_other_name_goes_alone_and_a_refused_person_with_what_names_them(
+        library, monkeypatch):
+    def named(value):
+        value["entities"][0]["aliases"] = ["Berenice's smith"]
+    book_id, _calls, asked = last_pass(
+        library, monkeypatch, named,
+        {"paths": {"/entities/0/identity", "/entities/1/identity"}})
+    assert asked[2] == ["/entities/0/identity"]
+    with library.memory.book(book_id) as mem:
+        assert [row["canonical_name"] for row in mem._audit_all("entities")] == ["Aldric"]
+        assert mem._audit_all("aliases") == [] and mem._audit_all("events") == []
+
+
+def test_a_batch_that_saw_the_future_is_reviewed_again_whole(library, monkeypatch):
+    _book, _calls, asked = last_pass(
+        library, monkeypatch, lambda _value: None,
+        {"paths": {"/events/0/summary"}, "future": True})
+    assert asked[2] == [path for path in asked[1] if not path.startswith("/events/")]
+
+
+@pytest.mark.parametrize("flags", [
+    [{"paths": {"/chapter_summary"}}],                                        # no sentence left
+    [{"claims": [{"field_id": None, "claim": "About no field."}]}],
+    [{"future": True}],
+    [{"paths": {"/chapter_summary"}, "segments": (1, 2)}, {"paths": {"/chapter_summary"}}],
+])
+def test_the_last_pass_publishes_nothing_its_review_did_not_support(library, monkeypatch, flags):
+    with pytest.raises(ExtractionGroundingRejected):
+        last_pass(library, monkeypatch, two_sentences, *flags)
+    [book_id] = [book["book_id"] for book in library.catalog.list_books()]
+    with library.memory.book(book_id) as mem:
+        assert mem._audit_all("chapters") == [] and mem._audit_all("entities") == []
+    assert library.catalog.get_cost_reservations(book_id) == []
 
 
 # ---- a model per step ------------------------------------------------------------------------

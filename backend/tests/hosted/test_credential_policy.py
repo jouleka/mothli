@@ -149,6 +149,15 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/books/{book_id}/mentions"): WRITE,
     ("POST", "/api/books/{book_id}/atlas"): WRITE,
     ("POST", "/api/books/{book_id}/atlas/personal"): WRITE,
+    ("GET", "/api/books/{book_id}/earlier"): READ,
+    ("GET", "/api/books/{book_id}/refresher"): READ,
+    ("POST", "/api/books/{book_id}/earlier/{entity_id}"): WRITE,
+    ("PUT", "/api/books/{book_id}/earlier/{entity_id}"): WRITE,
+    ("GET", "/api/series"): READ,
+    ("POST", "/api/series"): WRITE,
+    ("PUT", "/api/series/{series_id}"): WRITE,
+    ("DELETE", "/api/series/{series_id}"): WRITE,
+    ("POST", "/api/series/not-together"): WRITE,
     ("GET", "/api/books/{book_id}/notes"): READ,
     ("GET", "/api/books/{book_id}/ingest"): READ,
     ("POST", "/api/reader/ask/stream"): WRITE,
@@ -222,6 +231,7 @@ PROBATION_OPEN = frozenset({
     ("POST", "/api/books/{book_id}/character/{entity_id}/encounters"),
     ("POST", "/api/books/{book_id}/mentions"),
     ("POST", "/api/books/{book_id}/atlas"),  # read only, editing stays shut
+    ("POST", "/api/books/{book_id}/earlier/{entity_id}"),   # read only as well (ADR 0065)
     ("PUT", "/api/consent/ai"),                              # "no" only, never "yes"
     ("POST", "/api/auth/logout"),
     ("POST", "/api/auth/identities/{identity_id}/not-mine"),  # its own way only

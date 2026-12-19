@@ -228,3 +228,31 @@ CREATE TABLE IF NOT EXISTS atlas_entries (
   fields TEXT NOT NULL,
   PRIMARY KEY (book_id, incarnation, position_epoch, first_id, second_id, atom, source_offset, revision)
 );
+
+-- A series (ADR 0065): the reader's own list of books in reading order. A book is in one at most.
+-- ``number`` is the book's number in it, NULL for a side story.
+CREATE TABLE IF NOT EXISTS series (
+  series_id  TEXT PRIMARY KEY,
+  name       TEXT NOT NULL,
+  revision   INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS series_books (
+  book_id   TEXT PRIMARY KEY REFERENCES books(book_id) ON DELETE CASCADE,
+  series_id TEXT NOT NULL REFERENCES series(series_id) ON DELETE CASCADE,
+  position  INTEGER NOT NULL,
+  number    INTEGER
+);
+
+-- The reader's word that somebody in a book is, or is not, the one met in an earlier volume, and
+-- the chapter they were at when they gave it.
+CREATE TABLE IF NOT EXISTS series_links (
+  book_id        TEXT NOT NULL REFERENCES books(book_id) ON DELETE CASCADE,
+  entity_id      TEXT NOT NULL,
+  earlier_id     TEXT NOT NULL REFERENCES books(book_id) ON DELETE CASCADE,
+  earlier_entity TEXT NOT NULL,
+  same           INTEGER NOT NULL,
+  atom           INTEGER NOT NULL,
+  PRIMARY KEY (book_id, entity_id, earlier_id)
+);

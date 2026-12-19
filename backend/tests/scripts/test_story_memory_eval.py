@@ -58,16 +58,16 @@ def test_every_arm_and_both_measurements_run_on_the_stub(book, tmp_path, scripte
     assert {arm for arm, _ordinal in rows} == set(script.ARMS)
     assert len(rows) == 6 * len(script.ARMS)
 
-    failed = rows[("today", 2)]         # flagged twice: one regeneration, then the chapter fails
-    assert failed["status"] == "failed" and failed["regenerated"]
-    assert (failed["extraction_calls"], failed["review_calls"]) == (2, 2)
-    assert failed["extraction"] is None
+    kept = rows[("today", 2)]           # flagged twice: one regeneration, then only the detail goes
+    assert kept["status"] == "regenerated" and kept["regenerated"]
+    assert (kept["extraction_calls"], kept["review_calls"]) == (2, 2)
+    assert kept["trimmed"] == ["/events/0/summary"] and kept["extraction"]["events"] == []
     for arm in ("trim", "cheap-extract", "cheap-review", "cheap-both"):
         trimmed = rows[(arm, 2)]
         assert trimmed["status"] == "trimmed" and trimmed["trimmed"] == ["/events/0/summary"]
         assert (trimmed["extraction_calls"], trimmed["review_calls"]) == (1, 1)
         assert trimmed["extraction"]["events"] == []
-    assert rows[("today", 3)]["status"] == "cleared"        # the book went on after the failure
+    assert rows[("today", 3)]["status"] == "cleared"        # the book went on
     assert rows[("today", 3)]["counts"]["events"] == 1
 
     models = {arm: (rows[(arm, 1)]["purposes"]["extraction"]["models"],
@@ -87,7 +87,8 @@ def test_every_arm_and_both_measurements_run_on_the_stub(book, tmp_path, scripte
     planted = saved["planted"]
     assert {row["kind"] for row in planted} == set(script.KINDS)
     assert {row["reviewer"] for row in planted} == {"today", "gpt-6-luna"}
-    assert all(row["caught"] is False for row in planted)      # the stub flags nothing planted
+    # The stub flags nothing planted, but for the chapter whose first event it always flags.
+    assert not any(row["caught"] for row in planted if row["ordinal"] != 2)
     negation = next(row for row in planted if row["kind"] == "negation")
     assert "was not at the forge" in json.dumps(negation["altered"])
     assert {row["reviewer"] for row in saved["false_alarms"]} == {"today", "gpt-6-luna"}
@@ -97,7 +98,7 @@ def test_every_arm_and_both_measurements_run_on_the_stub(book, tmp_path, scripte
         sum(purpose["usd"] for purpose in purposes.values()))
 
     printed = capsys.readouterr().out
-    assert "| cheap-both | 6 | 6 | 0 |" in printed and "| today | 6 | 5 | 1 |" in printed
+    assert "| cheap-both | 6 | 6 | 0 |" in printed and "| today | 6 | 6 | 0 |" in printed
     assert "| gpt-6-luna |" in printed
     for text in ("Aldric", "Berenice", "forge", MARKED):
         assert text not in printed                           # no book text in the table

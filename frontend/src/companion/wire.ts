@@ -30,7 +30,9 @@ export type ReadSkipped = { book_id: string; title: string; atoms: number[]; cha
 export type SuggestedBook = { classic_id: string; title: string; author: string };
 export type AskAnswer = {
   as_of_chapter: number; insufficient_evidence: boolean; claims: AskClaim[];
-  citations: AskCitation[]; passages?: AnswerPassage[]; cost: AskCost | null;
+  citations: AskCitation[]; passages?: AnswerPassage[];
+  /** Of the volumes before this book in its series; the conversation joins them to `passages`. */
+  earlier_passages?: AnswerPassage[]; cost: AskCost | null;
   /** Present only when the reply said Mothli was not with the reader for some chapters. */
   offers?: ReadSkipped[];
   /** Home conversation only: books the reply suggested that the reader can add to the shelf. */
