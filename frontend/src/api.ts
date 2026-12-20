@@ -1,3 +1,5 @@
+import type { CharacterScene, Reminder } from "./companion/reminder";
+export type { CharacterScene } from "./companion/reminder";
 /** The backend client (ADR 0007 D-A11 routes). The client NEVER computes the spoiler frontier —
  * it reports (cfi, offset) and renders whatever the clamped server routes return. */
 
@@ -142,6 +144,7 @@ export type Manifest = {
   content_count?: number;
 };
 export type Position = {
+  read_gap_seconds?: number | null;
   bookmark: number; cfi: string | null; ingest_progress?: number; position_epoch: number; atoms?: number;
   /** With the read map: the chapter the reader is in now (1-based), 0 when nothing is read. */
   place_chapter?: number;
@@ -149,6 +152,7 @@ export type Position = {
   position_version?: number; last_opened_at?: string; updated_at?: string; queued?: boolean;
 };
 export type PutPosition = {
+  read_gap_seconds?: number | null;
   bookmark: number; current_chapter: number; chapter_progress: number; position_epoch: number;
   cfi?: string | null; completed_chapter?: number; current_offset?: number;
   high_water_offset?: number; position_version?: number; applied?: boolean; conflict?: string | null;
@@ -163,10 +167,6 @@ export type CatchMeUp = {
   // cast = the bookmark-bounded names the recap renders as clickable name affordances (LIT-29/30)
   recap: string | null; now: string | null; as_of_chapter: number;
   cast_size: number; open_threads: number; cast: CastMember[]; cached: boolean;
-};
-export type CharacterScene = {
-  atom: number; quote: string; prefix: string; name: string; href: string; files: string[];
-  full_page: boolean; before: string; after: string;
 };
 /** How much of each chapter the reader has read, 0 to 1. */
 export type ReadMap = { chapters: { atom: number; read: number }[] };
@@ -868,6 +868,11 @@ export const api = {
   // bookmark is optional: omitted = the current frontier; set = the scrubber's past point (LIT-15).
   // Either way the server CLAMPS to the high-water — the client never widens its own frontier.
   catchMeUp: requestRecap,
+  reminder: (id: string, place: ReadAnchor | { position_epoch: number; bookmark: number }, signal: AbortSignal) =>
+    fetch(`/api/books/${id}/reminder`, {
+      method: "POST", headers: { "Content-Type": "application/json", ...csrfHeaders() }, body: JSON.stringify(place),
+      signal, cache: "no-store",
+    }).then(r => j<Reminder>(r)),
   readFrontier: (id: string, anchor?: ReadAnchor) => fetch(`/api/books/${id}/read-frontier`, anchor ? {
     method: "PUT", headers: { "content-type": "application/json", ...csrfHeaders() }, body: JSON.stringify(anchor),
   } : {}).then((r) => j<ReadFrontier>(r)),

@@ -487,6 +487,12 @@ def test_a_notebook_with_broken_nesting_or_script_keeps_only_its_passages():
         ("first passage", "Location 1783", 1783), ("second passage", "Location 2001", 2001)]
 
 
+def test_plain_nested_tags_do_not_end_a_notebook_part_early():
+    html = ('<div class="bookTitle">Before <div><b>inside</b></div> after</div>'
+            '<div>outside</div><div class="authors">Author</div>')
+    assert parse(html).books[0]["title"] == "Before inside after"
+
+
 def test_the_highlight_fingerprint_ignores_case_and_spacing():
     assert fingerprint("It is  a Truth", None) == fingerprint("it is a truth", "")
     assert fingerprint("It is a truth", "a note") != fingerprint("It is a truth", None)

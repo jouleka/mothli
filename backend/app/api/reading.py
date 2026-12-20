@@ -214,11 +214,15 @@ def get_position(book_id: str, catalog=Depends(get_catalog), store=Depends(get_s
     st = catalog.get_state(book_id)
     progress = min(st["ingest_progress"], durable)
     # With the read map: the chapter the reader is in, which can be far past the chapter counter.
-    place = (catalog.get_read_position(book_id, incarnation=catalog.get_book(book_id)["incarnation"])
-             if settings.reader_read_map else None)
+    place = gap = None
+    if settings.reader_read_map:
+        incarnation = catalog.get_book(book_id)["incarnation"]
+        place = catalog.get_read_position(book_id, incarnation=incarnation)
+        if place and place[0]:
+            gap = catalog.read_gap_seconds(book_id, incarnation=incarnation)
     return {"bookmark": st["bookmark"], "cfi": st["cfi"], "ingest_progress": progress,
             "position_epoch": st["position_epoch"], "atoms": len(manifest["atoms"]),
-            "place_chapter": place[0] if place else 0}
+            "place_chapter": place[0] if place else 0, "read_gap_seconds": gap}
 
 
 @router.put("/position", dependencies=[Depends(book_lifecycle)])

@@ -953,6 +953,16 @@ class _Notebook(HTMLParser):
             self.parts.append((kind, " ".join("".join(words).split()), coloured))
             self._open = None
 
+    # Outside a part, plain formatting tags have no effect. Avoid parsing attributes
+    # for each one in a long run. Leave partial tags, script/style and all nesting
+    # inside a part to HTMLParser.
+    _formatting = re.compile(r"<(?:b|i|u|em|strong|span|div|p|br)>")
+
+    def parse_starttag(self, i):
+        if self._open is None and (tag := self._formatting.match(self.rawdata, i)):
+            return tag.end()
+        return super().parse_starttag(i)
+
     def handle_starttag(self, tag, attrs):
         if tag in ("script", "style"):
             self._hidden += 1

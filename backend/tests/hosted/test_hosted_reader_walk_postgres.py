@@ -107,3 +107,19 @@ def test_the_manifest_has_the_local_shape_and_shows_the_title_of_a_chapter_being
     manifest = client.get(f"/api/books/{book}/manifest", headers=as_reader(library_app, "a")).json()
     assert [atom["title"] for atom in manifest["atoms"]] == ["Part 1", "Part 2", ""]
     assert [atom["content_role"] for atom in manifest["atoms"]] == ["content", "content", None]
+
+
+def test_shared_file_chapter_reopens_at_its_fragment_without_a_saved_cfi(library_app):
+    from tests.ingest.extraction.test_split_file_books import _gutenberg_like
+
+    client = library_app[0]
+    book = upload(library_app, "a", _gutenberg_like()).json()["book_id"]
+    base = f"/api/books/{book}"
+    assert client.put(f"{base}/read-chapters", headers=as_reader(library_app, "a"),
+                      json={"atoms": [1], "read": True}).status_code == 200
+    pos = client.get(f"{base}/position", headers=as_reader(library_app, "a")).json()
+    assert pos["cfi"] is None and pos["bookmark"] == 1
+    manifest = client.get(f"{base}/manifest", headers=as_reader(library_app, "a")).json()
+    assert manifest["mode"] == "anchor-driven"
+    assert manifest["atoms"][pos["bookmark"]]["href"] == "f0.html#c2"
+    assert manifest["atoms"][2]["title"] == ""

@@ -64,6 +64,8 @@ export interface ReaderApi {
   manifest(id: string): Promise<Manifest>;
   books(): Promise<Book[]>;
   position(id: string): Promise<Position>;
+  /** A cached landing still needs the version-checked write that reconciles a missed GET. */
+  needsPositionConfirmation?(id: string): boolean;
   readerPreferences(id: string): Promise<unknown>;
   putReaderPreferences(id: string, preferences: Omit<ReaderPreferences, "preference_version">): Promise<unknown>;
   readerMarks(id: string): Promise<ReaderMarks>;

@@ -25,6 +25,7 @@ export function Sheet({ title, busy = false, className = "", onClose, children }
     for (const { element } of behind) element.inert = true;
     heading.current?.focus({ preventScroll: true });
     const onKeyDown = (event: KeyboardEvent) => {
+      if (root.current?.inert) return; // A nested volume reminder owns the keys.
       // The page behind has its own keys (the reader turns pages on arrows): none reach it.
       event.stopPropagation();
       if (event.key === "Escape") {

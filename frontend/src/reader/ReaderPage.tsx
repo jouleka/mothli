@@ -18,6 +18,8 @@ import {
 } from "../api";
 import { storedPanelWidth } from "./PanelResize";
 import { AskTheBook, type AskSession, type CompanionSeed, type CompanionTab } from "./AskTheBook";
+import { ReturnNote, ReturnSheet } from "./ReturnNote";
+import type { ReturnMoment } from "../companion/reminder";
 import { MothCorner, WelcomeBackCard, type CornerNote } from "./MothMoments";
 import { crossedMilestone, milestoneLine, readingStreak, recordReadingDay, streakName, unlockCast } from "../journey/journey";
 import { useCycle } from "../ui/useCycle";
@@ -373,7 +375,12 @@ export function ReaderPage({
   const { welcomeBack, dismiss, forget } = useWelcomeBack(
     bookId,
     pos?.bookmark ?? null,
+    undefined, readingState.openingGap, readingState.openingGap === undefined ? undefined : pos?.position_epoch,
   );
+  const [returning, setReturning] = useState<{
+    scope: string; moment: ReturnMoment; place: Parameters<typeof api.reminder>[1];
+  } | null>(null);
+  const [reminderLimit, setReminderLimit] = useState<number | null>(null);
 
   // Open the book (and close it again): `ReaderSession.open`. Hosted mode is read when the book
   // opens, as before.
@@ -640,6 +647,7 @@ export function ReaderPage({
   const closeWorkspace = () => {
     unInertGrid();
     setAskOpen(false);
+    setReminderLimit(null);
     dismiss();
     workspaceTriggerRef.current?.focus();
   };
@@ -673,7 +681,8 @@ export function ReaderPage({
   // Reading shortcuts: arrows turn the page, "/" opens Mothli, "n" opens the Notebook.
   shortcutRef.current = (event) => {
     if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
-    if (pendingJump || startOverOpen || modalOpen) return;
+    if (pendingJump || startOverOpen || modalOpen || returning || reminding) return;
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") dismiss();
     if (event.key === "ArrowRight") engine.next();
     else if (event.key === "ArrowLeft") engine.prev();
     else if (event.key === "/" && pos && chat) {
@@ -721,11 +730,11 @@ export function ReaderPage({
   const sceneScope = JSON.stringify([bookId, offlineOwner, readingPass, currentAnchor?.cfi, readVersion, visible]);
   useEffect(() => { setScenePage(null); }, [sceneScope]);
   useEffect(() => {
-    if (!scenePage && !exploring) return;
+    if (!scenePage && !exploring && !returning) return;
     const pages = session.pagesRead;
     pages?.pause();
     return () => pages?.resume();
-  }, [scenePage, exploring, session]);
+  }, [scenePage, exploring, session, returning]);
   // Everything is asked from the page the reader is on; nothing past it is shown, whatever comes.
   const readPlace = (at?: ReadAnchor) => {
     const before = at ?? pageAnchorNow("start");
@@ -741,17 +750,48 @@ export function ReaderPage({
     return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, sceneAnchor(scene), signal) };
   };
   // The volumes before this one, when it is in a series: a reader who pays has them in every card.
-  const remembers = chat && (hosted ? mothliPaying : !mothliEnded);
+  const remembers = chat && !mothliEnded && (!hosted || mothliPaying);
+  const canReturn = remembers && readingState.openingGap !== undefined;
+  const returnScope = JSON.stringify([sceneScope, currentAtom, canReturn, pos?.bookmark]);
+  useEffect(() => {
+    const clear = () => setReturning(null);
+    window.addEventListener("offline", clear);
+    window.addEventListener("pagehide", clear);
+    return () => {
+      window.removeEventListener("offline", clear);
+      window.removeEventListener("pagehide", clear);
+    };
+  }, []);
+  // Invalidate on a new page, pass, read map, entitlement or owner. The open receipt
+  // is rendered only for its exact scope, including before effect cleanup.
+  useEffect(() => {
+    setReturning(previous => previous?.scope === returnScope ? previous : null);
+  }, [returnScope]);
+  const catchUp = (moment: ReturnMoment) => {
+    if (!canReturn || !readerReady || !pos) return;
+    // A question can confirm the visible page. A reminder must never do that.
+    const place = pageAnchorNow("start") ?? {
+      position_epoch: readingPass, bookmark: Math.min(currentAtom, pos.bookmark),
+    };
+    if (askOpen) closeWorkspace();
+    dismiss();
+    setReturning({ scope: returnScope, moment, place });
+  };
+  const resume = () => {
+    dismiss();
+    setReturning(null);
+    requestAnimationFrame(() => gridRef.current?.querySelector<HTMLElement>("#main")?.focus());
+  };
   const earlier = useEarlier(bookId, JSON.stringify([offlineOwner, readingPass, readerBookmark, memoryRefresh, readVersion, askOpen]),
     remembers && pos != null);
   // None of the book's own chapters finished: a cover and a title page are behind at once.
   const unbegun = !!manifest && !!pos && chaptersFinished(manifest.atoms, pos.bookmark) === 0;
-  const sequelUnopened = !!earlier && unbegun;
+  const sequelUnopened = !!earlier && unbegun && readingState.openingGap == null && remembers;
   const refresher = useRefresher(bookId, sequelUnopened);
   const reminder = refresher && sequelUnopened && worthOffering(refresher) ? refresher : null;
   const offering = !!reminder && !offerAnswered;
   // Nobody is "back in" a sequel they have not begun: the reminder is its welcome, once.
-  const welcomed = unbegun && (earlier === null || refresher === null || !!reminder);
+  const welcomed = unbegun && readingState.openingGap == null && (earlier === null || refresher === null || !!reminder);
   // One question at a time: a sequel's reminder first, and "Start reading" there answers both.
   const askPlace = askStart && earlier !== null && (refresher !== null || offerAnswered) && !offering;
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
@@ -922,7 +962,7 @@ export function ReaderPage({
               }}
               onClearSelection={clearReaderSelection}
             />
-            <ReaderTTS getView={() => engine.view} getVisibleRange={() => engine.visibleRange} inactive={modalOpen || startOverOpen} resetKey={bookId} />
+            <ReaderTTS getView={() => engine.view} getVisibleRange={() => engine.visibleRange} inactive={modalOpen || startOverOpen} stopForRecap={!!returning || !!reminding} resetKey={bookId} />
             <ReaderControls
               preferences={preferences}
               onChange={changePreferences}
@@ -1050,7 +1090,7 @@ export function ReaderPage({
             className="page-nav prev mr-turn"
             aria-label="Previous page"
             disabled={!readerReady || startOverOpen || !!pendingJump}
-            onClick={() => engine.prev()}
+            onClick={() => { dismiss(); engine.prev(); }}
           >
             <Icon name="arrowLeft" size={20} />
           </button>
@@ -1083,7 +1123,7 @@ export function ReaderPage({
             className="page-nav next mr-turn mr-turn--next"
             aria-label="Next page"
             disabled={!readerReady || startOverOpen || !!pendingJump}
-            onClick={() => engine.next()}
+            onClick={() => { dismiss(); engine.next(); }}
           >
             <Icon name="arrowRight" size={20} />
           </button>
@@ -1094,7 +1134,12 @@ export function ReaderPage({
             note={latestNote}
             disabled={!pos}
             welcome={
-              welcomeBack && pos && !welcomed && (hosted ? mothliPaying : !mothliEnded) ? (
+              welcomeBack && pos && !welcomed && canReturn && readerReady && manifest &&
+              (pos.bookmark > 0 || readingState.openingGap != null) &&
+              !finishedTheBook(manifest.atoms, 0, pos.bookmark) && !(askPlace && startingChapters.length > 1) && !readOffer ? (
+                <ReturnNote moment={welcomeBack.moment} chapter={chapterLabel || readerPlace || ""}
+                  open={() => catchUp(welcomeBack.moment)} dismiss={resume} />
+              ) : welcomeBack && pos && !welcomed && remembers && !canReturn ? (
                 <WelcomeBackCard
                   bookId={bookId}
                   bookmark={pos.bookmark}
@@ -1146,17 +1191,30 @@ export function ReaderPage({
           />
         )}
       </main>
+      {returning && returning.scope === returnScope && canReturn && visible && (
+        <ReturnSheet bookId={bookId} title={title} place={returning.place} moment={returning.moment}
+          sequel={!!earlier} close={resume} person={(id, through) => {
+            setReturning(null);
+            setReminderLimit(through);
+            openConversation(null, null, "people", id);
+          }} history={through => {
+            setReturning(null);
+            setReminderLimit(through);
+            openConversation(null, null, "story");
+          }} />
+      )}
       {askOpen && chat && (
         <AskTheBook
           bookId={bookId}
           hosted={hosted}
-          bookmark={readerBookmark}
+          bookmark={Math.min(reminderLimit ?? readerBookmark, readerBookmark)}
           sceneLookup={sceneLookup}
           prepareReadContext={prepareReadContext}
           onChaptersRead={() => void refreshReadShare()}
           memoryRefresh={memoryRefresh}
+          onCatchUp={canReturn && readerReady ? () => catchUp("quick") : undefined}
           onRemind={reminder ? () => setReminding("story") : undefined}
-          finishedChapters={pos?.bookmark}
+          finishedChapters={reminderLimit ?? pos?.bookmark}
           readVersion={readVersion}
           throughCurrentPage={readFrontier !== null}
           readingPass={readingPass}

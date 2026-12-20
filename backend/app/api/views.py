@@ -22,9 +22,10 @@ import logging
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 from app.answer_passages import PassageRequest, SavedPassages, resolve, turn_passages
+from app.reminder import reminder
 from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor, ReadBoundary
-from app.atlas import AtlasRequest, PersonalRequest, atlas
+from app.atlas import AtlasRequest, CompletedThrough, PersonalRequest, atlas
 from app.story_index import (
     EncountersRequest,
     MentionsRequest,
@@ -328,6 +329,19 @@ def character_card(book_id: str, entity_id: int, bookmark: int | None = _BM,
     if eff < clamp(bookmark, state["bookmark"], state["bookmark"]):
         card["partial"] = True
     return card
+
+
+@router.post("/reminder")
+def book_reminder(book_id: str, body: ReadAnchor | CompletedThrough, response: Response,
+                  catalog=Depends(get_catalog), store=Depends(get_store),
+                  settings=Depends(get_settings), worker=Depends(get_worker)):
+    response.headers["Cache-Control"] = "private, no-store"
+    try:
+        return reminder(book_id, body, catalog, settings, worker, store)
+    except LookupError as exc:
+        raise HTTPException(404, "unknown book") from exc
+    except (AtomSetMismatch, ValueError, RuntimeError) as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
 
 
 @router.post("/answer-passage")

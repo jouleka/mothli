@@ -22,6 +22,13 @@ Chapter = Annotated[StrictInt, Field(ge=0, le=2**31 - 1)]
 EntityId = StrictInt | Annotated[str, Field(min_length=1, max_length=64)]
 
 
+class CompletedThrough(BaseModel):
+    """No exact page anchor. Only consider finished chapters up to this lower ceiling."""
+    model_config = ConfigDict(extra="forbid")
+    position_epoch: StrictInt = Field(ge=0, le=2**63 - 1)
+    bookmark: Chapter
+
+
 class AtlasRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     anchor: ReadAnchor
@@ -76,31 +83,35 @@ class Window:
 
 def atlas_source(book_id, anchor, catalog, settings, worker):
     state, book, manifest, chapters = source_state(book_id, catalog, settings, worker)
-    if state["position_epoch"] != anchor.position_epoch or anchor.atom > len(chapters):
+    if state["position_epoch"] != anchor.position_epoch:
         raise ValueError("reading pass changed")
-    at = chapters[anchor.atom - 1]
-    if at["ordinal"] != anchor.atom:
-        raise ValueError("changed chapter")
-    offset = anchor_offset(at["text"], anchor)
+    if isinstance(anchor, CompletedThrough):
+        atom = min(anchor.bookmark, state["bookmark"], len(chapters))
+        offset = len(normalize_source(chapters[atom - 1]["text"])) if atom else 0
+    else:
+        atom = anchor.atom
+        if atom > len(chapters) or chapters[atom - 1]["ordinal"] != atom:
+            raise ValueError("changed chapter")
+        offset = anchor_offset(chapters[atom - 1]["text"], anchor)
     mapped = settings.reader_read_map and settings.reader_page_context
     ranges = catalog.get_read_map(book_id, incarnation=book["incarnation"]) if mapped else {}
     held = {}
     through = 0
-    for ch in chapters[:anchor.atom]:
+    for ch in chapters[:atom]:
         n = ch["ordinal"]
         if not is_content(manifest["atoms"][n - 1]):
             if through == n - 1:
                 through = n
             continue
         length = len(normalize_source(ch["text"]))
-        limit = offset if n == anchor.atom else length
+        limit = offset if n == atom else length
         spans = ranges.get(n, []) if mapped else ([(0, length)] if n <= state["bookmark"] else [])
         visible = [(a, min(b, limit)) for a, b in spans if a < limit]
         if visible:
             held[n] = visible
         if through == n - 1 and (not length or visible == [(0, length)]):
             through = n
-    window = Window(book["incarnation"], state["position_epoch"], anchor.atom, offset, held,
+    window = Window(book["incarnation"], state["position_epoch"], atom, offset, held,
                     min(state["bookmark"], through), mapped)
     return window, manifest, chapters
 

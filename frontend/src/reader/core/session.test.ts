@@ -965,3 +965,29 @@ test("a bookmark on a skipped-ahead page waits for its position, never counting 
   expect(log).toContain("POST bookmark 0");
   expect(log.some((item) => item.startsWith("PUT read-page"))).toBe(false);
 });
+
+test("opening a synced spot on a wider screen does not move it back to the new page start", async () => {
+  const api = fakeApi();
+  const position = api.position;
+  api.position = async id => ({ ...await position(id), current_offset: 1450 });
+  await openSession({ api }, { hosted: true });
+  reporting.report("initial", 1150, 1, { section: 0, page: 2, pages: 8 });
+  reporting.report("fonts", 1100, 1, { section: 0, page: 3, pages: 10 });
+  reporting.report("image", 1080, 1, { section: 0, page: 3, pages: 10 });
+  await vi.advanceTimersByTimeAsync(1200);
+  expect(log.filter(s => s.startsWith("PUT position"))).toEqual([]);
+  reporting.report("turn", 1800, 1, { section: 0, page: 4, pages: 10 });
+  await vi.advanceTimersByTimeAsync(1200);
+  expect(log.filter(s => s.startsWith("PUT position"))).toEqual([expect.stringContaining('"offset":1800')]);
+});
+
+test("a cached spot still sends its landing against the kept version to reconcile another device", async () => {
+  const api = fakeApi();
+  const position = api.position;
+  api.position = async id => ({ ...await position(id), current_offset: 1450 });
+  api.needsPositionConfirmation = () => true;
+  await openSession({ api }, { hosted: true });
+  relocate(1, { offset: 1200 });
+  await vi.advanceTimersByTimeAsync(1200);
+  expect(log.filter(s => s.startsWith("PUT position"))).toEqual([expect.stringContaining('"base":3')]);
+});

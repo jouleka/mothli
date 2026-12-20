@@ -19,7 +19,8 @@ import type {
   ReadOffer,
 } from "../../api";
 import { forgetLastPassage } from "../lastPassage";
-import { PagesRead } from "../pagesRead";
+import { PagesRead, sameLayoutPage, type PageAt } from "../pagesRead";
+export { sameLayoutPage, type PageAt } from "../pagesRead";
 import { nextPositionClientSequence, positionClientId } from "../positionClient";
 import { ReadFrontierReporter } from "../readFrontier";
 import {
@@ -81,6 +82,8 @@ export type ReadingState = EngineState & {
   version: number;
   /** The bookmark the current manifest labels were clamped at. */
   manifestBookmark: number;
+  /** Present (including null) on servers that can verify a return at the page anchor. */
+  openingGap?: number | null;
   /** The chapter counter as far as the reader's own word moved it ("I've read up to here", the
    * first-open question, the contents list). Chapters counted that way are not celebrated.
    * Infinity while such a word is on its way, so a page report that lands first is quiet too. */
@@ -529,6 +532,7 @@ export class ReaderSession {
         cacheReaderPreferences(bookId, loadedPreferences, store);
         ui.setManifest(m);
         state.manifestBookmark = saved.bookmark;
+        state.openingGap = saved.read_gap_seconds;
         state.epoch = saved.position_epoch ?? 0;
         void api.readFrontier(bookId).then(publishFrontier).catch(() => {});
         state.version = saved.position_version ?? 0;
@@ -538,6 +542,7 @@ export class ReaderSession {
         // the guard seeds the same way: the reader stands in atom[bookmark] (0-based)
         ui.setPos({
           bookmark: saved.bookmark,
+          read_gap_seconds: saved.read_gap_seconds,
           current_chapter: saved.bookmark + 1,
           chapter_progress: 0,
           position_epoch: saved.position_epoch ?? 0,
@@ -547,6 +552,11 @@ export class ReaderSession {
         state.finished = saved.bookmark;
         ui.setCurrentAtom(saved.bookmark);
 
+        // Reflow can move the start of the opening page several paragraphs back.
+        // Keep the synced CFI until a page turn instead of drifting on every device switch.
+        let restoring = !!saved.cfi && !state.fromChapterStart && saved.current_offset != null &&
+          !saved.queued && !api.needsPositionConfirmation?.(bookId);
+        let landing: PageAt | null | undefined;
         this.stage = "unpacking";
         ui.keepSourceFile(file);
         const live = await engine.open(opened, file, modules, {
@@ -557,7 +567,16 @@ export class ReaderSession {
           readReporter,
           setAnchors: (anchors) => { this.anchors = anchors; },
           setBlank: (blank) => { if (!dead && !retired) this.setBlank(blank); },
-          report: (cfi, offset, completedChapter) => { if (!retired) this.report(cfi, offset, completedChapter); },
+          report: (cfi, offset, completedChapter, geometry) => {
+            if (retired) return;
+            if (restoring && state.epoch === saved.position_epoch && completedChapter <= saved.bookmark &&
+                (landing === undefined || sameLayoutPage(landing, geometry))) {
+              landing = geometry ?? null;
+              return;
+            }
+            restoring = false;
+            this.report(cfi, offset, completedChapter);
+          },
           owner: () => outbox.owner(),
         }, loadedPreferences, (stage) => { this.stage = stage; });
         if (!live) return;

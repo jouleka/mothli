@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "required_surface_classes": [
     "list",
     "get",
@@ -308,6 +308,14 @@
       "access": "read",
       "repository_method": "HostedCompanionCatalog.get_read_map",
       "cross_tenant_test": "test_last_scene_requires_paid_access_and_rejects_another_readers_book"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/reminder",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.atlas_entries",
+      "cross_tenant_test": "test_reminder_is_bounded_and_private"
     },
     {
       "method": "POST",

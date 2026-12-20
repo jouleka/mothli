@@ -74,6 +74,7 @@ from app.memory_views import (
     ingest_payload,
     notes_payload,
 )
+from app.reminder import reminder
 from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor
 from app.read_map import (
@@ -87,7 +88,7 @@ from app.read_map import (
 )
 from app.reader_place import skipped_before
 from app.recollections import listed
-from app.atlas import AtlasRequest, PersonalRequest, atlas
+from app.atlas import AtlasRequest, CompletedThrough, PersonalRequest, atlas
 from app.story_index import (
     EncountersRequest,
     MentionsRequest,
@@ -525,6 +526,28 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
     if eff < clamp(bookmark, place, place) or memory.view(eff).unremembered():
         card["partial"] = True
     return card
+
+
+@router.post("/reminder")
+def book_reminder(book_id: uuid.UUID, body: ReadAnchor | CompletedThrough, request: Request,
+                  response: Response, owner_id: OwnerId = Depends(_writer_mothli)):
+    response.headers["Cache-Control"] = "private, no-store"
+    book = str(book_id)
+    store = HostedBookStore(request.app.state.companion_dsn, owner_id)
+    catalog, source, settings = _bound(request, owner_id, AtlasCatalog, store=store)
+
+    def recover(window, gaps):
+        state = {"incarnation": window.incarnation, "position_epoch": window.epoch}
+        return _gap_notes(request, owner_id, book, state, gaps)
+    try:
+        return reminder(book, body, catalog, settings, source, store, present=ContentSnapshot,
+                        recover=recover)
+    except (CompanionDatabaseBusy, StoryMemoryUnavailable) as exc:
+        raise _busy(exc) from exc
+    except LookupError as exc:
+        raise HTTPException(404, "unknown book") from exc
+    except (AtomSetMismatch, ValueError, RuntimeError) as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
 
 
 @router.post("/answer-passage")

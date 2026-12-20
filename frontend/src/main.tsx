@@ -52,6 +52,8 @@ import "./experience.css";
 import "./theme/mothli.css";
 import "./theme/bookish.css";
 import "./series/series.css";
+import "./reader/recap-audio.css";
+import "./reader/return-note.css";
 
 // Light or dark, remembered per device; the reader keeps it in sync with its theme preference.
 // With nothing remembered the device's own setting decides (public/site.js has usually set it
@@ -267,7 +269,15 @@ function Boot({ initial }: { initial?: Initialization }) {
 
 const container = document.getElementById("root")!;
 const root = ReactDOM.createRoot(container);
-if (container.firstElementChild) {
+// An isolated bookmark. Even a signed-in visitor opens the same prepared
+// book without initializing a session, offline library, plan or AI runtime.
+if (location.pathname === "/" && location.search === "?sample=pride") {
+  const SampleReader = lazy(() => import("./public/SampleReader").catch(() => ({
+    default: () => <main className="app-boot"><p role="alert">The sample book couldn’t open.</p>
+      <a href="/?sample=pride">Try again</a><a href="/">Back to Mothli</a></main>,
+  })));
+  root.render(<Suspense fallback={<Opening />}><SampleReader /></Suspense>);
+} else if (container.firstElementChild) {
   arrival.prerendered = true;
   // A public page the server wrote out to be read without JavaScript (ADR 0045 step 8;
   // public/prerender.tsx). It stays on screen until the app can draw the same page, prices and

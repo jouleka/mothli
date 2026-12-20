@@ -20,6 +20,12 @@ export function longEnough(words: number, shownMs: number): boolean {
  * them, with a blank page at each end of a paginated file). */
 export type PageAt = { section: number; page: number; pages: number };
 
+/** Font and image loading can shift the start CFI while laying out the same page.
+ * A change to the page count is a repagination, even if the index changes with it. */
+export function sameLayoutPage(a?: PageAt | null, b?: PageAt | null): boolean {
+  return !!a && !!b && a.section === b.section && (a.page === b.page || a.pages !== b.pages);
+}
+
 /** Whether ``b`` is the page that follows ``a``: the next page of the same file, or the start of
  * the next file when ``a`` was the last page of text in its own. */
 export function nextPage(a: PageAt, b: PageAt): boolean {

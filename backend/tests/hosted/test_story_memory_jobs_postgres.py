@@ -1417,11 +1417,19 @@ def test_an_existing_story_gap_can_have_an_owner_only_checked_synopsis(
     assert recovered["unremembered"] and recovered["summary"] == ""
     assert recovered["recovery"] == "recovered"
     assert recovered["recovered_summary"] == " ".join(stored["sentences"])
+    def reminder():
+        return a.call("POST", path + "/reminder", {"position_epoch": 0, "bookmark": 3}).json()
+
+    result = reminder()
+    assert result["partial"]
+    assert result["chapters"][1] == {"atom": 2, "chapter": 2, "unremembered": True,
+                                     "text": recovered["recovered_summary"]}
     assert a.call("POST", retry).json() == {"status": "recovered"}
     assert not worker(app, extraction, worker_dsn).run_once()
     assert "recovered_summary" not in a.call("GET", path + "/notes?bookmark=1").text
     assert a.call("GET", path + "/entities").json()["gaps"]
     unread()
+    assert all(row["atom"] < 2 for row in reminder()["chapters"])
     assert "recovered_summary" not in a.call("GET", path + "/notes").text
 
 

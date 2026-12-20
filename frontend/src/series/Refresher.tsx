@@ -3,6 +3,8 @@
  * the book about to be opened has no say in what is picked. */
 import { useEffect, useRef, useState } from "react";
 import { api } from "../api";
+import { usePassageVisibility } from "../reader/usePassageVisibility";
+import { RecapAudio } from "../reader/RecapAudio";
 import { PersonAvatar } from "../reader/StoryMemory";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
@@ -20,17 +22,18 @@ export function noteRefresherAnswered(bookId: string) {
 
 /** Undefined when there is none, null until the answer. */
 export function useRefresher(bookId: string, wanted: boolean) {
+  const visible = usePassageVisibility();
   const [state, setState] = useState<{ bookId: string; refresher?: Refresher } | null>(null);
   useEffect(() => {
-    if (!wanted) return;
+    if (!wanted || !visible) { setState(null); return; }
     const controller = new AbortController();
     // None of this stands in the way of reading: without it the book simply opens.
     Promise.resolve().then(() => api.refresher(bookId, controller.signal))
       .then((refresher) => { if (!controller.signal.aborted) setState({ bookId, refresher }); },
         () => { if (!controller.signal.aborted) setState({ bookId }); });
     return () => controller.abort();
-  }, [bookId, wanted]);
-  return !wanted ? undefined : state?.bookId === bookId ? state.refresher : null;
+  }, [bookId, wanted, visible]);
+  return !wanted || !visible ? undefined : state?.bookId === bookId ? state.refresher : null;
 }
 
 /** Mothli's offer when a sequel is opened for the first time. */
@@ -109,7 +112,7 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
       {said && <p className="series-quiet refresher-coverage">{said}</p>}
       {book.last.length > 0 && <>
         <div className="refresher-head"><h3>{finished ? "How it ended" : "Where things stood"}</h3>
-          <ReadAloud text={book.last.map((part) => part.text).join(" ")} /></div>
+          <RecapAudio label="Read it to me" text={(whole ? book.story : book.last).map((part) => part.text).join(" ")} /></div>
         {book.last.map((part) => <p className="refresher-text" key={part.chapter}>{part.text}</p>)}
       </>}
       {book.people.length > 0 && <>
@@ -140,33 +143,17 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
   );
 }
 
-/** The device's own voice, where it has one. Stops with the page. */
-function ReadAloud({ text }: { text: string }) {
-  const [on, setOn] = useState(false);
-  const voice = globalThis.speechSynthesis;
-  useEffect(() => () => { if (on) voice?.cancel(); }, [on, voice]);
-  if (!voice || typeof SpeechSynthesisUtterance === "undefined") return null;
-  return <button type="button" className="series-link refresher-aloud" aria-pressed={on} onClick={() => {
-    voice.cancel();
-    if (on) return setOn(false);
-    const speech = new SpeechSynthesisUtterance(text);
-    speech.onend = speech.onerror = () => setOn(false);
-    voice.speak(speech);
-    setOn(true);
-  }}><Icon name="headphones" size={15} />{on ? "Stop" : "Read it to me"}</button>;
-}
-
 /** The way back to the reminder while reading: under "Story so far". */
-export function RefresherDoor({ bookId }: { bookId: string }) {
+export function RefresherDoor({ bookId, onChange }: { bookId: string; onChange?(open: boolean): void }) {
   const refresher = useRefresher(bookId, true);
   const [open, setOpen] = useState(false);
   if (!refresher || !worthOffering(refresher)) return null;
   return <>
-    <button type="button" className="series-door" onClick={() => setOpen(true)}>
+    <button type="button" className="series-door" onClick={() => { setOpen(true); onChange?.(true); }}>
       <Moth mood="curious" size={30} glow={false} /><span><strong>Before this book</strong>
         <small>What to remember from {refresher.books.filter((book) => book.last.length).at(-1)!.title}</small></span>
       <Icon name="arrowRight" size={17} />
     </button>
-    {open && <RefresherSheet refresher={refresher} title="Before this book" done="Done" onClose={() => setOpen(false)} />}
+    {open && <RefresherSheet refresher={refresher} title="Before this book" done="Done" onClose={() => { setOpen(false); onChange?.(false); }} />}
   </>;
 }
