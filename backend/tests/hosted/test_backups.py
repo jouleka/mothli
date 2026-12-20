@@ -65,8 +65,8 @@ class Bucket:
         self.deleted.append(Key)
         del self.objects[Key]
 
-    def download_fileobj(self, bucket, key, out):
-        out.write(self.objects[key])
+    def get_object(self, Bucket, Key):  # noqa: N803
+        return {"ContentLength": len(self.objects[Key]), "Body": io.BytesIO(self.objects[Key])}
 
 
 def run(argv, bucket=None, stdin=b"", env=None):
@@ -196,6 +196,60 @@ def test_list_shows_ours_newest_first_and_download_fetches_latest_or_by_name() -
     assert code == 1 and out == b"" and "no backup of that name" in said
     assert run(["download", "latest"], Bucket(["notes.txt"]))[2] == \
         "backup failed: the bucket holds no backup\n"
+
+
+def test_large_download_streams_past_80_mib_to_a_pipe(monkeypatch):
+    name = nightly(1)[0]
+    bucket = Bucket([name])
+    size = 96 * 1024 * 1024 + 17
+    bucket.objects[name] = range(size)  # listing needs only len(), not a 96 MiB fixture
+
+    class Stream:
+        remaining = size
+        closed = False
+
+        def read(self, amount):
+            assert 0 < amount <= 1024 * 1024
+            length = min(amount, self.remaining)
+            self.remaining -= length
+            return b"x" * length
+
+        def close(self):
+            self.closed = True
+
+    class Pipe:
+        written = 0
+
+        def write(self, chunk):
+            assert self.written + len(chunk) == size - stream.remaining
+            self.written += len(chunk)
+            return len(chunk)
+
+    stream, pipe = Stream(), Pipe()
+    monkeypatch.setattr(bucket, "get_object", lambda **kw: {"ContentLength": size, "Body": stream})
+    assert backups.download(bucket, "bucket", "latest", pipe).name == name
+    assert stream.closed and pipe.written == size
+
+
+def test_download_closes_the_body_on_a_short_write(monkeypatch):
+    bucket = Bucket(nightly(1))
+    stream = io.BytesIO(b"old")
+    monkeypatch.setattr(bucket, "get_object", lambda **kw: {"ContentLength": 3, "Body": stream})
+    out = io.BytesIO()
+    monkeypatch.setattr(out, "write", lambda chunk: len(chunk) - 1)
+    with pytest.raises(BackupError, match="could not write"):
+        backups.download(bucket, "bucket", "latest", out)
+    assert stream.closed
+
+
+@pytest.mark.parametrize(("length", "data"), [(4, b"more"), (3, b"ab")])
+def test_download_refuses_a_changed_size_or_a_truncated_body(monkeypatch, length, data):
+    bucket = Bucket(nightly(1))  # listed as three bytes
+    stream = io.BytesIO(data)
+    monkeypatch.setattr(bucket, "get_object", lambda **kw: {"ContentLength": length, "Body": stream})
+    code, out, said = run(["download", "latest"], bucket)
+    assert code == 1 and "backup failed" in said and stream.closed
+    assert out == (b"" if length != 3 else data)
 
 
 @pytest.mark.parametrize("variable", sorted(SETTINGS))
