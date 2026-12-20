@@ -5367,6 +5367,16 @@
               "title": "Book Id",
               "type": "string"
             }
+          },
+          {
+            "in": "query",
+            "name": "details",
+            "required": false,
+            "schema": {
+              "default": false,
+              "title": "Details",
+              "type": "boolean"
+            }
           }
         ],
         "responses": {
@@ -5390,6 +5400,65 @@
           }
         },
         "summary": "Story Progress",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/ingest/retry": {
+      "post": {
+        "operationId": "retry_story_memory_api_books__book_id__ingest_retry_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "gap_atom",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "maximum": 2147483647,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Gap Atom"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Retry Story Memory",
         "tags": [
           "hosted-library"
         ]

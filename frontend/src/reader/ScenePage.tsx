@@ -12,6 +12,12 @@ type Preview = HTMLElement & {
   close(): void;
 };
 
+/** The disambiguating long context follows the extractor's space-normalized offsets.
+ * Paragraph breaks are presentation only and never part of an EPUB anchor. */
+export function sceneAnchor(scene: CharacterScene) {
+  return { ...scene, before: scene.before.replace(/\n/g, " "), after: scene.after.replace(/\n/g, " ") };
+}
+
 /** Compare with the extractor using the same text-node boundaries as quoteRanges.
  * Range.toString() alone loses spaces at boundaries such as <em>mine</em>. */
 export function sceneRangeMatches(range: Range, expected: string) {
@@ -36,7 +42,19 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
   const dialog = useRef<HTMLDialogElement>(null);
   const holder = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "failed">("loading");
+  // A selection may continue beyond the last column of this inert page.
+  const [textView, setTextView] = useState(false);
   const [result, setResult] = useState(opened);
+  const highlight = useRef<HTMLElement>(null);
+  useLayoutEffect(() => {
+    const mark = highlight.current;
+    if (!mark || (!textView && status !== "failed")) return;
+    // Scroll only the quote, never the dialog or the book underneath.
+    const quote = mark.parentElement!;
+    const rect = mark.getBoundingClientRect();
+    const inset = Math.max(24, (quote.clientHeight - rect.height) / 2);
+    quote.scrollTop += rect.top - quote.getBoundingClientRect().top - inset;
+  }, [status, textView, result]);
   const [trail, setTrail] = useState(openedTrail);
   const stepping = useRef<AbortController | null>(null);
   const steps = { earlier: useRef<HTMLButtonElement>(null), later: useRef<HTMLButtonElement>(null) };
@@ -57,6 +75,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
     else {
       const located = await locate(next.scenes[next.at], controller.signal).catch(() => null);
       if (!located || controller.signal.aborted) return;
+      setTextView(false);
       setResult(located);
     }
     setTrail(next);
@@ -91,7 +110,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
       applyReaderPreferences(view.renderer, preferences);
       // Home has no live view. Resolve in this volume's temporary renderer only.
       const cfi = homeAtoms
-        ? await sceneCFI(view as Preview & Parameters<typeof sceneCFI>[0], homeAtoms, result.scene, controller.signal)
+        ? await sceneCFI(view as Preview & Parameters<typeof sceneCFI>[0], homeAtoms, sceneAnchor(result.scene), controller.signal)
         : result.cfi;
       if (disposed) return;
       const target = cfi && view.resolveNavigation(cfi);
@@ -111,6 +130,7 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
         // verified name in this temporary document, keeping the original book untouched.
         const passage = doc.createElementNS("http://www.w3.org/1999/xhtml", "p");
         const name = doc.createTextNode(scene.name);
+        passage.style.whiteSpace = "pre-line";
         passage.append(scene.before, name, scene.after);
         // Put in first, then the rest taken out: the paginator measures a live range over the
         // body's children, which emptying the body would collapse (a page of no width).
@@ -134,6 +154,9 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
   return <dialog ref={dialog} className="scene-page" aria-labelledby="scene-title" aria-modal="true" onKeyDown={event => event.stopPropagation()}
     onCancel={(event) => { event.preventDefault(); onBack(); }}>
     <header><h2 id="scene-title">{result.label}</h2>
+      {status === "ready" && <button type="button" onClick={() => setTextView(show => !show)}>
+        {textView ? "Original page" : "Full passage"}
+      </button>}
       <button type="button" autoFocus onClick={onBack}>{back ?? "Back to my place"}</button></header>
     {trail && locate && <div className="scene-steps">
       <button type="button" ref={steps.earlier} disabled={!hasEarlier(trail)} onClick={() => void step(1)}>Earlier</button>
@@ -141,7 +164,13 @@ export function ScenePage({ result: opened, file, preferences, onBack, homeAtoms
     </div>}
     {status === "loading" && <p role="status">Opening the scene…</p>}
     {status === "failed" && <p role="status">I couldn’t open the original page. Here’s the passage you read.</p>}
-    {status !== "loading" && <blockquote className={status === "ready" ? "sr-only" : undefined}>{result.scene.before}<mark>{result.scene.name}</mark>{result.scene.after}</blockquote>}
-    <div className="scene-book" aria-hidden="true" ref={holder} style={{ visibility: status === "ready" ? "visible" : "hidden" }} />
+    <div className="scene-content">
+      {status !== "loading" && <blockquote className={status === "ready" && !textView ? "sr-only" : undefined}
+        tabIndex={textView || status === "failed" ? 0 : undefined}>
+        {result.scene.before}<mark ref={highlight}>{result.scene.name}</mark>{result.scene.after}
+      </blockquote>}
+      <div className="scene-book" aria-hidden="true" ref={holder}
+        style={{ visibility: status === "ready" && !textView ? "visible" : "hidden" }} />
+    </div>
   </dialog>;
 }

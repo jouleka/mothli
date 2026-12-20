@@ -25,8 +25,9 @@ from uuid import uuid4
 from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict
 
-from app.answer_passages import Evidence, candidates, public_passages
-from app.ask import (MAX_SEMANTIC_HITS, AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
+from app.answer_passages import Evidence, candidates, named_listeners, public_passages
+from app.ask import (FOLLOW_UP, MAX_ASK_SCAN_CHAPTERS, MAX_ASK_SCAN_CHARS, MAX_SEMANTIC_HITS,
+                     AskRetrievalLimit, ConversationMessage, ask_prompt, book_names_in, conversation_question,
                      conversation_retrieval_question, recap_request, retrieve_ask_sources, source_facts)
 from app.ask_context import complete_ask_context
 from app.ask_evidence import AskEvidenceError
@@ -44,7 +45,7 @@ from app.llm.client import ProviderUnavailable, Reusable
 from app.llm.jev import JevUnavailable
 from app.llm.jev_budget import budgeted_jev, estimate_jev_input
 from app.read_frontier import requested_snapshot
-from app.read_map import (book_record, prefix_map, read_snapshot, read_window, skimmed_chapters,
+from app.read_map import (GAP, book_record, prefix_map, read_snapshot, read_window, skimmed_chapters,
                           visible_turns)
 from app.reader_place import (APP_HELP, FRIEND_VOICE, SPEAK_AS_A_FRIEND, content_numbers, note_asked,
                               offers_for, place_line)
@@ -103,10 +104,30 @@ STREAM_SYSTEM = (
     "person again when 'he' or 'she' could be unclear, and never state a motive or cause as fact "
     "unless a passage states it. Any sentence may be cut, so the next one must still make sense without it: don't open a "
     "sentence with 'also', 'too' or 'that's why' leaning on the one before.\n"
+    "For 'here' or 'right now', lead with the latest scene actually shown, even if a new "
+    "chapter has only just begun. Distinguish a scene change from the preceding events. "
+    "For origins, lead with the incident that started things, then separate it from later consequences. "
+    "When explaining an opinion, distinguish what someone witnessed from what they were told. "
+    "For factual questions, find the ONE original sentence that answers most directly. "
+    "Lead with that fact on its own, using the same subject, verb and distinctive words where "
+    "natural. Keep a short line almost as written. For a location, say where the object was. "
+    "For a person, introduce them with just one defining fact from one line. Give age, "
+    "parentage or other details their own sentences if stated elsewhere. For a reaction, "
+    "start with the feeling the narrator names or one short remark in its own words. "
+    "Distinguish a character's opinion from what actually happened. Keep negatives and "
+    "quantities as written. Don't pack other details into that sentence. Name the subject again "
+    "when changing scenes. Then add the other facts or your take in your own voice. "
+    "Never quote loosely or invent a speech tag. Keep an admission "
+    "of uncertainty separate from any possible interpretation. Resemblance alone cannot establish "
+    "identity. When correcting a premise, say what actually happened first.\n"
     "REACTIONS AND SMALL TALK: when the reader is reacting, meet it with the moment they most "
     "likely mean. When they are only chatting (thanks, hello), reply in a line with no book "
     "facts. When it comes naturally, end with one short question back to them that carries no "
     "book facts; not every time.\n"
+    "For a later volume, say only that you can’t look ahead from this book. Never assume which "
+    "other books the reader has or hasn’t read. "
+    "Avoid a bare yes or no: it can confirm a premise even if your explanation is cut. "
+    "An earlier hint or retrospective description doesn't license confirming a later outcome. "
     "AHEAD: if they ask what happens later, or about a person or event not in the passages, say "
     "plainly that the two of you haven't got that far yet (never 'we haven't got to that' or 'to her "
     "wedding', which tells them there is one), and leave it there. Whatever you added from "
@@ -136,10 +157,14 @@ STREAM_SYSTEM_REMEMBERING = STREAM_SYSTEM.replace(SPEAK_AS_A_FRIEND, RECOLLECTIO
 SERIES_RULE = (
     "EARLIER BOOKS: this book belongs to a series, and the two of you read the books before it as far "
     "as WHERE THE READER IS says. FROM EARLIER BOOKS gives pieces of them, each under the name of its "
-    "book; every other passage is from the book open now. Use both, and never blend them: when something "
-    "comes from an earlier book, say so in the same sentence, by its title or as 'back in the first book', "
+    "book; every other passage is from the book open now. Use both and never blend them. When "
+    "the reader asks a short follow-up, stay with the people and volume of the immediately preceding "
+    "exchange unless they change the subject. If two moments fit equally well, ask which one. When it "
+    "comes from an earlier book, start with 'In [book title], ' (using the actual title), "
     "and tell it as past. Never carry an earlier state over as how things stand now unless the open book "
-    "says so too. If it happened in both, say what changed, and which book each part is from. When an "
+    "says so too. If it happened in both, say what changed, and which book each part is from. "
+    "When asked whether the people are the same, lead with a short, standalone statement of "
+    "uncertainty if the sources only show similarities. Put the parallels in separate sentences. When an "
     "earlier book is not read to its end you know nothing of the rest of it: say how far you two got if "
     "that is why you can't answer.\n")
 _LAST = "Output only the words of your reply."
@@ -196,7 +221,9 @@ def take_sentences(buffer, *, final=False):
             continue
         if buffer[match.start()] == "." and match.end() - match.start() == 1:
             word = _LAST_WORD.search(buffer[start:match.start()])
-            if word and (word.group(1).lower() in _ABBREVIATIONS or len(word.group(1)) == 1):
+            # A possessive ending (“Dantès’s. This…”) is not an initial.
+            if word and (word[1].lower() in _ABBREVIATIONS or
+                         (len(word[1]) == 1 and not buffer[start:match.start()].endswith(("’s", "'s")))):
                 continue
             if match.group(1).islower():
                 continue
@@ -214,7 +241,7 @@ def take_sentences(buffer, *, final=False):
 
 
 def complete_introduction(source, names, chapters, held, point):
-    """A who-is window can end a word short of the answer. Trade only its clipped
+    """A window about a named subject can end a word short of the answer. Trade only its clipped
     leading fragment for the end of that named sentence. Keep the selected source,
     id and byte budget. Never search for another occurrence or bridge a read gap."""
     atom, text, offset = source["ordinal"], source["text"], source.get("source_offset")
@@ -489,8 +516,23 @@ def _orphaned(sentence, cut, context):
                 and not _between_us(sentence))
 
 
-_ASKED_SHARED = re.compile(r"\b(?:in common|alike|similar)\b", re.I)
-_SHARED = re.compile(r"\b(?:both|share|alike|similar|in common|each)\b", re.I)
+_DEPENDENT = re.compile(r"^(?:that’s why|that's why|as a result|hence|which explains|so much for|no wonder)\b", re.I)
+_IDENTITY_DOUBT = re.compile(r"\b(?:same (?:person|people|characters?)|reminiscent of|resemble[sd]?)\b", re.I)
+_ASKED_SHARED = re.compile(r"\b(?:in common|alike|similar(?:ities)?|share anything|just like|resemble[s]?)\b", re.I)
+_SHARED = re.compile(r"\b(?:both|share|alike|similar|in common|each|resemblance|while|whereas)\b", re.I)
+
+
+def _standalone_comparison(sentence, asked):
+    """After a dropped comparison, two disconnected facts won't do. Another
+    checked comparison must name both subjects explicitly in that sentence."""
+    def names(text):
+        return {normalize_text(w.text) for w in proper_words(text)} - STOPWORDS - HONORIFICS.keys() - {
+            "how", "compare", "which", "why", "does", "do", "are", "is"}
+    if re.match(r"(?:it['’]s|that['’]s|this is) (?:a |an )?\w+ (?:resemblance|similarity)\b", sentence, re.I):
+        return False
+    mentioned = names(sentence)
+    subjects = names(asked) or mentioned.intersection(word_tokens(asked))
+    return len(subjects) >= 2 and subjects <= mentioned and _SHARED.search(sentence)
 
 
 def _between_us(sentence):
@@ -502,6 +544,10 @@ def _between_us(sentence):
 ASIDE = "aside"
 
 
+class FinalDelta(str):
+    """A completed provider response or chapter note has no following text."""
+
+
 def gate_sentences(deltas, check, safe, *, pool, context=""):
     """Yield each sentence that passes, in order, as soon as it and all before it are settled.
 
@@ -510,12 +556,12 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
     and runs here. A later sentence was judged assuming every earlier one stood, so once one is
     dropped the following ones are judged again against the sentences actually shown, and one
     that leant on it for who it is about (``context`` is the conversation so far) goes with it.
-    Two more go with it when nothing before them was kept: an ``ASIDE`` ("Small talk was really
-    earning its name." answers nobody once the dance it was about is gone), and what is true of one
-    person when the dropped sentence was the one on what both share, as asked.
+    A dependent aside goes with the cut even mid-reply. If the only comparison
+    or identity caveat went, isolated facts cannot stand in for it.
     Yields ("sentence", text) and finally ("end", kept, dropped).
     """
     pending, kept, standing, buffer = deque(), [], [], ""
+    asked = context.partition("\n")[0]
     submitted = dropped = 0
     cut = None
 
@@ -539,9 +585,15 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
             if earlier != tuple(kept) and (
                     ok or any(map(_NOT_YET.search, set(earlier) - set(kept)))):
                 ok = check(sentence, tuple(kept))
+            # A punchline can depend on the missing middle of a reply even when
+            # its opening fact survived. A lost identity caveat is more serious:
+            # the following description can read as confirmation of the match.
             orphan = cut and (_orphaned(sentence, cut, " ".join([context, *kept]))
-                              or not kept and not _between_us(sentence)
-                              and (ok == ASIDE or _ASKED_SHARED.search(context) and _SHARED.search(cut)))
+                              or not _between_us(sentence) and (
+                                  ok == ASIDE or _DEPENDENT.search(sentence)
+                                  or not kept and (_IDENTITY_DOUBT.search(cut)
+                                                    or _ASKED_SHARED.search(asked) and _SHARED.search(cut)
+                                                    and not _standalone_comparison(sentence, asked))))
             if ok and not orphan and safe(sentence):
                 kept.append(sentence)
                 cut = None
@@ -554,7 +606,9 @@ def gate_sentences(deltas, check, safe, *, pool, context=""):
     for delta in deltas:
         if delta:
             buffer += delta
-            ready, buffer = take_sentences(buffer)
+            # Submit a known-complete batch together. Holding its last sentence
+            # until after settlement made the checks depend on thread timing.
+            ready, buffer = take_sentences(buffer, final=isinstance(delta, FinalDelta))
             submit(ready)
         yield from settle(False)
     submit(take_sentences(buffer, final=True)[0])
@@ -649,7 +703,11 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
         try:
             result = budgeted_completion(
                 catalog, settings, writer, book_id, phase=phase + "-second-look",
-                system=SECOND_LOOK_SYSTEM, tier="large", schema=SentenceVerdict,
+                system=SECOND_LOOK_SYSTEM + (
+                    " Check the addressee explicitly. A bystander or someone the speaker discusses "
+                    "is not necessarily the listener. Look for direct address and the surrounding "
+                    "turns. If the named listener is uncertain, return false." if named_listeners(sentence) else ""),
+                tier="large", schema=SentenceVerdict,
                 user=second_look_prompt(sentence, earlier, passages_for(sentence), question=question,
                                         identities=identities))
             model = result.billing_model or writer.billing_model("large")
@@ -672,7 +730,9 @@ def sentence_checks(*, book_id, catalog, store, settings, writer, jev_run, note,
             if evidence:
                 evidence.told(sentence, answers)
             standing = True if answers["book_assertion"]["noul"] >= .5 else ASIDE
-            if sentence_cleared(answers):
+            # The same short exchange can contain a speaker, an addressee
+            # and the person discussed. Check an explicit listener separately.
+            if sentence_cleared(answers) and not named_listeners(sentence):
                 return standing
             if sentence_blocked(answers):
                 return False
@@ -723,7 +783,7 @@ def write_and_gate(*, catalog, settings, writer, book_id, system, prompt, check,
             else:
                 # A provider that does not stream delivers the whole reply here.
                 if value.startswith(received):
-                    yield value[len(received):]
+                    yield FinalDelta(value[len(received):])
                 return
 
     Thread(target=write, name=phase + "-reply", daemon=True).start()
@@ -850,6 +910,97 @@ def _index_rows(index):
     return rows, "used"
 
 
+_ORIGIN = re.compile(
+    r"\b(?:first (?:place|met|meet|time|encounter|meeting|ball)|originally|origin|began|start(?:ed)?|"
+    r"how did .{1,70} (?:come to|meet|become)|why .{1,60} (?:dislike|trust|hate|rivals?|enemies|argue))\b", re.I)
+_RESOLUTION = re.compile(r"\b(?:leave things|last time|at the end|by the end|left off|finally|last saw)\b", re.I)
+
+
+# A change of opinion often happens long after the introduction. Include
+# contemporary judgments alongside the first meeting, without assuming truth.
+_OPINION = re.compile(r"\b(?:trust|distrust|dislike|hate)\b", re.I)
+_JUDGMENT = re.compile(
+    r"\b(?:dishonest\w*|decei\w*|betray\w*|unjust\w*|cruel\w*|disgrace\w*|disgust\w*|"
+    r"trust\w*|distrust\w*|liar|lying|lied|loyal\w*|honest\w*)\b", re.I)
+
+
+def _volume_thread(history):
+    """Keep a series follow-up on the most recently requested book.
+
+    An earlier conversation about the open chapter can involve the same
+    character in a different event. Keep older context if the preceding
+    question did not specify a volume.
+    """
+    from app.series import volume_numbers
+
+    for i in range(len(history) - 1, -1, -1):
+        message = history[i]
+        if message.role == "user" and not FOLLOW_UP.fullmatch(message.content):
+            return history[i:] if volume_numbers(message.content) else history
+    return history
+
+
+def relationship_windows(question, query, chapters):
+    """First encounter or last shared scene, from read stretches alone.
+
+    Dense early exchanges often never use the later words for a relationship.
+    Reserve a few candidates for them without widening the writer's context.
+    Scene selection is a search hint only, never evidence of identity.
+    """
+    last = _RESOLUTION.search(question)
+    if not last and not _ORIGIN.search(question):
+        return []
+    # Use the reader's own pair first. In a follow-up the preceding question
+    # precedes the reply (which may introduce other people or book titles).
+    if len(chapters) > MAX_ASK_SCAN_CHAPTERS or sum(len(ch["text"]) for ch in chapters) > MAX_ASK_SCAN_CHARS:
+        return []
+    # Keep multiword names together, including names in the preceding question.
+    text = "\n".join(ch["text"] for ch in chapters)
+    names = []
+    for match in re.finditer(r"\b[^\W\d_]+(?:[’'-][^\W\d_]+)*\b", query):
+        word = match[0].removesuffix("'s").removesuffix("’s")
+        if not word[:1].isupper() or len(word) < 2 or word.lower() in STOPWORDS or word.lower() in HONORIFICS:
+            continue
+        if names and query[names[-1][1]:match.start()] == " ":
+            names[-1] = (names[-1][0] + " " + word, match.end())
+        else:
+            names.append((word, match.end()))
+    pair = []
+    for name, _ in names[:6]:
+        if name not in pair and name in text and (" " in name or book_names_in(name, text)):
+            pair.append(name)
+        if len(pair) == 2:
+            break
+    if len(pair) < 2:
+        return []
+    patterns = [re.compile(rf"(?<!\w){re.escape(name)}(?!\w)") for name in pair]
+    opinion = not last and _OPINION.search(question)
+    first, judgments = [], []
+    for chapter in reversed(chapters) if last else chapters:
+        scenes = []
+        for stretch in chapter["text"].split(GAP):
+            if not all(p.search(stretch) for p in patterns):
+                continue
+            for _, _, text in passage_windows(stretch):
+                shared = min(len(p.findall(text)) for p in patterns)
+                if shared:
+                    scenes.append((shared, text))
+                    if opinion and (words := _JUDGMENT.findall(text)):
+                        judgments.append((len(words), shared, text, chapter))
+        if scenes:
+            if last:
+                scenes.reverse()
+            if not first:
+                first = [(1.0, body, chapter["ordinal"], chapter["key"])
+                         for _, body in sorted(scenes, key=lambda it: -it[0])[:3]]
+                if not opinion:
+                    return first
+    if judgments:
+        _, _, body, chapter = max(judgments, key=lambda it: it[:2])
+        return list(dict.fromkeys([(1.0, body, chapter["ordinal"], chapter["key"]), *first]))[:3]
+    return first
+
+
 def reply_sources(question, query, *, book_id, chapters, held, manifest, reach, identities,
                   permitted_text, name_link, index=None, telling=None):
     """The read passages a reply inside a book is written from, in retrieval's order.
@@ -936,6 +1087,10 @@ def reply_sources(question, query, *, book_id, chapters, held, manifest, reach, 
                     report = {"outcome": "failed"}
                 else:
                     report.update(counts)
+    if not asks_who:
+        scenes = relationship_windows(question, query, chapters)
+        if scenes:
+            hits = list(dict.fromkeys([*scenes[:2], *hits[:2], *scenes[2:], *hits[2:]]))
     known_names = [form for group in identities for form in group]
     atoms = {a["key"]: a for a in manifest["atoms"]}
     texts = {ch["key"]: ch["text"] for ch in chapters}
@@ -1060,12 +1215,14 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
     earlier = visible_turns(book_id, book, read_map, catalog, point=point, limit=ASKED_TURNS)
     history = [ConversationMessage(role=turn["role"], content=turn["content"][:2000], as_of_chapter=eff)
                for turn in earlier[-HISTORY_TURNS:]]
-    question = conversation_question(body.question, history, eff)
     query = conversation_retrieval_question(body.question, history, eff)
     past = (earlier_reading(catalog, settings, worker, book_id, body.question, query,
                             "\n".join(ch["text"] for ch in chapters))
             if settings.reader_read_map else None)
     volumes = past[2] if past else []
+    if volumes and FOLLOW_UP.fullmatch(body.question):
+        history = _volume_thread(history)
+    question = conversation_question(body.question, history, eff)
     drew_on = {**drew_on, **{item["book"]["book_id"]: [item["book"]["incarnation"], item["held"]]
                              for item in volumes}}
     timings, calls, lock = {}, [], Lock()
@@ -1200,12 +1357,14 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                 near = []
                 if find_passages is not None:       # by meaning too, as in the open book
                     near, _outcome = _index_rows(partial(
-                        find_passages, body.question, [item["book"]["book_id"] for item in volumes]))
+                        index_queries, lambda text: find_passages(
+                            text, [item["book"]["book_id"] for item in volumes]), body.question, query))
                 worded = zip_longest(*([(n, passage) for passage in matching_passages(
                     item, query, body.question, limit=2 * each)] for n, item in enumerate(volumes)))
                 told = most_telling(
-                    list(dict.fromkeys([*indexed_passages(volumes, near),
-                                        *(pair for turn in worded for pair in turn if pair)]))[:TELLING_BATCH],
+                    list(dict.fromkeys(pair for group in zip_longest(
+                        (pair for turn in worded for pair in turn if pair),
+                        indexed_passages(volumes, near)) for pair in group if pair))[:TELLING_BATCH],
                     body.question, query,
                     lambda s, q: jev_run(s, q, "stream-series-telling", timeout_seconds=TELLING_SECONDS))
                 found = [book_evidence(
@@ -1250,7 +1409,7 @@ def stream_read_prefix(book_id, body, catalog, store, settings, client, worker, 
                     following = next(fitted, None)
             sources = [s for s in core + extra if id(s) in kept]
             notes = [n for n in notes if id(n) in kept]
-            if _IDENTITY_CUE.search(body.question):
+            if asked_names:
                 sources = [complete_introduction(s, asked_names, chapters, drew_on[book_id][1], point)
                            for s in sources]
             passages = [" ".join(s["text"].split()) for s in sources] + from_back + note_passages(notes) + fixed

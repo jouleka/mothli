@@ -963,6 +963,13 @@ def test_three_unremembered_chapters_in_a_row_stop_an_edition_for_every_reader_o
         assert {row["sanitized_error"]["code"] for row in jobs_of(database, someone.owner)
                 if row["state"] == "failed"} >= {"too_many_unremembered"}
         calls = list(writer.calls)
+        path = f"/api/books/{book}/ingest"
+        assert someone.call("GET", path + "?details=true").json()["status"] == "unavailable"
+        assert someone.call("POST", path + "/retry").json()["status"] == "unavailable"
+        assert not worker(app, own, worker_dsn).run_once()
+        cast = f"/api/books/{book}/entities"
+        assert someone.call("GET", cast).json()["gaps"] is True
+        assert "gaps" not in someone.call("GET", cast + "?bookmark=1").json()
         someone.mark(book, [9])
         drain(worker(app, own, worker_dsn), 60)
         assert writer.calls == calls and len(built_for(database, someone.owner, book)) == 4

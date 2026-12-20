@@ -199,3 +199,15 @@ test("a book in no series is asked about once; one that is, again when the readi
   rerender(<Probe book="b" version="3" />);
   await waitFor(() => expect(ask).toHaveBeenCalledTimes(3));
 });
+
+test("checking a possible namesake shows only their own earlier story and makes no decision", async () => {
+  const maybe = looking("likely");
+  const book = { ...first, ...match("likely"), ties: [], events: [{ chapter: 1, text: "Mara apologizes." }], scenes: [] };
+  vi.spyOn(api, "personHistory").mockResolvedValue({ books: [book,
+    { ...book, book_id: "b", how: "name", events: [{ chapter: 2, text: "A different Mara." }] }] });
+  render(<EarlierNote id={1} earlier={maybe} full />);
+  fireEvent.click(screen.getByRole("button", { name: "Look back at Book 1 first" }));
+  await screen.findByText("Mara apologizes.");
+  expect(screen.queryByText("A different Mara.")).toBeNull();
+  expect(maybe.decide).not.toHaveBeenCalled();
+});

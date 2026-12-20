@@ -90,14 +90,21 @@
 }
 .scene-page[open] { display: flex; flex-direction: column; }
 .scene-page::backdrop { background: rgb(0 0 0 / .45); }
-.scene-page header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-shrink: 0; }
+.scene-page header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; flex-shrink: 0; }
+@media (max-width: 480px) {
+  .scene-page header { gap: 0 .5rem; }
+  .scene-page header h2 { flex-basis: 100%; }
+}
 .scene-page h2 { margin: 0; font: 1.4rem var(--m-book); overflow-wrap: anywhere; }
 .scene-page button { flex-shrink: 0; max-width: 60%; }
 .scene-page blockquote:not(.sr-only) {
+  white-space: pre-line;
   overflow-y: auto; overscroll-behavior: contain; margin: 0; padding-block: .5rem;
   overflow-wrap: anywhere; font: 1.15rem/1.55 var(--m-book);
 }
-.scene-book { flex: 1; min-height: 0; }
+.scene-content { flex: 1; min-height: 0; position: relative; }
+.scene-content .scene-book, .scene-content blockquote:not(.sr-only) { position: absolute; inset: 0; }
+.scene-content blockquote:not(.sr-only) { padding-inline: clamp(.25rem, 3vw, 3rem); }
 .scene-book foliate-view { display: block; width: 100%; height: 100%; }
 .scene-steps { display: flex; justify-content: space-between; gap: 1rem; flex-shrink: 0; }
 .scene-page .scene-steps button:disabled { color: var(--m-soft); text-decoration: none; cursor: default; }

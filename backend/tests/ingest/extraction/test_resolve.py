@@ -237,3 +237,14 @@ def test_resolve_chapter_collapses_intra_chapter_duplicate_of_new_entity():
     assert out[0][1]["action"] == "create"
     assert out[1][1]["action"] == "merge"
     assert out[1][1]["entity_id"] == ("PENDING", 0)         # points at the first decision's index
+
+
+def test_a_parent_alias_does_not_resolve_to_the_child_even_with_duplicate_prior_roles():
+    son = _roster_entry(1, "Edmond Dantès", aliases=["Dantès", "Edmond"])
+    father = _ent("my father", aliases=["Dantès’ father", "old Dantès", "father Dantès"],
+                  matched=True)
+    role = _roster_entry(2, "my father")
+    assert resolve_one(father, [son, role])["entity_id"] == 2
+    assert resolve_one(father, [son, role, _roster_entry(3, "my father")])["action"] == "create"
+    assert resolve_one(_ent("Dantès"), [_roster_entry(2, "my father",
+                                                       aliases=["Father Dantès"])])["action"] == "create"

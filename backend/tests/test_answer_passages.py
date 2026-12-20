@@ -17,7 +17,7 @@ from app.read_map import GAP  # noqa: E402
 
 def verdict(state, kind=None, score=.98):
     """The judge's answer: the line that is the claim word for word, or ``kind``; then whether it states it."""
-    if "line" in state:
+    if "excerpt" in state:
         return {"states": {"noul": score}}
     line = next((n for n, item in state["lines"].items() if item["text"] == state["claim"]), "none")
     return {"excerpt_support": {"choice": kind or line, "probabilities": {kind or line: score}}}
@@ -225,8 +225,8 @@ def test_a_line_is_confirmed_on_its_own_and_two_printed_together_can_say_one_thi
 
     def judge(confirmed):
         def run(state, _):
-            if "line" in state:
-                return {"states": {"noul": .97 if state["line"]["text"] == confirmed else .4}}
+            if "excerpt" in state:
+                return {"states": {"noul": .97 if state["excerpt"] == confirmed else .4}}
             # Lines that could all do share the vote: none reaches .9 and none needs to.
             return {"excerpt_support": {"probabilities": {n: .9 / len(state["lines"]) for n in state["lines"]}}}
         return run
@@ -452,3 +452,206 @@ def test_marked_chapters_before_opening_the_book_keep_the_zero_frontier_reply(ma
     assert "passages" not in answer
     read_page(api, bid, 1, 1, 8)
     assert ask(api, bid)[-1]["answer"]["passages"][0]["atom"] == 1
+
+
+def test_evidence_starts_with_the_stronger_window_and_never_truncates_a_long_sentence():
+    lines = "There were flowers on the table. Mara had gathered them for her mother."
+    claim = "Mara gathered flowers for her mother."
+    anchors, offered = found(pool(lines), claim, kind="1")
+    assert len(anchors) == len(offered) == 1
+    assert offered[0]["lines"]["1"]["text"] == lines
+    long = "Mara saw " + "the old clocks, " * 35 + "and ran down the stairs."
+    anchor, = found(pool(long), long)[0]
+    assert (anchor["start"], anchor["stop"]) == (0, len(long))
+    assert not found(pool(long), long, score=.89)[0]
+    assert not pool(long, source=long[9:])
+    leading = "The first month Mara led by three marks. The second Corvus beat her by five."
+    assert found(pool(leading), "One month Mara led by three marks, and the next Corvus won by five.", kind="1")[0]
+
+
+def test_even_confident_checks_cannot_turn_a_rumour_or_a_persons_words_into_a_fact():
+    for source, claim in (
+        ("Mara warned Corvus.", "Corvus warned Mara."),
+        ("Mara sent two letters.", "Mara sent one letter."),
+        ("Mara arrived on 24 May.", "Mara arrived on 25 May."),
+        ("Maria thanked Corvus.", "Marie thanked Corvus."),
+        ("Rumour had it that Mara warned Corvus.", "Mara warned Corvus."),
+        ("“I love waiting,” Mara said sarcastically.", "Mara loved waiting."),
+        ("“I warned Corvus,” said Mara. Mary waited.", "Mary said “I warned Corvus.”"),
+        ("“Let us hope Corvus will be released,” replied Mara.", "Mara hoped Corvus would be released."),
+        ("Mara and Corvus waited. “That gentleman will gladly dance with you.”",
+         "Mara asked Corvus to dance."),
+        ("Mara warned Corvus.", "Mara warned Corvus and gave him money."),
+    ):
+        assert not found(pool(source), claim, kind="1")[0], claim
+    for claim in ("According to Mara, Corvus took the money.", "If Mara leaves, Corvus will be alone.",
+                  "Mara called Corvus “polite, but hardly honest.”"):
+        assert answer_passages._parts(claim) == [claim]
+
+
+def test_an_unresolved_volume_cannot_shed_its_number_and_borrow_another_books_line():
+    from app.series import volume_opening
+
+    claim = "Mara carried a lantern."
+    opening = volume_opening({"book_id": "b", "number": 2}, [
+        {"number": 1, "book": {"book_id": "a", "title": "The beginning"}}])
+    evidence = Evidence(pool(claim), opening=opening, run=lambda state, _: verdict(state, "1"))
+    for number in (1, 3):
+        sentence = f"In book {number}, {claim}"
+        assert evidence.find(sentence, sentence) is None
+    current = f"In book 2, {claim}"
+    assert evidence.find(current, current)[1] == claim
+    evidence.close()
+
+
+def test_a_date_alone_cannot_stand_in_for_the_action_it_qualifies():
+    sentence = "Mara imagined returning to the harbour, forty years in the future."
+    assert "forty years in the future" not in answer_passages._parts(sentence)
+    assert sentence in answer_passages._parts(sentence)
+
+
+def test_repeated_exclamation_must_be_complete_and_have_the_right_speaker():
+    text = 'Mara held the lantern and said in a whisper: “Run! Run!”'
+    claim = 'Mara held the lantern and called “Run!”'
+    [ref], [state] = found(pool(text), claim, kind="1")
+    assert state["lines"]["1"]["text"] == text and ref["stop"] == len(text)
+    assert not found(pool(text, source=text[:-6]), claim, kind="1")[0]
+    assert not found(pool(text), claim, kind="1", score=.89)[0]
+    for source in ('Mara held the lantern and Simon said “Run!”',
+                   'Mara held the lantern. “Run!” said Simon to Mara.',
+                   'Mara held the lantern. Simon said to Mara, “Run!”',
+                   'Mara held the lantern and said that Simon shouted “Run!”'):
+        assert not found(pool(source), claim, kind="1")[0]
+    assert found(pool('Mara had called him “careless” before.'), 'Mara called him “careless.”', kind="1")[0]
+
+
+def test_role_and_negative_checks_even_with_two_erroneous_judgments():
+    for text, claim in (
+        ("Mara quietly warned Simon.", "Simon warned Mara."),
+        ("Mara gave a parcel to Simon.", "Simon gave Mara a parcel."),
+        ("Mara was warned by Simon.", "Mara warned Simon."),
+        ("Mara warned Simon.", "Mara was warned by Simon."),
+        ("Mara denied warning Simon.", "Mara warned Simon."),
+        ("Mara did not warn Tom, but she warned Simon.", "Mara did not warn Simon."),
+        ("Without considering it, Mara jumped.", "Mara considered it before jumping."),
+    ):
+        assert not found(pool(text), claim, kind="1")[0]
+    assert found(pool("Mara was warned by Simon."), "Simon warned Mara.", kind="1")[0]
+    assert found(pool("Mara jumped, never considering the danger."),
+                 "Mara jumped without considering the danger.", kind="1")[0]
+
+
+def test_a_second_visible_sentence_gets_a_turn_before_more_checks_of_the_first():
+    from threading import Event
+
+    entered, resume = Event(), Event()
+    asked = []
+    first = "Mara picked the flowers, and she went home to her mother."
+    second = "Corvus carried a lantern."
+
+    def check(state, _):
+        if "lines" in state:
+            asked.append(state["claim"])
+            entered.set()
+            assert resume.wait(3)
+        return verdict(state)
+
+    ev = Evidence(pool("Mara picked the flowers. She went home. " + second), run=check)
+    for sentence in (first, second):
+        ev.told(sentence, {"book_assertion": {"noul": .99}})
+        ev.show(sentence)
+        assert entered.wait(3)
+    resume.set()
+    [ref] = ev.anchors()
+    assert ref["claim"] == second
+    assert asked[:2] == [first, second] and len(asked) > 2
+
+
+def test_short_speech_keeps_the_printed_speaker_and_cannot_borrow_another():
+    text = "“Fire!” cried Mara to Simon."
+    assert [item.text for item in pool(text)] == [text]
+    assert found(pool(text), "Mara cried “Fire!”", kind="1")[0]
+    assert not found(pool(text), "Simon cried “Fire!”", kind="1")[0]
+
+
+def test_none_can_win_over_multiple_partial_lines_and_context_is_separate():
+    claim = "Mara found the golden key."
+    items = pool("Mara went to the gate. Mara found the golden key. Simon arrived later.")
+    calls = []
+
+    def check(state, _):
+        calls.append(state)
+        if "excerpt" in state:
+            return verdict(state)
+        return {"excerpt_support": {"probabilities": {"1": .35, "2": .25, "none": .40}}}
+
+    ev = Evidence(items, run=check)
+    try:
+        assert ev.find(claim, claim) is None
+        assert calls and all("excerpt" not in state for state in calls)
+        ev.run = lambda state, _: calls.append(state) or verdict(state)
+        assert ev.find(claim, claim)[0].text == claim
+        assert calls[-1]["excerpt"] == claim
+        assert calls[-1]["context"]["before"] == "Mara went to the gate. "
+        assert calls[-1]["context"]["after"] == " Simon arrived later."
+    finally:
+        ev.close()
+
+
+def test_only_join_a_paragraph_when_each_end_contributes_and_the_whole_stretch_is_available():
+    from dataclasses import replace
+
+    lead = "Marian was a girl of seventeen."
+    middle = "It was a sunny day. Her brother was already working."
+    end = "Marian was a boarder at the academy."
+    text = f"{lead} {middle} {end}"
+    claim = "Marian is a seventeen-year-old boarder at the academy."
+    items = pool(text)
+    links, offered = found(items, claim, kind="1")
+    assert links[0]["stop"] == len(text)
+    assert offered[0]["lines"]["1"]["text"] == text
+    for broken in (items[:1] + items[2:], [*items[:-1], replace(items[-1], stretch=500)],
+                   [*items[:-1], replace(items[-1], book_id="other")]):
+        assert all(text != line["text"] for request in found(broken, claim)[1] for line in request["lines"].values())
+    assert found(items, end)[1][0]["lines"]["1"]["text"] == end
+
+
+def test_dialogue_discussion_is_not_a_speech_to_the_person_discussed():
+    text = ("“Well, Jonas, you look worried,” said Peter. “Nonsense!” said Mara, "
+            "“a lad of his make was born to be lucky. You are laughing at him, Peter.”")
+    assert not found(pool(text), "Mara tells Jonas that a lad of his make was born to be lucky.", kind="1")[0]
+    assert found(pool(text), "Mara tells Peter that a lad of his make was born to be lucky.", kind="1")[0]
+    addressed = "“Mara, this is your doing. You persuaded him to stay.”"
+    assert found(pool(addressed), "Mara persuaded him to stay.", kind="1")[1][0]["lines"]["1"]["text"] == addressed
+
+
+def test_a_passage_preserves_a_mid_sentence_source_and_the_noun_after_paired_adjectives():
+    attributed = "Mara, according to Jonas, gives money freely and helps the poor."
+    assert answer_passages._parts(attributed) == [attributed]
+    subject = "Mara was moved by Jonas’s pleased, uncertain reaction"
+    assert subject in answer_passages._parts(subject + ", while Simon was not.")
+
+
+def test_home_checks_the_two_labeled_sides_separately_and_keeps_exact_claims():
+    from dataclasses import replace
+
+    first = 'Mara in “The Winter Garden” planted the roses'
+    second = 'Juno in The Harbour planted the tulips.'
+    sentence = first + ', while ' + second
+    a = replace(pool('Mara planted the roses.', 'a')[0], book_title='The Winter Garden')
+    b = replace(pool('Juno planted the tulips.', 'b')[0], book_title='The Harbour')
+
+    def run(state, _):
+        if "lines" in state:
+            assert {row["book"] for row in state["lines"].values()} == {
+                a.book_title if state["claim"] == first else b.book_title}
+        return verdict(state, "1", .98 if state["claim"] == first else score)
+
+    for score, expected in [(.98, [first, second]), (.89, [first])]:
+        evidence = Evidence([a, b], compare=True, run=run)
+        evidence.told(sentence, {"book_assertion": {"noul": .99}})
+        evidence.show(sentence)
+        assert [item["claim"] for item in evidence.anchors()] == expected
+    for unsafe in ("Perhaps " + sentence, 'Mara said “' + sentence + '”',
+                   sentence.replace('the tulips', '“the tulips”'), sentence.replace("Harbour", "Sea")):
+        assert not answer_passages._book_clauses(unsafe, {a.book_title, b.book_title})

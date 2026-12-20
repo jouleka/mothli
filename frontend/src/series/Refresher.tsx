@@ -88,8 +88,18 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
   const [whole, setWhole] = useState(false);
   useEffect(() => {
     if (at !== "people") return;
-    people.current?.scrollIntoView?.({ block: "start" });
-    people.current?.focus({ preventScroll: true });
+    // The sheet focuses its title on mount. Move on to the requested section after that,
+    // and keep it below the sticky title if the book fonts change the preceding text's height.
+    const heading = people.current;
+    if (!heading) return;
+    const frame = requestAnimationFrame(() => {
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView?.({ block: "start" });
+      void document.fonts?.ready.then(() => {
+        if (document.activeElement === heading) heading.scrollIntoView?.({ block: "start" });
+      });
+    });
+    return () => cancelAnimationFrame(frame);
   }, [at]);
   const said = coverage(book);
   const finished = book.state === "finished" && book.remembered === book.chapters;
@@ -109,9 +119,11 @@ function Remembered({ book, at }: { book: RefresherBook; at?: "story" | "people"
             <li key={person.entity_id}>
               <PersonAvatar id={person.entity_id} name={person.name} size={38} />
               <div><strong>{person.name}</strong>
-                {person.ties.length > 0 && <p>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</p>}
-                {person.note && <p className="refresher-last">Last I noted: {person.note}</p>}
-                {person.met && <p>{person.met.text}</p>}</div>
+                {person.reminder ? <p>{person.reminder}</p> : <>
+                  {person.ties.length > 0 && <p>{person.ties.map((tie) => tieWords(tie, person.name)).join(" · ")}</p>}
+                  {person.note && <p className="refresher-last">{person.note}</p>}
+                  {person.met && <p>{person.met.text}</p>}
+                </>}</div>
             </li>
           ))}
         </ul>

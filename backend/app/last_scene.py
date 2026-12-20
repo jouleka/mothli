@@ -177,6 +177,32 @@ def names_in(find, text, start, end):
     return [(start + found, start + stop) for found, stop in find(text[start:end])]
 
 
+def _scene_context(ch, text, span, stretch, reach):
+    """Keep visible paragraph breaks from the original text. A break uses exactly one
+    normalized space. Never change a quote, highlight, or offset (including a second name).
+    Line wrapping inside a paragraph, common in Gutenberg files, is not a break."""
+    found, stop = span
+    start, end = max(stretch[0], found - 850), min(stretch[1], stop + 850)
+    context = list(text[start:end])
+    boundary = -1
+    for block in re.split(r"\n[ \t]*\n", ch.get("text", "")):
+        words = normalize_source(block)
+        if not words:
+            continue
+        if boundary >= end:
+            break
+        if start < boundary < end - 1 and not found <= boundary < reach and text[boundary] == " ":
+            context[boundary - start] = "\n"
+        boundary += len(words) + 1
+    if start == 0:
+        # Anchor-driven files can lose the blank line after the chapter number.
+        heading = re.match(r"(?i)(?:chapter|chapitre|cap[ií]tulo|capitolo) (?:[ivxlcdm]+|\d+)\.?(?= )",
+                           text[:found])
+        if heading and "\n" not in context[:min(found, 120)]:
+            context[heading.end()] = "\n"
+    return "".join(context[:found - start]), "".join(context[stop - start:])
+
+
 def scene(ch, text, span, stretch, anchor, manifest, reach=None):
     """What the reader is shown of the name at ``span`` (to ``reach``, the end of a second name a
     quote must hold too), all of it inside its read ``stretch``."""
@@ -196,9 +222,9 @@ def scene(ch, text, span, stretch, anchor, manifest, reach=None):
     # spine file belongs to an earlier, wholly read chapter.
     full_page = (manifest.get("mode") == "file-driven" and ordinal < anchor.atom
                  and start == 0 and end == len(text))
+    before, after = _scene_context(ch, text, span, stretch, reach)
     return {"atom": ordinal, "quote": text[left:right], "name": text[found:stop],
-            "full_page": full_page, "before": text[max(start, found - 850):found],
-            "after": text[stop:min(end, stop + 850)], "prefix": text[left:found],
+            "full_page": full_page, "before": before, "after": after, "prefix": text[left:found],
             "href": ch["href"], "files": list(ch.get("source_files") or [ch["href"].split("#")[0]])}
 
 

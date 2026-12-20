@@ -4,6 +4,7 @@ All completion responses below are canned. These tests exercise orchestration, n
 and construct an explicit offline runtime even when a developer has real credentials configured.
 """
 import json
+from contextlib import contextmanager
 from threading import Lock
 from time import sleep
 from types import SimpleNamespace
@@ -33,6 +34,12 @@ class InlineExecutor:
 
 @pytest.fixture
 def runtime(tmp_path):
+    with _runtime(tmp_path) as opened:
+        yield opened
+
+
+@contextmanager
+def _runtime(tmp_path):
     settings = Settings(
         _env_file=None, allow_stub=True, data_dir=str(tmp_path / "data"),
         openai_api_key=None, anthropic_api_key=None, openai_base_url=None,
@@ -603,3 +610,80 @@ def test_pieces_run_together_after_the_first_call_and_within_the_calls_an_accoun
     assert _totals(_costs(runtime)) == {"in": 11 * len(extracted) + 13 * len(reviewed),
                                         "out": 3 * len(extracted) + 2 * len(reviewed)}
     _assert_no_pending(runtime)
+
+
+def test_local_transient_failure_retries_once_without_rebuilding_the_first_chapter(runtime, monkeypatch):
+    monkeypatch.setattr(worker_module, "_RETRY_AFTER", 0.1)
+    calls = []
+
+    def complete(system, user, *, tier, schema):
+        calls.append(schema)
+        if len(calls) == 1:
+            raise ProviderUnavailable("network", service="completion")
+        if schema is Extraction:
+            return _extraction(), {"in": 11, "out": 3}
+        return _verdict(user=user), {"in": 13, "out": 2}
+
+    monkeypatch.setattr(runtime.client, "complete", complete)
+    assert _advance(runtime)["flags"] == ["retrying"]
+    for _ in range(500):
+        if runtime.worker.status(runtime.book_id)["status"] == "done":
+            break
+        sleep(0.01)
+    assert runtime.worker.status(runtime.book_id)["status"] == "done"
+    assert runtime.catalog.get_state(runtime.book_id)["ingest_progress"] == 2
+    assert calls == [Extraction, Extraction, ExtractionVerdict]
+    _assert_no_pending(runtime)
+
+
+def test_local_shutdown_cancels_a_scheduled_memory_retry(runtime, monkeypatch):
+    calls = []
+
+    def offline(*args, **kwargs):
+        calls.append(1)
+        raise ProviderUnavailable("network", service="completion")
+
+    monkeypatch.setattr(runtime.client, "complete", offline)
+    assert _advance(runtime)["flags"] == ["retrying"]
+    timer = runtime.worker._retries[runtime.book_id]
+    runtime.worker.shutdown()
+    assert not timer.is_alive()
+    assert runtime.worker.status(runtime.book_id)["status"] == "idle"
+    assert calls == [1]
+    _assert_no_pending(runtime)
+
+
+def test_local_outage_stops_and_a_new_process_can_resume(tmp_path, monkeypatch):
+    calls = []
+    monkeypatch.setattr(worker_module, "_RETRY_AFTER", 0.1)
+
+    def offline(*args, **kwargs):
+        calls.append("offline")
+        raise ProviderUnavailable("service", service="completion")
+
+    with _runtime(tmp_path) as runtime:
+        monkeypatch.setattr(runtime.client, "complete", offline)
+        _advance(runtime)
+        path = f"/api/books/{runtime.book_id}/ingest"
+        for _ in range(500):
+            if runtime.worker.status(runtime.book_id)["flags"] == ["interrupted"]:
+                break
+            sleep(0.01)
+        assert runtime.api.get(path + "?details=true").json()["status"] == "interrupted"
+        assert runtime.catalog.get_state(runtime.book_id)["ingest_progress"] == 1
+        assert calls == ["offline", "offline"]
+        _assert_no_pending(runtime)
+
+    app = create_app(runtime.settings, ingest_executor=InlineExecutor())
+    with TestClient(app) as api:
+        def restored(system, user, *, tier, schema):
+            calls.append(schema)
+            if schema is Extraction:
+                return _extraction(), {"in": 11, "out": 3}
+            return _verdict(user=user), {"in": 13, "out": 2}
+
+        monkeypatch.setattr(app.state.client, "complete", restored)
+        assert api.get(path + "?details=true").json()["status"] == "interrupted"
+        assert api.post(path + "/retry").json() == {"status": "done"}
+        assert api.get(path).json()["ingest_progress"] == 2
+        assert calls == ["offline", "offline", Extraction, ExtractionVerdict]

@@ -14,12 +14,31 @@ from __future__ import annotations
 from psycopg.types.json import Jsonb
 
 from app.hosted.companion import OwnerBoundAdapter, as_uuid, check_position
+from app.hosted.companion.store_read_map import _by_atom
+
+
+def gap_current(conn, scope, epoch, atom, held):
+    """With the owner's book locked, verify the door and read ranges are still open."""
+    state = conn.execute(
+        """SELECT 1 FROM public.reading_state AS state JOIN public.books AS book
+             ON (state.owner_id,state.book_id,state.book_incarnation)
+              = (book.owner_id,book.id,book.incarnation)
+           WHERE state.owner_id=%s AND state.book_id=%s AND state.book_incarnation=%s
+             AND state.position_epoch=%s AND LEAST(state.bookmark,state.memory_through)>=%s
+             AND book.deleted_at IS NULL FOR SHARE""", (*scope, epoch, atom)).fetchone()
+    if not state:
+        return False
+    latest = _by_atom(conn.execute(
+        """SELECT atom,start_offset,end_offset FROM public.read_ranges
+           WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s AND atom<=%s""",
+        (*scope, atom)))
+    return atom in held and all(latest.get(n) == ranges for n, ranges in held.items() if n <= atom)
 
 
 class NotesStore(OwnerBoundAdapter):
     __slots__ = ()
 
-    def get_chapter_notes(self, book_id):
+    def get_chapter_notes(self, book_id, *, gap_scope=None):
         """Every note of this owner's live book, by chapter: {atom, source_hash, version,
         sentences (a list), dropped}."""
         try:
@@ -27,6 +46,12 @@ class NotesStore(OwnerBoundAdapter):
         except LookupError:
             return []
         with self._transaction() as conn:
+            if gap_scope is not None:
+                incarnation, epoch, atom, held = gap_scope
+                self._lock_book(conn, book)
+                if not gap_current(conn, (self._owner.value, book, as_uuid(incarnation)),
+                                   epoch, atom, held):
+                    raise LookupError("reading pass changed")
             rows = conn.execute(
                 """SELECT note.atom,note.source_hash,note.version,note.sentences,note.dropped
                    FROM public.chapter_notes AS note
@@ -40,7 +65,8 @@ class NotesStore(OwnerBoundAdapter):
                  "version": row["version"], "sentences": list(row["sentences"]),
                  "dropped": row["dropped"]} for row in rows]
 
-    def set_chapter_notes(self, book_id, atom, *, source_hash, version, sentences, dropped):
+    def set_chapter_notes(self, book_id, atom, *, source_hash, version, sentences, dropped,
+                          gap_scope=None):
         """Store one chapter's checked notes, unless notes from the same text and version are
         already there.
 
@@ -56,12 +82,20 @@ class NotesStore(OwnerBoundAdapter):
         if not all(isinstance(sentence, str) for sentence in kept):
             raise ValueError("chapter notes must be sentences")
         with self._transaction() as conn:
+            if gap_scope is not None:
+                # Serialize with read-map changes. Never put a late result into a new
+                # incarnation, a restarted reading pass, or a chapter marked unread.
+                incarnation, epoch, held = gap_scope
+                scope = (self._owner.value, as_uuid(book_id), as_uuid(incarnation))
+                self._lock_book(conn, scope[1])
+                if not gap_current(conn, scope, epoch, atom, held):
+                    return
             book = conn.execute(
                 """SELECT id,incarnation FROM public.books
                    WHERE owner_id=%s AND id=%s AND deleted_at IS NULL
                    FOR SHARE""",
                 (self._owner.value, as_uuid(book_id))).fetchone()
-            if book is None:
+            if book is None or (gap_scope is not None and book["incarnation"] != scope[2]):
                 raise LookupError("unknown book")
             conn.execute(
                 """INSERT INTO public.chapter_notes

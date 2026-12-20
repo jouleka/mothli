@@ -899,7 +899,7 @@ def test_answer_passages_require_current_owners_visible_assistant_turn(chat_app,
     stand = StandIns(client, monkeypatch, reply=line(2, 31))
 
     def review(state, questions, **options):
-        if "line" in state:
+        if "excerpt" in state:
             return {"states": {"noul": .99}}, {"in": 1, "out": 1}
         if "excerpt_support" not in questions:
             return stand.evaluate(state, questions, **options)

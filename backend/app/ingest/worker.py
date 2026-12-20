@@ -33,6 +33,7 @@ from contextlib import contextmanager
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from app.llm.client import ProviderUnavailable
 from app.cost import usd_of
 from app.ingest.chapter_extraction import ChapterExtraction
 # Names moved to ``chapter_extraction`` and still imported from here by callers and tests.
@@ -46,6 +47,16 @@ from app.ingest.extraction.chapter_text import segment_for_ingest
 from app.ingest.manifest import load_manifest, position_length, source_epub_path
 
 _GATING = ("coverage gap", "anchor resolution")
+_RETRY_AFTER = 30
+
+
+def _transient(exc):
+    # A review failure can wrap the underlying provider exception.
+    while exc is not None:
+        if isinstance(exc, ProviderUnavailable):
+            return exc.kind in ("network", "service", "rate_limit")
+        exc = exc.__cause__
+    return False
 
 
 class _IngestStopping(RuntimeError):
@@ -79,6 +90,7 @@ class IngestWorker:
         self._mu = threading.Lock()                  # guards _state/_running (not the per-book lock)
         self._state = {}                             # book_id -> {status, error, flags, target, generation}
         self._running = set()
+        self._retries = {}
         self._verified = {}                          # book_id -> (incarnation, generation, validated ordinal)
         self._lifecycle_locks = {}                   # book_id -> lifecycle lock entry
         self._segcache_max = getattr(settings, "segmentation_cache_max_entries", 8)
@@ -108,7 +120,16 @@ class IngestWorker:
                     self._state[book_id] = st
                     self.invalidate_book(book_id)
                 target_ordinal = int(target_ordinal)
-                st["target"] = max(st["target"], target_ordinal)
+                # A previous failed attempt may have targeted a now-rewound bookmark.
+                if st["flags"] == ["interrupted"]:
+                    st["target"] = target_ordinal
+                else:
+                    st["target"] = max(st["target"], target_ordinal)
+                if book_id in self._retries:
+                    if st["flags"] in (["retrying"], ["retried"]):
+                        # The timer already owns the next attempt at this incarnation.
+                        return
+                    self._retries.pop(book_id).cancel()
                 st["generation"] += 1
                 self._verified[book_id] = (incarnation, st["generation"], 0)
                 st["error"] = None
@@ -134,7 +155,7 @@ class IngestWorker:
                     return
                 generation, incarnation = successor
 
-    def _after_failure(self, book_id, generation, incarnation, error):
+    def _after_failure(self, book_id, generation, incarnation, error, *, transient=False):
         with self._mu:
             st = self._state[book_id]
             self._running.discard(book_id)
@@ -146,7 +167,37 @@ class IngestWorker:
                 self._running.add(book_id)
                 return st["generation"], st["incarnation"]
             st["status"], st["error"] = "error", error
+            if transient and "retried" not in st["flags"]:
+                # A single delayed retry, outside the two extraction threads. Only an explicit
+                # enqueue (a new generation) can start a new retry budget.
+                timer = threading.Timer(_RETRY_AFTER, self._resume, (book_id, generation, incarnation))
+                timer.daemon = True
+                self._retries[book_id] = timer
+                st["flags"] = ["retrying"]
+                timer.start()
+            elif transient:
+                st["flags"] = ["interrupted"]
+            else:
+                st["flags"] = []
             return None
+
+    def _resume(self, book_id, generation, incarnation):
+        with self.book_lifecycle(book_id):
+            with self._mu:
+                st = self._state[book_id]
+                if self._retries.get(book_id) is not threading.current_thread():
+                    return
+                if self._stopping.is_set() or st["generation"] != generation:
+                    del self._retries[book_id]
+                    return
+                st.update(status="running", flags=["retried"], error=None)
+                self._running.add(book_id)
+        try:
+            self._submit(book_id, generation, incarnation)
+        finally:
+            with self._mu:
+                if self._retries.get(book_id) is threading.current_thread():
+                    del self._retries[book_id]
 
     def status(self, book_id):
         book = self._catalog.get_book(book_id) if self._catalog is not None else None
@@ -213,6 +264,15 @@ class IngestWorker:
 
     def shutdown(self):
         self._stopping.set()
+        with self._mu:
+            timers = list(self._retries.values())
+            for book_id, timer in self._retries.items():
+                timer.cancel()
+                self._state[book_id].update(status="idle", flags=[], error=None)
+            self._retries.clear()
+        # A timer already past its cancellation point might still be submitting work.
+        for timer in timers:
+            timer.join()
         if self._own_executor:
             self._executor.shutdown(wait=True, cancel_futures=True)
         with self._mu:
@@ -251,6 +311,20 @@ class IngestWorker:
                     target = self._state[book_id]["target"]
                     generation = self._state[book_id]["generation"]
                     incarnation = self._state[book_id]["incarnation"]
+                    resumed = "retried" in self._state[book_id]["flags"]
+                if resumed and self._catalog is not None:
+                    # A rewind during backoff may not enqueue. Recheck the saved target
+                    # before paying again, as the hosted worker rechecks the read map.
+                    current = self._catalog.get_state(book_id)
+                    if current is None or not self._settings.reader_memory_ingest:
+                        raise _IngestStopping()
+                    self._require_incarnation(book_id, incarnation)
+                    self.verified_source(book_id, self._catalog.get_book(book_id))
+                    with self._mu:
+                        state = self._state[book_id]
+                        if state["generation"] != generation or state["incarnation"] != incarnation:
+                            continue
+                        target = state["target"] = min(state["target"], current["bookmark"])
                 validated = self._ingest_upto(book_id, target, incarnation, generation)
                 with self._mu:
                     state = self._state[book_id]
@@ -261,6 +335,7 @@ class IngestWorker:
                         return
                     if self._state[book_id]["target"] <= validated:
                         self._state[book_id]["status"] = "done"
+                        self._state[book_id]["flags"] = []
                         self._state[book_id]["error"] = None      # a successful run clears stale errors
                         self._running.discard(book_id)
                         break
@@ -272,7 +347,7 @@ class IngestWorker:
                     self._state[book_id]["error"] = None
         except Exception as e:                       # surface, never crash the pool silently
             successor = self._after_failure(
-                book_id, generation, incarnation, f"{type(e).__name__}: {e}"
+                book_id, generation, incarnation, f"{type(e).__name__}: {e}", transient=_transient(e)
             )
             if successor is not None:
                 self._submit(book_id, *successor)

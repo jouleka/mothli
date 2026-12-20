@@ -56,6 +56,7 @@ GATED = {
     ("PUT", "/api/books/{book_id}/earlier/{entity_id}"),
     ("GET", "/api/books/{book_id}/notes"),
     ("GET", "/api/books/{book_id}/ingest"),
+    ("POST", "/api/books/{book_id}/ingest/retry"),
     ("POST", "/api/reader/ask/stream"),
     ("GET", "/api/reader/conversation"),
 }
@@ -299,6 +300,7 @@ def requests_for(book: str = BOOK) -> list[tuple[str, str, dict | None]]:
          {"book_id": str(uuid.uuid4()), "entity_id": str(uuid.uuid4()), "same": True}),
         ("GET", f"/api/books/{book}/notes?bookmark=3", None),
         ("GET", f"/api/books/{book}/ingest", None),
+        ("POST", f"/api/books/{book}/ingest/retry", None),
         ("POST", "/api/reader/ask/stream", {"question": "What next?"}),
         ("GET", "/api/reader/conversation", None),
     ]

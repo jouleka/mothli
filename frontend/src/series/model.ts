@@ -13,7 +13,7 @@ type InSeries = { series_id: string; name: string; number: number | null };
 /** An earlier volume as far as it was read; `remembered` is how many chapters Mothli has notes on. */
 export type EarlierBook = {
   book_id: string; title: string; number: number | null; chapters: number; read: number; through: number;
-  state: "finished" | "partly" | "unread"; remembered: number;
+  state: "finished" | "partly" | "unread"; remembered: number; gaps?: boolean;
 };
 /** The first thing somebody had a part in there, with its chapter. */
 export type Met = { chapter: number; text: string };
@@ -24,7 +24,7 @@ export type Earlier = {
   series: InSeries | null; books: EarlierBook[];
   people: { entity_id: EntityId; name: string; type: string; earlier: EarlierMatch[] }[];
 };
-export type RefresherPerson = { entity_id: EntityId; name: string; note: string | null; met?: Met | null; ties: { label: string; name: string }[] };
+export type RefresherPerson = { reminder?: string; entity_id: EntityId; name: string; note: string | null; met?: Met | null; ties: { label: string; name: string }[] };
 export type RefresherBook = EarlierBook & {
   last: { chapter: number; text: string }[]; story: { chapter: number; text: string }[]; people: RefresherPerson[];
 };
@@ -157,6 +157,10 @@ export function suggestedName(titles: readonly string[]): string {
 /** How much of an earlier volume Mothli can speak of, when that is not all of it. */
 export function coverage(book: EarlierBook): string | null {
   if (book.state === "unread") return `You haven’t read ${book.title} here, so I can’t remind you of it.`;
+  if (book.gaps) return `I couldn’t make notes on every chapter of ${book.title}. Here’s what I could verify.`;
+  if (book.through > book.remembered && book.state === "partly") return book.remembered
+    ? `I have notes through chapter ${book.remembered} of ${book.title}.`
+    : `I don’t have notes on ${book.title} yet.`;
   if (book.state === "partly") return book.remembered
     ? `You read up to chapter ${book.through} of ${book.chapters}, so I stop there too.`
     : `You’ve read parts of ${book.title}. I can remind you once its first chapters are read in order.`;

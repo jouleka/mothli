@@ -6,6 +6,11 @@ import type { SceneLookup } from "./LastScene";
 import { useVolumePage } from "../series/volumePage";
 import "./answer-passages.css";
 
+// Only the preview changes. Scene lookup still needs the exact normalized text.
+const previewText = (text: string) => text
+  .replace(/^((?:(?:VOLUME|BOOK) (?:[IVXLCDM]+|\d+)\.? )?CHAPTER (?:[IVXLCDM]+|\d+)\.?) (?=\S)/u, "$1\n\n")
+  .replace(/ +([.,:;!?])/gu, "$1");
+
 type Props = { passages: AnswerPassage[]; body: string; bookId?: string; lookup?: SceneLookup; onRevoked?(): void };
 
 /** The same disclosure on a live reply, a reloaded turn and a checked Notebook entry.
@@ -80,9 +85,11 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
       if (!source?.name || source.atom !== p.atom || !source.quote.startsWith(source.prefix + source.name))
         throw new Error("Source changed");
       if (!revisit) return setScene(source);
-      if (elsewhere(p)) {
+      // An illustrated cover can have no text anchor. A verified saved reply
+      // still has a source of its own. Use the temporary reader as at Home.
+      if (elsewhere(p) || !lookup?.locate) {
         await openVolume(p.book_id, source, p.book_title + " · " + p.chapter_label, signal);
-      } else if (lookup?.locate) {
+      } else {
         const result = await lookup.locate(source, signal);
         if (!signal.aborted) lookup.open({ ...result, label: p.chapter_label, fromAnswer: true });
       }
@@ -117,19 +124,25 @@ function Disclosure({ passages, body, bookId, lookup, onRevoked }: Props) {
     {at !== null && <div className="answer-leaf" id={id} ref={preview}>
       <div className="answer-leaf-heading">
         <strong>{scene && elsewhere(current) && <>{current.book_title} · </>}{scene && current.chapter_label.replace(" ", "\u00a0")}</strong>
-        {many && <button type="button" onClick={() => void show(1 - at)}>
-          {at ? <><Icon name="arrowLeft" size={14} /> Previous moment</>
-            : <>Next moment <Icon name="arrowRight" size={14} /></>}
-        </button>}
+        {many && <div className="answer-step">
+          <span aria-live="polite">Moment {at + 1} of {passages.length}</span>
+          <button type="button" onClick={() => void show(1 - at)}>
+            {at ? <><Icon name="arrowLeft" size={14} /> Previous moment</>
+              : <>Next moment <Icon name="arrowRight" size={14} /></>}
+          </button>
+        </div>}
       </div>
       {scene && <>
         {(current.kind === "interpretation" || body !== current.claim) &&
-          <div className="answer-link">{current.kind === "interpretation" && <b>{body === current.claim ? "I’m interpreting this line" : "My reading · "}</b>}{body !== current.claim && current.claim}</div>}
+          <div className="answer-link">
+            <b>{current.kind === "interpretation" ? "My reading" : "From my answer"}</b>
+            {current.claim}
+          </div>}
         {/* EPUB text-node joins can insert a space between emphasis and punctuation. */}
-        <blockquote>{scene.name.replace(/ +([.,])/gu, "$1")}</blockquote>
-        {(elsewhere(current) || lookup?.locate) && <button type="button" aria-disabled={opening} onClick={() => opening || void show(at, true)}>
+        <blockquote>{previewText(scene.name)}</blockquote>
+        <button type="button" aria-disabled={opening} onClick={() => opening || void show(at, true)}>
           {opening ? "Opening…" : "Open scene"} <Icon name="arrowRight" size={15} />
-        </button>}
+        </button>
       </>}
       <div role="status">{problem || (!scene ? "Finding the page…" : "")}</div>
       {problem && <button type="button" onClick={() => void show(at)}>Retry</button>}

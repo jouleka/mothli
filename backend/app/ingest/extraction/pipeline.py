@@ -271,10 +271,16 @@ def _write_chapter(mem, ch, extraction, *, identity, extractor_version, roster, 
 
     # edges / events / themes (references resolved against known entities; unknowns flagged, not crashed)
     unresolved = 0
+    # Independently reviewed pieces can repeat a tie. Compare resolved IDs only within
+    # this chapter and preserve direction, wording and the full history across chapters.
+    written_edges = set()
     for rel in extraction["relationships"]:
         s, t = name2id.get(_norm(rel["src"])), name2id.get(_norm(rel["dst"]))
         if s and t:
-            mem.add_edge(s, t, rel["rel_type"], rel["label"], ordinal, extractor_version=xv)
+            edge = (s, t, rel["rel_type"], rel["label"])
+            if edge not in written_edges:
+                mem.add_edge(*edge, ordinal, extractor_version=xv)
+                written_edges.add(edge)
         else:
             unresolved += 1
     dropped_parts = 0

@@ -95,3 +95,16 @@ def test_half_a_hyphenated_name_and_a_month_are_no_mention_and_a_folded_id_answe
     assert named("2") == "Jo March"             # not the month
     assert named("10") == "Saint-Méran"         # an id folded into the entry (ADR 0063)
 
+
+
+def test_display_breaks_follow_read_paragraphs_without_changing_the_anchor():
+    source = "CHAPTER II.\nA visitor\n \nThe captain\nlooked up.\n\nRed arrived.\n\nNo one followed. Here. SECRET"
+    text = " ".join(source.split())
+    s = lookup([source], {1: [(0, len(text))]}, 1, "Here.")
+    assert s["before"] == "CHAPTER II. A visitor\nThe captain looked up.\n"
+    assert s["after"] == " arrived.\nNo one followed. "
+    assert s["quote"] == text[:text.index("Here.")]
+    assert s["quote"].startswith(s["prefix"] + s["name"])
+    assert (s["before"] + s["name"] + s["after"]).replace("\n", " ") == s["quote"]
+    anchored = "Chapter III. Red arrived. Here."
+    assert lookup([anchored], {1: [(0, len(anchored))]}, 1, "Here.")["before"] == "Chapter III.\n"

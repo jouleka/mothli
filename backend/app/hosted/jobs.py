@@ -59,6 +59,9 @@ _FAILURE_CODES = frozenset(
 # ADR 0042 part 5: this many chapters in a row kept unremembered stop a book's story memory (the
 # model is likely failing every chapter, each paid for twice and kept empty).
 UNREMEMBERED_IN_A_ROW = 3
+# A short per-book fence for the gap between folding any waiting request and requeueing
+# the original job. A concurrent page turn must see either the retry or the final failure.
+MEMORY_QUEUE_LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text, 62))"
 
 
 class LostLeaseError(RuntimeError):
@@ -210,6 +213,8 @@ class ClaimedJob:
     attempt_no: int
     worker_id: str
     lease_token: str = field(repr=False)
+    gap_atom: int | None = None
+    gap_epoch: int | None = None
 
 
 def _seconds(value: timedelta, *, allow_zero: bool = False) -> float:
@@ -318,6 +323,23 @@ class PostgresWorkerRepository(PassageSetWrites):
             raise ValueError("worker id must use the bounded content-free identifier format")
 
     @staticmethod
+    def _fold_memory_request(conn, owner_id, job_id, book_id, failure=None):
+        """The retry rereads the whole target. A page turn during a failed attempt must
+        not replace that attempt with a fresh budget and no backoff (ADR 0061)."""
+        conn.execute(MEMORY_QUEUE_LOCK, (book_id,))
+        conn.execute(
+            """
+            UPDATE public.jobs AS waiting
+            SET state='cancelled',completed_at=now(),updated_at=now(),
+                sanitized_error=%s::jsonb
+            FROM public.jobs AS active
+            WHERE active.owner_id=%s AND active.id=%s AND active.kind='story_memory'
+              AND (waiting.owner_id,waiting.book_id,waiting.book_incarnation,waiting.kind)
+                = (active.owner_id,active.book_id,active.book_incarnation,active.kind)
+              AND waiting.state='pending'
+            """, (Jsonb(failure.as_json()) if failure else None, owner_id, job_id))
+
+    @staticmethod
     def _requeue(
         conn: psycopg.Connection,
         *,
@@ -363,7 +385,7 @@ class PostgresWorkerRepository(PassageSetWrites):
     def _recover_expired(cls, conn: psycopg.Connection) -> None:
         rows = conn.execute(
             """
-            SELECT attempt.owner_id,attempt.job_id,attempt.attempt_no,job.kind,
+            SELECT attempt.owner_id,attempt.job_id,attempt.attempt_no,job.kind,job.book_id,
                    job.attempt_count,job.max_attempts,job.cancellation_requested_at
             FROM public.job_attempts AS attempt
             JOIN public.jobs AS job
@@ -383,6 +405,8 @@ class PostgresWorkerRepository(PassageSetWrites):
                 """,
                 (row["owner_id"], row["job_id"], row["attempt_no"]),
             )
+            if row["kind"] == "story_memory" and row["cancellation_requested_at"] is None:
+                cls._fold_memory_request(conn, row["owner_id"], row["job_id"], row["book_id"])
             if row["cancellation_requested_at"] is not None:
                 conn.execute(
                     """
@@ -427,6 +451,7 @@ class PostgresWorkerRepository(PassageSetWrites):
         worker_id: str,
         lease_for: timedelta,
         kinds: frozenset[str] | None = None,
+        gap_notes: bool = False,
     ) -> ClaimedJob | None:
         """Lease the next job, of ``kinds`` only when given (the kinds this worker can run).
 
@@ -455,13 +480,15 @@ class PostgresWorkerRepository(PassageSetWrites):
                 row = conn.execute(
                     """
                     SELECT job.owner_id,job.id,job.book_id,job.book_incarnation,
-                           job.kind,job.attempt_count
+                           job.kind,job.attempt_count,job.payload_metadata
                     FROM public.jobs AS job
                     WHERE job.state='pending' AND job.run_after<=now()
                       AND job.cancellation_requested_at IS NULL
                       AND job.attempt_count<job.max_attempts
                       AND NOT (job.owner_id=ANY(%(blocked)s::uuid[]))
-                      AND (%(kinds)s::text[] IS NULL OR job.kind=ANY(%(kinds)s::text[]))
+                      AND (%(kinds)s::text[] IS NULL OR job.kind=ANY(%(kinds)s::text[])
+                           OR (%(gaps)s AND job.kind='chapter_notes'
+                               AND job.payload_metadata ? 'gap_atom'))
                       AND (job.kind<>ALL(%(companion)s::text[]) OR (
                         (job.kind IN ('story_memory','passage_index')
                          OR NOT (job.owner_id=ANY(%(capped)s::uuid[])))
@@ -478,6 +505,7 @@ class PostgresWorkerRepository(PassageSetWrites):
                     LIMIT 1
                     """,
                     {"blocked": blocked_owners, "kinds": wanted, "capped": capped_owners,
+                     "gaps": gap_notes,
                      "companion": sorted(COMPANION_KINDS)},
                 ).fetchone()
                 if row is None:
@@ -582,6 +610,8 @@ class PostgresWorkerRepository(PassageSetWrites):
             attempt_no=attempt_no,
             worker_id=worker_id,
             lease_token=token,
+            gap_atom=row["payload_metadata"].get("gap_atom"),
+            gap_epoch=row["payload_metadata"].get("gap_epoch"),
         )
 
     @staticmethod
@@ -987,6 +1017,9 @@ class PostgresWorkerRepository(PassageSetWrites):
                     (claim.owner_id, claim.job_id),
                 )
             elif failure.retryable and row["attempt_count"] < row["max_attempts"]:
+                if row["kind"] == "story_memory":
+                    self._fold_memory_request(conn, claim.owner_id, claim.job_id, claim.book_id, failure)
+                    retry_seconds *= 2 ** min(row["attempt_count"] - 1, 4)
                 self._requeue(
                     conn,
                     owner_id=claim.owner_id,
@@ -996,6 +1029,8 @@ class PostgresWorkerRepository(PassageSetWrites):
                     failure=failure,
                 )
             else:
+                if row["kind"] == "story_memory" and failure.retryable:
+                    self._fold_memory_request(conn, claim.owner_id, claim.job_id, claim.book_id, failure)
                 conn.execute(
                     """
                     UPDATE public.jobs

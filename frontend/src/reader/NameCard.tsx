@@ -126,6 +126,7 @@ export function NameCard({
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
         {isBack(sceneLookup?.earlier, person.entity_id) && !mine?.hidden ? `Back in ${met}.` : isPerson ? `You met them in ${met}.` : `First came up in ${met}.`}
       </p>
+      {detail?.partial && <p className="name-card-met">Some details may be missing from my notes.</p>}
       {!mine?.hidden && <EarlierNote id={person.entity_id} earlier={sceneLookup?.earlier} exploring={sceneLookup?.exploring} />}
       {ties.length > 0 && (
         <ul className="name-card-ties" aria-label={`Connections for ${name}`}>

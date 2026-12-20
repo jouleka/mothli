@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { expect, test, vi } from "vitest";
 import { useState } from "react";
-import { ScenePage, sceneRangeMatches } from "./ScenePage";
+import { ScenePage, sceneAnchor, sceneRangeMatches } from "./ScenePage";
 import { DEFAULT_READER_PREFERENCES } from "./readerPreferences";
 
 const { destroy } = vi.hoisted(() => ({ destroy: vi.fn() }));
@@ -63,6 +63,13 @@ test("the preview uses its own document, exposes only the read stretch, and rele
     const original = screen.getByText("The reader’s original line.");
     await waitFor(() => expect(document.querySelector<HTMLElement>(".scene-book")?.style.visibility).toBe("visible"));
     expect(previewDoc.body.textContent).toBe("Mara walked.");
+    fireEvent.click(screen.getByRole("button", { name: "Full passage" }));
+    const text = document.querySelector(".scene-content blockquote:not(.sr-only)");
+    expect(text?.textContent).toBe("Mara walked.");
+    expect(text?.querySelector("mark")?.textContent).toBe("Mara");
+    fireEvent.click(screen.getByRole("button", { name: "Original page" }));
+    expect(document.querySelector(".scene-book")?.firstElementChild).toBeInstanceOf(Preview);
+    expect(closePreview).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole("button", { name: "Back to my place" }));
     expect(screen.queryByRole("dialog")).toBeNull();
     expect(screen.getByText("The reader’s original line.")).toBe(original);
@@ -118,4 +125,11 @@ test("EPUB emphasis preserves the verified text-node boundaries at punctuation",
   range.selectNodeContents(p);
   expect(sceneRangeMatches(range, "He mortified mine .”")).toBe(true);
   expect(sceneRangeMatches(range, "He mortified yours .”")).toBe(false);
+});
+
+test("long scene context locates repeated names without changing the displayed paragraphs", () => {
+  const scene = { name: "Mara", quote: "Mara walked.", atom: 2, before: "Chapter II.\n", after: " walked.\nThen it rained.",
+    prefix: "", href: "ch2", files: ["ch2"], full_page: false };
+  expect(sceneAnchor(scene)).toEqual({ ...scene, before: "Chapter II. ", after: " walked. Then it rained." });
+  expect(scene.before).toBe("Chapter II.\n");
 });

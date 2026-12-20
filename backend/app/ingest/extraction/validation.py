@@ -20,7 +20,7 @@ from app.book_cast import _protect as protect_abbreviations
 from app.cost import CostCeilingExceeded, estimate_input_tokens, merge_extractions
 from app.evidence_text import field_segments as _field_segments, source_passages
 from app.llm.client import Reusable
-from app.unicode_text import normalize_text, word_tokens
+from app.unicode_text import normalize_text, proper_words, word_tokens
 
 from .schema import Extraction
 
@@ -654,6 +654,42 @@ def _flags(batches, audit, pool, trim, recheck=None):
     return flagged
 
 
+def _repeated_parents(parts, merged):
+    """Two independently reviewed chunks may both introduce "my father". Collapse only
+    identical, otherwise empty parent records with the same explicit family tie to one
+    named child in every occurrence. A role alone never identifies a person."""
+    parents = {e["canonical_name"] for e in merged["entities"]
+               if e["type"] == "character" and not e["matched_roster"] and not e["aliases"]
+               and e["state"] is None and re.fullmatch(
+                   r"(?:my|his|her|their) (?:father|mother)", normalize_text(e["canonical_name"]))}
+    for role in parents:
+        repeats = [e for e in merged["entities"] if e["canonical_name"] == role]
+        if len(repeats) < 2 or any(e != repeats[0] for e in repeats):
+            continue
+        linked = []
+        for _, value, _ in parts:
+            if repeats[0] not in value["entities"]:
+                continue
+            ties = [r for r in value["relationships"] if r["rel_type"] == "family"
+                    and role in (r["src"], r["dst"])]
+            if len(ties) != 1:
+                break
+            tie = ties[0]
+            child = tie["src"] if tie["dst"] == role else tie["dst"]
+            if (normalize_text(role).split()[-1] not in word_tokens(tie["label"])
+                    or len(list(proper_words(child))) < 2 or
+                    sum(e["canonical_name"] == child and e["type"] == "character"
+                        for e in value["entities"]) != 1):
+                break
+            linked.append(tie)
+        if (len(linked) != len(repeats) or
+                len({(r["src"], r["dst"], r["label"].rstrip(".")) for r in linked}) != 1):
+            continue
+        for entity, tie in zip(repeats[1:], linked[1:]):
+            merged["entities"].remove(entity)
+            merged["relationships"].remove(tie)
+
+
 def merge_reviewed_extractions(text: str, parts: list[tuple[str, dict, ExtractionClearance]]):
     """Compose only cleared parts that cover the exact whole chapter, without dropping any text."""
     if not parts or "".join(chunk for chunk, _value, _clearance in parts) != text:
@@ -661,4 +697,6 @@ def merge_reviewed_extractions(text: str, parts: list[tuple[str, dict, Extractio
     for chunk, value, clearance in parts:
         clearance.assert_matches(chunk, value)
     merged = merge_extractions([value for _chunk, value, _clearance in parts])
+    if len(parts) > 1:
+        _repeated_parents(parts, merged)
     return merged, ExtractionClearance(_digest(text), _digest(_extraction_json(merged)))

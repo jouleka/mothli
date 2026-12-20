@@ -394,3 +394,35 @@ def test_the_home_chat_is_told_which_chapters_were_gone_through_quickly_and_noth
     # Asked once in this conversation: the next prompt says so.
     ask(api, "And in The Cart Book?")
     assert "You have already brought this up with the reader in this conversation" in seen["reply"][-1]
+
+
+def test_explicit_comparison_ignores_generic_words_and_the_previous_topic():
+    from app.home_conversation import comparison_search
+    books = [{}, {}]
+    assert comparison_search("What do Mara and Jonas have in common?", books) == "What do Mara and Jonas have ?"
+    assert comparison_search("What do they have in common?", []) is None
+    assert comparison_search('Compare "common sense" in Mara and Jonas', books) is None
+    assert comparison_search("Who offered Jonas common sense?", books) is None
+
+
+def test_a_title_alone_cannot_choose_a_third_book_for_a_comparison():
+    def item(title, who):
+        return {"book": {"title": title}, "chapters": [{"text": who}]}
+
+    lamp = item("The Lamp", "Mr Corvus lit the lamp.")
+    cart = item("The Cart", "Mr Jonas pushed the cart.")
+    other = item("The Bell", "Mr Basil heard it.")
+    assert asked_about("Compare Mr Corvus and Mr Jonas.", [other, lamp, cart]) == ([lamp, cart], [])
+
+
+def test_an_implicit_comparison_keeps_the_subjects_of_the_previous_turn(shelf, monkeypatch):
+    from app.home_conversation import COMPARISON
+    from test_recollections import models
+
+    api, app, _ = shelf
+    seen = models(app, monkeypatch, reply="Corvus moved lamp 21 in part 2.")
+    ask(api, "What were Corvus and Jonas doing?")
+    assert COMPARISON not in seen["system"][-1]
+    ask(api, "What do they have in common?")
+    assert COMPARISON in seen["system"][-1]
+    assert "Corvus" in seen["reply"][-1] and "Jonas" in seen["reply"][-1]
