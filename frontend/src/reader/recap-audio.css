@@ -1,0 +1,20 @@
+.recap-audio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 14px;
+  font: 600 14px/1.4 var(--m-ui, sans-serif);
+}
+.recap-audio button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--m-accent, #791d30);
+  font: inherit;
+  cursor: pointer;
+}
+.recap-audio button:hover { text-decoration: underline; }
