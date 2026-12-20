@@ -137,6 +137,7 @@ export function MothliInvitation({
           {ended ? KEEP_TALKING : START_TALKING}
         </Button>
       </div>
+      <a href="/?sample=pride" target="_blank" rel="noopener">Try a sample book <span className="sr-only">(opens in a new tab)</span>↗</a>
       {sheet}
     </div>
   );

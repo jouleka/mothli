@@ -1,33 +1,23 @@
 /** The front page's open book: move the ribbon to where you've read up to, ask Mothli something,
  * and see the answer (and who's who) change with the bookmark. The first draw is the same with or
  * without JavaScript: chapter three, the first thing asked, the answer already written. */
-import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import { Moth } from "../../ui/Moth";
 import { QUESTIONS, CAST, STOPS, castLine, type AskId, type StopId } from "./pride";
 import { Written } from "./Written";
-
-const THINKING_MS = 650;
 
 export function BookmarkDemo() {
   const [at, setAt] = useState<StopId>("three");
   const [ask, setAsk] = useState<AskId>("person");
   // How many times something has been asked here: 0 is the first draw, nothing being written.
   const [take, setTake] = useState(0);
-  const [thinking, setThinking] = useState(false);
-  const timer = useRef<number | undefined>(undefined);
   const track = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
-
-  useEffect(() => () => window.clearTimeout(timer.current), []);
 
   const answer = (nextAt: StopId, nextAsk: AskId) => {
     setAt(nextAt);
     setAsk(nextAsk);
     setTake((count) => count + 1);
-    setThinking(true);
-    window.clearTimeout(timer.current);
-    const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    timer.current = window.setTimeout(() => setThinking(false), still ? 0 : THINKING_MS);
   };
 
   const moveTo = (next: StopId) => {
@@ -68,7 +58,7 @@ export function BookmarkDemo() {
   const asked = questions[ask];
   const met = CAST.flatMap((entry) => {
     const line = castLine(entry, at);
-    return line ? [{ name: entry.name, line }] : [];
+    return line ? [{ name: at === "one" ? entry.openingName ?? entry.name : entry.name, line }] : [];
   });
 
   return (
@@ -131,12 +121,8 @@ export function BookmarkDemo() {
           <div className="lp-chat" aria-live="polite" aria-atomic="true">
             <p className="lp-chat-reader" key={`asked-${take}`}>{asked.text}</p>
             <div className="lp-chat-mothli" key={`said-${take}`}>
-              <Moth size={34} mood={thinking ? "thinking" : "idle"} className="lp-chat-moth" />
-              {thinking ? (
-                <p className="lp-chat-thinking">Mothli is thinking…</p>
-              ) : (
-                <Written text={asked.answer} writing={take > 0} className="lp-chat-said" />
-              )}
+              <Moth size={34} className="lp-chat-moth" />
+              <Written text={asked.answer} writing={take > 0} className="lp-chat-said" />
             </div>
           </div>
           <div className="lp-asks" role="group" aria-label="Ask Mothli">

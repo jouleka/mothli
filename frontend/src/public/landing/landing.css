@@ -112,6 +112,7 @@
 .lp-small { text-wrap: pretty; font: 400 14px/1.5 var(--m-ui); color: var(--m-soft); }
 .lp-small a, .lp-read-more a { color: var(--m-accent); text-underline-offset: 3px; }
 .lp-try { display: inline-flex; align-items: center; min-height: 46px; gap: 9px; text-decoration: none; color: var(--m-ink); font: 550 16px var(--m-ui); }
+.lp-lab > .lp-try, .lp .pp-cta .lp-try { display: flex; width: fit-content; margin: 16px auto 0; color: var(--m-accent); }
 .lp-try:hover { color: var(--m-accent); }
 .lp-try svg { width: 22px; fill: currentColor; }
 .lp-try circle { stroke: currentColor; stroke-width: 1.5; fill: none; }
@@ -360,11 +361,6 @@
   color: var(--lp-pencil);
 }
 .lp-chat-moth { margin-top: 4px; }
-.lp-chat-thinking {
-  font: italic 400 18px/1.4 var(--m-book);
-  color: var(--m-soft);
-  animation: lp-fade 0.3s ease both;
-}
 .lp-chat-said { font-size: clamp(24px, 2.2vw, 28px); line-height: 1.16; }
 .lp-asks {
   display: flex;

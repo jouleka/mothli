@@ -28,14 +28,14 @@ export const STOPS: Stop[] = [
     id: "three",
     numeral: "III",
     spoken: "chapter three",
-    passage: "She is tolerable: but not handsome enough to tempt me.",
+    passage: "She is tolerable: but not handsome enough to tempt me",
     said: "Mr. Darcy, at the Meryton ball",
   },
   {
     id: "sixteen",
     numeral: "XVI",
     spoken: "chapter sixteen",
-    passage: "His behaviour to myself has been scandalous.",
+    passage: "His behaviour to myself has been scandalous",
     said: "Mr. Wickham, about Mr. Darcy",
   },
   {
@@ -73,8 +73,8 @@ export const QUESTIONS: Record<StopId, Record<AskId, DemoQuestion>> = {
 
 /** Who's who, as far as the bookmark: each person from the chapter they're met in, and what
  * Mothli would say of them by then. */
-export const CAST: { name: string; from: StopId; lines: Partial<Record<StopId, string>> }[] = [
-  { name: "Elizabeth Bennet", from: "one", lines: { one: "Lizzy. Her father’s favourite, the quickest in the house." } },
+export const CAST: { name: string; openingName?: string; from: StopId; lines: Partial<Record<StopId, string>> }[] = [
+  { name: "Elizabeth Bennet", openingName: "Lizzy", from: "one", lines: { one: "Her father thinks she’s quicker than her sisters.", three: "Lizzy. Her father thinks she’s quicker than her sisters." } },
   { name: "Mrs. Bennet", from: "one", lines: { one: "Five daughters to marry off, and nerves to match." } },
   { name: "Mr. Bennet", from: "one", lines: { one: "Dry as toast. Teases his wife for sport." } },
   { name: "Mr. Bingley", from: "one", lines: { one: "Rich, single, and just took Netherfield." } },
@@ -123,7 +123,7 @@ export const OPENING: ({ text: string } | { mark: string; note: string })[] = [
     mark: "the rightful property of some one or other of their daughters",
     note: "Property! The poor man hasn’t even unpacked and the whole county has divided him up.",
   },
-  { text: ". “Do not you want to know who has taken it?” cried his wife, impatiently. “You want to tell me, and " },
+  { text: ". […] “Do not you want to know who has taken it?” cried his wife, impatiently. “You want to tell me, and " },
   {
     mark: "I have no objection to hearing it",
     note: "Mr. Bennet, king of the dry reply. He knows exactly what he’s doing to her, and he’s loving it.",

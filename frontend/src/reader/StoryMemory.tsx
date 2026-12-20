@@ -11,22 +11,12 @@ import { api, type ChapterNote, type Character, type CharacterScene, type Entity
 import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
 import { Icon, type IconName } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
+import { PersonAvatar, toneFor } from "../ui/PersonAvatar";
+export { PersonAvatar, toneFor };
 
-const TONES = ["wing", "moss", "dusk", "rose", "sky"] as const;
-/** A person's colour, always the same for them. Ids are numbers locally and UUIDs in hosted mode. */
-export function toneFor(id: EntityId) {
-  let value = 0;
-  if (typeof id === "number") value = id;
-  else for (const char of id) value = (value * 31 + char.charCodeAt(0)) % 1000003;
-  return TONES[Math.abs(value * 7 + 3) % TONES.length];
-}
 /** Local ids count up in the order people were met, so they break a tie; hosted ids do not, and
  * the server's own order stands. */
 const byId = (a: EntityId, b: EntityId) => (typeof a === "number" && typeof b === "number" ? a - b : 0);
-function initials(name: string) {
-  const parts = name.replace(/[^\p{L}\s'-]/gu, "").trim().split(/\s+/);
-  return ((parts[0]?.[0] ?? "?") + (parts.length > 1 ? parts[parts.length - 1][0] : "")).toUpperCase();
-}
 /** The chapter's name as the reader sees it everywhere ("Chapter 2"), from its piece's ordinal:
  * the book's own chapter number (chapterPlace), never the piece's place in the file. */
 export type ChapterName = (ordinal: number) => string | null;
@@ -38,18 +28,6 @@ export function titleWords(title: string) {
   const rest = title.replace(NAMED_CHAPTER, "").trim();
   return rest || title.trim();
 }
-export function PersonAvatar({ id, name, size = 40 }: { id: EntityId; name: string; size?: number }) {
-  return (
-    <span
-      className={`memory-avatar memory-avatar--${toneFor(id)}`}
-      style={{ width: size, height: size, fontSize: size * 0.38 }}
-      aria-hidden="true"
-    >
-      {initials(name)}
-    </span>
-  );
-}
-
 const KIND_ICON: Record<string, IconName> = { place: "pin", faction: "banner", object: "key" };
 const isPerson = (type?: string | null) => !type || type === "character";
 /** What to ask Mothli about a name: people as always, anything else by name. */

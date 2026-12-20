@@ -92,9 +92,9 @@ export function Landing({ door, signIn, more, notes, site }: {
             <div className="lp-door">
               {door}
               {more}
-              <a className="lp-try" href="#demo">
+              <a className="lp-try" href="/?sample=pride">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>
-                Try the demo
+                Try a sample book
               </a>
             </div>
             <p id="welcome-door" className="lp-small">Free EPUB reader. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
@@ -115,9 +115,10 @@ export function Landing({ door, signIn, more, notes, site }: {
           <div className="lp-intro">
             <p className="lp-eyebrow">Interactive demo · Pride and Prejudice</p>
             <h2 id="lp-bookmark-title" className="lp-heading">Your bookmark sets the rules.</h2>
-            <p className="lp-lede">Try “Who’s Mr. Darcy?” at chapters III and XVI. Watch how the answer changes as you read.</p>
+            <p className="lp-lede">Try “Who’s Mr. Darcy?” at chapters III and XVI. Watch how the sample answer changes as you read.</p>
           </div>
           <BookmarkDemo />
+          <a className="lp-try" href="/?sample=pride">Open the sample book →</a>
         </section>
 
         <ReaderApps
@@ -148,7 +149,7 @@ export function Landing({ door, signIn, more, notes, site }: {
         </section>
 
         <div id="pricing" className="lp-pricing">
-          <AboutMothli site={site} action={door} />
+          <AboutMothli site={site} action={<>{door}<a className="lp-try" href="/?sample=pride">Try a sample book →</a></>} />
         </div>
 
         <section className="lp-faq" aria-labelledby="lp-faq-title">
