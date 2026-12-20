@@ -731,3 +731,25 @@ def test_format_repair_never_retries_a_semantic_rejection_or_provider_outage():
         with pytest.raises(ExtractionSafetyError):
             review_extraction(TEXT, EXTRACTION, [], complete=complete, repair_invalid=True)
         assert len(calls) == 1
+
+
+@pytest.mark.parametrize("other, count", [("Mara Vale", 1), ("Ada Vale", 2)])
+def test_repeated_parent_descriptions_need_the_same_reviewed_child_in_both_chunks(other, count):
+    def chunk(child, punctuation):
+        text = f'{child} said, "My father is coming." '
+        value = {
+            "chapter_summary": text,
+            "entities": [{"canonical_name": name, "type": "character", "aliases": [],
+                          "matched_roster": False, "state": None} for name in (child, "my father")],
+            "relationships": [{"src": child, "dst": "my father", "rel_type": "family",
+                               "label": "Daughter and father" + punctuation}],
+            "events": [], "themes": [],
+        }
+        return text, value, review_extraction(text, value, [], complete=_cleared)
+
+    parts = [chunk("Mara Vale", ""), chunk(other, ".")]
+    text = "".join(part[0] for part in parts)
+    merged, clearance = merge_reviewed_extractions(text, parts)
+    clearance.assert_matches(text, merged)
+    assert sum(e["canonical_name"] == "my father" for e in merged["entities"]) == count
+    assert len(merged["relationships"]) == count

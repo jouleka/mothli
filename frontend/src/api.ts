@@ -224,6 +224,7 @@ export type ChapterCloseout = AskAnswer & { chapter: number };
 // a character's tie to another entity, phrased by `direction` relative to the queried character (LIT-30)
 export type Tie = { entity_id: EntityId; name: string; rel_type: string; label: string; direction: "in" | "out" };
 export type Character = {
+  partial?: boolean;
   as_of_chapter: number; entity_id: EntityId; name: string; type: string;
   aliases: string[]; first_seen: number; status: unknown; ties: Tie[];
   /** Newer servers: what Mothli last noted about a place, group or thing (null for people), and
@@ -243,7 +244,7 @@ export type PencilMark = {
   nickname: string; note: string; description: string; hidden: boolean; incorrect: boolean;
 };
 export type Atlas = StoryEntities & { max_chapter: number; relationships: AtlasTie[]; personal: PencilMark[] };
-export type StoryEntities = { as_of_chapter: number; entities: StoryEntity[] };
+export type StoryEntities = { gaps?: boolean; as_of_chapter: number; entities: StoryEntity[] };
 /** One chapter of a name's appearances on the pages the reader has read, latest chapter first. */
 export type EncounterChapter = { atom: number; mentions: number; events: string[]; scenes: CharacterScene[] };
 export type Encounters = {
@@ -277,6 +278,8 @@ export type ChapterNote = {
   new_characters: { entity_id: EntityId; name: string }[]; events: string[];
   /** Hosted only: Mothli could not make notes on this chapter, so its summary is empty. */
   unremembered?: boolean;
+  recovery?: "available" | "waiting" | "unavailable" | "recovered";
+  recovered_summary?: string;
 };
 export type Notes = { as_of_chapter: number; cast: CastMember[]; chapters: ChapterNote[] };
 export type ReaderPreferences = {
@@ -1092,7 +1095,10 @@ export const api = {
       `/api/books/${id}/character/${encodeURIComponent(entityId)}${bookmark != null ? `?bookmark=${bookmark}` : ""}`,
     )).then((r) => j<Character>(r)),
   ingest: (id: string) => unlessMissing("ingest", () => fetch(`/api/books/${id}/ingest`)).then((r) => j<IngestStatus>(r)),
-  retryIngest: (id: string) => fetch(`/api/books/${id}/ingest/retry`, { method: "POST", headers: csrfHeaders() })
+  memoryStatus: (id: string, signal: AbortSignal) => fetch(`/api/books/${id}/ingest?details=true`, { signal, cache: "no-store" })
+    .then((r) => j<IngestStatus & { message?: string }>(r)),
+  retryIngest: (id: string, gap?: number) => fetch(
+    `/api/books/${id}/ingest/retry${gap === undefined ? "" : `?gap_atom=${gap}`}`, { method: "POST", headers: csrfHeaders() })
     .then((r) => j<{status: string}>(r)),
   // the character graph as of `bookmark` (the scrubber's point); server clamps to the high-water
   graph: (id: string, bookmark?: number) =>

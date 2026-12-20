@@ -552,6 +552,17 @@
   font: 600 13px/1.5 var(--m-ui);
   color: var(--m-soft);
 }
+.memory-recovery {
+  display: grid;
+  gap: 8px;
+}
+.memory-recovery .memory-back {
+  padding-inline: 16px;
+  color: var(--m-ink);
+}
+.memory-state .memory-recovery .memory-back {
+  justify-self: center;
+}
 .memory-state {
   display: grid;
   justify-items: center;
@@ -776,6 +787,7 @@
 }
 .memory-chapter-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 14px;
   margin-top: 10px;
 }

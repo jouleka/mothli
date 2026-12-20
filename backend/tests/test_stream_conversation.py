@@ -21,6 +21,8 @@ def test_titles_initials_and_unfinished_text_do_not_end_a_sentence():
         ["Mr. Darcy is proud.", 'He said "No."', "Then F. P. left!"], " And")
     assert take_sentences("It cost a lot. Yes", final=True) == (["It cost a lot.", "Yes"], "")
     assert take_sentences("Not finished yet.") == ([], "Not finished yet.")
+    assert take_sentences("It was Mara’s. This was Simon's. He") == (
+        ["It was Mara’s.", "This was Simon's."], " He")
 
 
 def answers(*, story=.9, support=.95, choice="supported", added=.01):
@@ -393,3 +395,66 @@ def test_who_a_dropped_sentence_was_about(cut, sentence, context, leans):
 def test_only_a_will_left_open_is_let_through():
     assert "will" not in stream._LEFT_OPEN.sub(r"\1", "I can't say whether he will.")
     assert "will" in stream._LEFT_OPEN.sub(r"\1", "You'll soon see whether he will.")
+
+
+def test_rivalry_search_uses_the_first_shared_scene_and_leaves_gaps_alone():
+    chapters = [
+        {"key": "1", "ordinal": 1, "text": "Mara got a letter." + stream.GAP + "Corvus came home."},
+        {"key": "2", "ordinal": 2, "text": "Mara tore up the flag Corvus gave her."},
+        {"key": "3", "ordinal": 3, "text": "Mara made peace with Corvus."},
+    ]
+    query = "What started it?\nHow did Mara and Corvus leave things in Book 1?"
+    assert [h[2] for h in stream.relationship_windows("What started it?", query, chapters)] == [2]
+    assert [h[2] for h in stream.relationship_windows("How did they leave things?", query, chapters)] == [3]
+    assert not stream.relationship_windows("What started it?", query, chapters[:1])
+    assert not stream.relationship_windows("Where is he?", query, chapters)
+
+
+def test_dropped_middle_does_not_leave_a_punchline_or_a_causal_claim():
+    text = "Mara sat down. She dropped the lamp. No wonder it went dark. Quite a performance!"
+    with ThreadPoolExecutor(1) as pool:
+        events = list(gate_sentences([text], lambda s, earlier: (
+            stream.ASIDE if s.startswith("Quite") else "lamp" not in s), lambda s: True, pool=pool))
+    assert events[-1] == ("end", ["Mara sat down."], 3)
+
+
+def test_an_opinion_can_turn_on_a_later_accusation_in_the_read_text():
+    chapters = [{"ordinal": 1, "key": "1", "text": "Mara met Corvus at the inn."},
+                {"ordinal": 2, "key": "2", "text": "Mara heard a rumour that Corvus had lied."},
+                {"ordinal": 3, "key": "3", "text": "Mara was dishonest." + stream.GAP + "Corvus lied."}]
+    question = "Why doesn't Mara trust Corvus?"
+    assert [h[2] for h in stream.relationship_windows(question, question, chapters)] == [2, 1]
+
+
+def test_an_independently_rechecked_comparison_can_replace_a_dropped_one():
+    first = "Alma and Rooke are both careful."
+    second = "The resemblance is slight: Alma counts coins while Rooke hides a map."
+    with ThreadPoolExecutor(1) as pool:
+        def reply(check):
+            events = list(stream.gate_sentences([stream.FinalDelta(first + " " + second)], check,
+                                                lambda s: True, pool=pool,
+                                                context="What do Alma and Rooke have in common?"))
+            return events[-1][1]
+
+        assert reply(lambda s, earlier: s == second) == [second]
+        assert reply(lambda s, earlier: s == second and bool(earlier)) == []
+
+
+@pytest.mark.parametrize("question", ["How are Mr Alma and Mr Rooke similar?", "Do Alma and Rooke share anything?",
+                                     "How does Alma resemble Rooke?", "What do alma and rooke have in common?"])
+def test_replacement_comparison_needs_both_people_even_after_a_change_of_phrasing(question):
+    reply = "Alma and Rooke are both careful. Alma counts coins. Alma counts coins whereas Rooke hides a map."
+    with ThreadPoolExecutor(1) as pool:
+        events = list(stream.gate_sentences([stream.FinalDelta(reply)], lambda s, _: "both" not in s,
+                                            lambda s: True, pool=pool, context=question))
+    assert events[-1] == ("end", ["Alma counts coins whereas Rooke hides a map."], 2)
+
+
+def test_a_lost_parallel_cannot_leave_a_reference_to_the_missing_similarity():
+    first = "Alma counts coins while Rooke counts stars."
+    next_line = "It’s a small resemblance, though: Alma reads while Rooke writes."
+    with ThreadPoolExecutor(1) as pool:
+        events = list(stream.gate_sentences([stream.FinalDelta(first + " " + next_line)],
+                                            lambda s, _: s != first, lambda s: True, pool=pool,
+                                            context="What do Alma and Rooke have in common?"))
+    assert events[-1] == ("end", [], 2)

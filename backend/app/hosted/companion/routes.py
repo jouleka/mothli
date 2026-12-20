@@ -42,6 +42,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.responses import StreamingResponse
 
 from app.answer_passages import PassageRequest, SavedPassages, resolve, turn_passages
+from app.chapter_notes import VERSION, text_hash
 from app.history_web import with_shelf
 from app.api.profile import reader_profile
 from app.api.reading import ReadChapters, ReadPage
@@ -459,7 +460,7 @@ def _place(state) -> int:
     return min(state["bookmark"], state["finished_through"])
 
 
-def _remembered(request: Request, owner_id: OwnerId, book: str):
+def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False):
     """The local views' route-boundary prologue (``_effective``) over the hosted adapters: a book
     of this reader's, its source checked against its story memory, then the place, how much
     memory is complete and how building it goes. ``(state, memory, place, durable, job)``.
@@ -479,7 +480,15 @@ def _remembered(request: Request, owner_id: OwnerId, book: str):
         with store.book(book) as mem:
             durable = mem.completion_frontier(manifest["atoms"])
         place = _place(state)
-        job = store.memory_job(book) if durable < place else None
+        state["incarnation"] = _book["incarnation"]
+        job = store.memory_job(book, details=details) if durable < place else None
+        if details and durable < place:
+            if not settings.hosted_story_memory:
+                job = "unavailable"
+            elif not catalog.has_read_page(book, incarnation=_book["incarnation"]):
+                job = "open"
+            elif job is None:
+                job = "interrupted"
     except (CompanionDatabaseBusy, StoryMemoryUnavailable) as exc:
         raise HTTPException(503, "the reading service is busy; try again shortly") from exc
     except LookupError as exc:
@@ -509,9 +518,12 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
         person = str(uuid.UUID(entity_id))
     except ValueError:
         person = None
-    card = person and character_payload(memory, clamp(bookmark, place, durable), person)
+    eff = clamp(bookmark, place, durable)
+    card = person and character_payload(memory, eff, person)
     if not card:
         raise HTTPException(404, "unknown character")
+    if eff < clamp(bookmark, place, place) or memory.view(eff).unremembered():
+        card["partial"] = True
     return card
 
 
@@ -576,7 +588,11 @@ def story_entities(book_id: uuid.UUID, request: Request, bookmark: int | None = 
                    owner_id: OwnerId = Depends(_mothli)):
     """The people, places, groups and things met so far: the local ``/entities``."""
     _state, memory, place, durable, _job = _remembered(request, owner_id, str(book_id))
-    return entities_payload(memory, clamp(bookmark, place, durable))
+    eff = clamp(bookmark, place, durable)
+    result = entities_payload(memory, eff)
+    if memory.view(eff).unremembered():
+        result["gaps"] = True
+    return result
 
 
 def _entity(value):
@@ -626,6 +642,54 @@ def story_mentions(book_id: uuid.UUID, body: MentionsRequest, request: Request,
         raise HTTPException(409, "reading position could not be verified") from exc
 
 
+def _gap_notes(request, owner_id, book, state, gaps, *, resume=None):
+    """Only verified, full-chapter notes of this reader and reading pass can fill in
+    the displayed synopsis. The edition, its gap and its cast are never modified."""
+    result = {atom: {"recovery": "unavailable"} for atom in gaps}
+    if not gaps:
+        return result
+    catalog, source, settings = _bound(request, owner_id)
+    if not settings.hosted_story_memory or not settings.reader_conversation_jev:
+        return result
+    try:
+        _, chapters, current, _, live, held = read_snapshot(book, catalog, settings, source)
+        incarnation, epoch = state["incarnation"], state["position_epoch"]
+        if (live["incarnation"] != incarnation or current["position_epoch"] != epoch
+                or _place(current) < max(gaps)):
+            raise HTTPException(409, "reading pass changed")
+        eligible = [ch for ch in chapters if ch["ordinal"] in gaps and ch["whole"]]
+        if not eligible:
+            return result
+        scope = (incarnation, epoch, max(ch["ordinal"] for ch in eligible), held)
+        checked = {n["atom"]: n for n in catalog.get_chapter_notes(book, gap_scope=scope)
+                   if n["version"] == VERSION}
+        missing = set()
+        for ch in eligible:
+            atom = ch["ordinal"]
+            note = checked.get(atom)
+            if not note or note["source_hash"] != text_hash(ch["text"]):
+                missing.add(atom)
+            elif summary := " ".join(note["sentences"]).strip():
+                result[atom] = {"recovery": "recovered", "recovered_summary": summary}
+        if missing and catalog.has_read_page(book, incarnation=incarnation):
+            if resume is not None and not _going(request, catalog, owner_id):
+                return result
+            states = _notes_queue(request, owner_id).gap_states(
+                book, incarnation, epoch, missing, automatic=_notes_wanted(settings),
+                held=held, request=resume)
+            for atom, status in states.items():
+                result[atom]["recovery"] = status
+    except (psycopg.Error, CompanionDatabaseBusy) as exc:
+        if resume is not None:
+            raise _busy(exc) from exc
+        return {atom: {"recovery": "unavailable"} for atom in gaps}
+    except (LookupError, ValueError, RuntimeError):
+        # The shared notes have already been verified. An unavailable supplement
+        # must not take them down or offer a retry against an unverified source.
+        return {atom: {"recovery": "unavailable"} for atom in gaps}
+    return result
+
+
 @router.get("/notes")
 def story_notes(book_id: uuid.UUID, request: Request, bookmark: int | None = _BOOKMARK,
                 owner_id: OwnerId = Depends(_mothli)):
@@ -636,20 +700,60 @@ def story_notes(book_id: uuid.UUID, request: Request, bookmark: int | None = _BO
     eff = clamp(bookmark, place, durable)
     notes = notes_payload(memory, eff)
     unremembered = set(memory.view(eff).unremembered())
+    supplements = _gap_notes(request, owner_id, str(book_id), _state, unremembered)
     for chapter in notes["chapters"]:
         if chapter["revealed_at"] in unremembered:
             chapter["unremembered"] = True
+            chapter.update(supplements[chapter["revealed_at"]])
     return notes
 
 
 @router.get("/ingest")
-def story_progress(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_mothli)):
+def story_progress(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_mothli),
+                   details: bool = False):
     """How many chapters' story memory is complete, and whether more is on its way (``running``)
     or waits for the next UTC day (``waiting``), told only while the reader has finished chapters
     whose notes they are not handed yet (``_remembered``): the local ``/ingest``."""
-    state, _memory, _place_, durable, job = _remembered(request, owner_id, str(book_id))
-    return ingest_payload(state["ingest_progress"], durable,
-                          {"status": job or "idle", "flags": [], "error": None})
+    state, _, _, durable, job = _remembered(request, owner_id, str(book_id), details=details)
+    progress = ingest_payload(state["ingest_progress"], durable,
+                              {"status": job or "idle", "flags": [], "error": None})
+    if details and job:
+        progress["message"] = {
+            "queued": "I’ll pick up where I left off shortly.",
+            "running": "I’m gathering the story so far. You can keep reading.",
+            "retrying": "I’ll try again shortly.",
+            "waiting": "I’ll pick up these notes again later.",
+            "open": "Read a page of this book to start my notes.",
+            "interrupted": "I got stuck along the way.",
+            "paused": "I couldn’t finish my notes. You can try again in a few minutes.",
+            "unavailable": "I can’t add more notes for this book right now.",
+        }[job]
+    return progress
+
+
+@router.post("/ingest/retry")
+def retry_story_memory(book_id: uuid.UUID, request: Request,
+                       owner_id: OwnerId = Depends(_writer_mothli),
+                       gap_atom: int | None = Query(default=None, ge=1, le=2147483647)):
+    """Resume interrupted work or request a private synopsis of one published gap.
+    Neither operation revises the edition. The worker rechecks the live reading map,
+    edition, lease and spend limits."""
+    book = str(book_id)
+    state, memory, place, durable, work = _remembered(request, owner_id, book, details=True)
+    if gap_atom is not None:
+        if gap_atom not in memory.view(min(place, durable)).unremembered():
+            raise HTTPException(404, "unknown chapter")
+        gap = _gap_notes(request, owner_id, book, state, {gap_atom}, resume=gap_atom)
+        return {"status": gap[gap_atom]["recovery"]}
+    if work != "interrupted":
+        return {"status": work or "idle"}
+    catalog, _, _ = _bound(request, owner_id)
+    if not _going(request, catalog, owner_id):
+        raise HTTPException(409, "story memory unavailable")
+    queue = StoryMemoryQueue(request.app.state.companion_dsn, owner_id)
+    if not queue.ensure(book, manual=True):
+        raise HTTPException(409, "could not resume story memory")
+    return {"status": "queued"}
 
 
 # ---- the reader across their books: the home chat, the profile, what Mothli remembers (part 7) ----

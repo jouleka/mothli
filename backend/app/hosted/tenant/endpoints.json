@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "required_surface_classes": [
     "list",
     "get",
@@ -444,6 +444,14 @@
       "access": "read",
       "repository_method": "HostedBookStore.memory_job",
       "cross_tenant_test": "test_second_reader_gets_first_readers_story_memory_as_missing_on_every_route"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/ingest/retry",
+      "surface": "memory",
+      "access": "write",
+      "repository_method": "StoryMemoryQueue.ensure",
+      "cross_tenant_test": "test_memory_retry_resumes_only_the_readers_interrupted_chapter"
     },
     {
       "method": "POST",

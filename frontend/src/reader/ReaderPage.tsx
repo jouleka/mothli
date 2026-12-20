@@ -54,7 +54,7 @@ import { sceneCFI } from "./characterScene";
 import type { LocatedScene, SceneLookup, SceneTrail } from "./LastScene";
 import { remindPrompt } from "./StoryMemory";
 import { usePassageVisibility } from "./usePassageVisibility";
-import { ScenePage } from "./ScenePage";
+import { ScenePage, sceneAnchor } from "./ScenePage";
 import { useEarlier } from "../series/Earlier";
 import { worthOffering } from "../series/model";
 import { noteRefresherAnswered, RefresherOffer, refresherAnswered, RefresherSheet, useRefresher } from "../series/Refresher";
@@ -738,7 +738,7 @@ export function ReaderPage({
   const locateScene = async (scene: CharacterScene, signal: AbortSignal): Promise<LocatedScene> => {
     const view = engine.view;
     if (!view || !manifest) throw new Error("Reading place unavailable");
-    return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, scene, signal) };
+    return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi: await sceneCFI(view, manifest.atoms, sceneAnchor(scene), signal) };
   };
   // The volumes before this one, when it is in a series: a reader who pays has them in every card.
   const remembers = chat && (hosted ? mothliPaying : !mothliEnded);

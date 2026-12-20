@@ -462,9 +462,11 @@ class ContentSnapshot:
 # A ``story_memory`` job of this book still to run (ADR 0042 section 6). A run past a chapter
 # guard or the notes ceiling asks for its next run at the next UTC midnight (ADR 0044 section 5,
 # ``app/hosted/companion/jobs.py``): that one is waiting for tomorrow; any other is under way or
-# about to be.
+# about to be. The latest failure matters only while notes are owed, and only its category
+# (never the chapter, source, provider or error) reaches the reader.
 _MEMORY_JOBS = """
-SELECT job.state,
+SELECT job.state, job.attempt_count, job.sanitized_error,
+       job.completed_at > now() - interval '5 minutes' AS cooling,
        job.run_after >= (date_trunc('day', now() AT TIME ZONE 'UTC') + interval '1 day')
                         AT TIME ZONE 'UTC' AS tomorrow
 FROM public.jobs AS job
@@ -472,7 +474,11 @@ JOIN public.books AS book
   ON (book.owner_id, book.id, book.incarnation)
    = (job.owner_id, job.book_id, job.book_incarnation)
 WHERE job.owner_id=%s AND job.book_id=%s AND job.kind='story_memory'
-  AND job.state IN ('pending', 'leased', 'running') AND book.deleted_at IS NULL
+  AND book.deleted_at IS NULL
+ORDER BY (job.state IN ('pending', 'leased', 'running')) DESC,
+         (job.state IN ('leased', 'running')) DESC, job.updated_at DESC,
+         (job.state='failed') DESC, job.created_at DESC
+LIMIT 1
 """
 
 
@@ -496,7 +502,7 @@ class HostedBookStore(OwnerBoundAdapter):
         """
         yield self._snapshot(book_id)
 
-    def memory_job(self, book_id):
+    def memory_job(self, book_id, *, details=False):
         """How building this book's story memory stands: ``"running"`` while a job is under way
         or about to be, ``"waiting"`` when the only one waits for the reader's next day, None
         when there is none. A book that is not this reader's has none."""
@@ -505,11 +511,25 @@ class HostedBookStore(OwnerBoundAdapter):
         except LookupError:
             return None
         with self._transaction() as conn:
-            jobs = conn.execute(_MEMORY_JOBS, (self._owner.value, book)).fetchall()
-        if not jobs:
+            job = conn.execute(_MEMORY_JOBS, (self._owner.value, book)).fetchone()
+        if job is None:
             return None
-        return "waiting" if all(job["state"] == "pending" and job["tomorrow"] for job in jobs) \
-            else "running"
+        if job["state"] in ("leased", "running"):
+            return "running"
+        if job["state"] == "pending":
+            if details and job["attempt_count"]:
+                return "retrying"
+            if job["tomorrow"]:
+                return "waiting"
+            return "queued" if details else "running"
+        if details and job["state"] == "failed":
+            error = job["sanitized_error"] or {}
+            if error.get("code") in ("source_integrity", "source_missing", "too_many_unremembered") or (
+                    error.get("code") == "internal_error" and not error.get("retryable")):
+                return "unavailable"
+            if job["cooling"]:
+                return "paused"
+        return None
 
     def _snapshot(self, book_id) -> StoryMemorySnapshot:
         book = as_uuid(book_id)

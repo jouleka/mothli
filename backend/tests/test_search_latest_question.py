@@ -167,3 +167,42 @@ def test_the_search_weighs_the_latest_chapter_with_a_real_passage_as_recent():
     found = retrieve_ask_sources("Juno", bookmark=6, chapters=beyond, read_chapter=texts.get,
                                  semantic_hits=[], atoms={}, candidate_pool=True, prefer_recent=True)
     assert found[0]["ordinal"] == 5 and all(s["ordinal"] <= 6 for s in found)
+
+
+def test_a_second_follow_up_keeps_the_reader_pair_until_a_change_of_subject():
+    history = turns("How did Mara and Corvus leave things in Book 1?", "Friends.") + turns(
+        "Why were they rivals?", "In The Red Tower, the flag was torn.")
+    query = conversation_retrieval_question("What started the argument?", history, 6)
+    assert query.startswith("What started the argument?\nHow did Mara and Corvus")
+    assert "Mara" not in conversation_retrieval_question("Why?", history + STORY, 6)
+    assert "Mara" not in conversation_retrieval_question("Why?", history, 5)
+
+
+def test_a_specific_role_is_searchable_after_a_name_heavy_exchange():
+    book = {1: FILLER + " The first witness at the trial was Idalia. " + FILLER}
+    for n in range(2, 18):
+        book[n] = FILLER + f" In room {n}, Corvus and Mara discussed the boats with Ilse. " + FILLER
+    results = search("Who was the first witness at the trial?", QUARREL, chapters(book))
+    assert any("Idalia" in s["text"] for s in results[:6])
+
+
+def test_the_most_recent_explicit_book_starts_a_new_thread_for_an_earlier_scene():
+    from app.stream_conversation import _volume_thread
+
+    topic = turns("How did Mara and Corvus leave things in the first book?", "At peace.")
+    topic += turns("Why were they rivals in the first place?", "There was an argument.")
+    assert _volume_thread(STORY + topic) == topic
+    assert _volume_thread(topic + STORY) == topic + STORY
+
+
+def test_one_new_detail_in_a_pronoun_follow_up_survives_the_previous_answer():
+    history = [
+        ConversationMessage(role="user", content="How old is Mara Grey?", as_of_chapter=1),
+        ConversationMessage(role="assistant", content="Mara is seventeen. Juno thinks she is young.",
+                            as_of_chapter=1),
+    ]
+    read = chapters({1: "Mara could remember neither of her parents. " + FILLER,
+                     2: "Wren's parents knew nothing about it. " + FILLER,
+                     **{i: "Mara Grey was young and Juno knew she was seventeen. " + FILLER
+                        for i in range(3, 25)}})
+    assert search("What do we know about her parents?", history, read)[0]["ordinal"] == 1

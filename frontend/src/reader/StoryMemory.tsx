@@ -3,7 +3,7 @@ import { useAtlas } from "./atlasModel";
 import { LastScene, type SceneChapter, type SceneList, type SceneLookup, type SceneTrail } from "./LastScene";
 /** Mothli's memory, made visible: the people you've met and the story so far. Everything here is
  * served by bookmark-clamped routes (graph, character, notes, catch-me-up), so nothing past the
- * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
+ * reader's frontier can appear. A missing chapter may offer a checked recap. Questions go to the conversation. */
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EarlierNote, isBack } from "../series/Earlier";
 import { RefresherDoor } from "../series/Refresher";
@@ -108,12 +108,56 @@ export function MemorySearch({ label, value, onChange }: { label: string; value:
   );
 }
 
-/** Said whenever the reader has finished chapters the notes do not reach yet, whatever the
- * reason (still being written, waiting for the next day, a chapter that keeps failing): one line,
- * the same every time. It says nothing the screen does not already show (how far the notes go
- * against how far the reader is), so it tells no reader anything about another (ADR 0044
- * section 4), and it names no limit, cost or wait. */
-export const CATCHING_UP = "I’m still catching up on what you’ve read. It’ll fill in here as I go.";
+/** The only safe claim when offline or an older server hasn't sent a state. */
+export const CATCHING_UP = "My notes don’t cover everything you’ve read yet.";
+
+/** A missing chapter never hides earlier notes. Check only while this view needs it. */
+function MemoryNotice({ bookId, through, reload, chapterName }: {
+  bookId: string; through: number; reload: () => void; chapterName: ChapterName;
+}) {
+  const [work, setWork] = useState<{ status: string; message?: string }>();
+  const [attempt, setAttempt] = useState(0);
+  const refresh = useRef(reload);
+  useEffect(() => { refresh.current = reload; }, [reload]);
+  useEffect(() => {
+    const controller = new AbortController();
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    async function check() {
+      try {
+        const next = await api.memoryStatus(bookId, controller.signal);
+        if (controller.signal.aborted) return;
+        setWork(next);
+        if (next.ingest_progress > through) {
+          refresh.current();
+          return;
+        }
+        if (["queued", "running", "retrying", "paused"].includes(next.status))
+          timer = setTimeout(check, next.status === "paused" ? 60000 : 15000);
+      } catch {
+        if (!controller.signal.aborted) setWork(undefined);
+      }
+    }
+    void check();
+    return () => { controller.abort(); clearTimeout(timer); };
+  }, [bookId, through, attempt]);
+  const resume = async () => {
+    setWork({ status: "asking", message: "Checking my notes…" });
+    try {
+      await api.retryIngest(bookId);
+      setAttempt(n => n + 1);
+    } catch {
+      setWork({ status: "interrupted", message: "I couldn’t restart my notes just now." });
+    }
+  };
+  const where = through > 0 && work?.message ? chapterName(through) : null;
+  return (
+    <span role="status" className="memory-intro memory-recovery">
+      {where && `My notes reach ${where}. `}{work?.message ?? CATCHING_UP}
+      {work?.status === "interrupted" && <button className="memory-back" type="button" onClick={resume}>Try again</button>}
+    </span>
+  );
+}
+
 /** A chapter Mothli could not make notes on (hosted story memory keeps it and reads on). */
 const UNREMEMBERED ="This chapter slipped past me, so I couldn’t make notes on it. You can still ask me about it whenever you like.";
 
@@ -340,7 +384,9 @@ export function PeoplePanel({
   onAsk: (name: string, type?: string) => void;
   sceneLookup?: SceneLookup;
 }) {
-  const atlas = useAtlas(sceneLookup, refresh);
+  const [revision, reload] = useState(0);
+  const atlas = useAtlas(sceneLookup, refresh + revision);
+  const [gaps, setGaps] = useState(false);
   const [connections, open] = useState<"map" | "edit" | null>(initialConnections ? "map" : null);
   useEffect(() => { if (initialConnections) open("map"); }, [initialConnections]);
   const direct = !!(initialConnections && connections && sceneLookup?.atlas);
@@ -354,7 +400,10 @@ export function PeoplePanel({
   const [detail, setDetail] = useState<Character | null>(null);
   const [detailFailed, setDetailFailed] = useState(false);
   const [first, setFirst] = useState<{ key: string; scene: CharacterScene } | null>(null);
-  const behind = isBehind(asOf, place);
+  const through = direct ? atlas.atlas?.max_chapter : asOf;
+  const notice = through != null && through < bookmark && isBehind(through, place)
+    ? <MemoryNotice key={bookId} bookId={bookId} through={through} chapterName={chapterName} reload={() => reload(through + 1)} />
+    : gaps ? <span role="status" className="memory-intro">I couldn’t make notes on every chapter. Some names may be missing.</span> : null;
   const firstOpening = useRef<AbortController | null>(null);
   useEffect(() => () => firstOpening.current?.abort(), [selected]);
 
@@ -372,13 +421,14 @@ export function PeoplePanel({
         if (live && found.as_of_chapter <= bookmark) {
           setEntities(found.entities.filter((entry) => entry.first_seen <= bookmark && KINDS.has(entry.type)));
           setAsOf(found.as_of_chapter);
+          setGaps(!!found.gaps);
         }
       })
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [bookId, bookmark, refresh, direct]);
+  }, [bookId, bookmark, refresh, revision, direct]);
   useEffect(() => {
     if (direct || selected == null) return;
     let live = true;
@@ -391,7 +441,7 @@ export function PeoplePanel({
     return () => {
       live = false;
     };
-  }, [bookId, bookmark, selected, direct]);
+  }, [bookId, bookmark, selected, direct, revision, refresh]);
 
   // A pending or failed private layer must not briefly resurface hidden aliases.
   const verified = !sceneLookup?.atlas || !!atlas.world;
@@ -407,9 +457,9 @@ export function PeoplePanel({
   const matches = useMemo(() => query.trim() ? searchEntities(sorted, query) : [], [sorted, query]);
   const people = sorted.filter((entry) => isPerson(entry.type));
 
-  if (connections && sceneLookup?.atlas) return <Connections
+  if (connections && sceneLookup?.atlas) return <>{notice}<Connections
     key={JSON.stringify([sceneLookup.navigationScope ?? sceneLookup.scope, bookmark, selected])} current={atlas} lookup={sceneLookup} start={selected}
-    chapterName={chapterName} editing={connections === "edit"} exit={() => open(null)} />;
+    chapterName={chapterName} editing={connections === "edit"} exit={() => open(null)} /></>;
 
   if (selected != null) {
     const mine = atlas.world?.personal(selected);
@@ -443,6 +493,7 @@ export function PeoplePanel({
           <Icon name="arrowLeft" size={15} />
           Everyone
         </button>
+        {notice}
         {detailFailed ? (
           <MemoryState mood="sleepy">I couldn’t open this person’s page. Try again in a moment.</MemoryState>
         ) : !detail ? (
@@ -496,7 +547,7 @@ export function PeoplePanel({
             )}
             {groups.size === 0 ? (
               !verified ? <p className="memory-empty-line">{atlas.error ?? "Checking your connections…"}</p> :
-                person && !isBack(sceneLookup?.earlier, selected) && <p className="memory-empty-line">No visible connections here.</p>
+                person && !notice && !isBack(sceneLookup?.earlier, selected) && <p className="memory-empty-line">No visible connections here.</p>
             ) : (
               [...groups.entries()].map(([label, ties]) => (
                 <section className="memory-ties" key={label} aria-label={label}>
@@ -526,7 +577,7 @@ export function PeoplePanel({
   if (failed) return <MemoryState mood="sleepy">I couldn’t gather the cast right now. Try again in a moment.</MemoryState>;
   if (!entities) return <MemoryState mood="thinking">Gathering everyone you’ve met…</MemoryState>;
   if (!entities.length)
-    return <MemoryState mood="curious" view="cast">{behind ? CATCHING_UP : "No one yet. Keep reading and I’ll keep track of who’s who."}</MemoryState>;
+    return <MemoryState mood="curious" view="cast">{notice ?? "No one yet. Keep reading and I’ll keep track of who’s who."}</MemoryState>;
 
   const typing = query.trim() !== "";
   const ofKind = sorted.filter((entry) => entry.type === shownKind.type);
@@ -549,7 +600,7 @@ export function PeoplePanel({
           ))}
         </div>
       )}
-      {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
+      {notice}
       {/* A search looks through every kind, so one kind's count would sit above the wrong list. */}
       {!(typing && others) && <p className="memory-collection-count">
         <strong>{count}</strong> {shownKind.type === "character"
@@ -588,6 +639,32 @@ export function PeoplePanel({
   );
 }
 
+function MakeRecap({ bookId, atom, refresh }: { bookId: string; atom: number; refresh: () => void }) {
+  const [state, setState] = useState<"ready" | "sending" | "failed">("ready");
+  async function request() {
+    if (state === "sending") return;
+    setState("sending");
+    try {
+      await api.retryIngest(bookId, atom);
+      refresh();
+    } catch {
+      setState("failed");
+    }
+  }
+  return <>
+    <button type="button" disabled={state === "sending"} onClick={request}>
+      {state === "sending" ? "Starting…" : "Make a recap"}
+    </button>
+    {state === "failed" && <span role="alert">I couldn’t start just now. Please try again.</span>}
+  </>;
+}
+
+function recap(chapter: ChapterNote) {
+  return chapter.unremembered
+    ? chapter.recovery === "recovered" && chapter.recovered_summary
+    : chapter.summary;
+}
+
 export function StoryPanel({
   bookId,
   bookmark,
@@ -613,6 +690,9 @@ export function StoryPanel({
   onAskChapter: (title: string) => void;
 }) {
   const [query, setQuery] = useState("");
+  // Keep the submitted button disabled until the refreshed notes arrive.
+  const [loadedRevision, setLoadedRevision] = useState(0);
+  const [revision, reload] = useState(0);
   const [chapters, setChapters] = useState<ChapterNote[] | null>(null);
   const [asOf, setAsOf] = useState<number | null>(null);
   const [failed, setFailed] = useState(false);
@@ -629,6 +709,7 @@ export function StoryPanel({
       .notes(bookId, bookmark)
       .then((notes) => {
         if (live && notes.as_of_chapter <= bookmark) {
+          setLoadedRevision(revision);
           setChapters([...notes.chapters].filter((chapter) => chapter.revealed_at <= bookmark).reverse());
           setAsOf(notes.as_of_chapter);
         }
@@ -637,17 +718,26 @@ export function StoryPanel({
     return () => {
       live = false;
     };
-  }, [bookId, bookmark, refresh]);
+  }, [bookId, bookmark, refresh, revision]);
 
+  useEffect(() => {
+    if (failed || !chapters?.some(c => c.recovery === "waiting")) return;
+    const timer = window.setTimeout(() => reload(n => n + 1), 12000);
+    return () => window.clearTimeout(timer);
+  }, [chapters, failed, bookId, bookmark]);
+
+  const notice = behind && asOf != null && asOf < bookmark
+    ? <MemoryNotice key={bookId} bookId={bookId} through={asOf} chapterName={chapterName} reload={() => reload(n => n + 1)} />
+    : null;
   const door = sequel && <RefresherDoor bookId={bookId} />;
   if (failed) return <MemoryState mood="sleepy">I couldn’t open my notes right now. Try again in a moment.</MemoryState>;
-  if (!chapters) return <MemoryState mood="thinking">Flipping back through my notes…</MemoryState>;
+  if (!chapters || shownFor.current !== `${bookId}:${bookmark}`) return <MemoryState mood="thinking">Flipping back through my notes…</MemoryState>;
   if (!chapters.length)
-    return <>{door}<MemoryState mood="curious" view="story">{behind ? CATCHING_UP : "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState></>;
+    return <>{door}<MemoryState mood="curious" view="story">{notice ?? "Finish your first chapter and I’ll start keeping notes for you here."}</MemoryState></>;
 
   const needle = query.trim().toLowerCase();
   const results = needle ? chapters.filter((chapter) =>
-    [chapterName(chapter.revealed_at), chapter.title, chapter.summary, ...chapter.events,
+    [chapterName(chapter.revealed_at), chapter.title, recap(chapter) || "", ...chapter.events,
       ...chapter.new_characters.map((person) => person.name)]
       .some((line) => line?.toLowerCase().includes(needle))
   ) : chapters;
@@ -660,12 +750,13 @@ export function StoryPanel({
         {needle ? `${results.length} matching ${results.length === 1 ? "chapter" : "chapters"}` :
           through && !behind ? `Through ${through}` : "Latest chapter first"}
       </p>
-      {behind && <p className="memory-intro" role="status">{CATCHING_UP}</p>}
+      {notice}
       <ol className="memory-timeline" aria-label="The story so far">
         {results.map((chapter) => {
           const latest = chapter === chapters[0];
           const expanded = open === chapter.chapter_key;
-          const expandable = chapter.events.length > 0 || chapter.new_characters.length > 4 || chapter.summary.length > 150;
+          const summary = recap(chapter);
+          const expandable = chapter.events.length > 0 || chapter.new_characters.length > 4 || (summary && summary.length > 150);
           const name = chapterName(chapter.revealed_at);
           const title = chapter.title ? titleWords(chapter.title) : name ?? `Chapter ${chapter.revealed_at}`;
           return (
@@ -675,10 +766,17 @@ export function StoryPanel({
                   {name && title !== name && <span className="memory-chapter-number">{name}{latest && " · latest"}</span>}
                   <h3>{title}</h3>
                 </header>
-                {chapter.unremembered ? (
-                  <p className="lp-voice">{UNREMEMBERED}</p>
+                {chapter.unremembered && summary && <span className="memory-chapter-number" role="status">
+                  Recap only · Cast may be incomplete
+                </span>}
+                {chapter.unremembered && !summary ? (
+                  <p className="lp-voice" role="status">
+                    {chapter.recovery === "waiting" ? "I’m rereading this chapter…"
+                      : chapter.recovery === "available" ? "I missed this chapter. I can go back through it for you."
+                      : UNREMEMBERED}
+                  </p>
                 ) : (
-                  <p className={expandable && !expanded ? "is-clamped" : undefined}>{chapter.summary}</p>
+                  <p className={expandable && !expanded ? "is-clamped" : undefined}>{summary}</p>
                 )}
                 {expanded && chapter.events.length > 0 && (
                   <ul className="memory-events">
@@ -698,6 +796,10 @@ export function StoryPanel({
                   </div>
                 )}
                 <div className="memory-chapter-actions">
+                  {chapter.unremembered && chapter.recovery === "available" && (
+                    <MakeRecap key={`${bookId}:${bookmark}:${loadedRevision}`} bookId={bookId}
+                      atom={chapter.revealed_at} refresh={() => reload(n => n + 1)} />
+                  )}
                   {expandable && (
                     <button type="button" onClick={() => setOpen(expanded ? null : chapter.chapter_key)} aria-expanded={expanded}>
                       {expanded ? "Show less" : "Show more"}

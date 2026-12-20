@@ -372,3 +372,47 @@ def test_a_line_of_the_last_book_is_given_apart_and_opens_only_while_it_may(shel
     assert api.get(f"/api/books/{one}/read-frontier").json() == before
     api.delete(f"/api/series/{made['series_id']}")
     assert opened(one, two) != 200
+
+
+def test_revealed_titles_nicknames_and_namesakes():
+    for a, b in ((entry("Dr. Alice Vale"), entry("Doctor Vale")), (entry("Capt. Roy"), entry("Captain Roy")),
+                 (entry("Bess Green"), entry("Elizabeth Green", "Bess"))):
+        assert same_people([a], [b]) == {"1": (b, "likely")}
+        assert same_people([b], [a]) == {"1": (a, "likely")}
+    assert not same_people([entry("Henry Vale Jr.", "Henry Vale")], [entry("Henry Vale Sr.", "Henry Vale")])
+    assert not same_people([entry("Bess Green")], [entry("Elizabeth Green")])
+    two = [entry("Jane Gray"), entry("Miss Gray", id=2)]
+    one = [entry("Jane Gray", "Miss Gray")]
+    assert not same_people(two, one) and not same_people(one, two)
+
+
+def test_shared_full_name_needs_an_independent_visible_tie_and_a_reveal_cannot_be_remembered_too_soon():
+    def book(name, alias, tie):
+        roster = [entry(name, *alias), entry("Dr. John Stone", id=2)]
+        return SimpleNamespace(roster=roster, id=name, entry=lambda i: roster[int(i) - 1], place=3,
+                               world={"relationships": [{"src_entity": 1, "dst_entity": 2,
+                                      "label": tie, "invalid_at": None}]})
+    earlier = book("Meg Grey", [], "siblings")
+    other = book("Meg Grey", [], "neighbours")
+    assert series_rules._candidates(other, earlier)["1"][1] == "likely"
+    assert series_rules._candidates(book("Meg Grey", [], "Siblings."), earlier)["1"][1] == "name"
+    link = {"atom": 3, "same": True, "entity_id": "1", "earlier_id": earlier.id, "earlier_entity": "1"}
+    catalog = SimpleNamespace(series_links=lambda _: [link])
+    masked = book("Masked Rider", [], "siblings")
+    assert "1" not in series_rules._matches(catalog, masked, earlier)
+    masked.roster[0]["aliases"].append("Meg Grey")
+    assert series_rules._matches(catalog, masked, earlier)["1"][1] == "reader"
+    masked.roster[0]["aliases"].clear()
+    assert "1" not in series_rules._matches(catalog, masked, earlier)
+
+
+def test_refresher_uses_a_visible_shared_moment_and_never_reverses_a_directional_label():
+    volume = SimpleNamespace(events={1: {9}}, numbers={1: 1, 2: 2}, states={1: (2, {"note": "Seated at the trial."})},
+                             told=[(9, 1, "Mara and Wick made peace."), (10, 2, "Mara vanishes.")])
+    volume.moments = series_rules._Volume.moments.__get__(volume)
+    mara = entry("Mara")
+    assert series_rules._lasting_note(volume, mara) is None
+    assert series_rules._reminder(volume, mara, [{"label": "Rivals", "name": "Wick"}], None, set()) == (
+        "Mara and Wick were rivals. Mara and Wick made peace.")
+    assert series_rules._reminder(volume, mara, [{"label": "Adopted by", "name": "Wick"}], None, set()) == (
+        "Mara and Wick made peace.")

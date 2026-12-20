@@ -180,13 +180,13 @@ class NotesBuilder:
         self._pool.shutdown(wait=False, cancel_futures=True)
 
 
-def build_missing(book_id, catalog, store, settings, client, worker, *, most=None):
+def build_missing(book_id, catalog, store, settings, client, worker, *, most=None, gap=None):
     """Write and check notes for every fully read chapter that has none. Returns what was done.
 
     With ``most``, stops after that many chapters, with ``more`` True in what it returns when a
     chapter is left: in hosted mode one worker runs every reader's background work, and a run of
     thirty chapters kept the story memory waiting for minutes."""
-    from app.stream_conversation import (MAX_PASSAGES, conversation_writer, gate_sentences,
+    from app.stream_conversation import (MAX_PASSAGES, FinalDelta, conversation_writer, gate_sentences,
                                          jev_runner, sentence_checks)
     state, book, manifest, full = source_state(book_id, catalog, settings, worker)
     if settings.reader_read_map:
@@ -195,6 +195,23 @@ def build_missing(book_id, catalog, store, settings, client, worker, *, most=Non
     else:
         _point, chapters = snapshot(book_id, state, book, manifest, full,
                                     catalog.get_conversation_frontier(book_id))
+    totals = {"chapters": 0, "kept": 0, "dropped": 0}
+    write_scope = {}
+    if gap is not None:
+        # Only the requested whole chapter enters this writer and checker. A receipt
+        # is immutable, so this never adds facts to shared story memory.
+        atom, epoch, incarnation = gap
+        if (not settings.reader_read_map or book["incarnation"] != incarnation
+                or state["position_epoch"] != epoch
+                or atom > min(state["bookmark"], state["finished_through"])):
+            return totals
+        chapters = [ch for ch in chapters if ch["ordinal"] == atom and ch["whole"]]
+        if not chapters or not catalog.has_read_page(book_id, incarnation=incarnation):
+            return totals
+        with store.book(book_id) as memory:
+            if atom not in memory.view(min(atom, memory.completion_frontier(manifest["atoms"]))).unremembered():
+                return totals
+        write_scope["gap_scope"] = (incarnation, epoch, _map)
     read_through = state.get("read_through", state["bookmark"])
     whole = {ch["ordinal"]: text_hash(ch["text"]) for ch in full}
     held = {n["atom"]: n for n in catalog.get_chapter_notes(book_id)}
@@ -204,7 +221,6 @@ def build_missing(book_id, catalog, store, settings, client, worker, *, most=Non
         pass                                    # spend is recorded in the book's cost ledger
 
     jev_run = jev_runner(catalog, settings, client, book_id, note)
-    totals = {"chapters": 0, "kept": 0, "dropped": 0}
     read, earlier_notes = [], []
     for chapter in chapters:
         read.append(chapter["text"])
@@ -235,14 +251,14 @@ def build_missing(book_id, catalog, store, settings, client, worker, *, most=Non
                                         mem.completion_frontier(manifest["atoms"])))
             text = written.value if isinstance(written.value, str) else ""
             with ThreadPoolExecutor(max_workers=4, thread_name_prefix="notes-check") as pool:
-                *_shown, (_end, part_kept, part_dropped) = gate_sentences(iter([text]), check, safe, pool=pool)
+                *_shown, (_end, part_kept, part_dropped) = gate_sentences([FinalDelta(text)], check, safe, pool=pool)
             if outage:
                 # Nothing is stored, so the chapter is tried again later instead of losing its notes.
                 raise outage.error()
             kept += part_kept
             dropped += part_dropped
         catalog.set_chapter_notes(book_id, chapter["ordinal"], source_hash=digest, version=VERSION,
-                                  sentences=kept, dropped=dropped)
+                                  sentences=kept, dropped=dropped, **write_scope)
         earlier_notes += kept
         totals = {"chapters": totals["chapters"] + 1, "kept": totals["kept"] + len(kept),
                   "dropped": totals["dropped"] + dropped}

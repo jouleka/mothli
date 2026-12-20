@@ -320,11 +320,13 @@ def character_card(book_id: str, entity_id: int, bookmark: int | None = _BM,
     """LIT-30 name card: bookmark-clamped identity + ties for a character. A future / unknown entity
     404s (no leak — indistinguishable from nonexistent). Structured data only; no gate/judge (nothing
     is generated). ``entity_id`` is a typed path param (a non-int is 422)."""
-    eff, _st, _m = _effective(book_id, bookmark, catalog, store, settings, worker)
+    eff, state, _m = _effective(book_id, bookmark, catalog, store, settings, worker)
     with store.book(book_id) as mem:
         card = character_payload(mem, eff, entity_id)
     if card is None:
         raise HTTPException(404, "unknown character")
+    if eff < clamp(bookmark, state["bookmark"], state["bookmark"]):
+        card["partial"] = True
     return card
 
 

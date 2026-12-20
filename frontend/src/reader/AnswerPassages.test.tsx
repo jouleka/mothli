@@ -57,8 +57,10 @@ test("switching volumes drops late text, shows the actual claim and hides metada
     .mockResolvedValueOnce({ scene: { ...scene, name: "He shivered.", quote: "Day. He shivered." } });
   render(<AnswerPassages passages={[ref, second]} body={ref.claim + " " + second.claim} />);
   click("2 moments");
+  screen.getByText("Moment 1 of 2");
   expect(screen.queryByText(/First volume/)).toBeNull();
   click("Next moment");
+  screen.getByText("Moment 2 of 2");
   await screen.findByText("He shivered.");
   expect(fetch.mock.calls[0][3].aborted).toBe(true);
   expect(fetch).toHaveBeenLastCalledWith("two", second.id, true, expect.anything());
@@ -108,4 +110,27 @@ test("replay replaces revoked anchors even for matching prose or a just arrived 
   expect(checkedSavedReply(saved, [], "one")).toBeNull();
   expect(checkedSavedReply({...saved, body: "different"}, [turn], "one")).toBeNull();
   expect(checkedSavedReply({...saved, passageIds:[ref.id, second.id]}, [turn], "one")).toBeNull();
+});
+
+test("on a cover with no text anchor a saved passage can still open and must be rechecked", async () => {
+  const fetch = vi.spyOn(api, "answerPassage").mockResolvedValueOnce({scene})
+    .mockRejectedValueOnce(new ApiError("missing", 404));
+  render(<AnswerPassages passages={[ref]} body={ref.claim} bookId="one" />);
+  click("Show passage");
+  await screen.findByText(scene.name);
+  click("Open scene");
+  await screen.findByText(/isn’t available/);
+  expect(fetch).toHaveBeenCalledTimes(2);
+  expect(screen.queryByText(scene.name)).toBeNull();
+});
+
+test("an embedded heading is separate in the preview and unchanged in the source", async () => {
+  const name = "VOLUME I CHAPTER I Emma Woodhouse smiled.";
+  const chapter = { ...scene, name, quote: name, prefix: "", before: "" };
+  vi.spyOn(api, "answerPassage").mockResolvedValue({ scene: chapter });
+  render(<AnswerPassages passages={[ref]} body={ref.claim} bookId="one" />);
+  click("Show passage");
+  const line = await screen.findByText(name);
+  expect(line.textContent).toBe("VOLUME I CHAPTER I\n\nEmma Woodhouse smiled.");
+  expect(chapter.name).toBe(name);
 });

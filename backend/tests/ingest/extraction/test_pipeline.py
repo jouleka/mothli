@@ -194,6 +194,30 @@ def test_honorific_variant_merges_and_is_retained_as_a_searchable_alias(tmp_path
         assert "Father Zossima" in aliases
 
 
+def test_only_identical_resolved_edges_in_the_same_chapter_are_written_once(tmp_path):
+    store, client = Store(data_dir=str(tmp_path)), _client()
+    tie = _EX1["relationships"][0]
+    chapter = {**_EX1, "relationships": [
+        tie, tie.copy(), {**tie, "dst": "Alyosha"},  # alias of the same person
+        {**tie, "src": tie["dst"], "dst": tie["src"]},
+        {**tie, "rel_type": "other"}, {**tie, "label": tie["label"] + "."},
+    ]}
+    _commit(store, client, _CH1, chapter)
+    _commit(store, client, _CH2, {**_EX2, "relationships": [
+        tie, {**tie, "dst": _EX2["entities"][1]["canonical_name"]},
+    ]})
+    with store.book("b") as mem:
+        first = mem.view(1).relationship_history()
+        assert len(first) == 4
+        assert first[0]["src_entity"] == first[1]["dst_entity"]
+        assert first[0]["dst_entity"] == first[1]["src_entity"]
+        assert first[2]["rel_type"] == "other"
+        assert first[3]["label"] == tie["label"] + "."
+        later = mem.view(2).relationship_history()[4:]
+        assert len(later) == 2 and all(edge["revealed_at"] == 2 for edge in later)
+        assert later[0]["dst_entity"] == first[0]["dst_entity"] != later[1]["dst_entity"]
+
+
 def test_extraction_is_bookmark_bounded_no_future_leak(tmp_path):
     # Inv 11: ch2's Ivan (revealed_at=2) must NOT be visible at bookmark 1
     store, client = Store(data_dir=str(tmp_path)), _client()

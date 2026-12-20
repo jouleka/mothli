@@ -43,7 +43,8 @@ class DurableWorker:
             claim = self.repository.claim_next(worker_id=self.worker_id, lease_for=self.lease_for)
         else:
             claim = self.repository.claim_next(
-                worker_id=self.worker_id, lease_for=self.lease_for, kinds=frozenset(kinds)
+                worker_id=self.worker_id, lease_for=self.lease_for, kinds=frozenset(kinds),
+                **({"gap_notes": True} if getattr(self.handler, "gap_notes", False) else {})
             )
         if claim is None:
             return False

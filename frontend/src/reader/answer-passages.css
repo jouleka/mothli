@@ -15,6 +15,9 @@
 }
 .answer-leaf-heading { display: flex; align-items: center; justify-content: space-between; gap: .2rem .7rem; flex-wrap: wrap; }
 .answer-leaf-heading strong { font: italic 600 1.26rem/1.25 var(--m-display); }
+.answer-step { display: flex; align-items: center; justify-content: space-between; gap: .2rem .65rem; flex-wrap: wrap; width: 100%; }
+.answer-step span, .answer-link b { color: var(--m-soft); font: 500 .8rem/1.4 var(--m-ui); }
+.answer-link b { display: block; margin-bottom: .15rem; }
 .answer-pages .answer-link { margin: .32rem 0; font: 500 1.24rem/1.23 var(--m-hand); color: var(--m-mothli-ink); }
 .answer-pages .answer-leaf blockquote {
   padding: 0; margin: .46rem 0 0; border: 0; background: none; font: 400 1.17rem/1.43 var(--m-book);

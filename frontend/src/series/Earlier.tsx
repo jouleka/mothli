@@ -17,7 +17,7 @@ export type EarlierVolumes = {
  * reader's account. Undefined outside a series, for an older server, and while offline; null until
  * the first answer. */
 export function useEarlier(bookId: string, version: string, wanted: boolean): EarlierVolumes | undefined | null {
-  const [found, setFound] = useState<{ bookId: string; data: Earlier | null } | null>(null);
+  const [found, setFound] = useState<{ bookId: string; version: string; data: Earlier | null } | null>(null);
   const [asked, ask] = useState(0);
   const alone = useRef("");               // asked once: this book is in no series
   useEffect(() => {
@@ -27,16 +27,16 @@ export function useEarlier(bookId: string, version: string, wanted: boolean): Ea
     Promise.resolve().then(() => api.earlier(bookId, controller.signal)).then((data) => {
       if (controller.signal.aborted) return;
       if (data && !data.series) alone.current = bookId;
-      setFound({ bookId, data: data?.series ? data : null });
-    }, () => { if (!controller.signal.aborted) setFound({ bookId, data: null }); });
+      setFound({ bookId, version, data: data?.series ? data : null });
+    }, () => { if (!controller.signal.aborted) setFound({ bookId, version, data: null }); });
     return () => controller.abort();
   }, [bookId, version, wanted, asked]);
-  const data = found?.bookId === bookId ? found.data : null;
+  const data = wanted && found?.bookId === bookId && found.version === version ? found.data : null;
   const decide = useCallback(async (id: EntityId, match: EarlierMatch, same: boolean | null) => {
     await api.samePerson(bookId, id, match, same);
     ask((n) => n + 1);
   }, [bookId]);
-  if (!data) return wanted && found?.bookId !== bookId ? null : undefined;
+  if (!data) return wanted && (found?.bookId !== bookId || (found.data && found.version !== version)) ? null : undefined;
   return { bookId, decide, book: (id) => data.books.find((book) => book.book_id === id),
     of: (id) => data.people.find((person) => String(person.entity_id) === String(id))?.earlier ?? [] };
 }
@@ -81,7 +81,7 @@ export function EarlierNote({ id, earlier, full = false, exploring }: {
         return <div className="earlier-told" key={match.book_id}>
           <h4>Previously, in {where(book)}</h4>
           <p>{match.met ? `Chapter ${match.met.chapter}. ${match.met.text}` : match.note ? null : `You met them in ${book?.title}.`}</p>
-          {match.note && <p className="refresher-last">Last I noted: {match.note}</p>}
+          {match.note && <p className="refresher-last">{match.note}</p>}
         </div>;
       })}
       {maybe && <div className="earlier-ask">
@@ -89,6 +89,8 @@ export function EarlierNote({ id, earlier, full = false, exploring }: {
         <button type="button" disabled={busy} onClick={() => void decide(maybe, true)}>Yes, same one</button>
         <button type="button" disabled={busy} onClick={() => void decide(maybe, false)}>No</button>
       </div>}
+      {full && maybe && <EarlierHistory key={`check-${maybe.book_id}`} id={id} earlier={earlier}
+        exploring={exploring} candidate={maybe} label={`Look back at ${where(earlier.book(maybe.book_id))} first`} />}
       {full && sure.length > 0 && <EarlierHistory key={sure.map((match) => match.book_id).join()} id={id} earlier={earlier} exploring={exploring} told={sure.flatMap((match) => match.met?.text ?? [])}
         onApart={(match) => void decide(match, match.how === "reader" ? null : false)} />}
       {apart.map((match) => <p className="series-quiet" key={match.book_id}>
@@ -101,11 +103,12 @@ export function EarlierNote({ id, earlier, full = false, exploring }: {
 
 /** What was known of somebody (or of two people, `together`) in the earlier volumes: unfolded when
  * asked for, every line with the book and chapter it comes from. */
-export function EarlierHistory({ id, together = null, earlier, label = "What happened there", told = [], exploring, onApart }: {
+export function EarlierHistory({ id, together = null, earlier, label = "What happened there", told = [], exploring, candidate, onApart }: {
   id: EntityId; together?: EntityId | null; earlier: EarlierVolumes; label?: string;
   /** Events said already, just above. */
   told?: string[];
   exploring?: (active: boolean) => void;
+  candidate?: EarlierMatch;
   onApart?: (match: HistoryBook) => void;
 }) {
   const [books, setBooks] = useState<HistoryBook[] | null>(null);
@@ -122,13 +125,18 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
   const unfold = async () => {
     if (open) return setOpen(false);
     setOpen(true);
+    setBooks(null);
     setStatus("Looking back…");
     const { signal, load } = ask();
     try {
       const found = await load();
       if (signal.aborted) return;
-      setBooks(found.books);
-      setStatus(found.books.length ? "" : "Nothing I can show you from the pages you’ve read there.");
+      // A possible namesake can be inspected separately, never as part of a confirmed history.
+      const visible = found.books.filter((book) => candidate
+        ? book.book_id === candidate.book_id && book.entity_id === candidate.entity_id && book.how === "likely"
+        : book.how === "name" || book.how === "reader");
+      setBooks(visible);
+      setStatus(visible.length ? "" : "Nothing I can show you from the pages you’ve read there.");
     } catch {
       if (!signal.aborted) { setBooks(null); setStatus("I couldn’t look back just now. Try again."); }
     }
@@ -139,7 +147,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
     try {
       // Checked again at the moment it is opened: the page may no longer count as read, or the book
       // may have left the series since the list was drawn.
-      const now = (await load()).books.find((other) => other.book_id === book.book_id);
+      const now = (await load()).books.find((other) => other.book_id === book.book_id && other.entity_id === book.entity_id && other.how === book.how);
       const same = now?.scenes.find((other) => other.atom === scene.atom && other.quote === scene.quote);
       if (signal.aborted) return;
       if (!same) throw new ApiError("gone", 404);
@@ -167,7 +175,7 @@ export function EarlierHistory({ id, together = null, earlier, label = "What hap
             <q>{quoted(scene.quote, scene.name)}</q><span>Open the page <Icon name="arrowRight" size={14} /></span>
           </button>)}
           {onApart && <button type="button" className="series-link earlier-apart" onClick={() => onApart(book)}>
-            Not the same {book.name}?</button>}
+            {book.how === "reader" ? "Undo my match" : `Not the same ${book.name}?`}</button>}
         </section>
       ))}
       {open && status && <p className="series-quiet" role="status">{status}</p>}

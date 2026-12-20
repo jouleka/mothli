@@ -7,7 +7,7 @@ count, not that there is more. Every read below goes through the same read map, 
 memory views as the volume's own screens, so a chapter marked unread is gone from here too.
 
 People are matched between volumes by the names story memory already shows the reader in both, and
-by nothing else: no model, no passage, no identity the reader has not been told. Each book keeps its
+by ties both books already show. No private notes or identities the reader has not been told. Each book keeps its
 own people; a match is worked out when it is asked for, so nothing is merged and nothing needs undoing.
 """
 import re
@@ -233,7 +233,7 @@ def earlier_reading(catalog, settings, worker, book_id, question, query, here):
     names by title or number, or where somebody it names has been met and ``here``, the text read of
     this one, has little on them; all of them when it asks about "the last book" or "before". Nothing
     for a message about this volume alone, whose reply is then exactly a single book's."""
-    from app.ask import book_names_in
+    from app.ask import FOLLOW_UP, book_names_in
     from app.home_conversation import asked_about
 
     found = before(catalog, book_id)
@@ -254,12 +254,13 @@ def earlier_reading(catalog, settings, worker, book_id, question, query, here):
     if not read:
         return None
     about, titled = asked_about(question, read)
-    numbered = {int(digit) if digit.isdigit() else _ORDINALS[digit.lower()]
-                for match in _NUMBERED.finditer(question) for digit in match.groups()
-                # "The second one" may be a sister or a letter; "in the second one" is a book.
-                if digit and (not match[0].lower().endswith(" one") or match[1]
-                              or re.search(r"\b(?:in|from) the $", question[:match.start()], re.I))}
+    numbered = volume_numbers(question)
     named = titled + [item for item in read if item["number"] in numbered and item not in titled]
+    if not named and not numbered and FOLLOW_UP.fullmatch(question):
+        previous = query.partition("\n")[2]
+        _, titles = asked_about(previous, read)
+        numbers = volume_numbers(previous)
+        named = [item for item in read if item["number"] in numbers] or titles
     if named:
         chosen = named
     elif _LOOKS_BACK.search(question):
@@ -304,6 +305,15 @@ _IN_A_VOLUME = re.compile(r"^(?:(?:yes|no|well|back|earlier),? )?(?:in|from) ([^
 _THE_ONE_BEFORE = re.compile(r"(?:the |that )?(?:last|previous|earlier|other) (?:book|volume|one)", re.I)
 
 
+def volume_numbers(question):
+    """The explicit book numbers in a reader question or an answer."""
+    return {int(digit) if digit.isdigit() else _ORDINALS[digit.lower()]
+            for match in _NUMBERED.finditer(question) for digit in match.groups()
+            # "The second one" may be a sister or a letter; "in the second one" is a book.
+            if digit and (not match[0].lower().endswith(" one") or match[1]
+                          or re.search(r"\b(?:in|from) the $", question[:match.start()], re.I))}
+
+
 def volume_opening(member, items):
     """For a sentence that opens by saying which volume it is about ("In the first book, Alice…"):
     ``(the rest of it, the ids of the volumes that can mean)``; ``(sentence, None)`` for any other. No
@@ -344,6 +354,7 @@ class _Volume:
             self.place = min(state["bookmark"], state["finished_through"])
             self.eff = clamp(None, self.place, durable)
             view = self.mem.view(self.eff)
+            self.gaps = set(view.unremembered()) if hasattr(view, "unremembered") else set()
             aliases, self.events, self.states = view.roster_index()
             self.roster = entity_roster(self.mem, self.eff, aliases=aliases, events=self.events)
             self.summaries = [dict(row) for row in view.chapter_summaries()]
@@ -357,9 +368,21 @@ class _Volume:
     def met(self, entry):
         """``{"chapter", "text"}``: the first thing they had a part in, which says who somebody is
         better than where they were last seen."""
+        return next(({"chapter": self.numbers[atom], "text": text}
+                     for atom, text in self.moments(entry)), None)
+
+    def moments(self, entry, *, latest=False):
+        """A listed participant need not be named in an event summary. Use a moment that actually
+        names this person, so a passing group scene doesn't become somebody's introduction."""
         ids = _event_ids(self.events, entry["members"])
-        return next(({"chapter": self.numbers[atom], "text": text} for event, atom, text in self.told
-                     if event in ids and atom in self.numbers and (text or "").strip()), None)
+        names = [name for name in (entry["canonical_name"], *entry["aliases"])
+                 if any(is_proper_word(word.text) for word in words(name))]
+        if not names:
+            return
+        named = re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, names)) + r")(?!\w)")
+        for event, atom, text in (reversed(self.told) if latest else self.told):
+            if event in ids and atom in self.numbers and text and named.search(text):
+                yield atom, text
 
     def about(self):
         """The volume's own line: what was read of it, and whether Mothli's notes reach as far."""
@@ -369,7 +392,9 @@ class _Volume:
         return {"book_id": self.id, "title": self.book["title"], "number": self.member["number"],
                 "chapters": total, "read": read, "through": done,
                 "state": "finished" if total and done == total else "partly" if read or done else "unread",
-                "remembered": sum(ordinal <= self.eff for ordinal in self.numbers)}
+                **({"gaps": True} if self.gaps else {}),
+                "remembered": sum(ordinal <= self.eff and ordinal not in self.gaps
+                                  for ordinal in self.numbers)}
 
 
 def _volumes(desk, members):
@@ -384,6 +409,11 @@ def _volumes(desk, members):
 
 # ---- the same person in two books ----------------------------------------------------------------
 
+_TITLES = {"capt": "captain", "col": "colonel", "dr": "doctor", "prof": "professor",
+           "rev": "reverend", "mister": "mr", "mlle": "mademoiselle", "mme": "madame"}
+_GENERATIONS = {"jr", "sr", "junior", "senior", "ii", "iii", "iv", "younger", "elder"}
+
+
 def _forms(entry):
     """The proper names an entry goes by, each ``(its titles, its other words)``, folded. "His
     Wife" is no name."""
@@ -396,7 +426,8 @@ def _forms(entry):
             continue
         titles = []
         while parts and parts[0].casefold() in HONORIFICS:
-            titles.append(parts.pop(0).casefold())
+            title = parts.pop(0).casefold()
+            titles.append(_TITLES.get(title, title))
         if parts and all(is_proper_word(part) for part in parts):
             forms.add((tuple(titles), tuple(fold_accents(part).casefold() for part in parts)))
     return forms
@@ -407,66 +438,105 @@ def _sexes(forms):
     return bool(titles & _MEN), bool(titles & _WOMEN)
 
 
+def _name_index(roster):
+    forms, owners = {}, {}
+    for entry in roster:
+        if not entry["listed"]:
+            continue
+        key, kind = str(entry["entity_id"]), entry["type"]
+        forms[key] = _forms(entry)
+        for titles, parts in forms[key]:
+            keys = {(kind, parts)}
+            if kind == "character":
+                if titles:
+                    keys.add((kind, "title", titles, parts[-1]))
+                if not titles or len(parts) > 1:
+                    keys.add((kind, "given", parts[0]))
+            for name in keys:
+                owners.setdefault(name, set()).add(key)
+    return forms, {name: next(iter(ids)) for name, ids in owners.items() if len(ids) == 1}
+
+
+def _compatible(ours, theirs):
+    (man, woman), (other_man, other_woman) = _sexes(ours), _sexes(theirs)
+    if man and other_woman or woman and other_man:
+        return False
+    # "Henry Stone Jr." and his father can both go by "Henry Stone".
+    def generations(forms):
+        return {parts[-1] for _, parts in forms if parts[-1] in _GENERATIONS}
+
+    return generations(ours) == generations(theirs)
+
+
 def same_people(here, there):
-    """``{entry id here: (entry there, "name" | "likely")}`` from two rosters, by name alone.
-
-    "name": the same full name, or the same name of a place, group or thing. "likely": one given
-    name, the same title and surname, or a name that comes with "the" ("The Old Man", "The Inn"),
-    where nothing on either side says otherwise; it is put to the reader as a question. A name two entries share on either side, a full name that differs
-    ("Matthew Cuthbert", "Matthew Keith") or a "Mr." against a "Mrs." matches nobody. Two names for
-    one person that the reader has not been told of simply do not match, and nothing is said."""
-    def index(roster):
-        forms = {str(entry["entity_id"]): _forms(entry) for entry in roster if entry["listed"]}
-        owners = {}
-        for entry in roster:
-            if not entry["listed"]:
-                continue
-            for titles, parts in forms[str(entry["entity_id"])]:
-                keys = {(entry["type"], parts)}
-                if entry["type"] == "character":
-                    keys |= {(entry["type"], "title", titles, parts)} if titles and len(parts) == 1 else set()
-                    if not titles or len(parts) > 1:
-                        keys |= {(entry["type"], "given", parts[0])}
-                for key in keys:
-                    owners.setdefault(key, set()).add(str(entry["entity_id"]))
-        return forms, {key: next(iter(ids)) for key, ids in owners.items() if len(ids) == 1}
-
+    """Unique, reciprocal name candidates. A full name is still only a candidate: _candidates
+    checks it against the ties visible in both books. Never guess a hidden alias from resemblance."""
+    ours, mine = _name_index(here)
+    theirs, other = _name_index(there)
+    by_id = {str(entry["entity_id"]): entry for entry in there}
     the = {parts for entry in [*here, *there] for name in [entry["canonical_name"], *entry["aliases"]]
            if name.split(" ")[0].casefold() in _ARTICLES
            for _titles, parts in _forms({"canonical_name": name, "aliases": ()})}
-    ours, mine = index(here)
-    theirs, other = index(there)
-    by_id = {str(entry["entity_id"]): entry for entry in there}
-    found = {}
-    for entry in here:
-        key = str(entry["entity_id"])
-        if not entry["listed"]:
+    pairs, reverse = {}, {}
+    for name, key in mine.items():
+        if name not in other:
             continue
-        person = entry["type"] == "character"
-        shared = {name for name, owner in mine.items() if owner == key and name in other}
-        same = {name for name in shared if len(name) == 2 and (not person or len(name[1]) > 1)}
-        full = {other[name] for name in same if name[1] not in the}
-        likely = {other[name] for name in shared if len(name) > 2 or name in same}
-        matches, how = (full, "name") if full else (likely, "likely")
-        if len(matches) != 1:
+        kind = name[0]
+        full = len(name) == 2 and (kind != "character" or len(name[1]) > 1)
+        if len(name) == 2 and not full:
             continue
-        match = matches.pop()
-        if person:
-            (man, woman), (man_there, woman_there) = _sexes(ours[key]), _sexes(theirs[match])
-            if man and woman_there and not woman or woman and man_there and not man:
+        match = other[name]
+        if kind == "character":
+            left, right = ours[key], theirs[match]
+            if not _compatible(left, right):
                 continue
-            if how == "likely" and not same and all(any(len(parts) > 1 for _titles, parts in forms)
-                                                    for forms in (ours[key], theirs[match])):
-                continue         # both have a full name, and they are not the same one
-        found[key] = by_id[match], how
-    return found
+            if not full and all(any(len(parts) > 1 for _, parts in forms) for forms in (left, right)):
+                # Two different surnames cannot be bridged by just a given name. A *revealed*
+                # nickname and the same surname can be put to the reader as a question.
+                if name[1] != "given":
+                    continue
+                def nickname(forms):
+                    return ((), (name[2],)) in forms
+                def surnames(forms):
+                    return {parts[-1] for _, parts in forms if len(parts) > 1}
+                if not ((nickname(left) or nickname(right)) and surnames(left) & surnames(right)):
+                    continue
+        pairs.setdefault(key, {}).setdefault(match, "likely")
+        if full and name[1] not in the:
+            pairs[key][match] = "name"
+        reverse.setdefault(match, set()).add(key)
+    return {key: (by_id[match], how) for key, matches in pairs.items() if len(matches) == 1
+            for match, how in matches.items() if len(reverse[match]) == 1}
+
+
+def _candidates(here, volume):
+    """Namesakes get a question, not a shared history. A full name plus the same named tie in
+    both books can stand on its own. Ties can only corroborate a name, never discover one."""
+    found = same_people(here.roster, volume.roster)
+
+    def connections(book):
+        ties = set()
+        for tie in book.world["relationships"]:
+            label = " ".join(tie["label"].casefold().split()).rstrip(".")
+            if label and tie["invalid_at"] is None:
+                ties.add((str(tie["src_entity"]), str(tie["dst_entity"]), label))
+        return ties
+
+    previous = connections(volume)
+    supported = set()
+    for a, b, label in connections(here):
+        if a in found and b in found and found[a][1] == found[b][1] == "name":
+            if (str(found[a][0]["entity_id"]), str(found[b][0]["entity_id"]), label) in previous:
+                supported.update((a, b))
+    return {key: (entry, "likely" if entry["type"] == "character" and key not in supported else how)
+            for key, (entry, how) in found.items()}
 
 
 def _matches(catalog, here, volume, apart=None):
     """``same_people``, with the reader's own word over it. Their word holds from the page they gave
     it on: on a new reading, back before that page, it would say something they have not got to.
     ``apart`` collects the matches they said no to, so that the no can be taken back."""
-    found = same_people(here.roster, volume.roster)
+    found = _candidates(here, volume)
     for link in catalog.series_links(here.id):
         if link["earlier_id"] != volume.id or link["atom"] > here.place:
             continue
@@ -474,11 +544,14 @@ def _matches(catalog, here, volume, apart=None):
         if entry is None:
             continue
         key = str(entry["entity_id"])
-        if link["same"] and match is not None:
+        # A confirmation cannot resurrect an alias or relationship after rewinding either book.
+        if key not in found or found[key][0] is not match:
+            continue
+        if link["same"]:
             found[key] = match, "reader"
             if apart is not None:
                 apart.pop(key, None)
-        elif not link["same"] and key in found and found[key][0] is match:
+        else:
             del found[key]
             if apart is not None:
                 apart[key] = match, "apart"
@@ -509,7 +582,7 @@ def earlier_payload(desk, book_id):
         for key, (entry, how) in [*_matches(catalog, here, volume, apart).items(), *apart.items()]:
             people.setdefault(key, []).append({
                 "book_id": volume.id, "entity_id": entry["entity_id"], "name": entry["canonical_name"],
-                "how": how, "note": None if how == "apart" else _note(volume.states, entry["members"]),
+                "how": how, "note": None if how == "apart" else _lasting_note(volume, entry),
                 "met": None if how == "apart" else volume.met(entry)})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": [volume.about() for volume in volumes],
@@ -533,12 +606,62 @@ def _without_speakers(text):
     return " ".join(kept) or text
 
 
+_PASSING = re.compile(r"^(?:seated|sitting|standing|kneeling|present|watching|listening|waiting)\b", re.I)
+# Only symmetric labels can safely be read in either direction. Never turn "adopted by" into
+# an assertion about the wrong person, or remove a qualifier like "no longer".
+_MUTUAL = {"brother and sister", "sister and brother", "siblings", "brothers", "sisters",
+           "husband and wife", "wife and husband", "friends", "best friends", "close friends",
+           "neighbors", "neighbours", "neighbors and friends", "rivals", "academic rivals", "cousins"}
+
+
+def _reminder(volume, entry, kept, note, seen):
+    """One memorable tie and a moment involving this person. Keep verified event wording intact,
+    prefer a later scene with the same pair and never fill in missing subjects or intentions."""
+    opening, other = "", None
+    for tie in kept:
+        label = tie["label"].rstrip(".").casefold()
+        pair = frozenset((tie["name"], entry["canonical_name"]))
+        if pair not in seen and label in _MUTUAL and is_proper_word(tie["name"]) and is_proper_word(entry["canonical_name"]):
+            seen.add(pair)
+            if label in {"brother and sister", "sister and brother"}:
+                label = "siblings"
+            if label in {"wife and husband", "husband and wife"}:
+                label = "married"
+            other = tie["name"]
+            opening = f'{entry["canonical_name"]} and {other} were {label}.'
+            break
+    choices = []
+    for _, text in volume.moments(entry, latest=True):
+        if text not in seen and len(text) <= 220 and not re.search(r"\b(?:unnamed|speaker|narrator)\b", text, re.I):
+            choices.append(text)
+        if len(choices) == 4:
+            break
+    # Recent decisions, feelings and changes usually tell more than a passing movement.
+    turning = re.compile(r"\b(?:decid|reconcil|promis|regret|refus|fear|plan|worr|marri|arrest|"
+                         r"resolv|reveal|forgiv|confess|suspect|admit|discover|wish)\w*", re.I)
+    def rank(text):
+        return (bool(turning.search(text)), bool(other and other in text))
+
+    # A later note can record a change after the last named event.
+    if note and note not in seen and turning.search(note):
+        choices.insert(0, note)
+    detail = max(choices, key=rank, default=note)
+    if detail:
+        seen.add(detail)
+    return " ".join(part for part in (opening, detail) if part)
+
+
+def _lasting_note(volume, entry):
+    note = _note(volume.states, entry["members"])
+    return None if note and _PASSING.match(note) and len(note.split()) <= 6 else note
+
+
 def _who(volume, entry, ties, names, ranks):
     """Who somebody was: their ties, and how things last stood with them. The tie to the person most of
     the volume is about comes first, then those to others named here (``ranks``). Any other tie to a
     person the last note names is left to that note, which is the later word on the two, unless all it
     names is a title or their own surname. Only for somebody with neither, the first thing they did."""
-    note = _note(volume.states, entry["members"])
+    note = _lasting_note(volume, entry)
     said = {word.text.casefold() for word in words(note or "")} - HONORIFICS.keys() - {
         word.text.casefold() for word in words(entry["canonical_name"])}
     told = {}                                       # the same words about two people are said once
@@ -568,19 +691,25 @@ def refresher_payload(desk, book_id):
         ranks = {str(entry["entity_id"]): at for at, entry in enumerate(busiest)}
         ties = {}
         for tie in volume.world["relationships"]:
+            if tie["invalid_at"] is not None:
+                continue
             for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
                 # One tie to a person, the one learned last; a sentence is not a reminder.
                 if str(other) in names and 0 < len(tie["label"] or "") <= TIE:
                     mine = ties.setdefault(str(person), {})
                     mine.pop(str(other), None)
                     mine[str(other)] = tie["label"]
+        people, seen = [], set()
+        for entry in busiest:
+            person = _who(volume, entry, ties.get(str(entry["entity_id"]), {}), names, ranks)
+            person["reminder"] = _reminder(volume, entry, person["ties"], person["note"], seen)
+            people.append(person)
         books.append({**volume.about(),
                       "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": _without_speakers(row["summary"])}
                                for row in told[-2:]],
                       "story": [{"chapter": volume.numbers[row["revealed_at"]],
                                  "text": _first_sentence(_without_speakers(row["summary"]))} for row in told],
-                      "people": [_who(volume, entry, ties.get(str(entry["entity_id"]), {}), names, ranks)
-                                 for entry in busiest]})
+                      "people": people})
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}
 
@@ -599,7 +728,7 @@ def history_payload(desk, book_id, entity_id, together=None):
     for volume in volumes:
         matches = _matches(catalog, here, volume)
         pair = [matches.get(str(entry["entity_id"])) for entry in asked]
-        if None in pair:
+        if None in pair or (len(pair) > 1 and any(how == "likely" for _, how in pair)):
             continue
         ids = [entry["entity_id"] for entry, _how in pair]
         with desk[3].book(volume.id) as memory:
@@ -652,7 +781,7 @@ def decide(desk, book_id, entity_id, body):
     volume = next((volume for volume in volumes if volume.id == body.book_id), None)
     entry = here.entry(entity_id)
     match = volume and volume.entry(body.entity_id)
-    if entry is None or not match:
+    if entry is None or not match or _candidates(here, volume).get(str(entry["entity_id"]), (None,))[0] is not match:
         raise LookupError("unknown character")
     catalog.set_series_link(here.id, str(entry["entity_id"]), volume.id, str(match["entity_id"]),
                             same=body.same, atom=here.place, instead=entry["members"])

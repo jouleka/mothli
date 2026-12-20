@@ -39,6 +39,7 @@ from app.hosted.companion.memory import HostedBookStore
 from app.hosted.companion.source import HostedBookSource
 from app.hosted.companion.spend import AllowanceReached
 from app.hosted.companion.store import HostedCompanionCatalog
+from app.hosted.companion.store_notes import gap_current
 from app.hosted.companion.store_recollections import RecollectionCursorMoved
 from app.hosted.companion.story_memory import (
     SelfRelation,
@@ -47,6 +48,7 @@ from app.hosted.companion.story_memory import (
 )
 from app.hosted.jobs import (
     CHAPTER_FAILURES,
+    MEMORY_QUEUE_LOCK,
     CHAPTER_TAKEN_WAIT,
     PAUSABLE_PROVIDERS,
     ChapterAlreadyPublished,
@@ -105,13 +107,55 @@ class ChapterNotesQueue(OwnerBoundAdapter):
     __slots__ = ()
     KIND, KEY, PRIORITY = "chapter_notes", "chapter-notes", COMPANION_PRIORITY
 
-    def ensure(self, book_id, *, after: timedelta | None = None, tomorrow: bool = False) -> bool:
+    def gap_states(self, book_id, incarnation, epoch, atoms, *, automatic, held, request=None):
+        """A chapter summary requested by its reader uses the same queue and caps as
+        automatic notes. One such request per chapter per UTC day, including retries."""
+        scope = (self._owner.value, as_uuid(book_id), as_uuid(incarnation))
+        with self._transaction() as conn:
+            if request is not None:
+                self._lock_book(conn, scope[1])
+                if not gap_current(conn, scope, epoch, request, held):
+                    return {atom: "unavailable" for atom in atoms}
+            rows = conn.execute(
+                """SELECT state, payload_metadata->'gap_atom' AS atom FROM public.jobs
+                   WHERE owner_id=%s AND book_id=%s AND book_incarnation=%s
+                     AND kind='chapter_notes' AND (state IN ('pending','leased','running')
+                         OR (payload_metadata ? 'gap_atom' AND created_at >=
+                             date_trunc('day', now() AT TIME ZONE 'UTC') AT TIME ZONE 'UTC'))""",
+                scope).fetchall()
+            active = {row["atom"] for row in rows if row["state"] in ("pending", "leased", "running")}
+            tried = {row["atom"] for row in rows}
+            states = {}
+            for atom in atoms:
+                if atom in active or (automatic and None in active):
+                    states[atom] = "waiting"
+                elif active or atom in tried:
+                    # An unrelated chapter or a paused automatic builder owns this
+                    # book's queue slot. Neither has a job to recover this chapter.
+                    states[atom] = "unavailable"
+                else:
+                    states[atom] = "available"
+            if request in atoms and states[request] == "available":
+                added = conn.execute(
+                    """INSERT INTO public.jobs
+                         (owner_id,book_id,book_incarnation,kind,idempotency_key,priority,payload_metadata)
+                       VALUES (%s,%s,%s,'chapter_notes',%s,%s,
+                               jsonb_build_object('gap_atom',%s::int,'gap_epoch',%s::bigint))
+                       ON CONFLICT DO NOTHING RETURNING id""",
+                    (*scope, f"gap:{uuid.uuid4().hex}", COMPANION_PRIORITY, request, epoch)).fetchone()
+                states[request] = "waiting" if added else "unavailable"
+        return states
+
+    def ensure(self, book_id, *, after: timedelta | None = None, tomorrow: bool = False,
+               manual: bool = False) -> bool:
         """Insert a waiting job of this queue's kind for this reader's live book; True if one was
         added. With ``after``, the job waits that long before it may be claimed; with
         ``tomorrow``, until the start of the next UTC day (as the claim moves a capped reader's
         job). A job already waiting for the book, a book that is not this reader's, or a database
         that cannot be reached adds nothing: as locally, the next page turn or reply asks again,
-        and the caller's answer never depends on it."""
+        and the caller's answer never depends on it. After an exhausted outage, automatic
+        requests wait for the next UTC day. A deliberate retry is allowed after five minutes,
+        and publishing again lifts the hold so the rest of the book continues."""
         try:
             book = as_uuid(book_id)
         except LookupError:
@@ -119,6 +163,8 @@ class ChapterNotesQueue(OwnerBoundAdapter):
         wait = 0.0 if after is None else after.total_seconds()
         try:
             with self._transaction() as conn:
+                if self.KIND == "story_memory":
+                    conn.execute(MEMORY_QUEUE_LOCK, (book,))
                 row = conn.execute(
                     """INSERT INTO public.jobs
                          (owner_id,book_id,book_incarnation,kind,idempotency_key,priority,
@@ -129,10 +175,25 @@ class ChapterNotesQueue(OwnerBoundAdapter):
                                    ELSE now()+(%s*interval '1 second') END
                        FROM public.books AS book
                        WHERE book.owner_id=%s AND book.id=%s AND book.deleted_at IS NULL
+                         AND NOT (%s AND EXISTS (
+                           SELECT 1 FROM (
+                               SELECT state,completed_at,sanitized_error FROM public.jobs
+                               WHERE (owner_id,book_id,book_incarnation)
+                                   = (book.owner_id,book.id,book.incarnation)
+                                 AND kind='story_memory'
+                               ORDER BY updated_at DESC, (state='failed') DESC, created_at DESC
+                               LIMIT 1
+                           ) latest
+                           WHERE state='failed'
+                             AND (completed_at > now() - interval '5 minutes'
+                                  OR (NOT %s AND completed_at >=
+                                      date_trunc('day', now() AT TIME ZONE 'UTC') AT TIME ZONE 'UTC'))
+                             AND (sanitized_error->>'retryable'='true'
+                                  OR sanitized_error->>'code'='attempts_exhausted')))
                        ON CONFLICT DO NOTHING
                        RETURNING id""",
                     (self.KIND, f"{self.KEY}:{uuid.uuid4().hex}", self.PRIORITY, tomorrow, wait,
-                     self._owner.value, book)).fetchone()
+                     self._owner.value, book, self.KIND == "story_memory", manual)).fetchone()
         except (psycopg.Error, CompanionDatabaseBusy):
             return False
         return row is not None
@@ -398,6 +459,9 @@ class CompanionJobs:
         self._extraction_client = extraction_client
         self._storage, self._sources = storage, sources
         self.kinds = frozenset(kinds)
+        # A deliberate request for one missing chapter is part of story memory.
+        # It does not turn on automatic notes for every finished chapter.
+        self.gap_notes = "story_memory" in kinds and settings.hosted_story_memory
         self._lease_for = lease_for
         # The passage index's model: None loads it on the first passage_index run, once per
         # process (``app.passage_embedder.embedder_for``); tests pass a stand-in.
@@ -463,7 +527,8 @@ class CompanionJobs:
                               else timedelta(minutes=2)))
 
     def __call__(self, claim: ClaimedJob, repository: PostgresWorkerRepository) -> None:
-        if claim.kind not in self.kinds or (
+        explicit = claim.kind == "chapter_notes" and claim.gap_atom is not None
+        if (claim.kind not in self.kinds and not (explicit and self.gap_notes)) or (
                 claim.kind in ("chapter_notes", "story_memory", "passage_index")
                 and claim.book_id is None):
             raise HandledJobFailure(SanitizedFailure("internal_error", retryable=False))
@@ -506,6 +571,9 @@ class CompanionJobs:
         except CostCeilingExceeded as exc:
             if lease.stopped():
                 return
+            if explicit and _until_tomorrow(exc):
+                # Never replace one deliberate request with a book-wide job.
+                raise HandledJobFailure(SanitizedFailure("budget_exceeded", retryable=False)) from None
             if _until_tomorrow(exc):
                 # The reader's background guard, the background budget or the platform's day:
                 # the work waits for the next UTC day, silently, and the reader's chat goes on.
@@ -528,6 +596,17 @@ class CompanionJobs:
         book = catalog.get_book(book_id)
         if book is None or book["incarnation"] != str(claim.book_incarnation):
             return              # deleted, or uploaded again since: nothing of this job is left
+        if claim.gap_atom is not None:
+            if (not self._settings.hosted_story_memory or not self._settings.reader_conversation_jev
+                    or not self._settings.reader_read_map or not self._settings.reader_page_context
+                    or type(claim.gap_atom) is not int
+                    or type(claim.gap_epoch) is not int):
+                return
+            store = HostedBookStore(self._dsn, owner)
+            source = HostedBookSource(self._storage, catalog, self._sources, store)
+            build_missing(book_id, catalog, store, self._settings, self._client, source,
+                          gap=(claim.gap_atom, claim.gap_epoch, str(claim.book_incarnation)))
+            return
         done = build_missing(book_id, catalog, HostedBookStore(self._dsn, owner), self._settings,
                              self._client, HostedBookSource(self._storage, catalog, self._sources),
                              most=NOTES_CHAPTERS_PER_RUN)

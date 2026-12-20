@@ -140,3 +140,21 @@ def test_retry_of_a_running_preparation_does_not_schedule_a_successor_attempt(en
         raise AssertionError("a duplicate retry must only attach to the existing run")
     monkeypatch.setattr(app.state.worker, "enqueue", no_new_attempt)
     assert api.post(f"/api/books/{bid}/ingest/retry").json() == {"status": "running"}
+
+
+@pytest.mark.parametrize("reason", ["disabled", "blocked", "rejected", "changed-file"])
+def test_retry_cannot_bypass_a_memory_gate(env, monkeypatch, reason):
+    api, bid, app, _ = env
+    if reason == "disabled":
+        app.state.settings.reader_memory_ingest = False
+    elif reason == "changed-file":
+        (Path(app.state.settings.data_dir) / "books" / bid / "source.epub").write_bytes(b"replaced")
+    else:
+        status = "blocked" if reason == "blocked" else "error"
+        monkeypatch.setattr(app.state.worker, "status", lambda _: {"status": status, "flags": []})
+    monkeypatch.setattr(app.state.worker, "enqueue", lambda *_: pytest.fail("blocked retry"))
+    response = api.post(f"/api/books/{bid}/ingest/retry")
+    if reason == "changed-file":
+        assert response.status_code == 409
+    else:
+        assert response.json() == {"status": "unavailable"}

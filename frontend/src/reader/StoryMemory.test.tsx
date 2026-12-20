@@ -485,3 +485,55 @@ test("Cast keeps ambiguous first names whole even when search filters out the ot
   fireEvent.click(await screen.findByRole("button", { name: "Ask Mothli about John Knightley" }));
   expect(ask).toHaveBeenCalledWith("John Knightley", "character");
 });
+
+test("interrupted memory keeps the cast visible, resumes once and refreshes on recovery", async () => {
+  const memoryStatus = vi.fn().mockResolvedValueOnce({ ...progress("interrupted"), message: "I couldn’t finish my notes." })
+    .mockResolvedValue({ ...progress("idle"), ingest_progress: 4 });
+  const retryIngest = vi.fn().mockResolvedValue({ status: "running" });
+  const full = [person(MARA, "Mara", 1), person(CORVUS, "Corvus", 4)];
+  mocks.graph.mockResolvedValueOnce(graph(3, full.slice(0, 1))).mockResolvedValue(graph(4, full));
+  Object.assign(mocks, { memoryStatus, retryIngest });
+  try {
+    render(<PeoplePanel bookId="b" bookmark={4} place={4} onAsk={() => {}} />);
+    await screen.findByText(/My notes reach Chapter 3/);
+    expect(screen.getByText("Mara")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Try again" }));
+    await screen.findByText("Corvus");
+    expect(retryIngest).toHaveBeenCalledTimes(1);
+    expect(screen.queryByRole("button", { name: "Try again" })).toBeNull();
+  } finally {
+    Reflect.deleteProperty(mocks, "memoryStatus");
+    Reflect.deleteProperty(mocks, "retryIngest");
+  }
+});
+
+test("a gap recap waits for the server, stays searchable and disappears on rewind", async () => {
+  const gap = { chapter_key: "k2", revealed_at: 2, title: "Home", summary: "", events: [],
+    new_characters: [], unremembered: true };
+  const payload = (recovery: string) => ({ as_of_chapter: 2, cast: [], chapters: [
+    { ...gap, chapter_key: "k1", revealed_at: 1, title: "The river", unremembered: false, summary: "Mara sails." },
+    { ...gap, recovery, recovered_summary: "Mara visits her father." },
+  ] });
+  mocks.notes.mockResolvedValueOnce(payload("available")).mockResolvedValueOnce(payload("waiting"))
+    .mockResolvedValueOnce(payload("recovered")).mockResolvedValue({ as_of_chapter: 1, chapters: [] });
+  const retryIngest = vi.fn().mockResolvedValue({ status: "waiting" });
+  Object.assign(mocks, { retryIngest });
+  const panel = (bookmark: number, refresh = 0) =>
+    <StoryPanel bookId="b" bookmark={bookmark} refresh={refresh} onOpenPerson={vi.fn()} onAskChapter={vi.fn()} />;
+  try {
+    const view = render(panel(2));
+    fireEvent.click(await screen.findByRole("button", { name: "Make a recap" }));
+    expect(retryIngest).toHaveBeenCalledWith("b", 2);
+    await screen.findByText(/rereading this chapter/);
+    expect(screen.queryByText(/visits her father/)).toBeNull();
+    view.rerender(panel(2, 1));
+    await screen.findByText("Mara visits her father.");
+    fireEvent.change(screen.getByLabelText("Search chapter notes"), { target: { value: "father" } });
+    expect(screen.getByText("Mara visits her father.")).toBeTruthy();
+    expect(screen.queryByText("Mara sails.")).toBeNull();
+    view.rerender(panel(1));
+    expect(screen.queryByText("Mara visits her father.")).toBeNull();
+  } finally {
+    Reflect.deleteProperty(mocks, "retryIngest");
+  }
+});

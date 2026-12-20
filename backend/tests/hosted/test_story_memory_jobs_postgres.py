@@ -501,6 +501,12 @@ def test_a_chapter_failing_on_two_runs_is_kept_unremembered_and_the_book_goes_on
         ("failed", failed, slot(2, edition, published=False), 1),
         ("succeeded", None, slot(2, edition), 1), ("succeeded", None, slot(3, edition), 1)]
     assert built_in(database, edition) == [(1, "body"), (2, "unremembered"), (3, "body")]
+    # The third chapter was prepared against the empty second one. A reader retry must
+    # never rewrite that shared history or leak the gap when looking at chapter one.
+    assert a.call("GET", f"/api/books/{book}/entities").json()["gaps"] is True
+    assert "gaps" not in a.call("GET", f"/api/books/{book}/entities?bookmark=1").json()
+    assert a.call("POST", f"/api/books/{book}/ingest/retry").json() == {"status": "idle"}
+    assert not worker(app, extraction, worker_dsn).run_once()
     # Two runs of part 2 (one extraction and its one repair or retry each, where there is one);
     # none after.
     assert models.parts() == ([1, 2, 2, 3] if cause == "self_relation" else [1, 2, 2, 2, 2, 3])
@@ -1256,3 +1262,254 @@ def test_the_story_screens_show_what_the_jobs_built_and_only_up_to_the_readers_p
     b = Reader(_client, _tokens, "b", readers["b"])
     for path in ("graph", "notes", "ingest", f"character/{corvus['entity_id']}"):
         assert screen(b, path).status_code == 404
+
+
+def test_memory_retry_resumes_only_the_readers_interrupted_chapter(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    """New page turns during an outage used to reset every failed job to attempt zero."""
+    client, tokens, app = memory_app
+    a, book = opened(memory_app, readers)
+    b = Reader(client, tokens, "b", readers["b"])
+    a.mark(book, [1, 2])
+    queue = StoryMemoryQueue(app.state.companion_dsn, OwnerId(a.owner))
+    path = f"/api/books/{book}/ingest"
+
+    def status():
+        return a.call("GET", path + "?details=true").json()["status"]
+
+    def outage(_schema, part):
+        if part == 2:
+            queue.ensure(book)
+            raise ProviderUnavailable("network", service="completion")
+
+    extraction = extraction_client()
+    models = Lamps(extraction, monkeypatch, hook=outage)
+    work = worker(app, extraction, worker_dsn)
+    work.retry_after = timedelta(seconds=15)
+    assert work.run_once() and status() == "queued"
+    for delay in (15, 30):
+        assert work.run_once() and status() == "retrying"
+        assert not work.run_once()
+        [waiting] = [job for job in jobs_of(database, a.owner) if job["state"] == "pending"]
+        assert waiting["run_after"] - waiting["updated_at"] == timedelta(seconds=delay)
+        with psycopg.connect(database) as conn:
+            conn.execute("UPDATE jobs SET run_after=now() WHERE id=%s", (waiting["id"],))
+    assert work.run_once() and not work.run_once()
+    assert models.parts() == [1, 2, 2, 2]
+    assert built_for(database, a.owner, book) == [(1, "body")]
+    assert status() == "paused"
+    cast = a.call("GET", f"/api/books/{book}/entities").json()
+    [mara] = cast["entities"]
+    card = f"/api/books/{book}/character/{mara['entity_id']}"
+    assert a.call("GET", card).json()["partial"] is True
+    assert "partial" not in a.call("GET", card + "?bookmark=1").json()
+    assert not queue.ensure(book)
+    assert a.call("POST", path + "/retry").json() == {"status": "paused"}
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE jobs SET completed_at=now()-interval '6 minutes' WHERE state='failed'")
+    assert status() == "interrupted"
+    # Page turns do not use the reader's manual retry after the short cooldown.
+    if rows(database, "SELECT now() AT TIME ZONE 'UTC' AS clock")[0]["clock"].time() >= datetime.min.replace(minute=6).time():
+        assert not queue.ensure(book)
+    assert b.call("POST", path + "/retry").status_code == 404
+    assert b.call("GET", path + "?details=true").status_code == 404
+    assert not work.run_once()
+    models.hook = None
+    for _ in range(2):
+        assert a.call("POST", path + "/retry").json() == {"status": "queued"}
+    assert drain(worker(app, extraction, worker_dsn)) == 2
+    assert models.parts() == [1, 2, 2, 2, 2, 3]
+    assert built_for(database, a.owner, book) == [(1, "body"), (2, "body"), (3, "body")]
+    assert status() == "idle" and a.call("POST", path + "/retry").json() == {"status": "idle"}
+    assert "partial" not in a.call("GET", card).json()
+    assert "Vex" not in a.call("GET", f"/api/books/{book}/entities").text
+    settled_once(database, notes_account(database))
+
+
+def test_a_parent_called_father_and_the_childs_surname_is_not_the_child(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    """The title heuristic once turned a reviewed family edge into a self-edge on publish."""
+    client, tokens, app = memory_app
+    a = Reader(client, tokens, "a", readers["a"])
+    parts = [" ".join(line(n, i) for i in range(1, 61)) for n in (1, 2)]
+    parts[0] += " Mara Vale was called Vale."
+    parts[1] += " Mara Vale said, ‘My father is here.’ Father Vale waved at his daughter."
+    blob = epub_ncx([(f"c{n}.xhtml", f"Part {n}", f"Part {n}", text)
+                     for n, text in enumerate(parts, start=1)])
+    book = upload(client, tokens, "a", blob)
+    a.read(book, 1, 1, 2)
+    a.mark(book, [1, 2])
+    monkeypatch.setitem(EXTRACTIONS, 1, {**EXTRACTIONS[1],
+        "entities": [_person("Mara Vale", aliases=["Mara", "Vale"])]})
+    monkeypatch.setitem(EXTRACTIONS, 2, {**EXTRACTIONS[2],
+        "entities": [_person("Corvus"), _person("Mara Vale", known=True),
+                     _person("my father", aliases=["Father Vale"])],
+        "relationships": [{"src": "Mara Vale", "dst": "my father",
+                           "rel_type": "family", "label": "Daughter and father."}]})
+    extraction = extraction_client()
+    models = Lamps(extraction, monkeypatch)
+    drain(worker(app, extraction, worker_dsn))
+    assert models.parts() == [1, 2]
+    assert built_for(database, a.owner, book) == [(1, "body"), (2, "body")]
+    [edge] = rows(database, "SELECT src_entity_id, dst_entity_id FROM edges WHERE owner_id=%s",
+                  notes_account(database))
+    assert edge["src_entity_id"] != edge["dst_entity_id"]
+    assert "Father Vale" not in a.call("GET", f"/api/books/{book}/entities?bookmark=1").text
+    settled_once(database, notes_account(database))
+
+
+@pytest.mark.parametrize("rewind", ["none", "before", "during", "remove"])
+def test_an_existing_story_gap_can_have_an_owner_only_checked_synopsis(
+        memory_app, readers, database, worker_dsn, monkeypatch, rewind):
+    from tests.hosted.test_companion_notes_postgres import NotesModels, notes_of
+
+    client, tokens, app = memory_app
+    a, book = opened(memory_app, readers)
+    b = Reader(client, tokens, "b", readers["b"])
+    a.mark(book, [1, 2, 3])
+    extraction = extraction_client()
+    models = Lamps(extraction, monkeypatch, reject={2})
+    assert not app.state.settings.reader_story_notes
+    assert drain(worker(app, extraction, worker_dsn)) == 5
+    edition = edition_of(database, a.owner, book)
+    unchanged = book_memory(database, edition)
+    calls = models.parts()
+    path = f"/api/books/{book}"
+    retry = path + "/ingest/retry?gap_atom=2"
+
+    def gap():
+        notes = a.call("GET", path + "/notes").json()
+        return next(ch for ch in notes["chapters"] if ch["revealed_at"] == 2)
+
+    def unread():
+        if rewind == "remove":
+            assert a.call("DELETE", path).status_code == 204
+        else:
+            a.mark(book, [2], read=False)
+
+    notes = NotesModels(app.state.platform_client, monkeypatch,
+                        notes_hook=unread if rewind in ("during", "remove") else None)
+    assert gap()["recovery"] == "available"
+    assert b.call("POST", retry).status_code == 404
+    assert a.call("POST", path + "/ingest/retry?gap_atom=1").status_code == 404
+    for _ in range(2):
+        assert a.call("POST", retry).json() == {"status": "waiting"}
+    assert gap()["recovery"] == "waiting"
+    assert len(jobs_of(database, a.owner, "chapter_notes")) == 1
+    if rewind == "before":
+        unread()
+    assert drain(worker(app, extraction, worker_dsn)) == 1
+    assert models.parts() == calls
+    assert book_memory(database, edition) == unchanged
+    assert len(notes.notes_prompts) == int(rewind != "before")
+    assert notes_of(database, b.owner) == []
+    if rewind != "none":
+        if rewind == "remove":
+            [cancelled] = jobs_of(database, a.owner, "chapter_notes")
+            assert cancelled["state"] == "cancelled"
+        assert notes_of(database, a.owner) == []
+        assert a.call("POST", retry).status_code == 404
+        return
+    [stored] = notes_of(database, a.owner)
+    assert stored["atom"] == 2
+    assert stored["sentences"] == [line(2, 2), line(2, 3)]
+    recovered = gap()
+    assert recovered["unremembered"] and recovered["summary"] == ""
+    assert recovered["recovery"] == "recovered"
+    assert recovered["recovered_summary"] == " ".join(stored["sentences"])
+    assert a.call("POST", retry).json() == {"status": "recovered"}
+    assert not worker(app, extraction, worker_dsn).run_once()
+    assert "recovered_summary" not in a.call("GET", path + "/notes?bookmark=1").text
+    assert a.call("GET", path + "/entities").json()["gaps"]
+    unread()
+    assert "recovered_summary" not in a.call("GET", path + "/notes").text
+
+
+@pytest.mark.parametrize("failure", ["budget", "unsupported", "outage"])
+def test_only_the_requested_gap_waits_and_a_failed_request_cannot_loop(
+        memory_app, readers, database, worker_dsn, monkeypatch, failure):
+    from app.cost.limits import CostCeilingExceeded
+    from app.hosted.companion.spend import AllowanceReached
+    from tests.hosted import test_companion_notes_postgres as notes
+
+    _, _, app = memory_app
+    a, book = opened(memory_app, readers)
+    a.mark(book, [1, 2, 3])
+    extraction = extraction_client()
+    Lamps(extraction, monkeypatch, reject={2, 3})
+    work = worker(app, extraction, worker_dsn)
+    drain(work)
+
+    def fail():
+        if failure == "budget":
+            raise CostCeilingExceeded() from AllowanceReached("background", "Later")
+        if failure == "outage":
+            raise ProviderUnavailable("network", service="completion")
+
+    def gaps():
+        chapters = a.call("GET", f"/api/books/{book}/notes").json()["chapters"]
+        return [(ch["revealed_at"], ch["recovery"]) for ch in chapters if ch.get("unremembered")]
+
+    monkeypatch.setattr(notes, "written", lambda *_: "Vex later sold it abroad.")
+    models = notes.NotesModels(app.state.platform_client, monkeypatch, notes_hook=fail)
+    retry = f"/api/books/{book}/ingest/retry?gap_atom="
+    assert gaps() == [(2, "available"), (3, "available")]
+    assert a.call("POST", retry + "2").json() == {"status": "waiting"}
+    assert gaps() == [(2, "waiting"), (3, "unavailable")]
+    assert a.call("POST", retry + "3").json() == {"status": "unavailable"}
+    attempts = 3 if failure == "outage" else 1
+    assert drain(work) == attempts
+    assert len(models.notes_prompts) == attempts
+    assert gaps() == [(2, "unavailable"), (3, "available")]
+    assert a.call("POST", retry + "2").json() == {"status": "unavailable"}
+    [job] = jobs_of(database, a.owner, "chapter_notes")
+    assert job["payload_metadata"]["gap_atom"] == 2
+    assert all(not n["sentences"] for n in notes.notes_of(database, a.owner))
+
+
+def test_a_gap_reuses_existing_notes_and_respects_a_paused_builder(
+        memory_app, readers, database, worker_dsn, monkeypatch):
+    from app.chapter_notes import text_hash
+    from app.hosted.companion import routes
+    from tests.hosted import test_companion_notes_postgres as notes
+
+    _, _, app = memory_app
+    a, book = opened(memory_app, readers)
+    a.mark(book, [1, 2, 3])
+    extraction = extraction_client()
+    Lamps(extraction, monkeypatch, reject={2})
+    work = worker(app, extraction, worker_dsn)
+    drain(work)
+    path = f"/api/books/{book}"
+    retry = path + "/ingest/retry?gap_atom=2"
+    models = notes.NotesModels(app.state.platform_client, monkeypatch)
+    snapshot = routes.read_snapshot
+
+    def unavailable(*args, **kwargs):
+        if kwargs.get("include_text", True):
+            raise ValueError("source is unavailable")
+        return snapshot(*args, **kwargs)
+
+    with monkeypatch.context() as blocked:
+        blocked.setattr(routes, "read_snapshot", unavailable)
+        chapters = a.call("GET", path + "/notes").json()["chapters"]
+        assert [ch["recovery"] for ch in chapters if ch.get("unremembered")] == ["unavailable"]
+        assert sum(bool(ch["summary"]) for ch in chapters) == 2
+        assert a.call("POST", retry).json() == {"status": "unavailable"}
+    with monkeypatch.context() as blocked:
+        blocked.setattr(app.state.settings, "hosted_story_memory", False)
+        assert a.call("POST", retry).json() == {"status": "unavailable"}
+    assert not jobs_of(database, a.owner, "chapter_notes")
+    assert notes.ChapterNotesQueue(app.state.companion_dsn, OwnerId(a.owner)).ensure(book)
+    assert a.call("POST", retry).json() == {"status": "unavailable"}
+    assert not work.run_once() and not models.notes_prompts
+    monkeypatch.setattr(app.state.settings, "reader_story_notes", True)
+    assert a.call("POST", retry).json() == {"status": "waiting"}
+    assert drain(notes.worker(app, worker_dsn)) == 1
+    assert a.call("POST", retry).json() == {"status": "recovered"}
+    assert len(jobs_of(database, a.owner, "chapter_notes")) == 1
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE chapter_notes SET source_hash=%s WHERE atom=2", (text_hash("other"),))
+    chapters = a.call("GET", path + "/notes").json()["chapters"]
+    gap = next(ch for ch in chapters if ch.get("unremembered"))
+    assert gap["recovery"] == "available" and "recovered_summary" not in gap

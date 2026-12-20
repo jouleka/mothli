@@ -107,8 +107,15 @@ def _honorific_keys(name, aliases):
     only when removing one leading honorific leaves that same shape. Thus ``Father Karamazov`` does
     not reduce to either ``Fyodor Karamazov`` or ``Ivan Karamazov``.
     """
+    forms = [name, *(aliases or [])]
+    # "Father Dantès" can mean a relative, not a clerical title. When the identity
+    # itself says "my father" or "Dantès’ father", stripping that title would turn
+    # the father into his son via the son's bare surname. Exact forms still match.
+    if any(_norm(form).rsplit(" ", 1)[-1] in {"father", "mother", "brother", "sister"}
+           for form in forms):
+        return set()
     keys = set()
-    for form in [name] + list(aliases or []):
+    for form in forms:
         tokens = [_depossess(token) for token in _norm(form).split()]
         if not tokens or tokens[0] not in _NAME_HONORIFICS:
             continue

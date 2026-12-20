@@ -28,6 +28,7 @@ from app.answer_passages import Evidence, candidates, public_passages
 from app.ask import (AskRetrievalLimit, ConversationMessage, book_names_in, conversation_question,
                      conversation_retrieval_question, retrieve_ask_sources)
 from app.chapter_notes import NOTES_BUDGET, select_notes, usable_notes
+from app.book_cast import HONORIFICS
 from app.catalog.catalog import HOME_SPEND
 from app.conversation_pipeline import compact_candidates
 from app.cost import CostCeilingExceeded
@@ -45,7 +46,7 @@ from app.retrieval_passages import normalize_source, passage_windows, recent_rea
 from app.unicode_text import normalize_text, word_tokens
 from app.stream_conversation import (ASKED_TURNS, HISTORY_TURNS, INDEX_ROWS, MAX_PASSAGES,
                                      TELLING_SECONDS, check_room, conversation_writer, fit_passages,
-                                     failure_fields, jev_runner, most_telling, said_before,
+                                     failure_fields, jev_runner, most_telling, relationship_windows, said_before,
                                      sentence_checks,
                                      write_and_gate)
 
@@ -112,6 +113,27 @@ HOME_SYSTEM = (
     "is one), and leave it there: whatever you added from the pages beside that question "
     "would read as a hint, however true it is. Never confirm, deny, hint or guess.\n"
     "Output only the words of your reply."
+)
+# For two named books or characters only. The narrow comparison is a
+# single checkable thought, so a failed example cannot remove half of it.
+COMPARISON = (
+    "COMPARE: Choose one meaningful aspect that the reader can see in both books, such as "
+    "how each treats a friend or reacts to a slight. Prefer the narrator's direct descriptions "
+    "or clearly attributed actions. Do not match incidental words or assume a shared trait. "
+    "Your first sentence must answer the question on its own. State the narrow parallel or "
+    "difference using both names and a specific fact for each on that same aspect. "
+    "Use present or past tense. Prefer a direct description over an inferred intention. "
+    "Keep predictions out, including predictions in dialogue. "
+    "If the link is weak, say you see little in common, then contrast both by name. "
+    "For this question use just one sentence unless the reader asks for more. "
+    "Use plain titles. Put each title beside its subject, as in 'Name in Title does X, "
+    "while Name in Title does Y'. Let the matching actions or descriptions make your "
+    "point. Stop there. Do not add a conclusion, a motive or a second anecdote. "
+    "For each side use a single passage that identifies the person and states the fact. "
+    "Stay close to its verbs and nouns. Preserve who said what, to whom and about whom. "
+    "Omit the audience unless asked. "
+    "A hypothetical opinion about one person is not a judgment about somebody else. "
+    "Never guess who is speaking from alternating lines. Leave a doubtful example out.\n"
 )
 # The same instructions with the one on what the reader has told Mothli before, used only for a
 # reply that is given such notes: every other home reply's instructions are exactly HOME_SYSTEM.
@@ -267,8 +289,10 @@ def asked_about(message, books):
     title's own words it mostly has, or where somebody it names has been met in the read text.
     One word of a longer title ("Candide", "great") counts only as a name met in no other book."""
     said = set(word_tokens(message))
-    met = [item for item in books if book_names_in(
-        message, "\n".join(chapter["text"] for chapter in item["chapters"]))]
+    # A title alone (particularly "Mr") would crowd a comparison with every
+    # book containing a titled character. It identifies nobody on its own.
+    met = [item for item in books if set(book_names_in(
+        message, "\n".join(chapter["text"] for chapter in item["chapters"]))) - HONORIFICS.keys()]
     titled = []
     for item in books:
         words = set(word_tokens(title_key(item["book"]["title"]))) - STOPWORDS - {"book"}
@@ -277,6 +301,18 @@ def asked_about(message, books):
                        or len(shared) > 1 and 2 * len(shared) >= len(words)):
             titled.append(item)
     return titled + [item for item in met if item not in titled], titled
+
+
+_COMPARE = re.compile(r"\b(?:compar(?:e|ing|ison)|in common|alike|similar(?:ities)?|resemble[s]?|share anything|"
+                      r"differ(?:ent|ence|ences)?|just like|contrast)\b", re.I)
+
+
+def comparison_search(message, books):
+    """Keep both subjects and any requested aspect. 'In common' in a question
+    about two books should not rank passages about common sense or common people."""
+    if len(books) == 2 and _COMPARE.search(message) and not re.search(r'["“”]', message):
+        return " ".join(_COMPARE.sub(" ", message).split())
+    return None
 
 
 def matching_passages(item, query, message, *, limit):
@@ -292,6 +328,12 @@ def matching_passages(item, query, message, *, limit):
         both = [passage for pair in zip_longest(read_passages(item, message, limit=limit), found)
                 for passage in pair if passage]
         found = list(dict.fromkeys(both))[:limit]
+    scenes = relationship_windows(message, query, item["chapters"])
+    if scenes:
+        early = _labelled(item, [(atom, next((ch.get("title") for ch in item["chapters"]
+                                             if ch["ordinal"] == atom), None) or f"chapter {atom}", text)
+                                 for _, text, atom, _ in scenes])
+        return list(dict.fromkeys([*early, *found]))[:limit]
     return found
 
 
@@ -405,6 +447,11 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             read = [item for item in books if item["chapters"]]
             # The books asked about come before the most recent ones, and get the room.
             about, titled = asked_about(body.question, read)
+            comparison = comparison_search(body.question, about)
+            if not about and query != body.question:
+                # A short follow-up should not lose a named book off the end of a
+                # busy shelf. Older dialogue resolves references, never facts.
+                about, _ = asked_about(query.partition("\n")[2], read)
             read = [*about, *(item for item in read if item not in about)][:MAX_BOOKS]
             share = len(about) or max(1, len(read))
             lines = ([] if books else list(EMPTY_SHELF_LINES)) + shelf_lines(books, elsewhere)
@@ -416,13 +463,16 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             asked = [not about or item in about for item in read]
             each = [max(2, MAX_PASSAGES // (share if yes else len(read))) for yes in asked]
             # Sharing words with the message is not answering it: Jev says which passages do.
+            focus = comparison or query
             told = most_telling(
                 [(n, passage) for n, item in enumerate(read) for passage in matching_passages(
-                    item, query, body.question, limit=INDEX_ROWS // share if asked[n] else each[n])],
-                body.question, query,
+                    item, focus, comparison or body.question, limit=INDEX_ROWS // share if asked[n] else each[n])],
+                (body.question + " What does either of these people do or think, according to the "
+                 "narrator or their own clearly attributed words?" if comparison else body.question),
+                focus,
                 lambda s, q: jev_run(s, q, "home-telling", timeout_seconds=TELLING_SECONDS))
             found = [book_evidence(
-                item, query, settings, catalog, latest=item in titled,
+                item, focus, settings, catalog, latest=item in titled and not comparison,
                 matching=[passage for of, passage in told if of == n][:each[n]],
                 notes_budget=NOTES_BUDGET // (share if asked[n] else len(read)))
                 for n, item in enumerate(read)]
@@ -476,13 +526,15 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             # Never nominate a note, an app suggestion, an unfitted passage or an ambiguous
             # volume. Every candidate carries its own read map and pass.
             titles = [normalize_text(item["book"]["title"]) for item in books]
+            comparing = bool(_COMPARE.search(body.question) and len(about) >= 2)
             excerpts = Evidence((
                 candidate for item in read
                 if titles.count(normalize_text(item["book"]["title"])) == 1
                 for candidate in candidates(
                     item["book"], item["point"], item["chapters"], item["held"], item["manifest"],
                     [source for label, source in item.get("originals", {}).items() if source and label in evidence])),
-                question=body.question, run=lambda s, q: jev_run(s, q, "home-passage"))
+                question=body.question, compare=comparing,
+                run=lambda s, q: jev_run(s, q, "home-passage"))
             shelf_text = " ".join(lines)
             if not books:
                 # Jev's judgment and its second look, against the same passages as ever. The fixed
@@ -530,8 +582,11 @@ def stream_home(body, catalog, store, settings, client, worker, elsewhere, recol
             if remembered:
                 prompt += "\n\n" + recollection_block(remembered)
             prompt += "\n\nReply to the reader now."
+            system = home_system(remembered, not books)
+            if comparing:
+                system = system.replace(_LAST, COMPARISON + _LAST)
             for event in write_and_gate(catalog=catalog, settings=settings, writer=writer, book_id=home,
-                                        system=home_system(remembered, not books),
+                                        system=system,
                                         prompt=prompt, check=check, safe=safe,
                                         note=note, phase="home", context=query):
                 if event[0] == "sentence":
