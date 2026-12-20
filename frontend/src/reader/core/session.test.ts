@@ -980,3 +980,14 @@ test("opening a synced spot on a wider screen does not move it back to the new p
   await vi.advanceTimersByTimeAsync(1200);
   expect(log.filter(s => s.startsWith("PUT position"))).toEqual([expect.stringContaining('"offset":1800')]);
 });
+
+test("a cached spot still sends its landing against the kept version to reconcile another device", async () => {
+  const api = fakeApi();
+  const position = api.position;
+  api.position = async id => ({ ...await position(id), current_offset: 1450 });
+  api.needsPositionConfirmation = () => true;
+  await openSession({ api }, { hosted: true });
+  relocate(1, { offset: 1200 });
+  await vi.advanceTimersByTimeAsync(1200);
+  expect(log.filter(s => s.startsWith("PUT position"))).toEqual([expect.stringContaining('"base":3')]);
+});

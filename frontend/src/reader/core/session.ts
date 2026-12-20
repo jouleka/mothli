@@ -554,7 +554,8 @@ export class ReaderSession {
 
         // Reflow can move the start of the opening page several paragraphs back.
         // Keep the synced CFI until a page turn instead of drifting on every device switch.
-        let restoring = !!saved.cfi && !state.fromChapterStart && saved.current_offset != null;
+        let restoring = !!saved.cfi && !state.fromChapterStart && saved.current_offset != null &&
+          !saved.queued && !api.needsPositionConfirmation?.(bookId);
         let landing: PageAt | null | undefined;
         this.stage = "unpacking";
         ui.keepSourceFile(file);
