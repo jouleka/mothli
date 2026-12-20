@@ -42,7 +42,7 @@ export function useWelcomeBack(bookId: string, bookmark: number | null, store: K
       if (suppressNextWrite.current) {
         suppressNextWrite.current = false;
         store.removeItem(key);
-      } else store.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark, epoch }));
+      } else store.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark, epoch: serverGapSeconds === undefined ? undefined : epoch }));
     } catch {
       /* localStorage unavailable — welcome-back simply never fires */
     }

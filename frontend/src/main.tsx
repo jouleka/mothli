@@ -52,6 +52,8 @@ import "./experience.css";
 import "./theme/mothli.css";
 import "./theme/bookish.css";
 import "./series/series.css";
+import "./reader/recap-audio.css";
+import "./reader/return-note.css";
 
 // Light or dark, remembered per device; the reader keeps it in sync with its theme preference.
 // With nothing remembered the device's own setting decides (public/site.js has usually set it

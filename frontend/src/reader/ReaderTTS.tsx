@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { readingVoice } from "./readingVoice";
 import { Icon } from "../ui/Icon";
 import { Button } from "../ui/Button";
 import { useReaderPopover } from "../ui/useReaderPopover";
@@ -8,11 +9,13 @@ export function ReaderTTS({
   getView,
   getVisibleRange = () => null,
   inactive = false,
+  stopForRecap = false,
   resetKey,
 }: {
   getView: () => TTSView | null;
   getVisibleRange?: () => Range | null;
   inactive?: boolean;
+  stopForRecap?: boolean;
   resetKey: string;
 }) {
   const { open, closing, id, triggerRef, panelRef, toggle, close } =
@@ -57,18 +60,21 @@ export function ReaderTTS({
   }, [supported, resetKey]);
 
   useEffect(() => {
+    readingVoice.rate = rate;
     controllerRef.current?.setRate(rate);
   }, [rate]);
 
   useEffect(() => {
     const voice =
       voices.find((candidate) => candidate.voiceURI === voiceURI) ?? null;
+    readingVoice.voice = voice;
     controllerRef.current?.setVoice(voice);
   }, [voiceURI, voices]);
 
   useEffect(() => {
-    if (inactive && mode === "playing") controllerRef.current?.pause();
-  }, [inactive, mode]);
+    if (stopForRecap && (mode === "playing" || mode === "paused")) controllerRef.current?.stop();
+    else if (inactive && mode === "playing") controllerRef.current?.pause();
+  }, [inactive, mode, stopForRecap]);
 
   const selectedVoice =
     voices.find((voice) => voice.voiceURI === voiceURI) ?? null;
