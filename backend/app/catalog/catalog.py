@@ -541,6 +541,15 @@ class Catalog:
                                (book_id, incarnation, atom, offset, _now()))
             self._conn.commit()
 
+    def read_gap_seconds(self, book_id, *, incarnation):
+        """Since a confirmed page, never a shelf opening, skim or bulk mark-read."""
+        with self._lock:
+            row = self._conn.execute(
+                "SELECT unixepoch('now') - unixepoch(MAX(updated_at)) FROM read_ranges "
+                "WHERE book_id=? AND incarnation=? AND source='read'",
+                (book_id, incarnation)).fetchone()
+        return max(0, row[0]) if row[0] is not None else None
+
     def get_read_position(self, book_id, *, incarnation):
         with self._lock:
             row = self._conn.execute(

@@ -188,6 +188,7 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
         ("GET", f"/api/books/{book}/graph", None),
         ("GET", f"/api/books/{book}/character/{uuid.uuid4()}", None),
         ("POST", f"/api/books/{book}/answer-passage", {"id": "a" * 32, "home": False}),
+        ("POST", f"/api/books/{book}/reminder", {"bookmark": 1, "position_epoch": 0}),
         ("POST", f"/api/books/{book}/character/{uuid.uuid4()}/last-scene",
          {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place", "position_epoch": 0}),
         ("GET", f"/api/books/{book}/entities", None),
@@ -219,7 +220,7 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
 
 # What each gated route answers a reader past the gate (the stand-in story memory is empty, so a
 # person's card is unknown).
-PAST_THE_GATE = [200, 200, 404, 404, 404, 200, 404, 200, 404, 200, 200, 404, 404, 404, 200, 200, 200, 200, 200, 200]
+PAST_THE_GATE = [200, 200, 404, 404, 200, 404, 200, 404, 200, 404, 200, 200, 404, 404, 404, 200, 200, 200, 200, 200, 200]
 
 
 def traces(dsn: str, owner: uuid.UUID) -> dict:

@@ -463,6 +463,29 @@
         "title": "CheckoutIn",
         "type": "object"
       },
+      "CompletedThrough": {
+        "additionalProperties": false,
+        "properties": {
+          "bookmark": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Bookmark",
+            "type": "integer"
+          },
+          "position_epoch": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Position Epoch",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "position_epoch",
+          "bookmark"
+        ],
+        "title": "CompletedThrough",
+        "type": "object"
+      },
       "ConfirmedOut": {
         "properties": {
           "status": {
@@ -6198,6 +6221,65 @@
           }
         },
         "summary": "Refresher",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/reminder": {
+      "post": {
+        "operationId": "book_reminder_api_books__book_id__reminder_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/ReadAnchor"
+                  },
+                  {
+                    "$ref": "#/components/schemas/CompletedThrough"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Book Reminder",
         "tags": [
           "hosted-library"
         ]

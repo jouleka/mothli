@@ -416,3 +416,31 @@ def test_refresher_uses_a_visible_shared_moment_and_never_reverses_a_directional
         "Mara and Wick were rivals. Mara and Wick made peace.")
     assert series_rules._reminder(volume, mara, [{"label": "Adopted by", "name": "Wick"}], None, set()) == (
         "Mara and Wick made peace.")
+
+
+def test_a_series_refresher_withholds_a_chapter_with_a_skipped_scene(shelf):
+    api, app, (one, two, _), _made = shelf
+    catalog = app.state.catalog
+    incarnation = catalog.get_book(one)["incarnation"]
+    [(start, end)] = catalog.get_read_map(one, incarnation=incarnation)[2]
+    catalog.clear_read_map(one, atom=2)
+    for a, b in ((start, end // 3), (end // 3 + 95, end)):
+        catalog.add_read_range(one, incarnation=incarnation, atom=2, start=a, end=b, source="read")
+    assert api.get(f"/api/books/{one}/read-frontier").is_success
+    assert catalog.get_state(one)["bookmark"] == 2  # the ordinary counter counts this as finished
+    previous = api.get(f"/api/books/{two}/refresher")
+    assert previous.is_success and "Corvus" not in previous.text
+    assert previous.json()["books"][0]["through"] == 1
+
+
+def test_a_series_changed_while_building_a_refresher_drops_the_reply(shelf, monkeypatch):
+    api, app, (_, two, _three), made = shelf
+    original = series_rules.reminder_people
+
+    def separate(volume):
+        app.state.catalog.delete_series(made["series_id"])
+        return original(volume)
+
+    monkeypatch.setattr(series_rules, "reminder_people", separate)
+    stale = api.get(f"/api/books/{two}/refresher")
+    assert stale.status_code == 409 and "Corvus" not in stale.text

@@ -669,3 +669,53 @@ def test_private_atlas_is_bounded_isolated_and_versioned(role, tenant_dsn, datab
         assert "my guess" not in shelf.get("a", a, "/graph").text
         gift(database, readers["a"], None)
         assert post().status_code == post(**edit).status_code == 402
+
+
+def test_reminder_is_bounded_and_private(tenant_dsn, database, tmp_path):
+    """Shared edition, two reading positions. Rewinding removes later people and source."""
+    readers = {"a": uuid.uuid4(), "b": uuid.uuid4()}
+    with psycopg.connect(database) as conn:
+        for label, reader in readers.items():
+            conn.execute("INSERT INTO users (id,display_name) VALUES (%s,%s)", (reader, label))
+    give_the_plan(database, *readers.values())
+    with Shelf(tenant_dsn, readers, tmp_path, superuser=False) as shelf:
+        book_a, book_b, _ids = _readers_shelf(shelf, database, readers, participants=PARTICIPANTS)
+
+        def remind(owner, book, **where):
+            csrf = shelf.as_reader(owner)
+            return shelf.client.post(f"/api/books/{book}/reminder",
+                                     json={"position_epoch": 0, **(where or {"bookmark": 99})},
+                                     headers={CSRF_HEADER: csrf})
+
+        assert remind("b", book_a).status_code == 404
+        assert remind("a", book_b).status_code == 404
+        later = remind("a", book_a)
+        assert later.status_code == 200, later.text
+        assert later.headers["cache-control"] == "private, no-store"
+        assert [c["chapter"] for c in later.json()["chapters"]] == [1, 2]
+        assert later.json()["people"][0]["name"] == "Corvus"
+        assert "Vex" not in later.text
+        earlier = remind("b", book_b)
+        assert "Corvus" not in earlier.text and earlier.json()["as_of_chapter"] == 3
+        position = {"atom": 4, "quote": "Corvus moved lamp 1 in part 2.",
+                    "prefix": "", "cfi": "reading"}
+        rewound = remind("a", book_a, **position)
+        assert rewound.json()["as_of_chapter"] == 3
+        assert rewound.json()["boundary"] != later.json()["boundary"]
+        assert "Corvus" not in rewound.text and "lamp 60" in rewound.text
+        assert remind("a", book_a, **position, position_epoch=3).status_code == 409
+        assert shelf.get("a", book_a, "/position").json()["read_gap_seconds"] is None
+        end = {**position, "position_epoch": 0, "prefix": position["quote"]}
+        csrf = shelf.as_reader("a")
+        assert shelf.client.put(f"/api/books/{book_a}/read-page", headers={CSRF_HEADER: csrf},
+                                json={"start": {**end, "prefix": ""}, "end": end}).status_code == 200
+        with psycopg.connect(database) as conn:
+            conn.execute("UPDATE read_ranges SET updated_at=now() - interval '7 days' "
+                         "WHERE book_id=%s AND source='read'", (book_a,))
+        for _ in range(2):
+            gap = shelf.get("a", book_a, "/position").json()["read_gap_seconds"]
+            assert 604800 <= gap < 604860
+        assert shelf.get("b", book_b, "/position").json()["read_gap_seconds"] is None
+        shelf.read("a", book_a, [3], read=False)
+        assert remind("a", book_a).json()["chapters"] == []
+        assert "Mara" not in remind("a", book_a).text

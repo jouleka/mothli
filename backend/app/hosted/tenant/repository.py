@@ -397,14 +397,23 @@ class PostgresTenantRepository:
         }
 
     @staticmethod
-    async def _select_position(conn, owner_id: OwnerId, book_id: uuid.UUID):
+    async def _select_position(conn, owner_id: OwnerId, book_id: uuid.UUID, *, opening=False):
         return await (
             await conn.execute(
                 """SELECT state.bookmark,state.current_cfi AS cfi,state.position_epoch,
                           state.current_offset,state.high_water_offset,state.position_version,
                           state.last_opened_at,state.updated_at,
                           -- the chapter the reader is in, which can be far past the bookmark
-                          COALESCE(place.atom,0) AS place_chapter
+                          COALESCE(place.atom,0) AS place_chapter,
+                          -- The last page acknowledged as read across devices. Opening the
+                          -- book, skimming and marking whole chapters do not reset this clock.
+                          CASE WHEN %s AND place.atom > 0 THEN (
+                              SELECT floor(extract(epoch FROM now() - max(r.updated_at)))::bigint
+                              FROM public.read_ranges AS r
+                              WHERE (r.owner_id,r.book_id,r.book_incarnation)
+                                  =(book.owner_id,book.id,book.incarnation)
+                                AND r.source='read'
+                          ) END AS read_gap_seconds
                    FROM public.books AS book
                    JOIN public.reading_state AS state
                      ON (state.owner_id,state.book_id,state.book_incarnation)
@@ -413,7 +422,7 @@ class PostgresTenantRepository:
                      ON (place.owner_id,place.book_id,place.book_incarnation)
                       =(book.owner_id,book.id,book.incarnation)
                    WHERE book.owner_id=%s AND book.id=%s AND book.deleted_at IS NULL""",
-                (owner_id.value, book_id),
+                (opening, owner_id.value, book_id),
             )
         ).fetchone()
 
@@ -431,7 +440,7 @@ class PostgresTenantRepository:
                     (owner_id.value, book_id),
                 )
             ).fetchone()
-            row = await self._select_position(conn, owner_id, book_id) if touched else None
+            row = await self._select_position(conn, owner_id, book_id, opening=True) if touched else None
         return self._position_payload(row) if row else None
 
     async def get_reader_preferences(

@@ -17,10 +17,10 @@ from typing import Annotated
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt, field_validator, model_validator
 
-from app.atlas import world
+from app.atlas import Window, world
 from app.book_cast import HONORIFICS, _MEN, _WOMEN
 from app.ingest.segmentation.epub_segmenter import MAX_METADATA_BYTES, _ln, _opf_path, _parse, _read
-from app.last_scene import WHOLE_MAP
+from app.last_scene import WHOLE_MAP, finder
 from app.match_keys import title_key
 from app.memory_views import _event_ids, _note, clamp, entity_roster
 from app.read_map import read_snapshot
@@ -339,27 +339,20 @@ def volume_opening(member, items):
     return split
 
 
-class _Volume:
-    """One volume as far as the reader has finished it, through the clamp its own screens use."""
+class VolumeNotes:
+    """The same bounded facts and introductions for this book and earlier volumes."""
 
-    def __init__(self, member, desk, *, text=False):
-        catalog, settings, worker, store, present = desk
-        self.member, self.id = member, member["book_id"]
-        (self.point, self.chapters, state, self.manifest, self.book, self.held) = read_snapshot(
-            self.id, catalog, settings, worker, include_text=text)
-        self.numbers = content_numbers(self.manifest)
-        with store.book(self.id) as memory:
-            durable = memory.completion_frontier(self.manifest["atoms"])
-            self.mem = present(memory, self.manifest) if present else memory
-            self.place = min(state["bookmark"], state["finished_through"])
-            self.eff = clamp(None, self.place, durable)
-            view = self.mem.view(self.eff)
-            self.gaps = set(view.unremembered()) if hasattr(view, "unremembered") else set()
-            aliases, self.events, self.states = view.roster_index()
-            self.roster = entity_roster(self.mem, self.eff, aliases=aliases, events=self.events)
-            self.summaries = [dict(row) for row in view.chapter_summaries()]
-            self.told = [(event["event_id"], event["revealed_at"], event["summary"]) for event in view.timeline()]
-            self.world = world(self.mem, SimpleNamespace(through=self.place), durable, None)
+    def __init__(self, mem, manifest, place, durable):
+        self.numbers = content_numbers(manifest)
+        self.place = place
+        self.eff = clamp(None, self.place, durable)
+        view = mem.view(self.eff)
+        self.gaps = set(view.unremembered()) if hasattr(view, "unremembered") else set()
+        aliases, self.events, self.states = view.roster_index()
+        self.roster = entity_roster(mem, self.eff, aliases=aliases, events=self.events)
+        self.summaries = [dict(row) for row in view.chapter_summaries()]
+        self.told = [(event["event_id"], event["revealed_at"], event["summary"]) for event in view.timeline()]
+        self.world = world(mem, SimpleNamespace(through=self.place), durable, None)
 
     def entry(self, entity_id):
         return next((entry for entry in self.roster
@@ -384,6 +377,21 @@ class _Volume:
             if event in ids and atom in self.numbers and text and named.search(text):
                 yield atom, text
 
+
+class _Volume(VolumeNotes):
+    """One volume through the last consecutive, wholly read chapter. The ordinary
+    completion counter (80% plus the ending) alone cannot authorize a recap."""
+
+    def __init__(self, member, desk, *, text=False):
+        catalog, settings, worker, store, present = desk
+        self.member, self.id = member, member["book_id"]
+        (self.point, self.chapters, state, self.manifest, self.book, self.held) = read_snapshot(
+            self.id, catalog, settings, worker, include_text=text)
+        with store.book(self.id) as memory:
+            durable = memory.completion_frontier(self.manifest["atoms"])
+            super().__init__(present(memory, self.manifest) if present else memory, self.manifest,
+                             min(state["bookmark"], state["read_through"]), durable)
+
     def about(self):
         """The volume's own line: what was read of it, and whether Mothli's notes reach as far."""
         total = len(self.numbers)
@@ -391,7 +399,7 @@ class _Volume:
         done = sum(ordinal <= self.place for ordinal in self.numbers)
         return {"book_id": self.id, "title": self.book["title"], "number": self.member["number"],
                 "chapters": total, "read": read, "through": done,
-                "state": "finished" if total and done == total else "partly" if read or done else "unread",
+                "state": "finished" if total and done == total else "partly" if self.chapters or done else "unread",
                 **({"gaps": True} if self.gaps else {}),
                 "remembered": sum(ordinal <= self.eff and ordinal not in self.gaps
                                   for ordinal in self.numbers)}
@@ -597,7 +605,7 @@ def _first_sentence(text):
     return found[0] if found else text
 
 
-def _without_speakers(text):
+def summary_text(text):
     """A chapter's summary without the sentences about "an unnamed speaker": what the notes could not
     pin on anybody is no reminder of anything. All of it when nothing else would be left."""
     text = " ".join(text.split())
@@ -674,6 +682,46 @@ def _who(volume, entry, ties, names, ranks):
             "met": None if note or kept else volume.met(entry)}
 
 
+def reminder_people(volume, *, recent=""):
+    """People named on the recent page first, then the most involved in events up to here.
+    A shared name never promotes either person."""
+    characters = [entry for entry in volume.roster if entry["type"] == "character"]
+    mentioned = {}
+    if recent:
+        owners = {}
+        for entry in volume.roster:
+            for name in [entry["canonical_name"], *entry["aliases"]]:
+                if name in recent and name.strip() and is_proper_word(name.split()[0]):
+                    owners.setdefault(name, set()).add(entry["entity_id"])
+        # Match the longest exact form first: "Miss Darcy" is not a mention of "Darcy".
+        if owners:
+            for start, end in finder(owners)(recent):
+                ids = owners.get(recent[start:end], ())
+                if len(ids) == 1:
+                    mentioned[next(iter(ids))] = end
+    busiest = sorted(characters, key=lambda entry: (
+        -mentioned.get(entry["entity_id"], 0), -len(_event_ids(volume.events, entry["members"]))))[:PEOPLE]
+    names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster
+             if entry["type"] == "character"}      # who they were to whom: "our club" is nobody
+    ranks = {str(entry["entity_id"]): at for at, entry in enumerate(busiest)}
+    ties = {}
+    for tie in volume.world["relationships"]:
+        if tie["invalid_at"] is not None:
+            continue
+        for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
+            # One tie to a person, the one learned last; a sentence is not a reminder.
+            if str(other) in names and 0 < len(tie["label"] or "") <= TIE:
+                mine = ties.setdefault(str(person), {})
+                mine.pop(str(other), None)
+                mine[str(other)] = tie["label"]
+    people, seen = [], set()
+    for entry in busiest:
+        person = _who(volume, entry, ties.get(str(entry["entity_id"]), {}), names, ranks)
+        person["reminder"] = _reminder(volume, entry, person["ties"], person["note"], seen)
+        people.append(person)
+    return people
+
+
 def refresher_payload(desk, book_id):
     """``GET /refresher``: what to remember before this volume, from the notes on the chapters read of
     each earlier one. What is picked follows from those chapters alone (the last ones read, who was
@@ -684,32 +732,24 @@ def refresher_payload(desk, book_id):
     for volume in volumes:
         told = [row for row in volume.summaries
                 if row["revealed_at"] in volume.numbers and (row["summary"] or "").strip()]
-        busiest = sorted((entry for entry in volume.roster if entry["type"] == "character"),
-                         key=lambda entry: -len(_event_ids(volume.events, entry["members"])))[:PEOPLE]
-        names = {str(entry["entity_id"]): entry["canonical_name"] for entry in volume.roster
-                 if entry["type"] == "character"}      # who they were to whom: "our club" is nobody
-        ranks = {str(entry["entity_id"]): at for at, entry in enumerate(busiest)}
-        ties = {}
-        for tie in volume.world["relationships"]:
-            if tie["invalid_at"] is not None:
-                continue
-            for person, other in ((tie["src_entity"], tie["dst_entity"]), (tie["dst_entity"], tie["src_entity"])):
-                # One tie to a person, the one learned last; a sentence is not a reminder.
-                if str(other) in names and 0 < len(tie["label"] or "") <= TIE:
-                    mine = ties.setdefault(str(person), {})
-                    mine.pop(str(other), None)
-                    mine[str(other)] = tie["label"]
-        people, seen = [], set()
-        for entry in busiest:
-            person = _who(volume, entry, ties.get(str(entry["entity_id"]), {}), names, ranks)
-            person["reminder"] = _reminder(volume, entry, person["ties"], person["note"], seen)
-            people.append(person)
+        people = reminder_people(volume)
         books.append({**volume.about(),
-                      "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": _without_speakers(row["summary"])}
+                      "last": [{"chapter": volume.numbers[row["revealed_at"]], "text": summary_text(row["summary"])}
                                for row in told[-2:]],
                       "story": [{"chapter": volume.numbers[row["revealed_at"]],
-                                 "text": _first_sentence(_without_speakers(row["summary"]))} for row in told],
+                                 "text": _first_sentence(summary_text(row["summary"]))} for row in told],
                       "people": people})
+    # Recheck before returning a playable recap. Another device may have removed a
+    # chapter, restarted a reading pass, or changed which volumes are earlier.
+    catalog = desk[0]
+    for volume in volumes:
+        window = Window(volume.book["incarnation"], volume.point["position_epoch"],
+                        volume.point["atom"], volume.point["offset"], volume.held, volume.place,
+                        mapped=True)
+        catalog.atlas_entries(volume.id, window, check_only=True)
+    current = before(catalog, book_id)
+    if not current or current[0] != one:
+        raise ValueError("series changed")
     return {"series": {"series_id": one["series_id"], "name": one["name"], "number": member["number"]},
             "books": books}
 
