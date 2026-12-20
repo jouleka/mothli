@@ -84,10 +84,14 @@ def book_names_in(question: str, read_text: str) -> list[str]:
 
 # Resolve short continuations from the last named reader question. The reply
 # often contains a book title or a bystander before it mentions the subject.
+# Only fixed phrases need a punctuation suffix. The open-ended phrases
+# already consume it, so their final words never compete with another repeat.
 FOLLOW_UP = re.compile(
-    r"^(?:(?:and|but|wait)[, ]+)?(?:why|how|who told (?:him|her|them)|what started (?:it|the .+)|"
-    r"what happened (?:before|after) that|then|are you sure|show me (?:the part|where).*|"
-    r"(?:why|how|when) (?:did|were|was|are|do|does) (?:he|she|they|it|that)\b.*)[?!. ]*$", re.I)
+    r"^(?:(?:and|but|wait)[, ]+)?(?:"
+    r"(?:why|how|who told (?:him|her|them)|what started it|"
+    r"what happened (?:before|after) that|then|are you sure)[?!. ]*|"
+    r"what started the .+|show me (?:the part|where).*|"
+    r"(?:why|how|when) (?:did|were|was|are|do|does) (?:he|she|they|it|that)\b.*)$", re.I)
 
 
 def conversation_retrieval_question(question: str, history: list[ConversationMessage], frontier: int) -> str:
