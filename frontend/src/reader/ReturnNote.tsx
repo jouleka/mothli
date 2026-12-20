@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { api, type EntityId, type ReadAnchor } from "../api";
-import { reminderFull, reminderQuick, type Reminder, type ReturnMoment } from "../companion/reminder";
+import { observeReminder, reminderFull, reminderQuick, type Reminder, type ReturnMoment } from "../companion/reminder";
 import { Sheet } from "../series/Sheet";
 import { RefresherDoor } from "../series/Refresher";
 import { Icon } from "../ui/Icon";
@@ -45,27 +45,22 @@ export function ReturnSheet({ bookId, title, place, moment, close, person, histo
   const [expanded, setExpanded] = useState(false);
   const [previous, setPrevious] = useState(false);
   const tab = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const controller = new AbortController();
-    const { signal } = controller;
-    const timeout = window.setTimeout(() => {
-      controller.abort();
-      setFailed(true);
-    }, 12_000);
-    Promise.resolve().then(() => signal.aborted ? null : api.reminder(bookId, place, signal)).then(value => {
-      clearTimeout(timeout);
-      if (!value) return;
-      if (signal.aborted) return;
+  useEffect(() => observeReminder(
+    signal => api.reminder(bookId, place, signal),
+    value => {
       if (!value.recent && !value.chapters.length && value.people.length) setPage("people");
       else if (moment === "scene" && !value.recent) setPage("quick");
       else if (moment === "rediscover" && reminderFull(value)) setPage("story");
       setData(value);
-    }, () => {
-      clearTimeout(timeout);
-      if (!signal.aborted) setFailed(true);
-    });
-    return () => { clearTimeout(timeout); controller.abort(); };
-  }, [bookId, place, moment, retry]);
+    },
+    () => {
+      setData(null);
+      setExpanded(false);
+      setPrevious(false);
+      setFrom(null);
+      setFailed(true);
+    },
+  ), [bookId, place, moment, retry]);
 
   const recent = data?.recent;
   const scene = recent?.scene;

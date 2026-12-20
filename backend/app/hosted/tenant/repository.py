@@ -328,7 +328,9 @@ class PostgresTenantRepository:
         return {
             "book_id": str(book_id),
             "atom_set_version": hashlib.sha256(identity.encode()).hexdigest()[:16],
-            "mode": "indexed",
+            # Several chapters can share a spine file. Without the fragment mode the
+            # reader searches for a separate file per chapter and resumes on the cover.
+            "mode": "anchor-driven" if any("#" in atom["href"] for atom in atoms) else "indexed",
             "content_language": book["content_language"],
             "book_profile": {
                 "book_type": book["book_type"],

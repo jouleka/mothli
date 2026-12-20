@@ -551,6 +551,9 @@ export class ReaderSession {
         state.finished = saved.bookmark;
         ui.setCurrentAtom(saved.bookmark);
 
+        // Reflow can move the start of the opening page several paragraphs back.
+        // Keep the synced CFI until a page turn instead of drifting on every device switch.
+        let restoring = !!saved.cfi && !state.fromChapterStart && saved.current_offset != null;
         this.stage = "unpacking";
         ui.keepSourceFile(file);
         const live = await engine.open(opened, file, modules, {
@@ -561,7 +564,14 @@ export class ReaderSession {
           readReporter,
           setAnchors: (anchors) => { this.anchors = anchors; },
           setBlank: (blank) => { if (!dead && !retired) this.setBlank(blank); },
-          report: (cfi, offset, completedChapter) => { if (!retired) this.report(cfi, offset, completedChapter); },
+          report: (cfi, offset, completedChapter) => {
+            if (retired) return;
+            if (restoring) {
+              restoring = false;
+              if (state.epoch === saved.position_epoch && completedChapter <= saved.bookmark) return;
+            }
+            this.report(cfi, offset, completedChapter);
+          },
           owner: () => outbox.owner(),
         }, loadedPreferences, (stage) => { this.stage = stage; });
         if (!live) return;
