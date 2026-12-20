@@ -32,6 +32,7 @@ import os
 import re
 import sys
 from collections.abc import Iterable, Iterator
+from contextlib import closing
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from typing import Any, BinaryIO, TextIO
@@ -274,6 +275,8 @@ def ours(client: Any, bucket: str) -> list[Stored]:
 
 
 def download(client: Any, bucket: str, which: str, out: BinaryIO) -> Stored:
+    """Stream one object in order. The parallel transfer manager stalled at 80 MiB
+    writing to the restore command's non-seekable stdout through Docker Compose."""
     backups = ours(client, bucket)
     if not backups:
         raise BackupError("the bucket holds no backup")
@@ -281,7 +284,17 @@ def download(client: Any, bucket: str, which: str, out: BinaryIO) -> Stored:
         (item for item in backups if item.name == which), None)
     if chosen is None:
         raise BackupError("no backup of that name in the bucket (see: list)")
-    client.download_fileobj(bucket, chosen.name, out)
+    response = client.get_object(Bucket=bucket, Key=chosen.name)
+    with closing(response["Body"]) as body:
+        if chosen.size < 1 or response["ContentLength"] != chosen.size:
+            raise BackupError("the backup is empty or its size changed since listing")
+        written = 0
+        while chunk := body.read(1024 * 1024):
+            if out.write(chunk) != len(chunk):
+                raise BackupError("could not write the complete backup")
+            written += len(chunk)
+        if written != chosen.size:
+            raise BackupError(f"downloaded {written} of {chosen.size} bytes")
     return chosen
 
 
