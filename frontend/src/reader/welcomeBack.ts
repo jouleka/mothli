@@ -7,14 +7,9 @@ export const WELCOME_BACK_GAP_MS = 4 * HOUR; // ~4h — a return after a real br
 
 export type WelcomeBack = { lastChapter: number; awayMs: number; moment: ReturnMoment };
 
-/** LIT-29 "since you were last here" — client-tracked (localStorage) last-open time + last-seen
- * bookmark. On reopen after a gap beyond the threshold, surface the recap ONCE with a welcome-back
- * framing; any interaction (a page turn = a bookmark change, or an explicit dismiss) steps it out of
- * the way and the flowing view resumes. Reuses the flowing recap — no new backend, a presentation
- * moment only. The gap is measured PER BOOK and re-armed when the book changes. Degrades silently
- * where localStorage is unavailable (private mode): it simply never fires. The store is this
- * browser's `localStorage` unless a host passes its own (review R10); it is read when used, so pass
- * the same store on every render. */
+/** Check once at the saved position. The device timestamp suppresses repeats, even if
+ * someone only opened and dismissed the note. Neither signal warrants a precise claim
+ * about how long the reader was away. An older server only has the device signal. */
 export function useWelcomeBack(bookId: string, bookmark: number | null, store: KeyValueStore = browserStore,
   serverGapSeconds?: number | null, epoch?: number) {
   const [welcomeBack, setWelcomeBack] = useState<WelcomeBack | null>(null);

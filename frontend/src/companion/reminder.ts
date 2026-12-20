@@ -5,6 +5,7 @@ export type CharacterScene = {
 };
 export type Reminder = {
   boundary: string;
+  quick?: string | null;
   language: string;
   as_of_chapter: number;
   recent: { chapter: number; scene: CharacterScene } | null;
@@ -30,7 +31,7 @@ export function returnMoment(localGapMs: number | null, serverGapSeconds?: numbe
 /** Keep the last complete summary intact. A gap is labelled in the presentation, never
  * smoothed over with a guessed transition. */
 export function reminderQuick(data: Reminder) {
-  return data.chapters.at(-1)?.text?.trim() || data.recent?.scene.name.trim() || "";
+  return (data.quick === undefined ? data.chapters.at(-1)?.text : data.quick)?.trim() || data.recent?.scene.name.trim() || "";
 }
 
 export function reminderFull(data: Reminder) {

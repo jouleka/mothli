@@ -870,7 +870,7 @@ export const api = {
   catchMeUp: requestRecap,
   reminder: (id: string, place: ReadAnchor | { position_epoch: number; bookmark: number }, signal: AbortSignal) =>
     fetch(`/api/books/${id}/reminder`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(place),
+      method: "POST", headers: { "Content-Type": "application/json", ...csrfHeaders() }, body: JSON.stringify(place),
       signal, cache: "no-store",
     }).then(r => j<Reminder>(r)),
   readFrontier: (id: string, anchor?: ReadAnchor) => fetch(`/api/books/${id}/read-frontier`, anchor ? {

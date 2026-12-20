@@ -81,6 +81,8 @@ export type ReadingState = EngineState & {
   version: number;
   /** The bookmark the current manifest labels were clamped at. */
   manifestBookmark: number;
+  /** Present (including null) on servers that can verify a return at the page anchor. */
+  openingGap?: number | null;
   /** The chapter counter as far as the reader's own word moved it ("I've read up to here", the
    * first-open question, the contents list). Chapters counted that way are not celebrated.
    * Infinity while such a word is on its way, so a page report that lands first is quiet too. */
@@ -529,6 +531,7 @@ export class ReaderSession {
         cacheReaderPreferences(bookId, loadedPreferences, store);
         ui.setManifest(m);
         state.manifestBookmark = saved.bookmark;
+        state.openingGap = saved.read_gap_seconds;
         state.epoch = saved.position_epoch ?? 0;
         void api.readFrontier(bookId).then(publishFrontier).catch(() => {});
         state.version = saved.position_version ?? 0;
