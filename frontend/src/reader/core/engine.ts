@@ -155,7 +155,7 @@ export type PageReporting = {
   /** The page anchors of the last admitted relocation (the session's `AnchorSource`). */
   setAnchors(anchors: ((edge: "start" | "end") => ReadAnchor | null) | null): void;
   /** A position to report (dropped while a reading-pass change is decided). */
-  report(cfi: string, offset: number, completedChapter: number): void;
+  report(cfi: string, offset: number, completedChapter: number, geometry?: Relocation["geometry"]): void;
   /** Who is signed in on this device. */
   owner(): string;
   /** Whether the page on screen is a blank page while a section loads (the barrier waits). */

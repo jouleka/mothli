@@ -971,10 +971,12 @@ test("opening a synced spot on a wider screen does not move it back to the new p
   const position = api.position;
   api.position = async id => ({ ...await position(id), current_offset: 1450 });
   await openSession({ api }, { hosted: true });
-  relocate(1, { offset: 1150 });
+  reporting.report("initial", 1150, 1, { section: 0, page: 2, pages: 8 });
+  reporting.report("fonts", 1100, 1, { section: 0, page: 3, pages: 10 });
+  reporting.report("image", 1080, 1, { section: 0, page: 3, pages: 10 });
   await vi.advanceTimersByTimeAsync(1200);
   expect(log.filter(s => s.startsWith("PUT position"))).toEqual([]);
-  relocate(1, { offset: 1800 });
+  reporting.report("turn", 1800, 1, { section: 0, page: 4, pages: 10 });
   await vi.advanceTimersByTimeAsync(1200);
   expect(log.filter(s => s.startsWith("PUT position"))).toEqual([expect.stringContaining('"offset":1800')]);
 });

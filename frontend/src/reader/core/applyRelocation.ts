@@ -77,5 +77,5 @@ export function applyRelocation(r: Relocation, anchors: PageAnchors | AnchorSour
     reporting.pagesRead.show(a.page.start, a.page.end, a.page.words, r.geometry);
   }
   if (a.finishCandidate && !fx.paused()) ui.setFinishCandidate(a.finishCandidate);
-  if (a.report) reporting.report(a.report.cfi, a.report.offset, a.report.completedChapter);
+  if (a.report) reporting.report(a.report.cfi, a.report.offset, a.report.completedChapter, r.geometry);
 }
