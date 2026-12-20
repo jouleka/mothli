@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api, type EntityId, type ReadAnchor } from "../api";
-import { observeReminder, reminderFull, reminderQuick, type Reminder, type ReturnMoment } from "../companion/reminder";
+import { observeReminder } from "./welcomeBack";
+import { reminderFull, reminderQuick, type Reminder, type ReturnMoment } from "../companion/reminder";
 import { Sheet } from "../series/Sheet";
 import { RefresherDoor } from "../series/Refresher";
 import { Icon } from "../ui/Icon";

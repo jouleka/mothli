@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { HOUR, returnMoment, type ReturnMoment } from "../companion/reminder";
+import { HOUR, returnMoment, type Reminder, type ReturnMoment } from "../companion/reminder";
 import { browserStore } from "./browserStore";
 import type { KeyValueStore } from "./core/ports";
 
@@ -59,4 +59,46 @@ export function useWelcomeBack(bookId: string, bookmark: number | null, store: K
     }
   }, [bookId]);
   return { welcomeBack, dismiss, forget };
+}
+
+/** Another signed-in device can remove a chapter while a passage is being read aloud.
+ * Keep just the original receipt. Recheck only while mounted, with one request at a
+ * time. Never replace an open recap with newly available material or restart speech. */
+export function observeReminder(
+  read: (signal: AbortSignal) => Promise<Reminder | undefined>,
+  show: (value: Reminder) => void,
+  clear: () => void,
+) {
+  const controller = new AbortController();
+  const { signal } = controller;
+  let timer: ReturnType<typeof setTimeout>;
+  let boundary: string | undefined;
+  function stop() {
+    clearTimeout(timer);
+    controller.abort();
+  }
+  function fail() {
+    if (signal.aborted) return;
+    stop();
+    clear();
+  }
+  async function check() {
+    if (signal.aborted) return;
+    timer = setTimeout(fail, boundary === undefined ? 12_000 : 4_000);
+    try {
+      const value = await read(signal);
+      if (signal.aborted) return;
+      if (!value || (boundary !== undefined && value.boundary !== boundary)) return fail();
+      clearTimeout(timer);
+      if (boundary === undefined) {
+        boundary = value.boundary;
+        show(value);
+      }
+      if (!signal.aborted) timer = setTimeout(check, 5_000);
+    } catch {
+      fail();
+    }
+  }
+  void Promise.resolve().then(check);
+  return stop;
 }

@@ -20,6 +20,7 @@ import type {
 } from "../../api";
 import { forgetLastPassage } from "../lastPassage";
 import { PagesRead, sameLayoutPage, type PageAt } from "../pagesRead";
+export { sameLayoutPage, type PageAt } from "../pagesRead";
 import { nextPositionClientSequence, positionClientId } from "../positionClient";
 import { ReadFrontierReporter } from "../readFrontier";
 import {
