@@ -538,6 +538,7 @@ export class ReaderSession {
         // the guard seeds the same way: the reader stands in atom[bookmark] (0-based)
         ui.setPos({
           bookmark: saved.bookmark,
+          read_gap_seconds: saved.read_gap_seconds,
           current_chapter: saved.bookmark + 1,
           chapter_progress: 0,
           position_epoch: saved.position_epoch ?? 0,

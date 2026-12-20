@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { HOUR, returnMoment, type ReturnMoment } from "../companion/reminder";
 import { browserStore } from "./browserStore";
 import type { KeyValueStore } from "./core/ports";
 
-export const WELCOME_BACK_GAP_MS = 4 * 60 * 60 * 1000; // ~4h — a return after a real break, not a blink
+export const WELCOME_BACK_GAP_MS = 4 * HOUR; // ~4h — a return after a real break, not a blink
 
-export type WelcomeBack = { lastChapter: number; awayMs: number };
+export type WelcomeBack = { lastChapter: number; awayMs: number; moment: ReturnMoment };
 
 /** LIT-29 "since you were last here" — client-tracked (localStorage) last-open time + last-seen
  * bookmark. On reopen after a gap beyond the threshold, surface the recap ONCE with a welcome-back
@@ -14,7 +15,8 @@ export type WelcomeBack = { lastChapter: number; awayMs: number };
  * where localStorage is unavailable (private mode): it simply never fires. The store is this
  * browser's `localStorage` unless a host passes its own (review R10); it is read when used, so pass
  * the same store on every render. */
-export function useWelcomeBack(bookId: string, bookmark: number | null, store: KeyValueStore = browserStore) {
+export function useWelcomeBack(bookId: string, bookmark: number | null, store: KeyValueStore = browserStore,
+  serverGapSeconds?: number | null, epoch?: number) {
   const [welcomeBack, setWelcomeBack] = useState<WelcomeBack | null>(null);
   const decidedFor = useRef<string | null>(null); // the bookId we've already run the gap-check for
   const suppressNextWrite = useRef(false); // reset should remain a fresh local visit
@@ -24,15 +26,19 @@ export function useWelcomeBack(bookId: string, bookmark: number | null, store: K
     const key = `rc:lastSeen:${bookId}`;
     if (decidedFor.current !== bookId) {
       decidedFor.current = bookId;
-      let prior: { t?: unknown } | null = null;
+      setWelcomeBack(null);
+      let prior: { t?: unknown; epoch?: unknown } | null = null;
       try {
         const raw = store.getItem(key);
         if (raw) prior = JSON.parse(raw);
       } catch {
         prior = null;
       }
-      if (prior && typeof prior.t === "number" && Date.now() - prior.t > WELCOME_BACK_GAP_MS) {
-        setWelcomeBack({ lastChapter: bookmark, awayMs: Date.now() - prior.t });
+      const local = typeof prior?.t === "number" ? Date.now() - prior.t : null;
+      const moment = returnMoment(local, serverGapSeconds);
+      if (moment && (prior?.epoch == null || epoch == null || prior.epoch === epoch)) {
+        const awayMs = Math.min(local ?? Infinity, serverGapSeconds == null ? Infinity : serverGapSeconds * 1000);
+        setWelcomeBack({ lastChapter: bookmark, awayMs, moment });
       }
     } else {
       setWelcomeBack(null); // a later bookmark change is an interaction — resume the flowing view
@@ -41,11 +47,11 @@ export function useWelcomeBack(bookId: string, bookmark: number | null, store: K
       if (suppressNextWrite.current) {
         suppressNextWrite.current = false;
         store.removeItem(key);
-      } else store.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark }));
+      } else store.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark, epoch }));
     } catch {
       /* localStorage unavailable — welcome-back simply never fires */
     }
-  }, [bookId, bookmark]);
+  }, [bookId, bookmark, epoch]);
 
   const dismiss = useCallback(() => setWelcomeBack(null), []);
   const forget = useCallback(() => {
