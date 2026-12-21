@@ -723,8 +723,10 @@
   body:has(.lp-flyer) .lp-hero-moth .moth { visibility: hidden; }
 }
 
-.lp-mobile-link {
+.lp-mobile-links {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 7px;
   min-height: 44px;
@@ -733,5 +735,5 @@
   font: 600 14px/1.4 var(--m-ui);
   text-decoration: none;
 }
-.lp-mobile-link svg { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
-.lp-mobile-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lp-mobile-links svg { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
+.lp-mobile-links a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-underline-offset: 3px; }

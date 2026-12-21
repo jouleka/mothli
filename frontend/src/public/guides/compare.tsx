@@ -7,7 +7,7 @@ import { APPS_PATH, DEVICES } from "../platforms";
 import type { Guide } from "./model";
 
 const CHECKED = "30 November 2026";
-const REVISED = "2026-12-14";
+const REVISED = "2026-12-21";
 const platforms = <a href={APPS_PATH}>{DEVICES}</a>;
 /** Mothli's own prices when these pages were written; the front page always has the current ones. */
 const MOTHLI_PRICE = "Reading is free. The US web price for the companion is $12.99 a month or $79.99 a year";
@@ -59,7 +59,7 @@ export const COMPARISONS: Guide[] = [
         </Part>
         <Part title="Mothli">
           <p>
-            Read on iPhone, iPad or the web. Bring a DRM-free EPUB or choose a free classic.
+            Read on iPhone, iPad, Android or the web. Bring a DRM-free EPUB or choose a free classic.
             If you lose track of a character, open Cast to see who they are and jump back to their
             last scene. The companion draws on the book up to your bookmark.{" "}
             {MOTHLI_PRICE}.
@@ -119,7 +119,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "What is the best spoiler-free AI reading app?",
         answer:
-          "Mothli opens your EPUBs and free classics on iPhone, iPad and the web. BookPal works with printed books on iPhone. Kindle’s features cover selected store titles. Inkspell is an Android companion app. Look for one that limits the AI to the pages you have read.",
+          "Mothli opens your EPUBs and free classics on iPhone, iPad, Android and the web. BookPal works with printed books on iPhone. Kindle’s features cover selected store titles. Inkspell is an Android companion app. Look for one that limits the AI to the pages you have read.",
       },
       {
         question: "Is there an AI book companion that works with my own EPUB files?",
@@ -138,9 +138,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Kindle X-Ray, Ask This Book and Story So Far",
     searchTitle: "Kindle X-Ray Alternative for EPUBs: Mothli vs Kindle AI",
     description:
-      "Kindle’s X-Ray and AI recaps cover Kindle store titles. Use Mothli for character guides and recaps of your own EPUBs on iPhone, iPad and the web.",
+      "Kindle’s X-Ray and AI recaps cover Kindle store titles. Use Mothli for character guides and recaps of your own EPUBs on iPhone, iPad, Android and the web.",
     lede:
-      "Where did you get your book? Kindle offers Ask This Book and Story So Far on selected store titles. Mothli works with your own DRM-free EPUBs and free classics on iPhone, iPad and the web.",
+      "Where did you get your book? Kindle offers Ask This Book and Story So Far on selected store titles. Mothli works with your own DRM-free EPUBs and free classics on iPhone, iPad, Android and the web.",
     updated: REVISED,
     body: () => (
       <>
@@ -187,7 +187,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there an X-Ray for EPUB books?",
         answer:
-          "Mothli gives EPUB books a who’s who that grows as you read and recaps up to your bookmark on iPhone, iPad and the web. It works on your own DRM-free EPUBs and on free public-domain classics.",
+          "Mothli gives EPUB books a who’s who that grows as you read and recaps up to your bookmark on iPhone, iPad, Android and the web. It works on your own DRM-free EPUBs and on free public-domain classics.",
       },
       {
         question: "Why doesn’t Kindle X-Ray work on my sideloaded book?",
@@ -250,7 +250,7 @@ export const COMPARISONS: Guide[] = [
               ["Knows where you are in the book", "Yes: your bookmark, kept by the reader", "Only if you tell it, and it isn’t bound by it"],
               ["Uses later chapters", "Isn’t given them", "Can, from the upload or from what it already knows"],
               ["Answers about your edition", "Yes: from the text you’re reading", "From memory or the uploaded file"],
-              ["Reader included", "Yes, on iPhone, iPad and the web", "No dedicated EPUB reader"],
+              ["Reader included", "Yes, on iPhone, iPad, Android and the web", "No dedicated EPUB reader"],
               ["Price", MOTHLI_PRICE, "Free and paid plans"],
             ]}
           />
@@ -283,7 +283,7 @@ export const COMPARISONS: Guide[] = [
     description:
       "Both apps run on iPhone. Compare BookPal’s page scanning with Mothli’s synced EPUB shelf, free classics and web reader.",
     lede:
-      "Both apps help you catch up on iPhone. BookPal can find your place from a photo of a printed page. Mothli keeps your EPUB open at the same spot on iPad and the web.",
+      "Both apps help you catch up on iPhone. BookPal can find your place from a photo of a printed page. Mothli keeps your EPUB open at the same spot on iPad, Android and the web.",
     updated: REVISED,
     body: () => (
       <>
@@ -327,7 +327,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a BookPal alternative for Android or the web?",
         answer:
-          "Yes. Use Mothli in a browser on Android or a computer. The iPhone and iPad app shares the same shelf and reading position.",
+          "Yes. Mothli has an Android app and a web reader. Your shelf and reading position sync across Android, iPhone, iPad and the web.",
       },
     ],
     related: ["/compare/best-ai-reading-companions", "/compare/kindle-x-ray", "/guides/ai-reading-companion"],
@@ -340,7 +340,7 @@ export const COMPARISONS: Guide[] = [
     description:
       "Readwise Reader’s Ghostreader helps you work with documents and highlights. Mothli lets you ask about a novel up to your bookmark.",
     lede:
-      "Readwise Reader brings articles, newsletters and highlights together for review. Mothli keeps your place in a novel on iPhone, iPad and the web, so you can ask about the story up to that point.",
+      "Readwise Reader brings articles, newsletters and highlights together for review. Mothli keeps your place in a novel on iPhone, iPad, Android and the web, so you can ask about the story up to that point.",
     updated: REVISED,
     body: () => (
       <>
@@ -386,9 +386,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Readest: two ways to read EPUBs online",
     searchTitle: "Readest Alternative with a Spoiler-Free AI: Mothli vs Readest",
     description:
-      "Compare Readest and Mothli on iPhone, iPad and the web. Check ebook formats, desktop support, cloud sync and AI help for novels.",
+      "Compare Readest and Mothli on iPhone, iPad, Android and the web. Check ebook formats, desktop support, cloud sync and AI help for novels.",
     lede:
-      "Both readers open EPUBs on iPhone, iPad and the web. Readest also has desktop apps and supports PDFs and comics. Mothli lets you ask about a character and revisit their last scene without reading ahead.",
+      "Both readers open EPUBs on iPhone, iPad, Android and the web. Readest also has desktop apps and supports PDFs and comics. Mothli lets you ask about a character and revisit their last scene without reading ahead.",
     updated: REVISED,
     body: () => (
       <>
@@ -438,7 +438,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a Readest alternative with an AI reading companion?",
         answer:
-          "Mothli is a free EPUB reader for iPhone, iPad and the web. Its optional paid companion answers questions using the text up to your bookmark.",
+          "Mothli is a free EPUB reader for iPhone, iPad, Android and the web. Its optional paid companion answers questions using the text up to your bookmark.",
       },
       {
         question: "Can I read EPUB files online without installing anything?",
@@ -459,7 +459,7 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Google Play Books and its Book insights",
     searchTitle: "Google Play Books Alternative: Mothli vs Book Insights",
     description:
-      "Google Play Books’ Book insights recaps English Play Books titles. Mothli brings the companion to your EPUBs on iPhone, iPad and the web.",
+      "Google Play Books’ Book insights recaps English Play Books titles. Mothli brings the companion to your EPUBs on iPhone, iPad, Android and the web.",
     lede:
       "Google has added Book insights to Play Books: Gemini-written recaps and answers that, Google says, only draw on the text up to your current position. It covers a large catalogue of English titles from Google’s store. Mothli does a similar job for books you bring yourself.",
     updated: REVISED,
@@ -477,7 +477,6 @@ export const COMPARISONS: Guide[] = [
           <Choose name="Google Play Books">
             <ul>
               <li>You buy your ebooks from Google Play: Book insights is built into the app you already read in.</li>
-              <li>You want an Android app you can install from Google Play today.</li>
               <li>You read PDFs.</li>
             </ul>
           </Choose>
@@ -516,7 +515,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a spoiler-free “Catch me up” for my own EPUBs?",
         answer:
-          "Yes. Mothli’s story so far recaps a book up to your bookmark, and its companion answers questions using only the chapters before it, for your own DRM-free EPUBs and free classics on iPhone, iPad and the web.",
+          "Yes. Mothli’s story so far recaps a book up to your bookmark, and its companion answers questions using only the chapters before it, for your own DRM-free EPUBs and free classics on iPhone, iPad, Android and the web.",
       },
     ],
     related: ["/compare/best-ai-reading-companions", "/compare/kindle-x-ray", "/guides/spoiler-free-book-recaps"],
@@ -527,9 +526,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Kobo: your own EPUBs and a recap that won’t spoil",
     searchTitle: "Kobo Alternative for Your EPUBs: Mothli vs Kobo’s AI Recap",
     description:
-      "Kobo says it will build a short AI recap of your last reading session. Mothli offers recaps and a character guide for EPUBs on iPhone, iPad and the web.",
+      "Kobo says it will build a short AI recap of your last reading session. Mothli offers recaps and a character guide for EPUBs on iPhone, iPad, Android and the web.",
     lede:
-      "Kobo makes some of the best e-readers, and has said it will develop a short AI recap of your last reading session in the Kobo app. Mothli lets you read your own EPUBs and free classics on iPhone, iPad and the web, with an optional companion.",
+      "Kobo makes some of the best e-readers, and has said it will develop a short AI recap of your last reading session in the Kobo app. Mothli lets you read your own EPUBs and free classics on iPhone, iPad, Android and the web, with an optional companion.",
     updated: REVISED,
     body: () => (
       <>
@@ -595,9 +594,9 @@ export const COMPARISONS: Guide[] = [
     title: "Mothli vs Apple Books: a reader for every device",
     searchTitle: "Apple Books Alternative for Android & Windows: Mothli Compared",
     description:
-      "Read EPUBs in the Mothli app on iPhone and iPad, then continue in a browser on Android, Windows or a Chromebook. Compare sync, file types and costs.",
+      "Read EPUBs in Mothli on iPhone, iPad or Android, then continue on Windows or a Chromebook. Compare sync, file types and costs.",
     lede:
-      "Both apps read EPUBs on iPhone and iPad. Apple Books has a bookstore, audiobooks and iCloud sync. Mothli lets you pick up the same book in a browser on Android or Windows.",
+      "Both apps read EPUBs on iPhone and iPad. Apple Books has a bookstore, audiobooks and iCloud sync. Mothli lets you pick up the same book in the Android app or a browser on Windows.",
     updated: REVISED,
     body: () => (
       <>
@@ -642,7 +641,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there an Apple Books alternative for Android or Windows?",
         answer:
-          "Use Mothli in your browser on Android, Windows, Chromebooks, Linux or Mac. On iPhone and iPad you can also download the app. Your shelf, place, highlights and notes follow you when you sign in.",
+          "Download Mothli for Android, iPhone or iPad, or read in a browser on Windows, Chromebook, Linux or Mac. Your shelf, place, highlights and notes follow you when you sign in.",
       },
       {
         question: "Can I read my Apple Books purchases in Mothli?",
@@ -660,7 +659,7 @@ export const COMPARISONS: Guide[] = [
     description:
       "The StoryGraph tracks your reading, stats and recommendations. Mothli is where you read: a free EPUB reader with an optional AI companion that stops at your bookmark.",
     lede:
-      "The StoryGraph tracks your reading habits and recommends books by mood. Mothli helps you read them on iPhone, iPad and the web. You can bring your StoryGraph history into Mothli.",
+      "The StoryGraph tracks your reading habits and recommends books by mood. Mothli helps you read them on iPhone, iPad, Android and the web. You can bring your StoryGraph history into Mothli.",
     updated: REVISED,
     body: () => (
       <>
@@ -711,7 +710,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Can you read books in The StoryGraph?",
         answer:
-          "The StoryGraph describes itself as a reading tracker with stats and recommendations; its listing doesn’t describe reading ebooks in the app. Mothli opens EPUBs on iPhone, iPad and the web, with an optional AI companion.",
+          "The StoryGraph describes itself as a reading tracker with stats and recommendations; its listing doesn’t describe reading ebooks in the app. Mothli opens EPUBs on iPhone, iPad, Android and the web, with an optional AI companion.",
       },
       {
         question: "Can I import my StoryGraph or Goodreads history into Mothli?",
@@ -756,7 +755,7 @@ export const COMPARISONS: Guide[] = [
               ["What it’s for", "Reading your books with an AI companion", "Discovering, tracking and discussing books (and TV) with other readers"],
               ["Spoilers", "The companion is only given what comes before your bookmark", "Club discussions split into milestones by chapter; “spoiler-free discussion rooms”"],
               ["AI that answers questions about the book", "Yes", "Not described on Fable’s pages"],
-              ["Reading in the app", "Your EPUBs and free classics on iPhone, iPad and the web", "Yes: books from Fable’s store and free classics in the Fable reader"],
+              ["Reading in the app", "Your EPUBs and free classics on iPhone, iPad, Android and the web", "Yes: books from Fable’s store and free classics in the Fable reader"],
               ["Your own EPUBs", "Yes, plus FB2, MOBI and AZW3 via the web", "Not described in Fable’s help centre"],
               ["Community", "No: your reading is private", "Clubs, posts, lists, following readers"],
               ["Import your history", "Yes, including Goodreads and StoryGraph exports", "Goodreads import"],
@@ -778,7 +777,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a Fable alternative with an AI reading companion?",
         answer:
-          "Mothli is an EPUB reader for iPhone, iPad and the web. Its companion draws on the book up to your bookmark. It has no clubs or social features; Fable is the better choice for reading with other people.",
+          "Mothli is an EPUB reader for iPhone, iPad, Android and the web. Its companion draws on the book up to your bookmark. It has no clubs or social features; Fable is the better choice for reading with other people.",
       },
       {
         question: "Can I read my own EPUBs on Fable?",

@@ -23,13 +23,19 @@
   color: var(--m-ink);
 }
 .reader-apps .ra-intro { font: 400 clamp(19px,1.6vw,23px)/1.48 var(--m-book); color: var(--m-body); text-wrap: pretty; }
-.ra-download, .ra-scan { display: flex; align-items: center; gap: 14px; }
-.ra-download { margin: 26px 0; gap: 26px; }
-.ra-store { display: block; flex-shrink: 0; border-radius: 10px; }
-.ra-store img { display: block; }
-.ra-scan { font: 600 21px/1.05 var(--m-hand); color: var(--m-mothli-ink); }
-.ra-scan img { border-radius: 6px; }
-.reader-apps .ra-android { font: 400 15px/1.55 var(--m-ui); color: var(--m-body); max-width: 42ch; }
+.ra-download {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  gap: 14px;
+  max-width: 370px;
+  margin: 26px 0 14px;
+}
+.ra-store { display: grid; justify-items: center; align-items: center; gap: 12px; min-width: 0; border-radius: 8px; }
+.ra-scan { border-radius: 6px; }
+.ra-badge, .ra-play-badge img { display: block; width: 100%; height: auto; }
+/* Google's 646 × 250 image includes 41px of transparent padding on each side. */
+.ra-play-badge { display: block; width: 100%; aspect-ratio: 564 / 168; overflow: hidden; }
+.ra-play-badge img { width: 114.54%; max-width: none; transform: translate(-6.35%, -16.4%); }
 .reader-apps a { color: var(--m-accent); text-underline-offset: 3px; }
 .reader-apps .ra-link { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1.4 var(--m-ui); min-height: 44px; text-decoration: none; }
 .reader-apps .ra-link:hover { text-decoration: underline; }
@@ -59,13 +65,10 @@
   box-shadow: 0 0 0 1px #32251a36, 0 3px 6px #32251a14, 0 20px 38px -12px #24150959;
 }
 .ra-screens img + img { top: auto; bottom: 0; left: auto; right: 10%; }
-@media (max-width: 920px) {
-  .ra-scan span { display: none; }
-}
 @media (max-width: 760px) {
   .reader-apps { grid-template-columns: 1fr; gap: 28px; text-align: center; }
-  .ra-copy, .reader-apps .ra-android { margin-inline: auto; }
-  .ra-download { justify-content: center; margin: 22px 0; }
+  .ra-copy { margin-inline: auto; }
+  .ra-download { margin: 22px auto 10px; }
   .ra-scan { display: none; }
   .ra-screens { max-width: 23rem; }
 }

@@ -7,7 +7,7 @@
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { MothliMark } from "../../ui/MothliMark";
 import { BOOKS, coverPath } from "../library/model";
-import { APPS_PATH, APP_STORE } from "../platforms";
+import { APPS_PATH, APP_STORE, GOOGLE_PLAY } from "../platforms";
 import { ReaderApps } from "../ReaderApps";
 import { SiteFooter } from "../PublicPage";
 import { SiteHeader, type SiteSection } from "../SiteHeader";
@@ -28,7 +28,8 @@ export function StartReading({ children = "Start reading free" }: { children?: R
         <p className="gd-cta-go">
           <a className="ui-button ui-button--primary ml-spread-cta" href="/">{children}</a>
           <a href="/#demo">Try the demo</a>
-          <a href={APP_STORE}>Get the iPhone &amp; iPad app</a>
+          <a href={APP_STORE}>iPhone &amp; iPad app</a>
+          <a href={GOOGLE_PLAY}>Android app</a>
         </p>
         <p className="pp-quiet">Read your EPUBs and free classics at no charge. The <a href="/#pricing">paid plan</a> adds chat, character guides and recaps as you read.</p>
       </div>

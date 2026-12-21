@@ -295,7 +295,7 @@ export const FEATURE_GUIDES: Guide[] = [
       "A free online EPUB reader: open EPUB files in any browser on phone, tablet or computer, with your place, highlights and notes synced. Nothing to install.",
     lede:
       "Mothli is a free online EPUB reader. Open a DRM-free EPUB file in your browser and read it on your phone, tablet or computer, with your place, highlights and notes kept in sync. Nothing to install, and reading is free.",
-    updated: "2026-12-14",
+    updated: "2026-12-21",
     body: () => (
       <>
         <Part title="Open your first EPUB">
@@ -332,7 +332,7 @@ export const FEATURE_GUIDES: Guide[] = [
             <li><strong>Make it comfortable.</strong> Choose the type, size, spacing and a light or dark page.</li>
             <li><strong>Search the book</strong>, jump through the contents, and keep bookmarks.</li>
             <li><strong>Read aloud</strong> with your device’s own voices.</li>
-            <li><strong>Take it with you.</strong> Get the <a href="/guides/mothli-apps">iPhone and iPad app</a> or add the web reader to your Android home screen.</li>
+            <li><strong>Take it with you.</strong> Get the <a href="/guides/mothli-apps">app for iPhone, iPad or Android</a>.</li>
           </ul>
         </Part>
         <Part title="And a companion, if you want one">
@@ -357,7 +357,7 @@ export const FEATURE_GUIDES: Guide[] = [
       {
         question: "Can I read EPUB books on an iPhone or Android phone without an app?",
         answer:
-          "Yes. Open mothli.com in your browser on either phone. There’s also a native app for iPhone and iPad.",
+          "Yes. Open mothli.com in your browser on either phone. You can also download Mothli for iPhone, iPad or Android.",
       },
       {
         question: "Can Mothli open Kindle books?",

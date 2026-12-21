@@ -85,7 +85,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "Ask Mothli about the story up to your bookmark.",
             'href="https://apps.apple.com/app/id6842137341"',
             'href="/guides/mothli-apps"',
-            "The Android app is in review on Google Play.",
+            'href="https://play.google.com/store/apps/details?id=com.mothli.app"',
             "Free EPUB reader.",
             "For adults 18+ only.",
             "Paid companion",

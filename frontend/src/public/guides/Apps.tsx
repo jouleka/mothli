@@ -1,15 +1,15 @@
 import { Part } from "./GuidePage";
-import { ANDROID_STATUS, APPS_PATH, APP_STORE } from "../platforms";
+import { APPS_PATH, APP_STORE, GOOGLE_PLAY } from "../platforms";
 import type { Guide } from "./model";
 
 export const APPS: Guide = {
   path: APPS_PATH,
   section: "guides",
   title: "Take your shelf with you.",
-  searchTitle: "Mothli App for iPhone & iPad | Read on Android and the Web",
-  description: "Download Mothli for iPhone and iPad or read in your browser on Android and desktop. Sync your books, reading progress, highlights and notes.",
+  searchTitle: "Download Mothli for iPhone, iPad & Android | Read on the Web",
+  description: "Download Mothli for iPhone, iPad or Android, or read in your browser. Sync your books, reading progress, highlights and notes.",
   lede: "Start a book on your laptop and pick it up on your phone. Sign in with the same account to bring your place, highlights and notes with you.",
-  updated: "2026-12-14",
+  updated: "2026-12-21",
   body: () => (
     <>
       <Part title="On iPhone or iPad">
@@ -17,7 +17,8 @@ export const APPS: Guide = {
         <p>Starting a new book? Open the Library to pick a free classic or import a DRM-free EPUB from Files.</p>
       </Part>
       <Part title="On Android">
-        <p>{ANDROID_STATUS} You can <a href="/">open Mothli in your browser</a> today. For a shortcut, open Chrome’s menu and look for <strong>Install and create shortcut</strong> or <strong>Add to Home screen</strong>.</p>
+        <p>Get <a href={GOOGLE_PLAY}>Mothli on Google Play</a>. Sign in with the same account you use on your other devices, then tap a book on your shelf to pick up where you left off.</p>
+        <p>Prefer to read without installing the app? <a href="/">Open Mothli in your browser</a>.</p>
       </Part>
       <Part title="On your computer">
         <p>Open <a href="/">mothli.com</a> on your Mac, Windows PC, Chromebook or Linux computer. You can add a DRM-free EPUB, MOBI, FB2 or AZW3 file here and read it on your phone later.</p>

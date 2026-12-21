@@ -104,7 +104,10 @@ jobs:
           has page-.html 'href="/guides/mothli-apps"'
           get --fail -o apps.html "$PROXY/guides/mothli-apps"
           has apps.html 'Download Mothli on the App Store'
-          has apps.html 'The Android app is in review on Google Play.'
+          has apps.html 'Get Mothli on Google Play'
+          for page in apps.html page-.html; do
+            has "$page" 'href="https://play.google.com/store/apps/details?id=com.mothli.app"'
+          done
           has page-.html 'You’ll see the prices when you choose.'
           has page-.html 'who sells Mothli on our behalf.'
           has page-.html 'Mothli is run by Smoke Test Operator.'
