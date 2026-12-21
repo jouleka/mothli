@@ -255,7 +255,7 @@ function DirectoryEntry({ guide, number }: { guide: Guide; number: number }) {
       )}
       <div>
         <p className="gd-entry-meta">
-          {roundup ? "All seven apps" : comparing ? "Side by side" : "Reading guide"}
+          {roundup ? "All twelve apps" : comparing ? "Side by side" : "Reading guide"}
           <span aria-hidden="true"> · </span>{minutesOf(guide)} min read
         </p>
         <h2><a href={guide.path}>{guide.title}</a></h2>
@@ -331,7 +331,7 @@ export function SectionPage({ section, guides }: { section: Section; guides: Gui
           <h1>{SECTION_TITLES[section]}</h1>
           <p className="pp-lede gd-lede">{SECTION_LEDES[section]}</p>
           <a className="gd-quick" href={guides[0].path}>
-            {section === "compare" ? "Compare seven reading apps" : "Try a spoiler-free recap"}
+            {section === "compare" ? "Compare twelve reading apps" : "Try a spoiler-free recap"}
             <span aria-hidden="true" className="gd-arrow">→</span>
           </a>
         </header>
