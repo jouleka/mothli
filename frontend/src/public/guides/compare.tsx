@@ -8,6 +8,9 @@ import type { Guide } from "./model";
 
 const CHECKED = "30 November 2026";
 const REVISED = "2026-12-21";
+/** The roundup and the BookPal, Readwise and Readest pages: the other products’ own pages read again. */
+const RECHECKED = "22 December 2026";
+const RECHECKED_ON = "2026-12-22";
 const platforms = <a href={APPS_PATH}>{DEVICES}</a>;
 /** Mothli's own prices when these pages were written; the front page always has the current ones. */
 const MOTHLI_PRICE = "Reading is free. The US web price for the companion is $12.99 a month or $79.99 a year";
@@ -19,10 +22,10 @@ export const COMPARISONS: Guide[] = [
     title: "The best AI reading companions in 2026, compared",
     searchTitle: "Best AI Reading Companion Apps (2026): Spoiler-Free Compared",
     description:
-      "Mothli, BookPal, Kindle’s Ask This Book, Google Play Books, Inkspell, Seven Reads and ChatGPT compared: spoilers, your own books, platforms and price.",
+      "Mothli, Kindle’s Ask This Book, Google Play Books, Readwise Books, Readest, Close Reader, BookPal and ChatGPT compared: spoilers, your own books and price.",
     lede:
-      "When you ask “Who’s that again?”, the best answer depends on where you stopped. Compare how seven apps handle spoilers, which books they accept and where you can read.",
-    updated: REVISED,
+      "When you ask “Who’s that again?”, the best answer depends on where you stopped. Compare how each app handles spoilers, which books it accepts and where you can read.",
+    updated: RECHECKED_ON,
     body: () => (
       <>
         <Part title="What to look for">
@@ -41,17 +44,22 @@ export const COMPARISONS: Guide[] = [
         <Part title="At a glance">
           <div className="gd-table-wrap">
             <table className="gd-table gd-table--stack">
-              <caption className="pp-quiet">Mothli availability checked 14 December 2026. Other products reflect the sources cited below, checked {CHECKED}.</caption>
+              <caption className="pp-quiet">Mothli availability checked 14 December 2026. Kindle and Google Play Books reflect the sources cited on our pages about them. The other products reflect their own pages, read on {RECHECKED}.</caption>
               <thead>
                 <tr><th scope="col">Product</th><th scope="col">Limited to what you’ve read?</th><th scope="col">Your own EPUBs?</th><th scope="col">Where</th></tr>
               </thead>
               <tbody>
                 <tr><th scope="row">Mothli</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, up to your bookmark</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (plus DRM-free FB2, MOBI and AZW3 on the web)</td><td data-label="Where">{platforms}</td></tr>
-                <tr><th scope="row">BookPal</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (“Spoiler Shield”)</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Where">iPhone; Android announced</td></tr>
+                <tr><th scope="row">BookPal</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (“Spoiler Shield”)</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Where">iPhone</td></tr>
                 <tr><th scope="row">Kindle Ask This Book / Story So Far</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by default</td><td data-label="Your own EPUBs?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: selected Kindle store titles</td><td data-label="Where">Kindle app and devices; US</td></tr>
                 <tr><th scope="row">Google Play Books “Book Insights”</th><td data-label="Limited to what you’ve read?">Recaps cover what you’ve read</td><td data-label="Your own EPUBs?">Requires an eligible Play Books title</td><td data-label="Where">Android, iOS, web; English</td></tr>
-                <tr><th scope="row">Inkspell</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by chapter</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB); you read elsewhere</td><td data-label="Where">Android; iOS waitlist</td></tr>
-                <tr><th scope="row">Seven Reads</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB, PDF)</td><td data-label="Where">iPhone and web</td></tr>
+                <tr><th scope="row">Readwise Books</th><td data-label="Limited to what you’ve read?">Answers “about what you’ve read so far”, by its FAQ</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes; chat on uploads needs Books Plus</td><td data-label="Where">iPhone, iPad and Android</td></tr>
+                <tr><th scope="row">Readest X-Ray</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes: built from the pages before your position</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, plus PDF and comics; needs your own AI model</td><td data-label="Where">iOS, Android, Mac, Windows, Linux and web</td></tr>
+                <tr><th scope="row">Close Reader</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, up to the last line on your screen</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, plus PDF, FB2, MOBI and AZW3</td><td data-label="Where">iPhone, iPad and Android</td></tr>
+                <tr><th scope="row">Magic Bookmark</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, to your exact page</td><td data-label="Your own EPUBs?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: supported titles only; you read elsewhere</td><td data-label="Where">iPhone</td></tr>
+                <tr><th scope="row">PageBack</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (“knows where you are in the book”)</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, plus PDF, comics, MOBI and AZW3</td><td data-label="Where">Web</td></tr>
+                <tr><th scope="row">Inkspell</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes, by chapter</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB); you read elsewhere</td><td data-label="Where">Android</td></tr>
+                <tr><th scope="row">Seven Reads</th><td data-label="Limited to what you’ve read?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes</td><td data-label="Your own EPUBs?" className="gd-yes"><span className="gd-mark" aria-hidden="true" />Yes (EPUB, PDF)</td><td data-label="Where">iPhone and web, by its site; its App Store link didn’t open</td></tr>
                 <tr><th scope="row">ChatGPT and other chatbots</th><td data-label="Limited to what you’ve read?" className="gd-no"><span className="gd-mark" aria-hidden="true" />No: it doesn’t know where you are</td><td data-label="Your own EPUBs?">Uploads, but sees the whole book</td><td data-label="Where">Everywhere</td></tr>
               </tbody>
             </table>
@@ -68,9 +76,11 @@ export const COMPARISONS: Guide[] = [
         <Part title="BookPal">
           <p>
             An iPhone app built around “TV-style” recaps that never read ahead, with a photo-of-the-page
-            feature to set your place. Its site listed a free tier and Premium at $9.99 a month or $59.99
-            a year with a 7-day trial, so it costs less than Mothli and you can try it first. Android was
-            “coming soon”. <a href="/compare/bookpal">Mothli vs BookPal in detail</a>.{" "}
+            feature to set your place. The US App Store lists its subscription at $6.99 a month or $49.99
+            a year (its site lists Premium at $9.99 and $59.99) with a 7-day trial, so it costs less than Mothli and you can
+            try it first. Its last App Store update was on 20 April 2026, and Android is still “coming
+            soon”. <a href="/compare/bookpal">Mothli vs BookPal in detail</a>.{" "}
+            <Out href="https://apps.apple.com/us/app/bookpal-your-reading-buddy/id6759203667">App Store listing</Out> and{" "}
             <Out href="https://www.getbookpal.com/">getbookpal.com</Out>
           </p>
         </Part>
@@ -91,18 +101,66 @@ export const COMPARISONS: Guide[] = [
             <Out href="https://support.google.com/books/partner/answer/16994370?hl=en">eligibility rules</Out>
           </p>
         </Part>
+        <Part title="Readwise Books">
+          <p>
+            Readwise’s free app for ebooks, released in December 2026 for iPhone, iPad and Android, with
+            its own bookshop (US only for now). It reads your DRM-free EPUBs. Books Plus ($44.99 a year, less than Mothli)
+            adds listening and a chat that answers questions about the EPUBs you upload, with citations.{" "}
+            <a href="/compare/readwise-reader">Mothli and Readwise in detail</a>.{" "}
+            <Out href="https://readwise.io/books">readwise.io/books</Out>
+          </p>
+        </Part>
+        <Part title="Readest X-Ray">
+          <p>
+            A free, open-source reader for phones, computers and the web. Its X-Ray lists the characters,
+            places and events a book has introduced, using only the pages before your position. X-Ray is
+            off by default and needs your own AI model and a paid plan or a one-time purchase.{" "}
+            <a href="/compare/readest">Mothli vs Readest in detail</a>.{" "}
+            <Out href="https://readest.com/docs/reading">Readest’s documentation</Out>
+          </p>
+        </Part>
+        <Part title="Close Reader">
+          <p>
+            A reader for your own EPUBs and PDFs whose answers stop at the last line on your screen; in
+            its “No spoilers” mode the AI isn’t told which book it is. It also gives recaps and a who’s
+            who, and translates and explains passages. AI help is free for the first 7 days, then plans
+            start at $2.99 a month.{" "}
+            <Out href="https://apps.apple.com/us/app/close-reader-epub-pdf-books/id6817067048">App Store</Out> and{" "}
+            <Out href="https://play.google.com/store/apps/details?id=app.closereader">Google Play</Out> listings
+          </p>
+        </Part>
+        <Part title="Magic Bookmark">
+          <p>
+            An iPhone companion for a book you’re reading elsewhere, in print or on another device. Tell
+            it your page, by camera or by hand, for a recap, a cast list and answers tied to that page.
+            It covers the titles it supports, not files you upload. A subscription covers every
+            supported book, and its Series Refreshers are free.{" "}
+            <Out href="https://www.magicbookmark.com/">magicbookmark.com</Out>
+          </p>
+        </Part>
+        <Part title="PageBack">
+          <p>
+            A web reader for your own EPUBs, PDFs and comics with recaps, a character tracker and an
+            assistant that “knows where you are in the book”. Free on one device; Plus, which includes
+            the AI and sync, is £2.99 a month or £24 a year.{" "}
+            <Out href="https://pageback.app/">pageback.app</Out>
+          </p>
+        </Part>
         <Part title="Inkspell">
           <p>
-            A companion app rather than a reader: you upload the EPUB, read wherever you like, and tell
-            it your chapter for a glossary and recaps. Android, with iOS on a waitlist; $9.99 a month or
-            $89.99 a year with a 7-day trial, as described by its maker.{" "}
+            A companion app rather than a reader: you upload the EPUB, read wherever you like, and it
+            builds a glossary, recaps and a relationship map up to your chapter, across a series too.
+            On Android; $9.99 a month or $89.99 a year, with one new book a month and a 7-day trial, as
+            described by its maker.{" "}
             <Out href="https://theinkspell.com/">theinkspell.com</Out>
           </p>
         </Part>
         <Part title="Seven Reads">
           <p>
-            The closest to Mothli in shape: a reader with a companion limited to the pages you’ve read, a
-            public-domain library, and your own EPUB and PDF files, on iPhone and the web.{" "}
+            Close to Mothli in shape: a reader with a companion limited to the pages you’ve read, a
+            public-domain library, and your own EPUB and PDF files. Its site says it runs on iPhone and in
+            any browser. On {RECHECKED} its App Store link didn’t open, and Apple’s store search didn’t
+            find the app.{" "}
             <Out href="https://sevenreads.app/">sevenreads.app</Out>
           </p>
         </Part>
@@ -119,12 +177,12 @@ export const COMPARISONS: Guide[] = [
       {
         question: "What is the best spoiler-free AI reading app?",
         answer:
-          "Mothli opens your EPUBs and free classics on iPhone, iPad, Android and the web. BookPal works with printed books on iPhone. Kindle’s features cover selected store titles. Inkspell is an Android companion app. Look for one that limits the AI to the pages you have read.",
+          "Mothli opens your EPUBs and free classics on iPhone, iPad, Android and the web. Magic Bookmark and BookPal work beside a printed book on iPhone. Kindle’s and Google Play Books’ features cover titles from their own stores. Readwise Books, Readest and Close Reader read your own files too. Look for one that limits the AI to the pages you have read.",
       },
       {
         question: "Is there an AI book companion that works with my own EPUB files?",
         answer:
-          "Yes. Mothli, BookPal, Inkspell and Seven Reads accept your own EPUB files. Mothli also converts DRM-free FB2, MOBI and AZW3 files in the browser.",
+          "Yes. Mothli, Readwise Books, Readest, Close Reader, PageBack, BookPal, Inkspell and Seven Reads accept your own EPUB files. Mothli also converts DRM-free FB2, MOBI and AZW3 files in the browser.",
       },
     ],
     related: [
@@ -284,7 +342,7 @@ export const COMPARISONS: Guide[] = [
       "Both apps run on iPhone. Compare BookPal’s page scanning with Mothli’s synced EPUB shelf, free classics and web reader.",
     lede:
       "Both apps help you catch up on iPhone. BookPal can find your place from a photo of a printed page. Mothli keeps your EPUB open at the same spot on iPad, Android and the web.",
-    updated: REVISED,
+    updated: RECHECKED_ON,
     body: () => (
       <>
         <Verdict>
@@ -309,15 +367,17 @@ export const COMPARISONS: Guide[] = [
             other="BookPal"
             rows={[
               ["Spoiler boundary", "Uses passages and notes up to your bookmark", "“Spoiler Shield”, tracking your position by page"],
-              ["Where", platforms, "iPhone; Android “coming soon”"],
+              ["Where", platforms, "iPhone; Android “coming soon”. Its last App Store update was on 20 April 2026"],
               ["Your own books", "DRM-free EPUBs, plus FB2, MOBI and AZW3 via the web", "Yes"],
               ["Free books", "A library of public-domain classics from Project Gutenberg", "The curated library is listed under Premium"],
               ["Reading itself", "Free: shelf, highlights, notes, read aloud", "Free tier"],
-              ["Companion price", "$12.99 a month or $79.99 a year on the US website", "$9.99 a month or $59.99 a year; 7-day trial"],
+              ["Companion price", "$12.99 a month or $79.99 a year on the US website", "$6.99 a month or $49.99 a year on the US App Store ($9.99 and $59.99 on its website); 7-day trial"],
             ]}
           />
           <p className="pp-quiet">
-            BookPal pricing and platforms checked 14 December 2026 on <Out href="https://www.getbookpal.com/">getbookpal.com</Out>. See also its{" "}
+            BookPal pricing and platforms checked {RECHECKED} on its{" "}
+            <Out href="https://apps.apple.com/us/app/bookpal-your-reading-buddy/id6759203667">App Store listing</Out> and{" "}
+            <Out href="https://www.getbookpal.com/">getbookpal.com</Out>. See also its{" "}
             <Out href="https://www.producthunt.com/products/bookpal-ai-that-never-reads-ahead-of-you">Product Hunt page</Out>, {CHECKED}.
           </p>
         </Part>
@@ -341,7 +401,7 @@ export const COMPARISONS: Guide[] = [
       "Readwise Reader’s Ghostreader helps you work with documents and highlights. Mothli lets you ask about a novel up to your bookmark.",
     lede:
       "Readwise Reader brings articles, newsletters and highlights together for review. Mothli keeps your place in a novel on iPhone, iPad, Android and the web, so you can ask about the story up to that point.",
-    updated: REVISED,
+    updated: RECHECKED_ON,
     body: () => (
       <>
         <Verdict>
@@ -356,6 +416,7 @@ export const COMPARISONS: Guide[] = [
             <ul>
               <li>Most of your reading is articles, newsletters, research and nonfiction.</li>
               <li>You want every highlight from every app in one place, with spaced review.</li>
+              <li>You want a cited chat about your own EPUBs for less: see Readwise Books below.</li>
             </ul>
           </Choose>
         </Verdict>
@@ -364,16 +425,31 @@ export const COMPARISONS: Guide[] = [
             other="Readwise Reader"
             rows={[
               ["Built for", "Fiction and long books, read from start to finish", "Articles, newsletters, PDFs, EPUBs and highlights from everywhere"],
-              ["AI spoiler boundary", "Only what comes before your bookmark", "Not described in its documentation"],
-              ["Who’s who and story so far", "Yes, as far as you’ve read", "Not a built-in feature"],
-              ["Free reading", "Yes: shelf, highlights, notes and a free classics library", "No free tier; trial"],
-              ["Price", MOTHLI_PRICE, "Full Readwise costs $9.99 a month billed yearly. A third-party review lists $12.99 when billed monthly."],
+              ["AI spoiler boundary", "Only what comes before your bookmark", "Lookup draws on the text up to your position. Readwise calls this a guardrail and warns that the model may already know the book"],
+              ["Who’s who and story so far", "Yes, as far as you’ve read", "Look up one name at a time: long-press a character, place or term in the mobile app"],
+              ["Free reading", "Yes: shelf, highlights, notes and a free classics library", "Reader has a 30-day trial, then a paid plan. Readwise Books is free"],
+              ["Price", MOTHLI_PRICE, "Full Readwise costs $9.99 a month billed yearly, or $12.99 billed monthly. Books Plus on its own is $44.99 a year"],
             ]}
           />
           <p className="pp-quiet">
-            Readwise details from <Out href="https://docs.readwise.io/reader/guides/ghostreader/overview">Readwise’s Ghostreader documentation</Out> and{" "}
-            <Out href="https://www.readless.app/blog/readwise-reader-pricing-2026">a third-party pricing summary</Out>, {CHECKED}.
-            We checked the annual rate on the <Out href="https://readwise.io/pricing">Readwise pricing page</Out> on 12 December 2026.
+            Readwise details from <Out href="https://docs.readwise.io/reader/guides/ghostreader/overview">Readwise’s Ghostreader documentation</Out>, {CHECKED}.
+            We read the <Out href="https://readwise.io/pricing">Readwise pricing page</Out>, its{" "}
+            <Out href="https://readwise.io/reader/update-aug2026">August 2026 Reader update</Out>,{" "}
+            <Out href="https://readwise.io/books">readwise.io/books</Out> and the{" "}
+            <Out href="https://blog.readwise.io/readwise-books-launched">Readwise Books launch post</Out> on {RECHECKED}.
+          </p>
+        </Part>
+        <Part title="Readwise Books">
+          <p>
+            In December 2026 Readwise released Readwise Books, a separate free app for iPhone, iPad and
+            Android with its own bookshop (US only for now). It reads your DRM-free EPUBs and tracks what you read. Its
+            Books Plus membership, $44.99 a year (less than Mothli’s yearly price) and included in Full
+            Readwise, adds listening and a chat that answers questions about the EPUBs you upload, with
+            citations. Its FAQ describes asking “about what you’ve read so far”.
+          </p>
+          <p>
+            Mothli adds a who’s who list that grows as you read, a reader in your browser, and a
+            companion for its free classics as well as your own books.
           </p>
         </Part>
       </>
@@ -388,17 +464,17 @@ export const COMPARISONS: Guide[] = [
     description:
       "Compare Readest and Mothli on iPhone, iPad, Android and the web. Check ebook formats, desktop support, cloud sync and AI help for novels.",
     lede:
-      "Both readers open EPUBs on iPhone, iPad, Android and the web. Readest also has desktop apps and supports PDFs and comics. Mothli lets you ask about a character and revisit their last scene without reading ahead.",
-    updated: REVISED,
+      "Both readers open EPUBs on iPhone, iPad, Android and the web. Readest also has desktop apps, supports PDFs and comics, and can build a spoiler-free X-Ray once you connect your own AI model. Mothli’s companion needs no AI key: ask about a character in your own words and get a recap that stops at your bookmark.",
+    updated: RECHECKED_ON,
     body: () => (
       <>
         <Verdict>
           <Choose name="Mothli">
             <ul>
               <li>You read novels and want to ask “who is this again?” without being told what happens next.</li>
-              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop at your bookmark.</li>
+              <li>You want a <a href="/guides/character-list-without-spoilers">who’s who</a> and a <a href="/guides/spoiler-free-book-recaps">story so far</a> that stop at your bookmark, with no AI key to set up.</li>
               <li>You want <a href="/library">free classics</a> ready to read, without setting up a catalogue.</li>
-              <li>You want to jump from a character’s name back to their last scene.</li>
+              <li>You want a written recap when you come back to a book after a break.</li>
             </ul>
           </Choose>
           <Choose name="Readest">
@@ -406,6 +482,7 @@ export const COMPARISONS: Guide[] = [
               <li>You want a desktop app for Windows, Mac or Linux.</li>
               <li>You read PDFs, comics (CBZ) or plain text as well as EPUBs.</li>
               <li>You want translation, dictionaries, side-by-side reading or deep control over the layout.</li>
+              <li>You’re happy to connect your own AI model for a spoiler-free X-Ray of names, places and events.</li>
               <li>You want a cheaper paid plan, or only a reader and no AI companion.</li>
             </ul>
           </Choose>
@@ -417,18 +494,19 @@ export const COMPARISONS: Guide[] = [
               ["Where", platforms, "Apps for macOS, Windows, Linux, Android and iOS, and a web version"],
               ["File types", "DRM-free EPUB. The web reader also converts FB2, MOBI and AZW3", "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT, HTML and Markdown"],
               ["Open source", <Out href="https://github.com/jouleka/mothli">Web reader and server (MIT)</Out>, "Yes (AGPL-3.0)"],
-              ["Free reading", "Yes: shelf, highlights, notes, bookmarks, read aloud, sync. Sign-in needed", "Yes, including 500 MB of cloud sync storage"],
+              ["Free reading", "Yes: shelf, highlights, notes, bookmarks, read aloud, sync. Sign-in needed", "Yes, including 500 MB of cloud sync storage on up to three devices"],
               ["Free books built in", "A library of public-domain classics from Project Gutenberg", "Connect OPDS catalogues and Calibre"],
               ["AI that answers questions about the book", "Yes, in a chat beside the page", "No bookmark-limited chat described on the pages reviewed"],
-              ["Spoiler boundary", "Uses passages and notes up to your bookmark", "Not described"],
-              ["Who’s who and story so far", "Yes, as far as you’ve read", "Not described"],
+              ["Spoiler boundary", "Uses passages and notes up to your bookmark", "X-Ray is built only from the pages before your position; going back hides what comes later"],
+              ["Who’s who and story so far", "Yes, as far as you’ve read, with a written story so far and no AI key to set up", "Yes: X-Ray lists characters, places, organisations, objects, terms, events and concepts, with a timeline. It is off by default and needs your own AI model and Plus, Pro or Full Customization"],
               ["Translation and dictionary", "No", "Yes: paragraph translation (DeepL and others) and dictionaries"],
-              ["Paid plans", "Companion: $12.99 a month or $79.99 a year on the US website", "Plus $4.99 a month, Pro $9.99 a month (more storage, translation, AI tools); one-time storage packs"],
+              ["Paid plans", "Companion: $12.99 a month or $79.99 a year on the US website", "Plus $4.99 a month, Pro $9.99 a month (more storage, translation, AI tools); one-time storage packs, and Full Customization for $19.99 once"],
             ]}
           />
           <p className="pp-quiet">
-            Readest features and pricing checked 14 December 2026 on <Out href="https://readest.com/">readest.com</Out>, its{" "}
-            <Out href="https://readest.com/pricing">pricing page</Out>. See also its{" "}
+            Readest features and pricing checked {RECHECKED} on <Out href="https://readest.com/">readest.com</Out>, its{" "}
+            <Out href="https://readest.com/pricing">pricing page</Out> and its{" "}
+            <Out href="https://readest.com/docs/reading">reading documentation</Out>. See also its{" "}
             <Out href="https://github.com/readest/readest">GitHub README</Out>, {CHECKED}.
           </p>
         </Part>
@@ -438,7 +516,7 @@ export const COMPARISONS: Guide[] = [
       {
         question: "Is there a Readest alternative with an AI reading companion?",
         answer:
-          "Mothli is a free EPUB reader for iPhone, iPad, Android and the web. Its optional paid companion answers questions using the text up to your bookmark.",
+          "Mothli is a free EPUB reader for iPhone, iPad, Android and the web. Its optional paid companion answers questions using the text up to your bookmark, with no AI key to set up. Readest’s X-Ray lists names and events up to your position if you connect your own AI model.",
       },
       {
         question: "Can I read EPUB files online without installing anything?",
