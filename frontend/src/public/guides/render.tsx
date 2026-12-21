@@ -41,7 +41,7 @@ import { FINDER } from "./ClassicFinder";
 import { CHARACTERS } from "./Characters";
 import { COMPARISONS } from "./compare";
 import { APPS } from "./Apps";
-import { APP_STORE, ANDROID_STATUS } from "../platforms";
+import { APP_STORE, GOOGLE_PLAY } from "../platforms";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
 import {
@@ -414,11 +414,11 @@ export function llmsText(): string {
 
 > ${FRONT_DESCRIPTION}
 
-Mothli (${SITE_ORIGIN}/) is an EPUB reader for adults 18 and over, with an optional AI reading companion. Get [Mothli for iPhone and iPad](${APP_STORE}) or read on the web on Android, phones, tablets and computers. ${ANDROID_STATUS} The same account syncs books, progress, highlights and notes. Bring DRM-free EPUBs or pick a public-domain classic from Project Gutenberg. The web reader also converts FB2, MOBI and AZW3 files to EPUB.
+Mothli (${SITE_ORIGIN}/) is an EPUB reader for adults 18 and over, with an optional AI reading companion. Get Mothli for [iPhone and iPad](${APP_STORE}) or [Android](${GOOGLE_PLAY}), or read in your browser. The same account syncs books, progress, highlights and notes. Bring DRM-free EPUBs or pick a public-domain classic from Project Gutenberg. The web reader also converts FB2, MOBI and AZW3 files to EPUB.
 
 Mothli, the companion, only knows a book as far as the reader has read it. As chapters are read, it keeps notes on what happened and who was involved, each stamped with the chapter that revealed it, and when the reader asks something it is given only the notes and passages from before their bookmark. Readers can chat about the book beside the page, see who's who (the Cast) and the story so far, mark a line and react to it, and ask for a passage to be explained. It identifies itself as an AI.
 
-Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. Polar handles web purchases and Apple handles App Store purchases.
+Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. Polar handles web purchases, Apple handles App Store purchases and Google handles Google Play purchases.
 
 ## Guides
 

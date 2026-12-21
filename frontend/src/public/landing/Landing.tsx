@@ -2,7 +2,7 @@
  * The lamp and flying moth are enhancements outside the reading flow. */
 import { type ReactNode, useEffect, useState } from "react";
 import { ReaderApps } from "../ReaderApps";
-import { ANDROID_STATUS, APP_STORE } from "../platforms";
+import { APP_STORE, GOOGLE_PLAY } from "../platforms";
 import { SiteHeader } from "../SiteHeader";
 import { AboutMothli, SiteFooter } from "../PublicPage";
 import type { Site } from "../site";
@@ -24,7 +24,7 @@ const FAQ: { question: string; answer: ReactNode }[] = [
   },
   {
     question: "Can I read on my phone?",
-    answer: <p>Yes. Get <a href={APP_STORE}>Mothli for iPhone and iPad</a> or read in a browser on any phone. {ANDROID_STATUS} Sign in with the same account to keep your place across devices.</p>,
+    answer: <p>Yes. Get Mothli for <a href={APP_STORE}>iPhone and iPad</a> or <a href={GOOGLE_PLAY}>Android</a>. You can also read in your browser. Sign in with the same account to keep your place across devices.</p>,
   },
   {
     question: "What happens if I cancel?",
@@ -98,13 +98,16 @@ export function Landing({ door, signIn, more, notes, site }: {
               </a>
             </div>
             <p id="welcome-door" className="lp-small">Free EPUB reader. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
-            <a href={APP_STORE} className="lp-mobile-link">
+            <div className="lp-mobile-links">
               <svg viewBox="0 0 20 24" width="17" height="20" aria-hidden="true">
                 <rect x="3" y="1.5" width="14" height="21" rx="3" />
                 <path d="M8 19.5h4" />
               </svg>
-              Get the iPhone &amp; iPad app <span aria-hidden="true">↗</span>
-            </a>
+              Get the app
+              <a href={APP_STORE}>iPhone &amp; iPad</a>
+              <span aria-hidden="true">·</span>
+              <a href={GOOGLE_PLAY}>Android</a>
+            </div>
           </div>
           <HeroDemo />
         </section>

@@ -6,7 +6,7 @@ import { describe, expect, test } from "vitest";
 import { axeAA } from "../../test-a11y";
 import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "../library/shelves";
-import { APPS_PATH, APP_STORE, ANDROID_STATUS } from "../platforms";
+import { APPS_PATH, APP_STORE, GOOGLE_PLAY } from "../platforms";
 import { PAGE_PATHS } from "../pages";
 import { GuidePage, SectionPage } from "./GuidePage";
 import { SECTION_PATHS, type Guide } from "./model";
@@ -159,18 +159,23 @@ describe("the guides written out", () => {
     }
   });
 
-  test("the app guide links to the live store and gives Android readers a working web route", () => {
+  test("the app guide links to both live stores and offers a web option", () => {
     const html = files[APPS_PATH.slice(1) + ".html"];
     const page = new DOMParser().parseFromString(html, "text/html");
-    expect(page.querySelector(".ra-store")?.getAttribute("href")).toBe(APP_STORE);
-    expect(page.querySelector(".ra-android a")?.getAttribute("href")).toBe("/");
-    expect(page.querySelector(".ra-android")?.textContent).toContain(ANDROID_STATUS);
+    for (const [store, platform] of [[APP_STORE, "ios"], [GOOGLE_PLAY, "android"]]) {
+      const badge = page.querySelector(`.ra-store[href="${store}"]`);
+      expect(badge?.querySelector(".ra-scan")?.getAttribute("src")).toBe(`/apps/${platform}-qr.png`);
+      expect(llmsText()).toContain(store);
+    }
+    expect(page.querySelector('.gd-body a[href="/"]')?.textContent).toContain("Open Mothli in your browser");
     expect(page.querySelector<HTMLMetaElement>('meta[name="apple-itunes-app"]')?.content).toBe("app-id=6842137341");
-    expect(llmsText()).toContain(APP_STORE);
     for (const [name, source] of Object.entries(files)) {
       expect(source, name).toContain(`href="${APPS_PATH}"`);
-      expect(source, name).not.toMatch(/No App Store or Google Play app|play\.google\.com\/store\/apps\/details\?id=com\.mothli/);
-      if (name.startsWith("compare/")) expect(source, name).toContain(`href="${APP_STORE}"`);
+      expect(source, name).not.toMatch(/No App Store or Google Play app|Android app is in review/);
+      if (name.startsWith("compare/")) {
+        expect(source, name).toContain(`href="${APP_STORE}"`);
+        expect(source, name).toContain(`href="${GOOGLE_PLAY}"`);
+      }
     }
   });
 

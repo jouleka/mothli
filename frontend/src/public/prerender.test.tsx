@@ -100,13 +100,16 @@ describe("the pages written out", () => {
         if (page === "front") {
           expect(document).toContain('name="apple-itunes-app" content="app-id=6842137341"');
           expect(document).toContain('"downloadUrl":"https://apps.apple.com/app/id6842137341"');
+          expect(document).toContain('"downloadUrl":"https://play.google.com/store/apps/details?id=com.mothli.app"');
+          expect(document).toContain('href="https://play.google.com/store/apps/details?id=com.mothli.app"');
+          expect(document).not.toContain("Android app is in review");
           expect(document).toContain('id="apps"');
           expect(document).toContain('<a href="/library">browse free classics</a>');
           expect(document).toContain('<a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a>');
         }
         // Structured data on the front page only, and never able to close its own element.
         const structured = [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
-        expect(structured.length, page).toBe(page === "front" ? 4 : 0);
+        expect(structured.length, page).toBe(page === "front" ? 5 : 0);
         for (const [, json] of structured) expect(() => JSON.parse(json)).not.toThrow();
         expect(document).toContain('<script type="module" crossorigin src="/assets/index-abc.js"></script>');
         expect(document.match(/<title>/g)).toHaveLength(1);

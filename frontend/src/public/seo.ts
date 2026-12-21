@@ -9,7 +9,7 @@
  * `MOTHLI_SITE_ORIGIN` at build time names another address (a test server); without it, the
  * public site. */
 
-import { APPLE_ID, APP_STORE, APPS_PATH } from "./platforms";
+import { APPLE_ID, APP_STORE, APPS_PATH, GOOGLE_PLAY } from "./platforms";
 
 const ENVIRONMENT = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env;
 
@@ -21,7 +21,7 @@ export const CARD_IMAGE = { path: "/mothli-card.png?v=2", width: 1200, height: 6
 
 /** The front page's description, as index.html has it, for the structured data and llms.txt. */
 export const FRONT_DESCRIPTION =
-  "Read EPUBs and free classics on iPhone, iPad and the web. Ask Mothli who’s who or catch up with an AI recap that stops at your bookmark.";
+  "Read EPUBs and free classics on iPhone, iPad, Android and the web. Ask Mothli who’s who or catch up with an AI recap that stops at your bookmark.";
 
 export const absolute = (path: string) => `${SITE_ORIGIN}${path === "/" ? "/" : path}`;
 
@@ -108,6 +108,18 @@ export function frontStructuredData(): unknown[] {
       downloadUrl: APP_STORE,
       url: absolute(APPS_PATH),
       screenshot: absolute("/apps/lib.webp"),
+      isAccessibleForFree: true,
+      publisher: { "@id": ORGANIZATION_ID },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "@id": absolute("/#android"),
+      name: SITE_NAME,
+      applicationCategory: "LifestyleApplication",
+      operatingSystem: "Android",
+      downloadUrl: GOOGLE_PLAY,
+      url: absolute(APPS_PATH),
       isAccessibleForFree: true,
       publisher: { "@id": ORGANIZATION_ID },
     },

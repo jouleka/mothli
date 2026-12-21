@@ -59,7 +59,7 @@ export const SECTION_DESCRIPTIONS: Record<Section, string> = {
   guides:
     "Guides to spoiler-free reading with Mothli: book recaps, character lists, reading EPUBs online and free classic books.",
   compare:
-    "Compare Mothli on iPhone, iPad and the web with Kindle, ChatGPT, BookPal and more. Check supported books, spoiler controls, devices and costs.",
+    "Compare Mothli on iPhone, iPad, Android and the web with Kindle, ChatGPT, BookPal and more. Check supported books, spoiler controls, devices and costs.",
 };
 
 export const PATH_PATTERN = /^\/(guides|compare)\/[a-z0-9]+(-[a-z0-9]+)*$/;
