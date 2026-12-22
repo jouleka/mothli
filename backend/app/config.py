@@ -335,6 +335,11 @@ class Settings(BaseSettings):
     # answer 404 and the home chat is given no imported books (``history_import``). Local mode
     # ignores it: its history is always there.
     hosted_history_import: bool = False
+    # ADR 0066: the free taste. A reader who never had a plan or a gift may open the cast, the
+    # cards and the story so far in one book, for its first three chapters. It pays for nothing:
+    # it shows what the warm-up above has built. Off, every route and the session answer as
+    # before it. Local mode ignores it.
+    hosted_free_taste: bool = False
     # ADR 0044 section 5: Mothli pays for story memory, recorded against the notes account and
     # never against a reader. Its day ceiling, for everyone (used where the notes account's
     # owner_limits row leaves its own day cap NULL, so a fresh deployment needs no step), and the

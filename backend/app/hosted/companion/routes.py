@@ -25,6 +25,11 @@ body runs. Reading is never gated: the read map, page reports (taken in every st
 read this", clearing a conversation, the profile and what Mothli remembers (the reader's own data,
 to read and to forget).
 
+The free taste (ADR 0066), while ``HOSTED_FREE_TASTE`` is on: the cast, a card, "Story so far",
+its progress and the reminder take their reader through ``_tasting`` or ``_writer_tasting``, which
+also let a new reader in for the one book they chose, up to ``through``, its third chapter. What
+they show is stored already: none of them calls a model or asks for background work.
+
 AI consent (ADR 0047, ``app.hosted.consent``) is checked by the same dependencies, before the plan:
 a reader refused for consent is answered ``403 ai_consent_required`` with the version to ask about,
 never ``402``, so nobody is asked to pay before being asked whether Mothli may send their reading
@@ -36,10 +41,12 @@ from __future__ import annotations
 
 import json
 import uuid
+from typing import Literal, NamedTuple
 
 import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.responses import StreamingResponse
+from pydantic import BaseModel
 
 from app.answer_passages import PassageRequest, SavedPassages, resolve, turn_passages
 from app.chapter_notes import VERSION, text_hash
@@ -86,7 +93,7 @@ from app.read_map import (
     turn_records,
     visible_turns,
 )
-from app.reader_place import skipped_before
+from app.reader_place import content_numbers, skipped_before
 from app.recollections import listed
 from app.atlas import AtlasRequest, CompletedThrough, PersonalRequest, atlas
 from app.story_index import (
@@ -99,6 +106,8 @@ from app.story_index import (
 from app.stream_conversation import stream_read_prefix
 
 router = APIRouter(prefix="/api/books/{book_id}", tags=["hosted-library"])
+
+TASTE_CHAPTERS = 3          # ADR 0066: counted as the reader's footer counts them
 
 
 def _recollector(request: Request, owner_id: OwnerId) -> RecollectQueue:
@@ -192,6 +201,46 @@ def _personal_writer(request: Request, owner_id: OwnerId = Depends(_writer_owner
                      session: AuthenticatedSession = Depends(_session)) -> OwnerId:
     """An overlay write may replace or delete private text. Closed on probation (ADR 0052)."""
     return _gate(request, owner_id, session)
+
+
+class _Admitted(NamedTuple):
+    """A reader let through to what the free taste also opens (ADR 0066): ``through`` is the last
+    chapter their taste shows, None for a paying reader."""
+
+    owner_id: OwnerId
+    through: int | None
+
+
+def _taste_gate(request: Request, owner_id: OwnerId, session: AuthenticatedSession) -> _Admitted:
+    """``_gate``, and past it also a new reader in the book of their free taste."""
+    _consented(request, owner_id, session)
+    standing = _standing(request, owner_id)
+    if standing["state"] == "paying":
+        return _Admitted(owner_id, None)
+    if standing["state"] == "new" and request.app.state.settings.hosted_free_taste:
+        taste = _held_taste(request, owner_id)
+        if taste["book_id"] == request.path_params["book_id"]:
+            return _Admitted(owner_id, taste["through"])
+    raise gate.refusal(standing["why"])
+
+
+def _held_taste(request: Request, owner_id: OwnerId) -> dict:
+    try:
+        return gate.taste(request.app.state.companion_dsn, owner_id)
+    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+
+
+def _tasting(request: Request, owner_id: OwnerId = Depends(_owner),
+             session: AuthenticatedSession = Depends(_session)) -> _Admitted:
+    """As ``_mothli``, for a route the free taste also opens."""
+    return _taste_gate(request, owner_id, session)
+
+
+def _writer_tasting(request: Request, owner_id: OwnerId = Depends(_probation_open_writer_owner),
+                    session: AuthenticatedSession = Depends(_session)) -> _Admitted:
+    """As ``_writer_mothli``, for a route the free taste also opens."""
+    return _taste_gate(request, owner_id, session)
 
 
 def _story_memory(request: Request, owner_id: OwnerId, book: str) -> None:
@@ -461,7 +510,7 @@ def _place(state) -> int:
     return min(state["bookmark"], state["finished_through"])
 
 
-def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False):
+def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False, through=None):
     """The local views' route-boundary prologue (``_effective``) over the hosted adapters: a book
     of this reader's, its source checked against its story memory, then the place, how much
     memory is complete and how building it goes. ``(state, memory, place, durable, job)``.
@@ -472,7 +521,10 @@ def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False
     nothing was extracted from. How building goes (``job``) is told only while the reader has
     finished chapters the door does not hand them yet: that is the only time it can matter to
     them, and at any other time it would differ between the first reader of a file and a later
-    one (the first's run is building the next chapter, a later one's has nothing to build)."""
+    one (the first's run is building the next chapter, a later one's has nothing to build).
+
+    ``through`` is the last chapter a free taste shows (ADR 0066): the place and the memory both
+    end there, and stopped work, which only a paying reader may resume, is ``unavailable``."""
     store = HostedBookStore(request.app.state.companion_dsn, owner_id)
     catalog, source, settings = _bound(request, owner_id, store=store)
     try:
@@ -481,7 +533,10 @@ def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False
         with store.book(book) as mem:
             durable = mem.completion_frontier(manifest["atoms"])
         place = _place(state)
+        if through is not None:
+            place, durable = min(place, through), min(durable, through)
         state["incarnation"] = _book["incarnation"]
+        state["numbers"] = content_numbers(manifest)
         job = store.memory_job(book, details=details) if durable < place else None
         if details and durable < place:
             if not settings.hosted_story_memory:
@@ -490,6 +545,8 @@ def _remembered(request: Request, owner_id: OwnerId, book: str, *, details=False
                 job = "open"
             elif job is None:
                 job = "interrupted"
+            if through is not None and job in ("interrupted", "paused"):
+                job = "unavailable"
     except (CompanionDatabaseBusy, StoryMemoryUnavailable) as exc:
         raise HTTPException(503, "the reading service is busy; try again shortly") from exc
     except LookupError as exc:
@@ -511,10 +568,11 @@ def story_graph(book_id: uuid.UUID, request: Request, bookmark: int | None = _BO
 
 @router.get("/character/{entity_id}")
 def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
-                    bookmark: int | None = _BOOKMARK, owner_id: OwnerId = Depends(_mothli)):
+                    bookmark: int | None = _BOOKMARK, reader: _Admitted = Depends(_tasting)):
     """One person's card: the local ``/character/{id}``. A person not met yet, a malformed id
     and an id of no one are the same 404."""
-    _state, memory, place, durable, _job = _remembered(request, owner_id, str(book_id))
+    _state, memory, place, durable, _job = _remembered(request, reader.owner_id, str(book_id),
+                                                       through=reader.through)
     try:
         person = str(uuid.UUID(entity_id))
     except ValueError:
@@ -530,8 +588,12 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
 
 @router.post("/reminder")
 def book_reminder(book_id: uuid.UUID, body: ReadAnchor | CompletedThrough, request: Request,
-                  response: Response, owner_id: OwnerId = Depends(_writer_mothli)):
+                  response: Response, reader: _Admitted = Depends(_writer_tasting)):
     response.headers["Cache-Control"] = "private, no-store"
+    owner_id, through = reader
+    if through is not None and through < (
+            body.atom if isinstance(body, ReadAnchor) else body.bookmark):
+        body = CompletedThrough(position_epoch=body.position_epoch, bookmark=through)
     book = str(book_id)
     store = HostedBookStore(request.app.state.companion_dsn, owner_id)
     catalog, source, settings = _bound(request, owner_id, AtlasCatalog, store=store)
@@ -608,9 +670,10 @@ def personal_atlas(book_id: uuid.UUID, body: PersonalRequest, request: Request,
 
 @router.get("/entities")
 def story_entities(book_id: uuid.UUID, request: Request, bookmark: int | None = _BOOKMARK,
-                   owner_id: OwnerId = Depends(_mothli)):
+                   reader: _Admitted = Depends(_tasting)):
     """The people, places, groups and things met so far: the local ``/entities``."""
-    _state, memory, place, durable, _job = _remembered(request, owner_id, str(book_id))
+    _state, memory, place, durable, _job = _remembered(request, reader.owner_id, str(book_id),
+                                                       through=reader.through)
     eff = clamp(bookmark, place, durable)
     result = entities_payload(memory, eff)
     if memory.view(eff).unremembered():
@@ -715,29 +778,33 @@ def _gap_notes(request, owner_id, book, state, gaps, *, resume=None):
 
 @router.get("/notes")
 def story_notes(book_id: uuid.UUID, request: Request, bookmark: int | None = _BOOKMARK,
-                owner_id: OwnerId = Depends(_mothli)):
+                reader: _Admitted = Depends(_tasting)):
     """The story so far, chapter by chapter: the local ``/notes``. A chapter Mothli could not
     make notes on (ADR 0042 section 2) is marked ``unremembered``, so the panel says so in
     place of its empty summary; local mode never keeps such a chapter."""
-    _state, memory, place, durable, _job = _remembered(request, owner_id, str(book_id))
+    _state, memory, place, durable, _job = _remembered(request, reader.owner_id, str(book_id),
+                                                       through=reader.through)
     eff = clamp(bookmark, place, durable)
     notes = notes_payload(memory, eff)
     unremembered = set(memory.view(eff).unremembered())
-    supplements = _gap_notes(request, owner_id, str(book_id), _state, unremembered)
+    supplements = _gap_notes(request, reader.owner_id, str(book_id), _state, unremembered)
     for chapter in notes["chapters"]:
         if chapter["revealed_at"] in unremembered:
             chapter["unremembered"] = True
             chapter.update(supplements[chapter["revealed_at"]])
+            if reader.through is not None and chapter["recovery"] == "available":
+                chapter["recovery"] = "unavailable"    # asking for a recap is paid for (ADR 0066)
     return notes
 
 
 @router.get("/ingest")
-def story_progress(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_mothli),
+def story_progress(book_id: uuid.UUID, request: Request, reader: _Admitted = Depends(_tasting),
                    details: bool = False):
     """How many chapters' story memory is complete, and whether more is on its way (``running``)
     or waits for the next UTC day (``waiting``), told only while the reader has finished chapters
     whose notes they are not handed yet (``_remembered``): the local ``/ingest``."""
-    state, _, _, durable, job = _remembered(request, owner_id, str(book_id), details=details)
+    state, _, _, durable, job = _remembered(request, reader.owner_id, str(book_id),
+                                               details=details, through=reader.through)
     progress = ingest_payload(state["ingest_progress"], durable,
                               {"status": job or "idle", "flags": [], "error": None})
     if details and job:
@@ -752,6 +819,67 @@ def story_progress(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Dep
             "unavailable": "I can’t add more notes for this book right now.",
         }[job]
     return progress
+
+
+class Taste(BaseModel):
+    """The free taste in this book (ADR 0066): ``open`` when it is running here or there is
+    something to show, ``read`` before a first chapter is read, ``waiting`` while the notes are
+    being made, ``unavailable`` when there are none and none are coming. ``book_id`` and
+    ``through`` are None until the reader has chosen."""
+
+    status: Literal["open", "read", "waiting", "unavailable"]
+    book_id: str | None
+    through: int | None
+
+
+def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, book: str,
+           *, start=False) -> dict:
+    """Whether the reader may have their free taste in this book, and, with ``start``, choosing
+    it while the answer is ``open``: a book with nothing to show never uses the taste up."""
+    if not request.app.state.settings.hosted_free_taste:
+        raise HTTPException(404, "the free taste is not enabled")
+    _consented(request, owner_id, session)
+    standing = _standing(request, owner_id)
+    if standing["state"] == "paying":
+        raise HTTPException(404, "the free taste is for readers without a plan")
+    held = _held_taste(request, owner_id)
+    if standing["state"] != "new" or held["book_id"] not in (None, book):
+        raise gate.refusal(standing["why"])
+    if held["book_id"] is not None:
+        return {"status": "open", **held}
+    state, memory, place, durable, job = _remembered(request, owner_id, book, details=True)
+    counted = list(state["numbers"])[:TASTE_CHAPTERS]
+    shown = min(place, durable)
+    if {n for n in counted if n <= shown} - set(memory.view(shown).unremembered()):
+        status = "open"
+    elif counted and (counted[0] > place or job == "open"):
+        status = "read"
+    elif job in ("queued", "running", "retrying", "waiting"):
+        status = "waiting"
+    else:
+        status = "unavailable"
+    if start and status == "open":
+        try:
+            held = gate.start_taste(request.app.state.companion_dsn, owner_id, book, counted[-1])
+        except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+            raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+        if held["book_id"] != book:            # another device chose another book first
+            raise gate.refusal(standing["why"])
+    return {"status": status, **held}
+
+
+@router.get("/taste", response_model=Taste)
+def free_taste(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_owner),
+               session: AuthenticatedSession = Depends(_session)):
+    return _taste(request, owner_id, session, str(book_id))
+
+
+@router.post("/taste", response_model=Taste)
+def start_free_taste(book_id: uuid.UUID, request: Request,
+                     owner_id: OwnerId = Depends(_writer_owner),
+                     session: AuthenticatedSession = Depends(_session)):
+    """The reader's own word that this is the book. It cannot be moved. Closed on probation."""
+    return _taste(request, owner_id, session, str(book_id), start=True)
 
 
 @router.post("/ingest/retry")

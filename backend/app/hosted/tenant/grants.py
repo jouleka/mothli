@@ -44,6 +44,8 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "series": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
     "series_books": frozenset({"SELECT", "INSERT", "DELETE"}),
     "series_links": frozenset({"SELECT", "INSERT", "DELETE"}),
+    # ADR 0066 (migration 0066): the one book of the reader's free taste. Chosen once, never moved.
+    "reader_tastes": frozenset({"SELECT", "INSERT"}),
     # ADR 0041 part 7: what Mothli remembers about the reader (migration 0022). Recollect jobs
     # are inserted through the existing grant on ``jobs``.
     "recollections": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),

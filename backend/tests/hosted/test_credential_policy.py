@@ -162,6 +162,8 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/books/{book_id}/notes"): READ,
     ("GET", "/api/books/{book_id}/ingest"): READ,
     ("POST", "/api/books/{book_id}/ingest/retry"): WRITE,
+    ("GET", "/api/books/{book_id}/taste"): READ,
+    ("POST", "/api/books/{book_id}/taste"): WRITE,
     ("POST", "/api/reader/ask/stream"): WRITE,
     ("GET", "/api/reader/conversation"): READ,
     ("DELETE", "/api/reader/conversation"): WRITE,

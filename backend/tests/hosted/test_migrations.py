@@ -141,6 +141,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "series",
         "series_books",
         "series_links",
+        "reader_tastes",
         "chapter_notes",
         "recollections",
         "recollection_cursors",
