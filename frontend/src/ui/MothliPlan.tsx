@@ -12,6 +12,7 @@
 import { type RefObject, useEffect, useRef, useState } from "react";
 import { api } from "../api";
 import { PLAN_TITLE_NEW, PlanSheet } from "../shelf/PlanSheet";
+import { aiConsentNeeded } from "./aiConsent";
 import { Button } from "./Button";
 import { Moth } from "./Moth";
 import { MothliConsent } from "./MothliConsent";
@@ -19,8 +20,10 @@ import {
   mothliClosed,
   type MothliStanding,
   noteMothliJoined,
+  noteTaste,
   setMothliStanding,
   useAiConsentNeed,
+  useTaste,
 } from "./mothliStanding";
 import "./mothli-plan.css";
 
@@ -28,6 +31,19 @@ export const INVITATIONS: Record<"new" | "plan", string> = {
   new: "Hi, I’m Mothli! I’d love to read along with you. I only know the pages you’ve read, so no spoilers, promise. Join me on the plan and you can ask me anything. Your books, your place and your highlights stay free, always.",
   plan: "Your plan has ended, so I’m taking a little rest. Your books, your place and your highlights stay right here, free, always. Come back any time and we’ll pick up right where we left off.",
 };
+/** The free taste (ADR 0066): the first three chapters' cast and story in one book, before the plan. */
+export const TASTE = {
+  open: "The first three chapters are on me: who’s who, and the story so far. It’s free, in one book. Shall it be this one?",
+  read: "Read your first chapter and I’ll show you who’s who, free.",
+  waiting: "I’m still gathering my notes on these chapters. Have another look in a little while.",
+  elsewhere: "Your free look was in another of your books. Join me on the plan and I’ll read this one with you too.",
+  failed: "That didn’t go through. Try again in a moment.",
+};
+export const TASTE_YES = "Yes, this book";
+export const TASTE_DOOR = "See who’s who, free";
+/** Under the cast and the story once the reader has finished the last chapter of it. */
+export const tasteEnd = (chapter: string | null) =>
+  `That’s the free part of this book${chapter ? `, up to the end of ${chapter}` : ""}. Join me on the plan and I’ll keep up with you to the last page.`;
 /** The invitation under a question the reader asked anyway: their book, by name, and their place
  * in it (the chapter they are in, as the footer names it), never anything past it. At home there
  * is no one book, so neither is named. */
@@ -96,13 +112,51 @@ export function usePlanSheet(onDeclined?: () => void) {
 /** The words take focus, so a screen reader reads them, when they replace content that held
  * focus (`replaced`) or when focus is outside `scope` (a dialog panel that just opened); never
  * from elsewhere on the page, nor on a page just loaded. */
-function useReadOut(textRef: RefObject<HTMLElement>, replaced: boolean, scope?: RefObject<HTMLElement>) {
+function useReadOut(textRef: RefObject<HTMLElement>, replaced: boolean, scope?: RefObject<HTMLElement>, waiting = false) {
   useEffect(() => {
+    if (waiting) return;
     const active = document.activeElement;
     const lost = !active || active === document.body;
     if ((replaced && lost) || (scope?.current && !scope.current.contains(active)))
       textRef.current?.focus({ preventScroll: true });
-  }, []);
+  }, [waiting]);
+}
+
+/** What the free taste says in this book: its status from the server while the reader has not
+ * chosen, asked again when `at` (their place) changes; null where there is nothing to say, and
+ * today's invitation stands; undefined until the server has answered. */
+function useTasteOffer(bookId: string | undefined, at: number | undefined) {
+  const taste = useTaste(bookId);
+  const [offer, setOffer] = useState<"open" | "read" | "waiting" | null>();
+  useEffect(() => {
+    if (!bookId || taste !== "offer") return;
+    let live = true;
+    api.taste(bookId)
+      .then((found) => {
+        if (!live) return;
+        if (found.book_id) noteTaste(found);
+        else setOffer(found.status === "unavailable" ? null : found.status);
+      })
+      .catch(() => live && setOffer(null));
+    return () => {
+      live = false;
+    };
+  }, [bookId, taste, at]);
+  return taste === "offer" ? offer : taste === "elsewhere" ? taste : null;
+}
+
+/** Under the cast and the story of the free taste, once its last chapter is finished. */
+export function TasteEnd({ chapter }: { chapter: string | null }) {
+  const { buttonRef, open, sheet } = usePlanSheet();
+  return (
+    <div className="memory-state mothli-invite">
+      <p className="lp-voice">{tasteEnd(chapter)}</p>
+      <div>
+        <Button ref={buttonRef} variant="primary" aria-haspopup="dialog" onClick={open}>{START_TALKING}</Button>
+      </div>
+      {sheet}
+    </div>
+  );
 }
 
 /** In place of a panel's content for a reader who does not pay. */
@@ -111,8 +165,16 @@ export function MothliInvitation({
   home = false,
   scope,
   replaced = true,
+  bookId,
+  at,
+  onTaste,
 }: {
   why: MothliStanding["why"];
+  /** The book, where the free taste may be offered in it, and the reader's place in it. */
+  bookId?: string;
+  at?: number;
+  /** In the chat: opens the cast, where the free taste is. */
+  onTaste?: () => void;
   /** The home chat's handwriting rather than a panel's. */
   home?: boolean;
   scope?: RefObject<HTMLElement>;
@@ -120,23 +182,49 @@ export function MothliInvitation({
 }) {
   const textRef = useRef<HTMLParagraphElement>(null);
   const { buttonRef, open, sheet } = usePlanSheet();
-  useReadOut(textRef, replaced, scope);
+  const taste = useTaste(bookId);
+  const offer = useTasteOffer(bookId, at);
+  const [choosing, setChoosing] = useState(false);
+  const [failed, setFailed] = useState(false);
+  // The chat keeps today's words; the cast and the story wait for the ones to say.
+  const waiting = !onTaste && offer === undefined;
+  useReadOut(textRef, replaced, scope, waiting);
   // The server asks about AI companies before the plan (ADR 0047): so does every panel.
   const consentNeed = useAiConsentNeed();
   if (consentNeed) return <MothliConsent need={consentNeed} home={home} />;
 
   const ended = why === "plan";
+  if (waiting)
+    return <div className="memory-state mothli-invite"><Moth mood="thinking" size={64} /></div>;
+  // The panel comes back in its place when the server has fixed the book.
+  const choose = async () => {
+    if (!bookId || choosing) return;
+    setChoosing(true);
+    setFailed(false);
+    try {
+      noteTaste(await api.taste(bookId, true));
+    } catch {
+      setFailed(!aiConsentNeeded());        // refused for that, the consent step is here instead
+    } finally {
+      setChoosing(false);
+    }
+  };
+  const asking = !onTaste && offer === "open";
   return (
     <div className={home ? "ml-hc-hello mothli-invite mothli-invite--home" : "memory-state mothli-invite"}>
       {!home && <Moth mood={ended ? "sleepy" : "curious"} size={64} />}
       <p ref={textRef} tabIndex={-1} className={home ? "ml-hc-hand" : "lp-voice"}>
-        {INVITATIONS[ended ? "plan" : "new"]}
+        {!onTaste && offer ? TASTE[offer] : INVITATIONS[ended ? "plan" : "new"]}
       </p>
+      {failed && <p role="alert">{TASTE.failed}</p>}
+      {asking && <div><Button variant="primary" disabled={choosing} onClick={() => void choose()}>{TASTE_YES}</Button></div>}
       <div>
-        <Button ref={buttonRef} variant="primary" aria-haspopup="dialog" onClick={open}>
+        <Button ref={buttonRef} variant={asking ? "secondary" : "primary"} aria-haspopup="dialog" onClick={open}>
           {ended ? KEEP_TALKING : START_TALKING}
         </Button>
       </div>
+      {onTaste && (offer === "open" || typeof taste === "number") &&
+        <div><Button variant="secondary" onClick={onTaste}>{TASTE_DOOR}</Button></div>}
       <a href="/?sample=pride" target="_blank" rel="noopener">Try a sample book <span className="sr-only">(opens in a new tab)</span>↗</a>
       {sheet}
     </div>

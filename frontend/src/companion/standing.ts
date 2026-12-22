@@ -12,6 +12,9 @@
 export type MothliStanding = {
   state: "new" | "paying" | "ended";
   why: "plan" | null;
+  /** The free taste (ADR 0066), told only to a new reader while the server has it on: the one
+   * book they chose and the last chapter it shows, both null until they choose. */
+  taste?: { book_id: string | null; through: number | null };
 };
 
 /** The code every gated route answers a reader who does not pay with. */
@@ -23,14 +26,31 @@ export const AI_CONSENT_REQUIRED = "ai_consent_required";
 
 const STATES = new Set(["new", "paying", "ended"]);
 
+function tasteOf(value: unknown): MothliStanding["taste"] {
+  if (!value || typeof value !== "object") return undefined;
+  const { book_id, through } = value as Record<string, unknown>;
+  return typeof book_id === "string" && typeof through === "number"
+    ? { book_id, through } : { book_id: null, through: null };
+}
+
 const whyOf = (value: unknown): MothliStanding["why"] => (value === "plan" ? "plan" : null);
 
 /** The server's object, checked; anything else is "nothing told". */
 export function standingOf(value: unknown): MothliStanding | null {
   if (!value || typeof value !== "object") return null;
-  const { state, why } = value as Record<string, unknown>;
+  const { state, why, taste } = value as Record<string, unknown>;
   if (typeof state !== "string" || !STATES.has(state)) return null;
-  return { state: state as MothliStanding["state"], why: state === "ended" ? whyOf(why) : null };
+  const offered = state === "new" ? tasteOf(taste) : undefined;
+  return { state: state as MothliStanding["state"], why: state === "ended" ? whyOf(why) : null,
+    ...(offered && { taste: offered }) };
+}
+
+/** The free taste in one book: the last chapter it shows when it is running here, `offer` before
+ * the reader has chosen a book, `elsewhere` when they chose another; null when there is none. */
+export function tasteIn(standing: MothliStanding | null, bookId: string): number | "offer" | "elsewhere" | null {
+  const taste = standing?.taste;
+  if (!taste) return null;
+  return taste.book_id === null ? "offer" : taste.book_id === bookId ? taste.through : "elsewhere";
 }
 
 /** Whether Mothli is closed to the reader in this state (new or ended): the invitation stands in
@@ -43,8 +63,9 @@ export type StandingStore = {
   set: (next: unknown) => void;
   get: () => MothliStanding | null;
   /** The server refused a Mothli route with `mothli_plan`: why `plan` is a reader whose plan or
-   * gift stopped, anything else one who has never had either. */
-  notePlan: (why: unknown) => void;
+   * gift stopped, anything else one who has never had either. `book` is the book asked about: a
+   * refusal in the book of the free taste means the taste is over. */
+  notePlan: (why: unknown, book?: string | null) => void;
   /** The plan sheet says the reader is on the plan. */
   noteJoined: () => void;
   /** Whether Mothli is closed to the reader now (new or ended). */
@@ -63,9 +84,10 @@ export function createStandingStore(): StandingStore {
       tell();
     },
     get: () => standing,
-    notePlan: (why) => {
+    notePlan: (why, book) => {
       const next: MothliStanding = whyOf(why) === "plan" ? { state: "ended", why: "plan" } : { state: "new", why: null };
-      if (standing?.state === next.state && standing.why === next.why) return;
+      const over = !!book && standing?.taste?.book_id === book;
+      if (standing?.state === next.state && standing.why === next.why && !over) return;
       standing = next;
       tell();
     },

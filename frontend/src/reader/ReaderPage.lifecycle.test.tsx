@@ -1347,6 +1347,24 @@ describe("hosted mode: a return after a gap", () => {
     expect(screen.queryByRole("region", { name: "Welcome back" })).toBeNull();
     for (const [name, call] of Object.entries(asked)) expect(call, name).not.toHaveBeenCalled();
   });
+
+  // ADR 0066. Catches: names in the page, or "Catch me up", missing inside the free taste; or
+  // "Catch me up" offered past its last chapter, where it would tell an old chapter as the last.
+  test.each([[2, true], [1, false]])("the free taste through chapter %i, in chapter 2", async (through, back) => {
+    const graph = vi.fn().mockResolvedValue({ as_of_chapter: 1, characters: [], relationships: [] });
+    Object.assign(extra, { graph });
+    mocks.position.mockResolvedValue({ bookmark: 1, cfi: "1:start", position_epoch: 0, read_gap_seconds: 604800 });
+    setMothliStanding({ state: "new", why: null, taste: { book_id: "b", through } });
+    render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+    await waitFor(() => expect(graph).toHaveBeenCalledWith("b", 1));
+    if (back) {
+      const note = await screen.findByRole("region", { name: "Welcome back" });
+      expect(within(note).getByRole("button", { name: "Catch me up" })).toBeTruthy();
+    } else {
+      await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+      expect(screen.queryByRole("region", { name: "Welcome back" })).toBeNull();
+    }
+  });
 });
 
 describe("hosted mode: the end of a book", () => {
