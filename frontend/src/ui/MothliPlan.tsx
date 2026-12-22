@@ -11,6 +11,7 @@
  * No number of replies, no counter, no countdown, no price, never "unlimited". */
 import { type RefObject, useEffect, useRef, useState } from "react";
 import { api, ApiError } from "../api";
+import { TASTE, TASTE_DOOR, TASTE_YES, tasteEnd } from "../companion/lines";
 import { PLAN_TITLE_NEW, PlanSheet } from "../shelf/PlanSheet";
 import { aiConsentNeeded } from "./aiConsent";
 import { Button } from "./Button";
@@ -27,23 +28,12 @@ import {
 } from "./mothliStanding";
 import "./mothli-plan.css";
 
+export { TASTE, TASTE_DOOR, TASTE_YES, tasteEnd };
+
 export const INVITATIONS: Record<"new" | "plan", string> = {
   new: "Hi, I’m Mothli! I’d love to read along with you. I only know the pages you’ve read, so no spoilers, promise. Join me on the plan and you can ask me anything. Your books, your place and your highlights stay free, always.",
   plan: "Your plan has ended, so I’m taking a little rest. Your books, your place and your highlights stay right here, free, always. Come back any time and we’ll pick up right where we left off.",
 };
-/** The free taste (ADR 0066): the first three chapters' cast and story in one book, before the plan. */
-export const TASTE = {
-  open: "The first three chapters are on me: who’s who, and the story so far. It’s free, in one book. Shall it be this one?",
-  read: "Read your first chapter and I’ll show you who’s who, free.",
-  waiting: "I’m still gathering my notes on these chapters. Have another look in a little while.",
-  elsewhere: "Your free look was in another of your books. Join me on the plan and I’ll read this one with you too.",
-  failed: "That didn’t go through. Try again in a moment.",
-};
-export const TASTE_YES = "Yes, this book";
-export const TASTE_DOOR = "See who’s who, free";
-/** Under the cast and the story once the reader has finished the last chapter of it. */
-export const tasteEnd = (chapter: string | null) =>
-  `That’s the free part of this book${chapter ? `, up to the end of ${chapter}` : ""}. Join me on the plan and I’ll keep up with you to the last page.`;
 /** The invitation under a question the reader asked anyway: their book, by name, and their place
  * in it (the chapter they are in, as the footer names it), never anything past it. At home there
  * is no one book, so neither is named. */

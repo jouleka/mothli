@@ -5,11 +5,13 @@
 export type Sense = { word: string; part: "n" | "v" | "a" | "r"; text: string };
 /** Written by backend/scripts/build_dictionary.py. */
 type Entry = [part: Sense["part"], weight: number, text: string][];
-type DictionaryFile = { words: Record<string, Entry>; forms: Record<string, [word: string, part: Sense["part"]][]> };
+export type DictionaryFile = { words: Record<string, Entry>; forms: Record<string, [word: string, part: Sense["part"]][]> };
 
 /** Other languages and new data go in folders of their own: browsers keep these files for a year. */
 const FOLDER = "/assets/dictionary/en-1/";
 export const DICTIONARY_LICENSE = `${FOLDER}LICENSE.txt`;
+export const DICTIONARY_NAME = "WordNet";
+export const PARTS: Record<Sense["part"], string> = { n: "noun", v: "verb", a: "adjective", r: "adverb" };
 const SENSES = 3;
 /** Characters of meaning in all, about six lines on a phone. The first is always shown whole, and
  * one that would go past this is left out, not cut. */
@@ -39,20 +41,21 @@ function cutShort(picked: string, bare: string) {
   return /^['’]/.test(after) ? !/['‘]$/.test(before) && !/s$/i.test(bare) : /['’]$/.test(before);
 }
 
-async function load(name: string): Promise<DictionaryFile> {
-  const response = await fetch(`${FOLDER}${name}.json`, { credentials: "omit", referrerPolicy: "no-referrer" });
+async function load(path: string): Promise<DictionaryFile> {
+  const response = await fetch(path, { credentials: "omit", referrerPolicy: "no-referrer" });
   if (!response.ok) throw new Error("no dictionary");
   return response.json();
 }
 
 /** The one to three commonest meanings of a single English word; none for anything else, a word
- * not known, or a file that did not arrive. `language` is the book's own, "und" when it says none. */
-export async function lookUp(picked: string, language = "und"): Promise<Sense[]> {
+ * not known, or a file that did not arrive. `language` is the book's own, "und" when it says none.
+ * `read` fetches one of the site's files by its path; the apps pass their own. */
+export async function lookUp(picked: string, language = "und", read = load): Promise<Sense[]> {
   const bare = bareText(picked);
   const word = withoutPossessive(bare).replace(/’/g, "'").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
   // "Miss" with a capital is a title.
   if (bare === "Miss" || !/^(en|eng|und)?(-|$)/i.test(language) || !/^[a-z][a-z'-]{1,39}$/.test(word) || cutShort(picked, bare)) return [];
-  const file = await load(word.slice(0, 2).replace(/[^a-z]/g, "_")).catch(() => null);
+  const file = await read(`${FOLDER}${word.slice(0, 2).replace(/[^a-z]/g, "_")}.json`).catch(() => null);
   if (!file) return [];
   const senses = (base: string, parts = "nvar") => Object.hasOwn(file.words, base)
     ? file.words[base].filter(([part]) => parts.includes(part)).map(([part, weight, text]) => ({ word: base, part, weight, text }))

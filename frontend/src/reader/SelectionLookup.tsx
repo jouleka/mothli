@@ -2,11 +2,10 @@
  * else what the picked word means (ADR 0067). Nothing at all when there is neither. */
 import { useEffect, useMemo, useState } from "react";
 import type { GraphNode } from "../api";
+import { nameQuestion } from "../companion/lines";
 import { entityNamed } from "../companion/storySearch";
-import { bareText, DICTIONARY_LICENSE, lookUp, type Sense, withoutPossessive } from "./dictionary";
+import { bareText, DICTIONARY_LICENSE, DICTIONARY_NAME, lookUp, PARTS, type Sense, withoutPossessive } from "./dictionary";
 import type { TapRect } from "./nameTaps";
-
-const PARTS: Record<Sense["part"], string> = { n: "noun", v: "verb", a: "adjective", r: "adverb" };
 
 /** Give it the picked text as its `key`: one word's meaning is never shown for the next. */
 export function SelectionLookup({ text, language, cast, onName }: {
@@ -39,7 +38,7 @@ export function SelectionLookup({ text, language, cast, onName }: {
   if (person) return (
     <button type="button" className="selection-name"
       onClick={(event) => onName(person, name, event.currentTarget.getBoundingClientRect())}>
-      {!person.type || person.type === "character" ? `Who is ${name}?` : `About ${name}`}
+      {nameQuestion(name, person.type)}
     </button>
   );
   if (!senses.length) return null;
@@ -53,7 +52,7 @@ export function SelectionLookup({ text, language, cast, onName }: {
           </li>
         ))}
       </ul>
-      <a href={DICTIONARY_LICENSE} target="_blank" rel="noreferrer">WordNet</a>
+      <a href={DICTIONARY_LICENSE} target="_blank" rel="noreferrer">{DICTIONARY_NAME}</a>
     </div>
   );
 }
