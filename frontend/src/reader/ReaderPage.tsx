@@ -25,6 +25,9 @@ import { crossedMilestone, milestoneLine, readingStreak, recordReadingDay, strea
 import { useCycle } from "../ui/useCycle";
 import { Moth } from "../ui/Moth";
 import { mothliClosed, mothliStanding, useMothliClosed, useMothliStanding, useTaste } from "../ui/mothliStanding";
+import { firstNotes, namesOnPage, noteFirst, useFirstNotes } from "../ui/firstSession";
+import { DOUBLE_CLICK_A_WORD, HOLD_A_WORD, TASTE_DOOR, tasteAsk } from "../companion/lines";
+import { canLookUp } from "./dictionary";
 import { finishedTheBook, leaveBookEndNote } from "./bookEndNote";
 import "./reader.css";
 import "./panels.css";
@@ -93,6 +96,8 @@ export function bookFileName(title: string): string {
 
 /** Mothli's offer at the end of the note after a chapter. */
 const NOTICED = " Want to hear what I noticed?";
+/** How many chapters the free taste shows (the server's own `TASTE_CHAPTERS`, ADR 0066). */
+const TASTE_CHAPTERS = 3;
 
 /** The corner note as shown: for a reader without the plan (new, or ended), its first part
  * ("That’s Chapter 3 done!", and a milestone) without the offer, its button or its people. */
@@ -280,13 +285,7 @@ export function ReaderPage({
   // Keys pressed while focus is inside the book page arrive here, since the page is an iframe.
   const shortcutRef = useRef<(event: KeyboardEvent) => void>(() => {});
   // A per-device choice, like the theme: some readers want the page completely plain.
-  const [nameTapsOn, setNameTapsOn] = useState(() => {
-    try {
-      return localStorage.getItem("mothli.nameTaps") !== "off";
-    } catch {
-      return true;
-    }
-  });
+  const [nameTapsOn, setNameTapsOn] = useState(namesOnPage);
   const changeNameTaps = (on: boolean) => {
     setNameTapsOn(on);
     if (!on) setNameCard(null);
@@ -330,8 +329,12 @@ export function ReaderPage({
       keepSourceFile: (file) => { sourceFile.current = file as File; },
       setTitle, setManifest, setPos, setReadFrontier, setSyncState, setPreferences, setPreferenceStatus,
       setMarks, setMarksStatus, setToc, setCurrentAtom, setCurrentAnchor, setMinutesLeft, setFinishCandidate,
-      setHistoryState, setPendingJump, setSelection: setReaderSelection, setNameCard, setMapped, setReadShare,
+      setHistoryState, setPendingJump, setSelection: setReaderSelection, setMapped, setReadShare,
       setReadOffer, setAskStart,
+      setNameCard: (card) => {
+        setNameCard(card);
+        if (card) noteFirst("done:name");
+      },
       reopen: () => setLoadAttempt((attempt) => attempt + 1),
       readingDay: () => setStreak(recordReadingDay()),
       readChanged: () => setReadVersion((version) => version + 1),
@@ -500,15 +503,13 @@ export function ReaderPage({
 
   const clearReaderSelection = useCallback(() => session.clearSelection(), [session]);
 
-  const saveHighlight = useCallback(
-    (color: HighlightMark["color"]) => session.saveHighlight(readerSelection, color),
-    [readerSelection, session],
-  );
-
-  const saveAnnotation = useCallback(
-    (body: string) => session.saveAnnotation(readerSelection, body),
-    [readerSelection, session],
-  );
+  const saveLine = async (save: () => Promise<void>) => {
+    const before = readingState.marks.length;
+    await save();
+    if (readingState.marks.length > before) noteFirst("done:line");
+  };
+  const saveHighlight = (color: HighlightMark["color"]) => saveLine(() => session.saveHighlight(readerSelection, color));
+  const saveAnnotation = (body: string) => saveLine(() => session.saveAnnotation(readerSelection, body));
 
   const saveBookmark = useCallback(
     (label: string) => session.saveBookmark(currentAnchor, label),
@@ -610,11 +611,28 @@ export function ReaderPage({
     // Milestones in the book's own chapters, as the footer counts them.
     const mark = crossedMilestone(chaptersFinished(manifest.atoms, previous ?? 0),
       chaptersFinished(manifest.atoms, bookmark), chapterCount(manifest.atoms));
-    pushNote({
+    const done: CornerNote = {
       id: noteId,
       text: `${mark ? `${milestoneLine(mark, title || "this book")} ` : ""}That’s ${chapterTitle} done!${NOTICED}`,
       action: tellMe,
-    });
+    };
+    // Once in a book, at the end of one of the free taste's chapters, while the server says it can
+    // be had here (ADR 0069): who's who, in place of the usual note. Asked only of a reader who has
+    // not chosen a book yet; the choice itself is made in the cast, never here.
+    if (taste === "offer" && !firstNotes().has(`taste:${bookId}`) &&
+        chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
+      void api.taste(bookId).then((found) => found.status === "open" && !found.book_id, () => false).then((open) => {
+        if (bookIdNow.current !== bookId) return;
+        if (!open) return pushNote(done);
+        noteFirst(`taste:${bookId}`);
+        pushNote({ id: noteId, text: tasteAsk(chapterTitle), action: { label: TASTE_DOOR, run: () => {
+          dismissNote(noteId);
+          openConversation(null, null, "people");
+        } } });
+      });
+      return;
+    }
+    pushNote(done);
     // Mothli needs the plan: the note keeps its first part (see `shownNote`) and nothing is asked.
     if (mothliClosed()) return;
     Promise.resolve()
@@ -846,6 +864,26 @@ export function ReaderPage({
     locate: locateScene,
     open: (result, trail) => setScenePage({ result, scope: sceneScope, trail, opener: (trail || result.fromAnswer) ? document.activeElement : null }),
   } : undefined;
+
+  // On a new reader's first pages, in the footer's place, until they pick anything or finish a
+  // chapter (ADR 0069): how to see what a word means, where it can be seen.
+  const first = useFirstNotes();
+  const untold = first.has("began") && !first.has("picked");
+  const begun = !!manifest && !!pos && !unbegun;
+  useEffect(() => {
+    if (untold && (readerSelection || begun)) noteFirst("picked");
+  }, [untold, readerSelection, begun]);
+  const [answers, setAnswers] = useState(false);
+  useEffect(() => {
+    if (!untold || !manifest) return;
+    let live = true;
+    void canLookUp(manifest.content_language).then((can) => live && setAnswers(can));
+    return () => {
+      live = false;
+    };
+  }, [untold, manifest]);
+  const askingPlace = askPlace && startingChapters.length > 1;
+  const hint = untold && answers && unbegun && readerReady && !askingPlace && !readOffer && !pendingJump && !startOverOpen;
 
   if (gone)
     return (
@@ -1089,7 +1127,7 @@ export function ReaderPage({
         {readOffer && !pendingJump && !startOverOpen && (
           <ImportOffer offer={readOffer} onAccept={() => void answerOffer(true)} onDecline={() => void answerOffer(false)} />
         )}
-        {askPlace && readerReady && !readOffer && !pendingJump && !startOverOpen && startingChapters.length > 1 && (
+        {askingPlace && readerReady && !readOffer && !pendingJump && !startOverOpen && (
           <StartingPlace chapters={startingChapters} unit={unit} onChoose={chooseStartingPlace} onStart={closeStartingPlace} />
         )}
         {pendingJump && (
@@ -1124,7 +1162,10 @@ export function ReaderPage({
           >
             <Icon name="arrowLeft" size={20} />
           </button>
-          <div className="mr-progress">
+          {hint ? <p className="mr-hint m-hand">
+            <Moth size={24} glow={false} still />
+            {window.matchMedia?.("(pointer: fine)").matches ? DOUBLE_CLICK_A_WORD : HOLD_A_WORD}
+          </p> : <div className="mr-progress">
             <span>{manifest?.atoms.length ? chapterLine(manifest.atoms, currentAtom, pos?.bookmark ?? 0, unit) : "Preparing your pages"}</span>
             <div className="mr-bar" aria-hidden="true">
               <div style={{ width: `${percent}%` }} />
@@ -1133,7 +1174,7 @@ export function ReaderPage({
             {readerReady && minutesLeftLabel(minutesLeft, unit) && (
               <span className="mr-time">{minutesLeftLabel(minutesLeft, unit)}</span>
             )}
-          </div>
+          </div>}
           {finishCandidate &&
             manifest &&
             readerReady &&
@@ -1166,7 +1207,7 @@ export function ReaderPage({
             welcome={
               welcomeBack && pos && !welcomed && canReturn && readerReady && manifest &&
               (pos.bookmark > 0 || readingState.openingGap != null) &&
-              !finishedTheBook(manifest.atoms, 0, pos.bookmark) && !(askPlace && startingChapters.length > 1) && !readOffer ? (
+              !finishedTheBook(manifest.atoms, 0, pos.bookmark) && !askingPlace && !readOffer ? (
                 <ReturnNote moment={welcomeBack.moment} chapter={chapterLabel || readerPlace || ""}
                   open={() => catchUp(welcomeBack.moment)} dismiss={resume} />
               ) : welcomeBack && pos && !welcomed && remembers && !canReturn ? (

@@ -33,6 +33,24 @@ beforeEach(() => {
   mocks.entities.mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
 });
 
+// Catches: the line about names on the page shown with no one in the cast, or a second time.
+test("the first cast a reader sees says, once, that names on the page can be pressed", async () => {
+  localStorage.clear();
+  const line = /^On the page, the names I know carry a dotted line/;
+  mocks.graph.mockResolvedValueOnce(graph(1, [])).mockResolvedValue(graph(3, [person(MARA, "Mara", 3)]));
+  const empty = render(<PeoplePanel bookId="b" bookmark={1} onAsk={() => {}} />);
+  await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
+  await act(async () => {});
+  expect(screen.queryByText(line)).toBeNull();
+  empty.unmount();
+  const first = render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);
+  expect(await screen.findByText(line)).toBeTruthy();
+  first.unmount();
+  render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);
+  await screen.findByRole("button", { name: /Mara/ });
+  expect(screen.queryByText(line)).toBeNull();
+});
+
 describe("the cast and the story with hosted ids", () => {
   test("a UUID goes through the cast, a person's card and a tie to the next card", async () => {
     mocks.graph.mockResolvedValue(graph(3, [person(MARA, "Mara", 3), person(CORVUS, "Corvus", 3)]));

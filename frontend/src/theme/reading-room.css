@@ -291,6 +291,10 @@
   content: ""; position: absolute; right: -4px; top: -5px; width: 9px; height: 15px;
   background: var(--m-accent); clip-path: polygon(0 0,100% 0,100% 100%,50% 75%,0 100%);
 }
+/* The word hint, in the progress line's place (ADR 0069). */
+.mr .mr-hint { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 0; margin: 0; font: 500 22px/1.1 var(--m-hand); color: var(--m-mothli-ink); }
+.mr .mr-hint .moth { flex: none; }
+@media (max-width: 480px) { .mr .mr-hint { font-size: 20px; text-wrap: balance; } }
 .mr .mr-progress .mr-percent { color: var(--m-accent); font-weight: 600; }
 .mr .mr-turn { border-radius: 50%; }
 .mr .mc-moth { color: var(--m-mothli-ink); box-shadow: 0 3px 0 var(--m-surface-2), 0 4px 0 var(--m-line-strong), 0 8px 20px -10px #2e170a88; }

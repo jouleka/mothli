@@ -67,6 +67,7 @@ import { ReaderPage } from "./ReaderPage";
 import { ApiError } from "../api";
 import { activeOfflineOwner, BOOK_GONE_EVENT, BOOK_REMOVED_KEY, pendingPosition } from "../pwa/offline";
 import { readSavedReplies, writeSavedReplies } from "./companionNotes";
+import { firstNotes, noteFirst } from "../ui/firstSession";
 import { setMothliStanding } from "../ui/mothliStanding";
 
 class TestFoliateView extends HTMLElement {
@@ -932,6 +933,38 @@ describe("help with a picked passage", () => {
     expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
   });
 
+  // Catches: the word hint for a reader who is not new, in a book with no dictionary, still there
+  // after something was picked, or back in the next book.
+  test("a new reader's first pages say how to look a word up, until they pick something", async () => {
+    const served = globalThis.fetch;
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => String(url).startsWith("/assets/dictionary/")
+      ? new Response(JSON.stringify({ words: { oak: [["n", 1, "a tree"]] }, forms: {} })) : served(url)));
+    const book = await mocks.manifest();
+    mocks.position.mockResolvedValue({ bookmark: 0, cfi: "0:start", position_epoch: 0 });
+    const hint = () => screen.queryByText("Hold any word to see what it means.");
+    const opened = async (language: string) => {
+      cleanup();
+      mocks.manifest.mockResolvedValue({ ...book, content_language: language });
+      render(<ReaderPage bookId="b" onBack={() => {}} arrive="start" />);
+      await waitFor(() => expect(mocks.init).toHaveBeenCalled());
+      await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+    };
+    await opened("en");
+    expect(hint()).toBeNull();
+    noteFirst("began");
+    await opened("fr");
+    expect(hint()).toBeNull();
+    await opened("en");
+    expect(hint()).toBeTruthy();
+    expect(screen.queryByText(/Already partway through/)).toBeNull();
+    await pickAPassage("oak");
+    expect(hint()).toBeNull();
+    await screen.findByText("a tree");
+    expect(firstNotes().has("done:word")).toBe(true);
+    await opened("en");
+    expect(hint()).toBeNull();
+  });
+
   // Catches: a name's card offered to a reader Mothli is closed to, or the meaning of "rose" to
   // one who has met Rose.
   test("a picked name opens its card for a reader who has the Cast, and is only a word for one who has not", async () => {
@@ -1066,8 +1099,39 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     })));
   };
   afterEach(() => {
-    for (const name of ["graph", "notes", "askBookStream", "bookConversation"]) delete extra[name];
+    for (const name of ["graph", "notes", "askBookStream", "bookConversation", "taste"]) delete extra[name];
     setMothliStanding(null);
+  });
+
+  // ADR 0069. Catches: the taste asked about where it is off or not open, a second note, or the
+  // reader's one taste chosen by the note itself.
+  test("the end of a chapter offers who’s who where the free taste is open, once in a book", async () => {
+    const taste = vi.fn().mockResolvedValue({ status: "open", book_id: null, through: null });
+    Object.assign(extra, { taste });
+    const usual = "That’s Chapter 2 done!";
+    setMothliStanding({ state: "new", why: null });            // the taste is off
+    await finishChapterTwo();
+    expect(await screen.findByText(usual)).toBeTruthy();
+    expect(taste).not.toHaveBeenCalled();
+    cleanup();
+    setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    for (const answer of [async () => ({ status: "unavailable", book_id: null, through: null }), async () => { throw new Error("offline"); }]) {
+      taste.mockImplementationOnce(answer);
+      await finishChapterTwo();
+      expect(await screen.findByText(usual)).toBeTruthy();
+      cleanup();
+    }
+    await finishChapterTwo();
+    expect(await screen.findByText("That’s Chapter 2 read. Shall I show you who’s who so far?")).toBeTruthy();
+    expect(screen.queryByText(usual)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "See who’s who, free" }));
+    expect((await screen.findByRole("button", { name: "Cast" })).getAttribute("aria-pressed")).toBe("true");
+    expect(taste.mock.calls.every((call) => call.length === 1)).toBe(true);   // never started
+    cleanup();
+    taste.mockClear();
+    await finishChapterTwo();
+    expect(await screen.findByText(usual)).toBeTruthy();
+    expect(taste).not.toHaveBeenCalled();
   });
 
   // Catches: the corner note offering a reader without the plan "Want to hear what I noticed?",
