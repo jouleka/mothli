@@ -10,7 +10,7 @@ Picking text opens the selection sheet, as before. Under the picked text it now 
 - **A name's card.** When the text is, whole, a name or alias in the Cast, a button ("Who is Darcy?",
   "About Pemberley") opens the same card a tapped name opens. The names are the list the page already
   holds: cut at the bookmark by the server, and empty while Mothli is closed to the reader
-  (`useMothliClosed`). There is no other gate and no new request. The near matches of the Cast's
+  (`useMothliClosed`), but for the one book of a free taste (ADR 0066). There is no other gate and no new request. The near matches of the Cast's
   search are not used, or "will" would mean William. "St. James’s" is tried as picked, then without its ’s.
 - **A word's meaning.** One to three of its commonest senses (two on a phone, none beside an open note),
   for every reader, with no AI call. A name takes its place, so a Rose the reader has met is not a shrub.
