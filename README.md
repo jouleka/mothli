@@ -42,6 +42,8 @@ to see how many evenings it would take at your pace. These tools work without si
   access token can be pasted to bring every highlight at once; it is used for that request and not
   kept. Titles are matched to the free Library so a book can be added with a tap. Copy-protected
   books are never opened or converted.
+- Take it all with you: a book's highlights and notes as Markdown, and the shelf and reading history as
+  one CSV in Goodreads' columns.
 - Maintain a chapter-bounded, bitemporal story memory.
 - Catch up and discuss people or passages in one continuing Mothli conversation.
 - Keep highlights, notes, bookmarks, and explicitly saved Mothli replies in Notebook.
