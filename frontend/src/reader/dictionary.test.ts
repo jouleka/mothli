@@ -20,6 +20,8 @@ test("a word is found as printed, by its irregular form and by its ending, commo
   expect((await lookUp("stopped"))[0]).toMatchObject({ word: "stop", part: "v" });
   expect((await lookUp("eyes"))[0]).toMatchObject({ word: "eye", part: "n" });
   expect(await lookUp("saw")).toHaveLength(3);
+  // Also the name of a property every JavaScript object has.
+  expect((await lookUp("constructor"))[0]).toMatchObject({ word: "constructor", part: "n" });
 });
 
 test("only the first two letters are asked for, with no cookie and no referrer", async () => {
@@ -36,7 +38,6 @@ test("a passage, or a book in another language, asks for nothing", async () => {
 });
 
 test("an unknown word and a file that does not arrive are no meaning, not an error", async () => {
-  expect(await lookUp("constructor’d")).toEqual([]);
   expect(await lookUp("Pemberley")).toEqual([]);
   fetched.mockResolvedValueOnce(new Response("", { status: 404 }));
   expect(await lookUp("goose")).toEqual([]);
