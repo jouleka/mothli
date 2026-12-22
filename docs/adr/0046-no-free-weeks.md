@@ -2,7 +2,9 @@
 
 **Status:** Accepted (2026-11-27, the owner's decision). Amends ADR 0045: its decisions 2, 3, 4
 (the free ceiling), 6 (the hello and the ending note) and 10, its sections 1, 2, 3 and 6 where they
-speak of the free weeks, and steps 1, 2, 5 and 6 as built. Everything else in ADR 0045 stands.
+speak of the free weeks, and steps 1, 2, 5 and 6 as built. Everything else in ADR 0045 stands. Amended by
+[ADR 0066](0066-a-free-taste-in-one-book.md): with `HOSTED_FREE_TASTE` on, a `new` reader may see the
+cast and the story so far in one book, for three chapters.
 
 ## Decision
 

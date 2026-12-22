@@ -197,3 +197,6 @@ Connections reads dated, directed observations from story memory. A chapter view
 
 ### D62 — Books that belong together — **Proposed** (2026-12-18)
 A series is the reader's own list, suggested from a file's metadata but never made without them. Inside a volume Mothli may look back at the ones before it, each as far as it was read, and never ahead. People are matched by name when asked, never merged. The refresher is made from notes already written, with no model call. Hosted migration 0065 is additive. See [ADR 0065](adr/0065-series.md).
+
+### D63 — A free taste in one book — **Proposed** (2026-12-22)
+A reader who never had a plan may see the cast and the story so far in one book they choose, once, for its first three chapters and never past what they have read. It shows notes already made and pays for nothing. The chats stay behind the plan. Behind `HOSTED_FREE_TASTE`, off by default; hosted migration 0066 is additive. Amends ADR 0046. See [ADR 0066](adr/0066-a-free-taste-in-one-book.md).
