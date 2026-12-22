@@ -1,6 +1,6 @@
 import { addToShelf } from "../library/addToShelf";
 import { classicArt, ownedArt } from "../library/coverArt";
-import { FIRST_BOOKS } from "../companion/firstSession";
+import { FIRST_BOOKS, thingsToTry, type Deed } from "../companion/firstSession";
 import { FIRST_BOOKS_LINE, FIRST_BOOKS_TITLE } from "../companion/lines";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { api, type Book, type ClassicsCatalog } from "../api";
@@ -25,8 +25,8 @@ import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupported
 import { readLastPassage, sinceLabel } from "../reader/lastPassage";
 import { shelfJourney } from "../reader/chapterPlace";
 import { keptQuestion, useKeptQuestion } from "../ui/keptQuestion";
-import { useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
-import { noteFirst } from "../ui/firstSession";
+import { useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { namesOnPage, noteFirst, useFirstNotes } from "../ui/firstSession";
 import type { Arrival } from "../ui/firstSession";
 import { FirstBookInvitation, firstBookInvitationSeen, noteFirstBookInvitationSeen } from "./FirstBookInvitation";
 import { Account } from "./Account";
@@ -36,6 +36,7 @@ import { HomeChat } from "./HomeChat";
 import { inAFewWords, slots, volumeName, withAdded, type Series, type SeriesShelf, type SeriesSuggestion } from "../series/model";
 import { SeriesEditor } from "../series/SeriesEditor";
 import { SeriesThread } from "../series/SeriesThread";
+import { ThingsToTry } from "./ThingsToTry";
 import "./shelf-redesign.css";
 
 const recentKey = (owner: string) => `litlet.library-recent:${owner}`;
@@ -237,6 +238,8 @@ export function Shelf({
   const [layout, setLayout] = useState<"grid" | "list">("grid");
   const [dragging, setDragging] = useState(false);
   const [journey, setJourney] = useState<Journey | null>(null);
+  /** The language of the book on the open spread, once its first page of facts is here. */
+  const [spoken, setSpoken] = useState<{ id: string; language?: string } | null>(null);
   // The free library: offered only when the server has a catalogue to offer.
   const [classics, setClassics] = useState<ClassicsCatalog | null>(null);
   const [recentState, setRecent] = useState(() => ({
@@ -343,32 +346,40 @@ export function Shelf({
   const spotlightId = spotlight?.book_id;
   // A new reader's first book on the shelf: Mothli's one invitation about it, shown once (noted as
   // seen the moment it shows). Never to a reader who has or had the plan, never where the server
-  // has no chat, and never over a question the reader asked anyway and is kept for them.
-  const standingState = useMothliStanding()?.state;
+  // has no chat, never over a question the reader asked anyway and is kept for them, and never
+  // beside the free taste, which gives for nothing what the card says comes with the plan.
+  const standing = useMothliStanding();
+  const standingState = standing?.state;
+  const tasting = !!standing?.taste;
   const homeKept = useKeptQuestion("home");
   const [invited, setInvited] = useState<Book | null>(null);
   useEffect(() => {
-    if (invited || !chat || standingState !== "new" || !books?.length || homeKept) return;
+    if (invited || !chat || standingState !== "new" || tasting || !books?.length || homeKept) return;
     if (firstBookInvitationSeen() || books.some((book) => keptQuestion({ book: book.book_id }))) return;
     noteFirstBookInvitationSeen();
     setInvited(books.find((book) => arriving.has(book.book_id)) ?? spotlight ?? books[0]);
-  }, [invited, chat, standingState, books, homeKept, arriving, spotlight]);
-  const showInvitation = invited && standingState === "new" && !homeKept;
-  const endInvitation = () => {
-    setInvited(null);
+  }, [invited, chat, standingState, tasting, books, homeKept, arriving, spotlight]);
+  const showInvitation = invited && standingState === "new" && !tasting && !homeKept;
+  const readOn = () => {
     // The card held focus: carry on where the reader reads.
     window.setTimeout(() =>
       (document.querySelector<HTMLElement>(".ml-spread-cta") ?? document.getElementById("library-main"))?.focus());
+  };
+  const endInvitation = () => {
+    setInvited(null);
+    readOn();
   };
   /* Chapter path for the continue card: fetched lazily, and silently absent when unavailable. */
   useEffect(() => {
     if (!spotlightId) return;
     let dead = false;
+    const opened = Promise.resolve()
+      .then(() => api.manifest(spotlightId))
+      .catch(() => null);
+    void opened.then((manifest) => !dead && setSpoken({ id: spotlightId, language: manifest?.content_language }));
     void Promise.all([
       Promise.resolve().then(() => api.position(spotlightId)),
-      Promise.resolve()
-        .then(() => api.manifest(spotlightId))
-        .catch(() => null),
+      opened,
     ])
       .then(([position, manifest]) => {
         const bookmark = Math.max(0, Math.floor(Number(position.bookmark) || 0));
@@ -451,6 +462,23 @@ export function Shelf({
       importLock.current = false;
       if (mounted.current) setStarting(null);
     }
+  };
+  // Things to try (ADR 0069): the cast to look at is the free taste's own book, once it is chosen.
+  const notes = useFirstNotes();
+  const consentMissing = !!useAiConsentNeed();
+  const castBook = books?.find((book) => book.book_id === (standing?.taste?.book_id ?? spotlightId));
+  const toTry = spoken && spoken.id === spotlightId ? thingsToTry(notes, {
+    language: spoken.language, chat: chat && !!castBook, standing, consentMissing, names: namesOnPage(), history: !!onHistory && offersHistory(session),
+  }) : [];
+  const allTried = toTry.length > 0 && toTry.every(({ done }) => done);
+  useEffect(() => {
+    if (allTried) noteFirst("hidden");
+  }, [allTried]);
+  const tryOut = (deed: Deed) => {
+    if (deed === "list") onHistory?.();
+    else if (deed === "cast" && castBook) openBook(castBook.book_id, "cast");
+    else if (deed === "name" && castBook) openBook(castBook.book_id);
+    else if (spotlight) openBook(spotlight.book_id);
   };
   const needle = query.trim().toLocaleLowerCase();
   const filtered = useMemo(() => {
@@ -911,6 +939,12 @@ export function Shelf({
         )}
 
         {showInvitation && <FirstBookInvitation book={invited} onDone={endInvitation} />}
+        {browsingAll && !showInvitation && !allTried && toTry.length > 0 && (
+          <ThingsToTry rows={toTry} onTry={tryOut} onHide={() => {
+            noteFirst("hidden");
+            readOn();
+          }} />
+        )}
 
         {chat && "homeConversation" in api && <HomeChat shelfEmpty={libraryEmpty} invitedElsewhere={!!showInvitation} onShelfChanged={() => void refresh()} />}
 

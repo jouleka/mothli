@@ -351,6 +351,20 @@
 .ml-room .ml-first-invite-body { grid-template-columns: 1fr auto; align-items: center; width: 100%; }
 .ml-room .ml-first-invite-words { max-width: 54ch; }
 .ml-room .ml-first-invite-actions .ui-button { min-height: 44px; }
+/* Things to try: a new reader's few first steps, in the invitation's place (ADR 0069). */
+.ml-try { margin-top: 25px; padding: 10px 8px 8px 24px; border: 1px solid var(--m-line-strong); border-radius: 6px; background: var(--m-surface); font: 400 16px/1.35 var(--m-ui); }
+.ml-try header { display: flex; align-items: center; gap: 10px; color: var(--m-soft); font-size: 13px; }
+.ml-try h2 { margin: 0; font: 600 24px/1.1 var(--m-display); color: var(--m-ink); }
+.ml-try header button { min-height: 44px; margin-left: auto; padding: 0 16px; border: 0; background: none; color: var(--m-accent); font: 600 15px var(--m-ui); cursor: pointer; }
+.ml-try ul { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,300px),1fr)); column-gap: 32px; margin: 0; padding: 0; list-style: none; }
+.ml-try li > * { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; margin: 0; padding: 0 16px 0 0; color: var(--m-soft); }
+.ml-try li > button { border: 0; background: none; color: var(--m-ink); font: 500 16px/1.35 var(--m-ui); text-align: left; cursor: pointer; }
+.ml-try li > button > svg { margin-left: auto; color: var(--m-soft); }
+.ml-try button:hover { color: var(--m-accent); }
+.ml-try button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: -2px; border-radius: 4px; }
+.ml-try-tick { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border: 1.6px solid currentColor; border-radius: 50%; }
+.ml-try p .ml-try-tick { border: 0; background: #2e6b4a; color: #fffdf7; }
+:root[data-theme="dark"] .ml-try p .ml-try-tick { background: #8fc3a4; color: #1e1a15; }
 .ml-room .ml-home-chat { min-height: 0; gap: 15px; padding: clamp(18px,3vw,32px); }
 .ml-room .ml-hc-head {
   position: static; width: auto; grid-template-columns: auto 1fr auto; gap: 6px 14px;

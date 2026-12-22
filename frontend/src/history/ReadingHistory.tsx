@@ -9,6 +9,7 @@ import { keepTabFocusInside } from "../reader/focusTrap";
 import { BookCover } from "../shelf/Shelf";
 import { TakeACopy } from "../shelf/TakeACopy";
 import { Button } from "../ui/Button";
+import { noteFirst } from "../ui/firstSession";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { MothliIcon } from "../ui/MothliMark";
@@ -248,6 +249,7 @@ function Importer({
         done += 1;
         setProgress({ done, total });
       }
+      if (brought) noteFirst("done:list");
       const free = await onImported();
       if (brought || shelved) setOutcome({ ...sum, shelved, free });
       setChosen(stillListed(after));
@@ -275,6 +277,7 @@ function Importer({
     try {
       const result = await api.importReadwise(token.trim());
       setToken("");
+      noteFirst("done:list");
       const free = await onImported();
       setOutcome({ books: result.books_added, updated: result.books_updated, highlights: result.highlights_added, skipped: result.skipped, free });
     } catch (error) {

@@ -11,6 +11,7 @@ const mocks = vi.hoisted(() => ({
   classics: vi.fn(),
   plan: vi.fn(),
   homeConversation: vi.fn(),
+  manifest: vi.fn(),
   owner: vi.fn(),
 }));
 vi.mock("../api", () => ({
@@ -20,6 +21,7 @@ vi.mock("../api", () => ({
     classics: mocks.classics,
     plan: mocks.plan,
     homeConversation: mocks.homeConversation,
+    manifest: mocks.manifest,
   },
   ApiError: class ApiError extends Error {
     status = 0;
@@ -45,6 +47,7 @@ vi.mock("./PlanSheet", async (importOriginal) => {
 
 import { keepQuestion } from "../ui/keptQuestion";
 import { type MothliStanding, setMothliStanding } from "../ui/mothliStanding";
+import { noteFirst } from "../ui/firstSession";
 import { FIRST_BOOK_AFTER_TITLE, KEEP_READING_FREE } from "./FirstBookInvitation";
 import { Shelf } from "./Shelf";
 
@@ -76,6 +79,7 @@ beforeEach(() => {
   mocks.classics.mockReset().mockRejectedValue(new Error("no catalogue"));
   mocks.plan.mockReset().mockRejectedValue(new Error("no plan here"));
   mocks.homeConversation.mockReset().mockResolvedValue({ turns: [] });
+  mocks.manifest.mockReset().mockResolvedValue({ content_language: "en", atoms: [] });
   setMothliStanding({ state: "new", why: null });
 });
 afterEach(() => {
@@ -228,5 +232,48 @@ describe("the first book's invitation", () => {
     localStorage.removeItem(Object.keys(localStorage).find((key) => key.startsWith("mothli.keptQuestion:"))!);
     shelf();
     expect(await findInvitation()).toBeTruthy();
+  });
+});
+
+describe("Things to try", () => {
+  const card = () => screen.queryByRole("region", { name: "Things to try" });
+  const rows = () => within(card()!).getAllByRole("listitem").map((row) =>
+    `${row.textContent}${within(row).queryByRole("img", { name: "Done" }) ? " (done)" : ""}`);
+
+  // Catches: two cards for a new reader, or today's invitation changed by the new one.
+  test("wait until the invitation is gone; without the taste, nothing about the cast", async () => {
+    noteFirst("began");
+    shelf();
+    await findInvitation();
+    await waitFor(() => expect(mocks.manifest).toHaveBeenCalled());
+    await act(async () => {});
+    expect(card()).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: KEEP_READING_FREE }));
+    expect(rows()).toEqual(["Look up a word", "Save a line you like"]);
+  });
+
+  // Catches: the plan asked for beside a free taste; a row that leads nowhere; a card that stays
+  // once all is done, or comes back.
+  test("with the taste on offer they take the invitation's place, tick, and go for good", async () => {
+    setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    noteFirst("began");
+    noteFirst("done:word");
+    const onOpen = vi.fn();
+    const { unmount } = render(<Shelf onOpen={onOpen} session={session} />);
+    await waitFor(() => expect(card()).toBeTruthy());
+    expect(invitation()).toBeNull();
+    expect(Object.keys(localStorage).filter((key) => key.startsWith("mothli.firstBookInvitation"))).toEqual([]);
+    expect(rows()).toEqual(["Look up a word (done)", "See who’s who in your book", "Press a name on the page", "Save a line you like"]);
+    expect(card()!.textContent).toContain("1 of 4");
+    expect(await axeAA(card()!)).toHaveNoViolations();
+    fireEvent.click(within(card()!).getByRole("button", { name: "See who’s who in your book" }));
+    expect(onOpen).toHaveBeenCalledWith("p1", "cast");
+    act(() => (["done:cast", "done:name", "done:line"] as const).forEach(noteFirst));
+    expect(card()).toBeNull();
+    unmount();
+    shelf();
+    await settled();
+    await act(async () => {});
+    expect(card()).toBeNull();
   });
 });
