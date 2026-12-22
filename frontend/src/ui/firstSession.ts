@@ -4,6 +4,10 @@ import { useSyncExternalStore } from "react";
 import { createFirstSession } from "../companion/firstSession";
 import { browserOwner, browserStore } from "../companion/web";
 
+/** How a book opens: from its beginning, with no question about where the reader is, or with
+ * Mothli's cast beside it. */
+export type Arrival = "start" | "cast";
+
 const store = createFirstSession({ store: browserStore, owner: browserOwner });
 
 export const firstNotes = store.notes;

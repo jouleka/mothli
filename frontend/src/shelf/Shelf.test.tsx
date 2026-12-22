@@ -753,6 +753,23 @@ describe("The free library", () => {
     expect(mocks.classics).toHaveBeenCalledWith({ limit: 1 });
   });
 
+  // Catches: a cover on the empty shelf adding a second copy, or the book opening on "Already
+  // partway through?"; or a refusal leaving the reader with nothing said and nothing to press.
+  test("one press on an empty shelf's book adds it and opens it from its beginning", async () => {
+    mocks.classics.mockResolvedValue(catalogue);
+    mocks.addClassic.mockRejectedValueOnce(new Error("The library is not answering.")).mockResolvedValue({ book_id: "holmes" });
+    const onOpen = vi.fn();
+    render(<Shelf onOpen={onOpen} onBrowse={() => {}} />);
+    const cover = await screen.findByRole("button", { name: "Start reading The Adventures of Sherlock Holmes, Arthur Conan Doyle" });
+    fireEvent.click(cover);
+    expect(await screen.findByText(/The library is not answering/)).toBeTruthy();
+    expect(onOpen).not.toHaveBeenCalled();
+    fireEvent.click(cover);
+    fireEvent.click(cover);
+    await waitFor(() => expect(onOpen).toHaveBeenCalledWith("holmes", "start"));
+    expect(mocks.addClassic.mock.calls).toEqual([["1661"], ["1661"]]);
+  });
+
   test("a shelf with books has a tile for it, saying how many books there are", async () => {
     const user = userEvent.setup();
     const onBrowse = vi.fn();

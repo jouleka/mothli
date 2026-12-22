@@ -99,6 +99,22 @@
 .ml-first .ml-spread-title { max-width: 10em; }
 .ml-first .ml-spread-lede { max-width: 22em; }
 .ml-first .ml-spread-foot { gap: 10px; }
+/* Three books to begin with, on an empty shelf (ADR 0069). */
+.ml-picks { width: 100%; max-width: 430px; margin-top: 12px; }
+.ml-picks ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; margin: 10px 0 0; padding: 0; list-style: none; }
+.ml-picks button {
+  display: grid; align-content: start; gap: 9px; width: 100%; height: 100%; padding: 0; border: 0; background: none;
+  color: var(--m-ink); font: 500 14px/1.25 var(--m-ui); text-align: inherit; overflow-wrap: anywhere; cursor: pointer;
+}
+.ml-picks button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: 6px; border-radius: 4px; }
+.ml-picks .book-cover { box-shadow: 0 2px 1px #271a0e33, 0 12px 18px -10px #271a0e66; }
+.ml-picks button:disabled { cursor: default; opacity: .45; }
+.ml-picks button[data-starting]:disabled { opacity: 1; }
+.ml-picks .errand { margin-top: 14px; }
+@media (prefers-reduced-motion: no-preference) {
+  .ml-picks .book-cover { transition: transform .3s var(--lp-ease); }
+  .ml-picks button:not(:disabled):hover .book-cover { transform: translateY(-4px); }
+}
 .ml-first-art { width: min(100%,420px); margin: auto; height: auto; }
 .ml-room .ml-first .ml-note { flex-direction: row; align-items: flex-start; padding: 14px 18px; gap: 12px; background: var(--m-surface); box-shadow: var(--m-shadow); transform: rotate(-1.5deg); }
 .ml-room .ml-first .ml-note .moth { width: 35px; height: auto; }
@@ -174,6 +190,7 @@
   .ml-first .ml-spread-title { max-width: none; font-size: 44px; }
   .ml-first .ml-spread-lede { margin-inline: auto; font-size: 19px; }
   .ml-first .ml-spread-foot { align-items: center; }
+  .ml-picks { margin-inline: auto; }
   .ml-room .ml-first .ml-note { max-width: 460px; margin: auto; text-align: left; }
   .ml-first-art { max-width: 300px; }
   .ml-room .ml-toolbar { gap: 9px; }

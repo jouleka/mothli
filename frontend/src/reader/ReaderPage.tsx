@@ -62,6 +62,7 @@ import { ScenePage, sceneAnchor } from "./ScenePage";
 import { useEarlier } from "../series/Earlier";
 import { worthOffering } from "../series/model";
 import { noteRefresherAnswered, RefresherOffer, refresherAnswered, RefresherSheet, useRefresher } from "../series/Refresher";
+import type { Arrival } from "../ui/firstSession";
 import { NameCard } from "./NameCard";
 import { minutesLeftLabel } from "./lastPassage";
 import type { TapRect } from "./nameTaps";
@@ -105,9 +106,12 @@ export function ReaderPage({
   onBack,
   hosted = false,
   chat = true,
+  arrive,
 }: {
   bookId: string;
   onBack: () => void;
+  /** How the shelf opened this book, when not simply where the reader left it. */
+  arrive?: Arrival;
   /** Hosted mode (signed-in readers): some help this server may not offer is asked about first. */
   hosted?: boolean;
   /** Whether this server has Mothli's chat (hosted mode says so at sign-in). Without it there is
@@ -387,6 +391,10 @@ export function ReaderPage({
   } | null>(null);
   const [reminderLimit, setReminderLimit] = useState<number | null>(null);
 
+  // Chosen as a first book to begin now: that answers "Already partway through?".
+  useEffect(() => {
+    if (arrive === "start") closeStartingPlace();
+  }, [arrive]);
   // Open the book (and close it again): `ReaderSession.open`. Hosted mode is read when the book
   // opens, as before.
   useEffect(() => session.open(hosted), [session, loadAttempt]);
@@ -649,6 +657,13 @@ export function ReaderPage({
     setAskOpen(true);
     dismiss();
   };
+  const opened = readerReady && !!pos;
+  const castShown = useRef(false);
+  useEffect(() => {
+    if (arrive !== "cast" || !opened || !chat || castShown.current) return;
+    castShown.current = true;
+    openConversation(null, null, "people");
+  }, [arrive, opened, chat]);
   const closeWorkspace = () => {
     unInertGrid();
     setAskOpen(false);

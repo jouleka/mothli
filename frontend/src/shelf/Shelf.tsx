@@ -1,4 +1,7 @@
+import { addToShelf } from "../library/addToShelf";
 import { classicArt, ownedArt } from "../library/coverArt";
+import { FIRST_BOOKS } from "../companion/firstSession";
+import { FIRST_BOOKS_LINE, FIRST_BOOKS_TITLE } from "../companion/lines";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { api, type Book, type ClassicsCatalog } from "../api";
 import { readingStreak, recentDays, streakName } from "../journey/journey";
@@ -23,6 +26,8 @@ import { readLastPassage, sinceLabel } from "../reader/lastPassage";
 import { shelfJourney } from "../reader/chapterPlace";
 import { keptQuestion, useKeptQuestion } from "../ui/keptQuestion";
 import { useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { noteFirst } from "../ui/firstSession";
+import type { Arrival } from "../ui/firstSession";
 import { FirstBookInvitation, firstBookInvitationSeen, noteFirstBookInvitationSeen } from "./FirstBookInvitation";
 import { Account } from "./Account";
 import { keptWithoutPlanNote, takeKeptWithoutPlan } from "./SignIn";
@@ -179,7 +184,7 @@ export function Shelf({
   onSeries?: (id: string) => void;
   /** Opens the reading history brought in from other apps; the link is not shown without it. */
   onHistory?: () => void;
-  onOpen: (id: string) => void;
+  onOpen: (id: string, arrive?: Arrival) => void;
   /** Opens the free library; the tile is not shown without it. */
   onBrowse?: () => void;
   session?: OfflineSession | null;
@@ -426,9 +431,26 @@ export function Shelf({
       setOfflineBusy(null);
     }
   };
-  const openBook = (id: string) => {
+  const openBook = (id: string, ...arrive: [Arrival?]) => {
     setRecent({ owner, ids: noteOpened(owner, id) });
-    onOpen(id);
+    onOpen(id, ...arrive);
+  };
+  // One of the three books on an empty shelf: added as the library adds it, then opened.
+  const [starting, setStarting] = useState<string | null>(null);
+  const startReading = async (classic: string, title: string) => {
+    if (importLock.current) return;
+    importLock.current = true;
+    setStarting(title);
+    setErr(null);
+    try {
+      const id = await addToShelf(classic);
+      if (mounted.current) openBook(id, "start");
+    } catch (error) {
+      if (mounted.current) setErr(msg(error));
+    } finally {
+      importLock.current = false;
+      if (mounted.current) setStarting(null);
+    }
   };
   const needle = query.trim().toLocaleLowerCase();
   const filtered = useMemo(() => {
@@ -490,6 +512,9 @@ export function Shelf({
     await api.notTogether(one.books.map((member) => member.book_id)).catch(() => {});
   };
   const libraryEmpty = books !== null && books.length === 0;
+  useEffect(() => {
+    if (libraryEmpty) noteFirst("began");
+  }, [libraryEmpty]);
   const spotJourney = journey && journey.id === spotlightId ? journey : null;
   const resuming = !!featured || (spotJourney?.done ?? 0) > 0 || (spotJourney?.place ?? 0) > 0;
   const addLabel = busy ? "adding a book" : "add a book";
@@ -834,14 +859,31 @@ export function Shelf({
             <div className="ml-page ml-page--left">
               <p className="m-kicker">Chapter one</p>
               <h2 className="ml-spread-title">Make yourself at home.</h2>
-              <p className="ml-spread-lede">{classics && onBrowse ? "Start with a book you own or pick a free classic." : "Add your first book and I’ll read along."}</p>
+              <p className="ml-spread-lede">{classics && onBrowse ? FIRST_BOOKS_LINE : "Add your first book and I’ll read along."}</p>
+              {classics && onBrowse && (
+                <div className="ml-picks" role="group" aria-labelledby="ml-picks-title">
+                  <p className="m-kicker" id="ml-picks-title">{FIRST_BOOKS_TITLE}</p>
+                  <ul>
+                    {FIRST_BOOKS.map(({ id, title, author }) => (
+                      <li key={id}>
+                        <button type="button" disabled={busy || !!starting} data-starting={starting === title || undefined}
+                          aria-label={`Start reading ${title}, ${author}`} onClick={() => void startReading(id, title)}>
+                          <BookCover book={{ book_id: id, title, author, source: `gutenberg:${id}` }} eager />
+                          <span aria-hidden="true">{title}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                  {starting && <Errand kind="library" title={starting} />}
+                </div>
+              )}
               <div className="ml-spread-foot">
                 <Button
                   variant="primary"
                   className="ml-spread-cta"
                   aria-label={addLabel}
                   aria-busy={busy}
-                  disabled={busy}
+                  disabled={busy || !!starting}
                   onClick={() => fileInput.current?.click()}
                 >
                   {busy ? "Adding your book…" : "Add a book"}
