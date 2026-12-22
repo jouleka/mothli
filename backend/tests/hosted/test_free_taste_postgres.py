@@ -255,7 +255,7 @@ def test_past_the_warm_up_only_a_book_with_all_its_chapters_noted_is_offered(
     """The break it catches: a reader for whom no more notes are made spending their one book on
     the single chapter that has them; refused a book whose notes are all there; or this rule and
     the claim's disagreeing about whose warm-up is over."""
-    a, _app, build = desk()
+    a, app, build = desk()
     b = Reader(a.client, a.tokens, "b", readers["b"])
     unavailable = {"status": "unavailable", "book_id": None, "through": None}
 
@@ -279,6 +279,18 @@ def test_past_the_warm_up_only_a_book_with_all_its_chapters_noted_is_offered(
                 assert (gate.warm_up_over(tenant_dsn, OwnerId(a.owner), joined)
                         == background_held(conn, a.owner) == bool(used_up)), used_up
 
+        assert gate.warm_up_over(tenant_dsn, OwnerId(a.owner), None)    # not known: over
+
+    # Story memory off: no more notes for anyone, though the reader's warm-up goes on.
+    app.state.settings.hosted_story_memory = False
+    assert choose(alone) == unavailable
+    app.state.settings.hosted_story_memory = True
+    with monkeypatch.context() as sign_in:
+        async def refused(**_):
+            raise psycopg.errors.InsufficientPrivilege
+        sign_in.setattr(app.state.auth_repository, "account_joined", refused)
+        assert a.call("GET", f"/api/books/{alone}/taste").status_code == 503
+
     signed_up(database, a.owner, 31)
     assert choose(alone) == unavailable
     begin(a, shared)
@@ -298,6 +310,16 @@ def test_past_the_warm_up_only_a_book_with_all_its_chapters_noted_is_offered(
     build()
     progress = a.call("GET", f"/api/books/{alone}/ingest?details=true").json()
     assert progress["status"] == "unavailable"
+
+    # The warm-up goes on, but this book's own work has failed for good before the last chapter.
+    signed_up(database, a.owner, 1)
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM reader_tastes")
+        assert conn.execute(
+            "UPDATE jobs SET state='failed',"
+            """ sanitized_error='{"code":"source_integrity","retryable":false}'"""
+            " WHERE book_id=%s AND kind='story_memory' AND state='cancelled'", (alone,)).rowcount
+    assert choose(alone) == unavailable and tastes(database) == []
 
 
 def test_the_book_is_not_chosen_before_the_reader_has_consented(desk, database) -> None:

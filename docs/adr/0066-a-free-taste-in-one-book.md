@@ -22,9 +22,11 @@ tab shows the reader's own last-read passage and is not the cast's Last Scene, w
   taken only when it is `open`.
 - **It promises three chapters, so it must be able to show them.** While notes can still be made for the
   reader, one chapter with notes is enough. Once they cannot (the warm-up's days, chapters or money are
-  used up, or the book's notes have stopped), it is `open` only when the notes reach the taste's last
-  chapter, else `unavailable`. That is known only once the reader has finished that chapter: that
-  notes exist past their place, made for another reader of the file, is never told (ADR 0044).
+  used up, story memory is off, or the book's work has failed for good; one that failed and can be
+  retried starts again when the reader finishes another chapter, so its notes can still be made), it is
+  `open` only when the notes reach the taste's last chapter, else `unavailable`. That is known only
+  once the reader has finished that chapter: that notes exist past their place, made for another
+  reader of the file, is never told (ADR 0044).
 - **The third chapter** is counted as the reader's footer counts, without a preface or a family tree;
   a shorter book ends at its last. It is stored as an ordinal, `through`. The server caps both the
   reader's place and the story memory there, on every route the taste opens. Past it the panels go on

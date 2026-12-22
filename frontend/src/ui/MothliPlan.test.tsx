@@ -304,9 +304,10 @@ describe("the free taste (ADR 0066): the cast and the story of one book, before 
 
   test("the yes that fails keeps focus; another device's book is told at once, and takes it", async () => {
     setMothliStanding({ state: "new", why: null, taste: none });
+    let elsewhere = false;
     let refusal: () => Promise<unknown> = () => Promise.reject(new ApiError("busy", 503));
     mocks.taste.mockImplementation((_book: string, start?: boolean) =>
-      start ? refusal() : Promise.resolve({ status: "open", ...none }));
+      start || elsewhere ? refusal() : Promise.resolve({ status: "open", ...none }));
     render(panel(2));
     const yes = await screen.findByRole("button", { name: TASTE_YES });
     yes.focus();
@@ -315,11 +316,29 @@ describe("the free taste (ADR 0066): the cast and the story of one book, before 
     expect(await screen.findByText(TASTE.failed)).toBeTruthy();
     expect(mocks.taste.mock.calls.filter(([, start]) => start)).toHaveLength(1);
     expect(document.activeElement).toBe(yes);
+    elsewhere = true;
     refusal = planNeeded(null);
     fireEvent.click(yes);
     const words = await screen.findByText(TASTE.elsewhere);
     expect(document.activeElement).toBe(words);
     expect(screen.queryByText(TASTE.failed)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Chat" }));
+    fireEvent.click(screen.getByRole("button", { name: "Cast" }));
+    expect(await screen.findByText(TASTE.elsewhere)).toBeTruthy();
+  });
+
+  test.each([
+    ["unavailable", INVITATIONS.new], ["waiting", TASTE.waiting],
+  ])("the offer over by the time they say yes (%s): says so, takes focus, and is not made again", async (status, words) => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockImplementation(async (_book: string, start?: boolean) => ({ status: start ? status : "open", ...none }));
+    render(panel(2));
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
+    const line = await screen.findByText(words);
+    expect(document.activeElement).toBe(line);
+    expect(screen.queryByRole("button", { name: TASTE_YES })).toBeNull();
   });
 
   test("chosen in another book: says so, and asks nothing", () => {

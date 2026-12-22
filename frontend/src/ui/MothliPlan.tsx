@@ -122,12 +122,16 @@ function useReadOut(textRef: RefObject<HTMLElement>, replaced: boolean, scope?: 
   }, [waiting]);
 }
 
+/** The plan's refusal, to a reader told they had not chosen yet: another device chose another book. */
+const chosenElsewhere = (error: unknown) => error instanceof ApiError && error.status === 402;
+
 /** What the free taste says in this book: its status from the server while the reader has not
  * chosen, asked again when `at` (their place) changes; null where there is nothing to say, and
- * today's invitation stands; undefined until the server has answered. */
+ * today's invitation stands; undefined until the server has answered. With it, how to change it to
+ * what choosing was answered. */
 function useTasteOffer(bookId: string | undefined, at: number | undefined) {
   const taste = useTaste(bookId);
-  const [offer, setOffer] = useState<"open" | "read" | "waiting" | null>();
+  const [offer, setOffer] = useState<"open" | "read" | "waiting" | "elsewhere" | null>();
   useEffect(() => {
     if (!bookId || taste !== "offer") return;
     let live = true;
@@ -137,19 +141,19 @@ function useTasteOffer(bookId: string | undefined, at: number | undefined) {
         if (found.book_id) noteTaste(found);
         else setOffer(found.status === "unavailable" ? null : found.status);
       })
-      .catch(() => live && setOffer(null));
+      .catch((error) => live && setOffer(chosenElsewhere(error) ? "elsewhere" : null));
     return () => {
       live = false;
     };
   }, [bookId, taste, at]);
-  return taste === "offer" ? offer : taste === "elsewhere" ? taste : null;
+  return [taste === "offer" ? offer : taste === "elsewhere" ? taste : null, setOffer] as const;
 }
 
 /** Among the chat's shortcuts, always in sight there: the way to the free taste, in the cast,
  * while it may be had in this book or is running in it. */
 export function TasteDoor({ bookId, at, onOpen }: { bookId: string; at: number; onOpen: () => void }) {
   const taste = useTaste(bookId);
-  const offer = useTasteOffer(bookId, at);
+  const [offer] = useTasteOffer(bookId, at);
   if (offer !== "open" && typeof taste !== "number") return null;
   return <button type="button" className="lp-chip" onClick={onOpen}>{TASTE_DOOR}</button>;
 }
@@ -188,9 +192,7 @@ export function MothliInvitation({
 }) {
   const textRef = useRef<HTMLParagraphElement>(null);
   const { buttonRef, open, sheet } = usePlanSheet();
-  const [refused, setRefused] = useState(false);
-  const found = useTasteOffer(bookId, at);
-  const offer = refused ? "elsewhere" : found;
+  const [offer, setOffer] = useTasteOffer(bookId, at);
   const [choosing, setChoosing] = useState(false);
   const [failed, setFailed] = useState(false);
   const waiting = offer === undefined;
@@ -201,9 +203,9 @@ export function MothliInvitation({
   // tab over the consent step.
   const pressed = useRef(false);
   useEffect(() => {
-    if (pressed.current && (!document.activeElement || document.activeElement === document.body))
+    if (pressed.current && !choosing && (!document.activeElement || document.activeElement === document.body))
       (textRef.current ?? scope?.current?.querySelector<HTMLElement>(".lp-companion-tabs .is-active"))?.focus({ preventScroll: true });
-  }, [refused, consentNeed]);
+  }, [choosing]);
   if (consentNeed) return <MothliConsent need={consentNeed} home={home} />;
 
   const ended = why === "plan";
@@ -216,11 +218,12 @@ export function MothliInvitation({
     setChoosing(true);
     setFailed(false);
     try {
-      noteTaste(await api.taste(bookId, true));
+      const chosen = await api.taste(bookId, true);
+      if (chosen.book_id) noteTaste(chosen);
+      else setOffer(chosen.status === "unavailable" ? null : chosen.status); // no longer to be had
     } catch (error) {
-      // Another device chose another book first. Without the reader's OK about AI companies, the
-      // consent step is here instead.
-      if (error instanceof ApiError && error.status === 402) setRefused(true);
+      // Without the reader's OK about AI companies, the consent step is here instead.
+      if (chosenElsewhere(error)) setOffer("elsewhere");
       else setFailed(!aiConsentNeeded());
     } finally {
       setChoosing(false);

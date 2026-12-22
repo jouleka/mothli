@@ -41,10 +41,11 @@ from __future__ import annotations
 
 import json
 import uuid
-from datetime import datetime
+from functools import partial
 from typing import Literal, NamedTuple
 
 import psycopg
+from anyio import from_thread
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
@@ -833,15 +834,19 @@ class Taste(BaseModel):
     through: int | None
 
 
-async def _joined(request: Request, owner_id: OwnerId = Depends(_owner)) -> datetime | None:
-    """When the reader signed up, which only the sign-in role reads."""
-    if not request.app.state.settings.hosted_free_taste:
-        return None
-    return await request.app.state.auth_repository.account_joined(owner_id=owner_id.value)
+def _warm_up_over(request: Request, owner_id: OwnerId) -> bool:
+    """``gate.warm_up_over``. Only the sign-in role reads when a reader signed up; its repository
+    is asynchronous, and the routes here run in a worker thread."""
+    account_joined = request.app.state.auth_repository.account_joined
+    try:
+        joined = from_thread.run(partial(account_joined, owner_id=owner_id.value))
+        return gate.warm_up_over(request.app.state.companion_dsn, owner_id, joined)
+    except (CompanionDatabaseBusy, psycopg.Error) as exc:
+        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
 
 
 def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, book: str,
-           joined: datetime | None, *, start=False) -> dict:
+           *, start=False) -> dict:
     """Whether the reader may have their free taste in this book, and, with ``start``, choosing
     it while the answer is ``open``: a book with nothing to show never uses the taste up, nor,
     once no more notes will be made for this reader, one whose notes do not reach the last
@@ -862,11 +867,8 @@ def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, b
     counted = list(state["numbers"])[:TASTE_CHAPTERS]
     shown = min(place, durable)
     something = {n for n in counted if n <= shown} - set(memory.view(shown).unremembered())
-    try:
-        no_more = job == "unavailable" or gate.warm_up_over(
-            request.app.state.companion_dsn, owner_id, joined)
-    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
-        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+    no_more = (not request.app.state.settings.hosted_story_memory or job == "unavailable"
+               or _warm_up_over(request, owner_id))
     if something and (not no_more or shown >= counted[-1]):
         status = "open"
     elif no_more:
@@ -889,18 +891,16 @@ def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, b
 
 @router.get("/taste", response_model=Taste)
 def free_taste(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_owner),
-               session: AuthenticatedSession = Depends(_session),
-               joined: datetime | None = Depends(_joined)):
-    return _taste(request, owner_id, session, str(book_id), joined)
+               session: AuthenticatedSession = Depends(_session)):
+    return _taste(request, owner_id, session, str(book_id))
 
 
 @router.post("/taste", response_model=Taste)
 def start_free_taste(book_id: uuid.UUID, request: Request,
                      owner_id: OwnerId = Depends(_writer_owner),
-                     session: AuthenticatedSession = Depends(_session),
-                     joined: datetime | None = Depends(_joined)):
+                     session: AuthenticatedSession = Depends(_session)):
     """The reader's own word that this is the book. It cannot be moved. Closed on probation."""
-    return _taste(request, owner_id, session, str(book_id), joined, start=True)
+    return _taste(request, owner_id, session, str(book_id), start=True)
 
 
 @router.post("/ingest/retry")
