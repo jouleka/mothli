@@ -50,7 +50,8 @@ async function load(name: string): Promise<DictionaryFile> {
 export async function lookUp(picked: string, language = "und"): Promise<Sense[]> {
   const bare = bareText(picked);
   const word = withoutPossessive(bare).replace(/’/g, "'").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
-  if (!/^(en|eng|und)?(-|$)/i.test(language) || !/^[a-z][a-z'-]{1,39}$/.test(word) || cutShort(picked, bare)) return [];
+  // "Miss" with a capital is a title.
+  if (bare === "Miss" || !/^(en|eng|und)?(-|$)/i.test(language) || !/^[a-z][a-z'-]{1,39}$/.test(word) || cutShort(picked, bare)) return [];
   const file = await load(word.slice(0, 2).replace(/[^a-z]/g, "_")).catch(() => null);
   if (!file) return [];
   const senses = (base: string, parts = "nvar") => Object.hasOwn(file.words, base)
@@ -59,6 +60,8 @@ export async function lookUp(picked: string, language = "und"): Promise<Sense[]>
   const regular = (...endings: Ending[]) => endings.flatMap(([ending, instead, parts]) => {
     if (!ending.test(word)) return [];
     const base = word.replace(ending, instead);
+    // "hoped" is hope: hop doubles its p.
+    if (parts === "v" && !instead && /(^|[^aeiou])[aeiou][^aeiou]$/.test(base) && senses(`${base}e`, "v").length) return [];
     const found = senses(base, parts);
     // "stopped": stop.
     return found.length || instead || !/(.)\1$/.test(base) ? found : senses(base.slice(0, -1), parts);

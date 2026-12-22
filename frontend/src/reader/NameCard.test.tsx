@@ -34,6 +34,18 @@ describe("the card for a tapped name", () => {
     await waitFor(() => expect(card.textContent).toContain("his father"));
   });
 
+  test("takes the keyboard focus, and again when a second name is tapped", () => {
+    mocks.character.mockRejectedValue(new Error("offline"));
+    const card = (at: typeof anchor) => (
+      <><button>page</button><NameCard bookId="kar" bookmark={36} person={dmitri} anchor={at} onAsk={() => {}} onMore={() => {}} onClose={() => {}} /></>
+    );
+    const { rerender } = render(card(anchor));
+    expect(document.activeElement).toBe(screen.getByRole("dialog"));
+    screen.getByText("page").focus();
+    rerender(card({ ...anchor, top: 300, bottom: 320 }));
+    expect(document.activeElement).toBe(screen.getByRole("dialog"));
+  });
+
   test("a place says when it first came up and asks where it last came up, without a history", async () => {
     mocks.character.mockRejectedValue(new Error("offline"));
     const lodge = { entity_id: 9, canonical_name: "Briony Lodge", aliases: [], type: "place", revealed_at: 3 };

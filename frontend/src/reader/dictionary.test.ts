@@ -29,7 +29,7 @@ test.each([
   ["colour", ["colour n", "colour v", "colour a"]],
   // With a capital, a name unless it is a common word.
   ["Peter", []], ["Design", ["design v", "design n", "design v"]],
-  ["’tis", []],
+  ["’air", []],
   // Grammar, which WordNet knows only as something else.
   ["his", []], ["thou", []], ["might", []],
   // Also the name of a property every JavaScript object has.

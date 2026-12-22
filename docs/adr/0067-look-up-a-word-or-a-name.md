@@ -15,7 +15,7 @@ Picking text opens the selection sheet, as before. Under the picked text it now 
 - **A word's meaning.** One to three of its commonest senses (two on a phone, none beside an open note),
   for every reader, with no AI call. A name takes its place, so a Rose the reader has met is not a shrub.
 - **Nothing**, for a passage, an unknown word, a word cut short (’tis, th’), a word with a capital that
-  WordNet never met in its texts (Peter, Bennet: most likely a name), a book whose file declares a language other than
+  WordNet never met in its texts (Peter, Bennet: most likely a name), the title "Miss", a book whose file declares a language other than
   English, or a file that does not arrive. A book that declares no language counts as English.
 
 Tapped names, the page's own taps and hosted mode's lack of Explain, Define and Translate are unchanged.
@@ -32,7 +32,9 @@ notice goes with every copy: it is in that folder, linked from the sheet, and in
 - **Forms.** Irregular forms ("geese") are in the files with their base word and its part of speech, so a
   lookup reads one file and "wound" brings in the verb "wind", not the weather. Regular endings are
   WordNet's own rules, in `dictionary.ts`. A plural or an "-ing" or "-ed" word that has a meaning of its own
-  ("laying", of eggs) shows its base word's too, when WordNet met that in its texts.
+  ("laying", of eggs) shows its base word's too, when WordNet met that in its texts. "Hoped" is hope and
+  "hopped" is hop: with one consonant after one vowel, the verb that ends in e is the only one taken. Four of
+  WordNet's own comparatives are dropped, because they are words of their own (dryer, flatter, offer, squatter).
 - **Order.** WordNet counts how often each sense was met in a sample of texts. The commonest sense of
   each word and part of speech comes first, then further senses: "rose" is to rise, the flower and the
   colour, not three ways to rise. The script writes this as one weight for each sense; the browser only

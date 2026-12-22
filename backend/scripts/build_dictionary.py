@@ -56,6 +56,8 @@ NOT_THIS = {
 # Met once or twice as words, but names to nearly every reader: counted as never met, so "John" with a
 # capital shows nothing.
 NAMES = {"john", "maria"}
+# WordNet lists these as comparatives ("offer": more off). They are words of their own.
+NOT_COMPARATIVES = {"dryer", "flatter", "offer", "squatter"}
 # Never shown: what WordNet labels an obscenity or an ethnic slur, or words as one.
 COARSE = re.compile(
     r" ;u (?:07124340|06718862) n |ethnic slur|(?:term is regarded as|now considered) offensive"
@@ -112,7 +114,8 @@ def build(source: Path, out: Path = OUT) -> None:
         word, rest = key.split("%")
         counted[word, "nvara"[int(rest[0]) - 1], offset] = int(count)
 
-    irregular = {name: [line.split() for line in lines(f"{name}.exc")] for name in PARTS}
+    irregular = {name: [line.split() for line in lines(f"{name}.exc") if line.split()[0] not in NOT_COMPARATIVES]
+                 for name in PARTS}
     # "Felt" is a cloth WordNet never counted, which the commoner "feel" would hide.
     hidden = {form for forms in irregular.values() for form, *_ in forms if not form.endswith("ed")}
 

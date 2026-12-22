@@ -75,11 +75,11 @@ export function NameCard({
     return () => { observer?.disconnect(); window.removeEventListener("resize", position); };
   }, [anchor, detail]);
 
-  // A card not placed yet is hidden, and nothing hidden can take the focus.
+  // A card not placed yet is hidden, and nothing hidden can take the focus. A second name moves the same card.
   const placed = place !== null;
   useEffect(() => {
     if (placed) ref.current?.focus();
-  }, [placed]);
+  }, [placed, anchor]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
