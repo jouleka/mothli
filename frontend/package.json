@@ -36,7 +36,8 @@
     "vitest": "^4.1.11"
   },
   "overrides": {
-    "@xmldom/xmldom": "^0.8.13"
+    "@xmldom/xmldom": "^0.8.13",
+    "parse5": "^8.1.1"
   },
   "engines": {
     "node": ">=22.12.0"
