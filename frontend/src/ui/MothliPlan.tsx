@@ -145,6 +145,15 @@ function useTasteOffer(bookId: string | undefined, at: number | undefined) {
   return taste === "offer" ? offer : taste === "elsewhere" ? taste : null;
 }
 
+/** Among the chat's shortcuts, always in sight there: the way to the free taste, in the cast,
+ * while it may be had in this book or is running in it. */
+export function TasteDoor({ bookId, at, onOpen }: { bookId: string; at: number; onOpen: () => void }) {
+  const taste = useTaste(bookId);
+  const offer = useTasteOffer(bookId, at);
+  if (offer !== "open" && typeof taste !== "number") return null;
+  return <button type="button" className="lp-chip" onClick={onOpen}>{TASTE_DOOR}</button>;
+}
+
 /** Under the cast and the story of the free taste, once its last chapter is finished. */
 export function TasteEnd({ chapter }: { chapter: string | null }) {
   const { buttonRef, open, sheet } = usePlanSheet();
@@ -167,14 +176,11 @@ export function MothliInvitation({
   replaced = true,
   bookId,
   at,
-  onTaste,
 }: {
   why: MothliStanding["why"];
   /** The book, where the free taste may be offered in it, and the reader's place in it. */
   bookId?: string;
   at?: number;
-  /** In the chat: opens the cast, where the free taste is. */
-  onTaste?: () => void;
   /** The home chat's handwriting rather than a panel's. */
   home?: boolean;
   scope?: RefObject<HTMLElement>;
@@ -182,17 +188,22 @@ export function MothliInvitation({
 }) {
   const textRef = useRef<HTMLParagraphElement>(null);
   const { buttonRef, open, sheet } = usePlanSheet();
-  const taste = useTaste(bookId);
   const [refused, setRefused] = useState(false);
   const found = useTasteOffer(bookId, at);
-  const offer = refused ? null : found;
+  const offer = refused ? "elsewhere" : found;
   const [choosing, setChoosing] = useState(false);
   const [failed, setFailed] = useState(false);
-  // The chat keeps today's words; the cast and the story wait for the ones to say.
-  const waiting = !onTaste && offer === undefined;
+  const waiting = offer === undefined;
   useReadOut(textRef, replaced, scope, waiting);
   // The server asks about AI companies before the plan (ADR 0047): so does every panel.
   const consentNeed = useAiConsentNeed();
+  // The button they pressed may be gone with the answer: the words in its place take focus, or the
+  // tab over the consent step.
+  const pressed = useRef(false);
+  useEffect(() => {
+    if (pressed.current && (!document.activeElement || document.activeElement === document.body))
+      (textRef.current ?? scope?.current?.querySelector<HTMLElement>(".lp-companion-tabs .is-active"))?.focus({ preventScroll: true });
+  }, [refused, consentNeed]);
   if (consentNeed) return <MothliConsent need={consentNeed} home={home} />;
 
   const ended = why === "plan";
@@ -201,35 +212,34 @@ export function MothliInvitation({
   // The panel comes back in its place when the server has fixed the book.
   const choose = async () => {
     if (!bookId || choosing) return;
+    pressed.current = true;
     setChoosing(true);
     setFailed(false);
     try {
       noteTaste(await api.taste(bookId, true));
     } catch (error) {
-      // Another device chose another book first: today's invitation. Without the reader's OK about
-      // AI companies, the consent step is here instead.
+      // Another device chose another book first. Without the reader's OK about AI companies, the
+      // consent step is here instead.
       if (error instanceof ApiError && error.status === 402) setRefused(true);
       else setFailed(!aiConsentNeeded());
     } finally {
       setChoosing(false);
     }
   };
-  const asking = !onTaste && offer === "open";
+  const asking = offer === "open";
   return (
     <div className={home ? "ml-hc-hello mothli-invite mothli-invite--home" : "memory-state mothli-invite"}>
       {!home && <Moth mood={ended ? "sleepy" : "curious"} size={64} />}
       <p ref={textRef} tabIndex={-1} className={home ? "ml-hc-hand" : "lp-voice"}>
-        {!onTaste && offer ? TASTE[offer] : INVITATIONS[ended ? "plan" : "new"]}
+        {offer ? TASTE[offer] : INVITATIONS[ended ? "plan" : "new"]}
       </p>
       {failed && <p role="alert">{TASTE.failed}</p>}
-      {asking && <div><Button variant="primary" disabled={choosing} onClick={() => void choose()}>{TASTE_YES}</Button></div>}
+      {asking && <div><Button variant="primary" aria-disabled={choosing} onClick={() => void choose()}>{TASTE_YES}</Button></div>}
       <div>
         <Button ref={buttonRef} variant={asking ? "secondary" : "primary"} aria-haspopup="dialog" onClick={open}>
           {ended ? KEEP_TALKING : START_TALKING}
         </Button>
       </div>
-      {onTaste && (offer === "open" || typeof taste === "number") &&
-        <div><Button variant="secondary" onClick={onTaste}>{TASTE_DOOR}</Button></div>}
       <a href="/?sample=pride" target="_blank" rel="noopener">Try a sample book <span className="sr-only">(opens in a new tab)</span>↗</a>
       {sheet}
     </div>

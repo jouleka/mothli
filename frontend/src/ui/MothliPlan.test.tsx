@@ -302,13 +302,23 @@ describe("the free taste (ADR 0066): the cast and the story of one book, before 
     expect(screen.queryByRole("button", { name: TASTE_DOOR })).toBeNull();
   });
 
-  test("another device chose another book first: the yes is met by the invitation, not “try again”", async () => {
+  test("the yes that fails keeps focus; another device's book is told at once, and takes it", async () => {
     setMothliStanding({ state: "new", why: null, taste: none });
+    let refusal: () => Promise<unknown> = () => Promise.reject(new ApiError("busy", 503));
     mocks.taste.mockImplementation((_book: string, start?: boolean) =>
-      start ? planNeeded(null)() : Promise.resolve({ status: "open", ...none }));
+      start ? refusal() : Promise.resolve({ status: "open", ...none }));
     render(panel(2));
-    fireEvent.click(await screen.findByRole("button", { name: TASTE_YES }));
-    expect(await screen.findByText(INVITATIONS.new)).toBeTruthy();
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
+    fireEvent.click(yes);                                  // while the first is on its way
+    expect(await screen.findByText(TASTE.failed)).toBeTruthy();
+    expect(mocks.taste.mock.calls.filter(([, start]) => start)).toHaveLength(1);
+    expect(document.activeElement).toBe(yes);
+    refusal = planNeeded(null);
+    fireEvent.click(yes);
+    const words = await screen.findByText(TASTE.elsewhere);
+    expect(document.activeElement).toBe(words);
     expect(screen.queryByText(TASTE.failed)).toBeNull();
   });
 
@@ -327,8 +337,11 @@ describe("the free taste (ADR 0066): the cast and the story of one book, before 
       throw new ApiError("no", 403, "ai_consent_required");
     });
     render(panel(2));
-    fireEvent.click(await screen.findByRole("button", { name: TASTE_YES }));
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
     expect(await screen.findByRole("region", { name: "Before we talk" })).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Cast" }));
     act(() => noteAiConsentGiven());
     expect(await screen.findByText(TASTE.open)).toBeTruthy();
     expect(screen.queryByText(TASTE.failed)).toBeNull();

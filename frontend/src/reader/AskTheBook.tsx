@@ -34,7 +34,7 @@ import { Button } from "../ui/Button";
 import { companionErrors, needsPlan } from "../ui/companionPause";
 import { Icon } from "../ui/Icon";
 import { Moth, type MothMood } from "../ui/Moth";
-import { KEPT_SAID, KeptQuestion, MothliInvitation, TasteEnd } from "../ui/MothliPlan";
+import { KEPT_SAID, KeptQuestion, MothliInvitation, TasteDoor, TasteEnd } from "../ui/MothliPlan";
 import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
 import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding, useTaste } from "../ui/mothliStanding";
 import { type ChapterName, PeoplePanel, remindPrompt, StoryPanel } from "./StoryMemory";
@@ -744,13 +744,13 @@ export function AskTheBook({
                 }}
               />
             ) : (
-              <MothliInvitation key={tab} why={standing?.why ?? null} scope={rootRef} bookId={bookId} at={bookmark}
-                onTaste={() => setTab("people")} />
+              <MothliInvitation key={tab} why={standing?.why ?? null} scope={rootRef} />
             )}
           </div>
           <div className="mothli-bottom lp-bottom">
             {!kept && !selection && !consentNeed && chips.length > 0 && (
               <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
+                <TasteDoor bookId={bookId} at={bookmark} onOpen={() => setTab("people")} />
                 {promptButtons}
               </div>
             )}
