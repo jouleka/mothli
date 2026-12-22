@@ -1,7 +1,7 @@
 /** What the reader is shown: every fixed line of the companion's conversations, and how a reply
  * becomes the words on screen. Moved unchanged from `AskTheBook.tsx`, `HomeChat.tsx`,
- * `SelectionAssistant.tsx` and `ui/companionPause.ts`; the free taste's and a picked name's, which the
- * apps say too. */
+ * `SelectionAssistant.tsx` and `ui/companionPause.ts`; the free taste's, a picked name's and the first
+ * session's, which the apps say too. */
 import type { AskAnswer } from "./wire";
 
 // ---- Pauses (ui/companionPause.ts): ADR 0041 section 6. ----
@@ -67,6 +67,27 @@ export const tasteEnd = (chapter: string | null) =>
 /** The button that opens the card of the person, place, group or thing the picked text names. */
 export const nameQuestion = (name: string, type?: string) =>
   !type || type === "character" ? `Who is ${name}?` : `About ${name}`;
+
+// ---- The first session (companion/firstSession.ts, ADR 0069). ----
+/** The free library's three books on an empty shelf. */
+export const FIRST_BOOKS_LINE = "Start with one of these and you’ll be reading in a moment.";
+export const FIRST_BOOKS_TITLE = "Free, and open on page one";
+/** On a new reader's first pages, until they pick something: where a finger does it, and a mouse. */
+export const HOLD_A_WORD = "Hold any word to see what it means.";
+export const DOUBLE_CLICK_A_WORD = "Double-click any word to see what it means.";
+/** At the end of a chapter, once in a book, while the free taste may be had in it (`TASTE_DOOR`). */
+export const tasteAsk = (chapter: string) => `That’s ${chapter} read. Shall I show you who’s who so far?`;
+/** At the foot of the first cast a reader sees. */
+export const CAST_LINE = "On the page, the names I know carry a dotted line. Press one whenever you forget who they are.";
+export const TRY_TITLE = "Things to try";
+export const TRY_HIDE = "Hide";
+export const TRY = {
+  word: "Look up a word",
+  cast: "See who’s who in your book",
+  name: "Press a name on the page",
+  line: "Save a line you like",
+  list: "Bring in your Goodreads list",
+};
 
 /** A reply in the book, as the reader reads it. */
 export function readableAnswer(answer: AskAnswer): string {

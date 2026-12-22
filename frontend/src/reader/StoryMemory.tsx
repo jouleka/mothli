@@ -8,8 +8,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { EarlierNote, isBack } from "../series/Earlier";
 import { RefresherDoor } from "../series/Refresher";
 import { api, type ChapterNote, type Character, type CharacterScene, type EntityId, type StoryEntity } from "../api";
+import { CAST_LINE } from "../companion/lines";
 import { readerNames, searchEntities, STORY_KINDS } from "../companion/storySearch";
 import { Icon, type IconName } from "../ui/Icon";
+import { firstNotes, namesOnPage, noteFirst } from "../ui/firstSession";
 import { Moth } from "../ui/Moth";
 import { PersonAvatar, toneFor } from "../ui/PersonAvatar";
 export { PersonAvatar, toneFor };
@@ -434,6 +436,15 @@ export function PeoplePanel({
   const others = kinds.some((item) => item.type !== "character");
   const matches = useMemo(() => query.trim() ? searchEntities(sorted, query) : [], [sorted, query]);
   const people = sorted.filter((entry) => isPerson(entry.type));
+  // The first cast a reader sees says, once, where else its names are (ADR 0069): above the names,
+  // so it is on screen when it is noted.
+  const [told] = useState(() => firstNotes().has("castLine") || !namesOnPage());
+  const listed = people.length > 0 && selected == null && !connections && !failed;
+  useEffect(() => {
+    if (!listed) return;
+    noteFirst("done:cast");
+    if (!told) noteFirst("castLine");
+  }, [listed, told]);
 
   if (connections && sceneLookup?.atlas) return <>{notice}<Connections
     key={JSON.stringify([sceneLookup.navigationScope ?? sceneLookup.scope, bookmark, selected])} current={atlas} lookup={sceneLookup} start={selected}
@@ -585,6 +596,7 @@ export function PeoplePanel({
           ? `${count === 1 ? "person" : "people"} in your cast`
           : `${count === 1 ? shownKind.one : shownKind.many} so far`}
       </p>}
+      {listed && !told && !typing && <p className="memory-intro">{CAST_LINE}</p>}
       {closest && <p className="memory-intro">Closest names I know so far</p>}
       {typing && !rows.length && sceneLookup?.mentions && sceneLookup.locate ? (
         <ReadPages key={`${sceneLookup.scope}|${bookId}:${bookmark}|${query}`} query={query.trim()} lookup={sceneLookup} bookmark={bookmark} />

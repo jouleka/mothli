@@ -41,6 +41,7 @@ vi.mock("../api", () => ({
 
 import { api } from "../api";
 import { streakName } from "../journey/journey";
+import { firstNotes } from "../ui/firstSession";
 import { setMothliStanding } from "../ui/mothliStanding";
 import { ENTRY_LABEL } from "../history/words";
 import { Shelf } from "./Shelf";
@@ -751,6 +752,27 @@ describe("The free library", () => {
     await user.click(await screen.findByRole("button", { name: "Nothing to hand? Browse the free library" }));
     expect(onBrowse).toHaveBeenCalled();
     expect(mocks.classics).toHaveBeenCalledWith({ limit: 1 });
+  });
+
+  // Catches: a cover on the empty shelf adding a second copy, or the book opening on "Already
+  // partway through?"; or a refusal leaving the reader with nothing said and nothing to press.
+  test("one press on an empty shelf's book adds it and opens it from its beginning", async () => {
+    mocks.classics.mockResolvedValue(catalogue);
+    mocks.addClassic.mockRejectedValueOnce(new Error("The library is not answering.")).mockResolvedValue({ book_id: "holmes" });
+    const onOpen = vi.fn();
+    render(<Shelf onOpen={onOpen} onBrowse={() => {}} />);
+    const cover = await screen.findByRole("button", { name: "Start reading Sherlock Holmes, Arthur Conan Doyle" });
+    cover.focus();
+    fireEvent.click(cover);
+    expect(await screen.findByText(/The library is not answering/)).toBeTruthy();
+    expect(document.activeElement).toBe(cover);
+    expect((cover as HTMLButtonElement).disabled).toBe(false);
+    expect(onOpen).not.toHaveBeenCalled();
+    fireEvent.click(cover);
+    fireEvent.click(cover);
+    await waitFor(() => expect(onOpen).toHaveBeenCalledWith("holmes", "start"));
+    expect(mocks.addClassic.mock.calls).toEqual([["1661"], ["1661"]]);
+    expect(firstNotes().has("began")).toBe(true);   // an empty shelf is a new reader's
   });
 
   test("a shelf with books has a tile for it, saying how many books there are", async () => {

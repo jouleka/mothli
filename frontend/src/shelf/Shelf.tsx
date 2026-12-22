@@ -1,4 +1,7 @@
+import { addToShelf } from "../library/addToShelf";
 import { classicArt, ownedArt } from "../library/coverArt";
+import { FIRST_BOOKS, thingsToTry, type Deed } from "../companion/firstSession";
+import { FIRST_BOOKS_LINE, FIRST_BOOKS_TITLE } from "../companion/lines";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { api, type Book, type ClassicsCatalog } from "../api";
 import { readingStreak, recentDays, streakName } from "../journey/journey";
@@ -22,7 +25,9 @@ import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupported
 import { readLastPassage, sinceLabel } from "../reader/lastPassage";
 import { shelfJourney } from "../reader/chapterPlace";
 import { keptQuestion, useKeptQuestion } from "../ui/keptQuestion";
-import { useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { namesOnPage, noteFirst, useFirstNotes } from "../ui/firstSession";
+import type { Arrival } from "../ui/firstSession";
 import { FirstBookInvitation, firstBookInvitationSeen, noteFirstBookInvitationSeen } from "./FirstBookInvitation";
 import { Account } from "./Account";
 import { keptWithoutPlanNote, takeKeptWithoutPlan } from "./SignIn";
@@ -31,6 +36,7 @@ import { HomeChat } from "./HomeChat";
 import { inAFewWords, slots, volumeName, withAdded, type Series, type SeriesShelf, type SeriesSuggestion } from "../series/model";
 import { SeriesEditor } from "../series/SeriesEditor";
 import { SeriesThread } from "../series/SeriesThread";
+import { ThingsToTry } from "./ThingsToTry";
 import "./shelf-redesign.css";
 
 const recentKey = (owner: string) => `litlet.library-recent:${owner}`;
@@ -179,7 +185,7 @@ export function Shelf({
   onSeries?: (id: string) => void;
   /** Opens the reading history brought in from other apps; the link is not shown without it. */
   onHistory?: () => void;
-  onOpen: (id: string) => void;
+  onOpen: (id: string, arrive?: Arrival) => void;
   /** Opens the free library; the tile is not shown without it. */
   onBrowse?: () => void;
   session?: OfflineSession | null;
@@ -232,8 +238,11 @@ export function Shelf({
   const [layout, setLayout] = useState<"grid" | "list">("grid");
   const [dragging, setDragging] = useState(false);
   const [journey, setJourney] = useState<Journey | null>(null);
-  // The free library: offered only when the server has a catalogue to offer.
-  const [classics, setClassics] = useState<ClassicsCatalog | null>(null);
+  /** The language of the book on the open spread, once its first page of facts is here. */
+  const [spoken, setSpoken] = useState<{ id: string; language?: string } | null>(null);
+  // The free library: offered only when the server has a catalogue to offer. Undefined until it
+  // has answered.
+  const [classics, setClassics] = useState<ClassicsCatalog | null>();
   const [recentState, setRecent] = useState(() => ({
     owner,
     ids: readRecent(owner),
@@ -286,9 +295,10 @@ export function Shelf({
   const loadClassics = useCallback(async () => {
     try {
       const catalog = await Promise.resolve().then(() => api.classics({ limit: 1 }));
-      if (mounted.current && catalog?.enabled && catalog.books.length) setClassics(catalog);
+      if (mounted.current) setClassics(catalog?.enabled && catalog.books.length ? catalog : null);
     } catch {
       /* no catalogue on this server: the shelf simply doesn't offer one */
+      if (mounted.current) setClassics(null);
     }
   }, []);
   useEffect(() => {
@@ -338,32 +348,40 @@ export function Shelf({
   const spotlightId = spotlight?.book_id;
   // A new reader's first book on the shelf: Mothli's one invitation about it, shown once (noted as
   // seen the moment it shows). Never to a reader who has or had the plan, never where the server
-  // has no chat, and never over a question the reader asked anyway and is kept for them.
-  const standingState = useMothliStanding()?.state;
+  // has no chat, never over a question the reader asked anyway and is kept for them, and never
+  // beside the free taste, which gives for nothing what the card says comes with the plan.
+  const standing = useMothliStanding();
+  const standingState = standing?.state;
+  const tasting = !!standing?.taste;
   const homeKept = useKeptQuestion("home");
   const [invited, setInvited] = useState<Book | null>(null);
   useEffect(() => {
-    if (invited || !chat || standingState !== "new" || !books?.length || homeKept) return;
+    if (invited || !chat || standingState !== "new" || tasting || !books?.length || homeKept) return;
     if (firstBookInvitationSeen() || books.some((book) => keptQuestion({ book: book.book_id }))) return;
     noteFirstBookInvitationSeen();
     setInvited(books.find((book) => arriving.has(book.book_id)) ?? spotlight ?? books[0]);
-  }, [invited, chat, standingState, books, homeKept, arriving, spotlight]);
-  const showInvitation = invited && standingState === "new" && !homeKept;
-  const endInvitation = () => {
-    setInvited(null);
+  }, [invited, chat, standingState, tasting, books, homeKept, arriving, spotlight]);
+  const showInvitation = invited && standingState === "new" && !tasting && !homeKept;
+  const readOn = () => {
     // The card held focus: carry on where the reader reads.
     window.setTimeout(() =>
       (document.querySelector<HTMLElement>(".ml-spread-cta") ?? document.getElementById("library-main"))?.focus());
+  };
+  const endInvitation = () => {
+    setInvited(null);
+    readOn();
   };
   /* Chapter path for the continue card: fetched lazily, and silently absent when unavailable. */
   useEffect(() => {
     if (!spotlightId) return;
     let dead = false;
+    const opened = Promise.resolve()
+      .then(() => api.manifest(spotlightId))
+      .catch(() => null);
+    void opened.then((manifest) => !dead && setSpoken({ id: spotlightId, language: manifest?.content_language }));
     void Promise.all([
       Promise.resolve().then(() => api.position(spotlightId)),
-      Promise.resolve()
-        .then(() => api.manifest(spotlightId))
-        .catch(() => null),
+      opened,
     ])
       .then(([position, manifest]) => {
         const bookmark = Math.max(0, Math.floor(Number(position.bookmark) || 0));
@@ -426,9 +444,40 @@ export function Shelf({
       setOfflineBusy(null);
     }
   };
-  const openBook = (id: string) => {
+  const openBook = (id: string, ...arrive: [Arrival?]) => {
     setRecent({ owner, ids: noteOpened(owner, id) });
-    onOpen(id);
+    onOpen(id, ...arrive);
+  };
+  // One of the three books on an empty shelf: added as the library adds it, then opened.
+  const [starting, setStarting] = useState<string | null>(null);
+  const startReading = async (classic: string, title: string) => {
+    if (importLock.current) return;
+    importLock.current = true;
+    setStarting(title);
+    setErr(null);
+    try {
+      const id = await addToShelf(classic);
+      if (mounted.current) openBook(id, "start");
+    } catch (error) {
+      if (mounted.current) setErr(msg(error));
+    } finally {
+      importLock.current = false;
+      if (mounted.current) setStarting(null);
+    }
+  };
+  // Things to try (ADR 0069): the cast to look at is the free taste's own book, once it is chosen.
+  const notes = useFirstNotes();
+  const consentMissing = !!useAiConsentNeed();
+  const castBook = books?.find((book) => book.book_id === (standing?.taste?.book_id ?? spotlightId));
+  const toTry = spoken && spoken.id === spotlightId ? thingsToTry(notes, {
+    language: spoken.language, chat: chat && !!castBook, standing: session === undefined ? undefined : standing, consentMissing,
+    names: namesOnPage(), history: !!onHistory && offersHistory(session),
+  }) : [];
+  const tryOut = (deed: Deed) => {
+    if (deed === "list") onHistory?.();
+    else if (deed === "cast" && castBook) openBook(castBook.book_id, "cast");
+    else if (deed === "name" && castBook) openBook(castBook.book_id);
+    else if (spotlight) openBook(spotlight.book_id);
   };
   const needle = query.trim().toLocaleLowerCase();
   const filtered = useMemo(() => {
@@ -490,6 +539,13 @@ export function Shelf({
     await api.notTogether(one.books.map((member) => member.book_id)).catch(() => {});
   };
   const libraryEmpty = books !== null && books.length === 0;
+  // On an empty shelf the free library's place is kept, unseen, until the server has said whether
+  // it has one, so that nothing below it jumps.
+  const firstBooks = classics !== null && !!onBrowse;
+  const unseen = classics ? undefined : { visibility: "hidden" } as const;
+  useEffect(() => {
+    if (libraryEmpty) noteFirst("began");
+  }, [libraryEmpty]);
   const spotJourney = journey && journey.id === spotlightId ? journey : null;
   const resuming = !!featured || (spotJourney?.done ?? 0) > 0 || (spotJourney?.place ?? 0) > 0;
   const addLabel = busy ? "adding a book" : "add a book";
@@ -834,21 +890,38 @@ export function Shelf({
             <div className="ml-page ml-page--left">
               <p className="m-kicker">Chapter one</p>
               <h2 className="ml-spread-title">Make yourself at home.</h2>
-              <p className="ml-spread-lede">{classics && onBrowse ? "Start with a book you own or pick a free classic." : "Add your first book and I’ll read along."}</p>
+              <p className="ml-spread-lede" style={firstBooks ? unseen : undefined}>{firstBooks ? FIRST_BOOKS_LINE : "Add your first book and I’ll read along."}</p>
+              {firstBooks && (
+                <div className="ml-picks" style={unseen} role="group" aria-labelledby="ml-picks-title">
+                  <p className="m-kicker" id="ml-picks-title">{FIRST_BOOKS_TITLE}</p>
+                  <ul>
+                    {FIRST_BOOKS.map(({ id, title, author }) => (
+                      <li key={id}>
+                        <button type="button" aria-disabled={busy || !!starting} data-starting={starting === title || undefined}
+                          aria-label={`Start reading ${title}, ${author}`} onClick={() => void startReading(id, title)}>
+                          <BookCover book={{ book_id: id, title, author, source: `gutenberg:${id}` }} eager />
+                          <span aria-hidden="true">{title}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                  {starting && <Errand kind="library" title={starting} />}
+                </div>
+              )}
               <div className="ml-spread-foot">
                 <Button
                   variant="primary"
                   className="ml-spread-cta"
                   aria-label={addLabel}
                   aria-busy={busy}
-                  disabled={busy}
+                  disabled={busy || !!starting}
                   onClick={() => fileInput.current?.click()}
                 >
                   {busy ? "Adding your book…" : "Add a book"}
                 </Button>
                 <p className="ml-progress-where">or drop a book file anywhere</p>
-                {classics && onBrowse && (
-                  <button type="button" className="ml-classics-link" onClick={onBrowse}>
+                {firstBooks && (
+                  <button type="button" className="ml-classics-link" style={unseen} onClick={onBrowse}>
                     Nothing to hand? Browse the free library
                   </button>
                 )}
@@ -869,6 +942,12 @@ export function Shelf({
         )}
 
         {showInvitation && <FirstBookInvitation book={invited} onDone={endInvitation} />}
+        {browsingAll && !showInvitation && toTry.length > 0 && (
+          <ThingsToTry rows={toTry} onTry={tryOut} onHide={() => {
+            noteFirst("hidden");
+            readOn();
+          }} />
+        )}
 
         {chat && "homeConversation" in api && <HomeChat shelfEmpty={libraryEmpty} invitedElsewhere={!!showInvitation} onShelfChanged={() => void refresh()} />}
 

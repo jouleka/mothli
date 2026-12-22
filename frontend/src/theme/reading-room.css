@@ -99,6 +99,22 @@
 .ml-first .ml-spread-title { max-width: 10em; }
 .ml-first .ml-spread-lede { max-width: 22em; }
 .ml-first .ml-spread-foot { gap: 10px; }
+/* Three books to begin with, on an empty shelf (ADR 0069). */
+.ml-picks { width: 100%; max-width: 430px; margin-top: 12px; }
+.ml-picks ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; margin: 10px 0 0; padding: 0; list-style: none; }
+.ml-picks button {
+  display: grid; align-content: start; gap: 9px; width: 100%; height: 100%; padding: 0; border: 0; background: none;
+  color: var(--m-ink); font: 500 14px/1.25 var(--m-ui); text-align: inherit; overflow-wrap: anywhere; cursor: pointer;
+}
+.ml-picks button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: 6px; border-radius: 4px; }
+.ml-picks .book-cover { box-shadow: 0 2px 1px #271a0e33, 0 12px 18px -10px #271a0e66; }
+.ml-picks button[aria-disabled="true"] { cursor: default; opacity: .45; }
+.ml-picks button[data-starting] { opacity: 1; }
+.ml-picks .errand { margin-top: 14px; }
+@media (prefers-reduced-motion: no-preference) {
+  .ml-picks .book-cover { transition: transform .3s var(--lp-ease); }
+  .ml-picks button:not([aria-disabled="true"]):hover .book-cover { transform: translateY(-4px); }
+}
 .ml-first-art { width: min(100%,420px); margin: auto; height: auto; }
 .ml-room .ml-first .ml-note { flex-direction: row; align-items: flex-start; padding: 14px 18px; gap: 12px; background: var(--m-surface); box-shadow: var(--m-shadow); transform: rotate(-1.5deg); }
 .ml-room .ml-first .ml-note .moth { width: 35px; height: auto; }
@@ -174,6 +190,7 @@
   .ml-first .ml-spread-title { max-width: none; font-size: 44px; }
   .ml-first .ml-spread-lede { margin-inline: auto; font-size: 19px; }
   .ml-first .ml-spread-foot { align-items: center; }
+  .ml-picks { margin-inline: auto; }
   .ml-room .ml-first .ml-note { max-width: 460px; margin: auto; text-align: left; }
   .ml-first-art { max-width: 300px; }
   .ml-room .ml-toolbar { gap: 9px; }
@@ -274,6 +291,10 @@
   content: ""; position: absolute; right: -4px; top: -5px; width: 9px; height: 15px;
   background: var(--m-accent); clip-path: polygon(0 0,100% 0,100% 100%,50% 75%,0 100%);
 }
+/* The word hint, in the progress line's place (ADR 0069). */
+.mr .mr-hint { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 0; margin: 0; font: 500 22px/1.1 var(--m-hand); color: var(--m-mothli-ink); }
+.mr .mr-hint .moth { flex: none; }
+@media (max-width: 480px) { .mr .mr-hint { font-size: 20px; text-wrap: balance; } }
 .mr .mr-progress .mr-percent { color: var(--m-accent); font-weight: 600; }
 .mr .mr-turn { border-radius: 50%; }
 .mr .mc-moth { color: var(--m-mothli-ink); box-shadow: 0 3px 0 var(--m-surface-2), 0 4px 0 var(--m-line-strong), 0 8px 20px -10px #2e170a88; }
@@ -330,6 +351,20 @@
 .ml-room .ml-first-invite-body { grid-template-columns: 1fr auto; align-items: center; width: 100%; }
 .ml-room .ml-first-invite-words { max-width: 54ch; }
 .ml-room .ml-first-invite-actions .ui-button { min-height: 44px; }
+/* Things to try: a new reader's few first steps, in the invitation's place (ADR 0069). */
+.ml-try { margin-top: 25px; padding: 10px 8px 8px 24px; border: 1px solid var(--m-line-strong); border-radius: 6px; background: var(--m-surface); font: 400 16px/1.35 var(--m-ui); }
+.ml-try header { display: flex; align-items: center; gap: 10px; color: var(--m-soft); font-size: 13px; }
+.ml-try h2 { margin: 0; font: 600 24px/1.1 var(--m-display); color: var(--m-ink); }
+.ml-try header button { min-height: 44px; margin-left: auto; padding: 0 16px; border: 0; background: none; color: var(--m-accent); font: 600 15px var(--m-ui); cursor: pointer; }
+.ml-try ul { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,300px),1fr)); column-gap: 32px; margin: 0; padding: 0; list-style: none; }
+.ml-try li > * { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; margin: 0; padding: 0 16px 0 0; color: var(--m-soft); }
+.ml-try li > button { border: 0; background: none; color: var(--m-ink); font: 500 16px/1.35 var(--m-ui); text-align: left; cursor: pointer; }
+.ml-try li > button > svg { margin-left: auto; color: var(--m-soft); }
+.ml-try button:hover { color: var(--m-accent); }
+.ml-try button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: -2px; border-radius: 4px; }
+.ml-try-tick { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border: 1.6px solid currentColor; border-radius: 50%; }
+.ml-try p .ml-try-tick { border: 0; background: #2e6b4a; color: #fffdf7; }
+:root[data-theme="dark"] .ml-try p .ml-try-tick { background: #8fc3a4; color: #1e1a15; }
 .ml-room .ml-home-chat { min-height: 0; gap: 15px; padding: clamp(18px,3vw,32px); }
 .ml-room .ml-hc-head {
   position: static; width: auto; grid-template-columns: auto 1fr auto; gap: 6px 14px;

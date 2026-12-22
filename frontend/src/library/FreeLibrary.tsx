@@ -11,13 +11,13 @@ import {
 } from "react";
 import {
   api,
-  ApiError,
   type Classic,
   type ClassicDetail,
   type ClassicShelf,
   type ClassicsCatalog,
   type ClassicsSearch,
 } from "../api";
+import { addToShelf } from "./addToShelf";
 import { classicArt, ownedArt } from "./coverArt";
 import { BookCover } from "../shelf/Shelf";
 import { Button } from "../ui/Button";
@@ -295,17 +295,8 @@ function BookSheet({
     setAdding(true);
     setError(null);
     try {
-      const added = await api.addClassic(book.id);
-      onAdded(book, added.book_id);
+      onAdded(book, await addToShelf(book.id));
     } catch (problem) {
-      // Hosted mode: it is on the shelf already (added from elsewhere meanwhile), which is what was asked.
-      if (problem instanceof ApiError && problem.code === "already_on_shelf") {
-        const shelved = await api.classic(book.id).catch(() => null);
-        if (shelved?.book_id) {
-          onAdded(book, shelved.book_id);
-          return;
-        }
-      }
       setError(problem instanceof Error && problem.message ? problem.message : "Couldn’t add this book. Try again.");
     } finally {
       setAdding(false);

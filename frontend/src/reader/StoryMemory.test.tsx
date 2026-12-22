@@ -10,6 +10,7 @@ import { blank } from "./atlasModel";
 import { ApiError, type Atlas, entitiesFromGraph, type EntityId } from "../api";
 import { CATCHING_UP, PeoplePanel, StoryPanel, titleWords, toneFor } from "./StoryMemory";
 import type { SceneLookup } from "./LastScene";
+import { firstNotes, noteFirst } from "../ui/firstSession";
 
 // Hosted ids are UUIDs (ADR 0042 part 4); local ids are numbers.
 const MARA = "6f1c2a7e-0b7d-4c55-9e3b-1d2f3a4b5c6d";
@@ -31,6 +32,28 @@ beforeEach(() => {
   mocks.ingest.mockResolvedValue(progress("idle"));
   // An older server's cast, as `api.entities` answers it; new tests answer entities themselves.
   mocks.entities.mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
+});
+
+// Catches: the line about names on the page shown with no one in the cast, or a second time; or
+// under a list that puts it out of sight.
+test("the first cast a reader sees says, once, that names on the page can be pressed", async () => {
+  localStorage.clear();
+  noteFirst("began");
+  const line = /^On the page, the names I know carry a dotted line/;
+  mocks.graph.mockResolvedValueOnce(graph(1, [])).mockResolvedValue(graph(3, [person(MARA, "Mara", 3)]));
+  const empty = render(<PeoplePanel bookId="b" bookmark={1} onAsk={() => {}} />);
+  await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
+  await act(async () => {});
+  expect(screen.queryByText(line)).toBeNull();
+  expect(firstNotes().has("done:cast")).toBe(false);
+  empty.unmount();
+  const first = render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);
+  expect((await screen.findByText(line)).previousElementSibling?.textContent).toBe("1 person in your cast");
+  expect(firstNotes().has("done:cast")).toBe(true);
+  first.unmount();
+  render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);
+  await screen.findByRole("button", { name: /Mara/ });
+  expect(screen.queryByText(line)).toBeNull();
 });
 
 describe("the cast and the story with hosted ids", () => {

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { GraphNode } from "../api";
 import { nameQuestion } from "../companion/lines";
 import { entityNamed } from "../companion/storySearch";
+import { noteFirst } from "../ui/firstSession";
 import { bareText, DICTIONARY_LICENSE, DICTIONARY_NAME, lookUp, PARTS, type Sense, withoutPossessive } from "./dictionary";
 import type { TapRect } from "./nameTaps";
 
@@ -27,9 +28,16 @@ export function SelectionLookup({ text, language, cast, onName }: {
   }, [cast, bare]);
   const [senses, setSenses] = useState<Sense[]>([]);
   useEffect(() => {
-    if (person) return;
+    if (person) {
+      noteFirst("done:word");
+      return;
+    }
     let live = true;
-    void lookUp(text, language).then((found) => live && setSenses(found));
+    void lookUp(text, language).then((found) => {
+      if (!live) return;
+      setSenses(found);
+      if (found.length) noteFirst("done:word");
+    });
     return () => {
       live = false;
     };

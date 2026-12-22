@@ -206,3 +206,6 @@ The Notebook's one export control offers Markdown, made in the browser by a func
 
 ### D65 — A free taste in one book — **Proposed** (2026-12-22)
 A reader who never had a plan may see the cast and the story so far in one book they choose, once, for its first three chapters and never past what they have read. It shows notes already made and pays for nothing. The chats stay behind the plan. Behind `HOSTED_FREE_TASTE`, off by default; hosted migration 0066 is additive. Amends ADR 0046. See [ADR 0066](adr/0066-a-free-taste-in-one-book.md).
+
+### D66 — A guided first session — **Proposed** (2026-12-22)
+No tour: an empty shelf offers three free books that open at once, and each of Mothli's helps is said once, where it is used: looking up a word, who's who at the end of a chapter (only while the free taste is on offer), and names on the page. Home lists the few things a new reader can try until they are done or hidden. Kept on the device; no server change and no AI call. See [ADR 0069](adr/0069-a-guided-first-session.md).

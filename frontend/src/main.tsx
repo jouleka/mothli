@@ -43,6 +43,7 @@ import "./reader/name-card.css";
 import "./reader/connections.css";
 import "./reader/answer-passages.css";
 import { SignInGate } from "./shelf/SignIn";
+import type { Arrival } from "./ui/firstSession";
 import { Icon } from "./ui/Icon";
 import { Button } from "./ui/Button";
 import { AiRuntimeProvider } from "./ui/AiStatus";
@@ -101,6 +102,7 @@ const inHistory = () => new URLSearchParams(window.location.search).has("history
 
 function App({ session }: { session?: OfflineSession | null }) {
   const [bookId, setBookId] = useState<string | null>(currentBookId);
+  const [arrive, setArrive] = useState<Arrival>();
   const [browsing, setBrowsing] = useState(inLibrary);
   const [recalling, setRecalling] = useState(inHistory);
   const [seriesId, setSeriesId] = useState(currentSeriesId);
@@ -109,6 +111,7 @@ function App({ session }: { session?: OfflineSession | null }) {
   useEffect(() => {
     const restoreLocation = () => {
       setBookId(currentBookId());
+      setArrive(undefined);
       setBrowsing(inLibrary());
       setRecalling(inHistory());
       setSeriesId(currentSeriesId());
@@ -116,10 +119,11 @@ function App({ session }: { session?: OfflineSession | null }) {
     window.addEventListener("popstate", restoreLocation);
     return () => window.removeEventListener("popstate", restoreLocation);
   }, []);
-  const open = (id: string) => {
+  const open = (id: string, how?: Arrival) => {
     setLeft({});
     history.pushState(null, "", `/?book=${encodeURIComponent(id)}`);
     setBookId(id);
+    setArrive(how);
   };
   const back = () => {
     history.pushState(null, "", "/");
@@ -152,7 +156,7 @@ function App({ session }: { session?: OfflineSession | null }) {
   // route a stale offset into ANOTHER book's permanent bookmark ratchet — pass-2 F4)
   const view = bookId ? (
     <ReaderPage key={bookId} bookId={bookId} onBack={back} hosted={session !== undefined}
-      chat={offersChat(session)} />
+      chat={offersChat(session)} arrive={arrive} />
   ) : recalling && withHistory ? (
     <ReadingHistory onBack={back} onOpen={open} hosted={session !== undefined}
       maxUploadBytes={session?.history_max_upload_bytes} />
