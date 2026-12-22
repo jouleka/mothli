@@ -200,3 +200,6 @@ A series is the reader's own list, suggested from a file's metadata but never ma
 
 ### D63 — A word's meaning and a name's card from the picked text — **Proposed** (2026-12-22)
 The selection sheet shows what a single picked word means, for every reader and with no AI call, or a button to the card of a name the Cast already shows this reader. Meanings come from WordNet 3.0, committed as static files named by a word's first two letters and matched in the browser, so neither the word nor the book is sent. Books in another language, unknown words and failed lookups show nothing. See [ADR 0067](adr/0067-look-up-a-word-or-a-name.md).
+
+### D64 — The Notebook as Markdown and the reading list as a CSV — **Proposed** (2026-12-22)
+The Notebook's one export control offers Markdown, made in the browser by a function the apps can share, beside the unchanged JSON. `GET /api/history/export` joins the imported history and the shelf, one row a book, in Goodreads' columns. A shelf book's status and finish day are worked out from its read map; no migration, no model. See [ADR 0068](adr/0068-notes-and-reading-list-as-files.md).

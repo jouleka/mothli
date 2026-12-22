@@ -30,6 +30,9 @@
 .notebook-simple .notebook-saved-reply p { margin: 6px 0; font: 500 23px/1.16 var(--m-hand); color: var(--m-mothli-ink); white-space: pre-wrap; overflow-wrap: anywhere; }
 .notebook-simple .notebook-saved-reply button { padding: 0; min-height: 44px; border-radius: 0; background: transparent; color: var(--m-accent); font: 500 14px var(--m-ui); text-decoration: underline; text-underline-offset: 4px; }
 .notebook-simple .marks-export { display: inline-flex; align-items: center; min-height: 44px; margin-top: 10px; gap: 7px; color: var(--m-soft); font: 500 14px var(--m-ui); }
+.notebook-simple .notebook-export-kinds:not([hidden]) { display: grid; justify-items: start; padding-left: 23px; }
+.notebook-simple .notebook-export-kinds .marks-export { margin-top: 0; }
+.notebook-simple .notebook-export-kinds .marks-status { margin: 0; padding: 0 10px 7px; }
 .notebook-simple .marks-status { color: var(--m-soft); font: 400 13px var(--m-ui); }
 .notebook-simple .marks-status:empty { display: none; }
 @media (max-width: 760px) {

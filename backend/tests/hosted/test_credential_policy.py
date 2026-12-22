@@ -177,6 +177,7 @@ POLICY: dict[tuple[str, str], str] = {
     # ADR 0059: reading history from other apps.
     ("GET", "/api/history"): READ,
     ("GET", "/api/history/glimpse"): READ,
+    ("GET", "/api/history/export"): READ,
     ("GET", "/api/history/{entry_id}"): READ,
     ("GET", "/api/history/{entry_id}/marks"): READ,
     ("POST", "/api/history/upload"): WRITE,
@@ -209,7 +210,7 @@ POLICY: dict[tuple[str, str], str] = {
 }
 
 # ADR 0052: the writes open to a session made through a new way of signing in, on probation.
-# Every other write is refused with new_sign_in_method, and so is GET /api/account/export; every
+# Every other write is refused with new_sign_in_method, and so are PROBATION_REFUSED_READS; every
 # other GET and HEAD is open. A new route is refused until it is added here (an allow-list).
 PROBATION_OPEN = frozenset({
     ("PUT", "/api/books/{book_id}/position"),
@@ -246,7 +247,7 @@ PROBATION_OPEN = frozenset({
     # recorded whatever the session's standing (it gives the account a plan and takes nothing).
     ("POST", "/api/billing/store/purchases"),
 })
-PROBATION_REFUSED_READS = frozenset({("GET", "/api/account/export")})
+PROBATION_REFUSED_READS = frozenset({("GET", "/api/account/export"), ("GET", "/api/history/export")})
 # The open writes that check the session in their body, or take the any-state bearer dependency,
 # instead of taking the open dependency.
 PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
@@ -379,7 +380,8 @@ def _settings(**overrides) -> Settings:
         oidc_issuer="https://idp.example/", oidc_client_id="made-up-web-client",
         oidc_client_secret="not-a-real-secret",
         oidc_redirect_uri="https://reader.example/api/auth/callback",
-        trusted_hosts="reader.example", classics_enabled=False, **POLAR, **NATIVE, **STORES)
+        trusted_hosts="reader.example", classics_enabled=False,
+        hosted_history_import=True, **POLAR, **NATIVE, **STORES)
     values.update(overrides)
     return Settings(**values)
 

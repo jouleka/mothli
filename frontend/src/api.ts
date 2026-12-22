@@ -1212,10 +1212,14 @@ export const api = {
       .then((r) => j<void>(r)),
   /** Hosted: the reader's copy of their data, one zip, with the name the server gives it. Open
    * to a reader waiting to be erased too. */
-  exportAccount: async (): Promise<{ blob: Blob; name: string }> => {
-    const response = await fetch("/api/account/export", { cache: "no-store" });
-    if (!response.ok) await j<never>(response);
-    const name = /filename="([^"]+)"/.exec(response.headers.get("content-disposition") ?? "")?.[1];
-    return { blob: await response.blob(), name: name ?? "mothli-my-data.zip" };
-  },
+  exportAccount: () => downloaded("/api/account/export", "mothli-my-data.zip"),
+  /** The reader's history and shelf as one CSV in Goodreads' columns (ADR 0068). */
+  exportLibrary: () => downloaded("/api/history/export", "mothli-library.csv"),
 };
+/** A file the server makes for the reader, with the name it gives it. */
+async function downloaded(url: string, fallback: string): Promise<{ blob: Blob; name: string }> {
+  const response = await fetch(url, { cache: "no-store" });
+  if (!response.ok) await j<never>(response);
+  const name = /filename="([^"]+)"/.exec(response.headers.get("content-disposition") ?? "")?.[1];
+  return { blob: await response.blob(), name: name ?? fallback };
+}

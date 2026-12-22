@@ -37,6 +37,7 @@ import { ReaderControls } from "./ReaderControls";
 import { ReaderTTS } from "./ReaderTTS";
 import { ReaderNavigation } from "./BookNavigation";
 import { ReaderMarks, type ReaderSelection } from "./ReaderMarksPanel";
+import { notebookFile } from "./NotebookExport";
 import { SelectionAssistant } from "./SelectionAssistant";
 import { SelectionLookup } from "./SelectionLookup";
 import type { ReaderTocItem } from "./readerNavigation";
@@ -920,6 +921,8 @@ export function ReaderPage({
                       }),
                     )}`
               }
+              getMarkdown={() => notebookFile(bookId, bookFileName(title),
+                { title, chapters: manifest?.atoms ?? [], marks })}
               bookFile={hosted ? { url: api.epubUrl(bookId), name: bookFileName(title) } : undefined}
               status={marksStatus}
               onAssist={passageHelp ? (action) => {

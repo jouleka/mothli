@@ -9,8 +9,10 @@ import { api, type BookTurn } from "../api";
 import { useMoreRows } from "../ui/useMoreRows";
 import { checkedSavedReply, indexPassageTurns } from "../companion/checks";
 import { AnswerPassages } from "./AnswerPassages";
+import { NotebookExport } from "./NotebookExport";
 import type { SceneLookup } from "./LastScene";
 import { Icon } from "../ui/Icon";
+import type { Copy } from "../ui/useCopy";
 import { Moth } from "../ui/Moth";
 import { Button } from "../ui/Button";
 import { useReaderPopover } from "../ui/useReaderPopover";
@@ -25,6 +27,7 @@ export function ReaderMarks({
   lookup,
   currentAnchor,
   exportUrl,
+  getMarkdown,
   bookFile,
   status,
   onHighlight,
@@ -50,6 +53,7 @@ export function ReaderMarks({
   lookup?: ReactNode;
   currentAnchor: ReaderMarkAnchor | null;
   exportUrl: string;
+  getMarkdown: () => Promise<Copy>;
   /** Hosted mode: the book's own file, to save (local mode keeps it in Mothli's folder). */
   bookFile?: { url: string; name: string };
   status: string;
@@ -372,13 +376,7 @@ export function ReaderMarks({
             </p>}
             {keptBackLine && <p className="notebook-kept-back">{keptBackLine}</p>}
           </section>}
-          <a
-            className="plain marks-export"
-            href={exportUrl}
-            download="mothli-notebook.json"
-          >
-            <Icon name="download" size={16} /> Export pages
-          </a>
+          <NotebookExport jsonUrl={exportUrl} getMarkdown={getMarkdown} />
           {bookFile && (
             <a className="plain marks-export" href={bookFile.url} download={bookFile.name}>
               <Icon name="download" size={16} /> Download the book

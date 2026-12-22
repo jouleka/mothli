@@ -84,12 +84,12 @@ never ends probation.
 
 On probation every write is refused with
 `403 {"detail": {"code": "new_sign_in_method", "until": "<ISO time>" | null}}` (`null`: until the
-owner answers) unless it is on this list, and so is `GET /api/account/export`. Every other read is
-open.
+owner answers) unless it is on this list, and so are the reads that copy everything out:
+`GET /api/account/export` and `GET /api/history/export` (ADR 0068). Every other read is open.
 
 | Open on probation |
 |---|
-| Every GET and HEAD except `GET /api/account/export` |
+| Every GET and HEAD except `GET /api/account/export` and `GET /api/history/export` |
 | `PUT /api/books/{id}/position`, `/read-page`, `/read-frontier`, `/preferences` |
 | `PUT /api/books/{id}/read-chapters` with `read: true` only ("I haven't read this" is refused) |
 | `POST /api/books/{id}/highlights`, `/annotations`, `/bookmarks` (adding only) |

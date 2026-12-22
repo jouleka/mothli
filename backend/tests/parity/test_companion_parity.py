@@ -19,6 +19,7 @@ from fastapi.testclient import TestClient
 from psycopg import conninfo
 
 from app.config import Settings
+from app.content_scope import is_content
 from app.hosted.auth.api import CSRF_HEADER
 from app.hosted.companion.source import HostedBookSource
 from app.hosted.companion.store import HostedCompanionCatalog
@@ -26,6 +27,7 @@ from app.hosted.migrations import apply_migrations
 from app.hosted.storage import EPUB_MEDIA_TYPE
 from app.hosted.tenant.models import OwnerId
 from app.hosted.tenant.repository import PostgresTenantRepository
+from app.ingest.manifest import load_manifest
 from app.main import create_app
 from app.read_map import chapter_fractions, read_snapshot
 from tests._alice_shaped import HEADER, CONTENTS, alice_shaped_epub, line as alice_line
@@ -100,7 +102,9 @@ class LocalReader:
     def module_view(self):
         state = self.app.state
         return (read_snapshot(self.book, state.catalog, self.settings, state.worker),
-                chapter_fractions(self.book, state.catalog, self.settings, state.worker))
+                chapter_fractions(self.book, state.catalog, self.settings, state.worker),
+                state.catalog.shelf_progress()[self.book],
+                load_manifest(self.settings.data_dir, self.book)["atoms"])
 
     def close(self):
         self._client.__exit__(None, None, None)
@@ -141,7 +145,8 @@ class HostedReader:
         source = HostedBookSource(self.app.state.object_storage, catalog,
                                   self.app.state.companion_sources)
         return (read_snapshot(self.book, catalog, self.settings, source),
-                chapter_fractions(self.book, catalog, self.settings, source))
+                chapter_fractions(self.book, catalog, self.settings, source),
+                catalog.shelf_progress()[self.book], catalog.shelf_chapters()[self.book])
 
     def close(self):
         self._client.__exit__(None, None, None)
@@ -155,7 +160,7 @@ def _answer(response):
 
 
 def _view(module_view):
-    (point, permitted, state, _manifest, _book, held), fractions = module_view
+    (point, permitted, state, _manifest, _book, held), fractions, progress, chapters = module_view
     return {
         "point": {key: value for key, value in point.items() if key != "id"},
         "permitted": [{key: chapter.get(key) for key in ("ordinal", "title", "text", "whole",
@@ -165,6 +170,7 @@ def _view(module_view):
                                                 "position_epoch")},
         "held": held,
         "fractions": fractions,
+        "shelf": (progress, [(atom["ordinal"], is_content(atom)) for atom in chapters]),
     }
 
 

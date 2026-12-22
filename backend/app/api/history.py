@@ -22,6 +22,7 @@ from pydantic import BaseModel, Field
 
 from app.deps import get_catalog, get_settings
 from app.history import MARKS_CURSOR, MARKS_PAGE, MAX_MARKS_PAGE, STATUSES, ReadingHistory, Spending
+from app.history_export import library_response, make_library
 from app.history_files import (
     LOCAL_MAX_ROWS,
     LOCAL_MAX_UPLOAD_BYTES,
@@ -39,6 +40,7 @@ from app.history_web import (
 )
 from app.history_sources import UnreadableSource, fetch_readwise, is_sqlite, read_databases
 from app.ingest.cover import image_type
+from app.ingest.manifest import AtomSetMismatch, load_manifest
 
 router = APIRouter(prefix="/api/history", tags=["history"])
 
@@ -216,6 +218,22 @@ def history_glimpse(settings=Depends(get_settings)):
     """A passage the reader once marked, for the page to greet them with. None when there are none."""
     mark = _history(settings).glimpse()
     return {"mark": {**mark, "entry_id": str(mark["entry_id"])} if mark else None}
+
+
+def _chapters(book_id, settings):
+    try:
+        return load_manifest(settings.data_dir, book_id)["atoms"]
+    # One book's damaged record does not keep the list from the reader.
+    except (AtomSetMismatch, AttributeError, KeyError, TypeError):
+        return ()
+
+
+@router.get("/export")
+def export_library(catalog=Depends(get_catalog), settings=Depends(get_settings)):
+    """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068)."""
+    chapters = {book["book_id"]: _chapters(book["book_id"], settings)
+                for book in catalog.list_books()}
+    return library_response(make_library(_history(settings).library_pages(), catalog, chapters))
 
 
 @router.get("/{entry_id}")

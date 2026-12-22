@@ -26,6 +26,16 @@ _BOOK_COLUMNS = """
     FROM public.books AS book
 """
 
+# The chapter counter of a ``reading_state`` row: see ``get_state``.
+_COUNTER = """
+    CASE WHEN EXISTS (
+           SELECT 1 FROM public.read_position AS place
+           WHERE (place.owner_id,place.book_id,place.book_incarnation)
+               =(state.owner_id,state.book_id,state.book_incarnation))
+         THEN LEAST(state.memory_through,state.bookmark)
+         ELSE state.bookmark END
+"""
+
 
 def _book(row):
     # ``source`` as locally: "upload", or the free-library tag ("gutenberg:<number>") of a book
@@ -112,6 +122,45 @@ class _BookStore(OwnerBoundAdapter):
                 (self._owner.value,)).fetchall()
         return [_book(row) for row in rows]
 
+    def shelf_progress(self):
+        """As ``Catalog.shelf_progress``: ``{book_id: {counter, begun, last_read}}``."""
+        with self._transaction() as conn:
+            rows = conn.execute(
+                f"""SELECT book.id,COALESCE({_COUNTER},0) AS counter,read.begun,read.last_read
+                    FROM public.books AS book
+                    LEFT JOIN public.reading_state AS state
+                      ON (state.owner_id,state.book_id,state.book_incarnation)
+                        =(book.owner_id,book.id,book.incarnation)
+                    CROSS JOIN LATERAL (
+                      SELECT count(*)>0 AS begun,
+                             to_char(max(updated_at) FILTER (WHERE source='read')
+                                     AT TIME ZONE 'UTC','YYYY-MM-DD') AS last_read
+                      FROM public.read_ranges
+                      WHERE (owner_id,book_id,book_incarnation)
+                           =(book.owner_id,book.id,book.incarnation)) AS read
+                    WHERE book.owner_id=%s AND book.deleted_at IS NULL""",
+                (self._owner.value,)).fetchall()
+        return {str(row["id"]): {"counter": row["counter"], "begun": row["begun"],
+                                 "last_read": row["last_read"]} for row in rows}
+
+    def shelf_chapters(self):
+        """The chapters of every book on the shelf, ``{book_id: [atom, ...]}``, with what
+        ``is_content`` asks of each: its title and length, never its text."""
+        with self._transaction() as conn:
+            rows = conn.execute(
+                """SELECT chapter.book_id,chapter.ordinal,chapter.title,
+                          chapter.char_end-chapter.char_start AS char_len
+                   FROM public.book_search_documents AS chapter
+                   JOIN public.books AS book
+                     ON (book.owner_id,book.id,book.incarnation)
+                       =(chapter.owner_id,chapter.book_id,chapter.book_incarnation)
+                   WHERE chapter.owner_id=%s AND book.deleted_at IS NULL
+                   ORDER BY chapter.book_id,chapter.ordinal""", (self._owner.value,)).fetchall()
+        chapters = {}
+        for row in rows:
+            chapters.setdefault(str(row["book_id"]), []).append(row)
+        return chapters
+
     def get_state(self, book_id):
         """{bookmark, cfi, ingest_progress, position_epoch, updated_at} of a live book, or None.
 
@@ -136,14 +185,8 @@ class _BookStore(OwnerBoundAdapter):
             return None
         with self._transaction() as conn:
             row = conn.execute(
-                """SELECT state.book_incarnation,state.current_cfi,state.position_epoch,
-                          state.updated_at,
-                          CASE WHEN EXISTS (
-                                 SELECT 1 FROM public.read_position AS place
-                                 WHERE (place.owner_id,place.book_id,place.book_incarnation)
-                                     =(state.owner_id,state.book_id,state.book_incarnation))
-                               THEN LEAST(state.memory_through,state.bookmark)
-                               ELSE state.bookmark END AS counter
+                f"""SELECT state.book_incarnation,state.current_cfi,state.position_epoch,
+                          state.updated_at,{_COUNTER} AS counter
                    FROM public.reading_state AS state
                    JOIN public.books AS book
                      ON (book.owner_id,book.id,book.incarnation)

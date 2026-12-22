@@ -31,6 +31,7 @@ from app.history_files import (
     MESSAGES,
     HistoryFileError,
     ParsedHistory,
+    parse_history_file,
     too_large_detail,
 )
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
@@ -62,6 +63,7 @@ PASSAGE = "The Beauty of the House is immeasurable; its Kindness infinite."
 CLIPPINGS = ("Piranesi (Clarke, Susanna)\r\n- Your Highlight on Location 62-63 | Added on Friday, "
              f"March 1, 2024 9:13:02 PM\r\n\r\n{PASSAGE}\r\n==========\r\n")
 ROUTES = [("GET", "/api/history"), ("GET", "/api/history/glimpse"),
+          ("GET", "/api/history/export"),
           ("GET", "/api/history/{id}"), ("GET", "/api/history/{id}/marks?after=1." + "0" * 32),
           ("POST", "/api/history/upload"),
           ("PUT", "/api/history/{id}/book"), ("DELETE", "/api/history/{id}"),
@@ -160,6 +162,12 @@ def test_a_reader_brings_in_files_and_reads_links_and_forgets_them(history_app, 
     linked = call(history_app, "a", "PUT", f"/api/history/{piranesi['id']}/book",
                   json={"book_id": book})
     assert linked.status_code == 200 and linked.json()["book_id"] == book
+    exported = call(history_app, "a", "GET", "/api/history/export")
+    assert exported.headers["cache-control"] == "private, no-store"
+    listed = parse_history_file(exported.content, max_rows=10, deadline=time.monotonic() + 10)
+    assert [(row["title"], row["status"], row["rating"], row["finished_on"], row["review"])
+            for row in listed.books] == [("Piranesi", "read", 5, "2021-01-20", "Strange and lovely"),
+                                         ("Babel", "read", 4.5, "2023-03-01", None)]
     assert call(history_app, "a", "PUT", f"/api/history/{piranesi['id']}/book",
                 json={"book_id": book, "extra": 1}).status_code == 422
 
