@@ -2272,6 +2272,49 @@
         "title": "StoreProductsOut",
         "type": "object"
       },
+      "Taste": {
+        "properties": {
+          "book_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Book Id"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "read",
+              "waiting",
+              "unavailable"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "through": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Through"
+          }
+        },
+        "required": [
+          "status",
+          "book_id",
+          "through"
+        ],
+        "title": "Taste",
+        "type": "object"
+      },
       "TextQuoteAnchor": {
         "additionalProperties": false,
         "properties": {
@@ -6344,6 +6387,90 @@
           }
         },
         "summary": "Search Book",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/taste": {
+      "get": {
+        "operationId": "free_taste_api_books__book_id__taste_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Taste"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Free Taste",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "post": {
+        "operationId": "start_free_taste_api_books__book_id__taste_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Taste"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Start Free Taste",
         "tags": [
           "hosted-library"
         ]

@@ -203,3 +203,6 @@ The selection sheet shows what a single picked word means, for every reader and 
 
 ### D64 — The Notebook as Markdown and the reading list as a CSV — **Proposed** (2026-12-22)
 The Notebook's one export control offers Markdown, made in the browser by a function the apps can share, beside the unchanged JSON. `GET /api/history/export` joins the imported history and the shelf, one row a book, in Goodreads' columns. A shelf book's status and finish day are worked out from its read map; no migration, no model. See [ADR 0068](adr/0068-notes-and-reading-list-as-files.md).
+
+### D65 — A free taste in one book — **Proposed** (2026-12-22)
+A reader who never had a plan may see the cast and the story so far in one book they choose, once, for its first three chapters and never past what they have read. It shows notes already made and pays for nothing. The chats stay behind the plan. Behind `HOSTED_FREE_TASTE`, off by default; hosted migration 0066 is additive. Amends ADR 0046. See [ADR 0066](adr/0066-a-free-taste-in-one-book.md).

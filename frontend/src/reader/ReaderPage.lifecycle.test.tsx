@@ -1,5 +1,6 @@
 import {
   act,
+  cleanup,
   fireEvent,
   render,
   screen,
@@ -934,28 +935,41 @@ describe("help with a picked passage", () => {
   // Catches: a name's card offered to a reader Mothli is closed to, or the meaning of "rose" to
   // one who has met Rose.
   test("a picked name opens its card for a reader who has the Cast, and is only a word for one who has not", async () => {
-    mocks.graph.mockResolvedValueOnce({ as_of_chapter: 1, characters: [{ entity_id: 1, canonical_name: "Rose", aliases: [], revealed_at: 1 }] });
     const entry = { words: { rose: [["n", 1, "a flower"]] }, forms: {} };
     const served = globalThis.fetch;
     vi.stubGlobal("fetch", vi.fn(async (url: string) => String(url).startsWith("/assets/dictionary/")
       ? new Response(JSON.stringify(entry)) : served(url)));
     try {
-      setMothliStanding({ state: "new", why: null });
-      const closed = render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
-      await pickAPassage("Rose");
-      expect((await screen.findByText("a flower")).textContent).toBe("noun a flower");
-      expect(screen.queryByRole("button", { name: "Who is Rose?" })).toBeNull();
-      closed.unmount();
+      for (const standing of [
+        { state: "new", why: null }, { state: "ended", why: "plan" },
+        { state: "new", why: null, taste: { book_id: "another", through: 3 } },
+      ]) {
+        setMothliStanding(standing);
+        render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+        await pickAPassage("Rose");
+        expect((await screen.findByText("a flower")).textContent).toBe("noun a flower");
+        expect(screen.queryByRole("button", { name: "Who is Rose?" })).toBeNull();
+        cleanup();
+      }
+      expect(mocks.graph).not.toHaveBeenCalled();
 
-      setMothliStanding({ state: "paying", why: null });
-      render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
-      await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
-      await pickAPassage("Rose’s");
-      const name = await screen.findByRole("button", { name: "Who is Rose?" });
-      expect(screen.queryByText("a flower")).toBeNull();
-      fireEvent.click(name);
-      expect(await screen.findByRole("dialog", { name: "Rose" })).toBeTruthy();
-      expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
+      // The free taste has the Cast in its one book (ADR 0066).
+      for (const standing of [
+        { state: "paying", why: null }, { state: "new", why: null, taste: { book_id: "b", through: 3 } },
+      ]) {
+        mocks.graph.mockClear();
+        mocks.graph.mockResolvedValueOnce({ as_of_chapter: 1, characters: [{ entity_id: 1, canonical_name: "Rose", aliases: [], revealed_at: 1 }] });
+        setMothliStanding(standing);
+        render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+        await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
+        await pickAPassage("Rose’s");
+        const name = await screen.findByRole("button", { name: "Who is Rose?" });
+        expect(screen.queryByText("a flower")).toBeNull();
+        fireEvent.click(name);
+        expect(await screen.findByRole("dialog", { name: "Rose" })).toBeTruthy();
+        expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
+        cleanup();
+      }
     } finally {
       setMothliStanding(null);
     }
@@ -1391,6 +1405,24 @@ describe("hosted mode: a return after a gap", () => {
     await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
     expect(screen.queryByRole("region", { name: "Welcome back" })).toBeNull();
     for (const [name, call] of Object.entries(asked)) expect(call, name).not.toHaveBeenCalled();
+  });
+
+  // ADR 0066. Catches: names in the page, or "Catch me up", missing inside the free taste; or
+  // "Catch me up" offered past its last chapter, where it would tell an old chapter as the last.
+  test.each([[2, true], [1, false]])("the free taste through chapter %i, in chapter 2", async (through, back) => {
+    const graph = vi.fn().mockResolvedValue({ as_of_chapter: 1, characters: [], relationships: [] });
+    Object.assign(extra, { graph });
+    mocks.position.mockResolvedValue({ bookmark: 1, cfi: "1:start", position_epoch: 0, read_gap_seconds: 604800 });
+    setMothliStanding({ state: "new", why: null, taste: { book_id: "b", through } });
+    render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+    await waitFor(() => expect(graph).toHaveBeenCalledWith("b", 1));
+    if (back) {
+      const note = await screen.findByRole("region", { name: "Welcome back" });
+      expect(within(note).getByRole("button", { name: "Catch me up" })).toBeTruthy();
+    } else {
+      await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+      expect(screen.queryByRole("region", { name: "Welcome back" })).toBeNull();
+    }
   });
 });
 

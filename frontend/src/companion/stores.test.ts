@@ -7,7 +7,7 @@ import { KNOWN_BUGS } from "./fixtures/knownBugs";
 import { POINT } from "./fixtures/replyChecks";
 import { createKeptQuestions, keptQuestionKey } from "./keptQuestion";
 import type { BookEndNoteApi } from "./ports";
-import { createStandingStore, standingOf } from "./standing";
+import { createStandingStore, standingOf, tasteIn } from "./standing";
 import type { AskAnswer } from "./wire";
 
 describe("Mothli standing", () => {
@@ -20,6 +20,10 @@ describe("Mothli standing", () => {
     [{ state: "ended", why: "plan" }, { state: "ended", why: "plan" }],
     [{ state: "ended", why: "other" }, { state: "ended", why: null }],
     [{ state: "paying" }, { state: "paying", why: null }],
+    // The free taste (ADR 0066) is a new reader's only.
+    [{ state: "new", taste: { book_id: "b", through: 3 } }, { state: "new", why: null, taste: { book_id: "b", through: 3 } }],
+    [{ state: "new", taste: { book_id: null, through: null } }, { state: "new", why: null, taste: { book_id: null, through: null } }],
+    [{ state: "ended", why: "plan", taste: { book_id: "b", through: 3 } }, { state: "ended", why: "plan" }],
   ])("standingOf(%j)", (value, expected) => {
     expect(standingOf(value)).toEqual(expected);
   });
@@ -41,6 +45,12 @@ describe("Mothli standing", () => {
     store.set(null);
     expect(store.get()).toBeNull();
     expect(told).toBe(5);
+    // Another book's refusal leaves the free taste; its own book's ends it.
+    store.set({ state: "new", taste: { book_id: "b", through: 3 } });
+    store.notePlan(null, "other");
+    expect(tasteIn(store.get(), "b")).toBe(3);
+    store.notePlan(null, "b");
+    expect(tasteIn(store.get(), "b")).toBeNull();
   });
 });
 

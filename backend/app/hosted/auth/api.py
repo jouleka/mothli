@@ -634,14 +634,19 @@ def pending_deletion_detail(erase_after: datetime) -> dict[str, str]:
 def _mothli(request: Request, owner) -> dict | None:
     """Where the reader stands with Mothli (ADR 0045 step 5, ``gate.standing``): ``state``,
     ``why``, or None where this server has no chat or the plan cannot be read
-    just now (the gate still answers every Mothli route itself)."""
+    just now (the gate still answers every Mothli route itself). While the free taste is on
+    (ADR 0066) a new reader's also holds ``taste``: its book and last chapter, None until chosen."""
     if not request.app.state.settings.companion_chat():
         return None
     from app.hosted.companion import CompanionDatabaseBusy, gate
     from app.hosted.tenant.models import OwnerId
 
     try:
-        return gate.standing(request.app.state.companion_dsn, OwnerId(owner))
+        dsn = request.app.state.companion_dsn
+        standing = gate.standing(dsn, OwnerId(owner))
+        if standing["state"] == "new" and request.app.state.settings.hosted_free_taste:
+            standing["taste"] = gate.taste(dsn, OwnerId(owner))
+        return standing
     except (CompanionDatabaseBusy, psycopg.Error):
         return None
 

@@ -103,6 +103,9 @@ NOT_GATED = {
     ("DELETE", "/api/series/{series_id}"), ("POST", "/api/series/not-together"),
     ("POST", "/api/account/delete"), ("POST", "/api/account/keep"), ("GET", "/api/account/export"),
     ("GET", "/api/billing/plan"),
+    # ADR 0066: whether, and in which book, a reader without a plan has a free taste. Its own
+    # body checks consent and the plan; 404 while the taste is off.
+    ("GET", "/api/books/{book_id}/taste"), ("POST", "/api/books/{book_id}/taste"),
     # The public pages' read (ADR 0045 step 8): signed out, nothing of any reader's.
     ("GET", "/api/site"),
     ("GET", "/api/auth/login"), ("GET", "/api/auth/callback"), ("GET", "/api/auth/session"),
@@ -123,7 +126,8 @@ NOT_GATED = {
     ("GET", "/api/auth/pending-sign-in"), ("POST", "/api/auth/pending-sign-in/cancel"),
     ("POST", "/api/auth/create"), ("POST", "/api/auth/entry/accept"),
 }
-_THE_GATE = (routes._mothli, routes._writer_mothli, routes._personal_writer)
+_THE_GATE = (routes._mothli, routes._writer_mothli, routes._personal_writer,
+             routes._tasting, routes._writer_tasting)
 
 ENDED = {"state": "ended", "why": "plan"}
 NEW = {"state": "new", "why": None}

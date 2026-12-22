@@ -20,6 +20,8 @@ const mocks = vi.hoisted(() => ({
   askHome: vi.fn(),
   clearHome: vi.fn(),
   plan: vi.fn(),
+  taste: vi.fn(),
+  aiConsent: vi.fn(async () => ({ required_version: 1, current: null, processors: [] })),
   owner: vi.fn(),
 }));
 vi.mock("../api", async (importOriginal) => ({
@@ -52,7 +54,8 @@ import { AskTheBook } from "../reader/AskTheBook";
 import { HomeChat } from "../shelf/HomeChat";
 import { planOf } from "../shelf/plan-fakes";
 import * as MothliPlan from "./MothliPlan";
-import { INVITATIONS, KEEP_TALKING, KEPT_FOR_YOU, KEPT_SAID, keptInvitation, START_TALKING } from "./MothliPlan";
+import { INVITATIONS, KEEP_TALKING, KEPT_FOR_YOU, KEPT_SAID, keptInvitation, START_TALKING, TASTE, TASTE_DOOR, TASTE_YES, tasteEnd } from "./MothliPlan";
+import { noteAiConsentGiven, noteAiConsentRequired } from "./aiConsent";
 import { type MothliStanding, mothliStanding, noteMothliPlan, setMothliStanding } from "./mothliStanding";
 
 const point = { id: "a".repeat(64), atom: 2, offset: 120, position_epoch: 0, available_chapter: 2 };
@@ -122,6 +125,7 @@ beforeEach(() => {
     chapters: [{ chapter_key: "one", revealed_at: 1, title: "The forge", summary: "Aldric came home.",
       new_characters: [], events: [] }],
   });
+  mocks.taste.mockReset();
   mocks.homeConversation.mockReset().mockResolvedValue({ turns: [] });
   mocks.askHome.mockReset().mockResolvedValue(reply("Your place is chapter two."));
   mocks.plan.mockReset().mockResolvedValue(planOf({ state: "ended", why: "plan", next_date: null }));
@@ -137,7 +141,7 @@ describe("the lines, word for word", () => {
     expect(START_TALKING).toBe("Talk with Mothli");
     for (const line of [...Object.values(INVITATIONS), KEEP_TALKING, START_TALKING, KEPT_FOR_YOU, KEPT_SAID,
       keptInvitation(null), keptInvitation("plan"), keptInvitation(null, { title: "Emma" }),
-      keptInvitation("plan", { title: "Emma" })]) {
+      keptInvitation("plan", { title: "Emma" }), ...Object.values(TASTE), TASTE_YES, TASTE_DOOR, tasteEnd(null)]) {
       noCounter(line);
       noFreeWeeks(line);
       // Never words the owner does not want a reader to read.
@@ -238,6 +242,128 @@ describe("without the plan: one invitation in place of each panel", () => {
     fireEvent.click(screen.getByRole("button", { name: "Story so far" }));
     expect(screen.getByText(INVITATIONS.plan)).toBeTruthy();
     expect(mocks.notes).not.toHaveBeenCalled();
+  });
+});
+
+describe("the free taste (ADR 0066): the cast and the story of one book, before the plan", () => {
+  const none = { book_id: null, through: null };
+  const here = { book_id: "b", through: 3 };
+  const chapterName = (ordinal: number) => `Chapter ${ordinal}`;
+  const panel = (finished: number, tab: "talk" | "people" | "story" = "people") => (
+    <AskTheBook {...book} bookmark={finished} finishedChapters={finished} chapterName={chapterName} initialTab={tab} />);
+
+  test("offered in the chat and the cast; the reader's yes fixes the book and opens the cast, and the chat stays closed", async () => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockImplementation(async (_book: string, start?: boolean) => ({ status: "open", ...(start ? here : none) }));
+    const { container } = render(panel(2, "talk"));
+    expect(screen.getByText(INVITATIONS.new)).toBeTruthy();
+    fireEvent.click(await screen.findByRole("button", { name: TASTE_DOOR }));
+    expect(await screen.findByText(TASTE.open)).toBeTruthy();
+    expect(screen.getByRole("button", { name: START_TALKING })).toBeTruthy();
+    expect(await axeAA(container)).toHaveNoViolations();
+    // Looking asks, and never chooses.
+    expect(mocks.taste.mock.calls.every(([, start]) => !start)).toBe(true);
+    expect(mocks.entities).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole("button", { name: TASTE_YES }));
+    expect(await screen.findByText("Aldric")).toBeTruthy();
+    expect(mocks.taste).toHaveBeenLastCalledWith("b", true);
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Cast" }));
+    expect(screen.queryByText(/free part/)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Chat" }));
+    expect(screen.getByText(INVITATIONS.new)).toBeTruthy();
+    expect(mocks.bookConversation).not.toHaveBeenCalled();
+  });
+
+  test("past its last chapter: what it showed stays, with the invitation under it and no “behind” line", async () => {
+    setMothliStanding({ state: "new", why: null, taste: here });
+    mocks.notes.mockResolvedValue({ as_of_chapter: 3, cast: [], chapters: [
+      { chapter_key: "one", revealed_at: 3, title: "The forge", summary: "Aldric came home.", new_characters: [], events: [] }] });
+    render(panel(7, "story"));
+    expect(await screen.findByText("The forge")).toBeTruthy();
+    expect(screen.getByText("Through Chapter 3")).toBeTruthy();
+    expect(screen.getByText(tasteEnd("Chapter 3"))).toBeTruthy();
+    expect(screen.getByRole("button", { name: START_TALKING })).toBeTruthy();
+    // The server ends it (turned off): the invitation, without a reload.
+    act(() => noteMothliPlan(null, "b"));
+    expect(screen.queryByText("The forge")).toBeNull();
+    expect(screen.getByText(INVITATIONS.new)).toBeTruthy();
+  });
+
+  test.each([
+    ["read", TASTE.read], ["waiting", TASTE.waiting], ["unavailable", INVITATIONS.new],
+  ])("nothing to show yet (%s): says so, and offers nothing to choose", async (status, words) => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockResolvedValue({ status, ...none });
+    render(panel(0));
+    expect(await screen.findByText(words)).toBeTruthy();
+    expect(screen.queryByRole("button", { name: TASTE_YES })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Chat" }));
+    await act(async () => {});
+    expect(screen.queryByRole("button", { name: TASTE_DOOR })).toBeNull();
+  });
+
+  test("the yes that fails keeps focus; another device's book is told at once, and takes it", async () => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    let elsewhere = false;
+    let refusal: () => Promise<unknown> = () => Promise.reject(new ApiError("busy", 503));
+    mocks.taste.mockImplementation((_book: string, start?: boolean) =>
+      start || elsewhere ? refusal() : Promise.resolve({ status: "open", ...none }));
+    render(panel(2));
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
+    fireEvent.click(yes);                                  // while the first is on its way
+    expect(await screen.findByText(TASTE.failed)).toBeTruthy();
+    expect(mocks.taste.mock.calls.filter(([, start]) => start)).toHaveLength(1);
+    expect(document.activeElement).toBe(yes);
+    elsewhere = true;
+    refusal = planNeeded(null);
+    fireEvent.click(yes);
+    const words = await screen.findByText(TASTE.elsewhere);
+    expect(document.activeElement).toBe(words);
+    expect(screen.queryByText(TASTE.failed)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Chat" }));
+    fireEvent.click(screen.getByRole("button", { name: "Cast" }));
+    expect(await screen.findByText(TASTE.elsewhere)).toBeTruthy();
+  });
+
+  test.each([
+    ["unavailable", INVITATIONS.new], ["waiting", TASTE.waiting],
+  ])("the offer over by the time they say yes (%s): says so, takes focus, and is not made again", async (status, words) => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockImplementation(async (_book: string, start?: boolean) => ({ status: start ? status : "open", ...none }));
+    render(panel(2));
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
+    const line = await screen.findByText(words);
+    expect(document.activeElement).toBe(line);
+    expect(screen.queryByRole("button", { name: TASTE_YES })).toBeNull();
+  });
+
+  test("chosen in another book: says so, and asks nothing", () => {
+    setMothliStanding({ state: "new", why: null, taste: { book_id: "other", through: 3 } });
+    render(panel(2));
+    expect(screen.getByText(TASTE.elsewhere)).toBeTruthy();
+    expect(mocks.taste).not.toHaveBeenCalled();
+  });
+
+  test("the reader's OK about AI companies comes first, then the offer again", async () => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockImplementation(async (_book: string, start?: boolean) => {
+      if (!start) return { status: "open", ...none };
+      noteAiConsentRequired();
+      throw new ApiError("no", 403, "ai_consent_required");
+    });
+    render(panel(2));
+    const yes = await screen.findByRole("button", { name: TASTE_YES });
+    yes.focus();
+    fireEvent.click(yes);
+    expect(await screen.findByRole("region", { name: "Before we talk" })).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Cast" }));
+    act(() => noteAiConsentGiven());
+    expect(await screen.findByText(TASTE.open)).toBeTruthy();
+    expect(screen.queryByText(TASTE.failed)).toBeNull();
   });
 });
 

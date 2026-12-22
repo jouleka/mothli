@@ -34,9 +34,9 @@ import { Button } from "../ui/Button";
 import { companionErrors, needsPlan } from "../ui/companionPause";
 import { Icon } from "../ui/Icon";
 import { Moth, type MothMood } from "../ui/Moth";
-import { KEPT_SAID, KeptQuestion, MothliInvitation } from "../ui/MothliPlan";
+import { KEPT_SAID, KeptQuestion, MothliInvitation, TasteDoor, TasteEnd } from "../ui/MothliPlan";
 import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
-import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding, useTaste } from "../ui/mothliStanding";
 import { type ChapterName, PeoplePanel, remindPrompt, StoryPanel } from "./StoryMemory";
 import { activeOfflineOwner } from "../pwa/offline";
 import { keepTabFocusInside } from "./focusTrap";
@@ -238,7 +238,13 @@ export function AskTheBook({
   // Waiting for the reader's OK about AI companies (ADR 0047): the consent step needs the panel's
   // height for what it says, so the shortcuts wait until the reader has agreed.
   const consentNeed = useAiConsentNeed();
-  const wasClosed = useRef(closed);
+  // The free taste running in this book (ADR 0066): the cast and "Story so far" open, up to this
+  // chapter; the chat stays closed.
+  const taste = useTaste(bookId);
+  const through = typeof taste === "number" ? taste : null;
+  const shut = closed && (tab === "talk" || through === null);
+  const finished = through === null || finishedChapters === undefined ? finishedChapters : Math.min(finishedChapters, through);
+  const wasClosed = useRef(shut);
   // A question asked without the plan is kept for this book on this device, and sent once the
   // reader joins (ui/keptQuestion.ts).
   const kept = useKeptQuestion({ book: bookId });
@@ -277,10 +283,10 @@ export function AskTheBook({
   // Back from the invitation: the box takes focus if the invitation had it.
   useEffect(() => {
     const active = document.activeElement;
-    if (wasClosed.current && !closed && (!active || active === document.body))
+    if (wasClosed.current && !shut && (!active || active === document.body))
       (inputRef.current ?? rootRef.current?.querySelector<HTMLElement>(".lp-companion-tabs .is-active"))?.focus({ preventScroll: true });
-    wasClosed.current = closed;
-  }, [closed]);
+    wasClosed.current = shut;
+  }, [shut]);
 
   useEffect(() => {
     // Without the plan the invitation's words take focus, so they are read out.
@@ -605,6 +611,9 @@ export function AskTheBook({
     !exchange.answer.insufficient_evidence && exchange.answer.answer_type !== "conversation";
   const lastKeepable = visibleExchanges.reduce((last, exchange, index) => (keepable(exchange) ? index : last), -1);
 
+  const tasteDone = through !== null && (finishedChapters ?? 0) >= through &&
+    <TasteEnd chapter={chapterName?.(through) ?? null} />;
+
   const composer = (
     // Keyed, so the box stays the same box (and keeps focus) when the panel changes between
     // the conversation and the kept question.
@@ -707,11 +716,11 @@ export function AskTheBook({
           ))}
         </nav>
       </header>
-      {closed && tab !== "talk" ? (
+      {shut && tab !== "talk" ? (
         <div className="lp-companion-body">
-          <MothliInvitation key={tab} why={standing?.why ?? null} scope={rootRef} />
+          <MothliInvitation key={tab} why={standing?.why ?? null} scope={rootRef} bookId={bookId} at={bookmark} />
         </div>
-      ) : closed ? (
+      ) : shut ? (
         // Without the plan the chat keeps its box: a question asked is kept, as the reader's own,
         // with the invitation about their book under it.
         <>
@@ -741,6 +750,7 @@ export function AskTheBook({
           <div className="mothli-bottom lp-bottom">
             {!kept && !selection && !consentNeed && chips.length > 0 && (
               <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
+                <TasteDoor bookId={bookId} at={bookmark} onOpen={() => setTab("people")} />
                 {promptButtons}
               </div>
             )}
@@ -757,7 +767,7 @@ export function AskTheBook({
             sceneLookup={sceneLookup}
             bookId={bookId}
             bookmark={bookmark}
-            place={onRemind ? undefined : finishedChapters}
+            place={onRemind ? undefined : finished}
             refresh={memoryRefresh}
             key={navigate?.nonce}
             initialConnections={navigate?.connections && navigate.personId === focusPerson}
@@ -765,6 +775,7 @@ export function AskTheBook({
             chapterName={chapterName}
             onAsk={(name, type) => askAbout(remindPrompt(name, type))}
           />
+          {tasteDone}
         </div>
       ) : tab === "story" ? (
         <div className="lp-companion-body">
@@ -772,16 +783,17 @@ export function AskTheBook({
             sequel={!!sceneLookup?.earlier}
             bookId={bookId}
             bookmark={bookmark}
-            place={onRemind ? undefined : finishedChapters}
+            place={onRemind ? undefined : finished}
             refresh={memoryRefresh}
             chapterName={chapterName}
-            through={chapterLabel}
+            through={tasteDone ? chapterName?.(through!) ?? undefined : chapterLabel}
             onOpenPerson={(id) => {
               setFocusPerson(id);
               setTab("people");
             }}
             onAskChapter={(title) => askAbout(`What stood out in ${title}?`)}
           />
+          {tasteDone}
         </div>
       ) : (
         <>

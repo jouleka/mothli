@@ -26,6 +26,7 @@ from psycopg import sql
 from app.atlas import Window
 from app.chapter_notes import VERSION, text_hash
 from app.history_files import Book, ParsedHistory
+from app.hosted.companion import gate
 from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant.grants import TENANT_TABLE_PRIVILEGES
@@ -70,6 +71,7 @@ KEPT = {
     "cost_ledger": "what the book's replies cost: the owner's money record",
     "cost_reservations": "what the book's replies held against the caps: the owner's money record",
     "jobs": "its background work, cancelled; the money records refer to it; no words in it",
+    "reader_tastes": "which book the reader's one free taste was in, so removing it gives no other",
 }
 # Tables with an owner and a book that hold no reader's rows at all: a book's story memory is its
 # edition's, rows of the notes account, never a reader's (ADR 0044), and the tenant role holds no
@@ -259,6 +261,7 @@ def test_removing_a_book_erases_its_reading_keeps_the_money_and_never_brings_it_
                   a.owner, book_id)[0]["storage_key"]
     stored_file = objects / a.owner.hex / f"{stored}.epub.enc"
     assert stored_file.exists()
+    gate.start_taste(app.state.companion_dsn, OwnerId(a.owner), lamps, 3)
     with psycopg.connect(database) as conn:
         tables = owner_book_tables(conn)
         held = {table: about(conn, table, a.owner, book_id) for table in tables}
@@ -285,6 +288,7 @@ def test_removing_a_book_erases_its_reading_keeps_the_money_and_never_brings_it_
             if table not in KEPT:
                 assert about(conn, table, a.owner, book_id) == [], table
         assert about(conn, "cost_ledger", a.owner, book_id) == costs
+        assert about(conn, "reader_tastes", a.owner, book_id) == held["reader_tastes"]
         jobs = conn.execute("SELECT state, cancellation_requested_at IS NOT NULL FROM jobs "
                             "WHERE owner_id=%s AND book_id=%s", (a.owner, book_id)).fetchall()
         assert jobs and all(cancelled for _state, cancelled in jobs)

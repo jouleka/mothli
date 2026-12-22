@@ -67,6 +67,7 @@ IN_THE_COPY = {
     "recollections": "what Mothli remembers.json",
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
                      "(Polar's ids for it are left out)"),
+    "reader_tastes": "your plan.json: the book of your free look at Mothli, if you had one",
     "ai_consents": "your answers about AI.json: every answer you gave, and where",
     "plan_subscriptions": ("your plan.json: each plan bought in an app, its store, kind, "
                            "status and dates (the store's purchase ids are left out)"),
@@ -418,9 +419,21 @@ class _Copy:
             "first_paid": _when(item["first_paid_at"]), "recorded": _when(item["created_at"]),
             "sold_by": ("The store sells the plan and keeps its own records of your payments; "
                         "you cancel it there.")} for item in bought]
+        with self._catalog._transaction() as conn:
+            look = conn.execute(
+                "SELECT CASE WHEN book.deleted_at IS NULL THEN book.title END AS title,"
+                " taste.started_at FROM public.reader_tastes AS taste"
+                " LEFT JOIN public.books AS book"
+                "   ON book.owner_id=taste.owner_id AND book.id=taste.book_id"
+                " WHERE taste.owner_id=%s", (self._owner.value,)).fetchone()
         return {"gift": gift_said, "plan": plan, "bought_in_an_app": in_apps,
                 "not_to_renew_since_you_asked_to_delete_your_account":
-                    _when(row.get("cancel_owed_since"))}
+                    _when(row.get("cancel_owed_since")),
+                # Only for a reader who had one (ADR 0066).
+                **({"free_look": {"book": "a book you have since removed"
+                                          if look["title"] is None else look["title"],
+                                  "started": _when(look["started_at"])}}
+                   if look else {})}
 
     _SAID = {"granted": "yes", "declined": "no", "withdrawn": "no longer"}
     _WHERE = {"web": "on the web", "ios": "in the iPhone app", "android": "in the Android app"}

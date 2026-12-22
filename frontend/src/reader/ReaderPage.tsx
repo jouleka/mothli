@@ -24,7 +24,7 @@ import { MothCorner, WelcomeBackCard, type CornerNote } from "./MothMoments";
 import { crossedMilestone, milestoneLine, readingStreak, recordReadingDay, streakName, unlockCast } from "../journey/journey";
 import { useCycle } from "../ui/useCycle";
 import { Moth } from "../ui/Moth";
-import { mothliClosed, mothliStanding, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { mothliClosed, mothliStanding, useMothliClosed, useMothliStanding, useTaste } from "../ui/mothliStanding";
 import { finishedTheBook, leaveBookEndNote } from "./bookEndNote";
 import "./reader.css";
 import "./panels.css";
@@ -139,6 +139,9 @@ export function ReaderPage({
   // Hosted: the reader does not have the plan (ADR 0045, ADR 0046). Reading is untouched;
   // Mothli's own offers on the page are not made.
   const mothliEnded = useMothliClosed();
+  // The free taste running in this book (ADR 0066): the last chapter it shows, else null.
+  const taste = useTaste(bookId);
+  const tasteThrough = typeof taste === "number" ? taste : null;
   // Hosted: the welcome back and the note at the end of a book are for a reader who pays.
   const mothliPaying = useMothliStanding()?.state === "paying";
   useEffect(() => {
@@ -700,7 +703,7 @@ export function ReaderPage({
   useEffect(() => {
     // Without the chat there is no story memory to name anyone from (see `chat`). Mothli needing
     // the plan: no names are looked up, and none kept from before stay in the page.
-    if (readerBookmark < 1 || !chat || mothliEnded) {
+    if (readerBookmark < 1 || !chat || (mothliEnded && tasteThrough === null)) {
       setCast([]);
       return;
     }
@@ -718,7 +721,7 @@ export function ReaderPage({
     return () => {
       live = false;
     };
-  }, [bookId, readerBookmark, memoryRefresh, chat, mothliEnded]);
+  }, [bookId, readerBookmark, memoryRefresh, chat, mothliEnded, tasteThrough]);
   useEffect(() => {
     engine.setNames(cast, nameTapsOn);
   }, [cast, nameTapsOn, engine]);
@@ -753,7 +756,9 @@ export function ReaderPage({
   };
   // The volumes before this one, when it is in a series: a reader who pays has them in every card.
   const remembers = chat && !mothliEnded && (!hosted || mothliPaying);
-  const canReturn = remembers && readingState.openingGap !== undefined;
+  // Within the free taste's chapters only: past them it could not say where the reader left off.
+  const canReturn = (remembers || (chat && tasteThrough !== null && currentAtom < tasteThrough)) &&
+    readingState.openingGap !== undefined;
   const returnScope = JSON.stringify([sceneScope, currentAtom, canReturn, pos?.bookmark]);
   useEffect(() => {
     const clear = () => setReturning(null);

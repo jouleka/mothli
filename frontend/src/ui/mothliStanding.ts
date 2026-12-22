@@ -2,7 +2,7 @@
  * the store are the companion core's (`companion/standing.ts`); this is the web's one copy of it,
  * with its React hooks. */
 import { useSyncExternalStore } from "react";
-import { closedIn, createStandingStore } from "../companion/standing";
+import { closedIn, createStandingStore, tasteIn } from "../companion/standing";
 import { aiConsentNeed, aiConsentNeeded, type ConsentNeed, subscribeAiConsent } from "./aiConsent";
 
 export { MOTHLI_PLAN, standingOf, type MothliStanding } from "../companion/standing";
@@ -34,3 +34,14 @@ export function useMothliClosed(): boolean {
 export function useAiConsentNeed(): ConsentNeed | null {
   return useSyncExternalStore(subscribeAiConsent, aiConsentNeed, aiConsentNeed);
 }
+
+/** The free taste in this book (`tasteIn`); null while Mothli waits for the reader's OK about AI
+ * companies, which every Mothli route asks for first. */
+export function useTaste(bookId: string | undefined) {
+  const consent = useAiConsentNeed();
+  const standing = useMothliStanding();
+  return bookId && !consent ? tasteIn(standing, bookId) : null;
+}
+/** The reader chose the book of their free taste. */
+export const noteTaste = (taste: { book_id: string | null; through: number | null }) =>
+  store.set({ state: "new", why: null, taste });

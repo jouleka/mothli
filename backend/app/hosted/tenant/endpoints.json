@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "required_surface_classes": [
     "list",
     "get",
@@ -460,6 +460,22 @@
       "access": "write",
       "repository_method": "StoryMemoryQueue.ensure",
       "cross_tenant_test": "test_memory_retry_resumes_only_the_readers_interrupted_chapter"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/{book_id}/taste",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "gate.taste",
+      "cross_tenant_test": "test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/taste",
+      "surface": "memory",
+      "access": "write",
+      "repository_method": "gate.start_taste",
+      "cross_tenant_test": "test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for"
     },
     {
       "method": "POST",

@@ -252,6 +252,11 @@ export type Encounters = {
 };
 /** A name with no card, looked for on the read pages: `matched` is what of the text was searched. */
 export type Mentions = { chapters: Omit<EncounterChapter, "events">[]; next: number | null; matched: string[] };
+export type FreeTaste = {
+  status: "open" | "read" | "waiting" | "unavailable";
+  book_id: string | null;
+  through: number | null;
+};
 /** An older server's cast (`/graph`) as entities: people only. */
 export function entitiesFromGraph(graph: Graph): StoryEntities {
   return { as_of_chapter: graph.as_of_chapter, entities: (graph.characters ?? [])
@@ -449,7 +454,8 @@ async function j<T>(res: Response): Promise<T> {
           announceNewSignInMethod(typeof until === "string" ? until : null);
         }
         // Hosted mode: Mothli needs the plan. Every panel shows its invitation (ADR 0045).
-        if (res.status === 402 && code === MOTHLI_PLAN) noteMothliPlan((detail as { why?: unknown }).why);
+        if (res.status === 402 && code === MOTHLI_PLAN)
+          noteMothliPlan((detail as { why?: unknown }).why, /\/api\/books\/([^/?#]+)/.exec(res.url)?.[1]);
         // Hosted mode: Mothli needs the reader's OK about AI companies first (ADR 0047). Every
         // panel shows the consent step.
         if (res.status === 403 && code === AI_CONSENT_REQUIRED) noteAiConsentRequired();
@@ -1105,6 +1111,11 @@ export const api = {
   retryIngest: (id: string, gap?: number) => fetch(
     `/api/books/${id}/ingest/retry${gap === undefined ? "" : `?gap_atom=${gap}`}`, { method: "POST", headers: csrfHeaders() })
     .then((r) => j<{status: string}>(r)),
+  /** Whether the reader's free taste can be had in this book (ADR 0066), and, `start`ing it,
+   * their word that this is the one. It is fixed only when the answer is `open`. */
+  taste: (id: string, start = false) =>
+    fetch(`/api/books/${id}/taste`, start ? { method: "POST", headers: csrfHeaders() } : { cache: "no-store" })
+      .then((r) => j<FreeTaste>(r)),
   // the character graph as of `bookmark` (the scrubber's point); server clamps to the high-water
   graph: (id: string, bookmark?: number) =>
     unlessMissing("graph", () => fetch(`/api/books/${id}/graph${bookmark != null ? `?bookmark=${bookmark}` : ""}`)).then(
