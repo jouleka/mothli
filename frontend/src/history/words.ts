@@ -16,6 +16,11 @@ export const TITLE_GONE_LINE = "This title is no longer in your reading history.
 /** The next page of a title's highlights did not come. */
 export const MORE_MARKS_FAILED_LINE = "Couldn’t load more highlights. Try again.";
 
+/** The reader's history and shelf as one file (ADR 0068). */
+export const TAKE_LIST_LABEL = "Take my list with me";
+export const TAKE_LIST_WHAT =
+  "The books here and on your shelf, in one file that Goodreads and StoryGraph can import.";
+
 /** The entry's label, on the shelf and in the apps. */
 export const ENTRY_LABEL = "Reading history";
 

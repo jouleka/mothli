@@ -624,3 +624,22 @@ class HostedHistory(OwnerBoundAdapter):
                        "came_from": list(row["sources"]),
                        "highlights": marks.get(row["entry_id"], [])}
             after = rows[-1]["entry_id"]
+
+    def library_pages(self):
+        """Every entry with its review, for the reader's list as a file (ADR 0068), 1,000 a
+        transaction as in ``export_books``."""
+        after = 0
+        while True:
+            with self._transaction() as conn:
+                rows = conn.execute(
+                    f"SELECT {_LIST_COLUMNS}, entry.entry_id, entry.review,"
+                    " to_char(entry.created_at AT TIME ZONE 'UTC', 'YYYY-MM-DD') AS created_on"
+                    " FROM public.history_entries AS entry"
+                    " WHERE entry.owner_id = %s AND entry.entry_id > %s"
+                    " ORDER BY entry.entry_id LIMIT %s",
+                    (self._owner.value, after, _EXPORT_PAGE)).fetchall()
+            if not rows:
+                return
+            yield [{**_entry(row), "review": row["review"], "created_on": row["created_on"]}
+                   for row in rows]
+            after = rows[-1]["entry_id"]

@@ -7035,6 +7035,25 @@
         ]
       }
     },
+    "/api/history/export": {
+      "get": {
+        "operationId": "export_library_api_history_export_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Export Library",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/history/glimpse": {
       "get": {
         "operationId": "history_glimpse_api_history_glimpse_get",

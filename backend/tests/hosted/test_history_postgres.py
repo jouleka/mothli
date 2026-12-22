@@ -38,6 +38,7 @@ from app.classics import author_key, fold, title_key
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.auth.models import Principal
 from app.hosted.auth.tokens import digest_token, new_token
+from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.storage import EPUB_MEDIA_TYPE
 from app.hosted.tenant.models import OwnerId
 from app.main import create_app
@@ -702,7 +703,7 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
     assert site.listed("a") == a_page
 
     copy = copy_of(site.call("b", "GET", "/api/account/export"))
-    everything = "\n".join(copy.values())
+    everything = "\n".join(copy.values()) + site.call("b", "GET", "/api/history/export").text
     for foreign in ("Middlemarch", "Still the best", "quiet desperation", str(a), *public):
         assert foreign not in everything, foreign
 
@@ -733,7 +734,9 @@ def test_second_reader_cannot_see_import_or_forget_first_readers_history(site, r
         assert conn.execute("SELECT rolsuper FROM pg_roles WHERE rolname=current_user").fetchone()[0]
     bound = hosted_history(database, OwnerId(b))
     _total, listed = bound.list(500)
-    assert "Middlemarch" not in json.dumps(listed, default=str)
+    assert "Middlemarch" not in json.dumps([listed, *bound.library_pages()], default=str)
+    shelf = HostedCompanionCatalog(database, OwnerId(b))
+    assert set(shelf.shelf_progress()) == set(shelf.shelf_chapters()) == {b_book}
     # Assumption: as local's store (app/history.py), a missing title is None from ``detail`` and
     # nothing changed (0 / False) from ``forget`` and ``set_own_copy``.
     for target in public:
@@ -787,6 +790,7 @@ def test_the_same_book_written_five_ways_is_two_entries(site, readers, database)
 # ---- the flag ------------------------------------------------------------------------------------------
 
 ROUTES = (("GET", "/api/history", None), ("GET", "/api/history/glimpse", None),
+          ("GET", "/api/history/export", None),
           ("GET", "/api/history/{id}", None), ("POST", UPLOAD, "file"),
           ("PUT", "/api/history/{id}/book", {"book_id": "{book}"}),
           ("DELETE", "/api/history/{id}", None), ("DELETE", "/api/history", None))
@@ -810,7 +814,8 @@ def test_with_the_flag_off_every_route_is_404_after_its_dependency(tenant_dsn, r
     says ``history_import`` is on."""
     seed_entries(database, readers["a"], 3)
     entry = str(entries_of(database, readers["a"])[0]["public_id"])
-    with history_app(tenant_dsn, readers, tmp_path / "objects", on=False, pending=("c",)) as off:
+    with history_app(tenant_dsn, readers, tmp_path / "objects", on=False, pending=("c",),
+                     probation=("b",)) as off:
         book = off.shelf_book("a")
         for method, path, body in ROUTES:
             answer = _ask(off, "a", method, path, body, entry=entry, book=book)
@@ -821,6 +826,7 @@ def test_with_the_flag_off_every_route_is_404_after_its_dependency(tenant_dsn, r
             if method != "GET":                      # the CSRF check comes first, too
                 assert _ask(off, "a", method, path, body, entry=entry, book=book,
                             csrf=False).status_code == 403, path
+        assert off.call("b", "GET", "/api/history/export").status_code == 404
         session = off.call("a", "GET", "/api/auth/session").json()
         assert session["history_import"] is False
     assert len(entries_of(database, readers["a"])) == 3              # nothing was touched
@@ -831,6 +837,7 @@ def test_with_the_flag_on_every_route_answers_and_the_session_says_so(site, read
     site.imported("a", table(("Emma", "Jane Austen", "Read")))
     entry = site.listed("a")["entries"][0]["id"]
     expected = {"/api/history": 200, "/api/history/glimpse": 200, "/api/history/{id}": 200,
+                "/api/history/export": 200,
                 UPLOAD: 200, "/api/history/{id}/book": 200}
     for method, path, body in ROUTES:
         if method == "DELETE":

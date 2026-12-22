@@ -327,6 +327,12 @@ class ReadingHistory:
                 (entry_id, *values, limit + 1 - len(rows))).fetchall()
         return [dict(row) for row in rows[:limit]], len(rows) > limit
 
+    def library_pages(self):
+        """Every entry with its review, for the reader's list as a file (ADR 0068)."""
+        with self._lock:
+            rows = self._conn.execute("SELECT * FROM entries ORDER BY id").fetchall()
+        yield [{**dict(row), "created_on": row["created_at"][:10]} for row in rows]
+
     def glimpse(self):
         """One passage the reader once marked, picked at random: something of theirs to greet them with."""
         with self._lock:

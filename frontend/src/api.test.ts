@@ -499,6 +499,9 @@ describe("Hosted writes", () => {
     expect(copy.name).toBe("mothli-my-data-2026-11-17.zip");
     expect(await copy.blob.text()).toBe("zip");
     expect(fetch).toHaveBeenCalledWith("/api/account/export", expect.objectContaining({ cache: "no-store" }));
+    fetch.mockResolvedValueOnce(new Response("csv"));
+    expect((await api.exportLibrary()).name).toBe("mothli-library.csv");
+    expect(fetch).toHaveBeenLastCalledWith("/api/history/export", expect.anything());
     fetch.mockResolvedValueOnce(new Response(JSON.stringify({ detail: {
       code: "export_too_soon", message: "You just took a copy. Give it a few minutes, then try again." } }),
     { status: 429 }));

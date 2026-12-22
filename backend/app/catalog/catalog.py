@@ -202,6 +202,19 @@ class Catalog:
             rows = self._conn.execute("SELECT * FROM books ORDER BY added_at, book_id").fetchall()
         return [dict(r) for r in rows]
 
+    def shelf_progress(self):
+        """How far each book on the shelf has been read, for the reader's list as a file (ADR 0068):
+        ``{book_id: {counter, begun, last_read}}``, the chapter counter, whether any of it counts as
+        read, and the last day (UTC) a page of it was seen read rather than marked so."""
+        with self._lock:
+            rows = self._conn.execute(
+                "SELECT b.book_id,COALESCE(s.bookmark,0) AS counter,COUNT(r.atom) AS begun,"
+                "MAX(CASE WHEN r.source='read' THEN substr(r.updated_at,1,10) END) AS last_read "
+                "FROM books b LEFT JOIN reading_state s USING(book_id) LEFT JOIN read_ranges r "
+                "ON r.book_id=b.book_id AND r.incarnation=b.incarnation GROUP BY b.book_id").fetchall()
+        return {row["book_id"]: {"counter": row["counter"], "begun": row["begun"] > 0,
+                                 "last_read": row["last_read"]} for row in rows}
+
     def update_book_metadata(self, book_id, *, title, author=None):
         """Repair display metadata without replacing a book or disturbing its reading frontier."""
         if not isinstance(title, str) or not title.strip():

@@ -1,4 +1,4 @@
-import { type FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import { type FormEvent, type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import type {
   HighlightMark,
   ReaderMark,
@@ -9,8 +9,10 @@ import { api, type BookTurn } from "../api";
 import { useMoreRows } from "../ui/useMoreRows";
 import { checkedSavedReply, indexPassageTurns } from "../companion/checks";
 import { AnswerPassages } from "./AnswerPassages";
+import { NotebookExport } from "./NotebookExport";
 import type { SceneLookup } from "./LastScene";
 import { Icon } from "../ui/Icon";
+import type { Copy } from "../ui/useCopy";
 import { Moth } from "../ui/Moth";
 import { Button } from "../ui/Button";
 import { useReaderPopover } from "../ui/useReaderPopover";
@@ -22,8 +24,10 @@ export type ReaderSelection = { anchor: ReaderMarkAnchor; text: string };
 export function ReaderMarks({
   marks,
   selection,
+  lookup,
   currentAnchor,
   exportUrl,
+  getMarkdown,
   bookFile,
   status,
   onHighlight,
@@ -45,8 +49,11 @@ export function ReaderMarks({
 }: {
   marks: ReaderMark[];
   selection: ReaderSelection | null;
+  /** What the picked text means, or whom it names (`SelectionLookup`). */
+  lookup?: ReactNode;
   currentAnchor: ReaderMarkAnchor | null;
   exportUrl: string;
+  getMarkdown: () => Promise<Copy>;
   /** Hosted mode: the book's own file, to save (local mode keeps it in Mothli's folder). */
   bookFile?: { url: string; name: string };
   status: string;
@@ -190,6 +197,7 @@ export function ReaderMarks({
               onClick={onClearSelection}
             ><Icon name="close" size={16} /></Button>
           </div>
+          {lookup}
           <div className="selection-tool-picker" role="group" aria-label="Work with selected text">
             <Button
               variant="ghost"
@@ -368,13 +376,7 @@ export function ReaderMarks({
             </p>}
             {keptBackLine && <p className="notebook-kept-back">{keptBackLine}</p>}
           </section>}
-          <a
-            className="plain marks-export"
-            href={exportUrl}
-            download="mothli-notebook.json"
-          >
-            <Icon name="download" size={16} /> Export pages
-          </a>
+          <NotebookExport jsonUrl={exportUrl} getMarkdown={getMarkdown} />
           {bookFile && (
             <a className="plain marks-export" href={bookFile.url} download={bookFile.name}>
               <Icon name="download" size={16} /> Download the book
