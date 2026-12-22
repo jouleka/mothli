@@ -16,10 +16,10 @@ export const FIRST_BOOKS = [
 export const DEEDS = ["word", "cast", "name", "line", "list"] as const;
 export type Deed = (typeof DEEDS)[number];
 
-/** `began`: their shelf was seen empty here, so this is a new reader. `picked`: something was
- * selected in a book, or a first chapter finished. `castLine`: the line under the cast was shown.
- * `hidden`: Things to try is over. `taste:<book>`: asked there about the free taste. */
-export type FirstNote = "began" | "picked" | "castLine" | "hidden" | `taste:${string}` | `done:${Deed}`;
+/** `began`: their shelf was seen empty here, so this is a new reader. `chapter`: they finished a
+ * book's first chapter. `castLine`: the line under the cast was shown. `hidden`: they hid Things to
+ * try. `taste:<book>`: asked there about the free taste. */
+export type FirstNote = "began" | "chapter" | "castLine" | "hidden" | `taste:${string}` | `done:${Deed}`;
 
 export type FirstSession = {
   /** What is noted for the reader signed in here; the same object until something changes. */
@@ -42,19 +42,21 @@ function setOf(raw: string): ReadonlySet<string> {
 
 export function createFirstSession({ store, owner }: { store: KeyValueStore; owner: Owner }): FirstSession {
   let kept = { key: "", raw: "", notes: setOf("") };
-  /** Storage refused the last write: this visit's own copy stands. */
-  let refused = false;
+  /** What this visit noted where storage refused it, for each reader. */
+  const memory = new Map<string, ReadonlySet<string>>();
   const listeners = new Set<() => void>();
+  const keyNow = () => `${PREFIX}${encodeURIComponent(owner())}`;
   const notes = () => {
+    const key = keyNow();
+    const held = memory.get(key);
+    if (held) return held;
+    let raw = "";
     try {
-      const key = `${PREFIX}${encodeURIComponent(owner())}`;
-      if (refused && key === kept.key) return kept.notes;
-      const raw = store.getItem(key) ?? "";
-      if (key !== kept.key || raw !== kept.raw) kept = { key, raw, notes: setOf(raw) };
-      refused = false;
+      raw = store.getItem(key) ?? "";
     } catch {
-      /* No storage here: what this visit noted. */
+      /* No storage here, and nothing noted yet. */
     }
+    if (key !== kept.key || raw !== kept.raw) kept = { key, raw, notes: setOf(raw) };
     return kept.notes;
   };
   return {
@@ -64,11 +66,10 @@ export function createFirstSession({ store, owner }: { store: KeyValueStore; own
       // What a reader has done matters only to the card, which only a new reader has.
       if (before.has(one) || (one.startsWith("done:") && !before.has("began"))) return;
       const next = [...before, one];
-      kept = { key: kept.key, raw: JSON.stringify(next), notes: new Set(next) };
       try {
-        store.setItem(kept.key, kept.raw);
+        store.setItem(keyNow(), JSON.stringify(next));
       } catch {
-        refused = true;
+        memory.set(keyNow(), new Set(next));
       }
       listeners.forEach((listener) => listener());
     },
@@ -85,9 +86,9 @@ export function createFirstSession({ store, owner }: { store: KeyValueStore; own
 export const isEnglish = (language: string | undefined) => /^(en|eng)(-|$)/i.test(language ?? "");
 
 /** The rows of Things to try: what this reader can do now, and what they have done. None before
- * this device saw them begin, nor once the card is over. */
+ * this device saw them begin, after they hid it, or while nothing in it is left to do. */
 export function thingsToTry(notes: ReadonlySet<string>, now: {
-  /** The language of the book Home would open. */
+  /** The language of the book Home would open; none where it could not be asked. */
   language: string | undefined;
   /** This server has Mothli's chat, and there is a book on the shelf to see the cast of. */
   chat: boolean;
@@ -102,7 +103,10 @@ export function thingsToTry(notes: ReadonlySet<string>, now: {
   if (!notes.has("began") || notes.has("hidden")) return [];
   const cast = now.chat && !now.consentMissing && (!closedIn(now.standing?.state) || !!now.standing?.taste);
   const can: Record<Deed, boolean> = {
-    word: isEnglish(now.language), cast, name: cast && now.names, line: true, list: now.history,
+    word: isEnglish(now.language), cast, line: true, list: now.history,
+    // While the free taste is only on offer, no name on the page is marked yet.
+    name: cast && now.names && now.standing?.taste?.book_id !== null,
   };
-  return DEEDS.map((deed) => ({ deed, done: notes.has(`done:${deed}`) })).filter(({ deed, done }) => done || can[deed]);
+  const rows = DEEDS.map((deed) => ({ deed, done: notes.has(`done:${deed}`) })).filter(({ deed, done }) => done || can[deed]);
+  return rows.every(({ done }) => done) ? [] : rows;
 }

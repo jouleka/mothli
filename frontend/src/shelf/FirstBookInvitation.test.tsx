@@ -1,7 +1,7 @@
 /** A new reader's first book: Mothli's one invitation about it on the shelf, shown once, with an
  * equal way to just keep reading. The plan sheet is a stand-in here (its own tests are
  * PlanSheet.test.tsx). */
-import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 
@@ -47,7 +47,7 @@ vi.mock("./PlanSheet", async (importOriginal) => {
 
 import { keepQuestion } from "../ui/keptQuestion";
 import { type MothliStanding, setMothliStanding } from "../ui/mothliStanding";
-import { noteFirst } from "../ui/firstSession";
+import { firstNotes, noteFirst } from "../ui/firstSession";
 import { FIRST_BOOK_AFTER_TITLE, KEEP_READING_FREE } from "./FirstBookInvitation";
 import { Shelf } from "./Shelf";
 
@@ -252,28 +252,51 @@ describe("Things to try", () => {
     expect(rows()).toEqual(["Look up a word", "Save a line you like"]);
   });
 
-  // Catches: the plan asked for beside a free taste; a row that leads nowhere; a card that stays
-  // once all is done, or comes back.
-  test("with the taste on offer they take the invitation's place, tick, and go for good", async () => {
+  // Catches: the card for a reader who is not new; the plan asked for beside a free taste; a row
+  // that leads nowhere; a card that stays with nothing left to do.
+  test("with the taste on offer they take the invitation's place, and go when all are ticked", async () => {
     setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    const before = shelf();
+    await settled();
+    await act(async () => {});
+    expect(card()).toBeNull();
+    expect(firstNotes().size).toBe(0);   // books on the shelf: not a new reader
+    before.unmount();
     noteFirst("began");
     noteFirst("done:word");
     const onOpen = vi.fn();
-    const { unmount } = render(<Shelf onOpen={onOpen} session={session} />);
+    render(<Shelf onOpen={onOpen} session={session} />);
     await waitFor(() => expect(card()).toBeTruthy());
     expect(invitation()).toBeNull();
     expect(Object.keys(localStorage).filter((key) => key.startsWith("mothli.firstBookInvitation"))).toEqual([]);
-    expect(rows()).toEqual(["Look up a word (done)", "See who’s who in your book", "Press a name on the page", "Save a line you like"]);
-    expect(card()!.textContent).toContain("1 of 4");
+    expect(rows()).toEqual(["Look up a word (done)", "See who’s who in your book", "Save a line you like"]);
+    expect(card()!.textContent).toContain("1 of 3");
     expect(await axeAA(card()!)).toHaveNoViolations();
     fireEvent.click(within(card()!).getByRole("button", { name: "See who’s who in your book" }));
     expect(onOpen).toHaveBeenCalledWith("p1", "cast");
-    act(() => (["done:cast", "done:name", "done:line"] as const).forEach(noteFirst));
+    act(() => (["done:cast", "done:line"] as const).forEach(noteFirst));
     expect(card()).toBeNull();
-    unmount();
-    shelf();
-    await settled();
-    await act(async () => {});
+  });
+
+  // Catches: one failed request ending the card for good, or Hide not lasting.
+  test("a visit with nothing to offer does not end them; Hide does", async () => {
+    setMothliStanding({ state: "ended", why: "plan" });
+    noteFirst("began");
+    noteFirst("done:line");
+    mocks.manifest.mockRejectedValueOnce(new Error("busy"));
+    const visit = async () => {
+      cleanup();
+      shelf();
+      await settled();
+      await act(async () => {});
+    };
+    await visit();
+    expect(card()).toBeNull();
+    await visit();
+    expect(rows()).toEqual(["Look up a word", "Save a line you like (done)"]);
+    fireEvent.click(within(card()!).getByRole("button", { name: "Hide Things to try" }));
+    expect(card()).toBeNull();
+    await visit();
     expect(card()).toBeNull();
   });
 });

@@ -11,8 +11,13 @@ const fresh = (taste?: MothliStanding["taste"]): MothliStanding => ({ state: "ne
 test("Things to try are what this reader can do now, and what they have done", () => {
   expect(shown([])).toBe("word, cast, name, line, list");
   expect(shown(["done:cast"], { standing: fresh() })).toBe("word, cast done, line, list");
-  expect(shown([], { standing: fresh({ book_id: null, through: null }), names: false, history: false })).toBe("word, cast, line");
+  expect(shown([], { standing: fresh({ book_id: null, through: null }), history: false })).toBe("word, cast, line");
+  expect(shown([], { standing: fresh({ book_id: "b", through: 3 }) })).toBe("word, cast, name, line, list");
+  expect(shown([], { names: false })).toBe("word, cast, line, list");
   expect(shown([], { language: "fr", consentMissing: true })).toBe("line, list");
+  // Nothing left to do now; the word row comes back with an English book.
+  expect(shown(["done:line"], { language: "fr", chat: false, history: false })).toBe("");
+  expect(shown(["done:line"], { chat: false, history: false })).toBe("word, line done");
   expect(shown(["hidden"])).toBe("");
   expect(thingsToTry(new Set(), { language: "en", chat: true, standing: null, consentMissing: false, names: true, history: true })).toEqual([]);
 });
@@ -31,6 +36,10 @@ test("a note is kept for the reader signed in, and for the visit where storage r
   who = "a";
   expect([...createFirstSession({ store, owner: () => who }).notes()]).toEqual(["began"]);
   full = true;
-  session.note("picked");
-  expect([...session.notes()]).toEqual(["began", "picked"]);
+  session.note("chapter");
+  expect([...session.notes()]).toEqual(["began", "chapter"]);
+  who = "b";
+  expect([...session.notes()]).toEqual([]);
+  who = "a";
+  expect([...session.notes()]).toEqual(["began", "chapter"]);
 });

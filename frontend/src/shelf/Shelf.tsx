@@ -240,8 +240,9 @@ export function Shelf({
   const [journey, setJourney] = useState<Journey | null>(null);
   /** The language of the book on the open spread, once its first page of facts is here. */
   const [spoken, setSpoken] = useState<{ id: string; language?: string } | null>(null);
-  // The free library: offered only when the server has a catalogue to offer.
-  const [classics, setClassics] = useState<ClassicsCatalog | null>(null);
+  // The free library: offered only when the server has a catalogue to offer. Undefined until it
+  // has answered.
+  const [classics, setClassics] = useState<ClassicsCatalog | null>();
   const [recentState, setRecent] = useState(() => ({
     owner,
     ids: readRecent(owner),
@@ -294,9 +295,10 @@ export function Shelf({
   const loadClassics = useCallback(async () => {
     try {
       const catalog = await Promise.resolve().then(() => api.classics({ limit: 1 }));
-      if (mounted.current && catalog?.enabled && catalog.books.length) setClassics(catalog);
+      if (mounted.current) setClassics(catalog?.enabled && catalog.books.length ? catalog : null);
     } catch {
       /* no catalogue on this server: the shelf simply doesn't offer one */
+      if (mounted.current) setClassics(null);
     }
   }, []);
   useEffect(() => {
@@ -470,10 +472,6 @@ export function Shelf({
   const toTry = spoken && spoken.id === spotlightId ? thingsToTry(notes, {
     language: spoken.language, chat: chat && !!castBook, standing, consentMissing, names: namesOnPage(), history: !!onHistory && offersHistory(session),
   }) : [];
-  const allTried = toTry.length > 0 && toTry.every(({ done }) => done);
-  useEffect(() => {
-    if (allTried) noteFirst("hidden");
-  }, [allTried]);
   const tryOut = (deed: Deed) => {
     if (deed === "list") onHistory?.();
     else if (deed === "cast" && castBook) openBook(castBook.book_id, "cast");
@@ -540,6 +538,10 @@ export function Shelf({
     await api.notTogether(one.books.map((member) => member.book_id)).catch(() => {});
   };
   const libraryEmpty = books !== null && books.length === 0;
+  // On an empty shelf the free library's place is kept, unseen, until the server has said whether
+  // it has one, so that nothing below it jumps.
+  const firstBooks = classics !== null && !!onBrowse;
+  const unseen = classics ? undefined : { visibility: "hidden" } as const;
   useEffect(() => {
     if (libraryEmpty) noteFirst("began");
   }, [libraryEmpty]);
@@ -887,14 +889,14 @@ export function Shelf({
             <div className="ml-page ml-page--left">
               <p className="m-kicker">Chapter one</p>
               <h2 className="ml-spread-title">Make yourself at home.</h2>
-              <p className="ml-spread-lede">{classics && onBrowse ? FIRST_BOOKS_LINE : "Add your first book and I’ll read along."}</p>
-              {classics && onBrowse && (
-                <div className="ml-picks" role="group" aria-labelledby="ml-picks-title">
+              <p className="ml-spread-lede" style={firstBooks ? unseen : undefined}>{firstBooks ? FIRST_BOOKS_LINE : "Add your first book and I’ll read along."}</p>
+              {firstBooks && (
+                <div className="ml-picks" style={unseen} role="group" aria-labelledby="ml-picks-title">
                   <p className="m-kicker" id="ml-picks-title">{FIRST_BOOKS_TITLE}</p>
                   <ul>
                     {FIRST_BOOKS.map(({ id, title, author }) => (
                       <li key={id}>
-                        <button type="button" disabled={busy || !!starting} data-starting={starting === title || undefined}
+                        <button type="button" aria-disabled={busy || !!starting} data-starting={starting === title || undefined}
                           aria-label={`Start reading ${title}, ${author}`} onClick={() => void startReading(id, title)}>
                           <BookCover book={{ book_id: id, title, author, source: `gutenberg:${id}` }} eager />
                           <span aria-hidden="true">{title}</span>
@@ -917,8 +919,8 @@ export function Shelf({
                   {busy ? "Adding your book…" : "Add a book"}
                 </Button>
                 <p className="ml-progress-where">or drop a book file anywhere</p>
-                {classics && onBrowse && (
-                  <button type="button" className="ml-classics-link" onClick={onBrowse}>
+                {firstBooks && (
+                  <button type="button" className="ml-classics-link" style={unseen} onClick={onBrowse}>
                     Nothing to hand? Browse the free library
                   </button>
                 )}
@@ -939,7 +941,7 @@ export function Shelf({
         )}
 
         {showInvitation && <FirstBookInvitation book={invited} onDone={endInvitation} />}
-        {browsingAll && !showInvitation && !allTried && toTry.length > 0 && (
+        {browsingAll && !showInvitation && toTry.length > 0 && (
           <ThingsToTry rows={toTry} onTry={tryOut} onHide={() => {
             noteFirst("hidden");
             readOn();

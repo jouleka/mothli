@@ -3,6 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 import { ApiError } from "../api";
+import { firstNotes, noteFirst } from "../ui/firstSession";
 import { ReadingHistory } from "./ReadingHistory";
 
 const mocks = vi.hoisted(() => ({
@@ -194,12 +195,17 @@ describe("Your reading history", () => {
 
   test("an import that stops part-way says so and that it is safe to run again", async () => {
     const user = userEvent.setup({ applyAccept: false });
+    noteFirst("began");
     mocks.uploadHistory.mockRejectedValue(new TypeError("Failed to fetch"));
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     await user.upload(await screen.findByLabelText("Choose export files"), new File([GOODREADS], "g.csv"));
     await user.click(await screen.findByRole("button", { name: "Import 1 file" }));
     expect((await screen.findByRole("alert")).textContent).toContain("you can run it again safely");
-    expect(screen.getByRole("button", { name: "Import 1 file" })).toBeTruthy();
+    // Nothing came in: "Bring in your Goodreads list" is not ticked on Home, until it does.
+    expect(firstNotes().has("done:list")).toBe(false);
+    mocks.uploadHistory.mockResolvedValue(counted("goodreads", 2, 0));
+    await user.click(screen.getByRole("button", { name: "Import 1 file" }));
+    await waitFor(() => expect(firstNotes().has("done:list")).toBe(true));
   });
 
   // Catches: a refusal about the server (busy, too many imports) treated as one about the file,

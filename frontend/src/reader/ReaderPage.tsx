@@ -98,6 +98,8 @@ export function bookFileName(title: string): string {
 const NOTICED = " Want to hear what I noticed?";
 /** How many chapters the free taste shows (the server's own `TASTE_CHAPTERS`, ADR 0066). */
 const TASTE_CHAPTERS = 3;
+/** How long a finished chapter's note waits for the server's word on the free taste. */
+const TASTE_WAIT_MS = 2000;
 
 /** The corner note as shown: for a reader without the plan (new, or ended), its first part
  * ("That’s Chapter 3 done!", and a milestone) without the offer, its button or its people. */
@@ -303,6 +305,14 @@ export function ReaderPage({
   const [askStart, setAskStart] = useState(false);
   const bookIdNow = useRef(bookId);
   bookIdNow.current = bookId;
+  /** This book is still open. */
+  const here = useRef(true);
+  useEffect(() => {
+    here.current = true;
+    return () => {
+      here.current = false;
+    };
+  }, []);
   // The Notebook shows a kept reply only while what it was written from still counts as read,
   // as the chat panel does: "I haven't read this" or "read it fresh" keeps it back (not deleted)
   // until those pages are read again, in this reading pass or a later one. Without the read map
@@ -621,9 +631,14 @@ export function ReaderPage({
     // not chosen a book yet; the choice itself is made in the cast, never here.
     if (taste === "offer" && !firstNotes().has(`taste:${bookId}`) &&
         chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
-      void api.taste(bookId).then((found) => found.status === "open" && !found.book_id, () => false).then((open) => {
-        if (bookIdNow.current !== bookId) return;
-        if (!open) return pushNote(done);
+      const asked = api.taste(bookId).then((found) => found.status === "open" && !found.book_id, () => false);
+      const late = new Promise<boolean>((resolve) => window.setTimeout(resolve, TASTE_WAIT_MS, false));
+      void Promise.race([asked, late]).then((open) => {
+        if (!here.current) return;
+        // Of chapters finished while the server thought, only the newest asks; and none does once
+        // another has asked, or a book was chosen, meanwhile.
+        if (!open || readingState.lastSeenBookmark !== bookmark || firstNotes().has(`taste:${bookId}`) ||
+            mothliStanding()?.taste?.book_id !== null) return pushNote(done);
         noteFirst(`taste:${bookId}`);
         pushNote({ id: noteId, text: tasteAsk(chapterTitle), action: { label: TASTE_DOOR, run: () => {
           dismissNote(noteId);
@@ -865,14 +880,15 @@ export function ReaderPage({
     open: (result, trail) => setScenePage({ result, scope: sceneScope, trail, opener: (trail || result.fromAnswer) ? document.activeElement : null }),
   } : undefined;
 
-  // On a new reader's first pages, in the footer's place, until they pick anything or finish a
-  // chapter (ADR 0069): how to see what a word means, where it can be seen.
+  // On a new reader's first pages, in the footer's place, until they have looked something up or
+  // finished a chapter (ADR 0069): how to see what a word means, on pages where one can be picked
+  // (front matter the book's pieces leave out has no anchor, and its words cannot be; a cover has none).
   const first = useFirstNotes();
-  const untold = first.has("began") && !first.has("picked");
+  const untold = first.has("began") && !first.has("done:word") && !first.has("chapter");
   const begun = !!manifest && !!pos && !unbegun;
   useEffect(() => {
-    if (untold && (readerSelection || begun)) noteFirst("picked");
-  }, [untold, readerSelection, begun]);
+    if (untold && begun) noteFirst("chapter");
+  }, [untold, begun]);
   const [answers, setAnswers] = useState(false);
   useEffect(() => {
     if (!untold || !manifest) return;
@@ -883,7 +899,8 @@ export function ReaderPage({
     };
   }, [untold, manifest]);
   const askingPlace = askPlace && startingChapters.length > 1;
-  const hint = untold && answers && unbegun && readerReady && !askingPlace && !readOffer && !pendingJump && !startOverOpen;
+  const words = !!currentAnchor && (manifest?.atoms[currentAtom]?.char_len ?? 0) > 1;
+  const hint = untold && answers && words && unbegun && readerReady && !askingPlace && !readOffer && !pendingJump && !startOverOpen;
 
   if (gone)
     return (

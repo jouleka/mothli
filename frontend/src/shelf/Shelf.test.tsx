@@ -41,6 +41,7 @@ vi.mock("../api", () => ({
 
 import { api } from "../api";
 import { streakName } from "../journey/journey";
+import { firstNotes } from "../ui/firstSession";
 import { setMothliStanding } from "../ui/mothliStanding";
 import { ENTRY_LABEL } from "../history/words";
 import { Shelf } from "./Shelf";
@@ -761,13 +762,17 @@ describe("The free library", () => {
     const onOpen = vi.fn();
     render(<Shelf onOpen={onOpen} onBrowse={() => {}} />);
     const cover = await screen.findByRole("button", { name: "Start reading The Adventures of Sherlock Holmes, Arthur Conan Doyle" });
+    cover.focus();
     fireEvent.click(cover);
     expect(await screen.findByText(/The library is not answering/)).toBeTruthy();
+    expect(document.activeElement).toBe(cover);
+    expect((cover as HTMLButtonElement).disabled).toBe(false);
     expect(onOpen).not.toHaveBeenCalled();
     fireEvent.click(cover);
     fireEvent.click(cover);
     await waitFor(() => expect(onOpen).toHaveBeenCalledWith("holmes", "start"));
     expect(mocks.addClassic.mock.calls).toEqual([["1661"], ["1661"]]);
+    expect(firstNotes().has("began")).toBe(true);   // an empty shelf is a new reader's
   });
 
   test("a shelf with books has a tile for it, saying how many books there are", async () => {

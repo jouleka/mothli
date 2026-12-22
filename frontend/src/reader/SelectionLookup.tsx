@@ -28,7 +28,10 @@ export function SelectionLookup({ text, language, cast, onName }: {
   }, [cast, bare]);
   const [senses, setSenses] = useState<Sense[]>([]);
   useEffect(() => {
-    if (person) return;
+    if (person) {
+      noteFirst("done:word");
+      return;
+    }
     let live = true;
     void lookUp(text, language).then((found) => {
       if (!live) return;

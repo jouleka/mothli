@@ -876,6 +876,7 @@ describe("help with a picked passage", () => {
 
   test("a tapped name survives touch snapping to the same page and closes on a real page turn", async () => {
     mocks.graph.mockResolvedValueOnce({ as_of_chapter: 1, characters: [{ entity_id: 1, canonical_name: "Alice", aliases: [], revealed_at: 1 }] });
+    noteFirst("began");
     render(<ReaderPage bookId="b" onBack={() => {}} />);
     await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
     const view = document.querySelector("foliate-view")!;
@@ -894,6 +895,7 @@ describe("help with a picked passage", () => {
     relocate("0:first");
     fireEvent.click(doc.body, { clientX: 10, clientY: 10 });
     const card = await screen.findByRole("dialog", { name: "Alice" });
+    expect(firstNotes().has("done:name")).toBe(true);
     relocate("0:first");
     expect(screen.getByRole("dialog", { name: "Alice" })).toBe(card);
     relocate("0:next");
@@ -933,36 +935,70 @@ describe("help with a picked passage", () => {
     expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
   });
 
-  // Catches: the word hint for a reader who is not new, in a book with no dictionary, still there
-  // after something was picked, or back in the next book.
-  test("a new reader's first pages say how to look a word up, until they pick something", async () => {
+  // Catches: the word hint for a reader who is not new, in another language, on a page whose words
+  // cannot be picked, gone after a word with no meaning, or still there after one with a meaning or
+  // after the first chapter; a line ticked that was not saved.
+  test("a new reader's first pages say how to look a word up, until they have", async () => {
     const served = globalThis.fetch;
     vi.stubGlobal("fetch", vi.fn(async (url: string) => String(url).startsWith("/assets/dictionary/")
       ? new Response(JSON.stringify({ words: { oak: [["n", 1, "a tree"]] }, forms: {} })) : served(url)));
     const book = await mocks.manifest();
     mocks.position.mockResolvedValue({ bookmark: 0, cfi: "0:start", position_epoch: 0 });
     const hint = () => screen.queryByText("Hold any word to see what it means.");
-    const opened = async (language: string) => {
+    const opened = async (language: string, turned = true) => {
       cleanup();
       mocks.manifest.mockResolvedValue({ ...book, content_language: language });
       render(<ReaderPage bookId="b" onBack={() => {}} arrive="start" />);
       await waitFor(() => expect(mocks.init).toHaveBeenCalled());
       await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+      if (turned) turn();
     };
+    /** A page of the first chapter is on screen; before it, front matter. */
+    const turn = () => act(() => { document.querySelector("foliate-view")!.dispatchEvent(new CustomEvent("relocate", {
+      detail: { cfi: "0:start", section: { current: 0 } },
+    })); });
     await opened("en");
     expect(hint()).toBeNull();
     noteFirst("began");
     await opened("fr");
     expect(hint()).toBeNull();
+    book.atoms[0].char_len = 1;                  // a cover: a picture, no words
+    await opened("en");
+    expect(hint()).toBeNull();
+    book.atoms[0].char_len = 100;
+    await opened("en", false);
+    expect(hint()).toBeNull();
+    turn();
+    expect(hint()).toBeTruthy();
+    const tools = await pickAPassage("anyone");
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+    expect(hint()).toBeTruthy();
+    const createHighlight = vi.fn().mockRejectedValueOnce(new Error("busy")).mockResolvedValue({ id: "m1", kind: "highlight",
+      anchor: { cfi: "0:start", atom: 1 }, version: 1, created_at: "", updated_at: "", color: "yellow", selected_text: "anyone" });
+    Object.assign(mocks, { createHighlight });
+    fireEvent.click(within(tools).getByRole("button", { name: "Highlight" }));
+    fireEvent.click(screen.getByRole("button", { name: "yellow highlight" }));
+    await waitFor(() => expect(createHighlight).toHaveBeenCalledTimes(1));
+    await act(async () => {});
+    expect([...firstNotes()]).toEqual(["began"]);
+    fireEvent.click(screen.getByRole("button", { name: "yellow highlight" }));
+    await waitFor(() => expect(firstNotes().has("done:line")).toBe(true));
+    delete (mocks as Record<string, unknown>).createHighlight;
+    await pickAPassage("oak");
+    await screen.findByText("a tree");
+    expect(hint()).toBeNull();
+    expect(firstNotes().has("done:word")).toBe(true);
+    // Another new reader, who only read on to the end of the first chapter.
+    localStorage.clear();
+    noteFirst("began");
     await opened("en");
     expect(hint()).toBeTruthy();
-    expect(screen.queryByText(/Already partway through/)).toBeNull();
-    await pickAPassage("oak");
-    expect(hint()).toBeNull();
-    await screen.findByText("a tree");
-    expect(firstNotes().has("done:word")).toBe(true);
+    mocks.position.mockResolvedValue({ bookmark: 1, cfi: "0:end", position_epoch: 0 });
     await opened("en");
     expect(hint()).toBeNull();
+    mocks.position.mockResolvedValue({ bookmark: 0, cfi: "0:start", position_epoch: 0 });
+    await opened("en");
+    expect(hint()).toBeNull();   // nor in the next book
   });
 
   // Catches: a name's card offered to a reader Mothli is closed to, or the meaning of "rose" to
@@ -1087,9 +1123,9 @@ describe("the note after a chapter", () => {
 // or whose plan ended), and of one who pays.
 describe("the reading screen and where the reader stands with Mothli", () => {
   const extra = mocks as Record<string, unknown>;
-  const finishChapterTwo = async () => {
+  const finishChapterTwo = async (bookmark = 2) => {
     localStorage.setItem("rc:starting-place-asked:b", "yes");
-    mocks.putPosition.mockResolvedValue({ bookmark: 2, cfi: "1:end", position_epoch: 0,
+    mocks.putPosition.mockResolvedValue({ bookmark, cfi: "1:end", position_epoch: 0,
       current_chapter: 3, chapter_progress: 0 });
     render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
     await waitFor(() => expect(mocks.init).toHaveBeenCalled());
@@ -1132,7 +1168,48 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     await finishChapterTwo();
     expect(await screen.findByText(usual)).toBeTruthy();
     expect(taste).not.toHaveBeenCalled();
+    cleanup();
+    // Home's "See who’s who" opens the book with the cast beside it.
+    render(<ReaderPage bookId="b" onBack={() => {}} hosted arrive="cast" />);
+    expect((await screen.findByRole("button", { name: "Cast" })).getAttribute("aria-pressed")).toBe("true");
   });
+
+  // Catches: the offer used up by a reader who had left, made twice, made past the free chapters,
+  // or keeping the usual note back while the server is slow.
+  test("a late answer about the free taste neither asks nor holds the chapter's note back", async () => {
+    const answers: ((value: unknown) => void)[] = [];
+    const taste = vi.fn(() => new Promise((resolve) => { answers.push(resolve); }));
+    Object.assign(extra, { taste });
+    setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    const open = async () => act(async () => answers.pop()!({ status: "open", book_id: null, through: null }));
+    const usual = "That’s Chapter 2 done!", ask = /Shall I show you who’s who/;
+    await finishChapterTwo();
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(1));
+    cleanup();                                   // they left the book
+    await open();
+    expect(firstNotes().size).toBe(0);
+    await finishChapterTwo();
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(2));
+    expect(await screen.findByText(usual, {}, { timeout: 4000 })).toBeTruthy();
+    await open();
+    expect(screen.queryByText(ask)).toBeNull();
+    cleanup();
+    await finishChapterTwo();
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(3));
+    noteFirst("taste:b");                        // another chapter's note has asked meanwhile
+    await open();
+    expect(await screen.findByText(usual)).toBeTruthy();
+    expect(screen.queryByText(ask)).toBeNull();
+    cleanup();
+    localStorage.clear();
+    const book = await mocks.manifest();
+    mocks.manifest.mockResolvedValue({ ...book, atoms: [...book.atoms, ...[4, 5].map((n) => (
+      { ordinal: n, href: `c${n}.html`, title: `Chapter ${n}`, char_len: 100 }))] });
+    mocks.position.mockResolvedValue({ bookmark: 3, cfi: "2:start", position_epoch: 0 });
+    await finishChapterTwo(4);
+    expect(await screen.findByText(/That’s Chapter 4 done!/)).toBeTruthy();
+    expect(taste).toHaveBeenCalledTimes(3);
+  }, 15_000);
 
   // Catches: the corner note offering a reader without the plan "Want to hear what I noticed?",
   // names in the page looked up (and refused), or anything about the gate on the page itself.
@@ -1208,6 +1285,14 @@ describe("a book opened here for the first time", () => {
     // Never asked again for this book.
     render(<ReaderPage bookId="b" onBack={() => {}} />);
     await waitFor(() => expect(mocks.init).toHaveBeenCalledTimes(2));
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
+    expect(screen.queryByRole("dialog", { name: "Already partway through?" })).toBeNull();
+    cleanup();
+    localStorage.clear();
+    mocks.position.mockResolvedValue({ bookmark: 0, cfi: "0:start", position_epoch: 0 });
+    // Nor of a reader who pressed a first book to start it.
+    render(<ReaderPage bookId="b" onBack={() => {}} arrive="start" />);
+    await waitFor(() => expect(mocks.init).toHaveBeenCalledTimes(3));
     await act(async () => { await new Promise((resolve) => setTimeout(resolve, 20)); });
     expect(screen.queryByRole("dialog", { name: "Already partway through?" })).toBeNull();
   });

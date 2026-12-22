@@ -108,12 +108,12 @@
 }
 .ml-picks button:focus-visible { outline: 2px solid var(--m-mothli-ink); outline-offset: 6px; border-radius: 4px; }
 .ml-picks .book-cover { box-shadow: 0 2px 1px #271a0e33, 0 12px 18px -10px #271a0e66; }
-.ml-picks button:disabled { cursor: default; opacity: .45; }
-.ml-picks button[data-starting]:disabled { opacity: 1; }
+.ml-picks button[aria-disabled="true"] { cursor: default; opacity: .45; }
+.ml-picks button[data-starting] { opacity: 1; }
 .ml-picks .errand { margin-top: 14px; }
 @media (prefers-reduced-motion: no-preference) {
   .ml-picks .book-cover { transition: transform .3s var(--lp-ease); }
-  .ml-picks button:not(:disabled):hover .book-cover { transform: translateY(-4px); }
+  .ml-picks button:not([aria-disabled="true"]):hover .book-cover { transform: translateY(-4px); }
 }
 .ml-first-art { width: min(100%,420px); margin: auto; height: auto; }
 .ml-room .ml-first .ml-note { flex-direction: row; align-items: flex-start; padding: 14px 18px; gap: 12px; background: var(--m-surface); box-shadow: var(--m-shadow); transform: rotate(-1.5deg); }

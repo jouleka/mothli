@@ -15,16 +15,19 @@ said once, in the place where it can be done, and nothing covers the page being 
    Shown only where the server has the free library. Sherlock Holmes is first because its first chapters name the
    most people. *Pride and Prejudice* is not among them: the copy on the server's first source is 25 MB.
 2. **A word.** In the reader's footer, where the progress line is: "Double-click any word to see what it means.",
-   or "Hold any word…" where there is no mouse. Only in a book that says it is in English, and only when the
-   dictionary answers (`canLookUp`). It goes for good when anything is selected or the first chapter ends.
+   or "Hold any word…" where there is no mouse. Only in a book that says it is in English, when the
+   dictionary answers (`canLookUp`), and on a page where a word can be picked: not on a cover, nor on front matter
+   that is in none of the book's pieces. It goes for good when a meaning or a "Who is…?" has been shown, or the
+   first chapter ends.
 3. **Who's who.** At the end of chapters 1 to 3, while the free taste may be had in this book, Mothli's usual
    note asks "Shall I show you who’s who so far?" instead. The server is asked (`GET /taste`) once for each
    finished chapter until it says yes; the note shows once in a book. It opens the Cast; the reader chooses the
-   book there, never by the note. Any other answer leaves the usual note.
+   book there, never by the note. Any other answer, or none within two seconds, leaves the usual note.
 4. **Names on the page.** Under the first cast with someone in it, once, for every reader.
 5. **Things to try.** Under the book on Home: look up a word, see who's who, press a name, save a line, bring in
    a Goodreads list. Only the rows this reader can do now are shown. Done rows are ticked, the others lead to where
-   they are done. "Hide", or doing all of them, ends it for good.
+   they are done. Pressing a name shows only on the plan or once a book is chosen for the free taste: before that
+   no name is marked. The card is not shown while none of its rows is left to do; only "Hide" ends it for good.
 
 ## Rules
 
