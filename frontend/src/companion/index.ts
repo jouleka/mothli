@@ -11,3 +11,4 @@ export * from "./bookChat";
 export * from "./homeChat";
 export * from "./bookEndNote";
 export * from "./storySearch";
+export * from "./notebookMarkdown";

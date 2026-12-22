@@ -23,6 +23,7 @@ const props = {
   selection: null,
   currentAnchor: { cfi: "epubcfi(/6/2)", atom: 1 },
   exportUrl: "/export",
+  onExportMarkdown: vi.fn(),
   status: "saved",
   onAssist: vi.fn(),
   onHighlight: vi.fn(),
@@ -78,12 +79,16 @@ describe("ReaderMarks", () => {
 
   test("lists portable marks, navigates, exports, and restores focus on Escape", () => {
     const onNavigate = vi.fn();
-    render(<ReaderMarks {...props} onNavigate={onNavigate} />);
+    const onExportMarkdown = vi.fn();
+    render(<ReaderMarks {...props} onNavigate={onNavigate} onExportMarkdown={onExportMarkdown} />);
     const opener = screen.getByRole("button", { name: /^notebook$/i });
     fireEvent.click(opener);
-    expect(
-      screen.getByRole("link", { name: /^export pages$/i }).getAttribute("href"),
-    ).toBe("/export");
+    expect(screen.queryByRole("link", { name: "Data file (.json)" })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Export pages" }));
+    const data = screen.getByRole("link", { name: "Data file (.json)" });
+    expect([data.getAttribute("href"), data.getAttribute("download")]).toEqual(["/export", "mothli-notebook.json"]);
+    fireEvent.click(screen.getByRole("button", { name: "Markdown (.md)" }));
+    expect(onExportMarkdown).toHaveBeenCalledOnce();
     fireEvent.click(
       screen.getByRole("button", { name: /highlight · chapter 1/i }),
     );
