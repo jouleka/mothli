@@ -7,7 +7,7 @@ import type { MothliStanding } from "./standing";
 /** Free-library books (Project Gutenberg's numbers), in English, each small and quick to fetch. The
  * first names the most people in its first three chapters, which are the free taste. */
 export const FIRST_BOOKS = [
-  { id: "1661", title: "The Adventures of Sherlock Holmes", author: "Arthur Conan Doyle" },
+  { id: "1661", title: "Sherlock Holmes", author: "Arthur Conan Doyle" },
   { id: "84", title: "Frankenstein", author: "Mary Shelley" },
   { id: "345", title: "Dracula", author: "Bram Stoker" },
 ] as const;

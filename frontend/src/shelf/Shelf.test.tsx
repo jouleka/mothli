@@ -761,7 +761,7 @@ describe("The free library", () => {
     mocks.addClassic.mockRejectedValueOnce(new Error("The library is not answering.")).mockResolvedValue({ book_id: "holmes" });
     const onOpen = vi.fn();
     render(<Shelf onOpen={onOpen} onBrowse={() => {}} />);
-    const cover = await screen.findByRole("button", { name: "Start reading The Adventures of Sherlock Holmes, Arthur Conan Doyle" });
+    const cover = await screen.findByRole("button", { name: "Start reading Sherlock Holmes, Arthur Conan Doyle" });
     cover.focus();
     fireEvent.click(cover);
     expect(await screen.findByText(/The library is not answering/)).toBeTruthy();
