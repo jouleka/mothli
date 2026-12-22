@@ -1,0 +1,60 @@
+# ADR 0067 — Look up a word or a name from the text
+
+Proposed for review, 22 December 2026. Extends [ADR 0038](0038-selection-assistance-and-chapter-closeout.md)
+(help with a picked passage) and [ADR 0063](0063-places-groups-things-name-search-and-encounter-history.md) (the Cast).
+
+## What a reader sees
+
+Picking text opens the selection sheet, as before. Under the picked text it now also shows one of:
+
+- **A name's card.** When the text is, whole, a name or alias in the Cast, a button ("Who is Darcy?",
+  "About Pemberley") opens the same card a tapped name opens. The names are the list the page already
+  holds: cut at the bookmark by the server, and empty while Mothli is closed to the reader
+  (`useMothliClosed`). There is no other gate and no new request. The near matches of the Cast's
+  search are not used, or "will" would mean William.
+- **A word's meaning.** One to three of its commonest senses, for every reader, with no AI call. A
+  name takes its place, so a Rose the reader has met is not a shrub.
+- **Nothing**, for a passage, an unknown word, a book whose file declares a language other than
+  English, or a file that does not arrive. A book that declares no language counts as English.
+
+Tapped names, the page's own taps and hosted mode's lack of Explain, Define and Translate are unchanged.
+
+## The dictionary
+
+Princeton WordNet 3.0, single words only, in `frontend/public/assets/dictionary/en-1`: one JSON file
+for each first two letters, 506 files, 8.3 MB, 2.7 MB compressed. Its licence allows any use while its
+notice goes with every copy: it is in that folder, linked from the sheet, and in `THIRD_PARTY_NOTICES.md`.
+
+- **Source and rebuilding.** `backend/scripts/build_dictionary.py <wordnet.zip>` writes the folder from
+  NLTK's package of WordNet 3.0 (`packages/corpora/wordnet.zip` in github.com/nltk/nltk_data). It refuses
+  a file whose SHA-256 is not the one it names, fetches nothing, and gives the same bytes each time.
+- **Forms.** Irregular forms ("geese") are in the files, with their base word beside them, so a lookup
+  reads one file. Regular endings are WordNet's own rules, in `dictionary.ts`.
+- **Short.** A sense keeps the whole clauses that fit in 80 characters, or is cut at 120; the sheet
+  shows at most 180 characters of senses, and always the first one whole.
+- **Left out.** People and places, entries of several words, function words WordNet only knows as
+  something else ("he": helium), and senses it marks as obscene or a slur when the word has another.
+
+## Privacy
+
+The browser asks Mothli for the file of two letters, without cookies or a referrer, and finds the word
+itself. The word, the book and the reader are not in the request. `/assets/*` does not pass through the
+analytics gateway (D60) and Caddy keeps no access log. The files a reader has used stay in the browser's
+cache, also after signing out, as the rest of the app's code does.
+
+## Caching
+
+`/assets/*` is sent as immutable for a year, so changed data needs a new folder (`en-2`), never new
+bytes in `en-1`. The service worker lists none of these files; it keeps each one the first time it is
+used, which is what makes a lookup work offline. Another language would be another folder.
+
+## Rejected
+
+- **Wiktionary** (through kaikki.org): more old words, but 3.4 GB to cut down, and share-alike.
+- **Open English WordNet 2026**: newer words, CC BY 4.0. Can replace 3.0 later as `en-2`.
+- **A dictionary service**: tells a third party what is being read.
+- **A route on Mothli's server**: would receive the word itself.
+- **"No meaning found"**: it would show for most names and say nothing useful.
+
+The iOS and Android apps draw their own selection menu, so they do not have this yet. `dictionary.ts`
+and `entityNamed` (`companion/storySearch.ts`) use neither React nor the DOM.
