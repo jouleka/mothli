@@ -470,7 +470,8 @@ export function Shelf({
   const consentMissing = !!useAiConsentNeed();
   const castBook = books?.find((book) => book.book_id === (standing?.taste?.book_id ?? spotlightId));
   const toTry = spoken && spoken.id === spotlightId ? thingsToTry(notes, {
-    language: spoken.language, chat: chat && !!castBook, standing, consentMissing, names: namesOnPage(), history: !!onHistory && offersHistory(session),
+    language: spoken.language, chat: chat && !!castBook, standing: session === undefined ? undefined : standing, consentMissing,
+    names: namesOnPage(), history: !!onHistory && offersHistory(session),
   }) : [];
   const tryOut = (deed: Deed) => {
     if (deed === "list") onHistory?.();

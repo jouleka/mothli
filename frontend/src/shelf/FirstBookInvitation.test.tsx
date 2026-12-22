@@ -250,6 +250,11 @@ describe("Things to try", () => {
     expect(card()).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: KEEP_READING_FREE }));
     expect(rows()).toEqual(["Look up a word", "Save a line you like"]);
+    cleanup();
+    setMothliStanding(null);
+    render(<Shelf onOpen={() => {}} />);   // local mode: no plans, so nothing to wait for
+    await waitFor(() => expect(rows()).toEqual(
+      ["Look up a word", "See who’s who in your book", "Press a name on the page", "Save a line you like"]));
   });
 
   // Catches: the card for a reader who is not new; the plan asked for beside a free taste; a row

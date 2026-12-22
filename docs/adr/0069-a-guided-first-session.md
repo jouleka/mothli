@@ -28,8 +28,8 @@ said once, in the place where it can be done, and nothing covers the page being 
 5. **Things to try.** Under the book on Home: look up a word, see who's who, press a name, save a line, bring
    in a Goodreads list. Only the rows this reader can do now are shown. Done rows are ticked, the others lead
    to where they are done. Pressing a name shows only on the plan or once a book is chosen for the free taste:
-   before that no name is marked; nor do the cast's rows show while the app has not been told where the reader
-   stands. The card is not shown while none of its rows is left to do; only "Hide" ends it for good.
+   before that no name is marked; nor do the cast's rows show while a hosted server has not said where the
+   reader stands. The card is not shown while none of its rows is left to do; only "Hide" ends it for good.
 
 ## Rules
 

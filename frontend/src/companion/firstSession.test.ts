@@ -16,6 +16,7 @@ test("Things to try are what this reader can do now, and what they have done", (
   expect(shown([], { names: false })).toBe("word, cast, line, list");
   // Where the reader stands could not be asked: a finished card stays away.
   expect(shown([], { standing: null })).toBe("word, line, list");
+  expect(shown([], { standing: undefined })).toBe("word, cast, name, line, list");   // local mode
   expect(shown(["done:word", "done:cast", "done:line"], { standing: null, history: false })).toBe("");
   expect(shown([], { language: "fr", consentMissing: true })).toBe("line, list");
   // Nothing left to do now; the word row comes back with an English book.

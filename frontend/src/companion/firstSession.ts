@@ -93,7 +93,8 @@ export function thingsToTry(notes: ReadonlySet<string>, now: {
   language: string | undefined;
   /** This server has Mothli's chat, and there is a book on the shelf to see the cast of. */
   chat: boolean;
-  standing: MothliStanding | null;
+  /** Null while a hosted server has not said; undefined in local mode, which has no plans. */
+  standing: MothliStanding | null | undefined;
   /** Mothli waits for the reader's OK about AI companies. */
   consentMissing: boolean;
   /** Names on the page are switched on. */
@@ -102,8 +103,8 @@ export function thingsToTry(notes: ReadonlySet<string>, now: {
   history: boolean;
 }): { deed: Deed; done: boolean }[] {
   if (!notes.has("began") || notes.has("hidden")) return [];
-  // Only where the server has said so: not while it could not be asked where the reader stands.
-  const cast = now.chat && !now.consentMissing && (now.standing?.state === "paying" || !!now.standing?.taste);
+  const cast = now.chat && !now.consentMissing &&
+    (now.standing === undefined || now.standing?.state === "paying" || !!now.standing?.taste);
   const can: Record<Deed, boolean> = {
     word: isEnglish(now.language), cast, line: true, list: now.history,
     // While the free taste is only on offer, no name on the page is marked yet.
