@@ -21,8 +21,9 @@ const ROOM = 190;
 type Ending = [ending: RegExp, instead: string, parts: string];
 const PLURALS: Ending[] = [[/s$/, "", "nv"], [/(?<=[sxzo]|[cs]h)es$/, "", "nv"], [/ies$/, "y", "nv"], [/men$/, "man", "n"]];
 const PARTICIPLES: Ending[] = [
-  // "Seed" is no form of "see", nor "bed" of "be".
-  [/ed$/, "", "v"], [/(?<=^.[^e]|...)ed$/, "e", "v"], [/ied$/, "y", "v"], [/ing$/, "", "v"], [/(?<=..)ing$/, "e", "v"],
+  // "Seed" is no form of "see", nor "bed" of "be". (?<=^.[^e]|...) would say it too, but in the apps'
+  // engine (Hermes) a ^ in one branch of a look-behind never matches.
+  [/ed$/, "", "v"], [/(?<=..)(?<!^.e)ed$/, "e", "v"], [/ied$/, "y", "v"], [/ing$/, "", "v"], [/(?<=..)ing$/, "e", "v"],
 ];
 const COMPARISONS: Ending[] = [
   [/er$/, "", "a"], [/er$/, "e", "a"], [/ier$/, "y", "a"], [/est$/, "", "a"], [/est$/, "e", "a"], [/iest$/, "y", "a"],

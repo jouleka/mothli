@@ -25,6 +25,9 @@ test.each([
   ["laying", ["lay v", "laying n", "lay v"]],
   ["happier", ["happy a", "happy a", "happy a"]],
   ["stopped", ["stop v", "stop v", "stop v"]],
+  // Four letters: "died" is die, but "seed" is no form of "see".
+  ["died", ["die v", "die v"]], ["owed", ["owe v", "owe v", "owe v"]], ["tied", ["tie v", "tied a", "tie v"]],
+  ["used", ["use v", "used a", "use v"]], ["lied", ["lie v", "lie v", "lie v"]], ["seed", ["seed n", "seed v", "seed n"]],
   // Counted under the American spelling.
   ["colour", ["colour n", "colour v", "colour a"]],
   // With a capital, a name unless it is a common word.
