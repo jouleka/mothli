@@ -3,11 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 import type { GraphNode } from "../api";
 import { entityNamed } from "../companion/storySearch";
-import { bareText, DICTIONARY_LICENSE, lookUp, type Sense } from "./dictionary";
+import { bareText, DICTIONARY_LICENSE, lookUp, type Sense, withoutPossessive } from "./dictionary";
 import type { TapRect } from "./nameTaps";
 
 const PARTS: Record<Sense["part"], string> = { n: "noun", v: "verb", a: "adjective", r: "adverb" };
 
+/** Give it the picked text as its `key`: one word's meaning is never shown for the next. */
 export function SelectionLookup({ text, language, cast, onName }: {
   text: string;
   language?: string;
@@ -15,15 +16,21 @@ export function SelectionLookup({ text, language, cast, onName }: {
   cast: GraphNode[];
   onName: (person: GraphNode, calledAs: string, anchor: TapRect) => void;
 }) {
-  const name = bareText(text);
-  const person = useMemo(() => entityNamed(
-    cast.map((node) => ({ node, name: node.canonical_name, aliases: node.aliases, type: node.type })), name,
-  )?.node, [cast, name]);
-  const [found, setFound] = useState<{ text: string; senses: Sense[] }>({ text: "", senses: [] });
+  const bare = bareText(text);
+  // "St. James’s" is a name as it stands; "Darcy’s" is Darcy.
+  const [person, name] = useMemo(() => {
+    const names = cast.map((node) => ({ node, name: node.canonical_name, aliases: node.aliases, type: node.type }));
+    for (const name of [bare, withoutPossessive(bare)]) {
+      const found = entityNamed(names, name);
+      if (found) return [found.node, name];
+    }
+    return [null, bare];
+  }, [cast, bare]);
+  const [senses, setSenses] = useState<Sense[]>([]);
   useEffect(() => {
     if (person) return;
     let live = true;
-    void lookUp(text, language).then((senses) => live && setFound({ text, senses }));
+    void lookUp(text, language).then((found) => live && setSenses(found));
     return () => {
       live = false;
     };
@@ -35,7 +42,6 @@ export function SelectionLookup({ text, language, cast, onName }: {
       {!person.type || person.type === "character" ? `Who is ${name}?` : `About ${name}`}
     </button>
   );
-  const senses = found.text === text ? found.senses : [];
   if (!senses.length) return null;
   return (
     <div className="selection-meaning" role="status">

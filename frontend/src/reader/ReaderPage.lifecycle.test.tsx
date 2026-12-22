@@ -961,6 +961,20 @@ describe("help with a picked passage", () => {
     }
   });
 
+  // Catches: the meaning of the word before, arriving late, shown for the one picked since.
+  test("a slow meaning is never shown for the next word picked", async () => {
+    let answer = (_: Response) => {};
+    const served = globalThis.fetch;
+    vi.stubGlobal("fetch", vi.fn((url: string) => String(url).endsWith("/ro.json")
+      ? new Promise<Response>((resolve) => { answer = resolve; }) : served(url)));
+    render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await pickAPassage("rose");
+    await waitFor(() => expect(globalThis.fetch).toHaveBeenCalledWith("/assets/dictionary/en-1/ro.json", expect.anything()));
+    await pickAPassage("qwerty");
+    await act(async () => answer(new Response(JSON.stringify({ words: { rose: [["n", 1, "a flower"]] }, forms: {} }))));
+    expect(screen.queryByText("a flower")).toBeNull();
+  });
+
   // Catches: Explain, Define and "Talk to Mothli" offered for a picked passage in hosted mode,
   // which has no route for them (ADR 0043), each ending in "I can't help with a picked passage";
   // or the server asked about one at all.

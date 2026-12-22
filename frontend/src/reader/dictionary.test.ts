@@ -22,6 +22,14 @@ test.each([
   ["wound", ["wound n", "wound v", "wind v"]],
   ["leaves", ["leave v", "leaf n", "leave n"]],
   ["received", ["receive v", "receive v", "receive v"]],
+  ["laying", ["lay v", "laying n", "lay v"]],
+  ["happier", ["happy a", "happy a", "happy a"]],
+  ["stopped", ["stop v", "stop v", "stop v"]],
+  // Counted under the American spelling.
+  ["colour", ["colour n", "colour v", "colour a"]],
+  // With a capital, a name unless it is a common word.
+  ["Peter", []], ["Design", ["design v", "design n", "design v"]],
+  ["’tis", []],
   // Grammar, which WordNet knows only as something else.
   ["his", []], ["thou", []], ["might", []],
   // Also the name of a property every JavaScript object has.

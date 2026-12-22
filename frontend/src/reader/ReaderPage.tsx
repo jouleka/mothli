@@ -900,7 +900,7 @@ export function ReaderPage({
             <ReaderMarks
               marks={marks}
               selection={readerSelection}
-              lookup={readerSelection && manifest && <SelectionLookup text={readerSelection.text}
+              lookup={readerSelection && manifest && <SelectionLookup key={readerSelection.text} text={readerSelection.text}
                 language={manifest.content_language} cast={cast}
                 onName={(person, calledAs, anchor) => {
                   clearReaderSelection();
