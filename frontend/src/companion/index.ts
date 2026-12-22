@@ -7,6 +7,7 @@ export * from "./checks";
 export * from "./errors";
 export * from "./standing";
 export * from "./keptQuestion";
+export * from "./firstSession";
 export * from "./bookChat";
 export * from "./homeChat";
 export * from "./bookEndNote";

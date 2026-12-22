@@ -1,6 +1,7 @@
 /** What a picked word means, from Mothli's own copy of WordNet (ADR 0067). The browser asks for the
  * file of the word's first two letters, with no cookie and no referrer, and finds the word in it
  * itself: neither the word nor the book is ever sent. */
+import { isEnglish } from "../companion/firstSession";
 
 export type Sense = { word: string; part: "n" | "v" | "a" | "r"; text: string };
 /** Written by backend/scripts/build_dictionary.py. */
@@ -86,3 +87,8 @@ export async function lookUp(picked: string, language = "und", read = load): Pro
     .filter(({ text }, index) => (room -= text.length) >= 0 || !index)
     .map(({ word: base, part, text }) => ({ word: base, part, text }));
 }
+
+/** Whether a word held in this book will show its meaning: an English book, and a server (or this
+ * device's copy) that has the dictionary. Asked of its smallest file with a common word in it. */
+export const canLookUp = async (language: string | undefined, read = load): Promise<boolean> =>
+  isEnglish(language) && (await lookUp("oak", "en", read)).length > 0;

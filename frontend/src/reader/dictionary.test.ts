@@ -2,7 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { beforeEach, expect, test, vi } from "vitest";
-import { lookUp } from "./dictionary";
+import { canLookUp, lookUp } from "./dictionary";
 
 /** The files the site serves. */
 const fetched = vi.fn(async (path: string, _options?: RequestInit) =>
@@ -68,4 +68,13 @@ test("an unknown word and a file that does not arrive are no meaning, not an err
   expect(await lookUp("goose")).toEqual([]);
   fetched.mockRejectedValueOnce(new TypeError("offline"));
   expect(await lookUp("goose")).toEqual([]);
+});
+
+// Catches: "Hold any word…" promised in a book, or by an older server, that has no meanings to show.
+test("a word can be looked up in an English book, where the dictionary answers", async () => {
+  expect(await canLookUp("fr")).toBe(false);
+  expect(await canLookUp(undefined)).toBe(false);
+  expect(fetched).not.toHaveBeenCalled();
+  expect(await canLookUp("en-GB")).toBe(true);
+  expect(await canLookUp("en", async () => { throw new Error("404"); })).toBe(false);
 });
