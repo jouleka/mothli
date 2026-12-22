@@ -302,6 +302,16 @@ describe("the free taste (ADR 0066): the cast and the story of one book, before 
     expect(screen.queryByRole("button", { name: TASTE_DOOR })).toBeNull();
   });
 
+  test("another device chose another book first: the yes is met by the invitation, not “try again”", async () => {
+    setMothliStanding({ state: "new", why: null, taste: none });
+    mocks.taste.mockImplementation((_book: string, start?: boolean) =>
+      start ? planNeeded(null)() : Promise.resolve({ status: "open", ...none }));
+    render(panel(2));
+    fireEvent.click(await screen.findByRole("button", { name: TASTE_YES }));
+    expect(await screen.findByText(INVITATIONS.new)).toBeTruthy();
+    expect(screen.queryByText(TASTE.failed)).toBeNull();
+  });
+
   test("chosen in another book: says so, and asks nothing", () => {
     setMothliStanding({ state: "new", why: null, taste: { book_id: "other", through: 3 } });
     render(panel(2));

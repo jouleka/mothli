@@ -10,7 +10,7 @@
  *
  * No number of replies, no counter, no countdown, no price, never "unlimited". */
 import { type RefObject, useEffect, useRef, useState } from "react";
-import { api } from "../api";
+import { api, ApiError } from "../api";
 import { PLAN_TITLE_NEW, PlanSheet } from "../shelf/PlanSheet";
 import { aiConsentNeeded } from "./aiConsent";
 import { Button } from "./Button";
@@ -183,7 +183,9 @@ export function MothliInvitation({
   const textRef = useRef<HTMLParagraphElement>(null);
   const { buttonRef, open, sheet } = usePlanSheet();
   const taste = useTaste(bookId);
-  const offer = useTasteOffer(bookId, at);
+  const [refused, setRefused] = useState(false);
+  const found = useTasteOffer(bookId, at);
+  const offer = refused ? null : found;
   const [choosing, setChoosing] = useState(false);
   const [failed, setFailed] = useState(false);
   // The chat keeps today's words; the cast and the story wait for the ones to say.
@@ -203,8 +205,11 @@ export function MothliInvitation({
     setFailed(false);
     try {
       noteTaste(await api.taste(bookId, true));
-    } catch {
-      setFailed(!aiConsentNeeded());        // refused for that, the consent step is here instead
+    } catch (error) {
+      // Another device chose another book first: today's invitation. Without the reader's OK about
+      // AI companies, the consent step is here instead.
+      if (error instanceof ApiError && error.status === 402) setRefused(true);
+      else setFailed(!aiConsentNeeded());
     } finally {
       setChoosing(false);
     }
