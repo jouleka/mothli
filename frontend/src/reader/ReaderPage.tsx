@@ -39,6 +39,7 @@ import { ReaderNavigation } from "./BookNavigation";
 import { ReaderMarks, type ReaderSelection } from "./ReaderMarksPanel";
 import { notebookFile } from "./NotebookExport";
 import { SelectionAssistant } from "./SelectionAssistant";
+import { SelectionLookup } from "./SelectionLookup";
 import type { ReaderTocItem } from "./readerNavigation";
 import {
   readCachedReaderPreferences,
@@ -900,6 +901,12 @@ export function ReaderPage({
             <ReaderMarks
               marks={marks}
               selection={readerSelection}
+              lookup={readerSelection && manifest && <SelectionLookup key={readerSelection.text} text={readerSelection.text}
+                language={manifest.content_language} cast={cast}
+                onName={(person, calledAs, anchor) => {
+                  clearReaderSelection();
+                  setNameCard({ person, calledAs, anchor, before: null });
+                }} />}
               currentAnchor={currentAnchor}
               exportUrl={
                 readingState.hostedMarks

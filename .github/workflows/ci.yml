@@ -72,9 +72,14 @@ jobs:
         env:
           MOTHLI_PUBLIC_PAGES_REQUIRED: "1"
         run: uv run pytest
+      # One advisory is let through, by the same rule as the frontend's audit: it has no fixed
+      # version to move to and cannot be reached by a reader. GHSA-rr9w-vmjp-9cg9 (Pillow up to
+      # 13.0.0, published 22 December 2026) crashes ImageMath's integer divide and modulo on a
+      # crafted TIFF; the backend never calls ImageMath and opens only JPEG, PNG, GIF and WebP
+      # (app/ingest/cover.py). Remove the exception as soon as a fixed Pillow is published.
       - name: Audit dependencies
         working-directory: backend
-        run: uv run pip-audit
+        run: uv run pip-audit --ignore-vuln GHSA-rr9w-vmjp-9cg9
       - name: Scan Python security issues
         working-directory: backend
         run: uv run bandit -q -lll -r app

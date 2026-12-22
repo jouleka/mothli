@@ -235,3 +235,14 @@ export function searchEntities<T extends Searchable>(entities: readonly T[], que
   const sure = collect(false);
   return sure.length ? sure : collect(true);
 }
+
+/** Who or what a picked name means, or null. Only a whole name or alias counts, never a near one:
+ * the picked text may be any word of the book ("will" is not William). As with a tapped name, it
+ * starts with a capital, people come first, and a name two of them share means nobody. */
+export function entityNamed<T extends Searchable & { type?: string | null }>(entities: readonly T[], name: string): T | null {
+  if (!/^\p{Lu}/u.test(name)) return null;
+  const found = searchEntities(entities, name).filter((match) => match.how === "exact").map((match) => match.entity);
+  const people = found.filter((entity) => !entity.type || entity.type === "character");
+  const fits = people.length ? people : found;
+  return fits.length === 1 ? fits[0] : null;
+}
