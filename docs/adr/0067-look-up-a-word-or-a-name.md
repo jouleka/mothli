@@ -72,4 +72,5 @@ used, which is what makes a lookup work offline. Another language would be anoth
 - **"No meaning found"**: it would show for most names and say nothing useful.
 
 The iOS and Android apps draw their own selection menu, so they do not have this yet. `dictionary.ts`
-and `entityNamed` (`companion/storySearch.ts`) use neither React nor the DOM.
+and `entityNamed` (`companion/storySearch.ts`) use neither React nor the DOM, and `lookUp` takes the function
+that reads a file, so another client can fetch the same files its own way.

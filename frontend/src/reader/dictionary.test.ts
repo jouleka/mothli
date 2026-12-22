@@ -47,6 +47,12 @@ test("only the first two letters are asked for, with no cookie and no referrer",
   ]);
 });
 
+test("an app's own reader is given the file's path, and the site is not asked", async () => {
+  const read = vi.fn(async (path: string) => (await fetched(path)).json());
+  expect((await lookUp("goose", "en", read))[0].word).toBe("goose");
+  expect(read.mock.calls).toEqual([["/assets/dictionary/en-1/go.json"]]);
+});
+
 test("a passage, or a book in another language, asks for nothing", async () => {
   expect(await lookUp("a single man")).toEqual([]);
   expect(await lookUp("Gift", "de")).toEqual([]);

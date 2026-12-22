@@ -1,6 +1,7 @@
 /** What the reader is shown: every fixed line of the companion's conversations, and how a reply
  * becomes the words on screen. Moved unchanged from `AskTheBook.tsx`, `HomeChat.tsx`,
- * `SelectionAssistant.tsx` and `ui/companionPause.ts`. */
+ * `SelectionAssistant.tsx` and `ui/companionPause.ts`; the free taste's and a picked name's, which the
+ * apps say too. */
 import type { AskAnswer } from "./wire";
 
 // ---- Pauses (ui/companionPause.ts): ADR 0041 section 6. ----
@@ -46,6 +47,26 @@ export const NOTHING_SHOWN = "We haven’t got there yet, or I don’t have enou
 export const HOME_THINKING = "Mothli is thinking it over.";
 export const HOME_UNCHECKED = "Mothli can’t check its reply right now, so it said nothing. Try again in a moment.";
 export const HOME_FAILED = "That didn’t go through. Your question is still here.";
+
+// ---- The free taste (ui/MothliPlan.tsx). ----
+/** The free taste (ADR 0066): the first three chapters' cast and story in one book, before the plan. */
+export const TASTE = {
+  open: "The first three chapters are on me: who’s who, and the story so far. It’s free, in one book. Shall it be this one?",
+  read: "Read your first chapter and I’ll show you who’s who, free.",
+  waiting: "I’m still gathering my notes on these chapters. Have another look in a little while.",
+  elsewhere: "Your free look was in another of your books. Join me on the plan and I’ll read this one with you too.",
+  failed: "That didn’t go through. Try again in a moment.",
+};
+export const TASTE_YES = "Yes, this book";
+export const TASTE_DOOR = "See who’s who, free";
+/** Under the cast and the story once the reader has finished the last chapter of it. */
+export const tasteEnd = (chapter: string | null) =>
+  `That’s the free part of this book${chapter ? `, up to the end of ${chapter}` : ""}. Join me on the plan and I’ll keep up with you to the last page.`;
+
+// ---- A picked name (reader/SelectionLookup.tsx, ADR 0067). ----
+/** The button that opens the card of the person, place, group or thing the picked text names. */
+export const nameQuestion = (name: string, type?: string) =>
+  !type || type === "character" ? `Who is ${name}?` : `About ${name}`;
 
 /** A reply in the book, as the reader reads it. */
 export function readableAnswer(answer: AskAnswer): string {
