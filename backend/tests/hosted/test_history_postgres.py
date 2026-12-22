@@ -814,7 +814,8 @@ def test_with_the_flag_off_every_route_is_404_after_its_dependency(tenant_dsn, r
     says ``history_import`` is on."""
     seed_entries(database, readers["a"], 3)
     entry = str(entries_of(database, readers["a"])[0]["public_id"])
-    with history_app(tenant_dsn, readers, tmp_path / "objects", on=False, pending=("c",)) as off:
+    with history_app(tenant_dsn, readers, tmp_path / "objects", on=False, pending=("c",),
+                     probation=("b",)) as off:
         book = off.shelf_book("a")
         for method, path, body in ROUTES:
             answer = _ask(off, "a", method, path, body, entry=entry, book=book)
@@ -825,6 +826,7 @@ def test_with_the_flag_off_every_route_is_404_after_its_dependency(tenant_dsn, r
             if method != "GET":                      # the CSRF check comes first, too
                 assert _ask(off, "a", method, path, body, entry=entry, book=book,
                             csrf=False).status_code == 403, path
+        assert off.call("b", "GET", "/api/history/export").status_code == 404
         session = off.call("a", "GET", "/api/auth/session").json()
         assert session["history_import"] is False
     assert len(entries_of(database, readers["a"])) == 3              # nothing was touched

@@ -22,16 +22,23 @@ and saved replies are not in it; the JSON file, unchanged, still has the bookmar
 `HOSTED_HISTORY_IMPORT` is off, 403 on probation as the account's copy is (ADR 0052), one at a time for
 a reader and two in a process, spooled to disk.
 
-- **Two lists, one row a book.** The file never says a book was read that was not, and never loses one;
-  when unsure it writes two rows. An imported title and a shelf book are one row only when the reader
-  linked them, or when their whole titles, brackets and subtitle included, and whole authors are equal
-  but for case, accents and punctuation (`+` and `#` count: C is not C++). The reader's links go first,
-  and each title and shelf book is used once. Two copies on the shelf are one row by the same name, or by
-  the same free-library number. Without an author nothing is paired by name. The pair takes the status
-  furthest along. *Rejected:* the page's own pairing (`with_shelf`), and the free-library number of an
-  imported title. Both are guesses that leave the subtitle out: "Essays of Michel de Montaigne — Volume
-  01" is given the number of the complete Essays. So one book under two names ("Sapiens" and "Sapiens: A
-  Brief History") is two rows until the reader links them.
+- **Two lists, one row a book.** The export joins no two different titles by a guess and loses none; when
+  unsure it writes two rows. It repeats what the history already says, so also where the importer had
+  taken titles alike but for their subtitle as one. An imported title and a shelf book are one row only
+  when the reader linked them, or when their whole titles, brackets and subtitle included, and whole
+  authors are equal but for case, accents and punctuation (`+` and `#` count: C is not C++). The reader's
+  links go first, and every title linked to a shelf book is paired with it; by name a shelf book is used
+  once. So two books with the same whole title and author are one row. Two copies on the shelf are one row
+  by the same name, or by the same free-library number. Without an author nothing is paired by name. The
+  pair takes the status furthest along. *Rejected:* the page's own pairing (`with_shelf`), and the
+  free-library number of an imported title. Both are guesses that leave the subtitle out: "Essays of
+  Michel de Montaigne — Volume 01" is given the number of the complete Essays. So one book under two names
+  is two rows until the reader links them. The commonest case is Goodreads' own titles, which carry the
+  series: "The Eye of the World (The Wheel of Time, #1)". Co-authors, "Austen, Jane" for "Jane Austen",
+  and a missing subtitle do the same. What Goodreads or StoryGraph does with two rows for one book has not
+  been tried.
+- **Order.** Imported titles come before books only on the shelf: of two titles alike but for their
+  subtitle our own import keeps the first, and the imported one has the reader's rating and review.
 - **Status of a shelf book** is worked out, not stored: `read` by the shelf card's rule (every chapter
   behind the chapter counter), `reading` once any of it is read, else `to-read`. Starting a book over
   sets the counter back, and so the status.

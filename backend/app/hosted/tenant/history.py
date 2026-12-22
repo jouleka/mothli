@@ -180,8 +180,8 @@ async def export_library(request: Request, owner_id: OwnerId = Depends(_owner),
                          session: AuthenticatedSession = Depends(_session)):
     """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068). As with
     the account's copy, a way of signing in on probation takes none (ADR 0052)."""
-    require_settled(session)
     _on(request)
+    require_settled(session)
     try:
         _making.admit(owner_id)
     except ExportRefused as refused:

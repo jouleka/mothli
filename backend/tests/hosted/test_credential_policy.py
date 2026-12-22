@@ -380,7 +380,8 @@ def _settings(**overrides) -> Settings:
         oidc_issuer="https://idp.example/", oidc_client_id="made-up-web-client",
         oidc_client_secret="not-a-real-secret",
         oidc_redirect_uri="https://reader.example/api/auth/callback",
-        trusted_hosts="reader.example", classics_enabled=False, **POLAR, **NATIVE, **STORES)
+        trusted_hosts="reader.example", classics_enabled=False,
+        hosted_history_import=True, **POLAR, **NATIVE, **STORES)
     values.update(overrides)
     return Settings(**values)
 

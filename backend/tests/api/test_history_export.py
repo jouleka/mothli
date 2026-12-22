@@ -70,47 +70,52 @@ def on_shelf(number, title, author="Ann Writer", *, read=True, source="upload"):
     # Volumes told apart by a subtitle, and one whose name begins with another's.
     ([("The Ring: Volume II", "")],
      [on_shelf(1, "The Ring: Volume I"), on_shelf(2, "The Ring: Volume II", read=False)],
-     ["The Ring: Volume I | read", "The Ring: Volume II | to-read"]),
+     ["The Ring: Volume II | to-read", "The Ring: Volume I | read 2026/03/04"]),
     ([("Saga, Part 1", "")], [on_shelf(1, "Saga, Part 10")],
-     ["Saga, Part 1 | to-read", "Saga, Part 10 | read"]),
+     ["Saga, Part 1 | to-read", "Saga, Part 10 | read 2026/03/04"]),
     # Volumes told apart in brackets.
     ([("War (Volume 1)", "")], [on_shelf(1, "War (Volume 2)")],
-     ["War (Volume 1) | to-read", "War (Volume 2) | read"]),
+     ["War (Volume 1) | to-read", "War (Volume 2) | read 2026/03/04"]),
     # A free-library number guessed from a title without its subtitle.
     ([("Essays — Volume 02", "")], [on_shelf(1, "Essays — Volume 16", source="gutenberg:3600")],
-     ["Essays — Volume 02 | to-read", "Essays — Volume 16 | read"]),
+     ["Essays — Volume 02 | to-read", "Essays — Volume 16 | read 2026/03/04"]),
     # A series and one book of it.
     ([("The Ring", "")], [on_shelf(1, "The Ring: The Two Towers")],
-     ["The Ring | to-read", "The Ring: The Two Towers | read"]),
+     ["The Ring | to-read", "The Ring: The Two Towers | read 2026/03/04"]),
     # The reader's own link goes before a like name, whichever title comes first.
     ([("Emma", ""), ("Emma (Penguin ed.) annotated", "bk1")], [on_shelf(1, "Emma")],
-     ["Emma (Penguin ed.) annotated | read", "Emma | to-read"]),
+     ["Emma (Penguin ed.) annotated | read 2026/03/04", "Emma | to-read"]),
+    # Two titles the reader linked to one book are both that book.
+    ([("Emma", "bk1"), ("Emma annotated", "bk1")], [on_shelf(1, "Emma")],
+     ["Emma | read 2026/03/04", "Emma annotated | read 2026/03/04"]),
+    # Read elsewhere, with a copy here not yet opened.
+    ([("Emma", "", "Ann Writer", "read")], [on_shelf(1, "Emma", read=False)], ["Emma | read"]),
     # Authors of one surname, and none at all.
     ([], [on_shelf(1, "Poems", "Emily Brontë"), on_shelf(2, "Poems", "Anne Brontë", read=False)],
-     ["Poems | read", "Poems | to-read"]),
+     ["Poems | read 2026/03/04", "Poems | to-read"]),
     ([("Poems", "", "")], [on_shelf(1, "Poems", None), on_shelf(2, "Poems", None, read=False)],
-     ["Poems | to-read", "Poems | read", "Poems | to-read"]),
+     ["Poems | to-read", "Poems | read 2026/03/04", "Poems | to-read"]),
     # One book: the same name but for case, accents and punctuation, and two copies of it.
     ([("Émile: (Or) on Education", "", "J.-J. Rousseau")],
      [on_shelf(1, "EMILE - Or, On Education", "J. J. Rousseau", read=False),
-      on_shelf(2, "Emile, or On Education", "J.J. Rousseau")], ["Émile: (Or) on Education | read"]),
+      on_shelf(2, "Emile, or On Education", "J.J. Rousseau")], ["Émile: (Or) on Education | read 2026/03/04"]),
     ([("Programming in C", "")], [on_shelf(1, "Programming in C++")],
-     ["Programming in C | to-read", "Programming in C++ | read"]),
+     ["Programming in C | to-read", "Programming in C++ | read 2026/03/04"]),
     ([], [on_shelf(1, "Emma", source="gutenberg:158", read=False),
-          on_shelf(2, "Emma: A Novel", source="gutenberg:158")], ["Emma | read"]),
+          on_shelf(2, "Emma: A Novel", source="gutenberg:158")], ["Emma | read 2026/03/04"]),
 ])
 def test_only_one_and_the_same_book_is_one_row(history, shelf, expected):
-    pages = [[{"title": title, "author": (author or ["Ann Writer"])[0], "own_book_id": own or None,
-               "classic_id": "3600", "status": "want", "finished_on": None, "added_on": "2020-01-01",
-               "created_on": "2020-01-01"} for title, own, *author in history]]
+    def entry(title, own, author="Ann Writer", status="want"):
+        return {"title": title, "author": author, "own_book_id": own or None, "classic_id": "3600",
+                "status": status, "finished_on": None, "added_on": "2020-01-01", "created_on": "2020-01-01"}
+    pages = [[entry(*said) for said in history]]
     progress = {book["book_id"]: {"counter": int(book["read"]), "begun": book["read"], "last_read":
                                   "2026-03-04" if book["read"] else None} for book in shelf}
     catalog = SimpleNamespace(list_books=lambda: shelf, shelf_progress=lambda: progress)
     chapters = {book["book_id"]: [{"ordinal": 1, "title": "One"}] for book in shelf}
     written = list(csv.DictReader(io.StringIO(make_library(pages, catalog, chapters).read().decode())))
-    assert [f"{row['Title']} | {row['Exclusive Shelf']}" for row in written] == expected
-    assert all((row["Date Read"], row["Read Count"]) == (
-        ("2026/03/04", "1") if row["Exclusive Shelf"] == "read" else ("", "0")) for row in written)
+    assert [f"{row['Title']} | {row['Exclusive Shelf']} {row['Date Read']}".strip()
+            for row in written] == expected
 
 
 def test_a_book_on_the_shelf_and_in_the_history_is_one_row(c):
@@ -131,11 +136,17 @@ def test_a_book_on_the_shelf_and_in_the_history_is_one_row(c):
     bring(c, HEADER + "The Ring: Second Part,Ann Writer,,,4,,2020/01/01,to-read,Good.\n"
                       "Given Up,Ann Writer,,,0,,2020/01/01,did-not-finish,\n")
     today = time.strftime("%Y/%m/%d", time.gmtime())
-    _content, written = rows(c)
+    content, written = rows(c)
     assert [(row["Title"], row["Exclusive Shelf"], row["Date Read"], row["Date Added"], row["My Rating"],
              row["Read Count"]) for row in written] == [
         ("Given Up", "did-not-finish", "", "2020/01/01", "0", "0"),
-        ("The Ring: First Part", "read", today, today, "0", "1"),
         ("The Ring: Second Part", "currently-reading", "", "2020/01/01", "4", "1"),
+        ("The Ring: First Part", "read", today, today, "0", "1"),
         ("Marked Only", "read", "", today, "0", "1"),
         ("Never Opened", "to-read", "", today, "0", "0")]
+    # Mothli's import keeps the first of the two parts: the one with the reader's stars.
+    c.delete("/api/history")
+    bring(c, content.decode())
+    back = c.get("/api/history").json()["entries"]
+    assert [(entry["title"], entry["rating"]) for entry in back if "Ring" in entry["title"]] == [
+        ("The Ring: Second Part", 4)]

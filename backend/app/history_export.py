@@ -116,7 +116,9 @@ def _joined(entry, book) -> dict:
 
 
 def _entries(pages, catalog, chapters):
-    """Each imported title, with what the shelf knows of it, then the shelf books not among them.
+    """Each imported title, with what the shelf knows of it, then the shelf books not among them:
+    of two titles alike but for their subtitle Mothli's own import keeps the first, so the one with
+    the reader's rating and review comes first.
     They are one row only when the reader linked them or the names are the same: a wrong pair would
     say that a book was read which was not, or lose one. The ``classic_id`` of a title does not
     pair it, being itself a guess from a title without its subtitle."""
@@ -126,19 +128,17 @@ def _entries(pages, catalog, chapters):
         for entry in page:
             own = by_id.get(entry["own_book_id"])
             book = own or by_name.get(_name(entry))
-            if book is None or id(book) in (linked if own else waiting):
+            if own:
+                linked.add(id(own))
+                yield _joined(entry, own)
+            elif book is None or id(book) in waiting:
                 yield entry
-            elif own:
-                linked.add(id(book))
-                yield _joined(entry, book)
             else:       # a later title may be the one the reader linked to this book
                 waiting[id(book)] = entry
-    for book in {id(book): book for book in by_id.values()}.values():
-        entry = waiting.get(id(book))
-        if id(book) not in linked:
-            yield _joined(entry, book) if entry else book
-        elif entry:
-            yield entry
+    unclaimed = {id(book): book for book in by_id.values() if id(book) not in linked}
+    for key, entry in waiting.items():
+        yield _joined(entry, unclaimed.pop(key)) if key in unclaimed else entry
+    yield from unclaimed.values()
 
 
 def make_library(pages, catalog, chapters):
