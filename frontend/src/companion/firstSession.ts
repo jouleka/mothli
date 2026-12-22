@@ -2,7 +2,7 @@
  * a reader's first steps, and which "Things to try" Home shows. Nothing here asks the server
  * anything. */
 import type { KeyValueStore, Owner } from "./ports";
-import { closedIn, type MothliStanding } from "./standing";
+import type { MothliStanding } from "./standing";
 
 /** Free-library books (Project Gutenberg's numbers), in English, each small and quick to fetch. The
  * first names the most people in its first three chapters, which are the free taste. */
@@ -68,6 +68,7 @@ export function createFirstSession({ store, owner }: { store: KeyValueStore; own
       const next = [...before, one];
       try {
         store.setItem(keyNow(), JSON.stringify(next));
+        memory.delete(keyNow());
       } catch {
         memory.set(keyNow(), new Set(next));
       }
@@ -101,7 +102,8 @@ export function thingsToTry(notes: ReadonlySet<string>, now: {
   history: boolean;
 }): { deed: Deed; done: boolean }[] {
   if (!notes.has("began") || notes.has("hidden")) return [];
-  const cast = now.chat && !now.consentMissing && (!closedIn(now.standing?.state) || !!now.standing?.taste);
+  // Only where the server has said so: not while it could not be asked where the reader stands.
+  const cast = now.chat && !now.consentMissing && (now.standing?.state === "paying" || !!now.standing?.taste);
   const can: Record<Deed, boolean> = {
     word: isEnglish(now.language), cast, line: true, list: now.history,
     // While the free taste is only on offer, no name on the page is marked yet.

@@ -22,12 +22,14 @@ said once, in the place where it can be done, and nothing covers the page being 
 3. **Who's who.** At the end of chapters 1 to 3, while the free taste may be had in this book, Mothli's usual
    note asks "Shall I show you who’s who so far?" instead. The server is asked (`GET /taste`) once for each
    finished chapter until it says yes; the note shows once in a book. It opens the Cast; the reader chooses the
-   book there, never by the note. Any other answer, or none within two seconds, leaves the usual note.
+   book there, never by the note. Any other answer, or none within two seconds, leaves the usual note; an
+   answer that comes after another chapter was finished leaves none.
 4. **Names on the page.** Under the first cast with someone in it, once, for every reader.
-5. **Things to try.** Under the book on Home: look up a word, see who's who, press a name, save a line, bring in
-   a Goodreads list. Only the rows this reader can do now are shown. Done rows are ticked, the others lead to where
-   they are done. Pressing a name shows only on the plan or once a book is chosen for the free taste: before that
-   no name is marked. The card is not shown while none of its rows is left to do; only "Hide" ends it for good.
+5. **Things to try.** Under the book on Home: look up a word, see who's who, press a name, save a line, bring
+   in a Goodreads list. Only the rows this reader can do now are shown. Done rows are ticked, the others lead
+   to where they are done. Pressing a name shows only on the plan or once a book is chosen for the free taste:
+   before that no name is marked; nor do the cast's rows show while the app has not been told where the reader
+   stands. The card is not shown while none of its rows is left to do; only "Hide" ends it for good.
 
 ## Rules
 
@@ -44,3 +46,8 @@ said once, in the place where it can be done, and nothing covers the page being 
 
 The words are in `companion/lines.ts` and the rules, the books and the memory in `companion/firstSession.ts`,
 which the apps import. The page itself (`reader/core`, `reader/host`) is unchanged.
+
+## Known and left
+
+Turning back from the first chapter into front matter that is in none of the book's pieces, the word hint stays:
+the page keeps the last place it knew, and telling the two apart needs a change in `reader/core`.

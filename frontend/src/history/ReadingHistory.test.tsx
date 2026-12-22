@@ -590,6 +590,8 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
 
   test("the server's own line for a file it refused is shown as it came", async () => {
     const user = userEvent.setup({ applyAccept: false });
+    localStorage.clear();
+    noteFirst("began");
     mocks.uploadHistory.mockRejectedValueOnce(
       refusal(413, "file_too_large", "This file is larger than Mothli can read at once (8 MB), so nothing was brought in."),
     );
@@ -600,6 +602,7 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     expect(line.closest("li")!.getAttribute("data-bad")).toBe("true");
     // nothing was brought in, so there is no outcome to tell
     expect(importer().queryByRole("status")).toBeNull();
+    expect(firstNotes().has("done:list")).toBe(false);
   });
 
   // Catches: an edge's HTML 413 stopping the run, or its body shown to the reader.

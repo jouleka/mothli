@@ -1023,6 +1023,7 @@ describe("help with a picked passage", () => {
       expect(mocks.graph).not.toHaveBeenCalled();
 
       // The free taste has the Cast in its one book (ADR 0066).
+      noteFirst("began");
       for (const standing of [
         { state: "paying", why: null }, { state: "new", why: null, taste: { book_id: "b", through: 3 } },
       ]) {
@@ -1033,6 +1034,7 @@ describe("help with a picked passage", () => {
         await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
         await pickAPassage("Rose’s");
         const name = await screen.findByRole("button", { name: "Who is Rose?" });
+        expect(firstNotes().has("done:word")).toBe(true);
         expect(screen.queryByText("a flower")).toBeNull();
         fireEvent.click(name);
         expect(await screen.findByRole("dialog", { name: "Rose" })).toBeTruthy();
@@ -1161,7 +1163,7 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     expect(await screen.findByText("That’s Chapter 2 read. Shall I show you who’s who so far?")).toBeTruthy();
     expect(screen.queryByText(usual)).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: "See who’s who, free" }));
-    expect((await screen.findByRole("button", { name: "Cast" })).getAttribute("aria-pressed")).toBe("true");
+    expect(await screen.findByRole("button", { name: "Cast", pressed: true })).toBeTruthy();
     expect(taste.mock.calls.every((call) => call.length === 1)).toBe(true);   // never started
     cleanup();
     taste.mockClear();
@@ -1171,7 +1173,7 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     cleanup();
     // Home's "See who’s who" opens the book with the cast beside it.
     render(<ReaderPage bookId="b" onBack={() => {}} hosted arrive="cast" />);
-    expect((await screen.findByRole("button", { name: "Cast" })).getAttribute("aria-pressed")).toBe("true");
+    expect(await screen.findByRole("button", { name: "Cast", pressed: true })).toBeTruthy();
   });
 
   // Catches: the offer used up by a reader who had left, made twice, made past the free chapters,
@@ -1196,10 +1198,32 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     cleanup();
     await finishChapterTwo();
     await waitFor(() => expect(taste).toHaveBeenCalledTimes(3));
-    noteFirst("taste:b");                        // another chapter's note has asked meanwhile
+    noteFirst("taste:b");                        // asked meanwhile, in another tab
     await open();
     expect(await screen.findByText(usual)).toBeTruthy();
     expect(screen.queryByText(ask)).toBeNull();
+    cleanup();
+    localStorage.clear();
+    await finishChapterTwo();
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(4));
+    act(() => setMothliStanding({ state: "new", why: null, taste: { book_id: "b", through: 3 } }));
+    await open();                                // a book was chosen meanwhile
+    expect(await screen.findByText(usual)).toBeTruthy();
+    expect(screen.queryByText(ask)).toBeNull();
+    cleanup();
+    setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    await finishChapterTwo();
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(5));
+    mocks.putPosition.mockResolvedValue({ bookmark: 3, cfi: "2:end", position_epoch: 0, current_chapter: 3, chapter_progress: 0 });
+    act(() => document.querySelector("foliate-view")!.dispatchEvent(new CustomEvent("relocate", {
+      detail: { cfi: "2:next", section: { current: 2 } },
+    })));
+    await waitFor(() => expect(taste).toHaveBeenCalledTimes(6));
+    await open();                                // the third chapter's answer comes first
+    expect(await screen.findByText(ask)).toBeTruthy();
+    await open();
+    expect(screen.queryByText(usual)).toBeNull();
+    expect(screen.getByText("That’s Chapter 3 read. Shall I show you who’s who so far?")).toBeTruthy();
     cleanup();
     localStorage.clear();
     const book = await mocks.manifest();
@@ -1208,7 +1232,7 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     mocks.position.mockResolvedValue({ bookmark: 3, cfi: "2:start", position_epoch: 0 });
     await finishChapterTwo(4);
     expect(await screen.findByText(/That’s Chapter 4 done!/)).toBeTruthy();
-    expect(taste).toHaveBeenCalledTimes(3);
+    expect(taste).toHaveBeenCalledTimes(6);
   }, 15_000);
 
   // Catches: the corner note offering a reader without the plan "Want to hear what I noticed?",

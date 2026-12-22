@@ -634,11 +634,10 @@ export function ReaderPage({
       const asked = api.taste(bookId).then((found) => found.status === "open" && !found.book_id, () => false);
       const late = new Promise<boolean>((resolve) => window.setTimeout(resolve, TASTE_WAIT_MS, false));
       void Promise.race([asked, late]).then((open) => {
-        if (!here.current) return;
-        // Of chapters finished while the server thought, only the newest asks; and none does once
-        // another has asked, or a book was chosen, meanwhile.
-        if (!open || readingState.lastSeenBookmark !== bookmark || firstNotes().has(`taste:${bookId}`) ||
-            mothliStanding()?.taste?.book_id !== null) return pushNote(done);
+        // Another chapter was finished while the server thought: the note is that one's.
+        if (!here.current || readingState.lastSeenBookmark !== bookmark) return;
+        // Asked, or a book chosen, meanwhile.
+        if (!open || firstNotes().has(`taste:${bookId}`) || mothliStanding()?.taste?.book_id !== null) return pushNote(done);
         noteFirst(`taste:${bookId}`);
         pushNote({ id: noteId, text: tasteAsk(chapterTitle), action: { label: TASTE_DOOR, run: () => {
           dismissNote(noteId);

@@ -14,6 +14,9 @@ test("Things to try are what this reader can do now, and what they have done", (
   expect(shown([], { standing: fresh({ book_id: null, through: null }), history: false })).toBe("word, cast, line");
   expect(shown([], { standing: fresh({ book_id: "b", through: 3 }) })).toBe("word, cast, name, line, list");
   expect(shown([], { names: false })).toBe("word, cast, line, list");
+  // Where the reader stands could not be asked: a finished card stays away.
+  expect(shown([], { standing: null })).toBe("word, line, list");
+  expect(shown(["done:word", "done:cast", "done:line"], { standing: null, history: false })).toBe("");
   expect(shown([], { language: "fr", consentMissing: true })).toBe("line, list");
   // Nothing left to do now; the word row comes back with an English book.
   expect(shown(["done:line"], { language: "fr", chat: false, history: false })).toBe("");
@@ -42,4 +45,9 @@ test("a note is kept for the reader signed in, and for the visit where storage r
   expect([...session.notes()]).toEqual([]);
   who = "a";
   expect([...session.notes()]).toEqual(["began", "chapter"]);
+  // Storage works again: nothing of the visit is lost, and what another tab notes shows.
+  full = false;
+  session.note("castLine");
+  createFirstSession({ store, owner: () => who }).note("hidden");
+  expect([...session.notes()]).toEqual(["began", "chapter", "castLine", "hidden"]);
 });
