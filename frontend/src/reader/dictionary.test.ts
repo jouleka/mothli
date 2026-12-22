@@ -13,15 +13,23 @@ beforeEach(() => {
   vi.stubGlobal("fetch", fetched);
 });
 
-test("a word is found as printed, by its irregular form and by its ending, commonest meaning first", async () => {
-  expect((await lookUp("“Countenance,”", "en-GB"))[0]).toEqual(
-    { word: "countenance", part: "n", text: "the appearance conveyed by a person’s face" });
-  expect((await lookUp("geese"))[0]).toMatchObject({ word: "goose", part: "n" });
-  expect((await lookUp("stopped"))[0]).toMatchObject({ word: "stop", part: "v" });
-  expect((await lookUp("eyes"))[0]).toMatchObject({ word: "eye", part: "n" });
-  expect(await lookUp("saw")).toHaveLength(3);
+test.each([
+  ["“Countenance,”", ["countenance n", "countenance n", "countenance n"]],
+  ["felt", ["feel v", "felt n", "felt v"]],
+  ["women", ["woman n", "woman n"]],
+  // Every word and part of speech it can be, commonest first, before a second meaning of any.
+  ["rose", ["rise v", "rose n", "rose a"]],
+  ["wound", ["wound n", "wound v", "wind v"]],
+  ["leaves", ["leave v", "leaf n", "leave n"]],
+  ["received", ["receive v", "receive v", "receive v"]],
+  // Grammar, which WordNet knows only as something else.
+  ["his", []], ["thou", []], ["might", []],
   // Also the name of a property every JavaScript object has.
-  expect((await lookUp("constructor"))[0]).toMatchObject({ word: "constructor", part: "n" });
+  ["constructor", ["constructor n"]],
+])("%s is %j", async (picked, expected) => {
+  const senses = await lookUp(picked, "en-GB");
+  expect(senses.map(({ word, part }) => `${word} ${part}`)).toEqual(expected);
+  expect(new Set(senses.map(({ text }) => text)).size).toBe(senses.length);
 });
 
 test("only the first two letters are asked for, with no cookie and no referrer", async () => {

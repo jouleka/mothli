@@ -9,8 +9,9 @@ copies the files. Changed data goes in a new folder (en-2, here and in ``diction
 keep what is under /assets/ for a year (ADR 0067).
 
 One file for each first two letters (anything but a-z is ``_``):
-``{"words": {word: [[part of speech, times counted, meaning], ...]}, "forms": {irregular form: [word, ...]}}``.
-A form's words are copied into its own file, so a lookup reads one file.
+``{"words": {word: [[part of speech, times counted, meaning], ...]}, "forms": {irregular form: [[word, part of speech], ...]}}``.
+A form's words are copied into its own file, so a lookup reads one file. A form of nothing (``[]``) is a
+word to show no meaning for.
 """
 from __future__ import annotations
 
@@ -30,23 +31,47 @@ SENSES = 3  # of each part of speech
 SHORT = 80  # characters: a longer meaning keeps only the whole clauses that fit
 LONGEST = 120  # and one with no such clause is cut at a word here
 WORD = re.compile(r"[a-z][a-z'-]+")
-# WordNet has no pronouns, articles or prepositions; what it has under these is a chemical, a unit,
-# a state or an organisation ("he": helium); "can" is only a tin and "may" only a month.
-NOT_THESE = set("an as at can he in it may me or us who".split())
-# Its own labels: obscenity, ethnic slur. Left out where the word has another meaning.
+# Grammar, not vocabulary: pronouns, determiners, prepositions, conjunctions, modal verbs and "be".
+# WordNet knows most of them only as something else ("his": plural of hi, "might": strength). Not
+# listed: those it has nothing for ("them") and those it reads as a reader does ("before", "while").
+# "Thing" is here for WordNet's answer, "a special situation". Each is still found as the base of
+# another word ("mines", "willed").
+NOT_THESE = set("""
+he her his it its me mine none nobody or thee thou thine thy us whatever whatsoever who aught thing things
+an any each either every few least less many more most much neither no some such
+about above along around as at behind between betwixt but by despite down except in inside off on out
+outside over regarding so through till under up why wherefore within
+can may might must will am are be been being is was were
+""".split())
+# Meanings that are no help, or not what a reader of these words means: the next one takes their place.
+NOT_THIS = {
+    ("bear", "have"), ("do", "engage in"), ("make", "engage in"), ("now", "in the historical present"), ("take", "carry out"),
+    ("led", "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used"),
+    ("thus", "an aromatic gum resin obtained from various Arabian or East African trees"),
+}
+# Its own labels: obscenity, ethnic slur. Left out where the word has another meaning, as are
+# abbreviations ("DOE" is a department, "doe" a deer).
 COARSE = re.compile(r" ;u (?:07124340|06718862) n ")
 
 
 def meaning(gloss: str) -> str:
     """The definition without its examples and usage notes, kept short."""
-    text = re.sub(r"`([^`']*)'", r"‘\1’", re.split(r'[;:]? ?"', gloss.strip())[0].strip()).replace("'", "’")
+    text = re.sub(r"`([^`']*)'", r"‘\1’", re.split(r'[;:]? ?"', gloss.strip())[0].strip())
+    text = text.replace("'", "’").replace("_", " ").replace("( ", "(")
+    text = re.sub(r"^((?:primarily )?\w+ sense|with reference to action or condition); |[ ,;:(]+(e\.g\.,?)?$", "", text)
     text = re.sub(r" \([^()]*‘[^()]*\)$", "", text) or text  # "(‘mug’ is an informal term for ‘face’)"
-    whole = text.rfind("; ", 0, SHORT + 1)
+    whole = text.rfind("; ", 20, SHORT + 1)  # not "quantifier; used with ..." after its first word
     if len(text) > SHORT and whole > 0:
         return text[:whole]
     if len(text) <= LONGEST:
         return text
     return text[:text.rfind(" ", 0, LONGEST)].rstrip(" ,;(") + "…"
+
+
+def abbreviated(word: str, head: str) -> bool:
+    """Whether the synset has the word only as "DOE" or "He"."""
+    written = [w for w in re.sub(r"\(\w+\)", "", head).split() if w.lower() == word]
+    return all(w != word and (w.isupper() or len(w) == 2) for w in written)
 
 
 def build(source: Path, out: Path = OUT) -> None:
@@ -73,13 +98,13 @@ def build(source: Path, out: Path = OUT) -> None:
             synsets[head[:8]] = (head + " ", meaning(gloss))
         for line in lines(f"index.{name}"):
             word, _part, senses, *rest = line.split()
-            if not WORD.fullmatch(word) or word in NOT_THESE:
+            if not WORD.fullmatch(word):
                 continue
             # " @i ": one person or place, not a kind of thing.
             offsets = [o for o in rest[-int(senses):] if " @i " not in synsets[o][0]]
             words.setdefault(word, []).extend(
-                (COARSE.search(synsets[o][0]) is not None, [part, counted.get((word, part, o), 0), synsets[o][1]])
-                for o in offsets)
+                (COARSE.search(synsets[o][0]) is not None or abbreviated(word, synsets[o][0]), [part, counted.get((word, part, o), 0), synsets[o][1]])
+                for o in offsets if (word, synsets[o][1]) not in NOT_THIS)
     kept = {}
     for word, senses in words.items():
         clean = [sense for coarse, sense in senses if not coarse] or [sense for _, sense in senses]
@@ -90,16 +115,18 @@ def build(source: Path, out: Path = OUT) -> None:
     files: dict[str, dict] = defaultdict(lambda: {"words": {}, "forms": {}})
     for word, senses in kept.items():
         files[re.sub("[^a-z]", "_", word[:2])]["words"][word] = senses
-    for name in PARTS:
+    for name, part in PARTS.items():
         for line in lines(f"{name}.exc"):
             form, *bases = line.split()
             for base in bases:
-                if WORD.fullmatch(form) and base in kept and base != form:
+                if WORD.fullmatch(form) and base != form and any(sense[0] == part for sense in kept.get(base, [])):
                     file = files[re.sub("[^a-z]", "_", form[:2])]
                     file["words"][base] = kept[base]
                     known = file["forms"].setdefault(form, [])
-                    if base not in known:
-                        known.append(base)
+                    if [base, part] not in known:
+                        known.append([base, part])
+    for word in NOT_THESE:
+        files[word[:2]]["forms"][word] = []
 
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)

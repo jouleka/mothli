@@ -28,12 +28,19 @@ notice goes with every copy: it is in that folder, linked from the sheet, and in
 - **Source and rebuilding.** `backend/scripts/build_dictionary.py <wordnet.zip>` writes the folder from
   NLTK's package of WordNet 3.0 (`packages/corpora/wordnet.zip` in github.com/nltk/nltk_data). It refuses
   a file whose SHA-256 is not the one it names, fetches nothing, and gives the same bytes each time.
-- **Forms.** Irregular forms ("geese") are in the files, with their base word beside them, so a lookup
-  reads one file. Regular endings are WordNet's own rules, in `dictionary.ts`.
-- **Short.** A sense keeps the whole clauses that fit in 80 characters, or is cut at 120; the sheet
-  shows at most 180 characters of senses, and always the first one whole.
-- **Left out.** People and places, entries of several words, function words WordNet only knows as
-  something else ("he": helium), and senses it marks as obscene or a slur when the word has another.
+- **Forms.** Irregular forms ("geese") are in the files with their base word and its part of speech, so a
+  lookup reads one file and "wound" brings in the verb "wind", not the weather. Regular endings are
+  WordNet's own rules, in `dictionary.ts`.
+- **Order.** WordNet counts how often each sense was met in a sample of texts. The commonest sense of
+  each word and part of speech comes first, then further senses: "rose" is to rise, the flower and the
+  colour, not three ways to rise. No sense is shown twice.
+- **Short.** A sense over 80 characters keeps the whole clauses that fit in 80, or is cut at 120 when it
+  has none; the sheet shows at most 190 characters of senses, and always the first one whole.
+- **Left out.** People and places, and entries of several words. Pronouns, determiners, prepositions,
+  conjunctions, modal verbs and the forms of "be", unless WordNet reads them as a reader does
+  ("before", "both"): it knows "his" as the plural of "hi" and "might" as strength. Abbreviations, and senses it marks as
+  obscene or a slur, when the word has another. Seven single senses that mislead or say nothing ("do": engage in).
+  The lists are in the script.
 
 ## Privacy
 

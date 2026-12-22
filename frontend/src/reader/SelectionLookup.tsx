@@ -42,7 +42,7 @@ export function SelectionLookup({ text, language, cast, onName }: {
       <ul>
         {senses.map((sense, index) => (
           <li key={index}>
-            {sense.word !== name.toLowerCase() && sense.word !== senses[index - 1]?.word && <><strong>{sense.word}</strong>{" "}</>}
+            {sense.word !== (senses[index - 1]?.word ?? name.toLowerCase()) && <><strong>{sense.word}</strong>{" "}</>}
             <em>{PARTS[sense.part]}</em> {sense.text}
           </li>
         ))}
