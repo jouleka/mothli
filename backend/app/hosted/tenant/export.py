@@ -421,7 +421,8 @@ class _Copy:
                         "you cancel it there.")} for item in bought]
         with self._catalog._transaction() as conn:
             look = conn.execute(
-                "SELECT book.title, taste.started_at FROM public.reader_tastes AS taste"
+                "SELECT CASE WHEN book.deleted_at IS NULL THEN book.title END AS title,"
+                " taste.started_at FROM public.reader_tastes AS taste"
                 " LEFT JOIN public.books AS book"
                 "   ON book.owner_id=taste.owner_id AND book.id=taste.book_id"
                 " WHERE taste.owner_id=%s", (self._owner.value,)).fetchone()
@@ -429,7 +430,9 @@ class _Copy:
                 "not_to_renew_since_you_asked_to_delete_your_account":
                     _when(row.get("cancel_owed_since")),
                 # Only for a reader who had one (ADR 0066).
-                **({"free_look": {"book": look["title"], "started": _when(look["started_at"])}}
+                **({"free_look": {"book": "a book you have since removed"
+                                          if look["title"] is None else look["title"],
+                                  "started": _when(look["started_at"])}}
                    if look else {})}
 
     _SAID = {"granted": "yes", "declined": "no", "withdrawn": "no longer"}

@@ -20,10 +20,12 @@ module reads and writes that choice (``reader_tastes``); which routes it opens i
 
 from __future__ import annotations
 
+from datetime import datetime
+
 from fastapi import HTTPException
 
 from app.hosted.companion import OwnerBoundAdapter
-from app.hosted.companion.spend import MOTHLI_PLAN, SpendStore
+from app.hosted.companion.spend import MOTHLI_PLAN, SpendStore, spend_limits
 from app.hosted.tenant.models import OwnerId
 
 
@@ -52,8 +54,32 @@ def start_taste(dsn: str, owner_id: OwnerId, book_id: str, through: int) -> dict
     return _Tastes(dsn, owner_id).start(book_id, through)
 
 
+def warm_up_over(dsn: str, owner_id: OwnerId, joined: datetime | None) -> bool:
+    """Whether the claim (``app.hosted.jobs.background_held``) would do no more background work
+    for this new reader: the warm-up's days, chapters or money are used up. The same three
+    counts; when they ``joined`` comes from the sign-in role, the tenant role reading no
+    ``users``."""
+    return _Tastes(dsn, owner_id).warm_up_over(joined)
+
+
 class _Tastes(OwnerBoundAdapter):
     __slots__ = ()
+
+    def warm_up_over(self, joined: datetime | None) -> bool:
+        limits = spend_limits()
+        with self._transaction() as conn:
+            return conn.execute(
+                "SELECT COALESCE(%(joined)s<=now()-make_interval(days=>%(days)s::integer),true)"
+                " OR (SELECT COALESCE(sum(usd),0) FROM public.cost_ledger"
+                "     WHERE owner_id=%(owner)s AND background)"
+                "  + (SELECT COALESCE(sum(reserved_usd),0) FROM public.cost_reservations"
+                "     WHERE owner_id=%(owner)s AND background AND state='reserved')>=%(notes)s"
+                " OR (SELECT count(*) FROM public.jobs WHERE owner_id=%(owner)s"
+                "     AND kind='story_memory' AND payload_metadata @> '{\"published\":true}'::jsonb)"
+                "  >=%(chapters)s AS over",
+                {"joined": joined, "owner": self._owner.value, "days": limits.warmup_days,
+                 "notes": limits.warmup_notes_usd, "chapters": limits.warmup_new_chapters},
+            ).fetchone()["over"]
 
     def held(self) -> dict:
         with self._transaction() as conn:

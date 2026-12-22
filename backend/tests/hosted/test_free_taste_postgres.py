@@ -7,19 +7,24 @@ Stand-in models only; once the worker has built, every one of them fails if it i
 
 from __future__ import annotations
 
+import json
 from contextlib import ExitStack
+from dataclasses import replace
 from pathlib import Path
 
 import psycopg
 import pytest
+from psycopg.rows import dict_row
 
-from app.hosted.companion import gate
+from app.hosted.companion import gate, spend
+from app.hosted.jobs import background_held
 from app.hosted.migrations import apply_migrations
 from app.hosted.tenant.models import OwnerId
 from tests.api._epub import epub_ncx
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
 from tests.hosted import test_jobs_postgres as jobs_gate
 from tests.hosted import test_story_memory_jobs_postgres as memory_gate
+from tests.hosted.test_account_export_postgres import copy_of
 from tests.hosted.test_background_by_state_postgres import (
     BOTH,
     drain,
@@ -69,19 +74,26 @@ def begin(someone: Reader, book: str) -> None:
 
 
 @pytest.fixture()
-def desk(tenant_dsn, readers, tmp_path, worker_dsn, monkeypatch):
-    """``desk(**settings)``: (reader a, their app, build), with the free taste on."""
-    for part in (4, 5):
+def desk(database, tenant_dsn, readers, tmp_path, worker_dsn, monkeypatch):
+    """``desk(**settings)``: (reader a, their app, build), with the free taste on. The parts in
+    ``reject`` become gaps."""
+    for part in (3, 4, 5):             # each on its own, so that any may be a gap
         monkeypatch.setitem(memory_gate.EXTRACTIONS, part, {
             "chapter_summary": f"{PEOPLE[part]} moved the lamps.",
             "entities": [_person(PEOPLE[part])], "relationships": [], "events": [], "themes": []})
     with ExitStack() as stack:
-        def make(**settings):
+        def make(reject=(), **settings):
             client, tokens, app = memory_app_for(
                 tenant_dsn, readers, tmp_path, **{**BOTH, "hosted_free_taste": True, **settings})
             stack.enter_context(client)
             extraction = extraction_client()
-            Lamps(extraction, monkeypatch)
+            Lamps(extraction, monkeypatch, reject=set(reject))
+
+            async def joined(*, owner_id):                 # the fake sign-in repository has no users
+                return rows(database, "SELECT created_at FROM users WHERE id=%s",
+                            owner_id)[0]["created_at"]
+
+            monkeypatch.setattr(app.state.auth_repository, "account_joined", joined, raising=False)
             NotesModels(app.state.platform_client, monkeypatch)
             return (Reader(client, tokens, "a", readers["a"]), app,
                     lambda: drain(worker(app, extraction, worker_dsn)))
@@ -111,7 +123,7 @@ def test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for(
     anything that stays closed; being used up by a book with nothing to show; an ended reader
     given it or a paying one limited by it; or opening it, however often, calling a model,
     holding money or adding a job."""
-    a, app, build = desk()
+    a, app, build = desk(reject={2})
 
     def taste(book, method="GET"):
         response = a.call(method, f"/api/books/{book}/taste")
@@ -149,6 +161,8 @@ def test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for(
     assert taste(book, "POST") == (200, {"status": "open", **chosen})
     assert standing()["taste"] == chosen and tastes(database) == [(book, 4)]
 
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM chapter_notes")          # nothing of Part 2 recovered already
     people = {row["canonical_name"]: str(row["id"]) for row in rows(
         database, "SELECT id, canonical_name FROM entities")}
     past = {"atom": 5, "quote": "Nils moved lamp 9 in part 4.", "prefix": "", "cfi": "x"}
@@ -162,6 +176,10 @@ def test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for(
         assert not [r.text for r in shown if "Nils" in r.text or "part 4" in r.text]
         assert "Vex" in shown[0].text and "Vex moved the lamps" in shown[1].text
         assert (shown[2].json()["ingest_progress"], shown[2].json()["status"]) == (4, "idle")
+        # Part 2 is a gap: asking for its recap is paid for, so it is not offered.
+        assert [(chapter["revealed_at"], chapter["recovery"])
+                for chapter in shown[1].json()["chapters"] if chapter.get("unremembered")] == [
+                    (3, "unavailable")]
         assert shown[4].json()["as_of_chapter"] == shown[5].json()["as_of_chapter"] == 4
     assert a.call("GET", f"/api/books/{book}/character/{people['Nils']}").status_code == 404
 
@@ -174,8 +192,11 @@ def test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for(
         assert (response.status_code, response.json()) == (402, gate_of(None)), path
     assert taste(short, "POST") == (402, gate_of(None))
     assert a.call("GET", f"/api/books/{short}/entities").status_code == 402
-    # Two devices choosing at once: the first row holds. No session can move it.
-    assert gate.start_taste(tenant_dsn, OwnerId(a.owner), short, 3) == chosen
+    # Two devices choosing at once, both told there is no choice yet: the first row holds, and the
+    # second is refused. No session can move it.
+    with monkeypatch.context() as both:
+        both.setattr(gate, "taste", lambda *_: nothing)
+        assert taste(short, "POST") == (402, gate_of(None))
     with psycopg.connect(tenant_dsn) as conn, pytest.raises(
             psycopg.errors.InsufficientPrivilege):
         conn.execute("UPDATE reader_tastes SET through=9")
@@ -207,20 +228,76 @@ def test_a_new_reader_sees_three_chapters_of_one_book_and_nothing_is_paid_for(
         conn.execute("DELETE FROM reader_plans WHERE owner_id=%s", (a.owner,))
     assert taste(short, "POST") == (200, {"status": "open", "book_id": short, "through": 3})
 
+    # The copy of their data names it, and says so once they have removed it.
+    for named in ("The Short Lamp Book", "a book you have since removed"):
+        app.state.account_export_gate = None
+        plan = json.loads(copy_of(a.call("GET", "/api/account/export"))["your plan.json"])
+        assert plan["free_look"]["book"] == named
+        a.call("DELETE", f"/api/books/{short}")
 
-def test_a_book_with_no_notes_and_none_coming_never_uses_the_taste_up(desk, database) -> None:
-    """The break it catches: a reader past the warm-up given an empty cast for their one book,
-    told to wait for notes that are never made, or a job added for them by asking."""
-    a, _app, build = desk()
+
+def test_a_book_of_gaps_never_uses_the_taste_up(desk, database) -> None:
+    """The break it catches: a reader given an empty cast for their one book, or a job added for
+    them by asking."""
+    a, _app, build = desk(reject=PEOPLE)
     book = shelve(a, 5, "The Lamp Book")
     begin(a, book)
     a.mark(book, [2])
-    signed_up(database, a.owner, 31)
     build()
     before = money_and_work(database)
     response = a.call("POST", f"/api/books/{book}/taste")
     assert response.json() == {"status": "unavailable", "book_id": None, "through": None}
     assert tastes(database) == [] and money_and_work(database) == before
+
+
+def test_past_the_warm_up_only_a_book_with_all_its_chapters_noted_is_offered(
+        desk, readers, database, tenant_dsn, monkeypatch) -> None:
+    """The break it catches: a reader for whom no more notes are made spending their one book on
+    the single chapter that has them; refused a book whose notes are all there; or this rule and
+    the claim's disagreeing about whose warm-up is over."""
+    a, _app, build = desk()
+    b = Reader(a.client, a.tokens, "b", readers["b"])
+    unavailable = {"status": "unavailable", "book_id": None, "through": None}
+
+    def choose(book):
+        return a.call("POST", f"/api/books/{book}/taste").json()
+
+    alone, shared = shelve(a, 5, "The Lamp Book"), shelve(a, 5, "The Shared Lamp Book")
+    begin(a, alone)
+    a.mark(alone, [2])
+    theirs = shelve(b, 5, "The Shared Lamp Book")
+    begin(b, theirs)
+    b.mark(theirs, [2, 3, 4])
+    build()
+
+    joined = rows(database, "SELECT created_at FROM users WHERE id=%s", a.owner)[0]["created_at"]
+    with psycopg.connect(database, row_factory=dict_row) as conn:
+        for used_up in ({}, {"warmup_new_chapters": 1}, {"warmup_notes_usd": 0},
+                        {"warmup_days": 0}):
+            with monkeypatch.context() as limits:
+                limits.setattr(spend, "_limits", replace(spend.spend_limits(), **used_up))
+                assert (gate.warm_up_over(tenant_dsn, OwnerId(a.owner), joined)
+                        == background_held(conn, a.owner) == bool(used_up)), used_up
+
+    signed_up(database, a.owner, 31)
+    assert choose(alone) == unavailable
+    begin(a, shared)
+    a.mark(shared, [2])
+    assert choose(shared) == unavailable                   # what others have is not told
+    a.mark(shared, [3, 4])
+    assert tastes(database) == []
+    assert choose(shared) == {"status": "open", "book_id": shared, "through": 4}
+
+    # Chosen while notes could still be made, which then stopped: said, and no way to retry.
+    with psycopg.connect(database) as conn:
+        conn.execute("DELETE FROM reader_tastes")
+    signed_up(database, a.owner, 1)
+    assert choose(alone)["status"] == "open"
+    signed_up(database, a.owner, 31)
+    a.mark(alone, [3, 4])
+    build()
+    progress = a.call("GET", f"/api/books/{alone}/ingest?details=true").json()
+    assert progress["status"] == "unavailable"
 
 
 def test_the_book_is_not_chosen_before_the_reader_has_consented(desk, database) -> None:

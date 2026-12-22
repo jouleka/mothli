@@ -41,6 +41,7 @@ from __future__ import annotations
 
 import json
 import uuid
+from datetime import datetime
 from typing import Literal, NamedTuple
 
 import psycopg
@@ -832,10 +833,20 @@ class Taste(BaseModel):
     through: int | None
 
 
+async def _joined(request: Request, owner_id: OwnerId = Depends(_owner)) -> datetime | None:
+    """When the reader signed up, which only the sign-in role reads."""
+    if not request.app.state.settings.hosted_free_taste:
+        return None
+    return await request.app.state.auth_repository.account_joined(owner_id=owner_id.value)
+
+
 def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, book: str,
-           *, start=False) -> dict:
+           joined: datetime | None, *, start=False) -> dict:
     """Whether the reader may have their free taste in this book, and, with ``start``, choosing
-    it while the answer is ``open``: a book with nothing to show never uses the taste up."""
+    it while the answer is ``open``: a book with nothing to show never uses the taste up, nor,
+    once no more notes will be made for this reader, one whose notes do not reach the last
+    chapter of the taste. That is known only once they have finished it: that notes exist past a
+    reader's place, from another reader of the file, is never told (ADR 0044)."""
     if not request.app.state.settings.hosted_free_taste:
         raise HTTPException(404, "the free taste is not enabled")
     _consented(request, owner_id, session)
@@ -850,8 +861,16 @@ def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, b
     state, memory, place, durable, job = _remembered(request, owner_id, book, details=True)
     counted = list(state["numbers"])[:TASTE_CHAPTERS]
     shown = min(place, durable)
-    if {n for n in counted if n <= shown} - set(memory.view(shown).unremembered()):
+    something = {n for n in counted if n <= shown} - set(memory.view(shown).unremembered())
+    try:
+        no_more = job == "unavailable" or gate.warm_up_over(
+            request.app.state.companion_dsn, owner_id, joined)
+    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+    if something and (not no_more or shown >= counted[-1]):
         status = "open"
+    elif no_more:
+        status = "unavailable"
     elif counted and (counted[0] > place or job == "open"):
         status = "read"
     elif job in ("queued", "running", "retrying", "waiting"):
@@ -870,16 +889,18 @@ def _taste(request: Request, owner_id: OwnerId, session: AuthenticatedSession, b
 
 @router.get("/taste", response_model=Taste)
 def free_taste(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depends(_owner),
-               session: AuthenticatedSession = Depends(_session)):
-    return _taste(request, owner_id, session, str(book_id))
+               session: AuthenticatedSession = Depends(_session),
+               joined: datetime | None = Depends(_joined)):
+    return _taste(request, owner_id, session, str(book_id), joined)
 
 
 @router.post("/taste", response_model=Taste)
 def start_free_taste(book_id: uuid.UUID, request: Request,
                      owner_id: OwnerId = Depends(_writer_owner),
-                     session: AuthenticatedSession = Depends(_session)):
+                     session: AuthenticatedSession = Depends(_session),
+                     joined: datetime | None = Depends(_joined)):
     """The reader's own word that this is the book. It cannot be moved. Closed on probation."""
-    return _taste(request, owner_id, session, str(book_id), start=True)
+    return _taste(request, owner_id, session, str(book_id), joined, start=True)
 
 
 @router.post("/ingest/retry")
