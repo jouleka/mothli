@@ -1,7 +1,7 @@
 // @vitest-environment node
 // No DOM: the core runs as it would in another JavaScript engine.
 import { expect, test } from "vitest";
-import { nameDistance, phoneticKey, readerNames, searchEntities, shortName } from "./storySearch";
+import { entityNamed, nameDistance, phoneticKey, readerNames, searchEntities, shortName } from "./storySearch";
 import { PHONETIC_ROWS, SEARCH_CAST, SEARCH_ROWS } from "./fixtures/storySearch";
 
 test.each(SEARCH_ROWS)("$name", ({ query, found }) => {
@@ -71,4 +71,12 @@ test("short labels stay distinct without ever substituting aliases or private ni
   }
   expect(shortName(" Jean-Luc Picard ")).toBe("Jean-Luc");
   expect(shortName("O’Neil Smith")).toBe("O’Neil");
+});
+
+test("a picked name is a whole name or alias, never an ordinary word near one", () => {
+  const cast = [...SEARCH_CAST, { name: "William", aliases: ["The Captain"], type: "character" },
+    { name: "Frederick", aliases: ["The Captain"], type: "character" }, { name: "Louisa", type: "place" }];
+  expect(["Mister Darcy", "Lizzy", "Louisa", "Pemberley", "Will", "lizzy", "Darsy", "The Captain"]
+    .map((name) => entityNamed(cast, name)?.name ?? null))
+    .toEqual(["Mr. Darcy", "Elizabeth Bennet", "Mrs. Hurst", "Pemberley", null, null, null, null]);
 });
