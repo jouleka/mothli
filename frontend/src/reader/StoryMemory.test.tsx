@@ -34,7 +34,8 @@ beforeEach(() => {
   mocks.entities.mockImplementation(async (book: string, bookmark: number) => entitiesFromGraph(await mocks.graph(book, bookmark)));
 });
 
-// Catches: the line about names on the page shown with no one in the cast, or a second time.
+// Catches: the line about names on the page shown with no one in the cast, or a second time; or
+// under a list that puts it out of sight.
 test("the first cast a reader sees says, once, that names on the page can be pressed", async () => {
   localStorage.clear();
   noteFirst("began");
@@ -47,7 +48,7 @@ test("the first cast a reader sees says, once, that names on the page can be pre
   expect(firstNotes().has("done:cast")).toBe(false);
   empty.unmount();
   const first = render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);
-  expect(await screen.findByText(line)).toBeTruthy();
+  expect((await screen.findByText(line)).previousElementSibling?.textContent).toBe("1 person in your cast");
   expect(firstNotes().has("done:cast")).toBe(true);
   first.unmount();
   render(<PeoplePanel bookId="b" bookmark={3} onAsk={() => {}} />);

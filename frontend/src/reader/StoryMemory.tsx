@@ -436,7 +436,8 @@ export function PeoplePanel({
   const others = kinds.some((item) => item.type !== "character");
   const matches = useMemo(() => query.trim() ? searchEntities(sorted, query) : [], [sorted, query]);
   const people = sorted.filter((entry) => isPerson(entry.type));
-  // The first cast a reader sees says, once, where else its names are (ADR 0069).
+  // The first cast a reader sees says, once, where else its names are (ADR 0069): above the names,
+  // so it is on screen when it is noted.
   const [told] = useState(() => firstNotes().has("castLine") || !namesOnPage());
   const listed = people.length > 0 && selected == null && !connections && !failed;
   useEffect(() => {
@@ -595,6 +596,7 @@ export function PeoplePanel({
           ? `${count === 1 ? "person" : "people"} in your cast`
           : `${count === 1 ? shownKind.one : shownKind.many} so far`}
       </p>}
+      {listed && !told && !typing && <p className="memory-intro">{CAST_LINE}</p>}
       {closest && <p className="memory-intro">Closest names I know so far</p>}
       {typing && !rows.length && sceneLookup?.mentions && sceneLookup.locate ? (
         <ReadPages key={`${sceneLookup.scope}|${bookId}:${bookmark}|${query}`} query={query.trim()} lookup={sceneLookup} bookmark={bookmark} />
@@ -623,7 +625,6 @@ export function PeoplePanel({
       {rows.length > limit && <button className="plain" onClick={() => setLimit(n => n + CAST_BATCH)}>
         More names · {rows.length - limit} left
       </button>}
-      {listed && !told && !typing && <p className="memory-intro">{CAST_LINE}</p>}
     </div>
   );
 }

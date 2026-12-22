@@ -24,7 +24,7 @@ said once, in the place where it can be done, and nothing covers the page being 
    finished chapter until it says yes; the note shows once in a book. It opens the Cast; the reader chooses the
    book there, never by the note. Any other answer, or none within two seconds, leaves the usual note; an
    answer that comes after another chapter was finished leaves none.
-4. **Names on the page.** Under the first cast with someone in it, once, for every reader.
+4. **Names on the page.** At the top of the first cast with someone in it, once, for every reader.
 5. **Things to try.** Under the book on Home: look up a word, see who's who, press a name, save a line, bring
    in a Goodreads list. Only the rows this reader can do now are shown. Done rows are ticked, the others lead
    to where they are done. Pressing a name shows only on the plan or once a book is chosen for the free taste:
