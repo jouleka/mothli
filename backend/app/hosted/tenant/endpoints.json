@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "required_surface_classes": [
     "list",
     "get",
@@ -612,6 +612,14 @@
       "surface": "get",
       "access": "read",
       "repository_method": "HostedHistory.glimpse",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history/export",
+      "surface": "export",
+      "access": "read",
+      "repository_method": "HostedHistory.library_pages",
       "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
     },
     {

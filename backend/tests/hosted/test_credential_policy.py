@@ -177,6 +177,7 @@ POLICY: dict[tuple[str, str], str] = {
     # ADR 0059: reading history from other apps.
     ("GET", "/api/history"): READ,
     ("GET", "/api/history/glimpse"): READ,
+    ("GET", "/api/history/export"): READ,
     ("GET", "/api/history/{entry_id}"): READ,
     ("GET", "/api/history/{entry_id}/marks"): READ,
     ("POST", "/api/history/upload"): WRITE,

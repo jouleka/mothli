@@ -24,10 +24,12 @@ NOT_WORD = re.compile(r"[^\w]+", re.UNICODE)
 _ASIDE = re.compile(r"\([^)]*\)|\[[^\]]*\]")
 
 
-def title_key(title):
-    """A title reduced to what two editions of a book share: no series note, subtitle or article."""
+def title_key(title, *, whole=False):
+    """A title reduced to what two editions of a book share: no series note, subtitle or article.
+    ``whole`` keeps the subtitle, which tells the volumes of a series apart."""
     text = fold(_ASIDE.sub(" ", title or ""))
-    text = re.split(r"\s*[:;]\s+|\s+[-–—]\s+", text, maxsplit=1)[0]
+    if not whole:
+        text = re.split(r"\s*[:;]\s+|\s+[-–—]\s+", text, maxsplit=1)[0]
     text = NOT_WORD.sub(" ", text).strip()
     return re.sub(r"^(the|a|an) ", "", text)
 

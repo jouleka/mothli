@@ -25,6 +25,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
 
 from app.history import MARKS_CURSOR, MARKS_PAGE, MAX_MARKS_PAGE, STATUSES
+from app.history_export import library_response, make_library
 from app.history_files import (
     HOSTED_MAX_ROWS,
     HOSTED_MAX_UPLOAD_BYTES,
@@ -35,6 +36,7 @@ from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant import history_parsing
+from app.hosted.tenant.export import ExportGate, ExportRefused
 from app.hosted.tenant.api import _owner, _private, _probation_open_writer_owner, _writer_owner
 from app.hosted.tenant.models import OwnerId
 from app.history_web import (
@@ -66,6 +68,8 @@ UNKNOWN_BOOK = "unknown book"
 _importing: set = set()
 _reading: set = set()
 _started: dict = {}
+# Lists being made into a file: one at a time for a reader, two in this process.
+_making = ExportGate(apart_seconds=0)
 
 
 def _on(request: Request) -> None:
@@ -161,6 +165,27 @@ async def history_glimpse(request: Request, response: Response,
         return {"mark": await run_in_threadpool(store.glimpse)}
     except CompanionDatabaseBusy:
         raise _reading_busy() from None
+
+
+@router.get("/export")
+async def export_library(request: Request, owner_id: OwnerId = Depends(_owner)):
+    """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068)."""
+    _on(request)
+    try:
+        _making.admit(owner_id)
+    except ExportRefused as refused:
+        raise HTTPException(refused.status,
+                            {"code": refused.code, "message": refused.message}) from None
+    store, catalog = _bound(request, owner_id)
+    settings = request.app.state.settings
+    try:
+        out = await run_in_threadpool(lambda: make_library(
+            store.library_pages(), catalog, catalog.shelf_chapters(), settings))
+    except CompanionDatabaseBusy:
+        raise _reading_busy() from None
+    finally:
+        _making.finished(owner_id, made=False)
+    return library_response(out)
 
 
 @router.get("/{entry_id}")
