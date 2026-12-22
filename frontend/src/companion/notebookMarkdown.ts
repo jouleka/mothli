@@ -14,11 +14,13 @@ function day(at: Date): string {
   return [at.getFullYear(), at.getMonth() + 1, at.getDate()].map((part) => String(part).padStart(2, "0")).join("-");
 }
 
-/** Words as they were written: nothing in them is formatting. `#tag` stays, as no heading. */
+/** Words as they were written: nothing in them is formatting. `#tag` stays, as no heading; `#`s at
+ * the end do not close one. */
 function words(text: string): string {
   return text.trim()
     .replace(/[ \t\r\n]+/g, " ")
     .replace(/[\\`*_[\]<>~$|]|==|%%|&(?=#?\w+;)/g, "\\$&")
+    .replace(/(^|\s)(#+)$/, "$1\\$2")
     .replace(/^(\d{1,9})([.)])(?=\s|$)/, "$1\\$2")
     .replace(/^(?:#{1,6}(?=\s|$)|[-+](?=[\s-]|$)|=)/, "\\$&");
 }

@@ -12,6 +12,7 @@ import { AnswerPassages } from "./AnswerPassages";
 import { NotebookExport } from "./NotebookExport";
 import type { SceneLookup } from "./LastScene";
 import { Icon } from "../ui/Icon";
+import type { Copy } from "../ui/useCopy";
 import { Moth } from "../ui/Moth";
 import { Button } from "../ui/Button";
 import { useReaderPopover } from "../ui/useReaderPopover";
@@ -25,7 +26,7 @@ export function ReaderMarks({
   selection,
   currentAnchor,
   exportUrl,
-  onExportMarkdown,
+  getMarkdown,
   bookFile,
   status,
   onHighlight,
@@ -49,7 +50,7 @@ export function ReaderMarks({
   selection: ReaderSelection | null;
   currentAnchor: ReaderMarkAnchor | null;
   exportUrl: string;
-  onExportMarkdown: () => void;
+  getMarkdown: () => Promise<Copy>;
   /** Hosted mode: the book's own file, to save (local mode keeps it in Mothli's folder). */
   bookFile?: { url: string; name: string };
   status: string;
@@ -371,7 +372,7 @@ export function ReaderMarks({
             </p>}
             {keptBackLine && <p className="notebook-kept-back">{keptBackLine}</p>}
           </section>}
-          <NotebookExport jsonUrl={exportUrl} onMarkdown={onExportMarkdown} />
+          <NotebookExport jsonUrl={exportUrl} getMarkdown={getMarkdown} />
           {bookFile && (
             <a className="plain marks-export" href={bookFile.url} download={bookFile.name}>
               <Icon name="download" size={16} /> Download the book

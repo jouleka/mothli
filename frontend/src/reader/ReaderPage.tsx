@@ -37,7 +37,7 @@ import { ReaderControls } from "./ReaderControls";
 import { ReaderTTS } from "./ReaderTTS";
 import { ReaderNavigation } from "./BookNavigation";
 import { ReaderMarks, type ReaderSelection } from "./ReaderMarksPanel";
-import { saveNotebook } from "./NotebookExport";
+import { notebookFile } from "./NotebookExport";
 import { SelectionAssistant } from "./SelectionAssistant";
 import type { ReaderTocItem } from "./readerNavigation";
 import {
@@ -914,7 +914,7 @@ export function ReaderPage({
                       }),
                     )}`
               }
-              onExportMarkdown={() => void saveNotebook(bookId, bookFileName(title).replace(/\.epub$/, " - notes.md"),
+              getMarkdown={() => notebookFile(bookId, bookFileName(title),
                 { title, chapters: manifest?.atoms ?? [], marks })}
               bookFile={hosted ? { url: api.epubUrl(bookId), name: bookFileName(title) } : undefined}
               status={marksStatus}

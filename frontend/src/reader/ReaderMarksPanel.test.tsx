@@ -1,7 +1,8 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
-import type { ReaderMark } from "../api";
+import { api, type ReaderMark } from "../api";
+import { notebookFile } from "./NotebookExport";
 import { ReaderMarks } from "./ReaderMarksPanel";
 import { bookFileName } from "./ReaderPage";
 
@@ -23,7 +24,7 @@ const props = {
   selection: null,
   currentAnchor: { cfi: "epubcfi(/6/2)", atom: 1 },
   exportUrl: "/export",
-  onExportMarkdown: vi.fn(),
+  getMarkdown: vi.fn(),
   status: "saved",
   onAssist: vi.fn(),
   onHighlight: vi.fn(),
@@ -79,16 +80,13 @@ describe("ReaderMarks", () => {
 
   test("lists portable marks, navigates, exports, and restores focus on Escape", () => {
     const onNavigate = vi.fn();
-    const onExportMarkdown = vi.fn();
-    render(<ReaderMarks {...props} onNavigate={onNavigate} onExportMarkdown={onExportMarkdown} />);
+    render(<ReaderMarks {...props} onNavigate={onNavigate} />);
     const opener = screen.getByRole("button", { name: /^notebook$/i });
     fireEvent.click(opener);
     expect(screen.queryByRole("link", { name: "Data file (.json)" })).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: "Export pages" }));
     const data = screen.getByRole("link", { name: "Data file (.json)" });
     expect([data.getAttribute("href"), data.getAttribute("download")]).toEqual(["/export", "mothli-notebook.json"]);
-    fireEvent.click(screen.getByRole("button", { name: "Markdown (.md)" }));
-    expect(onExportMarkdown).toHaveBeenCalledOnce();
     fireEvent.click(
       screen.getByRole("button", { name: /highlight · chapter 1/i }),
     );
@@ -152,6 +150,41 @@ describe("ReaderMarks", () => {
     const link = screen.getByRole("link", { name: "Download the book" });
     expect(link.getAttribute("href")).toBe("/api/books/b1/epub");
     expect(link.getAttribute("download")).toBe("The Lamp Book.epub");
+  });
+  test("the Markdown is saved once and says so, without the author when the book list does not answer", async () => {
+    vi.useFakeTimers();
+    const files: Blob[] = [];
+    const saved: string[] = [];
+    vi.stubGlobal("URL", { ...URL, createObjectURL: (file: Blob) => `blob:${files.push(file)}`, revokeObjectURL: () => {} });
+    vi.spyOn(HTMLAnchorElement.prototype, "click").mockImplementation(function (this: HTMLAnchorElement) { saved.push(this.download); });
+    const books = vi.spyOn(api, "books").mockReturnValue(new Promise(() => {}));
+    try {
+      render(<ReaderMarks {...props} getMarkdown={() => notebookFile("b", bookFileName("The Lamp Book"), { title: "The Lamp Book", chapters: [], marks: [mark] })} />);
+      fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+      fireEvent.click(screen.getByRole("button", { name: "Export pages" }));
+      const markdown = screen.getByRole("button", { name: "Markdown (.md)" });
+      fireEvent.click(markdown);
+      fireEvent.click(markdown);
+      expect(screen.getByText("Getting your copy ready…")).toBeTruthy();
+      await act(() => vi.advanceTimersByTimeAsync(2_000));
+      expect(screen.getByText("Done. Your copy is in your downloads.")).toBeTruthy();
+      expect(saved).toEqual(["The Lamp Book - notes.md"]);
+      books.mockResolvedValue([{ book_id: "b", author: "Ada Writer" }] as Awaited<ReturnType<typeof api.books>>);
+      fireEvent.click(markdown);
+      await act(() => vi.advanceTimersByTimeAsync(0));
+      vi.useRealTimers();
+      const texts = await Promise.all(files.map((file) => new Promise<string>((done) => {
+        const reader = new FileReader();
+        reader.onload = () => done(reader.result as string);
+        reader.readAsText(file);
+      })));
+      expect(texts.map((text) => text.split("\n")[2])).toEqual([
+        expect.stringMatching(/^Highlights and notes from Mothli/), "by Ada Writer"]);
+    } finally {
+      vi.useRealTimers();
+      vi.unstubAllGlobals();
+      vi.restoreAllMocks();
+    }
   });
   test("a saved book is named after its title, safely", () => {
     expect(bookFileName("The Lamp Book")).toBe("The Lamp Book.epub");

@@ -32,12 +32,20 @@ from app.history_files import (
     HOSTED_SECONDS,
     HistoryFileError,
 )
+from app.hosted.auth.api import AuthenticatedSession
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant import history_parsing
 from app.hosted.tenant.export import ExportGate, ExportRefused
-from app.hosted.tenant.api import _owner, _private, _probation_open_writer_owner, _writer_owner
+from app.hosted.tenant.api import (
+    _owner,
+    _private,
+    _probation_open_writer_owner,
+    _session,
+    _writer_owner,
+    require_settled,
+)
 from app.hosted.tenant.models import OwnerId
 from app.history_web import (
     OwnCopy,
@@ -168,8 +176,11 @@ async def history_glimpse(request: Request, response: Response,
 
 
 @router.get("/export")
-async def export_library(request: Request, owner_id: OwnerId = Depends(_owner)):
-    """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068)."""
+async def export_library(request: Request, owner_id: OwnerId = Depends(_owner),
+                         session: AuthenticatedSession = Depends(_session)):
+    """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068). As with
+    the account's copy, a way of signing in on probation takes none (ADR 0052)."""
+    require_settled(session)
     _on(request)
     try:
         _making.admit(owner_id)
@@ -177,10 +188,9 @@ async def export_library(request: Request, owner_id: OwnerId = Depends(_owner)):
         raise HTTPException(refused.status,
                             {"code": refused.code, "message": refused.message}) from None
     store, catalog = _bound(request, owner_id)
-    settings = request.app.state.settings
     try:
         out = await run_in_threadpool(lambda: make_library(
-            store.library_pages(), catalog, catalog.shelf_chapters(), settings))
+            store.library_pages(), catalog, catalog.shelf_chapters()))
     except CompanionDatabaseBusy:
         raise _reading_busy() from None
     finally:

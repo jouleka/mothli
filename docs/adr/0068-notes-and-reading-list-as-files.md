@@ -19,11 +19,19 @@ and saved replies are not in it; the JSON file, unchanged, still has the bookmar
 ## The reading list as a CSV
 
 `GET /api/history/export`, in both modes, in the 24 columns of Goodreads' own export. Hosted: 404 while
-`HOSTED_HISTORY_IMPORT` is off, one at a time for a reader and two in a process, spooled to disk.
+`HOSTED_HISTORY_IMPORT` is off, 403 on probation as the account's copy is (ADR 0052), one at a time for
+a reader and two in a process, spooled to disk.
 
-- **Two lists, one row a book.** `with_shelf` says which shelf book an imported title is; that pair is one
-  row with the status furthest along. That link leaves subtitles out, so here two titles that differ
-  after theirs (volumes of a series) are not paired unless the reader or the free library linked them.
+- **Two lists, one row a book.** The file never says a book was read that was not, and never loses one;
+  when unsure it writes two rows. An imported title and a shelf book are one row only when the reader
+  linked them, or when their whole titles, brackets and subtitle included, and whole authors are equal
+  but for case, accents and punctuation (`+` and `#` count: C is not C++). The reader's links go first,
+  and each title and shelf book is used once. Two copies on the shelf are one row by the same name, or by
+  the same free-library number. Without an author nothing is paired by name. The pair takes the status
+  furthest along. *Rejected:* the page's own pairing (`with_shelf`), and the free-library number of an
+  imported title. Both are guesses that leave the subtitle out: "Essays of Michel de Montaigne — Volume
+  01" is given the number of the complete Essays. So one book under two names ("Sapiens" and "Sapiens: A
+  Brief History") is two rows until the reader links them.
 - **Status of a shelf book** is worked out, not stored: `read` by the shelf card's rule (every chapter
   behind the chapter counter), `reading` once any of it is read, else `to-read`. Starting a book over
   sets the counter back, and so the status.
@@ -31,11 +39,14 @@ and saved replies are not in it; the JSON file, unchanged, still has the bookmar
   after a re-read, and is blank when the chapters were only marked as read or the book is not finished.
   *Rejected:* a stored finish date, which needs a migration and would start empty.
 - **Date Added** falls back to the day finished, then the day the title came to Mothli.
-- **Shelves.** Set aside is `did-not-finish`, StoryGraph's word; a title with no status is on a shelf
-  `unsorted`. Both are in `Bookshelves` too, as StoryGraph documents for shelves of one's own. Our own
-  import reads them back as set aside and as no status. Not tried on Goodreads or StoryGraph.
+- **Shelves.** Set aside is `did-not-finish`, a shelf Goodreads has had of its own since March 2026; a
+  title with no status is on a shelf `unsorted`. Both are in `Bookshelves` too, as StoryGraph documents
+  for shelves of one's own. Our own import reads them back as set aside and as no status. Not tried on
+  Goodreads or StoryGraph.
+- **Read Count** is 1 for a book read or being read, as in Goodreads' own files.
+- **Author** is blank where Mothli knows none. StoryGraph requires one, so it may refuse that row.
 - **Cells** of a title, author or review starting with `=` `+` `-` `@` TAB or CR get a leading `'`, as ADR
   0059 requires. It stays if the file is brought back in.
 
 Mothli's own import still takes titles alike but for their subtitle as one book, so it folds volumes that
-this file keeps apart.
+this file keeps apart. Hosted, it takes at most 25,000 rows and 8 MiB: a larger file cannot be brought back.

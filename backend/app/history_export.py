@@ -11,22 +11,21 @@ import csv
 import io
 import re
 import tempfile
+import unicodedata
 from datetime import UTC, datetime
 from html import unescape
 
 from fastapi.responses import StreamingResponse
 
 from app.content_scope import is_content
-from app.history_web import with_shelf
-from app.match_keys import author_key, fold, title_key
 
 COLUMNS = ("Book Id", "Title", "Author", "Author l-f", "Additional Authors", "ISBN", "ISBN13",
            "My Rating", "Average Rating", "Publisher", "Binding", "Number of Pages",
            "Year Published", "Original Publication Year", "Date Read", "Date Added", "Bookshelves",
            "Bookshelves with positions", "Exclusive Shelf", "My Review", "Spoiler",
            "Private Notes", "Read Count", "Owned Copies")
-# Least to furthest along. The last two are not shelves Goodreads begins with: the first is
-# StoryGraph's own word, the second a shelf of ours that says nothing of whether it was read.
+# Least to furthest along. ``unsorted`` is a shelf of ours, which says nothing of whether it was
+# read; the rest are Goodreads' own.
 _SHELVES = {None: "unsorted", "want": "to-read", "abandoned": "did-not-finish",
             "reading": "currently-reading", "read": "read"}
 _FURTHEST = tuple(_SHELVES)
@@ -49,30 +48,40 @@ def _shelf_book(book, progress, atoms) -> dict:
         status = "reading" if progress["counter"] or progress["begun"] else "want"
     return {"title": book["title"], "author": book["author"] or "", "status": status,
             "finished_on": progress["last_read"] if status == "read" else None,
-            "added_on": book["added_at"][:10],
-            "from_library": (book["source"] or "").startswith("gutenberg:")}
+            "added_on": book["added_at"][:10]}
 
 
-def _shelf(catalog, chapters) -> dict:
-    """Every shelf book by id; two copies of one book are one record, the furthest along."""
-    progress, records, by_id = catalog.shelf_progress(), {}, {}
+def _name(book) -> str | None:
+    """A book's whole title and author but for case, accents and punctuation: brackets and subtitle
+    stay, since they tell volumes apart, and so do ``+`` and ``#`` (C, C++, C#). None without both:
+    a title alone names too many books."""
+    def plain(text):
+        text = re.sub("[\u0300-\u036f]", "", unicodedata.normalize("NFKD", text or "").casefold())
+        return " ".join("".join(" " if unicodedata.category(letter)[0] in "PZC" and letter != "#"
+                                else letter for letter in text).split())
+    title, author = plain(book["title"]), plain(book["author"])
+    return f"{title}\n{author}" if title and author else None
+
+
+def _shelf(catalog, chapters) -> tuple[dict, dict]:
+    """Every shelf book by its id, and by its name. Two copies of one book, by name or from the
+    same number of the free library, are one record, the furthest along."""
+    progress, by_id, known = catalog.shelf_progress(), {}, {}
     for book in catalog.list_books():
         if book["book_id"] not in progress:     # added while the file was being made
             continue
         held = _shelf_book(book, progress[book["book_id"]], chapters.get(book["book_id"], ()))
-        name = (fold(" ".join(held["title"].split())), author_key(held["author"]))
-        first = by_id[book["book_id"]] = records.setdefault(name, held)
+        source = book["source"] or ""
+        keys = [key for key in (_name(held), source.startswith("gutenberg:") and source) if key]
+        first = next((known[key] for key in keys if key in known), held)
+        for key in keys:
+            known.setdefault(key, first)
+        by_id[book["book_id"]] = first
         if first is not held:
             first["status"] = _further(first["status"], held["status"])
             first["finished_on"] = max(filter(None, (first["finished_on"], held["finished_on"])),
                                        default=None)
-    return by_id
-
-
-def _other_volume(title, other) -> bool:
-    """Whether two titles alike up to their subtitles name different books of a series."""
-    one, two = title_key(title, whole=True), title_key(other, whole=True)
-    return not (one.startswith(two) or two.startswith(one))
+    return by_id, known
 
 
 def _guarded(text) -> str:
@@ -98,38 +107,41 @@ def _row(entry) -> dict:
             "Date Added": added.replace("-", "/"),
             "Bookshelves": "" if shelf == "read" else shelf, "Exclusive Shelf": shelf,
             "My Review": _guarded(_html(entry.get("review"))),
-            "Read Count": int(shelf == "read"), "Owned Copies": 0}
+            "Read Count": int(shelf in ("read", "currently-reading")), "Owned Copies": 0}
 
 
-def _entries(pages, catalog, chapters, settings):
-    """Each imported title, with what the shelf knows of it, then the shelf books not among them."""
-    shelf = _shelf(catalog, chapters)
-    by_title = {}
-    for book in shelf.values():
-        by_title.setdefault((title_key(book["title"], whole=True), author_key(book["author"])), book)
-    written = set()
+def _joined(entry, book) -> dict:
+    return {**entry, "status": _further(entry["status"], book["status"]),
+            "finished_on": entry["finished_on"] or book["finished_on"]}
+
+
+def _entries(pages, catalog, chapters):
+    """Each imported title, with what the shelf knows of it, then the shelf books not among them.
+    They are one row only when the reader linked them or the names are the same: a wrong pair would
+    say that a book was read which was not, or lose one. The ``classic_id`` of a title does not
+    pair it, being itself a guess from a title without its subtitle."""
+    by_id, by_name = _shelf(catalog, chapters)
+    waiting, linked = {}, set()
     for page in pages:
-        own = [entry["own_book_id"] for entry in page]
-        for entry, said in zip(with_shelf(page, catalog, settings), own, strict=True):
-            book = shelf.get(entry["book_id"])
-            # A link by title alone, which leaves subtitles out, may be to another volume.
-            if (book and said != entry["book_id"] and _other_volume(entry["title"], book["title"])
-                    and not (entry["classic_id"] and book["from_library"])):
-                book = None
-            book = book or by_title.get((title_key(entry["title"], whole=True),
-                                         author_key(entry["author"])))
-            if book and id(book) not in written:
-                written.add(id(book))
-                entry["status"] = _further(entry["status"], book["status"])
-                entry["finished_on"] = entry["finished_on"] or book["finished_on"]
+        for entry in page:
+            own = by_id.get(entry["own_book_id"])
+            book = own or by_name.get(_name(entry))
+            if book is None or id(book) in (linked if own else waiting):
+                yield entry
+            elif own:
+                linked.add(id(book))
+                yield _joined(entry, book)
+            else:       # a later title may be the one the reader linked to this book
+                waiting[id(book)] = entry
+    for book in {id(book): book for book in by_id.values()}.values():
+        entry = waiting.get(id(book))
+        if id(book) not in linked:
+            yield _joined(entry, book) if entry else book
+        elif entry:
             yield entry
-    for book in shelf.values():
-        if id(book) not in written:
-            written.add(id(book))
-            yield book
 
 
-def make_library(pages, catalog, chapters, settings):
+def make_library(pages, catalog, chapters):
     """The whole file, spooled. ``pages`` are lists of history entries as ``library_pages`` of
     either store gives them; ``chapters`` is each shelf book's atoms by its id."""
     out = tempfile.SpooledTemporaryFile(max_size=_SPOOL)
@@ -137,7 +149,7 @@ def make_library(pages, catalog, chapters, settings):
         words = io.TextIOWrapper(out, encoding="utf-8", newline="")
         table = csv.DictWriter(words, COLUMNS, restval="", lineterminator="\n")
         table.writeheader()
-        table.writerows(_row(entry) for entry in _entries(pages, catalog, chapters, settings))
+        table.writerows(_row(entry) for entry in _entries(pages, catalog, chapters))
         words.detach()
         out.seek(0)
         return out

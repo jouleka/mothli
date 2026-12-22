@@ -253,22 +253,28 @@ describe("Your reading history", () => {
     await waitFor(() => expect(mocks.history).toHaveBeenLastCalledWith({ status: "want", only: "", q: "", offset: 0, limit: 60 }));
   });
 
-  // Catches: a card whose name is only its title and author, so a screen reader never hears its
-  // status, date, stars, highlights or whether it is on the shelf.
   test("the reader can take their list with them, and a shelf alone is a list too", async () => {
     const user = userEvent.setup();
-    const { unmount } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    const take = { name: "Take my list with me" };
+    let { unmount } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     await waitFor(() => expect(mocks.books).toHaveBeenCalled());
-    expect(screen.queryByRole("button", { name: "Take my list with me" })).toBeNull();
+    expect(screen.queryByRole("button", take)).toBeNull();
+    unmount();
+
+    mocks.history.mockResolvedValueOnce(full);
+    ({ unmount } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />));
+    expect(await screen.findByRole("button", take)).toBeTruthy();
     unmount();
 
     mocks.books.mockResolvedValue([{ book_id: "b", title: "Emma", author: "Jane Austen" }]);
     mocks.exportLibrary.mockReset().mockRejectedValue(new ApiError("Too many at once.", 503, "export_busy"));
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
-    await user.click(await screen.findByRole("button", { name: "Take my list with me" }));
+    await user.click(await screen.findByRole("button", take));
     expect((await screen.findByText("Too many at once.")).getAttribute("role")).toBe("alert");
   });
 
+  // Catches: a card whose name is only its title and author, so a screen reader never hears its
+  // status, date, stars, highlights or whether it is on the shelf.
   test("each card's name says everything the card shows, and its cover stays hidden", async () => {
     const shelved = { ...hugo, id: "7", title: "Circe", author: "", status: "reading" as const, rating: 4.5, highlights: 3, book_id: "bkcirce" };
     mocks.history.mockResolvedValue({ ...full, entries: [austen, hugo, shelved] });

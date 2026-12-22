@@ -223,7 +223,8 @@ def history_glimpse(settings=Depends(get_settings)):
 def _chapters(book_id, settings):
     try:
         return load_manifest(settings.data_dir, book_id)["atoms"]
-    except AtomSetMismatch:      # one book's damaged record does not keep the list from the reader
+    # One book's damaged record does not keep the list from the reader.
+    except (AtomSetMismatch, AttributeError, KeyError, TypeError):
         return ()
 
 
@@ -232,8 +233,7 @@ def export_library(catalog=Depends(get_catalog), settings=Depends(get_settings))
     """The reader's history and shelf as one CSV, in Goodreads' columns (ADR 0068)."""
     chapters = {book["book_id"]: _chapters(book["book_id"], settings)
                 for book in catalog.list_books()}
-    return library_response(
-        make_library(_history(settings).library_pages(), catalog, chapters, settings))
+    return library_response(make_library(_history(settings).library_pages(), catalog, chapters))
 
 
 @router.get("/{entry_id}")
