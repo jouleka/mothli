@@ -144,6 +144,24 @@
   font: italic 400 17px/1.4 var(--m-book);
   quotes: none;
 }
+.mr .reader-marks .selection-meaning { margin: 0 0 8px; font: 400 17px/1.35 var(--m-book); overflow-wrap: anywhere; }
+.mr .reader-marks .selection-meaning ul { margin: 0; padding: 0; list-style: none; }
+.mr .reader-marks .selection-meaning li + li { margin-top: 4px; }
+.mr .reader-marks .selection-meaning em,
+.mr .reader-marks .selection-meaning a { color: var(--m-soft); }
+.mr .reader-marks .selection-meaning a { display: inline-block; padding: 6px 0; font: 400 12px var(--m-ui); }
+.mr .reader-marks .selection-name {
+  display: block;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--m-accent);
+  font: 600 15px var(--m-ui);
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
 .mr .reader-marks .selection-dismiss { width: 44px; min-height: 44px; margin: -6px -10px 0 0; background: transparent; color: var(--m-ink); }
 .mr .reader-marks .selection-tool-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; }
 .mr .reader-marks .selection-tool-picker .ui-button {

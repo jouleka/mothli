@@ -1,4 +1,4 @@
-import { type FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import { type FormEvent, type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import type {
   HighlightMark,
   ReaderMark,
@@ -22,6 +22,7 @@ export type ReaderSelection = { anchor: ReaderMarkAnchor; text: string };
 export function ReaderMarks({
   marks,
   selection,
+  lookup,
   currentAnchor,
   exportUrl,
   bookFile,
@@ -45,6 +46,8 @@ export function ReaderMarks({
 }: {
   marks: ReaderMark[];
   selection: ReaderSelection | null;
+  /** What the picked text means, or whom it names (`SelectionLookup`). */
+  lookup?: ReactNode;
   currentAnchor: ReaderMarkAnchor | null;
   exportUrl: string;
   /** Hosted mode: the book's own file, to save (local mode keeps it in Mothli's folder). */
@@ -190,6 +193,7 @@ export function ReaderMarks({
               onClick={onClearSelection}
             ><Icon name="close" size={16} /></Button>
           </div>
+          {lookup}
           <div className="selection-tool-picker" role="group" aria-label="Work with selected text">
             <Button
               variant="ghost"

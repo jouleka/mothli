@@ -69,6 +69,7 @@ import { readSavedReplies, writeSavedReplies } from "./companionNotes";
 import { setMothliStanding } from "../ui/mothliStanding";
 
 class TestFoliateView extends HTMLElement {
+  deselect() {}
   renderer = Object.assign(document.createElement("div"), {
     pages: 2,
     page: 1,
@@ -853,10 +854,10 @@ describe("a book that is not on the shelf", () => {
 });
 
 describe("help with a picked passage", () => {
-  async function pickAPassage() {
+  async function pickAPassage(text = "A passage worth keeping.") {
     await waitFor(() => expect(mocks.init).toHaveBeenCalled());
     const paragraph = document.createElement("p");
-    paragraph.textContent = "A passage worth keeping.";
+    paragraph.textContent = text;
     document.body.append(paragraph);
     act(() => document.querySelector("foliate-view")!.dispatchEvent(
       new CustomEvent("load", { detail: { doc: document, index: 0 } })));
@@ -928,6 +929,36 @@ describe("help with a picked passage", () => {
     doc.getSelection()!.collapse(passage.firstChild, 0);
     fireEvent.pointerUp(passage);
     expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
+  });
+
+  // Catches: a name's card offered to a reader Mothli is closed to, or the meaning of "rose" to
+  // one who has met Rose.
+  test("a picked name opens its card for a reader who has the Cast, and is only a word for one who has not", async () => {
+    mocks.graph.mockResolvedValueOnce({ as_of_chapter: 1, characters: [{ entity_id: 1, canonical_name: "Rose", aliases: [], revealed_at: 1 }] });
+    const entry = { words: { rose: [["n", 1, "a flower"]] }, forms: {} };
+    const served = globalThis.fetch;
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => String(url).startsWith("/assets/dictionary/")
+      ? new Response(JSON.stringify(entry)) : served(url)));
+    try {
+      setMothliStanding({ state: "new", why: null });
+      const closed = render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+      await pickAPassage("Rose");
+      expect((await screen.findByText("a flower")).textContent).toBe("noun a flower");
+      expect(screen.queryByRole("button", { name: "Who is Rose?" })).toBeNull();
+      closed.unmount();
+
+      setMothliStanding({ state: "paying", why: null });
+      render(<ReaderPage bookId="b" onBack={() => {}} hosted />);
+      await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
+      await pickAPassage("Rose’s");
+      const name = await screen.findByRole("button", { name: "Who is Rose?" });
+      expect(screen.queryByText("a flower")).toBeNull();
+      fireEvent.click(name);
+      expect(await screen.findByRole("dialog", { name: "Rose" })).toBeTruthy();
+      expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
+    } finally {
+      setMothliStanding(null);
+    }
   });
 
   // Catches: Explain, Define and "Talk to Mothli" offered for a picked passage in hosted mode,
