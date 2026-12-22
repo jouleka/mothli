@@ -146,6 +146,8 @@ def test_the_rollback_takes_0065_away_and_the_migration_can_follow_it_again(data
 
     with psycopg.connect(database) as conn:
         made = schema(conn)
+        # Newest first: the migrations after it go before it does.
+        conn.execute(ROLLBACK.with_name("rollback_0066_reader_tastes.sql").read_text())
         conn.execute(ROLLBACK.read_text())
         assert made and schema(conn) == []
     apply_migrations(database)
