@@ -7,6 +7,7 @@ import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupported
 import { classicArt, ownedArt } from "../library/coverArt";
 import { keepTabFocusInside } from "../reader/focusTrap";
 import { BookCover } from "../shelf/Shelf";
+import { TakeACopy } from "../shelf/TakeACopy";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
@@ -30,6 +31,8 @@ import {
   STATUS_NAMES,
   STOPPED_LINE,
   SWITCHED_OFF_LINE,
+  TAKE_LIST_LABEL,
+  TAKE_LIST_WHAT,
   TITLE_GONE_LINE,
   tooLargeLine,
   type Outcome,
@@ -933,6 +936,21 @@ export function ReadingHistory({
   }, []);
 
   const empty = page !== null && page.books === 0;
+  // With nothing brought in, there is still a list to take when there are books on the shelf.
+  const [shelved, setShelved] = useState(false);
+  useEffect(() => {
+    if (empty) void api.books().then((books) => setShelved(books.length > 0)).catch(() => {});
+  }, [empty]);
+  const takeList = (
+    <TakeACopy
+      label={TAKE_LIST_LABEL}
+      what={TAKE_LIST_WHAT}
+      get={() => api.exportLibrary().catch((error: unknown) => {
+        if (hosted && switchedOff(error)) setOff(true);
+        throw error;
+      })}
+    />
+  );
   const views: { id: View; label: string; n: number }[] = page
     ? [
         { id: "", label: "All", n: page.books },
@@ -1028,6 +1046,7 @@ export function ReadingHistory({
                   <Button variant="primary" className="ml-spread-cta" aria-expanded={desk} onClick={() => setDesk((value) => !value)}>
                     {desk ? "Done importing" : "Bring more in"}
                   </Button>
+                  {takeList}
                 </div>
               </>
             ) : (
@@ -1036,6 +1055,7 @@ export function ReadingHistory({
                 highlights, and any books you have as files.
               </p>
             )}
+            {empty && shelved && takeList}
           </div>
           <div className="ml-page ml-page--right">
             {glimpse && page && !empty ? (

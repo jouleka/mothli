@@ -17,6 +17,8 @@ const mocks = vi.hoisted(() => ({
   importBook: vi.fn(),
   setHistoryBook: vi.fn(),
   historyGlimpse: vi.fn(),
+  books: vi.fn(),
+  exportLibrary: vi.fn(),
 }));
 vi.mock("../api", async (original) => ({ ...(await original<typeof import("../api")>()), api: mocks }));
 
@@ -96,7 +98,11 @@ beforeEach(() => {
   mocks.importBook.mockReset();
   mocks.setHistoryBook.mockReset().mockResolvedValue({});
   mocks.historyGlimpse.mockReset().mockResolvedValue({ mark: null });
+  mocks.books.mockReset().mockResolvedValue([]);
 });
+
+/** The import part of the page, whose status line is not the one beside "Take my list with me". */
+const importer = () => within(document.querySelector<HTMLElement>(".rh-desk")!);
 
 describe("Your reading history", () => {
   test("starts by asking where you have been reading, and shows what to fetch from each app", async () => {
@@ -169,7 +175,7 @@ describe("Your reading history", () => {
     expect(mocks.uploadHistory).toHaveBeenCalledTimes(1);
     expect(screen.getByRole("button", { name: "Importing… 0 of 3" })).toBeTruthy();
     first(counted("goodreads", 2, 0));
-    const outcome = await screen.findByRole("status");
+    const outcome = await importer().findByRole("status");
     expect(outcome.textContent).toContain("Brought in 2 new books and 1 new highlight.");
     expect(outcome.textContent).toContain("1 book on your list is free to read here.");
     expect(mocks.uploadHistory.mock.calls.map((call) => call[0])).toEqual(chosen);
@@ -183,7 +189,7 @@ describe("Your reading history", () => {
     // nothing is left to import; the list appears beneath, and the outcome stays on screen
     expect(screen.queryByRole("button", { name: /^Import / })).toBeNull();
     expect(await screen.findByRole("button", { name: AUSTEN_CARD })).toBeTruthy();
-    expect(screen.getByRole("status")).toBeTruthy();
+    expect(importer().getByRole("status")).toBeTruthy();
   });
 
   test("an import that stops part-way says so and that it is safe to run again", async () => {
@@ -249,6 +255,20 @@ describe("Your reading history", () => {
 
   // Catches: a card whose name is only its title and author, so a screen reader never hears its
   // status, date, stars, highlights or whether it is on the shelf.
+  test("the reader can take their list with them, and a shelf alone is a list too", async () => {
+    const user = userEvent.setup();
+    const { unmount } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    await waitFor(() => expect(mocks.books).toHaveBeenCalled());
+    expect(screen.queryByRole("button", { name: "Take my list with me" })).toBeNull();
+    unmount();
+
+    mocks.books.mockResolvedValue([{ book_id: "b", title: "Emma", author: "Jane Austen" }]);
+    mocks.exportLibrary.mockReset().mockRejectedValue(new ApiError("Too many at once.", 503, "export_busy"));
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    await user.click(await screen.findByRole("button", { name: "Take my list with me" }));
+    expect((await screen.findByText("Too many at once.")).getAttribute("role")).toBe("alert");
+  });
+
   test("each card's name says everything the card shows, and its cover stays hidden", async () => {
     const shelved = { ...hugo, id: "7", title: "Circe", author: "", status: "reading" as const, rating: 4.5, highlights: 3, book_id: "bkcirce" };
     mocks.history.mockResolvedValue({ ...full, entries: [austen, hugo, shelved] });
@@ -366,7 +386,7 @@ describe("Your reading history", () => {
     expect(files.getByText(/PDF/)).toBeTruthy();
     mocks.history.mockResolvedValue(full);
     await user.click(screen.getByRole("button", { name: "Import 1 file and 3 books for your shelf" }));
-    const outcome = await screen.findByRole("status");
+    const outcome = await importer().findByRole("status");
     expect(outcome.textContent).toContain("Put 2 books on your shelf.");
     expect(outcome.textContent).toContain("Brought in 2 new books.");
     // the one that could not be added stays listed, with the reason
@@ -401,7 +421,7 @@ describe("Your reading history", () => {
     expect(await screen.findByText("A Kobo or Apple Books database. It is read when you import.")).toBeTruthy();
     mocks.history.mockResolvedValue(full);
     await user.click(screen.getByRole("button", { name: "Import 1 file and 1 reader database" }));
-    const outcome = await screen.findByRole("status");
+    const outcome = await importer().findByRole("status");
     expect(outcome.textContent).toContain("Brought in 42 new books and 300 new highlights.");
     expect(outcome.textContent).toContain("Filled in details for 1 book you already had.");
     expect(mocks.importHistoryDatabases).toHaveBeenCalledWith([database]);
@@ -432,7 +452,7 @@ describe("Your reading history", () => {
     mocks.history.mockResolvedValue(full);
     await user.click(go);
     expect(mocks.importReadwise).toHaveBeenCalledWith("abcDEF1234567890abcDEF1234567890");
-    expect((await screen.findByRole("status")).textContent).toContain("Brought in 12 new books and 480 new highlights.");
+    expect((await importer().findByRole("status")).textContent).toContain("Brought in 12 new books and 480 new highlights.");
     expect(field.value).toBe("");
   });
 
@@ -550,7 +570,7 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     expect(files.getAllByText("Read when you import.")).toHaveLength(1);
     mocks.history.mockResolvedValue(full);
     await user.click(screen.getByRole("button", { name: "Import 1 file" }));
-    await screen.findByRole("status");
+    await importer().findByRole("status");
     expect(mocks.uploadHistory).toHaveBeenCalledTimes(1);
     expect(mocks.uploadHistory).toHaveBeenCalledWith(fits);
     expect(mocks.importHistoryDatabases).not.toHaveBeenCalled();
@@ -567,7 +587,7 @@ describe("On mothli.com (hosted, ADR 0059)", () => {
     const line = await screen.findByText("This file is larger than Mothli can read at once (8 MB), so nothing was brought in.");
     expect(line.closest("li")!.getAttribute("data-bad")).toBe("true");
     // nothing was brought in, so there is no outcome to tell
-    expect(screen.queryByRole("status")).toBeNull();
+    expect(importer().queryByRole("status")).toBeNull();
   });
 
   // Catches: an edge's HTML 413 stopping the run, or its body shown to the reader.
