@@ -1541,9 +1541,12 @@ first: the daily erase treats them as any other from then on.
 ## 4r. The free taste (ADR 0066)
 
 With `HOSTED_FREE_TASTE=true`, a reader who never had a plan may see the cast and the story so far
-in one book they choose, once, for its first three chapters. The chats stay behind the plan. It only
-shows notes already made, so it should cost nothing. It needs story memory (section 4b) running: a
-book with no notes has nothing to offer, and its readers keep the usual invitation.
+in one book they choose, once, for its first three chapters. The catch-up on returning to that book
+("Catch me up") opens with them; its "Last scene" tab is the reader's own last-read passage. The
+chats, and the cast's Last Scene, stay behind the plan. It only shows notes already made, so it
+should cost nothing. It needs story memory (section 4b) running: a book with no notes has nothing to
+offer, and its readers keep the usual invitation. So does a reader past the warm-up
+(`HOSTED_WARMUP_*`) in a book whose notes do not reach the end of the third chapter.
 
 **Turn it on:** with migration 0066 deployed, set `HOSTED_FREE_TASTE=true` in `deploy/app.env` and
 run `docker compose -f deploy/compose.yaml up -d web`. The worker does not read it.
@@ -1567,9 +1570,11 @@ purpose is right only for somebody who has joined since; for anybody else, turn 
 look into it. Background notes (`background` true) are the ordinary warm-up, which the taste neither
 starts nor adds to, and story memory is on the notes account's own rows.
 
-**Going back to code from before migration 0066:** turning the setting off is enough. To remove the
-table too, with web and worker stopped, run `backend/scripts/rollback_0066_reader_tastes.sql` as its
-first lines show; which book each reader chose is then forgotten.
+**Going back to code from before migration 0066:** turning the setting off stops the taste, but only
+on code that has the migration: older code refuses to start on a database that has it. So, with web
+and worker stopped and before the older code is deployed, run
+`backend/scripts/rollback_0066_reader_tastes.sql` as the 0045 script above shows. It drops the
+table, so which book each reader chose is forgotten.
 
 ## 5. Restoring
 

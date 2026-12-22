@@ -10,8 +10,8 @@
 -- expects.
 --
 -- What is lost: the readers' series (which books they keep together, and in what order) and their
--- word on who two books share. No book, place, mark or conversation. Keeping the migration loses
--- nothing: the older code does not look at these tables.
+-- word on who two books share. No book, place, mark or conversation. The older code
+-- refuses to start on a database that still has this migration, or a later one.
 SET LOCAL lock_timeout = '5s';
 
 DROP TABLE series_links;

@@ -9,7 +9,9 @@ Off (the default), ADR 0046 stands whole.
 A reader who has never had a plan or a gift may see Mothli's cast (search and cards included) and the
 story so far, in one book of their choosing, for its first three chapters and never past what they
 have read. `ended` readers get nothing and `paying` readers see no change. The chats, Connections, Last
-Scene and everything else stay behind the plan, and so does asking for a missing recap.
+Scene and everything else stay behind the plan, and so does asking for a missing recap. Catch-up
+("Catch me up", `POST …/reminder`) opens with the story so far, to the same chapter; its "Last scene"
+tab shows the reader's own last-read passage and is not the cast's Last Scene, which stays closed.
 
 - **The book is the reader's word, once.** Only the button "Yes, this book"
   (`POST /api/books/{id}/taste`) chooses it; opening a panel never does. The row in `reader_tastes`
@@ -18,6 +20,11 @@ Scene and everything else stay behind the plan, and so does asking for a missing
 - **A book with nothing to show cannot be chosen.** `GET …/taste` says `open`, `read` (no chapter
   finished), `waiting` (notes being made) or `unavailable` (none, and none coming), and the choice is
   taken only when it is `open`.
+- **It promises three chapters, so it must be able to show them.** While notes can still be made for the
+  reader, one chapter with notes is enough. Once they cannot (the warm-up's days, chapters or money are
+  used up, or the book's notes have stopped), it is `open` only when the notes reach the taste's last
+  chapter, else `unavailable`. That is known only once the reader has finished that chapter: that
+  notes exist past their place, made for another reader of the file, is never told (ADR 0044).
 - **The third chapter** is counted as the reader's footer counts, without a preface or a family tree;
   a shorter book ends at its last. It is stored as an ordinal, `through`. The server caps both the
   reader's place and the story memory there, on every route the taste opens. Past it the panels go on

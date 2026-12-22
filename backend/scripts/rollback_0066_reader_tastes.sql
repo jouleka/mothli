@@ -10,8 +10,8 @@
 -- expects.
 --
 -- What is lost: which book each reader chose for their free taste, so turned on again they could
--- choose anew. No book, place, mark or conversation. Turning HOSTED_FREE_TASTE off is enough to
--- stop the taste, and keeping the migration loses nothing: older code does not look at the table.
+-- choose anew. No book, place, mark or conversation. Turning HOSTED_FREE_TASTE off stops the taste
+-- on the current code; older code refuses to start on a database that still has this migration.
 SET LOCAL lock_timeout = '5s';
 
 DROP TABLE reader_tastes;
