@@ -239,7 +239,7 @@ export function checkBooks(books: Book[] = BOOKS): void {
         if (person.spoken) {
           // A play's first words are from the scene the person is listed under, never a later one.
           if (person.from !== section.chapter) throw new Error(`${book.slug}: ${person.name}'s first words aren't from ${section.label}`);
-        } else if (!person.line.includes(person.name) && !person.also.some((name) => person.line.includes(name))) {
+        } else if (![person.name, person.name.replace(/^The /, "the "), ...person.also].some((name) => person.line.includes(name))) {
           throw new Error(`${book.slug}: ${person.name}'s line doesn't name them`);
         }
         const conflict = conflictingNames([person.name, ...person.also]);

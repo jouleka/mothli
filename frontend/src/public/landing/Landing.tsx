@@ -19,6 +19,10 @@ const FAQ: { question: string; answer: ReactNode }[] = [
     answer: <p>Your bookmark sets the limit. Mothli uses passages up to that point to answer you. If the answer is still ahead, it’s designed to say so. Like any AI, it can make mistakes.</p>,
   },
   {
+    question: "Can I try Mothli before I pay?",
+    answer: <p>Yes, in one book, if you haven’t had the plan before, paid or as a gift. Once you finish the first chapter, Mothli can show you who’s who and the story so far. It’s free for the first three chapters, and you don’t need a card. Chat and later chapters need the plan. Some books can’t be offered, because Mothli has no notes on them.</p>,
+  },
+  {
     question: "Can I bring my own books?",
     answer: <p>Yes. Upload a DRM-free EPUB, MOBI, AZW3 or FB2 file, or <a href="/library">browse free classics</a>. Copy-protected books, including most Kindle store purchases, can’t be opened.</p>,
   },
@@ -97,7 +101,7 @@ export function Landing({ door, signIn, more, notes, site }: {
                 Try a sample book
               </a>
             </div>
-            <p id="welcome-door" className="lp-small">Free EPUB reader. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
+            <p id="welcome-door" className="lp-small">Free EPUB reader, with a free look at Mothli in one book. For adults 18+ only. <a href="#pricing">See plans for the AI companion</a>.</p>
             <div className="lp-mobile-links">
               <svg viewBox="0 0 20 24" width="17" height="20" aria-hidden="true">
                 <rect x="3" y="1.5" width="14" height="21" rx="3" />

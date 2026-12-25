@@ -27,7 +27,7 @@ export const APPS: Guide = {
   ),
   faq: [
     { question: "Do I need a second plan?", answer: "No. Your plan follows your Mothli account. If you already subscribe, sign in with the account you used to buy it. Manage billing where you subscribed." },
-    { question: "What can I do for free?", answer: "Reading, syncing, highlights, bookmarks, notes and Read Aloud are free. The optional paid plan adds chat, Cast and Story so far. Daily limits apply. Mothli is for adults 18 and over." },
+    { question: "What can I do for free?", answer: "Reading, syncing, highlights, bookmarks, notes and Read Aloud are free. New readers can also try Cast and Story so far in the first three chapters of one book. The optional paid plan adds chat and keeps all three going in every book. Daily limits apply. Mothli is for adults 18 and over." },
     { question: "Why is my shelf empty on a new device?", answer: "Check the account you used on your first device. If you signed in with Apple and hid your email address, use the same Apple sign-in again. Connect both devices to the internet so your shelf can sync." },
   ],
   related: ["/guides/read-epub-online", "/guides/free-book-finder", "/guides/get-back-into-a-book"],

@@ -162,7 +162,7 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
           <p>The plan is paid monthly or yearly. You’ll see the prices when you choose.</p>
         )}
       </div>
-      {action && <div className="pp-cta">{action}<p>Sign in free, then add the plan in your account.</p></div>}
+      {action && <div className="pp-cta">{action}<p>New here? Sign in free to see who’s who and the story so far in one book’s first three chapters. Add the plan in your account for more.</p></div>}
       <p className="pp-quiet">
         {DAILY_RHYTHM} Cancel any time from Your account, and keep reading for free either way. Payments are
         handled by Polar, who sells Mothli on our behalf.

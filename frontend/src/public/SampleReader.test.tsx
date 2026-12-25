@@ -71,7 +71,7 @@ it("changes answers, cast and recaps at the bookmark and forgets later facts on 
   expect(container.textContent).not.toContain("Charlotte");
   expect(screen.getByRole("button", { name: "Chapter III" }).getAttribute("aria-pressed")).toBe("true");
   expect(screen.getByRole("link", { name: "Read this classic" }).getAttribute("href")).toBe("/library/pride-and-prejudice");
-  expect(screen.getByText(/Personal AI needs a plan/)).toBeTruthy();
+  expect(screen.getByText(/first look at Mothli/)).toBeTruthy();
 });
 
 it("only offers reachable names and unique evidence in permitted chapters", () => {

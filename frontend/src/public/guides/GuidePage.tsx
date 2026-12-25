@@ -31,7 +31,7 @@ export function StartReading({ children = "Start reading free" }: { children?: R
           <a href={APP_STORE}>iPhone &amp; iPad app</a>
           <a href={GOOGLE_PLAY}>Android app</a>
         </p>
-        <p className="pp-quiet">Read your EPUBs and free classics at no charge. The <a href="/#pricing">paid plan</a> adds chat, character guides and recaps as you read.</p>
+        <p className="pp-quiet">Read your EPUBs and free classics at no charge. New readers can also try character guides and recaps free in the first three chapters of one book. The <a href="/#pricing">paid plan</a> adds chat and keeps them going as you read.</p>
       </div>
     </aside>
   );

@@ -166,7 +166,7 @@ export default function SampleReader() {
     </div>
     <footer className="sample-bar">
       <button className="sample-text" onClick={() => { bookmark(3); resume(); }}>Start over</button>
-      <span>Reading is free. Personal AI needs a plan.</span>
+      <span>Reading is free. So is a first look at Mothli in one book.</span>
       <a href="/library/pride-and-prejudice">Read this classic</a>
       <a href="/#welcome-title">Read my own book <Icon name="arrowRight" /></a>
     </footer>

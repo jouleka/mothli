@@ -49,7 +49,7 @@ describe("the words about buying in the apps", () => {
   });
 
   test("the pages are dated today", () => {
-    expect(UPDATED).toBe("16 December 2026");
+    expect(UPDATED).toBe("25 December 2026");
   });
 
   test("the terms: three places to buy, one plan, renewal, where to cancel, and Apple's licence", async () => {
