@@ -42,5 +42,5 @@ ask for in the chosen book is answered as on the web.
 
 ## Not done
 
-The public pages still say that Mothli needs the plan; they should change if the taste stays on. The
-apps offer nothing until a release of their own.
+The public pages and the Terms describe the taste (`frontend/src/public`), so they must change again
+if the setting goes off.

@@ -8,7 +8,7 @@ import { anchorOf } from "./guides/contents";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "16 December 2026";
+export const UPDATED = "25 December 2026";
 
 export const POLAR_LINKS = {
   buyerTerms: "https://polar.sh/legal/checkout-buyer-terms",
@@ -181,6 +181,10 @@ export function Terms({ operator }: PageProps) {
         <p>
           Talking with Mothli is the plan: in your books and on your home page, along with who’s
           who and the story so far. The plan is paid every month or every year. <WherePrices />
+        </p>
+        <p>
+          If you’ve never had the plan, you can see who’s who and the story so far free for the
+          first three chapters of one book.
         </p>
         <p>
           {DAILY_RHYTHM} The plan also has fair-use limits for each day and each month, so Mothli

@@ -179,6 +179,8 @@ describe("the pages' words", () => {
       "If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t be charged again. You keep Mothli until the end of the month or year you have paid for, or until your account is erased, whichever comes first. If you come back within the 30 days, your plan still ends unless you choose “Keep my plan”.",
       // ADR 0046: talking with Mothli is the plan, with no free weeks.
       "Talking with Mothli is the plan: in your books and on your home page, along with who’s who and the story so far. The plan is paid every month or every year. The prices are on our front page and in the checkout.",
+      // ADR 0066: the free taste.
+      "If you’ve never had the plan, you can see who’s who and the story so far free for the first three chapters of one book.",
       SHARED_NOTES,
       // ADR 0060: the passage index, said right after the notes it is shared like.
       `${SHARED_NOTES} ${SHARED_INDEX}`,

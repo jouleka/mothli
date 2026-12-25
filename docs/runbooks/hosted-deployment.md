@@ -1552,7 +1552,8 @@ offer, and its readers keep the usual invitation. So does a reader past the warm
 run `docker compose -f deploy/compose.yaml up -d web`. The worker does not read it.
 
 **Turn it off:** set it to `false` and run the same command. The invitation is back at once, and
-turned on again each reader still has the book they chose.
+turned on again each reader still has the book they chose. The public pages, the Terms
+and both store listings promise this free look: change them too if it stays off.
 
 **Watch the first readers.** Who has chosen a book, and any money spent on a reply since, while they
 still had no plan:

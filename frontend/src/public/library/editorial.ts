@@ -705,6 +705,85 @@ const reviews: Record<number, Review> = {
       17: { label: "Book One, Chapter XVII", people: { Stanmore: null } },
     },
   },
+  996: {
+    description: "Don Quixote characters, chapter by chapter, without spoilers. Includes recaps and book club questions for the first eight chapters, up to the windmills.",
+    stops: {
+      1: {
+        label: "Part I, Chapter I",
+        recap: "A country gentleman of nearly fifty reads books of chivalry day and night until he believes every word. He decides to become a knight-errant, cleans up his great-grandfather’s rusty armour and gives his horse a grand name. He chooses a name for himself too, and a lady to love who knows nothing about it.",
+        question: "He breaks his homemade helmet, mends it and decides not to test it again. What does that tell you about him?",
+        people: { "La Mancha": null, "Master Nicholas": null },
+        add: [
+          ["Don Quixote", "…till at last he made up his mind to call himself “Don Quixote,” whence, as has been already said, the authors of this veracious history have inferred that his name must have been beyond a doubt Quixada…", "A country gentleman who has read so many books about knights that he decides to become one."],
+          ["Dulcinea del Toboso", "…he decided upon calling her Dulcinea del Toboso—she being of El Toboso—a name, to his mind, musical, uncommon, and significant…", "The name he gives a farm-girl he once loved. As far as anyone can tell, she never knew.", "Aldonza Lorenzo"],
+          ["Rocinante", "…he decided upon calling him Rocinante, a name, to his thinking, lofty, sonorous, and significant of his condition as a hack before he became what he now was…", "Don Quixote’s horse, all skin and bone. It takes four days to choose his name."],
+          ["Master Nicholas", "Master Nicholas, the village barber, however, used to say that neither of them came up to the Knight of Phœbus…", "The village barber. In the argument over the best knight, he backs the Knight of Phœbus.", "the barber"],
+        ],
+      },
+      2: {
+        label: "Part I, Chapter II",
+        recap: "Don Quixote slips out before dawn in July and rides all day without an adventure. It troubles him that nobody has knighted him yet. At nightfall he reaches an inn, takes it for a castle and eats his supper with his helmet still tied on.",
+        question: "The people at the inn laugh at Don Quixote, but they also feed him and help him drink. Is that kindness, or are they enjoying the show?",
+        people: { "Don Quixote": null, "Dulcinea del Toboso": null, "Sir Castellan": null },
+        add: [["The landlord", "Don Quixote, observing the respectful bearing of the Alcaide of the fortress (for so innkeeper and inn seemed in his eyes), made answer, “Sir Castellan, for me anything will suffice…”", "The fat, peaceable innkeeper. Don Quixote takes him for the governor of a castle.", "Sir Castellan"]],
+      },
+      3: {
+        label: "Part I, Chapter III",
+        recap: "Don Quixote asks the landlord to knight him and stands guard over his armour in the inn yard. Two carriers try to clear it off the water trough, and he strikes them both down. The landlord hurries through a ceremony, reading from his account book, and lets him go without paying.",
+        question: "The landlord knows the ceremony is a joke. Does that make Don Quixote any less of a knight?",
+        people: { Toledo: null },
+        add: [
+          ["La Tolosa", "She answered with great humility that she was called La Tolosa, and that she was the daughter of a cobbler of Toledo…", "One of the two women from the inn door. She fastens on Don Quixote’s sword."],
+          ["La Molinera", "He asked her name, and she said it was La Molinera, and that she was the daughter of a respectable miller of Antequera…", "The other woman from the inn door. She buckles on Don Quixote’s spur."],
+        ],
+      },
+      4: {
+        label: "Part I, Chapter IV",
+        recap: "On his way home for money, shirts and a squire, Don Quixote stops a farmer flogging his shepherd boy and makes him swear to pay the boy’s wages. Once the knight is out of sight, the farmer ties the boy up and flogs him again. Don Quixote then challenges some traders over Dulcinea’s beauty, falls with his horse and is beaten by a muleteer.",
+        question: "Don Quixote rides away sure that he has righted a wrong. What should he have noticed before he left?",
+        people: { "Sir Knight": null, "Master Andres": "A shepherd boy of about fifteen. His master flogs him for losing sheep and owes him nine months’ pay." },
+        add: [["Juan Haldudo", "“…for he is Juan Haldudo the Rich, of Quintanar.”", "The farmer who employs Andres. He swears to pay the boy and breaks his word at once."]],
+      },
+      5: {
+        label: "Part I, Chapter V",
+        recap: "A neighbour finds Don Quixote on the ground, reciting a ballad, and takes him home on his ass. The niece and the housekeeper blame the books of chivalry. The curate promises to burn them the next day.",
+        question: "“I know who I am,” says Don Quixote. What do you think he means?",
+        people: { Mantua: null, Emperor: null },
+        add: [
+          ["Pedro Alonso", "“Señor—sinner that I am!—cannot your worship see that I am not Don Rodrigo de Narvaez nor the Marquis of Mantua, but Pedro Alonso your neighbour…”", "The neighbour who brings Don Quixote home. He waits for dark so that nobody sees the state he is in."],
+          ["Pero Perez", "“What does your worship think can have befallen my master, Señor Licentiate Pero Perez?” for so the curate was called…", "The village priest and a great friend of Don Quixote. He wants the books burned.", "the curate"],
+          ["The housekeeper", "“See there! plague on it!” cried the housekeeper at this: “did not my heart tell the truth as to which foot my master went lame of?…”", "She runs Don Quixote’s home. She blames his books for turning his mind."],
+          ["The niece", "The niece said the same, and, more: “You must know, Master Nicholas”—for that was the name of the barber—“it was often my uncle’s way to stay two days and nights together poring over these unholy books…”", "She lives with Don Quixote, her uncle, and has seen him attack the walls with his sword."],
+        ],
+      },
+      6: {
+        label: "Part I, Chapter VI",
+        recap: "While Don Quixote sleeps, the curate and the barber go through his library one book at a time. Several are spared, among them Amadis of Gaul and a book by Cervantes himself. Many more go out of the window, ready for a bonfire.",
+        question: "The curate condemns these books, but he has clearly read and enjoyed some of them. Is he a fair judge?",
+        people: { Apollo: null, "Queen Pintiquiniestra": null },
+        add: [
+          ["Miguel de Cervantes", "“The ‘Galatea’ of Miguel de Cervantes,” said the barber.", "The author of Don Quixote. The curate calls him an old friend and spares his book."],
+        ],
+      },
+      7: {
+        label: "Part I, Chapter VII",
+        recap: "The housekeeper burns the books, and the library is walled up. Don Quixote is told that a magician took the room and everything in it, and he believes it. He spends fifteen quiet days at home, talks his neighbour Sancho Panza into being his squire, and they leave one night without a word to anyone.",
+        question: "The story about the magician is meant to cure Don Quixote. What does it do instead?",
+        people: { "Sancho Panza": "A poor farm labourer with a wife and children. He becomes a squire on the promise of an island to govern." },
+      },
+      8: {
+        label: "Part I, Chapter VIII",
+        recap: "Don Quixote charges at windmills he takes for giants, and a sail sends him and Rocinante rolling across the plain. The next day he attacks two friars, sure that they are stealing a princess in a coach. The chapter stops in the middle of a sword fight, because the author says he can find no more of the story.",
+        question: "Why might Cervantes break off just as the swords are about to fall?",
+        people: {
+          Biscayan: { role: "A squire travelling with the lady’s coach. He won’t let Don Quixote send it back to El Toboso.", line: "One of the squires in attendance upon the coach, a Biscayan, was listening to all Don Quixote was saying…" },
+          Friston: "The magician Don Quixote blames for his missing books, and now for turning giants into windmills.",
+        },
+      },
+      15: { label: "Part I, Chapter XV", people: { Rocinante: null } },
+      25: { label: "Part I, Chapter XXV", people: { "Mistress Niece": null } },
+    },
+  },
 };
 
 /** Match by edition, position, printed heading AND name. Stop the build on drift instead of

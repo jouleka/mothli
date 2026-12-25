@@ -398,7 +398,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
               Tap a name while you read. Ask what they did last time, or how they know someone else. Mothli answers using the story up to your bookmark.
             </p>
             <p className="lb-smallprint">
-              Reading is free. Asking Mothli requires a subscription. More on{" "}
+              Reading is free, and so is a first look at Mothli’s who’s who in one book. Asking Mothli requires a subscription. More on{" "}
               <a href="/guides/character-list-without-spoilers">keeping track of characters without spoilers</a>.
             </p>
             <ReadFree book={book} id="read-again">{`Read ${book.short} free`}</ReadFree>

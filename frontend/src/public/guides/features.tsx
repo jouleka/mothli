@@ -141,7 +141,7 @@ export const FEATURE_GUIDES: Guide[] = [
       {
         question: "Is the recap free?",
         answer:
-          "The public examples and selected classics’ chapter recaps are free without signing in. Personalised Story so far recaps, Cast and chat inside the reader are part of the paid plan.",
+          "The public examples and selected classics’ chapter recaps are free without signing in. Personalised Story so far recaps, Cast and chat inside the reader are part of the paid plan. New readers can try Story so far and Cast free in the first three chapters of one book.",
       },
     ],
     related: ["/guides/character-list-without-spoilers", "/guides/get-back-into-a-book", "/compare/chatgpt"],
